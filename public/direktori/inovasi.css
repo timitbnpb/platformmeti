@@ -1,0 +1,25 @@
+/* /direktori, gaya modul "inovasi": disisipkan direktori.js (gayaModul) tepat sesudah direktori.css saat modulnya dimuat. Token warna dari inti/tema.css.
+   Hanya aturan yang tidak bertumpuk dengan aturan di direktori.css atau modul lain yang boleh tinggal di sini (urutan kaskade). */
+.ak-prod-lok{display:flex;align-items:center;gap:6px;font-size:var(--t-kecil);color:var(--ink2)}
+
+/* lembar inovasi: foto utama, dua kolom (uraian kiri, kartu Fakta kanan), tabel spesifikasi, linimasa */
+.ak-in-hero{position:relative;margin:0 0 12px;border-radius:var(--r);overflow:hidden;background:var(--surface);aspect-ratio:21/9;max-height:300px}
+.ak-in-hero img{width:100%;height:100%;object-fit:cover;display:block}
+.ak-in-hero figcaption{position:absolute;right:8px;bottom:8px;font-size:var(--t-label);line-height:var(--lh-judul);color:var(--on-brand);background:color-mix(in srgb,var(--ink) 60%,transparent);border-radius:6px;padding:3px 7px;max-width:calc(100% - 16px)}
+.ak-in-gal2{display:flex;gap:8px;margin:-4px 0 12px;overflow-x:auto}.ak-in-gal2 img{width:96px;height:64px;object-fit:cover;border-radius:8px;flex:none}
+.ak-in2{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px;align-items:start}
+.ak-in2-k,.ak-in2-a{display:grid;gap:14px;min-width:0;align-content:start}
+@media (max-width:820px) {.ak-in2{grid-template-columns:minmax(0,1fr)}
+}
+.ak-in-kartu{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}.ak-in-kartu .ak-in-f:first-of-type{border-top:0}
+.ak-in-ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ak-in-org{display:flex;gap:10px;align-items:center;min-width:0}
+.ak-in-olg{flex:none;width:32px;height:32px;border-radius:50%;background:var(--on-brand);border:1px solid var(--line);object-fit:contain;padding:4px;box-sizing:border-box;display:grid;place-items:center;font-size:var(--t-label);font-weight:700;color:var(--ink2)}
+.ak-in-org button.ak-orgt{margin:0}
+.ak-in-mini{height:150px;border-radius:12px;overflow:hidden;margin-top:8px;background:var(--surface)}
+.ak-in-tbw{overflow-x:auto}.ak-in-tbw table{width:100%}.ak-in-tbw td:first-child{font-weight:600;width:40%}
+.ak-in-tl{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid var(--line);display:grid;gap:12px}
+.ak-in-tl li{position:relative;display:grid;gap:2px}.ak-in-tl li::before{content:"";position:absolute;left:-24px;top:5px;width:10px;height:10px;border-radius:50%;background:var(--brand2)}
+.ak-in-tl time{font-size:var(--t-label);font-weight:700;color:var(--ink2)}
+.ak-in-pb{list-style:none;margin:0;padding:0;display:grid;gap:8px}.ak-in-pb li{display:flex;gap:8px;align-items:flex-start;font-size:var(--t-tombol)}
+.ak-in-jn{position:static}.ak-in-mini{width:100%}

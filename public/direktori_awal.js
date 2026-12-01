@@ -1,4 +1,4 @@
-/* Pemuat halaman /direktori: kepala bersama + i18n (ES module), lalu skrip klasik hasil port berurutan.
+/* Pemuat halaman /direktori: kepala bersama + i18n (ES module), lalu skrip klasik hasil port (unduh paralel, jalan berurutan).
    Skrip klasik memakai window.JM = {t, ada, angka, tanggal, saya}. CSP: semua skrip dari 'self'.
    Kunci dir.* baru belum ada di kamus (milik JM-C06) sampai digabung: teks HTML awal dipulihkan bila kunci tak ada. */
 import { mulaiHalaman } from "/inti/kepala.js";
@@ -18,8 +18,9 @@ for (const [el, teks, label] of awal) {
 }
 if (document.title === "dir.title") document.title = "Direktori METI";
 window.JM = { ...(window.JM || {}), t, ada, angka, tanggal, bahasa, saya, logoOrg, namaBaku, PROV, paginasiHtml, sorotHalaman, sumberHtml, terapkanRevisi };
+// Kedua skrip klasik sudah diunduh paralel sejak kepala HTML (rel=preload). async=false: skrip sisipan tetap dijalankan urut
+// (fungsi_direktori.js dulu), tetapi tidak saling menunggu unduhan. View berat ada di /direktori/<modul>.js, dimuat direktori.js saat dibuka.
 const muat = (src) => new Promise((ok, gagal) => {
-  const s = document.createElement("script"); s.src = src; s.onload = ok; s.onerror = () => gagal(new Error(src)); document.body.append(s);
+  const s = document.createElement("script"); s.src = src; s.async = false; s.onload = ok; s.onerror = () => gagal(new Error(src)); document.body.append(s);
 });
-await muat("/fungsi_direktori.js");
-await muat("/direktori.js");
+await Promise.all([muat("/fungsi_direktori.js"), muat("/direktori.js")]);

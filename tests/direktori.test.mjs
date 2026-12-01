@@ -6,7 +6,9 @@ import vm from "node:vm";
 import { rute, DATA_DIREKTORI, SEKTOR_SAH } from "../src/direktori.js";
 
 const baca = (p) => fs.readFileSync(new URL("../" + p, import.meta.url), "utf8");
-const JS = baca("public/direktori.js"), HTML = baca("public/direktori.html"), CSS = baca("public/direktori.css");
+// direktori.js = inti; view dan lembar yang dimuat malas ada di public/direktori/<modul>.js (+ .css). Semua pemeriksaan teks berlaku untuk gabungannya.
+const MODUL = fs.readdirSync(new URL("../public/direktori", import.meta.url)).sort().map((f) => "public/direktori/" + f);
+const JS = [baca("public/direktori.js"), ...MODUL.filter((f) => f.endsWith(".js")).map(baca)].join("\n"), HTML = baca("public/direktori.html"), CSS = [baca("public/direktori.css"), ...MODUL.filter((f) => f.endsWith(".css")).map(baca)].join("\n");
 
 test("konstanta tak lagi memuat istilah kebencanaan atau merek asal", () => {
   for (const [nama, teks] of [["direktori.js", JS], ["direktori.html", HTML], ["direktori.css", CSS], ["src/direktori.js", baca("src/direktori.js")], ["fungsi_direktori.js", baca("public/fungsi_direktori.js")]]) {

@@ -1,0 +1,44 @@
+/* /direktori, gaya modul "rinci": disisipkan direktori.js (gayaModul) tepat sesudah direktori.css saat modulnya dimuat. Token warna dari inti/tema.css.
+   Hanya aturan yang tidak bertumpuk dengan aturan di direktori.css atau modul lain yang boleh tinggal di sini (urutan kaskade). */
+#akRingkas p{text-align:left;hyphens:manual;line-height:var(--lh-isi)}
+.ak-garis-k{--gw:var(--meti-oranye)}
+.ak-garis ol{margin:0;padding:0;list-style:none;display:grid}
+.ak-garis li:last-child{padding-bottom:0}
+.ak-garis li:last-child::after{display:none}
+.ak-garis li.kini::before{background:var(--gw);box-shadow:0 0 0 2px var(--gw),0 0 0 6px color-mix(in srgb,var(--gw) 20%,transparent)}
+.ak-garis li > div{display:grid;gap:3px;padding-left:16px;min-width:0}
+.ak-garis li.kini .ak-gthn{color:var(--on-brand);background:var(--gw)}
+.ak-klabel .q1{background:var(--data2)}
+#akKHal{border-top:0;padding-top:4px}
+.ak-tautan a:hover{border-color:var(--brand2);color:var(--brand2)}
+.ak-pk-tengah h2{margin:0;font-size:var(--t-h2);line-height:var(--lh-judul)}
+@media (max-width:700px) {.ak-dk-pk .ak-pojok{top:12px;right:56px}.ak-pk-tengah .ak-mps{grid-column:1/-1}
+}
+.ak-pk-foto .ak-foto.besar{border:2px solid oklch(100% 0 0 / .5)}
+.ak-dk-pk .ak-kp-pil:hover{background:oklch(100% 0 0 / .24);text-decoration:none}
+.ak-linimasa li.tanpa-th{grid-template-columns:minmax(0,1fr)}
+.ak-linimasa li.tanpa-th > b{display:none}
+
+/* N6 riwayat jabatan tokoh */
+.ak-riw{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.ak-riw-t{font-weight:700;font-variant-numeric:tabular-nums;color:var(--brand2,var(--data5));font-size:var(--t-tombol);text-align:right}
+.ak-riw-i{display:grid;gap:4px;min-width:0}
+.ak-skor div:first-child b{color:var(--ink)}
+.ak-riw>li::before{content:"";grid-column:2;grid-row:1;justify-self:center;width:9px;height:9px;margin-top:5px;border-radius:50%;background:var(--paper);border:2px solid var(--brand2,var(--data5));z-index:1}
+.ak-riw>li:first-child::before{background:var(--data2);border-color:var(--data2)}
+.ak-riw>li::after{content:"";position:absolute;left:calc(84px + 10px + 6px);top:0;bottom:0;width:2px;background:var(--line)}
+.ak-riw>li:first-child::after{top:12px}.ak-riw>li:last-child::after{bottom:calc(100% - 12px)}
+.ak-riw-t{grid-column:1;grid-row:1;font-size:var(--t-kecil);line-height:var(--lh-isi);white-space:nowrap}
+.ak-riw-i{grid-column:3;grid-row:1;gap:2px}
+.ak-riw-j{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+@media (max-width:560px) {.ak-riw>li::after{left:calc(64px + 8px + 6px)}
+}
+
+/* analisa keahlian di profil pakar: label kiri, pil kanan; pil bisa diklik untuk karya bukti */
+.ak-kh-baris{display:grid;grid-template-columns:150px 1fr;gap:10px;align-items:start;padding:8px 0;border-bottom:1px solid var(--line)}
+.ak-kh-baris:last-of-type{border-bottom:0}
+.ak-kh-lbl{font-size:var(--t-kecil);font-weight:700;color:var(--ink2);padding-top:5px}
+.ak-kh-tren{margin:0;font-size:var(--t-tombol);line-height:var(--lh-isi);color:var(--ink)}
+.ak-kh-bukti{margin-top:8px}
+@media (max-width:640px) {.ak-kh-baris{grid-template-columns:1fr;gap:4px}
+}

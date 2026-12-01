@@ -1,0 +1,259 @@
+/* /direktori, gaya modul "lembaga": disisipkan direktori.js (gayaModul) tepat sesudah direktori.css saat modulnya dimuat. Token warna dari inti/tema.css.
+   Hanya aturan yang tidak bertumpuk dengan aturan di direktori.css atau modul lain yang boleh tinggal di sini (urutan kaskade). */
+@media (min-width:1101px) {#akLC{grid-template-columns:none;grid-template-rows:repeat(2,auto);grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+}
+@media (max-width:700px) {.ak-ptpanel{max-height:46%;top:auto;bottom:70px}.ak-drawer{width:100%}
+}
+.ak-drawer .ak-bl2{grid-template-columns:minmax(0,1fr)}
+.ak-orggrid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.ak-lbpeta .ak-ptpanel{top:112px;max-height:calc(100% - 200px);background:color-mix(in srgb,var(--card) 94%,transparent);backdrop-filter:blur(10px)}
+@media (max-width:700px) {.ak-lbpeta .ak-pita{right:12px}.ak-lbpeta .ak-ptpanel{top:auto;bottom:70px;max-height:46%}
+}
+.ak-side.lipat{transform:translateX(calc(-100% - 20px))}#akSideJ span{font-size:var(--t-kecil);color:var(--ink2);font-family:inherit;font-weight:600}
+.ak-lbpeta .ak-ptpanel{left:auto;right:12px;top:60px}
+@media (max-width:700px) {.ak-side.lipat{transform:translateY(calc(100% + 20px))}.ak-side-buka{top:auto;bottom:12px}
+}
+#akSideMode{width:100%}
+
+.ak-grip{position:absolute;top:0;bottom:0;width:10px;cursor:col-resize;z-index:7;touch-action:none}
+#akGripSide{right:-5px}.ak-grip-kiri{left:-5px}
+.ak-drawer{container-type:inline-size}
+.ak-drawer .ak-bgrup{grid-template-columns:minmax(0,1fr)}
+.ak-drawer .ak-bgrup>.ak-bl2{border-left:0!important}
+@container (min-width:560px) {.ak-drawer .ak-bgrup{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.ak-ukd{position:relative}.ak-slbar i{display:block;height:8px;border-radius:3px}
+#akPtPulau{display:flex!important;flex-wrap:wrap}#akPtPulau button{flex:1 1 auto}.ak-snleg button[aria-pressed=false] span{text-decoration:line-through}
+.ak-drawer #akDrIsi{position:absolute;inset:0;overflow:auto;border-radius:inherit}
+.ak-drawer .ak-grip-kiri:hover::after{background:var(--brand2)}
+.ak-lbpeta .ak-ptlayer:has(.ak-kpop:not([hidden])){z-index:9}
+@media (max-width:700px) {.ak-lbpeta .ak-segmeng button svg{margin:0}
+}
+.ak-ptlayer{z-index:8}
+.ak-lbpeta .ak-segmeng{top:58px;left:372px}.ak-tw-u strong{font-size:var(--t-h1);font-weight:700;line-height:1;color:var(--on-brand)}
+/* peta lembaga: peta naik sampai batas kepala navy; pilihan sektor melayang di atas peta */
+.ak:has(> #akv-lembaga.ak-lbpeta:not([hidden])){position:relative;padding-top:0}
+.ak:has(> #akv-lembaga.ak-lbpeta:not([hidden])) > .ak-bpanel{position:absolute;z-index:8;top:12px;left:50%;transform:translateX(-50%);width:min(var(--maks),calc(100% - 24px));margin:0;box-shadow:0 8px 24px rgb(15 30 60 / .16)}
+.ak:has(> #akv-lembaga.ak-lbpeta:not([hidden])) > #akv-lembaga{margin-top:0}
+#akv-lembaga.ak-lbpeta .ak-pta > .ak-side{top:112px}
+#akv-lembaga.ak-lbpeta .ak-ptlayer{top:112px!important}
+#akv-lembaga.ak-lbpeta .ak-segmeng{top:158px!important}
+#akv-lembaga.ak-lbpeta .ak-ptpanel{top:160px!important}
+#akv-lembaga.ak-lbpeta .maplibregl-ctrl-top-right{top:100px}
+@media (max-width:700px) {.ak:has(> #akv-lembaga.ak-lbpeta:not([hidden])) > .ak-bpanel{position:static;transform:none;width:auto;margin:0 0 8px}#akv-lembaga.ak-lbpeta .ak-pta > .ak-side,#akv-lembaga.ak-lbpeta .ak-ptlayer,#akv-lembaga.ak-lbpeta .ak-segmeng,#akv-lembaga.ak-lbpeta .ak-ptpanel{top:auto}
+}
+.ak:has(> #akv-lembaga.ak-lbpeta:not([hidden])){margin-top:0}
+/* peta lembaga: panel kanan dihapus, legenda di bawah peta */
+#akv-lembaga .ak-ptpanel{display:none!important}
+.ak-legbawah i{width:18px;height:10px;border-radius:3px;display:inline-block;border:1px solid rgb(0 0 0 / .06)}
+.ak:has(> #akv-lembaga.ak-lbpeta:not([hidden])){margin-top:0!important}
+/* tab Lembaga mode peta: pilihan sektor tidak ditampilkan (permintaan pemilik); panel peta kembali ke atas */
+.ak:has(> #akv-lembaga.ak-lbpeta:not([hidden])) > .ak-bpanel{display:none!important}
+#akv-lembaga.ak-lbpeta .ak-pta > .ak-side{top:12px}
+#akv-lembaga.ak-lbpeta .ak-ptlayer{top:12px!important}
+#akv-lembaga.ak-lbpeta .ak-segmeng{top:58px!important}
+#akv-lembaga.ak-lbpeta .maplibregl-ctrl-top-right{top:0}
+
+/* G15 label wilayah di luar panel samping */
+.ak-side-label{position:absolute;z-index:7;top:12px;left:12px;display:flex;align-items:center;gap:8px;height:34px;padding:0 6px 0 14px;background:var(--brand);color:var(--on-brand);border-radius:999px;box-shadow:var(--shadow);cursor:default}
+.ak-sl-back,.ak-sl-lipat{all:unset;box-sizing:border-box;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:oklch(100% 0 0 / .16);color:var(--on-brand);cursor:pointer;flex:none}
+.ak-sl-back{margin-left:-8px}
+.ak-side-label.lipat .ak-sl-lipat svg{transform:rotate(180deg)}
+#akv-lembaga.ak-lbpeta .ak-pta > .ak-side,.ak-pta > .ak-side{top:54px}
+@media (max-width:700px) {.ak-side-label{top:auto;bottom:calc(46% + 8px)}.ak-pta > .ak-side{top:auto}.ak-side-label.lipat{bottom:12px}
+}
+.ak-side-h{padding-top:10px}
+
+/* G15 kartu ringkas tanpa celah tengah */
+.ak-orggrid{align-items:start!important}
+/* label wilayah di atas panel: kecil, tanpa jumlah lembaga */
+.ak-side-label{height:28px;gap:6px;padding:0 4px 0 11px}
+.ak-side-label #akSideN{display:none}
+.ak-sl-back,.ak-sl-lipat{width:20px;height:20px}
+.ak-pta .maplibregl-ctrl-bottom-right{margin-bottom:28px}
+
+.ak-sideleg{display:none!important}
+/* daftar lembaga di panel peta: judul kelompok per kategori */
+.ak-sdl-h{position:sticky;top:0;z-index:1;display:flex;align-items:center;gap:8px;margin:0;padding:10px 12px 6px;background:var(--card,var(--paper));font-size:var(--t-label);font-weight:700;letter-spacing:normal;text-transform:none;color:var(--ink2);border-bottom:1px solid var(--line)}.ak-sdl-h span{flex:1}.ak-sdl-h em{font-style:normal;font-size:var(--t-label);background:var(--surface);border-radius:999px;padding:1px 8px;letter-spacing:0}
+.ak-side-h > .ak-ptlayer .ak-kampus-pilih,.ak-side-h > .ak-ptlayer > div:not(:has(button[data-ly])){display:none!important}
+/* label wilayah di atas panel: versi kecil (permintaan pemilik) */
+.ak-side-label{height:24px!important;gap:5px!important;padding:0 3px 0 4px!important}
+.ak-sl-back,.ak-sl-lipat{width:18px!important;height:18px!important}
+.ak-side-label:not(:has(.ak-sl-back:not([hidden]))){padding-left:10px!important}
+/* bilah lapisan peta: selalu satu baris */
+.ak-ptlayer{display:flex!important;flex-wrap:nowrap!important;gap:6px!important;grid-template-columns:none!important;max-width:none!important;width:auto!important}
+@media (max-width:700px) {.ak-ptlayer{overflow-x:auto;scrollbar-width:none;max-width:calc(100vw - 24px)!important}
+}
+.ak-side-h .ak-ptlayer > button small{display:none}
+.ak-side-h .ak-ptlayer > button small{display:none!important}
+.ak-side-h .ak-ptlayer > button:focus-visible{outline:2px solid var(--brand2);outline-offset:1px}
+.ak-side-h .ak-ptlayer > button[data-ly][hidden]{display:none!important}
+.ak-ptaisi>#akPtKat .ak-kbtn{background:color-mix(in srgb,var(--card) 94%,transparent);box-shadow:var(--shadow)}
+.ak-ptaisi>#akPtKat .ak-kpop{top:calc(100% + 8px);bottom:auto;left:auto;right:0;width:min(360px,calc(100vw - 32px));z-index:60}
+.ak-side-h .ak-ptlayer > button[aria-pressed="true"] svg,.ak-side-h .ak-ptlayer > button[aria-pressed="true"] .ak-ikon{opacity:1;color:var(--data5)}
+.ak-side-h .ak-ptlayer > button:focus-visible{outline:2px solid var(--data5)!important;outline-offset:1px}
+.ak-ptaisi:has(#akPtKat) #akPtKat{margin-right:0!important}
+#akSnLeg.ak-snleg h4 .ak-panah{width:12px;height:12px;flex:none;transition:transform .15s}
+#akSnLeg.ak-snleg button b{font-size:var(--t-label);font-weight:600;color:var(--ink2)}
+
+/* N4 tip dan lembar sensor */
+.ak-tips{width:300px;max-width:300px;gap:6px}.ak-tips-h{display:flex;align-items:flex-start;gap:8px}
+.ak-tips-k{justify-self:start;color:var(--w0);background:color-mix(in srgb,var(--w0) 13%,var(--paper));font-weight:700}
+.ak-tips dl div{grid-template-columns:14px 62px 1fr}.ak-tips dl dd{margin:0;font-weight:600;font-size:var(--t-kecil);min-width:0;overflow-wrap:anywhere}
+.ak-tips-o{display:inline-flex;align-items:center;gap:5px}.ak-tips-s{display:inline-flex;align-items:center;gap:5px}
+.ak-tips-s i,.ak-tips-d{display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:4px}.ak-tips-s i.aktif,.ak-tips-d.aktif{background:var(--ok)}.ak-tips-s i.lama,.ak-tips-d.lama{background:var(--line-ctl)}#akTip .ak-tips .ak-tips-h b{font-size:var(--t-tombol);font-weight:700}#akTip .ak-tips dt{font-size:var(--t-label);font-weight:600}#akTip .ak-tips dl div{display:grid;grid-template-columns:14px 58px minmax(0,1fr);align-items:center;gap:7px}#akTip .ak-tips .ak-tips-k{font-size:var(--t-label);font-weight:700;padding:2px 9px}
+#akTip .ak-tips dd{justify-self:start;text-align:left;white-space:normal;min-width:0;overflow-wrap:anywhere}
+#akTip .ak-tips dl > div{grid-template-columns:16px 58px minmax(0,1fr)!important}
+
+/* pencarian di peta Lembaga: saran lembaga, kampus, sensor, wilayah */
+.ak-sr-w{position:relative}
+.ak-saran{position:absolute;z-index:20;left:0;right:0;top:calc(100% + 4px);max-height:min(360px,52vh);overflow-y:auto;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow-lg);padding:4px}
+.ak-sr-h{margin:6px 8px 2px;font-size:var(--t-label);font-weight:700;letter-spacing:normal;text-transform:none;color:var(--ink2)}
+.ak-saran [data-sr] b{font-size:var(--t-kecil);font-weight:700;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ak-saran [data-sr] small{font-size:var(--t-label);color:var(--ink2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.ak-saran [data-sr] .ak-lgo,.ak-saran [data-sr] .ak-lw{flex:none}
+.ak-sr-sn{flex:none;width:24px;height:24px;display:grid;place-items:center}
+.ak-sr-kosong{margin:0;padding:10px;font-size:var(--t-kecil);color:var(--ink2)}
+.ak-sr-popw .maplibregl-popup-content{padding:6px 8px;border-radius:12px;box-shadow:var(--shadow-lg)}
+.ak-sr-pop{display:flex;align-items:center;gap:8px;max-width:260px;cursor:pointer}
+@media (max-width:700px) {.ak-saran{max-height:200px}
+}
+.ak-ptaisi>#akPtCari input{background:color-mix(in srgb,var(--card) 94%,transparent);box-shadow:var(--shadow)}
+@media (max-width:700px) {.ak-ptaisi>#akPtCari{top:12px;left:12px;right:12px}
+}
+
+/* kisi chip lapisan peta: lebar sama, tepi ke tepi, membungkus */
+.ak-kchips{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:6px;margin:0 0 10px}
+.ak-kchips button span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:left}
+.ak-kchips button small{color:var(--ink2);font-weight:600}
+.ak-kchips .ak-kdot{width:9px;height:9px;border-radius:50%;flex:none}
+
+/* peta: kisi chip melayang di dalam kanvas, kolom sama lebar */
+.ak-ptaisi > .ak-kchips{position:absolute;z-index:8;top:60px;left:492px;right:56px;margin:0;display:flex;flex-wrap:nowrap;gap:5px;pointer-events:none}.ak-kchips button[data-kl] .ak-panah{width:12px;height:12px;flex:none;fill:none;stroke:currentColor;stroke-width:2}
+.ak-kmenu{position:absolute;z-index:20;top:104px;right:56px;width:min(300px,calc(100% - 24px));max-height:60%;overflow:auto;display:grid;gap:4px;padding:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow-lg)}.ak-kmenu[hidden]{display:none}.ak-kmenu button span{flex:1}.ak-kmenu .ak-kdot{width:9px;height:9px;border-radius:50%;flex:none}
+.ak-kmenu button[aria-pressed="true"]::after{content:"\2713";font-weight:700;color:var(--accent)}
+.ak-kchips button small{background:var(--surface);border-radius:999px;padding:0 6px;font-size:var(--t-label);line-height:16px}
+.ak-kchips button[aria-pressed="true"] small{background:var(--brand);color:var(--on-brand)}
+@media (max-width:700px) {.ak-ptaisi > .ak-kchips{left:12px;right:12px;top:58px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding:2px 0 6px;pointer-events:auto}.ak-ptaisi > .ak-kchips button{flex:0 0 auto}.ak-kmenu{top:100px;right:12px;left:12px;width:auto}
+#akv-lembaga.ak-lbpeta .ak-pta > .ak-side{top:auto;bottom:0;height:46%}#akv-lembaga.ak-lbpeta .ak-side-label{top:106px}
+}
+/* panel kiri: kotak lapisan kosong disembunyikan; daftar provinsi */
+.ak-ptlayer:not(:has(> button:not([hidden]))){display:none!important}
+.ak-sdp-p{display:inline-flex;align-items:center;gap:5px;padding:2px 8px;border:1px solid var(--line);border-radius:999px;background:var(--card);font-size:var(--t-label);line-height:16px;color:var(--ink2);white-space:nowrap}
+.ak-sdp-p-n{color:var(--ink);font-weight:700;cursor:help}
+.ak-sdp-p i{width:7px;height:7px;border-radius:50%;flex:none}
+.ak-tipw2{gap:10px}
+.ak-tw-h{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:8px}.ak-tw-l{font-size:var(--t-label);font-weight:700;color:var(--brand2)}
+.ak-tw-u{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px}
+.ak-tw-r{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:7px;padding:3px 0}.ak-tw-r em{font-style:normal;font-size:var(--t-label);font-weight:700;color:var(--ink2);background:var(--surface);border-radius:99px;padding:1px 7px;white-space:nowrap}
+
+.ak-dr-g{position:relative;height:18px;cursor:grab}
+.ak-dr-g .jm-geser-reset{position:absolute;right:8px;top:-2px;margin:0}
+.ak-pta > .ak-side.jm-geser{max-height:calc(100% - 24px)}
+
+/* panel provinsi: satu baris padat ~56px, deret ikon kategori tanpa bingkai, total besar di kanan sejajar nama */
+#akPita .ak-side-h{padding:0;gap:0;border:0}
+
+/* panel provinsi sebagai tabel berkolom: header ikon lengket, kolom provinsi lengket di 375 */
+#akv-lembaga.ak-lbpeta .ak-pta > .ak-side{width:460px}
+.ak-side-t:has(.ak-sdtab){padding:0;overflow:auto}
+.ak-sdtab{width:100%;border-collapse:separate;border-spacing:0;font-size:var(--t-tombol);font-variant-numeric:tabular-nums}
+.ak-sdtab thead th{position:sticky;top:0;z-index:3;padding:0;background:var(--brand);color:var(--on-brand);text-align:center;border-bottom:2px solid var(--meti-lime)}
+.ak-sdtab thead button:focus-visible{outline:2px solid var(--on-brand);outline-offset:-3px}
+.ak-sdtab thead .ak-ikon,.ak-sdtab thead svg{width:17px;height:17px}
+.ak-sdtab thead th[aria-sort="ascending"] button::after{content:"\25B2";font-size:var(--t-th);position:absolute;margin-top:28px;transform:scale(.6)}
+.ak-sdtab thead th[aria-sort="descending"] button::after{content:"\25BC";font-size:var(--t-th);position:absolute;margin-top:28px;transform:scale(.6)}
+.ak-sdtab thead th:first-child{text-align:left;min-width:132px}.ak-sdtab thead th:first-child button{justify-items:start;padding-left:12px}
+.ak-sdtab tbody th,.ak-sdtab tbody td{height:48px;padding:0 4px;border-bottom:1px solid var(--line);text-align:center;background:var(--card)}
+.ak-sdtab tbody th{text-align:left;padding-left:12px;font-weight:700;position:sticky;left:0;z-index:1}
+.ak-sdtab thead th:first-child{position:sticky;left:0;z-index:4}
+.ak-sdtab-n{display:flex;align-items:center;gap:8px;min-width:0}
+.ak-sdtab .ak-lw{width:24px;height:24px;flex:none;object-fit:contain}
+.ak-sdtab-0{color:var(--line-ctl)}.ak-sdtab-t{font-weight:700;color:var(--ink)}
+.ak-sdtab tbody tr{cursor:pointer}.ak-sdtab tbody tr:hover th,.ak-sdtab tbody tr:hover td,.ak-sdtab tbody tr:focus-visible th,.ak-sdtab tbody tr:focus-visible td{background:var(--surface)}
+@media (max-width:700px) {.ak-sdtab{min-width:520px}
+}
+.ak-sdtab tbody th{color:var(--ink);font-size:var(--t-tombol);letter-spacing:0;text-transform:none}
+.ak-sdtab tbody td{font-size:var(--t-tombol)}
+.ak-ptaisi > .ak-kchips button small{padding:0 5px}
+/* baris kontrol lapisan di atas tabel provinsi: penuh lebar, tanpa ruang kosong */
+#akPita .ak-side-h{padding:8px 10px 0}
+#akPita .ak-side-h .ak-ptlayer{width:100%!important;max-width:none!important;box-sizing:border-box;display:grid!important;grid-auto-flow:column!important;grid-auto-columns:minmax(0,1fr)!important}
+#akPita .ak-side-h .ak-ptlayer > button{width:100%!important;min-width:0}
+#akPita .ak-side-h:not(:has(.ak-ptlayer > button:not([hidden]))){padding:0}
+
+/* peta selebar layar; kontrol dan panel rata ke tepi konten */
+.ak-lbpeta .ak-pta,.ak-pta.ak-ptaisi{width:100vw;margin-left:calc(50% - 50vw);border-radius:0;border-inline:0}
+.ak-lbpeta .ak-pita{left:var(--tepi)}
+.ak-lbpeta .ak-drawer,.ak-lbpeta .ak-ptpanel{right:var(--tepi)}
+.ak-lbpeta .ak-ptlayer{right:calc(var(--tepi) + 44px)}
+@media (max-width:700px) {.ak-lbpeta .ak-drawer{right:0}
+}
+/* legenda ikon kolom tabel provinsi (pemilik 8 Nov 2026) */
+.ak-sdleg{display:flex;flex-wrap:wrap;gap:6px 14px;padding:10px 12px;background:var(--surface);border-bottom:1px solid var(--line);font:600 var(--t-label)/1.3 var(--font);color:var(--ink2)}
+.ak-sdleg span{display:inline-flex;align-items:center;gap:6px}
+
+/* peta organisasi: satu panel kontrol (cari + chip kategori berikon) dan kepala panel provinsi sebagai pegangan geser (tiru Posko: .box + .cari + .seg.penuh) */
+.ak-ptaisi > .ak-kontrol{position:absolute;z-index:9;top:12px;left:492px;right:56px;display:grid;gap:0;padding:0;background:color-mix(in srgb,var(--card) 96%,transparent);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-lg);overflow:visible;font-family:var(--font)}
+.ak-kontrol-h{display:flex;align-items:center;gap:8px;min-height:36px;padding:6px 8px 6px 12px;border-bottom:1px solid var(--line);border-radius:15px 15px 0 0;color:var(--ink);user-select:none}
+.ak-kontrol-h .jm-geser-grip,.ak-side-label .jm-geser-grip{margin:0}
+.ak-kontrol > .jm-geser-sudut{display:none}
+.ak-kontrol-i{display:grid;gap:10px;padding:10px 12px 12px}
+.ak-kontrol .ak-sr-w{position:relative}
+.ak-kontrol .ak-cari{display:block;position:relative}
+.ak-kontrol .ak-cari svg{position:absolute;left:14px;top:50%;width:18px;height:18px;margin-top:-9px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;pointer-events:none}
+.ak-kontrol .ak-cari input{width:100%;box-sizing:border-box;min-height:42px;padding:0 14px 0 42px;font:inherit;font-size:var(--t-tombol);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;box-shadow:none}
+.ak-kontrol .ak-cari input:focus-visible{outline:2px solid var(--brand2);outline-offset:1px}
+.ak-kontrol .ak-kchips{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:4px;margin:0;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
+.ak-kontrol .ak-kchips button:hover{background:var(--card)}
+.ak-kontrol .ak-kchips button:focus-visible,.ak-kontrol .ak-kmenu button:focus-visible{outline:2px solid var(--brand2);outline-offset:1px}
+.ak-kontrol .ak-kchips button .ak-ikon{grid-area:i;width:18px;height:18px}
+.ak-kontrol .ak-kchips button span{grid-area:l;max-width:100%;overflow:hidden;text-overflow:ellipsis;line-height:1.2}
+.ak-kontrol .ak-kchips button small{grid-area:n;padding:0;font-size:var(--t-label);font-weight:700;line-height:1.2;color:var(--ink2);background:none}
+.ak-kontrol .ak-kchips button[aria-pressed="true"]{background:var(--brand);color:var(--on-brand)}
+.ak-kontrol .ak-kchips button[aria-pressed="true"] .ak-ikon{stroke:var(--on-brand)}
+.ak-kontrol .ak-kchips button[aria-pressed="true"] small{background:none;color:var(--on-brand);opacity:.85}
+.ak-kontrol .ak-kchips button[data-kl]{position:relative}.ak-kontrol .ak-kchips button[data-kl] .ak-panah{position:absolute;right:8px;top:50%;margin-top:-6px;width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:2.4}
+.ak-kontrol .ak-kchips button[data-kl][aria-expanded="true"] .ak-panah{transform:rotate(180deg)}
+.ak-kontrol .ak-kmenu{position:static;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:4px;width:auto;max-height:none;margin:0;padding:6px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:none}
+.ak-kontrol .ak-kmenu[hidden]{display:none}
+.ak-kontrol .ak-kmenu button{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 10px}
+.ak-kontrol .ak-kmenu button .ak-ikon{width:16px;height:16px;flex:none}
+.ak-kontrol .ak-kmenu button small{margin-left:auto;color:var(--ink2);font-size:var(--t-label)}
+.ak-kontrol .ak-kmenu button[aria-pressed="true"] .ak-ikon{stroke:var(--brand)}
+.ak-kontrol .ak-saran{z-index:30}
+
+/* kepala panel provinsi: judul + ikon pegangan + lipat + reset dalam satu baris, seluruhnya bisa diseret */
+#akPita > .ak-side-label{position:static;display:flex;align-items:center;gap:8px;flex:none;height:auto!important;min-height:44px;padding:6px 10px!important;border-radius:15px 15px 0 0;background:var(--brand);color:var(--on-brand);box-shadow:none;user-select:none}
+#akPita > .ak-side-label .jm-geser-grip{color:var(--on-brand);opacity:.85}
+#akPita > .ak-side-label #akSideJ{flex:1;min-width:0;font-size:var(--t-tombol)!important;font-weight:700!important;line-height:1.2!important;color:var(--on-brand);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#akPita > .ak-side-label #akSideN{display:inline!important;flex:none;padding:0 8px;font-size:var(--t-label);line-height:20px;color:var(--on-brand);background:color-mix(in srgb,var(--on-brand) 20%,transparent);border-radius:999px;white-space:nowrap}
+#akPita > .ak-side-label .ak-sl-back,#akPita > .ak-side-label .ak-sl-lipat,#akPita > .ak-side-label .jm-geser-reset{width:30px!important;height:30px!important;margin:0;border-radius:50%;background:color-mix(in srgb,var(--on-brand) 18%,transparent);color:var(--on-brand);flex:none}
+#akPita > .ak-side-label .ak-sl-back[hidden]{display:none!important}
+#akPita > .ak-side-label .ak-sl-back:hover,#akPita > .ak-side-label .ak-sl-lipat:hover,#akPita > .ak-side-label .jm-geser-reset:hover{background:color-mix(in srgb,var(--on-brand) 30%,transparent)}
+#akPita > .ak-side-label .ak-sl-back svg,#akPita > .ak-side-label .ak-sl-lipat svg{width:16px!important;height:16px!important}
+#akPita > .ak-side-label .ak-sl-lipat svg{transition:transform .2s}
+#akPita > .ak-side-label.lipat .ak-sl-lipat svg{transform:rotate(180deg)}
+#akPita > .ak-side-label :is(button):focus-visible{outline:2px solid var(--on-brand);outline-offset:1px}
+.ak-pta > .ak-side.lipat{transform:none;height:auto!important;border-radius:16px}
+.ak-pta > .ak-side.lipat > :not(.ak-side-label){display:none!important}
+.ak-pta > .ak-side.lipat > .ak-side-label{border-radius:15px}
+@media (min-width:701px) {#akv-lembaga .ak-pta > #akPita.ak-side{top:12px}.ak-pta > .ak-side.lipat{bottom:auto!important;max-height:none!important}
+}
+@media (max-width:700px) {
+.ak-ptaisi > .ak-kontrol{top:auto;left:0;right:0;bottom:0;border-radius:20px 20px 0 0;border-inline:0;border-bottom:0;max-height:60%;overflow:auto}
+.ak-kontrol-h{min-height:40px;border-radius:19px 19px 0 0}
+.ak-kontrol .ak-kchips{display:flex;overflow-x:auto;scrollbar-width:none}
+.ak-kontrol .ak-kchips button{flex:0 0 108px;min-height:48px}
+.ak-kontrol .ak-cari input{min-height:44px}
+.ak-kontrol .ak-kmenu{grid-template-columns:1fr 1fr}
+#akv-lembaga .ak-pta > #akPita.ak-side{left:0;right:0;width:auto;bottom:176px;height:38%;border-radius:20px}
+#akv-lembaga .ak-pta > #akPita.ak-side.lipat{height:auto!important;bottom:176px}
+#akPita > .ak-side-label{border-radius:19px 19px 0 0}
+#akPita > .ak-side-label .ak-sl-back,#akPita > .ak-side-label .ak-sl-lipat{width:40px!important;height:40px!important}
+}
+.ak-sdleg{justify-content:center;text-align:center}
+/* tabel provinsi lebih rapat (pemilik 8 Nov 2026) */
+.ak-sdtab tbody th,.ak-sdtab tbody td{height:36px;padding-block:0}
+.ak-sdtab tbody th .ak-sdtab-n{gap:8px}
+.ak-sdtab tbody th img{width:20px;height:20px}

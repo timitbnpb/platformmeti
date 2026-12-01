@@ -1,11 +1,19 @@
 /* /masuk, /aktivasi, /ganti-sandi (JM-B06). Satu skrip, cabang menurut <body data-halaman>. */
-import { t, gantiBahasa, bahasa } from "/i18n.js";
+import { t, gantiBahasa, bahasa, mulaiBahasa } from "/i18n.js";
 import { SOSMED, sosmedHtml } from "/inti/sosmed.js";
 import { api, galatTeks, amanKe, pesanHtml, nanti, esc } from "/inti/umum.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
-import { mulaiHalaman } from "/inti/kepala.js";
+import "/inti/mata_sandi.js";
+import "/inti/galat_gambar.js";
+import "/inti/sejajar.js";
 
-const saya = await mulaiHalaman();
+/* Halaman akun tidak menggambar kepala situs, jadi inti/kepala.js (dan 20-an modul navigasi, cari, dan akun yang ikut terimpor)
+   tidak dimuat. Empat baris di bawah setara cabang fokusAkun di mulaiHalaman(): sesi, bahasa, lalu kerangka situs dilepas.
+   Kalau cabang itu berubah di inti/kepala.js, samakan di sini (dijaga tests/muat-malas.test.mjs). */
+const saya = await api("/api/saya").catch(() => ({ masuk: false, galat: true }));
+await mulaiBahasa(saya.bahasa);
+document.documentElement.classList.add("jm-fokus-akun");
+for (const id of ["kepala", "kaki", "pita", "subnav"]) document.getElementById(id)?.remove();
 const halaman = document.body.dataset.halaman;
 const params = new URLSearchParams(location.search);
 const ke = params.get("ke") ? amanKe(params.get("ke")) : "/saya"; // tanpa tujuan: halaman pertama setelah masuk = METI untuk saya

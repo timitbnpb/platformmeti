@@ -13,7 +13,7 @@ const id = JSON.parse(readFileSync(join(PUB, "i18n/id.json"), "utf8"));
 const en = JSON.parse(readFileSync(join(PUB, "i18n/en.json"), "utf8"));
 
 // Berkas warisan port direktori (milik agent direktori): boleh berisi teks tertanam sampai diporting ke kamus.
-const WARISAN = (f) => f.startsWith("vendor/") || f === "inti/maplibre.js" || /^(fungsi_)?direktori[._]/.test(f);
+const WARISAN = (f) => f.startsWith("vendor/") || f === "inti/maplibre.js" || /^(fungsi_)?direktori[._\/]/.test(f);
 const jsBaru = semua.filter((f) => f.endsWith(".js") && !WARISAN(f));
 
 test("kunci id.json sama dengan en.json, tanpa nilai kosong", () => {

@@ -1,0 +1,39 @@
+/* /direktori, gaya modul "tokoh": disisipkan direktori.js (gayaModul) tepat sesudah direktori.css saat modulnya dimuat. Token warna dari inti/tema.css.
+   Hanya aturan yang tidak bertumpuk dengan aturan di direktori.css atau modul lain yang boleh tinggal di sini (urutan kaskade). */
+
+/* ===== profil orang (jm-pk, jm-prof): satu wadah, dua kolom, bagian bertanda tanpa kotak ===== */
+.jm-pk-atas{display:flex;gap:16px;align-items:flex-start}
+.jm-gelar{font-weight:400;font-size:var(--t-body);opacity:.8}
+.jm-pk-j{margin:0;font-weight:600}
+.jm-pk-org{display:inline-flex;align-items:center;gap:8px;justify-self:start;max-width:100%;padding:3px 12px 3px 4px;border:1px solid color-mix(in srgb,var(--on-brand) 35%,transparent);border-radius:999px;background:color-mix(in srgb,var(--on-brand) 12%,transparent);color:var(--on-brand);font:inherit;font-size:var(--t-kecil)}
+button.jm-pk-org{cursor:pointer}
+.jm-prof{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:0 32px;align-items:start}
+.jm-pb{padding:18px 0;border-top:1px solid var(--line)}
+.jm-pu>.jm-pb:first-child,.jm-ps>.jm-pb:first-child{border-top:0;padding-top:4px}
+.jm-pb h3{margin:0 0 10px;font-size:var(--t-label);font-weight:700;text-transform:none;letter-spacing:normal;color:var(--ink)}
+.jm-ring{margin:0;line-height:1.65}
+.jm-lini{list-style:none;margin:0;padding:0;display:grid;gap:14px}
+.jm-lini li{display:grid;grid-template-columns:92px minmax(0,1fr) auto;gap:12px;align-items:start}
+.jm-lini li.tanpa{grid-template-columns:minmax(0,1fr) auto}
+.jm-th{font-variant-numeric:tabular-nums;color:var(--ink);font-weight:600;font-size:var(--t-kecil);padding-top:2px}
+.jm-lj{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.jm-lini .ak-riw-l{display:flex;align-items:center;gap:8px;margin-top:4px}
+.jm-orgl,.jm-brt{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.jm-org{display:flex;align-items:center;gap:10px;width:100%;padding:6px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.jm-org small,.jm-brt small{display:block;color:var(--ink)}
+.jm-brt small{opacity:.75}
+.jm-brt li{display:grid;gap:2px}
+.jm-rekan{margin:0}
+.jm-sumb{margin:0}
+@media (max-width:900px) {.jm-prof{grid-template-columns:minmax(0,1fr)}.jm-ps>.jm-pb:first-child{border-top:1px solid var(--line);padding-top:18px}
+}
+@media (max-width:700px) {.jm-pk-atas{flex-direction:column}.jm-lini li{grid-template-columns:minmax(0,1fr) auto}.jm-th{grid-column:1/-1}.jm-lini li.tanpa .jm-th{display:none}
+}
+.jm-pk-org .ak-lgo img{width:100%;height:100%;object-fit:contain}
+@media (max-width:700px) {.jm-pk-atas{flex-direction:column;align-items:stretch}.jm-pk-foto{justify-self:start}
+}
+@media (max-width:700px) {.jm-lini li,.jm-lini li.tanpa{display:flex;flex-wrap:wrap;gap:4px 12px}.jm-lini li>div{flex:1 1 0;min-width:0}.jm-lini .jm-th{flex:0 0 100%}
+}
+
+/* tombol klaim/perbaiki profil di kepala panel orang */
+.jm-rv-aksi{margin-top:8px;align-self:flex-start}

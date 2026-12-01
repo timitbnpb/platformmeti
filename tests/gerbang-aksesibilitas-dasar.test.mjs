@@ -2,7 +2,7 @@
    tautan "Lewati ke isi" di kepala situs, dan lembar direktori memakai <dialog> bawaan. */
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 
 const baca = (p) => readFileSync(new URL("../" + p, import.meta.url), "utf8");
 
@@ -30,7 +30,8 @@ test("kepala situs punya tautan Lewati ke isi dengan teks di tiga bahasa", () =>
 });
 
 test("lembar direktori memakai <dialog> + showModal, tanpa role/aria-modal dan tanpa kunci gulir di body", () => {
-  const html = baca("public/direktori.html"), js = baca("public/direktori.js");
+  // inti + modul malas public/direktori/*.js (lembar dan laci dibangun di modul)
+  const html = baca("public/direktori.html"), js = [baca("public/direktori.js"), ...readdirSync(new URL("../public/direktori", import.meta.url)).filter((f) => f.endsWith(".js")).sort().map((f) => baca("public/direktori/" + f))].join("\n");
   for (const id of ["akLembar", "akSheet"]) assert.match(html, new RegExp(`<dialog id="${id}"[^>]*aria-labelledby=`));
   assert.doesNotMatch(html, /aria-modal|role="dialog"/);
   assert.match(js, /\.showModal\(\)/);

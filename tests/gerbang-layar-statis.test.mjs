@@ -23,7 +23,7 @@ test("tanpa style=, onclick= (atribut on*), dan <script> tanpa src di HTML", () 
 });
 
 test("JS layar baru tanpa style= dan onclick= dalam string HTML", () => {
-  const warisan = (f) => f.startsWith("vendor/") || f === "inti/maplibre.js" || /^(fungsi_)?direktori[._]/.test(f);
+  const warisan = (f) => f.startsWith("vendor/") || f === "inti/maplibre.js" || /^(fungsi_)?direktori[._\/]/.test(f);
   for (const f of semua.filter((x) => x.endsWith(".js") && !warisan(x))) {
     const s = baca(f);
     assert.doesNotMatch(s, /\sstyle\s*=\s*["'\\]/, `${f}: style=`);
@@ -52,19 +52,19 @@ test("halaman terkunci noindex + referrer; robots.txt menutup rute terkunci", ()
 });
 
 test("tanpa hex di CSS selain tema.css, tanpa :focus polos, tanpa em dash dan titik tengah", () => {
-  for (const f of semua.filter((x) => x.endsWith(".css") && x !== "inti/tema.css" && !/^(fungsi_)?direktori[._]/.test(x) && !x.startsWith("vendor/"))) {
+  for (const f of semua.filter((x) => x.endsWith(".css") && x !== "inti/tema.css" && !/^(fungsi_)?direktori[._\/]/.test(x) && !x.startsWith("vendor/"))) {
     const s = baca(f);
     assert.doesNotMatch(s.replace(/url\([^)]*\)/g, ""), /#[0-9a-fA-F]{3,8}\b/, `${f}: hex`);
     assert.doesNotMatch(s, /:focus(?!-)/, `${f}: :focus`);
   }
-  for (const f of semua.filter((x) => /\.(html|js|json|css)$/.test(x) && !/^(fungsi_)?direktori[._]/.test(x) && !x.startsWith("vendor/") && x !== "inti/maplibre.js")) {
+  for (const f of semua.filter((x) => /\.(html|js|json|css)$/.test(x) && !/^(fungsi_)?direktori[._\/]/.test(x) && !x.startsWith("vendor/") && x !== "inti/maplibre.js")) {
     assert.doesNotMatch(baca(f), /[\u2014\u00b7]/, `${f}: em dash atau titik tengah`);
   }
 });
 
 test("tiap var(--x) di CSS layar baru terdefinisi di tema.css atau lokal", () => {
   const tema = baca("inti/tema.css");
-  for (const f of semua.filter((x) => x.endsWith(".css") && x !== "inti/tema.css" && !/^(fungsi_)?direktori[._]/.test(x) && !x.startsWith("vendor/"))) {
+  for (const f of semua.filter((x) => x.endsWith(".css") && x !== "inti/tema.css" && !/^(fungsi_)?direktori[._\/]/.test(x) && !x.startsWith("vendor/"))) {
     const lokal = baca(f);
     for (const m of lokal.matchAll(/var\((--[\w-]+)/g)) assert.ok(tema.includes(m[1] + ":") || lokal.includes(m[1] + ":"), `${f}: ${m[1]} tak terdefinisi`);
   }

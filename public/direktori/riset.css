@@ -1,0 +1,171 @@
+/* /direktori, gaya modul "riset": disisipkan direktori.js (gayaModul) tepat sesudah direktori.css saat modulnya dimuat. Token warna dari inti/tema.css.
+   Hanya aturan yang tidak bertumpuk dengan aturan di direktori.css atau modul lain yang boleh tinggal di sini (urutan kaskade). */
+.ak-ublg{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:8px}
+.ak-tipw-j{display:flex;align-items:center;gap:8px}.ak-tipw-j span{font-size:var(--t-tombol);font-weight:700;color:var(--ink)}
+.ak-ket-t{display:-webkit-box;-webkit-line-clamp:var(--n,3);-webkit-box-orient:vertical;overflow:hidden;cursor:pointer;margin:0;font-size:var(--t-tombol);color:var(--ink2)}
+.ak-ket-t.terbuka{-webkit-line-clamp:unset}
+
+/* G26 kejadian besar: kartu seragam 4 kolom */
+.ak-kjgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:1100px) {.ak-kjgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:600px) {.ak-kjgrid{grid-template-columns:minmax(0,1fr)}
+}
+.ak-kjk2{display:flex;flex-direction:column;gap:10px;padding:16px;background:var(--card);border:1px solid var(--line);border-radius:16px;cursor:pointer;min-width:0;min-height:176px}
+.ak-kjk2:hover{box-shadow:var(--shadow);border-color:var(--brand2)}
+.ak-kj2-a{display:flex;align-items:center;gap:8px}
+.ak-kj2-ik{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:var(--w0);flex:none}
+.ak-kj2-j{background:color-mix(in srgb,var(--w0) 14%,var(--paper))!important;color:var(--ink)!important}
+.ak-kj2-tgl{margin-left:auto;font-size:var(--t-label);color:var(--ink2);white-space:nowrap}
+.ak-kjk2 h3{margin:0;font-family:inherit;font-size:var(--t-h3);line-height:var(--lh-rapat);font-weight:700;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-transform:none;letter-spacing:0}
+.ak-kj2-l{margin:0;display:flex;align-items:center;gap:6px;font-size:var(--t-kecil);color:var(--ink2);min-width:0}
+.ak-kj2-u{margin-top:auto;display:flex;gap:8px}.ak-kj2-u span{font-size:var(--t-label);color:var(--ink2)}
+.ak-kj2-u .nol{opacity:.45}
+
+/* G29 lembar riset */
+.ak-rpen{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:6px 16px}
+.ak-ubl2{display:flex;align-items:center;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:12px;min-width:0}
+.ak-ubl2>span:last-child{display:grid;min-width:0}
+
+/* G30 baris karya riset ringkas */
+.ak-rr2{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:14px;align-items:start;padding:14px 8px;border-bottom:1px solid var(--line);cursor:pointer;list-style:none}
+.ak-rr2:hover{background:var(--surface)}
+.ak-rr2-ik{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:color-mix(in srgb,var(--w0) 14%,var(--paper));color:var(--w0)}
+.ak-rr2-m{min-width:0;display:grid;gap:5px}
+.ak-rr2-j{font-size:var(--t-body);line-height:var(--lh-rapat);font-weight:700;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ak-rr2-meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px;font-size:var(--t-kecil);color:var(--ink2)}
+.ak-rr2-pk{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;vertical-align:middle}.ak-rr2-pk:hover b{color:var(--brand2);text-decoration:underline}
+.ak-rr2-k{display:grid;justify-items:center;padding:4px 10px;border-radius:10px;background:var(--surface);min-width:62px}
+.ak-rlist{padding:0;margin:0}
+/* jejak kejadian */
+.ak-jj-dmp{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px}
+.ak-jj-dmp a:hover{border-color:var(--brand2)}.ak-jj-dmp span{font-size:var(--t-kecil);color:var(--line-ctl)}
+.ak-jj-ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:var(--t-body);line-height:var(--lh-isi);text-align:left}
+.ak-jj-pls{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.ak-jj-pl{border:1px solid var(--line);border-top:4px solid var(--w0,var(--line-ctl));border-radius:10px;padding:10px 12px}
+.ak-jj-pl.ok{--w0:var(--ok)}.ak-jj-pl.kr{--w0:var(--bad)}.ak-jj-pl.st{--w0:var(--data5)}
+.ak-jj-pl h4{margin:0 0 8px;font-size:var(--t-body);display:flex;align-items:center;gap:6px}
+.ak-jj-pl ol{margin:0;padding-left:18px;display:grid;gap:6px;font-size:var(--t-tombol);line-height:var(--lh-isi);text-align:left}
+.ak-jj-dmp a{align-content:start}.ak-jj-dmp b{order:0}.ak-jj-dmp small{order:1}.ak-jj-dmp span{order:2;line-height:var(--lh-rapat);margin-top:2px}
+.ak-jj-dmp a b+small{display:inline}
+.ak-linimasa.ak-jj-kr li{grid-template-columns:128px minmax(0,1fr)}
+.ak-linimasa.ak-jj-kr li span{text-align:left}
+.ak-jj-v{display:flex;align-items:baseline;gap:5px;flex-wrap:wrap;font-weight:inherit}
+.ak-jj-dmp em{font-style:normal;font-size:var(--t-label);line-height:var(--lh-rapat);color:var(--line-ctl)}
+.ak-jj-pls{grid-template-columns:minmax(0,1fr)!important}
+.ak-jj-rs{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.ak-jj-rsk{display:flex;justify-content:space-between;gap:12px;align-items:baseline}.ak-jj-rsk a{color:var(--data1);text-decoration:none}.ak-jj-rsk a:hover{color:var(--brand2)}
+.ak-jj-rs p{margin:0;font-size:var(--t-tombol);line-height:var(--lh-isi);text-align:left;color:var(--ink)}
+/* temuan riset per pilar: empat kolom di layar lebar, satu kolom di ponsel */
+.ak-pilar-g{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.ak-pilar h4{display:flex;align-items:center;gap:6px;margin:0 0 6px;font-size:var(--t-tombol);color:var(--w0)}
+
+/* tab Riset: kartu topik memuat empat angka (karya, pakar, berita, proyek) dan tautan program */
+.ak-kj2-u{flex-wrap:wrap}.ak-kj2-u>div.nol{opacity:.55}
+.ak-kj2-p{display:inline-flex;align-items:center;gap:6px;align-self:flex-start;font-size:var(--t-label);font-weight:600;color:var(--accent);text-decoration:none}.ak-kj2-p:hover{text-decoration:underline}
+.ak-kj2-a{flex-wrap:wrap}.ak-kj2-j{flex:none;max-width:100%;white-space:nowrap}
+/* tab Riset: chip sektor mengalir ke bawah ujung ke ujung (bukan satu baris tergulir); sumber tiga kolom sama lebar */
+#akRR,#akKjC{display:flex;flex-wrap:wrap;overflow:visible;grid-auto-flow:row}
+#akRR button,#akKjC button{flex:1 1 auto}
+#akRS{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;overflow:visible}
+@media (max-width:600px) {#akRS button{white-space:normal;flex-direction:column;gap:2px;min-height:44px;padding:4px 6px;line-height:1.15;text-align:center}
+}
+
+/* Riset daerah sebagai exhibit: saring satu blok rapi, grafik kecil, daftar dengan kotak kutipan */
+.ak-rex{overflow:hidden}
+.ak-rsar-a{display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,260px) auto;gap:10px;align-items:center}
+.ak-rsar-a #akRK{grid-column:2}
+#akRS{width:auto;border:0;background:var(--surface);box-shadow:none}#akRS button[aria-pressed="true"]{box-shadow:none}
+.ak-rex .ak-rsar .ak-chip,#akRR{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;overflow:visible;padding-top:12px}
+#akRR button{flex:none;justify-content:center;min-width:0}
+.ak-rg-kp ol{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.ak-rg-kp li span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--t-label);color:var(--ink)}
+.ak-rg-kp li b{font-size:var(--t-label);padding:0 8px;border-radius:999px;background:var(--surface);color:var(--ink);font-variant-numeric:tabular-nums}
+.ak-rurut{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:12px;font-size:var(--t-label);font-weight:700;color:var(--ink2)}
+#akRU{width:auto;border:0;background:var(--surface);box-shadow:none}
+.ak-rr2-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.ak-rr2-af{display:flex;align-items:center;gap:6px;margin-top:4px;color:var(--ink2)}
+.ak-rr2-k{display:grid;justify-items:center;min-width:64px;padding:6px 10px;border-radius:10px;background:var(--surface);border:1px solid var(--line)}
+@media (max-width:900px) {.ak-rsar-a{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.ak-rsar-a #akRK{grid-column:auto}#akRS{width:100%}
+}
+@media (max-width:600px) {.ak-rsar-a{grid-template-columns:minmax(0,1fr)}.ak-rg-kp ol{grid-template-columns:minmax(0,1fr)}#akRR{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+#akRR{grid-template-columns:repeat(auto-fill,minmax(184px,1fr))}#akRR button{overflow:hidden}
+.ak-rex .jm-ex-j{text-align:left;text-wrap:pretty;max-width:none}
+#akRU,#akRS{display:inline-grid;width:auto;justify-self:start}
+#akRS{grid-auto-flow:column;grid-auto-columns:1fr}
+#akRR{grid-template-columns:repeat(auto-fill,minmax(204px,1fr))}#akRU{max-width:420px;width:100%}
+@media (max-width:600px) {#akRR{grid-template-columns:repeat(2,minmax(0,1fr))}#akRR button{padding-left:6px;font-size:var(--t-label)}
+}
+/* riset: sektor 9 kolom x 2 baris tanpa yatim; urut membentang ujung ke ujung */
+#akRR{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:8px}
+#akRR button{justify-content:center;min-width:0;white-space:nowrap}
+#akRR button span{flex:none;font-size:var(--t-kecil)}
+@media (max-width:1100px) {#akRR{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@media (max-width:700px) {#akRR{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+.ak-rurut{display:block}
+#akRR button{display:grid;grid-template-columns:auto auto;justify-content:center;align-content:center;column-gap:6px;row-gap:3px;height:auto;min-height:52px;padding:7px 6px;line-height:1.2;text-align:center}
+#akRR button em{grid-column:1/-1;grid-row:1;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;font-size:var(--t-kecil)}
+#akRR button svg{grid-row:2;grid-column:1;justify-self:end}#akRR button span{grid-row:2;grid-column:2;justify-self:start;font-size:var(--t-kecil)}
+#akRR button:first-child svg{grid-column:1}
+#akRU{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%;max-width:none;justify-self:stretch}#akRU button{justify-content:center}
+.ak-rs2-sor{display:grid;grid-template-columns:36px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 14px;margin-top:16px;border:1px solid var(--line);border-radius:14px;background:var(--surface);cursor:pointer}
+.ak-rs2-sor:hover{border-color:var(--brand)}
+.ak-rs2-sor-i{display:grid;place-items:center;width:36px;height:36px;border-radius:10px;background:color-mix(in srgb,var(--tp-biaya) 16%,var(--paper));color:var(--tp-biaya)}
+.ak-rs2-sor-t{min-width:0;display:grid;gap:1px}.ak-rs2-sor-t small{font-size:var(--t-label);color:var(--ink2);font-weight:700}
+.ak-rs2-sor-k{display:grid;justify-items:end}.ak-rs2-sor-k small{font-size:var(--t-label);color:var(--ink2)}
+.ak-rs2-th-x{display:inline-flex;align-items:center;gap:4px;font:inherit;font-size:var(--t-kecil);font-weight:700;padding:2px 8px;border:0;border-radius:999px;background:var(--brand);color:var(--on-brand);cursor:pointer;vertical-align:middle}
+.ak-rs2-th figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:8px}.ak-rs2-th figcaption small{font-weight:400;color:var(--ink2);font-size:var(--t-label)}
+.ak-rs2-kol{display:flex;align-items:stretch;gap:8px;height:190px}
+.ak-rs2-kb{all:unset;box-sizing:border-box;flex:1 1 0;min-width:0;display:grid;grid-template-rows:auto 1fr auto;justify-items:center;gap:4px;cursor:pointer;border-radius:8px;padding:2px 0}
+.ak-rs2-kb:focus-visible{outline:2px solid var(--brand);outline-offset:2px}.ak-rs2-kb em{font-style:normal;font-size:var(--t-label);color:var(--ink2)}
+.ak-rs2-bd{align-self:stretch;display:flex;align-items:flex-end;justify-content:center;width:100%;min-height:0}
+.ak-rs2-st{display:flex;flex-direction:column;width:100%;max-width:46px;border-radius:8px 8px 3px 3px;overflow:hidden;opacity:.9;transition:opacity .12s}
+.ak-rs2-st i{display:block;width:100%;min-height:1px}
+.ak-rs2-st.sebagian{opacity:.6;outline:2px dashed var(--ink2);outline-offset:-2px}
+.ak-rs2-kol:hover .ak-rs2-st{opacity:.35}.ak-rs2-kol .ak-rs2-kb:hover .ak-rs2-st,.ak-rs2-kol .ak-rs2-kb:focus-visible .ak-rs2-st{opacity:1}
+.ak-rs2-kb[aria-pressed="true"] .ak-rs2-st{opacity:1;outline:2px solid var(--brand);outline-offset:1px}.ak-rs2-kb[aria-pressed="true"] em{color:var(--on-brand);background:var(--brand);border-radius:999px;padding:0 8px}
+.ak-rs2-lg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:10px;font-size:var(--t-label);color:var(--ink2)}.ak-rs2-lg span{display:inline-flex;align-items:center;gap:5px}.ak-rs2-lg i,.ak-rs2-tipsek i{display:inline-block;width:9px;height:9px;border-radius:3px}
+.ak-rs2-tipsek{display:grid;gap:3px;margin-top:2px;padding-top:6px;border-top:1px solid var(--line)}.ak-rs2-tipsek span{display:flex;align-items:center;gap:6px;font-size:var(--t-kecil)}
+@media (max-width:600px) {.ak-rs2-kol{gap:3px;height:170px}
+}
+/* kartu riset */
+.ak-rs2{grid-template-columns:minmax(0,1fr) auto;gap:16px;padding:12px 14px}
+.ak-rs2-m{display:grid;gap:5px;min-width:0}
+.ak-rs2-top{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.ak-rs2-jn{background:var(--w0);color:var(--paper)}
+.ak-rs2-lebih{font-size:var(--t-label);color:var(--ink2);font-weight:700}
+.ak-rs2 .ak-rr2-j{font-weight:700;margin:0}
+.ak-rs2-meta{display:flex;align-items:center;gap:8px;min-width:0;white-space:nowrap;font-size:var(--t-kecil);color:var(--ink2);overflow:hidden}
+.ak-rs2-jr{font-style:italic;min-width:0;flex:0 1 auto;overflow:hidden;text-overflow:ellipsis}
+.ak-rs2-oa{display:inline-flex;align-items:center;gap:4px;height:20px;padding:0 8px;border-radius:999px;background:color-mix(in srgb,var(--ok) 14%,var(--paper));color:var(--ok);font-size:var(--t-label);font-weight:700;flex:none}
+.ak-rs2-baca{display:inline-flex;align-items:center;gap:4px;flex:none;font-weight:700;color:var(--accent);text-decoration:none}.ak-rs2-baca:hover{color:var(--brand2)}
+.ak-rs2-p{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:var(--t-kecil);color:var(--ink2)}
+.ak-rs2 .ak-rr2-pk .ak-sosok,.ak-rs2 .ak-rr2-pk .ak-foto{width:22px;height:22px}.ak-rs2 .ak-rr2-pk:hover b{text-decoration:none}
+.ak-rs2 .ak-rr2-af{margin-top:0}
+.ak-rs2-k{display:grid;justify-items:end;align-content:start;gap:1px;min-width:56px;text-align:right}.ak-rs2-k small{font-size:var(--t-label);color:var(--ink2)}.ak-rs2-k em{font-style:normal;font-size:var(--t-label);font-weight:700;color:var(--ink2);margin-top:4px;font-variant-numeric:tabular-nums}
+@media (max-width:600px) {.ak-rs2{gap:10px;padding:12px 10px}.ak-rs2-meta{flex-wrap:wrap;white-space:normal;overflow:visible}.ak-rs2-jr{flex:1 1 100%}
+}
+/* sektor riset: 17 pilihan = 2 baris x 9 kolom; 6 di tablet, 3 di ponsel */
+#akRR{grid-template-columns:repeat(9,minmax(0,1fr))}
+@media (max-width:1100px) {#akRR{grid-template-columns:repeat(6,minmax(0,1fr))}
+}
+@media (max-width:700px) {#akRR{grid-template-columns:repeat(3,minmax(0,1fr))}#akRR button{padding:7px 3px;column-gap:4px}#akRR button em{font-size:var(--t-label)}
+}
+#akTip .ak-rs2-tipl{font-size:var(--t-kecil);color:var(--ink2);font-weight:400}
+#akTip .ak-rs2-tipsek{display:grid;gap:4px;margin-top:4px;padding-top:6px;border-top:1px solid var(--line)}
+#akTip .ak-rs2-tipsek span{display:flex;align-items:center;gap:6px;font-size:var(--t-kecil);font-weight:400;color:var(--ink)}#akTip .ak-rs2-tipsek b{margin-left:auto;padding-left:12px;font-size:var(--t-kecil);color:var(--ink)}
+/* 10 kampus teratas */
+.ak-pk2-top ol{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 22px}
+.ak-pk2-top li{display:block;padding:0;border:0;border-radius:12px;background:none}
+.ak-pk2-no{font-size:var(--t-label);font-weight:600;color:var(--ink2);text-align:right;font-variant-numeric:tabular-nums}
+.ak-pk2-nm{font-size:var(--t-tombol);font-weight:700;white-space:nowrap}
+.ak-pk2-bt{display:block;height:10px;min-width:0}
+.ak-pk2-bt i{display:block;height:100%;border-radius:999px;background:linear-gradient(90deg,color-mix(in oklch,var(--w0) 55%,var(--card)),var(--w0));transition:filter .15s}
+.ak-pk2-tr:hover .ak-pk2-bt i,.ak-pk2-tr:focus-visible .ak-pk2-bt i{filter:brightness(1.12)}
+.ak-pk2-n{font-size:var(--t-tombol);font-weight:700;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.ak-pk2-top ol:has(.ak-pk2-tr:hover) .ak-pk2-tr:not(:hover){opacity:.55}
+@media (max-width:700px) {.ak-pk2-top ol{grid-template-columns:minmax(0,1fr)}
+}
