@@ -80,7 +80,7 @@ export function blokTarif(tr) {
   const pb = tr.pembanding_bpp, b = tr.berlaku;
   const rows = tr.golongan.map((g) => `<tr><th scope="row">${esc(g.kode)}</th><td>${esc(g.golongan)} <small>${esc(g.batas_daya || "")}</small></td><td class="kj-rk-n">${n(g.harga_rp_kwh)}</td><td class="kj-rk-n">${g.selisih_bpp_rp_kwh == null ? "-" : n(g.selisih_bpp_rp_kwh)}</td><td class="kj-rk-n">${g.selisih_bpp_persen == null ? "-" : n(g.selisih_bpp_persen) + "%"}</td></tr>`).join("");
   return `<h4>${esc(t("kj.kt.tf.j"))}</h4><p class="kj-cat">${esc(t("kj.kt.tf.berlaku", { dari: tanggal(b?.dari), sampai: tanggal(b?.sampai) }))}</p>
-    <div class="kj-tabel" tabindex="0" role="region" aria-label="${esc(t("kj.kt.tf.j"))}"><table><thead><tr><th scope="col">${esc(t("kj.kt.tf.kode"))}</th><th scope="col">${esc(t("kj.kt.tf.gol"))}</th><th scope="col" class="kj-rk-n">Rp/kWh</th><th scope="col" class="kj-rk-n">${esc(t("kj.kt.tf.sel"))}</th><th scope="col" class="kj-rk-n">%</th></tr></thead><tbody>${rows}</tbody></table></div>
+    <div class="kj-tabel" tabindex="0" role="region" aria-label="${esc(t("kj.kt.tf.j"))}"><table class="jm-tabel"><thead><tr><th scope="col">${esc(t("kj.kt.tf.kode"))}</th><th scope="col">${esc(t("kj.kt.tf.gol"))}</th><th scope="col" class="kj-rk-n">Rp/kWh</th><th scope="col" class="kj-rk-n">${esc(t("kj.kt.tf.sel"))}</th><th scope="col" class="kj-rk-n">%</th></tr></thead><tbody>${rows}</tbody></table></div>
     ${pb ? `<div class="kj-rk-peringatan" role="note"><p>${esc(pb.ket)}</p></div>${kaki(pb.st, pb.src, pb.tgl)}` : ""}${kaki(tr.st, tr.src, tr.tgl)}${cat(tr.catatan)}`;
 }
 const BAHAYA = ["banjir", "longsor", "gempabumi", "tsunami"];

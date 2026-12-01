@@ -235,7 +235,7 @@ function panelProv() {
     ${sub("proyek", t("pel.panel.tanpa"), `<p class="jm-pel-p">${esc(t("pel.panel.tanpa.i", { n: N(tb.length), mw: N(tb.reduce((a, r) => a + (r.mw ?? 0), 0)) }))}</p>`)}
     ${sub("lokasi", t("pel.panel.wkp"), `<p class="jm-pel-p">${wkp.length ? wkp.map((w) => `${esc(w.nama)} (${esc(w.status)}${w.rencana_mw ? ", " + N(w.rencana_mw) + " MW" : ""})`).join("; ") : esc(t("pel.panel.wkp.kosong"))}</p>`)}
     ${sub("tek-surya", t("pel.panel.atap"), `<p class="jm-pel-p">${esc(t("pel.panel.atap.i", { sistem: reg?.nama || "-", total: N(kuotaTotal), tahun: tahunIni, ini: kuotaNow == null ? "-" : N(kuotaNow) }))}</p>`)}
-    ${sub("tabel", t("pel.panel.harga", { f: N(F, 2) }), `<table class="jm-pel-ht"><thead><tr><th>${esc(t("pel.c.tek"))}</th><th class="jm-num">${esc(t("pel.panel.satuan"))}</th></tr></thead><tbody>${harga}</tbody></table><p class="jm-bantu">${esc(t("pel.panel.harga.k"))} ${estPil()}</p>`)}
+    ${sub("tabel", t("pel.panel.harga", { f: N(F, 2) }), `<table class="jm-tabel jm-pel-ht"><thead><tr><th>${esc(t("pel.c.tek"))}</th><th class="jm-num">${esc(t("pel.panel.satuan"))}</th></tr></thead><tbody>${harga}</tbody></table><p class="jm-bantu">${esc(t("pel.panel.harga.k"))} ${estPil()}</p>`)}
     <button type="button" class="jm-tbl jm-tbl-utama" id="pelHitung">${ikon("analisis", 16)}<span>${esc(t("pel.hitung"))}</span></button>`;
   for (const i of el.querySelectorAll(".jm-pel-bt")) i.style.setProperty("--w", i.dataset.w + "%");
   $("pelHitung").addEventListener("click", () => document.dispatchEvent(new CustomEvent("jm:hitung", { detail: { kode: b.kode, tek: KALK[tek] || "plts" } }))); /* halaman /peluang membuka tab Hitung kelayakan */

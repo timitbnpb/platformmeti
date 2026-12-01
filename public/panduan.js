@@ -3,7 +3,7 @@
    pelajaran gagal dari desa_energi_mandiri.json. Teks /data/teks_panduan.json. Informasi umum, bukan nasihat hukum. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
-import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
+import { esc, ikon, hantuHtml, nanti, rupiah } from "/inti/umum.js";
 import { tanggal } from "/i18n.js";
 import { muatData, tampilGalat, ubinHtml, batangHtml, pasangBar, pil } from "/analisis.js";
 import { muatTeks, tt, L, num, tautan, seksi, catatan, narasi, sumber, saatBahasa } from "/info_kerangka.js";
@@ -14,7 +14,7 @@ const IK_TAUT = { regulasi: "regulasi", org: "gedung", istilah: "kamus" };
 const VONIS = { salah: ["bad", "silang"], sebagian: ["warn", "info"], kedaluwarsa: ["info", "jam"] };
 let d = null, biaya = null, izin = null, desa = null, tren = null, sel = "";
 
-const rp = (juta) => (juta >= 1000 ? `Rp ${num(juta / 1000, 1)} ${tt("satuan.miliar")}` : `Rp ${num(juta, juta < 100 && !Number.isInteger(juta) ? 1 : 0)} ${tt("satuan.juta")}`);
+const rp = (juta) => rupiah(juta * 1e6, { ringkas: true, desimal: juta >= 1000 || (juta < 100 && !Number.isInteger(juta)) ? 1 : 0 });
 const rentang = (a, b) => (Math.round(a * 10) === Math.round(b * 10) ? rp(a) : `${rp(a)} - ${rp(b)}`);
 const buktiPil = (b) => (b === "hipotesis" ? pil("an.hipotesis") : pil("an.est"));
 const skalaBy = (id) => biaya.skala.find((x) => x.id === id);

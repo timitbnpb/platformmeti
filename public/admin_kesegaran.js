@@ -55,7 +55,14 @@ export async function panelKesegaran(panel) {
       kon = exHtml({ ikon: "perisai", topik: t("kes.kons.ey"), tingkat: "h3", judulHtml: esc(t("kes.kons.j", { n: "\u0001" })).replace("\u0001", `<span class="jm-hl">${esc(angka(tot))}</span>`), subHtml: esc(t("kes.kons.sub", { tgl: tanggal(String(kons.dibangun_pada || "").slice(0, 10)) })),
         isiHtml: `<ul class="jm-rw-kons">${ks.map(([k, v]) => konsItem(k, v, gagal)).join("")}</ul>` });
     }
-    badan.innerHTML = `${tabel}${grafik}${kon}`;
+    /* sumber_gagal_beruntun: [{kode, n}] dari pipa panen. Kolom belum ada di berkas lama = kartu tidak tampil (tidak mengaku "bersih" tanpa data). */
+    let gagalHtml = "";
+    if (Array.isArray(kes.sumber_gagal_beruntun)) {
+      const gg = kes.sumber_gagal_beruntun.filter((x) => x.n >= 3).sort((a, b) => b.n - a.n);
+      gagalHtml = exHtml({ ikon: "peringatan", topik: t("kes.gagal.ey"), tingkat: "h3", judulHtml: esc(t("kes.gagal.j", { n: "\u0001" })).replace("\u0001", `<span class="jm-hl">${esc(angka(gg.length))}</span>`), subHtml: esc(t("kes.gagal.sub")),
+        isiHtml: gg.length ? `<ul class="jm-rw-kons">${gg.map((x) => `<li><b>${esc(angka(x.n))}</b><span>${esc(x.kode)}</span><span class="jm-rw-st jm-rw-basi">${esc(t("kes.gagal.n", { n: angka(x.n) }))}</span></li>`).join("")}</ul>` : kosongHtml("kes.gagal.kosong") });
+    }
+    badan.innerHTML = `${tabel}${gagalHtml}${grafik}${kon}`;
     const g = badan.querySelector("#kGraf");
     if (g) {
       pasangBar(g);

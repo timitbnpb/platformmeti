@@ -50,7 +50,7 @@ function terbit(s) {
 function faktor() {
   const f = S.E.faktor || [];
   return `<details class="kje-cara" open><summary>${esc(t("kj.ba.cara.j"))}</summary><p class="kj-cat">${esc(t("kj.ba.cara.isi"))}</p>
-    <div class="kj-tabel"><table><thead><tr><th>${esc(t("kj.ba.cara.jenis"))}</th><th>${esc(t("kj.ba.cara.l"))}</th><th>${esc(t("kj.ba.cara.d"))}</th><th></th></tr></thead><tbody>${f.map((x) => `<tr><td><b>${esc(x.teknologi)}</b> <small>${esc(namaBbm(x.jenis))}</small></td><td>${num(x.langsung)}</td><td>${num(x.daur_hidup)}</td><td>${chipSt(x.st)}${chipSrc(x.src_langsung)}</td></tr>`).join("")}</tbody></table></div></details>`;
+    <div class="kj-tabel"><table class="jm-tabel"><thead><tr><th>${esc(t("kj.ba.cara.jenis"))}</th><th>${esc(t("kj.ba.cara.l"))}</th><th>${esc(t("kj.ba.cara.d"))}</th><th></th></tr></thead><tbody>${f.map((x) => `<tr><td><b>${esc(x.teknologi)}</b> <small>${esc(namaBbm(x.jenis))}</small></td><td>${num(x.langsung)}</td><td>${num(x.daur_hidup)}</td><td>${chipSt(x.st)}${chipSrc(x.src_langsung)}</td></tr>`).join("")}</tbody></table></div></details>`;
 }
 function rincian() {
   const s = S.E.bauran.sistem.find((x) => x.id === S.sel);
@@ -120,7 +120,7 @@ function produksiPln() {
 }
 function trenPln() {
   const th = S.Dr?.tren_pln_nasional || []; if (!th.length) return "";
-  return `<h4>${esc(t("kj.ba.pln.j"))}</h4><div class="kj-tabel" tabindex="0" role="region" aria-label="${esc(t("kj.ba.pln.j"))}"><table><thead><tr><th scope="col">${esc(t("kj.ba.pln.tahun"))}</th>${PLN.map((j) => `<th scope="col" class="kj-rk-n">${esc(t("kj.ba.pln." + j))}</th>`).join("")}<th scope="col">${esc(t("kj.ba.pln.sumber"))}</th></tr></thead><tbody>${th.map((y) => `<tr><th scope="row">${esc(y.tahun)}</th>${PLN.map((j) => `<td class="kj-rk-n">${y.persen[j] == null ? "-" : num(y.persen[j], 1)}</td>`).join("")}<td>${chipSrc(y.src)}</td></tr>`).join("")}</tbody></table></div>
+  return `<h4>${esc(t("kj.ba.pln.j"))}</h4><div class="kj-tabel" tabindex="0" role="region" aria-label="${esc(t("kj.ba.pln.j"))}"><table class="jm-tabel"><thead><tr><th scope="col">${esc(t("kj.ba.pln.tahun"))}</th>${PLN.map((j) => `<th scope="col" class="kj-rk-n">${esc(t("kj.ba.pln." + j))}</th>`).join("")}<th scope="col">${esc(t("kj.ba.pln.sumber"))}</th></tr></thead><tbody>${th.map((y) => `<tr><th scope="row">${esc(y.tahun)}</th>${PLN.map((j) => `<td class="kj-rk-n">${y.persen[j] == null ? "-" : num(y.persen[j], 1)}</td>`).join("")}<td>${chipSrc(y.src)}</td></tr>`).join("")}</tbody></table></div>
     <p class="kj-cat">${esc(t("kj.ba.pln.cat", { cakupan: th.at(-1).cakupan }))}</p>${kakiFakta(th.at(-1).st, th.at(-1).src, th.at(-1).tgl)}`;
 }
 

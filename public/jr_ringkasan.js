@@ -55,7 +55,7 @@ function isiBertambah(b) {
     : `<div class="kj-rk-peringatan" role="note"><b>${esc(t("kj.rk.b.bertambah.bukan"))}</b><p>${esc(bt.catatan || "")}</p></div>
       <h3 class="kj-rk-h3">${esc(t("kj.rk.b.bertambah.cak_j"))}</h3>
       <p class="kj-cat">${esc(t("kj.rk.b.bertambah.cak", { dengan: (bt.cakupan_garis || []).join(", ") || "-" }))}${bt.tanpa_garis?.length ? ` ${esc(t("kj.rk.b.bertambah.tanpa", { tanpa: bt.tanpa_garis.join(", ") }))}` : ""}</p>
-      ${prov ? `<div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(t("kj.rk.b.bertambah.cak_j"))}"><table><thead><tr><th scope="col">${esc(t("kj.rk.b.bertambah.c.prov"))}</th><th scope="col" class="kj-rk-n">${esc(t("kj.rk.b.bertambah.c.osm"))}</th><th scope="col" class="kj-rk-n">${esc(t("kj.rk.b.bertambah.c.baru"))}</th></tr></thead><tbody>${prov}</tbody></table></div>` : ""}
+      ${prov ? `<div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(t("kj.rk.b.bertambah.cak_j"))}"><table class="jm-tabel"><thead><tr><th scope="col">${esc(t("kj.rk.b.bertambah.c.prov"))}</th><th scope="col" class="kj-rk-n">${esc(t("kj.rk.b.bertambah.c.osm"))}</th><th scope="col" class="kj-rk-n">${esc(t("kj.rk.b.bertambah.c.baru"))}</th></tr></thead><tbody>${prov}</tbody></table></div>` : ""}
       ${kakiFakta(bt.st, bt.src, tg(bt.tgl))}`;
   const ev = b.teratas.length ? `<h3 class="kj-rk-h3">${esc(t("kj.rk.b.bertambah.daftar"))}</h3><ul class="kj-rk-ul">${b.teratas.map((p) => `<li class="kj-rk-ev"><b>${esc(L(p.judul ?? p.nama ?? p.teks))}</b>${p.objek_id ? ` <a class="kj-rk-nm" href="${fokus(p.objek_id)}">${esc(t("kj.rk.peta"))}</a>` : ""}${kakiFakta(p.st || "sumber", srcId(p.src), tg(p.tanggal || p.tgl))}</li>`).join("")}</ul>${lainnya(b.lainnya)}` : `<p class="kj-cat">${esc(t("kj.rk.b.bertambah.kosong"))}</p>`;
   return cat + ev;
@@ -63,7 +63,7 @@ function isiBertambah(b) {
 function isiNeraca(b) {
   const th = ["nama", "prod", "jual", "sel", "pct", "st"].map((k) => `<th scope="col"${k === "nama" || k === "st" ? "" : ` class="kj-rk-n"`}>${esc(t("kj.rk.nc." + k))}</th>`).join("");
   const tr = b.teratas.map((r) => `<tr><th scope="row">${esc(r.nama)}</th><td class="kj-rk-n">${esc(n1(r.produksi_gwh))}</td><td class="kj-rk-n">${esc(n1(r.penjualan_gwh))}</td><td class="kj-rk-n">${esc(n1(r.neraca_gwh))}</td><td class="kj-rk-n">${esc(n1(r.persen))}</td><td>${esc(t("kj.rk.ns." + r.status))}</td></tr>`).join("");
-  return `<div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(t("kj.rk.b.neraca.t"))}"><table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${lainnya(b.lainnya)}<p class="kj-cat">${esc(t("kj.rk.b.neraca.ket"))}</p>`;
+  return `<div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(t("kj.rk.b.neraca.t"))}"><table class="jm-tabel"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${lainnya(b.lainnya)}<p class="kj-cat">${esc(t("kj.rk.b.neraca.ket"))}</p>`;
 }
 function isiTak(b) {
   const u = b.umur_gardu, mx = u ? Math.max(1, ...u.per_5_tahun.map((x) => x.n)) : 1;
@@ -75,7 +75,7 @@ function isiTak(b) {
   return daftar + hist;
 }
 const nilaiPln = (v) => (v && typeof v === "object" ? Object.entries(v).map(([k, x]) => `${n1(x)} ${k.replace("total_", "")}`).join(", ") : n1(v));
-const tabelPln = (arr) => `<div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(t("kj.rk.cara.pln"))}"><table><thead><tr>${["nama", "nilai", "satuan", "tahun", "sumber"].map((k) => `<th scope="col"${k === "nilai" ? ` class="kj-rk-n"` : ""}>${esc(t("kj.rk.pc." + k))}</th>`).join("")}</tr></thead><tbody>${arr.map((x) => `<tr><th scope="row">${esc(x.nama)}</th><td class="kj-rk-n">${esc(nilaiPln(x.nilai))}</td><td>${esc(typeof x.nilai === "object" ? "" : x.satuan || "")}</td><td>${esc(x.tahun || "-")}</td><td>${chipSrc(srcId(x.src))}</td></tr>`).join("")}</tbody></table></div>`;
+const tabelPln = (arr) => `<div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(t("kj.rk.cara.pln"))}"><table class="jm-tabel"><thead><tr>${["nama", "nilai", "satuan", "tahun", "sumber"].map((k) => `<th scope="col"${k === "nilai" ? ` class="kj-rk-n"` : ""}>${esc(t("kj.rk.pc." + k))}</th>`).join("")}</tr></thead><tbody>${arr.map((x) => `<tr><th scope="row">${esc(x.nama)}</th><td class="kj-rk-n">${esc(nilaiPln(x.nilai))}</td><td>${esc(typeof x.nilai === "object" ? "" : x.satuan || "")}</td><td>${esc(x.tahun || "-")}</td><td>${chipSrc(srcId(x.src))}</td></tr>`).join("")}</tbody></table></div>`;
 function isiCara(b) {
   const pln = b.angka_pln || [], luas = pln.filter((x) => x.cakupan !== "provinsi"), prov = pln.filter((x) => x.cakupan === "provinsi");
   return `<h3 class="kj-rk-h3">${esc(t("kj.rk.cara.sumber"))}</h3><p class="kj-kaki">${b.src.map(chipSrc).join("")}</p>
@@ -127,7 +127,7 @@ function blokKeandalan() {
   const tr = rows.map((x) => `<tr><th scope="row">${esc(x.tahun)}</th><td>${esc(x.pengukur)}</td><td class="kj-rk-n">${esc(n1(x.saidi))}</td><td class="kj-rk-n">${esc(n1(x.saifi))}</td><td>${[...new Set(x.srcs)].map(chipSrc).join("")}</td></tr>`).join("");
   const th0 = Math.max(...ku.map((x) => x.tahun)), top = ku.filter((x) => x.tahun === th0 && x.tingkat === "provinsi").sort((a, b) => b.saidi - a.saidi).slice(0, 5);
   const ter = top.length ? `<h4 class="kj-rk-h3">${esc(t("kj.rk.ke.terburuk", { tahun: th0 }))}</h4><ol class="kj-rk-ol">${top.map((x, i) => nomor(i, `<b class="kj-rk-nm">${esc(x.unit)}</b><span class="kj-rk-md">${esc(t("kj.rk.ke.baris", { saidi: n1(x.saidi), saifi: n1(x.saifi) }))}</span><span class="kj-kaki">${chipSt(x.st)}${chipSrc(x.src)}</span>`)).join("")}</ol><p class="kj-cat">${esc(t("kj.rk.ke.cat"))}</p>` : "";
-  return `<h3 class="kj-rk-h3">${esc(t("kj.rk.ke.j"))}</h3><p class="kj-cat">${esc(t("kj.rk.ke.a"))}</p><div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(t("kj.rk.ke.j"))}"><table><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${ter}`;
+  return `<h3 class="kj-rk-h3">${esc(t("kj.rk.ke.j"))}</h3><p class="kj-cat">${esc(t("kj.rk.ke.a"))}</p><div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(t("kj.rk.ke.j"))}"><table class="jm-tabel"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${ter}`;
 }
 const ISI = { sekilas: (b, R) => isiSekilas(b) + blokKonstruksi(R), sistem: isiSistem, tunggal: isiTunggal, bertambah: (b, R) => isiBertambah(b) + blokProyek(R), neraca: isiNeraca, "tak-terlihat": (b) => isiTak(b) + blokKeandalan(), cara: isiCara };
 

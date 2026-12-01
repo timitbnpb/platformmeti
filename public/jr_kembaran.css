@@ -28,9 +28,14 @@
 .kj-menunggu li{display:flex;justify-content:space-between;align-items:center;gap:8px;color:var(--ink)}
 .kj-semua summary{cursor:pointer;min-height:36px;display:flex;align-items:center;font-weight:700;color:var(--head)}
 .kj-tabel{overflow:auto;max-height:260px}
-.kj-tabel table{width:100%;border-collapse:collapse;font-size:var(--t-label)}
-.kj-tabel th,.kj-tabel td{padding:6px;border-top:1px solid var(--line-cell);text-align:left;vertical-align:top}
-.kj-tabel th{color:var(--ink2);font-weight:600}.kj-tabel td:last-child{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+/* rupa tabel dari .jm-tabel (inti/jm.css); di sini hanya kerapatan panel samping */
+.kj-tabel .jm-tabel{font-size:var(--t-label)}
+.kj-tabel .jm-tabel :is(th,td){padding:6px 8px}
+.kj-tabel .jm-tabel td{vertical-align:top}
+.kj-tabel .jm-tabel tbody th{color:var(--ink);font-weight:600;text-align:left;white-space:normal;vertical-align:top;border-bottom:1px solid var(--line-cell)}
+.kj-tabel .jm-tabel tbody tr:last-child th{border-bottom:0}
+.kj-tabel .jm-tabel tbody tr:nth-child(even) th{background:color-mix(in srgb,var(--surface) 55%,transparent)}
+.kj-tabel td:last-child:not(.kj-rk-n){display:flex;flex-wrap:wrap;gap:4px;align-items:center}
 .kj-tautan{margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .kj-lnk{display:inline-flex;align-items:center;gap:6px;min-height:var(--target);padding:0 14px;border:1px solid var(--accent);border-radius:var(--r-pil);color:var(--accent);font-weight:600;text-decoration:none}
 .kj-lnk small{color:var(--ink2)}

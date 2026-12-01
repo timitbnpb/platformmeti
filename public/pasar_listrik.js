@@ -1,5 +1,5 @@
 /* /biaya-listrik, bagian pasar listrik: HBA batubara, harga dan volume DMO, tarif per golongan, subsidi, biaya bahan bakar PLTU lawan EBT (EST). Data statis /data/pasar_listrik.json. */
-import { esc, nanti, hantuHtml, debounce, ikon } from "/inti/umum.js";
+import { esc, nanti, hantuHtml, debounce, ikon, rupiah } from "/inti/umum.js";
 import { t, angka } from "/i18n.js";
 import { exHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -12,7 +12,7 @@ const SERI = ["r1m-900", "r1-b2-pju", "r2-r3-p1-p3", "b3-i3", "p2", "i4"];
 const KLS = { "r1m-900": "ih-s1", "r1-b2-pju": "ih-s2", "r2-r3-p1-p3": "ih-s3", "b3-i3": "ih-s4", p2: "ih-s5", i4: "ih-s6" };
 const EBT = { surya: "ih-s1", "bayu-darat": "ih-s2", air: "ih-s3", "panas-bumi": "ih-s4", bioenergi: "ih-s5" };
 let d = null, thBbm = null;
-const rp = (v) => (v == null ? "-" : "Rp" + angka(v, { desimal: Number.isInteger(v) ? 0 : 2 }));
+const rp = (v) => rupiah(v, { desimal: Number.isInteger(v) ? 0 : 2 });
 const bukti = (k) => buktiHtml(k, { tag: "span" });
 const src = (...id) => sumberLipat(id.map((i) => { const s = d.sumber.find((x) => x.id === i); return { sumber: s.penerbit, halaman: s.judul, url: s.url, tanggal: s.tanggal_akses }; }));
 const akhir = (a) => a.at(-1);

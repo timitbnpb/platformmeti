@@ -1,7 +1,7 @@
 /* /daftar (terbuka untuk tamu): formulir bertahap pendaftaran anggota. /daftar/lacak#<token>: status, iuran, rekening, unggah bukti.
    Tanpa NIK/KTP dan data keuangan. Token dikirim di BADAN permintaan. Teks lewat kamus i18n. */
 import { t, angka, tanggal, tanggalDariUnix, bahasa, bahasaData } from "/i18n.js";
-import { api, galatTeks, esc, pesanHtml, ikon } from "/inti/umum.js";
+import { api, galatTeks, esc, pesanHtml, ikon, rupiah } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { pilihHtml } from "/inti/komponen.js";
 import { khUbin } from "/inti/kh.js";
@@ -28,7 +28,6 @@ const medan = (id, kunci, { tipe = "text", maks = 120, auto = "off", perlu = fal
   `<div class="jm-medan jm-ambang"><input class="jm-isian" id="${id}" name="${id}" type="${tipe}" maxlength="${maks}" autocomplete="${auto}" placeholder=" "${mode ? ` inputmode="${mode}"` : ""}${perlu ? " required" : ""}><label for="${id}" ${tx(kunci)}>${esc(t(kunci))}</label></div>`;
 const area = (id, kunci, maks) => `<div class="jm-medan jm-ambang"><textarea class="jm-isian dft-area" id="${id}" name="${id}" maxlength="${maks}" rows="3" placeholder=" "></textarea><label for="${id}" ${tx(kunci)}>${esc(t(kunci))}</label></div>`;
 const pesan = (jenis, teks) => { const p = $("dft-pesan"); if (p) p.innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
-const rupiah = (n) => "Rp " + angka(n);
 
 /* ======================================== formulir bertahap ======================================== */
 const S = { langkah: 1, jenis: "ngo", kepakaran: new Set() };

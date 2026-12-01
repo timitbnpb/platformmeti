@@ -1,6 +1,6 @@
 /* Pembantu bersama /investasi (kartu, lembar, banding): format angka, pil, lambang, dan teks masukan tiap komponen skor. Teks lewat t() (kunci iv.*). */
 import { t, angka } from "/i18n.js";
-import { esc, ikon } from "/inti/umum.js";
+import { esc, ikon, rupiah } from "/inti/umum.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { tingkatKesiapan } from "/inti/investasi_rumus.js";
@@ -10,7 +10,7 @@ export const KOMP = ["izin", "harga", "lahan", "sumber", "pendanaan", "jaringan"
 export const pct = (x) => (x == null ? "-" : `${N(x * 100, 1)}%`);
 export const rpkwh = (x) => (x == null ? "-" : t("iv.rp_kwh", { n: N(x) }));
 export const usd = (juta) => (juta == null ? "-" : juta >= 1000 ? t("iv.usd_miliar", { n: N(juta / 1000, 1) }) : t("iv.usd_juta", { n: N(juta, juta < 100 ? 1 : 0) }));
-export const rpMiliar = (m) => (m == null ? "-" : Math.abs(m) >= 1000 ? t("iv.rp_triliun", { n: N(m / 1000, 1) }) : t("iv.rp_miliar", { n: N(m, 1) }));
+export const rpMiliar = (m) => (m == null ? "-" : rupiah(m * 1e9, { ringkas: true }));
 export const tahun = (x) => (x == null ? "-" : t("iv.tahun", { n: N(x, 1) }));
 export const hipPil = () => `<span class="jm-pil jm-pil-warn">${esc(t("kl.hipotesis"))}</span>`;
 export const lambang = (kode, u = 20) => (kode ? `<img class="iv-lambang" src="/img/provinsi/${esc(kode)}.png" width="${u}" height="${u}" alt="" loading="lazy" decoding="async" data-galat="hapus">` : "");

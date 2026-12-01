@@ -1,5 +1,5 @@
 /* Pembantu bersama layar: esc, nanti, debounce, api, keadaan komponen (DS §6.0). */
-import { t, ada } from "/i18n.js";
+import { t, ada, angka, bulat } from "/i18n.js";
 
 /* en/em dash dari data JSON dinormalkan jadi "-" di satu tempat (pemilik 8 Nov 2026) */
 export const esc = (s) => String(s ?? "").replace(/[\u2013\u2014]/g, "-").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -81,4 +81,50 @@ export function judulHuruf(v) {
   const kata = s.split(/\s+/).filter((w) => /^[A-Z][a-z]/.test(w));
   if (kata.length < 3 || kata.length < s.split(/\s+/).length * 0.6) return s;
   return s.split(/(\s+)/).map((w, i) => (i === 0 || /^[A-Z0-9]{2,5}\W*$/.test(w) || /^(Indonesia|Republik|Papua|Jawa|Sumatera|Kalimantan|Sulawesi)/.test(w) || !/^[A-Z][a-z]/.test(w) ? w : w[0].toLowerCase() + w.slice(1))).join("");
+}
+
+/* ---------- uang ---------- */
+
+/** Satu pintu format rupiah (teks polos, panggil esc saat disisipkan): rupiah(1234) -> "Rp 1.234", negatif "-Rp 1.234", null/NaN -> "-".
+    ringkas: mulai 1 juta jadi "Rp 2,5 miliar" (juta/miliar/triliun, 1 desimal kecuali opsi desimal diisi). */
+export function rupiah(n, { ringkas = false, desimal } = {}) {
+  if (typeof n !== "number" || !Number.isFinite(n)) return "-";
+  const a = Math.abs(n);
+  let d = desimal ?? 0, x = a, satuan = "";
+  if (ringkas) for (const [b, u] of [[1e12, "triliun"], [1e9, "miliar"], [1e6, "juta"]]) if (a >= b) { x = a / b; d = desimal ?? 1; satuan = " " + t("mk.u." + u); break; }
+  return `${n < 0 && bulat(x, d) !== 0 ? "-" : ""}Rp ${angka(x, { desimal: d })}${satuan}`;
+}
+
+/* ---------- tab: panah dan roving tabindex untuk SEMUA role="tablist" (satu pendengar, tanpa salinan per layar) ---------- */
+
+if (typeof document !== "undefined") {
+  const tabDi = (l) => [...l.querySelectorAll('[role="tab"]')].filter((b) => b.closest('[role="tablist"]') === l && !b.disabled && !b.hidden);
+  const putar = (l) => { const s = tabDi(l), on = s.find((b) => b.getAttribute("aria-selected") === "true") || s[0]; for (const b of s) b.tabIndex = b === on ? 0 : -1; return on; };
+  let tikus = false;
+  document.addEventListener("pointerdown", () => { tikus = true; }, true);
+  document.addEventListener("keydown", (e) => {
+    tikus = false;
+    const tb = e.target.closest?.('[role="tab"]'), l = tb?.closest('[role="tablist"]');
+    if (!l || e.altKey || e.ctrlKey || e.metaKey || document.activeElement !== tb) return; // fokus sudah pindah = layar itu punya pendengar sendiri
+    const s = tabDi(l), i = s.indexOf(tb), tegak = l.getAttribute("aria-orientation") === "vertical";
+    const ke = { [tegak ? "ArrowDown" : "ArrowRight"]: i + 1, [tegak ? "ArrowUp" : "ArrowLeft"]: i - 1, Home: 0, End: s.length - 1 }[e.key];
+    if (ke === undefined || i < 0) return;
+    e.preventDefault();
+    const b = s[(ke + s.length) % s.length];
+    b.focus(); b.click();
+    /* Layar yang menggambar ulang deretan tabnya saat diklik membuang tombol berfokus: kembalikan fokus ke tab terpilih. */
+    const pulih = () => {
+      const l2 = l.isConnected ? l : l.id && document.getElementById(l.id), on = l2 && putar(l2);
+      if (on && !b.isConnected && (!document.activeElement || document.activeElement === document.body)) on.focus();
+    };
+    pulih(); setTimeout(pulih, 200);
+  });
+  /* Tab masuk ke deretan: satu perhentian saja, yaitu tab yang terpilih. */
+  document.addEventListener("focusin", (e) => {
+    const l = e.target.closest?.('[role="tab"]')?.closest('[role="tablist"]');
+    if (!l || l.contains(e.relatedTarget)) return;
+    const on = putar(l);
+    if (!tikus && on && on !== e.target) on.focus();
+  });
+  document.addEventListener("click", (e) => { const l = e.target.closest?.('[role="tablist"]'); if (l) queueMicrotask(() => l.isConnected && putar(l)); });
 }

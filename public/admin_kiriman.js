@@ -1,7 +1,7 @@
 /* /admin: tab Kiriman (F65-206..208). Antrean foto tonggak proyek, minat listrik hijau, dan kebutuhan dana proyek; admin menyetujui atau menolak (alasan wajib).
    Hak ditegakkan di server (admin, super). Segmen jenis dan status berubah seketika; isi tabel menyusul. */
 import { t, angka, tanggal } from "/i18n.js";
-import { esc, api, nanti, hantuHtml, kosongHtml, galatHtml, ikon, galatTeks } from "/inti/umum.js";
+import { esc, api, nanti, hantuHtml, kosongHtml, galatHtml, ikon, galatTeks, rupiah } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { PROV } from "/inti/prov_singkat.js";
 import { SATUAN_UNIT, PUTUSAN } from "/inti/minat_enum.js";
@@ -10,7 +10,7 @@ import { pilihHtml } from "/inti/komponen.js";
 const JENIS = [["foto", "gambar"], ["hijau", "petir"], ["dana", "kartu"], ["mentor", "akademi"], ["minta", "orang"], ["lencana", "perisai"], ["laporan", "bendera"], ["unit", "transaksi"], ["stan", "gedung"], ["fakta", "tanya"]], STATUS = ["menunggu", "disetujui", "ditolak", "ditarik"];
 const PIL = { menunggu: "jm-pil-warn", disetujui: "jm-pil-ok", ditolak: "jm-pil-bad", ditarik: "" };
 const tgl = (u) => tanggal(new Date(u * 1000).toISOString().slice(0, 10));
-const uang = (n, mu) => `${mu === "USD" ? "US$" : "Rp"} ${angka(n)}`;
+const uang = (n, mu) => (mu === "USD" ? `US$ ${angka(n)}` : rupiah(n));
 /* Nama dari potret (D1 hanya menyimpan id). Server tidak memeriksa apakah organisasi pengirim adalah pihak proyeknya, jadi itu ditampilkan di sini supaya peninjau menilai. */
 const NAMA = { org: null, pro: null };
 async function muatNama() {
@@ -32,7 +32,7 @@ const ISI = {
   laporan: (r) => `<span><b><a href="/p/${encodeURIComponent(r.proyek_id)}">${esc(NAMA.pro?.get(r.proyek_id)?.nama || r.proyek_id)}</a></b><small>${esc(r.isi)}</small></span>`,
   mentor: (r) => `<span><b>${esc(t("bid.n." + r.bidang))}</b><small>${esc(r.uraian)}</small></span>`,
   minta: (r) => `<span><b>${esc(t("akr.minta.ke", { id: r.mentor_id }))}</b><small>${esc(r.pesan)}</small></span>`,
-  foto: (r) => `<a href="/api/proyek-foto/${r.id}" target="_blank" rel="noopener"><img class="akr-foto" src="/api/proyek-foto/${r.id}" alt="${esc(r.keterangan)}" width="96" height="72" loading="lazy"></a><span><b>${esc(r.keterangan)}</b><small>${asalHtml(r)}</small></span>`,
+  foto: (r) => `<a href="/api/proyek-foto/${encodeURIComponent(r.id)}" target="_blank" rel="noopener"><img class="akr-foto" src="/api/proyek-foto/${encodeURIComponent(r.id)}" alt="${esc(r.keterangan)}" width="96" height="72" loading="lazy"></a><span><b>${esc(r.keterangan)}</b><small>${asalHtml(r)}</small></span>`,
   hijau: (r) => `<span><b>${esc(r.perusahaan)}</b><small>${esc(PROV[r.prov]?.[0] || r.prov)}, ${esc(angka(r.mwh_tahun))} MWh, ${esc(String(r.tahun_mulai))}${r.catatan ? ", " + esc(r.catatan) : ""}</small></span>`,
   dana: (r) => `<span><b>${esc(uang(r.jumlah, r.mata_uang))}</b> ${esc(t("kr.dana.jenis." + r.jenis))}<small>${asalHtml(r)} ${esc(r.uraian)}</small></span>`,
 };
@@ -55,7 +55,7 @@ export function panelKiriman(el) {
     host.innerHTML = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><thead><tr>${["isi", "pengirim", "tgl", "status", "aksi"].map((k) => `<th scope="col">${esc(t("akr.c." + k))}</th>`).join("")}</tr></thead><tbody>${baris.map((r) => `<tr>
       <td data-l="${esc(t("akr.c.isi"))}"><span class="akr-isi">${ISI[S.jenis](r)}</span></td><td data-l="${esc(t("akr.c.pengirim"))}">${esc(r.pengirim || "-")}</td><td class="jm-nowrap" data-l="${esc(t("akr.c.tgl"))}">${esc(tgl(r.dibuat))}</td>
       <td data-l="${esc(t("akr.c.status"))}"><span class="jm-pil ${PIL[r.status]}">${esc(t("kr.st." + r.status))}</span>${r.alasan ? `<small>${esc(r.alasan)}</small>` : ""}</td>
-      <td data-l="${esc(t("akr.c.aksi"))}">${r.status === "menunggu" ? `<span class="akr-aksi">${S.jenis === "fakta" ? `<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-vonis="${r.id}">${ikon("ubah", 14)}<span>${esc(t("cf.adm.tulis"))}</span></button>` : `<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-putus="setuju:${r.id}">${ikon("centang", 14)}<span>${esc(t("akr.setuju"))}</span></button>`}<button type="button" class="jm-tbl jm-tbl-kecil" data-putus="tolak:${r.id}">${ikon("silang", 14)}<span>${esc(t("akr.tolak"))}</span></button></span>` : "-"}</td></tr>`).join("")}</tbody></table></div>
+      <td data-l="${esc(t("akr.c.aksi"))}">${r.status === "menunggu" ? `<span class="akr-aksi">${S.jenis === "fakta" ? `<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-vonis="${encodeURIComponent(r.id)}">${ikon("ubah", 14)}<span>${esc(t("cf.adm.tulis"))}</span></button>` : `<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-putus="setuju:${encodeURIComponent(r.id)}">${ikon("centang", 14)}<span>${esc(t("akr.setuju"))}</span></button>`}<button type="button" class="jm-tbl jm-tbl-kecil" data-putus="tolak:${encodeURIComponent(r.id)}">${ikon("silang", 14)}<span>${esc(t("akr.tolak"))}</span></button></span>` : "-"}</td></tr>`).join("")}</tbody></table></div>
       ${paginasiHtml({ hal: S.hal, total, per })}`;
   }
   el.addEventListener("click", async (e) => {

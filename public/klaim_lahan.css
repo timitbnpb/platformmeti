@@ -30,9 +30,8 @@
 .kl2-saring{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 16px}
 .kl2-saring label{display:flex;flex-direction:column;gap:6px;font-size:var(--t-tombol);color:var(--ink2)}
 .kl2-saring select{padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--head);font:inherit}
-.kl2-tbl{width:100%;table-layout:fixed;border-collapse:collapse}
-.kl2-tbl thead tr{background:linear-gradient(90deg,var(--brand),var(--brand2))}.kl2-tbl th{color:var(--on-brand);text-align:center;padding:12px 10px;font-weight:600;text-transform:none}
-.kl2-tbl td{padding:12px 10px;border-bottom:1px solid var(--line);vertical-align:top;overflow-wrap:anywhere}
+.kl2-tbl{table-layout:fixed}
+.jm-tabel.kl2-tbl td{vertical-align:top;overflow-wrap:anywhere}
 .kl2-tbl tr[data-id]{cursor:pointer}.kl2-tbl tr[data-id]:hover td{background:var(--ok-bg)}
 .kl2-bn{display:flex;flex-wrap:wrap;gap:6px}
 .kl2-bd{border:0;border-radius:16px;padding:0;max-width:min(680px,94vw);width:100%;background:var(--card);color:var(--head)}

@@ -346,7 +346,7 @@ function kartu(j, o) {
     ${j === "sis" || j === "prov" ? `<p class="kj-cat">${esc(t(j === "sis" ? "kj.peta.mva_sis_cat" : "kj.peta.mva_prov_cat"))}</p>` : ""}
     ${blokEnergi(j, o)}${blokPutus(j, o)}${j === "gi" ? blokRisiko(risiko) : ""}
     <section class="kj-menunggu"><h4>${esc(t("kj.st.menunggu"))}</h4><ul>${mg.map((k) => `<li><span>${esc(t("kj.peta.m." + k))}</span>${chipSt("menunggu")}</li>`).join("")}</ul>${tm ? `<p class="kj-tgl">${esc(t("kj.per", { tgl: tglTeks(tm) }))}</p>` : ""}</section>
-    <details class="kj-semua"><summary>${esc(t("kj.peta.semua", { n: num(o.fakta?.length || 0) }))}</summary><div class="kj-tabel">${FAKTA ? `<table><tbody>${rows}</tbody></table>` : `<p class="kj-cat">${esc(t("kj.peta.memuat"))}</p>`}</div></details>
+    <details class="kj-semua"><summary>${esc(t("kj.peta.semua", { n: num(o.fakta?.length || 0) }))}</summary><div class="kj-tabel">${FAKTA ? `<table class="jm-tabel"><tbody>${rows}</tbody></table>` : `<p class="kj-cat">${esc(t("kj.peta.memuat"))}</p>`}</div></details>
     ${tautan ? `<p class="kj-tautan">${tautan}</p>` : ""}`;
   const pn = ge("jr-pn-isi");
   for (const el of pn.querySelectorAll("[data-w]")) el.style.width = el.dataset.w + "%";

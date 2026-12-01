@@ -1,7 +1,7 @@
 /* /desa-energi: kerentanan desa per provinsi, hidro skala kecil, panduan koperasi energi desa dan pembiayaan. Hanya informasi.
    Data /data/desa_akses.json (scripts/pipa/desa_akses.mjs); teks /data/teks_desa.json. */
 import { mulaiHalaman } from "/inti/kepala.js";
-import { esc, hantuHtml } from "/inti/umum.js";
+import { esc, hantuHtml, rupiah } from "/inti/umum.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisis.js";
 import { t, angka } from "/i18n.js";
 import { ikon, nanti } from "/inti/umum.js";
@@ -113,7 +113,7 @@ const DK = [["dieselKwh", "rpkwh"], ["dieselTahun", "rp"], ["ebtTahun", "rp"], [
 function hitungDk() {
   const n = (id) => { const v = $(id).value; return v === "" ? NaN : +v; }, om = $("dkOm").value === "" ? 0 : +$("dkOm").value;
   const h = hitungDiesel({ kwhHari: n("dkKwh"), harga: n("dkHarga"), sfc: n("dkSfc"), om, ebt: n("dkEbt") });
-  const rp = (v) => (v < 0 ? "-" : "") + "Rp " + angka(Math.abs(Math.round(v)));
+  const rp = rupiah;
   for (const [k, sat] of DK) $("dk-" + k).textContent = h[k] == null ? "-" : sat === "liter" ? `${angka(Math.round(h[k]))} ${t("de2.dk.liter")}` : sat === "rpkwh" ? `${rp(h[k])}/kWh` : rp(h[k]);
   const p = $("dkPutus");
   p.hidden = h.hemat == null; if (h.hemat != null) { p.textContent = t(h.hemat > 0 ? "de2.dk.hemat" : "de2.dk.tidak"); p.className = "jm-pil " + (h.hemat > 0 ? "jm-pil-ok" : "jm-pil-warn"); }

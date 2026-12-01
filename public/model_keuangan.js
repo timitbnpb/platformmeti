@@ -2,7 +2,7 @@
    asumsi bawaan bersumber: /model_keuangan_data.js. INP: pilihan dan kolom isian menyalakan chrome seketika, hitung ulang + grafik + tabel
    menyusul lewat nanti() dengan debounce 120 ms. Hasil selalu Hipotesis; turunan berpil EST. */
 import { t, angka } from "/i18n.js";
-import { esc, nanti, ikon, hantuHtml, debounce, galatHtml } from "/inti/umum.js";
+import { esc, nanti, ikon, hantuHtml, debounce, galatHtml, rupiah } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
 import { exHtml, pilihHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
@@ -48,16 +48,11 @@ const urai = (s) => {
 const tampilNilai = (k, v) => (v === null || v === undefined ? "" : N(v, DESIMAL[k] ?? (Number.isInteger(v) ? 0 : 2)));
 
 /* ---- format hasil ---- */
-const rp = (n) => {
-  if (n === null || n === undefined || !isFinite(n)) return "-";
-  const a = Math.abs(n), s = n < 0 ? "-" : "";
-  for (const [b, u] of [[1e12, "triliun"], [1e9, "miliar"], [1e6, "juta"]]) if (a >= b) return `${s}Rp ${N(a / b, 1)} ${t("mk.u." + u)}`;
-  return `${s}Rp ${N(a, 0)}`;
-};
+const rp = (n) => rupiah(n, { ringkas: true });
 const pct = (x) => (x === null || x === undefined || !isFinite(x) ? "-" : `${N(x * 100, 1)}%`);
 const thn = (x) => (x === null || x === undefined ? "-" : `${N(x, 1)} ${t("mk.u.tahun")}`);
 const kali = (x) => (x === null || x === undefined ? "-" : `${N(x, 2)}x`);
-const rpkwh = (x) => (x === null || x === undefined ? "-" : `Rp ${N(x, 0)}/kWh`);
+const rpkwh = (x) => (x === null || x === undefined ? "-" : `${rupiah(x)}/kWh`);
 const juta = (n) => N(n / 1e6, 0);
 
 /* ---- konteks data ---- */

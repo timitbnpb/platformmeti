@@ -1,7 +1,7 @@
 /* Tab "PLTS atap" di /peluang (#plts-atap): golongan tarif + tagihan + provinsi -> kWp, produksi, penghematan, balik modal.
    Rumus di inti/plts_atap_rumus.js (fungsi murni); semua asumsi berlabel Hipotesis, hasil turunan berlabel EST. */
 import { t, angka, tanggal } from "/i18n.js";
-import { esc, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
+import { esc, ikon, hantuHtml, galatHtml, rupiah } from "/inti/umum.js";
 import { pilihHtml, sumberHtml, exHtml } from "/inti/komponen.js";
 import { kodeProv } from "/inti/prov_singkat.js";
 import { muat, urlAman } from "/publik.js";
@@ -12,7 +12,7 @@ const S = { gol: "", prov: "", tagihan: 1500000, harga: "", ov: {} };
 const akar = document.getElementById("pltsIsi");
 let D = null;
 
-const rp = (n) => (n >= 1e6 ? t("plts.rp_juta", { n: angka(n / 1e6, { desimal: 1 }) }) : t("plts.rp", { n: angka(Math.round(n)) }));
+const rp = (n) => rupiah(n, { ringkas: true });
 const est = () => `<span class="jm-pil jm-pil-est">${esc(t("kl.est"))}</span>`;
 const hip = () => `<span class="jm-pil jm-pil-warn">${esc(t("kl.hipotesis"))}</span>`;
 

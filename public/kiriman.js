@@ -9,7 +9,7 @@
    pasangFakta(el)                    -> /isu tab Cek fakta: klaim yang sudah diputus redaksi + formulir pengajuan
    Yang tampil ke pengguna lain hanya kiriman berstatus disetujui (dijaga server). Semua teks lewat t(), semua keluaran lewat esc(). */
 import { t, angka, tanggal } from "/i18n.js";
-import { esc, ikon, api, nanti, hantuHtml, galatTeks } from "/inti/umum.js";
+import { esc, ikon, api, nanti, hantuHtml, galatTeks, rupiah } from "/inti/umum.js";
 import { exHtml, pilihHtml } from "/inti/komponen.js";
 import { PROV } from "/inti/prov_singkat.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
@@ -20,7 +20,7 @@ if (!document.querySelector('link[href="/kiriman.css"]')) document.head.insertAd
 const PIL = { menunggu: ["jm-pil-warn", "jam"], disetujui: ["jm-pil-ok", "centang"], ditolak: ["jm-pil-bad", "silang"], ditarik: ["", "balik"] };
 const pilStatus = (s) => `<span class="jm-pil ${PIL[s]?.[0] || ""}">${ikon(PIL[s]?.[1] || "info", 14)}<span>${esc(t("kr.st." + s))}</span></span>`;
 const tgl = (u) => tanggal(new Date(u * 1000).toISOString().slice(0, 10));
-const uang = (n, mu) => `${mu === "USD" ? "US$" : "Rp"} ${angka(n)}`;
+const uang = (n, mu) => (mu === "USD" ? `US$ ${angka(n)}` : rupiah(n));
 const isian = (id, label, attr = "", tag = "input") => `<label class="kr-f"><span>${esc(label)}</span><${tag} id="${id}" ${attr}>${tag === "textarea" ? "</textarea>" : ""}</label>`;
 const pesan = (el, jenis, teks) => { el.hidden = !teks; el.className = "kr-pesan " + (jenis === "ok" ? "kr-pesan-ok" : "kr-pesan-bad"); el.textContent = teks || ""; };
 const galatKirim = (e) => t({ 403: "kr.g.klaim", 409: "kr.g.aktif", 413: "kr.g.besar", 415: "kr.g.tipe", 422: "kr.g.isi", 429: "kr.g.laju" }[e.status] || "kr.g.umum");
@@ -28,7 +28,7 @@ const aktif = (r) => r.status === "menunggu" || r.status === "disetujui";
 const tanpaKlaimHtml = () => `<p class="kr-catatan">${ikon("info", 16)}<span>${esc(t("kr.tanpa_klaim"))} <a href="/portal">${esc(t("kr.ke_portal"))}</a></span></p>`;
 
 /** Daftar kiriman saya (status + alasan + tombol tarik). baris(r) -> teks ringkas satu kiriman. */
-const sayaHtml = (jenis, rows, baris) => (rows.length ? `<div class="kr-saya"><h4>${esc(t("kr.saya"))}</h4><ul>${rows.map((r) => `<li><span class="kr-saya-t">${baris(r)}<small>${esc(tgl(r.dibuat))}${r.alasan ? ", " + esc(t("kr.alasan", { a: r.alasan })) : ""}</small></span>${pilStatus(r.status)}${aktif(r) ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-tarik="${jenis}:${r.id}">${ikon("balik", 14)}<span>${esc(t("kr.tarik"))}</span></button>` : ""}</li>`).join("")}</ul></div>` : "");
+const sayaHtml = (jenis, rows, baris) => (rows.length ? `<div class="kr-saya"><h4>${esc(t("kr.saya"))}</h4><ul>${rows.map((r) => `<li><span class="kr-saya-t">${baris(r)}<small>${esc(tgl(r.dibuat))}${r.alasan ? ", " + esc(t("kr.alasan", { a: r.alasan })) : ""}</small></span>${pilStatus(r.status)}${aktif(r) ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-tarik="${jenis}:${encodeURIComponent(r.id)}">${ikon("balik", 14)}<span>${esc(t("kr.tarik"))}</span></button>` : ""}</li>`).join("")}</ul></div>` : "");
 const pilihOrg = (id, klaim, namaOrg) => (klaim.length > 1 ? `<div class="kr-f"><span>${esc(t("kr.f.org"))}</span>${pilihHtml({ id, ikon: "gedung", label: t("kr.f.org"), opsi: klaim.map((k) => [k, namaOrg(k)]), nilai: klaim[0] })}</div>` : `<input type="hidden" id="${id}" value="${esc(klaim[0])}"><p class="kr-catatan">${ikon("gedung", 16)}<span>${esc(t("kr.atas_nama", { org: namaOrg(klaim[0]) }))}</span></p>`);
 
 /** Pasang penangan tarik pada wadah; ulang() dipanggil sesudah berhasil. */

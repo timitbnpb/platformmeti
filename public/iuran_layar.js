@@ -2,11 +2,11 @@
    Jumlah iuran selalu dari server. Jalur yang belum aktif (bayar online tanpa kunci penyedia, bukti tanpa rekening) tidak ditampilkan sama sekali.
    Semua teks dari server (nama, alasan tolak) hanya masuk lewat esc. */
 import { t, angka, tanggal } from "/i18n.js";
-import { api, esc, ikon, nanti, galatTeks, hantuHtml, kosongHtml, galatHtml, pesanHtml } from "/inti/umum.js";
+import { api, esc, ikon, nanti, galatTeks, hantuHtml, kosongHtml, galatHtml, pesanHtml, rupiah } from "/inti/umum.js";
 
 const MAKS_BUKTI = 5 * 1024 * 1024;
 const PIL = { menunggu: "", lunas: "jm-pil-ok", gagal: "jm-pil-warn", ditolak: "jm-pil-bad" };
-const rp = (n) => "Rp " + angka(n);
+const rp = rupiah;
 const tgl = (detik) => tanggal(new Date(detik * 1000).toISOString().slice(0, 10));
 const pilStatus = (s) => `<span class="jm-pil ${PIL[s] ?? ""}">${esc(t("iu.st." + s))}</span>`;
 

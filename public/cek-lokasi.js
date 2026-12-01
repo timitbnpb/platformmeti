@@ -3,7 +3,7 @@
    Geometri: inti/geo_titik.js; skor: cek_lokasi_hitung.js (Hipotesis, rumus di /metode#cek-lokasi).
    INP: peta, kolom, dan penanda berubah seketika; hitung berat (titik-dalam-poligon, jarak ke 2.700 saluran) menyusul lewat nanti(). */
 import { t, angka } from "/i18n.js";
-import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
+import { esc, nanti, ikon, hantuHtml, galatHtml, rupiah } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
 import { exHtml, pilihHtml, sumberHtml } from "/inti/komponen.js";
 import { hlHtml } from "/inti/aksi_ex.js";
@@ -226,7 +226,6 @@ function kartuProyek(p) {
 }
 
 /* ---------- penaksir biaya interkoneksi (F65-308; rumus di /inti/interkoneksi_rumus.js). Jarak dari hitungan titik ini; biaya satuan isian pengguna. ---------- */
-const rupiah = (v) => "Rp " + N(Math.round(v));
 function hitungInter() {
   const n = (id) => { const v = $(id).value; return v === "" ? NaN : +v; }, gd = $("clIkGardu").value === "" ? 0 : +$("clIkGardu").value;
   const h = hitungInterkoneksi({ km: n("clIkKm"), perKm: n("clIkPerKm"), gardu: gd });

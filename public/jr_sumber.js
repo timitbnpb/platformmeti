@@ -22,7 +22,7 @@ function bagCara() {
     <ol class="kj-sb-ol">${ls.map(([kt, ids], i) => `<li><span class="kj-sb-lg">${esc(t("kj.sb.langkah", { n: i + 1 }))}</span><p>${esc(t("kj.sb." + kt))}</p><p class="kj-kaki">${chips(ids)}</p></li>`).join("")}</ol>`).join("")}</section>`;
 }
 
-const tabel = (judul, kolom, baris) => `<h3 class="kj-rk-h3">${esc(judul)}</h3><div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(judul)}"><table><thead><tr>${kolom.map(([l, n]) => `<th scope="col"${n ? ` class="kj-rk-n"` : ""}>${esc(l)}</th>`).join("")}</tr></thead><tbody>${baris.join("")}</tbody></table></div>`;
+const tabel = (judul, kolom, baris) => `<h3 class="kj-rk-h3">${esc(judul)}</h3><div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(judul)}"><table class="jm-tabel"><thead><tr>${kolom.map(([l, n]) => `<th scope="col"${n ? ` class="kj-rk-n"` : ""}>${esc(l)}</th>`).join("")}</tr></thead><tbody>${baris.join("")}</tbody></table></div>`;
 const kosongDekat = () => `<p class="kj-cat">${esc(t("kj.sb.dekat.kosong"))} ${chipSt("menunggu")}</p>`;
 
 const WIL = { Indonesia: "nasional", "Jawa-Madura-Bali": "sis_jawa-bali", Sumatera: "sis_sumatera" };
