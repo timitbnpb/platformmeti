@@ -29,6 +29,14 @@ const KPV = {
   lencana: "- daftar daftar daftar daftar T T", laporan_warga: "- daftar daftar daftar daftar T T", surel_keluar: "- - - - - T T",
   minat_unit: "- daftar daftar daftar daftar T T", event_stan: "- daftar daftar daftar daftar T T", cek_fakta: "- daftar daftar daftar daftar T T",
   hukum_ringkas: "- B B B B T T", iuran_bayar: "- daftar daftar daftar daftar T T",
+  sikap_meti: "- sah putus sah sah T T",
+  macet_tinjau: "- B T T B T T",
+  statistik_anggota: "- - B - B(prov) B B",
+  perkenalan_pilihan: "- daftar daftar daftar daftar B B",
+  perkenalan: "- daftar T daftar daftar T T",
+  org_atur: "- - B B B T T",
+  org_undangan: "- daftar daftar daftar daftar T T",
+  org_anggota: "- daftar daftar daftar daftar T T",
 };
 const KODE_KPV = (s) => s.split(" ").map((x) => ({ "-": "-", B: "B", T: "T", "B(prov)": "B prov", diri: "T diri", "bukan-super": "T bukan-super",
   cabut: "T cabut", "cabut-bukan-super": "T cabut bukan-super", kirim: "T kirim", "kirim(prov)": "T kirim prov", daftar: "T daftar", sah: "B sah", putus: "T putus", catat: "T catat", konten: "B konten", tinjau: "T tinjau", milik: "T milik" })[x]);

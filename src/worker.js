@@ -34,6 +34,12 @@ import { rute as ruteAkademi } from "./akademi.js";
 import { rute as ruteKiriman } from "./kiriman.js";
 import { rute as ruteJejaring } from "./jejaring.js";
 import { rute as ruteIuran } from "./iuran.js";
+import { rute as ruteOrgPengguna } from "./org_pengguna.js";
+import { rute as rutePerkenalan } from "./perkenalan.js";
+import { rute as ruteStatistikAnggota } from "./statistik_anggota.js";
+import { rute as ruteMacet } from "./macet.js";
+import { rute as ruteSikap } from "./sikap.js";
+import { icsLengkap } from "./kalender_ics.js";
 import { rute as ruteSurelKeluar, jalankanPengingat, buletinTerjadwal } from "./surel_keluar.js";
 import { catatHit, perbaruiRentang } from "./lalin.js";
 import * as hak from "./hak.js";
@@ -67,7 +73,7 @@ const rutePemilik = {
 };
 
 // Tabel rute dikompilasi sekali: { metode, bagian[], fn }.
-const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
+const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
   const [metode, jalur] = k.split(" ");
   return { metode, bagian: jalur.split("/").slice(1), fn };
 });
@@ -216,10 +222,9 @@ async function halaman(req, env, url, akun) {
   if (path.startsWith("/og/")) return halamanOg(req, env, url);
   // Sematan <iframe>: satu-satunya rute yang boleh dibingkai (src/sematan.js); hanya angka ringkas publik.
   if (path.startsWith("/sematan/")) return halamanSematan(req, env, url);
+  // kalender.ics = berkas statis + tenggat konsultasi terbit dari D1 (fitur 84). Sesi sah atau token ics sah (token lama tetap sah); akun nonaktif tak lolos keduanya.
+  if (path === "/kalender.ics" && (req.method === "GET" || req.method === "HEAD") && (akun || (await icsSah(env, url.searchParams.get("t"))))) return halamanPrivat(await icsLengkap(env, req, url));
   if (!akun && !PUBLIK.test(path)) {
-    if (path === "/kalender.ics" && (await icsSah(env, url.searchParams.get("t")))) {
-      return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/kalender.ics", url), { method: req.method })));
-    }
     if (path === "/kalender.ics") return gagal("belum_masuk", 401, PRIVAT);
     return new Response(null, { status: 302, headers: { location: "/masuk?ke=" + encodeURIComponent(path + url.search), ...PRIVAT } });
   }

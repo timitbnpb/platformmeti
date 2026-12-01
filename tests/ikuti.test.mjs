@@ -4,6 +4,7 @@ import assert from "node:assert/strict";
 import { buatEnv } from "./_bantu.mjs";
 import worker from "../src/worker.js";
 import { ringkasanMingguan } from "../src/ikuti.js";
+import * as hak from "../src/hak.js";
 import { sha, acak } from "../src/util.js";
 
 let E, tutup;
@@ -20,6 +21,9 @@ const REGULASI = [{ id: "uu-1-2026", judul: "UU baru", tanggal_ditetapkan: iso(3
 const ASSETS = { fetch: async (req) => {
   const n = new URL(req.url).pathname;
   const baris = n === "/data/berita.json" ? BERITA : n === "/data/regulasi.json" ? REGULASI : null;
+  if (n === "/data/proyek_macet.json") return new Response(JSON.stringify({ dibangun_pada: iso(0).slice(0, 10), baris: [
+    { id: "pj_macet1", nama: "Proyek Macet Satu", kelas: "tinggi", naik: true }, { id: "pj_macet2", nama: "Proyek Macet Dua", kelas: "waspada", naik: true },
+    { id: "pj_macet3", nama: "Proyek Naik Tidak", kelas: "waspada", naik: false }, { id: "pj_macet4", nama: "Proyek Macet Empat", kelas: "kritis", naik: true }] }));
   if (n === "/data/topik/surya.json") return new Response(JSON.stringify({ id: "surya", diperbarui: iso(2).slice(0, 10), judul: { id: "Surya" } }));
   return baris ? new Response(JSON.stringify({ baris })) : new Response("x", { status: 404 });
 } };
@@ -110,4 +114,42 @@ test("tabel belum ada: 503 fitur_belum_aktif", async () => {
     assert.equal(r.status, 503);
     assert.equal((await r.json()).kode, "fitur_belum_aktif");
   } finally { await t2(); }
+});
+
+// ---- G45-507: butir lonceng macet (fitur 71) ----
+const akunObj = (nama, peran = "anggota") => ({ id: akunId[nama], peran, status: "aktif", nama });
+const ikutiApi = (nama, ref) => minta("/api/ikuti", { metode: "POST", json: { jenis: "proyek", ref }, nama });
+const butirMacet = async (nama, kini = SEKARANG) => (await ringkasanMingguan(E, akunObj(nama), kini)).item.filter((x) => x.tipe === "macet");
+
+test("macet: butir hanya bagi pengikut proyek dan hanya bila kelas naik pada potret dalam 7 hari", async () => {
+  await masuk("mc_cici"); await masuk("mc_dedi"); await masuk("mc_kur", "kurator");
+  for (const r of ["pj_macet1", "pj_macet3"]) assert.equal((await ikutiApi("mc_cici", r)).status, 201);
+  const b = await butirMacet("mc_cici");
+  assert.deepEqual(b.map((x) => [x.ref, x.kelas, x.judul]), [["pj_macet1", "tinggi", "Proyek Macet Satu"]], "pj_macet3 naik=false tidak ada butir");
+  assert.deepEqual(await butirMacet("mc_dedi"), [], "bukan pengikut");
+  assert.deepEqual(await butirMacet("mc_cici", SEKARANG + 20 * 86400e3), [], "potret lebih tua dari jendela 7 hari");
+  assert.equal(b.length, 1, "satu butir per proyek");
+});
+
+test("macet: abaikan dan selesai dari kurator menyembunyikan, pantau tetap tampil, abaikan yang lewat tanggal muncul lagi", async () => {
+  const kur = akunObj("mc_kur", "kurator");
+  const besok = new Date(SEKARANG + 7 * 3600e3 + 86400e3).toISOString().slice(0, 10);
+  for (const r of ["pj_macet2", "pj_macet4"]) await ikutiApi("mc_dedi", r);
+  assert.equal((await butirMacet("mc_dedi")).length, 2);
+  await hak.macetTinjauSet(E, kur, "pj_macet2", { putusan: "abaikan", alasan: "Menunggu bukti dari pengembang", sampai: besok });
+  assert.deepEqual((await butirMacet("mc_dedi")).map((x) => x.ref), ["pj_macet4"], "abaikan menyembunyikan");
+  assert.equal((await butirMacet("mc_dedi", SEKARANG + 2 * 86400e3)).length, 2, "dua hari kemudian abaikan (sampai besok) lewat, butir kembali");
+  // tanggal abaikan sudah lewat (simulasi: ubah langsung di D1 ke kemarin) -> butir kembali
+  await E.DB.prepare("UPDATE macet_tinjau SET sampai = date('now', '-2 day') WHERE proyek_id = 'pj_macet2'").run();
+  assert.deepEqual((await butirMacet("mc_dedi")).map((x) => x.ref).sort(), ["pj_macet2", "pj_macet4"], "putusan berlaku sampai tanggalnya");
+  await hak.macetTinjauSet(E, kur, "pj_macet4", { putusan: "pantau" });
+  assert.equal((await butirMacet("mc_dedi")).length, 2, "pantau tidak menyembunyikan");
+  await hak.macetTinjauSet(E, kur, "pj_macet4", { putusan: "selesai" });
+  assert.deepEqual((await butirMacet("mc_dedi")).map((x) => x.ref), ["pj_macet2"], "selesai menyembunyikan");
+});
+
+test("macet: lewat rute GET /api/ikuti/ringkasan butir muncul bagi pengikut dan tidak bagi akun lain", async () => {
+  const a = await minta("/api/ikuti/ringkasan", { nama: "mc_cici" }), b = await minta("/api/ikuti/ringkasan", { nama: "ani" });
+  assert.ok(a.j.item.some((x) => x.tipe === "macet" && x.ref === "pj_macet1"));
+  assert.ok(!b.j.item.some((x) => x.tipe === "macet"));
 });

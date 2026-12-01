@@ -53,6 +53,10 @@ const BEKU = {
   "0041_lencana_laporan_surel.sql": "0dcf1886af3e03c57f29cc6032a984f26cd0cb95e9c734b523302a0346654b4c",
   "0042_minat_fakta.sql": "43aed8355f8c9f2e601193165f4f2584bf3d939e04c0329ca9f7bf9bf31ab554",
   "0043_ringkas_iuran.sql": "97ee6e6ff9ec793d209b6cfbebbe16431ede6905b0e5268235f2bd0bf4d49352",
+  "0044_ics_versi.sql": "b01608a30a6c43dc9f340ce7ea89662d2be4a084fcd6cb1cea4353b0c0b95cc4",
+  "0045_org_pengguna.sql": "174c6cdeda2b62fa117bb651d7f9fd90d107e677d00447791061eca05e64071a",
+  "0046_perkenalan.sql": "952384eed60aed649d3e11239c23dcb83adaa2171340d4aa28fb719bb03a6369",
+  "0047_sikap_meti.sql": "df7bfd2ca86fcaedaa820d2ad70d21d32985e82ea2c408666e1ad1474601b5f9",
 };
 const berkas = readdirSync(DIR).filter((f) => f.endsWith(".sql")).sort();
 

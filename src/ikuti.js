@@ -62,6 +62,25 @@ export async function ringkasanMingguan(env, akun, kini = Date.now()) {
       if (tdr.has(x.id) && w) item.push({ tipe: "tender", jenis: "tender", ref: x.id, judul: x.judul, tahap: x.tahap, waktu: Math.floor(Date.parse(w) / 1000) });
     }
   }
+  // Peringatan proyek macet (fitur 71, G45-507): butir HANYA bagi pengikut proyek. Sumber: potret harian proyek_macet.json (pipa); butir bila `naik` (kelas naik terhadap potret
+  // sebelumnya) dan potret dibangun dalam jendela 7 hari. Putusan kurator (D1): abaikan yang masih berlaku dan selesai menyembunyikan; pantau tetap tampil. Satu butir per proyek per ringkasan;
+  // batas sekali per 30 hari dijaga `naik` yang hanya menyala pada potret saat kelas naik (tanpa penyimpan status, pola ringkasanMingguan).
+  if (pro.size) {
+    const mc = await bacaPotret(env, "https://aset.internal", "proyek_macet");
+    if (typeof mc?.dibangun_pada === "string" && mc.dibangun_pada >= sejakIso.slice(0, 10)) {
+      const sembunyi = new Set(((await hak.macetTinjauDaftar(env, akun, new Date(kini + 7 * 3600e3).toISOString().slice(0, 10))) ?? []).filter((x) => x.putusan !== "pantau").map((x) => x.proyek_id));
+      for (const b of mc.baris ?? []) {
+        if (b.naik === true && pro.has(b.id) && !sembunyi.has(b.id)) item.push({ tipe: "macet", jenis: "proyek", ref: b.id, judul: b.nama, kelas: b.kelas, waktu: Math.floor(Date.parse(mc.dibangun_pada) / 1000) });
+      }
+    }
+  }
+  // Tenggat konsultasi (fitur 84, G45-603): dokumen terbit yang diikuti (ref "kons:<id>"); butir hanya saat sisa hari tepat 14, 7, 3, atau 1, dihitung saat dibaca (ALGORITMA 6).
+  if ([...ikut("regulasi")].some((r) => r.startsWith("kons:"))) {
+    for (const d of (await hak.konsTenggatIkut(env, akun)) ?? []) {
+      const sisa = hak.sisaTenggat(d.tenggat, kini);
+      if (hak.TITIK_TENGGAT.includes(sisa)) item.push({ tipe: "tenggat", jenis: "regulasi", ref: "kons:" + d.id, judul: d.judul, tenggat: d.tenggat, sisa, waktu: Math.floor(Date.parse(d.tenggat + "T23:59:00+07:00") / 1000) - sisa * 86400 });
+    }
+  }
   item.sort((a, b) => b.waktu - a.waktu);
   return { sejak, item: item.slice(0, 80), baru: item.filter((x) => x.waktu > d.lihat).length };
 }

@@ -70,6 +70,14 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Klaim untuk cek fakta; akun hanya miliknya, yang lain hanya yang sudah diputus, putusan hanya admin dan super {cek_fakta} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Ringkasan mesin per peraturan (tembolok); akun masuk membaca, dibuat hanya admin dan super, memanggil AI dengan batas laju dan plafon harian {hukum_ringkas} | - | B | B | B | B | T | T |
 | Pembayaran perpanjangan iuran; akun hanya miliknya, jumlah ditentukan server, tinjau bukti hanya admin dan super, lunas Midtrans lewat jalur sistem {iuran_bayar} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Sikap resmi METI (G45-703, fitur 85); AN, KR, WL hanya yang naskahnya disahkan, AD memasukkan, PG menyetujui dan mencabut (dua kunci) {sikap_meti} | - | B sah | T putus | B sah | B sah | T | T |
+| Putusan atas peringatan proyek macet (G45-505, fitur 71); semua yang masuk membaca putusan aktif, kurator ke atas menulis (abaikan wajib alasan dan tanggal) {macet_tinjau} | - | B | T | T | B | T | T |
+| Statistik keanggotaan (G45-302, fitur 70); agregat tanpa nama atau kontak, WL hanya provinsinya, sel di bawah 5 ditekan {statistik_anggota} | - | - | B | - | B prov | B | B |
+| Pilihan menerima perkenalan (opt-out); milik sendiri {perkenalan_pilihan} | - | T daftar | T daftar | T daftar | T daftar | B | B |
+| Permintaan perkenalan lewat sekretariat (G45-203); AN, KR, WL hanya sebagai pemohon atau target, PG, AD, SA antrean sekretariat, tanpa kontak {perkenalan} | - | T daftar | T | T daftar | T daftar | T | T |
+| Kategori dan kursi organisasi; admin dan super menetapkan {org_atur} | - | - | B | B | B | T | T |
+| Undangan ke organisasi; hanya pemilik atau pengelola organisasi itu, hanya hash tersimpan {org_undangan} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Tim organisasi (G45-103, fitur 65); akun hanya baris organisasinya sendiri, peran organisasi diperiksa orgPeran, admin dan super semua {org_anggota} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 
 Penjelasan dan aturan sel:
 

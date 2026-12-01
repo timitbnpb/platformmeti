@@ -45,8 +45,17 @@ const tolak = async (sql, ...p) => { await assert.rejects(() => DB.prepare(sql).
 const ok = (sql, ...p) => DB.prepare(sql).bind(...p).run();
 const hex = (n) => 'a'.repeat(n);
 
-test('berkas bernomor urut tanpa lompatan', () => {
-  BERKAS.forEach((f, i) => assert.ok(f.startsWith(String(i + 1).padStart(4, '0')), f));
+// Nomor 0048 dan 0049 DICADANGKAN gelombang 5 (DESAIN-TEKNIS gelombang-4 §2: 0048 klub_pembeli, 0049 rilis_tur); gelombang 4 memakai 0045, 0046, 0047, 0050.
+// Lompatan hanya sah di nomor cadangan itu; berkas gelombang 5 mengisinya kelak.
+const CADANGAN = ['0048', '0049'];
+test('berkas bernomor urut tanpa lompatan (kecuali nomor cadangan gelombang 5)', () => {
+  const nomor = BERKAS.map((f) => f.slice(0, 4));
+  let harap = 1;
+  for (const n of nomor) {
+    while (CADANGAN.includes(String(harap).padStart(4, '0')) && String(harap).padStart(4, '0') !== n) harap++;
+    assert.equal(n, String(harap).padStart(4, '0'), 'lompatan di ' + n);
+    harap++;
+  }
   assert.equal(BERKAS.length, BERKAS.length); // urutan tanpa lompatan dicek di atas; jumlah mengikuti berkas
 });
 

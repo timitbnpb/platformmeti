@@ -29,7 +29,13 @@ const KOLOM_NASKAH = [["Pasal", 1600, "label"], ["Naskah asli", 4800, "asli"], [
 export const rute = {
   // Literal lebih dulu dari :id (pencocokan berurutan).
   "GET /api/konsultasi": async (req, env, ctx, p) => {
-    const r = await hak.konsDaftar(env, perlu(p));
+    const akun = perlu(p);
+    const q = new URL(req.url).searchParams;
+    if (q.get("tenggat") === "1") { // kalender konsultasi (fitur 84): hanya dokumen TERBIT bertenggat, rentang [dari, sampai] opsional; draf dan arsip tak pernah keluar di sini
+      const t = await hak.konsTenggatDaftar(env, akun, { dari: q.get("dari"), sampai: q.get("sampai") });
+      return t ? json({ baris: t }, 200, PRIVAT) : NONAKTIF();
+    }
+    const r = await hak.konsDaftar(env, akun);
     return r ? json(r, 200, PRIVAT) : NONAKTIF();
   },
   "GET /api/konsultasi/anggota": async (req, env, ctx, p) => {

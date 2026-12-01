@@ -158,6 +158,19 @@ export async function cacheTepi(req, ctx, bikin, detik = 300) {
   return res;
 }
 
+// Cache API untuk respons berautentikasi yang SUDAH lolos gerbang sesi atau peran dan isinya sama bagi semua pemanggil dengan kunci itu (agregat, daftar putusan).
+// Kunci = URL internal (bukan jalur publik), jadi tidak bisa diminta langsung; klien tetap menerima PRIVAT. Tanpa Cache API (uji Node) selalu menghitung.
+export async function cachePrivat(ctx, kunciUrl, detik, bikin) {
+  const c = globalThis.caches?.default;
+  const k = new Request(kunciUrl);
+  const kena = c && (await c.match(k));
+  if (kena) return json(await kena.json(), 200, { ...PRIVAT, "x-cache": "hit" });
+  const data = await bikin();
+  if (c) ctx?.waitUntil?.(c.put(k, json(data, 200, { "cache-control": `max-age=${detik}` })));
+  return json(data, 200, PRIVAT);
+}
+export const hapusCachePrivat = (kunciUrl) => globalThis.caches?.default?.delete(new Request(kunciUrl)) ?? Promise.resolve(false);
+
 // `ke` pengalihan: hanya jalur relatif di situs sendiri.
 export function jalurAman(ke, bawaan = "/") {
   return typeof ke === "string" && /^\/(?![/\\])[^\s\\]*$/.test(ke) && ke.length <= 200 ? ke : bawaan;
