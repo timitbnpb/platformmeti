@@ -1,0 +1,488 @@
+{
+ "lapis": "publik",
+ "catatan": "Registri besaran awal (G45-402). Nilai tiap sumber disalin dari berkas di public/data dan dijaga `asal` (gerbang-konsistensi-data). Bidang definisi yang belum diketahui dibiarkan null (bukan tebakan): kurator melengkapinya lewat PR. Ember mengompilasi data pihak lain, jadi kesesuaian dengan IRENA bukan bukti independen.",
+ "besaran": [
+  {
+   "id": "kapasitas-surya-2024",
+   "nama": {
+    "id": "Kapasitas terpasang surya Indonesia 2024",
+    "en": "Installed capacity solar Indonesia 2024"
+   },
+   "satuan": "MW",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 940.97,
+     "satuan": "MW",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2024;teknologi=surya].kapasitas_mw"
+     }
+    },
+    {
+     "id": "ember",
+     "nilai": 0.94,
+     "satuan": "GW",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-07",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tingkat_bukti": "kajian",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "ember_bulanan.json",
+      "jalur": "baris.[tahun=2024;sumber_listrik=Solar].kapasitas_gw"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2024;teknologi=surya].kapasitas_mw",
+     "desimal": 2
+    }
+   ]
+  },
+  {
+   "id": "pembangkitan-surya-2024",
+   "nama": {
+    "id": "Pembangkitan surya Indonesia 2024",
+    "en": "Generation solar Indonesia 2024"
+   },
+   "satuan": "GWh",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 1350.98,
+     "satuan": "GWh",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2024;teknologi=surya].pembangkitan_gwh"
+     }
+    },
+    {
+     "id": "ember",
+     "nilai": 1.421,
+     "satuan": "TWh",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-07",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tingkat_bukti": "kajian",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "ember_bulanan.json",
+      "jalur": "baris.[tahun=2024;sumber_listrik=Solar].generasi_twh"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2024;teknologi=surya].pembangkitan_gwh",
+     "desimal": 2
+    }
+   ]
+  },
+  {
+   "id": "kapasitas-hidro-2024",
+   "nama": {
+    "id": "Kapasitas terpasang PLTA Indonesia 2024",
+    "en": "Installed capacity hydropower Indonesia 2024"
+   },
+   "satuan": "MW",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 7052.47,
+     "satuan": "MW",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2024;teknologi=air].kapasitas_mw"
+     }
+    },
+    {
+     "id": "ember",
+     "nilai": 7.05,
+     "satuan": "GW",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-07",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tingkat_bukti": "kajian",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "ember_bulanan.json",
+      "jalur": "baris.[tahun=2024;sumber_listrik=Hydro].kapasitas_gw"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2024;teknologi=air].kapasitas_mw",
+     "desimal": 2
+    }
+   ]
+  },
+  {
+   "id": "pembangkitan-hidro-2024",
+   "nama": {
+    "id": "Pembangkitan PLTA Indonesia 2024",
+    "en": "Generation hydropower Indonesia 2024"
+   },
+   "satuan": "GWh",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 27290,
+     "satuan": "GWh",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2024;teknologi=air].pembangkitan_gwh"
+     }
+    },
+    {
+     "id": "ember",
+     "nilai": 33.351,
+     "satuan": "TWh",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-07",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tingkat_bukti": "kajian",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "ember_bulanan.json",
+      "jalur": "baris.[tahun=2024;sumber_listrik=Hydro].generasi_twh"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2024;teknologi=air].pembangkitan_gwh",
+     "desimal": 2
+    }
+   ]
+  },
+  {
+   "id": "kapasitas-bayu-2024",
+   "nama": {
+    "id": "Kapasitas terpasang bayu Indonesia 2024",
+    "en": "Installed capacity wind Indonesia 2024"
+   },
+   "satuan": "MW",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 152.3,
+     "satuan": "MW",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2024;teknologi=bayu].kapasitas_mw"
+     }
+    },
+    {
+     "id": "ember",
+     "nilai": 0.15,
+     "satuan": "GW",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-07",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tingkat_bukti": "kajian",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "ember_bulanan.json",
+      "jalur": "baris.[tahun=2024;sumber_listrik=Wind].kapasitas_gw"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2024;teknologi=bayu].kapasitas_mw",
+     "desimal": 2
+    }
+   ]
+  },
+  {
+   "id": "pembangkitan-bayu-2024",
+   "nama": {
+    "id": "Pembangkitan bayu Indonesia 2024",
+    "en": "Generation wind Indonesia 2024"
+   },
+   "satuan": "GWh",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 7.7,
+     "satuan": "GWh",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2024;teknologi=bayu].pembangkitan_gwh"
+     }
+    },
+    {
+     "id": "ember",
+     "nilai": 0.467,
+     "satuan": "TWh",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-07",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tingkat_bukti": "kajian",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "ember_bulanan.json",
+      "jalur": "baris.[tahun=2024;sumber_listrik=Wind].generasi_twh"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2024;teknologi=bayu].pembangkitan_gwh",
+     "desimal": 2
+    }
+   ]
+  },
+  {
+   "id": "kapasitas-surya-2025",
+   "nama": {
+    "id": "Kapasitas terpasang surya Indonesia 2025",
+    "en": "Installed capacity surya Indonesia 2025"
+   },
+   "satuan": "MW",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 1493.97,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2025;teknologi=surya].kapasitas_mw"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2025;teknologi=surya].kapasitas_mw",
+     "desimal": 2
+    },
+    {
+     "berkas": "proyek_rekon.json",
+     "jalur": "kapasitas.surya.nasional_mw",
+     "desimal": 2
+    }
+   ]
+  },
+  {
+   "id": "kapasitas-hidro-2025",
+   "nama": {
+    "id": "Kapasitas terpasang hidro Indonesia 2025",
+    "en": "Installed capacity hidro Indonesia 2025"
+   },
+   "satuan": "MW",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 7587.47,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2025;teknologi=air].kapasitas_mw"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2025;teknologi=air].kapasitas_mw",
+     "desimal": 2
+    },
+    {
+     "berkas": "proyek_rekon.json",
+     "jalur": "kapasitas.hidro.nasional_mw",
+     "desimal": 2
+    }
+   ]
+  },
+  {
+   "id": "kapasitas-panas-bumi-2025",
+   "nama": {
+    "id": "Kapasitas terpasang panas bumi Indonesia 2025",
+    "en": "Installed capacity panas bumi Indonesia 2025"
+   },
+   "satuan": "MW",
+   "basis": "periode",
+   "sumber": [
+    {
+     "id": "irena",
+     "nilai": 2743.76,
+     "satuan": "MW",
+     "tahun_data": 2025,
+     "tanggal_data": "2025-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": null,
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kapasitas_tren.json",
+      "jalur": "baris.[tahun=2025;teknologi=panas_bumi].kapasitas_mw"
+     }
+    }
+   ],
+   "dipakai_di": [
+    {
+     "berkas": "kapasitas_tren.json",
+     "jalur": "baris.[tahun=2025;teknologi=panas_bumi].kapasitas_mw",
+     "desimal": 2
+    },
+    {
+     "berkas": "proyek_rekon.json",
+     "jalur": "kapasitas.panas-bumi.nasional_mw",
+     "desimal": 2
+    }
+   ]
+  }
+ ],
+ "cakupan": [
+  {
+   "id": "cakupan-surya",
+   "berkas": "proyek_rekon.json",
+   "jalur_terlacak": "kapasitas.surya.terlacak_mw",
+   "jalur_nasional": "kapasitas.surya.nasional_mw"
+  },
+  {
+   "id": "cakupan-hidro",
+   "berkas": "proyek_rekon.json",
+   "jalur_terlacak": "kapasitas.hidro.terlacak_mw",
+   "jalur_nasional": "kapasitas.hidro.nasional_mw"
+  },
+  {
+   "id": "cakupan-panas-bumi",
+   "berkas": "proyek_rekon.json",
+   "jalur_terlacak": "kapasitas.panas-bumi.terlacak_mw",
+   "jalur_nasional": "kapasitas.panas-bumi.nasional_mw"
+  }
+ ]
+}

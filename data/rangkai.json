@@ -12,6 +12,18 @@
      ]
     },
     {
+     "skrip": "scripts/pipa/rekonsiliasi.mjs",
+     "jadwal": [
+      "harian"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/proyek_macet.mjs",
+     "jadwal": [
+      "harian"
+     ]
+    },
+    {
      "skrip": "scripts/pipa/indeks_cari.mjs",
      "jadwal": [
       "manual"

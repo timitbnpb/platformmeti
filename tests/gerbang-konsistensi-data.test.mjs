@@ -33,3 +33,26 @@ test('fixture jahat: pemeriksa MERAH untuk id mati, berkas hilang, dan selisih h
   assert.equal(h.gagal.selisih_ringkas.find((x) => x.kunci === 'proyek').selisih, 1);
   assert.equal(h.peringatan.duplikat.length, 1, 'duplikat nama+teknologi+MW+provinsi');
 });
+
+// G45-404: angka rujukan rekonsiliasi (fitur 57). Tiap `dipakai_di` harus sama dengan angka rujukan setelah pembulatan layar,
+// dan tiap `asal` sumber registri harus sama dengan berkasnya (registri tidak boleh basi).
+import fs from 'node:fs';
+import { bangun, bacaData } from '../scripts/pipa/rekonsiliasi.mjs';
+const regNyata = () => JSON.parse(fs.readFileSync(new URL('../data/rekonsiliasi/besaran.json', import.meta.url), 'utf8'));
+const putNyata = () => JSON.parse(fs.readFileSync(new URL('../data/rekonsiliasi/putusan.json', import.meta.url), 'utf8'));
+
+test('angka rujukan: nilai di tiap dipakai_di dan asal sumber sama dengan registri (data nyata)', () => {
+  const reg = regNyata(), p = bangun(reg, putNyata(), bacaData);
+  assert.ok(reg.besaran.length >= 5 && reg.besaran.some((b) => b.dipakai_di?.length), 'penjaga hijau-kosong: registri terbaca');
+  assert.deepEqual(p.selisih_registri, []);
+  const potret = JSON.parse(fs.readFileSync(new URL('../public/data/rekonsiliasi.json', import.meta.url), 'utf8'));
+  assert.deepEqual(potret, JSON.parse(JSON.stringify(p)), 'public/data/rekonsiliasi.json basi: jalankan node scripts/pipa/rekonsiliasi.mjs');
+});
+
+test('fixture jahat: dipakai_di bernilai beda dan asal basi MERAH', () => {
+  const reg = regNyata();
+  const surya = reg.besaran.find((b) => b.id === 'kapasitas-surya-2025');
+  const jahat = { ...reg, besaran: [{ ...surya, sumber: [{ ...surya.sumber[0], nilai: surya.sumber[0].nilai + 1 }], dipakai_di: [{ berkas: 'proyek_rekon.json', jalur: 'kapasitas.surya.nasional_mw', desimal: 2 }] }] };
+  const s = bangun(jahat, putNyata(), bacaData).selisih_registri;
+  assert.deepEqual(s.map((x) => x.jenis).sort(), ['asal', 'dipakai_di']);
+});

@@ -1,0 +1,4 @@
+{
+ "catatan": "Putusan kurator atas angka rujukan: { id_besaran: { sumber_id, alasan } }. Alasan wajib; tanpa alasan putusan diabaikan. Kosong = rujukan menurut tingkat bukti lalu tanggal data.",
+ "putusan": {}
+}
