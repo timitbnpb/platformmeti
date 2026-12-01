@@ -232,6 +232,7 @@
       "POST /api/ikuti/lihat": "tests/e2e/rute-peran.test.mjs",
       "POST /api/iuran/bayar-online": "tests/e2e/rute-peran.test.mjs",
       "POST /api/iuran/bukti": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/kalender/tautan/cabut": "tests/e2e/rute-peran.test.mjs",
       "POST /api/keluar": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kerja": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kerja/:id/minat": "tests/e2e/rute-peran.test.mjs",
@@ -3300,6 +3301,19 @@
           "tamu"
         ]
       },
+      "POST /api/kalender/tautan/cabut": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/keluar": {
         "benar": [
           "anggota",
@@ -4253,7 +4267,7 @@
       "POST /api/langganan/berhenti": "Berhenti newsletter bertoken (API_PUBLIK).",
       "POST /api/masuk": "Alur masuk (API_PUBLIK)."
     },
-    "jumlah_minimal": 305,
+    "jumlah_minimal": 306,
     "belum_batas": 2
   }
 }

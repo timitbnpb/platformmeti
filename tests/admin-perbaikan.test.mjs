@@ -5,6 +5,7 @@ import { buatEnv, minta } from "./_bantu.mjs";
 import worker from "../src/worker.js";
 import { sha, acak } from "../src/util.js";
 import { normalisasiHalaman } from "../src/admin.js";
+import { HOST_FOTO } from "../src/foto_berita.js";
 
 let E, tutup, cookie;
 const asliFetch = globalThis.fetch;
@@ -15,6 +16,7 @@ const get = (jalur, ip = "203.0.113.9") => worker.fetch(minta(jalur, { ip, cooki
 
 before(async () => {
   ({ env: E, tutup } = await buatEnv());
+  HOST_FOTO.add("img.test"); // host uji; daftar putih produksi ditagih tests/worker-keamanan-lanjut.test.mjs
   const foto = {};
   for (let i = 0; i < 40; i++) foto["foto" + String(i).padStart(3, "0") + "x"] = `https://img.test/${i}.jpg`;
   E.ASSETS = { fetch: async () => new Response(JSON.stringify(foto), { headers: { "content-type": "application/json" } }) };

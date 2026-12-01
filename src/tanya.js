@@ -30,13 +30,18 @@ function uraiJson(r) {
   try { return JSON.parse(x.slice(a, b + 1)); } catch { return null; }
 }
 
+// Vektor disaring selevel pencarian kata kunci: hanya jenis lapis data umum (SUMBER di scripts/pipa/tanya_indeks.mjs) dan bukan jalur lapis anggota/orang/pakar.
+export const JENIS_VEKTOR = new Set(["Organisasi", "Proyek", "Regulasi", "Isu", "PSN", "PLTU", "Program", "Kawasan", "Sistem PLN", "Pustaka", "Istilah", "Pasar listrik hijau", "Pemasok global", "Data riset"]);
+const LAPIS_ANGGOTA = /^\/(orang|pakar|anggota|profil|akun|admin|pesan|konsultasi|kontak)(\/|\?|#|$)/i;
+export const vektorBoleh = (m) => JENIS_VEKTOR.has(m?.jenis) && typeof m.teks === "string" && !LAPIS_ANGGOTA.test(String(m.url ?? ""));
+
 async function cariVektor(env, q) {
   if (typeof env.AI?.run !== "function" || typeof env.VECTORIZE?.query !== "function") return [];
   try {
     const v = (await env.AI.run(MODEL_EMBED, { text: [q] }))?.data?.[0];
     if (!Array.isArray(v)) return [];
     const r = await env.VECTORIZE.query(v, { topK: MAKS_VEKTOR, returnMetadata: "all" });
-    return (r?.matches || []).filter((m) => m.score >= MIN_SKOR && typeof m.metadata?.teks === "string").map((m) => potongan(m.metadata, m.metadata.teks));
+    return (r?.matches || []).filter((m) => m.score >= MIN_SKOR && vektorBoleh(m.metadata)).map((m) => potongan(m.metadata, m.metadata.teks));
   } catch (e) { console.error("tanya vektor", e?.message); return []; }
 }
 

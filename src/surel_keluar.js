@@ -4,7 +4,7 @@
 // D1 hanya lewat hak.js.
 import * as hak from "./hak.js";
 import { ringkasanMingguan } from "./ikuti.js";
-import { bacaBody, Galat, gagal, json, perlu, PRIVAT, samaTetap } from "./util.js";
+import { peringatSalt, bacaBody, Galat, gagal, json, perlu, PRIVAT, samaTetap } from "./util.js";
 
 const ADM = ["admin", "super"];
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
@@ -17,6 +17,7 @@ export const RE_TOKEN_INGAT = /^p(\d{1,9})\.([0-9a-f]{32})$/;
 const heksa = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 export async function tokenIngat(env, akunId) {
   const r = env.EVENT_RAHASIA || env.KTA_RAHASIA || env.ICS_RAHASIA || env.IP_SALT;
+  peringatSalt("PENGINGAT_RAHASIA", env, r);
   if (!r) throw new Galat("layanan");
   const k = await crypto.subtle.importKey("raw", new TextEncoder().encode("ingat|" + r), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   return `p${akunId}.${heksa(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode("ingat:" + akunId))).slice(0, 32)}`;

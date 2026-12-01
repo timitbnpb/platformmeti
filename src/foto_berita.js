@@ -3,6 +3,65 @@ import * as hak from "./hak.js";
 import { gagal, ipHash } from "./util.js";
 
 const MAKS = 2 * 1024 * 1024, TTL = 30 * 86400;
+// Daftar putih host gambar (turunan berita_foto.json). Host baru di data wajib ditambah di sini; tests/foto-berita-host.test.mjs menagihnya.
+export const HOST_FOTO = new Set([
+  "akcdn.detik.net.id",
+  "analisadaily.com",
+  "apicms.thestar.com.my",
+  "asset.kompas.com",
+  "assets.investegate.co.uk",
+  "assets.newsweek.com",
+  "awsimages.detik.net.id",
+  "bali.tribunnews.com",
+  "bandung.bisnis.com",
+  "belitung.tribunnews.com",
+  "bisnis.tempo.co",
+  "bl-i.thgim.com",
+  "cassette.sphdigital.com.sg",
+  "cdn-assets.jawapos.com",
+  "cdn.alanbatnews.net",
+  "cdn0-production-images-kly.akamaized.net",
+  "cdn1-production-images-kly.akamaized.net",
+  "cdn1.miragenews.com",
+  "cdnmedia.beritajatim.com",
+  "cloud.jpnn.com",
+  "d32r1sh890xpii.cloudfront.net",
+  "en.tempo.co",
+  "english.news.cn",
+  "foto.kontan.co.id",
+  "g.foolcdn.com",
+  "greentechlead.com",
+  "hijau.bisnis.com",
+  "i0.wp.com",
+  "image.vietnamnews.vn",
+  "img.etimg.com",
+  "img.idxchannel.com",
+  "img.okezone.com",
+  "img.tradearabia.com",
+  "img2.beritasatu.com",
+  "imgcdn.harianjogja.com",
+  "jateng.tribunnews.com",
+  "kupang.tribunnews.com",
+  "market.bisnis.com",
+  "media.koran-jakarta.com",
+  "media.suara.com",
+  "pict.sindonews.com",
+  "pontianak.tribunnews.com",
+  "rri-portal-app-assets.obs.ap-southeast-4.myhuaweicloud.com",
+  "s.yimg.com",
+  "static.republika.co.id",
+  "sumatra.bisnis.com",
+  "thumb.viva.co.id",
+  "thumb.viva.id",
+  "wartakota.tribunnews.com",
+  "www.business-standard.com",
+  "www.fastmarkets.com",
+  "www.forbes.com",
+  "www.freemalaysiatoday.com",
+  "www.mpoc.org.my",
+  "www.ruangenergi.com",
+  "www.tribunnews.com",
+]);
 let PETA = null; // ponytail: cache per isolat; data baru terbaca setelah isolat daur ulang.
 
 async function peta(env, url) {
@@ -20,6 +79,8 @@ async function foto(req, env, ctx, { params }) {
   if (!/^[a-z0-9]{6,20}$/.test(params.id) || new URL(req.url).search) return tak();
   const u = (await peta(env, req.url))[params.id];
   if (typeof u !== "string" || !/^https:\/\//.test(u)) return tak();
+  let host; try { host = new URL(u).hostname; } catch { return tak(); }
+  if (!HOST_FOTO.has(host)) return tak();
   const kunci = new Request(new URL(req.url).origin + "/api/foto-berita/" + params.id);
   const c = globalThis.caches?.default, kena = c && (await c.match(kunci));
   if (kena) return kena;

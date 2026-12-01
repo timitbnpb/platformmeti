@@ -612,9 +612,17 @@ export async function anggotaCatat(env, akun, { anggotaId, aksi, data = null, ca
 const ADM_HAK = ["admin", "super"];
 const KURASI_HAK = ["kurator", "admin", "super"]; // koreksi: MATRIKS sel T untuk KR, AD, SA
 const gerbangAdm = (akun, himpunan = ADM_HAK) => { if (!akun || !himpunan.includes(akun.peran)) throw tolak("admin: peran tidak berhak"); };
-const tanpaTabel = async (fn) => {
+// lunak=true: pembaca opsional yang boleh turun ke null (tetap dicatat); selebihnya galat keras agar rute membalas 503.
+const tanpaTabel = async (fn, lunak = false) => {
   try { return await fn(); }
-  catch (e) { if (/no such table/i.test(String(e?.message) + String(e?.cause?.message))) return null; throw e; }
+  catch (e) {
+    const m = /no such table:?\s*([\w.]+)/i.exec(String(e?.message) + String(e?.cause?.message));
+    if (!m) throw e;
+    // Galat keras berlabel (bukan null senyap): log di server, klien hanya menerima 503 "layanan" tanpa SQL.
+    console.error(`skema: tabel ${m[1]} belum ada, migrasi belum diterapkan`);
+    if (lunak) return null;
+    throw new Galat("fitur_belum_aktif", 503);
+  }
 };
 const HALAMAN_ADM = 50;
 const jejakAdm = (env, akun, aksi, tabel, barisId, ringkas) =>
@@ -686,7 +694,7 @@ export async function kontenBaca(env) {
     const o = Object.fromEntries(KUNCI_KONTEN.map((k) => [k, null]));
     for (const r of (await env.DB.prepare("SELECT kunci, isi FROM konten_beranda").all()).results) { try { o[r.kunci] = JSON.parse(r.isi); } catch { /* isi rusak = null */ } }
     return o;
-  });
+  }, true);
 }
 export async function kontenSimpan(env, akun, kunci, isi) {
   gerbangAdm(akun);
@@ -1269,7 +1277,7 @@ export async function ktaBaca(env, akun, id) {
 // Log penyuntingan anggota untuk pencarian klaim (nama saja yang keluar ke klien; penyaringan di rute).
 export async function ktaAnggotaLog(env, akun) {
   gerbangMasuk(akun);
-  return tanpaTabel(async () => (await env.DB.prepare("SELECT id, anggota_id, aksi, data FROM anggota_ubah ORDER BY id LIMIT 5000").all()).results);
+  return tanpaTabel(async () => (await env.DB.prepare("SELECT id, anggota_id, aksi, data FROM anggota_ubah ORDER BY id LIMIT 5000").all()).results, true);
 }
 // Klaim keanggotaan: baris 'tertunda' milik akun. UNIQUE (akun, anggota) -> 409.
 export async function ktaAjukan(env, akun, { anggotaId, nama, instansi = null, jenis, nonce, ipHash = null }) {
@@ -1455,6 +1463,28 @@ export async function bacaSesi(env, idHash) {
 
 export async function akunAktif(env, id) {
   return !!(await env.DB.prepare("SELECT 1 AS x FROM akun WHERE id = ? AND status = 'aktif'").bind(id).first());
+}
+
+// Versi tautan ICS akun aktif: null = akun tak aktif; 0 bila belum pernah dicabut. Tabel belum ada (0044) = 0.
+export async function icsVersi(env, id) {
+  const a = await env.DB.prepare("SELECT 1 AS x FROM akun WHERE id = ? AND status = 'aktif'").bind(id).first();
+  if (!a) return null;
+  try { return (await env.DB.prepare("SELECT versi FROM akun_ics WHERE akun_id = ?").bind(id).first())?.versi ?? 0; }
+  catch (e) { if (/no such table/i.test(String(e?.message) + String(e?.cause?.message))) return 0; throw e; }
+}
+// Cabut semua tautan ICS lama akun sendiri: naikkan versi + jejak dalam satu batch. Hasil versi baru.
+export async function icsCabut(env, akun) {
+  gerbangMasuk(akun);
+  try {
+    await env.DB.batch([
+      env.DB.prepare("INSERT INTO akun_ics (akun_id, versi) VALUES (?, 1) ON CONFLICT(akun_id) DO UPDATE SET versi = versi + 1").bind(akun.id),
+      jejakAdm(env, akun, "cabut", "akun_ics", akun.id, "cabut tautan kalender"),
+    ]);
+  } catch (e) {
+    if (/no such table/i.test(String(e?.message) + String(e?.cause?.message))) { console.error("skema: tabel akun_ics belum ada, migrasi belum diterapkan"); throw new Galat("layanan", 503); }
+    throw terjemah(e);
+  }
+  return icsVersi(env, akun.id);
 }
 
 export async function hapusSesi(env, idHash) {
@@ -2028,10 +2058,10 @@ export async function ikutiPerubahan(env, akun, sejak, batas = 60) {
     const koreksi = await tanpaTabel(() => env.DB.prepare(
       "SELECT 'koreksi' AS tipe, k.id, k.entitas, k.entitas_id, k.kolom, k.diputus_pada AS waktu FROM koreksi_usul k WHERE k.status = 'setuju' AND k.diputus_pada >= ? AND " +
       "EXISTS (SELECT 1 FROM ikuti i WHERE i.akun_id = ? AND i.jenis = k.entitas AND i.ref = k.entitas_id) ORDER BY k.diputus_pada DESC, k.id DESC LIMIT ?")
-      .bind(dari, akun.id, n).all());
+      .bind(dari, akun.id, n).all(), true);
     const kons = (await konsKabar(env, akun, dari, n)) ?? [];
     return [...portal.results, ...(koreksi?.results ?? []), ...kons].sort((a, b) => b.waktu - a.waktu).slice(0, n);
-  });
+  }, true);
 }
 
 // Portal ---------------------------------------------------------------------------------------------------------------------------
@@ -2332,7 +2362,7 @@ export async function wilayahTerbit(env, akun, kode) {
   gerbangMasuk(akun);
   if (!/^\d{2}$/.test(String(kode))) throw salah("kode tidak sah");
   return tanpaTabel(async () => (await env.DB.prepare("SELECT id, jenis, isi, bukti_url, berkas, persetujuan_foto, diputus_pada AS tanggal FROM wilayah_ajuan WHERE kode_prov = ? AND status = 'setuju' ORDER BY diputus_pada DESC, id DESC LIMIT 200").bind(kode).all())
-    .results.map((x) => ({ ...x, isi: uraiP(x.isi, {}), berkas: x.berkas ? uraiP(x.berkas, null) : null })));
+    .results.map((x) => ({ ...x, isi: uraiP(x.isi, {}), berkas: x.berkas ? uraiP(x.berkas, null) : null })), true);
 }
 // Kunci R2 sebuah berkas: yang disetujui boleh dilihat akun masuk; yang belum hanya pengurus provinsinya dan admin.
 export async function wilayahBerkas(env, akun, id) {
@@ -2608,7 +2638,7 @@ export async function onlineSelesai(env, orderId, lunas) {
 
 export const ping = async (env) => (await env.DB.prepare("SELECT 1 AS ok").first()).ok === 1;
 
-export const sistem = { cariAkunUntukMasuk, cariAkunGoogle, catatSesi, bacaSesi, akunAktif, hapusSesi, catatLaju, bacaLaju, periksaTautanAktivasi, pakaiTautanAktivasi, ubahSandi, rehashSandi, jejakTulis, sapu, ping };
+export const sistem = { cariAkunUntukMasuk, cariAkunGoogle, catatSesi, bacaSesi, akunAktif, icsVersi, hapusSesi, catatLaju, bacaLaju, periksaTautanAktivasi, pakaiTautanAktivasi, ubahSandi, rehashSandi, jejakTulis, sapu, ping };
 
 // Feed media sosial (sosmed_feed): cron menulis tanpa akun (jalur sistem seperti lalin); admin hanya mengurasi baris linkedin.
 export const sosmedDaftar = async (env) => (await tanpaTabel(() => env.DB.prepare("SELECT platform, uid, judul, tanggal, url, gambar FROM sosmed_feed ORDER BY tanggal DESC LIMIT 200").all()))?.results ?? [];
@@ -3021,7 +3051,7 @@ export async function konsKabar(env, akun, dari, n) {
       `SELECT 'konsultasi' AS tipe, 'sebut' AS sub, s.utas_id AS id, u.dokumen_id, s.dibuat AS waktu FROM kons_sebut s JOIN kons_utas u ON u.id = s.utas_id
        WHERE s.akun_id = ? AND s.dibuat >= ? AND u.tersembunyi = 0 ORDER BY s.dibuat DESC LIMIT ?`).bind(akun.id, dari, n).all()).results;
     return [...baru, ...bal, ...put, ...seb];
-  });
+  }, true);
 }
 
 /* ========================= Pustaka hukum EBT (0029_hukum.sql) ========================= */

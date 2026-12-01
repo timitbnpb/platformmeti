@@ -48,7 +48,15 @@ const rutePemilik = {
   // Tautan langganan kalender bertoken per akun (Google Calendar tak membawa cookie).
   "GET /api/kalender/tautan": async (req, env, ctx, { akun }) => {
     if (!akun) return gagal("belum_masuk");
-    const t = await tokenIcs(env, akun.id);
+    const t = await tokenIcs(env, akun.id, (await hak.sistem.icsVersi(env, akun.id)) || 0);
+    if (!t) return gagal("layanan");
+    return json({ url: new URL("/kalender.ics?t=" + t, req.url).href }, 200, { "cache-control": "private, no-store" });
+  },
+  // Cabut semua tautan kalender lama akun sendiri dan terbitkan yang baru. Gerbang: sesi (baris pertama), CSRF oleh router.
+  "POST /api/kalender/tautan/cabut": async (req, env, ctx, { akun }) => {
+    if (!akun) return gagal("belum_masuk");
+    const v = await hak.icsCabut(env, akun);
+    const t = await tokenIcs(env, akun.id, v || 0);
     if (!t) return gagal("layanan");
     return json({ url: new URL("/kalender.ics?t=" + t, req.url).href }, 200, { "cache-control": "private, no-store" });
   },
@@ -82,20 +90,25 @@ const kunciIcs = (env) => {
   peringatSalt("ICS_RAHASIA", env, r);
   return r ? crypto.subtle.importKey("raw", new TextEncoder().encode("ics|" + r), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]) : null;
 };
-async function tokenIcs(env, id) {
+// Versi 0 = format lama id.hmac(ics:id) (langganan beredar tetap sah); versi >= 1 = id.versi.hmac(ics:id:versi). Cabut menaikkan versi.
+async function tokenIcs(env, id, versi = 0) {
   const k = kunciIcs(env);
-  return k ? `${id}.${heksa(await crypto.subtle.sign("HMAC", await k, new TextEncoder().encode("ics:" + id)))}` : null;
+  if (!k) return null;
+  const mac = heksa(await crypto.subtle.sign("HMAC", await k, new TextEncoder().encode(versi ? `ics:${id}:${versi}` : "ics:" + id)));
+  return versi ? `${id}.${versi}.${mac}` : `${id}.${mac}`;
 }
-// Token sah = HMAC cocok DAN akun masih aktif (nonaktifkan akun = tautan mati).
+// Token sah = HMAC cocok DAN akun aktif DAN versi token = versi akun (nonaktifkan atau cabut = tautan mati).
 async function icsSah(env, t) {
-  const m = (t || "").match(/^(\d{1,12})\.[0-9a-f]{64}$/);
+  const m = (t || "").match(/^(\d{1,12})(?:\.(\d{1,7}))?\.[0-9a-f]{64}$/);
   if (!m) return false;
   try {
-    const benar = await tokenIcs(env, m[1]);
+    const versi = Number(m[2] || 0);
+    if (m[2] !== undefined && versi < 1) return false;
+    const benar = await tokenIcs(env, m[1], versi);
     if (!benar || benar.length !== t.length) return false;
     let d = 0;
     for (let i = 0; i < t.length; i++) d |= benar.charCodeAt(i) ^ t.charCodeAt(i);
-    return d === 0 && (await hak.sistem.akunAktif(env, Number(m[1])));
+    return d === 0 && (await hak.sistem.icsVersi(env, Number(m[1]))) === versi;
   } catch { return false; }
 }
 
@@ -169,13 +182,27 @@ function halamanPrivat(res) {
   return r;
 }
 
+// Peta id->nama per isolat per potret (dibangun sekali lewat bacaPotret); halaman detail hanya butuh <title>, jangan parse ulang potret besar tiap permintaan.
+const PETA_NAMA = new WeakMap(); // kunci ASSETS: isolat produksi punya satu, uji dengan env berbeda tak saling bocor
+function petaNama(env, url, potret, kunci, nama) {
+  let per = PETA_NAMA.get(env.ASSETS);
+  if (!per) PETA_NAMA.set(env.ASSETS, (per = new Map()));
+  if (!per.has(potret)) {
+    const p = bacaPotret(env, url, potret).then((d) => new Map((d?.baris || []).map((b) => [b[kunci], nama(b)]).filter(([k, n]) => k && n)));
+    per.set(potret, p);
+    p.then((m) => { if (!m.size) per.delete(potret); }, () => per.delete(potret)); // kosong/galat tak di-cache
+  }
+  return per.get(potret);
+}
+const namaStr = (b) => (typeof b.nama === "string" ? b.nama : b.nama?.id) || null;
+
 // /video/<id>: halaman yang sama, judul <title> diisi dari data (SSR judul); id tak dikenal tetap 200 agar klien menampilkan keadaan kosong.
 async function halamanVideo(req, env, url, id) {
   const res = await env.ASSETS.fetch(new Request(new URL("/video_detail", url), req));
   if (!res.ok || req.method === "HEAD") return res;
   let judul = null;
   for (const n of ["video_kanal", "video"]) {
-    judul = ((await bacaPotret(env, url, n))?.baris || []).find((v) => v.id === id)?.judul;
+    judul = (await petaNama(env, url, n, "id", (v) => v.judul)).get(id);
     if (judul) break;
   }
   const aman = String(judul || "").slice(0, 140);
@@ -269,8 +296,7 @@ async function halaman(req, env, url, akun) {
 export async function halamanSistemKawasan(req, env, url, jenis, id) {
   let nama = null;
   try {
-    const b = (await bacaPotret(env, url, jenis === "sistem" ? "sistem_pln" : "kawasan_industri"))?.baris.find((x) => x.id === id);
-    nama = b ? (typeof b.nama === "string" ? b.nama : b.nama?.id) : null;
+    nama = (await petaNama(env, url, jenis === "sistem" ? "sistem_pln" : "kawasan_industri", "id", namaStr)).get(id) ?? null;
   } catch { nama = null; }
   if (!nama) return TIDAK_ADA();
   const res = await env.ASSETS.fetch(new Request(new URL("/" + jenis, url), req));
@@ -281,7 +307,7 @@ export async function halamanSistemKawasan(req, env, url, jenis, id) {
 // /program/<kode>: cangkang /program, <title> diisi dari potret program_analisis (SSR judul); kode tak dikenal = 404.
 export async function halamanProgram(req, env, url, kode) {
   let nama = null;
-  nama = ((await bacaPotret(env, url, "program_analisis"))?.baris || []).find((g) => g.kode === kode)?.nama?.id ?? null;
+  nama = (await petaNama(env, url, "program_analisis", "kode", (g) => g.nama?.id)).get(kode) ?? null;
   if (!nama) return TIDAK_ADA();
   const res = await env.ASSETS.fetch(new Request(new URL("/program", url), req));
   if (!res.ok || req.method === "HEAD") return res;
@@ -323,7 +349,8 @@ export default {
       const url = new URL(req.url);
       res = url.pathname.startsWith("/api/") ? await api(req, env, ctx, url) : await sisipOg(await halaman(req, env, url, asetPublik(req, url) ? null : (await muatSesi(req, env)).akun), req, url);
     } catch (e) {
-      if (e?.kode && Number.isInteger(e.status)) res = gagal(e.kode, e.status);
+      if (e?.kode === "fitur_belum_aktif") res = json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT); // skema belum dimigrasi (hak.js tanpaTabel sudah mencatat)
+      else if (e?.kode && Number.isInteger(e.status)) res = gagal(e.kode, e.status);
       else { console.error("galat-tak-terduga", idMinta, e?.name, e?.message); res = gagal("server"); }
     }
     res = new Response(res.body, res);
