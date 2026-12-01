@@ -57,7 +57,8 @@ function sasaranIsi(kepala) {
   for (let e = kepala.nextElementSibling; !s && e; e = e.nextElementSibling) if (!["pita", "subnav"].includes(e.id) && !/^(SCRIPT|DIALOG)$/.test(e.tagName)) s = e;
   if (!s) return "";
   /* banyak halaman punya <div id="isi"> DI DALAM <main>: id kembar membuat getElementById("isi") mengenai <main> dan layar menghapus kepalanya sendiri */
-  s.id ||= document.getElementById("isi") ? "isi-utama" : "isi"; s.tabIndex = -1; s.classList.add("jm-isi-utama");
+  // Jangan pernah "isi": ~65 halaman membuat #isi sendiri, termasuk yang dibangun skrip sesudah kepala (regulasi).
+  s.id ||= "isi-utama"; s.tabIndex = -1; s.classList.add("jm-isi-utama");
   return s.id;
 }
 
