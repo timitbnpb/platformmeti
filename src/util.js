@@ -192,3 +192,33 @@ export function halamanHtml(html, cangkang, status = 200) {
   h.set("vary", "Cookie");
   return new Response(html, { status, headers: h });
 }
+
+// Potret statis /data/<nama>.json lewat ASSETS. `dasar` = Request atau URL (atau string URL). Objek terurai, atau null bila fetch/parse gagal atau !ok.
+export async function bacaPotret(env, dasar, nama) {
+  try {
+    const r = await env.ASSETS.fetch(new Request(new URL(`/data/${nama}.json`, dasar.url ?? dasar)));
+    return r.ok ? await r.json() : null;
+  } catch { return null; }
+}
+
+// Tipe dari magic byte (bukan dari Content-Type klien): JPEG, PNG, WEBP, PDF. Dipakai daftar.js dan iuran.js.
+export function tipeBerkas(b) {
+  if (b.length >= 3 && b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return ["image/jpeg", "jpg"];
+  if (b.length >= 4 && b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47) return ["image/png", "png"];
+  if (b.length >= 12 && String.fromCharCode(...b.subarray(0, 4)) === "RIFF" && String.fromCharCode(...b.subarray(8, 12)) === "WEBP") return ["image/webp", "webp"];
+  if (b.length >= 5 && String.fromCharCode(...b.subarray(0, 5)) === "%PDF-") return ["application/pdf", "pdf"];
+  return null;
+}
+
+// Rahasia khusus kosong lalu jatuh ke IP_SALT: kunci tetap sama (token beredar tetap sah), hanya diperingatkan sekali per isolat per nama.
+const SUDAH_PERINGATAN = new Set();
+export function peringatSalt(nama, env, rahasia) {
+  if (rahasia && rahasia !== env.IP_SALT) return;
+  if (SUDAH_PERINGATAN.has(nama)) return;
+  SUDAH_PERINGATAN.add(nama);
+  console.warn(`rahasia ${nama} kosong: memakai IP_SALT`);
+}
+
+// Ganti <title> pada HTML cangkang; teks di-escape (bukan dibuang).
+export const escHtml = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+export const gantiJudul = (html, judul) => html.replace(/<title[^>]*>[^<]*<\/title>/, () => `<title>${escHtml(judul)}</title>`);

@@ -3,8 +3,7 @@
 // dan bukti transfer yang ditinjau admin. Jumlah SELALU dari tarif tahunan kategori di server; tidak ada angka dari badan permintaan.
 // Notifikasi Midtrans masuk lewat rute yang sudah ada (/api/daftar/midtrans/notifikasi, satu URL per akun Midtrans) dan dicabangkan ke notifikasiIuran() untuk pesanan "IU-".
 import * as hak from "./hak.js";
-import { tipeBerkas } from "./daftar.js";
-import { acak, bacaBiner, bacaBody, gagal, json, perlu, PRIVAT } from "./util.js";
+import { acak, bacaBiner, bacaBody, gagal, json, perlu, PRIVAT, tipeBerkas } from "./util.js";
 
 const ADM = ["admin", "super"];
 const MAKS_BUKTI = 5 * 1024 * 1024;

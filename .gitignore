@@ -31,3 +31,10 @@ data/tanya/
 
 # artefak bundle git (serah terima tidak membawanya)
 *.bundle
+
+# cache panen dan artefak lokal: tidak dilacak (butir 49; skrip mengunduh ulang bila cache hilang)
+artefak/
+raw/
+
+# Worktree agent (lokal)
+.claude/worktrees/

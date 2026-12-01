@@ -16,6 +16,11 @@ p{margin:0}
 a{color:var(--accent);text-decoration:none}
 :focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* tautan "Lewati ke isi" (inti/kepala.js): di luar layar sampai menerima fokus papan ketik */
+.jm-lewati{position:absolute;left:12px;top:8px;z-index:5;display:inline-flex;align-items:center;min-height:var(--target);padding:0 18px;border-radius:var(--r-pil);background:var(--paper);color:var(--accent);font:600 var(--t-tombol)/1.2 var(--font);box-shadow:var(--shadow-lg);transform:translateY(-200%)}
+.jm-lewati:focus-visible{transform:none}
+.jm-isi-utama{scroll-margin-top:var(--top)}
+.jm-isi-utama:focus-visible{outline:none}
 .jm-ik{width:20px;height:20px;flex:none;vertical-align:middle}
 em.hl{font-style:normal;color:var(--accent)}
 

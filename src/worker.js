@@ -41,7 +41,7 @@ import { halamanProfil } from "./profil.js";
 import { halamanSiaran } from "./siaran.js";
 import { halamanOg, sisipOg } from "./og.js";
 import { halamanSematan } from "./sematan.js";
-import { gagal, halamanHtml, json, PRIVAT, sha } from "./util.js";
+import { bacaPotret, gagal, gantiJudul, halamanHtml, json, peringatSalt, PRIVAT, sha } from "./util.js";
 
 const rutePemilik = {
   // Publik; satu SELECT 1 lewat hak.js.
@@ -79,6 +79,7 @@ function cocok(r, bagian) {
 const heksa = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 const kunciIcs = (env) => {
   const r = env.ICS_RAHASIA || env.IP_SALT;
+  peringatSalt("ICS_RAHASIA", env, r);
   return r ? crypto.subtle.importKey("raw", new TextEncoder().encode("ics|" + r), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]) : null;
 };
 async function tokenIcs(env, id) {
@@ -99,7 +100,7 @@ async function icsSah(env, t) {
 }
 
 // Seluruh situs di balik login (KEPUTUSAN 7 Nov 2026): hanya alur masuk, aset yang dibutuhkannya, dan API masuk yang terbuka.
-const PUBLIK = /^\/((masuk|aktivasi|ganti-sandi|404)(\.html)?|masuk\.js|kta_v\.js|sertifikat_v\.js|kta\.css|tema\.js|i18n\.js|404\.js|langganan(\.html|\.js|\.css)?|daftar(\.html|\.js|\.css)?|daftar\/lacak(\/[0-9a-f]{64})?|berhenti|favicon[^/]*|robots\.txt)$|^\/inti\/[^/]+\.(css|js)$|^\/i18n\/|^\/img\/(logo|ikon)[^/]*$|^\/img\/logo\/meti(-vertikal-611)?\.png$|^\/img\/logo\/(org|mitra)\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/mitra\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/bendera\/(id|gb|us)\.svg$|^\/img\/beranda\/[^/]+\.webp$|^\/fonts\/|^\/kta\/v\/\d{1,9}\.[0-9a-f]{32}$|^\/sertifikat\/[va]\/\d{1,9}\.[0-9a-f]{32}$|^\/data\/keanggotaan\.json$/;
+const PUBLIK = /^\/((masuk|aktivasi|ganti-sandi|404)(\.html)?|masuk\.js|kta_v\.js|sertifikat_v\.js|kta\.css|tema\.js|i18n\.js|404\.js|langganan(\.html|\.js|\.css)?|daftar(\.html|\.js|\.css)?|daftar\/lacak(\/[0-9a-f]{64})?|berhenti|favicon[^/]*|robots\.txt)$|^\/inti\/[^/]+\.(css|js)$|^\/i18n\/|^\/img\/(logo|ikon)[^/]*$|^\/img\/logo\/meti(-vertikal-611)?\.png$|^\/img\/logo\/(org|mitra)\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/mitra\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/bendera\/(id|gb|us|cn)\.svg$|^\/img\/beranda\/[^/]+\.webp$|^\/fonts\/|^\/kta\/v\/\d{1,9}\.[0-9a-f]{32}$|^\/sertifikat\/[va]\/\d{1,9}\.[0-9a-f]{32}$|^\/data\/keanggotaan\.json$/;
 // /api/langganan(/berhenti): ajakan publik newsletter (K19 turunan); rute lain di langganan.js tetap menagih sesi lewat perlu().
 const API_PUBLIK = new Set(["/api/masuk", "/api/masuk/google", "/api/masuk/google/kembali", "/api/keluar", "/api/status", "/api/aktivasi", "/api/saya", "/api/langganan", "/api/langganan/berhenti",
   // Pendaftaran anggota mandiri (8 Nov 2026): tamu boleh mendaftar, melacak lewat token (di badan), dan mengunggah bukti iuran.
@@ -174,15 +175,11 @@ async function halamanVideo(req, env, url, id) {
   if (!res.ok || req.method === "HEAD") return res;
   let judul = null;
   for (const n of ["video_kanal", "video"]) {
-    try {
-      const r = await env.ASSETS.fetch(new Request(new URL(`/data/${n}.json`, url)));
-      judul = r.ok ? ((await r.json()).baris || []).find((v) => v.id === id)?.judul : null;
-    } catch { judul = null; }
+    judul = ((await bacaPotret(env, url, n))?.baris || []).find((v) => v.id === id)?.judul;
     if (judul) break;
   }
-  const aman = (judul || "").replace(/[<>&"]/g, "").slice(0, 140);
-  const html = (await res.text()).replace(/<title>[^<]*<\/title>/, () => `<title>${aman ? aman + " | Video METI" : "Video | Direktori METI"}</title>`);
-  return halamanHtml(html, res);
+  const aman = String(judul || "").slice(0, 140);
+  return halamanHtml(gantiJudul(await res.text(), aman ? aman + " | Video METI" : "Video | Direktori METI"), res);
 }
 
 async function halaman(req, env, url, akun) {
@@ -236,9 +233,7 @@ async function halaman(req, env, url, akun) {
     if (!nama) return TIDAK_ADA();
     const res = await env.ASSETS.fetch(new Request(new URL("/meti-wilayah", url), req));
     if (!res.ok || req.method === "HEAD") return res;
-    const esc = nama.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-    const html = (await res.text()).replace(/<title[^>]*>[^<]*<\/title>/, () => `<title>METI Wilayah ${esc} | Direktori METI</title>`);
-    return halamanPrivat(halamanHtml(html, res));
+    return halamanPrivat(halamanHtml(gantiJudul(await res.text(), `METI Wilayah ${nama} | Direktori METI`), res));
   }
   if ((m = path.match(/^\/wilayah\/([^/]+)$/))) {
     if (!/^\d{2}$/.test(m[1])) return TIDAK_ADA();
@@ -254,8 +249,7 @@ async function halaman(req, env, url, akun) {
     if (!nama) return TIDAK_ADA();
     const res = await env.ASSETS.fetch(new Request(new URL("/teknologi", url), req));
     if (!res.ok || req.method === "HEAD") return res;
-    const html = (await res.text()).replace(/<title>[^<]*<\/title>/, () => `<title>${nama} | Direktori METI</title>`);
-    return halamanHtml(html, res);
+    return halamanHtml(gantiJudul(await res.text(), `${nama} | Direktori METI`), res);
   }
   // Ruang bidang METI (menu Bidang): satu cangkang statis /bidang, isi dari public/bidang.js menurut slug.
   if ((m = path.match(/^\/bidang\/([a-z]{2,20})$/))) {
@@ -263,8 +257,7 @@ async function halaman(req, env, url, akun) {
     if (!nama) return TIDAK_ADA();
     const res = await env.ASSETS.fetch(new Request(new URL("/bidang", url), req));
     if (!res.ok || req.method === "HEAD") return res;
-    const html = (await res.text()).replace(/<title>[^<]*<\/title>/, () => `<title>${nama} | Direktori METI</title>`);
-    return halamanHtml(html, res);
+    return halamanHtml(gantiJudul(await res.text(), `${nama} | Direktori METI`), res);
   }
   if ((m = path.match(/^\/program\/([a-z0-9-]{1,40})$/)) && (req.method === "GET" || req.method === "HEAD")) return halamanProgram(req, env, url, m[1]);
   // /sistem/<id> dan /kawasan/<id>: cangkang statis, <title> diisi dari potret; id tak dikenal = 404.
@@ -276,31 +269,23 @@ async function halaman(req, env, url, akun) {
 export async function halamanSistemKawasan(req, env, url, jenis, id) {
   let nama = null;
   try {
-    const r = await env.ASSETS.fetch(new Request(new URL(jenis === "sistem" ? "/data/sistem_pln.json" : "/data/kawasan_industri.json", url)));
-    const b = r.ok ? (await r.json()).baris.find((x) => x.id === id) : null;
+    const b = (await bacaPotret(env, url, jenis === "sistem" ? "sistem_pln" : "kawasan_industri"))?.baris.find((x) => x.id === id);
     nama = b ? (typeof b.nama === "string" ? b.nama : b.nama?.id) : null;
   } catch { nama = null; }
   if (!nama) return TIDAK_ADA();
   const res = await env.ASSETS.fetch(new Request(new URL("/" + jenis, url), req));
   if (!res.ok || req.method === "HEAD") return res;
-  const aman = nama.replace(/[<>&"]/g, "").slice(0, 140);
-  const html = (await res.text()).replace(/<title[^>]*>[^<]*<\/title>/, () => `<title>${aman} | ${jenis === "sistem" ? "Sistem kelistrikan PLN" : "Kawasan industri dan KEK"} | Direktori METI</title>`);
-  return halamanHtml(html, res);
+  return halamanHtml(gantiJudul(await res.text(), `${String(nama).slice(0, 140)} | ${jenis === "sistem" ? "Sistem kelistrikan PLN" : "Kawasan industri dan KEK"} | Direktori METI`), res);
 }
 
 // /program/<kode>: cangkang /program, <title> diisi dari potret program_analisis (SSR judul); kode tak dikenal = 404.
 export async function halamanProgram(req, env, url, kode) {
   let nama = null;
-  try {
-    const r = await env.ASSETS.fetch(new Request(new URL("/data/program_analisis.json", url)));
-    nama = r.ok ? ((await r.json()).baris || []).find((g) => g.kode === kode)?.nama?.id : null;
-  } catch { nama = null; }
+  nama = ((await bacaPotret(env, url, "program_analisis"))?.baris || []).find((g) => g.kode === kode)?.nama?.id ?? null;
   if (!nama) return TIDAK_ADA();
   const res = await env.ASSETS.fetch(new Request(new URL("/program", url), req));
   if (!res.ok || req.method === "HEAD") return res;
-  const aman = nama.replace(/[<>&"]/g, "").slice(0, 140);
-  const html = (await res.text()).replace(/<title[^>]*>[^<]*<\/title>/, () => `<title>${aman} | Program energi METI</title>`);
-  return halamanHtml(html, res);
+  return halamanHtml(gantiJudul(await res.text(), `${String(nama).slice(0, 140)} | Program energi METI`), res);
 }
 
 async function api(req, env, ctx, url) {
@@ -326,20 +311,24 @@ async function api(req, env, ctx, url) {
   return r;
 }
 
+// Aset statis publik (bukan HTML): sesi tak dimuat, tak ada baca D1. halaman() hanya memakai akun untuk gerbang !PUBLIK dan TERKUNCI (/direktori, /admin), keduanya tak menyentuh jalur ini.
+const RE_ASET = /\.(js|css|svg|png|webp|jpg|woff2|json)$|^\/(i18n|inti|fonts)\//;
+const asetPublik = (req, { pathname }) => (req.method === "GET" || req.method === "HEAD") && PUBLIK.test(pathname) && RE_ASET.test(pathname);
+
 export default {
   async fetch(req, env, ctx) {
     let res;
+    const idMinta = req.headers.get("cf-ray") || crypto.randomUUID();
     try {
       const url = new URL(req.url);
-      res = url.pathname.startsWith("/api/") ? await api(req, env, ctx, url) : await sisipOg(await halaman(req, env, url, (await muatSesi(req, env)).akun), req, url);
+      res = url.pathname.startsWith("/api/") ? await api(req, env, ctx, url) : await sisipOg(await halaman(req, env, url, asetPublik(req, url) ? null : (await muatSesi(req, env)).akun), req, url);
     } catch (e) {
       if (e?.kode && Number.isInteger(e.status)) res = gagal(e.kode, e.status);
-      else { console.error("galat-tak-terduga", e?.name, e?.message); res = gagal("server"); }
+      else { console.error("galat-tak-terduga", idMinta, e?.name, e?.message); res = gagal("server"); }
     }
-    if (!res.headers.has("x-content-type-options")) {
-      res = new Response(res.body, res);
-      res.headers.set("x-content-type-options", "nosniff");
-    }
+    res = new Response(res.body, res);
+    if (!res.headers.has("x-content-type-options")) res.headers.set("x-content-type-options", "nosniff");
+    res.headers.set("x-permintaan", idMinta);
     // Lalu lintas orang vs AI: dihitung sebelum gerbang masuk berlaku (bot yang menabrak /masuk tetap tercatat); galat tak pernah mengganggu respons.
     ctx?.waitUntil?.(catatHit(env, req, res.status).catch((e) => console.error("lalin", e?.message)));
     return res;

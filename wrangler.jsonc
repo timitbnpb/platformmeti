@@ -8,7 +8,8 @@
     "binding": "ASSETS",
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
-    "run_worker_first": true
+    // Array: semua jalur lewat Worker (situs di balik login) kecuali yang berawalan "!" (publik, regex PUBLIK src/worker.js), dilayani langsung oleh assets.
+    "run_worker_first": ["/*", "!/fonts/*", "!/inti/*", "!/i18n/*"]
   },
   // id D1 bukan rahasia (KEAMANAN-PRIVASI 9 menuntut id kosong; pemilik memutuskan id D1 boleh di repo).
   "d1_databases": [
@@ -16,6 +17,8 @@
   ],
   "r2_buckets": [{ "binding": "BERKAS", "bucket_name": "jaringan-meti" }],
   "ai": { "binding": "AI" },
+  // Id versi terpasang untuk /api/status (env.CF_VERSION_METADATA.id).
+  "version_metadata": { "binding": "CF_VERSION_METADATA" },
   // "Tanya data": pemilik wajib membuat index lebih dulu (npx wrangler vectorize create meti-tanya --dimensions=1024 --metric=cosine); tanpa index, deploy gagal.
   "vectorize": [{ "binding": "VECTORIZE", "index_name": "meti-tanya" }],
   "triggers": { "crons": ["0 18 * * *"] },

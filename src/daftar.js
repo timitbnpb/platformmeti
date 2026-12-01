@@ -2,8 +2,9 @@
 // Publik: POST /api/daftar, /foto, /lacak, /bukti, /bayar-online, /midtrans/notifikasi. Admin/pengurus: /api/admin/pendaftaran*.
 // Token lacak: dikirim di BADAN permintaan (bukan URL API), hanya SHA-256-nya disimpan. Semua D1 lewat hak.js.
 import * as hak from "./hak.js";
-import { notifikasiIuran } from "./iuran.js";   // siklus impor dengan iuran.js aman: keduanya hanya saling memakai di dalam fungsi
-import { acak, bacaBody, formTerbatas, gagal, ipHash, json, perlu, PRIVAT, RE_EMAIL, sha } from "./util.js";
+import { notifikasiIuran } from "./iuran.js";
+import { acak, bacaBody, formTerbatas, gagal, ipHash, json, perlu, PRIVAT, RE_EMAIL, sha, tipeBerkas } from "./util.js";
+export { tipeBerkas };
 
 const STAF = ["pengurus", "admin", "super"];
 const ADM = ["admin", "super"];
@@ -19,15 +20,6 @@ const teks = (v, min, maks) => {
   return s.length >= min && s.length <= maks ? (s || null) : undefined;
 };
 const tautanSah = (v) => { if (v == null || v === "") return null; try { const u = new URL(v); return /^https?:$/.test(u.protocol) && String(v).length <= 300 ? u.href : undefined; } catch { return undefined; } };
-
-// Tipe dari magic byte (bukan dari Content-Type klien): JPEG, PNG, WEBP, PDF.
-export function tipeBerkas(b) {
-  if (b.length >= 3 && b[0] === 0xff && b[1] === 0xd8 && b[2] === 0xff) return ["image/jpeg", "jpg"];
-  if (b.length >= 4 && b[0] === 0x89 && b[1] === 0x50 && b[2] === 0x4e && b[3] === 0x47) return ["image/png", "png"];
-  if (b.length >= 12 && String.fromCharCode(...b.subarray(0, 4)) === "RIFF" && String.fromCharCode(...b.subarray(8, 12)) === "WEBP") return ["image/webp", "webp"];
-  if (b.length >= 5 && String.fromCharCode(...b.subarray(0, 5)) === "%PDF-") return ["application/pdf", "pdf"];
-  return null;
-}
 
 // Tarif resmi bawaan (public/data/keanggotaan.json, bersumber metiires.or.id/membership); admin menimpa lewat pengaturan.
 let TARIF = null;

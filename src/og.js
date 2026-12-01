@@ -1,7 +1,7 @@
 // og.js: kartu bagikan otomatis GET /og/<jenis>/<id>.svg (1200x630) dari JSON ringkas publik di aset + penyisip meta og:*.
 // Hanya angka ringkas publik; tanpa foto wajah, tanpa kolom pribadi. PNG: berkas statis pra-render (scripts/pipa/og_render.mjs), bila ada.
 import { OG_PNG } from "./og_png.js";
-import { HEADER_KEAMANAN, sha } from "./util.js";
+import { bacaPotret, HEADER_KEAMANAN, sha } from "./util.js";
 import { namaProyek } from "../public/inti/nama_proyek.js";
 
 const SITUS = "Direktori METI";
@@ -15,9 +15,8 @@ export const TOPIK_BERKAS = { surya: "surya", bayu: "bayu", hidro: "hidro", "pan
 const cache = new Map(); // berkas JSON terurai, hidup selama isolate
 async function data(env, url, jalur) {
   if (cache.has(jalur)) return cache.get(jalur);
-  const r = await env.ASSETS.fetch(new Request(new URL("/data/" + jalur, url)));
-  if (!r.ok) return null;
-  const j = await r.json();
+  const j = await bacaPotret(env, url, jalur.replace(/\.json$/, ""));
+  if (!j) return null;
   cache.set(jalur, j);
   return j;
 }

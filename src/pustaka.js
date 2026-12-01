@@ -2,7 +2,7 @@
 // Metadata dari aset statis (/data/pustaka.json + /data/pustaka_ulasan.json); berkas di R2 BERKAS kunci pustaka/<id>[--<berkas>].<ext>.
 // Tautan unduh R2 hanya keluar dari POST berautentikasi, berumur 2 menit, terikat akun + dokumen + berkas (HMAC); tak pernah ada di data publik.
 import * as hak from "./hak.js";
-import { bacaBody, Galat, gagal, json, perlu, PRIVAT, samaTetap } from "./util.js";
+import { peringatSalt, bacaBody, Galat, gagal, json, perlu, PRIVAT, samaTetap } from "./util.js";
 
 const ADM = ["admin", "super"];
 const RE_ID = /^[A-Za-z0-9_.-]{1,120}$/, RE_BERKAS = /^[a-z0-9-]{1,40}$/;
@@ -36,6 +36,7 @@ const kunciR2 = (d, b) => `pustaka/${d.id}${b.id === "utama" ? "" : "--" + b.id}
 const heksa = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 async function tandai(env, pesan) {
   const r = env.PUSTAKA_RAHASIA || env.ICS_RAHASIA || env.IP_SALT;
+  peringatSalt("PUSTAKA_RAHASIA", env, r);
   if (!r) throw new Galat("layanan");
   const k = await crypto.subtle.importKey("raw", new TextEncoder().encode("pustaka|" + r), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   return heksa(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(pesan)));

@@ -2,7 +2,7 @@
 // Lowongan hasil panen halaman karir resmi = potret statis /data/kerja.json (bukan lewat sini). D1 hanya lewat hak.js.
 import * as hak from "./hak.js";
 import { hanyaKunci, pilih, teks, url } from "./portal.js";
-import { bacaBody, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
+import { bacaPotret, bacaBody, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
 
 const ADM = ["admin", "super"];
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
@@ -27,11 +27,8 @@ export function periksaLowongan(b, hariIni = new Date().toISOString().slice(0, 1
 
 // Nama resmi organisasi dari potret (satu fetch per POST, bukan per baca). Id tak dikenal = 422.
 async function namaOrganisasi(env, req, id) {
-  let res;
-  try { res = await env.ASSETS.fetch(new Request(new URL("/data/organisasi.json", req.url))); } catch { throw new Galat("layanan"); }
-  if (!res.ok) throw new Galat("layanan");
-  let d;
-  try { d = await res.json(); } catch { throw new Galat("layanan"); }
+  const d = await bacaPotret(env, req, "organisasi");
+  if (!d) throw new Galat("layanan");
   const o = Array.isArray(d?.baris) ? d.baris.find((x) => x?.id === id) : null;
   if (!o || typeof o.nama !== "string") throw SALAH();
   return o.nama.slice(0, 160);

@@ -1,6 +1,6 @@
 // profil.js: /o/<id> dan /p/<id>, cangkang statis (public/o.html, p.html) + judul, deskripsi, og:* per entitas disuntik di server
 // supaya pratinjau tautan terbaca. Bacaan publik atas JSON statis (lapis publik), tanpa D1. Semua nilai di-escape.
-import { halamanHtml } from "./util.js";
+import { bacaPotret, halamanHtml } from "./util.js";
 import { namaProyek } from "../public/inti/nama_proyek.js";
 
 const RE_ID = /^[A-Za-z0-9_-]{2,60}$/;
@@ -11,9 +11,9 @@ const indeks = {}; // { o: Map, p: Map }, hidup selama isolate
 async function muatIndeks(env, url, jenis) {
   if (indeks[jenis]) return indeks[jenis];
   const berkas = jenis === "o" ? "organisasi" : "proyek";
-  const r = await env.ASSETS.fetch(new Request(new URL(`/data/${berkas}.json`, url)));
-  if (!r.ok) throw new Error("data-" + berkas);
-  return (indeks[jenis] = new Map((await r.json()).baris.map((x) => [x.id, x])));
+  const d = await bacaPotret(env, url, berkas);
+  if (!d) throw new Error("data-" + berkas);
+  return (indeks[jenis] = new Map(d.baris.map((x) => [x.id, x])));
 }
 
 const TEK = { surya: "PLTS", bayu: "PLTB", hidro: "PLTA", "panas-bumi": "PLTP", bioenergi: "Bioenergi", "biomassa-sampah": "Biomassa dan sampah", nuklir: "Nuklir", penyimpanan: "Penyimpanan energi" };

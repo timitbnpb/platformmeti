@@ -2,7 +2,7 @@
 // F65-201..204 (migrasi 0038): tiket ber-QR, pencatatan hadir, penutupan acara, sertifikat dengan verifikasi publik, survei pasca acara, laporan.
 // Acara dikenali dari `slug` di public/data/kalender.json (bukan regulasi/tenggat); kuota dijaga rute DAN trigger (atomik).
 import * as hak from "./hak.js";
-import { bacaBody, Galat, gagal, ipHash, json, perlu, PRIVAT, samaTetap } from "./util.js";
+import { bacaPotret, peringatSalt, bacaBody, Galat, gagal, ipHash, json, perlu, PRIVAT, samaTetap } from "./util.js";
 
 const ADM = ["admin", "super"];
 const RE_SLUG = /^[a-z0-9][a-z0-9-]{0,78}$/;
@@ -23,11 +23,8 @@ export const kontakTampil = (a) => (a && a.kontak_setuju === 1 && (a.kontak_nama
 
 async function acara(env, req, slug) {
   if (!RE_SLUG.test(slug)) return null;
-  let res;
-  try { res = await env.ASSETS.fetch(new Request(new URL("/data/kalender.json", req.url))); } catch { throw new Galat("layanan"); }
-  if (!res.ok) throw new Galat("layanan");
-  let k;
-  try { k = await res.json(); } catch { throw new Galat("layanan"); }
+  const k = await bacaPotret(env, req, "kalender");
+  if (!k) throw new Galat("layanan");
   return (Array.isArray(k?.baris) ? k.baris : []).find((b) => b?.slug === slug && !["regulasi", "tenggat"].includes(b.jenis)) ?? null;
 }
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
@@ -37,6 +34,7 @@ const RE_TOKEN = /^(\d{1,9})\.([0-9a-f]{32})$/;
 const heksa = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 async function tokenEvent(env, jenis, d) {
   const r = env.EVENT_RAHASIA || env.KTA_RAHASIA || env.ICS_RAHASIA || env.IP_SALT;
+  peringatSalt("EVENT_RAHASIA", env, r);
   if (!r) throw new Galat("layanan");
   const k = await crypto.subtle.importKey("raw", new TextEncoder().encode(jenis + "|" + r), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   return `${d.id}.${heksa(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(`${d.id}|${d.event_id}|${d.waktu}`))).slice(0, 32)}`;

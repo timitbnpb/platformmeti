@@ -2,7 +2,7 @@
 // D1 hanya lewat hak.js. Surel belum ada: ringkasanMingguan(env, akun) disiapkan agar cron surel kelak memanggil fungsi yang sama.
 import * as hak from "./hak.js";
 import { namaProvinsi } from "./meti_wilayah.js";
-import { bacaBody, gagal, json, perlu, PRIVAT } from "./util.js";
+import { bacaPotret, bacaBody, gagal, json, perlu, PRIVAT } from "./util.js";
 
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
 const HARI = 7 * 86400, BATAS_KIRIM_JAM = 120;
@@ -12,10 +12,7 @@ const sahJenisRef = (jenis, ref) => hak.JENIS_IKUTI.includes(jenis) && typeof re
 // Data potret statis lewat ASSETS (sama dengan profil.js); gagal baca = daftar kosong, ringkasan tetap jalan dari D1.
 // ponytail: berita.json (~200 KB) di-parse per panggilan ringkasan; cache isolate bila CPU menjadi masalah.
 async function muatBaris(env, nama) {
-  try {
-    const r = await env.ASSETS.fetch(new Request(`https://aset.internal/data/${nama}.json`));
-    return r.ok ? (await r.json()).baris || [] : [];
-  } catch { return []; }
+  return (await bacaPotret(env, "https://aset.internal", nama))?.baris || [];
 }
 
 /** Perubahan 7 hari terakhir pada entitas yang diikuti. Item: { tipe: portal|koreksi|berita|regulasi, jenis, ref, waktu(detik), judul?, url?, kolom?, jenis_ajuan? }. null = fitur belum aktif. */
@@ -44,8 +41,7 @@ export async function ringkasanMingguan(env, akun, kini = Date.now()) {
   for (const id of ikut("topik")) {
     if (!/^[a-z0-9-]{1,40}$/.test(id)) continue;
     try {
-      const r = await env.ASSETS.fetch(new Request(`https://aset.internal/data/topik/${id}.json`));
-      const t = r.ok ? await r.json() : null;
+      const t = await bacaPotret(env, "https://aset.internal", "topik/" + id);
       if (t?.diperbarui >= sejakIso.slice(0, 10)) item.push({ tipe: "topik", jenis: "topik", ref: id, judul: t.judul?.id, waktu: Math.floor(Date.parse(t.diperbarui) / 1000) });
     } catch { /* abaikan */ }
   }

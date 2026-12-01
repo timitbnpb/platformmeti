@@ -4,7 +4,7 @@ import * as hak from "./hak.js";
 import bank from "../public/data/akademi.json" with { type: "json" };
 import { nilaiKuis } from "../public/akademi_hitung.js";
 import { KUNCI_AKADEMI } from "./akademi_kunci.js";
-import { bacaBody, Galat, gagal, ipHash, json, perlu, PRIVAT, samaTetap } from "./util.js";
+import { peringatSalt, bacaBody, Galat, gagal, ipHash, json, perlu, PRIVAT, samaTetap } from "./util.js";
 
 const ADM = ["admin", "super"];
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
@@ -18,6 +18,7 @@ const lajuLewat = async (env, akun, n = 120) => (await hak.catatLaju(env, "korek
 const heksa = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 async function tokenAkademi(env, a) {
   const r = env.EVENT_RAHASIA || env.KTA_RAHASIA || env.ICS_RAHASIA || env.IP_SALT;
+  peringatSalt("EVENT_RAHASIA", env, r);
   if (!r) throw new Galat("layanan");
   const k = await crypto.subtle.importKey("raw", new TextEncoder().encode("akad|" + r), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   return `${a.id}.${heksa(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(`${a.id}|akademi|${a.dibuat}`))).slice(0, 32)}`;

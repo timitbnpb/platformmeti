@@ -49,6 +49,8 @@ Berkas milikmu (glob paling spesifik menang):
 - `.dev.vars.example`
 - `.gitignore`
 - `.github/workflows/uji.yml`
+- `.github/workflows/cadangan-d1.yml`
+- `.github/workflows/rilis.yml`
 - `.claude/settings.json`
 - `.claude/agents/**`
 - `.claude/hooks/**`

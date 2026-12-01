@@ -2,7 +2,7 @@
 // Verifikasi publik (/api/kta/verifikasi/:token) terbuka tanpa sesi dan hanya mengembalikan nama, jenis, status, dan masa berlaku.
 import * as hak from "./hak.js";
 import { gabungAnggota } from "./direktori.js";
-import { acak, bacaBiner, bacaBody, Galat, gagal, ipHash, json, perlu, PRIVAT, samaTetap } from "./util.js";
+import { peringatSalt, acak, bacaBiner, bacaBody, Galat, gagal, ipHash, json, perlu, PRIVAT, samaTetap } from "./util.js";
 
 const ADM = ["admin", "super"];
 const RE_ID = /^\d{1,9}$/;
@@ -14,6 +14,7 @@ const JENIS_DARI_ANGGOTA = { individu: "individu", utama: "utama", perusahaan: "
 const heksa = (b) => [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
 async function tokenKta(env, id, nonce) {
   const r = env.KTA_RAHASIA || env.ICS_RAHASIA || env.IP_SALT;
+  peringatSalt("KTA_RAHASIA", env, r);
   if (!r) throw new Galat("layanan");
   const k = await crypto.subtle.importKey("raw", new TextEncoder().encode("kta|" + r), { name: "HMAC", hash: "SHA-256" }, false, ["sign"]);
   return `${id}.${heksa(await crypto.subtle.sign("HMAC", k, new TextEncoder().encode(`${id}|${nonce}`))).slice(0, 32)}`;

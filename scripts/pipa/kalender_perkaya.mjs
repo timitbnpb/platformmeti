@@ -17,6 +17,7 @@ const langit = (s) => s.every((x) => !(x.label === 'media' && x.tingkat_bukti !=
 const KUNCI = ['pembicara', 'fasilitas', 'deskripsi', 'sorotan', 'lokasi', 'penyelenggara', 'mitra', 'organisasi_ids', 'keterbukaan', 'daftar_url', 'instagram', 'youtube', 'situs', 'tema', 'video_ids', 'berita', 'kapasitas', 'tanggal_catatan', 'jam', 'seri', 'kata_kunci', 'sponsor', 'sumber'];
 export const bisaTayang = (g) => !!(g && g.file && /\bMETI\b/.test(g.hak || '') && !/antara/i.test(`${g.hak} ${g.url_gambar || ''}`));
 export const slugDari = (s) => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 60).replace(/-+$/, '');
+const antara = (x) => /antaranews\.com/i.test(x?.url || '') || /^\s*antara\s*$/i.test(x?.label || '');
 const EVENT = (b) => !['regulasi', 'tenggat'].includes(b.jenis);
 
 export function gabung(kalender, perkaya) {
@@ -24,7 +25,12 @@ export function gabung(kalender, perkaya) {
   let tolak = 0, tanpaCocok = 0, cocokN = 0;
   const terpakai = new Set();
   const tempel = (b, p) => {
+    const asal = b.sumber;
     for (const k of KUNCI) if (p[k] !== undefined && p[k] !== null) b[k] = p[k];
+    // K21/JM-S04: rujukan Antara tidak pernah masuk keluaran; sumber kosong sesudahnya kembali ke sumber asal baris (arsip-meti).
+    for (const k of ['sumber', 'berita']) if (Array.isArray(b[k])) b[k] = b[k].filter((x) => !antara(x));
+    if (!b.sumber?.length) b.sumber = asal;
+    if (!b.berita?.length) delete b.berita;
     if (p.slug) b.slug = p.slug;
     if (bisaTayang(p.gambar)) b.poster = { file: '/' + p.gambar.file.replace(/^\//, ''), hak: p.gambar.hak, url_sumber: p.gambar.url_sumber };
   };

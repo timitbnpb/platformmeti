@@ -21,6 +21,7 @@ import { normWilayah } from '../panen/panen_proyek.mjs';
 import { bangunKonteks, perkaya } from '../panen/berita_wilayah.mjs';
 import { bangunOrang, orangDari, bangunLembaga, lembagaDari } from '../panen/berita_kenal.mjs';
 
+import { periksaLonjakan, gerbangLonjakan } from './jaga_lonjakan.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DP = path.join(ROOT, 'data-panen');
 const OUT = path.join(DP, 'potret');
@@ -732,6 +733,8 @@ function tulisPengurusMeti(orangPublik, pprof) {
 }
 function jalankan() {
   const h = bangun(); const semua = [];
+  const temuan = periksaLonjakan(OUT, h.lapisan, h.ringkas);   // butir 59: jangan timpa potret bila lonjakan janggal (PAKSA=1 melewati)
+  if (!gerbangLonjakan(temuan, { berkasStatus: path.join(ROOT, 'data/bot/status.json'), kini: h.dibangun })) { console.error('LONJAKAN JANGGAL, potret tidak ditimpa (PAKSA=1 untuk melewati):\n' + temuan.join('\n')); process.exit(1); }
   const dirOut = (l) => { const d = path.join(OUT, l); fs.mkdirSync(d, { recursive: true }); return d; };
   for (const l of LAPIS) {
     const d = dirOut(l);

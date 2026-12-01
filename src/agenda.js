@@ -2,7 +2,7 @@
 // D1 hanya lewat hak.baca/hak.tulis; foto di R2 (agenda/<32 hex>.<ext>), dokumen di R2 (agenda-dok/<32 hex>.<tipe>), tidak pernah di repo atau public/.
 // 8 Nov 2026: semua TULIS hanya admin dan super; kurator baca saja.
 import * as hak from "./hak.js";
-import { acak, bacaBiner, bacaBody, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
+import { bacaPotret, acak, bacaBiner, bacaBody, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
 
 const BACA = ["anggota", "pengurus", "kurator", "wilayah", "admin", "super"];
 const TULIS = ["admin", "super"];
@@ -23,11 +23,8 @@ const lajuLewat = async (env, akun) => (await hak.catatLaju(env, "kurasi:" + aku
 const acaraMeti = (b) => b?.sumber?.label === "arsip-meti" || (/^ac_/.test(b.id) && Array.isArray(b.sumber) && b.sumber.some((x) => x?.label === "situs-meti"));
 // Baris arsip kalender.json; galat baca = 503.
 async function barisArsip(env, req) {
-  let res;
-  try { res = await env.ASSETS.fetch(new Request(new URL("/data/kalender.json", req.url))); } catch { throw new Galat("layanan"); }
-  if (!res.ok) throw new Galat("layanan");
-  let k;
-  try { k = await res.json(); } catch { throw new Galat("layanan"); }
+  const k = await bacaPotret(env, req, "kalender");
+  if (!k) throw new Galat("layanan");
   return Array.isArray(k?.baris) ? k.baris.filter((b) => typeof b?.id === "string" && acaraMeti(b)) : [];
 }
 const butirArsip = (b) => ({ ref: b.id, judul: b.judul ?? null, tanggal: b.tanggal ?? null, tanggal_selesai: b.tanggal_selesai ?? null, jenis: b.jenis ?? null, tempat: null, sumber: "arsip" });

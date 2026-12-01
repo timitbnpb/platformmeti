@@ -1,0 +1,46 @@
+# Rilis bergerbang: deploy hanya sesudah uji lulus di main. Mati sampai variabel repo RILIS_AKTIF bernilai 'true'.
+# Migrasi D1 TIDAK dijalankan di sini: pemilik menerapkannya lebih dulu (docs/perencanaan/OPERASIONAL.md).
+name: rilis
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: rilis
+  cancel-in-progress: false
+jobs:
+  uji:
+    if: ${{ vars.RILIS_AKTIF == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run uji
+  deploy:
+    needs: uji
+    if: ${{ vars.RILIS_AKTIF == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npx wrangler deploy
+      - name: Uji asap live
+        run: npm run uji:live

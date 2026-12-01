@@ -1,5 +1,6 @@
-// Migrasi yang sudah jalan tidak boleh disunting: hash SHA-256 berkas 0001-0027 dibekukan; awalan nomor unik.
-// Perubahan skema = migrasi BARU (nomor berikutnya). Menambah berkas 0028+ tidak menyentuh uji ini.
+// Migrasi yang sudah jalan tidak boleh disunting: hash SHA-256 SEMUA berkas kecuali yang bernomor tertinggi dibekukan; awalan nomor unik.
+// Perubahan skema = migrasi BARU (nomor berikutnya). Migrasi tertinggi masih boleh disunting selama belum dijalankan di produksi;
+// begitu migrasi berikutnya ditulis, tambahkan satu entri hash untuk migrasi sebelumnya ke BEKU (uji ini gagal sampai itu dilakukan).
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
@@ -36,6 +37,22 @@ const BEKU = {
   "0025_beranda_keamanan.sql": "0cf6800d487679f464b88c226214b64610e518c2c4e6d9214a1986c24572873e",
   "0026_masuk_google.sql": "bbdba74d0ed6fca4fdb291e24de15edde117eecf1ccc63eb2526fa9bb069f90d",
   "0027_ikuti_topik.sql": "3f0819e9df82cd341206510e6d7fd1e61143bb2cf05d67f8eb65ab5130fcd963",
+  "0028_lowongan.sql": "54053e92f4d13de90396460c44b2927dd9c6f00473ea48360545ae34ae9158a4",
+  "0029_hukum.sql": "7141a91fdcce20b7ff7b3c23aa1d90e846bd94f2c0c02af0640a5d3212ccdc2c",
+  "0030_surel_minta.sql": "d56379db0fd6a44eac6ec3cb8dd42110561ece8731bf7e9203612d4ab0ca44a0",
+  "0031_keyakinan.sql": "9e70693259686f3a73920fcc43e383937c5b5db208e517499c81342782bb2f7d",
+  "0032_agenda_kegiatan.sql": "0ca2c87628e220845a07927a60f311b3a2e6cbb1c4e84c0d40504ed7abb99f21",
+  "0033_konten_meti.sql": "3484ae85dcf769473b69c70b4495785e8689ed360ef9ecdb1c3bf171703f85e8",
+  "0034_kotak_tugas.sql": "b1bf6178909ab0e73507a4af349bd15e9cf46824ab1674c48a22b87394603695",
+  "0035_roadmap_masukan.sql": "51a5886a1094d35f0a9bbf1384bab1c71173f28b4b76bcde8510ecc8f37db3ea",
+  "0036_naskah.sql": "b2eb88deb8b5351bd08ae4576f7079aa3a715f195fe33dcba9f9e9fb66c0eaff",
+  "0037_orang_klaim.sql": "7a06f6a173df983f42bea7d912fb09345eeed27c509a11f671fec6935eaa76f9",
+  "0038_event_hadir.sql": "3ffd2fd075da680886d747e783ae387819d8dfe6815083678b1aa8f0e3a0a348",
+  "0039_kiriman.sql": "6b8ddb5c3a844dd976db9386c51dd3e9307ebd18f26f36907590ab013ce48e8b",
+  "0040_jejaring.sql": "f0a8992a04645bb7c2bc0ff7e30ebb85646e874b7bc72d4e2b1f4135c1cd735f",
+  "0041_lencana_laporan_surel.sql": "0dcf1886af3e03c57f29cc6032a984f26cd0cb95e9c734b523302a0346654b4c",
+  "0042_minat_fakta.sql": "43aed8355f8c9f2e601193165f4f2584bf3d939e04c0329ca9f7bf9bf31ab554",
+  "0043_ringkas_iuran.sql": "97ee6e6ff9ec793d209b6cfbebbe16431ede6905b0e5268235f2bd0bf4d49352",
 };
 const berkas = readdirSync(DIR).filter((f) => f.endsWith(".sql")).sort();
 
@@ -44,8 +61,10 @@ test("awalan nomor migrasi unik", () => {
   assert.equal(new Set(nomor).size, nomor.length, "dua migrasi berbagi nomor: " + nomor.filter((n, i) => nomor.indexOf(n) !== i));
 });
 
-test("hash migrasi 0001-0027 beku", () => {
-  assert.deepEqual(berkas.filter((f) => f.slice(0, 4) <= "0027" && !(f in BEKU)), [], "migrasi lama tak terdaftar");
+test("hash migrasi beku: semua berkas kecuali nomor tertinggi wajib terdaftar", () => {
+  const tertinggi = berkas[berkas.length - 1];
+  assert.ok(berkas.length >= 43, "hanya " + berkas.length + " migrasi terbaca");
+  assert.deepEqual(berkas.filter((f) => f !== tertinggi && !(f in BEKU)), [], "migrasi lama tak terdaftar di BEKU: tambahkan hash-nya");
   for (const [f, h] of Object.entries(BEKU)) {
     assert.ok(berkas.includes(f), "hilang: " + f);
     assert.equal(createHash("sha256").update(readFileSync(join(DIR, f))).digest("hex"), h, f + " disunting setelah dijalankan; buat migrasi baru");

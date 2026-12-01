@@ -23,6 +23,7 @@ export async function hashSandi(sandi, garam = acak(16)) {
   } catch (e) {
     if (aktif === ITERASI_CADANGAN || e?.name !== "NotSupportedError") throw e;
     aktif = ITERASI_CADANGAN;
+    console.warn("sandi: turun ke iterasi cadangan", e.name); // sekali per isolat: setelah ini aktif === cadangan, cabang ini tak terulang
     return { hash: await turunkan(sandi, garam, aktif), garam, iterasi: aktif };
   }
 }

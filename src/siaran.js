@@ -1,6 +1,6 @@
 // siaran.js: /siaran-pers/<id>. Cangkang statis (public/siaran-pers-rinci.html) + judul, deskripsi, og:* per artikel disuntik di server
 // supaya pratinjau tautan terbaca. Bacaan atas JSON statis, tanpa D1. Semua nilai di-escape. Id tak dikenal = null (404).
-import { halamanHtml } from "./util.js";
+import { bacaPotret, halamanHtml } from "./util.js";
 const RE_ID = /^[A-Za-z0-9_-]{2,60}$/;
 const SITUS = "Direktori METI";
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -8,9 +8,9 @@ let indeks = null; // ponytail: cache per isolat; data baru terbaca setelah isol
 
 async function muatIndeks(env, url) {
   if (indeks) return indeks;
-  const r = await env.ASSETS.fetch(new Request(new URL("/data/siaran_pers.json", url)));
-  if (!r.ok) throw new Error("data-siaran_pers");
-  return (indeks = new Map((await r.json()).baris.map((x) => [x.id, x])));
+  const d = await bacaPotret(env, url, "siaran_pers");
+  if (!d) throw new Error("data-siaran_pers");
+  return (indeks = new Map(d.baris.map((x) => [x.id, x])));
 }
 
 export const judulSiaran = (x) => (x.jenis === "liputan_media" ? `${x.media} | ${x.judul}` : x.judul);

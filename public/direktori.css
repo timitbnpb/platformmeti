@@ -181,8 +181,15 @@ body{padding-top:var(--top);overflow-x:hidden}
 .ak-hasil{scroll-margin-top:calc(var(--top) + 16px)}
 
 /* lembar detail: pita biru situs, foto menumpang di pita */
-.ak-lembar{position:fixed;inset:0;z-index:70;display:grid;place-items:end center}
-.ak-latar{position:absolute;inset:0;background:color-mix(in srgb,var(--brand) 50%,transparent);backdrop-filter:blur(2px)}
+/* <dialog> bawaan (showModal untuk lembar, show untuk laci peta): reset gaya peramban dengan spesifisitas nol supaya aturan .ak-lembar dan .ak-drawer tetap menang */
+dialog:where(.ak-lembar,.ak-drawer){margin:0;padding:0;border:0;max-width:none;max-height:none;color:var(--ink)}
+dialog:where(.ak-lembar){width:100%;height:100%;background:none;overflow:visible}
+dialog:where(.ak-drawer){left:auto;height:auto}
+.ak-lembar{position:fixed;inset:0;place-items:end center}
+.ak-lembar[open]{display:grid}
+.ak-lembar:modal{overscroll-behavior:contain}
+.ak-lembar::backdrop{background:color-mix(in srgb,var(--brand) 50%,transparent);-webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px);overflow:hidden;overscroll-behavior:contain}
+.ak-latar{position:absolute;inset:0}
 .ak-dlg{position:relative;background:var(--card);width:min(1020px,100%);max-height:90vh;overflow:auto;border-radius:24px 24px 0 0;box-shadow:var(--shadow-lg);overscroll-behavior:contain}
 @media (min-width:720px){.ak-lembar{place-items:center}.ak-dlg{border-radius:24px}}
 .ak-x{position:absolute;top:14px;right:14px;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:oklch(100% 0 0 / .16);cursor:pointer;display:grid;place-items:center}
@@ -370,7 +377,6 @@ body.ak-ada-dp{padding-bottom:84px}
 .ak-sumber{font-style:normal;font-size:var(--t-label);line-height:18px;font-weight:700;color:var(--on-brand);background:oklch(100% 0 0 / .16);border-radius:999px;padding:0 9px}
 
 /* lembar bawah: profil kampus dan daftar pendek */
-.ak-sheet{z-index:80}
 .ak-sheet .ak-dk-atas .ak-klogo{width:56px;height:56px;padding:6px;font-size:var(--t-h3)}
 .ak-sheet .ak-nama h2{margin:0}
 .ak-ptl{display:inline-flex;align-items:center;gap:6px;font-size:var(--t-kecil);line-height:18px;font-weight:600;color:var(--on-brand);background:oklch(100% 0 0 / .12);border-radius:999px;padding:4px 10px;text-decoration:none;overflow-wrap:anywhere}

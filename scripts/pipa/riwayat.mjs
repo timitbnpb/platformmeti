@@ -195,7 +195,14 @@ const AMBANG = {
 const domainDari = (u) => { try { return new URL(u).hostname.replace(/^www\./, ''); } catch { return ''; } };
 const selisihHari = (dari, ke) => Math.round((Date.parse(ke) - Date.parse(dari)) / 86400000);
 
-export function susunKesegaran(tanggal, baca = (f) => JSON.parse(readFileSync(join(DATA, f), 'utf8'))) {
+// Kolom `sumber_gagal_beruntun`: sumber panen (data/bot/status.json) yang gagal >= 3 putaran beruntun; sama dengan isu di scripts/panen/_bot.mjs.
+export function gagalBeruntun(berkas = join(AKAR, 'data', 'bot', 'status.json')) {
+  if (!existsSync(berkas)) return [];
+  const st = JSON.parse(readFileSync(berkas, 'utf8')).sumber || {};
+  return Object.keys(st).filter((k) => st[k].status === 'gagal' && st[k].gagal_beruntun >= 3).sort().map((kode) => ({ kode, n: st[kode].gagal_beruntun }));
+}
+
+export function susunKesegaran(tanggal, baca = (f) => JSON.parse(readFileSync(join(DATA, f), 'utf8')), gagal = gagalBeruntun()) {
   const dataset = [];
   for (const [kunci, [segar, basi]] of Object.entries(AMBANG)) {
     let d;
@@ -211,7 +218,7 @@ export function susunKesegaran(tanggal, baca = (f) => JSON.parse(readFileSync(jo
   }
   const ringkas = { segar: 0, perlu: 0, basi: 0 };
   for (const x of dataset) ringkas[x.status]++;
-  return { lapis: 'kesegaran', dibangun_pada: tanggal, jumlah: dataset.length, ringkas, dataset };
+  return { lapis: 'kesegaran', dibangun_pada: tanggal, jumlah: dataset.length, ringkas, sumber_gagal_beruntun: gagal, dataset };
 }
 
 /* ---------- keluaran ---------- */

@@ -35,6 +35,7 @@ export function susunJejak({ tabel, jenisEntitas, dari, ke }) {
 //   bacaSesi(env, idHash)                               -> akun aktif + sampai, atau null (kedaluwarsa/nonaktif)
 //   hapusSesi(env, idHash)                              -> jejak 'keluar' + hapus (satu batch)
 //   catatLaju(env, kunci, jendela?, kini?)              -> jumlah hit dalam jendela (UPSERT satu tulis)
+//   bacaLaju(env, kunci, jendela?, kini?)               -> jumlah hit jendela berjalan, hanya SELECT
 //   periksaTautanAktivasi(env, tokenHash)               -> akun atau null, TANPA menghanguskan (rute memvalidasi sandi dulu)
 //   pakaiTautanAktivasi(env, tokenHash, hash, garam, iterasi) -> hangus + sandi + aktif + cabut sesi + jejak, atomik; akun atau null
 //   ubahSandi(env, akunId, hash, garam, iterasi, kecualiIdHash?) -> set sandi, aktifkan, cabut sesi lain, jejak
@@ -1477,6 +1478,18 @@ export async function catatLaju(env, kunci, jendela, sekarang = kini()) {
   return r.jumlah;
 }
 
+// Baca-saja pasangan catatLaju: jumlah hit jendela berjalan tanpa menaikkan (0 bila belum ada baris). Tanpa tulis, tanpa jejak.
+export async function bacaLaju(env, kunci, jendela, sekarang = kini()) {
+  let aksi, nilai;
+  if (kunci && typeof kunci === "object") ({ aksi, kunci: nilai } = kunci);
+  else { const i = String(kunci).indexOf(":"); aksi = String(kunci).slice(0, i); nilai = String(kunci).slice(i + 1); }
+  const lebar = Number.isInteger(jendela) && jendela > 0 ? jendela : LEBAR[aksi];
+  if (!lebar || !nilai || !(aksi in LEBAR)) throw salah("kunci laju tidak sah");
+  const r = await env.DB.prepare("SELECT jumlah FROM laju WHERE kunci = ? AND aksi = ? AND jendela = ?")
+    .bind(String(nilai).slice(0, 100), aksi, Math.floor(sekarang / lebar)).first();
+  return r?.jumlah ?? 0;
+}
+
 // Dua langkah: periksa (tanpa menghanguskan) lalu pakai (hangus + set sandi, satu batch atomik).
 export async function periksaTautanAktivasi(env, tokenHash) {
   if (typeof tokenHash !== "string" || tokenHash.length !== 64) return null;
@@ -2595,7 +2608,7 @@ export async function onlineSelesai(env, orderId, lunas) {
 
 export const ping = async (env) => (await env.DB.prepare("SELECT 1 AS ok").first()).ok === 1;
 
-export const sistem = { cariAkunUntukMasuk, cariAkunGoogle, catatSesi, bacaSesi, akunAktif, hapusSesi, catatLaju, periksaTautanAktivasi, pakaiTautanAktivasi, ubahSandi, rehashSandi, jejakTulis, sapu, ping };
+export const sistem = { cariAkunUntukMasuk, cariAkunGoogle, catatSesi, bacaSesi, akunAktif, hapusSesi, catatLaju, bacaLaju, periksaTautanAktivasi, pakaiTautanAktivasi, ubahSandi, rehashSandi, jejakTulis, sapu, ping };
 
 // Feed media sosial (sosmed_feed): cron menulis tanpa akun (jalur sistem seperti lalin); admin hanya mengurasi baris linkedin.
 export const sosmedDaftar = async (env) => (await tanpaTabel(() => env.DB.prepare("SELECT platform, uid, judul, tanggal, url, gambar FROM sosmed_feed ORDER BY tanggal DESC LIMIT 200").all()))?.results ?? [];

@@ -427,19 +427,23 @@
     document.querySelectorAll("[data-dpl-t]").forEach(b => { const a = dpl.has(b.dataset.dplT); b.setAttribute("aria-pressed", String(a)); b.title = b.ariaLabel = a ? "Ada di daftar pendek" : "Tambah ke daftar pendek"; });
     document.querySelectorAll("[data-dp-t]").forEach(b => { const a = dp.has(b.dataset.dpT); b.setAttribute("aria-pressed", String(a)); b.title = b.ariaLabel = a ? "Ada di daftar pendek" : "Tambah ke daftar pendek"; });
   }
-  function dpUbah(id, ada) { if (ada) dp.add(id); else dp.delete(id); dpSimpan(); dpSegarkan(); if ($("akSheet").dataset.mode === "dp" && !$("akSheet").hidden) daftarDp(); }
+  function dpUbah(id, ada) { if (ada) dp.add(id); else dp.delete(id); dpSimpan(); dpSegarkan(); if ($("akSheet").dataset.mode === "dp" && $("akSheet").open) daftarDp(); }
   function dpTambahBanyak(ors) { ors.forEach(o => dp.add(o[0])); dpSimpan(); dpSegarkan(); pesanDp(`${angka(ors.length)} pakar ditambahkan`); }
   let pesanT = 0;
   function pesanDp(t) { $("akDpPesan").textContent = t; clearTimeout(pesanT); if (t) pesanT = setTimeout(() => { $("akDpPesan").textContent = ""; }, 4000); }
 
+  /* Lembar dan dialog pakar memakai <dialog> + showModal(): jebakan fokus, Esc, dan fokus kembali ke pemicu diurus peramban.
+     Tooltip bersama ikut pindah ke dialog teratas, sebab isi di luar lapisan atas tertutup dialog. */
+  const kePuncak = () => { const d = [...document.querySelectorAll("dialog.ak-lembar[open]")].pop() || document.body; for (const id of ["akTip", "akPdTip"]) { const el = $(id); if (el && el.parentElement !== d) d.append(el); } };
+  const bukaModal = d => { if (d.open) d.querySelector(".ak-x").focus(); else d.showModal(); kePuncak(); };
   /* lembar bawah bersama: daftar pendek dan profil kampus. Kepala tampil seketika, isi berat ditunda. */
   function bukaSheet(mode, kepala, isiFn) {
     const sh = $("akSheet"), tk = ++tokenS; sh.dataset.mode = mode;
     $("akSIsi").innerHTML = kepala + '<div class="ak-dtubuh" id="akSTubuh"><div class="ak-hantu"></div></div>';
-    sh.hidden = false; document.body.style.overflow = "hidden"; sh.querySelector(".ak-x").focus();
-    nanti(() => { if (tk === tokenS && !sh.hidden) $("akSTubuh").innerHTML = isiFn(); });
+    bukaModal(sh);
+    nanti(() => { if (tk === tokenS && sh.open) $("akSTubuh").innerHTML = isiFn(); });
   }
-  function tutupSheet() { $("akSheet").hidden = true; tokenS++; $("akTip").hidden = true; if ($("akLembar").hidden) document.body.style.overflow = ""; }
+  function tutupSheet() { $("akSheet").close(); tokenS++; $("akTip").hidden = true; kePuncak(); }
   const metrikK = a => `<div class="ak-metrik">${a.map(([l, d, n]) => `<div><span class="ak-mlabel">${ikon(d, "currentColor")}${l}</span><b>${angka(n)}</b></div>`).join("")}</div>`;
   const IK_ORANG = '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5.5 2 5.5 5"/>';
   /* baris pakar kaya: foto + lencana logo kampus, nama, SINTA, prodi, sektor, tiga metrik rata tengah; klik = profil pakar */
@@ -773,15 +777,13 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
       d.className = "ak-dbagian"; if (sc.id) d.id = sc.id; d.hidden = sc.hidden; d.open = true; isi.className = "ak-disi";
       sum.append(sc.querySelector("h3")); isi.append(...sc.childNodes); d.append(sum, isi); sc.replaceWith(d);
     }
-    $("akLembar").hidden = false;
-    document.body.style.overflow = "hidden";
+    bukaModal($("akLembar"));
     karya(o); keahlian(o);
     if (o[10]) rinciSinta(o);
     extraPakar(o); terhubungDi("P:" + o[0]);
     $("akLembar").querySelector(".ak-dlg").scrollTop = 0;
-    $("akLembar").querySelector(".ak-x").focus();
   }
-  function tutup() { $("akLembar").hidden = true; document.body.style.overflow = ""; }
+  function tutup() { $("akLembar").close(); kePuncak(); }
 
   function siapkan(d) {
     const per = {};
@@ -918,7 +920,7 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
   }
   document.addEventListener("click", e => { if (!e.target.isConnected) return; document.querySelectorAll(".ak-kampus-pilih[data-gen]").forEach(x => { if (!x.contains(e.target)) x._tutup?.(); }); });
   document.addEventListener("keydown", e => { if (e.key !== "Escape") return; const a = [...document.querySelectorAll(".ak-kampus-pilih[data-gen] .ak-kpop:not([hidden])")];
-    if (!a.length) return; e.stopImmediatePropagation(); a.forEach(p => p.parentElement._tutup()); });
+    if (!a.length) return; e.preventDefault(); e.stopImmediatePropagation(); a.forEach(p => p.parentElement._tutup()); });
   const pasangHal = (id, fn) => $(id).addEventListener("click", e => { const b = e.target.closest("button[data-hal]"); if (b && !b.disabled) (JM.sorotHalaman(b, +b.dataset.hal), fn(+b.dataset.hal)); });
   const gulirKe = id => $(id).scrollIntoView({behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start"});
 
@@ -1093,7 +1095,7 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
     tulisPenulis(null);
     if (!wid) return;
     Promise.all([fetch("/api/direktori/riset/" + wid, {credentials: "same-origin"}).then(r => r.ok ? r.json() : null).catch(() => null), ambilOA(wid)]).then(([d0, oa]) => nanti(() => {
-      if (risetId !== tk || $("akSheet").hidden) return;
+      if (risetId !== tk || !$("akSheet").open) return;
       const d = Object.assign({}, oa || {}, d0 || {}); if (oa) { for (const f of ["abstrak", "topik", "kunci", "tahunan", "pdf"]) if (!d0 || !(d0[f]?.length)) d[f] = oa[f]; }
       const ab = $("akRAb"), ai = $("akRAi"), ln = $("akRLain"); if (!ab || !ai || !ln) return;
       if (d.abstrak) ab.innerHTML = bagS("Abstrak", `<p class="ak-rata ak-ket-t" data-st="--n:6" data-ket="1" title="Klik untuk selengkapnya">${esc(d.abstrak)}</p>`);
@@ -1512,7 +1514,7 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
 
   /* ---- daftar pendek lembaga: bilah dan mesin ekspor pakar dipakai bersama ---- */
   const dplSimpan = () => { try { localStorage.setItem(DPL_KEY, JSON.stringify([...dpl])); } catch (e) {} };
-  function dplUbah(id, ada) { if (ada) dpl.add(id); else dpl.delete(id); dplSimpan(); dpSegarkan(); if ($("akSheet").dataset.mode === "dpl" && !$("akSheet").hidden) daftarDpl(); }
+  function dplUbah(id, ada) { if (ada) dpl.add(id); else dpl.delete(id); dplSimpan(); dpSegarkan(); if ($("akSheet").dataset.mode === "dpl" && $("akSheet").open) daftarDpl(); }
   const pilMini = (ik, t, w) => t ? `<span class="ak-mp"${w ? ` data-st="--w0:${esc(w)}"` : ""}>${ik ? ikon(ik, w || "currentColor") : ""}${esc(t)}</span>` : "";
   const pilLok = x => (x.kab ? pilMini(IKON_PIN, x.kab) : "") + (x.prov ? pilMini(IKON_PIN, provT(x.prov)) : "");
   const dplTombol = id => `<button type="button" data-dpl-t="${esc(id)}" aria-pressed="${dpl.has(id)}" class="ak-dptog ak-ib" title="${dpl.has(id) ? "Ada di daftar pendek" : "Tambah ke daftar pendek"}" aria-label="${dpl.has(id) ? "Ada di daftar pendek" : "Tambah ke daftar pendek"}">${ikon(IKON_TANDA, "currentColor")}</button>`;
@@ -1683,12 +1685,12 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
   }
   let drTok = 0;
   function bukaDrawer(x) {
-    const r = rakitLb(x, true), d = $("akDrawer"), tk = ++drTok; d.hidden = false;
+    const r = rakitLb(x, true), d = $("akDrawer"), tk = ++drTok; if (!d.open) d.show();   // panel samping peta: tidak modal, peta tetap bisa dipakai
     $("akDrIsi").innerHTML = r.kepala + '<div class="ak-dtubuh" id="akDrTubuh"><div class="ak-hantu"></div></div>'; d.scrollTop = 0;
-    nanti(() => { if (tk === drTok) { $("akDrTubuh").innerHTML = r.tubuh(); r.isiAsync(() => tk === drTok && !d.hidden); terhubungDi("L:" + x.id); } });
+    nanti(() => { if (tk === drTok) { $("akDrTubuh").innerHTML = r.tubuh(); r.isiAsync(() => tk === drTok && d.open); terhubungDi("L:" + x.id); } });
   }
   const tutupDrawerAman = () => { const d = $("akDrawer"); if (d) tutupDrawer(); };
-  const tutupDrawer = () => { drTok++; $("akDrawer").hidden = true; };
+  const tutupDrawer = () => { drTok++; $("akDrawer").close(); };
 
   /* ---- analisa (L42): peta di atas indeks risiko provinsi, kesenjangan wilayah, matriks provinsi x bidang, komposisi ---- */
   let risikoP = null, geoP = null;
@@ -2069,7 +2071,7 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
         <div class="ak-snleg" id="akSnLeg" hidden></div><aside class="ak-ptpanel" id="akPtPanel" hidden><h3>Lembaga di tiap kab/kota</h3>
           ${segHtml("akPtPulau", "Pulau", [["", "Semua pulau"], ...Object.keys(PULAU).map(k => [k, k])])}${segHtml("akPtTingkat", "Tingkat", [["prov", "Provinsi"], ["kab", "Kab/kota"]])}${segHtml("akPtUkuran", "Ukuran", [["jumlah", "Jumlah lembaga"], ["kontak", "Berkontak"], ["perjuta", "Per juta penduduk"], ["gap", "Kesenjangan risiko"]])}
           <div id="akPtIsi">${hantuHtml}</div></aside>
-        <aside class="ak-drawer" id="akDrawer" role="dialog" aria-labelledby="akDrNama" hidden><button type="button" class="ak-drtutup" id="akDrTutup">${ikon('<path d="M6 6l12 12M18 6 6 18"/>', "currentColor")}Tutup</button><div id="akDrIsi"></div></aside></div></div>`;
+        <dialog class="ak-drawer" id="akDrawer" aria-labelledby="akDrNama"><button type="button" class="ak-drtutup" id="akDrTutup">${ikon('<path d="M6 6l12 12M18 6 6 18"/>', "currentColor")}Tutup</button><div id="akDrIsi"></div></dialog></div></div>`;
     chipKategori(el);
     pitaPeta();
     $("akPita").addEventListener("keydown", e => { if (e.key === "Enter" && e.target.matches?.("tr[data-sd-baris]")) e.target.click(); });
@@ -2738,7 +2740,7 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
   /* tooltip bersama: elemen ber-data-pdtt (HTML sudah di-esc oleh pembuatnya) */
   document.addEventListener("pointermove", e => { const t = e.target.closest?.("[data-pdtt]"); let tip = document.getElementById("akPdTip");
     if (!t) { if (tip) tip.hidden = true; return; }
-    if (!tip) { tip = document.createElement("div"); tip.id = "akPdTip"; tip.className = "ak-pd-tip"; tip.setAttribute("role", "tooltip"); document.body.append(tip); }
+    if (!tip) { tip = document.createElement("div"); tip.id = "akPdTip"; tip.className = "ak-pd-tip"; tip.setAttribute("role", "tooltip"); document.body.append(tip); kePuncak(); }
     tip.innerHTML = t.dataset.pdtt; tip.hidden = false; tip.style.left = Math.max(8, Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8)) + "px"; tip.style.top = Math.max(8, Math.min(e.clientY + 14, innerHeight - tip.offsetHeight - 8)) + "px"; });
   addEventListener("scroll", () => { const tp = document.getElementById("akPdTip"); if (tp) tp.hidden = true; }, {passive: true, capture: true});
   /* exhibit jenis skema: donat + ubin per jenis; klik menyaring daftar (data-bar) */
@@ -3858,6 +3860,9 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
       if (a.dataset.dpa === "lihat") (modeL() ? lihatDpl : lihatDp)();
       else if (a.dataset.dpa === "kosong") { if (modeL()) { dpl.clear(); dplSimpan(); } else { dp.clear(); dpSimpan(); } dpSegarkan(); }
       else { const buka = $("akDpMenu").hidden; $("akDpMenu").hidden = !buka; a.setAttribute("aria-expanded", String(buka)); if (buka) $("akDpPerlu").focus(); } });
+    /* Esc bawaan menutup tanpa lewat tutupSheet(): rapikan token dan tooltip di sini. Peristiwa close datang belakangan, jadi lewati bila lembar sudah dibuka lagi. */
+    $("akSheet").addEventListener("close", () => { if (!$("akSheet").open) { tokenS++; $("akTip").hidden = true; } kePuncak(); });
+    $("akLembar").addEventListener("close", kePuncak);
     /* lembar bawah */
     $("akSheet").addEventListener("click", e => {
       if (e.target.closest("[data-tutup-s]")) { tutupSheet(); return; }
@@ -3885,8 +3890,8 @@ h4{margin:0 0 2px;font-size:8px;letter-spacing:normal;text-transform:none;color:
     $("akLembar").addEventListener("pointerleave", () => document.querySelectorAll(".ak-grafik.aktif").forEach(f => { f.classList.remove("aktif"); f.querySelector(".ak-gr-tip").hidden = true; }));
     $("akLembar").addEventListener("pointerout", e => { const f = e.target.closest?.(".ak-grafik"); if (f && !f.contains(e.relatedTarget)) { f.classList.remove("aktif"); f.querySelector(".ak-gr-tip").hidden = true; } });
     document.addEventListener("keydown", e => {
-      if (e.key !== "Escape") return;
-      if ($("akDrawer") && !$("akDrawer").hidden && $("akSheet").hidden) tutupDrawer(); else if (!$("akSheet").hidden) tutupSheet(); else if (!$("akDpMenu").hidden) { $("akDpMenu").hidden = true; document.querySelector("[data-dpa=unduh]").setAttribute("aria-expanded", "false"); } else if (!$("akLembar").hidden) tutup(); else if (!$("akVPop").hidden) { bukaProv(false); $("akVBtn").focus(); } else if (!$("akKPop").hidden) { bukaKampus(false); $("akKBtn").focus(); } else if (!$("akPPop").hidden) { bukaProdi(false); $("akPBtn").focus(); }
+      if (e.key !== "Escape" || document.querySelector("dialog:modal")) return;   // dialog modal ditutup Esc oleh peramban
+      if ($("akDrawer")?.open) tutupDrawer(); else if (!$("akDpMenu").hidden) { $("akDpMenu").hidden = true; document.querySelector("[data-dpa=unduh]").setAttribute("aria-expanded", "false"); } else if (!$("akVPop").hidden) { bukaProv(false); $("akVBtn").focus(); } else if (!$("akKPop").hidden) { bukaKampus(false); $("akKBtn").focus(); } else if (!$("akPPop").hidden) { bukaProdi(false); $("akPBtn").focus(); }
     });
     $("akReset").addEventListener("click", () => {
       Object.assign(st, {q: "", sektor: new Set(), bidang: "", sumber: "", prodi: "", baru: false, prov: new Set()}); $("akBaruTog").setAttribute("aria-pressed", "false"); $("akQ").value = ""; isiProv();
