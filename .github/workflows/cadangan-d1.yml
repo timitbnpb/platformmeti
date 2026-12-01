@@ -1,11 +1,15 @@
 # Cadangan harian D1 produksi ke R2 (bucket jaringan-meti-cadangan). Mati sampai variabel repo CADANGAN_AKTIF bernilai 'true'.
 # Repo PUBLIK dan ekspor berisi data pribadi: dilarang unggah artefak, simpan cache, atau mencetak isi ekspor. Berkas lokal dihapus di akhir.
 # Retensi 30 hari: aturan lifecycle R2 yang dipasang pemilik (docs/perencanaan/OPERASIONAL.md), bukan skrip.
-# Jadwal harian (tiap 19:45 UTC) BELUM dipasang: gerbang tests/t-bot-workflow.test.mjs membatasi total cron workflow <= 4
-# (jatah akun 5 termasuk Worker) dan sudah terpakai empat. Pasang blok schedule bila pemilik memutuskan jatahnya.
+# Harian tanpa cron sendiri (gerbang tests/t-bot-workflow.test.mjs membatasi cron <= 4): dipicu tiap run panen-harian selesai,
+# termasuk saat job panen dilewati karena BOT_AKTIF mati. workflow_run hanya dari main, bukan dari PR fork.
 name: cadangan-d1
 on:
   workflow_dispatch:
+  workflow_run:
+    workflows: ["panen-harian"]
+    types: [completed]
+    branches: [main]
 permissions:
   contents: read
 concurrency:
