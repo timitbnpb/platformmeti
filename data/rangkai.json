@@ -24,6 +24,24 @@
      ]
     },
     {
+     "skrip": "scripts/pipa/apa_baru.mjs",
+     "jadwal": [
+      "harian"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/cocok_pendana_profil.mjs",
+     "jadwal": [
+      "mingguan"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/lembar_fakta.mjs",
+     "jadwal": [
+      "mingguan"
+     ]
+    },
+    {
      "skrip": "scripts/pipa/indeks_cari.mjs",
      "jadwal": [
       "manual"
