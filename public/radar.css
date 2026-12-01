@@ -78,3 +78,7 @@ dialog.rd2-dlg[open]{display:grid}
   .rd2-komp li{grid-template-columns:minmax(0,1fr) auto}
   .rd2-komp li .jm-pil{grid-column:1/-1;justify-self:start}
 }
+/* skor di tabel = tombol rincian; nama = tautan profil kabupaten/kota */
+.rd2-skb{all:unset;box-sizing:border-box;cursor:pointer;border-radius:var(--r-pil)}
+.rd2-skb:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.rd2-skb:hover .rd2-sk{box-shadow:0 0 0 1px currentColor}

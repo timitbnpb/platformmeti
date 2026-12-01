@@ -9,6 +9,7 @@ import { lokasiTeks, petaUrl, sumberDaftar, namaSumber, sumberTeks, namaPenyelen
 import { fotoAcara, hariIni } from "/event_umum.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { muat, label, urlAman } from "/publik.js";
+import { urlIcs as icsUrl, cabutHtml, terapkanTautan, pasangTautanKalender } from "/kalender_tautan.js";
 
 const IKON_JENIS = { seminar: "video", konferensi: "orang", audiensi: "perisai", lokakarya: "metode", regulasi: "regulasi", tenggat: "linimasa" };
 const JENIS = ["seminar", "konferensi", "audiensi", "lokakarya", "regulasi", "tenggat"];
@@ -70,10 +71,10 @@ function gambarKepala() {
     </div>
     <div class="kal-kanan">
       <a class="kal-hariini" id="kalLanggan" href="https://calendar.google.com/calendar/r?cid=${encodeURIComponent("webcal://" + location.host + "/kalender.ics")}" target="_blank" rel="noopener noreferrer" title="${esc(t("kal.langgan"))}" aria-label="${esc(t("kal.langgan"))}">${ikon("tambah", 18)}<span>${esc(t("kal.langgan_pendek"))}</span></a>
-      <button type="button" class="kal-bulat" data-salin-ical aria-label="${esc(t("kal.salin_ical"))}" title="${esc(t("kal.salin_ical"))}">${ikon("salin", 20)}</button>
+      <button type="button" class="kal-bulat" data-salin-ical aria-label="${esc(t("kal.salin_ical"))}" title="${esc(t("kal.salin_ical"))}">${ikon("salin", 20)}</button>${cabutHtml()}
       <div class="jm-saring kal-saring">${pilihHtml({ id: "jenis", ikon: "jenis", label: t("kal.semua"), opsi: [["", t("kal.semua")], ...JENIS.map((j) => [j, label("kal.jenis.", j), IKON_JENIS[j]])], nilai: S.jenis })}</div>
     </div>`;
-  judulBulan();
+  judulBulan(); terapkanTautan();
 }
 function judulBulan() { document.getElementById("judulBulan").innerHTML = `${esc(namaBulan(S.bulan))} <span>${esc(S.bulan.slice(0, 4))}</span>`; }
 
@@ -353,7 +354,6 @@ function bukaHari(h, opener) {
     ${r.length ? `<ul class="kal-daftar">${r.map(item).join("")}</ul>` : `<p>${esc(t("kal.pop.kosong"))}</p>${lanjut ? `<h3>${esc(t("kal.pop.berikut"))}</h3><ul class="kal-daftar">${item(lanjut)}</ul>` : ""}`}</div></div>`, opener);
 }
 const gcal = (b) => `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(b.judul)}&dates=${b.tanggal.replaceAll("-", "")}/${iso(utc(b.akhir) + 864e5).replaceAll("-", "")}&details=${encodeURIComponent([mitraTeks(b), urlB(b)].filter(Boolean).join("\n"))}&location=${encodeURIComponent(lokasiTeks(b.lokasi))}`;
-const icsUrl = () => `${location.origin}/kalender.ics`;
 const ics = (b) => {
   const e = (x) => String(x).replace(/\\/g, "\\\\").replace(/[;,]/g, (m) => "\\" + m).replace(/\r?\n/g, "\\n"), d = (x) => x.replaceAll("-", "");
   const baris = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//METI//Direktori METI//ID", "BEGIN:VEVENT", `UID:${b.id}@meti`, `DTSTAMP:${new Date().toISOString().replace(/[-:]|\.\d+/g, "")}`,
@@ -404,7 +404,7 @@ export async function pasang(saya) {
     else if (!S.bulan) { const kini = KINI.slice(0, 7); S.bulan = D.baris.some((b) => bulanDari(b.tanggal) === kini) ? kini : bulanDari(D.baris.filter((b) => b.tanggal <= KINI).pop()?.tanggal || D.baris[D.baris.length - 1].tanggal); }
     gambarKepala(); gambarIsi();
     if (tuju) bukaAcara(deep);
-    if (!saya || saya.masuk !== false) muatBukti();
+    if (!saya || saya.masuk !== false) { muatBukti(); pasangTautanKalender(); }
   };
   pasangPop();
   await mulai();

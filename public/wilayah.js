@@ -9,6 +9,7 @@ import { muatData, tampilGalat, sumberHtml, sumberLipat, pasangAksi, kartuHtml, 
 
 const $ = (id) => document.getElementById(id);
 const param = new URLSearchParams(location.search).get("prov");
+const paramKab = new URLSearchParams(location.search).get("kab"); /* profil kabupaten/kota: modul sendiri (wilayah_kab.js) */
 const REG = new Map();
 let data = null, geo = null, metrik = "terpasang", peta = null, petaSiap = false, tek = "semua";
 const PEL = new Map(), CAP = new Map(); let PELMETA = null, CAPTGL = null;
@@ -270,6 +271,7 @@ function gambar() {
 
 async function mulai() {
   await mulaiHalaman();
+  if (paramKab) return (await import("/wilayah_kab.js")).profilKabkota(paramKab, $);
   $("kartu") && ($("kartu").innerHTML = hantuHtml(2));
   try { data = await muatData("wilayah.json"); } catch (e) { tampilGalat($(param ? "profil-isi" : "kartu"), mulai); if (param) { $("daftar").hidden = true; $("profil").hidden = false; } return; }
   try { for (const r of (await muatData("regulasi.json")).baris) REG.set(r.id, r); } catch (e) { /* tanpa naskah: tautan sumber saja */ }

@@ -82,3 +82,7 @@
 /* saringan komponen pemasok (F65-102) */
 .bd-komp{margin-bottom:12px}
 .bd-komp .jm-pil-pilih{width:100%}
+/* sumber dan tahun di bawah nama metrik */
+.bd-ket{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px;margin-top:6px;padding-left:24px;color:var(--ink2);font:500 var(--t-kecil)/var(--lh-rapat) var(--font)}
+.bd-ket a{overflow-wrap:anywhere}
+@media (max-width:640px){.bd-ket{padding-left:0}}

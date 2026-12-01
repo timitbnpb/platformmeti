@@ -138,7 +138,7 @@ function tabel() {
   const tr = rows.map((b) => {
     const p = P(b.prov), dash = '<span class="rd2-kosong" title="' + esc(t("rd2.tanpa_data")) + '">-</span>';
     const celah = celahProv(b.prov);
-    return `<tr><td data-label="${esc(t("rd2.c.kab"))}"><button type="button" class="rd2-nama" data-kab="${esc(b.kode)}"><span class="rd2-nama-a">${esc(b.nama)}</span><span class="jm-pel-pj rd2-nama-p">${lambang(b.prov, 16)}<small>${esc(p.nama)}</small></span></button></td>${td(1, pilSkor(skorBaris(b)), "jm-num")}${td(2, celah === null ? dash : N(celah), "jm-num")}${td(3, p.mentah.bpp === null ? dash : N(p.mentah.bpp), "jm-num")}${td(4, b.kab ? N(b.kab.proyek_mw) : dash, "jm-num")}${td(5, `<span class="jm-pil ${b.kab ? "jm-pil-ok" : "jm-pil-est"}" title="${esc(t("rd2.dasar." + (b.kab ? "pk" : "p") + ".i"))}">${ikon(b.kab ? "lokasi" : "peta", 14)}${esc(t("rd2.dasar." + (b.kab ? "pk" : "p")))}</span>`)}</tr>`;
+    return `<tr><td data-label="${esc(t("rd2.c.kab"))}"><a class="rd2-nama" href="/wilayah?kab=${encodeURIComponent(b.kode)}"><span class="rd2-nama-a">${esc(b.nama)}</span><span class="jm-pel-pj rd2-nama-p">${lambang(b.prov, 16)}<small>${esc(p.nama)}</small></span></a></td>${td(1, `<button type="button" class="rd2-skb" data-kab="${esc(b.kode)}" title="${esc(t("rd2.rinci_skor", { nama: b.nama }))}">${pilSkor(skorBaris(b))}</button>`, "jm-num")}${td(2, celah === null ? dash : N(celah), "jm-num")}${td(3, p.mentah.bpp === null ? dash : N(p.mentah.bpp), "jm-num")}${td(4, b.kab ? N(b.kab.proyek_mw) : dash, "jm-num")}${td(5, `<span class="jm-pil ${b.kab ? "jm-pil-ok" : "jm-pil-est"}" title="${esc(t("rd2.dasar." + (b.kab ? "pk" : "p") + ".i"))}">${ikon(b.kab ? "lokasi" : "peta", 14)}${esc(t("rd2.dasar." + (b.kab ? "pk" : "p")))}</span>`)}</tr>`;
   }).join("");
   $("rdTabelIsi").innerHTML = `<div class="jm-saring rd2-sr" role="group" aria-label="${esc(t("rd2.saring"))}">${cariHtml({ id: "rdCari", label: t("rd2.cari"), placeholder: t("rd2.cari.ph") })}
       ${pilihHtml({ id: "rdTprov", ikon: "peta", label: t("pj.f.provinsi"), opsi: [["", t("pel.semua_prov")], ...Object.entries(D.provinsi).map(([k, p]) => [k, p.nama, "prov:" + k])], nilai: S.prov })}
@@ -164,7 +164,8 @@ function rincian(kode) {
     <h3>${esc(t("rd2.kontribusi"))}</h3>${rows.length ? batang(rows, { label: t("rd2.kontribusi") }) : ""}
     <ul class="rd2-komp">${ada.map((id) => `<li><span class="jm-pil jm-pil-${tkt(id) === "kab" ? "ok" : "est"}">${esc(t("rd2.tingkat." + tkt(id)))}</span><b>${esc(t("rd2.k." + id))}</b><span>${esc(mentah[id] === null || mentah[id] === undefined ? "-" : NILAI_FMT[id](mentah[id]))}</span><small>${esc(t("rd2.bobot", { w: N(hasil.bobot[id] * 100, 0) }))}</small></li>`).join("")}</ul>
     ${tanpa.length ? `<p class="jm-bantu">${ikon("peringatan", 14)} ${esc(t("rd2.dikeluarkan", { daftar: tanpa.map((id) => t("rd2.k." + id)).join(", ") }))}</p>` : ""}
-    <p class="jm-bantu">${esc(t(b.kab ? "rd2.dasar.pk.i" : "rd2.dasar.p.i"))}</p>`;
+    <p class="jm-bantu">${esc(t(b.kab ? "rd2.dasar.pk.i" : "rd2.dasar.p.i"))}</p>
+    <p><a class="jm-tbl" href="/wilayah?kab=${encodeURIComponent(b.kode)}">${ikon("tautan", 16)}<span>${esc(t("rd2.profil", { nama: b.nama }))}</span></a></p>`;
   dlg.showModal();
 }
 

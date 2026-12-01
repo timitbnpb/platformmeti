@@ -8,9 +8,10 @@ import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
 import { kabar, unduhBlob } from "/inti/aksi_ex.js";
 import { muatTeks, L, num, seksi, catatan, narasi, tabel, saatBahasa } from "/info_kerangka.js";
 import { keCsv, barisDari, bahanSitasi } from "/data_unduh.js";
+import { kesegaranBagian, riwayatBagian } from "/data_kesegaran.js";
 
 const $ = (id) => document.getElementById(id);
-let K = null;
+let K = null, SEG = null, RW = null;
 const st = { q: "", tema: "" };
 const ikTema = (id) => K.tema.find((x) => x.id === id)?.ikon ?? "tabel";
 const cocok = (b, q) => !q || [b.berkas, b.judul.id, b.judul.en, b.deskripsi.id, b.deskripsi.en, b.sumber.nama, ...b.halaman].some((s) => s && String(s).toLowerCase().includes(q));
@@ -117,14 +118,16 @@ function terkait() {
 function gambar() {
   document.title = t("kdt.judul_halaman");
   ubin();
-  if (!$("kdtKat")) $("isi").innerHTML = `<div id="kdtKat"></div><div id="kdtSit"></div><div id="kdtKeb"></div><div id="kdtTer"></div>`;
+  if (!$("kdtKat")) $("isi").innerHTML = `<div id="kdtKat"></div><div id="kdtSeg0"></div><div id="kdtRw0"></div><div id="kdtSit"></div><div id="kdtKeb"></div><div id="kdtTer"></div>`;
   katalog(); sitasiBagian(); kebijakan(); terkait();
+  /* potret pelengkap: gagal dimuat = kartu galat di bagiannya saja, katalog tetap jalan */
+  for (const [id, d, fn] of [["kdtSeg0", SEG, kesegaranBagian], ["kdtRw0", RW, riwayatBagian]]) { const el = $(id).cloneNode(false); $(id).replaceWith(el); if (d?.baris) fn(el, d); else tampilGalat(el, () => location.reload()); }
 }
 
 (async () => {
   await mulaiHalaman();
   $("isi").innerHTML = hantuHtml(6);
-  try { [K] = await Promise.all([muatData("katalog_data.json"), muatTeks("katalog")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
+  try { [K, , SEG, RW] = await Promise.all([muatData("katalog_data.json"), muatTeks("katalog"), muatData("kesegaran_publik.json").catch(() => null), muatData("riwayat_publik.json").catch(() => null)]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   $("isi").replaceChildren();
   gambar();
   saatBahasa(() => { st.q = ""; st.tema = ""; gambar(); });

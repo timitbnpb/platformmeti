@@ -139,7 +139,9 @@ function catatan() {
   if ($("catatan")) $("catatan").innerHTML = `<p>${esc(t("mw.catatan_isi"))}</p><div class="jm-gulir"><table class="jm-tabel"><thead><tr><th>${esc(t("mw.c.sumber"))}</th><th>${esc(t("mw.c.tanggal"))}</th><th class="jm-num">${esc(t("mw.st.berdiri"))}</th><th class="jm-num">${esc(t("mw.st.segera"))}</th><th class="jm-num">${esc(t("mw.st.rencana"))}</th></tr></thead><tbody>${v.map((x) => `<tr><td data-label="${esc(t("mw.c.sumber"))}">${esc(x.sumber)}</td><td data-label="${esc(t("mw.c.tanggal"))}">${esc(tgl(x.tanggal))}</td><td class="jm-num" data-label="${esc(t("mw.st.berdiri"))}">${esc(x.berdiri ?? "-")}</td><td class="jm-num" data-label="${esc(t("mw.st.segera"))}">${esc(x.segera ?? "-")}</td><td class="jm-num" data-label="${esc(t("mw.st.rencana"))}">${esc(x.rencana ?? "-")}</td></tr>`).join("")}</tbody></table></div><p class="jm-bantu">${esc(t("mw.catatan_kaki"))}</p>`;
 }
 
-function gambarDaftar() { kepala(); legenda(); kartu(); catatan(); warnai(); }
+/* papan 38 provinsi berdampingan: modul sendiri, dimuat sesudah daftar tampil */
+const papanMuat = () => import("/meti-wilayah_papan.js").then((m) => m.papan($("papanW"), S.baris)).catch(() => {});
+function gambarDaftar() { kepala(); legenda(); kartu(); catatan(); warnai(); nanti(papanMuat); }
 
 // lambang provinsi yang berkasnya tak ada disembunyikan (error tidak menggelembung: tangkap di fase capture)
 const sembunyiLambang = (e) => { if (e.target.classList?.contains("mw-lb")) e.target.hidden = true; };

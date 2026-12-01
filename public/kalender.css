@@ -318,3 +318,12 @@ dialog.jm-dlg-lebar{width:min(920px,calc(100vw - 24px));max-height:calc(100dvh -
 .kal-bk-dok li{display:flex;gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--line);border-radius:var(--r-sm);min-width:0}
 .kal-bk-dok li .jm-ik{flex:none;color:var(--accent)}.kal-bk-dok li>span{flex:1;min-width:0;display:grid}
 .kal-bk-dok b{overflow-wrap:anywhere}.kal-bk-dok small{color:var(--ink2);font-size:var(--t-kecil)}
+/* konfirmasi cabut tautan langganan */
+.kal-cabut-dlg{display:none}
+.kal-cabut-dlg[open]{display:grid;gap:16px}
+.kal-cabut-dlg:modal{overscroll-behavior:contain}
+.kal-cabut-dlg::backdrop{overflow:hidden;overscroll-behavior:contain}
+.kal-cabut-j{margin:0;font:700 var(--t-h2)/var(--lh-judul) var(--display);color:var(--head)}
+.kal-cabut-dlg p{margin:0;line-height:var(--lh-isi)}
+.kal-cabut-aksi{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:12px}
+@media (max-width:480px){.kal-cabut-aksi>*{flex:1 1 100%}}

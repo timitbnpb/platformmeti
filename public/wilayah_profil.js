@@ -16,6 +16,7 @@ import { pakarHtml, pasangPakar, muatRujukPakar } from "/wilayah_pakar.js";
 import { namaBaku } from "/inti/nama_baku.js";
 import { klaimTempat, isiKlaim } from "/wilayah_klaim.js";
 import { bagianWilayah } from "/tertaut.js";
+import { raporTombolHtml, pasangRapor } from "/wilayah_rapor.js";
 
 const ST0 = "tidak" + "-diketahui"; // slug data status, bukan teks layar
 const TEK = ["hidro", "panas-bumi", "surya", "bayu", "bioenergi"];
@@ -197,7 +198,7 @@ function rued(p, C) {
     .map((q) => ({ ...q, labelHtml: `<span class="jm-wp-tl jm-gb-${q.k}">${esc(q.label)}</span>`, aTeks: q.a == null ? null : num(q.a, 1) + "%" }));
   const gr = grafikRapat(rows, { satuan: "%", label: t("wp.cap.grafik"), maks: 100 });
   const kaki = [kand.length ? `<p>${esc(t("wl.rued_kand_judul"))} ${kand.map((k) => esc(t("wl.rued_kand", { tahun: k.tahun, persen: num(k.persen, 0) }))).join("; ")}</p>` : "", `<p>${esc(t("wp.cat.rued"))}</p>`, c ? `<p>${esc(C.metode)}</p>` : "", c?.realisasi_sumber_url ? `<p><a href="${esc(c.realisasi_sumber_url)}" target="_blank" rel="noopener noreferrer">${esc(t("wp.cap.stat"))}</a></p>` : ""].join("");
-  return seksi({ id: "rued", ikon: "regulasi", topik: t("wp.ey.rued"), judulHtml: j + (sub ? " " + sub : ""), aksiHtml: aksiHtml() + sumberDari({ sumber: t("wl.sumber_rued"), url: r.url, tanggal: r.tanggal }, kj, c && { sumber: t("wl.sumber_capaian"), tanggal: C.dibangun_pada }), isiHtml: `<div class="jm-wp-rd">${perda}${target}</div>${gr}`, kakiHtml: kaki });
+  return seksi({ id: "rued", ikon: "regulasi", topik: t("wp.ey.rued"), judulHtml: j + (sub ? " " + sub : ""), aksiHtml: raporTombolHtml() + aksiHtml() + sumberDari({ sumber: t("wl.sumber_rued"), url: r.url, tanggal: r.tanggal }, kj, c && { sumber: t("wl.sumber_capaian"), tanggal: C.dibangun_pada }), isiHtml: `<div class="jm-wp-rd">${perda}${target}</div>${gr}`, kakiHtml: kaki });
 }
 
 /* ---------- 6. daftar proyek ---------- */
@@ -262,6 +263,7 @@ async function isiMetiWilayah(p) {
 }
 
 /* ---------- pasang ---------- */
+let RAPOR = null, raporTerpasang = false;
 export async function profilProvinsi(p, data, $) {
   const K = kartu({ seksi, sumberDari, namaBersih, peringkat, UKUR, fmt, satuan, kos, juta, hlHtml, aksiHtml });
   document.title = t("wl.profil_title", { nama: p.nama }); TGL = data.dibangun_pada; DATA = data;
@@ -278,5 +280,6 @@ export async function profilProvinsi(p, data, $) {
   pasangBar($("profil-isi")); petaMini(p);
   isiMetiWilayah(p); isiKlaim(p);
   K.pasang($("profil-isi")); pasangPakar($("profil-isi"));
+  RAPOR = { p, C: cap }; if (!raporTerpasang) { raporTerpasang = true; pasangRapor($("profil-isi"), () => RAPOR); }
   K.bukaPeta(p);
 }

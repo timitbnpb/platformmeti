@@ -1,0 +1,31 @@
+/* Profil kabupaten/kota (/wilayah?kab=). Token tema.css saja; kerangka pita dan strip memakai kelas .jm-wp-* milik profil provinsi. */
+.kb-pita{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;color:var(--ink2);font-size:var(--t-kecil)}
+.kb-dua{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr));gap:24px 32px;align-items:start}
+.kb-dua>*{min-width:0;display:grid;gap:16px}
+.kb-dua p{margin:0}
+.kb-skor{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.kb-skor>span:first-child{flex:1 1 100%;color:var(--ink2);font:600 var(--t-kecil)/var(--lh-rapat) var(--font)}
+.kb-skor b{font:700 var(--t-display)/1 var(--display);color:var(--head);font-variant-numeric:tabular-nums}
+.kb-sk{display:inline-flex;align-items:center;gap:6px}
+.kb-sk b{font:inherit;font-weight:700;color:inherit;font-variant-numeric:tabular-nums}
+.kb-sk-t{background:var(--ok-bg);color:var(--ok)}
+.kb-sk-s{background:var(--info-bg);color:var(--info)}
+.kb-sk-r{background:var(--warn-bg);color:var(--warn)}
+.kb-dasar{display:grid;gap:8px;justify-items:start;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi)}
+.kb-dasar .jm-pil{gap:6px}
+.kb-sub{margin:0;font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+.kb-tek{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.kb-tek li{display:grid;grid-template-columns:minmax(6rem,8rem) minmax(0,1fr) auto;align-items:center;gap:12px}
+.kb-tek-n{font-weight:600;overflow-wrap:anywhere}
+.kb-tek-m{width:100%;height:10px}
+.kb-sel{cursor:default}
+.kb-idm{display:flex;align-items:flex-start;gap:8px;margin:0 0 16px;color:var(--ink2)}
+.kb-idm .jm-ik{flex:none;margin-top:3px;color:var(--accent)}
+.kb-kasus-l{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:16px;margin:0;padding:0;list-style:none}
+.kb-kasus{display:grid;gap:8px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0}
+.kb-kasus-a{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 12px}
+.kb-kasus-n{font-weight:700;overflow-wrap:anywhere}
+.kb-kasus .jm-pil{gap:6px}
+.kb-kasus-m{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;color:var(--ink2);font-size:var(--t-kecil);overflow-wrap:anywhere}
+.kb-tg-n{font-weight:600;overflow-wrap:anywhere}
+@media (max-width:520px){.kb-tek li{grid-template-columns:minmax(0,1fr) auto}.kb-tek-m{grid-column:1/-1;grid-row:2}}

@@ -34,3 +34,15 @@
 .kdt-ex code{overflow-wrap:anywhere}
 .kdt-terkait{display:flex;flex-wrap:wrap;gap:12px}
 .kdt-terkait a{display:inline-flex;align-items:center;gap:8px}
+/* kesegaran dan riwayat */
+.kdt-st{gap:6px}
+.kdt-nm{color:var(--head);overflow-wrap:anywhere}
+.kdt-sum{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.kdt-sum li{padding:2px 10px;border-radius:var(--r-pil);background:var(--surface);color:var(--ink);font:500 var(--t-kecil)/var(--lh-rapat) var(--font);overflow-wrap:anywhere}
+.kdt-rw-e{display:grid;gap:4px;min-width:min(16rem,60vw);max-width:34rem}
+.kdt-rw-e>a,.kdt-rw-e>span{font-weight:600;overflow-wrap:anywhere}
+.kdt-rw-ubah{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:0;color:var(--ink2);font-size:var(--t-kecil);overflow-wrap:anywhere}
+.kdt-rw-ubah del{color:var(--bad)}
+.kdt-rw-ubah ins{color:var(--ok);text-decoration:none}
+.kdt-rw-s{overflow-wrap:anywhere}
+.kdt-sum .kdt-sum-l{background:none;color:var(--ink2);font-weight:600}

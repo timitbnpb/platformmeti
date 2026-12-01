@@ -17,7 +17,32 @@ export const METRIK_PROV = [
   { k: "perda", ikon: "palu", sat: "", d: 0 },
   { k: "pakar", ikon: "orang", sat: "", d: 0 },
   { k: "berita", ikon: "berita", sat: "", d: 0 },
+  /* Dari banding_provinsi.json. lanjut: tampil di tabel saja (bukan batang). bagian: tempat sumber_id dan tahun dibaca.
+     est = angka turunan (wajib berlabel EST); indikasi = angka lama yang hanya memberi gambaran; netral = tanpa piala (tinggi bukan berarti lebih baik). */
+  { k: "ebt_hidro", ikon: "hidro", sat: "MW", d: 1, lanjut: true, bagian: "ebt" },
+  { k: "ebt_panas_bumi", ikon: "panas-bumi", sat: "MW", d: 1, lanjut: true, bagian: "ebt" },
+  { k: "ebt_surya", ikon: "panel-surya", sat: "MW", d: 1, lanjut: true, bagian: "ebt" },
+  { k: "ebt_bayu", ikon: "angin", sat: "MW", d: 1, lanjut: true, bagian: "ebt" },
+  { k: "ebt_bioenergi", ikon: "bioenergi", sat: "MW", d: 1, lanjut: true, bagian: "ebt" },
+  { k: "pangsa_ebt", ikon: "sistem-listrik", sat: "%", d: 1, lanjut: true, bagian: "sistem", est: true },
+  { k: "bpp", ikon: "kartu", sat: "Rp/kWh", d: 0, lanjut: true, bagian: "tarif", indikasi: true, netral: true },
+  { k: "elektrifikasi", ikon: "colokan", sat: "%", d: 2, lanjut: true, bagian: "jaringan" },
 ];
+/* kunci tahun per bagian banding_provinsi.json */
+const TAHUN_BAGIAN = { ebt: "tahun", sistem: "tahun", tarif: "tahun_bpp", jaringan: "tahun_rasio" };
+const TEK_EBT = { ebt_hidro: "hidro", ebt_panas_bumi: "panas-bumi", ebt_surya: "surya", ebt_bayu: "bayu", ebt_bioenergi: "bioenergi" };
+const angkaAtau = (v) => (typeof v === "number" && Number.isFinite(v) ? v : null);
+/** Metrik lanjutan satu provinsi dari barisnya di banding_provinsi.json: { m, ket: {metrik: {sumber_id, tahun}} }. Baris tak ada = semua null. */
+export function metrikLanjut(b) {
+  const m = {}, ket = {};
+  for (const mt of METRIK_PROV.filter((x) => x.lanjut)) {
+    const g = b?.[mt.bagian];
+    m[mt.k] = angkaAtau(TEK_EBT[mt.k] ? g?.per_teknologi_mw?.[TEK_EBT[mt.k]] : mt.k === "pangsa_ebt" ? g?.pangsa_ebt_persen : mt.k === "bpp" ? g?.bpp_rp_kwh : g?.rasio_elektrifikasi_persen);
+    if (g) ket[mt.k] = { sumber_id: g.sumber_id ?? null, tahun: g[TAHUN_BAGIAN[mt.bagian]] ?? null };
+  }
+  if (b?.ebt) ket.terpasang = { sumber_id: b.ebt.sumber_id ?? null, tahun: b.ebt.tahun ?? null };
+  return { m, ket };
+}
 export const METRIK_ORG = [
   { k: "proyek", ikon: "proyek", sat: "", d: 0 },
   { k: "mw", ikon: "petir", sat: "MW", d: 0 },
@@ -52,7 +77,7 @@ const jumlah = (l) => l.reduce((n, x) => n + (ada(x) ? x : 0), 0);
 const rata = (l) => (l.length ? l.reduce((n, x) => n + x, 0) / l.length : null);
 export const norma = (s) => String(s || "").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ").trim();
 
-/** Satu provinsi -> { id, nama, m: {metrik: angka|null}, komponen: {nama: skor|null} }. D = { wilayah, indeks, radar, rued, peluang, berita } (isi berkas JSON-nya). */
+/** Satu provinsi -> { id, nama, m: {metrik: angka|null}, ket, komponen: {nama: skor|null} }. D = { wilayah, indeks, radar, rued, peluang, berita, banding? } (isi berkas JSON-nya; banding = banding_provinsi.json, opsional). */
 export function metrikProvinsi(kode, D) {
   const w = D.wilayah.baris.find((b) => b.kode === kode);
   if (!w) return null;
@@ -65,9 +90,11 @@ export function metrikProvinsi(kode, D) {
   const proyek = (w.proyek || []).filter((p) => p.status !== "dibatalkan");
   const komponen = {};
   for (const k of KOMPONEN_PROV) komponen[k] = idx?.komponen?.[k]?.skor ?? null;
+  const lanjut = metrikLanjut((D.banding?.baris || []).find((x) => x.kode === kode));
   return {
-    id: kode, nama: w.nama,
+    id: kode, nama: w.nama, ket: lanjut.ket,
     m: {
+      ...lanjut.m,
       terpasang: w.terpasang_mw?.nilai ?? null,
       mw_proyek: proyek.length ? Math.round(jumlah(proyek.map((p) => p.mw)) * 10) / 10 : null,
       proyek: w.jumlah_proyek ?? null,

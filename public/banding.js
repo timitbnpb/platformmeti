@@ -5,7 +5,8 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import "/inti/tip_grafik.js";
-import { t, angka } from "/i18n.js";
+import { t, angka, ada as adaKunci } from "/i18n.js";
+import { buktiHtml } from "/inti/bukti.js";
 import { esc, ikon, hantuHtml, nanti, debounce } from "/inti/umum.js";
 import { exHtml, bagikanHtml, sumberHtml, pilihHtml as pilihSaring } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -21,13 +22,14 @@ const fmt = (v, d = 0) => angka(v, { desimal: d });
 const WARNA = ["bd-c0", "bd-c1", "bd-c2", "bd-c3"];
 
 /* ---------- data ---------- */
-const MUAT = { prov: ["wilayah", "indeks", "radar_kabupaten", "rued_capaian", "peluang", "berita"], org: ["organisasi", "proyek", "orang", "berita", "tkdn_produk"], pro: ["proyek"] };
+const PELENGKAP = new Set(["banding_provinsi"]); // gagal dimuat = barisnya "-" saja, halaman tetap jalan
+const MUAT = { prov: ["wilayah", "indeks", "radar_kabupaten", "rued_capaian", "peluang", "berita", "banding_provinsi"], org: ["organisasi", "proyek", "orang", "berita", "tkdn_produk"], pro: ["proyek"] };
 async function muatMode(mode) {
   if (S.D[mode]) return S.D[mode];
-  const h = await Promise.all(MUAT[mode].map((n) => muatData(n + ".json")));
+  const h = await Promise.all(MUAT[mode].map((n) => (PELENGKAP.has(n) ? muatData(n + ".json").catch(() => null) : muatData(n + ".json"))));
   const D = Object.fromEntries(MUAT[mode].map((n, i) => [n, h[i]]));
   if (mode === "prov") {
-    D.radar = D.radar_kabupaten; D.rued = D.rued_capaian;
+    D.radar = D.radar_kabupaten; D.rued = D.rued_capaian; D.banding = D.banding_provinsi;
     D.daftar = D.wilayah.baris.map((b) => ({ id: b.kode, nama: b.nama, sub: b.identitas?.ibu_kota || "", terpasang: b.terpasang_mw?.nilai ?? 0 }));
   } else if (mode === "pro") {
     D.baris = D.proyek.baris;
@@ -117,17 +119,27 @@ function pilihHtml() {
 }
 
 /* ---------- tabel angka kunci ---------- */
+/* Sumber dan tahun di bawah nama metrik (hanya metrik yang membawanya), plus label EST / indikasi yang wajib tampil. */
+const sumberBd = (id) => (S.D.prov?.banding?.sumber || []).find((x) => x.id === id);
+const namaSumber = (s) => (adaKunci("bd2.sb." + s.id) ? t("bd2.sb." + s.id) : s.judul);
+const tautSumberHtml = (s) => (!s ? "" : /^https:\/\//.test(s.url || "") ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.judul)}">${esc(namaSumber(s))}</a>` : `<span>${esc(namaSumber(s))}</span>`);
+const labelKetHtml = (mt, tahun) => (mt.est ? buktiHtml("est", { cara: t("bd2.est.cara") }) : mt.indikasi ? `<span class="jm-pil jm-pil-warn" title="${esc(t("bd2.indikasi.tip", { tahun }))}">${esc(t("bd2.indikasi"))}</span>` : "");
+function ketHtml(mt, ent) {
+  const k = ent.map((e) => e.ket?.[mt.k]).find((x) => x && (x.sumber_id || x.tahun));
+  if (!k) return "";
+  return `<span class="bd-ket">${tautSumberHtml(sumberBd(k.sumber_id))}${k.tahun ? `<span>${esc(t("bd2.data_tahun", { tahun: k.tahun }))}</span>` : ""}${labelKetHtml(mt, k.tahun)}</span>`;
+}
 function tabelHtml(ent) {
   const ms = metrikMode();
   const kep = `<th scope="col" class="bd-th-m">${esc(t("bd2.metrik"))}</th>` + ent.map((e, i) => `<th scope="col" class="${WARNA[i]}"><span class="bd-th">${lambang(e, "bd-lb bd-lb-k")}<span>${esc(e.nama)}</span></span></th>`).join("");
   const baris = ms.map((mt) => {
-    const nil = ent.map((e) => e.m[mt.k]), menang = mt.tahun ? [] : pemenang(nil);
+    const nil = ent.map((e) => e.m[mt.k]), menang = mt.tahun || mt.netral ? [] : pemenang(nil);
     const sel = ent.map((e, i) => {
       const v = nil[i], ada = typeof v === "number";
       const isi = ada ? `${menang.includes(i) ? `<span class="bd-menang" title="${esc(t("bd2.tertinggi"))}">${ikon("piala", 14)}<b>${esc(fmtM(v, mt))}</b></span>` : `<span>${esc(fmtM(v, mt))}</span>`}${mt.sat ? `<small>${esc(mt.sat)}</small>` : ""}` : `<span class="bd-kosong" title="${esc(t("bd2.kosong"))}" tabindex="0">-</span>`;
       return `<td data-label="${esc(e.nama)}" class="bd-n${menang.includes(i) ? " bd-win" : ""}"><span class="bd-v">${isi}</span></td>`;
     }).join("");
-    return `<tr><th scope="row" class="bd-th-m" title="${esc(tipM(mt.k))}"><span class="bd-mt">${ikon(mt.ikon, 16)}<span>${esc(labelM(mt.k))}</span></span></th>${sel}</tr>`;
+    return `<tr><th scope="row" class="bd-th-m" title="${esc(tipM(mt.k))}"><span class="bd-mt">${ikon(mt.ikon, 16)}<span>${esc(labelM(mt.k))}</span></span>${ketHtml(mt, ent)}</th>${sel}</tr>`;
   }).join("");
   const kosong = `<span class="bd-kosong" title="${esc(t("bd2.kosong"))}" tabindex="0">-</span>`;
   const teksSel = (k, v) => (v == null ? kosong : `<span>${esc(k === "teknologi" ? t("pj.tek." + v) : k === "status" ? t("pj.st." + v) : k === "bukti" ? t(v === "kajian" ? "met.bk.kajian" : "pj.bukti." + v) : v)}</span>`);
@@ -137,7 +149,7 @@ function tabelHtml(ent) {
     isiHtml: `<div class="jm-gulir"><table class="jm-tabel bd-t"><thead><tr>${kep}</tr></thead><tbody>${barisTeks}${baris}</tbody></table></div>` });
 }
 function judulAngka(ent) {
-  const ms = metrikMode().filter((mt) => !mt.tahun), skor = ent.map(() => 0);
+  const ms = metrikMode().filter((mt) => !mt.tahun && !mt.netral), skor = ent.map(() => 0);
   for (const mt of ms) pemenang(ent.map((e) => e.m[mt.k])).forEach((i) => skor[i]++);
   const maks = Math.max(...skor), puncak = ent.filter((_, i) => skor[i] === maks);
   if (!maks) return esc(t("bd2.j.angka_seri"));
@@ -163,7 +175,7 @@ function kelompokSvg(mt, ent) {
 const fmtRingkas = (v, d) => (v >= 1e6 ? fmt(v / 1e6, 1) + " jt" : v >= 1e4 ? fmt(v / 1e3, 0) + " rb" : fmt(v, d));
 const legendaHtml = (ent) => `<ul class="bd-legenda">${ent.map((e, i) => `<li class="${WARNA[i]}"><i></i>${lambang(e, "bd-lb bd-lb-k")}<span>${esc(e.nama)}</span></li>`).join("")}</ul>`;
 function grafikHtml(ent) {
-  const grup = metrikMode().map((mt) => kelompokSvg(mt, ent)).join("");
+  const grup = metrikMode().filter((mt) => !mt.lanjut).map((mt) => kelompokSvg(mt, ent)).join("");
   return exHtml({ id: "bd-batang", ikon: "grafik", topik: t("bd2.ey.batang"), judulHtml: esc(t("bd2.j.batang")), subHtml: esc(t("bd2.sub.batang")), aksiHtml: aksiHtml({ png: true, pdf: true, bagi: false }),
     isiHtml: legendaHtml(ent) + `<div class="bd-grup-w">${grup || `<p class="bd-kosong-cari">${esc(t("bd2.kosong_grafik"))}</p>`}</div>` });
 }

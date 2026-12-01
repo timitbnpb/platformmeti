@@ -1,7 +1,7 @@
 /* /profil-saya: profil sendiri ala halaman profil profesional. Kepala bersampul + foto bulat yang bisa diklik, kolom kiri berisi bagian baca-saja,
    kolom kanan ringkasan (kelengkapan, KTA, pengaturan). Semua sunting lewat satu <dialog> per bagian; satu API (/api/profil/saya), server tetap menghakimi.
    INP: dialog berisi form kecil dan sinkron; daftar organisasi/proyek (besar) dimuat malas hanya saat kolomnya difokuskan. */
-import { t, bahasa, tanggal, tanggalDariUnix, jam } from "/i18n.js";
+import { t, bahasa, tanggal, tanggalDariUnix, jam, angka } from "/i18n.js";
 import { api, esc, ikon, galatTeks, pesanHtml, hantuHtml, debounce, nanti, GalatApi } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { exHtml } from "/inti/komponen.js";
@@ -359,7 +359,8 @@ const IK_PERANGKAT = { desktop: "laptop", ponsel: "ponsel", tablet: "tablet" };
 const barisSesi = (s) => {
   const tempat = [s.kota, s.wilayah, s.negara_nama || s.negara].filter(Boolean).join(", ");
   const waktu = t("pf.sesi.masuk", { tgl: tanggal(tanggalDariUnix(s.dibuat)), jam: bahasa() === "id" ? jam(s.dibuat).replace(":", ".") : jam(s.dibuat) });
-  return tempat ? `${tempat}, ${waktu.charAt(0).toLowerCase()}${waktu.slice(1)}` : waktu;
+  const sampai = s.sampai ? t("pf.sesi.sampai", { tgl: tanggal(tanggalDariUnix(s.sampai)) }) : "";
+  return [tempat, tempat ? waktu.charAt(0).toLowerCase() + waktu.slice(1) : waktu, sampai].filter(Boolean).join(", ");
 };
 async function muatSesi() {
   const el = $("pfSesi");
@@ -507,7 +508,7 @@ document.addEventListener("click", (e) => {
   }
   else if (a === "keluar-lain") {
     b.disabled = true;
-    api("/api/profil/saya/sesi/keluar-lain", { metode: "POST", badan: {} }).then(muatSesi).then(() => { $("psDlgPesan").innerHTML = pesanHtml("ok", t("pf.sesi.sukses")); }).catch((er) => { galatDlg(galatTeks(er.kode)); b.disabled = false; });
+    api("/api/profil/saya/sesi/keluar-lain", { metode: "POST", badan: {} }).then(async (r) => { await muatSesi(); $("psDlgPesan").innerHTML = pesanHtml("ok", typeof r?.dicabut === "number" ? t("pf.sesi.sukses_n", { n: angka(r.dicabut) }) : t("pf.sesi.sukses")); }).catch((er) => { galatDlg(galatTeks(er.kode)); b.disabled = false; });
   }
 });
 $("fBerkasFoto").addEventListener("change", (e) => { const f = e.target.files[0]; e.target.value = ""; if (f) bukaCrop(f); });
