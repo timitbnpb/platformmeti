@@ -1,7 +1,7 @@
 /* /metode: cara kerja data (alur), tingkat bukti, katalog sumber, metode per kartu (akordeon + rumus), isi angka, batasan dan kutipan. Daftar isi lengket.
    Teks dari kamus; katalog sumber dari /data/sumber_katalog.json (scripts/pipa/katalog_sumber.mjs). */
 import { mulaiHalaman } from "/inti/kepala.js";
-import { buktiHtml } from "/inti/bukti.js";
+import { buktiHtml, buktiAtau } from "/inti/bukti.js";
 import { esc, ikon, debounce } from "/inti/umum.js";
 import { t, tanggal, bahasa } from "/i18n.js";
 import { exHtml, sumberHtml, cariHtml, pilihHtml } from "/inti/komponen.js";
@@ -86,7 +86,7 @@ const lg = (n) => { const f = LOGO.find(([re, u]) => u && re.test(n)); const u =
 const BUKTI_TB = { resmi: ["jm-pil-ok", "perisai"], "via-pihak-ketiga": ["met-p-kajian", "tautan"], "kata-pihak": ["met-p-kata", "orang"], media: ["jm-pil-warn", "berita"], kajian: ["met-p-kajian", "kajian"] };
 const labDs = (k) => { const x = "met.ds." + k; const v = t(x); return v === x ? k.replace(/_/g, " ") : v; };
 const labBk = (k) => { const x = "met.bk." + k; const v = t(x); return v === x ? k : v; };
-const pilBukti = (k) => { if (!k) return "-"; const [kls, ik] = BUKTI_TB[k] || ["", "info"]; return `<span class="jm-pil met-pbk ${kls}">${ikon(ik, 14)}<span>${esc(labBk(k))}</span></span>`; };
+const pilBukti = (k) => { if (!k) return "-"; const [kls, ik] = BUKTI_TB[k] || ["", "info"]; return buktiAtau(k, `<span class="jm-pil met-pbk ${kls}">${ikon(ik, 14)}<span>${esc(labBk(k))}</span></span>`); };
 const URUT = { sumber: (r) => r.judul, dataset: (r) => labDs(r.dataset), lisensi: (r) => r.lisensi || "~", tahun: (r) => r.tahun ?? 0, diperbarui: (r) => r.diperbarui || "", bukti: (r) => r.tingkat_bukti || "~" };
 function sumberRows() {
   const q = S.qs.trim().toLocaleLowerCase();

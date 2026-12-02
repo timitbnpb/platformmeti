@@ -90,6 +90,23 @@ export function cari(indeks, q, per = 6) {
   return keluar;
 }
 
+/* Saran saat mengetik (butir 92): lanjutan kueri dari judul di indeks, yaitu kueri + satu kata berikutnya ("plts" -> "plts terapung").
+   Urut menurut banyaknya judul yang memuat frasa itu, lalu yang terpendek. Murni dan linear terhadap indeks; hasil huruf kecil ternormalkan. */
+export function saranKetik(indeks, q, n = 5) {
+  const qn = norm(q);
+  if (qn.length < 2) return [];
+  const nk = qn.split(" ").length, hit = new Map();
+  for (const it of indeks) {
+    const j = it.j || "";
+    let i = j.startsWith(qn) ? 0 : j.indexOf(" " + qn);
+    if (i < 0) continue;
+    if (i) i++;
+    const w = j.slice(i).split(" ").slice(0, nk + 1).join(" ");
+    if (w !== qn && !/ \d+$/.test(w)) hit.set(w, (hit.get(w) || 0) + 1);   // lanjutan berupa angka saja ("plts 100") bukan saran yang berguna
+  }
+  return [...hit].sort((x, y) => y[1] - x[1] || x[0].length - y[0].length || x[0].localeCompare(y[0])).slice(0, n).map((x) => x[0]);
+}
+
 /* sorot: bungkus awalan kata yang cocok dengan <mark>; teks di-escape lebih dulu */
 const E = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 export function sorot(teks, q) {

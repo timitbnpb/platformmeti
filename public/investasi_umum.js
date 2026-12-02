@@ -4,6 +4,7 @@ import { esc, ikon, rupiah } from "/inti/umum.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { tingkatKesiapan } from "/inti/investasi_rumus.js";
+import { hipPil } from "/inti/bukti.js";
 
 export const N = (n, d = 0) => angka(n, { desimal: d });
 export const KOMP = ["izin", "harga", "lahan", "sumber", "pendanaan", "jaringan"];
@@ -12,7 +13,7 @@ export const rpkwh = (x) => (x == null ? "-" : t("iv.rp_kwh", { n: N(x) }));
 export const usd = (juta) => (juta == null ? "-" : juta >= 1000 ? t("iv.usd_miliar", { n: N(juta / 1000, 1) }) : t("iv.usd_juta", { n: N(juta, juta < 100 ? 1 : 0) }));
 export const rpMiliar = (m) => (m == null ? "-" : rupiah(m * 1e9, { ringkas: true }));
 export const tahun = (x) => (x == null ? "-" : t("iv.tahun", { n: N(x, 1) }));
-export const hipPil = () => `<span class="jm-pil jm-pil-warn">${esc(t("kl.hipotesis"))}</span>`;
+export { hipPil };
 export const lambang = (kode, u = 20) => (kode ? `<img class="iv-lambang" src="/img/provinsi/${esc(kode)}.png" width="${u}" height="${u}" alt="" loading="lazy" decoding="async" data-galat="hapus">` : "");
 export const bendera = (iso, u = 20) => (/^[A-Za-z]{2}$/.test(iso || "") ? `<img class="iv-bendera" src="/img/bendera/${esc(String(iso).toLowerCase())}.svg" width="${u}" height="${Math.round(u * 0.75)}" alt="" loading="lazy" decoding="async" data-galat="hapus">` : "");
 export const logoPemilik = (p, u = 24) => {

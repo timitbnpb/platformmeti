@@ -3,10 +3,11 @@
    PNG: salinan seksi dibungkus SVG foreignObject lalu digambar ke kanvas (dari insight_bagi.js). PDF: window.print() dengan seluruh sisa halaman disembunyikan. */
 import { t, tanggal } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
+import { sitasiTeks } from "/inti/bagi.js";
 
-const TOMBOL = { bagi: "bagikan", png: "gambar", pdf: "pdf", csv: "csv", sajian: "presentasi" };
-export const aksiHtml = ({ csv = false, png = true, pdf = true, bagi = true, sajian = true } = {}) =>
-  `<span class="jm-aksi" role="group" aria-label="${esc(t("aksi.grup"))}">${[["sajian", sajian], ["bagi", bagi], ["png", png], ["pdf", pdf], ["csv", csv]].filter((x) => x[1])
+const TOMBOL = { bagi: "bagikan", kutip: "kutip", png: "gambar", pdf: "pdf", csv: "csv", sajian: "presentasi" };
+export const aksiHtml = ({ csv = false, png = true, pdf = true, bagi = true, sajian = true, kutip = true } = {}) =>
+  `<span class="jm-aksi" role="group" aria-label="${esc(t("aksi.grup"))}">${[["sajian", sajian], ["bagi", bagi], ["kutip", kutip], ["png", png], ["pdf", pdf], ["csv", csv]].filter((x) => x[1])
     .map(([k]) => `<button type="button" class="jm-aksi-b" data-jm-aksi="${k}" aria-label="${esc(t("aksi." + k))}" title="${esc(t("aksi." + k))}"${k === "bagi" ? ' aria-haspopup="menu" aria-expanded="false"' : ""}>${ikon(TOMBOL[k], 24)}</button>`).join("")}</span>`;
 
 /** Judul satu kalimat: kunci kamus memakai {hl} untuk angka/nama kunci, dibungkus <span class="jm-hl">. */
@@ -18,6 +19,11 @@ export const judul = (ex) => ex.querySelector(".jm-ex-j")?.textContent.trim() ??
 const tautan = (ex) => `${location.origin}${location.pathname}#${idSeksi(ex)}`;
 const hariIni = () => tanggal(new Date().toISOString().slice(0, 10));
 export const sumberTeks = (ex) => (ex.querySelector(".jm-sumber-isi")?.textContent ?? "").replace(/\s+/g, " ").replace(/(\S)(Sumber:)/g, "$1 | $2").trim();
+
+/* Tanggal data seksi: data-per di .jm-ex (diisi pemanggil) atau <time datetime> di catatan sumber; kosong bila tak ada (tidak dikarang). */
+const perData = (ex) => { const v = ex.dataset.per || ex.querySelector(".jm-sumber-isi time[datetime], .jm-ex-ft time[datetime]")?.getAttribute("datetime") || ""; const tg = v ? tanggal(String(v).slice(0, 10)) : ""; return tg === "-" ? v : tg; };
+/** Sitasi satu seksi (butir 56): judul, sumber, tanggal data, tautan permanen ber-hash, tanggal akses. */
+export const sitasi = (ex) => sitasiTeks({ judul: judul(ex), sumber: sumberTeks(ex), per: perData(ex), merek: t("jm.merek"), url: tautan(ex), diakses: hariIni() }, { sumber: t("aksi.kutip.sumber"), per: t("aksi.kutip.per"), diakses: t("aksi.kutip.akses") });
 
 export function kabar(teks) {
   let el = document.getElementById("jm-aksi-kabar");
@@ -154,6 +160,8 @@ if (typeof document !== "undefined" && !window.__jmAksi) {
     if (a === "bagi") { b.getAttribute("aria-expanded") === "true" ? tutupMenu() : bukaMenu(b, ex); return; }
     tutupMenu();
     if (a === "pdf") return cetak(ex);
+    /* salin sitasi: tombol tidak dimatikan (menyalin boleh diulang); berhasil dan gagal sama-sama dikabarkan lewat role=status */
+    if (a === "kutip") { try { await navigator.clipboard.writeText(sitasi(ex)); kabar(t("aksi.kutip.ok")); } catch (err) { kabar(t("aksi.gagal")); } return; }
     b.disabled = true;
     try {
       kabar(t("aksi.menyiapkan"));

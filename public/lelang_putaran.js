@@ -7,12 +7,35 @@ import { pasangPilih } from "/inti/pilih.js";
 import { kolomSvg, batangSvg, legendaHtml, tabel, tipHtml } from "/info_hijau.js";
 import { D, TAHAP, SKEMA, TEK, baris, num, kosong, tglTeks, kapTeks, pilTahap, pilSkema, pilKat, pilTeknologi, labelTek, orgDaftar, orgHtml, proyekTaut, programTaut, regTaut, sumberSel, cariSumber, luar, ikTahap, ikSkema } from "/lelang_umum.js";
 
+import { kunciSaringan, rapikanSaringan, tambahSaringan } from "/lelang_hitung.js";
+
 const $ = (id) => document.getElementById(id);
 const saring = { tahap: "", skema: "", tek: "", tahun: "", kat: "" };
 let akar = null;
 
 const lolos = (p) => (!saring.tahap || p.tahap === saring.tahap) && (!saring.skema || p.skema === saring.skema) && (!saring.tek || p.teknologi === saring.tek) && (!saring.tahun || String(p.tahun) === saring.tahun) && (!saring.kat || p.kategori === saring.kat);
 const dipilih = () => baris().filter(lolos);
+
+/* ---------- saringan tersimpan (butir 77): hanya di perangkat ini (localStorage), bisa dihapus satu per satu ---------- */
+const KUNCI_S = "jm.lelang.saringan", ID_SARING = { tahap: "pt-fTahap", skema: "pt-fSkema", tek: "pt-fTek", tahun: "pt-fTahun", kat: "pt-fKat" };
+const bacaS = () => { try { return rapikanSaringan(JSON.parse(localStorage.getItem(KUNCI_S) || "[]")); } catch { return []; } };
+const tulisS = (a) => { try { localStorage.setItem(KUNCI_S, JSON.stringify(a)); return true; } catch { return false; } };
+const labelS = (x) => [x.tahap && t("lel.tahap." + x.tahap), x.skema && t("lel.skema." + x.skema), x.tek && labelTek(x.tek), x.tahun, x.kat && t("lel.kat." + x.kat)].filter(Boolean).join(", ");
+function gambarSimpan(pesan = "") {
+  const el = $("pt-simpan");
+  if (!el) return;
+  const a = bacaS(), kini = kunciSaringan(saring), aktif = kini !== "||||", sama = a.some((x) => kunciSaringan(x) === kini);
+  const chipHtml = (x, i) => `<li><button type="button" class="lel-simpan-c" data-pakai="${Number(i)}" aria-pressed="${esc(String(kunciSaringan(x) === kini))}">${ikon("tag", 14)}<span>${esc(labelS(x))}</span></button><button type="button" class="lel-simpan-x" data-buang="${Number(i)}" title="${esc(t("lel.simpan.hapus"))}" aria-label="${esc(t("lel.simpan.hapus_l", { nama: labelS(x) }))}">${ikon("silang", 14)}</button></li>`;
+  el.innerHTML = `${aktif && !sama ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-simpan>${ikon("bintang", 16)}<span>${esc(t("lel.simpan.tombol"))}</span></button>` : ""}${aktif ? `<button type="button" class="jm-hapus" data-kosongkan>${ikon("silang", 16)}${esc(t("jm.hapus_filter"))}</button>` : ""}
+    ${a.length ? `<span class="lel-simpan-l">${esc(t("lel.simpan.daftar"))}</span><ul class="lel-simpan-d">${a.map((x, i) => chipHtml(x, i)).join("")}</ul>` : aktif ? "" : `<p class="jm-bantu">${esc(t("lel.simpan.petunjuk"))}</p>`}
+    <span class="sr" role="status">${esc(pesan)}</span>`;
+}
+function pakaiSaring(x) {
+  for (const k of Object.keys(ID_SARING)) { saring[k] = x?.[k] || ""; const el = $(ID_SARING[k]); if (el) el.value = [...el.options].some((o) => o.value === saring[k]) ? saring[k] : (saring[k] = ""); }
+  pasangPilih();
+  gambarSimpan();   // chrome dulu (aria-pressed), tabel menyusul
+  nanti(tb);
+}
 
 function opsi() {
   const op = (v, l, ik) => `<option value="${esc(v)}"${ik ? ` data-ikon="${esc(ik)}"` : ""}>${esc(l)}</option>`;
@@ -38,12 +61,13 @@ function rangka() {
     ex({ id: "pt-skema", ikon: "jenis", topik: t("lel.ey.skema"), judulHtml: hlHtml("lel.t.skema", String(ada.length)), subHtml: esc(t("lel.s.skema")),
       isiHtml: `${legendaHtml(TAHAP.map((k) => ({ kelas: "lel-s-th-" + k, label: t("lel.tahap." + k) })))}<div id="pt-g-skema" class="ih-bagan"></div>` }),
     ex({ id: "pt-tabel", ikon: "tabel", topik: t("lel.ey.tabel"), judulHtml: hlHtml("lel.t.tabel", String(B.length)), subHtml: esc(t("lel.s.tabel")), csv: true,
-      isiHtml: `${opsi()}<div id="pt-rinci" class="lel-rinci" tabindex="-1" hidden></div><div id="pt-tb" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("lel.n.tabel"))}</p>` }),
+      isiHtml: `${opsi()}<div id="pt-simpan" class="lel-simpan"></div><div id="pt-rinci" class="lel-rinci" tabindex="-1" hidden></div><div id="pt-tb" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("lel.n.tabel"))}</p>` }),
   ].join("");
   pasangPilih();
   for (const [k, id] of [["tahap", "pt-fTahap"], ["skema", "pt-fSkema"], ["tek", "pt-fTek"], ["tahun", "pt-fTahun"], ["kat", "pt-fKat"]]) $(id).value = saring[k];
   pasangPilih();
   $("pt-tabel").addEventListener("jm:csv", csvSemua);
+  gambarSimpan();
 }
 
 /* ---------- grafik ---------- */
@@ -116,12 +140,21 @@ export async function mulai(panel) {
   panel.addEventListener("click", (e) => {
     const b = e.target.closest("[data-buka]");
     if (b) { bukaRinci(b.dataset.buka); return; }
+    const sv = e.target.closest("#pt-simpan button");
+    if (sv) {
+      const a = bacaS();
+      if (sv.dataset.pakai) pakaiSaring(a[+sv.dataset.pakai]);
+      else if (sv.dataset.buang) { const x = a.splice(+sv.dataset.buang, 1)[0]; tulisS(a); gambarSimpan(t("lel.simpan.dihapus", { nama: x ? labelS(x) : "" })); $("pt-simpan").querySelector("button")?.focus(); }
+      else if ("simpan" in sv.dataset) { const ok = tulisS(tambahSaringan(a, saring)); gambarSimpan(t(ok ? "lel.simpan.ok" : "lel.simpan.gagal")); $("pt-simpan").querySelector("[aria-pressed=true]")?.focus(); }
+      else if ("kosongkan" in sv.dataset) pakaiSaring({});
+      return;
+    }
     if (e.target.closest("[data-tutup]")) { $("pt-rinci").hidden = true; document.querySelector(`[data-buka="${CSS.escape(panel.dataset.terakhir || "")}"]`)?.focus(); }
   });
   panel.addEventListener("click", (e) => { const b = e.target.closest("[data-buka]"); if (b) panel.dataset.terakhir = b.dataset.buka; }, true);
   panel.addEventListener("change", (e) => {
     const m = { "pt-fTahap": "tahap", "pt-fSkema": "skema", "pt-fTek": "tek", "pt-fTahun": "tahun", "pt-fKat": "kat" }[e.target.id]; if (!m) return;
-    saring[m] = e.target.value; nanti(tb);
+    saring[m] = e.target.value; gambarSimpan(); nanti(tb);
   });
   let w = innerWidth;
   addEventListener("resize", debounce(() => { if (panel.hidden || Math.abs(innerWidth - w) <= 20) return; w = innerWidth; gTahun(); gSkema(); }, 200));

@@ -2,9 +2,10 @@
    Skema: tipe "jalan" dan "model" di docs/perencanaan/TOPIK-SKEMA.md. Angka datang dari naskah; tidak ada angka dikarang di sini. */
 import { S, L, u, num, tok, esc, ikon, catatan, daftarTabel } from "/topik_umum.js";
 import * as D from "/topik_data.js";
+import { hipPil } from "/inti/bukti.js";
 
 const GANTT = new Map();
-const pilBukti = (b) => `<span class="jm-pil ${b === "Data" ? "jm-pil-ok" : "jm-pil-warn"} jm-tp-pil-i"><span>${esc(u("jl.bukti." + b))}</span></span>`;
+const pilBukti = (b) => (b === "Hipotesis" ? hipPil() : `<span class="jm-pil ${b === "Data" ? "jm-pil-ok" : "jm-pil-warn"} jm-tp-pil-i"><span>${esc(u("jl.bukti." + b))}</span></span>`);
 const potong = (s, n) => (s.length > n ? s.slice(0, n - 1) + "…" : s);
 const rentang = (a) => (a[0] === a[1] ? num(a[0]) : num(a[0]) + "-" + num(a[1]));
 const taut = (x) => (x.u ? `<a href="${esc(x.u)}">${esc(typeof x.nama === "object" ? tok(x.nama) : x.nama)}</a>` : esc(typeof x.nama === "object" ? tok(x.nama) : x.nama));

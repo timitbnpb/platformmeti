@@ -11,6 +11,7 @@ import { geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { batang } from "/grafik.js";
 import { TEK, BOBOT_SEMUA, BOBOT_TEK, skorTek, komponen, skor as hitungSkor, tingkatSkor } from "/radar_rumus.js";
+import { hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -18,7 +19,6 @@ const PER = 15;
 const lambang = (kode, u = 20) => `<img src="/img/provinsi/${esc(kode)}.png" width="${u}" height="${u}" alt="" loading="lazy" decoding="async">`;
 const labTek = (k) => t("pj.tek." + k);
 const hl = (x) => `<span class="jm-hl">${esc(x)}</span>`;
-const hipPil = () => `<span class="jm-pil jm-pil-warn">${esc(t("kl.hipotesis"))}</span>`;
 const pilSkor = (x) => { const k = tingkatSkor(x); return k ? `<span class="jm-pil rd2-sk rd2-sk-${k}" title="${esc(t("rd2.tingkat." + k))}">${ikon(k === "t" ? "centang" : k === "s" ? "info" : "peringatan", 14)}<b>${esc(N(x, 1))}</b></span>` : `<span class="rd2-kosong" title="${esc(t("rd2.tanpa_skor"))}">-</span>`; };
 
 const tingkatPil = (x) => { const k = tingkatSkor(x); return k ? `<span class="jm-pil rd2-sk rd2-sk-${k}">${ikon(k === "t" ? "centang" : k === "s" ? "info" : "peringatan", 14)}${esc(t("rd2.tingkat." + k))}</span>` : ""; };

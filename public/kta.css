@@ -134,9 +134,34 @@
 .iu-bb{display:grid;gap:12px}
 .iu-bb h2{margin:0;font:700 var(--t-h2)/var(--lh-judul) var(--font);color:var(--head)}
 .iu-bb-org{margin:0;color:var(--ink2);font:400 var(--t-kecil)/var(--lh-isi) var(--font)}
+/* kuitansi iuran (butir 63): kop, nomor, jumlah besar; di layar memakai token tema, di kertas hitam di atas putih */
+.iu-kw-kop{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px 16px;padding-bottom:16px;border-bottom:2px solid var(--accent)}
+.iu-kw-org{display:grid;gap:4px;min-width:0}
+.iu-kw-org b{font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.iu-kw-no{display:grid;gap:6px;margin:0;text-align:end}
+.iu-kw-no dt{font:400 var(--t-kecil)/1.2 var(--font);color:var(--ink2)}
+.iu-kw-no dd{margin:0;font:700 var(--t-body)/1.3 var(--font);color:var(--head);font-variant-numeric:tabular-nums}
+.iu-kw-jumlah{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:4px 16px;padding:16px;border-radius:var(--r);background:var(--surface)}
+.iu-kw-jumlah>span:first-child{grid-column:1 / -1;font:600 var(--t-kecil)/1.2 var(--font);color:var(--ink2)}
+.iu-kw-jumlah b{font:700 var(--t-h2)/1.15 var(--font);color:var(--head);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.iu-kw-jumlah em{grid-column:1 / -1;font:400 var(--t-kecil)/var(--lh-isi) var(--font);font-style:italic;color:var(--ink2)}
+.iu-kw-jumlah .jm-pil{grid-column:2;grid-row:2;justify-self:end}
+.iu-kw-cetak{display:none}
+@media (max-width:520px){.iu-kw-kop{grid-template-columns:auto minmax(0,1fr)}.iu-kw-no{grid-column:1 / -1;grid-template-columns:repeat(2,minmax(0,1fr));text-align:start}}
+@page kuitansi{size:A5 landscape;margin:12mm}
 @media print{
+  .iu-cetak,.iu-cetak body{background:white!important}
   .iu-cetak body>*:not(dialog){display:none!important}
-  .iu-cetak dialog.jm-dlg{position:static;width:auto;max-width:none;border:0;box-shadow:none;padding:0}
+  .iu-cetak dialog.jm-dlg{position:static;width:auto;max-width:none;max-height:none;overflow:visible;border:0;box-shadow:none;padding:0;background:white;color:black}
+  .iu-cetak dialog.jm-dlg::backdrop{display:none}
+  .iu-cetak .iu-kw{page:kuitansi;gap:14px;color:black;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .iu-cetak .iu-kw :is(h2,b,dd,dt,em,p,span){color:black}
+  .iu-cetak .iu-kw-kop{border-bottom-color:black}
+  .iu-cetak .iu-kw-jumlah{background:none;border:1px solid black;break-inside:avoid}
+  .iu-cetak .iu-kw .jm-pil{border:1px solid black;background:none}
+  .iu-cetak .iu-kw-dl{break-inside:avoid}
+  .iu-cetak .iu-kw .kta-bantu{padding:0;background:none}
+  .iu-cetak .iu-kw-cetak{display:block}
   .iu-cetak .iu-bb-aksi{display:none}
 }
 

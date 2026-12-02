@@ -26,6 +26,10 @@ export const labelKolom = (k) => t("kor.k." + k);
 const cache = {};
 const muat = (e) => (cache[e] ||= fetch(`/data/${BERKAS[e]}.json`).then((r) => r.json()).catch(() => ({ baris: [] })));
 
+/** Aksi per angka (butir 52): tombol ikon di samping satu angka; membuka alur koreksi yang sama dengan kolom dan nilai tampil terisi. */
+export const laporAngkaHtml = ({ entitas, id, nama, kolom, nilai }) =>
+  `<button type="button" class="jm-lapor-angka" data-koreksi="1" data-ent="${esc(entitas)}" data-eid="${esc(id)}" data-nama="${esc(nama || "")}" data-kolom="${esc(kolom)}" data-nilai="${esc(nilai ?? "")}" title="${esc(t("kor.angka"))}" aria-label="${esc(t("kor.angka_l", { nilai: nilai ?? "" }))}">${ikon("ubah", 14)}</button>`;
+
 export const tombolKoreksi = ({ entitas, id, nama, kolom = "" }) =>
   `<button type="button" class="jm-tbl jm-tbl-kecil jm-koreksi-tbl" data-koreksi="1" data-ent="${esc(entitas)}" data-eid="${esc(id)}" data-nama="${esc(nama || "")}" data-kolom="${esc(kolom)}">${ikon("ubah", 16)}${esc(t(kolom ? "kor.usulkan" : "kor.tombol"))}</button>`;
 
@@ -41,18 +45,18 @@ function dialog() {
   dlg.addEventListener("submit", kirim);
   return dlg;
 }
-let rec = null;
+let rec = null, tetap = null;   // tetap = { kolom, nilai } dari angka yang diklik: nilai tampil dipakai apa adanya untuk kolom itu
 function sekarang() {
-  const k = dlg.querySelector("#korKolom").value, v = nilaiKolom(rec, k), el = dlg.querySelector("#korNow");
+  const k = dlg.querySelector("#korKolom").value, v = tetap && tetap.kolom === k ? tetap.nilai : nilaiKolom(rec, k), el = dlg.querySelector("#korNow");
   el.textContent = v || t("kor.kosong");
 }
 
-export async function bukaKoreksi({ entitas, id, nama, kolom }) {
+export async function bukaKoreksi({ entitas, id, nama, kolom, nilai }) {
   const d = dialog();
-  const kolomOk = KOLOM[entitas] || [];
-  rec = null;
+  const kolomOk = [...new Set([...(KOLOM[entitas] || []), ...(kolom && /^[a-z0-9_]{1,60}$/.test(kolom) ? [kolom] : [])])];
+  rec = null; tetap = nilai ? { kolom, nilai: String(nilai) } : null;
   d.innerHTML = `<form class="jm-form" id="korForm" novalidate data-ent="${esc(entitas)}" data-eid="${esc(id)}">
-    <h2 id="korJudul">${esc(t("kor.judul"))}</h2><p class="jm-bantu">${esc(nama || id)}</p>
+    <h2 id="korJudul">${esc(t(tetap ? "kor.angka" : "kor.judul"))}</h2><p class="jm-bantu">${esc(nama || id)}</p>
     <div class="jm-medan"><label for="korKolom">${esc(t("kor.f.kolom"))}</label><select data-ikon="tabel" class="jm-pilih" id="korKolom">${kolomOk.map((k) => `<option value="${k}"${k === kolom ? " selected" : ""}>${esc(labelKolom(k))}</option>`).join("")}</select></div>
     <div class="jm-medan"><span class="jm-bantu">${esc(t("kor.f.sekarang"))}</span><strong id="korNow">-</strong></div>
     <div class="jm-medan"><label for="korNilai">${esc(t("kor.f.usulan"))}</label><textarea class="jm-isian" id="korNilai" rows="2" maxlength="500" required></textarea></div>
@@ -61,6 +65,7 @@ export async function bukaKoreksi({ entitas, id, nama, kolom }) {
     <div id="korPesan"></div>
     <div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama" id="korKirim">${esc(t("kor.kirim"))}</button><button type="button" class="jm-tbl" data-aksi="batal">${esc(t("jm.batal"))}</button></div></form>`;
   if (!d.open) d.showModal();
+  if (tetap) sekarang();   // nilai dari angka yang diklik langsung tampil, tanpa menunggu data
   const semua = await muat(entitas);
   rec = (semua.baris || []).find((r) => r.id === id) || null;
   if (d.open) sekarang();
@@ -86,5 +91,5 @@ async function kirim(e) {
 
 document.addEventListener("click", (e) => {
   const b = e.target.closest("[data-koreksi]");
-  if (b) bukaKoreksi({ entitas: b.dataset.ent, id: b.dataset.eid, nama: b.dataset.nama, kolom: b.dataset.kolom });
+  if (b) bukaKoreksi({ entitas: b.dataset.ent, id: b.dataset.eid, nama: b.dataset.nama, kolom: b.dataset.kolom, nilai: b.dataset.nilai });
 });

@@ -1,7 +1,7 @@
 /* Pencarian global: tombol kaca pembesar di kepala + Ctrl/Cmd+K + "/" membuka dialog. Indeks dimuat malas saat dibuka pertama. */
 import { t, angka } from "/i18n.js";
 import { esc, ikon, nanti } from "/inti/umum.js";
-import { norm, cari } from "/inti/cari_rumus.js";
+import { norm, cari, saranKetik } from "/inti/cari_rumus.js";
 import { catatCari } from "/inti/statistik.js";
 import { JENIS as GRUP, muatBanyak } from "/inti/cari_indeks.js";
 import { barisCari } from "/inti/cari_baris.js";
@@ -104,6 +104,15 @@ function pasang() {
       grup.innerHTML = `<h3>${ikon(ik, 16)}<span>${esc(t(kunci))}</span><em>${angka(sem.length)}</em>${sem.length > tampil.length && !semua ? `<button type="button" class="jm-cari-semua" data-semua="${g}">${esc(t("cari.semua", { n: angka(sem.length) }))}</button>` : ""}</h3>`;
       for (const it of tampil) grup.append(barisCari(it, q, { ik, logo, id: "jm-cari-" + n++ }));
       frag.append(grup);
+    }
+    /* saran lanjutan kueri: chip di atas hasil; klik mengisi kotak cari (penangan [data-q] yang sama dengan pencarian terakhir) */
+    const sr = saranKetik(indeks, q);
+    if (sr.length) {
+      const w = document.createElement("div"), l = document.createElement("span");
+      w.className = "jm-cari-contoh jm-cari-saran"; w.setAttribute("role", "group"); w.setAttribute("aria-label", t("cari.saran"));
+      l.className = "jm-cari-saran-l"; l.textContent = t("cari.saran"); w.append(l);
+      for (const x of sr) { const b = document.createElement("button"); b.type = "button"; b.dataset.q = x; b.textContent = x; w.append(b); }
+      frag.prepend(w);
     }
     hasil.replaceChildren(frag);
     pilih(0);

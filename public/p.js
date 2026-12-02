@@ -59,8 +59,8 @@ async function mulai() {
   const pil = `${pilTek(r.tek)}${pilStatus(r.st)}${p.nama_perlu_tinjau ? `<span class="jm-pil jm-pil-warn">${esc(t("pj.tinjau"))}</span>` : ""}`;
   const meta = (r.kap !== null ? metaItem("analisis", esc(kapTeks(r))) : "") + (r.prov ? metaItem("peta", `${lambang(r.prov, 18)}${esc([kab, r.prov].filter(Boolean).join(", "))}`) : "") + (r.cod !== null ? metaItem("kalender", esc(t("pf.cod_target", { tahun: r.cod }))) : "");
   const stat = [
-    r.kap !== null && { ik: "analisis", nilai: kapTeks(r), label: t("pf.s.kap_proyek") },
-    r.cod !== null && { ik: "kalender", nilai: String(r.cod), label: t("pj.c.cod") },
+    r.kap !== null && { ik: "analisis", nilai: kapTeks(r), label: t("pf.s.kap_proyek"), lapor: { entitas: "proyek", id, nama: r.nama, kolom: "kapasitas", nilai: kapTeks(r) } },
+    r.cod !== null && { ik: "kalender", nilai: String(r.cod), label: t("pj.c.cod"), lapor: { entitas: "proyek", id, nama: r.nama, kolom: "cod_target", nilai: String(r.cod) } },
     programs.length && { ik: "regulasi", nilai: angka(programs.length), label: t("pf.s.program") },
     regs.length && { ik: "regulasi", nilai: angka(regs.length), label: t("pf.s.regulasi") },
     beritas.length && { ik: "berita", nilai: angka(beritas.length), label: t("pf.s.berita") },

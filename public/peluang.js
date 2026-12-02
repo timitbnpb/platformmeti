@@ -12,6 +12,7 @@ import { aksiHtml } from "/inti/aksi_ex.js";
 import { ikonTek, pilTek, pilTekTaut } from "/inti/ikon_tek.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { PROV } from "/penerbit.js";
+import { estPil, hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -85,8 +86,6 @@ const regionalDari = (kode) => { const d = Number(String(kode).slice(0, 2)); ret
 
 /* ---------- kerangka ---------- */
 const hl = (n) => `<span class="jm-hl">${esc(n)}</span>`;
-const estPil = () => `<span class="jm-pil jm-pil-est">${esc(t("pj.est"))}</span>`;
-const hipPil = () => `<span class="jm-pil jm-pil-warn">${esc(t("kl.hipotesis"))}</span>`;
 const tglData = () => tanggal(PEL.meta.diperbarui, { gaya: "panjang" });
 const srcPeluang = () => sumberHtml(`${esc(t("pel.sumber.ruen"))}<br>${esc(t("pel.sumber.heesi"))}<br>${esc(t("pel.sumber.perpres"))}<br>${esc(t("pel.sumber.tgl", { tgl: tglData() }))}`);
 

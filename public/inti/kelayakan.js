@@ -6,6 +6,7 @@ import { esc, ikon, debounce, hantuHtml, galatHtml } from "/inti/umum.js";
 import { sumberHtml, exHtml } from "/inti/komponen.js";
 import { ikonTek } from "/inti/ikon_tek.js";
 import * as R from "/inti/kelayakan_rumus.js";
+import { buktiHtml } from "/inti/bukti.js";
 
 export const TEKNOLOGI = ["plts", "terapung", "pltb", "mikrohidro"];
 const IKON_PADA = { plts: "surya", terapung: "surya", pltb: "bayu", mikrohidro: "hidro" };
@@ -78,7 +79,7 @@ function hitung(s) {
   return { bulanan, tahunan, perMw, mw, fk: mw > 0 ? R.fk(tahunan, mw) : 0, lc, pat, ctx, bpp: R.bppDari(s.baris) };
 }
 
-const kpi = (ik, lab, nilai, satuan, ctx, est) => `<div class="jm-kpi"><div class="jm-kpi-ik">${ikon(ik, 22)}</div><div class="jm-kpi-lab"><span>${esc(lab)}</span>${est ? `<span class="jm-pil jm-pil-est">${esc(t("kl.est"))}</span>` : ""}</div><div class="jm-kpi-n"><b>${esc(nilai)}</b>${satuan ? `<small>${esc(satuan)}</small>` : ""}</div><div class="jm-kpi-ctx">${esc(ctx)}</div></div>`;
+const kpi = (ik, lab, nilai, satuan, ctx, est) => `<div class="jm-kpi"><div class="jm-kpi-ik">${ikon(ik, 22)}</div><div class="jm-kpi-lab"><span>${esc(lab)}</span>${est ? buktiHtml("est", { tag: "span", fokus: true }) : ""}</div><div class="jm-kpi-n"><b>${esc(nilai)}</b>${satuan ? `<small>${esc(satuan)}</small>` : ""}</div><div class="jm-kpi-ctx">${esc(ctx)}</div></div>`;
 
 function kartuHtml(s, h) {
   const rp = (sen) => (sen == null ? "-" : N(R.keRpKwh(sen, s.a.kurs), 0));

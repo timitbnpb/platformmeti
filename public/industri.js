@@ -17,6 +17,7 @@ import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { batangHtml, pasangBar } from "/analisis.js";
 import "/inti/tip_grafik.js";
+import { estPil, hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -27,8 +28,6 @@ const gaya = () => "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" :
 const nama = (iso) => { try { return new Intl.DisplayNames([bahasa()], { type: "region" }).of(iso.toUpperCase()); } catch { return iso; } };
 const bdr = (iso, u = 20) => (iso ? `<img class="in3-bdr" src="/img/bendera/${esc(iso)}.svg" width="${u}" height="${Math.round(u * 0.7)}" alt="" title="${esc(nama(iso))}" loading="lazy" decoding="async">` : "");
 const lambang = (kode, u = 20) => (kode ? `<img class="in3-lb" src="/img/provinsi/${esc(kode)}.png" width="${u}" height="${u}" alt="" loading="lazy" decoding="async">` : "");
-const estPil = () => `<span class="jm-pil jm-pil-est">${esc(t("pj.est"))}</span>`;
-const hipPil = () => `<span class="jm-pil jm-pil-warn">${esc(t("kl.hipotesis"))}</span>`;
 const urlAman = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 const sumberLink = (arr) => arr.map((s) => (urlAman(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.judul)}</a>` : esc(s.judul))).join("<br>");
 const kosong = `<span class="in3-nol" title="${esc("-")}">-</span>`;

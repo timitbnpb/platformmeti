@@ -1,6 +1,6 @@
 /* /proyek: pelacak proyek nasional (K17, JM-P02/P03). Data = potret statis /data/*.json, tanpa rute Worker.
    INP: chrome filter/sort berubah seketika; peta, corong, tabel menyusul lewat nanti(); tabel dipaging 50 baris. */
-import { buktiHtml } from "/inti/bukti.js";
+import { buktiHtml, estPil } from "/inti/bukti.js";
 import { t, ada, angka, tanggal, bahasa } from "/i18n.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { esc, nanti, debounce, hantuHtml, galatHtml, ikon } from "/inti/umum.js";
@@ -117,7 +117,6 @@ const sumberRingkas = (r) => {
 
 /* ---------- kepala seksi bersama (exHtml). Isi tetap dari HTML; kepala dibangun ulang tiap bahasa/filter ---------- */
 const hl = (n) => `<span class="jm-hl">${esc(n)}</span>`;
-const estPil = () => `<span class="jm-pil jm-pil-est">${esc(t("pj.est"))}</span>`;
 function ex(id, d) {
   const m = $(id);
   if (!m.dataset.siap) {

@@ -1,6 +1,7 @@
 /* /isu: bahan bersama (data, tema, status, kartu, tanggal parsial). Semua teks lewat t(); warna lewat kelas isu.css. */
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
+import { buktiAtau } from "/inti/bukti.js";
 
 export const TEMA = { kebijakan: "regulasi", harga: "tag", industri: "pabrik", batubara: "industri", pendanaan: "kartu", perizinan: "lencana", lahan: "denah", lingkungan: "peringatan", sosial: "orang", jaringan: "petir", sampah: "tek-bio", karbon: "karbon", nuklir: "tek-panas", desa: "lokasi", rued: "bendera", proyek: "proyek" };
 export const STATUS = ["aktif", "mereda", "selesai"];
@@ -22,7 +23,7 @@ export const lengkap = (s) => (String(s).length === 4 ? s + "-01-01" : String(s)
 
 export const pilTema = (k) => `<span class="isu-tema isu-t-${esc(k)}">${ikon(TEMA[k] || "info", 14)}<span>${esc(t("isu.tema." + k))}</span></span>`;
 export const pilStatus = (s) => `<span class="isu-st isu-s-${esc(s)}">${ikon(IKON_STATUS[s] || "info", 14)}<span>${esc(t("isu.st." + s))}</span></span>`;
-export const pilBukti = (b) => `<span class="isu-bk">${ikon("tingkat", 14)}<span>${esc(t("isu.bukti." + b))}</span></span>`;
+export const pilBukti = (b) => buktiAtau(b, `<span class="isu-bk">${ikon("tingkat", 14)}<span>${esc(t("isu.bukti." + b))}</span></span>`, { tag: "span", fokus: true });
 
 /** Kartu satu isu (tautan penuh ke #id). */
 export function kartuIsu(i) {

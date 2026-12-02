@@ -10,6 +10,7 @@ import { PROV } from "/penerbit.js";
 import { tautOrg, siapTautan } from "/inti/tautan.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
+import { estPil } from "/inti/bukti.js";
 
 const BATAS = 15, UJUNG = "…", TAHUN = new Date().getFullYear();
 const TEKS = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah", "penyimpanan", "nuklir"];
@@ -18,7 +19,6 @@ const SIS = ["sum", "jmb", "kal", "smpnt"];
 const JAM = '<svg class="jm-ikt jm-ikt-s" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
 const num = (n, d) => angka(n, { desimal: d ?? (Number.isInteger(n) ? 0 : 1) });
 const hl = (n) => `<span class="jm-hl">${esc(n)}</span>`;
-const estPil = () => `<span class="jm-pil jm-pil-est">${esc(t("pj.est"))}</span>`;
 const labTek = (k) => (ada("pj.tek." + k) ? t("pj.tek." + k) : k || "-");
 const lambang = (prov) => { const k = PROV[String(prov || "").trim().toLowerCase()]; return k ? `<img src="/img/provinsi/${k}.png" width="18" height="18" alt="" loading="lazy" decoding="async">` : ""; };
 const selProv = (p) => (p ? `<span class="jm-pj-provsel">${lambang(p)}<span>${esc(p)}</span></span>` : "-");

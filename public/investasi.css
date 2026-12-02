@@ -172,6 +172,11 @@ dialog.iv-dlg[open]::backdrop{animation:iv-pudar .22s ease-out}
   .iv-cp-t td.jm-num{text-align:right}
   .iv-cp-kv th{width:34%;font-weight:600}
   .iv-cp-t tr{break-inside:avoid}
+  .iv-cp-t th[scope=row]{font-weight:600;background:none}
+  .iv-cp-kunci th[scope=row]{width:30%}.iv-cp-kunci td.jm-num{width:30%;white-space:nowrap}
+  .iv-cp-rk th[scope=row]{width:30%}.iv-cp-rk td.jm-num{width:14%}
+  .iv-cp-pn td:last-child{width:10%}
+  .iv-cp-isu{margin:0 0 4px;padding-left:18px}.iv-cp-isu li{break-inside:avoid}
   .iv-cp-cat{font-style:italic}
   .iv-cp-kaki{margin-top:12px;padding-top:6px;border-top:1px solid gray;font:400 var(--t-label)/1.4 var(--font)}
 }

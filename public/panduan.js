@@ -7,6 +7,7 @@ import { esc, ikon, hantuHtml, nanti, rupiah } from "/inti/umum.js";
 import { tanggal } from "/i18n.js";
 import { muatData, tampilGalat, ubinHtml, batangHtml, pasangBar, pil } from "/analisis.js";
 import { muatTeks, tt, L, num, tautan, seksi, catatan, narasi, sumber, saatBahasa } from "/info_kerangka.js";
+import { estPil, hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
 const HREF = { regulasi: (x) => `/regulasi?id=${encodeURIComponent(x.id)}`, org: (x) => `/o/${encodeURIComponent(x.id)}`, istilah: (x) => `/panduan#istilah-${encodeURIComponent(x.id)}` };
@@ -16,7 +17,7 @@ let d = null, biaya = null, izin = null, desa = null, tren = null, sel = "";
 
 const rp = (juta) => rupiah(juta * 1e6, { ringkas: true, desimal: juta >= 1000 || (juta < 100 && !Number.isInteger(juta)) ? 1 : 0 });
 const rentang = (a, b) => (Math.round(a * 10) === Math.round(b * 10) ? rp(a) : `${rp(a)} - ${rp(b)}`);
-const buktiPil = (b) => (b === "hipotesis" ? pil("an.hipotesis") : pil("an.est"));
+const buktiPil = (b) => (b === "hipotesis" ? hipPil() : estPil());
 const skalaBy = (id) => biaya.skala.find((x) => x.id === id);
 
 function chip(jenis, x) {

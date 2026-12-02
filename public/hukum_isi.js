@@ -8,6 +8,7 @@ import { tabHalaman } from "/inti/tab_halaman.js";
 import { label, urlAman } from "/publik.js";
 import { bedaTeks, ringkasBeda, pasangPasal } from "/inti/beda_teks.js";
 
+import { garisWaktu } from "/hukum_garis.js";
 const PER = 20, LOKAL = 20;
 const S = { q: "", jenis: "", tahun: "", status: "", hal: 1 };
 let KAT = null, RINGKAS = null, belumAktif = false;
@@ -139,12 +140,21 @@ async function tampilDokumen(id, seg) {
   const sebelum = d.keluar.filter((r) => UBAH.has(r.jenis) && r.terdaftar !== 0), sesudah = d.masuk.filter((r) => UBAH.has(r.jenis));
   const tblBd = (r, arah) => `<button type="button" class="jm-tbl" data-banding="${esc(r.id)}" data-arah="${arah}">${ikon("banding", 16)}<span>${esc(t(arah === "sebelum" ? "rgb.sebelum" : "rgb.sesudah"))}</span><small>${esc(r.judul || r.id)}</small></button>`;
   const bandingHtml = sebelum.length || sesudah.length ? `<div class="hk-aksi hk-bd-aksi">${sebelum.map((r) => tblBd(r, "sebelum")).join("")}${sesudah.map((r) => tblBd(r, "sesudah")).join("")}</div><div id="hbanding" class="hk-bd" aria-live="polite"></div>` : "";
+  /* garis waktu peraturan ini (butir 82): mengubah/mencabut dan diubah/dicabut dalam satu urutan waktu; tanggal dari katalog, tahun dari id bila tak ada */
+  const garis = garisWaktu(o, d.keluar, d.masuk, (x) => { const k = kat?.byId?.get(x); return k ? { tgl: k.tgl_tetap, tahun: k.tahun } : null; });
+  const statusGarisHtml = (e) => (e.ini || !e.status ? "" : pilStatus(e.status));   // pilStatus meng-escape labelnya sendiri
+  const IK_G = { terbit: "kalender", mengubah: "ubah", mengganti: "ubah", mencabut: "silang" };
+  const butirGarisHtml = (e) => `<li class="hk-garis-b${e.ini ? " hk-garis-ini" : ""}" data-j="${esc(e.jenis)}"><span class="hk-garis-ik">${ikon(IK_G[e.jenis] || "info", 16)}</span>
+    <time${e.tgl ? ` datetime="${esc(e.tgl)}"` : ""}>${esc(e.tgl ? tanggal(e.tgl) : e.tahun != null ? String(e.tahun) : t("hk.garis.tanpa_tgl"))}</time>
+    <span class="hk-garis-isi"><b>${esc(e.ini ? t("hk.garis.terbit") : [e.jenis, ...e.juga].map((j, i) => { const l = t((e.pasif ? "hk.garis.p." : "hk.rel.") + j); return i ? l.toLowerCase() : l; }).join(", "))}</b>${e.ini ? "" : e.terdaftar ? `<button type="button" data-buka="${esc(e.id)}">${esc(e.judul)}</button>` : `<span class="hk-nama2">${esc(e.judul)}</span><span class="jm-pil">${esc(t("hk.rl.luar"))}</span>`}</span>${statusGarisHtml(e)}</li>`;
+  const garisSeksiHtml = () => (garis.length ? exHtml({ id: "ex-garis", ikon: "linimasa", topik: t("hk.garis.ey"), judulHtml: esc(t("hk.garis.j")), subHtml: esc(t("hk.garis.sub")), isiHtml: `<ol class="hk-garis">${garis.map((e) => butirGarisHtml(e)).join("")}</ol>` }) : "");
   w.innerHTML = `<div class="hk-panel"><div class="hk-aksi"><button type="button" class="jm-tbl" data-aksi="balik">${ikon("panah-kiri", 16)}${esc(t("hk.dok.balik"))}</button></div>
     ${exHtml({ id: "ex-satu", ikon: "palu", topik: label("hk.j.", o.singkatan), judulHtml: esc(`${nama(o)}: ${judulHuruf(o.judul)}`), subHtml: "",
       aksiHtml: sumberHtml(esc(o.sumber || "")),
       isiHtml: `<div class="hk-meta">${pilJenis(o.singkatan)}${pilStatus(o.status)}${o.resmi ? "" : `<span class="jm-pil jm-pil-warn">${ikon("peringatan", 14)}${esc(t("hk.dok.nonresmi"))}</span>`}${o.ocr ? `<span class="jm-pil hk-pil-r">${ikon("pdf", 14)}${esc(t("hk.dok.ocr"))}</span>` : ""}</div>
       <dl class="hk-dl">${info.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
       <div class="hk-aksi">${pdf ? `<a class="jm-tbl jm-tbl-utama" href="${esc(pdf)}" target="_blank" rel="noopener noreferrer">${ikon("pdf", 16)}${esc(t("hk.dok.pdf"))}</a>` : ""}${urlAman(o.url) ? `<a class="jm-tbl" href="${esc(o.url)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 16)}${esc(t("hk.dok.sumber"))}</a>` : ""}${o.regulasi_id ? `<a class="jm-tbl" href="/regulasi?id=${encodeURIComponent(o.regulasi_id)}">${ikon("regulasi", 16)}${esc(t("hk.dok.di_regulasi"))}</a>` : ""}</div>` })}
+    ${garisSeksiHtml()}
     ${bandingHtml}
     <div id="hringkas" aria-live="polite"></div>
     <div class="hk-dok"><aside class="hk-isi" aria-label="${esc(t("hk.dok.isi"))}"><h3>${esc(t("hk.dok.isi"))}</h3>${isi}</aside><div class="hk-bacaan" id="hbaca"></div></div>

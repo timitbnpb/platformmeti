@@ -7,13 +7,13 @@ import { aksiHtml } from "/inti/aksi_ex.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { batang } from "/grafik.js";
 import { hemat, ASUMSI, tingkatPrioritas } from "/radar_rumus.js";
+import { hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
 const PER = 12;
 const lambang = (kode, u = 20) => `<img src="/img/provinsi/${esc(kode)}.png" width="${u}" height="${u}" alt="" loading="lazy" decoding="async">`;
 const hl = (x) => `<span class="jm-hl">${esc(x)}</span>`;
-const hipPil = () => `<span class="jm-pil jm-pil-warn">${esc(t("kl.hipotesis"))}</span>`;
 const pilPrio = (x) => { const k = tingkatPrioritas(x); return k ? `<span class="jm-pil rd2-sk rd2-sk-${k}" title="${esc(t("rd2.d.prio." + k))}">${ikon(k === "t" ? "petir" : k === "s" ? "info" : "peringatan", 14)}<b>${esc(N(x, 1))}</b></span>` : `<span class="rd2-kosong">-</span>`; };
 const ringkas = (x) => (Math.abs(x) >= 1000 ? `Rp${N(x / 1000, 1)} ${t("rd2.d.pT")}` : `Rp${N(x)} ${t("rd2.d.pM")}`);
 const miliar = (x) => (Math.abs(x) >= 1000 ? `${N(x / 1000, 1)} ${t("rd2.d.triliun")}` : `${N(x, 1)} ${t("rd2.d.miliar")}`);

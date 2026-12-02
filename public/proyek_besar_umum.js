@@ -5,6 +5,7 @@ import { esc, nanti, ikon } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { tautOrg, tautProvinsi } from "/inti/tautan.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
+import { estPil } from "/inti/bukti.js";
 
 export const BATAS = 15;
 export const num = (n, d) => angka(n, { desimal: d ?? (Number.isInteger(n) ? 0 : 1) });
@@ -12,7 +13,7 @@ export const labTek = (k) => (ada("pj.tek." + k) ? t("pj.tek." + k) : k || "-");
 export const urlAman = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 export const tgl = (s) => (s ? tanggal(String(s).slice(0, 10)) : "");
 export const hl = (n) => `<span class="jm-hl">${esc(n)}</span>`;
-export const estPil = () => `<span class="jm-pil jm-pil-est">${esc(t("pj.est"))}</span>`;
+export { estPil };
 
 export const muatPotret = () => fetch("/data/proyek_besar.json", { credentials: "same-origin" }).then((r) => { if (!r.ok) throw new Error("proyek_besar"); return r.json(); });
 

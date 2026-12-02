@@ -2,6 +2,7 @@
    Foto lewat /api/profil/saya/foto; bila akun belum punya foto, 404 pertama dicatat di sessionStorage supaya halaman berikutnya tak mengulang. */
 import { t, bahasa, gantiBahasa } from "/i18n.js";
 import { api, esc, ikon, nanti } from "/inti/umum.js";
+import { bacaLihat, hapusLihat, catatLihat } from "/inti/terakhir.js";
 
 const IK_PESAN = '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9h8M8 12.5h5"/></svg>';
 const KUNCI_FOTO = "jm-foto";
@@ -28,6 +29,11 @@ export function akunMenuHtml(saya) {
       ${butir("surel", ikon("lencana", 20), "am.surel")}
       ${saya.peran === "admin" || saya.peran === "super" || saya.peran === "pengurus" ? taut("/admin", ikon("perisai", 20), "nav.admin") : ""}
       ${taut("/ganti-sandi", ikon("kunci", 20), "am.sandi")}
+      <div class="jm-am-lihat" id="amLihat" role="group" aria-labelledby="amLihatJ" hidden>
+        <div class="jm-am-lihat-h"><span id="amLihatJ" data-i18n="am.lihat">${esc(t("am.lihat"))}</span><button type="button" role="menuitem" data-am="lupa" data-i18n="am.lihat_hapus">${esc(t("am.lihat_hapus"))}</button></div>
+        <small class="jm-am-lihat-k" data-i18n="am.lihat_ket">${esc(t("am.lihat_ket"))}</small>
+        <div id="amLihatD"></div>
+      </div>
       <hr>
       <button type="button" role="menuitem" id="keluar" data-am="keluar">${ikon("keluar", 20)}<span data-i18n="jm.keluar">${esc(t("jm.keluar"))}</span></button>
     </div></div>`;
@@ -51,10 +57,21 @@ export function pasangAkunMenu(kepala, saya) {
   kepala.addEventListener("load", (e) => { if (e.target.matches?.(".jm-avatar img")) { e.target.hidden = false; e.target.parentElement.querySelector(".jm-ini")?.setAttribute("hidden", ""); } }, true);
   kepala.addEventListener("error", (e) => { if (e.target.matches?.(".jm-avatar img")) { try { sessionStorage.setItem(KUNCI_FOTO, "0"); } catch { /* abaikan */ } e.target.remove(); } }, true);
 
+  /* terakhir dilihat: dari localStorage perangkat ini; judul masuk lewat textContent (bukan HTML) */
+  const gambarLihat = () => {
+    const d = bacaLihat().filter((x) => x.u !== location.pathname).slice(0, 5), w = menu.querySelector("#amLihat");
+    w.hidden = !d.length;
+    menu.querySelector("#amLihatD").replaceChildren(...d.map((x) => {
+      const a = document.createElement("a"), sp = document.createElement("span");
+      a.setAttribute("role", "menuitem"); a.href = x.u; a.title = x.j; a.innerHTML = ikon("jejak", 20); sp.textContent = x.j; a.append(sp);
+      return a;
+    }));
+  };
+  addEventListener("pagehide", catatLihat);
   const buka = (ya) => {
     tombol.setAttribute("aria-expanded", String(ya));
     menu.hidden = !ya;
-    if (ya) nanti(muatBelum);
+    if (ya) { gambarLihat(); nanti(muatBelum); }
   };
   let sudahBelum = 0;
   const muatBelum = () => {
@@ -82,6 +99,7 @@ export function pasangAkunMenu(kepala, saya) {
     const b = e.target.closest("[data-am]");
     if (!b) { if (e.target.closest("a")) buka(false); return; }
     if (b.dataset.am === "pesan") { buka(false); document.getElementById("psFab")?.click(); }
+    else if (b.dataset.am === "lupa") { hapusLihat(); gambarLihat(); menu.querySelector('[role="menuitem"]')?.focus(); }
     else if (b.dataset.am === "surel") { buka(false); import("/inti/surel_minta.js").then((m) => m.bukaMintaSurel()); }
     else if (b.dataset.am === "bahasa") { const baru = { id: "zh", zh: "en", en: "id" }[bahasa()]; /* urutan tombol: Indonesia, Mandarin, Inggris */ buka(false); nanti(() => gantiBahasa(baru, { masuk: true })); }
   });

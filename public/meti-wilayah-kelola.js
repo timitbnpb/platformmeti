@@ -7,6 +7,7 @@ import { unggahHtml } from "/inti/unggah.js";
 import { siapHtml, matikan } from "/inti/siap.js";
 import { exHtml } from "/inti/komponen.js";
 import { namaProvinsi } from "/profil_tampil.js";
+import { ringkasanLaporan, MAKS_LOKASI, MAKS_HASIL, MAKS_PESERTA } from "/meti-wilayah_laporan.js";
 
 await mulaiHalaman();
 const akar = document.getElementById("isi");
@@ -20,7 +21,7 @@ const pil = (s) => `<span class="jm-pil ${s === "setuju" ? "jm-pil-ok" : s === "
 const tgl = (u) => (u ? `<span data-urut="${u}">${esc(tanggal(tanggalDariUnix(u)))}</span>` : "-");
 const medan = (id, kunci, isi, penuh = false) => `<div class="jm-medan${penuh ? " jm-penuh" : ""}"><label for="${id}">${esc(t(kunci))}</label>${isi}</div>`;
 const isian = (id, { tipe = "text", maks = 200, wajib = false, ph = "" } = {}) => `<input class="jm-isian" id="${id}" type="${tipe}" maxlength="${maks}" autocomplete="off"${wajib ? " required" : ""}${ph ? ` placeholder="${esc(ph)}"` : ""}>`;
-const area = (id, maks) => `<textarea class="jm-isian" id="${id}" rows="3" maxlength="${maks}"></textarea>`;
+const area = (id, maks, wajib = false) => `<textarea class="jm-isian" id="${id}" rows="3" maxlength="${maks}"${wajib ? " required" : ""}></textarea>`;
 const berkas = (id, terima) => unggahHtml({ id, terima, maks: id === "wBerkas" && terima === "application/pdf" ? 5242880 : 2097152, bantu: t(terima === "application/pdf" ? "wk.f.pdf" : "wk.f.foto") });
 
 function bidang(j) {
@@ -29,7 +30,8 @@ function bidang(j) {
   if (j === "pengurus") return `${medan("wNama", "wk.f.nama", isian("wNama", { maks: 120, wajib: true }))}${medan("wJabatan", "wk.f.jabatan", isian("wJabatan", { maks: 120, wajib: true }))}${foto()}`;
   if (j === "bidang") return medan("wBidang", "wk.f.bidang", isian("wBidang", { maks: 800 }), true) + `<small class="jm-bantu jm-penuh">${esc(t("wk.bidang_bantu"))}</small>`;
   if (j === "keanggotaan") return `${medan("wJumlah", "wk.f.jumlah", isian("wJumlah", { tipe: "number", maks: 6 }))}${medan("wOrgs", "wk.f.org_ids", isian("wOrgs", { maks: 900, ph: "ix_arko, l_43f00f6a72" }), true)}`;
-  if (j === "kegiatan") return `${medan("wJudul", "wk.f.judul", isian("wJudul", { maks: 200, wajib: true }), true)}${medan("wTgl", "wk.f.tanggal", isian("wTgl", { tipe: "date" }))}${medan("wRingkas", "wk.f.ringkasan", area("wRingkas", 600), true)}${foto()}`;
+  /* templat laporan kegiatan (butir 88): tanggal, lokasi, peserta, hasil, foto; dirangkai jadi ringkasan oleh ringkasanLaporan() */
+  if (j === "kegiatan") return `<p class="jm-bantu jm-penuh">${esc(t("wk.lap.petunjuk"))}</p>${medan("wJudul", "wk.f.judul", `<input class="jm-isian" id="wJudul" type="text" maxlength="200" autocomplete="off" required>`, true)}${medan("wTgl", "wk.lap.tanggal", `<input class="jm-isian" id="wTgl" type="date" max="${esc(new Date().toISOString().slice(0, 10))}" required>`)}${medan("wLokasi", "wk.lap.lokasi", `<input class="jm-isian" id="wLokasi" type="text" maxlength="${MAKS_LOKASI}" autocomplete="off" required>`)}${medan("wPeserta", "wk.lap.peserta", `<input class="jm-isian" id="wPeserta" type="number" inputmode="numeric" min="1" max="${MAKS_PESERTA}" step="1">`)}${medan("wHasil", "wk.lap.hasil", area("wHasil", MAKS_HASIL, true), true)}${foto()}`;
   return `${medan("wNama", "wk.f.nama_proyek", isian("wNama", { maks: 120, wajib: true }))}${medan("wTek", "wk.f.teknologi", `<select class="jm-pilih" id="wTek" data-ikon="topik">${TEK.map((k) => `<option value="${k}">${esc(t("pj.tek." + k))}</option>`).join("")}</select>`)}${medan("wKap", "wk.f.kapasitas", isian("wKap", { tipe: "number", maks: 9 }))}${medan("wDes", "wk.f.deskripsi", area("wDes", 300), true)}`;
 }
 const foto = () => `${medan("wBerkas", "wk.f.foto", berkas("wBerkas", "image/png,image/jpeg,image/webp"), true)}<label class="jm-cek jm-penuh"><input type="checkbox" id="wSetuju"><span>${esc(t("wk.f.persetujuan"))}</span></label>`;
@@ -66,7 +68,7 @@ function isiDari(j) {
   if (j === "pengurus") return { nama: v("wNama"), jabatan: v("wJabatan") };
   if (j === "bidang") return { bidang: daftar(v("wBidang")) };
   if (j === "keanggotaan") return { jumlah_anggota: angka(v("wJumlah")), organisasi_ids: daftar(v("wOrgs")) };
-  if (j === "kegiatan") return { judul: v("wJudul"), tanggal: v("wTgl"), ringkasan: v("wRingkas") };
+  if (j === "kegiatan") return { judul: v("wJudul"), tanggal: v("wTgl"), ringkasan: ringkasanLaporan({ lokasi: v("wLokasi"), peserta: v("wPeserta"), hasil: v("wHasil") }) };
   return { nama: v("wNama"), teknologi: v("wTek"), kapasitas_mw: angka(v("wKap")), deskripsi: v("wDes") };
 }
 
@@ -76,6 +78,8 @@ akar.addEventListener("submit", async (e) => {
   const tbl = e.target.querySelector("button[type=submit]"), tulis = (j, k) => { document.getElementById("pWilayah").innerHTML = pesanHtml(j, k); };
   const j = v("wJenis"), f = new FormData(), file = document.getElementById("wBerkas")?.files?.[0];
   if (FOTO[j] && file && !document.getElementById("wSetuju").checked) { tulis("galat", t("wk.persetujuan_wajib")); return; }
+  /* laporan kegiatan: isian wajib diperiksa saat kirim (bukan saat mengetik); fokus pindah ke isian pertama yang kosong */
+  if (j === "kegiatan") { const kosong = ["wJudul", "wTgl", "wLokasi", "wHasil"].map((id) => document.getElementById(id)).find((el) => !el.value.trim()); if (kosong) { tulis("galat", t("wk.lap.wajib")); kosong.focus(); return; } }
   f.set("data", JSON.stringify({ jenis: j, isi: isiDari(j), bukti_url: v("wBukti") }));
   if (file) f.set("berkas", file);
   if (document.getElementById("wSetuju")?.checked) f.set("setuju_foto", "1");

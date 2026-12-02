@@ -25,3 +25,22 @@ export const selisihPersen = (harga, acuan) => (harga != null && acuan > 0 ? ((h
 export const usdPerMwh = (sen) => Math.round(sen * 1e3) / 100;
 /** Tahun dari tanggal "2019", "2019-08", atau "2019-08-19". */
 export const tahunDari = (tgl) => Number(String(tgl).slice(0, 4));
+
+/* ---- saringan tersimpan (butir 77): murni; penyimpanan localStorage ada di lelang_putaran.js ---- */
+export const KOLOM_SARING = ["tahap", "skema", "tek", "tahun", "kat"];
+export const MAKS_SARINGAN = 6;
+export const kunciSaringan = (s) => KOLOM_SARING.map((k) => String(s?.[k] ?? "")).join("|");
+/** Buang isi rusak (bukan objek, semua kolom kosong, kembar) dan batasi jumlahnya. Nilai dipaksa teks pendek. */
+export function rapikanSaringan(a, maks = MAKS_SARINGAN) {
+  const lihat = new Set(), out = [];
+  for (const x of Array.isArray(a) ? a : []) {
+    if (!x || typeof x !== "object") continue;
+    const b = Object.fromEntries(KOLOM_SARING.map((k) => [k, typeof x[k] === "string" || typeof x[k] === "number" ? String(x[k]).slice(0, 40) : ""]));
+    const k = kunciSaringan(b);
+    if (k === "||||" || lihat.has(k)) continue;
+    lihat.add(k); out.push(b);
+  }
+  return out.slice(0, maks);
+}
+/** Saringan baru di depan; yang sama persis tidak digandakan; saringan kosong ditolak. */
+export const tambahSaringan = (daftar, s, maks = MAKS_SARINGAN) => rapikanSaringan([s, ...(Array.isArray(daftar) ? daftar : [])], maks);

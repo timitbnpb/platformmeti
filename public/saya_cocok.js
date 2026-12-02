@@ -102,3 +102,29 @@ export function terbaruPerEntitas(items) {
   for (const it of items) { const k = it.jenis + "|" + it.ref; if (!m.has(k) || it.waktu > m.get(k).waktu) m.set(k, it); }
   return m;
 }
+
+/** Ringkasan keanggotaan (butir 61) dari jawaban API yang sudah ada: /api/kta/saya, /api/iuran, /api/akademi/nilai, /api/event.
+    Sumber yang tak tersedia (undefined/null jawaban) tidak menghasilkan kunci, sehingga kartunya tidak tampil; tidak ada status karangan.
+    kta: undefined = API gagal, null = akun belum terhubung ke kartu. hariIni "YYYY-MM-DD". Ambang "segera habis" 60 hari. */
+export const AMBANG_KTA_HARI = 60;
+export function ringkasAnggota({ kta, iuran, akademi, event, kalender = [], hariIni }) {
+  const sisa = (tgl) => { const n = (Date.parse(tgl) - Date.parse(hariIni)) / 864e5; return tgl && Number.isFinite(n) ? Math.round(n) : null; };
+  const out = {};
+  if (kta === null) out.kta = { st: "belum" };
+  else if (kta) {
+    const n = sisa(kta.berlaku_sampai);
+    out.kta = { st: kta.status === "tertunda" || kta.status === "dicabut" ? kta.status : n != null && n < 0 ? "habis" : n != null && n <= AMBANG_KTA_HARI ? "segera" : "aktif", sampai: kta.berlaku_sampai || null, sisa: n, nomor: kta.nomor_kta || null };
+  }
+  if (iuran) {
+    const rw = Array.isArray(iuran.riwayat) ? iuran.riwayat : [], lunas = rw.find((r) => r.status === "lunas"), n = sisa(iuran.kta?.berlaku_sampai);
+    out.iuran = { st: rw.some((r) => r.status === "menunggu") ? "menunggu" : !iuran.boleh ? (lunas ? "lunas" : "tanpa") : n != null && n <= AMBANG_KTA_HARI ? "perlu" : lunas ? "lunas" : "belum", tarif: iuran.tarif ?? null, lunasPada: lunas?.dibuat ?? null };
+  }
+  if (akademi) out.sertifikat = { lulus: akademi.lulus || 0, wajib: akademi.wajib || 0, url: typeof akademi.sertifikat === "string" && akademi.sertifikat.startsWith("/sertifikat/") ? akademi.sertifikat : null };
+  if (event) {
+    const per = new Map(kalender.filter((k) => k.slug).map((k) => [k.slug, k]));
+    const d = (event.saya || []).filter((x) => x.status === "terdaftar").map((x) => ({ slug: x.event_id, judul: per.get(x.event_id)?.judul || x.event_id, tanggal: per.get(x.event_id)?.tanggal || null }));
+    const depan = d.filter((x) => x.tanggal && x.tanggal >= hariIni).sort((a, b) => a.tanggal.localeCompare(b.tanggal));
+    out.acara = { n: d.length, lalu: d.filter((x) => x.tanggal && x.tanggal < hariIni).length, berikut: depan[0] || null };
+  }
+  return out;
+}

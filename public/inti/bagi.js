@@ -11,3 +11,11 @@ export const tautanBagi = (url, judul) => {
     li: `https://www.linkedin.com/sharing/share-offsite/?url=${u}`,
   };
 };
+
+/** Sitasi murni untuk tombol "Kutip": bagian kosong dilewati, titik ganda dan awalan "Sumber:" rangkap dibuang.
+    label = { sumber, per, diakses } sudah diterjemahkan pemanggil. */
+export function sitasiTeks({ judul = "", sumber = "", per = "", merek = "", url = "", diakses = "" }, label = { sumber: "Sumber", per: "Data per", diakses: "Diakses" }) {
+  const rapi = (x) => String(x ?? "").replace(/\s+/g, " ").trim().replace(/[.\s|]+$/, "");
+  const s = rapi(sumber).replace(/^(sumber|source|来源)\s*[::]\s*/i, "");
+  return [rapi(judul), s && `${label.sumber}: ${s}`, rapi(per) && `${label.per} ${rapi(per)}`, [rapi(merek), rapi(url)].filter(Boolean).join(", "), rapi(diakses) && `${label.diakses} ${rapi(diakses)}`].filter(Boolean).join(". ") + ".";
+}

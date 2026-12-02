@@ -89,3 +89,16 @@
 .sy-cc-taut{padding:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:600;cursor:pointer;min-height:var(--target)}
 .sy-cc-taut:hover{text-decoration:underline}
 .sy-cc-taut:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+
+/* status keanggotaan (butir 61): empat kartu sejajar, dua di tablet, satu di ponsel; nada lewat garis kiri + ikon, bukan warna saja (teks status tetap ada) */
+.sy-ang{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
+.sy-ang-k{display:grid;grid-template-rows:auto 1fr auto;gap:12px;min-width:0;padding:16px;border:1px solid var(--line);border-inline-start:4px solid var(--line);border-radius:var(--r);background:var(--card)}
+.sy-ang-ok{border-inline-start-color:var(--ok)}.sy-ang-warn{border-inline-start-color:var(--warn)}.sy-ang-bad{border-inline-start-color:var(--bad)}
+.sy-ang-ik{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--soft-hijau);color:var(--accent)}
+.sy-ang-tx{display:grid;gap:4px;align-content:start;min-width:0}
+.sy-ang-tx small{font:600 var(--t-kecil)/1.3 var(--font);color:var(--ink2)}
+.sy-ang-tx b{font:700 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head);overflow-wrap:anywhere}
+.sy-ang-tx span{font:400 var(--t-kecil)/var(--lh-isi) var(--font);color:var(--ink2);overflow-wrap:anywhere}
+.sy-ang-k .jm-tbl{justify-self:start}
+@media (max-width:1100px){.sy-ang{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.sy-ang{grid-template-columns:minmax(0,1fr)}}

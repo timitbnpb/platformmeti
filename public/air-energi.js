@@ -16,6 +16,7 @@ import { geserPanel } from "/inti/panel_geser.js";
 import { siapTautan, tautOrg, tautProvinsi } from "/inti/tautan.js";
 import { batangHtml, pasangBar, saatBahasa } from "/analisis.js";
 import { pasangTabel } from "/proyek_besar_umum.js";
+import { buktiHtml } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -353,7 +354,7 @@ function gambarGrafik() {
     ["elnino", t("ae2.s.cf"), `${EN.delta_cf_poin > 0 ? "+" : ""}${N(EN.delta_cf_poin, 1)}`, t("ae2.s.cf.u"), t("ae2.s.cf.k", { oni: N(EN.oni_sekarang, 2) })],
     ["petir", t("ae2.s.gwh"), `${EN.delta_gwh > 0 ? "+" : ""}${N(EN.delta_gwh)}`, "GWh", t("ae2.s.gwh.k", { mw: N(EN.mw_nasional) })],
     ["jam", t("ae2.s.th"), (EN.tahun_el_nino || []).join(", "), "", t("ae2.s.th.k")],
-  ].map(([ik, lab, nilai, sat, ket]) => `<div class="ae2-s"><span class="jm-kpi-ik">${ikon(ik === "elnino" ? "peringatan" : ik, 18)}</span><p class="ae2-s-l">${esc(lab)} <span class="jm-pil jm-pil-est">${esc(t("pj.est"))}</span></p><p class="ae2-s-n"><b>${esc(nilai)}</b>${sat ? `<span>${esc(sat)}</span>` : ""}</p><p class="jm-bantu">${esc(ket)}</p></div>`).join("");
+  ].map(([ik, lab, nilai, sat, ket]) => `<div class="ae2-s"><span class="jm-kpi-ik">${ikon(ik === "elnino" ? "peringatan" : ik, 18)}</span><p class="ae2-s-l">${esc(lab)} ${buktiHtml("est", { tag: "span", fokus: true })}</p><p class="ae2-s-n"><b>${esc(nilai)}</b>${sat ? `<span>${esc(sat)}</span>` : ""}</p><p class="jm-bantu">${esc(ket)}</p></div>`).join("");
   el.innerHTML = `${leg}<div class="ae2-g-bungkus"><svg class="jm-gx ae2-g" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("ae2.ex.grafik"))}" focusable="false">${g}</svg></div><div class="ae2-stat">${kartu}</div>`;
 }
 
@@ -364,7 +365,7 @@ function gambarAir() {
   judulEx("ae-air", hlHtml("ae2.ex.air.j", N(rasio)), esc(t("ae2.ex.air.s", { h2: N(h2.praktis_l_kg), st: N(h2.stoikiometri_l_kg) })));
   const baris = A.baris.toSorted((a, b) => b.koef_m3_mwh - a.koef_m3_mwh).map((b) => ({ id: b.id, label: t("ae2.air." + b.id), labelHtml: `<span class="ae2-air-l ae2-a-${b.id}">${svg(IKK[b.id === "pltu" ? "tampungan" : b.id === "pltp" ? "spi" : "hth"])}<span>${esc(t("ae2.air." + b.id))}</span></span>`,
     bagian: [{ nilai: b.koef_m3_mwh, kelas: "ae2-b-" + b.id }], teks: `${N(b.koef_m3_mwh, 1)} (${N(b.rentang[0], 2)} - ${N(b.rentang[1], 1)})` }));
-  const kartu = A.baris.map((b) => `<div class="ae2-s"><span class="ae2-air-l ae2-a-${b.id}">${svg(IKK[b.id === "pltu" ? "tampungan" : b.id === "pltp" ? "spi" : "hth"])}</span><p class="ae2-s-l">${esc(t("ae2.air." + b.id))} <span class="jm-pil ${b.label === "hipotesis" ? "jm-pil-est" : ""}">${esc(t(b.label === "hipotesis" ? "an.hipotesis" : "ae2.rujukan"))}</span></p><p class="ae2-s-n"><b>${N(b.juta_m3_op, b.juta_m3_op < 10 ? 2 : 0)}</b><span>${esc(t("ae2.sat.jtm3"))}</span></p><p class="jm-bantu">${esc(t("ae2.air.k", { mw: N(b.mw_op), fk: N(b.fk * 100) }))}</p></div>`).join("")
+  const kartu = A.baris.map((b) => `<div class="ae2-s"><span class="ae2-air-l ae2-a-${b.id}">${svg(IKK[b.id === "pltu" ? "tampungan" : b.id === "pltp" ? "spi" : "hth"])}</span><p class="ae2-s-l">${esc(t("ae2.air." + b.id))} ${b.label === "hipotesis" ? buktiHtml("hipotesis", { tag: "span", fokus: true }) : `<span class="jm-pil">${esc(t("ae2.rujukan"))}</span>`}</p><p class="ae2-s-n"><b>${N(b.juta_m3_op, b.juta_m3_op < 10 ? 2 : 0)}</b><span>${esc(t("ae2.sat.jtm3"))}</span></p><p class="jm-bantu">${esc(t("ae2.air.k", { mw: N(b.mw_op), fk: N(b.fk * 100) }))}</p></div>`).join("")
     + `<div class="ae2-s"><span class="ae2-air-l ae2-a-h2">${svg('<circle cx="7" cy="12" r="3.6"/><circle cx="17" cy="12" r="3.6"/><path d="M10.6 12h2.8"/>')}</span><p class="ae2-s-l">${esc(t("ae2.air.h2"))} <span class="jm-pil">${esc(t("ae2.rujukan"))}</span></p><p class="ae2-s-n"><b>${N(h2.per_100kt_juta_m3, 1)}</b><span>${esc(t("ae2.sat.jtm3"))}</span></p><p class="jm-bantu">${esc(t("ae2.air.h2.k", { ton: N(h2.ton_per_tahun || 0), jt: N(h2.juta_m3 || 0, 4) }))}</p></div>`;
   $("aeAir").innerHTML = `<div class="ae2-air"><div><p class="pt2-leg-j">${esc(t("ae2.air.int"))}</p>${batangHtml(baris, { label: t("ae2.ex.air") })}</div><div class="ae2-air-k">${kartu}</div></div>`;
   pasangBar($("aeAir"));

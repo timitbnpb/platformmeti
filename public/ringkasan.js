@@ -9,6 +9,7 @@ import { exHtml, bagikanHtml, sumberHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { muatData, tampilGalat, saatBahasa, amanUrl } from "/analisis.js";
+import { buktiAtau } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
 const S = { d: null, geo: null };
@@ -22,7 +23,7 @@ function sumberIsi(a) {
   const judul = esc(s.judul), tautan = u ? `<a href="${esc(u)}"${u.startsWith("/") ? "" : ' target="_blank" rel="noopener noreferrer"'}>${judul}</a>` : judul;
   return [tautan, s.penerbit && esc(s.penerbit), s.halaman && esc(s.halaman), esc(t("re2.tahun", { tahun: a.tahun })), esc(t("re2.diperiksa", { tanggal: tanggal(S.d.dibangun_pada) }))].filter(Boolean).join("; ");
 }
-const buktiPil = (tingkat) => `<span class="jm-pil ${KELAS_BUKTI[tingkat] || "jm-pil"}">${esc(t("re2.bukti." + tingkat))}</span>`;
+const buktiPil = (tingkat) => buktiAtau(tingkat, `<span class="jm-pil ${KELAS_BUKTI[tingkat] || "jm-pil"}">${esc(t("re2.bukti." + tingkat))}</span>`, { tag: "span", fokus: true });
 
 function kartuAngka(a) {
   const x = a.tambahan || {};

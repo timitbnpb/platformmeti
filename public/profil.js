@@ -1,6 +1,7 @@
 /* Pembantu bersama halaman profil publik /o/<id> dan /p/<id>: lambang provinsi, tabel proyek, peta mini, seksi exhibit.
    Data statis /data/*.json (lapis publik). Semua teks lewat t(); semua nilai data lewat esc(). */
 import { buktiHtml } from "/inti/bukti.js";
+import { laporAngkaHtml } from "/inti/koreksi.js";
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon, fotoBerita } from "/inti/umum.js";
 import { muat, urlAman, norm, label, namaRegulasi, kelasStatus } from "/publik.js";
@@ -43,7 +44,7 @@ export const kepalaHtml = ({ avatar, nama, pil = "", meta = "", balik, sisi = ""
 export const metaItem = (ik, isiHtml) => `<li>${ikon(ik, 16)}<span>${isiHtml}</span></li>`;
 
 /** Kartu ringkasan: item {ik, nilai, label, est?}. */
-export const statHtml = (item) => `<ul class="pf-stat">${item.map((s) => `<li>${ikon(s.ik, 20)}<b>${esc(s.nilai)}</b><span>${esc(s.label)}${s.est ? ` <em class="pf-est">${esc(t("pf.est"))}</em>` : ""}</span></li>`).join("")}</ul>`;
+export const statHtml = (item) => `<ul class="pf-stat">${item.map((s) => `<li>${ikon(s.ik, 20)}<b>${esc(s.nilai)}</b><span>${esc(s.label)}${s.est ? ` <em class="pf-est">${esc(t("pf.est"))}</em>` : ""}${s.lapor ? laporAngkaHtml(s.lapor) : ""}</span></li>`).join("")}</ul>`;
 
 /** Seksi exhibit; kembalikan "" bila isi kosong (seksi kosong disembunyikan). */
 export function seksi({ id, ik, topik, judulHtml, subHtml = "", isiHtml, csv = false, sumber = "" }) {

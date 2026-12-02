@@ -115,6 +115,7 @@ dialog.jm-cari::backdrop{background:color-mix(in srgb,var(--ink) 45%,transparent
 .jm-cari-pintas a:hover{border-color:var(--accent);background:var(--soft-hijau)}.jm-cari-pintas .jm-ik{color:var(--accent);flex:none}
 .jm-cari-contoh{display:flex;flex-wrap:wrap;gap:8px;padding:0 10px}
 .jm-cari-contoh button{min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);color:var(--ink);font:500 var(--t-tombol)/1 var(--font);cursor:pointer}
+.jm-cari-saran{align-items:center;padding-block:8px 4px}.jm-cari-saran-l{font:700 var(--t-kecil)/1 var(--font);color:var(--ink2);margin-inline-end:4px}
 .jm-cari-contoh button:hover{border-color:var(--accent);color:var(--accent)}
 .jm-cari-kaki{display:flex;align-items:center;gap:16px;padding:10px 16px;border-top:1px solid var(--line);background:var(--surface);color:var(--ink2);font:500 var(--t-kecil)/1 var(--font)}
 .jm-cari-kaki span{display:inline-flex;align-items:center;gap:6px}.jm-cari-kaki-k{margin-left:auto}
@@ -154,6 +155,17 @@ dialog.jm-cari::backdrop{background:color-mix(in srgb,var(--ink) 45%,transparent
 .jm-akunmenu .jm-am-bendera{display:inline-grid;place-items:center;width:20px;height:20px}
 .jm-akunmenu .jm-am-sisi{margin-left:auto;color:var(--ink2);font-size:var(--t-kecil)}
 .jm-akunmenu .jm-am-lencana{margin-left:auto}
+/* menu bertambah panjang: di layar pendek menu menggulir sendiri supaya "Keluar" tetap terjangkau */
+.jm-akunmenu{max-height:calc(100dvh - 80px);overflow-y:auto;overscroll-behavior:contain}
+/* terakhir dilihat (butir 93): kepala kecil + tombol hapus, judul panjang dipotong satu baris */
+.jm-am-lihat{display:grid;grid-template-columns:minmax(0,1fr);min-width:0;gap:2px;margin-top:4px;padding-top:6px;border-top:1px solid var(--line)}
+.jm-am-lihat[hidden]{display:none}
+.jm-am-lihat-h{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-inline-start:12px;font:700 var(--t-kecil)/var(--lh-judul) var(--font);color:var(--ink2)}
+.jm-akunmenu .jm-am-lihat-h button{width:auto;flex:none;color:var(--accent);font-weight:600;font-size:var(--t-kecil)}
+.jm-am-lihat-k{padding:0 12px 4px;color:var(--ink2);font-size:var(--t-kecil);line-height:1.4}
+#amLihatD{display:grid;grid-template-columns:minmax(0,1fr);gap:2px;min-width:0}
+.jm-am-lihat a{min-width:0}
+.jm-am-lihat a span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .jm-akunmenu hr{margin:4px 0;border:0;border-top:1px solid var(--line)}
 .jm-akunmenu [data-am="keluar"] svg{color:var(--bad)}
 .jm-am-lencana{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:var(--r-pil);background:var(--bad);color:var(--paper);font:700 var(--t-label)/1 var(--font)}

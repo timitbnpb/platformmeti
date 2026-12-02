@@ -14,6 +14,7 @@ import { muat, label, sembunyi } from "/publik.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { muatMapLibre } from "/inti/maplibre.js";
 import { kontenBeranda, daftarKonten } from "/inti/konten_beranda.js";
+import { buktiHtml } from "/inti/bukti.js";
 
 export const P = (d) => `<svg class="jm-ikon" viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
 export const IKON = {
@@ -115,7 +116,7 @@ async function bento() {
   } catch (e) { sembunyi(el, e); }
 }
 
-const CARA = [["sumber", "tautan", () => `<span class="jm-chip">peraturan.bpk.go.id</span>`], ["est", "label", () => `<span class="jm-pil jm-pil-est">EST</span>`], ["tanggal", "kalender", (tgl) => `<span class="jm-chip">${esc(tgl)}</span>`], ["bukti", "lapis", () => `<span class="jm-chip">${esc(t("beranda.cara.t.resmi"))}</span><span class="jm-chip">${esc(t("beranda.cara.t.media"))}</span><span class="jm-chip">${esc(t("beranda.cara.t.pihak"))}</span>`]];
+const CARA = [["sumber", "tautan", () => `<span class="jm-chip">peraturan.bpk.go.id</span>`], ["est", "label", () => buktiHtml("est", { tag: "span" })], ["tanggal", "kalender", (tgl) => `<span class="jm-chip">${esc(tgl)}</span>`], ["bukti", "lapis", () => `<span class="jm-chip">${esc(t("beranda.cara.t.resmi"))}</span><span class="jm-chip">${esc(t("beranda.cara.t.media"))}</span><span class="jm-chip">${esc(t("beranda.cara.t.pihak"))}</span>`]];
 async function cara() {
   const el = document.getElementById("cara");
   if (!el) return;
@@ -335,7 +336,7 @@ async function karbon() {
       <div class="jm-bb-kol jm-bb-kanan">
       <div class="jm-bb-sc-w">${svg}<div class="jm-bb-tip" hidden></div></div>
       <div class="jm-bb-leg" role="list">${(semuaBatubara ? [] : jenisAda).map((b) => `<span role="listitem"><i class="jm-bb-f-${b}"></i>${esc(label("beranda.karbon.j.", b))}</span>`).join("")}<span role="listitem"><i class="jm-bb-sc-abu"></i>${esc(t("beranda.karbon.leg.lain", { n: angka(p.length - 14) }))}</span><small>${esc(t("beranda.karbon.leg.label"))}</small></div></div></div>`;
-    el.innerHTML = exHtml({ ikon: "analisis", topik: t("beranda.karbon.k"), judulHtml: jud("beranda.ex.karbon.j", angka(pct, { desimal: 0 }) + "%", { m: angka(top.length) }), subHtml: `${esc(t("beranda.karbon.d"))}${semuaBatubara ? " " + esc(t("beranda.karbon.d.batubara")) : ""} <span class="jm-pil jm-pil-est">EST</span>`, aksiHtml: aksiHtml() + sumberHtml(esc(t("beranda.karbon.s", { tanggal: tanggal(k.dibangun_pada), tahun: p[0].tahun }))), isiHtml: isi });
+    el.innerHTML = exHtml({ ikon: "analisis", topik: t("beranda.karbon.k"), judulHtml: jud("beranda.ex.karbon.j", angka(pct, { desimal: 0 }) + "%", { m: angka(top.length) }), subHtml: `${esc(t("beranda.karbon.d"))}${semuaBatubara ? " " + esc(t("beranda.karbon.d.batubara")) : ""} ${buktiHtml("est", { tag: "span", fokus: true })}`, aksiHtml: aksiHtml() + sumberHtml(esc(t("beranda.karbon.s", { tanggal: tanggal(k.dibangun_pada), tahun: p[0].tahun }))), isiHtml: isi });
     el.querySelector(".jm-ex-hd").insertAdjacentHTML("beforeend", `<div class="jm-bb-ubin"><div class="jm-bb-ubin-b"><b>${esc(angka(pct, { desimal: 0 }))}%</b><span>${esc(t("beranda.karbon.wawasan", { n: angka(top.length), total: angka(p.length) }))}</span></div>${fakta(angka(p.length), "beranda.karbon.l.n")}${fakta(angka(jml(p, (x) => x.kapasitas_mw) / 1000, { desimal: 1 }), "beranda.karbon.l.gw")}${fakta(angka(tot / 1e6, { desimal: 1 }), "beranda.karbon.l.mt", 1)}</div>`);
     const tip = el.querySelector(".jm-bb-tip"), wrap = el.querySelector(".jm-bb-sc-w");
     const info = (x) => `<b>${esc(pendek(x.nama, 60))}</b><span>${esc(label("beranda.karbon.j.", bahan(x)))}, ${esc(angka(x.kapasitas_mw))} MW</span><span>${esc(angka(x.emisi_tco2e / 1e6, { desimal: 2 }))} Mt CO2e</span>`;

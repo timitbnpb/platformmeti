@@ -7,6 +7,7 @@ import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { exHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { temuanHtml, sumberLipat, pil } from "/analisis.js";
+import { estPil } from "/inti/bukti.js";
 
 let kamus = { id: {}, en: {} };
 export async function muatTeks(nama) {
@@ -25,7 +26,7 @@ export const tgl = (s) => tanggal(s);
 export const url = (u) => (/^https:\/\//.test(u || "") ? u : null);
 export const tautan = (u, teks) => (url(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(teks)}</a>` : esc(teks));
 export const labelPil = (k, jenis = "warn") => `<span class="jm-pil jm-pil-${jenis}">${esc(tt(k))}</span>`;
-export const estPil = () => pil("an.est");
+export { estPil };
 
 /** Seksi exhibit: judul = kalimat berangka (angka disorot), sub = nama metrik. */
 export const seksi = ({ id, ik, topik, judul, turunan = true, sub = "", isi, csv = false, kelas = "" }) =>

@@ -3,12 +3,13 @@
 import { t, angka } from "/i18n.js";
 import { esc, ikon, nanti } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { buktiHtml } from "/inti/bukti.js";
 
 export const num = (v, n = 0) => (v == null ? "-" : angka(v, { desimal: n }));
 export const L = (o, b) => (o && typeof o === "object" ? o[b === "zh" ? "en" : b] ?? o.id ?? "" : o ?? "");
 export const urlAman = (u) => (/^https:\/\//.test(u || "") ? u : null);
 export const tautan = (u, teks) => (urlAman(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(teks)}</a>` : esc(teks));
-export const pilBukti = (tb) => `<span class="jm-pil jm-pil-${tb === "resmi" ? "ok" : "warn"}">${esc(t("sp2.bukti." + (tb || "media")))}</span>`;
+export const pilBukti = (tb) => buktiHtml(tb || "media", { tag: "span", fokus: true });
 export const legendaHtml = (butir) => `<ul class="sp-lg" aria-label="${esc(t("sp2.legenda"))}">${butir.map((b) => `<li><i class="${b.kelas}"></i>${esc(b.teks)}</li>`).join("")}</ul>`;
 export const sumberKartu = (daftar, tgl) => `<ul class="sp-sumber">${daftar.map((s) => `<li>${ikon("buku", 16)}<span>${tautan(s.url, s.judul)}${s.penerbit || s.media ? ` <small>${esc(s.penerbit || s.media)}</small>` : ""} ${pilBukti(s.tingkat_bukti)}${s.tanggal || tgl ? ` <small>${esc(s.tanggal || tgl)}</small>` : ""}</span></li>`).join("")}</ul>`;
 

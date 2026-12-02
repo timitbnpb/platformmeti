@@ -3,7 +3,7 @@
    INP: klik tab/halaman = chrome urgent sinkron (aria-selected, nomor), isi berat dirender sesudahnya lewat nanti(). */
 import { rumahTopik } from "/inti/rumah_tek.js";
 import { t, tanggal, tanggalDariUnix, angka } from "/i18n.js";
-import { api, esc, ikon, nanti } from "/inti/umum.js";
+import { api, esc, ikon, nanti, rupiah } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { exHtml } from "/inti/komponen.js";
 import { khSisi } from "/inti/kh.js";
@@ -155,6 +155,26 @@ function seksiCocok() {
     subHtml: esc(t("cc.sub")) + ` <span class="jm-pil jm-pil-warn">${esc(t("cc.hip"))}</span>`, isiHtml: isi });
 }
 
+/* ---------- seksi: status keanggotaan (butir 61): iuran, KTA, sertifikat, acara dari API yang sudah ada ---------- */
+const NADA_ANG = { aktif: "ok", lunas: "ok", segera: "warn", perlu: "warn", menunggu: "warn", tertunda: "warn", habis: "bad", dicabut: "bad" };
+function kartuAnggota(ik, kunci, { utama, sub = "", nada = "", href, aksi }) {
+  return `<li class="sy-ang-k${nada ? " sy-ang-" + esc(nada) : ""}"><span class="sy-ang-ik">${ikon(ik, 22)}</span><div class="sy-ang-tx"><small>${esc(t(kunci))}</small><b>${esc(utama)}</b>${sub ? `<span>${esc(sub)}</span>` : ""}</div>
+    <a class="jm-tbl jm-tbl-kecil" href="${esc(href)}">${ikon("panah-kanan", 16)}<span>${esc(t(aksi))}</span></a></li>`;
+}
+function seksiAnggota() {
+  const A = C.ringkasAnggota({ ...S.ang, kalender: S.kal, hariIni: hariIni() }), k = [];
+  if (A.iuran) { const x = A.iuran; k.push(kartuAnggota("kalender", "sy3.iuran", { utama: t("sy3.iuran." + x.st), nada: NADA_ANG[x.st],
+    sub: x.st === "lunas" && x.lunasPada ? t("sy3.iuran.lunas_s", { tgl: tanggal(tanggalDariUnix(x.lunasPada)) }) : (x.st === "perlu" || x.st === "belum") && x.tarif ? t("sy3.iuran.tarif_s", { tarif: rupiah(x.tarif) }) : x.st === "menunggu" ? t("sy3.iuran.menunggu_s") : x.st === "tanpa" ? t("sy3.iuran.tanpa_s") : "", href: "/kta#kta-iuran", aksi: "sy3.iuran.buka" })); }
+  if (A.kta) { const x = A.kta, tgl2 = x.sampai ? tanggal(x.sampai) : "-"; k.push(kartuAnggota("kartu", "sy3.kta", { utama: x.st === "aktif" || x.st === "segera" ? t("sy3.kta.sampai", { tgl: tgl2 }) : x.st === "habis" ? t("sy3.kta.habis", { tgl: tgl2 }) : t("sy3.kta." + x.st), nada: NADA_ANG[x.st],
+    sub: x.st === "segera" ? t("sy3.kta.segera_s", { n: angka(x.sisa) }) : x.st === "aktif" ? (x.nomor ? t("sy3.kta.nomor_s", { nomor: x.nomor }) : "") : t("sy3.kta." + x.st + "_s"), href: "/kta", aksi: x.st === "belum" ? "sy3.kta.hubungkan" : "sy3.kta.buka" })); }
+  if (A.sertifikat) { const x = A.sertifikat; k.push(kartuAnggota("lencana", "sy3.sert", { utama: x.url ? t("sy3.sert.terbit") : t("sy3.sert.modul", { n: angka(x.lulus), m: angka(x.wajib) }), nada: x.url ? "ok" : "",
+    sub: t(x.url ? "sy3.sert.terbit_s" : "sy3.sert.modul_s"), href: x.url || "/akademi", aksi: x.url ? "sy3.sert.buka" : "sy3.sert.lanjut" })); }
+  if (A.acara) { const x = A.acara, b = x.berikut; k.push(kartuAnggota("kalender-bintang", "sy3.acara", { utama: x.n ? t("sy3.acara.n", { n: angka(x.n) }) : t("sy3.acara.nol"),
+    sub: b ? t("sy3.acara.berikut_s", { judul: b.judul, tgl: tanggal(b.tanggal) }) : x.n ? t("sy3.acara.lalu_s", { n: angka(x.lalu) }) : t("sy3.acara.nol_s"), href: b ? "/event/" + encodeURIComponent(b.slug) : "/kalender", aksi: b ? "sy3.acara.buka" : "sy3.acara.kalender" })); }
+  if (!k.length) return "";
+  return exHtml({ id: "syAnggota", ikon: "kartu", topik: t("sy3.topik"), judulHtml: esc(t("sy3.judul")), subHtml: esc(t("sy3.sub")), isiHtml: `<ul class="sy-ang">${k.join("")}</ul>` });
+}
+
 /* ---------- seksi: saran ikuti ---------- */
 function seksiSaran() {
   const org = D.saranOrg.map((r) => `<li class="sy-ent">${lead("gedung", logoOrg(r.x.id, r.x.nama, r.x.logo)[0])}<span class="sy-ent-nama"><a href="/o/${encodeURIComponent(r.x.id)}">${esc(r.x.nama)}</a><span class="sy-meta">${r.x.kategori?.label ? pil("gedung", r.x.kategori.label, warna(r.x.kategori.kode)) : ""}${r.bersama.slice(0, 2).map(pilTek).join("")}</span></span>${tombolIkuti({ jenis: "organisasi", id: r.x.id, nama: r.x.nama })}</li>`).join("");
@@ -201,7 +221,7 @@ function hitung() {
 function gambar() {
   hitung();
   gambarKepala();
-  akar.innerHTML = seksiBaru() + seksiIkuti() + seksiUntuk() + seksiCocok() + seksiSurelHtml(S.surel) + seksiSaran();
+  akar.innerHTML = seksiAnggota() + seksiBaru() + seksiIkuti() + seksiUntuk() + seksiCocok() + seksiSurelHtml(S.surel) + seksiSaran();
   pasangIkuti(akar);
 }
 const ulang = (id) => {
@@ -217,6 +237,9 @@ async function muat() {
     ambil("/api/profil/saya"), ambil("/api/ikuti"), ambil("/api/ikuti/ringkasan"), ambil("/api/kerja"), ambil("/api/konsultasi"),
     muatJson("organisasi"), muatJson("pendanaan"), muatJson("kalender"), muatJson("proyek"), muatJson("meti-wilayah"), muatJson("topik/indeks"), muatJson("regulasi"), ambil("/api/surel/saya")]);
   S.pabrikan = new Set(((await muatJson("tkdn_produk"))?.baris || []).map((x) => x.pabrikan_org_id).filter(Boolean)); // pabrikan bersertifikat TKDN = pemasok
+  /* status keanggotaan: empat API yang sudah ada, paralel; gagal atau belum aktif = undefined (kartunya tidak tampil) */
+  const [kt, iu, ak, ev] = await Promise.all([api("/api/kta/saya").then((d) => d.kta, () => undefined), ambil("/api/iuran"), ambil("/api/akademi/nilai"), ambil("/api/event")]);
+  S.ang = { kta: kt, iuran: iu, akademi: ak, event: ev };
   S.surel = sr?.baris ?? null; // null = fitur belum aktif: seksi tidak tampil
   S.p = p || {}; S.ikut = ik?.baris || []; S.r = rg || { item: [], baru: 0 }; S.kerja = kj?.baris || []; S.kons = ks?.baris || [];
   S.org = org?.baris || []; S.skema = sk?.pendanaan || []; S.kal = Array.isArray(kal) ? kal : kal?.baris || []; S.proyek = pj?.baris || [];

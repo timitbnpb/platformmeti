@@ -64,3 +64,19 @@
 }
 @media (max-width:900px){.lel-saring{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media (max-width:640px){.lel-nl{justify-items:start}.lel-rinci{padding:16px}.lel-rinci-hd{flex-direction:column}.lel-ln-i{grid-template-columns:28px minmax(0,1fr);gap:10px}.lel-ln-ik{width:28px;height:28px}}
+
+/* saringan tersimpan (butir 77) */
+.lel-simpan{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:-8px 0 24px}
+.lel-simpan:empty{display:none}
+.lel-simpan .jm-bantu{margin:0}
+.lel-simpan-l{font:600 var(--t-kecil)/1.3 var(--font);color:var(--ink2)}
+.lel-simpan-d{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none;min-width:0}
+.lel-simpan-d li{display:inline-flex;align-items:stretch;max-width:100%;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);overflow:hidden}
+.lel-simpan-c,.lel-simpan-x{display:inline-flex;align-items:center;gap:6px;min-height:36px;border:0;background:none;color:var(--ink);font:500 var(--t-kecil)/1.2 var(--font);cursor:pointer}
+.lel-simpan-c{padding:0 6px 0 12px;min-width:0;text-align:start}
+.lel-simpan-c span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lel-simpan-c[aria-pressed=true]{background:var(--soft-hijau);color:var(--accent);font-weight:700}
+.lel-simpan-x{padding:0 10px;color:var(--ink2);border-inline-start:1px solid var(--line)}
+.lel-simpan-c:hover,.lel-simpan-x:hover{color:var(--accent)}
+.lel-simpan-c:focus-visible,.lel-simpan-x:focus-visible{outline:2px solid var(--fokus);outline-offset:-2px}
+@media (pointer:coarse){.lel-simpan-c,.lel-simpan-x{min-height:44px}.lel-simpan-x{padding:0 14px}}

@@ -1,7 +1,9 @@
 /* Label kepercayaan bersama (G2): pil kecil Resmi / Media / EST / Hipotesis / Kata pihak (+ Kajian, Perlu tinjau) dengan ikon dan warna berbeda,
    tooltip berisi arti label, sumber, tanggal, cara hitung, dan tautan ke /metode#tingkat-bukti.
    Pakai: buktiHtml("resmi" | "media" | "est" | "hipotesis" | "kata-pihak" | "via-pihak-ketiga" ..., { sumber, tanggal, cara }).
-   pasangBukti() (dipanggil kepala.js) memasang tooltip untuk SEMUA label di halaman, termasuk pil lama `.jm-pil-est` yang ditingkatkan otomatis. */
+   pasangBukti() (dipanggil kepala.js) memasang tooltip untuk SEMUA label di halaman, termasuk pil lama `.jm-pil-est` yang ditingkatkan otomatis.
+   Satu komponen untuk semua halaman (butir 54): estPil()/hipPil() menggantikan salinan lokal; kosakata lain lewat buktiAtau().
+   opsi `lapor: { entitas, id, nama, kolom, nilai }` (butir 52) menambah aksi "Laporkan angka ini" di tooltip yang membuka alur koreksi dengan konteks terisi. */
 import { t, tanggal as tgl } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 
@@ -11,12 +13,18 @@ export const kodeBukti = (k) => PETA[String(k || "").toLowerCase()] || "";
 const URL_METODE = "/metode#tingkat-bukti";
 
 /* tag "span" untuk dalam tautan/tombol lain (tooltip tetap lewat hover; tanpa elemen interaktif bersarang) */
-export function buktiHtml(kode, { sumber = "", tanggal = "", cara = "", ukuran = 14, tag = "button" } = {}) {
+export function buktiHtml(kode, { sumber = "", tanggal = "", cara = "", ukuran = 14, tag = "button", fokus = false, lapor = null } = {}) {
   const k = kodeBukti(kode);
   if (!k) return kode ? `<span class="jm-pil">${esc(kode)}</span>` : "-";
   const d = (n, v) => (v ? ` data-${n}="${esc(v)}"` : "");
-  return `<${tag}${tag === "button" ? ' type="button"' : ""} class="jm-bukti" data-b="${k}"${d("s", sumber)}${d("d", tanggal)}${d("c", cara)}>${ikon(IKON_BUKTI[k], ukuran)}<span>${esc(t("met.tb." + k + ".j"))}</span></${tag}>`;
+  const atributLaporHtml = () => (lapor && lapor.entitas && lapor.id && lapor.kolom ? d("ke", lapor.entitas) + d("ki", lapor.id) + d("kk", lapor.kolom) + d("kn", lapor.nilai) + d("knm", lapor.nama) : "");   // d() meng-escape nilainya
+  return `<${tag}${tag === "button" ? ' type="button"' : fokus ? ' tabindex="0"' : ""} class="jm-bukti" data-b="${k}"${d("s", sumber)}${d("d", tanggal)}${d("c", cara)}${atributLaporHtml()}>${ikon(IKON_BUKTI[k], ukuran)}<span>${esc(t("met.tb." + k + ".j"))}</span></${tag}>`;
 }
+/* pengganti salinan lokal `<span class="jm-pil jm-pil-est">EST</span>` dan pil Hipotesis: span berfokus, aman di dalam judul dan sel tabel */
+export const estPil = (o) => buktiHtml("est", { tag: "span", fokus: true, ...o });
+export const hipPil = (o) => buktiHtml("hipotesis", { tag: "span", fokus: true, ...o });
+/** Kosakata halaman yang lebih kaya dari tingkat bukti baku: kode baku memakai komponen bersama, sisanya memakai pil cadangan milik pemanggil. */
+export const buktiAtau = (kode, cadanganHtml, o) => (kodeBukti(kode) ? buktiHtml(kode, o) : cadanganHtml);
 
 let tip = null, jangkar = null;
 function buat() {
@@ -37,7 +45,7 @@ function isi(el) {
   if (el.dataset.d) baris.push([t("bukti.tanggal"), tgl(String(el.dataset.d).slice(0, 10)) || el.dataset.d]);
   if (cara) baris.push([t("bukti.cara"), cara]);
   const dl = baris.map(([a, b]) => `<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join("");
-  return `<b>${ikon(IKON_BUKTI[k], 16)}<span>${esc(t("met.tb." + k + ".j"))}</span></b><p>${esc(t("met.tb." + k))}</p>${dl ? `<dl>${dl}</dl>` : ""}<a href="${URL_METODE}">${esc(t("bukti.lihat"))}</a>`;
+  return `<b>${ikon(IKON_BUKTI[k], 16)}<span>${esc(t("met.tb." + k + ".j"))}</span></b><p>${esc(t("met.tb." + k))}</p>${dl ? `<dl>${dl}</dl>` : ""}<a href="${URL_METODE}">${esc(t("bukti.lihat"))}</a>${el.dataset.ke ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-lapor>${ikon("ubah", 16)}<span>${esc(t("kor.angka"))}</span></button>` : ""}`;
 }
 function tampil(el) {
   if (!tip) buat();
@@ -67,7 +75,15 @@ export function pasangBukti() {
   document.addEventListener("pointerout", (e) => { if (sasaran(e) && !e.relatedTarget?.closest?.(".jm-bukti-tip")) sembunyi(); });
   document.addEventListener("focusin", (e) => { const el = sasaran(e); if (el) tampil(el); });
   document.addEventListener("focusout", (e) => { if (sasaran(e) && !e.relatedTarget?.closest?.(".jm-bukti-tip")) sembunyi(); });
-  document.addEventListener("click", (e) => { const el = sasaran(e); if (el?.closest("a")) return; if (el) { jangkar === el && !tip.hidden ? sembunyi() : tampil(el); } else if (!e.target.closest?.(".jm-bukti-tip")) sembunyi(); });
+  document.addEventListener("click", (e) => {
+    if (e.target.closest?.(".jm-bukti-tip [data-lapor]") && jangkar) {
+      const d = jangkar.dataset, konteks = { entitas: d.ke, id: d.ki, nama: d.knm, kolom: d.kk, nilai: d.kn };
+      sembunyi();
+      import("/inti/koreksi.js").then((m) => m.bukaKoreksi(konteks)).catch(() => {});
+      return;
+    }
+    const el = sasaran(e); if (el?.closest("a")) return; if (el) { jangkar === el && !tip.hidden ? sembunyi() : tampil(el); } else if (!e.target.closest?.(".jm-bukti-tip")) sembunyi();
+  });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") sembunyi(); });
   addEventListener("scroll", sembunyi, { passive: true, capture: true });
   let h = 0;

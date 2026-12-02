@@ -1,7 +1,8 @@
 /* iuran_layar.js (F65-301): perpanjangan iuran mandiri di /kta dan antrean bukti di /admin (tab KTA). Data dari /api/iuran*.
    Jumlah iuran selalu dari server. Jalur yang belum aktif (bayar online tanpa kunci penyedia, bukti tanpa rekening) tidak ditampilkan sama sekali.
    Semua teks dari server (nama, alasan tolak) hanya masuk lewat esc. */
-import { t, angka, tanggal } from "/i18n.js";
+import { t, angka, tanggal, bahasa } from "/i18n.js";
+import { terbilang } from "/inti/terbilang.js";
 import { api, esc, ikon, nanti, galatTeks, hantuHtml, kosongHtml, galatHtml, pesanHtml, rupiah } from "/inti/umum.js";
 
 const MAKS_BUKTI = 5 * 1024 * 1024;
@@ -52,11 +53,17 @@ export async function pasangIuran(w, dlg) {
 async function bukaBukti(dlg, id, pesan) {
   let k;
   try { k = await api(`/api/iuran/${encodeURIComponent(id)}/bukti-bayar`); } catch (e) { return pesan("galat", galatTeks(e.kode || "umum")); }
-  const baris = [["nomor", k.nomor], ["tanggal", tanggal(k.tanggal, { gaya: "panjang" })], ["nama", k.nama], ["kta", k.nomor_kta || "-"], ["kategori", t("iu.jenis." + k.jenis)], ["jumlah", rp(k.gross)],
-    ["status", t("iu.st." + k.status)], ["jalur", t("iu.jalur." + k.jalur)], ["berlaku", k.berlaku_sampai ? tanggal(k.berlaku_sampai, { gaya: "panjang" }) : "-"]];
-  dlg.innerHTML = `<div class="iu-bb"><h2 id="dlgJudul">${esc(t("iu.bb.j"))}</h2><p class="iu-bb-org">${esc(t("iu.bb.org"))}</p>
-    <dl class="kta-dl">${baris.map(([l, v]) => `<div><dt>${esc(t("iu.bb." + l))}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl><p class="kta-bantu">${esc(t("iu.bb.catatan"))}</p>
-    <div class="kta-aksi iu-bb-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-cetak>${ikon("pdf", 18)}<span>${esc(t("iu.bb.cetak"))}</span></button><button type="button" class="jm-tbl" data-tutup>${esc(t("iu.bb.tutup"))}</button></div></div>`;
+  /* kuitansi: kop + nomor, penerima, jumlah besar dengan terbilang (hanya bahasa Indonesia), status, catatan; tata cetak A5 di kta.css */
+  const baris = [["nama", k.nama], ["kta", k.nomor_kta || "-"], ["kategori", t("iu.jenis." + k.jenis)], ["jalur", t("iu.jalur." + k.jalur)], ["berlaku", k.berlaku_sampai ? tanggal(k.berlaku_sampai, { gaya: "panjang" }) : "-"]];
+  const sebut = bahasa() === "id" ? terbilang(k.gross) : "";
+  dlg.innerHTML = `<article class="iu-bb iu-kw">
+    <header class="iu-kw-kop"><img src="/img/logo-meti-tanda.png" width="48" height="48" alt=""><div class="iu-kw-org"><b>${esc(t("iu.bb.org"))}</b><h2 id="dlgJudul">${esc(t("iu.kw.j"))}</h2></div>
+      <dl class="iu-kw-no"><div><dt>${esc(t("iu.bb.nomor"))}</dt><dd>${esc(k.nomor)}</dd></div><div><dt>${esc(t("iu.bb.tanggal"))}</dt><dd>${esc(tanggal(k.tanggal, { gaya: "panjang" }))}</dd></div></dl></header>
+    <dl class="kta-dl iu-kw-dl">${baris.map(([l, v]) => `<div><dt>${esc(t("iu.bb." + l))}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>
+    <div class="iu-kw-jumlah"><span>${esc(t("iu.bb.jumlah"))}</span><b>${esc(rp(k.gross))}</b>${sebut ? `<em>${esc(t("iu.kw.terbilang", { teks: sebut }))}</em>` : ""}<span class="jm-pil ${PIL[k.status] ?? ""}">${esc(t("iu.st." + k.status))}</span></div>
+    <p class="kta-bantu">${esc(t("iu.bb.catatan"))}</p>
+    <p class="kta-bantu iu-kw-cetak">${esc(t("iu.kw.dicetak", { tanggal: tanggal(new Date().toISOString().slice(0, 10), { gaya: "panjang" }), situs: location.host }))}</p>
+    <div class="kta-aksi iu-bb-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-cetak>${ikon("pdf", 18)}<span>${esc(t("iu.bb.cetak"))}</span></button><button type="button" class="jm-tbl" data-tutup>${esc(t("iu.bb.tutup"))}</button></div></article>`;
   dlg.onclick = (e) => {
     if (e.target.closest("[data-tutup]")) return dlg.close();
     if (e.target.closest("[data-cetak]")) { document.documentElement.classList.add("iu-cetak"); print(); document.documentElement.classList.remove("iu-cetak"); }
