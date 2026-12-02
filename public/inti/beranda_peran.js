@@ -10,7 +10,7 @@ import { jumlahBaru } from "/inti/baru_hitung.js";
 
 /* ke mana tiap antrean dibuka, menurut peran. /admin hanya admin dan super (pemilik 7 Nov 2026); peran lain memakai /otorisasi. Tanpa tujuan = angka saja. */
 const KE_ADMIN = { koreksi: "/admin?tab=koreksi", pendaftar: "/admin?tab=persetujuan", perkenalan: "/admin?tab=perkenalan", naskah: "/otorisasi#tunggu", klub: "/admin?tab=klub", portal: "/admin?tab=portal" };
-const KE_LAIN = { perkenalan: "/otorisasi#perkenalan", naskah: "/otorisasi#tunggu" };
+const KE_LAIN = { koreksi: "/otorisasi#koreksi", perkenalan: "/otorisasi#perkenalan", naskah: "/otorisasi#tunggu" };
 const IK_ANTRE = { koreksi: "ubah", pendaftar: "daftar", perkenalan: "sambung", naskah: "perisai", klub: "petir", portal: "gedung", ajuan_wilayah: "wilayah" };
 const KELAS_TENGGAT = { kritis: "jm-pil-bad", dekat: "jm-pil-warn", ada: "jm-pil-ok" };
 
@@ -37,7 +37,7 @@ function modul(d, baru, statis) {
   }
   if (d.antrean && Object.keys(d.antrean).length) {
     const ke = adm ? KE_ADMIN : KE_LAIN;
-    m.push(kartu({ ik: "lonceng", judul: t("bp.antre.j"), kelas: "bp-lebar", href: adm ? "/admin" : d.peran === "pengurus" ? "/otorisasi" : "", aksi: t(adm ? "bp.antre.admin" : "bp.antre.otorisasi"),
+    m.push(kartu({ ik: "lonceng", judul: t("bp.antre.j"), kelas: "bp-lebar", href: adm ? "/admin" : ["pengurus", "kurator", "wilayah"].includes(d.peran) ? "/otorisasi" : "", aksi: t(adm ? "bp.antre.admin" : "bp.antre.otorisasi"),
       isiHtml: `<ul class="bp-antre">${Object.entries(d.antrean).map(([k, n]) => { const isi = () => `${ikon(IK_ANTRE[k] || "daftar", 16)}<span>${esc(t("bp.antre." + k))}</span><b${n ? "" : ' class="bp-nol"'}>${esc(angka(n))}</b>`; return `<li>${ke[k] ? `<a href="${esc(ke[k])}">${isi()}</a>` : `<span>${isi()}</span>`}</li>`; }).join("")}</ul>` }));
   }
   if (d.statistik) m.push(kartu({ ik: "analisis", judul: t(d.peran === "wilayah" ? "bp.stat.j_wil" : "bp.stat.j"), href: adm ? "/admin?tab=keanggotaan" : "/otorisasi#keanggotaan", aksi: t("bp.stat.buka"),

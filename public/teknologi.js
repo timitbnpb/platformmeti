@@ -52,7 +52,7 @@ function gambar() {
   $("judul").textContent = t("tk.idx.judul");
   $("jawab").textContent = t("tk.idx.lead");
   const lintas = LINTAS.map(([h, k, i]) => `<a class="jm-tk-pilih-a" href="${h}">${ikon(i, 28)}<span>${esc(t(k))}</span></a>`).join("");
-  $("tkIsi").innerHTML = `<div class="jm-tk-idx">${KARTU.map(kartu).join("")}</div>` + exHtml({ id: "tk-lintas", ikon: "analisis", topik: t("tk.idx.ey"), judulHtml: esc(t("tk.lintas")), subHtml: esc(t("tk.lintas.sub")), isiHtml: `<div class="jm-tk-pilih">${lintas}</div>` });
+  $("tkIsi").innerHTML = `<div class="jm-tk-idx">${KARTU.map(kartu).join("")}</div>` + exHtml({ id: "tk-lintas", ikon: "analisis", topik: t("tk.idx.ey"), judulHtml: esc(t("tk.lintas")), subHtml: esc(t("tk.lintas.sub")), aksiHtml: `<a class="jm-tbl" href="/lembar">${ikon("ringkasan", 16)}<span>${esc(t("bp.lembar"))}</span></a>`, isiHtml: `<div class="jm-tk-pilih">${lintas}</div>` });
 }
 
 await mulaiHalaman();

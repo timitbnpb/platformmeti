@@ -25,6 +25,7 @@ const TAB = [
   ["perkenalan", "apk.tab", "sambung", PERAN_TAB_G4.perkenalan.includes(peran)],
   ["keanggotaan", "kgt.tab", "kartu", PERAN_TAB_G4.keanggotaan.includes(peran)],
   ["macet", "amc.tab", "peringatan", PERAN_TAB_G4.macet.includes(peran)],
+  ["koreksi", "admin.tab.koreksi", "ubah", PERAN_TAB_G4.koreksi.includes(peran)], // antrean koreksi bagi kurator (modul admin_koreksi.js; server: /api/admin/koreksi)
 ].filter((x) => x[3]);
 
 /* Panel bersama /admin: gaya dimuat hanya saat tabnya dibuka (admin.css tidak membebani anggota), isi dipasang di #panel seperti di /admin. */
@@ -32,6 +33,7 @@ const PANEL_ADMIN = {
   perkenalan: async (p) => (await import("/admin_perkenalan.js")).panelPerkenalan(p),
   keanggotaan: async (p) => (await import("/admin_keanggotaan.js")).panelKeanggotaan(p, saya),
   macet: async (p) => (await import("/admin_macet.js")).panelMacet(p),
+  koreksi: async (p) => (await import("/admin_koreksi.js")).panelKoreksi(p),
 };
 const gaya = (href) => document.querySelector(`link[href="${href}"]`) ? null : new Promise((ok) => { const l = Object.assign(document.createElement("link"), { rel: "stylesheet", href }); l.addEventListener("load", ok); l.addEventListener("error", ok); document.head.append(l); });
 

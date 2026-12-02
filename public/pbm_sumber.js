@@ -1,13 +1,15 @@
 /* /panas-bumi, tab Sumber daya dan WKP: potensi vs terpasang (semua versi angka), sebaran 38 provinsi, daftar WKP/PSPE kurasi berlogo pemegang, peta proyek. */
 import { B, t, ex, num, esc, ikon, tx, buktiS, kakiSumber, tabel, kosongTab, daftarCelah, pil, orgLogoSel, proyekPB, tautProvinsi, siapTautan, naikkan, gelap, catatan, bukti } from "/pbm_umum.js";
 import { muatMapLibre } from "/inti/maplibre.js";
+import { pasangAngkaLain } from "/inti/komponen.js";
 
 const ST_URUT = ["beroperasi", "konstruksi", "izin", "rencana", "ditunda", "tidak-diketahui", "dibatalkan"];
 function angka(el) {
   const S = B.pb.sumber_daya, p = S.potensi_mw[0], terp = S.terpasang_mw;
-  const kartu = (ik, judul, nilai, satuan, ket, sid, tb) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="pbm-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
+  /* bs (G45-406): id besaran di registri rekonsiliasi; hanya angka utama (IRENASTAT) yang ditandai */
+  const kartu = (ik, judul, nilai, satuan, ket, sid, tb, bs = "") => `<div class="rg3-kartu"${bs ? ` data-besaran="${esc(bs)}"` : ""}><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="pbm-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
   return [kartu("tek-panas", t("pbm.s.potensi"), num(p.nilai, 0), "MW", tx(p.ket), p.sumber_id, p.tingkat_bukti),
-    ...terp.map((x) => kartu("petir", t("pbm.s.terpasang", { th: x.tahun }), num(x.nilai, x.nilai % 1 ? 2 : 0), "MW", `${num((x.nilai / p.nilai) * 100, 1)}% ${t("pbm.s.dari_potensi")}. ${tx(x.ket)}`, x.sumber_id, x.tingkat_bukti)),
+    ...terp.map((x, i) => kartu("petir", t("pbm.s.terpasang", { th: x.tahun }), num(x.nilai, x.nilai % 1 ? 2 : 0), "MW", `${num((x.nilai / p.nilai) * 100, 1)}% ${t("pbm.s.dari_potensi")}. ${tx(x.ket)}`, x.sumber_id, x.tingkat_bukti, i === 0 ? `kapasitas-panas-bumi-${x.tahun}` : "")),
     kartu("lokasi", t("pbm.s.lokasi"), num(S.lokasi.nilai, 0), t("pbm.u.lokasi"), tx(S.lokasi.ket), S.lokasi.sumber_id, S.lokasi.tingkat_bukti)].join("");
 }
 function tabProv() {
@@ -70,4 +72,5 @@ export function mulai(el) {
   ].join("");
   tabProv(); tabWkp(); gambarPeta(el);
   siapTautan("org", "provinsi").then(() => naikkan(el));
+  pasangAngkaLain(el);
 }

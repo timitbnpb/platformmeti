@@ -135,8 +135,9 @@
 .jm-bb-mini .jm-bb-org{fill:var(--brand2);stroke:var(--paper);stroke-width:.6;pointer-events:none}
 .jm-bb-mini .jm-bb-pro{fill:var(--ink2);opacity:.55;pointer-events:none}
 .jm-bb-leg i.jm-bb-org{background:var(--brand2)}.jm-bb-leg i.jm-bb-pro{background:var(--ink2);opacity:.55}
-.jm-bb-bov{display:flex;gap:12px;margin-top:12px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:4px}
-.jm-bb-ov{flex:0 0 250px;scroll-snap-align:start;display:grid;gap:6px;align-content:start;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(8px);color:var(--ink);text-decoration:none;min-width:0}
+/* di bawah 1100px: kisi yang melipat (2 kolom di ponsel, 4 di tablet), bukan baris gulir samping yang memotong kartu di tepi */
+.jm-bb-bov{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin-top:12px}
+.jm-bb-ov{overflow-wrap:anywhere;display:grid;gap:6px;align-content:start;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:color-mix(in srgb,var(--card) 92%,transparent);backdrop-filter:blur(8px);color:var(--ink);text-decoration:none;min-width:0}
 .jm-bb-ov:hover{border-color:var(--accent)}
 .jm-bb-ov:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
 .jm-bb-ov-h{display:flex;align-items:center;gap:8px;min-width:0}

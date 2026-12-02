@@ -46,7 +46,9 @@ const RANTAI = ['manufaktur-modul', 'epc', 'pengembang-ipp', 'operator', 'pembia
 export async function bangunSql({ sandi, kini = new Date().toISOString().slice(0, 10) }) {
   const L = [];
   const h = await hashSandi(sandi);
-  L.push(`INSERT OR IGNORE INTO akun (surel,nama,peran,status,garam,sandi,iterasi,bahasa) VALUES ('super.contoh@example.org','Super Lokal (contoh)','super','aktif',${q(h.garam)},${q(h.sandi)},${h.iterasi},'id');`);
+  // super + dua peran staf di luar /admin (pengurus, kurator): dipakai uji peramban menu akun dan tab /otorisasi
+  for (const [peran, nama] of [['super', 'Super'], ['pengurus', 'Pengurus'], ['kurator', 'Kurator']])
+    L.push(`INSERT OR IGNORE INTO akun (surel,nama,peran,status,garam,sandi,iterasi,bahasa) VALUES ('${peran}.contoh@example.org','${nama} Lokal (contoh)','${peran}','aktif',${q(h.garam)},${q(h.sandi)},${h.iterasi},'id');`);
   for (let i = 1; i <= 30; i++) {
     const n = String(i).padStart(2, '0'), url = `https://example.org/contoh/${n}`;
     const sek = SEKTOR[(i - 1) % SEKTOR.length], prov = PROV[(i - 1) % PROV.length], kat = KAT[(i - 1) % KAT.length];

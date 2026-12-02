@@ -139,6 +139,38 @@ test("10. /admin ditolak 403 untuk peran anggota (dan terbuka untuk super)", asy
   await ctx.close();
 });
 
+test("11. pengurus: menu akun menaut ke /otorisasi, bukan /admin, dan memuat Ulangi tur", async ({ page }) => {
+  await masukApi(page, "pengurus.contoh@example.org");
+  expect((await page.request.get("/admin", { maxRedirects: 0 })).status(), "server menolak /admin bagi pengurus").toBe(403);
+  await page.goto("/direktori");
+  await page.locator("#akunBtn").click();
+  const menu = page.locator("#akunMenu");
+  await expect(menu.locator("#am-kerja")).toBeVisible();
+  await expect(menu.locator("#am-kerja")).toHaveAttribute("href", "/otorisasi");
+  await expect(menu.locator('a[href="/admin"]'), "tautan /admin tidak boleh ada bagi pengurus").toHaveCount(0);
+  await expect(menu.locator("#am-tur")).toBeVisible();
+});
+
+test("12. kurator: tab Koreksi ada di /otorisasi dan memuat antrean dari server", async ({ page }) => {
+  await masukApi(page, "kurator.contoh@example.org");
+  const jawab = page.waitForResponse((r) => r.url().includes("/api/admin/koreksi?status=baru"));
+  await page.goto("/otorisasi#koreksi");
+  const tab = page.locator("#tab-koreksi");
+  await expect(tab).toBeVisible();
+  await expect(tab).toHaveAttribute("aria-selected", "true");
+  expect((await jawab).status(), "server mengizinkan kurator membaca antrean koreksi").toBe(200);
+  await expect(page.locator("#otPanel #kStatus")).toBeVisible();
+  await expect(page.locator("#otPanel #kDaftar .jm-hantu")).toHaveCount(0); // hantu diganti tabel atau keadaan kosong
+  // pasangan tolak: anggota tidak mendapat tab itu
+  const ctx = await page.context().browser().newContext({ baseURL: process.env.E2E_DASAR });
+  const p2 = await ctx.newPage();
+  await masukApi(p2, ANGGOTA);
+  await p2.goto("/otorisasi");
+  await expect(p2.locator("#tab-sah")).toBeVisible();
+  await expect(p2.locator("#tab-koreksi")).toHaveCount(0);
+  await ctx.close();
+});
+
 test("INP kasar: klik tab dan paginasi memberi respons terlihat < 200 ms", async ({ page }) => {
   await masukApi(page, ANGGOTA);
   await page.goto("/direktori");

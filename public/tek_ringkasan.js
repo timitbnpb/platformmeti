@@ -230,6 +230,8 @@ function sBerita(D) {
 }
 
 /* tautan lanjut ke halaman lain yang membahas teknologi ini (rantai global, model keuangan, panduan, energi baru, sejarah) */
+/* teknologi yang punya lembar fakta di /data/lembar_fakta.json (ref = kode teknologi) */
+const LEMBAR = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah"];
 const RANTAI_TAB = { surya: "surya", bayu: "bayu", hidro: "hidro", "panas-bumi": "panas-bumi", hidrogen: "hidrogen", bioenergi: "biomassa", "biomassa-sampah": "wte" };
 function sTelusur() {
   const tautan = [
@@ -239,7 +241,7 @@ function sTelusur() {
     ["energi-baru", "/transisi-pltu?tab=enb", "tk.tl.baru"],
     ["linimasa", "/sejarah", "tk.tl.sejarah"],
   ].filter(Boolean);
-  return exHtml({ id: "tk-telusur", ikon: "tautan", topik: t("tk.tl.ey"), judulHtml: esc(t("tk.tl.j", { nama: nm(KODE) })), isiHtml: `<ul class="jm-tk-telusur">${tautan.map(([ik, href, k]) => `<li>${ikon(ik, 18)}<a href="${esc(href)}">${esc(t(k))}</a></li>`).join("")}</ul>` });
+  return exHtml({ id: "tk-telusur", ikon: "tautan", topik: t("tk.tl.ey"), judulHtml: esc(t("tk.tl.j", { nama: nm(KODE) })), aksiHtml: LEMBAR.includes(KODE) ? `<a class="jm-tbl" href="/lembar?j=${encodeURIComponent(KODE)}">${ikon("ringkasan", 16)}<span>${esc(t("bp.lembar"))}</span></a>` : "", isiHtml: `<ul class="jm-tk-telusur">${tautan.map(([ik, href, k]) => `<li>${ikon(ik, 18)}<a href="${esc(href)}">${esc(t(k))}</a></li>`).join("")}</ul>` });
 }
 
 function sCara(D) {

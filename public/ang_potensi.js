@@ -2,16 +2,18 @@
    Global Wind Atlas per provinsi, dihitung dari 514 titik kabupaten/kota) dan daftar kabupaten/kota. Dibaca runtime; modul ini tidak menyalin angka. */
 import { B, muat, t, ex, num, esc, ikon, tx, buktiS, kakiSumber, tabel, batangSvg, tipHtml, kosongTab, daftarCelah, catatan, bukti, proyekBayu, tautProvinsi, siapTautan, naikkan } from "/ang_umum.js";
 import { nanti } from "/inti/umum.js";
+import { pasangAngkaLain } from "/inti/komponen.js";
 
-function kartu(ik, judul, nilai, satuan, ket, sid, tb) {
-  return `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="ang-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
+/* bs (G45-406): id besaran di registri rekonsiliasi (kapasitas-<taksonomi>-<tahun>); tautan "ada angka lain" hanya muncul bila besarannya terdaftar dengan dua sumber atau lebih */
+function kartu(ik, judul, nilai, satuan, ket, sid, tb, bs = "") {
+  return `<div class="rg3-kartu"${bs ? ` data-besaran="${esc(bs)}"` : ""}><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="ang-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
 }
 function angka() {
   const P = B.ang.potensi, d = P.darat_gw, l = P.lepas_gw, w = P.lepas_wb_gw, terp = P.terpasang_mw[0];
   return [kartu("angin", t("ang.p.darat"), num(d.nilai, 1), "GW", tx(d.ket), d.sumber_id, d.tingkat_bukti),
     kartu("kapal", t("ang.p.lepas"), num(l.nilai, 1), "GW", tx(l.ket), l.sumber_id, l.tingkat_bukti),
     kartu("globe", t("ang.p.lepas_wb"), num(w.nilai, 0), "GW", tx(w.ket), w.sumber_id, w.tingkat_bukti),
-    kartu("petir", t("ang.p.terpasang", { th: terp.tahun }), num(terp.nilai, 1), "MW", t("ang.p.dari_darat", { pc: num((terp.nilai / (d.nilai * 1000)) * 100, 2) }) + " " + tx(terp.ket), terp.sumber_id, terp.tingkat_bukti)].join("");
+    kartu("petir", t("ang.p.terpasang", { th: terp.tahun }), num(terp.nilai, 1), "MW", t("ang.p.dari_darat", { pc: num((terp.nilai / (d.nilai * 1000)) * 100, 2) }) + " " + tx(terp.ket), terp.sumber_id, terp.tingkat_bukti, `kapasitas-bayu-${terp.tahun}`)].join("");
 }
 function grafikTarget() {
   const el = document.getElementById("ang-p-tg"); if (!el) return;
@@ -78,4 +80,5 @@ export async function mulai(el) {
   ].join("");
   nanti(() => { grafikTarget(); if (adaAtlas) { grafikProv(); tabProv(); tabKab(); } });
   siapTautan("provinsi").then(() => naikkan(el));
+  pasangAngkaLain(el);
 }

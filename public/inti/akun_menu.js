@@ -11,10 +11,12 @@ const inisial = (nama) => ([...String(nama || "").trim().split(/\s+/).slice(0, 2
 const fotoDicoba = () => { try { return sessionStorage.getItem(KUNCI_FOTO) !== "0"; } catch { return true; } };
 const avatarIsi = (nama, foto) => `<span class="jm-ini" aria-hidden="true">${esc(inisial(nama))}</span>${foto ? `<img src="/api/profil/saya/foto${typeof foto === "string" ? "?v=" + esc(foto) : ""}" alt="" width="44" height="44" hidden>` : ""}`;
 const butir = (aksi, ik, kunci, ekstra = "") => `<button type="button" role="menuitem" data-am="${aksi}" id="am-${aksi}">${ik}<span data-i18n="${kunci}">${esc(t(kunci))}</span>${ekstra}</button>`;
-const taut = (href, ik, kunci) => `<a role="menuitem" href="${href}">${ik}<span data-i18n="${kunci}">${esc(t(kunci))}</span></a>`;
+const taut = (href, ik, kunci, id = "") => `<a role="menuitem" href="${href}"${id ? ` id="${id}"` : ""}>${ik}<span data-i18n="${kunci}">${esc(t(kunci))}</span></a>`;
 
-/** Gantikan tombol keluar: avatar + menu. Tombol Keluar memakai id "keluar" (ditangani pasangPenangan di kepala.js). */
+/** Gantikan tombol keluar: avatar + menu. Tombol Keluar memakai id "keluar" (ditangani pasangPenangan di kepala.js).
+    Ruang kerja per peran (#am-kerja): /admin hanya admin dan super; pengurus, kurator, dan wilayah bekerja di /otorisasi (server menolak /admin bagi mereka). */
 export function akunMenuHtml(saya) {
+  const adm = saya.peran === "admin" || saya.peran === "super", staf = ["pengurus", "kurator", "wilayah"].includes(saya.peran);
   return `<div class="jm-akunwrap"><button type="button" class="iconbtn jm-bulat jm-avatar" id="akunBtn" aria-haspopup="menu" aria-expanded="false" aria-controls="akunMenu" data-i18n-attr="aria-label:am.akun;title:am.akun" aria-label="${esc(t("am.akun"))}" title="${esc(t("am.akun"))}">${avatarIsi(saya.nama, fotoDicoba())}</button>
     <div class="jm-akunmenu" id="akunMenu" role="menu" hidden data-i18n-attr="aria-label:am.akun" aria-label="${esc(t("am.akun"))}">
       <div class="jm-akun-ident"><span class="jm-avatar">${avatarIsi(saya.nama, fotoDicoba())}</span><span><b>${esc(saya.nama)}</b><small data-i18n="peran.${esc(saya.peran)}">${esc(t("peran." + saya.peran))}</small></span></div>
@@ -23,12 +25,13 @@ export function akunMenuHtml(saya) {
       ${taut("/kta", ikon("kartu", 20), "am.kta")}
       <a role="menuitem" href="/diikuti" id="am-diikuti">${ikon("lonceng", 20)}<span data-i18n="am.diikuti">${esc(t("am.diikuti"))}</span></a>
       ${taut("/portal", ikon("direktori", 20), "am.portal")}
-      ${taut("/otorisasi", ikon("lencana", 20), "am.otorisasi")}
+      ${taut("/otorisasi", ikon("lencana", 20), "am.otorisasi", staf ? "am-kerja" : "")}
       ${butir("pesan", IK_PESAN, "am.pesan", '<span class="jm-am-lencana" id="amBelum" hidden></span>')}
       ${taut("/langganan", ikon("surel", 20), "am.langganan")}
       ${butir("surel", ikon("lencana", 20), "am.surel")}
-      ${saya.peran === "admin" || saya.peran === "super" || saya.peran === "pengurus" ? taut("/admin", ikon("perisai", 20), "nav.admin") : ""}
+      ${adm ? taut("/admin", ikon("perisai", 20), "nav.admin", "am-kerja") : ""}
       ${taut("/ganti-sandi", ikon("kunci", 20), "am.sandi")}
+      ${butir("tur", ikon("tanya", 20), "tur.ulang")}
       <button type="button" role="menuitem" data-am="pasang" id="am-pasang" hidden>${ikon("tambah", 20)}<span data-i18n="am.pasang">${esc(t("am.pasang"))}</span></button>
       <div class="jm-am-lihat" id="amLihat" role="group" aria-labelledby="amLihatJ" hidden>
         <div class="jm-am-lihat-h"><span id="amLihatJ" data-i18n="am.lihat">${esc(t("am.lihat"))}</span><button type="button" role="menuitem" data-am="lupa" data-i18n="am.lihat_hapus">${esc(t("am.lihat_hapus"))}</button></div>
@@ -102,6 +105,7 @@ export function pasangAkunMenu(kepala, saya) {
     if (b.dataset.am === "pasang") buka(false);   // pemasangan ditangani inti/pwa.js
     else if (b.dataset.am === "pesan") { buka(false); document.getElementById("psFab")?.click(); }
     else if (b.dataset.am === "lupa") { hapusLihat(); gambarLihat(); menu.querySelector('[role="menuitem"]')?.focus(); }
+    else if (b.dataset.am === "tur") { buka(false); import("/inti/tur.js").then((m) => m.bukaTur({ ulang: true })).catch(() => {}); }
     else if (b.dataset.am === "surel") { buka(false); import("/inti/surel_minta.js").then((m) => m.bukaMintaSurel()); }
     else if (b.dataset.am === "bahasa") { const baru = { id: "zh", zh: "en", en: "id" }[bahasa()]; /* urutan tombol: Indonesia, Mandarin, Inggris */ buka(false); nanti(() => gantiBahasa(baru, { masuk: true })); }
   });
