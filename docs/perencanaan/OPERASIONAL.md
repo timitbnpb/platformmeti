@@ -48,3 +48,7 @@ Urutan wajib bila rilis memuat berkas baru di `migrations/`:
 3. Dugaan kebocoran rahasia: cabut dan ganti token di dasbor Cloudflare lebih dulu, baru selidiki. Cabut sesi dengan mengganti rahasia penanda sesi bila akun terdampak.
 4. Data pribadi terdampak: ikuti `docs/perencanaan/KEAMANAN-PRIVASI.md` untuk pemberitahuan.
 5. Sesudahnya: tulis kronologi singkat dan satu uji yang akan menangkap kasus serupa.
+
+## (f) Akun tidak pernah dihapus
+
+Akun dinonaktifkan (`status = 'nonaktif'`), bukan dihapus. Belasan tabel keputusan (koreksi, koreksi_usul, klaim, kiriman, jejaring, lencana, perkenalan, dan lainnya) memasang `ON DELETE SET NULL` pada kolom pemutus sekaligus CHECK yang mewajibkan kolom itu terisi setelah diputus. Menghapus akun yang pernah memutus sesuatu akan GAGAL di D1. Tidak ada rute di `src/` yang menghapus akun (diperiksa 2 Des 2026). Bila kelak perlu penghapusan akun (misalnya permintaan hapus data pribadi UU PDP), siapkan dulu migrasi bangun ulang per tabel yang melonggarkan CHECK ke `diputus_pada IS NOT NULL`, lalu uji jalur naik, baru buka rutenya.
