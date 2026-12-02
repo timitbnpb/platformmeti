@@ -1,0 +1,25 @@
+/* Perkenalan (G45-206, G45-207): dialog minta perkenalan, kartu di /saya, antrean di /admin. Hanya token tema. */
+dialog.pkn-dlg{width:min(520px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;overscroll-behavior:contain}
+dialog.pkn-dlg::backdrop{overflow:hidden;overscroll-behavior:contain}
+.pkn-dlg h2{margin:0;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head);overflow-wrap:anywhere}
+.pkn-dlg .jm-bantu{margin:0;line-height:var(--lh-isi)}
+.pkn-dlg textarea.jm-isian{padding-block:10px;line-height:var(--lh-isi);resize:vertical}
+.pkn-dlg textarea[aria-invalid="true"]{border-color:var(--bad)}
+.pkn-hitung{justify-self:end;font-variant-numeric:tabular-nums}
+.pkn-catat,.pkn-kuota{display:flex;gap:8px;align-items:flex-start;margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi)}
+.pkn-catat .jm-ik,.pkn-kuota .jm-ik{flex:none;margin-top:2px;color:var(--accent)}
+.pkn-kuota{margin-bottom:16px}
+.sy-pkn{margin-top:24px}
+.pkn-seg{display:flex;flex-wrap:wrap;gap:8px}
+.pkn-seg>button{min-height:var(--target);padding:0 16px}
+.pkn-seg>button b{font-variant-numeric:tabular-nums}
+#pknPesanSaya:not(:empty),#apkPesan:not(:empty),#amcPesan:not(:empty),#pOrgPesan:not(:empty){margin-bottom:16px}
+.pkn-pesan{display:block;min-width:min(320px,60vw);max-width:60ch;white-space:pre-line;overflow-wrap:anywhere;line-height:var(--lh-isi)}
+.pkn-nama{overflow-wrap:anywhere;font-weight:600}
+.pkn-alasan{display:block;margin-top:6px;color:var(--ink2);overflow-wrap:anywhere}
+#pknDaftar .jm-tabel td small,#apkDaftar .jm-tabel td small{display:block;margin-top:6px;color:var(--ink2);overflow-wrap:anywhere}
+.pkn-pilihan{display:grid;gap:6px;margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.pkn-saklar{display:inline-flex;align-items:center;gap:10px;min-height:var(--target);font-weight:600;color:var(--ink);cursor:pointer}
+.pkn-saklar input{width:18px;height:18px;flex:none;accent-color:var(--accent)}
+.pkn-saklar input:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.pkn-pilihan .jm-bantu{margin:0;max-width:78ch;line-height:var(--lh-isi)}

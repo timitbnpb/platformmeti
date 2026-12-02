@@ -19,6 +19,7 @@ const TAB = [
   ["tunggu", "ot.tab.tunggu", "perisai", PUTUS.includes(peran)],
   ["sah", "ot.tab.sah", "centang", true],
   ["riwayat", "ot.tab.riwayat", "jejak", STAF.includes(peran)],
+  ["sikap", "sks.tab", "bendera", STAF.includes(peran)], // G45-706: pengelolaan sikap resmi (admin_sikap.js)
 ].filter((x) => x[3]);
 
 const S = { tab: "", daftar: {}, cari: "", jenis: "", pilih: null, form: null, antrean: 0, ctl: null };
@@ -63,6 +64,7 @@ async function buka(tab) {
   rangka();
   const p = akar.querySelector("#otPanel");
   p.innerHTML = hantuHtml(4);
+  if (tab === "sikap") { const { panelSikap } = await import("/admin_sikap.js"); if (S.tab === "sikap") panelSikap(p, saya); return; }
   try { S.daftar[tab] = await muat(tab); } catch (e) { if (e.name === "AbortError") return; p.innerHTML = galatHtml(e.kode || "umum"); return; }
   nanti(() => { isiPanel(); muatAntrean(); });
 }

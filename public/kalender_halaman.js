@@ -12,5 +12,6 @@ tabHalaman("tabHal", {
     { k: "kalender", ikon: "kalender", teks: "kal.tab.kalender", panel: "kal", muat: () => (kal ??= import("/kalender.js").then((m) => m.pasang(saya))), cocok: (h) => h === "#kalender" || h.startsWith("#acara-") || h === "" },
     { k: "daftar", ikon: "kalender-bintang", teks: "kal.tab.daftar", panel: "panelEvent", muat: event("depan") },
     { k: "arsip", ikon: "jejak", teks: "kal.tab.arsip", panel: "panelEvent", muat: event("lalu") },
+    { k: "konsultasi", ikon: "palu", teks: "kal.tab.konsultasi", panel: "panelKons", muat: () => import("/kalender_konsultasi.js").then((m) => m.pasang()) },
   ],
 });

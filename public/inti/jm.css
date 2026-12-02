@@ -913,3 +913,12 @@ html body .jm-kh-ubin:not(.pf-kepala-sisi *,.rm *,.jm-kh-tab *,.jm-tp-ubin)>.jm-
 /* Pembungkus gulir menjadi blok penampung: teks khusus pembaca layar (.sr, position:absolute) di dalam sel tabel yang lebar
    tidak lagi lolos dari pemotongan dan memperlebar halaman (ditemukan di /daftar pada lebar tablet). */
 .jm-gulir{position:relative}
+
+/* tanda "ada angka lain" (G45-406): tautan kecil di kartu angka yang besarannya terdaftar */
+.jm-angka-lain{display:inline-flex;align-items:center;gap:6px;margin-top:6px;font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--accent);text-decoration:none}
+.jm-angka-lain:hover{color:var(--head)}
+.jm-angka-lain:focus-visible{outline:2px solid var(--fokus);outline-offset:2px;border-radius:var(--r-sm)}
+.jm-pil-mati{background:var(--surface);color:var(--ink2)}
+.jm-tabel td>.jm-pil,.jm-tabel td>.jm-sel-aksi,.jm-tabel td>.jm-tbl{justify-self:start}
+/* Gelombang 4: sel tabel bertumpuk yang berisi lebih dari satu anak (nama + keterangan, pil + catatan) tetap di kolom isi, tidak jatuh ke kolom label */
+@media (max-width:767px){:is(#tim,#syPerkenalan,.kk,.mc,.mc-adm,.rkn-isi,#apkDaftar,#askDaftar,#kgtIsi,#pOrg) .jm-tabel td>*{grid-column:2;min-width:0}:is(#tim,#syPerkenalan,.kk,.mc,.mc-adm,.rkn-isi,#apkDaftar,#askDaftar,#kgtIsi,#pOrg) .jm-tabel td .jm-pil{white-space:normal;padding-block:4px;line-height:var(--lh-rapat)}}

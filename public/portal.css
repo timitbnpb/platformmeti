@@ -56,3 +56,26 @@
 .pt-in>.jm-ik{z-index:1}
 /* Kartu portal berisi formulir dan tabel: lebar minimum 340px supaya di tablet tidak terjepit jadi tiga kolom 246px (sapu tablet 15 Nov 2026). */
 .jm-hal-pf[data-halaman="portal"] #isi.jm-kisi{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+/* Kartu Tim (G45-106): ringkasan organisasi + kursi, daftar tim, undangan. Jarak antarblok 16px supaya tidak dempet. */
+#timPortal{margin-top:24px}
+.tm-org{max-width:420px;margin-bottom:16px}
+.tm-ringkas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-bottom:16px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.tm-siapa{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;min-width:0;flex:1 1 260px}
+.tm-nama{display:inline-flex;align-items:center;gap:8px;min-width:0;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head);text-decoration:none;overflow-wrap:anywhere}
+.tm-nama:hover{color:var(--accent)}
+.tm-nama .jm-ik{flex:none;color:var(--accent)}
+.tm-kursi{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0;color:var(--ink2);font-variant-numeric:tabular-nums}
+.tm-kursi .jm-ik{flex:none}
+.tm-ringkas>.jm-tbl{flex:none;margin-left:auto}
+.tm-catat{display:flex;gap:8px;align-items:flex-start;margin:0 0 16px;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi)}
+.tm-catat .jm-ik{flex:none;margin-top:2px}
+.tm-sub{margin:24px 0 12px;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head)}
+.tm-orang{overflow-wrap:anywhere}
+.tm-peran{width:auto;min-width:140px}
+#tmPesan:not(:empty){margin-bottom:16px}
+#tmDlg{width:min(480px,calc(100vw - 32px))}
+#tmDlg h2{margin:0;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head);overflow-wrap:anywhere}
+#tmDlg .jm-bantu{margin:0;line-height:var(--lh-isi)}
+.tm-status{min-height:1.4em}
+@media (max-width:600px){.tm-ringkas>.jm-tbl{margin-left:0;width:100%;justify-content:center}}
+#tmDaftar .jm-sel-aksi{gap:8px 16px;align-items:center}

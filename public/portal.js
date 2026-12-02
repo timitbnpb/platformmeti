@@ -128,6 +128,9 @@ try {
 } catch (e) {
   akar.innerHTML = pesanHtml("galat", galatTeks(e.kode || "umum"));
 }
+/* Tim organisasi (G45-106): kartu sendiri, tidak ikut digambar ulang bersama #isi. */
+document.getElementById("isi").insertAdjacentHTML("afterend", '<div id="timPortal" class="jm-hal-pf"></div>');
+import("/portal_tim.js").then((m) => m.pasangTim(document.getElementById("timPortal"), { namaOrg }));
 /* Program mentor (F65-211): kartu sendiri di bawah portal, tidak ikut digambar ulang bersama #isi. */
 document.getElementById("isi").insertAdjacentHTML("afterend", '<div id="mentorPortal" class="jm-hal-pf"></div>');
 pasangMentor(document.getElementById("mentorPortal"));

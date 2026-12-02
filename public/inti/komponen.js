@@ -368,3 +368,18 @@ if (typeof document !== "undefined" && !window.__jmSemua) {
     g.querySelector(".jm-pag").outerHTML = paginasiHtml({ hal, total: +g.dataset.jmTotal, per: TERKAIT_TAMPIL });
   });
 }
+
+/* Tanda "ada angka lain" (G45-406): kartu angka yang menandai dirinya dengan data-besaran="<id besaran di /data/rekonsiliasi.json>"
+   mendapat satu tautan kecil ke /rekonsiliasi#<id>, hanya bila besaran itu terdaftar dengan dua sumber atau lebih. Kartu tanpa atribut tidak disentuh.
+   Potret dimuat sekali dan malas (hanya bila ada kartu bertanda); gagal muat = diam, kartu tetap utuh. */
+let potretRekon = null;
+export async function pasangAngkaLain(akar = document) {
+  const kartu = [...akar.querySelectorAll("[data-besaran]:not([data-besaran-siap])")];
+  if (!kartu.length) return;
+  potretRekon ??= fetch("/data/rekonsiliasi.json").then((r) => (r.ok ? r.json() : null)).then((d) => new Set((d?.besaran || []).filter((b) => (b.sumber || []).length >= 2).map((b) => b.id))).catch(() => new Set());
+  const ada = await potretRekon;
+  for (const k of kartu) {
+    k.dataset.besaranSiap = "1";
+    if (ada.has(k.dataset.besaran)) k.insertAdjacentHTML("beforeend", `<a class="jm-angka-lain" href="/rekonsiliasi#${encodeURIComponent(k.dataset.besaran)}">${ikon("banding", 14)}<span>${esc(t("rkn.angka_lain"))}</span></a>`);
+  }
+}

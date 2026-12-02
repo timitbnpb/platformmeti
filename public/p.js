@@ -90,6 +90,8 @@ async function mulai() {
     + `</div>`;
   akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", `<p class="pf-koreksi">${tombolKoreksi({ entitas: "proyek", id, nama: r.nama })} ${tombolIkuti({ jenis: "proyek", id, nama: r.nama })}</p>`);
   akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", diperbaruiHtml({ jenis: "proyek", id, nama: r.nama, tgl: dibangun }));
+  /* pil "diduga macet" (G45-508): menyusul, tidak menahan render profil */
+  import("/macet.js").then((m) => m.pilMacetProfil(id)).then((h) => { if (h) akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", h); }).catch(() => {});
   pasangRiwayat(akar);
   pk.pasang(akar);
   // kiriman yang ditinjau admin: foto tonggak dan kebutuhan dana proyek ini (F65-206, F65-208)

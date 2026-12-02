@@ -1,9 +1,11 @@
 /* /admin tab Portal: antrean kurasi klaim organisasi, ajuan lembaga, ajuan METI Wilayah (satu antrean, /api/admin/portal) + tautan akun ke provinsi (/api/admin/wilayah-akun).
    Tolak wajib catatan. Nilai di-escape. */
-import { t, tanggal, tanggalDariUnix } from "/i18n.js";
+import { t, angka, tanggal, tanggalDariUnix } from "/i18n.js";
 import { esc, api, nanti, hantuHtml, kosongHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
-import { kepalaTab, ubinKepala, keadaan, aman } from "/admin_umum.js";
+import { kepalaTab, ubinKepala, keadaan, aman, data } from "/admin_umum.js";
+import { pasangTabel } from "/admin_tabel.js";
+import { KATEGORI_ORG } from "/inti/org_peran.js";
 import { namaProvinsi } from "/profil_tampil.js";
 
 const TIPE = ["ajuan", "klaim", "wilayah", "orang"], STATUS = ["baru", "setuju", "tolak"];
@@ -25,9 +27,18 @@ export function panelPortal(panel) {
       <select data-ikon="status" class="jm-pilih" id="pStatus" aria-label="${esc(t("kor.f.status"))}">${opsi(STATUS, S.status, "kor.s.")}</select></div>
     <div id="pDaftar" aria-live="polite"></div><div class="jm-hal" id="pHal"></div>
     <section class="jm-ex" id="pWil"><header class="jm-ex-hd"><div class="jm-ex-teks"><h3 class="jm-ex-j">${esc(t("ap.wil"))}</h3><p class="jm-ex-sub">${esc(t("ap.wil_sub"))}</p></div></header><div class="jm-ex-bd" id="pWilIsi"></div></section>
+    <section class="jm-ex" id="pOrg"><header class="jm-ex-hd"><div class="jm-ex-teks"><h3 class="jm-ex-j">${esc(t("ao.j"))}</h3><p class="jm-ex-sub">${esc(t("ao.sub"))}</p></div></header><div class="jm-ex-bd"><div id="pOrgPesan" aria-live="polite"></div><div id="pOrgIsi"></div></div></section>
     <dialog class="jm-dlg" id="pTinjau" aria-labelledby="pTinjauJ"></dialog>`;
   const $ = (i) => panel.querySelector("#" + i), dlg = $("pTinjau");
-  panel.addEventListener("change", (e) => {
+  const katOpsiHtml = (aktif) => `<option value="">${esc(t("ao.kat.kosong"))}</option>` + KATEGORI_ORG.map((k) => `<option value="${esc(k)}"${k === aktif ? " selected" : ""}>${esc(t("ao.kat." + k))}</option>`).join("");
+  const aturKategori = (oid, kategori) => api(`/api/admin/org/${encodeURIComponent(oid)}/atur`, { metode: "PUT", badan: { kategori: kategori || null } });
+  panel.addEventListener("change", async (e) => {
+    if (e.target.dataset.kat) {
+      const sel = e.target; sel.disabled = true;
+      try { const r = await aturKategori(sel.dataset.kat, sel.value); $("pOrgPesan").innerHTML = pesanHtml("ok", t("ao.ok", { n: r.kursi })); muatOrg(); }
+      catch (er) { sel.disabled = false; $("pOrgPesan").innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); }
+      return;
+    }
     if (e.target.id === "pTipe") { S.tipe = e.target.value; S.hal = 1; muat(); muatRingkas(); } else if (e.target.id === "pStatus") { S.status = e.target.value; S.hal = 1; muat(); }
   });
   panel.addEventListener("click", async (e) => {
@@ -50,10 +61,29 @@ export function panelPortal(panel) {
     const tbl = e.target.querySelector("button[type=submit]"), catatan = dlg.querySelector("#pCatatan").value.trim();
     if (S.pilih.aksi !== "setuju" && !catatan) { dlg.querySelector("#pPesan").innerHTML = pesanHtml("galat", t("ap.catatan_wajib")); return; }
     tbl.disabled = true;
-    try { await api(`/api/admin/portal/${S.tipe}/${encodeURIComponent(S.pilih.id)}`, { metode: "POST", badan: { aksi: S.pilih.aksi, catatan } }); dlg.close(); muat(); muatRingkas(); }
+    const kat = dlg.querySelector("#pKat")?.value, oid = S.baris.find((r) => String(r.id) === String(S.pilih.id))?.organisasi_id;
+    try {
+      await api(`/api/admin/portal/${S.tipe}/${encodeURIComponent(S.pilih.id)}`, { metode: "POST", badan: { aksi: S.pilih.aksi, catatan } });
+      if (kat && oid) await aturKategori(oid, kat).catch(() => { $("pOrgPesan").innerHTML = pesanHtml("galat", t("ao.gagal_setuju")); });
+      dlg.close(); muat(); muatRingkas(); muatOrg();
+    }
     catch (er) { tbl.disabled = false; dlg.querySelector("#pPesan").innerHTML = pesanHtml("galat", er.status === 409 ? t("kor.sudah_diputus") : er.status === 403 ? t("ap.diri_sendiri") : galatTeks(er.kode || "umum")); }
   });
-  muat(); muatWil(); muatRingkas();
+  muat(); muatWil(); muatRingkas(); muatOrg();
+  /* Kategori organisasi (G45-107): kategori menentukan kursi tim (LAPORAN-BACKEND seri 65). */
+  async function muatOrg() {
+    const el = $("pOrgIsi"); if (!el) return;
+    try {
+      const [d, org] = await Promise.all([api("/api/admin/org"), data("organisasi").catch(() => ({ baris: [] }))]);
+      const nama = new Map(org.baris.map((o) => [o.id, o.nama]));
+      const wadah = document.createElement("div"); el.replaceChildren(wadah);
+      pasangTabel(wadah, { baris: d.organisasi || [], per: 10, kosong: "ao.kosong", satuan: "jm.pag.u.lembaga", kolom: [
+        { k: "organisasi_id", judul: t("pt.c.org"), nilai: (r) => nama.get(r.organisasi_id) || r.organisasi_id, tampil: (r) => `<a href="/o/${encodeURIComponent(r.organisasi_id)}">${esc(nama.get(r.organisasi_id) || r.organisasi_id)}</a>` },
+        { k: "kategori", judul: t("ao.k.kategori"), urut: false, tampil: (r) => `<label class="sr" for="pKat-${esc(r.organisasi_id)}">${esc(t("ao.k.kategori"))}</label><select class="jm-pilih" id="pKat-${esc(r.organisasi_id)}" data-kat="${esc(r.organisasi_id)}" data-ikon="tag">${katOpsiHtml(r.kategori)}</select>` },
+        { k: "kursi", judul: t("ao.k.kursi"), num: true, tampil: (r) => esc(angka(r.kursi)) },
+        { k: "aktif", judul: t("ao.k.aktif"), num: true, tampil: (r) => esc(angka(r.aktif)) }] });
+    } catch (e) { el.innerHTML = keadaan(e.kode || "umum"); }
+  }
   /* ubin kepala: jumlah per status untuk jenis yang sedang dibuka */
   async function muatRingkas() {
     const n = await Promise.all(STATUS.map((x) => api(`/api/admin/portal?tipe=${S.tipe}&status=${x}&hal=1`).then((d) => d.total ?? (d.baris || []).length).catch(() => 0)));
@@ -63,6 +93,7 @@ export function panelPortal(panel) {
   function tinjau(aksi, id) {
     S.pilih = { aksi, id };
     dlg.innerHTML = `<form class="jm-form"><h2 id="pTinjauJ">${esc(t(KUNCI_AKSI[aksi]))}</h2><p class="jm-bantu">${esc(t("kor.konfirm"))}</p>
+      ${S.tipe === "klaim" && aksi === "setuju" ? `<div class="jm-medan"><label for="pKat">${esc(t("ao.k.kategori"))}</label><select class="jm-pilih" id="pKat" data-ikon="tag" aria-describedby="pKatB">${katOpsiHtml("")}</select><small class="jm-bantu" id="pKatB">${esc(t("ao.bantu"))}</small></div>` : ""}
       <div class="jm-medan"><label for="pCatatan">${esc(t("kor.catatan"))}</label><textarea class="jm-isian" id="pCatatan" rows="3" maxlength="500"></textarea></div><div id="pPesan"></div>
       <div class="jm-aksi"><button type="submit" class="jm-tbl ${aksi === "setuju" ? "jm-tbl-utama" : "jm-tbl-bahaya"}">${esc(t(KUNCI_AKSI[aksi]))}</button><button type="button" class="jm-tbl" data-aksi="batal">${esc(t("jm.batal"))}</button></div></form>`;
     dlg.showModal();

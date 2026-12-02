@@ -1,0 +1,43 @@
+/* /sikap (G45-705) dan tab Sikap di /otorisasi (G45-706). Hanya token tema; jarak antarkartu 16px, antarblok --gap. */
+.skp-isi{display:grid;gap:var(--gap);min-width:0}
+.skp-saring{margin-bottom:12px}
+.skp-saklar{display:inline-flex;align-items:center;gap:10px;min-height:var(--target);margin-bottom:16px;color:var(--ink);cursor:pointer}
+.skp-saklar input{width:18px;height:18px;accent-color:var(--accent)}
+.skp-saklar input:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.skp-daftar{display:grid;gap:16px;margin-bottom:16px}
+.skp-kartu{display:grid;gap:14px;min-width:0;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);scroll-margin-top:88px}
+.skp-kartu.skp-sorot{border-color:var(--accent);box-shadow:inset 3px 0 0 var(--accent)}
+.skp-kartu>header{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:start}
+.skp-isu{grid-column:1/-1;display:flex;align-items:center;gap:6px;margin:0;color:var(--ink2);font:600 var(--t-kecil)/var(--lh-rapat) var(--font);overflow-wrap:anywhere}
+.skp-isu .jm-ik{flex:none;color:var(--accent)}
+.skp-kartu h3{margin:0;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head);overflow-wrap:anywhere;text-wrap:balance}
+.skp-pernyataan{margin:0;max-width:78ch;line-height:var(--lh-isi);color:var(--ink);white-space:pre-line;overflow-wrap:anywhere}
+.skp-cabut{display:flex;gap:8px;align-items:flex-start;margin:0;padding:10px 12px;border-radius:var(--r-sm);background:var(--bad-bg);color:var(--ink);line-height:var(--lh-isi);overflow-wrap:anywhere}
+.skp-cabut .jm-ik{flex:none;margin-top:3px;color:var(--bad)}
+.skp-meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px 20px;margin:0;padding-top:14px;border-top:1px solid var(--line)}
+.skp-meta dt{margin-bottom:4px;color:var(--ink2);font-size:var(--t-kecil)}
+.skp-meta dd{margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:6px;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.skp-riwayat>summary{display:inline-flex;align-items:center;gap:8px;min-height:var(--target);color:var(--accent);font:600 var(--t-tombol)/1 var(--font);cursor:pointer;list-style:none}
+.skp-riwayat>summary::-webkit-details-marker{display:none}
+.skp-riwayat>summary:focus-visible{outline:2px solid var(--fokus);outline-offset:2px;border-radius:var(--r-sm)}
+.skp-versi-isi{padding-top:8px}
+.skp-versi{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.skp-versi li{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line-cell);border-radius:var(--r-sm);overflow-wrap:anywhere}
+.skp-versi li[aria-current]{background:var(--soft-hijau);border-color:var(--accent)}
+/* pengelolaan (tab di /otorisasi) */
+.skp-bhd{display:flex;flex-wrap:wrap;align-items:flex-start;justify-content:space-between;gap:12px 20px}
+.skp-bhd>div{flex:1 1 320px;min-width:0}
+.skp-j{margin:0 0 4px;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head)}
+.skp-bhd .jm-bantu{margin:0;line-height:var(--lh-isi);max-width:78ch}
+.skp-orang{overflow-wrap:anywhere}
+#askDaftar .jm-tabel td small{display:block;margin-top:4px;color:var(--ink2)}
+#askDaftar .jm-tabel td small.skp-peringatan{color:var(--bad)}
+dialog.skp-dlg{width:min(720px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;overscroll-behavior:contain}
+dialog.skp-dlg::backdrop{overflow:hidden;overscroll-behavior:contain}
+.skp-dlg h2{margin:0;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head)}
+.skp-dlg .jm-bantu{margin:0;line-height:var(--lh-isi);overflow-wrap:anywhere}
+.skp-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 20px}
+.skp-penuh{grid-column:1/-1}
+.skp-form textarea.jm-isian{padding-block:10px;line-height:var(--lh-isi)}
+.skp-kutip{margin:0;padding:12px 14px;border-left:3px solid var(--accent);background:var(--surface);border-radius:0 var(--r-sm) var(--r-sm) 0;line-height:var(--lh-isi);white-space:pre-line;overflow-wrap:anywhere}
+@media (max-width:600px){.skp-form{grid-template-columns:1fr}.skp-versi li{grid-template-columns:1fr;gap:4px}.skp-kartu{padding:16px}.skp-kartu>header{grid-template-columns:1fr}.skp-kartu>header>.jm-pil{justify-self:start}.skp-bhd>.jm-tbl{width:100%;justify-content:center}}

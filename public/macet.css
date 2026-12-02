@@ -1,0 +1,34 @@
+/* Peringatan proyek macet (G45-508, G45-509): tab di /proyek, pil di /p/<id>, tinjauan di /admin. Hanya token tema. */
+.mc{display:grid;gap:var(--gap);min-width:0}
+.mc>*{min-width:0}
+.mc[hidden]{display:none}
+.mc-asal,.mc-batas{display:flex;gap:8px;align-items:flex-start;margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi)}
+.mc-asal .jm-ik,.mc-batas .jm-ik{flex:none;margin-top:2px}
+.mc-asal>span{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.mc-batas{margin-top:16px;max-width:78ch}
+.mc-cara>summary{cursor:pointer;list-style:none}
+.mc-cara>summary::-webkit-details-marker{display:none}
+.mc-cara>summary:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.mc-cara:not([open])>summary{border-radius:var(--r-lg)}
+.mc-langkah{display:grid;gap:10px;margin:0 0 16px;padding-left:22px;line-height:var(--lh-isi);max-width:78ch}
+.mc-bobot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:0}
+.mc-bobot>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface)}
+.mc-bobot dt{font-weight:600;color:var(--head)}
+.mc-bobot dd{margin:0;font-variant-numeric:tabular-nums;font-weight:700;color:var(--accent)}
+.mc-bobot dd.mc-bobot-d{grid-column:1/-1;font-weight:400;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi)}
+.mc .jm-ex-aksi .jm-pilih{min-width:200px}
+.mc-nama{display:block;font-weight:600;color:var(--head);text-decoration:none;overflow-wrap:anywhere}
+.mc-nama:hover{color:var(--accent)}
+.mc-meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;margin-top:6px;color:var(--ink2);font-size:var(--t-kecil)}
+.mc-meta>span{display:inline-flex;align-items:center;gap:4px}
+.mc-skor{font:700 var(--t-h3)/1 var(--display);color:var(--head);font-variant-numeric:tabular-nums}
+.mc-pil{display:flex;flex-wrap:wrap;gap:6px}
+.mc-komp{display:grid;gap:4px;margin:0;min-width:170px}
+.mc-komp>div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:12px;font-size:var(--t-kecil)}
+.mc-komp dt{color:var(--ink2)}
+.mc-komp dd{margin:0;font-variant-numeric:tabular-nums;font-weight:600;color:var(--ink)}
+.mc-kosong{font-weight:400;color:var(--ink2)}
+.mc .jm-tabel td small,.mc-adm .jm-tabel td small{display:block;margin-top:4px;color:var(--ink2)}
+.mc-profil{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0 0}
+.mc-profil-a{text-decoration:none}
+.mc-profil-a:focus-visible{outline:2px solid var(--fokus);outline-offset:2px;border-radius:var(--r-pil)}
