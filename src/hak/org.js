@@ -74,7 +74,8 @@ export async function orgDaftar(env, akun, oid) {
     return {
       organisasi_id: oid, peran_saya: peran === "admin" ? null : peran, lengkap,
       kursi: { efektif: kursi.efektif, terpakai: kursi.terpakai, kategori: kursi.kategori },
-      pengguna: m.results.map((x) => (lengkap ? { id: x.id, nama: x.nama, peran_org: x.peran_org, status: x.status, dibuat: x.dibuat, saya: !!x.saya } : { nama: x.nama, saya: !!x.saya })),
+      // Anggota biasa hanya melihat nama; id keanggotaan hanya untuk barisnya sendiri (tombol Keluar, kontrak layar 6d), bukan id anggota lain.
+      pengguna: m.results.map((x) => (lengkap ? { id: x.id, nama: x.nama, peran_org: x.peran_org, status: x.status, dibuat: x.dibuat, saya: !!x.saya } : x.saya ? { id: x.id, nama: x.nama, saya: true } : { nama: x.nama, saya: false })),
       undangan: lengkap ? u.results : [],
     };
   });

@@ -57,8 +57,10 @@ export function periksaWilayah(jenis, x) {
     if (x.organisasi_ids != null && (!Array.isArray(x.organisasi_ids) || x.organisasi_ids.length > 50 || x.organisasi_ids.some((i) => typeof i !== "string" || !RE_REF.test(i)))) throw SALAH();
     isi = bersih({ jumlah_anggota: bil(x.jumlah_anggota, 100000), organisasi_ids: x.organisasi_ids ? [...new Set(x.organisasi_ids)] : null });
   } else if (jenis === "kegiatan") {
-    hanyaKunci(x, ["judul", "tanggal", "ringkasan"]);
-    isi = bersih({ judul: teks(x.judul, 200, { wajib: true }), tanggal: tgl(x.tanggal), ringkasan: teks(x.ringkasan, 600, { baris: true }) }); berkas = "foto";
+    // lokasi, jumlah_peserta, hasil (kontrak layar 6c): disimpan di isi JSON yang sama, tanpa migrasi; semua opsional.
+    hanyaKunci(x, ["judul", "tanggal", "ringkasan", "lokasi", "jumlah_peserta", "hasil"]);
+    isi = bersih({ judul: teks(x.judul, 200, { wajib: true }), tanggal: tgl(x.tanggal), ringkasan: teks(x.ringkasan, 600, { baris: true }),
+      lokasi: teks(x.lokasi, 120), jumlah_peserta: bil(x.jumlah_peserta, 100000), hasil: teks(x.hasil, 600, { baris: true }) }); berkas = "foto";
   } else {
     hanyaKunci(x, ["nama", "teknologi", "kapasitas_mw", "deskripsi"]);
     const kap = x.kapasitas_mw == null || x.kapasitas_mw === "" ? null : Number(x.kapasitas_mw);

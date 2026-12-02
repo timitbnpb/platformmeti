@@ -35,7 +35,7 @@ export {
   pesanAdminBalas, pesanAdminStatus
 } from "./hak/pesan.js";
 export {
-  eventHitung, eventPeserta, BUTIR_SURVEI_EVENT, eventTiketSaya, eventDaftarUntukToken, eventHadirCatat,
+  eventHitung, eventPeserta, BUTIR_SURVEI_EVENT, eventTiketSaya, eventHadirSaya, eventDaftarUntukToken, eventHadirCatat,
   eventTutupAtur, periksaSurveiEvent, eventSurveiJawab, eventLaporan
 } from "./hak/event.js";
 export {
@@ -57,7 +57,7 @@ export {
   sesiAdminDaftar, sesiAdminCabut, gagalMasukDaftar, matriksHak
 } from "./hak/keamanan.js";
 export {
-  JENIS_IKUTI, JENIS_AJUAN, ikutiDaftar, ikutiSet, ikutiSurelSet, ikutiLihat, ikutiPerubahan
+  JENIS_IKUTI, JENIS_AJUAN, ikutiDaftar, ikutiSet, ikutiSurelSet, ikutiLihat, ikutiPerubahan, regulasiStatusCatat
 } from "./hak/ikuti.js";
 export {
   orgTerhubung, orgSaya, orgKlaimBaru, orgAjuanBaru, orgAntrean, orgPutus, orangSaya, orangKlaimBaru, orangCabut,
@@ -71,7 +71,7 @@ export {
   wilayahTerbit, wilayahBerkas
 } from "./hak/wilayah.js";
 export {
-  lalinGaram, lalinRentang, lalinSimpanRentang, lalinRentangUsang, lalinTulis, lalinAdmin
+  lalinGaram, lalinRentang, lalinSimpanRentang, lalinRentangUsang, lalinTulis, lalinAdmin, lalinTakTerpakai
 } from "./hak/lalin.js";
 export {
   JENIS_DAFTAR, KUNCI_ATUR_DAFTAR, pengaturanDaftarBaca, pengaturanDaftarAdmin, pengaturanDaftarSimpan,
@@ -146,3 +146,9 @@ export {
 export {
   JENIS_RILIS, turJalur, turAmbil, turSelesai, rilisDaftar, baruLihat, rilisSimpan, rilisHapus
 } from "./hak/rilis.js";
+export {
+  totpStatus, totpAktif, totpRahasia, totpSiapkan, totpAktifkan, totpPakaiLangkah, totpPakaiPulih, totpMatikan, tiketBuat, tiketLihat, tiketPakai
+} from "./hak/totp.js";
+export {
+  SURVEI_TAHUNAN, tahunSurvei, periksaSurveiTahunan, surveiSaya, surveiJawab, surveiAgregat
+} from "./hak/survei.js";

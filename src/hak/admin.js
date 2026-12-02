@@ -8,8 +8,11 @@ import { HARI_MS, lalin24, tglLalin } from "./lalin.js";
 export async function koreksiBaru(env, d) {
   return tanpaTabel(async () => {
     try {
-      const r = await env.DB.prepare("INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan, sumber_url) VALUES (?, ?, ?, ?, ?, ?)")
-        .bind(d.entitas, d.entitas_id, d.kolom, d.nilai_usulan, d.alasan, d.sumber_url ?? null).run();
+      const ins = env.DB.prepare("INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan, sumber_url) VALUES (?, ?, ?, ?, ?, ?)")
+        .bind(d.entitas, d.entitas_id, d.kolom, d.nilai_usulan, d.alasan, d.sumber_url ?? null);
+      if (!d.nilai_tampil) return { id: (await ins.run()).meta.last_row_id };
+      // dataset (0056): nilai yang tampil di layar ikut, satu batch (last_insert_rowid dari INSERT sebelumnya pada koneksi yang sama).
+      const [r] = await env.DB.batch([ins, env.DB.prepare("INSERT INTO koreksi_dataset (koreksi_id, nilai_tampil) VALUES (last_insert_rowid(), ?)").bind(String(d.nilai_tampil).slice(0, 500))]);
       return { id: r.meta.last_row_id };
     } catch (e) { throw terjemah(e); }
   });
@@ -23,7 +26,10 @@ export async function koreksiDaftar(env, akun, status, hal = 1) {
         .bind(status, HALAMAN_ADM, (h - 1) * HALAMAN_ADM),
       env.DB.prepare("SELECT COUNT(*) AS n FROM koreksi_usul WHERE status = ?").bind(status),
     ]);
-    return { baris: b.results, total: t.results[0].n };
+    // dataset (0056): nilai yang tampil saat diusulkan; hanya dibaca bila halaman memuat baris dataset (sebelum 0056 tidak mungkin ada).
+    const ds = b.results.filter((x) => x.entitas === "dataset").map((x) => x.id);
+    const nt = ds.length ? new Map((await env.DB.prepare(`SELECT koreksi_id, nilai_tampil FROM koreksi_dataset WHERE koreksi_id IN (${ds.map(() => "?").join(",")})`).bind(...ds).all()).results.map((x) => [x.koreksi_id, x.nilai_tampil])) : null;
+    return { baris: nt ? b.results.map((x) => (x.entitas === "dataset" ? { ...x, nilai_tampil: nt.get(x.id) ?? null } : x)) : b.results, total: t.results[0].n };
   });
 }
 // Putus sekali: UPDATE hanya bila masih 'baru'; jejak hanya bila UPDATE mengubah baris (changes()), satu batch.

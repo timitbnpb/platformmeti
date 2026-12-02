@@ -9,6 +9,10 @@ ICS_RAHASIA=
 KTA_RAHASIA=
 PUSTAKA_RAHASIA=
 
+# Masuk dua langkah (TOTP, opt-in). Kunci enkripsi rahasia TOTP, acak >= 32 karakter, JANGAN diganti sesudah ada akun ber-TOTP
+# (rahasia lama tak terbaca lagi; hanya kode pemulihan yang jalan). Kosong = fitur dua langkah mati.
+TOTP_RAHASIA=
+
 # Masuk dengan Google (OIDC). Kosong = tombol Google tidak tampil.
 GOOGLE_CLIENT_ID=
 GOOGLE_CLIENT_SECRET=

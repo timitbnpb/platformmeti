@@ -40,6 +40,16 @@ export async function eventTiketSaya(env, akun, eventId) {
      WHERE d.event_id = ? AND d.akun_id = ?`).bind(String(eventId), akun.id).first()) ?? false);
 }
 
+// Hadir dan penutupan untuk SEMUA pendaftaran akun ini (GET /api/event, kontrak layar 6b): { daftar_id: { id, event_id, waktu, hadir_pada, ditutup } }.
+// Kolom waktu ikut karena token sertifikat dihitung dari (id, acara, waktu). Tabel 0038 belum ada = {} (daftar acara tetap jalan).
+export async function eventHadirSaya(env, akun) {
+  gEventMasuk(akun);
+  const r = await tanpaTabel(() => env.DB.prepare(
+    `SELECT d.id, d.event_id, d.waktu, h.hadir_pada, t.ditutup FROM event_daftar d LEFT JOIN event_hadir h ON h.daftar_id = d.id LEFT JOIN event_tutup t ON t.event_id = d.event_id
+     WHERE d.akun_id = ? AND d.status = 'terdaftar' AND h.hadir_pada IS NOT NULL`).bind(akun.id).all(), true);
+  return Object.fromEntries((r?.results ?? []).map((x) => [x.id, x]));
+}
+
 // Baris pendaftaran untuk MEMERIKSA TOKEN (tiket oleh admin, sertifikat publik). Tanpa penjaga peran karena pemanggil belum tentu punya sesi:
 // rute WAJIB membandingkan token (waktu tetap) sebelum memakai satu kolom pun, dan hanya meneruskan nama peserta. false = tidak ada.
 export async function eventDaftarUntukToken(env, daftarId) {

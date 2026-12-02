@@ -97,6 +97,9 @@ export const MATRIKS = {
   tur_selesai:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // G45-1403 (fitur 94): tur selesai atau dilewati; milik sendiri
   sikap_meti:      ["-", "B sah", "T putus", "B sah", "B sah", "T", "T"], // 1 Des 2026 (G45-703, fitur 85): sikap resmi METI; AN, KR, WL hanya yang naskahnya disahkan (kueri menggabung status naskah); AD memasukkan; PG menyetujui dan mencabut (dijaga gerbangAdm + trigger dua kunci 0047)
   forum:           ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 15 Nov 2026 (F65-210): forum per bidang; akun masuk membaca yang tidak disembunyikan, menulis utas, balasan, laporan; sembunyi hanya admin, super (dijaga gerbangAdm)
+  akun_totp:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 29): masuk dua langkah TOTP opt-in; milik sendiri semua peran (rahasia terenkripsi, kode pemulihan hash); admin tidak membaca atau mereset TOTP akun lain
+  survei_tahunan:  ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 69): survei anggota tahunan; satu jawaban per akun per tahun, hanya miliknya; tidak ada peran yang membaca jawaban orang lain
+  survei_agregat:  ["-", "-", "B", "-", "-", "B", "B"], // 2 Des 2026 (sisa audit 69): agregat survei tahunan (hasil fungsi), sel di bawah 5 ditekan (src/anon.js); pengurus, admin, super
 };
 export const AKSI = ["baca", "tambah", "ubah", "hapus", "kirim", "cabut", "tinjau", "hapus_keras"];
 
@@ -722,6 +725,11 @@ export async function sapu(env, sekarang = kini()) {
   ]);
   // penanda "terakhir aktif" yatim (sesinya sudah hilang); tabel 0025 belum ada = lewati
   await env.DB.prepare("DELETE FROM sesi_aktif WHERE id_hash NOT IN (SELECT id_hash FROM sesi)").run().catch(() => {});
+  // 0052: tiket langkah kedua kedaluwarsa dan penyiapan TOTP yang tak pernah diaktifkan (lebih dari sehari); tabel belum ada = lewati
+  await env.DB.batch([
+    env.DB.prepare("DELETE FROM masuk_tiket WHERE sampai < ?").bind(sekarang),
+    env.DB.prepare("DELETE FROM akun_totp WHERE aktif = 0 AND dibuat < ?").bind(sekarang - 86400),
+  ]).catch(() => {});
   // gelombang 4: undangan organisasi kedaluwarsa (0045) dan perkenalan 30 hari tanpa gerak (0046); tabel belum ada = lewati
   const g4 = { undangan: await orgUndanganSapu(env, sekarang).catch(() => null), perkenalan: await perkenalanSapu(env, sekarang).catch(() => null) };
   return { sesi: a.meta.changes, laju: b.meta.changes, tautan: c.meta.changes, ...g4 };

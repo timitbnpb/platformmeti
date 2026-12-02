@@ -85,7 +85,7 @@ export const perangkat = (ua) => (/iPad|Tablet|Android(?!.*Mobi)/i.test(ua) ? "t
 export function jalurBersih(path) {
   const k = String(path).toLowerCase().replace(/\.html$/, "").replace(/(.)\/$/, "$1");
   if (k === "/") return "/";
-  const m = k.match(/^\/(o|p|anggota|event|video|program|teknologi|wilayah|meti-wilayah|siaran-pers|daftar)\/.+$/);
+  const m = k.match(/^\/(o|p|anggota|event|video|program|teknologi|wilayah|meti-wilayah|siaran-pers|daftar|bidang|sistem|kawasan)\/.+$/);
   if (m) return `/${m[1]}/*`;
   return /^\/[a-z0-9-]{1,40}$/.test(k) ? k : "lainnya";
 }
@@ -154,3 +154,11 @@ export async function perbaruiRentang(env, kini = Date.now()) {
   }));
   return hasil;
 }
+
+/* Laporan halaman tak terpakai (sisa audit 98). Worker tidak bisa mendaftar isi ASSETS, jadi daftar halaman ditulis di sini dan dijaga
+   tests/e2e/lalin-tak-terpakai.test.mjs (harus sama dengan public/*.html dikurangi HALAMAN_BUKAN_ISI). Kunci = keluaran jalurBersih. */
+export const HALAMAN_BUKAN_ISI = ["404", "aktivasi", "ganti-sandi", "masuk", "kta_v", "sertifikat_v", "offline"];   // alur masuk, galat, verifikasi bertoken, dan halaman luring PWA: bukan halaman isi
+const KUNCI_KHUSUS = { index: ["/"], o: ["/o/*"], p: ["/p/*"], event_detail: ["/event/*"], video_detail: ["/video/*"], "siaran-pers": ["/siaran-pers"], "siaran-pers-rinci": ["/siaran-pers/*"] };
+export const HALAMAN_SITUS = ["admin", "air-energi", "akses-energi", "anggota", "angin", "asean", "banding", "baterai-ev", "berita", "bidang", "bioenergi", "cari", "cek-lokasi", "daftar", "data", "desa-energi", "diikuti", "direktori", "dokumen-data", "dpr-energi", "event_detail", "galeri", "gas", "hidro", "hidrogen", "indeks", "indeks-keyakinan", "index", "industri", "insight", "investasi", "isu", "izin-kontrak", "jaringan", "jejaring", "kalender", "karbon", "kawasan", "keandalan", "kebijakan", "kerja", "kinerja", "korporat", "kredit-foto", "kta", "kuadran", "langganan", "lelang", "meti-wilayah", "meti-wilayah-kelola", "metode", "nuklir", "o", "otorisasi", "p", "panas-bumi", "panduan", "pasar-listrik-hijau", "pelacak", "pemda", "perizinan", "peta", "portal", "produk-meti", "profil-saya", "program", "proyek", "pustaka", "radar", "rantai-global", "regulasi", "rekonsiliasi", "risiko", "roadmap", "sampah-energi", "saya", "sejarah", "sektor", "siaran-pers", "siaran-pers-rinci", "sikap", "sistem", "surya", "tanya", "target", "teknologi", "tentang", "topik", "transaksi", "transisi-pltu", "video_detail", "wilayah"];
+/** -> [{ berkas, kunci: [kunci lalin] }]. Halaman berjalur turunan (/wilayah/31) ikut dihitung lewat kunci "/nama/*". */
+export const petaHalaman = () => HALAMAN_SITUS.map((n) => ({ berkas: n + ".html", kunci: KUNCI_KHUSUS[n] ?? ["/" + n, "/" + n + "/*"] }));

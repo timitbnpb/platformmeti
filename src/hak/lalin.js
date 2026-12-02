@@ -109,3 +109,22 @@ export async function lalinAdmin(env, akun, r = "7h", sekarang = Date.now()) {
       rentang_ip: { operator: ip.results[0]?.operator || 0, diambil: ip.results[0]?.diambil || null } };
   });
 }
+
+// Laporan halaman tak terpakai (sisa audit 98): kunjungan ORANG per halaman dalam `hari` (30 atau 90) hari terakhir WIB.
+// peta = [{ berkas, kunci: [...] }] dari src/lalin.js petaHalaman(). Hasil urut naik (0 dulu). null = tabel belum ada.
+// Batas: dimensi halaman dibatasi 80 kunci berbeda per hari (GUARD di atas) dan disimpan 120 hari; halaman langka di hari ramai bisa tak tercatat.
+export async function lalinTakTerpakai(env, akun, hari, peta, sekarang = Date.now()) {
+  gerbangAdm(akun);
+  if (![30, 90].includes(hari)) throw salah("rentang tidak sah");
+  const dari = tglLalin(sekarang - (hari - 1) * HARI_MS);
+  return tanpaTabel(async () => {
+    const [r, m] = await env.DB.batch([
+      env.DB.prepare("SELECT kunci, SUM(n) AS n FROM lalin WHERE dim = 'halaman' AND tgl >= ? GROUP BY kunci").bind(dari),
+      env.DB.prepare("SELECT MIN(tgl) AS mulai FROM lalin WHERE dim = 'halaman'"),
+    ]);
+    const n = new Map(r.results.map((x) => [x.kunci, x.n]));
+    const baris = peta.map((h) => ({ berkas: h.berkas, halaman: h.kunci[0], kunjungan: h.kunci.reduce((a, k) => a + (n.get(k) ?? 0), 0) }))
+      .sort((a, b) => a.kunjungan - b.kunjungan || (a.berkas < b.berkas ? -1 : 1));
+    return { hari, dari, data_mulai: m.results[0]?.mulai ?? null, nol: baris.filter((x) => !x.kunjungan).length, baris };
+  });
+}

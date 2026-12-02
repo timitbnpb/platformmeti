@@ -7,6 +7,8 @@ import { bacaPotret, bacaBody, gagal, json, perlu, PRIVAT } from "./util.js";
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
 const HARI = 7 * 86400, BATAS_KIRIM_JAM = 120;
 const RE_REF = /^[A-Za-z0-9_.:-]{1,80}$/;
+// Kode teknologi (NAMA_TEKNOLOGI) -> nilai `topik` di potret regulasi bila namanya berbeda.
+const TOPIK_REGULASI = { bayu: "angin", "panas-bumi": "panas_bumi", "biomassa-sampah": "bioenergi", sampah: "bioenergi" };
 const sahJenisRef = (jenis, ref) => hak.JENIS_IKUTI.includes(jenis) && typeof ref === "string" && RE_REF.test(ref) && (jenis !== "provinsi" || /^\d{2}$/.test(ref));
 
 // Data potret statis lewat ASSETS (sama dengan profil.js); gagal baca = daftar kosong, ringkasan tetap jalan dari D1.
@@ -26,6 +28,7 @@ export async function ringkasanMingguan(env, akun, kini = Date.now()) {
   for (const x of (await hak.ikutiPerubahan(env, akun, sejak)) ?? []) {
     if (x.tipe === "portal") item.push({ tipe: "portal", jenis: x.proyek_id && pro.has(x.proyek_id) ? "proyek" : "organisasi", ref: x.proyek_id && pro.has(x.proyek_id) ? x.proyek_id : x.organisasi_id, jenis_ajuan: x.jenis, waktu: x.waktu });
     else if (x.tipe === "konsultasi") item.push({ tipe: "konsultasi", jenis: "regulasi", ref: "kons:" + x.dokumen_id, sub: x.sub, waktu: x.waktu });
+    else if (x.tipe === "regstatus") item.push({ tipe: "regulasi_status", jenis: "regulasi", ref: x.ref, dari: x.status_lama, ke: x.status, waktu: x.waktu });
     else item.push({ tipe: "koreksi", jenis: x.entitas, ref: x.entitas_id, kolom: x.kolom, waktu: x.waktu });
   }
   if (org.size || pro.size || prov.size) {
@@ -45,12 +48,28 @@ export async function ringkasanMingguan(env, akun, kini = Date.now()) {
       if (t?.diperbarui >= sejakIso.slice(0, 10)) item.push({ tipe: "topik", jenis: "topik", ref: id, judul: t.judul?.id, waktu: Math.floor(Date.parse(t.diperbarui) / 1000) });
     } catch { /* abaikan */ }
   }
-  if (reg.size || pro.size) {
+  // Teknologi yang diikuti (0053): kode NAMA_TEKNOLOGI; regulasi bertopik teknologi itu, proyek berteknologi itu (macet naik, peristiwa berita).
+  const tek = ikut("teknologi"), tekReg = new Map([...tek].map((k) => [TOPIK_REGULASI[k] ?? k, k])), tekPro = new Map([...tek].map((k) => [k === "sampah" ? "biomassa-sampah" : k, k]));
+  if (reg.size || pro.size || tek.size) {
     const tgl = sejakIso.slice(0, 10);
     for (const r of await muatBaris(env, "regulasi")) {
       if (!(r.tanggal_ditetapkan >= tgl)) continue;
-      const p = (r.proyek_ids || []).find((i) => pro.has(i));
+      const p = (r.proyek_ids || []).find((i) => pro.has(i)), t = tekReg.size ? (r.topik || []).find((x) => tekReg.has(x)) : null;
       if (reg.has(r.id) || p) item.push({ tipe: "regulasi", jenis: reg.has(r.id) ? "regulasi" : "proyek", ref: reg.has(r.id) ? r.id : p, regulasi_id: r.id, judul: r.judul, waktu: Math.floor(Date.parse(r.tanggal_ditetapkan) / 1000) });
+      else if (t) item.push({ tipe: "regulasi", jenis: "teknologi", ref: tekReg.get(t), regulasi_id: r.id, judul: r.judul, waktu: Math.floor(Date.parse(r.tanggal_ditetapkan) / 1000) });
+    }
+  }
+  if (tekPro.size) {
+    // Peristiwa proyek dari berita (potret kecil); proyek.json (besar) hanya dibaca bila ada peristiwa dalam jendela.
+    const tgl = sejakIso.slice(0, 10);
+    const pe = (await muatBaris(env, "proyek_peristiwa")).filter((x) => typeof x.tanggal === "string" && x.tanggal >= tgl && !pro.has(x.proyek_id));
+    if (pe.length) {
+      const tekOf = new Map((await muatBaris(env, "proyek")).map((x) => [x.id, x.teknologi]));
+      const sudah = new Set();
+      for (const x of pe) {
+        const k = tekPro.get(tekOf.get(x.proyek_id));
+        if (k && !sudah.has(x.proyek_id + x.peristiwa)) { sudah.add(x.proyek_id + x.peristiwa); item.push({ tipe: "peristiwa", jenis: "teknologi", ref: k, proyek_id: x.proyek_id, judul: x.proyek_nama, peristiwa: x.peristiwa, url: x.sumber_url, waktu: Math.floor(Date.parse(x.tanggal) / 1000) }); }
+      }
     }
   }
   // Tender yang diikuti: butir bila tanggal peristiwa atau tanggal sumbernya jatuh dalam 7 hari. Data tender tidak punya kolom tenggat, jadi tidak ada pengingat "tenggat mendekat".
@@ -65,12 +84,14 @@ export async function ringkasanMingguan(env, akun, kini = Date.now()) {
   // Peringatan proyek macet (fitur 71, G45-507): butir HANYA bagi pengikut proyek. Sumber: potret harian proyek_macet.json (pipa); butir bila `naik` (kelas naik terhadap potret
   // sebelumnya) dan potret dibangun dalam jendela 7 hari. Putusan kurator (D1): abaikan yang masih berlaku dan selesai menyembunyikan; pantau tetap tampil. Satu butir per proyek per ringkasan;
   // batas sekali per 30 hari dijaga `naik` yang hanya menyala pada potret saat kelas naik (tanpa penyimpan status, pola ringkasanMingguan).
-  if (pro.size) {
+  if (pro.size || tekPro.size) {
     const mc = await bacaPotret(env, "https://aset.internal", "proyek_macet");
     if (typeof mc?.dibangun_pada === "string" && mc.dibangun_pada >= sejakIso.slice(0, 10)) {
       const sembunyi = new Set(((await hak.macetTinjauDaftar(env, akun, new Date(kini + 7 * 3600e3).toISOString().slice(0, 10))) ?? []).filter((x) => x.putusan !== "pantau").map((x) => x.proyek_id));
       for (const b of mc.baris ?? []) {
-        if (b.naik === true && pro.has(b.id) && !sembunyi.has(b.id)) item.push({ tipe: "macet", jenis: "proyek", ref: b.id, judul: b.nama, kelas: b.kelas, waktu: Math.floor(Date.parse(mc.dibangun_pada) / 1000) });
+        if (b.naik !== true || sembunyi.has(b.id)) continue;
+        if (pro.has(b.id)) item.push({ tipe: "macet", jenis: "proyek", ref: b.id, judul: b.nama, kelas: b.kelas, waktu: Math.floor(Date.parse(mc.dibangun_pada) / 1000) });
+        else if (tekPro.has(b.teknologi)) item.push({ tipe: "macet", jenis: "teknologi", ref: tekPro.get(b.teknologi), proyek_id: b.id, judul: b.nama, kelas: b.kelas, waktu: Math.floor(Date.parse(mc.dibangun_pada) / 1000) });
       }
     }
   }
@@ -137,3 +158,10 @@ export const rute = {
     return r ? json({ ok: true }, 200, PRIVAT) : NONAKTIF();
   },
 };
+
+/** Cron harian (sisa audit 83): catat perubahan status regulasi yang diikuti dari potret regulasi. Potret tak terbaca = tidak menulis apa pun. */
+export async function catatStatusRegulasi(env) {
+  const baris = await muatBaris(env, "regulasi");
+  if (!baris.length) return null;
+  return hak.regulasiStatusCatat(env, new Map(baris.filter((r) => r?.id).map((r) => [r.id, r.status])));
+}

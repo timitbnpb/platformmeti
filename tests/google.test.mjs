@@ -118,3 +118,17 @@ test("G6 kuki dirusak ditolak; ke= eksternal jatuh ke /", async () => {
   const ok = await kirim(minta(`/api/masuk/google/kembali?code=a&state=${tujuan.searchParams.get("state")}`, { ip: "198.51.100.200", cookie: kuki }));
   assert.equal(ok.headers.get("location"), "/");
 });
+
+test("G7 akun ber-TOTP (0052): Google hanya langkah pertama, tanpa sesi; tiket di fragmen, tujuan dipertahankan; tiket lewat=google", async () => {
+  await akun("dualangkah@contoh.id");
+  const id = (await env.DB.prepare("SELECT id FROM akun WHERE surel = 'dualangkah@contoh.id'").first()).id;
+  await env.DB.prepare("INSERT INTO akun_totp (akun_id, rahasia_enc, aktif, aktif_pada) VALUES (?, ?, 1, unixepoch())").bind(id, "v1." + "A".repeat(64)).run();
+  const sebelum = (await env.DB.prepare("SELECT COUNT(*) AS n FROM sesi WHERE akun_id = ?").bind(id).first()).n;
+  const r = await alur({ surel: "dualangkah@contoh.id", sub: "sub-dualangkah", ke: "/peta" });
+  assert.equal(r.status, 302);
+  assert.match(r.headers.get("location"), /^\/masuk\?ke=%2Fpeta#totp=[0-9a-f]{64}$/);
+  assert.equal(ambilCookie(r), null, "belum ada sesi");
+  assert.equal((await env.DB.prepare("SELECT COUNT(*) AS n FROM sesi WHERE akun_id = ?").bind(id).first()).n, sebelum);
+  const t = await env.DB.prepare("SELECT lewat, ke FROM masuk_tiket WHERE akun_id = ?").bind(id).first();
+  assert.deepEqual({ ...t }, { lewat: "google", ke: "/peta" });
+});

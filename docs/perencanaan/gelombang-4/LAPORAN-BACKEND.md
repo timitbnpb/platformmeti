@@ -187,3 +187,55 @@ Catatan 0051: nomor itu semula dicadangkan `dompet_pass` (Q-05, tahan); dompet k
 ## Penutup (G45-950, G45-951)
 
 Semua rute baru terdaftar di `tests/e2e/cakupan.json` (`rute-daftarkan.mjs`) dan diuji `rute-peran` ditambah uji per modul. Matriks: baris baru seri 80/94/100 = `klub_anggota`, `klub_agregat`, `rilis_catatan`, `baru_lihat`, `tur_selesai` (5 jenis x 7 peran = 35 sel), di atas 168 sel gelombang 4. `tests/migrasi.test.mjs` "tanpa lompatan" kembali ketat (0001..0051 berurutan, pengecualian cadangan dihapus); hash 0048, 0049, 0050 masuk `BEKU`. `tests/katalog_data.test.mjs` merah sejak sebelum pekerjaan ini (data panen 946 versus 949, di luar wilayah worker).
+
+## Sisa audit (seri worker, migrasi 0052 sampai 0056)
+
+Semua rute baru terdaftar di `tests/e2e/cakupan.json`; uji D1 nyata di `tests/e2e/totp.test.mjs`, `tests/e2e/sisa-audit.test.mjs`, `tests/google.test.mjs` (G7), dan `tests/skema-0052..0056.test.mjs`. Matriks: tiga jenis baru `akun_totp` (T daftar semua peran), `survei_tahunan` (T daftar semua peran), `survei_agregat` (B untuk PG, AD, SA); KPV §1 dan `tests/hak.test.mjs` diperbarui. Hash 0051 sampai 0055 dibekukan.
+
+### 29: masuk dua langkah TOTP (opt-in, migrasi 0052)
+
+RFC 6238 (HMAC-SHA-1, 30 detik, 6 digit, toleransi satu langkah), WebCrypto. Rahasia 20 byte disimpan `v1.` + base64(iv 12 byte + AES-GCM), kunci = HMAC-SHA-256(`TOTP_RAHASIA`, "totp-aes-gcm|v1"), AAD = id akun. `TOTP_RAHASIA` kosong: penyiapan 503, `tersedia: false`, peringatan sekali per isolat; akun yang sudah ber-TOTP tetap wajib langkah kedua (fail-closed), kode TOTP 503, kode pemulihan tetap jalan. Pakai ulang ditolak lewat `langkah_terakhir` (UPDATE atomik). 10 kode pemulihan `XXXXX-XXXXX` (Base32), hanya SHA-256 tersimpan, sekali pakai. Laju per akun 5 percobaan kode per 15 menit (masuk, aktifkan, matikan; kunci `masuk-surel:totp<id>`), per IP 20 per 15 menit di `/api/masuk/totp`. Jejak: aktifkan (`ubah akun_totp`), matikan (`cabut akun_totp`), pakai pemulihan (`masuk akun_totp_pulih`), kode salah (`masuk-gagal`, sekali per menit per IP). Cron menghapus tiket kedaluwarsa dan penyiapan yang tak diaktifkan lebih dari sehari.
+
+- `GET /api/profil/saya/totp` -> `{ tersedia, aktif, sisa_pemulihan }`.
+- `POST /api/profil/saya/totp/mulai` `{}` -> `{ otpauth_uri, rahasia_base32 }` (sekali tampil; mulai lagi menimpa penyiapan); TOTP aktif 409; kunci kosong 503.
+- `POST /api/profil/saya/totp/aktifkan` `{ kode }` -> `{ ok, pemulihan: [10 kode] }` (sekali tampil); belum mulai atau penyiapan lebih dari 15 menit 404 (409 bila balapan); kode salah 422.
+- `POST /api/profil/saya/totp/matikan` `{ kode }` atau `{ sandi }` (tepat satu) -> `{ ok }`; bukti salah 422; tidak aktif 404.
+- `POST /api/masuk` untuk akun ber-TOTP: sandi benar -> 200 `{ perlu_totp: true, tiket }` TANPA cookie sesi (tiket 64 heksa, 5 menit, hanya hash di D1).
+- Google: akun ber-TOTP dialihkan ke `/masuk?ke=<tujuan>#totp=<tiket>` (tiket di fragmen, tidak terkirim ke server atau log) tanpa sesi.
+- `POST /api/masuk/totp` `{ tiket, kode }` atau `{ tiket, pemulihan }` (publik) -> 200 `{ peran, nama, bahasa, wajib_ganti, ke }` + cookie sesi (`ke` = tujuan alur Google, null untuk sandi); tiket/kode salah, kedaluwarsa, dipakai ulang, akun nonaktif = 401 `masuk_gagal` seragam; laju 429.
+
+Kontrak untuk agent `layar`: form kode 6 digit di `/masuk` saat `perlu_totp` atau fragmen `#totp=`; pengaturan di profil (QR dari `otpauth_uri`, daftar kode pemulihan sekali tampil, matikan dengan kode atau sandi).
+
+### 72: Ikuti per teknologi (migrasi 0053)
+
+`ikuti.jenis` menerima `teknologi` (tabel dibangun ulang seperti 0027); `ref` = kode `NAMA_TEKNOLOGI` (dipindah dari `src/worker.js` ke `src/util.js`, satu daftar putih), kode lain 422. `POST /api/ikuti {jenis:"teknologi", ref:"surya"}`, `DELETE /api/ikuti/teknologi/surya`. Pengingat surel untuk teknologi belum ada (`PUT /api/ikuti/surel` 422; `ikuti_surel` tidak diubah). Butir `GET /api/ikuti/ringkasan` ber-`jenis: "teknologi"`, `ref: <kode>`: `tipe: "regulasi"` (regulasi terbit 7 hari dengan `topik` teknologi itu; peta `bayu`->`angin`, `panas-bumi`->`panas_bumi`, `biomassa-sampah`/`sampah`->`bioenergi`; + `regulasi_id, judul`), `tipe: "peristiwa"` (peristiwa berita proyek berteknologi itu dari `proyek_peristiwa.json`; + `proyek_id, judul, peristiwa, url`), `tipe: "macet"` (proyek berteknologi itu yang kelas macetnya naik; + `proyek_id, judul, kelas`).
+
+### 83: perubahan status regulasi (migrasi 0054)
+
+Cron harian membaca `regulasi.json` dan, HANYA untuk regulasi yang diikuti seseorang, membandingkan `status` dengan `regulasi_status`: pertama kali = garis dasar (tanpa butir), beda = `status_lama`, `berubah_pada`. Butir lonceng (ikut dihitung `GET /api/ikuti` -> `baru`) dan ringkasan: `{ tipe: "regulasi_status", jenis: "regulasi", ref, dari, ke, waktu }`.
+
+### 69: survei anggota tahunan (migrasi 0055)
+
+Satu jawaban per akun per tahun (WIB, dari server), ubah = upsert; tanpa teks bebas; jejak tanpa nilai.
+
+- `GET /api/survei-tahunan` -> `{ tahun, jawaban: null | { kepuasan, rekomendasi, tantangan, manfaat, prioritas, diubah }, pilihan: { manfaat[], prioritas[], tantangan[] } }`.
+- `POST /api/survei-tahunan` `{ kepuasan 1-5, rekomendasi 0-10, tantangan (satu), manfaat [1-3 unik], prioritas [1-3 unik, kode bidang] }` -> `{ ok, tahun }`; kunci lain atau nilai di luar daftar 422; laju 30 per jam.
+- `GET /api/survei-tahunan/agregat?tahun=YYYY` (pengurus, admin, super; lainnya 403) -> `{ tahun, k: 5, n, tersembunyi, kepuasan|rekomendasi|tantangan: { sel: [{ kunci, n, tekan, komplementer }], total }, manfaat|prioritas: { sel } }`. Penjawab < 5: `{ n: null, tersembunyi: true }` tanpa sebaran. Sel 0 < n < 5 ditekan (`src/anon.js`), komplementer; `rekomendasi` dikelompokkan promotor (9-10), pasif (7-8), kritikus (0-6).
+
+### 98: halaman tak terpakai (tanpa migrasi)
+
+`GET /api/admin/lalin/tak-terpakai?hari=30|90` (admin, super) -> `{ hari, dari, data_mulai, nol, baris: [{ berkas, halaman, kunjungan }] }`, urut naik (0 dulu). Kunjungan = jumlah `lalin` dimensi `halaman` (orang saja) atas kunci `/<nama>` dan `/<nama>/*`. Daftar halaman `HALAMAN_SITUS` di `src/lalin.js` (Worker tidak bisa mendaftar ASSETS) dijaga uji agar sama dengan `public/*.html` dikurangi alur masuk, 404, dan verifikasi bertoken. `jalurBersih` kini juga memetakan `/bidang/*`, `/sistem/*`, `/kawasan/*`. Batas: dimensi halaman menyimpan 80 kunci berbeda per hari dan 120 hari.
+
+### 6: kontrak dari layar
+
+- (a) `POST /api/koreksi` `{ entitas: "dataset", entitas_id: <berkas di katalog_data.json, mis. "air_energi.json" atau "cari/berita.json">, kolom, nilai_usulan, alasan, nilai_tampil (1-500, wajib), sumber_url? }` -> 201 `{ id }`; berkas di luar katalog 404; `nilai_tampil` pada entitas lain 422. Migrasi 0056 membangun ulang `koreksi_usul` (CHECK entitas) dan menambah `koreksi_dataset`; `GET /api/admin/koreksi` menyertakan `nilai_tampil` untuk baris dataset.
+- (b) `GET /api/event` -> `saya[]` kini `{ ..., hadir_pada: epoch|null, sertifikat: URL "/sertifikat/v/<token>"|null }`; sertifikat hanya bila hadir dan acara ditutup (sama dengan `/api/event/:id/tiket`).
+- (c) `POST /api/wilayah/kelola` jenis `kegiatan`: `isi` menerima `lokasi` (maks 120), `jumlah_peserta` (bulat 0-100000), `hasil` (maks 600, boleh baris baru), semua opsional, disimpan di `isi` JSON (tanpa migrasi) dan ikut tampil di `GET /api/wilayah/terbit/:kode`.
+- (d) `GET /api/org/:oid/pengguna` untuk peran organisasi `anggota`: baris diri sendiri `{ id, nama, saya: true }`, baris lain `{ nama, saya: false }` (tanpa id).
+
+### Pertanyaan terbuka untuk pemilik
+
+1. Wajibkan TOTP untuk admin dan super? Bawaan: tidak (opt-in untuk semua).
+2. Pemulihan akun yang kehilangan perangkat DAN semua kode pemulihan: bawaan tidak ada reset oleh admin (admin tidak menyentuh TOTP akun lain); usul: super mereset lewat rute khusus dengan jejak.
+3. Butir survei tahunan (manfaat, prioritas, tantangan, skala kepuasan, rekomendasi 0-10) ditulis worker tanpa dokumen sumber; mohon disahkan atau diganti.
+4. Pengingat surel untuk Ikuti teknologi: perlu migrasi `ikuti_surel` lagi bila diinginkan.

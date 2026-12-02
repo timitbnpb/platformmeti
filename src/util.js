@@ -1,5 +1,8 @@
 // util.js (JM-A04): pembantu murni, tanpa D1. Dipakai router dan semua modul rute.
 
+// Kode teknologi halaman /teknologi/<kode> dan jenis Ikuti 'teknologi' (satu daftar putih).
+export const NAMA_TEKNOLOGI = { surya: "Energi surya", bayu: "Energi bayu", hidro: "Hidro", "panas-bumi": "Panas bumi", bioenergi: "Bioenergi", "biomassa-sampah": "Sampah menjadi energi", sampah: "Sampah menjadi energi", penyimpanan: "Penyimpanan energi", hidrogen: "Hidrogen", nuklir: "Nuklir" };
+
 export const RE_EMAIL = /^[^\s@]{1,64}@[^\s@.]+(\.[^\s@.]+)+$/;
 
 // Surel untuk catatan jejak: dua huruf awal nama dan satu huruf awal domain, sisanya bintang (mis. "ab***@d***.id").

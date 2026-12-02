@@ -1,14 +1,15 @@
 // admin.js: koreksi publik + putusan, statistik agregat, konten beranda, jejak admin (migrasi 0010). Semua D1 lewat hak.js.
 import * as hak from "./hak.js";
-import { bacaBiner, bacaBody, cacheTepi, gagal, ipHash, json, perlu, PRIVAT, sha } from "./util.js";
+import { petaHalaman } from "./lalin.js";
+import { bacaBiner, bacaBody, bacaPotret, cacheTepi, gagal, ipHash, json, perlu, PRIVAT, sha } from "./util.js";
 
 const ADM = ["admin", "super"];
 const KURASI = ["kurator", "admin", "super"]; // koreksi: sel MATRIKS T
 const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_aktif" }, 503, PRIVAT);
 const str = (v, min, max) => typeof v === "string" && v.trim().length >= min && v.trim().length <= max;
-const ENTITAS = ["organisasi", "proyek", "regulasi", "orang"];
+const ENTITAS = ["organisasi", "proyek", "regulasi", "orang", "dataset"]; // dataset (0056): entitas_id = nama berkas potret di katalog_data.json
 const TERLARANG = /nik|alamat|lahir|agama|kawin|biometrik|sandi|garam/i; // KPV §1 butir 3: data terlarang tak diterima
-const RE_ID = /^[A-Za-z0-9_.:-]{1,80}$/, RE_KOLOM = /^[a-z0-9_]{1,60}$/;
+const RE_ID = /^[A-Za-z0-9_.:-]{1,80}$/, RE_KOLOM = /^[a-z0-9_]{1,60}$/, RE_BERKAS = /^[a-z0-9_-]+(\/[a-z0-9_.-]+)*\.json$/;
 
 // Kata cari: huruf kecil, spasi dirapatkan, maks 60; dibuang bila mirip surel/telepon (>= 8 digit) atau < 2 huruf.
 export function normalisasiCari(v) {
@@ -30,11 +31,16 @@ export const rute = {
   "POST /api/koreksi": async (req, env) => {
     const b = await bacaBody(req, 8192);
     const sumber = b.sumber_url == null || b.sumber_url === "" ? null : b.sumber_url;
-    if (!ENTITAS.includes(b.entitas) || !RE_ID.test(String(b.entitas_id ?? "")) || !RE_KOLOM.test(String(b.kolom ?? "")) || TERLARANG.test(b.kolom)
+    const ds = b.entitas === "dataset";
+    // dataset: nama berkas berjalur (cari/berita.json) dan nilai yang tampil di layar (wajib); entitas lain tidak menerima nilai_tampil.
+    if (ds ? !(typeof b.entitas_id === "string" && b.entitas_id.length <= 80 && RE_BERKAS.test(b.entitas_id) && str(b.nilai_tampil, 1, 500)) : b.nilai_tampil !== undefined) return gagal("masukan_salah", 422);
+    if (!ENTITAS.includes(b.entitas) || !(ds || RE_ID.test(String(b.entitas_id ?? ""))) || !RE_KOLOM.test(String(b.kolom ?? "")) || TERLARANG.test(b.kolom)
       || !str(b.nilai_usulan, 1, 2000) || !str(b.alasan, 1, 1000)
       || (sumber !== null && !(typeof sumber === "string" && /^https:\/\/[^\s]{4,}$/.test(sumber) && sumber.length <= 600))) return gagal("masukan_salah", 422);
     if ((await hak.sistem.catatLaju(env, "koreksi:" + await ipHash(env, req), 3600)) > 5) return gagal("laju_terlampaui");
-    const r = await hak.koreksiBaru(env, { entitas: b.entitas, entitas_id: b.entitas_id, kolom: b.kolom, nilai_usulan: b.nilai_usulan.trim(), alasan: b.alasan.trim(), sumber_url: sumber });
+    if (ds && !((await bacaPotret(env, req, "katalog_data"))?.berkas ?? []).some((x) => x?.berkas === b.entitas_id)) return gagal("tidak_ditemukan"); // sesudah laju: katalog ~450 KB
+    const r = await hak.koreksiBaru(env, { entitas: b.entitas, entitas_id: b.entitas_id, kolom: b.kolom, nilai_usulan: b.nilai_usulan.trim(), alasan: b.alasan.trim(), sumber_url: sumber,
+      nilai_tampil: ds ? b.nilai_tampil.trim() : null });
     return r ? json({ id: r.id }, 201, PRIVAT) : NONAKTIF();
   },
 
@@ -68,6 +74,15 @@ export const rute = {
     const r = new URL(req.url).searchParams.get("r") ?? "7h";
     if (!["24j", "7h", "30h", "semua"].includes(r)) return gagal("masukan_salah", 422);
     const d = await hak.lalinAdmin(env, akun, r);
+    return d ? json(d, 200, PRIVAT) : NONAKTIF();
+  },
+
+  // Halaman tak terpakai (sisa audit 98): GET /api/admin/lalin/tak-terpakai?hari=30|90 -> kunjungan orang per halaman public/*.html, urut naik.
+  "GET /api/admin/lalin/tak-terpakai": async (req, env, ctx, p) => {
+    const akun = perlu(p, ADM);
+    const h = new URL(req.url).searchParams.get("hari") ?? "30";
+    if (!["30", "90"].includes(h)) return gagal("masukan_salah", 422);
+    const d = await hak.lalinTakTerpakai(env, akun, Number(h), petaHalaman());
     return d ? json(d, 200, PRIVAT) : NONAKTIF();
   },
 

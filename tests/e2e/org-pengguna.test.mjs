@@ -134,7 +134,9 @@ test("peran anggota tidak mendapat hak organisasi (hanya pemilik dan pengelola)"
   const daftar = await j("GET", `/api/org/${ORG}/pengguna`, biasa.cookie);
   assert.equal(daftar.status, 200);
   assert.equal(daftar.json.lengkap, false);
-  assert.ok(daftar.json.pengguna.every((x) => Object.keys(x).every((k) => ["nama", "saya"].includes(k))), "anggota hanya melihat nama");
+  // Kontrak layar 6d (sisa audit): id keanggotaan hanya pada baris diri sendiri (tombol Keluar); baris lain tetap hanya nama.
+  assert.ok(daftar.json.pengguna.every((x) => Object.keys(x).every((k) => (x.saya ? ["id", "nama", "saya"] : ["nama", "saya"]).includes(k))), "anggota hanya melihat nama");
+  assert.equal(daftar.json.pengguna.find((x) => x.saya)?.id, await idKeanggotaan(biasa.id), "id diri sendiri");
   assert.deepEqual(daftar.json.undangan, []);
   globalThis.__biasa = biasa;
 });

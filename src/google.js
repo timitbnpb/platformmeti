@@ -3,6 +3,7 @@
 import * as hak from "./hak.js";
 import { acak, gagal, ipHash, jalurAman, sha, samaTetap } from "./util.js";
 import { infoSesi } from "./ua.js";
+import { mintaLangkahDua } from "./totp.js";
 
 const UMUR = 14 * 86400, TTL = 600, BATAS = 10, JENDELA = 900;
 const KUKI = "google_oidc", JALUR_KUKI = "/api/masuk/google";
@@ -98,6 +99,9 @@ async function kembali(req, env) {
   if (!akun) return galat("google_tidak_terdaftar", ke);
   if (akun.status !== "aktif") return galat(akun.status === "menunggu" ? "google_menunggu" : "google_nonaktif", ke);
 
+  // Akun ber-TOTP: Google hanya langkah pertama. Tiket di fragmen (tidak terkirim ke server atau log); layar /masuk meneruskannya ke POST /api/masuk/totp.
+  const tiket = await mintaLangkahDua(env, akun.id, "google", ke);
+  if (tiket) return alih(`/masuk${ke !== "/" ? "?ke=" + encodeURIComponent(ke) : ""}#totp=${tiket}`, kukiSet("", 0));
   const token = acak(32);
   await hak.catatSesi(env, { idHash: await sha(token), akunId: akun.id, peran: akun.peran, sampai: Math.floor(Date.now() / 1000) + UMUR, ipHash: ip, info: infoSesi(req), lewat: "google" });
   return alih(akun.wajib_ganti ? "/ganti-sandi?ke=" + encodeURIComponent(ke) : ke,

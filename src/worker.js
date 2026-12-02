@@ -1,6 +1,7 @@
 // worker.js (JM-A05): router objek "METODE /path/:id" + penjaga halaman terkunci. Satu try/catch untuk semua galat.
 import { rute as ruteSesi } from "./sesi.js";
 import { rute as ruteGoogle, googleAktif } from "./google.js";
+import { rute as ruteTotp } from "./totp.js";
 import { rute as ruteAkun } from "./akun.js";
 import { rute as ruteAgenda } from "./agenda.js";
 import { rute as ruteRiwayat } from "./riwayat.js";
@@ -18,7 +19,7 @@ import { rute as ruteMetiWilayah, namaProvinsi } from "./meti_wilayah.js";
 import { rute as rutePesan } from "./pesan.js";
 import { rute as ruteProfilAkun } from "./profil_akun.js";
 import { rute as ruteKta } from "./kta.js";
-import { rute as ruteIkuti } from "./ikuti.js";
+import { rute as ruteIkuti, catatStatusRegulasi } from "./ikuti.js";
 import { rute as rutePortal } from "./portal.js";
 import { rute as ruteWilayahKelola } from "./wilayah_kelola.js";
 import { rute as ruteDaftar } from "./daftar.js";
@@ -30,6 +31,7 @@ import { rute as ruteHukum } from "./hukum.js";
 import { tujuanAlihTek } from "./alih_tek.js";
 import { rute as ruteTanya } from "./tanya.js";
 import { rute as ruteKeyakinan } from "./keyakinan.js";
+import { rute as ruteSurvei } from "./survei.js";
 import { rute as ruteAkademi } from "./akademi.js";
 import { rute as ruteKiriman } from "./kiriman.js";
 import { rute as ruteJejaring } from "./jejaring.js";
@@ -50,7 +52,7 @@ import { halamanProfil } from "./profil.js";
 import { halamanSiaran } from "./siaran.js";
 import { halamanOg, sisipOg } from "./og.js";
 import { halamanSematan } from "./sematan.js";
-import { bacaPotret, gagal, gantiJudul, halamanHtml, json, peringatSalt, PRIVAT, sha } from "./util.js";
+import { bacaPotret, gagal, gantiJudul, halamanHtml, json, NAMA_TEKNOLOGI, peringatSalt, PRIVAT, sha } from "./util.js";
 
 const rutePemilik = {
   // Publik; satu SELECT 1 lewat hak.js.
@@ -76,7 +78,7 @@ const rutePemilik = {
 };
 
 // Tabel rute dikompilasi sekali: { metode, bagian[], fn }.
-const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteBeranda, ...ruteRilis, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
+const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteBeranda, ...ruteRilis, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
   const [metode, jalur] = k.split(" ");
   return { metode, bagian: jalur.split("/").slice(1), fn };
 });
@@ -124,7 +126,7 @@ async function icsSah(env, t) {
 // Seluruh situs di balik login (KEPUTUSAN 7 Nov 2026): hanya alur masuk, aset yang dibutuhkannya, dan API masuk yang terbuka.
 const PUBLIK = /^\/((masuk|aktivasi|ganti-sandi|404)(\.html)?|masuk\.js|kta_v\.js|sertifikat_v\.js|kta\.css|tema\.js|i18n\.js|404\.js|langganan(\.html|\.js|\.css)?|daftar(\.html|\.js|\.css)?|daftar\/lacak(\/[0-9a-f]{64})?|berhenti|favicon[^/]*|robots\.txt)$|^\/inti\/[^/]+\.(css|js)$|^\/i18n\/|^\/img\/(logo|ikon)[^/]*$|^\/img\/logo\/meti(-vertikal-611)?\.png$|^\/img\/logo\/(org|mitra)\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/mitra\/[a-z0-9._-]+\.(png|webp|svg|jpg)$|^\/img\/bendera\/(id|gb|us|cn)\.svg$|^\/img\/beranda\/[^/]+\.webp$|^\/fonts\/|^\/kta\/v\/\d{1,9}\.[0-9a-f]{32}$|^\/sertifikat\/[va]\/\d{1,9}\.[0-9a-f]{32}$|^\/data\/keanggotaan\.json$/;
 // /api/langganan(/berhenti): ajakan publik newsletter (K19 turunan); rute lain di langganan.js tetap menagih sesi lewat perlu().
-const API_PUBLIK = new Set(["/api/masuk", "/api/masuk/google", "/api/masuk/google/kembali", "/api/keluar", "/api/status", "/api/aktivasi", "/api/saya", "/api/langganan", "/api/langganan/berhenti",
+const API_PUBLIK = new Set(["/api/masuk", "/api/masuk/totp", "/api/masuk/google", "/api/masuk/google/kembali", "/api/keluar", "/api/status", "/api/aktivasi", "/api/saya", "/api/langganan", "/api/langganan/berhenti",
   // Pendaftaran anggota mandiri (8 Nov 2026): tamu boleh mendaftar, melacak lewat token (di badan), dan mengunggah bukti iuran.
   "/api/daftar", "/api/daftar/foto", "/api/daftar/lacak", "/api/daftar/bukti", "/api/daftar/bayar-online", "/api/daftar/midtrans/notifikasi"]);
 
@@ -176,7 +178,6 @@ const TERKUNCI = [
   { re: /^\/direktori\/?$/, aset: "/direktori", peran: null, ke: "/direktori" },
   { re: /^\/admin(\/.*)?$/, aset: "/admin", peran: ["admin", "super"], ke: "/admin" },
 ];
-const NAMA_TEKNOLOGI = { surya: "Energi surya", bayu: "Energi bayu", hidro: "Hidro", "panas-bumi": "Panas bumi", bioenergi: "Bioenergi", "biomassa-sampah": "Sampah menjadi energi", sampah: "Sampah menjadi energi", penyimpanan: "Penyimpanan energi", hidrogen: "Hidrogen", nuklir: "Nuklir" };
 const NAMA_BIDANG = { organisasi: "Organisasi & antarlembaga", advokasi: "Advokasi & regulasi", sdm: "SDM & sertifikasi", pendanaan: "Pendanaan & investasi", umkm: "UMKM & koperasi", esg: "ESG", komunikasi: "Komunikasi publik", internasional: "Kerja sama internasional", data: "Data & digital" };
 const TIDAK_ADA = () => new Response("Tidak ditemukan", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
 const LANGSUNG_404 = /^\/(direktori|admin)\.html$/;
@@ -371,6 +372,7 @@ export default {
   async scheduled(ev, env, ctx) {
     ctx?.waitUntil?.(hak.sistem.sapu(env).catch((e) => console.error("sapu", e?.message)));
     ctx?.waitUntil?.(perbaruiRentang(env).catch((e) => console.error("rentang-ip", e?.message)));
+    ctx?.waitUntil?.(catatStatusRegulasi(env).then((h) => console.log("regulasi-status", JSON.stringify(h))).catch((e) => console.error("regulasi-status", e?.message)));
     ctx?.waitUntil?.(perbaruiSosmed(env).then((h) => console.log("sosmed", JSON.stringify(h))).catch((e) => console.error("sosmed", e?.message)));
     // F65-215, 216: hanya MENGANTREKAN pengingat dan MERAKIT draf buletin (Senin). Tidak ada pengiriman surel di sini (K19).
     ctx?.waitUntil?.(jalankanPengingat(env).then((h) => console.log("pengingat", JSON.stringify(h))).catch((e) => console.error("pengingat", e?.message)));

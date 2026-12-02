@@ -83,6 +83,9 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Kategori dan kursi organisasi; admin dan super menetapkan {org_atur} | - | - | B | B | B | T | T |
 | Undangan ke organisasi; hanya pemilik atau pengelola organisasi itu, hanya hash tersimpan {org_undangan} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Tim organisasi (G45-103, fitur 65); akun hanya baris organisasinya sendiri, peran organisasi diperiksa orgPeran, admin dan super semua {org_anggota} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Masuk dua langkah TOTP (sisa audit 29), opt-in; milik sendiri semua peran, rahasia terenkripsi AES-GCM, kode pemulihan hanya hash; tidak ada peran yang membaca atau mereset TOTP akun lain {akun_totp} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
+| Survei anggota tahunan (sisa audit 69); satu jawaban terstruktur per akun per tahun, hanya miliknya, tanpa teks bebas {survei_tahunan} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
+| Agregat survei tahunan (sisa audit 69); hasil fungsi, sel di bawah 5 ditekan, tahun dengan penjawab di bawah 5 tidak keluar {survei_agregat} | - | - | B | - | - | B | B |
 
 Penjelasan dan aturan sel:
 

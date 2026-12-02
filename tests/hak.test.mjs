@@ -42,6 +42,9 @@ const KPV = {
   org_atur: "- - B B B T T",
   org_undangan: "- daftar daftar daftar daftar T T",
   org_anggota: "- daftar daftar daftar daftar T T",
+  akun_totp: "- daftar daftar daftar daftar daftar daftar",
+  survei_tahunan: "- daftar daftar daftar daftar daftar daftar",
+  survei_agregat: "- - B - - B B",
 };
 const KODE_KPV = (s) => s.split(" ").map((x) => ({ "-": "-", B: "B", T: "T", "B(prov)": "B prov", diri: "T diri", "bukan-super": "T bukan-super",
   cabut: "T cabut", "cabut-bukan-super": "T cabut bukan-super", kirim: "T kirim", "kirim(prov)": "T kirim prov", daftar: "T daftar", sah: "B sah", putus: "T putus", catat: "T catat", konten: "B konten", tinjau: "T tinjau", milik: "T milik" })[x]);

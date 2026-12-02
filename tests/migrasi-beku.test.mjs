@@ -60,6 +60,11 @@ const BEKU = {
   "0048_klub_pembeli.sql": "0e8c59f2c741ebaa900a277ef668beca0e84402651bb8495048d17b0859afdf9",
   "0049_rilis_tur.sql": "b966925b6776d502a9cee504bb64ede23353e9bc1113a8806b40c483505635a4",
   "0050_macet_tinjau.sql": "2bc8e77e7ce4159cec1ec2f0dd3d7493c83972662c8e336b79fb63b915f8647c",
+  "0051_sikap_penyunting.sql": "c901ae80fa728df2e07dea7b1eff01645e88734b6ed1f4acf937e84738ed536d",
+  "0052_totp.sql": "fc830c76670b55e8009dc8b180fee31f47a37fcf262991eec1c008ac5e47d8fc",
+  "0053_ikuti_teknologi.sql": "ebc516a87051097e7e28fa023a04209808728f6b55220f293ebac64a60ca5be4",
+  "0054_regulasi_status.sql": "591a26430cb558d2d7258980281807736144b6be7ceffbbd6e800262a3d2ba21",
+  "0055_survei_tahunan.sql": "0b4b066553804cd7606c6ff4d5d21cdf3b926910408fb9badf31f88fbe039142",
 };
 const berkas = readdirSync(DIR).filter((f) => f.endsWith(".sql")).sort();
 

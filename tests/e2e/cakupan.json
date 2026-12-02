@@ -45,6 +45,7 @@
       "GET /api/admin/kta/:id/bukti": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/kuis/:rekaman": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/lalin": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/lalin/tak-terpakai": "tests/e2e/sisa-audit.test.mjs",
       "GET /api/admin/langganan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/macet": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/meti-wilayah": "tests/e2e/rute-peran.test.mjs",
@@ -168,6 +169,7 @@
       "GET /api/profil/:id/foto": "tests/e2e/rute-peran.test.mjs",
       "GET /api/profil/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/profil/saya/sesi": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/profil/saya/totp": "tests/e2e/totp.test.mjs",
       "GET /api/proyek-dana": "tests/e2e/rute-peran.test.mjs",
       "GET /api/proyek-foto/:fid": "tests/e2e/rute-peran.test.mjs",
       "GET /api/proyek/:id/foto": "tests/e2e/rute-peran.test.mjs",
@@ -186,6 +188,8 @@
       "GET /api/status": "tests/e2e/rute-peran.test.mjs",
       "GET /api/surel/cek": "tests/e2e/rute-peran.test.mjs",
       "GET /api/surel/saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/survei-tahunan": "tests/e2e/sisa-audit.test.mjs",
+      "GET /api/survei-tahunan/agregat": "tests/e2e/sisa-audit.test.mjs",
       "GET /api/tur": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/berkas/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/kelola": "tests/e2e/rute-peran.test.mjs",
@@ -288,6 +292,7 @@
       "POST /api/langganan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/langganan/berhenti": "tests/e2e/rute-peran.test.mjs",
       "POST /api/masuk": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/masuk/totp": "tests/e2e/totp.test.mjs",
       "POST /api/mentor": "tests/e2e/rute-peran.test.mjs",
       "POST /api/mentor/:id/minta": "tests/e2e/rute-peran.test.mjs",
       "POST /api/meti-wilayah/ajuan": "tests/e2e/rute-peran.test.mjs",
@@ -318,6 +323,9 @@
       "POST /api/profil/saya/foto": "tests/e2e/rute-peran.test.mjs",
       "POST /api/profil/saya/riwayat": "tests/e2e/rute-peran.test.mjs",
       "POST /api/profil/saya/sesi/keluar-lain": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/profil/saya/totp/aktifkan": "tests/e2e/totp.test.mjs",
+      "POST /api/profil/saya/totp/matikan": "tests/e2e/totp.test.mjs",
+      "POST /api/profil/saya/totp/mulai": "tests/e2e/totp.test.mjs",
       "POST /api/proyek/:id/dana": "tests/e2e/rute-peran.test.mjs",
       "POST /api/proyek/:id/foto": "tests/e2e/rute-peran.test.mjs",
       "POST /api/proyek/:id/laporan": "tests/e2e/rute-peran.test.mjs",
@@ -328,6 +336,7 @@
       "POST /api/roadmap/suka": "tests/roadmap.test.mjs",
       "POST /api/statistik": "tests/e2e/rute-peran.test.mjs",
       "POST /api/surel": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/survei-tahunan": "tests/e2e/sisa-audit.test.mjs",
       "POST /api/tanya": "tests/e2e/rute-peran.test.mjs",
       "POST /api/tur/:tur/selesai": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/konten-beranda": "tests/e2e/rute-peran.test.mjs",
@@ -915,6 +924,19 @@
         ]
       },
       "GET /api/admin/lalin": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/lalin/tak-terpakai": {
         "benar": [
           "admin",
           "super"
@@ -2521,6 +2543,19 @@
           "tamu"
         ]
       },
+      "GET /api/profil/saya/totp": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/proyek-dana": {
         "benar": [
           "anggota",
@@ -2751,6 +2786,32 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "GET /api/survei-tahunan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/survei-tahunan/agregat": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
         ]
       },
       "GET /api/tur": {
@@ -4069,6 +4130,18 @@
         ],
         "salah": []
       },
+      "POST /api/masuk/totp": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
+      },
       "POST /api/mentor": {
         "benar": [
           "anggota",
@@ -4459,6 +4532,45 @@
           "tamu"
         ]
       },
+      "POST /api/profil/saya/totp/aktifkan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/profil/saya/totp/matikan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/profil/saya/totp/mulai": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/proyek/:id/dana": {
         "benar": [
           "anggota",
@@ -4577,6 +4689,19 @@
         ]
       },
       "POST /api/surel": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/survei-tahunan": {
         "benar": [
           "anggota",
           "pengurus",
@@ -4867,9 +4992,10 @@
       "POST /api/daftar/midtrans/notifikasi": "Pendaftaran anggota mandiri 8 Nov 2026, tamu boleh mendaftar/melacak/mengunggah bukti (API_PUBLIK).",
       "POST /api/langganan": "Ajakan newsletter publik, K19 turunan (API_PUBLIK).",
       "POST /api/langganan/berhenti": "Berhenti newsletter bertoken (API_PUBLIK).",
-      "POST /api/masuk": "Alur masuk (API_PUBLIK)."
+      "POST /api/masuk": "Alur masuk (API_PUBLIK).",
+      "POST /api/masuk/totp": "Langkah kedua masuk (API_PUBLIK): sesi belum ada; bukti = tiket 5 menit dari sandi atau Google + kode TOTP atau pemulihan, laju per IP dan per akun."
     },
-    "jumlah_minimal": 349,
+    "jumlah_minimal": 358,
     "belum_batas": 2
   }
 }

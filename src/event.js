@@ -68,14 +68,17 @@ export const rute = {
   // Semua akun masuk: pengaturan tiap acara (publik: tanpa baris orang lain), jumlah terdaftar, dan pendaftaran milik sendiri.
   "GET /api/event": async (req, env, ctx, p) => {
     const akun = perlu(p);
-    const [atur, hitung, saya] = await Promise.all([
+    const [atur, hitung, saya, hadir] = await Promise.all([
       hak.baca(env, akun, "event_atur", {}), hak.eventHitung(env, akun),
-      hak.baca(env, akun, "event_daftar", { where: { akun_id: akun.id } }),
+      hak.baca(env, akun, "event_daftar", { where: { akun_id: akun.id } }), hak.eventHadirSaya(env, akun),
     ]);
+    // hadir_pada dan URL verifikasi sertifikat (hadir + acara ditutup, sama dengan /tiket); selain itu null.
+    const sert = async (d) => { const h = hadir[d.id]; return h?.ditutup && d.status === "terdaftar" ? new URL("/sertifikat/v/" + (await tokenEvent(env, "sert", h)), req.url).href : null; };
     return json({
       atur: Object.fromEntries(atur.map((a) => [a.event_id, { ...tampilAtur(a), terdaftar: hitung[a.event_id] ?? 0 }])),
       terdaftar: hitung,
-      saya: saya.map((d) => ({ event_id: d.event_id, jumlah: d.jumlah, instansi: d.instansi, telepon: d.telepon, catatan: d.catatan, status: d.status, waktu: d.waktu })),
+      saya: await Promise.all(saya.map(async (d) => ({ event_id: d.event_id, jumlah: d.jumlah, instansi: d.instansi, telepon: d.telepon, catatan: d.catatan, status: d.status, waktu: d.waktu,
+        hadir_pada: (d.status === "terdaftar" && hadir[d.id]?.hadir_pada) || null, sertifikat: await sert(d) }))),
       akun: { nama: akun.nama, surel: akun.surel },
     }, 200, PRIVAT);
   },

@@ -2,6 +2,7 @@
 import * as hak from "./hak.js";
 import { hashSandi, cocokSandi, hashPalsu, perluRehash, sandiSah } from "./sandi.js";
 import { infoSesi } from "./ua.js";
+import { mintaLangkahDua } from "./totp.js";
 import { Galat, RE_EMAIL, acak, bacaBody, gagal, ipHash, json, perlu, samarSurel, sha } from "./util.js";
 
 const UMUR = 14 * 86400;
@@ -43,6 +44,9 @@ async function masuk(req, env) {
     const h = await hashSandi(b.sandi);
     await hak.rehashSandi(env, akun.id, h.hash, h.garam, h.iterasi);
   }
+  // Akun ber-TOTP (opt-in, 0052): sandi benar belum membuat sesi; tiket 5 menit untuk POST /api/masuk/totp.
+  const tiket = await mintaLangkahDua(env, akun.id, "sandi");
+  if (tiket) return json({ perlu_totp: true, tiket }, 200, { "cache-control": "private, no-store" });
   const token = acak(32);
   await hak.catatSesi(env, { idHash: await sha(token), akunId: akun.id, peran: akun.peran, sampai: Math.floor(Date.now() / 1000) + UMUR, ipHash: ip, info: infoSesi(req) });
   return json({ peran: akun.peran, nama: akun.nama, bahasa: akun.bahasa, wajib_ganti: !!akun.wajib_ganti }, 200, { "set-cookie": cookie(token, UMUR) });
