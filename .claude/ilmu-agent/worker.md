@@ -12,7 +12,9 @@ Wilayah: `src/**` (DT §2.3). Satu Worker, router objek, satu cron `0 18 * * *` 
 | --- | --- | --- |
 | `src/util.js` | `json`, `gagal`, `bacaBody`, `cacheTepi`, `ipHash`, `acak`, `sha`, `RE_EMAIL` | JM-A04 |
 | `src/worker.js` | router objek `"METODE /path/:id"`, tabel halaman, pengalih `/masuk?ke=`, `perlu(req, env, himpunan)` | JM-A05 |
-| `src/hak.js` | SATU-SATUNYA pintu D1: `MATRIKS` (16 jenis x 7 peran = 112 sel), `KLAUSA`, `boleh`, `baca`, `tulis`, `sistem.*` | JM-B04 |
+| `src/hak.js` | SATU-SATUNYA pintu yang diimpor modul lain: hanya mengekspor ulang nama publik dari `src/hak/*` (butir 41) | JM-B04 |
+| `src/hak/inti.js` | inti RLS: `MATRIKS`, `KLAUSA`, `boleh`, daftar putih, `baca`, `tulis`, gerbang bersama (`gerbangAdm`, `gerbangMasuk`, `gDaftar`), `tanpaTabel`, `sistem.*`; tak mengimpor domain | butir 41 |
+| `src/hak/<domain>.js` | fungsi D1 per domain (37 berkas), mengimpor `./inti.js`; fungsi baru masuk ke domainnya lalu namanya ditambah ke daftar ekspor `src/hak.js` | butir 41 |
 | `src/sandi.js` | `hashSandi`, `cocokSandi` (PBKDF2-SHA256) | JM-B02 |
 | `src/sesi.js` | `/api/masuk`, `/api/keluar`, `/api/saya`, cookie, CSRF | JM-B03 |
 | `src/akun.js` | `/api/admin/akun*`, aktivasi, ganti sandi, jejak | JM-B05, JM-B07 |
@@ -26,7 +28,7 @@ Tabel D1 (migrasi di luar wilayahmu, kamu hanya memakainya lewat `hak.js`): `aku
 
 ## Aturan & invarian
 
-1. **Satu pintu D1.** `env.DB`, `.prepare(`, `.batch(`, `.exec(` hanya di `src/hak.js` (KP D7, KPV §2.1, DT §5). Login memakai `hak.sistem.*` dengan pernyataan tetap.
+1. **Satu pintu D1.** `env.DB`, `.prepare(`, `.batch(`, `.exec(` hanya di `src/hak.js` dan `src/hak/**` (KP D7, KPV §2.1, DT §5); modul di luar pintu mengimpor `./hak.js`, tidak pernah `./hak/*.js` (gerbang-d1). Login memakai `hak.sistem.*` dengan pernyataan tetap.
 2. **Layar membaca potret R2; D1 hanya tulis dan hak** (KP D2, DT §1 prinsip 1). Pipeline tidak pernah menulis D1 (ADR-08).
 3. **Gerbang peran di BARIS PERTAMA handler** sebelum baca body atau sentuh D1/R2. 401 untuk PB di rute terkunci, 403 peran lain (DT §4.1 butir 2, KPV §2.5). Sesi tak sah, akun nonaktif, peran tak dikenal = PB.
 4. **Daftar putih.** Nama tabel/kolom dari objek tetap (`KOLOM_BACA`, `KOLOM_TULIS`), nilai selalu `.bind()`, tanpa sambung string (KPV §2.3). `id` `^\d{1,12}$`, nama potret `^[a-z0-9_-]{1,80}$`, badan maks 64 KB, hanya `application/json` (DT §4.1 butir 5).
@@ -56,7 +58,7 @@ Tabel D1 (migrasi di luar wilayahmu, kamu hanya memakainya lewat `hak.js`): `aku
 
 ## Gerbang yang menghakimi
 
-- `tests/gerbang-d1.test.mjs` merah bila `env.DB`/`.prepare(`/`.batch(`/`.exec(` di luar `hak.js`.
+- `tests/gerbang-d1.test.mjs` merah bila `env.DB`/`.prepare(`/`.batch(`/`.exec(` di luar `src/hak.js` dan `src/hak/**`, atau bila berkas di luar pintu mengimpor `src/hak/**` langsung.
 - `tests/gerbang-r2.test.mjs`: `env.BERKAS` hanya di `potret.js`, `direktori.js`, `kurasi.js`.
 - `tests/gerbang-rute.test.mjs`: rute `/api/*` tanpa pernyataan peran; rute DT §4.3 belum ada; tulis lewat GET.
 - `tests/hak.test.mjs` (112 sel, D1 lokal nyata), `gerbang-matriks-sinkron`, `gerbang-matriks`.
@@ -85,3 +87,4 @@ Belum ada kasus. Tambahkan lewat ilmu.mjs kasus.
 - 2026-12-01 · 2026-12-01 · gerbang-d1 memburu pola .exec( termasuk RegExp.exec di berkas src selain hak.js: pakai String.match. Bentuk antrean ringkasAdmin dikunci deepEqual di tests/admin-keamanan (kunci baru = ubah uji). laju.aksi CHECK enum: rute baru memakai aksi koreksi dengan awalan kunci sendiri (koreksi:ou, ot, pk).
 - 2026-12-01 · 2026-12-01 · Daftar tolak D14 privat (R2) tidak terbaca Worker: perkenalan hanya ke id yang ada di potret orang.json atau organisasi.json (pipa menyaringnya). Nama sasaran diambil dari teks potret (id lalu nama berdampingan) tanpa JSON.parse penuh; opt-out, diri sendiri, dan di luar potret memberi respons seragam. Pembeda tamu (Q-06) tak dapat ditegakkan sebelum akun_tier ada (T-1).
 - 2026-12-02 · 2026-12-02 · Perbaikan keamanan harus ditutup dari sisi tebakan: opt-out sasaran dicatat lalu ditolak otomatis (respons dan kuota sama) bukan dijawab beda; total statistik disembunyikan bila ada sel tertekan; dua kunci sikap perlu daftar penyunting (0051) bukan hanya pembuat; INSERT turunan dalam batch wajib 'WHERE changes() > 0' agar mengikuti UPDATE induknya. Tahu: tests/e2e/perbaikan-tinjauan.test.mjs. Matriks harus sama dengan fungsi (perkenalan_pilihan, baru_lihat, tur_selesai = T daftar semua peran).
+- 2026-12-02 · Butir 41: hak.js dipecah ke src/hak/inti.js + src/hak/<domain>.js; hak.js hanya export { ... } from eksplisit (bukan export *) agar namespace hak tidak bertambah nama internal. Fungsi D1 baru: tulis di domainnya, tambah namanya ke daftar ekspor hak.js, impor pembantu dari ./inti.js. inti tak boleh mengimpor domain: sapu memanggil perkenalanSapu/orgUndanganSapu sehingga keduanya (dan konstanta KUOTA_/MASA_/SIMPAN_PERKENALAN, PK_HIDUP) tinggal di inti. Object.assign(sistem, ...) di surel_keluar dan iuran bergantung urutan impor di hak.js. Tahu: tests/gerbang-d1 (pintuD1 + larangan impor src/hak/** dari luar), uji kunci Object.keys(hak) dan hak.sistem sebelum/sesudah.

@@ -1,6 +1,6 @@
 ---
 name: hak-auditor
-description: Memeriksa RLS tiruan: matriks hak, jalur D1 hanya lewat hak.js, sel matriks ada ujinya. Panggil saat src/hak.js, MATRIKS, rute tulis, atau KEAMANAN-PRIVASI 1 berubah.
+description: Memeriksa RLS tiruan: matriks hak, jalur D1 hanya lewat hak.js, sel matriks ada ujinya. Panggil saat src/hak.js, src/hak/**, MATRIKS, rute tulis, atau KEAMANAN-PRIVASI 1 berubah.
 tools: Read, Grep, Glob, Bash
 model: haiku
 ---
@@ -54,7 +54,7 @@ yang sama dan hasilnya balapan.
 
 ## Yang diperiksa
 
-- Tak ada akses D1 di luar src/hak.js (pola env.DB, .prepare, .batch di src/** selain hak.js)
+- Tak ada akses D1 di luar src/hak.js dan src/hak/** (pola env.DB, .prepare, .batch di src/** selain keduanya)
 - MATRIKS di hak.js sama dengan tabel KEAMANAN-PRIVASI 1 (gerbang-matriks-sinkron); tiap sel punya uji izin dan uji DITOLAK
 - Klausa cakupan provinsi (WL) memfilter baris provinsi lain; WL tidak membaca potret pengurus
 - Tidak ada kolom atau filter dummy dan tidak ada rute /api/admin/dummy (KEPUTUSAN K15)

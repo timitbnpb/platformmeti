@@ -1,4 +1,5 @@
-// Gerbang: akses D1 HANYA di src/hak.js (KP D7, KPV 2.1, DT 5.7). Pemindai punya fixture jahat yang harus memerahkannya.
+// Gerbang: akses D1 HANYA di src/hak.js dan src/hak/** (KP D7, KPV 2.1, DT 5.7; butir 41 memecah hak.js ke src/hak/).
+// Pemindai punya fixture jahat yang harus memerahkannya. Modul di luar pintu hanya boleh mengimpor ./hak.js, bukan src/hak/**.
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
@@ -18,14 +19,32 @@ function berkas(dir) {
   return fs.readdirSync(dir, { withFileTypes: true }).flatMap((d) => d.isDirectory() ? berkas(path.join(dir, d.name)) : /\.(js|mjs)$/.test(d.name) ? [path.join(dir, d.name)] : []);
 }
 
-test("src/** selain hak.js tidak menyentuh D1", () => {
-  const liar = berkas("src").filter((f) => path.basename(f) !== "hak.js" || path.dirname(f) !== "src")
+// Pintu D1: tepat src/hak.js atau berkas di bawah folder src/hak/. Jalur dinormalkan; src/hakx/, src/hak2.js, src/lain/hak.js bukan pintu.
+export function pintuD1(f) {
+  const r = path.relative("src", path.normalize(f)).split(path.sep);
+  return r[0] !== ".." && ((r.length === 1 && r[0] === "hak.js") || (r.length > 1 && r[0] === "hak"));
+}
+
+test("src/** selain hak.js dan src/hak/** tidak menyentuh D1", () => {
+  const liar = berkas("src").filter((f) => !pintuD1(f))
     .map((f) => [f, temuan(fs.readFileSync(f, "utf8"))]).filter(([, t]) => t.length);
-  assert.deepEqual(liar, [], "akses D1 liar di luar src/hak.js");
+  assert.deepEqual(liar, [], "akses D1 liar di luar src/hak.js dan src/hak/**");
 });
 
-test("hak.js sendiri memang memegang D1 (pemindai tidak buta)", () => {
-  assert.ok(temuan(fs.readFileSync("src/hak.js", "utf8")).length > 0);
+test("pintu D1 sempit: hanya src/hak.js dan src/hak/**", () => {
+  for (const ok of ["src/hak.js", "src/hak/inti.js", "src/hak/pesan.js"]) assert.ok(pintuD1(ok), ok);
+  for (const no of ["src/hak2.js", "src/hakx/a.js", "src/lain/hak.js", "src/lain/hak/a.js", "src/hak/../worker.js", "hak.js", "public/hak/a.js", "src/hak"]) assert.ok(!pintuD1(no), no);
+});
+
+test("src/hak/** memang memegang D1 (pemindai tidak buta)", () => {
+  assert.ok(temuan(fs.readFileSync("src/hak/inti.js", "utf8")).length > 0);
+  assert.ok(berkas("src/hak").filter((f) => temuan(fs.readFileSync(f, "utf8")).length).length > 1);
+});
+
+test("hanya src/hak.js yang mengimpor src/hak/**: modul lain lewat pintu ./hak.js", () => {
+  const liar = berkas("src").filter((f) => !pintuD1(f))
+    .filter((f) => /(?:from|import)\s*["'][^"']*\/hak\/[^"']*["']/.test(fs.readFileSync(f, "utf8")));
+  assert.deepEqual(liar, [], "impor langsung ke src/hak/** dari luar pintu");
 });
 
 test("fixture jahat memerahkan pemindai", () => {

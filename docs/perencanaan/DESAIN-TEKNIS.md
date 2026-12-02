@@ -36,7 +36,7 @@ Prinsip yang menentukan bentuknya:
 
 1. **Layar membaca JSON potret dari R2, D1 hanya untuk tulis dan hak** (KP D2). Kuota baca D1 Free 5 juta baris per hari pernah menjatuhkan situs asal; hitungan berat (graf, skor, sensus) dikerjakan pipeline dan hasilnya jadi JSON (R6 §4.1).
 2. **D1 hanya menyimpan tulisan manusia dan hak**: akun, sesi, kurasi, koreksi, riwayat, jejak (ADR-08). Data panen otomatis berada di R2 `panen/` dan digabung dengan kurasi saat potret dibangun; kunci penggabung adalah `entitas.kunci` (ALG §1). Akibatnya pipeline tidak pernah menulis ke D1 (KPV §2.9 dijawab di ADR-08).
-3. **Satu pintu D1** `src/hak.js` (KP D7, §5). Gerbang memindai seluruh `src/**`.
+3. **Satu pintu D1** `src/hak.js` (KP D7, §5). Gerbang memindai seluruh `src/**`; hanya `src/hak.js` dan `src/hak/**` boleh menyentuh D1, dan hanya `src/hak.js` yang mengimpor `src/hak/**` (butir 41).
 4. **Satu modul rumus** `public/algo.js` dan `public/taksonomi.js`: ES module yang dimuat Worker, Node (pipeline dan uji), dan layar. Tidak ada rumus ganda di Python; Python hanya memanen (ADR-03 menjelaskan pemuatan tanpa build step).
 5. **Tanpa build step dan tanpa framework** (KP D4). Pustaka luar hanya dari CDN ber-SRI yang terdaftar di CSP (KPV §8).
 
@@ -126,6 +126,8 @@ Catatan pemuatan skrip di HTML: `taksonomi.js` dan `algo.js` adalah ES module ya
 | --- | --- | --- |
 | `wrangler.jsonc`, `package.json`, `.gitignore`, `.dev.vars.example` | konfigurasi (potongan di §8.6) | JM-A02 |
 | `src/hak.js` | RLS: `MATRIKS`, `boleh`, `baca`, `tulis`, `hak.sistem.*` | JM-B04 |
+| `src/hak/inti.js` | inti RLS (butir 41): `MATRIKS`, `KLAUSA`, `boleh`, daftar putih tabel/kolom, `baca`, `tulis` (batch tulis + jejak), gerbang peran bersama (`gerbangAdm`, `gerbangMasuk`, `gDaftar`), `tanpaTabel`, galat, `sistem` (sesi, laju, aktivasi, sapu); tidak mengimpor modul domain | butir 41 |
+| `src/hak/<domain>.js` | fungsi D1 per domain, mengimpor `./inti.js` (dan domain lain tanpa siklus): `naskah`, `anggota`, `admin`, `pustaka`, `langganan`, `pesan`, `event`, `meti_wilayah`, `kta`, `profil`, `kotak`, `keamanan`, `ikuti`, `klaim`, `kerja`, `wilayah`, `lalin`, `pendaftaran`, `sosmed`, `konsultasi`, `hukum`, `surel`, `keyakinan`, `roadmap`, `akademi`, `kiriman`, `jejaring`, `surel_keluar`, `iuran`, `org`, `perkenalan`, `statistik`, `macet`, `sikap`, `klub`, `beranda`, `rilis`. `src/hak.js` hanya mengekspor ulang nama publik yang sama (`import * as hak` dan `hak.sistem` tidak berubah) | butir 41 |
 | `src/sandi.js` | `hashSandi`, `cocokSandi` (PBKDF2) | JM-B02 |
 | `src/sesi.js` | `POST /api/masuk`, `/api/keluar`, `GET /api/saya`, cookie, CSRF | JM-B03 |
 | `src/akun.js` | `/api/admin/akun*`, aktivasi, ganti sandi | JM-B05, JM-B07 |

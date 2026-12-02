@@ -131,7 +131,7 @@ test("plafon harian dan laju per admin ditegakkan SEBELUM AI dipanggil", async (
 
 test("penjaga statis: AI hanya dipanggil dari berkas yang dikenal, dan di ringkasan selalu sesudah laju dan plafon; tidak ada panggilan jaringan keluar", () => {
   const src = (f) => readFileSync(new URL("../src/" + f, import.meta.url), "utf8");
-  const pemanggil = readdirSync(new URL("../src/", import.meta.url)).filter((f) => f.endsWith(".js") && /\bAI\??\.run\b/.test(src(f))).sort();
+  const pemanggil = readdirSync(new URL("../src/", import.meta.url), { recursive: true }).filter((f) => f.endsWith(".js") && /\bAI\??\.run\b/.test(src(f))).sort();
   assert.deepEqual(pemanggil, ["direktori.js", "hukum.js", "tanya.js"], "berkas baru yang memanggil AI wajib ditinjau dan didaftarkan di sini beserta batas lajunya");
   const f = src("hukum.js"), buat = f.slice(f.indexOf("export async function ringkasanBuat"), f.indexOf("export const rute"));
   const iAi = buat.indexOf("env.AI.run("), iLaju = buat.indexOf("lajuHukum("), iPlafon = buat.indexOf("PLAFON_HARIAN");

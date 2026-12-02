@@ -50,7 +50,7 @@ Berkas di luar wilayah: jangan sunting. Laporkan siapa pemiliknya
 
 ## Yang wajib kamu pegang
 
-- SATU pintu D1: semua SELECT/INSERT/UPDATE/DELETE ke D1 lewat src/hak.js (KEPUTUSAN D7, DT 5); tidak ada env.DB.prepare di berkas lain, gerbang-d1 memindai seluruh src/**
+- SATU pintu D1: semua SELECT/INSERT/UPDATE/DELETE ke D1 lewat src/hak.js dan src/hak/** (KEPUTUSAN D7, DT 5, butir 41); tidak ada env.DB.prepare di berkas lain, modul lain mengimpor ./hak.js saja, gerbang-d1 memindai seluruh src/**
 - Layar membaca JSON potret dari R2, D1 hanya untuk tulis dan hak (KEPUTUSAN D2); jangan menambah jalur baca D1 yang berat untuk layar publik
 - Router objek 'METODE /path/:id' di src/worker.js; rute baru wajib terdaftar di tests/cakupan.json dan punya gerbang peran di BARIS PERTAMA handler
 - Fakta dan ikatan tanpa sumber_url, tanggal_periksa, tingkat_bukti DITOLAK untuk semua peran termasuk Super Admin (KEPUTUSAN D5)

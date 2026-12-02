@@ -55,7 +55,7 @@ yang sama dan hasilnya balapan.
 ## Yang diperiksa
 
 - Tiap handler rute punya gerbang peran di BARIS PERTAMA, sebelum baca body atau sentuh D1; rute tanpa login (PB) ditulis eksplisit
-- Tidak ada env.DB.prepare / env.DB.batch di luar src/hak.js
+- Tidak ada env.DB.prepare / env.DB.batch di luar src/hak.js dan src/hak/**
 - Rute tulis memeriksa CSRF dan batas laju; rute publik berbatas laju
 - Respons tidak membocorkan sandi, garam, aktivasi_hash, atau kolom pribadi
 - Rute baru terdaftar di tests/cakupan.json

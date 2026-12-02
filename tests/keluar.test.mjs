@@ -272,7 +272,7 @@ test("buletin: cron hanya merakit draf (Senin, sekali per minggu); tidak ada ant
 
 test("tidak ada pengirim surel di kode: tanpa host atau kunci penyedia di src", () => {
   const dir = new URL("../src/", import.meta.url);
-  for (const f of readdirSync(dir).filter((x) => x.endsWith(".js"))) {
+  for (const f of readdirSync(dir, { recursive: true }).filter((x) => x.endsWith(".js"))) { // termasuk src/hak/** (butir 41)
     const s = readFileSync(new URL(f, dir), "utf8");
     assert.ok(!/resend\.com|brevo\.com|sendgrid|mailgun|amazonses|mailchannels|send_email|RESEND_|BREVO_|SENDGRID_/i.test(s), f + " memuat penyedia surel");
   }

@@ -1,0 +1,128 @@
+// src/hak/event.js: fungsi domain event di balik pintu D1 hak.js. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
+import { boleh, jejakAdm, jejakTulis, peranEfektif, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { N_MIN_KEYAKINAN } from "./keyakinan.js";
+import { HARI_MS, tglLalin } from "./lalin.js";
+
+/* ========================================= event (RSVP) ========================================== */
+// Jumlah peserta terdaftar per acara: semua akun masuk boleh melihat angka (bukan baris orang lain).
+export async function eventHitung(env, akun) {
+  if (peranEfektif(akun) === "publik") throw tolak("event: harus masuk");
+  const r = await env.DB.prepare("SELECT event_id, coalesce(sum(jumlah), 0) AS n FROM event_daftar WHERE status = 'terdaftar' GROUP BY event_id").all();
+  return Object.fromEntries(r.results.map((x) => [x.event_id, x.n]));
+}
+// Peserta satu acara beserta nama/surel akun: admin dan super saja. `unduh` mencatat jejak 'tinjau' (ekspor berisi data pribadi).
+export async function eventPeserta(env, akun, eventId, { unduh = false } = {}) {
+  const p = peranEfektif(akun);
+  if (!["admin", "super"].includes(p)) throw tolak("event: peserta hanya untuk admin");
+  const KOL = "d.id, d.akun_id, a.nama, a.surel, d.jumlah, d.instansi, d.telepon, d.catatan, d.status, d.waktu";
+  // hadir_pada ikut bila migrasi 0038 sudah diterapkan; sebelum itu daftar peserta tetap jalan tanpa kolom hadir.
+  const r = (await tanpaTabel(() => env.DB.prepare(`SELECT ${KOL}, h.hadir_pada FROM event_daftar d JOIN akun a ON a.id = d.akun_id LEFT JOIN event_hadir h ON h.daftar_id = d.id WHERE d.event_id = ? ORDER BY d.id`).bind(String(eventId)).all()))
+    ?? (await env.DB.prepare(`SELECT ${KOL} FROM event_daftar d JOIN akun a ON a.id = d.akun_id WHERE d.event_id = ? ORDER BY d.id`).bind(String(eventId)).all());
+  if (unduh) await jejakTulis(env, { siapa: akun.id, peran: p, aksi: "tinjau", tabel: "event_daftar", barisId: String(eventId).slice(0, 80) });
+  return r.results;
+}
+
+/* ============ event: tiket, hadir, tutup, sertifikat, survei, laporan (0038_event_hadir.sql; F65-201..204) ============ */
+// Tabel baru tidak menambah jenis data: tiket/hadir/survei milik peserta mengikuti sel `event_daftar` (tiap akun hanya miliknya),
+// pencatatan hadir, penutupan, agregat, dan laporan mengikuti sel `event_atur` (tulis hanya admin dan super). null = migrasi belum diterapkan.
+export const BUTIR_SURVEI_EVENT = ["puas", "relevan", "selenggara", "minat"];
+const KOL_SURVEI_EVENT = BUTIR_SURVEI_EVENT.map((k) => "k_" + k);
+const gEventAdm = (akun) => { const r = boleh(akun?.peran, "ubah", "event_atur", undefined, akun); if (!r.ok) throw tolak(r.alasan); };
+const gEventMasuk = (akun) => { if (peranEfektif(akun) === "publik" || !akun?.id) throw tolak("event: harus masuk"); };
+
+// Pendaftaran milik akun ini di satu acara + status hadir, penutupan, dan sudah-survei. false = tidak terdaftar.
+export async function eventTiketSaya(env, akun, eventId) {
+  gEventMasuk(akun);
+  return tanpaTabel(async () => (await env.DB.prepare(
+    `SELECT d.id, d.event_id, d.status, d.waktu, d.jumlah, h.hadir_pada, t.ditutup,
+       EXISTS (SELECT 1 FROM event_survei s WHERE s.event_id = d.event_id AND s.akun_id = d.akun_id) AS sudah_survei
+     FROM event_daftar d LEFT JOIN event_hadir h ON h.daftar_id = d.id LEFT JOIN event_tutup t ON t.event_id = d.event_id
+     WHERE d.event_id = ? AND d.akun_id = ?`).bind(String(eventId), akun.id).first()) ?? false);
+}
+
+// Baris pendaftaran untuk MEMERIKSA TOKEN (tiket oleh admin, sertifikat publik). Tanpa penjaga peran karena pemanggil belum tentu punya sesi:
+// rute WAJIB membandingkan token (waktu tetap) sebelum memakai satu kolom pun, dan hanya meneruskan nama peserta. false = tidak ada.
+export async function eventDaftarUntukToken(env, daftarId) {
+  return tanpaTabel(async () => (await env.DB.prepare(
+    `SELECT d.id, d.event_id, d.status, d.waktu, d.jumlah, a.nama, h.hadir_pada, t.ditutup
+     FROM event_daftar d JOIN akun a ON a.id = d.akun_id LEFT JOIN event_hadir h ON h.daftar_id = d.id LEFT JOIN event_tutup t ON t.event_id = d.event_id
+     WHERE d.id = ?`).bind(Number(daftarId)).first()) ?? false);
+}
+
+// Catat hadir SEKALI: INSERT OR IGNORE pada PRIMARY KEY (atomik, juga saat dua pindai bersamaan). Pindai kedua mengembalikan jam pindai pertama.
+// false = pendaftaran tidak aktif atau bukan milik acara itu (ditolak trigger event_hadir_sah).
+export async function eventHadirCatat(env, akun, daftarId, eventId) {
+  gEventAdm(akun);
+  return tanpaTabel(async () => {
+    let ins;
+    try { ins = await env.DB.prepare("INSERT OR IGNORE INTO event_hadir (daftar_id, event_id, oleh) VALUES (?, ?, ?)").bind(Number(daftarId), String(eventId), akun.id).run(); }
+    catch (e) { if (/tidak boleh/i.test(String(e?.message) + String(e?.cause?.message))) return false; throw terjemah(e); }
+    const baru = ins.meta.changes > 0;
+    const r = await env.DB.prepare("SELECT hadir_pada FROM event_hadir WHERE daftar_id = ?").bind(Number(daftarId)).first();
+    if (!r) return false;
+    if (baru) await jejakAdm(env, akun, "tinjau", "event_hadir", daftarId, "hadir " + String(eventId)).run();
+    return { baru, hadir_pada: r.hadir_pada };
+  });
+}
+
+// Tutup (atau buka lagi) acara: sertifikat dan survei terbuka hanya selama baris ini ada.
+export async function eventTutupAtur(env, akun, eventId, tutup) {
+  gEventAdm(akun);
+  return tanpaTabel(async () => {
+    const id = String(eventId);
+    await env.DB.batch([
+      tutup ? env.DB.prepare("INSERT OR IGNORE INTO event_tutup (event_id, oleh) VALUES (?, ?)").bind(id, akun.id) : env.DB.prepare("DELETE FROM event_tutup WHERE event_id = ?").bind(id),
+      jejakAdm(env, akun, "ubah", "event_tutup", id, tutup ? "acara ditutup" : "acara dibuka lagi"),
+    ]);
+    const r = await env.DB.prepare("SELECT ditutup FROM event_tutup WHERE event_id = ?").bind(id).first();
+    return { ditutup: r?.ditutup ?? null };
+  });
+}
+
+/** Murni: { puas, relevan, selenggara, minat } bulat 1-5, tanpa kunci lain; selain itu galat 422. */
+export function periksaSurveiEvent(d) {
+  if (!d || typeof d !== "object" || Array.isArray(d)) throw salah("jawaban tidak sah");
+  const kunci = Object.keys(d);
+  if (kunci.length !== BUTIR_SURVEI_EVENT.length || kunci.some((k) => !BUTIR_SURVEI_EVENT.includes(k))) throw salah("butir tidak sah");
+  for (const k of BUTIR_SURVEI_EVENT) if (!Number.isInteger(d[k]) || d[k] < 1 || d[k] > 5) throw salah("nilai butir tidak sah");
+  return d;
+}
+// Simpan jawaban survei akun ini (akun dari sesi). Ganda = 409 (PRIMARY KEY); belum hadir atau acara belum ditutup = 409 (trigger). Jejak tanpa nilai.
+export async function eventSurveiJawab(env, akun, eventId, d) {
+  gEventMasuk(akun);
+  periksaSurveiEvent(d);
+  return tanpaTabel(async () => {
+    try {
+      await env.DB.batch([
+        env.DB.prepare(`INSERT INTO event_survei (event_id, akun_id, ${KOL_SURVEI_EVENT.join(", ")}) VALUES (?, ?, ?, ?, ?, ?)`).bind(String(eventId), akun.id, ...BUTIR_SURVEI_EVENT.map((k) => d[k])),
+        env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) VALUES (?, ?, 'kirim', 'event_survei', ?, ?)")
+          .bind(akun.id, akun.peran, String(eventId).slice(0, 80), JSON.stringify({ ringkas: "jawab survei acara" })),
+      ]);
+      return { ok: true };
+    } catch (e) { throw terjemah(e); }
+  });
+}
+
+// Laporan satu acara untuk admin: pendaftaran, hadir, agregat survei, dan kunjungan. Tidak ada baris per orang.
+// Survei dengan n < N_MIN_KEYAKINAN hanya mengembalikan n. Kunjungan: statistik hanya mencatat SEMUA halaman /event/* bersama
+// (lalin.jalurBersih membuang slug), jadi angkanya untuk seluruh acara, bukan acara ini; klik ke sponsor tidak pernah dicatat.
+export async function eventLaporan(env, akun, eventId, sekarang = Date.now()) {
+  gEventAdm(akun);
+  return tanpaTabel(async () => {
+    const id = String(eventId);
+    const [d, h, t, s] = await env.DB.batch([
+      env.DB.prepare("SELECT count(*) AS pendaftaran, coalesce(sum(jumlah), 0) AS orang FROM event_daftar WHERE event_id = ? AND status = 'terdaftar'").bind(id),
+      env.DB.prepare("SELECT count(*) AS n FROM event_hadir WHERE event_id = ?").bind(id),
+      env.DB.prepare("SELECT ditutup FROM event_tutup WHERE event_id = ?").bind(id),
+      env.DB.prepare(`SELECT count(*) AS n, ${KOL_SURVEI_EVENT.map((c) => `AVG(${c}) AS ${c}`).join(", ")} FROM event_survei WHERE event_id = ?`).bind(id),
+    ]);
+    const sv = s.results[0], n = sv?.n ?? 0;
+    const dari = tglLalin(sekarang - 29 * HARI_MS);
+    const k = await tanpaTabel(async () => (await env.DB.prepare("SELECT coalesce(sum(n), 0) AS n FROM lalin WHERE dim = 'halaman' AND kunci = '/event/*' AND tgl >= ?").bind(dari).first()).n);
+    return {
+      pendaftaran: d.results[0].pendaftaran, orang: d.results[0].orang, hadir: h.results[0].n, ditutup: t.results[0]?.ditutup ?? null,
+      survei: n < N_MIN_KEYAKINAN ? { n, tersembunyi: true } : { n, tersembunyi: false, rata: Object.fromEntries(BUTIR_SURVEI_EVENT.map((b) => [b, Math.round(sv["k_" + b] * 10) / 10])) },
+      kunjungan_semua_acara: k == null ? null : { n: k, dari },
+    };
+  });
+}

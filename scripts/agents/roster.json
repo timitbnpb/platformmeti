@@ -8,7 +8,7 @@
       "ringkas": "Pengerja Worker Cloudflare: router, hak.js (RLS tiruan), sesi, sandi, akun, kurasi, potret, rute port direktori.",
       "kapan": "berkas di src/** dibuat atau diubah: rute /api/*, router, penjaga halaman, akses D1, baca R2, cron sapu",
       "fokus": [
-        "SATU pintu D1: semua SELECT/INSERT/UPDATE/DELETE ke D1 lewat src/hak.js (KEPUTUSAN D7, DT 5); tidak ada env.DB.prepare di berkas lain, gerbang-d1 memindai seluruh src/**",
+        "SATU pintu D1: semua SELECT/INSERT/UPDATE/DELETE ke D1 lewat src/hak.js dan src/hak/** (KEPUTUSAN D7, DT 5, butir 41); tidak ada env.DB.prepare di berkas lain, modul lain mengimpor ./hak.js saja, gerbang-d1 memindai seluruh src/**",
         "Layar membaca JSON potret dari R2, D1 hanya untuk tulis dan hak (KEPUTUSAN D2); jangan menambah jalur baca D1 yang berat untuk layar publik",
         "Router objek 'METODE /path/:id' di src/worker.js; rute baru wajib terdaftar di tests/cakupan.json dan punya gerbang peran di BARIS PERTAMA handler",
         "Fakta dan ikatan tanpa sumber_url, tanggal_periksa, tingkat_bukti DITOLAK untuk semua peran termasuk Super Admin (KEPUTUSAN D5)",
@@ -149,7 +149,7 @@
       "kapan": "rute di src/** dibuat atau diubah",
       "fokus": [
         "Tiap handler rute punya gerbang peran di BARIS PERTAMA, sebelum baca body atau sentuh D1; rute tanpa login (PB) ditulis eksplisit",
-        "Tidak ada env.DB.prepare / env.DB.batch di luar src/hak.js",
+        "Tidak ada env.DB.prepare / env.DB.batch di luar src/hak.js dan src/hak/**",
         "Rute tulis memeriksa CSRF dan batas laju; rute publik berbatas laju",
         "Respons tidak membocorkan sandi, garam, aktivasi_hash, atau kolom pribadi",
         "Rute baru terdaftar di tests/cakupan.json"
@@ -214,9 +214,9 @@
       "kelas": "pemeriksa",
       "model": "haiku",
       "ringkas": "Memeriksa RLS tiruan: matriks hak, jalur D1 hanya lewat hak.js, sel matriks ada ujinya.",
-      "kapan": "src/hak.js, MATRIKS, rute tulis, atau KEAMANAN-PRIVASI 1 berubah",
+      "kapan": "src/hak.js, src/hak/**, MATRIKS, rute tulis, atau KEAMANAN-PRIVASI 1 berubah",
       "fokus": [
-        "Tak ada akses D1 di luar src/hak.js (pola env.DB, .prepare, .batch di src/** selain hak.js)",
+        "Tak ada akses D1 di luar src/hak.js dan src/hak/** (pola env.DB, .prepare, .batch di src/** selain keduanya)",
         "MATRIKS di hak.js sama dengan tabel KEAMANAN-PRIVASI 1 (gerbang-matriks-sinkron); tiap sel punya uji izin dan uji DITOLAK",
         "Klausa cakupan provinsi (WL) memfilter baris provinsi lain; WL tidak membaca potret pengurus",
         "Tidak ada kolom atau filter dummy dan tidak ada rute /api/admin/dummy (KEPUTUSAN K15)",
