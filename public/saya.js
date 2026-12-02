@@ -2,7 +2,7 @@
    /api/kerja, /api/konsultasi dan potret /data/*.json. Logika cocok murni ada di /saya_cocok.js (diuji tests/saya.test.mjs).
    INP: klik tab/halaman = chrome urgent sinkron (aria-selected, nomor), isi berat dirender sesudahnya lewat nanti(). */
 import { rumahTopik } from "/inti/rumah_tek.js";
-import { t, tanggal, tanggalDariUnix, angka } from "/i18n.js";
+import { t, tanggal, tanggalDariUnix, jam, angka } from "/i18n.js";
 import { api, esc, ikon, nanti, rupiah } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { exHtml } from "/inti/komponen.js";
@@ -157,10 +157,12 @@ function seksiCocok() {
 
 /* ---------- seksi: status keanggotaan (butir 61): iuran, KTA, sertifikat, acara dari API yang sudah ada ---------- */
 const NADA_ANG = { aktif: "ok", lunas: "ok", segera: "warn", perlu: "warn", menunggu: "warn", tertunda: "warn", habis: "bad", dicabut: "bad" };
-function kartuAnggota(ik, kunci, { utama, sub = "", nada = "", href, aksi }) {
-  return `<li class="sy-ang-k${nada ? " sy-ang-" + esc(nada) : ""}"><span class="sy-ang-ik">${ikon(ik, 22)}</span><div class="sy-ang-tx"><small>${esc(t(kunci))}</small><b>${esc(utama)}</b>${sub ? `<span>${esc(sub)}</span>` : ""}</div>
+function kartuAnggota(ik, kunci, { utama, sub = "", nada = "", href, aksi, ekstraHtml = () => "" }) {
+  return `<li class="sy-ang-k${nada ? " sy-ang-" + esc(nada) : ""}"><span class="sy-ang-ik">${ikon(ik, 22)}</span><div class="sy-ang-tx"><small>${esc(t(kunci))}</small><b>${esc(utama)}</b>${sub ? `<span>${esc(sub)}</span>` : ""}${ekstraHtml()}</div>
     <a class="jm-tbl jm-tbl-kecil" href="${esc(href)}">${ikon("panah-kanan", 16)}<span>${esc(t(aksi))}</span></a></li>`;
 }
+// ponytail: dipanggil dengan tiga kehadiran terbaru saja; sisanya ada di halaman tiap acara. Beri halaman riwayat bila anggota meminta daftar utuh.
+const hadirHtml = (daftar) => daftar.length ? `<ul class="sy-ang-hadir">${daftar.map((h) => `<li><a href="/event/${esc(encodeURIComponent(h.slug))}">${esc(h.judul)}</a><span>${ikon("centang", 14)}${esc(t("ev.tk.hadir", { waktu: `${tanggal(tanggalDariUnix(h.hadir_pada))} ${jam(h.hadir_pada)}` }))}</span>${h.sertifikat ? `<a href="${esc(h.sertifikat)}" target="_blank" rel="noopener">${ikon("perisai", 14)}${esc(t("ev.tk.sertifikat"))}</a>` : ""}</li>`).join("")}</ul>` : "";
 function seksiAnggota() {
   const A = C.ringkasAnggota({ ...S.ang, kalender: S.kal, hariIni: hariIni() }), k = [];
   if (A.iuran) { const x = A.iuran; k.push(kartuAnggota("kalender", "sy3.iuran", { utama: t("sy3.iuran." + x.st), nada: NADA_ANG[x.st],
@@ -170,7 +172,8 @@ function seksiAnggota() {
   if (A.sertifikat) { const x = A.sertifikat; k.push(kartuAnggota("lencana", "sy3.sert", { utama: x.url ? t("sy3.sert.terbit") : t("sy3.sert.modul", { n: angka(x.lulus), m: angka(x.wajib) }), nada: x.url ? "ok" : "",
     sub: t(x.url ? "sy3.sert.terbit_s" : "sy3.sert.modul_s"), href: x.url || "/akademi", aksi: x.url ? "sy3.sert.buka" : "sy3.sert.lanjut" })); }
   if (A.acara) { const x = A.acara, b = x.berikut; k.push(kartuAnggota("kalender-bintang", "sy3.acara", { utama: x.n ? t("sy3.acara.n", { n: angka(x.n) }) : t("sy3.acara.nol"),
-    sub: b ? t("sy3.acara.berikut_s", { judul: b.judul, tgl: tanggal(b.tanggal) }) : x.n ? t("sy3.acara.lalu_s", { n: angka(x.lalu) }) : t("sy3.acara.nol_s"), href: b ? "/event/" + encodeURIComponent(b.slug) : "/kalender", aksi: b ? "sy3.acara.buka" : "sy3.acara.kalender" })); }
+    sub: b ? t("sy3.acara.berikut_s", { judul: b.judul, tgl: tanggal(b.tanggal) }) : x.n ? t("sy3.acara.lalu_s", { n: angka(x.lalu) }) : t("sy3.acara.nol_s"), href: b ? "/event/" + encodeURIComponent(b.slug) : "/kalender", aksi: b ? "sy3.acara.buka" : "sy3.acara.kalender",
+    ekstraHtml: () => hadirHtml(x.hadir.slice(0, 3)) })); }
   if (!k.length) return "";
   return exHtml({ id: "syAnggota", ikon: "kartu", topik: t("sy3.topik"), judulHtml: esc(t("sy3.judul")), subHtml: esc(t("sy3.sub")), isiHtml: `<ul class="sy-ang">${k.join("")}</ul>` });
 }

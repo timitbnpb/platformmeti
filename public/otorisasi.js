@@ -26,6 +26,7 @@ const TAB = [
   ["keanggotaan", "kgt.tab", "kartu", PERAN_TAB_G4.keanggotaan.includes(peran)],
   ["macet", "amc.tab", "peringatan", PERAN_TAB_G4.macet.includes(peran)],
   ["koreksi", "admin.tab.koreksi", "ubah", PERAN_TAB_G4.koreksi.includes(peran)], // antrean koreksi bagi kurator (modul admin_koreksi.js; server: /api/admin/koreksi)
+  ["survei", "svt.ag.topik", "survei", PERAN_TAB_G4.survei.includes(peran)], // agregat survei anggota tahunan (survei_agregat.js; server: /api/survei-tahunan/agregat)
 ].filter((x) => x[3]);
 
 /* Panel bersama /admin: gaya dimuat hanya saat tabnya dibuka (admin.css tidak membebani anggota), isi dipasang di #panel seperti di /admin. */
@@ -86,6 +87,7 @@ async function buka(tab) {
     try { await PANEL_ADMIN[tab](p.firstChild); } catch { if (S.tab === tab) p.innerHTML = galatHtml("umum"); }
     return;
   }
+  if (tab === "survei") { const { pasangSurveiAgregat } = await import("/survei_agregat.js"); if (S.tab === "survei") await pasangSurveiAgregat(p); return; }
   if (tab === "sikap") { const { panelSikap } = await import("/admin_sikap.js"); if (S.tab === "sikap") panelSikap(p, saya); return; }
   try { S.daftar[tab] = await muat(tab); } catch (e) { if (e.name === "AbortError") return; p.innerHTML = galatHtml(e.kode || "umum"); return; }
   nanti(() => { isiPanel(); muatAntrean(); });

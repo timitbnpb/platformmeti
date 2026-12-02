@@ -2,3 +2,5 @@
 .sva-kisi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin:12px 0}
 .sva-butir{display:grid;gap:8px;align-content:start;min-width:0}
 .sva-butir h3{margin:0;color:var(--head);font:600 var(--t-body)/var(--lh-rapat) var(--font)}
+/* baris Jumlah: th kaki bukan kepala tabel, jadi warna teks biasa (th bawaan .jm-tabel putih di atas gradien) */
+.sva-butir .jm-tabel tfoot th{color:var(--head);text-align:start;background:transparent}

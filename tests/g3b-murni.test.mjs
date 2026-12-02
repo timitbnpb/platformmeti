@@ -142,8 +142,14 @@ test("ringkasan keanggotaan: sertifikat akademi hanya tautan /sertifikat/, acara
   const r = ringkasAnggota({ akademi: { lulus: 2, wajib: 5, sertifikat: null }, event: { saya: [{ event_id: "munas-2027", status: "terdaftar" }, { event_id: "lalu-2022", status: "terdaftar" }, { event_id: "batal", status: "batal" }, { event_id: "tak-dikenal", status: "terdaftar" }] },
     kalender: [{ slug: "munas-2027", judul: "Munas 2027", tanggal: "2027-03-01" }, { slug: "lalu-2022", judul: "Lalu", tanggal: "2022-06-22" }, { judul: "tanpa slug", tanggal: "2027-01-01" }], hariIni: HARI });
   assert.deepEqual(r.sertifikat, { lulus: 2, wajib: 5, url: null });
-  assert.deepEqual(r.acara, { n: 3, lalu: 1, berikut: { slug: "munas-2027", judul: "Munas 2027", tanggal: "2027-03-01" } });
+  assert.deepEqual(r.acara, { n: 3, lalu: 1, berikut: { slug: "munas-2027", judul: "Munas 2027", tanggal: "2027-03-01" }, hadir: [] });
   assert.equal(ringkasAnggota({ akademi: { lulus: 5, wajib: 5, sertifikat: "/sertifikat/a/tok" }, hariIni: HARI }).sertifikat.url, "/sertifikat/a/tok");
   assert.equal(ringkasAnggota({ akademi: { lulus: 5, wajib: 5, sertifikat: "javascript:alert(1)" }, hariIni: HARI }).sertifikat.url, null);
-  assert.deepEqual(ringkasAnggota({ event: { saya: [] }, hariIni: HARI }).acara, { n: 0, lalu: 0, berikut: null });
+  assert.deepEqual(ringkasAnggota({ event: { saya: [] }, hariIni: HARI }).acara, { n: 0, lalu: 0, berikut: null, hadir: [] });
+});
+test("ringkasan keanggotaan: kehadiran terbaru dulu; sertifikat hanya jalur /sertifikat/v/, null tetap null, batal tidak dihitung", () => {
+  const saya = [{ event_id: "a", status: "terdaftar", hadir_pada: 100, sertifikat: null }, { event_id: "b", status: "terdaftar", hadir_pada: 200, sertifikat: "https://contoh.id/sertifikat/v/tok" },
+    { event_id: "c", status: "terdaftar", hadir_pada: 300, sertifikat: "javascript:alert(1)" }, { event_id: "d", status: "batal", hadir_pada: 400, sertifikat: "/sertifikat/v/x" }, { event_id: "e", status: "terdaftar", hadir_pada: null, sertifikat: null }];
+  assert.deepEqual(ringkasAnggota({ event: { saya }, kalender: [{ slug: "b", judul: "Acara B", tanggal: "2026-01-01" }], hariIni: HARI }).acara.hadir, [
+    { slug: "c", judul: "c", hadir_pada: 300, sertifikat: null }, { slug: "b", judul: "Acara B", hadir_pada: 200, sertifikat: "/sertifikat/v/tok" }, { slug: "a", judul: "a", hadir_pada: 100, sertifikat: null }]);
 });

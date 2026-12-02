@@ -171,6 +171,28 @@ test("12. kurator: tab Koreksi ada di /otorisasi dan memuat antrean dari server"
   await ctx.close();
 });
 
+test("13. pengurus: tab agregat survei ada di /otorisasi, berlabel Draf; anggota tidak mendapat tab itu", async ({ page }) => {
+  await masukApi(page, "pengurus.contoh@example.org");
+  const jawab = page.waitForResponse((r) => r.url().includes("/api/survei-tahunan/agregat"));
+  await page.goto("/otorisasi#survei");
+  const tab = page.locator("#tab-survei");
+  await expect(tab).toBeVisible();
+  await expect(tab).toHaveAttribute("aria-selected", "true");
+  expect((await jawab).status(), "server mengizinkan pengurus membaca agregat").toBe(200);
+  await expect(page.locator("#otPanel #survei-agregat")).toBeVisible();
+  await expect(page.locator("#otPanel .jm-hantu")).toHaveCount(0);
+  await expect(page.locator("#otPanel .jm-pil-warn").first(), "label Draf").toBeVisible();
+  // pasangan tolak: anggota tidak mendapat tab, dan server menolak rutenya
+  const ctx = await page.context().browser().newContext({ baseURL: process.env.E2E_DASAR });
+  const p2 = await ctx.newPage();
+  await masukApi(p2, ANGGOTA);
+  await p2.goto("/otorisasi#survei");
+  await expect(p2.locator("#tab-sah")).toBeVisible();
+  await expect(p2.locator("#tab-survei")).toHaveCount(0);
+  expect((await p2.request.get("/api/survei-tahunan/agregat")).status()).toBe(403);
+  await ctx.close();
+});
+
 test("INP kasar: klik tab dan paginasi memberi respons terlihat < 200 ms", async ({ page }) => {
   await masukApi(page, ANGGOTA);
   await page.goto("/direktori");

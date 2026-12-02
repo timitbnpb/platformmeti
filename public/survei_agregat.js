@@ -1,6 +1,5 @@
 /* Agregat survei anggota tahunan untuk pengurus, admin, dan super (GET /api/survei-tahunan/agregat; kontrak LAPORAN-BACKEND gelombang 4, "Sisa audit" butir 69).
-   BELUM DIPASANG di halaman mana pun: /otorisasi sedang dipegang agent lain. Cara memasang (induk), di tab pengurus:
-     import("/survei_agregat.js").then((m) => m.pasangSurveiAgregat(el));
+   Dipasang sebagai tab "survei" di /otorisasi (otorisasi.js; peran dari PERAN_TAB_G4.survei di admin_umum.js).
    Supresi dikerjakan server (k = 5, komplementer); layar tidak pernah menghitung ulang sel yang ditekan. Peran lain menerima 403 dan kartu tidak digambar.
    Daftar pertanyaan masih draf (menunggu persetujuan pemilik), jadi kartunya berlabel. */
 import { t, ada, angka } from "/i18n.js";

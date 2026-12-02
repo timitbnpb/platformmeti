@@ -124,7 +124,11 @@ export function ringkasAnggota({ kta, iuran, akademi, event, kalender = [], hari
     const per = new Map(kalender.filter((k) => k.slug).map((k) => [k.slug, k]));
     const d = (event.saya || []).filter((x) => x.status === "terdaftar").map((x) => ({ slug: x.event_id, judul: per.get(x.event_id)?.judul || x.event_id, tanggal: per.get(x.event_id)?.tanggal || null }));
     const depan = d.filter((x) => x.tanggal && x.tanggal >= hariIni).sort((a, b) => a.tanggal.localeCompare(b.tanggal));
-    out.acara = { n: d.length, lalu: d.filter((x) => x.tanggal && x.tanggal < hariIni).length, berikut: depan[0] || null };
+    // kehadiran tercatat, terbaru dulu; sertifikat hanya jalur /sertifikat/v/<token> (URL lain dari server dibuang, bukan ditautkan)
+    const jalur = (u) => { try { const p = new URL(u, "http://x").pathname; return p.startsWith("/sertifikat/v/") ? p : null; } catch { return null; } };
+    const hadir = (event.saya || []).filter((x) => x.status === "terdaftar" && x.hadir_pada).sort((a, b) => b.hadir_pada - a.hadir_pada)
+      .map((x) => ({ slug: x.event_id, judul: per.get(x.event_id)?.judul || x.event_id, hadir_pada: x.hadir_pada, sertifikat: x.sertifikat ? jalur(x.sertifikat) : null }));
+    out.acara = { n: d.length, lalu: d.filter((x) => x.tanggal && x.tanggal < hariIni).length, berikut: depan[0] || null, hadir };
   }
   return out;
 }
