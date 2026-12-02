@@ -1,0 +1,22 @@
+/* Tur pertama masuk (G45-1404). Hanya token tema. Scroll halaman di belakang ditahan lewat overscroll-behavior (bukan overflow pada body). */
+dialog.tur-dlg{width:min(480px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:24px;overflow:auto;overscroll-behavior:contain}
+dialog.tur-dlg::backdrop{overflow:hidden;overscroll-behavior:contain}
+.tur-isi{display:grid;gap:12px;justify-items:start;min-width:0}
+.tur-ke{margin:0;font:600 var(--t-label)/1 var(--font);letter-spacing:var(--ls-label);color:var(--ink2)}
+.tur-ik{display:grid;place-items:center;width:52px;height:52px;border-radius:var(--r);background:var(--info-bg);color:var(--accent)}
+.tur-dlg h1{margin:0;font:700 var(--t-h2)/var(--lh-judul) var(--display);color:var(--head);overflow-wrap:anywhere}
+.tur-dlg h1:focus-visible{outline:2px solid var(--fokus);outline-offset:4px;border-radius:var(--r-sm)}
+.tur-teks{margin:0;color:var(--ink);line-height:var(--lh-isi);overflow-wrap:anywhere}
+.tur-taut{font-weight:600}
+.tur-titik{display:flex;gap:6px;margin:4px 0 0;padding:0;list-style:none}
+.tur-titik li{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.tur-titik li.on{width:22px;border-radius:var(--r-pil);background:var(--accent)}
+.tur-aksi{display:flex;flex-wrap:wrap;gap:8px;align-items:center;width:100%;margin-top:8px}
+.tur-ruang{flex:1 1 auto}
+@media (max-width:420px){.tur-aksi .jm-tbl{flex:1 1 auto;justify-content:center}.tur-ruang{display:none}}
+@media (prefers-reduced-motion:no-preference){
+  dialog.tur-dlg[open]{animation:tur-masuk .2s ease-out}
+  dialog.tur-dlg[open]::backdrop{animation:tur-latar .2s ease-out}
+}
+@keyframes tur-masuk{from{opacity:0;transform:translateY(8px)}}
+@keyframes tur-latar{from{opacity:0}}

@@ -15,8 +15,15 @@ const bulanTeks = (ym) => tanggal(ym + "-01").replace(/^1 |1日$/g, "");
 const bulanWib = (ms) => new Date(ms + 7 * 3600e3).toISOString().slice(0, 7);
 const mundur = (ym, n) => { const [y, m] = ym.split("-").map(Number), k = y * 12 + (m - 1) - n; return `${Math.floor(k / 12)}-${String((k % 12) + 1).padStart(2, "0")}`; };
 
+/* Cetak (tombol atau Ctrl+P) memuat SEMUA baris tiap tabel, bukan hanya halaman yang tampil; sesudah cetak kembali berhalaman.
+   beforeprint harus sinkron, jadi gambar ulang langsung tanpa nanti(). Satu pasang pendengar untuk panel yang sedang terpasang. */
+let cetakPanel = null;
+if (typeof addEventListener === "function") for (const [ev, on] of [["beforeprint", true], ["afterprint", false]]) addEventListener(ev, () => cetakPanel?.(on));
+
 export function panelKeanggotaan(panel, saya) {
-  const S = { n: 12, prov: "", d: null, nama: new Map(), k: K_ANON_STAT };
+  const S = { n: 12, prov: "", d: null, nama: new Map(), k: K_ANON_STAT, cetak: false };
+  const per = (n, baris) => (S.cetak ? Math.max(1, baris.length) : n);
+  cetakPanel = (on) => { if (!panel.isConnected || !S.d || S.cetak === on) return; S.cetak = on; gambar(); };
   const wilayah = saya?.peran === "wilayah";
   panel.innerHTML = `${kepalaTab("analisis", "kgt.ey", "kgt.j", "kgt.d")}
     <div class="jm-bar kgt-bar"><div class="jm-medan"><label for="kgtRentang">${esc(t("kgt.f.rentang"))}</label><select class="jm-pilih" id="kgtRentang" data-ikon="tahun">${RENTANG.map((n) => `<option value="${esc(n)}"${n === S.n ? " selected" : ""}>${esc(t("kgt.f.bulan", { n: angka(n) }))}</option>`).join("")}</select></div>
@@ -62,19 +69,19 @@ export function panelKeanggotaan(panel, saya) {
       ${seksiHtml("wisuda", "kgt.kh.j", "kgt.kh.d", "kgtKohort")}
       ${seksiHtml("wilayah", "kgt.pv.j", "kgt.pv.d", "kgtProvT")}`;
     const maksProv = Math.max(1, ...d.provinsi.map((r) => r.n || 0));
-    pasangTabel($("kgtBulan"), { baris: d.bulanan.toReversed(), per: 12, kosong: "kgt.kosong", satuan: "kgt.u.bulan", kolom: [
+    pasangTabel($("kgtBulan"), { baris: d.bulanan.toReversed(), per: per(12, d.bulanan), kosong: "kgt.kosong", satuan: "kgt.u.bulan", kolom: [
       { k: "bulan", judul: t("kgt.k.bulan"), tampil: (r) => `<span class="jm-nowrap">${esc(bulanTeks(r.bulan))}</span>` },
       { k: "baru", judul: t("kgt.k.baru"), num: true, tampil: (r) => selHtml(r.baru) },
       { k: "tidak_diperpanjang", judul: t("kgt.k.lepas"), num: true, tampil: (r) => selHtml(r.tidak_diperpanjang) },
       { k: "aktif_awal", judul: t("kgt.k.aktif_awal"), num: true, tampil: (r) => selHtml(r.aktif_awal) },
       { k: "tingkat_lepas", judul: t("kgt.k.tingkat"), num: true, tampil: (r) => persenHtml(r.tingkat_lepas === null ? null : r.tingkat_lepas * 100) }] });
     $("kgtBulan").insertAdjacentHTML("beforeend", `<p class="jm-bantu kgt-total">${esc(t("kgt.bl.total"))} ${selHtml(d.totals?.baru)} ${esc(t("kgt.bl.total_baru"))}, ${selHtml(d.totals?.tidak_diperpanjang)} ${esc(t("kgt.bl.total_lepas"))}.</p>`);
-    pasangTabel($("kgtKohort"), { baris: d.kohort.toReversed(), per: 10, kosong: "kgt.kosong", satuan: "kgt.u.kohort", kolom: [
+    pasangTabel($("kgtKohort"), { baris: d.kohort.toReversed(), per: per(10, d.kohort), kosong: "kgt.kosong", satuan: "kgt.u.kohort", kolom: [
       { k: "tahun", judul: t("kgt.k.tahun"), num: true, tampil: (r) => esc(String(r.tahun)) },
       { k: "n", judul: t("kgt.k.masuk"), num: true, tampil: (r) => selHtml(r.n) },
       { k: "aktif", judul: t("kgt.k.masih"), num: true, tampil: (r) => selHtml(r.aktif) },
       { k: "bertahan", judul: t("kgt.k.bertahan"), num: true, nilai: (r) => (r.n && r.aktif !== null ? r.aktif / r.n : null), tampil: (r) => persenHtml(r.n && r.aktif !== null ? (r.aktif / r.n) * 100 : null) }] });
-    pasangTabel($("kgtProvT"), { baris: d.provinsi, per: 10, kosong: "kgt.kosong", satuan: "kgt.u.prov", kolom: [
+    pasangTabel($("kgtProvT"), { baris: d.provinsi, per: per(10, d.provinsi), kosong: "kgt.kosong", satuan: "kgt.u.prov", kolom: [
       { k: "prov", judul: t("kgt.k.prov"), nilai: (r) => namaProv(r.prov), tampil: (r) => `<a href="/wilayah/${encodeURIComponent(r.prov)}">${esc(namaProv(r.prov))}</a>` },
       { k: "n", judul: t("kgt.k.anggota"), num: true, tampil: (r) => selHtml(r.n) },
       { k: "porsi", judul: t("kgt.k.porsi"), urut: false, tampil: (r) => (r.n === null ? "" : `<svg class="kgt-porsi" viewBox="0 0 100 8" preserveAspectRatio="none" role="img" aria-label="${esc(t("kgt.porsi", { nama: namaProv(r.prov), n: angka(r.n) }))}"><title>${esc(namaProv(r.prov))}: ${esc(angka(r.n))}</title><rect x="0" y="0" width="${esc(((r.n / maksProv) * 100).toFixed(2))}" height="8" rx="2"/></svg>`) }] });

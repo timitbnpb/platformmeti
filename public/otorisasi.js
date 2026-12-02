@@ -5,6 +5,7 @@ import { t, tanggal, tanggalDariUnix, angka, ada } from "/i18n.js";
 import { api, esc, ikon, nanti, debounce, hantuHtml, kosongHtml, galatHtml, pesanHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { cariHtml, pilihHtml } from "/inti/komponen.js";
+import { PERAN_TAB_G4 } from "/admin_umum.js";
 
 const saya = await mulaiHalaman();
 const akar = document.getElementById("isi");
@@ -20,7 +21,19 @@ const TAB = [
   ["sah", "ot.tab.sah", "centang", true],
   ["riwayat", "ot.tab.riwayat", "jejak", STAF.includes(peran)],
   ["sikap", "sks.tab", "bendera", STAF.includes(peran)], // G45-706: pengelolaan sikap resmi (admin_sikap.js)
+  // Gelombang 4 (pemilik 7 Nov 2026: /admin hanya admin dan super): tab untuk pengurus, kurator, dan wilayah tersedia di sini. Modul dan saringan peran sama dengan /admin.
+  ["perkenalan", "apk.tab", "sambung", PERAN_TAB_G4.perkenalan.includes(peran)],
+  ["keanggotaan", "kgt.tab", "kartu", PERAN_TAB_G4.keanggotaan.includes(peran)],
+  ["macet", "amc.tab", "peringatan", PERAN_TAB_G4.macet.includes(peran)],
 ].filter((x) => x[3]);
+
+/* Panel bersama /admin: gaya dimuat hanya saat tabnya dibuka (admin.css tidak membebani anggota), isi dipasang di #panel seperti di /admin. */
+const PANEL_ADMIN = {
+  perkenalan: async (p) => (await import("/admin_perkenalan.js")).panelPerkenalan(p),
+  keanggotaan: async (p) => (await import("/admin_keanggotaan.js")).panelKeanggotaan(p, saya),
+  macet: async (p) => (await import("/admin_macet.js")).panelMacet(p),
+};
+const gaya = (href) => document.querySelector(`link[href="${href}"]`) ? null : new Promise((ok) => { const l = Object.assign(document.createElement("link"), { rel: "stylesheet", href }); l.addEventListener("load", ok); l.addEventListener("error", ok); document.head.append(l); });
 
 const S = { tab: "", daftar: {}, cari: "", jenis: "", pilih: null, form: null, antrean: 0, ctl: null };
 const pil = (s) => `<span class="jm-pil ${PIL[s] || ""}">${esc(t("ot.s." + s))}</span>`;
@@ -64,6 +77,13 @@ async function buka(tab) {
   rangka();
   const p = akar.querySelector("#otPanel");
   p.innerHTML = hantuHtml(4);
+  if (PANEL_ADMIN[tab]) {
+    await Promise.all(["/admin.css", "/perkenalan.css", "/macet.css"].map(gaya));
+    if (S.tab !== tab) return;
+    p.innerHTML = '<div id="panel"></div>';
+    try { await PANEL_ADMIN[tab](p.firstChild); } catch { if (S.tab === tab) p.innerHTML = galatHtml("umum"); }
+    return;
+  }
   if (tab === "sikap") { const { panelSikap } = await import("/admin_sikap.js"); if (S.tab === "sikap") panelSikap(p, saya); return; }
   try { S.daftar[tab] = await muat(tab); } catch (e) { if (e.name === "AbortError") return; p.innerHTML = galatHtml(e.kode || "umum"); return; }
   nanti(() => { isiPanel(); muatAntrean(); });
@@ -213,6 +233,7 @@ const cariTunda = debounce(() => isiTabel());
 akar.addEventListener("click", (e) => {
   const tab = e.target.closest("[data-tab]");
   if (tab) { buka(tab.dataset.tab); return; }
+  if (e.target.closest("#panel")) return; // panel bersama /admin menangani kliknya sendiri
   const a = e.target.closest("[data-aksi]");
   if (a) {
     const v = a.dataset.aksi;

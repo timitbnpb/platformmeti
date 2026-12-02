@@ -299,6 +299,9 @@ await muat();
 /* Perkenalan (G45-206): kartu sendiri di bawah #isi, tidak ikut digambar ulang. */
 document.getElementById("isi").insertAdjacentHTML("afterend", '<div id="syPerkenalanWadah" class="sy-isi sy-pkn"></div>');
 import("/perkenalan.js").then((m) => m.pasangPerkenalanSaya(document.getElementById("syPerkenalanWadah")));
+/* Pendana (G45-1004): kartu sendiri sesudah Perkenalan, dimuat malas. */
+document.getElementById("syPerkenalanWadah").insertAdjacentHTML("afterend", '<div id="syPendanaWadah" class="sy-isi sy-pd"></div>');
+import("/saya_pendana.js").then((m) => m.pasangPendanaSaya(document.getElementById("syPendanaWadah"))).then(() => { if (location.hash === "#syPendana") document.getElementById("syPendana")?.scrollIntoView(); }).catch(() => {});
 // Tandai sudah dilihat SESUDAH digambar (jumlah "baru" sudah terbaca); menurunkan lencana menu akun.
 try { localStorage.setItem(KUNCI_LIHAT, String(Math.floor(Date.now() / 1000))); } catch { /* tanpa penyimpanan: tetap jalan */ }
 if (S.r.baru) api("/api/ikuti/lihat", { metode: "POST", badan: {} }).catch(NOL);

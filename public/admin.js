@@ -31,7 +31,10 @@ import { panelKeamanan } from "/admin_keamanan.js";
 import { panelPerkenalan } from "/admin_perkenalan.js";
 import { panelKeanggotaan } from "/admin_keanggotaan.js";
 import { panelMacet } from "/admin_macet.js";
+import { panelKlub } from "/admin_klub.js";
+import { panelRilis } from "/admin_rilis.js";
 import { teksLencana } from "/inti/pesan_umum.js";
+import { PERAN_TAB_G4 } from "/admin_umum.js";
 
 const saya = await mulaiHalaman();
 const $ = (id) => document.getElementById(id);
@@ -42,12 +45,10 @@ const PERAN = ["anggota", "pengurus", "kurator", "wilayah", "admin", "super"];
 const STATUS = ["menunggu", "aktif", "nonaktif"];
 const BARIS_HAL = 50;
 const STAF = ["kurator", "admin", "super"];
-/* Gelombang 4: pengurus (perkenalan, keanggotaan, tinjauan macet) dan wilayah (keanggotaan provinsinya) masuk hanya untuk tab itu; server tetap hakimnya. */
-const TAMU_TAB = ["pengurus", "wilayah"];
 
 if (!saya.masuk) {
   location.replace("/masuk?ke=" + encodeURIComponent("/admin"));
-} else if (!STAF.includes(saya.peran) && !TAMU_TAB.includes(saya.peran)) {
+} else if (!STAF.includes(saya.peran)) {
   isi.innerHTML = kosongHtml("jm.akses.ditolak");
 } else {
   jalan();
@@ -64,11 +65,11 @@ function jalan() {
   const TAB = [
     ...ad(["hariini", "adm.hi.tab", "lonceng", "hariini"], ["kotak", "kt.tab", "daftar", "hariini"]),
     ...ad(["persetujuan", "pd.tab", "daftar", "anggota"], ["akun", "admin.tab.akun", "orang", "anggota"]), ...st(["anggota", "adm.anggota.tab", "daftar", "anggota"]),
-    ...ad(["kta", "adm.kta.tab", "kartu", "anggota"], ["metiwilayah", "adm.mw.tab", "wilayah", "anggota"], ["portal", "ap.tab", "centang", "anggota"], ["kiriman", "akr.tab", "daftar", "anggota"], ["surel", "sm.ad.tab", "surel", "anggota"], ["keamanan", "kam.tab", "kunci", "anggota"]), ...untuk(["pengurus", "admin", "super"], ["perkenalan", "apk.tab", "sambung", "anggota"]),
+    ...ad(["kta", "adm.kta.tab", "kartu", "anggota"], ["metiwilayah", "adm.mw.tab", "wilayah", "anggota"], ["portal", "ap.tab", "centang", "anggota"], ["kiriman", "akr.tab", "daftar", "anggota"], ["surel", "sm.ad.tab", "surel", "anggota"], ["keamanan", "kam.tab", "kunci", "anggota"], ["klub", "akb.tab", "petir", "anggota"]), ...untuk(PERAN_TAB_G4.perkenalan, ["perkenalan", "apk.tab", "sambung", "anggota"]),
     ...ad(["beranda", "admin.tab.beranda", "beranda", "konten"], ["pustaka", "adm.pu.tab", "unduh", "konten"]), ...st(["agenda", "adm.agenda.tab", "kalender", "konten"]),
-    ...ad(["event", "adm.event.tab", "kalender-bintang", "konten"], ["sosmed", "adm.so.tab", "tautan", "konten"], ["konsultasi", "kf.ad.tab", "palu", "konten"], ["metiberita", "adm.bm.tab", "berita", "konten"], ["dokpustaka", "adm.dp.tab", "buku", "konten"]),
-    ...st(["koreksi", "admin.tab.koreksi", "ubah", "data"]), ...untuk(["kurator", "pengurus", "admin", "super"], ["macet", "amc.tab", "peringatan", "data"]), ...ad(["jejak", "admin.tab.jejak", "jejak", "data"]), ...st(["kesehatan", "admin.tab.kesehatan", "centang", "data"], ["kesegaran", "kes.tab", "jam", "data"]),
-    ...ad(["pesan", "admin.tab.pesan", "info", "komunikasi"], ["langganan", "admin.tab.langganan", "berita", "komunikasi"], ["statistik", "admin.tab.statistik", "analisis", "analitik"]), ...untuk(["pengurus", "admin", "super", "wilayah"], ["keanggotaan", "kgt.tab", "kartu", "analitik"]),
+    ...ad(["event", "adm.event.tab", "kalender-bintang", "konten"], ["sosmed", "adm.so.tab", "tautan", "konten"], ["konsultasi", "kf.ad.tab", "palu", "konten"], ["metiberita", "adm.bm.tab", "berita", "konten"], ["dokpustaka", "adm.dp.tab", "buku", "konten"], ["rilis", "ari.tab", "bintang", "konten"]),
+    ...st(["koreksi", "admin.tab.koreksi", "ubah", "data"]), ...untuk(PERAN_TAB_G4.macet, ["macet", "amc.tab", "peringatan", "data"]), ...ad(["jejak", "admin.tab.jejak", "jejak", "data"]), ...st(["kesehatan", "admin.tab.kesehatan", "centang", "data"], ["kesegaran", "kes.tab", "jam", "data"]),
+    ...ad(["pesan", "admin.tab.pesan", "info", "komunikasi"], ["langganan", "admin.tab.langganan", "berita", "komunikasi"], ["statistik", "admin.tab.statistik", "analisis", "analitik"]), ...untuk(PERAN_TAB_G4.keanggotaan, ["keanggotaan", "kgt.tab", "kartu", "analitik"]),
   ];
   const MENU = [["hariini", "adm.m.hariini", "lonceng"], ["anggota", "adm.m.anggota", "orang"], ["konten", "adm.m.konten", "beranda"], ["data", "adm.m.data", "tabel"], ["komunikasi", "adm.m.komunikasi", "surel"], ["analitik", "adm.m.analitik", "analisis"]]
     .filter(([m]) => TAB.some((x) => x[3] === m));
@@ -196,7 +197,7 @@ function jalan() {
     const P = $("panel");
     if (k === "hariini") panelHariIni(P, { tabAda: (x) => TAB.some((y) => y[0] === x) }); else if (k === "kotak") panelKotak(P); else if (k === "keamanan") panelKeamanan(P, saya); else if (k === "akun") panelAkun(); else if (k === "jejak") panelAudit(P); else if (k === "koreksi") panelKoreksi(P); else if (k === "kesehatan") panelKesehatan(P);
     else if (k === "kesegaran") panelKesegaran(P);
-    else if (k === "kiriman") panelKiriman(P); else if (k === "statistik") panelStatistik(P); else if (k === "pustaka") panelPustaka(P); else if (k === "metiberita") panelBeritaMeti(P); else if (k === "dokpustaka") panelDokPustaka(P); else if (k === "beranda") panelBeranda(P); else if (k === "agenda") panelAgenda(P, saya); else if (k === "sosmed") panelSosmed(P); else if (k === "kta") panelKta(P); else if (k === "event") panelEvent(P); else if (k === "langganan") panelLangganan(P); else if (k === "pesan") panelPesan(P); else if (k === "metiwilayah") panelMetiWilayah(P); else if (k === "portal") panelPortal(P); else if (k === "surel") panelSurel(P); else if (k === "persetujuan") panelPersetujuan(P, { boleh: adm }); else if (k === "konsultasi") panelKonsultasi(P); else if (k === "perkenalan") panelPerkenalan(P); else if (k === "keanggotaan") panelKeanggotaan(P, saya); else if (k === "macet") panelMacet(P); else panelAnggota(P, { boleh: adm, kabari });
+    else if (k === "kiriman") panelKiriman(P); else if (k === "statistik") panelStatistik(P); else if (k === "pustaka") panelPustaka(P); else if (k === "metiberita") panelBeritaMeti(P); else if (k === "dokpustaka") panelDokPustaka(P); else if (k === "beranda") panelBeranda(P); else if (k === "agenda") panelAgenda(P, saya); else if (k === "sosmed") panelSosmed(P); else if (k === "kta") panelKta(P); else if (k === "event") panelEvent(P); else if (k === "langganan") panelLangganan(P); else if (k === "pesan") panelPesan(P); else if (k === "metiwilayah") panelMetiWilayah(P); else if (k === "portal") panelPortal(P); else if (k === "surel") panelSurel(P); else if (k === "persetujuan") panelPersetujuan(P, { boleh: adm }); else if (k === "konsultasi") panelKonsultasi(P); else if (k === "perkenalan") panelPerkenalan(P); else if (k === "keanggotaan") panelKeanggotaan(P, saya); else if (k === "macet") panelMacet(P); else if (k === "klub") panelKlub(P); else if (k === "rilis") panelRilis(P); else panelAnggota(P, { boleh: adm, kabari });
   }
 
   /* ---------- tab Akun ---------- */

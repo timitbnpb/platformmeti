@@ -100,6 +100,9 @@ async function mulai() {
   // formulir minat listrik hijau korporat + agregat per provinsi (F65-207)
   $("isi").insertAdjacentHTML("afterend", '<div id="krHijauW"></div>');
   import("/kiriman.js").then((m) => m.pasangHijau($("krHijauW"))).catch(() => {});
+  // Klub pembeli hijau (G45-1105): kartu sendiri sesudah formulir minat, tidak ikut digambar ulang
+  $("krHijauW").insertAdjacentHTML("afterend", '<div id="klubW" class="klb-w"></div>');
+  import("/klub.js").then((m) => m.pasangKlub($("klubW"))).then(() => { if (location.hash === "#klub") $("klub")?.scrollIntoView(); }).catch(() => {});
   $("isi").addEventListener("error", (e) => { const im = e.target; if (im.tagName === "IMG" && im.dataset.ini !== undefined && im.closest(".km-lg")) im.replaceWith(document.createTextNode(im.dataset.ini)); }, true);
   let w = innerWidth;
   addEventListener("resize", debounce(() => { if (Math.abs(innerWidth - w) > 20) { w = innerWidth; nanti(bagan); } }, 200));

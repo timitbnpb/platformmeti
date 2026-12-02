@@ -23,3 +23,6 @@ export const keadaan = (kode) => (kode === "fitur_belum_aktif"
 export const aman = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 /** waktu dari server: detik unix, angka teks, atau ISO. */
 export const detik = (w) => (typeof w === "number" ? w : /^\d+$/.test(String(w)) ? Number(w) : Math.floor(Date.parse(w) / 1000));
+
+/** Tab gelombang 4 yang juga terbuka bagi peran di luar admin dan super; dipakai /admin dan /otorisasi supaya saringan perannya satu sumber. Server tetap hakimnya. */
+export const PERAN_TAB_G4 = { perkenalan: ["pengurus", "admin", "super"], keanggotaan: ["pengurus", "admin", "super", "wilayah"], macet: ["kurator", "pengurus", "admin", "super"] };

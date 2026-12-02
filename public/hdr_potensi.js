@@ -1,13 +1,15 @@
 /* /hidro, tab Potensi dan DAS: potensi vs terpasang (semua versi angka), target, sebaran 38 provinsi (potensi dari topik hidro, proyek dari proyek_terpadu), sub-DAS tempat PLTA berdiri (air_energi.json), peta proyek. */
 import { B, t, ex, num, esc, ikon, tx, buktiS, kakiSumber, tabel, batangSvg, tipHtml, kosongTab, daftarCelah, pil, proyekHidro, tautProvinsi, siapTautan, naikkan, gelap, catatan, bukti } from "/hdr_umum.js";
 import { muatMapLibre } from "/inti/maplibre.js";
+import { pasangAngkaLain } from "/inti/komponen.js";
 
 const ST_URUT = ["beroperasi", "konstruksi", "izin", "rencana", "ditunda"];
 function angka() {
   const S = B.hd.sumber_daya, p = S.potensi_mw[0];
-  const kartu = (ik, judul, nilai, satuan, ket, sid, tb) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="hdr-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
+  /* bs (G45-406): id besaran di registri rekonsiliasi; kartu bertanda mendapat tautan "ada angka lain" bila sumbernya dua atau lebih */
+  const kartu = (ik, judul, nilai, satuan, ket, sid, tb, bs = "") => `<div class="rg3-kartu"${bs ? ` data-besaran="${esc(bs)}"` : ""}><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="hdr-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
   return [...S.potensi_mw.map((x, i) => kartu("air-energi", t("hdr.s.potensi", { n: i + 1 }), num(x.nilai, 0), "MW", tx(x.ket), x.sumber_id, x.tingkat_bukti)),
-    ...S.terpasang_mw.map((x) => kartu("petir", t("hdr.s.terpasang", { th: x.tahun }), num(x.nilai, x.nilai % 1 ? 2 : 0), "MW", `${num((x.nilai / p.nilai) * 100, 1)}% ${t("hdr.s.dari_potensi")}. ${tx(x.ket)}`, x.sumber_id, x.tingkat_bukti)),
+    ...S.terpasang_mw.map((x, i) => kartu("petir", t("hdr.s.terpasang", { th: x.tahun }), num(x.nilai, x.nilai % 1 ? 2 : 0), "MW", `${num((x.nilai / p.nilai) * 100, 1)}% ${t("hdr.s.dari_potensi")}. ${tx(x.ket)}`, x.sumber_id, x.tingkat_bukti, i === 0 ? `kapasitas-hidro-${x.tahun}` : "")),
     ...S.target.map((x) => kartu("bendera", t("hdr.s.target", { th: x.tahun }), num(x.nilai, x.nilai % 1 ? 1 : 0), x.satuan, tx(x.teks), x.sumber_id, x.tingkat_bukti))].join("");
 }
 function barisProv() {
@@ -75,6 +77,7 @@ export function mulai(el) {
     ex({ id: "hdr-p-das", ikon: "kawasan", topik: t("hdr.s.ey.das"), judulHtml: esc(t("hdr.s.j.das", { n: num(B.hd.rujukan.das_ids.length, 0) })), subHtml: esc(t("hdr.s.s.das")), isiHtml: `<div id="hdr-p-das-tab"></div>${catatan("hdr.s.n.das")}<p class="jm-bantu"><a href="${esc(B.hd.rujukan.air_energi_href)}">${esc(t("hdr.s.air_energi"))}</a></p>${daftarCelah(B.hd.celah.slice(0, 1))}` }),
     ex({ id: "hdr-p-petab", ikon: "peta", topik: t("hdr.s.ey.peta"), judulHtml: esc(t("hdr.s.j.peta", { n: num(nP, 0) })), subHtml: esc(t("hdr.s.s.peta")), isiHtml: `<ul class="hdr-keterangan">${leg}</ul><div id="hdr-p-peta" class="rg3-peta" role="region" aria-label="${esc(t("hdr.s.peta_label"))}"></div>${catatan("hdr.s.n.peta")}` }),
   ].join("");
+  pasangAngkaLain(el);
   if (B.tp) { grafikProv(); tabProv(); }
   if (B.ae) tabDas();
   gambarPeta(el);

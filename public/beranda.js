@@ -226,7 +226,7 @@ async function gambarSorotan() {
 }
 
 async function main() {
-  await mulaiHalaman();
+  const saya = await mulaiHalaman();
   document.getElementById("kartu").innerHTML = hantuHtml(2);
   const mulai = async () => {
     try { R = await muat("ringkas"); } catch (e) { sembunyi(document.getElementById("kartu"), e); return; }
@@ -236,6 +236,8 @@ async function main() {
   nanti(gambarSorotan);
   await mulai();
   pasangBawah(R);
+  /* modul per peran (G45-1303) dan tur pertama masuk (G45-1404): dimuat malas sesudah beranda dapat dipakai */
+  if (saya?.masuk) { import("/inti/beranda_peran.js").then((m) => m.pasangBerandaPeran(document.getElementById("berandaPeran"), saya)).catch(() => {}); import("/inti/tur.js").then((m) => m.pasangTur()).catch(() => {}); }
   pasangProdukTerkait("produkBeranda", { halaman: "beranda" }, { maks: 3 });
   addEventListener("error", (e) => { if (e.target.tagName !== "IMG") return; if (e.target.closest(".jm-feed-th")) e.target.remove(); }, true);
   document.getElementById("kartu").addEventListener("click", (e) => e.target.closest("[data-aksi=ulang]") && mulai());

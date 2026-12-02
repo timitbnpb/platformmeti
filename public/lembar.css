@@ -1,0 +1,42 @@
+/* /lembar (G45-1202): lembar fakta. Hanya token tema (DS §2). */
+.lb-isi{display:grid;gap:var(--gap);min-width:0}
+.lb-isi>*,#lbLembar>*{min-width:0}
+#lbLembar{display:grid;gap:var(--gap)}
+.lb-bar{display:flex;flex-wrap:wrap;gap:12px 16px;align-items:end;justify-content:space-between}
+.lb-bar .jm-medan{flex:1 1 260px;max-width:420px;min-width:0}
+.lb-bar-l{font:600 var(--t-tombol)/var(--lh-rapat) var(--font);color:var(--ink)}
+.lb-beku{display:inline-flex;align-items:center;gap:6px;font-weight:600;color:var(--ink)}
+.lb-kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:12px}
+.lb-kartu{display:grid;gap:8px;align-content:start;min-width:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.lb-label{margin:0;font:600 var(--t-body)/var(--lh-rapat) var(--font);color:var(--ink2);overflow-wrap:anywhere}
+.lb-nilai{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px;margin:0}
+.lb-nilai b{font:700 var(--t-angka)/var(--lh-judul) var(--display);color:var(--head);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;min-width:0}
+.lb-cara,.lb-sumber{margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi);overflow-wrap:anywhere}
+.lb-sumber{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px}
+.lb-sumber>span{min-width:0}
+.lb-catat{display:flex;gap:8px;align-items:flex-start;margin:14px 0 0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi);max-width:78ch}
+.lb-catat .jm-ik{flex:none;margin-top:2px}
+.lb-kutip-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.lb-seg{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.lb-seg>button{min-height:var(--target);padding:0 16px}
+.lb-seg>button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.lb-salin{display:inline-flex;flex-wrap:wrap;align-items:center;gap:10px}
+.lb-tip{font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ok);min-height:1em}
+#lbSalin[data-gagal]+.lb-tip{color:var(--bad)}
+.lb-teks{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface);color:var(--ink);font:400 var(--t-body)/var(--lh-isi) var(--font);white-space:pre-wrap;overflow-wrap:anywhere;text-align:left;max-height:420px;overflow:auto}
+.lb-teks:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+@media (max-width:640px){.lb-bar .jm-medan{max-width:none}.lb-bar>.jm-tbl{width:100%;justify-content:center}}
+@media print{
+  .top,.jm-kaki,#pita,.lb-bar,.lb-kutip-bar,.jm-angka-lain,body>.jm-halaman>.jm-kh{display:none!important}
+  .jm-halaman{padding:0}
+  .jm-ex{box-shadow:none;break-inside:avoid}
+  .lb-kisi{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+  .lb-kartu{padding:8px;gap:4px;break-inside:avoid}
+  .lb-nilai b{font-size:var(--t-h2)}
+  .lb-teks{max-height:none;overflow:visible;font-size:var(--t-kecil);padding:8px}
+  @page{size:A4;margin:12mm}
+}
+/* tombol segmen: gaya sendiri karena saya.css (.sy-seg) tidak dimuat di halaman ini */
+.lb-seg>button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);color:var(--ink2);font:600 var(--t-tombol)/var(--lh-rapat) var(--font);cursor:pointer}
+.lb-seg>button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.lb-seg>button:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}

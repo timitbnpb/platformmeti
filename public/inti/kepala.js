@@ -15,6 +15,7 @@ import { catatHalaman } from "/inti/statistik.js";
 import { sosmedHtml } from "/inti/sosmed.js";
 import { teksLencana } from "/inti/pesan_umum.js";
 import { akunMenuHtml, pasangAkunMenu } from "/inti/akun_menu.js";
+import { jumlahBaru } from "/inti/baru_hitung.js";
 import "/inti/mata_sandi.js";
 import "/inti/galat_gambar.js";
 import "/inti/sejajar.js";
@@ -88,6 +89,7 @@ function gambarKepala(el, saya) {
       <div class="jm-bhs"><button type="button" class="iconbtn jm-bulat jm-bahasa" id="bahasa" aria-haspopup="true" aria-expanded="false" aria-controls="bahasaMenu" data-i18n-attr="aria-label:jm.ganti_bahasa;title:jm.ganti_bahasa" aria-label="${t("jm.ganti_bahasa")}" title="${t("jm.ganti_bahasa")}">${benderaImg(b)}</button>
       <div class="jm-bhs-menu" id="bahasaMenu" role="group" hidden>${PILIHAN_BAHASA.map(([k, n]) => `<button type="button" data-b="${k}" aria-pressed="${b === k}">${benderaImg(k)}<span>${n}</span></button>`).join("")}</div></div>
       <button type="button" class="iconbtn jm-bulat" id="tema" data-i18n-attr="aria-label:jm.tema;title:jm.tema" aria-label="${t("jm.tema")}" title="${t("jm.tema")}">${ikon("tema", 20)}</button>
+      ${saya.masuk ? `<a class="iconbtn jm-bulat jm-baru-tbl" id="baruTbl" href="/baru" hidden>${ikon("bintang", 20)}<span class="jm-am-lencana" id="baruN"></span></a>` : ""}
       ${akun}
     </div>`;
 }
@@ -182,6 +184,20 @@ async function kakiIsi(kaki, saya) {
   } catch (e) { /* tanpa potret: angka disembunyikan, bukan ditebak */ }
 }
 
+/* Titik "apa yang baru" (G45-1504): tautan ke /baru hanya tampil bila ada catatan terbit sesudah kunjungan terakhir; angka maksimal "99+".
+   Nama aksesibelnya memuat jumlahnya, jadi tidak bergantung pada warna titik. */
+function titikBaru(kepala) {
+  const a = kepala?.querySelector("#baruTbl");
+  if (!a) return;
+  const tanda = (n) => {
+    a.hidden = !(n > 0);
+    const teks = n >= 99 ? "99+" : angka(n), label = t("br2.titik", { n: teks });
+    a.querySelector("#baruN").textContent = teks; a.setAttribute("aria-label", label); a.title = label;
+  };
+  document.addEventListener("jm:baru", (e) => tanda(e.detail));
+  if (location.pathname !== "/baru") jumlahBaru().then(tanda).catch(() => {});
+}
+
 /* lencana pesan belum dibaca di ikon Admin (navbar); diperbarui oleh tab Pesan lewat peristiwa "pesan-belum" */
 function lencanaAdmin(kepala, saya) {
   const a = kepala?.querySelector('a[href="/admin"]');
@@ -215,7 +231,7 @@ export async function mulaiHalaman() {
     kepala?.remove(); document.getElementById("kaki")?.remove(); document.getElementById("pita")?.remove(); document.getElementById("subnav")?.remove();
     return saya;
   }
-  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); pasangCari(kepala); if (saya.masuk) pasangAkunMenu(kepala, saya); }
+  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); pasangCari(kepala); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); } }
   pasangBukti();
   if (kepala && diBagianInsight(location.pathname) && !document.getElementById("subnav")) { kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname, location.hash)); addEventListener("hashchange", () => { const s = document.getElementById("subnav"); if (s) s.outerHTML = subnavHtml(location.pathname, location.hash); }); }
   const pita = document.getElementById("pita");

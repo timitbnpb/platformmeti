@@ -1,0 +1,40 @@
+/* /baru (G45-1504) dan pengelolaan catatan rilis di /admin (G45-1505). Hanya token tema. */
+.br2-isi{display:grid;gap:var(--gap);min-width:0}
+.br2-isi>*{min-width:0}
+.br2-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.br2-seg{display:flex;flex-wrap:wrap;gap:8px;margin:0}
+.br2-seg>button{min-height:var(--target);padding:0 16px}
+.br2-seg>button b{font-variant-numeric:tabular-nums}
+.br2-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.br2-hari{display:grid;gap:10px;min-width:0}
+.br2-hari+.br2-hari{margin-top:20px}
+.br2-hari h3{display:flex;align-items:center;gap:8px;margin:0;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head)}
+.br2-daftar{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.br2-butir{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.br2-butir>.br2-ik{grid-row:span 3;align-self:start;display:grid;place-items:center;width:36px;height:36px;border-radius:var(--r-sm);background:var(--info-bg);color:var(--accent)}
+.br2-kepala{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;min-width:0}
+.br2-kepala strong{font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head);overflow-wrap:anywhere;min-width:0}
+.br2-butir p{margin:0;color:var(--ink);line-height:var(--lh-isi);white-space:pre-line;overflow-wrap:anywhere;max-width:78ch;grid-column:2}
+.br2-butir p.br2-ket{color:var(--ink2);font-size:var(--t-kecil)}
+.br2-butir>a{grid-column:2;justify-self:start;font-weight:600}
+.br2-catat{display:flex;gap:8px;align-items:flex-start;margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi);max-width:78ch}
+.br2-catat .jm-ik{flex:none;margin-top:2px}
+#br2Daftar .jm-pag{margin-top:16px}
+/* admin: formulir catatan */
+dialog.ari-dlg{width:min(620px,calc(100vw - 32px));max-height:calc(100dvh - 32px);overflow:auto;overscroll-behavior:contain}
+dialog.ari-dlg::backdrop{overflow:hidden;overscroll-behavior:contain}
+.ari-dlg h2{margin:0;font:700 var(--t-h3)/var(--lh-judul) var(--display);color:var(--head)}
+.ari-dlg textarea.jm-isian{padding-block:10px;line-height:var(--lh-isi);resize:vertical}
+.ari-dua{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.ari-cek{display:flex;align-items:flex-start;gap:10px;min-height:var(--target);cursor:pointer}
+.ari-cek input{width:18px;height:18px;flex:none;margin-top:2px;accent-color:var(--accent)}
+.ari-cek input:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.ari-isi{display:block;max-width:60ch;white-space:pre-line;overflow-wrap:anywhere;line-height:var(--lh-isi)}
+.ari-bar{display:flex;justify-content:flex-end;margin-bottom:16px}
+#ariDaftar .jm-tabel td small{display:block;margin-top:4px;color:var(--ink2);overflow-wrap:anywhere}
+#ariPesan:not(:empty){margin-bottom:16px}
+@media (max-width:640px){.ari-dua{grid-template-columns:minmax(0,1fr)}.br2-butir{grid-template-columns:minmax(0,1fr)}.br2-butir>.br2-ik{display:none}.br2-butir p,.br2-butir>a{grid-column:1}}
+/* tombol segmen: gaya sendiri karena saya.css (.sy-seg) tidak dimuat di halaman ini */
+.br2-seg>button{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);color:var(--ink2);font:600 var(--t-tombol)/var(--lh-rapat) var(--font);cursor:pointer}
+.br2-seg>button[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:var(--on-brand)}
+.br2-seg>button:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}

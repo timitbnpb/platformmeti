@@ -595,7 +595,7 @@ button.jm-kt-j.jm-hi-u .jm-ik{color:var(--kt)}button.jm-kt-j.jm-hi-u[aria-presse
 .kgt-porsi rect{fill:var(--accent)}
 @media (max-width:760px){.kgt-bar{grid-template-columns:1fr}.kgt-cetak{justify-self:stretch;justify-content:center}.kgt-jt{grid-template-columns:1fr}}
 @media print{
-  .top,.jm-kaki,#pita,.jm-adm-sisi,.jm-adm-nav,.kgt-bar,.jm-pag,.jm-adm-status,body>.jm-halaman>.jm-kh{display:none!important}
+  .top,.jm-kaki,#pita,.jm-adm-sisi,.jm-adm-nav,.kgt-bar,.jm-pag,.jm-adm-status,body>.jm-halaman>.jm-kh,.jm-hal-ot #isi>.jm-tab{display:none!important}
   .jm-adm-ruang,.jm-adm-badan{display:block!important}
   .kgt-seksi,.kgt-kartu{break-inside:avoid;box-shadow:none}
 }

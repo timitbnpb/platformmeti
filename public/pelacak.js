@@ -4,7 +4,7 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { t, ada, tanggal, bahasa } from "/i18n.js";
 import { navLokal, pasangLokal } from "/inti/paginasi.js";
 import { esc, nanti, ikon, hantuHtml, fotoBerita } from "/inti/umum.js";
-import { exHtml, terkaitHtml, lihatSemuaHtml, unduhRegHtml, sumberHtml as infoHtml } from "/inti/komponen.js";
+import { exHtml, terkaitHtml, lihatSemuaHtml, unduhRegHtml, sumberHtml as infoHtml, pasangAngkaLain } from "/inti/komponen.js";
 import { tautProvinsi, tautOrg } from "/inti/tautan.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { sumberLipat, ubinHtml, batangHtml, pasangBar, num, amanUrl, tampilGalat, saatBahasa } from "/analisis.js";
@@ -42,6 +42,8 @@ function olah() {
   const tren = cfg.tren ? D.tren.baris.filter((r) => cfg.tren.includes(r.teknologi)) : [];
   const thn = new Map(); for (const r of tren) thn.set(r.tahun, (thn.get(r.tahun) || 0) + (r.kapasitas_mw || 0));
   S.tren = [...thn].sort((a, z) => a[0] - z[0]).filter(([y]) => y >= 2011);
+  /* G45-406: pelacak satu teknologi menampilkan kapasitas terpasang tahun terakhir; id besarannya sama dengan registri rekonsiliasi (kapasitas-<taksonomi>-<tahun>) */
+  S.trenBesaran = cfg.tren?.length === 1 && S.tren.length && tren[0]?.taksonomi ? `kapasitas-${tren[0].taksonomi}-${S.tren.at(-1)[0]}` : "";
   const per = new Map(); for (const r of S.ruptl) { const y = r.cod_tahun?.[0]; if (y) per.set(y, (per.get(y) || 0) + (r.kapasitas_mw || 0)); }
   S.perTahun = [...per].sort((a, z) => a[0] - z[0]);
   S.ruptlMw = jumlah(S.ruptl.map((r) => r.kapasitas_mw));
@@ -73,7 +75,7 @@ function gambarKepala(S) {
 function sAngka(S) {
   let g = "", sumber = [], j;
   if (S.tren.length >= 3) {
-    g += sub(t("pl.g.tren")) + kolomHtml(S.tren.map(([y, v]) => ({ label: String(y), v, tip: `${y}: ${num(v)} MW` })), { label: t("pl.g.tren") });
+    g += `<div class="pl-tren"${S.trenBesaran ? ` data-besaran="${esc(S.trenBesaran)}"` : ""}>` + sub(t("pl.g.tren")) + kolomHtml(S.tren.map(([y, v]) => ({ label: String(y), v, tip: `${y}: ${num(v)} MW` })), { label: t("pl.g.tren") }) + "</div>";
     sumber.push({ sumber: D.tren.sumber?.[0]?.judul, url: D.tren.sumber?.[0]?.url, tanggal: D.tren.dibangun_pada });
   }
   if (S.perTahun.length) {
@@ -250,7 +252,7 @@ function sLini(S) {
 function gambarIsi() {
   const S = olah(); gambarKepala(S);
   isi.innerHTML = [sAngka(S), sProyek(S), sWaduk(S), sWkp(), sKuotaAtap(S), sPemain(S), sReg(S), sBerita(S), sLini(S), `<div id="plIndustri"></div>`].join("");
-  pasangSemua(isi); gambarSemua(isi);
+  pasangSemua(isi); gambarSemua(isi); pasangAngkaLain(isi);
   indSiap = false; industri();
   const kodeT = cfg.ruptl || (cfg.id === "hidrogen" ? "hidrogen" : null);
   if (kodeT) terkaitHtml("teknologi", kodeT).then((h) => { if (h && isi.isConnected && !isi.querySelector(".jm-terkait")) isi.insertAdjacentHTML("beforeend", h); }).catch(() => {});
