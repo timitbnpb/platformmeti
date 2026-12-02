@@ -183,7 +183,8 @@ function gambarSamping() {
   const baris = (aksi, ik, kunci, data = "") => `<li><button type="button" class="ps-set" data-aksi="${aksi}" ${data}>${ikon(ik, 18)}<span>${esc(t(kunci))}</span></button></li>`;
   const set = kartu("kunci", "pf.set.judul", `<ul class="ps-sets">${baris("buka", "kunci", "pf.tab.privasi", 'data-bag="privasi"')}${baris("buka", "perisai", "pf.tab.keamanan", 'data-bag="keamanan"')}${p.foto ? baris("hapus-foto", "silang", "pf.foto.hapus") : ""}</ul>`);
   const kenal = S.kenal?.length ? kartu("orang", "pf.kenal.judul", `<ul class="ps-kenal">${S.kenal.map((o) => `<li><span class="ps-logo">${ikon("orang", 20)}</span><span><b>${esc(o.nama)}</b>${o.jabatan_terkini ? `<small>${esc(o.jabatan_terkini)}</small>` : ""}</span></li>`).join("")}</ul>`) : "";
-  samping.innerHTML = lk + kta + kartuKlaim() + set + kenal;
+  const survei = S.survei?.kartuIsiHtml() ? kartu("survei", "svt.judul", S.survei.kartuIsiHtml()) : "";
+  samping.innerHTML = lk + kta + survei + kartuKlaim() + set + kenal;
   pasangKlaim();
 }
 function muatKenal() {
@@ -197,9 +198,9 @@ function muatKenal() {
 function segar() { gambarKepala(); gambarPanel(); gambarSamping(); }
 
 /* ---------- dialog ---------- */
-function buka({ judul, ik, isi, form, kaki = "simpan", hapus = "" }) {
-  const batal = `<button type="button" class="jm-tbl" data-aksi="tutup">${ikon("silang", 18)}<span>${esc(t(kaki === "simpan" ? "jm.batal" : "jm.tutup"))}</span></button>`;
-  const simpan = kaki === "simpan" ? `<button type="submit" class="jm-tbl jm-tbl-utama">${ikon("centang", 18)}<span>${esc(t("pf.simpan"))}</span></button>` : "";
+function buka({ judul, ik, isi, form, kaki = "simpan", hapus = "", simpanKunci = "pf.simpan", bahaya = false, kakiHtml = "" }) {
+  const batal = kakiHtml || `<button type="button" class="jm-tbl" data-aksi="tutup">${ikon("silang", 18)}<span>${esc(t(kaki === "simpan" ? "jm.batal" : "jm.tutup"))}</span></button>`;
+  const simpan = kaki === "simpan" ? `<button type="submit" class="jm-tbl ${bahaya ? "jm-tbl-bahaya" : "jm-tbl-utama"}">${ikon(bahaya ? "silang" : "centang", 18)}<span>${esc(t(simpanKunci))}</span></button>` : "";
   dlg.innerHTML = `<form class="ps-form" data-form="${form}" novalidate>
     <header class="ps-dlg-hd"><span class="ps-dlg-ik">${ikon(ik, 20)}</span><h2 id="psDlgJ">${esc(judul)}</h2>${tombolIk("tutup", "silang", t("jm.tutup"))}</header>
     <div class="ps-dlg-bd">${isi}${hapus}<div id="psDlgPesan" aria-live="polite"></div></div>
@@ -207,6 +208,11 @@ function buka({ judul, ik, isi, form, kaki = "simpan", hapus = "" }) {
   if (!dlg.open) dlg.showModal();
   pasangPilih();
 }
+/* isi dialog yang hanya tampil sekali (kode pemulihan) menandai diri dengan data-jaga="<kunci i18n>": menutup lewat X, latar, atau Escape bertanya dulu */
+const tutupDlg = () => { const j = dlg.querySelector("[data-jaga]"); if (!j || confirm(t(j.dataset.jaga))) dlg.close(); };
+/* modul malas: pengaturan masuk dua langkah dan survei tahunan dimuat saat dipakai, bukan di muatan awal profil */
+const kTotp = () => import("/profil_totp.js").then((m) => (m.pasangTotp({ dlg, buka, kembali: bukaKeamanan }), m));
+const kSurvei = () => import("/profil_survei.js").then((m) => (m.pasangSurvei({ dlg, buka, pesan, segar: gambarSamping }), m));
 const galatDlg = (m) => { const el = $("psDlgPesan"); if (el) el.innerHTML = pesanHtml("galat", m); };
 async function kirim(fn) {
   const btn = dlg.querySelector("[type=submit]");
@@ -351,8 +357,10 @@ function bukaKeamanan() {
   buka({ judul: t("pf.tab.keamanan"), ik: "perisai", form: "sandi", isi: `<input type="text" name="username" autocomplete="username" value="${surel}" tabindex="-1" aria-hidden="true" hidden>
     <div class="ps-grid">${sandi("sLama", "pf.sandi.lama", "current-password")}${sandi("sBaru", "pf.sandi.baru", "new-password")}${sandi("sUlang", "pf.sandi.ulang", "new-password")}</div>
     <p class="pf-bantu">${esc(t("pf.sandi.aturan"))}</p>
+    <h3 class="ps-sub">${ikon("perisai", 18)}<span>${esc(t("totp.s.judul"))}</span></h3><div id="pfTotp" class="tp-kotak">${hantuHtml(1)}</div>
     <h3 class="ps-sub">${ikon("bahasa", 18)}<span>${esc(t("pf.sesi.judul"))}</span></h3><div id="pfSesi">${hantuHtml(2)}</div>` });
   muatSesi();
+  kTotp().then((m) => m.muatStatus()).catch(() => { const el = $("pfTotp"); if (el) el.innerHTML = pesanHtml("galat", galatTeks("jaringan")); });
 }
 const IK_PERANGKAT = { desktop: "laptop", ponsel: "ponsel", tablet: "tablet" };
 // "Jakarta, DKI Jakarta, Indonesia, masuk 8 Nov 2026 pukul 00.53 WIB" (tanpa titik tengah); jam pakai titik di bahasa Indonesia.
@@ -465,7 +473,7 @@ function pasangCombo(input, daftarEl, sumber, pilih) {
 }
 
 /* ---------- peristiwa ---------- */
-const BUKA = { nama: bukaNama, diri: bukaDiri, bio: bukaBio, ahli: bukaAhli, bahasa: bukaBahasa, tautan: bukaTautan, privasi: bukaPrivasi, keamanan: bukaKeamanan };
+const BUKA = { nama: bukaNama, diri: bukaDiri, bio: bukaBio, ahli: bukaAhli, bahasa: bukaBahasa, tautan: bukaTautan, privasi: bukaPrivasi, keamanan: bukaKeamanan, survei: () => S.survei?.bukaSurvei() };
 const KIRIM = { nama: kirimNama, diri: kirimDiri, bio: kirimBio, ahli: kirimAhli, bahasa: kirimBahasa, tautan: kirimTautan, riwayat: kirimRw, sandi: kirimSandi, foto: kirimFoto };
 
 async function gantiSampul() {
@@ -479,12 +487,14 @@ async function bagikan() {
 }
 
 document.addEventListener("click", (e) => {
-  if (e.target === dlg) return dlg.close();
+  if (e.target === dlg) return tutupDlg();
   const b = e.target.closest("[data-aksi]");
   if (!b) return;
   const a = b.dataset.aksi;
   if (a === "buka") BUKA[b.dataset.bag]();
-  else if (a === "tutup") dlg.close();
+  else if (a === "tutup") tutupDlg();
+  else if (a.startsWith("totp-")) kTotp().then((m) => m.aksiTotp(a, b));
+  else if (a === "survei") S.survei?.bukaSurvei();
   else if (a === "ganti-foto") $("fBerkasFoto").click();
   else if (a === "ganti-sampul") gantiSampul();
   else if (a === "bagikan") bagikan();
@@ -528,6 +538,7 @@ samping.addEventListener("input", (e) => {
   else if (e.target.id === "kNama") { Z.klaim.nama = e.target.value; if (Z.klaim.id) { Z.klaim.id = ""; $("kRef").textContent = t("prk.cari_bantu"); } }
 });
 dlg.addEventListener("close", () => { S.crop = null; });
+dlg.addEventListener("cancel", (e) => { if (dlg.querySelector("[data-jaga]")) { e.preventDefault(); tutupDlg(); } });
 document.addEventListener("jm:bahasa", () => { if (S.p) segar(); });
 
 try {
@@ -537,6 +548,7 @@ try {
   const h = location.hash.slice(1);
   if (BUKA[h]) BUKA[h]();
   nanti(muatKenal);
+  kSurvei().then(async (m) => { await m.muatSurvei(); S.survei = m; gambarSamping(); if (h === "survei") m.bukaSurvei(); }).catch(() => {});
   const kid = new URLSearchParams(location.search).get("klaim");
   if (kid && S.klaim === null) orangData().then((b) => { const o = b.find((x) => x.id === kid); if (o) { Z.klaim = { id: o.id, nama: o.nama, bukti: "" }; gambarSamping(); $("kNama")?.scrollIntoView({ block: "center" }); } }).catch(() => {});
   else if (S.klaim) orangData().then(gambarSamping).catch(() => {});

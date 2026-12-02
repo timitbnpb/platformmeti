@@ -59,7 +59,9 @@ export async function pasangTim(el, { namaOrg = (id) => id } = {}) {
         { k: "peran_org", judul: t("tim.k.peran"), tampil: (r) => pilPeranHtml(r.peran_org) },
         { k: "status", judul: t("tim.k.status"), tampil: (r) => `<span class="jm-pil ${r.status === "aktif" ? "jm-pil-ok" : "jm-pil-warn"}">${esc(t("tim.st." + r.status))}</span>` },
         { k: "dibuat", judul: t("tim.k.gabung"), nilai: (r) => r.dibuat, tampil: (r) => tglHtml(r.dibuat) },
-        { k: "aksi", judul: t("tim.k.aksi"), urut: false, tampil: aksiBaris }] : [nama],
+        { k: "aksi", judul: t("tim.k.aksi"), urut: false, tampil: aksiBaris }]
+        /* peran anggota: server hanya memberi id pada baris diri sendiri (kontrak 6d), cukup untuk tombol Keluar organisasi */
+        : [nama, { k: "aksi", judul: t("tim.k.aksi"), urut: false, tampil: (r) => (r.saya && r.id != null ? aksiBaris(r) : "") }],
     });
   }
   const kabari = (jenis, teks) => { const p = kartu.querySelector("#tmPesan"); if (p) p.innerHTML = teks ? pesanHtml(jenis, teks) : ""; };

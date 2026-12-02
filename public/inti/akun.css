@@ -144,3 +144,10 @@
 .jm-hal-akun .jm-aksi2 .jm-tbl svg{color:var(--accent)}
 .jm-hal-akun .jm-aksi2 .jm-tbl:hover{border-color:var(--accent);background:var(--soft-hijau);color:var(--accent)}
 .jm-hal-akun [aria-disabled="true"].jm-tbl-utama:hover{background:var(--soft-hijau);color:var(--accent);filter:none}
+/* langkah kedua masuk (TOTP): satu isian kode berjarak lebar, label dan petunjuk di atas isian; langkah pertama dan pintu lain disembunyikan */
+.jm-ig-isi[data-langkah="2"]>:is(.jm-atau,.jm-aksi2,.jm-tbl-google){display:none}
+.jm-hal-akun .jm-kode{min-height:54px;padding:0 16px;border-radius:16px;font-size:var(--t-h2);font-weight:600;font-variant-numeric:tabular-nums;letter-spacing:.3em;text-align:center}
+.jm-hal-akun .jm-kode-pulih{font-size:var(--t-h3);letter-spacing:.12em}
+.jm-hal-akun .jm-kode[aria-invalid="true"]{border-color:var(--bad)}
+.jm-hal-akun #form2 .jm-bantu{line-height:var(--lh-isi)}
+.jm-hal-akun .jm-kode-bantuan{text-align:center;text-wrap:balance}

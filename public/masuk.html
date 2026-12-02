@@ -43,6 +43,19 @@
         <p data-i18n="masuk.lupa_isi">Hubungi Admin Direktori METI untuk meminta tautan aktivasi baru. Setelah itu kamu bisa membuat sandi baru.</p>
       </div>
     </form>
+    <form id="form2" class="jm-form" novalidate hidden>
+      <div class="jm-form-judul">
+        <h1 id="judul2" data-i18n="totp.m.judul">Satu langkah lagi</h1>
+        <p data-i18n="totp.m.ket">Akunmu memakai masuk dua langkah. Buka aplikasi autentikator di ponselmu, lalu ketik kode untuk METI.</p>
+      </div>
+      <div id="pesan2"></div>
+      <div class="jm-medan" id="medan-kode"><label for="kode" data-i18n="totp.m.kode">Kode 6 angka</label><small class="jm-bantu" id="kode-bantu" data-i18n="totp.m.kode_bantu">Kode berganti tiap 30 detik. Ketik kode yang sedang tampil.</small><input class="jm-isian jm-kode" id="kode" name="kode" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]*" maxlength="7" autocapitalize="none" spellcheck="false" aria-describedby="kode-bantu" aria-invalid="false"></div>
+      <div class="jm-medan" id="medan-pulih" hidden><label for="pulih" data-i18n="totp.m.pulih">Kode pemulihan</label><small class="jm-bantu" id="pulih-bantu" data-i18n="totp.m.pulih_bantu">Ketik satu kode yang kamu simpan saat mengaktifkan, misalnya ABCDE-FGHIJ. Tiap kode hanya bisa dipakai sekali.</small><input class="jm-isian jm-kode jm-kode-pulih" id="pulih" name="pulih" type="text" autocomplete="off" maxlength="14" autocapitalize="characters" spellcheck="false" aria-describedby="pulih-bantu" aria-invalid="false"></div>
+      <button type="submit" class="jm-tbl jm-tbl-utama" id="kirim2"><span data-i18n="totp.m.lanjut">Lanjutkan</span></button>
+      <button type="button" class="jm-tautan jm-lupa-tbl" id="cara" data-i18n="totp.m.ke_pulih">Pakai kode pemulihan</button>
+      <button type="button" class="jm-tautan jm-lupa-tbl" id="ulang" data-i18n="totp.m.ulang">Kembali ke surel dan sandi</button>
+      <p class="jm-bantu jm-kode-bantuan" data-i18n="totp.m.bantuan">Tidak bisa membuka aplikasi dan tidak punya kode pemulihan? Hubungi Admin Direktori METI.</p>
+    </form>
       <div class="jm-atau" role="separator"><span data-i18n="masuk.atau">atau</span></div>
       <div class="jm-aksi2">
         <a class="jm-tbl" href="/daftar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM19 8v6M22 11h-6"/></svg><span data-i18n="masuk.gabung">Gabung METI</span></a>

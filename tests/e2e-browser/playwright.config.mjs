@@ -10,10 +10,12 @@ export default defineConfig({
   reporter: [["list"]],
   use: { baseURL: process.env.E2E_DASAR, viewport: { width: 1440, height: 900 }, locale: "id-ID" },
   // alur jalan sendirian dulu (login via UI rentan beban paralel), lalu asap diparalelkan.
+  // totp memakai CF-Connecting-IP uji tersendiri, jadi tiga masuknya tidak memakan jatah 10 masuk per 15 menit per IP milik setup dan alur.
   projects: [
     { name: "chromium", testMatch: "alur.spec.mjs", use: { browserName: "chromium" } },
     { name: "asap", testMatch: "asap.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "anggaran", testMatch: "anggaran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "pwa", testMatch: "pwa.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "totp", testMatch: "totp.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
   ],
 });

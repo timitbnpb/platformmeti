@@ -1,6 +1,8 @@
 /* Laporkan koreksi: tombol + modal form -> POST /api/koreksi. Dipakai /o/, /p/, regulasi, dan admin (Kesehatan data).
+   Angka dataset (entitas "dataset"): id = nama berkas di katalog data ("air_energi.json"), kolom = kunci angka itu, dan nilai yang tampil
+   di layar ikut dikirim sebagai nilai_tampil (wajib bagi server). Kolomnya tetap satu, jadi pemilih kolom diganti nama angkanya.
    Umpan balik tampil di dalam dialog (dialog modal menutupi toast). */
-import { t } from "/i18n.js";
+import { t, ada } from "/i18n.js";
 import { esc, ikon, api, galatTeks, pesanHtml } from "/inti/umum.js";
 
 const KOLOM = {
@@ -21,7 +23,7 @@ const AMBIL = {
 export const kolomEntitas = (e) => KOLOM[e] || [];
 /** nilai kolom yang tampil di data sekarang ("" bila kosong). */
 export const nilaiKolom = (rec, kolom) => { const v = rec ? (AMBIL[kolom] ? AMBIL[kolom](rec) : rec[kolom]) : ""; return v == null ? "" : String(v); };
-export const labelKolom = (k) => t("kor.k." + k);
+export const labelKolom = (k) => (ada("kor.k." + k) ? t("kor.k." + k) : k);
 
 const cache = {};
 const muat = (e) => (cache[e] ||= fetch(`/data/${BERKAS[e]}.json`).then((r) => r.json()).catch(() => ({ baris: [] })));
@@ -55,9 +57,14 @@ export async function bukaKoreksi({ entitas, id, nama, kolom, nilai }) {
   const d = dialog();
   const kolomOk = [...new Set([...(KOLOM[entitas] || []), ...(kolom && /^[a-z0-9_]{1,60}$/.test(kolom) ? [kolom] : [])])];
   rec = null; tetap = nilai ? { kolom, nilai: String(nilai) } : null;
+  const ds = entitas === "dataset";
+  if (ds && (!tetap || !kolomOk.includes(kolom))) return;   // angka dataset selalu datang dari angka yang diklik: tanpa nilai tampil server menolak (422)
+  const kolomHtml = () => ds
+    ? `<input type="hidden" id="korKolom" value="${esc(kolom)}"><div class="jm-medan"><span class="jm-bantu">${esc(t("kor.f.kolom"))}</span><strong>${esc(nama || kolom)}</strong></div>`
+    : `<div class="jm-medan"><label for="korKolom">${esc(t("kor.f.kolom"))}</label><select data-ikon="tabel" class="jm-pilih" id="korKolom">${kolomOk.map((k) => `<option value="${k}"${k === kolom ? " selected" : ""}>${esc(labelKolom(k))}</option>`).join("")}</select></div>`;
   d.innerHTML = `<form class="jm-form" id="korForm" novalidate data-ent="${esc(entitas)}" data-eid="${esc(id)}">
-    <h2 id="korJudul">${esc(t(tetap ? "kor.angka" : "kor.judul"))}</h2><p class="jm-bantu">${esc(nama || id)}</p>
-    <div class="jm-medan"><label for="korKolom">${esc(t("kor.f.kolom"))}</label><select data-ikon="tabel" class="jm-pilih" id="korKolom">${kolomOk.map((k) => `<option value="${k}"${k === kolom ? " selected" : ""}>${esc(labelKolom(k))}</option>`).join("")}</select></div>
+    <h2 id="korJudul">${esc(t(tetap ? "kor.angka" : "kor.judul"))}</h2><p class="jm-bantu">${esc(ds ? t("kor.dataset", { berkas: id }) : nama || id)}</p>
+    ${kolomHtml()}
     <div class="jm-medan"><span class="jm-bantu">${esc(t("kor.f.sekarang"))}</span><strong id="korNow">-</strong></div>
     <div class="jm-medan"><label for="korNilai">${esc(t("kor.f.usulan"))}</label><textarea class="jm-isian" id="korNilai" rows="2" maxlength="500" required></textarea></div>
     <div class="jm-medan"><label for="korAlasan">${esc(t("kor.f.alasan"))}</label><textarea class="jm-isian" id="korAlasan" rows="3" maxlength="1000" required></textarea></div>
@@ -66,6 +73,7 @@ export async function bukaKoreksi({ entitas, id, nama, kolom, nilai }) {
     <div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama" id="korKirim">${esc(t("kor.kirim"))}</button><button type="button" class="jm-tbl" data-aksi="batal">${esc(t("jm.batal"))}</button></div></form>`;
   if (!d.open) d.showModal();
   if (tetap) sekarang();   // nilai dari angka yang diklik langsung tampil, tanpa menunggu data
+  if (ds) return;          // dataset tidak punya rekaman per id di /data/<entitas>.json
   const semua = await muat(entitas);
   rec = (semua.baris || []).find((r) => r.id === id) || null;
   if (d.open) sekarang();
@@ -75,6 +83,7 @@ async function kirim(e) {
   e.preventDefault();
   const f = e.target, $ = (i) => f.querySelector("#" + i);
   const badan = { entitas: f.dataset.ent, entitas_id: f.dataset.eid, kolom: $("korKolom").value, nilai_usulan: $("korNilai").value.trim(), alasan: $("korAlasan").value.trim() };
+  if (badan.entitas === "dataset") badan.nilai_tampil = String(tetap?.nilai ?? "").trim().slice(0, 500);
   const u = $("korSumber").value.trim();
   if (u) { if (!/^https?:\/\//i.test(u)) { $("korPesan").innerHTML = pesanHtml("galat", t("kor.url_salah")); return; } badan.sumber_url = u; }
   if (!badan.nilai_usulan || !badan.alasan) { $("korPesan").innerHTML = pesanHtml("galat", galatTeks("salah-masukan")); return; }

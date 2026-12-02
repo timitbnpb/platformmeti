@@ -6,7 +6,7 @@ import { kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
 import { exHtml } from "/inti/komponen.js";
 import { pasangTabel } from "/admin_tabel.js";
 
-const HARI = [7, 30, 90];
+const HARI = [7, 30, 90], TAK_HARI = [30, 90];
 const RENTANG = [["24j", "lal.r.24j"], ["7h", "lal.r.7h"], ["30h", "lal.r.30h"], ["semua", "lal.r.semua"]];
 const W = 640, H = 200, KIRI = 36, BAWAH = 22, ATAS = 8;
 const samar = (s) => (/@|\d{6,}|https?:/i.test(s) ? t("sta.samar") : s);
@@ -52,17 +52,28 @@ const tabelKartu = (id, judulKunci, ik) => `<section class="jm-adm-kartu"><heade
 
 /* ---------- tab ---------- */
 export function panelStatistik(panel) {
-  const S = { r: "7h", hari: 30, ctl: null, ctl2: null };
+  const S = { r: "7h", hari: 30, tp: 30, ctl: null, ctl2: null, ctl3: null };
   panel.innerHTML = `${kepalaTab("analisis", "sta.ey", "sta.j", "sta.d")}
     <div class="jm-tab sta-seg" role="tablist" aria-label="${esc(t("lal.r.label"))}">${RENTANG.map(([k, kk]) => `<button type="button" role="tab" data-r="${k}" aria-selected="${k === S.r}" tabindex="${k === S.r ? 0 : -1}">${esc(t(kk))}</button>`).join("")}</div>
     <div id="sLalin" aria-live="polite"></div>
     <div class="sta-lama"><h3 class="jm-adm-sub">${ikon("cari", 20)}${esc(t("lal.lama"))}</h3>
     <div class="jm-bar jm-adm-bar1"><select data-ikon="tahun" class="jm-pilih" id="sHari" aria-label="${esc(t("sta.rentang"))}">${HARI.map((h) => `<option value="${h}"${h === S.hari ? " selected" : ""}>${esc(t("sta.hari", { n: h }))}</option>`).join("")}</select></div>
-    <div id="sIsi" aria-live="polite"></div></div>`;
+    <div id="sIsi" aria-live="polite"></div></div>
+    <div class="sta-lama"><h3 class="jm-adm-sub">${ikon("blokir", 20)}${esc(t("lal.tp.j"))}</h3><p class="jm-bantu sta-tp-ket">${esc(t("lal.tp.d"))}</p>
+    <div class="jm-tab sta-seg" role="tablist" aria-label="${esc(t("sta.rentang"))}">${TAK_HARI.map((h) => `<button type="button" role="tab" data-tp="${Number(h)}" aria-selected="${h === S.tp ? "true" : "false"}" tabindex="${h === S.tp ? "0" : "-1"}">${esc(t("sta.hari", { n: h }))}</button>`).join("")}</div>
+    <div id="sTak" aria-live="polite"></div></div>`;
   const lalin = panel.querySelector("#sLalin"), isi = panel.querySelector("#sIsi");
   panel.addEventListener("change", (e) => { if (e.target.id === "sHari") { S.hari = +e.target.value; muatLama(); } });
   panel.addEventListener("click", (e) => {
-    if (e.target.closest("[data-aksi=ulang]")) { muat(); muatLama(); return; }
+    if (e.target.closest("[data-aksi=ulang]")) { muat(); muatLama(); muatTak(); return; }
+    const tp = e.target.closest("[data-tp]");
+    if (tp) {
+      if (tp.getAttribute("aria-selected") === "true") return;
+      for (const x of panel.querySelectorAll("[data-tp]")) { x.setAttribute("aria-selected", String(x === tp)); x.tabIndex = x === tp ? 0 : -1; } // chrome urgent
+      S.tp = +tp.dataset.tp;
+      muatTak();
+      return;
+    }
     const b = e.target.closest("[data-r]");
     if (b && b.getAttribute("aria-selected") !== "true") {
       for (const x of panel.querySelectorAll(".sta-seg [data-r]")) { x.setAttribute("aria-selected", String(x === b)); x.tabIndex = x === b ? 0 : -1; } // chrome urgent
@@ -70,7 +81,26 @@ export function panelStatistik(panel) {
       muat();
     }
   });
-  muat(); muatLama();
+  muat(); muatLama(); muatTak();
+
+  /* ---------- halaman tak terpakai (sisa audit 98): GET /api/admin/lalin/tak-terpakai?hari=30|90, urut paling sepi dulu ---------- */
+  async function muatTak() {
+    const el = panel.querySelector("#sTak");
+    if (S.ctl3) S.ctl3.abort();
+    S.ctl3 = new AbortController();
+    el.innerHTML = hantuHtml(4);
+    let d;
+    try { d = await api(`/api/admin/lalin/tak-terpakai?hari=${S.tp}`, { signal: S.ctl3.signal }); } catch (e) { if (e.name !== "AbortError") el.innerHTML = keadaan(e.kode || "umum"); return; }
+    nanti(() => {
+      /* jujur soal jangkauan: bila pencatatan baru mulai sesudah awal rentang, angka 0 belum tentu berarti tak pernah dibuka */
+      const pendek = d.data_mulai && d.dari && d.data_mulai > d.dari;
+      el.innerHTML = `<p class="jm-bantu sta-tp-ket">${d.data_mulai ? esc(t("lal.tp.ringkas", { nol: angka(d.nol), n: angka((d.baris || []).length), hari: angka(d.hari) })) : esc(t("lal.tp.tanpa_data"))}${pendek ? " " + esc(t("lal.tp.pendek", { tgl: tanggal(d.data_mulai) })) : ""}</p><div id="sTakT"></div><p class="jm-bantu">${esc(t("lal.tp.batas"))}</p>`;
+      pasangTabel(el.querySelector("#sTakT"), { baris: d.baris || [], per: 10, satuan: "jm.pag.u.halaman", awal: { k: "kunjungan", arah: 1 }, kolom: [
+        { k: "halaman", judul: t("lal.c.halaman"), tampil: (r) => (r.halaman.includes("*") ? esc(r.halaman) : `<a href="${esc(r.halaman)}">${esc(r.halaman)}</a>`) },
+        { k: "berkas", judul: t("lal.tp.c.berkas"), tampil: (r) => esc(r.berkas) },
+        { k: "kunjungan", judul: t("lal.tp.c.kunjungan"), num: true, tampil: (r) => (r.kunjungan ? esc(angka(r.kunjungan)) : `<span class="jm-pil jm-pil-warn">${esc(angka(0))}</span>`) }] });
+    });
+  }
 
   async function muat() {
     if (S.ctl) S.ctl.abort();

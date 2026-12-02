@@ -351,10 +351,10 @@ function gambarGrafik() {
   }).join("");
   const leg = `<ul class="ae2-g-leg"><li><i class="ae2-sw-cf" aria-hidden="true"></i>${esc(t("ae2.g.cf"))}</li><li><i class="ae2-sw-en" aria-hidden="true"></i>${esc(t("ae2.g.cf.en"))}</li><li><i class="ae2-sw-hj" aria-hidden="true"></i>${esc(t("ae2.g.hujan"))}</li><li><i class="ae2-sw-ln" aria-hidden="true"></i>${esc(t("ae2.g.leg.ln"))}</li></ul>`;
   const kartu = [
-    ["elnino", t("ae2.s.cf"), `${EN.delta_cf_poin > 0 ? "+" : ""}${N(EN.delta_cf_poin, 1)}`, t("ae2.s.cf.u"), t("ae2.s.cf.k", { oni: N(EN.oni_sekarang, 2) })],
-    ["petir", t("ae2.s.gwh"), `${EN.delta_gwh > 0 ? "+" : ""}${N(EN.delta_gwh)}`, "GWh", t("ae2.s.gwh.k", { mw: N(EN.mw_nasional) })],
-    ["jam", t("ae2.s.th"), (EN.tahun_el_nino || []).join(", "), "", t("ae2.s.th.k")],
-  ].map(([ik, lab, nilai, sat, ket]) => `<div class="ae2-s"><span class="jm-kpi-ik">${ikon(ik === "elnino" ? "peringatan" : ik, 18)}</span><p class="ae2-s-l">${esc(lab)} ${buktiHtml("est", { tag: "span", fokus: true })}</p><p class="ae2-s-n"><b>${esc(nilai)}</b>${sat ? `<span>${esc(sat)}</span>` : ""}</p><p class="jm-bantu">${esc(ket)}</p></div>`).join("");
+    ["elnino", t("ae2.s.cf"), `${EN.delta_cf_poin > 0 ? "+" : ""}${N(EN.delta_cf_poin, 1)}`, t("ae2.s.cf.u"), t("ae2.s.cf.k", { oni: N(EN.oni_sekarang, 2) }), "delta_cf_poin"],
+    ["petir", t("ae2.s.gwh"), `${EN.delta_gwh > 0 ? "+" : ""}${N(EN.delta_gwh)}`, "GWh", t("ae2.s.gwh.k", { mw: N(EN.mw_nasional) }), "delta_gwh"],
+    ["jam", t("ae2.s.th"), (EN.tahun_el_nino || []).join(", "), "", t("ae2.s.th.k"), "tahun_el_nino"],
+  ].map(([ik, lab, nilai, sat, ket, kolom]) => `<div class="ae2-s"><span class="jm-kpi-ik">${ikon(ik === "elnino" ? "peringatan" : ik, 18)}</span><p class="ae2-s-l">${esc(lab)} ${buktiHtml("est", { tag: "span", fokus: true, lapor: { entitas: "dataset", id: "air_energi.json", nama: lab, kolom, nilai: [nilai, sat].filter(Boolean).join(" ") } })}</p><p class="ae2-s-n"><b>${esc(nilai)}</b>${sat ? `<span>${esc(sat)}</span>` : ""}</p><p class="jm-bantu">${esc(ket)}</p></div>`).join("");
   el.innerHTML = `${leg}<div class="ae2-g-bungkus"><svg class="jm-gx ae2-g" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("ae2.ex.grafik"))}" focusable="false">${g}</svg></div><div class="ae2-stat">${kartu}</div>`;
 }
 

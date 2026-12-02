@@ -162,9 +162,63 @@ if (halaman === "masuk") {
     if (!surel || !sandi) return tampilPesan("galat", t("masuk.kosong"));
     kirimForm(async () => {
       const d = await api("/api/masuk", { metode: "POST", badan: { surel, sandi } });
+      if (d && d.perlu_totp) return langkahDua(d.tiket);
       location.assign(d && d.wajib_ganti ? "/ganti-sandi?ke=" + encodeURIComponent(ke) : ke);
     });
   });
+
+  /* ---------- langkah kedua (TOTP, opt-in): tiket dari /api/masuk, atau dari fragmen #totp= sesudah Google ----------
+     Satu isian (bukan enam kotak) dengan autocomplete="one-time-code" dan inputmode="numeric"; petunjuk di ATAS isian.
+     Server menjawab 401 seragam untuk kode salah dan tiket habis, jadi "waktu habis" dinilai dari umur tiket di layar (5 menit). */
+  const form2 = $("form2"), pesan2 = $("pesan2"), kirim2 = $("kirim2"), cara = $("cara"), kartu = document.querySelector(".jm-ig-isi");
+  const L2 = { tiket: "", sejak: 0, pulih: false }, UMUR_TIKET = 5 * 60e3;
+  const habis = () => Date.now() - L2.sejak > UMUR_TIKET;
+  const isian2 = () => $(L2.pulih ? "pulih" : "kode");
+  const sibuk2 = (ya) => { kirim2.disabled = ya; kirim2.setAttribute("aria-busy", String(ya)); kirim2.firstElementChild.textContent = t(ya ? "jm.memuat" : "totp.m.lanjut"); };
+  const galat2 = (teks) => { const el = isian2(); pesan2.innerHTML = pesanHtml("galat", teks); el.setAttribute("aria-invalid", "true"); el.focus(); el.select(); };
+  const pilihCara = (pulih) => {
+    L2.pulih = pulih;
+    $("medan-kode").hidden = pulih; $("medan-pulih").hidden = !pulih;
+    cara.dataset.i18n = pulih ? "totp.m.ke_kode" : "totp.m.ke_pulih"; cara.textContent = t(cara.dataset.i18n);
+    pesan2.replaceChildren();
+    for (const id of ["kode", "pulih"]) { $(id).value = ""; $(id).setAttribute("aria-invalid", "false"); }
+    isian2().focus();
+  };
+  function langkahDua(tiket) {
+    L2.tiket = tiket; L2.sejak = Date.now();
+    kartu.dataset.langkah = "2"; form.hidden = true; form2.hidden = false;
+    sibuk2(false); pilihCara(false);
+  }
+  function langkahSatu(kunciPesan) {
+    L2.tiket = "";
+    delete kartu.dataset.langkah; form2.hidden = true; form.hidden = false;
+    sibuk(false); $("sandi").value = ""; tandai($("sandi"));
+    if (kunciPesan) pesan.innerHTML = pesanHtml("galat", t(kunciPesan)); else pesan.replaceChildren();
+    $(($("surel").value ? "sandi" : "surel")).focus();
+  }
+  cara.addEventListener("click", () => pilihCara(!L2.pulih));
+  $("ulang").addEventListener("click", () => langkahSatu());
+  form2.addEventListener("input", (e) => { if (e.target.getAttribute("aria-invalid") === "true") { e.target.setAttribute("aria-invalid", "false"); pesan2.replaceChildren(); } });
+  form2.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const nilai = L2.pulih ? $("pulih").value.trim() : $("kode").value.replace(/\D/g, "");
+    if (L2.pulih ? !nilai : nilai.length !== 6) return galat2(t(L2.pulih ? "totp.m.g_pulih_kosong" : "totp.m.g_kosong"));
+    if (habis()) return langkahSatu("totp.m.g_habis");
+    pesan2.replaceChildren(); sibuk2(true);
+    try {
+      const d = await api("/api/masuk/totp", { metode: "POST", badan: { tiket: L2.tiket, [L2.pulih ? "pemulihan" : "kode"]: nilai } });
+      const tujuan = d && d.ke ? amanKe(d.ke) : ke;
+      location.assign(d && d.wajib_ganti ? "/ganti-sandi?ke=" + encodeURIComponent(tujuan) : tujuan); // tombol tetap terkunci: navigasi sedang jalan
+    } catch (er) {
+      sibuk2(false);
+      if (er.status === 401 && habis()) return langkahSatu("totp.m.g_habis");
+      galat2(er.status === 429 ? t("totp.m.g_laju") : er.status === 503 ? t("totp.m.g_layanan") : er.status === 401 || er.status === 422 ? t(L2.pulih ? "totp.m.g_pulih_salah" : "totp.m.g_salah") : galatTeks(er.kode || "umum"));
+    }
+  });
+  // Google: tiket hanya di fragmen (tidak terkirim ke server), langsung dibuang dari bilah alamat dan riwayat
+  const tiketG = /^#totp=([0-9a-f]{64})$/.exec(location.hash)?.[1];
+  if (location.hash.startsWith("#totp=")) history.replaceState(null, "", location.pathname + location.search);
+  if (tiketG && !saya.masuk) langkahDua(tiketG);
   // Masuk dengan Google: tampil hanya bila server menyatakan aktif; galat balik dari Google lewat ?galat=
   const galatG = params.get("galat");
   if (params.get("keluar")) tampilPesan("ok", t("masuk.sudah_keluar"));

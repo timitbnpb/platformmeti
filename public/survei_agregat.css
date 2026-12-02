@@ -1,0 +1,4 @@
+/* agregat survei anggota tahunan (survei_agregat.js): satu tabel kecil per butir, berjajar bila lebar cukup */
+.sva-kisi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px;margin:12px 0}
+.sva-butir{display:grid;gap:8px;align-content:start;min-width:0}
+.sva-butir h3{margin:0;color:var(--head);font:600 var(--t-body)/var(--lh-rapat) var(--font)}

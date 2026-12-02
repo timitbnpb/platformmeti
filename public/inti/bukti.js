@@ -26,10 +26,11 @@ export const hipPil = (o) => buktiHtml("hipotesis", { tag: "span", fokus: true, 
 /** Kosakata halaman yang lebih kaya dari tingkat bukti baku: kode baku memakai komponen bersama, sisanya memakai pil cadangan milik pemanggil. */
 export const buktiAtau = (kode, cadanganHtml, o) => (kodeBukti(kode) ? buktiHtml(kode, o) : cadanganHtml);
 
-let tip = null, jangkar = null;
+let tip = null, jangkar = null, tunda = 0, dibuka = 0;
 function buat() {
   tip = document.createElement("div");
   tip.className = "jm-bukti-tip"; tip.setAttribute("role", "tooltip"); tip.hidden = true;
+  tip.addEventListener("pointerenter", () => clearTimeout(tunda));
   tip.addEventListener("pointerleave", sembunyi);
   document.body.append(tip);
 }
@@ -51,13 +52,16 @@ function tampil(el) {
   if (!tip) buat();
   const rumah = el.closest("dialog") || document.body; /* modal di lapisan atas: tooltip ikut di dalamnya */
   if (tip.parentNode !== rumah) rumah.append(tip);
+  clearTimeout(tunda); dibuka = performance.now();
   jangkar = el; tip.innerHTML = isi(el); tip.hidden = false;
   const r = el.getBoundingClientRect(), w = tip.offsetWidth, h = tip.offsetHeight;
   const x = Math.min(Math.max(8, r.left + r.width / 2 - w / 2), innerWidth - w - 8);
   const y = r.bottom + 8 + h > innerHeight ? Math.max(8, r.top - h - 8) : r.bottom + 8;
   tip.style.transform = `translate(${Math.round(x)}px,${Math.round(y)}px)`;
 }
-const sembunyi = () => { if (tip) tip.hidden = true; jangkar = null; };
+const sembunyi = () => { clearTimeout(tunda); if (tip) tip.hidden = true; jangkar = null; };
+/* keluar dari pil: beri waktu penunjuk menyeberangi celah ke tooltip (tautan metode dan aksi Laporkan ada di dalamnya) */
+const sembunyiNanti = () => { clearTimeout(tunda); tunda = setTimeout(sembunyi, 250); };
 const sasaran = (e) => e.target.closest?.(".jm-bukti[data-b]");
 
 /* pil EST lama (HTML literal di banyak halaman) -> label bukti berikon, tanpa menyunting tiap halaman */
@@ -71,8 +75,8 @@ function tingkatkan(akar = document) {
 export function pasangBukti() {
   if (window.__jmBukti) return;
   window.__jmBukti = true;
-  document.addEventListener("pointerover", (e) => { const el = sasaran(e); if (el && el !== jangkar && e.pointerType !== "touch") tampil(el); });
-  document.addEventListener("pointerout", (e) => { if (sasaran(e) && !e.relatedTarget?.closest?.(".jm-bukti-tip")) sembunyi(); });
+  document.addEventListener("pointerover", (e) => { const el = sasaran(e); if (el && el === jangkar) clearTimeout(tunda); else if (el && e.pointerType !== "touch") tampil(el); });
+  document.addEventListener("pointerout", (e) => { if (sasaran(e) && !e.relatedTarget?.closest?.(".jm-bukti-tip")) sembunyiNanti(); });
   document.addEventListener("focusin", (e) => { const el = sasaran(e); if (el) tampil(el); });
   document.addEventListener("focusout", (e) => { if (sasaran(e) && !e.relatedTarget?.closest?.(".jm-bukti-tip")) sembunyi(); });
   document.addEventListener("click", (e) => {
@@ -82,7 +86,8 @@ export function pasangBukti() {
       import("/inti/koreksi.js").then((m) => m.bukaKoreksi(konteks)).catch(() => {});
       return;
     }
-    const el = sasaran(e); if (el?.closest("a")) return; if (el) { jangkar === el && !tip.hidden ? sembunyi() : tampil(el); } else if (!e.target.closest?.(".jm-bukti-tip")) sembunyi();
+    /* ketukan pada pil berfokus: focusin sudah membukanya sesaat sebelum klik, jadi klik itu tidak boleh menutupnya lagi */
+    const el = sasaran(e); if (el?.closest("a")) return; if (el) { jangkar === el && !tip.hidden ? (performance.now() - dibuka > 400 && sembunyi()) : tampil(el); } else if (!e.target.closest?.(".jm-bukti-tip")) sembunyi();
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") sembunyi(); });
   addEventListener("scroll", sembunyi, { passive: true, capture: true });

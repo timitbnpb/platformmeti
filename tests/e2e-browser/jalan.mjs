@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Uji e2e BROWSER (Playwright + Chromium) terhadap Worker LOKAL sungguhan: wrangler dev --local, D1 lokal dimigrasi + seed fiktif.
 // Tidak ikut `npm run uji` (node --test tidak menangkap *.spec.mjs). Jalankan: npm run uji:browser
-// Tidak menyentuh D1/R2 remote. Sandi dan IP_SALT acak per proses, tidak dicetak, tidak ditulis ke repo.
+// Tidak menyentuh D1/R2 remote. Sandi, IP_SALT, dan TOTP_RAHASIA acak per proses, tidak dicetak, tidak ditulis ke repo.
 import { spawn, spawnSync } from "node:child_process";
 import { randomBytes } from "node:crypto";
 import { createServer } from "node:net";
@@ -33,7 +33,9 @@ const { bangunSql } = await import(pathToFileURL(join(AKAR, "scripts/mesin/seed_
 const { hashSandi } = await import(pathToFileURL(join(AKAR, "src/sandi.js")).href);
 const h = await hashSandi(SANDI);
 const sql = (await bangunSql({ sandi: SANDI })) +
-  `INSERT OR IGNORE INTO akun (surel,nama,peran,status,garam,sandi,iterasi,bahasa) VALUES ('anggota.contoh@example.org','Anggota Lokal (contoh)','anggota','aktif',${q(h.garam)},${q(h.hash)},${h.iterasi},'id');\n`;
+  `INSERT OR IGNORE INTO akun (surel,nama,peran,status,garam,sandi,iterasi,bahasa) VALUES ('anggota.contoh@example.org','Anggota Lokal (contoh)','anggota','aktif',${q(h.garam)},${q(h.hash)},${h.iterasi},'id');\n` +
+  // akun tersendiri untuk totp.spec.mjs: mengaktifkan masuk dua langkah di akun anggota/super akan mematahkan masuk-sekali.mjs dan alur.spec.mjs
+  `INSERT OR IGNORE INTO akun (surel,nama,peran,status,garam,sandi,iterasi,bahasa) VALUES ('totp.contoh@example.org','Dua Langkah Lokal (contoh)','anggota','aktif',${q(h.garam)},${q(h.hash)},${h.iterasi},'id');\n`;
 const berkasSql = join(kerja, "seed.sql");
 writeFileSync(berkasSql, sql, { mode: 0o600 });
 wajib(sh(["wrangler", "d1", "execute", "jaringan-meti", "--local", "--persist-to", NEGARA, "--file", berkasSql]), "seed D1 lokal");
@@ -51,7 +53,7 @@ for (const [benda, isi] of Object.entries(potret)) {
 }
 
 const envBerkas = join(kerja, "env");
-writeFileSync(envBerkas, `IP_SALT=${randomBytes(24).toString("hex")}\n`, { mode: 0o600 });
+writeFileSync(envBerkas, `IP_SALT=${randomBytes(24).toString("hex")}\nTOTP_RAHASIA=${randomBytes(24).toString("hex")}\n`, { mode: 0o600 });
 const port = await bebas();
 const pekerja = spawn("npx", ["wrangler", "dev", "--local", "--port", String(port), "--persist-to", NEGARA, "--env-file", envBerkas, "--log-level", "warn"], {
   cwd: AKAR, stdio: ["ignore", "inherit", "inherit"], detached: true,
