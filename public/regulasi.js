@@ -343,7 +343,7 @@ async function main() {
   tabHalaman("tabHal", { label: "reg.tab", tab: [
     { k: "daftar", ikon: "daftar2", teks: "reg.tab.daftar", panel: "panelDaftar", muat: async () => {} },
     { k: "konsultasi", ikon: "palu", teks: "reg.tab.konsultasi", panel: "panelKonsultasi", muat: () => import("/konsultasi.js") },
-    { k: "hukum", ikon: "buku", teks: "reg.tab.hukum", panel: "panelHukum", cocok: (h) => /^#(hukum|hdokumen|hd=|htanya|hrelasi)/.test(h), muat: () => import("/hukum_isi.js") },
+    { k: "hukum", ikon: "buku", teks: "reg.tab.hukum", panel: "panelHukum", cocok: (h) => /^#(hukum|hdokumen|hd=|htanya|hrelasi|hbanding|hbd=)/.test(h), muat: () => import("/hukum_isi.js") },
     { k: "kewenangan", ikon: "bendera", teks: "kw.tab", panel: "panelKewenangan", muat: () => import("/regulasi_kewenangan.js") },
   ] });
   document.getElementById("daftar-reg").innerHTML = exHtml({ id: "ex-reg", ikon: "regulasi", topik: t("reg.ex.ey.daftar"), judulHtml: "", subHtml: " ", aksiHtml: " ",

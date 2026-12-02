@@ -2,6 +2,7 @@
    const saya = await mulaiHalaman();
    Halaman memberi <header class="top" id="kepala"></header>, opsional <div id="pita"></div> dan <footer class="jm-kaki" id="kaki"></footer>. */
 import { MODUL_TEK } from "/inti/rumah_tek.js";
+import { mulaiPwa, bersihkanPerangkat } from "/inti/pwa.js";
 import { t, angka, mulaiBahasa, gantiBahasa, bahasa } from "/i18n.js";
 import { api, esc, ikon, nanti } from "/inti/umum.js";
 import { subnavHtml, diBagianInsight } from "/inti/komponen.js";
@@ -124,7 +125,8 @@ function pasangPenangan(el, saya) {
     } else if (tbl.id === "keluar") {
       tbl.setAttribute("aria-busy", "true");
       /* langsung ke /masuk dan GANTI riwayat: tombol Back tidak bisa membuka lagi halaman privat dari cache (pemilik 9 Nov 2026) */
-      api("/api/keluar", { metode: "POST" }).catch(() => {}).finally(() => location.replace("/masuk?keluar=1"));
+      /* G45-1605: KTA offline, cache, dan service worker dihapus dari perangkat sebelum sesi ditutup */
+      bersihkanPerangkat().catch(() => {}).then(() => api("/api/keluar", { metode: "POST" })).catch(() => {}).finally(() => location.replace("/masuk?keluar=1"));
     }
   });
 }
@@ -206,6 +208,8 @@ export async function mulaiHalaman() {
   const kepala = document.getElementById("kepala");
   /* halaman akun (masuk, aktivasi, ganti sandi) dan tamu: tanpa menu dan kaki, fokus ke formulir */
   const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/langganan/.test(location.pathname));
+  /* server memastikan tidak ada sesi (habis, dicabut, atau baru keluar): KTA offline dan cache akun sebelumnya tidak boleh tertinggal di perangkat ini */
+  if (saya?.masuk === false && !saya?.galat) navigator.serviceWorker?.getRegistration().then((r) => r && bersihkanPerangkat()).catch(() => {});
   if (fokusAkun) {
     document.documentElement.classList.add("jm-fokus-akun");
     kepala?.remove(); document.getElementById("kaki")?.remove(); document.getElementById("pita")?.remove(); document.getElementById("subnav")?.remove();
@@ -224,7 +228,7 @@ export async function mulaiHalaman() {
   if (kaki) { kaki.innerHTML = kakiHtml(); kakiIsi(kaki, saya); }
   pasangRel();
   pasangGerak();
-  if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
+  if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
   pasangPilih();
   catatHalaman();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});

@@ -29,6 +29,7 @@ export function akunMenuHtml(saya) {
       ${butir("surel", ikon("lencana", 20), "am.surel")}
       ${saya.peran === "admin" || saya.peran === "super" || saya.peran === "pengurus" ? taut("/admin", ikon("perisai", 20), "nav.admin") : ""}
       ${taut("/ganti-sandi", ikon("kunci", 20), "am.sandi")}
+      <button type="button" role="menuitem" data-am="pasang" id="am-pasang" hidden>${ikon("tambah", 20)}<span data-i18n="am.pasang">${esc(t("am.pasang"))}</span></button>
       <div class="jm-am-lihat" id="amLihat" role="group" aria-labelledby="amLihatJ" hidden>
         <div class="jm-am-lihat-h"><span id="amLihatJ" data-i18n="am.lihat">${esc(t("am.lihat"))}</span><button type="button" role="menuitem" data-am="lupa" data-i18n="am.lihat_hapus">${esc(t("am.lihat_hapus"))}</button></div>
         <small class="jm-am-lihat-k" data-i18n="am.lihat_ket">${esc(t("am.lihat_ket"))}</small>
@@ -98,7 +99,8 @@ export function pasangAkunMenu(kepala, saya) {
   menu.addEventListener("click", (e) => {
     const b = e.target.closest("[data-am]");
     if (!b) { if (e.target.closest("a")) buka(false); return; }
-    if (b.dataset.am === "pesan") { buka(false); document.getElementById("psFab")?.click(); }
+    if (b.dataset.am === "pasang") buka(false);   // pemasangan ditangani inti/pwa.js
+    else if (b.dataset.am === "pesan") { buka(false); document.getElementById("psFab")?.click(); }
     else if (b.dataset.am === "lupa") { hapusLihat(); gambarLihat(); menu.querySelector('[role="menuitem"]')?.focus(); }
     else if (b.dataset.am === "surel") { buka(false); import("/inti/surel_minta.js").then((m) => m.bukaMintaSurel()); }
     else if (b.dataset.am === "bahasa") { const baru = { id: "zh", zh: "en", en: "id" }[bahasa()]; /* urutan tombol: Indonesia, Mandarin, Inggris */ buka(false); nanti(() => gantiBahasa(baru, { masuk: true })); }

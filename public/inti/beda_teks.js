@@ -92,3 +92,29 @@ export function pasangPasal(segLama, segBaru) {
   }
   return { pasangan, tetap: [...lama.keys()].filter((k) => !pakai.has(k)).length };
 }
+/** Pasal bernomor dokumen lama yang tidak ada di dokumen baru, sebagai pasangan { pasal, lama, baru: null } (untuk banding dua dokumen utuh). */
+export function pasalHilang(segLama, segBaru) {
+  const ada = new Set((segBaru || []).map((s) => kunciPasal(s.label)).filter(Boolean)), lihat = new Set(), out = [];
+  for (const s of segLama || []) { const k = kunciPasal(s.label); if (k && !ada.has(k) && !lihat.has(k)) { lihat.add(k); out.push({ pasal: k, lama: s.teks ?? "", baru: null }); } }
+  return out;
+}
+
+/* ---------- ringkasan tingkat dokumen (G45-801) ---------- */
+const RE_CABUT = /^(Pasal\s*\d+\s*[A-Z]?\s*)?(dihapus|dicabut)\.?$/i;
+/** Status satu pasangan pasal: "tambah" (tidak ada di dokumen lama), "cabut" (tidak ada di dokumen baru, atau bunyinya hanya "dihapus"), "tetap" (teks sama), "ubah". */
+export function statusPasal(p) {
+  if (p.baru == null) return "cabut";
+  const b = kata(p.baru).join(" ");
+  if (p.lama != null && RE_CABUT.test(b)) return "cabut";
+  if (p.lama == null) return "tambah";
+  return kata(p.lama).join(" ") === b ? "tetap" : "ubah";
+}
+/** Hitung pasal tambah, ubah, cabut, dan tetap dari daftar pasangan. `tetap` tambahan = pasal dokumen lama yang tidak disebut dokumen baru
+    (peraturan perubahan hanya memuat pasal yang diubahnya). Untuk dua dokumen utuh, gabungkan hasil pasalHilang ke daftar pasangan. */
+export function ringkasDokumen(pasangan, tetap = 0) {
+  const r = { tambah: 0, ubah: 0, cabut: 0, tetap };
+  for (const p of pasangan || []) r[statusPasal(p)]++;
+  return { ...r, total: r.tambah + r.ubah + r.cabut + r.tetap };
+}
+/** Urutan nomor pasal: 5, 5A, 6, 10. */
+export const urutPasal = (a, b) => parseInt(a, 10) - parseInt(b, 10) || String(a).localeCompare(String(b));

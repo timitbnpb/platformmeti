@@ -13,6 +13,9 @@ import "/inti/sejajar.js";
 const saya = await api("/api/saya").catch(() => ({ masuk: false, galat: true }));
 await mulaiBahasa(saya.bahasa);
 document.documentElement.classList.add("jm-fokus-akun");
+/* server memastikan tidak ada sesi (habis, dicabut, baru keluar, atau akun akan berganti): KTA offline, cache, dan service worker akun sebelumnya
+   dihapus dari perangkat ini (sama dengan mulaiHalaman di inti/kepala.js). Impor malas: hanya bila memang ada yang terpasang. */
+if (saya.masuk === false && !saya.galat) navigator.serviceWorker?.getRegistration().then((r) => r && import("/inti/pwa.js").then((m) => m.bersihkanPerangkat())).catch(() => {});
 for (const id of ["kepala", "kaki", "pita", "subnav"]) document.getElementById(id)?.remove();
 const halaman = document.body.dataset.halaman;
 const params = new URLSearchParams(location.search);

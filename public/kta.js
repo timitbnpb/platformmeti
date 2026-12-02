@@ -7,14 +7,14 @@ import { LEBAR, TINGGI, bikinQr, gambarDepan, gambarBelakang, labelJenis, muatGa
 import { potongFoto } from "/kta_foto.js";
 import { unggahHtml } from "/inti/unggah.js";
 import { pasangIuran } from "/iuran_layar.js";
+import { pasangApl, bersihkanPerangkat } from "/inti/pwa.js";
+import { rekamKta, simpanKta, bacaKta, hapusKta } from "/kta_dompet.js";
 
 const saya = await mulaiHalaman();
 const $ = (id) => document.getElementById(id);
 const isi = $("kta-isi"), dlg = $("dlg");
 const MAKS_BUKTI = 3 * 1024 * 1024;
-const S = { k: undefined, versi: 0, pilih: null };
-let tundaPasang = null;
-addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); tundaPasang = e; });
+const S = { k: undefined, versi: 0, pilih: null, gambar: null };
 
 const kabari = (jenis, teks) => { $("kta-status").innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
 const sibuk = (tombol, ya) => { tombol.disabled = ya; tombol.setAttribute("aria-busy", String(ya)); };
@@ -163,11 +163,12 @@ function kartu() {
       </dl>
       ${k.ada_foto ? "" : `<p class="kta-bantu">${esc(t("kta.foto.petunjuk"))}</p>`}
       <div class="kta-aksi">
-        ${ikonAksi("gambar", "kta.aksi.png", "png")}${ikonAksi("pdf", "kta.aksi.pdf", "pdf")}${ikonAksi("tambah", "kta.aksi.layar", "layar")}${ikonAksi("bagikan", "kta.aksi.bagikan", "bagikan")}${ikonAksi("orang", k.ada_foto ? "kta.aksi.foto" : "kta.aksi.foto_baru", "foto")}
+        ${ikonAksi("gambar", "kta.aksi.png", "png")}${ikonAksi("pdf", "kta.aksi.pdf", "pdf")}${ikonAksi("ponsel", "kta.aksi.offline", "offline")}${ikonAksi("tambah", "kta.aksi.layar", "layar")}${ikonAksi("bagikan", "kta.aksi.bagikan", "bagikan")}${ikonAksi("orang", k.ada_foto ? "kta.aksi.foto" : "kta.aksi.foto_baru", "foto")}
       </div>
+      <div class="kta-offline" id="ktaOffline" hidden><p><span>${esc(t("pwa.of.disimpan"))}</span> <time id="ktaOfTgl"></time>. <span>${esc(t("kta.of.ket"))}</span></p>${ikonAksi("silang", "kta.of.hapus", "hapus-offline")}</div>
     </aside>
   </div><div id="kta-iuran"></div>`;
-  nanti(gambarSemua);
+  nanti(gambarSemua); statusOffline();
   nanti(() => pasangIuran($("kta-iuran"), dlg));   // perpanjangan iuran (F65-301): tidak tampil bila kategori ini tidak punya tarif tahunan
 }
 
@@ -182,6 +183,7 @@ async function gambarSemua() {
   ]);
   if (!$("cDepan")) return;
   const d = { nama: k.nama_cetak, nomor: k.nomor_kta, jenis: k.jenis, instansi: k.instansi, berlaku: k.berlaku_sampai, status: k.status, qr, foto, logo, urlVerif: k.url_verifikasi };
+  S.gambar = d;
   gambarDepan(depan.getContext("2d"), d);
   gambarBelakang(belakang.getContext("2d"), d);
 }
@@ -196,11 +198,45 @@ async function bagikan() {
   try { await navigator.clipboard.writeText(url); kabari("ok", t("kta.salin.ok")); } catch (e) { kabari("galat", galatTeks("umum")); }
 }
 async function pasangLayar() {
-  if (!tundaPasang) return kabari("ok", t("kta.layar.petunjuk"));
-  tundaPasang.prompt();
-  const r = await tundaPasang.userChoice.catch(() => null);
-  tundaPasang = null;
-  if (r?.outcome === "accepted") kabari("ok", t("kta.layar.ok"));
+  const h = await pasangApl();
+  if (h === "tak") kabari("ok", t("kta.layar.petunjuk")); else if (h === "ok") kabari("ok", t("kta.layar.ok"));
+}
+
+/* ---------- simpan untuk offline (G45-1701): persetujuan eksplisit, lalu kartu dan QR masuk IndexedDB perangkat ini ---------- */
+async function statusOffline() {
+  let r = await bacaKta();
+  const w = $("ktaOffline");
+  if (r && r.nomor_kta !== S.k?.nomor_kta) { await hapusKta().catch(() => {}); r = null; }   // salinan milik kartu lain (akun berganti di perangkat ini)
+  if (!w) return;
+  w.hidden = !r;
+  if (r) { $("ktaOfTgl").dateTime = r.disimpan; $("ktaOfTgl").textContent = tanggal(r.disimpan.slice(0, 10), { gaya: "panjang" }); }
+}
+const kanvasBlob = (gambar, d) => new Promise((ok) => { const c = document.createElement("canvas"); c.width = LEBAR; c.height = TINGGI; gambar(c.getContext("2d"), d); c.toBlob(ok, "image/png"); });
+function simpanOffline() {
+  if (!S.gambar) return;
+  dlg.innerHTML = `<form method="dialog" class="kta-of-form" id="fOf"><h2 id="dlgJudul">${esc(t("kta.of.judul"))}</h2>
+    <p>${esc(t("kta.of.isi"))}</p><p>${esc(t("kta.of.awas"))}</p>
+    ${S.k.ada_foto ? `<label class="jm-cek"><input type="checkbox" id="ofFoto"><span>${esc(t("kta.of.foto"))}</span></label>` : ""}
+    <label class="jm-cek"><input type="checkbox" id="ofSetuju" required><span>${esc(t("kta.of.setuju"))}</span></label>
+    <div class="jm-aksi-baris"><button type="button" class="jm-tbl" data-of="batal">${esc(t("jm.batal"))}</button><button type="submit" class="jm-tbl jm-tbl-utama" value="simpan">${esc(t("kta.of.simpan"))}</button></div></form>`;
+  dlg.querySelector("[data-of=batal]").addEventListener("click", () => dlg.close("batal"));
+  dlg.addEventListener("close", async () => {
+    if (dlg.returnValue !== "simpan") return;
+    const denganFoto = !!$("ofFoto")?.checked, d = { ...S.gambar, foto: denganFoto ? S.gambar.foto : null };
+    kabari("ok", t("kta.menyiapkan"));
+    await new Promise((ok) => nanti(ok));   // kabar tercat dulu, baru dua kanvas digambar
+    try {
+      const [depan, belakang] = await Promise.all([kanvasBlob(gambarDepan, d), kanvasBlob(gambarBelakang, d)]);
+      await simpanKta(rekamKta(S.k, { depan, belakang, foto: denganFoto }));
+      kabari("ok", t("kta.of.ok")); statusOffline();
+    } catch (e) { kabari("galat", t("kta.of.gagal")); }
+  }, { once: true });
+  dlg.returnValue = ""; dlg.showModal();
+}
+async function hapusOffline(tombol) {
+  sibuk(tombol, true);
+  await bersihkanPerangkat();
+  sibuk(tombol, false); statusOffline(); kabari("ok", t("kta.of.dihapus"));
 }
 async function ekspor(jenis, tombol) {
   sibuk(tombol, true); kabari("ok", t("kta.menyiapkan"));
@@ -229,7 +265,7 @@ isi.addEventListener("click", (e) => {
   const b = e.target.closest("[data-a]");
   if (b) {
     const a = b.dataset.a;
-    if (a === "balik") balik(); else if (a === "png" || a === "pdf") nanti(() => ekspor(a, b)); else if (a === "layar") pasangLayar();
+    if (a === "balik") balik(); else if (a === "png" || a === "pdf") nanti(() => ekspor(a, b)); else if (a === "layar") pasangLayar(); else if (a === "offline") simpanOffline(); else if (a === "hapus-offline") hapusOffline(b);
     else if (a === "bagikan") nanti(bagikan); else if (a === "foto") ubahFoto(b); else if (a === "ulang") muat();
     return;
   }

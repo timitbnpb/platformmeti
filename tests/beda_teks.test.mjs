@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { bedaKata, bedaTeks, ringkasBeda, kunciPasal, pasangPasal, buangPerintah, AMBANG } from "../public/inti/beda_teks.js";
+import { bedaKata, bedaTeks, ringkasBeda, kunciPasal, pasangPasal, buangPerintah, statusPasal, ringkasDokumen, pasalHilang, urutPasal, AMBANG } from "../public/inti/beda_teks.js";
 
 const gabung = (ops, j) => ops.filter((o) => o.j === "sama" || o.j === j).map((o) => o.s).join(" ").replace(/\s+/g, " ").trim();
 const rapi = (s) => s.split(/\s+/).filter(Boolean).join(" ");
@@ -101,4 +101,19 @@ test("buang perintah: ekor perintah perubahan dibuang, isi pasal biasa tidak dis
   assert.equal(buangPerintah(biasa), biasa);
   assert.equal(buangPerintah("4. Ketentuan Pasal 6 diubah sehingga berbunyi sebagai berikut:"), "4. Ketentuan Pasal 6 diubah sehingga berbunyi sebagai berikut:");
   assert.equal(buangPerintah(null), "");
+});
+
+test("ringkasan dokumen (G45-801): tambah, ubah, cabut, tetap; pasal yang tidak disebut ikut tetap atau cabut menurut cara banding", () => {
+  const lama = [{ label: "Pasal 1", teks: "Satu." }, { label: "Pasal 2", teks: "Dua lama." }, { label: "Pasal 3", teks: "Tiga." }, { label: "Pasal 4", teks: "Empat." }, { label: "Pasal 10", teks: "Sepuluh." }];
+  const baru = [{ label: "Pasal 1", teks: "Satu." }, { label: "Pasal 2", teks: "Dua  baru." }, { label: "Pasal 3", teks: "Dihapus." }, { label: "Pasal 4A", teks: "Sisipan." }];
+  const { pasangan, tetap } = pasangPasal(lama, baru), hilang = pasalHilang(lama, baru);
+  assert.deepEqual(pasangan.map(statusPasal), ["tetap", "ubah", "cabut", "tambah"]);
+  assert.deepEqual(hilang.map((h) => h.pasal), ["4", "10"]);
+  // peraturan perubahan: dua pasal yang tidak disebut tetap berlaku
+  assert.deepEqual(ringkasDokumen(pasangan, tetap), { tambah: 1, ubah: 1, cabut: 1, tetap: 3, total: 6 });
+  // dua dokumen utuh: pasal yang hilang dihitung dicabut
+  assert.deepEqual(ringkasDokumen([...pasangan, ...hilang]), { tambah: 1, ubah: 1, cabut: 3, tetap: 1, total: 6 });
+  assert.deepEqual(ringkasDokumen([]), { tambah: 0, ubah: 0, cabut: 0, tetap: 0, total: 0 });
+  assert.equal(statusPasal({ pasal: "9", lama: null, baru: "Dihapus." }), "tambah", "tanpa padanan lama, bunyi pendek bukan pencabutan");
+  assert.deepEqual(["10", "5A", "5", "6"].sort(urutPasal), ["5", "5A", "6", "10"]);
 });

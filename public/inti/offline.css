@@ -1,0 +1,9 @@
+/* /offline.html (G45-1601): kepala ringkas tanpa menu (tidak ada sesi yang bisa dibaca saat offline), kepala halaman standar .jm-kh, dan panel KTA tersimpan. Token dari tema.css. */
+.of-hal .top{position:fixed;inset:0 0 auto 0;z-index:5;display:flex;align-items:center;gap:12px;height:var(--top);padding:0 var(--gut);background:var(--card);border-bottom:1px solid var(--line);font:700 var(--t-body)/1 var(--display);color:var(--head)}
+.of-sisi{justify-items:start}
+.of-panel{display:grid;gap:12px;justify-items:center;margin-top:24px;padding:28px 20px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);text-align:center}
+.of-panel[hidden]{display:none}
+.of-panel :is(h2,p){margin:0}
+.of-panel h2{font:700 var(--t-h2)/var(--lh-judul) var(--display);color:var(--head)}
+.of-kta img{width:100%;max-width:560px;height:auto;border-radius:var(--r);box-shadow:var(--shadow)}
+.of-cap{margin:0;max-width:60ch;font-size:var(--t-kecil);line-height:var(--lh-isi);color:var(--ink2)}

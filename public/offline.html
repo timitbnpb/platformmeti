@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title data-i18n="pwa.of.title">Sedang offline | Jaringan METI</title>
+<meta name="theme-color" content="#0A5C47">
+<link rel="icon" href="/img/logo-meti-tanda.png" type="image/png">
+<link rel="stylesheet" href="/inti/tema.css">
+<link rel="stylesheet" href="/inti/gaya.css">
+<link rel="stylesheet" href="/inti/jm.css">
+<link rel="stylesheet" href="/inti/kh.css">
+<link rel="stylesheet" href="/inti/offline.css">
+<script src="/tema.js"></script>
+</head>
+<body class="of-hal" data-halaman="offline">
+<header class="top" id="kepala"><img src="/img/logo-meti-tanda.png" width="32" height="30" alt=""><span>Jaringan METI</span></header>
+<main class="jm-halaman">
+  <section class="jm-kh" aria-labelledby="judul"><div class="jm-kh-teks">
+    <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-peringatan"/></svg><span data-i18n="pwa.of.ey">Tanpa sambungan</span></p>
+    <h1 id="judul" data-i18n="pwa.of.judul">Kamu sedang offline</h1>
+    <p class="jm-kh-lead" data-i18n="pwa.of.isi">Halaman ini butuh sambungan internet. Periksa jaringanmu, lalu coba lagi.</p>
+  </div><aside class="jm-kh-sisi of-sisi">
+    <button type="button" class="jm-tbl jm-tbl-utama" id="ofCoba" data-i18n="pwa.of.coba">Coba lagi</button>
+    <p class="of-cap" data-i18n="pwa.of.oto">Halaman dimuat ulang sendiri begitu sambungan kembali.</p>
+  </aside></section>
+  <section class="of-panel of-kta" id="ofKta" aria-labelledby="ofKtaJ" hidden>
+    <h2 id="ofKtaJ" data-i18n="pwa.of.kta">Kartu tanda anggota tersimpan</h2>
+    <img id="ofDepan" width="1712" height="1080" alt="">
+    <img id="ofBelakang" width="1712" height="1080" alt="" data-i18n-attr="alt:pwa.of.belakang">
+    <p class="of-cap"><span data-i18n="pwa.of.disimpan">Disimpan di perangkat ini pada</span> <time id="ofTgl"></time>.</p>
+    <p class="of-cap" data-i18n="pwa.of.basi">Status dan masa berlaku bisa sudah berubah sejak itu. Pindai kode QR saat daring untuk melihat keadaan terkini.</p>
+  </section>
+</main>
+<script type="module" src="/offline.js"></script>
+</body>
+</html>

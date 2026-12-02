@@ -14,5 +14,6 @@ export default defineConfig({
     { name: "chromium", testMatch: "alur.spec.mjs", use: { browserName: "chromium" } },
     { name: "asap", testMatch: "asap.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "anggaran", testMatch: "anggaran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "pwa", testMatch: "pwa.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
   ],
 });

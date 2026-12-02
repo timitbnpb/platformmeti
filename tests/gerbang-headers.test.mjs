@@ -90,3 +90,9 @@ test("H-bersama HEADER_KEAMANAN (halaman rakitan Worker) sama dengan blok /* di 
   const { HEADER_KEAMANAN } = await import("../src/util.js");
   assert.deepEqual(HEADER_KEAMANAN, Object.fromEntries(Object.entries(H["/*"]).map(([k, v]) => [k.toLowerCase(), v])));
 });
+
+test("H6 PWA (G45-1602): worker-src dan manifest-src self, /sw.js selalu divalidasi ulang", () => {
+  assert.deepEqual(csp["worker-src"], ["'self'", "blob:"]);
+  assert.deepEqual(csp["manifest-src"], ["'self'"]);
+  assert.equal(H["/sw.js"]["cache-control"], "no-cache");
+});

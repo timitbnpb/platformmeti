@@ -192,7 +192,7 @@ export const HEADER_KEAMANAN = {
   "referrer-policy": "strict-origin-when-cross-origin",
   "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
   "cross-origin-opener-policy": "same-origin",
-  "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://tiles.openfreemap.org https://i.ytimg.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src blob:; frame-src https://www.youtube-nocookie.com https://www.instagram.com https://www.linkedin.com; child-src blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
+  "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://tiles.openfreemap.org https://i.ytimg.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; frame-src https://www.youtube-nocookie.com https://www.instagram.com https://www.linkedin.com; child-src blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
 };
 
 // Halaman HTML rakitan Worker: salin header aset asal (bila ada), pastikan header keamanan terpasang, dan jangan di-cache bersama (situs di balik login).
