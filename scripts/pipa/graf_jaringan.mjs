@@ -1019,6 +1019,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const galat = gerbang(o, ctx, celahUbin(berkas)); if (galat.length) { console.error('GERBANG GAGAL:\n- ' + galat.join('\n- ')); process.exit(1); }
   const tulis = (f, v, kunci) => { const g = gz(v); if (g > BATAS[kunci]) { console.error(`GAGAL ${f}: gzip ${g} > batas ${BATAS[kunci]}`); process.exitCode = 1; } fs.mkdirSync(path.dirname(path.join(ROOT, f)), { recursive: true }); fs.writeFileSync(path.join(ROOT, f), JSON.stringify(v) + '\n'); console.log(f, 'gzip', g); };
   tulis('public/data/kembaran/ringkas.json', o.ringkas, 'ringkas'); if (o.lapis.rencana_pb || o.lapis.kawasan) tulis('public/data/kembaran/lapis.json', o.lapis, 'lapis'); const pc = pecahObjek(o.objek); tulis('public/data/kembaran/objek-inti.json', pc.inti, 'inti'); tulis('public/data/kembaran/objek-rs.json', pc.rs, 'rs'); tulis('public/data/kembaran/objek-fakta.json', pc.fakta, 'fakta'); fs.rmSync(path.join(ROOT, 'public/data/kembaran/objek.json'), { force: true }); tulis('public/data/kembaran/energi.json', o.energi, 'energi'); tulis('public/data/kembaran/deret.json', o.deret, 'deret'); tulis('public/data/kembaran/sumber.json', o.sumber, 'sumber'); tulis('public/geo/kembaran.json', o.geo, 'geo');
+  (await import('./potong_data.mjs')).tulis(); // potongan untuk layar (inti/, fakta/)
   for (const w of o.energi.meta.peringatan) console.error('PERINGATAN: ' + w);
   console.log(o.ringkas.angka.map((a) => a.k + '=' + a.v).join(' '), 'ubin', berkas.length);
 }

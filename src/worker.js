@@ -39,6 +39,9 @@ import { rute as rutePerkenalan } from "./perkenalan.js";
 import { rute as ruteStatistikAnggota } from "./statistik_anggota.js";
 import { rute as ruteMacet } from "./macet.js";
 import { rute as ruteSikap } from "./sikap.js";
+import { rute as ruteKlub } from "./klub.js";
+import { rute as ruteBeranda } from "./beranda_saya.js";
+import { rute as ruteRilis } from "./rilis.js";
 import { icsLengkap } from "./kalender_ics.js";
 import { rute as ruteSurelKeluar, jalankanPengingat, buletinTerjadwal } from "./surel_keluar.js";
 import { catatHit, perbaruiRentang } from "./lalin.js";
@@ -73,7 +76,7 @@ const rutePemilik = {
 };
 
 // Tabel rute dikompilasi sekali: { metode, bagian[], fn }.
-const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
+const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteBeranda, ...ruteRilis, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
   const [metode, jalur] = k.split(" ");
   return { metode, bagian: jalur.split("/").slice(1), fn };
 });

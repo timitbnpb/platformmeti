@@ -1,4 +1,5 @@
-/* /istilah: kamus istilah dan singkatan (data: /data/istilah.json, dibangun scripts/pipa/istilah.mjs).
+/* /istilah: kamus istilah dan singkatan (data: potongan /data/istilah/ turunan /data/istilah.json; dibangun scripts/pipa/istilah.mjs lalu potong_data.mjs).
+   Indeks (nama, alias, kategori) dimuat sekali; arti, sumber, dan terkait diunduh per potongan halaman yang tampil.
    Cari + huruf A-Z + kategori berikon warna + kartu + paginasi standar. #id langsung membuka halaman kartunya.
    INP: nilai kontrol berubah seketika; daftar kartu dirender sesudahnya lewat nanti(). */
 import { khUbin } from "/inti/kh.js";
@@ -12,14 +13,21 @@ import { muatData, tampilGalat, saatBahasa } from "/analisis.js";
 const PER = 24;
 const IK_KAT = { teknis: "petir", satuan: "kalkulator", aturan: "palu", uang: "kartu", lembaga: "gedung", rencana: "kompas", metode: "metode" };
 const IK_SUMBER = { topik: "topik", pasal: "palu", metode: "metode", umum: "info" };
-const S = { d: null, q: "", h: "", k: "", hal: 1, sorot: "" };
+const S = { d: null, q: "", h: "", k: "", hal: 1, sorot: "", tiket: 0 };
 const $ = (id) => document.getElementById(id);
 const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 const L = (o) => (o && typeof o === "object" ? o[bahasaData()] || o.id || "" : o || "");
 const huruf = (x) => { const c = norm(x.nama).charAt(0).toUpperCase(); return /[A-Z]/.test(c) ? c : "#"; };
 
+const teksCari = (x) => norm([x.nama, x.panjang, ...x.alias, x.arti?.id, x.arti?.en].join(" "));
+/* Rincian dipotong per S.d.per istilah menurut urutan indeks; potongan gagal dibuang dari cache supaya bisa dicoba lagi. */
+const POT = new Map();
+const muatPot = (n) => POT.get(n) || POT.set(n, muatData(`istilah/p-${n}.json`).then((a) => a.forEach((r, k) => { const x = S.d.istilah[n * S.d.per + k]; Object.assign(x, r); x._q = teksCari(x); }), (e) => { POT.delete(n); throw e; })).get(n);
+/* Mencari di dalam arti butuh semua potongan: diunduh sekali saat pencarian pertama; nama dan alias cocok seketika dari indeks. */
+let semua = null;
+const muatSemua = () => (semua ??= Promise.all(Array.from({ length: Math.ceil(S.d.istilah.length / S.d.per) }, (_, n) => muatPot(n))).catch(() => { semua = null; }));
 function siapkan(d) {
-  d.istilah.forEach((x) => { x._h = huruf(x); x._q = norm([x.nama, x.panjang, ...x.alias, x.arti.id, x.arti.en].join(" ")); });
+  d.istilah.forEach((x, i) => { x._p = Math.floor(i / d.per); x._h = huruf(x); x._q = teksCari(x); });
   d.peta = new Map(d.istilah.map((x) => [x.id, x]));
   return d;
 }
@@ -44,13 +52,19 @@ ${x.resmi ? `<span class="jm-pil jm-pil-ok">${esc(t("is2.resmi"))}</span>` : `<s
 ${terkait ? `<div class="jm-is-terkait"><span>${esc(t("is2.terkait"))}</span>${terkait}</div>` : ""}</article>`;
 }
 
-function gambarDaftar() {
-  const hasil = saring(), jumlah = Math.max(1, Math.ceil(hasil.length / PER));
+async function gambarDaftar() {
+  const hasil = saring(), jumlah = Math.max(1, Math.ceil(hasil.length / PER)), tiket = ++S.tiket;
   S.hal = Math.min(Math.max(1, S.hal), jumlah);
   $("isCacah").textContent = t("is2.n", { n: angka(hasil.length) });
   const w = $("isDaftar");
   if (!hasil.length) { w.innerHTML = kosongHtml("is2.kosong"); $("isPag").replaceChildren(); return; }
-  w.innerHTML = hasil.slice((S.hal - 1) * PER, S.hal * PER).map(kartu).join("");
+  const hal = hasil.slice((S.hal - 1) * PER, S.hal * PER), perlu = [...new Set(hal.filter((x) => !x.arti).map((x) => x._p))];
+  if (perlu.length) { /* klik sudah selesai (chrome berubah seketika); kartu menyusul begitu potongannya tiba, render basi dibuang lewat tiket */
+    if (!w.firstElementChild) w.innerHTML = hantuHtml(4);
+    try { await Promise.all(perlu.map(muatPot)); } catch (e) { if (tiket === S.tiket) tampilGalat(w, gambarDaftar); return; }
+    if (tiket !== S.tiket) return;
+  }
+  w.innerHTML = hal.map(kartu).join("");
   $("isPag").innerHTML = paginasiHtml({ hal: S.hal, total: hasil.length, per: PER, satuan: "is2.pag" });
   if (S.sorot) { const el = document.getElementById(S.sorot); if (el) { el.classList.add("jm-is-sorot"); el.scrollIntoView({ block: "center" }); } }
 }
@@ -70,7 +84,7 @@ function kerangka() {
 
 function pasangEvent() {
   const isi = $("isIsi");
-  isi.addEventListener("input", debounce((e) => { if (e.target.id === "isCari") { S.q = e.target.value; S.hal = 1; S.sorot = ""; jadwal(); } }));
+  isi.addEventListener("input", debounce((e) => { if (e.target.id === "isCari") { S.q = e.target.value; S.hal = 1; S.sorot = ""; jadwal(); if (S.q.trim() && !semua) muatSemua().then(jadwal); } }));
   isi.addEventListener("click", (e) => {
     const b = e.target.closest("button"), a = e.target.closest("[data-is-ke]");
     if (a) { e.preventDefault(); lompat(a.dataset.isKe); return; }
@@ -95,9 +109,9 @@ function lompat(id, ubahHash = true) {
 
 async function mulai() {
   $("isIsi").innerHTML = hantuHtml(4);
-  try { S.d = siapkan(await muatData("istilah.json")); } catch (e) { return tampilGalat($("isIsi"), mulai); }
+  try { S.d = siapkan(await muatData("istilah/indeks.json")); } catch (e) { return tampilGalat($("isIsi"), mulai); }
   const h = S.d.sumber_hitung, nResmi = S.d.istilah.filter((x) => x.resmi).length;
-  const ubin = () => khUbin("isUbin", [{ ikon: "kamus", nilai: angka(S.d.jumlah), label: t("is2.u.istilah") }, (nResmi ? { ikon: "palu", nilai: angka(nResmi), label: t("is2.u.resmi") } : { ikon: "daftar", nilai: angka(S.d.kat.length), label: t("is2.u.kat") }), { ikon: "buku", nilai: angka(new Set(S.d.istilah.flatMap((x) => x.sumber.filter((s) => s.jenis === "topik").map((s) => s.ref))).size), label: t("is2.u.topik") }, { ikon: "tag", nilai: angka(h.umum), label: t("is2.u.singkatan") }]);
+  const ubin = () => khUbin("isUbin", [{ ikon: "kamus", nilai: angka(S.d.jumlah), label: t("is2.u.istilah") }, (nResmi ? { ikon: "palu", nilai: angka(nResmi), label: t("is2.u.resmi") } : { ikon: "daftar", nilai: angka(S.d.kat.length), label: t("is2.u.kat") }), { ikon: "buku", nilai: angka(S.d.n_topik), label: t("is2.u.topik") }, { ikon: "tag", nilai: angka(h.umum), label: t("is2.u.singkatan") }]);
   ubin();
   kerangka(); pasangEvent();
   const idHash = () => decodeURIComponent(location.hash.slice(1)).replace(/^istilah-/, "");

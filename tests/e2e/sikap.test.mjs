@@ -10,6 +10,8 @@ const ASSETS = { fetch: async (req) => (new URL(req.url).pathname === "/data/isu
 let E, tutup, P, naskah;
 const q = (s, ...b) => E.DB.prepare(s).bind(...b);
 const j = (peran, m, u, badan) => panggil(E, peran ? P[peran].cookie : null, u, { metode: m, badan });
+// pengesah membawa stempel `diubah` draf yang dilihatnya (tinjauan keamanan 6622c14)
+const setuju = async (peran, ref) => j(peran, "POST", `/api/admin/sikap/${ref}/setujui`, { diubah: (await j("pengurus", "GET", `/api/sikap/${ref}`)).json?.diubah ?? null });
 const PERNYATAAN = "METI mendukung pengaturan yang jelas, terbuka, dan berbasis data untuk pengembangan energi terbarukan.";
 const badan = (tambah = {}) => ({ isu: "ruu-ebet", judul: "Sikap METI atas RUU EBET", pernyataan: PERNYATAAN, naskah_ref: naskah.ref, berlaku_dari: "2026-12-01", ...tambah });
 const buat = async (peran = "admin", tambah) => { const r = await j(peran, "POST", "/api/admin/sikap", badan(tambah)); assert.equal(r.status, 201, r.teks); return r.json.ref; };
@@ -63,11 +65,11 @@ test("alur: draf tersembunyi dari anggota, pembuat tak menyetujui sendiri, admin
   assert.ok((await j("pengurus", "GET", "/api/sikap?status=draf")).json.baris.some((x) => x.ref === ref), "pengurus melihat draf untuk menyetujui");
   assert.equal((await j("admin", "GET", `/api/sikap/${ref}`)).status, 200);
   for (const peran of ["anggota", "kurator", "wilayah", "admin"]) assert.equal((await j(peran, "POST", `/api/admin/sikap/${ref}/setujui`, {})).status, 403, peran);
-  assert.equal((await j("super", "POST", `/api/admin/sikap/${ref}/setujui`, {})).status, 403, "super pembuat tak mengesahkan buatannya");
+  assert.equal((await setuju("super", ref)).status, 403, "super pembuat tak mengesahkan buatannya");
   assert.equal(await status(ref), "draf", "ditolak: status tak berubah");
-  assert.equal((await j("pengurus", "POST", `/api/admin/sikap/${ref}/setujui`, {})).status, 200);
+  assert.equal((await setuju("pengurus", ref)).status, 200);
   assert.equal(await status(ref), "berlaku");
-  assert.equal((await j("pengurus", "POST", `/api/admin/sikap/${ref}/setujui`, {})).status, 409, "dua kali setuju");
+  assert.equal((await setuju("pengurus", ref)).status, 409, "dua kali setuju");
   const lihat = await j("anggota", "GET", "/api/sikap?isu=tkdn-surya");
   const b = lihat.json.baris.find((x) => x.ref === ref);
   assert.deepEqual([b.status, b.naskah_ref, b.naskah_jenis, b.menggantikan_ref, b.naskah_sah], ["berlaku", naskah.ref, "keputusan", null, true]);
@@ -79,18 +81,18 @@ test("ubah draf (PATCH): admin boleh, yang sudah berlaku 409, pengurus 403", asy
   assert.equal((await j("pengurus", "PATCH", "/api/admin/sikap", { ref, ...badan({ judul: "Diubah pengurus" }) })).status, 403);
   assert.equal((await j("admin", "PATCH", "/api/admin/sikap", { ref, ...badan({ judul: "Judul sesudah diubah admin" }) })).status, 200);
   assert.equal((await q("SELECT judul FROM sikap_meti WHERE ref = ?", ref).first()).judul, "Judul sesudah diubah admin");
-  await j("pengurus", "POST", `/api/admin/sikap/${ref}/setujui`, {});
+  await setuju("pengurus", ref);
   assert.equal((await j("admin", "PATCH", "/api/admin/sikap", { ref, ...badan({ judul: "Diubah setelah berlaku" }) })).status, 409, "isi beku");
   assert.equal((await q("SELECT judul FROM sikap_meti WHERE ref = ?", ref).first()).judul, "Judul sesudah diubah admin");
 });
 
 test("ganti: sikap baru yang berlaku menjadikan yang lama 'diganti'; detail memuat rantai versi; riwayat jejak", async () => {
   const lama = await buat("admin", { isu: "ruu-ebet", judul: "Sikap lama atas RUU EBET", berlaku_dari: "2026-01-01" });
-  await j("pengurus", "POST", `/api/admin/sikap/${lama}/setujui`, {});
+  await setuju("pengurus", lama);
   const baru = await buat("admin", { isu: "ruu-ebet", judul: "Sikap baru atas RUU EBET", berlaku_dari: "2026-12-01", menggantikan_ref: lama });
   assert.equal(await status(lama), "berlaku", "selama draf, lama tetap berlaku");
   assert.equal((await j("admin", "POST", "/api/admin/sikap", badan({ isu: "ruu-ebet", menggantikan_ref: lama }))).status, 409, "dua penerus untuk satu sikap");
-  await j("super", "POST", `/api/admin/sikap/${baru}/setujui`, {});
+  await setuju("super", baru);
   assert.deepEqual([await status(lama), await status(baru)], ["diganti", "berlaku"]);
   const d = await j("anggota", "GET", `/api/sikap/${baru}`);
   assert.deepEqual(d.json.versi.map((v) => [v.ref, v.status]), [[lama, "diganti"], [baru, "berlaku"]]);
@@ -104,7 +106,7 @@ test("ganti: sikap baru yang berlaku menjadikan yang lama 'diganti'; detail memu
 test("cabut: pengurus atau super, alasan wajib; yang dicabut hilang dari daftar kecuali riwayat; admin tak mencabut", async () => {
   const ref = await buat("admin", { isu: "tkdn-surya", judul: "Sikap yang akan dicabut", pernyataan: PERNYATAAN + " Tambahan." });
   assert.equal((await j("pengurus", "POST", `/api/admin/sikap/${ref}/cabut`, { alasan: "Tidak sesuai" })).status, 409, "draf tak dapat dicabut");
-  await j("pengurus", "POST", `/api/admin/sikap/${ref}/setujui`, {});
+  await setuju("pengurus", ref);
   assert.equal((await j("admin", "POST", `/api/admin/sikap/${ref}/cabut`, { alasan: "Admin mencoba mencabut" })).status, 403);
   assert.equal((await j("pengurus", "POST", `/api/admin/sikap/${ref}/cabut`, {})).status, 422, "tanpa alasan");
   assert.equal((await j("pengurus", "POST", `/api/admin/sikap/${ref}/cabut`, { alasan: "pdk" })).status, 422);
@@ -122,7 +124,7 @@ test("cabut: pengurus atau super, alasan wajib; yang dicabut hilang dari daftar 
 test("naskah ditarik: sikap hilang bagi anggota (404, tak di daftar) tetapi tetap terlihat staf dengan penanda", async () => {
   const n2 = await buatNaskahSah(E, P.admin, P.pengurus, { jenis: "kajian", judul: "Kajian yang akan ditarik" });
   const ref = await buat("admin", { naskah_ref: n2.ref, isu: "tkdn-surya", judul: "Sikap atas kajian yang ditarik" });
-  await j("pengurus", "POST", `/api/admin/sikap/${ref}/setujui`, {});
+  await setuju("pengurus", ref);
   assert.ok((await j("anggota", "GET", "/api/sikap?isu=tkdn-surya")).json.baris.some((x) => x.ref === ref));
   await q("INSERT INTO naskah_catatan (naskah_id, versi, oleh, peran, jenis, isi) VALUES (?, 1, ?, 'admin', 'tarik', 'Ditarik untuk uji sikap')", n2.id, P.admin.id).run();
   await q("UPDATE naskah SET status = 'ditarik' WHERE id = ?", n2.id).run();

@@ -1,0 +1,56 @@
+#!/usr/bin/env node
+// Potongan data untuk layar: berkas besar tidak lagi diunduh utuh. Murni dan deterministik (masukan sama = keluaran sama byte demi byte).
+//   public/data/istilah.json            -> istilah/indeks.json (nama, alias, kategori) + istilah/p-<n>.json (arti, sumber, terkait; PER butir per potongan)
+//   public/data/kembaran/objek-inti.json  -> kembaran/inti/dasar.json (op, sis, prov, pb, gi) + kembaran/inti/jl.json
+//   public/data/kembaran/objek-fakta.json -> kembaran/fakta/<ember>.json (lihat emberFakta)
+// Berkas utuh tetap sumber kebenaran pipa dan uji; potongan adalah turunannya. tests/potong-data.test.mjs menagih keduanya sama.
+// Pakai: node scripts/pipa/potong_data.mjs   (dipanggil juga di akhir istilah.mjs dan graf_jaringan.mjs)
+import fs from 'node:fs';
+import path from 'node:path';
+
+const DATA = path.resolve(path.dirname(new URL(import.meta.url).pathname), '../../public/data');
+export const PER = 48; // dua halaman kamus (24 kartu) per potongan
+export const DIR = ['istilah', 'kembaran/inti', 'kembaran/fakta'];
+const PECAH = new Set(['gi', 'jl', 'rs']); // jenis besar dipecah per karakter terakhir id (id OSM numerik: sepuluh ember rata)
+
+/** Nama ember fakta sebuah objek. HARUS sama dengan emberFakta di public/jr_kj.js. */
+export const emberFakta = (id) => { const j = id.split('_')[0]; return PECAH.has(j) ? j + '-' + id.at(-1).toLowerCase() : j; };
+
+export function potongIstilah(d) {
+  const { istilah, ...kepala } = d, o = {};
+  o['istilah/indeks.json'] = {
+    ...kepala, per: PER, n_topik: new Set(istilah.flatMap((x) => x.sumber.filter((s) => s.jenis === 'topik').map((s) => s.ref))).size,
+    istilah: istilah.map(({ id, nama, panjang, alias, kat, resmi }) => ({ id, nama, ...(panjang ? { panjang } : {}), alias, kat, ...(resmi ? { resmi } : {}) })),
+  };
+  for (let i = 0; i < istilah.length; i += PER) o[`istilah/p-${i / PER}.json`] = istilah.slice(i, i + PER).map(({ arti, sumber, terkait }) => ({ arti, sumber, terkait }));
+  return o;
+}
+
+export function potongKembaran(inti, f) {
+  const { jl, ...dasar } = inti, o = { 'kembaran/inti/dasar.json': dasar, 'kembaran/inti/jl.json': { jl } };
+  for (const [kunci, peta] of [['fakta', f.fakta], ['pb_rinci', f.pb_rinci || {}]]) for (const id of Object.keys(peta).sort()) {
+    const b = (o[`kembaran/fakta/${emberFakta(id)}.json`] ??= { fakta: {} });
+    (b[kunci] ??= {})[id] = peta[id];
+  }
+  return o;
+}
+
+/** Semua potongan: { jalur relatif public/data: teks JSON }. Sumber yang belum dibangun dilewati. */
+export function bangun() {
+  const baca = (f) => (fs.existsSync(path.join(DATA, f)) ? JSON.parse(fs.readFileSync(path.join(DATA, f), 'utf-8')) : null);
+  const ist = baca('istilah.json'), inti = baca('kembaran/objek-inti.json'), fakta = baca('kembaran/objek-fakta.json');
+  const o = { ...(ist ? potongIstilah(ist) : {}), ...(inti && fakta ? potongKembaran(inti, fakta) : {}) };
+  return Object.fromEntries(Object.keys(o).sort().map((k) => [k, JSON.stringify(o[k]) + '\n']));
+}
+
+export function tulis() {
+  const o = bangun();
+  for (const d of DIR) if (Object.keys(o).some((k) => k.startsWith(d + '/'))) fs.rmSync(path.join(DATA, d), { recursive: true, force: true }); // potongan basi tidak tertinggal
+  for (const [k, v] of Object.entries(o)) { fs.mkdirSync(path.dirname(path.join(DATA, k)), { recursive: true }); fs.writeFileSync(path.join(DATA, k), v); }
+  return o;
+}
+
+if (process.argv[1] === new URL(import.meta.url).pathname) {
+  const o = tulis(), n = Object.values(o).map((v) => Buffer.byteLength(v));
+  console.log(`potong_data: ${n.length} berkas, terbesar ${Math.max(0, ...n)} B, jumlah ${n.reduce((a, b) => a + b, 0)} B`);
+}

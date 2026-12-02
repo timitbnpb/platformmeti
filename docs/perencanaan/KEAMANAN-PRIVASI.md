@@ -71,9 +71,14 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Ringkasan mesin per peraturan (tembolok); akun masuk membaca, dibuat hanya admin dan super, memanggil AI dengan batas laju dan plafon harian {hukum_ringkas} | - | B | B | B | B | T | T |
 | Pembayaran perpanjangan iuran; akun hanya miliknya, jumlah ditentukan server, tinjau bukti hanya admin dan super, lunas Midtrans lewat jalur sistem {iuran_bayar} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Sikap resmi METI (G45-703, fitur 85); AN, KR, WL hanya yang naskahnya disahkan, AD memasukkan, PG menyetujui dan mencabut (dua kunci) {sikap_meti} | - | B sah | T putus | B sah | B sah | T | T |
+| Keanggotaan Klub Pembeli Hijau (G45-1103, fitur 80); hanya pemilik atau pengelola organisasi mendaftar atau keluar (orgBerhak), admin dan super memutus {klub_anggota} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Agregat klub pembeli (G45-1103); hasil fungsi, hanya anggota klub aktif, admin dan super selalu; sel di bawah 3 ditekan, komplementer, total disembunyikan bila tak aman, nama hanya bila tampil_nama {klub_agregat} | - | B | B | B | B | B | B |
+| Catatan rilis "apa yang baru" (G45-1501, fitur 100); semua yang masuk membaca yang terbit, draf hanya admin dan super, tulis admin dan super, tautan hanya jalur dalam situs {rilis_catatan} | - | B | B | B | B | T | T |
+| Penanda sudah melihat /baru (G45-1501); milik sendiri {baru_lihat} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
+| Tur pertama masuk selesai atau dilewati per versi (G45-1403, fitur 94); milik sendiri {tur_selesai} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 | Putusan atas peringatan proyek macet (G45-505, fitur 71); semua yang masuk membaca putusan aktif, kurator ke atas menulis (abaikan wajib alasan dan tanggal) {macet_tinjau} | - | B | T | T | B | T | T |
 | Statistik keanggotaan (G45-302, fitur 70); agregat tanpa nama atau kontak, WL hanya provinsinya, sel di bawah 5 ditekan {statistik_anggota} | - | - | B | - | B prov | B | B |
-| Pilihan menerima perkenalan (opt-out); milik sendiri {perkenalan_pilihan} | - | T daftar | T daftar | T daftar | T daftar | B | B |
+| Pilihan menerima perkenalan (opt-out); milik sendiri {perkenalan_pilihan} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 | Permintaan perkenalan lewat sekretariat (G45-203); AN, KR, WL hanya sebagai pemohon atau target, PG, AD, SA antrean sekretariat, tanpa kontak {perkenalan} | - | T daftar | T | T daftar | T daftar | T | T |
 | Kategori dan kursi organisasi; admin dan super menetapkan {org_atur} | - | - | B | B | B | T | T |
 | Undangan ke organisasi; hanya pemilik atau pengelola organisasi itu, hanya hash tersimpan {org_undangan} | - | T daftar | T daftar | T daftar | T daftar | T | T |

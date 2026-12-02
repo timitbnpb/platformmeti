@@ -5,6 +5,7 @@
       "DELETE /api/admin/anggota-meti/:id": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/admin/keamanan/sesi/:sid": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/admin/kotak/tugas": "tests/e2e/rute-peran.test.mjs",
+      "DELETE /api/admin/rilis": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/admin/wilayah-akun/:id": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/agenda/dokumen/:id": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/agenda/foto/:id": "tests/e2e/rute-peran.test.mjs",
@@ -37,6 +38,7 @@
       "GET /api/admin/keanggotaan/statistik": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/kerja": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/kiriman": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/klub": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/koreksi": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/kotak": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/kta": "tests/e2e/rute-peran.test.mjs",
@@ -59,6 +61,7 @@
       "GET /api/admin/pesan/:id/berkas/:pid": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/portal": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pustaka/unduhan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/rilis": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/ringkas": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/statistik": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/surel": "tests/e2e/rute-peran.test.mjs",
@@ -71,6 +74,8 @@
       "GET /api/agenda/sumber-resmi": "tests/e2e/rute-peran.test.mjs",
       "GET /api/akademi/nilai": "tests/e2e/rute-peran.test.mjs",
       "GET /api/akademi/sertifikat/:token": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/baru": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/beranda/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/berita-meti": "tests/e2e/rute-peran.test.mjs",
       "GET /api/berita-meti/:ref": "tests/e2e/rute-peran.test.mjs",
       "GET /api/berita-meti/foto/:ref": "tests/e2e/rute-peran.test.mjs",
@@ -114,6 +119,8 @@
       "GET /api/kerja/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/keyakinan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/kiriman/saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/klub/agregat": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/klub/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/konsultasi": "tests/e2e/rute-peran.test.mjs",
       "GET /api/konsultasi/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/konsultasi/:id/berkas": "tests/e2e/rute-peran.test.mjs",
@@ -179,6 +186,7 @@
       "GET /api/status": "tests/e2e/rute-peran.test.mjs",
       "GET /api/surel/cek": "tests/e2e/rute-peran.test.mjs",
       "GET /api/surel/saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tur": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/berkas/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/kelola": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/terbit/:kode": "tests/e2e/rute-peran.test.mjs",
@@ -186,6 +194,7 @@
       "PATCH /api/admin/anggota-meti/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/admin/kta/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/admin/meti-wilayah/:kode": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/admin/rilis": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/admin/sikap": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/agenda/dokumen/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/agenda/foto/:id": "tests/e2e/rute-peran.test.mjs",
@@ -207,6 +216,7 @@
       "POST /api/admin/iuran/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kerja/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kiriman/:jenis/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/klub/:id/:aksi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/koreksi/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kta": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kta/masa": "tests/e2e/rute-peran.test.mjs",
@@ -218,6 +228,7 @@
       "POST /api/admin/pesan/:id/balas": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/pesan/:id/status": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/portal/:tipe/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/rilis": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/sikap": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/sikap/:ref/:aksi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/sosmed-linkedin": "tests/e2e/rute-peran.test.mjs",
@@ -229,6 +240,7 @@
       "POST /api/agenda/kegiatan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/akademi/kuis": "tests/e2e/rute-peran.test.mjs",
       "POST /api/aktivasi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/baru/lihat": "tests/e2e/rute-peran.test.mjs",
       "POST /api/berita-meti": "tests/e2e/rute-peran.test.mjs",
       "POST /api/cek-fakta": "tests/e2e/rute-peran.test.mjs",
       "POST /api/daftar": "tests/e2e/rute-peran.test.mjs",
@@ -257,6 +269,8 @@
       "POST /api/kerja": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kerja/:id/minat": "tests/e2e/rute-peran.test.mjs",
       "POST /api/keyakinan": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/klub/gabung": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/klub/keluar": "tests/e2e/rute-peran.test.mjs",
       "POST /api/konsultasi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/konsultasi/:id/berkas": "tests/e2e/rute-peran.test.mjs",
       "POST /api/konsultasi/:id/ikuti": "tests/e2e/rute-peran.test.mjs",
@@ -315,6 +329,7 @@
       "POST /api/statistik": "tests/e2e/rute-peran.test.mjs",
       "POST /api/surel": "tests/e2e/rute-peran.test.mjs",
       "POST /api/tanya": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/tur/:tur/selesai": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/konten-beranda": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/kotak/tugas": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/kuis/:rekaman": "tests/e2e/rute-peran.test.mjs",
@@ -380,6 +395,19 @@
         ]
       },
       "DELETE /api/admin/kotak/tugas": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "DELETE /api/admin/rilis": {
         "benar": [
           "admin",
           "super"
@@ -808,6 +836,19 @@
           "wilayah"
         ]
       },
+      "GET /api/admin/klub": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/koreksi": {
         "benar": [
           "kurator",
@@ -1094,6 +1135,19 @@
           "wilayah"
         ]
       },
+      "GET /api/admin/rilis": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/ringkas": {
         "benar": [
           "admin",
@@ -1248,6 +1302,32 @@
           "super"
         ],
         "salah": []
+      },
+      "GET /api/baru": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/beranda/saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
       },
       "GET /api/berita-meti": {
         "benar": [
@@ -1795,6 +1875,32 @@
         ]
       },
       "GET /api/kiriman/saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/klub/agregat": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/klub/saya": {
         "benar": [
           "anggota",
           "pengurus",
@@ -2647,6 +2753,19 @@
           "tamu"
         ]
       },
+      "GET /api/tur": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/wilayah/berkas/:id": {
         "benar": [
           "anggota",
@@ -2726,6 +2845,19 @@
         ]
       },
       "PATCH /api/admin/meti-wilayah/:kode": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/admin/rilis": {
         "benar": [
           "admin",
           "super"
@@ -3011,6 +3143,19 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/klub/:id/:aksi": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/koreksi/:id": {
         "benar": [
           "kurator",
@@ -3142,6 +3287,19 @@
         ]
       },
       "POST /api/admin/portal/:tipe/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/rilis": {
         "benar": [
           "admin",
           "super"
@@ -3295,6 +3453,19 @@
           "super"
         ],
         "salah": []
+      },
+      "POST /api/baru/lihat": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
       },
       "POST /api/berita-meti": {
         "benar": [
@@ -3642,6 +3813,32 @@
         ]
       },
       "POST /api/keyakinan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/klub/gabung": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/klub/keluar": {
         "benar": [
           "anggota",
           "pengurus",
@@ -4405,6 +4602,19 @@
           "tamu"
         ]
       },
+      "POST /api/tur/:tur/selesai": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "PUT /api/admin/konten-beranda": {
         "benar": [
           "admin",
@@ -4659,7 +4869,7 @@
       "POST /api/langganan/berhenti": "Berhenti newsletter bertoken (API_PUBLIK).",
       "POST /api/masuk": "Alur masuk (API_PUBLIK)."
     },
-    "jumlah_minimal": 334,
+    "jumlah_minimal": 349,
     "belum_batas": 2
   }
 }

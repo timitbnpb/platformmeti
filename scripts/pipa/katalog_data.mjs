@@ -136,6 +136,7 @@ export function bangun() {
   const tolak = daftarTolak();
   const berkas = [], dikecualikan = [];
   for (const [i, abs] of semuaAbs.entries()) {
+    if (/^(istilah|kembaran\/inti|kembaran\/fakta)\//.test(rels[i])) { dikecualikan.push({ berkas: rels[i], alasan: 'potongan' }); continue; } // turunan potong_data.mjs dari berkas utuh yang sudah tercatat
     const rel = rels[i], teks = fs.readFileSync(abs, 'utf-8');
     let d;
     try { d = JSON.parse(teks); } catch { dikecualikan.push({ berkas: rel, alasan: 'bukan-json' }); continue; }

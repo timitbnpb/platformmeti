@@ -33,7 +33,7 @@ test("tanpa sesi: semua rute 401 (D19)", async () => {
 });
 
 test("tiap peran yang masuk dapat meminta perkenalan; sekretariat hanya pengurus, admin, super", async () => {
-  let i = 0;
+  let i = 0, sebelumnya = null;
   for (const peran of ["anggota", "pengurus", "kurator", "wilayah", "admin", "super"]) {
     const r = await kirim(P[peran].cookie, "orang", `o_uji00000${++i}`);
     assert.equal(r.status, 201, peran + " " + r.teks);
@@ -41,8 +41,10 @@ test("tiap peran yang masuk dapat meminta perkenalan; sekretariat hanya pengurus
     assert.equal((await j("GET", "/api/perkenalan/masuk", P[peran].cookie)).status, 200, peran);
     const ant = await j("GET", "/api/admin/perkenalan", P[peran].cookie);
     assert.equal(ant.status, ["pengurus", "admin", "super"].includes(peran) ? 200 : 403, "antrean " + peran);
-    const tin = await j("POST", `/api/admin/perkenalan/${r.json.id}/tinjau`, P[peran].cookie, {});
-    assert.equal(tin.status, ["pengurus", "admin", "super"].includes(peran) ? 200 : 403, "tinjau " + peran);
+    // memutus permintaan SENDIRI selalu 403 (pemohon tidak memutus perkenalannya); permintaan peran sebelumnya boleh diputus sekretariat
+    assert.equal((await j("POST", `/api/admin/perkenalan/${r.json.id}/tinjau`, P[peran].cookie, {})).status, 403, "tinjau milik sendiri " + peran);
+    if (sebelumnya) assert.equal((await j("POST", `/api/admin/perkenalan/${sebelumnya}/tinjau`, P[peran].cookie, {})).status, ["pengurus", "admin", "super"].includes(peran) ? 200 : 403, "tinjau " + peran);
+    sebelumnya = r.json.id;
   }
   // yang DITOLAK tidak mengubah D1: tiga peran non-sekretariat tidak membuat status berubah
   const ditinjau = (await q("SELECT COUNT(*) AS n FROM perkenalan WHERE status = 'ditinjau'").first()).n;
@@ -130,18 +132,37 @@ test("sasaran tanpa akun: sekretariat mencatat jawaban lewat kanal (tanpa isi pe
   assert.deepEqual(await q("SELECT status, jawab_via FROM perkenalan WHERE id = ?", id).first(), { status: "disetujui_target", jawab_via: "telepon" });
 });
 
-test("opt-out berlaku seketika dan responsnya tidak dapat dibedakan dari sasaran yang tidak ada", async () => {
-  const pemohon = await orangBaru("Pemohon Opt"), t = await orangBaru("Sasaran Opt");
+test("opt-out berlaku seketika dan responsnya tidak dapat dibedakan dari sasaran biasa (kuota dulu, ditolak otomatis)", async () => {
+  const pemohon = await orangBaru("Pemohon Opt"), t = await orangBaru("Sasaran Opt"), biasa = await orangBaru("Sasaran Biasa");
   await buatKlaimSetuju(E, t, "org-opt", P.admin);
+  await buatKlaimSetuju(E, biasa, "org-a", P.admin);
   assert.deepEqual((await j("GET", "/api/perkenalan/pilihan", t.cookie)).json, { terima: true });
   assert.equal((await j("PUT", "/api/perkenalan/pilihan", t.cookie, { terima: "tidak" })).status, 422);
   assert.deepEqual((await j("PUT", "/api/perkenalan/pilihan", t.cookie, { terima: false })).json, { terima: false });
   const tolakOpt = await kirim(pemohon.cookie, "organisasi", "org-opt");
-  const tolakAda = await kirim(pemohon.cookie, "organisasi", "tidak-ada-di-potret");
-  assert.deepEqual([tolakOpt.status, tolakOpt.json], [tolakAda.status, tolakAda.json]);
-  assert.equal((await q("SELECT COUNT(*) AS n FROM perkenalan WHERE ke_ref = 'org-opt'").first()).n, 0);
+  const normal = await kirim(pemohon.cookie, "organisasi", "org-a");
+  assert.deepEqual([tolakOpt.status, Object.keys(tolakOpt.json), tolakOpt.json.status], [normal.status, Object.keys(normal.json), normal.json.status], "respons sama bentuknya");
+  assert.equal(tolakOpt.status, 201);
+  assert.equal((await q("SELECT status FROM perkenalan WHERE ke_ref = 'org-opt'").first()).status, "ditolak", "dicatat lalu ditolak otomatis");
+  // pemohon: status tampil 'baru' tanpa alasan, kuota aktif ikut menghitungnya; sasaran tidak melihat apa pun; sekretariat tidak melihatnya di antrean
+  const saya = (await j("GET", "/api/perkenalan", pemohon.cookie)).json;
+  const baris = saya.baris.find((x) => x.ke_ref === "org-opt");
+  assert.deepEqual([baris.status, baris.alasan ?? null], ["baru", null]);
+  assert.equal(saya.kuota.aktif, 2);
+  assert.deepEqual((await j("GET", "/api/perkenalan/masuk", t.cookie)).json.baris, []);
+  assert.ok(!(await j("GET", "/api/admin/perkenalan", P.pengurus.cookie)).json.baris.some((x) => x.ke_ref === "org-opt"));
+  // permintaan ganda ke pasangan yang sama: 409 seperti sasaran biasa
+  const ganda = await kirim(pemohon.cookie, "organisasi", "org-opt"), gandaBiasa = await kirim(pemohon.cookie, "organisasi", "org-a");
+  assert.deepEqual([ganda.status, ganda.json], [gandaBiasa.status, gandaBiasa.json]);
+  // kuota aktif tiga: yang keempat ke sasaran opt-out dijawab kuota_penuh sama seperti sasaran biasa (kuota dihitung lebih dulu)
+  const p3 = await orangBaru("Pemohon Kuota");
+  for (const o of ["org-d", "org-e", "org-f"]) assert.equal((await kirim(p3.cookie, "organisasi", o)).status, 201);
+  const k1 = await kirim(p3.cookie, "organisasi", "org-sasaran"), k2 = await kirim(p3.cookie, "organisasi", "org-opt");
+  assert.deepEqual([k1.status, k1.json.kode, k1.json.sebab], [k2.status, k2.json.kode, k2.json.sebab]);
+  assert.equal(k1.json.kode, "kuota_penuh");
   await j("PUT", "/api/perkenalan/pilihan", t.cookie, { terima: true });
-  assert.equal((await kirim(pemohon.cookie, "organisasi", "org-opt")).status, 201);
+  const pemohon2 = await orangBaru("Pemohon Opt Dua");
+  assert.equal((await kirim(pemohon2.cookie, "organisasi", "org-opt")).status, 201);
   // admin juga dapat mengubah pilihannya sendiri (opt-out milik sendiri)
   assert.equal((await j("PUT", "/api/perkenalan/pilihan", P.admin.cookie, { terima: false })).status, 200);
 });

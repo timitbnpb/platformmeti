@@ -1,5 +1,5 @@
 /* Ontologi jaringan (KJ-06): hitungan murni tanpa DOM, dimuat layar dan diuji Node.
-   Kontrak: docs/perencanaan/KEMBARAN-JARINGAN.md §3 dan §6 butir 10. Masukan: objek-inti.json + objek-rs.json digabung (op, sis, prov, pb, gi, jl, rs). */
+   Kontrak: docs/perencanaan/KEMBARAN-JARINGAN.md §3 dan §6 butir 10. Masukan: kembaran/inti/dasar.json + jl.json + objek-rs.json digabung (op, sis, prov, pb, gi, jl, rs). */
 
 export const LAPIS = ["op", "sis", "prov", "pb", "gi", "jl", "rs"];
 const kosong = () => Object.fromEntries(LAPIS.map((l) => [l, []]));

@@ -1,5 +1,5 @@
 /* /jaringan?tab=bauran (KJ-12): bauran energi dan intensitas karbon TAHUNAN per sistem. Data: /data/kembaran/energi.json (potret statis),
-   geometri ruas: /geo/kembaran.json, peta ruas -> sistem: objek-rs.json, bbox sistem: objek-inti.json (dimuat sesudah bingkai pertama). Kontrak: KEMBARAN-JARINGAN.md §4 butir 8, §6 butir 4.
+   geometri ruas: /geo/kembaran.json, peta ruas -> sistem: objek-rs.json, bbox sistem: kembaran/inti/dasar.json (dimuat sesudah bingkai pertama). Kontrak: KEMBARAN-JARINGAN.md §4 butir 8, §6 butir 4.
    INP: sakelar Langsung/Daur hidup dan pilih sistem memakai setPaintProperty; peta tidak dibangun ulang. */
 import { t, esc, num, token, ikon, kosongTab, daftarCelah } from "/jr_umum.js";
 import { tanggal } from "/i18n.js";
@@ -148,7 +148,7 @@ function paint() {
 }
 async function bangunPeta() {
   const el = $("#kb-beranda"); if (!el) return;
-  const [g, o, rsb] = await Promise.all([muatKJ("geo"), muatKJ("inti"), muatKJ("rs")]);
+  const [g, o, rsb] = await Promise.all([muatKJ("geo"), muatKJ("dasar"), muatKJ("rs")]); /* hanya o.sis yang dipakai: jl (0,75 MB) tidak diunduh */
   if (!g || !o || !rsb) { el.insertAdjacentHTML("afterbegin", `<p class="kj-cat">${esc(t("kj.ba.peta.kosong"))}</p>`); return; }
   const sisOf = new Map(rsb.rs.map((r) => [r.id, r.sis])), by = new Map(S.E.bauran.sistem.map((s) => [s.id, s]));
   for (const s of o.sis) { S.bbox.set(s.id, s.bbox); if (s.wilayah_ruptl) S.wil.set(s.id, s.wilayah_ruptl); }

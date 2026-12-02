@@ -47,7 +47,7 @@ after(async () => { await tutup?.(); });
 test("fungsi supresi murni: ambang 4 dan 5, komplementer, total disembunyikan bila tak ada pendamping", () => {
   assert.equal(tekanAngka(4), null); assert.equal(tekanAngka(5), 5); assert.equal(tekanAngka(0), 0);
   const a = tekanBaris([{ k: "a", n: 12 }, { k: "b", n: 2 }, { k: "c", n: 7 }]);
-  assert.deepEqual(a.sel.map((x) => [x.k, x.n, x.tekan, x.komplementer]), [["a", 12, false, false], ["b", null, true, false], ["c", null, true, true]], "satu tertekan: terkecil berikutnya ikut");
+  assert.deepEqual(a.sel.map((x) => [x.k, x.n, x.tekan, x.komplementer]), [["a", null, true, true], ["b", null, true, false], ["c", 7, false, false]], "satu tertekan: terbesar berikutnya ikut (ALGORITMA 4)");
   assert.equal(a.total, 21);
   const b = tekanBaris([{ k: "a", n: 12 }, { k: "b", n: 2 }, { k: "c", n: 1 }]);
   assert.deepEqual(b.sel.map((x) => x.tekan), [false, true, true], "dua tertekan: tidak ada komplementer");
@@ -82,7 +82,7 @@ test("sel di bawah 5 tertekan: provinsi 32 (3) dan 33 (1) tanpa angka; 31 tampil
   const prov = Object.fromEntries(r.provinsi.map((x) => [x.prov, x]));
   assert.equal(prov["31"].n, 8);
   for (const k of ["32", "33"]) assert.deepEqual([prov[k].n, prov[k].tekan], [null, true], k);
-  assert.equal(r.provinsi_total, 12, "total nasional (31: 8, 32: 3, 33: 1) tetap tampil karena dua sel tertekan");
+  assert.equal(r.provinsi_total, null, "ada sel tertekan: total asli (12) disembunyikan supaya selisihnya tidak membuka sel");
   assert.deepEqual(kunciTerlarang(r, ["surel", "telepon", "sandi", "garam", "token_hash", "surel_hash", "akun_id", "nama", "nama_cetak"]), []);
   const teks = JSON.stringify(r);
   assert.ok(!teks.includes("Nama Rahasia") && !teks.includes("@"), "tanpa nama atau surel");
@@ -150,4 +150,52 @@ test("anggaran baca: satu panggilan membaca di bawah 5.000 baris (aggregate), pl
   const rencana = (await q("EXPLAIN QUERY PLAN SELECT strftime('%Y-%m', k.dibuat + 25200, 'unixepoch') AS b, COUNT(*) FROM kta k LEFT JOIN profil p ON p.akun_id = k.akun_id WHERE k.status <> 'tertunda' AND k.dibuat >= 0 AND k.dibuat < 1 GROUP BY b").all()).results.map((x) => x.detail).join(" | ");
   assert.match(rencana, /SEARCH p USING INTEGER PRIMARY KEY/, "gabung ke profil lewat kunci utama, bukan pemindaian ganda");
   assert.ok(typeof hak.statistikKeanggotaan === "function");
+});
+
+// Tinjauan keamanan 6622c14 (sedang): supresi tidak boleh dibongkar lewat aktif_awal, total, atau selisih dua rentang.
+const RENTANG = () => [[bulanKe(-2), bulanIni()], [bulanKe(-3), bulanKe(-1)], [bulanKe(-2), bulanKe(-1)], [bulanKe(-5), bulanIni()]];
+async function semuaTanggapan() {
+  const hasil = [];
+  const w32 = await buatSesi(E, await buatAkun(E, "wilayah", { prov: "32" }));
+  for (const [d, s] of RENTANG()) {
+    for (const [ck, prov] of [[P.admin.cookie, ""], [P.admin.cookie, "&prov=31"], [P.admin.cookie, "&prov=32"], [P.admin.cookie, "&prov=33"], [w32, ""]]) {
+      hasil.push((await j(ck, `/api/admin/keanggotaan/statistik?dari=${d}&sampai=${s}${prov}`)).json);
+    }
+  }
+  return hasil;
+}
+
+test("aktif_awal hanya tampil bila baru dan lepas bulan sebelumnya tampil: selisih berurutan tidak membuka sel tertekan", async () => {
+  let ada = 0;
+  for (const r of await semuaTanggapan()) {
+    if (r.kosong) continue;
+    r.bulanan.forEach((b, i) => {
+      if (i > 0 && b.aktif_awal !== null) { ada++; assert.equal(r.bulanan[i - 1].tekan, false, "aktif_awal tampil padahal sel bulan sebelumnya tertekan"); }
+    });
+  }
+  assert.ok(ada > 0, "uji bermakna: ada aktif_awal yang tampil");
+});
+
+test("total asli hanya tampil bila tidak ada sel tertekan: total dikurangi sel tampil tidak membuka sel (bulanan, kohort, provinsi)", async () => {
+  let tampil = 0, sembunyi = 0;
+  for (const r of await semuaTanggapan()) {
+    if (r.kosong) continue;
+    for (const [total, sel] of [[r.totals.baru, r.bulanan.map((b) => b.baru)], [r.totals.tidak_diperpanjang, r.bulanan.map((b) => b.tidak_diperpanjang)], [r.kohort_total, r.kohort.map((x) => x.n)], [r.provinsi_total, r.provinsi.map((x) => x.n)]]) {
+      if (total !== null) { tampil++; assert.ok(sel.every((x) => x !== null), "total tampil padahal ada sel tertekan"); } else if (sel.some((x) => x === null)) sembunyi++;
+    }
+  }
+  assert.ok(tampil > 0 && sembunyi > 0, `kedua cabang teruji (tampil ${tampil}, sembunyi ${sembunyi})`);
+});
+
+test("selisih dua panggilan yang berbeda satu bulan tidak membuka bulan tertekan", async () => {
+  const u = "/api/admin/keanggotaan/statistik";
+  for (const prov of ["", "&prov=32", "&prov=33"]) {
+    const a = (await j(P.admin.cookie, `${u}?dari=${bulanKe(-3)}&sampai=${bulanKe(-1)}${prov}`)).json;
+    const b = (await j(P.admin.cookie, `${u}?dari=${bulanKe(-3)}&sampai=${bulanIni()}${prov}`)).json;
+    const bulanBaru = b.bulanan[b.bulanan.length - 1];
+    for (const [ta, tb, nilai] of [[a.totals.baru, b.totals.baru, bulanBaru.baru], [a.totals.tidak_diperpanjang, b.totals.tidak_diperpanjang, bulanBaru.tidak_diperpanjang]]) {
+      if (ta !== null && tb !== null) assert.equal(tb - ta, nilai, "selisih total sama dengan bulan yang tampil, bukan sel tertekan");
+      if (nilai === null) assert.equal(tb, null, "bulan tertekan: total rentang yang memuatnya disembunyikan");
+    }
+  }
 });

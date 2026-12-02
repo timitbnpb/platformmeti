@@ -5,7 +5,7 @@
 import { D, ex, t, esc, ikon, num, bendera, L, chipStatus, buktiSumber, catatan, daftarCelah, kosongTab, token, gelap, sumberBerkas } from "/jr_umum.js";
 import { fiturSkematik, kelasKv } from "/jaringan_hitung.js";
 import { tanggal } from "/i18n.js";
-import { muatKJ, chipSt, chipSrc } from "/jr_kj.js";
+import { muatKJ, muatFakta, emberFakta, chipSt, chipSrc } from "/jr_kj.js";
 import { nanti } from "/inti/umum.js";
 import { blokSistem, blokProvinsi, blokRisiko } from "/jr_kartu.js";
 import { petaBersama, pasangPeta, padPeta, bukaPanel, bawahSlot, kotakIndonesia } from "/jr_app.js";
@@ -33,7 +33,7 @@ const SAT_MENTAH = new Set(["km", "MW", "MVA", "kV", "kWh/kWp/tahun", "m/s"]);
 const IDX = new Map(), GRS = new Map(), GPT = new Map(), GIRS = new Map(), JLRS = new Map();
 let ENERGI = null; /* energi.json: kartu sistem dan provinsi */
 let DERET = null; /* deret.json: gangguan per sistem */
-let FAKTA = null; /* objek-fakta.json: dimuat saat kartu pertama dibuka */
+const FAKTA = { fakta: {}, pb_rinci: {} }, EMBER = new Set(); /* kembaran/fakta/<ember>.json: hanya ember objek yang kartunya dibuka */
 const S = { kj: null, mode: "tegangan", sel: null, tanda: [], hit: null };
 const ge = (id) => document.getElementById(id);
 const warna = (n) => token(n);
@@ -106,11 +106,13 @@ function indeks(kj) {
   S.rank = new Map(sis.map((x, i) => [x.id, i]));
   S.nPotongan = kj.objek.sis.filter((x) => x.potongan).length;
   const ob = kj.objek;
-  S.tg = { rs: null, jl: [ob.jl.filter((x) => x.tunggal).length, ob.jl.length], gi: [ob.gi.filter((x) => x.satu_masuk).length, ob.gi.length] };
+  S.tg = { rs: null, jl: null, gi: [ob.gi.filter((x) => x.satu_masuk).length, ob.gi.length] };
 }
 /** Ruas menyusul sesudah bingkai pertama: indeks ruas, gardu ujung, ruas per jalur, lalu atribut cat ruas diisi. */
-function indeksRs(kj, rsb) {
-  kj.objek.rs = rsb.rs;
+function indeksRs(kj, rsb, jl) {
+  kj.objek.rs = rsb.rs; kj.objek.jl = jl;
+  for (const o of jl) IDX.set(o.id, { j: "jl", o });
+  S.tg.jl = [jl.filter((x) => x.tunggal).length, jl.length];
   for (const r of rsb.rs) { IDX.set(r.id, { j: "rs", o: r }); for (const g of r.gi || []) if (g) { if (!GIRS.has(g)) GIRS.set(g, []); GIRS.get(g).push(r.id); } }
   for (const [id, v] of Object.entries(rsb.jl_rs || {})) JLRS.set(id, v);
   S.tg.rs = [rsb.rs.filter((x) => x.sirkit === 1).length, rsb.rs.length];
@@ -273,7 +275,7 @@ function infoTunggal() {
   const tile = (n, N, k) => `<div class="kj-ang"><b>${n == null ? "-" : esc(num(n))}</b><span>${esc(t("kj.peta.tg." + k, { n: N == null ? "-" : num(N) }))}</span></div>`;
   const top = (S.kj.ringkas?.tunggal_teratas || []).slice(0, 8), mx = Math.max(1, ...top.map((x) => x.gi || 0));
   const kaki = `<p class="kj-kaki">${chipSt("hitung")}${chipSrc("osm-power")}<span class="kj-tgl">${esc(t("kj.per", { tgl: tglTeks(S.kj.ringkas?.meta?.tanggal) }))}</span></p>`;
-  return `<p class="pt2-leg-j">${esc(t("kj.peta.tg.j"))}</p><div class="kj-angs">${tile(tg.rs?.[0], tg.rs?.[1], "rs")}${tile(tg.jl[0], tg.jl[1], "jl")}${tile(tg.gi[0], tg.gi[1], "gi")}</div>${kaki}
+  return `<p class="pt2-leg-j">${esc(t("kj.peta.tg.j"))}</p><div class="kj-angs">${tile(tg.rs?.[0], tg.rs?.[1], "rs")}${tile(tg.jl?.[0], tg.jl?.[1], "jl")}${tile(tg.gi[0], tg.gi[1], "gi")}</div>${kaki}
     <p class="pt2-leg-j">${esc(t("kj.peta.tg.belakang"))}</p><ol class="kj-top">${top.map((x, i) => `<li><button type="button" class="kj-top-b" data-pilih="${esc(x.id)}"><b class="kj-ln">${i + 1}</b><span class="kj-top-n">${esc(nm("jl", IDX.get(x.id)?.o || { a: "", b: "", kv: x.kv }))}</span><span class="kj-bar"><i data-w="${Math.round(((x.gi || 0) / mx) * 100)}"></i></span><em>${esc(t("kj.peta.tg.gi", { n: num(x.gi || 0) }))}</em></button></li>`).join("")}</ol>`;
 }
 
@@ -330,8 +332,9 @@ function blokEnergi(j, o) {
 function kartu(j, o) {
   if (j === "sis" && !DERET) muatKJ("deret").then((d) => { DERET = d || { gangguan_per_sistem: {} }; if (S.sel === o.id) kartu(j, o); });
   if ((j === "sis" || j === "prov") && !ENERGI) muatKJ("energi").then((e) => { ENERGI = e || { kartu_sistem: [], kartu_provinsi: [] }; if (S.sel === o.id) kartu(j, o); });
-  if (!FAKTA) muatKJ("fakta").then((f) => { FAKTA = f || { fakta: {} }; if (S.sel === o.id) kartu(j, o); }); /* fakta dimuat saat dibutuhkan; kartu dulu tampil tanpa fakta */
-  o = { ...o, ...(FAKTA?.pb_rinci?.[o.id] || {}), fakta: FAKTA ? FAKTA.fakta[o.id] || [] : [] }; /* pemilik, tautan, catatan pembangkit ada di objek-fakta */
+  const ember = emberFakta(o.id), siap = EMBER.has(ember);
+  if (!siap) muatFakta(ember).then((f) => { if (!EMBER.has(ember)) { EMBER.add(ember); Object.assign(FAKTA.fakta, f?.fakta); Object.assign(FAKTA.pb_rinci, f?.pb_rinci); } if (S.sel === o.id) kartu(j, o); }); /* fakta dimuat saat dibutuhkan; kartu dulu tampil tanpa fakta */
+  o = { ...o, ...(FAKTA.pb_rinci[o.id] || {}), fakta: FAKTA.fakta[o.id] || [] }; /* pemilik, tautan, catatan pembangkit ada di objek-fakta */
   o.fakta = lengkap(j, o);
   const risiko = fk(o, "risiko"); o.fakta = o.fakta.filter((f) => f.k !== "risiko"); /* objek bersarang: blok sendiri, bukan baris tabel */
   const jj = crumb(j, o);
@@ -346,7 +349,7 @@ function kartu(j, o) {
     ${j === "sis" || j === "prov" ? `<p class="kj-cat">${esc(t(j === "sis" ? "kj.peta.mva_sis_cat" : "kj.peta.mva_prov_cat"))}</p>` : ""}
     ${blokEnergi(j, o)}${blokPutus(j, o)}${j === "gi" ? blokRisiko(risiko) : ""}
     <section class="kj-menunggu"><h4>${esc(t("kj.st.menunggu"))}</h4><ul>${mg.map((k) => `<li><span>${esc(t("kj.peta.m." + k))}</span>${chipSt("menunggu")}</li>`).join("")}</ul>${tm ? `<p class="kj-tgl">${esc(t("kj.per", { tgl: tglTeks(tm) }))}</p>` : ""}</section>
-    <details class="kj-semua"><summary>${esc(t("kj.peta.semua", { n: num(o.fakta?.length || 0) }))}</summary><div class="kj-tabel">${FAKTA ? `<table class="jm-tabel"><tbody>${rows}</tbody></table>` : `<p class="kj-cat">${esc(t("kj.peta.memuat"))}</p>`}</div></details>
+    <details class="kj-semua"><summary>${esc(t("kj.peta.semua", { n: num(o.fakta?.length || 0) }))}</summary><div class="kj-tabel">${siap ? `<table class="jm-tabel"><tbody>${rows}</tbody></table>` : `<p class="kj-cat">${esc(t("kj.peta.memuat"))}</p>`}</div></details>
     ${tautan ? `<p class="kj-tautan">${tautan}</p>` : ""}`;
   const pn = ge("jr-pn-isi");
   for (const el of pn.querySelectorAll("[data-w]")) el.style.width = el.dataset.w + "%";
@@ -371,7 +374,7 @@ function aturUlang() {
   const u = new URL(location.href); u.searchParams.delete("fokus"); history.replaceState(null, "", u);
 }
 async function muatKembaran() {
-  const [geo, objek, ringkas] = await Promise.all([muatKJ("geo"), muatKJ("inti"), muatKJ("ringkas")]);
+  const [geo, objek, ringkas] = await Promise.all([muatKJ("geo"), muatKJ("dasar"), muatKJ("ringkas")]); /* jl (0,75 MB) menyusul bersama ruas */
   if (!peta) return;
   if (!geo?.rs || !objek) { pasangOsm(); return; }
   S.kj = { geo, objek, ringkas };
@@ -379,9 +382,9 @@ async function muatKembaran() {
   if (ringkas?.meta?.tanggal && ge("kj-sub-tgl")) ge("kj-sub-tgl").textContent = t("kj.per", { tgl: tglTeks(ringkas.meta.tanggal) });
   pasangKJ(S.kj);
   nanti(async () => {
-    const rsb = await muatKJ("rs");
+    const [rsb, jl] = await Promise.all([muatKJ("rs"), muatKJ("jl")]);
     if (!peta || !rsb?.rs) return;
-    indeksRs(S.kj, rsb);
+    indeksRs(S.kj, rsb, jl?.jl || []);
     peta.getSource("kj-rs")?.setData(fiturRuas(S.kj));
     tandai();
     bukaFokus();

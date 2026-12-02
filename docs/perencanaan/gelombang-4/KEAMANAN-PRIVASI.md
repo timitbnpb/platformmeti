@@ -12,14 +12,14 @@ Kode sel mengikuti `src/hak.js:96 KODE`. PB tidak muncul karena seluruh situs di
 | `org_undangan` | T daftar `f` | T daftar `f` | T daftar `f` | T daftar `f` | T | T | hanya pemilik atau pengelola organisasi; hash saja |
 | `org_atur` | - | B | B | B | T | T | admin menetapkan kategori |
 | `perkenalan` | T daftar | T | T daftar | T daftar | T | T | AN, KR, WL: hanya sebagai pemohon atau target; PG, AD, SA: antrean sekretariat |
-| `perkenalan_pilihan` | T daftar | T daftar | T daftar | T daftar | B | B | milik sendiri |
+| `perkenalan_pilihan` | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar | milik sendiri (AD dan SA ikut, disamakan dengan fungsi) |
 | `statistik_anggota` | - | B | - | B prov `f` | B | B | agregat, tanpa nama atau kontak |
 | `macet_tinjau` | B | T | T | B | T | T | baca daftar putusan; tulis kurator ke atas |
 | `sikap_meti` | B sah | T putus | B sah | B sah | T | T | AN, KR, WL hanya yang naskahnya `disahkan`; AD memasukkan; PG mengesahkan dan mencabut |
 | `klub_anggota` | T daftar `f` | T daftar `f` | T daftar `f` | T daftar `f` | T | T | hanya pengelola organisasi |
 | `klub_agregat` (hasil fungsi) | B `f` | B `f` | B `f` | B `f` | B | B | hanya anggota klub aktif, AD dan SA selalu |
 | `rilis_catatan` | B | B | B | B | T | T | draf tidak terlihat selain AD, SA |
-| `baru_lihat`, `tur_selesai` | T daftar | T daftar | T daftar | T daftar | B | B | milik sendiri |
+| `baru_lihat`, `tur_selesai` | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar | milik sendiri (AD dan SA ikut, disamakan dengan fungsi; tanpa jejak, preferensi pribadi) |
 | `dompet_pass` (bersyarat Q-05) | T daftar `f` | T daftar `f` | T daftar `f` | T daftar `f` | T | T | hanya KTA sendiri |
 
 Aturan uji: tiap sel diuji izin dan DITOLAK (RU §2.2). Sel baru menaikkan hitungan sel matriks; gerbang matriks diperbarui oleh `gerbang`.
@@ -60,6 +60,8 @@ Penilaian dampak: tiga fitur memproses data baru tentang relasi antar orang (65,
 **70**
 - Fungsi agregat tidak memuat kolom identitas pada SELECT; uji memeriksa bentuk hasil. Supresi sel kecil dan komplementer (ALGORITMA §4). Wilayah hanya `cakupan_prov` dari akun, dari server, bukan dari parameter klien.
 - Rute tidak menerima rentang di luar 60 bulan; tidak ada ekspor (Q-20).
+- Total (bulanan, kohort, provinsi) disembunyikan bila ada sel tertekan di dimensinya; `aktif_awal` tampil hanya bila baru dan lepas bulan sebelumnya tampil; jatuh tempo kumulatif tampil hanya bila semua jendela sampai batas itu tidak kecil (tinjauan 6622c14).
+- `perkenalan_pilihan`, `baru_lihat`, `tur_selesai` boleh ditulis pemiliknya sendiri, termasuk AD dan SA (sel `T daftar`).
 
 **71**
 - Wording netral ("diduga", "peringatan, bukan penilaian"), tanggal data, dan tautan "beri kabar" di setiap tampilan; peringatan yang menyebut organisasi tidak tampil di profil organisasi tanpa jawaban Q-02.

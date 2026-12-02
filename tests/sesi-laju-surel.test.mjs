@@ -1,4 +1,4 @@
-// Laju surel hanya untuk percobaan gagal (D1 lokal nyata); gantiJudul meng-escape; cn.svg publik.
+// Laju surel naik atomik sebelum PBKDF2, turun satu bila login benar (D1 lokal nyata); gantiJudul meng-escape; cn.svg publik.
 import test, { before, after } from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/worker.js";
@@ -39,6 +39,22 @@ test("10 gagal mengunci surel (429), termasuk untuk sandi benar; surel lain teta
   assert.equal(await hak.bacaLaju(env, await kunci("a@contoh.id"), 900), 10);
   assert.equal((await masuk("a@contoh.id", "sandi-benar-1")).status, 429);
   assert.equal((await masuk("lain@contoh.id", "salah")).status, 401);
+});
+
+test("20 percobaan paralel ke satu surel: paling banyak 10 yang sampai PBKDF2, sisanya 429", async () => {
+  const s = "paralel@contoh.id";
+  const hasil = await Promise.all(Array.from({ length: 20 }, () => masuk(s, "salah")));
+  const kode = hasil.map((r) => r.status);
+  assert.equal(kode.filter((k) => k === 401).length, 10);
+  assert.equal(kode.filter((k) => k === 429).length, 10);
+});
+
+test("kurangiLaju turun satu dan tidak pernah di bawah 0", async () => {
+  const k = "masuk-surel:kurang";
+  await hak.catatLaju(env, k, 900);
+  await hak.kurangiLaju(env, k, 900);
+  await hak.kurangiLaju(env, k, 900);
+  assert.equal(await hak.bacaLaju(env, k, 900), 0);
 });
 
 test("laju IP tetap menghitung semua percobaan", async () => {

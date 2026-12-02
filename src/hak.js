@@ -5,7 +5,8 @@
 import { Galat } from "./util.js"; // satu kelas galat dengan router (util.js murni, tanpa D1)
 import { bersihTeks } from "../public/inti/naskah.js"; // murni; forum Konsultasi (0024)
 import { PROV } from "../public/inti/prov_singkat.js"; // murni; nama provinsi untuk papan wilayah
-import { K_ANON_STAT, tekanAngka, tekanBaris } from "./anon.js"; // murni; supresi sel kecil statistik keanggotaan (fitur 70)
+import { tekan } from "../public/inti/anon.js";
+import { K_ANON_KLUB, K_ANON_STAT, tekanAngka, tekanBaris } from "./anon.js"; // murni; supresi sel kecil statistik keanggotaan (fitur 70)
 export { Galat };
 const mk = (kode, status, alasan) => Object.assign(new Galat(kode, status), { alasan }); // alasan = untuk uji/log, bukan klien
 const tolak = (pesan) => mk("dilarang", 403, pesan);
@@ -37,6 +38,7 @@ export function susunJejak({ tabel, jenisEntitas, dari, ke }) {
 //   hapusSesi(env, idHash)                              -> jejak 'keluar' + hapus (satu batch)
 //   catatLaju(env, kunci, jendela?, kini?)              -> jumlah hit dalam jendela (UPSERT satu tulis)
 //   bacaLaju(env, kunci, jendela?, kini?)               -> jumlah hit jendela berjalan, hanya SELECT
+//   kurangiLaju(env, kunci, jendela?, kini?)            -> turunkan satu hit (min 0), tanpa jejak
 //   periksaTautanAktivasi(env, tokenHash)               -> akun atau null, TANPA menghanguskan (rute memvalidasi sandi dulu)
 //   pakaiTautanAktivasi(env, tokenHash, hash, garam, iterasi) -> hangus + sandi + aktif + cabut sesi + jejak, atomik; akun atau null
 //   ubahSandi(env, akunId, hash, garam, iterasi, kecualiIdHash?) -> set sandi, aktifkan, cabut sesi lain, jejak
@@ -92,16 +94,21 @@ export const MATRIKS = {
   org_undangan:    ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 1 Des 2026 (G45-103): undangan ke organisasi; hanya pemilik atau pengelola organisasi itu; hanya hash tersimpan
   org_atur:        ["-", "-", "B", "B", "B", "T", "T"], // 1 Des 2026 (G45-103): kategori dan kursi organisasi; admin menetapkan
   perkenalan:      ["-", "T daftar", "T", "T daftar", "T daftar", "T", "T"], // 1 Des 2026 (G45-203, fitur 68): permintaan perkenalan; AN, KR, WL hanya sebagai pemohon atau target (klausa sendiri); PG, AD, SA antrean sekretariat (dijaga gerbangAdm); tanpa kontak
-  perkenalan_pilihan: ["-", "T daftar", "T daftar", "T daftar", "T daftar", "B", "B"], // 1 Des 2026 (G45-203): opt-out perkenalan; milik sendiri
+  perkenalan_pilihan: ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // G45-203: opt-out perkenalan; milik sendiri, semua peran (AD, SA ikut: fungsi mengizinkan, matriks disamakan)
   statistik_anggota: ["-", "-", "B", "-", "B prov", "B", "B"], // 1 Des 2026 (G45-302, fitur 70): agregat keanggotaan tanpa nama atau kontak, sel di bawah 5 ditekan; WL hanya provinsinya (cakupan_prov dari akun, bukan parameter klien)
   macet_tinjau:    ["-", "B", "T", "T", "B", "T", "T"], // 1 Des 2026 (G45-505, fitur 71): putusan atas peringatan proyek macet; semua yang masuk membaca putusan aktif, kurator, pengurus, admin, super menulis (abaikan wajib alasan dan tanggal)
+  klub_anggota:    ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // G45-1103 (fitur 80): keanggotaan klub; hanya pemilik atau pengelola organisasi (orgBerhak), putusan admin, super
+  klub_agregat:    ["-", "B", "B", "B", "B", "B", "B"], // G45-1103: agregat dengan supresi; fungsi menolak non-anggota klub aktif (AD, SA selalu)
+  rilis_catatan:   ["-", "B", "B", "B", "B", "T", "T"], // G45-1501 (fitur 100): baca semua yang masuk (hanya terbit; draf disaring fungsi), tulis admin dan super
+  baru_lihat:      ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // G45-1501: penanda sudah dilihat; milik sendiri (AD, SA ikut, disamakan dengan fungsi)
+  tur_selesai:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // G45-1403 (fitur 94): tur selesai atau dilewati; milik sendiri
   sikap_meti:      ["-", "B sah", "T putus", "B sah", "B sah", "T", "T"], // 1 Des 2026 (G45-703, fitur 85): sikap resmi METI; AN, KR, WL hanya yang naskahnya disahkan (kueri menggabung status naskah); AD memasukkan; PG menyetujui dan mencabut (dijaga gerbangAdm + trigger dua kunci 0047)
   forum:           ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 15 Nov 2026 (F65-210): forum per bidang; akun masuk membaca yang tidak disembunyikan, menulis utas, balasan, laporan; sembunyi hanya admin, super (dijaga gerbangAdm)
 };
 export const AKSI = ["baca", "tambah", "ubah", "hapus", "kirim", "cabut", "tinjau", "hapus_keras"];
 
 // Tambahan aksi untuk sel 'T' menurut jenis data (DT 5.2).
-const TAMBAHAN_T = { koreksi: ["tinjau", "kirim"], entitas: ["hapus_keras"], orang: ["hapus_keras"], riwayat: ["hapus"], agenda: ["hapus"], konten_meti: ["hapus"], naskah: ["tinjau"], konten_otorisasi: ["tinjau"], sesi: ["cabut"] };
+const TAMBAHAN_T = { koreksi: ["tinjau", "kirim"], entitas: ["hapus_keras"], orang: ["hapus_keras"], riwayat: ["hapus"], agenda: ["hapus"], konten_meti: ["hapus"], naskah: ["tinjau"], konten_otorisasi: ["tinjau"], sesi: ["cabut"], rilis_catatan: ["hapus"] };
 // Kode sel -> { aksi, klausa } (peta kode ke aksi, KPV 1 / DT 5.2). 'T diri' menurut jenis: akun ubah, sesi cabut.
 const KODE = {
   "-":            () => ({ aksi: [], klausa: [] }),
@@ -1529,6 +1536,19 @@ export async function bacaLaju(env, kunci, jendela, sekarang = kini()) {
   return r?.jumlah ?? 0;
 }
 
+// Pasangan catatLaju: turunkan satu hit jendela berjalan (login benar mengembalikan jatah surel). Tanpa jejak, tidak pernah di bawah 0.
+export async function kurangiLaju(env, kunci, jendela, sekarang = kini()) {
+  const i = String(kunci).indexOf(":"), aksi = String(kunci).slice(0, i), nilai = String(kunci).slice(i + 1);
+  const lebar = Number.isInteger(jendela) && jendela > 0 ? jendela : LEBAR[aksi];
+  if (!lebar || !nilai || !(aksi in LEBAR)) throw salah("kunci laju tidak sah");
+  // CHECK jumlah >= 1 (0006): baris berjumlah 1 dihapus, bukan diturunkan ke 0.
+  const b = [String(nilai).slice(0, 100), aksi, Math.floor(sekarang / lebar)];
+  await env.DB.batch([
+    env.DB.prepare("UPDATE laju SET jumlah = jumlah - 1 WHERE kunci = ? AND aksi = ? AND jendela = ? AND jumlah > 1").bind(...b),
+    env.DB.prepare("DELETE FROM laju WHERE kunci = ? AND aksi = ? AND jendela = ? AND jumlah <= 1").bind(...b),
+  ]);
+}
+
 // Dua langkah: periksa (tanpa menghanguskan) lalu pakai (hangus + set sandi, satu batch atomik).
 export async function periksaTautanAktivasi(env, tokenHash) {
   if (typeof tokenHash !== "string" || tokenHash.length !== 64) return null;
@@ -2160,8 +2180,8 @@ export async function orgPutus(env, akun, tipe, id, aksi, catatan) {
         env.DB.prepare(`UPDATE ${tabel} SET status = ?, catatan_admin = ?, diputus_pada = ?, diputus_oleh = ? WHERE id = ? AND status = 'baru'`).bind(aksi, catatan ?? null, kini(), akun.id, Number(id)),
         env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'tinjau', ?, ?, ? WHERE changes() > 0")
           .bind(akun.id, akun.peran, tabel, String(id), JSON.stringify({ ringkas: `${tipe} ${aksi}` })),
-        // 0045: klaim organisasi yang baru disetujui menjadi pemilik aktif (pasangan sudah punya baris hidup = diabaikan oleh indeks unik)
-        ...(tipe === "klaim" && aksi === "setuju" ? [env.DB.prepare("INSERT OR IGNORE INTO org_anggota (organisasi_id, akun_id, peran_org, status) SELECT organisasi_id, akun_id, 'pemilik', 'aktif' FROM org_klaim WHERE id = ? AND status = 'setuju'").bind(Number(id))] : []),
+        // 0045: klaim organisasi yang BARU disetujui menjadi pemilik aktif; changes() > 0 = UPDATE di atas benar mengubah baris (putus ulang atas klaim lama tidak menghidupkan pemilik yang dicabut)
+        ...(tipe === "klaim" && aksi === "setuju" ? [env.DB.prepare("INSERT OR IGNORE INTO org_anggota (organisasi_id, akun_id, peran_org, status) SELECT organisasi_id, akun_id, 'pemilik', 'aktif' FROM org_klaim WHERE id = ? AND status = 'setuju' AND changes() > 0").bind(Number(id))] : []),
       ]);
       return { ubah: u.meta.changes };
     } catch (e) { throw terjemah(e); }
@@ -2653,7 +2673,7 @@ export async function onlineSelesai(env, orderId, lunas) {
 
 export const ping = async (env) => (await env.DB.prepare("SELECT 1 AS ok").first()).ok === 1;
 
-export const sistem = { cariAkunUntukMasuk, cariAkunGoogle, catatSesi, bacaSesi, akunAktif, icsVersi, hapusSesi, catatLaju, bacaLaju, periksaTautanAktivasi, pakaiTautanAktivasi, ubahSandi, rehashSandi, jejakTulis, sapu, ping };
+export const sistem = { cariAkunUntukMasuk, cariAkunGoogle, catatSesi, bacaSesi, akunAktif, icsVersi, hapusSesi, catatLaju, bacaLaju, kurangiLaju, periksaTautanAktivasi, pakaiTautanAktivasi, ubahSandi, rehashSandi, jejakTulis, sapu, ping };
 
 // Feed media sosial (sosmed_feed): cron menulis tanpa akun (jalur sistem seperti lalin); admin hanya mengurasi baris linkedin.
 export const sosmedDaftar = async (env) => (await tanpaTabel(() => env.DB.prepare("SELECT platform, uid, judul, tanggal, url, gambar FROM sosmed_feed ORDER BY tanggal DESC LIMIT 200").all()))?.results ?? [];
@@ -4155,6 +4175,8 @@ export async function orgTerima(env, akun, { tokenHash, surelHash }, kini_ = kin
   return tanpaTabel(async () => {
     const u = await env.DB.prepare("SELECT id, organisasi_id, peran_org, dibuat_oleh FROM org_undangan WHERE token_hash = ? AND surel_hash = ? AND status = 'terbuka' AND kedaluwarsa > ?").bind(tokenHash, surelHash, kini_).first();
     if (!u) return { ok: false };
+    // pengundang harus MASIH pemilik atau pengelola aktif (dicabut atau diturunkan = undangannya mati, galat seragam 404)
+    if (u.dibuat_oleh == null || !(await orgBerhak(env, u.dibuat_oleh, u.organisasi_id))) return { ok: false };
     try {
       const [p] = await env.DB.batch([
         env.DB.prepare("UPDATE org_undangan SET status = 'diterima', diterima_oleh = ? WHERE id = ? AND status = 'terbuka'").bind(akun.id, u.id),
@@ -4192,6 +4214,8 @@ export async function orgUbahPeran(env, akun, oid, memId, peranBaru) {
       const [r] = await env.DB.batch([
         env.DB.prepare("UPDATE org_anggota SET peran_org = ?, diubah = unixepoch() WHERE id = ? AND organisasi_id = ? AND status IN ('aktif','tertahan')").bind(peranBaru, t.id, oid),
         jejakOrgA(env, akun, "ubah", "org_anggota", t.id, `peran ${t.peran_org} menjadi ${peranBaru}`),
+        // turun menjadi anggota = tidak berhak mengundang lagi: undangan terbukanya dibatalkan
+        env.DB.prepare("UPDATE org_undangan SET status = 'dibatalkan' WHERE organisasi_id = ? AND dibuat_oleh = ? AND status = 'terbuka' AND EXISTS (SELECT 1 FROM org_anggota WHERE id = ? AND peran_org = 'anggota')").bind(oid, t.akun_id, t.id),
       ]);
       return { ubah: r.meta.changes };
     } catch (e) { throw terjemah(e); }
@@ -4213,6 +4237,8 @@ export async function orgCabut(env, akun, oid, memId) {
       const [r] = await env.DB.batch([
         env.DB.prepare("UPDATE org_anggota SET status = ?, selesai_pada = unixepoch(), diubah = unixepoch() WHERE id = ? AND organisasi_id = ? AND status IN ('aktif','tertahan')").bind(sendiri ? "keluar" : "dicabut", t.id, oid),
         jejakOrgA(env, akun, "cabut", "org_anggota", t.id, sendiri ? "keluar sendiri" : `cabut ${t.peran_org}`),
+        // yang dicabut atau keluar tidak berhak mengundang lagi: undangan terbukanya dibatalkan
+        env.DB.prepare("UPDATE org_undangan SET status = 'dibatalkan' WHERE organisasi_id = ? AND dibuat_oleh = ? AND status = 'terbuka' AND EXISTS (SELECT 1 FROM org_anggota WHERE id = ? AND status IN ('dicabut','keluar'))").bind(oid, t.akun_id, t.id),
       ]);
       return { ubah: r.meta.changes, keluar: sendiri };
     } catch (e) { throw terjemah(e); }
@@ -4279,6 +4305,8 @@ export async function orgAturKategori(env, akun, oid, kategori) {
 export const TUJUAN_PERKENALAN = ["kerja_sama", "pendanaan", "pasokan", "riset", "lain"];
 export const JAWAB_VIA = ["telepon", "surel", "tatap_muka", "platform"];
 export const KUOTA_PERKENALAN_AKTIF = 3, KUOTA_PERKENALAN_BULAN = 5, MASA_PERKENALAN = 30 * 86400, SIMPAN_PERKENALAN = 365 * 86400;
+// Penanda baris yang ditolak otomatis karena sasaran opt-out: pemohon melihatnya sebagai "baru" dan menghitungnya aktif 30 hari (sama dengan yang lain).
+const ALASAN_OTOMATIS_PK = "otomatis: sasaran tidak tersedia";
 const PK_HIDUP = "('baru','ditinjau','menunggu_target','disetujui_target','diteruskan')";
 const SEKRETARIAT = ["pengurus", "admin", "super"];
 const KONTAK_PK = (s) => /[^\s@]+@[^\s@]+\.[^\s@]+/.test(s) || /\d{8,}/.test(s.replace(/(?<=\d)[\s.\-()+](?=\d)/g, ""));
@@ -4298,19 +4326,23 @@ export async function perkenalanBuat(env, akun, d, kini_ = kini()) {
       : await env.DB.prepare("SELECT akun_id FROM org_anggota WHERE organisasi_id = ? AND peran_org = 'pemilik' AND status = 'aktif' ORDER BY id LIMIT 1").bind(d.ref).first();
     const targetAkun = t?.akun_id ?? null;
     if (targetAkun === akun.id || (d.jenis === "organisasi" && (await orgBerhak(env, akun.id, d.ref)))) return { tolak: "tidak_tersedia" };
-    if (targetAkun != null && (await env.DB.prepare("SELECT terima FROM perkenalan_pilihan WHERE akun_id = ?").bind(targetAkun).first())?.terima === 0) return { tolak: "tidak_tersedia" };
+    // Kuota dihitung LEBIH DULU dan sama untuk semua sasaran; permintaan ke sasaran yang opt-out dicatat lalu ditolak otomatis (respons sama), jadi pilihan sasaran tidak dapat ditebak.
     const [a, b] = await env.DB.batch([
-      env.DB.prepare(`SELECT COUNT(*) AS n FROM perkenalan WHERE dari_akun = ? AND status IN ${PK_HIDUP}`).bind(akun.id),
+      env.DB.prepare(`SELECT COUNT(*) AS n FROM perkenalan WHERE dari_akun = ? AND (status IN ${PK_HIDUP} OR (status = 'ditolak' AND alasan = '${ALASAN_OTOMATIS_PK}' AND dibuat > ${kini_ - MASA_PERKENALAN}))`).bind(akun.id),
       env.DB.prepare("SELECT COUNT(*) AS n FROM perkenalan WHERE dari_akun = ? AND dibuat > ?").bind(akun.id, kini_ - 30 * 86400),
     ]);
     if (a.results[0].n >= KUOTA_PERKENALAN_AKTIF) return { tolak: "kuota_aktif" };
     if (b.results[0].n >= KUOTA_PERKENALAN_BULAN) return { tolak: "kuota_bulan" };
+    // satu permintaan hidup per pasangan: yang ditolak otomatis ikut menahan pasangan itu 30 hari (kembaran indeks unik; galat sama dengan permintaan ganda biasa)
+    if (await env.DB.prepare(`SELECT 1 AS x FROM perkenalan WHERE dari_akun = ? AND ke_jenis = ? AND ke_ref = ? AND status = 'ditolak' AND alasan = '${ALASAN_OTOMATIS_PK}' AND dibuat > ?`).bind(akun.id, d.jenis, d.ref, kini_ - MASA_PERKENALAN).first()) return { tolak: "tidak_tersedia" };
+    const optOut = targetAkun != null && (await env.DB.prepare("SELECT terima FROM perkenalan_pilihan WHERE akun_id = ?").bind(targetAkun).first())?.terima === 0;
     try {
       const [r] = await env.DB.batch([
         env.DB.prepare("INSERT INTO perkenalan (dari_akun, ke_jenis, ke_ref, ke_nama, tujuan, rujukan, pesan, target_akun, dibuat, diubah) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
           .bind(akun.id, d.jenis, d.ref, d.nama, d.tujuan, d.rujukan ?? null, d.pesan, targetAkun, kini_, kini_),
         env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) VALUES (?, ?, 'kirim', 'perkenalan', CAST(last_insert_rowid() AS TEXT), ?)")
           .bind(akun.id, akun.peran, JSON.stringify({ ringkas: `minta perkenalan ke ${d.jenis}, tujuan ${d.tujuan}` })),
+        ...(optOut ? [env.DB.prepare("UPDATE perkenalan SET status = 'ditolak', alasan = ?, diputus_oleh = ?, diputus_pada = ?, diubah = ? WHERE id = (SELECT MAX(id) FROM perkenalan WHERE dari_akun = ?) AND status = 'baru'").bind(ALASAN_OTOMATIS_PK, akun.id, kini_, kini_, akun.id)] : []),
       ]);
       return { id: r.meta.last_row_id };
     } catch (e) {
@@ -4326,8 +4358,9 @@ export async function perkenalanSaya(env, akun, kini_ = kini()) {
   gDaftar(akun, "perkenalan", "baca");
   return tanpaTabel(async () => {
     const [l, a, b] = await env.DB.batch([
-      env.DB.prepare("SELECT id, ke_jenis, ke_ref, ke_nama, tujuan, rujukan, pesan, status, CASE WHEN status = 'ditolak' THEN alasan END AS alasan, dibuat, diubah FROM perkenalan WHERE dari_akun = ? ORDER BY id DESC LIMIT 50").bind(akun.id),
-      env.DB.prepare(`SELECT COUNT(*) AS n FROM perkenalan WHERE dari_akun = ? AND status IN ${PK_HIDUP}`).bind(akun.id),
+      env.DB.prepare(`SELECT id, ke_jenis, ke_ref, ke_nama, tujuan, rujukan, pesan, CASE WHEN alasan = '${ALASAN_OTOMATIS_PK}' THEN 'baru' ELSE status END AS status,
+        CASE WHEN status = 'ditolak' AND alasan <> '${ALASAN_OTOMATIS_PK}' THEN alasan END AS alasan, dibuat, diubah FROM perkenalan WHERE dari_akun = ? ORDER BY id DESC LIMIT 50`).bind(akun.id),
+      env.DB.prepare(`SELECT COUNT(*) AS n FROM perkenalan WHERE dari_akun = ? AND (status IN ${PK_HIDUP} OR (status = 'ditolak' AND alasan = '${ALASAN_OTOMATIS_PK}' AND dibuat > ${kini_ - MASA_PERKENALAN}))`).bind(akun.id),
       env.DB.prepare("SELECT COUNT(*) AS n FROM perkenalan WHERE dari_akun = ? AND dibuat > ?").bind(akun.id, kini_ - 30 * 86400),
     ]);
     return { baris: l.results, kuota: { aktif: a.results[0].n, maks_aktif: KUOTA_PERKENALAN_AKTIF, bulan: b.results[0].n, maks_bulan: KUOTA_PERKENALAN_BULAN } };
@@ -4375,7 +4408,7 @@ export async function perkenalanTarik(env, akun, id) {
 
 // Opt-out: terima = false menolak semua perkenalan baru ke akun ini, berlaku seketika. Tanpa baris = bawaan menerima.
 export async function perkenalanPilihan(env, akun, terima) {
-  if (terima === undefined) gDaftar(akun, "perkenalan_pilihan", "baca"); else gerbangMasuk(akun); // sel AD, SA = B (KPV gelombang 4 s1); opt-out milik sendiri tetap boleh bagi semua yang masuk
+  if (terima === undefined) gDaftar(akun, "perkenalan_pilihan", "baca"); else gerbangMasuk(akun); // sel semua peran = T daftar (milik sendiri)
   return tanpaTabel(async () => {
     if (terima === undefined) return { terima: ((await env.DB.prepare("SELECT terima FROM perkenalan_pilihan WHERE akun_id = ?").bind(akun.id).first())?.terima ?? 1) === 1 };
     if (typeof terima !== "boolean") throw salah("pilihan tidak sah");
@@ -4403,8 +4436,9 @@ export async function perkenalanPutus(env, akun, id, aksi, d = {}) {
   gerbangAdm(akun, SEKRETARIAT);
   if (!RE_ID.test(String(id)) || !["tinjau", "tanya", "tolak", "teruskan", "selesai"].includes(aksi)) throw salah("aksi tidak sah");
   return tanpaTabel(async () => {
-    const p = await env.DB.prepare("SELECT id, status, target_akun FROM perkenalan WHERE id = ?").bind(Number(id)).first();
+    const p = await env.DB.prepare("SELECT id, status, target_akun, dari_akun FROM perkenalan WHERE id = ?").bind(Number(id)).first();
     if (!p) throw mk("tidak_ditemukan", 404, "perkenalan tidak ada");
+    if (p.dari_akun === akun.id || p.target_akun === akun.id) throw tolak("perkenalan: pemohon atau sasaran tidak memutus perkenalannya sendiri");
     let sql, bind;
     const dasar = "diputus_oleh = ?, diputus_pada = unixepoch(), diubah = unixepoch()";
     if (ALUR_PK[aksi]) { sql = `UPDATE perkenalan SET status = ?, ${dasar} WHERE id = ? AND status = ?`; bind = [ALUR_PK[aksi][1], akun.id, p.id, ALUR_PK[aksi][0]]; }
@@ -4507,7 +4541,8 @@ export async function statistikKeanggotaan(env, akun, { dari, sampai, prov = nul
     const aktifAwal = bulan.map((b, i) => { if (i > 0) cum += (mB[bulan[i - 1]] ?? 0) - ((mL[bulan[i - 1]] ?? 0)); return Math.max(0, cum); });
     const sBaru = tekanBaris(bulan.map((b) => ({ bulan: b, n: mB[b] ?? 0 })), K), sLepas = tekanBaris(bulan.map((b) => ({ bulan: b, n: mL[b] ?? 0 })), K);
     const bulanan = bulan.map((b, i) => {
-      const bb = sBaru.sel[i], ll = sLepas.sel[i], aw = tekanAngka(aktifAwal[i], K);
+      // aktif_awal[i] - aktif_awal[i-1] = baru[i-1] - lepas[i-1]: dua nilai berurutan akan membuka sel tertekan bulan sebelumnya. Tampil hanya bila baru dan lepas bulan sebelumnya sama-sama tampil.
+      const bb = sBaru.sel[i], ll = sLepas.sel[i], aw = i > 0 && (sBaru.sel[i - 1].tekan || sLepas.sel[i - 1].tekan) ? null : tekanAngka(aktifAwal[i], K);
       const lepasOk = !ll.tekan && aw !== null && aw > 0;
       return { bulan: b, baru: bb.n, tidak_diperpanjang: ll.n, aktif_awal: aw, tingkat_lepas: lepasOk ? Math.round((ll.n / aw) * 10000) / 10000 : null, tekan: !!(bb.tekan || ll.tekan) };
     });
@@ -4515,16 +4550,21 @@ export async function statistikKeanggotaan(env, akun, { dari, sampai, prov = nul
     const sProv = tekanBaris(sebaran.results.map((x) => ({ prov: x.prov, n: x.n })), K);
     const kv = konv.results[0], selKonv = kv.n >= K ? { lunas: tekanAngka(kv.lunas, K), dari: kv.n, persen: kv.lunas > 0 && kv.lunas < K ? null : Math.round((kv.lunas / kv.n) * 1000) / 10 } : null;
     const ld = lama.results.map((x) => x.d);
+    // Total hanya tampil bila TIDAK ada sel tertekan di dimensinya: total dikurangi sel tampil tidak boleh membuka (atau membatasi) sel tertekan.
+    const totalAman = (sb) => (sb.sel.some((x) => x.tekan) ? null : sb.total);
+    // jatuh tempo kumulatif (30, 60, 90): selisih dua nilai membuka jendela di antaranya; tampil hanya bila semua jendela sampai batas itu tidak kecil.
+    const jw = [k0.jt30 ?? 0, (k0.jt60 ?? 0) - (k0.jt30 ?? 0), (k0.jt90 ?? 0) - (k0.jt60 ?? 0)], jt = [];
+    jw.forEach((n, i) => { jt.push(jw.slice(0, i + 1).every((x) => x === 0 || x >= K) ? [k0.jt30, k0.jt60, k0.jt90][i] ?? 0 : null); });
     return {
       prov: lingkup, terkunci: wilayah, k: K, dibuat: nowSec, rentang: R, bulan,
       kartu: {
         aktif: tekanAngka(k0.aktif ?? 0, K), kedaluwarsa: tekanAngka(k0.kedaluwarsa ?? 0, K),
-        jatuh_tempo: { "30": tekanAngka(k0.jt30 ?? 0, K), "60": tekanAngka(k0.jt60 ?? 0, K), "90": tekanAngka(k0.jt90 ?? 0, K) },
+        jatuh_tempo: { "30": jt[0], "60": jt[1], "90": jt[2] },
         konversi_30h: selKonv, lama_keputusan_hari: ld.length >= K ? Math.round((median(ld) / 86400) * 10) / 10 : null,
       },
-      bulanan, totals: { baru: sBaru.total, tidak_diperpanjang: sLepas.total },
-      kohort: sKoh.sel.map(({ tahun, n, aktif, tekan }) => ({ tahun, n, aktif: tekan ? null : tekanAngka(aktif, K), tekan })), kohort_total: sKoh.total,
-      provinsi: sProv.sel.map(({ prov: p, n, tekan }) => ({ prov: p, n, tekan })), provinsi_total: sProv.total,
+      bulanan, totals: { baru: totalAman(sBaru), tidak_diperpanjang: totalAman(sLepas) },
+      kohort: sKoh.sel.map(({ tahun, n, aktif, tekan }) => ({ tahun, n, aktif: tekan ? null : tekanAngka(aktif, K), tekan })), kohort_total: totalAman(sKoh),
+      provinsi: sProv.sel.map(({ prov: p, n, tekan }) => ({ prov: p, n, tekan })), provinsi_total: totalAman(sProv),
     };
   });
 }
@@ -4611,7 +4651,7 @@ export async function konsTenggatIcs(env) {
 export const STATUS_SIKAP = ["draf", "berlaku", "diganti", "dicabut"];
 const STAF_SIKAP = ["pengurus", "admin", "super"];
 const RE_ISU = /^[a-z0-9_-]{1,60}$/, RE_REF_SIKAP = /^sk-\d{1,20}$/, RE_REF_NASKAH = /^nk-\d{1,20}$/;
-const SIKAP_PILIH = `s.ref, s.isu, s.judul, s.pernyataan, s.berlaku_dari, s.tinjau_ulang, s.status, s.regulasi_ref, s.konsultasi_id, s.disetujui_pada, s.dibuat,
+const SIKAP_PILIH = `s.ref, s.isu, s.judul, s.pernyataan, s.berlaku_dari, s.tinjau_ulang, s.status, s.regulasi_ref, s.konsultasi_id, s.disetujui_pada, s.dibuat, s.diubah,
   CASE WHEN s.status = 'dicabut' THEN s.alasan_cabut END AS alasan_cabut, n.ref AS naskah_ref, n.judul AS naskah_judul, n.jenis AS naskah_jenis, (n.status = 'disahkan') AS naskah_sah, g.ref AS menggantikan_ref`;
 const SIKAP_DARI = "FROM sikap_meti s JOIN naskah n ON n.id = s.naskah_id LEFT JOIN sikap_meti g ON g.id = s.menggantikan";
 const bentukSikap = (x) => ({ ...x, naskah_sah: !!x.naskah_sah });
@@ -4637,10 +4677,10 @@ export async function sikapBaca(env, akun, ref, { riwayat = false } = {}) {
     const s = await env.DB.prepare(`SELECT ${SIKAP_PILIH}, s.id ${SIKAP_DARI} WHERE s.ref = ?`).bind(ref).first();
     if (!s || (!staf && (s.status === "draf" || !s.naskah_sah || (s.status === "dicabut" && !riwayat)))) return null;
     const [mundur, maju] = await env.DB.batch([
-      env.DB.prepare("WITH RECURSIVE r(id, d) AS (SELECT menggantikan, 1 FROM sikap_meti WHERE id = ? AND menggantikan IS NOT NULL UNION ALL SELECT s.menggantikan, r.d + 1 FROM sikap_meti s JOIN r ON s.id = r.id WHERE s.menggantikan IS NOT NULL AND r.d < 20) SELECT s.ref, s.judul, s.status, s.berlaku_dari FROM sikap_meti s JOIN r ON s.id = r.id").bind(s.id),
-      env.DB.prepare("WITH RECURSIVE r(id, d) AS (SELECT id, 1 FROM sikap_meti WHERE menggantikan = ? UNION ALL SELECT s.id, r.d + 1 FROM sikap_meti s JOIN r ON s.menggantikan = r.id WHERE r.d < 20) SELECT s.ref, s.judul, s.status, s.berlaku_dari FROM sikap_meti s JOIN r ON s.id = r.id").bind(s.id),
+      env.DB.prepare("WITH RECURSIVE r(id, d) AS (SELECT menggantikan, 1 FROM sikap_meti WHERE id = ? AND menggantikan IS NOT NULL UNION ALL SELECT s.menggantikan, r.d + 1 FROM sikap_meti s JOIN r ON s.id = r.id WHERE s.menggantikan IS NOT NULL AND r.d < 20) SELECT s.ref, s.judul, s.status, s.berlaku_dari FROM sikap_meti s JOIN r ON s.id = r.id JOIN naskah n ON n.id = s.naskah_id WHERE ? = 1 OR (s.status <> 'draf' AND n.status = 'disahkan' AND (s.status <> 'dicabut' OR ? = 1))").bind(s.id, staf ? 1 : 0, riwayat ? 1 : 0),
+      env.DB.prepare("WITH RECURSIVE r(id, d) AS (SELECT id, 1 FROM sikap_meti WHERE menggantikan = ? UNION ALL SELECT s.id, r.d + 1 FROM sikap_meti s JOIN r ON s.menggantikan = r.id WHERE r.d < 20) SELECT s.ref, s.judul, s.status, s.berlaku_dari FROM sikap_meti s JOIN r ON s.id = r.id JOIN naskah n ON n.id = s.naskah_id WHERE ? = 1 OR (s.status <> 'draf' AND n.status = 'disahkan' AND (s.status <> 'dicabut' OR ? = 1))").bind(s.id, staf ? 1 : 0, riwayat ? 1 : 0),
     ]);
-    const lihat = (v) => staf || v.status !== "draf";
+    const lihat = () => true; // penyaringan non-staf ada di kueri rekursif (draf, naskah tak sah, dicabut tanpa riwayat tidak pernah keluar)
     const versi = [...mundur.results, { ref: s.ref, judul: s.judul, status: s.status, berlaku_dari: s.berlaku_dari, ini: true }, ...maju.results].filter(lihat).sort((a, b) => (a.berlaku_dari < b.berlaku_dari ? -1 : a.berlaku_dari > b.berlaku_dari ? 1 : 0));
     const { id, ...tanpaId } = s; void id;
     return { ...bentukSikap(tanpaId), versi };
@@ -4674,27 +4714,32 @@ export async function sikapSimpan(env, akun, d, ref = null) {
         return { ref: baru };
       }
       const [u] = await env.DB.batch([
-        env.DB.prepare("UPDATE sikap_meti SET isu = ?, judul = ?, pernyataan = ?, naskah_id = ?, regulasi_ref = ?, konsultasi_id = ?, berlaku_dari = ?, tinjau_ulang = ?, menggantikan = ?, diubah = unixepoch() WHERE ref = ? AND status = 'draf'")
+        env.DB.prepare("UPDATE sikap_meti SET isu = ?, judul = ?, pernyataan = ?, naskah_id = ?, regulasi_ref = ?, konsultasi_id = ?, berlaku_dari = ?, tinjau_ulang = ?, menggantikan = ?, diubah = MAX(unixepoch(), COALESCE(diubah, 0) + 1) WHERE ref = ? AND status = 'draf'")
           .bind(d.isu, d.judul, d.pernyataan, nk.id, d.regulasi_ref ?? null, d.konsultasi_id ?? null, d.berlaku_dari, d.tinjau_ulang ?? null, gt?.id ?? null, ref),
         jejakOrgA(env, akun, "ubah", "sikap_meti", ref, "ubah draf sikap"),
+        // penyunting tercatat (0051): ia tidak boleh mengesahkan draf ini; changes() > 0 = jejak di atas terisi = UPDATE benar mengubah baris
+        env.DB.prepare("INSERT OR IGNORE INTO sikap_penyunting (sikap_id, oleh) SELECT id, ? FROM sikap_meti WHERE ref = ? AND changes() > 0").bind(akun.id, ref),
       ]);
       return u.meta.changes ? { ref } : null; // null = bukan draf atau tidak ada
     } catch (e) { throw terjemah(e); }
   });
 }
 
-// pengurus atau super yang BUKAN pembuat (cek awal untuk galat jelas; trigger tetap penjaga akhir). { ubah } 0 = bukan draf.
-export async function sikapSetujui(env, akun, ref) {
+// pengurus atau super yang BUKAN pembuat dan BUKAN penyunting draf itu (trigger 0051 penjaga akhir). `diubah` = stempel draf yang dilihat pengesah (null bila belum pernah disunting);
+// bila draf disunting sesudahnya, stempel berbeda = { ubah: 0, basi: true } (rute 409) dan pengesah harus membaca ulang. { ubah } 0 = bukan draf.
+export async function sikapSetujui(env, akun, ref, diubah) {
   gDaftar(akun, "sikap_meti", "baca");
   gerbangAdm(akun, ["pengurus", "super"]);
   if (!RE_REF_SIKAP.test(String(ref))) throw salah("ref tidak sah");
+  if (diubah !== null && !Number.isInteger(diubah)) throw salah("stempel diubah wajib (angka atau null)");
   return tanpaTabel(async () => {
-    const s = await env.DB.prepare("SELECT oleh, status FROM sikap_meti WHERE ref = ?").bind(ref).first();
+    const s = await env.DB.prepare("SELECT s.id, s.oleh, s.status, s.diubah, EXISTS (SELECT 1 FROM sikap_penyunting x WHERE x.sikap_id = s.id AND x.oleh = ?) AS penyunting FROM sikap_meti s WHERE s.ref = ?").bind(akun.id, ref).first();
     if (!s) throw mk("tidak_ditemukan", 404, "sikap tidak ada");
-    if (s.oleh === akun.id) throw tolak("sikap: pengesah tidak boleh pembuatnya");
+    if (s.oleh === akun.id || s.penyunting) throw tolak("sikap: pengesah tidak boleh pembuat atau penyunting sikap itu");
+    if ((s.diubah ?? null) !== diubah) return { ubah: 0, basi: true };
     try {
       const [u] = await env.DB.batch([
-        env.DB.prepare("UPDATE sikap_meti SET status = 'berlaku', disetujui_oleh = ?, disetujui_pada = unixepoch(), diubah = unixepoch() WHERE ref = ? AND status = 'draf'").bind(akun.id, ref),
+        env.DB.prepare("UPDATE sikap_meti SET status = 'berlaku', disetujui_oleh = ?, disetujui_pada = unixepoch(), diubah = unixepoch() WHERE ref = ? AND status = 'draf' AND diubah IS ?").bind(akun.id, ref, diubah),
         jejakOrgA(env, akun, "tinjau", "sikap_meti", ref, "setujui sikap"),
       ]);
       return { ubah: u.meta.changes ? 1 : 0 };
@@ -4717,5 +4762,269 @@ export async function sikapCabut(env, akun, ref, alasan) {
       ]);
       return { ubah: u.meta.changes ? 1 : 0 };
     } catch (e) { throw terjemah(e); }
+  });
+}
+
+/* ========================= Gelombang 5, fitur 80 (migrasi 0048): Klub Pembeli Hijau ========================= */
+// Keanggotaan per ORGANISASI; yang mendaftar harus punya hak organisasi (orgBerhak: pemilik atau pengelola). Tanpa transaksi, harga, atau kontrak.
+// Agregat dihitung di SINI dengan supresi (public/inti/anon.js, K_ANON_KLUB = 3): sel (provinsi, tahun mulai) dengan 0 < pembeli < 3 tidak diberi angka, komplementer, total disembunyikan bila tak aman.
+// Nama organisasi hanya keluar bila baris klub aktifnya tampil_nama = 1. Versi syarat 0 = draf (Q-04).
+export const SYARAT_KLUB_VERSI = 0;
+const KLUB_ADM = ["admin", "super"];
+const KLUB_PEMBELI_SQL = `SELECT p.id, p.prov, p.tahun_mulai, p.mwh_tahun, MIN(k.organisasi_id) AS org
+  FROM permintaan_hijau p
+  JOIN (SELECT akun_id, organisasi_id FROM org_anggota WHERE status = 'aktif' UNION SELECT akun_id, organisasi_id FROM klub_anggota WHERE status = 'aktif') m ON m.akun_id = p.akun_id
+  JOIN klub_anggota k ON k.organisasi_id = m.organisasi_id AND k.status = 'aktif'
+  WHERE p.status = 'disetujui' GROUP BY p.id`;
+
+// Daftar gabung: d = { tampilNama: boolean, setuju: true }. Hasil { id } | { tanpaHak: true } | { sudah: true } (sudah menunggu atau aktif).
+export async function klubGabung(env, akun, oid, d) {
+  gDaftar(akun, "klub_anggota", "tambah");
+  sahOid(oid);
+  if (d?.setuju !== true || typeof d.tampilNama !== "boolean") throw salah("persetujuan syarat wajib");
+  return tanpaTabel(async () => {
+    if (!(await orgBerhak(env, akun.id, oid))) return { tanpaHak: true };
+    try {
+      const [r] = await env.DB.batch([
+        env.DB.prepare("INSERT INTO klub_anggota (organisasi_id, akun_id, tampil_nama, syarat_versi) VALUES (?, ?, ?, ?)").bind(oid, akun.id, d.tampilNama ? 1 : 0, SYARAT_KLUB_VERSI),
+        jejakOrgA(env, akun, "gabung", "klub_anggota", oid, "gabung klub (menunggu)"),
+      ]);
+      return { id: r.meta.last_row_id };
+    } catch (e) {
+      if (/UNIQUE/i.test(String(e?.message ?? e) + String(e?.cause?.message ?? ""))) return { sudah: true };
+      throw terjemah(e);
+    }
+  });
+}
+
+// Keluar kapan saja (menunggu atau aktif). Hanya pemilik atau pengelola organisasi itu. { ubah } 0 = tidak ada baris hidup.
+export async function klubKeluar(env, akun, oid) {
+  gDaftar(akun, "klub_anggota", "tambah");
+  sahOid(oid);
+  return tanpaTabel(async () => {
+    if (!(await orgBerhak(env, akun.id, oid))) return { tanpaHak: true };
+    const [r] = await env.DB.batch([
+      env.DB.prepare("UPDATE klub_anggota SET status = 'keluar' WHERE organisasi_id = ? AND status IN ('menunggu','aktif')").bind(oid),
+      jejakOrgA(env, akun, "cabut", "klub_anggota", oid, "keluar klub"),
+    ]);
+    return { ubah: r.meta.changes };
+  });
+}
+
+// Status klub untuk organisasi yang bisa diurus akun ini: baris terakhir tiap organisasi. Tanpa akun_id.
+export async function klubSaya(env, akun) {
+  gDaftar(akun, "klub_anggota", "baca");
+  return tanpaTabel(async () => {
+    const baris = (await env.DB.prepare(`SELECT k.organisasi_id, k.status, k.tampil_nama, k.syarat_versi, k.alasan, k.dibuat FROM klub_anggota k
+      WHERE k.organisasi_id IN (SELECT organisasi_id FROM (${ORG_HAK_SQL})) AND k.id = (SELECT MAX(id) FROM klub_anggota x WHERE x.organisasi_id = k.organisasi_id) ORDER BY k.organisasi_id LIMIT 50`).bind(akun.id, akun.id).all()).results;
+    const orgs = (await env.DB.prepare(`SELECT organisasi_id FROM (${ORG_HAK_SQL}) ORDER BY organisasi_id LIMIT 50`).bind(akun.id, akun.id).all()).results.map((x) => x.organisasi_id);
+    return { syarat_versi: SYARAT_KLUB_VERSI, organisasi: orgs, baris: baris.map((b) => ({ ...b, tampil_nama: !!b.tampil_nama, alasan: b.status === "ditolak" ? b.alasan : null })) };
+  });
+}
+
+// Agregat bagi anggota klub aktif (organisasi yang bisa diurus akun ini punya baris aktif) dan admin, super. Selain itu 403.
+// Sel = (prov, tahun_mulai) dari permintaan_hijau disetujui milik anggota organisasi klub aktif; pembeli = organisasi unik (satu permintaan dihitung ke satu organisasi).
+export async function klubAgregat(env, akun) {
+  gDaftar(akun, "klub_agregat", "baca");
+  return tanpaTabel(async () => {
+    if (!KLUB_ADM.includes(akun.peran)) {
+      const ok = await env.DB.prepare(`SELECT 1 AS x FROM klub_anggota WHERE status = 'aktif' AND organisasi_id IN (SELECT organisasi_id FROM (${ORG_HAK_SQL})) LIMIT 1`).bind(akun.id, akun.id).first();
+      if (!ok) throw tolak("klub: bukan anggota klub aktif");
+    }
+    const [sel, nama, cacah, tot] = await env.DB.batch([
+      env.DB.prepare(`SELECT prov, tahun_mulai, COUNT(DISTINCT org) AS n, SUM(mwh_tahun) AS mwh FROM (${KLUB_PEMBELI_SQL}) GROUP BY prov, tahun_mulai ORDER BY prov, tahun_mulai LIMIT 500`),
+      env.DB.prepare("SELECT organisasi_id FROM klub_anggota WHERE status = 'aktif' AND tampil_nama = 1 ORDER BY organisasi_id LIMIT 500"),
+      env.DB.prepare("SELECT COUNT(*) AS n FROM klub_anggota WHERE status = 'aktif'"),
+      env.DB.prepare(`SELECT COUNT(DISTINCT org) AS n FROM (${KLUB_PEMBELI_SQL})`),
+    ]);
+    const n = sel.results.map((x) => x.n), mwh = sel.results.map((x) => x.mwh);
+    const h = tekan(n, mwh, K_ANON_KLUB);
+    return {
+      k: K_ANON_KLUB, anggota_klub: tekanAngka(cacah.results[0].n, K_ANON_KLUB),
+      sel: sel.results.map((x, i) => (h.sel[i].tampil ? { prov: x.prov, tahun_mulai: x.tahun_mulai, pembeli: x.n, mwh_tahun: x.mwh, tekan: false } : { prov: x.prov, tahun_mulai: x.tahun_mulai, pembeli: null, mwh_tahun: null, tekan: true })),
+      // total (pembeli unik lintas sel dan MWh) hanya bila supresi sel aman; selain itu disembunyikan supaya selisih tidak membuka sel.
+      total: h.totalTampil ? { pembeli: tot.results[0].n, mwh_tahun: h.total } : null,
+      anggota: nama.results.map((x) => x.organisasi_id),
+    };
+  });
+}
+
+export async function klubAntrean(env, akun, status = "menunggu") {
+  gDaftar(akun, "klub_anggota", "ubah");
+  if (!["menunggu", "aktif", "ditolak", "keluar"].includes(status)) throw salah("status tidak sah");
+  return tanpaTabel(async () => (await env.DB.prepare(
+    `SELECT k.id, k.organisasi_id, a.nama AS pendaftar, k.status, k.tampil_nama, k.syarat_versi, k.alasan, k.dibuat, k.diputus_pada
+     FROM klub_anggota k JOIN akun a ON a.id = k.akun_id WHERE k.status = ? ORDER BY k.id DESC LIMIT 200`).bind(status).all()).results.map((x) => ({ ...x, tampil_nama: !!x.tampil_nama })));
+}
+
+// aksi: setujui (menunggu -> aktif) | tolak (menunggu -> ditolak, alasan wajib) | cabut (aktif -> keluar, alasan opsional). { ubah } 0 = status tidak cocok (rute 409).
+export async function klubPutus(env, akun, id, aksi, d = {}) {
+  gDaftar(akun, "klub_anggota", "ubah");
+  if (!RE_ID.test(String(id)) || !["setujui", "tolak", "cabut"].includes(aksi)) throw salah("aksi tidak sah");
+  const alasan = typeof d.alasan === "string" && d.alasan.trim() ? d.alasan.trim() : null;
+  if (alasan !== null && (alasan.length < 3 || alasan.length > 500)) throw salah("alasan 3 sampai 500 karakter");
+  if (aksi === "tolak" && alasan === null) throw salah("alasan wajib");
+  const dasar = "diputus_oleh = ?, diputus_pada = unixepoch()";
+  const [sql, bind] = aksi === "setujui" ? [`UPDATE klub_anggota SET status = 'aktif', ${dasar} WHERE id = ? AND status = 'menunggu'`, [akun.id, Number(id)]]
+    : aksi === "tolak" ? [`UPDATE klub_anggota SET status = 'ditolak', alasan = ?, ${dasar} WHERE id = ? AND status = 'menunggu'`, [alasan, akun.id, Number(id)]]
+    : [`UPDATE klub_anggota SET status = 'keluar', alasan = ?, ${dasar} WHERE id = ? AND status = 'aktif'`, [alasan, akun.id, Number(id)]];
+  return tanpaTabel(async () => {
+    try {
+      const [r] = await env.DB.batch([env.DB.prepare(sql).bind(...bind), jejakOrgA(env, akun, aksi === "cabut" ? "cabut" : "tinjau", "klub_anggota", id, `klub ${aksi}`)]);
+      return { ubah: r.meta.changes };
+    } catch (e) { throw terjemah(e); }
+  });
+}
+
+/* ========================= Gelombang 5, fitur 91: beranda per peran (tanpa tabel baru) ========================= */
+// Satu respons ringkas per peran. SERVER memutuskan kunci mana yang ada: peran lain tidak pernah menerima hitungan yang bukan haknya (anggota tidak melihat antrean admin).
+// Hanya COUNT dan baris kecil yang sudah ada penghitungnya; tanpa pemindaian tabel besar. Modul tanpa data tidak disertakan oleh layar (kunci tetap ada = peran berhak).
+// Kunci per peran (BERANDA_KUNCI) dijaga uji tests/e2e/beranda-saya.test.mjs.
+export const BERANDA_KUNCI = {
+  anggota: ["peran", "kta", "tenggat", "perkenalan_masuk", "org"],
+  kurator: ["peran", "kta", "tenggat", "perkenalan_masuk", "org", "antrean"],
+  pengurus: ["peran", "kta", "tenggat", "perkenalan_masuk", "org", "antrean", "statistik"],
+  wilayah: ["peran", "kta", "tenggat", "perkenalan_masuk", "org", "antrean", "statistik"],
+  admin: ["peran", "kta", "tenggat", "perkenalan_masuk", "org", "antrean", "statistik"],
+  super: ["peran", "kta", "tenggat", "perkenalan_masuk", "org", "antrean", "statistik"],
+};
+const hn = (env, sql, ...b) => hitungSatu(env, sql, ...b);
+
+export async function berandaSaya(env, akun, kini_ = Date.now()) {
+  gerbangMasuk(akun);
+  const peran = akun.peran, o = { peran };
+  const hari = wibTgl(kini_), h14 = wibTgl(kini_ + 14 * 86400e3);
+  const prov = peran === "wilayah" ? akun.cakupan_prov ?? null : null;
+  const [kta, tenggat, masuk, org, antrean, aktif] = await Promise.all([
+    tanpaTabel(async () => (await env.DB.prepare("SELECT jenis, status, berlaku_sampai FROM kta WHERE akun_id = ? ORDER BY id DESC LIMIT 1").bind(akun.id).first()) ?? null, true),
+    konsTenggatDaftar(env, akun, { dari: hari, sampai: h14 }, kini_).then((r) => r ?? []),
+    tanpaTabel(() => hn(env, "SELECT COUNT(*) AS n FROM perkenalan WHERE target_akun = ? AND status = 'menunggu_target'", akun.id), true).then((n) => n ?? 0),
+    tanpaTabel(async () => (await env.DB.prepare("SELECT organisasi_id, peran_org, status FROM org_anggota WHERE akun_id = ? AND status IN ('aktif','tertahan') ORDER BY organisasi_id LIMIT 10").bind(akun.id).all()).results, true).then((r) => r ?? []),
+    antreanBeranda(env, akun, prov),
+    ["pengurus", "wilayah", "admin", "super"].includes(peran)
+      ? tanpaTabel(() => hn(env, "SELECT COUNT(*) AS n FROM kta k LEFT JOIN profil p ON p.akun_id = k.akun_id WHERE k.status = 'aktif' AND (k.berlaku_sampai IS NULL OR k.berlaku_sampai >= ?) AND (? IS NULL OR p.kode_prov = ?)", hari, prov, prov), true)
+      : null,
+  ]);
+  o.kta = kta;
+  o.tenggat = tenggat.slice(0, 3).map(({ id, judul, tenggat: t, sisa, kelas }) => ({ id, judul, tenggat: t, sisa, kelas }));
+  o.perkenalan_masuk = masuk;
+  o.org = org;
+  if (antrean) o.antrean = antrean;
+  // statistik ringkas = satu angka (aktif) dengan supresi sel kecil; rinciannya hanya lewat /api/admin/keanggotaan/statistik
+  if (peran !== "anggota" && peran !== "kurator") o.statistik = { aktif: aktif === null || (peran === "wilayah" && !prov) ? null : tekanAngka(aktif, K_ANON_STAT) };
+  return o;
+}
+
+// Antrean menurut peran: kurator hanya koreksi; pengurus pendaftaran, perkenalan, naskah menunggu; wilayah ajuan provinsinya; admin dan super semuanya.
+async function antreanBeranda(env, akun, prov) {
+  const peran = akun.peran;
+  if (peran === "anggota") return null;
+  const q = {
+    koreksi: () => hn(env, "SELECT COUNT(*) AS n FROM koreksi_usul WHERE status = 'baru'"),
+    pendaftar: () => hn(env, "SELECT COUNT(*) AS n FROM pendaftaran WHERE status = 'menunggu'"),
+    perkenalan: () => hn(env, "SELECT COUNT(*) AS n FROM perkenalan WHERE status IN ('baru','ditinjau','disetujui_target','diteruskan')"),
+    naskah: () => hn(env, "SELECT COUNT(*) AS n FROM naskah WHERE status = 'menunggu'"),
+    ajuan_wilayah: () => (prov ? hn(env, "SELECT COUNT(*) AS n FROM wilayah_ajuan WHERE status = 'baru' AND kode_prov = ?", prov) : 0),
+    klub: () => hn(env, "SELECT COUNT(*) AS n FROM klub_anggota WHERE status = 'menunggu'"),
+    portal: () => hn(env, "SELECT (SELECT COUNT(*) FROM org_klaim WHERE status = 'baru') + (SELECT COUNT(*) FROM org_ajuan WHERE status = 'baru') AS n"),
+  };
+  const pilih = { kurator: ["koreksi"], pengurus: ["pendaftar", "perkenalan", "naskah"], wilayah: ["ajuan_wilayah"], admin: ["koreksi", "pendaftar", "perkenalan", "naskah", "klub", "portal"], super: ["koreksi", "pendaftar", "perkenalan", "naskah", "klub", "portal"] }[peran] ?? [];
+  const hasil = await Promise.all(pilih.map((k) => tanpaTabel(q[k], true).then((n) => [k, n ?? 0])));
+  return Object.fromEntries(hasil);
+}
+
+/* ========================= Gelombang 5, fitur 94 (tur) dan 100 (apa yang baru), migrasi 0049 ========================= */
+// Tur dan penanda "sudah dilihat" adalah preferensi pribadi (pola ikuti): milik sendiri, tanpa jejak. Catatan rilis ditulis admin atau super; draf tidak terlihat selain mereka.
+// tautan hanya jalur dalam situs (SQL 0049 menjaga; fungsi ini menolak lebih dulu supaya galatnya 422, bukan 500).
+export const JENIS_RILIS = ["fitur", "data", "dokumen"];
+const RE_TAUTAN = /^\/[a-z0-9/_#?=&.-]{1,198}$/, RE_TUR = /^[a-z0-9_-]{1,30}$/;
+const RILIS_ADM = ["admin", "super"];
+
+// Jalur tur yang boleh diikuti akun ini: dasar (semua), organisasi (pemilik atau pengelola organisasi), pengurus, admin (admin dan super).
+export async function turJalur(env, akun) {
+  gerbangMasuk(akun);
+  const j = ["dasar"];
+  if ((await orgKlaimSetuju(env, akun))?.length) j.push("organisasi");
+  if (akun.peran === "pengurus") j.push("pengurus");
+  if (RILIS_ADM.includes(akun.peran)) j.push("admin");
+  return j;
+}
+
+// Hasil tur akun ini: { tur: { versi, hasil } }. Versi terbaru dari berkas teks ditentukan rute; selesai bila versi tersimpan >= versi terbaru.
+export async function turAmbil(env, akun) {
+  gDaftar(akun, "tur_selesai", "baca");
+  return tanpaTabel(async () => Object.fromEntries((await env.DB.prepare("SELECT tur, versi, hasil FROM tur_selesai WHERE akun_id = ?").bind(akun.id).all()).results.map((x) => [x.tur, { versi: x.versi, hasil: x.hasil }])), true).then((r) => r ?? {});
+}
+
+// UPSERT satu baris milik sendiri; versi lebih rendah tidak menimpa yang lebih tinggi. Hasil { ok } | { tolak: "bukan_jalur" }.
+export async function turSelesai(env, akun, tur, versi, hasil) {
+  gDaftar(akun, "tur_selesai", "tambah");
+  if (!RE_TUR.test(String(tur)) || !Number.isInteger(versi) || versi < 1 || versi > 1000 || !["selesai", "lewati"].includes(hasil)) throw salah("tur tidak sah");
+  if (!(await turJalur(env, akun)).includes(tur)) return { tolak: "bukan_jalur" };
+  return tanpaTabel(async () => {
+    await env.DB.prepare("INSERT INTO tur_selesai (akun_id, tur, versi, hasil) VALUES (?, ?, ?, ?) ON CONFLICT (akun_id, tur) DO UPDATE SET versi = excluded.versi, hasil = excluded.hasil, waktu = unixepoch() WHERE excluded.versi >= tur_selesai.versi")
+      .bind(akun.id, tur, versi, hasil).run();
+    return { ok: true };
+  });
+}
+
+// Catatan rilis. Non-admin: hanya terbit; admin dan super: juga draf bila status diminta ('draf' | 'semua'). { baris, jumlah_baru } (jumlah_baru = terbit sesudah baru_lihat, maks 99).
+export async function rilisDaftar(env, akun, { status = null, sejak = null } = {}) {
+  gDaftar(akun, "rilis_catatan", "baca");
+  if (status !== null && !["terbit", "draf", "semua"].includes(status)) throw salah("status tidak sah");
+  if (sejak !== null && !(Number.isInteger(sejak) && sejak >= 0)) throw salah("sejak tidak sah");
+  const adm = RILIS_ADM.includes(akun.peran);
+  const st = adm && status === "draf" ? ["draf"] : adm && status === "semua" ? ["draf", "terbit"] : ["terbit"];
+  return tanpaTabel(async () => {
+    const lihat = (await env.DB.prepare("SELECT waktu FROM baru_lihat WHERE akun_id = ?").bind(akun.id).first())?.waktu ?? 0;
+    const baris = (await env.DB.prepare(`SELECT id, jenis, judul, isi, tautan, judul_en, isi_en, status, terbit_pada, dibuat FROM rilis_catatan WHERE status IN (${st.map(() => "?").join(",")}) AND COALESCE(terbit_pada, dibuat) > ? ORDER BY COALESCE(terbit_pada, dibuat) DESC, id DESC LIMIT 100`).bind(...st, sejak ?? 0).all()).results;
+    const baru = (await env.DB.prepare("SELECT COUNT(*) AS n FROM rilis_catatan WHERE status = 'terbit' AND terbit_pada > ?").bind(lihat).first()).n;
+    return { baris: baris.map((b) => ({ ...b, baru: b.status === "terbit" && b.terbit_pada > lihat })), jumlah_baru: Math.min(baru, 99) };
+  });
+}
+
+// Menandai /baru sudah dilihat (milik sendiri).
+export async function baruLihat(env, akun, kini_ = kini()) {
+  gDaftar(akun, "baru_lihat", "tambah");
+  return tanpaTabel(async () => { await env.DB.prepare("INSERT INTO baru_lihat (akun_id, waktu) VALUES (?, ?) ON CONFLICT (akun_id) DO UPDATE SET waktu = excluded.waktu").bind(akun.id, kini_).run(); return { ok: true }; });
+}
+
+// d (sudah divalidasi rute): { jenis, judul, isi, tautan?, judul_en?, isi_en?, terbit: boolean }. id null = baru. admin atau super. Terbit pertama kali mengisi terbit_pada.
+export async function rilisSimpan(env, akun, d, id = null) {
+  gDaftar(akun, "rilis_catatan", id === null ? "tambah" : "ubah");
+  if (!JENIS_RILIS.includes(d?.jenis) || typeof d.judul !== "string" || d.judul.length < 3 || d.judul.length > 120 || typeof d.isi !== "string" || d.isi.length < 1 || d.isi.length > 600) throw salah("catatan tidak sah");
+  if (d.tautan != null && (typeof d.tautan !== "string" || !RE_TAUTAN.test(d.tautan) || d.tautan.startsWith("//"))) throw salah("tautan hanya jalur dalam situs");
+  if ((d.judul_en == null) !== (d.isi_en == null) || (d.judul_en != null && (d.judul_en.length < 3 || d.judul_en.length > 120 || d.isi_en.length < 1 || d.isi_en.length > 600))) throw salah("judul_en dan isi_en berpasangan");
+  if (id !== null && !RE_ID.test(String(id))) throw salah("id tidak sah");
+  const st = d.terbit === true ? "terbit" : "draf";
+  return tanpaTabel(async () => {
+    try {
+      if (id === null) {
+        const [r] = await env.DB.batch([
+          env.DB.prepare("INSERT INTO rilis_catatan (jenis, judul, isi, tautan, judul_en, isi_en, status, oleh, terbit_pada) VALUES (?, ?, ?, ?, ?, ?, ?, ?, CASE WHEN ? = 'terbit' THEN unixepoch() END)")
+            .bind(d.jenis, d.judul, d.isi, d.tautan ?? null, d.judul_en ?? null, d.isi_en ?? null, st, akun.id, st),
+          env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) VALUES (?, ?, 'tambah', 'rilis_catatan', CAST(last_insert_rowid() AS TEXT), ?)").bind(akun.id, akun.peran, JSON.stringify({ ringkas: `catatan rilis ${st}` })),
+        ]);
+        return { id: r.meta.last_row_id };
+      }
+      const [u] = await env.DB.batch([
+        env.DB.prepare("UPDATE rilis_catatan SET jenis = ?, judul = ?, isi = ?, tautan = ?, judul_en = ?, isi_en = ?, status = ?, terbit_pada = CASE WHEN ? = 'terbit' THEN COALESCE(terbit_pada, unixepoch()) ELSE terbit_pada END WHERE id = ?")
+          .bind(d.jenis, d.judul, d.isi, d.tautan ?? null, d.judul_en ?? null, d.isi_en ?? null, st, st, Number(id)),
+        jejakOrgA(env, akun, "ubah", "rilis_catatan", id, `catatan rilis ${st}`),
+      ]);
+      return u.meta.changes ? { id: Number(id) } : null;
+    } catch (e) { throw terjemah(e); }
+  });
+}
+
+export async function rilisHapus(env, akun, id) {
+  gDaftar(akun, "rilis_catatan", "hapus");
+  if (!RE_ID.test(String(id))) throw salah("id tidak sah");
+  return tanpaTabel(async () => {
+    const [u] = await env.DB.batch([
+      env.DB.prepare("DELETE FROM rilis_catatan WHERE id = ?").bind(Number(id)),
+      jejakOrgA(env, akun, "hapus", "rilis_catatan", id, "hapus catatan rilis"),
+    ]);
+    return { ubah: u.meta.changes };
   });
 }

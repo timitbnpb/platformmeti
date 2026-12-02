@@ -22,22 +22,22 @@ async function masuk(req, env) {
   const surel = typeof b.surel === "string" ? b.surel.trim().toLowerCase() : "";
   if (!teks(surel, 5, 120) || !RE_EMAIL.test(surel) || !teks(b.sandi, 1, 128)) throw new Galat("masukan_salah");
   const ip = await ipHash(env, req);
-  // Laju surel dihitung hanya untuk percobaan GAGAL: di sini cuma dibaca; login benar tidak menaikkannya.
+  // Laju surel dinaikkan atomik SEBELUM PBKDF2 (percobaan paralel tak lolos batas); login benar mengembalikannya satu.
   const kunciSurel = `masuk-surel:${(await sha(surel)).slice(0, 32)}`;
-  const [nIp, nSurel] = await Promise.all([laju(env, "masuk-ip", ip, MASUK_JENDELA), hak.bacaLaju(env, kunciSurel, MASUK_JENDELA)]);
-  if (!bukanTerlampaui(nIp) || nSurel >= MASUK_BATAS) return terlalu(); // surel: 10 gagal = terkunci
+  const [nIp, nSurel] = await Promise.all([laju(env, "masuk-ip", ip, MASUK_JENDELA), hak.catatLaju(env, kunciSurel, MASUK_JENDELA)]);
+  if (!bukanTerlampaui(nIp) || nSurel > MASUK_BATAS) return terlalu(); // surel: 10 percobaan belum lunas = terkunci
 
   const akun = await hak.cariAkunUntukMasuk(env, surel);
   let ok = false;
   if (akun && akun.status === "aktif" && akun.sandi) ok = await cocokSandi(b.sandi, akun.sandi, akun.garam, akun.iterasi);
   else await hashPalsu(b.sandi);                      // waktu sama untuk surel tak dikenal / belum aktif
   if (!ok) {
-    await hak.catatLaju(env, kunciSurel, MASUK_JENDELA);
     // Jejak gagal paling banyak sekali per menit per IP; tanpa id akun supaya tidak membocorkan keberadaannya.
     if ((await laju(env, "masuk-log", ip, 60)) === 1) await hak.jejakTulis(env, { aksi: "masuk-gagal", tabel: "sesi", ipHash: ip, ringkas: samarSurel(surel) });
     return gagal("masuk_gagal");
   }
 
+  await hak.kurangiLaju(env, kunciSurel, MASUK_JENDELA);
   // Rehash ke iterasi lebih tinggi butuh hak.rehashSandi (ubahSandi mencabut sesi dan mereset wajib_ganti). Dilewati bila belum ada.
   if (perluRehash(akun.iterasi) && hak.rehashSandi) {
     const h = await hashSandi(b.sandi);

@@ -2,9 +2,14 @@
    Tiap potret dimuat sekali per halaman; berkas yang belum ada menjadi null dan tab menampilkan keadaan kosong. */
 import { t, esc, sumberBerkas } from "/jr_umum.js";
 
-const URL_KJ = { ringkas: "/data/kembaran/ringkas.json", inti: "/data/kembaran/objek-inti.json", rs: "/data/kembaran/objek-rs.json", fakta: "/data/kembaran/objek-fakta.json", energi: "/data/kembaran/energi.json", geo: "/geo/kembaran.json", sumber: "/data/kembaran/sumber.json", deret: "/data/kembaran/deret.json", lapis: "/data/kembaran/lapis.json" };
+const URL_KJ = { ringkas: "/data/kembaran/ringkas.json", dasar: "/data/kembaran/inti/dasar.json", jl: "/data/kembaran/inti/jl.json", rs: "/data/kembaran/objek-rs.json", energi: "/data/kembaran/energi.json", geo: "/geo/kembaran.json", sumber: "/data/kembaran/sumber.json", deret: "/data/kembaran/deret.json", lapis: "/data/kembaran/lapis.json" };
 const cache = {};
-export const muatKJ = (n) => (cache[n] ??= fetch(URL_KJ[n], { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+const ambil = (u) => fetch(u, { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+/** "inti" = dasar (op, sis, prov, pb, gi) + jl, dua potongan sejajar; layar yang hanya butuh sebagian meminta "dasar" atau "jl" saja. */
+export const muatKJ = (n) => (cache[n] ??= n === "inti" ? Promise.all([muatKJ("dasar"), muatKJ("jl")]).then(([d, j]) => (d && j ? { ...d, ...j } : null)) : ambil(URL_KJ[n]));
+/** Fakta kartu dipotong per ember (scripts/pipa/potong_data.mjs, rumus HARUS sama): jenis besar per karakter terakhir id, sisanya satu berkas per jenis. */
+export const emberFakta = (id) => { const j = id.split("_")[0]; return /^(gi|jl|rs)$/.test(j) ? j + "-" + id.at(-1).toLowerCase() : j; };
+export const muatFakta = (ember) => (cache["fakta/" + ember] ??= ambil(`/data/kembaran/fakta/${ember}.json`));
 
 /** Daftar sumber penuh (sumber.json): meta.sumber di berkas lain hanya id. Panggil muatSumber() sebelum memakai kakiSumber(). */
 let SUMBER = new Map();

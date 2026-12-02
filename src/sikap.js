@@ -73,8 +73,10 @@ export const rute = {
     const akun = perlu(p, PENGESAH);
     if (!RE_REF.test(p.params.ref) || !["setujui", "cabut"].includes(p.params.aksi)) return salah();
     const b = await bacaBody(req, 1024);
-    if (!hanyaKunci(b, ["alasan"])) return salah();
-    const r = p.params.aksi === "setujui" ? await hak.sikapSetujui(env, akun, p.params.ref) : await hak.sikapCabut(env, akun, p.params.ref, b.alasan);
+    if (!hanyaKunci(b, ["alasan", "diubah"])) return salah();
+    // setujui wajib membawa stempel `diubah` yang dilihat pengesah (null = draf belum pernah disunting); draf yang disunting sesudahnya ditolak 409
+    if (p.params.aksi === "setujui" && !("diubah" in b)) return salah();
+    const r = p.params.aksi === "setujui" ? await hak.sikapSetujui(env, akun, p.params.ref, b.diubah) : await hak.sikapCabut(env, akun, p.params.ref, b.alasan);
     return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");
   },
 };
