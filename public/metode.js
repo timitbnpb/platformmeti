@@ -12,7 +12,7 @@ import { khUbin } from "/inti/kh.js";
 import { num, muatPotret, estPil, pasangTabel, urlAman } from "/proyek_besar_umum.js";
 import { pilTek } from "/inti/ikon_tek.js";
 import { logoOrg } from "/inti/logo_org.js";
-import { HALAMAN, GRUP_H, isiHalaman, paramHalaman } from "/metode_halaman.js";
+import { HALAMAN, GRUP_H, isiHalamanHtml, paramHalaman } from "/metode_halaman.js";
 
 const $ = (id) => document.getElementById(id);
 const DAFTAR = [
@@ -48,6 +48,7 @@ function saringToc(q) {
     const el = bagian(a.dataset.toc), ok = !q || (el?.textContent.toLocaleLowerCase().includes(q) ?? false);
     a.closest("li").hidden = !ok; if (el) el.hidden = !ok; if (ok) n++;
   }
+  for (const g of $("semua-w").querySelectorAll('[id^="met-g-"]')) g.hidden = !!q && [...g.querySelectorAll("details")].every((d) => d.hidden); // kelompok tanpa hasil ikut hilang
   for (const p of $("metToc").querySelectorAll(".met-toc-g")) p.hidden = !q ? false : [...p.nextElementSibling.children].every((li) => li.hidden);
   $("metTocKosong").hidden = n > 0;
 }
@@ -147,13 +148,17 @@ function bukaHash() {
   if (el?.tagName === "DETAILS") { el.hidden = false; el.open = true; }
   pilihBab(el);
   el?.scrollIntoView();
+  if (el) setTimeout(() => el.scrollIntoView(), 400); // bilah bagian dan daftar isi baru terpasang sesudah lompatan pertama
 }
 
 /* ---------- metode per halaman ---------- */
+/* satu kartu per kelompok, tiap halaman satu lipatan: dulu 60 kartu terbuka setinggi 50.000 px. Teks di dalam <details> tetap ditemukan "cari di halaman". */
 function halamanSeksi(g, ex, par) {
-  return HALAMAN.filter((h) => h.g === g).map((h) => ex({ id: h.id, ikon: h.ik, topik: t("met.hg." + g), judulHtml: esc(t("met.h." + h.id + ".j")), subHtml: esc(t("met.h.sub")),
-    aksiHtml: `<a class="jm-tbl jm-tbl-kecil" href="${esc(h.href)}">${ikon("tautan", 16)}<span>${esc(t("met.h.buka"))}</span></a>${h.lihat ? `<a class="jm-tbl jm-tbl-kecil" href="#${h.lihat}">${ikon("daftar", 16)}<span>${esc(t("met.lihat"))}</span></a>` : ""}`,
-    isiHtml: isiHalaman(h, par, IDX) })).join("");
+  const daftar = HALAMAN.filter((h) => h.g === g);
+  const lipatHtml = (h) => `<details class="met-akor met-akor-h" id="${esc(h.id)}"><summary>${ikon(h.ik, 18)}<b>${esc(t("met.h." + h.id + ".j"))}</b></summary><div class="met-akor-b">${isiHalamanHtml(h, par, IDX)}
+    <p class="met-aksi"><a class="jm-tbl jm-tbl-kecil" href="${esc(h.href)}">${ikon("tautan", 16)}<span>${esc(t("met.h.buka"))}</span></a>${h.lihat ? `<a class="jm-tbl jm-tbl-kecil" href="#${esc(h.lihat)}">${ikon("daftar", 16)}<span>${esc(t("met.lihat"))}</span></a>` : ""}</p></div></details>`;
+  const akorHtml = daftar.map(lipatHtml).join("");
+  return ex({ id: "met-g-" + g, ikon: daftar[0].ik, topik: t("met.hg." + g), judulHtml: esc(t("met.h.sub")), isiHtml: `<div class="met-akors">${akorHtml}</div>` });
 }
 
 /* ---------- batasan, koreksi, kutipan ---------- */

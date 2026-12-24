@@ -12,7 +12,7 @@
   --brand:#0A5C47; --brand2:#12896B;
   --accent:#00705A; --accent-isi:#108569; --on-accent:#FFFFFF; /* putih di --accent-isi 4,58:1 (dulu #12896B 4,36:1); gelap: #020A08 di #12896B 4,59:1 (dulu #08201A 3,91:1). Rumus WCAG 2.x, dijaga tests/gerbang-kontras-aksen.test.mjs */
   --on-brand:#FFFFFF;   /* teks di atas pita hijau METI */
-  --data1:#0A5C47; --data2:#12896B; --data3:#4AA9E0; --data4:#9DC94F; --data5:#1E7FA8;
+  --data1:#0A5C47; --data2:#12896B; --data3:#4AA9E0; --data4:#9DC94F; --data5:#1E7FA8; --data-teks:#0E1B17; /* teks gelap di atas data3 dan data4, sama di kedua tema */
   --sorot:#9DC94F; --kaki-bg:#06261D;
   --ok:#066B52; --warn:#A8480A; --bad:#B3261E; --info:#186C90;
   --ok-bg:#E2F3EC; --warn-bg:#FBEBDD; --bad-bg:#FBE7E5; --info-bg:#E3F3FA;

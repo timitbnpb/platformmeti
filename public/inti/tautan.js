@@ -25,7 +25,7 @@ const rekam = {
   proyek: (b) => ({ id: b.id, nama: namaProyek(b), lain: [b.nama, ...(b.nama_lain || [])], tek: b.teknologi, prov: b.lokasi?.provinsi, mw: (b.kapasitas || []).find((c) => /^MWp?$/.test(c.satuan))?.nilai, st: b.status?.[0]?.nilai }),
   org: (b) => ({ id: b.id, nama: b.nama, lain: [b.nama, b.singkatan, ...(b.nama_lain || [])], logo: b.logo, kat: b.kategori?.label }),
   orang: (b) => ({ id: b.id, nama: [b.gelar, b.nama].filter(Boolean).join(" "), lain: [b.nama], org: b.organisasi_id, id_lama: b.id_lama }),
-  regulasi: (b) => ({ id: b.id, nama: b.judul, lain: [], kode: `${KODE_REG[b.jenis] || String(b.jenis || "").toUpperCase()} ${b.nomor}/${b.tahun}`, tgl: b.tanggal_ditetapkan, status: b.status, pdf: b.url_pdf, sumber: b.url_sumber }),
+  regulasi: (b) => ({ id: b.id, nama: b.judul, lain: [], kode: b.tahun ? `${KODE_REG[b.jenis] || String(b.jenis || "").toUpperCase()} ${b.nomor}/${b.tahun}` : String(b.nomor), tgl: b.tanggal_ditetapkan, status: b.status, pdf: b.url_pdf, sumber: b.url_sumber }),
   event: (b) => ({ id: b.slug, nama: b.judul, lain: [], ada: !!b.slug, tgl: b.tanggal }),
   dokumen: (b) => ({ id: b.id, nama: b.judul, lain: [], tgl: b.tanggal, jenis: b.jenis, penerbit: b.penerbit }),
   program: (b) => ({ id: b.id, nama: b.nama, lain: [b.nama] }),

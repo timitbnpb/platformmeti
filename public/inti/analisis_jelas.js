@@ -11,6 +11,15 @@ export function deret(bentuk, h, L = (x) => String(x)) {
   else if (bentuk === "tumpuk") d = b.map((r) => { const a = h.seri.map((s) => r[s.k]).filter(ada); return [L(r.label), a.length ? a.reduce((x, y) => x + y, 0) : null]; });
   else if (bentuk === "garis") d = b.map((r) => [L(r.label), r[h.seri[0].k]]);
   else if (bentuk === "tabel") d = b.map((r) => [L(r.label), r[h.kolom[0].k]]);
+  else if (bentuk === "mekko") d = b.map((r) => [L(r.label), h.seri.map((s) => r[s.k]).filter(ada).reduce((x, y) => x + y, 0)]);
+  else if (bentuk === "panel" || bentuk === "peringkat") d = h.seri.map((s) => [L(s.nama), b.at(-1)?.[s.k]]);
+  else if (bentuk === "gelembung") d = b.map((r) => [L(r.label), r.y]);
+  else if (bentuk === "rentang") d = b.map((r) => [L(r.label), r.t ?? (r.a + r.b) / 2]);
+  else if (bentuk === "tornado") d = b.map((r) => [L(r.label), Math.abs(r.b - r.a)]);
+  else if (bentuk === "susut") d = b.map((r) => [L(r.label), r.b]);
+  else if (bentuk === "jembatan") d = b.filter((r) => !r.total).map((r) => [L(r.label), r.v]);
+  else if (bentuk === "aliran") d = b.map((r) => [`${L(r.dari)}, ${L(r.ke)}`, r.v]);
+  else if (bentuk === "harvey") d = b.map((r) => [`${L(r.label)}, ${L(r.kolom)}`, r.v]);
   else if (bentuk === "panas") d = b.map((r) => [`${L(r.label)}, ${L(r.kolom)}`, r.v]);
   else d = b.map((r) => [L(r.label), r.v]);
   d = d.filter(([, v]) => ada(v));
@@ -22,7 +31,7 @@ export function jelaskan(bentuk, h, { L, fmt, satuan, bukti }) {
   const { butir, waktu } = deret(bentuk, h, L);
   if (!butir.length) return [["jls.kosong", {}]];
   const urut = butir.toSorted((x, y) => y[1] - x[1]), [atas, bawah] = [urut[0], urut.at(-1)];
-  const ukur = bentuk === "sebar" ? L(h.sumbu.y) : bentuk === "tabel" ? L(h.kolom[0].judul) : bentuk === "garis" ? L(h.seri[0].nama) : bentuk === "dumbbell" ? `${L(h.kepB)} - ${L(h.kepA)}` : "";
+  const ukur = bentuk === "sebar" || bentuk === "gelembung" ? L(h.sumbu.y) : bentuk === "tabel" ? L(h.kolom[0].judul) : bentuk === "garis" ? L(h.seri[0].nama) : bentuk === "dumbbell" ? `${L(h.kepB)} - ${L(h.kepA)}` : "";
   const poin = L({ id: "poin persen", en: "percentage points", zh: "个百分点" }); // selisih dua persentase
   const s = bentuk === "dumbbell" && satuan === "%" ? ` ${poin}` : satuan === "%" ? "%" : ` ${satuan}`, n = (v) => (bentuk === "sebar" || bentuk === "tabel" ? fmt(v) : fmt(v) + s);
   const out = [];

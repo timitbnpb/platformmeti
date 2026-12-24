@@ -28,6 +28,27 @@ Satu analisis = satu entri katalog + satu fungsi hitung murni. Mesin, halaman, s
 | dumbbell | `{label, a, b}` | `kepA`, `kepB` |
 | tabel | `{label, <k>...}` | `kolom:[{k,judul,d?}]` (kolom pertama = batang mini) |
 
+Bentuk gaya kajian strategi (`public/inti/analisis_konsultan.js`, KEPUTUSAN-METI E-35; dimuat hanya saat dipakai). Pilih menurut pesan, bukan menurut rupa:
+
+| bentuk | pesan | baris | tambahan |
+| --- | --- | --- | --- |
+| mekko | komposisi dua arah: siapa besar dan isinya apa (maks 8 kelompok, 6 seri) | `{label, <k>...}` nilai mutlak | `seri` |
+| jembatan | dari angka awal ke akhir, apa penyumbangnya (maks 9 langkah) | `{label, v, total?}`; `v` selisih bertanda, atau angka mutlak bila `total` | jumlah langkah wajib sama dengan total akhir |
+| biaya | seberapa banyak yang murah: lebar = besarnya, tinggi = biaya | `{label, lebar, v}` | `sumbu:{x,y}`, `ref?`, `refNama?` |
+| gelembung | dua ukuran plus besaran, empat kelompok bernama | `{label, x, y, r, kel?}` | `sumbu:{x,y,r}`, `batas?:{x,y}`, `kuadran?:[kiri atas, kanan atas, kiri bawah, kanan bawah]`, `logX?` (x wajib di atas 0), `kelompok?` |
+| rentang | terendah sampai tertinggi terhadap acuan | `{label, a, b, t?}` | `ref?`, `refNama?`, `tengahNama?` |
+| harvey | nilai 0 sampai 4 per kriteria | `{label, kolom, v, teks?}` | `skala:[lemah, kuat]` |
+| tornado | anggapan mana yang paling menggeser hasil | `{label, a, b, na, nb}` hasil saat anggapan rendah dan tinggi, dengan namanya | `ref`, `refNama` |
+| aliran | dari mana ke mana (maks 8 simpul per kolom, 3 kolom) | `{label, dari, ke, v, lapis}`; `lapis` 0 lalu 1 | `kepala?` |
+| panel | banyak deret waktu dibaca satu per satu | `{label, <k>...}` (boleh `null`) | `seri`, `skalaSendiri?` |
+| susut | konsentrasi: sedikit pihak, banyak nilai | `{label, a, b}` persen, masing-masing berjumlah 100 | `kepA`, `kepB` |
+| kipas | kenyataan, rentang kemungkinan, target | `{label, v?}` lalu `{label, bawah, tengah, atas}`; titik sambung memuat keempatnya | `kipasNama`, `target?:[{label,v,nama}]` |
+| peringkat | urutan yang bertukar (maks 10 seri) | `{label, <k>...}` | `seri`, `sorot?:[k]` |
+| linimasa | kapan dan di mana | `{label, v, titik:[{x, nama, r?, k?}]}`; `x` tahun, `k` nomor kelompok | `kelompok?`, `zona?:[x1,x2]` |
+| wafel | bagian dari seratus (maks 6) | `{label, v}` | |
+
+`kolom` menerima `kurung: true`: kurung pengali dari batang pertama ke terakhir (hanya deret waktu yang nilainya mutlak).
+
 Label: string (nama dari data), `n(id,en,zh)`, atau `kunci("ra.l.x")` untuk kalimat Indonesia (gerbang i18n melarang kalimat tertanam di JS).
 
 ## Aturan isi

@@ -91,6 +91,7 @@ body:has(.met-tata){overflow-x:clip}
 .met-seg small{padding:3px 8px;border-radius:var(--r-pil);background:color-mix(in srgb,currentColor 14%,transparent);font:600 var(--t-kecil)/1 var(--font)}
 .met-akors{display:grid;gap:12px}
 .met-akor{border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.met-akor{scroll-margin-top:156px}
 .met-akor[hidden]{display:none}
 .met-akor>summary{display:flex;align-items:center;gap:12px;min-height:var(--target);padding:10px 14px;cursor:pointer;list-style:none}
 .met-akor>summary::-webkit-details-marker{display:none}

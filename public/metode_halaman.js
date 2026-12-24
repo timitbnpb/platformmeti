@@ -71,7 +71,7 @@ const kartu = ([j, i, r], par) => `<li class="met-kc"><h4>${esc(t(j))}</h4><p>${
 const kepala = (ik, k) => `<h3 class="met-h3">${ikon(ik, 16)}<span>${esc(t(k))}</span></h3>`;
 const rumusTampil = (k, par) => `<pre class="met-rumus">${esc(t(k, par))}</pre>`;
 
-export function isiHalaman(h, par, IDX) {
+export function isiHalamanHtml(h, par, IDX) {
   const b = [];
   if (h.l) b.push(`<div class="met-blok">${kepala("daftar", "met.h.langkah")}<ol class="met-lgs">${h.l.map((k, i) => li(k, par, i)).join("")}</ol></div>`);
   if (h.r) b.push(`<div class="met-blok">${kepala("kalkulator", "met.h.rumus")}${h.r.map((k) => rumusTampil(k, par)).join("")}</div>`);

@@ -7,25 +7,27 @@ import { geoProvinsi, jalurPerProvinsi, BATAS_ID } from "/inti/peta_indonesia.js
 import "/inti/tip_grafik.js";
 
 export const L = (x) => (x && typeof x === "object" ? (x.k ? t(x.k) : x[bahasa()] ?? x.en ?? x.id) : String(x ?? ""));
-const nf = (v, d = 0) => (v === null || v === undefined ? t("ra.belum") : angka(v, { desimal: d }));
-const pxHtml = (v) => +v.toFixed(1);
-const W1 = 6.6; // perkiraan lebar satu huruf 12px
-const huruf = (s, lebar) => { const n = Math.max(4, Math.floor(lebar / W1)); return s.length > n ? s.slice(0, n - 1) + "…" : s; };
-const teksHtml = (x, y, s, kelas = "jm-gf-t2", anchor = "start") => `<text x="${pxHtml(x)}" y="${pxHtml(y)}" class="${esc(kelas)}" text-anchor="${esc(anchor)}" font-size="12">${esc(s)}</text>`;
-const kotakHtml = (x, y, w, h, kelas, tip) => `<path class="${esc(kelas)}" d="M${pxHtml(x)} ${pxHtml(y)}h${pxHtml(Math.max(w, 0.5))}v${pxHtml(Math.max(h, 0.5))}h-${pxHtml(Math.max(w, 0.5))}Z"><title>${esc(tip)}</title></path>`;
-const titikHtml = (x, y, r, kelas, tip) => `<circle cx="${pxHtml(x)}" cy="${pxHtml(y)}" r="${Number(r)}" class="${esc(kelas)}"><title>${esc(tip)}</title></circle>`;
-const garisHtml = (x1, y1, x2, y2, kelas) => `<line x1="${pxHtml(x1)}" y1="${pxHtml(y1)}" x2="${pxHtml(x2)}" y2="${pxHtml(y2)}" class="${esc(kelas)}"/>`;
-const svgHtml = (W, H, isiHtml, label) => `<svg class="jm-gf an-gf" viewBox="0 0 ${Number(W)} ${Number(H)}" width="${Number(W)}" height="${Number(H)}" role="img" aria-label="${esc(label)}">${isiHtml()}</svg>`;
-const legendaHtml = (seri) => `<ul class="an-legenda">${seri.map((s, i) => `<li><svg width="12" height="12" aria-hidden="true"><rect class="an-s${Number(i % 7)}" width="12" height="12" rx="3"/></svg>${esc(L(s.nama))}</li>`).join("")}</ul>`;
+export const nf = (v, d = 0) => (v === null || v === undefined ? t("ra.belum") : angka(v, { desimal: d }));
+export const pxHtml = (v) => +v.toFixed(1);
+export const W1 = 6.6; // perkiraan lebar satu huruf 12px
+export const huruf = (s, lebar) => { const n = Math.max(4, Math.floor(lebar / W1)); return s.length > n ? s.slice(0, n - 1) + "…" : s; };
+export const teksHtml = (x, y, s, kelas = "jm-gf-t2", anchor = "start") => `<text x="${pxHtml(x)}" y="${pxHtml(y)}" class="${esc(kelas)}" text-anchor="${esc(anchor)}" font-size="12">${esc(s)}</text>`;
+export const kotakHtml = (x, y, w, h, kelas, tip) => `<path class="${esc(kelas)}" d="M${pxHtml(x)} ${pxHtml(y)}h${pxHtml(Math.max(w, 0.5))}v${pxHtml(Math.max(h, 0.5))}h-${pxHtml(Math.max(w, 0.5))}Z"><title>${esc(tip)}</title></path>`;
+export const titikHtml = (x, y, r, kelas, tip) => `<circle cx="${pxHtml(x)}" cy="${pxHtml(y)}" r="${Number(r)}" class="${esc(kelas)}"><title>${esc(tip)}</title></circle>`;
+export const garisHtml = (x1, y1, x2, y2, kelas) => `<line x1="${pxHtml(x1)}" y1="${pxHtml(y1)}" x2="${pxHtml(x2)}" y2="${pxHtml(y2)}" class="${esc(kelas)}"/>`;
+export const svgHtml = (W, H, isiHtml, label) => `<svg class="jm-gf an-gf" viewBox="0 0 ${Number(W)} ${Number(H)}" width="${Number(W)}" height="${Number(H)}" role="img" aria-label="${esc(label)}">${isiHtml()}</svg>`;
+export const legendaHtml = (seri) => `<ul class="an-legenda">${seri.map((s, i) => `<li><svg width="12" height="12" aria-hidden="true"><rect class="an-s${Number(i % 7)}" width="12" height="12" rx="3"/></svg>${esc(L(s.nama))}</li>`).join("")}</ul>`;
 /* Label sumbu X di tengah titiknya, tetapi tidak keluar dari tepi grafik. */
 const labelX = (cx, y, s, W) => { const w = (s.length * W1) / 2; return teksHtml(Math.max(w, Math.min(cx, W - w)), y, s, "jm-gf-t2", "middle"); };
 const selangLabel = (rows, slot) => Math.max(1, Math.ceil((Math.max(...rows.map((r) => L(r.label).length)) * W1 + 8) / slot));
 /* Skala "bulat" untuk sumbu. */
-const atap = (v) => { if (!(v > 0)) return 1; const p = 10 ** Math.floor(Math.log10(v)); return [1, 2, 2.5, 5, 10].find((k) => k * p >= v) * p; };
-const ringkasAngka = (v) => angka(v, { desimal: Math.abs(v) < 10 && v % 1 ? 1 : 0 });
+export const atap = (v) => { if (!(v > 0)) return 1; const p = 10 ** Math.floor(Math.log10(v)); return [1, 2, 2.5, 5, 10].find((k) => k * p >= v) * p; };
+/* jumlah ruas sumbu supaya angkanya bulat: 25 dibagi lima, bukan empat (6,3 lalu 13) */
+export const bagi = (maks) => (/^(5|25)0*$/.test(maks.toPrecision(3).replace(/[.]|^0+/g, "").replace(/^0+/, "").replace(/e.*/, "")) ? 5 : 4);
+export const ringkasAngka = (v) => angka(v, { desimal: Math.abs(v) < 10 && v % 1 ? 1 : 0 });
 function sumbuY(W, kiri, atas, tinggi, maks) {
   let s = "";
-  for (let i = 0; i <= 4; i++) { const y = atas + tinggi - (tinggi * i) / 4; s += garisHtml(kiri, y, W, y, "jm-gf-grid") + teksHtml(kiri - 6, y + 4, ringkasAngka((maks * i) / 4), "jm-gf-t2", "end"); }
+  for (let i = 0, m = bagi(maks); i <= m; i++) { const y = atas + tinggi - (tinggi * i) / m; s += garisHtml(kiri, y, W, y, "jm-gf-grid") + teksHtml(kiri - 6, y + 4, ringkasAngka((maks * i) / m), "jm-gf-t2", "end"); }
   return s;
 }
 
@@ -47,7 +49,7 @@ function batang(h, o) {
 }
 
 function kolom(h, o, tumpuk) {
-  const rows = h.baris, seri = tumpuk ? h.seri : [{ k: "v", nama: o.satuan }], W = o.lebar, kiri = 48, atas = 8, tinggi = o.ringkas ? 180 : 280;
+  const rows = h.baris, seri = tumpuk ? h.seri : [{ k: "v", nama: o.satuan }], W = o.lebar, kiri = 48, atas = h.kurung ? 36 : 8, tinggi = o.ringkas ? 180 : 280;
   const total = (r) => seri.reduce((a, x) => a + (r[x.k] || 0), 0), maks = atap(Math.max(...rows.map(total)));
   const slot = (W - kiri) / rows.length, bw = Math.min(46, slot * 0.68), lompat = selangLabel(rows, slot);
   let s = sumbuY(W, kiri, atas, tinggi, maks);
@@ -56,10 +58,14 @@ function kolom(h, o, tumpuk) {
     seri.forEach((x, k) => {
       const v = r[x.k] || 0; if (!v) return;
       const hh = (v / maks) * tinggi; y -= hh;
-      s += kotakHtml(cx - bw / 2, y, bw, hh, tumpuk ? `an-s${k % 7}` : "an-b", `${L(r.label)}: ${tumpuk ? L(x.nama) + " " : ""}${nf(v, o.d)} ${o.satuan}`);
+      s += kotakHtml(cx - bw / 2, y, bw, hh, tumpuk ? `an-s${k % 7}` : h.kurung && i === rows.length - 1 ? "an-b an-b1" : "an-b", `${L(r.label)}: ${tumpuk ? L(x.nama) + " " : ""}${nf(v, o.d)} ${o.satuan}`);
     });
     if ((rows.length - 1 - i) % lompat === 0) s += labelX(cx, atas + tinggi + 18, L(r.label), W);
   });
+  if (h.kurung && total(rows[0]) > 0) { /* kurung pengali: batang pertama lawan terakhir */
+    const x1 = kiri + slot / 2, x2 = kiri + slot * (rows.length - 0.5), y1 = atas + tinggi - (total(rows[0]) / maks) * tinggi, y2 = atas + tinggi - (total(rows.at(-1)) / maks) * tinggi, k = `${angka(total(rows.at(-1)) / total(rows[0]), { desimal: 1 })}x`, yk = atas - 20;
+    s += `<path class="an-kurung" d="M${pxHtml(x1)} ${pxHtml(y1 - 6)}V${pxHtml(yk)}H${pxHtml(x2)}V${pxHtml(y2 - 4)}"/>` + `<rect class="an-pil" x="${pxHtml((x1 + x2) / 2 - 24)}" y="${pxHtml(yk - 11)}" width="48" height="22" rx="11"/>` + teksHtml((x1 + x2) / 2, yk + 4, k, "an-i0", "middle");
+  }
   return svgHtml(W, atas + tinggi + 26, () => s, o.judul) + (tumpuk ? legendaHtml(seri) : "");
 }
 
@@ -82,7 +88,7 @@ function sebar(h, o) {
   const mx = atap(Math.max(...rows.map((r) => r.x))), my = atap(Math.max(...rows.map((r) => r.y)));
   const x = (v) => kiri + (v / mx) * (W - kiri - 10), y = (v) => atas + tinggi - (v / my) * tinggi;
   let s = sumbuY(W, kiri, atas, tinggi, my) + teksHtml(0, 12, huruf(L(h.sumbu.y), W), "jm-gf-tb");
-  for (let i = 0; i <= 4; i++) s += teksHtml(x((mx * i) / 4), atas + tinggi + 18, ringkasAngka((mx * i) / 4), "jm-gf-t2", i === 4 ? "end" : "middle");
+  for (let i = 0, m = bagi(mx); i <= m; i++) s += teksHtml(x((mx * i) / m), atas + tinggi + 18, ringkasAngka((mx * i) / m), "jm-gf-t2", i === m ? "end" : "middle");
   s += teksHtml(W, atas + tinggi + 36, huruf(L(h.sumbu.x), W), "jm-gf-tb", "end");
   if (h.median) {
     const tengah = (k) => { const a = rows.map((r) => r[k]).toSorted((p, q) => p - q), m = a.length >> 1; return a.length % 2 ? a[m] : (a[m - 1] + a[m]) / 2; };
@@ -108,7 +114,7 @@ function dumbbell(h, o) {
   const rows = h.baris.slice(0, o.ringkas ? 8 : 60), W = o.lebar, sempit = W < 460, lk = sempit ? 8 : Math.min(220, W * 0.32), rh = sempit ? 40 : 28;
   const maks = atap(Math.max(...rows.flatMap((r) => [r.a, r.b]))), x = (v) => lk + (v / maks) * (W - lk - 12), H = rows.length * rh;
   let s = "";
-  for (let i = 0; i <= 4; i++) { const v = (maks * i) / 4; s += garisHtml(x(v), 0, x(v), H, "jm-gf-grid") + teksHtml(x(v), H + 16, ringkasAngka(v), "jm-gf-t2", i === 4 ? "end" : "middle"); }
+  for (let i = 0, m = bagi(maks); i <= m; i++) { const v = (maks * i) / m; s += garisHtml(x(v), 0, x(v), H, "jm-gf-grid") + teksHtml(x(v), H + 16, ringkasAngka(v), "jm-gf-t2", i === m ? "end" : "middle"); }
   rows.forEach((r, i) => {
     const y = i * rh + (sempit ? 28 : 14), nama = L(r.label), tip = `${nama}: ${L(h.kepA)} ${nf(r.a, o.d)}, ${L(h.kepB)} ${nf(r.b, o.d)} ${o.satuan}`;
     s += teksHtml(sempit ? 0 : lk - 12, sempit ? y - 14 : y + 4, huruf(nama, sempit ? W : lk - 16), "jm-gf-t1", sempit ? "start" : "end");
@@ -154,9 +160,11 @@ async function peta(h, o) {
 }
 
 const BENTUK = { batang, kolom: (h, o) => kolom(h, o, false), tumpuk: (h, o) => kolom(h, o, true), garis, sebar, panas, dumbbell, tabel, peta };
-export const BENTUK_ADA = Object.keys(BENTUK);
+/* bentuk gaya kajian strategi: berkasnya dimuat saat pertama dipakai */
+const KONSULTAN = ["mekko", "jembatan", "biaya", "gelembung", "rentang", "harvey", "tornado", "aliran", "panel", "susut", "kipas", "peringkat", "linimasa", "wafel"];
+export const BENTUK_ADA = [...Object.keys(BENTUK), ...KONSULTAN];
 /** HTML grafik (janji: peta memuat geometri). o = { lebar, judul, d, satuan, ringkas } */
-export const grafikHtml = async (bentuk, h, o) => BENTUK[bentuk](h, { ...o, lebar: Math.max(260, Math.round(o.lebar)) });
+export const grafikHtml = async (bentuk, h, o) => (BENTUK[bentuk] ?? (await import("/inti/analisis_konsultan.js"))[bentuk])(h, { ...o, lebar: Math.max(260, Math.round(o.lebar)) });
 
 /** Baris data mentah untuk CSV dan salinan laporan: [kepala, ...baris]. */
 export const tabelData = (bentuk, h, satuan) => susun(bentuk, h, satuan).map((r) => r.map((v) => (typeof v === "number" ? +v.toFixed(2) : v)));
@@ -167,5 +175,15 @@ function susun(bentuk, h, satuan) {
   if (bentuk === "dumbbell") return [[N, L(h.kepA), L(h.kepB)], ...a.map((r) => [L(r.label), r.a, r.b])];
   if (bentuk === "tumpuk" || bentuk === "garis") return [[N, ...h.seri.map((s) => L(s.nama))], ...a.map((r) => [L(r.label), ...h.seri.map((s) => r[s.k] ?? 0)])];
   if (bentuk === "panas") { const m = matriks(h, { ringkas: false }); return [[N, ...m.kol.map(L)], ...unik(a.map((r) => r.label)).map((b) => [L(b), ...m.kol.map((k) => m.nilai.get(L(b) + "|" + L(k)) ?? 0)])]; }
+  if (["mekko", "panel", "peringkat"].includes(bentuk)) return [[N, ...h.seri.map((s) => L(s.nama))], ...a.map((r) => [L(r.label), ...h.seri.map((s) => r[s.k] ?? "")])];
+  if (bentuk === "biaya") return [[N, L(h.sumbu.x), L(h.sumbu.y)], ...a.map((r) => [L(r.label), r.lebar, r.v])];
+  if (bentuk === "gelembung") return [[N, L(h.sumbu.x), L(h.sumbu.y), L(h.sumbu.r)], ...a.map((r) => [L(r.label), r.x, r.y, r.r])];
+  if (bentuk === "rentang") return [[N, t("ra.kg.terendah"), t("ra.kg.tertinggi")], ...a.map((r) => [L(r.label), r.a, r.b])];
+  if (bentuk === "tornado") return [[N, t("ra.kg.terendah"), t("ra.kg.tertinggi")], ...a.map((r) => [L(r.label), Math.min(r.a, r.b), Math.max(r.a, r.b)])];
+  if (bentuk === "susut") return [[N, L(h.kepA), L(h.kepB)], ...a.map((r) => [L(r.label), r.a, r.b])];
+  if (bentuk === "kipas") return [[N, t("ra.kg.nyata"), t("ra.kg.terendah"), t("ra.kg.tengah"), t("ra.kg.tertinggi")], ...a.map((r) => [L(r.label), r.v ?? "", r.bawah ?? "", r.tengah ?? "", r.atas ?? ""])];
+  if (bentuk === "harvey") return [[N, t("ra.kg.kriteria"), "0-4"], ...a.map((r) => [L(r.label), L(r.kolom), r.v])];
+  if (bentuk === "aliran") return [[t("ra.kg.dari"), t("ra.kg.ke"), satuan], ...a.map((r) => [L(r.dari), L(r.ke), r.v])];
+  if (bentuk === "linimasa") return [[N, satuan, t("ra.kg.kejadian")], ...a.map((r) => [L(r.label), r.v, r.titik.map((q) => `${q.x} ${L(q.nama)}`).join("; ")])];
   return [[N, satuan], ...a.map((r) => [L(r.label), r.v])];
 }
