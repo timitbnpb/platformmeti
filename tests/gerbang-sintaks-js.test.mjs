@@ -26,3 +26,21 @@ test("sintaks: semua public/**/*.js selain vendor sah", () => {
   assert.ok(berkas.length > 300, `hanya ${berkas.length} berkas JS terbaca; jalur public/ salah?`);
   assert.deepEqual(rusak(berkas.map((f) => [f, readFileSync(PUBLIK + f, "utf8")])), []);
 });
+
+/* Fungsi bersama /inti yang dipanggil tanpa impor lolos pemeriksa sintaks tetapi mematikan halaman ("estPil is not defined").
+   Berkas ditolak bila nama itu hanya pernah muncul sebagai panggilan: tidak diimpor, tidak dideklarasikan, tidak jadi parameter. */
+const EKSPOR = new Set(berkas.filter((f) => f.startsWith("inti/")).flatMap((f) => [...readFileSync(PUBLIK + f, "utf8").matchAll(/^export (?:async )?(?:function|const) (\w{4,})/gm)].map((m) => m[1])));
+const tanpaKomentar = (k) => k.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|\s)\/\/.*$/gm, "$1");
+function takDiimpor(kode) {
+  const k = tanpaKomentar(kode), r = [];
+  for (const n of new Set([...k.matchAll(/(?<![.\w$])(\w{4,})\(/g)].map((m) => m[1]))) {
+    if (!EKSPOR.has(n) || new RegExp(`function\\*?\\s+${n}\\b`).test(k)) continue;
+    if (!new RegExp(`(?<![.\\w$])${n}(?![\\w$(])`).test(k)) r.push(n);
+  }
+  return r;
+}
+test("impor: fungsi bersama yang dipanggil harus diimpor atau dideklarasikan", () => {
+  assert.deepEqual(takDiimpor("const a = `${estPil()}`;"), ["estPil"]);
+  assert.deepEqual(takDiimpor('import { estPil } from "/inti/bukti.js"; estPil();'), []);
+  assert.deepEqual(berkas.map((f) => [f, takDiimpor(readFileSync(PUBLIK + f, "utf8"))]).filter(([, r]) => r.length), []);
+});
