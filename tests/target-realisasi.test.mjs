@@ -55,3 +55,10 @@ test("kunci kamus tg2.* setara id dan en, dan dipakai kode ada", () => {
   for (const st of ["tercapai", "di-jalur", "tertinggal", "jauh-tertinggal", "tidak-ada-data"]) assert.ok("tg2.st." + st in id);
   for (const kt of ["semua", "bauran", "kapasitas", "emisi", "bahan-bakar", "kendaraan", "daerah"]) assert.ok("tg2.kat." + kt in id);
 });
+test("KEN berangkat dari angka ESDM (E-15) dan sejalan dengan analisis proyeksi", () => {
+  const esdm = J("data/angka_kunci.json").angka.find((x) => x.id === "bauran_energi_primer"), k30 = o.target.find((x) => x.id === "ken-2030");
+  assert.equal(k30.terbaru.v, esdm.nilai);
+  assert.equal(k30.terbaru.t, esdm.tahun);
+  assert.match(k30.sumberPembanding.judul, /Energy Institute/);
+  assert.equal(k30.status, k30.terbaru.v + k30.lajuHistoris * (2030 - esdm.tahun) >= k30.nilai ? "di-jalur" : k30.status);
+});

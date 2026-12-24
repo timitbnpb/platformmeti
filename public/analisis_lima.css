@@ -1,0 +1,55 @@
+/* /analisis-lima (E-19): dua kolom penuh (kendali dan angka di kiri, grafik mengisi tinggi di kanan). Hanya token tema. */
+.al-isi{display:grid;gap:var(--gap);min-width:0;margin-top:var(--gap)}
+.al-isi>*{min-width:0}
+.al-bar{display:flex;flex-wrap:wrap;align-items:flex-start;gap:8px}
+.al-bar h2{margin:0 auto 0 0;font:700 var(--t-h2)/var(--lh-isi) var(--display);color:var(--head)}
+.al-bar details{order:1;flex:0 0 auto}
+.al-bar details[open]{flex-basis:100%}
+.al-bar summary{list-style:none;cursor:pointer;width:max-content}
+.al-bar summary::-webkit-details-marker{display:none}
+.al-lipat{margin-top:8px;padding:14px 18px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);line-height:var(--lh-isi)}
+.al-lipat ol,.al-lipat ul{margin:0;padding-left:20px;display:grid;gap:6px;max-width:90ch}
+.al-dua{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:var(--gap)}
+.al-kotak{display:flex;flex-direction:column;gap:14px;min-width:0;padding:16px 18px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card)}
+.al-kotak h3{margin:0;font:700 var(--t-h3)/var(--lh-isi) var(--display);color:var(--head)}
+.al-angka{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0}
+.al-angka>div{padding:10px 12px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.al-angka dt{color:var(--ink2);font-size:var(--t-kecil)}
+.al-angka dd{margin:2px 0 0;font:700 var(--t-angka)/1.2 var(--display);color:var(--head);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.al-angka dd small{display:block;font:400 var(--t-kecil)/var(--lh-isi) var(--font);color:var(--ink2)}
+.al-kendali{display:grid;gap:10px}
+.al-geser{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;align-items:center;font-size:var(--t-kecil)}
+.al-geser output{font-weight:700;color:var(--head);font-variant-numeric:tabular-nums;white-space:nowrap}
+.al-geser input{grid-column:1/-1;width:100%;min-height:32px;accent-color:var(--accent)}
+.al-medan{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:8px}
+.al-medan label,.al-pilih{display:grid;gap:4px;align-content:end;color:var(--ink2);font-size:var(--t-kecil);min-width:0}
+.al-medan input,.al-pilih select{width:100%;min-width:0;min-height:40px;padding:6px 10px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);color:var(--ink);font:400 var(--t-masukan) var(--font)}
+.al-kendali>.jm-tbl{justify-self:start}
+.al-catat{margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi)}
+.al-kanan>section{flex:1 1 0;display:flex;flex-direction:column;gap:6px;min-height:280px}
+.al-graf{position:relative;flex:1 1 auto;min-height:220px}
+.al-graf svg{position:absolute;inset:0;display:block;font:400 var(--t-kecil) var(--font);font-variant-numeric:tabular-nums}
+.al-graf text{fill:var(--ink2)}
+.al-graf .al-kuat{fill:var(--head);font-weight:700}
+.al-graf .al-kisi{stroke:var(--line)}
+.al-graf polyline{fill:none;stroke-width:2.5}
+.al-graf .al-g1{stroke:var(--accent)}
+.al-graf .al-g2{stroke:var(--head);stroke-dasharray:6 4}
+.al-graf .al-g3{stroke:var(--ink2)}
+.al-graf .al-g4{stroke:var(--warn);stroke-dasharray:2 3}
+.al-graf circle{stroke:none;fill:var(--head)}
+.al-graf .al-pita{fill:var(--accent);opacity:.14}
+.al-graf .al-arsir{fill:var(--ink2);opacity:.1}
+.al-graf .al-b1{fill:var(--accent)}
+.al-graf .al-b2{fill:var(--head)}
+.al-graf .al-b3{fill:var(--ink2);opacity:.55}
+.al-graf .al-b4{fill:var(--warn)}
+.al-legenda{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0;padding:0;list-style:none;color:var(--ink2);font-size:var(--t-kecil)}
+.al-legenda li{display:flex;align-items:center;gap:6px}
+.al-legenda i{width:14px;height:4px;border-radius:2px;background:var(--accent)}
+.al-legenda .al-b2{background:var(--head)}
+.al-legenda .al-b3{background:var(--ink2)}
+.al-legenda .al-b4{background:var(--warn)}
+.al-isi .jm-tabel button.al-nama{padding:0;border:0;background:none;color:var(--head);font:600 inherit;text-align:left;cursor:pointer;min-height:32px}
+.al-isi .jm-tabel tr.al-aktif>td{background:var(--soft-hijau)}
+@media (max-width:900px){.al-dua{grid-template-columns:minmax(0,1fr)}.al-kanan>section{flex:none;height:340px}}

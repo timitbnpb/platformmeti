@@ -27,10 +27,10 @@ export function lajuHistoris(seri) {
 }
 
 /* status: tercapai | di-jalur | tertinggal | jauh-tertinggal | tidak-ada-data */
-export function nilaiStatus({ seri, nilai, tahun, sebanding = true }, tSekarang) {
+export function nilaiStatus({ seri, nilai, tahun, sebanding = true, awal = null }, tSekarang) {
   const kosong = { status: 'tidak-ada-data', laju: null, butuh: null, rasio: null, capaian: null };
   if (!seri.length) return kosong;
-  const k = seri[seri.length - 1], laju = lajuHistoris(seri), capaian = (k.v / nilai) * 100;
+  const k = awal ?? seri[seri.length - 1], laju = lajuHistoris(seri), capaian = (k.v / nilai) * 100;
   const hasil = (status, butuh = null, rasio = null) => ({ status, laju, butuh, rasio, capaian });
   if (!sebanding) return { ...kosong, capaian };
   if (k.v >= nilai) return hasil('tercapai');
@@ -79,10 +79,12 @@ function definisi(R) {
   const rukn = D0.target.target.find((x) => x.id === 'rukn-2025-pembangkitan').seri;
   const seriRukn = Object.entries(rukn).filter(([y]) => +y <= 2034).map(([y, v]) => [+y, v]);
   const tglE = D0.ember.meta.diperbarui, tglT = D0.target.meta.diperbarui;
-  const primer = { seri: R.primerEI, sumber: { judul: 'Energy Institute via Our World in Data (energi primer, metode substitusi)', url: U.owid, tgl: tglT }, sumberNilai: 'EI' };
+  // E-15: angka utama ESDM. ESDM hanya punya satu angka, jadi laju tahunan dipinjam dari deret Energy Institute yang tampil sebagai pembanding.
+  const esdm = D0.angka.angka.find((x) => x.id === 'bauran_energi_primer');
+  const primer = { seri: R.primerEI, awal: { t: esdm.tahun, v: esdm.nilai, url: esdm.sumber.url }, sumber: { judul: esdm.sumber.nama, url: esdm.sumber.url, tgl: esdm.sumber.tanggal_periksa }, sumberPembanding: { judul: 'Energy Institute via Our World in Data (energi primer, metode substitusi)', url: U.owid, tgl: tglT }, sumberNilai: 'ESDM' };
   const embSum = { judul: 'Ember Yearly Electricity Data (porsi pembangkitan terbarukan, dihitung dari bioenergi+hidro+surya+bayu+terbarukan lain)', url: U.ember, tgl: tglE };
   const kapSum = { judul: 'Statistik Ketenagalistrikan 2024 (Tabel 3) dan 2020, Ditjen Ketenagalistrikan ESDM', url: U.stat, tgl: tglT };
-  const catEI = bil('Realisasi memakai bauran energi primer metode substitusi Energy Institute (10,95 persen, 2024); bukan angka resmi ESDM yang memasukkan biofuel dan biomassa, jadi selisih ke target bisa lebih lebar dari kenyataan resmi.', 'Actuals use the Energy Institute substitution-method primary energy mix (10.95 percent, 2024); not the official ESDM figure, which includes biofuels and biomass, so the gap to target may be wider than the official one.');
+  const catEI = bil('Realisasi memakai angka ESDM (15,75 persen, 2025). ESDM baru punya satu angka di sini, jadi laju per tahun dipinjam dari deret Energy Institute (10,95 persen, 2024) yang digambar sebagai pembanding. Status ini perkiraan.', 'Actuals use the ESDM figure (15.75 percent, 2025). Only one ESDM figure is available here, so the yearly pace is borrowed from the Energy Institute series (10.95 percent, 2024), drawn for comparison. This status is an estimate.');
   return [
     { id: 'ken-2025-lama', kat: 'bauran', nama: bil('KEN lama: bauran EBT energi primer 23% (2025)', 'Old KEN: 23% renewables in primary energy (2025)'), dokumen: 'PP 79/2014 tentang Kebijakan Energi Nasional (dicabut PP 40/2025)', pasal: 'Pasal 9 huruf f butir 1, hlm 8', url: U.ken79, satuan: 'persen', nilai: 23, tahun: 2025, ...primer, catatan: catEI, kunci: /bauran (energi|ebt)|kebijakan energi nasional/i },
     { id: 'ken-2030', kat: 'bauran', nama: bil('KEN 2025: bauran EBT energi primer 19-23% (2030)', 'KEN 2025: 19-23% renewables in primary energy (2030)'), dokumen: 'PP 40/2025 tentang Kebijakan Energi Nasional', pasal: 'Pasal 10 huruf a butir 1, hlm 16', url: U.ken40, satuan: 'persen', nilai: 19, maks: 23, tahun: 2030, ...primer, catatan: catEI, kunci: /bauran (energi|ebt)|kebijakan energi nasional/i },
@@ -113,13 +115,13 @@ export function bangun(D, hariIni) {
   D0 = D;
   const tSek = tahunPecahan(hariIni), R = rangkaian(D);
   const hasil = definisi(R).map((d) => {
-    const seri = d.seri.map((x) => ({ ...x, v: +x.v.toFixed(3) })), s = nilaiStatus({ seri, nilai: d.nilai, tahun: d.tahun, sebanding: d.sebanding !== false }, tSek);
-    const k = seri[seri.length - 1];
+    const seri = d.seri.map((x) => ({ ...x, v: +x.v.toFixed(3) })), s = nilaiStatus({ seri, nilai: d.nilai, tahun: d.tahun, sebanding: d.sebanding !== false, awal: d.awal }, tSek);
+    const k = d.awal ?? seri[seri.length - 1];
     const jalur = k && d.tahun > k.t ? [[+k.t.toFixed(3), k.v], [+d.tahun.toFixed(3), d.nilai]] : [];
     const proyeksi = k && s.laju != null && d.tahun > k.t ? [[+k.t.toFixed(3), k.v], [+d.tahun.toFixed(3), +(k.v + s.laju * (d.tahun - k.t)).toFixed(3)]] : [];
     const pejabat = D.berita.baris.filter((b) => d.kunci.test(b.judul) && KATA_RESMI.test(b.judul)).sort((a, b) => b.terbit.localeCompare(a.terbit)).slice(0, 4)
       .map((b) => ({ judul: b.judul, url: b.url, media: b.media, tanggal: b.terbit.slice(0, 10) }));
-    const { kunci, seri: _s, sumber, sumberNilai, ...sisa } = d; void kunci; void _s; void sumberNilai;
+    const { kunci, seri: _s, sumber, sumberNilai, awal: _a, ...sisa } = d; void _a; void kunci; void _s; void sumberNilai;
     return {
       ...sisa, seri, seriTarget: d.seriTarget ?? null, sumberRealisasi: sumber, jalur, proyeksi, pejabat,
       terbaru: k ? { t: k.t, v: k.v, tanggal: k.tgl ?? String(Math.floor(k.t)), url: k.url ?? sumber.url } : null,
@@ -142,7 +144,7 @@ export function bangun(D, hariIni) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const arg = process.argv.find((a) => a.startsWith('--tanggal='));
   const hari = arg ? arg.slice(10) : new Date().toISOString().slice(0, 10);
-  const D = { target: baca('target.json'), ember: baca('ember_bulanan.json'), berita: baca('berita.json'), rued: baca('rued_capaian.json') };
+  const D = { target: baca('target.json'), ember: baca('ember_bulanan.json'), berita: baca('berita.json'), rued: baca('rued_capaian.json'), angka: baca('angka_kunci.json') };
   const o = bangun(D, hari);
   fs.writeFileSync(path.join(AKAR, 'public/data/target_realisasi.json'), JSON.stringify(o) + '\n');
   console.log('target_realisasi:', o.jumlah, 'target;', o.target.map((x) => x.id + '=' + x.status + (x.rasioLaju != null ? '(' + x.rasioLaju + ')' : '')).join(' '));
