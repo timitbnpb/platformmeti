@@ -84,8 +84,8 @@ export function pasangTabel(el, opsi) {
     wadahChip.innerHTML = kolom.filter((c) => c.saring).map((c) => {
       const p = pilihan(c);
       if (!p.length) return "";
-      if (p.length <= CHIP_MAKS) return `<div class="jm-tk-grup" role="group" aria-label="${esc(c.judul)}"><span class="jm-tk-j">${esc(c.judul)}</span>${p.map(([v, n]) => `<button type="button" class="jm-tk-c-b" data-tb="chip" data-k="${esc(c.k)}" data-v="${esc(v)}" aria-pressed="${ada(c.k, v) ? "true" : "false"}">${esc(labelNilai(c, v))}${nHtml(n)}</button>`).join("")}</div>`;
-      return `<label class="jm-tk-grup"><span class="jm-tk-j">${esc(c.judul)}</span><input class="jm-isian jm-tk-pilih" list="${esc(`${idDaftar}-${c.k}`)}" data-tb-k="${esc(c.k)}" data-k="${esc(c.k)}" placeholder="${esc(t("tbl.pilih_nilai"))}" autocomplete="off">
+      if (p.length <= CHIP_MAKS) return `<div class="jm-tk-grup" role="group" aria-label="${esc(c.judul)}"><span class="jm-tk-jg">${esc(c.judul)}</span>${p.map(([v, n]) => `<button type="button" class="jm-tk-c-b" data-tb="chip" data-k="${esc(c.k)}" data-v="${esc(v)}" aria-pressed="${ada(c.k, v) ? "true" : "false"}">${esc(labelNilai(c, v))}${nHtml(n)}</button>`).join("")}</div>`;
+      return `<label class="jm-tk-grup"><span class="jm-tk-jg">${esc(c.judul)}</span><input class="jm-isian jm-tk-pilih" list="${esc(`${idDaftar}-${c.k}`)}" data-tb-k="${esc(c.k)}" data-k="${esc(c.k)}" placeholder="${esc(t("tbl.pilih_nilai"))}" autocomplete="off">
         <datalist id="${esc(`${idDaftar}-${c.k}`)}">${p.map(([v, n]) => `<option value="${esc(labelNilai(c, v))}">${n === null ? "" : esc(angka(n))}</option>`).join("")}</datalist></label>`;
     }).join("");
     if (fokus) [...wadahChip.querySelectorAll("[data-k]")].find((x) => x.dataset.k === fokus.k && x.dataset.v === fokus.v)?.focus();

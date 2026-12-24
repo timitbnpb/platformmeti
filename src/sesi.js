@@ -42,15 +42,19 @@ async function masuk(req, env) {
 
   await hak.kurangiLaju(env, kunciSurel, MASUK_JENDELA);
   // Rehash ke iterasi lebih tinggi butuh hak.rehashSandi (ubahSandi mencabut sesi dan mereset wajib_ganti). Dilewati bila belum ada.
+  let sandi = akun.sandi; // hash yang dibuktikan; sesi dan tiket hanya dibuat selama masih itu
   if (perluRehash(akun.iterasi) && hak.rehashSandi) {
     const h = await hashSandi(b.sandi);
-    await hak.rehashSandi(env, akun.id, h.hash, h.garam, h.iterasi);
+    if (await hak.rehashSandi(env, akun.id, h.hash, h.garam, h.iterasi, akun.sandi)) sandi = h.hash;
   }
+  const bukti = { sandi, surel: akun.surel };
   // Akun ber-TOTP (opt-in, 0052): sandi benar belum membuat sesi; tiket 5 menit untuk POST /api/masuk/totp.
-  const tiket = await mintaLangkahDua(env, akun.id, "sandi");
+  const tiket = await mintaLangkahDua(env, akun.id, "sandi", null, bukti);
+  if (tiket === false) return gagal("masuk_gagal");
   if (tiket) return json({ perlu_totp: true, tiket }, 200, { "cache-control": "private, no-store" });
   const token = acak(32);
-  await hak.catatSesi(env, { idHash: await sha(token), akunId: akun.id, peran: akun.peran, sampai: Math.floor(Date.now() / 1000) + UMUR, ipHash: ip, info: infoSesi(req) });
+  const s = await hak.catatSesi(env, { idHash: await sha(token), akunId: akun.id, peran: akun.peran, sampai: Math.floor(Date.now() / 1000) + UMUR, ipHash: ip, info: infoSesi(req), ...bukti });
+  if (!s.ok) return gagal("masuk_gagal"); // reset, ganti surel, atau nonaktif menyela
   return json({ peran: akun.peran, nama: akun.nama, bahasa: akun.bahasa, wajib_ganti: !!akun.wajib_ganti }, 200, { "set-cookie": cookie(token, UMUR) });
 }
 
@@ -67,7 +71,7 @@ async function saya(req, env, ctx, p) {
   if (!a) return json({ masuk: false }, 200, kepala);
   // wilayah_kode: provinsi tautan pengurus METI Wilayah (0019) atau null; menentukan tombol "Kelola" di profil wilayah.
   const wk = await hak.wilayahKode(env, a).catch(() => null);
-  return json({ masuk: true, peran: a.peran, nama: a.nama, bahasa: a.bahasa, cakupan_prov: a.cakupan_prov, super: a.peran === "super", wajib_ganti: a.wajib_ganti, wilayah_kode: wk || null }, 200, kepala);
+  return json({ masuk: true, id: a.id, peran: a.peran, nama: a.nama, bahasa: a.bahasa, cakupan_prov: a.cakupan_prov, super: a.peran === "super", wajib_ganti: a.wajib_ganti, wilayah_kode: wk || null }, 200, kepala);
 }
 
 async function aktivasi(req, env) {
@@ -93,7 +97,7 @@ async function gantiSandi(req, env, ctx, p) {
   const a = await hak.cariAkunUntukMasuk(env, akun.surel);
   if (!a || !(await cocokSandi(b.lama, a.sandi, a.garam, a.iterasi))) return gagal("masuk_gagal");
   const h = await hashSandi(b.baru);
-  await hak.ubahSandi(env, akun.id, h.hash, h.garam, h.iterasi, p.sesi.idHash);
+  if (!(await hak.ubahSandi(env, akun.id, h.hash, h.garam, h.iterasi, p.sesi.idHash, a.sandi)).ok) return gagal("masuk_gagal"); // reset atau cabut sesi menyela
   return json({ ok: true });
 }
 

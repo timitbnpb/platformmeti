@@ -72,7 +72,8 @@ export const rute = {
     if ((await hak.catatLaju(env, "ganti-sandi:gs" + akun.id, 3600)) > 5) return gagal("laju_terlampaui");
     const a = await hak.cariAkunUntukMasuk(env, akun.surel);
     if (!a || !(await cocokSandi(b.sandi, a.sandi, a.garam, a.iterasi))) return gagal("masuk_gagal");
-    return json(await hak.gantiSurelAjukan(env, akun, surel, alasan), 201, PRIVAT);
+    const r = await hak.gantiSurelAjukan(env, akun, surel, alasan, a.sandi);
+    return r ? json(r, 201, PRIVAT) : gagal("masuk_gagal");
   },
 
   "GET /api/admin/ganti-surel": async (req, env, ctx, p) => {

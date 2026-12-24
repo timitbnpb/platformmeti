@@ -1,4 +1,4 @@
--- 0057_akun_kelola.sql: pengajuan ganti surel milik sendiri, masa sandi sementara (72 jam), riwayat gagal masuk per akun. Idempoten.
+-- 0075_akun_kelola.sql: pengajuan ganti surel milik sendiri, masa sandi sementara (72 jam), riwayat gagal masuk per akun. Idempoten.
 -- Tabel pendamping (ALTER ADD COLUMN tidak idempoten).
 CREATE TABLE IF NOT EXISTS ganti_surel (
   id INTEGER PRIMARY KEY AUTOINCREMENT,

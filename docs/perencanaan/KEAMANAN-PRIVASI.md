@@ -86,6 +86,9 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Masuk dua langkah TOTP (sisa audit 29), opt-in; milik sendiri semua peran, rahasia terenkripsi AES-GCM, kode pemulihan hanya hash; tidak ada peran yang membaca rahasia; admin dan super hanya bisa mematikannya untuk akun lain menurut aturan 12 {akun_totp} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 | Survei anggota tahunan (sisa audit 69); satu jawaban terstruktur per akun per tahun, hanya miliknya, tanpa teks bebas {survei_tahunan} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 | Agregat survei tahunan (sisa audit 69); hasil fungsi, sel di bawah 5 ditekan, tahun dengan penjawab di bawah 5 tidak keluar {survei_agregat} | - | - | B | - | - | B | B |
+| Pengajuan ganti surel; akun hanya miliknya, antrean dan putusan hanya admin dan super, admin tidak melihat milik super; gugur saat kredensial direset atau akun dinonaktifkan {ganti_surel} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Riwayat masuk per akun (90 hari, IP hanya 8 hex dari hash); akun super hanya super {riwayat_masuk} | - | - | - | - | - | B | B |
+| Pemberitahuan (lonceng): hasil fungsi, isinya menurut peran dan baris milik sendiri {pemberitahuan} | - | B | B | B | B | B | B |
 
 Penjelasan dan aturan sel:
 
@@ -103,7 +106,7 @@ Penjelasan dan aturan sel:
 
 12. **Kelola akun orang lain.** Sandi sementara, tautan aktivasi, ganti surel, mematikan dua langkah, dan status akun: admin hanya untuk akun di bawah admin; akun admin dan super hanya oleh super; tak seorang pun untuk akunnya sendiri. Admin juga tidak mengubah peran admin lain. Sandi sementara berlaku 72 jam, wajib diganti, tampil sekali, hanya hash disimpan. Alasan wajib dan tercatat di jejak. Ganti surel mencabut sesi, tautan aktivasi, dan tautan Google.
 13. **Ganti surel sendiri** hanya lewat pengajuan (sandi sekarang wajib, satu aktif per akun, maks 5 per 30 hari) yang diputus admin menurut aturan 12.
-14. **Riwayat masuk** per akun (90 hari, IP hanya 8 hex dari hash harian): admin dan super; akun super hanya super. **Pemberitahuan**: tiap akun masuk, isinya menurut peran dan baris miliknya.
+14. **Riwayat masuk** per akun (90 hari, IP hanya 8 hex dari hash harian): admin dan super; akun super hanya super. Jejak akun dan pengajuan surel milik super juga tidak tampak bagi admin. **Pemberitahuan**: tiap akun masuk, isinya menurut peran dan baris miliknya.
 
 **Tiap baris = satu uji "peran salah DITOLAK" di RU.** Uji dibangkitkan dari satu objek `MATRIKS` di `src/hak.js` yang sama dengan tabel ini: untuk tiap (jenis data, peran, aksi) yang bernilai `-` atau di luar kualifikasi, uji membuktikan ditolak (HTTP 401 untuk PB di rute terkunci, 403 untuk peran lain); untuk yang bernilai B atau T, uji membuktikan diizinkan dan, untuk WL, bahwa baris provinsi lain ditolak. Perubahan `MATRIKS` tanpa perubahan tabel ini membuat `tests/hak.test.mjs` merah (gerbang `gerbang-matriks-sinkron` membandingkan keduanya).
 

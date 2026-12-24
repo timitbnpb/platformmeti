@@ -66,6 +66,7 @@ const BEKU = {
   "0054_regulasi_status.sql": "591a26430cb558d2d7258980281807736144b6be7ceffbbd6e800262a3d2ba21",
   "0055_survei_tahunan.sql": "0b4b066553804cd7606c6ff4d5d21cdf3b926910408fb9badf31f88fbe039142",
   "0056_koreksi_dataset.sql": "37f95ee8281622d7b5a6dcc864a860f59f99a1df27235c5d8bf8d3fcb689c4a7",
+  "0075_akun_kelola.sql": "1fdc87c19836fc92abd47e00f02a4b15c9b119ac18ae629a632c044023c85d71",
 };
 const berkas = readdirSync(DIR).filter((f) => f.endsWith(".sql")).sort();
 
