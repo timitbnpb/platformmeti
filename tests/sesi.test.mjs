@@ -249,6 +249,11 @@ test("E-02 ringkasan publik: beranda dan tiga potretnya terbuka, tanpa orang, ko
   assert.ok(Buffer.byteLength(teks) < 40 * 1024);
 });
 
+test("sesi yang dicabut: pengalihan ke /masuk membersihkan salinan data di peramban; tamu tanpa kuki tidak", async () => {
+  assert.equal((await kirim(minta("/proyek", { cookie: "sesi=tokenmati" }))).headers.get("clear-site-data"), '"cache"');
+  assert.equal((await kirim(minta("/proyek"))).headers.get("clear-site-data"), null);
+});
+
 test("R15 rincian di balik login: tamu 302/401, alur masuk dan aset login 200, token ICS", async () => {
   for (const j of ["/data/proyek.json", "/data/orang.json", "/data/organisasi.json", "/o/x", "/geo/x.json", "/sitemap.xml", "/kalender", "/teknologi/surya"]) {
     const r = await kirim(minta(j));

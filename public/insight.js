@@ -1,7 +1,7 @@
 /* /insight: temuan dan tren dihitung saat render dari /data/*.json. Kartu tanpa data disembunyikan. Grafik SVG tanpa pustaka. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { nanti, esc, hantuHtml, ikon } from "/inti/umum.js";
-import { t, ada, tanggal } from "/i18n.js";
+import { t, ada, tanggal, namaBulan } from "/i18n.js";
 import { pasangBagi, IKON_BAGI } from "/insight_bagi.js";
 import { kolom, batang, dumbbell, garis } from "/grafik.js";
 import { pilihHtml, tabTautan } from "/inti/komponen.js";
@@ -200,7 +200,7 @@ function cKarbon() {
   const a = B[B.length - 1], tot = jumlah(B.map((r) => r.volume_tco2e));
   return {
     id: "karbon", topik: "karbon", bobot: 65, est: true,
-    judul: t("ins.kar.j", { v: num(a.volume_tco2e), bulan: a.periode, ytd: num(a.volume_ytd_tco2e), nilai: num(a.nilai_idr / 1e6) }),
+    judul: t("ins.kar.j", { v: num(a.volume_tco2e), bulan: `${namaBulan(a.periode + "-01", "panjang")} ${a.periode.slice(0, 4)}`, ytd: num(a.volume_ytd_tco2e), nilai: num(a.nilai_idr / 1e6) }),
     nilai: num(a.volume_tco2e), satuan: "tCO2e",
     penyebut: t("ins.kar.bulan", { n: B.length, tot: num(tot) }),
     chart: () => kolom(B.map((r) => ({ label: blnPendek(r.periode), v: r.volume_tco2e })), { rata: Math.round(tot / B.length), teksRata: t("ins.g.rata", { v: num(tot / B.length) }), label: t("ins.kar.chart") }),

@@ -1,5 +1,5 @@
 import { khUbin } from "/inti/kh.js";
-import { t, ada, angka, tanggal } from "/i18n.js";
+import { t, ada, angka, tanggal, namaBulan as namaBulanDari } from "/i18n.js";
 import { esc, nanti, ikon, hantuHtml, kosongHtml, galatHtml, api } from "/inti/umum.js";
 import { pilihHtml, exHtml, sumberHtml } from "/inti/komponen.js";
 import { tautOrg, siapTautan, rinci } from "/inti/tautan.js";
@@ -27,7 +27,7 @@ const bulanDari = (tgl) => tgl.slice(0, 7);
 const utc = (s) => { const [y, m, h] = s.split("-").map(Number); return Date.UTC(y, m - 1, h); };
 const iso = (ms) => new Date(ms).toISOString().slice(0, 10);
 const hariKe = (s) => (new Date(utc(s)).getUTCDay() + 6) % 7; // 0 = Senin
-const namaBulan = (ym) => tanggal(ym + "-01", { gaya: "panjang" }).split(" ").slice(1, -1).join(" ");
+const namaBulan = (ym) => namaBulanDari(ym + "-01", "panjang");
 const geser = (ym, n) => { const [y, m] = ym.split("-").map(Number); return new Date(Date.UTC(y, m - 1 + n, 1)).toISOString().slice(0, 7); };
 const efektif = () => (HP.matches ? "agenda" : S.tampil);
 
@@ -125,7 +125,7 @@ function pekanHtml(rows) {
 /* ---------- agenda ---------- */
 function barisHtml(b) {
   const rentang = b.akhir > b.tanggal, d = b.tanggal;
-  const tgl = `<span class="kal-tgl"><b class="${rentang ? "kal-rg" : ""}">${rentang ? `${+d.slice(8)}-${+b.akhir.slice(8)}` : +d.slice(8)}</b><span>${esc(tanggal(d).split(" ")[1])}</span><small>${esc(t("kal.hari." + hariKe(d)))}</small></span>`;
+  const tgl = `<span class="kal-tgl"><b class="${rentang ? "kal-rg" : ""}">${rentang ? `${+d.slice(8)}-${+b.akhir.slice(8)}` : +d.slice(8)}</b><span>${esc(namaBulanDari(d))}</span><small>${esc(t("kal.hari." + hariKe(d)))}</small></span>`;
   const sm = sumberTeks(b.sumber, FMT), mt = mitraTeks(b), th = thumb(b);
   return `<li><button type="button" class="kal-baris${th ? " kal-baris-g" : ""}" id="acara-${esc(b.id)}" data-acara="${esc(b.id)}">${tgl}<span class="kal-isi"><strong>${esc(b.judul)}</strong>
     ${mt ? `<span class="kal-meta">${ikon("orang", 16)}<span>${esc(mt)}</span></span>` : ""}
@@ -322,7 +322,7 @@ function sumberHtmlPop(b) {
 }
 function kartuTerkait(x) {
   const th = thumb(x), mt = mitraTeks(x);
-  return `<li><button type="button" class="kal-trk" data-acara="${esc(x.id)}"><span class="kal-tgl"><b>${+x.tanggal.slice(8)}</b><span>${esc(tanggal(x.tanggal).split(" ")[1])}</span></span>
+  return `<li><button type="button" class="kal-trk" data-acara="${esc(x.id)}"><span class="kal-tgl"><b>${+x.tanggal.slice(8)}</b><span>${esc(namaBulanDari(x.tanggal))}</span></span>
     <span class="kal-isi"><strong>${esc(x.judul)}</strong>${mt ? `<span class="kal-meta">${ikon("orang", 16)}<span>${esc(mt)}</span></span>` : ""}${pilJenis(x.jenis)}</span>${th}</button></li>`;
 }
 function bukaAcara(id, opener) {

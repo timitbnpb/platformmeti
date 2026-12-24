@@ -235,7 +235,8 @@ async function halaman(req, env, url, akun) {
   if (path === "/kalender.ics" && (req.method === "GET" || req.method === "HEAD") && (akun || (await icsSah(env, url.searchParams.get("t"))))) return halamanPrivat(await icsLengkap(env, req, url));
   if (!akun && !PUBLIK.test(path)) {
     if (path === "/kalender.ics") return gagal("belum_masuk", 401, PRIVAT);
-    return new Response(null, { status: 302, headers: { location: "/masuk?ke=" + encodeURIComponent(path + url.search), ...PRIVAT } });
+    return new Response(null, { status: 302, headers: { location: "/masuk?ke=" + encodeURIComponent(path + url.search), ...PRIVAT,
+      ...(/(?:^|;\s*)sesi=\w/.test(req.headers.get("cookie") || "") && { "clear-site-data": '"cache"' }) } });
   }
   if (req.method === "GET" || req.method === "HEAD") {
     const ke = tujuanAlihTek(url);
@@ -307,8 +308,8 @@ async function halaman(req, env, url, akun) {
   const aset = await env.ASSETS.fetch(req);
   // /a/* disimpan peramban setahun (_headers); saat versi berganti, berkas yang belum atau sudah tidak ada jangan ikut tersimpan sebagai 404
   if (path.startsWith("/a/") && !aset.ok && aset.status !== 304) { const h = new Headers(aset.headers); h.set("Cache-Control", "no-store"); return new Response(aset.body, { status: aset.status, headers: h }); }
-  // Data beralamat versi (?v= dipasang hasil terbit) tidak pernah berubah isi: simpan 30 hari di peramban ini saja; keluar akun membersihkannya (clear-site-data di /api/keluar).
-  if (aset.ok && /^\/(data|geo)\//.test(path) && /^[0-9a-f]{10}$/.test(url.searchParams.get("v") || "")) { const r = new Response(aset.body, aset); r.headers.set("cache-control", "private, max-age=2592000, immutable"); return r; }
+  // Data beralamat versi (?v= dipasang hasil terbit) tidak pernah berubah isi: simpan 30 hari di peramban ini saja; keluar akun membersihkannya (clear-site-data di /api/keluar), begitu juga sesi yang dicabut. Data orang dan lembaga cukup sehari, sebab sesi yang habis sendiri tidak meninggalkan tanda.
+  if (aset.ok && /^\/(data|geo)\//.test(path) && /^[0-9a-f]{10}$/.test(url.searchParams.get("v") || "")) { const r = new Response(aset.body, aset); r.headers.set("cache-control", `private, max-age=${/\/(orang|organisasi|pengurus|pakar)[\w.-]*\.json$|\/cari\/(orang|org|pakar)/.test(path) ? 86400 : 2592000}, immutable`); return r; }
   return aset;
 }
 

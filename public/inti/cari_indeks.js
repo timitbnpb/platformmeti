@@ -1,6 +1,6 @@
 /* Pemuat indeks cari (G2): /data/cari/<jenis>.json dimuat malas per jenis (dibangun scripts/pipa/indeks_cari.mjs), dinormalkan sekali di sini.
    Dipakai palet (cari_global.js) dan halaman /cari (cari.js). Peringkat ada di cari_rumus.js. */
-import { t, bahasa } from "/i18n.js";
+import { t, bahasa, bahasaData } from "/i18n.js";
 import { norm, jerami } from "/inti/cari_rumus.js";
 
 /* urutan tampil; kunci i18n literal agar terbaca gerbang-i18n: [jenis, kunci kamus, ikon sprite] */
@@ -13,7 +13,7 @@ export const JENIS = [
   ["wilayah", "cari.g.wilayah", "wilayah"], ["halaman", "cari.g.halaman", "tautan"],
 ];
 const sedia = new Map();   // jenis -> Promise<butir[]>
-const ratakan = (a) => a.map((e) => { const judul = e.k ? t(e.k) : e.n?.[bahasa()] || e.j; return { g: e.g, judul, sub: e.s || "", href: e.u, j: norm(judul), h: jerami(judul, e.s, e.x), tek: e.t, st: e.st, logo: !!e.l, lambang: e.p, luar: !!e.e, bukti: e.b }; });
+const ratakan = (a) => a.map((e) => { const judul = e.k ? t(e.k) : e.n?.[bahasa()] || (bahasaData() === "en" && e.n?.en) || e.j; return { g: e.g, judul, sub: (bahasaData() === "en" && e.sn) || e.s || "", href: e.u, j: norm(judul), h: jerami(judul, e.s, e.x), tek: e.t, st: e.st, logo: !!e.l, lambang: e.p, luar: !!e.e, bukti: e.b }; });
 
 const ambil = (f) => fetch(`/data/cari/${f}`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
 /** Muat satu jenis (cache). Gagal -> Promise ditolak dan cache dibuang agar bisa dicoba lagi. */

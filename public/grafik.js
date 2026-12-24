@@ -39,11 +39,14 @@ export function pil(x, y, teks, { fs = 12, anchor = "start", kelas = "jm-gf-pil"
   return [`<rect class="${kelas}" x="${x0.toFixed(1)}" y="${y.toFixed(1)}" width="${w.toFixed(1)}" height="${h}" rx="${h / 2}"/><text class="jm-gf-pilt" x="${(x0 + w / 2).toFixed(1)}" y="${(y + h / 2 + fs * 0.35).toFixed(1)}" text-anchor="middle" font-size="${fs}">${esc(teks)}</text>`.replace(' style-x=""', ""), w];
 }
 
+/* Margin kiri selebar label sumbu Y terpanjang: angka yang terpotong terbaca sebagai angka lain. */
+const kiri = (mx, d, fs) => Math.max(38, Math.ceil(fmt(mx, d).length * (fs - 1) * 0.62) + 12);
+
 /* Kolom: items [{label, v, sorot?, tip?}]. Puncak diberi pil, sorot default = puncak. rata: garis putus-putus. */
 export const kolom = (...a) => bungkus((W) => gambar_kolom(W, ...a));
 function gambar_kolom(W, items, { rata = null, teksRata = "", d = 0, label = "", nilai = true } = {}) {
-  const { M, fs } = ukuran(W), H = M ? 240 : 220, L = 38, R = 10, T = 34, B = H - 28, n = items.length;
-  const mx = Math.max(1, ...items.map((x) => x.v), rata ?? 0), gap = (W - L - R) / n, bw = gap * 0.68, Y = (v) => B - (v / mx) * (B - T);
+  const { M, fs } = ukuran(W), H = M ? 240 : 220, R = 10, T = 34, B = H - 28, n = items.length;
+  const mx = Math.max(1, ...items.map((x) => x.v), rata ?? 0), L = kiri(mx, d, fs), gap = (W - L - R) / n, bw = gap * 0.68, Y = (v) => B - (v / mx) * (B - T);
   const ip = items.reduce((m, x, i) => (x.v > items[m].v ? i : m), 0), adaS = items.some((x) => x.sorot), langkah = Math.max(1, Math.ceil((n * (Math.max(1, ...items.map((x) => String(x.label).length)) * fs * 0.6 + 8)) / (W - L - R)));
   let g = [0, 0.5, 1].map((f) => `<line class="jm-gf-grid" x1="${L}" x2="${W - R}" y1="${Y(mx * f).toFixed(1)}" y2="${Y(mx * f).toFixed(1)}"/><text class="jm-gf-t2" x="${L - 6}" y="${(Y(mx * f) + 4).toFixed(1)}" text-anchor="end" font-size="${fs - 1}">${esc(fmt(mx * f, d && mx < 10 ? 1 : 0))}</text>`).join("");
   items.forEach((x, i) => {
@@ -62,7 +65,7 @@ function gambar_kolom(W, items, { rata = null, teksRata = "", d = 0, label = "",
 export const batang = (...a) => bungkus((W) => gambar_batang(W, ...a));
 function gambar_batang(W, rows, { maks, ref = null, teksRef = "", label = "" } = {}) {
   const { M, fs, L: kiri } = ukuran(W), tumpuk = rows.some((r) => r.label.length * fs * 0.58 > kiri - (r.img ? 34 : 10));
-  const L = tumpuk ? 0 : kiri, rh = tumpuk ? 42 : M ? 34 : 28, R = M ? 70 : 84, T = ref != null ? 18 : 4, H = T + rows.length * rh + 4;
+  const L = tumpuk ? 0 : kiri, rh = tumpuk ? 42 : M ? 34 : 28, R = Math.max(M ? 70 : 84, ...rows.map((r) => String(r.teks ?? fmt(r.v)).length * fs * 0.6 + 12)), T = ref != null ? 18 : 4, H = T + rows.length * rh + 4;
   const mx = maks ?? Math.max(1, ...rows.map((r) => (r.v0 ?? 0) + r.v), ref ?? 0), X = (v) => (v / mx) * (W - L - R), bt = 10;
   const ip = rows.findIndex((r) => r.sorot), s = ip < 0 ? 0 : ip;
   let g = "";
@@ -98,8 +101,8 @@ function gambar_dumbbell(W, rows, { kepA = "", kepB = "", d = 0, label = "" } = 
 /* Garis waktu: labels [str], seri [{nama, v:[angka|null], sorot?}]. Seri sorot hijau, lainnya abu; label langsung di ujung kanan, titik akhir ditebalkan. */
 export const garis = (...a) => bungkus((W) => gambar_garis(W, ...a));
 function gambar_garis(W, labels, seri, { area = false, d = 0, label = "", teksAkhir = true } = {}) {
-  const { M, fs } = ukuran(W), H = M ? 240 : 220, L = 38, R = M ? 108 : 130, T = 14, B = H - 28, n = labels.length;
-  const mx = Math.max(1, ...seri.flatMap((s) => s.v.filter((x) => x != null))) * 1.1, X = (i) => L + (n > 1 ? (i / (n - 1)) * (W - L - R) : 0), Y = (v) => B - (v / mx) * (B - T);
+  const { M, fs } = ukuran(W), H = M ? 240 : 220, R = M ? 108 : 130, T = 14, B = H - 28, n = labels.length;
+  const mx = Math.max(1, ...seri.flatMap((s) => s.v.filter((x) => x != null))) * 1.1, L = kiri(mx, d, fs), X = (i) => L + (n > 1 ? (i / (n - 1)) * (W - L - R) : 0), Y = (v) => B - (v / mx) * (B - T);
   let g = [0, 1 / 3, 2 / 3, 1].map((f) => `<line class="jm-gf-grid" x1="${L}" x2="${W - R}" y1="${Y(mx * f).toFixed(1)}" y2="${Y(mx * f).toFixed(1)}"/><text class="jm-gf-t2" x="${L - 6}" y="${(Y(mx * f) + 4).toFixed(1)}" text-anchor="end" font-size="${fs - 1}">${esc(fmt(mx * f, d && mx < 10 ? 1 : 0))}</text>`).join("");
   const langkah = Math.max(1, Math.ceil(n / (M ? 5 : 8)));
   g += labels.map((l, i) => (i % langkah === 0 || i === n - 1 ? `<text class="jm-gf-t2" x="${X(i).toFixed(1)}" y="${B + 16}" text-anchor="${i === n - 1 && n > 1 ? "end" : "middle"}" font-size="${fs}">${esc(l)}</text>` : "")).join("");

@@ -41,7 +41,7 @@ export function bangun(pasangan, tanggal, acuan, judul = {}) {
     const l = kumpulan(lama), k = kumpulan(kini);
     for (const kunci of new Set([...l.keys(), ...k.keys()])) {
       const b = beda(l.get(kunci) || [], k.get(kunci) || []);
-      if (b) K.push({ id: berkas.replace(/\.json$/, '') + (kunci && kunci !== 'baris' ? '.' + kunci : ''), berkas, judul: judul[berkas] ?? null, ...b });
+      if (b && !/^(titik_ditolak|dikeluarkan)$/.test(kunci || '')) K.push({ id: berkas.replace(/\.json$/, '') + (kunci && kunci !== 'baris' ? '.' + kunci : ''), berkas, judul: judul[berkas] ?? null, ...b });
     }
   }
   K.sort((a, b) => b.baru + b.berubah + b.hilang - (a.baru + a.berubah + a.hilang) || a.id.localeCompare(b.id));

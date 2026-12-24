@@ -17,7 +17,8 @@ const isian = Object.fromEntries(q);
 delete isian.a;
 let D = null;
 
-const teksSat = (s) => (!s ? "" : s[0] === "=" ? s.slice(1) : t("alat.sat." + s));
+const teksSatuan = (s) => (s === "SBM" ? t("alat.sbm") : s);   // setara barel minyak: BOE di en
+const teksSat = (s) => (!s ? "" : s[0] === "=" ? teksSatuan(s.slice(1)) : t("alat.sat." + s));
 /** [angka tampil, satuan tampil] */
 function pisah(n, sat, d = 0) {
   if (n == null || (typeof n === "number" && !Number.isFinite(n))) return [t("alat.kosong"), ""];
@@ -50,7 +51,7 @@ function gambarDaftar() {
 }
 
 /* ---------- satu alat ---------- */
-const opsiTeks = (o) => (o.k ? t("alat.o." + o.k) : o.teks);
+const opsiTeks = (o) => (o.k ? t("alat.o." + o.k) : teksSatuan(o.teks));
 const gema = (m, n) => (/^rp/.test(m.sat || "") && n >= 1000 ? rupiah(n, { ringkas: n >= 1e6, desimal: n >= 1e6 ? 1 : 0 }) : "");
 
 const labelHtml = (m) => `<label for="${esc("m-" + m.k)}">${esc(t("alat.m." + (m.lb || m.k)))}</label>`;
@@ -83,7 +84,7 @@ function hitung() {
   if (!r) { $("alHasil").innerHTML = `<p class="jm-bantu">${esc(t("alat.lengkapi"))}</p>`; return v; }
   const [k, n, sat, d] = r.utama, [a, s] = pisah(n, sat, d);
   $("alHasil").innerHTML = `<p class="al-label">${esc(t("alat.h." + k))} ${hipPil()}</p><p class="al-utama"><b>${esc(a)}</b> <span>${esc(s)}</span></p>
-    <dl class="al-rinci">${r.rinci.map(([rk, x, rs, rd]) => `<div><dt>${esc(rs && rs[0] === "=" && rk[0] === "=" ? rk.slice(1) : t("alat.h." + rk))}</dt><dd>${esc(x == null && rk === "balik" ? t("alat.tak_kembali") : tulis(x, rs, rd))}</dd></div>`).join("")}</dl>
+    <dl class="al-rinci">${r.rinci.map(([rk, x, rs, rd]) => `<div><dt>${esc(rs && rs[0] === "=" && rk[0] === "=" ? teksSatuan(rk.slice(1)) : t("alat.h." + rk))}</dt><dd>${esc(x == null && rk === "balik" ? t("alat.tak_kembali") : tulis(x, rs, rd))}</dd></div>`).join("")}</dl>
     ${batangBlokHtml(r.batang)}${r.catatan.map(([c]) => `<p class="jm-bantu">${esc(t("alat.c." + c))}</p>`).join("")}`;
   pasangBar($("alHasil"));
   return v;
@@ -118,7 +119,7 @@ function unduh() {
   const baris = [
     [t("alat." + alat.id + ".judul")], [location.origin + tautan(v)], [],
     ...medan.map((m) => [t("alat.m." + (m.lb || m.k)), m.opsi ? opsiTeks(m.opsi.find((o) => o.v === v[m.k])) : v[m.k], teksSat(m.sat)]), [],
-    ...[r.utama, ...r.rinci].map(([k, n, sat]) => [k[0] === "=" ? k.slice(1) : t("alat.h." + k), n ?? t(k === "balik" ? "alat.tak_kembali" : "alat.kosong"), sat === "teks" ? "" : /^rp(_bulan|_tahun)?$/.test(sat) ? "Rp" : teksSat(sat)]), [],
+    ...[r.utama, ...r.rinci].map(([k, n, sat]) => [k[0] === "=" ? teksSatuan(k.slice(1)) : t("alat.h." + k), n ?? t(k === "balik" ? "alat.tak_kembali" : "alat.kosong"), sat === "teks" ? "" : /^rp(_bulan|_tahun)?$/.test(sat) ? "Rp" : teksSat(sat)]), [],
     ...[...medan.filter((m) => m.asal?.url).map((m) => [t("alat.m." + (m.lb || m.k)), m.asal.sumber, m.asal.url]), ...alat.sumber(D).map((s) => [t("alat.sumber"), judulSumber(s), s.url])],
     [t("alat.hipotesis_hasil")],
   ];

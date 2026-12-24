@@ -1,10 +1,10 @@
 /* Kartu analisis yang bisa ditanam di halaman mana pun:
-     import { kanonik } from "/inti/agregat_proyek.js";
-import { kartuAnalisis } from "/inti/analisis_kartu.js";
+     import { kartuAnalisis } from "/inti/analisis_kartu.js";
      kartuAnalisis("potensi-terpakai", el, { provinsi: "32", ringkas: true });
    Katalog /data/ruang_analisis.json, fungsi hitung murni /analisis/<grup>.js. Berkas data dimuat sekali per halaman.
    param: nilai pilihan analisis, plus ringkas (grafik dipotong + tautan buka penuh) dan onUbah(param). */
 import { t, angka, tanggal } from "/i18n.js";
+import { kanonik } from "/inti/agregat_proyek.js";
 import { esc, ikon, nanti, debounce, galatHtml, hantuHtml } from "/inti/umum.js";
 import { exHtml, pilihHtml, sumberHtml } from "/inti/komponen.js";
 import { buktiHtml } from "/inti/bukti.js";

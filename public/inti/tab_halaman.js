@@ -17,7 +17,7 @@ export const jangkarDalam = (el, tab, hash) => {
 };
 
 /** tab: [{ k, hash?, ikon, teks (kunci i18n), panel (id elemen), muat: () => Promise, cocok?: (hash) => boolean }]. Mengembalikan { buka(k) }. */
-export function tabHalaman(wadah, { label, tab }) {
+export function tabHalaman(wadah, { label, tab, judul: kunciJudul }) {
   const el = typeof wadah === "string" ? document.getElementById(wadah) : wadah;
   el.className = "jm-tab jm-tab-rata";
   el.setAttribute("role", "tablist");
@@ -29,10 +29,10 @@ export function tabHalaman(wadah, { label, tab }) {
     const q = new URLSearchParams(location.search).get("tab");
     return tab.find((d) => (d.cocok ? d.cocok(h) : h === "#" + (d.hash || d.k))) || tab.find((d) => d.k === q) || tab[0];
   };
-  const judul = document.title;
+  const awal = document.title, dasar = () => (kunciJudul ? t(kunciJudul) : awal);
   const buka = (k) => {
     const d = tab.find((x) => x.k === k) || tab[0];
-    document.title = d === tab[0] ? judul : `${t(d.teks)} | ${judul}`;
+    document.title = d === tab[0] ? dasar() : `${t(d.teks)} | ${dasar()}`;
     for (const b of el.querySelectorAll("[role=tab]")) { const on = b.dataset.tab === d.k; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; } // chrome urgent
     for (const x of tab) { const p = document.getElementById(x.panel); if (p) p.hidden = x.panel !== d.panel; }
     const pn = document.getElementById(d.panel); if (pn) { pn.setAttribute("role", "tabpanel"); pn.setAttribute("aria-labelledby", "tab-" + d.k); }

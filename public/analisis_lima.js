@@ -31,10 +31,10 @@ function garisSvg(w, h, { seri, pitaT = [], arsir = null, label, d = 0 }) {
   const xs = [...seri.flatMap((s) => s.titik.map((p) => p[0]))], x0 = Math.min(...xs), x1 = Math.max(...xs);
   const mx = bulatNaik(Math.max(0, ...seri.flatMap((s) => s.titik.map((p) => p[1])), ...pitaT.map((p) => p[2])));
   const mn = Math.min(0, ...seri.flatMap((s) => s.titik.map((p) => p[1])));
-  const L = 8 + N(mx, d).length * 8, R = 14, T = 10, B = h - 24;
+  const dy = d || (Number.isInteger((mx - mn) / 4) ? 0 : 1), L = 8 + Math.max(N(mx, dy).length, N(mn, dy).length) * 8, R = 14, T = 10, B = h - 24;   // selebar label sumbu yang benar-benar ditulis
   const X = (x) => L + ((x - x0) / (x1 - x0 || 1)) * (w - L - R), Y = (y) => B - ((y - mn) / (mx - mn || 1)) * (B - T);
   let g = "";
-  for (let i = 0; i <= 4; i++) { const v = mn + ((mx - mn) * i) / 4; g += `<line class="al-kisi" x1="${L}" x2="${Number(w - R)}" y1="${Number(Y(v))}" y2="${Number(Y(v))}"/>` + teks(L - 6, Y(v) + 4, N(v, d || (Number.isInteger((mx - mn) / 4) ? 0 : 1)), "end"); }
+  for (let i = 0; i <= 4; i++) { const v = mn + ((mx - mn) * i) / 4; g += `<line class="al-kisi" x1="${L}" x2="${Number(w - R)}" y1="${Number(Y(v))}" y2="${Number(Y(v))}"/>` + teks(L - 6, Y(v) + 4, N(v, dy), "end"); }
   if (arsir) g += `<rect class="al-arsir" x="${Number(X(arsir[0]))}" y="${Number(T)}" width="${Math.max(0, X(arsir[1]) - X(arsir[0]))}" height="${Number(B - T)}"/>`;
   const langkah = Math.max(1, Math.ceil((x1 - x0) / Math.max(2, Math.floor((w - L) / 56))));
   for (let x = x1; x >= x0; x -= langkah) g += teks(X(x), h - 6, String(x), x === x1 ? "end" : "middle");

@@ -29,7 +29,7 @@ test("O4 uji.yml: concurrency dan timeout", () => {
 });
 test("O5 wrangler.jsonc: run_worker_first array dengan negasi publik, binding versi", () => {
   const w = baca("wrangler.jsonc");
-  assert.match(w, /"run_worker_first": \["\/\*", "!\/fonts\/\*", "!\/inti\/\*", "!\/i18n\/\*", "!\/a\/\*"\]/);
+  assert.match(w, /"run_worker_first": \["\/\*", "!\/fonts\/\*", "!\/inti\/\*", "!\/i18n\/\*"\]/);   // /a/* lewat Worker: 404 di sana harus no-store, bukan tersimpan setahun
   assert.match(w, /"version_metadata": \{ "binding": "CF_VERSION_METADATA" \}/);
 });
 test("O6 _headers: js/css akar punya cache 300 dan /inti, /vendor tidak menggandakan", () => {

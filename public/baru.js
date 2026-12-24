@@ -2,7 +2,7 @@
    digabung, dikelompokkan per hari, paginasi bernomor. Membuka halaman ini menandai sudah dilihat (POST /api/baru/lihat) dan memadamkan titik di kepala.
    Judul dan isi catatan ditulis admin: tampil sebagai teks (esc), tidak pernah HTML; tautan hanya jalur dalam situs.
    INP: saringan jenis dan nomor halaman berubah seketika; daftar digambar lewat nanti(). */
-import { t, angka, tanggal, bahasaData } from "/i18n.js";
+import { t, ada, angka, tanggal, bahasaData } from "/i18n.js";
 import { api, esc, ikon, nanti, hantuHtml, galatHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { exHtml, pilihHtml } from "/inti/komponen.js";
@@ -15,7 +15,8 @@ const PER = 15, JENIS = ["semua", "fitur", "data", "dokumen"], IK = { fitur: "bi
 const S = { butir: [], jenis: "semua", hal: 1, galat: null };
 // B51: perubahan antarpotret (/data/perubahan_data.json, scripts/pipa/beda_potret.mjs)
 const U = { d: null, id: "", hal: 1 }, PER_U = 10, PIL_U = { baru: "jm-pil-ok", berubah: "jm-pil-warn", hilang: "jm-pil-bad" };
-const judulU = (k) => (k.judul?.[bahasaData() === "en" ? "en" : "id"] || k.berkas) + (k.id.includes(".") ? ` (${k.id.split(".")[1]})` : "");
+const judulU = (k) => { const f = "br2.kp." + k.berkas.replace(/\.json$/, ""); return ada(f) ? t(f) : k.judul?.id || k.berkas; };
+const kolomU = (a) => [...new Set(a.map((c) => (ada("br2.kl." + c) ? t("br2.kl." + c) : t("br2.kl.lain"))))].join(", ");
 const hariWib = (det) => new Date(det * 1000 + 7 * 3600e3).toISOString().slice(0, 10);
 const dalamSitus = (u) => (typeof u === "string" && /^\/[^/\\]/.test(u) ? u : "");
 
@@ -46,7 +47,7 @@ function ubahDaftar() {
   const el = akar.querySelector("#br2UbahDaftar"), k = U.d?.kumpulan.find((x) => x.id === U.id);
   if (!el || !k) return;
   const hal = Math.min(U.hal, Math.max(1, Math.ceil(k.contoh.length / PER_U))), total = k.baru + k.berubah + k.hilang;
-  const barisHtml = () => k.contoh.slice((hal - 1) * PER_U, hal * PER_U).map((c) => `<tr><td data-label="${esc(t("br2.ubah.k.data"))}">${esc(c.nama)}</td><td data-label="${esc(t("br2.ubah.k.jenis"))}"><span class="jm-pil ${PIL_U[c.jenis] || ""}">${esc(t("br2.ubah." + c.jenis))}</span></td><td data-label="${esc(t("br2.ubah.k.kolom"))}">${c.kolom ? `<code>${esc(c.kolom.join(", "))}</code>` : "-"}</td></tr>`).join("");
+  const barisHtml = () => k.contoh.slice((hal - 1) * PER_U, hal * PER_U).map((c) => `<tr><td data-label="${esc(t("br2.ubah.k.data"))}">${esc(c.nama)}</td><td data-label="${esc(t("br2.ubah.k.jenis"))}"><span class="jm-pil ${PIL_U[c.jenis] || ""}">${esc(t("br2.ubah." + c.jenis))}</span></td><td data-label="${esc(t("br2.ubah.k.kolom"))}">${c.kolom ? esc(kolomU(c.kolom)) : "-"}</td></tr>`).join("");
   el.innerHTML = `<p class="br2-catat">${["baru", "berubah", "hilang"].map((j) => `<span class="jm-pil ${PIL_U[j]}">${esc(t("br2.ubah." + j))} ${esc(angka(k[j]))}</span>`).join(" ")}</p>
     <div class="jm-gulir"><table class="jm-tabel"><thead><tr><th scope="col">${esc(t("br2.ubah.k.data"))}</th><th scope="col">${esc(t("br2.ubah.k.jenis"))}</th><th scope="col">${esc(t("br2.ubah.k.kolom"))}</th></tr></thead><tbody>${barisHtml()}</tbody></table></div>
     ${total > k.contoh.length ? `<p class="br2-catat">${esc(t("br2.ubah.contoh", { n: angka(k.contoh.length), total: angka(total) }))}</p>` : ""}${paginasiHtml({ hal, total: k.contoh.length, per: PER_U, satuan: "br2.ubah.u" })}`;

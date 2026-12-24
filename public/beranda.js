@@ -1,7 +1,7 @@
 /* Beranda (E-11): kondisi nasional, yang berubah minggu ini, peluang proyek. Tamu hanya melihat angka agregat (E-02); berita, peluang, dan agenda diambil sesudah masuk.
    Data: angka_kunci.json (angka nasional), beranda.json dan beranda_rinci.json (scripts/pipa/beranda.mjs), beranda_peta.json (jalur peta). Tidak ada angka nasional tertanam di sini. */
 import { mulaiHalaman } from "/inti/kepala.js";
-import { t, ada, angka, tanggal, bahasa } from "/i18n.js";
+import { t, ada, angka, tanggal, namaBulan, bahasa } from "/i18n.js";
 import { esc, ikon, nanti, hantuHtml, galatHtml } from "/inti/umum.js";
 import { exHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { pilStatus } from "/inti/ikon_tek.js";
@@ -103,7 +103,7 @@ function gambarAgenda() {
   if (!a.length) { gambarIsi(); return; }
   $("bdAgenda").innerHTML = exHtml({
     ikon: "kalender", topik: t("bd.agenda.ey"), judulHtml: esc(t("bd.agenda.j")),
-    isiHtml: `<ul class="bd-d">${a.map((x) => { const [h, b] = tanggal(x.tanggal).split(" "); return `<li><a class="bd-b" ${tautanHtml(x.tautan || "/kalender")}><time class="bd-tgl" datetime="${esc(x.tanggal)}"><b>${esc(h)}</b>${esc(b)}</time><span><strong>${esc(nama(x.judul))}</strong><small>${esc([tanggal(x.tanggal), x.tempat || x.provinsi].filter(Boolean).join(", "))}</small></span></a></li>`; }).join("")}</ul>`,
+    isiHtml: `<ul class="bd-d">${a.map((x) => { const h = +x.tanggal.slice(8, 10), b = namaBulan(x.tanggal); return `<li><a class="bd-b" ${tautanHtml(x.tautan || "/kalender")}><time class="bd-tgl" datetime="${esc(x.tanggal)}"><b>${esc(h)}</b>${esc(b)}</time><span><strong>${esc(nama(x.judul))}</strong><small>${esc([tanggal(x.tanggal), x.tempat || x.provinsi].filter(Boolean).join(", "))}</small></span></a></li>`; }).join("")}</ul>`,
     kakiHtml: lihatSemuaHtml("/kalender", t("bd.agenda.semua")),
   });
 }

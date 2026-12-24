@@ -95,6 +95,9 @@ export function tanggal(s, { gaya = "pendek", bahasa: b = aktif } = {}) {
   return `${h} ${(gaya === "panjang" ? BULAN_PANJANG : BULAN)[b === "en" ? "en" : "id"][bln - 1]} ${y}`;
 }
 
+/** Nama bulan saja menurut bahasa aktif: "Nov", "November", "11月". */
+export const namaBulan = (s, gaya = "pendek") => (tanggalSah(s) ? (gaya === "panjang" ? BULAN_PANJANG : BULAN)[aktif]?.[+String(s).slice(5, 7) - 1] ?? "" : "");
+
 const WIB = 7 * 3600;
 /** Detik unix -> "YYYY-MM-DD" zona WIB (tanpa pustaka tanggal). */
 export function tanggalDariUnix(unix) {

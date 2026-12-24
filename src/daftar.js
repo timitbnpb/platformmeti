@@ -64,6 +64,7 @@ export function periksaForm(b) {
 // Surel sudah terdaftar: tak ada baris D1, tetapi tokennya harus berperilaku persis seperti token asli (lacak, foto, bukti,
 // bayar online), kalau tidak keberadaan akun bisa ditebak. Catatan bayangan di R2 privat menampung isiannya; berkas unggahan dibuang.
 const kunciBayangan = (th) => `daftar/bayangan/${th}.json`;
+const kunciOrderBayangan = (order) => `daftar/bayangan-order/${order}.json`;
 async function bayangan(env, th) {
   const o = await env.BERKAS?.get(kunciBayangan(th));
   return o ? { d: await new Response(o.body).json(), etag: o.etag } : null;
@@ -192,6 +193,8 @@ export const rute = {
     const bay = (await bayangan(env, th))?.d;
     const p = bay ? (bay.iuran > 0 ? { nama: bay.nama, surel: bay.surel, gross: bay.iuran } : null) : await hak.onlineBuat(env, th, order);
     if (!p) return gagal("tidak_ditemukan");
+    // Pesanan dari catatan bayangan (surel sudah terdaftar) tidak punya baris D1: simpan rujukannya supaya pembayaran yang masuk tercatat untuk admin.
+    if (bay) await env.BERKAS.put(kunciOrderBayangan(order), JSON.stringify({ gross: p.gross }), { httpMetadata: { contentType: "application/json" } });
     const r = await fetch(URL_SNAP(env), {
       method: "POST",
       headers: { "content-type": "application/json", accept: "application/json", authorization: "Basic " + btoa(env.MIDTRANS_SERVER_KEY + ":") },
@@ -211,7 +214,15 @@ export const rute = {
     if (!samaTetap(await tandaMidtrans({ order_id: f("order_id"), status_code: f("status_code"), gross_amount: f("gross_amount") }, env.MIDTRANS_SERVER_KEY), f("signature_key").toLowerCase())) return gagal("dilarang");
     if (f("order_id").startsWith("IU-")) return notifikasiIuran(env, f);   // perpanjangan iuran (F65-301): tanda tangan sudah diverifikasi di atas
     const o = await hak.onlineBaca(env, f("order_id"));
-    if (!o) return gagal("tidak_ditemukan");
+    if (!o) {
+      const simpan = /^JM-[\w-]{4,40}$/.test(f("order_id")) ? await env.BERKAS?.get(kunciOrderBayangan(f("order_id"))) : null;
+      if (!simpan) return gagal("tidak_ditemukan");
+      if (f("status_code") === "200" && ["settlement", "capture"].includes(f("transaction_status"))) {
+        await hak.jejakTulis(env, { aksi: "tambah", tabel: "pembayaran_online", barisId: f("order_id"), ringkas: `Bayar tanpa pendaftaran, lunas ${Math.round(Number(f("gross_amount")))}, surel sudah terdaftar: kembalikan atau catat sebagai iuran` });
+        await env.BERKAS.delete(kunciOrderBayangan(f("order_id")));   // notifikasi berulang tidak menggandakan jejak
+      }
+      return json({ ok: true }, 200, PRIVAT);
+    }
     if (Math.round(Number(f("gross_amount"))) !== o.gross) return gagal("masukan_salah", 422);
     const st = f("transaction_status"), lunas = (st === "settlement" || (st === "capture" && f("fraud_status") !== "challenge")) && f("status_code") === "200";
     if (lunas || ["deny", "cancel", "expire", "failure"].includes(st)) await hak.onlineSelesai(env, o.order_id, lunas);

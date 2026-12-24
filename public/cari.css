@@ -6,7 +6,7 @@
 @media (max-width:720px){#cariSeg{display:flex!important;flex-wrap:nowrap;overflow-x:auto!important;overscroll-behavior-x:contain;scrollbar-width:thin;padding-bottom:4px}#cariSeg>button{flex:0 0 auto;width:auto;white-space:nowrap}}
 .cari-seg button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
 .cari-seg b{font-weight:700;opacity:.8}
-.cari-hasil{display:grid;gap:4px;align-content:start;min-height:160px}
+.cari-hasil{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;align-content:start;min-height:160px}
 .cari-hasil mark{background:none;color:var(--accent);font-weight:700;padding:0}
 .cari-hasil .jm-cari-grup{padding:6px 0 14px}
 .cari-hasil .jm-cari-baris{border:1px solid transparent}

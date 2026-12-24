@@ -5,7 +5,7 @@ import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const saya = await mulaiHalaman();
 ringkasPonsel({ per: 5 });
-tabHalaman("tabHal", { label: "gab.aria", tab: [
+tabHalaman("tabHal", { label: "gab.aria", judul: "kdt.judul_halaman", tab: [
   { k: "katalog", ikon: "tabel", teks: "gab.katalog", panel: "pnUtama", muat: pasangSekali("/data.js", "pnUtama") },
   { k: "lembar", ikon: "ringkasan", teks: "gab.lembar", panel: "pnLembar", muat: pasangSekali("/lembar.js", "pnLembar") },
   { k: "rekonsiliasi", ikon: "status", teks: "gab.rekon", panel: "pnRekon", muat: pasangSekali("/rekonsiliasi.js", "pnRekon", saya) },
