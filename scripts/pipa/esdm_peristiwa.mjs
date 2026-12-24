@@ -6,6 +6,7 @@
 //   node scripts/pipa/esdm_peristiwa.mjs           bangun dari cache;  --selftest uji murni
 // Sopan: robots.txt dicek, jeda >= 2 dtk, UA METI, berhenti di 403/429. PLN (web.pln.co.id tak terjangkau) dan
 // ebtke.esdm.go.id (SPA tanpa daftar) tidak dipanen: butuh unduhan pemilik.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -16,7 +17,7 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const DIR = path.join(ROOT, 'data-panen/esdm');
 const HOST = 'https://www.esdm.go.id';
 const LIST = HOST + '/id/media-center/arsip-berita';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const BULAN = { januari: 1, februari: 2, maret: 3, april: 4, mei: 5, juni: 6, juli: 7, agustus: 8, september: 9, oktober: 10, november: 11, desember: 12 };
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
 const lepas = (s) => String(s ?? '').replace(/<[^>]*>/g, ' ').replace(/&(amp|quot|lt|gt|nbsp|#39|#x27);/g, (_, k) => ({ amp: '&', quot: '"', lt: '<', gt: '>', nbsp: ' ', '#39': "'", '#x27': "'" }[k])).replace(/\s+/g, ' ').trim();
@@ -127,7 +128,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const tgl = fs.statSync(path.join(DIR, 'daftar.json')).mtime.toISOString().slice(0, 10);
     const baris = bangunBaris(daftar, isi, proyek, tgl);
     if (daftar.length < 100) throw new Error('daftar terlalu pendek: ' + daftar.length);
-    const out = { lapis: 'publik', dibangun_pada: tgl, jumlah: baris.length, sumber: [{ id: 's-esdm-berita', judul: 'Arsip Berita Kementerian ESDM (judul, tanggal, tautan; fakta diekstrak dari paragraf awal)', penerbit: 'Kementerian ESDM RI', url: LIST }], meta: { artikel_diperiksa: daftar.length, dari: daftar.at(-1).tanggal, sampai: daftar[0].tanggal, celah: ['Ekstraksi nama/kapasitas/provinsi heuristik dari teks: semua baris perlu_tinjau.', 'Cocok proyek hanya nama (kecocokan nama-saja), bukan bukti identitas.', 'Siaran PLN dan EBTKE tidak tercakup.'] }, baris };
+    const out = { lapis: 'publik', dibangun_pada: tgl, jumlah: baris.length, sumber: [{ id: 's-esdm-berita', judul: 'Arsip Berita Kementerian ESDM (judul, tanggal, tautan; fakta diekstrak dari paragraf awal)', penerbit: 'Kementerian ESDM RI', url: LIST }], meta: { artikel_diperiksa: daftar.length, dari: daftar.at(-1).tanggal, sampai: daftar[0].tanggal, celah: ['Nama, kapasitas, dan provinsi dibaca otomatis dari teks berita dan belum ditinjau satu per satu; cocokkan dengan berita aslinya.', 'Cocok proyek hanya nama (kecocokan nama-saja), bukan bukti identitas.', 'Siaran PLN dan EBTKE tidak tercakup.'] }, baris };
     fs.writeFileSync(path.join(ROOT, 'public/data/peristiwa_ebt.json'), JSON.stringify(out) + '\n');
     console.error('peristiwa', baris.length, 'peristiwa-terklasifikasi', baris.filter((b) => b.peristiwa).length, 'cocok proyek', baris.filter((b) => b.proyek_id).length);
   }

@@ -63,8 +63,8 @@ export function bangun(mentah, { orgs = [], proyekIds = new Set(), idKeuangan = 
 }
 
 export const CELAH = [
-  'AIIB: daftar proyek (aiib.org/en/projects/list) dirender JavaScript; tidak ada API terbuka yang dibaca. Belum dipanen, tidak ada angka ditebak.',
-  'IFC: disclosures.ifc.org berupa aplikasi JavaScript tanpa API terbuka yang dibaca; belum dipanen.',
+  'AIIB: daftar proyek hanya tersedia di aiib.org, belum masuk daftar ini.',
+  'IFC: daftar proyek hanya tersedia di disclosures.ifc.org, belum masuk daftar ini.',
   'ADB: hanya yang dilaporkan ke IATI (via d-portal); halaman proyek ADB tidak dipanen langsung. JICA hanya 2 aktivitas di IATI; KfW hanya lewat laporan BMZ/GIZ IATI, bukan basis KfW sendiri.',
   'World Bank API sudah terwakili di keuangan.json (35 baris pendanaan); di sini hanya 3 proyek energi yang belum ada (pipeline/dropped). Aktivitas WB di IATI (reporter "World Bank") sengaja dibuang agar tidak ganda; trust fund WB dipertahankan dan bisa beririsan dengan hibah WB.',
   'penerima, provinsi, dan status resmi tidak diambil (d-portal tingkat aktivitas tanpa tabel peserta yang terbaca); status diturunkan dari tanggal selesai. penerima_org_id dan sebagian pemberi_org_id null karena organisasi.json belum memuat pemberi asing selain World Bank.',

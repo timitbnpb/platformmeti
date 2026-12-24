@@ -3,12 +3,13 @@
 // Masukan: pendanaan_internasional, jetp_cipp, obligasi_hijau, karbon_proyek, insentif, keuangan (public/data) + data/pendanaan/skema_kurasi.json.
 // Nilai proyek memakai kurs Rp per US$ bertanggal (sama dengan layar Direktori); tiap baris wajib bersumber (KP D5).
 import { tanpaAntara } from './buang_antara.mjs';
+import { KURS_USD_IDR, KURS_TANGGAL, KURS_SUMBER } from '../../public/inti/kurs.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-export const KURS = { usd_idr: 18150, tanggal: '2026-10-30', sumber: 'open.er-api.com, tercatat di layar Direktori' };
+export const KURS = { usd_idr: KURS_USD_IDR, tanggal: KURS_TANGGAL, sumber: KURS_SUMBER };
 export const JENIS_SKEMA = ['hibah', 'pinjaman lunak', 'blended', 'obligasi hijau', 'JETP', 'kredit karbon', 'insentif fiskal', 'dana riset'];
 import { token, jaccard } from './cocok_proyek.mjs';
 const KAPITAL = /\b[A-Z]{6,}\b/;
@@ -34,6 +35,12 @@ const rapi = (s) => String(s || '').replace(/_/g, ' ').replace(/\s+/g, ' ').trim
 const kap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : s);
 const usd = (idr) => Math.round(idr / KURS.usd_idr);
 const url = (u) => (/^https:\/\//.test(u || '') ? u : null);
+
+export function terapkanNilai(p, k) {
+  if (!k) return p;
+  delete p.nilai_aktivitas_usd;
+  return { ...p, nilai_usd: k.nilai, nilai_catatan: k.catatan, tingkat_bukti: k.bukti, tanggal_periksa: k.tanggal, sumber: [...p.sumber, { url: k.sumber, tanggal: k.tanggal }] };
+}
 
 export function skemaDariKurasi(r, tgl) {
   return {
@@ -240,7 +247,8 @@ export function rakit(tgl) {
   const kar = kb.baris.map(proyekDariKarbon);
   const fa = path.join(ROOT, 'data/pendanaan/aiib_indonesia.json'), ft = path.join(ROOT, 'data/pendanaan/tautan_proyek.json');
   const aiib = fs.existsSync(fa) ? baca('data/pendanaan/aiib_indonesia.json').baris.map(proyekDariAiib) : [];
-  let proyek = [...iati, ...keu, ...jetp, ...obl, ...kar, ...aiib].map(jagaNilai);
+  const koreksi = new Map(baca('data/proyek_koreksi.json').baris.filter((k) => k.medan === 'nilai_investasi').map((k) => [k.id, k]));
+  let proyek = [...iati, ...keu, ...jetp, ...obl, ...kar, ...aiib].map((p) => terapkanNilai(p, koreksi.get(p.proyek_id))).map(jagaNilai);
   for (const p of proyek) for (const k of ['lembaga_id', 'penerima_org_id', 'organisasi_id']) if (p[k] && !orgs.has(p[k])) delete p[k];
   tautkanNama(proyek, baca('public/data/proyek.json').baris);
   if (fs.existsSync(ft)) terapkanTautan(proyek, baca('data/pendanaan/tautan_proyek.json'));

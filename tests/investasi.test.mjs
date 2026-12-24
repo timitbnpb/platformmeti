@@ -56,12 +56,12 @@ test('faktor lokasi: Jawa-Bali 0, Sumatera 1, Kalimantan 4, Papua 10', () => {
   assert.deepEqual([31, 51, 11, 18, 61, 71, 52, 94, 92].map(indeksLokasi), [0, 0, 1, 1, 4, 5, 6, 10, 9]);
 });
 
-test('model otomatis: PLTS 10 MW di Jawa Barat = capex 10.000 kW x USD 691, tarif = 8,26 sen x F 1 x Rp 16.000 / 100 = Rp 1.322', () => {
+test('model otomatis: PLTS 10 MW di Jawa Barat = capex 10.000 kW x USD 691, tarif = 8,26 sen x F 1 x Rp 18.429 / 100 = Rp 1.522', () => {
   const D = { peluang: J('data/peluang.json'), atap: J('data/plts_atap_hitung.json'), bangun: J('data/biaya_bangun.json'), karbon: J('data/karbon_pasar.json') };
   const m = modelProyek({ tek: 'surya', mw: 10, prov_kode: '32', nama: 'PLTS contoh' }, D);
   assert.equal(m.id, 'surya-utilitas'); assert.equal(m.lok, 0); assert.equal(m.acuan, 'perpres');
   assert.equal(m.capexUsdKw, 691); dekat(m.capexUsd, 10 * 1000 * 691, 1e-3);
-  assert.equal(m.tarif, 1322); assert.equal(m.tarif11, 794); // tahun 11 dst: 4,96 sen x 16.000 / 100 = 793,6
+  assert.equal(m.tarif, 1522); assert.equal(m.tarif11, 914); // tahun 11 dst: 4,96 sen x 18.429 / 100 = 914,1
   assert.ok(m.lcoe > 0 && m.irr > 0); dekat(m.rasioHarga, m.tarif / m.lcoe, 1e-12);
   assert.equal(modelProyek({ tek: 'penyimpanan', mw: 10, prov_kode: '32' }, D).galat[0], 'tek');
 });

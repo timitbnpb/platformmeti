@@ -44,7 +44,7 @@ async function utama() {
   }
   d.meta.celah = (d.meta.celah || []).filter(x => !x.startsWith('Tren/kolaborator'));
   if (isi < d.baris.length) d.meta.celah.push(`Tren/kolaborator/sitasi baru untuk ${isi} dari ${d.baris.length} kampus (${henti || 'belum selesai'}); anggaran gratis OpenAlex dibagi per IP. Jalankan ulang untuk melanjutkan.`);
-  d.meta.catatan_tambahan = 'tren_tahunan = karya energi per tahun terbit; kolaborator_negara = karya energi kampus yang juga berafiliasi di negara lain (iso2, tanpa ID); sitasi_min = jumlah sitasi dari 200 kelompok sitasi terbesar (batas bawah, ekor panjang terpotong).';
+  d.meta.catatan_tambahan = 'Tren tahunan = karya energi per tahun terbit; Kolaborator negara = karya energi kampus yang juga berafiliasi di negara lain (iso2, tanpa ID); Sitasi minimum = jumlah sitasi dari 200 kelompok sitasi terbesar (batas bawah, ekor panjang terpotong).';
   tulis(BERKAS, d);
   console.log('terisi', isi, '/', d.baris.length, henti || '');
 }

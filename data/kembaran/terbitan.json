@@ -266,7 +266,7 @@
    "tanggal_terbit": "2025-05-26",
    "tanggal_baca": "2026-11-24",
    "lisensi": "publikasi pemerintah; hanya angka, atribusi penerbit",
-   "catatan": "PDF 1.253 halaman diunduh dan diekstrak teks (pdftotext -layout). Halaman di catatan baris = nomor halaman PDF (bukan nomor cetak); nomor cetak (mis. V-321) disebut bila ada. Tanggal terbit = tanggal Kepmen."
+   "catatan": "PDF 1.253 halaman dibaca sebagai teks. Halaman di catatan baris = nomor halaman PDF (bukan nomor cetak); nomor cetak (mis. V-321) disebut bila ada. Tanggal terbit = tanggal Kepmen."
   },
   {
    "id": "PLN-PR-2023-192",
@@ -277,7 +277,7 @@
    "tanggal_terbit": "2023-03-24",
    "tanggal_baca": "2026-11-25",
    "lisensi": "hak cipta PT PLN (Persero); hanya fakta dan angka dikutip, tanpa menyalin teks; atribusi PLN",
-   "catatan": "Press Release No. 192.PR/STH.00.01/III/2023, Surabaya 24 Maret 2023; dibaca lewat webapi pln.co.id; URL publik dicek HTTP 200."
+   "catatan": "Press Release No. 192.PR/STH.00.01/III/2023, Surabaya 24 Maret 2023; dibaca dari situs resmi pln.co.id."
   },
   {
    "id": "gtd-1-1-1",
@@ -921,7 +921,7 @@
    "ujung_a": "Muara Enim",
    "ujung_b": "Gumawang",
    "ringkas": "PLN resmi mengoperasikan SUTET beserta GITET Muara Enim dan Gumawang; disebut backbone Sumsel dan Lampung. GITET Gumawang 3 x 250 MVA.",
-   "catatan": "Tanggal = tanggal rilis (10 Mei 2024); tanggal energize tidak tertulis di bagian yang dikutip. kapasitas_gardu_mva 750 = 3 x 250 MVA GITET Gumawang saja; kapasitas GITET Muara Enim tidak tertulis.",
+   "catatan": "Tanggal = tanggal rilis (10 Mei 2024); tanggal energize tidak tertulis di bagian yang dikutip. Kapasitas gardu 750 MVA = 3 x 250 MVA GITET Gumawang saja; kapasitas GITET Muara Enim tidak tertulis.",
    "src": "PLN-PR-2024-172",
    "st": "sumber"
   },
@@ -941,7 +941,7 @@
    "ujung_a": "Muara Enim",
    "ujung_b": "Gumawang",
    "ringkas": "325 tower, 117,1 km; terhubung ke Tol Listrik 275 kV Sumatera; GITET Muara Enim dan Gumawang 3 x 250 MVA; menopang subsistem Sumbagsel (beban puncak 2.512 MW menurut rilis).",
-   "catatan": "kapasitas_gardu_mva 750 = 3 x 250 MVA GITET Gumawang saja (Muara Enim tidak tertulis); panjang 117,1 km ditulis rilis sebagai 'kilometer' (bukan kms).",
+   "catatan": "Kapasitas gardu 750 MVA = 3 x 250 MVA GITET Gumawang saja (Muara Enim tidak tertulis); panjang 117,1 km ditulis rilis sebagai 'kilometer' (bukan kms).",
    "src": "PLN-PR-2024-440",
    "st": "sumber"
   },
@@ -1123,7 +1123,7 @@
    "ujung_a": "Tanjung Carat",
    "ujung_b": "Muntok",
    "ringkas": "Pulih setelah rusak kabel fasa R pada 14,7 km dari landing point Tanjung Carat (2023); SKLT 36 km dan SKTT 3,9 km Tanjung Carat-Muntok; kapasitas transfer Sumatera ke Bangka naik dari 60 MW ke 100 MW.",
-   "catatan": "Energize Selasa (7/10); rilis 9 Nov 2025. jarak_km 39,9 = 36 + 3,9 km (penjumlahan kami dari dua angka tertulis); satuan km bukan kms.",
+   "catatan": "Energize Selasa (7/10); rilis 9 Nov 2025. Jarak 39,9 km = 36 + 3,9 km (penjumlahan kami dari dua angka tertulis); satuan km bukan kms.",
    "src": "PLN-PR-2025-236",
    "st": "sumber"
   },
@@ -1357,7 +1357,7 @@
    "status": "rencana",
    "tahun": 2031,
    "keterangan": "Daya yang disalurkan ke Sistem Jawa-Bali 2,6 GW (bertahap) dengan target COD 2031; neraca Jawa-Bali RE Base mencatat impor 1.705 MW (2031), 500 MW (2032), 395 MW (2033).",
-   "catatan": "Rencana. ISJ belum punya baris di sambungan_diketahui (belum ada rute atau ujung yang tertulis). RUPTL hlm PDF 343 (V-108), 353 (V-118).",
+   "catatan": "Rencana. ISJ belum punya baris di daftar sambungan yang diketahui (belum ada rute atau ujung yang tertulis). RUPTL hlm PDF 343 (V-108), 353 (V-118).",
    "src": "RUPTL-2025",
    "st": "sumber"
   },
@@ -1371,7 +1371,7 @@
    "jenis_batas": "kapasitas-transfer",
    "status": "berlaku",
    "tahun": 2025,
-   "keterangan": "GTD v1.1.1 mencatat kapasitas transfer eksisting Jawa-Nusa Tenggara (termasuk Bali) 400 MW (regional_existing, IDNJW-IDNNU).",
+   "keterangan": "GTD v1.1.1 mencatat kapasitas transfer eksisting Jawa-Nusa Tenggara (termasuk Bali) 400 MW .",
    "catatan": "Level region kasar. GTD menulis studi IESR menyebut batas 2.000 MW Bali-Jawa (2020), tetapi proyek 500 kV 1.600 MW (220 km) belum selesai, sehingga kapasitas eksisting dipakai 400 MW. Bukan rating kabel yang diterbitkan operator; RUPTL-2025 menyebut pasokan kabel 380 MW (BT-02).",
    "src": "gtd-1-1-1",
    "st": "sumber"
@@ -1386,7 +1386,7 @@
    "jenis_batas": "kapasitas-transfer",
    "status": "berlaku",
    "tahun": 2025,
-   "keterangan": "GTD v1.1.1 mencatat kapasitas transfer eksisting Kalimantan-Sarawak 230 MW pada 275 kV, rute 128,2 km (regional_existing, IDNKA-MYSSK).",
+   "keterangan": "GTD v1.1.1 mencatat kapasitas transfer eksisting Kalimantan-Sarawak 230 MW pada 275 kV, rute 128,2 km .",
    "catatan": "Level region kasar; sumber asal GTD: artikel Wiley (apv.12343) dan NS Energy (Trans-Borneo Power Grid). Pasangan Kalbar-Sarawak lintas negara, tidak masuk model aliran antarwilayah.",
    "src": "gtd-1-1-1",
    "st": "sumber"
@@ -1401,7 +1401,7 @@
    "jenis_batas": "kapasitas-rencana",
    "status": "rencana",
    "tahun": null,
-   "keterangan": "GTD v1.1.1 mencatat proyek 500 kV 1.600 MW, 220 km, Jawa-Bali masih berstatus pengembangan tanpa tahun selesai (regional_planned, IDNJW-IDNNU).",
+   "keterangan": "GTD v1.1.1 mencatat proyek 500 kV 1.600 MW, 220 km, Jawa-Bali masih berstatus pengembangan tanpa tahun selesai .",
    "catatan": "Rencana, bukan batas berlaku. RUPTL-2025 (BT-04) menyebut JBC sekitar 2.000 MW dan target 2030; dua angka bersumber dokumen berbeda dan tidak diseragamkan.",
    "src": "gtd-1-1-1",
    "st": "sumber"
@@ -1416,7 +1416,7 @@
    "jenis_batas": "kapasitas-rencana",
    "status": "rencana",
    "tahun": null,
-   "keterangan": "GTD v1.1.1 mencatat proyek 500 kV 3.000 MW, 1.070 km, Jawa-Sumatera berstatus pengembangan tanpa tahun selesai (regional_planned, IDNJW-IDNSM).",
+   "keterangan": "GTD v1.1.1 mencatat proyek 500 kV 3.000 MW, 1.070 km, Jawa-Sumatera berstatus pengembangan tanpa tahun selesai .",
    "catatan": "Rencana, bukan batas berlaku. RUPTL-2025 (BT-06) menyebut ISJ 2,6 GW target 2031; angka tidak diseragamkan.",
    "src": "gtd-1-1-1",
    "st": "sumber"

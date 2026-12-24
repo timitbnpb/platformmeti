@@ -74,7 +74,7 @@ function gambarPeta() {
   const A = agregat(B), est = `<span class="jm-pil jm-pil-est">${esc(t("an.est"))}</span>`;
   const el = document.getElementById("r-peta");
   if (!A.prov.length) { el.replaceChildren(); return; }
-  el.innerHTML = exHtml({ id: "ex-peta", ikon: "wilayah", topik: t("brt.ex.peta.ey"), tingkat: "h2", judulHtml: hlHtml("brt.ex.peta.j", A.prov[0].nama, { n: angka(A.berlokasi) }),
+  el.innerHTML = exHtml({ id: "ex-peta", ikon: "wilayah", topik: t("brt.ex.peta.ey"), tingkat: "h2", judulHtml: esc(t("brt.ex.peta.ey")),
     subHtml: `${esc(t("brt.ex.peta.sub", { p: angka(Math.round(A.berlokasi / B.length * 100)) }))} ${est}`, isiHtml: "",
     aksiHtml: aksiHtml({ csv: false }) + sumberHtml(`${esc(t("brt.sumber.peta"))} ${esc(tanggal(DIBANGUN))}.`) }) + petaHtml();
   pasangPeta(B, { onCari: (nama) => cariKe(nama), baris: barisMini });
@@ -92,15 +92,15 @@ function gambarRingkas() {
   const prg = PRG.map((p) => [p, B.filter((r) => PROGRAM[p.id]?.[0].test(r.judul)).length]).filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]);
   const reg = regulasiDisebut();
   const logo = (id, nama) => { const s = LOGO_ORG[id]; return `<span class="brt-lg">${s ? `<img src="/img/logo/${s}.png" width="22" height="22" alt="" loading="lazy">` : ikon("berita", 14)}</span>`; };
-  let h = ex({ id: "ex-teknologi", ikon: "topik", topik: t("brt.ex.tek.ey"), judulHtml: hlHtml("brt.ex.tek.j", tek(tekTop[0][0])), subHtml: `${esc(t("brt.ex.tek.sub"))} ${est}`,
+  let h = ex({ id: "ex-teknologi", ikon: "topik", topik: t("brt.ex.tek.ey"), judulHtml: esc(t("brt.ex.tek.ey")), subHtml: `${esc(t("brt.ex.tek.sub"))} ${est}`,
     isiHtml: batangMendatar(tekTop.map(([k, v]) => [tek(k), v, k, { ikon: ikTek(k), kelas: klsTek(k), tren: tren((r) => (r.kepakaran || []).includes(k)) }]), "topik") });
-  if (orgTop.length && ORG.size) h += ex({ id: "ex-pelaku", ikon: "orang", topik: t("brt.ex.org.ey"), judulHtml: hlHtml("brt.ex.org.j", ORG.get(orgTop[0][0]) || ""), subHtml: esc(t("brt.ex.org.sub")), sumberKunci: "brt.sumber.tag",
+  if (orgTop.length && ORG.size) h += ex({ id: "ex-pelaku", ikon: "orang", topik: t("brt.ex.org.ey"), judulHtml: esc(t("brt.ex.org.ey")), subHtml: esc(t("brt.ex.org.sub")), sumberKunci: "brt.sumber.tag",
     isiHtml: batangMendatar(orgTop.filter(([id]) => ORG.has(id)).map(([id, v]) => [ORG.get(id), v, id, { ikon: logo(id, ORG.get(id)) }]), "org") });
-  if (prg.length) h += ex({ id: "ex-program", ikon: "proyek", topik: t("brt.ex.prg.ey"), judulHtml: hlHtml("brt.ex.prg.j", prg[0][0].nama), subHtml: `${esc(t("brt.ex.prg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
+  if (prg.length) h += ex({ id: "ex-program", ikon: "proyek", topik: t("brt.ex.prg.ey"), judulHtml: esc(t("brt.ex.prg.ey")), subHtml: `${esc(t("brt.ex.prg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
     isiHtml: batangMendatar(prg.map(([p, v]) => [p.nama, v, PROGRAM[p.id][1], { ikon: ikon("proyek", 18) }]), "cari") });
-  if (reg.length) h += ex({ id: "ex-regulasi", ikon: "regulasi", topik: t("brt.ex.reg.ey"), judulHtml: hlHtml("brt.ex.reg.j", namaRegulasi(reg[0].g)), subHtml: `${esc(t("brt.ex.reg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
+  if (reg.length) h += ex({ id: "ex-regulasi", ikon: "regulasi", topik: t("brt.ex.reg.ey"), judulHtml: esc(t("brt.ex.reg.ey")), subHtml: `${esc(t("brt.ex.reg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
     isiHtml: batangMendatar(reg.slice(0, 8).map((x) => [namaRegulasi(x.g), x.n, namaRegulasi(x.g), { ikon: ikon("regulasi", 18), aksi: unduhRegHtml(x.g) }]), "cari") });
-  h += ex({ id: "ex-media", ikon: "jenis", topik: t("brt.ex.med.ey"), judulHtml: hlHtml("brt.ex.med.j", medTop[0][0]), subHtml: esc(t("brt.ex.med.sub")),
+  h += ex({ id: "ex-media", ikon: "jenis", topik: t("brt.ex.med.ey"), judulHtml: esc(t("brt.ex.med.ey")), subHtml: esc(t("brt.ex.med.sub")),
     isiHtml: batangMendatar(medTop.map(([k, v]) => [k, v, k, { ikon: logoMedia(k, favMedia(k)) }]), "media") });
   document.getElementById("r-lain").innerHTML = h;
 }

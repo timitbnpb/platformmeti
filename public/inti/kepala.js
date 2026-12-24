@@ -4,8 +4,8 @@
 import { SITUS, rumah, kodeHal } from "/inti/peta_situs.js";
 import { mulaiPwa, bersihkanPerangkat } from "/inti/pwa.js";
 import { t, angka, mulaiBahasa, gantiBahasa, bahasa, pilihBahasa } from "/i18n.js";
-import { api, esc, ikon, nanti } from "/inti/umum.js";
-import { subnavHtml } from "/inti/komponen.js";
+import { api, esc, ikon, nanti, galatHtml } from "/inti/umum.js";
+import { subnavHtml, remahHtml } from "/inti/komponen.js";
 import { pasangRel } from "/inti/rel.js";
 import { pasangGerak } from "/inti/gerak.js";
 import { pasangPilih } from "/inti/pilih.js";
@@ -221,7 +221,37 @@ function ringkasOtomatis() {
   o.observe(utama);
 }
 
+/* nama rincian (proyek, lembaga, provinsi) baru ada sesudah h1 tergambar */
+function namaRemah() {
+  const kini = document.getElementById("remahKini"), isi = document.querySelector("main") || document.body;
+  if (!kini) return;
+  const salin = () => { const n = [...isi.querySelectorAll("h1")].find((h) => h.offsetParent)?.textContent.trim(); if (n) kini.textContent = n; };
+  let jeda = 0;
+  salin();
+  new MutationObserver(() => { cancelAnimationFrame(jeda); jeda = requestAnimationFrame(salin); }).observe(isi, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden"] });
+}
+/* Tidak ada halaman yang berhenti di kerangka abu: bila skrip halaman gagal, atau kerangka yang terlihat belum terisi
+   sesudah 20 detik, kerangkanya diganti pesan dan tombol coba lagi. Isi yang datang terlambat tetap menimpa pesan ini. */
+let dijaga = false;
+function jagaKerangka() {
+  if (dijaga) return;
+  dijaga = true;
+  const ganti = () => {
+    for (const h of document.querySelectorAll("main .jm-hantu")) {
+      const r = h.getBoundingClientRect();
+      if (!r.height || r.top > innerHeight || r.bottom < 0) continue;   // kerangka malas di luar layar memang belum dimuat
+      const w = document.createElement("div");
+      w.innerHTML = galatHtml(navigator.onLine ? "layanan" : "jaringan");
+      w.querySelector("[data-aksi=ulang]").addEventListener("click", () => location.reload());
+      h.replaceWith(w);
+    }
+  };
+  addEventListener("unhandledrejection", () => setTimeout(ganti, 600));
+  addEventListener("error", (e) => { if (e.filename?.startsWith(location.origin)) setTimeout(ganti, 600); });
+  setTimeout(ganti, 20000);
+}
 export async function mulaiHalaman() {
+  jagaKerangka();
   /* akun dan kamus diminta bersamaan; kamus kedua hanya bila bahasa akun berbeda dan belum ada pilihan di perangkat */
   const [saya] = await Promise.all([ambilSaya(), mulaiBahasa()]);
   if (pilihBahasa(saya.bahasa) !== bahasa()) await mulaiBahasa(saya.bahasa);
@@ -238,7 +268,8 @@ export async function mulaiHalaman() {
   if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); saya.masuk ? pasangCari(kepala) : kepala.querySelector("#cari")?.remove(); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); } }
   pasangBukti();
   if (kepala && !document.getElementById("subnav")) {
-    kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname));
+    kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname) + (saya.masuk ? remahHtml(location.pathname + (new URLSearchParams(location.search).has("kab") ? "/kab" : "")) : ""));
+    namaRemah();
     /* halaman aktif terlihat walau deretnya lebih lebar dari layar */
     const s = document.querySelector("#subnav .jm-tab"), a = s?.querySelector("[aria-current]");
     if (a) s.scrollLeft = a.offsetLeft - (s.clientWidth - a.offsetWidth) / 2;

@@ -2,6 +2,7 @@
 // (desa energi mati, RUED tertinggal, proyek berhenti/mundur, risiko sosial-lingkungan sangat tinggi, PSEL), lalu tautan berita
 // dan keterkaitan antarisu. Satu sumber kebenaran: tiap angka berasal dari berkas data/ lain, tak ada angka baru di sini.
 // Pakai: node scripts/pipa/isu_bangun.mjs   (--cek: gagal bila isu.json di disk berbeda dari hasil bangun)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -95,7 +96,7 @@ export function turunan({ prov, desa, rued, besar, risiko, psel, proyekAda, regA
       judul: `Proyek energi terbarukan berisiko sosial-lingkungan sangat tinggi di ${nama.get(k)}`,
       ringkas: `${ar.length} proyek di ${nama.get(k)} mendapat skor risiko 65 atau lebih (kelas sangat tinggi) dari tumpang tindih dengan kawasan hutan, gambut, wilayah adat, dan bahaya bencana: ${ar.slice(0, 3).map((b) => `${b.nama} (${b.skor})`).join('; ')}. Skor berbobot Hipotesis dan titik berpresisi kabupaten dapat meleset.`,
       linimasa: [], pihak: [], regulasi: [], proyek: ar.map((b) => b.id).filter((id) => proyekAda.has(id)),
-      sumber: [{ j: 'Peta risiko sosial dan lingkungan proyek', p: 'Platform Jaringan METI (olahan dari KLHK/GFW, LandMark, InaRISK)', u: 'https://platformmeti.timitbnpb.workers.dev/risiko', t: risiko.tanggal_ambil }],
+      sumber: [{ j: 'Peta risiko sosial dan lingkungan proyek', p: 'Platform Jaringan METI (olahan dari KLHK/GFW, LandMark, InaRISK)', u: `${ASAL}/risiko`, t: risiko.tanggal_ambil }],
     });
   }
   // PSEL belum beroperasi per provinsi, di luar yang sudah dikurasi

@@ -149,8 +149,8 @@
    "desimal": 0,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Asumsi rendah PLTS plus baterai 14 sen USD per kWh, kurs Rp16.000. Dengan asumsi dasar 18 sen (Rp2.880), tidak ada sistem bernama di data ini yang melampauinya. Biaya pokok 2020 menurut Kepmen ESDM. Grafik memuat 14 biaya tertinggi; pulau dengan tarif gabungan sistem kecil lainnya tidak dipakai. Bukan studi kelayakan.",
-    "en": "Low assumption of 14 US cents per kWh for solar plus battery at Rp16,000 per USD. At the 18 cent base case (Rp2,880) no named system in this data exceeds it. 2020 supply cost per ESDM decree. Shows the 14 highest; islands sharing the generic small-system figure are excluded. Not a feasibility study."
+    "id": "Asumsi rendah PLTS plus baterai 14 sen USD per kWh, kurs Rp18.429. Dengan asumsi dasar 18 sen (Rp3.317), tidak ada sistem bernama di data ini yang melampauinya. Biaya pokok 2020 menurut Kepmen ESDM. Grafik memuat 14 biaya tertinggi; pulau dengan tarif gabungan sistem kecil lainnya tidak dipakai. Bukan studi kelayakan.",
+    "en": "Low assumption of 14 US cents per kWh for solar plus battery at Rp18,429 per USD. At the 18 cent base case (Rp3,317) no named system in this data exceeds it. 2020 supply cost per ESDM decree. Shows the 14 highest; islands sharing the generic small-system figure are excluded. Not a feasibility study."
    },
    "tautan": [
     "/akses-energi"
@@ -273,8 +273,8 @@
    "desimal": 1,
    "bukti": "resmi",
    "metode": {
-    "id": "RUEN (Perpres 22/2017) Tabel 40, data potensi 2015 untuk 34 provinsi. Potensi teoretis, belum tentu layak di desa Anda. Data repo memuat angka untuk 31 provinsi.",
-    "en": "National energy plan (Perpres 22/2017) table 40, 2015 potential for 34 provinces. Theoretical potential, not site feasibility. The repo data holds values for 31 provinces."
+    "id": "RUEN (Perpres 22/2017) Tabel 40, data potensi 2015 untuk 34 provinsi. Potensi teoretis, belum tentu layak di desa Anda. Data platform memuat angka untuk 31 provinsi.",
+    "en": "National energy plan (Perpres 22/2017) table 40, 2015 potential for 34 provinces. Theoretical potential, not site feasibility. The platform data holds values for 31 provinces."
    },
    "tautan": [
     "/hidro",

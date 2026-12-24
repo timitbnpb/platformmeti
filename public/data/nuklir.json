@@ -69,7 +69,7 @@
   },
   {
    "id": "brin_sdm",
-   "judul": "Peneliti Sebut SDM Indonesia Sudah Mumpuni Bangun Pembangkit Nuklir (jul 2024; kutipan pejabat BRIN: tiga reaktor, Serpong 30 MWt, Bandung 2 MWt, Yogyakarta 100 kWt, dari belum diverifikasi)",
+   "judul": "Peneliti Sebut SDM Indonesia Sudah Mumpuni Bangun Pembangkit Nuklir (jul 2024; kutipan pejabat BRIN: tiga reaktor, Serpong 30 MWt, Bandung 2 MWt, Yogyakarta 100 kWt, belum diverifikasi)",
    "penerbit": "Katadata",
    "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/66a736d696b88/peneliti-sebut-sdm-indonesia-sudah-mumpuni-bangun-pembangkit-nuklir",
    "tahun": 2024,
@@ -78,7 +78,7 @@
   },
   {
    "id": "rsg",
-   "judul": "Reaktor Serba Guna G.A. Siwabessy (kritikalitas pertama 29 Jul 1987; daya 30 MW tercapai 23 Mar 1992; operasi rutin 15 MW; dari belum diverifikasi)",
+   "judul": "Reaktor Serba Guna G.A. Siwabessy (kritikalitas pertama 29 Jul 1987; daya 30 MW tercapai 23 Mar 1992; operasi rutin 15 MW; belum diverifikasi)",
    "penerbit": "Wikipedia (merujuk laporan BATAN)",
    "url": "https://en.wikipedia.org/wiki/Reaktor_Serba_Guna_G.A._Siwabessy",
    "tahun": 2025,
@@ -98,7 +98,7 @@
    "id": "direktori",
    "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (tiap baris punya sumber sendiri di berkasnya)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tahun": 2026,
    "tingkat_bukti": "via-pihak-ketiga",
    "tanggal_periksa": "2026-11-08"
@@ -132,7 +132,7 @@
   },
   {
    "id": "nuscale2",
-   "judul": "NuScale cancels first-of-a-kind nuclear project as costs surge (angka DOE USD 1,4 miliar dari belum diverifikasi)",
+   "judul": "NuScale cancels first-of-a-kind nuclear project as costs surge (angka DOE USD 1,4 miliar, belum diverifikasi)",
    "penerbit": "E&E News",
    "url": "https://www.eenews.net/articles/nuscale-cancels-first-of-a-kind-nuclear-project-as-costs-surge/",
    "tahun": 2023,
@@ -661,10 +661,10 @@
     "k": "ruptl",
     "nilai": 500,
     "satuan": "MW",
-    "tahun": 2034,
+    "tahun": 2033,
     "ket": {
-     "id": "RUPTL 2025-2034: 250 MW di Sumatera (target 2032) dan 250 MW di Kalimantan (target 2034).",
-     "en": "RUPTL 2025-2034: 250 MW in Sumatra (target 2032) and 250 MW in Kalimantan (target 2034)."
+     "id": "RUPTL 2025-2034: 250 MW di Sumatera (target 2032) dan 250 MW di Kalimantan (target 2033).",
+     "en": "RUPTL 2025-2034: 250 MW in Sumatra (target 2032) and 250 MW in Kalimantan (target 2033)."
     },
     "sumber_id": "ruptlp",
     "tingkat_bukti": "resmi"

@@ -134,7 +134,7 @@
   "proyek": {
    "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -395,6 +395,14 @@
    "url": "https://about.bnef.com/blog/lithium-ion-battery-pack-prices-see-largest-drop-since-2017-falling-to-115-per-kilowatt-hour-bloombergnef/",
    "tanggal": "2024-12-10",
    "tahun": 2024,
+   "bukti": "kajian"
+  },
+  "bnef117": {
+   "judul": "BloombergNEF, harga paket baterai lithium-ion naik 5 persen menjadi USD 117 per kWh (1 Des 2026)",
+   "penerbit": "BloombergNEF",
+   "url": "https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/",
+   "tanggal": "2026-12-01",
+   "tahun": 2026,
    "bukti": "kajian"
   },
   "iea_bat2": {
@@ -1941,7 +1949,7 @@
     "regul"
    ],
    "catatan": {
-    "id": "Alur dasar SPKLU dan kendaraan; lama dan biaya per langkah belum bersumber sehingga tidak dicantumkan.",
+    "id": "Alur dasar SPKLU dan kendaraan; lama dan biaya per langkah belum ada sumbernya sehingga tidak dicantumkan.",
     "en": "Basic charger and vehicle flow; duration and cost per step are not sourced so not stated."
    },
    "butir": [
@@ -2056,6 +2064,7 @@
     "jagorawi",
     "hliauto",
     "bnef_pack",
+    "bnef117",
     "gevo25",
     "mesin",
     "hlitempo",
@@ -2071,8 +2080,8 @@
      "en": "Local cell production (10 GWh a year in Karawang) allows the Kona Electric to be built with Indonesian cells."
     },
     {
-     "id": "1. Harga baterai: paket rata-rata dunia USD 115 per kWh pada 2024 (BloombergNEF), turun 20 persen dalam setahun; mendorong paritas harga dengan mobil bensin di Tiongkok.",
-     "en": "1. Battery price: global average pack USD 115 per kWh in 2024 (BloombergNEF), down 20 percent in a year; pushing price parity with petrol cars in China."
+     "id": "1. Harga baterai: paket rata-rata dunia USD 117 per kWh pada 2026 (BloombergNEF), naik 5 persen dalam setahun (USD 115 pada 2024); mendorong paritas harga dengan mobil bensin di Tiongkok.",
+     "en": "1. Battery price: global average pack USD 117 per kWh in 2026 (BloombergNEF), up 5 percent in a year (USD 115 in 2024); pushing price parity with petrol cars in China."
     },
     {
      "id": "2. LFP dan natrium-ion: LFP menjadi kimia dominan untuk mobil terjangkau; natrium-ion dalam tahap awal untuk kota dan roda dua.",
@@ -2555,7 +2564,7 @@
      "en": "METI analysis (Hypothesis): electric motorcycles (most of Indonesia's vehicles) give a larger per-kilometre benefit than cars, but subsidy uptake was low; policy priority may need to shift there."
     },
     {
-     "id": "Daur ulang baterai diatur baku mutu emisi Permen LHK 12/2021; dampak tambang nikel pada ekosistem baterai belum bersumber di bab ini.",
+     "id": "Daur ulang baterai diatur baku mutu emisi Permen LHK 12/2021; dampak tambang nikel pada ekosistem baterai belum ada sumbernya di bab ini.",
      "en": "Battery recycling emissions are governed by Environment Ministry Reg. 12/2021; nickel mining impacts of the battery ecosystem are not sourced in this chapter."
     }
    ]
@@ -2711,7 +2720,8 @@
     "oto",
     "lgjp",
     "gaikindo",
-    "bnef_pack"
+    "bnef_pack",
+    "bnef117"
    ],
    "paragraf": [
     {

@@ -53,7 +53,7 @@ test('robots.txt: Google News melarang /rss/search untuk agen umum', () => {
   assert.equal(robotsBolehkan('User-agent: *\nDisallow: /privat\n', '/rss/search'), true);
 });
 
-test('UA jujur dengan tautan kontak platform, tanpa surel pribadi', () => { assert.match(UA, /^METI-Network-research\/0\.1 \(\+https:\/\/platformmeti\.timitbnpb\.workers\.dev\)$/); assert.doesNotMatch(UA, /@/); });
+test('UA jujur dengan tautan kontak platform, tanpa surel pribadi', () => { assert.match(UA, /^METI-Network-research\/0\.1 \(\+https:\/\/direktori\.metiires\.or\.id\)$/); assert.doesNotMatch(UA, /@/); });
 
 test('video: relevansi, jenis kanal, durasi, statistik dari fixture', () => {
   const j = JSON.parse(f('video/search_surya.json'));

@@ -2,7 +2,7 @@
  "sumber": "Perpres 112/2022 Lampiran I (harga) dan Lampiran II (faktor lokasi F)",
  "tahun": 2022,
  "satuan": "sen USD/kWh",
- "catatan": "Tahun ke-1 s.d. 10 = koefisien x F (F per Lampiran II); tahun ke-11 dst = nilai tetap tanpa F. Ditranskripsi dari pdftotext (OCR) dan dicek visual untuk Lampiran II. Laut/arus/gelombang tidak diatur Perpres 112/2022.",
+ "catatan": "Tahun ke-1 s.d. 10 = koefisien x F (F per Lampiran II); tahun ke-11 dst = nilai tetap tanpa F. Angka disalin dari naskah peraturan; Lampiran II dicocokkan dengan halaman aslinya. Laut/arus/gelombang tidak diatur Perpres 112/2022.",
  "teknologi": {
   "hidro": { "jenis": "PLTA aliran/terjunan air", "tahun_maks": 30, "tingkat": [
    { "kapasitas": "s.d. 1 MW", "koef_1_10": 11.23, "tahun_11_dst": 7.02 },

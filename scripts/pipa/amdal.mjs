@@ -38,11 +38,11 @@ export function bangunData(mentah, tgl, proyek) {
   const thn = baris.map((b) => b.tanggal_mulai).filter(Boolean).sort();
   return { lapis: 'publik', dibangun_pada: tgl, jumlah: baris.length, baris, sumber: SUMBER, meta: { diperbarui: tgl, total_pengumuman_disisir: mentah.total, rentang_tanggal: [thn[0] ?? null, thn.at(-1) ?? null], celah: [
     `Disisir ${mentah.total} pengumuman AMDALNET; hanya yang judul/uraiannya memuat kata kunci pembangkit EBT (PLTS/PLTA/PLTMH/PLTB/PLTP/biomassa/biogas/surya/hidro/panas bumi/angin) dan istilah kelistrikan yang masuk. Kegiatan yang judulnya tidak menyebut jenis pembangkit tidak tertangkap.`,
-    'Hanya pengumuman di AMDALNET (kewenangan pusat dan daerah yang memakainya); pengumuman di situs DLH provinsi/kabupaten yang tidak memakai AMDALNET dan berita tidak dipanen.',
-    'Kolom pemrakarsa memakai cs_name AMDALNET (bisa berupa instansi/penyusun, mis. Dinas Lingkungan Hidup); dipakai apa adanya. Judul bernuansa fosil (batu bara, PLTU/PLTG/PLTD, tambang) dikeluarkan walau uraiannya menyebut EBT.',
-    'Nama pemrakarsa perseorangan tidak disimpan (pemrakarsa null, pemrakarsa_dirahasiakan true); hanya badan usaha/instansi.',
-    'lokasi.provinsi diturunkan dari uraian lokasi (teks bebas) dan null bila tak terbaca; kolom project_location API rusak ("[object Object]") sehingga tidak dipakai.',
-    'proyek_id hanya untuk kemiripan nama kuat dan provinsi/teknologi tak bertentangan; selebihnya kandidat_proyek untuk kurator. Dokumen AMDAL belum tentu berarti proyek terbangun.'] } };
+    'Hanya pengumuman di AMDALNET (kewenangan pusat dan daerah yang memakainya); pengumuman di situs DLH provinsi/kabupaten yang tidak memakai AMDALNET dan pemberitaan belum tercakup.',
+    'Kolom pemrakarsa memakai nama pada AMDALNET (bisa berupa instansi/penyusun, mis. Dinas Lingkungan Hidup); dipakai apa adanya. Judul bernuansa fosil (batu bara, PLTU/PLTG/PLTD, tambang) dikeluarkan walau uraiannya menyebut EBT.',
+    'Nama pemrakarsa perseorangan tidak disimpan  (ditandai dirahasiakan); hanya badan usaha/instansi.',
+    'Provinsi diturunkan dari uraian lokasi (teks bebas) dan dikosongkan bila tidak terbaca.',
+    'Tautan ke profil proyek hanya dibuat bila kemiripan nama kuat serta provinsi dan teknologi tidak bertentangan; selebihnya masih berupa dugaan. Dokumen AMDAL belum tentu berarti proyek terbangun.'] } };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const [cmd, dir, tgl] = process.argv.slice(2); const f = path.join(dir ?? '.', 'amdal_mentah.json');

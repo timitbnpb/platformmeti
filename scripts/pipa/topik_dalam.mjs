@@ -2,6 +2,7 @@
 // dan menambahkan id rujukan (organisasi, proyek, regulasi, pendanaan, wilayah BPS, iso2) supaya halaman bisa menautkan.
 // Konvensi tautan (sama dengan topik_dalam_lib.mjs): baris membawa "id" (id entitas) dan "u" (jalur internal /o/<id>, /proyek#<id>,
 // /regulasi?id=<id>, /wilayah?prov=<kode BPS>); kolom nama memakai url:"u". Pendanaan: id + url sumber pemberi. Negara: iso2. Tanpa jaringan; deterministik. Teks tulisan tangan ada di topik_dalam_<id>.mjs.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -13,12 +14,12 @@ export const T = (id, en) => ({ id, en });
 const S = (judul, penerbit, url, tanggal, bukti, lisensi) => ({ judul, penerbit, url, tanggal, tahun: Number(tanggal.slice(0, 4)), bukti, ...(lisensi ? { lisensi } : {}) });
 
 export const SUMBER_DALAM = {
-  d_proyek: S('Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)', 'METI dan sumber primer per proyek', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-07', 'via-pihak-ketiga'),
-  d_org: S('Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)', 'METI', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
+  d_proyek: S('Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)', 'METI dan sumber primer per proyek', `${ASAL}/direktori`, '2026-11-07', 'via-pihak-ketiga'),
+  d_org: S('Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)', 'METI', `${ASAL}/direktori`, '2026-11-08', 'via-pihak-ketiga'),
   d_reg: S('Basis regulasi METI (naskah BPK JDIH)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
   d_stat: S('Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi', 'Ditjen Ketenagalistrikan ESDM', 'https://gatrik.esdm.go.id/', '2026-11-07', 'resmi'),
   d_pot: S('Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025', 'DEN, Kementerian ESDM', 'https://peraturan.bpk.go.id/Details/68772', '2026-11-07', 'resmi'),
-  d_pend: S('Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)', 'METI, ADB, World Bank, AIIB, JICA dan lain-lain', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
+  d_pend: S('Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)', 'METI, ADB, World Bank, AIIB, JICA dan lain-lain', `${ASAL}/direktori`, '2026-11-08', 'via-pihak-ketiga'),
   d_owid: S('Our World in Data energy-data (Ember Yearly Electricity Data)', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', '2026-11-08', 'via-pihak-ketiga', 'CC BY 4.0'),
 };
 
@@ -31,13 +32,17 @@ const AKRO = new Set(['ri', 'plts', 'pltb', 'pltp', 'plta', 'pltmh', 'uu', 'pp',
 export const kap = (t) => { const h = String(t || ''); const hr = h.replace(/[^A-Za-z]/g, ''); if (hr.length < 8 || hr !== hr.toUpperCase()) return h; return h.toLowerCase().replace(/[a-z]+/g, (w, i) => (AKRO.has(w) ? w.toUpperCase() : (i > 0 && KECIL.has(w) ? w : w[0].toUpperCase() + w.slice(1)))); };
 const pot = (x, n = 120) => { const k = kap(x); return k.length > n ? k.slice(0, n - 3) + '...' : k; };
 const JENIS = { uu: 'UU', pp: 'PP', perpres: 'Perpres', permen: 'Permen', inpres: 'Inpres', keppres: 'Keppres', perda: 'Perda', lainnya: 'Peraturan' };
-export const namaReg = (r) => `${JENIS[r.jenis] || r.jenis} ${r.nomor}/${r.tahun}`;
+export const namaReg = (r) => {
+  const n = String(r.nomor);
+  if (/^RUU\b/.test(n)) return n;
+  return `${JENIS[r.jenis] || r.jenis} ${n}${r.tahun && !n.endsWith('/' + r.tahun) ? '/' + r.tahun : ''}`;
+};
 
 export const KONFIG = {
   surya: { tek: ['surya'], kep: ['surya'], regTopik: ['surya'], regKata: /surya|plts/i, pot: 'surya', pln: 'PLTS', pend: 'surya', nama: 'surya' },
   bayu: { tek: ['bayu'], kep: ['bayu'], regTopik: ['angin'], regKata: /bayu|angin|pltb/i, pot: 'bayu', pln: 'PLTB', pend: 'bayu', nama: 'bayu' },
   'panas-bumi': { tek: ['panas-bumi'], kep: ['panas-bumi'], regTopik: ['panas_bumi'], regKata: /panas bumi|pltp/i, pot: 'panas_bumi', pln: 'PLTP', pend: 'panas-bumi', nama: 'panas bumi' },
-  hidro: { tek: ['hidro'], kep: ['hidro'], regTopik: ['hidro'], regKata: /hidro|plta|pltmh|bendungan/i, pot: 'hidro', pot2: 'mikrohidro', pln: 'PLTA/M', pend: 'hidro', nama: 'hidro' },
+  hidro: { tek: ['hidro'], kep: ['hidro'], regTopik: ['hidro'], regKata: /hidro(?!gen|logi|karbon)|plta|pltmh|bendungan/i, pot: 'hidro', pot2: 'mikrohidro', pln: 'PLTA/M', pend: 'hidro', nama: 'hidro' },
 };
 const UMUM = /energi terbarukan|ketenagalistrikan|tenaga listrik|energi baru|rencana umum|kebijakan energi|nilai ekonomi karbon|tingkat komponen dalam negeri|persetujuan lingkungan|perizinan berusaha|pengadaan tanah|kawasan hutan/i;
 
@@ -195,7 +200,7 @@ export function pembandingOwid(jenis) {
   });
   return { tipe: 'tabel', per: 11, sumber: ['d_owid'], kolom: [
     { k: 'neg', l: T('Negara', 'Country') }, { k: 'tahun', l: T('Tahun data', 'Data year') }, { k: 'porsi', l: T('Porsi dalam listrik (persen)', 'Share of electricity (percent)'), num: true, d: 1 }, { k: 'twh', l: T('Produksi (TWh)', 'Generation (TWh)'), num: true, d: 1 },
-    { k: 'ebt', l: T('Porsi EBT total (persen)', 'Total renewable share (percent)'), num: true, d: 1 }, { k: 'total_twh', l: T('Total listrik (TWh)', 'Total electricity (TWh)'), num: true, d: 0 }], baris,
+    { k: 'ebt', l: T('Porsi terbarukan total (persen)', 'Total renewable share (percent)'), num: true, d: 1 }, { k: 'total_twh', l: T('Total listrik (TWh)', 'Total electricity (TWh)'), num: true, d: 0 }], baris,
   catatan: T('Sepuluh negara pembanding dan Indonesia dari Ember via Our World in Data; tahun data terbaru yang tersedia per negara.', 'Ten comparison countries and Indonesia from Ember via Our World in Data; latest available data year per country.') };
 }
 export function deretOwid(jenis, negara = ['IDN', 'CHN', 'IND', 'VNM'], dari = 2015) {
@@ -282,7 +287,7 @@ export function bab26Tambah(id, lama, minimal = 10) {
   const baris = [...(lama?.baris || [])];
   for (const x of urut(cocok, (y) => y.nilai_usd)) {
     if (baris.length >= minimal + 2) break;
-    baris.push({ p: x.nama, o: T(`${x.pemberi}${x.status ? ', status ' + x.status : ''}`, `${x.pemberi}${x.status ? ', status ' + x.status : ''}`), n: T(`USD ${Math.round(x.nilai_usd / 1e6).toLocaleString('id-ID')} juta (${x.nilai_catatan || 'menurut pemberi'})`, `USD ${Math.round(x.nilai_usd / 1e6).toLocaleString('en-US')} million (${x.nilai_catatan || 'per provider'})`), id: x.id, url: x.url || x.sumber_url || null, iso2: x.iso2 || 'ID' });
+    baris.push({ p: x.nama, o: T(`${[x.pemberi, x.status && 'status ' + x.status].filter(Boolean).join(', ') || '-'}`, `${[x.pemberi, x.status && 'status ' + x.status].filter(Boolean).join(', ') || '-'}`), n: T(`USD ${Math.round(x.nilai_usd / 1e6).toLocaleString('id-ID')} juta (${x.nilai_catatan || 'menurut pemberi'})`, `USD ${Math.round(x.nilai_usd / 1e6).toLocaleString('en-US')} million (${x.nilai_catatan || 'per provider'})`), id: x.id, url: x.url || x.sumber_url || null, iso2: x.iso2 || 'ID' });
   }
   const kol = [...(lama?.kolom || [{ k: 'p', l: T('Proyek', 'Project') }, { k: 'o', l: T('Struktur kepemilikan', 'Ownership') }, { k: 'n', l: T('Nilai', 'Value') }])];
   if (!kol[0].url) kol[0] = { ...kol[0], url: 'url' };
@@ -391,13 +396,13 @@ export function pakaiDalam(d, id, SUMBER, opsi = {}) {
     d_kap: S('IRENA, kapasitas dan pembangkitan terpasang Indonesia', 'IRENA', 'https://www.irena.org/Data', '2026-11-08', 'resmi', 'IRENA data terbuka'),
     d_lcoe: S('IRENA LCOE dan harga modul via Our World in Data', 'IRENA via Our World in Data', 'https://ourworldindata.org/grapher/levelized-cost-of-energy', '2026-11-08', 'via-pihak-ketiga', 'CC BY 4.0'),
     d_target: S('Target KEN (PP 40/2025), RUKN (Kepmen ESDM 85.K/2025), RUPTL 2025-2034 (halaman tertera di berkas)', 'Pemerintah RI, ESDM, PLN', 'https://peraturan.bpk.go.id/Details/328789', '2026-11-07', 'resmi'),
-    d_lsp: S('Lembaga sertifikasi profesi BNSP dan skema EBT (situs BNSP)', 'BNSP, METI', 'https://bnsp.go.id/', '2026-11-07', 'resmi'),
-    d_inov: S('Basis inovasi METI (tiap inovasi membawa sumbernya)', 'METI, kampus, BRIN dan startup', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
+    d_lsp: S('Lembaga sertifikasi profesi BNSP dan skema energi terbarukan (situs BNSP)', 'BNSP, METI', 'https://bnsp.go.id/', '2026-11-07', 'resmi'),
+    d_inov: S('Basis inovasi METI (tiap inovasi membawa sumbernya)', 'METI, kampus, BRIN dan startup', `${ASAL}/direktori`, '2026-11-08', 'via-pihak-ketiga'),
     d_ins: S('Basis insentif METI (PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015', '2026-11-07', 'resmi'),
     d_rpasok: S('Kebutuhan MW per tahun dari RUPTL 2025-2034', 'PLN, ESDM', 'https://gatrik.esdm.go.id/', '2026-11-07', 'resmi'),
-    d_izin: S('Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)', 'Pemerintah RI via BPK JDIH', 'https://peraturan.bpk.go.id/Details/225308', '2026-11-07', 'resmi'),
+    d_izin: S('Izin dan kontrak listrik energi terbarukan: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)', 'Pemerintah RI via BPK JDIH', 'https://peraturan.bpk.go.id/Details/225308', '2026-11-07', 'resmi'),
   });
-  d.sumber.ed ||= { judul: 'Ringkasan editorial METI (penjelasan umum dan definisi; bukan kutipan pasal)', penerbit: 'METI', url: 'https://platformmeti.timitbnpb.workers.dev/metode', tanggal: '2026-11-08', tahun: 2026, bukti: 'editorial' };
+  d.sumber.ed ||= { judul: 'Ringkasan editorial METI (penjelasan umum dan definisi; bukan kutipan pasal)', penerbit: 'METI', url: `${ASAL}/metode`, tanggal: '2026-11-08', tahun: 2026, bukti: 'editorial' };
   d.bab['8'] = bab8(id, d.bab['8']);
   d.bab['9'] = bab9(id);
   d.bab['10'] = bab10(id);

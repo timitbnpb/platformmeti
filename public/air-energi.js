@@ -6,7 +6,7 @@ import { t, angka } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
-import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml } from "/inti/komponen.js";
+import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml, jenisPemilikHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
@@ -78,7 +78,7 @@ const jumlahMw = (a) => a.reduce((s, r) => s + (r.mw || 0), 0);
 const fmtMw = (v) => (v == null ? `<span class="jm-bantu">-</span>` : `${N(v, v < 10 ? 1 : 0)} <span class="jm-pj-sat">MW</span>`);
 const dasTerlihat = (rows) => new Set(rows.map((r) => r.das).filter(Boolean));
 const selPem = (r) => {
-  if (!r.pem) return `<span class="jm-bantu">-</span>`;
+  if (!r.pem) return jenisPemilikHtml(r);
   const logo = logoOrgSatu(r.pemId, r.pem, r.pemilik && r.pemilik.logo);
   return `<span class="pb-pem">${logo ? `<img class="pb-logo" src="${esc(logo)}" alt="" width="22" height="22" loading="lazy" data-galat="hapus">` : ""}<span class="pb-pem-t"><span>${r.pemId ? tautOrg(r.pemId, r.pem) : esc(r.pem)}</span></span></span>`;
 };

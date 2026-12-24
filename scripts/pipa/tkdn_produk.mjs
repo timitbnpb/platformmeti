@@ -60,8 +60,8 @@ export function bangun(rowsDariBerkas, org = []) {
   return out.map((b, i) => ({ id: 'tkp_' + String(i + 1).padStart(4, '0'), ...b }));
 }
 export const CELAH = [
-  'Hanya hasil pencarian kata kunci (rantai_teknologi_panen.mjs, hingga 8 halaman per kata); sertifikat yang namanya tidak memuat kata kunci tidak tercakup. Bukan sensus semua sertifikat.',
-  'Nomor sertifikat tidak tampil di daftar hasil pencarian publik; halaman detail dan /api/ tidak dipanen (robots.txt). Kolom ini tidak ada.',
+  'Hanya hasil pencarian kata kunci (hingga 8 halaman per kata); sertifikat yang namanya tidak memuat kata kunci tidak tercakup. Bukan sensus semua sertifikat.',
+  'Nomor sertifikat tidak tampil di daftar hasil pencarian publik; halaman rinciannya tidak diambil. Kolom ini tidak ada.',
   'Kategori ditentukan dari kata kunci pada nama produk/tipe/spesifikasi: "struktur" hanya tiang/menara/mounting; barang yang hanya menyebut inverter, baterai, atau panel surya di spesifikasinya (peralatan rumah tangga, alat medis, lampu jalan, UPS) dikeluarkan; bisa meleset pada nama ganjil. Pabrikan ditautkan ke organisasi hanya bila nama bersih cocok persis (atau Jaccard >= 0,8 tanpa pesaing).',
   'aktif dihitung terhadap tanggal akses data (2026-11-08), bukan jam saat ini.',
 ];

@@ -26,6 +26,10 @@ export async function bukaPeramban(bin = cariChrome()) {
     await tidur(100);
     try { port = readFileSync(path.join(profil, "DevToolsActivePort"), "utf8").split("\n")[0]; } catch (e) {}
   }
+  /* proses node yang dihentikan di tengah jalan tidak boleh meninggalkan Chrome yatim */
+  const matikanSaatKeluar = () => proses.kill("SIGKILL");
+  process.once("exit", matikanSaatKeluar);
+  for (const s of ["SIGINT", "SIGTERM", "SIGHUP"]) process.once(s, () => process.exit(1));
   const tutup = async () => { proses.kill("SIGKILL"); await tidur(100); rmSync(profil, {recursive: true, force: true}); };
   if (!port) { await tutup(); throw new Error(`Chrome tidak membuka port DevTools dalam 30 detik${keluar !== null ? ` (keluar kode ${keluar})` : ""}: ${galat.trim().split("\n").slice(-5).join(" | ")}`); }
   return {tutup, port, tab: () => bukaTab(port)};

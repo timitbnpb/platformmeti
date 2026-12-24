@@ -1,12 +1,13 @@
 // public/data/kawasan.json: KEK (kek.go.id, Dewan Nasional KEK) + kawasan industri bila ada sumber terbaca.
 //   node scripts/pipa/data_kawasan.mjs ambil <dirKek> <dirHki>            (jaringan; kek.go.id robots Allow /, hki-industrialestate.com tanpa robots; jeda >= 2 dtk)
 //   node scripts/pipa/data_kawasan.mjs bangun <dirKek> <dirHki> <tgl>     (tanpa jaringan; tanggal dari masukan)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const SUMBER = {
   'hki-anggota': { id: 'hki-anggota', judul: 'Member Directory dan halaman anggota HKI', penerbit: 'Himpunan Kawasan Industri Indonesia (HKI)', tahun: 2026, url: 'https://hki-industrialestate.com/hki-member/' },
   'geoboundaries': { id: 'geoboundaries', judul: 'geoBoundaries ADM1/ADM2 Indonesia, pusat wilayah (data/geo/pusat-wilayah.json)', penerbit: 'geoBoundaries (William and Mary geoLab)', tahun: 2026, url: 'https://www.geoboundaries.org/' },
@@ -92,7 +93,7 @@ export function bangun(mentah, tanggal, ki = []) {
       diperbarui: tanggal, jumlah: baris.length, jumlah_kek: baris.length - ki.length, jumlah_kawasan_industri: ki.length, jumlah_ki_bertitik: ki.filter((x) => x.lat != null).length, per_provinsi: Object.fromEntries(Object.entries(per).sort(([a], [b]) => a.localeCompare(b))),
       celah: [
         'Status operasi tiap KEK (beroperasi atau belum) tidak ada di halaman kek.go.id; "ditetapkan" berarti sudah berdasar Peraturan Pemerintah.',
-        'Kawasan industri: sumber Kemenperin (kemenperin.go.id) 502 Bad Gateway saat panen 7 Nov 2026, jadi daftar memakai Member Directory HKI (anggota, bukan seluruh ~180 kawasan nasional); koordinat hanya pusat kabupaten/kota, bukan lokasi kawasan. Baris tanpa halaman anggota hanya nama dan provinsi (lat/lng kosong). Status operasi dan sektor khusus tidak tersedia.',
+        'Kawasan industri: sumber Kemenperin (kemenperin.go.id) tidak dapat diakses pada 7 Nov 2026, jadi daftar memakai Member Directory HKI (anggota, bukan seluruh ~180 kawasan nasional); koordinat hanya pusat kabupaten/kota, bukan lokasi kawasan. Baris tanpa halaman anggota hanya nama dan provinsi (lat/lng kosong). Status operasi dan sektor khusus tidak tersedia.',
         'Luas KEK Arun Lhokseumawe di halaman resmi tertulis "66.400 m2" (janggal untuk kawasan industri); dikosongkan, tidak ditebak.',
         'Koordinat = titik kantor/pengelola dari halaman KEK, bukan batas poligon; provinsi dipetakan dari alamat halaman KEK.',
       ],

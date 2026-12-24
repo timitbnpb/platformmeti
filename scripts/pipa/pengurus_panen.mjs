@@ -5,6 +5,7 @@
 //   node scripts/pipa/pengurus_panen.mjs --selftest
 // Sumber: halaman METI sendiri, rekam_jejak.jsonl (halaman resmi lembaga yang sudah dipanen), id.wikipedia (API), Wikidata, Commons.
 // Tanpa media sosial, tanpa kontak pribadi. Nama sama tapi tak pasti = lewati + perlu_tinjau. Jeda >= 2 dtk per host, timeout 10 dtk.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
@@ -15,7 +16,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DP = path.join(ROOT, 'data-panen'), RAW = path.join(DP, 'orang/raw/pengurus'), OUT = path.join(DP, 'orang/pengurus_profil.jsonl');
 const IMG = path.join(ROOT, 'public/img/pengurus');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const HARI = process.env.TANGGAL_BANGUN || '2026-11-07';
 const METI_URL = 'https://metiires.or.id/about/meettheteam';
 const baca = (f) => fs.existsSync(f) ? fs.readFileSync(f, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : [];

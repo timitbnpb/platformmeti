@@ -42,8 +42,8 @@ export const BUTIR = [
 // Insentif bea masuk barang modal pembangkit: sambung ke insentif_fiskal.json (sumber sudah di sana).
 export const BUTIR_INSENTIF = ['if_bea_masuk_pembangkit', 'if_bea_masuk_mesin'];
 export const CELAH = [
-  'BMAD/BMTP Indonesia (KPPI/KADI) atas komponen EBT dan larangan-pembatasan impor modul/sel (Permendag): belum ditemukan dokumen resmi yang terverifikasi pada panen ini; tidak ada butir sampai ada tautan resmi.',
-  'India ALMM (MNRE): halaman mnre.gov.in tidak terbaca tanpa JavaScript dan PIB menolak (403, berhenti); belum ada butir.',
+  'BMAD/BMTP Indonesia (KPPI/KADI) atas komponen EBT dan larangan-pembatasan impor modul/sel (Permendag): belum ditemukan dokumen resmi yang terverifikasi; tidak ada butir sampai ada tautan resmi.',
+  'India ALMM (MNRE): belum ada butir. Penerbit resminya MNRE (mnre.gov.in).',
   'Nilai ekspor terdampak memakai Comtrade HS 854143 (pelaporan Indonesia); bukan nilai per perusahaan.',
 ];
 const ISO = /^[a-z]{2}$/;

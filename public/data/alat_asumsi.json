@@ -6,7 +6,7 @@
   "eff_sistem": {"nilai": 80, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "eff_baterai": {"nilai": 90, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "om_diesel": {"nilai": 500, "satuan": "Rp/kWh", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
-  "kurs": {"nilai": 16000, "satuan": "Rp/USD", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "kurs": {"nilai":18429,"satuan":"Rp/USD","sumber":"Bank Sentral Eropa, kurs acuan 2026-12-24","tahun":"2026","url":"https://frankfurter.dev/","tingkat":"resmi"},
   "umur": {"nilai": 25, "satuan": "tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "wacc": {"nilai": 8, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "fk_pltm": {"nilai": 55, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},

@@ -162,3 +162,10 @@ test("potret per lapis: data pengurus hanya keluar ke pengurus, admin, super; an
   for (const peran of ["anggota", "wilayah"]) { const x = await (await ambil(peran)).text(); assert.match(x, /lapis-anggota/, peran); assert.doesNotMatch(x, /RAHASIA-PENGURUS/, peran); }
   await assert.rejects(async () => ambil("entah"));
 });
+
+test("lapis publik potret direktori dibaca dari berkas terbitan; tanpa R2 daftar tetap terisi", async () => {
+  const { rute } = await import("../src/direktori.js");
+  const env = { ASSETS: { fetch: async (r) => new Response(new URL(r.url).pathname === "/data/organisasi.json" ? JSON.stringify({ baris: [{ id: "o1", nama: "A" }] }) : "", { status: new URL(r.url).pathname === "/data/organisasi.json" ? 200 : 404 }) } };
+  const r = await rute["GET /api/direktori/potret/:benda"](new Request("https://uji.test/api/direktori/potret/organisasi"), env, {}, { akun: { id: 1, peran: "anggota" }, params: { benda: "organisasi" } });
+  assert.deepEqual((await r.json()).baris.map((b) => b.id), ["o1"]);
+});

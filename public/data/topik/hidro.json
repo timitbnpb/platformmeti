@@ -266,7 +266,7 @@
   "proyek": {
    "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -322,7 +322,7 @@
   "jetp": {
    "judul": "Platform JETP Indonesia dan CIPP",
    "penerbit": "JETP Secretariat, METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -642,7 +642,7 @@
   "d_proyek": {
    "judul": "Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
    "penerbit": "METI dan sumber primer per proyek",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -650,7 +650,7 @@
   "d_org": {
    "judul": "Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -682,7 +682,7 @@
   "d_pend": {
    "judul": "Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
    "penerbit": "METI, ADB, World Bank, AIIB, JICA dan lain-lain",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -723,7 +723,7 @@
    "bukti": "resmi"
   },
   "d_lsp": {
-   "judul": "Lembaga sertifikasi profesi BNSP dan skema EBT (situs BNSP)",
+   "judul": "Lembaga sertifikasi profesi BNSP dan skema energi terbarukan (situs BNSP)",
    "penerbit": "BNSP, METI",
    "url": "https://bnsp.go.id/",
    "tanggal": "2026-11-07",
@@ -733,7 +733,7 @@
   "d_inov": {
    "judul": "Basis inovasi METI (tiap inovasi membawa sumbernya)",
    "penerbit": "METI, kampus, BRIN dan startup",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -755,7 +755,7 @@
    "bukti": "resmi"
   },
   "d_izin": {
-   "judul": "Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/225308",
    "tanggal": "2026-11-07",
@@ -771,7 +771,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -781,7 +781,7 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -797,7 +797,7 @@
   "jm_biaya": {
    "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -3106,7 +3106,7 @@
    ],
    "baris": [
     {
-     "nama": "Kayan 5 hydroelectric plant",
+     "nama": "PLTA Kayan 5",
      "id": "gem_hydropower_L100000602119",
      "u": "/p/gem_hydropower_L100000602119",
      "prov": "Kalimantan Utara",
@@ -3120,7 +3120,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kayan 3 hydroelectric plant",
+     "nama": "PLTA Kayan 3",
      "id": "gem_hydropower_L100000602117",
      "u": "/p/gem_hydropower_L100000602117",
      "prov": "Kalimantan Utara",
@@ -3134,7 +3134,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kayan 4 hydroelectric plant",
+     "nama": "PLTA Kayan 4",
      "id": "gem_hydropower_L100000602118",
      "u": "/p/gem_hydropower_L100000602118",
      "prov": "Kalimantan Utara",
@@ -3148,7 +3148,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Mentarang hydroelectric plant",
+     "nama": "PLTA Mentarang",
      "id": "gem_hydropower_L100000602132",
      "u": "/p/gem_hydropower_L100000602132",
      "prov": "Kalimantan Utara",
@@ -3162,7 +3162,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kayan 2 hydroelectric plant",
+     "nama": "PLTA Kayan 2",
      "id": "gem_hydropower_L100000602116",
      "u": "/p/gem_hydropower_L100000602116",
      "prov": "Kalimantan Utara",
@@ -3176,7 +3176,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Cirata hydro",
+     "nama": "PLTA Cirata",
      "id": "pj_0080",
      "u": "/p/pj_0080",
      "prov": "Jawa Barat",
@@ -3190,7 +3190,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Kayan 1 hydroelectric plant",
+     "nama": "PLTA Kayan 1",
      "id": "gem_hydropower_L100000602115",
      "u": "/p/gem_hydropower_L100000602115",
      "prov": "Kalimantan Utara",
@@ -3204,7 +3204,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Saguling hydro",
+     "nama": "PLTA Saguling",
      "id": "pj_0095",
      "u": "/p/pj_0095",
      "prov": "Jawa Barat",
@@ -3218,7 +3218,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Saguling hydroelectric plant",
+     "nama": "PLTA Saguling",
      "id": "gem_hydropower_L100000602142",
      "u": "/p/gem_hydropower_L100000602142",
      "prov": "Jawa Barat",
@@ -3246,7 +3246,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Batang Toru hydropower project",
+     "nama": "PLTA Batang Toru",
      "id": "pj_0066",
      "u": "/p/pj_0066",
      "prov": "-",
@@ -3274,7 +3274,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Poso 3 hydroelectric plant",
+     "nama": "PLTA Poso 3",
      "id": "gem_hydropower_L100000602141",
      "u": "/p/gem_hydropower_L100000602141",
      "prov": "Sulawesi Tengah",
@@ -3302,7 +3302,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Tangga hydro",
+     "nama": "PLTA Tangga",
      "id": "pj_0216",
      "u": "/p/pj_0216",
      "prov": "Sumatera Utara",
@@ -3316,7 +3316,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Sigura-gura hydro",
+     "nama": "PLTA Sigura-gura",
      "id": "pj_0214",
      "u": "/p/pj_0214",
      "prov": "Sumatera Utara",
@@ -3330,7 +3330,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Pamona 2 hydro",
+     "nama": "PLTA Pamona 2",
      "id": "pj_0166",
      "u": "/p/pj_0166",
      "prov": "Sulawesi Tengah",
@@ -3344,7 +3344,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Musi hydro",
+     "nama": "PLTA Musi",
      "id": "pj_0067",
      "u": "/p/pj_0067",
      "prov": "Bengkulu",
@@ -3358,7 +3358,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Musi hydroelectric plant",
+     "nama": "PLTA Musi",
      "id": "gem_hydropower_L100000602134",
      "u": "/p/gem_hydropower_L100000602134",
      "prov": "Bengkulu",
@@ -3386,7 +3386,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Poso Extension Stage 2 hydroelectric plant",
+     "nama": "PLTA Poso perluasan tahap 2",
      "id": "gem_hydropower_L100001045705",
      "u": "/p/gem_hydropower_L100001045705",
      "prov": "Sulawesi Tengah",
@@ -3414,7 +3414,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Bakaru I & II hydro",
+     "nama": "PLTA Bakaru I & II",
      "id": "pj_0156",
      "u": "/p/pj_0156",
      "prov": "Sulawesi Selatan",
@@ -3428,7 +3428,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Karama hydroelectric plant",
+     "nama": "PLTA Karama",
      "id": "gem_hydropower_L100000602113",
      "u": "/p/gem_hydropower_L100000602113",
      "prov": "Sulawesi Barat",
@@ -3442,7 +3442,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Jatiluhur hydro",
+     "nama": "PLTA Jatiluhur",
      "id": "pj_0082",
      "u": "/p/pj_0082",
      "prov": "Jawa Barat",
@@ -3456,7 +3456,7 @@
      "bukti": "media"
     },
     {
-     "nama": "PB. Sudirman hydro",
+     "nama": "PLTA PB. Sudirman",
      "id": "pj_0101",
      "u": "/p/pj_0101",
      "prov": "Jawa Tengah",
@@ -3470,7 +3470,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Commander in Chief Sudirman Dam",
+     "nama": "PLTA Panglima Besar Sudirman",
      "id": "pj_0097",
      "u": "/p/pj_0097",
      "prov": "Jawa Tengah",
@@ -3484,7 +3484,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Kerinci hydro",
+     "nama": "PLTA Kerinci",
      "id": "pj_0076",
      "u": "/p/pj_0076",
      "prov": "Jambi",
@@ -3498,7 +3498,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Jatiluhur Dam",
+     "nama": "PLTA Jatiluhur",
      "id": "pj_0081",
      "u": "/p/pj_0081",
      "prov": "Jawa Barat",
@@ -3512,7 +3512,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Asahan I hydro",
+     "nama": "PLTA Asahan I",
      "id": "pj_0193",
      "u": "/p/pj_0193",
      "prov": "Sumatera Utara",
@@ -3526,7 +3526,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Singkarak hydro",
+     "nama": "PLTA Singkarak",
      "id": "pj_0190",
      "u": "/p/pj_0190",
      "prov": "Sumatera Barat",
@@ -3540,7 +3540,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Asahan III hydro",
+     "nama": "PLTA Asahan III",
      "id": "pj_0194",
      "u": "/p/pj_0194",
      "prov": "Sumatera Utara",
@@ -3554,7 +3554,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Larona hydro",
+     "nama": "PLTA Larona",
      "id": "pj_0159",
      "u": "/p/pj_0159",
      "prov": "Sulawesi Selatan",
@@ -3568,7 +3568,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Larona hydroelectric plant",
+     "nama": "PLTA Larona",
      "id": "gem_hydropower_L100000602124",
      "u": "/p/gem_hydropower_L100000602124",
      "prov": "Sulawesi Selatan",
@@ -3582,7 +3582,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Balambano hydro",
+     "nama": "PLTA Balambano",
      "id": "pj_0157",
      "u": "/p/pj_0157",
      "prov": "Sulawesi Selatan",
@@ -3610,7 +3610,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Balambano hydroelectric plant",
+     "nama": "PLTA Balambano",
      "id": "gem_hydropower_L100000602103",
      "u": "/p/gem_hydropower_L100000602103",
      "prov": "Sulawesi Selatan",
@@ -3624,7 +3624,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Karebbe hydro",
+     "nama": "PLTA Karebbe",
      "id": "pj_0158",
      "u": "/p/pj_0158",
      "prov": "Sulawesi Selatan",
@@ -3638,7 +3638,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Bakaru hydroelectric plant",
+     "nama": "PLTA Bakaru",
      "id": "gem_hydropower_L100000602102",
      "u": "/p/gem_hydropower_L100000602102",
      "prov": "Sulawesi Selatan",
@@ -3666,7 +3666,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Peusangan 4 hydroelectric plant",
+     "nama": "PLTA Peusangan 4",
      "id": "gem_hydropower_L100000602139",
      "u": "/p/gem_hydropower_L100000602139",
      "prov": "Aceh",
@@ -3680,7 +3680,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Poso Extension Stage 1 hydroelectric plant",
+     "nama": "PLTA Poso perluasan tahap 1",
      "id": "gem_hydropower_L100001045707",
      "u": "/p/gem_hydropower_L100001045707",
      "prov": "Sulawesi Tengah",
@@ -3694,7 +3694,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Koto Panjang hydro",
+     "nama": "PLTA Koto Panjang",
      "id": "pj_0154",
      "u": "/p/pj_0154",
      "prov": "Riau",
@@ -3708,7 +3708,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Jatigede Power Plant",
+     "nama": "PLTA Jatigede",
      "id": "pj_0079",
      "u": "/p/pj_0079",
      "prov": "-",
@@ -3722,7 +3722,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Bendungan Merangin hydroelectric plant",
+     "nama": "PLTA Bendungan Merangin",
      "id": "gem_hydropower_L100000602105",
      "u": "/p/gem_hydropower_L100000602105",
      "prov": "Jambi",
@@ -3750,7 +3750,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Sutami hydro",
+     "nama": "PLTA Sutami",
      "id": "pj_0111",
      "u": "/p/pj_0111",
      "prov": "Jawa Timur",
@@ -3778,7 +3778,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Bongka hydroelectric plant",
+     "nama": "PLTA Bongka",
      "id": "gem_hydropower_L100000602106",
      "u": "/p/gem_hydropower_L100000602106",
      "prov": "Sulawesi Tengah",
@@ -3792,7 +3792,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Bonto Batu hydroelectric plant",
+     "nama": "PLTA Bonto Batu",
      "id": "gem_hydropower_L100000602107",
      "u": "/p/gem_hydropower_L100000602107",
      "prov": "Sulawesi Selatan",
@@ -3820,7 +3820,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Besai hydro",
+     "nama": "PLTA Besai",
      "id": "pj_0124",
      "u": "/p/pj_0124",
      "prov": "Lampung",
@@ -3834,7 +3834,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Malea hydroelectric plant",
+     "nama": "PLTA Malea",
      "id": "gem_hydropower_L100000602128",
      "u": "/p/gem_hydropower_L100000602128",
      "prov": "Sulawesi Tengah",
@@ -3876,7 +3876,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Lau Renun hydro",
+     "nama": "PLTA Lau Renun",
      "id": "pj_0195",
      "u": "/p/pj_0195",
      "prov": "Sumatera Utara",
@@ -3890,7 +3890,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Lau Renun hydroelectric plant",
+     "nama": "PLTA Lau Renun",
      "id": "gem_hydropower_L100000602125",
      "u": "/p/gem_hydropower_L100000602125",
      "prov": "Sumatera Utara",
@@ -3904,7 +3904,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Maninjau hydro",
+     "nama": "PLTA Maninjau",
      "id": "pj_0184",
      "u": "/p/pj_0184",
      "prov": "Sumatera Barat",
@@ -3932,7 +3932,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Semangka hydroelectric plant",
+     "nama": "PLTA Semangka",
      "id": "gem_hydropower_L100001045710",
      "u": "/p/gem_hydropower_L100001045710",
      "prov": "Lampung",
@@ -3974,7 +3974,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Wlingi-Brantas hydroelectric plant",
+     "nama": "PLTA Wlingi-Brantas",
      "id": "gem_hydropower_L100001023096",
      "u": "/p/gem_hydropower_L100001023096",
      "prov": "Jawa Timur",
@@ -3988,7 +3988,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Wlingi Dam",
+     "nama": "PLTA Wlingi",
      "id": "pj_0112",
      "u": "/p/pj_0112",
      "prov": "Jawa Timur",
@@ -4002,7 +4002,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Sipansihaporas hydro",
+     "nama": "PLTA Sipansihaporas",
      "id": "pj_0215",
      "u": "/p/pj_0215",
      "prov": "Sumatera Utara",
@@ -4016,7 +4016,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Rajamandala Power Plant",
+     "nama": "PLTA Rajamandala",
      "id": "pj_0094",
      "u": "/p/pj_0094",
      "prov": "Jawa Barat",
@@ -4058,7 +4058,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Wampu hydro",
+     "nama": "PLTA Wampu",
      "id": "pj_0217",
      "u": "/p/pj_0217",
      "prov": "Sumatera Utara",
@@ -4100,7 +4100,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Hasang hydroelectric plant",
+     "nama": "PLTA Hasang",
      "id": "gem_hydropower_L100001064159",
      "u": "/p/gem_hydropower_L100001064159",
      "prov": "Sumatera Utara",
@@ -4114,7 +4114,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kesamben hydroelectric plant",
+     "nama": "PLTA Kesamben",
      "id": "gem_hydropower_L100001064149",
      "u": "/p/gem_hydropower_L100001064149",
      "prov": "Jawa Timur",
@@ -4128,7 +4128,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Tanggari I & II hydro",
+     "nama": "PLTA Tanggari I & II",
      "id": "pj_0181",
      "u": "/p/pj_0181",
      "prov": "Sulawesi Utara",
@@ -4142,7 +4142,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Tulungagung hydroelectric plant",
+     "nama": "PLTA Tulungagung",
      "id": "gem_hydropower_L100001064154",
      "u": "/p/gem_hydropower_L100001064154",
      "prov": "-",
@@ -4156,7 +4156,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Riam Kanan hydro",
+     "nama": "PLTA Riam Kanan",
      "id": "pj_0117",
      "u": "/p/pj_0117",
      "prov": "Kalimantan Selatan",
@@ -4184,7 +4184,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Sengguruh Dam",
+     "nama": "PLTA Sengguruh",
      "id": "pj_0110",
      "u": "/p/pj_0110",
      "prov": "Jawa Timur",
@@ -4198,7 +4198,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Batutegi hydro",
+     "nama": "PLTA Batutegi",
      "id": "pj_0123",
      "u": "/p/pj_0123",
      "prov": "Lampung",
@@ -4212,7 +4212,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Kedung Ombo Dam",
+     "nama": "PLTA Kedung Ombo",
      "id": "pj_0099",
      "u": "/p/pj_0099",
      "prov": "Jawa Tengah",
@@ -4424,21 +4424,7 @@
      "u": null
     },
     {
-     "dok": "Peraturan 14/2017",
-     "id": "lainnya-b188740-14-2017",
-     "u": "/regulasi?id=lainnya-b188740-14-2017",
-     "naskah": "BPK",
-     "tgl": "2017-08-25",
-     "judul": "Perubahan Atas Peraturan Kepala Badan Metereologi, Klimatologi, dan Geofisika Nomor Kep. 12 Tahun 2010 tentang Tata Cara Tetap Pelaksanaa...",
-     "isi": {
-      "id": "LAINNYA 14/2017 mengatur perubahan atas peraturan kepala badan metereologi, klimatologi, dan geofisika nomor kep. 12 tahun 2010 tentang tata cara tetap.",
-      "en": "LAINNYA 14/2017 mengatur perubahan atas peraturan kepala badan metereologi, klimatologi, dan geofisika nomor kep. 12 tahun 2010 tentang tata cara tetap. (ringkasan resmi basis regulasi, bahasa Indonesia)"
-     },
-     "status": "berlaku",
-     "url": "https://peraturan.bpk.go.id/Details/188740"
-    },
-    {
-     "dok": "Permen 09/PRT/M/2017/2017",
+     "dok": "Permen 09/PRT/M/2017",
      "id": "permen-b159770-09-prt-m-2017-2017",
      "u": "/regulasi?id=permen-b159770-09-prt-m-2017-2017",
      "naskah": "BPK",
@@ -4452,7 +4438,7 @@
      "url": "https://peraturan.bpk.go.id/Details/159770"
     },
     {
-     "dok": "Permen 09/PRT/M/2016/2016",
+     "dok": "Permen 09/PRT/M/2016",
      "id": "permen-b104458-09-prt-m-2016-2016",
      "u": "/regulasi?id=permen-b104458-09-prt-m-2016-2016",
      "naskah": "BPK",
@@ -4506,20 +4492,6 @@
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/41333"
-    },
-    {
-     "dok": "Peraturan KEP.12/2010",
-     "id": "lainnya-b191435-kep-12-2010",
-     "u": "/regulasi?id=lainnya-b191435-kep-12-2010",
-     "naskah": "BPK",
-     "tgl": "2010-12-17",
-     "judul": "Tata Cara Tetap Pelaksanaan Pembuatan Gas Hidrogen dan Pemeliharaan Tabung Gas",
-     "isi": {
-      "id": "LAINNYA KEP.12/2010 mengatur tata cara tetap pelaksanaan pembuatan gas hidrogen dan pemeliharaan tabung gas.",
-      "en": "LAINNYA KEP.12/2010 mengatur tata cara tetap pelaksanaan pembuatan gas hidrogen dan pemeliharaan tabung gas. (ringkasan resmi basis regulasi, bahasa Indonesia)"
-     },
-     "status": "diubah",
-     "url": "https://peraturan.bpk.go.id/Details/191435"
     },
     {
      "dok": "Permen 30/2006",
@@ -4604,6 +4576,34 @@
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/334718"
+    },
+    {
+     "dok": "Perpres 110/2025",
+     "id": "perpres-110-2025",
+     "u": "/regulasi?id=perpres-110-2025",
+     "naskah": "BPK",
+     "tgl": "2025-10-10",
+     "judul": "Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional",
+     "isi": {
+      "id": "Mengatur instrumen nilai ekonomi karbon dan sistem registri unit karbon; menggantikan Perpres 98/2021.",
+      "en": "Mengatur instrumen nilai ekonomi karbon dan sistem registri unit karbon; menggantikan Perpres 98/2021. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+     },
+     "status": "berlaku",
+     "url": "https://peraturan.bpk.go.id/Details/334733"
+    },
+    {
+     "dok": "PP 40/2025",
+     "id": "pp-40-2025",
+     "u": "/regulasi?id=pp-40-2025",
+     "naskah": "BPK",
+     "tgl": "2025-09-15",
+     "judul": "Kebijakan Energi Nasional",
+     "isi": {
+      "id": "Kebijakan Energi Nasional terbaru: sasaran bauran energi dan arah transisi sampai 2060; menggantikan PP 79/2014.",
+      "en": "Kebijakan Energi Nasional terbaru: sasaran bauran energi dan arah transisi sampai 2060; menggantikan PP 79/2014. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+     },
+     "status": "berlaku",
+     "url": "https://peraturan.bpk.go.id/Details/328789"
     }
    ],
    "catatan": {
@@ -4633,15 +4633,6 @@
      },
      "reg": "permen-esdm-30-2006",
      "url": "https://peraturan.bpk.go.id/Details/143855"
-    },
-    {
-     "tanggal": "2010-12-17",
-     "judul": {
-      "id": "Peraturan KEP.12/2010 ditetapkan: Tata Cara Tetap Pelaksanaan Pembuatan Gas Hidrogen dan Pemeliharaan Tabung Gas",
-      "en": "Peraturan KEP.12/2010 enacted: Tata Cara Tetap Pelaksanaan Pembuatan Gas Hidrogen dan Pemeliharaan Tabung Gas (official title in Indonesian)"
-     },
-     "reg": "lainnya-b191435-kep-12-2010",
-     "url": "https://peraturan.bpk.go.id/Details/191435"
     },
     {
      "tanggal": "2012-10-30",
@@ -4677,6 +4668,15 @@
      },
      "reg": "permen-esdm-22-2014",
      "url": "https://peraturan.bpk.go.id/Details/143721"
+    },
+    {
+     "tanggal": "2015-01-12",
+     "judul": {
+      "id": "Permen 3/2015 ditetapkan: Prosedur Pembelian Tenaga Listrik Dan Harga Patokan Pembelian Tenaga Listrik Dari PLTU Mulut Tambang, PLTU ...",
+      "en": "Permen 3/2015 enacted: Prosedur Pembelian Tenaga Listrik Dan Harga Patokan Pembelian Tenaga Listrik Dari PLTU Mulut Tambang, PLTU ... (official title in Indonesian)"
+     },
+     "reg": "permen-esdm-3-2015",
+     "url": "https://peraturan.bpk.go.id/Details/143072"
     },
     {
      "tanggal": "2015-08-31",
@@ -4785,7 +4785,7 @@
     "jgslo"
    ],
    "catatan": {
-    "id": "Ringkasan alur umum; durasi dan biaya belum bersumber sehingga sengaja tidak dicantumkan.",
+    "id": "Ringkasan alur umum; durasi dan biaya belum ada sumbernya sehingga sengaja tidak dicantumkan.",
     "en": "General flow summary; durations and costs are not sourced and are deliberately omitted."
    },
    "butir": [
@@ -5272,7 +5272,7 @@
     {
      "k": "ebt",
      "l": {
-      "id": "Porsi EBT total (persen)",
+      "id": "Porsi terbarukan total (persen)",
       "en": "Total renewable share (percent)"
      },
      "num": true,
@@ -5555,7 +5555,7 @@
      "en": "Indonesia's hydro share of 7.34 percent is mid-to-low in ASEAN: far below Laos (76.47), Myanmar (46.06), Vietnam (33.02), Cambodia (29.90) and Malaysia (17.52), but above Thailand (4.05)."
     },
     {
-     "id": "Rank dalam tabel: 7 dari 10. Total EBT Indonesia 18,09 persen.",
+     "id": "Rank dalam tabel: 7 dari 10. Total energi terbarukan Indonesia 18,09 persen.",
      "en": "Rank in the table: 7 of 10. Indonesia's total renewable share is 18.09 percent."
     }
    ]
@@ -5759,7 +5759,7 @@
      "pemberi": "-",
      "jenis": "proyek",
      "status": "konstruksi",
-     "nilai_usd": 88154270,
+     "nilai_usd": 86819686,
      "iso2": "ID",
      "url": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun"
     },
@@ -5861,8 +5861,8 @@
      "en": "For the 8.34 MW example plant with 36.5 GWh per year, each 1 US cent per kWh tariff change shifts revenue by about USD 365 thousand per year (EST, own calculation; no tariff assumed because PPA tariffs are not published)."
     },
     {
-     "id": "LCOE hidro dunia 2025 sekitar 6,17 sen USD per kWh (IRENA via OWID); biaya lokasi Indonesia berbeda dan belum bersumber.",
-     "en": "Global hydro LCOE in 2025 is about 6.17 US cents per kWh (IRENA via OWID); Indonesian site costs differ and are not yet sourced."
+     "id": "LCOE hidro dunia 2025 sekitar 6,17 sen USD per kWh (IRENA via OWID); biaya lokasi Indonesia berbeda dan belum ada sumbernya.",
+     "en": "Global hydro LCOE in 2025 is about 6.17 US cents per kWh (IRENA via OWID); Indonesian site costs differ and lack a published source."
     }
    ]
   },
@@ -6037,12 +6037,12 @@
     {
      "p": "PLTS Terapung Gajah Mungkur (investasi)",
      "o": {
-      "id": "undefined, status konstruksi",
-      "en": "undefined, status konstruksi"
+      "id": "status konstruksi",
+      "en": "status konstruksi"
      },
      "n": {
-      "id": "USD 88 juta (Rp 18150 per US$ (2026-10-30))",
-      "en": "USD 88 million (Rp 18150 per US$ (2026-10-30))"
+      "id": "USD 87 juta (Rp 18429 per US$ (2026-12-24))",
+      "en": "USD 87 million (Rp 18429 per US$ (2026-12-24))"
      },
      "id": "pd_media_asirp16triliun",
      "url": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun",
@@ -7897,8 +7897,8 @@
      "en": "This chapter maps the path of a hidro project from idea to commercial operation (COD), stage by stage, for these scales: Mikrohidro desa, Mini hidro, PLTA besar. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -8556,20 +8556,20 @@
      },
      "biaya": {
       "mikro": {
-       "min": 34.8,
-       "maks": 38.6,
+       "min": 40.1,
+       "maks": 44.5,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       },
       "mini": {
-       "min": 34.8,
-       "maks": 38.6,
+       "min": 40.1,
+       "maks": 44.5,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       },
       "besar": {
-       "min": 16.2,
-       "maks": 70.5,
+       "min": 18.6,
+       "maks": 81.2,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       }
@@ -8844,27 +8844,27 @@
    },
    "modal": {
     "mikro": {
-     "rendah": 34.8,
-     "tengah": 38.6,
-     "tinggi": 38.6,
+     "rendah": 40.1,
+     "tengah": 44.5,
+     "tinggi": 44.5,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "pltm-asia-lain",
      "bulan_bangun": null
     },
     "mini": {
-     "rendah": 34.8,
-     "tengah": 38.6,
-     "tinggi": 38.6,
+     "rendah": 40.1,
+     "tengah": 44.5,
+     "tinggi": 44.5,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "pltm-asia-lain",
      "bulan_bangun": null
     },
     "besar": {
-     "rendah": 16.2,
-     "tengah": 36.3,
-     "tinggi": 70.5,
+     "rendah": 18.6,
+     "tengah": 41.8,
+     "tinggi": 81.2,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "plta-dunia",
@@ -9413,167 +9413,167 @@
       "titik": [
        [
         "0",
-        -36300
+        -41800
        ],
        [
         "1",
-        -32795
+        -38419
        ],
        [
         "2",
-        -29313
+        -35060
        ],
        [
         "3",
-        -25851
+        -31722
        ],
        [
         "4",
-        -22411
+        -28406
        ],
        [
         "5",
-        -18992
+        -25111
        ],
        [
         "6",
-        -15595
+        -21837
        ],
        [
         "7",
-        -12218
+        -18585
        ],
        [
         "8",
-        -8863
+        -15353
        ],
        [
         "9",
-        -5528
+        -12142
        ],
        [
         "10",
-        -2214
+        -8952
        ],
        [
         "11",
-        1079
+        -5782
        ],
        [
         "12",
-        4352
+        -2633
        ],
        [
         "13",
-        7604
+        495
        ],
        [
         "14",
-        10836
+        3603
        ],
        [
         "15",
-        14048
+        6691
        ],
        [
         "16",
-        17239
+        9759
        ],
        [
         "17",
-        20411
+        12807
        ],
        [
         "18",
-        23562
+        15835
        ],
        [
         "19",
-        26694
+        18843
        ],
        [
         "20",
-        29806
+        21831
        ],
        [
         "21",
-        32898
+        24799
        ],
        [
         "22",
-        35971
+        27748
        ],
        [
         "23",
-        39024
+        30678
        ],
        [
         "24",
-        42058
+        33588
        ],
        [
         "25",
-        45073
+        36479
        ],
        [
         "26",
-        48069
+        39351
        ],
        [
         "27",
-        51045
+        42204
        ],
        [
         "28",
-        54003
+        45038
        ],
        [
         "29",
-        56941
+        47852
        ],
        [
         "30",
-        59861
+        50649
        ],
        [
         "31",
-        62762
+        53426
        ],
        [
         "32",
-        65645
+        56185
        ],
        [
         "33",
-        68509
+        58925
        ],
        [
         "34",
-        71355
+        61647
        ],
        [
         "35",
-        74182
+        64351
        ],
        [
         "36",
-        76991
+        67036
        ],
        [
         "37",
-        79782
+        69704
        ],
        [
         "38",
-        82555
+        72353
        ],
        [
         "39",
-        85310
+        74984
        ],
        [
         "40",
-        88048
+        77598
        ]
       ]
      }
@@ -9581,8 +9581,8 @@
     "ringkas": [
      {
       "id": "ipp",
-      "irr": 8.8,
-      "payback": 10.7
+      "irr": 7,
+      "payback": 12.8
      }
     ],
     "label": {

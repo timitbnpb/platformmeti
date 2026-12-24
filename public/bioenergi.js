@@ -1,12 +1,15 @@
-/* /bioenergi: bioenergi dan bahan bakar nabati ujung ke ujung. Kerangka: kepala + ubin angka, sepuluh tab ujung ke ujung (?tab=...), tiap tab dimuat malas (bio_<nama>.js).
+/* /bioenergi: bioenergi dan bahan bakar nabati. Kerangka: kepala + ubin angka, sepuluh tab (?tab=...), tiap tab dimuat malas (bio_<nama>.js).
    Data baru: bioenergi.json; data lama dirujuk saat runtime (bio_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { B, muat, t, num, bukti, juta } from "/bio_umum.js";
 
 const TAB = [
-  { k: "bahan", ikon: "desa" }, { k: "biodiesel", ikon: "pabrik" }, { k: "bioetanol", ikon: "air-energi" }, { k: "saf", ikon: "kapal" }, { k: "listrik", ikon: "petir" },
-  { k: "biogas", ikon: "tek-listrik" }, { k: "pelet", ikon: "koper" }, { k: "dana", ikon: "kartu" }, { k: "neraca", ikon: "grafik" }, { k: "isu", ikon: "peringatan" },
-  { k: "ringkasan", ikon: "analisis" }, { k: "dasar", ikon: "buku" },
+  { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" },
+  { k: "bahan", ikon: "desa", g: "sumber" }, { k: "neraca", ikon: "grafik", g: "sumber" },
+  { k: "biodiesel", ikon: "pabrik", g: "bbn" }, { k: "bioetanol", ikon: "air-energi", g: "bbn" }, { k: "saf", ikon: "kapal", g: "bbn" },
+  { k: "listrik", ikon: "petir", g: "listrik" }, { k: "biogas", ikon: "tek-listrik", g: "listrik" }, { k: "pelet", ikon: "koper", g: "listrik" },
+  { k: "dana", ikon: "kartu", g: "aturan" },
+  { k: "isu", ikon: "peringatan", g: "pelaku" },
 ].map((d) => ({ ...d, mod: d.k === "ringkasan" || d.k === "dasar" ? "/tek_" + d.k + ".js?k=" + ({ ringkasan: "bioenergi", dasar: "bioenergi" })[d.k] : "/bio_" + d.k + ".js" }));
 function kepala() {
   const a = B.bio?.alokasi?.at(-1), luas = B.bio?.bahan_baku?.komoditas?.find((k) => k.k === "sawit-luas"), tr = B.bio?.dana?.tarif?.[0];

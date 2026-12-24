@@ -1,7 +1,7 @@
 {
  "lapis": "publik",
  "tema": "jaringan_modul",
- "dibangun_pada": "2026-11-08",
+ "dibangun_pada": "2026-12-24",
  "sumber": [
   {
    "id": "ruptl-2025",
@@ -69,7 +69,7 @@
   },
   {
    "id": "iati-pendanaan",
-   "judul": "Pendanaan internasional (IATI): public/data/pendanaan_internasional.json",
+   "judul": "Pendanaan internasional (IATI), diolah METI",
    "penerbit": "IATI Registry (ADB, IsDB, FCDO)",
    "tahun": 2026,
    "url": "https://iatiregistry.org/",
@@ -97,8 +97,8 @@
    "Garis rencana dan lintas negara pada peta bersifat skematik (garis lurus antar titik acuan), BUKAN trase; RUPTL tidak menerbitkan koordinat trase.",
    "Peta jaringan eksisting berasal dari OpenStreetMap (sukarelawan, ODbL) pada enam ubin bbox; tidak lengkap dan bukan data PLN.",
    "Tabel rencana mengikuti skenario RE Base RUPTL 2025-2034; skenario ARED berbeda tipis (47.758 kms nasional).",
-   "Proyek impor listrik Singapura: EMA tidak dapat dibaca langsung (penantang bot), angka per perusahaan dari media; status setelah Mei 2025 tidak terverifikasi.",
-   "SAIDI dan SAIFI hanya nasional (keandalan.json); pasar_listrik.json belum terbit di repo sehingga tidak ada rincian per wilayah."
+   "Proyek impor listrik Singapura: situs EMA tidak dapat dibaca langsung, sehingga angka per perusahaan berasal dari media; status setelah Mei 2025 tidak terverifikasi.",
+   "SAIDI dan SAIFI hanya nasional; data pasar listrik per wilayah belum tersedia sehingga tidak ada rincian per wilayah."
   ]
  },
  "rencana": {
@@ -2167,8 +2167,8 @@
     }
    ],
    "catatan": {
-    "id": "Kapasitas per perusahaan dari SolarQuarter (9 Sep 2024); EMA tidak dapat dibaca langsung karena situs dilindungi penantang bot, jadi angka per perusahaan berstatus media. Keadaan setelah Mei 2025 (lisensi importir, konstruksi, kabel) tidak terverifikasi. Lima pemegang conditional licence disebut berekspor mulai 2028 (Eco-Business).",
-    "en": "Per-company capacities are from SolarQuarter (9 Sep 2024); the EMA site could not be read directly because it sits behind a bot challenge, so per-company figures carry media-level evidence. Status after May 2025 (importer licence, construction, cable) is unverified. The five conditional-licence holders are said to export from 2028 (Eco-Business)."
+    "id": "Kapasitas per perusahaan dari SolarQuarter (9 Sep 2024); situs EMA tidak dapat dibaca langsung, jadi angka per perusahaan berstatus media. Keadaan setelah Mei 2025 (lisensi importir, konstruksi, kabel) tidak terverifikasi. Lima pemegang conditional licence disebut berekspor mulai 2028 (Eco-Business).",
+    "en": "Per-company capacities are from SolarQuarter (9 Sep 2024); the EMA site could not be read directly, so per-company figures carry media-level evidence. Status after May 2025 (importer licence, construction, cable) is unverified. The five conditional-licence holders are said to export from 2028 (Eco-Business)."
    }
   }
  },
@@ -2249,8 +2249,8 @@
   ],
   "celah": [
    {
-    "id": "World Bank dan JICA: tidak ada pinjaman transmisi PLN yang terverifikasi di berkas IATI repo maupun di sumber terbuka yang dibaca; tidak diisi, tidak dikarang.",
-    "en": "World Bank and JICA: no verified PLN transmission loan in the repo IATI file or in the open sources read; left empty, not invented."
+    "id": "World Bank dan JICA: tidak ada pinjaman transmisi PLN yang terverifikasi pada data IATI maupun di sumber terbuka yang dibaca; tidak diisi, tidak dikarang.",
+    "en": "World Bank and JICA: no verified PLN transmission loan in the IATI data or in the open sources read; left empty, not invented."
    },
    {
     "id": "Pernyataan PLN (Juni 2024): investasi transmisi lebih sulit dibiayai daripada pembangkit karena imbal hasilnya lebih rendah, sehingga sebagian besar jatuh ke sektor publik.",

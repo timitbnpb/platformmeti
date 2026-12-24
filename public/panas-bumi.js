@@ -1,12 +1,15 @@
-/* /panas-bumi: panas bumi ujung ke ujung. Kerangka: kepala + ubin angka, sembilan tab (?tab=...), tiap tab dimuat malas (pbm_<nama>.js).
+/* /panas-bumi: panas bumi. Kerangka: kepala + ubin angka, sembilan tab (?tab=...), tiap tab dimuat malas (pbm_<nama>.js).
    Data baru: panas_bumi.json (rujukan id + butir bersumber); data lama dirujuk saat runtime (pbm_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { B, muat, t, num, bukti, proyekPB, jumlahMw } from "/pbm_umum.js";
 
 const TAB = [
-  { k: "sumber", ikon: "peta" }, { k: "eksplorasi", ikon: "sasaran" }, { k: "pembangkit", ikon: "petir" }, { k: "teknologi", ikon: "pabrik" }, { k: "ppa", ikon: "tag" },
-  { k: "langsung", ikon: "desa" }, { k: "pemain", ikon: "gedung" }, { k: "kebijakan", ikon: "palu" }, { k: "isu", ikon: "peringatan" },
-  { k: "ringkasan", ikon: "analisis" }, { k: "dasar", ikon: "buku" },
+  { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" },
+  { k: "sumber", ikon: "peta", g: "sumber" }, { k: "eksplorasi", ikon: "sasaran", g: "sumber" },
+  { k: "pembangkit", ikon: "petir", g: "proyek" }, { k: "langsung", ikon: "desa", g: "proyek" },
+  { k: "teknologi", ikon: "pabrik", g: "teknologi" },
+  { k: "ppa", ikon: "tag", g: "aturan" }, { k: "kebijakan", ikon: "palu", g: "aturan" },
+  { k: "pemain", ikon: "gedung", g: "pelaku" }, { k: "isu", ikon: "peringatan", g: "pelaku" },
 ].map((d) => ({ ...d, mod: d.k === "ringkasan" || d.k === "dasar" ? "/tek_" + d.k + ".js?k=" + ({ ringkasan: "panas-bumi", dasar: "panas-bumi" })[d.k] : "/pbm_" + d.k + ".js" }));
 function kepala() {
   const S = B.pb?.sumber_daya, p = S?.potensi_mw?.[0], terp = S?.terpasang_mw?.[0], P = proyekPB(), op = P.filter((x) => x.status === "beroperasi"), baru = P.filter((x) => ["konstruksi", "izin", "rencana"].includes(x.status));

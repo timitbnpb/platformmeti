@@ -1,7 +1,8 @@
 // Memeriksa tiap URL sumber di data/psn/pengayaan.json (GET, UA proyek, jeda >= 2 dtk, berhenti pada 429).
 //   node scripts/panen/psn_cek_url.mjs <berkasKeluaran.json>   -> {id: kodeStatus}
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const d = JSON.parse(fs.readFileSync(new URL('../../data/psn/pengayaan.json', import.meta.url), 'utf8'));
 const hasil = {};
 for (const [id, s] of Object.entries(d.sumber)) {

@@ -4,8 +4,11 @@
 # Wajib. Garam HMAC untuk hash IP, sesi Google, dan cadangan rahasia di bawah. Acak >= 32 karakter.
 IP_SALT=
 
-# Rahasia tanda tangan tautan. Opsional: bila kosong jatuh ke ICS_RAHASIA lalu IP_SALT.
+# Rahasia tanda tangan tautan. Opsional: bila kosong jatuh ke nama berikutnya, lalu IP_SALT.
+# ICS = tautan kalender; KTA = verifikasi kartu anggota; PUSTAKA = unduhan pustaka;
+# EVENT = tiket dan sertifikat acara, sertifikat akademi, dan tautan di surel.
 ICS_RAHASIA=
+EVENT_RAHASIA=
 KTA_RAHASIA=
 PUSTAKA_RAHASIA=
 
@@ -37,3 +40,17 @@ SAMPEL_BOT=
 VERSI=
 # "1" = pendaftaran yang ditolak lebih dari 90 hari dihapus permanen beserta foto dan buktinya. Kosong = tidak dihapus.
 RETENSI_DAFTAR=
+
+# Bot WhatsApp: rahasia bersama Worker dan scripts/wa/gateway.mjs. Kosong = rute /api/wa/* mati.
+WA_RAHASIA=
+
+# ---------- Hanya dibaca skrip di terminal, bukan Worker: ekspor di shell, jangan ditulis di berkas ini ----------
+# SEED_SANDI               sandi akun contoh untuk scripts/mesin/seed_lokal.mjs
+# WORKER_URL               alamat situs yang dipanggil scripts/wa/gateway.mjs
+# METI_WA_RUMAH            folder sesi bot WhatsApp
+# BPS_KUNCI, EIA_KUNCI     kunci API BPS dan EIA untuk pemanen
+# LENS_API_TOKEN           token Lens untuk pemanen paten
+# YOUTUBE_API_KEY          kunci YouTube Data API untuk pemanen video
+# METI_KONTAK              surel kontak di User-Agent pemanen
+# SERAH_NAMA, SERAH_SUREL  penulis commit awal scripts/serah/paket.mjs
+# E2E_DASAR, E2E_SANDI     alamat dan sandi untuk uji peramban

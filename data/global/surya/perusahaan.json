@@ -1435,7 +1435,7 @@
      "tanggal_periksa": "2026-11-08",
      "tingkat_bukti": "via-pihak-ketiga",
      "pabrik_dunia_id": "pd-catib-karawang",
-     "kutipan": "CATL-IBC (CATIB), Karawang: 6.9 GWh/tahun (awal, operasi bertahap sejak 21 Agu 2026); status operasi. org_id = CATL. Rencana bertahap ke 15 GWh; angka 40 GWh adalah wacana (termasuk baterai penyimpan surya), tidak dicatat sebagai rencana.",
+     "kutipan": "CATL-IBC (CATIB), Karawang: 6.9 GWh/tahun (awal, operasi bertahap sejak 21 Agu 2026); status operasi. Organisasi: CATL. Rencana bertahap ke 15 GWh; angka 40 GWh adalah wacana (termasuk baterai penyimpan surya), tidak dicatat sebagai rencana.",
      "negara_iso2": "ID",
      "kota": "Karawang",
      "segmen": [
@@ -8839,7 +8839,7 @@
      "tanggal_periksa": "2026-11-08",
      "tingkat_bukti": "via-pihak-ketiga",
      "pabrik_dunia_id": "pd-xinte-poli",
-     "kutipan": "Kapasitas polisilikon 210000 ton/tahun (total perusahaan), status operasi (Bernreuter Research via media). Kapasitas 210.000 ton pada 2024 dengan utilisasi rendah; pabrik kedua 125.000 ton mulai uji coba Oktober 2025. org_id = TBEA (induk).",
+     "kutipan": "Kapasitas polisilikon 210000 ton/tahun (total perusahaan), status operasi (Bernreuter Research via media). Kapasitas 210.000 ton pada 2024 dengan utilisasi rendah; pabrik kedua 125.000 ton mulai uji coba Oktober 2025. Organisasi induk: TBEA.",
      "segmen": [
       "polisilikon"
      ],

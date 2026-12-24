@@ -38,8 +38,7 @@ export function barisProyek(p) {
 export const kapTeks = (r) => (r.kap === null ? "-" : `${angka(r.kap)} ${r.sat}`);
 
 /** Kepala profil (terang, seperti /regulasi): avatar, nama, pil, meta. */
-export const kepalaHtml = ({ avatar, nama, pil = "", meta = "", balik, sisi = "" }) => `<header class="pf-kepala">
-  <a class="pf-balik" href="${esc(balik[0])}">${ikon("panah-kiri", 16)}<span>${esc(balik[1])}</span></a>
+export const kepalaHtml = ({ avatar, nama, pil = "", meta = "", sisi = "" }) => `<header class="pf-kepala">
   <div class="pf-kepala-isi">${avatar}<div class="pf-kepala-teks"><h1>${esc(nama)}</h1>${pil ? `<div class="pf-pil">${pil}</div>` : ""}${meta ? `<ul class="pf-meta">${meta}</ul>` : ""}${bagikanHtml({ url: location.pathname, judul: nama, kelas: "kecil" })}</div></div>${sisi ? `<div class="pf-kepala-sisi">${sisi}</div>` : ""}</header>`;
 export const metaItem = (ik, isiHtml) => `<li>${ikon(ik, 16)}<span>${isiHtml}</span></li>`;
 
@@ -136,10 +135,9 @@ export function tabelSumber(daftar, judulPerUrl = new Map()) {
   }).join(""), "pf-tabel-sumber");
 }
 
-const IMG = (f) => `/img/beranda/${f}.webp`;
-const IMG_PROG = { "plts-100gw": IMG("surya-cirata"), wte: IMG("sampah-psel"), b50: IMG("bioenergi-sawit"), e20: IMG("bioetanol-tebu"), ruptl: IMG("hidro-saguling"), psn: IMG("panas-bumi-sibayak"), jetp: IMG("bayu-sidrap") };
-/** Kartu program: foto, ikon, nama, ringkas, tautan ke /proyek#program-<id>; stat opsional (teks). */
-export const kartuProgram = (daftar) => (daftar.length ? `<ul class="pf-prog">${daftar.map(({ g, stat }) => `<li><a href="/proyek#program-${esc(g.id)}"><span class="pf-prog-foto">${IMG_PROG[g.id] ? `<img src="${IMG_PROG[g.id]}" alt="" loading="lazy" decoding="async">` : ""}</span><span class="pf-prog-t"><b>${ikon("regulasi", 18)}<span>${esc(g.nama)}</span></b><span>${esc(g.ringkas || "")}</span>${stat ? `<em>${esc(stat)}</em>` : ""}<span class="pf-prog-lihat">${esc(t("pf.lihat_program"))}${ikon("panah-kanan", 16)}</span></span></a></li>`).join("")}</ul>` : "");
+const IKON_PROG = { "plts-100gw": "tek-surya", wte: "tek-bio", b50: "tek-bio", e20: "tek-bio", ruptl: "tek-listrik", psn: "proyek", jetp: "kartu" };
+/** Kartu program: ikon, nama, ringkas, tautan ke /proyek#program-<id>; stat opsional (teks). */
+export const kartuProgram = (daftar) => (daftar.length ? `<ul class="pf-prog">${daftar.map(({ g, stat }) => `<li><a href="/proyek#program-${esc(g.id)}"><span class="pf-prog-foto">${ikon(IKON_PROG[g.id] || "regulasi", 48)}</span><span class="pf-prog-t"><b>${ikon("regulasi", 18)}<span>${esc(g.nama)}</span></b><span>${esc(g.ringkas || "")}</span>${stat ? `<em>${esc(stat)}</em>` : ""}<span class="pf-prog-lihat">${esc(t("pf.lihat_program"))}${ikon("panah-kanan", 16)}</span></span></a></li>`).join("")}</ul>` : "");
 
 export function galatHtml(kunci) { return `<div class="jm-kosong">${ikon("info", 32)}<p>${esc(t(kunci))}</p><a class="jm-tbl" href="/">${esc(t("pf.ke_beranda"))}</a></div>`; }
 export function pasangLogoCadangan(akar) {

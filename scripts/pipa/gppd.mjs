@@ -1,5 +1,6 @@
 // Global Power Plant Database (WRI, CC BY 4.0), baris Indonesia -> public/data/gppd.json, dicocokkan ke proyek.json.
 // Pakai: node scripts/pipa/gppd.mjs --ambil  (unduh sekali dari GitHub WRI ke data-panen/gppd.csv)  |  tanpa flag: bangun dari berkas lokal.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -8,7 +9,7 @@ import { cocokkan, siapkanProyek } from './cocok_proyek.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const CSV = path.join(ROOT, 'data-panen/gppd.csv');
 const URL_CSV = 'https://raw.githubusercontent.com/wri/global-power-plant-database/master/output_database/global_power_plant_database.csv';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const BAHAN = { Solar: 'solar', Wind: 'wind', Hydro: 'hydro', Geothermal: 'geothermal', Biomass: 'biomass', Waste: 'waste', Coal: 'coal', Gas: 'gas', Oil: 'diesel', Nuclear: 'nuclear' };
 
 export function parseCsv(teks) { // RFC4180 sederhana (kutip ganda, koma, baris baru dalam kutip)

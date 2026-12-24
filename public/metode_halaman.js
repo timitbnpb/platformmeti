@@ -49,7 +49,6 @@ export const HALAMAN = [
   { g: "biaya", id: "emisi-dihindari", ik: "kalkulator", href: "/karbon#saing", l: n("kb2.hd.m.l", 1, 3), r: ["kb2.hd.m.r1"], s: ["kb2.hd.m.s1"], b: ["kb2.hd.batas"] },
   { g: "biaya", id: "baterai-geser", ik: "kalkulator", href: "/investasi#model", l: ["mk.bt.sub"], s: ["mk.bt.m.s1"], b: ["mk.bt.batas"] },
   { g: "biaya", id: "pemeriksa-insentif", ik: "kalkulator", href: "/investasi#pembiayaan", l: ["ic.sub"], s: ["ic.m.s1"], b: ["ic.batas"] },
-  { g: "biaya", id: "penaksir-lahan", ik: "kalkulator", href: "/perizinan?tab=izin#lahan", l: ["iz.lahan.sub"], s: ["iz.lahan.m.s1"], b: ["iz.lahan.batas"] },
   { g: "biaya", id: "biaya-interkoneksi", ik: "kalkulator", href: "/cek-lokasi", l: n("cl.ik.m.l", 1, 3), r: ["cl.ik.m.r1"], s: ["cl.ik.m.s1"], b: ["cl.ik.batas"] },
   { g: "biaya", id: "hemat-diesel", ik: "kalkulator", href: "/desa-energi#diesel", l: n("de2.dk.m.l", 1, 3), r: ["de2.dk.m.r1"], s: ["de2.dk.m.s1"], b: ["de2.dk.batas"] },
   { g: "biaya", id: "investasi", ik: "medali", href: "/investasi", l: n("iv.cara", 1, 4), r: ["iv.cara.f1"], k: ["izin", "harga", "lahan", "sumber", "pendanaan", "jaringan"].map((x) => ["iv.kp." + x, "iv.met.cara." + x]), b: n("iv.cara.b", 1, 5) },

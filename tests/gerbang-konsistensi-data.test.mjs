@@ -56,3 +56,30 @@ test('fixture jahat: dipakai_di bernilai beda dan asal basi MERAH', () => {
   const s = bangun(jahat, putNyata(), bacaData).selisih_registri;
   assert.deepEqual(s.map((x) => x.jenis).sort(), ['asal', 'dipakai_di']);
 });
+
+// E-37: jumlah dan MW proyek per provinsi sama di paket pemda, wilayah, dan agregat kanonik.
+import { agregat, aktif, barisRinci, terbarukan } from '../public/inti/agregat_proyek.js';
+import { namaProv } from '../scripts/pipa/potret_wilayah.mjs';
+const dataPub = (f) => JSON.parse(fs.readFileSync(new URL('../public/data/' + f, import.meta.url), 'utf8'));
+
+test('proyek per provinsi: paket_pemda = wilayah = agregat_proyek', () => {
+  const rows = barisRinci(dataPub('proyek_terpadu.json'), dataPub('proyek.json'))
+    .map((p) => ({ prov: namaProv(p.lokasi?.provinsi), tek: p.teknologi, status: p.status?.[0]?.nilai, mw: p.kapasitas?.[0]?.nilai ?? null }))
+    .filter(aktif);
+  const paket = new Map(dataPub('paket_pemda.json').provinsi.map((p) => [p.kode, p.proyek]));
+  const wil = dataPub('wilayah.json').baris;
+  assert.ok(rows.length > 100 && wil.length === 38, 'penjaga hijau-kosong');
+  for (const w of wil) {
+    const milik = rows.filter((r) => r.prov === w.nama), et = milik.filter(terbarukan).reduce((t, r) => t + (r.mw || 0), 0), p = paket.get(w.kode);
+    assert.equal(w.jumlah_proyek, milik.length, `jumlah wilayah ${w.nama}`);
+    assert.equal(p.n, milik.length, `jumlah paket_pemda ${w.nama}`);
+    assert.equal(w.mw_proyek, Math.round(et * 10) / 10, `MW wilayah ${w.nama}`);
+    assert.equal(p.mw, agregat(milik.filter(terbarukan)).mw, `MW paket_pemda ${w.nama}`);
+  }
+});
+
+test('jumlah kabupaten/kota 514: identitas provinsi, radar, dan indeks kabkota', () => {
+  assert.equal(dataPub('wilayah.json').baris.reduce((s, w) => s + w.identitas.kabupaten + w.identitas.kota, 0), 514);
+  assert.equal(dataPub('radar_kabupaten.json').baris.length, 514);
+  assert.equal(dataPub('kabkota/indeks.json').baris.length, 514);
+});

@@ -23,7 +23,7 @@ await mulaiHalaman();
 const akar = $("isi");
 $("isuNasional").innerHTML = hantuHtml(5);
 try { D = await muatIsu(); } catch (e) {
-  $("isuNasional").innerHTML = galatHtml("jaringan");
+  $("isuNasional").innerHTML = galatHtml(navigator.onLine ? "layanan" : "jaringan");
   $("isuNasional").querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
   throw e;
 }

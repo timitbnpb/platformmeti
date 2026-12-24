@@ -45,7 +45,7 @@ export function bangunSatu(r, tgl, proyek, gem, orgId = new Map()) {
     produk: [...produk].sort(), segmen_terbukti_di_situs: terbukti, segmen_belum_terbukti_di_beranda: belum,
     halaman_indonesia: b.indonesia || null, kapasitas_produksi: null, pangsa_dunia: null, kantor_pabrik_asean: null, mitra_lokal: null,
     proyek_indonesia: pi, logo: r.logo?.berkas ? `/img/logo/org/${r.logo.berkas}` : null, fakta, sumber,
-    catatan: [!b.deskripsi && b.gagal ? `beranda tak terbaca (${b.gagal})` : null, !w ? 'tidak ada entri Wikidata yang situsnya cocok' : null].filter(Boolean),
+    catatan: [!b.deskripsi && b.gagal ? `situs perusahaan belum dapat diakses` : null, !w ? 'tidak ada entri Wikidata yang situsnya cocok' : null].filter(Boolean),
   };
 }
 export function bangun(tgl, { panen = bacaJson(path.join(ROOT, 'data/global/lain/panen.json')), proyek = bacaJson(path.join(ROOT, 'public/data/proyek.json')).baris, gem = bacaJson(path.join(ROOT, 'public/data/gem_pembangkit.json')).baris, org = bacaJson(path.join(ROOT, 'public/data/organisasi.json')).baris } = {}) {
@@ -89,7 +89,7 @@ if (process.argv[1] === new URL(import.meta.url).pathname) {
     const tgl = process.argv[2]; if (!/^\d{4}-\d\d-\d\d$/.test(tgl || '')) throw new Error('tanggal YYYY-MM-DD wajib');
     const { semua, lengkap, tunda } = bangun(tgl); const hl = bacaJson(path.join(ROOT, 'data/global/lain/hulu_lokal.json'));
     const medan = { negara: (p) => p.negara_iso2, produk: (p) => p.produk.length, halaman_indonesia: (p) => p.halaman_indonesia, proyek_indonesia: (p) => p.proyek_indonesia.length, logo: (p) => p.logo, tahun_berdiri: (p) => p.tahun_berdiri };
-    tulisJson(path.join(ROOT, 'public/data/global/pemasok_lain.json'), { lapis: 'publik', dibangun_pada: tgl, sumber: 'Wikidata (CC0), beranda resmi perusahaan, proyek.json, Global Energy Monitor (CC BY 4.0)', jumlah: lengkap.length, belum_lengkap: tunda, kelengkapan_persen: kelengkapan(lengkap, medan), catatan: 'kapasitas_produksi, pangsa_dunia, kantor_pabrik_asean, mitra_lokal sengaja kosong: belum ada sumber publik yang dibaca; jangan diisi tanpa sumber.', rantai: rantai(lengkap), ...hulu(hl, bacaJson(path.join(ROOT, 'public/data/organisasi.json')).baris, lengkap), baris: lengkap });
+    tulisJson(path.join(ROOT, 'public/data/global/pemasok_lain.json'), { lapis: 'publik', dibangun_pada: tgl, sumber: 'Wikidata (CC0), beranda resmi perusahaan, proyek.json, Global Energy Monitor (CC BY 4.0)', jumlah: lengkap.length, belum_lengkap: tunda, kelengkapan_persen: kelengkapan(lengkap, medan), catatan: 'Kapasitas produksi, pangsa dunia, kantor atau pabrik ASEAN, dan mitra lokal sengaja kosong: belum ada sumber publik yang dibaca.', rantai: rantai(lengkap), ...hulu(hl, bacaJson(path.join(ROOT, 'public/data/organisasi.json')).baris, lengkap), baris: lengkap });
     const gh = gabungPelakuHulu(hl, tgl);
     const g = gabungEntitasTambah('global_lain', lengkap, { kepakaran: ['penyedia teknologi global'], peran: ['manufaktur'], tanggal: tgl });
     console.log(gh, 'pelaku hulu;', lengkap.length, 'perusahaan;', 'tunda:', tunda.join(', ') || '-', ';', g);

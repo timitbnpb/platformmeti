@@ -7,7 +7,7 @@ Pakai: python3 scripts/panen/atlas_unduh.py <dirMentah>   (default ../platformme
 Tanpa dependensi di luar stdlib. Satu permintaan per berkas; tak ada otomasi HTTP ke 1001startup.id."""
 import io, os, sys, time, urllib.request, urllib.error, zipfile
 
-UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)'  # sama dengan scripts/pipa/data_transmisi.mjs
+UA = 'METI-Network-research/0.1 (+https://direktori.metiires.or.id)'  # sama dengan scripts/pipa/data_transmisi.mjs
 JEDA = 2.0  # detik antar permintaan
 
 def req(url, **h):

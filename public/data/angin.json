@@ -204,7 +204,7 @@
   },
   {
    "id": "irena_cost",
-   "judul": "Renewable Power Generation Costs in 2024 (angka dibaca dari ringkasan pihak ketiga, bukan PDF primer)",
+   "judul": "Renewable Power Generation Costs in 2024 (angka dari ringkasan pihak ketiga, bukan dokumen asli)",
    "penerbit": "IRENA",
    "url": "https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024",
    "tahun": 2025,
@@ -213,7 +213,7 @@
   },
   {
    "id": "jm_izin",
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tahun": 2021,
@@ -398,16 +398,16 @@
    "pj_0004",
    "gem-wind-L100000916681",
    "gem-wind-L100000916658",
+   "gem-wind-L100000916682",
    "gem-wind-L100001020764",
    "gem-wind-L100000916680",
    "gem-wind-L100001020765",
-   "gem-wind-L100000916682",
    "gem-wind-L100000916674",
    "gem-wind-L100000916659",
    "gem-wind-L100000916675",
    "gem-wind-L100000916676",
-   "gem-wind-L100000916677",
    "gem-wind-L100000901255",
+   "gem-wind-L100000916677",
    "gem-wind-L100000916654",
    "gem-wind-L100000916670",
    "gem-wind-L100000916671",
@@ -1376,7 +1376,7 @@
   {
    "org_id": "en_0bab89da0f",
    "peran": [
-    "pemasok"
+    "pemasok-menara"
    ],
    "proyek_ids": [
     "pj_0006"

@@ -34,10 +34,17 @@ test("kamus halaman memuat kunci skrip klasik yang disisipkan (direktori.js)", (
   for (const k of ["dir.til.sistem_data", "jm.pag.u.pakar", "so.ey"]) assert.ok(k in ada, k);
 });
 test("tiap modul sumber ikut digabung: modul mentah membawa salinan i18n dan umum kedua", () => {
-  const masuk = new Set([...h.luaran.values()].flatMap((v) => Object.keys(v.inputs))), pub = new URL("../public/", import.meta.url);
+  const masuk = new Set(h.masukan) /* termasuk modul yang isinya disisipkan esbuild ke pengimpornya (konstanta kurs) */, pub = new URL("../public/", import.meta.url);
   const semua = readdirSync(pub, { recursive: true }).filter((f) => /\.js$/.test(f) && !/^(vendor|data)\//.test(f)).filter((f) => /^\s*(import|export)\s/m.test(readFileSync(new URL(f, pub), "utf8")));
   const LUAR_HALAMAN = new Set(["offline.js", "inti/anon.js", "inti/rekon_rumus.js", "inti/samar.js"]) /* tiga terakhir hanya dipakai Worker dan pipeline */;
   assert.deepEqual(semua.filter((f) => !masuk.has("public/" + f) && !LUAR_HALAMAN.has(f)), []);
+});
+test("tidak ada komentar sumber di .js dan .css yang tayang, dan nama global tetap", () => {
+  const semua = readdirSync(dir, { recursive: true }).filter((f) => /\.(js|css)$/.test(f) && !/^vendor\//.test(f));
+  assert.ok(semua.length > 500);
+  assert.deepEqual(semua.filter((f) => /^[ \t]*(\/\/|\/\*)/m.test(readFileSync(join(dir, f), "utf8"))), []);
+  const pub = new URL("../public/", import.meta.url), asli = readFileSync(new URL("direktori.js", pub), "utf8"), jadi = readFileSync(join(dir, "direktori.js"), "utf8");
+  for (const [, nama] of asli.matchAll(/^(?:async )?function (\w+)/gm)) assert.match(jadi, new RegExp(`function ${nama}\\(`), nama);
 });
 test("batas ukuran per halaman (byte sebelum dikompres)", () => {
   for (const r of h.ringkas) {

@@ -22,7 +22,7 @@ MENTAH = os.path.join(AKAR, "data-panen/hukum")
 KATALOG = os.path.join(AKAR, "public/data/hukum/katalog.json")
 SEED = os.path.join(AKAR, "data/hukum/seed.sql")
 REGULASI = os.path.join(AKAR, "public/data/regulasi.json")
-UA = "METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)"
+UA = "METI-Network-research/0.1 (+https://direktori.metiires.or.id)"
 JEDA = 2.2           # detik per host (aturan: >= 2)
 MAKS = 6000          # huruf per segmen (kontrak D1)
 POTONG = 1500        # lampiran, penjelasan, bagian tanpa Pasal

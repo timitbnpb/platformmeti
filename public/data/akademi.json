@@ -104,8 +104,8 @@
     {
      "id": "dasar-ebt-2",
      "q": {
-      "id": "Kapasitas surya terpasang Indonesia 1.493,97 MW (2025) baru setara berapa persen listrik Indonesia pada 2024?",
-      "en": "Indonesia's installed solar capacity of 1,493.97 MW (2025) is only equal to what share of 2024 electricity?"
+      "id": "Berapa porsi surya dalam produksi listrik Indonesia pada 2024 (IRENA)?",
+      "en": "What was solar's share of Indonesia's electricity production in 2024 (IRENA)?"
      },
      "o": [
       {
@@ -634,13 +634,13 @@
     {
      "id": "pembiayaan-2",
      "q": {
-      "id": "Dari komitmen JETP USD 21,4 miliar, berapa yang disetujui menurut ringkasan topik Pembiayaan hijau?",
-      "en": "Of the USD 21.4 billion JETP commitment, how much was approved according to the Green finance topic?"
+      "id": "Dari komitmen JETP USD 21,8 miliar, berapa yang disetujui per Februari 2026 menurut ringkasan topik Pembiayaan hijau?",
+      "en": "Of the USD 21.8 billion JETP commitment, how much had been approved as of February 2026 according to the Green finance topic?"
      },
      "o": [
       {
-       "id": "USD 21,4 miliar",
-       "en": "USD 21,4 miliar"
+       "id": "USD 21,8 miliar",
+       "en": "USD 21,8 miliar"
       },
       {
        "id": "USD 10 miliar",

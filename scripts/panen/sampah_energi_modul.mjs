@@ -66,7 +66,7 @@ function bangunMentah() {
   const sumber = sumberGabung();
   return {
     lapis: 'publik', dibangun_pada: T, tanggal: T,
-    keterangan: 'Sampah jadi energi ujung ke ujung. Rujukan lewat id ke psel.json, global/pemasok_wte.json, proyek_terpadu.json, regulasi.json, isu.json, organisasi.json; butir baru bersumber dan bertingkat bukti; yang tidak ditemukan ada di celah.',
+    keterangan: 'Sampah jadi energi ujung ke ujung. Merujuk data PSEL, pemasok, proyek, regulasi, isu, dan organisasi; butir baru bersumber dan bertingkat bukti; yang tidak ditemukan ada di celah.',
     sumber,
     rujukan: {
       psel_ids: psel.baris.map((b) => b.id),

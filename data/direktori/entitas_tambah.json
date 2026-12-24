@@ -166,7 +166,7 @@
     {
      "url": "https://www.sinarmas.com/",
      "tingkat_bukti": "situs-sendiri",
-     "keterangan": "situs grup (sertifikat TLS bermasalah; robots.txt 404, beranda dibaca)"
+     "keterangan": "situs grup (sertifikat keamanan situs bermasalah)"
     }
    ]
   },
@@ -3967,7 +3967,7 @@
     {
      "url": "https://listrikindonesia.com/detail/12219/pln-epi-gandeng-sumber-global-energy-olah-rantai-pasok-biomassa-pertanian",
      "tingkat_bukti": "via-pihak-ketiga",
-     "keterangan": "pengadaan biomassa PLTU PLN (situs resmi plnepi.co.id tak terbaca dari lingkungan panen)"
+     "keterangan": "pengadaan biomassa PLTU PLN (situs resmi plnepi.co.id belum dapat dibaca)"
     }
    ]
   },

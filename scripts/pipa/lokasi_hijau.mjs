@@ -99,7 +99,7 @@ export function bangun(tgl = new Date().toISOString().slice(0, 10)) {
         'Daftar kawasan industri nasional belum tersedia; daftar ini memuat anggota Himpunan Kawasan Industri (HKI).',
         'Hanya KEK yang punya titik kantor resmi; kawasan industri HKI paling jauh berkoordinat pusat kabupaten atau kosong, sehingga jarak jaringan dan proyek dalam radius tidak dihitung untuknya.',
         'OSM gardu dan saluran hanya mencakup empat ubin (Jawa, Sumatera bagian selatan dan tengah, Kalimantan barat daya); di luarnya komponen jarak dikeluarkan. OSM dipetakan sukarelawan dan tidak lengkap.',
-        'Potensi EBT RUEN 2015 dan PVOUT titik ibu kota provinsi: gambaran provinsi, bukan hasil studi di lokasi kawasan.',
+        'Potensi energi terbarukan RUEN 2015 dan PVOUT titik ibu kota provinsi: gambaran provinsi, bukan hasil studi di lokasi kawasan.',
         'BPP sistem tahun terbaru yang tersedia (2020); skema PPA/REC tidak punya data per kawasan, hanya contoh kontrak korporat yang diumumkan.',
         'Data risiko proyek per wilayah belum tersedia; komponen risiko dikeluarkan.' ] },
   };

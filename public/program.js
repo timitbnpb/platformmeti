@@ -114,7 +114,7 @@ function kepalaDetail(g) {
   } else foto.hidden = true;
   const st = $("pgStatus");
   st.hidden = false;
-  st.innerHTML = `<a class="jm-pg-balik" href="/program">${ikon("panah-kiri", 16)}<span>${esc(t("pg.balik"))}</span></a>${pilTahap(g.tahap)}`;
+  st.innerHTML = `${pilTahap(g.tahap)}`;
   const tg = g.target[0], pr = g.proyek_ringkas;
   const kand = [
     tg && { ikon: "analisis", nilai: angkaTampil(tg.angka), satuan: L(tg.satuan), label: `${L(tg.label)}${tg.tahun ? ", " + tg.tahun : ""}`, href: "#pg-posisi" },

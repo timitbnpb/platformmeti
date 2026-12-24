@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Berita harian untuk runner CI tanpa data-panen/ (D25): jalankan berita.mjs (feed sah, tanpa Antara), lalu tambahkan baris BARU
 // ke public/data/berita.json yang terlacak git. Arsip lama tidak pernah dibuang atau ditimpa; jumlah tidak boleh menyusut.
+// Bila aturan relevan() berubah, arsip disaring ulang dengan tangan: scripts/pipa/berita_saring.mjs (yang terbuang disimpan, tidak dihapus).
 //   node scripts/pipa/berita_harian.mjs [--sumber=gdelt,rss]     (argumen diteruskan ke berita.mjs)
 import fs from 'node:fs';
 import path from 'node:path';

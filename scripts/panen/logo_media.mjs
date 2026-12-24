@@ -1,10 +1,11 @@
 /* Unduh logo media (apple-touch-icon / favicon besar) dari situs media itu sendiri -> public/img/media/<domain>.png 64px.
    Robots dipatuhi, jeda 2 detik, UA peneliti. Catatan sumber -> public/img/logo/SUMBER.md. Pakai: node scripts/panen/logo_media.mjs [--maks=N] */
+import { ASAL } from '../mesin/asal.mjs';
 import { readFile, writeFile, mkdir, appendFile } from "node:fs/promises";
 import { existsSync } from "node:fs";
 import sharp from "sharp";
 import { domainMedia } from "../../public/inti/nama_media.js";
-const UA = "METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)";
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const maks = Number((process.argv.find((a) => a.startsWith("--maks=")) || "").slice(7)) || 1e9;
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
 const ambil = async (u, buf) => { const r = await fetch(u, { headers: { "user-agent": UA }, redirect: "follow", signal: AbortSignal.timeout(15000) }); if (!r.ok) throw new Error(r.status); return buf ? Buffer.from(await r.arrayBuffer()) : r.text(); };

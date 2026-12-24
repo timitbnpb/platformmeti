@@ -6,6 +6,7 @@ import { esc, nanti, ikon, hantuHtml } from "/inti/umum.js";
 import { exHtml, tabTautan } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { khSisi } from "/inti/kh.js";
+import { barisRinci } from "/inti/agregat_proyek.js";
 import { sumberLipat, pil, num, saatBahasa, tampilGalat, muatData } from "/analisis.js";
 import { batang, dumbbell } from "/grafik.js";
 import { ikonTek } from "/inti/ikon_tek.js";
@@ -471,9 +472,11 @@ function pasang() {
 async function mulai() {
   $("stIsi").innerHTML = hantuHtml(4);
   try {
-    const nama = { target: "target", target_realisasi: "target_realisasi", ruptl: "ruptl", proyek: "proyek", peluang: "peluang", kapasitas_tren: "kapasitas_tren", pendanaan: "pendanaan", pendanaan_int: "pendanaan_internasional", jetp: "jetp_cipp", keuangan_hijau: "keuangan_hijau", indeks: "indeks", berita: "berita", peristiwa: "peristiwa_ebt", rued: "rued", transisi: "transisi" };
+    const nama = { proyek_terpadu: "proyek_terpadu", target: "target", target_realisasi: "target_realisasi", ruptl: "ruptl", proyek: "proyek", peluang: "peluang", kapasitas_tren: "kapasitas_tren", pendanaan: "pendanaan", pendanaan_int: "pendanaan_internasional", jetp: "jetp_cipp", keuangan_hijau: "keuangan_hijau", indeks: "indeks", berita: "berita", peristiwa: "peristiwa_ebt", rued: "rued", transisi: "transisi" };
     const hasil = await Promise.all(Object.values(nama).map((n) => muatData(n + ".json")));
     Object.keys(nama).forEach((k, i) => (D[k] = hasil[i]));
+    // E-37: hitungan proyek memakai daftar terpadu yang sama dengan /proyek
+    D.proyek = { dibangun_pada: D.proyek_terpadu.dibangun_pada, baris: barisRinci(D.proyek_terpadu, D.proyek) };
     REF = { tahun: Number(D.target.meta.diperbarui.slice(0, 4)) };
     A = H.analisis(D, REF);
   } catch (e) { tampilGalat($("stIsi"), mulai); return; }

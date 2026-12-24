@@ -36,7 +36,8 @@ export const SITUS = [
   { k: "data", ikon: "analisis", sub: [
     { k: "temuan", hal: [["/pasar", "tingkat"], ["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"]] },
     { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/metode", "metode"]] },
-    { k: "rujukan", hal: [["/pustaka", "buku"], ["/setor-dokumen", "unggah"], ["/kebutuhan", "tanya"], ["/pengetahuan", "ringkasan"], ["/panduan", "kamus"], ["/alat", "tablet"], ["/topik", "wisuda"], ["/sejarah", "jejak"]] },
+    { k: "rujukan", hal: [["/pustaka", "buku"], ["/topik", "wisuda"], ["/sejarah", "jejak"], ["/setor-dokumen", "unggah"]] },
+    { k: "belajar", hal: [["/pengetahuan", "ringkasan"], ["/kebutuhan", "tanya"], ["/panduan", "kamus"], ["/alat", "tablet"]] },
   ] },
   { k: "kabar", ikon: "berita", sub: [
     { k: "kabar", hal: [["/berita", "siaran"], ["/siaran-pers", "lonceng"], ["/diskusi", "diskusi"], ["/siaran-pers-rinci", "siaran", X]] },
@@ -64,6 +65,13 @@ const TURUNAN = [[/^\/event\/./, "/kalender"], [/^\/video\/./, "/galeri"], [/^\/
 export function rumah(jalur) {
   const t = TURUNAN.find(([re]) => re.test(jalur)), j = t ? t[1] : jalur;
   return SEMUA.find((x) => x.jalur === j) ?? SEMUA.find((x) => x.jalur !== "/" && j.startsWith(x.jalur + "/")) ?? null;
+}
+/** Jalur induk untuk remah roti: [grup, halaman daftar, halaman ini]. Halaman rincian yang tidak tampil di menu ikut halaman pertama subkelompoknya. */
+export function induk(jalur) {
+  const r = rumah(jalur);
+  if (!r || r.jalur === "/") return null;
+  const g = SEMUA.filter((x) => x.grup === r.grup), daftar = r.menu ? r : g.find((x) => x.sub === r.sub && x.menu) ?? null;
+  return { grup: r.grup, awal: (g.find((x) => x.menu) ?? g.find((x) => x.jalur === "/saya") ?? g[0]).jalur, daftar, hal: r, rinci: r.jalur !== jalur.replace(/\/$/, "") };
 }
 /** Halaman menu satu subkelompok dengan jalur ini (untuk subnav). */
 export const saudara = (jalur) => { const r = rumah(jalur); return r ? SEMUA.filter((x) => x.grup === r.grup && x.sub === r.sub && x.menu) : []; };

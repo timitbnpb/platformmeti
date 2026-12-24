@@ -76,9 +76,9 @@ export function bangun() {
       celah: [
         `${baris.filter(b => !b.target).length} perda tanpa angka persentase di PDF (lampiran RUED-P tidak ikut atau hanya mengutip target nasional): ${baris.filter(b => !b.target).map(b => b.provinsi).join(', ')}.`,
         'Kapasitas per teknologi (MW) per provinsi TIDAK diekstrak: tabelnya berupa gambar/tabel lampiran dengan layout tidak seragam; hanya PLTS DKI (20/200 MW) yang tertulis di pasal.',
-        `Perda RUED yang berlaku ${baris.length} dokumen, satu per provinsi. Belum ada: Sumatera Barat (Perda 11/2019 ada metadatanya tetapi PDF di esdm.sumbarprov.go.id kini membalas HTML SPA, tidak terunduh; tidak ada di peraturan.bpk.go.id), Sumatera Selatan, Kepulauan Riau, Maluku Utara, Papua, dan 4 provinsi Papua baru (Selatan, Tengah, Pegunungan, Barat Daya): perda tidak ditemukan di BPK maupun hasil cari web.`,
-        'Riau 2050 = 46,64 (teks perda, huruf "empat puluh enam koma enam puluh empat"); panen lama memuat 44,63. Dikoreksi di wilayah.json lewat potret_wilayah.mjs (koreksiKandidat memakai rued.json). Kalimantan Utara: Perda 3/2019 (tanpa angka) digantikan Perda 8/2025 dan hanya tercatat di riwayat.',
-        'Banyak PDF hasil OCR (Riau, NTT, Lampung, Sultra): kolom perlu_tinjau menandai bacaan yang rentan.',
+        `Perda RUED yang berlaku ${baris.length} dokumen, satu per provinsi. Belum ada: Sumatera Barat (Perda 11/2019 ada metadatanya tetapi berkas di esdm.sumbarprov.go.id tidak dapat dibuka; tidak ada di peraturan.bpk.go.id), Sumatera Selatan, Kepulauan Riau, Maluku Utara, Papua, dan 4 provinsi Papua baru (Selatan, Tengah, Pegunungan, Barat Daya): perda tidak ditemukan di BPK maupun penelusuran web.`,
+        'Riau 2050 = 46,64 (teks perda, huruf "empat puluh enam koma enam puluh empat"); data lama memuat 44,63 dan sudah dikoreksi. Kalimantan Utara: Perda 3/2019 (tanpa angka) digantikan Perda 8/2025 dan hanya tercatat di riwayat.',
+        'Banyak PDF hasil OCR (Riau, NTT, Lampung, Sultra): tanda perlu tinjau menunjuk bacaan yang rentan.',
       ],
     },
   };

@@ -84,7 +84,7 @@ export function bangun() {
       { teks: L('Pesanan Gamesa untuk pembangkit pertama Indonesia berupa 30 turbin G114-2.5 MW.', 'Gamesa\'s order for Indonesia\'s first wind farm was 30 G114-2.5 MW turbines.'), sumber_id: 'windtech-gamesa', tingkat_bukti: 'media' }] },
     { org_id: ORG.siemensId, peran: ['kontraktor'], proyek_ids: ['gem_wind_L100000901004'], fakta: [
       { teks: L('Membangun sambungan jaringan 150 kV, panel 33 kV, dua trafo 45 MVA, dan otomasi gardu untuk Tolo.', 'Built the 150 kV grid connection, 33 kV panels, two 45 MVA transformers and substation automation for Tolo.'), sumber_id: 'siemens-tolo', tingkat_bukti: 'resmi' }] },
-    { org_id: ORG.kenertec, peran: ['pemasok'], proyek_ids: ['pj_0006'], fakta: [
+    { org_id: ORG.kenertec, peran: ['pemasok-menara'], proyek_ids: ['pj_0006'], fakta: [
       { teks: L('Pabrik menara di Ciwandan, Cilegon (Banten); mengekspor ke lima benua dan disebut memasok menara untuk Sidrap; TKDN bahan sekitar 30 sampai 40 persen.', 'Tower plant in Ciwandan, Cilegon (Banten); exports to five continents and is reported to have supplied Sidrap towers; local material content about 30 to 40 percent.'), sumber_id: 'kenertec', tingkat_bukti: 'media' }] },
   ];
 

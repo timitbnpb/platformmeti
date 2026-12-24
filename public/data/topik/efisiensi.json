@@ -194,7 +194,7 @@
    "bukti": "resmi"
   },
   "meti_jp": {
-   "judul": "Top Runner Program briefing sheet (AC non-saluran: perbaikan 32,3 persen FY1997-FY2007; angka dari ringkasan hasil pencarian)",
+   "judul": "Top Runner Program briefing sheet (AC non-saluran: perbaikan 32,3 persen FY1997-FY2007; angka belum diverifikasi)",
    "penerbit": "METI Jepang via ECCJ",
    "url": "https://www.asiaeec-col.eccj.or.jp/wpdata/wp-content/uploads/stk_jap_1_2_1_d.pdf",
    "tanggal": "2026-11-08",
@@ -202,7 +202,7 @@
    "bukti": "resmi"
   },
   "un_compact": {
-   "judul": "Indonesia Energy Compact (target intensitas energi 1 persen per tahun menurut RUEN; angka dari ringkasan hasil pencarian)",
+   "judul": "Indonesia Energy Compact (target intensitas energi 1 persen per tahun menurut RUEN; angka belum diverifikasi)",
    "penerbit": "PBB / Pemerintah RI",
    "url": "https://www.un.org/sites/un2.un.org/files/indonesia-energy-compact-11-january-2023.pdf",
    "tanggal": "2026-11-08",
@@ -226,7 +226,7 @@
    "bukti": "via-pihak-ketiga"
   },
   "dumping": {
-   "judul": "Dugaan Praktik Dumping AC Mencuat saat Suhu Makin Panas (hanya judul dibaca)",
+   "judul": "Dugaan Praktik Dumping AC Mencuat saat Suhu Makin Panas (belum diverifikasi)",
    "penerbit": "Kontan",
    "url": "https://industri.kontan.co.id/news/dugaan-praktik-dumping-ac-mencuat-saat-suhu-makin-panas",
    "tanggal": "2026-11-08",
@@ -234,7 +234,7 @@
    "bukti": "media"
   },
   "skem_esdm": {
-   "judul": "Tingkatkan Efisiensi Energi, Pemerintah Terus Perbarui Nilai SKEM (hanya judul dibaca)",
+   "judul": "Tingkatkan Efisiensi Energi, Pemerintah Terus Perbarui Nilai SKEM (belum diverifikasi)",
    "penerbit": "Kementerian ESDM",
    "url": "https://www.esdm.go.id/id/media-center/arsip-berita/tingkatkan-efisiensi-energi-pemerintah-terus-perbarui-nilai-skem",
    "tanggal": "2026-11-08",
@@ -242,7 +242,7 @@
    "bukti": "resmi"
   },
   "kompas7": {
-   "judul": "Alat Elektronik Rumahan Punya Peran Besar dalam Transisi Energi (7 produk wajib SKEM dan LTHE pada 2024: AC, penanak nasi, kipas angin, kulkas, lampu LED, televisi, showcase; dari ringkasan hasil pencarian)",
+   "judul": "Alat Elektronik Rumahan Punya Peran Besar dalam Transisi Energi (7 produk wajib SKEM dan LTHE pada 2024: AC, penanak nasi, kipas angin, kulkas, lampu LED, televisi, showcase; belum diverifikasi)",
    "penerbit": "Kompas.com",
    "url": "https://lestari.kompas.com/read/2024/06/11/070000586/alat-elektronik-rumahan-punya-peran-besar-dalam-transisi-energi",
    "tanggal": "2026-11-08",
@@ -250,7 +250,7 @@
    "bukti": "media"
   },
   "owid": {
-   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), baris ASEAN (public/data/asean_energi.json)",
+   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), baris ASEAN",
    "penerbit": "Ember via Our World in Data",
    "url": "https://raw.githubusercontent.com/owid/energy-data/master/owid-energy-data.csv",
    "tanggal": "2026-11-08",
@@ -259,15 +259,15 @@
    "lisensi": "CC BY 4.0"
   },
   "direktori": {
-   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (berkas public/data/*.json; tiap baris punya sumber sendiri di berkasnya)",
+   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (tiap baris punya sumber sendiri di berkasnya)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
   },
   "wbp": {
-   "judul": "World Bank Projects and Operations, ringkasan proyek Indonesia (diolah repo: public/data/proyek.json, id wb_P...)",
+   "judul": "World Bank Projects and Operations, ringkasan proyek Indonesia (diolah METI: id wb_P...)",
    "penerbit": "The World Bank",
    "url": "https://projects.worldbank.org/en/projects-operations/projects-home",
    "tanggal": "2026-11-07",
@@ -276,7 +276,7 @@
    "lisensi": "CC BY 4.0"
   },
   "statpln": {
-   "judul": "Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM (diolah repo: public/data/statistik_pln.json dan kelistrikan.json, 38 provinsi)",
+   "judul": "Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM (38 provinsi)",
    "penerbit": "Kementerian ESDM",
    "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal": "2026-11-07",
@@ -498,8 +498,8 @@
       "en": "Are there efficiency rules for buildings?"
      },
      "j": {
-      "id": "Ada. Peraturan daerah 5/2026 mengatur efisiensi energi dan air pada bangunan gedung (basis regulasi repo, ditetapkan 5 Feb 2026); Permen ESDM 3/2025 mewajibkan konservasi energi di instansi pemerintah pusat dan daerah.",
-      "en": "Yes. Regional Regulation 5/2026 governs energy and water efficiency in buildings (repo regulation base, enacted 5 Feb 2026); Energy Ministry Reg. 3/2025 requires energy conservation in central and regional government bodies."
+      "id": "Ada. Peraturan daerah 5/2026 mengatur efisiensi energi dan air pada bangunan gedung (basis regulasi METI, ditetapkan 5 Feb 2026); Permen ESDM 3/2025 mewajibkan konservasi energi di instansi pemerintah pusat dan daerah.",
+      "en": "Yes. Regional Regulation 5/2026 governs energy and water efficiency in buildings (METI regulation base, enacted 5 Feb 2026); Energy Ministry Reg. 3/2025 requires energy conservation in central and regional government bodies."
      },
      "bab": 12
     },
@@ -1642,8 +1642,8 @@
      "nama": "Studi dasar energi gedung Surabaya (SETI)",
      "wilayah": "-",
      "ukuran": {
-      "id": "Studi dasar pada 295 bangunan bersama Pemkot Surabaya (ringkasan hasil pencarian atas laporan ASEAN ESCO)",
-      "en": "Baseline study on 295 buildings with the Surabaya City Government (search summary of an ASEAN ESCO report)"
+      "id": "Studi dasar pada 295 bangunan bersama Pemkot Surabaya (laporan ASEAN ESCO, belum diverifikasi)",
+      "en": "Baseline study on 295 buildings with the Surabaya City Government (an ASEAN ESCO report, not yet verified)"
      },
      "status": {
       "id": "Studi",
@@ -1941,8 +1941,8 @@
     }
    ],
    "catatan": {
-    "id": "Permen ESDM 14/2021 (SKEM), 8/2025, 3/2025, dan 1/2026 serta Kepmen 134/2023 disebut sumber tetapi tidak ada di basis regulasi repo, jadi tidak ditautkan.",
-    "en": "Energy Ministry Regs 14/2021 (SKEM), 8/2025, 3/2025 and 1/2026 and Decree 134/2023 are cited by sources but are not in the repo regulation base, so are not linked."
+    "id": "Permen ESDM 14/2021 (SKEM), 8/2025, 3/2025, dan 1/2026 serta Kepmen 134/2023 disebut sumber tetapi tidak ada di basis regulasi METI, jadi tidak ditautkan.",
+    "en": "Energy Ministry Regs 14/2021 (SKEM), 8/2025, 3/2025 and 1/2026 and Decree 134/2023 are cited by sources but are not in the METI regulation base, so are not linked."
    }
   },
   "13": {
@@ -2102,15 +2102,15 @@
      "en": "Sanctions: TUV NORD cites administrative sanctions, while an Energy Ministry official said on 15 May 2024 there were none yet. The sources leave this unresolved."
     },
     {
-     "id": "Kewajiban instansi pemerintah: Permen ESDM 3/2025 mengatur konservasi energi oleh pemerintah dan pemerintah daerah (judul regulasi); mulai dari penetapan penanggung jawab hingga pelaporan dibaca pada naskahnya.",
+     "id": "Kewajiban instansi pemerintah: Permen ESDM 3/2025 mengatur konservasi energi oleh pemerintah dan pemerintah daerah (menurut judul peraturannya); mulai dari penetapan penanggung jawab hingga pelaporan dibaca pada naskahnya.",
      "en": "Duty of government bodies: Energy Ministry Reg. 3/2025 governs energy conservation by central and regional government (regulation title); from naming a responsible officer to reporting, read the text."
     },
     {
-     "id": "Kewajiban bangunan gedung: Perda 5/2026 menetapkan efisiensi energi dan air pada bangunan gedung di wilayah penetapnya (judul regulasi di repo).",
-     "en": "Duty for buildings: Regional Regulation 5/2026 sets energy and water efficiency in buildings in its jurisdiction (regulation title in the repo)."
+     "id": "Kewajiban bangunan gedung: Perda 5/2026 menetapkan efisiensi energi dan air pada bangunan gedung di wilayah penetapnya (menurut judul peraturannya).",
+     "en": "Duty for buildings: Regional Regulation 5/2026 sets energy and water efficiency in buildings in its jurisdiction (per the regulation title)."
     },
     {
-     "id": "Kewajiban penyedia jasa: usaha jasa konservasi energi tunduk pada Permen ESDM 1/2026 (judul regulasi).",
+     "id": "Kewajiban penyedia jasa: usaha jasa konservasi energi tunduk pada Permen ESDM 1/2026 (menurut judul peraturannya).",
      "en": "Duty of service providers: the energy conservation services business is subject to Energy Ministry Reg. 1/2026 (regulation title)."
     },
     {
@@ -2442,8 +2442,8 @@
     }
    ],
    "catatan": {
-    "id": "Dua baris pertama adalah inovasi tercatat di direktori METI (kampus); sisanya karya ilmiah dari irisan OpenAlex di repo.",
-    "en": "The first two rows are innovations listed in the METI directory (campuses); the rest are scholarly works from the OpenAlex slice in the repo."
+    "id": "Dua baris pertama adalah inovasi tercatat di direktori METI (kampus); sisanya karya ilmiah dari irisan OpenAlex METI.",
+    "en": "The first two rows are innovations listed in the METI directory (campuses); the rest are scholarly works from the OpenAlex slice in the METI database."
    }
   },
   "19": {
@@ -2761,8 +2761,8 @@
    ],
    "paragraf": [
     {
-     "id": "Sasaran RUEN: intensitas energi turun 1 persen per tahun (Energy Compact RI, 2023). Pemerintah mencatat rata-rata penurunan 1,5 persen per tahun pada 2015 sampai 2021, atau 9,7 persen dari dasar 2015 (ringkasan hasil pencarian atas materi KESDM).",
-     "en": "RUEN target: energy intensity down 1 percent a year (Indonesia Energy Compact, 2023). The government records an average fall of 1.5 percent a year in 2015 to 2021, or 9.7 percent from the 2015 base (search summary of Energy Ministry material)."
+     "id": "Sasaran RUEN: intensitas energi turun 1 persen per tahun (Energy Compact RI, 2023). Pemerintah mencatat rata-rata penurunan 1,5 persen per tahun pada 2015 sampai 2021, atau 9,7 persen dari dasar 2015 (materi KESDM, belum diverifikasi).",
+     "en": "RUEN target: energy intensity down 1 percent a year (Indonesia Energy Compact, 2023). The government records an average fall of 1.5 percent a year in 2015 to 2021, or 9.7 percent from the 2015 base (Energy Ministry material, not yet verified)."
     },
     {
      "id": "Target jangka panjang: intensitas energi turun 68 sampai 69 persen pada 2060 (KabarBursa). Pembanding data: intensitas karbon listrik Indonesia 680 gCO2 per kWh (2024, Ember lewat OWID).",
@@ -3085,8 +3085,8 @@
      "en": "Enforcement: the government says it cannot recall products already in circulation and checks production codes (detikX; Mongabay). An Energy Ministry official said there were no sanctions on 15 May 2024, while TUV NORD cites administrative sanctions."
     },
     {
-     "id": "Harga: produsen menyebut AC bintang tinggi lebih mahal, sedangkan CLASP berpendapat daya beli bukan hambatan utama karena produsen menawarkan sebagian besar produk berefisiensi rendah. Kontan memuat dugaan praktik dumping AC (hanya judul dibaca).",
-     "en": "Price: manufacturers say high-star ACs cost more, while CLASP argues purchasing power is not the main barrier since makers offer mostly low-efficiency products. Kontan carried an alleged AC dumping story (headline only)."
+     "id": "Harga: produsen menyebut AC bintang tinggi lebih mahal, sedangkan CLASP berpendapat daya beli bukan hambatan utama karena produsen menawarkan sebagian besar produk berefisiensi rendah. Kontan memuat dugaan praktik dumping AC (belum diverifikasi).",
+     "en": "Price: manufacturers say high-star ACs cost more, while CLASP argues purchasing power is not the main barrier since makers offer mostly low-efficiency products. Kontan carried an alleged AC dumping story (not yet verified)."
     },
     {
      "id": "Kontroversi 3, dumping dan harga. Satu pihak: AC murah impor diduga dijual di bawah harga wajar sehingga produsen lokal tertekan (judul Kontan); GAPEL memperkirakan biaya produksi lokal sekitar 20 persen lebih tinggi daripada impor (detikX). Pihak lain: konsumen mendapat produk murah, sedangkan SKEM yang lebih ketat dapat menaikkan harga. Dugaan dumping belum terbukti di sumber yang dibaca.",
@@ -3166,7 +3166,7 @@
     },
     {
      "item": {
-      "id": "Porsi EBT dalam bauran",
+      "id": "Porsi energi terbarukan dalam bauran",
       "en": "Renewables share of the mix"
      },
      "nilai": {
@@ -3399,8 +3399,8 @@
    ],
    "paragraf": [
     {
-     "id": "Sumber: siaran pers ESDM, media nasional (detikX, Mongabay, Kompas, Metro TV, KabarBursa), basis data kebijakan IEA, dan kajian IKI, dibaca 8 Nov 2026. Beberapa halaman menolak baca penuh; angka dari ringkasan hasil pencarian diberi catatan.",
-     "en": "Sources: Energy Ministry release, national media (detikX, Mongabay, Kompas, Metro TV, KabarBursa), the IEA policy database and an IKI study, read on 8 Nov 2026. Some pages refused full reads; figures from search summaries are noted."
+     "id": "Sumber: siaran pers ESDM, media nasional (detikX, Mongabay, Kompas, Metro TV, KabarBursa), basis data kebijakan IEA, dan kajian IKI, dibaca 8 Nov 2026. Angka yang belum diverifikasi diberi catatan.",
+     "en": "Sources: Energy Ministry release, national media (detikX, Mongabay, Kompas, Metro TV, KabarBursa), the IEA policy database and an IKI study, read on 8 Nov 2026. Unverified figures are noted."
     },
     {
      "id": "Batas: tidak ada data intensitas energi tahunan terbaru, jumlah auditor bersertifikat, atau pasar nasional AC berbintang; tabel Daikin hanya satu produsen. EST berarti hitung sendiri; Hipotesis berarti sintesis METI.",
@@ -4003,8 +4003,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {

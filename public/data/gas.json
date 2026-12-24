@@ -2,7 +2,7 @@
  "lapis": "gas",
  "dibangun_pada": "2026-11-08",
  "tanggal": "2026-11-08",
- "keterangan": "Modul gas jembatan transisi ujung ke ujung. Berkas ini hanya memuat rujukan id ke data yang sudah ada (organisasi, regulasi, isu, energi baru) dan butir baru bersumber; tidak ada pembangkit gas di proyek_terpadu.json atau gem_pembangkit.json sehingga semua butir pembangkit, terminal, pipa, dan harga di sini baru.",
+ "keterangan": "Modul gas jembatan transisi ujung ke ujung. Modul ini merujuk data organisasi, regulasi, isu, dan energi baru, ditambah butir baru bersumber untuk pembangkit gas, terminal, pipa, dan harga.",
  "sumber": [
   {
    "id": "katadata-lng-13",

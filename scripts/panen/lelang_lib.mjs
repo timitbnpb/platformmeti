@@ -21,7 +21,7 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
       id: "lel_" + r.id, nama: r.judul, kategori: "pemerintah", penyelenggara: { nama: r.instansi, org_id: null }, teknologi: r.teknologi === "pltp" ? "panas-bumi" : "campuran",
       kapasitas_mw: r.rencana_mw ?? null, kapasitas_satuan: "MW", lokasi: { teks: r.lokasi || r.provinsi || "", kode_bps: kode ? [kode] : [] }, skema: "lelang_pemerintah", tahap: "pengumuman", tahun: r.tahun,
       riwayat: [{ tahap: "pengumuman", tanggal: r.tanggal, presisi: "hari", catatan: "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.", sumber_id: SUM[r.sumber_id] || r.sumber_id }],
-      peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: SUM[r.sumber_id] || r.sumber_id, tingkat_bukti: r.tingkat_bukti, catatan: "Baris dari tender.json (lelang WKP/PSPE 2025).",
+      peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: SUM[r.sumber_id] || r.sumber_id, tingkat_bukti: r.tingkat_bukti, catatan: "Berasal dari data lelang WKP/PSPE 2025.",
     };
   });
   const putaran = [...seed.PUTARAN, ...dariTender].map((p) => ({ ...p, tanggal: (p.riwayat.filter((x) => !x.tentatif).at(-1) || p.riwayat.at(-1)).tanggal }));
@@ -32,9 +32,9 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
   return {
     lapis: "publik", dibangun_pada: tanggal || seed.TGL_AMBIL, jumlah: putaran.length,
     meta: {
-      metode: "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah tender.json; tanpa login, tanpa CAPTCHA. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar dari peluang.json.",
+      metode: "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah data lelang panas bumi. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar.",
       celah: [
-        "Portal pengadaan resmi PLN (eproc.pln.co.id) dan LPSE berCAPTCHA/login tidak dibaca; hasil tender per paket (peserta, harga tawar) hampir seluruhnya tidak diumumkan di sumber terbuka.",
+        "Portal pengadaan resmi PLN (eproc.pln.co.id) dan LPSE memerlukan login sehingga tidak dibaca; hasil tender per paket (peserta, harga tawar) hampir seluruhnya tidak diumumkan di sumber terbuka.",
         "Hanya satu putaran (Cirata) yang punya harga PPA publik pada seed ini; harga tawar peserta kalah tidak ditemukan.",
         "Pengadaan PLTS/PLTMH oleh pemerintah daerah dan kementerian lain berada di LPSE yang tidak dibaca; belum ada barisnya.",
         "Putaran 2015-2018 (mis. PLTB Sidrap, Tolo, PLTS kecil) belum tercatat karena belum ada sumber terbuka yang terbaca lengkap; kejadian skema 2013-2017 ada di linimasa dari kajian IESR.",

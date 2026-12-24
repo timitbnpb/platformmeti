@@ -45,7 +45,7 @@ const baris = wilayah.map((w) => {
     perda: { skor: Math.round((Math.min(pd.length, maksPerda) / maksPerda) * 100), nilai: { n: pd.length, daftar: pd } },
     wkp: wk.length ? { skor: wk.some((x) => x.status === 'lelang') ? 100 : wk.some((x) => ['produksi', 'pengembangan'].includes(x.status)) ? 80 : 50, nilai: { n: wk.length, daftar: wk } } : { skor: null, nilai: null, catatan: 'tidak ada WKP tercatat' },
     berita: ber.length ? { skor: Math.max(0, 100 - 40 * ber.length), nilai: { n: ber.length, daftar: ber.slice(0, 3) } } : { skor: null, nilai: null, catatan: 'tidak ada berita kendala izin' },
-    oss: { skor: null, nilai: null, catatan: 'tidak ada data publik terpanen' },
+    oss: { skor: null, nilai: null, catatan: 'belum ada data publik' },
   };
   let b = 0, s = 0;
   for (const [k, v] of Object.entries(komp)) if (v.skor != null) { b += BOBOT[k]; s += v.skor * BOBOT[k]; }
@@ -59,7 +59,7 @@ const out = {
   metode: 'Skor 0-100 = rata-rata tertimbang komponen yang punya data; komponen tanpa data dikeluarkan dan bobot dibagi ulang. Hipotesis: bukan ukuran resmi kemudahan berusaha.',
   celah: [
     'Rata-rata lama izin realisasi tidak tersedia sebagai data publik (OSS tidak menerbitkan); hanya 3 pasangan AMDAL-COD di halaman izin dan kontrak, terlalu sedikit: tidak dipakai.',
-    'Layanan OSS dan PTSP daerah: belum dipanen, komponen dikeluarkan dari semua provinsi.',
+    'Data layanan OSS dan PTSP daerah belum tersedia, sehingga tidak dihitung untuk semua provinsi.',
     'RUED dan perda pendukung dihitung dari yang tercatat di direktori METI; provinsi tanpa catatan bukan berarti tidak punya perda.',
     'Berita kendala izin: pencocokan judul dengan kata izin dan nama provinsi, jumlah sedikit.',
   ],

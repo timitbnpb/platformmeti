@@ -66,9 +66,9 @@ export function bangun(d) {
     langkah: LANGKAH, contoh_koperasi: contoh, pembiayaan: pend,
     celah_pembiayaan: bi('KUR, LPDB-KUMKM, dan dana desa untuk energi belum ada di data (tidak ada berkas terbuka yang dibaca); skema di atas hanya yang sasarannya pemerintah daerah atau masyarakat.', 'KUR, LPDB-KUMKM and village funds for energy are not in the data (no open file was read); the schemes above are only those targeting regional governments or communities.'),
     butuh_unduhan: {
-      desa_mandiri: { sumber: 'Program Desa Energi Berdikari dan Desa Mandiri Energi (Kementerian ESDM dan Pertamina)', url: 'https://ebtke.esdm.go.id/', alasan: 'ebtke.esdm.go.id adalah SPA tanpa API, geoportal ESDM melarang robots; daftar desa belum tersedia sebagai berkas terbuka.' },
-      podes: { sumber: 'BPS Podes: desa tanpa listrik per kabupaten dan sumber penerangan', url: 'https://www.bps.go.id/', alasan: 'Berkas Podes tidak dapat dipanen tanpa unduhan manual atau kunci API; perlu diunduh pemilik.' },
-      sekolah_puskesmas: { sumber: 'Dapodik Kemendikdasmen (sumber listrik sekolah) dan Kemenkes (puskesmas)', url: null, alasan: 'Tidak ditemukan berkas terbuka berisi status listrik fasilitas; perlu diunduh pemilik.' },
+      desa_mandiri: { sumber: 'Program Desa Energi Berdikari dan Desa Mandiri Energi (Kementerian ESDM dan Pertamina)', url: 'https://ebtke.esdm.go.id/', alasan: 'Daftar desa belum diterbitkan sebagai data terbuka. Penerbit resminya Kementerian ESDM (ebtke.esdm.go.id).' },
+      podes: { sumber: 'BPS Podes: desa tanpa listrik per kabupaten dan sumber penerangan', url: 'https://www.bps.go.id/', alasan: 'Data Podes belum tersedia sebagai unduhan terbuka; penerbitnya BPS.' },
+      sekolah_puskesmas: { sumber: 'Dapodik Kemendikdasmen (sumber listrik sekolah) dan Kemenkes (puskesmas)', url: null, alasan: 'Belum ditemukan data terbuka berisi status listrik fasilitas.' },
       mikrohidro_potensi: { sumber: 'Potensi sumber daya mikrohidro per lokasi (ESDM/EBTKE)', url: null, alasan: 'Tabel potensi tidak tersedia terbuka; halaman hanya menampilkan proyek tercatat.' },
     },
   };

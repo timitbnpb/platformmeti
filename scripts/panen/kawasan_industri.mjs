@@ -3,11 +3,12 @@
 //   node scripts/panen/kawasan_industri.mjs <dirMentah>   (jaringan; cek robots, jeda 2 dtk, berhenti di 403/429)
 // 8 Nov 2026: kemenperin.go.id membalas 502 dan siinas.kemenperin.go.id tidak terjangkau, jadi belum ada yang disimpan.
 // Bila terbaca, HTML mentah disimpan ke <dirMentah> untuk diurai manual; skrip ini tidak menebak isi.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const TARGET = [
   { id: 'kemenperin-kawasan', url: 'https://www.kemenperin.go.id/kawasan-industri', robots: 'https://www.kemenperin.go.id/robots.txt' },
   { id: 'siinas-kawasan', url: 'https://siinas.kemenperin.go.id/kawasan', robots: 'https://siinas.kemenperin.go.id/robots.txt' },

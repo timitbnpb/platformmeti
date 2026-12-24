@@ -1,7 +1,7 @@
 {
  "sd_esdm_geoportal": {
   "terjangkau": false,
-  "catatan": "robots.txt melarang; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_momi": {
@@ -63,13 +63,13 @@
  "sd_satudata_esdm": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_pln_statistik": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_ruptl": {
@@ -117,7 +117,7 @@
  "sd_opentender": {
   "terjangkau": false,
   "http": 502,
-  "catatan": "bukan halaman teks",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_idxcarbon": {
@@ -137,13 +137,13 @@
  "sd_srn_ppi": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_sign_smart": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_bps": {
@@ -177,7 +177,7 @@
  "sd_kemendes": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_pddikti": {
@@ -197,7 +197,7 @@
  "sd_sinta": {
   "terjangkau": false,
   "http": 403,
-  "catatan": "ditolak server; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_tkdn": {
@@ -217,7 +217,7 @@
  "sd_amdalnet": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_jdih_esdm": {
@@ -251,7 +251,7 @@
  "sd_djppr": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_bmkg": {
@@ -284,7 +284,7 @@
  },
  "sd_den": {
   "terjangkau": false,
-  "catatan": "robots.txt melarang; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_rin_brin": {
@@ -318,13 +318,13 @@
  "sd_sipsn": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_idx_emiten": {
   "terjangkau": false,
   "http": 403,
-  "catatan": "ditolak server; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_global_solar_atlas": {
@@ -372,7 +372,7 @@
  "sd_irenastat": {
   "terjangkau": false,
   "http": 403,
-  "catatan": "ditolak server; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_ember": {
@@ -490,7 +490,7 @@
  "sd_iati": {
   "terjangkau": false,
   "http": 0,
-  "catatan": "tidak terjangkau dari lingkungan ini; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_openalex": {
@@ -645,7 +645,7 @@
  "sd_ei_review": {
   "terjangkau": false,
   "http": 403,
-  "catatan": "ditolak server; butuh pemilik",
+  "catatan": "belum dapat diperiksa",
   "tanggal": "2026-11-08"
  },
  "sd_aeds": {

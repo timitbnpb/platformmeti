@@ -916,7 +916,7 @@
   "d_proyek": {
    "judul": "Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
    "penerbit": "METI dan sumber primer per proyek",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -924,7 +924,7 @@
   "d_org": {
    "judul": "Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -956,7 +956,7 @@
   "d_pend": {
    "judul": "Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
    "penerbit": "METI, ADB, World Bank, AIIB, JICA dan lain-lain",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -988,7 +988,7 @@
    "bukti": "resmi"
   },
   "d_lsp": {
-   "judul": "Lembaga sertifikasi profesi BNSP dan skema EBT (situs BNSP)",
+   "judul": "Lembaga sertifikasi profesi BNSP dan skema energi terbarukan (situs BNSP)",
    "penerbit": "BNSP, METI",
    "url": "https://bnsp.go.id/",
    "tanggal": "2026-11-07",
@@ -1012,7 +1012,7 @@
    "bukti": "resmi"
   },
   "d_izin": {
-   "judul": "Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/225308",
    "tanggal": "2026-11-07",
@@ -1022,7 +1022,7 @@
   "ed": {
    "judul": "Ringkasan editorial METI (penjelasan umum dan definisi; bukan kutipan pasal)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -1044,7 +1044,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -1054,7 +1054,7 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -1070,7 +1070,7 @@
   "jm_biaya": {
    "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -2127,8 +2127,8 @@
      "kode": "12",
      "u": "/wilayah?prov=12",
      "proyek": 3,
-     "mw": 439,
-     "operasi_mw": 341,
+     "mw": 541,
+     "operasi_mw": 541,
      "terpasang_mw": 711,
      "potensi_mw": 1866,
      "wkp": "-"
@@ -2138,8 +2138,8 @@
      "kode": "13",
      "u": "/wilayah?prov=13",
      "proyek": 3,
-     "mw": 348,
-     "operasi_mw": 168,
+     "mw": 205,
+     "operasi_mw": 85,
      "terpasang_mw": 89,
      "potensi_mw": 1648,
      "nama": "Cubudak-Panti",
@@ -2178,8 +2178,8 @@
      "kode": "16",
      "u": "/wilayah?prov=16",
      "proyek": 6,
-     "mw": 544,
-     "operasi_mw": 280,
+     "mw": 410,
+     "operasi_mw": 146,
      "terpasang_mw": 158,
      "potensi_mw": 1450,
      "wkp": "-"
@@ -2258,8 +2258,8 @@
      "kode": "32",
      "u": "/wilayah?prov=32",
      "proyek": 17,
-     "mw": 1625,
-     "operasi_mw": 290,
+     "mw": 1570,
+     "operasi_mw": 1117,
      "terpasang_mw": 1231,
      "potensi_mw": 4420,
      "nama": "Kamojang",
@@ -2740,7 +2740,7 @@
      "relevansi": "teknologi",
      "negara": "ID",
      "proyek": 5,
-     "mw": 225
+     "mw": 170
     },
     {
      "nama": "Star Energy Group",
@@ -2800,7 +2800,7 @@
      "relevansi": "teknologi",
      "negara": "ID",
      "proyek": 3,
-     "mw": 613
+     "mw": 396
     },
     {
      "nama": "Sumitomo Corporation",
@@ -3508,7 +3508,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Sarulla geothermal power plant",
+     "nama": "PLTP Sarulla",
      "id": "gem_geothermal_L100000700157",
      "u": "/p/gem_geothermal_L100000700157",
      "prov": "Sumatera Utara",
@@ -3522,7 +3522,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kamojang geothermal",
+     "nama": "PLTP Kamojang",
      "id": "pj_0232",
      "u": "/p/pj_0232",
      "prov": "Jawa Barat",
@@ -3536,32 +3536,18 @@
      "bukti": "media"
     },
     {
-     "nama": "Wayang Windu geothermal",
+     "nama": "PLTP Wayang Windu",
      "id": "pj_0241",
      "u": "/p/pj_0241",
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 227,
-     "status": "tidak tercatat",
+     "status": "beroperasi",
      "cod": null,
      "pemilik": "PT. Pertamina and Magma Nusantara Ltd. (IPP)",
      "id_organisasi": null,
      "uo": null,
      "bukti": "media"
-    },
-    {
-     "nama": "Rantau Dedep geothermal power plant",
-     "id": "gem_geothermal_L100000700146",
-     "u": "/p/gem_geothermal_L100000700146",
-     "prov": "Sumatera Selatan",
-     "kode": "16",
-     "mw": 225,
-     "status": "beroperasi",
-     "cod": null,
-     "pemilik": "PT Supreme Energy",
-     "id_organisasi": "p_c6c4e478c0",
-     "uo": "/o/p_c6c4e478c0",
-     "bukti": "kajian"
     },
     {
      "nama": "PLTP Baturaden (FTP2)",
@@ -3578,7 +3564,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Rajabasa geothermal power plant",
+     "nama": "PLTP Rajabasa",
      "id": "gem_geothermal_L100000700144",
      "u": "/p/gem_geothermal_L100000700144",
      "prov": "Lampung",
@@ -3592,13 +3578,13 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Darajat geothermal",
+     "nama": "PLTP Darajat unit 2 dan 3",
      "id": "pj_0229",
      "u": "/p/pj_0229",
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 200,
-     "status": "tidak tercatat",
+     "status": "beroperasi",
      "cod": null,
      "pemilik": "PT. Pertamina, Chevron Geothermal Indonesia, Ltd (IPP)",
      "id_organisasi": null,
@@ -3606,13 +3592,27 @@
      "bukti": "media"
     },
     {
-     "nama": "Gunung Salak geothermal",
+     "nama": "PLTP Sorik Marapi",
+     "id": "pj_0272",
+     "u": "/p/pj_0272",
+     "prov": "Sumatera Utara",
+     "kode": "12",
+     "mw": 200,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "IPP",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
+    },
+    {
+     "nama": "PLTP Gunung Salak unit 1 sampai 3",
      "id": "pj_0230",
      "u": "/p/pj_0230",
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 180,
-     "status": "tidak tercatat",
+     "status": "beroperasi",
      "cod": null,
      "pemilik": "PT. Indonesia Power",
      "id_organisasi": "p_5a2e7d0c63",
@@ -3634,46 +3634,18 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Muara Laboh Geothermal Power Plant",
-     "id": "pj_0265",
-     "u": "/p/pj_0265",
-     "prov": "Sumatera Barat",
-     "kode": "13",
-     "mw": 168,
-     "status": "beroperasi",
-     "cod": null,
-     "pemilik": "PT Supreme Energy",
-     "id_organisasi": "p_c6c4e478c0",
-     "uo": "/o/p_c6c4e478c0",
-     "bukti": "resmi"
-    },
-    {
-     "nama": "Gunung Salak geothermal",
+     "nama": "PLTP Gunung Salak unit 4 sampai 6",
      "id": "pj_0231",
      "u": "/p/pj_0231",
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 165,
-     "status": "tidak tercatat",
+     "status": "beroperasi",
      "cod": null,
      "pemilik": "Chevron Geothermal Salak Ltd and Dayabumi Salak Pratama Ltd (IPP)",
      "id_organisasi": null,
      "uo": null,
      "bukti": "media"
-    },
-    {
-     "nama": "Patuha geothermal",
-     "id": "pj_0233",
-     "u": "/p/pj_0233",
-     "prov": "Jawa Barat",
-     "kode": "32",
-     "mw": 165,
-     "status": "konstruksi",
-     "cod": 2026,
-     "pemilik": "PT. Geo Dipa Energi (IPP)",
-     "id_organisasi": "p_7b70728bb7",
-     "uo": "/o/p_7b70728bb7",
-     "bukti": "resmi"
     },
     {
      "nama": "PLTP Telaga Ngebel (FTP2)",
@@ -3690,7 +3662,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "PLTP Wayang Windu",
+     "nama": "PLTP Wayang Windu (pengembangan)",
      "id": "pj_0239",
      "u": "/p/pj_0239",
      "prov": "Jawa Barat",
@@ -3701,20 +3673,6 @@
      "pemilik": "Star Energy Geothermal",
      "id_organisasi": "p_7a803f3b71",
      "uo": "/o/p_7a803f3b71",
-     "bukti": "resmi"
-    },
-    {
-     "nama": "PLTP Muara Laboh (FTP2)",
-     "id": "pj_0266",
-     "u": "/p/pj_0266",
-     "prov": "Sumatera Barat",
-     "kode": "13",
-     "mw": 140,
-     "status": "rencana",
-     "cod": 2028,
-     "pemilik": "IPP",
-     "id_organisasi": null,
-     "uo": null,
      "bukti": "resmi"
     },
     {
@@ -3760,7 +3718,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Ulubelu Geothermal Power Station",
+     "nama": "PLTP Ulubelu",
      "id": "pj_0249",
      "u": "/p/pj_0249",
      "prov": "Lampung",
@@ -3774,7 +3732,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Rawa Dano geothermal power plant",
+     "nama": "PLTP Rawa Dano",
      "id": "gem_geothermal_L100000700209",
      "u": "/p/gem_geothermal_L100000700209",
      "prov": "Banten",
@@ -3788,18 +3746,18 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTP Sorik Marapi (FTP2)",
-     "id": "pj_0272",
-     "u": "/p/pj_0272",
-     "prov": "Sumatera Utara",
-     "kode": "12",
-     "mw": 98,
-     "status": "konstruksi",
-     "cod": 2025,
-     "pemilik": "IPP",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "resmi"
+     "nama": "PLTP Rantau Dedap",
+     "id": "gem_geothermal_L100000700146",
+     "u": "/p/gem_geothermal_L100000700146",
+     "prov": "Sumatera Selatan",
+     "kode": "16",
+     "mw": 91.2,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "PT Supreme Energy",
+     "id_organisasi": "p_c6c4e478c0",
+     "uo": "/o/p_c6c4e478c0",
+     "bukti": "kajian"
     },
     {
      "nama": "PSPE panas bumi Jenawi",
@@ -3816,7 +3774,21 @@
      "bukti": "media"
     },
     {
-     "nama": "Lahendong geothermal",
+     "nama": "PLTP Muara Laboh",
+     "id": "pj_0265",
+     "u": "/p/pj_0265",
+     "prov": "Sumatera Barat",
+     "kode": "13",
+     "mw": 85,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "PT Supreme Energy",
+     "id_organisasi": "p_c6c4e478c0",
+     "uo": "/o/p_c6c4e478c0",
+     "bukti": "resmi"
+    },
+    {
+     "nama": "PLTP Lahendong",
      "id": "pj_0260",
      "u": "/p/pj_0260",
      "prov": "Sulawesi Utara",
@@ -3828,6 +3800,20 @@
      "id_organisasi": "su_ed074ff5",
      "uo": "/o/su_ed074ff5",
      "bukti": "media"
+    },
+    {
+     "nama": "PLTP Muara Laboh unit 2",
+     "id": "pj_0266",
+     "u": "/p/pj_0266",
+     "prov": "Sumatera Barat",
+     "kode": "13",
+     "mw": 80,
+     "status": "konstruksi",
+     "cod": 2027,
+     "pemilik": "IPP",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
     },
     {
      "nama": "PLTP III Gunung Salak 8",
@@ -3844,7 +3830,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Dieng geothermal",
+     "nama": "PLTP Dieng",
      "id": "pj_0242",
      "u": "/p/pj_0242",
      "prov": "Jawa Tengah",
@@ -3900,7 +3886,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Darajat geothermal",
+     "nama": "PLTP Darajat unit 1",
      "id": "pj_0228",
      "u": "/p/pj_0228",
      "prov": "Jawa Barat",
@@ -3912,6 +3898,20 @@
      "id_organisasi": "p_5a2e7d0c63",
      "uo": "/o/p_5a2e7d0c63",
      "bukti": "media"
+    },
+    {
+     "nama": "PLTP Patuha unit 1",
+     "id": "pj_0233",
+     "u": "/p/pj_0233",
+     "prov": "Jawa Barat",
+     "kode": "32",
+     "mw": 55,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "PT. Geo Dipa Energi (IPP)",
+     "id_organisasi": "p_7b70728bb7",
+     "uo": "/o/p_7b70728bb7",
+     "bukti": "resmi"
     },
     {
      "nama": "PLTP Ungaran (FTP2)",
@@ -3970,7 +3970,21 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Ratai geothermal power plant",
+     "nama": "PLTP Patuha Unit 2",
+     "id": "pjb_013",
+     "u": "/p/pjb_013",
+     "prov": "Jawa Barat",
+     "kode": "32",
+     "mw": 55,
+     "status": "konstruksi",
+     "cod": 2027,
+     "pemilik": "PT Geo Dipa Energi (Persero)",
+     "id_organisasi": "p_7b70728bb7",
+     "uo": "/o/p_7b70728bb7",
+     "bukti": "media"
+    },
+    {
+     "nama": "PLTP Ratai",
      "id": "gem_geothermal_L100000700147",
      "u": "/p/gem_geothermal_L100000700147",
      "prov": "Lampung",
@@ -3984,7 +3998,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sarulla 2 geothermal power plant",
+     "nama": "PLTP Sarulla 2",
      "id": "gem_geothermal_L100001025662",
      "u": "/p/gem_geothermal_L100001025662",
      "prov": "-",
@@ -4026,7 +4040,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Toka Tindung geothermal power plant",
+     "nama": "PLTP Toka Tindung",
      "id": "gem_geothermal_L100001025604",
      "u": "/p/gem_geothermal_L100001025604",
      "prov": "-",
@@ -4130,7 +4144,7 @@
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 30,
-     "status": "tidak tercatat",
+     "status": "rencana",
      "cod": 2027,
      "pemilik": "SH-PLN",
      "id_organisasi": null,
@@ -4292,7 +4306,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Wapsalit geothermal power plant",
+     "nama": "PLTP Wapsalit",
      "id": "gem_geothermal_L100001063268",
      "u": "/p/gem_geothermal_L100001063268",
      "prov": "-",
@@ -4348,7 +4362,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Salak Binary geothermal power plant",
+     "nama": "PLTP Salak Binary",
      "id": "gem_geothermal_L100001063273",
      "u": "/p/gem_geothermal_L100001063273",
      "prov": "-",
@@ -4376,7 +4390,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Sibayak geothermal",
+     "nama": "PLTP Sibayak",
      "id": "pj_0273",
      "u": "/p/pj_0273",
      "prov": "Sumatera Utara",
@@ -4446,7 +4460,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Dieng Small Scale geothermal power plant",
+     "nama": "PLTP Dieng skala kecil",
      "id": "gem_geothermal_L100001042931",
      "u": "/p/gem_geothermal_L100001042931",
      "prov": "-",
@@ -4460,7 +4474,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Ulumbo geothermal power plant",
+     "nama": "PLTP Ulumbo",
      "id": "gem_geothermal_L100000700215",
      "u": "/p/gem_geothermal_L100000700215",
      "prov": "Lampung",
@@ -4474,7 +4488,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sokoria geothermal power plant",
+     "nama": "PLTP Sokoria",
      "id": "gem_geothermal_L100000700211",
      "u": "/p/gem_geothermal_L100000700211",
      "prov": "Nusa Tenggara Timur",
@@ -4530,21 +4544,7 @@
      "bukti": "media"
     },
     {
-     "nama": "PLTP Patuha Unit 2",
-     "id": "pjb_013",
-     "u": "/p/pjb_013",
-     "prov": "Jawa Barat",
-     "kode": "32",
-     "mw": null,
-     "status": "konstruksi",
-     "cod": null,
-     "pemilik": "PT Geo Dipa Energi (Persero)",
-     "id_organisasi": "p_7b70728bb7",
-     "uo": "/o/p_7b70728bb7",
-     "bukti": "media"
-    },
-    {
-     "nama": "Indonesia Geothermal Resource Risk Mitigation Project (GREM)",
+     "nama": "PLTP Indonesia Resource Risk Mitigation Project (GREM)",
      "id": "wb_P166071",
      "u": "/p/wb_P166071",
      "prov": "-",
@@ -4572,7 +4572,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Geothermal Clean Energy Investment Project",
+     "nama": "PLTP Clean Energy Investment Project",
      "id": "wb_P113078",
      "u": "/p/wb_P113078",
      "prov": "-",
@@ -4586,7 +4586,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "ID: Geothermal Power Support Program",
+     "nama": "PLTP ID: Power Support Program",
      "id": "wb_P115100",
      "u": "/p/wb_P115100",
      "prov": "-",
@@ -4600,7 +4600,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "ID-PCF-Indonesia Lahendong Geothermal Project",
+     "nama": "PLTP ID-PCF-Indonesia Lahendong Project",
      "id": "wb_P096677",
      "u": "/p/wb_P096677",
      "prov": "-",
@@ -4735,7 +4735,7 @@
     }
    ],
    "catatan": {
-    "id": "PLN adalah pembeli utama. Nilai adalah transkripsi METI dari PDF yang dibaca OCR; satu angka uap (3,91) terbaca samar. Tarif dapat diubah lewat Kepmen ESDM; cek ulang sebelum dikutip. Faktor lokasi F ada di Lampiran II.",
+    "id": "PLN adalah pembeli utama. Nilai adalah salinan METI dari naskah pindaian; satu angka uap (3,91) kurang jelas di naskah. Tarif dapat diubah lewat Kepmen ESDM; cek ulang sebelum dikutip. Faktor lokasi F ada di Lampiran II.",
     "en": "PLN is the main buyer. Values are a METI transcription from an OCR-read PDF; one steam figure (3.91) is faint. Tariffs can be changed by ministerial decree; re-check before citing. The location factor F is in Annex II."
    },
    "sumber": [
@@ -6550,7 +6550,7 @@
     },
     {
      "id": "Batas data: pencarian web dibaca lewat ringkasan; beberapa halaman media hanya terbaca judul. Tingkat bukti: resmi, kajian, media, via-pihak-ketiga, editorial. Sintesis METI diberi label \"Analisis METI (Hipotesis)\". Angka turunan diberi label EST.",
-     "en": "Data limits: web searches were read through summaries; some media pages were read by headline only. Evidence levels: official, study, media, third-party, editorial. METI synthesis is labelled \"METI analysis (Hypothesis)\". Derived figures are labelled EST."
+     "en": "Data limits: some press items are not yet verified against the source page. Evidence levels: official, study, media, third-party, editorial. METI synthesis is labelled \"METI analysis (Hypothesis)\". Derived figures are labelled EST."
     }
    ],
    "sumber": [
@@ -8479,8 +8479,8 @@
      "en": "This chapter maps the path of a panas bumi project from idea to commercial operation (COD), stage by stage, for these scales: Modular dan siklus biner, Utilitas. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -9072,8 +9072,8 @@
      "biaya": {
       "kecil": null,
       "utilitas": {
-       "min": 82.2,
-       "maks": 106.2,
+       "min": 94.6,
+       "maks": 122.3,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       }
@@ -9310,9 +9310,9 @@
    "modal": {
     "kecil": null,
     "utilitas": {
-     "rendah": 82.2,
-     "tengah": 96.7,
-     "tinggi": 106.2,
+     "rendah": 94.6,
+     "tengah": 111.3,
+     "tinggi": 122.3,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "pltp-indonesia",
@@ -9406,17 +9406,17 @@
      },
      "contoh": [
       {
-       "nama": "Gunung Salak geothermal",
+       "nama": "PLTP Gunung Salak unit 1 sampai 3",
        "id": "pj_0230",
        "u": "/p/pj_0230"
       },
       {
-       "nama": "Dieng geothermal",
+       "nama": "PLTP Dieng",
        "id": "pj_0242",
        "u": "/p/pj_0242"
       },
       {
-       "nama": "Patuha geothermal",
+       "nama": "PLTP Patuha unit 1",
        "id": "pj_0233",
        "u": "/p/pj_0233"
       }
@@ -9741,127 +9741,127 @@
       "titik": [
        [
         "0",
-        -96700
+        -111300
        ],
        [
         "1",
-        -91048
+        -105950
        ],
        [
         "2",
-        -85435
+        -100639
        ],
        [
         "3",
-        -79860
+        -95366
        ],
        [
         "4",
-        -74322
+        -90130
        ],
        [
         "5",
-        -68822
+        -84933
        ],
        [
         "6",
-        -63360
+        -79772
        ],
        [
         "7",
-        -57935
+        -74649
        ],
        [
         "8",
-        -52547
+        -69564
        ],
        [
         "9",
-        -47196
+        -64515
        ],
        [
         "10",
-        -41882
+        -59503
        ],
        [
         "11",
-        -36605
+        -54527
        ],
        [
         "12",
-        -31364
+        -49588
        ],
        [
         "13",
-        -26159
+        -44685
        ],
        [
         "14",
-        -20990
+        -39818
        ],
        [
         "15",
-        -15857
+        -34987
        ],
        [
         "16",
-        -10759
+        -30192
        ],
        [
         "17",
-        -5697
+        -25432
        ],
        [
         "18",
-        -671
+        -20708
        ],
        [
         "19",
-        4321
+        -16018
        ],
        [
         "20",
-        9277
+        -11364
        ],
        [
         "21",
-        14199
+        -6744
        ],
        [
         "22",
-        19086
+        -2159
        ],
        [
         "23",
-        23939
+        2392
        ],
        [
         "24",
-        28757
+        6908
        ],
        [
         "25",
-        33542
+        11390
        ],
        [
         "26",
-        38292
+        15839
        ],
        [
         "27",
-        43009
+        20253
        ],
        [
         "28",
-        47692
+        24634
        ],
        [
         "29",
-        52341
+        28982
        ],
        [
         "30",
-        56958
+        33296
        ]
       ]
      }
@@ -9869,8 +9869,8 @@
     "ringkas": [
      {
       "id": "ipp",
-      "irr": 3.4,
-      "payback": 18.1
+      "irr": 1.9,
+      "payback": 22.5
      }
     ],
     "label": {

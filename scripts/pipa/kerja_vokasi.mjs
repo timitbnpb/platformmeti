@@ -41,8 +41,8 @@ function utama() {
       { id: 'esdm-d4', judul: 'Program D4 spesialisasi 1 tahun energi terbarukan dibuka di 5 politeknik', penerbit: 'Kementerian ESDM', url: ESDM },
       { id: 'bnsp', judul: 'Daftar LSP berlisensi', penerbit: 'BNSP', url: 'https://bnsp.go.id/lsp' },
     ],
-    meta: { catatan: 'Titik pasokan = prodi tercatat + LSP aktif bersekema EBT per provinsi. Bukan jumlah lulusan; jumlah lulusan tidak diterbitkan di sumber yang dipakai (lulusan_per_tahun = null). Daftar prodi adalah kurasi, bukan sensus lengkap.',
-      celah: ['PDDikti tidak dipanen: SPA yang memanggil api-pddikti (401 tanpa kredensial) dan robots melarang /search/. Daftar prodi lengkap dan jumlah lulusan menunggu data terbuka resmi atau izin tertulis.', 'SMK program keahlian energi terbarukan: Dapodik dan referensi Kemdikbud tidak terjangkau/tanpa sumber publik terstruktur; belum ada baris.', `${lsp.filter((l) => !l.provinsi).length} LSP tanpa provinsi terbaca dari alamat badan.`] },
+    meta: { catatan: 'Titik pasokan = prodi tercatat + LSP aktif bersekema EBT per provinsi. Bukan jumlah lulusan; jumlah lulusan tidak diterbitkan di sumber yang dipakai . Daftar prodi adalah kurasi, bukan sensus lengkap.',
+      celah: ['Data PDDikti belum tersedia sebagai data terbuka. Daftar prodi lengkap dan jumlah lulusan menunggu data terbuka resmi atau izin tertulis.', 'SMK program keahlian energi terbarukan: Dapodik dan referensi Kemdikbud tidak terjangkau/tanpa sumber publik terstruktur; belum ada baris.', `${lsp.filter((l) => !l.provinsi).length} LSP tanpa provinsi terbaca dari alamat badan.`] },
   };
   fs.writeFileSync(AKAR + 'public/data/kerja_vokasi.json', JSON.stringify(out, null, 1) + '\n');
   console.log('prodi', PRODI.length, 'lsp', lsp.length, 'tanpa provinsi', lsp.filter((l) => !l.provinsi).length);

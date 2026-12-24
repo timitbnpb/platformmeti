@@ -230,7 +230,7 @@ export function bangun(D, tanggal) {
   for (const [id, h] of hasil) { ada[id] = h.jumlah; for (const r of new Set(h.sisi.map((e) => e.p))) perPeran[r]++; }
   const indeks = {
     lapis: 'publik', dibangun_pada: tanggal, jumlah_proyek: proyek.length, proyek_berpeta: hasil.size, per_peran: perPeran,
-    metode: 'Pemilik, pengembang, EPC, operator dan pendana dari proyek.json, registri GEM, organisasi.json, IATI d-portal serta tautan Bank Dunia/AIIB; pembeli hanya dari RUPTL; regulator dari regulasi tertaut proyek/program dan pemda lokasi. Pemasok (produsen teknologi sama di provinsi sama), pakar (kepakaran dan wilayah sama) dan aturan bertopik sama adalah KANDIDAT berstatus hipotesis, bukan pernyataan keterlibatan.',
+    metode: 'Pemilik, pengembang, EPC, operator dan pendana dari daftar proyek, registri GEM, direktori organisasi, IATI d-portal serta tautan Bank Dunia/AIIB; pembeli hanya dari RUPTL; regulator dari regulasi tertaut proyek/program dan pemda lokasi. Pemasok (produsen teknologi sama di provinsi sama), pakar (kepakaran dan wilayah sama) dan aturan bertopik sama adalah KANDIDAT berstatus hipotesis, bukan pernyataan keterlibatan.',
     tingkat: { resmi: 'sumber resmi', kajian: 'turunan data terkurasi atau registri', media: 'pemberitaan', hipotesis: 'kandidat, belum terbukti terlibat' },
     ada,
   };

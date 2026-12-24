@@ -26,7 +26,7 @@ import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 const ST0 = "tidak" + "-diketahui"; // slug data status, bukan teks layar
 const TEK = ["hidro", "panas-bumi", "surya", "bayu", "bioenergi"];
 const FOSIL = ["pltu", "pltg", "pltd"];
-const EBT = ["plta", "pltb", "plt_bio", "pltp", "plts", "pltgb"];
+const EBT = ["plta", "pltb", "plt_bio", "pltp", "plts"];
 let TGL = "", PEL = null, PELTGL = "", DATA = null;
 const kos = (alasan) => `<span class="jm-wp-kos" title="${esc(alasan || t("wp.kos"))}" aria-label="${esc(alasan || t("wp.kos"))}">-</span>`;
 const nilaiAtau = (v, f) => (v == null ? kos() : f(v));
@@ -66,9 +66,8 @@ function kepala(data, p) {
   const chips = [chip("direktori", id.ibu_kota && t("wp.l.ibu", { ibu: id.ibu_kota })), chip("wilayah", id.kabupaten != null && t("wp.l.kab", { kab: num(id.kabupaten), kota: num(id.kota ?? 0) })), chip("peta", id.luas_km2 != null && t("wp.l.luas2", { luas: num(id.luas_km2, 0) })), chip("orang", id.penduduk != null && t("wp.l.pend", { n: juta(id.penduduk) })), chip("analisis", id.pdrb && t("wp.l.pdrb", { n: num(id.pdrb.triliun, 0) }))].join("");
   const pb = p.potensi_panas_bumi, rs = p.rasio_elektrifikasi;
   const band = `<section class="jm-ex jm-wp-band" id="band">
-    <div class="jm-wp-crumb"><a class="jm-wp-pilbtn" href="/wilayah">${ikon("panah-kiri", 16)}<span>${esc(t("wl.semua"))}</span></a><span class="jm-wp-jejak"><a href="/wilayah">${esc(t("wp.band.wilayah"))}</a> <span aria-hidden="true">›</span> <span>${esc(p.nama)}</span></span><div class="jm-ex-aksi"><a class="jm-tbl" href="/banding?m=prov&p=${encodeURIComponent(p.kode)}">${ikon("analisis", 16)}<span>${esc(t("tp.banding"))}</span></a><a class="jm-tbl" href="/data?tab=lembar&j=${encodeURIComponent(p.kode)}">${ikon("ringkasan", 16)}<span>${esc(t("bp.lembar"))}</span></a>${tombolPaketHtml(p.kode)}${aksiHtml()}</div></div>
     <div class="jm-wp-isi">
-      <div class="jm-wp-kiri"><span class="jm-wp-lb">${lambang(p, 88)}</span><div class="jm-wp-nama"><h1 class="jm-ex-j jm-wp-h1">${esc(p.nama)}</h1><ul class="jm-wp-chips">${chips}</ul></div></div>
+      <div class="jm-wp-kiri"><span class="jm-wp-lb">${lambang(p, 88)}</span><div class="jm-wp-nama"><h1 class="jm-ex-j jm-wp-h1">${esc(p.nama)}</h1><ul class="jm-wp-chips">${chips}</ul><div class="jm-ex-aksi"><a class="jm-tbl" href="/banding?m=prov&p=${encodeURIComponent(p.kode)}">${ikon("analisis", 16)}<span>${esc(t("tp.banding"))}</span></a><a class="jm-tbl" href="/data?tab=lembar&j=${encodeURIComponent(p.kode)}">${ikon("ringkasan", 16)}<span>${esc(t("bp.lembar"))}</span></a>${tombolPaketHtml(p.kode)}${aksiHtml()}</div></div></div>
       <figure class="jm-wp-mini"><svg id="wp-mini" viewBox="0 0 320 130" role="img" aria-label="${esc(t("wp.band.mini", { nama: p.nama }))}" focusable="false"></svg>${rk.r ? `<figcaption><b>${esc(t("wp.band.rank", { r: rk.r, n: rk.n }))}</b> <span>${esc(t("wp.band.rank_ket"))}</span></figcaption>` : ""}</figure>
     </div></section>`;
   return band + strip([
@@ -111,8 +110,8 @@ function ringkasan(p) {
     [t("wp.k.kab"), id.kabupaten != null ? esc(t("wp.k.kab_isi", { kab: num(id.kabupaten), kota: num(id.kota ?? 0) })) : kos()],
     [t("wp.k.pend"), nilaiAtau(id.penduduk, (v) => `${esc(num(v))}${id.penduduk_tahun ? ` <small>(${id.penduduk_tahun})</small>` : ""}`)],
     [t("wp.k.kepad"), id.penduduk != null && id.luas_km2 ? `${esc(num(id.penduduk / id.luas_km2, 0))} ${esc(t("wp.jiwa_km"))} <small>(${esc(t("an.est"))})</small>` : kos()],
-    [t("wp.k.pdrb"), nilaiAtau(id.pdrb, (v) => `${esc(num(v.triliun, 0))} ${esc(t("wp.triliun"))} <small>(${v.tahun})</small>`)],
-    [t("wp.k.pdrbk"), nilaiAtau(id.pdrb_per_kapita_juta, (v) => `${esc(num(v, 1))} ${esc(t("wp.jt_rp"))} <small>(${esc(t("an.est"))})</small>`)],
+    [t("wp.k.pdrb"), nilaiAtau(id.pdrb, (v) => `${esc(t("wp.n_triliun", { n: num(v.triliun, 0) }))} <small>(${v.tahun})</small>`)],
+    [t("wp.k.pdrbk"), nilaiAtau(id.pdrb_per_kapita_juta, (v) => `${esc(t("wp.n_jt_rp", { n: num(v, 1) }))} <small>(${esc(t("an.est"))})</small>`)],
   ]);
   const kaki = `<p class="jm-bantu">${esc(t("wp.cat.identitas"))}</p>`;
   return seksi({ id: "ringkasan", ikon: "wilayah", topik: t("wp.ey.ringkasan"), judulHtml: j, aksiHtml: aksiHtml() + sumberDari(id.sumber, id.pdrb), isiHtml: isi, kakiHtml: kaki });
@@ -213,7 +212,7 @@ const namaBersih = (x) => dedupe(namaProyek(x));
 function proyek(p) {
   if (!p.proyek.length) return "";
   const A = p.proyek.toSorted((a, b) => (b.mw ?? -1) - (a.mw ?? -1) || namaBersih(a).localeCompare(namaBersih(b)));
-  const mw = A.reduce((s, x) => s + (x.mw || 0), 0);
+  const mw = p.mw_proyek ?? 0;
   const hit = (f) => { const m = new Map(); for (const x of A) m.set(f(x), (m.get(f(x)) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
   const rinci = `<div class="jm-wp-pil">${hit((x) => x.teknologi).map(([k, n]) => `<span class="jm-wp-pilgrup">${pilTek(k)} <b>${n}</b></span>`).join("")}${hit((x) => x.status || ST0).map(([k, n]) => `<span class="jm-wp-pilgrup">${pilStatus(k)} <b>${n}</b></span>`).join("")}</div>`;
   const progPil = (a) => (a || []).map((g) => `<span class="jm-pil jm-wp-prog">${esc(ada("pj.pn." + g) ? t("pj.pn." + g) : g)}</span>`).join(" ");
@@ -282,7 +281,7 @@ export async function profilProvinsi(p, data, $) {
   try { d = await muatData("wilayah/" + encodeURIComponent(p.kode) + ".json"); } catch (e) { /* bagian tambahan disembunyikan */ }
   $("profil-isi").innerHTML = kepala(data, p) + [ringkasan(p), kelistrikan(p), potensi(p), '<div class="tp-wadah" id="tpAnalisis"></div>', rued(p, cap), K.petaSeksi(p), klaimTempat(), proyek(p), K.organisasi(p), '<div id="wp-meti"></div>', pakar(p, d), regulasi(p), K.emisi(p, d), await bagianWilayah(p.kode, p.nama).catch(() => ""), berita(p, d), '<div class="tp-wadah" id="tpWaktu"></div>', K.banding(data, p), '<div class="tp-wadah" id="tpRapor"></div>', await terkaitHtml("provinsi", String(p.kode), { kecuali: ["proyek", "org", "berita"] })].join("");
   $("cara").innerHTML = `<p>${esc(t("wl.cara_profil"))}</p>${["potensi", "sisa", "capaian", "peringkat", "emisi"].map((k) => `<p><b>${esc(t("met.pw." + k + ".j"))}.</b> ${esc(t("met.pw." + k))}</p>`).join("")}<p><a href="/metode#peta-wilayah">${esc(t("wl.cara_link"))}</a></p>`;
-  $("profil-isi").querySelector(".jm-wp-chips")?.insertAdjacentHTML("afterend", `<p>${tombolIkuti({ jenis: "provinsi", id: p.kode, nama: p.nama })}</p>`);
+  $("profil-isi").querySelector(".jm-wp-nama .jm-ex-aksi")?.insertAdjacentHTML("afterbegin", tombolIkuti({ jenis: "provinsi", id: p.kode, nama: p.nama }));
   pasangIkuti($("profil-isi"));
   pasangBar($("profil-isi")); petaMini(p);
   isiMetiWilayah(p); isiKlaim(p);

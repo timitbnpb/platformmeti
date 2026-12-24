@@ -1,5 +1,5 @@
 /* Kamus dan hitungan murni analisis berita (tanpa DOM, tanpa impor; diuji di Node). Hasilnya EST/Hipotesis: kata kunci pada judul, bukan pemahaman isi.
-   Ditiru dari poskokarhutla scripts/data/berita.py (ISU, tuntutan_dari) dan index.html (negaraMedia). Tanpa skor sentimen (belum teruji). */
+   Tanpa skor sentimen (belum teruji). */
 const HARI = 86400000, JAM = 3600000;
 
 /** Isu EBET: [id, regex judul, kata cari untuk filter daftar]. */

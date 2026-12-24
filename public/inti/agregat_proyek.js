@@ -1,6 +1,6 @@
 /* Satu-satunya agregat proyek (murni, tanpa DOM): dipakai ringkas.json, /proyek, /peta, dan angka kunci.
    Sumber kanonik: /data/proyek_terpadu.json. Proyek terlacak = baris yang tidak "ragu" (dugaan kembar menunggu tinjauan).
-   Kapasitas = jumlah mw (MW dan MWp) semua status, termasuk rencana, ditunda, dan dibatalkan: bukan kapasitas terpasang. */
+   agregat() menjumlah semua baris yang diberikan. Angka utama (E-37): jumlah = aktif(), MW = aktif() dan terbarukan(); bukan kapasitas terpasang. */
 export const kanonik = (terpadu) => (terpadu?.baris || []).filter((r) => !r.ragu);
 
 /* E-37: jumlah utama tanpa proyek ditunda dan dibatalkan; penyimpanan dan nuklir dihitung terpisah dari energi terbarukan. */

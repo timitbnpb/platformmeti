@@ -41,8 +41,8 @@ test('tarif: disparitas buku statistik terulang dari tarif dan tarif keekonomian
   for (const x of D.tarif.golongan) { assert.equal(x.tarif_rp_kwh.length, 5); assert.equal(x.keekonomian_rp_kwh.length, 5); }
 });
 
-test('tarif triwulan 2017-Q1..2026-Q3 sama dengan peristiwa dan cocok dengan tarif_harga.json (Q3 2026) lewat tarif_harga_id', () => {
-  assert.equal(D.tarif.triwulan.length, 39); assert.equal(D.tarif.triwulan[0].periode, '2017-Q1'); assert.equal(D.tarif.triwulan.at(-1).periode, '2026-Q3');
+test('tarif triwulan 2017-Q1..2026-Q4 sama dengan peristiwa dan cocok dengan tarif_harga.json (Q3 2026) lewat tarif_harga_id', () => {
+  assert.equal(D.tarif.triwulan.length, 40); assert.equal(D.tarif.triwulan[0].periode, '2017-Q1'); assert.equal(D.tarif.triwulan.at(-1).periode, '2026-Q4');
   const th = new Map(baca('tarif_harga.json').baris.map((b) => [b.id, b]));
   const akhir = D.tarif.triwulan.at(-1).nilai_rp_kwh, q = (p) => D.tarif.triwulan.find((x) => x.periode === p).nilai_rp_kwh;
   for (const s of D.tarif.seri) for (const id of s.tarif_harga_id) { assert.ok(th.has(id), id); assert.equal(th.get(id).tarif_idr_per_kwh, akhir[s.id], id); }

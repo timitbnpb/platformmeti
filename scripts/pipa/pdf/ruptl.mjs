@@ -35,7 +35,7 @@ export default {
   id: 'ruptl-2025-2034', judul: 'RUPTL PT PLN (Persero) 2025-2034', penerbit: 'PT PLN (Persero); disahkan Kementerian ESDM', tanggal_dokumen: '2025-05-26', versi: 'Kepmen ESDM 188.K/TL.03/MEM.L/2025',
   sumber_url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf',
   unduh_url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf',
-  berkas: 'ruptl-2025-2034.pdf', catatan: 'Agregat nasional Tabel 5.80 dan 5.81. Daftar proyek bernama per provinsi ada di Direktori proyek (public/data/ruptl.json, 271 pembangkit EBT bernama).',
+  berkas: 'ruptl-2025-2034.pdf', catatan: 'Agregat nasional Tabel 5.80 dan 5.81. Daftar proyek bernama per provinsi ada di Direktori proyek (271 pembangkit energi terbarukan bernama).',
   ekstrak(halaman) {
     const a = barisAntara(halaman, /Tabel 5\.80\s+Kebutuhan Tambahan/, /Tabel 5\.81\s+Kebutuhan Tambahan/);
     const b = barisAntara(halaman, /Tabel 5\.81\s+Kebutuhan Tambahan/, /Tabel 5\.8[2-9]\s|Tabel 5\.9\d\s/);

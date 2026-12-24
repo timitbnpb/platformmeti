@@ -38,8 +38,8 @@ export function bangun() {
 export const CELAH = [
   'Golongan R-1 (rumah tangga 450 sampai 2.200 VA, termasuk subsidi) TIDAK ADA di data: tak ada pengumuman resmi terbaca yang memuat angkanya. Layar harus memperingatkan bahwa tarif R-1 tidak tersedia, bukan memakai angka R-2.',
   'Tarif listrik triwulan IV 2026 (Okt-Des) dinyatakan tetap oleh PLN (3 November 2026); rilis ESDM untuk triwulan itu belum terbaca, jadi baris di sini berhenti di Q3 2026.',
-  'Hanya 5 golongan (R2, R3, P1, P2, P3) yang nilainya tertulis di pengumuman resmi ESDM yang dapat dibaca. 10 golongan lain (R1, B2, B3, I3, I4, L, dan golongan bersubsidi) DIBUANG: nilai sebelumnya hanya bersumber dari kantor berita (K21) dan laman PLN tidak terjangkau dari lingkungan panen.',
-  'Harga BBM Pertamina (14 baris) DIBUANG: laman pertamina.com/id/pricing-bbm dan pertaminapatraniaga.com dirender JavaScript (tanpa harga di HTML) dan sebelumnya hanya bersumber dari kantor berita. Dibangun lagi bila ada sumber resmi yang dapat dibaca.',
+  'Hanya 5 golongan (R2, R3, P1, P2, P3) yang nilainya tertulis di pengumuman resmi ESDM yang dapat dibaca. 10 golongan lain (R1, B2, B3, I3, I4, L, dan golongan bersubsidi) belum ditampilkan karena belum ada sumber resmi yang dapat dibaca.',
+  'Harga BBM Pertamina belum ditampilkan karena belum ada sumber resmi yang dapat dirujuk. Penerbit resminya Pertamina Patra Niaga (pertaminapatraniaga.com).',
   'Biaya beban, tarif waktu pemakaian, dan tarif prabayar/pascabayar tidak dicakup.',
   'Riwayat tarif sebelum triwulan IV 2025 tidak dimuat; keputusan per triwulan hanya mencatat "tetap".',
 ];

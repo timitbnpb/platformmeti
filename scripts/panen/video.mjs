@@ -4,12 +4,13 @@
 //   node scripts/panen/video.mjs --uji    baca tests/fixture/video/*.json, tanpa jaringan, tanpa menulis
 // Kuota: dihitung di data-panen/video/kuota.json, berhenti di 3.000 unit/hari. Disimpan: judul, kanal, tautan, statistik; tanpa deskripsi.
 // Port dari poskokarhutla scripts/umum/video.py; ponytail: satu halaman terbaru per kueri, tanpa jendela terpopuler 30/90 hari.
+import { ASAL } from '../mesin/asal.mjs';
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync, renameSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const BATAS_UNIT = 3000;
 const SEARCH = 100, HARI = 90;
 export const R_BUANG = /game|minecraft|free fire|mobile legends|lirik|karaoke|vtuber|anime|cosplay|asmr|prank|mukbang|jedag|windah|film pendek|ost\b/i;

@@ -100,6 +100,19 @@ export const MATRIKS = {
   akun_totp:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 29): masuk dua langkah TOTP opt-in; milik sendiri semua peran (rahasia terenkripsi, kode pemulihan hash); admin tidak membaca atau mereset TOTP akun lain
   survei_tahunan:  ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 69): survei anggota tahunan; satu jawaban per akun per tahun, hanya miliknya; tidak ada peran yang membaca jawaban orang lain
   survei_agregat:  ["-", "-", "B", "-", "-", "B", "B"], // 2 Des 2026 (sisa audit 69): agregat survei tahunan (hasil fungsi), sel di bawah 5 ditekan (src/anon.js); pengurus, admin, super
+  suara:             ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  pokja:             ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  ruang_kerja:       ["-", "T daftar", "T", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  setoran:           ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  halaman_lembaga:   ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T tinjau", "T tinjau"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  diskusi:           ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  pengumuman:        ["-", "B", "B", "B", "B", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  trafik:            ["-", "-", "-", "-", "-", "B", "B"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  acara_materi:      ["-", "B", "B", "B", "B", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  acara_bayar:       ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  direktori_anggota: ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  event_usul:        ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  kta_anggota:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
 };
 export const AKSI = ["baca", "tambah", "ubah", "hapus", "kirim", "cabut", "tinjau", "hapus_keras"];
 

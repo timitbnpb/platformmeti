@@ -14,7 +14,7 @@ const temuan = (tx, ...r) => temuanHtml(String(tx).replace(/[.\s]+$/, ""), ...r)
 const $ = (id) => document.getElementById(id);
 const KELAS = { lokal: "jm-an-b1", ekspor: "jm-an-b2", keduanya: "jm-an-b4" };
 const WARNA = { lokal: "--data1", ekspor: "--data3", keduanya: "--data4" };
-let d = null, dp = null, tek = "surya", fProv = "", fKomp = "", horizon = 10, urut = { k: "mwp", arah: -1 }, cari = new URLSearchParams(location.search).get("cari") || "", fPasar = "", fApamsi = "", fBin = null;
+let d = null, dp = null, tek = "surya", fProv = "", fKomp = "", horizon = 3, urut = { k: "mwp", arah: -1 }, cari = new URLSearchParams(location.search).get("cari") || "", fPasar = "", fApamsi = "", fBin = null;
 let mPasar = "", mApamsi = "", sel = null, urutKota = { k: "mwp", arah: -1 };
 let halK = 1, hal = 1, balaiPer = 10, tkdnDat = null, popIdx = -1, daftarKini = [];
 let tkdn2 = null, fKat = "", cariS = "";
@@ -510,6 +510,10 @@ function pasang() {
 async function mulai() {
   $("kartu").innerHTML = hantuHtml(2);
   try { [d, dp] = await Promise.all([muatData("rantai_plts.json"), muatData("rantai_pasok.json")]); tkdn2 = await muatData("tkdn_produk.json").catch(() => ({ baris: [], sumber: [], meta: {} })); } catch (e) { tampilGalat($("kartu"), mulai); return; }
+  /* butir program 100 GW: bawaan = tahun target dikurangi tahun peluncuran (surya_modul), bukan angka tetap */
+  const sm = await muatData("surya_modul.json").catch(() => null), pr = sm?.program;
+  horizon = pr?.target?.tahun_selesai - Number(pr?.peluncuran?.tanggal?.slice(0, 4)) || horizon;
+
   pasangAksi(["aksi-peta", "aksi-tabel"]);
   gambarSemua(); pasang();
   saatBahasa(gambarSemua);

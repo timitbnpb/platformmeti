@@ -37,7 +37,7 @@ export function mulai(el) {
   if (!B.tp) { el.innerHTML = kosongTab("tpl.kosong"); return; }
   const tot = BARA().reduce((a, b) => a + b.nilai_usd_juta, 0) / 1000;
   el.innerHTML = [
-    ex({ id: "tpl-d-jetpex", ikon: "kartu", topik: t("tpl.dn.ey.jetp"), judulHtml: esc(t("tpl.dn.j.jetp")), subHtml: esc(t("tpl.dn.s.jetp")), isiHtml: `<div class="tpl-kisi">${kartu()}</div>`, kakiHtml: kakiSumber(B.tp.pendanaan.angka.map((a) => a.sumber_id)) + `<span class="jm-md-sumber"><a class="rg3-tautan" href="/pendanaan">${esc(t("tpl.dn.lihat"))}</a></span>` }),
+    ex({ id: "tpl-d-jetpex", ikon: "kartu", topik: t("tpl.dn.ey.jetp"), judulHtml: esc(t("tpl.dn.j.jetp")), subHtml: esc(t("tpl.dn.s.jetp")), isiHtml: `<div class="tpl-kisi">${kartu()}</div>`, kakiHtml: kakiSumber(B.tp.pendanaan.angka.map((a) => a.sumber_id)) + `<span class="jm-md-sumber"><a class="rg3-tautan" href="/investasi#pembiayaan">${esc(t("tpl.dn.lihat"))}</a></span>` }),
     B.jetp ? ex({ id: "tpl-d-portex", ikon: "daftar2", topik: t("tpl.dn.ey.port"), judulHtml: esc(t("tpl.dn.j.port", { n: B.jetp.baris.length })), subHtml: esc(t("tpl.dn.s.port")), isiHtml: `<div id="tpl-d-jetp"></div>${catatan("tpl.dn.n.port")}` }) : "",
     B.biaya ? ex({ id: "tpl-d-riwex", ikon: "grafik", topik: t("tpl.dn.ey.riw"), judulHtml: esc(t("tpl.dn.j.riw_n", { n: num(tot, 0), k: BARA().length })), subHtml: esc(t("tpl.dn.s.riw")), isiHtml: `<div id="tpl-d-riw" class="ih-bagan"></div><div id="tpl-d-tab"></div>${catatan("tpl.dn.n.riw")}` }) : "",
   ].join("");

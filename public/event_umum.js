@@ -44,14 +44,13 @@ export const jamTeks = (b) => b.jam || "";
 export const tglRentang = (b) => (b.akhir > b.tanggal ? `${tanggal(b.tanggal)} - ${tanggal(b.akhir)}` : tanggal(b.tanggal));
 
 /* ---------- poster ---------- */
-const FOTO = [[/surya|plts|solar|dre\b|atap/i, "surya-cirata"], [/panas bumi|geotherm/i, "panas-bumi-sibayak"], [/hidro|plta|bendungan/i, "hidro-saguling"], [/bayu|angin|wind|cop\d*|iklim|climate/i, "bayu-sidrap"],
-  [/bioenergi|biomass|sawit|biofuel/i, "bioenergi-sawit"], [/etanol|tebu/i, "bioetanol-tebu"], [/sampah|psel|waste/i, "sampah-psel"], [/hidrogen|hydrogen/i, "hidrogen-spbu"], [/nuklir|nuclear/i, "nuklir-menara"], [/baterai|simpan|storage/i, "penyimpanan-baterai"]];
-const FOTO_UMUM = ["surya-cirata", "bayu-sidrap", "hidro-saguling", "panas-bumi-sibayak", "penyimpanan-baterai"];
-/** Foto teknologi untuk acara tanpa poster, dipilih dari kata kunci judul; selainnya deterministik dari slug. */
-export const fotoAcara = (b) => (FOTO.find(([r]) => r.test(b.judulTampil || b.judul))?.[1]) || FOTO_UMUM[[...String(b.slug)].reduce((h, c) => h + c.charCodeAt(0), 0) % FOTO_UMUM.length];
+const IKON_ACARA = [[/surya|plts|solar|dre\b|atap/i, "tek-surya"], [/panas bumi|geotherm/i, "tek-panas"], [/hidro\b|plta|bendungan/i, "air-energi"], [/bayu|angin|wind/i, "angin"],
+  [/bioenergi|biomass|sawit|biofuel|etanol|tebu|sampah|psel|waste/i, "tek-bio"], [/karbon|carbon|cop\d*|iklim|climate/i, "karbon"], [/baterai|simpan|storage/i, "baterai"]];
+/** Ikon teknologi untuk acara tanpa poster, dari kata kunci judul; selainnya ikon kalender. Foto stok tidak dipakai karena tampak seperti dokumentasi acara. */
+export const ikonAcara = (b) => IKON_ACARA.find(([r]) => r.test(b.judulTampil || b.judul))?.[1] || "kalender-bintang";
 export const posterHtml = (b, kelas = "") => (b.poster
   ? `<img class="ev-poster ${kelas}" src="${esc(b.poster.file)}" alt="" loading="lazy" decoding="async">`
-  : `<span class="ev-poster ev-ph ev-g-${esc(b.jenis)} ${kelas}"><img class="ev-ph-foto" src="/img/beranda/${fotoAcara(b)}.webp" alt="" loading="lazy" decoding="async"></span>`);
+  : `<span class="ev-poster ev-ph ev-g-${esc(b.jenis)} ${kelas}">${ikon(ikonAcara(b), 48)}</span>`);
 export const pilJenis = (j) => `<span class="ev-pil ev-t-${esc(j)}">${esc(label("kal.jenis.", j))}</span>`;
 export const pilStatus = (b) => (selesai(b) ? `<span class="ev-pil ev-selesai">${ikon("centang", 14)}${esc(t("ev.selesai"))}</span>` : "");
 

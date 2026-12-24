@@ -60,7 +60,7 @@ export function bangunRuptl(seedJsonl, proyek, seed, koreksi = []) {
       sumber_id: 'ruptl-2025', tahun: 2025, halaman: hal,
     });
   }
-  const dedup = new Set(); for (const b of baris) { if (dedup.has(b.id)) b.id += '_' + baris.filter((x) => x.id.startsWith(b.id)).length; dedup.add(b.id); }
+  const dedup = new Map(); for (const b of baris) { const n = (dedup.get(b.id) || 0) + 1; dedup.set(b.id, n); if (n > 1) b.id += '_' + n; }
   for (const k of koreksi) { const b = k.medan === 'mw' && baris.find((x) => x.id === k.id); if (b) Object.assign(b, { kapasitas_mw: k.nilai, kapasitas_catatan: k.catatan || null }); }
   baris.sort((a, b) => a.tabel_ruptl.localeCompare(b.tabel_ruptl, 'en', { numeric: true }) || a.nama.localeCompare(b.nama));
   const mw = (f) => { const o = {}; for (const b of baris) { const k = f(b); o[k] = +(((o[k]) || 0) + b.kapasitas_mw).toFixed(3); } return urut(o); };
@@ -76,7 +76,7 @@ export function bangunRuptl(seedJsonl, proyek, seed, koreksi = []) {
         'Provinsi null untuk tabel gabungan Papua (C9, C10): provinsi per baris tidak pasti.',
         'Kapasitas baris bergabung = jumlah tahap/unit bernama sama dalam satu provinsi; COD per tahap tidak dipisah.',
         'Status null berarti kolom status tidak terbaca di PDF (dicatat tidak-diketahui).',
-        'Nama berstatus nama_perlu_tinjau terpotong oleh tata letak PDF; belum dicocokkan manual.',
+        'Sebagian nama terpotong oleh tata letak PDF; belum dicocokkan manual.',
         'Pembangkit non-EBT (PLTU/PLTG/PLTGU) tidak dimasukkan.',
       ],
     },
@@ -95,7 +95,7 @@ export function bangunPltsAtap(seed, bt) {
       diperbarui: '2026-11-07', jumlah: baris.length,
       keterangan: 'Kuota PLTS atap PLN per regional (Tabel 2.6 RUPTL 2025-2034; kerangka Permen ESDM 2/2024: kuota per periode 5 tahun, dievaluasi tahunan, dipublikasikan IUPTLU). Kuota per UP3/klaster tidak dipublikasikan di dokumen ini.',
       celah: [
-        'Realisasi (MW) dan jumlah pelanggan PLTS atap belum ditemukan pada sumber resmi yang boleh dipanen (laman EBTKE berupa SPA tanpa API publik terdokumentasi); kolom null.',
+        'Realisasi (MW) dan jumlah pelanggan PLTS atap belum ditemukan pada sumber resmi yang boleh dipanen (laman EBTKE tidak menyediakan data terbuka); kolom dikosongkan.',
         'Kuota per sistem/UP3 (aplikasi PLN Mobile) tidak dipanen; hanya 4 regional dari RUPTL.',
         'Angka kuota RUPTL dapat berubah (dievaluasi tiap tahun); ini angka dokumen 2025.',
       ],

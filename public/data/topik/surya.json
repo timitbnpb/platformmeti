@@ -212,8 +212,8 @@
  ],
  "penting": [
   {
-   "id": "Kapasitas surya 1493,97 MW (2025) baru 0,36 persen listrik (2024).",
-   "en": "Solar capacity of 1493.97 MW (2025) is only 0.36 percent of electricity (2024)."
+   "id": "Porsi surya dalam produksi listrik Indonesia 2024 (IRENA): 0,36 persen.",
+   "en": "Solar share of Indonesia's electricity production in 2024 (IRENA): 0.36 percent."
   },
   {
    "id": "PLTS atap kini berkuota dan ekspor ke jaringan tidak dibayar (Permen ESDM 2/2024).",
@@ -314,12 +314,20 @@
    "bukti": "resmi"
   },
   "hitung": {
-   "judul": "Kalkulator PLTS atap METI: tarif PLN Q3 2026 dan asumsi berlabel Hipotesis",
+   "judul": "Kalkulator PLTS atap METI: tarif PLN Q4 2026 dan asumsi berlabel Hipotesis",
    "penerbit": "METI, tarif PLN dari ESDM",
    "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-terapkan-penyesuaian-tarif-listrik-kepada-golongan-masyarakat-mampu-berdaya-3500-va-ke-atas-dan-golongan-pemerintah",
    "tanggal": "2026-09-30",
    "tahun": 2026,
    "bukti": "media"
+  },
+  "tarifq4": {
+   "judul": "Tarif listrik triwulan IV 2026 tetap (siaran pers PLN)",
+   "penerbit": "PT PLN (Persero)",
+   "url": "https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap",
+   "tanggal": "2026-12-25",
+   "tahun": 2026,
+   "bukti": "resmi"
   },
   "permen2": {
    "judul": "Permen ESDM 2/2024 tentang PLTS Atap (naskah BPK)",
@@ -663,7 +671,7 @@
   "direktori": {
    "judul": "Direktori METI: organisasi, proyek, inovasi (irisan otomatis)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -679,7 +687,7 @@
   "d_proyek": {
    "judul": "Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
    "penerbit": "METI dan sumber primer per proyek",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -687,7 +695,7 @@
   "d_org": {
    "judul": "Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -719,7 +727,7 @@
   "d_pend": {
    "judul": "Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
    "penerbit": "METI, ADB, World Bank, AIIB, JICA dan lain-lain",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -752,7 +760,7 @@
    "lisensi": "CC BY 4.0"
   },
   "d_lsp": {
-   "judul": "Lembaga sertifikasi profesi BNSP dan skema EBT (situs BNSP)",
+   "judul": "Lembaga sertifikasi profesi BNSP dan skema energi terbarukan (situs BNSP)",
    "penerbit": "BNSP, METI",
    "url": "https://bnsp.go.id/",
    "tanggal": "2026-11-07",
@@ -762,7 +770,7 @@
   "d_inov": {
    "judul": "Basis inovasi METI (tiap inovasi membawa sumbernya)",
    "penerbit": "METI, kampus, BRIN dan startup",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -784,7 +792,7 @@
    "bukti": "resmi"
   },
   "d_izin": {
-   "judul": "Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/225308",
    "tanggal": "2026-11-07",
@@ -800,7 +808,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -810,7 +818,7 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -826,7 +834,7 @@
   "jm_biaya": {
    "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -2117,7 +2125,7 @@
      "u": "/wilayah?prov=51",
      "proyek": 7,
      "mw": 81,
-     "operasi_mw": 31,
+     "operasi_mw": 56,
      "terpasang_mw": 14,
      "potensi_mw": 1254,
      "pvout": 1627,
@@ -2195,7 +2203,7 @@
      "u": "/wilayah?prov=64",
      "proyek": 9,
      "mw": 469,
-     "operasi_mw": 59,
+     "operasi_mw": 109,
      "terpasang_mw": 84,
      "potensi_mw": 13479,
      "pvout": 1252,
@@ -3278,7 +3286,7 @@
    ],
    "baris": [
     {
-     "nama": "Batam floating solar",
+     "nama": "PLTS Terapung Batam",
      "id": "pj_0362",
      "u": "/p/pj_0362",
      "prov": "Kepulauan Riau",
@@ -3292,7 +3300,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Pulau Bulan solar farm 1",
+     "nama": "PLTS Pulau Bulan 1",
      "id": "gem_solar_L100000808624",
      "u": "/p/gem_solar_L100000808624",
      "prov": "Kepulauan Riau",
@@ -3348,7 +3356,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Cirata floating solar",
+     "nama": "PLTS Terapung Cirata",
      "id": "pj_0334",
      "u": "/p/pj_0334",
      "prov": "Jawa Barat",
@@ -3362,7 +3370,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Mabar solar farm",
+     "nama": "PLTS Mabar",
      "id": "gem_solar_L100000830283",
      "u": "/p/gem_solar_L100000830283",
      "prov": "Nusa Tenggara Timur",
@@ -3418,7 +3426,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Karawang solar farm",
+     "nama": "PLTS Karawang",
      "id": "gem_solar_L100001020725",
      "u": "/p/gem_solar_L100001020725",
      "prov": "Jawa Barat",
@@ -3474,7 +3482,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Saguling solar farm",
+     "nama": "PLTS Saguling",
      "id": "gem_solar_L100000801313",
      "u": "/p/gem_solar_L100000801313",
      "prov": "Jawa Barat",
@@ -3508,7 +3516,7 @@
      "prov": "Kalimantan Timur",
      "kode": "64",
      "mw": 50,
-     "status": "konstruksi",
+     "status": "beroperasi",
      "cod": 2025,
      "pemilik": "IPP",
      "id_organisasi": null,
@@ -3516,7 +3524,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Singkarak solar farm",
+     "nama": "PLTS Singkarak",
      "id": "gem_solar_L100000801387",
      "u": "/p/gem_solar_L100000801387",
      "prov": "Sumatera Barat",
@@ -3530,7 +3538,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Nusantara Sembcorp Solar Energi (NSSE) Power Plant",
+     "nama": "PLTS Nusantara Sembcorp Solar Energi (NSSE)",
      "id": "gem_solar_L100000830284",
      "u": "/p/gem_solar_L100000830284",
      "prov": "Kalimantan Timur",
@@ -3572,7 +3580,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Tembesi Batam floating solar farm",
+     "nama": "PLTS Terapung Tembesi Batam",
      "id": "gem_solar_L100001080948",
      "u": "/p/gem_solar_L100001080948",
      "prov": "Kepulauan Riau",
@@ -3606,7 +3614,7 @@
      "prov": "Bali",
      "kode": "51",
      "mw": 25,
-     "status": "konstruksi",
+     "status": "beroperasi",
      "cod": 2025,
      "pemilik": "IPP",
      "id_organisasi": null,
@@ -3614,7 +3622,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "East Bali solar farm",
+     "nama": "PLTS Bali Timur",
      "id": "gem_solar_L100000800820",
      "u": "/p/gem_solar_L100000800820",
      "prov": "Bali",
@@ -3642,7 +3650,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Silungkang solar plant",
+     "nama": "PLTS Silungkang",
      "id": "pj_0387",
      "u": "/p/pj_0387",
      "prov": "Sulawesi Utara",
@@ -3656,7 +3664,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Minut solar farm",
+     "nama": "PLTS Minut",
      "id": "gem_solar_L100000808623",
      "u": "/p/gem_solar_L100000808623",
      "prov": "Sulawesi Utara",
@@ -3684,7 +3692,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Purwakarta solar project II",
+     "nama": "PLTS Purwakarta II",
      "id": "gem_solar_L100001066584",
      "u": "/p/gem_solar_L100001066584",
      "prov": "Jawa Barat",
@@ -3698,7 +3706,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sumbawa Barat solar project",
+     "nama": "PLTS Sumbawa Barat",
      "id": "gem_solar_L100001024237",
      "u": "/p/gem_solar_L100001024237",
      "prov": "Nusa Tenggara Barat",
@@ -3712,7 +3720,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Gorontalo solar project",
+     "nama": "PLTS Gorontalo",
      "id": "gem_solar_L100001024234",
      "u": "/p/gem_solar_L100001024234",
      "prov": "Gorontalo",
@@ -3768,7 +3776,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Bengkalis solar project",
+     "nama": "PLTS Bengkalis",
      "id": "gem_solar_L100001024232",
      "u": "/p/gem_solar_L100001024232",
      "prov": "Riau",
@@ -3782,7 +3790,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Purwakarta solar project III",
+     "nama": "PLTS Purwakarta III",
      "id": "gem_solar_L100001066590",
      "u": "/p/gem_solar_L100001066590",
      "prov": "Jawa Barat",
@@ -3810,7 +3818,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Kotabaru solar project",
+     "nama": "PLTS Kotabaru",
      "id": "gem_solar_L100001066598",
      "u": "/p/gem_solar_L100001066598",
      "prov": "Kalimantan Selatan",
@@ -3824,7 +3832,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Gresik solar project I",
+     "nama": "PLTS Gresik I",
      "id": "gem_solar_L100001066600",
      "u": "/p/gem_solar_L100001066600",
      "prov": "Jawa Timur",
@@ -3838,7 +3846,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Gresik solar project II",
+     "nama": "PLTS Gresik II",
      "id": "gem_solar_L100001066601",
      "u": "/p/gem_solar_L100001066601",
      "prov": "Jawa Timur",
@@ -3852,7 +3860,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "East Lombok A solar project",
+     "nama": "PLTS Lombok Timur A",
      "id": "gem_solar_L100000830278",
      "u": "/p/gem_solar_L100000830278",
      "prov": "Nusa Tenggara Barat",
@@ -3866,7 +3874,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Pelalawan solar project",
+     "nama": "PLTS Pelalawan",
      "id": "gem_solar_L100001066565",
      "u": "/p/gem_solar_L100001066565",
      "prov": "Riau",
@@ -3894,7 +3902,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "West Nusa Tenggara solar project I",
+     "nama": "PLTS Nusa Tenggara Barat I",
      "id": "gem_solar_L100001024228",
      "u": "/p/gem_solar_L100001024228",
      "prov": "Nusa Tenggara Barat",
@@ -3908,7 +3916,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sidoarjo solar project",
+     "nama": "PLTS Sidoarjo",
      "id": "gem_solar_L100001066563",
      "u": "/p/gem_solar_L100001066563",
      "prov": "Jawa Timur",
@@ -3922,7 +3930,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project XII",
+     "nama": "PLTS Jawa Barat XII",
      "id": "gem_solar_L100001066587",
      "u": "/p/gem_solar_L100001066587",
      "prov": "Jawa Barat",
@@ -3936,7 +3944,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Nusa Tenggara solar project II",
+     "nama": "PLTS Nusa Tenggara Barat II",
      "id": "gem_solar_L100001024229",
      "u": "/p/gem_solar_L100001024229",
      "prov": "Nusa Tenggara Barat",
@@ -3950,7 +3958,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Bogor solar project II",
+     "nama": "PLTS Bogor II",
      "id": "gem_solar_L100001066603",
      "u": "/p/gem_solar_L100001066603",
      "prov": "Jawa Barat",
@@ -3964,7 +3972,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project IV",
+     "nama": "PLTS Jawa Barat IV",
      "id": "gem_solar_L100001066569",
      "u": "/p/gem_solar_L100001066569",
      "prov": "Jawa Barat",
@@ -3978,7 +3986,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Lombok Tengah solar project",
+     "nama": "PLTS Lombok Tengah",
      "id": "gem_solar_L100001024230",
      "u": "/p/gem_solar_L100001024230",
      "prov": "Nusa Tenggara Barat",
@@ -3992,7 +4000,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project VII",
+     "nama": "PLTS Jawa Barat VII",
      "id": "gem_solar_L100001066574",
      "u": "/p/gem_solar_L100001066574",
      "prov": "Jawa Barat",
@@ -4020,7 +4028,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "West Java solar project I",
+     "nama": "PLTS Jawa Barat I",
      "id": "gem_solar_L100001066552",
      "u": "/p/gem_solar_L100001066552",
      "prov": "Jawa Barat",
@@ -4034,7 +4042,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project II",
+     "nama": "PLTS Jawa Barat II",
      "id": "gem_solar_L100001066561",
      "u": "/p/gem_solar_L100001066561",
      "prov": "Jawa Barat",
@@ -4062,7 +4070,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "West Java solar project V",
+     "nama": "PLTS Jawa Barat V",
      "id": "gem_solar_L100001066571",
      "u": "/p/gem_solar_L100001066571",
      "prov": "Jawa Barat",
@@ -4076,7 +4084,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project XIII",
+     "nama": "PLTS Jawa Barat XIII",
      "id": "gem_solar_L100001066592",
      "u": "/p/gem_solar_L100001066592",
      "prov": "Jawa Barat",
@@ -4104,7 +4112,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Bontang solar project",
+     "nama": "PLTS Bontang",
      "id": "gem_solar_L100001024231",
      "u": "/p/gem_solar_L100001024231",
      "prov": "Kalimantan Timur",
@@ -4118,7 +4126,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kupang solar project",
+     "nama": "PLTS Kupang",
      "id": "gem_solar_L100001024227",
      "u": "/p/gem_solar_L100001024227",
      "prov": "Nusa Tenggara Timur",
@@ -4132,7 +4140,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Pekanbaru solar project",
+     "nama": "PLTS Pekanbaru",
      "id": "gem_solar_L100001066578",
      "u": "/p/gem_solar_L100001066578",
      "prov": "Riau",
@@ -4146,7 +4154,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sula Islands solar project",
+     "nama": "PLTS Kepulauan Sula",
      "id": "gem_solar_L100001066568",
      "u": "/p/gem_solar_L100001066568",
      "prov": "Maluku Utara",
@@ -4160,7 +4168,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Purwakarta solar project I",
+     "nama": "PLTS Purwakarta I",
      "id": "gem_solar_L100001066570",
      "u": "/p/gem_solar_L100001066570",
      "prov": "Jawa Barat",
@@ -4174,7 +4182,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kab Serang solar project",
+     "nama": "PLTS Serang",
      "id": "gem_solar_L100001066564",
      "u": "/p/gem_solar_L100001066564",
      "prov": "-",
@@ -4188,7 +4196,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project VIII",
+     "nama": "PLTS Jawa Barat VIII",
      "id": "gem_solar_L100001066577",
      "u": "/p/gem_solar_L100001066577",
      "prov": "Jawa Barat",
@@ -4202,7 +4210,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Klungkung Regency solar project",
+     "nama": "PLTS Klungkung",
      "id": "gem_solar_L100001066585",
      "u": "/p/gem_solar_L100001066585",
      "prov": "Bali",
@@ -4216,7 +4224,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project III",
+     "nama": "PLTS Jawa Barat III",
      "id": "gem_solar_L100001066567",
      "u": "/p/gem_solar_L100001066567",
      "prov": "Jawa Barat",
@@ -4230,7 +4238,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Mojokerto solar project",
+     "nama": "PLTS Mojokerto",
      "id": "gem_solar_L100001066555",
      "u": "/p/gem_solar_L100001066555",
      "prov": "Jawa Timur",
@@ -4272,7 +4280,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Lamongan solar project",
+     "nama": "PLTS Lamongan",
      "id": "gem_solar_L100001066559",
      "u": "/p/gem_solar_L100001066559",
      "prov": "Jawa Timur",
@@ -4286,7 +4294,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kabupaten Semarang solar project",
+     "nama": "PLTS Semarang",
      "id": "gem_solar_L100001066560",
      "u": "/p/gem_solar_L100001066560",
      "prov": "Jawa Tengah",
@@ -4300,7 +4308,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project VI",
+     "nama": "PLTS Jawa Barat VI",
      "id": "gem_solar_L100001066572",
      "u": "/p/gem_solar_L100001066572",
      "prov": "Jawa Barat",
@@ -4314,7 +4322,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Subang solar project",
+     "nama": "PLTS Subang",
      "id": "gem_solar_L100001066557",
      "u": "/p/gem_solar_L100001066557",
      "prov": "Jawa Barat",
@@ -4328,7 +4336,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Bengkalis solar project I",
+     "nama": "PLTS Bengkalis I",
      "id": "gem_solar_L100001066593",
      "u": "/p/gem_solar_L100001066593",
      "prov": "Riau",
@@ -4342,7 +4350,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project XVI",
+     "nama": "PLTS Jawa Barat XVI",
      "id": "gem_solar_L100001066602",
      "u": "/p/gem_solar_L100001066602",
      "prov": "Jawa Barat",
@@ -4356,7 +4364,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "East Kalimantan solar project",
+     "nama": "PLTS Kalimantan Timur",
      "id": "gem_solar_L100001066566",
      "u": "/p/gem_solar_L100001066566",
      "prov": "Kalimantan Timur",
@@ -4370,7 +4378,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "West Java solar project XI",
+     "nama": "PLTS Jawa Barat XI",
      "id": "gem_solar_L100001066583",
      "u": "/p/gem_solar_L100001066583",
      "prov": "Jawa Barat",
@@ -4384,7 +4392,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Bogor solar project I",
+     "nama": "PLTS Bogor I",
      "id": "gem_solar_L100001066589",
      "u": "/p/gem_solar_L100001066589",
      "prov": "Jawa Barat",
@@ -4409,6 +4417,7 @@
     "rantai",
     "tarifas",
     "hitung",
+    "tarifq4",
     "d_rpasok",
     "d_pend",
     "modul703"
@@ -4423,8 +4432,8 @@
      "en": "Export market hit: the US imposed antidumping duties of 94.36 percent and countervailing duties of 73.2 to 173.7 percent (US Commerce Department final determination, 16 September 2026) on Indonesian solar cells and modules."
     },
     {
-     "id": "Tarif PLN nonsubsidi Q3 2026: rumah R-2 3.500-5.500 VA Rp 1.699,53 per kWh, pemerintah P-2 Rp 1.522,88 (siaran pers ESDM 2022; tarif nonsubsidi tetap sampai Q3 2026); patokan penghematan PLTS atap.",
-     "en": "PLN non-subsidised tariffs Q3 2026: home R-2 3,500-5,500 VA IDR 1,699.53 per kWh, government P-2 IDR 1,522.88 (ESDM press release 2022; non-subsidised tariff unchanged through Q3 2026); the benchmark for rooftop savings."
+     "id": "Tarif PLN nonsubsidi Q4 2026 sama dengan triwulan III: rumah R-2 3.500-5.500 VA Rp 1.699,53 per kWh, pemerintah P-2 Rp 1.522,88 (siaran pers ESDM 2022; PLN menyatakan tarif Q4 2026 tetap); patokan penghematan PLTS atap.",
+     "en": "PLN non-subsidised tariffs Q4 2026, unchanged from Q3: home R-2 3,500-5,500 VA IDR 1,699.53 per kWh, government P-2 IDR 1,522.88 (ESDM press release 2022; PLN states Q4 2026 tariffs are unchanged); the benchmark for rooftop savings."
     },
     {
      "id": "Kebutuhan pasar utilitas menurut RUPTL 2025-2034: 2.648 MW surya dalam 45 proyek, puncak 2033 sebesar 633 MW (basis proyek RUPTL, EST).",
@@ -4538,23 +4547,6 @@
      "url": "https://peraturan.bpk.go.id/Details/225308",
      "id": "perpres-112-2022",
      "u": "/regulasi?id=perpres-112-2022"
-    },
-    {
-     "dok": {
-      "id": "Permenperin 34/2024",
-      "en": "Industry Ministry Reg. 34/2024"
-     },
-     "tgl": "2024-07-25",
-     "judul": "-",
-     "isi": {
-      "id": "Tata cara menghitung TKDN modul surya.",
-      "en": "Method for calculating local content of solar modules."
-     },
-     "status": "-",
-     "naskah": "BPK",
-     "url": "https://peraturan.bpk.go.id/Details/296131",
-     "id": null,
-     "u": null
     },
     {
      "dok": {
@@ -4675,7 +4667,7 @@
      "url": "https://peraturan.bpk.go.id/Details/142501"
     },
     {
-     "dok": "Permen 09/PRT/M/2017/2017",
+     "dok": "Permen 09/PRT/M/2017",
      "id": "permen-b159770-09-prt-m-2017-2017",
      "u": "/regulasi?id=permen-b159770-09-prt-m-2017-2017",
      "naskah": "BPK",
@@ -4799,6 +4791,20 @@
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/333927"
+    },
+    {
+     "dok": "Perpres 109/2025",
+     "id": "perpres-109-2025",
+     "u": "/regulasi?id=perpres-109-2025",
+     "naskah": "BPK",
+     "tgl": "2025-10-10",
+     "judul": "Penanganan Sampah Perkotaan Melalui Pengolahan Sampah Menjadi Energi Terbarukan Berbasis Teknologi Ramah Lingkungan",
+     "isi": {
+      "id": "PERPRES 109/2025 mengatur penanganan sampah perkotaan melalui pengolahan sampah menjadi energi terbarukan berbasis teknologi ramah lingkungan.",
+      "en": "PERPRES 109/2025 mengatur penanganan sampah perkotaan melalui pengolahan sampah menjadi energi terbarukan berbasis teknologi ramah lingkungan. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+     },
+     "status": "berlaku",
+     "url": "https://peraturan.bpk.go.id/Details/334718"
     }
    ],
    "catatan": {
@@ -4852,8 +4858,8 @@
     {
      "tanggal": "2017-04-28",
      "judul": {
-      "id": "Permen 09/PRT/M/2017/2017 ditetapkan: Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infra...",
-      "en": "Permen 09/PRT/M/2017/2017 enacted: Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infra... (official title in Indonesian)"
+      "id": "Permen 09/PRT/M/2017 ditetapkan: Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infra...",
+      "en": "Permen 09/PRT/M/2017 enacted: Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infra... (official title in Indonesian)"
      },
      "reg": "permen-b159770-09-prt-m-2017-2017",
      "url": "https://peraturan.bpk.go.id/Details/159770"
@@ -5133,7 +5139,7 @@
     }
    ],
    "catatan": {
-    "id": "Bifacial dan agrivoltaik belum bersumber di naskah ini; lihat blok Inovasi.",
+    "id": "Bifacial dan agrivoltaik belum ada sumbernya di naskah ini; lihat blok Inovasi.",
     "en": "Bifacial and agrivoltaics are not sourced in this text; see the Innovation block."
    }
   },
@@ -5974,7 +5980,7 @@
     {
      "k": "ebt",
      "l": {
-      "id": "Porsi EBT total (persen)",
+      "id": "Porsi terbarukan total (persen)",
       "en": "Total renewable share (percent)"
      },
      "num": true,
@@ -6750,7 +6756,7 @@
    ],
    "paragraf": [
     {
-     "id": "Terapung: panel menekan penguapan waduk dan menghemat lahan menurut pemilik Cirata; dampak ekologis jangka panjang pada waduk belum bersumber di sini.",
+     "id": "Terapung: panel menekan penguapan waduk dan menghemat lahan menurut pemilik Cirata; dampak ekologis jangka panjang pada waduk belum ada sumbernya di sini.",
      "en": "Floating: panels reduce reservoir evaporation and save land per the Cirata owner; long-term ecological effects on the reservoir are not sourced here."
     },
     {
@@ -6779,8 +6785,8 @@
    ],
    "paragraf": [
     {
-     "id": "Pada 2016 ESDM mengakui SDM pengelola belum siap sehingga PLTS rusak; program Patriot Energi menempatkan mahasiswa teknik di lokasi terpencil untuk pemeliharaan berkala dan ESDM melatih operator bersamaan pembangunan. Data sertifikasi dan pelatihan lain belum bersumber.",
-     "en": "In 2016 the Energy Ministry admitted unprepared operators left plants broken; the Patriot Energi programme places engineering students in remote sites for periodic maintenance and the ministry trains operators alongside construction. Other certification and training data is not yet sourced."
+     "id": "Pada 2016 ESDM mengakui SDM pengelola belum siap sehingga PLTS rusak; program Patriot Energi menempatkan mahasiswa teknik di lokasi terpencil untuk pemeliharaan berkala dan ESDM melatih operator bersamaan pembangunan. Data sertifikasi dan pelatihan lain belum ada sumbernya.",
+     "en": "In 2016 the Energy Ministry admitted unprepared operators left plants broken; the Patriot Energi programme places engineering students in remote sites for periodic maintenance and the ministry trains operators alongside construction. Other certification and training data lacks a published source."
     },
     {
      "id": "Sertifikasi kompetensi BNSP: 16 lembaga sertifikasi profesi (LSP) memuat 43 skema terkait teknologi ini, antara lain Balai Pelatihan Vokasi dan Produktivitas (BPVP) Banda Aceh, Balai Pelatihan Vokasi dan Produktivitas (BPVP) Lombok Timur, BBPPMPV Bidang Mesin dan Teknik Industri, BBPVP Serang, BLK Surabaya, BPVP AMBON. Skema berjenjang dari teknisi, pelaksana, sampai engineer perencana (data prodi_pelatihan, diperiksa 2026).",
@@ -8351,8 +8357,8 @@
      "en": "This chapter maps the path of a surya project from idea to commercial operation (COD), stage by stage, for these scales: Atap rumah, Komersial dan industri, Utilitas. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -9012,8 +9018,8 @@
        "bukti": "Hipotesis"
       },
       "utilitas": {
-       "min": 7.8,
-       "maks": 25.8,
+       "min": 9,
+       "maks": 29.7,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       }
@@ -9306,9 +9312,9 @@
      "bulan_bangun": null
     },
     "utilitas": {
-     "rendah": 7.8,
-     "tengah": 11.1,
-     "tinggi": 25.8,
+     "rendah": 9,
+     "tengah": 12.7,
+     "tinggi": 29.7,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "plts-utilitas-dunia",
@@ -9403,8 +9409,8 @@
      "contoh": [
       {
        "nama": "PLTS Terapung Cirata",
-       "id": "pj_0335",
-       "u": "/p/pj_0335"
+       "id": "pj_0334",
+       "u": "/p/pj_0334"
       }
      ],
      "dunia": {
@@ -10018,107 +10024,107 @@
       "titik": [
        [
         "0",
-        -11100
+        -12700
        ],
        [
         "1",
-        -9633
+        -11247
        ],
        [
         "2",
-        -8174
+        -9803
        ],
        [
         "3",
-        -6723
+        -8366
        ],
        [
         "4",
-        -5279
+        -6937
        ],
        [
         "5",
-        -3844
+        -5515
        ],
        [
         "6",
-        -2416
+        -4102
        ],
        [
         "7",
-        -995
+        -2696
        ],
        [
         "8",
-        418
+        -1297
        ],
        [
         "9",
-        1823
+        94
        ],
        [
         "10",
-        3221
+        1477
        ],
        [
         "11",
-        4611
+        2853
        ],
        [
         "12",
-        5994
+        4222
        ],
        [
         "13",
-        7369
+        5583
        ],
        [
         "14",
-        8737
+        6936
        ],
        [
         "15",
-        10098
+        8283
        ],
        [
         "16",
-        11452
+        9622
        ],
        [
         "17",
-        12798
+        10954
        ],
        [
         "18",
-        14137
+        12278
        ],
        [
         "19",
-        15468
+        13596
        ],
        [
         "20",
-        16793
+        14906
        ],
        [
         "21",
-        18110
+        16209
        ],
        [
         "22",
-        19421
+        17505
        ],
        [
         "23",
-        20724
+        18794
        ],
        [
         "24",
-        22020
+        20076
        ],
        [
         "25",
-        23310
+        21351
        ]
       ]
      }
@@ -10126,8 +10132,8 @@
     "ringkas": [
      {
       "id": "ipp",
-      "irr": 12,
-      "payback": 7.7
+      "irr": 10,
+      "payback": 8.9
      }
     ],
     "label": {

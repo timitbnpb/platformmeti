@@ -1,8 +1,8 @@
 {
   "name": "platformmeti",
-  "version": "0.0.1",
+  "version": "1.0.0",
   "private": true,
-  "description": "Platform Jaringan METI: direktori dan sensus energi terbarukan Indonesia (Cloudflare Worker + static assets + D1 + R2, tanpa build step)",
+  "description": "Platform Jaringan METI: informasi energi terbarukan Indonesia (Cloudflare Worker, D1, R2, aset statis; langkah bangun public/ ke dist/)",
   "type": "module",
   "engines": {
     "node": ">=22"

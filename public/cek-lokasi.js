@@ -34,7 +34,7 @@ let PROV, ATLAS, LH, RADAR;
 try {
   [PROV, ATLAS, LH, RADAR] = await Promise.all([ambil("/geo/provinsi.json"), ambil("/data/potensi_atlas.json"), ambil("/data/lokasi_hijau.json"), ambil("/data/radar_kabupaten.json")]);
 } catch (e) {
-  isi.innerHTML = galatHtml("jaringan");
+  isi.innerHTML = galatHtml(navigator.onLine ? "layanan" : "jaringan");
   isi.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
   throw e;
 }

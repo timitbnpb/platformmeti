@@ -3,7 +3,7 @@
 import { n, kunci, TEK, num, jumlah, persen, turun } from "./alat.js";
 
 const PULAU = [
-  [["1", "2"], n("Sumatera", "Sumatra", "苏门答腊")], [["3"], n("Jawa", "Java", "爪哇")], [["5"], n("Bali dan Nusa Tenggara", "Bali and Nusa Tenggara", "巴厘和努沙登加拉")],
+  [["1", "2"], n("Sumatera", "Sumatra", "苏门答腊")], [["3"], n("Jawa", "Java", "爪哇")], [["5"], n("Bali, Nusa Tenggara", "Bali, Nusa Tenggara", "巴厘和努沙登加拉")],
   [["6"], n("Kalimantan", "Kalimantan", "加里曼丹")], [["7"], n("Sulawesi", "Sulawesi", "苏拉威西")], [["8"], n("Maluku", "Maluku", "马鲁古")], [["9"], n("Papua", "Papua", "巴布亚")],
 ];
 const URUT = ["hidro", "bioenergi", "panas-bumi", "surya", "bayu"];

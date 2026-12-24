@@ -126,7 +126,7 @@
    "desimal": 0,
    "bukti": "turunan",
    "metode": {
-    "id": "Membandingkan sebelas bidang. Organisasi dari direktori dan peneliti dari panen OpenAlex yang berlabel sektor. Keduanya bukan sensus; banyak peneliti tanpa label sektor.",
+    "id": "Membandingkan sebelas bidang. Organisasi dari direktori dan peneliti dari data OpenAlex yang berlabel sektor. Keduanya bukan sensus; banyak peneliti tanpa label sektor.",
     "en": "Compares eleven fields. Directory organisations and OpenAlex researchers with a sector label. Neither is a census; many researchers carry no label."
    },
    "tautan": [
@@ -619,8 +619,8 @@
    "desimal": 1,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Kata kunci di judul saja. Hanya bulan dengan 100 judul atau lebih; jumlah judul tiap bulan tertulis di angka ringkas. Bulan itu pun belum tentu penuh dan panen baru beberapa bulan, jadi belum bisa disebut tren jangka panjang.",
-    "en": "Headline keywords only. Only months with 100 or more headlines; the headline figure lists the count per month. Even those months may be incomplete and the harvest spans only a few months, so this is not yet a long-run trend."
+    "id": "Kata kunci di judul saja. Hanya bulan dengan 30 judul atau lebih; jumlah judul tiap bulan tertulis di angka ringkas. Bulan itu pun belum tentu penuh dan datanya baru beberapa bulan, jadi belum bisa disebut tren jangka panjang.",
+    "en": "Headline keywords only. Only months with 30 or more headlines; the headline figure lists the count per month. Even those months may be incomplete and the data spans only a few months, so this is not yet a long-run trend."
    },
    "tautan": [
     "/berita",

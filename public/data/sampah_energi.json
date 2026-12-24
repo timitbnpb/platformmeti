@@ -2,7 +2,7 @@
  "lapis": "publik",
  "dibangun_pada": "2026-11-08",
  "tanggal": "2026-11-08",
- "keterangan": "Sampah jadi energi ujung ke ujung. Rujukan lewat id ke psel.json, global/pemasok_wte.json, proyek_terpadu.json, regulasi.json, isu.json, organisasi.json; butir baru bersumber dan bertingkat bukti; yang tidak ditemukan ada di celah.",
+ "keterangan": "Sampah jadi energi ujung ke ujung. Merujuk data PSEL, pemasok, proyek, regulasi, isu, dan organisasi; butir baru bersumber dan bertingkat bukti; yang tidak ditemukan ada di celah.",
  "sumber": [
   {
    "id": "ashurst",
@@ -197,7 +197,7 @@
    "id": "jm_psel",
    "judul": "Basis PSEL dan pemasok teknologi WTE METI",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tahun": 2026,
    "tingkat_bukti": "editorial",
    "tanggal_periksa": "2026-11-08"
@@ -665,7 +665,7 @@
      "en": "Design 2,500 tonnes a day; trial capacity was cut after residents complained of odour. Effective capacity by date is not merged."
     },
     "produk": {
-     "id": "RDF untuk pembeli industri (pembeli belum bersumber)",
+     "id": "RDF untuk pembeli industri (pembeli belum ada sumbernya)",
      "en": "RDF for industrial buyers (buyer not sourced)"
     },
     "nilai": null,

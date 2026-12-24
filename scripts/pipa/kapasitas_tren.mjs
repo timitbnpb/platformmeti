@@ -45,7 +45,7 @@ export function bangunData(irena, pangsa, wb, tgl) {
   if (wbMax < akhir) celah.push(`World Bank WDI EG.ELC.RNEW.ZS hanya terisi sampai ${wbMax}; tahun sesudahnya kosong di sumber (null), tidak diisi dari tempat lain.`);
   const gMax = Math.max(...baris.filter((b) => b.pembangkitan_gwh != null).map((b) => b.tahun));
   if (gMax < akhir) celah.push(`Pembangkitan GWh terisi sampai ${gMax}; ${gMax + 1}-${akhir} null (belum dirilis IRENA).`);
-  celah.push('air_campuran, air_murni dan penyimpanan_pumped_hydro adalah rincian/irisan IRENA; jangan dijumlahkan dengan air. Pembangkitan GWh per teknologi tersedia hanya bila IRENA mempublikasikannya; sel kosong = tidak ada nilai di sumber. Angka IRENA mencakup on-grid dan off-grid; PLN/ESDM bisa berbeda (definisi dan cakupan).');
+  celah.push('Air campuran, air murni, dan penyimpanan pompa adalah rincian/irisan IRENA; jangan dijumlahkan dengan air. Pembangkitan GWh per teknologi tersedia hanya bila IRENA mempublikasikannya; sel kosong = tidak ada nilai di sumber. Angka IRENA mencakup on-grid dan off-grid; PLN/ESDM bisa berbeda (definisi dan cakupan).');
   return { lapis: 'publik', dibangun_pada: tgl, jumlah: baris.length, baris, pangsa: pangsaAll, sumber: SUMBER, meta: { diperbarui: tgl, lisensi_sumber: 'IRENA: pemakaian nonkomersial dengan atribusi (syarat penggunaan IRENA); pemakaian komersial perlu izin tertulis', celah } };
 }
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');

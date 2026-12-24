@@ -368,8 +368,6 @@ dialog.rm-panel a{text-decoration:none}
 
 /* gerak masuk: keadaan diam tetap terlihat tanpa JS; hanya transform dan opacity */
 @media (prefers-reduced-motion:no-preference){
-  .rm-js .rm-rv:not(.rm-tampak){opacity:0;transform:translateY(18px)}
-  .rm-rv{transition:opacity .6s ease,transform .6s ease;transition-delay:calc(var(--i,0) * 70ms)}
   .rm-js .rm-bn:not(.rm-tampak) .rm-bt-i{transform:scaleX(0)}
   .rm-bt-b{transition-delay:.15s}
   .rm-js .rm-tumpuk:not(.rm-tampak)>*{transform:scaleX(0)}
@@ -431,13 +429,6 @@ dialog.rm-panel a{text-decoration:none}
 @keyframes rm-naik{from{opacity:0;transform:translateY(24px)}}
 @keyframes rm-panggung-foto{from{transform:scale(1.08)}}
 .rm-bar{--m:0;--s:0}.rm-tg{--k:0}
-.rm-panggung{--rm-atas:114px;height:calc(100vh + 8 * 30vh);padding:0}
-.rm-panggung>.rm-dalam{position:sticky;top:var(--rm-atas);gap:12px;padding-top:12px}
-.rm-panggung .rm-lead,.rm-panggung .rm-legenda,.rm-panggung .rm-kendali,.rm-panggung .rm-ey{display:none}
-.rm-panggung .rm-baris{min-height:30px;padding:0}
-.rm-panggung .rm-grup-j{padding:6px 16px 2px}
-.rm-panggung .rm-bar{--isi:calc(clamp(0,(var(--q) - var(--m) + 1) / (var(--s) - var(--m) + 1),1) * 100%);-webkit-mask-image:linear-gradient(90deg,rgb(0 0 0) var(--isi),rgb(0 0 0/.18) var(--isi));mask-image:linear-gradient(90deg,rgb(0 0 0) var(--isi),rgb(0 0 0/.18) var(--isi))}
-.rm-panggung .rm-tg{opacity:clamp(.25,var(--q) - var(--k) + 1,1);transform:rotate(45deg) scale(clamp(.6,var(--q) - var(--k) + 1,1));transition:opacity .25s ease,transform .35s cubic-bezier(.34,1.4,.64,1)}
 @media (prefers-reduced-motion:no-preference){dialog.rm-panel[open]{animation:rm-munculkan .32s cubic-bezier(.2,.8,.2,1) both}dialog.rm-panel[open]::backdrop{animation:rm-redup .25s ease both}}
 @keyframes rm-munculkan{from{opacity:0;transform:translateY(12px) scale(.98)}}
 @keyframes rm-redup{from{opacity:0}}

@@ -5,6 +5,7 @@ const SUMBER_BARU = {
   gevo25: S('IEA, Global EV Outlook 2025, ringkasan eksekutif (penjualan mobil listrik dunia di atas 17 juta pada 2024, pangsa di atas 20 persen; Tiongkok 11 juta; Asia Tenggara naik hampir 50 persen dengan pangsa 9 persen; 2025 di atas 20 juta; 2030 pangsa di atas 40 persen, Asia Tenggara satu dari empat)', 'IEA', 'https://www.iea.org/reports/global-ev-outlook-2025/executive-summary', '2025-05-14', 'resmi', 'CC BY 4.0'),
   gaikindo: S('Gaikindo, data penjualan kendaraan bermotor Indonesia (beranda asosiasi; angka rinci via pemberitaan di sumber lain)', 'Gaikindo', 'https://www.gaikindo.or.id/', TGL, 'resmi'),
   bnef_pack: S('BloombergNEF, harga paket baterai lithium-ion turun ke USD 115 per kWh pada survei 2024 (ringkasan publik)', 'BloombergNEF', 'https://about.bnef.com/blog/lithium-ion-battery-pack-prices-see-largest-drop-since-2017-falling-to-115-per-kilowatt-hour-bloombergnef/', '2024-12-10', 'kajian'),
+  bnef117: S('BloombergNEF, harga paket baterai lithium-ion naik 5 persen menjadi USD 117 per kWh (1 Des 2026)', 'BloombergNEF', 'https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/', '2026-12-01', 'kajian'),
   iea_bat2: S('IEA, Batteries and Secure Energy Transitions (2024): permintaan mineral kritis untuk baterai naik enam kali pada 2030 dalam skenario NZE', 'IEA', 'https://www.iea.org/reports/batteries-and-secure-energy-transitions', '2024-04-25', 'resmi', 'CC BY 4.0'),
 };
 
@@ -125,7 +126,7 @@ export function perdalam(bab, SUMBER) {
   bab['15'].catatan = T('Alur dasar SPKLU dan kendaraan; lama dan biaya per langkah belum bersumber sehingga tidak dicantumkan.', 'Basic charger and vehicle flow; duration and cost per step are not sourced so not stated.');
 
   ke(bab, '17', 'teks', 'paragraf', P(
-    ['1. Harga baterai: paket rata-rata dunia USD 115 per kWh pada 2024 (BloombergNEF), turun 20 persen dalam setahun; mendorong paritas harga dengan mobil bensin di Tiongkok.', '1. Battery price: global average pack USD 115 per kWh in 2024 (BloombergNEF), down 20 percent in a year; pushing price parity with petrol cars in China.'],
+    ['1. Harga baterai: paket rata-rata dunia USD 117 per kWh pada 2026 (BloombergNEF), naik 5 persen dalam setahun (USD 115 pada 2024); mendorong paritas harga dengan mobil bensin di Tiongkok.', '1. Battery price: global average pack USD 117 per kWh in 2026 (BloombergNEF), up 5 percent in a year (USD 115 in 2024); pushing price parity with petrol cars in China.'],
     ['2. LFP dan natrium-ion: LFP menjadi kimia dominan untuk mobil terjangkau; natrium-ion dalam tahap awal untuk kota dan roda dua.', '2. LFP and sodium-ion: LFP is the dominant chemistry for affordable cars; sodium-ion is at an early stage for cities and two-wheelers.'],
     ['3. Pengisian ultra cepat: SPKLU di Tol Jagorawi memakai pengisi ultra cepat; waktu isi puluhan menit.', '3. Ultra fast charging: the Jagorawi toll road charger uses ultra fast charging; fill time in tens of minutes.'],
     ['4. Penukaran baterai: 2.240 swap station di Indonesia, utama untuk motor listrik.', '4. Battery swapping: 2,240 swap stations in Indonesia, mainly for e-motorcycles.'],
@@ -133,7 +134,7 @@ export function perdalam(bab, SUMBER) {
     ['6. Produksi sel lokal: HLI Green Power 10 GWh per tahun memungkinkan Kona Electric dirakit dengan sel Indonesia.', '6. Local cell production: HLI Green Power 10 GWh a year lets the Kona Electric be built with Indonesian cells.'],
     ['7. V2G dan pengisian cerdas: kendaraan menyerap surplus surya dan mengembalikan ke jaringan; tahap demonstrasi.', '7. V2G and smart charging: vehicles absorb solar surplus and return it to the grid; demonstration stage.'],
     ['8. Konversi motor: mengubah motor bekas jadi listrik (Permen 39/2023); inovasi kampus di basis Inovasi METI.', '8. Motorcycle conversion: turning used motorcycles electric (Reg. 39/2023); campus innovations in the METI Innovation base.'],
-  ), sm('bnef_pack', 'gevo25', 'jagorawi', 'mesin', 'hlitempo', 'regul'));
+  ), sm('bnef_pack', 'bnef117', 'gevo25', 'jagorawi', 'mesin', 'hlitempo', 'regul'));
 
   /* ---- bab 20: tambah baris pembanding + iso2 ---- */
   const b20 = bab['20'];
@@ -169,6 +170,6 @@ export function perdalam(bab, SUMBER) {
   ), sm('ed', 'pmk', 'cbu'));
   ke(bab, '32', 'teks', 'paragraf', P(
     ['Daftar pantau: (1) status insentif PPN 2026; (2) pelaksanaan kewajiban 1:1 mulai 1 Januari 2026; (3) penjualan EV 2025 dan 2026 menurut Gaikindo; (4) harga paket baterai BloombergNEF akhir 2025; (5) serapan bantuan motor listrik; (6) proyek Dragon dan pengganti LG; (7) ketersediaan SPKLU pada arus mudik; (8) tarif pengisian PLN; (9) Global EV Outlook 2026; (10) daur ulang baterai.', 'Watch list: (1) the 2026 VAT incentive status; (2) implementation of the 1:1 obligation from 1 January 2026; (3) 2025 and 2026 EV sales per Gaikindo; (4) the late 2025 BloombergNEF pack price; (5) e-motorcycle aid uptake; (6) Dragon and the LG replacement; (7) charger availability in holiday peaks; (8) PLN charging tariffs; (9) the Global EV Outlook 2026; (10) battery recycling.'],
-  ), sm('gaikindo', 'bnef_pack', 'lgjp', 'cbu'));
+  ), sm('gaikindo', 'bnef_pack', 'bnef117', 'lgjp', 'cbu'));
   return { 2: [[2022, 10000], [2023, 17000], [2024, 43000]] };
 }

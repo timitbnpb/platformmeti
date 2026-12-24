@@ -2,9 +2,10 @@
    Peta titik berwarna status (MapLibre), lapisan opsional jaringan OSM (/data/geo/jaringan_osm.geojson, ODbL), grafik selisih COD per teknologi,
    tabel urut berpaginasi. INP: saringan menyalakan chrome seketika, isi berat (peta, grafik, tabel) menyusul lewat nanti(). */
 import { t, ada, angka, tanggal } from "/i18n.js";
+import { aktif, terbarukan } from "/inti/agregat_proyek.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
-import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml } from "/inti/komponen.js";
+import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml, jenisPemilikHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
@@ -69,7 +70,7 @@ const jenisTelat = (r) => t(r.telat_jenis === "lewat" && r.telat === 0 ? "pt2.je
 const pilSel = (r) => (r.telat == null ? `<span class="jm-bantu">-</span>` : `<span class="pt2-sel ${kelasTelat(r)}" title="${esc(jenisTelat(r))}">${esc(labelTelat(r))}</span><small class="pt2-sel-j">${esc(jenisTelat(r))}</small>`);
 const pilSelKecil = (r) => (r.telat == null ? "" : `<span class="pt2-sel ${kelasTelat(r)}">${esc(labelTelat(r))}</span>`);
 const selPem = (r) => {
-  if (!r.pem) return `<span class="jm-bantu">-</span>`;
+  if (!r.pem) return jenisPemilikHtml(r);
   const logo = logoOrgSatu(r.pemId, r.pem, r.pemilik && r.pemilik.logo);
   return `<span class="pb-pem">${logo ? `<img class="pb-logo" src="${esc(logo)}" alt="" width="22" height="22" loading="lazy" data-galat="hapus">` : ""}<span class="pb-pem-t"><span>${r.pemId ? tautOrg(r.pemId, r.pem) : esc(r.pem)}</span>${r.pemilik && r.pemilik.lainnya > 0 ? `<small class="jm-bantu">${esc(t("pt2.lainnya", { n: N(r.pemilik.lainnya) }))}</small>` : ""}</span></span>`;
 };
@@ -93,6 +94,8 @@ const KOLOM = [
   [null, "pj.c.sumber", (r) => sumberHtml(infoSumber(r)), "jm-tengah"],
 ];
 const jumlahMw = (a) => a.reduce((s, r) => s + (r.mw || 0), 0);
+// E-37: jumlah utama tanpa ditunda dan dibatalkan; MW hanya energi terbarukan
+const utama = (a) => a.filter(aktif), mwUtama = (a) => jumlahMw(utama(a).filter(terbarukan));
 
 /* ---------- kerangka ---------- */
 let peta = null, petaSiap = false, JAR = null;
@@ -142,8 +145,8 @@ function judulEx(id, judulHtml, subHtml) {
 }
 function gambarKepala(rows) {
   khUbin("ptAngka", [
-    { ikon: "proyek", nilai: N(rows.length), label: t("pt2.kh.proyek") },
-    { ikon: "petir", nilai: N(jumlahMw(rows) / 1000, 1), satuan: "GW", label: t("pt2.kh.mw") },
+    { ikon: "proyek", nilai: N(utama(rows).length), label: t("pt2.kh.proyek") },
+    { ikon: "petir", nilai: N(mwUtama(rows) / 1000, 1), satuan: "GW", label: t("pt2.kh.mw") },
     { ikon: "jam", nilai: N(rows.filter((r) => r.telat > 0).length), label: t("pt2.kh.telat") },
     { ikon: "tambah", nilai: N(rows.filter((r) => r.asal.length === 1 && r.asal[0] === "gem").length), label: t("pt2.kh.gem") },
   ]);
@@ -153,7 +156,7 @@ function gambarSemua() {
   $("ptHapus").hidden = !(S.q || S.tek || S.status || S.prov);
   gambarKepala(rows);
   const berkoord = rows.filter((r) => r.px != null).length;
-  judulEx("pt-saring", hlHtml("pt2.ex.saring.j", N(rows.length)), `${esc(t("pt2.ex.saring.s", { mw: N(jumlahMw(rows)) }))}`);
+  judulEx("pt-saring", hlHtml("pt2.ex.saring.j", N(rows.length)), `${esc(t("pt2.ex.saring.s", { mw: N(mwUtama(rows)) }))}`);
   judulEx("pt-peta", hlHtml("pt2.ex.peta.j", N(berkoord)), esc(t("pt2.ex.peta.s", { n: N(rows.length - berkoord) })));
   gambarLegenda(rows);
   petaData(rows);
@@ -302,7 +305,7 @@ function gambarGrafik() {
 /* ---------- tabel ---------- */
 function gambarTabel(rows) {
   const ragu = D.meta.ragu_dikecualikan;
-  judulEx("pt-tabel", hlHtml("pt2.ex.tabel.j", N(rows.length), { mw: N(jumlahMw(rows)) }), esc(t("pt2.ex.tabel.s", { n: N(ragu), q: N(D.antrean_tinjau.length) })));
+  judulEx("pt-tabel", hlHtml("pt2.ex.tabel.j", N(utama(rows).length), { mw: N(mwUtama(rows)) }), esc(t("pt2.ex.tabel.s", { n: N(ragu), q: N(D.antrean_tinjau.length) })));
   const box = $("ptTabel"), el = document.createElement("div");
   box.replaceChildren(el);
   TABEL.hal = 1;

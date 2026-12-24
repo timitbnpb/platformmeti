@@ -4,7 +4,7 @@
   "jumlah": 38,
   "proyek_tanpa_provinsi": 103,
   "definisi_tanpa_pengembang": "status proyek \"rencana\" dan tidak ada pemilik, atau pemilik hanya label generik \"IPP\" (RUPTL); proyek tanpa provinsi atau tanpa status tidak dihitung",
-  "catatan": "Potensi RUEN bertahun data 2015 (34 provinsi); hidro RUEN Tabel 37 memang per kelompok wilayah (14 baris, total 75.091 MW cocok; hanya 7 baris tunggal provinsi): null per provinsi dengan kelompok_mw terisi; angka Papua/Papua Barat induk tampil pada provinsi induk (pra_pemekaran) dan tidak dibagi ke provinsi pemekaran. Terpasang dan rasio dari HEESI 2025. BPP: Kepmen ESDM terbaru yang ada di berkas = BPP 2020 (Kepmen 169.K/2021); BPP 2021 ke atas belum terambil. Mikrohidro terpasang tidak dipisah dari hidro. Laut: potensi praktis RUEN, tanpa terpasang.",
+  "catatan": "Potensi RUEN bertahun data 2015 (34 provinsi); hidro RUEN Tabel 37 memang per kelompok wilayah (14 baris, total 75.091 MW cocok; hanya 7 baris tunggal provinsi): null per provinsi dengan nilai kelompok terisi; angka Papua/Papua Barat induk tampil pada provinsi induk (sebelum pemekaran) dan tidak dibagi ke provinsi pemekaran. Terpasang dan rasio dari HEESI 2025. BPP: Kepmen ESDM terbaru yang tersedia = BPP 2020 (Kepmen 169.K/2021); BPP 2021 ke atas belum terambil. Mikrohidro terpasang tidak dipisah dari hidro. Laut: potensi praktis RUEN, tanpa terpasang.",
   "celah": [],
   "potensi_nasional_esdm": {
    "total_gw": 3687,
@@ -57,14 +57,14 @@
    "judul": "Direktori proyek EBT METI (data proyek METI; sumber per proyek di berkasnya)",
    "penerbit": "Jaringan METI",
    "tahun": 2026,
-   "url": "https://platformmeti.timitbnpb.workers.dev/data/proyek.json"
+   "url": "https://direktori.metiires.or.id/data/proyek.json"
   }
  ],
  "harga_patokan": {
   "sumber_id": "perpres112",
   "tahun": 2022,
   "satuan": "sen USD/kWh",
-  "catatan": "Tahun ke-1 s.d. 10 = koefisien x F (F per Lampiran II); tahun ke-11 dst = nilai tetap tanpa F. Ditranskripsi dari pdftotext (OCR) dan dicek visual untuk Lampiran II. Laut/arus/gelombang tidak diatur Perpres 112/2022.",
+  "catatan": "Tahun ke-1 s.d. 10 = koefisien x F (F per Lampiran II); tahun ke-11 dst = nilai tetap tanpa F. Angka disalin dari naskah peraturan; Lampiran II dicocokkan dengan halaman aslinya. Laut/arus/gelombang tidak diatur Perpres 112/2022.",
   "teknologi": {
    "hidro": {
     "jenis": "PLTA aliran/terjunan air",
@@ -1006,9 +1006,9 @@
     "catatan": "F pulau kecil/Mentawai lebih tinggi; tidak dipetakan"
    },
    "proyek": {
-    "rencana": 7,
-    "rencana_tanpa_pengembang": 5,
-    "mw_rencana_tanpa_pengembang": 210.3,
+    "rencana": 6,
+    "rencana_tanpa_pengembang": 4,
+    "mw_rencana_tanpa_pengembang": 70.3,
     "sumber_id": "proyek-meti"
    }
   },
@@ -2810,8 +2810,8 @@
     "catatan": "F pulau kecil/Mentawai lebih tinggi; tidak dipetakan"
    },
    "proyek": {
-    "rencana": 24,
-    "rencana_tanpa_pengembang": 14,
+    "rencana": 27,
+    "rencana_tanpa_pengembang": 17,
     "mw_rencana_tanpa_pengembang": 414.5,
     "sumber_id": "proyek-meti"
    }
@@ -3605,9 +3605,9 @@
     "catatan": "F pulau kecil/Mentawai lebih tinggi; tidak dipetakan"
    },
    "proyek": {
-    "rencana": 13,
-    "rencana_tanpa_pengembang": 7,
-    "mw_rencana_tanpa_pengembang": 131.8,
+    "rencana": 14,
+    "rencana_tanpa_pengembang": 8,
+    "mw_rencana_tanpa_pengembang": 231.8,
     "sumber_id": "proyek-meti"
    }
   },

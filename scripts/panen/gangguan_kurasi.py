@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Kurasi peristiwa gangguan listrik besar (padam meluas, gangguan transmisi, padam akibat bencana) ke data/kembaran/gangguan.json.
-Sumber: siaran pers PLN (webapi pln.co.id, cache di <MENTAH>/kj16/pr), siaran pers dan berita ESDM (esdm.go.id, robots mengizinkan),
+Sumber: siaran pers PLN (webapi pln.co.id, cache di <MENTAH>/kj16/pr), siaran pers dan berita ESDM (esdm.go.id, diizinkan situs),
 dan media bila tak ada sumber resmi (ditandai jenis_sumber=media; st tetap 'sumber' karena angka dikutip dari teks yang dibuka sendiri).
 Angka hanya yang tertulis di sumber; tak tertulis = null. Tanggal/penyebab yang ambigu dijelaskan di `catatan`, tidak diputuskan.
 Pakai: python3 scripts/panen/gangguan_kurasi.py  (menulis JSON, memeriksa src, kode provinsi, urutan tanggal).

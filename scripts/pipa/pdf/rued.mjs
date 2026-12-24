@@ -32,7 +32,7 @@ const rued = JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data/rued.json')
 const berkas = rued.map((b) => 'rued-' + b.perda_id + '.pdf');
 
 export default {
-  id: 'rued-target-kapasitas', judul: 'Perda RUED provinsi: kandidat target kapasitas EBT (MW) per teknologi', penerbit: 'Pemerintah provinsi (Perda RUED), peraturan.bpk.go.id', tanggal_dokumen: '2025-03-01', versi: 'Perda RUED 2019-2025 (' + rued.length + ' provinsi)',
+  id: 'rued-target-kapasitas', judul: 'Perda RUED provinsi: kandidat target kapasitas energi terbarukan (MW) per teknologi', penerbit: 'Pemerintah provinsi (Perda RUED), peraturan.bpk.go.id', tanggal_dokumen: '2025-03-01', versi: 'Perda RUED 2019-2025 (' + rued.length + ' provinsi)',
   sumber_url: 'https://peraturan.bpk.go.id/', unduh_url: rued.map((b) => b.url_pdf), berkas,
   catatan: 'Kandidat otomatis: kalimat yang menyebut sasaran MW per teknologi. Semua perlu tinjau; tautan hlm membuka PDF Perda di peraturan.bpk.go.id. Tanggal dokumen = pengambilan; tiap Perda punya tanggal sendiri (kolom perda).',
   ekstrak(semua) {

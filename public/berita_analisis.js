@@ -1,4 +1,4 @@
-/* Analisis pemberitaan /berita (meniru poskokarhutla Berita: exSorotan, pmIsu, exTopik, pmTuntutan, pmPeringatan, Sorotan dunia).
+/* Analisis pemberitaan /berita (exSorotan, pmIsu, exTopik, pmTuntutan, pmPeringatan, Sorotan dunia).
    Hanya judul yang dipakai (hak cipta). Hitungan kamus = EST/Hipotesis; tanpa skor sentimen. Rumus murni ada di berita_kamus.js. */
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon, fotoBerita } from "/inti/umum.js";

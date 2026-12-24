@@ -1,11 +1,14 @@
-/* /gas: gas jembatan transisi ujung ke ujung. Kerangka: kepala + ubin angka, sembilan tab (?tab=...), tiap tab dimuat malas (gsj_<nama>.js).
+/* /gas: gas jembatan transisi. Kerangka: kepala + ubin angka, sembilan tab (?tab=...), tiap tab dimuat malas (gsj_<nama>.js).
    Data baru: gas.json (rujukan id + butir bersumber); data lama dirujuk saat runtime (gsj_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { B, muat, t, num, bukti, src } from "/gsj_umum.js";
 
 const TAB = [
-  { k: "pembangkit", ikon: "petir" }, { k: "lng", ikon: "kapal" }, { k: "pipa", ikon: "sambung" }, { k: "harga", ikon: "tag" }, { k: "neraca", ikon: "grafik" },
-  { k: "transisi", ikon: "linimasa" }, { k: "pemain", ikon: "gedung" }, { k: "kebijakan", ikon: "palu" }, { k: "isu", ikon: "peringatan" },
+  { k: "neraca", ikon: "grafik", g: "neraca" }, { k: "transisi", ikon: "linimasa", g: "neraca" },
+  { k: "pembangkit", ikon: "petir", g: "proyek" },
+  { k: "lng", ikon: "kapal", g: "rantai" }, { k: "pipa", ikon: "sambung", g: "rantai" },
+  { k: "harga", ikon: "tag", g: "aturan" }, { k: "kebijakan", ikon: "palu", g: "aturan" },
+  { k: "pemain", ikon: "gedung", g: "pelaku" }, { k: "isu", ikon: "peringatan", g: "pelaku" },
 ].map((d) => ({ ...d, mod: "/gsj_" + d.k + ".js" }));
 const sb = (id) => { const s = src(id); return { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "" }; };
 

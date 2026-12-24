@@ -19,7 +19,7 @@ export const hitung = {
     return {
       baris: turun(baris),
       kolom: [{ k: "v", judul: n("Terpakai (%)", "Used (%)", "利用率（%）"), d: 2 }, { k: "pot", judul: n("Potensi (GW)", "Potential (GW)", "潜力（GW）"), d: 1 }, { k: "pas", judul: n("Terpasang (MW)", "Installed (MW)", "装机（MW）"), d: 0 }],
-      ringkas: { nilai: persen(jumlah(baris, (x) => x.pas), jumlah(baris, (x) => x.pot * 1000)), nama: esdm ? n("potensi ESDM 2026, dilaporkan media", "ESDM 2026 potential, as reported by media", "能矿部 2026 年潜力（媒体报道）") : n("data 2015, total jauh lebih kecil dari angka ESDM 2026", "2015 data, the total is far below the 2026 ESDM figure", "2015 年数据，总量远低于能矿部 2026 年数字") },
+      ringkas: { nilai: persen(jumlah(baris, (x) => x.pas), jumlah(baris, (x) => x.pot * 1000)), nama: esdm ? n("potensi ESDM 2026, dilaporkan media", "ESDM 2026 potential, as reported by media", "能矿部 2026 年潜力（媒体报道）") : n("data 2015, totalnya jauh di bawah angka ESDM 2026", "2015 data, the total is far below the 2026 ESDM figure", "2015 年数据，总量远低于能矿部 2026 年数字") },
     };
   },
   /* angka utama ESDM, IRENA pembanding bernama (keputusan E-15) */

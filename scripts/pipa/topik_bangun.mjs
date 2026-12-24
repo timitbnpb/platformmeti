@@ -1,6 +1,7 @@
 // Bangun public/data/topik/indeks.json dan public/data/topik/<id>.json dari data yang sudah ada di public/data (tanpa jaringan).
 // Hanya mengiris dan menghitung; tidak ada angka karangan. Naskah panjang tulisan tangan ada di <id>.json (tidak disentuh).
 // Pakai: node scripts/pipa/topik_bangun.mjs
+import { bersih } from './topik_bersih.mjs';
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 
 const D = "public/data/";
@@ -133,7 +134,7 @@ for (const T of TOPIK) {
   if (T.id === "karbon") out.karbon = blokKarbon();
   if (T.id === "pembiayaan-hijau") { const kh = baca("keuangan_hijau"); out.keuangan = { jetp_usd_miliar: kh.jetp.komitmen_usd_miliar, jetp_tanggal: kh.jetp.tanggal, instrumen: kh.instrumen_hijau.slice(0, 12).map((i) => ({ penerbit: i.penerbit, instrumen: i.instrumen, tahun: i.tahun, penggunaan: i.penggunaan_dana, url: i.sumber_url, tanggal: i.tanggal, bukti: i.tingkat_bukti })), skema: kh.skema.slice(0, 15).map((s) => ({ nama: s.nama, pemberi: s.pemberi, jenis: s.jenis, uraian: s.uraian, status: s.status, url: s.url, tanggal: s.tanggal })), jumlah_instrumen: kh.instrumen_hijau.length, jumlah_skema: kh.skema.length }; }
   per[T.id] = out;
-  writeFileSync(D + `topik/dasar-${T.id}.json`, JSON.stringify(out));
+  writeFileSync(D + `topik/dasar-${T.id}.json`, JSON.stringify(bersih(out)));
   const angkaHitung = ["proyek", "mw", "regulasi", "organisasi", "pakar", "riset", "inovasi", "berita"].filter((k) => hitung[k] > 0).slice(0, 3).map((k) => ({ k: "kartu.angka." + k, nilai: hitung[k], d: 0, satuan: "" }));
   let angka = angkaHitung;
   if (naskah?.kunci?.length && naskah.kunci.every((x) => x.nilai !== undefined)) angka = naskah.kunci.slice(0, 3).map((x) => ({ label: x.label, nilai: x.nilai ?? null, d: x.d || 0, satuan: x.satuan || "" }));

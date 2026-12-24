@@ -71,7 +71,7 @@
 .bd-kosong-ex{display:grid;place-items:center;gap:12px;padding:48px 24px;text-align:center;color:var(--ink2)}
 @media (max-width:900px){.bd-dua{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){
-  .bd-pilih{grid-template-columns:minmax(0,1fr)}
+  .bd-pilih,.bd-pilih[data-n]{grid-template-columns:minmax(0,1fr)}
   .bd-t .bd-th-m{width:auto}
   .bd-t tbody th{display:block;padding:12px 16px;border-bottom:0;background:var(--surface)}
   .bd-t td.bd-n{text-align:left;white-space:normal}

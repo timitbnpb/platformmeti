@@ -1,5 +1,5 @@
 {
- "_catatan": "Rantai pasok per segmen, urut hulu ke hilir. Pemain per sub-segmen = seed.sub. Sub tanpa pemain, harga, kapasitas, dan pemain lokal BELUM dipanen (butuh sumber); jangan diisi tanpa sumber.",
+ "_catatan": "Rantai pasok per segmen, urut hulu ke hilir. Pemain per sub-segmen = seed.sub. Sub tanpa pemain, harga, kapasitas, dan pemain lokal BELUM dipanen (butuh sumber).",
  "segmen": {
   "bayu": [
    "bahan-baku-komposit",

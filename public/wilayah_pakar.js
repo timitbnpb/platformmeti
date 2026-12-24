@@ -69,7 +69,7 @@ function barisHtml(a) {
 function gambar(akar) {
   const a = urut().slice((S.hal - 1) * PER, S.hal * PER);
   akar.querySelector("tbody").innerHTML = barisHtml(a);
-  akar.querySelector(".jm-wp-px-pag").innerHTML = paginasiHtml({ hal: S.hal, total: PK.rows.length, per: PER, satuan: "jm.pag.u.pakar" });
+  akar.querySelector(".jm-wp-px-pag").innerHTML = paginasiHtml({ hal: S.hal, total: PK.rows.length, per: PER, satuan: "jm.pag.u.penulis" });
   isiFoto(akar);
 }
 const th = (k, label, kls = "") => `<th scope="col" class="${kls}" aria-sort="${S.uk === k ? (S.ua > 0 ? "ascending" : "descending") : "none"}"><button type="button" class="jm-urut" data-uk="${k}">${esc(label)}</button></th>`;

@@ -186,7 +186,7 @@
    "bukti": "media"
   },
   "brin_sdm": {
-   "judul": "Peneliti Sebut SDM Indonesia Sudah Mumpuni Bangun Pembangkit Nuklir (jul 2024; kutipan pejabat BRIN: tiga reaktor, Serpong 30 MWt, Bandung 2 MWt, Yogyakarta 100 kWt, dari belum diverifikasi)",
+   "judul": "Peneliti Sebut SDM Indonesia Sudah Mumpuni Bangun Pembangkit Nuklir (jul 2024; kutipan pejabat BRIN: tiga reaktor, Serpong 30 MWt, Bandung 2 MWt, Yogyakarta 100 kWt, belum diverifikasi)",
    "penerbit": "Katadata",
    "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/66a736d696b88/peneliti-sebut-sdm-indonesia-sudah-mumpuni-bangun-pembangkit-nuklir",
    "tanggal": "2026-11-08",
@@ -194,7 +194,7 @@
    "bukti": "media"
   },
   "rsg": {
-   "judul": "Reaktor Serba Guna G.A. Siwabessy (kritikalitas pertama 29 Jul 1987; daya 30 MW tercapai 23 Mar 1992; operasi rutin 15 MW; dari belum diverifikasi)",
+   "judul": "Reaktor Serba Guna G.A. Siwabessy (kritikalitas pertama 29 Jul 1987; daya 30 MW tercapai 23 Mar 1992; operasi rutin 15 MW; belum diverifikasi)",
    "penerbit": "Wikipedia (merujuk laporan BATAN)",
    "url": "https://en.wikipedia.org/wiki/Reaktor_Serba_Guna_G.A._Siwabessy",
    "tanggal": "2026-11-08",
@@ -235,7 +235,7 @@
    "bukti": "media"
   },
   "nuscale2": {
-   "judul": "NuScale cancels first-of-a-kind nuclear project as costs surge (angka DOE USD 1,4 miliar dari belum diverifikasi)",
+   "judul": "NuScale cancels first-of-a-kind nuclear project as costs surge (angka DOE USD 1,4 miliar, belum diverifikasi)",
    "penerbit": "E&E News",
    "url": "https://www.eenews.net/articles/nuscale-cancels-first-of-a-kind-nuclear-project-as-costs-surge/",
    "tanggal": "2026-11-08",
@@ -262,7 +262,7 @@
   "direktori": {
    "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (tiap baris punya sumber sendiri di berkasnya)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -384,7 +384,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -394,7 +394,7 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -410,7 +410,7 @@
   "jm_biaya": {
    "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -575,8 +575,8 @@
       "en": "Who bears the loss in a nuclear accident?"
      },
      "j": {
-      "id": "PP 46/2009 mengatur batas pertanggungjawaban kerugian nuklir (judul regulasi di repo); besarnya dan skema asuransi dibaca pada naskah peraturan itu.",
-      "en": "Gov. Reg. 46/2009 sets the limit of liability for nuclear damage (regulation title in the repo); read the amount and insurance scheme in that text."
+      "id": "PP 46/2009 mengatur batas pertanggungjawaban kerugian nuklir (menurut judul peraturannya); besarnya dan skema asuransi dibaca pada naskah peraturan itu.",
+      "en": "Gov. Reg. 46/2009 sets the limit of liability for nuclear damage (per the regulation title); read the amount and insurance scheme in that text."
      },
      "bab": 9
     },
@@ -597,8 +597,8 @@
       "en": "Who supervises the safety of nuclear installations?"
      },
      "j": {
-      "id": "Bapeten; keselamatan dan keamanan instalasi nuklir diatur PP 54/2012, dan sistem proteksi fisik diatur peraturan Bapeten 1/2026 (judul regulasi di repo).",
-      "en": "Bapeten; safety and security of nuclear installations are governed by Gov. Reg. 54/2012, and physical protection by Bapeten regulation 1/2026 (regulation titles in the repo)."
+      "id": "Bapeten; keselamatan dan keamanan instalasi nuklir diatur PP 54/2012, dan sistem proteksi fisik diatur peraturan Bapeten 1/2026 (menurut judul peraturannya).",
+      "en": "Bapeten; safety and security of nuclear installations are governed by Gov. Reg. 54/2012, and physical protection by Bapeten regulation 1/2026 (per the regulation title)."
      },
      "bab": 9
     }
@@ -2207,8 +2207,8 @@
     }
    ],
    "catatan": {
-    "id": "Peraturan Bapeten 1/2022 sendiri tidak ada di basis repo; yang tertaut adalah peraturan perizinan berbasis risiko yang tercatat.",
-    "en": "Bapeten Regulation 1/2022 itself is not in the repo base; the linked items are the recorded risk-based licensing rules."
+    "id": "Peraturan Bapeten 1/2022 sendiri tidak ada di basis data METI; yang tertaut adalah peraturan perizinan berbasis risiko yang tercatat.",
+    "en": "Bapeten Regulation 1/2022 itself is not in the METI database base; the linked items are the recorded risk-based licensing rules."
    }
   },
   "13": {
@@ -2418,19 +2418,19 @@
    ],
    "paragraf": [
     {
-     "id": "Kewajiban 1, izin: pemanfaatan tenaga nuklir wajib berizin; tahapan izin instalasi nuklir diatur PP 2/2014 dan Peraturan Bapeten 1/2022 (judul regulasi).",
+     "id": "Kewajiban 1, izin: pemanfaatan tenaga nuklir wajib berizin; tahapan izin instalasi nuklir diatur PP 2/2014 dan Peraturan Bapeten 1/2022 (menurut judul peraturannya).",
      "en": "Duty 1, licence: use of nuclear energy requires a licence; the licensing stages of nuclear installations are in Gov. Reg. 2/2014 and Bapeten Regulation 1/2022 (regulation titles)."
     },
     {
-     "id": "Kewajiban 2, keselamatan dan keamanan: PP 54/2012 mengatur keselamatan dan keamanan instalasi nuklir (judul regulasi).",
+     "id": "Kewajiban 2, keselamatan dan keamanan: PP 54/2012 mengatur keselamatan dan keamanan instalasi nuklir (menurut judul peraturannya).",
      "en": "Duty 2, safety and security: Gov. Reg. 54/2012 governs safety and security of nuclear installations (regulation title)."
     },
     {
-     "id": "Kewajiban 3, proteksi fisik: Peraturan Bapeten 1/2026 mengatur sistem proteksi fisik instalasi dan bahan nuklir (judul regulasi).",
+     "id": "Kewajiban 3, proteksi fisik: Peraturan Bapeten 1/2026 mengatur sistem proteksi fisik instalasi dan bahan nuklir (menurut judul peraturannya).",
      "en": "Duty 3, physical protection: Bapeten Regulation 1/2026 governs the physical protection of installations and nuclear material (regulation title)."
     },
     {
-     "id": "Kewajiban 4, pertanggungjawaban: PP 46/2009 menetapkan batas pertanggungjawaban kerugian nuklir (judul regulasi); asuransi atau jaminan keuangan dibaca pada naskahnya.",
+     "id": "Kewajiban 4, pertanggungjawaban: PP 46/2009 menetapkan batas pertanggungjawaban kerugian nuklir (menurut judul peraturannya); asuransi atau jaminan keuangan dibaca pada naskahnya.",
      "en": "Duty 4, liability: Gov. Reg. 46/2009 sets the limit of nuclear damage liability (regulation title); read insurance or financial security in the text."
     },
     {
@@ -2745,8 +2745,8 @@
     }
    ],
    "catatan": {
-    "id": "Riset dari irisan OpenAlex di repo. Inovasi tercatat di direktori METI untuk nuklir belum ada.",
-    "en": "Research from the OpenAlex slice in the repo. No nuclear innovation is yet recorded in the METI directory."
+    "id": "Riset dari irisan OpenAlex METI. Inovasi tercatat di direktori METI untuk nuklir belum ada.",
+    "en": "Research from the OpenAlex slice in the METI database. No nuclear innovation is yet recorded in the METI directory."
    }
   },
   "19": {
@@ -3048,8 +3048,8 @@
    ],
    "paragraf": [
     {
-     "id": "Menurut data OWID/Ember yang dimuat repo, tidak ada negara ASEAN dalam daftar dengan porsi listrik nuklir di atas nol; porsi nuklir Indonesia 0 persen (2024).",
-     "en": "Per the OWID/Ember data held in the repo, no ASEAN country in the list has a nuclear electricity share above zero; Indonesia's nuclear share is 0 percent (2024)."
+     "id": "Menurut data OWID/Ember yang diolah METI, tidak ada negara ASEAN dalam daftar dengan porsi listrik nuklir di atas nol; porsi nuklir Indonesia 0 persen (2024).",
+     "en": "Per the OWID/Ember data held by METI, no ASEAN country in the list has a nuclear electricity share above zero; Indonesia's nuclear share is 0 percent (2024)."
     }
    ],
    "catatan": {
@@ -3066,8 +3066,8 @@
    ],
    "paragraf": [
     {
-     "id": "Perpres 42/2011 mengesahkan persetujuan kerja sama Indonesia dan Korea (dasar kerja sama tertaut di basis regulasi METI; isi persetujuan tidak dibaca). Peta jalan PLTN mengikuti pedoman IAEA (Feb 2025).",
-     "en": "Perpres 42/2011 ratifies an Indonesia-Korea cooperation agreement (linked in the METI regulation base; the agreement text was not read). The nuclear roadmap follows IAEA guidance (Feb 2025)."
+     "id": "Perpres 42/2011 mengesahkan persetujuan kerja sama Indonesia dan Korea (dasar kerja sama tertaut di basis regulasi METI; isi persetujuan belum ditinjau). Peta jalan PLTN mengikuti pedoman IAEA (Feb 2025).",
+     "en": "Perpres 42/2011 ratifies an Indonesia-Korea cooperation agreement (linked in the METI regulation base; the agreement text was not reviewed). The nuclear roadmap follows IAEA guidance (Feb 2025)."
     },
     {
      "id": "Pembanding kawasan: KHNP Korea mendanai studi rehabilitasi Bataan (Okt 2024).",
@@ -3643,8 +3643,8 @@
    ],
    "paragraf": [
     {
-     "id": "Sumber: media nasional dan internasional, profil negara World Nuclear Association, dan basis regulasi serta data proyek repo, dibaca 8 Nov 2026. Beberapa halaman menolak baca penuh; angka dari belum diverifikasi diberi catatan.",
-     "en": "Sources: national and international media, World Nuclear Association country profiles, and the repo regulation and project data, read on 8 Nov 2026. Some pages refused full reads; figures from search summaries are noted."
+     "id": "Sumber: media nasional dan internasional, profil negara World Nuclear Association, dan basis regulasi serta data proyek METI, dibaca 8 Nov 2026. Angka yang belum diverifikasi diberi catatan.",
+     "en": "Sources: national and international media, World Nuclear Association country profiles, and METI regulation and project data, read on 8 Nov 2026. Unverified figures are noted."
     },
     {
      "id": "Batas: tidak ada dokumen resmi KEN/RUKN yang dibaca langsung; status Bapeten setelah Agu 2025 tidak ditemukan; angka kapasitas awal berbeda antarpernyataan. EST berarti hitung sendiri; Hipotesis berarti sintesis METI.",
@@ -3661,8 +3661,8 @@
     "brin_bbn"
    ],
    "catatan": {
-    "id": "Hanya satu kasus berhasil Indonesia (reaktor riset) dan satu luar negeri (Barakah) yang bersumber; kasus Korea dan Prancis tidak dibaca.",
-    "en": "Only one Indonesian success (a research reactor) and one foreign success (Barakah) are sourced; Korea and France cases were not read."
+    "id": "Hanya satu kasus berhasil Indonesia (reaktor riset) dan satu luar negeri (Barakah) yang bersumber; kasus Korea dan Prancis belum ditinjau.",
+    "en": "Only one Indonesian success (a research reactor) and one foreign success (Barakah) are sourced; Korea and France cases were not reviewed."
    },
    "butir": [
     {
@@ -4368,8 +4368,8 @@
      "en": "This chapter maps the path of a nuklir project from idea to commercial operation (COD), stage by stage, for these scales: Reaktor riset dan pilot kecil, PLTN komersial. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [

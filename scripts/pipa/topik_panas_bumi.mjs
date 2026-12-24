@@ -742,7 +742,7 @@ export function periksa(n) {
   return m;
 }
 
-function bangun() { return rapikan(tambahJalanModel(perdalam(bangunDasar(), sumber), 'panas-bumi')); }
+function bangun() { return rapikan(tambahJalanModel(perdalam(bangunDasar(), sumber), "panas-bumi")); }
 export const naskah = bangun;
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const n = bangun(); const m = periksa(n);

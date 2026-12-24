@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { aktif, barisRinci } from '../../public/inti/agregat_proyek.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const KELOMPOK = ['regulator', 'pelaksana', 'pengembang', 'pendana', 'pemda', 'masyarakat'];
@@ -43,7 +44,7 @@ export function bangun(src, d) {
 
     const c = g.proyek || {};
     const re = c.nama_re ? new RegExp(c.nama_re, 'i') : null;
-    const pj = d.proyek.filter((p) => (c.program_ids || []).some((i) => (p.program_ids || []).includes(i)) || (c.teknologi || []).includes(p.teknologi) || (re && re.test(p.nama)));
+    const pj = d.proyek.filter((p) => aktif({ status: p.status?.[0]?.nilai })).filter((p) => (c.program_ids || []).some((i) => (p.program_ids || []).includes(i)) || (c.teknologi || []).includes(p.teknologi) || (re && re.test(p.nama)));
     const mw = (p) => { const k = p.kapasitas?.[0]; return k && Number.isFinite(Number(k.nilai)) ? Number(k.nilai) : null; };
     const per_status = {};
     for (const p of pj) { const s = p.status?.[0]?.nilai || 'tidak-diketahui'; per_status[s] = (per_status[s] || 0) + 1; }
@@ -57,6 +58,7 @@ export function bangun(src, d) {
       const o = x.org ? org.get(x.org) : null, p = x.orang ? orang.get(x.orang) : null;
       if (x.org && !o) throw new Error(`${g.kode}: organisasi ${x.org} tak ada`);
       if (x.orang && !p) throw new Error(`${g.kode}: orang ${x.orang} tak ada`);
+      if (p?.status === 'mantan') throw new Error(`${g.kode}: ${p.nama} sudah tidak menjabat`);
       return { kel: x.kel, nama: x.nama, org_id: o?.id ?? null, logo: o?.logo ?? null, peran: T(x.peran), orang_id: p?.id ?? null, orang_nama: p?.nama ?? null, orang_jabatan: p?.jabatan_terkini ?? null };
     });
 
@@ -98,7 +100,7 @@ export function bangun(src, d) {
 function utama() {
   const pub = (n) => baca(`public/data/${n}.json`);
   const hasil = bangun(baca('data/program_analisis.json'), {
-    proyek: pub('proyek').baris, regulasi: pub('regulasi').baris, organisasi: pub('organisasi').baris, orang: pub('orang').baris,
+    proyek: barisRinci(pub('proyek_terpadu'), pub('proyek')), regulasi: pub('regulasi').baris, organisasi: pub('organisasi').baris, orang: pub('orang').baris,
     berita: pub('berita').baris, berita_foto: pub('berita_foto'), siaran: pub('siaran_pers').baris,
   });
   fs.writeFileSync(path.join(ROOT, 'public/data/program_analisis.json'), JSON.stringify(hasil) + '\n');

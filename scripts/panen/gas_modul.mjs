@@ -221,7 +221,7 @@ function bangunMentah() {
 
   return {
     lapis: 'gas', dibangun_pada: T, tanggal: T,
-    keterangan: 'Modul gas jembatan transisi ujung ke ujung. Berkas ini hanya memuat rujukan id ke data yang sudah ada (organisasi, regulasi, isu, energi baru) dan butir baru bersumber; tidak ada pembangkit gas di proyek_terpadu.json atau gem_pembangkit.json sehingga semua butir pembangkit, terminal, pipa, dan harga di sini baru.',
+    keterangan: 'Modul gas jembatan transisi ujung ke ujung. Modul ini merujuk data organisasi, regulasi, isu, dan energi baru, ditambah butir baru bersumber untuk pembangkit gas, terminal, pipa, dan harga.',
     sumber: SUMBER,
     rujukan: { org_ids: [...new Set([...Object.values(ORG)])], regulasi_ids: kebijakan.regulasi_ids, isu_ids: isu.isu_ids, energi_baru_ids: transisi.energi_baru_ids, pendanaan_ids: lng.pendanaan_ids, status_proyek_urut: ['beroperasi', 'konstruksi', 'rencana', 'tender', 'ditetapkan', 'belum', 'tidak-diketahui'] },
     pembangkit, lng, pipa, harga, neraca, transisi, pemain, kebijakan, isu,

@@ -423,7 +423,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
     nanti(() => ambilData("ringkas").then(r => { const h = r?.hitung || {}, mw = dlist(r?.kartu).find(k => k.kode === "kapasitas");
       isi("akProyekN", h.proyek); isi("akMwN", mw?.nilai); isi("akLembagaN", h.organisasi); isi("akTokohN", h.orang); isi("akRegN", h.regulasi); isi("akProgN", h.program); isi("akBeritaN", h.berita);
       ambilData("sistem_data").then(d => isi("akSdN", d ? dlist(Array.isArray(d) ? d : d.sistem).length : null)); ambilData("pendanaan").then(d => isi("akPdN", d ? dlist(Array.isArray(d) ? d : d.pendanaan).length : null));
-      if (!r) [["lembaga", "akLembagaN"], ["tokoh", "akTokohN"]].forEach(([nm, id]) => ambilData(nm).then(d => isi(id, dlist(d).length))); }));
+      if (!r) [["lembaga", "akLembagaN"], ["tokoh", "akTokohN"]].forEach(([nm, id]) => ambilData(nm).then(d => isi(id, d ? dlist(d).length : null))); }));
     const goTil = e => { const t = e.target.closest("[data-go]"); if (!t || (e.type === "keydown" && e.key !== "Enter")) return; if (t.dataset.go[0] === "/") location.assign(t.dataset.go); else if (t.dataset.go === "tokoh") { pilihKelompok("profesional"); tampil("pakar"); } else if (t.dataset.go === "pakar") { pilihKelompok("akademisi"); tampil("pakar"); } else tampil(t.dataset.go); };
     $("akAngka").addEventListener("click", goTil); $("akAngka").addEventListener("keydown", goTil);
     const bdIk = r => { const x = SEKTOR[r]; return x ? [x[1], x[2]] : null };
@@ -493,7 +493,9 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
     const nm = Object.fromEntries(dlist(k.provinsi).map(p => [p.kode, p.nama]));
     return dlist(a && a.wilayah).filter(w => nm[w.kode_prov] && (w.status === "berdiri" || w.status === "segera")).map(w => ({id: "mw_" + w.kode_prov, nama: "METI Wilayah " + nm[w.kode_prov], singkatan: "", alias: [], kategori: "meti-wilayah", skala: "provinsi", prov: w.kode_prov, kab: "", lat: null, lon: null, presisi: "", lokasi_sumber: "", alamat: w.sekretariat || "", web: location.origin + "/meti-wilayah/" + w.kode_prov, logo: "", sektor: [], bidang: [], meti: "pengurus", didirikan: null, induk: "", diperiksa: w.status_per || "", telepon: w.kontak_telp ? [w.kontak_telp] : [], email: w.kontak_surel ? [w.kontak_surel] : [], ringkasan: "", sumber: [], anggota_meti: null, pengurus_foto: [], pengurus_ormawa: [], _org: {}}));
   } catch (e) { return []; } };
-  const ADAPTER = {lembaga: ["organisasi", async p => [...dlist(p.baris).map(adaptOrg), ...await orgWilayahMeti()]], tokoh: ["orang", p => dlist(p.baris).map(adaptOrang)], proyek: ["proyek", p => dlist(p.baris)], regulasi: ["regulasi", p => ({baris: dlist(p.baris), posisi_topik: dlist(p.posisi_topik)})], ringkas: ["ringkas", p => p]};
+  const ADAPTER = {lembaga: ["organisasi", async p => [...dlist(p.baris).map(adaptOrg), ...await orgWilayahMeti()]], tokoh: ["orang", async p => { /* orang tanpa bidang tercatat disaring menurut bidang lembaganya */
+      const L = new Map(dlist((await potretBaru("organisasi"))?.baris).map(o => [o.id, kodeSektor(o.kepakaran)]));
+      return dlist(p.baris).map(adaptOrang).map(o => o.sektor?.length ? o : {...o, sektor: L.get(o.lembaga_id) || []}); }], proyek: ["proyek", p => dlist(p.baris)], regulasi: ["regulasi", p => ({baris: dlist(p.baris), posisi_topik: dlist(p.posisi_topik)})], ringkas: ["ringkas", p => p]};
   const ambilData = n => ADAPTER[n] ? DATA[n] ||= potretBaru(ADAPTER[n][0]).then(p => p && (p.baris || n === "ringkas") ? ADAPTER[n][1](p) : (n === "proyek" || n === "regulasi" || n === "ringkas" ? null : ambilLama0(n))).then(x => { if (x == null) delete DATA[n]; return x; }) : ambilLama(n);
   const urlOk = u => typeof u === "string" && /^(https?:\/\/|\/api\/gambar\/(logo|foto)\/|\/api\/profil\/[\w-]+\/foto\?v=\d+$|\/img\/(logo|orang|pengurus|pakar|kampus|inovasi|bendera)\/)/i.test(u.trim()) ? u.trim() : "";
   const urlDoi = d => d ? urlOk(/^https?:\/\//i.test(d) ? d : "https://doi.org/" + String(d).replace(/^doi:\s*/i, "")) : "";
@@ -691,7 +693,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
   Object.defineProperty(KAT, "inovasi", {value: KAT["think-tank"]}); Object.defineProperty(KAT, "riset", {value: KAT["perguruan-tinggi"]});   // alias ikon, tidak ikut daftar kategori
   const BIDANG = ["tanggap darurat", "SAR", "logistik", "kesehatan", "psikososial", "air dan sanitasi", "hunian", "pangan", "pendidikan", "perlindungan", "rehab-rekon", "PRB dan kesiapsiagaan", "pendanaan", "komunikasi", "data dan pemetaan", "riset"];
   const SKALA_L = {nasional: "Nasional", provinsi: "Provinsi", "kab/kota": "Kabupaten dan kota", internasional: "Internasional", regional: "Regional"};
-  const KURS_USD = 18150, KURS_TGL = "30 Oktober 2026";   // kurs pasar open.er-api.com pada tanggal itu, tertulis di layar; perbarui bersama data bulanan
+  const KURS_USD = 18429, KURS_TGL = "24 Desember 2026";   // salinan public/inti/kurs.js (skrip ini bukan modul); dijaga tests/kurs-satu-sumber.test.mjs
   const nrm = s => String(s ?? "").toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
   const skalaKey = s => { s = String(s || "").toLowerCase().trim(); return /kab|kota/.test(s) ? "kab/kota" : s; };
   const norm62 = t => { const d = String(t).replace(/\D/g, ""); return d.startsWith("0") ? "62" + d.slice(1) : d; };
@@ -841,8 +843,8 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
   const cip = u => { const h = hostDari2(urlOk(u) || ""); return h ? `<a class="ak-cip" href="${esc(urlOk(u))}" ${LUAR}>${esc(h)}</a>` : ""; };
   const barisB = (label, nilai, u, catatan) => nilai ? `<div class="ak-bl2"><span class="ak-bk">${esc(label)}</span><div class="ak-bn"><span>${nilai}${u ? " " + cip(u) : ""}</span>${catatan ? `<small>${esc(catatan)}</small>` : ""}</div></div>` : "";
   /* "Peran kini" hanya bila jabatannya masih berjalan; jabatan bertahun selesai atau berkata mantan/pernah = "Pernah menjabat" */
-  const labelPeran = p => { const t = String(p || ""), th = [...t.matchAll(/(\d{4})\s*[-–]\s*(\d{4})/g)].map(m => +m[2]), kini = new Date().getFullYear();
-    const lampau = /^(mantan|eks|pernah)\b/i.test(t.trim()) || (th.length && Math.max(...th) < kini && !/\bsejak\b/i.test(t));
+  const labelPeran = (p, status) => { const t = String(p || ""), th = [...t.matchAll(/(\d{4})\s*[-–]\s*(\d{4})/g)].map(m => +m[2]), kini = new Date().getFullYear();
+    const lampau = status === "mantan" || /^(mantan|eks|pernah)\b/i.test(t.trim()) || (th.length && Math.max(...th) < kini && !/\bsejak\b/i.test(t));
     return lampau ? "Pernah menjabat" : "Peran"; };
   const bagB = (judul, isi) => isi ? `<section class="ak-bg"><h3><i class="ak-kotak"></i>${esc(judul)}</h3>${isi}</section>` : "";
   const BUKTI = {resmi: "RESMI", iati: "IATI", berita: "BERITA", "pihak-ketiga": "PIHAK KETIGA"};

@@ -9,7 +9,7 @@ import { muatData, sumberLipat, pil, num, saatBahasa } from "/analisis.js";
 import { barisRinci } from "/inti/agregat_proyek.js";
 
 const $ = (id) => document.getElementById(id);
-const NAMA = ["proyek", "program", "regulasi", "berita", "wilayah", "asean", "rantai_plts", "kalender", "karbon", "keuangan", "proyek_terpadu", "angka_kunci"];
+const NAMA = ["proyek", "program", "regulasi", "berita", "wilayah", "asean", "rantai_plts", "kalender", "karbon", "keuangan", "proyek_terpadu", "angka_kunci", "surya_modul"];
 const D = {};
 let fTek = "", fProv = "", urut = "penting", tinjau = null;
 const HARI = 86400000;
@@ -56,7 +56,7 @@ function cPipeline() {
 function cTerlambat() {
   const ada_ = proyek().filter((p) => belumJalan(p) && cod(p) != null);
   if (!ada_.length) return null;
-  const lewat = ada_.filter((p) => cod(p) < tahunIni()), mw = jumlah(lewat.map((p) => MW(p) ?? 0));
+  const lewat = ada_.filter((p) => p.lewat > 0), mw = jumlah(lewat.map((p) => MW(p) ?? 0));
   const per = new Map();
   lewat.forEach((p) => per.set(p.teknologi, (per.get(p.teknologi) ?? 0) + 1));
   const baris = [...per].filter(([k]) => namaTek(k)).sort((a, b) => b[1] - a[1]).slice(0, 6).map(([k, n]) => ({ label: namaTek(k).slice(0, 10), v: n, tip: `${namaTek(k)}: ${num(n)}` }));
@@ -91,8 +91,9 @@ function cCelah() {
 
 function cPlts() {
   const r = D.rantai_plts?.ringkas, pr = D.rantai_plts?.program;
-  if (!r || !pr?.target_gwp) return null;
-  const butuh = pr.target_gwp / 10, lokal = r.lokal_mwp / 1000, persen = (lokal / butuh) * 100;
+  const sm = D.surya_modul?.program, tahun = sm?.target?.tahun_selesai - Number(sm?.peluncuran?.tanggal?.slice(0, 4));
+  if (!r || !pr?.target_gwp || !(tahun > 0)) return null;
+  const butuh = pr.target_gwp / tahun, lokal = r.lokal_mwp / 1000, persen = (lokal / butuh) * 100;
   return {
     id: "plts", topik: "rantai", bobot: 85, est: true, hip: true,
     judul: t("ins.plt.j", { persen: num(persen, 0), butuh: num(butuh, 1), lokal: num(lokal, 1) }),
@@ -103,7 +104,7 @@ function cPlts() {
       { label: t("ins.plt.lokal"), v: lokal, teks: num(lokal, 1) + " GWp", sorot: true },
     ], { label: t("ins.plt.chart") }),
     sumber: [S({ sumber: D.rantai_plts.sumber.judul, tanggal: D.rantai_plts.sumber.tanggal }), S({ sumber: pr.sumber, tanggal: pr.tanggal_sumber })],
-    cara: t("ins.plt.cara", { target: pr.target_gwp }), penting: t("ins.plt.penting"), tgl: D.rantai_plts.dibangun_pada,
+    cara: t("ins.plt.cara", { target: pr.target_gwp, tahun }), penting: t("ins.plt.penting"), tgl: D.rantai_plts.dibangun_pada,
   };
 }
 
@@ -363,7 +364,7 @@ function judulSorot(c) {
   return i < 0 ? j : j.slice(0, i) + `<span class="jm-hl">${kunci}</span>` + j.slice(i + kunci.length);
 }
 
-/* Bentuk kartu mengikuti "exhibit" Posko Karhutla: kepala (eyebrow, judul, sub tebal, satuan), badan grafik, kaki (catatan, sumber). */
+/* Bentuk kartu "exhibit": kepala (eyebrow, judul, sub tebal, satuan), badan grafik, kaki (catatan, sumber). */
 function isiKartu(c) {
   const grafik = c.chart(), metrik = (grafik.match(/aria-label="([^"]*)"/) ?? [])[1] ?? "";
   return `<header class="jm-ex-hd"><button type="button" class="jm-ins-bagi" aria-haspopup="menu" aria-expanded="false" aria-label="${esc(t("ins.bagi"))}" title="${esc(t("ins.bagi"))}">${IKON_BAGI}</button>

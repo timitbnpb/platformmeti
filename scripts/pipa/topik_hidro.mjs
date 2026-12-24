@@ -2,6 +2,7 @@
 // Menyusun public/data/topik/hidro.json dari data repo (dihitung, bukan diketik) + sumber publik bertanggal.
 // Pakai: node scripts/pipa/topik_hidro.mjs [--selftest]
 // Aturan: tiap klaim bersumber (kunci peta sumber); analisis sendiri berlabel "Analisis METI (Hipotesis)"; bab tanpa data dikosongkan; kasus yang menyebut pihak wajib hak jawab.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import { bersih as rapikan } from './topik_bersih.mjs';
 import path from 'node:path';
@@ -38,20 +39,20 @@ const KOL_PROV = [{ k: 'prov', l: T('Provinsi', 'Province') }, { k: 'n', l: T('J
 const tren = (tak) => baca('public/data/kapasitas_tren.json').baris.filter((r) => r.taksonomi === tak).sort((a, b) => a.tahun - b.tahun);
 const lcoeSeri = (tek) => baca('public/data/biaya_listrik.json').lcoe.filter((x) => x.negara === 'Dunia' && x.teknologi === tek).sort((a, b) => a.tahun - b.tahun);
 const aseanTab = (kunci) => baca('public/data/asean_energi.json').baris.map((r) => ({ n: r.nama, v: r.bauran_listrik_persen[kunci]?.nilai ?? null, ebt: r.bauran_listrik_persen.ebt_total?.nilai ?? null, ci: r.intensitas_karbon_gco2_kwh?.nilai ?? null })).sort((a, b) => (b.v ?? -1) - (a.v ?? -1));
-const KOL_ASEAN = (lab, labEn) => [{ k: 'n', l: T('Negara', 'Country') }, { k: 'v', l: T(lab, labEn), num: true, d: 2 }, { k: 'ebt', l: T('Total EBT (persen)', 'Total renewables (percent)'), num: true, d: 1 }, { k: 'ci', l: T('Intensitas karbon (gCO2 per kWh)', 'Carbon intensity (gCO2 per kWh)'), num: true, d: 0 }];
+const KOL_ASEAN = (lab, labEn) => [{ k: 'n', l: T('Negara', 'Country') }, { k: 'v', l: T(lab, labEn), num: true, d: 2 }, { k: 'ebt', l: T('Total energi terbarukan (persen)', 'Total renewables (percent)'), num: true, d: 1 }, { k: 'ci', l: T('Intensitas karbon (gCO2 per kWh)', 'Carbon intensity (gCO2 per kWh)'), num: true, d: 0 }];
 const SUM_REPO = {
   ed: { judul: 'Ringkasan editorial METI (penjelasan umum; bukan kutipan pasal)', penerbit: 'METI', tanggal: TGL, tahun: 2026, bukti: 'editorial' },
   kap: S('IRENA, kapasitas terpasang dan pembangkitan Indonesia (data tren kapasitas METI)', 'IRENA', 'https://www.irena.org/Data', TGL, 'resmi', 'IRENA data terbuka'),
   owid: S('Our World in Data energy-data, memuat Ember Yearly Electricity Data', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
   lcoe: S('IRENA LCOE global via Our World in Data', 'IRENA via Our World in Data', 'https://ourworldindata.org/grapher/levelized-cost-of-energy', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
-  proyek: S('Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)', 'METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-07', 'via-pihak-ketiga'),
+  proyek: S('Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)', 'METI', ASAL, '2026-11-07', 'via-pihak-ketiga'),
   ruptl: S('RUPTL PT PLN (Persero) 2025-2034, lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025 (data RUPTL METI)', 'PLN, ESDM', 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf', '2025-05-26', 'resmi'),
   regul: S('Basis regulasi METI (naskah BPK JDIH)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
   pendanaan: S('Basis pendanaan METI (skema dan proyek pendana)', 'METI, ADB, World Bank, AIIB dan lain-lain', 'https://www.adb.org/projects', TGL, 'via-pihak-ketiga'),
   perpres112: S('Perpres 112/2022 tentang Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik', 'BPK JDIH', 'https://peraturan.bpk.go.id/Details/225308', '2022-09-13', 'resmi'),
   ruuebet: S('Pelacak RUU EBET di arsip METI (situs DPR melarang perayap sehingga tahap bukan dari DPR)', 'METI, Liputan6', 'https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan', '2026-09-08', 'media'),
   dak: S('Kemenkeu DJPK, Bidang Infrastruktur Energi Terbarukan (DAK-IET)', 'Kemenkeu DJPK', 'https://djpk.kemenkeu.go.id/wp-content/uploads/2024/04/Bidang-Infrastruktur-Energi-Terbarukan-IET.pdf', '2024-04-01', 'resmi'),
-  jetp: S('Platform JETP Indonesia dan CIPP', 'JETP Secretariat, METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-07', 'via-pihak-ketiga'),
+  jetp: S('Platform JETP Indonesia dan CIPP', 'JETP Secretariat, METI', ASAL, '2026-11-07', 'via-pihak-ketiga'),
 };
 export const SUMBER = {
   ...SUM_REPO,
@@ -217,7 +218,7 @@ function susunDasar() {
   const l = as.find((x) => x.n === 'Indonesia');
   bab['22'] = { tipe: 'teks', sumber: sm('owid', 'kap'), paragraf: P(
     [`Porsi hidro Indonesia ${idn.bauran_listrik_persen.hidro.nilai} persen berada di tengah-bawah ASEAN: jauh di bawah Laos (76,47), Myanmar (46,06), Vietnam (33,02), Kamboja (29,90), dan Malaysia (17,52), tetapi di atas Thailand (4,05).`, `Indonesia's hydro share of ${idn.bauran_listrik_persen.hidro.nilai} percent is mid-to-low in ASEAN: far below Laos (76.47), Myanmar (46.06), Vietnam (33.02), Cambodia (29.90) and Malaysia (17.52), but above Thailand (4.05).`],
-    [`Rank dalam tabel: ${as.indexOf(l) + 1} dari ${as.length}. Total EBT Indonesia ${idn.bauran_listrik_persen.ebt_total.nilai} persen.`, `Rank in the table: ${as.indexOf(l) + 1} of ${as.length}. Indonesia's total renewable share is ${idn.bauran_listrik_persen.ebt_total.nilai} percent.`],
+    [`Rank dalam tabel: ${as.indexOf(l) + 1} dari ${as.length}. Total energi terbarukan Indonesia ${idn.bauran_listrik_persen.ebt_total.nilai} persen.`, `Rank in the table: ${as.indexOf(l) + 1} of ${as.length}. Indonesia's total renewable share is ${idn.bauran_listrik_persen.ebt_total.nilai} percent.`],
   ) };
   bab['23'] = { tipe: 'teks', sumber: sm('aiib', 'enerdata', 'btcgs', 'jetp'), paragraf: P(
     ['Kerja sama internasional hidro Indonesia paling jelas pada pembiayaan: Upper Cisokan memakai pinjaman AIIB dan Bank Dunia (satu laporan menyebut pinjaman Kemenkeu USD 380 juta untuk PLN), sedangkan Batang Toru memakai kredit sindikasi bank Tiongkok dipimpin Eximbank (USD 1,251 miliar, perjanjian Maret 2023).', 'International cooperation in Indonesian hydro is clearest in financing: Upper Cisokan uses AIIB and World Bank loans (one report cites a USD 380 million Finance Ministry loan to PLN), while Batang Toru uses a Chinese syndicated loan led by Eximbank (USD 1.251 billion, agreement March 2023).'],

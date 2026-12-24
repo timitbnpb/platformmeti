@@ -77,7 +77,7 @@ export function muatKab() {
 export function bangun({ kab, tak }, gsa, tif, tgl) {
   const baris = kab.map((k) => {
     const s = gsa[k.kode] ? urai(gsa[k.kode]) : null; const w = tif ? angin100(tif, k.lng, k.lat) : null;
-    return { kode: k.kode, nama: k.nama, jenis: k.jenis, kode_provinsi: k.kode_provinsi, provinsi: k.provinsi, titik: { lat: k.lat, lng: k.lng, keterangan: 'pusat kabupaten/kota (pusat-wilayah.json), BUKAN rata-rata luas' },
+    return { kode: k.kode, nama: k.nama, jenis: k.jenis, kode_provinsi: k.kode_provinsi, provinsi: k.provinsi, titik: { lat: k.lat, lng: k.lng, keterangan: 'titik pusat kabupaten/kota, bukan rata-rata luas' },
       surya: s ? { ...s, sumber_id: 'global-solar-atlas', url: `https://globalsolaratlas.info/map?c=${k.lat},${k.lng},10&s=${k.lat},${k.lng}`, tingkat_bukti: 'via-pihak-ketiga' } : null,
       angin: w ? { kecepatan_100m_ms: w.ms, maks_jendela_ms: w.maks, piksel_sahih: w.piksel, jendela: '5x5 piksel (~1,4 km)', sumber_id: 'global-wind-atlas', tingkat_bukti: 'via-pihak-ketiga' } : null };
   });
@@ -86,7 +86,7 @@ export function bangun({ kab, tak }, gsa, tif, tgl) {
     meta: { diperbarui: tgl, surya_terisi: baris.filter((b) => b.surya).length, angin_terisi: baris.filter((b) => b.angin).length, tanpa_pusat: tak,
       ukuran: 'satu titik per kabupaten/kota (pusat wilayah); angin = rata-rata jendela 5x5 piksel ~278 m. Indikasi relatif, bukan rata-rata luas dan bukan studi kelayakan.',
       kunci_tautan: ['kode (BPS kabupaten/kota, 4 digit) = radar_kabupaten.json baris.kode', 'kode_provinsi = wilayah.json baris.kode'],
-      celah: ['Poligon kabupaten BPS tidak ada di repo: statistik zonal (rata-rata luas) tidak dihitung; titik pusat dapat jatuh di laut atau di dataran berbeda dari lokasi PLTS/PLTB nyata.', 'Pusat kabupaten yang tak cocok dengan kode BPS dikeluarkan (lihat tanpa_pusat).'] },
+      celah: ['Batas wilayah kabupaten belum tersedia: statistik zonal (rata-rata luas) tidak dihitung; titik pusat dapat jatuh di laut atau di dataran berbeda dari lokasi PLTS/PLTB nyata.', 'Pusat kabupaten yang tak cocok dengan kode BPS dikeluarkan.'] },
     sumber: [
       { id: 'global-solar-atlas', judul: 'Global Solar Atlas 2.0, data jangka panjang (api.globalsolaratlas.info/data/lta), versi data 1.7, model Solargis 2.2.68', penerbit: 'World Bank Group / ESMAP, data Solargis', tahun: 2026, url: 'https://globalsolaratlas.info/', lisensi: 'CC BY 4.0', tanggal: tgl },
       { id: 'global-wind-atlas', judul: 'Global Wind Atlas v4, kecepatan angin rata-rata 100 m, GeoTIFF negara IDN (unduhan resmi globalwindatlas.info/api/gis/country/IDN/wind-speed/100)', penerbit: 'Technical University of Denmark (DTU) / World Bank Group', tahun: 2025, url: 'https://globalwindatlas.info/en/download/gis-files', lisensi: 'CC BY 4.0', tanggal: tgl }],

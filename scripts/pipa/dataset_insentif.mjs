@@ -30,10 +30,10 @@ export function bangun(regIds = null) {
   }));
 }
 export const CELAH = [
-  'PP 78/2019 (tax allowance) dan PMK 11/PMK.010/2020: tidak ditemukan di JDIH BPK dan belum ada sumber terbuka lain yang dibaca; tidak dimasukkan, tidak ditebak. JDIH Kemenkeu/BKPM tidak dipanen pada putaran ini.',
+  'PP 78/2019 (tax allowance) dan PMK 11/PMK.010/2020: tidak ditemukan di JDIH BPK, sehingga belum dimasukkan. Sumber resmi lainnya adalah JDIH Kemenkeu dan BKPM.',
   'Insentif PPN tidak dipungut untuk pembangkit EBT (selain panas bumi di PP 49/2022), insentif khusus panas bumi terbaru (pasca PMK 177/2007), dan harga patokan panas bumi terbaru belum teridentifikasi dengan nomor pasti.',
-  'berlaku_sampai bernilai null: tidak ada batas akhir yang dibaca dari teks; kolom status_berlaku dari JDIH BPK dan tidak menjamin tidak ada aturan pengganti.',
-  'basis_syarat "judul" berarti syarat belum dibaca dari teks (PDF pindai tanpa OCR atau tidak diunduh); baca teks sebelum dikutip.',
+  'Tanggal akhir berlaku kosong: tidak ada batas akhir yang dibaca dari teks; status berlaku dari JDIH BPK dan tidak menjamin tidak ada aturan pengganti.',
+  'Dasar syarat "judul" berarti syarat belum dibaca dari teks peraturan; baca teks sebelum dikutip.',
   'Hanya PMK 66/2015 dan PP 49/2022 yang syaratnya dibaca dari PDF; nilai persentase tax holiday tidak dicantumkan karena belum terbaca.',
 ];
 if (process.argv[1] === fileURLToPath(import.meta.url)) {

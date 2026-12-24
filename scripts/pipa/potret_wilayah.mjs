@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
-import { barisRinci } from '../../public/inti/agregat_proyek.js';
+import { aktif, barisRinci, terbarukan } from '../../public/inti/agregat_proyek.js';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -57,11 +57,18 @@ export function koreksiKandidat(kandidat, ruedBaris) {
 export function proyekProvinsi(proyek, org) {
   const per = new Map(); let tanpa = 0;
   for (const x of proyek) {
+    if (!aktif({ status: x.status?.[0]?.nilai })) continue;   // E-37: ditunda dan dibatalkan tidak masuk jumlah
     const k = namaProv(x.lokasi?.provinsi);
     if (!k) { tanpa++; continue; }
     (per.get(k) || per.set(k, []).get(k)).push({ id: x.id, nama: x.nama, teknologi: x.teknologi, mw: x.kapasitas?.[0]?.nilai ?? null, satuan: x.kapasitas?.[0]?.satuan ?? null, status: x.status?.[0]?.nilai ?? null, program: x.program_ids || [], nama_lain: (x.nama_lain || []).filter((n) => /^PLT[A-Za-z]*\s/.test(n)).slice(0, 3), peng: pengembang(x), lat: x.lokasi?.lat != null ? +x.lokasi.lat.toFixed(4) : null, lng: x.lokasi?.lng != null ? +x.lokasi.lng.toFixed(4) : null, presisi: x.lokasi?.presisi || null, ...(x.profil ? {} : { profil: false }) });
   }
   return { per, tanpa };
+}
+
+/** E-37: MW utama hanya energi terbarukan; penyimpanan dan nuklir ditulis terpisah. ps = hasil proyekProvinsi (sudah aktif). */
+export function mwProyek(ps) {
+  const jml = (f) => Math.round(ps.filter(f).reduce((s, x) => s + (x.mw || 0), 0) * 10) / 10;
+  return { mw_proyek: jml((x) => terbarukan({ tek: x.teknologi })), mw_penyimpanan: jml((x) => x.teknologi === 'penyimpanan'), mw_nuklir: jml((x) => x.teknologi === 'nuklir') };
 }
 
 export function bangunWilayah() {
@@ -90,7 +97,7 @@ export function bangunWilayah() {
       potensi_panas_bumi: sm(p.potensi?.['panas-bumi']),
       potensi_lain: Object.fromEntries(Object.entries(p.potensi || {}).filter(([k, v]) => k !== 'panas-bumi' && nilai(v) == null).map(([k, v]) => [k, kosong(v)])),
       rued: r.perda ? { perda: r.perda, url: r.url_sumber, target_ebt_persen: r.target_ebt_persen ?? null, kandidat: koreksiKandidat(r.kandidat, ruedPub.find((x) => x.kode === String(p.kode) && x.perda === r.perda)).map((k) => ({ tahun: k.tahun, persen: k.persen })), tanggal: r.tanggal_periksa, catatan_kosong: r.target_ebt_persen == null ? r.ekstraksi || null : null } : { ...kosong(r), perda: null },
-      jumlah_proyek: ps.length, proyek: ps,
+      jumlah_proyek: ps.length, ...mwProyek(ps), proyek: ps,
       perda: (pPerda.get(p.nama) || []).map((x) => ({ id: x.id, nomor: x.nomor, tahun: x.tahun, judul: x.judul, status: x.status, url: x.url_sumber })),
       organisasi: os.map((o) => ({ id: o.id, nama: o.nama, kategori: o.kategori?.label || null, kode: o.kategori?.kode || null, kota: o.lokasi?.kota || null, logo: o.logo || null })),
       pakar: pk,
@@ -154,7 +161,7 @@ export function bangunAsean() {
   return {
     lapis: 'publik', dibangun_pada: TANGGAL, jumlah: baris.length,
     sumber: {
-      bauran: { sumber: s.ember_via_owid.sumber, url: s.ember_via_owid.sumber_url, lisensi: s.ember_via_owid.lisensi, tanggal: s.ember_via_owid.tanggal_periksa, keterangan: 'renewables_share_elec, persen dari pembangkitan listrik' },
+      bauran: { sumber: s.ember_via_owid.sumber, url: s.ember_via_owid.sumber_url, lisensi: s.ember_via_owid.lisensi, tanggal: s.ember_via_owid.tanggal_periksa, keterangan: 'Porsi energi terbarukan, persen dari pembangkitan listrik' },
       kapasitas: { sumber: s.irena.sumber, url: s.irena.sumber_url, lisensi: s.irena.lisensi, tanggal: s.irena.tanggal_periksa, keterangan: 'Total Renewable, MW' },
       akses: { sumber: s.world_bank.sumber, url: s.world_bank.sumber_url, lisensi: s.world_bank.lisensi, tanggal: s.world_bank.tanggal_periksa, keterangan: 'EG.ELC.ACCS.ZS, persen penduduk' },
     },

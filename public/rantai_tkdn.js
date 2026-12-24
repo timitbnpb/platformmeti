@@ -48,9 +48,9 @@ const KERANGKA = `
   <header class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey"><svg class="jm-ik" width="14" height="14" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-proyek"/></svg><span data-i18n="an.ey.keb">Kebutuhan</span></span><h2 class="jm-ex-j" id="temuan-keb"></h2><p class="jm-ex-sub" id="h-keb" data-i18n="rt.kebutuhan">Kebutuhan program dan kapasitas pabrikan per tahun</p></div><div class="jm-ex-aksi" id="aksi-keb"><!-- aksiHtml({csv,png,pdf,bagi}) --></div></header>
   <div class="jm-ex-bd">
   <div class="jm-tab" role="tablist" aria-label="Horizon" data-i18n-attr="aria-label:rt.horizon">
-      <button type="button" role="tab" data-h="5" aria-selected="false"><svg class="jm-ik" width="18" height="18" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-tahun"/></svg><span data-i18n="rt.h5">5 tahun</span></button>
+      <button type="button" role="tab" data-h="3" aria-selected="true"><svg class="jm-ik" width="18" height="18" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-tahun"/></svg><span data-i18n="rt.h4">3 tahun, target 2029</span></button>
       <button type="button" role="tab" data-h="8" aria-selected="false"><svg class="jm-ik" width="18" height="18" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-tahun"/></svg><span data-i18n="rt.h8">8 tahun</span></button>
-      <button type="button" role="tab" data-h="10" aria-selected="true"><svg class="jm-ik" width="18" height="18" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-tahun"/></svg><span data-i18n="rt.h10">10 tahun</span></button>
+      <button type="button" role="tab" data-h="10" aria-selected="false"><svg class="jm-ik" width="18" height="18" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-tahun"/></svg><span data-i18n="rt.h10">10 tahun</span></button>
     </div>
 
   <div id="grafik-keb"></div>

@@ -8,13 +8,14 @@
 //   node panen_lanjutan.mjs --semua          jalankan semua tahap yang terdaftar
 // Aturan (AGENTS.md section 9, pipa.md): UA jujur, jeda >= 2 dtk, robots dicek, tanpa login/formulir/CAPTCHA,
 // baris tanpa sumber ditolak, hanya jabatan publik. Keluaran di data-panen/ (di luar repo).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DP = path.join(ROOT, 'data-panen');

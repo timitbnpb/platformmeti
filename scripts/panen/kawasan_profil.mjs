@@ -156,7 +156,7 @@ export function rakit() {
         'Kebutuhan listrik ditulis dalam satuan sumber: MVA (daya sambung PLN) dan MW (pembangkit captive) tidak dijumlahkan.',
         'Daftar kawasan industri nasional (SIINas Kemenperin) tidak terjangkau 8 Nov 2026: kawasan industri berasal dari direktori anggota HKI, bukan seluruh kawasan.',
         'Status operasi tiap KEK tidak tersedia di kek.go.id; tertulis ditetapkan menurut peraturan pemerintah.',
-        'Kebutuhan KEK dalam MW (kebutuhan_mw_kek) berasal dari tabel Sekretariat Dewan Nasional KEK Februari 2020: proyeksi sampai tahun tertentu, bukan beban terukur, dan sudah 6 tahun; 9 KEK (sebagian besar pariwisata) tidak ada di tabel itu dan belum diriset.',
+        'Kebutuhan KEK dalam MW berasal dari tabel Sekretariat Dewan Nasional KEK Februari 2020: proyeksi sampai tahun tertentu, bukan beban terukur, dan sudah 6 tahun; 9 KEK (sebagian besar pariwisata) tidak ada di tabel itu dan belum diriset.',
         'Jumlah tenant dan daya sambung kawasan industri dari lembar JETRO April 2026 dilaporkan pengembang dan tidak diaudit; Cikarang Listrindo melaporkan aset per perusahaan, bukan per kawasan.',
         'Rencana EBT dari media adalah niat atau nota kesepahaman; bukan bukti konstruksi atau PPA.',
       ],

@@ -1,4 +1,4 @@
-/* Modul grafik bersama (SVG tanpa pustaka), dipakai /insight, beranda, dan /berita. Gaya diport dari Posko Karhutla (kolom dengan puncak dan
+/* Modul grafik bersama (SVG tanpa pustaka), dipakai /insight, beranda, dan /berita. Gaya: (kolom dengan puncak dan
    garis rata-rata putus-putus, batang berlabel ujung, garis dengan label langsung) dan dirapikan ala konsultan: satu warna sorot (token METI), abu untuk konteks,
    tanpa legenda, tanpa kotak sumbu. Gaya ada di /grafik.css. Semua fungsi mengembalikan string; judul <title> jadi tooltip dan teks alternatif.
    SVG digambar ulang selebar wadah nyata (<jm-grafik>), jadi viewBox = piksel layar dan teks tidak pernah mengecil di bawah 12px. */
@@ -90,7 +90,7 @@ function gambar_dumbbell(W, rows, { kepA = "", kepB = "", d = 0, label = "" } = 
   let g = `<circle class="jm-gf-da" cx="${L}" cy="10" r="5"/><text class="jm-gf-t2" x="${L + 10}" y="14" font-size="${fs}">${esc(kepA)}</text><circle class="jm-gf-db" cx="${L + 20 + kepA.length * fs * 0.6 + 14}" cy="10" r="5"/><text class="jm-gf-t2" x="${L + 30 + kepA.length * fs * 0.6 + 14}" y="14" font-size="${fs}">${esc(kepB)}</text>`;
   rows.forEach((r, i) => {
     const y = T + i * rh + rh / 2, on = i === s, xa = X(r.a), xb = X(r.b), kiriA = r.a <= r.b;
-    g += `<text class="jm-gf-t1${on ? " jm-gf-tb" : ""}" x="${L - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="${fs}">${esc(potong(r.label, M ? 17 : 22))}<title>${esc(r.label)}</title></text>`;
+    g += `<text class="jm-gf-t1${on ? " jm-gf-tb" : ""}" x="${L - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="${fs}">${esc(potong(r.label, Math.floor((L - 8) / (fs * 0.56))))}<title>${esc(r.label)}</title></text>`;
     g += `<line class="jm-gf-hub${on ? " jm-gf-sorot-g" : ""}" x1="${xa.toFixed(1)}" x2="${xb.toFixed(1)}" y1="${y}" y2="${y}"/>`;
     g += `<circle class="jm-gf-da" cx="${xa.toFixed(1)}" cy="${y}" r="5"><title>${esc(kepA)}: ${esc(r.tekA ?? fmt(r.a, d))}</title></circle><circle class="jm-gf-db${on ? "" : " jm-gf-db-lemah"}" cx="${xb.toFixed(1)}" cy="${y}" r="5.5"><title>${esc(kepB)}: ${esc(r.tekB ?? fmt(r.b, d))}</title></circle>`;
     g += `<text class="jm-gf-t2" x="${(xa + (kiriA ? -9 : 9)).toFixed(1)}" y="${y + 4}" text-anchor="${kiriA ? "end" : "start"}" font-size="${fs - 1}">${esc(r.tekA ?? fmt(r.a, d))}</text><text class="jm-gf-t1${on ? " jm-gf-tb" : ""}" x="${(xb + (kiriA ? 9 : -9)).toFixed(1)}" y="${y + 4}" text-anchor="${kiriA ? "start" : "end"}" font-size="${fs - 1}">${esc(r.tekB ?? fmt(r.b, d))}</text>`;

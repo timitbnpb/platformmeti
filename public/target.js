@@ -11,7 +11,7 @@ import { nt, pilSt, des } from "/target_format.js";
 
 const $ = (id) => document.getElementById(id);
 const D = {};
-const ST = { kat: "semua" };
+const ST = { kat: "bauran" };
 const L = (o) => (o && (o[bahasaData()] ?? o.id)) ?? "";
 const KAT = ["bauran", "kapasitas", "emisi", "bahan-bakar", "kendaraan"];
 const IK_KAT = { semua: "bendera", bauran: "grafik", kapasitas: "tek-surya", emisi: "pabrik", "bahan-bakar": "tek-bio", kendaraan: "petir", daerah: "wilayah" };
@@ -117,7 +117,7 @@ function kartu(d) {
   <button type="button" class="tg-buka" data-buka-b="${esc(d.id)}">${ikon("grafik", 16)}<span>${esc(t("tg2.lihat"))}</span></button></article>`;
 }
 function isiKisi() {
-  const a = D.o.target.filter((x) => ST.kat === "semua" || x.kat === ST.kat);
+  const a = D.o.target.filter((x) => x.kat === ST.kat);
   $("tgKisi").innerHTML = a.map(kartu).join("");
   $("tgHit").textContent = t("tg2.hitung", { n: a.length });
 }
@@ -168,7 +168,7 @@ function tabelRued() {
 }
 
 /* ---------- halaman ---------- */
-const seg = () => `<div class="jm-tab" role="tablist" aria-label="${esc(t("tg2.saring"))}" data-seg="kat">${["semua", ...KAT, "daerah"].map((v) => `<button type="button" role="tab" data-v="${v}" aria-selected="${v === ST.kat}">${ikon(IK_KAT[v], 18)}<span>${esc(t("tg2.kat." + v))}</span></button>`).join("")}</div>`;
+const seg = () => `<div class="jm-tab" role="tablist" aria-label="${esc(t("tg2.saring"))}" data-seg="kat">${[...KAT, "daerah"].map((v) => `<button type="button" role="tab" data-v="${v}" aria-selected="${v === ST.kat}">${ikon(IK_KAT[v], 18)}<span>${esc(t("tg2.kat." + v))}</span></button>`).join("")}</div>`;
 function tampil() {
   const o = D.o, a = o.target, baik = a.filter((x) => BAIK.has(x.status)).length, lag = a.filter((x) => x.status === "tertinggal" || x.status === "jauh-tertinggal").length;
   $("tgJawab").textContent = t("tg2.lead");
@@ -190,7 +190,7 @@ function tampil() {
   aturTampil();
 }
 function aturTampil() {
-  $("tgRued").hidden = !(ST.kat === "semua" || ST.kat === "daerah");
+  $("tgRued").hidden = !(ST.kat === "daerah");
   $("tgKisi").hidden = $("tgHit").hidden = ST.kat === "daerah";
 }
 function pasang() {

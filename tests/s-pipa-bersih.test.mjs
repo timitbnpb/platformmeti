@@ -27,16 +27,12 @@ function cari(n, jejak, hasil) {
   if (Array.isArray(n)) return n.forEach((x, i) => cari(x, jejak, hasil));
   if (n && typeof n === 'object') for (const [k, v] of Object.entries(n)) { if (SKIP.has(k)) continue; if (HOST.test(k)) hasil.push(jejak + ' kunci ' + k); cari(v, jejak + '.' + k, hasil); }
 }
-// RATCHET: berkas di bawah masih memuat rujukan Antara (hasil generator/uji sinkron yang belum dibersihkan; lihat tiket lanjutan).
-// Daftar ini hanya boleh MENYUSUT: berkas baru yang memuat Antara gagal, dan berkas yang sudah bersih wajib dikeluarkan dari daftar.
-const SISA = new Set(['data/internasional/antara.json','data/internasional/bukti.json','data/kalender_perkaya.json','data/proyek_berita.json','data/rantai/seed.json','public/data/baterai_ev.json','public/data/energi_baru.json','public/data/global/radar_rantai.json','public/data/keuangan.json','public/data/penyedia_teknologi.json','public/data/sampah_energi.json','public/data/topik/bayu.json','public/data/topik/dasar-bioenergi.json','public/data/topik/dasar-efisiensi.json','public/data/topik/dasar-hidro.json','public/data/topik/dasar-jaringan.json','public/data/topik/dasar-karbon.json','public/data/topik/dasar-kendaraan-listrik.json','public/data/topik/dasar-nuklir.json','public/data/topik/dasar-panas-bumi.json','public/data/topik/dasar-pembiayaan-hijau.json','public/data/topik/dasar-penyimpanan.json','public/data/topik/dasar-sampah-energi.json','public/data/topik/dasar-surya.json','public/data/topik/dasar-transisi-berkeadilan.json','public/data/topik/hidrogen.json','public/data/topik/kendaraan_listrik.json','public/data/topik/panas_bumi.json','public/data/topik/pembiayaan_hijau.json']);
-test('S04: public/data dan data/ terlacak git: tidak ada rujukan Antara baru, daftar sisa hanya menyusut', async () => {
+test('S04: public/data dan data/ terlacak git: tidak ada rujukan Antara', async () => {
   const { execFileSync } = await import('node:child_process');
   const berkas = execFileSync('git', ['ls-files', 'public/data', 'data'], { cwd: R, encoding: 'utf8', maxBuffer: 1 << 26 }).split('\n').filter((f) => /\.(json|geojson)$/.test(f) && fs.existsSync(path.join(R, f)));
-  const baru = [], bersihTapiTercatat = [];
-  for (const f of berkas) { const h = []; cari(JSON.parse(fs.readFileSync(path.join(R, f), 'utf8')), f, h); if (h.length && !SISA.has(f)) baru.push(f + ' ' + h[0]); if (!h.length && SISA.has(f)) bersihTapiTercatat.push(f); }
-  assert.deepEqual(baru, []);
-  assert.deepEqual(bersihTapiTercatat, []);
+  const ada = [];
+  for (const f of berkas) { const h = []; cari(JSON.parse(fs.readFileSync(path.join(R, f), 'utf8')), f, h); if (h.length) ada.push(f + ' ' + h[0]); }
+  assert.deepEqual(ada, []);
 });
 
 test('S04: keluaran berita, tarif, obligasi, dedieselisasi, plts_atap bebas Antara (tanpa pengecualian)', () => {

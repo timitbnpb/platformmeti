@@ -3,12 +3,13 @@
 //   node scripts/pipa/sistem_data.mjs bangun <tgl>    (tanpa jaringan; data/sistem_data/kurasi.json + periksa.json -> public/data/sistem_data.json)
 // Isi kurasi dari pengetahuan sumber; `periksa` hanya mencatat apakah halaman resmi terjangkau dan robots.txt-nya.
 // `diverifikasi` sengaja kosong: isi belum dicocokkan baris demi baris ke halaman sumber (tampilan menulisnya terang).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const AKSES = ['terbuka', 'api-terbuka', 'api-kunci', 'login', 'permohonan', 'tertutup'];
 export const SEKTOR = ['surya', 'bayu', 'hidro', 'panas-bumi', 'bioenergi', 'biomassa-sampah', 'nuklir', 'hidrogen', 'laut', 'penyimpanan', 'jaringan', 'efisiensi', 'elektrifikasi', 'karbon', 'pembiayaan', 'kebijakan', 'industri', 'transisi-adil', 'riset-data'];
 const jeda = (ms) => new Promise((r) => setTimeout(r, ms));

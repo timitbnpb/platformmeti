@@ -2,6 +2,7 @@
 // Dipanggil dari susun/bangun tiap topik lewat tambahJalanModel(d, idTopik). Idempoten: menimpa bab 43 dan 44.
 // Biaya per tahap dan arus kas dibaca dari public/data/biaya_bangun.json BILA ADA (bentuk di bawah); bila tidak, kunci dicatat dan biaya kosong (tidak dikarang).
 //   biaya_bangun.json: { baris: [ { teknologi, skala, tahap?, min, maks, satuan, capex_rp_per_kw?, opex_persen_capex?, fk_persen?, umur_tahun?, sumber_id?, tingkat_bukti? } ] }
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -23,11 +24,11 @@ const rujukWte = () => (PSEL && WTE ? [[`Rujukan data: berkas PSEL METI memuat $
 
 const KUNCI_SRC = {
   jm_p112: { judul: 'Perpres 112/2022 tentang Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik (harga patokan, 90/180 hari, pasal 5 sampai 27)', penerbit: 'Pemerintah RI (BPK JDIH)', url: 'https://peraturan.bpk.go.id/Details/225308', tanggal: '2026-11-07', tahun: 2022, bukti: 'resmi' },
-  jm_izin: { judul: 'Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)', penerbit: 'Pemerintah RI via BPK JDIH', url: 'https://peraturan.bpk.go.id/Details/175261', tanggal: '2026-11-07', tahun: 2021, bukti: 'resmi' },
-  jm_ed: { judul: 'Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)', penerbit: 'METI', url: 'https://platformmeti.timitbnpb.workers.dev/metode', tanggal: TGL, tahun: 2026, bukti: 'editorial' },
+  jm_izin: { judul: 'Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)', penerbit: 'Pemerintah RI via BPK JDIH', url: 'https://peraturan.bpk.go.id/Details/175261', tanggal: '2026-11-07', tahun: 2021, bukti: 'resmi' },
+  jm_ed: { judul: 'Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)', penerbit: 'METI', url: `${ASAL}/metode`, tanggal: TGL, tahun: 2026, bukti: 'editorial' },
   jm_amdal: { judul: 'AMDALNET: pengumuman AMDAL tertaut proyek PLTA/PLTM (public/data/amdal.json, lead time ke COD target)', penerbit: 'Kementerian Lingkungan Hidup (AMDALNET)', url: 'https://amdalnet.kemenlh.go.id/', tanggal: '2026-11-08', tahun: 2026, bukti: 'resmi' },
-  jm_psel: { judul: 'Basis PSEL dan pemasok teknologi WTE METI (public/data/psel.json, public/data/global/pemasok_wte.json)', penerbit: 'METI', url: 'https://platformmeti.timitbnpb.workers.dev/data', tanggal: '2026-11-08', tahun: 2026, bukti: 'editorial' },
-  jm_biaya: { judul: 'Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)', penerbit: 'METI', url: 'https://platformmeti.timitbnpb.workers.dev/data', tanggal: TGL, tahun: 2026, bukti: 'editorial' },
+  jm_psel: { judul: 'Basis PSEL dan pemasok teknologi WTE METI (public/data/psel.json, public/data/global/pemasok_wte.json)', penerbit: 'METI', url: `${ASAL}/data`, tanggal: '2026-11-08', tahun: 2026, bukti: 'editorial' },
+  jm_biaya: { judul: 'Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)', penerbit: 'METI', url: `${ASAL}/data`, tanggal: TGL, tahun: 2026, bukti: 'editorial' },
   jm_tarif: { judul: 'Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)', penerbit: 'Kementerian ESDM dan PLN', url: 'https://www.esdm.go.id/', tanggal: '2026-11-08', tahun: 2026, bukti: 'resmi' },
 };
 

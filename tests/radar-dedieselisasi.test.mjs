@@ -15,8 +15,8 @@ test('hemat(): hitungan tangan 100 GWh, pangsa 50%, solar Rp20.000, skenario das
   const dekat = (a, b) => assert.ok(Math.abs(a - b) < 1e-6, `${a} vs ${b}`);
   dekat(h.liter, 14e6); /* 14 juta liter */
   dekat(h.bbm_miliar, 280);
-  dekat(h.biaya_miliar, 144);
-  dekat(h.bersih_miliar, 136);
+  dekat(h.biaya_miliar, 165.861); /* kurs 18.429 */
+  dekat(h.bersih_miliar, 114.139);
   assert.equal(Math.round(h.mwp), Math.round(50e6 / (1400 * 0.8) / 1000)); /* 45 MWp */
 });
 test('hemat(): skenario biaya naik, hemat bersih turun; pangsa naik, hemat BBM naik linear', () => {

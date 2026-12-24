@@ -7,13 +7,14 @@
 // Etika: UA jujur, 1 permintaan serentak, jeda >= 2 dtk, robots.txt dicek per host (Disallow di grup *),
 // 403/429 berulang = berhenti. Tanpa login, CAPTCHA, atau pengiriman formulir. IDX (idx.co.id) menjawab 403
 // Cloudflare ke UA jujur: TIDAK ditembus; angka emiten diambil dari situs IR/siaran pers dan media (tingkat_bukti sedang).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2300;
 const TGL = '2026-11-07';
 const HERE = path.dirname(fileURLToPath(import.meta.url));
@@ -259,7 +260,7 @@ export function bangunJetp() {
   const b = (sumber_url, extra) => ({ sumber_url, tanggal: TGL, tingkat_bukti: 'resmi', ...extra });
   return [
     b(H, { jenis: 'komitmen', uraian: 'Komitmen awal JETP Indonesia', total_usd_miliar: 20, ipg_usd_miliar: 10, gfanz_usd_miliar: 10 }),
-    b(C, { jenis: 'dokumen', uraian: 'CIPP diluncurkan 21 November 2023; unduhan EN dan ID di jetp-id.org/cipp', tanggal_terbit: '2023-11-21', catatan: 'daftar proyek CIPP ada di PDF laporan penuh; unduhan PDF terpotong oleh server (98 KB) sehingga daftar belum terbaca' }),
+    b(C, { jenis: 'dokumen', uraian: 'CIPP diluncurkan 21 November 2023; unduhan EN dan ID di jetp-id.org/cipp', tanggal_terbit: '2023-11-21', catatan: 'daftar proyek CIPP ada di PDF laporan penuh; daftar itu belum tersedia di sini' }),
     b(N, { jenis: 'dokumen', uraian: 'Konsultasi publik JETP Progress Report 2025: 24 Okt-24 Nov 2025, 250 masukan', versi_final: 'belum terbit saat pemeriksaan' }),
     b(H, { jenis: 'portofolio', proyek: 'MRT Jakarta East-West Line', nilai_usd_juta: 1027, skema: 'pinjaman lunak JICA disetujui 2024, diklaim sebagai JETP', catatan: 'bukan proyek EBT; masuk pos elektrifikasi/transportasi' }),
     b(H, { jenis: 'portofolio', proyek: 'Grant for Patuha Unit-2 Geothermal Power Generation Project', teknologi: 'panas-bumi', nilai_usd_juta: null }),

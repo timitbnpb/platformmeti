@@ -8,13 +8,14 @@
 // Etika: UA jujur, 1 permintaan serentak, jeda >= 2 dtk, 403/429 = berhenti total. Tanpa LinkedIn.
 // Privasi (UU PDP 27/2022, C-04, C-11, D14): hanya nama, gelar, jabatan, organisasi, periode, status, jenis,
 // sektor, sumber. Surel/telepon/tanggal lahir/NIK/alamat/foto/akun pribadi DITOLAK oleh saring().
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const HOME = process.env.HOME;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');

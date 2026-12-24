@@ -114,7 +114,7 @@
    "bukti": "editorial"
   },
   "pubfin": {
-   "judul": "IRENA Public Finance Database dan OECD DAC, penerima Indonesia, juta USD 2023 (public/data/keuangan_hijau.json)",
+   "judul": "IRENA Public Finance Database dan OECD DAC, penerima Indonesia, juta USD 2023",
    "penerbit": "IRENA dan OECD",
    "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Finance/",
    "tanggal": "2026-11-08",
@@ -123,7 +123,7 @@
    "lisensi": "IRENA: pemakaian nonkomersial dengan atribusi (syarat penggunaan IRENA); pemakaian komersial perlu izin tertulis"
   },
   "pot63": {
-   "judul": "Kementerian ESDM Paparkan Peluang Implementasi Energi Laut, Simak Rinciannya (potensi praktis 63 GW: arus 20,01 GW, gelombang 1,99 GW, panas laut 41 GW; studi 2022; angka dari ringkasan hasil pencarian)",
+   "judul": "Kementerian ESDM Paparkan Peluang Implementasi Energi Laut, Simak Rinciannya (potensi praktis 63 GW: arus 20,01 GW, gelombang 1,99 GW, panas laut 41 GW; studi 2022; angka belum diverifikasi)",
    "penerbit": "Investortrust",
    "url": "https://investortrust.id/esg/11088/kementerian-esdm-paparkan-peluang-implementasi-energi-laut-simak-rinciannya",
    "tanggal": "2026-11-08",
@@ -131,7 +131,7 @@
    "bukti": "media"
   },
   "esdm_arus": {
-   "judul": "Energi Arus Laut Sangat Potensial Dikembangkan di Indonesia (kecepatan arus 0,6 sampai 3,5 m/s; di atas 2 m/s di Selat Pantar, Lombok, Toyapakeh, Larantuka, Alas, Molo, Sunda, Boleng; dari ringkasan hasil pencarian)",
+   "judul": "Energi Arus Laut Sangat Potensial Dikembangkan di Indonesia (kecepatan arus 0,6 sampai 3,5 m/s; di atas 2 m/s di Selat Pantar, Lombok, Toyapakeh, Larantuka, Alas, Molo, Sunda, Boleng; belum diverifikasi)",
    "penerbit": "Kementerian ESDM",
    "url": "https://www.esdm.go.id/en/media-center/news-archives/energi-arus-laut-sangat-potensial-dikembangkan-di-indonesia",
    "tanggal": "2026-11-08",
@@ -139,7 +139,7 @@
    "bukti": "resmi"
   },
   "pantar": {
-   "judul": "ESDM Lirik Selat Pantar NTT untuk Pengembangan Pembangkit Listrik Tenaga Arus Laut (20 Okt 2020; hanya judul dibaca)",
+   "judul": "ESDM Lirik Selat Pantar NTT untuk Pengembangan Pembangkit Listrik Tenaga Arus Laut (20 Okt 2020; belum diverifikasi)",
    "penerbit": "Kementerian ESDM",
    "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/esdm-lirik-selat-pantar-ntt-untuk-pengembangan-pembangkit-listrik-tenaga-arus-laut-1",
    "tanggal": "2026-11-08",
@@ -155,7 +155,7 @@
    "bukti": "resmi"
   },
   "bis18": {
-   "judul": "Proyek Pembangkit Arus Laut di Larantuka, Flores Segera Direalisasikan (1 Apr 2018; hanya judul dibaca)",
+   "judul": "Proyek Pembangkit Arus Laut di Larantuka, Flores Segera Direalisasikan (1 Apr 2018; belum diverifikasi)",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20180401/44/778722/proyek-pembangkit-arus-laut-di-larantuka-flores-segera-direalisasikan",
    "tanggal": "2026-11-08",
@@ -163,7 +163,7 @@
    "bukti": "media"
   },
   "rup22": {
-   "judul": "Kementerian ESDM Ungkap Rencana Pembangkit Listrik Energi Laut (PLTAL Selat Alas 10 MW dan Selat Lombok 10 MW dalam daftar potensi RUPTL, bersama Selat Bali dan Larantuka; dari ringkasan hasil pencarian)",
+   "judul": "Kementerian ESDM Ungkap Rencana Pembangkit Listrik Energi Laut (PLTAL Selat Alas 10 MW dan Selat Lombok 10 MW dalam daftar potensi RUPTL, bersama Selat Bali dan Larantuka; belum diverifikasi)",
    "penerbit": "Listrik Indonesia",
    "url": "https://listrikindonesia.com/detail/14190/kementerian-esdm-ungkap-rencana-pembangkit-listrik-energi-laut",
    "tanggal": "2026-11-08",
@@ -179,7 +179,7 @@
    "bukti": "media"
   },
   "otec17": {
-   "judul": "Menakjubkan, Potensi Energi Panas Laut Indonesia Terbesar di Dunia (26 Sep 2017; PPPGL meneliti 17 lokasi, total 41 GW; dari ringkasan hasil pencarian)",
+   "judul": "Menakjubkan, Potensi Energi Panas Laut Indonesia Terbesar di Dunia (26 Sep 2017; PPPGL meneliti 17 lokasi, total 41 GW; belum diverifikasi)",
    "penerbit": "Good News from Indonesia",
    "url": "https://www.goodnewsfromindonesia.id/2017/09/26/menakjubkan-potensi-energi-panas-laut-indonesia-terbesar-di-dunia",
    "tanggal": "2026-11-08",
@@ -187,7 +187,7 @@
    "bukti": "media"
   },
   "tud": {
-   "judul": "Upscaling scenarios for ocean thermal energy conversion with technological learning in Indonesia (hingga 45 GW; 22 persen kebutuhan nasional pada 2050; dari ringkasan hasil pencarian)",
+   "judul": "Upscaling scenarios for ocean thermal energy conversion with technological learning in Indonesia (hingga 45 GW; 22 persen kebutuhan nasional pada 2050; belum diverifikasi)",
    "penerbit": "TU Delft (jurnal Renewable and Sustainable Energy Reviews, 2022)",
    "url": "https://research.tudelft.nl/en/publications/upscaling-scenarios-for-ocean-thermal-energy-conversion-with-tech",
    "tanggal": "2026-11-08",
@@ -195,7 +195,7 @@
    "bukti": "kajian"
   },
   "mey_wiki": {
-   "judul": "MeyGen (Phase 1A: 4 x 1,5 MW; keluaran bersih 10,2 GWh pada 2023; kumulatif 51 GWh Mar 2023; tapak berizin hingga 398 MW; tambahan 9 MW CfD AR6 Sep 2024; dari ringkasan hasil pencarian)",
+   "judul": "MeyGen (Phase 1A: 4 x 1,5 MW; keluaran bersih 10,2 GWh pada 2023; kumulatif 51 GWh Mar 2023; tapak berizin hingga 398 MW; tambahan 9 MW CfD AR6 Sep 2024; belum diverifikasi)",
    "penerbit": "Wikipedia",
    "url": "https://en.wikipedia.org/wiki/MeyGen",
    "tanggal": "2026-11-08",
@@ -237,9 +237,9 @@
    "bukti": "kajian"
   },
   "direktori": {
-   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (berkas public/data/*.json; tiap baris punya sumber sendiri di berkasnya)",
+   "judul": "Direktori METI: organisasi, proyek, pendanaan, regulasi, riset (tiap baris punya sumber sendiri di berkasnya)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -304,7 +304,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -314,13 +314,13 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -328,9 +328,9 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -778,8 +778,8 @@
       "en": "Exclusive economic zone (EEZ)"
      },
      "arti": {
-      "id": "Perairan sampai 200 mil laut; salah satu studi menaksir potensi 289,73 GW di seluruh ZEE (ringkasan hasil pencarian).",
-      "en": "Waters to 200 nautical miles; one study estimates 289.73 GW across the whole EEZ (search summary)."
+      "id": "Perairan sampai 200 mil laut; salah satu studi menaksir potensi 289,73 GW di seluruh ZEE (belum diverifikasi).",
+      "en": "Waters to 200 nautical miles; one study estimates 289.73 GW across the whole EEZ (not yet verified)."
      },
      "kat": "teknis"
     },
@@ -1098,8 +1098,8 @@
     }
    ],
    "catatan": {
-    "id": "Total 63 GW menurut ringkasan hasil pencarian atas sumber ESDM; angka lain untuk panas laut jauh berbeda (lihat bab 29).",
-    "en": "63 GW in total per a search summary of an Energy Ministry source; other thermal estimates differ widely (see chapter 29)."
+    "id": "Total 63 GW menurut sumber ESDM, belum diverifikasi; angka lain untuk panas laut jauh berbeda (lihat bab “Isu dan kontroversi”).",
+    "en": "63 GW in total per an Energy Ministry source, not yet verified; other thermal estimates differ widely (see the chapter “Issues and controversies”)."
    }
   },
   "8": {
@@ -1277,8 +1277,8 @@
     },
     {
      "nama": "Pertamina Power Indonesia",
-     "id": "en_b4b69f8dcc",
-     "url": "/o/en_b4b69f8dcc",
+     "id": "p_10e0dde689",
+     "url": "/o/p_10e0dde689",
      "peran": {
       "id": "Mitra, lengan listrik Pertamina",
       "en": "Partner, Pertamina's electricity arm"
@@ -1338,7 +1338,7 @@
       "en": "Power buyer and drafter of the RUPTL that lists ocean studies at Larantuka, Sape and Maluku"
      },
      "rujuk": "RUPTL 2025-2034",
-     "mw": 9025.2
+     "mw": 8625.2
     },
     {
      "nama": "PT PLN Nusantara Power",
@@ -1349,18 +1349,7 @@
       "en": "PLN generation subsidiary; possible operator (formerly PJB, not confirmed by sources)"
      },
      "rujuk": "Direktori METI",
-     "mw": 2149.8
-    },
-    {
-     "nama": "PT Pertamina New & Renewable Energy",
-     "id": "p_10e0dde689",
-     "url": "/o/p_10e0dde689",
-     "peran": {
-      "id": "Entitas energi baru Pertamina; mitra serupa Pertamina Power Indonesia di proyek 2025 belum dipastikan sama",
-      "en": "Pertamina's new energy entity; whether it is the same as the Pertamina Power Indonesia partner in the 2025 project is not confirmed"
-     },
-     "rujuk": "Direktori METI",
-     "mw": null
+     "mw": 2151.8
     },
     {
      "nama": "Pusat Studi Energi Universitas Gadjah Mada",
@@ -1864,7 +1853,7 @@
      "id": "perpres-62-2014"
     },
     {
-     "nama": "Peraturan RUU EBET/undefined",
+     "nama": "RUU EBET",
      "judul": "Rancangan Undang-Undang Energi Baru dan Energi Terbarukan",
      "status": "rancangan",
      "tanggal": "-",
@@ -2024,15 +2013,15 @@
      "en": "Electricity business licence: a plant selling to PLN is subject to Law 30/2009 and its implementing rules (Legal framework chapter)."
     },
     {
-     "id": "Persetujuan ruang laut dan lingkungan: kegiatan di perairan membutuhkan persetujuan pemanfaatan ruang laut dan lingkungan; peraturan rinci perlu diperiksa karena tidak dibaca di naskah ini (ringkasan editorial METI).",
-     "en": "Marine space and environmental approval: activity at sea needs marine space and environmental approval; check detailed rules as they were not read in this text (METI editorial summary)."
+     "id": "Persetujuan ruang laut dan lingkungan: kegiatan di perairan membutuhkan persetujuan pemanfaatan ruang laut dan lingkungan; peraturan rinci perlu diperiksa karena belum ditinjau (ringkasan editorial METI).",
+     "en": "Marine space and environmental approval: activity at sea needs marine space and environmental approval; check detailed rules as they were not reviewed (METI editorial summary)."
     },
     {
-     "id": "Karbon sektor kelautan: Permen KKP 1/2025 mengatur tata cara nilai ekonomi karbon sektor kelautan (judul regulasi).",
+     "id": "Karbon sektor kelautan: Permen KKP 1/2025 mengatur tata cara nilai ekonomi karbon sektor kelautan (menurut judul peraturannya).",
      "en": "Marine-sector carbon: Fisheries Ministry Reg. 1/2025 governs carbon economic value in the marine sector (regulation title)."
     },
     {
-     "id": "Pedoman jual beli listrik: Permen ESDM 5/2025 menjadi acuan perjanjian jual beli listrik energi terbarukan (judul regulasi); tarif khusus arus laut belum ada.",
+     "id": "Pedoman jual beli listrik: Permen ESDM 5/2025 menjadi acuan perjanjian jual beli listrik energi terbarukan (menurut judul peraturannya); tarif khusus arus laut belum ada.",
      "en": "Power purchase guideline: Energy Ministry Reg. 5/2025 is the reference for renewable PPAs (regulation title); there is no tidal-specific tariff."
     },
     {
@@ -2378,8 +2367,8 @@
     }
    ],
    "catatan": {
-    "id": "Baris pertama adalah inovasi tercatat di direktori METI (IPB University); sisanya karya riset kampus dan peneliti dari irisan OpenAlex di repo. Penulis berafiliasi kampus tertera di tabel Pakar.",
-    "en": "The first row is an innovation listed in the METI directory (IPB University); the rest are campus and researcher works from the OpenAlex slice in the repo. Campus-affiliated authors appear in the Experts table."
+    "id": "Baris pertama adalah inovasi tercatat di direktori METI (IPB University); sisanya karya riset kampus dan peneliti dari irisan OpenAlex METI. Penulis berafiliasi kampus tertera di tabel Pakar.",
+    "en": "The first row is an innovation listed in the METI directory (IPB University); the rest are campus and researcher works from the OpenAlex slice in the METI database. Campus-affiliated authors appear in the Experts table."
    }
   },
   "19": {
@@ -2560,8 +2549,8 @@
     }
    ],
    "catatan": {
-    "id": "Negara lain (Prancis, Kanada, Tiongkok, India, ASEAN) tidak dibaca dan tidak ditampilkan.",
-    "en": "Other countries (France, Canada, China, India, ASEAN) were not read and are not shown."
+    "id": "Negara lain (Prancis, Kanada, Tiongkok, India, ASEAN) belum ditinjau dan tidak ditampilkan.",
+    "en": "Other countries (France, Canada, China, India, ASEAN) were not reviewed and are not shown."
    }
   },
   "21": {
@@ -2899,8 +2888,8 @@
    ],
    "paragraf": [
     {
-     "id": "Taksiran potensi sangat berbeda: panas laut 41 GW (PPPGL 2017, ESDM 2022), hingga 45 GW dengan 22 persen kebutuhan 2050 (TU Delft), dan studi lain 103,2 GW praktis atau 289,73 GW untuk seluruh ZEE (ringkasan hasil pencarian atas kajian lain). Perbedaan metode, bukan fakta tunggal.",
-     "en": "Potential estimates differ widely: ocean thermal 41 GW (PPPGL 2017, ministry 2022), up to 45 GW covering 22 percent of 2050 demand (TU Delft), and other studies 103.2 GW practical or 289.73 GW for the whole EEZ (search summary of other studies). These are method differences, not one fact."
+     "id": "Taksiran potensi sangat berbeda: panas laut 41 GW (PPPGL 2017, ESDM 2022), hingga 45 GW dengan 22 persen kebutuhan 2050 (TU Delft), dan studi lain 103,2 GW praktis atau 289,73 GW untuk seluruh ZEE (kajian lain, belum diverifikasi). Perbedaan metode, bukan fakta tunggal.",
+     "en": "Potential estimates differ widely: ocean thermal 41 GW (PPPGL 2017, ministry 2022), up to 45 GW covering 22 percent of 2050 demand (TU Delft), and other studies 103.2 GW practical or 289.73 GW for the whole EEZ (other studies, not yet verified). These are method differences, not one fact."
     },
     {
      "id": "Biaya Sihwa berbeda: USD 355,1 juta (K-water) versus USD 560 juta (Wikipedia). Tahun mulai operasi berbeda: 2011 (Tethys) versus 2012 (Wikipedia). Sumber tidak merekonsiliasi.",
@@ -3138,12 +3127,12 @@
    ],
    "paragraf": [
     {
-     "id": "Sumber: siaran ESDM (Larantuka 2018), Jakarta Post (2025), K-water, Tethys, dan ringkasan hasil pencarian atas laporan lain, dibaca 8 Nov 2026. Banyak angka dari ringkasan hasil pencarian karena halaman tidak dibaca penuh; ditandai di daftar sumber.",
-     "en": "Sources: Energy Ministry releases (Larantuka 2018), the Jakarta Post (2025), K-water, Tethys and search summaries of other reports, read on 8 Nov 2026. Many figures come from search summaries because pages were not read in full; they are flagged in the source list."
+     "id": "Sumber: siaran ESDM (Larantuka 2018), Jakarta Post (2025), K-water, Tethys, dan laporan lain, belum diverifikasi, dibaca 8 Nov 2026. Banyak angka belum diverifikasi dari halaman sumbernya; ditandai di daftar sumber.",
+     "en": "Sources: Energy Ministry releases (Larantuka 2018), the Jakarta Post (2025), K-water, Tethys and other unverified reports, read on 8 Nov 2026. Many figures are not yet verified against the source page; they are marked in the source list."
     },
     {
-     "id": "Batas: tidak ada data lokasi terukur per provinsi, tarif, atau izin laut. Naskah ini belum terdaftar di cetakan topik (id energi-laut belum ada di ui.json). EST berarti hitung sendiri; Hipotesis berarti sintesis METI.",
-     "en": "Limits: no measured location data per province, tariff or marine permit. This text is not yet registered in the topic printer (the energi-laut id is not in ui.json). EST means self-derived; Hypothesis means METI synthesis."
+     "id": "Batas: tidak ada data lokasi terukur per provinsi, tarif, atau izin laut. EST berarti hitung sendiri; Hipotesis berarti sintesis METI.",
+     "en": "Limits: no measured location data per province, tariff or marine permit. EST means self-derived; Hypothesis means METI synthesis."
     }
    ]
   },
@@ -3375,8 +3364,8 @@
     "ruptlp"
    ],
    "catatan": {
-    "id": "Hak jawab: pihak yang disebut dapat mengirim koreksi lewat formulir koreksi platform. Satu kasus; kegagalan energi laut luar negeri tidak dibaca. Larantuka tidak dinyatakan batal oleh sumber, hanya belum terbangun.",
-    "en": "Right of reply: named parties can send corrections through the platform correction form. One case; foreign ocean energy failures were not read. Larantuka is not declared cancelled by any source, only not built."
+    "id": "Hak jawab: pihak yang disebut dapat mengirim koreksi lewat formulir koreksi platform. Satu kasus; kegagalan energi laut luar negeri belum ditinjau. Larantuka tidak dinyatakan batal oleh sumber, hanya belum terbangun.",
+    "en": "Right of reply: named parties can send corrections through the platform correction form. One case; foreign ocean energy failures were not reviewed. Larantuka is not declared cancelled by any source, only not built."
    },
    "butir": [
     {
@@ -3503,8 +3492,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from case factor flags; the mapping is METI analysis (Hypothesis) of facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {
@@ -3706,12 +3695,12 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek energi laut dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Pilot dan demonstrasi, Ladang komersial. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek energi laut dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Pilot dan demonstrasi, Ladang komersial. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a energi laut project from idea to commercial operation (COD), stage by stage, for these scales: Pilot dan demonstrasi, Ladang komersial. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -4524,8 +4513,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -4763,12 +4752,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala -); umur proyek - tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale ; project life - years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI; umur proyek adalah Hipotesis METI. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale ; project lifetime is a METI Hypothesis. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

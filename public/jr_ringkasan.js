@@ -1,6 +1,6 @@
 /* /jaringan?tab=ringkasan: tujuh bab bernomor dari ringkas.json (bab[] sudah dihitung pipa). Kontrak: KEMBARAN-JARINGAN.md §6 butir 3.
    Muatan tab HANYA ringkas.json: nama jalur dari bab[].teratas[].nama, komposisi kV dari sistem[].km_kv. */
-import { t, esc, num, L, kosongTab } from "/jr_umum.js";
+import { t, esc, ikon, num, L, kosongTab } from "/jr_umum.js";
 import { tanggal } from "/i18n.js";
 import { muatKJ, chipSt, chipSrc, kakiFakta, chipUnik, muatSumber } from "/jr_kj.js";
 
@@ -16,7 +16,7 @@ const ubin = (u, b) => {
   const kosong = u.v == null, st = kosong ? "menunggu" : u.st, luar = !kosong && u.src && !b.src.includes(u.src);
   return `<div class="kj-ang"><b>${esc(n1(u.v))}${!kosong && u.sat ? ` <small>${esc(t("kj.rk.sat." + u.sat))}</small>` : ""}</b><span>${esc(t("kj.rk.u." + u.k))}</span>${st !== b.st ? chipSt(st) : ""}${luar ? chipSrc(u.src) + (u.tgl ? `<span class="kj-tgl">${esc(t("kj.per", { tgl: tg(u.tgl) }))}</span>` : "") : ""}</div>`;
 };
-const ubinan = (b) => (b.ubin.length ? `<div class="kj-rk-ub">${b.ubin.map((u) => ubin(u, b)).join("")}</div>` : "");
+const ubinan = (b) => (b.ubin.some((u) => u.v != null) ? `<div class="kj-rk-ub">${b.ubin.filter((u) => u.v != null).map((u) => ubin(u, b)).join("")}</div>` : "");
 const lainnya = (n) => (n > 0 ? `<p class="kj-cat">${esc(t("kj.rk.lainnya", { n: num(n) }))}</p>` : "");
 
 const nomor = (i, isi) => `<li class="kj-rk-li"><b class="kj-ln">${i + 1}</b>${isi}</li>`;
@@ -117,13 +117,11 @@ function blokKeandalan() {
 }
 const ISI = { sekilas: (b, R) => isiSekilas(b) + blokKonstruksi(R), sistem: isiSistem, tunggal: isiTunggal, bertambah: (b, R) => isiBertambah(b) + blokProyek(R), neraca: isiNeraca, "tak-terlihat": (b) => isiTak(b) + blokKeandalan(), cara: isiCara };
 
-function babHtml(b, i, semua, R) {
-  const nx = semua[i + 1], tgl = b.id === "neraca" ? b.teratas[0]?.tgl || b.tgl : b.tgl;
-  const ub = b.id === "tak-terlihat" ? "" : ubinan(b);
-  const next = nx ? `<a class="kj-next" href="#rk-${esc(nx.id)}">${esc(t("kj.rk.next", { bab: t(`kj.rk.b.${nx.id}.t`) }))}</a>` : `<a class="kj-next" href="?tab=sumber">${esc(t("kj.rk.next_sumber"))}</a>`;
-  return `<article class="kj-bab" id="rk-${esc(b.id)}" aria-labelledby="rk-h-${esc(b.id)}">
-    <header class="kj-bab-h"><span class="kj-bn" role="img" aria-label="${esc(t("kj.rk.bab", { n: b.n }))}">${esc(b.n)}</span><h2 id="rk-h-${esc(b.id)}">${esc(t(`kj.rk.b.${b.id}.t`))}</h2></header>
-    <p class="kj-jawab">${esc(jawab(b, R))}</p>${ub}${ISI[b.id]?.(b, R) || ""}${kaki(b.st, b.src, tgl)}${next}</article>`;
+/** Tiap bab satu lipatan; bab pertama terbuka. */
+const lipatHtml = (id, judul, isi, buka) => `<details class="jm-md-lipat" id="rk-${esc(id)}"${buka ? " open" : ""}><summary><h2>${esc(judul)}</h2>${ikon("panah-kanan", 18)}</summary><div class="jm-md-panel kj-bab-isi">${isi}</div></details>`;
+function babHtml(b, i, R) {
+  const tgl = b.id === "neraca" ? b.teratas[0]?.tgl || b.tgl : b.tgl, ub = b.id === "tak-terlihat" ? "" : ubinan(b);
+  return lipatHtml(b.id, t(`kj.rk.b.${b.id}.t`), `<p class="kj-jawab">${esc(jawab(b, R))}</p>${ub}${ISI[b.id]?.(b, R) || ""}${kaki(b.st, b.src, tgl)}`, !i);
 }
 
 /** Bab tambahan sesudah tujuh bab pipa: tiap elemen {id, isi}; judul dari kj.rk.<id>.j. Nomor dilanjutkan dari R.bab. */
@@ -148,7 +146,7 @@ function babTambah(R) {
     isi: `<ol class="kj-rk-ol">${gg.map((x, i) => nomor(i, `<b class="kj-rk-nm">${esc(tg(x.tanggal))} ${esc(x.nama)}</b>${x.sis ? ` <a class="kj-rk-md" href="${fokus(x.sis)}">${esc(x.sistem || "")}</a>` : ""}<span class="kj-rk-md">${x.terdampak ? esc(t("kj.kt.gg.terdampak", { p: x.terdampak.pelanggan_teks || n1(x.terdampak.pelanggan), mw: n1(x.terdampak.beban_mw) })) : ""}</span><p class="kj-cat">${esc(x.penyebab_tertulis || "")}</p>${kakiFakta(x.st, x.src, tg(x.tgl))}`)).join("")}</ol>` });
   return out;
 }
-const babTambahHtml = (x, no) => `<article class="kj-bab" id="rk-${x.id}" aria-labelledby="rk-h-${x.id}"><header class="kj-bab-h"><span class="kj-bn" role="img" aria-label="${esc(t("kj.rk.bab", { n: no }))}">${no}</span><h2 id="rk-h-${x.id}">${esc(t("kj.rk." + x.id + ".j"))}</h2></header><p class="kj-jawab">${esc(x.jawab)}</p>${x.isi}</article>`;
+const babTambahHtml = (x) => lipatHtml(x.id, t("kj.rk." + x.id + ".j"), `<p class="kj-jawab">${esc(x.jawab)}</p>${x.isi}`);
 
 /** Lebar dan tinggi batang lewat style.setProperty (CSP tanpa style=). */
 function skala(panel) {
@@ -162,7 +160,8 @@ export async function mulai(panel) {
   if (!R?.bab?.length) { panel.innerHTML = kosongTab("kj.rk.kosong"); return; }
   const tambah = babTambah(R);
   panel.innerHTML = `<div class="kj-rk"><h2 class="kj-rk-judul">${esc(t("kj.rk.judul"))}</h2>
-    <nav class="kj-rk-nav" aria-label="${esc(t("kj.rk.nav"))}"><ol>${R.bab.map((b) => `<li><a href="#rk-${esc(b.id)}"><b>${esc(b.n)}</b> ${esc(t(`kj.rk.b.${b.id}.t`))}</a></li>`).join("")}${tambah.map((x, i) => `<li><a href="#rk-${x.id}"><b>${R.bab.length + 1 + i}</b> ${esc(t("kj.rk." + x.id + ".j"))}</a></li>`).join("")}</ol></nav>
-    ${R.bab.map((b, i, a) => babHtml(b, i, a, R)).join("")}${tambah.map((x, i) => babTambahHtml(x, R.bab.length + 1 + i)).join("")}</div>`;
+    ${R.bab.map((b, i) => babHtml(b, i, R)).join("")}${tambah.map(babTambahHtml).join("")}</div>`;
   skala(panel);
+  const h = /^#rk-[\w-]+$/.test(location.hash) && panel.querySelector(location.hash);
+  if (h) { h.open = true; h.scrollIntoView(); }
 }

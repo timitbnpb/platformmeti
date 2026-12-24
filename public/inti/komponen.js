@@ -2,7 +2,7 @@
    Contoh filter: `<div class="jm-saring">${cariHtml({id:"q",label:t("reg.cari")})}${pilihHtml({id:"jenis",ikon:"jenis",label:t("reg.jenis"),opsi:[["","Semua"],["uu","UU"]]})}${hapusHtml({id:"hapus",label:t("jm.hapus_filter")})}${hitungHtml({id:"hitung",teks:"430 dari 430"})}</div>` */
 import { t, tanggal, angka } from "/i18n.js";
 import { esc, ikon, judulHuruf } from "/inti/umum.js";
-import { saudara, rumah, kodeHal } from "/inti/peta_situs.js";
+import { saudara, rumah, induk, kodeHal } from "/inti/peta_situs.js";
 import { paginasiHtml } from "/inti/paginasi.js";
 import { kabar } from "/inti/aksi_ex.js";
 import { ikonTek, pilStatus } from "/inti/ikon_tek.js";
@@ -45,6 +45,25 @@ export function subnavHtml(jalur) {
   return `<nav class="jm-subnav" id="subnav" aria-label="${esc(t("ps.subnav", { grup: t("ps.s." + kini.sub) }))}">${tabTautan(daftar.map((x) => ({ href: x.jalur, ikon: x.ikon, label: t("ps.h." + kodeHal(x.jalur)), aktif: x === kini })))}</nav>`;
 }
 
+/* Deret aksi berupa ikon (.jm-ikon-saja): nama tiap aksi jadi title, juga untuk tombol yang menyusul (hubungi, bandingkan) dan yang berganti label (ikuti). */
+export function judulIkon(deret) {
+  if (!deret) return;
+  const isi = () => { for (const b of deret.children) { const n = (b.getAttribute("aria-label") || b.textContent).trim(); if (n && b.title !== n) b.title = n; } };
+  isi();
+  new MutationObserver(isi).observe(deret, { childList: true, subtree: true, characterData: true });
+}
+
+/* Remah roti tiap halaman: Beranda, grup, halaman, lalu nama rincian (diisi dari h1 begitu tergambar, lihat kepala.js). */
+export function remahHtml(jalur) {
+  const r = induk(jalur);
+  if (!r) return "";
+  const nama = (x) => t("ps.h." + kodeHal(x.jalur)), taut = (href, label) => `<li>${ikon("panah-kanan", 14)}<a href="${esc(href)}">${esc(label)}</a></li>`;
+  const kiniHtml = (label, rinci) => `<li>${ikon("panah-kanan", 14)}<span${rinci ? ' id="remahKini"' : ""} aria-current="page">${esc(label)}</span></li>`;
+  const grupHtml = () => r.grup === "pintu" ? "" : taut(r.awal, t("ps.g." + r.grup));
+  const tengahHtml = () => (r.rinci || !r.hal.menu ? (r.daftar && r.daftar.jalur !== r.awal ? taut(r.daftar.jalur, nama(r.daftar)) : "") : "");
+  return `<nav class="jm-remah" id="remah" aria-label="${esc(t("oj.remah"))}"><ol><li><a href="/">${ikon("beranda", 16)}<span>${esc(t("oj.r.beranda"))}</span></a></li>${grupHtml()}${tengahHtml()}${r.rinci ? kiniHtml("", true) : kiniHtml(nama(r.hal))}</ol></nav>`;
+}
+
 /* Sumber: ikon "!" dalam lingkaran, klik membuka catatan sumber (permintaan pemilik 7 Nov 2026).
    isiHtml sudah di-escape oleh pemanggil. Pakai: sumberHtml(`${esc(teks)} <a href="...">...</a>`). */
 export const sumberHtml = (isiHtml, label = t("jm.sumber")) =>
@@ -78,6 +97,8 @@ if (typeof document !== "undefined" && !window.__jmSumber) {
 
 /* Kepala seksi "exhibit" bersama. Semua argumen *Html sudah di-escape/dirakit aman oleh pemanggil.
    exHtml({ id, ikon, topik, judulHtml, subHtml, aksiHtml, isiHtml, kakiHtml, tingkat: "h2"|"h3" }) */
+/** Sel pemilik proyek yang perusahaannya belum tercatat: PLN atau IPP menurut RUPTL, selain itu tanda hubung. */
+export const jenisPemilikHtml = (r) => `<span class="jm-bantu">${r.pemilik_jenis ? esc(t("pj.p." + r.pemilik_jenis + ".pendek")) : "-"}</span>`;
 export const exHtml = ({
   id = "",
   ikon: ik = "",
@@ -90,7 +111,7 @@ export const exHtml = ({
   tingkat = "h2",
   kelas = "",
 }) =>
-  `<section class="jm-ex${kelas ? " " + esc(kelas) : ""}"${id ? ` id="${esc(id)}"` : ""}><header class="jm-ex-hd"><div class="jm-ex-teks">${topik ? `<span class="jm-ex-ey">${ik ? ikon(ik, 14) : ""}${esc(topik)}</span>` : ""}<${tingkat} class="jm-ex-j">${judulHtml}</${tingkat}>${subHtml ? `<p class="jm-ex-sub">${subHtml}</p>` : ""}</div>${aksiHtml ? `<div class="jm-ex-aksi">${aksiHtml}</div>` : ""}</header><div class="jm-ex-bd">${isiHtml}</div>${kakiHtml ? `<footer class="jm-ex-ft">${kakiHtml}</footer>` : ""}</section>`;
+  `<section class="jm-ex${kelas ? " " + esc(kelas) : ""}"${id ? ` id="${esc(id)}"` : ""}><header class="jm-ex-hd"><div class="jm-ex-teks">${topik && esc(topik) !== judulHtml ? `<span class="jm-ex-ey">${ik ? ikon(ik, 14) : ""}${esc(topik)}</span>` : ""}<${tingkat} class="jm-ex-j">${judulHtml}</${tingkat}>${subHtml ? `<p class="jm-ex-sub">${subHtml}</p>` : ""}</div>${aksiHtml ? `<div class="jm-ex-aksi">${aksiHtml}</div>` : ""}</header><div class="jm-ex-bd">${isiHtml}</div>${kakiHtml ? `<footer class="jm-ex-ft">${kakiHtml}</footer>` : ""}</section>`;
 
 /* Urut global (pemilik 7 Nov 2026: SEMUA tabel bisa diurutkan). Tiap table.jm-tabel yang belum punya button.jm-urut
    dan tidak bertanda data-urut="tidak" mendapat tombol urut di tiap th; urut di DOM (tbody) per kolom.

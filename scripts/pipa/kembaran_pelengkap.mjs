@@ -103,7 +103,7 @@ export function ruptlJaringanSistem(kartuProv, provSistem /* [kodeProv] */) { //
   const ada = provSistem.filter((k) => kartuProv.has(k)); if (!ada.length) return null;
   const jum = (f) => { const o = {}; for (const k of ada) for (const [kv, v] of Object.entries(kartuProv.get(k)[f])) o[kv] = (o[kv] || v.map(() => 0)).map((x, i) => x + v[i]); return Object.fromEntries(Object.entries(o).sort(([a], [b]) => cmp(a, b)).map(([kv, v]) => [kv, v.map((x) => R(x, 1))])); };
   const t = (f) => R(ada.reduce((s, k) => s + (kartuProv.get(k)[f] ?? 0), 0), 1);
-  return { provinsi: ada.slice().sort(), periode: '2025-2034', skenario: 'RE Base', tahun_awal: 2025, kms_per_kv_per_tahun: jum('kms_per_kv_per_tahun'), mva_per_kv_per_tahun: jum('mva_per_kv_per_tahun'), total_kms: t('total_kms'), total_mva: t('total_mva'), st: 'hitung', ...JARINGAN_SRC, catatan: 'Jumlah provinsi yang mayoritas jaringannya ada di sistem ini (sama dengan ruptl_ebt); tabel RUPTL per provinsi, bukan per sistem.' };
+  return { provinsi: ada.slice().sort(), periode: '2025-2034', skenario: 'RE Base', tahun_awal: 2025, kms_per_kv_per_tahun: jum('kms_per_kv_per_tahun'), mva_per_kv_per_tahun: jum('mva_per_kv_per_tahun'), total_kms: t('total_kms'), total_mva: t('total_mva'), st: 'hitung', ...JARINGAN_SRC, catatan: 'Jumlah provinsi yang mayoritas jaringannya ada di sistem ini ; tabel RUPTL per provinsi, bukan per sistem.' };
 }
 
 // ---- Penduduk (BPS-POP-<tahun>) dan konsumsi per kapita = penjualan BPS 859 / penduduk
@@ -127,7 +127,7 @@ export function elektrifikasi(akses, desa) {
   for (const a of akses?.provinsi || []) {
     if (a.re_persen == null) continue;
     const d = dv.get(a.kode), o = { tahun: a.re_tahun, rasio_persen: a.re_persen, rumah_tangga_berlistrik: a.rumah_tangga_berlistrik ?? null, st: 'sumber', src: 'gatrik-2024', tgl: String(a.re_tahun) };
-    if (d) o.desa = { tahun: d.tahun, jumlah: d.jumlah_desa, berlistrik_pln: d.desa_pln, berlistrik_non_pln: d.desa_non_pln, belum_berlistrik: d.belum_berlistrik, persen_berlistrik: d.persen_berlistrik, st: 'hitung', src: 'gatrik-2024', tgl: String(d.tahun), catatan: 'belum_berlistrik = jumlah desa - desa berlistrik (PLN + non-PLN), turunan sederhana dari Tabel 8-9' };
+    if (d) o.desa = { tahun: d.tahun, jumlah: d.jumlah_desa, berlistrik_pln: d.desa_pln, berlistrik_non_pln: d.desa_non_pln, belum_berlistrik: d.belum_berlistrik, persen_berlistrik: d.persen_berlistrik, st: 'hitung', src: 'gatrik-2024', tgl: String(d.tahun), catatan: 'Belum berlistrik = jumlah desa dikurangi desa berlistrik (PLN + non-PLN), turunan sederhana dari Tabel 8-9' };
     hasil.set(a.kode, o);
   }
   return hasil;

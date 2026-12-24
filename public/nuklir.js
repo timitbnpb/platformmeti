@@ -1,12 +1,15 @@
-/* /nuklir: nuklir ujung ke ujung. Kerangka: kepala + ubin angka, sepuluh tab (?tab=...), tiap tab dimuat malas (nkl_<nama>.js).
+/* /nuklir: nuklir. Kerangka: kepala + ubin angka, sepuluh tab (?tab=...), tiap tab dimuat malas (nkl_<nama>.js).
    Data baru: nuklir.json (rujukan id + butir bersumber); data lama dirujuk saat runtime (nkl_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { B, muat, t, num, bukti, bab } from "/nkl_umum.js";
 
 const TAB = [
-  { k: "rencana", ikon: "sasaran" }, { k: "lembaga", ikon: "palu" }, { k: "riset", ikon: "labu" }, { k: "teknologi", ikon: "pabrik" }, { k: "tapak", ikon: "peta" },
-  { k: "bahan", ikon: "beliung" }, { k: "opini", ikon: "survei" }, { k: "asean", ikon: "asean" }, { k: "biaya", ikon: "tag" }, { k: "selamat", ikon: "perisai" },
-  { k: "ringkasan", ikon: "analisis" }, { k: "dasar", ikon: "buku" },
+  { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" }, { k: "asean", ikon: "asean", g: "ringkas" },
+  { k: "rencana", ikon: "sasaran", g: "proyek" }, { k: "tapak", ikon: "peta", g: "proyek" },
+  { k: "teknologi", ikon: "pabrik", g: "teknologi" }, { k: "riset", ikon: "labu", g: "teknologi" },
+  { k: "bahan", ikon: "beliung", g: "sumber" },
+  { k: "lembaga", ikon: "palu", g: "aturan" }, { k: "biaya", ikon: "tag", g: "aturan" },
+  { k: "selamat", ikon: "perisai", g: "pelaku" }, { k: "opini", ikon: "survei", g: "pelaku" },
 ].map((d) => ({ ...d, mod: d.k === "ringkasan" || d.k === "dasar" ? "/tek_" + d.k + ".js?k=nuklir" : "/nkl_" + d.k + ".js" }));
 function kepala() {
   const A = B.nk?.rencana?.angka || [], ruptl = A.find((x) => x.k === "ruptl"), den = A.find((x) => x.k === "den44"), tapak = bab("tapak")?.baris || [], R = B.nk?.riset?.reaktor || [];

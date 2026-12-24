@@ -198,7 +198,7 @@
       "Pembeli listrik dan pelaksana proyek",
       "Offtaker and project executor"
      ],
-     "orang": "o_5497a8db00"
+     "orang": "o_da0236222d"
     },
     {
      "kel": "pelaksana",
@@ -1785,7 +1785,7 @@
       "Penyusun RUPTL dan pembeli listrik",
       "RUPTL author and electricity buyer"
      ],
-     "orang": "o_5497a8db00"
+     "orang": "o_da0236222d"
     },
     {
      "kel": "pelaksana",
@@ -2277,8 +2277,8 @@
     "The second implementation phase began in January 2026 with the JETP Delivery Unit; disbursement is slower than needed."
    ],
    "ringkasan": [
-    "Kemitraan pendanaan transisi energi berkeadilan antara Indonesia dan mitra internasional. Komitmen awal sekitar US$20 miliar naik menjadi sekitar US$21,4 miliar pada Februari 2026 dan sekitar US$21,8 miliar dengan tambahan US$400 juta. Realisasi dilaporkan sekitar US$3,4 miliar hingga Januari 2026, sebagian besar berupa pinjaman komersial.",
-    "A just energy transition financing partnership between Indonesia and international partners. The initial commitment of about US$20 billion rose to about US$21.4 billion in February 2026 and about US$21.8 billion with an extra US$400 million. Disbursement was reported at about US$3.4 billion by January 2026, mostly commercial loans."
+    "Kemitraan pendanaan transisi energi berkeadilan antara Indonesia dan mitra internasional. Komitmen awal sekitar US$20 miliar pada 2022 naik menjadi US$21,8 miliar per Februari 2026. Realisasi dilaporkan sekitar US$3,4 miliar hingga Januari 2026, sebagian besar berupa pinjaman komersial.",
+    "A just energy transition financing partnership between Indonesia and international partners. The initial commitment of about US$20 billion in 2022 rose to US$21.8 billion as of February 2026. Disbursement was reported at about US$3.4 billion by January 2026, mostly commercial loans."
    ],
    "dasar_hukum": [
     {
@@ -2539,8 +2539,8 @@
       "Gap between commitment and need"
      ],
      "u": [
-      "Kebutuhan investasi sampai 2030 sekitar US$66,9 miliar, jauh di atas komitmen sekitar US$20 miliar.",
-      "Investment need to 2030 is about US$66.9 billion, far above the commitment of about US$20 billion."
+      "Kebutuhan investasi sampai 2030 sekitar US$66,9 miliar, jauh di atas komitmen awal sekitar US$20 miliar.",
+      "Investment need to 2030 is about US$66.9 billion, far above the initial commitment of about US$20 billion."
      ],
      "url": "https://www.thejakartapost.com/opinion/2026/03/07/the-worlds-largest-climate-finance-deal-was-built-to-flounder"
     },
@@ -3234,8 +3234,8 @@
     "Operating under annual quotas in ESDM Regulation 2/2024; the 2026 national quota is 1,065 MW."
    ],
    "ringkasan": [
-    "Pelanggan PLN memasang PLTS atap yang terhubung jaringan di bawah kuota tahunan sistem ketenagalistrikan. Kuota nasional 901 MW (2024), 1.004 MW (2025), dan 1.065 MW (2026). Realisasi sampai Mei 2025 baru 445 MW dari sekitar 10.600 pelanggan.",
-    "PLN customers install grid-connected rooftop solar under annual quotas per power system. The national quota is 901 MW (2024), 1,004 MW (2025), and 1,065 MW (2026). Installed capacity through May 2025 was only 445 MW from about 10,600 customers."
+    "Pelanggan PLN memasang PLTS atap yang terhubung jaringan di bawah kuota tahunan sistem ketenagalistrikan. Kuota nasional 901 MW (2024), 1.004 MW (2025), dan 1.065 MW (2026). Sampai Juni 2026 terpasang sekitar 938 MWp menurut asosiasi surya AESI.",
+    "PLN customers install grid-connected rooftop solar under annual quotas per power system. The national quota is 901 MW (2024), 1,004 MW (2025), and 1,065 MW (2026). About 938 MWp was installed by June 2026 according to the solar association AESI."
    ],
    "dasar_hukum": [
     {
@@ -3329,11 +3329,11 @@
       "Installed rooftop solar"
      ],
      "nilai": [
-      "445 MW dari 10.632 pelanggan",
-      "445 MW from 10,632 customers"
+      "938 MWp, naik dari 445 MW pada Mei 2025",
+      "938 MWp, up from 445 MW in May 2025"
      ],
-     "per": "2025-05",
-     "url": "https://insight.kontan.co.id/news/rapor-setahun-permen-esdm-plts-atap-iklim-usaha-dinilai-jadi-lebih-pasti"
+     "per": "2026-06",
+     "url": "https://industri.kontan.co.id/news/antrean-plts-atap-industri-218-mw-skema-pendaftaran-baru-dinilai-jadi-angin-segar"
     }
    ],
    "proyek": {},
@@ -4093,7 +4093,7 @@
     "At feasibility and siting stage; the draft presidential regulation on the implementing organization (NEPIO) had been sent to the President's office as of 22 December 2026."
    ],
    "ringkasan": [
-    "RUPTL 2025-2034 memuat PLTN awal sekitar 500 MW untuk 2032 sampai 2034, terbagi sistem Sumatera dan Kalimantan. Lokasi yang paling sering disebut adalah Bangka Tengah dan Bengkayang (Kalimantan Barat) dari puluhan kandidat tapak.",
+    "RUPTL 2025-2034 memuat PLTN awal sekitar 500 MW untuk 2032 sampai 2033, terbagi sistem Sumatera dan Kalimantan. Lokasi yang paling sering disebut adalah Bangka Tengah dan Bengkayang (Kalimantan Barat) dari puluhan kandidat tapak.",
     "The 2025-2034 RUPTL includes an initial PLTN of about 500 MW for 2032 to 2034, split between the Sumatra and Kalimantan systems. The most cited sites are Central Bangka and Bengkayang (West Kalimantan) among dozens of candidates."
    ],
    "dasar_hukum": [
@@ -4827,7 +4827,7 @@
       "Pembangun dan pemilik transmisi",
       "Transmission builder and owner"
      ],
-     "orang": "o_5497a8db00"
+     "orang": "o_da0236222d"
     },
     {
      "kel": "pendana",

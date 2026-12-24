@@ -42,6 +42,7 @@ export function pasangTabel() {
     const w = e.target.closest("[data-tb]");
     if (!w) return;
     const s = TB.get(w.dataset.tb);
+    if (!s) return;   // data-tb milik komponen lain
     const u = e.target.closest("button[data-urut]"), h = e.target.closest("button[data-hal]");
     if (u) {
       s.urut = s.urut?.k === u.dataset.urut ? { k: s.urut.k, arah: -s.urut.arah } : { k: u.dataset.urut, arah: 1 };

@@ -29,7 +29,7 @@ const EURUSD = 1.1267;
 const E = (pasar, usd, basis, sumber_id, tanggal, tingkat_bukti, ekstra = {}) => ({ pasar, harga: usd, mata_uang: 'USD', usd, basis, sumber_id, tanggal, tingkat_bukti, ...ekstra });
 const R = (pasar, min, max, basis, sumber_id, tanggal, tingkat_bukti, ekstra = {}) => E(pasar, (min + max) / 2, basis + ' [usd = titik tengah rentang]', sumber_id, tanggal, tingkat_bukti, { rentang: { min, max }, ...ekstra });
 const PVT = (pasar, eurKw, basis) => ({ pasar, harga: eurKw, mata_uang: 'EUR/kW', usd: r4((eurKw * EURUSD) / 1000), basis: basis + '; usd/W = EUR/kW x ' + EURUSD + ' / 1000 (kurs ECB 2026-11-04)', kurs: { eur_usd: EURUSD, sumber_id: 's-kurs-eur' }, sumber_id: 's-sunstore-pvtech', tanggal: '2026-10-31', tingkat_bukti: 'EST' });
-const ALASAN_ID = 'Tidak ada harga komponen Indonesia dari sumber terbuka non-marketplace yang terbaca: e-katalog LKPP tak terjangkau, HPS/nilai kontrak LPSE-INAPROC tak ditemukan, iesr.or.id 403 (panen dihentikan), laporan emiten hanya lewat berita, harga distributor resmi tak ada; tkdn_produk.json hanya memuat TKDN tanpa harga.';
+const ALASAN_ID = 'Harga komponen di Indonesia belum dipublikasikan oleh sumber resmi yang terbuka. Daftar produk ber-TKDN hanya memuat persentase TKDN, tanpa harga.';
 const P = (id, nama, satuan, dunia, ekstra = {}) => {
   const p = { id, nama, satuan, dunia, indonesia: [], alasan_indonesia_kosong: ALASAN_ID, selisih_persen: null, ...ekstra };
   if (p.indonesia.length) delete p.alasan_indonesia_kosong;
@@ -55,8 +55,8 @@ export const KOMPONEN_SELISIH = [
     { hs: '8410.11.00', uraian: 'Turbin hidrolik <= 1.000 kW', bm_persen: 10 },
     { hs: '8410.12.00/.13.00', uraian: 'Turbin hidrolik > 1.000 kW', bm_persen: 5 },
   ] },
-  { k: 'tkdn_premium', nilai_persen: null, catatan: 'Premi produk ber-TKDN belum ada pasangan harga terbuka; lihat tkdn_produk.json untuk persen TKDN. Celah.' },
-  { k: 'logistik', nilai_persen: null, catatan: 'Ongkos angkut ke Indonesia per produk belum bersumber. Indeks kontainer ada di logistik.json (WCI 2026-11-05: USD 4.389 per 40ft komposit); konversi ke USD/W butuh bobot dan volume kemasan yang tak terbuka. Celah.' },
+  { k: 'tkdn_premium', nilai_persen: null, catatan: 'Premi produk ber-TKDN belum ada pasangan harga terbuka; persen TKDN ada pada daftar produk ber-TKDN.' },
+  { k: 'logistik', nilai_persen: null, catatan: 'Ongkos angkut ke Indonesia per produk belum bersumber. Indeks kontainer tersedia (WCI 2026-11-05: USD 4.389 per 40ft komposit); konversi ke USD/W butuh bobot dan volume kemasan yang tidak diterbitkan.' },
 ];
 
 export function bangun() {
@@ -130,5 +130,5 @@ export function bangun() {
     ], pasangan: [0, 0], catatan: 'Selisih +5,8 persen = 2200/2079 - 1 (PLTA besar). Beda tahun dan basis USD; tapak PLTA sangat spesifik.' }),
     P('panel-listrik', 'Panel listrik', 'USD/unit', []),
   ];
-  return { lapis: 'publik', dibangun_pada: TANGGAL, sumber: SUMBER, kurs: KURS, komponen_selisih: KOMPONEN_SELISIH, pemasok_rujukan: 'public/data/global/pemasok_*.json (belum ada saat dibangun; hubungkan lewat id pemasok bila terbit)', produk, meta: { diperbarui: TANGGAL, tren_2020_2026: 'Dipakai dari harga_komponen.json (modul, pack, tic-*); tren sisi Indonesia kosong. Sisi Indonesia hanya biaya terpasang (katalog ESDM, satu proyek media); harga komponen Indonesia (modul, inverter, baterai) belum ada sumber terbuka non-marketplace terbaca.', celah: ['E-katalog LKPP tak terjangkau; HPS/nilai kontrak LPSE-INAPROC tak ditemukan lewat pencarian dan portal tak dijelajahi (robots/login)', 'Laporan tahunan SKRN, ARKO, KEEN, BREN, PGEO: biaya per MW terbaca hanya dari berita (bisnis.com ARKO 403, KEEN Pakkat 2 sekitar US$ 116 juta/45 MW = 2,58 juta/MW belum diverifikasi), tidak dimasukkan', 'Harga distributor resmi di situs sendiri: tidak ditemukan; hanya marketplace (dikecualikan)', 'NREL data residensial/komersial tidak terbaca; Lazard LCOE+ tidak dibaca', 'Premi TKDN dan ongkos logistik per produk tak bersumber'] } };
+  return { lapis: 'publik', dibangun_pada: TANGGAL, sumber: SUMBER, kurs: KURS, komponen_selisih: KOMPONEN_SELISIH, pemasok_rujukan: 'public/data/global/pemasok_*.json (belum ada saat dibangun; hubungkan lewat id pemasok bila terbit)', produk, meta: { diperbarui: TANGGAL, tren_2020_2026: 'Dipakai dari harga_komponen.json (modul, pack, tic-*); tren sisi Indonesia kosong. Sisi Indonesia hanya biaya terpasang (katalog ESDM, satu proyek media); harga komponen Indonesia (modul, inverter, baterai) belum ada sumber terbuka non-marketplace terbaca.', celah: ['E-katalog LKPP tak terjangkau; HPS/nilai kontrak LPSE-INAPROC tak ditemukan lewat pencarian dan portalnya memerlukan login atau tidak mengizinkan pengambilan otomatis', 'Laporan tahunan SKRN, ARKO, KEEN, BREN, PGEO: biaya per MW hanya tersedia dari berita (KEEN Pakkat 2 sekitar US$ 116 juta/45 MW = 2,58 juta/MW belum diverifikasi), tidak dimasukkan', 'Harga distributor resmi di situs sendiri: tidak ditemukan; hanya marketplace (dikecualikan)', 'NREL data residensial/komersial tidak terbaca; Lazard LCOE+ tidak dibaca', 'Premi TKDN dan ongkos logistik per produk tak bersumber'] } };
 }

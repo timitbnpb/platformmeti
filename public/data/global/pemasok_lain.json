@@ -12,7 +12,7 @@
   "logo": 76,
   "tahun_berdiri": 76
  },
- "catatan": "kapasitas_produksi, pangsa_dunia, kantor_pabrik_asean, mitra_lokal sengaja kosong: belum ada sumber publik yang dibaca; jangan diisi tanpa sumber.",
+ "catatan": "Kapasitas produksi, pangsa dunia, kantor atau pabrik ASEAN, dan mitra lokal sengaja kosong: belum ada sumber publik yang dibaca.",
  "rantai": {
   "bayu": {
    "bahan-baku-komposit": [],
@@ -1838,7 +1838,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (fetch failed)"
+    "situs perusahaan belum dapat diakses"
    ]
   },
   {
@@ -1889,7 +1889,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (blokir 403)",
+    "situs resmi menolak akses otomatis",
     "tidak ada entri Wikidata yang situsnya cocok"
    ]
   },
@@ -3477,7 +3477,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (robots)"
+    "situs resmi tidak mengizinkan akses otomatis"
    ]
   },
   {
@@ -4335,7 +4335,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (fetch failed)",
+    "situs perusahaan belum dapat diakses",
     "tidak ada entri Wikidata yang situsnya cocok"
    ]
   },
@@ -4695,7 +4695,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (The operation was aborted due to timeout)"
+    "situs perusahaan belum dapat diakses"
    ]
   },
   {
@@ -4747,7 +4747,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (http 412)",
+    "situs resmi belum dapat dibaca",
     "tidak ada entri Wikidata yang situsnya cocok"
    ]
   },
@@ -4873,7 +4873,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (fetch failed)"
+    "situs perusahaan belum dapat diakses"
    ]
   },
   {
@@ -5238,7 +5238,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (blokir 403)"
+    "situs resmi menolak akses otomatis"
    ]
   },
   {
@@ -6152,7 +6152,7 @@
     }
    ],
    "catatan": [
-    "beranda tak terbaca (The operation was aborted due to timeout)"
+    "situs perusahaan belum dapat diakses"
    ]
   },
   {

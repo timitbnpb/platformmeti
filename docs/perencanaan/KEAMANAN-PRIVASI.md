@@ -86,6 +86,19 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Masuk dua langkah TOTP (sisa audit 29), opt-in; milik sendiri semua peran, rahasia terenkripsi AES-GCM, kode pemulihan hanya hash; tidak ada peran yang membaca atau mereset TOTP akun lain {akun_totp} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 | Survei anggota tahunan (sisa audit 69); satu jawaban terstruktur per akun per tahun, hanya miliknya, tanpa teks bebas {survei_tahunan} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 | Agregat survei tahunan (sisa audit 69); hasil fungsi, sel di bawah 5 ditekan, tahun dengan penjawab di bawah 5 tidak keluar {survei_agregat} | - | - | B | - | - | B | B |
+| Pemungutan suara: akun dalam daftar pemilih memilih satu kali dan rahasia; hasil tertutup bagi semua sampai masa memilih selesai; acara disahkan admin yang bukan penyusunnya {suara} | - | T kirim | T kirim | T kirim | T kirim | T | T |
+| Kelompok kerja: daftar terbuka bagi akun masuk dan boleh minta bergabung; isi ruang hanya anggota aktif pokja dan admin; notulen ditulis ketua atau sekretaris pokja dan disahkan ketua {pokja} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Ruang kerja (tugas, KPI, pendataan): pengelola (PG, AD, SA) mengatur; lainnya hanya tugas dan KPI miliknya serta mengisi pendataan terbuka; PG, KR, AD, SA memeriksa capaian dan isian; tidak boleh memutus milik sendiri {ruang_kerja} | - | T daftar | T | T daftar | T daftar | T | T |
+| Dokumen setoran: mengirim dan menarik milik sendiri; yang disetujui terbaca akun masuk (berbagi METI hanya PG, AD, SA); admin memutus, bukan setorannya sendiri {setoran} | - | T kirim | T kirim | T kirim | T kirim | T | T |
+| Halaman organisasi dan METI Wilayah: versi terbit terbaca akun masuk; draf hanya pengelola organisasi atau akun tertaut provinsi; admin menyetujui, menolak, mencabut, bukan kirimannya sendiri {halaman_lembaga} | - | T daftar | T daftar | T daftar | T daftar | T tinjau | T tinjau |
+| Diskusi: membaca, berkomentar, menyukai, melapor; menyunting miliknya 15 menit dan menghapus miliknya; moderasi oleh admin {diskusi} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Pengumuman: dibaca akun masuk sesuai sasaran perannya; dibuat dan dicabut admin {pengumuman} | - | B | B | B | B | T | T |
+| Trafik: peramban akun masuk mengirim penanda kunjungan tanpa akun, IP, atau jalur per sesi; ringkasan hanya admin {trafik} | - | - | - | - | - | B | B |
+| Tarif dan materi acara: materi dibuka menurut aksesnya (akun, anggota ber-KTA aktif, atau peserta yang hadir); diatur admin {acara_materi} | - | B | B | B | B | T | T |
+| Bukti bayar acara: akun hanya miliknya; admin memutus, bukan pembayarannya sendiri {acara_bayar} | - | T kirim | T kirim | T kirim | T kirim | T | T |
+| Direktori anggota sukarela dan sertifikat: mengatur profil sendiri; daftar hanya bagi pemegang KTA aktif dan admin; tanpa surel atau nomor HP; sertifikat diperiksa admin {direktori_anggota} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Event buatan anggota: pembuat mengatur miliknya; akun lain hanya yang tayang dan terlihat atau diundang; admin memutus; pembuat dan admin melihat nama, instansi, dan telepon peserta, dan pembacaannya dijejak {event_usul} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Kartu anggota (KTA): akun hanya kartunya sendiri dan boleh mencari nama di basis anggota untuk klaim; terbit, setujui, cabut oleh admin; halaman verifikasi bertoken terbuka tanpa masuk {kta_anggota} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 
 Penjelasan dan aturan sel:
 

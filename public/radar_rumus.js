@@ -1,5 +1,6 @@
 /* Rumus murni radar kabupaten dan dedieselisasi (tanpa DOM): dipakai pipa (scripts/pipa/*.mjs), halaman /radar, dan uji.
    Semua bobot dan asumsi di sini adalah HIPOTESIS terbuka, bukan prakiraan pasar. */
+import { KURS_USD_IDR } from "./inti/kurs.js";
 export const TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi"];
 export const BOBOT_SEMUA = { pvout: 0.2, celah: 0.2, bpp: 0.2, harga: 0.1, akses: 0.1, pasar: 0.1, amdal: 0.05, perda: 0.05 };
 export const BOBOT_TEK = { sumber: 0.4, bpp: 0.2, harga: 0.1, akses: 0.1, pasar: 0.1, amdal: 0.05, perda: 0.05 };
@@ -37,7 +38,7 @@ export const skorTek = (tek, pn, kn) => skor(komponen(tek, pn, kn), tek === "sem
 /* ---------- dedieselisasi (HIPOTESIS terbuka) ---------- */
 export const ASUMSI = {
   sfc_l_kwh: 0.28, // konsumsi spesifik PLTD, kisaran 0,25 sampai 0,32 liter per kWh
-  kurs: 16000, // Rp per USD
+  kurs: KURS_USD_IDR, // Rp per USD
   efisiensi_sistem: 0.8, // rugi baterai, inverter, dan kotoran modul pada hitungan MWp
   biaya_sen_usd_kwh: { rendah: 14, dasar: 18, tinggi: 24 }, // biaya PLTS + baterai di pulau terisolasi
   pangsa: [0.25, 0.5, 0.75],

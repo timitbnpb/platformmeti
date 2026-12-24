@@ -2,6 +2,7 @@
 // Menyusun public/data/topik/surya.json dari data repo (dihitung, bukan diketik) + sumber publik bertanggal.
 // Pakai: node scripts/pipa/topik_surya.mjs [--selftest]
 // Aturan: tiap angka bersumber (kunci peta sumber); analisis sendiri berlabel "analisis METI (Hipotesis)"; bab tanpa data dikosongkan.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import { bersih as rapikan } from './topik_bersih.mjs';
 import path from 'node:path';
@@ -27,7 +28,8 @@ export const SUMBER = {
   irenaasean: S('IRENASTAT kapasitas energi terbarukan ASEAN', 'IRENA', 'https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/', TGL, 'resmi', 'IRENA data terbuka'),
   kebijakan: S('Target KEN, RUKN, RUPTL 2025-2034 (teks PP 40/2025, Kepmen 85.K/2025, RUPTL)', 'Pemerintah RI, ESDM, PLN', 'https://peraturan.bpk.go.id/Details/328789', TGL, 'resmi'),
   ruptl: S('RUPTL PT PLN (Persero) 2025-2034', 'PLN, ESDM', 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf', '2025-05-01', 'resmi'),
-  hitung: S('Kalkulator PLTS atap METI: tarif PLN Q3 2026 dan asumsi berlabel Hipotesis', 'METI, tarif PLN dari ESDM', 'https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-terapkan-penyesuaian-tarif-listrik-kepada-golongan-masyarakat-mampu-berdaya-3500-va-ke-atas-dan-golongan-pemerintah', '2026-09-30', 'media'),
+  hitung: S('Kalkulator PLTS atap METI: tarif PLN Q4 2026 dan asumsi berlabel Hipotesis', 'METI, tarif PLN dari ESDM', 'https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-terapkan-penyesuaian-tarif-listrik-kepada-golongan-masyarakat-mampu-berdaya-3500-va-ke-atas-dan-golongan-pemerintah', '2026-09-30', 'media'),
+  tarifq4: S('Tarif listrik triwulan IV 2026 tetap (siaran pers PLN)', 'PT PLN (Persero)', 'https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap', '2026-12-25', 'resmi'),
   permen2: S('Permen ESDM 2/2024 tentang PLTS Atap (naskah BPK)', 'BPK JDIH', 'https://peraturan.bpk.go.id/Details/288519', '2024-01-29', 'resmi'),
   bisnis2: S('Kementerian ESDM terbitkan aturan PLTS atap: ekspor tidak dihitung, kuota Pasal 7 sampai 11, transisi 10 tahun Pasal 47 (ringkasan pers)', 'Kontan, Bisnis, detik', 'https://industri.kontan.co.id/news/kementerian-esdm-terbitkan-aturan-terkait-plts-atap', '2024-02-23', 'media'),
   iesr2: S('IESR sayangkan revisi Permen PLTS atap condong berpihak ke PLN', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20240223/44/1743527/iesr-sayangkan-revisi-permen-plts-atap-condong-berpihak-ke-pln', '2024-02-23', 'media'),
@@ -74,7 +76,7 @@ export const SUMBER = {
   eswiki: S('Solar power in Spain', 'Wikipedia', 'https://en.wikipedia.org/wiki/Solar_power_in_Spain', TGL, 'via-pihak-ketiga', 'CC BY-SA 4.0'),
   eiser: S('Spain loses its first renewable energy case in international courts (Eiser, 4 Mei 2017)', 'pv magazine', 'https://www.pv-magazine.com/2017/05/05/spain-loses-its-first-renewable-energy-case-in-international-courts/', '2017-05-05', 'media'),
   nextera: S('Spain ordered to pay EUR290m-plus over subsidy u-turn (6 Jun 2019)', 'PV Tech', 'https://www.pv-tech.org/spain-ordered-to-pay-290m-plus-over-subsidy-u-turn', '2019-06-06', 'media'),
-  direktori: S('Direktori METI: organisasi, proyek, inovasi (irisan otomatis)', 'METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-07', 'via-pihak-ketiga'),
+  direktori: S('Direktori METI: organisasi, proyek, inovasi (irisan otomatis)', 'METI', ASAL, '2026-11-07', 'via-pihak-ketiga'),
   pendanaan: S('Basis pendanaan METI (338 skema dan proyek pendana)', 'METI, ADB, World Bank, AIIB dan lain-lain', 'https://www.adb.org/projects', '2026-11-08', 'via-pihak-ketiga'),
 };
 
@@ -200,10 +202,10 @@ function susunDasar() {
     T('Sumber: IRENA (kapasitas, biaya), Global Solar Atlas (PVOUT), Our World in Data dan Ember (porsi surya), JDIH BPK (aturan), berkas METI (proyek, tarif, pendanaan), rilis pemilik proyek (Masdar), EBRD, ADB, dan media kredibel. Angka dari media atau ringkasan pers diberi bukti media.', 'Sources: IRENA (capacity, cost), Global Solar Atlas (PVOUT), Our World in Data and Ember (solar share), JDIH BPK (regulations), METI files (projects, tariffs, funding), project owner releases (Masdar), EBRD, ADB and credible media. Figures from media or press summaries carry media evidence.'),
     T('Batas data: biaya dan tarif Cirata, hasil Sumba 2025, tarif Benban per kuartal, harga menang GEA-4, dan temuan BPK khusus PLTS terpusat tidak ditemukan; sengaja dikosongkan. Analisis berlabel Hipotesis. Pembacaan 8 Nov 2026.', 'Data limits: Cirata cost and tariff, Sumba 2025 outcomes, Benban quarterly tariffs, GEA-4 winning prices and BPK findings specific to centralised PLTS were not found; deliberately blank. Analysis is labelled Hypothesis. Read on 8 Nov 2026.'),
   ] };
-  bab['11'] = { tipe: 'teks', sumber: sm('rantai', 'tarifas', 'hitung'), paragraf: [
+  bab['11'] = { tipe: 'teks', sumber: sm('rantai', 'tarifas', 'hitung', 'tarifq4'), paragraf: [
     T(`Industri modul: ${r.rantai.pabrikan} pabrikan, ${r.rantai.total_mwp} MWp per tahun, ${r.rantai.lokal_mwp} MWp untuk pasar lokal, ${r.rantai.ekspor_mwp} MWp untuk ekspor (${r.rantai.ekspor_hanya_mwp} MWp khusus ekspor).`, `Module industry: ${r.rantai.pabrikan} factories, ${r.rantai.total_mwp} MWp per year, ${r.rantai.lokal_mwp} MWp domestic, ${r.rantai.ekspor_mwp} MWp export (${r.rantai.ekspor_hanya_mwp} MWp export-only).`),
     T('Pasar ekspor terpukul: AS mengenakan bea masuk antidumping 94,36 persen dan bea imbalan 73,2 sampai 173,7 persen (putusan akhir Departemen Perdagangan AS, 16 September 2026) atas sel dan modul surya Indonesia.', 'Export market hit: the US imposed antidumping duties of 94.36 percent and countervailing duties of 73.2 to 173.7 percent (US Commerce Department final determination, 16 September 2026) on Indonesian solar cells and modules.'),
-    T('Tarif PLN nonsubsidi Q3 2026: rumah R-2 3.500-5.500 VA Rp 1.699,53 per kWh, pemerintah P-2 Rp 1.522,88 (siaran pers ESDM 2022; tarif nonsubsidi tetap sampai Q3 2026); patokan penghematan PLTS atap.', 'PLN non-subsidised tariffs Q3 2026: home R-2 3,500-5,500 VA IDR 1,699.53 per kWh, government P-2 IDR 1,522.88 (ESDM press release 2022; non-subsidised tariff unchanged through Q3 2026); the benchmark for rooftop savings.'),
+    T('Tarif PLN nonsubsidi Q4 2026 sama dengan triwulan III: rumah R-2 3.500-5.500 VA Rp 1.699,53 per kWh, pemerintah P-2 Rp 1.522,88 (siaran pers ESDM 2022; PLN menyatakan tarif Q4 2026 tetap); patokan penghematan PLTS atap.', 'PLN non-subsidised tariffs Q4 2026, unchanged from Q3: home R-2 3,500-5,500 VA IDR 1,699.53 per kWh, government P-2 IDR 1,522.88 (ESDM press release 2022; PLN states Q4 2026 tariffs are unchanged); the benchmark for rooftop savings.'),
   ] };
   // D
   const reg = [
@@ -215,7 +217,6 @@ function susunDasar() {
     baris: [
       { dok: T('Permen ESDM 2/2024', 'Energy Ministry Reg. 2/2024'), tgl: '2024-01-29', isi: T('PLTS atap tersambung jaringan IUPTLU; ekspor tidak dihitung; kuota per sistem; transisi 10 tahun bagi pengguna lama.', 'Rooftop solar connected to a licensed utility grid; exports not counted; quota per system; 10-year transition for existing users.'), url: 'https://peraturan.bpk.go.id/Details/288519' },
       { dok: T('Perpres 112/2022', 'Presidential Reg. 112/2022'), tgl: '2022-09-13', isi: T('Percepatan energi terbarukan; batas harga pembelian listrik EBT; dalam revisi sejak 2026.', 'Renewable acceleration; price ceilings for renewable power purchase; under revision since 2026.'), url: 'https://peraturan.bpk.go.id/Details/225308' },
-      { dok: T('Permenperin 34/2024', 'Industry Ministry Reg. 34/2024'), tgl: '2024-07-25', isi: T('Tata cara menghitung TKDN modul surya.', 'Method for calculating local content of solar modules.'), url: 'https://peraturan.bpk.go.id/Details/296131' },
       { dok: T('Permenperin 6/2022', 'Industry Ministry Reg. 6/2022'), tgl: '2022-03-11', isi: T('Spesifikasi, peta jalan, dan penghitungan TKDN (termasuk PLTS).', 'Specification, roadmap and local content calculation (including PLTS).'), url: 'https://peraturan.bpk.go.id/Details/227541' },
       { dok: T('Permen ESDM 26/2021', 'Energy Ministry Reg. 26/2021'), tgl: '2021-08-13', isi: T('PLTS atap versi sebelumnya; dicabut oleh Permen 2/2024.', 'Previous rooftop regulation; replaced by Reg. 2/2024.'), url: 'https://peraturan.bpk.go.id/Details/257416' },
     ], catatan: T('Ringkasan pokok bukan kutipan pasal; cocokkan dengan naskah sebelum dikutip.', 'Key points are a summary, not article quotes; check against the text before citing.') };
@@ -254,7 +255,7 @@ function susunDasar() {
     catatan: T(`LCOE surya (sen USD per kWh): India ${r.lc('India', 2010)} (2010) ke ${r.lc('India', 2025)} (2025); Thailand ${r.lc('Thailand', 2025)} (2025); dunia ${r.lc('Dunia', 2025)} (2025). LCOE surya Indonesia tidak ada di rilis IRENA yang dibaca.`, `Solar LCOE (USD cents per kWh): India ${r.lc('India', 2010)} (2010) to ${r.lc('India', 2025)} (2025); Thailand ${r.lc('Thailand', 2025)} (2025); world ${r.lc('Dunia', 2025)} (2025). Indonesia solar LCOE is not in the IRENA release read.`) };
   // F
   bab['20'] = { tipe: 'tabel', per: 10, sumber: sm('owid', 'irenaasean'), catatan: T('Porsi surya dalam pembangkitan listrik (Ember via Our World in Data); kapasitas EBT total (IRENA). Brunei tanpa data kapasitas.', 'Solar share of electricity generation (Ember via Our World in Data); total renewable capacity (IRENA). Brunei has no capacity data.'),
-    kolom: [{ k: 'neg', l: T('Negara', 'Country') }, { k: 'surya', l: T('Porsi surya (persen)', 'Solar share (percent)'), num: true, d: 2 }, { k: 'th', l: T('Tahun data', 'Data year') }, { k: 'ebt', l: T('Porsi EBT total (persen)', 'Total renewable share (percent)'), num: true, d: 1 }, { k: 'kap', l: T('Kapasitas EBT (MW)', 'Renewable capacity (MW)'), num: true, d: 0 }],
+    kolom: [{ k: 'neg', l: T('Negara', 'Country') }, { k: 'surya', l: T('Porsi surya (persen)', 'Solar share (percent)'), num: true, d: 2 }, { k: 'th', l: T('Tahun data', 'Data year') }, { k: 'ebt', l: T('Porsi terbarukan total (persen)', 'Total renewable share (percent)'), num: true, d: 1 }, { k: 'kap', l: T('Kapasitas EBT (MW)', 'Renewable capacity (MW)'), num: true, d: 0 }],
     baris: r.asean.slice().sort((a, b) => b.bauran_listrik_persen.surya.nilai - a.bauran_listrik_persen.surya.nilai).map((x) => ({ neg: nama[x.nama] || x.nama, surya: x.bauran_listrik_persen.surya.nilai, th: String(x.bauran_listrik_persen.surya.tahun), ebt: x.bauran_listrik_persen.ebt_total.nilai, kap: r.asean2[x.iso3]?.kapasitas_ebt_mw?.nilai ?? '' })) };
   const kam = r.asean.find((x) => x.iso3 === 'KHM'), tha = r.asean.find((x) => x.iso3 === 'THA');
   bab['22'] = { tipe: 'teks', sumber: sm('owid'), paragraf: [
@@ -440,7 +441,7 @@ function susunDasar() {
     lead: T('PLTS skala utilitas, atap, terapung, dan hibrida desa: angka Indonesia, aturan, benchmark, dan pelajaran dari proyek berhasil dan gagal.', 'Utility-scale, rooftop, floating and village hybrid solar: Indonesia figures, rules, benchmarks and lessons from successful and failed projects.'),
     kunci,
     penting: [
-      T(`Kapasitas surya ${k25.kapasitas_mw} MW (${k25.tahun}) baru ${idn.bauran_listrik_persen.surya.nilai} persen listrik (2024).`, `Solar capacity of ${k25.kapasitas_mw} MW (${k25.tahun}) is only ${idn.bauran_listrik_persen.surya.nilai} percent of electricity (2024).`),
+      T(`Porsi surya dalam produksi listrik Indonesia 2024 (IRENA): ${idn.bauran_listrik_persen.surya.nilai} persen.`, `Solar share of Indonesia's electricity production in 2024 (IRENA): ${idn.bauran_listrik_persen.surya.nilai} percent.`),
       T('PLTS atap kini berkuota dan ekspor ke jaringan tidak dibayar (Permen ESDM 2/2024).', 'Rooftop solar is now quota-based and exports to the grid are unpaid (Energy Ministry Reg. 2/2024).'),
       T('Proyek besar berhasil bila PPA, jaringan, dan pengelola jelas; mangkrak bila serah terima tanpa pengelola dan anggaran O&M.', 'Large projects succeed with clear PPA, grid and operators; they stall when handed over without an operator and O&M budget.'),
     ],

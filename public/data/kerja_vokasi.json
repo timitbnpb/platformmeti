@@ -497,9 +497,9 @@
   }
  ],
  "meta": {
-  "catatan": "Titik pasokan = prodi tercatat + LSP aktif bersekema EBT per provinsi. Bukan jumlah lulusan; jumlah lulusan tidak diterbitkan di sumber yang dipakai (lulusan_per_tahun = null). Daftar prodi adalah kurasi, bukan sensus lengkap.",
+  "catatan": "Titik pasokan = prodi tercatat + LSP aktif bersekema EBT per provinsi. Bukan jumlah lulusan; jumlah lulusan tidak diterbitkan di sumber yang dipakai . Daftar prodi adalah kurasi, bukan sensus lengkap.",
   "celah": [
-   "PDDikti tidak dipanen: SPA yang memanggil api-pddikti (401 tanpa kredensial) dan robots melarang /search/. Daftar prodi lengkap dan jumlah lulusan menunggu data terbuka resmi atau izin tertulis.",
+   "Data PDDikti belum tersedia sebagai data terbuka. Daftar prodi lengkap dan jumlah lulusan menunggu data terbuka resmi atau izin tertulis.",
    "SMK program keahlian energi terbarukan: Dapodik dan referensi Kemdikbud tidak terjangkau/tanpa sumber publik terstruktur; belum ada baris.",
    "10 LSP tanpa provinsi terbaca dari alamat badan."
   ]

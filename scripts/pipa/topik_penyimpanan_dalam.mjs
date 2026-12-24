@@ -4,6 +4,7 @@ import { T, S, G, FQ, P, sm, ke, TGL, baca, tambahSumber, pemainTabel, liniReg, 
 const SUMBER_BARU = {
   iea_bat: S('IEA, Batteries and Secure Energy Transitions (2024): nilai pasar baterai USD 120 miliar kini menjadi hampir USD 500 miliar pada 2030 dalam skenario NZE; 500 GW surya terancam bila baterai kurang', 'IEA', 'https://www.iea.org/reports/batteries-and-secure-energy-transitions', '2024-04-25', 'resmi', 'CC BY 4.0'),
   bnef115: S('BloombergNEF, harga paket baterai lithium-ion turun ke USD 115 per kWh pada survei 2024 (ringkasan publik)', 'BloombergNEF', 'https://about.bnef.com/blog/lithium-ion-battery-pack-prices-see-largest-drop-since-2017-falling-to-115-per-kilowatt-hour-bloombergnef/', '2024-12-10', 'kajian'),
+  bnef117: S('BloombergNEF, harga paket baterai lithium-ion naik 5 persen menjadi USD 117 per kWh (1 Des 2026)', 'BloombergNEF', 'https://about.bnef.com/insights/clean-transport/battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy-changes-push-up-costs-bloombergnef/', '2026-12-01', 'kajian'),
   iea_grid: S('IEA, Grid-scale storage (tracker teknologi penyimpanan skala jaringan)', 'IEA', 'https://www.iea.org/energy-system/electricity/grid-scale-storage', TGL, 'resmi'),
 };
 
@@ -17,14 +18,14 @@ export function perdalam(bab, SUMBER) {
   const capexTot = MWH * 1000 * CAPEX, lcosEx = (capexTot * CRF + capexTot * OM) / keluarTahun;
 
   ke(bab, '2', 'faq', 'butir', FQ([
-    ['Berapa harga baterai sekarang?', 'How much do batteries cost now?', 'BloombergNEF mencatat harga paket baterai lithium-ion rata-rata dunia USD 115 per kWh pada survei akhir 2024, turun 20 persen dalam setahun. Harga sistem BESS utuh (termasuk inverter dan konstruksi) jauh lebih tinggi dan belum dikumpulkan di basis ini.', 'BloombergNEF recorded a global average lithium-ion pack price of USD 115 per kWh in its late 2024 survey, down 20 percent in a year. The full BESS system price (including inverters and construction) is much higher and not collected in this base.'],
+    ['Berapa harga baterai sekarang?', 'How much do batteries cost now?', 'BloombergNEF mencatat harga paket baterai lithium-ion rata-rata dunia USD 117 per kWh pada 2026, naik 5 persen dalam setahun (USD 115 pada survei 2024). Harga sistem BESS utuh (termasuk inverter dan konstruksi) jauh lebih tinggi dan belum dikumpulkan di basis ini.', 'BloombergNEF recorded a global average lithium-ion pack price of USD 117 per kWh in 2026, up 5 percent in a year (USD 115 in the 2024 survey). The full BESS system price (including inverters and construction) is much higher and not collected in this base.'],
     ['Apa beda LFP dan NMC?', 'What is the difference between LFP and NMC?', 'LFP (lithium besi fosfat) lebih aman dan tahan siklus panjang sehingga umum untuk penyimpanan jaringan; NMC (nikel mangan kobal) lebih padat energi sehingga umum untuk kendaraan. Indonesia memiliki nikel sehingga mendorong NMC untuk hilirisasi.', 'LFP (lithium iron phosphate) is safer and longer lived, so common for grid storage; NMC (nickel manganese cobalt) is more energy dense so common in vehicles. Indonesia has nickel, which pushes NMC for downstream industry.'],
     ['Berapa lama baterai bertahan?', 'How long do batteries last?', 'Sel LFP modern umumnya dirancang ribuan siklus; umur praktis 10 sampai 15 tahun dengan penurunan kapasitas bertahap. Contoh bab 5 memakai degradasi 2 persen per tahun sebagai asumsi hipotesis.', 'Modern LFP cells are typically designed for thousands of cycles; practical life is 10 to 15 years with gradual capacity fade. The chapter 5 example uses 2 percent a year degradation as a hypothetical assumption.'],
     ['Apa itu BESS co-located dengan PLTS?', 'What is a BESS co-located with solar?', 'Baterai dipasang di lokasi PLTS agar surplus siang dapat digeser ke malam dan jaringan stabil; contoh di Indonesia adalah 14,2 MWh di PLTS IKN 50 MW.', 'A battery installed at the solar site shifts midday surplus to night and stabilises the grid; the Indonesian example is 14.2 MWh at the 50 MW IKN solar plant.'],
     ['Apa risiko bila penyimpanan tidak cukup?', 'What is the risk if storage is short?', 'IEA menghitung kasus baterai rendah dapat menunda hampir 500 GW surya yang dibutuhkan untuk melipattigakan terbarukan 2030, memperpanjang pemakaian batubara dan gas.', 'The IEA calculates that a low battery case could delay close to 500 GW of solar needed to triple renewables by 2030, prolonging coal and gas use.'],
     ['Apakah baterai bekas kendaraan bisa dipakai lagi?', 'Can used EV batteries be reused?', 'Bisa untuk penyimpanan stasioner (second life) setelah kapasitas turun sekitar 70 sampai 80 persen, tetapi uji kondisi dan standar keselamatan wajib; daur ulang diatur baku mutu emisi Permen LHK 12/2021.', 'Yes, for stationary storage (second life) after capacity falls to about 70 to 80 percent, but condition testing and safety standards are required; recycling is governed by Environment Ministry Reg. 12/2021 emission standards.'],
     ['Siapa pengembang penyimpanan di Indonesia?', 'Who develops storage in Indonesia?', 'PLN (pembeli utama dan pengembang), IBC dan mitra asing untuk rantai sel, pengembang PLTS yang menambah baterai, dan integrator seperti Wartsila, Sungrow, dan Envision; daftar lengkap ber-id di bab 9.', 'PLN (main buyer and developer), IBC and foreign partners for the cell chain, solar developers adding batteries and integrators such as Wartsila, Sungrow and Envision; the full list with ids is in chapter 9.'],
-  ]), sm('bnef115', 'iea_bat', 'ikn', 'ed'));
+  ]), sm('bnef115', 'bnef117', 'iea_bat', 'ikn', 'ed'));
 
   ke(bab, '3', 'glosarium', 'butir', G([
     ['LFP', 'Lithium besi fosfat, kimia sel aman dan berumur panjang untuk penyimpanan jaringan.', 'Lithium iron phosphate, a safe and long-lived cell chemistry for grid storage.'],
@@ -79,10 +80,10 @@ export function perdalam(bab, SUMBER) {
 
   ke(bab, '11', 'teks', 'paragraf', P(
     [`Struktur pesanan PLN: BESS ${bess} MW (${rf(bess / tot * 100, 0)} persen) dan PLTA pompa ${psh} MW (${rf(psh / tot * 100, 0)} persen) dari ${tot} MW penyimpanan bernama dalam RUPTL 2025-2034 (EST, hitung dari faq).`, `PLN order structure: BESS ${bess} MW (${rf(bess / tot * 100, 0)} percent) and pumped hydro ${psh} MW (${rf(psh / tot * 100, 0)} percent) of ${tot} MW named storage in the 2025-2034 RUPTL (EST, from the FAQ).`],
-    ['Pasar global: nilai paket baterai kendaraan dan penyimpanan sekitar USD 120 miliar saat ini dan hampir USD 500 miliar pada 2030 dalam skenario NZE (IEA). Harga paket USD 115 per kWh pada akhir 2024 (BloombergNEF).', 'Global market: battery pack value for vehicles and storage is about USD 120 billion today and nearly USD 500 billion in 2030 in the NZE scenario (IEA). Pack price was USD 115 per kWh in late 2024 (BloombergNEF).'],
+    ['Pasar global: nilai paket baterai kendaraan dan penyimpanan sekitar USD 120 miliar saat ini dan hampir USD 500 miliar pada 2030 dalam skenario NZE (IEA). Harga paket USD 117 per kWh pada 2026 (BloombergNEF).', 'Global market: battery pack value for vehicles and storage is about USD 120 billion today and nearly USD 500 billion in 2030 in the NZE scenario (IEA). Pack price was USD 117 per kWh in 2026 (BloombergNEF).'],
     ['Pasokan sel domestik: HLI Green Power Karawang 10 GWh per tahun dan tahap I proyek Dragon 6,9 GWh; jumlah 16,9 GWh pasokan terencana, jauh melampaui kebutuhan BESS domestik sehingga pasar ekspor dan kendaraan menjadi penentu.', 'Domestic cell supply: HLI Green Power Karawang 10 GWh a year and Dragon stage I 6.9 GWh; a planned 16.9 GWh total, far above domestic BESS need, so export and vehicle markets decide viability.'],
     ['Investasi: proyek Dragon CATL dinilai USD 5,9 miliar (pemberitaan); keluarnya LG Energy Solution dari paket sekitar USD 8,45 miliar menunjukkan risiko mitra asing.', 'Investment: the CATL Dragon project is valued at USD 5.9 billion (reporting); the exit of LG Energy Solution from a package of about USD 8.45 billion shows partner risk.'],
-  ), sm('ruptl', 'iea_bat', 'bnef115', 'dragon2', 'lgpet', 'hliauto'));
+  ), sm('ruptl', 'iea_bat', 'bnef115', 'bnef117', 'dragon2', 'lgpet', 'hliauto'));
 
   ke(bab, '12', 'tabel', 'baris', regTabel([
     ['permen-klhk-12-2021', 'Baku mutu emisi daur ulang baterai lithium', 'Emission standards for lithium battery recycling'],
@@ -96,6 +97,7 @@ export function perdalam(bab, SUMBER) {
     ['perpres-79-2023', 'Perpres 79/2023 memperbarui program KBL berbasis baterai', 'Perpres 79/2023 updates the battery EV programme'],
   ]).concat([
     { tanggal: '2024-12-10', judul: T('BloombergNEF: harga paket baterai dunia USD 115 per kWh', 'BloombergNEF: global battery pack price USD 115 per kWh'), url: SUMBER.bnef115.url },
+    { tanggal: '2026-12-01', judul: T('BloombergNEF: harga paket baterai dunia USD 117 per kWh', 'BloombergNEF: global battery pack price USD 117 per kWh'), url: SUMBER.bnef117.url },
     { tanggal: '2024-04-25', judul: T('IEA menerbitkan Batteries and Secure Energy Transitions', 'IEA publishes Batteries and Secure Energy Transitions'), url: SUMBER.iea_bat.url },
     { tanggal: '2025-01-20', judul: T('PLTS IKN 50 MW beroperasi dengan BESS 14,2 MWh', 'IKN 50 MW solar plant operates with 14.2 MWh BESS'), url: SUMBER.ikn.url },
   ]), sm('regul'));
@@ -131,6 +133,6 @@ export function perdalam(bab, SUMBER) {
   ), sm('ed', 'ruptl'));
   ke(bab, '32', 'teks', 'paragraf', P(
     ['Daftar pantau: (1) COD Upper Cisokan 2030; (2) status BESS RUPTL yang pertama beroperasi; (3) kemajuan proyek Dragon dan pengganti LG; (4) harga paket baterai BloombergNEF berikutnya; (5) standar keselamatan BESS nasional; (6) penyelidikan Moss Landing; (7) kajian PLTA pompa air laut Puger; (8) peta jalan hilirisasi baterai; (9) kebijakan daur ulang; (10) RUU EBET.', 'Watch list: (1) Upper Cisokan COD 2030; (2) the first RUPTL BESS reaching operation; (3) progress of Dragon and the LG replacement; (4) the next BloombergNEF pack price; (5) a national BESS safety standard; (6) the Moss Landing investigation; (7) the Puger seawater pumped hydro study; (8) the battery downstream roadmap; (9) recycling policy; (10) the RUU EBET.'],
-  ), sm('lgpet', 'dragon2', 'bnef115', 'ruuebet'));
+  ), sm('lgpet', 'dragon2', 'bnef115', 'bnef117', 'ruuebet'));
   return {};
 }

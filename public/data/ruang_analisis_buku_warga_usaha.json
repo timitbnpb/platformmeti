@@ -79,8 +79,8 @@
    "desimal": 0,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q3 2026.",
-    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q3 2026."
+    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q4 2026.",
+    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q4 2026."
    },
    "tautan": [
     "/surya",
@@ -119,8 +119,8 @@
    "desimal": 1,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q3 2026.",
-    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q3 2026."
+    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q4 2026.",
+    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q4 2026."
    },
    "tautan": [
     "/surya",
@@ -164,8 +164,8 @@
    "desimal": 1,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q3 2026. Porsi pakai sendiri diubah dari 40% sampai 100%. Angka di atas 25 tahun berarti belum balik modal selama umur sistem.",
-    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q3 2026. Self-use share varied from 40% to 100%. A figure above 25 years means no payback within the system life."
+    "id": "Asumsi (hipotesis): harga Rp15 juta per kWp, rawat 1% per tahun, 70% produksi dipakai sendiri, kelebihan tidak dibayar, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. PVOUT satu titik per provinsi. Tarif nonsubsidi Q4 2026. Porsi pakai sendiri diubah dari 40% sampai 100%. Angka di atas 25 tahun berarti belum balik modal selama umur sistem.",
+    "en": "Assumptions (hypothesis): Rp15 million per kWp, 1% upkeep a year, 70% self-consumed, surplus unpaid, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. One PVOUT point per province. Non-subsidised tariff, Q4 2026. Self-use share varied from 40% to 100%. A figure above 25 years means no payback within the system life."
    },
    "tautan": [
     "/surya",
@@ -339,8 +339,8 @@
    "desimal": 1,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Asumsi (hipotesis): harga Rp11 juta per kWp, rawat 1% per tahun, 95% produksi dipakai di siang hari, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. Sinar matahari memakai nilai tengah provinsi. Tarif Q3 2026 tanpa faktor waktu beban puncak. Untuk B-3 dan I-3 dipakai tarif LWBP Rp1.035,78 per kWh; angka Rp1.114,74 adalah biaya daya reaktif (kVArh). Daya B-2 paling besar 200 kVA, jadi baris B-2 hanya pembanding.",
-    "en": "Assumptions (hypothesis): Rp11 million per kWp, 1% upkeep a year, 95% used during the day, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. Sunshine uses the median province. Q3 2026 tariff without peak-time factor. B-3 and I-3 use the off-peak (LWBP) rate of Rp1,035.78 per kWh; Rp1,114.74 is the reactive power (kVArh) charge. B-2 connections are capped at 200 kVA, so the B-2 row is for comparison only."
+    "id": "Asumsi (hipotesis): harga Rp11 juta per kWp, rawat 1% per tahun, 95% produksi dipakai di siang hari, degradasi 0,5% per tahun, tarif tetap, ganti inverter 8% modal di tahun ke-12. Sinar matahari memakai nilai tengah provinsi. Tarif Q4 2026 tanpa faktor waktu beban puncak. Untuk B-3 dan I-3 dipakai tarif LWBP Rp1.035,78 per kWh; angka Rp1.114,74 adalah biaya daya reaktif (kVArh). Daya B-2 paling besar 200 kVA, jadi baris B-2 hanya pembanding.",
+    "en": "Assumptions (hypothesis): Rp11 million per kWp, 1% upkeep a year, 95% used during the day, 0.5% yearly degradation, flat tariff, inverter replacement at 8% of capex in year 12. Sunshine uses the median province. Q4 2026 tariff without peak-time factor. B-3 and I-3 use the off-peak (LWBP) rate of Rp1,035.78 per kWh; Rp1,114.74 is the reactive power (kVArh) charge. B-2 connections are capped at 200 kVA, so the B-2 row is for comparison only."
    },
    "tautan": [
     "/surya",

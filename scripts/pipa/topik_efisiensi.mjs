@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Naskah topik Efisiensi energi -> public/data/topik/efisiensi.json (TOPIK-SKEMA.md). Pakai: node scripts/pipa/topik_efisiensi.mjs [--selftest]
 // Teks dari sumber publik yang dibaca 8 Nov 2026; tabel regulasi dari public/data/regulasi.json. Sintesis berlabel "Analisis METI (Hipotesis)".
+import { bersih } from './topik_bersih.mjs';
 import { dalam } from './topik_efisiensi_dalam.mjs';
 import { T, hp, S, ED, baca, regS, nf, nfe, teks, faq, glos, rumus, langkah, tabel, grafik, linimasa, kol, L, kunci, kas, rakit, selftest as st, jalankan, tabelRegulasi, kolRegulasi, validasi as val } from './topik_enam_lib.mjs';
 
@@ -180,7 +181,7 @@ function susunAsal() {
     { item: T('Emisi sektor energi ditahan pada', 'Energy sector emissions held to'), nilai: '129 juta ton CO2e', tahun: '2030' },
     { item: T('Puncak emisi sektor energi', 'Energy sector emission peak'), nilai: '-', tahun: '2035' },
     { item: T('Penurunan intensitas energi', 'Energy intensity reduction'), nilai: T('68 sampai 69 persen', '68 to 69 percent'), tahun: '2060' },
-    { item: T('Porsi EBT dalam bauran', 'Renewables share of the mix'), nilai: T('70 sampai 72 persen', '70 to 72 percent'), tahun: '2060' },
+    { item: T('Porsi energi terbarukan dalam bauran', 'Renewables share of the mix'), nilai: T('70 sampai 72 persen', '70 to 72 percent'), tahun: '2060' },
     { item: T('Laju RUEN', 'RUEN rate'), nilai: T('1 persen per tahun', '1 percent a year'), tahun: '-' },
   ]);
   bab['31'] = teks(['ed'], [
@@ -291,7 +292,7 @@ function susunAsal() {
     sumber: SUMBER, bab });
 }
 
-export function susun() { return dalam(susunAsal()); }
+export function susun() { return bersih(dalam(susunAsal())); }
 export const validasi = val;
 export const selftest = () => st(susun);
 jalankan(import.meta.url, 'efisiensi', susun);

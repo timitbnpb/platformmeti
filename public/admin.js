@@ -80,7 +80,7 @@ function jalan() {
   const ad = (...x) => (adm ? x : []);
   const st = (...x) => (STAF.includes(saya.peran) ? x : []), untuk = (peran, ...x) => (peran.includes(saya.peran) ? x : []);
   const TAB = [
-    // Kelompok meniru pusat admin Sistem Pabrik: perlu tindakan dulu, lalu orang, organisasi, isi situs, data, komunikasi, pemantauan.
+    // Urutan kelompok: perlu tindakan dulu, lalu orang, organisasi, isi situs, data, komunikasi, pemantauan.
     ...ad(["hariini", "adm.hi.tab", "lonceng", "hariini"], ["kotak", "kt.tab", "daftar", "hariini"]),
     ...ad(["persetujuan", "pd.tab", "centang", "anggota"], ["akun", "admin.tab.akun", "orang", "anggota"]), ...st(["anggota", "adm.anggota.tab", "direktori", "anggota"]),
     ...ad(["kta", "adm.kta.tab", "kartu", "anggota"], ["iuran", "ii.a.j", "kalender", "anggota"], ["sertifikat", "dang.a.j", "medali", "anggota"], ["pokja", "apk2.tab", "sambung", "organisasi"], ["kas", "aks.tab", "transaksi", "organisasi"]), ...untuk(PERAN_TAB_G4.keanggotaan, ["keanggotaan", "kgt.tab", "grafik", "anggota"]), ...ad(["surel", "sm.ad.tab", "surel", "anggota"], ["keamanan", "kam.tab", "kunci", "anggota"]),
@@ -107,7 +107,7 @@ function jalan() {
 
   /* ---------- rangka dan tab ---------- */
 
-  /* Satu navigasi di semua lebar (pola Sistem Pabrik): kelompok bisa dilipat dan diingat; di layar sempit isinya pindah ke laci <dialog>. */
+  /* Satu navigasi di semua lebar: kelompok bisa dilipat dan diingat; di layar sempit isinya pindah ke laci <dialog>. */
   const LIPAT = "jm-adm-lipat";
   const lipatan = () => { try { return JSON.parse(localStorage.getItem(LIPAT)) || []; } catch (e) { return []; } };
   const sisiHtml = () => `<p class="jm-sisi-merek"><img src="/img/logo-meti-tanda.png" alt="" width="32" height="32"><b>${esc(t("adm.merek"))}</b></p>` + MENU.map(([m, kunci, ik]) => `<details class="jm-sisi-grup" data-grup="${m}"${lipatan().includes(m) && m !== menuDari(tab) ? "" : " open"}><summary class="jm-sisi-j">${ikon(ik, 18)}<span>${esc(t(kunci))}</span></summary>${TAB.filter((x) => x[3] === m).map(([k, kt, ikt]) => `<button type="button" class="jm-sisi-t" id="sk-${k}" data-sk="${k}"${k === tab ? ' aria-current="page"' : ""}>${ikon(ikt, 18)}<span>${esc(t(kt))}</span></button>`).join("")}</details>`).join("") + '<div class="jm-sisi-kaki" id="sisiKaki"></div>';

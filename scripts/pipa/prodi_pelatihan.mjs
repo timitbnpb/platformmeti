@@ -51,10 +51,10 @@ if (process.argv[1] === new URL(import.meta.url).pathname) (async () => {
     jenis: 'prodi_pelatihan', tanggal_ambil: TANGGAL, tingkat_bukti: 'resmi', sumber: 'BNSP, bnsp.go.id/lsp (daftar LSP berlisensi)', lisensi: 'Direktori publik BNSP; hanya nama, nomor lisensi, status, skema (badan, bukan perseorangan); atribusi BNSP', url: 'https://bnsp.go.id/lsp',
     kueri: KUERI, jumlah_lsp_diperiksa: semua.size, jumlah_lsp_ebt: baris.length, tautan_rusak_bnsp: rusak, lsp: baris, prodi: [], lembaga_pelatihan: [],
     meta: {
-      catatan: 'LSP dipilih bila punya >= 1 skema/unit yang namanya cocok pola EBT/konservasi energi (POLA_EBT); skema_ebt = nama skema yang cocok, bukan semua skema LSP. Surel/telepon sengaja tidak diambil.',
+      catatan: 'LSP dipilih bila punya >= 1 skema/unit yang namanya cocok pola EBT/konservasi energi; Skema energi terbarukan = nama skema yang cocok, bukan semua skema LSP. Surel/telepon sengaja tidak diambil.',
       celah: [
-        'prodi = [] : PDDikti tidak terpanen. Web pddikti.kemdiktisaintek.go.id adalah SPA yang memanggil api-pddikti (401 Unauthorized tanpa kredensial) dan robots melarang /search/; bukan jalur sopan.',
-        'lembaga_pelatihan = [] : PPSDM KEBTKE/ESDM (ppsdm.esdm.go.id, ppsdmebtke.esdm.go.id, pusdiklat.esdm.go.id) tak dapat dijangkau (koneksi gagal) pada tanggal ambil.',
+        'Daftar program studi belum tersedia: PDDikti (pddikti.kemdiktisaintek.go.id) tidak menyediakan data terbuka.',
+        'Daftar lembaga pelatihan belum tersedia: PPSDM KEBTKE/ESDM (ppsdm.esdm.go.id, ppsdmebtke.esdm.go.id, pusdiklat.esdm.go.id) tak dapat dijangkau pada tanggal pengambilan.',
         'Hanya hasil halaman pertama (21 LSP) per kueri sSearch; kueri lain dapat menemukan LSP tambahan. Filter pencarian BNSP mencocokkan teks bebas, jadi sebagian LSP hasil pencarian tidak relevan dan dibuang oleh pola.',
         'Nomor skema SKKNI dan harga uji tidak diambil.',
       ],

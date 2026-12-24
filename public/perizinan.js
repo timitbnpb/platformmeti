@@ -101,7 +101,7 @@ async function gambar() {
   pasangTabel($("t-pz"));
   const langkah = ["rued", "perda", "wkp", "berita", "oss"].map((k) => `<li>${ikon(ikK[k], 18)}<div><b>${esc(t("pz2.k." + k))} (${num(d.bobot[k])}%)</b><p>${esc(t("pz2.m." + k))}</p></div></li>`).join("");
   $("s-metode").innerHTML = seksi({ id: "metode", ik: "metode", topik: t("pz2.metode.topik"), judul: t("pz2.metode.judul"), sub: t("pz2.metode.sub"), turunan: false,
-    isi: `<ol class="pz-langkah">${langkah}</ol><ul class="pz-celah">${d.celah.map((_, i) => `<li>${esc(t("pz2.celah." + (i + 1)))}</li>`).join("")}</ul>${catatan(t("pz2.metode.tanggal", { tanggal: d.dibangun_pada }))}${sumber([{ sumber: t("pz2.sumber.bpk"), url: d.sumber[0].url, tanggal: d.dibangun_pada, tahun: 2026 }, { sumber: t("pz2.sumber.wkp"), url: "https://platformmeti.timitbnpb.workers.dev/data/wkp.json", tanggal: d.dibangun_pada, tahun: 2026 }])}` });
+    isi: `<ol class="pz-langkah">${langkah}</ol><ul class="pz-celah">${d.celah.map((_, i) => `<li>${esc(t("pz2.celah." + (i + 1)))}</li>`).join("")}</ul>${catatan(t("pz2.metode.tanggal", { tanggal: d.dibangun_pada }))}${sumber([{ sumber: t("pz2.sumber.bpk"), url: d.sumber[0].url, tanggal: d.dibangun_pada, tahun: 2026 }, { sumber: t("pz2.sumber.wkp"), url: "https://direktori.metiires.or.id/data/wkp.json", tanggal: d.dibangun_pada, tahun: 2026 }])}` });
   document.title = t("pz2.judul_halaman");
 }
 

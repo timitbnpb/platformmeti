@@ -66,7 +66,7 @@ export const CELAH = [
   'Hanya sektor Energi (Lampiran 3 bagian D) dan ringkasan EO1 (mitigasi); EO2-EO4, DNSH (EC1) dan aspek sosial (EC3) per aktivitas tidak diringkas. Sektor non-energi (konstruksi, transportasi, pertanian) tidak dimasukkan.',
   'Sumber TSC = Buku TKBI Versi 2 (Feb 2025). Buku Versi 3 (5 Feb 2026) tidak punya PDF yang dapat dibaca dari halaman OJK; menurut siaran OJK, perubahan sektor energi di v3 hanya penambahan TSC PLTSa dan penyesuaian KBLI CCS/CCUS. TSC PLTSa belum ada di sini.',
   'Ringkasan dituliskan ulang; angka ambang diperiksa terhadap teks PDF lewat frasa bukti, bukan seluruh kalimat. Kriteria T&D berada pada halaman gambar dan tidak dibaca.',
-  'Taxonomy Navigator (gapura.ojk.go.id/taxonavi) menjawab 403: berhenti, tidak dipanen. ExplorerTKBI di situs OJK memakai grid dinamis yang tidak dipanen.',
+  'Taxonomy Navigator (gapura.ojk.go.id/taxonavi) tidak mengizinkan akses otomatis. ExplorerTKBI di situs OJK belum menyediakan data terbuka.',
   'TKBI bukan hukum; klasifikasi akhir ditentukan penilaian per entitas/aktivitas menurut OJK.',
 ];
 function selftest() {

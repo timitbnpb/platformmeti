@@ -3,9 +3,9 @@
  "dibangun_pada": "2026-11-08",
  "jumlah": 30,
  "meta": {
-  "metode": "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah tender.json; tanpa login, tanpa CAPTCHA. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar dari peluang.json.",
+  "metode": "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah data lelang panas bumi. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar.",
   "celah": [
-   "Portal pengadaan resmi PLN (eproc.pln.co.id) dan LPSE berCAPTCHA/login tidak dibaca; hasil tender per paket (peserta, harga tawar) hampir seluruhnya tidak diumumkan di sumber terbuka.",
+   "Portal pengadaan resmi PLN (eproc.pln.co.id) dan LPSE memerlukan login sehingga tidak dibaca; hasil tender per paket (peserta, harga tawar) hampir seluruhnya tidak diumumkan di sumber terbuka.",
    "Hanya satu putaran (Cirata) yang punya harga PPA publik pada seed ini; harga tawar peserta kalah tidak ditemukan.",
    "Pengadaan PLTS/PLTMH oleh pemerintah daerah dan kementerian lain berada di LPSE yang tidak dibaca; belum ada barisnya.",
    "Putaran 2015-2018 (mis. PLTB Sidrap, Tolo, PLTS kecil) belum tercatat karena belum ada sumber terbuka yang terbaca lengkap; kejadian skema 2013-2017 ada di linimasa dari kajian IESR."
@@ -15,11 +15,11 @@
   "proyek": {
    "pj_0309": "BESS Tobelo",
    "pj_0330": "PLTS Bali Barat",
-   "pj_0334": "Cirata floating solar",
-   "pj_0335": "PLTS Terapung Cirata",
-   "pj_0336": "PLTS Terapung Jatigede",
-   "pj_0337": "PLTS Terapung Jatiluhur",
-   "pj_0339": "Saguling Floating Solar PV Power Plant"
+   "pj_0334": "PLTS Terapung Cirata",
+   "pj_0335": "PLTS Terapung Cirata (rencana tambahan, program 100 GWp)",
+   "pj_0336": "PLTS Terapung Jatigede (rencana tambahan, program 100 GWp)",
+   "pj_0337": "PLTS Terapung Jatiluhur (rencana tambahan, program 100 GWp)",
+   "pj_0339": "PLTS Terapung Saguling"
   },
   "program": {
    "plts-100gw": "PLTS 100 GWp"
@@ -425,7 +425,7 @@
    "regulasi_id": [],
    "sumber_id": "s-nse-cirata",
    "tingkat_bukti": "media",
-   "catatan": "Pengadaan melalui pemilihan langsung berdasarkan Permen ESDM 50/2017 (PLN wajib membeli EBT lewat pemilihan langsung). Nama tujuh peserta lain tidak diumumkan.",
+   "catatan": "Pengadaan melalui pemilihan langsung berdasarkan Permen ESDM 50/2017 (PLN wajib membeli EBT lewat pemilihan langsung). Nama tujuh peserta lain tidak diumumkan. Investasi US$129 juta adalah perkiraan awal 2019; saat pendanaan tuntas (Agustus 2021) disebut US$145 juta (CNBC Indonesia).",
    "tanggal": "2023-11"
   },
   {
@@ -922,7 +922,7 @@
    "regulasi_id": [],
    "sumber_id": "s-warta-tobelo",
    "tingkat_bukti": "media",
-   "catatan": "Sumber hanya menulis 'tender IPP'; skema pemilihan tidak dinyatakan. Harga PPA dan tanggal PPA tidak disebut. pj_0309 adalah BESS Tobelo 10 MW pada data proyek.",
+   "catatan": "Sumber hanya menulis 'tender IPP'; skema pemilihan tidak dinyatakan. Harga PPA dan tanggal PPA tidak disebut. Proyek ini adalah BESS Tobelo 10 MW.",
    "tanggal": "2025-12-05"
   },
   {
@@ -1315,7 +1315,7 @@
    ],
    "sumber_id": "s-bisnis-bren",
    "tingkat_bukti": "media",
-   "catatan": "Halaman sumber menolak pembacaan langsung (HTTP 403); fakta diambil dari ringkasan hasil pencarian. Peluncuran tender resmi tidak terkonfirmasi.",
+   "catatan": "Halaman sumber tidak dapat dibaca langsung; fakta diambil dari ringkasan hasil pencarian. Peluncuran tender resmi tidak terkonfirmasi.",
    "tanggal": "2025-02-21"
   },
   {
@@ -1437,7 +1437,7 @@
    "regulasi_id": [],
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
    "tanggal": "2025-09-17"
   },
   {
@@ -1479,7 +1479,7 @@
    "regulasi_id": [],
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
    "tanggal": "2025-09-17"
   },
   {
@@ -1521,7 +1521,7 @@
    "regulasi_id": [],
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
    "tanggal": "2025-09-17"
   },
   {
@@ -1563,7 +1563,7 @@
    "regulasi_id": [],
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
    "tanggal": "2025-09-17"
   },
   {
@@ -1605,7 +1605,7 @@
    "regulasi_id": [],
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
    "tanggal": "2025-09-17"
   },
   {
@@ -1647,7 +1647,7 @@
    "regulasi_id": [],
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
    "tanggal": "2025-09-17"
   },
   {
@@ -1689,7 +1689,7 @@
    "regulasi_id": [],
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
    "tanggal": "2025-09-17"
   },
   {
@@ -1731,7 +1731,7 @@
    "regulasi_id": [],
    "sumber_id": "s-cnbc-lelang-2025",
    "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
+   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
    "tanggal": "2025-09-17"
   }
  ],
@@ -1785,7 +1785,7 @@
    "teks": "Seleksi penyedia tanah untuk PLTS dan baterai dibuka sampai 29 Oktober 2026 lewat aplikasi eProc PLN; peserta wajib berstatus penyedia terverifikasi (VMS); tanpa biaya. Ini daftar penyedia tanah, bukan DPT pembangkit.",
    "sumber_id": "s-bisnis-tanah",
    "tingkat_bukti": "media",
-   "catatan": "Halaman sumber HTTP 403; isi dari ringkasan hasil pencarian."
+   "catatan": "Halaman sumber tidak dapat dibaca langsung; isi dari ringkasan hasil pencarian."
   }
  ],
  "peristiwa": [

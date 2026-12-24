@@ -27,7 +27,7 @@ export function mulai(el) {
   if (!B.hd) { el.innerHTML = kosongTab("hdr.kosong"); return; }
   el.innerHTML = [
     ex({ id: "hdr-n-lembaga", ikon: "kartu", topik: t("hdr.n.ey.lembaga"), judulHtml: esc(t("hdr.n.j.lembaga")), subHtml: esc(t("hdr.n.s.lembaga")), isiHtml: butir(), kakiHtml: kakiSumber(B.hd.pendanaan.butir.flatMap((x) => [x.sumber_id, x.sumber_id2])) }),
-    ex({ id: "hdr-n-daftar", ikon: "tabel", topik: t("hdr.n.ey.daftar"), judulHtml: esc(t("hdr.n.j.daftar", { n: rows().length })), subHtml: esc(t("hdr.n.s.daftar")), isiHtml: `<div id="hdr-n-graf" class="hdr-grafik"></div><div id="hdr-n-tab"></div>${catatan("hdr.n.n.daftar")}<p class="jm-bantu"><a href="/pendanaan">${esc(t("hdr.n.semua"))}</a></p>` }),
+    ex({ id: "hdr-n-daftar", ikon: "tabel", topik: t("hdr.n.ey.daftar"), judulHtml: esc(t("hdr.n.j.daftar", { n: rows().length })), subHtml: esc(t("hdr.n.s.daftar")), isiHtml: `<div id="hdr-n-graf" class="hdr-grafik"></div><div id="hdr-n-tab"></div>${catatan("hdr.n.n.daftar")}<p class="jm-bantu"><a href="/investasi#pembiayaan">${esc(t("hdr.n.semua"))}</a></p>` }),
   ].join("");
   grafik(); tabDana();
   siapTautan("org").then(() => naikkan(el));

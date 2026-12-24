@@ -56,14 +56,14 @@ export const MEREK = [
     kasus: [{ id: 'ks-lg-resu', jenis: 'recall', ringkas: 'RESU 10H: risiko panas berlebih/kebakaran; recall AS Des 2020, Agu 2021 (sekitar 10.000 unit) dan Okt 2022 (sekitar 11.500 unit, perbaikan perangkat lunak).', tanggal: '2022-10-27', sumber_id: 's-lg-resu', relevansi_indonesia: 'Tidak dikonfirmasi dijual di Indonesia.', tingkat_bukti: 'resmi' }] },
   { id: 'sma', merek: 'SMA', org_id: 'en_ee9533b44d', kategori: ['inverter'], layanan_lokal: [], garansi: [], kasus: [], catatan: 'Hanya muncul sebagai merek utama Krannich Solar (s-goodwe-krannich); tidak ada badan usaha Indonesia ditemukan.' },
   { id: 'canadian-solar', merek: 'Canadian Solar', org_id: 'en_0c1bf31853', kategori: ['modul', 'bess'], layanan_lokal: [], garansi: [], kasus: [], catatan: 'Tidak ada distributor Indonesia ditemukan.' },
-  { id: 'growatt', merek: 'Growatt', org_id: null, kategori: ['inverter'], layanan_lokal: [], garansi: [], kasus: [], catatan: 'Hanya informasi global ditemukan; bukan di pemasok_*.json.' },
+  { id: 'growatt', merek: 'Growatt', org_id: null, kategori: ['inverter'], layanan_lokal: [], garansi: [], kasus: [], catatan: 'Hanya informasi global ditemukan; belum ada di daftar pemasok.' },
 ];
 export const KASUS_LINTAS = [
   { id: 'ks-reuters-inverter', jenis: 'keamanan-siber', ringkas: 'Laporan Reuters (14 Mei 2025): perangkat komunikasi tak terdokumentasi di sebagian inverter dan baterai buatan Tiongkok di AS; bisa mematikan/mengubah pengaturan dari jauh.', tanggal: '2025-05-14', sumber_id: 's-reuters-inverter', merek_ids: [], catatan: 'Produsen tidak disebut; tidak dikaitkan ke merek mana pun.', tingkat_bukti: 'media' },
 ];
 export const CELAH = [
   'Daftar resmi pusat servis/distributor per merek di Indonesia hanya ada sebagian; yang disusun adalah badan usaha yang tersirat di berita atau laman resmi, bukan direktori yang diverifikasi.',
-  'Garansi yang berlaku di Indonesia (produk dan kinerja) hampir tidak ada dokumen khusus Indonesia; dokumen global/APAC dicatat dengan berlaku_indonesia: null.',
+  'Garansi yang berlaku di Indonesia (produk dan kinerja) hampir tidak ada dokumen khusus Indonesia; dokumen global/APAC dicatat tanpa keterangan berlaku di Indonesia.',
   'Merek tanpa temuan: Growatt, SMA, Canadian Solar, Solis, Fronius, SolarEdge, Victron, Deye; kosong bukan berarti tidak ada layanan.',
   'Kasus kegagalan/recall di Indonesia (BPOM, Kemendag, ESDM) tidak ditemukan; yang tercatat adalah recall AS dan laporan siber global.',
   'Nama badan usaha mitra tidak disertai kota/alamat bila sumber tidak menyebutnya.',

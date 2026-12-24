@@ -390,25 +390,9 @@ function gerak(awal) {
   }
 }
 
-/* ---------- adegan scroll: linimasa menempel dan bilah masukan ---------- */
-const mqPanggung = matchMedia("(min-width: 1000px) and (min-height: 760px) and (prefers-reduced-motion: no-preference)");
-function aturPanggung() {
-  const el = $("linimasa"), nav = document.querySelector(".rm-nav");
-  if (!el) return;
-  el.classList.toggle("rm-panggung", mqPanggung.matches);
-  if (!mqPanggung.matches) return;
-  putar(false);
-  $("rmRingkas")?.setAttribute("aria-live", "off");
-  if (nav) el.style.setProperty("--rm-atas", `${(parseFloat(getComputedStyle(nav).top) || 0) + nav.offsetHeight}px`);
-}
 let rafGulir = 0;
 function gulirAdegan() {
   rafGulir = 0;
-  const el = $("linimasa");
-  if (el?.classList.contains("rm-panggung")) {
-    const r = el.getBoundingClientRect(), k = Math.round(Math.max(0, Math.min(1, -r.top / (r.height - innerHeight))) * 8);
-    if (k !== q) setQ(k);
-  }
   const m = $("masukan")?.getBoundingClientRect().top ?? 0;
   $("rmApung")?.classList.toggle("rm-tampil", scrollY > innerHeight * 0.7 && m > innerHeight * 0.6);
 }
@@ -426,7 +410,7 @@ function gambar(awal = false) {
   $("rmIsi").dataset.saring = saring;
   aturLini();
   gerak(awal);
-  aturPanggung(); gulirAdegan();
+  gulirAdegan();
   if (awal && !sudahHitung) { sudahHitung = true; hitungNaik(); }
   if (document.querySelector(".rm-dk[data-dk=UMUM]")) muatKomentar("UMUM");
 }
@@ -467,7 +451,6 @@ function pasang() {
   document.addEventListener("pointerover", (e) => sorotSeg(e, true)); document.addEventListener("pointerout", (e) => sorotSeg(e, false));
   addEventListener("hashchange", sinkronHash);
   addEventListener("scroll", () => { rafGulir ||= requestAnimationFrame(gulirAdegan); }, { passive: true });
-  mqPanggung.addEventListener("change", () => { aturPanggung(); gulirAdegan(); });
   document.addEventListener("jm:bahasa", () => {
     putar(false); gambar(); muatRingkas();
     const dlg = $("rmPanel");

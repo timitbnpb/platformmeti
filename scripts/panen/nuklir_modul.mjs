@@ -88,7 +88,7 @@ function bangunMentah() {
     },
     rencana: {
       angka: [
-        b({ k: 'ruptl', nilai: 500, satuan: 'MW', tahun: 2034, ket: L('RUPTL 2025-2034: 250 MW di Sumatera (target 2032) dan 250 MW di Kalimantan (target 2034).', 'RUPTL 2025-2034: 250 MW in Sumatra (target 2032) and 250 MW in Kalimantan (target 2034).') }, 'ruptlp', 'resmi'),
+        b({ k: 'ruptl', nilai: 500, satuan: 'MW', tahun: 2033, ket: L('RUPTL 2025-2034: 250 MW di Sumatera (target 2032) dan 250 MW di Kalimantan (target 2033).', 'RUPTL 2025-2034: 250 MW in Sumatra (target 2032) and 250 MW in Kalimantan (target 2033).') }, 'ruptlp', 'resmi'),
         b({ k: 'pln7', nilai: 7, satuan: 'GW', tahun: 2040, ket: L('Tambahan sekitar 7 GW hingga 2040 menurut Direktur Utama PLN, di luar RUPTL.', 'About 7 GW more by 2040 per PLN\'s president director, outside the RUPTL.') }, 'detik-7gw', 'media'),
         b({ k: 'den44', nilai: 44, satuan: 'GW', tahun: 2060, ket: L('Sekretaris Jenderal DEN: 35 GW listrik dan 9 GW hidrogen; ESDM Februari 2025 menyebut 42 GW.', 'DEN Secretary General: 35 GW power and 9 GW hydrogen; the Energy Ministry said 42 GW in February 2025.') }, 'den26', 'media'),
       ],

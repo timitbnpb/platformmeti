@@ -27,7 +27,7 @@ const lgJenis = (arr) => legendaHtml(arr.map((j) => ({ kelas: "sp-t-" + j.replac
 const celahHtml = () => `<ul class="sp-celah">${d.meta.celah.map((_, i) => `<li>${ikon("info", 18)}<p>${esc(t("sp2.celah." + (i + 1)))}</p></li>`).join("")}</ul>`;
 const sumberHtml = () => sumberKartu(d.sumber, d.dibangun_pada);
 const keJaringan = () => `<p class="jm-bantu inf-cat"><a class="jm-tbl" href="/jaringan?tab=antar-pulau">${ikon("sambung", 16)}<span>${esc(t("jr.dari.sistem"))}</span></a></p>`;
-const interHtml = (ids) => `<ul class="sp-kartu">${d.interkoneksi.filter((x) => ids.includes(x.id)).map((x) => `<li><h3>${ikon("petir", 16)} ${esc(L(x.nama, bahasa()))}</h3><p>${esc(L(x.ket, bahasa()))}</p><div class="sp-baris"><span class="jm-pil jm-pil-warn">${esc(t("sp2.cod_null"))}</span>${tautan(x.url, t("sp2.sumber"))}</div></li>`).join("")}</ul>`;
+const interHtml = (ids) => `<ul class="sp-kartu">${d.interkoneksi.filter((x) => ids.includes(x.id)).map((x) => `<li><h3>${ikon("petir", 16)} ${esc(L(x.nama, bahasa()))}</h3><p>${esc(L(x.ket, bahasa()))}</p><div class="sp-baris"><span class="jm-pil jm-pil-warn">${esc(x.cod ? t("sp2.cod", { tahun: x.cod }) : t("sp2.cod_null"))}</span>${tautan(x.url, t("sp2.sumber"))}</div></li>`).join("")}</ul>`;
 
 function indeks() {
   const S = d.baris, tot = S.reduce((a, s) => a + s.kapasitas_mw.total, 0), terendah = S.filter(rmMin).sort((a, z) => rmMin(a) - rmMin(z))[0];

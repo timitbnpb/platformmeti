@@ -29,9 +29,9 @@ export function bangun(pdf) {
     satuan: { kapasitas_terpasang_mw: 'MW (semua pengusaha: PLN + non-PLN)', produksi_pln_gwh: 'GWh (produksi PLN termasuk sewa dan beli IPP, termasuk PLN Batam)', penjualan_gwh: 'GWh', pelanggan: 'jumlah' },
     wilayah_pln: wilayah,
     meta: {
-      catatan: 'Penjualan dan pelanggan hanya tersedia per wilayah PLN (gabungan beberapa provinsi), maka berada di wilayah_pln, bukan di tiap provinsi; baris provinsi menunjuk id wilayah_pln. Pelanggan PLN Batam tidak terbit terpisah.',
+      catatan: 'Penjualan dan pelanggan hanya tersedia per wilayah PLN (gabungan beberapa provinsi), maka disajikan per wilayah PLN, bukan per provinsi. Pelanggan PLN Batam tidak terbit terpisah.',
       celah: [
-        'Beban puncak per sistem/provinsi dan BPP per sistem: tidak ada di buku ESDM 2024; web.pln.co.id (Statistik PLN) tidak dapat diakses (DNS tidak ditemukan dari lingkungan panen), RUPTL tidak dipanen. Dibiarkan null.',
+        'Beban puncak per sistem/provinsi dan BPP per sistem: tidak ada di buku ESDM 2024; web.pln.co.id (Statistik PLN) tidak dapat diakses , dan RUPTL belum diolah untuk angka ini.',
         'Hanya tahun 2024. Buku 2020-2023 tersedia di gatrik (daftar di download-index) tetapi belum diurai.',
       ],
     },

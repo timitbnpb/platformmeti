@@ -3,6 +3,7 @@
 // -> public/data/energi_baru.json. Benih tersusun dari bacaan sumber publik tanggal 2026-11-08 (tiap butir bersumber, bertingkat bukti);
 // TIDAK mengarang angka: yang tidak ditemukan ditulis di meta.celah. Kunci org_id/proyek_id/regulasi dicek terhadap berkas data yang ada.
 // Pakai: --bangun | --selftest | --cek-url (HEAD ke tiap sumber: UA sopan, robots, jeda >= 2 dtk, berhenti pada 403/429)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -37,6 +38,7 @@ const SUMBER = [
   S('reccessary-acwa', 'PLN, ACWA Power, Pupuk Indonesia join forces to develop green hydrogen and green ammonia', 'Reccessary', 'https://www.reccessary.com/en/news/pln-acwa-power-pupuk-indonesia-join-forces-to-develop-green-hydrogen-and-green-ammonia', null),
   S('hce-mitsubishi', 'Pertamina, PT Pupuk Indonesia and Mitsubishi Corp. to develop hydrogen and ammonia business', 'Hydrocarbon Engineering', 'https://www.hydrocarbonengineering.com/the-environment/08032022/', 2022),
   S('listrik-rhan', 'ESDM gelar sosialisasi RHAN dan persiapan Road to GHES 2026', 'listrikindonesia.com', 'https://listrikindonesia.com/detail/18479/esdm-gelar-sosialisasi-rhan-dan-persiapan-road-to-ghes-2026-untuk-perkuat-ekosistem-hidrogen-nasional', 2025),
+  S('rhan-iesr', 'Paparan Kementerian ESDM (Ditjen EBTKE): peta jalan hidrogen dan amonia nasional (permintaan 11,7 juta ton pada 2060)', 'Kementerian ESDM, dimuat IESR', 'https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf', 2025, 'resmi'),
   S('warta-h2-2060', 'Dirjen EBTKE: demand hidrogen bakal tembus 9,9 juta ton per tahun di 2060', 'Warta Ekonomi', 'https://wartaekonomi.co.id/read545303/dirjen-ebtke-demand-hidrogen-bakal-tembus-99-juta-ton-pertahun-di-2060', 2024),
   S('bisnis-pgn-dart', 'PGN gandeng Dart Energy optimalkan CBM WK GMB Tanjung Enim', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20251218/44/1937868/pgn-gandeng-dart-energy-optimalkan-cbm-wk-gmb-tanjung-enim', 2025),
   S('migas-tanjungenim', 'Ditjen Migas kawal kolaborasi pengembangan CBM Tanjung Enim', 'Ditjen Migas ESDM', 'https://migas.esdm.go.id/post/dukung-ketahanan-energi-nasional-ditjen-migas-kawal-kolaborasi-pengembangan-cbm-tanjung-enim', 2025, 'resmi'),
@@ -100,9 +102,9 @@ const BUTIR = [
 
   /* ---------------- hidrogen dan amonia ---------------- */
   B({ id: 'h2-rhan', bagian: 'hidrogen', jenis: 'peta-jalan', nama: { id: 'Strategi Hidrogen Nasional dan Peta Jalan Hidrogen-Amonia (RHAN)', en: 'National Hydrogen Strategy and Hydrogen-Ammonia Roadmap (RHAN)' }, status: 'rencana',
-    ringkas: { id: 'SHN diluncurkan Desember 2023; RHAN diluncurkan 15 April 2025 dengan tahap inisiasi 2025-2034, pengembangan 2035-2045, akselerasi 2045-2060. Proyeksi kebutuhan hidrogen 2060: 9,9 juta ton per tahun (Dirjen EBTKE); sumber lain menyebut 11,7 juta ton, belum dipastikan mana yang resmi.', en: 'The SHN was launched December 2023; the RHAN on 15 April 2025 with phases 2025-2034 initiation, 2035-2045 development, 2045-2060 acceleration. 2060 hydrogen demand projection: 9.9 million t/year (DG EBTKE); another source says 11.7 million t, which one is official is unconfirmed.' },
+    ringkas: { id: 'SHN diluncurkan Desember 2023; RHAN diluncurkan 15 April 2025 dengan tahap inisiasi 2025-2034, pengembangan 2035-2045, akselerasi 2045-2060. Proyeksi kebutuhan hidrogen 2060: sekitar 11,7 juta ton per tahun menurut paparan Kementerian ESDM; pemberitaan lain menyebut 9,9 juta ton.', en: 'The SHN was launched December 2023; the RHAN on 15 April 2025 with phases 2025-2034 initiation, 2035-2045 development, 2045-2060 acceleration. 2060 hydrogen demand projection: about 11.7 million t/year per an Energy Ministry presentation; other press reports say 9.9 million t.' },
     kapasitas: null, target_tahun: 2060, lokasi_teks: 'Nasional', pihak: [pihak('Kementerian ESDM', O.kesdm, 'penyusun')], regulasi: [REG_ENERGI, REG_KEN, REG_RUU, R('permen-esdm-10-2025', 'Permen ESDM 10/2025 Peta Jalan Transisi Energi Ketenagalistrikan')],
-    linimasa: [lin('2023-12', 'Strategi Hidrogen Nasional diluncurkan.', 'National Hydrogen Strategy launched.', 'listrik-rhan'), lin('2025-04-15', 'RHAN diluncurkan.', 'RHAN launched.', 'listrik-rhan')], angka: [{ label: { id: 'Proyeksi kebutuhan hidrogen 2060 (Dirjen EBTKE)', en: 'Projected 2060 hydrogen demand (DG EBTKE)' }, nilai: 9.9, satuan: 'juta ton/tahun' }], sumber_ids: ['listrik-rhan', 'warta-h2-2060'] }),
+    linimasa: [lin('2023-12', 'Strategi Hidrogen Nasional diluncurkan.', 'National Hydrogen Strategy launched.', 'listrik-rhan'), lin('2025-04-15', 'RHAN diluncurkan.', 'RHAN launched.', 'listrik-rhan')], angka: [{ label: { id: 'Proyeksi kebutuhan hidrogen 2060 (Kementerian ESDM)', en: 'Projected 2060 hydrogen demand (Energy Ministry)' }, nilai: 11.7, satuan: 'juta ton/tahun' }], sumber_ids: ['listrik-rhan', 'rhan-iesr', 'warta-h2-2060'] }),
   B({ id: 'h2-pln21', bagian: 'hidrogen', jenis: 'pilot', nama: { id: '21 pembangkit hidrogen hijau PLN', en: 'PLN\'s 21 green hydrogen plants' }, status: 'beroperasi',
     ringkas: { id: 'Diresmikan 20 November 2023: 12 unit PLN Indonesia Power, 8 unit PLN Nusantara Power, 1 unit UIKJTB. Kapasitas produksi sekitar 199 ton per tahun (203 ton dengan 22 unit menurut pemberitaan lanjutan). Pembangkit pertama, Muara Karang, sekitar 43 ton per tahun. Angka milik PLN.', en: 'Inaugurated 20 November 2023: 12 units from PLN Indonesia Power, 8 from PLN Nusantara Power, 1 from UIKJTB. Production capacity about 199 t/year (203 t with 22 units per later reports). The first plant, Muara Karang, about 43 t/year. Figures are PLN\'s.' },
     kapasitas: { nilai: 199, satuan: 'ton H2/tahun' }, lokasi_teks: 'Muara Karang, Jakarta, dan 20 lokasi PLN lain', prov: '31', lat: -6.111, lng: 106.783, presisi: 'perkiraan',
@@ -162,7 +164,7 @@ export const CELAH = [
   'Produksi CBM nasional 2025 dan daftar WK CBM terkini: tidak ditemukan di sumber yang dibaca; angka sumberdaya dan produksi lama diberi label.',
   'Kapasitas dan tanggal keputusan investasi proyek amonia hijau/biru Pertamina NRE dan Pupuk: tidak ditemukan.',
   'Daftar PLTU co-firing lengkap (48-52 lokasi) dengan persen campuran dan pemasok per unit: hanya Bangka, Kendari, Belitung, Ropa yang terbaca; sisanya menunggu laporan PLN.',
-  'Bapeten dan ThorCon belum ada di direktori organisasi (org_id kosong) sampai dimasukkan kurator.',
+  'Bapeten dan ThorCon belum ada di direktori organisasi.',
 ];
 
 export function bangun() {
@@ -188,7 +190,7 @@ export function bangun() {
 }
 
 async function cekUrl() {
-  const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+  const UA = `METI-Network-research/0.1 (+${ASAL})`;
   const robots = new Map();
   const boleh = async (u) => {
     const { origin, pathname } = new URL(u);

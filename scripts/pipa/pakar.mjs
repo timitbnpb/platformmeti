@@ -8,12 +8,13 @@
 //   node scripts/pipa/pakar.mjs --statistik | --selftest
 // Semua langkah resumable (berkas dicek per irisan/batch/pakar). Kunci OPENALEX_KEY dari env atau .dev.vars, tidak pernah dicetak.
 // Jeda 1 dtk (API berkunci OpenAlex membolehkan 10 rps; sumber lain tetap >= 2 dtk di rekam_jejak.mjs). 429 = berhenti.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const RAW = path.join(ROOT, 'data-panen/orang/raw/pakar'), OUT = path.join(ROOT, 'data-panen/orang');
 const HARI_INI = process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10);

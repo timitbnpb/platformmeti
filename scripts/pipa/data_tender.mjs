@@ -52,8 +52,8 @@ export function bangun({ wkp, seed, ocds = [], organisasi = [] }) {
   const vis = new Map(ok.map((b) => [b.id, b]));
   const baris = [...vis.values()].map((b) => ({ ...b, org_id: b.org_id || (b.pemenang ? idx.get(norm(b.pemenang)) || null : null) }));
   const pakai = new Set(baris.map((b) => b.sumber_id)), srcOut = [...sumber.values()].filter((s) => pakai.has(s.id));
-  const celah = ['opentender.net melarang semua robot (robots.txt Disallow /): unduhan JSON/CSV harus diambil pemilik secara manual ke data-panen/tender/opentender*.json; tanpa berkas itu belum ada tender 2018-2024.',
-    'Pengumuman pengadaan IPP PLN belum dipanen: halaman PLN berupa SPA tanpa daftar yang dapat dipanen sopan; hanya baris seed berkurasi yang masuk.', 'Dari lelang panas bumi 2025, baru Telaga Ranau yang pemenangnya diketahui; nilai pagu lelang belum tersedia.'];
+  const celah = ['Data tender 2018-2024 belum tersedia: opentender.net tidak mengizinkan pengambilan otomatis.',
+    'Pengumuman pengadaan IPP PLN belum tercakup lengkap; yang masuk hanya baris kurasi.', 'Dari lelang panas bumi 2025, baru Telaga Ranau yang pemenangnya diketahui; nilai pagu lelang belum tersedia.'];
   return bungkus({ baris, sumber: srcOut, celah, ditolak, tambahMeta: { lisensi_opentender: ODBL.lisensi, dari_opentender: baris.filter((b) => b.sumber_id === 'opentender').length } });
 }
 export function selftest() {

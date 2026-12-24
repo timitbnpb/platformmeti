@@ -125,7 +125,6 @@ function laluHtml() {
 
 /* ---------- 4. kemitraan dan sponsor ---------- */
 const IKON_MITRA = { golf: "lokasi", sarasehan: "kajian", award: "wisuda", indoebtke: "gedung" };
-const FOTO_MITRA = { golf: "bayu-sidrap", sarasehan: "hidro-saguling", award: "nuklir-menara", indoebtke: "surya-cirata" };
 const LOGAM = ["diamond", "platinum", "ruby", "gold", "silver", "bronze"];
 const IKON_LG = { diamond: "berlian", platinum: "mahkota", ruby: "bintang", gold: "piala", silver: "medali", bronze: "lencana" };
 const harga = (h) => { const n = Number(((/Rp\s*([\d.]+)/.exec(h || "") || [])[1] || "").replaceAll(".", "")); return { n, ppn: ((/\((.*)\)\s*$/.exec(h || "")) || [])[1] || "" }; };
@@ -155,8 +154,8 @@ function panelMitra(a) {
   const hubungi = `<a class="jm-tbl jm-tbl-utama" href="${esc(subjek(a.id))}">${ikon("surel", 18)}<span>${esc(t("ev.mitra.hubungi"))}</span></a>`;
   const prop = a.proposal_url && urlAman(a.proposal_url) ? `<a class="jm-tbl" href="${esc(a.proposal_url)}" target="_blank" rel="noopener noreferrer">${ikon("unduh", 18)}<span>${esc(t("ev.mitra.unduh"))}</span></a>` : "";
   if (!(a.paket || []).length) {
-    const foto = ev && ev.poster ? esc(ev.poster.file) : `/img/beranda/${FOTO_MITRA[a.id] || "surya-cirata"}.webp`;
-    return `<div class="ev-kosong-p"><img src="${foto}" alt="" loading="lazy" decoding="async"><div class="ev-kosong-isi"><span class="ev-spons-ik">${ikon(IKON_MITRA[a.id] || "bintang", 24)}</span><h3>${esc(nama)}</h3><p><b>${esc(t("ev.mitra.disusun"))}</b></p><p>${esc(t("ev.mitra.disusun_sub"))}</p><div class="ev-spons-aksi">${hubungi}${lihat}</div></div></div>`;
+    const foto = ev?.poster ? `<img src="${esc(ev.poster.file)}" alt="" loading="lazy" decoding="async">` : "";
+    return `<div class="ev-kosong-p">${foto}<div class="ev-kosong-isi"><span class="ev-spons-ik">${ikon(IKON_MITRA[a.id] || "bintang", 24)}</span><h3>${esc(nama)}</h3><p><b>${esc(t("ev.mitra.disusun"))}</b></p><p>${esc(t("ev.mitra.disusun_sub"))}</p><div class="ev-spons-aksi">${hubungi}${lihat}</div></div></div>`;
   }
   const lewat = ev && (ev.akhir || ev.tanggal) < hariIni();
   return `<div class="ev-mitra-kep"><h3>${esc(nama)}</h3><div class="ev-spons-aksi">${lihat}${prop}</div></div>${lewat ? `<p class="ev-paket-lewat">${esc(t("ev.mitra.lewat", { tahun: ev.tanggal.slice(0, 4) }))}</p>` : ""}<ul class="ev-harga">${a.paket.map((p, i) => kartuPaket(p, i, a.id, lewat)).join("")}</ul>`;

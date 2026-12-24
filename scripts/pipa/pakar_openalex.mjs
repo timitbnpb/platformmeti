@@ -1,6 +1,7 @@
 // Daftar pakar EBET dari OpenAlex (karya -> penulis berafiliasi Indonesia). Hanya membaca OpenAlex, menulis berkas lokal.
 // Pakai: node scripts/pipa/pakar_openalex.mjs [--selftest] [--tarik] [--gabung] [--maks-hal=30] [--maks=2000]
 // Tanpa bendera = tarik (bisa dilanjut dari checkpoint) lalu gabung. Rahasia OPENALEX_KEY dari env atau .dev.vars, tidak dicetak.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -38,7 +39,7 @@ function baca_kunci() {
 }
 const KUNCI = baca_kunci();
 const SUREL = process.env.OPENALEX_MAILTO || process.env.METI_KONTAK || '';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)' + (SUREL ? ` mailto:${SUREL}` : '');
+const UA = `METI-Network-research/0.1 (+${ASAL})` + (SUREL ? ` mailto:${SUREL}` : '');
 const tidur = ms => new Promise(r => setTimeout(r, ms));
 
 async function ambil(url, coba = 0) {

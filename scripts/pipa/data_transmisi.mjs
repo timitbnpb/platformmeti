@@ -2,12 +2,13 @@
 //   node scripts/pipa/data_transmisi.mjs ambil <dirMentah>   (jaringan: Overpass, satu kueri per wilayah besar, jeda, timeout)
 //   node scripts/pipa/data_transmisi.mjs bangun <dirMentah> <tanggalAmbil YYYY-MM-DD>   (tanpa jaringan; sederhanakan geometri)
 // Host: overpass.private.coffee (robots.txt tidak melarang; overpass-api.de melarang /api/ untuk agen *).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const HOST = 'https://overpass.private.coffee/api/interpreter';
 // Ubin 6x8 derajat tanpa ubin laut murni (satu kueri per ubin; server publik lambat, 85 dtk untuk kueri kecil). S,W,N,E.
 export const WILAYAH = {};

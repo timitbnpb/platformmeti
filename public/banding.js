@@ -143,7 +143,7 @@ function tabelHtml(ent) {
   const kosong = `<span class="bd-kosong" title="${esc(t("bd2.kosong"))}" tabindex="0">-</span>`;
   const teksSel = (k, v) => (v == null ? kosong : `<span>${esc(k === "teknologi" ? t("pj.tek." + v) : k === "status" ? t("pj.st." + v) : k === "bukti" ? t(v === "kajian" ? "met.bk.kajian" : "pj.bukti." + v) : v)}</span>`);
   const barisTeks = S.mode === "pro" ? TEKS_PRO.map((k) => `<tr><th scope="row" class="bd-th-m"><span class="bd-mt"><span>${esc(t("bd2.tp." + k))}</span></span></th>${ent.map((e) => `<td data-label="${esc(e.nama)}" class="bd-n"><span class="bd-v">${teksSel(k, e.teks[k])}</span></td>`).join("")}</tr>`).join("") : "";
-  const sumber = sumberHtml(esc(t("bd2.sumber_" + S.mode) + (S.mode === "org" ? " " + t(S.komponen ? "bd2.sumber_tkdn_k" : "bd2.sumber_tkdn", { k: S.komponen ? t("rt2.kat." + S.komponen) : "" }) : "")) + ` <a href="/metode#banding">${esc(t("bd2.cara"))}</a>`);
+  const sumber = sumberHtml(esc(t("bd2.sumber_" + S.mode) + (S.mode === "org" ? " " + t(S.komponen ? "bd2.sumber_tkdn_k" : "bd2.sumber_tkdn", { k: S.komponen ? t("rt2.kat." + S.komponen) : "" }) : "")) + ` <a href="/metode">${esc(t("bd2.cara"))}</a>`);
   return exHtml({ id: "bd-angka", ikon: "tabel", topik: t("bd2.ey.angka"), judulHtml: judulAngka(ent), subHtml: esc(t("bd2.sub.angka")), aksiHtml: aksiHtml({ csv: true, png: true, pdf: true, bagi: false }) + sumber,
     isiHtml: `<div class="jm-gulir"><table class="jm-tabel bd-t"><thead><tr>${kep}</tr></thead><tbody>${barisTeks}${baris}</tbody></table></div>` });
 }

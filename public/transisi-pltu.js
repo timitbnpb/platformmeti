@@ -1,12 +1,14 @@
-/* /transisi-pltu: transisi PLTU ujung ke ujung. Kerangka: kepala + ubin angka, sepuluh tab ujung ke ujung (?tab=...), tiap tab dimuat malas (tpl_<nama>.js).
+/* /transisi-pltu: transisi PLTU. Kerangka: kepala + ubin angka, sepuluh tab (?tab=...), tiap tab dimuat malas (tpl_<nama>.js).
    Data baru: transisi_pltu.json; data lama dirujuk saat runtime (tpl_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { B, muat, t, num, bukti, juta } from "/tpl_umum.js";
 
 const TAB = [
-  { k: "tambang", ikon: "beliung" }, { k: "armada", ikon: "industri" }, { k: "emisi", ikon: "karbon" }, { k: "pensiun", ikon: "linimasa" }, { k: "ganti", ikon: "tek-surya" },
-  { k: "cofiring", ikon: "tek-bio" }, { k: "pekerja", ikon: "orang" }, { k: "dana", ikon: "kartu" }, { k: "kebijakan", ikon: "regulasi" }, { k: "isu", ikon: "peringatan" }, { k: "enb", ikon: "tek-panas" },
-  { k: "dasar", ikon: "buku" },
+  { k: "armada", ikon: "industri", g: "armada" }, { k: "tambang", ikon: "beliung", g: "armada" }, { k: "emisi", ikon: "karbon", g: "armada" },
+  { k: "pensiun", ikon: "linimasa", g: "jalur" }, { k: "ganti", ikon: "tek-surya", g: "jalur" }, { k: "cofiring", ikon: "tek-bio", g: "jalur" }, { k: "enb", ikon: "tek-panas", g: "jalur" },
+  { k: "dana", ikon: "kartu", g: "aturan" }, { k: "kebijakan", ikon: "regulasi", g: "aturan" },
+  { k: "pekerja", ikon: "orang", g: "pelaku" }, { k: "isu", ikon: "peringatan", g: "pelaku" },
+  { k: "dasar", ikon: "buku", g: "ringkas" },
 ].map((d) => ({ ...d, mod: d.k === "ringkasan" || d.k === "dasar" ? "/tek_" + d.k + ".js?k=" + ({ ringkasan: "", dasar: "transisi-berkeadilan" })[d.k] : "/tpl_" + d.k + ".js" }));
 function kepala() {
   const m = B.pltu?.meta, p = B.tp?.tambang?.produksi?.at(-1), n = B.tp?.pengganti?.baris?.length || 0;

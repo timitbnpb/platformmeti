@@ -1,24 +1,51 @@
 # Platform Jaringan METI
 
-Direktori jaringan energi terbarukan Indonesia untuk METI (Masyarakat Energi Terbarukan Indonesia). Porting dari Direktori Jaringan Kebencanaan, penyajian informasi ala 1001startup.id, gaya visual METI, di Cloudflare (Worker + D1 + R2). Tanpa build step.
+Platform informasi energi terbarukan Indonesia milik METI (Masyarakat Energi Terbarukan Indonesia), tayang di <https://direktori.metiires.or.id>. Isinya direktori organisasi dan orang, proyek, regulasi, teknologi, wilayah, investasi, kalender, akademi, keanggotaan, dan panel admin. Berjalan di Cloudflare: Worker, aset statis, D1, R2, Workers AI, dan Vectorize. Layar memakai HTML, CSS, dan JavaScript tanpa kerangka kerja.
 
-## Apa yang ada
+Sebagian besar halaman hanya terbuka sesudah masuk. Halaman publik terbatas pada beranda ringkas, alur masuk dan pendaftaran, newsletter, verifikasi kartu dan sertifikat, serta kartu bagikan dan sematan berisi angka ringkas.
 
-Situs berjalan di balik login (Worker `src/worker.js`, aset statis di `public/`, D1 untuk data, R2 untuk berkas). Isinya direktori entitas energi terbarukan, modul teknologi dan kebijakan, kalender, akademi, keanggotaan, dan panel admin. Vanilla JS tanpa build step; pipa data di `scripts/pipa/`, panen terjadwal lewat GitHub Actions. Aturan keputusan: `docs/perencanaan/KEPUTUSAN-METI.md` (menang atas dokumen lain), aturan agent: `AGENTS.md`.
+## Kebutuhan
 
-## Menjalankan lokal
+- Node.js 22 atau lebih baru
+- Python 3 untuk sebagian skrip di `scripts/`
+- Akun Cloudflare hanya untuk deploy; pengembangan lokal tidak memerlukannya, kecuali fitur AI dan pencarian vektor
+
+## Menjalankan di komputer sendiri
 
 ```
 npm ci
 cp .dev.vars.example .dev.vars    # isi nilai lokal; berkas ini tidak dilacak git
-npx wrangler dev --port 8833 --local
+npx wrangler d1 migrations apply jaringan-meti --local
 SEED_SANDI=<sandi lokal> node scripts/mesin/seed_lokal.mjs --lokal   # data contoh fiktif di D1 lokal
-npm run uji                       # node --test
-npm run agents:build              # hasilkan .claude/agents dari scripts/agents/roster.json
+npx wrangler dev --port 8833 --local
 ```
 
-Operasional (rilis, cadangan, rollback, migrasi, insiden): `docs/perencanaan/OPERASIONAL.md`.
+## Uji
 
-Butuh Node >= 20. Wrangler dipasang persis 4.158.0. `wrangler.jsonc` tidak memuat `account_id`; login lewat `npx wrangler login`. Deploy dan migrasi produksi dijalankan pemilik, bukan CI atau agent.
+```
+npm run uji           # node --test
+npm run uji:browser   # Playwright; sekali sebelumnya: npx playwright install chromium
+npm run uji:live      # uji asap terhadap situs yang sudah tayang
+```
 
-Repo ini publik: data pribadi, kontak, rahasia, dan ID akun Cloudflare tidak pernah masuk repo.
+## Membangun dan menerbitkan
+
+`public/` adalah sumber. Sebelum `wrangler dev` dan `wrangler deploy`, `scripts/mesin/bangun.mjs` mengubahnya menjadi `dist/`: modul digabung, nama berkas diberi sidik isi, kamus dipotong per halaman, dan komentar dibuang. `dist/` tidak dilacak git dan tidak disunting tangan.
+
+Rilis, migrasi basis data, cadangan, pemulihan, dan penanganan insiden: [docs/perencanaan/OPERASIONAL.md](docs/perencanaan/OPERASIONAL.md). `wrangler.jsonc` tidak memuat `account_id`; masuk lewat `npx wrangler login`.
+
+## Dokumen
+
+| Berkas | Isi |
+| --- | --- |
+| [ARCHITECTURE.md](ARCHITECTURE.md) | peta folder, alur permintaan, lapis data, hak akses, invarian, cara menambah halaman, modul, dan data |
+| [CONTRIBUTING.md](CONTRIBUTING.md) | cara mengubah kode dan syarat sebelum diterima |
+| [SECURITY.md](SECURITY.md) | cara melaporkan celah keamanan dan aturan rahasia |
+| [CHANGELOG.md](CHANGELOG.md) | riwayat rilis |
+| [docs/perencanaan/KEPUTUSAN-METI.md](docs/perencanaan/KEPUTUSAN-METI.md) | keputusan produk; menang atas dokumen perencanaan lain |
+
+Repositori ini publik: data pribadi, kontak, rahasia, dan ID akun Cloudflare tidak boleh masuk.
+
+## Hak cipta dan lisensi
+
+Hak cipta milik METI. Repositori ini tidak memberikan lisensi sumber terbuka. Data pihak ketiga mengikuti lisensi dan syarat pemilik masing-masing, dirinci di [docs/serah-terima/LISENSI-DATA.md](docs/serah-terima/LISENSI-DATA.md); sebagian memerlukan atribusi atau izin sebelum dipakai ulang. Pustaka di `public/vendor/` membawa lisensinya sendiri.

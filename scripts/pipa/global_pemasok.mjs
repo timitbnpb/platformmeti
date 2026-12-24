@@ -1,12 +1,13 @@
 // Pustaka bersama modul "global" (SURYA, WTE, dst): panen sopan, Wikidata/Wikipedia, validasi, kelengkapan, gabung ke entitas_tambah.json.
 // Tanpa jaringan kecuali fungsi ambil*/wikidata*/wikipedia*/logo*. Tanggal berasal dari parameter, bukan jam, kecuali panen (tanggal ambil).
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { idEntitas } from './entitas_tambah.mjs';
 
 export const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 export const TINGKAT = new Set(['resmi', 'situs-sendiri', 'kata-pihak', 'cuplikan', 'via-pihak-ketiga', 'kajian']);
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
 

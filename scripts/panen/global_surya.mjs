@@ -2,6 +2,7 @@
 //   node scripts/panen/global_surya.mjs [--tmp=DIR] [--tanggal=YYYY-MM-DD] [--maks=N] [--tanpa-logo] [--offline]
 // Sumber: Wikidata (CC0), Wikipedia en (CC BY-SA, kutipan kalimat), Wikimedia Commons (logo P154), sertifikat TKDN Kemenperin (public/data/tkdn_produk.json).
 // Panen sopan: UA peneliti, robots, jeda >= 2 dtk per host, berhenti di 403/429. Kosong bila tak ada sumber; tak ada angka karangan.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import sharp from 'sharp';
@@ -110,7 +111,7 @@ async function main() {
       rec.kantor_indonesia = [...lok.values()];
     }
     // proyek.json: pemasok disebut pada kolom pihak / nama
-    rec.proyek_indonesia = proyek.filter((r) => kunci.some((k) => k.test(JSON.stringify(r.pihak || {}).toLowerCase()))).slice(0, 10).map((r) => ({ proyek_id: r.id, nama: r.nama, sumber_url: 'https://platformmeti.timitbnpb.workers.dev/proyek', tanggal_periksa: TGL, tingkat_bukti: 'kata-pihak' }));
+    rec.proyek_indonesia = proyek.filter((r) => kunci.some((k) => k.test(JSON.stringify(r.pihak || {}).toLowerCase()))).slice(0, 10).map((r) => ({ proyek_id: r.id, nama: r.nama, sumber_url: `${ASAL}/proyek`, tanggal_periksa: TGL, tingkat_bukti: 'kata-pihak' }));
     hasil.push(rec);
   }
 

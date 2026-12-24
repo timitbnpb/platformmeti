@@ -1,12 +1,14 @@
 // Pembangun public/data/biaya_bangun.json (offline): kisaran biaya membangun pembangkit EBT per skala.
 // Angka ditranskripsi dari terbitan publik (IRENA RPGC 2024 PDF lokal, Lazard LCOE+ 2026, siaran/berita media, IESR) atau dari berkas data repo
 // (plts_atap_hitung.json, proyek.json, harga_komponen.json). Tidak ada angka karangan: sel tanpa sumber = null + CELAH.
-// Konversi Rp<->USD memakai KURS (Hipotesis) dan diberi label EST.
+// Konversi Rp<->USD memakai KURS (kurs acuan) dan diberi label EST.
+import { KURS_USD_IDR, KURS_TANGGAL, KURS_SUMBER } from '../../public/inti/kurs.js';
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 export const TANGGAL = '2026-11-08';
-export const KURS = 16000; // Rp/USD. Hipotesis: tersirat dari Bahlil (Rp1.140 T = USD 73 M => 15.616).
+export const KURS = KURS_USD_IDR; // Rp/USD, kurs terakhir di public/data/pasar.json
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 
 export const SUMBER = [
@@ -21,7 +23,7 @@ export const SUMBER = [
   { id: 's-selayar', judul: 'Industry.co.id: PLN gelontorkan Rp39 miliar bangun PLTS Hybrid 1,3 MWp di Selayar', penerbit: 'Industry.co.id', url: 'https://www.industry.co.id/read/85668/pln-gelontorkan-rp39-miliar-bangun-plts-hybrid-berkapasitas-13-mwp-di-selayar-sulsel', tanggal_terbit: '2021-05-11', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
   { id: 's-sulteng', judul: 'Okezone: Investasi Rp3,3 triliun PLTS berbasis baterai dikembangkan di 10 lokasi terisolasi (60 MWp; 22 Sep 2026)', penerbit: 'Okezone', url: 'https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi', tanggal_terbit: '2026-09-22', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
   { id: 's-psel', judul: 'Liputan6 (PSEL Legok Nangka, USD 400 juta) dan CNN Indonesia (PSEL Palembang, USD 160 juta, skema BOO, 5 Nov 2026)', penerbit: 'Liputan6, CNN Indonesia', url: 'https://www.cnnindonesia.com/ekonomi/20261105184809-97-1423822/psel-palembang-hampir-rampung-1000-ton-sampah-diolah-per-hari', tanggal_terbit: '2026-11-05', lisensi: 'Berita, angka dikutip', tingkat_bukti: 'media' },
-  { id: 's-atap-hitung', judul: 'Asumsi kalkulator PLTS atap METI: Rp13-18 juta/kWp rumah 3-10 kWp; Rp9-13 juta/kWp di atas 100 kWp', penerbit: 'METI', url: 'https://platformmeti.timitbnpb.workers.dev/', tanggal_terbit: '2026-11-07', lisensi: 'Data platform', tingkat_bukti: 'hipotesis', catatan: 'Hipotesis kisaran pasar, bukan hasil survei; ubah sesuai penawaran' },
+  { id: 's-atap-hitung', judul: 'Asumsi kalkulator PLTS atap METI: Rp13-18 juta/kWp rumah 3-10 kWp; Rp9-13 juta/kWp di atas 100 kWp', penerbit: 'METI', url: `${ASAL}/`, tanggal_terbit: '2026-11-07', lisensi: 'Data platform', tingkat_bukti: 'hipotesis', catatan: 'Hipotesis kisaran pasar, bukan hasil survei; ubah sesuai penawaran' },
   { id: 's-iesr-iseo', judul: 'IESR, Indonesia Solar Energy Outlook 2025 (angka biaya PLTS)', penerbit: 'IESR', url: 'https://iesr.or.id/', tanggal_terbit: '2025', lisensi: 'Hanya angka dan parafrase', tingkat_bukti: 'kajian' },
 ];
 
@@ -128,7 +130,7 @@ export function turunkan(s) {
     const usdJuta = o.total_usd_juta ? o.total_usd_juta.nilai : (o.total_rp_miliar.nilai * 1e9) / KURS / 1e6;
     const rpMiliar = o.total_rp_miliar ? o.total_rp_miliar.nilai : (o.total_usd_juta.nilai * 1e6 * KURS) / 1e9;
     const rpJutaKw = (rpMiliar * 1e9) / (o.kapasitas_mwp * 1000) / 1e6;
-    o.hitung = { usd_per_kw: Math.round((usdJuta * 1e6) / (o.kapasitas_mwp * 1000)), rp_juta_per_kw: Math.round(rpJutaKw * 10) / 10, rp_miliar: Math.round(rpMiliar), tingkat_bukti: 'EST', catatan: 'total proyek / kapasitas (MW atau MWp sesuai kapasitas_mwp) dengan KURS' };
+    o.hitung = { usd_per_kw: Math.round((usdJuta * 1e6) / (o.kapasitas_mwp * 1000)), rp_juta_per_kw: Math.round(rpJutaKw * 10) / 10, rp_miliar: Math.round(rpMiliar), tingkat_bukti: 'EST', catatan: 'total proyek / kapasitas (MW atau MWp sesuai jenisnya) dengan kurs' };
   }
   if (o.capex_rp_juta_kw && o.mw_contoh) {
     const f = (v) => v == null ? null : Math.round((v * o.mw_contoh * 1000) / 1000 * 10) / 10; // juta Rp/kW x MW x 1000 kW = juta Rp; /1000 = miliar
@@ -185,13 +187,13 @@ export const CELAH = [
   'Rincian biaya PLTS Indonesia (modul, pemasangan, biaya lunak) hanya berupa grafik tanpa angka di laporan IRENA. Yang dimuat: persentase IESR dan rata-rata negara IRENA.',
   'Rincian komponen PLTB, PLTP (selain eksplorasi), bioenergi, dan baterai belum tersedia. Kontinjensi dan biaya pengembangan (lahan, sambungan jaringan) tidak dipisah oleh sumber mana pun.',
   'Kapasitas 75 MW PLTB Sidrap tahap I diambil dari daftar proyek, bukan dari berita investasinya. Tahun nilai investasi berbeda (2020 sampai 2026) dan tidak disesuaikan dengan inflasi.',
-  'Kurs Rp16.000 per USD adalah hipotesis. Sumber tidak seragam (sekitar Rp15.600 untuk angka 100 GWp dan Rp17.500 untuk 14 proyek PLTS). Semua kolom rupiah turunan berlabel perkiraan.',
+  `Kolom rupiah turunan memakai kurs acuan Rp${KURS.toLocaleString('id-ID')} per USD (${KURS_TANGGAL}). Kurs yang dipakai sumber tidak seragam (sekitar Rp15.600 untuk angka 100 GWp dan Rp17.500 untuk 14 proyek PLTS), jadi semua kolom itu berlabel perkiraan.`,
   'Biaya lahan, sambungan jaringan, pengembangan, dan kontinjensi: belum ada data bersumber.',
 ];
 
 export function bangun() {
   return {
-    lapis: 'publik', dibangun_pada: TANGGAL, kurs_rp_usd: { nilai: KURS, tingkat_bukti: 'hipotesis', catatan: 'asumsi kurs; lihat daftar data yang belum tersedia' },
+    lapis: 'publik', dibangun_pada: TANGGAL, kurs_rp_usd: { nilai: KURS, tanggal: KURS_TANGGAL, sumber: KURS_SUMBER, tingkat_bukti: 'resmi', catatan: 'Kurs acuan, bukan kurs transaksi.' },
     sumber: SUMBER, skala: SKALA.map(turunkan), komponen: KOMPONEN, kurva_skala: KURVA, tren: TREN,
     pembaca_disarankan: ['public/plts_atap_hitung / kalkulator (rujuk plts-atap-rumah, plts-atap-industri)', 'halaman biaya listrik / harga komponen (kurva dan tren)', 'public/peluang.js (contoh_total_rp_miliar)', 'topik surya, bayu, panas bumi, hidro, hidrogen, penyimpanan (rujuk id skala)'],
     celah: CELAH,

@@ -41,7 +41,7 @@ export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PU
   for (const p of baris(data("orang"))) if (p.kelompok?.kode === "tokoh-publik" && orgIds.has(p.organisasi_id))
     tambah("orang", b([p.gelar, p.nama].filter(Boolean).join(" "), p.jabatan_terkini, "/o/" + p.organisasi_id, [p.jabatan_terkini, p.organisasi_terkini]));
 
-  for (const p of baris(data("proyek"))) tambah("proyek", b(p.nama, p.lokasi?.provinsi, "/p/" + p.id, [p.teknologi, ...Object.values(p.pihak || {}).flat().map((x) => x?.nilai)], { t: p.teknologi, st: p.status?.[0]?.nilai, b: p.tingkat_bukti }));
+  for (const p of baris(data("proyek"))) tambah("proyek", b(p.nama, p.lokasi?.provinsi, "/p/" + p.id, [p.teknologi, p.nama_sumber, ...Object.values(p.pihak || {}).flat().map((x) => x?.nilai)], { t: p.teknologi, st: p.status?.[0]?.nilai, b: p.tingkat_bukti }));
 
   for (const r of baris(data("regulasi"))) tambah("reg", b(r.judul, [String(r.jenis || "").toUpperCase(), r.nomor && r.tahun ? `${r.nomor}/${r.tahun}` : r.tahun].filter(Boolean).join(" "),
     "/regulasi?id=" + encodeURIComponent(r.id), [r.jenis, r.nomor, r.tahun, r.nomor && r.tahun ? `${r.nomor} ${r.tahun}` : "", r.instansi_penerbit], { b: "resmi" }));

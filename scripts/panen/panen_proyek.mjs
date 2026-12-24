@@ -18,12 +18,13 @@
 // Setiap nilai atribut = {nilai, ..., sumber_id}; nilai bertentangan antar sumber tetap berjajar dan dicatat di konflik.jsonl.
 // Koordinat: sumber (GEM, JETP, resmi) lebih dulu, lalu titik pusat wilayah geoBoundaries; presisi_lokasi jujur; tidak ada koordinat karangan.
 // Overpass (/api/) dan Nominatim (/search) dilarang robots.txt-nya: TIDAK dipakai.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT = path.join(ROOT, 'data-panen/proyek');

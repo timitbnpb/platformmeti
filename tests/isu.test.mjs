@@ -84,7 +84,7 @@ test('cocokBerita: batas kata, huruf kecil', () => {
 });
 
 test('panen: UA tetap, jeda >= 2 detik, 403 dan 429 menghentikan, Antara dan medsos ditolak, robots dihormati', () => {
-  assert.equal(UA, 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)');
+  assert.equal(UA, 'METI-Network-research/0.1 (+https://direktori.metiires.or.id)');
   assert.ok(JEDA_MS >= 2000);
   assert.ok(HENTI.has(403) && HENTI.has(429));
   assert.ok(!hostBoleh('https://www.antaranews.com/berita/1') && !hostBoleh('https://en.antaranews.com/x') && !hostBoleh('https://x.com/a') && !hostBoleh('http://mongabay.co.id/a'));

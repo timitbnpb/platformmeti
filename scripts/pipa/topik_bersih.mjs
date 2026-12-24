@@ -5,6 +5,125 @@ import fs from 'node:fs';
 const BAB = JSON.parse(fs.readFileSync(new URL('../../public/data/topik/ui.json', import.meta.url), 'utf8')).bab;
 const judul = (n, l) => (BAB[n] ? `“${BAB[n].j[l]}”` : n);
 
+// nama berkas, repo, korpus, akses sumber, dan hasil pencarian: diganti kalimat dari sisi pembaca
+const KERJA_ID = [
+  [/, bukan langsung dari registry\.verra\.org:[^.]*?tidak dipanen\. Karena itu tingkat bukti = lewat pihak ketiga, /g, '. Karena itu buktinya lewat pihak ketiga, '],
+  [/\(berkas public\/data\/[^;()]+; /g, '('],
+  [/ ?\((?:angka dikutip di|diolah repo:) public\/data\/[^,()]+?(?:, id wb_P[\w.]*|, pembanding_iesr)?(?: dan [\w.]+)?\)/g, ''],
+  [/\(diolah repo: public\/data\/[^,()]+, (38 provinsi)\)/g, '($1)'],
+  [/diolah repo \(public\/data\/[\w.\/]+\)/g, 'diolah METI'],
+  [/[,;] public\/data\/[\w\/.-]+\.json/g, ''],
+  [/ ?\((?:public\/data\/)?(?:keandalan|transisi)\.json\)/g, ''],
+  [/\((?:target)\.json, /g, '('],
+  [/diolah dari public\/data\/transisi\.json/g, 'diolah METI'],
+  [/public\/data\/[\w\/*-]+(?:\.json)?(?:, tetangga)?/g, 'data METI'],
+  [/data transisi\.json/g, 'data transisi'],
+  [/pasar_listrik\.json belum terbit di repo/g, 'data pasar listrik belum tersedia'],
+  [/nilai pada JSON repo/g, 'nilai pada basis data METI'],
+  [/berkas repo \([^()]*\)/g, 'data METI'],
+  [/berkas IATI repo/g, 'data IATI METI'],
+  [/berkas repo/g, 'data METI'],
+  [/basis regulasi repo/gi, 'basis regulasi METI'],
+  [/Regulasi repo/g, 'Regulasi METI'],
+  [/regulasi repo/g, 'regulasi METI'],
+  [/\((?:judul regulasi|judul regulasi di repo)\)/g, '(menurut judul peraturannya)'],
+  [/judul regulasi di repo/g, 'menurut judul peraturannya'],
+  [/ ?\(celah data repo\)/g, ''],
+  [/di basis repo/g, 'di basis data METI'],
+  [/dalam repo METI/g, 'di basis data METI'],
+  [/yang (?:sudah )?(?:diolah|dimuat) repo/g, 'yang diolah METI'],
+  [/(diolah|angka resmi dan data) repo/g, '$1 METI'],
+  [/\b(data|proyek|OpenAlex) (?:di |dari )?repo\b/g, '$1 METI'],
+  [/\brepo\b/g, 'METI'],
+  [/di korpus METI/g, 'di basis data METI'],
+  [/korpus(?: METI)?/g, 'basis data METI'],
+  [/di basis ini/g, 'di basis data METI'],
+  [/ Naskah ini belum terdaftar di cetakan topik \([^)]*\)\./g, ''],
+  [/Penerbitan swasta lain tidak dipanen\./g, 'Penerbitan swasta lain belum tercakup.'],
+  [/Beberapa halaman menolak baca penuh \([^)]*\); angkanya dari [^.]*\./g, 'Angka yang belum diverifikasi diberi catatan.'],
+  [/Halaman IEEFA menolak baca penuh \(403\)[^.]*\./g, 'Angka IEEFA belum diverifikasi dari halaman sumbernya.'],
+  [/ \(?jetp_cipp\.json\)?/g, ''],
+  [/belum bersumber/g, 'belum ada sumbernya'],
+  [/ ?\(belum ada sumbernya\)/g, ' (belum diverifikasi)'],
+  [/Beberapa halaman menolak baca penuh(?: \(403\))?; angka dari [^.]*?diberi catatan(?: di daftar sumber)?\./g, 'Angka yang belum diverifikasi diberi catatan.'],
+  [/halaman menolak baca penuh, /g, ''],
+  [/ IEEFA memblokir akses otomatis \(403\)\./g, ''],
+  [/; World Bank Carbon Pricing Dashboard membalas 403 sehingga tidak dipakai/g, '; World Bank Carbon Pricing Dashboard tidak dipakai'],
+  [/Banyak angka dari ringkasan hasil pencarian karena halaman tidak dibaca penuh; ditandai di daftar sumber\./g, 'Banyak angka belum diverifikasi dari halaman sumbernya; ditandai di daftar sumber.'],
+  [/dan ringkasan hasil pencarian atas laporan lain/g, 'dan laporan lain yang belum diverifikasi'],
+  [/hanya judul dan (?:keberadaan dokumen|ringkasan hasil pencarian) dibaca/g, 'belum diverifikasi'],
+  [/angka dari ringkasan hasil pencarian/g, 'angka belum diverifikasi'],
+  [/dari ringkasan hasil pencarian/g, 'belum diverifikasi'],
+  [/menurut ringkasan hasil pencarian(?: atas [^);,.]+)?/g, 'menurut sumber yang belum diverifikasi'],
+  [/^Ringkasan hasil pencarian:/g, 'Belum diverifikasi:'],
+  [/ringkasan hasil pencarian, belum diverifikasi/g, 'belum diverifikasi'],
+  [/ringkasan hasil pencarian(?: atas [^)]+)?/g, 'belum diverifikasi'],
+];
+// sisa penggantian di atas yang membuat kalimat rusak ("dari belum diverifikasi"), dan catatan kerja yang tersisa
+const RAPI_ID = [
+  [/Banyak angka (?:dari )?belum diverifikasi karena halaman tidak dibaca penuh/g, 'Banyak angka belum diverifikasi dari halaman sumbernya'],
+  [/angka (?:dari|menurut) belum diverifikasi/g, 'angka belum diverifikasi'],
+  [/belum diverifikasi dan keberadaan dokumen dibaca/g, 'belum diverifikasi; dokumennya ada'],
+  [/belum diverifikasi atas ([^;,.()]+)/g, '$1, belum diverifikasi'],
+  [/(?<=[;(,] ?)(?:dari|menurut) belum diverifikasi/g, 'belum diverifikasi'],
+  [/ (?:dari|menurut) belum diverifikasi/g, ', belum diverifikasi'],
+  [/tidak dibaca\b(?: di naskah ini)?/g, 'belum ditinjau'],
+  [/angka dibaca dari ringkasan pihak ketiga, bukan PDF primer/g, 'angka dari ringkasan pihak ketiga, bukan dokumen asli'],
+  [/transkripsi METI dari PDF yang dibaca OCR; satu angka uap \(([\d,.]+)\) terbaca samar/g, 'salinan METI dari naskah pindaian; satu angka uap ($1) kurang jelas di naskah'],
+  [/kartu lain di dasbor dimuat skrip dan tidak dipakai/g, 'kartu lain di dasbor tidak dipakai'],
+];
+const RAPI_EN = [
+  [/not yet verified of ([^;,.()]+)/g, '$1, not yet verified'],
+  [/\(per not yet verified/g, '(not yet verified'],
+  [/ per not yet verified/g, ' (not yet verified)'],
+  [/unverified reports of reports/g, 'other unverified reports'],
+  [/(was|were|is) not read\b(?: in this text)?/g, '$1 not reviewed'],
+  [/details not read\b/g, 'details not reviewed'],
+  [/^Search summary:/g, 'Unverified:'],
+];
+const unver = 'unverified report';
+const KERJA_EN = [
+  [/\brepo(?:sitory)? regulation base/g, 'METI regulation base'],
+  [/regulation titles? in the repo/g, 'per the regulation title'],
+  [/ ?\(repo data gap\)/g, ''],
+  [/the repo JSON value/g, 'the METI database value'],
+  [/repo files \([^()]*\)/g, 'METI data'],
+  [/the repo IATI file/g, 'METI IATI data'],
+  [/the repo file/g, 'METI data'],
+  [/in the METI repo/g, 'in the METI database'],
+  [/public\/data\/[\w\/*-]+(?:\.json)?/g, 'METI data'],
+  [/\((?:target)\.json, /g, '('],
+  [/processed (?:in|by) the repo/g, 'processed by METI'],
+  [/(?:held|loaded) in the repo/g, 'held by METI'],
+  [/in the repo\b/g, 'in the METI database'],
+  [/the repo regulation and project data/g, 'METI regulation and project data'],
+  [/\brepo(?:sitory)? data\b/g, 'METI data'],
+  [/\bthe repo\b/g, 'METI'],
+  [/\brepo\b/g, 'METI'],
+  [/(\w+) is not yet sourced/g, '$1 lacks a published source'],
+  [/(\w+) are not yet sourced/g, '$1 lack a published source'],
+  [/\(not yet sourced\)/g, '(not yet verified)'],
+  [/not yet sourced/g, 'without a published source'],
+  [/Some pages refused full reads(?: \(403\))?; (?:figures )[^.]*?(?:are noted(?: in the source list)?|are marked)\./g, 'Unverified figures are noted.'],
+  [/web searches were read through summaries; some media pages were read by headline only\./g, 'some press items are not yet verified against the source page.'],
+  [/ IEEFA blocks automated access \(403\)\./g, ''],
+  [/World Bank Carbon Pricing Dashboard (?:returns|returned) 403[^);]*/g, 'World Bank Carbon Pricing Dashboard is not used'],
+  [/Many figures come from search summaries[^.]*\./g, 'Many figures are not yet verified against the source page; they are marked in the source list.'],
+  [/per a search summary/g, 'per an unverified source'],
+  [/via search summary/g, '(unverified)'],
+  [/ This text is not yet registered in the topic printer \([^)]*\)\./g, ''],
+  [/\bin this base\b/g, 'in the METI database'],
+  [/ \(transisi\.json\)/g, ''],
+  [/ \(?jetp_cipp\.json\)?/g, ''],
+  [/Some pages refused full reads \([^)]*\); their figures come from [^.]*\./g, 'Unverified figures are noted.'],
+  [/The IEEFA page refused a full read \(403\)[^.]*\./g, 'IEEFA figures are not yet verified against the source page.'],
+  [/unverified reports of reports/g, 'other unverified reports'],
+  [/\(search summary\)/g, '(unverified)'],
+  [/search summar(?:y|ies) of (?:other )?/g, `${unver}s of `],
+  [/search summaries/g, 'unverified sources'],
+  [/search summary/g, 'unverified source'],
+];
+
 const GANTI = {
   semua: [
     [/\((?:berkas )?public\/data\/[\w\/.*-]+[:;] /g, '('],
@@ -47,7 +166,8 @@ const GANTI = {
     [/\((cuplikan)\)/g, '(belum diverifikasi)'],
     [/cuplikan; (?:dokumen )?asli belum dibaca/g, 'belum diverifikasi'],
     [/(belum diverifikasi)[;,] (?:analisis |dokumen )?asli belum dibaca/g, '$1'],
-    [/(?<![\w.])(\d+)\.(\d{1,2}|\d{4})(?![\d]|\.\d)/g, '$1,$2'],
+    ...KERJA_ID,
+    ...RAPI_ID,
   ],
   en: [
     [/ scale -(?=;)/g, ''],
@@ -73,8 +193,11 @@ const GANTI = {
     [/\((?:snippet|headline only|title only)\)/g, '(not yet verified)'],
     [/snippet; original not read/g, 'not yet verified'],
     [/not yet verified[;,] original (?:analysis )?not read/g, 'not yet verified'],
+    ...KERJA_EN,
+    ...RAPI_EN,
   ],
 };
+const DESIMAL = [/(?<![\w.])(\d+)\.(\d{1,2}|\d{4})(?![\d]|\.\d)/g, '$1,$2'];
 const pakai = (s, aturan) => aturan.reduce((a, [p, g]) => a.replace(p, g), s);
 
 /** Murni: salinan obj dengan teks dibersihkan. Alamat (url) dan id tidak disentuh. */
@@ -83,8 +206,9 @@ export function bersih(obj, kunci = '') {
   if (obj && typeof obj === 'object') return Object.fromEntries(Object.entries(obj).map(([k, v]) => [k, bersih(v, k === 'celah' ? 'id' : k === 'celah_en' ? 'en' : k)]));
   if (typeof obj !== 'string' || /^https?:\/\//.test(obj) || kunci === 'url' || /(_berkas|berkas)$/.test(kunci)) return obj;
   let s = pakai(obj, GANTI.semua);
-  if (kunci === 'id' && /\s/.test(s)) return pakai(s, GANTI.id);
+  if (kunci === 'id' && /\s/.test(s)) return pakai(s, [...GANTI.id, DESIMAL]);
   if (kunci === 'en') return pakai(s, GANTI.en);
-  if (kunci === 'judul') return pakai(s, GANTI.id.filter(([, g]) => g === 'belum diverifikasi' || g === ''));
+  // judul sumber dan string tanpa bahasa: aturan Indonesia tanpa koma desimal (judul asli tidak diubah angkanya)
+  if (kunci !== 'id' && /\s/.test(s)) return pakai(s, GANTI.id);
   return s;
 }

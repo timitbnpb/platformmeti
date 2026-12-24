@@ -11,14 +11,15 @@ export const HARGA_PATOKAN = {
   mikrohidro: [[1, 11.23], [3, 10.92], [5, 9.65], [20, 9.09], [50, 8.86], [100, 7.81], [Infinity, 6.74]],
 };
 /* Asumsi bawaan. Sumber rentang: IRENA, Renewable Power Generation Costs in 2023 (biaya pasang dan O&M);
-   ESDM/DEA, Technology Data for the Indonesian Power Sector (Katalog Teknologi, 2023); WACC dan kurs: asumsi METI. */
+   ESDM/DEA, Technology Data for the Indonesian Power Sector (Katalog Teknologi, 2023); WACC: asumsi METI; kurs: public/inti/kurs.js. */
+import { KURS_USD_IDR } from "./kurs.js";
 export const ASUMSI = {
   plts: { mw: 10, capex: 900, opex: 15, umur: 25, wacc: 0.08, pr: 0.8, fc: null, patokan: "surya" },
   terapung: { mw: 10, capex: 1300, opex: 20, umur: 25, wacc: 0.08, pr: 0.8, fc: null, patokan: "surya" },
   pltb: { mw: 20, capex: 1600, opex: 40, umur: 25, wacc: 0.08, rugi: 0.12, hub: 100, fc: null, patokan: "bayu" },
   mikrohidro: { mw: 0.5, capex: 2500, opex: 60, umur: 30, wacc: 0.08, fc: 0.55, patokan: "mikrohidro", debit: 0.5, head: 20 },
 };
-export const KURS_RP = 16000; // Rp per USD, asumsi
+export const KURS_RP = KURS_USD_IDR; // bawaan; pemanggil yang punya data boleh mengirim kurs sendiri
 export const KURVA = { vIn: 3, vNominal: 12, vOut: 25 }; // kurva daya generik turbin darat
 export const ALFA_GESER = 0.14; // eksponen geser angin (hukum pangkat) untuk tinggi hub dari 50 m
 

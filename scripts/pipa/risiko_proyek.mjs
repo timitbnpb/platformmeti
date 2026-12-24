@@ -51,7 +51,7 @@ export function bangun() {
     const m = mentah.titik[r.id]; if (!m || r.presisi === 'provinsi') continue;
     // ubin gambut global menandai lokasi di Jawa dan Bali yang bukan gambut (mis. Saguling, Kedung Ombo): tidak dinilai di sana
     const h = skor(/^(3[1-6]|51)$/.test(r.prov_kode || '') ? { ...m, gambut: null } : m);
-    baris.push({ id: r.id, nama: r.nama, tek: r.tek, status: r.status, mw: r.mw, prov: r.prov, prov_kode: r.prov_kode, pemilik: r.pemilik ? { nama: r.pemilik.nama, org_id: r.pemilik.org_id, logo: r.pemilik.logo } : null,
+    baris.push({ id: r.id, nama: r.nama, tek: r.tek, status: r.status, mw: r.mw, prov: r.prov, prov_kode: r.prov_kode, ...(r.pemilik_jenis && { pemilik_jenis: r.pemilik_jenis }), pemilik: r.pemilik ? { nama: r.pemilik.nama, org_id: r.pemilik.org_id, logo: r.pemilik.logo } : null,
       lat: r.lat, lng: r.lng, presisi: r.presisi, profil: !!r.profil, ...h });
   }
   const dinilai = baris.filter((r) => r.skor != null);
@@ -68,10 +68,10 @@ export function bangun() {
         { id: 'hutan', judul: 'Kawasan hutan Indonesia (KLHK), ubin vektor idn_forest_area v201709', penerbit: 'KLHK via Global Forest Watch', url: mentah.lapis.hutan.url, lisensi: mentah.lapis.hutan.lisensi },
         { id: 'gambut', judul: 'Global peatland extent (gfw_peatlands v20230302)', penerbit: 'Global Forest Watch / Greifswald Mire Centre dan mitra', url: mentah.lapis.gambut.url, lisensi: mentah.lapis.gambut.lisensi },
         { id: 'adat', judul: 'Indigenous Peoples and local communities lands (LandMark)', penerbit: 'LandMark', url: mentah.lapis.adat.url, lisensi: mentah.lapis.adat.lisensi },
-        { id: 'bahaya', judul: 'Indeks bahaya multi-bencana dan lapisan bahaya (InaRISK)', penerbit: 'BNPB', url: 'https://inarisk.bnpb.go.id/', lisensi: 'data publik BNPB; layanan ArcGIS terbuka, robots mengizinkan' },
+        { id: 'bahaya', judul: 'Indeks bahaya multi-bencana dan lapisan bahaya (InaRISK)', penerbit: 'BNPB', url: 'https://inarisk.bnpb.go.id/', lisensi: 'data publik BNPB; layanan ArcGIS terbuka, diizinkan situs' },
         { id: 'proyek', judul: 'Pelacak proyek terpadu METI (RUPTL, Global Energy Monitor CC BY 4.0)', penerbit: 'METI', url: '/proyek#terpadu', lisensi: 'CC BY 4.0 (GEM)' },
       ],
-      celah: ['Gambut tidak dinilai di Jawa dan Bali karena peta global yang dipakai salah menandai lokasi di sana.', 'Wilayah adat: BRWA tidak menyediakan unduhan publik yang dapat dipanen; dipakai LandMark (agregat, belum lengkap).', 'Gambut: peta KLHK/BRG tidak terjangkau dari jaringan panen; dipakai peta gambut global GFW (piksel sekitar 150 m).', 'Rawan bencana: indeks InaRISK raster 100 m; bukan penilaian tapak.'],
+      celah: ['Gambut tidak dinilai di Jawa dan Bali karena peta global yang dipakai salah menandai lokasi di sana.', 'Wilayah adat: BRWA tidak menyediakan unduhan publik ; dipakai LandMark (agregat, belum lengkap).', 'Gambut: peta KLHK/BRG tidak dapat diakses saat data diambil; dipakai peta gambut global GFW (piksel sekitar 150 m).', 'Rawan bencana: indeks InaRISK raster 100 m; bukan penilaian tapak.'],
     },
     per_tek: per, baris,
   };

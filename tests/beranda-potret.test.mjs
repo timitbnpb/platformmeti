@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { bangun, muat, BATAS } from '../scripts/pipa/beranda.mjs';
-import { agregat, kanonik } from '../public/inti/agregat_proyek.js';
+import { aktif, agregat, kanonik } from '../public/inti/agregat_proyek.js';
 
 const teks = fs.readFileSync(new URL('../public/data/beranda.json', import.meta.url), 'utf8');
 const teksRinci = fs.readFileSync(new URL('../public/data/beranda_rinci.json', import.meta.url), 'utf8');
@@ -27,6 +27,7 @@ test('beranda.json: bentuk, batas jumlah, asal tiap bagian', () => {
   assert.doesNotMatch(teks + teksRinci, /[\u2014\u00b7]/);
   const ag = agregat(kanonik(muat().proyek_terpadu));
   assert.deepEqual(B.tahap, ag.status);
-  assert.equal(B.hitung.proyek, ag.jumlah);
-  assert.equal(B.angka.find((a) => a.id === 'proyek_terlacak').nilai, ag.jumlah);
+  const hidup = kanonik(muat().proyek_terpadu).filter(aktif).length;
+  assert.equal(B.hitung.proyek, hidup);
+  assert.equal(B.angka.find((a) => a.id === 'proyek_terlacak').nilai, hidup);
 });

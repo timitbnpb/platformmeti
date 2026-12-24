@@ -2551,7 +2551,6 @@ button.ak-r[data-kh][aria-pressed="true"]{border-color:var(--w0,var(--brand2));b
 /* avatar bersama: potret berfokus ke atas agar kepala tidak terpotong; foto sudah di-crop wajah (scripts/pipa/foto_wajah.mjs) */
 img.ak-foto,.ak-pgr img,.ak-pk-foto img,.ak-pkbtn img.ak-foto,.ak-orang img.ak-foto,.ak-sosok img.ak-foto{object-fit:cover;object-position:center 15%}
 /* kartu orang: tinggi seragam, nama maksimal 2 baris tanpa patah kata */
-.ak-daftar:has(.ak-orang){grid-auto-rows:1fr}
 .ak-orang .ak-nama h3{hyphens:none;overflow-wrap:normal;word-break:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis}
 .ak-kontrol-h .ak-ikon{width:16px;height:16px;stroke:var(--isi-data)}
 .ak-kontrol-h b{flex:1;min-width:0;font-size:var(--t-kecil);font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -2601,7 +2600,7 @@ img.ak-foto,.ak-pgr img,.ak-pk-foto img,.ak-pkbtn img.ak-foto,.ak-orang img.ak-f
 .ak-pgr li{padding:8px 4px;align-content:start}
 .ak-pgr b{font-weight:700;color:var(--ink)}
 /* kartu orang: tinggi pas isi (tanpa ruang kosong sampai tinggi kartu terpanjang di baris) */
-.ak-hasil .ak-orang,.ak-daftar>.ak-orang{align-self:start;height:auto}.ak-rex .ak-rsar{padding:0;border:0;box-shadow:none;background:none;display:grid;gap:12px}.ak-rsar-a .ak-seg{grid-column:3}
+.ak-hasil .ak-orang{align-self:start;height:auto}.ak-daftar>.ak-orang{align-self:stretch;height:auto}.ak-rex .ak-rsar{padding:0;border:0;box-shadow:none;background:none;display:grid;gap:12px}.ak-rsar-a .ak-seg{grid-column:3}
 .ak-rg{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);gap:16px;margin:16px 0}
 .ak-rg:empty{display:none}.ak-rg figure{margin:0;padding:14px;border:1px solid var(--line);border-radius:14px;background:var(--surface);min-width:0}
 .ak-rg figcaption{font-size:var(--t-label);font-weight:700;color:var(--ink2);margin-bottom:10px}

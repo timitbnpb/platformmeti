@@ -76,10 +76,10 @@
   "spklu_provinsi": "dicocokkan menurut nama provinsi"
  },
  "celah": [
-  "satudata.esdm.go.id dan data.esdm.go.id tidak resolve di DNS (8 Nov 2026): tidak ada portal Satu Data ESDM yang bisa diambil. Jalur terbuka yang dipakai: buku HEESI 2025 di esdm.go.id (PDF resmi, 172 hlm) dan Statistik Ketenagalistrikan 2024 (sudah ada di desa_listrik.json, statistik_pln.json, kelistrikan.json).",
+  "satudata.esdm.go.id dan data.esdm.go.id tidak diakses (8 Nov 2026): tidak ada portal Satu Data ESDM yang bisa diambil. Jalur terbuka yang dipakai: buku HEESI 2025 di esdm.go.id (PDF resmi, 172 hlm) dan Statistik Ketenagalistrikan 2024 .",
   "data.go.id sudah bukan CKAN (api/3/action/package_search menjawab 404); portal baru (Next.js) tidak punya API terbuka. Katalognya memuat tabel BPS lama (kapasitas terpasang per provinsi s.d. 2020) dengan tautan unduh ke alamat jaringan internal (10.42.0.15), tidak dapat diunduh; tidak diambil.",
-  "BPS WebAPI (webapi.bps.go.id) memerlukan kunci aplikasi: PEMILIK perlu mendaftar dan menyediakan kunci (jangan masuk repo). Tabel BPS terbuka tanpa kunci tidak diambil karena halaman statistik BPS dirender klien dan tidak punya tautan data stabil.",
-  "Rasio elektrifikasi per provinsi dan PLTS atap terpasang sudah ada (akses_energi.json, plts_atap.json); HEESI 2025 tidak memuat keduanya per provinsi.",
+  "BPS WebAPI (webapi.bps.go.id) memerlukan kunci aplikasi: sumber resminya webapi.bps.go.id. Tabel BPS terbuka tanpa kunci tidak diambil karena halaman statistik BPS dirender klien dan tidak punya tautan data stabil.",
+  "Rasio elektrifikasi per provinsi dan PLTS atap terpasang sudah ada ; HEESI 2025 tidak memuat keduanya per provinsi.",
   "Produksi listrik per provinsi tidak ada di HEESI (hanya nasional 2025); harga BBM dalam HEESI adalah harga per BOE di titik jual resmi, bukan harga per liter per jenis (Pertalite, Pertamax): harga per liter perlu sumber Pertamina/ESDM.",
   "Angka 2024 pada tabel produksi listrik HEESI memakai pemisah titik yang ambigu (11.656 vs 11,656), sehingga deret produksi 2015-2024 tidak diekstrak; hanya 2025 (tabel 6.4.2B) yang masuk."
  ]

@@ -28,7 +28,6 @@ const nilaiHtml = (v, d = 0) => (typeof v === "number" && Number.isFinite(v) ? e
 function kepalaHtml(b) {
   const p = b.provinsi;
   return `<section class="jm-ex jm-wp-band" id="band">
-    <div class="jm-wp-crumb"><a class="jm-wp-pilbtn" href="${esc(hrefProv(p.kode))}">${ikon("panah-kiri", 16)}<span>${esc(p.nama)}</span></a><span class="jm-wp-jejak"><a href="/wilayah">${esc(t("wp.band.wilayah"))}</a> <span aria-hidden="true">›</span> <a href="${esc(hrefProv(p.kode))}">${esc(p.nama)}</a> <span aria-hidden="true">›</span> <span>${esc(b.nama)}</span></span></div>
     <div class="jm-wp-isi"><div class="jm-wp-kiri"><span class="jm-wp-lb"><img class="jm-wl-lb" src="/img/provinsi/${esc(p.kode)}.png" width="88" height="88" alt="" decoding="async" data-galat="hapus"></span><div class="jm-wp-nama"><h1 class="jm-ex-j jm-wp-h1">${esc(b.nama)}</h1>
       <ul class="jm-wp-chips"><li class="jm-wp-chip">${ikon(b.jenis === "kota" ? "gedung" : "wilayah", 16)}<span>${esc(t(b.jenis === "kota" ? "rd2.jenis.kota" : "rd2.jenis.kab"))}</span></li><li class="jm-wp-chip">${ikon("peta", 16)}<a href="${esc(hrefProv(p.kode))}">${esc(t("kb.di_prov", { prov: p.nama }))}</a></li><li class="jm-wp-chip">${ikon("tag", 16)}<span>${esc(t("kb.kode", { kode: b.kode }))}</span></li></ul>
       <p class="kb-pita">${hipHtml()}<span>${esc(t("kb.pita"))}</span></p></div></div></div></section>`;

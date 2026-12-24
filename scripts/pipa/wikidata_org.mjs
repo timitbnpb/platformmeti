@@ -4,6 +4,7 @@
 //   node scripts/pipa/wikidata_org.mjs --selftest
 // robots.txt query.wikidata.org melarang /sparql untuk agen *; dipakai di sini atas perintah tertulis pemilik (SPARQL disebut eksplisit),
 // jeda >= 2 dtk, UA jujur, 403/429 panjang = berhenti. Ambigu (lebih dari satu kandidat lolos) dilewati. Tidak menimpa data bersumber lebih kuat.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -11,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const OUT = 'data/direktori/wikidata_org.json';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const tidur = (ms) => new Promise((r) => setTimeout(r, ms));
 let terakhir = 0;
 export const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, '').toLowerCase(); } catch { return null; } };

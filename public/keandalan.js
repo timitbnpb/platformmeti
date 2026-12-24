@@ -15,14 +15,14 @@ const PUTUS = 2016; // lompatan SAIDI/SAIFI 2015 ke 2016 tanpa penjelasan resmi:
 
 /* Nama unit PLN berganti antar-edisi (Wilayah, Distribusi, UIW, UID, edisi Inggris): disamakan supaya satu deret. Agregat Jawa/Luar Jawa dibuang. */
 const UNIT_LAIN = {
-  "westjava": "Jawa Barat", "westjavabanten": "Jawa Barat dan Banten", "centraljavayogyakarta": "Jawa Tengah dan Yogyakarta", "eastjava": "Jawa Timur",
-  "jakartarayatangerang": "Jakarta Raya", "eastkalimantannorth": "Kalimantan Timur dan Utara", "eastnusatenggara": "Nusa Tenggara Timur", "westnusatenggara": "Nusa Tenggara Barat",
-  "malukunorthmaluku": "Maluku dan Maluku Utara", "ncsulawesigorontalo": "Sulawesi Utara, Tengah dan Gorontalo", "northcentralsulawesigorontalo": "Sulawesi Utara, Tengah dan Gorontalo", "sulutsultenggorontalo": "Sulawesi Utara, Tengah dan Gorontalo",
-  "northsumatera": "Sumatera Utara", "westsumatera": "Sumatera Barat", "westkalimantan": "Kalimantan Barat", "papua": "Papua dan Papua Barat",
-  "riau": "Riau dan Kepulauan Riau", "riaukepulauanriu": "Riau dan Kepulauan Riau",
-  "sckalimantan": "Kalimantan Selatan dan Tengah", "southcentralkalimantan": "Kalimantan Selatan dan Tengah", "kalimantanselatankalimantantengah": "Kalimantan Selatan dan Tengah", "kalselkalteng": "Kalimantan Selatan dan Tengah",
-  "ssewsulawesi": "Sulawesi Selatan, Tenggara dan Barat", "southsoutheastwestsulawesi": "Sulawesi Selatan, Tenggara dan Barat", "sulselsultrasulbar": "Sulawesi Selatan, Tenggara dan Barat",
-  "southsumaterajambibengkulu": "Sumatera Selatan, Jambi dan Bengkulu", "sumseljambibengkulu": "Sumatera Selatan, Jambi dan Bengkulu",
+  "westjava": "Jawa Barat", "westjavabanten": "Jawa Barat, Banten", "centraljavayogyakarta": "Jawa Tengah, Yogyakarta", "eastjava": "Jawa Timur",
+  "jakartarayatangerang": "Jakarta Raya", "eastkalimantannorth": "Kalimantan Timur, Utara", "eastnusatenggara": "Nusa Tenggara Timur", "westnusatenggara": "Nusa Tenggara Barat",
+  "malukunorthmaluku": "Maluku, Maluku Utara", "ncsulawesigorontalo": "Sulawesi Utara, Tengah, Gorontalo", "northcentralsulawesigorontalo": "Sulawesi Utara, Tengah, Gorontalo", "sulutsultenggorontalo": "Sulawesi Utara, Tengah, Gorontalo",
+  "northsumatera": "Sumatera Utara", "westsumatera": "Sumatera Barat", "westkalimantan": "Kalimantan Barat", "papua": "Papua, Papua Barat",
+  "riau": "Riau, Kepulauan Riau", "riaukepulauanriu": "Riau, Kepulauan Riau",
+  "sckalimantan": "Kalimantan Selatan, Tengah", "southcentralkalimantan": "Kalimantan Selatan, Tengah", "kalimantanselatankalimantantengah": "Kalimantan Selatan, Tengah", "kalselkalteng": "Kalimantan Selatan, Tengah",
+  "ssewsulawesi": "Sulawesi Selatan, Tenggara, Barat", "southsoutheastwestsulawesi": "Sulawesi Selatan, Tenggara, Barat", "sulselsultrasulbar": "Sulawesi Selatan, Tenggara, Barat",
+  "southsumaterajambibengkulu": "Sumatera Selatan, Jambi, Bengkulu", "sumseljambibengkulu": "Sumatera Selatan, Jambi, Bengkulu",
 };
 export const namaUnit = (u) => {
   if (/^(Jawa|Java|Luar Jawa|Outside Java)$/.test(u)) return null;

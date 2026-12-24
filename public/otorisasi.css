@@ -8,8 +8,8 @@
 .jm-hal-ot .jm-kh-teks p.jm-kh-lead{text-align:left;hyphens:none}
 /* tablist: sampai sembilan tab sejak gelombang 4-5. Pola menu /admin (admin.css .jm-adm-nav): baris membungkus, tiap baris tetap ujung ke ujung,
    label utuh satu baris (kisi sama lebar bawaan jm.css mematahkan "Menunggu otorisasi" jadi dua baris). */
-.jm-hal-ot #isi>.jm-tab{display:flex!important;flex-wrap:wrap;gap:4px}
-.jm-hal-ot #isi>.jm-tab>button{flex:1 0 auto;width:auto;min-width:0;padding-inline:12px;white-space:nowrap}
+.jm-hal-ot #isi>[role=tablist]{display:flex!important;flex-wrap:wrap;gap:4px}
+.jm-hal-ot #isi>[role=tablist]>button{flex:1 0 auto;width:auto;min-width:0;padding-inline:12px;white-space:nowrap}
 .ot-lencana{display:inline-grid;place-items:center;min-width:22px;height:22px;padding:0 6px;border-radius:var(--r-pil);background:var(--brand);color:var(--on-brand);font:700 var(--t-kecil)/1 var(--font)}
 .ot-bar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin:0 0 16px}
 .ot-bar .jm-cari{flex:1 1 260px;min-width:0}

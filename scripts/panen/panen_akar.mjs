@@ -4,13 +4,14 @@
 // Etika: UA jujur, jeda >= 2 dtk, robots dicek, 403/429 = berhenti. Tanpa Instagram/X/LinkedIn: akun sosial hanya sebagai `tautan` (URL), isinya tidak dipanen.
 // Privasi: orang = nama + peran publik + wilayah saja. Surel pribadi/telepon/alamat/NIM/tgl lahir DITOLAK saring(). Surel organisasi boleh (kolom surel_org, domain bukan penyedia gratis pribadi tidak disyaratkan, tapi pola nama.orang@ ditandai).
 // Seed: data-panen/akar/seed/*.json = {sumber_url, tanggal_sumber, jenis:'org'|'tokoh', baris:[...]} hasil baca halaman di raw/.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const OUT = path.join(ROOT, 'data-panen/akar');

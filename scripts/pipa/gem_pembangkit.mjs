@@ -41,7 +41,7 @@ export function bangun() {
   }
   baris.sort((a, b) => a.id.localeCompare(b.id));
   const hasil = { lapis: 'publik', tanggal_akses: '2026-11-08', lisensi: 'CC BY 4.0 (Global Energy Monitor; atribusi wajib)', sumber, ambang_cocok: AMBANG_COCOK,
-    catatan: 'Satu baris per lokasi/pembangkit (unit digabung). ragu = antrean tinjau kurator, tidak digabung otomatis. Unit batubara per unit ada di data/strategis/pltu.json.',
+    catatan: 'Satu baris per lokasi/pembangkit (unit digabung). Baris yang diragukan sama tidak digabung otomatis. Rincian unit batubara ada di halaman PLTU.',
     meta: { jumlah: baris.length, pencocokan: hitung }, baris };
   fs.writeFileSync(path.join(ROOT, 'public/data/gem_pembangkit.json'), JSON.stringify(hasil) + '\n', 'utf8');
   return hasil.meta;

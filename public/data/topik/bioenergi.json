@@ -204,7 +204,7 @@
   "proyek": {
    "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -492,7 +492,7 @@
    "bukti": "resmi"
   },
   "ipcc6": {
-   "judul": "IPCC AR6 WG1 bab 7: potensi pemanasan global (GWP) metana dan gas lain",
+   "judul": "IPCC AR6 WG1 bab “Angka dan tren”: potensi pemanasan global (GWP) metana dan gas lain",
    "penerbit": "IPCC",
    "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
    "tanggal": "2026-11-08",
@@ -500,7 +500,7 @@
    "bukti": "resmi"
   },
   "ipcc_ef": {
-   "judul": "IPCC Guidelines 2006 vol. 2 bab 2: faktor emisi bawaan bahan bakar (batubara bituminus lain 94,6 kg CO2 per GJ)",
+   "judul": "IPCC Guidelines 2006 vol. 2 bab “Jawaban cepat”: faktor emisi bawaan bahan bakar (batubara bituminus lain 94,6 kg CO2 per GJ)",
    "penerbit": "IPCC",
    "url": "https://www.ipcc-nggip.iges.or.jp/public/2006gl/vol2.html",
    "tanggal": "2026-11-08",
@@ -524,7 +524,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -534,7 +534,7 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -550,7 +550,7 @@
   "jm_biaya": {
    "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -2518,7 +2518,7 @@
     },
     {
      "id": "Insentif: selisih harga biodiesel dibayar dana BPDP; listrik biomassa dan biogas dibeli PLN dengan patokan Perpres 112/2022; proyek penangkapan metana dapat menjual kredit karbon (bab “Pembiayaan”); DAK Infrastruktur Energi Terbarukan membuka dana daerah. Besaran insentif fiskal rinci belum dikumpulkan dalam basis ini.",
-     "en": "Incentives: the biodiesel price gap is paid by the BPDP fund; biomass and biogas power is bought by PLN at Presidential Reg. 112/2022 benchmarks; methane capture projects can sell carbon credits (the chapter “Financing”); the Renewable Energy Infrastructure special allocation (DAK) opens regional funds. Detailed fiscal incentive amounts are not yet collected in this base."
+     "en": "Incentives: the biodiesel price gap is paid by the BPDP fund; biomass and biogas power is bought by PLN at Presidential Reg. 112/2022 benchmarks; methane capture projects can sell carbon credits (the chapter “Financing”); the Renewable Energy Infrastructure special allocation (DAK) opens regional funds. Detailed fiscal incentive amounts are not yet collected in the METI database."
     }
    ]
   },
@@ -2529,8 +2529,8 @@
     "regul"
    ],
    "catatan": {
-    "id": "Ringkasan alur umum. Lama dan biaya per langkah belum bersumber di basis ini sehingga sengaja tidak dicantumkan; jangan mengandalkan alur ini sebagai nasihat hukum.",
-    "en": "General flow summary. Duration and cost per step are not yet sourced in this base so are deliberately omitted; do not rely on this as legal advice."
+    "id": "Ringkasan alur umum. Lama dan biaya per langkah belum ada sumbernya di basis data METI sehingga sengaja tidak dicantumkan; jangan mengandalkan alur ini sebagai nasihat hukum.",
+    "en": "General flow summary. Duration and cost per step lack a published source in the METI database so are deliberately omitted; do not rely on this as legal advice."
    },
    "butir": [
     {
@@ -2867,7 +2867,7 @@
     {
      "k": "ebt",
      "l": {
-      "id": "Total EBT (persen)",
+      "id": "Total energi terbarukan (persen)",
       "en": "Total renewables (percent)"
      },
      "num": true,
@@ -3000,7 +3000,7 @@
      "en": "International cooperation in bioenergy is more trade and regulation than funding: biodiesel policy affects palm exports and the export levy rises from 10 to 12.5 percent from March 2026."
     },
     {
-     "id": "Kajian sertifikasi dan kriteria keberlanjutan negara pembeli (misalnya Uni Eropa) belum bersumber di bab ini dan perlu ditambah.",
+     "id": "Kajian sertifikasi dan kriteria keberlanjutan negara pembeli (misalnya Uni Eropa) belum ada sumbernya di bab ini dan perlu ditambah.",
      "en": "Certification and buyer-country sustainability criteria (for example the EU) are not sourced in this chapter and need to be added."
     }
    ]
@@ -4778,8 +4778,8 @@
      "en": "This chapter maps the path of a bioenergi project from idea to commercial operation (COD), stage by stage, for these scales: Biogas pabrik dan desa, Biomassa PLTBm. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -5352,8 +5352,8 @@
      "biaya": {
       "biogas": null,
       "biomassa": {
-       "min": 9.6,
-       "maks": 93.8,
+       "min": 11.1,
+       "maks": 108.1,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       }
@@ -5590,9 +5590,9 @@
    "modal": {
     "biogas": null,
     "biomassa": {
-     "rendah": 9.6,
+     "rendah": 11.1,
      "tengah": null,
-     "tinggi": 93.8,
+     "tinggi": 108.1,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "bioenergi-dunia",

@@ -182,7 +182,7 @@
   "proyek": {
    "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -445,7 +445,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -455,7 +455,7 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -471,7 +471,7 @@
   "jm_biaya": {
    "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -479,7 +479,7 @@
   "jm_psel": {
    "judul": "Basis PSEL dan pemasok teknologi WTE METI",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -2004,8 +2004,8 @@
      "en": "Penalties and gaps: Perpres 109/2025 does not clarify take-or-pay and has no PPA penalty for waste shortfall (Ashurst note). For investors this is volume risk; for cities it is room to contract better sorting."
     },
     {
-     "id": "Insentif nonfiskal: AMDAL otomatis disetujui dalam dua bulan dan PPA wajib dalam 10 hari kerja setelah izin prakonstruksi. Insentif fiskal rinci (pajak, bea masuk mesin) belum dikumpulkan di basis ini.",
-     "en": "Non-fiscal incentives: AMDAL is automatically approved within two months and the PPA must follow within 10 working days of pre-construction permits. Detailed fiscal incentives (tax, machinery duty) are not collected in this base yet."
+     "id": "Insentif nonfiskal: AMDAL otomatis disetujui dalam dua bulan dan PPA wajib dalam 10 hari kerja setelah izin prakonstruksi. Insentif fiskal rinci (pajak, bea masuk mesin) belum dikumpulkan di basis data METI.",
+     "en": "Non-fiscal incentives: AMDAL is automatically approved within two months and the PPA must follow within 10 working days of pre-construction permits. Detailed fiscal incentives (tax, machinery duty) are not collected in the METI database yet."
     }
    ]
   },
@@ -2018,8 +2018,8 @@
     "tahap2"
    ],
    "catatan": {
-    "id": "Alur menurut Perpres 109/2025 dan pemberitaan Danantara; lama setiap langkah di luar yang tertulis belum bersumber.",
-    "en": "Flow per Perpres 109/2025 and Danantara reporting; the duration of each step beyond what is stated is not yet sourced."
+    "id": "Alur menurut Perpres 109/2025 dan pemberitaan Danantara; lama setiap langkah di luar yang tertulis belum ada sumbernya.",
+    "en": "Flow per Perpres 109/2025 and Danantara reporting; the duration of each step beyond what is stated lacks a published source."
    },
    "butir": [
     {
@@ -2676,7 +2676,7 @@
      "en": "Risks: ash and flue gas need treatment; Singapore ships ash to Semakau, projected full by 2035; 55 to 60 percent organic content lowers efficiency; civil-society critics call incinerators costly and unfair."
     },
     {
-     "id": "Aspek pemulung dan komunitas sekitar TPA belum bersumber di bab ini. Pengingat dari Addis Ababa: longsor TPA Koshe pada 2017 menewaskan sekitar 114 sampai 116 orang menurut berbagai laporan.",
+     "id": "Aspek pemulung dan komunitas sekitar TPA belum ada sumbernya di bab ini. Pengingat dari Addis Ababa: longsor TPA Koshe pada 2017 menewaskan sekitar 114 sampai 116 orang menurut berbagai laporan.",
      "en": "The position of waste pickers and landfill communities is not sourced in this chapter. A reminder from Addis Ababa: the 2017 Koshe landfill landslide killed about 114 to 116 people in different reports."
     }
    ]
@@ -4053,8 +4053,8 @@
      "en": "This chapter maps the path of a sampah energi project from idea to commercial operation (COD), stage by stage, for these scales: Biogas TPA dan pengolahan skala kota kecil, Pengolahan sampah menjadi energi listrik. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     },
     {
      "id": "Rujukan data: berkas PSEL METI memuat 23 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok. Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",

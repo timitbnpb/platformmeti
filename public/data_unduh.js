@@ -21,6 +21,14 @@ export function keCsv(rows) {
   return "﻿" + baris.join("\r\n") + "\r\n";
 }
 
+/** Kolom yang layak tampil di tabel: bukan kode mesin (id, koordinat), skalar atau larik skalar, terisi di sedikitnya seperlima baris, maksimum `maks`. */
+export function kolomTampil(rows, maks = 8) {
+  const isi = new Map();
+  for (const r of rows) for (const k of Object.keys(r || {})) if (!/^(id|lat|lng|lon|kode|profil|das|presisi)$|_ids?$|_kode$/.test(k) && sel(r[k]) !== "") isi.set(k, (isi.get(k) || 0) + 1);
+  return [...isi].filter(([, n]) => n >= rows.length / 5).slice(0, maks).map(([k]) => k);
+}
+export const teksSel = sel;
+
 /** Ambil larik dari JSON menurut jalur katalog ("" = akar, "baris" = kunci). */
 export const barisDari = (data, jalur) => (jalur === "" ? data : data?.[jalur]);
 

@@ -3,13 +3,13 @@
 // Turunan murni dari public/data dan data/angka_kunci_kurasi.json; keluaran public/data/angka_kunci.json. Sumber lain tidak dirata-rata.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { agregat, kanonik } from '../../public/inti/agregat_proyek.js';
+import { agregat, aktif, terbarukan, lewatCod, kanonik } from '../../public/inti/agregat_proyek.js';
 
 const AKAR = new URL('../../', import.meta.url);
 const J = (f) => JSON.parse(fs.readFileSync(new URL(f, AKAR), 'utf8'));
 export const muat = () => ({
   ...Object.fromEntries(['target', 'kapasitas_tren', 'statistik_pln', 'ember_bulanan', 'akses_energi', 'desa_listrik', 'proyek_terpadu', 'wilayah', 'organisasi', 'orang', 'regulasi'].map((n) => [n, J(`public/data/${n}.json`)])),
-  kurasi: J('data/angka_kunci_kurasi.json'),
+  kurasi: J('data/angka_kunci_kurasi.json'), kapasitas_resmi: J('public/data/resmi/kapasitas_pembangkit_provinsi.json'),
 });
 const bulat = (x, d = 2) => Math.round(x * 10 ** d) / 10 ** d;
 const jumlah = (a) => a.reduce((s, x) => s + x, 0);
@@ -36,7 +36,7 @@ export function bangun(D) {
   const totalMw = bulat(jumlah(statPln.baris.map((b) => b.kapasitas_terpasang_mw.total)), 0);
   const target = (id) => tg.target.find((t) => t.id === id);
   const tgt = (id) => { const t = target(id); return { t, sumber: sumberTg(t.dokumen) }; };
-  const ag = agregat(kanonik(D.proyek_terpadu)), tp = D.proyek_terpadu.dibangun_pada, th = Number(tp.slice(0, 4));
+  const barisAktif = kanonik(D.proyek_terpadu).filter(aktif), ag = agregat(barisAktif.filter(terbarukan)), tp = D.proyek_terpadu.dibangun_pada, th = Number(tp.slice(0, 4));
   const sProyek = { nama: 'Daftar proyek terpadu METI (RUPTL 2025-2034, Global Energy Monitor, berita)', url: '/data/proyek_terpadu.json', tanggal_periksa: tp };
   const akses = D.akses_energi, sAkses = (id) => ({ nama: akses.sumber[id].judul, url: akses.sumber[id].url, tanggal_periksa: akses.dibangun_pada });
   const desa = D.desa_listrik.nasional;
@@ -70,15 +70,20 @@ export function bangun(D) {
         banding('HEESI Kementerian ESDM (jumlah provinsi)', bulat(jumlah(heesi.map((h) => h.nilai)), 0), sHeesi.tahun, sHeesi.url, 'Rincian per provinsi, cakupan berbeda.'),
         banding('IRENA', irenaMw((b) => b.teknologi === 'total_ebt'), irenaTh, sIrena.url, 'Metode dan cakupan IRENA.')],
       seri: kap.map((x) => ({ t: x.tahun, v: bulat(x.total_ebt_mw, 0) })) });
+  // total dan porsi 2025 keduanya HEESI (jumlah provinsi) supaya satu cakupan; 2024 menjadi riwayat
+  const h = D.kapasitas_resmi, sH = { nama: h.sumber, url: h.url, tanggal_periksa: h.tanggal_ambil };
+  const total25 = bulat(h.total.total, 0), ebt25 = jumlah(heesi.map((x) => x.nilai));
   tambah('kapasitas_pembangkit_total', 'kapasitas', T('Kapasitas pembangkit terpasang, semua jenis', 'Installed power capacity, all sources'),
     T('Jumlah 38 provinsi, PLN dan non-PLN, semua jenis pembangkit.', 'Sum of 38 provinces, PLN and non-PLN, all plant types.'),
-    totalMw, 'MW', statPln.tahun, { nama: statPln.sumber, url: statPln.url, tanggal_periksa: statPln.tanggal_ambil }, 'resmi', {
-      pembanding: [banding('IRENA', irenaMw((b) => ['total_ebt', 'total_non_ebt'].includes(b.teknologi)), irenaTh, sIrena.url, 'Metode dan cakupan IRENA.')] });
+    total25, 'MW', h.tahun, sH, 'resmi', {
+      pembanding: [banding('Statistik Ketenagalistrikan ESDM', totalMw, kap24.tahun, statPln.url, 'Riwayat; cakupan Statistik Ketenagalistrikan.'),
+        banding('IRENA', irenaMw((b) => ['total_ebt', 'total_non_ebt'].includes(b.teknologi)), irenaTh, sIrena.url, 'Metode dan cakupan IRENA.')] });
   const pangsaIrena = akhir(D.kapasitas_tren.pangsa);
   tambah('pangsa_kapasitas_terbarukan', 'kapasitas', T('Porsi terbarukan dalam kapasitas pembangkit', 'Renewable share of installed capacity'),
-    T('Kapasitas energi terbarukan dibagi kapasitas semua jenis, keduanya Statistik Ketenagalistrikan ESDM.', 'Renewable capacity divided by total capacity, both from the Energy Ministry electricity statistics.'),
-    bulat(kap24.total_ebt_mw / totalMw * 100, 1), '%', kap24.tahun, stat, 'turunan', {
-      pembanding: [banding('IRENA', pangsaIrena.nilai, pangsaIrena.tahun, sIrena.url, 'Metode dan cakupan IRENA.')] });
+    T('Kapasitas energi terbarukan dibagi kapasitas semua jenis, keduanya HEESI Kementerian ESDM.', 'Renewable capacity divided by total capacity, both from the Energy Ministry HEESI handbook.'),
+    bulat(ebt25 / total25 * 100, 1), '%', h.tahun, sH, 'turunan', {
+      pembanding: [banding('Statistik Ketenagalistrikan ESDM', bulat(kap24.total_ebt_mw / totalMw * 100, 1), kap24.tahun, stat.url, 'Riwayat; cakupan Statistik Ketenagalistrikan.'),
+        banding('IRENA', pangsaIrena.nilai, pangsaIrena.tahun, sIrena.url, 'Metode dan cakupan IRENA.')] });
   for (const [id, kolom, tek, nama] of [['surya', 'surya_mw', 'surya', T('surya', 'solar')], ['hidro', 'hidro_mw', 'hidro', T('hidro', 'hydro')], ['panas_bumi', 'panas_bumi_mw', 'panas-bumi', T('panas bumi', 'geothermal')], ['bayu', 'bayu_mw', 'bayu', T('bayu', 'wind')], ['bioenergi', 'bioenergi_mw', 'bioenergi', T('bioenergi', 'bioenergy')]])
     tambah(`kapasitas_${id}`, 'kapasitas', T(`Kapasitas terpasang ${nama.id}`, `Installed ${nama.en} capacity`),
       T(`Kapasitas terpasang pembangkit ${nama.id} menurut Laporan Kinerja Ditjen EBTKE.`, `Installed ${nama.en} capacity per the Energy Ministry renewable directorate performance report.`),
@@ -97,20 +102,20 @@ export function bangun(D) {
   const rb = tgt('ruptl-2034-bauran'), rk = tgt('ruptl-2034-kapasitas');
   tambah('target_ruptl_2034', 'pembangkitan', T('Target RUPTL 2034: listrik terbarukan', '2034 RUPTL renewable electricity target'),
     T('Target porsi energi terbarukan dalam produksi listrik menurut RUPTL PLN.', 'Target renewable share of electricity generation in the PLN supply plan (RUPTL).'), rb.t.min, '%', 2034, rb.sumber, 'resmi');
-  tambah('tambahan_kapasitas_ruptl', 'kapasitas', T('Tambahan kapasitas terbarukan RUPTL 2025 sampai 2034', 'RUPTL renewable capacity additions 2025 to 2034'),
-    T('Rencana tambahan pembangkit energi terbarukan selama 2025 sampai 2034, bukan kapasitas terpasang.', 'Planned renewable additions over 2025 to 2034, not installed capacity.'), rk.t.min, 'MW', 2034, rk.sumber, 'resmi');
+  tambah('tambahan_kapasitas_ruptl', 'kapasitas', T('Tambahan energi baru dan terbarukan RUPTL 2025 sampai 2034', 'RUPTL new and renewable capacity additions 2025 to 2034'),
+    T('Rencana tambahan pembangkit energi baru dan terbarukan 2025 sampai 2034, termasuk nuklir 500 MW (energi terbarukan saja 42.069 MW); bukan kapasitas terpasang.', 'Planned new and renewable additions over 2025 to 2034, including 500 MW of nuclear (renewables alone 42,069 MW); not installed capacity.'), rk.t.min, 'MW', 2034, rk.sumber, 'resmi');
 
   tambah('proyek_terlacak', 'proyek', T('Proyek terlacak', 'Tracked projects'),
-    T('Proyek pembangkit dan penyimpanan di daftar terpadu METI, semua status; dugaan kembar tidak dihitung.', 'Generation and storage projects in the merged METI list, all statuses; suspected duplicates excluded.'),
-    ag.jumlah, 'proyek', th, sProyek, 'turunan');
+    T('Proyek pembangkit dan penyimpanan aktif di daftar terpadu METI; yang ditunda, dibatalkan, dan dugaan kembar tidak dihitung.', 'Active generation and storage projects in the merged METI list; delayed, cancelled and suspected duplicates excluded.'),
+    barisAktif.length, 'proyek', th, sProyek, 'turunan');
   tambah('kapasitas_proyek', 'proyek', T('Kapasitas proyek terlacak', 'Capacity of tracked projects'),
-    T('Jumlah kapasitas semua proyek terlacak, termasuk rencana, ditunda, dan dibatalkan; bukan kapasitas terpasang.', 'Total capacity of all tracked projects including planned, delayed and cancelled; not installed capacity.'),
+    T('Jumlah kapasitas proyek energi terbarukan yang aktif, termasuk rencana; ditunda, dibatalkan, penyimpanan, dan nuklir tidak dihitung. Bukan kapasitas terpasang.', 'Total capacity of active renewable energy projects including planned ones; delayed, cancelled, storage and nuclear excluded. Not installed capacity.'),
     ag.mw, 'MW', th, sProyek, 'turunan');
   for (const [st, nama, def] of [
-    ['beroperasi', T('Kapasitas proyek beroperasi', 'Operating project capacity'), T('Proyek terlacak berstatus beroperasi.', 'Tracked projects with operating status.')],
-    ['konstruksi', T('Kapasitas proyek konstruksi', 'Project capacity under construction'), T('Proyek terlacak berstatus konstruksi.', 'Tracked projects under construction.')],
-    ['rencana', T('Kapasitas proyek rencana', 'Planned project capacity'), T('Proyek terlacak berstatus rencana; tahap izin, ditunda, dan status tidak diketahui tidak termasuk.', 'Tracked projects with planned status; permitting, delayed and unknown status excluded.')]])
-    tambah(`kapasitas_proyek_${st}`, 'proyek', nama, def, Math.round(ag.status[st]?.mw || 0), 'MW', th, sProyek, 'turunan', { jumlah_proyek: ag.status[st]?.n || 0 });
+    ['beroperasi', T('Kapasitas proyek beroperasi', 'Operating project capacity'), T('Proyek energi terbarukan terlacak berstatus beroperasi.', 'Tracked renewable projects with operating status.')],
+    ['konstruksi', T('Kapasitas proyek konstruksi', 'Project capacity under construction'), T('Proyek energi terbarukan terlacak berstatus konstruksi.', 'Tracked renewable projects under construction.')],
+    ['rencana', T('Kapasitas proyek rencana', 'Planned project capacity'), T('Proyek energi terbarukan terlacak berstatus rencana; tahap izin, ditunda, dan status tidak diketahui tidak termasuk.', 'Tracked renewable projects with planned status; permitting, delayed and unknown status excluded.')]])
+    tambah(`kapasitas_proyek_${st}`, 'proyek', nama, def, Math.round(ag.status[st]?.mw || 0), 'MW', th, sProyek, 'turunan', { jumlah_proyek: ag.status[st]?.n || 0, ...(st === 'konstruksi' ? { lewat_jadwal: barisAktif.filter((r) => terbarukan(r) && r.status === st && lewatCod(r, th)).length } : {}) });
 
   const re24 = akses.nasional.re_2024_persen, re26 = akses.nasional.re_2026;
   tambah('rasio_elektrifikasi', 'akses', T('Rasio elektrifikasi', 'Electrification ratio'),

@@ -6,7 +6,7 @@ import { muatPembaruan } from "/inti/pembaruan.js";
 import { hantuHtml } from "/inti/umum.js";
 import { pasangHalaman } from "/inti/halaman_lembaga.js";
 import { pasangTombolSurat } from "/inti/surat.js";
-import { terkaitHtml } from "/inti/komponen.js";
+import { terkaitHtml, judulIkon } from "/inti/komponen.js";
 import { muatSensus } from "/inti/org_sensus.js";
 import { terapkanRevisi } from "/inti/revisi_orang.js";
 import { ringkasHtml, pasangRingkas } from "/o_ringkas.js";
@@ -92,6 +92,7 @@ async function mulai() {
     + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + rl.html + terkait + '<div class="tp-wadah" id="tpRapor"></div>'
     + `</div>`;
   pasangRingkas(akar, o);
+  judulIkon(akar.querySelector(".oj-aksi"));
   pasangTombolSurat(akar.querySelector(".oj-aksi"), "org:" + id, "oj-tb"); // hubungi pengelola lembaga
   catatanDikoreksi("organisasi", id, akar.querySelector(".oj-kepala-kiri"));
   pasangHalaman(akar.querySelector("#hlHalaman"), { jenis: "organisasi", ref: id }); // halaman susunan lembaga sendiri

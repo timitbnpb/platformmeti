@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // public/data/pasar_hijau.json (FITUR-200 B05, M10, B11): pembangkit swasta (IPP) dari GPPD dan proyek METI per wilayah; REC/RE100 dicatat sebagai celah.
 //   node scripts/pipa/pasar_hijau.mjs  (offline; membaca public/data/gppd.json, proyek.json, proyek_terpadu.json)
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { aktif, barisRinci, terbarukan } from '../../public/inti/agregat_proyek.js';
@@ -12,7 +13,7 @@ const GRUP_PLN = /\b(PLN|Perusahaan Listrik Negara|Indonesia Power|Pembangkitan 
 const BAHAN = { Coal: 'batubara', Gas: 'gas', Oil: 'minyak', Hydro: 'air', Geothermal: 'panas-bumi' };
 export const SUMBER = [
   { id: 'gppd', judul: 'Global Power Plant Database v1.3.0 (baris IDN)', penerbit: 'World Resources Institute', tahun: 2021, url: 'https://github.com/wri/global-power-plant-database', lisensi: 'CC BY 4.0', tingkat_bukti: 'via-pihak-ketiga' },
-  { id: 'proyek', judul: 'Daftar proyek METI, bersumber RUPTL dan sumber per baris', penerbit: 'Platform Jaringan METI', tahun: 2026, url: 'https://platformmeti.timitbnpb.workers.dev/proyek', lisensi: 'Data METI; sumber per baris', tingkat_bukti: 'kata-pihak' },
+  { id: 'proyek', judul: 'Daftar proyek METI, bersumber RUPTL dan sumber per baris', penerbit: 'Platform Jaringan METI', tahun: 2026, url: `${ASAL}/proyek`, lisensi: 'Data METI; sumber per baris', tingkat_bukti: 'kata-pihak' },
 ];
 export const CELAH = [
   { kunci: 'rec', url: 'https://web.pln.co.id' },

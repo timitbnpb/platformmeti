@@ -3,7 +3,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { bangun, muat } from '../scripts/pipa/angka_kunci.mjs';
-import { agregat, kanonik, barisRinci } from '../public/inti/agregat_proyek.js';
+import { agregat, aktif, terbarukan, kanonik, barisRinci } from '../public/inti/agregat_proyek.js';
 import { segarkan } from '../public/inti/kesegaran.js';
 import { gabungGanda } from '../scripts/pipa/orang_gabung.mjs';
 
@@ -26,11 +26,12 @@ test('angka_kunci: terbit sama dengan hasil bangun, lengkap dan bersumber', () =
 test('proyek: ringkas, /proyek, peta, dan angka kunci sama', () => {
   const tp = J('proyek_terpadu'), r = J('ringkas'), ag = agregat(kanonik(tp));
   const a = (id) => terbit.angka.find((x) => x.id === id).nilai;
-  assert.equal(r.hitung.proyek, ag.jumlah);
+  const hidup = kanonik(tp).filter(aktif), mwUtama = agregat(hidup.filter(terbarukan)).mw;   // E-37
+  assert.equal(r.hitung.proyek, hidup.length);
   assert.equal(barisRinci(tp, J('proyek')).length, ag.jumlah);
-  assert.equal(a('proyek_terlacak'), ag.jumlah);
-  assert.equal(a('kapasitas_proyek'), ag.mw);
-  assert.equal(r.kartu.find((k) => k.kode === 'kapasitas').nilai, ag.mw);
+  assert.equal(a('proyek_terlacak'), hidup.length);
+  assert.equal(a('kapasitas_proyek'), mwUtama);
+  assert.equal(r.kartu.find((k) => k.kode === 'kapasitas').nilai, mwUtama);
   // layar /proyek: jumlah dan MW per status sama dengan agregat, dan tiap status punya tempat di saringan dan legenda
   const layar = agregat(barisRinci(tp, J('proyek')).map((p) => ({ status: p.status[0].nilai, tek: p.teknologi, mw: p.kapasitas[0]?.nilai })));
   assert.deepEqual(layar.status, ag.status);

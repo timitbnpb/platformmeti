@@ -63,8 +63,8 @@ export function bangun() {
     ],
     celah: [
       'Kapasitas diesel dan produksi PLTD hanya ada per provinsi (Statistik Ketenagalistrikan 2024); tidak ada per sistem terisolasi. Sistem terisolasi hanya memiliki BPP (Kepmen 2020).',
-      'Statistik PLN per sistem (web.pln.co.id) tidak terjangkau dan RUPTL per pulau tidak dipanen; angka per pulau belum ada.',
-      'Biaya PLTS + baterai, konsumsi spesifik PLTD, kurs, dan efisiensi sistem adalah asumsi HIPOTESIS terbuka (tidak ada seri harga baterai terbuka di repo); harga solar adalah asumsi tanpa sumber resmi, bukan harga beli PLN.',
+      'Statistik PLN per sistem (web.pln.co.id) tidak terjangkau dan RUPTL per pulau belum diolah; angka per pulau belum ada.',
+      'Biaya PLTS + baterai, konsumsi spesifik PLTD, kurs, dan efisiensi sistem adalah asumsi HIPOTESIS terbuka (belum ada seri harga baterai terbuka); harga solar adalah asumsi tanpa sumber resmi, bukan harga beli PLN.',
       'Produksi PLTD yang diganti memakai pangsa seragam; kebutuhan baterai (MWh) tidak dihitung.',
     ],
     baris, sistem_terisolasi: sistemTerisolasi.sort((a, z) => z.bpp_rp_kwh - a.bpp_rp_kwh),

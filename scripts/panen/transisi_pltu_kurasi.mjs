@@ -33,7 +33,7 @@ export const BIAYA = [
 ];
 export const KURS_IDR_USD = null; // sengaja kosong: tidak ada kurs bersumber, jadi Rp tidak dikonversi
 export const PENDANAAN = [
-  { id: 'jetp-total', label: { id: 'Komitmen JETP Indonesia', en: 'Indonesia JETP commitment' }, nilai: 21.6, satuan: 'miliar USD', sumber_id: 'enerdata-cipp', tingkat_bukti: 'media', catatan: { id: 'CIPP dirilis November 2023; sebagian sumber menyebut 21,4 miliar (Reuters, Des 2025).', en: 'CIPP released November 2023; some sources cite 21.4 billion (Reuters, Dec 2025).' } },
+  { id: 'jetp-total', label: { id: 'Komitmen JETP Indonesia menurut CIPP 2023', en: 'Indonesia JETP commitment per the 2023 CIPP' }, nilai: 21.6, satuan: 'miliar USD', sumber_id: 'enerdata-cipp', tingkat_bukti: 'media', catatan: { id: 'CIPP dirilis November 2023. Komitmen terkini US$21,8 miliar (Kemenko Perekonomian, Februari 2026).', en: 'CIPP released November 2023. The current commitment is US$21.8 billion (Coordinating Ministry for Economic Affairs, February 2026).' } },
   { id: 'jetp-pensiun', label: { id: 'Untuk pensiun dini dan penghentian terkelola PLTU (draf CIPP)', en: 'For early retirement and managed phase-out (CIPP draft)' }, nilai: 1.5, satuan: 'miliar USD', sumber_id: 'jakpost-jetp-2023', tingkat_bukti: 'media' },
   { id: 'jetp-as', label: { id: 'Amerika Serikat menarik diri dari JETP (awal 2025)', en: 'United States withdrew from JETP (early 2025)' }, nilai: null, satuan: '', sumber_id: 'jakpost-jetp-2025', tingkat_bukti: 'media', catatan: { id: 'Sekretariat JETP menyatakan total komitmen tidak berubah.', en: 'The JETP secretariat said the total pledge is unchanged.' } },
 ];

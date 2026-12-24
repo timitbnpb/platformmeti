@@ -105,7 +105,7 @@ export function bangun(D) {
         'Proyek yang provinsinya tidak terverifikasi di sumbernya dikeluarkan: tanpa provinsi tidak ada faktor lokasi harga patokan, sumber daya, maupun skor izin.',
         'Penyimpanan, nuklir, dan sampah (WtE) tidak masuk: tidak ada dasar biaya dan harga patokan bersumber untuk model otomatis.',
         'Bioenergi masuk daftar tanpa model keuangan: biaya operasi tidak tersedia di katalog biaya bangun METI.',
-        'Lokasi proyek berpresisi provinsi (titik pusat wilayah) tidak dipakai untuk jarak ke gardu; gardu OSM hanya terpanen di sebagian pulau.',
+        'Lokasi proyek berpresisi provinsi (titik pusat wilayah) tidak dipakai untuk jarak ke gardu; data gardu dari OpenStreetMap hanya tersedia di sebagian pulau.',
         'Pendana yang cocok adalah kecocokan teknologi, ukuran tiket tipikal, dan negara pemilik; bukan penawaran atau komitmen pendanaan.',
       ],
     },

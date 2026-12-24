@@ -1,9 +1,9 @@
 /* Profil publik /o/<id> dan /p/<id>. Hanya token tema.css; kepala terang seperti /regulasi. */
-.pf-kepala{display:grid;gap:20px;padding-block:8px 24px}
-.pf-balik{display:inline-flex;align-items:center;gap:6px;width:fit-content;color:var(--ink2);font-size:var(--t-kecil);text-decoration:none}
-.pf-balik:hover{color:var(--accent)}
-.pf-kepala-isi{display:flex;gap:20px;align-items:center}
-.pf-kepala-teks{display:grid;gap:12px;min-width:0}
+.pf-kepala{display:grid;gap:20px;padding-block:4px 20px}
+.pf-kepala-isi{display:flex;gap:20px;align-items:flex-start}
+.pf-kepala-teks{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;min-width:0}
+.pf-kepala-teks>:is(h1,.pf-pil,.pf-meta){flex:1 1 100%}
+.pf-koreksi{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .pf-kepala h1{margin:0;font:700 var(--t-display)/var(--lh-judul) var(--display);color:var(--head);overflow-wrap:anywhere}
 .pf-pil{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .pf-meti{gap:6px}
@@ -78,9 +78,9 @@
 .pf-orang-t{display:flex;flex-direction:column;align-items:flex-start;gap:4px;min-width:0}
 .pf-orang-n{font-weight:700;color:var(--ink);overflow-wrap:anywhere}
 .pf-orang-j{font-size:var(--t-kecil);color:var(--ink2);overflow-wrap:anywhere}
-@media (max-width:760px){.pf-balik{display:inline-flex;align-items:center;min-height:44px}}
 /* sisi kanan kepala: ubin angka / gambar / fakta dari inti/kh.js (tanpa ruang kosong di kanan) */
 .pf-kepala-sisi{display:grid;min-width:0;align-content:center}
 .pf-kepala-sisi .jm-kh-angka{white-space:normal;flex-wrap:wrap}.pf-kepala-sisi .jm-kh-angka b{font-size:var(--t-h1)}.pf-kepala-sisi .jm-kpi-ik{grid-area:auto;display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--soft-hijau);color:var(--accent)}
-@media (min-width:1000px){.pf-kepala{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:40px;align-items:center}.pf-kepala>.pf-balik{grid-column:1/-1}}
+@media (min-width:1000px){.pf-kepala{grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);column-gap:40px;align-items:center}}
+@media (min-width:1000px){.pf-kepala:has(.pf-kepala-sisi .jm-kh-ubin>:only-child){grid-template-columns:minmax(0,1fr) 260px}}
 @media (max-width:639px){.pf-kepala-sisi .jm-kh-ubin{gap:8px;grid-template-columns:repeat(2,minmax(0,1fr))!important}.pf-kepala-sisi .jm-kh-ub{padding:12px 10px;gap:6px}.pf-kepala-sisi .jm-kh-angka b{font-size:var(--t-h2)}}

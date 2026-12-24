@@ -525,7 +525,7 @@
    "bukti": "kajian"
   },
   "irena_cost": {
-   "judul": "Renewable Power Generation Costs in 2024 (angka dibaca dari ringkasan pihak ketiga, bukan PDF primer)",
+   "judul": "Renewable Power Generation Costs in 2024 (angka dari ringkasan pihak ketiga, bukan dokumen asli)",
    "penerbit": "IRENA",
    "url": "https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024",
    "tanggal": "2026-11-08",
@@ -575,7 +575,7 @@
   "meti": {
    "judul": "Analisis METI (Hipotesis): sintesis dari sumber-sumber di naskah ini, bukan fakta terverifikasi",
    "penerbit": "Jaringan METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev",
+   "url": "https://direktori.metiires.or.id",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -583,7 +583,7 @@
   "d_proyek": {
    "judul": "Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
    "penerbit": "METI dan sumber primer per proyek",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-07",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -591,7 +591,7 @@
   "d_org": {
    "judul": "Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -623,7 +623,7 @@
   "d_pend": {
    "judul": "Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
    "penerbit": "METI, ADB, World Bank, AIIB, JICA dan lain-lain",
-   "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
+   "url": "https://direktori.metiires.or.id/direktori",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "via-pihak-ketiga"
@@ -646,7 +646,7 @@
    "bukti": "resmi"
   },
   "d_lsp": {
-   "judul": "Lembaga sertifikasi profesi BNSP dan skema EBT (situs BNSP)",
+   "judul": "Lembaga sertifikasi profesi BNSP dan skema energi terbarukan (situs BNSP)",
    "penerbit": "BNSP, METI",
    "url": "https://bnsp.go.id/",
    "tanggal": "2026-11-07",
@@ -670,7 +670,7 @@
    "bukti": "resmi"
   },
   "d_izin": {
-   "judul": "Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/225308",
    "tanggal": "2026-11-07",
@@ -680,7 +680,7 @@
   "ed": {
    "judul": "Ringkasan editorial METI (penjelasan umum dan definisi; bukan kutipan pasal)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -694,7 +694,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik energi terbarukan: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -704,7 +704,7 @@
   "jm_ed": {
    "judul": "Kisaran lama tahap dan penilaian model bisnis: analisis METI berdasarkan pola proyek (Hipotesis; bukan angka resmi)",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/metode",
+   "url": "https://direktori.metiires.or.id/metode",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -720,7 +720,7 @@
   "jm_biaya": {
    "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
-   "url": "https://platformmeti.timitbnpb.workers.dev/data",
+   "url": "https://direktori.metiires.or.id/data",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "editorial"
@@ -3336,7 +3336,7 @@
    ],
    "baris": [
     {
-     "nama": "Jakarta wind farm",
+     "nama": "PLTB Jakarta",
      "id": "gem_wind_L100001062465",
      "u": "/p/gem_wind_L100001062465",
      "prov": "Jawa Barat",
@@ -3350,7 +3350,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sukabumi West Java wind farm",
+     "nama": "PLTB Sukabumi Jawa Barat",
      "id": "gem_wind_L100001062466",
      "u": "/p/gem_wind_L100001062466",
      "prov": "Jawa Barat",
@@ -3364,7 +3364,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Sukabumi wind farm",
+     "nama": "PLTB Sukabumi",
      "id": "gem_wind_L100000901313",
      "u": "/p/gem_wind_L100000901313",
      "prov": "Jawa Barat",
@@ -3412,7 +3412,7 @@
      "prov": "Banten",
      "kode": "36",
      "mw": 100,
-     "status": "tidak tercatat",
+     "status": "rencana",
      "cod": 2029,
      "pemilik": "IPP",
      "id_organisasi": null,
@@ -3420,7 +3420,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Lombok wind farm",
+     "nama": "PLTB Lombok",
      "id": "gem_wind_L100000916669",
      "u": "/p/gem_wind_L100000916669",
      "prov": "Nusa Tenggara Barat",
@@ -3490,7 +3490,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "Bantaeng wind farm",
+     "nama": "PLTB Bantaeng",
      "id": "gem_wind_L100000916656",
      "u": "/p/gem_wind_L100000916656",
      "prov": "Sulawesi Selatan",
@@ -3504,7 +3504,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "Kluet wind farm",
+     "nama": "PLTB Kluet",
      "id": "gem_wind_L100000901337",
      "u": "/p/gem_wind_L100000901337",
      "prov": "Aceh",
@@ -4881,8 +4881,8 @@
     }
    ],
    "catatan": {
-    "id": "Negara lain pada kerangka (Tiongkok, Jepang, Korea, Uni Eropa, AS, Australia, Brasil, Afrika Selatan) tidak dimuat karena belum ada data bayu bersumber dalam repo METI; sel kosong berarti tidak ada data, bukan nol.",
-    "en": "Other countries in the framework (China, Japan, Korea, EU, US, Australia, Brazil, South Africa) are omitted because no sourced wind data is in the METI repo yet; blank cell means no data, not zero."
+    "id": "Negara lain pada kerangka (Tiongkok, Jepang, Korea, Uni Eropa, AS, Australia, Brasil, Afrika Selatan) tidak dimuat karena belum ada data bayu bersumber di basis data METI; sel kosong berarti tidak ada data, bukan nol.",
+    "en": "Other countries in the framework (China, Japan, Korea, EU, US, Australia, Brazil, South Africa) are omitted because no sourced wind data is in the METI database yet; blank cell means no data, not zero."
    }
   },
   "21": {
@@ -5980,7 +5980,7 @@
      "url": "https://www.gwec.net/reports/globalwindreport/2025"
     },
     {
-     "judul": "Renewable Power Generation Costs in 2024 (angka dibaca dari ringkasan pihak ketiga, bukan PDF primer)",
+     "judul": "Renewable Power Generation Costs in 2024 (angka dari ringkasan pihak ketiga, bukan dokumen asli)",
      "penerbit": "IRENA",
      "tahun": "2025",
      "url": "https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024"
@@ -5998,7 +5998,7 @@
    "paragraf": [
     {
      "id": "Metode: angka resmi dan data METI dihitung ulang tanpa suntingan tangan (faktor kapasitas, rasio, investasi per MW diberi label EST). Teks kasus ditulis dari sumber web yang dibaca 2026-11-08; sumber yang tidak terbaca penuh (misalnya artikel berbayar) hanya dipakai judulnya dan ditandai.",
-     "en": "Method: official figures and repo data are recomputed without hand edits (capacity factor, ratio, investment per MW are labelled EST). Case texts were written from web sources read on 2026-11-08; sources that could not be read in full (for example paywalled articles) are used by headline only and flagged."
+     "en": "Method: official figures and METI data are recomputed without hand edits (capacity factor, ratio, investment per MW are labelled EST). Case texts were written from web sources read on 2026-11-08; sources that could not be read in full (for example paywalled articles) are cited by title only and flagged."
     },
     {
      "id": "Celah: (1) kecepatan angin rata-rata per provinsi tidak tersedia terbuka (Global Wind Atlas tanpa API ringkasan; unduhan raster ratusan MB tidak dilakukan); (2) kapasitas serap EBT variabel per sistem PLN tidak ditemukan sebagai dokumen terbuka; (3) tarif dan nilai investasi Tolo, serta faktor kapasitas resmi, tidak ditemukan; (4) PLTB Samas (Bantul) dan Lombok Timur 115 MW: tidak ada sumber yang menunjukkan kegagalan atau kemajuan, jadi tidak dimasukkan sebagai kasus; (5) Thailand, India, Chile ditulis ringkas dari ringkasan pihak ketiga; (6) angka denda Lake Turkana berbeda antarsumber dan belum direkonsiliasi; (7) data GEM untuk proyek Indonesia punya koordinat dan status yang tidak cocok (lihat bab “Proyek”).",
@@ -6906,8 +6906,8 @@
        "en": "Wind data: rugged site; the map shows 8.12 m/s but uncertainty is high without on-site measurement (ETP, Figure 9)."
       },
       {
-       "id": "Izin: judul Petromindo menyebut penundaan karena kendala perizinan (isi berbayar; rincian tidak dibaca).",
-       "en": "Permits: a Petromindo headline cites delay from permitting setbacks (paywalled; details not read)."
+       "id": "Izin: judul Petromindo menyebut penundaan karena kendala perizinan (isi berbayar; rincian belum ditinjau).",
+       "en": "Permits: a Petromindo headline cites delay from permitting setbacks (paywalled; details not reviewed)."
       }
      ],
      "terdampak": {
@@ -8071,8 +8071,8 @@
      "en": "This chapter maps the path of a bayu project from idea to commercial operation (COD), stage by stage, for these scales: Hibrida dan desa, Utilitas. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
-     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data repo. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
-     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from repository data. Some stages run in parallel so the total is not the sum of all stages."
+     "id": "Cara membaca lama tahap: kisaran bulan berlabel Hipotesis adalah penilaian METI dari pola proyek dan belum tervalidasi per proyek; label Data berarti batas yang tertulis di peraturan (misalnya 90 atau 180 hari kalender sampai PPA menurut Perpres 112/2022); label EST berarti hitungan dari data METI. Tahap tertentu berjalan paralel sehingga total bukan penjumlahan semua tahap.",
+     "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     }
    ],
    "skala": [
@@ -8645,8 +8645,8 @@
      "biaya": {
       "desa": null,
       "utilitas": {
-       "min": 11.6,
-       "maks": 33.8,
+       "min": 13.4,
+       "maks": 38.9,
        "satuan": "Rp juta per kW (biaya modal total, tidak dipisah per tahap)",
        "bukti": "EST"
       }
@@ -8883,9 +8883,9 @@
    "modal": {
     "desa": null,
     "utilitas": {
-     "rendah": 11.6,
-     "tengah": 16.7,
-     "tinggi": 33.8,
+     "rendah": 13.4,
+     "tengah": 19.2,
+     "tinggi": 38.9,
      "satuan": "Rp juta per kW",
      "bukti": "EST",
      "skala_biaya": "pltb-dunia",

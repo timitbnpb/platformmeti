@@ -30,6 +30,6 @@ export function bangun(hariIni = new Date().toISOString().slice(0, 10)) {
   const panduan = PANDUAN.map(({ regulasi, org, istilah, ...sisa }) => ({ ...sisa, taut: taut({ regulasi, org, istilah }) }));
   const mitos = MITOS.map((m) => ({ ...m, taut_reg: m.reg ? taut({ regulasi: [m.reg] }).regulasi[0] : null }));
   return { lapis: "publik", dibangun_pada: hariIni, penafian: PENAFIAN, jumlah: PANDUAN.length, panduan, templat: TEMPLAT, mitos,
-    celah: ["Durasi adalah perkiraan editorial (EST), bukan janji instansi.", "Angka biaya dibaca dari biaya_bangun.json (hipotesis/EST di sana); panduan tidak menambah angka baru.", "Syarat dokumen bersifat umum; PLN setempat dan pemberi dana dapat meminta tambahan."] };
+    celah: ["Durasi adalah perkiraan editorial (EST), bukan janji instansi.", "Angka biaya diambil dari data biaya bangun (hipotesis atau perkiraan); panduan tidak menambah angka baru.", "Syarat dokumen bersifat umum; PLN setempat dan pemberi dana dapat meminta tambahan."] };
 }
 if (process.argv[1] === new URL(import.meta.url).pathname) { const d = bangun(); writeFileSync(OUT, JSON.stringify(d)); console.log("panduan.json", d.jumlah, "panduan"); }

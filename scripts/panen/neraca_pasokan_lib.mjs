@@ -38,7 +38,7 @@ export const kapasitasTetap = {
   baterai_sel: { status: 'terbaca', rincian: [
     { nama: 'PT HLI Green Power (Karawang) sel 10 GWh/tahun', nilai: 10000, mulai: 2025, sumber_id: 'hli', org_id: 'en_fc2382eb45', tingkat_bukti: 'media', catatan: 'sel EV; kecocokan kimia untuk BESS belum terbukti' },
     { nama: 'CATIB (CATL-IBC, Karawang) 6,9 GWh operasi bertahap', nilai: 6900, mulai: 2026, sumber_id: 'catib', org_id: 'en_eb7ac55bdd', tingkat_bukti: 'media', catatan: 'sel EV/LFP; porsi BESS tak diketahui' }] },
-  turbin_angin: { status: 'nol-terbaca', rincian: [], catatan: 'rantai_pasok: bilah, nacelle, gearbox-generator tanpa pemasok dalam negeri terbaca; hanya menara (1 pemasok)' },
+  turbin_angin: { status: 'nol-terbaca', rincian: [], catatan: 'Rantai pasok: bilah, nacelle, gearbox-generator tanpa pemasok dalam negeri terbaca; hanya menara (1 pemasok)' },
 };
 const bulat = (x) => Math.round(x * 10) / 10;
 export function kebutuhanTahunan(rantai, plts100 = false) {

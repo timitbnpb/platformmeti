@@ -1,12 +1,15 @@
-/* /hidrogen: hidrogen dan amonia hijau ujung ke ujung. Kerangka: kepala + ubin angka, sepuluh tab ujung ke ujung (?tab=...), tiap tab dimuat malas (h2_<nama>.js).
+/* /hidrogen: hidrogen dan amonia hijau. Kerangka: kepala + ubin angka, sepuluh tab (?tab=...), tiap tab dimuat malas (h2_<nama>.js).
    Data baru: hidrogen.json; data lama dirujuk saat runtime (h2_umum.js). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { H, muat, t, num, bukti, rentang, buktiS } from "/h2_umum.js";
 
 const TAB = [
-  { k: "sumber", ikon: "tek-surya" }, { k: "elektroliser", ikon: "labu" }, { k: "produksi", ikon: "pabrik" }, { k: "turunan", ikon: "industri" }, { k: "pemakaian", ikon: "mobil" },
-  { k: "ekspor", ikon: "kapal" }, { k: "biaya", ikon: "tag" }, { k: "kebijakan", ikon: "regulasi" }, { k: "dunia", ikon: "globe" }, { k: "isu", ikon: "peringatan" },
-  { k: "ringkasan", ikon: "analisis" }, { k: "dasar", ikon: "buku" },
+  { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" },
+  { k: "sumber", ikon: "tek-surya", g: "sumber" }, { k: "elektroliser", ikon: "labu", g: "sumber" },
+  { k: "produksi", ikon: "pabrik", g: "proyek" }, { k: "dunia", ikon: "globe", g: "proyek" },
+  { k: "turunan", ikon: "industri", g: "pakai" }, { k: "pemakaian", ikon: "mobil", g: "pakai" }, { k: "ekspor", ikon: "kapal", g: "pakai" },
+  { k: "biaya", ikon: "tag", g: "aturan" }, { k: "kebijakan", ikon: "regulasi", g: "aturan" },
+  { k: "isu", ikon: "peringatan", g: "pelaku" },
 ].map((d) => ({ ...d, mod: d.k === "ringkasan" || d.k === "dasar" ? "/tek_" + d.k + ".js?k=" + ({ ringkasan: "hidrogen", dasar: "hidrogen" })[d.k] : "/h2_" + d.k + ".js" }));
 function kepala() {
   const k = H.h2?.kunci;

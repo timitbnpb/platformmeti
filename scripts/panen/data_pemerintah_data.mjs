@@ -49,11 +49,11 @@ export const REKAP_PABRIK = [
   { id: 'modul-surya-2025-03', komponen: 'modul_surya', jumlah_pabrik: 33, kapasitas_mwp: 4300, periode: '2025-03', catatan: 'Kemenperin: 33 pabrik panel surya, kapasitas produksi 4,3 GW per tahun, masih tahap perakitan. Selisih dengan angka 2026 (10,9 GW) tidak dijelaskan sumber; cara hitung bisa berbeda.', sumber_id: 'kemenperin-katadata-2025', tingkat_bukti: 'media_mengutip_pejabat' },
 ];
 export const PABRIK = [
-  { id: 'tmai-kendal', nama: 'PT Trina Mas Agra Indonesia (TMAI)', komponen: 'sel_dan_modul_surya', lokasi: 'KEK Kendal, Kabupaten Kendal', provinsi_kode: '33', kapasitas: { nilai: 1, satuan: 'GWp/tahun' }, investasi_rp_triliun: 1.5, org_id: null, sumber_id: 'tmai-kendal-metro', tingkat_bukti: 'media_mengutip_pejabat', catatan: 'Disebut pabrik panel surya terbesar di Indonesia (sel + modul). org_id belum ditautkan.' },
+  { id: 'tmai-kendal', nama: 'PT Trina Mas Agra Indonesia (TMAI)', komponen: 'sel_dan_modul_surya', lokasi: 'KEK Kendal, Kabupaten Kendal', provinsi_kode: '33', kapasitas: { nilai: 1, satuan: 'GWp/tahun' }, investasi_rp_triliun: 1.5, org_id: null, sumber_id: 'tmai-kendal-metro', tingkat_bukti: 'media_mengutip_pejabat', catatan: 'Disebut pabrik panel surya terbesar di Indonesia (sel + modul). Belum tertaut ke profil organisasi.' },
 ];
 export const PENGADAAN_CELAH = [
-  'LPSE/INAPROC: portal SIRUP (sirup.inaproc.id) membalas HTML penghalang bot pada permintaan otomatis, dan LPSE tersebar per instansi dengan pencarian ber-CAPTCHA; tidak dipanen (aturan: tanpa CAPTCHA). Paket tender EBT (PLTS, PLTMH, PJU surya, baterai) belum terisi. Jalur sah: unduhan CSV RUP/SPSE dari portal open data instansi atau data.go.id, atau permintaan resmi ke LKPP.',
+  'LPSE/INAPROC: portal SIRUP (sirup.inaproc.id) tidak mengizinkan akses otomatis, dan LPSE tersebar per instansi dengan pencarian yang memerlukan verifikasi manusia; belum diambil. Paket tender EBT (PLTS, PLTMH, PJU surya, baterai) belum terisi. Jalur sah: unduhan CSV RUP/SPSE dari portal open data instansi atau data.go.id, atau permintaan resmi ke LKPP.',
   'SIPP/IKDD Kemenperin (sipp.kemenperin.go.id, ikdd.kemenperin.go.id) tidak terjangkau (koneksi gagal) pada 2026-11-08; daftar pabrik per perusahaan (modul, kabel, trafo, baterai, inverter) belum terambil. Yang ada hanya rekap nasional dan satu pabrik dari pernyataan pejabat via media.',
   'Pabrik kabel, trafo, baterai, dan inverter belum tercakup sama sekali; jangan membaca ketiadaan baris sebagai ketiadaan pabrik.',
-  'Gunakan investasi KBLI 26/27 di bkpm_listrik.json sebagai proksi minat investasi manufaktur peralatan listrik/elektronik.',
+  'Gunakan investasi KBLI 26/27 pada data investasi BKPM sebagai proksi minat investasi manufaktur peralatan listrik/elektronik.',
 ];

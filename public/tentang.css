@@ -38,7 +38,7 @@
 .tn-angka dt{font-size:var(--t-kecil);color:var(--on-brand);opacity:.85;line-height:var(--lh-judul)}
 @media (max-width:760px){.tn-hero{padding-top:72px}.tn-angka{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:14px}.tn-angka>div:nth-child(3){border-left:0}}
 /* ---------- bagian ---------- */
-.tn-seksi{padding:clamp(32px,5vw,56px) 0;scroll-margin-top:calc(var(--top) + 8px)}
+.tn-seksi{padding:clamp(16px,2vw,24px) 0;scroll-margin-top:calc(var(--top) + 8px)}
 .tn-seksi+.tn-seksi{border-top:1px solid var(--line)}
 .tn-sh{display:grid;gap:10px;margin-bottom:clamp(20px,3vw,32px);padding:clamp(18px,3vw,26px) clamp(18px,3vw,28px);border:1px solid var(--line);border-radius:var(--r-lg);background:linear-gradient(135deg,color-mix(in srgb,var(--accent) 9%,var(--paper)),color-mix(in srgb,var(--meti-cyan) 7%,var(--paper)))}
 .tn-sh h2{font:700 var(--t-h1)/var(--lh-judul) var(--display);letter-spacing:-.01em;color:var(--head);max-width:none;text-wrap:balance}
@@ -659,18 +659,18 @@ span.tn-kp-b{cursor:default}
 .tn-fk-ft .tn-fk-bg img,.tn-fk.besar .tn-fk-bg img{object-position:50% 0}
 
 /* visi dan misi */
-.tn-vm{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;align-items:start}
+.tn-vm{display:grid;gap:20px}
 .tn-vm .tn-kartu{padding:clamp(18px,2.6vw,28px);display:grid;gap:14px;align-content:start}
 .tn-vm h3{display:flex;align-items:center;gap:10px;margin:0;font:700 var(--t-h2)/var(--lh-judul) var(--display);color:var(--head)}
 .tn-vm h3 .jm-ik{flex:none;color:var(--accent)}
 .tn-vm-visi{border-top:4px solid var(--brand2)}
 .tn-vm-visi .tn-isi{margin:0;font-size:var(--t-h3);text-align:justify}
-.tn-vm-l{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.tn-vm-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .tn-vm-l li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:12px;align-items:start;padding:10px 12px;border-radius:var(--r);background:var(--surface);color:var(--ink);line-height:var(--lh-isi);text-align:justify}
 .tn-vm-no{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:linear-gradient(135deg,var(--brand),var(--brand2));color:var(--on-brand);font:700 var(--t-kecil)/1 var(--display)}
 .tn-vm-sumber{display:flex;align-items:flex-start;gap:8px;margin:16px 0 0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi);text-align:justify}
 .tn-vm-sumber .jm-ik{flex:none;margin-top:2px;color:var(--accent)}
-@media (max-width:900px){.tn-vm{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:900px){.tn-vm-l{grid-template-columns:minmax(0,1fr)}}
 
 /* roadmap ringkas, wajib berlabel draf */
 .tn-rm{display:grid;gap:16px;padding:clamp(18px,2.6vw,28px);border-top:4px solid var(--brand2)}

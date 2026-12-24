@@ -8,7 +8,7 @@
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-import { barisRinci } from '../../public/inti/agregat_proyek.js';
+import { aktif, barisRinci, terbarukan } from '../../public/inti/agregat_proyek.js';
 import { kodeProvinsi } from './_panen_umum.mjs';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
@@ -38,7 +38,7 @@ const sahD5 = (a) => a.sumber.nama && a.sumber.url && /^\d{4}-\d{2}-\d{2}$/.test
 
 export function bangun({ tren, wilayah, proyek: rinci, terpadu, target, rekon }) {
   // proyek terlacak = baris kanonik dataset terpadu (sama dengan /proyek); rincian dari proyek.json
-  const proyek = { dibangun_pada: terpadu.dibangun_pada, baris: barisRinci(terpadu, rinci) };
+  const proyek = { dibangun_pada: terpadu.dibangun_pada, baris: barisRinci(terpadu, rinci).filter((p) => aktif({ status: p.status?.[0]?.nilai })) };
   const diProv = (kode) => proyek.baris.filter((p) => String(kodeProvinsi(p.lokasi?.provinsi)?.kode) === String(kode)).length;
   const tanggalBeku = maks([tren.dibangun_pada, wilayah.dibangun_pada, proyek.dibangun_pada, target.dibangun_pada, rekon.dibangun_pada]);
   const sumberTren = Object.fromEntries(tren.sumber.map((s) => [s.id, s]));

@@ -2,12 +2,13 @@
 //   node scripts/pipa/logo_pemilik.mjs ambil     (jaringan: ikon situs resmi lewat layanan favicon Google, jeda >= 2 dtk, simpan lokal)
 //   node scripts/pipa/logo_pemilik.mjs bangun    (tanpa jaringan: peta nama -> logo, hanya berkas yang ada)
 // Nama = teks persis di sistem_data.json (pemilik), pendanaan.json (pemberi, pendana). Tanpa logo = layar memakai monogram.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 // Logo yang sudah ada di repo (dipakai dulu).
 export const LOKAL = {
   'Kementerian ESDM': '/img/logo/esdm.png', 'Kementerian Keuangan': '/img/logo/kemenkeu.png', 'Kementerian Keuangan (DJPPR)': '/img/logo/kemenkeu.png', 'PT PLN (Persero)': '/img/logo/pln.png',

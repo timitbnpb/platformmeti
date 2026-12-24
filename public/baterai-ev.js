@@ -1,12 +1,13 @@
-/* /baterai-ev: ekosistem baterai dan kendaraan listrik ujung ke ujung. Delapan tab hulu ke hilir (?tab=...), tiap tab dimuat malas lewat be_tab.js.
-   Pola sama dengan /rantai-global (tab ujung ke ujung, data dibaca runtime, tahan kosong). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
+/* /baterai-ev: ekosistem baterai dan kendaraan listrik. Delapan tab hulu ke hilir (?tab=...), tiap tab dimuat malas lewat be_tab.js.
+   Pola sama dengan /rantai-global (tab, data dibaca runtime, tahan kosong). INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { halamanModul } from "/inti/modul.js";
 import { X, muat, t, num, bukti, tahapData, buktiBe } from "/be_umum.js";
 
 const TAB = [
-  { k: "tambang", ikon: "beliung" }, { k: "olah", ikon: "pabrik" }, { k: "prekursor", ikon: "labu" }, { k: "sel", ikon: "baterai" },
-  { k: "kendaraan", ikon: "mobil" }, { k: "pengisian", ikon: "colokan" }, { k: "bess", ikon: "sistem-listrik" }, { k: "daur", ikon: "daur" },
-  { k: "ringkasan", ikon: "analisis" }, { k: "dasar", ikon: "buku" },
+  { k: "ringkasan", ikon: "analisis", g: "ringkas" }, { k: "dasar", ikon: "buku", g: "ringkas" },
+  { k: "tambang", ikon: "beliung", g: "sumber" }, { k: "olah", ikon: "pabrik", g: "sumber" },
+  { k: "prekursor", ikon: "labu", g: "rantai" }, { k: "sel", ikon: "baterai", g: "rantai" }, { k: "daur", ikon: "daur", g: "rantai" },
+  { k: "kendaraan", ikon: "mobil", g: "pakai" }, { k: "pengisian", ikon: "colokan", g: "pakai" }, { k: "bess", ikon: "sistem-listrik", g: "pakai" },
 ].map((d) => ({ ...d, mod: "/be_tab.js" }));
 function kepala() {
   const P = X.be?.penjualan, kap = tahapData("tambang")?.kapasitas?.[0], sel = (X.hili?.baris || []).filter((b) => b.rantai === "sel" && b.status === "operasi" && b.kapasitas?.nilai).reduce((a, b) => a + b.kapasitas.nilai, 0);

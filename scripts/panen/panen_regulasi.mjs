@@ -6,13 +6,14 @@
 //   node panen_regulasi.mjs --selftest  uji parser tanpa jaringan
 // Etika: robots.txt dicek (Disallow: /Admin/ /Identity/ /Account/ /Manage/ /health /Error), UA jujur,
 // 1 permintaan serentak, jeda >= 2 dtk, 429/403 berulang = berhenti. Tidak menyentuh CAPTCHA.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
 
 const BASE = 'https://peraturan.bpk.go.id';
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const OUT = path.resolve(HERE, '../../data-panen/regulasi');

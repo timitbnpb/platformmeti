@@ -29,7 +29,7 @@ export function bangunSatu(r, tgl, proyek, gem, orgAda) {
   if (wk) sumber.push({ url: wk.url, tingkat_bukti: 'via-pihak-ketiga', tanggal_periksa: tgl, keterangan: 'Wikipedia (CC BY-SA)' });
   let iso2 = w?.iso2?.[0] || null;
   if (iso2) f('negara_iso2', iso2, wdUrl, 'via-pihak-ketiga');
-  else if (situsOk) { iso2 = r.iso2_seed; catatan.push('negara dari daftar pemilik, belum terverifikasi Wikidata'); }
+  else if (situsOk) { iso2 = r.iso2_seed; catatan.push('negara belum terverifikasi di Wikidata'); }
   if (w?.tahun_berdiri) f('tahun_berdiri', w.tahun_berdiri, wdUrl, 'via-pihak-ketiga');
   if (w?.deskripsi) f('deskripsi_wikidata', w.deskripsi, wdUrl, 'via-pihak-ketiga');
   if (b.deskripsi) f('deskripsi_situs', b.deskripsi.slice(0, 300), r.situs, 'situs-sendiri');

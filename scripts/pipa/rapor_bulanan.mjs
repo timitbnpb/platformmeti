@@ -2,6 +2,7 @@
 // Pakai: node scripts/pipa/rapor_bulanan.mjs [--tanggal=YYYY-MM-DD]   (tanggal beku dari masukan, bukan jam)
 // Angka hanya dari berkas yang ada (proyek, berita, regulasi, tender, pendanaan_internasional). Tidak ada data = null + alasan, bukan tebakan.
 // Keterbatasan data: COD proyek hanya per tahun (bukan bulan), sehingga MW baru hanya ada di rapor tahunan; berita hanya sejak Juli 2026.
+import { KURS_USD_IDR } from '../../public/inti/kurs.js';
 import fs from 'node:fs';
 import path from 'node:path';
 import { AKAR, TANGGAL, tulis } from './_panen_umum.mjs';
@@ -56,7 +57,7 @@ export function keterbukaan(proyek) {
   const ada = proyek.filter((p) => p.nilai_investasi?.length && !(p.nilai_investasi[0].satuan === 'USD' && p.nilai_investasi[0].nilai > 5e9));
   return { total: proyek.length, dengan_nilai: ada.length, dengan_ppa: 0, alasan_ppa: 'Tidak ada kolom PPA publik di data proyek; PPA umumnya rahasia.',
     baris: ada.map((p) => { const n = p.nilai_investasi[0]; return { id: p.id, nama: p.nama, nilai: n.nilai, satuan: n.satuan, jenis: /perkiraan|sekitar|hampir|kisaran/i.test(n.catatan || '') ? 'perkiraan' : 'dilaporkan', mw: mwProyek(p) }; })
-      .sort((a, z) => (z.satuan === 'USD' ? z.nilai : z.nilai / 16000) - (a.satuan === 'USD' ? a.nilai : a.nilai / 16000)).slice(0, 15) };
+      .sort((a, z) => (z.satuan === 'USD' ? z.nilai : z.nilai / KURS_USD_IDR) - (a.satuan === 'USD' ? a.nilai : a.nilai / KURS_USD_IDR)).slice(0, 15) };
 }
 
 export function rapor(jenis, periode, D) {

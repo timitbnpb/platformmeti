@@ -93,9 +93,9 @@
         "zh": "2026年可再生能源占比：注意统计期"
       },
       "isi": {
-        "id": "Bauran energi primer 2025 adalah 15,75%. Pada 2026 ESDM menyebut 18,3% untuk triwulan I dan 17,30% untuk triwulan II. Satu media daerah melaporkan 16,57% untuk triwulan III, tetapi angka ini belum ditemukan di sumber ESDM. Selalu tulis periode dan sumbernya, karena angka bergerak tiap triwulan.",
-        "en": "The primary energy share was 15.75% in 2025. For 2026 the ministry cited 18.3% for Q1 and 17.30% for Q2. One regional outlet reported 16.57% for Q3, but this was not found in a ministry source. Always state the period and source, because the figure moves every quarter.",
-        "zh": "2025年一次能源占比为15.75%。2026年能源部称一季度为18.3%，二季度为17.30%。一家地方媒体报道三季度为16.57%，但未在能源部来源中找到。该数字逐季变化，引用时务必注明时期和来源。"
+        "id": "Bauran energi primer 2025 adalah 15,75%. Pada 2026 ESDM menyebut 18,3% untuk triwulan I dan 17,30% untuk semester I. Satu media daerah melaporkan 16,57% untuk triwulan III, tetapi angka ini belum ditemukan di sumber ESDM. Selalu tulis periode dan sumbernya, karena angka bergerak tiap triwulan.",
+        "en": "The primary energy share was 15.75% in 2025. For 2026 the ministry cited 18.3% for Q1 and 17.30% for the first half. One regional outlet reported 16.57% for Q3, but this was not found in a ministry source. Always state the period and source, because the figure moves every quarter.",
+        "zh": "2025年一次能源占比为15.75%。2026年能源部称一季度为18.3%，上半年为17.30%。一家地方媒体报道三季度为16.57%，但未在能源部来源中找到。该数字逐季变化，引用时务必注明时期和来源。"
       },
       "periksa": "dikoreksi",
       "catatan": {
@@ -1775,9 +1775,9 @@
             "zh": "一次能源中可再生能源占比"
           },
           {
-            "id": "15,75% (2025); 17,30% (triwulan II 2026); 16,57% (triwulan III 2026, satu media, belum terkonfirmasi)",
-            "en": "15.75% (2025); 17.30% (Q2 2026); 16.57% (Q3 2026, one outlet, unconfirmed)",
-            "zh": "15.75%（2025年）；17.30%（2026年二季度）；16.57%（2026年三季度，单一媒体，未证实）"
+            "id": "15,75% (2025); 17,30% (semester I 2026); 16,57% (triwulan III 2026, satu media, belum terkonfirmasi)",
+            "en": "15.75% (2025); 17.30% (first half of 2026); 16.57% (Q3 2026, one outlet, unconfirmed)",
+            "zh": "15.75%（2025年）；17.30%（2026年上半年）；16.57%（2026年三季度，单一媒体，未证实）"
           },
           {
             "id": "19 sampai 23% pada 2030",

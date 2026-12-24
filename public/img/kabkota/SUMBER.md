@@ -1,4 +1,4 @@
-Lambang kabupaten/kota yang muncul di public/data/regulasi.json. Diambil 7 Nov 2026 lewat Wikidata (P94, cadangan P154/P158) dan Wikimedia Commons, UA `METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)`, jeda >= 1 detik, diperkecil maks 64 px. Lisensi tiap berkas ada di halaman Commons-nya.
+Lambang kabupaten/kota yang muncul di public/data/regulasi.json. Diambil 7 Nov 2026 lewat Wikidata (P94, cadangan P154/P158) dan Wikimedia Commons, UA `METI-Network-research/0.1 (+https://direktori.metiires.or.id)`, jeda >= 1 detik, diperkecil maks 64 px. Lisensi tiap berkas ada di halaman Commons-nya.
 
 | Penerbit | Berkas | Wikidata | Halaman Commons |
 | --- | --- | --- | --- |

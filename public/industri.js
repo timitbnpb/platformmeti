@@ -216,7 +216,7 @@ function analisa() {
     isiHtml: `<div class="jm-seg in3-seg" role="group" aria-label="${esc(t("in3.bauran"))}" id="inSegBauran">${seg}</div><p class="in3-lg">${["surya", "bayu", "firm"].map((k) => `<span class="in3-lgi"><i class="in3-s-${k}" aria-hidden="true"></i>${esc(t("in3.s." + k))}</span>`).join("")}</p><div id="inABatang">${batang}</div>
       <h3 class="in3-h3">${esc(t("in3.a.rank"))} ${sumberHtml(`${esc(t("in3.a.rumus"))}<br>${esc(t("in3.a.catatan"))}`, t("in3.a.cara"))}</h3>
       <div class="jm-tabel-bungkus"><table class="jm-tabel in3-tabel in3-tabel-an"><thead><tr><th>#</th><th>${esc(t("in3.th.kawasan"))}</th><th>${esc(t("in3.th.pltu"))}</th><th>${esc(t("in3.th.emisi"))}</th><th>${esc(t("in3.th.ebt"))}</th><th>${esc(t("in3.th.rasio"))}</th><th>${esc(t("in3.th.proyek"))}</th><th>${esc(t("in3.th.cakup"))}</th></tr></thead><tbody>${urut}</tbody></table></div>`,
-    kakiHtml: `<a class="in3-tautan" href="/metode#industri">${esc(t("in3.metode"))}</a>` });
+    kakiHtml: `<a class="in3-tautan" href="/metode">${esc(t("in3.metode"))}</a>` });
   pasangBar($("inABatang"));
 }
 

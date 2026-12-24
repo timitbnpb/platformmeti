@@ -4,6 +4,7 @@
 // biaya_listrik, asean_energi, konsultasi); teks dan kasus ditulis tangan dari sumber yang dibaca 8 Nov 2026 (lihat peta SUMBER).
 // Sintesis buatan sendiri diberi label "Analisis METI (Hipotesis)". Tanpa jaringan saat bangun: sumber web sudah dibaca dan dicatat di sini.
 // Pakai: node scripts/pipa/topik_bayu.mjs [--selftest]
+import { ASAL } from '../mesin/asal.mjs';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { bersih as rapikan } from './topik_bersih.mjs';
 import { fileURLToPath } from 'node:url';
@@ -68,7 +69,7 @@ export const SUMBER = {
   iesr: S("Unlocking Indonesia's Renewables Future: The Economic Case of 333 GW of Solar, Wind, and Hydro (Feb 2025; ringkasan di Pustaka METI)", 'Institute for Essential Services Reform (IESR)', 'https://iesr.or.id/', '2026-11-07', 2025, 'kajian'),
   konsul: S('Berita: METI minta RUU EBET segera disahkan (arsip Konsultasi METI)', 'Liputan6', 'https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan', '2026-11-08', 2026, 'media'),
   perm30: S('Permen ESDM 30/2006 tentang standar kompetensi tenaga teknik pembangkitan EBT termasuk PLTB (status dicabut menurut basis regulasi METI)', 'Kementerian ESDM', 'https://peraturan.bpk.go.id/Details/143855', '2026-11-07', 2006, 'resmi'),
-  meti: S('Analisis METI (Hipotesis): sintesis dari sumber-sumber di naskah ini, bukan fakta terverifikasi', 'Jaringan METI', 'https://platformmeti.timitbnpb.workers.dev', HARI, 2026, 'editorial'),
+  meti: S('Analisis METI (Hipotesis): sintesis dari sumber-sumber di naskah ini, bukan fakta terverifikasi', 'Jaringan METI', ASAL, HARI, 2026, 'editorial'),
 };
 
 /* ---------- angka turunan dari berkas repo ---------- */
@@ -803,7 +804,7 @@ function bangunDasar() {
     { judul: SUMBER.iesr.judul, penerbit: 'IESR', tahun: '2025', url: SUMBER.iesr.url },
   ] };
   bab['38'] = { tipe: 'teks', paragraf: [
-    t(`Metode: angka resmi dan data METI dihitung ulang tanpa suntingan tangan (faktor kapasitas, rasio, investasi per MW diberi label EST). Teks kasus ditulis dari sumber web yang dibaca ${HARI}; sumber yang tidak terbaca penuh (misalnya artikel berbayar) hanya dipakai judulnya dan ditandai.`, `Method: official figures and repo data are recomputed without hand edits (capacity factor, ratio, investment per MW are labelled EST). Case texts were written from web sources read on ${HARI}; sources that could not be read in full (for example paywalled articles) are used by headline only and flagged.`),
+    t(`Metode: angka resmi dan data METI dihitung ulang tanpa suntingan tangan (faktor kapasitas, rasio, investasi per MW diberi label EST). Teks kasus ditulis dari sumber web yang dibaca ${HARI}; sumber yang tidak terbaca penuh (misalnya artikel berbayar) hanya dipakai judulnya dan ditandai.`, `Method: official figures and repo data are recomputed without hand edits (capacity factor, ratio, investment per MW are labelled EST). Case texts were written from web sources read on ${HARI}; sources that could not be read in full (for example paywalled articles) are cited by title only and flagged.`),
     t('Celah: (1) kecepatan angin rata-rata per provinsi tidak tersedia terbuka (Global Wind Atlas tanpa API ringkasan; unduhan raster ratusan MB tidak dilakukan); (2) kapasitas serap EBT variabel per sistem PLN tidak ditemukan sebagai dokumen terbuka; (3) tarif dan nilai investasi Tolo, serta faktor kapasitas resmi, tidak ditemukan; (4) PLTB Samas (Bantul) dan Lombok Timur 115 MW: tidak ada sumber yang menunjukkan kegagalan atau kemajuan, jadi tidak dimasukkan sebagai kasus; (5) Thailand, India, Chile ditulis ringkas dari ringkasan pihak ketiga; (6) angka denda Lake Turkana berbeda antarsumber dan belum direkonsiliasi; (7) data GEM untuk proyek Indonesia punya koordinat dan status yang tidak cocok (lihat bab 10).', 'Gaps: (1) mean wind speed per province is not openly available (Global Wind Atlas has no summary API; the raster download of hundreds of MB was not done); (2) variable renewable absorption capacity per PLN system was not found as an open document; (3) Tolo tariff and investment value, and official capacity factors, were not found; (4) PLTB Samas (Bantul) and Lombok Timur 115 MW: no source shows failure or progress, so they are not included as cases; (5) Thailand, India and Chile are written briefly from third-party summaries; (6) the Lake Turkana penalty figures differ across sources and are not reconciled; (7) GEM data for Indonesian projects have mismatched coordinates and status (see chapter 10).'),
   ] };
   bab['39'] = { tipe: 'kasus', butir: KASUS_BERHASIL, catatan: t('Hanya dua PLTB utilitas yang berhasil beroperasi di Indonesia (Sidrap, Tolo); pembanding luar negeri melengkapi tiga sampai lima contoh.', 'Only two utility wind farms operate successfully in Indonesia (Sidrap, Tolo); foreign comparators complete the three to five examples.') };

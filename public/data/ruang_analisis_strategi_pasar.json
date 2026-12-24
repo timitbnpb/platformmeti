@@ -36,8 +36,8 @@
    "desimal": 0,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Biaya listrik sepanjang umur (LCOE) dihitung dengan rumus Kotak alat, bunga 8% dan Rp16.000 per USD. Biaya modal terendah, tengah, dan tertinggi: IRENA 2024 dunia untuk surya, PLTA, dan bayu; angka Asia untuk PLTM; angka Indonesia untuk nilai tengah panas bumi, dengan rentang panas bumi dari Lazard 2026 (Amerika Serikat). Angka tertinggi PLTM tidak tersedia, disamakan dengan nilai tengah. Faktor kapasitas, biaya operasi, dan umur dari model proyek. BPP nasional menurut Kepmen ESDM untuk tahun 2020. Rentang hanya mencerminkan biaya modal, bukan lokasi tertentu.",
-    "en": "Levelised cost from the site's calculator formula, 8% discount rate, Rp16,000 per USD. Low, central and high capital cost: IRENA 2024 world for solar, large hydro and wind; Asia for small hydro; Indonesia for the geothermal central value, with its range from Lazard 2026 (United States). No high figure exists for small hydro, so it equals the central one. Capacity factor, O&M and life from the project models. National generation cost is the ministerial decree figure for 2020. The range reflects capital cost only, not a specific site."
+    "id": "Biaya listrik sepanjang umur (LCOE) dihitung dengan rumus Kotak alat, bunga 8% dan Rp18.429 per USD. Biaya modal terendah, tengah, dan tertinggi: IRENA 2024 dunia untuk surya, PLTA, dan bayu; angka Asia untuk PLTM; angka Indonesia untuk nilai tengah panas bumi, dengan rentang panas bumi dari Lazard 2026 (Amerika Serikat). Angka tertinggi PLTM tidak tersedia, disamakan dengan nilai tengah. Faktor kapasitas, biaya operasi, dan umur dari model proyek. BPP nasional menurut Kepmen ESDM untuk tahun 2020. Rentang hanya mencerminkan biaya modal, bukan lokasi tertentu.",
+    "en": "Levelised cost from the site's calculator formula, 8% discount rate, Rp18,429 per USD. Low, central and high capital cost: IRENA 2024 world for solar, large hydro and wind; Asia for small hydro; Indonesia for the geothermal central value, with its range from Lazard 2026 (United States). No high figure exists for small hydro, so it equals the central one. Capacity factor, O&M and life from the project models. National generation cost is the ministerial decree figure for 2020. The range reflects capital cost only, not a specific site."
    },
    "tautan": [
     "/teknologi",
@@ -82,8 +82,8 @@
    "desimal": 0,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Lebar: tambahan 2025-2034 skenario RE Base RUPTL 2025 untuk PLTS, PLTA, PLTM, bayu, dan panas bumi. PLTS dengan baterai, pompa simpan, baterai, bioenergi, dan sampah tidak dibandingkan karena biaya listriknya tidak tersedia. Tinggi: LCOE model proyek (anggapan bunga 8%, Rp16.000 per USD). Acuan: BPP nasional Kepmen ESDM tahun 2020. Biaya jaringan dan cadangan tidak dihitung.",
-    "en": "Width: 2025-2034 additions, RUPTL 2025 RE Base, for solar, large and small hydro, wind and geothermal. Solar with battery, pumped storage, batteries, bioenergy and waste are left out for lack of a cost figure. Height: project model LCOE (8% discount rate, Rp16,000 per USD). Reference: 2020 national generation cost. Grid and reserve costs excluded."
+    "id": "Lebar: tambahan 2025-2034 skenario RE Base RUPTL 2025 untuk PLTS, PLTA, PLTM, bayu, dan panas bumi. PLTS dengan baterai, pompa simpan, baterai, bioenergi, dan sampah tidak dibandingkan karena biaya listriknya tidak tersedia. Tinggi: LCOE model proyek (anggapan bunga 8%, Rp18.429 per USD). Acuan: BPP nasional Kepmen ESDM tahun 2020. Biaya jaringan dan cadangan tidak dihitung.",
+    "en": "Width: 2025-2034 additions, RUPTL 2025 RE Base, for solar, large and small hydro, wind and geothermal. Solar with battery, pumped storage, batteries, bioenergy and waste are left out for lack of a cost figure. Height: project model LCOE (8% discount rate, Rp18,429 per USD). Reference: 2020 national generation cost. Grid and reserve costs excluded."
    },
    "tautan": [
     "/sistem",
@@ -220,8 +220,8 @@
    "desimal": 0,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Dasar: biaya modal tengah IRENA 2024, faktor kapasitas, biaya operasi, dan umur dari model proyek, bunga 8%, Rp16.000 per USD; rumus LCOE Kotak alat. Biaya modal diuji pada persentil 5 dan 95 IRENA. Rentang bunga, faktor kapasitas, umur, dan biaya operasi adalah pilihan penyusun. Satu anggapan diubah setiap kali.",
-    "en": "Base: IRENA 2024 central capital cost, project model capacity factor, O&M and life, 8% discount rate, Rp16,000 per USD; calculator LCOE formula. Capital cost tested at IRENA 5th and 95th percentiles. Other ranges are our own choice. One assumption changes at a time."
+    "id": "Dasar: biaya modal tengah IRENA 2024, faktor kapasitas, biaya operasi, dan umur dari model proyek, bunga 8%, Rp18.429 per USD; rumus LCOE Kotak alat. Biaya modal diuji pada persentil 5 dan 95 IRENA. Rentang bunga, faktor kapasitas, umur, dan biaya operasi adalah pilihan penyusun. Satu anggapan diubah setiap kali.",
+    "en": "Base: IRENA 2024 central capital cost, project model capacity factor, O&M and life, 8% discount rate, Rp18,429 per USD; calculator LCOE formula. Capital cost tested at IRENA 5th and 95th percentiles. Other ranges are our own choice. One assumption changes at a time."
    },
    "tautan": [
     "/teknologi",

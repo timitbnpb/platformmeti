@@ -89,13 +89,13 @@ async function utama() {
     jenis: 'riset_kampus', sumber: 'OpenAlex (api.openalex.org)', url: 'https://openalex.org', tanggal_ambil: TANGGAL, tingkat_bukti: 'via-pihak-ketiga', lisensi: 'CC0 (OpenAlex)',
     periode: TAHUN, topik_kueri: TOPIK, jumlah_kampus: baris.length, baris,
     meta: {
-      catatan: 'karya = karya berjudul/abstrak cocok kueri topik dengan >= 1 afiliasi institusi (karya bersama dihitung ke tiap institusi; topik saling tumpang tindih, jangan dijumlahkan). Pencarian kata kunci judul/abstrak berbahasa Inggris. usulan_orang_id = kecocokan NAMA persis ke orang.json: usulan untuk kurator, bukan penggabungan. Penulis = afiliasi X di OpenAlex dan ikut karya energi berafiliasi X; jumlah karya penulis = karya energi (2019+) yang memuat X.',
+      catatan: 'karya = karya berjudul/abstrak cocok kueri topik dengan >= 1 afiliasi institusi (karya bersama dihitung ke tiap institusi; topik saling tumpang tindih, jangan dijumlahkan). Pencarian kata kunci judul/abstrak berbahasa Inggris. Tautan profil hanya usulan dari kecocokan nama persis. Penulis = afiliasi X di OpenAlex dan ikut karya energi berafiliasi X; jumlah karya penulis = karya energi (2019+) yang memuat X.',
       celah: [
         ...(habis ? [`Anggaran gratis OpenAlex habis (HTTP 429): ${baris.filter(b => b.penulis_teratas === null).length} kampus tanpa daftar penulis (null). Jalankan ulang setelah reset harian; cache dipakai ulang.`] : []),
         `Hanya ${baris.length} kampus teratas menurut karya energi; kampus lain dan lembaga riset non-pendidikan (BRIN, LIPI) tidak diambil.`,
-        'Tanpa kunci API dan tanpa parameter mailto (tidak ada alamat generik METI ditetapkan); anggaran gratis harian bersama.',
+        'Data diambil dari layanan terbuka dengan batas pemakaian harian.',
         'Kueri kata kunci bahasa Inggris saja; karya berbahasa Indonesia terlewat. Tidak memakai klasifikasi topik OpenAlex.',
-        'organisasi_id memetakan kampus ke unit pusat studi di organisasi.json berdasarkan nama kampus pada nama unit; kosong bila tidak ada.',
+        'Tautan organisasi memetakan kampus ke unit pusat studi pada direktori organisasi berdasarkan nama kampus pada nama unit; kosong bila tidak ada.',
       ],
     },
   });

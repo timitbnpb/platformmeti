@@ -87,7 +87,6 @@ export function metrikProvinsi(kode, D) {
   const kab = (D.radar.baris || []).filter((x) => x.prov === kode && ada(x.skor)).map((x) => x.skor);
   const nama = norma(w.nama);
   const potensi = pl ? jumlah(Object.values(pl.potensi || {}).map((p) => p?.mw)) : 0;
-  const proyek = (w.proyek || []).filter((p) => p.status !== "dibatalkan");
   const komponen = {};
   for (const k of KOMPONEN_PROV) komponen[k] = idx?.komponen?.[k]?.skor ?? null;
   const lanjut = metrikLanjut((D.banding?.baris || []).find((x) => x.kode === kode));
@@ -96,7 +95,7 @@ export function metrikProvinsi(kode, D) {
     m: {
       ...lanjut.m,
       terpasang: w.terpasang_mw?.nilai ?? null,
-      mw_proyek: proyek.length ? Math.round(jumlah(proyek.map((p) => p.mw)) * 10) / 10 : null,
+      mw_proyek: w.jumlah_proyek ? w.mw_proyek ?? null : null,
       proyek: w.jumlah_proyek ?? null,
       potensi: potensi > 0 ? Math.round(potensi) : null,
       rued: ru && ada(ru.rasio_persen) ? ru.rasio_persen : null,

@@ -47,7 +47,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 21,
-    "total_mw": 322,
+    "total_mw": 321,
     "pangsa_kapasitas_persen": 6.5,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -156,8 +156,8 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 8,
-    "total_mw": 15,
-    "pangsa_kapasitas_persen": 53.3,
+    "total_mw": 14,
+    "pangsa_kapasitas_persen": 57.1,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
    },
@@ -185,7 +185,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 18,
-    "total_mw": 1261,
+    "total_mw": 1262,
     "pangsa_kapasitas_persen": 1.4,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -259,7 +259,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 64,
-    "total_mw": 1035,
+    "total_mw": 1036,
     "pangsa_kapasitas_persen": 6.2,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -288,12 +288,12 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 13,
-    "total_mw": 15,
-    "pangsa_kapasitas_persen": 86.7,
+    "total_mw": 16,
+    "pangsa_kapasitas_persen": 81.3,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
    },
-   "selisih_2025_poin": -63.7,
+   "selisih_2025_poin": -58.3,
    "sumber_url": "https://peraturan.bpk.go.id/Details/171067",
    "url_pdf": "https://peraturan.bpk.go.id/Download/164229/PERDA%20NOMOR%202%20TAHUN%202021.pdf",
    "tanggal_periksa": "2026-11-07",
@@ -317,7 +317,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 144,
-    "total_mw": 1852,
+    "total_mw": 1853,
     "pangsa_kapasitas_persen": 7.8,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -426,7 +426,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 2447,
-    "total_mw": 5100,
+    "total_mw": 5099,
     "pangsa_kapasitas_persen": 48,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -484,7 +484,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 55,
-    "total_mw": 10295,
+    "total_mw": 10294,
     "pangsa_kapasitas_persen": 0.5,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -542,7 +542,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 9,
-    "total_mw": 392,
+    "total_mw": 391,
     "pangsa_kapasitas_persen": 2.3,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -634,12 +634,12 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 18,
-    "total_mw": 181,
-    "pangsa_kapasitas_persen": 9.9,
+    "total_mw": 180,
+    "pangsa_kapasitas_persen": 10,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
    },
-   "selisih_2025_poin": -5.9,
+   "selisih_2025_poin": -6,
    "sumber_url": "https://peraturan.bpk.go.id/Details/308381",
    "url_pdf": "https://peraturan.bpk.go.id/Download/368831/PERDA%20PROVINSI%20PAPUA%20BARAT%20No%202%20Tahun%202024%20Tentang%20Rencana%20Umum%20Energi%20Daerah.pdf",
    "tanggal_periksa": "2026-11-07",
@@ -725,7 +725,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 5,
-    "total_mw": 320,
+    "total_mw": 321,
     "pangsa_kapasitas_persen": 1.6,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -756,7 +756,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 56,
-    "total_mw": 1426,
+    "total_mw": 1427,
     "pangsa_kapasitas_persen": 3.9,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -785,7 +785,7 @@
    "realisasi": {
     "tahun": 2024,
     "ebt_mw": 3880,
-    "total_mw": 14148,
+    "total_mw": 14147,
     "pangsa_kapasitas_persen": 27.4,
     "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
     "catatan": "pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar"
@@ -841,9 +841,9 @@
   "celah": [
    "5 perda tanpa angka persentase di PDF (lampiran RUED-P tidak ikut atau hanya mengutip target nasional): Nusa Tenggara Barat, DI Yogyakarta, Bengkulu, Kalimantan Selatan, Kalimantan Barat.",
    "Kapasitas per teknologi (MW) per provinsi TIDAK diekstrak: tabelnya berupa gambar/tabel lampiran dengan layout tidak seragam; hanya PLTS DKI (20/200 MW) yang tertulis di pasal.",
-   "Perda RUED yang berlaku 29 dokumen, satu per provinsi. Belum ada: Sumatera Barat (Perda 11/2019 ada metadatanya tetapi PDF di esdm.sumbarprov.go.id kini membalas HTML SPA, tidak terunduh; tidak ada di peraturan.bpk.go.id), Sumatera Selatan, Kepulauan Riau, Maluku Utara, Papua, dan 4 provinsi Papua baru (Selatan, Tengah, Pegunungan, Barat Daya): perda tidak ditemukan di BPK maupun hasil cari web.",
-   "Riau 2050 = 46,64 (teks perda, huruf \"empat puluh enam koma enam puluh empat\"); panen lama memuat 44,63. Dikoreksi di wilayah.json lewat potret_wilayah.mjs (koreksiKandidat memakai rued.json). Kalimantan Utara: Perda 3/2019 (tanpa angka) digantikan Perda 8/2025 dan hanya tercatat di riwayat.",
-   "Banyak PDF hasil OCR (Riau, NTT, Lampung, Sultra): kolom perlu_tinjau menandai bacaan yang rentan."
+   "Perda RUED yang berlaku 29 dokumen, satu per provinsi. Belum ada: Sumatera Barat (Perda 11/2019 ada metadatanya tetapi berkas di esdm.sumbarprov.go.id tidak dapat dibuka; tidak ada di peraturan.bpk.go.id), Sumatera Selatan, Kepulauan Riau, Maluku Utara, Papua, dan 4 provinsi Papua baru (Selatan, Tengah, Pegunungan, Barat Daya): perda tidak ditemukan di BPK maupun penelusuran web.",
+   "Riau 2050 = 46,64 (teks perda, huruf \"empat puluh enam koma enam puluh empat\"); data lama memuat 44,63 dan sudah dikoreksi. Kalimantan Utara: Perda 3/2019 (tanpa angka) digantikan Perda 8/2025 dan hanya tercatat di riwayat.",
+   "Banyak PDF hasil OCR (Riau, NTT, Lampung, Sultra): tanda perlu tinjau menunjuk bacaan yang rentan."
   ]
  }
 }

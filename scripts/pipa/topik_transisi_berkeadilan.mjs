@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Naskah topik Transisi berkeadilan -> public/data/topik/transisi_berkeadilan.json (TOPIK-SKEMA.md). Pakai: node scripts/pipa/topik_transisi_berkeadilan.mjs [--selftest]
 // Teks dari sumber publik yang dibaca 8 Nov 2026; tabel proyek JETP dari public/data/jetp_cipp.json. Sintesis berlabel "Analisis METI (Hipotesis)".
+import { bersih } from './topik_bersih.mjs';
 import { dalam } from './topik_transisi_berkeadilan_dalam.mjs';
 import { T, hp, S, ED, baca, regS, nf, SPUBFIN, teks, faq, glos, rumus, langkah, tabel, grafik, linimasa, kol, L, kunci, kas, rakit, selftest as st, jalankan, tabelRegulasi, kolRegulasi, validasi as val } from './topik_enam_lib.mjs';
 
@@ -244,7 +245,7 @@ function susunAsal() {
       kunci('Cirebon-1: pensiun dini dibatalkan (Des 2025)', 'Cirebon-1: early retirement cancelled (Dec 2025)', 660, 0, 'MW', 'MW', 'batal'),
     ],
     penting: [
-      ['JETP menjanjikan USD 21,8 miliar tetapi hanya 2,6 persen berupa hibah; USD 3,1 miliar disetujui dan belum ada PLTU yang dipensiunkan (Jun 2026).', 'JETP pledges USD 21.8 billion but only 2.6 percent is grants; USD 3.1 billion is approved and no coal plant has been retired (Jun 2026).'],
+      ['JETP menjanjikan USD 21,8 miliar tetapi hanya 2,6 persen berupa hibah; USD 3,1 miliar disetujui per Februari 2026 dan belum ada PLTU yang dipensiunkan (Jun 2026).', 'JETP pledges USD 21.8 billion but only 2.6 percent is grants; USD 3.1 billion was approved as of February 2026 and no coal plant has been retired (Jun 2026).'],
       ['Pensiun dini Cirebon-1 (660 MW) dibatalkan 5 Des 2025 karena penalti PPA dan biaya pengganti sekitar Rp190 triliun.', 'Cirebon-1 (660 MW) early retirement was cancelled on 5 Dec 2025 over PPA penalties and replacement of about IDR 190 trillion.'],
       ['Belum ada pemetaan menyeluruh pekerja dan daerah terdampak; Ruhr menunjukkan transisi butuh kesepakatan sosial dan dana panjang.', 'There is no comprehensive mapping of affected workers and regions; the Ruhr shows transition needs a social agreement and long funding.'],
     ],
@@ -252,7 +253,7 @@ function susunAsal() {
     sumber: SUMBER, bab });
 }
 
-export function susun() { return dalam(susunAsal()); }
+export function susun() { return bersih(dalam(susunAsal())); }
 export const validasi = val;
 export const selftest = () => st(susun);
 jalankan(import.meta.url, 'transisi_berkeadilan', susun);

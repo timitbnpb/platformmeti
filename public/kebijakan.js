@@ -96,9 +96,9 @@ function bagTarget() {
   const seri = d.realisasi.pembangkitan_ebt_persen.map((p) => ({ x: p.tahun, y: p.nilai, teks: `${p.tahun}: ${num(p.nilai, 1)}%` }));
   const rup = d.target.find((x) => x.id === "ruptl-2034-bauran"), ndc = d.target.find((x) => x.id === "ndc-2030");
   const g = garisSvg({ titik: seri, ref: [{ y: rup.min, teks: tt("target.ref_ruptl", { v: num(rup.min, 1) }) }], lebar: Math.min(720, ($("isi").clientWidth || 640) - 40), label: tt("target.grafik") });
-  const akhir = seri[seri.length - 1];
+  const akhir = d.realisasi.pembangkitan_ebt_persen_esdm?.at(-1); // judul memakai angka utama ESDM (E-36); grafik tetap seri OWID sebagai pembanding
   $("s-target").innerHTML = seksi({
-    id: "target", ik: "grafik", topik: tt("target.topik"), judul: tt("target.judul", { v: num(akhir.y, 1), tahun: akhir.x, t: num(rup.min, 1), ndc: num(ndc.min, 1) }), sub: tt("target.sub"), csv: true,
+    id: "target", ik: "grafik", topik: tt("target.topik"), judul: tt("target.judul", { v: num(akhir.nilai, 1), tahun: akhir.tahun, t: num(rup.min, 1), ndc: num(ndc.min, 1) }), sub: tt("target.sub"), csv: true,
     isi: `${narasi(tt("target.narasi"))}<h3 class="jm-bantu">${esc(tt("target.grafik"))}</h3>${g}<div id="t-target"></div>${catatan(tt("target.catatan"))}${sumber(Object.values(d.target_sumber).slice(0, 4).map((s) => ({ sumber: s.judul, url: s.url, tanggal: d.dibangun_pada })))}`,
   });
   tabel($("t-target"), { baris: d.target, per: 8, urut: { k: "tahun", arah: 1 }, label: tt("target.topik"), kolom: [

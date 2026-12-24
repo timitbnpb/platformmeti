@@ -320,8 +320,7 @@ tabHalaman("tabHal", { label: "kb2.tab", tab: [
   { k: "kredit", ikon: "grafik", teks: "kb2.tab.kredit", panel: "panelKredit", muat: muatKredit },
   { k: "pasar", ikon: "kartu", teks: "kb2.tab.pasar", panel: "panelPasar", muat: muatPasar },
   { k: "saing", ikon: "kalkulator", teks: "kb2.tab.saing", panel: "panelSaing", muat: muatSaing },
-  { k: "hukum", ikon: "palu", teks: "kb2.tab.hukum", panel: "panelHukum", muat: muatHukum },
-  { k: "integritas", ikon: "perisai", teks: "kb2.tab.integritas", panel: "panelIntegritas", muat: muatIntegritas },
+  { k: "hukum", lama: ["integritas"], ikon: "palu", teks: "kb2.tab.hukum", panel: "panelAturan", muat: () => Promise.all([muatHukum(), muatIntegritas()]) },
   { k: "minat", ikon: "transaksi", teks: "kb2.tab.minat", panel: "panelMinat", muat: sekali(() => import("/kiriman.js").then((m) => m.pasangUnit(document.getElementById("panelMinat")))) }, // F65-303: papan minat REC dan karbon, tanpa transaksi
 ] });
 addEventListener("resize", debounce(() => { if (!document.getElementById("panelKredit").hidden) gambarKredit(); if (!document.getElementById("panelPasar").hidden) gambarPasar(); }, 200));

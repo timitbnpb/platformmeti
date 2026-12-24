@@ -10,16 +10,17 @@ import { pasangPanel, ukuranUlang } from "/jr_app.js";
 
 const TAB = [
   { k: "peta", ikon: "peta", mod: "/jr_peta.js", peta: 1 }, { k: "bauran", ikon: "karbon", mod: "/jr_bauran.js", peta: 1 }, { k: "aliran", ikon: "sambung", mod: "/jr_aliran.js", peta: 1 },
-  { k: "ontologi", ikon: "sistem-listrik", mod: "/jr_ontologi.js" }, { k: "ringkasan", ikon: "ringkasan", mod: "/jr_ringkasan.js" }, { k: "sumber", ikon: "buku", mod: "/jr_sumber.js" },
+  { k: "ontologi", ikon: "sistem-listrik", mod: "/jr_ontologi.js" }, { k: "ringkasan", ikon: "ringkasan", mod: "/jr_ringkasan.js", lama: { sumber: "/jr_sumber.js" } },
   { k: "kebijakan", ikon: "kalender" },
 ];
 const SUB = [
-  { k: "rencana", ikon: "kalender", mod: "/jr_rencana.js" }, { k: "antar-pulau", ikon: "sambung", mod: "/jr_antarpulau.js" },
-  { k: "lintas", ikon: "asean", mod: "/jr_lintas.js" }, { k: "simpan", ikon: "baterai", mod: "/jr_simpan.js" }, { k: "curtailment", ikon: "petir", mod: "/jr_curtailment.js" },
+  { k: "rencana", ikon: "kalender", mod: "/jr_rencana.js" }, { k: "antar-pulau", ikon: "sambung", mod: "/jr_antarpulau.js", lama: { lintas: "/jr_lintas.js" } },
+  { k: "simpan", ikon: "baterai", mod: "/jr_simpan.js", lama: { curtailment: "/jr_curtailment.js" } },
   { k: "keandalan", ikon: "jam", mod: "/jr_keandalan.js" }, { k: "dana", ikon: "kartu", mod: "/jr_dana.js" }, { k: "pemain", ikon: "gedung", mod: "/jr_pemain.js" },
 ];
 const siap = new Set(), qsTab = {}, modul = {};
 let kini = "", subKini = "";
+const awalMinta = new URLSearchParams(location.search).get("tab");
 const $ = (id) => document.getElementById(id);
 
 function kepala() {
@@ -38,7 +39,8 @@ function kepala() {
 
 /** ?tab= -> {tab, sub}. Nama tab lama dipetakan ke Rencana dan kebijakan. */
 function awal() {
-  const k = urlGet("tab"), sub = urlGet("sub");
+  const asli = (k) => [...TAB, ...SUB].find((x) => x.lama?.[k])?.k ?? k; // tab lama yang digabung
+  const k = asli(urlGet("tab")), sub = asli(urlGet("sub"));
   if (SUB.some((x) => x.k === k)) return { tab: "kebijakan", sub: k };
   return { tab: TAB.some((x) => x.k === k) ? k : TAB[0].k, sub: SUB.some((x) => x.k === sub) ? sub : SUB[0].k };
 }
@@ -66,7 +68,15 @@ function muat(d, panel, saatSiap) {
   siap.add(d.k);
   panel.innerHTML = hantuHtml(3);
   nanti(async () => {
-    try { const m = await import(d.mod); modul[d.k] = m; panel.replaceChildren(); await m.mulai(panel); }
+    try { const m = await import(d.mod); modul[d.k] = m; panel.replaceChildren();
+      await m.mulai(panel);
+      const minta = new URLSearchParams(location.search);
+      for (const [k, f] of Object.entries(d.lama || {})) { // bagian pendamping: dilipat, dimuat saat dibuka
+        const l = document.createElement("details"); l.className = "jm-md-lipat"; l.open = [minta.get("tab"), minta.get("sub"), awalMinta].includes(k);
+        l.innerHTML = `<summary><h2>${esc(t("jr.tab." + k))}</h2>${ikon("panah-kanan", 18)}</summary><div class="jm-md-panel"></div>`;
+        const isi = async () => { if (l.open && !l.dataset.siap) { l.dataset.siap = "1"; await (await import(f)).mulai(l.lastElementChild); } };
+        l.addEventListener("toggle", () => nanti(isi)); panel.append(l); await isi();
+      } }
     catch (e) { console.error(e); panel.innerHTML = galatHtml("layanan"); siap.delete(d.k); }
     saatSiap?.();
   });

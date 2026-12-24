@@ -1,6 +1,8 @@
 #!/usr/bin/env node
 // Naskah topik Pembiayaan hijau -> public/data/topik/pembiayaan_hijau.json (TOPIK-SKEMA.md). Pakai: node scripts/pipa/topik_pembiayaan_hijau.mjs [--selftest]
 // Tabel dari berkas repo (keuangan_hijau, obligasi_hijau, regulasi); teks dari sumber publik yang dibaca 8 Nov 2026.
+import { bersih } from './topik_bersih.mjs';
+import { ASAL } from '../mesin/asal.mjs';
 import { dalam } from './topik_pembiayaan_hijau_dalam.mjs';
 import { T, hp, S, ED, baca, regS, nf, nfe, SPUBFIN, teks, faq, glos, rumus, langkah, tabel, grafik, linimasa, kol, L, kunci, kas, rakit, selftest as st, jalankan, tabelRegulasi, kolRegulasi, validasi as val } from './topik_enam_lib.mjs';
 
@@ -10,7 +12,7 @@ if (!sukuk['Renewable Energy'] || !sukuk['Energy Efficiency']) throw new Error('
 export const SUMBER = {
   ekon: S('Pencapaian Proyek JETP 2026 (komitmen USD 21,8 miliar, Feb 2026)', 'Kemenko Perekonomian', 'https://www.ekon.go.id/publikasi/detail/6800/pencapaian-proyek-jetp-2026-perkuat-arah-transisi-energi-dan-ketahanan-energi-nasional', '2026-12-25', 2026, 'resmi'),
   ed: ED, pubfin: SPUBFIN, p110: regS('perpres-110-2025'), p112: regS('perpres-112-2022'), ken: regS('pp-40-2025'), paris: regS('uu-16-2016'),
-  pendanaan: S('Tab Pendanaan METI: skema dan pendana (public/data/keuangan_hijau.json, skema dan pemberi; ringkasan kata pihak masing-masing, bukan angka terverifikasi)', 'Platform Jaringan METI', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 2026, 'editorial'),
+  pendanaan: S('Tab Pendanaan METI: skema dan pendana (public/data/keuangan_hijau.json, skema dan pemberi; ringkasan kata pihak masing-masing, bukan angka terverifikasi)', 'Platform Jaringan METI', `${ASAL}/direktori`, '2026-11-08', 2026, 'editorial'),
   ember: S('Our World in Data energy-data (Ember Yearly Electricity), baris ASEAN (public/data/keuangan_hijau.json, tetangga)', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', '2026-11-08', 2026, 'via-pihak-ketiga', 'CC BY 4.0'),
   djppr: S('Green Sukuk Allocation and Impact Report 2025 (alokasi per sektor, public/data/keuangan_hijau.json) dan agregat DJPPR (public/data/obligasi_hijau.json)', 'DJPPR, Kementerian Keuangan', 'https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8', '2026-11-08', 2025, 'resmi'),
   jetp_portal: S('JETP Indonesia Portfolio Dashboard (public/data/keuangan_hijau.json, jetp)', 'Sekretariat JETP Indonesia', 'https://jetp-id.org/portfolio-sub/index', '2026-11-08', 2026, 'resmi'),
@@ -52,7 +54,7 @@ function susunAsal() {
     ['Apa itu blended finance?', 'What is blended finance?', 'Campuran dana publik atau filantropi dengan dana swasta untuk menurunkan risiko; contohnya SDG Indonesia One.', 'A mix of public or philanthropic funds with private capital to lower risk; SDG Indonesia One is an example.'],
     ['Apa itu SDG Indonesia One?', 'What is SDG Indonesia One?', 'Platform pendanaan campuran sejak 2018, dikelola PT SMI di bawah Kemenkeu, dengan USD 3,29 miliar investasi terjamin dan 38 mitra (Katadata, 13 Jun 2025).', 'A blended funding platform since 2018 run by PT SMI under the Finance Ministry, with USD 3.29 billion secured and 38 partners (Katadata, 13 Jun 2025).'],
     ['Apakah TKBI wajib?', 'Is the TKBI mandatory?', 'Halaman OJK menyebutnya panduan dan tidak menyatakan siapa wajib memakai; kritik menilai masih ada celah greenwashing.', 'The OJK page calls it a guide and does not say who must use it; critics see remaining greenwashing gaps.'],
-    ['Berapa dana JETP?', 'How much is JETP money?', 'Komitmen USD 21,8 miliar, USD 3,1 miliar disetujui, dan hanya 2,6 persen hibah (Kemenko Perekonomian; IEEFA). Rincian ada di topik Transisi berkeadilan.', 'Pledges of USD 21.8 billion, USD 3.1 billion approved and only 2.6 percent grants (Coordinating Economic Ministry; IEEFA). Details are in the Just transition topic.'],
+    ['Berapa dana JETP?', 'How much is JETP money?', 'Komitmen USD 21,8 miliar, USD 3,1 miliar disetujui per Februari 2026, dan hanya 2,6 persen hibah (Kemenko Perekonomian; IEEFA). Rincian ada di topik Transisi berkeadilan.', 'Pledges of USD 21.8 billion, USD 3.1 billion approved as of February 2026 and only 2.6 percent grants (Coordinating Economic Ministry; IEEFA). Details are in the Just transition topic.'],
   ]);
   bab['3'] = glos(['ed', 'tkbi', 'gs_bi'], [
     ['Green bond / obligasi hijau', 'Green bond', 'Surat utang yang dananya dipakai khusus untuk proyek hijau.', 'A debt security whose proceeds go to green projects.'],
@@ -88,7 +90,7 @@ function susunAsal() {
     [['Energi terbarukan', 'Renewables'], true, yrs.map((y) => [String(y), Math.round(thn[y].ebt)])],
     [['Fosil', 'Fossil'], false, yrs.map((y) => [String(y), Math.round(thn[y].fosil)])],
   ], [`Basis IRENA dan OECD; tahun tanpa data ditulis nol. Jumlah kumulatif 2000 sampai 2024: terbarukan sekitar ${fm(ebtT)} juta USD, fosil sekitar ${fm(fosT)} juta USD (EST, jumlah tahunan dari berkas repo).`, `IRENA and OECD base; years without data are shown as zero. Cumulative 2000 to 2024: renewables about USD ${ebtT.toLocaleString('en-US')} million, fossil about USD ${fosT.toLocaleString('en-US')} million (EST, annual sums from the repo file).`]);
-  bab['8'] = tabel(['ember'], 10, [kol('negara', 'Negara', 'Country'), kol('ebt', 'EBT dalam listrik (persen)', 'Renewables in electricity (percent)', { num: true, d: 1 }), kol('fosil', 'Fosil (persen)', 'Fossil (percent)', { num: true, d: 1 }), kol('int', 'Intensitas (gCO2 per kWh)', 'Intensity (gCO2 per kWh)', { num: true, d: 0 }), kol('tahun', 'Tahun', 'Year')],
+  bab['8'] = tabel(['ember'], 10, [kol('negara', 'Negara', 'Country'), kol('ebt', 'Energi terbarukan dalam listrik (persen)', 'Renewables in electricity (percent)', { num: true, d: 1 }), kol('fosil', 'Fosil (persen)', 'Fossil (percent)', { num: true, d: 1 }), kol('int', 'Intensitas (gCO2 per kWh)', 'Intensity (gCO2 per kWh)', { num: true, d: 0 }), kol('tahun', 'Tahun', 'Year')],
     kh.tetangga.map((t) => ({ negara: t.nama, ebt: t.ebt_persen, fosil: t.fosil_persen, int: t.intensitas_gco2_kwh, tahun: String(t.tahun) })),
     ['Perbandingan kawasan sebagai konteks kebutuhan pembiayaan; peta sebaran pembiayaan per provinsi tidak ditemukan di sumber.', 'A regional comparison as context for financing needs; a per-province map of financing was not found in the sources.']);
   bab['9'] = tabel(['tkbi', 'sio', 'arkora', 'gs_bi', 'smi'], 8, [kol('nama', 'Pelaku', 'Actor'), kol('peran', 'Peran', 'Role'), kol('rujuk', 'Dasar', 'Basis')], [
@@ -269,14 +271,14 @@ function susunAsal() {
     ],
     penting: [
       ['Green sukuk Indonesia mencapai USD 7,7 miliar global dan Rp108,9 triliun domestik, tetapi hanya 3,59 persen alokasi 2025 ke energi terbarukan.', 'Indonesian green sukuk reached USD 7.7 billion global and IDR 108.9 trillion domestic, but only 3.59 percent of 2025 allocations went to renewable energy.'],
-      ['Komitmen jauh lebih besar daripada uang tersalur: SDG Indonesia One baru merealisasikan sekitar 12 persen dan JETP USD 3,1 miliar dari USD 21,8 miliar disetujui.', 'Commitments far exceed money disbursed: SDG Indonesia One has realised about 12 percent and JETP USD 3.1 billion of USD 21.8 billion is approved.'],
+      ['Komitmen jauh lebih besar daripada uang tersalur: SDG Indonesia One baru merealisasikan sekitar 12 persen dan JETP USD 3,1 miliar dari USD 21,8 miliar disetujui per Februari 2026.', 'Commitments far exceed money disbursed: SDG Indonesia One has realised about 12 percent and JETP USD 3.1 billion of USD 21.8 billion was approved as of February 2026.'],
       ['TKBI memberi bahasa klasifikasi (hijau, transisi, tidak memenuhi) tetapi dikritik masih memiliki celah greenwashing.', 'The TKBI gives a classification language (green, transition, does not meet) but is criticised for remaining greenwashing gaps.'],
     ],
     posisi: [`Pangsa terbarukan listrik Indonesia ${nf(kh.tetangga.find((t) => t.iso3 === 'IDN').ebt_persen, 1).replace('.', ',')} persen (2024) jauh di bawah Vietnam ${nf(kh.tetangga.find((t) => t.iso3 === 'VNM').ebt_persen, 1)} persen (2025), sehingga kebutuhan pembiayaan hijau Indonesia masih besar.`, `Indonesia's renewable electricity share of ${nfe(kh.tetangga.find((t) => t.iso3 === 'IDN').ebt_persen, 1)} percent (2024) is far below Vietnam's ${nfe(kh.tetangga.find((t) => t.iso3 === 'VNM').ebt_persen, 1)} percent (2025), so green financing needs remain large.`],
     sumber: SUMBER, bab });
 }
 
-export function susun() { return dalam(susunAsal()); }
+export function susun() { return bersih(dalam(susunAsal())); }
 export const validasi = val;
 export const selftest = () => st(susun);
 jalankan(import.meta.url, 'pembiayaan_hijau', susun);

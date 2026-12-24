@@ -275,7 +275,7 @@ async function bangun() {
     const s = skor(komp), rk = risikoPer.get(r.id);
     return {
       id: r.id, nama: r.nama, jenis, mw: r.mw, status: r.status, prov: r.prov || kode2nama[pk] || null, prov_kode: pk, lat: q(r.lat), lng: q(r.lng), presisi: r.presisi,
-      pemilik: r.pemilik && r.pemilik.nama ? { nama: r.pemilik.nama, org_id: r.pemilik.org_id || null, logo: r.pemilik.logo || null } : null,
+      pemilik: r.pemilik && r.pemilik.nama ? { nama: r.pemilik.nama, org_id: r.pemilik.org_id || null, logo: r.pemilik.logo || null } : null, ...(r.pemilik_jenis && { pemilik_jenis: r.pemilik_jenis }),
       profil: /^pj_/.test(r.id), das: das ? 'd' + das.pfaf : null,
       waduk: wd ? { nama: wd.n, fungsi: wd.f, tampungan_juta_m3: wd.tj ?? null } : null,
       skor: s.skor, kelas: s.kelas, dikeluarkan: s.dikeluarkan,

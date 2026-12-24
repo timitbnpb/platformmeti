@@ -9,13 +9,14 @@
 //   angka/outlook.jsonl        angka kunci IESR IETO 2026 (deck presentasi) dengan nomor halaman
 //   tambahan_gagal.jsonl       sumber yang tidak bisa/ tidak boleh diambil, beserta alasan
 // Aturan: UA jujur, jeda >= 2 dtk, robots dicek, 403/429 berhenti, tanpa login/formulir/CAPTCHA. Nilai tanpa sumber TIDAK diisi.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const GAP_MS = 2200;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DP = path.join(ROOT, 'data-panen');
@@ -75,7 +76,7 @@ export const ANGKA_IETO = [
   { halaman: 6, kunci: /from 13\.1% to 11\.5%/, indikator: 'porsi_ebt_pembangkitan_on_grid', nilai: '13,1 (2020) ke 11,5 (2024)', satuan: 'persen', teks: 'Porsi EBT dalam bauran pembangkitan on-grid turun dari 13,1% (2020) ke 11,5% (2024), meleset dari target RUPTL 2021-2030.' },
   { halaman: 9, kunci: /316\.1 MtCO/, indikator: 'mitigasi_emisi_industri_2025_2050', nilai: 316.1, satuan: 'MtCO2e', teks: 'Peta Jalan Dekarbonisasi Industri Kemenperin: total emisi yang dimitigasi di sembilan sektor prioritas 2025-2050 sebesar 316,1 MtCO2e.' },
   { halaman: 9, kunci: /USD 260 billion/, indikator: 'kebutuhan_investasi_dekarbonisasi_industri_2025_2050', nilai: 260, satuan: 'miliar USD', teks: 'Kebutuhan investasi dekarbonisasi industri 2025-2050 diperkirakan sekitar USD 260 miliar.' },
-  { halaman: 18, kunci: /USD\s*21\.4\s*B[\s\S]*JETP|JETP[\s\S]*USD\s*21\.4\s*B/, indikator: 'komitmen_internasional_jetp', nilai: 21.4, satuan: 'miliar USD', teks: 'Komitmen dukungan internasional JETP USD 21,4 miliar (angka batang pembanding; realisasi per tahun di grafik tidak diambil karena label tidak terbaca dari teks).' },
+  { halaman: 18, kunci: /USD\s*21\.4\s*B[\s\S]*JETP|JETP[\s\S]*USD\s*21\.4\s*B/, indikator: 'komitmen_internasional_jetp', nilai: 21.4, satuan: 'miliar USD', teks: 'Komitmen dukungan internasional JETP USD 21,4 miliar menurut laporan IETO 2026; komitmen terkini USD 21,8 miliar (Februari 2026). Realisasi per tahun tidak diambil dari grafik laporan.' },
 ];
 export function angkaOutlook(halamanTeks, sumberUrl) {
   const out = [];

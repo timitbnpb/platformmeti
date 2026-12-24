@@ -9,19 +9,21 @@ import { periksaHtml, pasangPeriksa } from "/inti/daftar_periksa.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 
 const BUKU = [["rumah-tangga", "beranda"], ["usaha", "industri"], ["investor", "transaksi"], ["kebijakan", "palu"], ["talenta", "akademi"], ["teknisi", "tek-listrik"], ["desa", "desa"], ["pemasok", "rantai"]];
-const STATUS = ["sesuai", "dikoreksi", "saran", "belum"], PIL = { sesuai: "ok", dikoreksi: "info", saran: "", belum: "warn" }, isi = document.getElementById("isi"), SIMPAN = new Map();
+const STATUS = ["sesuai", "saran", "belum"], PIL = { saran: "", belum: "warn" }, isi = document.getElementById("isi"), SIMPAN = new Map();
 const PER = 20, KOSONG = () => ({ q: "", tema: "", st: "", hal: 1, tab: "poin" });
 let kini = BUKU[0][0], S = KOSONG();
 const L = (o) => (typeof o === "string" ? o : o?.[bahasa()] || o?.id || "");
 const aman = (u) => (/^(https:\/\/|\/(?!\/))/.test(u || "") ? u : "");
-const muat = (k) => { if (!SIMPAN.has(k)) SIMPAN.set(k, fetch(`/data/pengetahuan/${k}.json`).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).catch((e) => { SIMPAN.delete(k); throw e; })); return SIMPAN.get(k); };
+/* "dikoreksi" adalah jejak kerja redaksi: teksnya sudah sesuai sumber, jadi tampil sebagai "sesuai" tanpa catatan */
+const baku = (d) => { for (const b of d.butir ?? []) if (b.periksa === "dikoreksi") { b.periksa = "sesuai"; b.catatan = null; } return d; };
+const muat = (k) => { if (!SIMPAN.has(k)) SIMPAN.set(k, fetch(`/data/pengetahuan/${k}.json`).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).then(baku).catch((e) => { SIMPAN.delete(k); throw e; })); return SIMPAN.get(k); };
 const figur = (k) => muat("figur/" + k).catch(() => ({ analisis: [], poin: {}, diagram: [] })); // figur pelengkap: gagal dimuat tidak menghalangi poin
 const TAB = ["grafik", "periksa"]; // tab selain poin, sekaligus akhiran hash
 const FIG = {}; // buku -> peta poin ke analisis, untuk tanda di daftar
 const pasangKartu = (el) => import("/inti/analisis_kartu.js").then((m) => m.kartuAnalisis(el.dataset.an, el, { ringkas: true }));
 const PANTAU = new IntersectionObserver((a) => { for (const x of a) if (x.isIntersecting) { PANTAU.unobserve(x.target); pasangKartu(x.target); } }, { rootMargin: "500px 0px" });
 const sumberHtml = (s) => `<li><a href="${esc(aman(s.url))}" target="_blank" rel="noopener noreferrer">${esc(s.nama)}</a>, ${esc(s.tanggal.length === 10 ? tanggal(s.tanggal) : s.tanggal)}</li>`;
-const poinHtml = (b, k) => `<details class="pg-poin" id="${esc(k)}-${esc(b.k)}"><summary><span class="pg-n">${angka(b.n)}</span><span class="pg-j">${esc(L(b.judul))}${FIG[k]?.[b.k] ? `<span class="pg-adagr" title="${esc(t("pgt.ada_grafik"))}">${ikon("grafik", 16)}<span class="sr">${esc(t("pgt.ada_grafik"))}</span></span>` : ""}</span><span class="jm-pil ${PIL[b.periksa] ? "jm-pil-" + esc(PIL[b.periksa]) : ""}">${esc(t("pgt.st." + b.periksa))}</span></summary>
+const poinHtml = (b, k) => `<details class="pg-poin" id="${esc(k)}-${esc(b.k)}"><summary><span class="pg-n">${angka(b.n)}</span><span class="pg-j">${esc(L(b.judul))}${FIG[k]?.[b.k] ? `<span class="pg-adagr" title="${esc(t("pgt.ada_grafik"))}">${ikon("grafik", 16)}<span class="sr">${esc(t("pgt.ada_grafik"))}</span></span>` : ""}</span>${b.periksa in PIL ? `<span class="jm-pil ${PIL[b.periksa] ? "jm-pil-" + esc(PIL[b.periksa]) : ""}">${esc(t("pgt.st." + b.periksa))}</span>` : ""}</summary>
   <div class="pg-badan"><p>${esc(L(b.isi))}</p>${FIG[k]?.[b.k] ? `<div class="pg-gr" data-an="${esc(FIG[k][b.k])}"></div>` : ""}${b.catatan && L(b.catatan) ? `<p class="pg-catatan"><b>${esc(t("pgt.cat." + b.periksa))}</b> ${esc(L(b.catatan))}</p>` : ""}
   ${b.sumber.length ? `<div><h4>${esc(t("jm.sumber"))}</h4><ul class="pg-sumber">${b.sumber.map((s) => sumberHtml(s)).join("")}</ul></div>` : ""}
   <p class="kb-lanjut">${b.tautan.map((x) => `<a class="jm-tbl jm-tbl-kecil" href="${esc(aman(x.href))}"><span>${esc(L(x.label))}</span></a>`).join("")}<button type="button" class="jm-tbl jm-tbl-kecil" data-salin="${esc(k)}-${esc(b.k)}">${ikon("bagikan", 16)}<span>${esc(t("pgt.salin"))}</span></button></p></div></details>`;

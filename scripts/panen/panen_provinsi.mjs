@@ -8,6 +8,7 @@
 // Sumber:
 //   web   id.wikipedia.org (kotak info: ibu kota, luas, penduduk, kab/kota; tabel PDRB 2025, bersumber BPS; cadangan sampai BPS terbaca otomatis)
 //   lokal Statistik Ketenagalistrikan 2024 (Tabel 9 desa berlistrik, Tabel 22 kapasitas per jenis) dan HEESI 2025 (Tabel 6.5.2 PLTP), teks di data-panen/wilayah/raw
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -16,7 +17,7 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const MENTAH = path.join(ROOT, 'data-panen/wilayah/raw');
 const KELUAR = path.join(ROOT, 'data-panen/wilayah/profil_provinsi.jsonl');
-const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const HARI = process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10);
 const WIKI = 'https://id.wikipedia.org/wiki/';
 const URL_STAT = 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf';
@@ -120,7 +121,7 @@ export function kapasitasJenis(baris) {
     const t = m[3].trim().split(/\s+/);
     if (t.length < 10 || !t.slice(0, 10).every((x) => /^(-|[\d.]+)$/.test(x))) continue;
     const mw = Object.fromEntries(JENIS.map((j, i) => [j, angkaId(t[i])]));
-    out[kunci(m[2])] = mw;
+    out[kunci(m[2])] = { ...mw, total: t.length > 10 ? angkaId(t[10]) : null };   // kolom Total tabelnya sendiri; jumlah jenis bisa berbeda karena pembulatan
   }
   return out;
 }
@@ -159,7 +160,7 @@ async function main() {
     const baris = {
       kode, nama: p.nama, diperbarui: HARI, identitas: id,
       listrik: {
-        kapasitas_jenis_mw: jenis ? { ...jenis, total: Object.values(jenis).reduce((s, v) => s + (v || 0), 0), tahun: 2024, sumber: 'Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM', halaman: 'Tabel 22 hlm 22 (kapasitas terpasang semua pemilik, dibulatkan MW)', url: URL_STAT, tanggal: HARI, tingkat_bukti: 'resmi' } : null,
+        kapasitas_jenis_mw: jenis ? { ...jenis, total: jenis.total ?? JENIS.reduce((s, j) => s + (jenis[j] || 0), 0), tahun: 2024, sumber: 'Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM', halaman: 'Tabel 22 hlm 22 (kapasitas terpasang semua pemilik, dibulatkan MW)', url: URL_STAT, tanggal: HARI, tingkat_bukti: 'resmi' } : null,
         desa_berlistrik: desa[k] ? { ...desa[k], tahun: 2024, sumber: 'Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM', halaman: 'Tabel 9 hlm 10', url: URL_STAT, tanggal: HARI, tingkat_bukti: 'resmi' } : null,
         pltp: (pltp[String(p.kode)] || []).length ? { daftar: pltp[String(p.kode)], sumber: 'HEESI 2025, Kementerian ESDM', halaman: 'Tabel 6.5.2', url: URL_HEESI, tanggal: HARI, tingkat_bukti: 'resmi' } : null,
       },

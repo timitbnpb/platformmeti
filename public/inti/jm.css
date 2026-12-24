@@ -107,9 +107,22 @@ th[aria-sort="descending"] .jm-urut::after{opacity:1;clip-path:polygon(0 0,100% 
 .jm-tab :is(button,a):hover{background:var(--surface);color:var(--ink)}
 .jm-tab :is(button[aria-selected="true"],a[aria-current="page"]){color:var(--accent);border-bottom-color:var(--accent)}
 .jm-tab :is(button,a):focus-visible{outline:2px solid var(--fokus);outline-offset:-2px}
+/* ---- remah roti tiap halaman (remahHtml di komponen.js) ---- */
+.jm-remah{width:100%;max-width:var(--maks);margin:0 auto;box-sizing:border-box;padding:14px var(--gut) 0}
+.jm-remah ol{display:flex;align-items:center;gap:6px;margin:0;padding:0;list-style:none;overflow-x:auto;scrollbar-width:none;white-space:nowrap;font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.jm-remah li{display:inline-flex;align-items:center;gap:6px;min-width:0}
+.jm-remah li:last-child{overflow:hidden}
+.jm-remah a{display:inline-flex;align-items:center;gap:6px;min-height:24px;color:var(--ink2);text-decoration:none}
+.jm-remah a:hover{color:var(--accent);text-decoration:underline}
+.jm-remah [aria-current]{overflow:hidden;text-overflow:ellipsis;color:var(--ink);font-weight:600}
+.jm-remah .jm-ik{flex:none}
+.jm-remah li>.jm-ik{opacity:.5}
+.jm-remah+*>.jm-kh:first-child,.jm-remah+.jm-halaman>:first-child{margin-top:0}
+.jm-remah+.jm-halaman{padding-top:12px}
+@media (max-width:767px){.jm-remah{padding-top:10px}}
 /* ---- subnav antarhalaman (Insight): kolom sama lebar, melebar penuh, menempel di bawah header ---- */
 .jm-subnav{position:sticky;top:var(--top);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
-.jm-subnav .jm-tab{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:0;max-width:var(--maks);margin-inline:auto;padding-inline:0;border-bottom:0;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
+.jm-subnav .jm-tab{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:0;margin-block:0;max-width:var(--maks);margin-inline:auto;padding-inline:0;border-bottom:0;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
 .jm-subnav .jm-tab a{justify-content:center;min-height:52px;padding:0 14px;gap:8px;margin-bottom:0;border-bottom:3px solid transparent;font:600 var(--t-body)/1 var(--font);white-space:nowrap;scroll-snap-align:center}
 .jm-subnav .jm-tab a .jm-ik{width:18px;height:18px}
 .jm-subnav .jm-tab a[aria-current="page"]{background:var(--soft-hijau);border-bottom-color:var(--accent);color:var(--accent)}
@@ -134,7 +147,7 @@ th[aria-sort="descending"] .jm-urut::after{opacity:1;clip-path:polygon(0 0,100% 
   .jm-tab{display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
   .jm-tab :is(button,a){justify-content:center}
 }
-/* KEPALA SEKSI "exhibit" (anatomi Posko Karhutla), dipakai SEMUA seksi data di semua halaman (pemilik 7 Nov 2026).
+/* KEPALA SEKSI "exhibit", dipakai SEMUA seksi data di semua halaman (pemilik 7 Nov 2026).
    <section class="jm-ex"> > header.jm-ex-hd (span.jm-ex-ey topik, h2/h3.jm-ex-j judul satu kalimat dengan <span class="jm-hl">angka</span>,
    p.jm-ex-sub nama metrik + pil EST, div.jm-ex-aksi kanan atas: kontrol + sumberHtml) > div.jm-ex-bd isi > footer.jm-ex-ft catatan.
    Helper: exHtml() di inti/komponen.js. */
@@ -471,7 +484,7 @@ main>:is(section,div,article)+:is(section,div,article){margin-top:max(24px,var(-
 .pc-cek{flex:none;opacity:0;color:var(--accent)}
 .pc-opsi[aria-selected="true"] .pc-cek{opacity:1}
 /* Tombol bagikan bersama (komponen.js bagikanHtml): ikon polos, tanpa garis luar; fokus keyboard tetap terlihat. */
-.jm-bagi{display:inline-flex;align-items:center;gap:2px}
+.jm-bagi{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px}
 .jm-bagi-b{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;border:0;background:none;color:var(--ink2);cursor:pointer;border-radius:var(--r-sm);transition:color .15s,transform .15s}
 .jm-bagi-b:hover{color:var(--accent)}
 .jm-bagi-b:active{transform:scale(.94)}
@@ -866,4 +879,19 @@ html body .jm-kh-ubin:not(.pf-kepala-sisi *,.rm *,.jm-kh-tab *,.jm-tp-ubin)>.jm-
   .jm-tabel th{white-space:normal;padding:6px}
   .jm-tabel td{padding:6px;white-space:normal!important;overflow-wrap:anywhere}
   .jm-tabel thead{display:table-row-group} /* Chrome tidak mengulang teks tombol urut di halaman lanjutan: kepala berulang jadi bilah kosong */
+}
+/* deret aksi profil: ikon saja, nama aksi ada di title dan pembaca layar (selera pemilik: aksi berupa ikon) */
+.jm-ikon-saja{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+.jm-ikon-saja>:is(button,a):not([hidden]){display:inline-grid;place-items:center;flex:0 0 auto;width:44px;min-width:0;min-height:44px;height:44px;padding:0;border:0;border-radius:50%;background:none;box-shadow:none;color:var(--ink2);font-size:0;gap:0;grid-template-rows:44px;align-content:start;overflow:hidden;position:relative}
+.jm-ikon-saja>:is(button,a):hover{background:var(--soft-hijau);color:var(--accent)}
+.jm-ikon-saja>:is(button,a):focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.jm-ikon-saja>[aria-pressed="true"]{color:var(--accent);background:var(--soft-hijau)}
+.jm-ikon-saja>*>.jm-ik{width:20px;height:20px}
+.jm-ikon-saja>*>span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* .jm-tab-tegak: lebih dari enam bagian = daftar tegak di kiri (mulai 900px); di bawah itu tetap tab biasa */
+@media (min-width:900px){
+  :has(>.jm-tab-tegak){display:grid;grid-template-columns:230px minmax(0,1fr);gap:20px;align-items:start}
+  .jm-tab-tegak{position:sticky;top:calc(var(--top) + 16px);display:grid;gap:2px;padding:8px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);grid-row:1/span 9}
+  .jm-tab-tegak.jm-tab>button{justify-content:flex-start;width:100%;margin:0;border-radius:var(--r-sm);border-bottom:0;border-left:3px solid transparent}
+  .jm-tab-tegak.jm-tab>button[aria-selected=true]{background:var(--soft-hijau);border-left-color:var(--accent)}
 }

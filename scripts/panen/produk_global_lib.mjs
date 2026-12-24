@@ -1,12 +1,13 @@
 // public/data/global/produk.json (offline). Spesifikasi ditranskripsi dari lembar data / halaman produk resmi (URL di SUMBER)
 // atau media bila resmi tak terbaca. Sel kosong = BELUM terverifikasi, bukan nol. Datasheet PDF tidak disimpan di repo, hanya tautan.
 // org_id merujuk public/data/global/pemasok_surya.json; tkdn merujuk public/data/tkdn_produk.json; harga merujuk benchmark_harga.json.
+import { ASAL } from '../mesin/asal.mjs';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 export const TANGGAL = '2026-11-08';
-export const UA = 'METI-Network-research/0.1 (+https://platformmeti.timitbnpb.workers.dev)';
+export const UA = `METI-Network-research/0.1 (+${ASAL})`;
 const S = (id, judul, penerbit, tahun, url, tingkat_bukti, lisensi = 'Halaman/lembar data publik, fakta dikutip dengan atribusi') => ({ id, judul, penerbit, tahun, url, lisensi, tingkat_bukti });
 export const SUMBER = [
   S('s-trina-n3', 'Trina Solar, Datasheet Vertex N Gen3 TSM-NEG21C.20Q 740-760W (versi TSM_EN_2026_PA5_E1)', 'Trina Solar', 2026, 'https://www-cdn.trinasolar.com/wwwstorage/sites/3/DT-M-0133-G-EN-A-Datasheet_Vertex-N-Gen3_NEG21C.20Q_2026_PA5_E1.pdf', 'resmi'),
@@ -30,12 +31,12 @@ export const SUMBER = [
   S('s-tkdn', 'Kemenperin, Sertifikat TKDN (potret tkdn_produk.json)', 'Kemenperin', 2026, 'https://tkdn.kemenperin.go.id/', 'resmi'),
 ];
 export const CELAH = [
-  'Sel kosong (null) berarti belum terbaca dari sumber resmi pada panen ini, bukan nol. Contoh: garansi produk Jinko dan JA, koef. suhu JA dan Canadian Solar, dimensi/bobot Jinko dan Canadian Solar.',
+  'Sel kosong (null) berarti belum terbaca dari sumber resmi, bukan nol. Contoh: garansi produk Jinko dan JA, koef. suhu JA dan Canadian Solar, dimensi/bobot Jinko dan Canadian Solar.',
   'Sertifikat IEC 61215/61730, UL, dan SNI per seri belum dibaca (halaman produk tak memuat; sertifikat ada di dokumen terpisah). Daftar dibiarkan kosong, jangan dianggap tidak bersertifikat.',
-  'PVEL 2026: ringkasan eksekutif resmi memuat 44 nama pabrikan (resmi menyebut 43 Top Performer); tanda uji per pabrikan berupa grafis dan tidak terbaca dari teks, dan nomor model Top Performer ada di scorecard.pvel.com/top-performers (alat cari, tidak diunduh). Jadi flag pvel_2026_tercantum = pabrikan ada di daftar, bukan seri ini terbukti Top Performer.',
+  'PVEL 2026: ringkasan eksekutif resmi memuat 44 nama pabrikan (resmi menyebut 43 Top Performer); tanda uji per pabrikan berupa grafis dan tidak terbaca dari teks, dan nomor model Top Performer ada di scorecard.pvel.com/top-performers (alat cari). Jadi tanda PVEL 2026 berarti pabrikan ada di daftar, bukan seri ini terbukti Top Performer.',
   'Cakupan katalog masih di bawah sasaran: 22 modul (sasaran 30), 6 inverter (sasaran 15), 4 BESS (10), 1 turbin (8). Modul Tier 1 baru 5 seri, sisanya baris lokal ber-TKDN (hanya TKDN). Tidak ada GoodWe, Growatt, SolarEdge: halaman/datasheet resmi tidak terbaca (404, atau bobot ambigu) dan angka tidak ditebak.',
-  'TKDN produk global umumnya tidak ada: sertifikat TKDN dimiliki pabrikan/perakit lokal. Yang tercatat hanya produk lokal PT Rec Solar Energy Indonesia (NE Solar). Seri impor memakai tkdn_rujukan kosong.',
-  'Harga: katalog hanya merujuk id di benchmark_harga.json (harga kelas produk, bukan harga tiap seri). Harga per seri tidak terbuka.',
+  'TKDN produk global umumnya tidak ada: sertifikat TKDN dimiliki pabrikan/perakit lokal. Yang tercatat hanya produk lokal PT Rec Solar Energy Indonesia (NE Solar). Seri impor tanpa rujukan TKDN.',
+  'Harga: katalog hanya merujuk tabel harga tolok (harga kelas produk, bukan harga tiap seri). Harga per seri tidak terbuka.',
   'Kapasitas BESS per kontainer/unit dari media; garansi dan degradasi BESS belum ditemukan di sumber yang dibaca.',
   'Nilai pada rentang daya (min-maks) adalah rentang kelas daya dalam satu datasheet; efisiensi maks adalah efisiensi modul tertinggi dalam rentang itu.',
 ];
