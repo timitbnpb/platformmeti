@@ -87,9 +87,9 @@ let mentah = null;
 async function muat() {
   akar.innerHTML = hantuHtml(4);
   try {
-    const [c, d, u] = await Promise.all([api("/api/baru").catch((e) => { if (e.kode === "fitur_belum_aktif") return { baris: [] }; throw e; }), fetch("/data/apa_baru_data.json").then((r) => (r.ok ? r.json() : { butir: [] })).catch(() => ({ butir: [] })), fetch("/data/perubahan_data.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
+    const [r, c, d, u] = await Promise.all([fetch("/data/rilis_platform.json").then((x) => (x.ok ? x.json() : { baris: [] })).catch(() => ({ baris: [] })), api("/api/baru").catch((e) => { if (e.kode === "fitur_belum_aktif") return { baris: [] }; throw e; }), fetch("/data/apa_baru_data.json").then((r) => (r.ok ? r.json() : { butir: [] })).catch(() => ({ butir: [] })), fetch("/data/perubahan_data.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
     U.d = u;
-    mentah = [c.baris || [], d.butir || []]; S.galat = null;
+    mentah = [[...(c.baris || []), ...r.baris.map((x) => ({ ...x, terbit_pada: Date.parse(x.tanggal + "T00:00:00+07:00") / 1000 }))], d.butir || []]; S.galat = null;
     S.butir = satukan(...mentah);
   } catch (e) { S.galat = e.kode || "umum"; }
   nanti(rangka);

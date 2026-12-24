@@ -21,14 +21,20 @@ const tempat = TEMPAT.map(([t, a]) => ({ n: norm(t), k: pusat.adm2.find((k) => k
 // Alias provinsi yang lazim di judul.
 const ALIAS_PROV = [['jakarta', 'DKI Jakarta'], ['yogyakarta', 'DI Yogyakarta'], ['jogja', 'DI Yogyakarta'], ['diy', 'DI Yogyakarta'], ['babel', 'Kepulauan Bangka Belitung'], ['bangka belitung', 'Kepulauan Bangka Belitung'], ['kepri', 'Kepulauan Riau']];
 
+// Nama yang kebetulan sama dengan kabupaten: PLTA Batang Toru (Tapanuli Selatan) dan komoditas batu bara; "Kabupaten Batu Bara" tetap terbaca.
+const BUKAN_TEMPAT = /((?:kab|kabupaten) )?\b(?:batang toru|batu bara)\b/g;
+const kabPanjang = [...kab].sort((a, b) => b.n.length - a.n.length), provPanjang = [...prov].sort((a, b) => b.n.length - a.n.length);
+
 /** Wilayah yang disebut di satu teks (kabupaten dahulu, lalu provinsi yang belum terwakili). */
 export function wilayahDari(teks) {
-  const n = norm(teks), hasil = new Map();
-  for (const k of kab) if (n.includes(k.n) && (k.kuat || k.awalan.test(n))) hasil.set(k.provinsi + '|' + k.asli, { prov: k.provinsi, kab: k.asli, lat: k.lat, lng: k.lng });
+  // Frasa yang sudah terpakai dikeluarkan dari teks, terpanjang dulu: "Bangka Barat" bukan juga "Bangka", "Papua Barat" bukan juga "Papua".
+  let n = norm(teks).replace(BUKAN_TEMPAT, (m, awal) => (awal ? m : ' ')); const hasil = new Map(), pakai = (f) => { n = n.replaceAll(f, ' | '); };
+  for (const [a, nama] of ALIAS_PROV) if (a.includes(' ') && n.includes(' ' + a + ' ')) { const p = provByNama.get(nama); if (p) { hasil.set(nama, { prov: nama, lat: p.lat, lng: p.lng }); pakai(' ' + a + ' '); } }
+  for (const k of kabPanjang) if (n.includes(k.n) && (k.kuat || k.awalan.test(n)) && (pakai(k.n), true)) hasil.set(k.provinsi + '|' + k.asli, { prov: k.provinsi, kab: k.asli, lat: k.lat, lng: k.lng });
   for (const t of tempat) if (n.includes(t.n)) hasil.set(t.k.provinsi + '|' + t.k.asli, { prov: t.k.provinsi, kab: t.k.asli, lat: t.k.lat, lng: t.k.lng });
   const ada = () => new Set([...hasil.values()].map((x) => x.prov));
   for (const [a, nama] of ALIAS_PROV) { const p = provByNama.get(nama); if (p && n.includes(' ' + a + ' ') && !ada().has(nama)) hasil.set(nama, { prov: nama, lat: p.lat, lng: p.lng }); }
-  for (const p of prov) if (n.includes(p.n) && !ada().has(p.nama)) hasil.set(p.nama, { prov: p.nama, lat: p.lat, lng: p.lng });
+  for (const p of provPanjang) if (n.includes(p.n) && (pakai(p.n), true) && !ada().has(p.nama)) hasil.set(p.nama, { prov: p.nama, lat: p.lat, lng: p.lng });
   for (const [s, nama] of Object.entries(SINGKAT)) { const p = provByNama.get(nama); if (p && n.includes(' ' + s + ' ') && !ada().has(nama)) hasil.set(nama, { prov: nama, lat: p.lat, lng: p.lng }); }
   return [...hasil.values()];
 }

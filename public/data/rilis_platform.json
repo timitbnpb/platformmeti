@@ -1,0 +1,97 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-24",
+ "tingkat_bukti": "internal",
+ "baris": [
+  {
+   "id": "alat",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "24 alat hitung energi terbarukan",
+   "judul_en": "24 renewable energy calculators",
+   "isi": "PLTS atap rumah, LCOE, batas harga Perpres 112/2022, kredit karbon, DSCR, dan lainnya. Tiap asumsi terlihat, bersumber, dan bisa diubah.",
+   "isi_en": "Rooftop solar, LCOE, the Regulation 112/2022 price ceiling, carbon credits, DSCR and more. Every assumption is visible, sourced and editable.",
+   "tautan": "/alat"
+  },
+  {
+   "id": "lima",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "Lima analisis besar",
+   "judul_en": "Five in-depth analyses",
+   "isi": "Proyeksi bauran, kelayakan proyek, risiko macet, kesiapan provinsi, dan dampak aturan. Yang belum teruji berlabel hipotesis.",
+   "isi_en": "Energy mix projection, project feasibility, stall risk, provincial readiness and the effect of regulations. Untested results are labelled as hypotheses.",
+   "tautan": "/analisis-lima"
+  },
+  {
+   "id": "ruang",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "120 analisis di Ruang analisis",
+   "judul_en": "120 analyses in the analysis room",
+   "isi": "Delapan kelompok: teknologi, wilayah, proyek, kebijakan, pelaku, data, kabar, dan METI. Pilih beberapa untuk papan pribadi Anda.",
+   "isi_en": "Eight groups: technology, regions, projects, policy, players, data, news and METI. Pick some for your own board.",
+   "tautan": "/ruang-analisis"
+  },
+  {
+   "id": "beranda",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "Beranda baru",
+   "judul_en": "New home page",
+   "isi": "Kondisi nasional, yang berubah minggu ini, dan peluang proyek dalam satu halaman.",
+   "isi_en": "National status, this week's changes and project opportunities on one page.",
+   "tautan": "/"
+  },
+  {
+   "id": "tanya",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "Tanya data tentang halaman yang sedang dibuka",
+   "judul_en": "Ask about the page you are viewing",
+   "isi": "Angka dihitung dari data METI, bukan ditulis model. Tiap jawaban membawa rujukan.",
+   "isi_en": "Figures are calculated from METI data, not written by the model. Every answer carries references.",
+   "tautan": "/tanya"
+  },
+  {
+   "id": "tabel",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "Unduh, simpan tampilan, dan kutip tabel",
+   "judul_en": "Download, save views and cite tables",
+   "isi": "Tiap tabel punya satu menu: CSV, XLSX, pilih kolom, simpan saringan, dan kutipan APA atau BibTeX.",
+   "isi_en": "Each table has one menu: CSV, XLSX, column picker, saved filters and APA or BibTeX citations.",
+   "tautan": "/proyek"
+  },
+  {
+   "id": "banding",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "Bandingkan proyek dan organisasi berdampingan",
+   "judul_en": "Compare projects and organisations side by side",
+   "isi": "Dua sampai empat pilihan sekaligus, dengan tautan yang menyimpan pilihan Anda.",
+   "isi_en": "Two to four at once, with a link that keeps your selection.",
+   "tautan": "/banding"
+  },
+  {
+   "id": "katalog",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "Halaman kesegaran data dan riwayat angka kunci",
+   "judul_en": "Data freshness and key figure history",
+   "isi": "Kapan tiap kumpulan data terakhir diperbarui, apa yang berubah, dan jadwal rilis resmi berikutnya.",
+   "isi_en": "When each dataset was last updated, what changed and the next official release.",
+   "tautan": "/data"
+  },
+  {
+   "id": "gelap",
+   "jenis": "fitur",
+   "tanggal": "2026-12-24",
+   "judul": "Peta dan grafik lebih terbaca di tema gelap dan ponsel",
+   "judul_en": "Clearer maps and charts in dark theme and on phones",
+   "isi": "Warna data disamakan di semua halaman; tabel lebar menjadi kartu di layar kecil.",
+   "isi_en": "Data colours are now consistent across pages; wide tables turn into cards on small screens.",
+   "tautan": null
+  }
+ ]
+}

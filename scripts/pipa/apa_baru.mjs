@@ -12,6 +12,8 @@ const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 const DATA = AKAR + 'public/data';
 const DIRI = 'apa_baru_data.json', KATALOG = 'katalog_data.json';
 export const MAKS_BUTIR = 100;
+/** Potret bantu (indeks cari, pecahan per wilayah, potret tentang potret): dicatat sebagai garis dasar, tetapi bukan kabar bagi pembaca. */
+export const BANTU = /\/|^(beranda|kesegaran|katalog|riwayat|perubahan|konsistensi|lembar_fakta|angka_kunci|ringkas|terpadu|indeks_cari|teks_|rilis_platform)/;
 const TGL = /^\d{4}-\d{2}-\d{2}$/;
 
 /** Jumlah baris sebuah potret: `jumlah` bila angka, selain itu panjang `baris`, larik tertinggi, atau larik itu sendiri. */
@@ -33,7 +35,7 @@ function* jalan(d, rel = '') {
 }
 
 /** potret: [{ berkas, dibangun_pada|null, baris|null }]; judul: { berkas: {id,en} } opsional; sebelumnya: keluaran lama atau null. */
-export function bangun({ potret, judul = {}, halaman = {}, sebelumnya = null }) {
+export function bangun({ potret, judul = {}, halaman = {}, sebelumnya = null, bantu = null }) {
   const ringkas = {};
   for (const p of [...potret].sort((a, b) => (a.berkas < b.berkas ? -1 : 1))) ringkas[p.berkas] = [TGL.test(p.dibangun_pada ?? '') ? p.dibangun_pada : null, Number.isInteger(p.baris) ? p.baris : null];
   const tanggalMaks = Object.values(ringkas).map((v) => v[0]).filter(Boolean).sort().at(-1) ?? null;
@@ -43,6 +45,7 @@ export function bangun({ potret, judul = {}, halaman = {}, sebelumnya = null }) 
     for (const [berkas, [tgl, n]] of Object.entries(ringkas)) {
       const l = lama[berkas];
       if (l && l[0] === tgl && l[1] === n) continue;
+      if (bantu && (bantu.test(berkas) || n == null || (l && l[1] === n))) continue; // hanya jumlah baris yang berubah atau kumpulan baru
       baru.push({
         id: berkas + '@' + (tgl ?? tanggalMaks) + (n != null ? '#' + n : ''), jenis: 'data', berkas, judul: judul[berkas] ?? { id: manusia(berkas), en: manusia(berkas) },
         halaman: halaman[berkas] ? '/' + halaman[berkas] : null, tanggal: tgl ?? tanggalMaks, baris: n, baris_sebelumnya: l ? l[1] : null,
@@ -74,8 +77,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   }
   const kat = baca(KATALOG)?.berkas ?? [];
   const judul = Object.fromEntries(kat.filter((b) => b.judul?.id).map((b) => [b.berkas, b.judul]));
-  const halaman = Object.fromEntries(kat.filter((b) => b.halaman?.[0]).map((b) => [b.berkas, b.halaman[0]]));
-  const lama = baca(DIRI), d = bangun({ potret, judul, halaman, sebelumnya: lama });
+  const halaman = Object.fromEntries(kat.filter((b) => b.halaman?.[0]).map((b) => { const n = b.berkas.replace(/\.json$/, '').replace(/_/g, '-'); return [b.berkas, b.halaman.includes(n) ? n : b.halaman[0]]; })); // halaman senama lebih dulu
+  const lama = baca(DIRI), d = bangun({ potret, judul, halaman, sebelumnya: lama, bantu: BANTU });
   const ids = new Set((lama?.butir ?? []).map((b) => b.id));
   fs.writeFileSync(DATA + '/' + DIRI, JSON.stringify(d) + '\n');
   console.log('potret', d.meta.jumlah_potret, 'butir_baru', d.butir.filter((b) => !ids.has(b.id)).length, 'butir', d.meta.jumlah_butir, lama ? '' : '(garis dasar)');
