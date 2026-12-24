@@ -5,6 +5,7 @@ import { esc, ikon, nanti, galatHtml } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
 
 const isi = document.getElementById("isi"), PIL = { lengkap: "ok", sebagian: "warn", belum: "bad" };
+const BUKU = new Set(["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok"]); // yang punya buku di /pengetahuan
 let D = null, kini = "";
 const L = (o) => (typeof o === "string" ? o : o?.[bahasa()] || o?.en || o?.id || "");
 const aman = (u) => (/^(https:\/\/|\/(?!\/))/.test(u || "") ? u : "");
@@ -22,7 +23,7 @@ const praktikHtml = (p) => exHtml({ tingkat: "h3", judulHtml: esc(L(p.judul)), i
   <div><h4>${esc(t("kb.indonesia"))}</h4><p>${esc(L(p.indonesia))}</p></div>${sumberHtml(p)}</div>` });
 function isiHtml() {
   const g = D.kelompok.find((x) => x.k === kini), pr = D.praktik.filter((p) => p.kelompok.includes(kini));
-  return `<h2 id="kbJ" tabindex="-1">${esc(L(g.nama))}</h2>${g.butir.map((b) => butirHtml(b)).join("")}${pr.length ? `<h2>${esc(t("kb.praktik"))}</h2><div class="kb-praktik">${pr.map((p) => praktikHtml(p)).join("")}</div>` : ""}`;
+  return `<h2 id="kbJ" tabindex="-1">${esc(L(g.nama))}</h2>${BUKU.has(g.k) ? `<p class="kb-lanjut"><a class="jm-tbl jm-tbl-kecil" href="/pengetahuan#${esc(g.k)}">${ikon("ringkasan", 16)}<span>${esc(t("pgt.buka"))}</span></a></p>` : ""}${g.butir.map((b) => butirHtml(b)).join("")}${pr.length ? `<h2>${esc(t("kb.praktik"))}</h2><div class="kb-praktik">${pr.map((p) => praktikHtml(p)).join("")}</div>` : ""}`;
 }
 function gambar() {
   isi.innerHTML = `<div class="kb-tata"><ul class="kb-pilih" aria-label="${esc(t("kb.kelompok"))}">${D.kelompok.map((g) => `<li><button type="button" data-k="${esc(g.k)}" aria-pressed="${g.k === kini ? "true" : "false"}">${ikon(g.ikon, 20)}<span><b>${esc(L(g.nama))}</b><small>${esc(t("kb.n_tanya", { n: angka(g.butir.length) }))}</small></span></button></li>`).join("")}</ul><div class="kb-isi" id="kbIsi">${isiHtml()}</div></div>`;

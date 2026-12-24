@@ -9,7 +9,7 @@ import { legendaHtml, tabel, celahHtml, n1 } from "/info_hijau.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import { uangHtml } from "/inti/uang.js";
 import { logoUrl } from "/penerbit.js";
-import { TANYA, kelompokkan } from "/inti/insentif_cek.js";
+import { TANYA, kelompokkan, tahunLewat } from "/inti/insentif_cek.js";
 
 const $ = (id) => document.getElementById(id);
 const PENDANAAN = "/direktori?tampil=pendanaan";
@@ -271,8 +271,9 @@ const adaKls = (x) => !!x && !/^N\/A/i.test(x);
 const ambangH = (x) => { const m = /<\s*(\d+)\s*gCO2e\/kWh/.exec(x || ""); return m ? +m[1] : null; };
 const ambangT = (x) => { const m = /(\d+)\s*dan\s*<\s*(\d+)\s*gCO2e\/kWh/.exec(x || ""); return m ? [+m[1], +m[2]] : null; };
 
+const masihPakai = (r) => r.status_berlaku === "berlaku" && !tahunLewat(r);
 function kartuIf(r) {
-  const reg = r.regulasi_id && dReg.baris.find((x) => x.id === r.regulasi_id), ber = r.status_berlaku === "berlaku";
+  const reg = r.regulasi_id && dReg.baris.find((x) => x.id === r.regulasi_id), ber = masihPakai(r);
   const unduh = unduhRegHtml(reg || { judul: r.nomor_aturan, url_sumber: r.sumber_url });
   return `<li class="kg2-kt${ber ? "" : " kg2-mati"}"><div class="kg2-pils">${pilJif(r.jenis_insentif)}${pilK(ber ? "kg2-s-ok" : "kg2-s-no", ikon(ber ? "centang" : "silang", 14), t(ber ? "kg2.berlaku" : "kg2.tidak"))}</div>
     <h3>${esc(r.instrumen)}</h3>
@@ -309,9 +310,9 @@ function icKlik(e) {
 }
 
 function rangka2() {
-  const B = dIf.baris, ber = B.filter((r) => r.status_berlaku === "berlaku").length, TB = dTk.baris, hj = TB.filter((r) => adaKls(r.klasifikasi_hijau_eo1)).length, kr = dTk.meta.kerangka;
+  const B = dIf.baris, ber = B.filter(masihPakai).length, TB = dTk.baris, hj = TB.filter((r) => adaKls(r.klasifikasi_hijau_eo1)).length, kr = dTk.meta.kerangka;
   const ex = (o) => exHtml({ ...o, aksiHtml: aksiHtml({ csv: false }), tingkat: "h2" });
-  const urut = B.toSorted((a, b) => (b.status_berlaku === "berlaku") - (a.status_berlaku === "berlaku"));
+  const urut = B.toSorted((a, b) => masihPakai(b) - masihPakai(a));
   const leg = (kunci, arr, kls) => `<div class="kg2-lg"><small>${esc(t(kunci))}</small><span class="kg2-lgp">${arr.map((x) => `<span class="jm-pil-tek kg-pil ${kls}">${esc(x)}</span>`).join("")}</span></div>`;
   const hasil = (kr.hasil_penilaian || []).map((x) => `<span class="jm-pil-tek kg-pil ${/^Hijau/.test(x) ? "kg2-h" : /^Transisi/.test(x) ? "kg2-t" : "kg2-0"}">${esc(x)}</span>`).join("");
   $("kgIsi").insertAdjacentHTML("beforeend",

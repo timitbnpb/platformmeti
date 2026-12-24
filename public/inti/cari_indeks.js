@@ -6,7 +6,7 @@ import { norm, jerami } from "/inti/cari_rumus.js";
 /* urutan tampil; kunci i18n literal agar terbaca gerbang-i18n: [jenis, kunci kamus, ikon sprite] */
 export const JENIS = [
   ["angka", "cari.g.angka", "grafik"],
-  ["proyek", "cari.g.proyek", "proyek"], ["analisis", "cari.g.analisis", "analisis"], ["alat", "cari.g.alat", "kalkulator"], ["org", "cari.g.org", "direktori"], ["orang", "cari.g.orang", "orang"], ["reg", "cari.g.reg", "regulasi"],
+  ["proyek", "cari.g.proyek", "proyek"], ["analisis", "cari.g.analisis", "analisis"], ["alat", "cari.g.alat", "kalkulator"], ["pengetahuan", "cari.g.pengetahuan", "ringkasan"], ["org", "cari.g.org", "direktori"], ["orang", "cari.g.orang", "orang"], ["reg", "cari.g.reg", "regulasi"],
   ["hukum", "cari.g.hukum", "palu"], ["topik", "cari.g.topik", "topik"], ["pakar", "cari.g.pakar", "wisuda"], ["inovasi", "cari.g.inovasi", "petir"],
   ["pendanaan", "cari.g.pendanaan", "kartu"], ["istilah", "cari.g.istilah", "buku"], ["program", "cari.g.program", "kompas"], ["pustaka", "cari.g.pustaka", "buku"], ["berita", "cari.g.berita", "berita"],
   ["produk", "cari.g.produk", "lencana"], ["isu", "cari.g.isu", "peringatan"], ["psn", "cari.g.psn", "mahkota"], ["pltu", "cari.g.pltu", "industri"], ["sistem", "cari.g.sistem", "sistem-listrik"], ["kawasan", "cari.g.kawasan", "kawasan"], ["pemasok", "cari.g.pemasok", "pabrik"],

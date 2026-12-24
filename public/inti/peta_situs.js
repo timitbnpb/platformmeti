@@ -34,12 +34,12 @@ export const SITUS = [
     { k: "tenaga", hal: [["/kerja", "akademi"]] },
   ] },
   { k: "data", ikon: "analisis", sub: [
-    { k: "temuan", hal: [["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"]] },
+    { k: "temuan", hal: [["/pasar", "tingkat"], ["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"]] },
     { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/metode", "metode"]] },
-    { k: "rujukan", hal: [["/pustaka", "buku"], ["/panduan", "kamus"], ["/alat", "tablet"], ["/topik", "wisuda"], ["/sejarah", "jejak"]] },
+    { k: "rujukan", hal: [["/pustaka", "buku"], ["/setor-dokumen", "unggah"], ["/kebutuhan", "tanya"], ["/pengetahuan", "ringkasan"], ["/panduan", "kamus"], ["/alat", "tablet"], ["/topik", "wisuda"], ["/sejarah", "jejak"]] },
   ] },
   { k: "kabar", ikon: "berita", sub: [
-    { k: "kabar", hal: [["/berita", "siaran"], ["/siaran-pers", "lonceng"], ["/siaran-pers-rinci", "siaran", X]] },
+    { k: "kabar", hal: [["/berita", "siaran"], ["/siaran-pers", "lonceng"], ["/diskusi", "diskusi"], ["/siaran-pers-rinci", "siaran", X]] },
     { k: "agenda", hal: [["/kalender", "kalender"], ["/event_detail", "kalender-bintang", X]] },
     { k: "dokumentasi", hal: [["/galeri", "kamera"], ["/video_detail", "video", X], ["/kredit-foto", "gambar", X]] },
   ] },
@@ -49,9 +49,9 @@ export const SITUS = [
   ] },
   { k: "akun", ikon: "kunci", sub: [
     { k: "sesi", hal: [["/masuk", "masuk", { menu: 0, publik: 1 }], ["/daftar", "daftar", { menu: 0, publik: 1 }], ["/aktivasi", "kunci", { menu: 0, publik: 1 }], ["/ganti-sandi", "kunci", { menu: 0, publik: 1 }], ["/langganan", "surel", { menu: 0, publik: 1 }]] },
-    { k: "anggota", hal: [["/saya", "orang", X], ["/profil-saya", "orang", X], ["/diikuti", "lonceng", X], ["/kta", "kartu", X]] },
+    { k: "anggota", hal: [["/saya", "orang", X], ["/profil-saya", "orang", X], ["/diikuti", "lonceng", X], ["/kotak-masuk", "surel", X], ["/pemungutan-suara", "survei", X], ["/ruang-kerja", "koper", X], ["/pokja", "sambung", X], ["/direktori-anggota", "direktori", X], ["/saran", "kutip", X], ["/buat-event", "tiket", X], ["/kta", "kartu", X]] },
     { k: "verifikasi", hal: [["/kta_v", "qr", { menu: 0, publik: 1 }], ["/sertifikat_v", "qr", { menu: 0, publik: 1 }]] },
-    { k: "internal", hal: [["/admin", "kunci", X], ["/otorisasi", "centang", X], ["/portal", "presentasi", X], ["/meti-wilayah-kelola", "ubah", X]] },
+    { k: "internal", hal: [["/admin", "kunci", X], ["/otorisasi", "centang", X], ["/portal", "presentasi", X], ["/meti-wilayah-kelola", "ubah", X], ["/kelola-halaman", "ubah", X]] },
     { k: "sistemhal", hal: [["/404", "tanya", { menu: 0, publik: 1 }], ["/offline", "info", X]] },
   ] },
 ];

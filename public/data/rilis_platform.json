@@ -1,8 +1,98 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-12-24",
+ "dibangun_pada": "2026-12-25",
  "tingkat_bukti": "internal",
  "baris": [
+  {
+   "id": "pusat-pengetahuan",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Pusat pengetahuan: 400 poin untuk 8 kelompok",
+   "judul_en": "Knowledge centre: 400 points for 8 groups",
+   "isi": "Delapan buku berisi 50 poin per kelompok pengguna. Tiap poin menyebut sumber dan hasil pemeriksaannya.",
+   "isi_en": "Eight books with 50 points per user group. Every point shows its source and check result.",
+   "tautan": "/pengetahuan"
+  },
+  {
+   "id": "event-anggota",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Event buatan anggota dan perusahaan",
+   "judul_en": "Events by members and companies",
+   "isi": "Buat event atas nama Anda atau perusahaan, lalu undang anggota METI. Event tayang setelah disetujui admin.",
+   "isi_en": "Create an event as yourself or your company and invite METI members. Events go live once an admin approves them.",
+   "tautan": "/buat-event"
+  },
+  {
+   "id": "pusat-data-pasar",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Pusat data pasar",
+   "judul_en": "Market data centre",
+   "isi": "Kapasitas dan potensi per provinsi, target lawan capaian, harga modul surya dan baterai, harga karbon, dan kurs. Tiap angka memuat sumber dan tanggalnya.",
+   "isi_en": "Capacity and potential by province, targets against progress, solar module and battery prices, carbon prices and exchange rates. Every figure shows its source and date.",
+   "tautan": "/pasar"
+  },
+  {
+   "id": "jawaban-kebutuhan",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Jawaban per kebutuhan",
+   "judul_en": "Answers by need",
+   "isi": "29 pertanyaan dari sepuluh kelompok pengguna dijawab dengan fakta bersumber, dilengkapi contoh dari negara lain. Yang belum tersedia ditulis terbuka.",
+   "isi_en": "29 questions from ten user groups answered with sourced facts and examples from other countries. What is still missing is stated openly.",
+   "tautan": "/kebutuhan"
+  },
+  {
+   "id": "pemungutan-suara",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Pemungutan suara daring",
+   "judul_en": "Online voting",
+   "isi": "Satu orang satu suara. Pilihan Anda tidak tersambung ke nama Anda, dan Anda bisa memeriksa bahwa suara Anda ikut dihitung.",
+   "isi_en": "One person, one vote. Your choice is not linked to your name, and you can check that your vote was counted.",
+   "tautan": "/pemungutan-suara"
+  },
+  {
+   "id": "ruang-kerja",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Ruang kerja dan kelompok kerja",
+   "judul_en": "Workspace and working groups",
+   "isi": "Tugas, target kinerja, tenggat, pendataan, rapat, dan dokumen kelompok kerja di satu tempat.",
+   "isi_en": "Tasks, performance targets, deadlines, data collection, meetings and working group documents in one place.",
+   "tautan": "/ruang-kerja"
+  },
+  {
+   "id": "setor-dokumen",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Setor dokumen dan koreksi bersumber",
+   "judul_en": "Submit documents and sourced corrections",
+   "isi": "Kirim dokumen energi terbarukan atau usulkan perbaikan data beserta sumbernya. Pengelola memeriksa sebelum tayang.",
+   "isi_en": "Submit renewable energy documents or propose data corrections with a source. Managers review them before publication.",
+   "tautan": "/setor-dokumen"
+  },
+  {
+   "id": "kotak-masuk",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Kotak masuk dan diskusi",
+   "judul_en": "Inbox and discussions",
+   "isi": "Hubungi anggota lain langsung, lalu komentari, sukai, dan bagikan berita.",
+   "isi_en": "Contact other members directly, then comment on, like and share news.",
+   "tautan": "/kotak-masuk"
+  },
+  {
+   "id": "saran",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Saran dan masukan",
+   "judul_en": "Suggestions and feedback",
+   "isi": "Kirim saran atau keluhan, dukung saran anggota lain, dan lihat tanggapan pengelola.",
+   "isi_en": "Send suggestions or complaints, support other members' ideas and read the managers' replies.",
+   "tautan": "/saran"
+  },
   {
    "id": "alat",
    "jenis": "fitur",

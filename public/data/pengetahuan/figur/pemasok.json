@@ -1,0 +1,454 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "analisis": [
+  "pasok-pabrik-pasar",
+  "pasok-pabrik-peta",
+  "pasok-pabrik-besar",
+  "pasok-tkdn-rentang",
+  "pasok-pabrikan-tkdn",
+  "pasok-impor-negara",
+  "pasok-impor-tren",
+  "tkdn-ruptl",
+  "inv-tkdn-habis",
+  "inv-impor-pabrik",
+  "inv-harga-turun",
+  "cod-ruptl"
+ ],
+ "poin": {
+  "tkdn-dasar": "pasok-tkdn-rentang",
+  "empat-cek-tkdn": "inv-tkdn-habis",
+  "banyak-pemasok": "pasok-pabrikan-tkdn",
+  "lead-time": "pasok-impor-negara",
+  "pabrik-sel-lokal": "inv-impor-pabrik",
+  "apamsi": "pasok-pabrik-besar",
+  "harga-berfluktuasi": "inv-harga-turun",
+  "harga-terlalu-murah": "inv-harga-turun",
+  "data-katalog": "pasok-pabrikan-tkdn",
+  "tender-pln": "cod-ruptl",
+  "temu-bisnis": "pasok-pabrik-peta"
+ },
+ "diagram": [
+  {
+   "id": "pasok-cek-barang",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Periksa barang sebelum membeli dan memasang",
+    "en": "Check goods before buying and installing",
+    "zh": "采购与安装前的核验"
+   },
+   "ringkas": {
+    "id": "Dari sertifikat sampai serah terima.",
+    "en": "From certificate to handover.",
+    "zh": "从证书到移交。"
+   },
+   "isi": [
+    {
+     "ikon": "perisai",
+     "judul": {
+      "id": "Cek SNI modul",
+      "en": "Check module SNI",
+      "zh": "核对组件SNI"
+     },
+     "ket": {
+      "id": "Modul silikon kristalin wajib SNI IEC 61215; cocokkan nomor di sertifikat dan tanda pada modul.",
+      "en": "Crystalline modules need SNI IEC 61215; match certificate numbers and the mark on the module.",
+      "zh": "晶硅组件须符合SNI IEC 61215；核对证书编号和组件标识。"
+     }
+    },
+    {
+     "ikon": "daftar",
+     "judul": {
+      "id": "Cocokkan TKDN dan seri",
+      "en": "Match TKDN and series",
+      "zh": "核对TKDN与型号"
+     },
+     "ket": {
+      "id": "Cek model, masa berlaku, dan lokasi pabrik. Sertifikat satu seri belum tentu berlaku untuk seri lain.",
+      "en": "Check model, validity and factory site. One series certificate may not cover another.",
+      "zh": "核对型号、有效期和厂址；一个系列的证书未必覆盖其他系列。"
+     }
+    },
+    {
+     "ikon": "kunci",
+     "judul": {
+      "id": "Tulis kewajiban di kontrak",
+      "en": "Put duties in the contract",
+      "zh": "把义务写入合同"
+     },
+     "ket": {
+      "id": "Sanksi TKDN wajib tercantum di kontrak infrastruktur yang tercakup Permen ESDM 11/2024.",
+      "en": "Contracts covered by Permen ESDM 11/2024 must state the local content sanctions.",
+      "zh": "受第11/2024号部长条例约束的合同须载明本地含量处罚。"
+     }
+    },
+    {
+     "ikon": "cari",
+     "judul": {
+      "id": "Uji terima di gudang",
+      "en": "Acceptance check in store",
+      "zh": "仓库验收"
+     },
+     "ket": {
+      "id": "Periksa jumlah, nomor seri, dan sampel sebelum barang naik ke atap.",
+      "en": "Check quantity, serial numbers and samples before goods go up to the roof.",
+      "zh": "上屋顶前核对数量、序列号并抽检。"
+     }
+    },
+    {
+     "ikon": "centang",
+     "judul": {
+      "id": "Komisioning dan SLO",
+      "en": "Commissioning and SLO",
+      "zh": "调试与运行合格证"
+     },
+     "ket": {
+      "id": "Uji menurut IEC 62446-1, simpan dokumen, dan pastikan instalasi punya SLO.",
+      "en": "Test to IEC 62446-1, keep records and make sure the installation has an SLO.",
+      "zh": "按IEC 62446-1测试并存档，确认装置取得SLO。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2021 tentang standar modul surya",
+     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+     "tanggal": "2021-01-07"
+    },
+    {
+     "nama": "Permen ESDM 11/2024 tentang produk dalam negeri",
+     "url": "https://peraturan.bpk.go.id/Details/296563",
+     "tanggal": "2024-07-30"
+    },
+    {
+     "nama": "Permen ESDM 11/2021 tentang pelaksanaan usaha ketenagalistrikan",
+     "url": "https://peraturan.bpk.go.id/Details/175261",
+     "tanggal": "2021-06-11"
+    },
+    {
+     "nama": "IEC 62446-1: pengujian, dokumentasi, dan komisioning PLTS",
+     "url": "https://webstore.iec.ch/en/publication/63726",
+     "tanggal": "2018"
+    }
+   ],
+   "catatan": {
+    "id": "Uji terima gudang dan empat titik cek TKDN adalah saran praktik tanpa sumber resmi.",
+    "en": "Store acceptance checks and the TKDN check points are practical advice without an official source.",
+    "zh": "仓库验收和TKDN核查要点是无官方来源的实践建议。"
+   }
+  },
+  {
+   "id": "pasok-linimasa-aturan",
+   "jenis": "linimasa",
+   "judul": {
+    "id": "Aturan standar dan TKDN surya",
+    "en": "Solar standards and local content rules",
+    "zh": "光伏标准与本地含量法规"
+   },
+   "ringkas": {
+    "id": "Kapan aturan berlaku dan kapan relaksasi berakhir.",
+    "en": "When rules took effect and relaxation ended.",
+    "zh": "法规生效与放宽到期的时间。"
+   },
+   "isi": [
+    {
+     "ikon": "tag",
+     "judul": {
+      "id": "Bebas bea masuk barang modal",
+      "en": "Duty-free capital goods",
+      "zh": "资本货物免关税"
+     },
+     "ket": {
+      "id": "PMK 66/2015 untuk pembangkit bagi kepentingan umum, dengan persetujuan sebelum dikapalkan.",
+      "en": "PMK 66/2015 for public-interest power plants, approval needed before shipment.",
+      "zh": "第66/2015号财政部条例适用于公益电厂，须在装运前获批。"
+     },
+     "waktu": "2015-03-27"
+    },
+    {
+     "ikon": "perisai",
+     "judul": {
+      "id": "SNI modul wajib",
+      "en": "Module SNI mandatory",
+      "zh": "组件SNI强制"
+     },
+     "ket": {
+      "id": "Permen ESDM 2/2021 mewajibkan SNI untuk modul silikon kristalin.",
+      "en": "Permen ESDM 2/2021 makes SNI mandatory for crystalline silicon modules.",
+      "zh": "第2/2021号部长条例强制晶硅组件符合SNI。"
+     },
+     "waktu": "2021-01-07"
+    },
+    {
+     "ikon": "regulasi",
+     "judul": {
+      "id": "Perpres energi terbarukan",
+      "en": "Renewables regulation",
+      "zh": "可再生能源总统令"
+     },
+     "ket": {
+      "id": "Perpres 112/2022: PLN melaporkan capaian produk dalam negeri tiap 6 bulan.",
+      "en": "Perpres 112/2022: PLN reports local product progress every 6 months.",
+      "zh": "第112/2022号总统令：PLN每6个月报告本地产品进展。"
+     },
+     "waktu": "2022-09-13"
+    },
+    {
+     "ikon": "pabrik",
+     "judul": {
+      "id": "Aturan TKDN baru",
+      "en": "New local content rules",
+      "zh": "新版本地含量规则"
+     },
+     "ket": {
+      "id": "Permen ESDM 11/2024 dan Permenperin 33 dan 34/2024 menggantikan aturan lama.",
+      "en": "Permen ESDM 11/2024 and Permenperin 33 and 34/2024 replace the old rules.",
+      "zh": "能源部第11/2024号及工业部第33、34/2024号条例取代旧规。"
+     },
+     "waktu": "2024-07-31"
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "Batas perjanjian jual beli",
+      "en": "Power contract cut-off",
+      "zh": "购电协议截止"
+     },
+     "ket": {
+      "id": "Relaksasi hanya untuk PLTS dengan perjanjian jual beli listrik sampai tanggal ini dan operasi paling lambat 30 Juni 2026.",
+      "en": "Relaxation only for solar with a power purchase agreement by this date and operation by 30 June 2026.",
+      "zh": "仅限在此日期前签订购电协议且2026年6月30日前投运的光伏项目。"
+     },
+     "waktu": "2024-12-31"
+    },
+    {
+     "ikon": "kapal",
+     "judul": {
+      "id": "Akhir impor modul utuh",
+      "en": "End of module imports",
+      "zh": "整组件进口截止"
+     },
+     "ket": {
+      "id": "Impor modul utuh dalam relaksasi berlaku sampai tanggal ini.",
+      "en": "Whole-module imports under the relaxation were allowed until this date.",
+      "zh": "放宽政策下整组件进口至此日期为止。"
+     },
+     "waktu": "2025-06-30"
+    },
+    {
+     "ikon": "centang",
+     "judul": {
+      "id": "Batas produksi sesuai TKDN",
+      "en": "Compliant production deadline",
+      "zh": "达标生产截止"
+     },
+     "ket": {
+      "id": "Produksi sesuai TKDN harus selesai. Untuk proyek baru, anggap TKDN berlaku penuh.",
+      "en": "Compliant production had to be completed. For new projects, assume full local content rules.",
+      "zh": "达标生产须在此前完成；新项目应按本地含量全面适用。"
+     },
+     "waktu": "2025-12-31"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "PMK 66/PMK.010/2015 tentang bea masuk barang modal pembangkit",
+     "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015",
+     "tanggal": "2015-03-27"
+    },
+    {
+     "nama": "Permen ESDM 2/2021 tentang standar modul surya",
+     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+     "tanggal": "2021-01-07"
+    },
+    {
+     "nama": "Perpres 112/2022 tentang percepatan energi terbarukan",
+     "url": "https://peraturan.bpk.go.id/Details/225308",
+     "tanggal": "2022-09-13"
+    },
+    {
+     "nama": "Permen ESDM 11/2024 tentang produk dalam negeri",
+     "url": "https://peraturan.bpk.go.id/Details/296563",
+     "tanggal": "2024-07-30"
+    },
+    {
+     "nama": "Permenperin 34/2024 tentang hitungan TKDN modul surya",
+     "url": "https://peraturan.bpk.go.id/Details/296131",
+     "tanggal": "2024-07-31"
+    },
+    {
+     "nama": "Kementerian ESDM: batas waktu relaksasi TKDN PLTS",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/beri-relaksasi-tkdn-plts-ini-batas-waktunya",
+     "tanggal": "2024"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "pasok-alur-kirim",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Dari pesanan sampai barang siap pasang",
+    "en": "From order to install-ready goods",
+    "zh": "从下单到可安装"
+   },
+   "ringkas": {
+    "id": "Jalur logistik yang mencegah modul retak dan jadwal mundur.",
+    "en": "A logistics path that avoids cracked modules and slipped schedules.",
+    "zh": "避免组件隐裂和工期延误的物流路径。"
+   },
+   "isi": [
+    {
+     "ikon": "tag",
+     "judul": {
+      "id": "Kunci harga dan bea masuk",
+      "en": "Fix price and duty",
+      "zh": "锁定价格与关税"
+     },
+     "ket": {
+      "id": "Tulis masa berlaku penawaran; ajukan pembebasan bea masuk sebelum kapal berangkat bila berhak.",
+      "en": "State quote validity; apply for duty exemption before shipment if eligible.",
+      "zh": "写明报价有效期；符合条件的在装运前申请免税。"
+     }
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "Hitung waktu tunggu",
+      "en": "Plan lead time",
+      "zh": "计算交期"
+     },
+     "ket": {
+      "id": "Masukkan produksi, kapal laut, dan izin impor ke jadwal dengan cadangan waktu.",
+      "en": "Schedule production, sea freight and import permits with slack.",
+      "zh": "把生产、海运和进口许可纳入进度并留余量。"
+     }
+    },
+    {
+     "ikon": "kapal",
+     "judul": {
+      "id": "Angkut dengan hati-hati",
+      "en": "Transport with care",
+      "zh": "小心运输"
+     },
+     "ket": {
+      "id": "Guncangan bisa membuat retak halus pada sel; ikuti petunjuk susun dan ikat palet.",
+      "en": "Shocks can micro-crack cells; follow stacking instructions and strap pallets.",
+      "zh": "震动会造成电池隐裂；按要求码放并固定托盘。"
+     }
+    },
+    {
+     "ikon": "peringatan",
+     "judul": {
+      "id": "Perlakukan baterai khusus",
+      "en": "Handle batteries specially",
+      "zh": "特殊处理电池"
+     },
+     "ket": {
+      "id": "Minta laporan uji UN 38.3, pengangkut berizin, dan rencana bila terbakar.",
+      "en": "Ask for UN 38.3 test reports, licensed carriers and a fire plan.",
+      "zh": "索取UN 38.3测试报告、持证承运人和火灾预案。"
+     }
+    },
+    {
+     "ikon": "gedung",
+     "judul": {
+      "id": "Simpan kering dan teduh",
+      "en": "Store dry and shaded",
+      "zh": "干燥阴凉储存"
+     },
+     "ket": {
+      "id": "Jaga kemasan utuh, hindari genangan, dan amankan dari pencurian.",
+      "en": "Keep packaging intact, avoid flooding and secure against theft.",
+      "zh": "保持包装完好，防积水和防盗。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "IEA PVPS Task 13: kegagalan modul surya",
+     "url": "https://iea-pvps.org/key-topics/review-of-failures-of-photovoltaic-modules-final/",
+     "tanggal": "2014"
+    },
+    {
+     "nama": "PMK 66/PMK.010/2015 tentang bea masuk barang modal pembangkit",
+     "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015",
+     "tanggal": "2015-03-27"
+    }
+   ],
+   "catatan": {
+    "id": "Waktu tunggu, penyimpanan, dan angkutan baterai adalah saran praktik dari bahan METI yang belum punya sumber resmi terbaca.",
+    "en": "Lead time, storage and battery transport are practical advice from METI material without a checked official source.",
+    "zh": "交期、储存和电池运输是METI材料中的实践建议，未查到官方来源。"
+   }
+  },
+  {
+   "id": "pasok-peran-mitra",
+   "jenis": "banding",
+   "judul": {
+    "id": "Distributor, perakit, atau EPC?",
+    "en": "Distributor, assembler or EPC?",
+    "zh": "经销商、组装商还是EPC？"
+   },
+   "ringkas": {
+    "id": "Tanyakan peran mitra sebelum meneken kontrak.",
+    "en": "Ask what role your partner plays before signing.",
+    "zh": "签约前先问清合作方角色。"
+   },
+   "isi": [
+    {
+     "ikon": "koper",
+     "judul": {
+      "id": "Importir atau distributor",
+      "en": "Importer or distributor",
+      "zh": "进口商或经销商"
+     },
+     "ket": {
+      "id": "Memasok barang. Minta SPPT-SNI, nilai TKDN, dan jalur klaim garansi.",
+      "en": "Supplies goods. Ask for the SNI certificate, TKDN value and warranty claim route.",
+      "zh": "只供货。索要SNI认证、TKDN值和质保索赔途径。"
+     }
+    },
+    {
+     "ikon": "pabrik",
+     "judul": {
+      "id": "Perakit atau pabrikan",
+      "en": "Assembler or maker",
+      "zh": "组装商或制造商"
+     },
+     "ket": {
+      "id": "Membuat produk. Cek lokasi pabrik dan seri yang tercakup sertifikat.",
+      "en": "Makes the product. Check factory site and the series covered by certificates.",
+      "zh": "生产产品。核对厂址和证书覆盖的型号系列。"
+     }
+    },
+    {
+     "ikon": "palu",
+     "judul": {
+      "id": "Kontraktor EPC",
+      "en": "EPC contractor",
+      "zh": "EPC承包商"
+     },
+     "ket": {
+      "id": "Merancang dan memasang. Wajib punya IUJPTL, SBUJPTL, dan tenaga bersertifikat kompetensi.",
+      "en": "Designs and installs. Needs IUJPTL, SBUJPTL and competency-certified staff.",
+      "zh": "设计安装。须持IUJPTL、SBUJPTL及持证技术人员。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 11/2021 tentang pelaksanaan usaha ketenagalistrikan",
+     "url": "https://peraturan.bpk.go.id/Details/175261",
+     "tanggal": "2021-06-11"
+    },
+    {
+     "nama": "Permen ESDM 2/2021 tentang standar modul surya",
+     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+     "tanggal": "2021-01-07"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

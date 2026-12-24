@@ -1,0 +1,376 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "analisis": [
+  "wu-plts-arus-kas",
+  "wu-tarif-keekonomian",
+  "wu-plts-pakai-sendiri",
+  "wu-plts-hemat-provinsi",
+  "wu-kuota-plts",
+  "wu-harga-baterai",
+  "wu-tarif-triwulan",
+  "daerah-saidi"
+ ],
+ "poin": {
+  "pakai-sendiri-bukan-jual": "wu-plts-pakai-sendiri",
+  "tarif-nonsubsidi-menentukan": "wu-tarif-triwulan",
+  "pelanggan-subsidi-kurang-cocok": "wu-tarif-keekonomian",
+  "rumus-balik-modal": "wu-plts-arus-kas",
+  "rentang-balik-modal": "wu-plts-arus-kas",
+  "ukuran-dari-beban-siang": "wu-plts-pakai-sendiri",
+  "jam-matahari-produksi": "wu-plts-hemat-provinsi",
+  "jadwal-januari-juli": "wu-kuota-plts",
+  "rencana-hapus-kuota": "wu-kuota-plts",
+  "mati-saat-pln-padam": "daerah-saidi",
+  "kapasitas-baterai": "wu-harga-baterai",
+  "dana-cadangan": "wu-harga-baterai"
+ },
+ "diagram": [
+  {
+   "id": "rt-langkah-pasang",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Urutan memasang PLTS atap yang tersambung PLN",
+    "en": "Steps to install grid-connected rooftop solar",
+    "zh": "并网屋顶光伏安装步骤"
+   },
+   "ringkas": {
+    "id": "Dari survei sampai meter terpasang. Jangan memasang sebelum disetujui.",
+    "en": "From survey to meter. Do not install before approval.",
+    "zh": "从勘察到装表。获批前请勿安装。"
+   },
+   "isi": [
+    {
+     "ikon": "cari",
+     "judul": {
+      "id": "Survei dan tagihan",
+      "en": "Survey and bills",
+      "zh": "勘察与电费单"
+     },
+     "ket": {
+      "id": "Siapkan tagihan listrik dan minta survei atap serta pemakaian siang hari.",
+      "en": "Prepare your bills and ask for a roof and daytime-load survey.",
+      "zh": "准备电费单，请人勘察屋顶和白天用电。"
+     }
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "Ajukan Januari atau Juli",
+      "en": "Apply in January or July",
+      "zh": "1月或7月申请"
+     },
+     "ket": {
+      "id": "Ajukan permohonan lewat layanan PLN, misalnya PLN Mobile.",
+      "en": "Apply through PLN services such as PLN Mobile.",
+      "zh": "通过PLN服务（如PLN Mobile）提交申请。"
+     }
+    },
+    {
+     "ikon": "centang",
+     "judul": {
+      "id": "Tunggu persetujuan",
+      "en": "Wait for approval",
+      "zh": "等待批准"
+     },
+     "ket": {
+      "id": "Paling lambat 30 hari sejak periode pengajuan berakhir. Tanpa jawaban dianggap disetujui.",
+      "en": "Within 30 days of the window closing. No reply counts as approval.",
+      "zh": "受理期结束后30天内答复，逾期未答视为批准。"
+     }
+    },
+    {
+     "ikon": "orang",
+     "judul": {
+      "id": "Pasang oleh badan usaha berizin",
+      "en": "Licensed installer",
+      "zh": "持证企业安装"
+     },
+     "ket": {
+      "id": "Sampai 500 kW, lapor sekali sebelum memasang. Pemasang wajib badan usaha jasa penunjang tenaga listrik bersertifikat.",
+      "en": "Up to 500 kW, report once before building. The installer must be a certified electricity support business.",
+      "zh": "500千瓦以内，施工前报备一次。须由持证电力服务企业安装。"
+     }
+    },
+    {
+     "ikon": "perisai",
+     "judul": {
+      "id": "NIDI dan SLO",
+      "en": "NIDI and SLO",
+      "zh": "NIDI与运行合格证"
+     },
+     "ket": {
+      "id": "Urus NIDI lalu SLO atau surat pernyataan sesuai syarat, dalam 6 bulan sejak disetujui.",
+      "en": "Obtain NIDI, then SLO or a statement as required, within 6 months of approval.",
+      "zh": "办理NIDI，再按要求取得SLO或声明，批准后6个月内完成。"
+     }
+    },
+    {
+     "ikon": "petir",
+     "judul": {
+      "id": "Meter dua arah",
+      "en": "Two-way meter",
+      "zh": "双向电表"
+     },
+     "ket": {
+      "id": "PLN menyediakan dan memasang meter canggih dengan biayanya sendiri.",
+      "en": "PLN supplies and fits the advanced meter at its own cost.",
+      "zh": "PLN自费提供并安装智能电表。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/288519",
+     "tanggal": "2024-01-31"
+    },
+    {
+     "nama": "Kementerian ESDM, Mengenal SLO Syarat Penyambungan Listrik yang Aman",
+     "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/mengenal-slo-syarat-penyambungan-listrik-yang-aman",
+     "tanggal": "2022"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "rt-banding-sistem",
+   "jenis": "banding",
+   "judul": {
+    "id": "On-grid, hybrid, atau off-grid",
+    "en": "On-grid, hybrid or off-grid",
+    "zh": "并网、混合还是离网"
+   },
+   "ringkas": {
+    "id": "Pilih menurut kebutuhan saat listrik padam dan ketersediaan jaringan.",
+    "en": "Choose by your blackout needs and grid access.",
+    "zh": "按停电需求和电网条件选择。"
+   },
+   "isi": [
+    {
+     "ikon": "tek-listrik",
+     "judul": {
+      "id": "On-grid",
+      "en": "On-grid",
+      "zh": "并网"
+     },
+     "ket": {
+      "id": "Tanpa baterai. Mati saat PLN padam. Ikut kuota dan perizinan.",
+      "en": "No battery. Shuts off in a blackout. Needs quota and permits.",
+      "zh": "无电池。停电时关闭。需配额和许可。"
+     }
+    },
+    {
+     "ikon": "baterai",
+     "judul": {
+      "id": "Hybrid",
+      "en": "Hybrid",
+      "zh": "混合"
+     },
+     "ket": {
+      "id": "Tersambung PLN dengan baterai cadangan. Tetap wajib ikut kuota dan perizinan yang sama.",
+      "en": "Grid-connected with backup battery. Same quota and permits apply.",
+      "zh": "并网并配备用电池。同样需配额和许可。"
+     }
+    },
+    {
+     "ikon": "desa",
+     "judul": {
+      "id": "Off-grid",
+      "en": "Off-grid",
+      "zh": "离网"
+     },
+     "ket": {
+      "id": "Terputus dari PLN, tidak masuk kuota, tetapi tetap harus aman secara listrik.",
+      "en": "Cut off from PLN, outside the quota, but must still be electrically safe.",
+      "zh": "与PLN断开，不占配额，但仍须保证电气安全。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/288519",
+     "tanggal": "2024-01-31"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "rt-siklus-rawat",
+   "jenis": "siklus",
+   "judul": {
+    "id": "Siklus merawat PLTS atap",
+    "en": "Rooftop solar care cycle",
+    "zh": "屋顶光伏维护循环"
+   },
+   "ringkas": {
+    "id": "Pantau, periksa, bersihkan bila perlu, lalu siapkan dana ganti.",
+    "en": "Monitor, inspect, clean when needed, save for replacements.",
+    "zh": "监测、检查、按需清洁、预留更换资金。"
+   },
+   "isi": [
+    {
+     "ikon": "grafik",
+     "judul": {
+      "id": "Pantau produksi",
+      "en": "Watch output",
+      "zh": "监测发电"
+     },
+     "ket": {
+      "id": "Lihat aplikasi dan lampu peringatan inverter. Catat bila produksi turun.",
+      "en": "Check the app and inverter warning lights. Note any drop.",
+      "zh": "查看应用和逆变器指示灯，记录发电下降。"
+     }
+    },
+    {
+     "ikon": "panel-surya",
+     "judul": {
+      "id": "Bersihkan bila kotor",
+      "en": "Clean when dirty",
+      "zh": "脏了再清洁"
+     },
+     "ket": {
+      "id": "Siram pelan dari tanah tanpa selang bertekanan. Jangan menginjak panel.",
+      "en": "Rinse gently from the ground, no pressure hose. Never step on panels.",
+      "zh": "在地面轻柔冲洗，勿用高压水枪，勿踩组件。"
+     }
+    },
+    {
+     "ikon": "perisai",
+     "judul": {
+      "id": "Pemeriksaan profesional",
+      "en": "Professional check",
+      "zh": "专业检查"
+     },
+     "ket": {
+      "id": "Pakai jasa profesional paling lama tiap 2 tahun untuk pengaman, kabel, dan dudukan.",
+      "en": "Get a professional at least every 2 years for protection, cables and mounts.",
+      "zh": "至少每2年请专业人员检查保护、线缆和支架。"
+     }
+    },
+    {
+     "ikon": "kalkulator",
+     "judul": {
+      "id": "Tabung dana ganti",
+      "en": "Save for replacement",
+      "zh": "预留更换资金"
+     },
+     "ket": {
+      "id": "Inverter umumnya 10 sampai 15 tahun dan baterai juga aus, jadi sisihkan tiap tahun.",
+      "en": "Inverters last about 10 to 15 years and batteries wear, so save yearly.",
+      "zh": "逆变器约10至15年，电池也会衰减，每年预留资金。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Solar Victoria, How to clean and maintain solar panels",
+     "url": "https://www.solar.vic.gov.au/solar-panel-maintenance-guide",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "US Department of Energy, Consumer's Guide to Buying a House with Solar Panels",
+     "url": "https://www.energy.gov/eere/solar/consumers-guide-buying-house-solar-panels",
+     "tanggal": "2026"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "rt-linimasa-aturan",
+   "jenis": "linimasa",
+   "judul": {
+    "id": "Aturan PLTS atap yang menyangkut rumah Anda",
+    "en": "Rooftop solar rules that affect your home",
+    "zh": "影响家庭的屋顶光伏规定"
+   },
+   "ringkas": {
+    "id": "Aturan berlaku dan rencana perubahan. Yang masih rencana belum mengikat.",
+    "en": "Rules in force and planned changes. Plans are not yet binding.",
+    "zh": "现行规定与拟议变化。计划尚无约束力。"
+   },
+   "isi": [
+    {
+     "ikon": "regulasi",
+     "judul": {
+      "id": "SNI modul surya",
+      "en": "Solar module SNI",
+      "zh": "组件SNI标准"
+     },
+     "ket": {
+      "id": "Permen ESDM 2/2021 mewajibkan modul silikon kristalin bertanda SNI.",
+      "en": "MEMR Regulation 2/2021 requires crystalline modules to carry SNI.",
+      "zh": "能矿部2/2021号条例要求晶硅组件带SNI标志。"
+     },
+     "waktu": "2021"
+    },
+    {
+     "ikon": "regulasi",
+     "judul": {
+      "id": "Permen ESDM 2/2024",
+      "en": "MEMR Regulation 2/2024",
+      "zh": "能矿部2/2024号条例"
+     },
+     "ket": {
+      "id": "Ekspor listrik tidak mengurangi tagihan, permohonan lewat periode Januari dan Juli.",
+      "en": "Exports no longer cut the bill; applications in January and July.",
+      "zh": "上网电量不再抵扣电费；1月和7月受理。"
+     },
+     "waktu": "2024-01-31"
+    },
+    {
+     "ikon": "berita",
+     "judul": {
+      "id": "Rencana skema pendaftaran baru",
+      "en": "New registration plan",
+      "zh": "拟议新登记办法"
+     },
+     "ket": {
+      "id": "Kontan memberitakan pendaftaran sepanjang tahun setelah Perpres 100 GWp terbit.",
+      "en": "Kontan reports year-round registration once the 100 GWp decree is issued.",
+      "zh": "据Kontan报道，100 GWp总统令出台后将全年受理。"
+     },
+     "waktu": "2026-12-13"
+    },
+    {
+     "ikon": "info",
+     "judul": {
+      "id": "Kabar tanpa kuota",
+      "en": "No-quota report",
+      "zh": "取消配额的报道"
+     },
+     "ket": {
+      "id": "Suara.com mengutip tidak ada lagi kuota. Belum berlaku sampai aturan terbit.",
+      "en": "Suara.com quotes no more quota. Not in force until a rule is issued.",
+      "zh": "Suara.com称将取消配额，规定出台前尚未生效。"
+     },
+     "waktu": "2026-12-17"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, Penerapan SNI Silikon Kristalin",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/penerapan-sni-silikon-kristalin-jaminan-kualitas-produk-plts",
+     "tanggal": "2021-09-06"
+    },
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/288519",
+     "tanggal": "2024-01-31"
+    },
+    {
+     "nama": "Diberitakan Kontan, skema baru pendaftaran PLTS atap",
+     "url": "https://industri.kontan.co.id/news/kementerian-esdm-siapkan-skema-baru-untuk-pendaftaran-pasang-plts-atap",
+     "tanggal": "2026-12-13"
+    },
+    {
+     "nama": "Diberitakan Suara.com, PLTS atap tanpa kuota",
+     "url": "https://www.suara.com/bisnis/2026/12/17/161728/plts-atap-tanpa-kuota-segera-berlaku-kabar-baik-untuk-publik-dan-pln",
+     "tanggal": "2026-12-17"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

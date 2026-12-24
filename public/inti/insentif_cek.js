@@ -22,9 +22,13 @@ export function syaratDari(r) {
   return { kunci, catatan, asing };
 }
 
+/** Fasilitas "Tahun Anggaran" yang sudah lewat: aturannya belum dicabut di JDIH, tetapi masa pakainya habis. */
+export const tahunLewat = (r, kini = new Date().getFullYear()) => Number(/Tahun Anggaran (\d{4})/i.exec(r.judul_resmi || "")?.[1]) < kini;
+
 /** jawab: { pertanyaan: true | false } (tak dijawab = tak ada). -> { kelompok: "ya" | "tidak" | "cek", alasan, cocok } */
 export function nilaiInsentif(r, jawab = {}) {
   if (r.status_berlaku !== "berlaku") return { kelompok: "tidak", alasan: "tidak_berlaku", cocok: [] };
+  if (tahunLewat(r)) return { kelompok: "tidak", alasan: "tahun_lewat", cocok: [] };
   const { kunci, asing } = syaratDari(r);
   if (!kunci.length || asing.length) return { kelompok: "cek", alasan: "tak_terpetakan", cocok: [] };
   const cocok = kunci.filter((k) => jawab[k] === true);

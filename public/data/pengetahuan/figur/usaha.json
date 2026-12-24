@@ -1,0 +1,388 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "analisis": [
+  "wu-usaha-plts-200",
+  "wu-usaha-lcoe-atap",
+  "wu-harga-karbon",
+  "wu-emisi-jaringan",
+  "wu-tarif-triwulan",
+  "wu-kuota-plts",
+  "wu-idxcarbon",
+  "wu-harga-baterai",
+  "daerah-kek-pasokan",
+  "daerah-captive-terbarukan",
+  "inv-bunga"
+ ],
+ "poin": {
+  "simulasi-200-kwp": "wu-usaha-plts-200",
+  "beli-sendiri-epc": "wu-usaha-lcoe-atap",
+  "biaya-peluang-modal": "inv-bunga",
+  "tarif-waktu-pakai": "wu-tarif-triwulan",
+  "risiko-biaya-cbam": "wu-harga-karbon",
+  "pajak-karbon": "wu-harga-karbon",
+  "faktor-emisi-jaringan": "wu-emisi-jaringan",
+  "antrean-kuota-plts": "wu-kuota-plts",
+  "peak-shaving-baterai": "wu-harga-baterai"
+ },
+ "diagram": [
+  {
+   "id": "us-banding-skema",
+   "jenis": "banding",
+   "judul": {
+    "id": "Beli sendiri, PPA, atau sewa",
+    "en": "Buy, PPA or lease",
+    "zh": "自购、PPA还是租赁"
+   },
+   "ringkas": {
+    "id": "Siapa membayar modal dan siapa memegang aset.",
+    "en": "Who pays the capital and who owns the asset.",
+    "zh": "谁出资、谁持有资产。"
+   },
+   "isi": [
+    {
+     "ikon": "kalkulator",
+     "judul": {
+      "id": "Beli sendiri (EPC)",
+      "en": "Buy (EPC)",
+      "zh": "自购（EPC）"
+     },
+     "ket": {
+      "id": "Aset dan hemat per kWh milik Anda, tetapi modal, rawat, dan ganti inverter Anda tanggung.",
+      "en": "You own the asset and savings, and carry capital, upkeep and inverter costs.",
+      "zh": "资产与节省归您，但承担投资、维护和逆变器费用。"
+     }
+    },
+    {
+     "ikon": "transaksi",
+     "judul": {
+      "id": "PPA",
+      "en": "PPA",
+      "zh": "PPA购电协议"
+     },
+     "ket": {
+      "id": "Investor menanggung modal, Anda membayar listriknya. Pastikan struktur kontraknya sah.",
+      "en": "The investor funds it and you pay for the power. Check the structure is lawful.",
+      "zh": "投资方出资，您按电量付费。须确认合同结构合法。"
+     }
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "Sewa peralatan",
+      "en": "Equipment lease",
+      "zh": "设备租赁"
+     },
+     "ket": {
+      "id": "Sewa bulanan ditutup dari hemat tagihan. Minta simulasi, termasuk bulan produksi rendah.",
+      "en": "Monthly rent is covered by bill savings. Ask for a simulation with low months.",
+      "zh": "月租由电费节省覆盖。要求模拟，含低产月份。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/288519",
+     "tanggal": "2024-01-31"
+    }
+   ],
+   "catatan": {
+    "id": "Lama kontrak, diskon, dan arus kas tiap skema bergantung pada penawaran nyata dan belum diverifikasi.",
+    "en": "Contract length, discount and cash flow depend on actual offers and are not verified.",
+    "zh": "合同期限、折扣和现金流取决于实际报价，尚未核实。"
+   }
+  },
+  {
+   "id": "us-langkah-atap",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Jalur memasang PLTS di atap pabrik",
+    "en": "Path to rooftop solar on a factory",
+    "zh": "工厂屋顶光伏办理路径"
+   },
+   "ringkas": {
+    "id": "Periksa atap dulu, lalu urus izin sebelum jendela Januari atau Juli.",
+    "en": "Check the roof first, then file before the January or July window.",
+    "zh": "先查屋顶，再在1月或7月受理期前办理手续。"
+   },
+   "isi": [
+    {
+     "ikon": "pabrik",
+     "judul": {
+      "id": "Periksa struktur atap",
+      "en": "Check the roof",
+      "zh": "检查屋顶结构"
+     },
+     "ket": {
+      "id": "Minta ahli struktur memeriksa beban, rangka, dan umur penutup atap.",
+      "en": "Have a structural expert check load, frame and roof-cover age.",
+      "zh": "请结构专家检查荷载、构架和屋面寿命。"
+     }
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "Ajukan kuota",
+      "en": "Apply for quota",
+      "zh": "申请配额"
+     },
+     "ket": {
+      "id": "Permohonan diajukan Januari atau Juli. Bila kuota habis, masuk daftar tunggu.",
+      "en": "Apply in January or July. If quota runs out you join a waiting list.",
+      "zh": "1月或7月申请，配额用完则进入候补。"
+     }
+    },
+    {
+     "ikon": "daftar",
+     "judul": {
+      "id": "Izin atau lapor",
+      "en": "Permit or report",
+      "zh": "许可或报备"
+     },
+     "ket": {
+      "id": "Di atas 500 kW inverter wajib IUPTLS. Sampai 500 kW cukup sekali lapor sebelum pasang.",
+      "en": "Above 500 kW inverter needs a self-supply licence; up to 500 kW, report once.",
+      "zh": "逆变器超500千瓦须办自备电许可，500千瓦以内报备一次。"
+     }
+    },
+    {
+     "ikon": "orang",
+     "judul": {
+      "id": "Kontraktor berizin",
+      "en": "Licensed contractor",
+      "zh": "持证承包商"
+     },
+     "ket": {
+      "id": "Periksa izin usaha jasa dan sertifikat badan usaha pemasang.",
+      "en": "Check the installer's service licence and business certificate.",
+      "zh": "核查安装商的服务许可和企业证书。"
+     }
+    },
+    {
+     "ikon": "perisai",
+     "judul": {
+      "id": "Uji laik operasi",
+      "en": "Operation test",
+      "zh": "运行合格检验"
+     },
+     "ket": {
+      "id": "SLO wajib di atas 500 kW, dan sampai 500 kW bila panel kontrolnya terpisah menurut spesifikasi.",
+      "en": "SLO is required above 500 kW, and up to 500 kW for separate control panels per the specification.",
+      "zh": "超500千瓦须取得SLO；500千瓦以内若控制柜分立亦按规定办理。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap",
+     "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+     "tanggal": "2024-01-31"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "us-linimasa-cbam",
+   "jenis": "linimasa",
+   "judul": {
+    "id": "Jadwal CBAM yang perlu dicatat eksportir",
+    "en": "CBAM dates exporters should note",
+    "zh": "出口商需记的CBAM日期"
+   },
+   "ringkas": {
+    "id": "Data 2026 sudah dihitung. Sertifikatnya diserahkan pada 2027.",
+    "en": "2026 data already counts. Certificates are surrendered in 2027.",
+    "zh": "2026年数据已计入，证书于2027年缴交。"
+   },
+   "isi": [
+    {
+     "ikon": "globe",
+     "judul": {
+      "id": "CBAM berlaku penuh",
+      "en": "CBAM definitive regime",
+      "zh": "CBAM正式实施"
+     },
+     "ket": {
+      "id": "Importir Uni Eropa menanggung biaya atas emisi melekat barang tercakup.",
+      "en": "EU importers bear the cost of embedded emissions in covered goods.",
+      "zh": "欧盟进口商承担所涵盖产品隐含排放费用。"
+     },
+     "waktu": "2026-01-01"
+    },
+    {
+     "ikon": "globe",
+     "judul": {
+      "id": "CBAM Inggris",
+      "en": "UK CBAM",
+      "zh": "英国CBAM"
+     },
+     "ket": {
+      "id": "Berlaku untuk aluminium, semen, pupuk, hidrogen, serta besi dan baja. Listrik tidak termasuk.",
+      "en": "Covers aluminium, cement, fertiliser, hydrogen, iron and steel. Not electricity.",
+      "zh": "涵盖铝、水泥、化肥、氢和钢铁，不含电力。"
+     },
+     "waktu": "2027-01-01"
+    },
+    {
+     "ikon": "tag",
+     "judul": {
+      "id": "Penjualan sertifikat",
+      "en": "Certificate sales",
+      "zh": "证书开售"
+     },
+     "ket": {
+      "id": "Sertifikat CBAM mulai dijual.",
+      "en": "CBAM certificates go on sale.",
+      "zh": "CBAM证书开始出售。"
+     },
+     "waktu": "2027-02"
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "Tenggat deklarasi 2026",
+      "en": "2026 declaration due",
+      "zh": "2026年申报截止"
+     },
+     "ket": {
+      "id": "Deklarasi dan penyerahan sertifikat untuk impor 2026.",
+      "en": "Declaration and certificate surrender for 2026 imports.",
+      "zh": "提交2026年进口申报并缴交证书。"
+     },
+     "waktu": "2027-09-30"
+    },
+    {
+     "ikon": "sasaran",
+     "judul": {
+      "id": "Alokasi gratis habis",
+      "en": "Free allocation ends",
+      "zh": "免费配额取消"
+     },
+     "ket": {
+      "id": "Alokasi gratis EU ETS dijadwalkan habis. Ada usulan memperlambatnya.",
+      "en": "EU ETS free allocation is due to end. A slower path has been proposed.",
+      "zh": "欧盟排放交易免费配额计划取消，有放缓提议。"
+     },
+     "waktu": "2034"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "European Commission, Access2Markets: start of the CBAM definitive period",
+     "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "GOV.UK, CBAM policy summary",
+     "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+     "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+     "tanggal": "2026-09"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "us-langkah-data-emisi",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Menyiapkan data emisi untuk pembeli di Eropa",
+    "en": "Preparing emissions data for EU buyers",
+    "zh": "为欧盟买家准备排放数据"
+   },
+   "ringkas": {
+    "id": "Data aktual terverifikasi biasanya jauh lebih murah daripada nilai baku.",
+    "en": "Verified actual data is usually far cheaper than default values.",
+    "zh": "经核查的实际数据通常远比默认值划算。"
+   },
+   "isi": [
+    {
+     "ikon": "tag",
+     "judul": {
+      "id": "Petakan kode produk",
+      "en": "Map product codes",
+      "zh": "梳理产品编码"
+     },
+     "ket": {
+      "id": "Cocokkan kode CN produk ekspor dengan daftar barang tercakup.",
+      "en": "Match export CN codes against the covered goods list.",
+      "zh": "将出口产品CN编码与涵盖清单对照。"
+     }
+    },
+    {
+     "ikon": "transaksi",
+     "judul": {
+      "id": "Sepakati format data",
+      "en": "Agree data format",
+      "zh": "约定数据格式"
+     },
+     "ket": {
+      "id": "Bicarakan dengan pembeli yang menjadi deklaran CBAM, termasuk tenggat.",
+      "en": "Agree with your buyer, the CBAM declarant, including deadlines.",
+      "zh": "与作为申报人的买家约定格式和期限。"
+     }
+    },
+    {
+     "ikon": "kalkulator",
+     "judul": {
+      "id": "Ukur energi dan produksi",
+      "en": "Meter energy and output",
+      "zh": "计量能耗与产量"
+     },
+     "ket": {
+      "id": "Audit titik ukur dan pasang meter pada proses beremisi terbesar.",
+      "en": "Audit metering points and meter the highest-emitting processes.",
+      "zh": "审查计量点，在排放最高工序装表。"
+     }
+    },
+    {
+     "ikon": "centang",
+     "judul": {
+      "id": "Verifikasi",
+      "en": "Verify",
+      "zh": "核查"
+     },
+     "ket": {
+      "id": "Angka aktual hanya dipakai bila diverifikasi pihak terakreditasi. ISO 14064 saja tidak cukup.",
+      "en": "Actual figures count only if an accredited verifier checks them. ISO 14064 alone is not enough.",
+      "zh": "实际数据须经认可机构核查，仅有ISO 14064不够。"
+     }
+    },
+    {
+     "ikon": "banding",
+     "judul": {
+      "id": "Bandingkan biaya",
+      "en": "Compare costs",
+      "zh": "比较成本"
+     },
+     "ket": {
+      "id": "Hitung biaya dengan data aktual dan dengan nilai baku, lalu putuskan.",
+      "en": "Cost it with actual data and with default values, then decide.",
+      "zh": "分别按实际数据和默认值测算后决定。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "European Commission, Access2Markets: start of the CBAM definitive period",
+     "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+     "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+     "tanggal": "2026-09"
+    }
+   ],
+   "catatan": {
+    "id": "Urutan langkah adalah saran praktik, bukan ketentuan.",
+    "en": "The order is practical advice, not a requirement.",
+    "zh": "步骤顺序为实务建议，并非强制规定。"
+   }
+  }
+ ]
+}

@@ -22,7 +22,7 @@ const muat = (url) => {
   return simpanan.get(url);
 };
 /* Satu berkas per paket; paket menambah namanya di sini. Entri boleh menyebut modul hitungnya (bawaan: grup). */
-const KATALOG = ["ruang_analisis", "ruang_analisis_ekosistem", "ruang_analisis_daerah", "ruang_analisis_investor"];
+const KATALOG = ["ruang_analisis", "ruang_analisis_ekosistem", "ruang_analisis_daerah", "ruang_analisis_investor", "ruang_analisis_buku_warga_usaha", "ruang_analisis_buku_investor_kebijakan", "ruang_analisis_buku_kerja_teknik", "ruang_analisis_buku_desa_pemasok"];
 export const katalog = () => Promise.all(KATALOG.map((f) => muat(`/data/${f}.json`))).then((d) => d.flatMap((x) => x.baris));
 export const ikonGrup = (g) => ({ teknologi: "petir", wilayah: "peta", proyek: "proyek", kebijakan: "palu", pelaku: "direktori", data: "analisis", kabar: "berita", meti: "perisai" })[g] || "grafik";
 

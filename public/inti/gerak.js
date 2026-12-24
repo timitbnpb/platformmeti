@@ -27,7 +27,7 @@ function hitung(el) {
   let terakhir = simpul.data = bentukAngka(akhir, 0);
   const langkah = (kini) => {
     if (el.firstChild !== simpul || simpul.data !== terakhir) return; // halaman sudah menggambar ulang angkanya
-    const p = Math.min(1, (kini - mulai) / 800);
+    const p = Math.min(1, Math.max(0, kini - mulai) / 800); // cap waktu bingkai bisa lebih awal daripada mulai
     terakhir = simpul.data = p < 1 ? bentukAngka(akhir, 1 - (1 - p) ** 3) : akhir;
     if (p < 1) requestAnimationFrame(langkah);
   };

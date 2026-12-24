@@ -7,7 +7,7 @@ export const LAPIS = ["publik", "akun", "anggota", "pengelola", "admin"];
 /* Halaman yang lebih sempit daripada "akun". Selebihnya: publik bila bertanda publik di peta situs, lainnya akun. */
 const SEMPIT = { "/admin": "admin", "/otorisasi": "pengelola", "/portal": "pengelola", "/meti-wilayah-kelola": "pengelola", "/kelola-halaman": "pengelola", "/direktori-anggota": "anggota" };
 /* Usulan halaman yang layak dibuka untuk umum: hanya angka agregat, dokumen resmi, atau informasi organisasi yang memang sudah publik; tanpa data orang. Belum dibuka sampai diputuskan pengurus. */
-export const USULAN_PUBLIK = ["/pasar", "/kebutuhan", "/panduan", "/target", "/regulasi", "/kalender", "/siaran-pers", "/metode", "/sejarah", "/produk-meti", "/meti-wilayah", "/baru"];
+export const USULAN_PUBLIK = ["/pasar", "/kebutuhan", "/pengetahuan", "/panduan", "/target", "/regulasi", "/kalender", "/siaran-pers", "/metode", "/sejarah", "/produk-meti", "/meti-wilayah", "/baru"];
 export const lapisHalaman = (x) => SEMPIT[x.jalur] ?? (x.publik ? "publik" : "akun");
 export const halaman = () => SEMUA.filter((x) => x.jalur !== "/404").map((x) => ({ jalur: x.jalur, ikon: x.ikon, lapis: lapisHalaman(x), usulan: USULAN_PUBLIK.includes(x.jalur) ? "publik" : lapisHalaman(x) }));
 

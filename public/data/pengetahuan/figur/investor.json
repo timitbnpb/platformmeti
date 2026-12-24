@@ -1,0 +1,393 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "analisis": [
+  "bik-inv-patokan",
+  "bik-inv-wilayah",
+  "bik-inv-pengembang",
+  "inv-tarif-lcoe",
+  "inv-sensitivitas",
+  "bik-inv-lelang",
+  "bik-inv-dana-publik",
+  "bik-inv-insentif",
+  "inv-gardu",
+  "potensi-terpakai",
+  "inv-bunga",
+  "inv-impor-pabrik"
+ ],
+ "poin": {
+  "potensi-ebt": "potensi-terpakai",
+  "tambahan-ruptl": "bik-inv-pengembang",
+  "konsentrasi-jamali": "bik-inv-wilayah",
+  "sebaran-panas-bumi": "bik-inv-wilayah",
+  "harga-patokan-tertinggi": "bik-inv-patokan",
+  "pemilihan-langsung": "bik-inv-lelang",
+  "pembiayaan-hijau": "bik-inv-dana-publik",
+  "insentif-dan-harga": "bik-inv-insentif",
+  "rencana-transmisi": "inv-gardu",
+  "uji-sensitivitas": "inv-sensitivitas",
+  "biaya-listrik-banding": "inv-tarif-lcoe",
+  "pabrik-sel-surya": "inv-impor-pabrik"
+ },
+ "diagram": [
+  {
+   "id": "inv-jalur-pemilihan",
+   "jenis": "langkah",
+   "judul": {
+    "id": "Jalur pemilihan langsung sampai beroperasi",
+    "en": "Direct selection through to operation",
+    "zh": "从直接遴选到投运"
+   },
+   "ringkas": {
+    "id": "Urutan kerja untuk PLTS, PLTB, PLTA, dan bioenergi.",
+    "en": "The sequence for solar, wind, hydro and bioenergy.",
+    "zh": "光伏、风电、水电和生物质项目的流程。"
+   },
+   "isi": [
+    {
+     "ikon": "daftar",
+     "judul": {
+      "id": "Seleksi awal",
+      "en": "Pre-qualification",
+      "zh": "资格预审"
+     },
+     "ket": {
+      "id": "PLN menerbitkan daftar penyedia terseleksi tiap 3 bulan. Urus lebih dulu.",
+      "en": "PLN issues a shortlist every 3 months. Apply early.",
+      "zh": "PLN每3个月发布合格供应商名单，应提前办理。"
+     }
+    },
+    {
+     "ikon": "lelang",
+     "judul": {
+      "id": "Pemasukan dokumen",
+      "en": "Bid submission",
+      "zh": "提交文件"
+     },
+     "ket": {
+      "id": "Harga yang ditawarkan tidak boleh melebihi patokan tertinggi.",
+      "en": "The offered price must not exceed the ceiling.",
+      "zh": "报价不得超过上限电价。"
+     }
+    },
+    {
+     "ikon": "transaksi",
+     "judul": {
+      "id": "Tanda tangan PJBL",
+      "en": "Sign the PPA",
+      "zh": "签署购电协议"
+     },
+     "ket": {
+      "id": "Paling lama 180 hari kalender dari pemasukan dokumen.",
+      "en": "At most 180 calendar days from bid submission.",
+      "zh": "自提交文件起最长180个日历日。"
+     }
+    },
+    {
+     "ikon": "kunci",
+     "judul": {
+      "id": "Kunci pendanaan",
+      "en": "Financial close",
+      "zh": "融资关闭"
+     },
+     "ket": {
+      "id": "Uji studi, garansi EPC, dan draf PJBL lewat pihak independen.",
+      "en": "Have studies, EPC guarantees and the PPA independently checked.",
+      "zh": "请独立方核查研究、EPC担保和购电协议。"
+     }
+    },
+    {
+     "ikon": "proyek",
+     "judul": {
+      "id": "Konstruksi",
+      "en": "Construction",
+      "zh": "建设"
+     },
+     "ket": {
+      "id": "PLN melaporkan kemajuan dan TKDN tiap 6 bulan sampai COD.",
+      "en": "PLN reports progress and local content every 6 months until COD.",
+      "zh": "投运前PLN每6个月报告进度和本地成分。"
+     }
+    },
+    {
+     "ikon": "petir",
+     "judul": {
+      "id": "Operasi komersial",
+      "en": "Commercial operation",
+      "zh": "商业运行"
+     },
+     "ket": {
+      "id": "PJBL paling lama 30 tahun sejak COD.",
+      "en": "The PPA runs at most 30 years from COD.",
+      "zh": "购电协议自投运起最长30年。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+     "tanggal": "2022-09-13"
+    },
+    {
+     "nama": "Permen ESDM 5/2025 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+     "tanggal": "2025-03-04"
+    }
+   ],
+   "catatan": {
+    "id": "Langkah kunci pendanaan adalah saran praktik, bukan tahap yang diwajibkan aturan.",
+    "en": "The financial close step is practical advice, not a stage required by the rules.",
+    "zh": "融资关闭一步为实务建议，并非法规要求的阶段。"
+   }
+  },
+  {
+   "id": "inv-cara-pengadaan",
+   "jenis": "banding",
+   "judul": {
+    "id": "Tiga cara harga dan pengadaan",
+    "en": "Three routes for price and procurement",
+    "zh": "三种定价与采购方式"
+   },
+   "ringkas": {
+    "id": "Cek dulu proyek Anda masuk jalur mana.",
+    "en": "Check first which route your project falls under.",
+    "zh": "先确认项目属于哪种方式。"
+   },
+   "isi": [
+    {
+     "ikon": "lelang",
+     "judul": {
+      "id": "Pemilihan langsung",
+      "en": "Direct selection",
+      "zh": "直接遴选"
+     },
+     "ket": {
+      "id": "PLTA, PLTS, PLTB, biomassa, biogas, dan lainnya. Paling lama 180 hari.",
+      "en": "Hydro, solar, wind, biomass, biogas and more. At most 180 days.",
+      "zh": "水电、光伏、风电、生物质、沼气等，最长180天。"
+     }
+    },
+    {
+     "ikon": "sambung",
+     "judul": {
+      "id": "Penunjukan langsung",
+      "en": "Direct appointment",
+      "zh": "直接指定"
+     },
+     "ket": {
+      "id": "Waduk negara, panas bumi pemegang izin, ekspansi, kelebihan listrik. Paling lama 90 hari.",
+      "en": "State reservoirs, licensed geothermal, expansion, excess power. At most 90 days.",
+      "zh": "国有水库、持证地热、扩建、余电，最长90天。"
+     }
+    },
+    {
+     "ikon": "banding",
+     "judul": {
+      "id": "Harga kesepakatan",
+      "en": "Negotiated price",
+      "zh": "协议价格"
+     },
+     "ket": {
+      "id": "PLTA peaker, bahan bakar nabati, dan energi laut: dipilih langsung, harganya wajib disetujui Menteri ESDM.",
+      "en": "Peaking hydro, biofuel and ocean plants: directly selected, price needs the minister's approval.",
+      "zh": "调峰水电、生物燃料和海洋能：直接遴选，价格须经部长批准。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+     "tanggal": "2022-09-13"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "inv-bagi-risiko",
+   "jenis": "banding",
+   "judul": {
+    "id": "Siapa menanggung risiko dalam PJBL",
+    "en": "Who carries which PPA risk",
+    "zh": "购电协议中的风险分担"
+   },
+   "ringkas": {
+    "id": "Pembagian menurut Permen ESDM 5/2025.",
+    "en": "Allocation under MEMR Regulation 5/2025.",
+    "zh": "依据能源部2025年第5号条例。"
+   },
+   "isi": [
+    {
+     "ikon": "transaksi",
+     "judul": {
+      "id": "Nilai tukar",
+      "en": "Exchange rate",
+      "zh": "汇率"
+     },
+     "ket": {
+      "id": "Volatilitas pada PLN, konvertibilitas mata uang pada pengembang.",
+      "en": "Volatility sits with PLN, convertibility with the developer.",
+      "zh": "汇率波动由PLN承担，货币兑换由开发商承担。"
+     }
+    },
+    {
+     "ikon": "peta",
+     "judul": {
+      "id": "Lahan dan izin",
+      "en": "Land and permits",
+      "zh": "土地与许可"
+     },
+     "ket": {
+      "id": "Ada pada pengembang, termasuk izin lingkungan dan tata ruang.",
+      "en": "With the developer, including environmental and spatial permits.",
+      "zh": "由开发商承担，含环评和空间规划许可。"
+     }
+    },
+    {
+     "ikon": "petir",
+     "judul": {
+      "id": "Penyaluran dibatasi",
+      "en": "Curtailment",
+      "zh": "限电"
+     },
+     "ket": {
+      "id": "Deemed dispatch dibayar, kecuali sebabnya pelanggaran grid code oleh pengembang.",
+      "en": "Deemed dispatch is paid unless the developer breached the grid code.",
+      "zh": "按视同调度支付，开发商违反并网规范除外。"
+     }
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "COD terlambat",
+      "en": "Late COD",
+      "zh": "投运延迟"
+     },
+     "ket": {
+      "id": "Dapat terkena denda harian sampai 180 hari.",
+      "en": "Daily penalties can apply for up to 180 days.",
+      "zh": "最长180天可按日罚款。"
+     }
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 5/2025 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+     "tanggal": "2025-03-04"
+    }
+   ],
+   "catatan": null
+  },
+  {
+   "id": "inv-linimasa-aturan",
+   "jenis": "linimasa",
+   "judul": {
+    "id": "Aturan yang membentuk model keuangan",
+    "en": "Rules that shape the financial model",
+    "zh": "影响财务模型的法规"
+   },
+   "ringkas": {
+    "id": "Baca urut sebelum menghitung.",
+    "en": "Read in order before modelling.",
+    "zh": "建模前按顺序阅读。"
+   },
+   "isi": [
+    {
+     "ikon": "regulasi",
+     "judul": {
+      "id": "Perpres 112/2022",
+      "en": "Perpres 112/2022",
+      "zh": "总统条例112/2022"
+     },
+     "ket": {
+      "id": "Harga patokan tertinggi dan cara pengadaan listrik terbarukan.",
+      "en": "Ceiling prices and procurement routes for renewable power.",
+      "zh": "可再生电力上限价格和采购方式。"
+     },
+     "waktu": "2022-09-13"
+    },
+    {
+     "ikon": "pabrik",
+     "judul": {
+      "id": "Permen ESDM 11/2024",
+      "en": "MEMR 11/2024",
+      "zh": "能源部11/2024"
+     },
+     "ket": {
+      "id": "Aturan produk dalam negeri untuk proyek ketenagalistrikan.",
+      "en": "Domestic content rules for power projects.",
+      "zh": "电力项目本地成分规定。"
+     },
+     "waktu": "2024-07-31"
+    },
+    {
+     "ikon": "transaksi",
+     "judul": {
+      "id": "Permen ESDM 5/2025",
+      "en": "MEMR 5/2025",
+      "zh": "能源部5/2025"
+     },
+     "ket": {
+      "id": "Pedoman PJBL: jangka, risiko, dan deemed dispatch.",
+      "en": "PPA rules: term, risks and deemed dispatch.",
+      "zh": "购电协议规则：期限、风险和视同调度。"
+     },
+     "waktu": "2025-03-04"
+    },
+    {
+     "ikon": "menara",
+     "judul": {
+      "id": "RUPTL 2025 sampai 2034",
+      "en": "RUPTL 2025 to 2034",
+      "zh": "RUPTL 2025至2034"
+     },
+     "ket": {
+      "id": "Tambahan 69,5 GW, 61 persen energi terbarukan.",
+      "en": "69.5 GW of additions, 61 percent renewables.",
+      "zh": "新增69.5吉瓦，其中可再生能源61%。"
+     },
+     "waktu": "2025-05-26"
+    },
+    {
+     "ikon": "kalender",
+     "judul": {
+      "id": "Batas relaksasi impor surya",
+      "en": "Solar import relief ends",
+      "zh": "光伏进口放宽到期"
+     },
+     "ket": {
+      "id": "Proyek PLTS yang mendapat relaksasi harus beroperasi paling lambat tanggal ini.",
+      "en": "Solar projects under the relief must reach COD by this date.",
+      "zh": "享受放宽的光伏项目须在此日前投运。"
+     },
+     "waktu": "2026-06-30"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+     "tanggal": "2022-09-13"
+    },
+    {
+     "nama": "Permen ESDM 11/2024 (JDIH ESDM)",
+     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20Nomor%2011%20Tahun%202024.pdf",
+     "tanggal": "2024-07-31"
+    },
+    {
+     "nama": "Permen ESDM 5/2025 (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+     "tanggal": "2025-03-04"
+    },
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

@@ -119,9 +119,11 @@ export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PU
   }
 
   // analisis (Ruang analisis), alat hitung (/alat), dan angka kunci
-  for (const f of ["ruang_analisis", "ruang_analisis_daerah", "ruang_analisis_ekosistem", "ruang_analisis_investor"]) for (const a of baris(data(f)))
+  for (const f of ["ruang_analisis", "ruang_analisis_daerah", "ruang_analisis_ekosistem", "ruang_analisis_investor", "ruang_analisis_buku_warga_usaha", "ruang_analisis_buku_investor_kebijakan", "ruang_analisis_buku_kerja_teknik", "ruang_analisis_buku_desa_pemasok"]) for (const a of baris(data(f)))
     tambah("analisis", b(a.judul.id, a.tanya?.id, "/ruang-analisis?a=" + encodeURIComponent(a.id), [a.judul.en, a.tanya?.en, a.grup], { n: { en: a.judul.en, zh: a.judul.zh }, sn: a.tanya?.en, b: a.bukti }));
   for (const a of ALAT) tambah("alat", b(id[`alat.${a.id}.judul`], id[`alat.${a.id}.ringkas`], "/alat?a=" + a.id, ["alat hitung kalkulator", a.id], { k: `alat.${a.id}.judul` }));
+  for (const k of ["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok"]) { const d = data("pengetahuan/" + k);
+    for (const p of d?.butir || []) tambah("pengetahuan", b(p.judul.id, d.nama.id, `/pengetahuan#${k}-${p.k}`, [p.judul.en, p.isi.id.slice(0, 160)], { n: { en: p.judul.en, zh: p.judul.zh }, sn: d.nama.en })); }
   for (const a of data("angka_kunci")?.angka || []) if (a.nilai != null)
     tambah("angka", b(a.nama.id, `${a.nilai.toLocaleString("id-ID")} ${a.satuan} (${a.tahun})`, a.dipakai_di?.[0] || "/insight", [a.nama.en, a.definisi?.id], { n: { en: a.nama.en, zh: a.nama.zh }, b: a.tingkat_bukti }));
 

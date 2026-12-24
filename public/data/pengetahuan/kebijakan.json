@@ -1,0 +1,1823 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "k": "kebijakan",
+ "nama": {
+  "id": "Pembuat Kebijakan, Akademisi, dan Publik Luas",
+  "en": "Policymakers, Academics and the Public",
+  "zh": "政策制定者、学者与公众"
+ },
+ "tema": [
+  {
+   "k": "target",
+   "nama": {
+    "id": "Target dan capaian",
+    "en": "Targets and progress",
+    "zh": "目标与进展"
+   }
+  },
+  {
+   "k": "rencana",
+   "nama": {
+    "id": "Rencana listrik",
+    "en": "Power planning",
+    "zh": "电力规划"
+   }
+  },
+  {
+   "k": "sosial",
+   "nama": {
+    "id": "Sosial dan lingkungan",
+    "en": "Society and environment",
+    "zh": "社会与环境"
+   }
+  },
+  {
+   "k": "fiskal",
+   "nama": {
+    "id": "Fiskal, karbon, dan data",
+    "en": "Fiscal, carbon and data",
+    "zh": "财政、碳与数据"
+   }
+  },
+  {
+   "k": "hidrogen",
+   "nama": {
+    "id": "Hidrogen dan bahan bakar",
+    "en": "Hydrogen and fuels",
+    "zh": "氢能与燃料"
+   }
+  },
+  {
+   "k": "teknologi",
+   "nama": {
+    "id": "Teknologi, riset, dan dialog",
+    "en": "Technology, research and dialogue",
+    "zh": "技术、研究与对话"
+   }
+  }
+ ],
+ "butir": [
+  {
+   "n": 1,
+   "k": "pp40-kebijakan-energi",
+   "tema": "target",
+   "judul": {
+    "id": "PP 40/2025 menjadi Kebijakan Energi Nasional baru",
+    "en": "GR 40/2025 is the new National Energy Policy",
+    "zh": "第40/2025号政府条例是新的国家能源政策"
+   },
+   "isi": {
+    "id": "PP (Peraturan Pemerintah) 40/2025 berlaku sejak 15 September 2025 dan menggantikan PP 79/2014. Targetnya bauran energi baru dan terbarukan 19 sampai 23% pada 2030 dan 70 sampai 72% pada 2060, sejalan dengan net zero 2060. Saat mengutip target, sebut PP ini, bukan target lama 23% pada 2025.",
+    "en": "GR (Peraturan Pemerintah, government regulation) 40/2025 has applied since 15 September 2025 and replaced GR 79/2014. It targets a new and renewable energy share of 19 to 23% in 2030 and 70 to 72% in 2060, in line with net zero 2060. Cite this regulation, not the old 23% by 2025 target.",
+    "zh": "政府条例（Peraturan Pemerintah）第40/2025号自2025年9月15日起施行，取代第79/2014号。目标为2030年新能源与可再生能源占比19%至23%，2060年70%至72%，与2060年净零一致。引用目标时应以该条例为准，而非旧的2025年23%目标。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "PP 40/2025 tentang Kebijakan Energi Nasional (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/328789",
+     "tanggal": "2025-09-15"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 2,
+   "k": "bauran-triwulan-2026",
+   "tema": "target",
+   "judul": {
+    "id": "Bauran energi terbarukan 2026: periksa periodenya",
+    "en": "Renewable share in 2026: check the period",
+    "zh": "2026年可再生能源占比：注意统计期"
+   },
+   "isi": {
+    "id": "Bauran energi primer 2025 adalah 15,75%. Pada 2026 ESDM menyebut 17,30% untuk triwulan II, dan media melaporkan 16,57% untuk triwulan III. Selalu tulis periode dan sumbernya, karena angka bergerak tiap triwulan.",
+    "en": "The primary energy share was 15.75% in 2025. For 2026 the ministry cited 17.30% for Q2, and media reported 16.57% for Q3. Always state the period and source, because the figure moves every quarter.",
+    "zh": "2025年一次能源占比为15.75%。2026年能源部称二季度为17.30%，媒体报道三季度为16.57%。该数字逐季变化，引用时务必注明时期和来源。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Angka 16,32% tidak ditemukan; 16,32 GW adalah kapasitas terpasang. Capaian 99,21% dari Renstra juga tidak ditemukan. Angka 14,65% untuk 2024 belum diperiksa.",
+    "en": "The 16.32% figure was not found; 16.32 GW is installed capacity. The 99.21% of strategic plan claim was not found either. The 14.65% for 2024 is unchecked.",
+    "zh": "未找到16.32%这一占比，16.32吉瓦是装机容量；完成战略规划99.21%的说法也未找到。2024年14.65%未核实。"
+   },
+   "sumber": [
+    {
+     "nama": "Batavia Pos, mengutip data ESDM",
+     "url": "https://bataviapos.id/wahyono/sumsel-bidik-energi-terbarukan-20-000-mw-untuk-pasok-listrik-kawasan-industri-tanjung-carat/",
+     "tanggal": "2026-12-01"
+    },
+    {
+     "nama": "CNBC Indonesia, pernyataan Dirjen EBTKE",
+     "url": "https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "nama": "Kementerian ESDM, capaian 2025",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat target dan realisasi",
+      "en": "See targets vs actuals",
+      "zh": "查看目标与实际"
+     },
+     "href": "/target"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "k": "dominasi-fosil-2025",
+   "tema": "target",
+   "judul": {
+    "id": "Energi fosil masih sekitar 84% pasokan",
+    "en": "Fossil fuels are still about 84% of supply",
+    "zh": "化石能源仍约占供应的84%"
+   },
+   "isi": {
+    "id": "Dengan bauran terbarukan 15,75% pada 2025, sisanya sekitar 84% berasal dari energi fosil. Ini hitungan selisih dari angka ESDM. Pantau penurunannya bersama kenaikan bauran terbarukan.",
+    "en": "With renewables at 15.75% in 2025, the remaining 84% or so came from fossil fuels. This is derived by subtraction from the ministry figure. Track its decline alongside the renewable share.",
+    "zh": "2025年可再生能源占15.75%，其余约84%为化石能源。此数由能源部数据相减得出。应与可再生占比的上升一并跟踪。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, capaian 2025",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat target dan realisasi",
+      "en": "See targets vs actuals",
+      "zh": "查看目标与实际"
+     },
+     "href": "/target"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "k": "kesenjangan-plts",
+   "tema": "target",
+   "judul": {
+    "id": "Jarak besar antara PLTS terpasang dan wacana 100 GWp",
+    "en": "A wide gap between installed solar and the 100 GWp idea",
+    "zh": "现有光伏与100吉瓦峰值设想差距很大"
+   },
+   "isi": {
+    "id": "Kapasitas PLTS 1.494 MW pada akhir 2025 menurut ESDM, dan 1,59 GWp per Maret 2026 menurut laporan IESR terbitan November 2026. Terhadap wacana 100 GWp pada 2029, masih kurang sekitar 98 GWp. Bedakan wacana dari target resmi RUPTL, yaitu tambahan 17,1 GW sampai 2034.",
+    "en": "Solar capacity was 1,494 MW at end 2025 per the ministry, and 1.59 GWp as of March 2026 per an IESR report published in November 2026. Against the 100 GWp by 2029 idea, about 98 GWp is still missing. Keep that idea apart from the official RUPTL plan of 17.1 GW more by 2034.",
+    "zh": "能源部称2025年底光伏装机1,494兆瓦；IESR于2026年11月发布的报告称截至2026年3月为1.59吉瓦峰值。相对2029年100吉瓦峰值的设想，仍缺约98吉瓦峰值。应区分该设想与RUPTL（国家电力公司供电规划）中至2034年新增17.1吉瓦的正式计划。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "1,59 GWp adalah posisi Maret 2026, bukan akhir 2025. Rincian tambahan 2025 (PLTS 584,7 MW, PLTA 531,2 MW, PLTP 105,2 MW, bioenergi 84,5 MW) belum ditemukan sumbernya.",
+    "en": "1.59 GWp is the March 2026 position, not end 2025. The 2025 additions breakdown (solar 584.7 MW, hydro 531.2 MW, geothermal 105.2 MW, bioenergy 84.5 MW) could not be sourced.",
+    "zh": "1.59吉瓦峰值是2026年3月数据，而非2025年底。2025年分项新增数字未找到来源。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, capaian 2025",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    },
+    {
+     "nama": "Katadata, IESR Indonesia Solar Energy Outlook 2027",
+     "url": "https://katadata.co.id/berita/energi/6afef813b9677/iesr-kapasitas-plts-ri-baru-1-59-gwp-butuh-percepatan-capai-target-100-gwp",
+     "tanggal": "2026-11-19"
+    },
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Hitung PLTS atap",
+      "en": "Estimate rooftop solar",
+      "zh": "估算屋顶光伏"
+     },
+     "href": "/surya"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "k": "distribusi-tambahan-ruptl",
+   "tema": "rencana",
+   "judul": {
+    "id": "Tambahan energi terbarukan RUPTL menumpuk di 2030 sampai 2034",
+    "en": "RUPTL renewable additions are back-loaded to 2030 to 2034",
+    "zh": "RUPTL的可再生新增集中在2030至2034年"
+   },
+   "isi": {
+    "id": "Pada 2025 sampai 2029, RUPTL memuat 27,9 GW: fosil 12,7 GW (45%), energi terbarukan 12,2 GW (44%), dan penyimpanan 3 GW. Pada 2030 sampai 2034 ada 41,6 GW, dengan energi terbarukan dan penyimpanan 37,7 GW serta fosil 3,9 GW. Totalnya 69,5 GW.",
+    "en": "For 2025 to 2029 RUPTL lists 27.9 GW: fossil 12.7 GW (45%), renewables 12.2 GW (44%) and storage 3 GW. For 2030 to 2034 it lists 41.6 GW, of which renewables and storage are 37.7 GW and fossil 3.9 GW. The total is 69.5 GW.",
+    "zh": "RUPTL在2025至2029年安排27.9吉瓦：化石12.7吉瓦（45%）、可再生12.2吉瓦（44%）、储能3吉瓦。2030至2034年为41.6吉瓦，其中可再生与储能37.7吉瓦、化石3.9吉瓦。合计69.5吉瓦。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat daftar proyek RUPTL",
+      "en": "See RUPTL projects",
+      "zh": "查看RUPTL项目"
+     },
+     "href": "/proyek"
+    }
+   ]
+  },
+  {
+   "n": 6,
+   "k": "debat-fosil-dulu",
+   "tema": "rencana",
+   "judul": {
+    "id": "Debat: fosil dulu, terbarukan belakangan",
+    "en": "Debate: fossils first, renewables later",
+    "zh": "争论：先化石、后可再生"
+   },
+   "isi": {
+    "id": "Lembaga riset CREA menilai RUPTL menunda sebagian besar tambahan energi bersih sampai sesudah 2030. Menurut CREA, ini tidak selaras dengan komitmen awal JETP (kemitraan pendanaan transisi energi) soal puncak emisi sebelum 2030 dan jalur 1,5 derajat. Ini pandangan lembaga riset, bukan sikap pemerintah.",
+    "en": "The research group CREA argues RUPTL delays most new clean capacity until after 2030. In its view this conflicts with early JETP (Just Energy Transition Partnership) commitments on peaking emissions before 2030 and with a 1.5 degree path. This is a research view, not government policy.",
+    "zh": "研究机构CREA认为RUPTL把大部分清洁装机推迟到2030年之后，与JETP（公正能源转型伙伴关系）最初的2030年前达峰承诺及1.5度路径不符。这是研究机构观点，并非政府立场。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "CREA, Indonesia's RUPTL 2025-2034: fossils first, renewables later",
+     "url": "https://energyandcleanair.org/publication/indonesias-ruptl-2025-2034-fossils-first-renewables-later/",
+     "tanggal": "2025-09-11"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 7,
+   "k": "listrik-desa",
+   "tema": "rencana",
+   "judul": {
+    "id": "Listrik desa: 5.758 desa belum berlistrik PLN",
+    "en": "Village power: 5,758 villages lack PLN supply",
+    "zh": "农村通电：5,758个村尚无PLN供电"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, per triwulan I 2025 Rasio Desa Berlistrik PLN 93,13% dan Rasio Elektrifikasi PLN 98,51%. Program listrik desa menargetkan 5.758 desa yang belum dialiri PLN pada 2025 sampai 2029. Rasio PLN berbeda dari rasio nasional yang juga menghitung sumber non-PLN.",
+    "en": "According to METI material, in Q1 2025 the PLN village electrification ratio was 93.13% and the PLN household ratio 98.51%. The rural power programme targets 5,758 villages without PLN supply over 2025 to 2029. PLN ratios differ from national ratios, which include non-PLN sources.",
+    "zh": "据METI材料，2025年一季度PLN村通电率93.13%、PLN户通电率98.51%。农村通电计划拟在2025至2029年覆盖5,758个无PLN供电的村。PLN口径与含非PLN电源的全国口径不同。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Jumlah 5.758 desa cocok dengan rilis ESDM, tetapi rasio 93,13% dan 98,51% belum terbaca di sumber primer.",
+    "en": "The 5,758 villages match a ministry release, but the 93.13% and 98.51% ratios were not read in a primary source.",
+    "zh": "5,758个村与能源部新闻稿一致，但两项比率未在原始来源中核实。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat akses listrik desa",
+      "en": "See rural electricity access",
+      "zh": "查看农村用电"
+     },
+     "href": "/akses-energi"
+    }
+   ]
+  },
+  {
+   "n": 8,
+   "k": "panas-bumi-2060",
+   "tema": "target",
+   "judul": {
+    "id": "Peran panas bumi pada 2060",
+    "en": "Geothermal's role in 2060",
+    "zh": "地热在2060年的作用"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, di bawah PP 40/2025 panas bumi ditargetkan 4,9 sampai 5,2% bauran energi nasional pada 2060 sebagai pembangkit beban dasar yang tidak bergantung cuaca. Periksa lampiran PP sebelum mengutip angka ini.",
+    "en": "According to METI material, GR 40/2025 targets geothermal at 4.9 to 5.2% of the national energy mix in 2060 as weather-independent baseload. Check the regulation's annex before quoting this figure.",
+    "zh": "据METI材料，第40/2025号政府条例目标是2060年地热占全国能源结构4.9%至5.2%，作为不受天气影响的基荷电源。引用前请查阅条例附件。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat panas bumi",
+      "en": "See geothermal",
+      "zh": "查看地热"
+     },
+     "href": "/panas-bumi"
+    }
+   ]
+  },
+  {
+   "n": 9,
+   "k": "pltn-ruptl",
+   "tema": "rencana",
+   "judul": {
+    "id": "Nuklir masuk RUPTL: 500 MW",
+    "en": "Nuclear enters RUPTL: 500 MW",
+    "zh": "核电首次列入RUPTL：500兆瓦"
+   },
+   "isi": {
+    "id": "RUPTL 2025 sampai 2034 memuat dua reaktor kecil masing-masing 250 MW, di Sumatera dan Kalimantan, total 500 MW. Unit pertama ditargetkan 2032. Status di rencana belum berarti proyek sudah punya izin atau pendanaan.",
+    "en": "RUPTL 2025 to 2034 lists two small reactors of 250 MW each, in Sumatra and Kalimantan, 500 MW in total. The first is targeted for 2032. Being in the plan does not mean a project has permits or financing.",
+    "zh": "RUPTL 2025至2034列入两座各250兆瓦的小型反应堆，分别位于苏门答腊和加里曼丹，共500兆瓦，首座目标2032年投运。列入规划不代表已获许可或融资。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    },
+    {
+     "nama": "RUPTL PLN 2025 sampai 2034",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "tanggal": "2025"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat nuklir",
+      "en": "See nuclear",
+      "zh": "查看核电"
+     },
+     "href": "/nuklir"
+    }
+   ]
+  },
+  {
+   "n": 10,
+   "k": "kinerja-penurunan-emisi",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Mengukur penurunan emisi",
+    "en": "Measuring emission cuts",
+    "zh": "衡量减排成效"
+   },
+   "isi": {
+    "id": "Pada Desember 2026 ESDM menyebut kapasitas terpasang 15,2 GW memberi penurunan emisi 81,6 juta ton. Menurut bahan METI, total lintas sektor sekitar 196 juta ton menuju target 358 juta ton CO2 pada 2030. Cek cakupan dan tahunnya sebelum membandingkan.",
+    "en": "In December 2026 the ministry said 15.2 GW installed yields an 81.6 million tonne cut. According to METI material, the cross-sector total is about 196 million tonnes against a 2030 target of 358 million tonnes CO2. Check scope and year before comparing.",
+    "zh": "2026年12月能源部称15.2吉瓦装机带来8160万吨减排。据METI材料，跨部门合计约1.96亿吨，2030年目标为3.58亿吨二氧化碳。比较前请核对范围和年份。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Rilis ESDM Januari 2026 mencatat kapasitas 15.630 MW pada akhir 2025, berbeda dari 15,2 GW. Angka 196 dan 358 juta ton belum diperiksa ke dokumen resmi.",
+    "en": "The ministry's January 2026 release records 15,630 MW at end 2025, differing from 15.2 GW. The 196 and 358 million tonne figures are unchecked.",
+    "zh": "能源部2026年1月稿记录2025年底装机15,630兆瓦，与15.2吉瓦不同。1.96亿吨与3.58亿吨未对照官方文件。"
+   },
+   "sumber": [
+    {
+     "nama": "CNBC Indonesia, pernyataan Dirjen EBTKE",
+     "url": "https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "nama": "Kementerian ESDM, capaian 2025",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 11,
+   "k": "rukn-acuan-ruptl",
+   "tema": "rencana",
+   "judul": {
+    "id": "RUKN menjadi acuan RUPTL",
+    "en": "RUKN guides RUPTL",
+    "zh": "RUKN是RUPTL的依据"
+   },
+   "isi": {
+    "id": "RUKN (rencana umum ketenagalistrikan nasional) ditetapkan Menteri ESDM pada 5 Maret 2025 lewat Kepmen 85.K/TL.01/MEM.L/2025. RUPTL PLN disusun mengacu padanya. Jika ingin mengusulkan proyek, periksa dulu kesesuaiannya di kedua dokumen.",
+    "en": "RUKN (the national electricity master plan) was set by the Energy Minister on 5 March 2025 through Decree 85.K/TL.01/MEM.L/2025. PLN's RUPTL follows it. Before proposing a project, check it against both documents.",
+    "zh": "RUKN（国家电力总体规划）由能源部长于2025年3月5日以85.K/TL.01/MEM.L/2025号部长令颁布，PLN的RUPTL据此编制。提出项目前应对照两份文件。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Tanggal 5 Februari 2025 untuk persetujuan DPR atas KEN tidak didukung; laporan ESDM menunjuk persetujuan pimpinan DPR pada 11 September 2024.",
+    "en": "A 5 February 2025 parliamentary approval date for the energy policy is unsupported; a ministry report points to approval by parliamentary leaders on 11 September 2024.",
+    "zh": "国会于2025年2月5日批准能源政策的说法缺乏依据；能源部报告指向2024年9月11日国会领导层同意。"
+   },
+   "sumber": [
+    {
+     "nama": "Listrik Indonesia, penetapan RUKN (Kepmen ESDM 85.K/TL.01/MEM.L/2025)",
+     "url": "https://listrikindonesia.com/detail/16120/pemerintah-tetapkan-rukn-2060-ini-proyeksi-kelistrikan-nasional",
+     "tanggal": "2025"
+    },
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Baca regulasi",
+      "en": "Read regulations",
+      "zh": "查阅法规"
+     },
+     "href": "/regulasi"
+    }
+   ]
+  },
+  {
+   "n": 12,
+   "k": "pltu-dalam-ruptl",
+   "tema": "rencana",
+   "judul": {
+    "id": "PLTU 6,3 GW dan gas 10,3 GW dalam RUPTL",
+    "en": "6.3 GW coal and 10.3 GW gas in RUPTL",
+    "zh": "RUPTL中的6.3吉瓦煤电与10.3吉瓦气电"
+   },
+   "isi": {
+    "id": "RUPTL masih memuat 6,3 GW PLTU batu bara dan 10,3 GW gas. Menurut ESDM, sekitar 3,2 GW PLTU sudah beroperasi dan sisanya sekitar 3,1 GW masih dibangun, sebagai lanjutan rencana lama. Pengecualian PLTU baru diatur dalam Perpres 112/2022.",
+    "en": "RUPTL still lists 6.3 GW of coal and 10.3 GW of gas. The ministry says about 3.2 GW of the coal is already operating and about 3.1 GW is under construction, carried over from the earlier plan. Exceptions for new coal are set in Presidential Regulation (Perpres) 112/2022.",
+    "zh": "RUPTL仍列有6.3吉瓦煤电和10.3吉瓦气电。能源部称约3.2吉瓦煤电已投运，约3.1吉瓦在建，均为上一版规划延续。新煤电的例外情形由第112/2022号总统条例（Perpres）规定。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Pembagian 1,4 GW baru dan 4,9 GW berjalan tidak ditemukan; ESDM menyebut 3,2 GW beroperasi dan 3,1 GW konstruksi.",
+    "en": "The split of 1.4 GW new and 4.9 GW ongoing was not found; the ministry cites 3.2 GW operating and 3.1 GW under construction.",
+    "zh": "未找到新增1.4吉瓦与在建4.9吉瓦的划分；能源部称已投运3.2吉瓦、在建3.1吉瓦。"
+   },
+   "sumber": [
+    {
+     "nama": "Katadata, penjelasan ESDM soal PLTU dalam RUPTL",
+     "url": "https://katadata.co.id/amp/berita/energi/683d43f281975/esdm-sebut-pltu-dalam-ruptl-sudah-beroperasi-dan-kontruksi-tidak-bangun-baru/",
+     "tanggal": "2025-06-02"
+    },
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 13,
+   "k": "transparansi-kuota-atap",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Kuota PLTS atap perlu status yang terbuka",
+    "en": "Rooftop solar quota needs open status",
+    "zh": "屋顶光伏配额应公开状态"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, kajian Kemenko Perekonomian menyarankan status kuota dibuka: dialokasikan, disetujui, diproses, dan sisa. Sebelum mengajukan PLTS atap, tanyakan sisa kuota sistem Anda kepada PLN.",
+    "en": "According to METI material, a study by the Coordinating Ministry for Economic Affairs suggests publishing quota status: allocated, approved, in process and remaining. Before applying for rooftop solar, ask PLN about the remaining quota for your grid system.",
+    "zh": "据METI材料，经济统筹部的研究建议公开配额状态：已分配、已批准、处理中和剩余。申请屋顶光伏前，请向PLN查询所在电网的剩余配额。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Kajian Kemenko Perekonomian tersebut tidak ditemukan.",
+    "en": "The cited study was not found.",
+    "zh": "未找到该研究。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat PLTS atap",
+      "en": "See rooftop solar",
+      "zh": "查看屋顶光伏"
+     },
+     "href": "/surya"
+    }
+   ]
+  },
+  {
+   "n": 14,
+   "k": "pajak-karbon-subsidi",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Harga karbon bisa tergerus subsidi fosil",
+    "en": "Fossil subsidies can blunt the carbon price",
+    "zh": "化石补贴可能抵消碳价信号"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, studi perbandingan, misalnya Indonesia dan Finlandia, menilai sinyal harga karbon Rp30.000 per ton CO2e bisa dinetralkan oleh subsidi energi fosil. Evaluasi pajak karbon sebaiknya melihat harga energi dan subsidi sekaligus.",
+    "en": "According to METI material, comparative studies, such as Indonesia and Finland, find that a carbon price of Rp30,000 per tonne CO2e can be cancelled out by fossil subsidies. Assess carbon tax together with energy prices and subsidies.",
+    "zh": "据METI材料，有比较研究（如印尼与芬兰）认为每吨二氧化碳当量30,000印尼盾的碳价信号可能被化石能源补贴抵消。评估碳税应同时考察能源价格与补贴。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Studi perbandingan yang dimaksud tidak ditemukan.",
+    "en": "The comparative study was not found.",
+    "zh": "未找到所称比较研究。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat karbon",
+      "en": "See carbon",
+      "zh": "查看碳市场"
+     },
+     "href": "/karbon"
+    }
+   ]
+  },
+  {
+   "n": 15,
+   "k": "pajak-defensif-cbam",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Agar pungutan karbon masuk kas Indonesia",
+    "en": "Keeping carbon payments in Indonesia",
+    "zh": "让碳费留在印尼国库"
+   },
+   "isi": {
+    "id": "CBAM adalah pungutan karbon Uni Eropa atas impor barang tertentu. Menurut bahan METI, peneliti Kementerian Keuangan menggagas pajak karbon defensif agar pembayaran eksportir tercatat di Indonesia. Eksportir sebaiknya mulai mendokumentasikan emisi produknya.",
+    "en": "CBAM is the EU carbon charge on certain imported goods. According to METI material, Finance Ministry researchers propose a defensive carbon tax so that exporters pay in Indonesia. Exporters should start documenting product emissions.",
+    "zh": "CBAM是欧盟对部分进口商品征收的碳费用。据METI材料，印尼财政部研究人员提出防御性碳税，使出口商在印尼缴纳。出口企业应着手记录产品排放。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Kajian peneliti Kementerian Keuangan tersebut tidak ditemukan.",
+    "en": "The cited Finance Ministry research was not found.",
+    "zh": "未找到该研究。"
+   },
+   "sumber": [],
+   "tautan": []
+  },
+  {
+   "n": 16,
+   "k": "faktor-emisi-listrik",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Intensitas karbon listrik sebagai tolok ukur",
+    "en": "Grid carbon intensity as a benchmark",
+    "zh": "以电网碳强度为基准"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, intensitas karbon listrik Indonesia 2025 sebesar 705 g CO2e per kWh, turun dari 710 pada 2024, sedangkan Korea Selatan 418. Untuk laporan emisi, pakai faktor emisi resmi per sistem dan sebut sumbernya.",
+    "en": "According to METI material, Indonesia's grid carbon intensity was 705 g CO2e per kWh in 2025, down from 710 in 2024, against 418 for South Korea. For emission reports, use the official factor for your grid system and name the source.",
+    "zh": "据METI材料，2025年印尼电网碳强度为每千瓦时705克二氧化碳当量，低于2024年的710克，韩国为418克。编制排放报告时应使用所在电网的官方排放因子并注明来源。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Angka 705, 710, dan 418 belum terbaca di sumber data.",
+    "en": "The 705, 710 and 418 figures were not read in a data source.",
+    "zh": "705、710与418三个数字未在数据来源中核实。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Hitung emisi",
+      "en": "Calculate emissions",
+      "zh": "计算排放"
+     },
+     "href": "/alat"
+    }
+   ]
+  },
+  {
+   "n": 17,
+   "k": "lapangan-kerja-ruptl",
+   "tema": "sosial",
+   "judul": {
+    "id": "RUPTL memproyeksikan 1,7 juta lapangan kerja",
+    "en": "RUPTL projects 1.7 million jobs",
+    "zh": "RUPTL预计创造170万个岗位"
+   },
+   "isi": {
+    "id": "ESDM memproyeksikan lebih dari 1,7 juta lapangan kerja dari RUPTL 2025 sampai 2034. Media melaporkan 836.696 di pembangkitan, sekitar 91% di antaranya pekerjaan hijau, dan 881.132 di jaringan serta gardu induk. Ini proyeksi, bukan jumlah yang sudah terisi.",
+    "en": "The ministry projects more than 1.7 million jobs from RUPTL 2025 to 2034. Media report 836,696 in generation, about 91% of them green, and 881,132 in networks and substations. These are projections, not filled positions.",
+    "zh": "能源部预计RUPTL 2025至2034将带来170多万个岗位。媒体报道其中发电环节836,696个（约91%为绿色岗位），电网和变电站881,132个。这是预测，并非已落实岗位。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    },
+    {
+     "nama": "Katadata, lapangan kerja hijau dari RUPTL",
+     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
+     "tanggal": "2025-06"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat peluang kerja",
+      "en": "See jobs",
+      "zh": "查看就业"
+     },
+     "href": "/kerja"
+    }
+   ]
+  },
+  {
+   "n": 18,
+   "k": "transisi-berkeadilan",
+   "tema": "sosial",
+   "judul": {
+    "id": "Pensiun PLTU harus adil bagi warga dan pekerja",
+    "en": "Coal retirement must be fair to communities and workers",
+    "zh": "煤电退役须对社区和工人公平"
+   },
+   "isi": {
+    "id": "Pensiun dini PLTU perlu memperhitungkan pekerja, warga sekitar, dan ekonomi daerah. Rencana percontohan PLTU Cirebon-1 dibatalkan pada Desember 2025 dan pemerintah mencari PLTU pengganti. Minta rencana transisi pekerja sejak awal untuk calon pengganti.",
+    "en": "Early coal retirement must account for workers, nearby residents and the local economy. The Cirebon-1 pilot was cancelled in December 2025 and the government is looking for a replacement plant. Ask for a worker transition plan early for any candidate.",
+    "zh": "煤电提前退役须兼顾工人、周边居民和地方经济。Cirebon-1燃煤电厂试点已于2025年12月取消，政府正在寻找替代电厂。对任何候选电厂都应尽早要求工人转岗方案。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Cirebon-1 bukan lagi proyek percontohan yang berjalan; rencananya dibatalkan.",
+    "en": "Cirebon-1 is no longer an active pilot; the plan was cancelled.",
+    "zh": "Cirebon-1已不再是进行中的试点，计划已取消。"
+   },
+   "sumber": [
+    {
+     "nama": "CNBC Indonesia, pensiun dini PLTU Cirebon-1 batal",
+     "url": "https://www.cnbcindonesia.com/news/20251231095418-4-698558/pltu-cirebon-1-batal-pensiun-dini",
+     "tanggal": "2025-12-31"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat transisi PLTU",
+      "en": "See coal transition",
+      "zh": "查看煤电转型"
+     },
+     "href": "/transisi-pltu"
+    }
+   ]
+  },
+  {
+   "n": 19,
+   "k": "penerimaan-warga-panas-bumi",
+   "tema": "sosial",
+   "judul": {
+    "id": "Penerimaan warga menentukan proyek panas bumi",
+    "en": "Community acceptance decides geothermal projects",
+    "zh": "社区接受度决定地热项目成败"
+   },
+   "isi": {
+    "id": "Di beberapa lokasi panas bumi ada penolakan warga. Langkah yang membantu: penjelasan sejak awal, keterbukaan dampak lingkungan, saluran aduan, dan penyaluran bonus produksi yang jelas. Bonus produksi diatur PP 28/2016.",
+    "en": "Some geothermal sites have faced local opposition. What helps: early explanation, openness on environmental impacts, a complaints channel and clear sharing of the production bonus, which is governed by GR 28/2016.",
+    "zh": "部分地热项目遭遇当地反对。有效做法包括：尽早说明、公开环境影响、设投诉渠道、明确分配生产奖金（由第28/2016号政府条例规定）。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Saran praktis dari bahan METI; isi PP 28/2016 tidak dibaca.",
+    "en": "Practical advice from METI material; GR 28/2016 was not read.",
+    "zh": "来自METI材料的实务建议，未阅读第28/2016号条例原文。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat panas bumi",
+      "en": "See geothermal",
+      "zh": "查看地热"
+     },
+     "href": "/panas-bumi"
+    }
+   ]
+  },
+  {
+   "n": 20,
+   "k": "limbah-panel-baterai",
+   "tema": "sosial",
+   "judul": {
+    "id": "Limbah panel surya dan baterai perlu diatur",
+    "en": "Solar panel and battery waste needs rules",
+    "zh": "光伏板与电池废弃物需规范"
+   },
+   "isi": {
+    "id": "Makin banyak PLTS dan baterai penyimpanan berarti makin banyak limbah di akhir umur pakai. Baterai berkobalt, nikel, atau litium perlu dikelola sebagai limbah B3 (bahan berbahaya dan beracun) menurut PP 22/2021. Masukkan biaya pengumpulan dan daur ulang dalam rencana proyek.",
+    "en": "More solar and battery storage means more end-of-life waste. Batteries containing cobalt, nickel or lithium need handling as B3 (hazardous and toxic) waste under GR 22/2021. Budget collection and recycling into project plans.",
+    "zh": "光伏与储能增多意味着寿命终期废弃物增加。含钴、镍、锂的电池应按第22/2021号政府条例作为B3（危险有毒）废弃物管理。项目规划中应计入回收处理费用。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": []
+  },
+  {
+   "n": 21,
+   "k": "udara-pm25-kesehatan",
+   "tema": "sosial",
+   "judul": {
+    "id": "Pembakaran fosil, PM2,5, dan kesehatan",
+    "en": "Fossil combustion, PM2.5 and health",
+    "zh": "化石燃烧、PM2.5与健康"
+   },
+   "isi": {
+    "id": "WHO menjelaskan paparan PM2,5 (partikel sangat halus) menyebabkan penyakit jantung, pernapasan, dan kanker paru. Pembakaran batu bara dan minyak ikut mencemari udara. Masukkan dampak kesehatan saat membandingkan biaya pilihan energi.",
+    "en": "WHO explains that exposure to PM2.5 (very fine particles) causes heart and lung disease and lung cancer. Burning coal and oil adds to air pollution. Include health impacts when comparing energy options.",
+    "zh": "世卫组织指出，暴露于PM2.5（细颗粒物）会导致心血管与呼吸系统疾病及肺癌。燃煤燃油加剧空气污染。比较能源方案成本时应计入健康影响。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "WHO, lembar fakta polusi udara luar ruang",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health",
+     "tanggal": "2026-12-23"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 22,
+   "k": "ruu-ebet",
+   "tema": "fiskal",
+   "judul": {
+    "id": "RUU EBET ditunggu sebagai payung hukum",
+    "en": "The EBET bill is awaited as a legal umbrella",
+    "zh": "新能源与可再生能源法案备受期待"
+   },
+   "isi": {
+    "id": "RUU EBET (Rancangan Undang-Undang Energi Baru dan Energi Terbarukan) diharapkan memberi kepastian setingkat undang-undang lintas pemerintahan. Menurut arsip data situs, statusnya masih pembahasan pada September 2026. Periksa status terbaru di DPR.",
+    "en": "The EBET bill (New Energy and Renewable Energy Bill) is expected to give statute-level certainty across governments. Site records show it was still under discussion in September 2026. Check the current status with parliament.",
+    "zh": "EBET法案（新能源与可再生能源法案）有望提供跨届政府的法律层级确定性。本站记录显示2026年9月仍在审议中。请向国会核实最新状态。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Pantau proses kebijakan",
+      "en": "Track policy process",
+      "zh": "跟踪政策进程"
+     },
+     "href": "/kebijakan"
+    }
+   ]
+  },
+  {
+   "n": 23,
+   "k": "persetujuan-lingkungan",
+   "tema": "sosial",
+   "judul": {
+    "id": "Proyek energi terbarukan tetap perlu persetujuan lingkungan",
+    "en": "Renewable projects still need environmental approval",
+    "zh": "可再生项目仍需环境许可"
+   },
+   "isi": {
+    "id": "Proyek energi terbarukan tetap wajib memenuhi ketentuan lingkungan menurut PP 22/2021, misalnya Amdal atau UKL-UPL sesuai skala. Di kawasan ekonomi khusus bisa berlaku RKL-RPL rinci. Tentukan jenis dokumennya sebelum menyusun jadwal.",
+    "en": "Renewable projects must still meet environmental rules under GR 22/2021, such as Amdal (environmental impact assessment) or UKL-UPL (lighter management plan) by scale. Special economic zones may use a detailed RKL-RPL. Settle the document type before scheduling.",
+    "zh": "可再生能源项目仍须依第22/2021号政府条例履行环保要求，按规模编制Amdal（环评）或UKL-UPL（简化环境管理文件）。经济特区可能适用详细RKL-RPL。排期前先确定文件类型。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Cek izin lingkungan",
+      "en": "Check environmental permits",
+      "zh": "查看环评"
+     },
+     "href": "/perizinan"
+    }
+   ]
+  },
+  {
+   "n": 24,
+   "k": "peran-masyarakat-sipil",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Organisasi profesi menjaga dialog banyak pihak",
+    "en": "Professional associations keep dialogue open",
+    "zh": "行业协会维系多方对话"
+   },
+   "isi": {
+    "id": "Organisasi nirlaba seperti METI dapat mempertemukan pemerintah, akademisi, industri, dan warga. Agar dipercaya, sampaikan sumber data dan kepentingan anggota secara terbuka.",
+    "en": "Non-profits such as METI can bring together government, academics, industry and citizens. To stay credible, disclose data sources and member interests.",
+    "zh": "METI等非营利组织可联结政府、学界、产业与公民社会。要取得信任，应公开数据来源和会员利益关系。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Kenali METI",
+      "en": "About METI",
+      "zh": "了解METI"
+     },
+     "href": "/tentang"
+    }
+   ]
+  },
+  {
+   "n": 25,
+   "k": "insentif-pajak-biaya-manfaat",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Insentif pajak perlu diuji biaya dan manfaatnya",
+    "en": "Tax incentives need cost-benefit checks",
+    "zh": "税收优惠需做成本效益评估"
+   },
+   "isi": {
+    "id": "Tax holiday dan tax allowance mengurangi penerimaan pajak dalam jangka pendek. Ukur apakah investasi, lapangan kerja, dan manfaatnya sepadan. Periksa juga masa berlaku fasilitas sebelum memasukkannya ke hitungan proyek.",
+    "en": "Tax holidays and allowances reduce tax revenue in the short term. Measure whether the investment, jobs and benefits justify it. Also check the facility's validity period before counting on it.",
+    "zh": "免税期和税收抵扣短期内会减少税收。应衡量投资、就业和收益是否相称。计入项目测算前还须确认优惠有效期。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat investasi",
+      "en": "See investment",
+      "zh": "查看投资"
+     },
+     "href": "/investasi"
+    }
+   ]
+  },
+  {
+   "n": 26,
+   "k": "ketimpangan-antarpulau",
+   "tema": "rencana",
+   "judul": {
+    "id": "Ketimpangan energi antarpulau",
+    "en": "Energy gaps between islands",
+    "zh": "岛屿间能源不均衡"
+   },
+   "isi": {
+    "id": "Jika beban dan proyek baru terus terpusat di Jawa dan Bali, kawasan timur bisa tertinggal. Interkoneksi antarpulau dan pembangkit lokal perlu berjalan bersamaan. Bandingkan data per provinsi sebelum menyusun usulan.",
+    "en": "If demand and new projects stay concentrated in Java and Bali, the east may fall behind. Inter-island links and local generation need to advance together. Compare provincial data before drafting proposals.",
+    "zh": "若负荷与新项目持续集中在爪哇和巴厘，东部地区可能落后。岛际联网与本地电源需同步推进。提出建议前请比较各省数据。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat wilayah",
+      "en": "See regions",
+      "zh": "查看地区"
+     },
+     "href": "/wilayah"
+    }
+   ]
+  },
+  {
+   "n": 27,
+   "k": "pemanfaatan-langsung-panas-bumi",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Energi bersih juga dipakai di luar listrik",
+    "en": "Clean energy has uses beyond power",
+    "zh": "清洁能源的非电利用"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, riset perguruan tinggi, misalnya tentang booster panas bumi untuk pertanian dan pangan di IKN, menunjukkan potensi pemanfaatan langsung. Contoh lain agrivoltaik: panel surya berbagi lahan dengan tanaman.",
+    "en": "According to METI material, university research, for example on a geothermal booster for farming and food security in the new capital (IKN), points to direct-use potential. Another example is agrivoltaics, where panels share land with crops.",
+    "zh": "据METI材料，高校研究（如面向新首都IKN农业与粮食安全的地热增压装置）显示出直接利用潜力。另一例是农光互补，光伏板与作物共用土地。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Riset booster panas bumi untuk IKN tidak ditemukan.",
+    "en": "The IKN geothermal booster research was not found.",
+    "zh": "未找到IKN地热增压研究。"
+   },
+   "sumber": [],
+   "tautan": []
+  },
+  {
+   "n": 28,
+   "k": "keberlanjutan-aset-hibah",
+   "tema": "sosial",
+   "judul": {
+    "id": "Aset hibah energi terbarukan harus dirawat",
+    "en": "Granted renewable assets must be maintained",
+    "zh": "受赠可再生资产须持续维护"
+   },
+   "isi": {
+    "id": "Pada Desember 2026 ESDM menyerahkan 6.680 unit infrastruktur energi terbarukan senilai Rp90,89 miliar kepada 17 provinsi dan 24 kabupaten atau kota. Pemda perlu menyiapkan anggaran perawatan, suku cadang, dan tenaga lokal terlatih sejak serah terima.",
+    "en": "In December 2026 the ministry handed over 6,680 renewable energy units worth Rp90.89 billion to 17 provinces and 24 regencies or cities. Local governments need a maintenance budget, spare parts and trained local staff from the handover.",
+    "zh": "2026年12月能源部向17个省和24个县市移交6,680套可再生能源设施，价值908.9亿印尼盾。地方政府应自移交起安排维护预算、备件和本地培训人员。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Nilainya Rp90,89 miliar, bukan Rp908,9 miliar.",
+    "en": "The value is Rp90.89 billion, not Rp908.9 billion.",
+    "zh": "金额为908.9亿印尼盾，而非9089亿。"
+   },
+   "sumber": [
+    {
+     "nama": "Kontan, serah terima hibah infrastruktur EBT",
+     "url": "https://industri.kontan.co.id/news/esdm-serahkan-hibah-infrastruktur-ebt-ke-17-provinsi-senilai-rp-9089-miliar",
+     "tanggal": "2026-12-07"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat energi desa",
+      "en": "See village energy",
+      "zh": "查看乡村能源"
+     },
+     "href": "/desa-energi"
+    }
+   ]
+  },
+  {
+   "n": 29,
+   "k": "diplomasi-energi",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Kerja sama internasional sebagai jalur dana dan teknologi",
+    "en": "International cooperation brings finance and technology",
+    "zh": "国际合作带来资金与技术"
+   },
+   "isi": {
+    "id": "Kemitraan energi Indonesia dan Jerman, pendanaan JETP, dan forum iklim seperti COP dapat menjadi jalur alih teknologi dan pembiayaan. Bedakan komitmen dana dengan dana yang sudah cair.",
+    "en": "The Indonesia-Germany energy partnership, JETP financing and climate forums such as COP can channel technology transfer and finance. Separate pledged money from disbursed money.",
+    "zh": "印尼与德国能源伙伴关系、JETP融资及COP等气候论坛，是技术转让和融资渠道。须区分承诺资金与实际到位资金。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat JETP",
+      "en": "See JETP",
+      "zh": "查看JETP"
+     },
+     "href": "/investasi"
+    }
+   ]
+  },
+  {
+   "n": 30,
+   "k": "komoditas-eudr",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Komoditas dan bioenergi harus memenuhi aturan anti-deforestasi",
+    "en": "Commodities and bioenergy must meet anti-deforestation rules",
+    "zh": "大宗商品与生物能源须符合零毁林规定"
+   },
+   "isi": {
+    "id": "EUDR, aturan antideforestasi Uni Eropa, berlaku 30 Desember 2026 untuk pelaku usaha besar dan menengah, dan 30 Juni 2027 untuk sebagian pelaku kecil. Eksportir komoditas tercakup perlu menyiapkan data asal lahan dan bukti bebas deforestasi.",
+    "en": "The EUDR, the EU deforestation regulation, applies from 30 December 2026 to large and medium operators and from 30 June 2027 to some smaller ones. Exporters of covered commodities need land-origin data and deforestation-free evidence.",
+    "zh": "欧盟零毁林条例（EUDR）自2026年12月30日起适用于大中型经营者，部分小型经营者为2027年6月30日。涉及商品的出口商需备好地块来源数据和无毁林证明。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Komisi Eropa, Access2Markets: penundaan EUDR",
+     "url": "https://trade.ec.europa.eu/access-to-markets/en/news/delay-until-december-2026-and-other-developments-implementation-eudr-regulation",
+     "tanggal": "2026-01-28"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 31,
+   "k": "peta-jalan-hidrogen",
+   "tema": "hidrogen",
+   "judul": {
+    "id": "Peta jalan hidrogen dan amonia (RHAN)",
+    "en": "Hydrogen and ammonia roadmap (RHAN)",
+    "zh": "氢氨路线图（RHAN）"
+   },
+   "isi": {
+    "id": "ESDM meluncurkan RHAN pada 15 April 2025 dengan tiga tahap: inisiasi 2025 sampai 2034, pengembangan 2035 sampai 2045, dan percepatan 2045 sampai 2060. Gunakan tahap ini untuk menilai waktu rencana usaha Anda.",
+    "en": "The ministry launched RHAN on 15 April 2025 with three phases: initiation 2025 to 2034, development 2035 to 2045 and acceleration 2045 to 2060. Use these phases to time your business plans.",
+    "zh": "能源部于2025年4月15日发布RHAN，分三阶段：起步2025至2034年，发展2035至2045年，加速2045至2060年。可据此安排业务时间表。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Pembagian tahap dalam bahan (sampai 2030, 2030 sampai 2040, 2040 sampai 2060) dibetulkan mengikuti pemberitaan peluncuran RHAN.",
+    "en": "The phase years in the material (to 2030, 2030 to 2040, 2040 to 2060) were corrected to match reporting on the RHAN launch.",
+    "zh": "材料中的阶段年份已按RHAN发布报道更正。"
+   },
+   "sumber": [
+    {
+     "nama": "Listrik Indonesia, sosialisasi RHAN",
+     "url": "https://listrikindonesia.com/detail/18479/esdm-gelar-sosialisasi-rhan-dan-persiapan-road-to-ghes-2026-untuk-perkuat-ekosistem-hidrogen-nasional",
+     "tanggal": "2025"
+    },
+    {
+     "nama": "Paparan RHAN Kementerian ESDM (dimuat IESR)",
+     "url": "https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf",
+     "tanggal": "2025-09-12"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat hidrogen",
+      "en": "See hydrogen",
+      "zh": "查看氢能"
+     },
+     "href": "/hidrogen"
+    }
+   ]
+  },
+  {
+   "n": 32,
+   "k": "kebutuhan-hidrogen-2060",
+   "tema": "hidrogen",
+   "judul": {
+    "id": "Kebutuhan hidrogen 2060 masih beragam perkiraannya",
+    "en": "2060 hydrogen demand estimates differ",
+    "zh": "2060年氢需求预测不一"
+   },
+   "isi": {
+    "id": "Paparan RHAN pada September 2025 menyebut kebutuhan 11,7 juta ton hidrogen per tahun pada 2060, sedangkan angka lain menyebut 9,9 juta ton. Investasi swasta yang disebut untuk hidrogen hijau sekitar USD 25,2 miliar pada 2031 sampai 2060. Sebut sumbernya saat mengutip.",
+    "en": "A September 2025 RHAN presentation puts 2060 demand at 11.7 million tonnes a year, while another figure is 9.9 million. Private investment cited for green hydrogen is about USD 25.2 billion over 2031 to 2060. Name the source when quoting.",
+    "zh": "2025年9月的RHAN报告称2060年年需求1170万吨，另有990万吨的说法。所称绿氢私人投资约252亿美元（2031至2060年）。引用时请注明来源。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Angka 32,6 juta ton (2060) dan 1,8 juta ton (2022) tidak ditemukan.",
+    "en": "The 32.6 million tonne (2060) and 1.8 million tonne (2022) figures were not found.",
+    "zh": "未找到3260万吨（2060年）和180万吨（2022年）这两个数字。"
+   },
+   "sumber": [
+    {
+     "nama": "Paparan RHAN Kementerian ESDM (dimuat IESR)",
+     "url": "https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf",
+     "tanggal": "2025-09-12"
+    },
+    {
+     "nama": "VOI, kebutuhan investasi hidrogen",
+     "url": "https://voi.id/en/amp/408068",
+     "tanggal": "2024"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat hidrogen",
+      "en": "See hydrogen",
+      "zh": "查看氢能"
+     },
+     "href": "/hidrogen"
+    }
+   ]
+  },
+  {
+   "n": 33,
+   "k": "pengguna-hidrogen",
+   "tema": "hidrogen",
+   "judul": {
+    "id": "Siapa calon pengguna hidrogen dan amonia",
+    "en": "Who may use hydrogen and ammonia",
+    "zh": "氢与氨的潜在用户"
+   },
+   "isi": {
+    "id": "Calon pengguna: pabrik pupuk, kilang, metanol, baja rendah emisi, campuran gas pipa, kapal laut, serta campuran bahan bakar di PLTU dan PLTG. Mulai dari pembeli yang sudah memakai hidrogen hari ini, seperti pupuk dan kilang.",
+    "en": "Potential users: fertiliser plants, refineries, methanol, low-emission steel, blending into gas pipelines, shipping, and co-firing in coal and gas plants. Start with buyers already using hydrogen, such as fertiliser and refining.",
+    "zh": "潜在用户包括化肥厂、炼厂、甲醇、低排放钢铁、天然气管道掺混、航运以及煤电气电掺烧。可先从已在用氢的化肥和炼厂入手。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": []
+  },
+  {
+   "n": 34,
+   "k": "tantangan-hidrogen-hijau",
+   "tema": "hidrogen",
+   "judul": {
+    "id": "Hidrogen hijau masih mahal",
+    "en": "Green hydrogen is still expensive",
+    "zh": "绿氢成本仍高"
+   },
+   "isi": {
+    "id": "Hidrogen dari elektrolisis masih mahal. Yang dibutuhkan: listrik terbarukan murah, elektroliser lebih terjangkau, riset katalis lokal, standar keselamatan gas, dan kepastian aturan bahan bakar. Hitung biaya listrik lebih dulu karena itu komponen besar.",
+    "en": "Hydrogen from electrolysis is still costly. Needed: cheap renewable power, cheaper electrolysers, local catalyst research, gas safety standards and clear fuel rules. Work out electricity cost first, as it is a major component.",
+    "zh": "电解制氢成本仍高。需要低价可再生电力、更便宜的电解槽、本地催化剂研究、气体安全标准和明确的燃料法规。应先测算占比很大的电费。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": []
+  },
+  {
+   "n": 35,
+   "k": "hidrogen-dalam-iku",
+   "tema": "hidrogen",
+   "judul": {
+    "id": "Target hidrogen masuk kinerja Ditjen EBTKE 2026",
+    "en": "Hydrogen target in the 2026 directorate KPIs",
+    "zh": "氢能目标列入2026年考核指标"
+   },
+   "isi": {
+    "id": "Indikator kinerja Ditjen EBTKE 2026 memuat target produksi hidrogen 199 ton. Pemerintah juga menggelar forum ekosistem hidrogen (GHES) pada Juli 2026. Pantau capaian pada laporan kinerja akhir tahun.",
+    "en": "The 2026 key performance indicators of the renewable energy directorate (Ditjen EBTKE) include a 199 tonne hydrogen output target. A hydrogen ecosystem summit (GHES) was also set for July 2026. Check results in the year-end performance report.",
+    "zh": "新能源与可再生能源总局（Ditjen EBTKE）2026年考核指标包含199吨氢产量目标。政府并安排2026年7月举行氢能生态峰会（GHES）。成效请查年终绩效报告。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Indikator yang terbaca menyebut hidrogen 199 ton, tidak khusus hidrogen hijau.",
+    "en": "The indicator read refers to 199 tonnes of hydrogen, not specifically green hydrogen.",
+    "zh": "所见指标为199吨氢，并未限定绿氢。"
+   },
+   "sumber": [
+    {
+     "nama": "Listrik Indonesia, target hidrogen dalam IKU 2026",
+     "url": "https://listrikindonesia.com/detail/20652/kesdm-siapkan-pp-tata-kelola-hidrogen-target-produksi-199-ton",
+     "tanggal": "2026-07-17"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 36,
+   "k": "mandatori-b50",
+   "tema": "hidrogen",
+   "judul": {
+    "id": "Mandatori B50 sejak 1 Juli 2026",
+    "en": "B50 mandate since 1 July 2026",
+    "zh": "2026年7月1日起强制B50"
+   },
+   "isi": {
+    "id": "Kepmen ESDM 257.K/EK.01/MEM.E/2026 mewajibkan campuran biodiesel 50% pada solar mulai 1 Juli 2026, dalam kerangka pembiayaan BPDP (Badan Pengelola Dana Perkebunan). Stok B40 masih boleh disalurkan sampai 30 September 2026. Pengguna mesin diesel sebaiknya memeriksa anjuran pabrikan.",
+    "en": "Energy Ministry Decree 257.K/EK.01/MEM.E/2026 requires a 50% biodiesel blend in diesel from 1 July 2026, within financing by BPDP (the plantation fund agency). B40 stock could be distributed until 30 September 2026. Diesel engine users should check manufacturer guidance.",
+    "zh": "能源部第257.K/EK.01/MEM.E/2026号令规定自2026年7月1日起柴油掺混50%生物柴油，纳入BPDP（种植园基金管理局）资助框架。B40库存可销售至2026年9月30日。柴油机用户应查阅厂商建议。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Kontan, Kepmen ESDM 257.K/EK.01/MEM.E/2026",
+     "url": "https://industri.kontan.co.id/news/bahlil-resmi-terbitkan-kepmen-soal-b50-yang-berlaku-1-juli-begini-poin-pentingnya",
+     "tanggal": "2026-06-30"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat bioenergi",
+      "en": "See bioenergy",
+      "zh": "查看生物能源"
+     },
+     "href": "/bioenergi"
+    }
+   ]
+  },
+  {
+   "n": 37,
+   "k": "pltu-sampai-2034",
+   "tema": "rencana",
+   "judul": {
+    "id": "RUPTL bertumpu pada cofiring, bukan penghentian PLTU",
+    "en": "RUPTL relies on co-firing, not coal shutdowns",
+    "zh": "RUPTL依靠掺烧而非关停煤电"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, RUPTL sampai 2034 tidak memuat penghentian operasi PLTU. Strateginya cofiring biomassa (mencampur biomassa dengan batu bara) dan mengurangi tambahan kapasitas fosil. Peta jalan transisi ketenagalistrikan diatur Permen ESDM 10/2025.",
+    "en": "According to METI material, RUPTL to 2034 includes no coal plant shutdowns. The approach is biomass co-firing (burning biomass with coal) and fewer new fossil additions. The power sector transition roadmap is set by Energy Ministry Regulation 10/2025.",
+    "zh": "据METI材料，至2034年的RUPTL未安排煤电关停，策略是生物质掺烧并减少新增化石装机。电力转型路线图由能源部第10/2025号部令规定。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat transisi PLTU",
+      "en": "See coal transition",
+      "zh": "查看煤电转型"
+     },
+     "href": "/transisi-pltu"
+    }
+   ]
+  },
+  {
+   "n": 38,
+   "k": "pensiun-dini-cirebon",
+   "tema": "rencana",
+   "judul": {
+    "id": "Pensiun dini PLTU: Cirebon-1 batal, pengganti dicari",
+    "en": "Early retirement: Cirebon-1 dropped, replacement sought",
+    "zh": "提前退役：Cirebon-1取消，另寻替代"
+   },
+   "isi": {
+    "id": "Pemerintah membatalkan pensiun dini PLTU Cirebon-1 pada Desember 2025 dan mengkaji PLTU lain yang lebih layak. Pelajarannya: biaya, umur pembangkit, kontrak, dan keandalan sistem harus dihitung sebelum memilih.",
+    "en": "The government dropped early retirement of Cirebon-1 in December 2025 and is studying other, more suitable plants. The lesson: weigh cost, plant age, contracts and system reliability before choosing.",
+    "zh": "政府于2025年12月取消Cirebon-1提前退役，正研究更合适的其他电厂。启示是：选择前须权衡成本、机组年龄、合同和系统可靠性。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Cirebon-1 sudah batal dipensiunkan, sehingga bukan lagi percontohan berjalan.",
+    "en": "Cirebon-1's early retirement was cancelled, so it is no longer a running pilot.",
+    "zh": "Cirebon-1提前退役已取消，不再是进行中的试点。"
+   },
+   "sumber": [
+    {
+     "nama": "CNBC Indonesia, pensiun dini PLTU Cirebon-1 batal",
+     "url": "https://www.cnbcindonesia.com/news/20251231095418-4-698558/pltu-cirebon-1-batal-pensiun-dini",
+     "tanggal": "2025-12-31"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat transisi PLTU",
+      "en": "See coal transition",
+      "zh": "查看煤电转型"
+     },
+     "href": "/transisi-pltu"
+    }
+   ]
+  },
+  {
+   "n": 39,
+   "k": "penyimpanan-skala-jaringan",
+   "tema": "teknologi",
+   "judul": {
+    "id": "10,3 GW penyimpanan energi dalam RUPTL",
+    "en": "10.3 GW of storage in RUPTL",
+    "zh": "RUPTL中的10.3吉瓦储能"
+   },
+   "isi": {
+    "id": "RUPTL memuat sekitar 10,3 GW penyimpanan, berupa PLTA pompa (PHES) dan baterai (BESS), dengan 3 GW pada lima tahun pertama. Ini menandai bahwa fleksibilitas jaringan ikut dibangun, bukan hanya pembangkit.",
+    "en": "RUPTL lists about 10.3 GW of storage, pumped hydro (PHES) and batteries (BESS), with 3 GW in the first five years. It shows grid flexibility is being built alongside generation.",
+    "zh": "RUPTL列有约10.3吉瓦储能，包括抽水蓄能（PHES）和电池（BESS），其中前五年3吉瓦，表明除电源外也在建设电网灵活性。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 40,
+   "k": "smart-grid-vre",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Jaringan pintar untuk surya dan angin",
+    "en": "Smart grids for solar and wind",
+    "zh": "面向风光的智能电网"
+   },
+   "isi": {
+    "id": "RUPTL menambah 17,1 GW surya dan 7,2 GW angin, atau 24,3 GW energi terbarukan variabel (tergantung cuaca). Meteran pintar, penyimpanan, prakiraan cuaca, dan pengendalian digital membantu menjaga pasokan tetap stabil.",
+    "en": "RUPTL adds 17.1 GW solar and 7.2 GW wind, 24.3 GW of variable renewables that depend on weather. Smart meters, storage, forecasting and digital control help keep supply stable.",
+    "zh": "RUPTL新增光伏17.1吉瓦、风电7.2吉瓦，共24.3吉瓦随天气波动的可再生能源。智能电表、储能、预测和数字化控制有助于稳定供电。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat sistem kelistrikan",
+      "en": "See the power system",
+      "zh": "查看电力系统"
+     },
+     "href": "/sistem"
+    }
+   ]
+  },
+  {
+   "n": 41,
+   "k": "riset-baterai-sel-surya",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Riset daur ulang baterai dan sel surya baru",
+    "en": "Research on battery recycling and new solar cells",
+    "zh": "电池回收与新型太阳电池研究"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, BRIN dan perguruan tinggi mengembangkan daur ulang baterai dan material sel surya seperti perovskit. Sebelum mengandalkannya untuk bisnis, periksa tingkat kesiapan teknologinya.",
+    "en": "According to METI material, the national research agency BRIN and universities are working on battery recycling and solar materials such as perovskite. Check technology readiness before relying on it commercially.",
+    "zh": "据METI材料，国家研究创新署（BRIN）和高校正研发电池回收及钙钛矿等太阳电池材料。商业应用前应确认技术成熟度。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Buka pustaka",
+      "en": "Open the library",
+      "zh": "打开文库"
+     },
+     "href": "/pustaka"
+    }
+   ]
+  },
+  {
+   "n": 42,
+   "k": "gasifikasi-ccs",
+   "tema": "hidrogen",
+   "judul": {
+    "id": "Hidrogen dari gasifikasi dengan penangkapan karbon",
+    "en": "Hydrogen from gasification with carbon capture",
+    "zh": "气化结合碳捕集制氢"
+   },
+   "isi": {
+    "id": "Menurut bahan METI, RHAN juga mengkaji hidrogen rendah karbon dari gasifikasi biomassa dan batu bara yang dipadukan dengan CCS (penangkapan dan penyimpanan karbon). Tanyakan berapa karbon yang benar-benar tertangkap dan di mana disimpan.",
+    "en": "According to METI material, RHAN also examines low-carbon hydrogen from biomass and coal gasification with CCS (carbon capture and storage). Ask how much carbon is actually captured and where it is stored.",
+    "zh": "据METI材料，RHAN还研究以生物质和煤气化结合CCS（碳捕集与封存）制取低碳氢。应追问实际捕集量与封存地点。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": []
+  },
+  {
+   "n": 43,
+   "k": "portal-data-terbuka",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Portal terbuka untuk kuota, proyek, dan TKDN",
+    "en": "An open portal for quotas, projects and local content",
+    "zh": "公开配额、项目与本地成分的门户"
+   },
+   "isi": {
+    "id": "Publik dan peneliti terbantu bila sisa kuota PLTS atap, kemajuan proyek, dan capaian TKDN (tingkat komponen dalam negeri) tersedia di satu tempat. Usulkan format data yang bisa diunduh, bertanggal, dan bersumber.",
+    "en": "The public and researchers would benefit if remaining rooftop solar quota, project progress and TKDN (local content level) were available in one place. Propose downloadable, dated and sourced data.",
+    "zh": "若屋顶光伏剩余配额、项目进度和TKDN（本地成分比例）能集中公开，将利于公众与研究者。建议提供可下载、注明日期和来源的数据。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat data terbuka",
+      "en": "See open data",
+      "zh": "查看开放数据"
+     },
+     "href": "/data"
+    }
+   ]
+  },
+  {
+   "n": 44,
+   "k": "metode-hitung-bauran",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Jangan campur bauran energi primer dan bauran listrik",
+    "en": "Do not mix primary-energy and electricity shares",
+    "zh": "勿混淆一次能源占比与发电占比"
+   },
+   "isi": {
+    "id": "Bauran energi primer mencakup seluruh pasokan energi, termasuk bahan bakar transportasi. Bauran listrik hanya menghitung pembangkitan. Contoh: 15,75% energi primer pada 2025, sedangkan target RUPTL untuk listrik 34,3% pada 2034. Tulis jenis dan periode di setiap angka.",
+    "en": "The primary energy share covers all supply, including transport fuels. The electricity share counts power generation only. Example: 15.75% of primary energy in 2025, while the RUPTL electricity target is 34.3% in 2034. Label each figure with type and period.",
+    "zh": "一次能源占比涵盖全部能源供应（含交通燃料），发电占比仅计电力。例如2025年一次能源占比15.75%，而RUPTL发电目标为2034年34.3%。每个数字都应标明口径和时期。"
+   },
+   "periksa": "dikoreksi",
+   "catatan": {
+    "id": "Angka 16,32% diganti; target listrik ditulis 34,3% (bukan 36%) mengikuti data RUPTL di situs.",
+    "en": "The 16.32% figure was replaced; the electricity target is given as 34.3% (not 36%) following the site's RUPTL data.",
+    "zh": "已替换16.32%；发电目标按本站RUPTL数据写为34.3%而非36%。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, capaian 2025",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    },
+    {
+     "nama": "RUPTL PLN 2025 sampai 2034",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "tanggal": "2025"
+    }
+   ],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat angka utama",
+      "en": "See key figures",
+      "zh": "查看关键数字"
+     },
+     "href": "/metode"
+    }
+   ]
+  },
+  {
+   "n": 45,
+   "k": "basis-data-lcoe",
+   "tema": "fiskal",
+   "judul": {
+    "id": "Basis data biaya listrik (LCOE) yang terbuka",
+    "en": "An open database of electricity costs (LCOE)",
+    "zh": "开放的度电成本（LCOE）数据库"
+   },
+   "isi": {
+    "id": "LCOE adalah biaya rata-rata per kWh selama umur pembangkit. Menurut bahan METI, belum ada basis data publik yang baku dan terbarui lintas wilayah. Ini peluang riset bersama METI, universitas, dan lembaga kajian. Sebutkan asumsi bunga, umur, dan faktor kapasitas.",
+    "en": "LCOE is the average cost per kWh over a plant's life. According to METI material, Indonesia lacks a standard, current public database across regions. This is a joint research opportunity for METI, universities and think tanks. State interest, lifetime and capacity factor assumptions.",
+    "zh": "LCOE是电厂全寿命期内的平均度电成本。据METI材料，印尼尚无跨地区、及时更新的标准公开数据库，这是METI、高校与智库的合作机会。应注明利率、寿命和容量因子假设。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Lihat biaya listrik",
+      "en": "See electricity costs",
+      "zh": "查看用电成本"
+     },
+     "href": "/insight"
+    }
+   ]
+  },
+  {
+   "n": 46,
+   "k": "speed-limbah",
+   "tema": "sosial",
+   "judul": {
+    "id": "Pelaporan limbah pindah ke SPEED 2.0",
+    "en": "Waste reporting moves to SPEED 2.0",
+    "zh": "废弃物申报迁至SPEED 2.0"
+   },
+   "isi": {
+    "id": "KLH/BPLH (kementerian lingkungan hidup) menjadwalkan SPEED 2.0 mulai 1 Januari 2027 untuk pelaporan limbah B3 dan non-B3, dengan SPEED lama masih tersedia selama masa transisi. Penghasil limbah, termasuk pemilik baterai bekas, sebaiknya menyiapkan akun dan catatan sekarang.",
+    "en": "The environment ministry (KLH/BPLH) plans SPEED 2.0 from 1 January 2027 for hazardous and non-hazardous waste reporting, with the old SPEED available during transition. Waste generators, including holders of used batteries, should prepare accounts and records now.",
+    "zh": "环境部（KLH/BPLH）计划自2027年1月1日启用SPEED 2.0申报危险与非危险废弃物，过渡期内旧系统仍可用。产废单位（含废电池持有者）应现在就备好账户和记录。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "KLH/BPLH, SPEED 2.0",
+     "url": "https://kemenlh.go.id/news/detail/satu-platform-untuk-pelaporan-limbah-nasional-speed-20-siap-diluncurkan-2027",
+     "tanggal": "2026-12-11"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 47,
+   "k": "trilema-energi",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Trilema energi sebagai alat evaluasi",
+    "en": "The energy trilemma as a test",
+    "zh": "以能源三难评估政策"
+   },
+   "isi": {
+    "id": "World Energy Council menilai sistem energi dari tiga sisi: ketahanan, pemerataan termasuk keterjangkauan, dan kelestarian lingkungan. Uji setiap kebijakan pada ketiganya dan tulis mana yang dikorbankan.",
+    "en": "The World Energy Council rates energy systems on three dimensions: security, equity including affordability, and environmental sustainability. Test each policy against all three and state the trade-off.",
+    "zh": "世界能源理事会从三方面评价能源体系：安全、公平（含可负担性）和环境可持续。每项政策都应按三者检验，并写明取舍。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "World Energy Council, kerangka Trilemma",
+     "url": "https://www.worldenergy.org/transition-toolkit/world-energy-trilemma-framework",
+     "tanggal": "2026"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 48,
+   "k": "harga-minyak-geopolitik",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Harga minyak bergejolak, diversifikasi penting",
+    "en": "Oil prices swing, so diversification matters",
+    "zh": "油价波动凸显多元化"
+   },
+   "isi": {
+    "id": "ICP (harga minyak mentah Indonesia) November 2026 ditetapkan USD 95,11 per barel, turun dari USD 117,24 pada Oktober. Perubahan sebesar ini memengaruhi biaya impor dan subsidi. Energi domestik yang beragam mengurangi paparan.",
+    "en": "The Indonesian Crude Price (ICP) for November 2026 was set at USD 95.11 a barrel, down from USD 117.24 in October. Swings this large affect import costs and subsidies. Diverse domestic energy lowers exposure.",
+    "zh": "2026年11月印尼原油价格（ICP）定为每桶95.11美元，低于10月的117.24美元。如此波动影响进口成本与补贴，多元化本土能源可降低风险。"
+   },
+   "periksa": "sesuai",
+   "catatan": null,
+   "sumber": [
+    {
+     "nama": "Ditjen Migas ESDM, ICP November 2026",
+     "url": "https://migas.esdm.go.id/post/Meredanya-Ketegangan-Geopolitik-Tekan-ICP-November-2026-ke-US-95-11-per-Barel",
+     "tanggal": "2026-12-15"
+    }
+   ],
+   "tautan": []
+  },
+  {
+   "n": 49,
+   "k": "knowledge-center-meti",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Knowledge Center METI untuk kebijakan berbasis bukti",
+    "en": "METI Knowledge Center for evidence-based policy",
+    "zh": "METI知识中心服务循证决策"
+   },
+   "isi": {
+    "id": "Publikasi kajian, seminar bioenergi, dan forum lintas provinsi dapat mempertemukan riset dengan kebutuhan pembuat kebijakan. Cari bahan di pustaka, lalu ajukan pertanyaan kebijakan yang jelas.",
+    "en": "Studies, bioenergy seminars and cross-province forums can connect research with policymakers' needs. Search the library, then raise a clear policy question.",
+    "zh": "研究成果、生物能源研讨会和跨省论坛可将研究与决策需求对接。可先查阅文库，再提出明确的政策问题。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Belum diperiksa ke sumber primer; anggap sebagai pandangan dari bahan METI.",
+    "en": "Not checked against a primary source; treat it as a view from METI material.",
+    "zh": "尚未对照原始来源核实，请视为 METI 材料中的观点。"
+   },
+   "sumber": [],
+   "tautan": [
+    {
+     "label": {
+      "id": "Buka pustaka",
+      "en": "Open the library",
+      "zh": "打开文库"
+     },
+     "href": "/pustaka"
+    }
+   ]
+  },
+  {
+   "n": 50,
+   "k": "etika-komunikasi",
+   "tema": "teknologi",
+   "judul": {
+    "id": "Komunikasikan transisi dengan jujur",
+    "en": "Communicate the transition honestly",
+    "zh": "如实传播能源转型"
+   },
+   "isi": {
+    "id": "Hindari klaim bahwa energi terbarukan tanpa dampak atau bisa menggantikan semua fosil seketika. Tampilkan jalur waktu, biaya seluruh sistem, dan untung ruginya. Cantumkan sumber dan tanggal setiap angka.",
+    "en": "Avoid claiming renewables have no impact or can replace all fossil fuels overnight. Show the timeline, whole-system costs and trade-offs. Give a source and date for each figure.",
+    "zh": "避免宣称可再生能源毫无影响或能立即取代全部化石能源。应展示时间路径、系统总成本与利弊取舍，每个数字注明来源和日期。"
+   },
+   "periksa": "belum",
+   "catatan": {
+    "id": "Saran etika dari bahan METI, tanpa sumber pembanding.",
+    "en": "Ethical advice from METI material, without an external source.",
+    "zh": "来自METI材料的传播建议，无外部来源。"
+   },
+   "sumber": [],
+   "tautan": []
+  }
+ ],
+ "tabel": [
+  {
+   "judul": {
+    "id": "Indikator makro energi: realisasi dan target",
+    "en": "Macro energy indicators: actuals and targets",
+    "zh": "宏观能源指标：实际值与目标"
+   },
+   "kolom": [
+    {
+     "id": "Indikator",
+     "en": "Indicator",
+     "zh": "指标"
+    },
+    {
+     "id": "Posisi terkini",
+     "en": "Latest position",
+     "zh": "最新数据"
+    },
+    {
+     "id": "Target menengah",
+     "en": "Medium-term target",
+     "zh": "中期目标"
+    },
+    {
+     "id": "Target jangka panjang",
+     "en": "Long-term target",
+     "zh": "长期目标"
+    }
+   ],
+   "baris": [
+    [
+     {
+      "id": "Bauran energi terbarukan, energi primer",
+      "en": "Renewable share, primary energy",
+      "zh": "一次能源中可再生能源占比"
+     },
+     {
+      "id": "15,75% (2025); 17,30% (triwulan II 2026); 16,57% (triwulan III 2026, diberitakan media)",
+      "en": "15.75% (2025); 17.30% (Q2 2026); 16.57% (Q3 2026, media report)",
+      "zh": "15.75%（2025年）；17.30%（2026年二季度）；16.57%（2026年三季度，媒体报道）"
+     },
+     {
+      "id": "19 sampai 23% pada 2030",
+      "en": "19 to 23% in 2030",
+      "zh": "2030年19%至23%"
+     },
+     {
+      "id": "70 sampai 72% pada 2060",
+      "en": "70 to 72% in 2060",
+      "zh": "2060年70%至72%"
+     }
+    ],
+    [
+     {
+      "id": "Energi terbarukan untuk listrik",
+      "en": "Renewables for electricity",
+      "zh": "电力领域可再生能源"
+     },
+     {
+      "id": "Kapasitas 15.630 MW (akhir 2025)",
+      "en": "Capacity 15,630 MW (end 2025)",
+      "zh": "装机15,630兆瓦（2025年底）"
+     },
+     {
+      "id": "Bauran listrik 34,3% pada 2034 (RUPTL)",
+      "en": "34.3% of electricity in 2034 (RUPTL)",
+      "zh": "2034年发电占比34.3%（RUPTL）"
+     },
+     {
+      "id": "Menuju net zero 2060",
+      "en": "Towards net zero 2060",
+      "zh": "迈向2060年净零"
+     }
+    ],
+    [
+     {
+      "id": "Kapasitas PLTS",
+      "en": "Solar capacity",
+      "zh": "光伏装机"
+     },
+     {
+      "id": "1.494 MW (akhir 2025); 1,59 GWp (Maret 2026, IESR)",
+      "en": "1,494 MW (end 2025); 1.59 GWp (March 2026, IESR)",
+      "zh": "1,494兆瓦（2025年底）；1.59吉瓦峰值（2026年3月，IESR）"
+     },
+     {
+      "id": "Tambah 17,1 GW sampai 2034; wacana 100 GWp pada 2029",
+      "en": "17.1 GW added by 2034; 100 GWp by 2029 has been floated",
+      "zh": "至2034年新增17.1吉瓦；另有2029年100吉瓦峰值的设想"
+     },
+     {
+      "id": "Pilar dekarbonisasi",
+      "en": "A pillar of decarbonisation",
+      "zh": "脱碳支柱"
+     }
+    ],
+    [
+     {
+      "id": "Penurunan emisi",
+      "en": "Emission reduction",
+      "zh": "减排量"
+     },
+     {
+      "id": "81,6 juta ton dari 15,2 GW terpasang",
+      "en": "81.6 million tonnes from 15.2 GW installed",
+      "zh": "15.2吉瓦装机对应8160万吨"
+     },
+     {
+      "id": "358 juta ton CO2 pada 2030 (belum diperiksa ke dokumen resmi)",
+      "en": "358 million tonnes CO2 in 2030 (not checked against an official document)",
+      "zh": "2030年3.58亿吨二氧化碳（尚未对照官方文件）"
+     },
+     {
+      "id": "Net zero 2060",
+      "en": "Net zero 2060",
+      "zh": "2060年净零"
+     }
+    ]
+   ],
+   "sumber": [
+    {
+     "nama": "PP 40/2025 tentang Kebijakan Energi Nasional (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/328789",
+     "tanggal": "2025-09-15"
+    },
+    {
+     "nama": "Kementerian ESDM, capaian 2025",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    },
+    {
+     "nama": "CNBC Indonesia, pernyataan Dirjen EBTKE",
+     "url": "https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "nama": "Batavia Pos, mengutip data ESDM",
+     "url": "https://bataviapos.id/wahyono/sumsel-bidik-energi-terbarukan-20-000-mw-untuk-pasok-listrik-kawasan-industri-tanjung-carat/",
+     "tanggal": "2026-12-01"
+    },
+    {
+     "nama": "Katadata, IESR Indonesia Solar Energy Outlook 2027",
+     "url": "https://katadata.co.id/berita/energi/6afef813b9677/iesr-kapasitas-plts-ri-baru-1-59-gwp-butuh-percepatan-capai-target-100-gwp",
+     "tanggal": "2026-11-19"
+    },
+    {
+     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+     "url": "https://www.esdm.go.id/en/media-center/news-archives/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+     "tanggal": "2025-05-26"
+    },
+    {
+     "nama": "RUPTL PLN 2025 sampai 2034",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "tanggal": "2025"
+    }
+   ],
+   "catatan": {
+    "id": "Bauran energi primer dan bauran listrik dihitung berbeda; jangan disandingkan. Angka 16,32 pada bahan adalah kapasitas 16,32 GW, bukan persen bauran.",
+    "en": "Primary-energy and electricity shares are measured differently; do not compare them. The 16.32 in the source material is a 16.32 GW capacity figure, not a share.",
+    "zh": "一次能源占比与发电占比算法不同，不可直接比较。原材料中的16.32是16.32吉瓦装机，并非占比。"
+   }
+  }
+ ]
+}
