@@ -41,4 +41,4 @@ try {
 } finally {
   rmSync(dir, { recursive: true, force: true });
 }
-console.log(`Akun super ${surel} dibuat (status menunggu). Buka tautan ini dalam 72 jam untuk menyetel sandi:\n${asal}/aktivasi?token=${token}`);
+console.log(`Akun super ${surel} dibuat (status menunggu). Buka tautan ini dalam 72 jam untuk menyetel sandi:\n${asal}/aktivasi#t=${token}`);

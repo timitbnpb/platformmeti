@@ -6,15 +6,25 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { bukanAntara } from '../panen/berita.mjs';
+import { bukanAntara, kepakaranDari, norm } from '../panen/berita.mjs';
 import { wilayahDari } from '../panen/berita_wilayah.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const BERKAS = path.join(ROOT, 'public/data/berita.json'), JSONL = path.join(ROOT, 'data-panen/berita/berita.jsonl');
 
+/* Judul harus menyebut energi (topik lintas bidang seperti pembiayaan atau kebijakan saja tidak cukup). GDELT mencocokkan isi artikel,
+   jadi berita luar negeri dari sana baru diterima bila judulnya menyebut Indonesia. */
+const UMUM = new Set(['pembiayaan', 'industri', 'kebijakan', 'transisi-adil']);
+const ENERGI = /\b(energi|energy|listrik|kelistrikan|electricity|power|pln|ruptl|spklu|pltu|ebt|ebtke|emisi|emission|karbon|carbon)\b/;
+export function relevan(a) {
+  const j = norm(a.judul);
+  if (/^gdelt/.test(a.sumber_panen || '') && a.bahasa === 'en' && !/\bindonesian?\b/.test(j)) return false;
+  return kepakaranDari(a.judul).some((k) => !UMUM.has(k)) || ENERGI.test(j);
+}
+
 export function gabung(lama, baruMentah, kini) {
   const ada = new Set(lama.baris.map((b) => b.id)), tambah = [];
-  for (const a of baruMentah.filter(bukanAntara)) {
+  for (const a of baruMentah.filter(bukanAntara).filter(relevan)) {
     if (ada.has(a.id) || !/^https:\/\//.test(a.url || '') || !a.judul || !a.terbit) continue;
     ada.add(a.id);
     const w = wilayahDari(a.judul);

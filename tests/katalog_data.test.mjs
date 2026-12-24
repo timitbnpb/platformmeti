@@ -3,11 +3,18 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
-import { bangun, periksa } from '../scripts/pipa/katalog_data.mjs';
+import { bangun, periksa, TEMA } from '../scripts/pipa/katalog_data.mjs';
 
 const o = bangun();
 const semua = (d, h = []) => { for (const n of fs.readdirSync(d, { withFileTypes: true })) { const p = path.join(d, n.name); if (n.isDirectory()) semua(p, h); else if (n.name.endsWith('.json')) h.push(path.relative('public/data', p)); } return h; };
 
+test('tema MECE: nama berkas tidak terdaftar di dua tema, tiap berkas punya tema, tanpa lainnya', () => {
+  const semuaNama = TEMA.flatMap((t) => t.berkas);
+  assert.deepEqual(semuaNama.filter((n, i) => semuaNama.indexOf(n) !== i), []);
+  assert.deepEqual(o.berkas.filter((b) => !TEMA.some((t) => t.id === b.tema)).map((b) => b.berkas), []);
+  const situs = fs.readFileSync('public/inti/peta_situs.js', 'utf8');
+  for (const t of TEMA) assert.ok(situs.includes(`k: "${t.id}"`), t.id);
+});
 test('keluaran lolos periksa', () => assert.deepEqual(periksa(o), []));
 test('tiap berkas data tercatat atau dikecualikan (tidak ada yang lolos)', () => {
   const ada = new Set([...o.berkas.map((b) => b.berkas), ...o.dikecualikan.map((b) => b.berkas), 'katalog_data.json']);

@@ -20,13 +20,15 @@ const bulat = (v) => Math.round(v * 10) / 10;
 /** Jumlah MW baris berkapasitas; null bila tidak ada satu pun (kosong bukan 0). */
 const mw = (rows) => { const a = rows.filter((r) => r.mw != null); return a.length ? bulat(a.reduce((s, r) => s + r.mw, 0)) : null; };
 const RENCANA = ['rencana', 'izin', 'pendanaan'];
+// berita beranda wajib berkepakaran teknologi energi terbarukan; pembiayaan atau topik umum saja tidak cukup
+const TEK_BERITA = new Set(['surya', 'bayu', 'hidro', 'panas-bumi', 'bioenergi', 'biomassa-sampah', 'laut', 'hidrogen', 'penyimpanan']);
 
 function minggu(d, hari) {
   const lewat = (x) => x.tanggal && x.tanggal <= hari;
   const baru = (l, n) => l.filter(lewat).sort((a, b) => b.tanggal.localeCompare(a.tanggal) || a.judul.localeCompare(b.judul)).slice(0, n);
   const lihat = new Set(), sekali = (x) => (lihat.has(x.judul) ? false : lihat.add(x.judul));
-  const berita = d.berita.baris.filter((b) => b.kepakaran?.length && b.bahasa === 'id' && (b.wilayah?.length || b.organisasi_ids?.length || b.proyek_ids?.length) && /^https:\/\//.test(b.url || '')).map((b) => tanpaKosong({
-    jenis: 'berita', judul: rapi(b.judul), sumber: b.media, tanggal: String(b.terbit || '').slice(0, 10), tautan: b.url, teknologi: b.kepakaran[0], provinsi: b.wilayah?.[0]?.prov, foto: d.berita_foto[b.id] ? b.gambar : null, luar: true,
+  const berita = d.berita.baris.filter((b) => b.kepakaran?.some((k) => TEK_BERITA.has(k)) && b.bahasa === 'id' && (b.wilayah?.length || b.organisasi_ids?.length || b.proyek_ids?.length) && /^https:\/\//.test(b.url || '')).map((b) => tanpaKosong({
+    jenis: 'berita', judul: rapi(b.judul), sumber: b.media, tanggal: String(b.terbit || '').slice(0, 10), tautan: b.url, teknologi: b.kepakaran.find((k) => TEK_BERITA.has(k)), provinsi: b.wilayah?.[0]?.prov, foto: d.berita_foto[b.id] ? b.gambar : null, luar: true,
   })).filter(sekali);
   const regulasi = d.regulasi.baris.map((r) => tanpaKosong({ jenis: 'regulasi', judul: rapi(r.judul), tanggal: r.tanggal_ditetapkan, tautan: '/regulasi?id=' + encodeURIComponent(r.id) }));
   const perProyek = [...new Map(d.proyek_peristiwa.baris.toSorted((a, b) => a.tanggal.localeCompare(b.tanggal)).map((r) => [r.proyek_id, r])).values()]; // satu butir per proyek

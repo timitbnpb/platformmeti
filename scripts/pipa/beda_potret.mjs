@@ -1,0 +1,64 @@
+#!/usr/bin/env node
+// B51: perubahan antarpotret data. Membandingkan public/data/*.json di folder kerja dengan versi git sebelumnya (HEAD),
+// per kumpulan baris ber-id, lalu menulis public/data/perubahan_data.json (ringkas). Jalankan sebelum commit potret baru;
+// tanpa perubahan apa pun, berkas lama dipertahankan.   node scripts/pipa/beda_potret.mjs [--tanggal=YYYY-MM-DD]
+import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
+
+export const BATAS = 150 * 1024, CONTOH = 30;
+const DIRI = 'perubahan_data.json', LEWATI = new Set([DIRI, 'katalog_data.json']);
+const berbaris = (a) => Array.isArray(a) && a.length > 0 && a.every((x) => x && typeof x === 'object' && ['string', 'number'].includes(typeof x.id));
+/** Kumpulan baris ber-id di satu berkas: larik paling atas ('') atau tiap properti berupa larik ber-id. */
+export const kumpulan = (d) => new Map(Array.isArray(d) ? (berbaris(d) ? [['', d]] : []) : Object.entries(d || {}).filter(([, v]) => berbaris(v)));
+const teks = (v) => (typeof v === 'string' ? v : v?.id);
+const nama = (r) => String(teks(r.nama) || teks(r.judul) || r.id).slice(0, 90);
+
+/** {baru, berubah, hilang, kolom: [[nama, n]], contoh} atau null bila sama. */
+export function beda(lama, kini) {
+  const L = new Map(lama.map((r) => [r.id, r])), K = new Map(kini.map((r) => [r.id, r])), kolom = new Map();
+  const baru = [...K.values()].filter((r) => !L.has(r.id)).map((r) => ({ jenis: 'baru', id: r.id, nama: nama(r) }));
+  const hilang = [...L.values()].filter((r) => !K.has(r.id)).map((r) => ({ jenis: 'hilang', id: r.id, nama: nama(r) }));
+  const berubah = [];
+  for (const r of K.values()) {
+    const d = L.get(r.id); if (!d) continue;
+    const k = [...new Set([...Object.keys(d), ...Object.keys(r)])].filter((x) => JSON.stringify(d[x]) !== JSON.stringify(r[x]));
+    if (!k.length) continue;
+    for (const x of k) kolom.set(x, (kolom.get(x) || 0) + 1);
+    berubah.push({ jenis: 'berubah', id: r.id, nama: nama(r), kolom: k.slice(0, 8) });
+  }
+  if (!baru.length && !hilang.length && !berubah.length) return null;
+  // contoh bergilir supaya ketiga jenis terwakili
+  const contoh = [], antre = [baru, berubah, hilang];
+  for (let i = 0; contoh.length < CONTOH && antre.some((a) => i < a.length); i++) for (const a of antre) if (a[i] && contoh.length < CONTOH) contoh.push(a[i]);
+  return { baru: baru.length, berubah: berubah.length, hilang: hilang.length, kolom: [...kolom].sort((a, b) => b[1] - a[1]).slice(0, 8), contoh };
+}
+
+/** Susun keluaran; contoh dipangkas merata sampai muat BATAS. pasangan: [{berkas, lama, kini}] */
+export function bangun(pasangan, tanggal, acuan, judul = {}) {
+  const K = [];
+  for (const { berkas, lama, kini } of pasangan) {
+    const l = kumpulan(lama), k = kumpulan(kini);
+    for (const kunci of new Set([...l.keys(), ...k.keys()])) {
+      const b = beda(l.get(kunci) || [], k.get(kunci) || []);
+      if (b) K.push({ id: berkas.replace(/\.json$/, '') + (kunci && kunci !== 'baris' ? '.' + kunci : ''), berkas, judul: judul[berkas] ?? null, ...b });
+    }
+  }
+  K.sort((a, b) => b.baru + b.berubah + b.hilang - (a.baru + a.berubah + a.hilang) || a.id.localeCompare(b.id));
+  const out = { lapis: 'publik', dibangun_pada: tanggal, acuan, jumlah: K.length, kumpulan: K };
+  for (let n = CONTOH; n > 0 && Buffer.byteLength(JSON.stringify(out)) >= BATAS; n -= 5) for (const x of K) x.contoh = x.contoh.slice(0, n - 5);
+  return out;
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const AKAR = fileURLToPath(new URL('../../', import.meta.url));
+  const git = (...a) => execFileSync('git', a, { cwd: AKAR, encoding: 'utf8', maxBuffer: 256e6 });
+  const ubah = git('diff', '--name-only', 'HEAD', '--', 'public/data').split('\n').filter((f) => /^public\/data\/[^/]+\.json$/.test(f) && !LEWATI.has(f.split('/').at(-1)) && fs.existsSync(AKAR + f));
+  const pasangan = ubah.map((f) => ({ berkas: f.slice('public/data/'.length), lama: JSON.parse(git('show', 'HEAD:' + f)), kini: JSON.parse(fs.readFileSync(AKAR + f, 'utf8')) }));
+  const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + (process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10))).slice(10, 20);
+  const [sha, tgl] = git('log', '-1', '--format=%h %cs').trim().split(' ');
+  const judul = Object.fromEntries(JSON.parse(fs.readFileSync(AKAR + 'public/data/katalog_data.json', 'utf8')).berkas.map((b) => [b.berkas, b.judul]));
+  const out = bangun(pasangan, tanggal, { commit: sha, tanggal: tgl }, judul);
+  if (out.jumlah || !fs.existsSync(AKAR + 'public/data/' + DIRI)) fs.writeFileSync(AKAR + 'public/data/' + DIRI, JSON.stringify(out) + '\n');
+  console.log('perubahan_data:', out.jumlah, 'kumpulan,', Buffer.byteLength(JSON.stringify(out)), 'byte');
+}

@@ -39,7 +39,7 @@
    },
    "tautan": [
     "/proyek",
-    "/pelacak"
+    "/teknologi"
    ],
    "satuanNilai": {
     "id": "GW",
@@ -84,7 +84,7 @@
    },
    "tautan": [
     "/proyek",
-    "/pelacak"
+    "/teknologi"
    ],
    "satuanNilai": {
     "id": "MW",
@@ -128,7 +128,7 @@
    },
    "tautan": [
     "/proyek",
-    "/pelacak"
+    "/teknologi"
    ]
   },
   {
@@ -207,7 +207,7 @@
    },
    "tautan": [
     "/proyek",
-    "/pelacak"
+    "/teknologi"
    ],
    "satuanNilai": {
     "id": "MW",
@@ -462,7 +462,7 @@
     "en": "Past pace = ten-year change in IRENA installed capacity divided by 10. Required = pipeline MW scheduled by 2030 divided by years left. Undated projects excluded; not all projects will happen."
    },
    "tautan": [
-    "/pelacak",
+    "/teknologi",
     "/target"
    ],
    "satuanNilai": {

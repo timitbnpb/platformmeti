@@ -101,7 +101,7 @@ export const PANDUAN = [
     ],
     dokumen: [T("Akta perusahaan dan NIB", "Company deed and NIB"), T("Studi kelayakan dan studi interkoneksi", "Feasibility and interconnection studies"), T("Dokumen lingkungan (UKL-UPL/AMDAL)", "Environmental documents (UKL-UPL/AMDAL)"), T("Bukti penguasaan lahan", "Proof of land rights"), T("Draf PJBL dan rencana pembiayaan", "Draft PPA and financing plan")],
     regulasi: ["pp-28-2025", "permen-esdm-7-2026", "permen-esdm-11-2021", "permen-esdm-5-2025", "perpres-112-2022", "uu-30-2009"], org: ["l_7278e0528a", "l_11621e2b6c", "su_ed074ff5", "l_05301f48a5"], istilah: ["ipp", "ppa", "ruptl", "nib", "ukl-upl", "amdal", "slo", "take-or-pay"],
-    halaman: [{ href: "/izin-kontrak", ikon: "palu", label: T("Izin dan kontrak listrik", "Power permits and contracts") }, { href: "/perizinan", ikon: "lencana", label: T("Indeks perizinan provinsi", "Provincial permitting index") }, { href: "/regulasi", ikon: "regulasi", label: T("Basis data regulasi", "Regulation database") }],
+    halaman: [{ href: "/perizinan?tab=izin", ikon: "palu", label: T("Izin dan kontrak listrik", "Power permits and contracts") }, { href: "/perizinan", ikon: "lencana", label: T("Indeks perizinan provinsi", "Provincial permitting index") }, { href: "/regulasi", ikon: "regulasi", label: T("Basis data regulasi", "Regulation database") }],
     faq: [{ q: T("Berapa lama prosesnya?", "How long does it take?"), a: T("Tidak ada angka tunggal. Halaman Izin dan kontrak menghitung selisih tanggal AMDAL ke COD dari proyek yang datanya tersedia; baca di sana beserta jumlah sampelnya.", "There is no single number. The Permits and contracts page computes the AMDAL-to-COD gap from projects with data; read it there with its sample size.") }],
     sumber: [] },
 

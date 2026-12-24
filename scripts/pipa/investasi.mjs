@@ -69,7 +69,7 @@ export function bangun(D) {
     const dana = (D.pembiayaan.per_proyek[x.id] || []).length ? 'tercatat' : x.asal.includes('jetp-portfolio') ? 'jetp'
       : pl.some((p) => p.peran === 'pengembang') || x.pemilik?.org_id ? 'pengembang' : x.pemilik?.nama ? 'pemilik' : x.asal.includes('ruptl') ? 'ruptl' : 'tidak';
     const sumber = prov ? komponenRadar(x.tek, radar[prov].norma, null).sumber : null;
-    const masuk = { status: x.status, izinProv: iz?.skor ?? null, risiko: rk?.skor ?? null, jarakKm: jarak, rasioHarga: m.rasioHarga ?? null, sumber: sumber ?? null, dana };
+    const masuk = { status: x.status, izinProv: iz?.skor ?? null, risiko: rk?.skor ?? null, jarakKm: bulat(jarak, 6), rasioHarga: bulat(m.rasioHarga ?? null, 6), sumber: sumber ?? null, dana };
     const k = komponenSkor(masuk), s = skorKesiapan(k);
     const negara = negaraPemilik(x.pemilik, pelakuOrg);
     const cocok = m.capexUsd ? pendana.map((p) => ({ p, c: cocokPendana({ tek: x.tek, capexUsd: m.capexUsd, negara }, p) })).filter((q) => q.c)

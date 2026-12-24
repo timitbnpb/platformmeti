@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
+import { barisRinci } from '../../public/inti/agregat_proyek.js';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -52,20 +53,31 @@ export function koreksiKandidat(kandidat, ruedBaris) {
   }
   return k;
 }
+/** Proyek per provinsi dari baris kanonik (barisRinci): {per: Map(nama -> baris), tanpa: jumlah tanpa provinsi}. profil false = tanpa halaman /p. */
+export function proyekProvinsi(proyek, org) {
+  const per = new Map(); let tanpa = 0;
+  for (const x of proyek) {
+    const k = namaProv(x.lokasi?.provinsi);
+    if (!k) { tanpa++; continue; }
+    (per.get(k) || per.set(k, []).get(k)).push({ id: x.id, nama: x.nama, teknologi: x.teknologi, mw: x.kapasitas?.[0]?.nilai ?? null, satuan: x.kapasitas?.[0]?.satuan ?? null, status: x.status?.[0]?.nilai ?? null, program: x.program_ids || [], nama_lain: (x.nama_lain || []).filter((n) => /^PLT[A-Za-z]*\s/.test(n)).slice(0, 3), peng: pengembang(x), lat: x.lokasi?.lat != null ? +x.lokasi.lat.toFixed(4) : null, lng: x.lokasi?.lng != null ? +x.lokasi.lng.toFixed(4) : null, presisi: x.lokasi?.presisi || null, ...(x.profil ? {} : { profil: false }) });
+  }
+  return { per, tanpa };
+}
+
 export function bangunWilayah() {
   const ruedPub = fs.existsSync(path.join(ROOT, 'public/data/rued.json')) ? pub('rued.json').baris : [];
   const prov = jsonl('data-panen/wilayah/provinsi.jsonl');
   const atlas = new Map(jsonl('data-panen/wilayah/atlas.jsonl').map((a) => [String(a.kode), a]));
-  const proyek = pub('proyek.json').baris, reg = pub('regulasi.json').baris, org = pub('organisasi.json').baris, orang = pub('orang.json').baris;
+  const reg = pub('regulasi.json').baris, org = pub('organisasi.json').baris, orang = pub('orang.json').baris;
   const per = (a, f) => { const m = new Map(); for (const x of a) { const k = f(x); if (k) (m.get(k) || m.set(k, []).get(k)).push(x); } return m; };
-  const pProv = per(proyek, (x) => namaProv(x.lokasi?.provinsi));
+  const terlacak = proyekProvinsi(barisRinci(pub('proyek_terpadu.json'), pub('proyek.json')), org);
   const pPerda = per(reg.filter((x) => x.jenis === 'perda' && /^Pemerintah Provinsi /.test(x.instansi_penerbit)), (x) => namaProv(x.instansi_penerbit.replace('Pemerintah Provinsi ', '')));
   const pOrg = per(org, (x) => namaProv(x.lokasi?.provinsi));
   const orgNama = new Map(org.map((o) => [o.nama, o]));
   const profil = new Map(fs.existsSync(path.join(ROOT, 'data-panen/wilayah/profil_provinsi.jsonl')) ? jsonl('data-panen/wilayah/profil_provinsi.jsonl').map((x) => [String(x.kode), x]) : []);
   const baris = prov.map((p) => {
     const pr = profil.get(String(p.kode)) || {};
-    const ps = (pProv.get(p.nama) || []).map((x) => ({ id: x.id, nama: x.nama, teknologi: x.teknologi, mw: x.kapasitas?.[0]?.nilai ?? null, satuan: x.kapasitas?.[0]?.satuan ?? null, status: x.status?.[0]?.nilai ?? null, program: x.program_ids || [], nama_lain: (x.nama_lain || []).filter((n) => /^PLT[A-Za-z]*\s/.test(n)).slice(0, 3), peng: pengembang(x), lat: x.lokasi?.lat != null ? +x.lokasi.lat.toFixed(4) : null, lng: x.lokasi?.lng != null ? +x.lokasi.lng.toFixed(4) : null, presisi: x.lokasi?.presisi || null }));
+    const ps = terlacak.per.get(p.nama) || [];
     const os = pOrg.get(p.nama) || [];
     const ids = new Set(os.map((o) => o.nama));
     const pk = orang.filter((o) => ids.has(o.organisasi_terkini)).map((o) => ({ id: o.id, nama: o.nama, jabatan: o.jabatan_terkini, organisasi: o.organisasi_terkini }));
@@ -85,8 +97,7 @@ export function bangunWilayah() {
       surya_atlas: atlas.get(String(p.kode)) ? (({ titik, surya_pvout_kwh_per_kwp_tahun: pvout, ghi_kwh_per_m2_tahun: ghi, dni_kwh_per_m2_tahun: dni, gti_optimal_kwh_per_m2_tahun: gti, sudut_optimal_derajat: sudut, suhu_udara_c: suhu, lat, lon, sumber, sumber_url, tanggal_periksa, lisensi, tingkat_bukti, catatan }) => ({ label: 'indikasi satu titik (' + titik + '), BUKAN rata-rata provinsi', titik: { lat, lng: lon, keterangan: titik }, pvout_kwh_per_kwp_tahun: pvout, ghi_kwh_per_m2_tahun: ghi, dni_kwh_per_m2_tahun: dni, gti_optimal_kwh_per_m2_tahun: gti, sudut_optimal_derajat: sudut, suhu_udara_c: suhu != null ? Math.round(suhu * 10) / 10 : null, sumber, url: sumber_url, tanggal: tanggal_periksa, lisensi, tingkat_bukti, catatan }))(atlas.get(String(p.kode))) : null,
     };
   });
-  const tanpaLokasi = proyek.filter((x) => !x.lokasi?.provinsi).length;
-  return { lapis: 'publik', dibangun_pada: TANGGAL, jumlah: baris.length, proyek_tanpa_provinsi: tanpaLokasi, baris };
+  return { lapis: 'publik', dibangun_pada: TANGGAL, jumlah: baris.length, proyek_tanpa_provinsi: terlacak.tanpa, baris };
 }
 
 /* ---------- detail per provinsi: public/data/wilayah/<kode>.json (berita, kalender, emisi, pakar; dimuat hanya di halaman profil) ---------- */
@@ -183,7 +194,9 @@ export function bangunRantai() {
 
 function tulis(nama, o) { fs.writeFileSync(path.join(ROOT, 'public/data', nama), JSON.stringify(o) + '\n'); console.log(nama, (JSON.stringify(o).length / 1024).toFixed(0) + ' KB'); }
 
-if (process.argv.includes('--selftest')) {
+// hanya saat dijalankan langsung: mengimpor berkas ini (uji, proyek_terpadu) tidak boleh menulis ulang data
+const langsung = process.argv[1] === fileURLToPath(import.meta.url);
+if (langsung && process.argv.includes('--selftest')) {
   assert.deepEqual(koreksiKandidat([{ tahun: 2025, persen: 31.22 }, { tahun: 2050, persen: 44.63 }], { target: { ebt_2025_persen: 31.22, ebt_akhir: { tahun: 2050, persen: 46.64 } } }), [{ tahun: 2025, persen: 31.22 }, { tahun: 2050, persen: 46.64 }]);
   assert.deepEqual(koreksiKandidat([{ tahun: 2030, persen: 1 }], { perlu_tinjau: true, target: { ebt_akhir: { tahun: 2030, persen: 9 } } }), [{ tahun: 2030, persen: 1 }]);
   const w = bangunWilayah(), a = bangunAsean(), r = bangunRantai();
@@ -193,7 +206,7 @@ if (process.argv.includes('--selftest')) {
   assert.ok(w.baris.every((b) => b.rued.perda || b.rued.nilai === null));
   assert.ok(!JSON.stringify([w, a, r]).match(/[\w.]+@[\w.]+/), 'tanpa surel');
   console.log('selftest ok');
-} else {
+} else if (langsung) {
   tulis('wilayah.json', bangunWilayah());
   fs.mkdirSync(path.join(ROOT, 'public/data/wilayah'), { recursive: true });
   for (const [k, d] of Object.entries(bangunDetail())) fs.writeFileSync(path.join(ROOT, 'public/data/wilayah', k + '.json'), JSON.stringify(d) + '\n');

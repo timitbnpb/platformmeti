@@ -33,7 +33,7 @@ export function kesegaranPublik(k = J('kesegaran.json')) {
     sumber: x.sumber.map((s) => s.domain),
     tanggal_panen_terakhir: x.dibangun,
     umur_hari: x.umur,
-    jadwal: { target_hari: x.segar, id: `Diperbarui paling lambat tiap ${x.segar} hari`, en: `Refreshed at least every ${x.segar} days` },
+    jadwal: { target_hari: x.segar, basi_hari: x.basi, id: `Diperbarui paling lambat tiap ${x.segar} hari`, en: `Refreshed at least every ${x.segar} days` },
     status: STATUS[x.status],
   }));
   const ringkas = { segar: 0, lambat: 0, gagal: 0 };
@@ -68,10 +68,11 @@ export function bandingProvinsi(W = J('wilayah.json'), P = J('peluang.json'), A 
   const baris = W.baris.map((w) => {
     const p = pl.get(w.kode), a = ak.get(w.kode), kap = w.listrik?.kapasitas_jenis_mw, ebt = w.terpasang_mw?.nilai ?? null;
     const bpp = p?.bpp, nas = bpp?.nasional_rp_kwh ?? null;
+    const mustahil = ebt != null && kap?.total > 0 && ebt > kap.total; // pembilang dan penyebut beda tahun dan cakupan: pangsa dikosongkan
     return {
       kode: w.kode, nama: w.nama,
       ebt: { terpasang_mw: ebt, per_teknologi_mw: w.per_teknologi_mw ?? null, tahun: w.terpasang_mw?.tahun ?? null, sumber_id: 'heesi2025' },
-      sistem: { kapasitas_total_mw: kap?.total ?? null, tahun: kap?.tahun ?? null, pangsa_ebt_persen: ebt != null && kap?.total ? bulat((ebt / kap.total) * 100) : null, sumber_id: 'statlistrik2024', tingkat_bukti: 'EST', catatan: 'EBT (HEESI 2025) dibagi kapasitas semua jenis (Statistik Ketenagalistrikan 2024): beda tahun, indikasi saja' },
+      sistem: { kapasitas_total_mw: kap?.total ?? null, tahun: kap?.tahun ?? null, pangsa_ebt_persen: ebt != null && kap?.total && !mustahil ? bulat((ebt / kap.total) * 100) : null, ...(mustahil ? { alasan_kosong: 'kapasitas energi terbarukan (HEESI) melebihi kapasitas total (Statistik Ketenagalistrikan): cakupan dua sumber berbeda' } : {}), sumber_id: 'statlistrik2024', tingkat_bukti: 'EST', catatan: 'EBT (HEESI 2025) dibagi kapasitas semua jenis (Statistik Ketenagalistrikan 2024): beda tahun, indikasi saja' },
       tarif: {
         bpp_rp_kwh: bpp?.nilai_rp_kwh ?? null, tahun_bpp: bpp?.tahun_bpp ?? null, kepmen: bpp?.kepmen ?? null, nasional_rp_kwh: nas,
         selisih_persen_vs_nasional: bpp?.nilai_rp_kwh != null && nas ? bulat(((bpp.nilai_rp_kwh - nas) / nas) * 100) : null,

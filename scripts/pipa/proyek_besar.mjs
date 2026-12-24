@@ -38,9 +38,11 @@ export function faktorKerja(p, F) {
   return { konstruksi: Math.round(k.mw * f.konstruksi * m), om: Math.round(k.mw * f.om * m) };
 }
 
-export function bangun(proyek, organisasi, F, tanggal) {
+export function bangun(proyek, organisasi, F, tanggal, terpadu) {
   const orgInduk = new Map(organisasi.map((o) => [o.id, o.induk || '']));
-  const L = proyek.baris;
+  // kembar yang sudah dilebur di proyek_terpadu tidak dihitung dua kali
+  const lebur = new Set((terpadu?.baris || []).flatMap((r) => r.id_kembar || []));
+  const L = proyek.baris.filter((p) => !lebur.has(p.id));
   const besar = { beroperasi: [], ppa: [], ruptl: [], est: [] }, dikeluarkan = [], terlihat = new Map();
   const baris = (p, k) => {
     const o = pemilikDari(p), kj = faktorKerja(p, F);
@@ -112,7 +114,7 @@ export function bangun(proyek, organisasi, F, tanggal) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
   const proyek = J('public/data/proyek.json');
-  const out = bangun(proyek, J('public/data/organisasi.json').baris, J('data/metode/faktor_kerja.json'), proyek.dibangun_pada);
+  const out = bangun(proyek, J('public/data/organisasi.json').baris, J('data/metode/faktor_kerja.json'), proyek.dibangun_pada, J('public/data/proyek_terpadu.json'));
   fs.writeFileSync('public/data/proyek_besar.json', JSON.stringify(out));
   console.log('proyek_besar.json', Object.entries(out.besar).map(([k, v]) => k + ':' + v.length).join(' '), 'berhenti', out.berhenti.baris.length, 'dikeluarkan', out.dikeluarkan.length);
 }

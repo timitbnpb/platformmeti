@@ -47,7 +47,8 @@ export function bangun() {
   const terpadu = JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data/proyek_terpadu.json'), 'utf8'));
   const baris = [];
   for (const r of terpadu.baris) {
-    const m = mentah.titik[r.id]; if (!m) continue;
+    // presisi 'provinsi' = titik pusat provinsi, bukan tapak proyek: hutan, gambut, dan bahaya di situ tidak berkata apa-apa tentang proyeknya
+    const m = mentah.titik[r.id]; if (!m || r.presisi === 'provinsi') continue;
     const h = skor(m);
     baris.push({ id: r.id, nama: r.nama, tek: r.tek, status: r.status, mw: r.mw, prov: r.prov, prov_kode: r.prov_kode, pemilik: r.pemilik ? { nama: r.pemilik.nama, org_id: r.pemilik.org_id, logo: r.pemilik.logo } : null,
       lat: r.lat, lng: r.lng, presisi: r.presisi, profil: !!r.profil, ...h });
