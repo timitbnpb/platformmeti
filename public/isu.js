@@ -9,6 +9,7 @@ import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
 import { paginasiHtml } from "/inti/paginasi.js";
 import { batangHtml, pasangBar } from "/analisis.js";
+import { pasangDiskusi } from "/inti/diskusi.js";
 import { TEMA, STATUS, N, muatIsu, tgl, lengkap, pilTema, kartuIsu, saring, hitung } from "/isu_umum.js";
 
 const $ = (id) => document.getElementById(id);
@@ -141,7 +142,13 @@ async function rute() {
   if (!mode) { document.title = t("isu.title"); return; }
   for (const p of ["isuNasional", "isuDaerah", "isuLini", "isuFakta"]) $(p).hidden = true;
   det.innerHTML = hantuHtml(5);
-  try { await (await import("/isu_detail.js")).tampilDetail(det, D, h); } catch { det.innerHTML = galatHtml("layanan"); }
+  try { await (await import("/isu_detail.js")).tampilDetail(det, D, h);
+    const i = D.baris.find((x) => x.id === h);
+    if (i && dariHash() === h) {
+      det.insertAdjacentHTML("beforeend", exHtml({ id: "isu-d-diskusi", ikon: "diskusi", topik: t("ds.diskusi"), judulHtml: esc(t("ds.diskusi.isu")), subHtml: " ", isiHtml: `<div id="isuDiskusi"></div>`, tingkat: "h3" }));
+      pasangDiskusi($("isuDiskusi"), { jenis: "isu", id: h, judul: i.judul, url: "/isu#" + h });
+    }
+  } catch { det.innerHTML = galatHtml("layanan"); }
   scrollTo({ top: 0 });
 }
 

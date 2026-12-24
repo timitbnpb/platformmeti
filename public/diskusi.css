@@ -1,0 +1,10 @@
+/* halaman /diskusi: hanya token */
+.ds-hal{display:grid;gap:24px;min-width:0}
+.ds-list{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.ds-list li{display:grid;gap:6px;min-width:0;padding:14px 16px;border:1px solid var(--line-cell);border-radius:var(--r);background:var(--card)}
+.ds-list p{margin:0;overflow-wrap:anywhere}
+.ds-list .ds-judul{display:inline-flex;align-items:center;min-height:var(--target);font-weight:700;color:var(--head);overflow-wrap:anywhere}
+.ds-forum{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));margin:0;padding:0;list-style:none}
+.ds-forum a{display:flex;gap:10px;align-items:center;min-height:var(--target);padding:10px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--head);font-weight:600}
+.ds-forum a:hover{background:var(--surface)}
+.ds-sumber{display:flex;flex-wrap:wrap;gap:12px;margin:0 0 16px}

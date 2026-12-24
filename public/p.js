@@ -1,7 +1,7 @@
 /* /p/<id>: profil publik proyek dari /data/proyek.json (lapis publik) + program, organisasi, regulasi, berita. */
 import { ikonTek } from "/inti/ikon_tek.js";
 import { mulaiHalaman } from "/inti/kepala.js";
-import { tombolKoreksi } from "/inti/koreksi.js";
+import { tombolKoreksi, catatanDikoreksi } from "/inti/koreksi.js";
 import { tombolIkuti, pasangIkuti } from "/inti/ikuti.js";
 import { muatPembaruan } from "/inti/pembaruan.js";
 import { khUbinHtml, khFaktaHtml } from "/inti/kh.js";
@@ -98,6 +98,7 @@ async function mulai() {
   /* pil "diduga macet" (G45-508): menyusul, tidak menahan render profil */
   import("/macet.js").then((m) => m.pilMacetProfil(id)).then((h) => { if (h) akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", h); }).catch(() => {});
   pasangRiwayat(akar);
+  catatanDikoreksi("proyek", id, akar.querySelector(".pf-kepala-teks"));
   /* sambungan antarprofil (B45-B49, B54) */
   const el = (x) => document.getElementById("tp" + x), baris = terpadu?.baris || [];
   const bdg = [id, ...serupa(baris, id, 3).map((x) => x.id)].map(encodeURIComponent).join(",");

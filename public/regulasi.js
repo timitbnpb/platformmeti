@@ -1,6 +1,6 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
-import { tombolKoreksi } from "/inti/koreksi.js";
+import { tombolKoreksi, catatanDikoreksi } from "/inti/koreksi.js";
 import { tombolIkuti, pasangIkuti } from "/inti/ikuti.js";
 import { khUbin } from "/inti/kh.js";
 import { t, angka, tanggal } from "/i18n.js";
@@ -304,6 +304,7 @@ function bukaProfil(id) {
   if (!r) return;
   dlg.innerHTML = profilHtml(r);
   pasangIkuti(dlg);
+  catatanDikoreksi("regulasi", id, dlg.querySelector(".jm-rgb-kiri"));
   terkaitHtml("regulasi", id).then((h) => { const a = dlg.querySelector(".jm-rgb-kanan"); if (h && a && dlg.open && !a.querySelector("#terkait")) a.insertAdjacentHTML("beforeend", h); });
   if (!dlg.open) dlg.showModal();
   dlg.scrollTop = 0;
