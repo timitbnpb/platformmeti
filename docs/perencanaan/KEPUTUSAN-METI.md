@@ -105,6 +105,31 @@ Dua puluh pertanyaan untuk pemilik sebelum mulai membangun. Kolom "Bawaan" dipak
 | C-27 | Verifikasi lencana QR (pemasang, sertifikat) boleh dibuka tanpa login, seperti verifikasi KTA? | Tidak dibuka tanpa login sampai dijawab. | Tambah rute pengecualian D19. |
 | C-29 | Admin boleh menulis catatan pada naskah di Portal otorisasi? MATRIKS memberi admin "T catat", tetapi trigger migrasi 0036 hanya membolehkan pengurus dan super mencatat evaluasi. | Tidak menulis, tetap membaca. Sel admin `naskah_catatan` menjadi `B` (baca saja) sesuai kode yang berjalan; dua kunci tetap: admin memasukkan dan membaca evaluasi untuk merevisi, pengurus menilai. | Migrasi trigger baru dan rute dibuka untuk admin. |
 
+## E. Keputusan pemilik 24 Des 2026 (20 jawaban, menang atas butir lama yang bertentangan)
+
+| ID | Keputusan | Mengubah |
+| --- | --- | --- |
+| E-01 | Pengguna utama ada tiga dan setara: investor dan pengembang, pemerintah dan pemda, anggota METI. | - |
+| E-02 | Ringkasan dibuka tanpa login, rincian tetap di balik login. Halaman publik hanya memuat angka agregat bersumber, tanpa nama orang, kontak, atau baris data rinci. | D19 |
+| E-03 | Platform ini platform resmi METI. | C-01 |
+| E-04 | Platform ini menggantikan metiires.or.id. Tentang, berita, agenda, dan keanggotaan rumahnya di sini. Pemindahan domain dilakukan pemilik. | C-03 |
+| E-05 | Menu mengikuti taksonomi MECE sepuluh kelompok. Satu registri (`public/inti/peta_situs.js`) menjadi sumber menu, subnav, dan pencarian. | menu 8 Nov |
+| E-06 | Halaman yang tumpang tindih digabung, alamat lama dialihkan 301. | - |
+| E-07 | Istilah di layar "energi terbarukan". EBET hanya di teks hukum. | - |
+| E-08 | Warna hijau seperti situs sekarang. `tema.css` menang, DESIGN-SYSTEM.md mengikuti. | C-05 |
+| E-09 | Patokan tampilan ditentukan pengerja. | - |
+| E-10 | Tiga belas halaman energi memakai satu kerangka modul. | - |
+| E-11 | Beranda menjawab berurutan: kondisi energi terbarukan nasional, yang berubah minggu ini, lalu peluang proyek. | - |
+| E-12 | Dikerjakan Opus 5.6 dalam satu sesi. | - |
+| E-13 | Dua ratus fitur baru di luar FITUR-200.md. Daftarnya `FITUR-BARU-200.md`. | - |
+| E-14 | Dibangun sebanyak mungkin, semua memakai data yang sama dan saling terhubung. | - |
+| E-15 | Angka utama dari Kementerian ESDM, sumber lain menjadi pembanding. | - |
+| E-16 | Angka tanpa sumber tetap tampil dengan label. | - |
+| E-17 | Tanya AI tetap Llama di Cloudflare Workers AI, tanpa Claude API, dan boleh dikembangkan. | C-22 |
+| E-18 | Bot WhatsApp dibangun. Hanya nomor terdaftar, mesin di Mac mini, nomor khusus dari pemilik. | - |
+| E-19 | Lima analisis dibangun: proyeksi bauran, kelayakan finansial, risiko proyek macet, kesiapan provinsi, dampak regulasi. Yang belum diuji berlabel hipotesis. | - |
+| E-20 | Rilis sekali di akhir. | - |
+
 ## D. Perubahan sesudah rilis awal
 
 Belum ada rilis. Perubahan keputusan sebelum rilis: D15 (7 Nov 2026, panen 1001startup.id terbatas dijalankan, lihat R13).
