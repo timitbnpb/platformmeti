@@ -23,6 +23,7 @@
       "harian"
      ]
     },
+    {"skrip": "scripts/pipa/pasar.mjs", "args": ["--kurs"], "jadwal": ["mingguan", "manual"]},
     {
      "skrip": "scripts/pipa/apa_baru.mjs",
      "jadwal": [
