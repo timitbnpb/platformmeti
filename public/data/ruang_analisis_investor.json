@@ -1,0 +1,1056 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-24",
+ "jumlah": 24,
+ "baris": [
+  {
+   "id": "inv-pipa-cod",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Kapan pipa proyek dijadwalkan beroperasi?",
+    "en": "When is the pipeline due online?",
+    "zh": "在建及规划项目何时投运？"
+   },
+   "tanya": {
+    "id": "Berapa GW yang belum beroperasi dijadwalkan masuk tiap tahun, dan berapa yang belum bertanggal?",
+    "en": "How many GW not yet operating are due each year, and how much has no date?",
+    "zh": "每年预计投运多少吉瓦，多少没有日期？"
+   },
+   "inti": {
+    "id": "MW belum beroperasi tidak punya tahun operasi",
+    "en": "of MW not yet operating has no commissioning year",
+    "zh": "未投运兆瓦没有投运年份"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek pelacak terpadu yang belum beroperasi dan tidak dibatalkan. Tahun = jadwal terbaru, bila kosong jadwal rencana. Jadwal adalah rencana atau perkiraan, bukan realisasi. Satuan grafik GW kapasitas.",
+    "en": "Tracker projects not operating and not cancelled. Year = latest schedule, else planned. Schedules are plans or estimates, not outcomes. Chart in GW of capacity."
+   },
+   "tautan": [
+    "/proyek",
+    "/pelacak"
+   ],
+   "satuanNilai": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   }
+  },
+  {
+   "id": "inv-jatuh-tempo",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "ruptl.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Proyek RUPTL yang sudah jatuh tempo: sampai mana?",
+    "en": "RUPTL projects already due: where are they?",
+    "zh": "到期的RUPTL项目进展如何？"
+   },
+   "tanya": {
+    "id": "Dari MW yang dijadwalkan beroperasi sampai tahun ini, berapa yang statusnya bisa dicek di luar RUPTL, dan sampai mana?",
+    "en": "Of the MW due by this year, how much has a status that can be checked outside the RUPTL, and where is it?",
+    "zh": "今年前应投运的兆瓦中，多少可在RUPTL之外核实，进展如何？"
+   },
+   "inti": {
+    "id": "MW jatuh tempo belum punya bukti status di luar RUPTL 2025",
+    "en": "of due MW has no status evidence outside the 2025 RUPTL",
+    "zh": "到期兆瓦在2025年RUPTL之外没有状态证据"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Baris RUPTL 2025-2034 bertarget sampai tahun berjalan, status dari pelacak terpadu lewat tautan proyek. Angka utama = MW yang statusnya hanya menurut RUPTL (dokumen Mei 2025), tidak tertaut, atau tak diketahui. Itu belum terukur, bukan berarti tidak jalan. Status bersumber lain tampil per kelompok di grafik.",
+    "en": "RUPTL 2025-2034 rows due by the current year, status from the tracker through the project link. Headline = MW whose status rests only on the RUPTL (May 2025 document), is unmatched or unknown. That is unmeasured, not stalled. Statuses with another source are charted by group."
+   },
+   "tautan": [
+    "/proyek",
+    "/pelacak"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "inv-telat",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "tabel",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Teknologi mana yang paling banyak lewat jadwal tanpa kabar?",
+    "en": "Which technology has most overdue capacity?",
+    "zh": "哪种技术逾期最多？"
+   },
+   "tanya": {
+    "id": "Berapa MW yang tahun operasinya sudah lewat tetapi belum tercatat beroperasi?",
+    "en": "How many MW are past their year but not recorded as operating?",
+    "zh": "多少兆瓦已过投运年份但未记录运营？"
+   },
+   "inti": {
+    "id": "MW berjadwal yang belum beroperasi sudah lewat tahunnya",
+    "en": "of scheduled MW not yet operating is past its year",
+    "zh": "未投运且有进度的兆瓦已过期"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Proyek belum beroperasi, tidak dibatalkan, dan bertahun jadwal. Lewat jadwal = jadwal terakhir lebih awal dari tahun berjalan. Lama mundurnya tidak diukur karena hampir tidak ada jadwal baru yang tercatat. Sebagian mungkin sudah beroperasi tanpa terlacak.",
+    "en": "Projects not operating, not cancelled, with a schedule year. Overdue = latest schedule earlier than the current year. Length of slip is not measured because revised schedules are almost never recorded. Some may already operate untracked."
+   },
+   "tautan": [
+    "/proyek",
+    "/pelacak"
+   ]
+  },
+  {
+   "id": "inv-macet",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "tabel",
+   "sumber": [
+    "proyek_macet.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Berapa MW yang perlu ditinjau karena tanda macet?",
+    "en": "How many MW show stall warnings?",
+    "zh": "多少兆瓦出现停滞预警？"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang paling banyak MW-nya bertanda waspada?",
+    "en": "Which technology has the most MW flagged?",
+    "zh": "哪种技术预警兆瓦最多？"
+   },
+   "inti": {
+    "id": "MW yang dinilai bertanda waspada atau lebih",
+    "en": "of assessed MW is flagged",
+    "zh": "评估兆瓦被预警"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Kelas waspada ke atas dari skor proyek macet (bobot belum diuji balik) digabung dengan kapasitas pelacak terpadu. Proyek yang tak dinilai tidak dihitung. Tanda bukan pernyataan proyek gagal.",
+    "en": "Watch class or higher from the stall score (weights not backtested) joined with tracker capacity. Unscored projects are excluded. A flag does not mean failure."
+   },
+   "tautan": [
+    "/proyek",
+    "/analisis-lima"
+   ]
+  },
+  {
+   "id": "inv-kabar-basi",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "panas",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Seberapa segar status proyek yang dilihat investor?",
+    "en": "How fresh is the project status investors see?",
+    "zh": "投资者看到的项目状态有多新？"
+   },
+   "tanya": {
+    "id": "Berapa MW yang statusnya bersandar pada bukti lebih dari sembilan bulan atau tanpa tanggal?",
+    "en": "How many MW rest on evidence older than nine months or undated?",
+    "zh": "多少兆瓦依据超过九个月或无日期的证据？"
+   },
+   "inti": {
+    "id": "MW belum beroperasi berbukti di atas 9 bulan atau tanpa tanggal",
+    "en": "of pipeline MW has evidence over 9 months old or undated",
+    "zh": "未投运兆瓦证据超过9个月或无日期"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Umur = bulan sejak tanggal bukti status: dokumen RUPTL (Mei 2025), rilis GEM, atau tanggal berita. Sumber yang hanya punya tanggal akses masuk Tanpa tanggal. Proyek belum beroperasi dan tidak dibatalkan. Status lama belum tentu salah, tetapi perlu dicek. Sel dalam MW.",
+    "en": "Age = months since the evidence date: the RUPTL document (May 2025), a GEM release, or a news date. Sources with only an access date count as undated. Projects not operating and not cancelled. An old status is not necessarily wrong but needs checking. Cells in MW."
+   },
+   "tautan": [
+    "/proyek",
+    "/pelacak"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "inv-amdal-pipa",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "amdal.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Berapa pipa tahap awal yang sudah tampak di meja lingkungan?",
+    "en": "How much early pipeline shows up in environmental notices?",
+    "zh": "早期项目有多少进入环评？"
+   },
+   "tanya": {
+    "id": "Per teknologi, bagaimana MW di pengumuman AMDAL dibanding MW rencana dan izin?",
+    "en": "By technology, how do notice MW compare with planned and permitting MW?",
+    "zh": "各技术环评兆瓦与规划审批兆瓦相比如何？"
+   },
+   "inti": {
+    "id": "MW pengumuman AMDAL dibanding MW rencana dan izin",
+    "en": "notice MW relative to planned and permitting MW",
+    "zh": "环评兆瓦与规划审批兆瓦之比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Pengumuman AMDAL dan UKL-UPL yang tersisir (tidak lengkap) lawan pelacak status rencana dan izin. Proyek tidak dicocokkan satu per satu, jadi ini perbandingan jumlah, bukan persentase proyek berizin. Pengumuman ulang disaring dari nama kegiatan, teknologi, dan MW yang sama; yang terbaru dipakai.",
+    "en": "Swept environmental notices (incomplete) against tracker projects planned or permitting. Not matched project by project, so this compares totals, not the share of permitted projects. Repeat notices are removed by matching activity name, technology and MW; the latest is kept."
+   },
+   "tautan": [
+    "/perizinan",
+    "/proyek"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "inv-modal-dana",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "batang",
+   "sumber": [
+    "investasi.json",
+    "pendanaan_internasional.json"
+   ],
+   "judul": {
+    "id": "Modal proyek tahap awal lawan komitmen dana mitra setahun",
+    "en": "Early-stage capital need against one year of partner money",
+    "zh": "早期项目资金需求对比年度外部承诺"
+   },
+   "tanya": {
+    "id": "Biaya bangun proyek tahap awal itu berapa kali komitmen energi mitra internasional setahun?",
+    "en": "How many times one year of international energy commitments is the build cost of early projects?",
+    "zh": "早期项目造价是一年国际能源承诺的几倍？"
+   },
+   "inti": {
+    "id": "komitmen setahun yang tercatat di IATI: biaya bangun proyek tahap awal",
+    "en": "one year of commitments recorded in IATI: build cost of early projects",
+    "zh": "相对于IATI记录的一年承诺，早期项目造价"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "x",
+    "zh": "倍"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Batang = biaya bangun model (USD miliar) proyek rencana dan izin di ruang investasi. Garis acuan = rata-rata setahun komitmen energi internasional lima tahun penuh terakhir, tanpa program multinegara (disaring dari nama). Biaya model, bukan penawaran kontraktor. Komitmen hanya yang tercatat di IATI, bukan seluruh pembiayaan (tanpa bank komersial, modal swasta, PLN, dan sebagian pemberi), jadi jangan dibaca sebagai lama pendanaan.",
+    "en": "Bars = modelled build cost (USD bn) of planned and permitting projects. Reference = yearly average of international energy commitments over the last five full years, excluding multi-country programmes (filtered by name). Modelled cost, not bids. Commitments are only those recorded in IATI, not all financing (no commercial banks, private equity, PLN or some donors), so do not read this as time to fund."
+   },
+   "tautan": [
+    "/investasi",
+    "/transaksi"
+   ],
+   "satuanNilai": {
+    "id": "USD miliar",
+    "en": "USD bn",
+    "zh": "十亿美元"
+   }
+  },
+  {
+   "id": "inv-tiket",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "investasi.json"
+   ],
+   "judul": {
+    "id": "Apakah ukuran proyek cocok dengan ukuran tiket pendana?",
+    "en": "Do project sizes match funder ticket sizes?",
+    "zh": "项目规模与资方单笔规模匹配吗？"
+   },
+   "tanya": {
+    "id": "Di rentang biaya mana proyek banyak tetapi pendana sedikit?",
+    "en": "In which cost band are projects many but funders few?",
+    "zh": "哪个区间项目多而资方少？"
+   },
+   "inti": {
+    "id": "median biaya bangun proyek tahap awal",
+    "en": "median build cost of early-stage projects",
+    "zh": "早期项目造价中位数"
+   },
+   "satuan": {
+    "id": "USD juta",
+    "en": "USD m",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Biaya bangun model tiap proyek rencana dan izin, lawan tiket tercatat tiap pendana di ruang investasi. Tiket adalah rata-rata catatan, bukan batas mandat. Sel dalam jumlah.",
+    "en": "Modelled build cost per planned or permitting project against each funder's recorded ticket. Tickets are record averages, not mandate limits. Values are counts."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "satuanNilai": {
+    "id": "buah",
+    "en": "count",
+    "zh": "个"
+   }
+  },
+  {
+   "id": "inv-konsentrasi-tek",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "tabel",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Teknologi mana yang paling dikuasai segelintir pemilik?",
+    "en": "Which technology is most concentrated?",
+    "zh": "哪种技术业主最集中？"
+   },
+   "tanya": {
+    "id": "Berapa porsi tiga pemilik terbesar di tiap teknologi, dan berapa yang belum bernama?",
+    "en": "What share do the top three owners hold per technology, and how much is unnamed?",
+    "zh": "各技术前三业主占比多少，多少无名？"
+   },
+   "inti": {
+    "id": "MW tidak punya nama pemilik di data",
+    "en": "of MW has no owner name in the data",
+    "zh": "兆瓦没有业主名"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Proyek tidak dibatalkan. Anak usaha dan ejaan berbeda digabung per grup (PLN, Pertamina, Barito Renewables); hanya pemilik pertama yang tercatat. Porsi tiga besar dihitung dari MW bernama pemilik, sehingga bisa terlalu tinggi atau rendah bila banyak yang kosong. Teknologi dengan kurang dari 4 pemilik bernama dilewati.",
+    "en": "Non-cancelled projects. Subsidiaries and spellings are merged per group (PLN, Pertamina, Barito Renewables); only the first listed owner counts. Top-three share uses only MW with a named owner, so it can be off where many are blank. Technologies with fewer than 4 named owners are skipped."
+   },
+   "tautan": [
+    "/proyek",
+    "/direktori"
+   ]
+  },
+  {
+   "id": "inv-ukuran",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Apakah proyek baru lebih besar dari yang sudah jalan?",
+    "en": "Are new projects bigger than operating ones?",
+    "zh": "新项目比已运营的更大吗？"
+   },
+   "tanya": {
+    "id": "Bagaimana median ukuran proyek belum beroperasi dibanding yang sudah beroperasi?",
+    "en": "How does the median size of pipeline projects compare with operating ones?",
+    "zh": "未投运项目规模中位数与已运营相比？"
+   },
+   "inti": {
+    "id": "median ukuran proyek belum beroperasi",
+    "en": "median size of projects not yet operating",
+    "zh": "未投运项目规模中位数"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Median MW per proyek. Hanya teknologi dengan minimal 3 proyek di kedua kelompok. Unit kecil yang tidak terlacak tidak masuk.",
+    "en": "Median MW per project. Only technologies with at least 3 projects in both groups. Untracked small units are absent."
+   },
+   "tautan": [
+    "/proyek",
+    "/teknologi"
+   ]
+  },
+  {
+   "id": "inv-laju-bangun",
+   "grup": "teknologi",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "kapasitas_tren.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Seberapa cepat harus membangun agar pipa selesai 2030?",
+    "en": "How fast must building go to finish the pipeline by 2030?",
+    "zh": "要在2030年前建成需要多快？"
+   },
+   "tanya": {
+    "id": "Berapa kali laju sepuluh tahun terakhir yang dibutuhkan jadwal proyek sampai 2030?",
+    "en": "How many times the last ten years' pace does the schedule to 2030 require?",
+    "zh": "需要过去十年速度的几倍？"
+   },
+   "inti": {
+    "id": "laju yang dibutuhkan dibanding laju terakhir",
+    "en": "required pace versus recent pace",
+    "zh": "所需速度为近年的倍数"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "x",
+    "zh": "倍"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Laju lampau = selisih kapasitas terpasang IRENA sepuluh tahun dibagi 10. Laju dibutuhkan = MW belum beroperasi berjadwal sampai 2030 dibagi sisa tahun. Proyek tanpa jadwal tidak dihitung; tidak semua proyek akan terwujud.",
+    "en": "Past pace = ten-year change in IRENA installed capacity divided by 10. Required = pipeline MW scheduled by 2030 divided by years left. Undated projects excluded; not all projects will happen."
+   },
+   "tautan": [
+    "/pelacak",
+    "/target"
+   ],
+   "satuanNilai": {
+    "id": "MW per tahun",
+    "en": "MW per year",
+    "zh": "兆瓦/年"
+   }
+  },
+  {
+   "id": "inv-impor-pabrik",
+   "grup": "teknologi",
+   "modul": "paket_investor",
+   "bentuk": "tabel",
+   "sumber": [
+    "dagang_komponen.json",
+    "tkdn_produk.json"
+   ],
+   "judul": {
+    "id": "Komponen impor mana yang pabrik lokalnya masih sedikit?",
+    "en": "Which imported component has few local makers?",
+    "zh": "哪种进口部件本地厂商少？"
+   },
+   "tanya": {
+    "id": "Bagaimana nilai impor tiap komponen dibanding jumlah pabrikan bersertifikat TKDN?",
+    "en": "How does import value compare with the number of certified local makers?",
+    "zh": "进口额与持证厂商数量相比如何？"
+   },
+   "inti": {
+    "id": "impor empat komponen pada tahun data terakhir",
+    "en": "imports of four components in the latest data year",
+    "zh": "最新年份四类部件进口额"
+   },
+   "satuan": {
+    "id": "USD juta",
+    "en": "USD m",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Nilai dagang menurut kode HS (UN Comtrade), termasuk pemakaian di luar pembangkit seperti baterai gawai. Pabrikan dan median TKDN dari sertifikat aktif Kemenperin. Turbin hanya dihitung bila sertifikatnya menyebut turbin angin; sertifikat turbin air tidak masuk, dan belum ada sertifikat turbin angin di data.",
+    "en": "Trade value by HS code (UN Comtrade), including non-power uses such as device batteries. Makers and median TKDN from active certificates. Turbines count only when the certificate names a wind turbine; hydro turbine certificates are excluded, and the data holds no wind turbine certificate."
+   },
+   "tautan": [
+    "/industri",
+    "/rantai-global"
+   ]
+  },
+  {
+   "id": "inv-harga-turun",
+   "grup": "teknologi",
+   "modul": "paket_investor",
+   "bentuk": "batang",
+   "sumber": [
+    "harga_komponen.json"
+   ],
+   "judul": {
+    "id": "Komponen mana yang harganya turun paling dalam?",
+    "en": "Which component price fell furthest?",
+    "zh": "哪种部件降价最多？"
+   },
+   "tanya": {
+    "id": "Berapa persen harga tiap komponen turun sejak awal catatan?",
+    "en": "By what percentage has each price fallen since records began?",
+    "zh": "各价格自有记录以来下降多少？"
+   },
+   "inti": {
+    "id": "penurunan harga sejak awal catatan, deret",
+    "en": "price drop since records began, series",
+    "zh": "自有记录以来降价，序列"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Titik pertama dan terakhir tiap deret; rentang tahun berbeda per komponen dan tertulis di label, jadi antarderet tidak setara. Sumbernya campuran (lembaga, pihak ketiga, media), dasar harga dunia, USD riil atau nominal. Bukan harga pasar Indonesia.",
+    "en": "First and last point of each series; year ranges differ and are in the label, so series are not like for like. Mixed sources (agencies, third parties, media), global price bases in real or nominal USD. Not Indonesian market prices."
+   },
+   "tautan": [
+    "/surya",
+    "/baterai-ev",
+    "/angin"
+   ]
+  },
+  {
+   "id": "inv-bunga",
+   "grup": "teknologi",
+   "modul": "paket_investor",
+   "bentuk": "garis",
+   "sumber": [
+    "biaya_bangun.json",
+    "investasi.json"
+   ],
+   "judul": {
+    "id": "Seberapa peka biaya listrik terhadap bunga?",
+    "en": "How sensitive is power cost to the cost of money?",
+    "zh": "度电成本对利率多敏感？"
+   },
+   "tanya": {
+    "id": "Berapa biaya listrik tiap teknologi bila tingkat diskonto naik dari 6% ke 14%?",
+    "en": "What is each technology's cost as the discount rate rises from 6% to 14%?",
+    "zh": "折现率从6%升至14%成本如何？"
+   },
+   "inti": {
+    "id": "rata-rata kenaikan biaya listrik dari bunga 6% ke 12%",
+    "en": "average rise in power cost from a 6% to a 12% rate",
+    "zh": "折现率6%到12%成本平均涨幅"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "LCOE sederhana tanpa pajak, degradasi, dan utang terpisah. Biaya bangun dari data biaya bangun (nilai tengah), faktor kapasitas, O&M, dan umur dari model ruang investasi.",
+    "en": "Simple LCOE without tax, degradation or separate debt. Capital cost midpoint from build cost data; capacity factor, O&M and lifetime from the investment model."
+   },
+   "tautan": [
+    "/investasi",
+    "/teknologi"
+   ],
+   "satuanNilai": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh",
+    "zh": "美分/千瓦时"
+   }
+  },
+  {
+   "id": "inv-sensitivitas",
+   "grup": "teknologi",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "biaya_bangun.json",
+    "investasi.json"
+   ],
+   "judul": {
+    "id": "Asumsi mana yang paling menggoyang biaya listrik?",
+    "en": "Which assumption moves power cost most?",
+    "zh": "哪个假设对成本影响最大？"
+   },
+   "tanya": {
+    "id": "Kalau satu asumsi digeser, seberapa jauh biaya listrik berubah?",
+    "en": "If one assumption moves, how far does the cost change?",
+    "zh": "单一假设变动时成本变多少？"
+   },
+   "inti": {
+    "id": "rentang terlebar, dari",
+    "en": "widest range, from",
+    "zh": "最大区间，来自"
+   },
+   "satuan": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh",
+    "zh": "美分/千瓦时"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "LCOE sederhana, satu asumsi digeser dan lainnya tetap pada dasar 8%. Besar geseran dipilih untuk perbandingan, bukan peluang kejadian.",
+    "en": "Simple LCOE, one assumption moved at a time, others at the 8% base. Shift sizes are chosen for comparison, not probabilities."
+   },
+   "tautan": [
+    "/investasi",
+    "/teknologi"
+   ],
+   "pilihan": [
+    {
+     "k": "tek",
+     "judul": {
+      "id": "Teknologi",
+      "en": "Technology",
+      "zh": "技术"
+     },
+     "opsi": [
+      [
+       "surya"
+      ],
+      [
+       "bayu"
+      ],
+      [
+       "hidro"
+      ],
+      [
+       "panas-bumi"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "inv-tarif-lcoe",
+   "grup": "teknologi",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "investasi.json"
+   ],
+   "judul": {
+    "id": "Apakah tarif patokan menutup biaya listrik proyek?",
+    "en": "Does the ceiling tariff cover project cost?",
+    "zh": "基准电价能覆盖成本吗？"
+   },
+   "tanya": {
+    "id": "Per jenis pembangkit, bagaimana tarif patokan dibanding biaya listrik model?",
+    "en": "By plant type, how does the ceiling tariff compare with modelled cost?",
+    "zh": "各类型基准价与模型成本相比？"
+   },
+   "inti": {
+    "id": "proyek dinilai yang tarif setaranya menutup biaya",
+    "en": "of assessed projects have a levelised tariff covering cost",
+    "zh": "评估项目的折算电价覆盖成本"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Median per jenis dari proyek rencana dan izin. Tarif = batas atas Perpres 112/2022 (bisa dinegosiasi lebih rendah), tahun 1-10 dan sesudahnya dirata dengan bunga model. LCOE model tanpa uji balik.",
+    "en": "Median per type over planned and permitting projects. Tariff = Perpres 112/2022 ceiling (negotiable lower), years 1-10 and after levelised at the model rate. Modelled LCOE is not backtested."
+   },
+   "tautan": [
+    "/investasi",
+    "/regulasi"
+   ],
+   "satuanNilai": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   }
+  },
+  {
+   "id": "inv-tarif-bpp",
+   "grup": "teknologi",
+   "modul": "paket_investor",
+   "bentuk": "tabel",
+   "sumber": [
+    "keuangan.json",
+    "biaya_listrik.json",
+    "peluang.json"
+   ],
+   "judul": {
+    "id": "Di berapa sistem biaya PLN 2020 di atas tarif patokan?",
+    "en": "In how many systems was PLN's 2020 cost above the ceiling?",
+    "zh": "多少系统2020年PLN成本高于基准价？"
+   },
+   "tanya": {
+    "id": "Untuk tiap teknologi, berapa sistem yang biaya pokoknya lebih tinggi dari patokan termurah?",
+    "en": "Per technology, how many systems cost more than the lowest ceiling?",
+    "zh": "各技术有多少系统成本高于最低基准价？"
+   },
+   "inti": {
+    "id": "median porsi sistem yang BPP 2020-nya di atas patokan",
+    "en": "median share of systems with 2020 cost above the ceiling",
+    "zh": "2020年成本高于基准价系统占比中位数"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Patokan Perpres 112/2022 tahun 1-10 kelas kapasitas terbesar, dikali faktor lokasi wilayah tiap sistem. BPP sistem tahun terakhir yang tersedia (2020) dikonversi dengan kurs tahun itu; angka lama dan hanya penunjuk. Kolom patokan menampilkan angka dasar sebelum faktor lokasi.",
+    "en": "Perpres 112/2022 ceiling for years 1-10, largest size class, times each system's regional location factor. System supply cost for the latest available year (2020) converted at that year's rate; old figures, indicative only. Ceiling columns show base values before the factor."
+   },
+   "tautan": [
+    "/regulasi",
+    "/sistem"
+   ],
+   "satuanNilai": {
+    "id": "sistem",
+    "en": "systems",
+    "zh": "个系统"
+   }
+  },
+  {
+   "id": "inv-gardu",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "tabel",
+   "sumber": [
+    "proyek_terpadu.json",
+    "../geo/gardu.json",
+    "../geo/provinsi.json"
+   ],
+   "judul": {
+    "id": "Provinsi mana punya MW paling dekat gardu induk?",
+    "en": "Which provinces have the most MW near substations?",
+    "zh": "哪些省靠近变电站的兆瓦最多？"
+   },
+   "tanya": {
+    "id": "Berapa MW belum beroperasi yang berada dalam 30 km dari gardu terdekat?",
+    "en": "How many pipeline MW sit within 30 km of the nearest substation?",
+    "zh": "多少未投运兆瓦距最近变电站30公里内？"
+   },
+   "inti": {
+    "id": "MW terukur dalam 30 km gardu (hanya wilayah terpanen, tanpa Kepulauan Riau)",
+    "en": "of measured MW is within 30 km of a substation (harvested areas only, excluding Riau Islands)",
+    "zh": "已测兆瓦距变电站30公里内 (仅已采集地区，不含廖内群岛)"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Jarak garis lurus ke gardu 150 kV ke atas dari OpenStreetMap (tidak resmi, tidak lengkap, hanya wilayah terpanen). Banyak titik proyek setingkat kabupaten, jadi jaraknya perkiraan. Jarak besar bisa berarti gardunya belum terpetakan. Tidak menyatakan kapasitas sambungan tersedia. Kepulauan Riau dikeluarkan karena gardu Batam belum terpetakan. Titik yang koordinatnya jatuh di luar provinsinya sendiri juga dikeluarkan.",
+    "en": "Straight-line distance to 150 kV+ substations from OpenStreetMap (unofficial, incomplete, harvested areas only). Many project points are district level, so distances are approximate. A long distance may mean the substation is not mapped. Says nothing about spare connection capacity. Riau Islands is excluded because Batam substations are not mapped. Points whose coordinates fall outside their own province are also excluded."
+   },
+   "tautan": [
+    "/jaringan",
+    "/cek-lokasi"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "inv-lelang-ruptl",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "ruptl.json",
+    "lelang.json"
+   ],
+   "judul": {
+    "id": "Berapa MW sudah ditenderkan, di samping proyek bernama RUPTL?",
+    "en": "How many MW are out to tender, next to named RUPTL projects?",
+    "zh": "已招标多少兆瓦，对照RUPTL列名项目？"
+   },
+   "tanya": {
+    "id": "Per teknologi, berapa MW yang tendernya dibuka sejak 2023 dan berapa MW proyek bernama sampai 2030?",
+    "en": "By technology, how many MW had tenders opened since 2023 and how many are named for 2030?",
+    "zh": "各技术2023年起招标与2030年前列名项目各多少？"
+   },
+   "inti": {
+    "id": "ditenderkan sejak 2023; pembanding RUPTL hanya proyek bernama (sekitar 11 GW dari 42,6 GW)",
+    "en": "tendered since 2023; the RUPTL side covers named projects only (about 11 of 42.6 GW)",
+    "zh": "为2023年起招标量；RUPTL仅含列名项目 (42.6吉瓦中约11吉瓦)"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Putaran terlacak (tidak lengkap, sebagian MWp) yang tendernya sudah dibuka; rencana, batal, penunjukan langsung, dan paket campuran dikeluarkan. Tender mencakup program kuota seperti PLTS, sedangkan RUPTL di sini hanya proyek bernama (sekitar 11 GW dari 42,6 GW energi terbarukan; PLTS kuota tidak ikut). Keduanya tidak setara, jadi tidak dipersentasekan.",
+    "en": "Tracked rounds (incomplete, some MWp) whose tender has opened; planned, cancelled, direct appointment and mixed packages are left out. Tenders include quota programmes such as solar, while RUPTL here covers named projects only (about 11 of 42.6 GW renewables; quota solar excluded). The two are not like for like, so no percentage is shown."
+   },
+   "tautan": [
+    "/lelang",
+    "/target"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "inv-lelang-terbuka",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "batang",
+   "sumber": [
+    "lelang.json"
+   ],
+   "judul": {
+    "id": "Informasi lelang apa yang paling jarang dibuka?",
+    "en": "Which tender information is disclosed least?",
+    "zh": "哪类招标信息公开最少？"
+   },
+   "tanya": {
+    "id": "Dari putaran lelang yang terlacak, berapa persen yang membuka tiap informasi?",
+    "en": "What share of tracked rounds discloses each item?",
+    "zh": "各项信息公开比例是多少？"
+   },
+   "inti": {
+    "id": "putaran membuka harga listrik",
+    "en": "of rounds disclose the power price",
+    "zh": "轮次公开电价"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Terbuka = tercatat di sumber publik yang kami temukan. Informasi bisa ada tetapi belum kami temukan. Termasuk putaran yang masih berjalan, yang wajar belum punya pemenang. Rencana yang tendernya belum dibuka dan penunjukan langsung tidak dihitung.",
+    "en": "Disclosed = recorded in public sources we found. Information may exist unfound. Includes ongoing rounds, which naturally have no winner yet. Unopened plans and direct appointments are not counted."
+   },
+   "tautan": [
+    "/lelang"
+   ]
+  },
+  {
+   "id": "inv-tkdn-habis",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "tkdn_produk.json"
+   ],
+   "judul": {
+    "id": "Kapan sertifikat TKDN pemasok akan habis?",
+    "en": "When do supplier TKDN certificates expire?",
+    "zh": "供应商TKDN证书何时到期？"
+   },
+   "tanya": {
+    "id": "Berapa sertifikat produk yang berakhir tiap tahun?",
+    "en": "How many product certificates end each year?",
+    "zh": "每年多少产品证书到期？"
+   },
+   "inti": {
+    "id": "sertifikat aktif habis paling lambat tahun depan",
+    "en": "of active certificates expire by next year",
+    "zh": "有效证书最迟明年到期"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "resmi",
+   "metode": {
+    "id": "Sertifikat aktif per tanggal panen dari Kemenperin untuk baterai, inverter, kabel, modul, struktur, trafo, turbin. Sertifikat bisa diperpanjang; satu pabrikan bisa punya banyak.",
+    "en": "Active certificates at harvest date for batteries, inverters, cables, modules, structures, transformers and turbines. Renewals happen; one maker may hold many."
+   },
+   "tautan": [
+    "/industri"
+   ],
+   "satuanNilai": {
+    "id": "sertifikat",
+    "en": "certificates",
+    "zh": "张证书"
+   }
+  },
+  {
+   "id": "inv-sistem-beban",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "sistem_pln.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Di sistem mana pipa proyek melampaui tambahan beban?",
+    "en": "In which system does the pipeline outrun demand growth?",
+    "zh": "哪个系统项目超过负荷增长？"
+   },
+   "tanya": {
+    "id": "Bagaimana MW terbarukan belum beroperasi dibanding kenaikan beban puncak tiap sistem?",
+    "en": "How does pipeline capacity compare with peak load growth per system?",
+    "zh": "各系统未投运容量与峰荷增量相比？"
+   },
+   "inti": {
+    "id": "MW pipa dibanding kenaikan beban puncak, tanpa dua sistem Sumatera yang belum ada data bebannya",
+    "en": "pipeline MW versus peak growth, excluding two Sumatra systems without load data",
+    "zh": "项目兆瓦为峰荷增量的倍数，不含两个缺负荷数据的苏门答腊系统"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "x",
+    "zh": "倍"
+   },
+   "desimal": 2,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Beban puncak proyeksi RUPTL 2025-2034; pipa dipetakan ke sistem lewat provinsi, tanpa penyimpanan. Kapasitas bukan daya andal: surya dan bayu tidak sepenuhnya melayani beban puncak. Sumbagut dan Sumbagselteng belum punya data beban puncak di sumber, jadi tidak masuk baris maupun angka utama.",
+    "en": "RUPTL 2025-2034 peak load projection; pipeline mapped by province, storage excluded. Capacity is not firm power: solar and wind do not fully serve the peak. The North and South-Central Sumatra systems have no peak load data in the source, so they are in neither the rows nor the headline."
+   },
+   "tautan": [
+    "/sistem",
+    "/jaringan"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "inv-captive",
+   "grup": "proyek",
+   "modul": "paket_investor",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "captive_power.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Seberapa besar pipa terbarukan di dekat pembeli listrik industri?",
+    "en": "How big is the pipeline near industrial power users?",
+    "zh": "工业用电大户附近有多少项目？"
+   },
+   "tanya": {
+    "id": "Di provinsi kawasan industri, bagaimana MW terbarukan dalam pipa dibanding PLTU captive?",
+    "en": "In industrial park provinces, how does the renewable pipeline compare with captive coal?",
+    "zh": "工业园区省份，可再生项目与自备煤电相比？"
+   },
+   "inti": {
+    "id": "PLTU captive masih melebihi pipa terbarukan",
+    "en": "where captive coal still exceeds the renewable pipeline",
+    "zh": "自备煤电仍超过可再生项目"
+   },
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces",
+    "zh": "个省"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "PLTU captive operasi di delapan kawasan yang dilacak lawan proyek terbarukan belum beroperasi se-provinsi, tanpa penyimpanan. Jarak ke kawasan dan kecocokan profil beban tidak dihitung.",
+    "en": "Operating captive coal in eight tracked parks against province-wide renewable pipeline, storage excluded. Distance to parks and load profile fit are not computed."
+   },
+   "tautan": [
+    "/kawasan",
+    "/transisi-pltu"
+   ],
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   }
+  },
+  {
+   "id": "inv-modal-ruptl",
+   "grup": "teknologi",
+   "modul": "paket_investor",
+   "bentuk": "batang",
+   "sumber": [
+    "ruptl.json",
+    "biaya_bangun.json"
+   ],
+   "judul": {
+    "id": "Berapa modal untuk proyek terbarukan bernama di RUPTL?",
+    "en": "How much capital do the named RUPTL projects need?",
+    "zh": "RUPTL列名项目需要多少资金？"
+   },
+   "tanya": {
+    "id": "Kalau MW tiap teknologi dikalikan biaya bangun acuan, berapa kebutuhan modalnya?",
+    "en": "Multiplying MW by reference build cost, what capital is needed?",
+    "zh": "按参考造价估算需要多少资金？"
+   },
+   "inti": {
+    "id": "modal proyek bernama saja: sekitar 11 GW dari 42,6 GW energi terbarukan RUPTL, tanpa PLTS kuota",
+    "en": "for named projects only: about 11 of 42.6 GW of RUPTL renewables, quota solar excluded",
+    "zh": "仅列名项目：RUPTL可再生42.6吉瓦中约11吉瓦，不含配额光伏"
+   },
+   "satuan": {
+    "id": "USD miliar",
+    "en": "USD bn",
+    "zh": "十亿美元"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "MW proyek bernama RUPTL 2025-2034 kali biaya bangun nilai tengah (PLTS, PLTB, PLTA acuan dunia IRENA; PLTP Indonesia). Tanpa bunga masa konstruksi, lahan, transmisi, dan penyimpanan; bioenergi tanpa angka biaya.",
+    "en": "Named RUPTL 2025-2034 MW times midpoint build cost (solar, wind, hydro IRENA world; geothermal Indonesia). Excludes interest during construction, land, transmission and storage; no cost figure for bioenergy."
+   },
+   "tautan": [
+    "/investasi",
+    "/target"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1081 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-24",
+ "jumlah": 24,
+ "baris": [
+  {
+   "id": "jembatan-lembaga",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "panas",
+   "sumber": [
+    "orang.json",
+    "organisasi.json"
+   ],
+   "judul": {
+    "id": "Jenis lembaga mana yang terhubung lewat orang yang sama?",
+    "en": "Which kinds of bodies share people?",
+    "zh": "哪些类型的机构由同一批人连接？"
+   },
+   "tanya": {
+    "id": "Orang yang tercatat di dua lembaga menghubungkan jenis lembaga apa saja?",
+    "en": "Which kinds of bodies do people with two affiliations connect?",
+    "zh": "在两个机构任职的人连接了哪些类型？"
+   },
+   "inti": {
+    "id": "tercatat di dua lembaga atau lebih",
+    "en": "recorded at two or more bodies",
+    "zh": "在两个以上机构任职"
+   },
+   "satuan": {
+    "id": "orang",
+    "en": "people",
+    "zh": "人"
+   },
+   "satuanNilai": {
+    "id": "orang",
+    "en": "people",
+    "zh": "人"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Menghitung jabatan sekarang maupun dulu yang tercatat di direktori, per orang satu kali tiap pasangan jenis. Jejaring yang belum tercatat tidak terlihat. Grafik memuat paling banyak enam jenis lembaga yang punya hubungan.",
+    "en": "Counts current and past posts recorded in the directory, once per person per pair of types. Unrecorded ties are invisible. The chart shows at most six types that have ties."
+   },
+   "tautan": [
+    "/jejaring",
+    "/direktori",
+    "/anggota"
+   ]
+  },
+  {
+   "id": "lembaga-berbagi-orang",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "tabel",
+   "sumber": [
+    "orang.json",
+    "organisasi.json"
+   ],
+   "judul": {
+    "id": "Lembaga mana yang paling banyak berbagi orang?",
+    "en": "Which bodies share the most people?",
+    "zh": "哪些机构共享人员最多？"
+   },
+   "tanya": {
+    "id": "Lembaga mana yang paling sering menjadi simpul karena orangnya juga menjabat di tempat lain?",
+    "en": "Which bodies act as hubs because their people also hold posts elsewhere?",
+    "zh": "哪些机构因人员兼职而成为枢纽？"
+   },
+   "inti": {
+    "id": "punya orang yang juga tercatat di tempat lain",
+    "en": "have people also recorded elsewhere",
+    "zh": "有跨机构任职人员"
+   },
+   "satuan": {
+    "id": "lembaga",
+    "en": "bodies",
+    "zh": "家"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Menghitung jabatan sekarang maupun dulu di direktori. Lembaga dengan profil orang yang lebih lengkap cenderung tampak lebih terhubung. Tabel memuat dua belas lembaga teratas.",
+    "en": "Counts current and past posts in the directory. Bodies with fuller people records look more connected. The table lists the top twelve bodies."
+   },
+   "tautan": [
+    "/jejaring",
+    "/direktori"
+   ]
+  },
+  {
+   "id": "kepakaran-langka",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "organisasi.json",
+    "pakar_riset.json"
+   ],
+   "judul": {
+    "id": "Bidang apa yang pakar dan organisasinya paling sedikit tercatat?",
+    "en": "Which fields have the fewest experts and organisations on record?",
+    "zh": "哪些领域收录的专家和机构最少？"
+   },
+   "tanya": {
+    "id": "Bila butuh keahlian tertentu, bidang mana yang pilihannya paling sempit?",
+    "en": "If you need a skill, where is the choice thinnest?",
+    "zh": "需要某项专长时，哪个领域选择最少？"
+   },
+   "inti": {
+    "id": "organisasi dan peneliti di bidang tersempit",
+    "en": "organisations and researchers in the thinnest field",
+    "zh": "机构与研究者，最稀缺领域"
+   },
+   "satuan": {
+    "id": "catatan",
+    "en": "entries",
+    "zh": "条"
+   },
+   "satuanNilai": {
+    "id": "catatan",
+    "en": "entries",
+    "zh": "条"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Membandingkan sebelas bidang. Organisasi dari direktori dan peneliti dari panen OpenAlex yang berlabel sektor. Keduanya bukan sensus; banyak peneliti tanpa label sektor.",
+    "en": "Compares eleven fields. Directory organisations and OpenAlex researchers with a sector label. Neither is a census; many researchers carry no label."
+   },
+   "tautan": [
+    "/direktori",
+    "/sektor",
+    "/pustaka"
+   ]
+  },
+  {
+   "id": "pendana-teknologi",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "sebar",
+   "sumber": [
+    "pendana_profil.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Teknologi mana yang proyeknya besar tetapi pendananya sedikit?",
+    "en": "Which technology has big pipelines but few funders?",
+    "zh": "哪种技术项目多而出资方少？"
+   },
+   "tanya": {
+    "id": "Berapa MW proyek yang belum beroperasi untuk tiap pendana yang tercatat meminati teknologinya?",
+    "en": "How many pipeline MW per recorded funder of that technology?",
+    "zh": "每个关注该技术的出资方对应多少在途装机？"
+   },
+   "inti": {
+    "id": "proyek per pendana tercatat, tertinggi",
+    "en": "of pipeline per recorded funder, highest",
+    "zh": "每个出资方对应装机，最高"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Pendana hanya yang profilnya tercatat, teknologinya dari skema atau proyek yang pernah didanai. Proyek dibatalkan dan beroperasi tidak dihitung. Bukan ukuran dana yang tersedia. Daftar proyek gabungan beberapa sumber masih bisa memuat proyek yang sama dua kali (contoh PLTA pompa Cisokan), sehingga MW bisa terlalu tinggi.",
+    "en": "Only profiled funders, technologies inferred from their schemes or projects. Operating and cancelled projects excluded. Not a measure of money available. The merged project list can still hold the same project twice (for example Cisokan pumped storage), so MW may be overstated."
+   },
+   "tautan": [
+    "/investasi",
+    "/transaksi",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "anggota-aplsi",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "tabel",
+   "sumber": [
+    "anggota_asosiasi.json",
+    "organisasi.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Apa yang sudah kita ketahui tentang anggota APLSI?",
+    "en": "What do we know about APLSI members?",
+    "zh": "我们对 APLSI 会员了解多少？"
+   },
+   "tanya": {
+    "id": "Anggota asosiasi produsen listrik swasta mana yang ada di direktori, dan proyek apa yang tercatat atas namanya?",
+    "en": "Which independent power producer association members are in the directory, and what projects are recorded under them?",
+    "zh": "哪些独立发电商协会会员在名录中，名下有何项目？"
+   },
+   "inti": {
+    "id": "APLSI belum cocok dengan direktori",
+    "en": "of APLSI not matched in the directory",
+    "zh": "未能匹配名录"
+   },
+   "satuan": {
+    "id": "anggota",
+    "en": "members",
+    "zh": "家"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Daftar anggota dari situs APLSI (dibaca 8 November 2026). Pencocokan dari nama saja, jadi anak usaha dan ejaan lain bisa terlewat. Daftar anggota asosiasi lain tidak terbaca.",
+    "en": "Member list from the APLSI site (read 8 November 2026). Matched by name only, so subsidiaries and other spellings may be missed. Other associations' lists were unreadable."
+   },
+   "tautan": [
+    "/direktori",
+    "/proyek",
+    "/korporat"
+   ]
+  },
+  {
+   "id": "pemilik-pipeline",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "proyek_terpadu.json",
+    "organisasi.json"
+   ],
+   "judul": {
+    "id": "Siapa pemilik proyek yang belum beroperasi?",
+    "en": "Who owns the projects not yet operating?",
+    "zh": "在途项目归谁所有？"
+   },
+   "tanya": {
+    "id": "Untuk tiap teknologi, berapa MW dipegang BUMN, swasta, asing, atau belum diketahui?",
+    "en": "Per technology, how many MW sit with state, private, foreign or unknown owners?",
+    "zh": "各技术中国企、民营、外资与未知各持多少？"
+   },
+   "inti": {
+    "id": "proyek belum tertaut ke pemilik di direktori",
+    "en": "of pipeline MW with no owner linked to the directory",
+    "zh": "在途装机未关联名录业主"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hanya pemilik utama yang tertaut ke direktori; kepemilikan bersama tidak dibagi. Proyek dibatalkan tidak dihitung. Enam teknologi terbesar; sisanya digabung sebagai Lain. Proyek yang tercatat ganda dari dua sumber bisa membuat MW terlalu tinggi.",
+    "en": "Only the main owner linked to the directory; joint ownership is not split. Cancelled projects excluded. Six largest technologies; the rest are grouped as Other. Projects recorded twice from two sources can overstate MW."
+   },
+   "tautan": [
+    "/proyek",
+    "/korporat",
+    "/direktori"
+   ]
+  },
+  {
+   "id": "lsp-provinsi",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "sebar",
+   "sumber": [
+    "kerja_vokasi.json",
+    "kerja.json"
+   ],
+   "judul": {
+    "id": "Di provinsi mana pekerjaan datang tetapi lembaga sertifikasinya belum terpetakan?",
+    "en": "Where are jobs coming but no certification body is mapped yet?",
+    "zh": "哪些省份将有岗位但尚未标出认证机构？"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang akan butuh pekerja konstruksi tetapi belum punya LSP energi yang tercatat beralamat di sana?",
+    "en": "Which provinces will need construction workers but have no energy certification body recorded there?",
+    "zh": "哪些省份需要建设工人但没有登记在当地的能源认证机构？"
+   },
+   "inti": {
+    "id": "berproyek yang LSP energinya belum terpetakan",
+    "en": "with projects but no energy certification body mapped",
+    "zh": "有项目但尚未标出能源认证机构"
+   },
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces",
+    "zh": "省"
+   },
+   "satuanNilai": {
+    "id": "orang",
+    "en": "people",
+    "zh": "人"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Pekerja konstruksi adalah perkiraan dari MW proyek dikali faktor tenaga kerja, diambil tahun puncak. LSP dihitung bila provinsinya tercatat di data. Sebagian LSP belum berprovinsi (jumlahnya di atas), jadi provinsi tanpa LSP di grafik belum tentu tidak punya.",
+    "en": "Construction workers are an estimate from project MW times a labour factor, peak year. Certification bodies count only where a province is recorded. Some bodies have no province (count shown above), so a province with none here may still have one."
+   },
+   "tautan": [
+    "/kerja",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "sertifikasi-teknologi",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "tabel",
+   "sumber": [
+    "kerja.json",
+    "kerja_vokasi.json"
+   ],
+   "judul": {
+    "id": "Keahlian teknologi mana yang paling tidak sebanding dengan skema sertifikasinya?",
+    "en": "Which technology's jobs most outrun its certification schemes?",
+    "zh": "哪种技术的用工与认证项目最不匹配？"
+   },
+   "tanya": {
+    "id": "Berapa pekerja konstruksi puncak untuk tiap nama skema sertifikasi yang tercatat?",
+    "en": "How many peak construction workers per recorded certification scheme?",
+    "zh": "每个认证项目对应多少建设工人？"
+   },
+   "inti": {
+    "id": "pekerja per skema, tertinggi",
+    "en": "workers per scheme, highest",
+    "zh": "每项目工人数，最高"
+   },
+   "satuan": {
+    "id": "orang",
+    "en": "people",
+    "zh": "人"
+   },
+   "satuanNilai": {
+    "id": "orang",
+    "en": "people",
+    "zh": "人"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Pekerja adalah perkiraan dari MW proyek dikali faktor tenaga kerja, diambil tahun puncak. Skema dicocokkan dari kata di namanya, awalan okupasi atau klaster diabaikan; skema umum seperti auditor energi tidak masuk teknologi mana pun.",
+    "en": "Workers are an estimate from project MW times a labour factor, peak year. Schemes are matched by words in their names, ignoring occupation or cluster prefixes; general ones such as energy auditor match no technology."
+   },
+   "tautan": [
+    "/kerja",
+    "/sektor"
+   ]
+  },
+  {
+   "id": "riset-proyek",
+   "grup": "pelaku",
+   "modul": "paket_ekosistem",
+   "bentuk": "sebar",
+   "sumber": [
+    "riset_kampus.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Apakah riset kampus mengikuti besarnya proyek?",
+    "en": "Does campus research follow the project pipeline?",
+    "zh": "高校研究是否跟随项目规模？"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang proyeknya besar tetapi karya risetnya relatif sedikit?",
+    "en": "Which technology has a large pipeline but relatively little research?",
+    "zh": "哪种技术项目大而研究相对少？"
+   },
+   "inti": {
+    "id": "proyek per karya riset, tertinggi",
+    "en": "of pipeline per research work, highest",
+    "zh": "每项研究对应装机，最高"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Karya dari 25 kampus teratas menurut OpenAlex sejak 2019, dicari lewat kata kunci topik, dijumlah antarkampus sehingga karya bersama terhitung lebih dari sekali. Bukan seluruh riset Indonesia, dan jumlah karya bukan mutu. Bioenergi tidak memuat proyek sampah dan biomassa. MW proyek bisa memuat catatan ganda.",
+    "en": "Works from the top 25 campuses in OpenAlex since 2019, found by topic keywords and summed over campuses, so joint works count more than once. Not all Indonesian research, and counts are not quality. Bioenergy excludes waste and biomass projects. Project MW may include duplicate records."
+   },
+   "tautan": [
+    "/pustaka",
+    "/topik",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "profil-bolong",
+   "grup": "data",
+   "modul": "paket_ekosistem",
+   "bentuk": "tabel",
+   "sumber": [
+    "organisasi.json"
+   ],
+   "judul": {
+    "id": "Profil organisasi mana yang paling banyak bolong?",
+    "en": "Which organisation profiles have the most gaps?",
+    "zh": "哪类机构档案缺口最多？"
+   },
+   "tanya": {
+    "id": "Kelompok organisasi mana yang paling perlu dilengkapi anggota?",
+    "en": "Which group most needs members to fill in details?",
+    "zh": "哪类机构最需要会员补充？"
+   },
+   "inti": {
+    "id": "organisasi belum tercatat bidang kepakarannya",
+    "en": "organisations with no expertise area recorded",
+    "zh": "机构未记录专长领域"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hanya kelompok berisi sepuluh organisasi atau lebih. Menilai kelengkapan isian, bukan kebenaran isinya.",
+    "en": "Only groups of ten or more. Measures completeness, not accuracy."
+   },
+   "tautan": [
+    "/direktori",
+    "/data"
+   ]
+  },
+  {
+   "id": "cakupan-terlacak",
+   "grup": "data",
+   "modul": "paket_ekosistem",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "proyek_terpadu.json",
+    "angka_kunci.json"
+   ],
+   "judul": {
+    "id": "Berapa banyak kapasitas nasional bisa ditelusuri ke proyek bernama?",
+    "en": "How much national capacity can be traced to named projects?",
+    "zh": "全国装机有多少可追溯到具名项目？"
+   },
+   "tanya": {
+    "id": "Untuk tiap sumber energi, seberapa dekat daftar proyek beroperasi dengan angka ESDM?",
+    "en": "Per source, how close is the operating project list to the Energy Ministry figure?",
+    "zh": "各能源的在运项目清单与能矿部数字有多接近？"
+   },
+   "inti": {
+    "id": "kapasitas ESDM terwakili proyek beroperasi di daftar",
+    "en": "of Ministry capacity represented by listed operating projects",
+    "zh": "能矿部装机在名录中的对应比例"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kapasitas terpasang ESDM 2024 lawan proyek beroperasi di daftar saat ini. Tahun dan cakupan berbeda: PLTS atap dan pembangkit kecil jarang tercatat per proyek, dan daftar memuat proyek yang beroperasi sesudah 2024. Di angka ringkas, kelebihan satu teknologi tidak menutup kekurangan teknologi lain.",
+    "en": "Ministry 2024 installed capacity against currently operating listed projects. Years and coverage differ: rooftop and small plants are rarely listed, and the list includes plants started after 2024. In the headline figure, a surplus in one technology does not offset a gap in another."
+   },
+   "tautan": [
+    "/data",
+    "/rekonsiliasi",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "gem-cocok",
+   "grup": "data",
+   "modul": "paket_ekosistem",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "gem_pembangkit.json"
+   ],
+   "judul": {
+    "id": "Berapa banyak pembangkit versi Global Energy Monitor sudah ada di daftar kita?",
+    "en": "How many Global Energy Monitor plants are already in our list?",
+    "zh": "全球能源监测的电站有多少已在名录？"
+   },
+   "tanya": {
+    "id": "Untuk tiap jenis, mana yang cocok, meragukan, belum masuk, atau sekadar rencana?",
+    "en": "Per type, which match, are uncertain, are missing, or are only plans?",
+    "zh": "各类型中匹配、存疑、缺失与仅为规划各多少？"
+   },
+   "inti": {
+    "id": "lokasi GEM sudah cocok dengan proyek di daftar",
+    "en": "of GEM sites already match a listed project",
+    "zh": "的 GEM 站点已匹配名录项目"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "lokasi",
+    "en": "sites",
+    "zh": "处"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Satu baris per lokasi, pencocokan otomatis dari nama, jarak, dan kapasitas; yang ragu menunggu tinjauan. PLTU tidak ikut. Persentase dihitung terhadap semua lokasi itu, termasuk yang baru diumumkan, ditunda, atau batal.",
+    "en": "One row per site, matched automatically by name, distance and capacity; uncertain ones await review. Coal plants excluded. The percentage is over all those sites, including announced, shelved and cancelled ones."
+   },
+   "tautan": [
+    "/data",
+    "/peta",
+    "/dokumen-data"
+   ]
+  },
+  {
+   "id": "isu-bukti",
+   "grup": "data",
+   "modul": "paket_ekosistem",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "isu.json"
+   ],
+   "judul": {
+    "id": "Isu mana yang baru bersandar pada pemberitaan?",
+    "en": "Which issues rest only on press reports?",
+    "zh": "哪些议题仅依据媒体报道？"
+   },
+   "tanya": {
+    "id": "Sebelum mengutip sebuah isu, sekuat apa sumber utamanya per tema?",
+    "en": "Before citing an issue, how strong is its main source by theme?",
+    "zh": "引用议题前，各主题来源有多可靠？"
+   },
+   "inti": {
+    "id": "berlabel bukti media saja",
+    "en": "of issues are labelled media evidence",
+    "zh": "的议题仅为媒体证据"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "isu",
+    "en": "issues",
+    "zh": "个"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Label bukti melekat pada tiap isu dan mencerminkan sumber terkuatnya. Sumber resmi tidak berarti tiap kalimat ringkasan sudah diperiksa. Delapan tema terbanyak, sisanya digabung sebagai Lain. Termasuk isu yang sudah tidak aktif.",
+    "en": "Each issue carries one evidence label for its strongest source. Official does not mean every summary sentence is verified. Eight largest themes; the rest are grouped as Other. Includes issues that are no longer active."
+   },
+   "tautan": [
+    "/isu",
+    "/metode"
+   ]
+  },
+  {
+   "id": "tren-berita",
+   "grup": "kabar",
+   "modul": "paket_ekosistem",
+   "bentuk": "garis",
+   "sumber": [
+    "berita.json"
+   ],
+   "judul": {
+    "id": "Sorotan media bergeser ke teknologi mana bulan ke bulan?",
+    "en": "Where is media attention shifting month to month?",
+    "zh": "媒体关注逐月转向哪种技术？"
+   },
+   "tanya": {
+    "id": "Berapa persen judul berita tiap bulan menyebut masing-masing teknologi?",
+    "en": "What share of monthly headlines name each technology?",
+    "zh": "每月标题提及各技术的比例？"
+   },
+   "inti": {
+    "id": "judul pada bulan terbaru yang cukup datanya menyebut teknologi teratas:",
+    "en": "of headlines in the latest month with enough data mention the top technology:",
+    "zh": "最近一个数据充足月份的标题提及最多的技术："
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Kata kunci di judul saja. Hanya bulan dengan 100 judul atau lebih; jumlah judul tiap bulan tertulis di angka ringkas. Bulan itu pun belum tentu penuh dan panen baru beberapa bulan, jadi belum bisa disebut tren jangka panjang.",
+    "en": "Headline keywords only. Only months with 100 or more headlines; the headline figure lists the count per month. Even those months may be incomplete and the harvest spans only a few months, so this is not yet a long-run trend."
+   },
+   "tautan": [
+    "/berita",
+    "/isu"
+   ]
+  },
+  {
+   "id": "isu-aturan",
+   "grup": "kabar",
+   "modul": "paket_ekosistem",
+   "bentuk": "tabel",
+   "sumber": [
+    "isu.json",
+    "regulasi.json"
+   ],
+   "judul": {
+    "id": "Tema isu mana yang belum tertaut ke aturan?",
+    "en": "Which issue themes have no linked regulation?",
+    "zh": "哪些议题主题尚无关联法规？"
+   },
+   "tanya": {
+    "id": "Di tema apa isu aktif paling sering berjalan tanpa rujukan aturan?",
+    "en": "In which themes do active issues most often lack a regulation reference?",
+    "zh": "哪些主题的活跃议题常缺法规依据？"
+   },
+   "inti": {
+    "id": "isu aktif belum tertaut aturan mana pun",
+    "en": "of active issues have no linked regulation",
+    "zh": "的活跃议题未关联法规"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "isu",
+    "en": "issues",
+    "zh": "个"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tautan aturan diisi kurator; belum tertaut tidak berarti aturannya tidak ada. Hanya tema dengan dua isu aktif atau lebih.",
+    "en": "Regulation links are curated; no link does not mean no rule exists. Only themes with two or more active issues."
+   },
+   "tautan": [
+    "/isu",
+    "/regulasi",
+    "/kebijakan"
+   ]
+  },
+  {
+   "id": "berita-isu",
+   "grup": "kabar",
+   "modul": "paket_ekosistem",
+   "bentuk": "sebar",
+   "sumber": [
+    "berita.json",
+    "isu.json"
+   ],
+   "judul": {
+    "id": "Provinsi mana yang ramai diberitakan tetapi isunya belum dilacak?",
+    "en": "Which provinces are in the news but have no tracked issue?",
+    "zh": "哪些省份新闻多却无跟踪议题？"
+   },
+   "tanya": {
+    "id": "Di mana pelacakan isu perlu diperluas?",
+    "en": "Where should issue tracking expand?",
+    "zh": "议题跟踪应向哪里扩展？"
+   },
+   "inti": {
+    "id": "berberita di atas median tanpa isu aktif",
+    "en": "above median news with no active issue",
+    "zh": "新闻高于中位数而无议题"
+   },
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces",
+    "zh": "省"
+   },
+   "satuanNilai": {
+    "id": "isu",
+    "en": "issues",
+    "zh": "个"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Berita dihitung per provinsi yang disebut, sekali per berita. Isu bisa saja ada tetapi belum dicatat.",
+    "en": "News counted once per province mentioned. An issue may exist but not yet be recorded."
+   },
+   "tautan": [
+    "/isu",
+    "/berita",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "umur-isu",
+   "grup": "kabar",
+   "modul": "paket_ekosistem",
+   "bentuk": "batang",
+   "sumber": [
+    "isu.json"
+   ],
+   "judul": {
+    "id": "Isu mana yang paling lama belum selesai?",
+    "en": "Which issues have stayed open longest?",
+    "zh": "哪些议题悬而未决最久？"
+   },
+   "tanya": {
+    "id": "Sudah berapa bulan isu aktif tiap tema berjalan?",
+    "en": "How many months have active issues in each theme been running?",
+    "zh": "各主题活跃议题已持续几个月？"
+   },
+   "inti": {
+    "id": "median umur isu aktif",
+    "en": "median age of active issues",
+    "zh": "活跃议题的中位时长"
+   },
+   "satuan": {
+    "id": "bulan",
+    "en": "months",
+    "zh": "个月"
+   },
+   "satuanNilai": {
+    "id": "bulan",
+    "en": "months",
+    "zh": "个月"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Dari tanggal mulai yang dicatat sampai hari ini, median per tema berisi dua isu atau lebih. Kebanyakan tanggal mulai hanya berupa tahun atau bulan; dipakai tengahnya, jadi bisa meleset sampai sekitar enam bulan. Isu tanpa tanggal mulai tidak dihitung.",
+    "en": "From the recorded start date to today, median per theme with two or more issues. Most start dates are only a year or a month; the midpoint is used, so ages can be off by about six months. Issues without a start date are excluded."
+   },
+   "tautan": [
+    "/isu",
+    "/kebijakan"
+   ]
+  },
+  {
+   "id": "penggerak-agenda",
+   "grup": "kabar",
+   "modul": "paket_ekosistem",
+   "bentuk": "batang",
+   "sumber": [
+    "kalender.json",
+    "organisasi.json"
+   ],
+   "judul": {
+    "id": "Lembaga apa saja yang terlibat dalam agenda di kalender METI?",
+    "en": "Which bodies take part in events on the METI calendar?",
+    "zh": "METI 日历上的活动有哪些机构参与？"
+   },
+   "tanya": {
+    "id": "Di luar terbitnya peraturan, agenda yang tercatat melibatkan METI dan lembaga jenis apa?",
+    "en": "Leaving out regulation releases, which events involve METI and which kinds of bodies?",
+    "zh": "除法规发布外，收录的活动涉及 METI 和哪类机构？"
+   },
+   "inti": {
+    "id": "agenda melibatkan METI",
+    "en": "of events involve METI",
+    "zh": "活动有 METI 参与"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "agenda",
+    "en": "events",
+    "zh": "场"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Terbitnya peraturan tidak dihitung. Lembaga dari tautan direktori pada tiap agenda; METI juga dari nama penyelenggara dan mitra dan dipisah dari asosiasi lain. Satu agenda bisa masuk lebih dari satu baris. Kalender dikurasi METI, jadi porsinya tidak mewakili seluruh acara sektor.",
+    "en": "Regulation releases are excluded. Bodies come from each event's directory links; METI also from organiser and partner names and is shown apart from other associations. One event can appear in several rows. METI curates the calendar, so its share does not represent all sector events."
+   },
+   "tautan": [
+    "/kalender",
+    "/direktori"
+   ]
+  },
+  {
+   "id": "laju-roadmap",
+   "grup": "meti",
+   "modul": "paket_ekosistem",
+   "bentuk": "batang",
+   "sumber": [
+    "roadmap.json",
+    "kapasitas_tren.json"
+   ],
+   "judul": {
+    "id": "Seberapa jauh laju roadmap dari laju yang pernah tercatat?",
+    "en": "How far are roadmap paces from the recorded one?",
+    "zh": "路线图速度与历史实绩差多远？"
+   },
+   "tanya": {
+    "id": "Berapa GW per tahun diminta tiap jalur, dibanding tambahan lima tahun terakhir?",
+    "en": "How many GW a year does each path need against the last five years?",
+    "zh": "各路径每年需多少 GW，对比近五年？"
+   },
+   "inti": {
+    "id": "laju tercatat diminta jalur ambisi",
+    "en": "the recorded pace is needed by the ambition path",
+    "zh": "实绩速度，目标路径所需"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "satuanNilai": {
+    "id": "GW per tahun",
+    "en": "GW per year",
+    "zh": "GW/年"
+   },
+   "desimal": 2,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Kapasitas terbarukan terpasang IRENA untuk laju tercatat; jalur roadmap adalah rancangan METI, rata-rata garis lurus dari tahun awal ke akhir. Basis IRENA dan basis roadmap tidak persis sama.",
+    "en": "Recorded pace from IRENA installed renewable capacity; roadmap paths are METI drafts, straight line averages. The IRENA and roadmap bases are not identical."
+   },
+   "tautan": [
+    "/roadmap",
+    "/target"
+   ]
+  },
+  {
+   "id": "program-kuartal",
+   "grup": "meti",
+   "modul": "paket_ekosistem",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "roadmap.json"
+   ],
+   "judul": {
+    "id": "Kapan beban program roadmap METI paling padat?",
+    "en": "When is the METI roadmap workload heaviest?",
+    "zh": "METI 路线图何时最繁忙？"
+   },
+   "tanya": {
+    "id": "Berapa program berjalan bersamaan tiap kuartal, yang pasti dan yang bersyarat?",
+    "en": "How many programmes run in each quarter, committed and conditional?",
+    "zh": "每季度同时进行多少确定与有条件项目？"
+   },
+   "inti": {
+    "id": "berjalan bersamaan pada kuartal terpadat",
+    "en": "at once in the busiest quarter",
+    "zh": "在最忙季度并行"
+   },
+   "satuan": {
+    "id": "program",
+    "en": "programmes",
+    "zh": "项"
+   },
+   "satuanNilai": {
+    "id": "program",
+    "en": "programmes",
+    "zh": "项"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Dari kuartal mulai dan selesai di rancangan roadmap; rancangan bisa berubah dan tiap program tidak sama bebannya.",
+    "en": "From start and end quarters in the draft roadmap; it may change and programmes differ in effort."
+   },
+   "tautan": [
+    "/roadmap",
+    "/program",
+    "/bidang"
+   ]
+  },
+  {
+   "id": "posisi-isu",
+   "grup": "meti",
+   "modul": "paket_ekosistem",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "isu.json"
+   ],
+   "judul": {
+    "id": "Di isu aktif mana posisi METI sudah tercatat?",
+    "en": "On which active issues is a METI position recorded?",
+    "zh": "哪些活跃议题已记录 METI 立场？"
+   },
+   "tanya": {
+    "id": "Tema isu mana yang ramai tetapi belum punya posisi METI di platform?",
+    "en": "Which busy themes still have no METI position on the platform?",
+    "zh": "哪些热门主题平台上尚无 METI 立场？"
+   },
+   "inti": {
+    "id": "aktif sudah punya posisi METI tercatat",
+    "en": "active with a recorded METI position",
+    "zh": "活跃议题已记录立场"
+   },
+   "satuan": {
+    "id": "isu",
+    "en": "issues",
+    "zh": "个"
+   },
+   "satuanNilai": {
+    "id": "isu",
+    "en": "issues",
+    "zh": "个"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Hanya posisi yang sudah dimasukkan ke pelacak isu. METI bisa sudah bersikap tetapi belum dicatat di sini. Tema yang punya posisi selalu ditampilkan; tema kecil lain digabung sebagai Lain.",
+    "en": "Only positions entered into the issue tracker. METI may hold views not yet recorded here. Themes with a position are always shown; other small themes are grouped as Other."
+   },
+   "tautan": [
+    "/isu",
+    "/sikap",
+    "/bidang"
+   ]
+  },
+  {
+   "id": "anggota-potensi",
+   "grup": "meti",
+   "modul": "paket_ekosistem",
+   "bentuk": "sebar",
+   "sumber": [
+    "meti-wilayah.json",
+    "peluang.json"
+   ],
+   "judul": {
+    "id": "Apakah anggota METI ada di provinsi yang potensinya besar?",
+    "en": "Are METI members where the potential is?",
+    "zh": "METI 会员是否位于潜力大的省份？"
+   },
+   "tanya": {
+    "id": "Seberapa banyak potensi energi terbarukan berada di provinsi yang sudah punya anggota individu tercatat?",
+    "en": "How much renewable potential lies in provinces with recorded individual members?",
+    "zh": "多少潜力位于已有个人会员记录的省份？"
+   },
+   "inti": {
+    "id": "potensi berada di provinsi dengan data anggota individu",
+    "en": "of potential lies in provinces with individual member data",
+    "zh": "的潜力位于有个人会员数据的省份"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "anggota",
+    "en": "members",
+    "zh": "人"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Potensi RUEN tanpa PLTA besar. Anggota individu dari basis data METI per 22 Mei 2026; provinsi tanpa angka tidak digambar, bukan berarti nol.",
+    "en": "RUEN potential without large hydro. Individual members from the METI database as of 22 May 2026; provinces without a figure are not drawn, which is not zero."
+   },
+   "tautan": [
+    "/meti-wilayah",
+    "/wilayah",
+    "/anggota"
+   ]
+  },
+  {
+   "id": "komite-proyek",
+   "grup": "meti",
+   "modul": "paket_ekosistem",
+   "bentuk": "tabel",
+   "sumber": [
+    "pengurus-meti.json",
+    "proyek_terpadu.json"
+   ],
+   "judul": {
+    "id": "Apakah komite METI terisi di teknologi yang proyeknya banyak?",
+    "en": "Are METI committees staffed where the projects are?",
+    "zh": "METI 委员会是否覆盖项目多的技术？"
+   },
+   "tanya": {
+    "id": "Komite teknologi mana yang koordinatornya kosong, dan berapa proyek di bidangnya?",
+    "en": "Which technology committees lack a coordinator, and how many projects are in their field?",
+    "zh": "哪些技术委员会缺协调人，其领域有多少项目？"
+   },
+   "inti": {
+    "id": "teknologi tanpa koordinator",
+    "en": "for technologies without a coordinator",
+    "zh": "技术委员会无协调人"
+   },
+   "satuan": {
+    "id": "komite",
+    "en": "committees",
+    "zh": "个"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Susunan pengurus yang dimuat di platform dan proyek belum beroperasi. Komite karbon tidak dipetakan ke teknologi. Proyek sampah dan biomassa tidak digabung ke bioenergi.",
+    "en": "Board listing on the platform and projects not yet operating. The carbon committee is not mapped to a technology. Waste and biomass projects are not merged into bioenergy."
+   },
+   "tautan": [
+    "/tentang",
+    "/bidang",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "siaran-berita",
+   "grup": "meti",
+   "modul": "paket_ekosistem",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "siaran_pers.json",
+    "berita.json"
+   ],
+   "judul": {
+    "id": "Apakah topik kabar tentang METI sejalan dengan sorotan media?",
+    "en": "Does coverage of METI match wider media attention?",
+    "zh": "关于 METI 的报道主题与媒体关注一致吗？"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang porsinya paling berbeda antara kabar tentang METI dan judul berita energi?",
+    "en": "Which technology differs most in share between METI coverage and energy headlines?",
+    "zh": "哪种技术在 METI 相关报道与能源新闻标题中的占比差异最大？"
+   },
+   "inti": {
+    "id": "selisih porsi terbesar",
+    "en": "largest share gap",
+    "zh": "最大占比差"
+   },
+   "satuan": {
+    "id": "poin",
+    "en": "points",
+    "zh": "点"
+   },
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Kabar METI berisi 41 butir di halaman siaran, hampir semuanya liputan media dan kegiatan, hanya satu siaran pers; 16 butir tanpa topik tetap masuk pembagi. Berita dihitung dari kata kunci judul. Kabar mencakup beberapa tahun sedangkan berita hanya beberapa bulan.",
+    "en": "METI coverage is 41 items on the releases page, nearly all media and event coverage with one press release; 16 items without a topic stay in the denominator. News uses headline keywords. Coverage spans years while news spans months."
+   },
+   "tautan": [
+    "/siaran-pers",
+    "/berita",
+    "/bidang"
+   ]
+  }
+ ]
+}
