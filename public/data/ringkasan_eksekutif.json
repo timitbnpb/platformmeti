@@ -1,6 +1,6 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-12-25",
+ "dibangun_pada": "2026-11-07",
  "angka": [
   {
    "kode": "kapasitas",
@@ -34,12 +34,12 @@
   {
    "kode": "investasi",
    "ikon": "kartu",
-   "nilai": 24.3,
+   "nilai": 30.2,
    "satuan": "USD miliar",
    "tahun": 2026,
    "tingkat": "campuran",
    "sumber": {
-    "judul": "Pendanaan tercatat di Direktori METI (338 skema, nilai per pemberi)",
+    "judul": "Pendanaan tercatat di Direktori METI (349 skema, nilai per pemberi)",
     "penerbit": "Direktori METI",
     "url": "/pendanaan",
     "tingkat_bukti": "campuran"
@@ -48,13 +48,13 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 64,
+   "nilai": 65,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
-    "terlambat": 40,
-    "dasar": 237
+    "terlambat": 39,
+    "dasar": 238
    },
    "sumber": {
     "judul": "Proyek terlacak (548); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
@@ -66,7 +66,7 @@
   {
    "kode": "regulasi",
    "ikon": "regulasi",
-   "nilai": 17,
+   "nilai": 23,
    "satuan": "aturan",
    "tahun": 2026,
    "tingkat": "resmi",
@@ -74,7 +74,7 @@
     "bulan_ini": 0
    },
    "sumber": {
-    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 502 aturan tercatat (BPK JDIH dan sumber resmi lain)",
+    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 489 aturan tercatat (BPK JDIH dan sumber resmi lain)",
     "penerbit": "Direktori METI",
     "url": "/regulasi",
     "tingkat_bukti": "resmi"
@@ -83,13 +83,13 @@
   {
    "kode": "kerja",
    "ikon": "koper",
-   "nilai": 21322,
+   "nilai": 11810,
    "satuan": "orang",
    "tahun": 2026,
    "tingkat": "est",
    "est": true,
    "sumber": {
-    "judul": "Kebutuhan tenaga kerja konstruksi dan O&M dari 221 proyek RUPTL (11119 MW) dikali faktor Rutovitz, tahun 2026; estimasi, bukan data lowongan",
+    "judul": "Kebutuhan tenaga kerja konstruksi dan O&M dari 212 proyek RUPTL (8681 MW) dikali faktor Rutovitz, tahun 2026; estimasi, bukan data lowongan",
     "penerbit": "Direktori METI",
     "url": "/kerja",
     "tingkat_bukti": "riset"
@@ -143,11 +143,11 @@
    }
   },
   "rapor": {
-   "periode": "2026-12",
-   "lalu": "2026-11",
+   "periode": "2026-11",
+   "lalu": "2026-10",
    "berita": [
-    83,
-    75
+    65,
+    22
    ],
    "regulasi": [
     0,
@@ -187,9 +187,9 @@
    "kode": "lambat",
    "ikon": "peringatan",
    "angka": {
-    "lambat": 40,
-    "dari": 237,
-    "persen": 17,
+    "lambat": 39,
+    "dari": 238,
+    "persen": 16,
     "tahun": 2026
    }
   },

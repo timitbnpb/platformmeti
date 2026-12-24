@@ -3,6 +3,7 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import { geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
+import { namaOrganisasi } from "/inti/tautan_org.js";
 import { PROV } from "/inti/prov_singkat.js";
 import { logoOrg } from "/inti/logo_org.js";
 import { pilTek } from "/inti/ikon_tek.js";
@@ -333,7 +334,7 @@ async function muat() {
   } catch { isi.innerHTML = `<p class="jm-pesan jm-pesan-galat" role="alert">${esc(t("kj.galat"))}</p>`; return; }
   geo = await geoProvinsi();
   try { V = await (await fetch("/data/kerja_vokasi.json", { credentials: "same-origin" })).json(); } catch { V = null; }
-  const muatOrg = fetch("/data/organisasi.json", { credentials: "same-origin" }).then((r) => r.json()).then((o) => { ORG = new Map((o.baris || []).map((x) => [x.id, x.nama])); }).catch(() => {});
+  const muatOrg = namaOrganisasi().then((b) => { ORG = new Map(b); }).catch(() => {});
   await Promise.all([muatAnggota(), muatSaya(), muatOrg]);
   ubin(semuaLowongan());
   const ada = semuaLowongan().length > 0, kebutuhan = [bagianAnalisis(), bagianPeta()];

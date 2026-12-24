@@ -1,6 +1,7 @@
 /* /profil-saya: profil sendiri ala halaman profil profesional. Kepala bersampul + foto bulat yang bisa diklik, kolom kiri berisi bagian baca-saja,
    kolom kanan ringkasan (kelengkapan, KTA, pengaturan). Semua sunting lewat satu <dialog> per bagian; satu API (/api/profil/saya), server tetap menghakimi.
    INP: dialog berisi form kecil dan sinkron; daftar organisasi/proyek (besar) dimuat malas hanya saat kolomnya difokuskan. */
+import { namaOrganisasi } from "/inti/tautan_org.js";
 import { t, bahasa, tanggal, tanggalDariUnix, jam, angka } from "/i18n.js";
 import { api, esc, ikon, galatTeks, pesanHtml, hantuHtml, debounce, nanti, GalatApi } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
@@ -440,7 +441,7 @@ async function hapusFoto() {
 
 /* ---------- kolom bersaran (sumber dimuat malas: organisasi 430 KB, proyek 390 KB; hasil dibatasi 8 baris) ---------- */
 const SUMBER = {
-  org: async () => (S.orgs ??= fetch("/data/organisasi.json").then((r) => r.json()).then((j) => j.baris.map((x) => ({ id: x.id, nama: x.nama }))).catch(() => [])),
+  org: async () => (S.orgs ??= namaOrganisasi().then((b) => b.map(([id, nama]) => ({ id, nama }))).catch(() => [])),
   proyek: async () => (S.proyek ??= fetch("/data/proyek.json").then((r) => r.json()).then((j) => j.baris.map((x) => ({ id: x.id, nama: namaProyek(x) }))).catch(() => [])),
 };
 function pasangCombo(input, daftarEl, sumber, pilih) {

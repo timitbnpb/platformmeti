@@ -1,0 +1,27 @@
+{
+ "keterangan": "Koreksi basis regulasi, dicek ke laman BPK dan putusan MK 25 Desember 2026. Dipasang scripts/pipa/regulasi_koreksi.mjs.",
+ "keluar": {
+  "keppres-174-1999": "remisi narapidana",
+  "keppres-21-2005": "remisi narapidana",
+  "keppres-69-1999": "remisi narapidana",
+  "keppres-5-1987": "remisi narapidana",
+  "keppres-32-1979": "hak atas tanah asal konversi",
+  "pp-16-1965": "pembubaran perusahaan negara farmasi dan tekstil",
+  "perda-b25003-11-2012": "pembentukan kelurahan",
+  "perda-b138912-23-2014": "uang saku mahasiswa STKIP Surya",
+  "perda-b199325-50-2015": "laba BPR Surya Galuh",
+  "perda-b199323-49-2015": "organ BPR Surya Galuh",
+  "perda-b269644-100-2023": "tarif air minum Surya Sembada",
+  "perda-b317110-1-2025": "perusahaan air minum Surya Sembada"
+ },
+ "isi": {
+  "uu-20-2002": { "status": "dicabut", "sumber": "https://peraturan.bpk.go.id/DownloadUjiMateri/126/Putusan001021022PUUI2003.pdf" },
+  "permen-esdm-33-2016": { "status": "diubah" },
+  "perpres-71-2007": { "status": "diubah" },
+  "perpres-46-2013": { "status": "diubah" },
+  "lainnya-b204016-3-2021": { "status": "diubah" },
+  "perda-b22665-6-2014": { "url_pdf": null },
+  "perda-b77069-4-2013": { "url_pdf": null, "bentuk": "perwali" },
+  "perda-b329017-90-2017": { "bentuk": "pergub" }
+ }
+}

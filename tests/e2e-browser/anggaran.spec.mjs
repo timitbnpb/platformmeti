@@ -1,5 +1,5 @@
 // Anggaran kinerja di browser: jumlah permintaan dan byte muatan awal (asal sendiri, sampai jaringan tenang) tidak boleh membengkak.
-// Ambang = angka terukur 2 Des 2026 + 10% (Worker lokal, byte di kabel sesudah kompresi); hanya boleh diturunkan. Padanan ukuran berkas: tests/anggaran-kinerja.test.mjs.
+// Ambang = angka terukur 25 Des 2026 + 10% (Worker lokal, byte di kabel sesudah kompresi); hanya boleh diturunkan. Padanan ukuran berkas: tests/anggaran-kinerja.test.mjs.
 // Cetak angka sekarang: E2E_UKUR=1 npm run uji:browser -- anggaran.spec.mjs
 import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
@@ -21,9 +21,9 @@ const tenang = (page) => page.waitForLoadState("networkidle").catch(() => {});
 
 // [jalur, masuk?, maks permintaan, maks byte]
 const AWAL = [
-  ["/masuk", false, 35, 1_853_000], // terukur 32 permintaan, 1.684.561 B,
-  ["/", true, 198, 4_145_000], // terukur 180 permintaan, 3.768.909 B,
-  ["/direktori", true, 105, 1_702_000], // terukur 96 permintaan, 1.547.948 B,
+  ["/masuk", false, 35, 997_000], // terukur 33 permintaan, 906.186 B
+  ["/", true, 81, 439_000], // terukur 73 permintaan, 398.613 B
+  ["/direktori", true, 105, 1_691_000], // terukur 100 permintaan, 1.537.053 B
 ];
 for (const [jalur, masuk, maksN, maksB] of AWAL) {
   test(`muatan awal ${jalur}`, async ({ page }) => {

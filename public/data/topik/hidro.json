@@ -876,8 +876,8 @@
       "en": "How many hydro projects are in the METI database?"
      },
      "j": {
-      "id": "182 proyek dengan total 23257 MW (rencana, konstruksi, dan beroperasi); 40 berstatus beroperasi.",
-      "en": "182 projects totalling 23257 MW (planned, under construction and operating); 40 are operating."
+      "id": "182 proyek dengan total 23257 MW (rencana, konstruksi, dan beroperasi); 41 berstatus beroperasi.",
+      "en": "182 projects totalling 23257 MW (planned, under construction and operating); 41 are operating."
      },
      "bab": 10
     },
@@ -1879,7 +1879,7 @@
      "u": "/wilayah?prov=17",
      "proyek": 6,
      "mw": 469,
-     "operasi_mw": 210,
+     "operasi_mw": 215,
      "terpasang_mw": 308,
      "potensi_mw": null,
      "potensi2_mw": 108
@@ -4431,8 +4431,8 @@
      "tgl": "2017-04-28",
      "judul": "Tata Cara Pemilihan Badan Usaha Sebagai Mitra Pemanfaatan Barang Milik Negara dalam Rangka Penyediaan Infrastruktur untuk Pembangkit List...",
      "isi": {
-      "id": "Peraturan Menteri Nomor 09/PRT/M/2017 Tahun 2017 mengatur tata cara pemilihan badan usaha sebagai mitra pemanfaatan barang milik negara dalam rangka penyediaan infrastruktur untuk pembangkit listrik.",
-      "en": "Peraturan Menteri Nomor 09/PRT/M/2017 Tahun 2017 mengatur tata cara pemilihan badan usaha sebagai mitra pemanfaatan barang milik negara dalam rangka penyediaan infrastruktur untuk pembangkit listrik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Menteri PUPR ini mengatur cara memilih badan usaha yang menyewa infrastruktur sumber daya air milik negara, seperti bendungan, bendung, dan waduk, untuk membangun pembangkit listrik tenaga air, minihidro, mi...",
+      "en": "Peraturan Menteri PUPR ini mengatur cara memilih badan usaha yang menyewa infrastruktur sumber daya air milik negara, seperti bendungan, bendung, dan waduk, untuk membangun pembangkit listrik tenaga air, minihidro, mi... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/159770"
@@ -4445,8 +4445,8 @@
      "tgl": "2016-03-07",
      "judul": "Tata Cara Pelaksanaan Kerjasama Pemerintah dan Badan Usaha dalam Pemanfaatan Infrastruktur Sumber Daya Air Untuk Pembangunan Pembangkit L...",
      "isi": {
-      "id": "Peraturan Menteri Nomor 09/PRT/M/2016 Tahun 2016 mengatur tata cara pelaksanaan kerjasama pemerintah dan badan usaha dalam pemanfaatan infrastruktur sumber daya air untuk pembangunan pembangkit listrik.",
-      "en": "Peraturan Menteri Nomor 09/PRT/M/2016 Tahun 2016 mengatur tata cara pelaksanaan kerjasama pemerintah dan badan usaha dalam pemanfaatan infrastruktur sumber daya air untuk pembangunan pembangkit listrik. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Pedoman kerja sama pemerintah dan badan usaha untuk memanfaatkan bendungan dan prasarana air lain bagi pembangunan pembangkit listrik tenaga air, minihidro, dan mikrohidro. Diatur objek kerja sama, tahapan, pengadaan ...",
+      "en": "Pedoman kerja sama pemerintah dan badan usaha untuk memanfaatkan bendungan dan prasarana air lain bagi pembangunan pembangkit listrik tenaga air, minihidro, dan mikrohidro. Diatur objek kerja sama, tahapan, pengadaan ... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/104458"
@@ -4459,8 +4459,8 @@
      "tgl": "2015-01-12",
      "judul": "Prosedur Pembelian Tenaga Listrik Dan Harga Patokan Pembelian Tenaga Listrik Dari PLTU Mulut Tambang, PLTU Batubara, PLTG/PLTMG, Dan PLTA...",
      "isi": {
-      "id": "Peraturan Menteri Nomor 3 Tahun 2015 mengatur prosedur pembelian tenaga listrik dan harga patokan pembelian tenaga listrik dari pltu mulut tambang, pltu batubara, pltg/pltmg, dan.",
-      "en": "Peraturan Menteri Nomor 3 Tahun 2015 mengatur prosedur pembelian tenaga listrik dan harga patokan pembelian tenaga listrik dari pltu mulut tambang, pltu batubara, pltg/pltmg, dan. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan ini mengatur cara dan harga patokan PLN membeli listrik dari PLTU mulut tambang, PLTU batu bara, pembangkit gas, dan PLTA melalui pemilihan langsung atau penunjukan langsung, beserta kriteria yang harus dipe...",
+      "en": "Peraturan ini mengatur cara dan harga patokan PLN membeli listrik dari PLTU mulut tambang, PLTU batu bara, pembangkit gas, dan PLTA melalui pemilihan langsung atau penunjukan langsung, beserta kriteria yang harus dipe... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/143072"
@@ -4473,8 +4473,8 @@
      "tgl": "2014-08-13",
      "judul": "Permen ESDM No. 22 Tahun 2014 tentang Perubahan Atas Peraturan Menteri Energi Dan Sumber Daya Mineral Nomor 12 Tahun 2014 Tentang Pembeli...",
      "isi": {
-      "id": "Peraturan Menteri Nomor 22 Tahun 2014 mengatur permen esdm no. 22 tahun 2014 tentang perubahan atas peraturan menteri energi dan sumber daya mineral nomor 12.",
-      "en": "Peraturan Menteri Nomor 22 Tahun 2014 mengatur permen esdm no. 22 tahun 2014 tentang perubahan atas peraturan menteri energi dan sumber daya mineral nomor 12. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mengubah aturan pembelian listrik tenaga air oleh PLN. PLN ditugaskan membeli listrik dari pembangkit air berkapasitas sampai 10 MW, termasuk di waduk dan saluran irigasi, dengan harga yang sudah dianggap disetujui.",
+      "en": "Mengubah aturan pembelian listrik tenaga air oleh PLN. PLN ditugaskan membeli listrik dari pembangkit air berkapasitas sampai 10 MW, termasuk di waduk dan saluran irigasi, dengan harga yang sudah dianggap disetujui. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/143721"
@@ -4487,8 +4487,8 @@
      "tgl": "2012-10-30",
      "judul": "Kebijakan Pengelolaan Sistem Informasi Hidrologi, Hidrometeorologi, dan Hidrogeologi pada Tingkat Nasional",
      "isi": {
-      "id": "Peraturan Presiden Nomor 88 Tahun 2012 mengatur kebijakan pengelolaan sistem informasi hidrologi, hidrometeorologi, dan hidrogeologi pada tingkat nasional.",
-      "en": "Peraturan Presiden Nomor 88 Tahun 2012 mengatur kebijakan pengelolaan sistem informasi hidrologi, hidrometeorologi, dan hidrogeologi pada tingkat nasional. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Menetapkan kebijakan nasional pengelolaan sistem informasi hidrologi, hidrometeorologi, dan hidrogeologi. Kebijakan ini menjadi acuan menteri dan kepala lembaga yang menangani sumber daya air, cuaca dan iklim, serta a...",
+      "en": "Menetapkan kebijakan nasional pengelolaan sistem informasi hidrologi, hidrometeorologi, dan hidrogeologi. Kebijakan ini menjadi acuan menteri dan kepala lembaga yang menangani sumber daya air, cuaca dan iklim, serta a... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/41333"
@@ -4501,8 +4501,8 @@
      "tgl": "2006-05-08",
      "judul": "Penetapan dan Pemberlakuan Standar Kompetensi Tenaga Teknik Ketenagalistrikan Bidang Pembangkitan Energi Baru dan Terbarukan, Pembangkit ...",
      "isi": {
-      "id": "Peraturan Menteri Nomor 30 Tahun 2006 mengatur penetapan dan pemberlakuan standar kompetensi tenaga teknik ketenagalistrikan bidang pembangkitan energi baru dan terbarukan, pembangkit listrik tenaga mikro.",
-      "en": "Peraturan Menteri Nomor 30 Tahun 2006 mengatur penetapan dan pemberlakuan standar kompetensi tenaga teknik ketenagalistrikan bidang pembangkitan energi baru dan terbarukan, pembangkit listrik tenaga mikro. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Memberlakukan standar kompetensi bagi tenaga teknik ketenagalistrikan yang bekerja di pembangkit listrik tenaga mikrohidro, biomassa, bayu atau angin, dan surya.",
+      "en": "Memberlakukan standar kompetensi bagi tenaga teknik ketenagalistrikan yang bekerja di pembangkit listrik tenaga mikrohidro, biomassa, bayu atau angin, dan surya. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "dicabut",
      "url": "https://peraturan.bpk.go.id/Details/143855"
@@ -4515,8 +4515,8 @@
      "tgl": "2026-06-08",
      "judul": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
      "isi": {
-      "id": "Peraturan Menteri Nomor 7 Tahun 2026 mengatur standar kegiatan usaha pada penyelenggaraan perizinan berusaha berbasis risiko sektor energi dan sumber daya mineral.",
-      "en": "Peraturan Menteri Nomor 7 Tahun 2026 mengatur standar kegiatan usaha pada penyelenggaraan perizinan berusaha berbasis risiko sektor energi dan sumber daya mineral. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Menetapkan standar kegiatan usaha untuk perizinan berbasis risiko di sektor energi dan sumber daya mineral. Pelaku usaha wajib memiliki perizinan berusaha, yang diproses secara elektronik lewat sistem OSS setelah pers...",
+      "en": "Menetapkan standar kegiatan usaha untuk perizinan berbasis risiko di sektor energi dan sumber daya mineral. Pelaku usaha wajib memiliki perizinan berusaha, yang diproses secara elektronik lewat sistem OSS setelah pers... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/350238"
@@ -4529,8 +4529,8 @@
      "tgl": "2025-12-23",
      "judul": "Besaran Nilai A, Nilai B1, Nilai B2, dan Nilai B3 pada Penerimaan Negara Bukan Pajak Pungutan atas Kegiatan Perizinan Berusaha Pemanfaata...",
      "isi": {
-      "id": "Peraturan Menteri Nomor 28 Tahun 2025 mengatur besaran nilai a, nilai b1, nilai b2, dan nilai b3 pada penerimaan negara bukan pajak pungutan atas kegiatan.",
-      "en": "Peraturan Menteri Nomor 28 Tahun 2025 mengatur besaran nilai a, nilai b1, nilai b2, dan nilai b3 pada penerimaan negara bukan pajak pungutan atas kegiatan. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Menteri Kehutanan ini menetapkan cara menghitung pungutan tahunan bagi pemegang izin panas bumi di taman nasional, taman wisata alam, dan taman hutan raya. Besarnya ditentukan luas areal usaha dikalikan nila...",
+      "en": "Peraturan Menteri Kehutanan ini menetapkan cara menghitung pungutan tahunan bagi pemegang izin panas bumi di taman nasional, taman wisata alam, dan taman hutan raya. Besarnya ditentukan luas areal usaha dikalikan nila... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/341119"
@@ -4543,8 +4543,8 @@
      "tgl": "2025-11-12",
      "judul": "Pencabutan Peraturan Menteri Perindustrian Nomor 15/M-IND/PER/3/2016 tentang Standar Spesifikasi dan Standar Harga Tower Transmisi dan Ko...",
      "isi": {
-      "id": "Peraturan Menteri Nomor 39 Tahun 2025 mengatur pencabutan peraturan menteri perindustrian nomor 15/m-ind/per/3/2016 tentang standar spesifikasi dan standar harga tower transmisi dan konduktor produk dalam.",
-      "en": "Peraturan Menteri Nomor 39 Tahun 2025 mengatur pencabutan peraturan menteri perindustrian nomor 15/m-ind/per/3/2016 tentang standar spesifikasi dan standar harga tower transmisi dan konduktor produk dalam. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mencabut aturan lama tentang standar spesifikasi dan standar harga menara transmisi serta konduktor produksi dalam negeri, karena sudah tidak sesuai dengan kebijakan percepatan infrastruktur listrik yang baru.",
+      "en": "Mencabut aturan lama tentang standar spesifikasi dan standar harga menara transmisi serta konduktor produksi dalam negeri, karena sudah tidak sesuai dengan kebijakan percepatan infrastruktur listrik yang baru. (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/343106"
@@ -4557,8 +4557,8 @@
      "tgl": "2025-11-06",
      "judul": "Tata Cara Penyediaan, Penghitungan, Pembayaran dan Pertanggungjawaban Dana Kompensasi Atas Kekuarangan Penerimaan Badan Usaha Akibat Kebi...",
      "isi": {
-      "id": "Peraturan Menteri Nomor 73 Tahun 2025 mengatur tata cara penyediaan, penghitungan, pembayaran dan pertanggungjawaban dana kompensasi atas kekuarangan penerimaan badan usaha akibat kebijakan penetapan harga.",
-      "en": "Peraturan Menteri Nomor 73 Tahun 2025 mengatur tata cara penyediaan, penghitungan, pembayaran dan pertanggungjawaban dana kompensasi atas kekuarangan penerimaan badan usaha akibat kebijakan penetapan harga. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan ini mengatur dana kompensasi yang dibayar pemerintah kepada badan usaha, termasuk untuk bahan bakar minyak dan listrik nonsubsidi yang harganya tidak mengikuti formula. Diatur pengalokasian, rumus hitung, pe...",
+      "en": "Peraturan ini mengatur dana kompensasi yang dibayar pemerintah kepada badan usaha, termasuk untuk bahan bakar minyak dan listrik nonsubsidi yang harganya tidak mengikuti formula. Diatur pengalokasian, rumus hitung, pe... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/333927"
@@ -4571,8 +4571,8 @@
      "tgl": "2025-10-10",
      "judul": "Penanganan Sampah Perkotaan Melalui Pengolahan Sampah Menjadi Energi Terbarukan Berbasis Teknologi Ramah Lingkungan",
      "isi": {
-      "id": "Peraturan Presiden Nomor 109 Tahun 2025 mengatur penanganan sampah perkotaan melalui pengolahan sampah menjadi energi terbarukan berbasis teknologi ramah lingkungan.",
-      "en": "Peraturan Presiden Nomor 109 Tahun 2025 mengatur penanganan sampah perkotaan melalui pengolahan sampah menjadi energi terbarukan berbasis teknologi ramah lingkungan. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Presiden ini mengatur pengolahan sampah perkotaan menjadi listrik, bioenergi, atau bahan bakar terbarukan. Untuk pembangkit listrik sampah, daerah perlu memasok paling sedikit 1.000 ton per hari, dan PLN mem...",
+      "en": "Peraturan Presiden ini mengatur pengolahan sampah perkotaan menjadi listrik, bioenergi, atau bahan bakar terbarukan. Untuk pembangkit listrik sampah, daerah perlu memasok paling sedikit 1.000 ton per hari, dan PLN mem... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/334718"
@@ -4585,8 +4585,8 @@
      "tgl": "2025-10-10",
      "judul": "Penyelenggaraan Instrumen Nilai Ekonomi Karbon dan Pengendalian Emisi Gas Rumah Kaca Nasional",
      "isi": {
-      "id": "Mengatur instrumen nilai ekonomi karbon dan sistem registri unit karbon; menggantikan Perpres 98/2021.",
-      "en": "Mengatur instrumen nilai ekonomi karbon dan sistem registri unit karbon; menggantikan Perpres 98/2021. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Mengatur instrumen nilai ekonomi karbon dan pengendalian emisi gas rumah kaca nasional, meliputi alokasi karbon, target iklim nasional, kerangka transparansi, pemantauan, pendanaan, dan komite pengarah. Peraturan ini ...",
+      "en": "Mengatur instrumen nilai ekonomi karbon dan pengendalian emisi gas rumah kaca nasional, meliputi alokasi karbon, target iklim nasional, kerangka transparansi, pemantauan, pendanaan, dan komite pengarah. Peraturan ini ... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/334733"
@@ -4599,8 +4599,8 @@
      "tgl": "2025-09-15",
      "judul": "Kebijakan Energi Nasional",
      "isi": {
-      "id": "Kebijakan Energi Nasional terbaru: sasaran bauran energi dan arah transisi sampai 2060; menggantikan PP 79/2014.",
-      "en": "Kebijakan Energi Nasional terbaru: sasaran bauran energi dan arah transisi sampai 2060; menggantikan PP 79/2014. (ringkasan resmi basis regulasi, bahasa Indonesia)"
+      "id": "Peraturan Pemerintah ini menetapkan Kebijakan Energi Nasional sampai 2060, berisi sasaran, arah, strategi, rencana umum energi pusat dan daerah, serta pengawasan. Kebijakan diarahkan menuju emisi nol bersih pada 2060 ...",
+      "en": "Peraturan Pemerintah ini menetapkan Kebijakan Energi Nasional sampai 2060, berisi sasaran, arah, strategi, rencana umum energi pusat dan daerah, serta pengawasan. Kebijakan diarahkan menuju emisi nol bersih pada 2060 ... (ringkasan resmi basis regulasi, bahasa Indonesia)"
      },
      "status": "berlaku",
      "url": "https://peraturan.bpk.go.id/Details/328789"
@@ -5694,6 +5694,16 @@
      "url": "https://www.ojk.go.id/"
     },
     {
+     "nama": "Matenggeng Hydropower Pumped Storage Project",
+     "id": "pw_P178779",
+     "pemberi": "World Bank (IBRD/IDA)",
+     "jenis": "proyek",
+     "status": "batal",
+     "nilai_usd": 826000000,
+     "iso2": "ID",
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178779"
+    },
+    {
      "nama": "Pumped Storage Technical Assistance Project",
      "id": "pd_wb_P112158",
      "pemberi": "World Bank (IBRD/IDA)",
@@ -5724,6 +5734,26 @@
      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P003826"
     },
     {
+     "nama": "Sumatera and Kalimantan Power Project",
+     "id": "pd_wb_P003910",
+     "pemberi": "World Bank (IBRD/IDA)",
+     "jenis": "pinjaman lunak",
+     "status": "beroperasi",
+     "nilai_usd": 260500000,
+     "iso2": "ID",
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P003910"
+    },
+    {
+     "nama": "Sustainable Hydropower",
+     "id": "pi_DE_1_201568252",
+     "pemberi": "Federal Ministry for Economic Cooperation and Development (BMZ)",
+     "jenis": "proyek",
+     "status": "berjalan",
+     "nilai_usd": 256147710,
+     "iso2": "ID",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-201568252"
+    },
+    {
      "nama": "Power Project (10)",
      "id": "pd_wb_P003803",
      "pemberi": "World Bank (IBRD/IDA)",
@@ -5737,11 +5767,21 @@
      "nama": "Development of Pumped Storage Hydropower in Java Bali System (the Project)",
      "id": "pd_aiib_development-of-pumped-storage-hydropower-in-java-bali-system-the-proje",
      "pemberi": "Asian Infrastructure Investment Bank",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "disetujui",
      "nilai_usd": 230000000,
      "iso2": "ID",
      "url": "https://www.aiib.org/en/projects/details/2022/approved/Indonesia-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System.html"
+    },
+    {
+     "nama": "Sustainable Hydropower",
+     "id": "pi_DE_1_201468040",
+     "pemberi": "Federal Ministry for Economic Cooperation and Development (BMZ)",
+     "jenis": "proyek",
+     "status": "berjalan",
+     "nilai_usd": 169379980,
+     "iso2": "ID",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-201468040"
     },
     {
      "nama": "Cirata Hydroelectric Phase (02) Project",
@@ -5754,6 +5794,16 @@
      "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P004007"
     },
     {
+     "nama": "プサンガン水力発電所建設事業（第二期）",
+     "id": "pi_XM_DAC_701_8_202004819",
+     "pemberi": "Japan International Cooperation Agency (JICA)",
+     "jenis": "proyek",
+     "status": "selesai",
+     "nilai_usd": 101874850,
+     "iso2": "ID",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-701-8-202004819"
+    },
+    {
      "nama": "PLTS Terapung Gajah Mungkur (investasi)",
      "id": "pd_media_asirp16triliun",
      "pemberi": "-",
@@ -5764,74 +5814,24 @@
      "url": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun"
     },
     {
-     "nama": "*Salido Kecil Mini Hydropower Plant",
-     "id": "pd_gs_716",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "tersertifikasi",
-     "nilai_usd": null,
+     "nama": "Renewable Energy Small Power (RESP) Project",
+     "id": "pd_wb_P042882",
+     "pemberi": "World Bank (IBRD/IDA)",
+     "jenis": "pinjaman lunak",
+     "status": "beroperasi",
+     "nilai_usd": 74400000,
      "iso2": "ID",
-     "url": "https://assurance-platform.goldstandard.org/project-documents/GS423"
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P042882"
     },
     {
-     "nama": "Mobuya Mini Hydro Power Plant 3 x 1000 kW North Sulawesi, Indonesia",
-     "id": "pd_vcs_238",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "terdaftar terlambat verifikasi",
-     "nilai_usd": null,
+     "nama": "PNPM Micro-Hydro programme",
+     "id": "pi_NL_1_PPR_18737",
+     "pemberi": "Ministry of Foreign Affairs of the Netherlands",
+     "jenis": "proyek",
+     "status": "selesai",
+     "nilai_usd": 14760968,
      "iso2": "ID",
-     "url": "https://registry.verra.org/app/projectDetail/VCS/238"
-    },
-    {
-     "nama": "50 MW Sipansihaporas Hydro Power Plant, North Sumatra",
-     "id": "pd_vcs_486",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "terdaftar",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://registry.verra.org/app/projectDetail/VCS/486"
-    },
-    {
-     "nama": "210 MW Musi Hydro Power Plant, Bengkulu",
-     "id": "pd_vcs_487",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "terdaftar",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://registry.verra.org/app/projectDetail/VCS/487"
-    },
-    {
-     "nama": "82 MW Lau Renun Hydro Power Plant, North Sumatra",
-     "id": "pd_vcs_488",
-     "pemberi": "-",
-     "jenis": "kredit karbon",
-     "status": "terdaftar",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://registry.verra.org/app/projectDetail/VCS/488"
-    },
-    {
-     "nama": "Pendanaan Badan Pengelola Dana Lingkungan Hidup",
-     "id": "sk_bpdlh",
-     "pemberi": "Badan Pengelola Dana Lingkungan Hidup",
-     "jenis": "hibah",
-     "status": "berjalan",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://bpdlh.id/"
-    },
-    {
-     "nama": "Global Environment Facility",
-     "id": "sk_gef",
-     "pemberi": "Global Environment Facility",
-     "jenis": "hibah",
-     "status": "berjalan",
-     "nilai_usd": null,
-     "iso2": "ID",
-     "url": "https://www.thegef.org/"
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=NL-1-PPR-18737"
     }
    ],
    "catatan": {
@@ -5951,6 +5951,20 @@
      }
     },
     {
+     "p": "Matenggeng Hydropower Pumped Storage Project",
+     "o": {
+      "id": "World Bank (IBRD/IDA), status batal",
+      "en": "World Bank (IBRD/IDA), status batal"
+     },
+     "n": {
+      "id": "USD 826 juta (USD komitmen (totalcommamt API))",
+      "en": "USD 826 million (USD komitmen (totalcommamt API))"
+     },
+     "id": "pw_P178779",
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178779",
+     "iso2": "ID"
+    },
+    {
      "p": "Pumped Storage Technical Assistance Project",
      "o": {
       "id": "World Bank (IBRD/IDA), status beroperasi",
@@ -5993,6 +6007,34 @@
      "iso2": "ID"
     },
     {
+     "p": "Sumatera and Kalimantan Power Project",
+     "o": {
+      "id": "World Bank (IBRD/IDA), status beroperasi",
+      "en": "World Bank (IBRD/IDA), status beroperasi"
+     },
+     "n": {
+      "id": "USD 261 juta (USD komitmen menurut sumber)",
+      "en": "USD 261 million (USD komitmen menurut sumber)"
+     },
+     "id": "pd_wb_P003910",
+     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P003910",
+     "iso2": "ID"
+    },
+    {
+     "p": "Sustainable Hydropower",
+     "o": {
+      "id": "Federal Ministry for Economic Cooperation and Development (BMZ), status berjalan",
+      "en": "Federal Ministry for Economic Cooperation and Development (BMZ), status berjalan"
+     },
+     "n": {
+      "id": "USD 256 juta (USD komitmen aktivitas (konversi oleh d-portal))",
+      "en": "USD 256 million (USD komitmen aktivitas (konversi oleh d-portal))"
+     },
+     "id": "pi_DE_1_201568252",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-201568252",
+     "iso2": "ID"
+    },
+    {
      "p": "Power Project (10)",
      "o": {
       "id": "World Bank (IBRD/IDA), status beroperasi",
@@ -6018,34 +6060,6 @@
      },
      "id": "pd_aiib_development-of-pumped-storage-hydropower-in-java-bali-system-the-proje",
      "url": "https://www.aiib.org/en/projects/details/2022/approved/Indonesia-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System.html",
-     "iso2": "ID"
-    },
-    {
-     "p": "Cirata Hydroelectric Phase (02) Project",
-     "o": {
-      "id": "World Bank (IBRD/IDA), status beroperasi",
-      "en": "World Bank (IBRD/IDA), status beroperasi"
-     },
-     "n": {
-      "id": "USD 104 juta (USD komitmen menurut sumber)",
-      "en": "USD 104 million (USD komitmen menurut sumber)"
-     },
-     "id": "pd_wb_P004007",
-     "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P004007",
-     "iso2": "ID"
-    },
-    {
-     "p": "PLTS Terapung Gajah Mungkur (investasi)",
-     "o": {
-      "id": "status konstruksi",
-      "en": "status konstruksi"
-     },
-     "n": {
-      "id": "USD 87 juta (Rp 18429 per US$ (2026-12-24))",
-      "en": "USD 87 million (Rp 18429 per US$ (2026-12-24))"
-     },
-     "id": "pd_media_asirp16triliun",
-     "url": "https://ototekno.harianjogja.com/r-1268774/plts-terapung-gajah-mungkur-mulai-dibangun-investasi-rp16-triliun",
      "iso2": "ID"
     }
    ]

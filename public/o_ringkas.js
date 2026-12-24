@@ -72,7 +72,7 @@ export function ringkasHtml(o, S, { tombolIkuti, tombolKoreksi }) {
   ].filter(Boolean).join("");
   const glosarium = `<dl class="oj-arti">${["proyek", "mw", "min", "est", "skor"].map((k) => `<div><dt>${esc(t("oj.arti." + k))}</dt><dd>${esc(t("oj.arti." + k + ".d"))}</dd></div>`).join("")}</dl>`;
   const per = new Map();
-  for (const s of (o.sumber || []).filter((x) => x.url && urlAman(x.url))) { const d = domain(s.url) || s.url, a = per.get(d) || { s, n: 0 }; a.n++; per.set(d, a); }
+  for (const s of [...(o.sumber || []), ...Object.values(o.sumber_isian || {}).map((url) => ({ url }))].filter((x) => x.url && urlAman(x.url))) { const d = domain(s.url) || s.url, a = per.get(d) || { s, n: 0 }; a.n++; per.set(d, a); }
   const sumber = per.size ? `<div class="oj-sumber"><span class="oj-kl">${ikon("buku", 16)}${esc(t("oj.sumber"))}</span><p class="oj-chips">${[...per].slice(0, 12).map(([d, a]) => `<a class="oj-chip oj-chip-s" href="${esc(urlAman(a.s.url))}" target="_blank" rel="noopener noreferrer" title="${esc(a.s.tanggal ? tanggal(a.s.tanggal) : "")}">${esc(d)}${a.n > 1 ? `<b>${esc(angka(a.n))}</b>` : ""}</a>`).join("")}</p>${per.size > 12 ? `<span class="oj-bantu">${esc(t("oj.lagi", { n: angka(per.size - 12) }))}</span>` : ""}</div>` : "";
   const faktaHtml = () => fk ? `<section class="oj-kartu" aria-labelledby="ojFakta"><div class="oj-kh"><h2 id="ojFakta">${ikon("tabel", 20)}${esc(t("oj.fakta"))}</h2>${sumberHtml(glosarium, t("oj.arti"))}</div><dl class="oj-fakta">${fk}</dl>${sumber}<p class="oj-bantu">${esc(t("oj2.diperiksa", { tgl }))}</p></section>` : "";
 

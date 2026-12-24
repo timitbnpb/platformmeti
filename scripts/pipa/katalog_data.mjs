@@ -27,7 +27,7 @@ export const TEMA = [
     keberlanjutan teks_izin teks_kebijakan teks_pemda`) },
   { id: 'pelaku', ikon: 'direktori', berkas: daftar(`orang organisasi pakar_riset anggota_asosiasi keanggotaan korporat rantai_org penyedia_teknologi pemangku logo_pemilik logo_kampus
     orang_alias foto_orang foto_pakar kuadran kerja kerja_vokasi prodi_pelatihan pusat_studi riset_kampus`) },
-  { id: 'data', ikon: 'analisis', berkas: daftar(`angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover kapasitas_tren kesegaran kesegaran_publik
+  { id: 'data', ikon: 'analisis', berkas: daftar(`angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover istilah_isi organisasi_nama kapasitas_tren kesegaran kesegaran_publik
     konsistensi lembar_fakta rekonsiliasi ringkas ringkasan_eksekutif riwayat_publik sumber_katalog sistem_data terpadu aset_riset dataset_riset hibah_riset riset riset_ebt
     topik_riset pustaka pustaka_ulasan pustaka_laporan indeks_grafik panduan sejarah transisi analisis_kartu ruang_analisis analisis_dampak analisis_finansial analisis_macet analisis_proyeksi analisis_siap ruang_analisis_daerah alat_asumsi perubahan_data riwayat_angka rilis_platform pasar kebutuhan beranda beranda_peta beranda_rinci teks_akses_energi teks_desa teks_katalog teks_panduan teks_sejarah teks_tur`) },
   { id: 'kabar', ikon: 'berita', berkas: daftar(`berita berita_foto siaran_pers kalender kalender_rilis libur media_tier podcast video video_kanal galeri sosmed_pilihan kredit_foto kredit-foto
@@ -167,7 +167,7 @@ function petaPemakai(semua) {
   return set;
 }
 
-const LAPIS_LAYAR = /^(cari\/|riwayat\/|ruang_analisis|beranda(_peta|_rinci)?\.json|blok_kosong|berita_foto|indeks_grafik|istilah_hover|ringkas\.json|kesegaran|konsistensi|media_tier|perubahan_data|peta_lapisan|plts_atap_hitung|proyek_rekon|rilis_platform|riwayat_publik|sosmed_pilihan|sumber_katalog|terpadu\.json|video_kanal|galeri\.json|pengetahuan\/(figur|periksa)\/|kembaran\/(objek|lapis|ringkas)|topik\/ui|hukum\/katalog|(rapor|topik|resmi|kabkota)\/indeks)/;
+const LAPIS_LAYAR = /^(cari\/|riwayat\/|ruang_analisis|beranda(_peta|_rinci)?\.json|blok_kosong|berita_foto|indeks_grafik|istilah_hover|istilah_isi|organisasi_nama|ringkas\.json|kesegaran|konsistensi|media_tier|perubahan_data|peta_lapisan|plts_atap_hitung|proyek_rekon|rilis_platform|riwayat_publik|sosmed_pilihan|sumber_katalog|terpadu\.json|video_kanal|galeri\.json|pengetahuan\/(figur|periksa)\/|kembaran\/(objek|lapis|ringkas)|topik\/ui|hukum\/katalog|(rapor|topik|resmi|kabkota)\/indeks)/;
 
 export function bangun() {
   const semuaAbs = jalanBerkas(DATA).filter((p) => path.relative(DATA, p) !== DIRI);

@@ -16,8 +16,8 @@ const selHtml = (b) => `
   <td data-label="${esc(t("kf.k.foto"))}"><img class="kf-mini" src="${esc(b.foto)}" alt="" width="56" height="42" loading="lazy" decoding="async" data-galat="hapus"></td>
   <td data-label="${esc(t("kf.k.subjek"))}">${esc(b.subjek)}</td>
   <td data-label="${esc(t("kf.k.penulis"))}">${esc(b.penulis || "-")}</td>
-  <td data-label="${esc(t("kf.k.lisensi"))}">${b.lisensi ? tautan(b.lisensi_url, b.lisensi) : "-"}</td>
-  <td data-label="${esc(t("kf.k.sumber"))}">${tautan(b.sumber, host(b.sumber))}</td>`;
+  <td data-label="${esc(t("kf.k.lisensi"))}">${b.lisensi ? tautanHtml(b.lisensi_url, b.lisensi) : "-"}</td>
+  <td data-label="${esc(t("kf.k.sumber"))}">${tautanHtml(b.sumber, host(b.sumber))}</td>`;
 
 const barisGrupHtml = (g) => g.baris.map(barisHtml).join("");
 const navHtml = (g) => navLokal({ total: g.baris.length, per: PER });

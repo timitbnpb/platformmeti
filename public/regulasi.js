@@ -11,7 +11,7 @@ import { tautOrg } from "/inti/tautan.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { penerbitHtml, penerbitDari } from "/penerbit.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
-import { lapisAnggota, anggotaDl, muat, label, urlAman, norm, namaRegulasi, kelasStatus, SINGKAT } from "/publik.js";
+import { lapisAnggota, anggotaDl, muat, label, urlAman, norm, namaRegulasi, kelasStatus, singkatRegulasi } from "/publik.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const HAL = 25;
@@ -111,7 +111,7 @@ function itemHtml(r, tersembunyi) {
   const [hr, bln] = r.tanggal_ditetapkan ? tanggal(r.tanggal_ditetapkan).split(" ") : [];
   return `<li class="jm-lm-item jm-lm-s-${esc(warnaStatus[r.status] || "ok")}" data-id="${esc(r.id)}"${tersembunyi ? " hidden" : ""}>
     <span class="jm-lm-tgl">${hr ? `<b>${esc(hr)}</b><small>${esc(bln || "")}</small>` : "-"}</span>
-    <span class="jm-lm-jn jm-jn-${esc(r.jenis)}">${esc(SINGKAT[r.jenis] || label("reg.jenis.", r.jenis))}</span><b class="jm-lm-no">${esc(r.tahun ? `${r.nomor}/${r.tahun}` : r.nomor)}</b>
+    <span class="jm-lm-jn jm-jn-${esc(r.jenis)}">${esc(singkatRegulasi(r))}</span><b class="jm-lm-no">${esc(r.tahun ? `${r.nomor}/${r.tahun}` : r.nomor)}</b>
     <span class="jm-lm-judul"><span class="jm-lm-j2" title="${esc(r.judul)}">${esc(r.judul)}</span>${rel ? `<span class="jm-tl-rel">${rel}</span>` : ""}</span>
     <span class="jm-lm-pen">${r.instansi_penerbit ? penerbitHtml(r.instansi_penerbit, 28) : "-"}</span>
     <span class="jm-lm-ting">${esc(label("reg.tingkat.", tingkatDari(r)))}</span><span class="jm-lm-sts">${pil(r)}</span><span class="jm-lm-dok">${unduhRegHtml(r)}</span></li>`;
@@ -180,7 +180,7 @@ const rapikan = (r) => {
 function pkEx(id, ik, judul, sub, isi) {
   return exHtml({ id, ikon: ik, topik: t("reg.pk.ey"), judulHtml: esc(judul), subHtml: esc(sub), isiHtml: isi, kelas: "jm-rg-ex" });
 }
-const lencana = (r) => `<span class="jm-lm-jn jm-jn-${esc(r.jenis)}">${esc(SINGKAT[r.jenis] || label("reg.jenis.", r.jenis))}</span>`;
+const lencana = (r) => `<span class="jm-lm-jn jm-jn-${esc(r.jenis)}">${esc(singkatRegulasi(r))}</span>`;
 /* satu sisi aturan: logo, nama, judul penuh dua baris, meta tanggal + lembaga, unduh */
 function sisi(x, kelas) {
   const lemb = x.instansi_penerbit || "";

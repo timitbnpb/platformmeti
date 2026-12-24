@@ -20,7 +20,9 @@ export const urlAman = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 export const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
 
 export const SINGKAT = { uu: "UU", perppu: "Perppu", pp: "PP", perpres: "Perpres", keppres: "Keppres", inpres: "Inpres", permen: "Permen", perda: "Perda", kepmen: "Kepmen", ojk: "Peraturan OJK" };
-export const namaRegulasi = (r) => !r.tahun ? String(r.nomor) : `${SINGKAT[r.jenis] || label("reg.jenis.", r.jenis)} ${r.nomor}${String(r.nomor).endsWith("/" + r.tahun) ? "" : "/" + r.tahun}`;
+const DAERAH = { perda: "Perda", pergub: "Pergub", perbup: "Perbup", perwali: "Perwali", qanun: "Qanun" };
+export const singkatRegulasi = (r) => DAERAH[r.bentuk] || SINGKAT[r.jenis] || label("reg.jenis.", r.jenis);
+export const namaRegulasi = (r) => !r.tahun ? String(r.nomor) : `${singkatRegulasi(r)} ${r.nomor}${String(r.nomor).endsWith("/" + r.tahun) ? "" : "/" + r.tahun}`;
 export const kelasStatus = (s) => (s === "berlaku" ? "jm-pil-ok" : s === "diubah" ? "jm-pil-warn" : s === "dicabut" ? "jm-pil-bad" : "");
 
 /** Data tak tersedia: sembunyikan seluruh bagian (judul ikut), cukup peringatan di konsol. Pengunjung tidak melihat kotak galat. */

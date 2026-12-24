@@ -463,7 +463,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
   const fotoUrl = f => { if (/^\/img\/(orang|pengurus)\/[a-z0-9_-]+\.(webp|jpg|png)$/.test(f) || /^\/api\/profil\/[\w-]+\/foto\?v=\d+$/.test(f)) return f; const b = String(f?.berkas || f || "").split("/").pop(); return /^[a-z]{1,3}_[a-z0-9]{4,40}\.(jpg|jpeg|png|webp)$/.test(b) ? "/api/gambar/foto/" + b : ""; };
   const adaptOrg = o => { const L = o.lokasi || {}, ki = o.kontak_internal || {}; return {id: o.id, nama: JM.namaBaku(o.nama).nama, singkatan: o.singkatan || "", alias: dlist(o.nama_lain), kategori: o.kategori?.kode || "", skala: "", prov: provKode(L.provinsi), kab: L.kota || "", lat: L.lat, lon: L.lng, presisi: L.presisi || "", lokasi_sumber: L.presisi && L.presisi !== "tepat" ? (L.presisi === "kota" ? "perkiraan pusat kota/kabupaten (bukan alamat kantor)" : "perkiraan pusat provinsi (bukan alamat kantor)") : "", alamat: L.alamat || "", web: o.situs || "", logo: o.logo || "",
     sektor: kodeSektor(o.kepakaran), bidang: dlist(o.peran_rantai).map(String), meti: o.meti || (o.anggota_meti || o.keanggotaan_meti ? "anggota" : (EH_METI.test(o.nama || "") ? "pengurus" : null)), didirikan: o.tahun_berdiri, induk: typeof o.induk === "string" ? o.induk : "", diperiksa: o.diperiksa || "", telepon: dlist(ki.telepon), email: dlist(ki.surel), ringkasan: "",
-    sumber: dlist(o.sumber).filter(x => x?.url).map(x => ({butir: "profil", url: x.url, diperiksa: x.tanggal})), anggota_meti: o.anggota_meti || o.keanggotaan_meti || null, pengurus_foto: dlist(o.pengurus_foto), pengurus_ormawa: dlist(o.pengurus_ormawa), _org: o}; };
+    sumber: [...dlist(o.sumber), ...[...new Set(Object.values(o.sumber_isian || {}))].map(url => ({url}))].filter(x => x?.url).map(x => ({butir: "profil", url: x.url, diperiksa: x.tanggal})), anggota_meti: o.anggota_meti || o.keanggotaan_meti || null, pengurus_foto: dlist(o.pengurus_foto), pengurus_ormawa: dlist(o.pengurus_ormawa), _org: o}; };
   /* toggle keanggotaan METI (Semua, Anggota METI termasuk pengurus, Belum anggota) dengan hitungan; field meti = "pengurus" | "anggota" | null */
   const cocokMeti = (v, x) => !v || (v === "anggota" ? !!x.meti : !x.meti);
   const segMeti = (id, arr, aktif) => { const n = {"": arr.length, anggota: arr.filter(x => x.meti).length, belum: arr.filter(x => !x.meti).length};
@@ -486,7 +486,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
     return semua.length || mj ? {utama: semua[0]?.kini ? semua[0] : null, lain: semua.filter((e, i) => i || !semua[0].kini), semua, mj: seragamJab(mj)} : null; };
   const adaptOrang = o => { const pg = pecahGelar(o.nama); return {id: o.id, foto: o.foto || "", nama: pg.nama, gelar_awal: (o._revisi && o.gelar) || pg.gelar, _revisi: o._revisi || null, meti: o.meti || (EH_METI.test(o.organisasi_terkini || "") ? "pengurus" : null), peran: o.jabatan_terkini || "", jenis: o.kelompok?.kode || "", lembaga: o.organisasi_terkini || "", lembaga_id: o.organisasi_id || "", afil: afilOrang(o), afiliasi: afilOrang(o)?.semua.map(e => ({nama_lembaga: e.nama})) || [], sektor: kodeSektor(o.kepakaran), prov: o.wilayah ? (o.wilayah.lingkup === "nasional" ? "nasional" : o.wilayah.provinsi || "") : "", wilayah: o.wilayah || null, meti_wilayah: o.meti_wilayah || null, kelompok_label: o.kelompok?.label || "", peran_energi: "",
     alasan: "", ringk: o.ringkasan || "", status: o.status || "", pernah_birokrasi: !!o.pernah_birokrasi, riwayat: dlist(o.jabatan).map(j => ({jabatan: j.jabatan, lembaga: j.organisasi, mulai: j.mulai, selesai: j.kini ? "" : j.selesai || "", sumber_url: j.sumber_url})), pendidikan: dlist(o.pendidikan), kiprah: dlist(o.kiprah),
-    tautan: dlist(o.tautan).map(t => ({jenis: t.jenis === "profil-resmi" ? "web" : t.jenis, url: t.url})), foto_url: fotoUrl(o.foto), sumber: o.sumber_url ? [{butir: "profil", url: o.sumber_url, diperiksa: o.diperiksa}] : [], diperiksa: o.diperiksa || ""}; };
+    tautan: dlist(o.tautan).map(t => ({jenis: t.jenis === "profil-resmi" ? "web" : t.jenis, url: t.url})), foto_url: fotoUrl(o.foto), sumber: [...new Set([o.sumber_url, ...Object.values(o.sumber_isian || {})])].filter(Boolean).map(url => ({butir: "profil", url, diperiksa: o.diperiksa})), diperiksa: o.diperiksa || ""}; };
   /* METI Wilayah (berdiri atau segera) sebagai entri kategori "meti-wilayah": kontak resmi kantor, tertaut ke /meti-wilayah/<kode>. Gagal = tanpa entri. */
   const orgWilayahMeti = async () => { try {
     const [k, a] = await Promise.all([fetch("/data/meti-wilayah.json", {credentials: "same-origin"}).then(r => r.json()), fetch("/api/meti-wilayah", {credentials: "same-origin", headers: {"x-pb": "1"}}).then(r => r.ok ? r.json() : null)]);
@@ -756,7 +756,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
   const kataAkr = w => w.length <= 5 && (!/[AEIOU]/.test(w) || AKR.has(w.toLowerCase()));
   const kalimat = t => { t = String(t || "").trim(); if (!t) return ""; if (/[a-z]/.test(t) || t.length < 12) return t;
     return t.toLowerCase().replace(/[a-z0-9'’-]+/gi, (w, i) => { const u = w.toUpperCase(); if (kataAkr(u) && /[A-Z]/.test(u) && !STOP_ID.has(w)) return u; return i === 0 ? w[0].toUpperCase() + w.slice(1) : w; }); };
-  const judulCase = t => { t = String(t || "").trim(); if (/[a-z]/.test(t)) return t; return t.toLowerCase().replace(/[a-z0-9'’-]+/gi, (w, i) => (kataAkr(w.toUpperCase()) && !STOP_ID.has(w)) ? w.toUpperCase() : (i && STOP_ID.has(w) ? w : w[0].toUpperCase() + w.slice(1))); };
+  const judulCase = t => { t = String(t || "").trim(); if (/[a-z]/.test(t) || /^\S{1,6}$/.test(t)) return t; return t.toLowerCase().replace(/[a-z0-9'’-]+/gi, (w, i) => (kataAkr(w.toUpperCase()) && !STOP_ID.has(w)) ? w.toUpperCase() : (i && STOP_ID.has(w) ? w : w[0].toUpperCase() + w.slice(1))); };
   const sektorNama = v => { const m = String(v || "").match(/^(\d{4,5})\s*(.*)$/); if (!m) return kalimat(v); return SEKTOR_ID[m[1]] || kalimat(m[2]); };
   const pelaksanaList = v => [...new Set((Array.isArray(v) ? v : String(v || "").split(";")).map(x => String(x).trim()).filter(x => x && !/redacted/i.test(x)).map(judulCase))];   // IATI menulis "Supplier Name Redacted" untuk penerima yang dirahasiakan: dibuang
   const tahunSaja = (a, b) => { const t = [...new Set([a, b].filter(Boolean).map(t => String(t).slice(0, 4)))]; return t.join("-"); };
@@ -1554,7 +1554,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
     document.querySelectorAll(".ak-tabpanah").forEach(b => b.addEventListener("click", () => $("akTampil").scrollBy({left: +b.dataset.d * 220, behavior: "smooth"})));
     $("akTampil").hidden = false;
     $("akTampil").addEventListener("click", e => { const b = e.target.closest("button[data-t]"); if (b) tampil(b.dataset.t); });
-    periksaSub();
+    periksaSub(tabSkrg);
     /* lembar yang paling sering dibuka dari muka (tokoh, pakar, panel Terhubung) dihangatkan saat peramban senggang supaya klik pertama tidak menunggu jaringan */
     (globalThis.requestIdleCallback || (f => setTimeout(f, 1500)))(() => { for (const m of ["tokoh", "rinci", "terhubung"]) muatModul(m).catch(() => {}); });
     const tujuan = VIEW[v] || LAMA[v] ? v : "pakar", tabT = (LAMA[tujuan] || [tujuan])[0];
@@ -1574,7 +1574,9 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
   const adaIsi = d => Array.isArray(d) ? d.length > 0 : !!d && typeof d === "object" && Object.values(d).some(v => Array.isArray(v) && v.length);
   const ikSub = (tab, v) => ikon((VIEW[v] || VIEW[tab] || VIEW.pakar)[1], "currentColor");
   const gambarSub = sub => { const sl = SUBTAB[tabSkrg], b = $("akSubTab"); b.hidden = !sl || sl.length < 2; if (sl) b.innerHTML = sl.map(([k, l, v]) => `<button type="button" data-v="${k}" aria-pressed="${k === sub}">${ikSub(tabSkrg, k === "aset" ? "aset_ik" : v)}${l}</button>`).join(""); };
-  function periksaSub() { for (const tab of Object.keys(SUBTAB)) for (const [k] of SUBTAB[tab].slice()) ambilData(SUB_DATA[k]).then(d => { if (adaIsi(d)) return; const sl = SUBTAB[tab]; if (!sl || sl.length < 2) return; SUBTAB[tab] = sl.filter(x => x[0] !== k);
+  /* sub-tab tanpa isi disembunyikan; datanya baru diminta saat tabnya dibuka, bukan sepuluh berkas di muatan awal */
+  const subDiperiksa = new Set();
+  function periksaSub(tab) { if (!SUBTAB[tab] || subDiperiksa.has(tab)) return; subDiperiksa.add(tab); for (const [k] of SUBTAB[tab].slice()) ambilData(SUB_DATA[k]).then(d => { if (adaIsi(d)) return; const sl = SUBTAB[tab]; if (!sl || sl.length < 2) return; SUBTAB[tab] = sl.filter(x => x[0] !== k);
     if (tabSkrg === tab) { const ada = SUBTAB[tab].some(x => x[0] === (new URL(location.href).searchParams.get("sub"))); ada ? gambarSub(new URL(location.href).searchParams.get("sub")) : tampil(tab, SUBTAB[tab][0][0]); } }); }
   const sinkron = (id, val, n = 0) => { const b = document.querySelector(`#${id} [data-v="${val}"]`); if (b) { if (b.getAttribute("aria-pressed") !== "true") b.click(); } else if (n < 40) setTimeout(() => sinkron(id, val, n + 1), 150); };
   /* urutan: tab utama, sub-tab (sub-tab di dalam panel ikut dihitung), baru pilihan sektor */
@@ -1598,7 +1600,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
     tampilSkrg = view;
     $("akTampil").querySelectorAll("button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.t === tab)));
     $("akTampil").querySelector(`[aria-pressed=true]`)?.scrollIntoView({block: "nearest", inline: "center"});
-    gambarSub(sub);
+    gambarSub(sub); periksaSub(tab);
     $("akIsi").hidden = view !== "pakar";
     Object.keys(MUAT).forEach(k => { $("akv-" + k).hidden = k !== view; });
     nanti(() => { dpSegarkan(); setBuka(view); segarSektor(); if (view === "pakar" && saringKotor) { saringKotor = false; saring(); } });

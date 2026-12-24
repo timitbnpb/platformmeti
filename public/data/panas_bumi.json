@@ -506,7 +506,6 @@
    "pj_0253",
    "pj_0221",
    "pjb_012",
-   "jica_hululais",
    "wkp25_bandar_baru_sepa"
   ],
   "pemasok_segmen": "panas-bumi",
@@ -1201,7 +1200,10 @@
     "gem-geothermal-L100001025666",
     "gem-geothermal-L100001062660",
     "pj_0269",
-    "pj_0227"
+    "pj_0270",
+    "pj_0271",
+    "pj_0227",
+    "wkp25_cubudak_panti"
    ],
    "wkp_ids": [
     "wkp_ulubelu",
@@ -1250,6 +1252,7 @@
    ],
    "proyek_ids": [
     "pj_0239",
+    "pj_0240",
     "gem_geothermal_L100001063273"
    ],
    "wkp_ids": [],
@@ -1308,6 +1311,7 @@
     "pengembang"
    ],
    "proyek_ids": [
+    "pj_0246_sisa",
     "pj_0246"
    ],
    "wkp_ids": [],

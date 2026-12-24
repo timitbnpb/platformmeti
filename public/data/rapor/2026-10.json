@@ -1,7 +1,7 @@
 {
  "jenis": "bulanan",
  "periode": "2026-10",
- "dibekukan": "2026-12-25",
+ "dibekukan": "2026-11-07",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
@@ -9,7 +9,7 @@
   "mw_baru": null,
   "proyek_cod": null,
   "regulasi": 0,
-  "berita": 34,
+  "berita": 22,
   "tender": 0
  },
  "alasan": {
@@ -18,8 +18,8 @@
  "banding": {
   "periode_lalu": "2026-09",
   "berita": [
-   34,
-   56
+   22,
+   45
   ],
   "regulasi": [
    0,
@@ -40,13 +40,6 @@
    "media": "ecologic.harianjogja.com",
    "tanggal": "2026-10-24",
    "url": "https://ecologic.harianjogja.com/r-1276207/plts-terapung-jatigede-100-mw-segera-dimulai-jatiluhur-masih-dikaji"
-  },
-  {
-   "id": "ff403409ac",
-   "judul": "Economic Watch : China green finance helps drive global low - carbon transition - Xinhua",
-   "media": "english.news.cn",
-   "tanggal": "2026-10-23",
-   "url": "https://english.news.cn/20261023/557c2d0ed20c40608ac0a939a1d57e6e/c.html"
   },
   {
    "id": "0a16fbaa83",
@@ -75,6 +68,13 @@
    "media": "koran-jakarta.com",
    "tanggal": "2026-10-21",
    "url": "https://koran-jakarta.com/2026-10-22/dorong-transisi-ebt-esdm-tekankan-pentingnya-hak-nelayan-di-plts-cirata"
+  },
+  {
+   "id": "2544233fe6",
+   "judul": "Koneksi dan Bappenas Petakan Risiko Sosial dan Lingkungan PLTS Terapung",
+   "media": "koran-jakarta.com",
+   "tanggal": "2026-10-21",
+   "url": "https://koran-jakarta.com/2026-10-21/koneksi-dan-bappenas-petakan-risiko-sosial-dan-lingkungan-plts-terapung"
   }
  ],
  "tender": [],
@@ -82,8 +82,8 @@
   "pengembang": {
    "jumlah_pengembang": 58,
    "atas": 10,
-   "porsi_atas_persen": 79,
-   "mw_bernama": 30819,
+   "porsi_atas_persen": 79.6,
+   "mw_bernama": 30590,
    "mw_semua": null,
    "proyek_bernama": 138,
    "proyek_ber_mw": 440,
@@ -93,21 +93,21 @@
      "nama": "PT Kayan Hydro Energy",
      "mw": 10375,
      "proyek": 6,
-     "porsi_persen": 33.7
+     "porsi_persen": 33.9
     },
     {
      "peringkat": 2,
      "nama": "PT PLN (Persero)",
      "mw": 5200,
      "proyek": 42,
-     "porsi_persen": 16.9
+     "porsi_persen": 17
     },
     {
      "peringkat": 3,
      "nama": "Sunseap Group Pte Ltd",
      "mw": 2200,
      "proyek": 1,
-     "porsi_persen": 7.1
+     "porsi_persen": 7.2
     },
     {
      "peringkat": 4,
@@ -128,14 +128,14 @@
      "nama": "PT PLN Indonesia Power",
      "mw": 998,
      "proyek": 10,
-     "porsi_persen": 3.2
+     "porsi_persen": 3.3
     },
     {
      "peringkat": 7,
      "nama": "PT PLN Nusantara Power PT",
      "mw": 964,
      "proyek": 7,
-     "porsi_persen": 3.1
+     "porsi_persen": 3.2
     },
     {
      "peringkat": 8,
@@ -302,7 +302,7 @@
    "proyek": [
     {
      "id": "pj_0362",
-     "nama": "Batam floating solar",
+     "nama": "PLTS Terapung Batam",
      "status": "ditunda",
      "mw": 2200,
      "tanggal": "2026-11-07",
@@ -314,7 +314,7 @@
   },
   "terbuka": {
    "total": 548,
-   "dengan_nilai": 66,
+   "dengan_nilai": 67,
    "dengan_ppa": 0,
    "alasan_ppa": "Tidak ada kolom PPA publik di data proyek; PPA umumnya rahasia.",
    "baris": [
@@ -360,10 +360,18 @@
     },
     {
      "id": "wb_P172256",
-     "nama": "Development of Pumped Storage Hydropower in Java Bali System Project",
+     "nama": "PLTA Development of Pumped Storage Hydropower in Java Bali System Project",
      "nilai": 610000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P501217",
+     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
+     "nilai": 600000000,
+     "satuan": "USD",
+     "jenis": "perkiraan",
      "mw": null
     },
     {
@@ -426,14 +434,6 @@
      "id": "wb_P004021",
      "nama": "Second Power Transmission and Distribution Project",
      "nilai": 373000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
-    {
-     "id": "wb_P003875",
-     "nama": "Paiton Thermal Power Project",
-     "nilai": 354000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
      "mw": null

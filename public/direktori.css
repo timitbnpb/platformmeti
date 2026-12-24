@@ -2808,3 +2808,6 @@ button.ak-pk2-sk{cursor:pointer}.ak-pk2-sk .ak-ikon{flex:none;width:13px;height:
 .ak-segmeti[hidden]{display:none!important}
 
 
+/* tempat remah sebelum disisipkan */
+#kepala+#pita+.ak-kepala{margin-top:38px}
+@media (max-width:767px){#kepala+#pita+.ak-kepala{margin-top:34px}}

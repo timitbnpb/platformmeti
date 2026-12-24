@@ -39,16 +39,10 @@
   {
    "id": "kand_9b0730cbad",
    "isi": {
-    "situs": "https://azetsurya.id/",
-    "kontak_kantor": {
-     "surel": [
-      "azet.info@azetsurya.id"
-     ]
-    }
+    "situs": "https://azetsurya.id/"
    },
    "sumber": {
-    "situs": "https://azetsurya.id/",
-    "kontak_kantor": "https://azetsurya.id/"
+    "situs": "https://azetsurya.id/"
    }
   },
   {
@@ -189,31 +183,17 @@
     "lokasi": {
      "kota": "Jakarta Pusat",
      "provinsi": "DKI Jakarta"
-    },
-    "kontak_kantor": {
-     "surel": [
-      "pertaminanre@pertamina.com"
-     ]
     }
    },
    "sumber": {
     "situs": "https://pertaminanre.com/id",
-    "lokasi": "https://pertaminanre.com/id/hubungi-kami",
-    "kontak_kantor": "https://pertaminanre.com/id/hubungi-kami"
+    "lokasi": "https://pertaminanre.com/id/hubungi-kami"
    }
   },
   {
    "id": "pt_p_10e0dde689",
-   "isi": {
-    "kontak_kantor": {
-     "surel": [
-      "pertaminanre@pertamina.com"
-     ]
-    }
-   },
-   "sumber": {
-    "kontak_kantor": "https://pertaminanre.com/id/hubungi-kami"
-   }
+   "isi": {},
+   "sumber": {}
   },
   {
    "id": "pt_tk_0931efe8",
@@ -358,16 +338,10 @@
   {
    "id": "kand_9db52fb978",
    "isi": {
-    "situs": "https://www.reptbattero.com/",
-    "kontak_kantor": {
-     "surel": [
-      "market@reptbattero.com"
-     ]
-    }
+    "situs": "https://www.reptbattero.com/"
    },
    "sumber": {
-    "situs": "https://www.reptbattero.com/",
-    "kontak_kantor": "https://www.reptbattero.com/contact/"
+    "situs": "https://www.reptbattero.com/"
    }
   },
   {
@@ -397,16 +371,10 @@
   {
    "id": "kand_b5a2fd54eb",
    "isi": {
-    "situs": "https://www.len.co.id/",
-    "kontak_kantor": {
-     "surel": [
-      "komunikasi.korporasi@len.co.id"
-     ]
-    }
+    "situs": "https://www.len.co.id/"
    },
    "sumber": {
-    "situs": "https://www.len.co.id/",
-    "kontak_kantor": "https://www.len.co.id/kontak/"
+    "situs": "https://www.len.co.id/"
    }
   },
   {
@@ -492,16 +460,10 @@
   {
    "id": "kand_e4bd3fb50b",
    "isi": {
-    "situs": "https://www.xinyiglass.com/",
-    "kontak_kantor": {
-     "surel": [
-      "idadmin@xinyiglass.com"
-     ]
-    }
+    "situs": "https://www.xinyiglass.com/"
    },
    "sumber": {
-    "situs": "https://www.xinyiglass.com/",
-    "kontak_kantor": "https://www.xinyiglass.com/contactus/index.aspx"
+    "situs": "https://www.xinyiglass.com/"
    }
   },
   {
@@ -522,18 +484,12 @@
   {
    "id": "pt_p_19a0c30f94",
    "isi": {
-    "kontak_kantor": {
-     "surel": [
-      "market@longi.com"
-     ]
-    },
     "produk_merek": [
      "modul surya Hi-MO",
      "elektroliser hidrogen"
     ]
    },
    "sumber": {
-    "kontak_kantor": "https://www.longi.com/en/contact-us/",
     "produk_merek": "https://www.longi.com/en/"
    }
   },
@@ -590,16 +546,8 @@
   },
   {
    "id": "pt_p_27ae5a4203",
-   "isi": {
-    "kontak_kantor": {
-     "surel": [
-      "corsec.mpi@medcoenergi.com"
-     ]
-    }
-   },
-   "sumber": {
-    "kontak_kantor": "https://medcopower.co.id/"
-   }
+   "isi": {},
+   "sumber": {}
   },
   {
    "id": "pt_p_a6ae037cc5",
@@ -630,16 +578,8 @@
   },
   {
    "id": "pt_p_bdd0f2d140",
-   "isi": {
-    "kontak_kantor": {
-     "surel": [
-      "corpsec@baritorenewables.co.id"
-     ]
-    }
-   },
-   "sumber": {
-    "kontak_kantor": "https://www.baritorenewables.co.id/"
-   }
+   "isi": {},
+   "sumber": {}
   },
   {
    "id": "pt_p_11c6f0d460",
@@ -706,11 +646,6 @@
    "id": "kand_2d95b50052",
    "isi": {
     "situs": "https://tmai.co.id/",
-    "kontak_kantor": {
-     "surel": [
-      "commercial@tmai.co.id"
-     ]
-    },
     "produk_merek": [
      "modul surya",
      "sel surya"
@@ -718,7 +653,6 @@
    },
    "sumber": {
     "situs": "https://tmai.co.id/",
-    "kontak_kantor": "https://tmai.co.id/contact",
     "produk_merek": "https://tmai.co.id/products"
    }
   },

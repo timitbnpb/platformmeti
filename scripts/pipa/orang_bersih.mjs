@@ -297,6 +297,7 @@ export const KOREKSI = {
   o_72c694e012: { mulai: WIKA_2026.selesai, sumber: WIKA_2026.sumber },
   o_3bafdaed86: { selesai: '2025-06', sumber: 'https://market.bisnis.com/read/20250612/192/1884355/rups-inalum-tunjuk-melati-sarnita-jadi-dirut-baru-ini-profilnya' },
   o_ea913a8630: { selesai: '2025-08-04', sumber: 'https://id.wikipedia.org/wiki/Darmawan_Junaidi' },
+  o_2618a6903f: { selesai: '2026-10-27', sumber: 'https://akurat.co/nasional/901964/kabar-duka-anggota-dpr-dari-golkar-gandung-pardiman-tutup-usia' }, // wafat
   o_01edfd91a7: { kini: 'Direktur Teknologi, Engineering, dan Keberlanjutan' },
   // struktur Kadin: di laman resminya nama mendahului jabatan; panen awal memasangkan nama dengan jabatan di atasnya (dicek 25 Desember 2026)
   o_02b0410b12: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Investasi, Hilirisasi, Energi, dan Lingkungan Hidup', organisasi_id: 'l_2f86ba4616' },

@@ -392,3 +392,6 @@ button.brt-an-k:focus-visible,.brt-an-dlg button:focus-visible{outline:2px solid
 .brt-rk small{color:var(--ink2);font:400 var(--t-kecil)/var(--lh-rapat) var(--font)}
 
 #rekap .jm-pil{gap:6px}
+/* tempat menu bagian dan remah sebelum keduanya disisipkan (lihat inti/gaya.css) */
+#kepala+#pita+main{margin-top:91px}
+@media (max-width:767px){#kepala+#pita+main{margin-top:87px}}

@@ -78,7 +78,7 @@ test("5. direktori: ganti tab lalu isi panel berubah", async ({ page }) => {
   await expect(page.locator("#akv-lembaga")).toContainText("Sensus organisasi");
   await expect(page.getByRole("group", { name: "Sub-tampilan lembaga" }).getByRole("button", { name: "Sensus" })).toHaveAttribute("aria-pressed", "true");
   await page.getByRole("group", { name: "Sub-tampilan lembaga" }).getByRole("button", { name: "Daftar" }).click();
-  await expect(page.locator("#akLL")).toContainText("(contoh)");
+  await expect(page.locator("#akLL")).toContainText("ABB");   // lembaga dari berkas terbitan, bukan contoh
 });
 
 test("6. paginasi bernomor: halaman 2 mengubah daftar dan aria-current", async ({ page }) => {
@@ -92,7 +92,7 @@ test("6. paginasi bernomor: halaman 2 mengubah daftar dan aria-current", async (
   await nav.getByRole("button", { name: "Halaman 2" }).click();
   await expect(nav.locator("[aria-current=page]")).toHaveText("2");
   await expect.poll(async () => page.locator("#akLL").innerText()).not.toBe(sebelum);
-  await expect(page.locator("#akLL")).toContainText("(contoh)");
+  await expect(page.locator("#akLL .ak-org").first()).toBeVisible();
 });
 
 test("7. Ctrl/Cmd+K membuka dialog pencarian, Esc menutup, fokus kembali", async ({ page }) => {

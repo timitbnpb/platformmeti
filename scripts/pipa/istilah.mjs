@@ -230,7 +230,9 @@ export function bangun() {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const out = bangun();
   fs.writeFileSync(path.join(PUB, "data/istilah.json"), JSON.stringify(out) + "\n");
-  fs.writeFileSync(path.join(PUB, "data/istilah_hover.json"), JSON.stringify(hover(out.istilah)) + "\n");
+  const { m, d } = hover(out.istilah);   // daftar pencocokan dimuat bersama halaman, penjelasannya baru saat istilah disentuh
+  fs.writeFileSync(path.join(PUB, "data/istilah_hover.json"), JSON.stringify({ m }) + "\n");
+  fs.writeFileSync(path.join(PUB, "data/istilah_isi.json"), JSON.stringify(d) + "\n");
   (await import("./potong_data.mjs")).tulis(); // potongan untuk layar /panduan#istilah
   console.log(out.jumlah, "istilah gabungan;", JSON.stringify(out.sumber_hitung));
 }

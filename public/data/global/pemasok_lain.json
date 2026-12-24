@@ -47,7 +47,15 @@
      "id": "en_41c21cff25",
      "nama": "Titan Wind Energy",
      "negara_iso2": "CN",
-     "organisasi_id": "en_41c21cff25"
+     "organisasi_id": "en_41c21cff25",
+     "produk": [
+      "menara turbin angin",
+      "material komposit bilah turbin angin",
+      "fondasi turbin lepas pantai"
+     ],
+     "sumber_isian": {
+      "produk": "https://www.titanwind.com.cn/"
+     }
     },
     {
      "id": "en_e2471c9eea",
@@ -61,13 +69,28 @@
      "id": "en_26808caa67",
      "nama": "SKF",
      "negara_iso2": "SE",
-     "organisasi_id": "en_26808caa67"
+     "organisasi_id": "en_26808caa67",
+     "produk": [
+      "bantalan",
+      "perapat",
+      "sistem pelumasan",
+      "pemantauan kondisi mesin"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/SKF"
+     }
     },
     {
      "id": "en_5eaf532db0",
      "nama": "Schaeffler",
      "negara_iso2": "DE",
-     "organisasi_id": "en_5eaf532db0"
+     "organisasi_id": "en_5eaf532db0",
+     "produk": [
+      "bantalan gelinding"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Schaeffler_Group"
+     }
     }
    ],
    "gearbox": [
@@ -83,7 +106,27 @@
      "id": "en_489bd14e4e",
      "nama": "GE Vernova",
      "negara_iso2": "US",
-     "organisasi_id": "en_489bd14e4e"
+     "organisasi_id": "en_489bd14e4e",
+     "mitra_lokal": [
+      {
+       "kutipan": "PT Barata Indonesia menandatangani nota kesepahaman dengan GE untuk membuat komponen pembangkit milik GE.",
+       "badan_usaha": [
+        "PT Barata Indonesia"
+       ],
+       "peran": "mitra manufaktur (nota kesepahaman dengan GE)",
+       "sejak": "2016",
+       "sumber_url": "https://www.thejakartapost.com/news/2016/09/22/state-owned-firm-to-manufacture-ge-power-products-in-indonesia.html",
+       "sumber_judul": "State-owned firm to manufacture GE power products in Indonesia",
+       "sumber_penerbit": "The Jakarta Post",
+       "tanggal_terbit": "2016-09-22",
+       "tanggal_periksa": "2026-12-25",
+       "tingkat_bukti": "via-pihak-ketiga",
+       "asal": "pengayaan"
+      }
+     ],
+     "sumber_isian": {
+      "mitra_lokal": "https://www.thejakartapost.com/news/2016/09/22/state-owned-firm-to-manufacture-ge-power-products-in-indonesia.html"
+     }
     }
    ],
    "nacelle": [
@@ -129,19 +172,42 @@
      "id": "en_26327x1969",
      "nama": "Goldwind",
      "negara_iso2": "CN",
-     "organisasi_id": "en_26327x1969"
+     "organisasi_id": "en_26327x1969",
+     "produk": [
+      "turbin angin"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Goldwind"
+     }
     },
     {
      "id": "en_8f9393bb8e",
      "nama": "Envision Energy",
      "negara_iso2": "CN",
-     "organisasi_id": "en_8f9393bb8e"
+     "organisasi_id": "en_8f9393bb8e",
+     "produk": [
+      "turbin angin",
+      "penyimpanan energi",
+      "hidrogen hijau"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Envision_Energy"
+     }
     },
     {
      "id": "en_e955bf0d90",
      "nama": "Mingyang Smart Energy",
      "negara_iso2": "CN",
-     "organisasi_id": "en_e955bf0d90"
+     "organisasi_id": "en_e955bf0d90",
+     "produk": [
+      "turbin angin",
+      "pembangkit surya",
+      "penyimpanan energi",
+      "infrastruktur hidrogen"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Ming_Yang_Smart_Energy"
+     }
     },
     {
      "id": "en_eb6541b467",
@@ -218,19 +284,55 @@
      "id": "en_35453c105a",
      "nama": "Ormat",
      "negara_iso2": "IL",
-     "organisasi_id": "en_35453c105a"
+     "organisasi_id": "en_35453c105a",
+     "mitra_lokal": [
+      {
+       "kutipan": "Ormat memegang 49% proyek panas bumi Ijen, sedangkan anak usaha Medco Power memegang 51%.",
+       "badan_usaha": [
+        "Medco Power"
+       ],
+       "peran": "mitra proyek panas bumi Ijen",
+       "sejak": "2019",
+       "sumber_url": "https://www.energyglobal.com/other-renewables/15072019/ormat-technologies-acquires-49-of-ijen-geothermal-project-in-indonesia/",
+       "sumber_judul": "Ormat Technologies acquires 49% of Ijen Geothermal Project",
+       "sumber_penerbit": "Energy Global",
+       "tanggal_terbit": "2019-07-15",
+       "tanggal_periksa": "2026-12-25",
+       "tingkat_bukti": "via-pihak-ketiga",
+       "asal": "pengayaan"
+      }
+     ],
+     "sumber_isian": {
+      "mitra_lokal": "https://www.energyglobal.com/other-renewables/15072019/ormat-technologies-acquires-49-of-ijen-geothermal-project-in-indonesia/"
+     }
     },
     {
      "id": "en_8a7adde233",
      "nama": "Toshiba Energy Systems & Solutions",
      "negara_iso2": "JP",
-     "organisasi_id": "en_8a7adde233"
+     "organisasi_id": "en_8a7adde233",
+     "tahun_berdiri": 2017,
+     "sumber_isian": {
+      "tahun_berdiri": "https://www.wikidata.org/wiki/Q85881275"
+     }
     },
     {
      "id": "en_a811f09966",
      "nama": "Fuji Electric",
      "negara_iso2": "JP",
-     "organisasi_id": "en_a811f09966"
+     "organisasi_id": "en_a811f09966",
+     "produk": [
+      "generator",
+      "inverter",
+      "motor",
+      "alat ukur dan kendali",
+      "perangkat daya"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Fuji_Electric",
+      "halaman_indonesia": "https://www.id.fujielectric.com/"
+     },
+     "halaman_indonesia": "https://www.id.fujielectric.com/"
     },
     {
      "id": "en_8f3dd6037a",
@@ -262,13 +364,21 @@
      "id": "en_e27160fee2",
      "nama": "Turboden",
      "negara_iso2": "IT",
-     "organisasi_id": "en_e27160fee2"
+     "organisasi_id": "en_e27160fee2",
+     "tahun_berdiri": 1980,
+     "sumber_isian": {
+      "tahun_berdiri": "https://www.turboden.com/company"
+     }
     },
     {
      "id": "en_a46cb9a990",
      "nama": "Exergy",
      "negara_iso2": "IT",
-     "organisasi_id": "en_a46cb9a990"
+     "organisasi_id": "en_a46cb9a990",
+     "tahun_berdiri": 2009,
+     "sumber_isian": {
+      "tahun_berdiri": "https://exergyint.com/who-we-are/company/"
+     }
     }
    ],
    "pengembang-operator": [
@@ -276,7 +386,11 @@
      "id": "en_f471cbc18d",
      "nama": "KS Orka",
      "negara_iso2": "SG",
-     "organisasi_id": "en_f471cbc18d"
+     "organisasi_id": "en_f471cbc18d",
+     "halaman_indonesia": "https://ksorka-sorikmarapi.com/profile.html",
+     "sumber_isian": {
+      "halaman_indonesia": "https://ksorka-sorikmarapi.com/profile.html"
+     }
     }
    ]
   },
@@ -286,7 +400,11 @@
      "id": "en_eb48793c13",
      "nama": "Andritz",
      "negara_iso2": "AT",
-     "organisasi_id": "en_eb48793c13"
+     "organisasi_id": "en_eb48793c13",
+     "halaman_indonesia": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/jakarta-indonesia/",
+     "sumber_isian": {
+      "halaman_indonesia": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/jakarta-indonesia/"
+     }
     },
     {
      "id": "en_8e17d19435",
@@ -332,13 +450,27 @@
      "id": "en_1613e168cd",
      "nama": "Harbin Electric",
      "negara_iso2": "CN",
-     "organisasi_id": "en_1613e168cd"
+     "organisasi_id": "en_1613e168cd",
+     "produk": [
+      "peralatan pembangkit listrik"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Harbin_Electric"
+     }
     },
     {
      "id": "en_f3564efcaf",
      "nama": "Dongfang Electric",
      "negara_iso2": "CN",
-     "organisasi_id": "en_f3564efcaf"
+     "organisasi_id": "en_f3564efcaf",
+     "produk": [
+      "pembangkit listrik",
+      "turbin uap",
+      "turbin angin"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Dongfang_Electric"
+     }
     },
     {
      "id": "en_8e17d19435",
@@ -350,7 +482,11 @@
      "id": "en_6f822225e2",
      "nama": "Gilkes",
      "negara_iso2": "GB",
-     "organisasi_id": "en_6f822225e2"
+     "organisasi_id": "en_6f822225e2",
+     "tahun_berdiri": 1853,
+     "sumber_isian": {
+      "tahun_berdiri": "https://en.wikipedia.org/wiki/Gilbert_Gilkes_%26_Gordon"
+     }
     },
     {
      "id": "en_c0807beb29",
@@ -460,7 +596,14 @@
      "id": "en_dd23d49bcd",
      "nama": "John Cockerill",
      "negara_iso2": "BE",
-     "organisasi_id": "en_dd23d49bcd"
+     "organisasi_id": "en_dd23d49bcd",
+     "produk": [
+      "elektroliser hidrogen",
+      "ketel pemulih panas"
+     ],
+     "sumber_isian": {
+      "produk": "https://johncockerill.com/en/"
+     }
     },
     {
      "id": "en_c7c1d80082",
@@ -487,7 +630,11 @@
      "id": "en_ff545e913d",
      "nama": "Linde",
      "negara_iso2": "IE",
-     "organisasi_id": "en_ff545e913d"
+     "organisasi_id": "en_ff545e913d",
+     "tahun_berdiri": 1879,
+     "sumber_isian": {
+      "tahun_berdiri": "https://en.wikipedia.org/wiki/Linde_plc"
+     }
     }
    ],
    "tangki": [
@@ -567,7 +714,14 @@
      "id": "en_f265c59e51",
      "nama": "XD Electric",
      "negara_iso2": "CN",
-     "organisasi_id": "en_f265c59e51"
+     "organisasi_id": "en_f265c59e51",
+     "produk": [
+      "peralatan transmisi dan distribusi tegangan tinggi",
+      "transformator"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/China_XD_Group"
+     }
     },
     {
      "id": "en_caaca00333",
@@ -605,7 +759,14 @@
      "id": "en_c64d3fcde2",
      "nama": "ABB",
      "negara_iso2": "CH",
-     "organisasi_id": "en_c64d3fcde2"
+     "organisasi_id": "en_c64d3fcde2",
+     "produk": [
+      "peralatan elektrifikasi",
+      "otomasi"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/ABB"
+     }
     },
     {
      "id": "en_69858e2e69",
@@ -661,7 +822,16 @@
      "id": "en_0cec506e6e",
      "nama": "LS Electric",
      "negara_iso2": "KR",
-     "organisasi_id": "en_0cec506e6e"
+     "organisasi_id": "en_0cec506e6e",
+     "produk": [
+      "pemutus sirkuit",
+      "transformator",
+      "kabel",
+      "perangkat hubung bagi"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/LS_Electric"
+     }
     }
    ],
    "bess-integrasi": [
@@ -692,7 +862,11 @@
      "id": "en_9028b85a2f",
      "nama": "Drax",
      "negara_iso2": "GB",
-     "organisasi_id": "en_9028b85a2f"
+     "organisasi_id": "en_9028b85a2f",
+     "tahun_berdiri": 2005,
+     "sumber_isian": {
+      "tahun_berdiri": "https://www.wikidata.org/wiki/Q1256028"
+     }
     }
    ],
    "pengolah": [],
@@ -725,7 +899,34 @@
      "id": "en_ea6383af3c",
      "nama": "Doosan Enerbility",
      "negara_iso2": "KR",
-     "organisasi_id": "en_ea6383af3c"
+     "organisasi_id": "en_ea6383af3c",
+     "produk": [
+      "turbin dan generator",
+      "pembangkit nuklir",
+      "pembangkit termal"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Doosan_Enerbility",
+      "mitra_lokal": "https://www.asiae.co.kr/en/article/2023090808423360432"
+     },
+     "mitra_lokal": [
+      {
+       "kutipan": "Doosan Enerbility menandatangani nota kesepahaman transisi pembangkit dengan Indonesia Power dan rantai pasok amonia hijau dengan PT Indo Raya Tenaga.",
+       "badan_usaha": [
+        "Indonesia Power",
+        "PT Indo Raya Tenaga"
+       ],
+       "peran": "mitra nota kesepahaman",
+       "sejak": "2023",
+       "sumber_url": "https://www.asiae.co.kr/en/article/2023090808423360432",
+       "sumber_judul": "Doosan Enerbility signs MOU with Indonesia Power",
+       "sumber_penerbit": "Asia Economy",
+       "tanggal_terbit": "2023-09-08",
+       "tanggal_periksa": "2026-12-25",
+       "tingkat_bukti": "via-pihak-ketiga",
+       "asal": "pengayaan"
+      }
+     ]
     }
    ],
    "gasifier": [
@@ -779,7 +980,27 @@
      "id": "en_46452x4745",
      "nama": "Caterpillar",
      "negara_iso2": "US",
-     "organisasi_id": "en_46452x4745"
+     "organisasi_id": "en_46452x4745",
+     "mitra_lokal": [
+      {
+       "kutipan": "Trakindo menjadi agen tunggal Caterpillar di Indonesia sejak 1971.",
+       "badan_usaha": [
+        "PT Trakindo Utama"
+       ],
+       "peran": "agen tunggal",
+       "sejak": "1971",
+       "sumber_url": "https://trakindo.co.id/about-us",
+       "sumber_judul": "About us",
+       "sumber_penerbit": "PT Trakindo Utama",
+       "tanggal_terbit": null,
+       "tanggal_periksa": "2026-12-25",
+       "tingkat_bukti": "situs-sendiri",
+       "asal": "pengayaan"
+      }
+     ],
+     "sumber_isian": {
+      "mitra_lokal": "https://trakindo.co.id/about-us"
+     }
     },
     {
      "id": "en_52536dd20c",
@@ -791,7 +1012,13 @@
      "id": "en_82a1a4fb97",
      "nama": "Weichai Power",
      "negara_iso2": "CN",
-     "organisasi_id": "en_82a1a4fb97"
+     "organisasi_id": "en_82a1a4fb97",
+     "produk": [
+      "mesin diesel"
+     ],
+     "sumber_isian": {
+      "produk": "https://en.wikipedia.org/wiki/Weichai_Power"
+     }
     }
    ],
    "pemurnian-biometana": [

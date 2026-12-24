@@ -10,7 +10,7 @@ const LEWATI = "a,button,input,textarea,select,option,code,pre,kbd,h1,h2,h3,h4,h
 const BLOK = "p,li,td,dd,blockquote,figcaption";
 const BAGIAN = "section,article,[role=region],.jm-tp-bab,details";
 
-let D = null, RE = { sing: null, kata: null }, aktif = false, jumlah = 0, obs = null, jadwal = 0, antre = new Set(), pop = null, tutup = 0;
+let D = null, ISI = null, RE = { sing: null, kata: null }, aktif = false, jumlah = 0, obs = null, jadwal = 0, antre = new Set(), pop = null, tutup = 0;
 const sudah = new WeakSet(), bagian = new WeakMap();
 
 export const hoverAktif = () => { try { return localStorage.getItem(KUNCI) !== "mati"; } catch (e) { return true; } };
@@ -37,6 +37,8 @@ async function muatIndeks() {
     D = await r.json(); bangunIndeks(D); return true;
   } catch (e) { return false; }
 }
+
+const muatIsi = () => (ISI ??= fetch("/data/istilah_isi.json", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : Promise.reject(new Error(r.status)))).catch(() => { ISI = null; return {}; }));
 
 /* ---------- pindai ---------- */
 function layak(teks) {
@@ -116,9 +118,11 @@ function buatPop() {
   document.body.append(pop);
   return pop;
 }
-let pemicu = null;
-function tampil(el) {
-  const rek = D?.d?.[el.dataset.ist]; if (!rek) return;
+let pemicu = null, diminta = null;
+async function tampil(el) {
+  diminta = el;
+  const rek = (await muatIsi())[el.dataset.ist];
+  if (!rek || diminta !== el || !el.isConnected) return;   // penunjuk sudah pindah sebelum penjelasannya tiba
   clearTimeout(tutup);
   const p = buatPop(), b = bahasa();
   p.innerHTML = `<p class="jm-ist-n"><b>${esc(rek[0])}</b>${rek[3] ? `<span class="jm-pil jm-pil-ok">${esc(t("is2.h.resmi"))}</span>` : ""}</p><p class="jm-ist-a">${esc(b === "id" ? rek[1] : rek[2] || rek[1])}</p><p class="jm-ist-aksi"><a href="/panduan#istilah-${encodeURIComponent(el.dataset.ist)}">${esc(t("is2.h.selengkapnya"))}</a><button type="button" data-ist-mati>${esc(t("is2.h.matikan"))}</button></p>`;
@@ -131,7 +135,7 @@ function tampil(el) {
   p.style.top = (atas ? r.top - ph - 8 : r.bottom + 8) + "px";
 }
 function sembunyiSegera() { clearTimeout(tutup); if (pop) pop.hidden = true; if (pemicu) { pemicu.removeAttribute("aria-describedby"); pemicu = null; } }
-function sembunyi() { clearTimeout(tutup); tutup = setTimeout(sembunyiSegera, 160); }
+function sembunyi() { diminta = null; clearTimeout(tutup); tutup = setTimeout(sembunyiSegera, 160); }
 
 function pasangEvent() {
   document.addEventListener("pointerover", (e) => { if (e.pointerType === "touch") return; const el = e.target.closest?.(".jm-ist"); if (el) tampil(el); });

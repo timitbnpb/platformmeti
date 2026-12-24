@@ -1,14 +1,14 @@
 {
  "jenis": "tahunan",
  "periode": "2025",
- "dibekukan": "2026-12-25",
+ "dibekukan": "2026-11-07",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
  "ubin": {
   "mw_baru": 310,
   "proyek_cod": 16,
-  "regulasi": 37,
+  "regulasi": 36,
   "berita": 0
  },
  "alasan": {},
@@ -19,11 +19,11 @@
    0
   ],
   "regulasi": [
-   37,
+   36,
    14
   ],
   "tender": [
-   10,
+   9,
    0
   ],
   "mw_baru": [
@@ -150,13 +150,6 @@
    "mw": 20
   },
   {
-   "id": "tdw_wkp_danau_ranau",
-   "judul": "Lelang WKP panas bumi Danau Ranau",
-   "tahap": "lelang",
-   "tanggal": "2025-09-17",
-   "mw": 40
-  },
-  {
    "id": "tdw_wkp_songgoriti",
    "judul": "Lelang WKP panas bumi Songgoriti",
    "tahap": "lelang",
@@ -166,7 +159,7 @@
   {
    "id": "tdw_wkp_telaga_ranau",
    "judul": "Lelang WKP panas bumi Telaga Ranau",
-   "tahap": "lelang",
+   "tahap": "selesai",
    "tanggal": "2025-09-17",
    "mw": 40
   }
@@ -175,8 +168,8 @@
   "pengembang": {
    "jumlah_pengembang": 58,
    "atas": 10,
-   "porsi_atas_persen": 79,
-   "mw_bernama": 30819,
+   "porsi_atas_persen": 79.6,
+   "mw_bernama": 30590,
    "mw_semua": null,
    "proyek_bernama": 138,
    "proyek_ber_mw": 440,
@@ -186,21 +179,21 @@
      "nama": "PT Kayan Hydro Energy",
      "mw": 10375,
      "proyek": 6,
-     "porsi_persen": 33.7
+     "porsi_persen": 33.9
     },
     {
      "peringkat": 2,
      "nama": "PT PLN (Persero)",
      "mw": 5200,
      "proyek": 42,
-     "porsi_persen": 16.9
+     "porsi_persen": 17
     },
     {
      "peringkat": 3,
      "nama": "Sunseap Group Pte Ltd",
      "mw": 2200,
      "proyek": 1,
-     "porsi_persen": 7.1
+     "porsi_persen": 7.2
     },
     {
      "peringkat": 4,
@@ -221,14 +214,14 @@
      "nama": "PT PLN Indonesia Power",
      "mw": 998,
      "proyek": 10,
-     "porsi_persen": 3.2
+     "porsi_persen": 3.3
     },
     {
      "peringkat": 7,
      "nama": "PT PLN Nusantara Power PT",
      "mw": 964,
      "proyek": 7,
-     "porsi_persen": 3.1
+     "porsi_persen": 3.2
     },
     {
      "peringkat": 8,
@@ -395,7 +388,7 @@
    "proyek": [
     {
      "id": "pj_0362",
-     "nama": "Batam floating solar",
+     "nama": "PLTS Terapung Batam",
      "status": "ditunda",
      "mw": 2200,
      "tanggal": "2026-11-07",
@@ -407,7 +400,7 @@
   },
   "terbuka": {
    "total": 548,
-   "dengan_nilai": 66,
+   "dengan_nilai": 67,
    "dengan_ppa": 0,
    "alasan_ppa": "Tidak ada kolom PPA publik di data proyek; PPA umumnya rahasia.",
    "baris": [
@@ -453,10 +446,18 @@
     },
     {
      "id": "wb_P172256",
-     "nama": "Development of Pumped Storage Hydropower in Java Bali System Project",
+     "nama": "PLTA Development of Pumped Storage Hydropower in Java Bali System Project",
      "nilai": 610000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P501217",
+     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
+     "nilai": 600000000,
+     "satuan": "USD",
+     "jenis": "perkiraan",
      "mw": null
     },
     {
@@ -519,14 +520,6 @@
      "id": "wb_P004021",
      "nama": "Second Power Transmission and Distribution Project",
      "nilai": 373000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
-    {
-     "id": "wb_P003875",
-     "nama": "Paiton Thermal Power Project",
-     "nilai": 354000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
      "mw": null

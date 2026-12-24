@@ -30,6 +30,7 @@ export function pasang(data, pelengkap) {
       if (JSON.stringify(r[k]) === JSON.stringify(v)) continue;
       r[k] = v;
       if (k === "ringkasan") delete r.ringkasan_otomatis;   // ringkasan bersumber tidak dibangun ulang oleh orang_bersih.mjs
+      if (k === "pemrakarsa" && r.pemrakarsa_dirahasiakan) r.pemrakarsa_dirahasiakan = false;
       r.sumber_isian = { ...r.sumber_isian, [k]: b.sumber[k] };
       terpasang++;
     }

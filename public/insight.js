@@ -48,7 +48,7 @@ function cPipeline() {
     nilai: num(total), satuan: "MW",
     penyebut: (terpasang ? t("ins.pip.vs", { persen: num((total / terpasang) * 100, 0), mw: num(terpasang) }) + " | " : "") + t("an.n_dari", { n: P.length, total: proyek().length }),
     chart: () => kolom(th.map((y) => ({ label: String(y), v: Math.round(per.get(y)) })), { rata: Math.round(total / th.length), teksRata: t("ins.g.rata", { v: num(total / th.length) }), label: t("ins.pip.chart") }),
-    sumber: [sumberData("ins.s.proyek", "proyek"), kap ? { sumber: kap.sumber, url: kap.url, tahun: kap.tahun } : null].filter(Boolean),
+    sumber: [sumberData("ins.s.proyek", "proyek"), kap ? { sumber: kap.sumber.nama, url: kap.sumber.url, tahun: kap.tahun, tanggal: kap.sumber.tanggal_periksa } : null].filter(Boolean),
     cara: t("ins.pip.cara"), penting: t("ins.pip.penting"), tgl: D.proyek.dibangun_pada,
   };
 }

@@ -1,6 +1,6 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-11-08",
+ "dibangun_pada": "2026-12-24",
  "jumlah_sistem": 16,
  "sumber": [
   {
@@ -3865,7 +3865,7 @@
  "pembanding_iesr": [
   {
    "id": "ieto-004",
-   "label": "Pangsa energi terbarukan dalam pembangkitan listrik, jenis baseload (hidro, panas bumi, bioenergi)",
+   "label": "Pangsa EBT dalam pembangkitan listrik, jenis baseload (hidro, panas bumi, bioenergi)",
    "nilai": 18.6,
    "satuan": "persen",
    "tahun_data": 2023,
@@ -3876,7 +3876,7 @@
   },
   {
    "id": "ieto-005",
-   "label": "Pangsa energi terbarukan variabel (surya, bayu) dalam pembangkitan listrik",
+   "label": "Pangsa EBT variabel (surya, bayu) dalam pembangkitan listrik",
    "nilai": 0.4,
    "satuan": "persen (batas atas, 'di bawah 0,4')",
    "tahun_data": 2023,
@@ -3931,7 +3931,7 @@
   },
   {
    "id": "ieto-017",
-   "label": "Draf RUKN 2024-2060: kapasitas pembangkit energi terbarukan 2040",
+   "label": "Draf RUKN 2024-2060: kapasitas pembangkit EBT 2040",
    "nilai": 117,
    "satuan": "GW",
    "tahun_data": 2040,
@@ -3942,7 +3942,7 @@
   },
   {
    "id": "ieto-018",
-   "label": "Draf RUKN 2024-2060: kapasitas pembangkit energi terbarukan 2060",
+   "label": "Draf RUKN 2024-2060: kapasitas pembangkit EBT 2060",
    "nilai": 281,
    "satuan": "GW",
    "tahun_data": 2060,
@@ -3953,7 +3953,7 @@
   },
   {
    "id": "ieto-020",
-   "label": "Draf RUKN: pangsa energi terbarukan dalam pembangkitan 2040",
+   "label": "Draf RUKN: pangsa EBT dalam pembangkitan 2040",
    "nilai": 47,
    "satuan": "persen",
    "tahun_data": 2040,
@@ -3964,7 +3964,7 @@
   },
   {
    "id": "ieto-022",
-   "label": "Draf RUKN: pangsa energi terbarukan dalam pembangkitan 2060",
+   "label": "Draf RUKN: pangsa EBT dalam pembangkitan 2060",
    "nilai": 49,
    "satuan": "persen",
    "tahun_data": 2060,
@@ -3975,7 +3975,7 @@
   },
   {
    "id": "ieto-027",
-   "label": "Rencana ARED PLN: tambahan pembangkit baru dan energi terbarukan sampai 2040",
+   "label": "Rencana ARED PLN: tambahan pembangkit baru dan EBT sampai 2040",
    "nilai": 100,
    "satuan": "GW",
    "tahun_data": 2040,
@@ -3986,7 +3986,7 @@
   },
   {
    "id": "ieto-031",
-   "label": "Seruan IESR: kapasitas energi terbarukan nasional menjadi tiga kali lipat pada 2030",
+   "label": "Seruan IESR: kapasitas EBT nasional menjadi tiga kali lipat pada 2030",
    "nilai": 100,
    "satuan": "GW",
    "tahun_data": 2030,

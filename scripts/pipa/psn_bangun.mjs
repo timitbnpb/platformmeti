@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pasang, bacaPelengkap } from './pelengkap.mjs';
 import { kodeProv } from '../../public/inti/prov_singkat.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -170,6 +171,14 @@ export function bangun(tglDibuat) {
   const psel = baris.find((b) => b.id === 'psn-p22'); if (psel) { psel.proyek_meti = pj; psel.dasar_hukum.push('perpres-109-2025'); psel.listrik_ebt = 'Pengolahan sampah menjadi energi listrik di kota besar; lihat 11 baris PSEL di pelacak proyek'; }
   const merauke = baris.find((b) => b.id === 'psn-p23'); if (merauke) merauke.dasar_hukum.push('inpres-16-2025');
   const masuk = baris.filter(adalahEnergi), keluar = baris.filter((b) => !adalahEnergi(b));
+  // isian dari sumber publik; tiap sumbernya masuk daftar sumber butir
+  for (const p of bacaPelengkap('psn.json')) pasang({ baris: masuk }, p);
+  for (const b of masuk) {
+    const baru = [...new Set(Object.values(b.sumber_isian || {}))].filter((u) => !b.sumber.some((s) => s.url === u));
+    if (!b.sumber_isian) continue;
+    b.sumber = [...b.sumber, ...baru.map((url, i) => { const penerbit = new URL(url).hostname.replace(/^www\./, ''); return { id: `isian-${i + 1}`, judul: penerbit, penerbit, url, tanggal: null, bukti: 'media' }; })];
+    if (b.sumber.length > 1) { b.lengkap = 1; if (b.tingkat_bukti === 'resmi' && !b.sumber.some((s) => s.bukti === 'resmi' && s.id !== 'bpk16')) b.tingkat_bukti = 'media'; }
+  }
   const keluarPer = {}; for (const b of keluar) keluarPer[b.sektor] = (keluarPer[b.sektor] || 0) + 1;
   return {
     lapis: 'publik', dibangun_pada: tglDibuat,

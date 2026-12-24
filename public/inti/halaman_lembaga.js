@@ -1,17 +1,16 @@
 /* Perender halaman lembaga: dipakai halaman terbit (/o/<id>, /meti-wilayah/<kode>), pratinjau editor, dan tinjauan admin. Tanpa HTML mentah: semua nilai di-escape. */
 import { t, angka } from "/i18n.js";
 import { api, esc, ikon } from "/inti/umum.js";
+import { namaOrganisasi } from "/inti/tautan_org.js";
 import { namaProvinsi } from "/profil_tampil.js";
 
 document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/inti/halaman_lembaga.css">');
 
-let orgSemua; // organisasi.json besar: diambil sekali
 /** Nama lembaga atau provinsi; id dipakai apa adanya bila tidak ketemu. */
 export async function namaLembaga(jenis, ref) {
   try {
     if (jenis === "wilayah") return (await namaProvinsi()).find(([k]) => k === ref)?.[1] || ref;
-    orgSemua ||= fetch("/data/organisasi.json").then((r) => r.json()).catch((e) => { orgSemua = null; throw e; });
-    return (await orgSemua).baris.find((o) => o.id === ref)?.nama || ref;
+    return (await namaOrganisasi()).find((o) => o[0] === ref)?.[1] || ref;
   } catch { return ref; }
 }
 export const urlBerkas = (id) => "/api/halaman-berkas/" + Number(id);

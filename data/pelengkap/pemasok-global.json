@@ -1,0 +1,559 @@
+{
+ "berkas": "global/pemasok_surya.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_d6dc34ecc6",
+   "isi": {
+    "tahun_berdiri": 2006,
+    "kantor_pusat": {
+     "kota": "Xiamen",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.antaisolar.com/company",
+    "kantor_pusat": "https://www.antaisolar.com/"
+   }
+  },
+  {
+   "id": "en_3ef6f20a6c",
+   "isi": {
+    "tahun_berdiri": 2010,
+    "kantor_pusat": {
+     "kota": "Jiaxing",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://apsystems.com/about-apsystems/",
+    "kantor_pusat": "https://apsystems.com/about-apsystems/"
+   }
+  },
+  {
+   "id": "en_499906219d",
+   "isi": {
+    "tahun_berdiri": 2004
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.esdec.com/en/about-esdec/"
+   }
+  },
+  {
+   "id": "en_f34503235f",
+   "isi": {
+    "tahun_berdiri": 2001,
+    "kantor_pusat": {
+     "kota": "Guangzhou",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.greatpower.net/en/about-us/about",
+    "kantor_pusat": "https://www.greatpower.net/en/about-us/about"
+   }
+  },
+  {
+   "id": "en_6bcb3f34b1",
+   "isi": {
+    "tahun_berdiri": 2012,
+    "kantor_pusat": {
+     "kota": "Hangzhou",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.hoymiles.com/about-us.html",
+    "kantor_pusat": "https://www.wikidata.org/wiki/Q122852365"
+   }
+  },
+  {
+   "id": "en_b4a91c2432",
+   "isi": {
+    "tahun_berdiri": 2020,
+    "kantor_pusat": {
+     "kota": "Xuancheng",
+     "negara_iso2": "CN"
+    },
+    "kapasitas": [
+     {
+      "kutipan": "Kapasitas produksi HJT 20 GW per tahun menurut situs perusahaan.",
+      "segmen": [
+       "wafer",
+       "sel",
+       "modul"
+      ],
+      "nilai": 20,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diakses Desember 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://www.huasunsolar.com/",
+      "sumber_judul": "Situs resmi Huasun",
+      "sumber_penerbit": "Huasun Energy",
+      "tanggal_terbit": null,
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.huasunsolar.com/about-us",
+    "kantor_pusat": "https://www.huasunsolar.com/about-us",
+    "kapasitas": "https://www.huasunsolar.com/"
+   }
+  },
+  {
+   "id": "en_7bc9a7dec6",
+   "isi": {
+    "tahun_berdiri": 2014
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.missionsolar.com/our-brand/"
+   }
+  },
+  {
+   "id": "en_cbc72410fb",
+   "isi": {
+    "tahun_berdiri": 2005,
+    "kantor_pusat": {
+     "kota": "Guangzhou",
+     "negara_iso2": "CN"
+    },
+    "kapasitas": [
+     {
+      "kutipan": "Kapasitas produksi inverter 9 GW per tahun menurut situs perusahaan.",
+      "segmen": [
+       "inverter-string"
+      ],
+      "nilai": 9,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diakses Desember 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://www.saj-electric.com/about",
+      "sumber_judul": "About SAJ",
+      "sumber_penerbit": "SAJ Electric",
+      "tanggal_terbit": null,
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     },
+     {
+      "kutipan": "Kapasitas produksi sistem penyimpanan energi 7,2 GWh per tahun menurut situs perusahaan.",
+      "segmen": [
+       "bess"
+      ],
+      "nilai": 7.2,
+      "satuan": "GWh/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diakses Desember 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://www.saj-electric.com/about",
+      "sumber_judul": "About SAJ",
+      "sumber_penerbit": "SAJ Electric",
+      "tanggal_terbit": null,
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.saj-electric.com/about",
+    "kantor_pusat": "https://www.saj-electric.com/about",
+    "kapasitas": "https://www.saj-electric.com/about"
+   }
+  },
+  {
+   "id": "en_c116cdd8b2",
+   "isi": {
+    "tahun_berdiri": 2013
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.sofarsolar.com/AboutSOFAR.html"
+   }
+  },
+  {
+   "id": "en_a2e9a0f561",
+   "isi": {
+    "tahun_berdiri": 2009
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.talesun.com/about.html"
+   }
+  },
+  {
+   "id": "en_98de632a79",
+   "isi": {
+    "tahun_berdiri": 1996,
+    "kantor_pusat": {
+     "kota": "Singapura",
+     "negara_iso2": "SG"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Renewable_Energy_Corporation"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.recgroup.com/en/about-rec",
+    "kantor_pusat": "https://www.recgroup.com/en/about-rec",
+    "wikipedia": "https://en.wikipedia.org/wiki/Renewable_Energy_Corporation"
+   }
+  },
+  {
+   "id": "en_d260771935",
+   "isi": {
+    "tahun_berdiri": 2011,
+    "kapasitas": [
+     {
+      "kutipan": "Kapasitas produksi global 13 GW menurut situs perusahaan.",
+      "segmen": [
+       "modul"
+      ],
+      "nilai": 13,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diakses Desember 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://www.seraphim-energy.com/",
+      "sumber_judul": "Situs resmi Seraphim",
+      "sumber_penerbit": "Seraphim Solar",
+      "tanggal_terbit": null,
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.seraphim-energy.com/about-seraphim",
+    "kapasitas": "https://www.seraphim-energy.com/"
+   }
+  },
+  {
+   "id": "en_4724b6068e",
+   "isi": {
+    "tahun_berdiri": 2006
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.znshinesolar.com/aboutus.html"
+   }
+  },
+  {
+   "id": "en_f17dfba807",
+   "isi": {
+    "tahun_berdiri": 1989,
+    "kantor_pusat": {
+     "kota": "Mumbai",
+     "negara_iso2": "IN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.waaree.com/about-us/",
+    "kantor_pusat": "https://www.waaree.com/about-us/"
+   }
+  },
+  {
+   "id": "en_2f459b31a8",
+   "isi": {
+    "tahun_berdiri": 2010,
+    "kantor_pusat": {
+     "kota": "Suzhou",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.goodwe.com/company-profile",
+    "kantor_pusat": "https://en.goodwe.com/company-profile"
+   }
+  },
+  {
+   "id": "en_623de51d6c",
+   "isi": {
+    "tahun_berdiri": 2019
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.hithium.com/about/plants.html"
+   }
+  },
+  {
+   "id": "en_c7ea880cc6",
+   "isi": {
+    "tahun_berdiri": 2011,
+    "kantor_pusat": {
+     "kota": "Shenzhen",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.growatt.com/about",
+    "kantor_pusat": "https://en.growatt.com/about"
+   }
+  },
+  {
+   "id": "en_6352f2452e",
+   "isi": {
+    "tahun_berdiri": 2007,
+    "kantor_pusat": {
+     "kota": "Yokohama",
+     "negara_iso2": "JP"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Automotive_Energy_Supply_Corporation"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Automotive_Energy_Supply_Corporation",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Automotive_Energy_Supply_Corporation",
+    "wikipedia": "https://en.wikipedia.org/wiki/Automotive_Energy_Supply_Corporation"
+   }
+  },
+  {
+   "id": "en_edb412a2f5",
+   "isi": {
+    "tahun_berdiri": 1992,
+    "kantor_pusat": {
+     "kota": "Bengaluru",
+     "negara_iso2": "IN"
+    },
+    "wikipedia": "https://en.wikipedia.org/wiki/Emmvee_Group"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Emmvee_Group",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Emmvee_Group",
+    "wikipedia": "https://en.wikipedia.org/wiki/Emmvee_Group"
+   }
+  },
+  {
+   "id": "en_f0ad6b60d7",
+   "isi": {
+    "tahun_berdiri": 1989,
+    "wikipedia": "https://en.wikipedia.org/wiki/Tata_Power_Solar"
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Tata_Power_Solar",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tata_Power_Solar"
+   }
+  },
+  {
+   "id": "en_f25121cd4f",
+   "isi": {
+    "tahun_berdiri": 1996
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/GCL-Poly"
+   }
+  },
+  {
+   "id": "en_361cdc0751",
+   "isi": {
+    "tahun_berdiri": 2006
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Gotion"
+   }
+  },
+  {
+   "id": "en_b8a6b955e2",
+   "isi": {
+    "tahun_berdiri": 2004,
+    "kantor_pusat": {
+     "kota": "Renningen",
+     "negara_iso2": "DE"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.wikidata.org/wiki/Q131931899",
+    "kantor_pusat": "https://www.wikidata.org/wiki/Q131931899"
+   }
+  },
+  {
+   "id": "en_45e1e455cf",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Changzhou",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://en.calb-tech.com/AboutUs.html"
+   }
+  },
+  {
+   "id": "en_82d21f5a44",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Zamudio",
+     "negara_iso2": "ES"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.gamesaelectric.com/"
+   }
+  },
+  {
+   "id": "en_727f78b7f5",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Hangzhou",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.firstpvm.com/en/aboutUs?type=base"
+   }
+  },
+  {
+   "id": "en_a0077aa46d",
+   "isi": {
+    "pabrik_indonesia": [
+     {
+      "kutipan": "Baterai REPT Battero Indonesia diproduksi di pabrik di Indonesia Weda Bay Industrial Park, Halmahera Tengah, Maluku Utara.",
+      "sumber_url": "https://www.just-auto.com/newsletters/indonesia-exports-its-first-ev-batteries/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ],
+    "pabrik_asean": [
+     {
+      "kutipan": "Baterai REPT Battero Indonesia diproduksi di pabrik di Indonesia Weda Bay Industrial Park, Halmahera Tengah, Maluku Utara.",
+      "sumber_url": "https://www.just-auto.com/newsletters/indonesia-exports-its-first-ev-batteries/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ],
+    "kantor_indonesia": [
+     {
+      "pabrikan": "PT REPT Battero Indonesia",
+      "lokasi": "Halmahera Tengah",
+      "provinsi": "Maluku Utara",
+      "kategori": "baterai",
+      "sumber_url": "https://www.just-auto.com/newsletters/indonesia-exports-its-first-ev-batteries/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "pabrik_indonesia": "https://www.just-auto.com/newsletters/indonesia-exports-its-first-ev-batteries/",
+    "pabrik_asean": "https://www.just-auto.com/newsletters/indonesia-exports-its-first-ev-batteries/",
+    "kantor_indonesia": "https://www.just-auto.com/newsletters/indonesia-exports-its-first-ev-batteries/"
+   }
+  },
+  {
+   "id": "en_0c1bf31853",
+   "isi": {
+    "pabrik_indonesia": [
+     {
+      "kutipan": "Canadian Solar mengoperasikan fasilitas produksi antara lain di Indonesia.",
+      "sumber_url": "https://en.wikipedia.org/wiki/Canadian_Solar",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "pabrik_indonesia": "https://en.wikipedia.org/wiki/Canadian_Solar"
+   }
+  },
+  {
+   "id": "en_eb7ac55bdd",
+   "isi": {
+    "pabrik_asean": [
+     {
+      "kutipan": "CATL mengoperasikan pabrik baterai antara lain di Karawang, Indonesia.",
+      "sumber_url": "https://en.wikipedia.org/wiki/CATL",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "pabrik_asean": "https://en.wikipedia.org/wiki/CATL"
+   }
+  },
+  {
+   "id": "en_1025f6f5ce",
+   "isi": {
+    "pabrik_asean": [
+     {
+      "kutipan": "Samsung SDI mengoperasikan pabrik sel baterai antara lain di Malaysia.",
+      "sumber_url": "https://en.wikipedia.org/wiki/Samsung_SDI",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "pabrik_asean": "https://en.wikipedia.org/wiki/Samsung_SDI"
+   }
+  },
+  {
+   "id": "en_e1421af365",
+   "isi": {
+    "pabrik_asean": [
+     {
+      "kutipan": "PT HLI Green Power, usaha patungan Hyundai Motor Group dan LG Energy Solution, memproduksi sel baterai di Karawang dengan kapasitas 10 GWh per tahun; pabriknya diresmikan pada 3 Juli 2024.",
+      "sumber_url": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "pabrik_asean": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev"
+   }
+  },
+  {
+   "id": "en_eab75dcb58",
+   "isi": {
+    "pabrik_indonesia": [
+     {
+      "kutipan": "Schneider Indonesia memiliki lima pabrik, antara lain di Cikarang, Cibitung, dan Batam (keterangan 2017).",
+      "sumber_url": "https://www.thejakartapost.com/news/2017/03/02/schneider-integrates-three-factories-to-boost-production.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ],
+    "pabrik_asean": [
+     {
+      "kutipan": "Schneider Indonesia memiliki lima pabrik, antara lain di Cikarang, Cibitung, dan Batam (keterangan 2017).",
+      "sumber_url": "https://www.thejakartapost.com/news/2017/03/02/schneider-integrates-three-factories-to-boost-production.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "pabrik_indonesia": "https://www.thejakartapost.com/news/2017/03/02/schneider-integrates-three-factories-to-boost-production.html",
+    "pabrik_asean": "https://www.thejakartapost.com/news/2017/03/02/schneider-integrates-three-factories-to-boost-production.html"
+   }
+  },
+  {
+   "id": "en_9e0a280ba6",
+   "isi": {
+    "kapasitas": [
+     {
+      "kutipan": "Kapasitas produksi tracker dan struktur di seluruh dunia mencapai 12 GW menurut situs perusahaan.",
+      "segmen": [
+       "tracker-mounting"
+      ],
+      "nilai": 12,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diakses Desember 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://pvhardware.com/en/about-us/our-story/",
+      "sumber_judul": "Our story",
+      "sumber_penerbit": "PV Hardware",
+      "tanggal_terbit": null,
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://pvhardware.com/en/about-us/our-story/"
+   }
+  }
+ ]
+}

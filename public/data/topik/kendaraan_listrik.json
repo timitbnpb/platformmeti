@@ -2406,6 +2406,16 @@
      "id": "sk_greenbook"
     },
     {
+     "nama": "Strengthening Sumatra Power Distribution Results-Based Project",
+     "pem": "Asian Infrastructure Investment Bank",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://www.aiib.org/en/projects/details/2024/proposed/Indonesia-Strengthening-Sumatra-Power-Distribution-Results-Based-Project.html",
+     "id": "pd_aiib_strengthening-sumatra-power-distribution-results-based-project"
+    },
+    {
      "nama": "PLTS berbasis baterai di 10 lokasi terisolasi (investasi)",
      "jenis": {
       "id": "proyek",
@@ -2415,34 +2425,74 @@
      "id": "pd_media_kasiterisolasi"
     },
     {
-     "nama": "Energy Policy Consulting Projects(Establishment of Indonesia e-vehicle Master Plan Using Solar Power Utilization)",
-     "pem": "Office for Government Policy Coordination",
+     "nama": "Rural Electrification Project",
+     "pem": "World Bank (IBRD/IDA)",
      "jenis": {
       "id": "proyek",
       "en": "project"
      },
-     "u": "https://d-portal.org/ctrack.html#view=act&aid=KR-GOV-100-1450000_2021_038",
-     "id": "pi_KR_GOV_100_1450000_2021_038"
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P003918",
+     "id": "pd_wb_P003918"
     },
     {
-     "nama": "Installation of solar charged e-vehicle system in Indonesia",
-     "pem": "Office for Government Policy Coordination",
+     "nama": "Rural Electrification Project (02)",
+     "pem": "World Bank (IBRD/IDA)",
      "jenis": {
       "id": "proyek",
       "en": "project"
      },
-     "u": "https://d-portal.org/ctrack.html#view=act&aid=KR-GOV-100-1450000_2022_007",
-     "id": "pi_KR_GOV_100_1450000_2022_007"
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P003979",
+     "id": "pd_wb_P003979"
     },
     {
-     "nama": "Enhancing Readiness for the Transition to Electric Vehicles in Indonesia (ENTREV)",
-     "pem": "Global Environment Facility",
+     "nama": "Solar Home Systems  Project",
+     "pem": "World Bank (IBRD/IDA)",
      "jenis": {
       "id": "proyek",
       "en": "project"
      },
-     "u": "https://d-portal.org/ctrack.html#view=act&aid=XI-BRIDGE-6385676864-10641",
-     "id": "pi_XI_BRIDGE_6385676864_10641"
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P035544",
+     "id": "pd_wb_P035544"
+    },
+    {
+     "nama": "Renewable Energy Small Power (RESP) Project",
+     "pem": "World Bank (IBRD/IDA)",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P042882",
+     "id": "pd_wb_P042882"
+    },
+    {
+     "nama": "Indonesia Sustainable Least-cost Electrification-1 (ISLE-1) Program",
+     "pem": "World Bank (IBRD/IDA)",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P174350",
+     "id": "pd_wb_P174350"
+    },
+    {
+     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
+     "pem": "World Bank (IBRD/IDA)",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://projects.worldbank.org/en/projects-operations/project-detail/P501217",
+     "id": "pd_wb_P501217"
+    },
+    {
+     "nama": "1000 Islands Renewable Energy for Electrification Program (REEP), Phase 2",
+     "pem": "Federal Ministry for Economic Cooperation and Development (BMZ)",
+     "jenis": {
+      "id": "proyek",
+      "en": "project"
+     },
+     "u": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-201567676",
+     "id": "pi_DE_1_201567676"
     }
    ]
   },

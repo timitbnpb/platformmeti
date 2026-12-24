@@ -240,11 +240,6 @@
    "nama": "PT Trina Mas Agra Indonesia",
    "kandidat_baru": true,
    "situs": "https://tmai.co.id/",
-   "kontak_kantor": {
-    "surel": [
-     "commercial@tmai.co.id"
-    ]
-   },
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -283,7 +278,6 @@
    "tingkat_bukti": "media",
    "sumber_isian": {
     "situs": "https://tmai.co.id/",
-    "kontak_kantor": "https://tmai.co.id/contact",
     "produk_merek": "https://tmai.co.id/products"
    }
   },
@@ -912,11 +906,7 @@
    "nama": "PT Azet Surya Lestari",
    "kandidat_baru": true,
    "situs": "https://azetsurya.id/",
-   "kontak_kantor": {
-    "surel": [
-     "azet.info@azetsurya.id"
-    ]
-   },
+   "kontak_kantor": null,
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -951,8 +941,7 @@
    ],
    "tingkat_bukti": "media",
    "sumber_isian": {
-    "situs": "https://azetsurya.id/",
-    "kontak_kantor": "https://azetsurya.id/"
+    "situs": "https://azetsurya.id/"
    }
   },
   {
@@ -961,11 +950,7 @@
    "nama": "REPT Battero Indonesia",
    "kandidat_baru": true,
    "situs": "https://www.reptbattero.com/",
-   "kontak_kantor": {
-    "surel": [
-     "market@reptbattero.com"
-    ]
-   },
+   "kontak_kantor": null,
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -1002,8 +987,7 @@
    ],
    "tingkat_bukti": "media",
    "sumber_isian": {
-    "situs": "https://www.reptbattero.com/",
-    "kontak_kantor": "https://www.reptbattero.com/contact/"
+    "situs": "https://www.reptbattero.com/"
    }
   },
   {
@@ -1144,11 +1128,7 @@
    "nama": "PT Len Industri (Persero)",
    "kandidat_baru": true,
    "situs": "https://www.len.co.id/",
-   "kontak_kantor": {
-    "surel": [
-     "komunikasi.korporasi@len.co.id"
-    ]
-   },
+   "kontak_kantor": null,
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -1183,8 +1163,7 @@
    ],
    "tingkat_bukti": "media",
    "sumber_isian": {
-    "situs": "https://www.len.co.id/",
-    "kontak_kantor": "https://www.len.co.id/kontak/"
+    "situs": "https://www.len.co.id/"
    }
   },
   {
@@ -1417,11 +1396,7 @@
    "nama": "PT Xinyi Solar Indonesia / PT Xinyi Glass Indonesia",
    "kandidat_baru": true,
    "situs": "https://www.xinyiglass.com/",
-   "kontak_kantor": {
-    "surel": [
-     "idadmin@xinyiglass.com"
-    ]
-   },
+   "kontak_kantor": null,
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -1458,8 +1433,7 @@
    ],
    "tingkat_bukti": "media",
    "sumber_isian": {
-    "situs": "https://www.xinyiglass.com/",
-    "kontak_kantor": "https://www.xinyiglass.com/contactus/index.aspx"
+    "situs": "https://www.xinyiglass.com/"
    }
   },
   {
@@ -2229,11 +2203,7 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://pertaminanre.com/id",
-   "kontak_kantor": {
-    "surel": [
-     "pertaminanre@pertamina.com"
-    ]
-   },
+   "kontak_kantor": null,
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -2261,9 +2231,7 @@
    ],
    "tingkat_bukti": "situs-sendiri",
    "tanggal_periksa": "2026-11-07",
-   "sumber_isian": {
-    "kontak_kantor": "https://pertaminanre.com/id/hubungi-kami"
-   }
+   "sumber_isian": {}
   },
   {
    "id": "pt_p_11c6f0d460",
@@ -2437,11 +2405,7 @@
     "provinsi": null
    },
    "situs": "https://www.longi.com",
-   "kontak_kantor": {
-    "surel": [
-     "market@longi.com"
-    ]
-   },
+   "kontak_kantor": null,
    "produk_merek": [
     "modul surya Hi-MO",
     "elektroliser hidrogen"
@@ -2473,7 +2437,6 @@
    "tingkat_bukti": "situs-sendiri",
    "tanggal_periksa": "2026-11-07",
    "sumber_isian": {
-    "kontak_kantor": "https://www.longi.com/en/contact-us/",
     "produk_merek": "https://www.longi.com/en/"
    }
   },
@@ -2915,11 +2878,7 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://medcopower.co.id/",
-   "kontak_kantor": {
-    "surel": [
-     "corsec.mpi@medcoenergi.com"
-    ]
-   },
+   "kontak_kantor": null,
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -2962,9 +2921,7 @@
    ],
    "tingkat_bukti": "situs-sendiri",
    "tanggal_periksa": "2026-11-07",
-   "sumber_isian": {
-    "kontak_kantor": "https://medcopower.co.id/"
-   }
+   "sumber_isian": {}
   },
   {
    "id": "pt_p_2869285953",
@@ -5987,11 +5944,7 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://pertaminanre.com/id",
-   "kontak_kantor": {
-    "surel": [
-     "pertaminanre@pertamina.com"
-    ]
-   },
+   "kontak_kantor": null,
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -6024,8 +5977,7 @@
    "tanggal_periksa": "2026-11-07",
    "sumber_isian": {
     "situs": "https://pertaminanre.com/id",
-    "lokasi": "https://pertaminanre.com/id/hubungi-kami",
-    "kontak_kantor": "https://pertaminanre.com/id/hubungi-kami"
+    "lokasi": "https://pertaminanre.com/id/hubungi-kami"
    }
   },
   {
@@ -6763,11 +6715,7 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://www.baritorenewables.co.id",
-   "kontak_kantor": {
-    "surel": [
-     "corpsec@baritorenewables.co.id"
-    ]
-   },
+   "kontak_kantor": null,
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -6815,9 +6763,7 @@
    ],
    "tingkat_bukti": "situs-sendiri",
    "tanggal_periksa": "2026-11-07",
-   "sumber_isian": {
-    "kontak_kantor": "https://www.baritorenewables.co.id/"
-   }
+   "sumber_isian": {}
   },
   {
    "id": "pt_p_bf350e845a",

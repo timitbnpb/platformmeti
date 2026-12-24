@@ -11,6 +11,7 @@
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon, api, nanti, hantuHtml, galatTeks, rupiah } from "/inti/umum.js";
 import { exHtml, pilihHtml } from "/inti/komponen.js";
+import { namaOrganisasi } from "/inti/tautan_org.js";
 import { PROV } from "/inti/prov_singkat.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { REC_TEK, REG_KARBON, SATUAN_UNIT, PUTUSAN } from "/inti/minat_enum.js";
@@ -240,7 +241,7 @@ export async function pasangUnit(el) {
     catch (e) { el.innerHTML = e.kode === "fitur_belum_aktif" ? "" : `<p class="kr-pesan kr-pesan-bad" role="alert">${esc(galatTeks(e.kode))}</p>`; return; }
     const milik = saya.unit || [], klaim = saya.klaim || [];
     if ([...d.baris, ...milik].some((r) => r.organisasi_id) || klaim.length) { // nama organisasi hanya dimuat bila memang ada yang ditampilkan
-      const m = await fetch("/data/organisasi.json", { credentials: "same-origin" }).then((r) => r.json()).then((o) => new Map(o.baris.map((x) => [x.id, x.nama]))).catch(() => new Map());
+      const m = await namaOrganisasi().then((b) => new Map(b)).catch(() => new Map());
       namaOrg = (id) => m.get(id) || id;
     }
     const vol = (r) => `${angka(r.volume)} ${SATUAN_UNIT[r.jenis]}`;
