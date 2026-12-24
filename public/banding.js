@@ -122,10 +122,10 @@ function pilihHtml() {
 const sumberBd = (id) => (S.D.prov?.banding?.sumber || []).find((x) => x.id === id);
 const namaSumber = (s) => (adaKunci("bd2.sb." + s.id) ? t("bd2.sb." + s.id) : s.judul);
 const tautSumberHtml = (s) => (!s ? "" : /^https:\/\//.test(s.url || "") ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer" title="${esc(s.judul)}">${esc(namaSumber(s))}</a>` : `<span>${esc(namaSumber(s))}</span>`);
-const labelKetHtml = (mt, tahun) => (mt.est ? buktiHtml("est", { cara: t("bd2.est.cara") }) : mt.indikasi ? `<span class="jm-pil jm-pil-warn" title="${esc(t("bd2.indikasi.tip", { tahun }))}">${esc(t("bd2.indikasi"))}</span>` : "");
+const labelKetHtml = (mt, tahun) => (mt.hip ? buktiHtml("hipotesis", { cara: t("bd2.hip.rued") }) : mt.est ? buktiHtml("est", { cara: t("bd2.est.cara") }) : mt.indikasi ? `<span class="jm-pil jm-pil-warn" title="${esc(t("bd2.indikasi.tip", { tahun }))}">${esc(t("bd2.indikasi"))}</span>` : "");
 function ketHtml(mt, ent) {
   const k = ent.map((e) => e.ket?.[mt.k]).find((x) => x && (x.sumber_id || x.tahun));
-  if (!k) return "";
+  if (!k) return mt.hip ? `<span class="bd-ket">${labelKetHtml(mt)}</span>` : "";
   return `<span class="bd-ket">${tautSumberHtml(sumberBd(k.sumber_id))}${k.tahun ? `<span>${esc(t("bd2.data_tahun", { tahun: k.tahun }))}</span>` : ""}${labelKetHtml(mt, k.tahun)}</span>`;
 }
 function tabelHtml(ent) {

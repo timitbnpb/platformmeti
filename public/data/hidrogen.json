@@ -70,6 +70,24 @@
    "tanggal_periksa": "2026-11-08"
   },
   {
+   "id": "esdm175",
+   "judul": "Konsumsi hidrogen di RI capai 1,75 juta ton per tahun, pupuk pengguna tertinggi (Wakil Menteri ESDM, GHES, 10 Februari 2026)",
+   "penerbit": "IDXChannel",
+   "url": "https://www.idxchannel.com/economics/konsumsi-hidrogen-di-ri-capai-175-juta-ton-per-tahun-industri-pupuk-pengguna-tertinggi",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
+   "id": "rhanp",
+   "judul": "Paparan Kementerian ESDM (Ditjen EBTKE): peta jalan hidrogen dan amonia nasional (permintaan 11,7 juta ton pada 2060; tahap 2025-2034, 2035-2045, 2045-2060)",
+   "penerbit": "Kementerian ESDM, dimuat IESR",
+   "url": "https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf",
+   "tahun": 2025,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
    "id": "neom",
    "judul": "Construction completed on USD 8.5bn Neom hydrogen project (komisioning, operasi komersial 2027)",
    "penerbit": "MEED",
@@ -215,7 +233,7 @@
   },
   {
    "id": "petromindo-328",
-   "judul": "Govt targets hydrogen electrolyzer capacity to reach 328 MW in 2035 (4 Agustus 2022; hanya judul terbaca, isi berlangganan)",
+   "judul": "Govt targets hydrogen electrolyzer capacity to reach 328 MW in 2035 (4 Agustus 2022; belum diverifikasi)",
    "penerbit": "Petromindo",
    "url": "https://petromindo.com/news/article/govt-targets-hydrogen-electrolyzer-capacity-to-reach-328-mw-in-2035",
    "tahun": 2022,
@@ -477,19 +495,19 @@
   "proyek": "proyek.json"
  },
  "kunci": {
-  "permintaan_mt_2024": 4,
+  "permintaan_mt_2024": 1.75,
   "pln_ton_tahun": 203,
   "lcoh_usd_kg": [
    4.3,
    8.3
   ],
-  "target_2060_mt": 9.9,
+  "target_2060_mt": 11.7,
   "kpi_2026_ton": 200,
   "sumber_ids": {
-   "permintaan": "dpr",
+   "permintaan": "esdm175",
    "pln": "hrs",
    "lcoh": "dpr",
-   "target": "ibp",
+   "target": "rhanp",
    "kpi": "esdm-asta-cita"
   }
  },
@@ -883,7 +901,7 @@
    "mw": 328,
    "tahun": 2035,
    "catatan": {
-    "id": "Judul berita 2022; isi berlangganan sehingga angka lain tidak terbaca. Bukan angka RHAN 2025.",
+    "id": "Judul berita 2022 sehingga angka lain tidak terbaca. Bukan angka RHAN 2025.",
     "en": "Headline from 2022; body is paywalled so no other figure was read. Not an RHAN 2025 figure."
    },
    "sumber_id": "petromindo-328",
@@ -1238,22 +1256,23 @@
    "k": "pupuk",
    "ikon": "industri",
    "angka": {
-    "id": "4 juta ton per tahun",
-    "en": "4 Mt a year"
+    "id": "1,75 juta ton per tahun",
+    "en": "1.75 Mt a year"
    },
    "ket": {
-    "id": "Permintaan hidrogen Indonesia 2024 hampir seluruhnya hidrogen abu-abu untuk pupuk (amonia) dan kilang; di Asia Tenggara hampir separuh permintaan hidrogen adalah amonia.",
-    "en": "Indonesia's 2024 hydrogen demand is almost all grey hydrogen for fertiliser (ammonia) and refineries; in Southeast Asia nearly half of hydrogen demand is ammonia."
+    "id": "Konsumsi hidrogen Indonesia menurut Kementerian ESDM (Februari 2026), 88 persen untuk urea; hampir seluruhnya hidrogen abu-abu. IEA memperkirakan sekitar 1,4 juta ton (2024); angka 4 juta ton dalam ringkasan DPR sama dengan total Asia Tenggara menurut IEA.",
+    "en": "Indonesian hydrogen consumption per the Energy Ministry (February 2026), 88 percent for urea; almost all of it grey. The IEA puts it at about 1.4 Mt (2024); the 4 Mt in a DPR brief equals the IEA total for Southeast Asia."
    },
    "org": [
     "en_5455f1bbf9",
     "p_b1c52ad7b0"
    ],
    "sumber_ids": [
-    "dpr",
-    "ghr25sea"
+    "esdm175",
+    "ghr25sea",
+    "dpr"
    ],
-   "tingkat_bukti": "resmi"
+   "tingkat_bukti": "media"
   },
   {
    "k": "pltu",
@@ -1630,10 +1649,10 @@
    }
   ],
   "target_2060": {
-   "mt": 9.9,
-   "alternatif_mt": 11.7,
-   "sumber_id": "ibp",
-   "tingkat_bukti": "media"
+   "mt": 11.7,
+   "alternatif_mt": 9.9,
+   "sumber_id": "rhanp",
+   "tingkat_bukti": "resmi"
   },
   "insentif": [
    {
@@ -1875,8 +1894,8 @@
     "en": "METI directory (energi_baru)"
    },
    "ket": {
-    "id": "Pilot Ulubelu semula ditargetkan 2023, kini akhir 2026; GHP PLN sekitar 203 ton per tahun setara sekitar 0,005 persen permintaan 4 juta ton.",
-    "en": "The Ulubelu pilot was first targeted for 2023, now end-2026; PLN GHPs at about 203 t/year are about 0.005 percent of the 4 Mt demand."
+    "id": "Pilot Ulubelu semula ditargetkan 2023, kini akhir 2026; GHP PLN sekitar 203 ton per tahun setara sekitar 0,012 persen dari konsumsi 1,75 juta ton.",
+    "en": "The Ulubelu pilot was first targeted for 2023, now end-2026; PLN GHPs at about 203 t/year are about 0.012 percent of the 1.75 Mt consumption."
    },
    "sumber_id": "ulu",
    "tingkat_bukti": "media"
@@ -1931,8 +1950,8 @@
     "en": "ESDM and media"
    },
    "ket": {
-    "id": "Dua angka kebutuhan hidrogen 2060 beredar (9,9 dan 11,7 juta ton per tahun) dan belum dipastikan mana yang resmi.",
-    "en": "Two 2060 hydrogen demand figures circulate (9.9 and 11.7 Mt/year) and which one is official is unconfirmed."
+    "id": "Kebutuhan hidrogen 2060: 11,7 juta ton per tahun menurut paparan Kementerian ESDM; pemberitaan juga menyebut 9,9 juta ton.",
+    "en": "2060 hydrogen demand is 11.7 Mt a year per an Energy Ministry presentation; press reports also cite 9.9 Mt."
    },
    "sumber_id": "ibp",
    "tingkat_bukti": "media"

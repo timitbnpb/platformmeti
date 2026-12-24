@@ -55,6 +55,14 @@ export const RINGKASAN_ASEAN = {
   tingkat_bukti: 'media', tanggal: TANGGAL, sumber_id: 's-energytrend-sea', per: 'Q1 2024', satuan: 'GW',
   negara: [{ iso2: 'VN', modul: 54.8, sel: 36.45 }, { iso2: 'MY', modul: 15.6, sel: 16.5 }, { iso2: 'ID', modul: 8.5, sel: 6 }, { iso2: 'TH', modul: 7.25, sel: 7.65 }, { iso2: 'KH', modul: 6.4, sel: null }],
   indonesia_dalam_negeri: { produsen_modul: 34, kapasitas_mwp: 10944, sumber_id: 's-petromindo', tingkat_bukti: 'media', tanggal: TANGGAL, ket: 'paparan kementerian; berbeda dengan 8,5 GW Q1 2024 karena waktu dan cakupan' },
+  // angka kapasitas modul Indonesia disandingkan; yang pertama (resmi) dipakai di judul
+  pembanding_id: [
+    { kunci: 'djebtke', mwp: 24863, pabrikan: 40, tanggal: '2026-11-07', penerbit: 'DJEBTKE ESDM', url: null },
+    { kunci: 'paparan', mwp: 10944, pabrikan: 34, tanggal: '2026', penerbit: 'Petromindo', url: 'https://dev.petromindo.com/news/article/indonesia-s-solar-module-capacity-reaches-10-9-gw-per-year' },
+    { kunci: 'kemenko', mwp: 10994, pabrikan: 34, tanggal: '2026-10-01', penerbit: 'RRI', url: 'https://rri.co.id/en/business/2776462/indonesia-seeks-domestic-demand-as-us-solar-tariffs-reach-114-percent' },
+    { kunci: 'kemenperin', mwp: 4300, pabrikan: 33, tanggal: '2025-03-25', penerbit: 'Katadata', url: 'https://katadata.co.id/amp/ekonomi-hijau/energi-baru/67e2539a7055d/kemenperin-ri-punya-33-pabrik-panel-surya-tapi-masih-dalam-tahap-perakitan' },
+    { kunci: 'asean', mwp: 8500, pabrikan: null, tanggal: 'Q1 2024', penerbit: 'EnergyTrend', url: 'https://www.energytrend.com/print/46880' },
+  ],
 };
 export function bangun() {
   return { lapis: 'publik', dibangun_pada: TANGGAL, sumber: SUMBER, ringkasan_asean: RINGKASAN_ASEAN, baris: PABRIK, meta: { diperbarui: TANGGAL, jumlah: PABRIK.length, celah: CELAH } };

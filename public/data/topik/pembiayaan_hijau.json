@@ -76,13 +76,13 @@
     "id": "Komitmen JETP Indonesia (2026)",
     "en": "JETP Indonesia pledges (2026)"
    },
-   "nilai": 21.4,
+   "nilai": 21.8,
    "d": 1,
    "satuan": {
     "id": "miliar USD",
     "en": "USD billion"
    },
-   "sumber": "jp_rusak",
+   "sumber": "ekon",
    "est": false,
    "deret": null
   }
@@ -93,8 +93,8 @@
    "en": "Indonesian green sukuk reached USD 7.7 billion global and IDR 108.9 trillion domestic, but only 3.59 percent of 2025 allocations went to renewable energy."
   },
   {
-   "id": "Komitmen jauh lebih besar daripada uang tersalur: SDG Indonesia One baru merealisasikan sekitar 12 persen dan JETP USD 3,1 miliar dari USD 21,4 miliar disetujui.",
-   "en": "Commitments far exceed money disbursed: SDG Indonesia One has realised about 12 percent and JETP USD 3.1 billion of USD 21.4 billion is approved."
+   "id": "Komitmen jauh lebih besar daripada uang tersalur: SDG Indonesia One baru merealisasikan sekitar 12 persen dan JETP USD 3,1 miliar dari USD 21,8 miliar disetujui.",
+   "en": "Commitments far exceed money disbursed: SDG Indonesia One has realised about 12 percent and JETP USD 3.1 billion of USD 21.8 billion is approved."
   },
   {
    "id": "TKBI memberi bahasa klasifikasi (hijau, transisi, tidak memenuhi) tetapi dikritik masih memiliki celah greenwashing.",
@@ -106,6 +106,14 @@
   "en": "Indonesia's renewable electricity share of 18.1 percent (2024) is far below Vietnam's 45.4 percent (2025), so green financing needs remain large."
  },
  "sumber": {
+  "ekon": {
+   "judul": "Pencapaian Proyek JETP 2026 (komitmen USD 21,8 miliar, Feb 2026)",
+   "penerbit": "Kemenko Perekonomian",
+   "url": "https://www.ekon.go.id/publikasi/detail/6800/pencapaian-proyek-jetp-2026-perkuat-arah-transisi-energi-dan-ketahanan-energi-nasional",
+   "tanggal": "2026-12-25",
+   "tahun": 2026,
+   "bukti": "resmi"
+  },
   "ed": {
    "judul": "Ringkasan editorial METI (penjelasan umum dan definisi; bukan kutipan pasal)",
    "penerbit": "METI",
@@ -196,9 +204,9 @@
    "bukti": "media"
   },
   "sio": {
-   "judul": "Indonesia secures USD 3.29 billion via SDG Indonesia One (13 Jun 2025)",
-   "penerbit": "ANTARA",
-   "url": "https://en.antaranews.com/news/359153/homepage-v2.html",
+   "judul": "Indonesia Tarik Investasi Rp 305 Triliun dengan Skema ESG (SDG Indonesia One USD 3,29 miliar, 13 Jun 2025)",
+   "penerbit": "Katadata",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/684b68ba4df2e/indonesia-tarik-investasi-rp-305-triliun-dengan-skema-esg",
    "tanggal": "2026-11-08",
    "tahun": 2025,
    "bukti": "media"
@@ -229,8 +237,8 @@
   },
   "arkora": {
    "judul": "IIF beri penjaminan hingga Rp645 miliar untuk sukuk berwawasan lingkungan PT Arkora Hydro (25 Mei 2026)",
-   "penerbit": "ANTARA",
-   "url": "https://www.antaranews.com/berita/5581897",
+   "penerbit": "Kontan",
+   "url": "https://keuangan.kontan.co.id/news/iif-gandeng-arkora-hydro-dorong-pembiayaan-energi-terbarukan-lewat-sukuk-hijau",
    "tanggal": "2026-11-08",
    "tahun": 2026,
    "bukti": "media"
@@ -415,8 +423,8 @@
       "en": "What is SDG Indonesia One?"
      },
      "j": {
-      "id": "Platform pendanaan campuran sejak 2018, dikelola PT SMI di bawah Kemenkeu, dengan USD 3,29 miliar investasi terjamin dan 38 mitra (ANTARA, 13 Jun 2025).",
-      "en": "A blended funding platform since 2018 run by PT SMI under the Finance Ministry, with USD 3.29 billion secured and 38 partners (ANTARA, 13 Jun 2025)."
+      "id": "Platform pendanaan campuran sejak 2018, dikelola PT SMI di bawah Kemenkeu, dengan USD 3,29 miliar investasi terjamin dan 38 mitra (Katadata, 13 Jun 2025).",
+      "en": "A blended funding platform since 2018 run by PT SMI under the Finance Ministry, with USD 3.29 billion secured and 38 partners (Katadata, 13 Jun 2025)."
      },
      "bab": 3
     },
@@ -437,8 +445,8 @@
       "en": "How much is JETP money?"
      },
      "j": {
-      "id": "Komitmen USD 21,4 miliar, USD 3,1 miliar disetujui, dan hanya 2,6 persen hibah (The Conversation; IEEFA). Rincian ada di topik Transisi berkeadilan.",
-      "en": "Pledges of USD 21.4 billion, USD 3.1 billion approved and only 2.6 percent grants (The Conversation; IEEFA). Details are in the Just transition topic."
+      "id": "Komitmen USD 21,8 miliar, USD 3,1 miliar disetujui, dan hanya 2,6 persen hibah (Kemenko Perekonomian; IEEFA). Rincian ada di topik Transisi berkeadilan.",
+      "en": "Pledges of USD 21.8 billion, USD 3.1 billion approved and only 2.6 percent grants (Coordinating Economic Ministry; IEEFA). Details are in the Just transition topic."
      },
      "bab": 19
     },
@@ -942,8 +950,8 @@
    ],
    "contoh": [
     {
-     "id": "SDG Indonesia One: USD 396 juta / USD 3.290 juta = sekitar 12 persen terealisasi (EST; dua angka dari satu laporan ANTARA, 13 Jun 2025).",
-     "en": "SDG Indonesia One: USD 396 million / USD 3,290 million = about 12 percent realised (EST; two figures from one ANTARA report, 13 Jun 2025)."
+     "id": "SDG Indonesia One: USD 396 juta / USD 3.290 juta = sekitar 12 persen terealisasi (EST; dua angka dari satu laporan Katadata, 13 Jun 2025).",
+     "en": "SDG Indonesia One: USD 396 million / USD 3,290 million = about 12 percent realised (EST; two figures from one Katadata report, 13 Jun 2025)."
     },
     {
      "id": "India: tranche pertama obligasi hijau berdaulat diprediksi sekitar 6 bps di bawah patokan (CEEW); greenium tidak tetap antarlelang karena tranche kedua menyempit.",
@@ -1497,7 +1505,7 @@
       "id": "Pengelola SDG Indonesia One dan penyedia pembiayaan (contoh PLTP Ijen USD 144,9 juta)",
       "en": "Manager of SDG Indonesia One and financier (e.g. Ijen geothermal USD 144.9 million)"
      },
-     "rujuk": "ANTARA, 13 Jun 2025; Kyodo, 26 Jun 2025",
+     "rujuk": "Katadata, 13 Jun 2025; Kyodo, 26 Jun 2025",
      "id": null,
      "mw": null
     },
@@ -1507,7 +1515,7 @@
       "id": "Penjamin sukuk Arkora Hydro hingga Rp645 miliar",
       "en": "Guarantor of the Arkora Hydro sukuk up to IDR 645 billion"
      },
-     "rujuk": "ANTARA, 25 Mei 2026",
+     "rujuk": "Kontan, 25 Mei 2026",
      "id": null,
      "mw": null
     },
@@ -1672,7 +1680,7 @@
       "en": "Main offtaker and borrower for transmission"
      },
      "rujuk": "Direktori METI",
-     "mw": 9025.2
+     "mw": 8625.2
     },
     {
      "nama": "PT Pertamina Geothermal Energy Tbk",
@@ -1975,7 +1983,7 @@
      "tahun": "2023",
      "tautan": "Sumber",
      "url": "https://investasi.kontan.co.id/news/green-bond-pertamina-geothermal-pgeo-oversubscribed-825-kali",
-     "id": null
+     "id": "pd_ob_pge_green_2023"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2038,7 +2046,7 @@
      "tahun": "2022",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_pbsg001_2022"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2047,7 +2055,7 @@
      "tahun": "2023",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_pbsg001_2023"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2056,7 +2064,7 @@
      "tahun": "2024",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_pbsg001_2024"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2065,7 +2073,7 @@
      "tahun": "2019",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st006_2019"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2074,7 +2082,7 @@
      "tahun": "2020",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st007_2020"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2083,7 +2091,7 @@
      "tahun": "2021",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st008_2021"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2092,7 +2100,7 @@
      "tahun": "2022",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st009_2022"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2101,7 +2109,7 @@
      "tahun": "2023",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st010t4_2023"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2110,7 +2118,7 @@
      "tahun": "2023",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st011t4_2023"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2119,7 +2127,7 @@
      "tahun": "2024",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st012t4_2024"
     },
     {
      "penerbit": "Pemerintah Indonesia (Kemenkeu/DJPPR)",
@@ -2128,7 +2136,7 @@
      "tahun": "2024",
      "tautan": "Sumber",
      "url": "https://api-djppr.kemenkeu.go.id/web/api/v1/media/8C2C3353-9134-43B3-9307-D465DE7C2CB8",
-     "id": null
+     "id": "pd_ob_ri_st013t4_2024"
     },
     {
      "penerbit": "PT Sarana Multi Infrastruktur (Persero)",
@@ -2137,7 +2145,7 @@
      "tahun": "2018",
      "tautan": "Sumber",
      "url": "https://www.ptsmi.co.id/green-bonds",
-     "id": null
+     "id": "pd_ob_smi_green_2018_a"
     },
     {
      "penerbit": "PT Sarana Multi Infrastruktur (Persero)",
@@ -2146,7 +2154,7 @@
      "tahun": "2018",
      "tautan": "Sumber",
      "url": "https://www.ptsmi.co.id/green-bonds",
-     "id": null
+     "id": "pd_ob_smi_green_2018_b"
     },
     {
      "penerbit": "Star Energy Geothermal Salak Ltd dan Star Energy Geothermal Darajat II Ltd (Barito Pacific)",
@@ -2155,7 +2163,7 @@
      "tahun": "2020",
      "tautan": "Sumber",
      "url": "https://www.thinkgeoenergy.com/star-energy-geothermal-salak-darajat-successfully-raise-1-1bn-green-bond-funding/",
-     "id": null
+     "id": "pd_ob_star_salak_darajat_t1_2020"
     },
     {
      "penerbit": "Star Energy Geothermal Salak Ltd dan Star Energy Geothermal Darajat II Ltd (Barito Pacific)",
@@ -2164,7 +2172,7 @@
      "tahun": "2020",
      "tautan": "Sumber",
      "url": "https://www.thinkgeoenergy.com/star-energy-geothermal-salak-darajat-successfully-raise-1-1bn-green-bond-funding/",
-     "id": null
+     "id": "pd_ob_star_salak_darajat_t2_2020"
     }
    ],
    "catatan": {
@@ -2464,7 +2472,7 @@
       "id": "SDG Indonesia One diumumkan menghimpun USD 3,29 miliar",
       "en": "SDG Indonesia One announced to have secured USD 3.29 billion"
      },
-     "url": "https://en.antaranews.com/news/359153/homepage-v2.html"
+     "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/684b68ba4df2e/indonesia-tarik-investasi-rp-305-triliun-dengan-skema-esg"
     },
     {
      "tanggal": "2025-06-26",
@@ -2488,7 +2496,7 @@
       "id": "IIF menjamin sukuk berwawasan lingkungan Arkora Hydro hingga Rp645 miliar",
       "en": "IIF guarantees Arkora Hydro's sustainability sukuk up to IDR 645 billion"
      },
-     "url": "https://www.antaranews.com/berita/5581897"
+     "url": "https://keuangan.kontan.co.id/news/iif-gandeng-arkora-hydro-dorong-pembiayaan-energi-terbarukan-lewat-sukuk-hijau"
     },
     {
      "tanggal": "2026-07-02",
@@ -2890,8 +2898,8 @@
    ],
    "paragraf": [
     {
-     "id": "JETP (USD 21,4 miliar, mitra AS, Inggris, Jepang, dan Uni Eropa), ETM ADB, dan kerja sama PT SMI dengan Badan Pembangunan Prancis (AFD) yang diperpanjang pada 2025 (judul Katadata). Rincian JETP dan ETM ada di topik Transisi berkeadilan.",
-     "en": "JETP (USD 21.4 billion, partners the US, UK, Japan and the EU), ADB's ETM, and PT SMI's cooperation with the French development agency (AFD), renewed in 2025 (Katadata headline). JETP and ETM details are in the Just transition topic."
+     "id": "JETP (USD 21,8 miliar, mitra AS, Inggris, Jepang, dan Uni Eropa), ETM ADB, dan kerja sama PT SMI dengan Badan Pembangunan Prancis (AFD) yang diperpanjang pada 2025 (judul Katadata). Rincian JETP dan ETM ada di topik Transisi berkeadilan.",
+     "en": "JETP (USD 21.8 billion, partners the US, UK, Japan and the EU), ADB's ETM, and PT SMI's cooperation with the French development agency (AFD), renewed in 2025 (Katadata headline). JETP and ETM details are in the Just transition topic."
     }
    ]
   },
@@ -3129,7 +3137,7 @@
       "en": "Arkora Hydro sukuk: IIF guarantee"
      },
      "nilai": "hingga Rp645 miliar",
-     "sumber": "ANTARA, 25 Mei 2026"
+     "sumber": "Kontan, 25 Mei 2026"
     },
     {
      "pos": {
@@ -3166,23 +3174,23 @@
     },
     {
      "pos": {
+      "id": "Pendana tercatat: Investor pasar modal",
+      "en": "Recorded funder: Investor pasar modal"
+     },
+     "nilai": {
+      "id": "USD 8,59 miliar, 19 proyek",
+      "en": "USD 8.59 billion, 19 projects"
+     },
+     "sumber": "Tab Pendanaan METI"
+    },
+    {
+     "pos": {
       "id": "Pendana tercatat: Asian Development Bank",
       "en": "Recorded funder: Asian Development Bank"
      },
      "nilai": {
       "id": "USD 6,44 miliar, 37 proyek",
       "en": "USD 6.44 billion, 37 projects"
-     },
-     "sumber": "Tab Pendanaan METI"
-    },
-    {
-     "pos": {
-      "id": "Pendana tercatat: Investor pasar modal",
-      "en": "Recorded funder: Investor pasar modal"
-     },
-     "nilai": {
-      "id": "USD 3,2 miliar, 5 proyek",
-      "en": "USD 3.2 billion, 5 projects"
      },
      "sumber": "Tab Pendanaan METI"
     },
@@ -3223,8 +3231,8 @@
      "en": "Pledges versus money: only 2.6 percent of JETP pledges are grants and about 50 funding packages make spending hard to track (The Conversation). In Vietnam green bond issuance costs are much higher while interest rates do not differ much (search summary)."
     },
     {
-     "id": "Kontroversi 3, JETP: komitmen atau uang tersalur. Pemerintah dan mitra menekankan paket yang disetujui; IEEFA dan The Conversation menilai pencairan jauh di bawah komitmen USD 21,4 miliar. Angka resmi pencairan belum terbaca dari laman Sekretariat JETP (laporan 2025 tersedia di sana tetapi berkasnya tidak terbaca otomatis).",
-     "en": "Controversy 3, JETP: pledge or money disbursed. Government and partners stress approved packages; IEEFA and The Conversation judge disbursement far below the USD 21.4 billion pledge. The official disbursement figure could not be read from the JETP Secretariat site (the 2025 report is listed there but the file could not be read automatically)."
+     "id": "Kontroversi 3, JETP: komitmen atau uang tersalur. Pemerintah dan mitra menekankan paket yang disetujui; IEEFA dan The Conversation menilai pencairan jauh di bawah komitmen USD 21,8 miliar. Angka resmi pencairan belum terbaca dari laman Sekretariat JETP (laporan 2025 tersedia di sana tetapi berkasnya tidak terbaca otomatis).",
+     "en": "Controversy 3, JETP: pledge or money disbursed. Government and partners stress approved packages; IEEFA and The Conversation judge disbursement far below the USD 21.8 billion pledge. The official disbursement figure could not be read from the JETP Secretariat site (the 2025 report is listed there but the file could not be read automatically)."
     },
     {
      "id": "Kontroversi 4, pinjaman atau hibah. Pendukung pinjaman: cepat dan skala besar. Penolak: menambah utang proyek yang manfaatnya publik. Hipotesis METI: porsi hibah teknis untuk persiapan proyek menentukan jumlah proyek yang layak bank.",
@@ -3238,7 +3246,8 @@
    "sumber": [
     "jp_rusak",
     "vn_news",
-    "tkbi"
+    "tkbi",
+    "ekon"
    ],
    "kolom": [
     {
@@ -3488,8 +3497,8 @@
    ],
    "paragraf": [
     {
-     "id": "Sumber: halaman OJK, ANTARA, Katadata, Jakarta Post, Business Standard, CEEW, Viet Nam News, dan berkas repo (keuangan_hijau, obligasi_hijau, regulasi), dibaca 8 Nov 2026. Beberapa halaman menolak baca penuh (Bisnis, CEEW, IEEFA); angkanya dari ringkasan hasil pencarian dan diberi catatan.",
-     "en": "Sources: OJK pages, ANTARA, Katadata, the Jakarta Post, Business Standard, CEEW, Viet Nam News and repo files (keuangan_hijau, obligasi_hijau, regulation), read on 8 Nov 2026. Some pages refused full reads (Bisnis, CEEW, IEEFA); their figures come from search summaries and are noted."
+     "id": "Sumber: halaman OJK, Kontan, Katadata, Jakarta Post, Business Standard, CEEW, Viet Nam News, dan berkas repo (keuangan_hijau, obligasi_hijau, regulasi), dibaca 8 Nov 2026. Beberapa halaman menolak baca penuh (Bisnis, CEEW, IEEFA); angkanya dari ringkasan hasil pencarian dan diberi catatan.",
+     "en": "Sources: OJK pages, Kontan, Katadata, the Jakarta Post, Business Standard, CEEW, Viet Nam News and repo files (keuangan_hijau, obligasi_hijau, regulation), read on 8 Nov 2026. Some pages refused full reads (Bisnis, CEEW, IEEFA); their figures come from search summaries and are noted."
     },
     {
      "id": "Batas: tidak ada data pasar obligasi hijau korporasi lengkap, total TKBI v2 tidak dibaca, dan rincian alokasi sektor lain DJPPR tidak ditampilkan. EST berarti hitung sendiri; Hipotesis berarti sintesis METI.",
@@ -3509,8 +3518,8 @@
     "in_rbi"
    ],
    "catatan": {
-    "id": "Pembiayaan bukan proyek tunggal; kasus di sini adalah platform dan instrumen. Angka SDG Indonesia One dari satu laporan ANTARA (komitmen, belum seluruhnya terealisasi).",
-    "en": "Financing is not a single project; the cases here are platforms and instruments. SDG Indonesia One figures come from one ANTARA report (commitments, not yet fully realised)."
+    "id": "Pembiayaan bukan proyek tunggal; kasus di sini adalah platform dan instrumen. Angka SDG Indonesia One dari satu laporan Katadata (komitmen, belum seluruhnya terealisasi).",
+    "en": "Financing is not a single project; the cases here are platforms and instruments. SDG Indonesia One figures come from one Katadata report (commitments, not yet fully realised)."
    },
    "butir": [
     {
@@ -3553,8 +3562,8 @@
      ],
      "sebab": [
       {
-       "id": "Satu pengelola, satu platform, dan penerima beragam: sekitar 63,85 persen badan usaha dan 36,15 persen pemda (ANTARA).",
-       "en": "One manager, one platform and varied beneficiaries: about 63.85 percent business entities and 36.15 percent local governments (ANTARA)."
+       "id": "Satu pengelola, satu platform, dan penerima beragam: sekitar 63,85 persen badan usaha dan 36,15 persen pemda (belum bersumber).",
+       "en": "One manager, one platform and varied beneficiaries: about 63.85 percent business entities and 36.15 percent local governments (not yet sourced)."
       }
      ],
      "angka": [
@@ -3870,10 +3879,10 @@
         "id": "Komitmen",
         "en": "Pledged"
        },
-       "nilai": 21.4,
+       "nilai": 21.8,
        "d": 1,
        "satuan": "miliar USD",
-       "sumber": "jp_rusak",
+       "sumber": "ekon",
        "est": false
       },
       {

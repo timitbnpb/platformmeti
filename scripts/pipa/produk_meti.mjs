@@ -55,7 +55,7 @@ export function bangun() {
       id: 'masukan-ruu-ebet', jenis: 'masukan', tanggal: kons.posisi_meti.tanggal,
       judul: dua('Masukan METI untuk RUU EBET: 22 butir dalam 5 pilar', 'METI input on the EBET Bill: 22 points in 5 pillars'),
       ringkas: dua(kons.posisi_ringkas, '22 core points in 5 pillars were presented by METI at the audience/public hearing (RDPU) with Commission XII of the DPR RI.'),
-      butir: ps.length, pembuat: 'METI', sumber: { url: sumberMasukan.url, label: 'Antara' }, buka: '/regulasi#konsultasi',
+      butir: ps.length, pembuat: 'METI', sumber: { url: sumberMasukan.url, label: sumberMasukan.label || 'Sumber berita' }, buka: '/regulasi#konsultasi',
       terkait, halaman: halamanDari(terkait, ['beranda']),
     });
   }
@@ -102,6 +102,15 @@ export function bangun() {
         pembuat: 'METI', sumber: { url: '/pustaka?id=' + encodeURIComponent(p.id), label: 'Pustaka' }, terkait, halaman: halamanDari(terkait, ['beranda']),
       });
     }
+  }
+
+  // 6. Kegiatan METI yang terbit di situs METI (bukan siaran pers, bukan liputan media)
+  for (const s of [...siar.values()].filter((x) => x.jenis === 'liputan_kegiatan' && /^https:\/\/metiires\.or\.id\//.test(x.url_sumber) && x.tanggal >= '2026-10-01')) {
+    const terkait = urut([...(s.topik || []).filter((k) => /^(surya|bayu|hidro|panas-bumi|bioenergi|biomassa-sampah|penyimpanan|hidrogen|nuklir)$/.test(k)).map((k) => T('tek', k)), T('bidang', 'komunikasi')]);
+    tambah({
+      id: 'kegiatan-' + s.id.slice(0, 40), jenis: 'kegiatan', tanggal: s.tanggal, judul: dua(s.judul), ringkas: dua(potong(s.ringkasan)),
+      pembuat: 'METI', sumber: { url: s.url_sumber, label: 'metiires.or.id' }, buka: '/siaran-pers/' + s.id, terkait, halaman: halamanDari(terkait),
+    });
   }
 
   baris.sort((a, b) => b.tanggal.localeCompare(a.tanggal) || a.id.localeCompare(b.id));

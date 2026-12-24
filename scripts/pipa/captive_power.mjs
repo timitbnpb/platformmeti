@@ -30,8 +30,10 @@ export const ZONA = [
   { id: 'iwip', nama: 'IWIP Weda Bay', kawasan_id: 'ki_indonesiawedabay_dir', prov: 'Maluku Utara', kode: '82', lat: 0.48, lng: 128.0, r: 30 },
   { id: 'obi', nama: 'Pulau Obi', kawasan_id: 'ki_pulauobi_dir', prov: 'Maluku Utara', kode: '82', lat: -1.55, lng: 127.42, r: 25 },
   { id: 'sorowako', nama: 'Sorowako (Vale)', kawasan_id: null, prov: 'Sulawesi Selatan', kode: '73', lat: -2.55, lng: 121.36, r: 30 },
-  { id: 'kaltara', nama: 'Kaltara KIPI (Tanah Kuning)', kawasan_id: 'ki_delma_dir', prov: 'Kalimantan Utara', kode: '65', lat: 2.5, lng: 117.9, r: 60 },
-  { id: 'bintan', nama: 'Bintan, Batam, Galang (Kepri)', kawasan_id: 'ki_kabil_dir', prov: 'Kepulauan Riau', kode: '21', lat: 0.95, lng: 104.4, r: 60 },
+  { id: 'kaltara', nama: 'Kaltara KIPI (Tanah Kuning)', kawasan_id: null, prov: 'Kalimantan Utara', kode: '65', lat: 2.5, lng: 117.9, r: 60 },
+  // Zona Kepri tidak boleh ditempel ke satu kawasan: hanya Nanshan yang berada di KEK Galang Batang (gem.wiki/Nanshan_Industrial_Park_power_station).
+  { id: 'galang', nama: 'KEK Galang Batang (Bintan)', kawasan_id: 'kek_galang-batang', prov: 'Kepulauan Riau', kode: '21', lat: 0.912, lng: 104.655, r: 10 },
+  { id: 'bintan', nama: 'Bintan, Batam, Rempang (Kepri)', kawasan_id: null, prov: 'Kepulauan Riau', kode: '21', lat: 0.95, lng: 104.4, r: 60 },
 ];
 const INDUSTRI = [['nickel', 'nikel'], ['aluminum', 'aluminium'], ['iron & steel', 'baja'], ['cement', 'semen'], ['pulp', 'pulp-kertas'], ['chemicals', 'kimia'], ['textiles', 'tekstil'], ['industrial park', 'kawasan-industri'], ['other metals', 'logam-lain']];
 const jenisIndustri = (c) => [...new Set(INDUSTRI.filter(([k]) => String(c).includes(k)).map(([, v]) => v))];

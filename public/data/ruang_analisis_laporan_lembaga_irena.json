@@ -1,0 +1,471 @@
+{
+ "baris": [
+  {
+   "id": "lp-irn-lcoe-id-2019",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Rentang biaya listrik terbarukan dan fosil Indonesia, 2019",
+    "en": "Indonesia power cost ranges, renewables and fossil, 2019",
+    "zh": "2019年印尼可再生与化石发电成本区间"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang biaya listriknya sudah bersaing dengan PLTU batu bara di Indonesia pada 2019?",
+    "en": "Which technologies already competed with coal power on cost in Indonesia in 2019?",
+    "zh": "2019年印尼哪些技术的发电成本已能与煤电竞争？"
+   },
+   "inti": {
+    "id": "batas bawah panas bumi besar, terendah di antara semua pilihan",
+    "en": "lower bound for large geothermal, the lowest of all options",
+    "zh": "大型地热成本下限，为所有选项中最低"
+   },
+   "satuan": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh",
+    "zh": "美分/千瓦时"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Socio-economic Footprint of the Energy Transition: Indonesia, IRENA, terbit 2023. Jenis angka: data biaya listrik rata-rata (LCOE) 2019 yang dikutip dari IESR dan Agora (2019), bukan hitungan IRENA sendiri. Angka ini sudah lama dan biaya teknologi bisa sudah berubah, jadi jangan dibaca sebagai biaya sekarang atau dicampur dengan hitungan biaya platform.",
+    "en": "Source: Socio-economic Footprint of the Energy Transition: Indonesia, IRENA, 2023. Levelised cost of electricity (LCOE) data for 2019 quoted from IESR and Agora (2019), not IRENA's own estimate. It is dated and technology costs may have changed, so do not read it as today's cost or mix it with the platform's own cost estimates.",
+    "zh": "来源：IRENA《能源转型的社会经济足迹：印度尼西亚》，2023年出版。数据类型：引自IESR与Agora（2019）的2019年平准化度电成本，并非IRENA自行测算。数据较旧，此后各技术成本可能已变化，不应视为当前成本，也不宜与平台自身的成本估算混用。"
+   },
+   "laporan": "irena-1-soc-idn2023",
+   "hlm": 23,
+   "tautan": [
+    "/teknologi",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-irn-pekerjaan-asean",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Pekerjaan energi terbarukan ASEAN per teknologi, 2021 ke 2050",
+    "en": "ASEAN renewable energy jobs by technology, 2021 to 2050",
+    "zh": "2021至2050年东盟各类可再生能源就业"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang paling banyak menambah pekerjaan di ASEAN sampai 2050 pada skenario 1,5 derajat?",
+    "en": "Which technologies add the most ASEAN jobs by 2050 in the 1.5°C scenario?",
+    "zh": "在1.5°C情景下，到2050年哪些技术为东盟新增就业最多？"
+   },
+   "inti": {
+    "id": "seluruh pekerjaan energi terbarukan ASEAN pada 2050, proyeksi",
+    "en": "all ASEAN renewable energy jobs in 2050, projected",
+    "zh": "2050年东盟可再生能源就业总数（预测）"
+   },
+   "satuan": {
+    "id": "juta pekerjaan",
+    "en": "million jobs",
+    "zh": "百万个岗位"
+   },
+   "satuanNilai": {
+    "id": "ribu pekerjaan",
+    "en": "thousand jobs",
+    "zh": "千个岗位"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Socio-economic Footprint of the Energy Transition: Southeast Asia (edisi kedua), IRENA, terbit 2025. Jenis angka: 2021 adalah data, 2050 proyeksi skenario 1,5 derajat. Angka batang dibulatkan dari teks laporan: surya 2021 kurang dari 100 ribu dan 2050 lebih dari 1,9 juta; bayu 2021 sedikit di bawah 50 ribu dan 2050 lebih dari 220 ribu; bioenergi 2021 lebih dari 812 ribu dan 2050 lebih dari 2,1 juta. Angka air (203 ribu ke 253 ribu) dan bayu ada di halaman 27. Panas bumi dan teknologi lain tidak ditampilkan. Angka besar memakai total semua teknologi, 4,6 juta.",
+    "en": "Source: Socio-economic Footprint of the Energy Transition: Southeast Asia (2nd edition), IRENA, 2025. 2021 is data, 2050 is a 1.5°C scenario projection. Values are rounded from the report text: solar was under 100,000 in 2021 and over 1.9 million in 2050; wind just under 50,000 and over 220,000; bioenergy over 812,000 and over 2.1 million. Hydro (203,000 to 253,000) and wind figures are on page 27. Geothermal and other technologies are not shown. The headline is the all-technology total of 4.6 million.",
+    "zh": "来源：IRENA《能源转型的社会经济足迹：东南亚》（第二版），2025年出版。2021年为实际数据，2050年为1.5°C情景预测。数值按报告正文取整：光伏2021年不足10万、2050年超过190万；风电略低于5万、超过22万；生物能超过81.2万、超过210万。水电（20.3万到25.3万）和风电数据见第27页。地热及其他技术未列出。主数字为全部技术合计460万。"
+   },
+   "laporan": "irena-1-sef-sea2025",
+   "hlm": 26,
+   "tautan": [
+    "/kerja",
+    "/teknologi"
+   ]
+  },
+  {
+   "id": "lp-irn-sumber-dana",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Asal dana terbarukan Indonesia dan negara G20 berkembang, 2022/2023",
+    "en": "Who funds renewables in Indonesia and G20 emerging peers",
+    "zh": "印尼与G20新兴经济体可再生能源资金来源"
+   },
+   "tanya": {
+    "id": "Seberapa besar peran dana publik dan swasta dalam investasi terbarukan Indonesia dibanding negara G20 berkembang pada 2022/2023?",
+    "en": "How much do public and private money fund Indonesia's renewables compared with G20 peers in 2022/2023?",
+    "zh": "2022/2023年公共与私营资金在印尼可再生能源投资中的作用与G20同类国家相比如何？"
+   },
+   "inti": {
+    "id": "porsi dana publik, dalam dan luar negeri, pada investasi terbarukan Indonesia",
+    "en": "public share, domestic and international, of Indonesia's renewable investment",
+    "zh": "印尼可再生能源投资中国内外公共资金占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Global Landscape of Energy Transition Finance 2025, IRENA, terbit 2025, berdasarkan data Climate Policy Initiative (2025). Jenis angka: data investasi yang terlacak, rata-rata tahunan 2022 dan 2023. Total investasi Indonesia yang terlacak USD 1,3 miliar per tahun. Kelompok pembanding: G20 negara berkembang tanpa Tiongkok. Investasi swasta yang tidak terlacak bisa membuat porsinya tampak lebih kecil.",
+    "en": "Source: Global Landscape of Energy Transition Finance 2025, IRENA, 2025, based on Climate Policy Initiative (2025). Tracked investment, annual average of 2022 and 2023. Tracked renewable investment in Indonesia is USD 1.3 billion a year. Peer group: G20 emerging economies excluding China. Untracked private investment could make its share look smaller.",
+    "zh": "来源：IRENA《2025年全球能源转型融资格局》，2025年出版，基于气候政策倡议组织（2025）数据。数据类型：可追踪投资，2022与2023年年均值。印尼可追踪投资为每年13亿美元。比较组：不含中国的G20新兴经济体。未追踪到的私营投资可能使其占比偏低。"
+   },
+   "laporan": "irena-1-fin2025",
+   "hlm": 66,
+   "tautan": [
+    "/investasi",
+    "/transaksi"
+   ]
+  },
+  {
+   "id": "lp-irn-panasbumi-negara",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "gelembung",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Biaya pasang dan biaya listrik panas bumi lima negara, 2024",
+    "en": "Geothermal build and power costs in five countries, 2024",
+    "zh": "2024年五国地热装机成本与度电成本"
+   },
+   "tanya": {
+    "id": "Seberapa mahal proyek panas bumi Indonesia yang selesai pada 2024 dibanding negara lain?",
+    "en": "How costly were Indonesia's 2024 geothermal projects compared with other countries?",
+    "zh": "与其他国家相比，印尼2024年投产的地热项目成本有多高？"
+   },
+   "inti": {
+    "id": "biaya listrik panas bumi Indonesia, tertinggi di antara lima negara",
+    "en": "Indonesia's geothermal cost of power, the highest of the five",
+    "zh": "印尼地热度电成本，五国中最高"
+   },
+   "satuan": {
+    "id": "USD/kWh",
+    "en": "USD/kWh",
+    "zh": "美元/千瓦时"
+   },
+   "desimal": 3,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Renewable Power Generation Costs in 2024, IRENA, terbit 2025. Jenis angka: data rata-rata tertimbang proyek yang mulai beroperasi 2024 di basis data biaya IRENA; ukuran gelembung adalah faktor kapasitas. Jumlah proyek panas bumi tiap tahun sedikit, jadi angka satu negara mudah berubah. Biaya pasang Indonesia naik dari USD 4.551/kW pada 2023.",
+    "en": "Source: Renewable Power Generation Costs in 2024, IRENA, 2025. Weighted averages for projects commissioned in 2024 in IRENA's cost database; bubble size is capacity factor. Few geothermal projects are built each year, so a single country's figure can swing widely. Indonesia's installed cost rose from USD 4,551/kW in 2023.",
+    "zh": "来源：IRENA《2024年可再生能源发电成本》，2025年出版。数据类型：IRENA成本数据库中2024年投产项目的加权平均值；气泡大小为容量因子。每年地热项目很少，单一国家数值波动较大。印尼装机成本高于2023年的4551美元/千瓦。"
+   },
+   "laporan": "irena-1-rpgc2024",
+   "hlm": 52,
+   "tautan": [
+    "/panas-bumi",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-irn-surya-lepas-jaringan",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "PLTS di luar jaringan Indonesia, 2015 sampai 2024",
+    "en": "Off-grid solar in Indonesia, 2015 to 2024",
+    "zh": "2015至2024年印尼离网光伏"
+   },
+   "tanya": {
+    "id": "Seberapa cepat surya di luar jaringan bertambah di Indonesia selama 2015 sampai 2024, dan dari jenis apa?",
+    "en": "How fast did off-grid solar grow in Indonesia from 2015 to 2024, and in which forms?",
+    "zh": "2015至2024年印尼离网光伏增长多快，主要是哪些类型？"
+   },
+   "inti": {
+    "id": "seluruh surya di luar jaringan pada 2024",
+    "en": "all off-grid solar in 2024",
+    "zh": "2024年离网光伏合计"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Off-grid Renewable Energy Statistics 2025, IRENA, terbit 2025. Jenis angka: statistik kapasitas 2015 sampai 2024, sebagian perkiraan IRENA. Diambil dari empat tabel (halaman 10, 18, 20, 27); angka besar adalah jumlah keempatnya yang kami hitung. Lonjakan mini-grid pada 2023 dan 2024 tidak dijelaskan di tabel, jadi bisa memuat perubahan cakupan pencatatan. Kapasitas ini tidak boleh dijumlahkan dengan kapasitas surya nasional versi ESDM karena cakupannya bisa tumpang tindih.",
+    "en": "Source: Off-grid Renewable Energy Statistics 2025, IRENA, 2025. Capacity statistics for 2015-2024, partly IRENA estimates. Taken from four tables (pages 10, 18, 20, 27); the headline is our sum of the four. The table does not explain the mini-grid jump in 2023 and 2024, which may include a change in reporting coverage. Do not add this to the ministry's national solar capacity, as coverage may overlap.",
+    "zh": "来源：IRENA《2025年离网可再生能源统计》，2025年出版。数据类型：2015至2024年装机统计，部分为IRENA估算。取自四张表（第10、18、20、27页），主数字为本平台对四项的加总。表中未解释2023和2024年微电网激增，可能包含统计范围变化。该装机可能与能矿部全国光伏装机重叠，不可相加。"
+   },
+   "laporan": "irena-1-offgrid2025",
+   "hlm": 18,
+   "tautan": [
+    "/surya",
+    "/akses-energi"
+   ]
+  },
+  {
+   "id": "lp-irn-potensi-asean",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Potensi listrik terbarukan sepuluh negara ASEAN, terbitan 2022",
+    "en": "Renewable power potential of ten ASEAN states, 2022 report",
+    "zh": "东盟十国可再生发电潜力（2022年报告）"
+   },
+   "tanya": {
+    "id": "Di mana Indonesia unggul dan tertinggal dalam potensi listrik terbarukan ASEAN menurut laporan 2022?",
+    "en": "Where does Indonesia lead or trail in ASEAN renewable potential, per the 2022 report?",
+    "zh": "据2022年报告，印尼在东盟可再生能源潜力中哪些领先、哪些落后？"
+   },
+   "inti": {
+    "id": "potensi surya Indonesia, di bawah Myanmar dan Thailand",
+    "en": "Indonesia's solar potential, behind Myanmar and Thailand",
+    "zh": "印尼光伏潜力，低于缅甸和泰国"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Renewable Energy Outlook for ASEAN (edisi kedua), IRENA dan ASEAN Centre for Energy, terbit 2022, Tabel 11. Jenis angka: perkiraan potensi teknis yang dipakai dalam pemodelan, bukan kapasitas terpasang. Tanda belum ada data berarti tabel laporan tidak mencantumkan angka. Potensi resmi Indonesia di dokumen nasional memakai cara hitung lain, jadi tidak disandingkan. Biomassa ada di tabel aslinya dan tidak ditampilkan di sini.",
+    "en": "Source: Renewable Energy Outlook for ASEAN (2nd edition), IRENA and the ASEAN Centre for Energy, 2022, Table 11. Technical potential estimates used in modelling, not installed capacity. Missing entries are blank in the report. Indonesia's official national potential uses a different method, so the two are not set side by side. Biomass appears in the original table and is not shown here.",
+    "zh": "来源：IRENA与东盟能源中心《东盟可再生能源展望》（第二版），2022年出版，表11。数据类型：建模所用技术潜力估计，并非装机容量。无数据表示报告未列出。印尼官方潜力采用不同方法，故不并列比较。原表含生物质，此处未列。"
+   },
+   "laporan": "irena-1-reo-asean",
+   "hlm": 59,
+   "tautan": [
+    "/wilayah",
+    "/teknologi"
+   ]
+  },
+  {
+   "id": "lp-irn-investasi-asean-2030",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Kebutuhan investasi transisi energi ASEAN, 2018 sampai 2030",
+    "en": "ASEAN energy transition investment needs, 2018 to 2030",
+    "zh": "2018至2030年东盟能源转型投资需求"
+   },
+   "tanya": {
+    "id": "Ke pos mana investasi transisi energi ASEAN harus mengalir sampai 2030 pada skenario 1,5 derajat?",
+    "en": "Where must ASEAN transition investment go by 2030 in the 1.5°C scenario?",
+    "zh": "在1.5°C情景下，到2030年东盟转型投资应投向哪里？"
+   },
+   "inti": {
+    "id": "untuk PLTS, pos pembangkit terbesar, proyeksi 2018 sampai 2030",
+    "en": "for solar PV, the largest generation item, 2018-2030 projection",
+    "zh": "光伏投资，发电类最大项（2018至2030年预测）"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Renewable Energy Outlook for ASEAN (edisi kedua), IRENA dan ASEAN Centre for Energy, terbit 2022, Tabel 17. Jenis angka: proyeksi skenario 1,5 derajat untuk kurun 2018 sampai 2030, dibuat sebelum 2022 sehingga sebagian tahunnya sudah lewat tanpa dibandingkan dengan realisasi. Penjualan mobil listrik adalah belanja kendaraan, bukan infrastruktur. Daftar ini tidak memuat efisiensi energi dan fosil.",
+    "en": "Source: Renewable Energy Outlook for ASEAN (2nd edition), IRENA and the ASEAN Centre for Energy, 2022, Table 17. 1.5°C scenario projection for 2018-2030, prepared before 2022, so some years have passed without being compared with actuals. Electric car sales are vehicle spending, not infrastructure. Energy efficiency and fossil items are not in this list.",
+    "zh": "来源：IRENA与东盟能源中心《东盟可再生能源展望》（第二版），2022年出版，表17。数据类型：2018至2030年1.5°C情景预测，编制于2022年之前，部分年份已过但未与实际对照。电动汽车销售为购车支出而非基础设施。本表不含能效与化石能源项目。"
+   },
+   "laporan": "irena-1-reo-asean",
+   "hlm": 112,
+   "tautan": [
+    "/investasi",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-irn-bahan-biomassa",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Biomassa Indonesia yang bisa dikumpulkan, 2025 sampai 2050",
+    "en": "Collectible biomass feedstock in Indonesia, 2025-2050",
+    "zh": "2025至2050年印尼可收集生物质原料"
+   },
+   "tanya": {
+    "id": "Residu apa yang bisa dikumpulkan untuk bioenergi di Indonesia pada 2025, 2030, dan 2050?",
+    "en": "Which residues could be collected for bioenergy in Indonesia in 2025, 2030 and 2050?",
+    "zh": "2025、2030和2050年印尼可收集哪些残余物用于生物能源？"
+   },
+   "inti": {
+    "id": "bahan yang bisa dikumpulkan pada 2050, proyeksi",
+    "en": "collectible feedstock in 2050, projected",
+    "zh": "2050年可收集原料量（预测）"
+   },
+   "satuan": {
+    "id": "juta ton",
+    "en": "million tonnes",
+    "zh": "百万吨"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Scaling up Biomass for the Energy Transition: Untapped Opportunities in Southeast Asia, IRENA, terbit 2022, Tabel 10. Jenis angka: proyeksi jumlah yang bisa dikumpulkan, jauh di bawah jumlah yang tersedia (2025: 31,1 dari 334,6 juta ton). Kenaikannya bergantung pada perbaikan logistik, penimbunan, dan prasarana. Hanya bahan terpilih, bukan seluruh biomassa.",
+    "en": "Source: Scaling up Biomass for the Energy Transition: Untapped Opportunities in Southeast Asia, IRENA, 2022, Table 10. Projected collectible quantity, far below what is available (2025: 31.1 of 334.6 million tonnes). Growth depends on better logistics, stockpiling and infrastructure. Selected feedstocks only, not all biomass.",
+    "zh": "来源：IRENA《扩大生物质利用促进能源转型：东南亚尚未开发的机遇》，2022年出版，表10。数据类型：可收集量预测，远低于可获得量（2025年为3.346亿吨中的3110万吨）。增长取决于物流、储存和基础设施改善。仅含选定原料，并非全部生物质。"
+   },
+   "laporan": "irena-1-biomass-sea2022",
+   "hlm": 44,
+   "tautan": [
+    "/bioenergi",
+    "/sampah-energi"
+   ]
+  },
+  {
+   "id": "lp-irn-lelang-asean",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Kapasitas terbarukan yang dilelang di ASEAN sampai Juli 2022",
+    "en": "Renewable capacity auctioned in ASEAN up to July 2022",
+    "zh": "截至2022年7月东盟可再生能源招标容量"
+   },
+   "tanya": {
+    "id": "Seberapa banyak Indonesia melelang kapasitas terbarukan dibanding tetangganya sampai Juli 2022?",
+    "en": "How much renewable capacity had Indonesia auctioned versus neighbours by July 2022?",
+    "zh": "截至2022年7月，印尼的招标容量与邻国相比如何？"
+   },
+   "inti": {
+    "id": "kapasitas yang dilelang Indonesia, di bawah tiga negara lain",
+    "en": "auctioned by Indonesia, behind three neighbours",
+    "zh": "印尼招标容量，低于三个邻国"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Renewable Energy Auctions: Southeast Asia, IRENA, terbit 2022. Jenis angka: data volume yang dilelang (semua teknologi) sampai Juli 2022, bukan kapasitas yang kemudian dibangun. Sebagian lelang Indonesia ditunda, dibatalkan, atau tidak diminati. Negara ASEAN yang tidak ada di daftar, misalnya Vietnam, tidak muncul di grafik sumber. Keadaan sesudah Juli 2022 tidak tercakup.",
+    "en": "Source: Renewable Energy Auctions: Southeast Asia, IRENA, 2022. Volumes auctioned (all technologies) up to July 2022, not capacity later built. Some Indonesian auctions were postponed, cancelled or drew no interest. ASEAN states not listed, such as Viet Nam, do not appear in the source chart. Nothing after July 2022 is covered.",
+    "zh": "来源：IRENA《可再生能源招标：东南亚》，2022年出版。数据类型：截至2022年7月的招标容量（全部技术），并非最终建成容量。印尼部分招标被推迟、取消或无人参与。未列出的东盟国家（如越南）在原图中没有数据。未涵盖2022年7月之后。"
+   },
+   "laporan": "irena-2-auctions-sea",
+   "hlm": 16,
+   "tautan": [
+    "/lelang",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "lp-irn-lelang-panasbumi",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Nasib lelang panas bumi Indonesia yang tercatat, 2015 sampai 2019",
+    "en": "Outcomes of Indonesia's geothermal auctions, 2015-2019",
+    "zh": "2015至2019年印尼地热招标结果"
+   },
+   "tanya": {
+    "id": "Wilayah panas bumi mana yang mendapat pemenang pada lelang 2015 sampai 2019, dan mana yang tidak?",
+    "en": "Which geothermal areas found a winner in the 2015-2019 auctions, and which did not?",
+    "zh": "2015至2019年招标中，哪些地热区块有中标者，哪些没有？"
+   },
+   "inti": {
+    "id": "dari 15 lelang di tabel yang menghasilkan pemenang",
+    "en": "of the 15 auctions listed produced a winner",
+    "zh": "所列15次招标中产生中标者的次数"
+   },
+   "satuan": {
+    "id": "lelang",
+    "en": "auctions",
+    "zh": "次"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Renewable Energy Auctions: Southeast Asia, IRENA, terbit 2022, Tabel 8, bersumber dari Kementerian ESDM (2020). Jenis angka: data lelang. Keadaan per 2020; wilayah yang tertunda bisa sudah dilanjutkan sesudahnya. Cadangan adalah perkiraan. Tahun di nama baris adalah tahun lelang; angka I dan II penanda dari kami untuk dua baris Danau Ranau.",
+    "en": "Source: Renewable Energy Auctions: Southeast Asia, IRENA, 2022, Table 8, from Indonesia's energy ministry (MEMR, 2020). Auction records as of 2020; postponed areas may have moved since. Reserves are estimates. The year in each row name is the auction year; I and II are our markers for the two Danau Ranau rows.",
+    "zh": "来源：IRENA《可再生能源招标：东南亚》，2022年出版，表8，引自印尼能矿部（2020）。数据类型：招标记录，截至2020年；推迟的区块此后可能已有进展。储量为估计值。行名中的年份为招标年份；I、II为本平台区分两行Danau Ranau的标记。"
+   },
+   "laporan": "irena-2-auctions-sea",
+   "hlm": 45,
+   "tautan": [
+    "/panas-bumi",
+    "/lelang"
+   ]
+  },
+  {
+   "id": "lp-irn-pekerjaan-bbn",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_irena.json"
+   ],
+   "judul": {
+    "id": "Pekerja bahan bakar nabati cair di delapan negara, 2024",
+    "en": "Liquid biofuel jobs in eight countries, 2024",
+    "zh": "2024年八国液体生物燃料就业"
+   },
+   "tanya": {
+    "id": "Seberapa besar lapangan kerja bahan bakar nabati Indonesia dibanding negara lain pada 2024?",
+    "en": "How large is Indonesia's biofuel workforce compared with others in 2024?",
+    "zh": "2024年印尼生物燃料就业规模与其他国家相比如何？"
+   },
+   "inti": {
+    "id": "pekerja di Indonesia, hampir menyamai Brasil",
+    "en": "jobs in Indonesia, nearly level with Brazil",
+    "zh": "印尼就业人数，几乎与巴西持平"
+   },
+   "satuan": {
+    "id": "ribu pekerja",
+    "en": "thousand jobs",
+    "zh": "千个岗位"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Renewable Energy and Jobs: Annual Review 2025, IRENA dan ILO, terbit 2026. Jenis angka: perkiraan pekerjaan langsung dan tidak langsung 2024 dari berbagai sumber nasional dan kajian; India perkiraan kasar. Angka Tiongkok dari tabel di halaman 31. Sebagian besar di rantai pasok pertanian dan musiman, jadi tidak setara pekerja penuh waktu. Uni Eropa (135,8 ribu pada 2023) tidak ditampilkan karena bukan satu negara.",
+    "en": "Source: Renewable Energy and Jobs: Annual Review 2025, IRENA and ILO, 2026. Estimates of direct and indirect jobs in 2024 from national sources and studies; India's is a rough estimate. China's figure is from the table on page 31. Most are in the agricultural supply chain and seasonal, so not full-time equivalents. The EU (135,800 in 2023) is left out as it is not one country.",
+    "zh": "来源：IRENA与国际劳工组织《可再生能源与就业：2025年度回顾》，2026年出版。数据类型：2024年直接与间接就业估算，来自各国资料与研究；印度为粗略估计。中国数据来自第31页表格。多数位于农业供应链且为季节性，并非全职当量。欧盟（2023年13.58万）因非单一国家未列出。"
+   },
+   "laporan": "irena-1-jobs2025",
+   "hlm": 27,
+   "tautan": [
+    "/kerja",
+    "/bioenergi"
+   ]
+  }
+ ]
+}

@@ -56,8 +56,9 @@ export async function pasangPendanaSaya(el) {
   const profilRingkasHtml = (s) => {
     const tiket = s.tiket_min_usd != null || s.tiket_maks_usd != null ? t("pdn.tiket_rentang", { a: s.tiket_min_usd != null ? usd(s.tiket_min_usd) : "?", b: s.tiket_maks_usd != null ? usd(s.tiket_maks_usd) : "?" }) : t("pdn.tanpa_data");
     const u = /^https:\/\//.test(s.sumber_url || "") ? s.sumber_url : "";
-    return `<p class="pd-profil"><span>${esc(t("pdn.p.instrumen"))}: ${esc((s.instrumen || []).map((i) => t("kr.dana.jenis." + i)).join(", ") || t("pdn.tanpa_data"))}</span><span>${esc(t("pdn.p.tiket"))}: ${esc(tiket)}</span><span>${esc(t("pdn.p.tahap"))}: ${esc((s.tahap || []).map((x) => (ada("pdn.tahap." + x) ? t("pdn.tahap." + x) : x)).join(", ") || t("pdn.tanpa_data"))}</span></p>
+    return `<p class="pd-profil"><span>${esc(t("pdn.p.instrumen"))}: ${esc((s.instrumen || []).map((i) => t("kr.dana.jenis." + i)).join(", ") || t("pdn.tanpa_data"))}</span><span>${esc(t(s.asal_bidang?.tiket === "teramati" ? "pdn.p.rentang_nilai" : "pdn.p.tiket"))}: ${esc(tiket)}</span><span>${esc(t("pdn.p.tahap"))}: ${esc((s.tahap || []).map((x) => (ada("pdn.tahap." + x) ? t("pdn.tahap." + x) : x)).join(", ") || t("pdn.tanpa_data"))}</span></p>
       ${adaTeramati(s) ? `<p class="pd-catat pd-catat-amati">${ikon("info", 16)}<span>${esc(t("pdn.teramati_d"))}</span></p>` : ""}
+      ${s.jumlah_proyek || s.jumlah_skema ? `<p class="pd-asal">${esc(t("pdn.dari_catatan", { p: angka(s.jumlah_proyek || 0), s: angka(s.jumlah_skema || 0) }))}</p>` : ""}
       <p class="pd-asal">${esc(t("pdn.asal", { tgl: tanggal(s.tanggal_periksa) }))}${u ? ` <a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t("pdn.sumber_profil"))}</a>` : ""}</p>`;
   };
   const kenalHtml = (jenis, id, nama, rujukan) => (id ? tombolPerkenalanHtml({ jenis, id, nama, tujuan: "pendanaan", rujukan, kelas: "jm-tbl jm-tbl-kecil" }) : `<small class="pd-kosong">${esc(t("pdn.tanpa_profil"))}</small>`);

@@ -4,6 +4,16 @@
  "tingkat_bukti": "internal",
  "baris": [
   {
+   "id": "tinjauan-isi",
+   "jenis": "fitur",
+   "tanggal": "2026-12-25",
+   "judul": "Isi seluruh situs ditinjau, grafik bentuk baru, daftar periksa, dan 42 alat hitung",
+   "judul_en": "Site content review, new chart forms, checklists and 42 calculators",
+   "isi": "Isi halaman diperiksa dan diluruskan, grafik tampil dalam bentuk baru, ada daftar periksa bertenggat untuk delapan kelompok, dan alat hitung kini berjumlah 42.",
+   "isi_en": "Page content was checked and corrected, charts come in new forms, there are dated checklists for eight groups, and there are now 42 calculators.",
+   "tautan": "/alat"
+  },
+  {
    "id": "pusat-pengetahuan",
    "jenis": "fitur",
    "tanggal": "2026-12-25",

@@ -16,7 +16,7 @@ export function tambahanTahunan(kap) {
 
 /** Rata-rata laju per tahun antara dua titik. */
 export const lajuRata = (kap) => {
-  const u = kap.toSorted((a, b) => a.tahun - b.tahun);
+  const u = kap.filter((x) => !String(x.sumber_id).startsWith("lakin")).toSorted((a, b) => a.tahun - b.tahun);
   return (u.at(-1).total_ebt_mw - u[0].total_ebt_mw) / (u.at(-1).tahun - u[0].tahun);
 };
 

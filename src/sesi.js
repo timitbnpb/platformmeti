@@ -6,7 +6,7 @@ import { mintaLangkahDua, perluTotp } from "./totp.js";
 import { Galat, RE_EMAIL, acak, bacaBody, gagal, ipHash, json, perlu, samarSurel, sha } from "./util.js";
 
 const UMUR = 14 * 86400;
-const MASUK_BATAS = 10, MASUK_JENDELA = 900;       // 10 percobaan per 15 menit, per IP dan per surel
+const MASUK_BATAS = 10, SUREL_BATAS = 50, MASUK_JENDELA = 900; // per 15 menit: 10 per IP; 50 per surel dari semua IP, supaya satu IP tidak bisa mengunci akun orang lain
 const AKTIVASI_BATAS = 10, JAM = 3600;
 const RE_TOKEN = /^[0-9a-f]{64}$/;
 
@@ -26,7 +26,7 @@ async function masuk(req, env) {
   // Laju surel dinaikkan atomik SEBELUM PBKDF2 (percobaan paralel tak lolos batas); login benar mengembalikannya satu.
   const kunciSurel = `masuk-surel:${(await sha(surel)).slice(0, 32)}`;
   const [nIp, nSurel] = await Promise.all([laju(env, "masuk-ip", ip, MASUK_JENDELA), hak.catatLaju(env, kunciSurel, MASUK_JENDELA)]);
-  if (!bukanTerlampaui(nIp) || nSurel > MASUK_BATAS) return terlalu(); // surel: 10 percobaan belum lunas = terkunci
+  if (!bukanTerlampaui(nIp) || nSurel > SUREL_BATAS) return terlalu(); // tebakan tersebar dari banyak IP tetap terkunci
 
   const akun = await hak.cariAkunUntukMasuk(env, surel);
   let ok = false;

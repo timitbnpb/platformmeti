@@ -10,7 +10,7 @@ function tabPemasok() {
     { label: t("hdr.c.komponen"), v: (b) => (b.subsegmen || []).join(), f: (b) => (b.subsegmen || []).map((s) => `<span class="jm-pil">${esc(t("hdr.sub." + s))}</span>`).join(" ") },
     { label: t("hdr.c.unit"), v: () => 0, f: () => `<span class="jm-bantu">${esc(t("hdr.t.unit_belum"))}</span>` },
     { label: t("hdr.c.situs"), v: () => "", f: (b) => (b.halaman_indonesia ? luar(b.halaman_indonesia, t("hdr.t.halaman_id")) : luar(b.situs, t("hdr.situs"))) },
-    { label: t("hdr.c.bukti"), v: () => "", f: () => bukti("via-pihak-ketiga", { sumber: "pemasok_lain.json", tanggal: B.lain?.dibangun_pada || "" }) },
+    { label: t("hdr.c.bukti"), v: () => "", f: () => bukti("via-pihak-ketiga", { tanggal: B.lain?.dibangun_pada || "" }) },
   ], baris: pemasok() });
 }
 function tabKontraktor() {

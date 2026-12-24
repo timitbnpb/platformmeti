@@ -18,7 +18,7 @@ const TOPIK = [
   { id: "hidro", ikon: "hidro", foto: "/img/beranda/hidro-saguling.webp", kep: ["hidro"], tek: ["hidro"], reg: ["hidro"], kata: /hidro|plta|pltmh|bendungan|hydropower/i },
   { id: "bioenergi", ikon: "bioenergi", foto: "/img/beranda/bioenergi-sawit.webp", kep: ["bioenergi", "biomassa-sampah"], tek: ["bioenergi", "biomassa-sampah"], reg: ["bioenergi"], kata: /bioenergi|biomassa|biodiesel|bioetanol|biogas|psel|sampah/i },
   { id: "hidrogen", ikon: "hidrogen", foto: "/img/beranda/hidrogen-spbu.webp", kep: ["hidrogen"], tek: ["hidrogen"], reg: ["hidrogen"], kata: /hidrogen|hydrogen|amonia/i },
-  { id: "penyimpanan", ikon: "penyimpanan", foto: "/img/beranda/penyimpanan-baterai.webp", kep: ["penyimpanan"], tek: ["penyimpanan"], reg: ["penyimpanan"], kata: /baterai|battery|penyimpanan energi|bess|pumped/i },
+  { id: "penyimpanan", ikon: "penyimpanan", foto: "/img/beranda/penyimpanan-baterai.webp", kep: ["penyimpanan"], tek: ["penyimpanan"], reg: ["penyimpanan"], regKata: /baterai lithium|sistem penyimpanan energi/i, kata: /baterai|battery|penyimpanan energi|bess|pumped/i },
   { id: "kendaraan-listrik", ikon: "elektrifikasi", foto: "/img/beranda/kendaraan-listrik.webp", kep: ["elektrifikasi"], tek: [], reg: [], kata: /kendaraan listrik|mobil listrik|motor listrik|spklu|spbklu|\bkbl|ev charging|elektrifikasi/i, regKata: /kendaraan bermotor listrik|kendaraan listrik|spklu|baterai/i, regTolak: /remisi/i },
   { id: "jaringan", ikon: "jaringan", foto: "/img/beranda/jaringan.webp", kep: ["jaringan"], tek: [], reg: ["jaringan"], kata: /transmisi|jaringan listrik|smart grid|grid|gardu|sutet|interkoneksi|supergrid/i, batasReg: 40 },
   { id: "efisiensi", ikon: "efisiensi", foto: "/img/beranda/efisiensi.webp", kep: ["efisiensi"], tek: [], reg: ["efisiensi"], kata: /efisiensi energi|konservasi energi|hemat energi|audit energi/i },
@@ -136,7 +136,7 @@ for (const T of TOPIK) {
   writeFileSync(D + `topik/dasar-${T.id}.json`, JSON.stringify(out));
   const angkaHitung = ["proyek", "mw", "regulasi", "organisasi", "pakar", "riset", "inovasi", "berita"].filter((k) => hitung[k] > 0).slice(0, 3).map((k) => ({ k: "kartu.angka." + k, nilai: hitung[k], d: 0, satuan: "" }));
   let angka = angkaHitung;
-  if (naskah?.kunci?.length && naskah.kunci.every((x) => x.nilai !== undefined)) angka = naskah.kunci.slice(0, 3).map((x) => ({ label: x.label, nilai: typeof x.nilai === "number" ? x.nilai : null, d: x.d || 0, satuan: x.satuan || "" }));
+  if (naskah?.kunci?.length && naskah.kunci.every((x) => x.nilai !== undefined)) angka = naskah.kunci.slice(0, 3).map((x) => ({ label: x.label, nilai: x.nilai ?? null, d: x.d || 0, satuan: x.satuan || "" }));
   if (T.id === "karbon" && existsSync(D + "topik/luar_karbon.json")) {
     const idn = JSON.parse(readFileSync(D + "topik/luar_karbon.json", "utf8")).negara.find((n) => n.kode === "IDN"), b = out.karbon.bursa.at(-1);
     angka = [{ k: "kref.cakupan", nilai: Math.round(idn.cakupan.semua * 10) / 10, d: 1, satuan: "%" }, { k: "kref.bursa_vol", nilai: b.volume_ytd, d: 0, satuan: "tCO2e" }, { k: "kref.kredit_terbit", nilai: out.karbon.kredit.per_registri.reduce((a, r) => a + r.terbit, 0), d: 0, satuan: "tCO2e" }];

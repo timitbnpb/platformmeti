@@ -26,7 +26,7 @@ test('org_id dan regulasi_id merujuk berkas yang ada', () => {
   for (const k of B.kebijakan) if (k.regulasi_id) assert.ok(r.has(k.regulasi_id), k.regulasi_id);
 });
 test('angka dasar sesuai sumber dan deret Comtrade utuh', () => {
-  assert.deepEqual(B.penjualan.bev.map((x) => x.unit), [10327, 17062, 43188, 103931]);
+  assert.deepEqual(B.penjualan.bev.map((x) => x.unit), [10327, 17062, 43188, 103931, 154293]);
   const ev = B.dagang.baris.filter((r) => r.hs === '870380' && r.alir === 'impor');
   assert.equal(ev.length, 7);
   assert.ok(ev.every((r) => r.usd >= 0 && r.mitra.length <= 5));

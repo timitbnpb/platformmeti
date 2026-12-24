@@ -41,3 +41,11 @@ test("berkas halaman: tanpa style=, tanpa hex di CSS, tanpa em dash", () => {
   for (const f of ["panduan.html", "panduan.js", "panduan.css", "data/teks_panduan.json", "data/panduan.json"]) assert.ok(!/[–—]/.test(baca(f)), f);
 });
 test("menu memuat /panduan", () => assert.match(baca("inti/peta_situs.js"), /\["\/panduan", "/));
+
+test("periode pendaftaran PLTS atap berikutnya dihitung dari hari ini", async () => {
+  const { periodePlts } = await import("../public/panduan_periode.js");
+  assert.equal(periodePlts(new Date(2026, 11, 25)), "Januari 2027");
+  assert.equal(periodePlts(new Date(2027, 0, 10)), "Januari 2027");
+  assert.equal(periodePlts(new Date(2027, 1, 1)), "Juli 2027");
+  assert.equal(periodePlts(new Date(2027, 7, 1)), "Januari 2028");
+});

@@ -14,9 +14,9 @@
 .an-grafik{min-width:0}
 .an-grafik .an-gf{max-width:100%;height:auto}
 .an-b{fill:var(--data1);fill-opacity:.6}.an-b1,.an-b:hover{fill-opacity:1}
-.an-s0{fill:var(--data1)}.an-s1{fill:var(--data2)}.an-s2{fill:var(--data3)}.an-s3{fill:var(--data4)}.an-s4{fill:var(--data5)}.an-s5{fill:var(--accent-isi)}.an-s6{fill:var(--line-ctl)}
+.an-s0{fill:var(--data1)}.an-s1{fill:var(--data2)}.an-s2{fill:var(--data3)}.an-s3{fill:var(--data4)}.an-s4{fill:var(--data5)}.an-s5{fill:var(--data6)}.an-s6{fill:var(--line-ctl)}
 .an-gar{fill:none;stroke-width:2.5;stroke-linejoin:round}
-.an-g0{stroke:var(--data1)}.an-g1{stroke:var(--data2)}.an-g2{stroke:var(--data3)}.an-g3{stroke:var(--data4)}.an-g4{stroke:var(--data5)}.an-g5{stroke:var(--accent-isi)}.an-g6{stroke:var(--line-ctl)}
+.an-g0{stroke:var(--data1)}.an-g1{stroke:var(--data2)}.an-g2{stroke:var(--data3)}.an-g3{stroke:var(--data4)}.an-g4{stroke:var(--data5)}.an-g5{stroke:var(--data6)}.an-g6{stroke:var(--line-ctl)}
 .an-t{fill:var(--data1);fill-opacity:.5;stroke:var(--card)}.an-t1{fill:var(--accent-isi);fill-opacity:1}
 .an-legenda{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;margin:8px 0 0;padding:0;font-size:var(--t-kecil);color:var(--ink2)}
 .an-legenda li{display:flex;align-items:center;gap:6px}
@@ -52,7 +52,7 @@
 .an-baris{stroke:var(--line)}
 .an-zona{fill:var(--data1);fill-opacity:.07}
 .an-gb{fill-opacity:.82;stroke:var(--card);stroke-width:1.5}
-.an-gb0{fill:var(--data1)}.an-gb1{fill:var(--data2)}.an-gb2{fill:var(--data3)}.an-gb3{fill:var(--data4)}.an-gb4{fill:var(--data5)}
+.an-gb0{fill:var(--data1)}.an-gb1{fill:var(--data2)}.an-gb2{fill:var(--data3)}.an-gb3{fill:var(--data4)}.an-gb4{fill:var(--data5)}.an-gb5{fill:var(--data6)}.an-gb6{fill:var(--line-ctl)}
 .an-gf text.an-halo{paint-order:stroke;stroke:var(--card);stroke-width:3;stroke-linejoin:round;pointer-events:none}
 .an-gf text.an-kuad{fill:var(--accent);font-weight:700}
 .an-pita{fill-opacity:.28}.an-pita:hover{fill-opacity:.55}
@@ -75,3 +75,5 @@
 .an-wafel ul{flex:1 1 200px;display:grid;gap:10px;margin:0;padding:0;list-style:none}
 .an-wafel li{display:grid;grid-template-columns:14px 56px 1fr;align-items:center;gap:2px 10px}
 .an-wafel small{grid-column:3;color:var(--ink2);font-size:var(--t-kecil)}
+
+.an-ket-tengah::before{content:"";display:inline-block;width:2px;height:1.1em;margin-inline-end:8px;vertical-align:-.15em;background:currentColor}

@@ -25,14 +25,14 @@ function grafik(baris) {
   const g = document.getElementById("swe-s-grafik"); if (!g) return;
   const top = baris.toSorted((a, b) => b.ton - a.ton).slice(0, 10);
   g.innerHTML = batangSvg({ el: g, d: 0, satuan: t("swe.u.ton_hari"), label: t("swe.s.j.grafik"), seri: [{ k: "v", kelas: "swe-s-ton" }],
-    baris: top.map((p) => ({ label: p.provinsi, logo: `/img/provinsi/${p.kode}.png`, tip: p.provinsi, th: tipHtml(p.provinsi, [[t("swe.c.proyek"), num(p.n, 0)], [t("swe.u.ton_hari"), num(p.ton, 0)], [t("swe.st.beroperasi"), num(p.op, 0)], [t("swe.st.konstruksi"), num(p.bangun, 0)]], { img: `/img/provinsi/${p.kode}.png` }), bagian: [{ k: "v", nilai: p.ton }] })) });
+    baris: top.map((p) => ({ label: p.provinsi, logo: `/img/provinsi/${p.kode}.png`, tip: p.provinsi, th: tipHtml(p.provinsi, [[t("swe.c.proyek"), num(p.n, 0)], [t("swe.u.ton_hari"), p.ton ? num(p.ton, 0) : t("swe.belum_diketahui")], [t("swe.st.beroperasi"), num(p.op, 0)], [t("swe.st.konstruksi"), num(p.bangun, 0)]], { img: `/img/provinsi/${p.kode}.png` }), bagian: [{ k: "v", nilai: p.ton }] })) });
 }
 function tabProv(baris) {
   const el = document.getElementById("swe-s-tab"); if (!el) return;
   tabel(el, { satuan: "swe.u.prov", per: 8, urutAwal: 2, menurun: true, kolom: [
     { label: t("swe.c.provinsi"), v: (r) => r.provinsi, f: (r) => tautProvinsi(r.kode, r.provinsi) },
     { label: t("swe.c.proyek"), num: true, v: (r) => r.n, f: (r) => esc(num(r.n, 0)) },
-    { label: t("swe.u.ton_hari"), num: true, v: (r) => r.ton, f: (r) => `<b>${esc(num(r.ton, 0))}</b>` },
+    { label: t("swe.u.ton_hari"), num: true, v: (r) => r.ton, f: (r) => (r.ton ? `<b>${esc(num(r.ton, 0))}</b>` : esc(t("swe.belum_diketahui"))) },
     { label: t("swe.st.beroperasi"), num: true, v: (r) => r.op, f: (r) => esc(num(r.op, 0)) },
     { label: t("swe.st.konstruksi"), num: true, v: (r) => r.bangun, f: (r) => esc(num(r.bangun, 0)) },
     { label: t("swe.c.bukti"), v: () => "", f: () => buktiS("ashurst", "media") },

@@ -26,6 +26,8 @@ export const SUMBER = [
   { id: "s-bisnis-bren", judul: "Manuver BREN Prajogo Pangestu incar tender proyek pembangkit listrik PLN", penerbit: "Bisnis.com", url: "https://market.bisnis.com/read/20250221/192/1841464/manuver-bren-prajogo-pangestu-incar-tender-proyek-pembangkit-listrik-pln", terbit: "2025-02-21" },
   { id: "s-bisnis-tanah", judul: "PLN buka seleksi penyedia tanah untuk PLTS dan BESS", penerbit: "Bisnis.com", url: "https://ekonomi.bisnis.com/read/20261008/44/2010962/pln-buka-seleksi-penyedia-tanah-untuk-plts-dan-bess", terbit: "2026-10-08" },
   { id: "s-cnbc-lelang-2025", judul: "Bahlil lelang 10 wilayah panas bumi RI tahun 2025, ini daftarnya", penerbit: "CNBC Indonesia", url: "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya", terbit: "2025-09-17" },
+  { id: "s-kontan-telaga", judul: "Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera", penerbit: "Kontan", url: "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera", terbit: "2026-02-18" },
+  { id: "s-rmol-ranau", judul: "Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang", penerbit: "RMOL", url: "https://rmol.id/read/2026/12/22/732665/mangkrak-sejak-2011-proyek-panas-bumi-danau-ranau-kembali-dilelang", terbit: "2026-12-22", tanggal_ambil: "2026-12-25" },
 ];
 
 const PLN = { nama: "PLN", org_id: "su_ed074ff5" };
@@ -38,6 +40,19 @@ const L = (teks, kode_bps = []) => ({ teks, kode_bps });
    skema: lelang_terbuka, pemilihan_langsung, penunjukan_langsung, kerja_sama_anak_usaha, lelang_pemerintah, tidak_dinyatakan.
    riwayat[].tentatif=true: tanggal jadwal/target yang dikutip, bukan peristiwa yang sudah terjadi. */
 export const PUTARAN = [
+  { id: "lel_tdw_wkp_telaga_ranau", nama: "Lelang WKP panas bumi Telaga Ranau (Telaga Ranu)", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Halmahera Barat, Maluku Utara", ["82"]), skema: "lelang_pemerintah", tahap: "pemenang", tahun: 2025,
+    riwayat: [
+      { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },
+      { tahap: "pemenang", tanggal: "2026-01-08", presisi: "hari", catatan: "Pemenang ditetapkan lewat Kepmen ESDM 8.K/EK.04/MEM.E/2026.", sumber_id: "s-kontan-telaga" },
+    ],
+    peserta_jumlah: null, peserta: [], pemenang: [{ nama: "PT Ormat Geothermal Indonesia", org_id: null }], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-kontan-telaga", tingkat_bukti: "media", catatan: "CNBC menulis 40 MW; Kontan menulis potensi setara sekitar 85 MW." },
+  { id: "lel_tdw_wkp_danau_ranau", nama: "Lelang WKP panas bumi Danau Ranau", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Lampung", ["18"]), skema: "lelang_pemerintah", tahap: "pengumuman", tahun: 2026,
+    riwayat: [
+      { tahap: "pengumuman", tanggal: "2025-09-17", presisi: "hari", catatan: "Masuk daftar lelang panas bumi 2025.", sumber_id: "s-cnbc-lelang-2025" },
+      { tahap: "pengumuman", tanggal: "2026-12-21", presisi: "hari", catatan: "Dilelang ulang; pendaftaran dibuka 21 Desember 2026.", sumber_id: "s-rmol-ranau" },
+      { tahap: "penawaran", tanggal: "2027-01-25", presisi: "hari", tentatif: true, catatan: "Batas akhir pendaftaran.", sumber_id: "s-rmol-ranau" },
+    ],
+    peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: "s-rmol-ranau", tingkat_bukti: "media", catatan: "Cadangan sekitar 42,6 MWe menurut RMOL." },
   { id: "lel_cirata_2019", nama: "PLTS Terapung Cirata (PJB dan mitra IPP)", kategori: "anak_usaha", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 145, kapasitas_satuan: "MWac", lokasi: L("Waduk Cirata, Jawa Barat", ["32"]), skema: "kerja_sama_anak_usaha", tahap: "cod", tahun: 2019,
     riwayat: [
       { tahap: "pengumuman", tanggal: "2017-11", presisi: "bulan", catatan: "Perjanjian pengembangan proyek PJB dengan Masdar akhir November 2017; PJB ditunjuk PLN sebagai pemegang proyek dan menggandeng IPP.", sumber_id: "s-kontan-cirata" },

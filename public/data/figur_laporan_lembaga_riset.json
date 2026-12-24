@@ -1,0 +1,1417 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-lr-captive-industri": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2013",
+      "v": 4.31
+     },
+     {
+      "label": "2014",
+      "v": 5.1
+     },
+     {
+      "label": "2015",
+      "v": 6.2
+     },
+     {
+      "label": "2016",
+      "v": 6.61
+     },
+     {
+      "label": "2017",
+      "v": 7.68
+     },
+     {
+      "label": "2018",
+      "v": 8.23
+     },
+     {
+      "label": "2019",
+      "v": 9.64
+     },
+     {
+      "label": "2020",
+      "v": 11.16
+     },
+     {
+      "label": "2021",
+      "v": 14.44
+     },
+     {
+      "label": "2022",
+      "v": 17.09
+     },
+     {
+      "label": "2023",
+      "v": 20.88
+     },
+     {
+      "label": "2024",
+      "v": 22.9
+     }
+    ],
+    "kurung": true,
+    "ringkas": {
+     "nilai": 22.9
+    }
+   }
+  },
+  "lp-lr-pltu-lewat-target": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "v": 34
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "v": 22
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 6.8
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "v": 2.9
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "v": 0.7
+     }
+    ],
+    "ringkas": {
+     "nilai": 34,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-lr-smi-pembiayaan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Biomassa",
+       "en": "Biomass",
+       "zh": "生物质"
+      },
+      "mw": 1094,
+      "n": 4
+     },
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "光伏"
+      },
+      "mw": 549.74,
+      "n": 91
+     },
+     {
+      "label": {
+       "id": "PLTA",
+       "en": "Large hydro",
+       "zh": "水电"
+      },
+      "mw": 395.6,
+      "n": 4
+     },
+     {
+      "label": {
+       "id": "Minihidro",
+       "en": "Mini hydro",
+       "zh": "小水电"
+      },
+      "mw": 235.4,
+      "n": 35
+     },
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "mw": 120,
+      "n": 2
+     },
+     {
+      "label": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风电"
+      },
+      "mw": 70,
+      "n": 1
+     }
+    ],
+    "kolom": [
+     {
+      "k": "mw",
+      "judul": {
+       "id": "Kapasitas, MW",
+       "en": "Capacity, MW",
+       "zh": "装机（兆瓦）"
+      },
+      "d": 1
+     },
+     {
+      "k": "n",
+      "judul": {
+       "id": "Jumlah pembangkit",
+       "en": "Number of plants",
+       "zh": "电站数"
+      },
+      "d": 0
+     }
+    ],
+    "ringkas": {
+     "nilai": 2469.74
+    }
+   }
+  },
+  "lp-lr-surya-layak-pulau": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Jawa dan Bali",
+       "en": "Java and Bali",
+       "zh": "爪哇与巴厘"
+      },
+      "eko": 0,
+      "teknis": 73.5,
+      "butuh": 292.3
+     },
+     {
+      "label": {
+       "id": "Sumatra",
+       "en": "Sumatra",
+       "zh": "苏门答腊"
+      },
+      "eko": 419,
+      "teknis": 2602,
+      "butuh": 84.9
+     },
+     {
+      "label": {
+       "id": "Kalimantan",
+       "en": "Kalimantan",
+       "zh": "加里曼丹"
+      },
+      "eko": 1932,
+      "teknis": 5298,
+      "butuh": 27.0
+     },
+     {
+      "label": {
+       "id": "Sulawesi",
+       "en": "Sulawesi",
+       "zh": "苏拉威西"
+      },
+      "eko": 767,
+      "teknis": 1418,
+      "butuh": 24.8
+     },
+     {
+      "label": {
+       "id": "Nusa Tenggara, Maluku, Papua",
+       "en": "East Indonesia",
+       "zh": "东部印尼"
+      },
+      "eko": 2823,
+      "teknis": 2826,
+      "butuh": 16.0
+     }
+    ],
+    "kolom": [
+     {
+      "k": "eko",
+      "judul": {
+       "id": "Layak ekonomi, TWh",
+       "en": "Economic, TWh",
+       "zh": "经济可行（太瓦时）"
+      },
+      "d": 0
+     },
+     {
+      "k": "teknis",
+      "judul": {
+       "id": "Potensi teknis, TWh",
+       "en": "Technical, TWh",
+       "zh": "技术潜力（太瓦时）"
+      },
+      "d": 0
+     },
+     {
+      "k": "butuh",
+      "judul": {
+       "id": "Kebutuhan 2030, TWh",
+       "en": "Demand 2030, TWh",
+       "zh": "2030年需求（太瓦时）"
+      },
+      "d": 1
+     }
+    ],
+    "ringkas": {
+     "nilai": 292.3,
+     "nama": {
+      "id": "Jawa dan Bali",
+      "en": "Java and Bali",
+      "zh": "爪哇与巴厘"
+     }
+    }
+   }
+  },
+  "lp-lr-teknis-ekonomis": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Surya lahan terbuka",
+       "en": "Ground-mounted solar",
+       "zh": "地面光伏"
+      },
+      "a": 12200,
+      "b": 3400
+     },
+     {
+      "label": {
+       "id": "Bayu lepas pantai",
+       "en": "Offshore wind",
+       "zh": "海上风电"
+      },
+      "a": 6800,
+      "b": 750
+     },
+     {
+      "label": {
+       "id": "Panas laut (OTEC)",
+       "en": "Ocean thermal (OTEC)",
+       "zh": "海洋温差能"
+      },
+      "a": 1400,
+      "b": 16
+     },
+     {
+      "label": {
+       "id": "Bayu darat lahan terbuka",
+       "en": "Onshore wind, open land",
+       "zh": "陆上风电（开阔地）"
+      },
+      "a": 210,
+      "b": 20
+     }
+    ],
+    "kepA": {
+     "id": "Potensi teknis",
+     "en": "Technical potential",
+     "zh": "技术潜力"
+    },
+    "kepB": {
+     "id": "Potensi ekonomis",
+     "en": "Economic potential",
+     "zh": "经济潜力"
+    },
+    "ringkas": {
+     "nilai": 3400,
+     "nama": {
+      "id": "Surya",
+      "en": "Solar",
+      "zh": "光伏"
+     }
+    }
+   }
+  },
+  "lp-lr-biaya-bangun-2050": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "光伏"
+      },
+      "a": 0.97,
+      "b": 0.48
+     },
+     {
+      "label": {
+       "id": "Baterai (BESS)",
+       "en": "Battery storage",
+       "zh": "电池储能"
+      },
+      "a": 0.47,
+      "b": 0.23
+     },
+     {
+      "label": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风电"
+      },
+      "a": 1.65,
+      "b": 0.95
+     },
+     {
+      "label": {
+       "id": "Biomassa",
+       "en": "Biomass",
+       "zh": "生物质"
+      },
+      "a": 2.28,
+      "b": 1.82
+     },
+     {
+      "label": {
+       "id": "Air",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "a": 2.2,
+      "b": 1.96
+     },
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "a": 4.4,
+      "b": 3.96
+     },
+     {
+      "label": {
+       "id": "Gas",
+       "en": "Gas",
+       "zh": "燃气"
+      },
+      "a": 1.08,
+      "b": 0.95
+     },
+     {
+      "label": {
+       "id": "Uap batu bara",
+       "en": "Coal steam",
+       "zh": "燃煤蒸汽"
+      },
+      "a": 1.6,
+      "b": 1.5
+     },
+     {
+      "label": {
+       "id": "Nuklir",
+       "en": "Nuclear",
+       "zh": "核电"
+      },
+      "a": 9,
+      "b": 6.8
+     }
+    ],
+    "kepA": {
+     "id": "2023",
+     "en": "2023",
+     "zh": "2023年"
+    },
+    "kepB": {
+     "id": "2050",
+     "en": "2050",
+     "zh": "2050年"
+    },
+    "ringkas": {
+     "nilai": 0.48,
+     "nama": {
+      "id": "Surya",
+      "en": "Solar",
+      "zh": "光伏"
+     }
+    }
+   }
+  },
+  "lp-lr-empat-rencana": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "JETP 2023",
+       "en": "JETP 2023",
+       "zh": "JETP（CIPP 2023）"
+      },
+      "re30": 44,
+      "re50": 92,
+      "vre": 309,
+      "co2": 250
+     },
+     {
+      "label": {
+       "id": "Draf RUKN, Jul",
+       "en": "Draft RUKN, Jul",
+       "zh": "RUKN草案（2023年7月）"
+      },
+      "re30": 35,
+      "re50": 84,
+      "vre": 301,
+      "co2": 306
+     },
+     {
+      "label": {
+       "id": "Draf RUKN, Nov",
+       "en": "Draft RUKN, Nov",
+       "zh": "RUKN终稿（2023年11月）"
+      },
+      "re30": 25,
+      "re50": 73,
+      "vre": 150,
+      "co2": 336
+     },
+     {
+      "label": {
+       "id": "Percepatan PLN",
+       "en": "PLN accelerated",
+       "zh": "PLN加速情景"
+      },
+      "re30": 25,
+      "re50": 61,
+      "vre": 162,
+      "co2": 334
+     }
+    ],
+    "kolom": [
+     {
+      "k": "re30",
+      "judul": {
+       "id": "Terbarukan 2030, %",
+       "en": "Renewables 2030, %",
+       "zh": "2030年可再生占比%"
+      },
+      "d": 0
+     },
+     {
+      "k": "re50",
+      "judul": {
+       "id": "Terbarukan 2050, %",
+       "en": "Renewables 2050, %",
+       "zh": "2050年可再生占比%"
+      },
+      "d": 0
+     },
+     {
+      "k": "vre",
+      "judul": {
+       "id": "Surya, bayu 2050, GW",
+       "en": "Solar and wind 2050, GW",
+       "zh": "2050年风光（吉瓦）"
+      },
+      "d": 0
+     },
+     {
+      "k": "co2",
+      "judul": {
+       "id": "Emisi 2030, juta ton",
+       "en": "Emissions 2030, Mt",
+       "zh": "2030年排放（百万吨）"
+      },
+      "d": 0
+     }
+    ],
+    "ringkas": {
+     "nilai": 309,
+     "nama": {
+      "id": "JETP",
+      "en": "JETP",
+      "zh": "JETP"
+     }
+    }
+   }
+  },
+  "lp-lr-beli-listrik-hijau": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 0,
+      "teks": {
+       "id": "tidak ada",
+       "en": "none",
+       "zh": "无"
+      }
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 0,
+      "teks": {
+       "id": "tidak ada",
+       "en": "none",
+       "zh": "无"
+      }
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 2,
+      "teks": {
+       "id": "disusun atau uji coba",
+       "en": "draft or pilot",
+       "zh": "起草或试点"
+      }
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 2,
+      "teks": {
+       "id": "disusun atau uji coba",
+       "en": "draft or pilot",
+       "zh": "起草或试点"
+      }
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 2,
+      "teks": {
+       "id": "disusun atau uji coba",
+       "en": "draft or pilot",
+       "zh": "起草或试点"
+      }
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 2,
+      "teks": {
+       "id": "disusun atau uji coba",
+       "en": "draft or pilot",
+       "zh": "起草或试点"
+      }
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "kolom": {
+       "id": "PPA langsung",
+       "en": "Direct PPA",
+       "zh": "直接购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "kolom": {
+       "id": "PPA virtual",
+       "en": "Virtual PPA",
+       "zh": "虚拟购电协议"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "kolom": {
+       "id": "Sertifikat (REC)",
+       "en": "Certificates (REC)",
+       "zh": "绿证（REC）"
+      },
+      "v": 4,
+      "teks": {
+       "id": "tersedia",
+       "en": "available",
+       "zh": "可用"
+      }
+     }
+    ],
+    "skala": [
+     {
+      "id": "tidak ada",
+      "en": "none",
+      "zh": "无"
+     },
+     {
+      "id": "tersedia",
+      "en": "available",
+      "zh": "可用"
+     }
+    ],
+    "ringkas": {
+     "nilai": 2,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-lr-proyek-mangkrak": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "v": 63
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "v": 49
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "v": 48
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 33
+     },
+     {
+      "label": {
+       "id": "Brasil",
+       "en": "Brazil",
+       "zh": "巴西"
+      },
+      "v": 28
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "v": 26
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 10
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "v": 10
+     },
+     {
+      "label": {
+       "id": "Inggris",
+       "en": "United Kingdom",
+       "zh": "英国"
+      },
+      "v": 10
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "v": 0
+     }
+    ],
+    "ringkas": {
+     "nilai": 48,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-lr-investasi-jaringan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Asia Tenggara",
+       "en": "Southeast Asia",
+       "zh": "东南亚"
+      },
+      "a": 15,
+      "b": 11
+     },
+     {
+      "label": {
+       "id": "Uni Eropa",
+       "en": "European Union",
+       "zh": "欧盟"
+      },
+      "a": 35,
+      "b": 82
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "a": 61,
+      "b": 125
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "a": 79,
+      "b": 105
+     }
+    ],
+    "kepA": {
+     "id": "2015",
+     "en": "2015",
+     "zh": "2015年"
+    },
+    "kepB": {
+     "id": "2024",
+     "en": "2024",
+     "zh": "2024年"
+    },
+    "ringkas": {
+     "nilai": 11,
+     "nama": {
+      "id": "Asia Tenggara",
+      "en": "Southeast Asia",
+      "zh": "东南亚"
+     }
+    }
+   }
+  },
+  "lp-lr-ekspor-singapura": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Singa Renewables (2029)",
+      "v": 1
+     },
+     {
+      "label": "PacificLight, Medco (2028)",
+      "v": 0.6
+     },
+     {
+      "label": "Alamtri Resources (2028)",
+      "v": 0.4
+     },
+     {
+      "label": "Equator Renewables (2028)",
+      "v": 0.4
+     },
+     {
+      "label": "Shell, Vena Energy (2030)",
+      "v": 0.4
+     },
+     {
+      "label": "Keppel Energy (2028)",
+      "v": 0.3
+     },
+     {
+      "label": "Vanda RE (2028)",
+      "v": 0.3
+     }
+    ],
+    "ringkas": {
+     "nilai": 3.4
+    }
+   }
+  },
+  "lp-lr-eti-asean": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "a": 61.4,
+      "b": 59.8
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "a": 66.5,
+      "b": 50.4
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "a": 65.9,
+      "b": 49.8
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "a": 66.3,
+      "b": 47.5
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "a": 68.5,
+      "b": 41.8
+     },
+     {
+      "label": {
+       "id": "Kamboja",
+       "en": "Cambodia",
+       "zh": "柬埔寨"
+      },
+      "a": 60.5,
+      "b": 40.9
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "a": 60.1,
+      "b": 40.6
+     },
+     {
+      "label": {
+       "id": "Laos",
+       "en": "Laos",
+       "zh": "老挝"
+      },
+      "a": 54.9,
+      "b": 44.3
+     },
+     {
+      "label": {
+       "id": "Brunei",
+       "en": "Brunei",
+       "zh": "文莱"
+      },
+      "a": 56.9,
+      "b": 32.9
+     }
+    ],
+    "kepA": {
+     "id": "Kinerja sistem",
+     "en": "System performance",
+     "zh": "系统表现"
+    },
+    "kepB": {
+     "id": "Kesiapan transisi",
+     "en": "Transition readiness",
+     "zh": "转型准备度"
+    },
+    "ringkas": {
+     "nilai": 41.8,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  }
+ }
+}

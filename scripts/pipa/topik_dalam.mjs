@@ -13,13 +13,13 @@ export const T = (id, en) => ({ id, en });
 const S = (judul, penerbit, url, tanggal, bukti, lisensi) => ({ judul, penerbit, url, tanggal, tahun: Number(tanggal.slice(0, 4)), bukti, ...(lisensi ? { lisensi } : {}) });
 
 export const SUMBER_DALAM = {
-  d_proyek: S('Basis proyek METI (public/data/proyek.json: RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)', 'METI dan sumber primer per proyek', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-07', 'via-pihak-ketiga'),
-  d_org: S('Basis organisasi METI (public/data/organisasi.json; tiap organisasi membawa sumbernya sendiri)', 'METI', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
-  d_reg: S('Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
-  d_stat: S('Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi (public/data/statistik_pln.json)', 'Ditjen Ketenagalistrikan ESDM', 'https://gatrik.esdm.go.id/', '2026-11-07', 'resmi'),
-  d_pot: S('Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025 (public/data/peluang.json)', 'DEN, Kementerian ESDM', 'https://peraturan.bpk.go.id/Details/68772', '2026-11-07', 'resmi'),
-  d_pend: S('Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana, tiap butir membawa tautan sumbernya)', 'METI, ADB, World Bank, AIIB, JICA dan lain-lain', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
-  d_owid: S('Our World in Data energy-data (Ember Yearly Electricity Data), diiris ke data/topik_dunia/owid_negara.json', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', '2026-11-08', 'via-pihak-ketiga', 'CC BY 4.0'),
+  d_proyek: S('Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)', 'METI dan sumber primer per proyek', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-07', 'via-pihak-ketiga'),
+  d_org: S('Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)', 'METI', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
+  d_reg: S('Basis regulasi METI (naskah BPK JDIH)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
+  d_stat: S('Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi', 'Ditjen Ketenagalistrikan ESDM', 'https://gatrik.esdm.go.id/', '2026-11-07', 'resmi'),
+  d_pot: S('Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025', 'DEN, Kementerian ESDM', 'https://peraturan.bpk.go.id/Details/68772', '2026-11-07', 'resmi'),
+  d_pend: S('Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)', 'METI, ADB, World Bank, AIIB, JICA dan lain-lain', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
+  d_owid: S('Our World in Data energy-data (Ember Yearly Electricity Data)', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', '2026-11-08', 'via-pihak-ketiga', 'CC BY 4.0'),
 };
 
 const norm = (s) => String(s || '').toLowerCase().replace(/^provinsi\s+/, '').replace(/daerah istimewa/, 'di').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -121,7 +121,7 @@ export function bab10(id) {
     return { nama: p.nama, id: p.id, u: '/p/' + p.id, prov: p.lokasi?.provinsi || '-', kode: wil.get(norm(p.lokasi?.provinsi)) || null, mw: mwProyek(p), status: statusP(p), cod: Number.isFinite(cod) ? cod : null, pemilik: org ? org.nilai : (p.pihak?.pemilik || [])[0]?.nilai || '-', id_organisasi: org?.organisasi_id || null, uo: org?.organisasi_id ? '/o/' + org.organisasi_id : null, bukti: p.tingkat_bukti || '-' };
   });
   return { tipe: 'tabel', per: 10, judul: T(`Proyek ${K.nama} terbesar di basis METI`, `Largest ${K.nama} projects in the METI base`), sumber: ['d_proyek'], kolom: [
-    { k: 'nama', l: T('Proyek', 'Project'), url: 'u' }, { k: 'prov', l: T('Provinsi', 'Province') }, { k: 'kode', l: T('Kode BPS', 'BPS code') }, { k: 'mw', l: T('MW', 'MW'), num: true, d: 0 }, { k: 'status', l: T('Status', 'Status') }, { k: 'cod', l: T('Target COD', 'COD target'), num: true, d: 0 },
+    { k: 'nama', l: T('Proyek', 'Project'), url: 'u' }, { k: 'prov', l: T('Provinsi', 'Province') }, { k: 'kode', l: T('Kode BPS', 'BPS code') }, { k: 'mw', l: T('MW', 'MW'), num: true, d: 0 }, { k: 'status', l: T('Status', 'Status') }, { k: 'cod', l: T('Target COD', 'COD target') },
     { k: 'pemilik', l: T('Pemilik atau pengembang', 'Owner or developer'), url: 'uo' }, { k: 'bukti', l: T('Tingkat bukti', 'Evidence level') }],
   baris, catatan: T('Daftar diurutkan menurut kapasitas; "pemilik" dapat berupa status pengembang menurut RUPTL (PLN, IPP, SH-PLN), bukan nama perusahaan. Buka rincian dan sumber lewat id (jalur /proyek#<id>).', 'Sorted by capacity; "owner" may be a developer status per RUPTL (PLN, IPP, SH-PLN) rather than a company name. Open details and sources through id (path /proyek#<id>).') };
 }
@@ -261,13 +261,7 @@ export function ambilSumber(d, SUMBER, ...kunci) { for (const k of kunci) if (SU
 /* ---------- bab 14: kewajiban dan insentif umum (dari izin_kontrak.json dan insentif.json, tiap butir membawa pasalnya) ---------- */
 export function kewajibanUmum() {
   return P([
-    ['Badan usaha yang menjual listrik untuk kepentingan umum wajib memegang IUPTLU; izin ini berlaku paling lama 30 tahun dan dapat diperpanjang (Permen ESDM 11/2021 Pasal 11 dan 12).', 'A business selling electricity for the public interest must hold an IUPTLU licence, valid for up to 30 years and renewable (Energy Ministry Reg. 11/2021, Articles 11 and 12).'],
-    ['Pembangkit untuk kepentingan sendiri dengan total kapasitas lebih dari 500 kW dalam satu sistem instalasi wajib IUPTLS (paling lama 10 tahun, perpanjangan diajukan paling lambat 60 hari kerja sebelum berakhir); sampai 500 kW cukup menyampaikan laporan satu kali (Pasal 39 dan 40).', 'A captive plant above 500 kW in one installation needs an IUPTLS licence (up to 10 years, renewal filed at least 60 working days before expiry); up to 500 kW only a one-time report is needed (Articles 39 and 40).'],
-    ['Pembelian listrik PLN dari badan usaha memakai penunjukan langsung (paling lama 90 hari kalender) atau pemilihan langsung termasuk negosiasi harga (paling lama 180 hari kalender), dengan harga patokan tertinggi atau harga kesepakatan yang wajib disetujui Menteri (Perpres 112/2022 Pasal 5, 6, 15, 16).', 'PLN buys power from businesses by direct appointment (up to 90 calendar days) or direct selection including price negotiation (up to 180 calendar days), at the ceiling price or an agreed price that the Minister must approve (Presidential Reg. 112/2022, Articles 5, 6, 15 and 16).'],
-    ['Insentif yang dijanjikan Perpres 112/2022 Pasal 22 dan 23: insentif fiskal (PPh, bea masuk dan pajak impor, PBB), fasilitas pembiayaan atau penjaminan lewat BUMN, dan insentif nonfiskal; pemerintah daerah wajib mendukung sesuai kewenangannya.', 'Presidential Reg. 112/2022 Articles 22 and 23 promise fiscal incentives (income tax, import duty and tax, property tax), financing or guarantee facilities through state enterprises, and non-fiscal incentives; local governments must support within their authority.'],
-    ['Bea masuk barang modal pembangkit dapat dibebaskan (PMK 66/PMK.010/2015) bila barang belum diproduksi dalam negeri, belum memenuhi spesifikasi, atau belum mencukupi; permohonan lewat BKPM dengan rencana impor yang disahkan Dirjen Ketenagalistrikan dan realisasi impor paling lama 24 bulan.', 'Import duty on generation capital goods can be waived (MoF Reg. 66/PMK.010/2015) when goods are not made domestically, do not meet specifications, or are insufficient; applications go through BKPM with an import plan approved by the Director General of Electricity and imports must be realised within 24 months.'],
-    ['Tax holiday (PMK 130/PMK.010/2020) mengurangi PPh badan bagi usaha pionir menurut nilai investasi; apakah usaha pembangkit termasuk sektor pionir harus dicek di naskah, dan rincian persentasenya belum terbaca METI karena PDF pindai.', 'Tax holiday (MoF Reg. 130/PMK.010/2020) reduces corporate income tax for pioneer businesses by investment value; whether power generation counts as a pioneer sector must be checked in the text, and the percentages are not yet read by METI because the PDF is a scan.'],
-    ['Kewajiban penggunaan produk dalam negeri untuk infrastruktur ketenagalistrikan diatur Permen ESDM 11/2024; ambang TKDN per komponen belum dibaca METI sehingga proyek perlu memeriksa naskahnya sebelum menyusun penawaran.', 'Energy Ministry Reg. 11/2024 requires domestic products in electricity infrastructure; per-component TKDN thresholds are not yet read by METI, so projects must check the text before bidding.'],
+    ['Aturan izin usaha, kontrak jual beli listrik, insentif, dan TKDN berlaku sama untuk semua teknologi. Rinciannya beserta pasal ada di halaman Perizinan dan halaman Keuangan hijau.', 'Business licences, power purchase contracts, incentives and local content rules apply to every technology. Details with articles are on the Permits page and the Green finance page.'],
   ]);
 }
 
@@ -394,14 +388,14 @@ export function finalize(d, id) {
 
 export function pakaiDalam(d, id, SUMBER, opsi = {}) {
   Object.assign(d.sumber, SUMBER_DALAM, {
-    d_kap: S('IRENA, kapasitas dan pembangkitan terpasang Indonesia (public/data/kapasitas_tren.json)', 'IRENA', 'https://www.irena.org/Data', '2026-11-08', 'resmi', 'IRENA data terbuka'),
-    d_lcoe: S('IRENA LCOE dan harga modul via Our World in Data (public/data/biaya_listrik.json)', 'IRENA via Our World in Data', 'https://ourworldindata.org/grapher/levelized-cost-of-energy', '2026-11-08', 'via-pihak-ketiga', 'CC BY 4.0'),
-    d_target: S('Target KEN (PP 40/2025), RUKN (Kepmen ESDM 85.K/2025), RUPTL 2025-2034 (public/data/target.json, halaman tertera di berkas)', 'Pemerintah RI, ESDM, PLN', 'https://peraturan.bpk.go.id/Details/328789', '2026-11-07', 'resmi'),
-    d_lsp: S('Lembaga sertifikasi profesi BNSP dan skema EBT (public/data/prodi_pelatihan.json, situs BNSP)', 'BNSP, METI', 'https://bnsp.go.id/', '2026-11-07', 'resmi'),
-    d_inov: S('Basis inovasi METI (public/data/inovasi.json; tiap inovasi membawa sumbernya)', 'METI, kampus, BRIN dan startup', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
-    d_ins: S('Basis insentif METI (public/data/insentif.json: PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015', '2026-11-07', 'resmi'),
-    d_rpasok: S('Kebutuhan MW per tahun dari RUPTL 2025-2034 (public/data/rantai_pasok.json)', 'PLN, ESDM', 'https://gatrik.esdm.go.id/', '2026-11-07', 'resmi'),
-    d_izin: S('Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (public/data/izin_kontrak.json, tiap jawaban membawa pasalnya)', 'Pemerintah RI via BPK JDIH', 'https://peraturan.bpk.go.id/Details/225308', '2026-11-07', 'resmi'),
+    d_kap: S('IRENA, kapasitas dan pembangkitan terpasang Indonesia', 'IRENA', 'https://www.irena.org/Data', '2026-11-08', 'resmi', 'IRENA data terbuka'),
+    d_lcoe: S('IRENA LCOE dan harga modul via Our World in Data', 'IRENA via Our World in Data', 'https://ourworldindata.org/grapher/levelized-cost-of-energy', '2026-11-08', 'via-pihak-ketiga', 'CC BY 4.0'),
+    d_target: S('Target KEN (PP 40/2025), RUKN (Kepmen ESDM 85.K/2025), RUPTL 2025-2034 (halaman tertera di berkas)', 'Pemerintah RI, ESDM, PLN', 'https://peraturan.bpk.go.id/Details/328789', '2026-11-07', 'resmi'),
+    d_lsp: S('Lembaga sertifikasi profesi BNSP dan skema EBT (situs BNSP)', 'BNSP, METI', 'https://bnsp.go.id/', '2026-11-07', 'resmi'),
+    d_inov: S('Basis inovasi METI (tiap inovasi membawa sumbernya)', 'METI, kampus, BRIN dan startup', 'https://platformmeti.timitbnpb.workers.dev/direktori', '2026-11-08', 'via-pihak-ketiga'),
+    d_ins: S('Basis insentif METI (PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015', '2026-11-07', 'resmi'),
+    d_rpasok: S('Kebutuhan MW per tahun dari RUPTL 2025-2034', 'PLN, ESDM', 'https://gatrik.esdm.go.id/', '2026-11-07', 'resmi'),
+    d_izin: S('Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)', 'Pemerintah RI via BPK JDIH', 'https://peraturan.bpk.go.id/Details/225308', '2026-11-07', 'resmi'),
   });
   d.sumber.ed ||= { judul: 'Ringkasan editorial METI (penjelasan umum dan definisi; bukan kutipan pasal)', penerbit: 'METI', url: 'https://platformmeti.timitbnpb.workers.dev/metode', tanggal: '2026-11-08', tahun: 2026, bukti: 'editorial' };
   d.bab['8'] = bab8(id, d.bab['8']);

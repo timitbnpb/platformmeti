@@ -1,0 +1,654 @@
+{
+ "baris": [
+  {
+   "id": "lp-bcg-id-hambatan",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "harvey",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Penghambat transisi energi Indonesia menurut BCG, 2025",
+    "en": "BCG view of Indonesia's transition barriers, 2025",
+    "zh": "BCG眼中印尼能源转型的阻碍（2025）"
+   },
+   "tanya": {
+    "id": "Apa yang pada 2025 dinilai menghambat transisi energi Indonesia dibanding Jerman dan Texas?",
+    "en": "What was judged to hold back Indonesia's transition in 2025, compared with Germany and Texas?",
+    "zh": "与德国和得州相比，2025年哪些因素被认为阻碍印尼能源转型？"
+   },
+   "inti": {
+    "id": "faktor dinilai sebagai hambatan bagi Indonesia",
+    "en": "factors judged to be barriers for Indonesia",
+    "zh": "项因素被评为印尼的阻碍"
+   },
+   "satuan": {
+    "id": "dari 17",
+    "en": "of 17",
+    "zh": "/17"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya penilaian analis BCG tiga tingkat (hambatan, campuran, dorongan), bukan data terukur dan tanpa skor angka. Penilaian menunjukkan pengaruh faktor terhadap transisi, bukan kekuatan negara pada faktor itu. Ditampilkan 13 dari 17 faktor, termasuk ketujuh hambatan Indonesia. Bola kosong berarti hambatan, setengah berarti campuran, penuh berarti dorongan.",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. This is a three-level analyst judgement by BCG (barrier, mixed, enabler), not measured data and without numeric scores. It shows each factor's effect on the transition, not the country's strength in it. 13 of 17 factors are shown, including all seven Indonesian barriers. Empty ball means barrier, half means mixed, full means enabler.",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。此为BCG分析师的三级定性判断（阻碍、喜忧参半、推动），并非实测数据，也没有数值评分。表示该因素对转型的影响，而非国家在该项上的实力。17项中展示13项，包含印尼的全部七项阻碍。空球表示阻碍，半球表示喜忧参半，实球表示推动。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 32,
+   "tautan": [
+    "/kebijakan",
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-bcg-id-energi-primer",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Energi primer Indonesia, Jerman, dan Texas, 2025 ke 2045",
+    "en": "Primary energy: Indonesia, Germany and Texas, 2025 to 2045",
+    "zh": "印尼、德国与得州一次能源：2025至2045"
+   },
+   "tanya": {
+    "id": "Ke mana arah kebutuhan energi primer Indonesia sampai 2045 dibanding Jerman dan Texas?",
+    "en": "Where is Indonesia's primary energy demand heading to 2045 compared with Germany and Texas?",
+    "zh": "与德国和得州相比，到2045年印尼一次能源需求走向如何？"
+   },
+   "inti": {
+    "id": "kenaikan energi primer Indonesia dari 2025 ke 2045",
+    "en": "growth in Indonesia's primary energy from 2025 to 2045",
+    "zh": "印尼2025至2045年一次能源增幅"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "太瓦时"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya proyeksi energi primer (bukan produksi listrik). Sumber asal: Indonesia skenario JETP 2023, Jerman BDI dan BCG 2025, Texas EIA Reference Case; skenarionya berbeda sehingga hanya arahnya yang pantas dibandingkan. Di laporan, panel Jerman berlabel +25% padahal angkanya turun sekitar 24%; label itu tidak dipakai.",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. Projected primary energy (not electricity generation). Original sources: JETP 2023 for Indonesia, BDI and BCG 2025 for Germany, EIA Reference Case for Texas; scenarios differ, so compare direction only. The report labels the German panel +25% although the figures fall about 24%; that label is not used.",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。此为一次能源预测（非发电量）。原始来源：印尼为JETP 2023，德国为BDI与BCG 2025，得州为EIA参考情景；情景不同，只宜比较走向。报告中德国图标注+25%，但数值实际下降约24%，该标注未采用。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 32,
+   "tautan": [
+    "/target",
+    "/sektor"
+   ]
+  },
+  {
+   "id": "lp-bcg-permintaan-listrik",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Laju tumbuh listrik ASEAN dan dunia, 2020-2029 dan 2030-2039",
+    "en": "Electricity growth, ASEAN and world regions, 2020-2029 and 2030-2039",
+    "zh": "东盟与各地区电力增速：2020-2029与2030-2039"
+   },
+   "tanya": {
+    "id": "Seberapa cepat pembangkitan listrik ASEAN diperkirakan tumbuh dibanding wilayah lain sampai 2039?",
+    "en": "How fast is ASEAN power generation expected to grow versus other regions to 2039?",
+    "zh": "到2039年东盟发电量预计增速与其他地区相比如何？"
+   },
+   "inti": {
+    "id": "pertumbuhan tahunan ASEAN-6 pada 2020-2029",
+    "en": "annual ASEAN-6 growth in 2020-2029",
+    "zh": "东盟六国2020-2029年年均增速"
+   },
+   "satuan": {
+    "id": "% per tahun",
+    "en": "% per year",
+    "zh": "%/年"
+   },
+   "satuanNilai": {
+    "id": "% per tahun",
+    "en": "% per year",
+    "zh": "%/年"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya proyeksi laju tumbuh majemuk pembangkitan listrik, dibulatkan. Sumber asal: Energy Institute, Enerdata, EIA, IEA dan analisis BCG; skenario Enerfuture Base Case, EIA Reference Case, IEA STEPS. ASEAN di sini enam negara termasuk Indonesia, jadi bukan angka Indonesia dan tidak sebanding dengan laju per sistem di RUPTL.",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. Projected compound annual growth of power generation, rounded. Original sources: Energy Institute, Enerdata, EIA, IEA and BCG analysis; Enerfuture Base Case, EIA Reference Case, IEA STEPS. ASEAN means six countries including Indonesia, so it is not an Indonesian figure and not comparable with per-system RUPTL growth.",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。此为发电量年复合增速预测（取整）。原始来源：Energy Institute、Enerdata、EIA、IEA及BCG分析；情景为Enerfuture基准、EIA参考情景、IEA STEPS。东盟指含印尼在内的六国，并非印尼数据，也不能与RUPTL分系统增速对比。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 12,
+   "tautan": [
+    "/sistem",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-bcg-gas-tambahan",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Tambahan kapasitas PLTG per negara, 2023 sampai 2040",
+    "en": "Gas power capacity additions by country, 2023 to 2040",
+    "zh": "各国燃气发电新增装机：2023至2040"
+   },
+   "tanya": {
+    "id": "Berapa tambahan pembangkit gas Indonesia sampai 2040 dibanding negara lain?",
+    "en": "How much gas power will Indonesia add to 2040 compared with others?",
+    "zh": "到2040年印尼将新增多少燃气发电装机？"
+   },
+   "inti": {
+    "id": "tambahan pembangkit gas Indonesia; totalnya pada 2040 sekitar 1,5 kali 2023",
+    "en": "Indonesia's added gas power; the 2040 total is about 1.5 times 2023",
+    "zh": "印尼新增燃气装机；2040年总量约为2023年的1.5倍"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya proyeksi, dibulatkan per 5 GW. Sumber asal: Enerdata, Ember, Bloomberg, GlobalData, Reuters, GE Vernova. Platform mencatat tambahan gas RUPTL 2025-2034 sebesar 10,3 GW (kutipan IEEFA); rentang tahunnya berbeda sehingga tidak disandingkan.",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. Projection rounded to 5 GW. Original sources: Enerdata, Ember, Bloomberg, GlobalData, Reuters, GE Vernova. The platform records 10.3 GW of gas additions in RUPTL 2025-2034 (quoted from IEEFA); the periods differ, so they are not set side by side.",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。此为预测值，按5吉瓦取整。原始来源：Enerdata、Ember、Bloomberg、GlobalData、Reuters、GE Vernova。本平台记录RUPTL 2025-2034燃气新增10.3吉瓦（引自IEEFA），年份范围不同，故不并列比较。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 14,
+   "tautan": [
+    "/teknologi",
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-bcg-pltu-dunia",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Sepuluh negara dengan PLTU batu bara terbesar, laporan 2025",
+    "en": "Ten largest coal power fleets, 2025 report",
+    "zh": "煤电装机前十国家（2025年报告）"
+   },
+   "tanya": {
+    "id": "Di urutan berapa kapasitas PLTU batu bara Indonesia di dunia menurut laporan 2025?",
+    "en": "Where does Indonesia's coal fleet rank in the 2025 report?",
+    "zh": "2025年报告中印尼煤电装机排名第几？"
+   },
+   "inti": {
+    "id": "PLTU batu bara Indonesia, urutan kelima dunia",
+    "en": "Indonesia's coal capacity, fifth in the world",
+    "zh": "印尼煤电装机，居世界第五"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya data kapasitas terpasang dari IRENA, Global Energy Monitor, dan IEA; tahun datanya tidak tertulis di figur. Figur yang sama menunjukkan Indonesia tidak masuk sepuluh besar surya dan bayu (urutan kesepuluh 49 GW, sedangkan surya dan bayu Indonesia menurut platform sekitar 1,6 GW pada 2025).",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. Installed capacity data from IRENA, Global Energy Monitor and IEA; the data year is not stated in the figure. The same figure shows Indonesia outside the solar and wind top ten (tenth place is 49 GW; platform figures put Indonesian solar and wind at about 1.6 GW in 2025).",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。装机数据来自IRENA、Global Energy Monitor和IEA；图中未注明数据年份。同一图显示印尼未进入风光装机前十（第十名为49吉瓦；本平台数据显示印尼2025年风光约1.6吉瓦）。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 7,
+   "tautan": [
+    "/transisi-pltu",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "lp-bcg-biaya-modal",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Porsi biaya modal dalam biaya listrik Inggris, 2015 dan 2030",
+    "en": "Capital cost share of UK power system cost, 2015 and 2030",
+    "zh": "资本成本在英国电力系统成本中的占比：2015与2030"
+   },
+   "tanya": {
+    "id": "Seberapa besar bunga modal mengubah susunan biaya listrik pada 2030?",
+    "en": "How much does the cost of capital reshape power costs in 2030?",
+    "zh": "资金成本在2030年如何改变电力成本结构？"
+   },
+   "inti": {
+    "id": "porsi biaya modal pada 2030 bila WACC 10%",
+    "en": "capital cost share in 2030 at a 10% WACC",
+    "zh": "WACC为10%时2030年资本成本占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya pemodelan kasus Inggris, bukan Indonesia. Sumber asal: Aurora, Ofgem, NESO, IEA, model BCG XVector. Angka di figur bertanda perkiraan dan tidak selalu berjumlah 100%. WACC adalah rata-rata tertimbang biaya modal. Pelajarannya untuk Indonesia: biaya modal yang tinggi memberatkan sistem yang padat modal.",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. Modelled case for the United Kingdom, not Indonesia. Original sources: Aurora, Ofgem, NESO, IEA, BCG XVector model. Values are marked approximate and do not always sum to 100%. WACC is the weighted average cost of capital. The lesson for Indonesia: a high cost of capital weighs on capital-intensive systems.",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。此为英国的模型案例，并非印尼。原始来源：Aurora、Ofgem、NESO、IEA及BCG XVector模型。图中数值为约数，合计不一定为100%。WACC为加权平均资本成本。对印尼的启示：高资本成本使资本密集型系统负担更重。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 17,
+   "tautan": [
+    "/investasi",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-bcg-jaringan-ruang",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Ruang tambahan di jaringan listrik tanpa menarik kabel baru, 2025",
+    "en": "Extra grid headroom without new lines, 2025 report",
+    "zh": "不新建线路可释放的电网容量（2025年报告）"
+   },
+   "tanya": {
+    "id": "Langkah apa yang bisa menambah daya tampung jaringan listrik tanpa membangun saluran baru?",
+    "en": "Which steps can raise grid capacity without building new lines?",
+    "zh": "哪些措施无需新建线路即可提高电网容量？"
+   },
+   "inti": {
+    "id": "tambahan daya tampung paling banyak bila empat langkah dijalankan",
+    "en": "maximum extra capacity if all four steps are taken",
+    "zh": "四项措施全部实施时最多可增容量"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya perkiraan, dengan rujukan jaringan Eropa dan Amerika Serikat (Netbeheer Nederland, FERC, National Grid, ABB, NREL, ERCOT, Brattle, Duke), bukan jaringan PLN. Tiap batang adalah rentang tambahan terhadap kapasitas sekarang; menurut figur potensi gabungannya 125 sampai 145 bila sekarang 100.",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. Estimate drawing on European and US grids (Netbeheer Nederland, FERC, National Grid, ABB, NREL, ERCOT, Brattle, Duke), not the PLN grid. Each bar is a range of extra capacity over today; the figure puts the combined potential at 125 to 145 against 100 today.",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。此为估算值，依据欧美电网（Netbeheer Nederland、FERC、National Grid、ABB、NREL、ERCOT、Brattle、Duke），并非PLN电网。每条为相对现有容量的增量区间；图示综合潜力为125至145（现状为100）。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 25,
+   "tautan": [
+    "/jaringan",
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-bcg-biaya-naik",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Perkiraan biaya 2030 yang direvisi naik antara 2021 dan 2025",
+    "en": "2030 cost estimates revised upward between 2021 and 2025",
+    "zh": "2021至2025年间被上调的2030年成本预测"
+   },
+   "tanya": {
+    "id": "Teknologi apa yang perkiraan biaya 2030-nya kini jauh lebih mahal daripada dugaan 2021?",
+    "en": "Which technologies now look much costlier for 2030 than assumed in 2021?",
+    "zh": "哪些技术的2030年成本预测比2021年的判断高得多？"
+   },
+   "inti": {
+    "id": "kira-kira kenaikan perkiraan biaya PLTGU 2030",
+    "en": "approximate rise in the 2030 cost estimate for combined cycle gas",
+    "zh": "2030年燃气联合循环成本预测的大致升幅"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya perbandingan dua proyeksi biaya 2030 (harga konstan 2025) dari IRENA, BloombergNEF, IEA, operator jaringan, dan model BCG. Nilai tertulis: hidrogen hijau Eropa Tengah 3 menjadi 5-8 EUR/kg (ditulis lebih dari 2 kali, padahal batas bawahnya sekitar 1,7 kali), CCUS Texas 100 menjadi 120-130 USD/tCO2, gardu HVDC 0,9 menjadi 1,3-1,5 miliar EUR/GW, PLTGU 1.250 menjadi 2.400 USD/kW. Grafik memakai persen yang tertulis; 2 kali ditulis 100%. Kenaikan HVDC dan PLTGU mungkin sementara.",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. Comparison of two 2030 cost projections (constant 2025 prices) from IRENA, BloombergNEF, IEA, grid operators and BCG models. Stated values: Central European green hydrogen 3 to 5-8 EUR/kg (written as more than 2x, although the low end is about 1.7x), Texas CCUS 100 to 120-130 USD/tCO2, HVDC substations 0.9 to 1.3-1.5 billion EUR/GW, combined cycle 1,250 to 2,400 USD/kW. The chart uses the stated percentages, with 2x shown as 100%. The HVDC and combined cycle rises may be temporary.",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。此为IRENA、BloombergNEF、IEA、电网运营商和BCG模型的两版2030年成本预测对比（2025年不变价）。原文数值：中欧绿氢由3升至5-8欧元/千克（标为超过2倍，但下限约1.7倍），得州CCUS由100升至120-130美元/吨CO2，HVDC换流站由9亿升至13-15亿欧元/吉瓦，燃气联合循环由1250升至2400美元/千瓦。图中采用原文百分比，2倍记作100%。HVDC和联合循环涨价可能是暂时的。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 21,
+   "tautan": [
+    "/teknologi",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-bcg-pangkas-emisi",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "mekko",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Pemangkasan emisi 2050 menurut sektor dan daya saing biaya",
+    "en": "2050 emissions cuts by sector and cost competitiveness",
+    "zh": "2050年减排量按部门与成本竞争力划分"
+   },
+   "tanya": {
+    "id": "Berapa bagian pemangkasan emisi 2050 yang sudah atau segera bersaing secara biaya?",
+    "en": "How much of the 2050 emissions cut is cost competitive now or soon?",
+    "zh": "2050年所需减排中有多少现已或即将具备成本竞争力？"
+   },
+   "inti": {
+    "id": "dari pemangkasan emisi 2050 memakai teknologi yang sudah atau segera bersaing biaya",
+    "en": "of the 2050 emissions cut uses technology cost competitive now or soon",
+    "zh": "的2050年减排量可由现已或即将具成本竞争力的技术实现"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan The Energy Transition's Next Chapter, Boston Consulting Group, terbit September 2025. Jenisnya proyeksi dunia pada jalur 1,5 derajat C, persen dari mitigasi neto per tahun pada 2050. Sumber asal: IEA, IPCC, Höglund-Isaksson dkk. (2021). Daya saing dilihat dari pemilik aset, bukan biaya sistem. Angka 64% adalah jumlah teknologi yang bersaing; teks laporan menyebut sekitar 65% sudah atau segera layak. Dua butir bangunan yang tertulis di bawah 1% tidak digambar.",
+    "en": "The Energy Transition's Next Chapter, Boston Consulting Group, September 2025. World projection on a 1.5C pathway, share of net annual mitigation in 2050. Original sources: IEA, IPCC, Höglund-Isaksson et al. (2021). Competitiveness is from the asset owner's view, not system cost. The 64% is the sum of competitive items; the report text says about 65% is viable now or soon. Two buildings items written as below 1% are not drawn.",
+    "zh": "波士顿咨询公司《The Energy Transition's Next Chapter》，2025年9月发布。此为1.5摄氏度路径下的全球预测，为2050年年度净减排量占比。原始来源：IEA、IPCC、Höglund-Isaksson等（2021）。竞争力从资产所有者角度衡量，而非系统成本。64%为具竞争力项目之和；报告正文称约65%现已或即将可行。建筑部门两项低于1%的项目未绘出。"
+   },
+   "laporan": "bcg-next-2025",
+   "hlm": 26,
+   "tautan": [
+    "/teknologi",
+    "/karbon"
+   ]
+  },
+  {
+   "id": "lp-bcg-dana-jaringan",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Dana tahunan jaringan listrik setara surya dan bayu, sampai 2050",
+    "en": "Grid investment rivals solar and wind through 2050",
+    "zh": "到2050年电网投资与风光投资相当"
+   },
+   "tanya": {
+    "id": "Berapa dana jaringan listrik dunia dibanding pembangkit surya dan bayu sampai 2050 menurut kajian 2023?",
+    "en": "How does world grid investment compare with solar and wind to 2050, per the 2023 study?",
+    "zh": "据2023年研究，到2050年全球电网投资与风光投资相比如何？"
+   },
+   "inti": {
+    "id": "atau lebih kebutuhan dana jaringan listrik dunia sampai 2050",
+    "en": "or more in world grid investment needed to 2050",
+    "zh": "以上为到2050年全球电网投资需求"
+   },
+   "satuan": {
+    "id": "triliun USD",
+    "en": "trillion USD",
+    "zh": "万亿美元"
+   },
+   "satuanNilai": {
+    "id": "miliar USD per tahun",
+    "en": "billion USD per year",
+    "zh": "十亿美元/年"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan A Blueprint for the Energy Transition, Boston Consulting Group, terbit September 2023. Jenisnya proyeksi skenario IEA APS dan NZE, dengan sumber asal IEA, BloombergNEF, dan BCG; investasi jaringan dihitung dari skenario NZE. Batang menunjukkan rentang per tahun. Total sampai 2050: surya dan bayu 20 sampai 30 triliun, jaringan 21 sampai 27 triliun dolar AS. Angka dunia, bukan Indonesia.",
+    "en": "A Blueprint for the Energy Transition, Boston Consulting Group, September 2023. IEA APS and NZE scenario projections from IEA, BloombergNEF and BCG; grid investment is taken from NZE. Bars show annual ranges. Totals to 2050: solar and wind 20 to 30 trillion, grids 21 to 27 trillion US dollars. World figures, not Indonesia.",
+    "zh": "波士顿咨询公司《A Blueprint for the Energy Transition》，2023年9月发布。此为IEA APS和NZE情景预测，来源为IEA、BloombergNEF和BCG；电网投资取自NZE。条形表示年度区间。到2050年合计：风光20至30万亿美元，电网21至27万亿美元。为全球数据，并非印尼。"
+   },
+   "laporan": "bcg-blueprint-2023",
+   "hlm": 8,
+   "tautan": [
+    "/jaringan",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-bcg-rantai-pasok",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Nikel Indonesia dalam rantai pasok teknologi bersih, 2019 dan 2021",
+    "en": "Indonesian nickel in clean tech supply chains, 2019 and 2021",
+    "zh": "清洁技术供应链中的印尼镍（2019与2021）"
+   },
+   "tanya": {
+    "id": "Seberapa terpusat tambang, pemurnian, dan pabrik teknologi bersih di satu negara pada 2019 dan 2021?",
+    "en": "How concentrated were clean tech mining, refining and manufacturing in one country in 2019 and 2021?",
+    "zh": "2019和2021年清洁技术的开采、精炼与制造在单一国家的集中度如何？"
+   },
+   "inti": {
+    "id": "porsi Indonesia dalam nikel yang ditambang dunia pada 2019",
+    "en": "Indonesia's share of world mined nickel in 2019",
+    "zh": "2019年印尼占全球镍开采量的份额"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan A Blueprint for the Energy Transition, Boston Consulting Group, terbit September 2023. Jenisnya data dari IEA dan BP: ekstraksi dan pemurnian 2019, manufaktur 2021. Porsi ini sudah banyak berubah; catatan platform menyebut sekitar 67% nikel tertambang pada 2025 dari sumber media yang mengutip USGS dan belum diverifikasi, jadi tidak disandingkan. Dipilih 10 dari 15 baris.",
+    "en": "A Blueprint for the Energy Transition, Boston Consulting Group, September 2023. IEA and BP data: extraction and refining 2019, manufacturing 2021. Shares have moved a lot since; a platform note mentions about 67% of mined nickel in 2025 from a media source quoting USGS, unverified, so it is not set side by side. 10 of 15 rows are shown.",
+    "zh": "波士顿咨询公司《A Blueprint for the Energy Transition》，2023年9月发布。数据来自IEA和BP：开采与精炼为2019年，制造为2021年。此后份额变化很大；本平台备注称2025年约67%的镍开采来自印尼，出自引用USGS的媒体报道且未经核实，故不并列。15行中选取10行。"
+   },
+   "laporan": "bcg-blueprint-2023",
+   "hlm": 18,
+   "tautan": [
+    "/rantai-global",
+    "/baterai-ev"
+   ]
+  },
+  {
+   "id": "lp-bcg-lima-tuas",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "wafel",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Lima tuas teknologi penghapus emisi energi sampai 2050",
+    "en": "Five technology levers to cut energy emissions by 2050",
+    "zh": "2050年前削减能源排放的五大技术杠杆"
+   },
+   "tanya": {
+    "id": "Tuas teknologi mana yang memikul pemangkasan CO2 energi terbesar sampai 2050?",
+    "en": "Which technology levers carry the most energy CO2 cuts to 2050?",
+    "zh": "到2050年哪些技术杠杆承担最多的能源CO2减排？"
+   },
+   "inti": {
+    "id": "dipikul listrik bersih, efisiensi, dan elektrifikasi",
+    "en": "delivered by clean power, efficiency and electrification",
+    "zh": "由清洁电力、能效和电气化承担"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan A Blueprint for the Energy Transition, Boston Consulting Group, terbit September 2023. Jenisnya skenario dunia IEA Net Zero Emissions by 2050 yang diolah BCG, bukan perkiraan kejadian dan bukan jalur Indonesia. Angka 71% adalah jumlah tiga tuas pertama (26, 23, 22).",
+    "en": "A Blueprint for the Energy Transition, Boston Consulting Group, September 2023. World scenario from IEA Net Zero Emissions by 2050 as processed by BCG; not a forecast and not an Indonesian pathway. The 71% is the sum of the first three levers (26, 23, 22).",
+    "zh": "波士顿咨询公司《A Blueprint for the Energy Transition》，2023年9月发布。此为BCG整理的IEA 2050净零排放全球情景，并非预测，也不是印尼路径。71%为前三项杠杆之和（26、23、22）。"
+   },
+   "laporan": "bcg-blueprint-2023",
+   "hlm": 9,
+   "tautan": [
+    "/teknologi",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-bcg-celah-dana",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Kekurangan investasi energi 2021-2030 dalam dua skenario",
+    "en": "Energy investment gap 2021-2030 under two scenarios",
+    "zh": "两种情景下2021-2030年能源投资缺口"
+   },
+   "tanya": {
+    "id": "Di bagian mana dana transisi 2021-2030 paling kurang menurut kajian 2023?",
+    "en": "Where is 2021-2030 transition money shortest, per the 2023 study?",
+    "zh": "据2023年研究，2021-2030年转型资金缺口最大在哪里？"
+   },
+   "inti": {
+    "id": "kekurangan dana dunia sampai 2030 pada skenario nol emisi bersih",
+    "en": "world funding gap to 2030 in the net zero scenario",
+    "zh": "净零情景下到2030年的全球资金缺口"
+   },
+   "satuan": {
+    "id": "triliun USD",
+    "en": "trillion USD",
+    "zh": "万亿美元"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan A Blueprint for the Energy Transition, Boston Consulting Group, terbit September 2023. Jenisnya proyeksi dari IEA NZE, target perusahaan, dan asumsi model BCG. APS adalah skenario janji yang diumumkan, NZE nol emisi bersih. Rencana investasi 19 triliun dolar AS, kebutuhan 30 triliun (APS) dan 37 triliun (NZE). Nilai minus berarti rencana melebihi kebutuhan. Angka dunia, data sebelum 2023.",
+    "en": "A Blueprint for the Energy Transition, Boston Consulting Group, September 2023. Projection from IEA NZE, company targets and BCG model assumptions. APS is announced pledges, NZE net zero. Planned investment 19 trillion US dollars against needs of 30 trillion (APS) and 37 trillion (NZE). Negative values mean plans exceed need. World figures, pre-2023 data.",
+    "zh": "波士顿咨询公司《A Blueprint for the Energy Transition》，2023年9月发布。此为基于IEA NZE、企业目标和BCG模型假设的预测。APS为已宣布承诺情景，NZE为净零情景。计划投资19万亿美元，需求为30万亿（APS）和37万亿（NZE）。负值表示计划超过需求。为全球数据，基于2023年前数据。"
+   },
+   "laporan": "bcg-blueprint-2023",
+   "hlm": 16,
+   "tautan": [
+    "/investasi",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-bcg-ppa-atau-milik",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "PLTS kawasan 90 MW: PPA atau milik sendiri, ilustrasi Saudi 2026",
+    "en": "90 MW district solar: PPA or ownership, Saudi case 2026",
+    "zh": "90兆瓦园区光伏：购电协议还是自持（沙特2026）"
+   },
+   "tanya": {
+    "id": "Apa beda biaya dan hasil PLTS kawasan bila dimiliki sendiri atau lewat PPA pihak ketiga pada 2026?",
+    "en": "How do cost and return differ between owning district solar and a third-party PPA in 2026?",
+    "zh": "2026年园区光伏自持与第三方购电协议在成本和收益上有何不同？"
+   },
+   "inti": {
+    "id": "atau lebih tinggi imbal jangka panjang bila memiliki sendiri",
+    "en": "or more in higher long-term value from owning",
+    "zh": "以上为自持带来的长期收益增幅"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "juta SAR",
+    "en": "million SAR",
+    "zh": "百万沙特里亚尔"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Laporan Mega-Projects Powered by Renewables, Boston Consulting Group, terbit Juli 2026. Jenisnya ilustrasi model, bukan hasil proyek: PLTS atap, carport, dan peneduh jalur sepeda 90 MW di Arab Saudi, penghematan dihitung selama 25 tahun; tingkat diskonto untuk portofolio ini tidak tertulis. Teks menyebut memiliki sendiri 35 sampai 50% lebih tinggi. Tarif, iradiasi, dan aturan Indonesia berbeda, jadi angkanya tidak bisa dipindahkan.",
+    "en": "Mega-Projects Powered by Renewables, Boston Consulting Group, July 2026. A model illustration, not project results: 90 MW of rooftop, carport and bike-lane shade solar in Saudi Arabia, savings over 25 years; no discount rate is stated for this portfolio. The text puts ownership 35 to 50% higher. Indonesian tariffs, irradiation and rules differ, so the figures do not transfer.",
+    "zh": "波士顿咨询公司《Mega-Projects Powered by Renewables》，2026年7月发布。此为模型示例而非项目实绩：沙特90兆瓦屋顶、车棚和自行车道遮阳光伏，节省额按25年计算；该组合未注明折现率。正文称自持高出35至50%。印尼电价、辐照和规则不同，数值不能照搬。"
+   },
+   "laporan": "bcg-saudi",
+   "hlm": 7,
+   "tautan": [
+    "/surya",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-bcg-ambang-surya-diesel",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_bcg.json"
+   ],
+   "judul": {
+    "id": "Ambang biaya agar surya bersaing, perkiraan McKinsey 2012",
+    "en": "Cost thresholds for solar to compete, McKinsey 2012",
+    "zh": "光伏具竞争力的成本门槛（麦肯锡2012）"
+   },
+   "tanya": {
+    "id": "Di pasar mana surya paling mudah bersaing menurut perkiraan 2012?",
+    "en": "In which market did solar compete most easily, per the 2012 estimate?",
+    "zh": "按2012年估计，光伏在哪类市场最易具备竞争力？"
+   },
+   "inti": {
+    "id": "atau lebih ambang di jaringan kecil berdiesel, jauh di atas pembangkit besar",
+    "en": "or more is the threshold in small diesel grids, far above large plants",
+    "zh": "以上为小型柴油电网的门槛，远高于大型电站"
+   },
+   "satuan": {
+    "id": "sen USD per kWh",
+    "en": "US cents per kWh",
+    "zh": "美分/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Artikel Solar power: Darkest before dawn, McKinsey & Company, terbit 2012. Jenisnya perkiraan 2012 tentang biaya listrik surya per kWh yang perlu dicapai agar menarik secara ekonomi di tiap pasar, bukan biaya yang sudah tercapai; data lama, bukan keadaan sekarang. Asumsi platform untuk dedieselisasi (biaya PLTS dan baterai, 14 sampai 24 sen, hipotesis 2026) tidak disandingkan karena definisinya berbeda.",
+    "en": "Solar power: Darkest before dawn, McKinsey & Company, 2012. A 2012 estimate of the solar cost per kWh needed to be economically attractive in each market, not a cost already reached; old data, not today's state. The platform's de-dieselisation assumption (solar plus battery cost, 14 to 24 cents, hypothesis 2026) is not set side by side because the definition differs.",
+    "zh": "麦肯锡《Solar power: Darkest before dawn》，2012年发布。此为2012年对各市场光伏需达到何种度电成本才具经济吸引力的估计，并非已实现的成本；为旧数据，不代表现状。本平台柴油替代假设（光伏加储能成本14至24美分，2026年假说）定义不同，故不并列。"
+   },
+   "laporan": "mck-surya",
+   "hlm": 7,
+   "tautan": [
+    "/surya",
+    "/akses-energi"
+   ]
+  }
+ ]
+}

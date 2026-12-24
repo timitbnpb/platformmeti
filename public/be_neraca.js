@@ -10,7 +10,7 @@ const TAHUN = [2025, 2026, 2027, 2028], TUMBUH = { 0: "t0", 50: "t50", 100: "t10
 let st = { sel: "hli-catl1", bess: "tanpa", kwh: "45", g: "50" };
 const dasar = () => {
   const P = X.be?.penjualan; if (!P) return null;
-  const bev = P.bev.at(-1), el = P.elektrifikasi.at(-1), mo = P.motor.at(-1);
+  const bev = P.bev.filter((x) => !x.periode).at(-1), el = P.elektrifikasi.at(-1), mo = P.motor.at(-1);
   return { th: bev.tahun, bev: bev.unit, lain: Math.max(0, el.unit - bev.unit), motor: mo.unit };
 };
 export function hitung(s = st) {

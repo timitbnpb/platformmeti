@@ -7,7 +7,7 @@ const urut = () => B.pb.rujukan.pembangkit_status_urut;
 function tabProyek() {
   const el = document.getElementById("pbm-p-tab"); if (!el) return;
   const baris = proyekPB().filter((p) => !st || p.status === st);
-  tabel(el, { satuan: "pbm.u.proyek", per: 10, urutAwal: 2, menurun: true, kolom: [
+  tabel(el, { satuan: "pbm.u.proyek_k", per: 10, urutAwal: 2, menurun: true, kolom: [
     { label: t("pbm.c.pltp"), v: (p) => p.nama, f: (p) => `<span class="rg3-idk"><b>${p.url ? luar(p.url, p.nama) : esc(p.nama)}</b><small>${esc(p.prov || "")}</small></span>` },
     { label: t("pbm.c.status"), v: (p) => p.status, f: (p) => pil("pbm.st.", p.status) },
     { label: t("pbm.c.mw"), num: true, v: (p) => p.mw ?? -1, f: (p) => (p.mw != null ? `<b>${esc(num(p.mw, 0))}</b>` : "-") },

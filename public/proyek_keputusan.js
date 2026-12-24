@@ -92,7 +92,7 @@ export async function pasangKeputusan(SEMUA, wadah, tglProyek) {
     const berhenti = r.st !== "beroperasi" && (r.st === "dibatalkan" || (r.p.status || []).some((s) => /tunda|henti|mangkrak/i.test(s.status_asli || "")));
     if (r.telat > 0 && r.st !== "dibatalkan") gol.push("a");
     if (berhenti) gol.push("b");
-    if (!["beroperasi", "dibatalkan"].includes(r.st) && (!k || k.tgl < batas)) gol.push("c");
+    if (!["beroperasi", "dibatalkan"].includes(r.st) && k && k.tgl < batas) gol.push("c");   // tanpa berita sama sekali bukan tanda risiko
     if (gol.length) JR.push({ ...r, gol, kab: k, kabTgl: k ? k.tgl : null });
   }
   const J = { gol: "", tek: "", prov: "", k: "telat", arah: -1, hal: 1 };

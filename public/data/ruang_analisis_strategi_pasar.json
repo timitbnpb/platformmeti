@@ -1,0 +1,407 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "jumlah": 9,
+ "baris": [
+  {
+   "id": "st-lcoe-bpp",
+   "grup": "teknologi",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "rentang",
+   "sumber": [
+    "biaya_listrik.json",
+    "biaya_bangun.json",
+    "investasi.json"
+   ],
+   "judul": {
+    "id": "Biaya listrik tiap teknologi dibandingkan BPP nasional",
+    "en": "Cost of power by technology against national generation cost",
+    "zh": "各技术度电成本与全国发电成本对比"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang biaya listriknya bisa di bawah biaya pokok pembangkitan PLN?",
+    "en": "Which technologies can cost less than PLN's average generation cost?",
+    "zh": "哪些技术的度电成本可低于PLN平均发电成本？"
+   },
+   "inti": {
+    "id": "teknologi yang biaya tengahnya di bawah BPP",
+    "en": "technologies whose central cost is below generation cost",
+    "zh": "项技术的中值成本低于发电成本"
+   },
+   "satuan": {
+    "id": "dari 5",
+    "en": "of 5",
+    "zh": "/5"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Biaya listrik sepanjang umur (LCOE) dihitung dengan rumus Kotak alat, bunga 8% dan Rp16.000 per USD. Biaya modal terendah, tengah, dan tertinggi: IRENA 2024 dunia untuk surya, PLTA, dan bayu; angka Asia untuk PLTM; angka Indonesia untuk nilai tengah panas bumi, dengan rentang panas bumi dari Lazard 2026 (Amerika Serikat). Angka tertinggi PLTM tidak tersedia, disamakan dengan nilai tengah. Faktor kapasitas, biaya operasi, dan umur dari model proyek. BPP nasional menurut Kepmen ESDM untuk tahun 2020. Rentang hanya mencerminkan biaya modal, bukan lokasi tertentu.",
+    "en": "Levelised cost from the site's calculator formula, 8% discount rate, Rp16,000 per USD. Low, central and high capital cost: IRENA 2024 world for solar, large hydro and wind; Asia for small hydro; Indonesia for the geothermal central value, with its range from Lazard 2026 (United States). No high figure exists for small hydro, so it equals the central one. Capacity factor, O&M and life from the project models. National generation cost is the ministerial decree figure for 2020. The range reflects capital cost only, not a specific site."
+   },
+   "tautan": [
+    "/teknologi",
+    "/investasi"
+   ],
+   "satuanNilai": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   }
+  },
+  {
+   "id": "st-ruptl-biaya",
+   "grup": "kebijakan",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "biaya",
+   "sumber": [
+    "dokumen/ruptl-2025-2034.json",
+    "biaya_listrik.json",
+    "investasi.json"
+   ],
+   "judul": {
+    "id": "Tambahan pembangkit terbarukan RUPTL menurut biaya listriknya",
+    "en": "RUPTL renewable additions by cost of power",
+    "zh": "按度电成本排列的RUPTL可再生能源新增装机"
+   },
+   "tanya": {
+    "id": "Berapa besar tambahan terbarukan RUPTL yang biaya listriknya di bawah BPP?",
+    "en": "How much of the planned renewable capacity costs less than generation cost?",
+    "zh": "规划可再生能源中有多少成本低于发电成本？"
+   },
+   "inti": {
+    "id": "dari MW yang dibandingkan berbiaya di bawah BPP",
+    "en": "of compared MW cost less than generation cost",
+    "zh": "的对比装机成本低于发电成本"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Lebar: tambahan 2025-2034 skenario RE Base RUPTL 2025 untuk PLTS, PLTA, PLTM, bayu, dan panas bumi. PLTS dengan baterai, pompa simpan, baterai, bioenergi, dan sampah tidak dibandingkan karena biaya listriknya tidak tersedia. Tinggi: LCOE model proyek (anggapan bunga 8%, Rp16.000 per USD). Acuan: BPP nasional Kepmen ESDM tahun 2020. Biaya jaringan dan cadangan tidak dihitung.",
+    "en": "Width: 2025-2034 additions, RUPTL 2025 RE Base, for solar, large and small hydro, wind and geothermal. Solar with battery, pumped storage, batteries, bioenergy and waste are left out for lack of a cost figure. Height: project model LCOE (8% discount rate, Rp16,000 per USD). Reference: 2020 national generation cost. Grid and reserve costs excluded."
+   },
+   "tautan": [
+    "/sistem",
+    "/teknologi"
+   ],
+   "satuanNilai": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   }
+  },
+  {
+   "id": "st-bpp-sistem",
+   "grup": "wilayah",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "biaya",
+   "sumber": [
+    "sistem_pln.json",
+    "biaya_listrik.json",
+    "keuangan.json"
+   ],
+   "judul": {
+    "id": "Biaya pokok pembangkitan tiap sistem PLN dan besarnya produksi",
+    "en": "Generation cost and output of each PLN system",
+    "zh": "PLN各系统的发电成本与发电量"
+   },
+   "tanya": {
+    "id": "Berapa besar listrik dihasilkan di sistem yang biayanya di atas harga patokan surya?",
+    "en": "How much power is generated where cost exceeds the solar ceiling price?",
+    "zh": "多少电量产自成本高于光伏上限电价的系统？"
+   },
+   "inti": {
+    "id": "dari produksi berada di sistem ber-BPP di atas patokan dasar surya",
+    "en": "of output is in systems costing more than the base solar ceiling",
+    "zh": "的发电量位于成本高于光伏基础上限价的系统"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Lebar: produksi listrik tiap sistem tahun 2024. Tinggi: rata-rata sederhana BPP wilayah di dalam sistem menurut Kepmen ESDM untuk tahun 2020, tanpa bobot produksi. Acuan: harga patokan dasar PLTS di atas 20 MW tahun 1-10 (Perpres 112/2022) tanpa faktor lokasi, kurs 2020. Patokan itu tidak mencakup baterai.",
+    "en": "Width: 2024 output of each system. Height: simple average of the area generation costs inside each system for 2020, not weighted by output. Reference: base ceiling price for solar above 20 MW, years 1-10 (Presidential Regulation 112/2022), no location factor, 2020 exchange rate. It does not include storage."
+   },
+   "tautan": [
+    "/sistem"
+   ],
+   "satuanNilai": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   }
+  },
+  {
+   "id": "st-biaya-emisi",
+   "grup": "kebijakan",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "biaya",
+   "sumber": [
+    "dokumen/ruptl-2025-2034.json",
+    "biaya_listrik.json",
+    "investasi.json",
+    "karbon_pasar.json"
+   ],
+   "judul": {
+    "id": "Biaya menurunkan emisi lewat tambahan pembangkit RUPTL",
+    "en": "Cost of cutting emissions with RUPTL additions",
+    "zh": "以RUPTL新增装机减排的成本"
+   },
+   "tanya": {
+    "id": "Berapa banyak emisi bisa diturunkan dengan biaya di bawah nol terhadap BPP?",
+    "en": "How much emission can be cut at below zero cost against generation cost?",
+    "zh": "相对发电成本，有多少减排量成本为负？"
+   },
+   "inti": {
+    "id": "dari potensi penurunan emisi lebih murah daripada BPP",
+    "en": "of the potential cut is cheaper than current generation cost",
+    "zh": "的减排潜力低于现行发电成本"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Perkiraan kasar. Biaya per ton = (LCOE dikurangi BPP nasional 2020) dibagi intensitas emisi jaringan Jawa-Bali 2025 turunan RUPTL, bukan faktor emisi resmi. Penurunan setahun = tambahan MW RUPTL 2025-2034 kali faktor kapasitas kali intensitas itu. Emisi pembangkit terbarukan dianggap nol. Biaya jaringan, baterai, dan perubahan BPP tidak dihitung.",
+    "en": "Rough estimate. Cost per tonne = (LCOE minus 2020 national generation cost) divided by the 2025 Java-Bali grid intensity derived from RUPTL, not an official emission factor. Annual cut = RUPTL 2025-2034 added MW times capacity factor times that intensity. Renewable emissions taken as zero. Grid, storage and changes in generation cost excluded."
+   },
+   "tautan": [
+    "/karbon",
+    "/sistem"
+   ],
+   "satuanNilai": {
+    "id": "ribu Rp per tCO2e",
+    "en": "Rp thousand per tCO2e",
+    "zh": "千印尼盾/吨"
+   }
+  },
+  {
+   "id": "st-tornado-lcoe",
+   "grup": "teknologi",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "tornado",
+   "sumber": [
+    "biaya_listrik.json",
+    "biaya_bangun.json",
+    "investasi.json"
+   ],
+   "judul": {
+    "id": "Anggapan yang paling menggeser biaya listrik PLTS",
+    "en": "Assumptions that move utility solar cost the most",
+    "zh": "对大型光伏度电成本影响最大的假设"
+   },
+   "tanya": {
+    "id": "Anggapan mana yang paling mengubah biaya listrik PLTS skala utilitas?",
+    "en": "Which assumption changes utility solar cost of power the most?",
+    "zh": "哪个假设对大型光伏度电成本影响最大？"
+   },
+   "inti": {
+    "id": "selisih terlebar antara anggapan rendah dan tinggi",
+    "en": "widest gap between the low and high assumption",
+    "zh": "高低假设间的最大差距"
+   },
+   "satuan": {
+    "id": "Rp/kWh",
+    "en": "Rp/kWh",
+    "zh": "印尼盾/千瓦时"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Dasar: biaya modal tengah IRENA 2024, faktor kapasitas, biaya operasi, dan umur dari model proyek, bunga 8%, Rp16.000 per USD; rumus LCOE Kotak alat. Biaya modal diuji pada persentil 5 dan 95 IRENA. Rentang bunga, faktor kapasitas, umur, dan biaya operasi adalah pilihan penyusun. Satu anggapan diubah setiap kali.",
+    "en": "Base: IRENA 2024 central capital cost, project model capacity factor, O&M and life, 8% discount rate, Rp16,000 per USD; calculator LCOE formula. Capital cost tested at IRENA 5th and 95th percentiles. Other ranges are our own choice. One assumption changes at a time."
+   },
+   "tautan": [
+    "/teknologi",
+    "/alat"
+   ]
+  },
+  {
+   "id": "st-tornado-irr",
+   "grup": "proyek",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "tornado",
+   "sumber": [
+    "biaya_bangun.json",
+    "investasi.json",
+    "keuangan.json",
+    "peluang.json"
+   ],
+   "judul": {
+    "id": "Anggapan yang paling menggeser IRR proyek PLTS 10 MW",
+    "en": "Assumptions that move a 10 MW solar project's IRR the most",
+    "zh": "对10兆瓦光伏项目IRR影响最大的假设"
+   },
+   "tanya": {
+    "id": "Pada harga patokan, apa yang paling mengubah tingkat pengembalian proyek PLTS?",
+    "en": "At the ceiling tariff, what changes a solar project's return the most?",
+    "zh": "按上限电价，什么对光伏项目回报影响最大？"
+   },
+   "inti": {
+    "id": "selisih IRR terlebar antara anggapan rendah dan tinggi",
+    "en": "widest IRR gap between the low and high assumption",
+    "zh": "IRR高低假设间的最大差距"
+   },
+   "satuan": {
+    "id": "poin persen",
+    "en": "percentage points",
+    "zh": "个百分点"
+   },
+   "desimal": 1,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "IRR proyek sebelum pajak, tanpa degradasi dan eskalasi, memakai rumus PJBL Kotak alat; porsi utang tidak mengubah IRR proyek. Harga: patokan PLTS kelas 10 MW (Perpres 112/2022) sebagai batas atas yang dianggap dipakai penuh. Dasar faktor lokasi Jawa; faktor tertinggi untuk Papua. Faktor lokasi hanya berlaku tahun 1-10. Biaya modal: IRENA 2024. Rentang lain pilihan penyusun.",
+    "en": "Pre-tax project IRR without degradation or escalation, using the calculator's power purchase formula; debt share does not change project IRR. Tariff: the 10 MW solar ceiling (Presidential Regulation 112/2022), assumed paid in full. Base uses the Java location factor; the highest is Papua's. The factor applies to years 1-10 only. Capital cost: IRENA 2024. Other ranges are our own choice."
+   },
+   "tautan": [
+    "/investasi",
+    "/alat"
+   ],
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   }
+  },
+  {
+   "id": "st-aliran-dana",
+   "grup": "pelaku",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "aliran",
+   "sumber": [
+    "pendanaan_internasional.json"
+   ],
+   "judul": {
+    "id": "Dana energi dari luar negeri: pemberi, bidang, dan teknologi",
+    "en": "Foreign energy finance: funder, area and technology",
+    "zh": "境外能源资金：出资方、领域与技术"
+   },
+   "tanya": {
+    "id": "Dari siapa dana energi untuk Indonesia datang, untuk bidang dan teknologi apa?",
+    "en": "Who funds Indonesia's energy, for which area and technology?",
+    "zh": "印尼能源资金来自谁，投向哪个领域和技术？"
+   },
+   "inti": {
+    "id": "dari komitmen tercatat berasal dari pemberi terbesar",
+    "en": "of recorded commitments come from the largest funder",
+    "zh": "的记录承诺额来自最大出资方"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Komitmen dalam data bantuan terbuka IATI (dibaca 2026), dikalikan porsi energi tiap kegiatan, semua tahun komitmen dijumlah. Program regional dan global dipisahkan dari gambar ini berdasarkan namanya, jadi perkiraan. Bidang dari kode sektor OECD. Teknologi dibaca dari kata di judul kegiatan. Sumber tidak mencatat bentuk dana (hibah atau pinjaman), dan tidak semua pemberi melapor.",
+    "en": "IATI open aid data commitments (read 2026) times each activity's energy share, all commitment years summed. Regional and global programmes are set aside by name, so this is approximate. Area from OECD sector codes. Technology read from words in the activity title. The source does not record grant or loan, and not every funder reports."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "satuanNilai": {
+    "id": "USD miliar",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   }
+  },
+  {
+   "id": "st-harga-dunia",
+   "grup": "teknologi",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "panel",
+   "sumber": [
+    "harga_komponen.json",
+    "biaya_listrik.json"
+   ],
+   "judul": {
+    "id": "Harga modul, baterai, dan listrik surya serta bayu dunia",
+    "en": "World module and battery prices, solar and wind power cost",
+    "zh": "全球组件与电池价格及风光度电成本"
+   },
+   "tanya": {
+    "id": "Seberapa cepat harga teknologi turun di dunia sejak 2010?",
+    "en": "How fast have technology costs fallen worldwide since 2010?",
+    "zh": "2010年以来全球技术成本下降多快？"
+   },
+   "inti": {
+    "id": "penurunan harga modul surya sejak 2010",
+    "en": "fall in solar module price since 2010",
+    "zh": "2010年以来光伏组件价格降幅"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Harga modul dan LCOE rata-rata dunia: IRENA lewat Our World in Data; harga pak baterai: BloombergNEF 2025. Dolar nominal atau tetap mengikuti sumbernya, jadi antar panel hanya arahnya yang dibandingkan. Harga modul sejak 2010 adalah tolok pasar Eropa. Bukan harga di Indonesia.",
+    "en": "Module price and world average LCOE: IRENA via Our World in Data; battery pack price: BloombergNEF 2025. Nominal or constant dollars as each source states, so compare direction only across panels. Module prices since 2010 are a European market benchmark. Not Indonesian prices."
+   },
+   "tautan": [
+    "/teknologi"
+   ],
+   "satuanNilai": {
+    "id": "satuan di judul panel",
+    "en": "unit in panel title",
+    "zh": "单位见标题"
+   }
+  },
+  {
+   "id": "st-patokan",
+   "grup": "kebijakan",
+   "modul": "paket_strategi_pasar",
+   "bentuk": "rentang",
+   "sumber": [
+    "keuangan.json",
+    "peluang.json",
+    "biaya_listrik.json"
+   ],
+   "judul": {
+    "id": "Harga patokan tertinggi Perpres 112/2022 tiap teknologi",
+    "en": "Presidential Regulation 112/2022 ceiling tariffs by technology",
+    "zh": "112/2022号总统条例各技术上限电价"
+   },
+   "tanya": {
+    "id": "Sejauh mana harga patokan berubah menurut kapasitas dan lokasi?",
+    "en": "How far do ceiling tariffs vary with size and location?",
+    "zh": "上限电价随规模与地点变化多大？"
+   },
+   "inti": {
+    "id": "patokan tertinggi",
+    "en": "highest ceiling",
+    "zh": "最高上限电价"
+   },
+   "satuan": {
+    "id": "sen USD/kWh",
+    "en": "US cents/kWh",
+    "zh": "美分/千瓦时"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Tahun 1-10, Perpres 112/2022. Ujung kiri: kelas kapasitas termurah dengan faktor lokasi terendah. Ujung kanan: kelas termahal dengan faktor lokasi tertinggi. Skema ekspansi, multiguna, pembelian uap, dan proyek yang dibangun pemerintah tidak ikut. Acuan: BPP nasional 2020 dalam dolar.",
+    "en": "Years 1-10, Presidential Regulation 112/2022. Left end: cheapest capacity class times the lowest location factor. Right end: dearest class times the highest factor. Expansion, multipurpose, steam purchase and government-built schemes are excluded. Reference: 2020 national generation cost in US cents."
+   },
+   "tautan": [
+    "/teknologi",
+    "/investasi"
+   ]
+  }
+ ]
+}

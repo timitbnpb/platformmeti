@@ -3,6 +3,7 @@
 // Pakai: node scripts/pipa/topik_hidro.mjs [--selftest]
 // Aturan: tiap klaim bersumber (kunci peta sumber); analisis sendiri berlabel "Analisis METI (Hipotesis)"; bab tanpa data dikosongkan; kasus yang menyebut pihak wajib hak jawab.
 import fs from 'node:fs';
+import { bersih as rapikan } from './topik_bersih.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validasi } from './topik_surya.mjs';
@@ -41,16 +42,16 @@ const KOL_ASEAN = (lab, labEn) => [{ k: 'n', l: T('Negara', 'Country') }, { k: '
 const SUM_REPO = {
   ed: { judul: 'Ringkasan editorial METI (penjelasan umum; bukan kutipan pasal)', penerbit: 'METI', tanggal: TGL, tahun: 2026, bukti: 'editorial' },
   kap: S('IRENA, kapasitas terpasang dan pembangkitan Indonesia (data tren kapasitas METI)', 'IRENA', 'https://www.irena.org/Data', TGL, 'resmi', 'IRENA data terbuka'),
-  owid: S('Our World in Data energy-data, memuat Ember Yearly Electricity Data (public/data/asean_energi.json)', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
-  lcoe: S('IRENA LCOE global via Our World in Data (public/data/biaya_listrik.json)', 'IRENA via Our World in Data', 'https://ourworldindata.org/grapher/levelized-cost-of-energy', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
-  proyek: S('Direktori METI: proyek (public/data/proyek.json, RUPTL 2025-2034, GEM, OSM, media)', 'METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-07', 'via-pihak-ketiga'),
+  owid: S('Our World in Data energy-data, memuat Ember Yearly Electricity Data', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
+  lcoe: S('IRENA LCOE global via Our World in Data', 'IRENA via Our World in Data', 'https://ourworldindata.org/grapher/levelized-cost-of-energy', TGL, 'via-pihak-ketiga', 'CC BY 4.0'),
+  proyek: S('Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)', 'METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-07', 'via-pihak-ketiga'),
   ruptl: S('RUPTL PT PLN (Persero) 2025-2034, lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025 (data RUPTL METI)', 'PLN, ESDM', 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf', '2025-05-26', 'resmi'),
-  regul: S('Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
-  pendanaan: S('Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)', 'METI, ADB, World Bank, AIIB dan lain-lain', 'https://www.adb.org/projects', TGL, 'via-pihak-ketiga'),
+  regul: S('Basis regulasi METI (naskah BPK JDIH)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
+  pendanaan: S('Basis pendanaan METI (skema dan proyek pendana)', 'METI, ADB, World Bank, AIIB dan lain-lain', 'https://www.adb.org/projects', TGL, 'via-pihak-ketiga'),
   perpres112: S('Perpres 112/2022 tentang Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik', 'BPK JDIH', 'https://peraturan.bpk.go.id/Details/225308', '2022-09-13', 'resmi'),
-  ruuebet: S('Pelacak RUU EBET di arsip METI (public/data/kebijakan_info.json; situs DPR melarang perayap sehingga tahap bukan dari DPR)', 'METI, Liputan6', 'https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan', '2026-09-08', 'media'),
+  ruuebet: S('Pelacak RUU EBET di arsip METI (situs DPR melarang perayap sehingga tahap bukan dari DPR)', 'METI, Liputan6', 'https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan', '2026-09-08', 'media'),
   dak: S('Kemenkeu DJPK, Bidang Infrastruktur Energi Terbarukan (DAK-IET)', 'Kemenkeu DJPK', 'https://djpk.kemenkeu.go.id/wp-content/uploads/2024/04/Bidang-Infrastruktur-Energi-Terbarukan-IET.pdf', '2024-04-01', 'resmi'),
-  jetp: S('Platform JETP Indonesia dan CIPP (public/data/jetp_cipp.json)', 'JETP Secretariat, METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-07', 'via-pihak-ketiga'),
+  jetp: S('Platform JETP Indonesia dan CIPP', 'JETP Secretariat, METI', 'https://platformmeti.timitbnpb.workers.dev', '2026-11-07', 'via-pihak-ketiga'),
 };
 export const SUMBER = {
   ...SUM_REPO,
@@ -182,6 +183,7 @@ function susunDasar() {
     { tanggal: '2023-03-01', judul: T('Perjanjian kredit sindikasi Eximbank untuk Batang Toru (USD 1,251 miliar)', 'Eximbank syndicated loan agreement for Batang Toru (USD 1.251 billion)'), url: SUMBER.btcgs.url },
     { tanggal: '2024-05-11', judul: T('Sinkronisasi pertama PLTA Jatigede 2 x 55 MW', 'First synchronisation of Jatigede 2 x 55 MW'), url: SUMBER.jgsync.url },
     { tanggal: '2024-06-14', judul: T('Kayan Hydro Energy: mitra mundur, pembangunan berlanjut', 'Kayan Hydro Energy: partners exit, construction continues'), url: SUMBER.kybn.url },
+    { tanggal: '2026-12-31', judul: T('Target operasi komersial PLTA Batang Toru 510 MW (belum terkonfirmasi beroperasi)', 'Commercial operation target of the 510 MW Batang Toru hydro plant (not yet confirmed)'), url: 'https://akurat.co/riil/916263/lebih-cepat-dari-target-plta-batang-toru-510-mw-siap-beroperasi' },
     { tanggal: '2030-01-01', judul: T('Target COD Upper Cisokan menurut laporan 2026 (tahun saja)', 'Upper Cisokan COD target per 2026 report (year only)'), url: SUMBER.petro.url },
   ] };
   bab['14'] = { tipe: 'teks', sumber: sm('perpres112', 'dak', 'posopeak', 'ed'), paragraf: P(
@@ -404,7 +406,7 @@ function susunDasar() {
   };
 }
 
-export function susun() { return tambahJalanModel(perdalam(susunDasar(), SUMBER), 'hidro'); }
+export function susun() { return rapikan(tambahJalanModel(perdalam(susunDasar(), SUMBER), 'hidro')); }
 
 export function selftest() {
   const d = susun(); const e = validasi(d);

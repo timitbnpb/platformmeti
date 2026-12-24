@@ -11,14 +11,14 @@ const TAB = [
 function kepala() {
   const P = X.be?.penjualan, kap = tahapData("tambang")?.kapasitas?.[0], sel = (X.hili?.baris || []).filter((b) => b.rantai === "sel" && b.status === "operasi" && b.kapasitas?.nilai).reduce((a, b) => a + b.kapasitas.nilai, 0);
   const bev = P?.bev?.at(-1), spklu = X.be?.pengisian?.spklu_titik?.at(-1), n = TAB.length;
-  const lead = bev ? t("bev.lead", { n: num(n), b: num(bev.unit), s: num(spklu?.jumlah || 0), g: num(sel, 0) }) : t("bev.lead_kosong");
+  const lead = bev ? t("bev.lead", { n: num(n), b: num(bev.unit), th: bev.periode || bev.tahun, s: num(spklu?.jumlah || 0), g: num(sel, sel % 1 ? 1 : 0) }) : t("bev.lead_kosong");
   const ubin = [
     { ikon: "beliung", nilai: kap ? num(kap.nilai, 1) : "-", satuan: kap ? "Mt Ni" : "", label: t("bev.u.nikel") },
-    { ikon: "baterai", nilai: sel ? num(sel, 0) : "-", satuan: sel ? "GWh" : "", label: t("bev.u.sel") },
-    { ikon: "mobil", nilai: bev ? num(bev.unit) : "-", label: t("bev.u.bev", { th: bev?.tahun || "" }) },
+    { ikon: "baterai", nilai: sel ? num(sel, sel % 1 ? 1 : 0) : "-", satuan: sel ? "GWh" : "", label: t("bev.u.sel") },
+    { ikon: "mobil", nilai: bev ? num(bev.unit) : "-", label: t("bev.u.bev", { th: bev?.periode || bev?.tahun || "" }) },
     { ikon: "colokan", nilai: spklu ? num(spklu.jumlah) : "-", label: t("bev.u.spklu") },
   ];
-  const lencana = [kap ? buktiBe(kap) : bukti(""), bukti(sel ? "media" : "", { sumber: "hilirisasi.json" }), bev ? buktiBe(bev) : bukti(""), spklu ? buktiBe(spklu) : bukti("")];
+  const lencana = [kap ? buktiBe(kap) : bukti(""), bukti(sel ? "media" : "", { sumber: "Investortrust, ESDM" }), bev ? buktiBe(bev) : bukti(""), spklu ? buktiBe(spklu) : bukti("")];
   return { lead, ubin: ubin.map((u, i) => ({ ...u, bukti: lencana[i] })) };
 }
 halamanModul({ kode: "bev", tab: TAB, kosong: "bev.kosong_data", kepala, muat: async () => { await muat(); return !!X.be; } });

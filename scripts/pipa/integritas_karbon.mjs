@@ -42,12 +42,12 @@ export function uji(baris, klaim) {
       if (h.adat >= 0.1) tambah('tumpang_adat', `Sekitar ${Math.round(h.adat * 100)} persen radius perkiraan beririsan dengan wilayah adat. Perlu verifikasi persetujuan bebas, didahulukan, dan diinformasikan (FPIC).`);
       if (h.lindung >= 0.3) tambah('kawasan_lindung', `Sekitar ${Math.round(h.lindung * 100)} persen radius perkiraan berada di kawasan hutan konservasi/lindung (KLHK 2017); perlu verifikasi dasar hak pengelolaan dan adisionalitas.`);
     }
-    if (!r.metodologi) tambah('metodologi_kosong', 'Registri yang dipanen tidak mencantumkan metodologi proyek; status berlaku/dicabutnya metodologi tidak dapat diperiksa.');
+    if (!r.metodologi) tambah('metodologi_kosong', 'Data registri terbuka tidak mencantumkan metodologi proyek; status berlaku/dicabutnya metodologi tidak dapat diperiksa.');
     const kre = r.kredit || {};
     if (['pipa_pengembangan', 'pengajuan_registrasi', 'terdaftar_terlambat_verifikasi', 'ditarik'].includes(r.status) || (r.status === 'tersertifikasi' && kre.diterbitkan == null))
       tambah('status_tak_jelas', `Status registri "${r.status_asli || r.status}"${kre.diterbitkan != null ? `, kredit terbit ${kre.diterbitkan} ${kre.satuan || ''}` : ', jumlah kredit terbit tidak tercatat'}; status belum final atau perlu pembaruan. Perlu verifikasi.`);
-    if (kre.diterbitkan > 0) tambah('otorisasi_tak_disebut', 'Data registri yang dipanen tidak memuat otorisasi Pasal 6 maupun penyesuaian korespondensi atas kredit yang terbit; ini keterbatasan data, belum temuan. Perlu verifikasi.');
-    return { id: b.id, nama: b.nama, registri: r.registri, registri_id: r.registri_id, teknologi: r.teknologi || null, prov: k?.prov || null, kab: k?.kab || null, lat: b.lat, lng: b.lng, bendera: f };
+    if (kre.diterbitkan > 0) tambah('otorisasi_tak_disebut', 'Data registri terbuka tidak memuat otorisasi Pasal 6 maupun penyesuaian korespondensi atas kredit yang terbit; ini keterbatasan data, belum temuan. Perlu verifikasi.');
+    return { id: b.id, nama: b.nama, registri: r.registri, registri_id: r.registri_id, sektor: r.sektor || null, prov: r.lokasi?.provinsi || k?.prov || null, kab: k?.kab || null, lat: b.lat, lng: b.lng, bendera: f };
   });
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
@@ -55,7 +55,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { berkas, baris } = muatKarbon(), hasil = uji(baris, klaim);
   const hitung = {}; for (const h of hasil) for (const b of h.bendera) hitung[b.jenis] = (hitung[b.jenis] || 0) + 1;
   const out = { lapis: 'publik', dibangun_pada: TGL, tingkat_bukti: 'hipotesis', sumber_baris: berkas, jenis: JENIS, jumlah_proyek: hasil.length, dengan_bendera: hasil.filter((h) => h.bendera.length).length, hitung,
-    tidak_diperiksa: [{ id: 'srn', alasan: 'Registri SRN-PPI KLHK (srn.menlhk.go.id) tidak terjangkau dari lingkungan panen pada 8 Nov 2026 (koneksi gagal); status "tidak terdaftar di SRN" tidak dapat dinilai dan tidak dikarang.' }, { id: 'metodologi_dicabut', alasan: 'Daftar publik metodologi Verra (verra.org) tidak terjangkau; metodologi kedaluwarsa/dicabut tidak dinilai. Hanya metodologi yang kosong ditandai.' }],
+    tidak_diperiksa: [{ id: 'srn', alasan: 'Registri SRN-PPI KLHK (srn.menlhk.go.id) belum dapat dibuka saat diperiksa 8 November 2026, sehingga status terdaftar di SRN belum dinilai.' }, { id: 'metodologi_dicabut', alasan: 'Daftar publik metodologi Verra (verra.org) tidak terjangkau; metodologi kedaluwarsa/dicabut tidak dinilai. Hanya metodologi yang kosong ditandai.' }],
     catatan: 'Bendera berarti perlu verifikasi, bukan bukti pelanggaran. Tumpang tindih memakai radius perkiraan (Hipotesis). Pemilik proyek dapat mengajukan koreksi lewat formulir koreksi.', baris: hasil.filter((h) => h.bendera.length) };
   fs.writeFileSync(path.join(AKAR, 'public/data/integritas_karbon.json'), JSON.stringify(out));
   console.log('integritas', out.jumlah_proyek, 'proyek', out.dengan_bendera, 'berbendera', hitung);

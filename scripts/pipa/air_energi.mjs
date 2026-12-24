@@ -76,8 +76,9 @@ export function regresi(x, y) {
 
 /* ---------- kebutuhan air pembangkit (koefisien Hipotesis; m3 per MWh listrik) ---------- */
 export const KOEF = [
-  { id: 'pltu', tek: 'batubara', m3_mwh: 2.6, rentang: [0.95, 2.6], fk: 0.65, label: 'rujukan', rumus: 'konsumsi pendingin menara 687 galon/MWh (median Macknick dkk. 2012, NREL/TP-6A20-50900) = 2,6 m3/MWh; sekali-lewat 0,95' },
-  { id: 'pltp', tek: 'panas-bumi', m3_mwh: 1.5, rentang: [0.1, 3], fk: 0.8, label: 'hipotesis', rumus: 'uap yang terkondensasi menjadi air make-up menara, fluida diinjeksi balik; konsumsi bersih bergantung desain, kisaran kasar 0,1-3 m3/MWh, perlu data tiap lapangan' },
+  { id: 'pltu', tek: 'batubara', m3_mwh: 2.6, rentang: [0.95, 2.6], fk: 0.65, label: 'hipotesis', rumus: 'seluruh PLTU dianggap bermenara pendingin air tawar; konsumsi pendingin menara 687 galon/MWh (median Macknick dkk. 2012, NREL/TP-6A20-50900) = 2,6 m3/MWh; sekali-lewat 0,95' },
+  { id: 'pltp', tek: 'panas-bumi', mw_terpasang: 2744, // terpasang menurut Menteri ESDM, 17 Sep 2025 (cnbcindonesia.com/news/20250917204935-4-667935); pelacak proyek lebih rendah
+    m3_mwh: 1.5, rentang: [0.1, 3], fk: 0.8, label: 'hipotesis', rumus: 'uap yang terkondensasi menjadi air make-up menara, fluida diinjeksi balik; konsumsi bersih bergantung desain, kisaran kasar 0,1-3 m3/MWh, perlu data tiap lapangan' },
   { id: 'plts', tek: 'surya', m3_mwh: 0.1, rentang: [0.02, 0.15], fk: 0.17, label: 'rujukan', rumus: 'PV 26 galon/MWh (median Macknick dkk. 2012) = 0,1 m3/MWh, terutama pembersihan panel' },
 ];
 export const H2 = { stoikiometri_l_kg: 9, praktis_l_kg: 15, label: 'rujukan', rumus: '2 H2O -> 2 H2 + O2: 9 kg air per kg H2 (stoikiometri); proses elektrolisis dan pemurnian praktis 15 L/kg (kisaran 15-20, IRENA dan IEA)' };
@@ -329,7 +330,7 @@ async function bangun() {
   const h2 = (topikH2.kunci || []).find((k) => /hidrogen hijau/i.test(k.label.id) && k.nilai);
   const h2Ton = h2 ? h2.nilai : null;
   const air = KOEF.map((k) => {
-    const mwO = k.id === 'pltu' ? mwBatu : mwTek(k.tek, ['beroperasi']), mwR = k.id === 'pltu' ? null : mwTek(k.tek, ['konstruksi', 'izin']);
+    const mwO = k.id === 'pltu' ? mwBatu : k.mw_terpasang ?? mwTek(k.tek, ['beroperasi']), mwR = k.id === 'pltu' ? null : mwTek(k.tek, ['konstruksi', 'izin']);
     return { id: k.id, tek: k.tek, koef_m3_mwh: k.m3_mwh, rentang: k.rentang, fk: k.fk, label: k.label, rumus: k.rumus, mw_op: mwO, mw_rencana: mwR, juta_m3_op: r1(airTahun(mwO, k.fk, k.m3_mwh) * 10) / 10, juta_m3_rentang: k.rentang.map((c) => r1(airTahun(mwO, k.fk, c) * 100) / 100), gwh_op: Math.round(mwO * 8.76 * k.fk) };
   });
   const h2Out = { ...H2, ton_per_tahun: h2Ton, juta_m3: h2Ton == null ? null : Math.round(((h2Ton * 1000 * H2.praktis_l_kg) / 1000 / 1e6) * 10000) / 10000, per_100kt_juta_m3: (100000 * 1000 * H2.praktis_l_kg) / 1000 / 1e6 };

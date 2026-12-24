@@ -40,7 +40,7 @@ function ubin() {
 async function bagPeta() {
   const ada = d.provinsi.filter((p) => p.kerentanan != null).sort((a, z) => a.peringkat - z.peringkat), top = ada[0];
   const peta = new Map(ada.map((p) => [p.kode, { nilai: p.kerentanan, teks: `${num(p.kerentanan, 2)}; ${persen(p.persen_non_pln, 1)} ${tt("peta.nonpln")}` }]));
-  const bar = batangHtml(ada.slice(0, 10).map((p) => ({ id: p.kode, label: p.nama, labelHtml: namaL(p), bagian: [{ nilai: p.persen_non_pln ?? 0, kelas: "jm-an-c1" }], teks: `${persen(p.persen_non_pln, 1)} (${num(p.non_pln)}/${num(p.jumlah_desa)})` })), { maks: 100, label: tt("peta.bar"), satuan: "%" });
+  const bar = batangHtml(ada.slice(0, 10).map((p) => ({ id: p.kode, label: p.nama, labelHtml: namaL(p), bagian: [{ nilai: p.kerentanan, kelas: "jm-an-c1" }], teks: `${num(p.kerentanan, 2)} (${tt("tabel.persen_nonpln")} ${persen(p.persen_non_pln, 1)}, ${tt("tabel.persen_tert")} ${persen(p.persen_tertinggal, 1)})` })), { label: tt("peta.bar") });
   const mp = await petaHtml(peta, { nama, lebar: Math.min(760, ($("isi").clientWidth || 640) - 8) });
   $("s-peta").innerHTML = seksi({
     id: "peta", ik: "peta", topik: tt("peta.topik"), judul: tt("peta.judul", { top: top.nama, v: num(top.persen_non_pln, 1), n: num(d.nasional.non_pln) }), sub: tt("peta.sub"), csv: true,

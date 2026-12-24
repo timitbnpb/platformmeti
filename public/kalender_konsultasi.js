@@ -52,6 +52,8 @@ export async function pasang(panel = document.getElementById("panelKons")) {
   }
   const isi = () => { const el = panel.querySelector("#kkIsi"); if (el) el.innerHTML = S.tampil === "bulan" ? bulanHtml() : daftarHtml(); };
   function gambar() {
+    // Tanpa dokumen: satu kalimat dan jalan ke regulasi, tanpa saringan kosong.
+    if (!S.baris.length) { panel.innerHTML = bungkus(`<p class="kk-ket">${ikon("info", 16)}<span>${esc(t("kk.kosong"))} <a href="/regulasi">${esc(t("kk.ke_regulasi"))}</a></span></p>`); return; }
     const jenis = [...new Set(S.baris.map((r) => r.jenis))];
     const n = (k) => S.baris.filter((r) => r.kelas === k).length;
     panel.innerHTML = bungkus(`<div class="kk-bar"><div class="kk-seg" role="group" aria-label="${esc(t("kk.tampilan"))}">${["bulan", "daftar"].map((k) => `<button type="button" data-kk-tampil="${esc(k)}" aria-pressed="${esc(k === S.tampil)}">${ikon(k === "bulan" ? "kalender" : "daftar", 16)}<span>${esc(t("kk.tampil." + k))}</span></button>`).join("")}</div>

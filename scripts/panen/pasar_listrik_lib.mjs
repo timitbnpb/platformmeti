@@ -8,7 +8,8 @@ import { fileURLToPath } from 'node:url';
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 export const TGL = '2026-11-08';
 const baca = (f) => JSON.parse(fs.readFileSync(AKAR + 'public/data/' + f, 'utf8'));
-const S = (id, penerbit, judul, tahun, url, tingkat_bukti, catatan) => ({ id, penerbit, judul, tahun, url, tingkat_bukti, tanggal_akses: TGL, ...(catatan ? { catatan } : {}) });
+const BARU = { 'li-hba-2026-12': '2026-12-25', 'esdm-hba-2026-12': '2026-12-25' }; // dibaca sesudah TGL
+const S = (id, penerbit, judul, tahun, url, tingkat_bukti, catatan) => ({ id, penerbit, judul, tahun, url, tingkat_bukti, tanggal_akses: BARU[id] || TGL, ...(catatan ? { catatan } : {}) });
 const HESSI = 'https://esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2024.pdf';
 const STAT = 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf';
 
@@ -22,6 +23,8 @@ export const SUMBER = [
   S('cnbc-hba-2026-02', 'CNBC Indonesia', 'Harga Batu Bara Acuan Periode I Februari 2026 Naik, Tembus US$ 106,11 (hanya judul dibaca)', 2026, 'https://www.cnbcindonesia.com/news/20260202100414-4-707245/harga-batu-bara-acuan-periode-i-februari-2026-naik-tembus-us--10611/amp', 'media'),
   S('bisnis-hba-2026', 'Bisnis.com', 'Seri berita HBA 2026 (judul): Periode II Mei 116,32; Juni 121,83 (Kepmen 227.K/MB.01/MEM.B/2026); Periode I Juli 126,58; Periode II Juli 131,85, kelas kalori tertinggi', 2026, 'https://ekonomi.bisnis.com/read/20260602/44/1977748/harga-batu-bara-acuan-hba-juni-2026-memanas-tertinggi-us12183-per-ton', 'media', 'Hanya judul dan ringkasan hasil pencarian dibaca; halaman berita membalas 403 pada pembacaan terpisah.'),
   S('ddtc-hba-2026-11', 'DDTC News', 'Harga Batu Bara Acuan Periode I November 2026 Turun jadi US$125,60/ton (periode sebelumnya, II Oktober 2026: 126,81; tanda Kepmen 409 atau 401 .K/MB.01/MEM.B/2026 tidak konsisten di artikel)', 2026, 'https://news.ddtc.co.id/data-alat/pungutan-komoditas/1823764/harga-batu-bara-acuan-periode-i-november-2026-turun-jadi-us12560ton', 'media'),
+  S('li-hba-2026-12', 'Listrik Indonesia', 'Harga Batu Bara Acuan Desember 2026 Naik, Tembus USD 136 per Ton (memuat periode I Desember 136,01 dan periode II November 130,81; terbit 2 Desember 2026)', 2026, 'https://listrikindonesia.com/detail/21965/harga-batu-bara-acuan-desember-2026-naik-tembus-usd-136-per-ton', 'media'),
+  S('esdm-hba-2026-12', 'Kementerian ESDM', 'HBA Desember 2026 Tembus USD136,48 per Ton (periode II, 15 sampai 31 Desember; terbit 15 Desember 2026)', 2026, 'https://esdm.go.id/id/media-center/arsip-berita/hba-desember-2026-tembus-usd13648-per-ton-tertinggi-dalam-tiga-tahun-terakhir', 'resmi'),
   S('kepmen-1395-2018', 'Kementerian ESDM', 'Kepmen ESDM 1395 K/30/MEM/2018 tanggal 9 Maret 2018: Harga Jual Batubara untuk Penyediaan Tenaga Listrik untuk Kepentingan Umum (teks keputusan)', 2018, 'https://jdih.esdm.go.id/storage/document/Kepmen-esdm-1395-Thn%202018.pdf', 'resmi'),
   S('esdm-dmo-2020', 'Kementerian ESDM', 'Per 1 Januari 2020, DMO Dipatok 25% dan Harga Jual ke Pembangkit USD 70 per Ton (Kepmen 261 K/30/MEM/2019; siaran pers 019.Pers/04/SJI/2020, 7 Januari 2020)', 2020, 'https://www.esdm.go.id/id/media-center/arsip-berita/per-1-januari-2020-dmo-dipatok-25-dan-harga-jual-ke-pembangkit-usd-70-per-ton', 'resmi'),
   S('kepmen-255-2020', 'Kementerian ESDM', 'Abstrak Kepmen ESDM 255 K/30/MEM/2020 (29 Desember 2020): Pemenuhan Kebutuhan Batubara Dalam Negeri Tahun 2021, harga USD 70 FOB vessel', 2020, 'https://jdih.esdm.go.id/storage/document/Abstrak%20Kepmen%20ESDM%20No.%20255%20K_30_MEM_2020.pdf', 'resmi'),
@@ -40,7 +43,7 @@ export const SUMBER = [
   S('investortrust-subsidi-2026', 'Investortrust', 'Subsidi Listrik 2026 Diusulkan Naik Jadi Rp 104 Triliun (30 Juni 2025; APBN 2025 Rp87,72 triliun; usulan 2026 Rp104,97 triliun untuk 44,88 juta pelanggan; Dirjen Ketenagalistrikan di Komisi XII DPR)', 2025, 'https://investortrust.id/business/71086/subsidi-listrik-2026-diusulkan-naik-jadi-rp-104-triliun-ini-3-hal-yang-mempengaruhi', 'kata-pihak'),
 ];
 
-const mk = (sumber_id, tingkat_bukti, extra = {}) => ({ ...extra, sumber_id, tingkat_bukti, tanggal: TGL });
+const mk = (sumber_id, tingkat_bukti, extra = {}) => ({ ...extra, sumber_id, tingkat_bukti, tanggal: BARU[sumber_id] || TGL });
 
 // ---------- 1. HBA ----------
 const HBA_TAHUN = { 2014: 72.62, 2015: 60.13, 2016: 61.84, 2017: 85.92, 2018: 98.96, 2019: 77.89, 2020: 58.17, 2021: 121.47, 2022: 276.58, 2023: 201.15, 2024: 121.48 };
@@ -59,6 +62,9 @@ const HBA_PERIODE = [
   ['2026-07-II', 131.85, null, 'bisnis-hba-2026', 'media'],
   ['2026-10-II', 126.81, null, 'ddtc-hba-2026-11', 'media'],
   ['2026-11-I', 125.6, '409.K/MB.01/MEM.B/2026 (artikel juga menyebut 401)', 'ddtc-hba-2026-11', 'media'],
+  ['2026-11-II', 130.81, null, 'li-hba-2026-12', 'media'],
+  ['2026-12-I', 136.01, null, 'li-hba-2026-12', 'media'],
+  ['2026-12-II', 136.48, null, 'esdm-hba-2026-12', 'resmi'],
 ];
 
 // ---------- 2. DMO ----------

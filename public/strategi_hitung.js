@@ -41,6 +41,13 @@ export function regresi(xs, ys) {
   const b = sxy / sxx;
   return { a: my - b * mx, b };
 }
+/** Laju satu-satunya (E-36): selisih ujung dibagi jumlah tahun, garisnya lewat titik terakhir. Masukan urut tahun. */
+export function ujung(deret) {
+  const a = deret[0], z = deret.at(-1);
+  if (!a || !z || z.tahun === a.tahun) return null;
+  const b = (z.nilai - a.nilai) / (z.tahun - a.tahun);
+  return { a: z.nilai - b * z.tahun, b };
+}
 /** Indeks Herfindahl-Hirschman 0-10000 dari daftar ukuran (MW) per pemain. */
 export function hhi(ukuran) {
   const a = ukuran.filter((x) => x > 0), tot = jumlah(a);
@@ -87,8 +94,11 @@ export function kesenjangan(D, ref) {
   const T = D.target, laju = T.meta.laju_historis_mw_per_tahun_2015_2024;
   const real = T.realisasi.pembangkitan_ebt_persen.toSorted((a, b) => a.tahun - b.tahun);
   const rp = T.realisasi.energi_primer_ebt_persen_ei.toSorted((a, b) => a.tahun - b.tahun);
-  const reg = regresi(real.map((r) => r.tahun), real.map((r) => r.nilai)), regP = regresi(rp.map((r) => r.tahun), rp.map((r) => r.nilai));
-  const akhir = real.at(-1), akhirP = rp.at(-1);
+  const reg = ujung(real), regP = ujung(rp);
+  /* titik realisasi = angka yang sama dengan /target (ESDM, dari target_realisasi.json); deret OWID dan EI hanya memberi tren pembanding */
+  const dari = (id) => D.target_realisasi?.target.find((x) => x.id === id)?.terbaru;
+  const titik = (id, cadangan) => { const x = dari(id); return x ? { tahun: Math.floor(x.t), nilai: x.v } : cadangan; };
+  const esdm = titik("rukn-2030", null), akhir = esdm ?? real.at(-1), akhirP = titik("ken-2030", rp.at(-1));
   const rukn = T.target.find((x) => x.id === "rukn-2025-pembangkitan").seri;
   const tr = (T.target.find((x) => x.id === "ruptl-2034-bauran") || {});
   const defs = [
@@ -124,7 +134,7 @@ export function kesenjangan(D, ref) {
   }).sort((a, b) => (b.kali ?? 0) - (a.kali ?? 0));
   const totalEbt = T.celah.find((c) => c.target_id === "ruptl-2034-kapasitas")?.celah_mw ?? null;
   const bernamaTotal = jumlah(Object.values(namaMw));
-  return { bauran, kapasitas, per_tek: perTek, laju, tren_bauran: bulatkan(reg?.b, 2), ruptl_total_mw: totalEbt, bernama_total_mw: bulatkan(bernamaTotal, 0), tidak_terperinci_mw: totalEbt == null ? null : bulatkan(totalEbt - bernamaTotal, 0), real };
+  return { bauran, kapasitas, per_tek: perTek, laju, tren_bauran: bulatkan(reg?.b, 2), ruptl_total_mw: totalEbt, bernama_total_mw: bulatkan(bernamaTotal, 0), tidak_terperinci_mw: totalEbt == null ? null : bulatkan(totalEbt - bernamaTotal, 0), real, esdm };
 }
 
 /* ---------- 2. peta peluang provinsi x teknologi ---------- */
@@ -452,7 +462,7 @@ export function ringkasan(K) {
   const ru = kes.kapasitas.find((x) => x.id === "ruptl-2034-kapasitas");
   if (ru) f.push({ id: "kapasitas", bagian: "kesenjangan", param: { perlu: ru.perlu_mw, laju: Math.round(ru.laju), kali: ru.kali } });
   const b34 = kes.bauran.find((x) => x.id === "ruptl-2034") || kes.bauran[0];
-  if (b34) f.push({ id: "bauran", bagian: "kesenjangan", param: { target: b34.target, tahun: b34.tahun, real: b34.realisasi, capai: b34.tahun_capai ?? 0, tren: b34.tren_poin ?? 0 } });
+  if (b34) f.push({ id: "bauran", bagian: "kesenjangan", param: { target: b34.target, tahun: b34.tahun, real: b34.realisasi, tahun_real: b34.tahun_real, capai: b34.tahun_capai ?? 0, tren: b34.tren_poin ?? 0 } });
   const t1 = kes.per_tek.find((x) => x.kali != null);
   if (t1) f.push({ id: "tek_kejar", bagian: "kesenjangan", param: { tek: t1.tek, kali: t1.kali, perlu: t1.perlu_mw, laju: t1.laju10 } });
   const sel = peta.top[0];

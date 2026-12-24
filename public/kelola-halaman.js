@@ -177,8 +177,16 @@ akar.addEventListener("click", async (e) => {
 });
 window.addEventListener("beforeunload", (e) => { if (S.kotor) e.preventDefault(); });
 
+/* tanpa parameter: daftar lembaga yang dikelola akun ini; kosong baru diajak mengajukan klaim */
+async function pilihLembaga() {
+  const d = await api("/api/org/saya").catch(() => null);
+  const milik = (d?.organisasi || []).filter((o) => o.status === "aktif" && ["pemilik", "pengelola"].includes(o.peran_org));
+  const nama = await Promise.all(milik.map((o) => namaLembaga("organisasi", o.organisasi_id)));
+  akar.innerHTML = milik.length ? `<ul class="bo-daftar">${milik.map((o, i) => `<li class="bo-butir"><h3>${esc(nama[i])}</h3><a class="jm-tbl" href="/kelola-halaman?jenis=organisasi&amp;id=${encodeURIComponent(o.organisasi_id)}">${ikon("ubah", 16)}<span>${esc(t("hl.sunting_halaman"))}</span></a></li>`).join("")}</ul>` : kosongHtml("hl.tidak_berhak");
+}
 async function muat() {
-  if (!["organisasi", "wilayah"].includes(jenis) || !ref) { akar.innerHTML = kosongHtml("hl.tidak_berhak"); return; }
+  if (!jenis || !ref) return pilihLembaga();
+  if (!["organisasi", "wilayah"].includes(jenis)) { akar.innerHTML = kosongHtml("hl.tidak_berhak"); return; }
   let d;
   try { d = await api(API); }
   catch (e) { akar.innerHTML = e.status === 404 ? kosongHtml("hl.tidak_berhak") : `<div class="jm-galat" role="alert">${ikon("peringatan", 32)}<p>${esc(galatTeks(e.kode || "umum"))}</p></div>`; return; }

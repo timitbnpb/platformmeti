@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { gabung, aliasDari, hover } from "../scripts/pipa/istilah.mjs";
+import { gabung, aliasDari, hover, layakResmi } from "../scripts/pipa/istilah.mjs";
 
 const src = (jenis, ref) => ({ jenis, ref, href: "" });
 test("aliasDari: kurung, garis miring, koma, 'dan' antar-kata-tunggal", () => {
@@ -54,4 +54,19 @@ test("kunci is2.* ada di id dan en", () => {
   const id = baca("id"), en = baca("en"), k = Object.keys(id).filter((x) => x.startsWith("is2."));
   assert.ok(k.length > 30);
   for (const x of k) assert.ok(en[x], x);
+});
+test("definisi resmi: tolak nama berangka, subjek lain, kata ganda, sisa kop, dan peraturan daerah", () => {
+  assert.ok(layakResmi("DPRD", "Dewan Perwakilan Rakyat Daerah yang selanjutnya disingkat DPRD adalah lembaga.", "uu-23-2014"));
+  assert.ok(!layakResmi("1. Pemerintah", "Pemerintah adalah Presiden.", "uu-30-2009"));
+  assert.ok(!layakResmi("PT PLN", "Pemerintah Daerah adalah kepala daerah.", "permen-esdm-1-2020"));
+  assert.ok(!layakResmi("Pemerintah", "Pemerintah adalah Pemerintah Pemerintah Republik.", "uu-30-2009"));
+  assert.ok(!layakResmi("Energi", "Energi adalah kemampuan SK No 064982A.", "uu-30-2007"));
+  assert.ok(!layakResmi("Gubernur", "Gubernur adalah Gubernur Kalimantan Selatan.", "perda-kalsel-1-2020"));
+  assert.ok(!layakResmi("Daerah", "Daerah adalah kesatuan masyarakat hukum.", "perwal--batam-49-2023"));
+  assert.ok(!layakResmi("SN!", "Standar Nasional Indonesia yang selanjutnya disingkat SN! adalah standar.", "uu-1-2000"));
+  assert.ok(!layakResmi("Tarif", "Tarif adalah pungutan mengenai jenis clan tarif.", "pp-1-2000"));
+  assert.ok(!layakResmi("BUMN", "BUMN adalah badan usaha yang memenuhi ketentuan berikut:", "uu-1-2000"));
+  const d = JSON.parse(readFileSync(new URL("../public/data/istilah.json", import.meta.url)));
+  for (const x of d.istilah.filter((o) => o.resmi)) assert.ok(!x.sumber.every((s) => /^perwal/.test(s.ref)), x.id);
+  for (const x of d.istilah.filter((o) => o.resmi)) assert.ok(!/SK\s?No\b|REPUBUK|INDONESTA/.test(x.arti.id) && !/^\d/.test(x.nama), x.id);
 });

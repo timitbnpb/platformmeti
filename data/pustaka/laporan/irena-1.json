@@ -1,0 +1,2986 @@
+{
+ "laporan": [
+  {
+   "id": "irena-1-reo-asean",
+   "judul": "Renewable Energy Outlook for ASEAN: Towards a Regional Energy Transition (2nd edition)",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2022-09",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2022/Sep/IRENA_Renewable_energy_outlook_ASEAN_2022.pdf",
+   "url_hal": "https://www.irena.org/Publications/2022/Sep/Renewable-Energy-Outlook-for-ASEAN-2nd-edition",
+   "bahasa": "en",
+   "halaman": 128,
+   "wilayah": "asean",
+   "topik": [
+    "transisi",
+    "surya",
+    "jaringan",
+    "pembiayaan",
+    "bioenergi",
+    "kendaraan-listrik",
+    "hidrogen"
+   ],
+   "ringkas": {
+    "id": "Peta jalan IRENA bersama ASEAN Centre for Energy untuk sistem energi Asia Tenggara sampai 2050. Skenario 1,5 derajat menaikkan porsi energi terbarukan, elektrifikasi, dan sambungan jaringan antarnegara, dengan pendalaman khusus untuk Indonesia dan Malaysia.",
+    "en": "A roadmap by IRENA and the ASEAN Centre for Energy for Southeast Asia’s energy system to 2050. Its 1.5°C pathway scales up renewables, electrification and cross-border grids, with closer study of Indonesia and Malaysia.",
+    "zh": "IRENA与东盟能源中心编制的东南亚能源系统2050年路线图。1.5°C情景大幅提高可再生能源、电气化和跨境电网水平，并对印度尼西亚和马来西亚作了重点研究。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "65",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam konsumsi energi final ASEAN pada 2050, skenario 1,5 derajat (proyeksi)",
+      "en": "Renewable share of ASEAN final energy consumption in 2050, 1.5°C scenario (projection)",
+      "zh": "1.5°C情景下2050年东盟终端能源中可再生能源占比（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "19",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam konsumsi energi final ASEAN, 2018",
+      "en": "Renewable share of ASEAN final energy consumption, 2018",
+      "zh": "2018年东盟终端能源中可再生能源占比"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "240",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas surya fotovoltaik ASEAN yang perlu dicapai pada 2030, lebih dari angka ini (proyeksi)",
+      "en": "Solar PV capacity ASEAN needs to exceed by 2030 (projection)",
+      "zh": "东盟到2030年光伏装机需超过的规模（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "5",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Investasi kapasitas terbarukan, jaringan, dan teknologi pendukung ASEAN sampai 2050, lebih dari angka ini (proyeksi)",
+      "en": "ASEAN investment in renewable capacity, grids and enabling technologies to 2050, more than this (projection)",
+      "zh": "至2050年东盟在可再生能源装机、电网和配套技术上的投资超过该数额（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 15
+    },
+    {
+     "nilai": "160",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Penghematan kumulatif biaya pasokan energi ASEAN sampai 2050, paling tinggi (proyeksi)",
+      "en": "Maximum cumulative saving in ASEAN energy supply costs to 2050 (projection)",
+      "zh": "至2050年东盟能源供应累计最多节省成本（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 15
+    },
+    {
+     "nilai": "33,5",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam kapasitas pembangkit terpasang ASEAN, 2020",
+      "en": "Renewable share of ASEAN installed power capacity, 2020",
+      "zh": "2020年东盟发电装机中可再生能源占比"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "11",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas energi terbarukan terpasang Indonesia pada akhir 2021",
+      "en": "Indonesia’s installed renewable capacity at end-2021",
+      "zh": "2021年底印度尼西亚可再生能源装机"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 16
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sektor listrik diuji pada dua jalur, yaitu 90 persen dan 100 persen energi terbarukan, di samping skenario kebijakan yang sudah direncanakan.",
+      "en": "The power sector is tested on two routes, 90% and 100% renewables, alongside the planned-policy case.",
+      "zh": "电力部门设两条路径比较：可再生能源占90%与100%，并与现行规划政策情景对照。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Menutup 10 persen terakhir menuju listrik 100 persen terbarukan menuntut tambahan penyimpanan dan transmisi yang besar, dengan surya bisa mencapai 2.400 GW.",
+      "en": "Closing the last 10% to fully renewable power needs much more storage and transmission, with solar reaching as much as 2,400 GW.",
+      "zh": "要补足通向100%可再生电力的最后10%，需大量增加储能与输电，光伏装机最高可达2400吉瓦。"
+     },
+     "hlm": 19
+    },
+    {
+     "teks": {
+      "id": "Pulau Jawa menampung 68 persen permintaan listrik Indonesia tetapi hanya memiliki 4 persen potensi suryanya, sehingga transmisi antarpulau penting.",
+      "en": "Java holds 68% of Indonesia’s demand but only 4% of its solar potential, which makes inter-island transmission important.",
+      "zh": "爪哇岛占印尼电力需求的68%，但只拥有4%的太阳能潜力，因此岛际输电很重要。"
+     },
+     "hlm": 76
+    }
+   ]
+  },
+  {
+   "id": "irena-1-sef-sea2025",
+   "judul": "Socio-economic Footprint of the Energy Transition: Southeast Asia (2nd edition)",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-10",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Oct/IRENA_SOC_Socioeconomics_energy-transition_Southeast_Asia_2025.pdf",
+   "url_hal": "https://www.irena.org/Publications/2025/Oct/Socioeconomic-footprint-of-the-energy-transition-Southeast-Asia",
+   "bahasa": "en",
+   "halaman": 38,
+   "wilayah": "asean",
+   "topik": [
+    "transisi",
+    "transisi-berkeadilan",
+    "bioenergi",
+    "surya"
+   ],
+   "ringkas": {
+    "id": "Kajian dampak sosial ekonomi transisi energi di ASEAN pada 2023 sampai 2050, membandingkan skenario 1,5 derajat dengan rencana yang ada. Yang dihitung meliputi PDB, lapangan kerja, dan kesejahteraan, dengan Indonesia menjadi pemberi kerja energi terbarukan terbesar di kawasan.",
+    "en": "An assessment of how the 2023-2050 energy transition affects ASEAN’s GDP, jobs and welfare, comparing a 1.5°C pathway with current plans. Indonesia emerges as the region’s largest renewable energy employer.",
+    "zh": "该研究比较1.5°C情景与现行规划，评估2023至2050年能源转型对东盟GDP、就业和福祉的影响。印度尼西亚是区域内最大的可再生能源就业国。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "43",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Indonesia dalam pekerjaan energi terbarukan ASEAN pada 2050 (proyeksi)",
+      "en": "Indonesia’s share of ASEAN renewable energy jobs in 2050 (projection)",
+      "zh": "2050年印尼占东盟可再生能源就业的比重（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 27
+    },
+    {
+     "nilai": "4,6",
+     "satuan": "juta pekerjaan",
+     "label": {
+      "id": "Pekerjaan energi terbarukan ASEAN pada 2050, skenario 1,5 derajat (proyeksi)",
+      "en": "ASEAN renewable energy jobs in 2050, 1.5°C scenario (projection)",
+      "zh": "1.5°C情景下2050年东盟可再生能源就业（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "14,3",
+     "satuan": "juta pekerjaan",
+     "label": {
+      "id": "Pekerjaan sektor energi ASEAN pada 2050, skenario 1,5 derajat (proyeksi)",
+      "en": "ASEAN energy sector jobs in 2050, 1.5°C scenario (projection)",
+      "zh": "1.5°C情景下2050年东盟能源部门就业（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "1,1",
+     "satuan": "juta pekerjaan",
+     "label": {
+      "id": "Pekerjaan bioenergi Indonesia pada 2050, lebih dari angka ini (proyeksi)",
+      "en": "Indonesia’s bioenergy jobs in 2050, more than this (projection)",
+      "zh": "2050年印尼生物能源就业超过该数（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 27
+    },
+    {
+     "nilai": "746.000",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Pekerjaan energi surya Indonesia pada 2050 (proyeksi)",
+      "en": "Indonesia’s solar energy jobs in 2050 (projection)",
+      "zh": "2050年印尼太阳能就业（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 27
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pekerjaan terbarukan ASEAN pada 2050 hampir empat kali lipat tingkat 2021, didorong pemakaian semua teknologi serta manufaktur dan pemasangan lokal.",
+      "en": "ASEAN renewable jobs in 2050 are almost four times the 2021 level, driven by wider deployment plus local manufacturing and installation.",
+      "zh": "到2050年东盟可再生能源岗位几乎是2021年的四倍，动力来自各类技术的推广以及本地制造与安装。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Indeks kesejahteraan membaik, tetapi sisi sosial dan pemerataan hanya naik sedikit sehingga perlu kebijakan perlindungan sosial yang terarah.",
+      "en": "Welfare improves, yet the social and distributional dimensions gain little, calling for targeted social protection.",
+      "zh": "福祉指数有所改善，但社会与分配维度提升有限，需要有针对性的社会保护政策。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Model mengasumsikan kelebihan penerimaan pajak, termasuk pajak karbon, dikembalikan langsung ke rumah tangga berpendapatan rendah dan hal itu menopang PDB.",
+      "en": "The model recycles surplus tax revenue, including carbon tax, to lower-income households, which supports GDP.",
+      "zh": "模型假定将包括碳税在内的盈余税收直接返还低收入家庭，从而支撑GDP。"
+     },
+     "hlm": 22
+    }
+   ]
+  },
+  {
+   "id": "irena-1-capstat2026",
+   "judul": "Renewable Capacity Statistics 2026",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-03",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_Capacity_Statistics_2026.pdf",
+   "url_hal": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Mar/IRENA_DAT_RE_Capacity_Statistics_2026.pdf",
+   "bahasa": "en",
+   "halaman": 69,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "surya",
+    "hidro",
+    "bayu",
+    "bioenergi",
+    "panas-bumi"
+   ],
+   "ringkas": {
+    "id": "Buku data kapasitas pembangkit energi terbarukan per negara dan per teknologi pada 2016 sampai 2025, termasuk kapasitas di luar jaringan. Tabel Indonesia bisa dipakai untuk melihat tren dan membandingkan dengan negara lain.",
+    "en": "IRENA’s data book of renewable power capacity by country and technology for 2016-2025, including off-grid capacity. The Indonesia rows allow trend and peer comparisons.",
+    "zh": "IRENA按国家和技术列出2016至2025年可再生能源发电装机（含离网）的数据汇编，其中印度尼西亚数据可用于趋势和横向比较。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "5.149",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas energi terbarukan dunia, 2025",
+      "en": "World renewable power capacity, 2025",
+      "zh": "2025年全球可再生能源装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "15.180",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas energi terbarukan Indonesia, 2025",
+      "en": "Indonesia’s renewable power capacity, 2025",
+      "zh": "2025年印尼可再生能源装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "7.587",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas tenaga air Indonesia, 2025",
+      "en": "Indonesia’s hydropower capacity, 2025",
+      "zh": "2025年印尼水电装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "1.494",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas energi surya Indonesia, 2025",
+      "en": "Indonesia’s solar capacity, 2025",
+      "zh": "2025年印尼太阳能装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 34
+    },
+    {
+     "nilai": "3.203",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas bioenergi Indonesia, 2025",
+      "en": "Indonesia’s bioenergy capacity, 2025",
+      "zh": "2025年印尼生物能源装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 42
+    },
+    {
+     "nilai": "152",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas tenaga bayu Indonesia, 2025",
+      "en": "Indonesia’s wind capacity, 2025",
+      "zh": "2025年印尼风电装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 26
+    },
+    {
+     "nilai": "15,3",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam kapasitas listrik Indonesia, 2025",
+      "en": "Renewable share of Indonesia’s electricity capacity, 2025",
+      "zh": "2025年印尼电力装机中可再生能源占比"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 65
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tambahan kapasitas terbarukan dunia pada 2025 mencapai rekor 692 GW, naik 15,5 persen.",
+      "en": "The world added a record 692 GW of renewables in 2025, growth of 15.5%.",
+      "zh": "2025年全球新增可再生能源装机692吉瓦，创纪录，增长15.5%。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Tenaga surya sendiri menyumbang hampir tiga perempat tambahan tersebut, yaitu 510 GW.",
+      "en": "Solar alone made up nearly three quarters of the additions, at 510 GW.",
+      "zh": "仅太阳能就占新增量近四分之三，达510吉瓦。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Persebaran sangat timpang karena Tiongkok, Amerika Serikat, dan Uni Eropa menguasai 79,5 persen kapasitas baru.",
+      "en": "Deployment is uneven: China, the United States and the EU took 79.5% of new capacity.",
+      "zh": "部署很不均衡：中国、美国和欧盟占新增装机的79.5%。"
+     },
+     "hlm": 3
+    }
+   ]
+  },
+  {
+   "id": "irena-1-restat2026",
+   "judul": "Renewable Energy Statistics 2026",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-07",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_DAT_RE_Statistics_2026.pdf",
+   "url_hal": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jul/IRENA_DAT_RE_Statistics_2026.pdf",
+   "bahasa": "en",
+   "halaman": 146,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "surya",
+    "hidro",
+    "bioenergi",
+    "panas-bumi",
+    "bayu"
+   ],
+   "ringkas": {
+    "id": "Buku data kapasitas dan produksi listrik energi terbarukan per negara. Untuk produksi listrik, datanya mencakup 2016 sampai 2024 dan merinci sumber seperti air, surya, bioenergi, dan panas bumi.",
+    "en": "IRENA’s yearbook of renewable capacity and generation by country. Generation data cover 2016-2024, broken down by source including hydro, solar, bioenergy and geothermal.",
+    "zh": "IRENA按国家汇编的可再生能源装机与发电量年鉴，发电量涵盖2016至2024年，细分水电、太阳能、生物能源和地热等。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "66.737",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik energi terbarukan Indonesia, 2024",
+      "en": "Indonesia’s renewable electricity generation, 2024",
+      "zh": "2024年印尼可再生能源发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "27.290",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik tenaga air Indonesia, 2024",
+      "en": "Indonesia’s hydropower generation, 2024",
+      "zh": "2024年印尼水电发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 26
+    },
+    {
+     "nilai": "21.325",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik bioenergi Indonesia, 2024",
+      "en": "Indonesia’s bioenergy generation, 2024",
+      "zh": "2024年印尼生物能源发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 73
+    },
+    {
+     "nilai": "16.763",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik panas bumi Indonesia, 2024",
+      "en": "Indonesia’s geothermal generation, 2024",
+      "zh": "2024年印尼地热发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 94
+    },
+    {
+     "nilai": "1.351",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik tenaga surya Indonesia, 2024",
+      "en": "Indonesia’s solar generation, 2024",
+      "zh": "2024年印尼太阳能发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 58
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Produksi listrik terbarukan Indonesia naik dari 39.710 GWh pada 2016 menjadi 66.737 GWh pada 2024, dengan sedikit turun pada 2023.",
+      "en": "Indonesia’s renewable generation rose from 39,710 GWh in 2016 to 66,737 GWh in 2024, with a slight dip in 2023.",
+      "zh": "印尼可再生能源发电量从2016年的39710吉瓦时增至2024年的66737吉瓦时，2023年略有回落。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Produksi surya Indonesia hampir berlipat dua pada 2024, dari 713 menjadi 1.351 GWh, tetapi porsinya masih kecil.",
+      "en": "Indonesia’s solar output nearly doubled in 2024, from 713 to 1,351 GWh, though it remains small.",
+      "zh": "2024年印尼太阳能发电量从713吉瓦时增至1351吉瓦时，接近翻番，但占比仍小。"
+     },
+     "hlm": 58
+    },
+    {
+     "teks": {
+      "id": "Angka produksi tenaga bayu Indonesia yang tercatat tetap 8 GWh sejak 2018, sehingga perlu dicocokkan dengan data nasional sebelum dipakai.",
+      "en": "Recorded Indonesian wind generation has stayed at 8 GWh since 2018, so check it against national data before use.",
+      "zh": "该书记录的印尼风电发电量自2018年起一直为8吉瓦时，使用前应与本国数据核对。"
+     },
+     "hlm": 42
+    }
+   ]
+  },
+  {
+   "id": "irena-1-offgrid2025",
+   "judul": "Off-grid Renewable Energy Statistics 2025",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-12",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Dec/IRENA_DAT_Off-grid_Renewable_Energy_Statistics_2025.pdf",
+   "url_hal": "https://www.irena.org/Publications/2025/Dec/Off-grid-Renewable-Energy-Statistics-2025",
+   "bahasa": "en",
+   "halaman": 72,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "akses-listrik",
+    "surya",
+    "hidro",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Data kapasitas energi terbarukan di luar jaringan, biogas, dan jumlah orang yang terlayani per negara pada 2015 sampai 2024. Berguna untuk memantau elektrifikasi desa dan pulau terpencil di Indonesia.",
+    "en": "Country data for 2015-2024 on off-grid renewable capacity, biogas and the number of people served. Useful for tracking rural and remote-island electrification in Indonesia.",
+    "zh": "按国家列出2015至2024年离网可再生能源装机、沼气及服务人口数据，可用于跟踪印尼农村与偏远岛屿的电气化。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "492,125",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas mini-grid surya Indonesia, 2024",
+      "en": "Indonesia’s solar mini-grid capacity, 2024",
+      "zh": "2024年印尼太阳能微电网装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "963,960",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas tenaga air di luar jaringan Indonesia, 2024",
+      "en": "Indonesia’s off-grid hydropower capacity, 2024",
+      "zh": "2024年印尼离网水电装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "43,655",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas surya di luar jaringan lainnya Indonesia, 2024",
+      "en": "Indonesia’s other off-grid solar PV capacity, 2024",
+      "zh": "2024年印尼其他离网光伏装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 27
+    },
+    {
+     "nilai": "15.774",
+     "satuan": "ribu m3",
+     "label": {
+      "id": "Produksi biogas di luar jaringan Indonesia, 2024",
+      "en": "Indonesia’s off-grid biogas production, 2024",
+      "zh": "2024年印尼离网沼气产量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 48
+    },
+    {
+     "nilai": "244",
+     "satuan": "ribu orang",
+     "label": {
+      "id": "Orang di Indonesia yang tersambung ke listrik tenaga air di luar jaringan, 2024",
+      "en": "People in Indonesia connected to off-grid hydropower, 2024",
+      "zh": "2024年印尼接入离网水电的人口"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 56
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Mini-grid surya Indonesia melonjak dari sekitar 92 MW pada 2022 menjadi 492 MW pada 2024.",
+      "en": "Indonesia’s solar mini-grids jumped from about 92 MW in 2022 to 492 MW in 2024.",
+      "zh": "印尼太阳能微电网从2022年约92兆瓦跃升至2024年492兆瓦。"
+     },
+     "hlm": 18
+    },
+    {
+     "teks": {
+      "id": "Produksi biogas Indonesia turun terus sejak puncak sekitar 19,7 juta m3 pada 2019.",
+      "en": "Indonesian biogas output has declined steadily since peaking at about 19.7 million m3 in 2019.",
+      "zh": "印尼沼气产量自2019年约1970万立方米的高点后持续下降。"
+     },
+     "hlm": 48
+    },
+    {
+     "teks": {
+      "id": "Kapasitas lampu surya dan sistem surya rumahan di Indonesia menyusut tajam sesudah 2020.",
+      "en": "Capacity of solar lights and home systems in Indonesia shrank sharply after 2020.",
+      "zh": "2020年之后印尼太阳能灯与户用系统装机大幅缩减。"
+     },
+     "hlm": 10
+    }
+   ]
+  },
+  {
+   "id": "irena-1-rpgc2024",
+   "judul": "Renewable Power Generation Costs in 2024",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-07",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf",
+   "url_hal": "https://www.irena.org/Publications/2025/Jun/Renewable-Power-Generation-Costs-in-2024",
+   "bahasa": "en",
+   "halaman": 216,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "surya",
+    "bayu",
+    "panas-bumi",
+    "hidro",
+    "bioenergi",
+    "penyimpanan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan IRENA tentang biaya pembangkit energi terbarukan yang mulai beroperasi pada 2024, berdasarkan data proyek. Surya dan bayu darat tetap lebih murah daripada pilihan fosil termurah, dan biaya panas bumi Indonesia disorot khusus.",
+    "en": "IRENA’s annual, project-based review of the cost of renewable power commissioned in 2024. Solar and onshore wind remain cheaper than the cheapest fossil option, and Indonesia’s geothermal costs get specific mention.",
+    "zh": "IRENA基于项目数据对2024年投产可再生能源发电成本的年度评估。太阳能与陆上风电仍比最便宜的化石方案便宜，并专门提及印尼地热成本。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "0,043",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "Biaya listrik rata-rata tertimbang (LCOE) surya skala utilitas dunia, 2024",
+      "en": "Global weighted average LCOE of utility-scale solar PV, 2024",
+      "zh": "2024年全球公用事业级光伏加权平均度电成本"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "0,034",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE bayu darat rata-rata dunia, 2024",
+      "en": "Global average onshore wind LCOE, 2024",
+      "zh": "2024年全球陆上风电平均度电成本"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "0,079",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE bayu lepas pantai rata-rata tertimbang dunia, 2024",
+      "en": "Global weighted average offshore wind LCOE, 2024",
+      "zh": "2024年全球海上风电加权平均度电成本"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "0,060",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE rata-rata panas bumi dunia, 2024",
+      "en": "Global average geothermal LCOE, 2024",
+      "zh": "2024年全球地热平均度电成本"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "0,057",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE rata-rata tertimbang tenaga air dunia, 2024",
+      "en": "Global weighted average hydropower LCOE, 2024",
+      "zh": "2024年全球水电加权平均度电成本"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "0,090",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE panas bumi di Indonesia, tertinggi dalam kisaran negara yang dibandingkan, 2024",
+      "en": "Geothermal LCOE in Indonesia, the top of the country range, 2024",
+      "zh": "2024年印尼地热度电成本，处于比较国家区间的上限"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 51
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pada 2024 surya skala utilitas 41 persen lebih murah daripada pembangkit fosil termurah.",
+      "en": "In 2024 utility-scale solar was 41% cheaper than the lowest-cost fossil alternative.",
+      "zh": "2024年公用事业级光伏比成本最低的化石发电便宜41%。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Listrik bayu darat 53 persen lebih murah daripada listrik berbahan bakar fosil.",
+      "en": "Onshore wind cost 53% less than fossil-fired generation.",
+      "zh": "陆上风电成本比化石发电低53%。"
+     },
+     "hlm": 18
+    },
+    {
+     "teks": {
+      "id": "Biaya pasang masih diperkirakan turun, dengan surya dunia di bawah 600 USD per kW pada 2026 dan Asia tetap paling murah.",
+      "en": "Installed costs should keep falling, with global solar below USD 600/kW by 2026 and Asia staying cheapest.",
+      "zh": "装机成本预计继续下降，2026年全球光伏低于每千瓦600美元，亚洲仍最低。"
+     },
+     "hlm": 19
+    }
+   ]
+  },
+  {
+   "id": "irena-1-rpgc2023",
+   "judul": "Renewable Power Generation Costs in 2023",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-09",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Sep/IRENA_Renewable_power_generation_costs_in_2023.pdf",
+   "url_hal": "https://www.irena.org/Publications/2024/Sep/Renewable-Power-Generation-Costs-in-2023",
+   "bahasa": "en",
+   "halaman": 211,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "surya",
+    "bayu",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Edisi 2023 kajian biaya pembangkit terbarukan IRENA, dengan data proyek dari 2010 sampai 2023. Berguna sebagai pembanding tahun sebelumnya untuk biaya surya, bayu, dan teknologi lain.",
+    "en": "The 2023 edition of IRENA’s renewable cost review, with project data from 2010 to 2023. It gives the prior-year benchmark for solar, wind and other technologies.",
+    "zh": "IRENA可再生能源成本评估的2023年版，涵盖2010至2023年项目数据，可作为太阳能、风电等成本的上一年基准。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "0,044",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE rata-rata tertimbang surya skala utilitas dunia, 2023",
+      "en": "Global weighted average utility-scale solar PV LCOE, 2023",
+      "zh": "2023年全球公用事业级光伏加权平均度电成本"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "0,033",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE bayu darat baru rata-rata tertimbang dunia, 2023",
+      "en": "Global weighted average LCOE of new onshore wind, 2023",
+      "zh": "2023年全球新建陆上风电加权平均度电成本"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "0,075",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE bayu lepas pantai rata-rata dunia, 2023",
+      "en": "Global offshore wind LCOE, 2023",
+      "zh": "2023年全球海上风电度电成本"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "81",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi kapasitas terbarukan skala utilitas baru yang lebih murah daripada fosil, dunia, 2023",
+      "en": "Share of new utility-scale renewables cheaper than fossil fuels, world, 2023",
+      "zh": "2023年全球新增公用事业级可再生能源中比化石便宜的比重"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "409",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Penghematan biaya bahan bakar fosil di sektor listrik dunia dari terbarukan yang dipasang sejak 2000, 2023",
+      "en": "Fossil fuel costs saved in global power by renewables added since 2000, 2023",
+      "zh": "2023年自2000年以来新增可再生能源为全球电力节省的燃料成本"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "758",
+     "satuan": "USD/kW",
+     "label": {
+      "id": "Biaya pasang rata-rata surya skala utilitas dunia, 2023",
+      "en": "Global average installed cost of utility-scale solar, 2023",
+      "zh": "2023年全球公用事业级光伏平均装机成本"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 18
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pada 2010 bayu darat 23 persen lebih mahal daripada fosil, sedangkan pada 2023 ia 67 persen lebih murah.",
+      "en": "Onshore wind was 23% dearer than fossil power in 2010 and 67% cheaper by 2023.",
+      "zh": "2010年陆上风电比化石发电贵23%，到2023年则便宜67%。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Surya berbalik paling tajam, dari 414 persen lebih mahal menjadi 56 persen lebih murah dalam 13 tahun.",
+      "en": "Solar swung the furthest, from 414% dearer to 56% cheaper in 13 years.",
+      "zh": "光伏变化最大，13年间从贵414%变为便宜56%。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Turunnya biaya listrik surya pada 2023 didorong biaya pasang yang turun 17 persen dalam setahun.",
+      "en": "Solar’s cheaper power in 2023 came from a 17% one-year drop in installed cost.",
+      "zh": "2023年光伏电价下降源于装机成本一年内下降17%。"
+     },
+     "hlm": 18
+    }
+   ]
+  },
+  {
+   "id": "irena-1-weto2023",
+   "judul": "World Energy Transitions Outlook 2023: 1.5°C Pathway",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-06",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Jun/IRENA_World_energy_transitions_outlook_2023.pdf",
+   "url_hal": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Jun/IRENA_World_energy_transitions_outlook_2023.pdf",
+   "bahasa": "en",
+   "halaman": 258,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi",
+    "jaringan",
+    "pembiayaan",
+    "hidrogen",
+    "kendaraan-listrik",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Peta jalan IRENA agar sistem energi dunia selaras dengan batas pemanasan 1,5 derajat. Tabel pelacakannya menunjukkan jarak antara capaian terkini dan kebutuhan 2030 serta 2050 untuk listrik, investasi, elektrifikasi, dan hidrogen.",
+    "en": "IRENA’s roadmap for a global energy system consistent with 1.5°C. Its tracking table shows the gap between recent progress and 2030 and 2050 needs in power, investment, electrification and hydrogen.",
+    "zh": "IRENA关于使全球能源系统符合1.5°C目标的路线图，跟踪表列出电力、投资、电气化和氢能现状与2030、2050年需求之间的差距。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "68",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam produksi listrik dunia yang dibutuhkan pada 2030 (proyeksi)",
+      "en": "Renewable share of world electricity generation needed in 2030 (projection)",
+      "zh": "2030年全球发电中可再生能源所需占比（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 22
+    },
+    {
+     "nilai": "975",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Tambahan kapasitas terbarukan dunia yang dibutuhkan per tahun menuju 2030 (proyeksi)",
+      "en": "Annual renewable capacity additions the world needs to 2030 (projection)",
+      "zh": "至2030年全球每年需新增可再生装机（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 22
+    },
+    {
+     "nilai": "295",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Tambahan kapasitas terbarukan dunia per tahun pada data terkini laporan",
+      "en": "Recent annual renewable capacity additions worldwide",
+      "zh": "报告所用近期全球可再生能源年新增装机"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 22
+    },
+    {
+     "nilai": "5.722",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas elektroliser dunia yang dibutuhkan pada 2050 (proyeksi)",
+      "en": "Electrolyser capacity the world needs by 2050 (projection)",
+      "zh": "到2050年全球所需电解槽装机（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 23
+    },
+    {
+     "nilai": "125",
+     "satuan": "juta ton per tahun",
+     "label": {
+      "id": "Produksi hidrogen bersih dunia yang dibutuhkan pada 2030 (proyeksi)",
+      "en": "Clean hydrogen production needed worldwide in 2030 (projection)",
+      "zh": "2030年全球所需清洁氢年产量（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 23
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tambahan kapasitas terbarukan harus naik lebih dari tiga kali lipat dibanding laju terkini agar jalur 1,5 derajat tercapai.",
+      "en": "Renewable additions must more than triple from the recent pace to stay on the 1.5°C path.",
+      "zh": "要保持1.5°C路径，可再生能源新增速度须比近期提高两倍以上。"
+     },
+     "hlm": 22
+    },
+    {
+     "teks": {
+      "id": "Investasi jaringan dan fleksibilitas harus naik dari 274 menjadi 605 miliar USD per tahun sampai 2030.",
+      "en": "Spending on grids and flexibility has to rise from USD 274 billion to USD 605 billion a year to 2030.",
+      "zh": "至2030年电网与灵活性年投资须从2740亿美元增至6050亿美元。"
+     },
+     "hlm": 22
+    },
+    {
+     "teks": {
+      "id": "Armada mobil listrik harus tumbuh dari 10,5 juta menjadi 360 juta unit pada 2030.",
+      "en": "The electric car fleet needs to grow from 10.5 million to 360 million by 2030.",
+      "zh": "到2030年电动乘用车保有量须从1050万辆增至3.6亿辆。"
+     },
+     "hlm": 23
+    }
+   ]
+  },
+  {
+   "id": "irena-1-weto2024",
+   "judul": "World Energy Transitions Outlook 2024: 1.5°C Pathway",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-11",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Nov/IRENA_World_energy_transitions_outlook_2024.pdf",
+   "url_hal": "https://www.irena.org/Publications/2024/Nov/World-Energy-Transitions-Outlook-2024",
+   "bahasa": "en",
+   "halaman": 142,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi",
+    "jaringan",
+    "penyimpanan",
+    "kebijakan",
+    "akses-listrik"
+   ],
+   "ringkas": {
+    "id": "Edisi 2024 peta jalan transisi IRENA dengan fokus pada target COP28 untuk 2030 dan negara G20, termasuk Indonesia. Dibahas cara menaikkan porsi energi terbarukan variabel lewat jaringan, fleksibilitas, dan penyimpanan.",
+    "en": "The 2024 edition of IRENA’s transition roadmap, focused on the COP28 goals for 2030 and on G20 economies including Indonesia. It covers how grids, flexibility and storage allow high shares of variable renewables.",
+    "zh": "IRENA能源转型路线图2024年版，聚焦COP28的2030年目标和包括印尼在内的G20经济体，讨论电网、灵活性与储能如何支撑高比例波动性可再生能源。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "91",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik dunia dari energi terbarukan pada 2050, skenario 1,5 derajat (proyeksi)",
+      "en": "Renewable share of global electricity supply in 2050, 1.5°C scenario (projection)",
+      "zh": "1.5°C情景下2050年全球电力中可再生能源占比（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 16
+    },
+    {
+     "nilai": "52",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik dalam konsumsi energi final dunia pada 2050 (proyeksi)",
+      "en": "Electricity share of global final energy consumption in 2050 (projection)",
+      "zh": "2050年电力在全球终端能源中的占比（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 16
+    },
+    {
+     "nilai": "473",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas energi terbarukan dunia, 2023",
+      "en": "World renewable capacity additions, 2023",
+      "zh": "2023年全球可再生能源新增装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "1.044",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Tambahan rata-rata per tahun untuk melipattigakan kapasitas terbarukan dunia pada 2030 (proyeksi)",
+      "en": "Average yearly additions needed to triple world renewables by 2030 (projection)",
+      "zh": "到2030年实现全球可再生能源装机三倍所需年均新增（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 15
+    },
+    {
+     "nilai": "685",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Orang di dunia yang belum punya akses listrik, 2022",
+      "en": "People without electricity access worldwide, 2022",
+      "zh": "2022年全球无电人口"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pada 2050 surya dan bayu menyumbang sekitar 70 persen listrik dunia dalam skenario 1,5 derajat.",
+      "en": "By 2050 solar and wind supply around 70% of world electricity in the 1.5°C case.",
+      "zh": "在1.5°C情景下，到2050年太阳能和风电约占全球电力的70%。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Panduan umumnya 1 sampai 2 MW penyimpanan untuk tiap 10 MW kapasitas terbarukan baru, dengan penyesuaian per negara.",
+      "en": "A rule of thumb is 1-2 MW of storage per 10 MW of new renewables, adjusted to national conditions.",
+      "zh": "一般经验是每新增10兆瓦可再生装机配1至2兆瓦储能，并按各国情况调整。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Mobil listrik mencapai rekor 18 persen penjualan mobil pada 2023, tetapi penjualan pompa panas turun 3 persen.",
+      "en": "Electric cars hit a record 18% of car sales in 2023 while heat pump sales fell 3%.",
+      "zh": "2023年电动汽车占汽车销量创纪录的18%，热泵销量则下降3%。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "irena-1-cop28-mar",
+   "judul": "Tracking COP28 Outcomes: Tripling Renewable Power Capacity by 2030",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-03",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Mar/IRENA_Tracking_COP28_outcomes_2024.pdf",
+   "url_hal": "https://www.irena.org/Publications/2024/Mar/Tracking-COP28-outcomes-Tripling-renewable-power-capacity-by-2030",
+   "bahasa": "en",
+   "halaman": 20,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi",
+    "kebijakan",
+    "data-statistik",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Catatan ringkas IRENA sesudah COP28 tentang jarak menuju tiga kali lipat kapasitas terbarukan pada 2030. Isinya capaian 2023 dan syarat percepatan pada kebijakan, jaringan, rantai pasok, dan pendanaan.",
+    "en": "A short IRENA brief after COP28 on the distance to tripling renewable capacity by 2030. It sets out 2023 progress and the policy, grid, supply chain and finance conditions for acceleration.",
+    "zh": "IRENA在COP28之后关于到2030年可再生能源装机三倍目标差距的简报，列出2023年进展以及政策、电网、供应链和资金方面的加速条件。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "11",
+     "satuan": "TW",
+     "label": {
+      "id": "Target kapasitas terbarukan dunia pada 2030, paling sedikit",
+      "en": "Minimum global renewable capacity target for 2030",
+      "zh": "2030年全球可再生能源装机最低目标"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "473",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas energi terbarukan dunia, 2023",
+      "en": "World renewable capacity additions, 2023",
+      "zh": "2023年全球可再生能源新增装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "87",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam kapasitas pembangkit baru dunia, 2023",
+      "en": "Renewable share of new power capacity worldwide, 2023",
+      "zh": "2023年全球新增发电装机中可再生能源占比"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "43",
+     "satuan": "%",
+     "label": {
+      "id": "Pengurangan emisi dunia pada 2030 yang dapat dicapai lewat terbarukan dan efisiensi (proyeksi)",
+      "en": "Global emissions cut by 2030 achievable with renewables and efficiency (projection)",
+      "zh": "到2030年依靠可再生能源和能效可实现的全球减排（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Dengan tenggat 2030, hanya pembangkit terbarukan dan efisiensi energi yang bisa diperbesar cukup cepat.",
+      "en": "With a 2030 deadline, only renewable power and efficiency can scale fast enough.",
+      "zh": "面对2030年期限，只有可再生电力和能效能够足够快地扩大规模。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Target tiga kali lipat dinilai layak secara teknis dan ekonomi asalkan ada komitmen, dukungan kebijakan, dan investasi besar.",
+      "en": "Tripling is judged technically and economically feasible given commitment, policy and large investment.",
+      "zh": "在有承诺、政策支持和大规模投资的前提下，三倍目标在技术和经济上可行。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Sejak 2015 tambahan pembangkit terbarukan selalu melampaui gabungan tambahan fosil dan nuklir.",
+      "en": "Since 2015 renewable additions have outpaced new fossil and nuclear combined.",
+      "zh": "自2015年以来，可再生能源新增量一直超过化石与核电之和。"
+     },
+     "hlm": 4
+    }
+   ]
+  },
+  {
+   "id": "irena-1-cop28-2024",
+   "judul": "Delivering on the UAE Consensus: Tracking progress toward tripling renewable energy capacity and doubling energy efficiency by 2030",
+   "penerbit": "International Renewable Energy Agency (IRENA), Presidensi COP, dan Global Renewables Alliance",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-10",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Oct/IRENA_UAE_Consensus_2030_tripling_renewables_doubling_efficiency_2024.pdf",
+   "url_hal": "https://www.irena.org/Publications/2024/Oct/UAE-Consensus-2030-tripling-renewables-doubling-efficiency",
+   "bahasa": "en",
+   "halaman": 84,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi",
+    "efisiensi",
+    "pembiayaan",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan pelacakan tahunan pertama atas target COP28, yaitu kapasitas terbarukan tiga kali lipat dan laju efisiensi energi dua kali lipat pada 2030. Kesimpulannya, rencana dan target nasional saat itu belum cukup.",
+    "en": "The first annual tracking report on the COP28 goals to triple renewable capacity and double the efficiency improvement rate by 2030. It finds national plans and targets fall well short.",
+    "zh": "COP28目标（到2030年可再生装机三倍、能效提升速度翻番）的首份年度跟踪报告，指出当时的国家规划和目标远远不够。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "1.044",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Tambahan rata-rata per tahun 2024 sampai 2030 untuk mencapai target tiga kali lipat (proyeksi)",
+      "en": "Average annual additions needed in 2024-2030 to triple capacity (projection)",
+      "zh": "2024至2030年实现三倍目标所需年均新增（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 20
+    },
+    {
+     "nilai": "7,4",
+     "satuan": "TW",
+     "label": {
+      "id": "Kapasitas terbarukan dunia pada 2030 menurut rencana dan target nasional saat itu (proyeksi)",
+      "en": "World renewable capacity in 2030 under national plans and targets (projection)",
+      "zh": "按各国现行规划与目标的2030年全球可再生装机（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 20
+    },
+    {
+     "nilai": "570",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi kapasitas energi terbarukan dunia, 2023",
+      "en": "World investment in renewable capacity, 2023",
+      "zh": "2023年全球可再生能源装机投资"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 21
+    },
+    {
+     "nilai": "1,5",
+     "satuan": "triliun USD per tahun",
+     "label": {
+      "id": "Investasi kapasitas terbarukan yang dibutuhkan tiap tahun 2024 sampai 2030 (proyeksi)",
+      "en": "Yearly renewable capacity investment needed in 2024-2030 (projection)",
+      "zh": "2024至2030年每年所需可再生装机投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 21
+    },
+    {
+     "nilai": "89",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan biaya baterai stasioner sejak 2010",
+      "en": "Fall in stationary battery storage costs since 2010",
+      "zh": "固定式电池储能成本自2010年以来降幅"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 21
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Rencana nasional hanya memenuhi separuh pertumbuhan yang dibutuhkan, dengan kekurangan 3,8 TW pada 2030.",
+      "en": "National plans deliver only half the needed growth, leaving a 3.8 TW shortfall in 2030.",
+      "zh": "国家规划仅能实现所需增长的一半，2030年缺口3.8太瓦。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Intensitas energi masih membaik sekitar 2 persen per tahun, padahal dibutuhkan paling sedikit 4 persen.",
+      "en": "Energy intensity still improves about 2% a year against a needed 4% or more.",
+      "zh": "能源强度改善仍约为每年2%，而所需至少为4%。"
+     },
+     "hlm": 21
+    },
+    {
+     "teks": {
+      "id": "Investasi sangat terpusat karena 84 persen investasi kapasitas terbarukan 2023 berada di Tiongkok, Uni Eropa, dan Amerika Serikat.",
+      "en": "Investment is concentrated: China, the EU and the US took 84% of renewable capacity spending in 2023.",
+      "zh": "投资高度集中，2023年可再生装机投资的84%在中国、欧盟和美国。"
+     },
+     "hlm": 21
+    }
+   ]
+  },
+  {
+   "id": "irena-1-cop28-2025",
+   "judul": "Delivering on the UAE Consensus: Tracking progress toward tripling renewable energy capacity and doubling energy efficiency by 2030 (2025)",
+   "penerbit": "International Renewable Energy Agency (IRENA), Presidensi COP, dan Global Renewables Alliance",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-10",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Oct/IRENA_COP30_GRA_Tracking_the_UAE_Consensus_2025.pdf",
+   "url_hal": "https://www.irena.org/Publications/2025/Oct/UAE-Consensus-2030-tripling-renewables-doubling-efficiency",
+   "bahasa": "en",
+   "halaman": 102,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi",
+    "efisiensi",
+    "jaringan",
+    "penyimpanan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Edisi kedua pelacakan target COP28 dengan data sampai 2024. Ada bahasan kawasan yang menunjukkan ASEAN harus mempercepat tambahan kapasitas, terutama surya dan bayu.",
+    "en": "The second annual COP28 tracking report, with data to 2024. Its regional analysis shows ASEAN must sharply speed up additions, especially solar and wind.",
+    "zh": "COP28目标跟踪报告第二版，数据截至2024年。区域分析显示东盟必须大幅加快新增装机，尤其是太阳能和风电。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "5,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas energi terbarukan ASEAN, 2024",
+      "en": "ASEAN renewable capacity added in 2024",
+      "zh": "2024年东盟新增可再生能源装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "113",
+     "satuan": "GW",
+     "label": {
+      "id": "Total kapasitas energi terbarukan terpasang ASEAN, 2024",
+      "en": "ASEAN cumulative renewable capacity, 2024",
+      "zh": "2024年东盟可再生能源累计装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "43",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Tambahan bersih per tahun yang dibutuhkan ASEAN sampai 2030 (proyeksi)",
+      "en": "Net annual additions ASEAN needs to 2030 (projection)",
+      "zh": "至2030年东盟所需年均净新增（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 29
+    },
+    {
+     "nilai": "57",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi terbarukan dalam kapasitas terpasang ASEAN pada 2030, skenario 1,5 derajat (proyeksi)",
+      "en": "Renewable share of ASEAN installed capacity in 2030, 1.5°C scenario (projection)",
+      "zh": "1.5°C情景下2030年东盟装机中可再生能源占比（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 29
+    },
+    {
+     "nilai": "581,9",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas energi terbarukan dunia, 2024",
+      "en": "World renewable capacity additions, 2024",
+      "zh": "2024年全球可再生能源新增装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "1.122",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Tambahan rata-rata per tahun 2025 sampai 2030 untuk mencapai 11,2 TW (proyeksi)",
+      "en": "Average annual additions needed in 2025-2030 to reach 11.2 TW (projection)",
+      "zh": "2025至2030年达到11.2太瓦所需年均新增（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 22
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Laju tambahan kapasitas di negara ASEAN dinilai belum cukup dan perlu dipercepat, khususnya surya dan bayu.",
+      "en": "The pace of additions in ASEAN is judged insufficient, with solar and wind most in need of acceleration.",
+      "zh": "东盟国家新增装机速度被认为不足，尤其需要加快太阳能和风电。"
+     },
+     "hlm": 29
+    },
+    {
+     "teks": {
+      "id": "Untuk sejalan dengan 1,5 derajat, kapasitas terbarukan ASEAN perlu tiga kali lipat menjadi 370 GW pada 2030.",
+      "en": "To match 1.5°C, ASEAN needs to triple renewable capacity to 370 GW by 2030.",
+      "zh": "为符合1.5°C路径，东盟需在2030年将可再生装机增至三倍即370吉瓦。"
+     },
+     "hlm": 29
+    },
+    {
+     "teks": {
+      "id": "Baterai menambah 74 GW penyimpanan di dunia pada 2024, sementara pompa hidro hanya menambah 8,3 GW.",
+      "en": "Batteries added 74 GW of storage worldwide in 2024, against 8.3 GW of pumped hydro.",
+      "zh": "2024年全球电池储能新增74吉瓦，抽水蓄能仅新增8.3吉瓦。"
+     },
+     "hlm": 14
+    }
+   ]
+  },
+  {
+   "id": "irena-1-cop28-2026",
+   "judul": "Delivering on the UAE Consensus: Tracking progress toward tripling renewable energy capacity and doubling energy efficiency by 2030 (2026)",
+   "penerbit": "International Renewable Energy Agency (IRENA), Presidensi COP, dan Global Renewables Alliance",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-09",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Sep/IRENA_OUT_Tracking_the_UAE_Consensus_2026.pdf",
+   "url_hal": "https://www.irena.org/Publications/2026/Sep/UAE-Consensus-2030-tripling-renewables-doubling-efficiency",
+   "bahasa": "en",
+   "halaman": 86,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi",
+    "efisiensi",
+    "jaringan",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Edisi ketiga pelacakan target COP28 dengan data 2025. Jarak menuju target 2030 mengecil, tetapi efisiensi energi nyaris tidak membaik dan jaringan listrik tertinggal dari pembangunan pembangkit.",
+    "en": "The third annual COP28 tracking report, using 2025 data. The capacity gap to 2030 is narrowing, but efficiency has barely improved and grids lag behind deployment.",
+    "zh": "COP28目标跟踪报告第三版，采用2025年数据。距2030年装机目标的差距缩小，但能效几无改善，电网建设落后。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "693",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas energi terbarukan dunia, 2025",
+      "en": "World renewable capacity additions, 2025",
+      "zh": "2025年全球可再生能源新增装机"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "10,6",
+     "satuan": "TW",
+     "label": {
+      "id": "Perkiraan kapasitas terbarukan dunia pada akhir 2030 (proyeksi)",
+      "en": "Expected world renewable capacity by end-2030 (projection)",
+      "zh": "预计2030年底全球可再生装机（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 23
+    },
+    {
+     "nilai": "0,6",
+     "satuan": "TW",
+     "label": {
+      "id": "Kekurangan terhadap target tiga kali lipat pada 2030 (proyeksi)",
+      "en": "Shortfall against the tripling target in 2030 (projection)",
+      "zh": "2030年相对三倍目标的缺口（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 23
+    },
+    {
+     "nilai": "46,3",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi surya fotovoltaik dalam kapasitas terbarukan terpasang dunia, 2025",
+      "en": "Solar PV share of world renewable capacity, 2025",
+      "zh": "2025年光伏占全球可再生装机比重"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 25
+    },
+    {
+     "nilai": "5,6",
+     "satuan": "%",
+     "label": {
+      "id": "Perbaikan efisiensi energi rata-rata per tahun yang dibutuhkan 2026 sampai 2030 (proyeksi)",
+      "en": "Average annual efficiency improvement needed in 2026-2030 (projection)",
+      "zh": "2026至2030年所需能效年均提升（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tiga tahun berturut-turut efisiensi energi mengecewakan, dengan perbaikan yang hampir nol pada 2025.",
+      "en": "Efficiency has disappointed for a third straight year, with almost no gain in 2025.",
+      "zh": "能效连续第三年令人失望，2025年几乎没有提升。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Jaringan yang tidak ikut diperbesar membuat antrean sambungan memanjang, diperparah perizinan yang lambat.",
+      "en": "Grids that have not kept up are lengthening connection queues, worsened by permitting delays.",
+      "zh": "电网扩建滞后导致并网排队不断加长，审批瓶颈使问题更严重。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Surya dan bayu menyumbang 96,9 persen tambahan bersih kapasitas terbarukan pada 2025.",
+      "en": "Solar and wind made up 96.9% of net renewable additions in 2025.",
+      "zh": "2025年净新增可再生装机中太阳能和风电占96.9%。"
+     },
+     "hlm": 25
+    }
+   ]
+  },
+  {
+   "id": "irena-1-jobs2025",
+   "judul": "Renewable Energy and Jobs: Annual Review 2025",
+   "penerbit": "International Renewable Energy Agency (IRENA) dan International Labour Organization (ILO)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-01",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2026/Jan/IRENA_SOC_RE_and_jobs_2026.pdf",
+   "url_hal": "https://www.irena.org/Publications/2026/Jan/Renewable-energy-and-jobs-Annual-review-2025",
+   "bahasa": "en",
+   "halaman": 90,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi-berkeadilan",
+    "bioenergi",
+    "surya",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Tinjauan tahunan IRENA bersama ILO tentang pekerjaan energi terbarukan dengan data 2024. Indonesia menonjol sebagai pemberi kerja terbesar di biofuel dan mulai masuk manufaktur panel surya.",
+    "en": "IRENA and ILO’s annual review of renewable energy employment, using 2024 data. Indonesia stands out as the largest biofuel employer and is entering solar module manufacturing.",
+    "zh": "IRENA与国际劳工组织发布的可再生能源就业年度回顾（2024年数据）。印尼在生物燃料就业上居首位，并开始进入光伏组件制造。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "750.600",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Pekerjaan biodiesel Indonesia menurut perkiraan IRENA, 2024",
+      "en": "IRENA estimate of Indonesia’s biodiesel jobs, 2024",
+      "zh": "IRENA估计的2024年印尼生物柴油就业"
+     },
+     "tahun": 2024,
+     "jenis": "survei",
+     "hlm": 63
+    },
+    {
+     "nilai": "13",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Perkiraan produksi biodiesel Indonesia, 2024",
+      "en": "Estimated Indonesian biodiesel production, 2024",
+      "zh": "2024年印尼生物柴油估计产量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 63
+    },
+    {
+     "nilai": "4.443",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas energi terbarukan dunia pada akhir 2024",
+      "en": "World renewable power capacity at end-2024",
+      "zh": "2024年底全球可再生能源装机"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "175",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Produksi biofuel cair dunia, 2023",
+      "en": "World liquid biofuel production, 2023",
+      "zh": "2023年全球液体生物燃料产量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "762.000",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Pekerjaan biofuel Brasil, terbesar menurut laporan, 2024",
+      "en": "Brazil’s biofuel workforce, 2024",
+      "zh": "2024年巴西生物燃料就业人数"
+     },
+     "tahun": 2024,
+     "jenis": "survei",
+     "hlm": 27
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia adalah produsen biofuel terkemuka di Asia Tenggara dan hampir seluruh biodieselnya dipakai di dalam negeri.",
+      "en": "Indonesia leads Southeast Asian biofuel output and uses nearly all its biodiesel at home.",
+      "zh": "印尼是东南亚最主要的生物燃料生产国，生物柴油几乎全部内销。"
+     },
+     "hlm": 63
+    },
+    {
+     "teks": {
+      "id": "Pemasangan surya di Indonesia masih kecil, meski sudah tiga kali lipat dalam dua tahun hingga mendekati 1 GW.",
+      "en": "Indonesian solar installations are still small despite tripling in two years to nearly 1 GW.",
+      "zh": "印尼光伏装机两年增至三倍接近1吉瓦，但规模仍小。"
+     },
+     "hlm": 63
+    },
+    {
+     "teks": {
+      "id": "Angka pekerjaan biofuel tidak selalu setara pekerjaan penuh waktu karena banyak yang musiman.",
+      "en": "Biofuel job figures are not necessarily full-time equivalents, since much of the work is seasonal.",
+      "zh": "生物燃料就业数字未必是全职当量，因为许多工作是季节性的。"
+     },
+     "hlm": 27
+    }
+   ]
+  },
+  {
+   "id": "irena-1-fin2025",
+   "judul": "Global Landscape of Energy Transition Finance 2025",
+   "penerbit": "International Renewable Energy Agency (IRENA) dan Climate Policy Initiative (CPI)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-11",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Nov/IRENA_CPI_FIN_Global_landscape_energy_transition_finance_2025.pdf",
+   "url_hal": "https://www.irena.org/Publications/2025/Nov/Global-landscape-of-energy-transition-finance-2025",
+   "bahasa": "en",
+   "halaman": 137,
+   "wilayah": "dunia",
+   "topik": [
+    "pembiayaan",
+    "transisi",
+    "jaringan",
+    "penyimpanan",
+    "kendaraan-listrik"
+   ],
+   "ringkas": {
+    "id": "Peta aliran investasi transisi energi dunia oleh IRENA dan Climate Policy Initiative sampai 2024. Indonesia disorot sebagai pengecualian di antara negara berkembang G20 karena sangat bergantung pada dana publik.",
+    "en": "IRENA and Climate Policy Initiative map global energy transition investment to 2024. Indonesia is singled out among G20 emerging economies for its heavy reliance on public money.",
+    "zh": "IRENA与气候政策倡议组织梳理截至2024年的全球能源转型投资流向，指出印尼在G20新兴经济体中异常依赖公共资金。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "2,4",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Investasi dunia pada teknologi transisi energi, 2024",
+      "en": "World investment in energy transition technologies, 2024",
+      "zh": "2024年全球能源转型技术投资"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "35",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam investasi transisi energi dunia, 2024",
+      "en": "Renewable energy share of world transition investment, 2024",
+      "zh": "2024年全球转型投资中可再生能源占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "31,6",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi kendaraan listrik dan pengisian dayanya dalam investasi transisi dunia, 2024",
+      "en": "Share of EVs and charging in world transition investment, 2024",
+      "zh": "2024年全球转型投资中电动汽车及充电设施占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "18",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi dana publik dalam negeri dalam investasi terbarukan Indonesia, 2022/2023",
+      "en": "Domestic public share of Indonesia’s renewable investment, 2022/2023",
+      "zh": "2022/2023年印尼可再生能源投资中国内公共资金占比"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 65
+    },
+    {
+     "nilai": "38",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi dana publik internasional dalam investasi terbarukan Indonesia, 2022/2023",
+      "en": "International public share of Indonesia’s renewable investment, 2022/2023",
+      "zh": "2022/2023年印尼可再生能源投资中国际公共资金占比"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 65
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Di antara negara berkembang G20 di luar Tiongkok, Indonesia menerima investasi swasta paling sedikit dan porsi publik paling tinggi.",
+      "en": "Among G20 emerging economies excluding China, Indonesia gets the least private and the most public investment.",
+      "zh": "在除中国外的G20新兴经济体中，印尼私人投资最少、公共投资占比最高。"
+     },
+     "hlm": 65
+    },
+    {
+     "teks": {
+      "id": "Total investasi energi terbarukan Indonesia tidak naik sejak 2017.",
+      "en": "Total renewable energy investment in Indonesia has not grown since 2017.",
+      "zh": "自2017年以来印尼可再生能源投资总额没有增长。"
+     },
+     "hlm": 65
+    },
+    {
+     "teks": {
+      "id": "Investasi teknologi baru seperti hidrogen hijau dan penangkapan karbon turun pada 2024, sedangkan baterai tetap tumbuh kuat.",
+      "en": "Spending on newer options such as green hydrogen and CCS fell in 2024 while batteries kept growing strongly.",
+      "zh": "2024年绿氢和碳捕集等新兴技术投资下降，而电池储能保持强劲增长。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "irena-1-refin2023",
+   "judul": "Global Landscape of Renewable Energy Finance 2023",
+   "penerbit": "International Renewable Energy Agency (IRENA) dan Climate Policy Initiative (CPI)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-02",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Feb/IRENA_CPI_Global_RE_finance_2023.pdf",
+   "url_hal": "https://www.irena.org/Publications/2023/Feb/Global-landscape-of-renewable-energy-finance-2023",
+   "bahasa": "en",
+   "halaman": 132,
+   "wilayah": "dunia",
+   "topik": [
+    "pembiayaan",
+    "transisi",
+    "akses-listrik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Edisi 2023 peta pendanaan energi terbarukan IRENA dan CPI dengan data 2013 sampai 2022. Dibahas sumber dana, instrumen, investasi di luar jaringan, dan catatan tentang paket JETP termasuk Indonesia.",
+    "en": "The 2023 IRENA and CPI review of renewable energy finance with data for 2013-2022. It covers sources, instruments, off-grid investment and the JETP packages, including Indonesia’s.",
+    "zh": "IRENA与CPI的2023年可再生能源融资评估（2013至2022年数据），涵盖资金来源、工具、离网投资以及包括印尼在内的JETP方案。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "499",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi energi terbarukan dunia, 2022, angka awal",
+      "en": "World renewable energy investment, 2022, preliminary",
+      "zh": "2022年全球可再生能源投资（初步数据）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 43
+    },
+    {
+     "nilai": "1,3",
+     "satuan": "triliun USD",
+     "label": {
+      "id": "Investasi dunia pada seluruh teknologi transisi energi, 2022",
+      "en": "World investment in all energy transition technologies, 2022",
+      "zh": "2022年全球全部能源转型技术投资"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "558",
+     "satuan": "juta USD",
+     "label": {
+      "id": "Investasi energi terbarukan di luar jaringan dunia, 2021",
+      "en": "World off-grid renewable investment, 2021",
+      "zh": "2021年全球离网可再生能源投资"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "20",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Nilai paket JETP Indonesia yang disebut laporan",
+      "en": "Value of Indonesia’s JETP package cited in the report",
+      "zh": "报告所引印尼JETP方案金额"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 110
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Investasi tahunan harus naik paling sedikit empat kali lipat agar sejalan dengan jalur 1,5 derajat.",
+      "en": "Annual investment has to at least quadruple to match the 1.5°C path.",
+      "zh": "年度投资至少要增至四倍才能符合1.5°C路径。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Paket JETP Indonesia hanya sebagian kecil dari perkiraan kebutuhan 3,5 triliun USD untuk merombak sistem energinya.",
+      "en": "Indonesia’s JETP is a small fraction of the estimated USD 3.5 trillion its energy overhaul needs.",
+      "zh": "印尼的JETP仅占其能源体系改造所需约3.5万亿美元的一小部分。"
+     },
+     "hlm": 110
+    },
+    {
+     "teks": {
+      "id": "Kemitraan JETP sebagian besar berupa pinjaman dengan hibah yang sangat sedikit.",
+      "en": "JETP packages consist mostly of loans, with very few grants.",
+      "zh": "JETP主要是贷款，赠款很少。"
+     },
+     "hlm": 110
+    }
+   ]
+  },
+  {
+   "id": "irena-1-lowcost2023",
+   "judul": "Low-cost Finance for the Energy Transition",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-05",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/May/IRENA_Low_cost_finance_energy_transition_2023.pdf",
+   "url_hal": "https://www.irena.org/Publications/2023/May/Low-cost-finance-for-the-energy-transition",
+   "bahasa": "en",
+   "halaman": 116,
+   "wilayah": "dunia",
+   "topik": [
+    "pembiayaan",
+    "transisi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Laporan IRENA untuk G20 tentang cara menekan biaya modal transisi energi. Ada studi kasus Indonesia mengenai pensiun dini PLTU batu bara dan pasar sukuk hijau.",
+    "en": "IRENA’s report for the G20 on lowering the cost of capital for the energy transition. It includes an Indonesia case on early coal retirement and the green sukuk market.",
+    "zh": "IRENA为G20撰写的降低能源转型资本成本报告，包含印尼煤电提前退役和绿色伊斯兰债券市场的案例。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "5,2",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Perkiraan pemerintah Indonesia untuk investasi memensiunkan 2 GW PLTU batu bara (proyeksi)",
+      "en": "Indonesian government estimate of investment to retire 2 GW of coal plants (projection)",
+      "zh": "印尼政府估计淘汰2吉瓦煤电所需投资（预测）"
+     },
+     "tahun": 2022,
+     "jenis": "proyeksi",
+     "hlm": 103
+    },
+    {
+     "nilai": "16",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas PLTU batu bara PLN menurut laporan",
+      "en": "PLN’s coal-fired capacity as cited",
+      "zh": "报告所述PLN煤电装机"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 103
+    },
+    {
+     "nilai": "60",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi batu bara dalam produksi listrik Indonesia",
+      "en": "Coal’s share of Indonesia’s electricity generation",
+      "zh": "煤炭在印尼发电量中的占比"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 103
+    },
+    {
+     "nilai": "4,4",
+     "satuan": "triliun USD per tahun",
+     "label": {
+      "id": "Investasi tahunan dunia yang dibutuhkan untuk jalur 1,5 derajat, lebih dari angka ini (proyeksi)",
+      "en": "Annual world investment needed for 1.5°C, more than this (projection)",
+      "zh": "实现1.5°C所需全球年投资超过该数（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 12
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kontrak jual beli listrik jangka panjang bertarif tetap untuk PLTU milik swasta membuat pensiun dini perlu modal internasional.",
+      "en": "Long fixed-tariff power purchase deals with private coal plants mean early retirement needs international capital.",
+      "zh": "与独立发电商签订的长期固定电价合同使煤电提前退役需要引入国际资本。"
+     },
+     "hlm": 103
+    },
+    {
+     "teks": {
+      "id": "Pasar keuangan domestik penting karena menyediakan pembiayaan mata uang lokal yang menghindari risiko kurs.",
+      "en": "Domestic capital markets matter because local-currency finance avoids exchange rate risk.",
+      "zh": "本国金融市场很重要，本币融资可避免汇率风险。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Sektor publik berperan sebagai pemicu, misalnya lewat pembiayaan campuran yang menurunkan risiko bagi modal swasta.",
+      "en": "The public sector acts as a catalyst, for instance through blended finance that lowers private investors’ risk.",
+      "zh": "公共部门起催化作用，例如通过混合融资降低私人资本风险。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "irena-1-sdg7-2025",
+   "judul": "Tracking SDG 7: The Energy Progress Report 2025",
+   "penerbit": "IEA, IRENA, UNSD, Bank Dunia, dan WHO",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-06",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jun/IRENA_POL_Tracking_SDG7_energy_progress_2025.pdf",
+   "url_hal": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jun/IRENA_POL_Tracking_SDG7_energy_progress_2025.pdf",
+   "bahasa": "en",
+   "halaman": 188,
+   "wilayah": "dunia",
+   "topik": [
+    "akses-listrik",
+    "efisiensi",
+    "data-statistik",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Laporan bersama IEA, IRENA, badan statistik PBB, Bank Dunia, dan WHO tentang capaian tujuan energi berkelanjutan. Isinya akses listrik, memasak bersih, porsi energi terbarukan, efisiensi, dan aliran dana publik.",
+    "en": "The joint IEA, IRENA, UN Statistics Division, World Bank and WHO report on progress towards SDG 7: electricity access, clean cooking, renewables, efficiency and public finance flows.",
+    "zh": "IEA、IRENA、联合国统计司、世界银行和世卫组织联合发布的可持续能源目标进展报告，涵盖用电、清洁炊事、可再生能源、能效和公共资金。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "666",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Orang di dunia tanpa listrik, 2023",
+      "en": "People worldwide without electricity, 2023",
+      "zh": "2023年全球无电人口"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "92",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi penduduk dunia yang punya akses listrik, 2023",
+      "en": "Share of world population with electricity access, 2023",
+      "zh": "2023年全球通电人口比例"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "2,1",
+     "satuan": "miliar orang",
+     "label": {
+      "id": "Orang yang masih memasak dengan bahan bakar berpolusi, 2023",
+      "en": "People still cooking with polluting fuels, 2023",
+      "zh": "2023年仍使用污染燃料做饭的人口"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "17,9",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam konsumsi energi final dunia, 2022",
+      "en": "Renewable share of world final energy consumption, 2022",
+      "zh": "2022年可再生能源在全球终端能源中的占比"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "478",
+     "satuan": "watt per kapita",
+     "label": {
+      "id": "Kapasitas energi terbarukan terpasang per penduduk dunia, 2023",
+      "en": "World installed renewable capacity per person, 2023",
+      "zh": "2023年全球人均可再生能源装机"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "21,6",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Aliran dana publik internasional ke negara berkembang untuk energi bersih, 2023",
+      "en": "International public flows to developing countries for clean energy, 2023",
+      "zh": "2023年流向发展中国家清洁能源的国际公共资金"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 17
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kesenjangan akses listrik terbesar ada di Afrika sub-Sahara, tempat 18 dari 20 negara dengan defisit terbesar.",
+      "en": "The largest access gap is in Sub-Saharan Africa, home to 18 of the 20 biggest deficits.",
+      "zh": "用电缺口最大的是撒哈拉以南非洲，缺口前20国中有18个在那里。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Indonesia masih masuk 20 besar jumlah penduduk tanpa memasak bersih, walau tingkat aksesnya sudah di atas 90 persen.",
+      "en": "Indonesia is still in the top 20 for people lacking clean cooking, although its access rate tops 90%.",
+      "zh": "尽管普及率超过90%，印尼按缺乏清洁炊事的人口绝对数仍列前20。"
+     },
+     "hlm": 50
+    },
+    {
+     "teks": {
+      "id": "Solusi terdesentralisasi menyumbang 55 persen sambungan baru di Afrika sub-Sahara pada 2020 sampai 2022.",
+      "en": "Decentralised systems provided 55% of new connections in Sub-Saharan Africa in 2020-2022.",
+      "zh": "2020至2022年分布式方案提供了撒哈拉以南非洲55%的新接入。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "irena-1-materials2023",
+   "judul": "Geopolitics of the Energy Transition: Critical Materials",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-07",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Jul/IRENA_Geopolitics_energy_transition_critical_materials_2023.pdf",
+   "url_hal": "https://www.irena.org/Publications/2023/Jul/Geopolitics-of-the-Energy-Transition-Critical-Materials",
+   "bahasa": "en",
+   "halaman": 150,
+   "wilayah": "dunia",
+   "topik": [
+    "mineral",
+    "transisi",
+    "kendaraan-listrik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian IRENA tentang risiko geopolitik pasokan mineral untuk transisi energi. Indonesia dibahas panjang sebagai penambang dan pengolah nikel terbesar, termasuk pelajaran dari larangan ekspor bijih nikel.",
+    "en": "IRENA on the geopolitical risks in supplies of transition minerals. Indonesia features heavily as the top nickel miner and processor, including lessons from its ore export ban.",
+    "zh": "IRENA关于能源转型矿产供应地缘政治风险的研究。印尼作为最大的镍开采与加工国被重点讨论，包括镍矿出口禁令的经验。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "48,8",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Indonesia dalam penambangan nikel dunia",
+      "en": "Indonesia’s share of world nickel mining",
+      "zh": "印尼在全球镍开采中的份额"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "39,8",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Indonesia dalam pengolahan nikel dunia",
+      "en": "Indonesia’s share of world nickel processing",
+      "zh": "印尼在全球镍加工中的份额"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 40
+    },
+    {
+     "nilai": "18",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Indonesia dalam pengolahan kobalt dunia",
+      "en": "Indonesia’s share of world cobalt processing",
+      "zh": "印尼在全球钴加工中的份额"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 40
+    },
+    {
+     "nilai": "61",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi lima perusahaan tambang teratas dalam produksi litium dunia",
+      "en": "Top five mining firms’ share of world lithium output",
+      "zh": "全球锂产量中前五大矿企所占份额"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pasar mineral kritis kecil dan terkonsentrasi, dikuasai sedikit perusahaan multinasional dan badan usaha negara.",
+      "en": "Critical mineral markets are small and concentrated in a few multinationals and state firms.",
+      "zh": "关键矿产市场规模小、集中度高，由少数跨国公司和国企主导。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Indonesia termasuk segelintir negara dengan posisi tambang dominan, bersama Australia, Chile, Tiongkok, Kongo, dan Afrika Selatan.",
+      "en": "Indonesia is one of a handful of dominant mining countries, with Australia, Chile, China, DR Congo and South Africa.",
+      "zh": "印尼与澳大利亚、智利、中国、刚果（金）和南非同属少数占主导地位的矿产国。"
+     },
+     "hlm": 35
+    },
+    {
+     "teks": {
+      "id": "Laporan menyediakan kotak khusus tentang pelajaran dari larangan ekspor bijih nikel Indonesia.",
+      "en": "The report devotes a box to lessons from Indonesia’s nickel export ban.",
+      "zh": "报告专设专栏总结印尼镍出口禁令的经验。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "irena-1-esecurity2024",
+   "judul": "Geopolitics of the Energy Transition: Energy Security",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-04",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Apr/IRENA_Geopolitics_transition_energy_security_2024.pdf",
+   "url_hal": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Apr/IRENA_Geopolitics_transition_energy_security_2024.pdf",
+   "bahasa": "en",
+   "halaman": 82,
+   "wilayah": "dunia",
+   "topik": [
+    "transisi",
+    "jaringan",
+    "kebijakan",
+    "hidrogen",
+    "mineral"
+   ],
+   "ringkas": {
+    "id": "Kajian IRENA tentang perubahan makna keamanan energi ketika sistem beralih ke energi terbarukan. Dibahas ketergantungan impor, perdagangan listrik lintas batas, hidrogen, mineral, serta risiko siber dan iklim.",
+    "en": "IRENA on how energy security changes as systems shift to renewables: import dependence, cross-border power trade, hydrogen, minerals, and cyber and climate risks.",
+    "zh": "IRENA探讨能源系统转向可再生能源时能源安全内涵的变化：进口依赖、跨境电力贸易、氢能、矿产以及网络与气候风险。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "86",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi penduduk dunia yang tinggal di negara pengimpor bersih bahan bakar fosil, 2022",
+      "en": "Share of world population in net fossil fuel importing countries, 2022",
+      "zh": "2022年生活在化石燃料净进口国的全球人口比例"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "77",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran energi dunia pada 2050, skenario 1,5 derajat (proyeksi)",
+      "en": "Renewable share of world energy mix in 2050, 1.5°C scenario (projection)",
+      "zh": "1.5°C情景下2050年全球能源结构中可再生能源占比（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "16",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran energi dunia, 2020",
+      "en": "Renewable share of the world energy mix, 2020",
+      "zh": "2020年全球能源结构中可再生能源占比"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi bahan bakar fosil dalam muatan kapal laut dunia",
+      "en": "Fossil fuels’ share of world maritime cargo",
+      "zh": "化石燃料在全球海运货物中的占比"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 12
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Setiap negara punya potensi terbarukan yang dapat dimanfaatkan untuk mengurangi paparan pada gejolak harga fosil.",
+      "en": "Every country has some renewable potential it can use to cut exposure to volatile fossil prices.",
+      "zh": "每个国家都有可利用的可再生资源，以减少化石价格波动的影响。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Perdagangan listrik lintas batas cenderung saling menguntungkan, tidak seperti ketergantungan sepihak pada minyak dan gas.",
+      "en": "Cross-border power trade tends to be mutual, unlike the one-sided dependence of oil and gas.",
+      "zh": "跨境电力贸易趋于互利，不同于油气的单向依赖。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Dengan elektrifikasi, sambungan antarnegara dan jaringan listrik menjadi aset penting bagi keamanan energi.",
+      "en": "As electrification rises, interconnectors and grids become vital security assets.",
+      "zh": "随着电气化推进，联网线路和电网成为能源安全的关键资产。"
+     },
+     "hlm": 12
+    }
+   ]
+  },
+  {
+   "id": "irena-1-matrank2024",
+   "judul": "Constructing a Ranking of Critical Materials for the Global Energy Transition",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-10",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Oct/IRENA_Ranking_critical_materials_for_the_energy-transition_2024.pdf",
+   "url_hal": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2024/Oct/IRENA_Ranking_critical_materials_for_the_energy-transition_2024.pdf",
+   "bahasa": "en",
+   "halaman": 48,
+   "wilayah": "dunia",
+   "topik": [
+    "mineral",
+    "transisi"
+   ],
+   "ringkas": {
+    "id": "Makalah IRENA yang menyusun peringkat bahan kritis untuk energi terbarukan memakai enam indikator. Nikel dan mangan, yang penting bagi Indonesia, masuk kelompok paling kritis.",
+    "en": "An IRENA paper ranking critical materials for renewables using six indicators. Nickel and manganese, both relevant to Indonesia, fall in the most critical group.",
+    "zh": "IRENA用六项指标对可再生能源关键材料进行排序的文件。与印尼相关的镍和锰被列为最关键一组。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "6",
+     "satuan": "indikator",
+     "label": {
+      "id": "Jumlah indikator dalam indeks kekritisan bahan",
+      "en": "Indicators in the material criticality index",
+      "zh": "材料关键性指数的指标数"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "35",
+     "satuan": "daftar",
+     "label": {
+      "id": "Jumlah daftar bahan kritis yang dipakai menyusun daftar gabungan",
+      "en": "Existing critical material lists used to build the meta-list",
+      "zh": "编制综合清单所用的现有关键材料清单数"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "95",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi galium olahan yang diproduksi satu negara pemasok utama",
+      "en": "Share of processed gallium from the single dominant producer",
+      "zh": "单一主导生产国在加工镓中的占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 21
+    },
+    {
+     "nilai": "56",
+     "satuan": "negara",
+     "label": {
+      "id": "Jumlah negara penghasil tembaga, bahan yang produksinya paling tersebar",
+      "en": "Countries producing copper, the least concentrated material",
+      "zh": "生产集中度最低的铜的生产国数量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 21
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Litium, kobalt, galium, dan unsur tanah jarang menempati urutan teratas bahan paling kritis.",
+      "en": "Lithium, cobalt, gallium and rare earths top the most critical list.",
+      "zh": "锂、钴、镓和稀土位居最关键材料前列。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Nikel, grafit, mangan, dan tembaga juga tergolong paling kritis bagi transisi dunia.",
+      "en": "Nickel, graphite, manganese and copper are also classed as most critical.",
+      "zh": "镍、石墨、锰和铜同样被列为最关键材料。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Daftar bahan kritis perlu dipakai hati-hati karena dipengaruhi cara pandang penyusunnya dan waktu penyusunan.",
+      "en": "Critical lists should be used with care, since they reflect their authors’ outlook and timing.",
+      "zh": "关键材料清单应谨慎使用，因为它反映编制者视角和编制时点。"
+     },
+     "hlm": 8
+    }
+   ]
+  },
+  {
+   "id": "irena-1-soc-idn2023",
+   "judul": "Socio-economic Footprint of the Energy Transition: Indonesia",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-01",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Jan/IRENA_Socioeconomic_footprint_Indonesia_2023.pdf",
+   "url_hal": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Jan/IRENA_Socioeconomic_footprint_Indonesia_2023.pdf",
+   "bahasa": "en",
+   "halaman": 84,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "kebijakan",
+    "data-statistik",
+    "bioenergi",
+    "surya"
+   ],
+   "ringkas": {
+    "id": "Kajian dampak transisi energi terhadap PDB, lapangan kerja, dan kesejahteraan Indonesia sampai 2050. Jalur 1,5 derajat dibandingkan dengan jalur yang sudah direncanakan.",
+    "en": "A study of how the energy transition would affect Indonesia’s output, employment and well-being up to 2050, setting a 1.5°C pathway against current plans.",
+    "zh": "研究能源转型到2050年对印度尼西亚经济产出、就业和福祉的影响，对比1.5摄氏度路径与现有规划路径。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "2,6",
+     "satuan": "%",
+     "label": {
+      "id": "Lapangan kerja seluruh ekonomi Indonesia lebih tinggi pada skenario 1,5 derajat dibanding rencana, rata-rata 2021 sampai 2050 (proyeksi)",
+      "en": "Extra economy-wide employment in Indonesia under 1.5°C versus plans, 2021-2050 average (projection)",
+      "zh": "1.5摄氏度情景下印尼全经济就业相对规划情景的增幅，2021至2050年平均（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 12
+    },
+    {
+     "nilai": "0,5",
+     "satuan": "%",
+     "label": {
+      "id": "PDB Indonesia lebih tinggi pada skenario 1,5 derajat dibanding rencana, rata-rata 2021 sampai 2050 (proyeksi)",
+      "en": "Higher Indonesian GDP under 1.5°C than under plans, 2021-2050 average (projection)",
+      "zh": "1.5摄氏度情景下印尼GDP相对规划情景的增幅，2021至2050年平均（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "12",
+     "satuan": "%",
+     "label": {
+      "id": "Perbaikan indeks kesejahteraan Indonesia pada 2050 dibanding jalur rencana (proyeksi)",
+      "en": "Improvement in Indonesia’s welfare index in 2050 versus plans (projection)",
+      "zh": "2050年印尼福利指数相对规划情景的改善（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "5,1",
+     "satuan": "juta pekerjaan",
+     "label": {
+      "id": "Pekerja sektor energi Indonesia pada 2030, sekitar angka ini di kedua skenario (proyeksi)",
+      "en": "Indonesian energy sector workforce in 2030, about this level in both scenarios (projection)",
+      "zh": "2030年印尼能源部门就业人数，两种情景均约为此值（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 12
+    },
+    {
+     "nilai": "3",
+     "satuan": "%",
+     "label": {
+      "id": "Penduduk Indonesia tanpa akses listrik modern, 2020",
+      "en": "Share of Indonesians without modern electricity access, 2020",
+      "zh": "2020年印尼缺乏现代电力服务的人口比例"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "565.000",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Pekerjaan energi surya Indonesia pada 2030, skenario 1,5 derajat (proyeksi)",
+      "en": "Indonesian solar jobs in 2030 under 1.5°C (projection)",
+      "zh": "1.5摄氏度情景下2030年印尼太阳能就业（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Lonjakan kerja di awal terutama datang dari investasi besar di depan, lalu peran itu beralih ke belanja konsumen.",
+      "en": "Early job gains stem mainly from front-loaded investment, after which consumer spending takes over as the driver.",
+      "zh": "早期就业增长主要来自前置投资，之后转由消费支出带动。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Indonesia perlu mendiversifikasi ekonomi dan mengurangi ketergantungan pada ekspor bahan bakar fosil agar manfaat transisi terwujud.",
+      "en": "Capturing the gains requires Indonesia to broaden its economy and depend less on fossil fuel exports.",
+      "zh": "要获得转型收益，印尼需实现经济多元化并降低对化石燃料出口的依赖。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Pada paruh akhir periode, PDB skenario 1,5 derajat berada di bawah jalur rencana, dengan selisih terbesar pada 2050.",
+      "en": "In the final decade GDP under 1.5°C falls below the planned path, with the widest gap in 2050.",
+      "zh": "在最后十年，1.5摄氏度情景的GDP低于规划路径，差距在2050年最大。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "irena-1-biomass-sea2022",
+   "judul": "Scaling up Biomass for the Energy Transition: Untapped Opportunities in Southeast Asia",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2022-02",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2022/Feb/IRENA_Biomass_Energy_Transition_2022_.pdf",
+   "url_hal": "https://www.irena.org/publications/2022/Feb/Scaling-up-biomass-for-the-energy-transition-Untapped-opportunities-in-Southeast-Asia",
+   "bahasa": "en",
+   "halaman": 154,
+   "wilayah": "asean",
+   "topik": [
+    "bioenergi",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Kajian potensi biomassa berkelanjutan di Indonesia, Malaysia, Myanmar, Thailand, dan Vietnam. Laporan menilai jalur mana yang bisa bersaing dengan bahan bakar fosil dan apa hambatannya.",
+    "en": "An appraisal of sustainable biomass in Indonesia, Malaysia, Myanmar, Thailand and Viet Nam, testing which pathways can compete with fossil fuels and what holds them back.",
+    "zh": "评估印尼、马来西亚、缅甸、泰国和越南的可持续生物质潜力，分析哪些路径可与化石燃料竞争以及面临哪些障碍。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "7,1",
+     "satuan": "EJ per tahun",
+     "label": {
+      "id": "Bahan baku biomassa terpilih di lima negara Asia Tenggara pada 2050, paling sedikit (proyeksi)",
+      "en": "Selected biomass feedstock in five Southeast Asian countries by 2050, at least (projection)",
+      "zh": "到2050年东南亚五国选定生物质原料量下限（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "2,8",
+     "satuan": "EJ",
+     "label": {
+      "id": "Permintaan energi di lima negara yang bisa dipenuhi biomassa secara ekonomis pada 2050 (proyeksi)",
+      "en": "Energy demand in the five countries that biomass could meet economically by 2050 (projection)",
+      "zh": "到2050年五国可由生物质经济地满足的能源需求（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "442",
+     "satuan": "juta ton CO2e per tahun",
+     "label": {
+      "id": "Emisi gas rumah kaca yang dihemat 13 jalur bioenergi di lima negara (proyeksi)",
+      "en": "Greenhouse gas emissions avoided by the 13 bioenergy pathways in the five countries (projection)",
+      "zh": "五国13条生物能源路径每年可避免的温室气体排放（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "452.000",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Pekerjaan baru dari jalur bioenergi di lima negara, lebih dari angka ini (proyeksi)",
+      "en": "New jobs from the bioenergy pathways across five countries, more than this (projection)",
+      "zh": "五国生物能源路径创造的新增就业下限（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "197,4",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Residu pertanian sawit, padi, dan tebu Indonesia yang tersedia pada 2050 (proyeksi)",
+      "en": "Indonesian oil palm, rice and sugarcane residues available by 2050 (projection)",
+      "zh": "到2050年印尼可用的油棕、稻米和甘蔗农业残余物（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "75",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi bahan bakar fosil dalam permintaan energi primer Asia Tenggara, 2018",
+      "en": "Fossil share of Southeast Asia’s primary energy demand, 2018",
+      "zh": "2018年化石燃料占东南亚一次能源需求的比重"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 12
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pasokan bahan baku yang tidak pasti sering disebut penyandang dana swasta sebagai penghalang terbesar proyek bioenergi.",
+      "en": "Private financiers often name uncertain feedstock supply as a leading obstacle to bioenergy projects.",
+      "zh": "私人出资方常把原料供应不确定视为生物能源项目的首要障碍之一。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Lembaga pengumpul terpusat yang memetakan residu sepanjang tahun disarankan untuk mengatasi sifat musiman biomassa.",
+      "en": "A central agency that maps residue collection year-round is suggested to smooth seasonal supply.",
+      "zh": "建议设立集中收集机构全年统筹残余物，以缓解生物质的季节性。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Kajian hanya menghitung bahan baku yang tidak mengubah tata guna lahan dan tidak mengganggu pangan serta pakan.",
+      "en": "Only feedstock that causes no land-use change and leaves food and feed demand undisturbed is counted.",
+      "zh": "研究只计入不引起土地利用变化、不干扰粮食和饲料需求的原料。"
+     },
+     "hlm": 16
+    }
+   ]
+  },
+  {
+   "id": "irena-1-meto2023",
+   "judul": "Malaysia Energy Transition Outlook",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-03",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Mar/IRENA_Malaysia_energy_transition_outlook_2023.pdf",
+   "url_hal": "https://www.irena.org/Publications/2023/Mar/Malaysia-energy-transition-outlook",
+   "bahasa": "en",
+   "halaman": 136,
+   "wilayah": "malaysia",
+   "topik": [
+    "kebijakan",
+    "surya",
+    "jaringan",
+    "penyimpanan",
+    "hidrogen",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Peta jalan sistem energi Malaysia sampai 2050. Selain listrik, elektrifikasi, dan investasi, laporan membahas sambungan listrik ke Sumatra dan Kalimantan.",
+    "en": "A roadmap for Malaysia’s energy system to 2050, covering power, electrification and investment, plus electricity links with Sumatra and Kalimantan.",
+    "zh": "马来西亚到2050年的能源系统路线图，涵盖电力、电气化与投资，以及与苏门答腊和加里曼丹的电力互联。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "415",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Kebutuhan investasi transisi energi Malaysia sampai 2050, paling tinggi, skenario 1,5 derajat (proyeksi)",
+      "en": "Malaysia’s transition investment to 2050 under 1.5°C, upper figure (projection)",
+      "zh": "1.5摄氏度情景下马来西亚到2050年转型投资上限（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 15
+    },
+    {
+     "nilai": "16",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam pasokan listrik Malaysia, 2018",
+      "en": "Renewable share of Malaysia’s electricity supply, 2018",
+      "zh": "2018年可再生能源占马来西亚电力供应的比重"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "17",
+     "satuan": "GW",
+     "label": {
+      "id": "Surya fotovoltaik Malaysia yang perlu terpasang sampai 2030, lebih dari angka ini (proyeksi)",
+      "en": "Solar PV Malaysia needs installed by 2030, more than this (projection)",
+      "zh": "马来西亚到2030年需装机的光伏容量下限（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 20
+    },
+    {
+     "nilai": "21",
+     "satuan": "GW",
+     "label": {
+      "id": "Penyimpanan baterai Malaysia pada kasus listrik 100 persen terbarukan, 2050 (proyeksi)",
+      "en": "Battery storage in Malaysia’s 100% renewable power case, 2050 (projection)",
+      "zh": "2050年马来西亚100%可再生电力情景的电池储能（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 16
+    },
+    {
+     "nilai": "5",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam konsumsi energi final Malaysia, 2018",
+      "en": "Renewable share of Malaysia’s final energy consumption, 2018",
+      "zh": "2018年可再生能源占马来西亚终端能源消费的比重"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sarawak dan Sabah berpeluang memasok listrik terbarukan dan fleksibilitas ke Kalimantan.",
+      "en": "Sarawak and Sabah could supply renewable power and flexibility to Kalimantan.",
+      "zh": "砂拉越和沙巴可向加里曼丹提供可再生电力与灵活性。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Kekurangan listrik di Semenanjung dapat ditutup terutama dari negara tetangga, khususnya Sumatra.",
+      "en": "Any shortfall on the Peninsula could be met largely by neighbours, notably from Sumatra.",
+      "zh": "马来半岛的电力缺口可主要由邻国、尤其是苏门答腊供应。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Inersia sistem pada 2050 dinilai tidak cukup untuk gangguan pasokan besar, sehingga aturan stabilitas perlu dirancang ulang.",
+      "en": "Inertia in 2050 would be too low to ride through a large loss of infeed, so stability rules need redesign.",
+      "zh": "2050年系统惯量不足以应对大规模电源丢失，需重新设计稳定规程。"
+     },
+     "hlm": 18
+    }
+   ]
+  },
+  {
+   "id": "irena-1-rpgc2022",
+   "judul": "Renewable Power Generation Costs in 2022",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-08",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2023/Aug/IRENA_Renewable_power_generation_costs_in_2022.pdf",
+   "url_hal": "https://www.irena.org/Publications/2023/Aug/Renewable-Power-Generation-Costs-in-2022",
+   "bahasa": "en",
+   "halaman": 208,
+   "wilayah": "dunia",
+   "topik": [
+    "data-statistik",
+    "surya",
+    "bayu",
+    "hidro",
+    "panas-bumi",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Tinjauan biaya pembangkit terbarukan yang mulai beroperasi pada 2022, saat harga bahan bakar fosil melonjak. Berguna sebagai pembanding sebelum edisi 2023 dan 2024.",
+    "en": "A review of costs for renewable plants commissioned in 2022, a year of soaring fossil prices. It serves as a comparison point for the 2023 and 2024 editions.",
+    "zh": "回顾2022年投产的可再生能源发电项目成本，当年化石燃料价格飙升，可作为2023和2024年版的对照。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "0,049",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE rata-rata tertimbang surya skala utilitas dunia, 2022",
+      "en": "Global weighted average LCOE of utility-scale solar, 2022",
+      "zh": "2022年全球公用事业级光伏加权平均度电成本"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 19
+    },
+    {
+     "nilai": "0,033",
+     "satuan": "USD/kWh",
+     "label": {
+      "id": "LCOE rata-rata tertimbang bayu darat dunia, 2022",
+      "en": "Global weighted average LCOE of onshore wind, 2022",
+      "zh": "2022年全球陆上风电加权平均度电成本"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 19
+    },
+    {
+     "nilai": "89",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan LCOE surya skala utilitas dunia, 2010 sampai 2022",
+      "en": "Fall in global utility-scale solar LCOE, 2010-2022",
+      "zh": "2010至2022年全球公用事业级光伏度电成本降幅"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "521",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Penghematan biaya bahan bakar listrik dunia pada 2022 dari terbarukan yang dipasang sejak 2000",
+      "en": "Global power sector fuel savings in 2022 from renewables added since 2000",
+      "zh": "2000年以来新增可再生能源在2022年为全球电力部门节省的燃料费"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "86",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi kapasitas terbarukan skala utilitas baru dunia yang lebih murah daripada fosil, 2022",
+      "en": "Share of new utility-scale renewable capacity cheaper than fossil power, 2022",
+      "zh": "2022年新增公用事业级可再生容量中低于化石电力成本的比例"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 17
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Lonjakan harga fosil pada 2021 sampai 2022 membuat keunggulan biaya terbarukan membaik sangat tajam walau harga peralatan naik.",
+      "en": "The 2021-2022 fossil price surge sharply improved renewables’ cost advantage despite dearer equipment.",
+      "zh": "尽管设备涨价，2021至2022年化石燃料价格飙升仍使可再生能源成本优势大幅提升。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Biaya pembangkit air baru naik 18 persen pada 2022 karena sejumlah proyek yang tertunda dan membengkak mulai beroperasi.",
+      "en": "New hydropower costs rose 18% in 2022 as several delayed, over-budget projects came online.",
+      "zh": "多个延期超支项目投产，使2022年新建水电成本上升18%。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Turunnya harga modul menjadi pendorong utama murahnya listrik surya sejak 2010.",
+      "en": "Cheaper modules have been the main reason solar power costs fell after 2010.",
+      "zh": "组件价格下跌是2010年以来光伏发电成本下降的主因。"
+     },
+     "hlm": 20
+    }
+   ]
+  },
+  {
+   "id": "irena-1-soc-mys2025",
+   "judul": "Socio-economic Impacts of the Energy Transition: Malaysia",
+   "penerbit": "International Renewable Energy Agency (IRENA)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-12",
+   "url_pdf": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Dec/IRENA_SOC_Socio-economic_impacts_Malaysia_2025.pdf",
+   "url_hal": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Dec/IRENA_SOC_Socio-economic_impacts_Malaysia_2025.pdf",
+   "bahasa": "en",
+   "halaman": 52,
+   "wilayah": "malaysia",
+   "topik": [
+    "transisi-berkeadilan",
+    "kebijakan",
+    "surya",
+    "bioenergi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Analisis dampak transisi energi Malaysia terhadap PDB, pekerjaan, dan kesejahteraan sampai 2050. Berguna sebagai pembanding bagi Indonesia.",
+    "en": "An analysis of what Malaysia’s energy transition means for GDP, jobs and welfare to 2050, a useful comparator for Indonesia.",
+    "zh": "分析马来西亚能源转型到2050年对GDP、就业和福利的影响，可供印尼对照。"
+   },
+   "relevansi": 2,
+   "angka": [
+    {
+     "nilai": "2,4",
+     "satuan": "%",
+     "label": {
+      "id": "Tambahan PDB Malaysia pada skenario 1,5 derajat dibanding rencana, 2024 sampai 2050 (proyeksi)",
+      "en": "Extra Malaysian GDP under 1.5°C versus plans, 2024-2050 (projection)",
+      "zh": "2024至2050年1.5摄氏度情景下马来西亚GDP相对规划情景的增幅（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "1,0",
+     "satuan": "juta pekerjaan",
+     "label": {
+      "id": "Pekerjaan sektor energi Malaysia pada 2050, lebih dari angka ini, skenario 1,5 derajat (proyeksi)",
+      "en": "Malaysian energy sector jobs in 2050 under 1.5°C, more than this (projection)",
+      "zh": "1.5摄氏度情景下2050年马来西亚能源部门就业下限（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "400.000",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Pekerjaan energi terbarukan Malaysia pada 2050, sekitar angka ini (proyeksi)",
+      "en": "Malaysian renewable energy jobs in 2050, about this many (projection)",
+      "zh": "2050年马来西亚可再生能源就业约数（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "224.000",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Pekerjaan energi surya Malaysia pada 2050 (proyeksi)",
+      "en": "Malaysian solar jobs in 2050 (projection)",
+      "zh": "2050年马来西亚太阳能就业（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "78,5",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi sektor energi dalam total emisi Malaysia, 2019",
+      "en": "Energy sector share of Malaysia’s emissions, 2019",
+      "zh": "2019年能源部门占马来西亚排放的比重"
+     },
+     "tahun": 2019,
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Transisi membuka peluang menekan pengangguran muda, ketidakcocokan keterampilan, dan perginya tenaga terampil.",
+      "en": "The transition offers a way to tackle youth unemployment, skill mismatch and brain drain.",
+      "zh": "转型为解决青年失业、技能错配和人才外流提供了机会。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Manfaat sosial dan pemerataan masih lemah sehingga kebijakan yang terarah diperlukan.",
+      "en": "Social and distributional gains remain weak and call for targeted policy.",
+      "zh": "社会与分配层面的收益仍偏弱，需要有针对性的政策。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Malaysia mengaitkan agenda transisi dengan integrasi jaringan listrik ASEAN saat memimpin ASEAN pada 2025.",
+      "en": "Malaysia linked its transition agenda to ASEAN grid integration during its 2025 chairmanship.",
+      "zh": "马来西亚在2025年担任东盟轮值主席期间把转型议程与东盟电网互联相结合。"
+     },
+     "hlm": 11
+    }
+   ]
+  }
+ ]
+}

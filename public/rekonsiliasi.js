@@ -18,11 +18,12 @@ const S = { d: null, q: "", kelas: "", hal: 1, buka: "" };
 const R = { d: null, hal: 1 }; // B52: riwayat angka kunci (/data/riwayat_angka.json)
 
 const nama = (b) => b.nama?.[bahasaData()] || b.nama?.id || b.id;
-const nilaiHtml = (n, satuan) => `${esc(angka(n, { desimal: Number.isInteger(n) ? 0 : n < 10 ? 3 : 2 }))} <span class="rkn-sat">${esc(satuan)}</span>`;
+const nilaiHtml = (n, satuan) => `${esc(angka(n, { desimal: [0, 1, 2].find((d) => +n.toFixed(d) === n) ?? (n < 10 ? 3 : 2) }))} <span class="rkn-sat">${esc(satuan)}</span>`;
 const persenHtml = (x) => (x === null || x === undefined ? "-" : esc(angka(x * 100, { desimal: 1 })) + "%");
 const pilHtml = (k) => `<span class="jm-pil ${PIL[k] || "jm-pil-mati"}">${esc(t("rkn.kelas." + k))}</span>`;
 const SINGKATAN = ["irena", "esdm", "pln", "iea", "gem", "bps", "ruptl"]; // singkatan lembaga ditulis kapital; nama lain huruf awal saja
-const namaSumber = (id) => (SINGKATAN.includes(id) ? id.toUpperCase() : id.charAt(0).toUpperCase() + id.slice(1));
+const NAMA_SUMBER = { "lakin-ebtke": "ESDM", heesi: "HEESI", "energy-institute": "Energy Institute" };
+const namaSumber = (id) => NAMA_SUMBER[id] ?? (SINGKATAN.includes(id) ? id.toUpperCase() : id.charAt(0).toUpperCase() + id.slice(1));
 const aman = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 const tersaring = () => S.d.besaran.filter((b) => (!S.kelas || b.kelas === S.kelas) && (!S.q || nama(b).toLowerCase().includes(S.q)))
   .toSorted((a, z) => (z.selisih_rel ?? -1) - (a.selisih_rel ?? -1) || nama(a).localeCompare(nama(z)));

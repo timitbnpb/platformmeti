@@ -13,7 +13,9 @@ async function muatIndeks(env, url, jenis) {
   const berkas = jenis === "o" ? "organisasi" : "proyek";
   const d = await bacaPotret(env, url, berkas);
   if (!d) throw new Error("data-" + berkas);
-  return (indeks[jenis] = new Map(d.baris.map((x) => [x.id, x])));
+  const m = new Map(d.baris.map((x) => [x.id, x]));
+  for (const [lama, baru] of Object.entries(d.alias || {})) m.set(lama, m.get(baru)); // organisasi yang digabung: id lama tetap terbuka
+  return (indeks[jenis] = m);
 }
 
 const TEK = { surya: "PLTS", bayu: "PLTB", hidro: "PLTA", "panas-bumi": "PLTP", bioenergi: "Bioenergi", "biomassa-sampah": "Biomassa dan sampah", nuklir: "Nuklir", penyimpanan: "Penyimpanan energi" };
@@ -35,7 +37,7 @@ export async function halamanProfil(req, env, url, jenis, id) {
   if (!x) return null;
   const cangkang = await env.ASSETS.fetch(new Request(new URL("/" + jenis, url)));
   if (!cangkang.ok) return cangkang;
-  const m = meta(jenis, x), judul = `${m.judul} | ${SITUS}`, kanon = `${url.origin}/${jenis}/${id}`;
+  const m = meta(jenis, x), judul = `${m.judul} | ${SITUS}`, kanon = `${url.origin}/${jenis}/${x.id}`;
   const tag = [
     `<meta name="description" content="${esc(m.deskripsi)}">`,
     `<link rel="canonical" href="${esc(kanon)}">`,

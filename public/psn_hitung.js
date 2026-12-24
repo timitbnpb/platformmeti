@@ -8,12 +8,17 @@ export const IKON_DANA = { apbn: "kemenkeu", bumn: "pabrik", swasta: "gedung", k
 export const ENERGI = ["inti", "turunan"];
 export const NEGARA = { Inpex: "jp", Eni: "it", bp: "gb", Petronas: "my", Rosneft: "ru", "ib vogt": "de", Genting: "my", CATL: "cn", Sojitz: "jp" };
 
-/** Saring baris: s = {q, sektor, prov, status, energi, dana, lengkap}. Nilai kosong = tidak menyaring. */
+// ponytail: jenis dibaca dari nama butir (daftar Permenko tidak memberi kolom jenis); ganti dengan kolom data bila pembangunnya sudah mengisinya
+const RE_TERBARUKAN = /\b(PLTS|PLTA|PLTP|PLTB)\b|panas bumi|sampah|biofuel|bahan bakar (hijau|nabati)|hidrogen|sawit|renewable|energi terbarukan/i;
+const RE_FOSIL = /lapangan|LNG|kilang|BBM|LPG|gas (kota|bumi)|batubara|North Hub/i;
+/** "terbarukan", "fosil", atau "" bila nama tidak menyebutnya (kawasan industri, program ketenagalistrikan). */
+export const jenisEnergi = (b) => (RE_TERBARUKAN.test(b.nama) ? "terbarukan" : RE_FOSIL.test(b.nama) ? "fosil" : "");
+/** Saring baris: s = {q, sektor, prov, status, energi, jenis, dana, lengkap}. Nilai kosong = tidak menyaring. */
 export function saring(baris, s) {
   const q = (s.q || "").toLowerCase().trim();
   return baris.filter((b) => (!q || (b.nama + " " + b.lokasi).toLowerCase().includes(q))
     && (!s.sektor || b.sektor === s.sektor) && (!s.prov || b.prov_kode.includes(s.prov)) && (!s.status || b.status === s.status)
-    && (!s.energi || (s.energi === "ada" ? !!b.energi : b.energi === s.energi)) && (!s.dana || b.dana.includes(s.dana)) && (!s.lengkap || b.lengkap === 1));
+    && (!s.energi || (s.energi === "ada" ? !!b.energi : b.energi === s.energi)) && (!s.jenis || jenisEnergi(b) === s.jenis) && (!s.dana || b.dana.includes(s.dana)) && (!s.lengkap || b.lengkap === 1));
 }
 
 /** Nilai investasi dalam miliar rupiah-setara tidak dihitung (kurs tidak ditebak): kembalikan {usd, rp} terpisah dari baris yang punya angka. */

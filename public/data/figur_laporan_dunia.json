@@ -1,0 +1,997 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-gep26-jaringan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2025",
+      "v": 443
+     },
+     {
+      "label": "2035",
+      "v": 637
+     },
+     {
+      "label": "2050",
+      "v": 970
+     }
+    ],
+    "ringkas": {
+     "nilai": 970
+    }
+   }
+  },
+  "lp-gep26-surya-baterai-lintang": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "s",
+      "nama": {
+       "id": "Surya saja",
+       "en": "Solar alone",
+       "zh": "单独光伏"
+      },
+      "w": 3
+     },
+     {
+      "k": "p",
+      "nama": {
+       "id": "Tambahan untuk baterai",
+       "en": "Firming premium",
+       "zh": "配储溢价"
+      },
+      "w": 5
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Oslo, lintang 60",
+       "en": "Oslo, latitude 60",
+       "zh": "奥斯陆（纬度60度）"
+      },
+      "s": 90,
+      "p": 486
+     },
+     {
+      "label": {
+       "id": "London, lintang 50",
+       "en": "London, latitude 50",
+       "zh": "伦敦（纬度50度）"
+      },
+      "s": 83,
+      "p": 200
+     },
+     {
+      "label": {
+       "id": "New York, lintang 40",
+       "en": "New York, latitude 40",
+       "zh": "纽约（纬度40度）"
+      },
+      "s": 63,
+      "p": 107
+     },
+     {
+      "label": {
+       "id": "Kairo, lintang 30",
+       "en": "Cairo, latitude 30",
+       "zh": "开罗（纬度30度）"
+      },
+      "s": 52,
+      "p": 68
+     },
+     {
+      "label": {
+       "id": "Mexico City, lintang 20",
+       "en": "Mexico City, latitude 20",
+       "zh": "墨西哥城（纬度20度）"
+      },
+      "s": 45,
+      "p": 57
+     },
+     {
+      "label": {
+       "id": "Caracas, lintang 10",
+       "en": "Caracas, latitude 10",
+       "zh": "加拉加斯（纬度10度）"
+      },
+      "s": 41,
+      "p": 53
+     }
+    ],
+    "ringkas": {
+     "nilai": 94,
+     "nama": {
+      "id": "Caracas",
+      "en": "Caracas",
+      "zh": "加拉加斯"
+     }
+    }
+   }
+  },
+  "lp-gep26-pusat-data": {
+   "hasil": {
+    "kepA": {
+     "id": "2025",
+     "en": "2025",
+     "zh": "2025年"
+    },
+    "kepB": {
+     "id": "2040",
+     "en": "2040",
+     "zh": "2040年"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Dipercepat",
+       "en": "Accelerated",
+       "zh": "加速"
+      },
+      "a": 0.8,
+      "b": 4.2
+     },
+     {
+      "label": {
+       "id": "Lintasan dasar",
+       "en": "Baseline",
+       "zh": "基准"
+      },
+      "a": 0.8,
+      "b": 3.7
+     },
+     {
+      "label": {
+       "id": "Terkendala",
+       "en": "Constrained",
+       "zh": "受限"
+      },
+      "a": 0.8,
+      "b": 3.0
+     }
+    ],
+    "ringkas": {
+     "nilai": 3.7
+    }
+   }
+  },
+  "lp-gep26-premi-fragmentasi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Baterai",
+       "en": "Batteries",
+       "zh": "电池"
+      },
+      "a": 40,
+      "b": 50
+     },
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "光伏"
+      },
+      "a": 20,
+      "b": 25
+     },
+     {
+      "label": {
+       "id": "Angin",
+       "en": "Wind",
+       "zh": "风电"
+      },
+      "a": 5,
+      "b": 10
+     },
+     {
+      "label": {
+       "id": "Gas, Uni Eropa",
+       "en": "Gas, EU",
+       "zh": "天然气（欧盟）"
+      },
+      "a": 10,
+      "b": 15
+     },
+     {
+      "label": {
+       "id": "Gas, AS",
+       "en": "Gas, US",
+       "zh": "天然气（美国）"
+      },
+      "a": 0,
+      "b": 5
+     },
+     {
+      "label": {
+       "id": "Minyak",
+       "en": "Oil",
+       "zh": "石油"
+      },
+      "a": 3,
+      "b": 8
+     },
+     {
+      "label": {
+       "id": "Batubara",
+       "en": "Coal",
+       "zh": "煤炭"
+      },
+      "a": 0,
+      "b": 5
+     }
+    ],
+    "ringkas": {
+     "nilai": 40,
+     "nama": {
+      "id": "Baterai",
+      "en": "Batteries",
+      "zh": "电池"
+     }
+    }
+   }
+  },
+  "lp-gep26-lahan": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "s",
+      "nama": {
+       "id": "Surya skala besar",
+       "en": "Utility-scale solar",
+       "zh": "集中式光伏"
+      },
+      "w": 3
+     },
+     {
+      "k": "a",
+      "nama": {
+       "id": "Angin darat",
+       "en": "Onshore wind",
+       "zh": "陆上风电"
+      },
+      "w": 4
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Lintasan dasar",
+       "en": "Baseline",
+       "zh": "基准"
+      },
+      "s": 0.3,
+      "a": 0.7
+     },
+     {
+      "label": {
+       "id": "Bahan bakar fosil bertahan",
+       "en": "Hydrocarbon Resilience",
+       "zh": "化石能源韧性"
+      },
+      "s": 0.3,
+      "a": 0.6
+     },
+     {
+      "label": {
+       "id": "Dekarbonisasi berhasil",
+       "en": "Decarbonization Delivers",
+       "zh": "脱碳兑现"
+      },
+      "s": 0.5,
+      "a": 1.1
+     },
+     {
+      "label": {
+       "id": "Semua sumber dipakai",
+       "en": "All of the Above",
+       "zh": "多能并举"
+      },
+      "s": 0.4,
+      "a": 0.8
+     },
+     {
+      "label": {
+       "id": "Dunia terpecah",
+       "en": "Fragmented Energy Order",
+       "zh": "能源秩序割裂"
+      },
+      "s": 0.3,
+      "a": 0.5
+     }
+    ],
+    "ringkas": {
+     "nilai": 1.6,
+     "nama": {
+      "id": "Dekarbonisasi berhasil",
+      "en": "Decarbonization Delivers",
+      "zh": "脱碳兑现"
+     }
+    }
+   }
+  },
+  "lp-gep26-atap-pakistan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2019",
+      "v": 0.1
+     },
+     {
+      "label": "2020",
+      "v": 0.2
+     },
+     {
+      "label": "2021",
+      "v": 0.3
+     },
+     {
+      "label": "2022",
+      "v": 0.6
+     },
+     {
+      "label": "2023",
+      "v": 1.3
+     },
+     {
+      "label": "2024",
+      "v": 2.5
+     },
+     {
+      "label": "2025",
+      "v": 6.3
+     },
+     {
+      "label": {
+       "id": "2026 (perkiraan)",
+       "en": "2026 (estimate)",
+       "zh": "2026年（估计）"
+      },
+      "v": 13.0
+     }
+    ],
+    "ringkas": {
+     "nilai": 6.3
+    }
+   }
+  },
+  "lp-gep26-pasang-surya": {
+   "hasil": {
+    "kepA": {
+     "id": "2025",
+     "en": "2025",
+     "zh": "2025年"
+    },
+    "kepB": {
+     "id": "2050",
+     "en": "2050",
+     "zh": "2050年"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Dekarbonisasi berhasil",
+       "en": "Decarbonization Delivers",
+       "zh": "脱碳兑现"
+      },
+      "a": 518,
+      "b": 1162
+     },
+     {
+      "label": {
+       "id": "Lintasan dasar",
+       "en": "Baseline",
+       "zh": "基准"
+      },
+      "a": 518,
+      "b": 587
+     }
+    ],
+    "ringkas": {
+     "nilai": 1162
+    }
+   }
+  },
+  "lp-gep26-listrik-fosil": {
+   "hasil": {
+    "kepA": {
+     "id": "Listrik",
+     "en": "Electricity",
+     "zh": "电力"
+    },
+    "kepB": {
+     "id": "Fosil",
+     "en": "Fossil fuels",
+     "zh": "化石能源"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Perubahan lambat",
+       "en": "Slow Evolution",
+       "zh": "缓慢演进"
+      },
+      "a": 27,
+      "b": 62
+     },
+     {
+      "label": {
+       "id": "Lintasan dasar",
+       "en": "Baseline",
+       "zh": "基准"
+      },
+      "a": 31,
+      "b": 55
+     },
+     {
+      "label": {
+       "id": "Transformasi berkelanjutan",
+       "en": "Sustainable Transformation",
+       "zh": "可持续转型"
+      },
+      "a": 39,
+      "b": 43
+     }
+    ],
+    "ringkas": {
+     "nilai": 31
+    }
+   }
+  },
+  "lp-gep25-energi-orang": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Qatar",
+       "en": "Qatar",
+       "zh": "卡塔尔"
+      },
+      "v": 570
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "v": 214
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "v": 90
+     },
+     {
+      "label": {
+       "id": "Tiongkok daratan",
+       "en": "Mainland China",
+       "zh": "中国大陆"
+      },
+      "v": 75
+     },
+     {
+      "label": {
+       "id": "Brasil",
+       "en": "Brazil",
+       "zh": "巴西"
+      },
+      "v": 49
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "v": 25
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "v": 21
+     },
+     {
+      "label": {
+       "id": "Ethiopia",
+       "en": "Ethiopia",
+       "zh": "埃塞俄比亚"
+      },
+      "v": 12
+     },
+     {
+      "label": {
+       "id": "RD Kongo",
+       "en": "DR Congo",
+       "zh": "刚果（金）"
+      },
+      "v": 10
+     },
+     {
+      "label": {
+       "id": "Sudan Selatan",
+       "en": "South Sudan",
+       "zh": "南苏丹"
+      },
+      "v": 2
+     }
+    ],
+    "ringkas": {
+     "nilai": 25,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-gep25-primer-kawasan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "v": 2.0
+     },
+     {
+      "label": {
+       "id": "ASEAN",
+       "en": "ASEAN",
+       "zh": "东盟"
+      },
+      "v": 1.2
+     },
+     {
+      "label": {
+       "id": "Afrika",
+       "en": "Africa",
+       "zh": "非洲"
+      },
+      "v": 1.0
+     },
+     {
+      "label": {
+       "id": "Timur Tengah",
+       "en": "Middle East",
+       "zh": "中东"
+      },
+      "v": 0.4
+     },
+     {
+      "label": {
+       "id": "Sisa dunia",
+       "en": "Rest of world",
+       "zh": "世界其他地区"
+      },
+      "v": 0.3
+     },
+     {
+      "label": {
+       "id": "Amerika Latin",
+       "en": "Latin America",
+       "zh": "拉丁美洲"
+      },
+      "v": 0.3
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 0.2
+     },
+     {
+      "label": {
+       "id": "Amerika Utara",
+       "en": "North America",
+       "zh": "北美"
+      },
+      "v": 0.0
+     },
+     {
+      "label": {
+       "id": "OECD Asia-Pasifik",
+       "en": "OECD Asia-Pacific",
+       "zh": "经合组织亚太"
+      },
+      "v": -0.1
+     },
+     {
+      "label": {
+       "id": "OECD Eropa",
+       "en": "OECD Europe",
+       "zh": "经合组织欧洲"
+      },
+      "v": -1.1
+     }
+    ],
+    "ringkas": {
+     "nilai": 1.2,
+     "nama": {
+      "id": "ASEAN",
+      "en": "ASEAN",
+      "zh": "东盟"
+     }
+    }
+   }
+  },
+  "lp-gep25-industri-asean": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "ind",
+      "judul": {
+       "id": "Kenaikan energi industri (%)",
+       "en": "Industrial energy growth (%)",
+       "zh": "工业能源增长（%）"
+      }
+     },
+     {
+      "k": "l25",
+      "judul": {
+       "id": "Porsi listrik industri 2025 (%)",
+       "en": "Electricity share 2025 (%)",
+       "zh": "2025年电力占比（%）"
+      }
+     },
+     {
+      "k": "l50",
+      "judul": {
+       "id": "Porsi listrik industri 2050 (%)",
+       "en": "Electricity share 2050 (%)",
+       "zh": "2050年电力占比（%）"
+      }
+     },
+     {
+      "k": "org",
+      "judul": {
+       "id": "Kenaikan energi per orang (%)",
+       "en": "Energy per person growth (%)",
+       "zh": "人均能源增长（%）"
+      }
+     },
+     {
+      "k": "pdb",
+      "judul": {
+       "id": "Kenaikan PDB per orang (%)",
+       "en": "GDP per person growth (%)",
+       "zh": "人均GDP增长（%）"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "ind": 102,
+      "l25": 23,
+      "l50": 23,
+      "org": 39,
+      "pdb": 183
+     },
+     {
+      "label": {
+       "id": "ASEAN",
+       "en": "ASEAN",
+       "zh": "东盟"
+      },
+      "ind": 76,
+      "l25": 22,
+      "l50": 23,
+      "org": 29,
+      "pdb": 109
+     },
+     {
+      "label": {
+       "id": "Tiongkok Raya",
+       "en": "Greater China",
+       "zh": "大中华区"
+      },
+      "ind": 3,
+      "l25": 34,
+      "l50": 37,
+      "org": 25,
+      "pdb": 121
+     }
+    ],
+    "ringkas": {
+     "nilai": 76,
+     "nama": {
+      "id": "ASEAN",
+      "en": "ASEAN",
+      "zh": "东盟"
+     }
+    }
+   }
+  },
+  "lp-gep25-waktu-tunggu": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Trafo tegangan menengah, 2019",
+       "en": "Medium-voltage transformers, 2019",
+       "zh": "中压变压器（2019年）"
+      },
+      "a": 4,
+      "b": 16
+     },
+     {
+      "label": {
+       "id": "Trafo tegangan menengah, 2023",
+       "en": "Medium-voltage transformers, 2023",
+       "zh": "中压变压器（2023年）"
+      },
+      "a": 18,
+      "b": 24
+     },
+     {
+      "label": {
+       "id": "Trafo tegangan menengah, 2024",
+       "en": "Medium-voltage transformers, 2024",
+       "zh": "中压变压器（2024年）"
+      },
+      "a": 14,
+      "b": 16
+     },
+     {
+      "label": {
+       "id": "Generator, 2019",
+       "en": "Generators, 2019",
+       "zh": "发电机（2019年）"
+      },
+      "a": 6,
+      "b": 10
+     },
+     {
+      "label": {
+       "id": "Generator, 2023",
+       "en": "Generators, 2023",
+       "zh": "发电机（2023年）"
+      },
+      "a": 10,
+      "b": 16
+     },
+     {
+      "label": {
+       "id": "Generator, 2024",
+       "en": "Generators, 2024",
+       "zh": "发电机（2024年）"
+      },
+      "a": 8,
+      "b": 11
+     },
+     {
+      "label": {
+       "id": "Catu daya cadangan (UPS), 2019",
+       "en": "Backup power (UPS), 2019",
+       "zh": "不间断电源（UPS）（2019年）"
+      },
+      "a": 6,
+      "b": 10
+     },
+     {
+      "label": {
+       "id": "Catu daya cadangan (UPS), 2023",
+       "en": "Backup power (UPS), 2023",
+       "zh": "不间断电源（UPS）（2023年）"
+      },
+      "a": 16,
+      "b": 20
+     },
+     {
+      "label": {
+       "id": "Catu daya cadangan (UPS), 2024",
+       "en": "Backup power (UPS), 2024",
+       "zh": "不间断电源（UPS）（2024年）"
+      },
+      "a": 6,
+      "b": 8
+     }
+    ],
+    "ringkas": {
+     "nilai": 16
+    }
+   }
+  },
+  "lp-gep25-tambahan-listrik": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Industri",
+       "en": "Industry",
+       "zh": "工业"
+      },
+      "v": 11.2
+     },
+     {
+      "label": {
+       "id": "Bangunan",
+       "en": "Buildings",
+       "zh": "建筑"
+      },
+      "v": 5.9
+     },
+     {
+      "label": {
+       "id": "Hidrogen",
+       "en": "Hydrogen",
+       "zh": "制氢"
+      },
+      "v": 4.7
+     },
+     {
+      "label": {
+       "id": "Transportasi",
+       "en": "Transport",
+       "zh": "交通"
+      },
+      "v": 4.5
+     },
+     {
+      "label": {
+       "id": "Pusat data",
+       "en": "Data centres",
+       "zh": "数据中心"
+      },
+      "v": 4.5
+     }
+    ],
+    "ringkas": {
+     "nilai": 11.2,
+     "nama": {
+      "id": "Industri",
+      "en": "Industry",
+      "zh": "工业"
+     }
+    }
+   }
+  },
+  "lp-gep25-porsi-terbarukan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "1995",
+      "v": 19
+     },
+     {
+      "label": "2010",
+      "v": 18
+     },
+     {
+      "label": "2023",
+      "v": 35
+     },
+     {
+      "label": "2030",
+      "v": 46
+     },
+     {
+      "label": "2040",
+      "v": 57
+     },
+     {
+      "label": "2050",
+      "v": 63
+     }
+    ],
+    "ringkas": {
+     "nilai": 63
+    }
+   }
+  },
+  "lp-gep25-rendah-karbon": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "OECD Eropa",
+       "en": "OECD Europe",
+       "zh": "经合组织欧洲"
+      },
+      "v": 100
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 92
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "v": 85
+     },
+     {
+      "label": {
+       "id": "Amerika Utara",
+       "en": "North America",
+       "zh": "北美"
+      },
+      "v": 75
+     },
+     {
+      "label": {
+       "id": "Timur Tengah",
+       "en": "Middle East",
+       "zh": "中东"
+      },
+      "v": 65
+     },
+     {
+      "label": {
+       "id": "Asia non-OECD, termasuk ASEAN",
+       "en": "Non-OECD Asia incl. ASEAN",
+       "zh": "非经合组织亚洲（含东盟）"
+      },
+      "v": 61
+     }
+    ],
+    "ringkas": {
+     "nilai": 61,
+     "nama": {
+      "id": "Asia non-OECD, termasuk ASEAN",
+      "en": "Non-OECD Asia incl. ASEAN",
+      "zh": "非经合组织亚洲（含东盟）"
+     }
+    }
+   }
+  },
+  "lp-gep25-biaya-abatemen": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "45 sampai 70%",
+       "en": "45 to 70%",
+       "zh": "45至70%"
+      },
+      "v": 20
+     },
+     {
+      "label": {
+       "id": "70 sampai 95%",
+       "en": "70 to 95%",
+       "zh": "70至95%"
+      },
+      "v": 50
+     },
+     {
+      "label": {
+       "id": "95 sampai 100%",
+       "en": "95 to 100%",
+       "zh": "95至100%"
+      },
+      "v": 90
+     }
+    ],
+    "ringkas": {
+     "nilai": 90
+    }
+   }
+  }
+ }
+}

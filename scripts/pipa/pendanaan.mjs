@@ -2,6 +2,7 @@
 //   node scripts/pipa/pendanaan.mjs <tgl>
 // Masukan: pendanaan_internasional, jetp_cipp, obligasi_hijau, karbon_proyek, insentif, keuangan (public/data) + data/pendanaan/skema_kurasi.json.
 // Nilai proyek memakai kurs Rp per US$ bertanggal (sama dengan layar Direktori); tiap baris wajib bersumber (KP D5).
+import { tanpaAntara } from './buang_antara.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -266,7 +267,8 @@ function bangun(tgl) {
   const gal = baris.flatMap(periksa);
   if (new Set(baris.map((b) => b.id)).size !== baris.length) gal.push('id ganda');
   if (gal.length) { console.error(gal.join('\n')); process.exit(1); }
-  const out = { lapis: 'publik', dibangun_pada: tgl, kurs: KURS, jumlah: baris.length, ringkasan: h.ringkasan, pendanaan: baris, negara: h.negara, pendana: h.pendana, sumber: h.sumber };
+  const out = tanpaAntara({ lapis: 'publik', dibangun_pada: tgl, kurs: KURS, jumlah: baris.length, ringkasan: h.ringkasan, pendanaan: baris, negara: h.negara, pendana: h.pendana, sumber: h.sumber });
+  out.jumlah = out.pendanaan.length;
   fs.writeFileSync(path.join(ROOT, 'public/data/pendanaan.json'), JSON.stringify(out) + '\n', 'utf8');
   console.log(h.skema.length, 'skema', h.proyek.length, 'proyek', h.negara.length, 'negara', Math.round(h.ringkasan.total_proyek_usd / 1e9) + ' miliar USD');
 }

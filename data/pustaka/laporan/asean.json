@@ -1,0 +1,2880 @@
+{
+ "laporan": [
+  {
+   "id": "asean-aeo9",
+   "judul": "9th ASEAN Energy Outlook 2026-2060",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/ASEAN%20Energy%20Outlook%20AEO9_VyuovOKvcCUQeFFTSlToziEJG5LZq25NZlTZ6DEe.pdf",
+   "url_hal": "https://aseanenergy.org/publications/the-9th-asean-energy-outlook",
+   "bahasa": "en",
+   "halaman": 261,
+   "wilayah": "asean",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "jaringan",
+    "penyimpanan",
+    "bioenergi",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Proyeksi resmi energi ASEAN sampai 2060 dalam tiga skenario: tren saat ini, target nasional, dan transisi terkoordinasi. Laporan ini menunjukkan kawasan belum memenuhi target energi terbarukan 2025 dan harus membangun jauh lebih cepat untuk target 2030.",
+    "en": "The official ASEAN energy outlook to 2060 under three scenarios: baseline, national targets and a coordinated transition. It shows the region missed its 2025 renewable targets and must build far faster to meet those for 2030.",
+    "zh": "东盟官方能源展望，以基准、各国目标和协调转型三种情景推演至2060年。报告指出该地区未实现2025年可再生能源目标，要达成2030年目标必须大幅加快建设。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "45",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi energi terbarukan dalam kapasitas pembangkit ASEAN pada 2030",
+      "en": "Target renewable share of ASEAN installed power capacity in 2030",
+      "zh": "2030年东盟可再生能源装机占比目标"
+     },
+     "tahun": "2030",
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "26",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Tambahan kapasitas energi terbarukan yang dibutuhkan ASEAN untuk mencapai target 2030",
+      "en": "Annual renewable additions ASEAN needs to meet the 2030 target",
+      "zh": "东盟实现2030年目标每年需新增的可再生能源装机"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 23
+    },
+    {
+     "nilai": "6,7",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Rata-rata tambahan energi terbarukan ASEAN 2015 sampai 2024",
+      "en": "Average annual ASEAN renewable additions, 2015 to 2024",
+      "zh": "2015至2024年东盟年均新增可再生能源装机"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "3.322",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pembangkit ASEAN pada 2060 dalam skenario transisi terkoordinasi (proyeksi)",
+      "en": "ASEAN installed power capacity in 2060, coordinated transition scenario (projection)",
+      "zh": "2060年协调转型情景下东盟装机容量（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 24
+    },
+    {
+     "nilai": "3.416",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas kumulatif ASEAN 2026 sampai 2060, skenario transisi terkoordinasi (proyeksi)",
+      "en": "Cumulative ASEAN capacity additions 2026 to 2060, coordinated scenario (projection)",
+      "zh": "2026至2060年协调情景下东盟累计新增装机（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 24
+    },
+    {
+     "nilai": "4,2",
+     "satuan": "triliun dolar AS",
+     "label": {
+      "id": "Investasi tambahan sisi permintaan 2026 sampai 2060 dibanding tren saat ini (proyeksi)",
+      "en": "Additional demand-side investment 2026 to 2060 versus baseline (projection)",
+      "zh": "2026至2060年相对基准情景的需求侧新增投资（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 25
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Antara 2015 dan 2024 ASEAN menambah energi terbarukan lebih sedikit daripada pembangkit fosil, sehingga bauran energi tidak banyak berubah.",
+      "en": "Between 2015 and 2024 ASEAN added less renewable than fossil capacity, so the energy mix barely shifted.",
+      "zh": "2015至2024年东盟新增可再生能源少于化石能源装机，能源结构变化有限。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "Menunda pembangunan membuat laju tahunan yang dibutuhkan sesudahnya semakin berat.",
+      "en": "Delay raises the annual build rate required later.",
+      "zh": "推迟建设会抬高此后每年必须达到的建设速度。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "Jaringan listrik ASEAN tidak cukup hanya tersambung fisik; aturan akses, harga, pengaturan beban, dan standar teknis menentukan apakah listrik benar-benar bisa mengalir antarnegara.",
+      "en": "Physical links alone will not make the ASEAN Power Grid work; access, pricing, dispatch and technical rules determine whether power can flow.",
+      "zh": "东盟电网仅有物理互联并不够，接入、定价、调度和技术标准决定电力能否跨境流动。"
+     },
+     "hlm": 24
+    }
+   ]
+  },
+  {
+   "id": "asean-aeo8",
+   "judul": "The 8th ASEAN Energy Outlook 2023-2050",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2024-09",
+   "url_pdf": "https://leap.sei.org/documents/AEO8.pdf",
+   "url_hal": "https://aseanenergy.org/publications/the-8th-asean-energy-outlook",
+   "bahasa": "en",
+   "halaman": 204,
+   "wilayah": "asean",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "jaringan",
+    "akses-listrik",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Proyeksi energi ASEAN 2023 sampai 2050 dalam empat skenario, dari tren historis hingga netral karbon. Dokumen ini menjadi dasar penyusunan rencana aksi energi ASEAN 2026-2030.",
+    "en": "ASEAN energy projections for 2023 to 2050 under four scenarios, from business as usual to carbon neutrality. It informed the 2026-2030 regional energy action plan.",
+    "zh": "2023至2050年东盟能源预测，涵盖从基准到碳中和的四种情景，是制定2026至2030年区域能源行动计划的依据。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "15,6",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam pasokan energi primer ASEAN, 2022",
+      "en": "Renewable share of ASEAN total primary energy supply, 2022",
+      "zh": "2022年东盟一次能源供应中可再生能源占比"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "23",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi energi terbarukan dalam energi primer ASEAN untuk 2025",
+      "en": "ASEAN target for renewables in primary energy by 2025",
+      "zh": "东盟2025年一次能源中可再生能源占比目标"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "38,1",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan ASEAN 2050 menurut target nasional (proyeksi)",
+      "en": "ASEAN renewable share in 2050 under national targets (projection)",
+      "zh": "各国目标情景下2050年东盟可再生能源占比（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 20
+    },
+    {
+     "nilai": "50,4",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan ASEAN 2050 menurut aspirasi regional (proyeksi)",
+      "en": "ASEAN renewable share in 2050 under regional aspiration (projection)",
+      "zh": "区域愿景情景下2050年东盟可再生能源占比（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 20
+    },
+    {
+     "nilai": "99,9",
+     "satuan": "%",
+     "label": {
+      "id": "Rasio elektrifikasi ASEAN pada 2030 menurut target nasional (proyeksi)",
+      "en": "ASEAN electrification rate by 2030 under national targets (projection)",
+      "zh": "各国目标情景下2030年东盟通电率（预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 20
+    },
+    {
+     "nilai": "2.215,2",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Emisi gas rumah kaca energi ASEAN, 2022",
+      "en": "ASEAN energy greenhouse gas emissions, 2022",
+      "zh": "2022年东盟能源温室气体排放"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 21
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Target energi terbarukan 2025 sulit dicapai; skenario target nasional baru mencapainya pada 2030.",
+      "en": "The 2025 renewable target was out of reach; the national-targets scenario only meets it in 2030.",
+      "zh": "2025年可再生能源目标难以实现，各国目标情景要到2030年才能达到。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Tanpa perubahan kebijakan, ASEAN diperkirakan menjadi pengimpor bersih gas bumi mulai 2027.",
+      "en": "Without policy change ASEAN is projected to become a net natural gas importer by 2027.",
+      "zh": "若政策不变，东盟预计到2027年成为天然气净进口方。"
+     },
+     "hlm": 19
+    },
+    {
+     "teks": {
+      "id": "Kebijakan yang sudah dirancang negara anggota dapat menekan permintaan energi 2050 sekitar sepertiga dibanding tren.",
+      "en": "Existing national measures could cut 2050 energy demand by about a third versus baseline.",
+      "zh": "成员国现有措施可使2050年能源需求比基准情景减少约三分之一。"
+     },
+     "hlm": 18
+    }
+   ]
+  },
+  {
+   "id": "asean-re-roadmap",
+   "judul": "ASEAN Renewable Energy Long-term Roadmap",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-10",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/ASEAN%20Renewable%20Energy%20Long-term%20Roadmap_dzA6zIBcKQE9cTSMxgQB4tc8CMTsG9lLOx3s1SCy.pdf",
+   "url_hal": "https://aseanenergy.org/publications/asean-renewable-energy-long-term-roadmap",
+   "bahasa": "en",
+   "halaman": 104,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "bayu",
+    "bioenergi",
+    "hidrogen",
+    "jaringan",
+    "penyimpanan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Peta jalan energi terbarukan ASEAN sampai 2045 dengan tiga jalur kebijakan yang berbeda tingkat kerja sama regionalnya. Isinya menjadi dasar target energi terbarukan dalam rencana aksi 2026-2030.",
+    "en": "A roadmap for ASEAN renewables to 2045 with three pathways that differ in depth of regional cooperation. It underpins the renewable targets of the 2026-2030 action plan.",
+    "zh": "东盟至2045年的可再生能源路线图，设置区域合作深度不同的三条路径，是2026至2030年行动计划可再生能源目标的依据。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "10-20",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi permintaan bioetanol ASEAN yang bisa dipenuhi produksi dalam kawasan menurut kebijakan saat ini",
+      "en": "Share of ASEAN bioethanol demand that domestic output can meet under current policy",
+      "zh": "现行政策下东盟生物乙醇需求可由区域内生产满足的比例"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "42-47",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik surya dan angin di ASEAN pada 2045 di semua skenario (proyeksi)",
+      "en": "Share of solar and wind in ASEAN generation in 2045 across scenarios (projection)",
+      "zh": "各情景下2045年东盟风光发电占比（预测）"
+     },
+     "tahun": "2045",
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "60-70",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik surya dan angin yang akan dihadapi Vietnam (proyeksi)",
+      "en": "Variable renewable share Viet Nam will have to manage (projection)",
+      "zh": "越南将面对的风光发电占比（预测）"
+     },
+     "tahun": "2045",
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "18",
+     "satuan": "proyek",
+     "label": {
+      "id": "Proyek interkoneksi prioritas jaringan listrik ASEAN yang dipakai dalam skenario perluasan",
+      "en": "Priority ASEAN Power Grid interconnections in the expanded-grid scenario",
+      "zh": "扩展电网情景中采用的东盟电网优先互联项目"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 18
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Listrik yang didominasi sumber berselang-seling dianggap pasti terjadi, sehingga investasi fleksibilitas sistem menjadi mendesak.",
+      "en": "A grid dominated by variable renewables is treated as certain, making flexibility investment urgent.",
+      "zh": "以波动性可再生能源为主的电网被视为必然，灵活性投资十分紧迫。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Gas bumi diperkirakan memuncak pada jangka menengah lalu perannya sebagai penyeimbang digantikan penyimpanan energi.",
+      "en": "Natural gas is expected to peak mid-term, with storage later taking over its balancing role.",
+      "zh": "天然气预计在中期达峰，其调节作用随后由储能接替。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Dekarbonisasi industri dan transportasi adalah tantangan jangka panjang utama karena keduanya menyumbang sebagian besar pertumbuhan permintaan.",
+      "en": "Industry and transport are the core long-term challenge as they drive most demand growth.",
+      "zh": "工业和交通占需求增长大部分，是长期脱碳的核心难题。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "asean-energy2026",
+   "judul": "ASEAN Energy in 2026",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/ASEAN%20Energy%20in%202026_Report_W8Bo740Dzbts85UlX4iC6f6KUihUO0KwfsBXLFXL.pdf",
+   "url_hal": "https://aseanenergy.org/publications/asean-energy-in-2026",
+   "bahasa": "en",
+   "halaman": 78,
+   "wilayah": "asean",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "jaringan",
+    "kendaraan-listrik",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Kumpulan analisis tahunan ACE tentang kondisi energi ASEAN pada 2026, capaian rencana aksi 2021-2025, dan agenda rencana 2026-2030.",
+    "en": "ACE annual insight collection on ASEAN energy in 2026, covering results of the 2021-2025 action plan and the 2026-2030 agenda.",
+    "zh": "东盟能源中心2026年度分析合集，梳理2021至2025年行动计划成果和2026至2030年议程。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "14",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam pasokan energi primer ASEAN, 2023",
+      "en": "Renewable share of ASEAN primary energy supply, 2023",
+      "zh": "2023年东盟一次能源中可再生能源占比"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "33,5",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam kapasitas pembangkit ASEAN, 2023",
+      "en": "Renewable share of ASEAN installed power capacity, 2023",
+      "zh": "2023年东盟装机中可再生能源占比"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "10,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas sembilan proyek interkoneksi listrik ASEAN yang sudah selesai",
+      "en": "Capacity of the nine completed ASEAN priority interconnections",
+      "zh": "已建成的九个东盟优先互联项目容量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "25,5",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan intensitas energi ASEAN pada 2023 dibanding 2005",
+      "en": "ASEAN energy intensity reduction by 2023 from 2005",
+      "zh": "2023年东盟能源强度较2005年降幅"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 10
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sampai akhir rencana aksi 2021-2025 baru 9 dari 18 proyek interkoneksi prioritas yang rampung.",
+      "en": "By the close of the 2021-2025 plan only 9 of 18 priority interconnections were complete.",
+      "zh": "到2021至2025年计划结束时，18个优先互联项目仅完成9个。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "ASEAN meluncurkan inisiatif pembiayaan jaringan listrik untuk menarik bank pembangunan dan modal swasta ke proyek transmisi.",
+      "en": "ASEAN launched a power grid financing initiative to draw development banks and private capital into transmission.",
+      "zh": "东盟启动电网融资倡议，吸引开发银行和私人资本投入输电项目。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Permintaan listrik makin penting pada 2026, termasuk dari pusat data berbasis kecerdasan buatan.",
+      "en": "Electricity demand grows in prominence in 2026, including from AI-driven data centres.",
+      "zh": "2026年电力需求地位上升，人工智能驱动的数据中心是来源之一。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "asean-investasi2025",
+   "judul": "ASEAN Energy Investment 2025",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-10",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/1766846453_ASEAN-Energy-Investment-2025_Report%201_compressed_STE9MlqSXplH1Nl1tC60ndFqB5gSja9b9qNMkQxS.pdf",
+   "url_hal": "https://aseanenergy.org/publications/asean-energy-investment-2025",
+   "bahasa": "en",
+   "halaman": 80,
+   "wilayah": "asean",
+   "topik": [
+    "pembiayaan",
+    "kebijakan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Potret investasi energi ASEAN, hambatan pendanaan, dan instrumen keuangan yang bisa dipakai, dilengkapi masukan diskusi dengan negara anggota.",
+    "en": "A stocktake of ASEAN energy investment, the barriers to funding and usable financial instruments, informed by discussions with member states.",
+    "zh": "梳理东盟能源投资现状、融资障碍与可用金融工具，并吸收了成员国讨论意见。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "30",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi energi tahunan ASEAN pada 2021",
+      "en": "ASEAN annual energy investment in 2021",
+      "zh": "2021年东盟年度能源投资"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "68",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Perkiraan kekurangan investasi energi ASEAN pada 2030 menurut IEA (proyeksi)",
+      "en": "IEA estimate of ASEAN energy investment shortfall by 2030 (projection)",
+      "zh": "国际能源署估计的2030年东盟能源投资缺口（预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 28
+    },
+    {
+     "nilai": "200",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Kemungkinan kesenjangan investasi ASEAN pada 2050 menurut studi ISEAS (proyeksi)",
+      "en": "Possible ASEAN investment gap by 2050 per ISEAS study (projection)",
+      "zh": "ISEAS研究估计的2050年东盟投资缺口（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 28
+    },
+    {
+     "nilai": "23",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan ASEAN pada 2030 bila laju sekarang berlanjut dalam skenario regional (proyeksi)",
+      "en": "ASEAN renewable share reached only by 2030 at current deployment rate (projection)",
+      "zh": "按当前部署速度东盟到2030年的可再生能源占比（预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Target 23 persen energi terbarukan yang semula untuk 2025 diperkirakan baru tercapai lima tahun kemudian.",
+      "en": "The 23 percent renewable target set for 2025 is expected to be met five years late.",
+      "zh": "原定2025年的23%可再生能源目标预计推迟五年实现。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Risiko yang dipandang tinggi oleh investor swasta, pasar yang terpecah, dan aturan yang beragam menjadi sebab utama kesenjangan investasi.",
+      "en": "High perceived risk, fragmented markets and diverse rules are the main drivers of the investment gap.",
+      "zh": "投资者感知风险高、市场分散、规则多样是投资缺口的主因。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Laporan menyarankan basis data investasi energi regional agar biaya modal dan struktur pendanaan lebih terbuka.",
+      "en": "It recommends a regional energy investment database to make capital costs and financing structures transparent.",
+      "zh": "报告建议建立区域能源投资数据库，提高资本成本和融资结构的透明度。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "asean-apg-proyek",
+   "judul": "ASEAN Power Grid (APG) Interconnections Project Profiles Update 2026",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/APG%20Project%20Profile%20Updates%202026%20-%20For%20Website%20Publication_yjB6D1VjzsAADwQwudLklE5IvQVs2Ngy5JdWcMk2.pdf",
+   "url_hal": "https://aseanenergy.org/publications/asean-power-grid-apg-interconnections-project-profiles-update-2026",
+   "bahasa": "en",
+   "halaman": 96,
+   "wilayah": "asean",
+   "topik": [
+    "jaringan",
+    "surya",
+    "hidro",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Profil terbaru proyek interkoneksi listrik lintas negara ASEAN, termasuk sambungan yang melibatkan Sumatra, Batam, dan Kalimantan beserta potensi energi terbarukan di sekitarnya.",
+    "en": "Updated profiles of ASEAN cross-border power interconnections, including links involving Sumatra, Batam and Kalimantan and nearby renewable resources.",
+    "zh": "东盟跨境电力互联项目的最新概况，包括涉及苏门答腊、巴淡岛和加里曼丹的线路及周边可再生能源潜力。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "18",
+     "satuan": "proyek",
+     "label": {
+      "id": "Proyek interkoneksi prioritas jaringan listrik ASEAN",
+      "en": "Priority ASEAN Power Grid interconnection projects",
+      "zh": "东盟电网优先互联项目数"
+     },
+     "tahun": "2026",
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "4",
+     "satuan": "prakarsa",
+     "label": {
+      "id": "Prakarsa interkoneksi lain di luar daftar prioritas",
+      "en": "Other interconnection initiatives beyond the priority list",
+      "zh": "优先清单以外的其他互联倡议数"
+     },
+     "tahun": "2026",
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "3,4",
+     "satuan": "GW",
+     "label": {
+      "id": "Impor listrik rendah karbon dari Batam dan Riau yang sudah diberi persetujuan oleh Singapura, 2026",
+      "en": "Low-carbon power imports from Batam and Riau approved by Singapore, 2026",
+      "zh": "2026年新加坡批准从巴淡和廖内进口的低碳电力"
+     },
+     "tahun": "2026",
+     "jenis": "data",
+     "hlm": 71
+    },
+    {
+     "nilai": "6.875",
+     "satuan": "MW",
+     "label": {
+      "id": "Potensi kapasitas surya Kalimantan Tengah yang bisa dipadukan dengan interkoneksi Kalimantan Utara ke Sabah",
+      "en": "Central Kalimantan solar potential linked to the North Kalimantan-Sabah interconnection",
+      "zh": "可配合北加里曼丹至沙巴互联的中加里曼丹光伏潜力"
+     },
+     "tahun": "2026",
+     "jenis": "data",
+     "hlm": 70
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sampai 2026 belum ada sambungan listrik antara Sumatra dan Singapura meskipun sudah lama direncanakan.",
+      "en": "As of 2026 there is still no link between Sumatra and Singapore despite long-standing plans.",
+      "zh": "尽管规划已久，到2026年苏门答腊与新加坡之间仍无电力互联。"
+     },
+     "hlm": 71
+    },
+    {
+     "teks": {
+      "id": "Daftar prioritas memuat dua sambungan domestik Indonesia, Jawa-Kalimantan dan Sumatra-Jawa.",
+      "en": "The priority list includes two Indonesian domestic links, Java-Kalimantan and Sumatra-Java.",
+      "zh": "优先清单包含印尼两条国内线路：爪哇至加里曼丹和苏门答腊至爪哇。"
+     },
+     "hlm": 19
+    },
+    {
+     "teks": {
+      "id": "Profil proyek ini disiapkan sebagai masukan studi induk interkoneksi tahap keempat (AIMS-IV).",
+      "en": "The profiles feed the next regional interconnection masterplan study, AIMS-IV.",
+      "zh": "这些项目概况将作为下一阶段东盟电网总体规划研究（AIMS-IV）的输入。"
+     },
+     "hlm": 18
+    }
+   ]
+  },
+  {
+   "id": "asean-apg-updates",
+   "judul": "ASEAN Power Grid (APG) Updates 2026",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/APG%20Updates%202026_8REyOuDMXvkKzZ9xdE1lTVRsw4npan8DyMUXLQ2o.pdf",
+   "url_hal": "https://aseanenergy.org/publications/asean-power-grid-apg-updates-2026",
+   "bahasa": "en",
+   "halaman": 32,
+   "wilayah": "asean",
+   "topik": [
+    "jaringan",
+    "kebijakan",
+    "surya",
+    "penyimpanan"
+   ],
+   "ringkas": {
+    "id": "Ringkasan perkembangan jaringan listrik ASEAN pada 2026: proyeksi kebutuhan, perubahan rencana pembangkitan Thailand, Vietnam, dan Indonesia, serta aturan perdagangan listrik.",
+    "en": "A 2026 update on the ASEAN Power Grid covering demand outlook, revised power plans in Thailand, Viet Nam and Indonesia, and power trading rules.",
+    "zh": "2026年东盟电网动态：需求展望、泰国、越南和印尼电力规划调整以及电力交易规则。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "20",
+     "satuan": "% per tahun",
+     "label": {
+      "id": "Pertumbuhan permintaan listrik pusat data ASEAN sampai 2030 (proyeksi, kira-kira)",
+      "en": "Approximate annual growth of ASEAN data centre electricity demand to 2030 (projection)",
+      "zh": "到2030年东盟数据中心用电年均增速约值（预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "369",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Biaya minyak tahunan ASEAN yang diperkirakan naik dari 165 miliar (proyeksi)",
+      "en": "Projected ASEAN annual oil bill, up from USD 165 billion",
+      "zh": "东盟年度石油支出预计从1650亿美元升至该值（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "50,9",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas dalam draf rencana listrik Thailand 2026-2050",
+      "en": "Additional capacity in Thailand draft power plan 2026-2050",
+      "zh": "泰国2026至2050年电力规划草案新增装机"
+     },
+     "tahun": "2026",
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "70",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi energi terbarukan dalam bauran kapasitas Malaysia pada 2050",
+      "en": "Malaysia target renewable share of capacity by 2050",
+      "zh": "马来西亚2050年可再生能源装机占比目标"
+     },
+     "tahun": "2050",
+     "jenis": "data",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Interkoneksi dipandang perlu untuk mengurangi ketergantungan pada minyak dan meredam gejolak harga bahan bakar.",
+      "en": "Interconnection is seen as essential to cut oil dependence and hedge fuel price volatility.",
+      "zh": "电网互联被视为降低石油依赖、对冲燃料价格波动的关键。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Vietnam dan Indonesia menata ulang rencana listrik pada 2025 dengan tumpuan surya, angin, baterai, dan sumber rendah karbon lain.",
+      "en": "In 2025 Viet Nam and Indonesia reset national power plans around solar, wind, batteries and other low-carbon sources.",
+      "zh": "2025年越南和印尼围绕风光、电池等低碳来源重订电力规划。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Draf rencana listrik Thailand bertumpu pada surya 24,3 GW dan baterai 14,5 GW.",
+      "en": "Thailand draft plan leans on 24.3 GW of solar and 14.5 GW of battery storage.",
+      "zh": "泰国规划草案以24.3吉瓦光伏和14.5吉瓦电池储能为主。"
+     },
+     "hlm": 8
+    }
+   ]
+  },
+  {
+   "id": "asean-batubara-peran",
+   "judul": "The Past, Present, and Future Role of Coal in the ASEAN Energy Landscape",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/files/publication/1766846407_The-Past-Present-and-Future-Role-of-Coal-in-the-ASEAN-Energy-Landscape_Report.pdf",
+   "url_hal": "https://aseanenergy.org/publications/the-past-present-and-future-role-of-coal-in-the-asean-energy-landscape",
+   "bahasa": "en",
+   "halaman": 88,
+   "wilayah": "asean",
+   "topik": [
+    "transisi-berkeadilan",
+    "kebijakan",
+    "data-statistik",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Menelusuri peran batu bara di ASEAN, ketergantungan saat ini, dan jalur pengurangannya, dengan banyak rincian tentang Indonesia sebagai produsen dan pemakai terbesar.",
+    "en": "Traces the role of coal in ASEAN, current dependence and ways to phase it down, with much detail on Indonesia as the largest producer and user.",
+    "zh": "梳理煤炭在东盟的作用、当前依赖与减量路径，对最大生产和消费国印尼着墨较多。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "474",
+     "satuan": "tambang",
+     "label": {
+      "id": "Tambang batu bara yang beroperasi di ASEAN, 2025",
+      "en": "Operating coal mines in ASEAN, 2025",
+      "zh": "2025年东盟在产煤矿数"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "91,7",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi tambang batu bara ASEAN yang berada di Indonesia",
+      "en": "Share of ASEAN operating coal mines located in Indonesia",
+      "zh": "位于印尼的东盟在产煤矿占比"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "390.000",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Lapangan kerja batu bara di ASEAN, mayoritas di Indonesia",
+      "en": "Coal-related jobs across ASEAN, mostly in Indonesia",
+      "zh": "东盟煤炭相关就业岗位，多数在印尼"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "14,5",
+     "satuan": "juta pekerjaan",
+     "label": {
+      "id": "Tambahan pekerjaan energi terbarukan ASEAN 2020 sampai 2050 dalam skenario netral karbon (proyeksi)",
+      "en": "Renewable energy jobs gained 2020 to 2050 under carbon neutrality (projection)",
+      "zh": "碳中和情景下2020至2050年可再生能源新增就业（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 7
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "PLTU di kawasan masih muda sehingga pensiun dini mahal, dan penurunan bertahap dinilai lebih realistis daripada penghentian mendadak.",
+      "en": "Young coal fleets make early retirement costly, so a phase-down is judged more realistic than abrupt phase-out.",
+      "zh": "区域内煤电机组较新，提前退役代价高，逐步减量比骤然淘汰更现实。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Permintaan batu bara Indonesia masih akan naik dalam jangka pendek karena kebutuhan peleburan nikel.",
+      "en": "Indonesian domestic coal demand is set to rise near term because of nickel smelting.",
+      "zh": "因镍冶炼需求，印尼国内煤炭消费短期内仍将增长。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Indonesia dan Vietnam termasuk lima negara dengan paparan transisi batu bara tertinggi.",
+      "en": "Indonesia and Viet Nam rank among the five most exposed countries to the coal transition.",
+      "zh": "印尼和越南位列煤炭转型风险暴露最高的五国。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "asean-ace-batubara-bersih",
+   "judul": "Transformative Policies to Advance Clean Coal-Fired Power Plants in ASEAN",
+   "penerbit": "ASEAN Centre for Energy (ACE) dan CETERI",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/pdf/publication/Compressed_Transformative%20Policies%20to%20Advance%20Clean%20Coal-Fired%20Power%20Plants%20in%20ASEAN%203_mLCi5A7s9gYVWw3BGKco2ZUsvWhwBcmuMCOBdpo5.pdf",
+   "url_hal": "https://aseanenergy.org/publications/transformative-policies-to-advance-clean-coal-fired-power-plants-in-asean",
+   "bahasa": "en",
+   "halaman": 120,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "karbon",
+    "bioenergi",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Membahas mengapa batu bara masih bertahan di sektor listrik ASEAN dan pilihan menekan emisinya, termasuk campuran biomassa dan penangkapan karbon, serta PLTU captive di Indonesia.",
+    "en": "Examines why coal persists in ASEAN power and options to cut its emissions, including biomass co-firing and carbon capture, with attention to Indonesian captive coal.",
+    "zh": "分析煤电在东盟持续存在的原因及减排选项（生物质掺烧、碳捕集），并关注印尼自备煤电。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "45,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas PLTU batu bara Indonesia, 2023",
+      "en": "Indonesian coal power capacity, 2023",
+      "zh": "2023年印尼煤电装机"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "9,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas PLTU captive Indonesia, 2023",
+      "en": "Indonesian captive coal capacity, 2023",
+      "zh": "2023年印尼自备煤电装机"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 37
+    },
+    {
+     "nilai": "12",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas PLTU captive Asia Tenggara, 2023 (hampir)",
+      "en": "Southeast Asian captive coal capacity, 2023 (nearly)",
+      "zh": "2023年东南亚自备煤电装机（近）"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 36
+    },
+    {
+     "nilai": "6,8",
+     "satuan": "GW",
+     "label": {
+      "id": "PLTU captive pada unit pengolahan nikel, terutama di Indonesia, 2023",
+      "en": "Captive coal at nickel refineries, mainly in Indonesia, 2023",
+      "zh": "镍冶炼配套自备煤电（主要在印尼），2023年"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 36
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pengolahan mineral, terutama nikel, kini pemakai terbesar PLTU captive di Asia Tenggara.",
+      "en": "Mineral processing, above all nickel, is now the largest user of captive coal in Southeast Asia.",
+      "zh": "以镍为代表的矿物加工已成为东南亚自备煤电的最大用户。"
+     },
+     "hlm": 36
+    },
+    {
+     "teks": {
+      "id": "Indonesia menghadapi paradoks: smelter mineral untuk transisi energi banyak bergantung pada batu bara.",
+      "en": "Indonesia faces a paradox as smelters for transition minerals rely heavily on coal power.",
+      "zh": "印尼面临悖论：为能源转型供矿的冶炼厂大量依赖煤电。"
+     },
+     "hlm": 37
+    },
+    {
+     "teks": {
+      "id": "Bahkan pada 2030 batu bara diperkirakan masih menyumbang sekitar seperempat listrik kawasan.",
+      "en": "Even in 2030 coal is expected to supply about a quarter of regional electricity.",
+      "zh": "即使到2030年煤电仍预计贡献该地区约四分之一的电力。"
+     },
+     "hlm": 14
+    }
+   ]
+  },
+  {
+   "id": "asean-beccs",
+   "judul": "Harvesting Carbon: Exploring BECCS as a Climate Solution for ASEAN",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/files/publication/1766846432_Harvesting-Carbon-Exploring-BECCS-as-a-Climate-Solution-for-ASEAN-Report.pdf",
+   "url_hal": "https://aseanenergy.org/publications/harvesting-carbon-exploring-beccs-as-a-climate-solution-for-asean",
+   "bahasa": "en",
+   "halaman": 45,
+   "wilayah": "asean",
+   "topik": [
+    "bioenergi",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Menilai peluang bioenergi dengan penangkapan dan penyimpanan karbon di ASEAN: sumber biomassa, ruang simpan geologi, dan hambatan teknis serta aturan.",
+    "en": "Assesses bioenergy with carbon capture and storage in ASEAN: biomass resources, geological storage and technical and regulatory barriers.",
+    "zh": "评估东盟生物能源结合碳捕集与封存的潜力：生物质资源、地质封存空间及技术与监管障碍。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "55,34",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas bioenergi Asia Tenggara dalam skenario tren AEO8 (proyeksi 2050)",
+      "en": "Southeast Asian bioenergy capacity under the AEO8 baseline (projection)",
+      "zh": "AEO8基准情景下东南亚生物能源装机（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 19
+    },
+    {
+     "nilai": "386",
+     "satuan": "miliar ton CO2",
+     "label": {
+      "id": "Perkiraan sumber daya penyimpanan CO2 kisaran menengah di kawasan",
+      "en": "Mid-range estimate of regional CO2 storage resources",
+      "zh": "区域二氧化碳封存资源中值估计"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "391",
+     "satuan": "juta ton per tahun",
+     "label": {
+      "id": "Emisi CO2 sumber tidak bergerak di kawasan",
+      "en": "Annual CO2 from stationary sources in the region",
+      "zh": "区域固定源二氧化碳年排放"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "7,3",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pencampuran biomassa di PLTU yang sudah dikomersialkan di Indonesia",
+      "en": "Commercialised biomass co-firing capacity in Indonesia",
+      "zh": "印尼已商业化的生物质掺烧容量"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 32
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Teknologi ini belum dikembangkan di ASEAN walaupun potensinya besar untuk target netral karbon.",
+      "en": "BECCS has not yet been deployed in ASEAN despite its potential for carbon neutrality.",
+      "zh": "尽管对碳中和潜力大，该技术在东盟尚未部署。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Hambatan utamanya aturan yang belum ada, biaya pemasangan yang tinggi, dan rumitnya pengangkutan CO2.",
+      "en": "Key barriers are missing regulation, high retrofit cost and complex CO2 transport.",
+      "zh": "主要障碍是缺乏监管框架、改造投资高和二氧化碳运输复杂。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Pasokan biomassa berkelanjutan menjadi syarat agar tidak bersaing dengan tanaman pangan dan menambah emisi.",
+      "en": "Sustainable biomass supply is a precondition to avoid competing with crops and adding emissions.",
+      "zh": "可持续的生物质供应是避免与粮食争地、增加排放的前提。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-dekarbon",
+   "judul": "Decarbonisation of ASEAN Energy Systems: Optimum Technology Selection Model Analysis up to 2060 (Updated 2025)",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025",
+   "url_pdf": "https://www.eria.org/uploads/Decarbonisation-of-ASEAN-Energy-Systems-Updated-2025.pdf",
+   "url_hal": "https://www.eria.org/research/decarbonisation-of-asean-energy-systems--optimum-technology-selection-model-analysis-up-to-2060---updated-2025",
+   "bahasa": "en",
+   "halaman": 85,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "bayu",
+    "jaringan",
+    "hidrogen",
+    "penyimpanan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Model biaya termurah untuk mencapai netral karbon di sepuluh negara ASEAN, termasuk batas potensi teknologi per wilayah Indonesia, kebutuhan baterai, transmisi, dan impor hidrogen serta amonia.",
+    "en": "A least-cost model of carbon neutrality across ten ASEAN countries, with technology limits by Indonesian region, battery and transmission needs and hydrogen and ammonia imports.",
+    "zh": "以最低成本模型分析东盟十国实现碳中和的路径，含印尼各区域技术潜力上限、电池与输电需求以及氢氨进口。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "1.360,8",
+     "satuan": "GW",
+     "label": {
+      "id": "Batas potensi surya pada bangunan di ASEAN menurut pemetaan spasial",
+      "en": "Upper limit of building-mounted solar in ASEAN from spatial mapping",
+      "zh": "空间测绘得出的东盟建筑光伏潜力上限"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "673,3",
+     "satuan": "GW",
+     "label": {
+      "id": "Batas potensi surya di atas tanah di ASEAN",
+      "en": "Upper limit of ground-mounted solar PV in ASEAN",
+      "zh": "东盟地面光伏潜力上限"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "5,5",
+     "satuan": "kali",
+     "label": {
+      "id": "Kenaikan pembangkitan listrik ASEAN 2050 dibanding 2019 dalam skenario netral karbon (proyeksi)",
+      "en": "ASEAN power generation in 2050 relative to 2019, carbon neutral case (projection)",
+      "zh": "碳中和情景下2050年东盟发电量相对2019年倍数（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 62
+    },
+    {
+     "nilai": "188",
+     "satuan": "GWh",
+     "label": {
+      "id": "Kapasitas baterai penyimpanan ASEAN 2050, skenario netral karbon (proyeksi)",
+      "en": "ASEAN battery storage capacity in 2050, carbon neutral case (projection)",
+      "zh": "碳中和情景下2050年东盟电池储能容量（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 62
+    },
+    {
+     "nilai": "7,2",
+     "satuan": "% PDB",
+     "label": {
+      "id": "Puncak biaya tambahan tahunan netral karbon dibanding tren, 2050 (proyeksi)",
+      "en": "Peak annual additional cost of carbon neutrality versus baseline, 2050 (projection)",
+      "zh": "2050年碳中和相对基准的年度额外成本峰值（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 70
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Setelah 2040 surya dan angin lepas pantai mendominasi bauran listrik dalam skenario netral karbon.",
+      "en": "After 2040 offshore wind and solar dominate the power mix in the carbon neutral case.",
+      "zh": "在碳中和情景下，2040年后海上风电和光伏主导电力结构。"
+     },
+     "hlm": 62
+    },
+    {
+     "teks": {
+      "id": "Nuklir tidak terpilih dalam model karena angin lebih murah.",
+      "en": "The model does not select nuclear because wind is more cost competitive.",
+      "zh": "由于风电更具成本优势，模型未选用核电。"
+     },
+     "hlm": 62
+    },
+    {
+     "teks": {
+      "id": "Kapasitas transmisi antarwilayah harus naik sekitar lima kali dari tingkat 2020.",
+      "en": "Interregional transmission must expand about fivefold from 2020 levels.",
+      "zh": "区域间输电容量须扩大到2020年的约五倍。"
+     },
+     "hlm": 62
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-outlook2025",
+   "judul": "Energy Outlook and Energy Saving Potential in East Asia 2025",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2026-04",
+   "url_pdf": "https://www.eria.org/uploads/Energy-Outlook-and-Energy-Saving-Potential-in-East-Asia-2025.pdf/",
+   "url_hal": "https://www.eria.org/research/energy-outlook-and-energy-saving-potential-in-east-asia-2025",
+   "bahasa": "en",
+   "halaman": 488,
+   "wilayah": "asean",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "efisiensi",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Proyeksi energi 17 negara KTT Asia Timur sampai 2060 dalam skenario tren dan transisi rendah karbon, dengan bab khusus per negara termasuk Indonesia.",
+    "en": "Energy projections to 2060 for the 17 East Asia Summit countries under business-as-usual and low-carbon scenarios, with country chapters including Indonesia.",
+    "zh": "对东亚峰会17国至2060年的能源预测，含基准与低碳转型情景，设印尼等国别章节。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "77",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam energi primer Indonesia 2060, skenario rendah karbon (proyeksi)",
+      "en": "Renewable share of Indonesian primary energy in 2060, low-carbon case (projection)",
+      "zh": "低碳情景下2060年印尼一次能源可再生占比（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 163
+    },
+    {
+     "nilai": "629,9",
+     "satuan": "Mtoe",
+     "label": {
+      "id": "Pasokan energi primer Indonesia 2060, skenario rendah karbon (proyeksi)",
+      "en": "Indonesian primary energy supply in 2060, low-carbon case (projection)",
+      "zh": "低碳情景下2060年印尼一次能源供应（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 163
+    },
+    {
+     "nilai": "2.014",
+     "satuan": "TWh",
+     "label": {
+      "id": "Produksi listrik Indonesia 2060, skenario rendah karbon (proyeksi)",
+      "en": "Indonesia electricity output in 2060, low-carbon scenario (projection)",
+      "zh": "低碳情景下2060年印尼发电量（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 162
+    },
+    {
+     "nilai": "26",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik energi terbarukan Indonesia 2060 dalam skenario tren, naik dari 15% pada 2021 (proyeksi)",
+      "en": "Renewable share of Indonesian power in 2060 under business as usual, from 15% in 2021 (projection)",
+      "zh": "基准情景下2060年印尼可再生电力占比，2021年为15%（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 156
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Dalam skenario tren, energi terbarukan hanya 23 persen pasokan energi primer Indonesia pada 2060.",
+      "en": "Under business as usual renewables are only 23 percent of Indonesian primary energy in 2060.",
+      "zh": "基准情景下，2060年可再生能源仅占印尼一次能源的23%。"
+     },
+     "hlm": 157
+    },
+    {
+     "teks": {
+      "id": "Bahkan dalam skenario rendah karbon Indonesia, konsumsi akhir batu bara masih diperkirakan tumbuh sekitar 1 persen per tahun, sementara minyak turun.",
+      "en": "Even in the low-carbon scenario for Indonesia, final coal consumption is still expected to grow about 1 percent a year while oil declines.",
+      "zh": "即使在印尼低碳情景下，煤炭终端消费预计仍每年增长约1%，而石油下降。"
+     },
+     "hlm": 161
+    },
+    {
+     "teks": {
+      "id": "Negara berkembang di kawasan diperkirakan sulit menurunkan konsumsi energi secara mutlak sehingga energi terbarukan harus diperluas besar-besaran.",
+      "en": "Developing countries are unlikely to cut absolute energy use, so renewables must expand greatly.",
+      "zh": "区域内发展中国家难以大幅降低能源消费总量，须大力扩大可再生能源。"
+     },
+     "hlm": 25
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-idn2023",
+   "judul": "Indonesia Country Report (Energy Outlook and Energy-Saving Potential in East Asia 2023, Chapter 7)",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2023",
+   "url_pdf": "https://www.eria.org/uploads/13_Ch_7-Indonesia.pdf",
+   "url_hal": "https://www.eria.org/uploads/13_Ch_7-Indonesia.pdf",
+   "bahasa": "en",
+   "halaman": 22,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Bab Indonesia yang memuat potensi sumber daya, asumsi, dan proyeksi permintaan energi sampai 2050 dalam skenario tren dan beberapa skenario kebijakan.",
+    "en": "The Indonesia chapter covering resource potential, assumptions and energy demand projections to 2050 under business as usual and policy scenarios.",
+    "zh": "印尼章节，涵盖资源潜力、假设条件以及基准与政策情景下至2050年的能源需求预测。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "3.643",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi energi terbarukan Indonesia untuk pembangkit listrik",
+      "en": "Indonesian renewable potential for power generation",
+      "zh": "印尼可用于发电的可再生能源潜力"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "11,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi yang sudah dimanfaatkan, hanya sekitar 0,3%",
+      "en": "Potential already utilised, about 0.3%",
+      "zh": "已开发部分，约占0.3%"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "23,9",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi panas bumi Indonesia",
+      "en": "Indonesian geothermal potential",
+      "zh": "印尼地热潜力"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "144,78",
+     "satuan": "Mtoe",
+     "label": {
+      "id": "Konsumsi energi final Indonesia, 2019",
+      "en": "Indonesian total final energy consumption, 2019",
+      "zh": "2019年印尼终端能源消费"
+     },
+     "tahun": "2019",
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "45,9",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi sektor transportasi dalam konsumsi energi final 2050, skenario tren (proyeksi)",
+      "en": "Transport share of final energy in 2050, business as usual (projection)",
+      "zh": "基准情景下2050年交通占终端能源比重（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Konsumsi energi final tumbuh rata-rata 4,9 persen per tahun selama 1990 sampai 2019.",
+      "en": "Final energy consumption grew about 4.9 percent a year from 1990 to 2019.",
+      "zh": "1990至2019年终端能源消费年均增长4.9%。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Dalam skenario tren, permintaan energi final diperkirakan terus tumbuh 3,7 persen per tahun sampai 2050.",
+      "en": "Under business as usual final demand keeps growing 3.7 percent a year to 2050.",
+      "zh": "基准情景下终端需求到2050年仍以每年3.7%增长。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Cadangan minyak dan gas terus menipis karena eksplorasi sedikit dan tingkat keberhasilannya rendah.",
+      "en": "Oil and gas reserves keep depleting as exploration is limited and success rates low.",
+      "zh": "因勘探规模小、成功率低，油气储量持续下降。"
+     },
+     "hlm": 2
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-alert",
+   "judul": "ASEAN Low-carbon Energy Technologies Roadmap (ALERT): Phase I, Hydrogen and Ammonia",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-07",
+   "url_pdf": "https://www.eria.org/uploads/ASEAN-Low-carbon-Energy-Technologies-Roadmap-ALERT%E2%80%93Phase_I.pdf",
+   "url_hal": "https://www.eria.org/uploads/ASEAN-Low-carbon-Energy-Technologies-Roadmap-ALERT%E2%80%93Phase_I.pdf",
+   "bahasa": "en",
+   "halaman": 117,
+   "wilayah": "asean",
+   "topik": [
+    "hidrogen",
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Peta jalan hidrogen dan amonia rendah karbon untuk ASEAN sampai 2050, dibagi tiga tahap dengan agenda kebijakan, standar, investasi, dan perdagangan regional.",
+    "en": "A roadmap for low-carbon hydrogen and ammonia in ASEAN to 2050, in three phases covering policy, standards, investment and regional trade.",
+    "zh": "东盟至2050年低碳氢与氨路线图，分三阶段部署政策、标准、投资与区域贸易。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "95",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Produksi hidrogen dunia, 2022",
+      "en": "Global hydrogen production, 2022",
+      "zh": "2022年全球氢产量"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "688",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Permintaan amonia dunia 2050 dalam skenario 1,5 derajat (proyeksi)",
+      "en": "Global ammonia demand in 2050 under 1.5C (projection)",
+      "zh": "1.5摄氏度情景下2050年全球氨需求（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 22
+    },
+    {
+     "nilai": "183",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Permintaan amonia dunia saat ini",
+      "en": "Current global ammonia demand",
+      "zh": "当前全球氨需求"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 22
+    },
+    {
+     "nilai": "2",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Permintaan hidrogen hijau dan biru yang bisa terbuka pada 2030 dari kesepakatan yang sudah ada (lebih dari, proyeksi)",
+      "en": "Green and blue hydrogen demand unlockable by 2030 from agreements (more than, projection)",
+      "zh": "现有协议到2030年可释放的绿氢蓝氢需求（超过，预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 49
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Jangka pendek 2025 sampai 2030 diarahkan pada aliansi hidrogen ASEAN, pengurangan risiko investasi, dan penggunaan di sektor sulit didekarbonisasi.",
+      "en": "The 2025-2030 phase focuses on an ASEAN hydrogen alliance, de-risking and hard-to-abate uses.",
+      "zh": "2025至2030年阶段重点是组建东盟氢能联盟、降低投资风险并用于难减排行业。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Hidrogen hijau dan biru masih kurang dari satu persen produksi.",
+      "en": "Green and blue hydrogen are still under one percent of production.",
+      "zh": "绿氢和蓝氢仍不足产量的1%。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Kekayaan energi terbarukan dinilai membuat ASEAN berpeluang memproduksi hidrogen hijau dan menjadi eksportir.",
+      "en": "Abundant renewables give ASEAN room to make green hydrogen and become an exporter.",
+      "zh": "丰富的可再生能源使东盟有望生产绿氢并成为出口方。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-biofuel",
+   "judul": "Biofuel Market Potential for Regional Cooperation in ASEAN",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-10",
+   "url_pdf": "https://www.eria.org/uploads/Biofuel-Market-Potential-for-Regional-Cooperation-in-ASEAN.pdf.pdf",
+   "url_hal": "https://www.eria.org/research/biofuel-market-potential-for-regional-cooperation-in-asean",
+   "bahasa": "en",
+   "halaman": 155,
+   "wilayah": "asean",
+   "topik": [
+    "bioenergi",
+    "kebijakan",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Kebutuhan dan kapasitas biofuel ASEAN sampai 2050, kebijakan campuran tiap negara, dan usulan perdagangan biofuel antarnegara. Indonesia dibahas sebagai produsen biodiesel terbesar.",
+    "en": "ASEAN biofuel demand and capacity to 2050, national blending policies and a case for intra-regional trade, with Indonesia as the largest biodiesel producer.",
+    "zh": "分析至2050年东盟生物燃料供需、各国掺混政策及区内贸易方案，印尼是最大生物柴油生产国。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "40",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Permintaan biodiesel ASEAN mendekati angka ini pada 2050 (proyeksi)",
+      "en": "ASEAN biodiesel demand approaching this level by 2050 (projection)",
+      "zh": "2050年东盟生物柴油需求接近值（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "20-22",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Permintaan bioetanol ASEAN pada 2050 (proyeksi)",
+      "en": "ASEAN bioethanol demand by 2050 (projection)",
+      "zh": "2050年东盟生物乙醇需求（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "12-13",
+     "satuan": "miliar liter",
+     "label": {
+      "id": "Permintaan bahan bakar penerbangan berkelanjutan ASEAN 2050 (proyeksi)",
+      "en": "ASEAN sustainable aviation fuel demand by 2050 (projection)",
+      "zh": "2050年东盟可持续航空燃料需求（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "5.000",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Pekerjaan yang didukung bila 1 miliar liter perdagangan biofuel dialihkan ke dalam ASEAN (ilustrasi model)",
+      "en": "Jobs supported if 1 billion litres of trade shifts inside ASEAN (illustrative model)",
+      "zh": "若10亿升贸易转为区内可支撑的就业（模型示例）"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Indonesia produsen biodiesel terbesar di dunia, tetapi bioetanolnya masih kecil karena bersaing dengan pangan dan pakan.",
+      "en": "Indonesia is the world largest biodiesel producer, but its bioethanol stays small due to food and feed competition.",
+      "zh": "印尼是全球最大生物柴油生产国，但因与粮食饲料争原料，乙醇规模仍小。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "ASEAN kelebihan biodiesel sampai 2030 tetapi kekurangan bioetanol, sehingga perdagangan intrakawasan saling melengkapi.",
+      "en": "ASEAN has surplus biodiesel to 2030 but a bioethanol deficit, making regional trade complementary.",
+      "zh": "到2030年东盟生物柴油过剩而乙醇短缺，区内贸易可互补。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Hambatan yang perlu dibereskan adalah standar yang terpecah, simpul logistik, dan keberlanjutan bahan baku.",
+      "en": "Fragmented standards, logistics pinch points and feedstock sustainability are the barriers to fix.",
+      "zh": "需解决标准分散、物流瓶颈和原料可持续性等障碍。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-keamanan",
+   "judul": "Energy Security Risks in ASEAN: Modern Perspectives and Emerging Challenges",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-11",
+   "url_pdf": "https://www.eria.org/uploads/Energy-Security-Risks-in-ASEAN.pdf",
+   "url_hal": "https://www.eria.org/research/energy-security-risks-in-asean--modern-perspectives-and-emerging-challenges",
+   "bahasa": "en",
+   "halaman": 90,
+   "wilayah": "asean",
+   "topik": [
+    "data-statistik",
+    "kebijakan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Penilaian ketahanan energi negara ASEAN lewat lima dimensi, dari efisiensi sampai emisi dan risiko geopolitik, dengan tren per negara selama dua dekade.",
+    "en": "Assesses ASEAN energy security across five dimensions, from efficiency to emissions and geopolitical risk, with two decades of country trends.",
+    "zh": "从效率、排放到地缘政治风险等五个维度评估东盟各国能源安全及二十年趋势。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "0,26",
+     "satuan": "rasio",
+     "label": {
+      "id": "Porsi energi terbarukan (termasuk biomassa) dan nuklir dalam energi primer Indonesia, rata-rata 2015-2019",
+      "en": "Share of renewables (incl. biomass) and nuclear in Indonesia primary energy, 2015-2019",
+      "zh": "2015至2019年印尼一次能源中可再生能源（含生物质）与核能占比"
+     },
+     "tahun": "2019",
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "0,37",
+     "satuan": "rasio",
+     "label": {
+      "id": "Indikator rendah karbon Indonesia, 2000-2004",
+      "en": "Indonesia low-carbon indicator, 2000-2004",
+      "zh": "2000至2004年印尼低碳指标"
+     },
+     "tahun": "2004",
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "0,61",
+     "satuan": "rasio",
+     "label": {
+      "id": "Indikator rendah karbon Laos, tertinggi di ASEAN, 2015-2019",
+      "en": "Lao PDR low-carbon indicator, highest in ASEAN, 2015-2019",
+      "zh": "2015至2019年老挝低碳指标，东盟最高"
+     },
+     "tahun": "2019",
+     "jenis": "data",
+     "hlm": 29
+    },
+    {
+     "nilai": "0,20",
+     "satuan": "rasio",
+     "label": {
+      "id": "Indikator rendah karbon Vietnam, turun dari 0,48 pada 2000-2004",
+      "en": "Viet Nam low-carbon indicator, down from 0.48 in 2000-2004",
+      "zh": "越南低碳指标，2000至2004年为0.48"
+     },
+     "tahun": "2019",
+     "jenis": "data",
+     "hlm": 29
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Keragaman pasokan energi membaik, tetapi sering disertai ketergantungan lebih besar pada fosil, terutama batu bara.",
+      "en": "Supply diversity improved but often with more reliance on fossil fuels, especially coal.",
+      "zh": "供应多样性改善，但往往伴随对化石燃料尤其是煤炭的更大依赖。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Interkoneksi jaringan antarnegara dinilai menjanjikan untuk memperbaiki stabilitas pasokan.",
+      "en": "Regional grid interconnection offers significant promise for supply stability.",
+      "zh": "区域电网互联对提升供应稳定性前景可观。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Kenaikan porsi energi terbarukan perlu diimbangi penyimpanan energi, respons permintaan, dan pembangkit virtual.",
+      "en": "Rising renewable shares need storage, demand response and virtual power plants.",
+      "zh": "可再生占比上升需配套储能、需求响应和虚拟电厂。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-bioenergi-azec",
+   "judul": "Development of the Bioenergy Supply Chain in AZEC Partner Countries",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-05",
+   "url_pdf": "https://www.eria.org/uploads/Development-of-the-Bioenergy-Supply-Chain-in-AZEC-Partner-Countries.pdf",
+   "url_hal": "https://www.eria.org/uploads/Development-of-the-Bioenergy-Supply-Chain-in-AZEC-Partner-Countries.pdf",
+   "bahasa": "en",
+   "halaman": 170,
+   "wilayah": "asean",
+   "topik": [
+    "bioenergi",
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Ketersediaan biomassa dan rantai pasok bioenergi di negara mitra AZEC, termasuk analisis pasokan untuk cofiring di PLTU Indonesia.",
+    "en": "Biomass availability and bioenergy supply chains in AZEC partner countries, including supply for co-firing at Indonesian coal plants.",
+    "zh": "分析AZEC伙伴国的生物质资源与供应链，包括印尼煤电掺烧的供应情况。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "52",
+     "satuan": "PLTU",
+     "label": {
+      "id": "Jumlah PLTU yang direncanakan untuk cofiring biomassa di Indonesia",
+      "en": "Indonesian coal plants targeted for biomass co-firing",
+      "zh": "印尼计划掺烧生物质的煤电厂数量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 39
+    },
+    {
+     "nilai": "12.650",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas boiler batu bara serbuk (PC) dalam kajian cofiring Indonesia",
+      "en": "Pulverised coal boiler capacity in the Indonesian co-firing assessment",
+      "zh": "印尼掺烧评估中的煤粉锅炉容量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 40
+    },
+    {
+     "nilai": "10,9",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Ketersediaan sekam padi yang dikutip untuk pasokan cofiring",
+      "en": "Rice husk availability cited for co-firing supply",
+      "zh": "掺烧供应中引用的稻壳可得量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 41
+    },
+    {
+     "nilai": "1-4",
+     "satuan": "%",
+     "label": {
+      "id": "Kadar cofiring yang sudah dijalankan di 37 PLTU Indonesia, 2022",
+      "en": "Co-firing rates run at 37 Indonesian power plants, 2022",
+      "zh": "2022年印尼37座电厂的实际掺烧比例"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 39
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Di sebagian besar provinsi potensi serbuk gergaji melebihi kebutuhan cofiring 2030, tetapi tidak cukup di Banten, Jawa Timur, dan Jawa Tengah.",
+      "en": "Sawdust potential exceeds 2030 co-firing needs in most provinces, but not in Banten, East and Central Java.",
+      "zh": "多数省份锯末潜力超过2030年掺烧需求，但万丹、东爪哇和中爪哇不足。"
+     },
+     "hlm": 41
+    },
+    {
+     "teks": {
+      "id": "Cofiring sudah dijalankan pada kadar rendah di puluhan PLTU pada 2022.",
+      "en": "Low-rate co-firing was already running at dozens of plants in 2022.",
+      "zh": "2022年已有数十座电厂进行低比例掺烧。"
+     },
+     "hlm": 39
+    },
+    {
+     "teks": {
+      "id": "Sekam padi punya pengguna lain seperti unggas, bata, dan semen, sehingga hanya sisanya yang bisa dipakai.",
+      "en": "Rice husk has competing uses in poultry, brick and cement, so only the remainder is available.",
+      "zh": "稻壳另有养殖、砖瓦和水泥用途，仅余量可用。"
+     },
+     "hlm": 41
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-azec",
+   "judul": "AZEC Progress Report 2025",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025",
+   "url_pdf": "https://www.eria.org/uploads/azec/publications/azec-progress-report-2025.pdf",
+   "url_hal": "https://www.eria.org/uploads/azec/publications/azec-progress-report-2025.pdf",
+   "bahasa": "en",
+   "halaman": 455,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "data-statistik",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Ikhtisar kebijakan, bauran listrik, dan rencana kapasitas negara mitra Asia Zero Emission Community, termasuk target Indonesia sampai 2060.",
+    "en": "Overview of policies, power mixes and capacity plans of Asia Zero Emission Community partners, including Indonesian targets to 2060.",
+    "zh": "概述亚洲零排放共同体伙伴国的政策、电力结构和装机规划，含印尼至2060年目标。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "460,4",
+     "satuan": "GW",
+     "label": {
+      "id": "Rencana kapasitas terpasang energi terbarukan Indonesia 2060 (rencana)",
+      "en": "Planned Indonesian renewable capacity in 2060 (plan)",
+      "zh": "印尼2060年可再生装机规划"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 31
+    },
+    {
+     "nilai": "12,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang energi terbarukan Indonesia saat ini (basis 2022)",
+      "en": "Current Indonesian renewable capacity (2022 base)",
+      "zh": "印尼现有可再生装机（2022基期）"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 31
+    },
+    {
+     "nilai": "109",
+     "satuan": "GW",
+     "label": {
+      "id": "Rencana kapasitas surya Indonesia 2060, dari 0,3 GW (rencana)",
+      "en": "Planned Indonesian solar capacity in 2060, from 0.3 GW (plan)",
+      "zh": "印尼2060年光伏规划装机，现为0.3GW"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 31
+    },
+    {
+     "nilai": "73",
+     "satuan": "GW",
+     "label": {
+      "id": "Rencana kapasitas angin Indonesia 2060 (rencana)",
+      "en": "Planned Indonesian wind capacity in 2060 (plan)",
+      "zh": "印尼2060年风电规划装机"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 31
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Target kapasitas Indonesia tercantum dalam rencana ketenagalistrikan nasional, dan pembelian listrik hijau diatur pedoman PJBL tahun 2025.",
+      "en": "Indonesian capacity targets sit in the national electricity plan, with PPA guidelines issued in 2025.",
+      "zh": "印尼装机目标载于国家电力规划，2025年发布购电协议指引。"
+     },
+     "hlm": 31
+    },
+    {
+     "teks": {
+      "id": "Vietnam menargetkan sekitar 700 GW kapasitas pada 2050 dan menghidupkan lagi rencana nuklir 6,4 GW pada 2030.",
+      "en": "Viet Nam targets about 700 GW by 2050 and has revived nuclear plans of 6.4 GW by 2030.",
+      "zh": "越南目标2050年装机约700GW，并重启2030年6.4GW核电计划。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Banyak pembangkit fosil Asia Tenggara masih muda dan belum balik modal, sehingga sulit dipensiunkan.",
+      "en": "Many Southeast Asian fossil plants are young and unamortised, making retirement harder.",
+      "zh": "东南亚许多化石电厂较新、尚未折旧完毕，退役难度大。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "asean-eria-vnm-transisi",
+   "judul": "Viet Nam's Transition Pathways",
+   "penerbit": "Economic Research Institute for ASEAN and East Asia (ERIA)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-07",
+   "url_pdf": "https://www.eria.org/uploads/Viet-Nam-s-Transition-Pathways.pdf",
+   "url_hal": "https://www.eria.org/uploads/Viet-Nam-s-Transition-Pathways.pdf",
+   "bahasa": "en",
+   "halaman": 129,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "bayu",
+    "nuklir",
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Pemodelan jalur netral karbon Vietnam dan peran nuklir, dengan biaya sistem dan kebutuhan kapasitas. Pembanding berguna bagi Indonesia.",
+    "en": "Models Viet Nam carbon neutral pathways and the role of nuclear, with system costs and capacity needs; a useful comparator for Indonesia.",
+    "zh": "模拟越南碳中和路径与核电作用，含系统成本与装机需求，可供印尼对照。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "250",
+     "satuan": "TWh",
+     "label": {
+      "id": "Produksi listrik Vietnam, 2022, dari sekitar 30 TWh pada 2000",
+      "en": "Viet Nam power generation in 2022, from about 30 TWh in 2000",
+      "zh": "2022年越南发电量，2000年约30TWh"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "28",
+     "satuan": "TWh",
+     "label": {
+      "id": "Listrik surya Vietnam, 2022, hampir 10% pasokan",
+      "en": "Viet Nam solar generation in 2022, about 10% of supply",
+      "zh": "2022年越南光伏发电量，约占10%"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "7,2",
+     "satuan": "% PDB",
+     "label": {
+      "id": "Puncak biaya tambahan tahunan skenario netral karbon Vietnam pada 2050 (proyeksi)",
+      "en": "Peak annual additional cost of Viet Nam carbon neutrality in 2050 (projection)",
+      "zh": "越南碳中和情景2050年额外成本峰值（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 45
+    },
+    {
+     "nilai": "774",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas skenario netral karbon dengan pertumbuhan tinggi pada 2050 (proyeksi)",
+      "en": "Capacity in the high-growth carbon neutral case by 2050 (projection)",
+      "zh": "高增长碳中和情景2050年装机（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 47
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Batu bara masih memasok 40 sampai 50 persen listrik Vietnam meski surya dan angin tumbuh sangat cepat.",
+      "en": "Coal still supplies 40 to 50 percent of Vietnamese power despite rapid solar and wind growth.",
+      "zh": "尽管风光增长迅速，煤电仍占越南电力40%至50%。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Konsumsi energi final Vietnam tumbuh sekitar 5 persen per tahun sejak 2000 dan listrik makin dominan.",
+      "en": "Final energy use has grown about 5 percent a year since 2000, with electricity rising fast.",
+      "zh": "2000年以来终端能源消费年均增约5%，电力占比快速上升。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Porsi biomassa tradisional turun tajam menjadi sekitar 10 persen pada 2022.",
+      "en": "Traditional biomass fell sharply to about 10 percent by 2022.",
+      "zh": "传统生物质占比到2022年大幅降至约10%。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "asean-vietnam-eor",
+   "judul": "Viet Nam Energy Outlook Report: Pathways to Net-Zero",
+   "penerbit": "Electricity and Renewable Energy Authority of Viet Nam dan Danish Energy Agency",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2024-06",
+   "url_pdf": "https://ens.dk/media/5396/download",
+   "url_hal": "https://ens.dk/media/5396/download",
+   "bahasa": "en",
+   "halaman": 100,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "bayu",
+    "jaringan",
+    "hidrogen",
+    "karbon",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Skenario menuju emisi nol bersih Vietnam 2050 dari otoritas listrik Vietnam dan Badan Energi Denmark, dengan rekomendasi transmisi, angin lepas pantai, dan kendaraan listrik.",
+    "en": "Net-zero 2050 scenarios for Viet Nam by its electricity authority and the Danish Energy Agency, with recommendations on grids, offshore wind and EVs.",
+    "zh": "越南电力主管部门与丹麦能源署编制的2050净零情景，含电网、海上风电和电动车建议。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "590",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas surya dan angin Vietnam 2050 dalam skenario nol bersih, lebih dari (proyeksi)",
+      "en": "Viet Nam solar and wind capacity in 2050 net-zero case, more than (projection)",
+      "zh": "净零情景下2050年越南风光装机超过值（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "84",
+     "satuan": "GW",
+     "label": {
+      "id": "Angin lepas pantai Vietnam bertambah sampai angka ini menuju 2050 (proyeksi)",
+      "en": "Offshore wind expands to this level by 2050 (projection)",
+      "zh": "海上风电到2050年扩至（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "48",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas transmisi antarwilayah yang perlu dicapai 2030, dari 27 GW",
+      "en": "Inter-regional transmission needed by 2030, from 27 GW",
+      "zh": "2030年所需区域间输电容量，现为27GW"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "15,5",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Dukungan Just Energy Transition Partnership untuk Vietnam sampai 2026-2028",
+      "en": "Just Energy Transition Partnership support for Viet Nam to 2026-2028",
+      "zh": "公正能源转型伙伴关系对越支持额"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 19
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Transmisi perlu diperluas sejak dini dan konsisten, dengan kapasitas antarwilayah tiga kali lipat pada 2050.",
+      "en": "Early and steady grid expansion is required, tripling inter-regional capacity by 2050.",
+      "zh": "需尽早持续扩建电网，2050年区域间容量增至三倍。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Infrastruktur hidrogen baru dinilai hemat biaya setelah 2035.",
+      "en": "Hydrogen infrastructure becomes cost-efficient only after 2035.",
+      "zh": "氢能基础设施2035年后才具成本效益。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "CCS diarahkan untuk industri, bukan pembangkit batu bara yang dinilai terlalu mahal.",
+      "en": "CCS is for industry, not coal power, where it is very costly.",
+      "zh": "碳捕集应用于工业而非成本过高的煤电。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "asean-myrer",
+   "judul": "Malaysia Renewable Energy Roadmap (MyRER): Pathway towards Low Carbon Energy System",
+   "penerbit": "Sustainable Energy Development Authority (SEDA) Malaysia",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2021-12",
+   "url_pdf": "https://www.seda.gov.my/reportal/wp-content/uploads/2022/03/MyRER_webVer3.pdf",
+   "url_hal": "https://www.seda.gov.my/reportal/wp-content/uploads/2022/03/MyRER_webVer3.pdf",
+   "bahasa": "en",
+   "halaman": 148,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "bioenergi",
+    "hidro",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Peta jalan resmi Malaysia untuk energi terbarukan sampai 2035 dengan dua skenario, potensi sumber daya, investasi, dan lapangan kerja. Rujukan kunci tingkat ASEAN.",
+    "en": "Malaysia official renewable roadmap to 2035 with two scenarios, resource potential, investment and jobs; a key ASEAN reference.",
+    "zh": "马来西亚至2035年可再生能源官方路线图，含两种情景、资源潜力、投资与就业。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "269",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi teknis surya Malaysia",
+      "en": "Malaysian solar PV technical potential",
+      "zh": "马来西亚光伏技术潜力"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "23",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam kapasitas terpasang Malaysia, akhir 2020",
+      "en": "Renewable share of Malaysian installed capacity, end 2020",
+      "zh": "2020年底马来西亚可再生装机占比"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "53",
+     "satuan": "miliar MYR",
+     "label": {
+      "id": "Investasi kumulatif yang diperkirakan peta jalan (proyeksi)",
+      "en": "Anticipated cumulative investment under the roadmap (projection)",
+      "zh": "路线图预计累计投资（预测）"
+     },
+     "tahun": "2035",
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "46.336",
+     "satuan": "pekerjaan",
+     "label": {
+      "id": "Lapangan kerja yang diperkirakan tercipta (proyeksi)",
+      "en": "Expected job opportunities (projection)",
+      "zh": "预计创造就业岗位（预测）"
+     },
+     "tahun": "2035",
+     "jenis": "proyeksi",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Targetnya 31 persen porsi terbarukan dalam kapasitas pada 2025 dan 40 persen pada 2035.",
+      "en": "Targets are a 31 percent renewable capacity share by 2025 and 40 percent by 2035.",
+      "zh": "目标是2025年可再生装机占31%，2035年占40%。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Tanpa program baru, porsi terbarukan hanya sekitar 32 persen pada 2035.",
+      "en": "Without new programmes the renewable share reaches only about 32 percent in 2035.",
+      "zh": "若无新项目，2035年可再生占比仅约32%。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Surya merupakan potensi teknis terbesar yang dikaji, didominasi pemasangan di atas tanah.",
+      "en": "Solar is the largest potential assessed, dominated by ground-mounted systems.",
+      "zh": "光伏是评估中最大的潜力，以地面电站为主。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "asean-escap2023",
+   "judul": "Closing the Gap: Accelerating the Sustainable Development Goal 7 Agenda in Asia and the Pacific",
+   "penerbit": "United Nations Economic and Social Commission for Asia and the Pacific (ESCAP)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2023-10",
+   "url_pdf": "https://digitallibrary.un.org/record/4022835/files/ST_ESCAP_3097-EN.pdf",
+   "url_hal": "https://digitallibrary.un.org/record/4022835/files/ST_ESCAP_3097-EN.pdf",
+   "bahasa": "en",
+   "halaman": 100,
+   "wilayah": "dunia",
+   "topik": [
+    "akses-listrik",
+    "efisiensi",
+    "data-statistik",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Kemajuan Asia dan Pasifik menuju tujuan energi berkelanjutan: akses listrik, memasak bersih, efisiensi, dan porsi terbarukan, beserta kebutuhan investasi.",
+    "en": "Tracks Asia-Pacific progress on the sustainable energy goal: electricity access, clean cooking, efficiency and renewables, with investment needs.",
+    "zh": "追踪亚太在可持续能源目标上的进展：通电、清洁炊事、能效与可再生能源及投资需求。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "53",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk Asia Pasifik tanpa listrik",
+      "en": "Asia-Pacific people without electricity access",
+      "zh": "亚太无电人口"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "1,2",
+     "satuan": "miliar orang",
+     "label": {
+      "id": "Penduduk yang masih bergantung pada biomassa tradisional untuk memasak, hampir",
+      "en": "People still reliant on traditional biomass for cooking, nearly",
+      "zh": "仍依赖传统生物质炊事的人口（近）"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "42,2",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi batu bara dalam pasokan energi Asia Pasifik, 2020",
+      "en": "Coal share of Asia-Pacific energy supply, 2020",
+      "zh": "2020年亚太煤炭占能源供应比重"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "50",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Asia Pasifik dalam emisi gas rumah kaca dunia, lebih dari",
+      "en": "Asia-Pacific share of global greenhouse gas emissions, more than",
+      "zh": "亚太占全球温室气体排放比重（超过）"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Akses memasak bersih adalah hambatan terbesar pencapaian tujuan energi di kawasan.",
+      "en": "Clean cooking access is the greatest obstacle to the energy goal in the region.",
+      "zh": "清洁炊事普及是本区域实现能源目标的最大障碍。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Hanya Tiongkok, Indonesia, dan Jepang yang laju perbaikan intensitas energinya melampaui target global.",
+      "en": "Only China, Indonesia and Japan improve energy intensity faster than the global target.",
+      "zh": "仅中国、印尼和日本的能源强度改善速度超过全球目标。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Investasi energi bersih terkonsentrasi di sedikit negara.",
+      "en": "Clean energy investment is concentrated in relatively few countries.",
+      "zh": "清洁能源投资集中于少数国家。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "asean-th-ember",
+   "judul": "Solar and batteries: key to powering Thailand EV and data centre growth",
+   "penerbit": "Ember",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-09",
+   "url_pdf": "https://ember-energy.org/app/uploads/2025/09/Report-Thailands-cost-optimal-pathway-to-a-sustainable-economy-PDF.pdf",
+   "url_hal": "https://ember-energy.org/app/uploads/2025/09/Report-Thailands-cost-optimal-pathway-to-a-sustainable-economy-PDF.pdf",
+   "bahasa": "en",
+   "halaman": 38,
+   "wilayah": "asean",
+   "topik": [
+    "surya",
+    "penyimpanan",
+    "jaringan",
+    "kendaraan-listrik"
+   ],
+   "ringkas": {
+    "id": "Jalur biaya termurah sistem listrik Thailand sampai 2037 dengan surya dan baterai lebih banyak untuk memenuhi permintaan kendaraan listrik dan pusat data.",
+    "en": "A cost-optimal Thai power pathway to 2037 with more solar and batteries to meet EV and data centre demand.",
+    "zh": "以更多光伏和电池满足电动车与数据中心需求的泰国至2037年成本最优路径。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "10",
+     "satuan": "TWh",
+     "label": {
+      "id": "Tambahan permintaan listrik Thailand dari pusat data pada 2037 (proyeksi)",
+      "en": "Extra Thai demand from data centres by 2037 (projection)",
+      "zh": "2037年泰国数据中心新增用电（预测）"
+     },
+     "tahun": "2037",
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "32",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan surya di atas rencana pemerintah yang dinilai optimal (proyeksi)",
+      "en": "Extra solar above the government plan in the optimal pathway (projection)",
+      "zh": "最优路径中超出政府规划的新增光伏（预测）"
+     },
+     "tahun": "2037",
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "1,8",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Penghematan biaya pembangkitan bila target surya dinaikkan 89% dan baterai 60% (proyeksi)",
+      "en": "Generation cost saving from raising solar 89% and batteries 60% (projection)",
+      "zh": "光伏目标提高89%、电池提高60%可节省的发电成本（预测）"
+     },
+     "tahun": "2037",
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "51",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi pembangkitan terbarukan Thailand 2037 dalam draf rencana",
+      "en": "Draft plan renewable generation share for 2037",
+      "zh": "规划草案中2037年可再生发电占比"
+     },
+     "tahun": "2037",
+     "jenis": "proyeksi",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Jalur optimal tidak menambah sekitar 2 GW gas baru, tetapi membangun surya dan baterai.",
+      "en": "The optimal pathway drops about 2 GW of new gas in favour of solar and batteries.",
+      "zh": "最优路径不新增约2GW燃气，改建光伏与电池。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Penghematan bahan bakar mendekati 16 miliar dolar selama 2026 sampai 2037.",
+      "en": "Fuel savings approach 16 billion dollars over 2026 to 2037.",
+      "zh": "2026至2037年燃料节省近160亿美元。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Jalur optimal tetap menjaga cadangan 15 persen dengan tambahan baterai sampai 6 GW atau 15 GWh pada 2037.",
+      "en": "A 15 percent reserve margin is kept with up to 6 GW or 15 GWh of extra batteries by 2037.",
+      "zh": "到2037年最多增配6GW或15GWh电池即可维持15%备用率。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "asean-th-undp",
+   "judul": "Just Energy Transition in Thailand: Scoping Assessment",
+   "penerbit": "United Nations Development Programme (UNDP)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025",
+   "url_pdf": "https://www.undp.org/sites/g/files/zskgke326/files/2025-08/250703_thailand-report-web.pdf",
+   "url_hal": "https://www.undp.org/sites/g/files/zskgke326/files/2025-08/250703_thailand-report-web.pdf",
+   "bahasa": "en",
+   "halaman": 40,
+   "wilayah": "asean",
+   "topik": [
+    "transisi-berkeadilan",
+    "kebijakan",
+    "surya",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Pemetaan transisi energi berkeadilan Thailand: rencana energi nasional, tata kelola, dan hambatan pembangkit terdistribusi bagi warga berpenghasilan rendah.",
+    "en": "Maps Thailand just energy transition: national plans, governance and barriers to distributed energy for low-income households.",
+    "zh": "梳理泰国公正能源转型：国家规划、治理及低收入家庭参与分布式能源的障碍。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "2,9",
+     "satuan": "triliun baht",
+     "label": {
+      "id": "Kebutuhan investasi rencana energi nasional, lebih dari (proyeksi)",
+      "en": "Investment needed under the national energy plan, more than (projection)",
+      "zh": "国家能源规划所需投资（超过，预测）"
+     },
+     "tahun": "2037",
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "20",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi teknis energi terdistribusi Thailand, lebih dari",
+      "en": "Thai distributed energy technical potential, more than",
+      "zh": "泰国分布式能源技术潜力（超过）"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "10",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi surya atap yang belum dimanfaatkan di bangunan hunian dan komersial",
+      "en": "Untapped rooftop solar on homes and commercial buildings",
+      "zh": "住宅与商业建筑未开发屋顶光伏潜力"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "3",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pembangkitan dari sumber terdistribusi, kurang dari, 2024",
+      "en": "Share of generation from distributed sources, less than, 2024",
+      "zh": "2024年分布式电源发电占比（低于）"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 12
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Aturan jaringan dan pasar masih berpihak pada pembangkit terpusat dan membatasi ekspor listrik rumah tangga.",
+      "en": "Grid codes and market rules still favour central plants and restrict household export.",
+      "zh": "电网规则和市场制度仍偏向集中式电源，限制居民上网。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Rumah tangga berpenghasilan rendah sulit mendapat kredit surya, dan penyewa tidak punya hak kepemilikan untuk ikut.",
+      "en": "Low-income households lack solar credit and renters lack ownership rights to participate.",
+      "zh": "低收入家庭难获光伏贷款，租户缺乏参与所需产权。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Rencana tenaga Thailand menargetkan 51 persen listrik terbarukan pada 2037.",
+      "en": "The Thai power plan targets 51 percent renewable electricity by 2037.",
+      "zh": "泰国电力规划目标2037年可再生电力占51%。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "asean-apaec2125",
+   "judul": "ASEAN Plan of Action for Energy Cooperation (APAEC) Phase II: 2021-2025",
+   "penerbit": "ASEAN Centre for Energy",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2020",
+   "url_pdf": "https://asean.org/wp-content/uploads/2023/04/ASEAN-Plan-of-Action-for-Energy-Cooperation-APAEC-2016-2025-Phase-II-2021-2025.pdf",
+   "url_hal": "https://asean.org/wp-content/uploads/2023/04/ASEAN-Plan-of-Action-for-Energy-Cooperation-APAEC-2016-2025-Phase-II-2021-2025.pdf",
+   "bahasa": "en",
+   "halaman": 67,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Rencana aksi kerja sama energi ASEAN 2021 sampai 2025 dengan target bauran, kapasitas, dan intensitas energi. Rujukan dasar untuk menilai capaian kawasan.",
+    "en": "ASEAN energy cooperation action plan for 2021-2025 with mix, capacity and intensity targets; the baseline for judging regional progress.",
+    "zh": "东盟2021至2025年能源合作行动计划，含结构、装机和强度目标，是评估进展的基准。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "23",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi energi terbarukan dalam energi primer ASEAN 2025",
+      "en": "ASEAN 2025 renewable target in primary energy",
+      "zh": "东盟2025年可再生能源占一次能源目标"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "35",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi terbarukan dalam kapasitas listrik terpasang ASEAN 2025",
+      "en": "ASEAN 2025 renewable share of installed capacity target",
+      "zh": "东盟2025年可再生装机占比目标"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "32",
+     "satuan": "%",
+     "label": {
+      "id": "Target penurunan intensitas energi 2025 dibanding 2005",
+      "en": "Energy intensity reduction target for 2025 against 2005",
+      "zh": "2025年能源强度相对2005年下降目标"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 10
+    },
+    {
+     "nilai": "13,9",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi terbarukan dalam pasokan energi primer ASEAN, 2018",
+      "en": "Renewable share of ASEAN primary energy supply, 2018",
+      "zh": "2018年东盟一次能源可再生占比"
+     },
+     "tahun": "2018",
+     "jenis": "data",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Jaringan listrik ASEAN diperluas lewat perdagangan multilateral untuk menampung porsi terbarukan lebih besar.",
+      "en": "The ASEAN Power Grid expands multilateral trading to host more renewables.",
+      "zh": "东盟电网通过扩大多边电力贸易容纳更多可再生能源。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Batu bara bersih dan penangkapan karbon juga dimasukkan sebagai bagian transisi.",
+      "en": "Clean coal technology and carbon capture are also part of the transition.",
+      "zh": "清洁煤技术和碳捕集也被纳入转型。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Bila tanpa tambahan kebijakan, porsi terbarukan 2025 diperkirakan hanya sekitar 14 persen dalam proyeksi AEO6.",
+      "en": "The AEO6 baseline projects only about a 14 percent renewable share by 2025.",
+      "zh": "AEO6基准预测2025年可再生占比仅约14%。"
+     },
+     "hlm": 19
+    }
+   ]
+  },
+  {
+   "id": "asean-apaec2630",
+   "judul": "ASEAN Plan of Action for Energy Cooperation (APAEC) 2026-2030",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2025-10",
+   "url_pdf": "https://storage.googleapis.com/aceweb-bucket-261225/files/publication/1766846415_ASEAN-Plan-of-Action-for-Energy-Cooperation-APAEC-2026-2030.pdf",
+   "url_hal": "https://aseanenergy.org/publications/asean-plan-of-action-for-energy-cooperation-apaec-2026-2030/",
+   "bahasa": "en",
+   "halaman": 56,
+   "wilayah": "asean",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "efisiensi",
+    "bioenergi",
+    "nuklir"
+   ],
+   "ringkas": {
+    "id": "Rencana aksi resmi kerja sama energi ASEAN 2026 sampai 2030 dengan tujuh bidang program dan target bersama untuk energi terbarukan dan intensitas energi. Ini acuan utama untuk menilai komitmen kawasan, termasuk Indonesia, sampai 2030.",
+    "en": "ASEAN official energy cooperation plan for 2026 to 2030, with seven programme areas and shared targets on renewables and energy intensity. It is the main yardstick for regional commitments, including Indonesia, up to 2030.",
+    "zh": "东盟2026至2030年能源合作官方行动计划，包含七个领域以及可再生能源和能源强度的共同目标，是衡量包括印尼在内的区域承诺的主要依据。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "30",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi energi terbarukan dalam pasokan energi primer ASEAN pada 2030",
+      "en": "Target share of renewables in ASEAN primary energy supply by 2030",
+      "zh": "2030年东盟一次能源中可再生能源占比目标"
+     },
+     "tahun": "2030",
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "45",
+     "satuan": "%",
+     "label": {
+      "id": "Target porsi energi terbarukan dalam kapasitas pembangkit terpasang ASEAN pada 2030",
+      "en": "Target share of renewables in ASEAN installed power capacity by 2030",
+      "zh": "2030年东盟发电装机中可再生能源占比目标"
+     },
+     "tahun": "2030",
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Target penurunan intensitas energi ASEAN pada 2030 dibanding 2005",
+      "en": "Target cut in ASEAN energy intensity by 2030 versus 2005",
+      "zh": "2030年东盟能源强度较2005年下降目标"
+     },
+     "tahun": "2030",
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "15",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam kapasitas terpasang ASEAN yang tercapai pada 2015",
+      "en": "Renewable share of ASEAN installed capacity reached in 2015",
+      "zh": "2015年东盟装机中可再生能源占比"
+     },
+     "tahun": "2015",
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pasar sertifikat energi terbarukan lintas negara masuk sebagai salah satu strategi.",
+      "en": "A cross-border renewable energy certificate market is one of the strategies.",
+      "zh": "跨境可再生能源证书市场被列为策略之一。"
+     },
+     "hlm": 42
+    },
+    {
+     "teks": {
+      "id": "Penyimpanan energi, fleksibilitas jaringan, dan interkoneksi dipandang perlu untuk menampung surya dan angin.",
+      "en": "Storage, grid flexibility and interconnection are seen as necessary to absorb solar and wind.",
+      "zh": "储能、电网灵活性和互联被视为消纳风光的必要条件。"
+     },
+     "hlm": 41
+    },
+    {
+     "teks": {
+      "id": "Efisiensi energi diperlakukan sebagai bahan bakar pertama karena paling murah dan cepat dijalankan.",
+      "en": "Energy efficiency is treated as the first fuel because it is the cheapest and quickest option.",
+      "zh": "能效因成本低、见效快而被视为第一能源。"
+     },
+     "hlm": 35
+    }
+   ]
+  },
+  {
+   "id": "asean-desentral",
+   "judul": "Making Decentralised Energy Projects Investable in ASEAN (Policy Brief No. 12)",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-12",
+   "url_pdf": "https://aseanenergy.org/publications/making-decentralised-energy-projects-investable-in-asean/download",
+   "url_hal": "https://aseanenergy.org/publications/making-decentralised-energy-projects-investable-in-asean",
+   "bahasa": "en",
+   "halaman": 7,
+   "wilayah": "asean",
+   "topik": [
+    "pembiayaan",
+    "surya",
+    "akses-listrik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Catatan kebijakan tentang cara membuat proyek energi terdesentralisasi layak didanai lewat penggabungan proyek, penjaminan, dan modal campuran. Contohnya mencakup mini-grid di Indonesia timur dan program surya desa.",
+    "en": "A policy brief on making decentralised energy projects bankable through aggregation, guarantees and blended finance. Examples include mini-grids in eastern Indonesia and the village solar programme.",
+    "zh": "这份政策简报探讨如何通过项目打包、担保和混合融资使分布式能源项目具备可融资性，案例包括印尼东部微电网和乡村光伏计划。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "405",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Kebutuhan investasi energi tahunan ASEAN sampai 2060 pada skenario transisi terkoordinasi (proyeksi, kira-kira)",
+      "en": "Annual ASEAN energy investment needed to 2060 under the coordinated transition scenario (projection, approx.)",
+      "zh": "协调转型情景下东盟至2060年每年所需能源投资（预测，约）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 2
+    },
+    {
+     "nilai": "100",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi energi yang masuk ke ASEAN pada 2025 (sedikit di atas)",
+      "en": "Energy investment attracted by ASEAN in 2025 (just over)",
+      "zh": "2025年东盟吸引的能源投资（略高于）"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "2.047",
+     "satuan": "juta ton setara minyak",
+     "label": {
+      "id": "Permintaan energi ASEAN 2060 pada skenario dasar, naik dari sekitar 485 pada 2025 (proyeksi)",
+      "en": "ASEAN energy demand in 2060 under the baseline, up from about 485 in 2025 (projection)",
+      "zh": "基准情景下2060年东盟能源需求，2025年约485（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 2
+    },
+    {
+     "nilai": "37",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan surya atap ASEAN yang diperlukan sampai 2030 menurut peta jalan regional (proyeksi, kira-kira)",
+      "en": "Rooftop solar ASEAN must add by 2030 under the regional roadmap (projection, approx.)",
+      "zh": "按区域路线图东盟至2030年需新增的屋顶光伏（预测，约）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 4
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hambatan utamanya adalah proyek yang terpecah dalam kepemilikan, kontrak, dan aturan, bukan kurangnya instrumen pembiayaan.",
+      "en": "The main barrier is fragmentation of ownership, contracts and rules rather than a lack of financing instruments.",
+      "zh": "主要障碍是所有权、合同和法规的碎片化，而非缺少融资工具。"
+     },
+     "hlm": 1
+    },
+    {
+     "teks": {
+      "id": "Laporan mengusulkan tiga langkah: menggabungkan proyek kecil, memberi dukungan publik terarah, lalu menarik modal komersial.",
+      "en": "It proposes three steps: aggregate small projects, give targeted public support, then mobilise commercial capital.",
+      "zh": "建议分三步：打包小项目、提供定向公共支持、再撬动商业资本。"
+     },
+     "hlm": 1
+    },
+    {
+     "teks": {
+      "id": "Di Indonesia timur, pengalaman listrik diesel gratis melemahkan kesediaan sebagian desa membayar tarif.",
+      "en": "In eastern Indonesia, past free diesel service weakened tariff acceptance in some villages.",
+      "zh": "在印尼东部，过去的免费柴油供电削弱了一些村庄的缴费意愿。"
+     },
+     "hlm": 2
+    }
+   ]
+  },
+  {
+   "id": "asean-truk",
+   "judul": "The Importance of Mandatory Fuel Economy Standards for Heavy-Duty Trucks in ASEAN (Policy Brief No. 13)",
+   "penerbit": "ASEAN Centre for Energy (ACE)",
+   "jenis_lembaga": "lembaga-internasional",
+   "tanggal": "2026-12",
+   "url_pdf": "https://aseanenergy.org/publications/the-importance-of-mandatory-fuel-economy-standards-for-heavy-duty-trucks-in-asean-a-case-for-regulatory-action-across-all-11-member-states/download",
+   "url_hal": "https://aseanenergy.org/publications/the-importance-of-mandatory-fuel-economy-standards-for-heavy-duty-trucks-in-asean-a-case-for-regulatory-action-across-all-11-member-states",
+   "bahasa": "en",
+   "halaman": 8,
+   "wilayah": "asean",
+   "topik": [
+    "efisiensi",
+    "kendaraan-listrik",
+    "bioenergi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Catatan kebijakan ACE bersama IEA yang mengusulkan standar hemat bahan bakar wajib untuk truk berat di seluruh ASEAN. Indonesia adalah pemakai energi truk terbesar di kawasan.",
+    "en": "A policy brief by ACE with IEA proposing mandatory fuel economy standards for heavy trucks across ASEAN. Indonesia is the region largest user of truck energy.",
+    "zh": "东盟能源中心与国际能源署合作的政策简报，建议全东盟对重型卡车实行强制燃油经济性标准；印尼是区域内卡车能源最大消费国。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "70,5",
+     "satuan": "juta ton setara minyak",
+     "label": {
+      "id": "Permintaan energi truk ASEAN, 2025 (kira-kira)",
+      "en": "ASEAN road truck energy demand, 2025 (approx.)",
+      "zh": "2025年东盟公路卡车能源需求（约）"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "41",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi truk dalam permintaan energi transportasi ASEAN, 2025",
+      "en": "Trucks share of ASEAN transport energy demand, 2025",
+      "zh": "2025年卡车占东盟交通能源需求比例"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "55,3",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Indonesia dalam permintaan energi truk ASEAN, 2025",
+      "en": "Indonesia share of ASEAN truck energy demand, 2025",
+      "zh": "2025年印尼占东盟卡车能源需求比例"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "87",
+     "satuan": "juta ton setara minyak",
+     "label": {
+      "id": "Pemakaian diesel dan biodiesel truk ASEAN 2060 pada skenario transisi terkoordinasi (proyeksi, kira-kira)",
+      "en": "Truck diesel and biodiesel use in ASEAN in 2060 under the coordinated transition scenario (projection, approx.)",
+      "zh": "协调转型情景下2060年东盟卡车柴油和生物柴油用量（预测，约）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 3
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kerangka hemat bahan bakar ASEAN baru mencakup kendaraan ringan, belum truk berat.",
+      "en": "ASEAN fuel economy framework covers light vehicles only, not heavy trucks.",
+      "zh": "东盟燃油经济性框架仅涵盖轻型车，未包括重型卡车。"
+     },
+     "hlm": 1
+    },
+    {
+     "teks": {
+      "id": "Menurut target nasional yang ada, truk listrik belum punya porsi bahkan pada 2060.",
+      "en": "On current national targets, trucks have no electric share even in 2060.",
+      "zh": "按现有国家目标，即使到2060年卡车电动化占比仍为零。"
+     },
+     "hlm": 1
+    },
+    {
+     "teks": {
+      "id": "Elektrifikasi truk dinilai terlalu lambat untuk menggantikan perbaikan efisiensi armada diesel.",
+      "en": "Truck electrification is judged too slow to replace efficiency gains in the diesel fleet.",
+      "zh": "卡车电动化过慢，无法替代对柴油车队的能效改进。"
+     },
+     "hlm": 3
+    }
+   ]
+  }
+ ]
+}

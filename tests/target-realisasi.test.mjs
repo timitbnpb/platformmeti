@@ -8,7 +8,7 @@ const J = (f) => JSON.parse(readFileSync(new URL(`../public/${f}`, import.meta.u
 const o = J("data/target_realisasi.json");
 const S = (seri, nilai, tahun, extra = {}) => nilaiStatus({ seri: seri.map(([t, v]) => ({ t, v })), nilai, tahun, ...extra }, 2026.85);
 
-test("laju historis: kemiringan kuadrat terkecil", () => {
+test("laju historis: selisih ujung dibagi jumlah tahun (E-36)", () => {
   assert.equal(lajuHistoris([{ t: 2020, v: 1 }, { t: 2021, v: 3 }, { t: 2022, v: 5 }]), 2);
   assert.equal(lajuHistoris([{ t: 2020, v: 1 }]), null);
 });

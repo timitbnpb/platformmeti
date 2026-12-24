@@ -1,0 +1,504 @@
+{
+ "baris": [
+  {
+   "id": "lp-lr-captive-industri",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Pembangkit milik industri Indonesia, 2013 sampai 2024",
+    "en": "Indonesia's captive power capacity, 2013-2024",
+    "zh": "2013至2024年印尼自备电厂装机"
+   },
+   "tanya": {
+    "id": "Seberapa cepat pembangkit milik industri sendiri bertambah dari 2013 sampai 2024?",
+    "en": "How fast did industry-owned power plants grow from 2013 to 2024?",
+    "zh": "2013至2024年工业自备电厂增长有多快？"
+   },
+   "inti": {
+    "id": "kapasitas pada 2024 untuk dipakai industri sendiri",
+    "en": "capacity in 2024, supplying industry itself",
+    "zh": "2024年装机，供工业自用"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Advancing Clean Metals, RMI, terbit 2025, Exhibit 6. Jenis angka: data kapasitas 2013-2024 yang disusun RMI dari Global Energy Monitor (2025), RUKN (2025), dan diskusi kelompok. Mencakup semua sumber energi dan semua sektor industri; nikel penyumbang terbesar, 13,94 GW pada 2024 (13,57 GW batu bara). Definisinya beda dari kapasitas pembangkit nasional ESDM, jadi tidak disandingkan. Dari 22,9 GW pada 2024, lebih dari 81% (sekitar 18,6 GW) berbahan bakar batu bara.",
+    "en": "Source: Advancing Clean Metals, RMI, published 2025, Exhibit 6. Capacity data for 2013-2024 compiled by RMI from Global Energy Monitor (2025), RUKN (2025) and focus group discussions. Covers all fuels and industrial sectors; nickel is the largest user, 13.94 GW in 2024 (13.57 GW coal). The definition differs from the ministry's national capacity, so they are not compared. Of the 22.9 GW in 2024, over 81% (about 18.6 GW) is coal-fired.",
+    "zh": "来源：RMI《Advancing Clean Metals》，2025年出版，图6。数据类型：RMI根据全球能源监测（2025）、RUKN（2025）及座谈整理的2013至2024年装机数据。涵盖各类能源与工业部门；镍业占比最大，2024年13.94吉瓦（其中煤电13.57吉瓦）。定义与能矿部全国装机不同，故不并列比较。2024年的22.9吉瓦中，逾81%（约18.6吉瓦）为煤电。"
+   },
+   "laporan": "riset-dunia-rmi-clean-metals",
+   "hlm": 15,
+   "tautan": [
+    "/transisi-pltu"
+   ]
+  },
+  {
+   "id": "lp-lr-pltu-lewat-target",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "PLTU yang masih jalan setelah tahun target berhenti",
+    "en": "Coal capacity still running after phaseout target years",
+    "zh": "超过退煤目标年份仍在运行的煤电"
+   },
+   "tanya": {
+    "id": "Berapa kapasitas PLTU di lima negara ASEAN yang masih akan beroperasi setelah tahun target penghentian batu bara?",
+    "en": "How much coal capacity in five ASEAN countries would still operate after their coal phaseout target years?",
+    "zh": "五个东盟国家有多少煤电在退煤目标年份后仍将运行？"
+   },
+   "inti": {
+    "id": "di Indonesia, lewat target 2050",
+    "en": "in Indonesia, beyond the 2050 target",
+    "zh": "印尼超过2050年目标的装机"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: The Power Sector Transition in Southeast Asia, RMI, terbit 2025, Exhibit 4. Jenis angka: perkiraan RMI dari data Global Energy Monitor, dengan anggapan PLTU beroperasi 37 tahun kecuali ada jadwal pensiun yang sudah diumumkan. Tahun target: Indonesia 2050, Malaysia 2044, Thailand 2050, Vietnam 2050; Filipina tanpa target sehingga dipakai 2050. Bila target Indonesia 2040 (bersyarat dukungan JETP), angkanya 48 GW.",
+    "en": "Source: The Power Sector Transition in Southeast Asia, RMI, published 2025, Exhibit 4. RMI estimate from Global Energy Monitor data, assuming a 37-year plant life unless a retirement date is announced. Target years: Indonesia 2050, Malaysia 2044, Thailand 2050, Vietnam 2050; the Philippines has none, so 2050 is used. Under Indonesia's conditional 2040 target (with JETP support) the figure is 48 GW.",
+    "zh": "来源：RMI《东南亚电力部门转型》，2025年出版，图4。数据类型：RMI基于全球能源监测数据的估算，假设煤电厂运行37年（已公布退役日期者除外）。目标年份：印尼2050、马来西亚2044、泰国2050、越南2050；菲律宾无目标，按2050计。若按印尼有条件的2040年目标（需JETP支持），为48吉瓦。"
+   },
+   "laporan": "riset-dunia-rmi-sea-power",
+   "hlm": 11,
+   "tautan": [
+    "/transisi-pltu"
+   ]
+  },
+  {
+   "id": "lp-lr-smi-pembiayaan",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Pembangkit terbarukan yang dibiayai PT SMI, laporan 2025",
+    "en": "Renewable plants financed by PT SMI, 2025 report",
+    "zh": "PT SMI融资的可再生能源电站（2025年报告）"
+   },
+   "tanya": {
+    "id": "Teknologi terbarukan apa yang sudah dibiayai PT SMI sampai laporan 2025, dan berapa kapasitasnya?",
+    "en": "Which renewable technologies had PT SMI financed by its 2025 report, and at what capacity?",
+    "zh": "截至2025年报告，PT SMI为哪些可再生能源技术提供融资，装机多少？"
+   },
+   "inti": {
+    "id": "tambahan kapasitas terbarukan, tahap konstruksi dan operasi",
+    "en": "added renewable capacity, construction and operating",
+    "zh": "新增可再生装机（在建与运行）"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "兆瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Sustainability Report 2025 PT Sarana Multi Infrastruktur, terbit 2026. Jenis angka: data perusahaan atas proyek yang dibiayai, gabungan tahap konstruksi dan operasi. Laporan menulis total 2.469,74 MW, sedangkan jumlah enam baris 2.464,74 MW; selisih 5 MW tidak dijelaskan. Tidak sama dengan kapasitas terpasang nasional karena sebagian belum beroperasi. Halaman 260 memecah total 2.469,74 MW menjadi 1.049,30 MW tahap operasi dan 1.420,44 MW tahap konstruksi.",
+    "en": "Source: PT Sarana Multi Infrastruktur Sustainability Report 2025, published 2026. Company data on financed projects, construction and operating phases combined. The report states a 2,469.74 MW total while the six rows add to 2,464.74 MW; the 5 MW gap is not explained. Not comparable with national installed capacity because part is not yet operating. Page 260 splits the 2,469.74 MW total into 1,049.30 MW operating and 1,420.44 MW under construction.",
+    "zh": "来源：PT Sarana Multi Infrastruktur《2025年可持续发展报告》，2026年出版。数据类型：公司融资项目数据，含在建与运行阶段。报告总计2469.74兆瓦，六行相加为2464.74兆瓦，5兆瓦差额未说明。部分尚未投运，故不可与全国装机比较。第260页将总计2469.74兆瓦分为运行阶段1049.30兆瓦和在建阶段1420.44兆瓦。"
+   },
+   "laporan": "kampus-perusahaan-id-ptsmi-sr25",
+   "hlm": 261,
+   "tautan": [
+    "/investasi",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "lp-lr-surya-layak-pulau",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Surya layak ekonomi dan kebutuhan listrik 2030 per pulau",
+    "en": "Economic solar and 2030 power demand by island",
+    "zh": "各岛经济可行光伏与2030年用电需求"
+   },
+   "tanya": {
+    "id": "Di pulau mana potensi PLTS besar yang layak secara ekonomi bertemu dengan kebutuhan listrik 2030?",
+    "en": "On which islands does economically viable solar potential match 2030 power demand?",
+    "zh": "哪些岛屿的经济可行光伏潜力能对应2030年用电需求？"
+   },
+   "inti": {
+    "id": "kebutuhan 2030 Jawa dan Bali, tanpa potensi surya layak",
+    "en": "Java-Bali 2030 demand, with no viable solar found",
+    "zh": "爪哇与巴厘2030年需求，但无经济可行潜力"
+   },
+   "satuan": {
+    "id": "TWh per tahun",
+    "en": "TWh per year",
+    "zh": "太瓦时/年"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: disertasi Jannis Langer, The technical and economic potential of renewables in Indonesia, TU Delft, terbit 2024, Tabel 21. Jenis angka: hasil model untuk PLTS skala besar di lahan terbuka; kebutuhan 2030 dikutip dari sumber lain di disertasi. Layak ekonomi berarti menguntungkan dari sudut publik (tanpa biaya utang dan pajak) pada tarif dan biaya yang dipakai penelitian, bukan jaminan bankable. PLTS atap dan apung tidak dihitung.",
+    "en": "Source: Jannis Langer, The technical and economic potential of renewables in Indonesia, TU Delft dissertation, 2024, Table 21. Model results for utility-scale PV on open land; 2030 demand is taken from a source cited there. Economic means attractive from a public perspective (excluding debt and tax costs) at the study's tariffs and costs, not proven bankability. Rooftop and floating PV are excluded.",
+    "zh": "来源：Jannis Langer 博士论文《印尼可再生能源技术与经济潜力》，代尔夫特理工大学，2024年，表21。数据类型：开阔地大型光伏模型结果；2030年需求引自论文所引资料。经济可行指从公共角度（不计债务与税费）按研究采用的电价与成本有利可图，并不代表可获融资。不含屋顶与漂浮光伏。"
+   },
+   "laporan": "riset-dunia-tudelft-langer",
+   "hlm": 123,
+   "tautan": [
+    "/surya",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "lp-lr-teknis-ekonomis",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Potensi teknis lawan ekonomis empat teknologi, studi 2024",
+    "en": "Technical versus economic potential, 2024 study",
+    "zh": "技术潜力与经济潜力对比（2024年研究）"
+   },
+   "tanya": {
+    "id": "Seberapa banyak potensi teknis surya, bayu, dan panas laut yang juga layak secara ekonomi menurut studi 2024?",
+    "en": "How much of the technical potential of solar, wind and ocean thermal is also economic, per a 2024 study?",
+    "zh": "2024年研究认为风光与温差能的技术潜力中有多少经济可行？"
+   },
+   "inti": {
+    "id": "surya lahan terbuka yang layak ekonomi",
+    "en": "economic ground-mounted solar",
+    "zh": "经济可行的地面光伏"
+   },
+   "satuan": {
+    "id": "TWh per tahun",
+    "en": "TWh per year",
+    "zh": "太瓦时/年"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: disertasi Jannis Langer, TU Delft, terbit 2024, Tabel 33. Jenis angka: hasil model; surya hanya lahan terbuka. Bayu darat memakai batas bawah (lahan terbuka saja); bila pertanian, hutan, dan konservasi ikut, teknisnya 2.000 TWh dan ekonomisnya 130 TWh. Ambang ekonomis memakai BPP PLN: minimum sejak 2017 (surya), 2021 (bayu darat), 2019 (bayu lepas pantai dan panas laut), jadi tidak seragam dan sudah lama.",
+    "en": "Source: Jannis Langer, TU Delft dissertation, 2024, Table 33. Model results; solar covers open land only. Onshore wind uses the lower bound (open land); including farmland, forest and conservation zones gives 2,000 TWh technical and 130 TWh economic. Economic thresholds use PLN's supply cost (BPP): the minimum since 2017 (solar), 2021 (onshore wind) and 2019 (offshore wind and OTEC), so they are uneven and dated.",
+    "zh": "来源：Jannis Langer 代尔夫特理工大学博士论文，2024年，表33。数据类型：模型结果；光伏仅计开阔地。陆上风电取下限（仅开阔地）；若计入农地、森林和保护区，技术潜力2000太瓦时、经济潜力130太瓦时。经济门槛采用PLN供电成本（BPP）：光伏取2017年以来最低值，陆上风电2021年，海上风电与温差能2019年，口径不一且较旧。"
+   },
+   "laporan": "riset-dunia-tudelft-langer",
+   "hlm": 195,
+   "tautan": [
+    "/teknologi"
+   ]
+  },
+  {
+   "id": "lp-lr-biaya-bangun-2050",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Biaya membangun 1 MW pembangkit, 2023 lawan 2050",
+    "en": "Cost to build 1 MW of power, 2023 versus 2050",
+    "zh": "每兆瓦建设成本：2023年与2050年"
+   },
+   "tanya": {
+    "id": "Seberapa jauh biaya membangun tiap teknologi pembangkit diperkirakan turun dari 2023 ke 2050?",
+    "en": "How far is the build cost of each power technology expected to fall from 2023 to 2050?",
+    "zh": "2023至2050年各类发电技术的建设成本预计下降多少？"
+   },
+   "inti": {
+    "id": "biaya surya per MW pada 2050",
+    "en": "solar cost per MW in 2050",
+    "zh": "2050年光伏每兆瓦成本"
+   },
+   "satuan": {
+    "id": "juta dolar AS per MW",
+    "en": "US$ million per MW",
+    "zh": "百万美元/兆瓦"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Understanding the Socioeconomic Implications of Indonesia's Net Zero Energy Transition, WRI Indonesia, kertas kerja September 2025, Tabel 3, mengutip Kementerian ESDM 2024. Jenis angka: anggapan biaya investasi dalam model (2023 dasar, 2050 proyeksi), bukan harga lelang atau biaya proyek nyata. Diesel dan hidrogen hijau tidak ditampilkan.",
+    "en": "Source: Understanding the Socioeconomic Implications of Indonesia's Net Zero Energy Transition, WRI Indonesia working paper, September 2025, Table 3, citing the energy ministry (2024). Investment cost assumptions in a model (2023 base, 2050 projection), not auction prices or actual project costs. Diesel and green hydrogen are omitted.",
+    "zh": "来源：WRI印尼《印尼净零能源转型的社会经济影响》工作论文，2025年9月，表3，引自能矿部（2024）。数据类型：模型中的投资成本假设（2023年基期，2050年预测），并非招标价或实际项目成本。未列柴油与绿氢。"
+   },
+   "laporan": "riset-dunia-wri-netzero-socio",
+   "hlm": 15,
+   "tautan": [
+    "/teknologi",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-lr-empat-rencana",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Empat rencana listrik 2023: target yang tidak seragam",
+    "en": "Four 2023 power plans with different ambitions",
+    "zh": "2023年四套电力规划目标不一"
+   },
+   "tanya": {
+    "id": "Seberapa beda porsi terbarukan, surya dan bayu, serta emisi di empat rencana listrik yang disusun pada 2023?",
+    "en": "How much do four power plans drafted in 2023 differ on renewables, solar and wind, and emissions?",
+    "zh": "2023年四套电力规划在可再生、风光与排放上差别多大？"
+   },
+   "inti": {
+    "id": "surya dan bayu 2050 di skenario JETP",
+    "en": "solar and wind in 2050 under JETP",
+    "zh": "JETP情景2050年风光装机"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: WRI Indonesia, kertas kerja September 2025, Tabel 2, mengutip JETP Secretariat (2023). Jenis angka: skenario rencana yang disusun 2023, sebelum RUKN dan RUPTL final; bukan rencana yang berlaku sekarang. Kolom surya dan bayu memakai energi terbarukan yang tidak tetap (VRE); JETP dan RUKN memakai kapasitas neto, PLN kapasitas terpasang. Hanya listrik yang tersambung jaringan. Permintaan listrik 2050 tiap rencana juga berbeda, dari 934 sampai 1.315 TWh.",
+    "en": "Source: WRI Indonesia working paper, September 2025, Table 2, citing the JETP Secretariat (2023). Planning scenarios drafted in 2023, before the final RUKN and RUPTL; not the plans in force now. The solar and wind column is variable renewable energy (VRE); JETP and RUKN report net capacity, PLN nameplate. On-grid power only. The plans also assume different 2050 demand, from 934 to 1,315 TWh.",
+    "zh": "来源：WRI印尼工作论文，2025年9月，表2，引自JETP秘书处（2023）。数据类型：2023年拟订的规划情景，早于最终版RUKN与RUPTL，并非现行规划。风光列为波动性可再生能源（VRE）；JETP与RUKN为净装机，PLN为铭牌装机。仅含并网电力。各方案2050年用电需求亦不同，为934至1315太瓦时。"
+   },
+   "laporan": "riset-dunia-wri-netzero-socio",
+   "hlm": 7,
+   "tautan": [
+    "/target",
+    "/kebijakan"
+   ]
+  },
+  {
+   "id": "lp-lr-beli-listrik-hijau",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "harvey",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Jalan perusahaan membeli listrik hijau, 2026",
+    "en": "How firms can buy green power, 2026",
+    "zh": "企业购买绿电的途径（2026年）"
+   },
+   "tanya": {
+    "id": "Apakah perusahaan swasta di Indonesia punya cara membeli listrik terbarukan seperti di negara tetangga?",
+    "en": "Can private firms in Indonesia buy renewable power the way firms in neighbouring countries can?",
+    "zh": "印尼企业能否像邻国那样直接购买可再生电力？"
+   },
+   "inti": {
+    "id": "dari tiga jalur di Indonesia belum tersedia",
+    "en": "of three routes are unavailable in Indonesia",
+    "zh": "印尼三条途径中不可用的数量"
+   },
+   "satuan": {
+    "id": "jalur",
+    "en": "routes",
+    "zh": "条"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy Report 2026, Bain & Company dan Standard Chartered, terbit 2026, halaman 48, bersumber Asia Clean Energy Coalition dan analisis Bain. Jenis angka: penilaian ketersediaan mekanisme, bukan volume transaksi. Indonesia: PPA langsung dan virtual tidak tersedia karena PLN satu-satunya penjual; hanya sertifikat. Sertifikat tanpa kontrak panjang biasanya kurang mendorong pembangkit baru. PPA virtual Malaysia ditandai tersedia, tetapi kuota programnya (CGPP) sudah habis sejak November 2023.",
+    "en": "Source: Southeast Asia's Green Economy Report 2026, Bain & Company and Standard Chartered, 2026, page 48, citing the Asia Clean Energy Coalition and Bain analysis. An assessment of which mechanisms exist, not traded volume. Indonesia has no direct or virtual PPA because PLN is the sole seller; only certificates. Unbundled certificates usually do less to add new capacity. Malaysia's virtual PPA is marked available, but its programme (CGPP) has been fully subscribed since November 2023.",
+    "zh": "来源：贝恩公司与渣打银行《2026年东南亚绿色经济报告》，2026年，第48页，引自亚洲清洁能源联盟及贝恩分析。数据类型：机制可得性评估，并非交易量。印尼因PLN是唯一售电方而无直接或虚拟购电协议，仅有绿证。单独出售的绿证对新增装机的推动通常较小。马来西亚虚拟购电协议标为可用，但其项目（CGPP）自2023年11月起额度已满。"
+   },
+   "laporan": "konsultan-bain-sea-2026",
+   "hlm": 48,
+   "tautan": [
+    "/pasar-listrik-hijau"
+   ]
+  },
+  {
+   "id": "lp-lr-proyek-mangkrak",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Modal pembangkit bersih yang macet atau batal, 2021-2025",
+    "en": "Clean power capex stalled or cancelled, 2021-2025",
+    "zh": "2021至2025年停滞或取消的清洁电力投资"
+   },
+   "tanya": {
+    "id": "Berapa bagian modal proyek pembangkit bersih yang macet atau batal di Indonesia dibanding negara lain selama 2021 sampai 2025?",
+    "en": "What share of clean power capex stalled or was cancelled in Indonesia versus other countries, 2021 to 2025?",
+    "zh": "2021至2025年印尼清洁电力投资停滞或取消的比例与他国相比如何？"
+   },
+   "inti": {
+    "id": "di Indonesia macet atau batal",
+    "en": "stalled or cancelled in Indonesia",
+    "zh": "印尼停滞或取消的比例"
+   },
+   "satuan": {
+    "id": "% nilai modal",
+    "en": "% of capex",
+    "zh": "占投资额%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy Report 2026, Bain & Company dan Standard Chartered, terbit 2026, halaman 18, bersumber GlobalData, Wood Mackenzie, dan analisis Bain. Jenis angka: perkiraan arah (ditandai demikian oleh laporan) atas nilai modal kumulatif 2021-2025, dibagi antara terlaksana dan macet atau batal. Bukan jumlah proyek atau MW.",
+    "en": "Source: Southeast Asia's Green Economy Report 2026, Bain & Company and Standard Chartered, 2026, page 18, citing GlobalData, Wood Mackenzie and Bain analysis. Directional estimates (as labelled by the report) of cumulative 2021-2025 capex, split between executed and stalled or cancelled. Not a count of projects or MW.",
+    "zh": "来源：贝恩公司与渣打银行《2026年东南亚绿色经济报告》，2026年，第18页，引自GlobalData、Wood Mackenzie及贝恩分析。数据类型：报告标明为方向性估算的2021至2025年累计投资额，分为已执行与停滞或取消。并非项目数或装机量。"
+   },
+   "laporan": "konsultan-bain-sea-2026",
+   "hlm": 18,
+   "tautan": [
+    "/investasi",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "lp-lr-investasi-jaringan",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Investasi jaringan dan penyimpanan, 2015 lawan 2024",
+    "en": "Grid and storage investment, 2015 versus 2024",
+    "zh": "电网与储能投资：2015年与2024年"
+   },
+   "tanya": {
+    "id": "Apakah investasi jaringan listrik Asia Tenggara ikut naik seperti di Eropa, Amerika, dan Tiongkok antara 2015 dan 2024?",
+    "en": "Did Southeast Asia's grid investment rise like Europe's, America's and China's between 2015 and 2024?",
+    "zh": "2015至2024年东南亚电网投资是否像欧美和中国一样增长？"
+   },
+   "inti": {
+    "id": "Asia Tenggara 2024, turun dari 2015",
+    "en": "Southeast Asia in 2024, down from 2015",
+    "zh": "东南亚2024年，低于2015年"
+   },
+   "satuan": {
+    "id": "miliar dolar AS",
+    "en": "US$ billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy Report 2026, Bain & Company dan Standard Chartered, terbit 2026, halaman 36, bersumber IEA. Jenis angka: data investasi tahunan jaringan dan penyimpanan. Laporan menyebut kebutuhan Asia Tenggara 29 miliar dolar AS per tahun pada 2035, sekitar 18 miliar di atas angka 2024. Angka khusus Indonesia tidak disajikan.",
+    "en": "Source: Southeast Asia's Green Economy Report 2026, Bain & Company and Standard Chartered, 2026, page 36, citing the IEA. Annual grid and storage investment data. The report puts Southeast Asia's need at US$29 billion a year by 2035, about US$18 billion above 2024. No Indonesia-only figure is given.",
+    "zh": "来源：贝恩公司与渣打银行《2026年东南亚绿色经济报告》，2026年，第36页，引自IEA。数据类型：电网与储能年度投资数据。报告称到2035年东南亚每年需290亿美元，比2024年约多180亿美元。未单列印尼数据。"
+   },
+   "laporan": "konsultan-bain-sea-2026",
+   "hlm": 36,
+   "tautan": [
+    "/investasi",
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-lr-ekspor-singapura",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Proyek surya Indonesia untuk ekspor ke Singapura, 2025",
+    "en": "Indonesian solar export projects to Singapore, 2025",
+    "zh": "印尼对新加坡光伏出口项目（2025年）"
+   },
+   "tanya": {
+    "id": "Siapa yang mengembangkan listrik surya untuk dikirim ke Singapura, seberapa besar, dan kapan beroperasi?",
+    "en": "Who is developing solar power for Singapore, how large, and when will it operate?",
+    "zh": "谁在开发供应新加坡的光伏电力，规模多大，何时投运？"
+   },
+   "inti": {
+    "id": "daya yang akan dikirim ke Singapura",
+    "en": "power to be sent to Singapore",
+    "zh": "计划输往新加坡的容量"
+   },
+   "satuan": {
+    "id": "GWac",
+    "en": "GWac",
+    "zh": "吉瓦（交流）"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Transition Factbook 2025, BloombergNEF, Oktober 2025, halaman 35. Jenis angka: daftar tujuh proyek PLTS dengan baterai di Kepulauan Riau berstatus persetujuan atau lisensi bersyarat; angka dalam kurung adalah target tahun operasi. Pengembang lengkap: Singa (TotalEnergies, RGE), PacificLight (dengan Medco Energy, Gallant Venture), Vanda RE (Gurin Energy, Gentari). Kapasitas adalah impor ke Singapura; BNEF memperkirakan PLTS terpasangnya sedikitnya 15 GW dengan baterai 30 sampai 40 GWh. Belum ada yang beroperasi saat laporan terbit.",
+    "en": "Source: Indonesia Transition Factbook 2025, BloombergNEF, October 2025, page 35. Seven solar-plus-battery projects in the Riau Islands holding conditional approvals or licences; years in brackets are target operation years. Full developer names: Singa (TotalEnergies, RGE), PacificLight (with Medco Energy, Gallant Venture), Vanda RE (Gurin Energy, Gentari). Capacity is the import into Singapore; BNEF expects at least 15 GW of installed solar with 30-40 GWh of batteries. None was operating at publication.",
+    "zh": "来源：彭博新能源财经《2025年印尼转型手册》，2025年10月，第35页。数据类型：廖内群岛七个光伏加储能项目清单，已获有条件批准或许可；括号内为目标投运年份。开发商全称：Singa（TotalEnergies、RGE）、PacificLight（联合Medco Energy、Gallant Venture）、Vanda RE（Gurin Energy、Gentari）。容量为输入新加坡的容量；彭博新能源财经预计光伏装机至少15吉瓦，配储30至40吉瓦时。报告发布时均未投运。"
+   },
+   "laporan": "konsultan-bnef-idn-factbook-2025",
+   "hlm": 35,
+   "tautan": [
+    "/pasar",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "lp-lr-eti-asean",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_riset.json"
+   ],
+   "judul": {
+    "id": "Kinerja dan kesiapan transisi energi ASEAN, 2026",
+    "en": "ASEAN energy system and transition readiness, 2026",
+    "zh": "2026年东盟能源系统表现与转型准备度"
+   },
+   "tanya": {
+    "id": "Di mana Indonesia tertinggal dari tetangga: kinerja sistem energinya atau kesiapannya untuk bertransisi?",
+    "en": "Where does Indonesia trail its neighbours: energy system performance or readiness to transition?",
+    "zh": "印尼落后邻国的是能源系统表现还是转型准备度？"
+   },
+   "inti": {
+    "id": "skor kesiapan Indonesia, jauh di bawah skor kinerjanya",
+    "en": "Indonesia's readiness score, far below its performance",
+    "zh": "印尼准备度得分，远低于表现得分"
+   },
+   "satuan": {
+    "id": "skor 0 sampai 100",
+    "en": "score 0 to 100",
+    "zh": "0至100分"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Energy Transition Index 2026, World Economic Forum, terbit 2026, Tabel 1. Jenis angka: skor indeks gabungan; skor total memberi bobot pada kinerja sistem dan kesiapan transisi. Sembilan negara ASEAN yang dinilai; Myanmar dan Timor-Leste tidak tercantum. Indonesia peringkat 54 dari 120 dengan skor total 57,8.",
+    "en": "Source: Energy Transition Index 2026, World Economic Forum, 2026, Table 1. Composite index scores; the total weights system performance and transition readiness. Nine ASEAN countries are scored; Myanmar and Timor-Leste are absent. Indonesia ranks 54th of 120 with a total of 57.8.",
+    "zh": "来源：世界经济论坛《2026年能源转型指数》，2026年，表1。数据类型：综合指数得分，总分由系统表现与转型准备度加权。九个东盟国家参评，缅甸与东帝汶未列。印尼在120国中排第54位，总分57.8。"
+   },
+   "laporan": "konsultan-wef-eti-2026",
+   "hlm": 16,
+   "tautan": [
+    "/target",
+    "/kebijakan"
+   ]
+  }
+ ]
+}

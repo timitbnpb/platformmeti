@@ -2,12 +2,12 @@
 // Fungsi murni, diuji di tests/neraca_pasokan.test.mjs. Faktor tanpa sumber berlabel Hipotesis.
 export const TAHUN = [2025, 2026, 2027, 2028, 2029, 2030, 2031, 2032, 2033, 2034];
 export const SUMBER = {
-  rantai: { judul: 'public/data/rantai_pasok.json (RUPTL 2025-2034 per tahun COD; pemasok DJEBTKE, TKDN Kemenperin)', url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf', tingkat_bukti: 'resmi' },
+  rantai: { judul: 'RUPTL 2025-2034 menurut tahun COD; pemasok dari daftar DJEBTKE dan TKDN Kemenperin', url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf', tingkat_bukti: 'resmi' },
   seg_sel: { judul: 'TaiyangNews: SEG Solar menjalankan pabrik sel 2 GW di Batang (13 Mei 2025)', url: 'https://taiyangnews.info/markets/seg-solar-2-gw-indonesia-solar-cell-manufacturing-facility', tingkat_bukti: 'media' },
   seg_wafer: { judul: 'pv magazine: SEG Solar mulai membangun pabrik ingot-wafer 3 GW di Batang, produksi dijadwalkan Q3 2026 (16 Des 2025)', url: 'https://www.pv-magazine.com/2025/12/16/seg-solar-starts-building-3-gw-solar-ingot-wafer-factory-in-indonesia/', tingkat_bukti: 'media' },
   tmai: { judul: 'Kontan: DSSA siap ekspansi pabrik modul TMAI (1 GW, bisa 2 GW) dan program PLTS 100 GWp (31 Agu 2026)', url: 'https://industri.kontan.co.id/news/dssa-siap-ekspansi-kapasitas-pabrik-modul-surya-tmai-bidik-peluang-dari-plts-100-gwp', tingkat_bukti: 'media' },
   yingfa: { judul: 'pv magazine: Yingfa Ruineng membangun pabrik sel 7,5 GW di Indonesia (3 Nov 2026)', url: 'https://pv-magazine.com/2026/11/03/yingfa-ruineng-establishes-7-5-gw-pv-manufacturing-plant-in-indonesia', tingkat_bukti: 'media' },
-  hli: { judul: 'ANTARA: pabrik baterai EV HLI tetap beroperasi (10 GWh/tahun)', url: 'https://www.antaranews.com/berita/4791589/hyundai-sebut-pabrik-baterai-ev-hli-tetap-beroperasi-meski-lg-mundur', tingkat_bukti: 'media' },
+  hli: { judul: 'Katadata: pabrik baterai HLI Green Power di Karawang (10 GWh per tahun)', url: 'https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev', tingkat_bukti: 'media' },
   catib: { judul: 'Mining.com: CATL dan IBC (CATIB) mulai operasi komersial bertahap 6,9 GWh di Karawang (21 Agu 2026)', url: 'https://www.mining.com/web/indonesia-forms-1-2-billion-battery-venture-with-chinas-catl/', tingkat_bukti: 'media' },
   plts100: { judul: 'Kontan: program PLTS 100 GWp diluncurkan 25 Agu 2026, tahap pertama 14 proyek sekitar 5,3 GWp; tenggat 2029', url: 'https://industri.kontan.co.id/news/dssa-siap-ekspansi-kapasitas-pabrik-modul-surya-tmai-bidik-peluang-dari-plts-100-gwp', tingkat_bukti: 'media' },
 };
@@ -92,7 +92,7 @@ export function bangun({ rantai, dagang, orgIds, tanggal }) {
       faktor: { nilai: k.faktor, ket: k.faktor_ket, tingkat_bukti: k.tingkat },
       kapasitas: { status: k.id === 'modul' ? 'terbaca' : kt?.status || 'tak-terbaca', catatan: k.id === 'modul' ? `nameplate ${modul.nameplate} MWp, dipakai hanya yang melayani pasar lokal/keduanya: ${modul.domestik} MWp (ekspor ${modul.ekspor} MWp dikeluarkan)` : kt?.catatan || (kt ? null : 'kapasitas pabrik lokal tidak terbaca di sumber; celah tidak dihitung'), rincian },
       skenario,
-      validasi_impor: imp ? { hs: k.hs, tahun: 2024, usd: imp.usd, sumber: 'UN Comtrade via public/data/dagang_komponen.json' } : null,
+      validasi_impor: imp ? { hs: k.hs, tahun: 2024, usd: imp.usd, sumber: 'UN Comtrade' } : null,
       peluang: peluang(k, skenario.ruptl_plts100),
     };
   });
@@ -105,7 +105,7 @@ export function bangun({ rantai, dagang, orgIds, tanggal }) {
       'Faktor konversi seluruhnya Hipotesis (tidak ada standar resmi); kabel tidak dikonversi karena faktor km/MW tidak bersumber.',
       'Kapasitas inverter, trafo, struktur, pak baterai, turbin hidro tidak terbaca di sumber publik: celah dan persen impor tersirat = null, bukan nol.',
       'Kapasitas diperlakukan tetap per tahun (tanpa utilisasi, ekspansi, atau penutupan); pabrik modul berorientasi ekspor dikeluarkan dari kapasitas domestik.',
-      'Kebutuhan RUPTL hanya pembangkit bernama; PLTS atap, kuota, dan diesel-to-RE tidak termasuk. pabrik_dunia.json belum ada.',
+      'Kebutuhan RUPTL hanya pembangkit bernama; PLTS atap, kuota, dan diesel-to-RE tidak termasuk.',
     ],
   };
 }

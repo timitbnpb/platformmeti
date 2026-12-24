@@ -238,10 +238,12 @@ function kelompokHtml(rows, turun) {
     return `<section class="kal-grup"><h3>${esc(namaBulan(ym))} ${esc(ym.slice(0, 4))}<span>${esc(angka(r.length))}</span></h3><ul class="kal-daftar">${r.map(barisHtml).join("")}</ul></section>`;
   }).join("");
 }
+/* Arsip mencampur acara dan terbitan regulasi: dua hitungan itu disebut terpisah. */
+const teksLalu = (lalu) => { const r = lalu.filter((b) => b.jenis === "regulasi").length; return r ? t("kal.lalu_reg", { n: angka(lalu.length - r), r: angka(r) }) : t("kal.lalu", { n: angka(lalu.length) }); };
 const sumberKal = () => sumberHtml(esc(t("kal.catatan", { tanggal: tanggal(D.dibangun_pada) })));
 function agendaHtml(rows) {
   const dep = rows.filter((b) => b.akhir >= KINI), lalu = rows.filter((b) => b.akhir < KINI);
-  const isi = (dep.length ? kelompokHtml(dep, false) : kosongHtml("kal.kosong")) + (lalu.length ? `<details class="kal-lalu"><summary>${ikon("jejak", 18)}<span>${esc(t("kal.lalu", { n: angka(lalu.length) }))}</span></summary>${kelompokHtml(lalu, true)}</details>` : "");
+  const isi = (dep.length ? kelompokHtml(dep, false) : kosongHtml("kal.kosong")) + (lalu.length ? `<details class="kal-lalu"><summary>${ikon("jejak", 18)}<span>${esc(teksLalu(lalu))}</span></summary>${kelompokHtml(lalu, true)}</details>` : "");
   return exHtml({ id: "ex-agenda", ikon: "daftar2", topik: t("kal.ex.agenda.ey"), judulHtml: dep.length ? hlHtml("kal.ex.agenda.j", angka(dep.length)) : esc(t("kal.ex.agenda.j0")), subHtml: esc(t("kal.ex.agenda.sub")),
     aksiHtml: aksiHtml({ csv: true }) + sumberKal(), isiHtml: `<div class="kal-agenda">${isi}</div>` });
 }

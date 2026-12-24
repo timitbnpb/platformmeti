@@ -105,7 +105,7 @@
   },
   {
    "id": "adb_tolo",
-   "judul": "The Tolo Wind Power Project represents a new frontier in Indonesia's quest to increase renewable energy generation (hanya judul dibaca)",
+   "judul": "The Tolo Wind Power Project represents a new frontier in Indonesia's quest to increase renewable energy generation (belum diverifikasi)",
    "penerbit": "Asian Development Bank",
    "url": "https://www.adb.org/node/516476",
    "tahun": null,
@@ -159,7 +159,7 @@
   },
   {
    "id": "pm_tl",
-   "judul": "Tanah Laut wind power project delayed amid permitting setbacks (isi berbayar; hanya judul dibaca)",
+   "judul": "Tanah Laut wind power project delayed amid permitting setbacks (isi berbayar; belum diverifikasi)",
    "penerbit": "Petromindo",
    "url": "https://www.petromindo.com/news/article/tanah-laut-wind-power-project-delayed-amid-permitting-setbacks",
    "tahun": null,
@@ -213,7 +213,7 @@
   },
   {
    "id": "jm_izin",
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tahun": 2021,
@@ -257,6 +257,15 @@
    "tanggal_periksa": "2026-11-08"
   },
   {
+   "id": "katadata-ppa130",
+   "judul": "PLN teken PPA 2 proyek PLTB 130 MW, perkuat pasokan energi bersih Sulawesi",
+   "penerbit": "Katadata",
+   "url": "https://katadata.co.id/berita/energi/6b1649e0331ab/pln-teken-ppa-2-proyek-pltb-130-mw-perkuat-pasokan-energi-bersih-sulawesi",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
    "id": "ruptl-faq",
    "judul": "FAQ RUPTL PLN 2025-2034 (tambahan 69,5 GW; PLTB 7,2 GW, PLTS 17,1 GW, PLTA 11,7 GW, PLTP 5,2 GW)",
    "penerbit": "Ditjen Ketenagalistrikan, Kementerian ESDM",
@@ -267,7 +276,7 @@
   },
   {
    "id": "target-5gw",
-   "judul": "Indonesia plans to enhance wind power capacity by 5 GW by 2030 (hanya cuplikan hasil pencarian; teks penuh belum dibaca)",
+   "judul": "Indonesia plans to enhance wind power capacity by 5 GW by 2030 (belum diverifikasi)",
    "penerbit": "Southeast Asia Infra",
    "url": "https://southeastasiainfra.com/plans-to-enhance-wind-power-capacity-by-5-gw-in-indonesia-by-2030/",
    "tahun": 2025,
@@ -276,7 +285,7 @@
   },
   {
    "id": "chambers-2026",
-   "judul": "Renewable Energy 2026, Indonesia (Permen ESDM 5/2025 pedoman PPA, Permen ESDM 10/2025 peta jalan transisi; kapasitas bayu sekitar 151,5 MW; hanya cuplikan)",
+   "judul": "Renewable Energy 2026, Indonesia (Permen ESDM 5/2025 pedoman PPA, Permen ESDM 10/2025 peta jalan transisi; kapasitas bayu sekitar 151,5 MW; belum diverifikasi)",
    "penerbit": "Chambers and Partners",
    "url": "https://practiceguides.chambers.com/practice-guides/renewable-energy-2026/indonesia/trends-and-developments/O27376",
    "tahun": 2026,
@@ -285,7 +294,7 @@
   },
   {
    "id": "etp-izin",
-   "judul": "Permitting and Regulation Assessment for Onshore Wind v3.0 (kajian perizinan bayu darat; hanya judul dan cuplikan dibaca)",
+   "judul": "Permitting and Regulation Assessment for Onshore Wind v3.0 (kajian perizinan bayu darat; belum diverifikasi)",
    "penerbit": "Energy Transition Partnership",
    "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2024/06/Permitting-and-Regulation-Assessment-for-Onshore-Wind-v3.0-Final.pdf",
    "tahun": 2024,
@@ -303,7 +312,7 @@
   },
   {
    "id": "windtech-gamesa",
-   "judul": "Gamesa to supply the turbines for Indonesia's first wind farm (30 turbin G114-2.5 MW untuk Sidrap; cuplikan)",
+   "judul": "Gamesa to supply the turbines for Indonesia's first wind farm (30 turbin G114-2.5 MW untuk Sidrap; belum diverifikasi)",
    "penerbit": "Windtech International",
    "url": "https://www.windtech-international.com/projects-and-contracts/gamesa-to-supply-the-turbines-for-indonesias-first-wind-farm",
    "tahun": 2017,
@@ -312,7 +321,7 @@
   },
   {
    "id": "petromindo-sg",
-   "judul": "Siemens Gamesa to supply turbines for Jeneponto, Sidrap wind power plants (cuplikan; isi berbayar tidak dibaca)",
+   "judul": "Siemens Gamesa to supply turbines for Jeneponto, Sidrap wind power plants (artikel berbayar; belum diverifikasi)",
    "penerbit": "Petromindo",
    "url": "https://www.petromindo.com/news/article/siemens-gamesa-to-supply-turbines-for-jeneponto-sidrap-wind-power-plants",
    "tahun": 2017,
@@ -321,7 +330,7 @@
   },
   {
    "id": "siemens-tolo",
-   "judul": "Siemens built grid connection for Indonesia wind farms (Tolo: 20 turbin SWT-3.6-130, sambungan 150 kV, dua trafo 45 MVA; cuplikan)",
+   "judul": "Siemens built grid connection for Indonesia wind farms (Tolo: 20 turbin SWT-3.6-130, sambungan 150 kV, dua trafo 45 MVA; belum diverifikasi)",
    "penerbit": "Siemens",
    "url": "https://news.siemens.com/et-ee/siemens-built-grid-connection-for-indonesia-wind-farms/",
    "tahun": 2018,
@@ -339,7 +348,7 @@
   },
   {
    "id": "tkdn-esdm11",
-   "judul": "Aturan TKDN infrastruktur ketenagalistrikan: Permen ESDM 11/2024 dan Permenperin 34/2024 (PLTB hanya disebut dalam daftar EBT; tanpa ambang angka per komponen)",
+   "judul": "Aturan TKDN infrastruktur ketenagalistrikan: Permen ESDM 11/2024 dan Permenperin 34/2024 (PLTB hanya disebut dalam daftar energi terbarukan; tanpa ambang angka per komponen)",
    "penerbit": "Industry.co.id",
    "url": "https://www.industry.co.id/read/135224/sah-begini-penjelasan-permenperin-no-34-tahun-2024-dan-permen-esdm-no-11-tahun-2024-terkait-aturan-tkdn-dalam-pembangunan-infrastruktur-ketenagalistrikan-plts",
    "tahun": 2024,
@@ -357,7 +366,7 @@
   },
   {
    "id": "comtrade-angin",
-   "judul": "UN Comtrade, impor Indonesia HS 850231 (pembangkit listrik tenaga angin), lewat data dagang komponen",
+   "judul": "UN Comtrade, impor Indonesia HS 850231 (pembangkit listrik tenaga angin), lewat data perdagangan komponen",
    "penerbit": "United Nations Statistics Division (UN Comtrade)",
    "url": "/data/dagang_komponen.json",
    "tahun": 2026,
@@ -370,7 +379,6 @@
    "gem_wind_L100001062465",
    "gem_wind_L100001062466",
    "gem-wind-L100000916667",
-   "pj_0003",
    "gem-wind-L100000916662",
    "gem-wind-L100000916665",
    "gem_wind_L100000901313",
@@ -379,12 +387,12 @@
    "pj_0001",
    "gem-wind-L100000916679",
    "pj_0002",
+   "pj_0003",
    "gem_wind_L100000916669",
    "gem-wind-L100001048203",
    "gem-wind-L100000916661",
    "gem-wind-L100000916657",
    "pj_0006",
-   "pj_0005",
    "gem_wind_L100000901004",
    "gem_wind_L100000916656",
    "pj_0004",
@@ -418,7 +426,7 @@
    "rp_217a07cb",
    "rp_ff6e7417",
    "rp_c2e6816f",
-   "rp_6685eaff"
+   "rp_c2e6816f_2"
   ],
   "lelang_ids": [
    "lel_hijaunesia_2023",
@@ -435,10 +443,7 @@
    "permen-esdm-30-2006"
   ],
   "isu_ids": [
-   "oversupply-take-or-pay",
-   "proyek-henti-11",
-   "proyek-henti-15",
-   "proyek-henti-61"
+   "oversupply-take-or-pay"
   ],
   "kasus_sukses": [
    "sidrap",
@@ -514,8 +519,8 @@
     "sumber_id": "chambers-2026",
     "tingkat_bukti": "media",
     "ket": {
-     "id": "Panduan hukum yang menyebut sekitar 0,15 persen dari kapasitas nasional (cuplikan).",
-     "en": "Legal guide citing about 0.15 percent of national capacity (excerpt)."
+     "id": "Panduan hukum yang menyebut sekitar 0,15 persen dari kapasitas nasional (belum diverifikasi).",
+     "en": "Legal guide citing about 0.15 percent of national capacity (unverified)."
     }
    }
   ],
@@ -807,7 +812,6 @@
    {
     "k": "tolo",
     "proyek_id": "gem_wind_L100000901004",
-    "proyek_ganda_id": "pj_0005",
     "kasus": "tolo",
     "pemasok_org": "en_9013c0f215",
     "model": "SWT-3.6-130",
@@ -1025,7 +1029,7 @@
    {
     "k": "permen",
     "teks": {
-     "id": "Permen ESDM 11/2024 dan Permenperin 34/2024 mengatur penggunaan produk dalam negeri di infrastruktur ketenagalistrikan; PLTB hanya disebut dalam daftar EBT, tanpa ambang per komponen yang bisa dibaca.",
+     "id": "Permen ESDM 11/2024 dan Permenperin 34/2024 mengatur penggunaan produk dalam negeri di infrastruktur ketenagalistrikan; PLTB hanya disebut dalam daftar energi terbarukan, tanpa ambang per komponen yang bisa dibaca.",
      "en": "ESDM Reg. 11/2024 and Industry Reg. 34/2024 govern domestic products in power infrastructure; wind is only named in the renewables list, with no readable per-component threshold."
     },
     "sumber_id": "tkdn-esdm11",
@@ -1096,7 +1100,7 @@
    {
     "k": "ppa",
     "teks": {
-     "id": "Permen ESDM 5/2025 memuat pedoman perjanjian jual beli tenaga listrik dari pembangkit EBT.",
+     "id": "Permen ESDM 5/2025 memuat pedoman perjanjian jual beli tenaga listrik dari pembangkit energi terbarukan.",
      "en": "ESDM Reg. 5/2025 contains guidelines for power purchase agreements of renewable plants."
     },
     "sumber_id": "chambers-2026",
@@ -1225,7 +1229,6 @@
     "operator"
    ],
    "proyek_ids": [
-    "pj_0005",
     "gem_wind_L100000901004"
    ],
    "fakta": [
@@ -1307,6 +1310,14 @@
    "fakta": [
     {
      "teks": {
+      "id": "PLN meneken PPA dua PLTB di Sulawesi Selatan (Desember 2026): 70 MW dengan PT Nusantara Bayu Jeneponto (Vena Energy dan PLN Nusantara Renewables) dan 60 MW dengan PT Indonesia Bayu Jeneponto (Vena Energy dan PLN Indonesia Power Renewables). Kontrak 25 tahun skema BOOT; operasi komersial diperkirakan 2 sampai 3 tahun lagi.",
+      "en": "PLN signed PPAs for two wind farms in South Sulawesi (December 2026): 70 MW with PT Nusantara Bayu Jeneponto (Vena Energy and PLN Nusantara Renewables) and 60 MW with PT Indonesia Bayu Jeneponto (Vena Energy and PLN Indonesia Power Renewables). 25-year BOOT contracts; commercial operation expected in 2 to 3 years."
+     },
+     "sumber_id": "katadata-ppa130",
+     "tingkat_bukti": "media"
+    },
+    {
+     "teks": {
       "id": "RUPTL 2025-2034 menargetkan tambahan PLTB 7,2 GW dari total 69,5 GW; tabel rincian per provinsi hanya memuat proyek bernama dengan jumlah jauh lebih kecil.",
       "en": "RUPTL 2025-2034 targets 7.2 GW of added wind out of 69.5 GW in total; the per-province detail tables name far fewer projects."
      },
@@ -1383,16 +1394,15 @@
   }
  ],
  "celah": [
-  "Persentase TKDN minimum per komponen PLTB (bilah, menara, nacelle) tidak ditemukan di sumber yang boleh dibaca; data TKDN produk tidak memuat produk turbin angin.",
+  "Persentase TKDN minimum per komponen PLTB (bilah, menara, nacelle) belum ditemukan pada sumber terbuka; data TKDN produk tidak memuat produk turbin angin.",
   "Pelabuhan bongkar bilah Sidrap tidak disebut sumber; hanya jalur Tolo lewat Pelabuhan Soekarno-Hatta Makassar dan catatan modifikasi pelabuhan yang tidak dinamai.",
   "Kapasitas produksi tahunan pabrik menara Kenertec tidak disebut sumber.",
   "Pabrik bilah, nacelle, dan perakitan turbin di Indonesia tidak ditemukan.",
-  "Pemenang paket lelang PLTB Sulawesi Bagian Selatan 2025 (60 MW dan 70 MW) belum ditemukan; portal pengadaan PLN berCAPTCHA tidak dibaca.",
-  "Status terbaru PLTB Tanah Laut (terminasi atau financial close) belum terverifikasi; sumber yang dibaca berhenti di bayang-bayang terminasi Juli 2025.",
+  "PPA dua PLTB Sulawesi Bagian Selatan (70 MW dan 60 MW) diteken Desember 2026; tanggal operasi komersial pasti belum diumumkan.",
+  "Status terbaru PLTB Tanah Laut (terminasi atau financial close) belum terverifikasi; kabar terakhir ialah bayang-bayang terminasi Juli 2025.",
   "Capex PLTB Indonesia tidak ada di katalog biaya bangun METI; LCOE dihitung dari capex global IRENA 2024 dan Sidrap (USD 2 juta/MW, EST), asumsi biaya modal dan opex berlabel Hipotesis.",
   "Tidak ada regulasi khusus lepas pantai, proyek lepas pantai, atau tarif patokan lepas pantai yang tercatat; potensi lepas pantai berbeda jauh (94,2 GW versus 277 GW).",
   "Potensi angin per kabupaten/kota dari Global Wind Atlas adalah satu titik pusat wilayah (rata-rata jendela 5x5 piksel), bukan statistik zonal; bukan studi kelayakan.",
-  "Proyek terpadu memuat Tolo dua kali (pj_0005 Jeneponto, status tidak diketahui, dan Tolo GEM, beroperasi); modul tidak menjumlahkan keduanya.",
-  "Tarif PLTB Sidrap dan Tolo (sekitar 11 sen) berasal dari kajian ETP, bukan dokumen PPA; angka 5,5 sen Tanah Laut dari ringkasan pencarian atas pemberitaan (teks penuh Bisnis.com menjawab 403 sehingga panen berhenti)."
+  "Tarif PLTB Sidrap dan Tolo (sekitar 11 sen) berasal dari kajian ETP, bukan dokumen PPA; angka 5,5 sen Tanah Laut dari pemberitaan yang belum diverifikasi penuh."
  ]
 }

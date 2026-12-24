@@ -15,8 +15,8 @@ const PER = 15, JENIS = ["semua", "fitur", "data", "dokumen"], IK = { fitur: "bi
 const S = { butir: [], jenis: "semua", hal: 1, galat: null };
 // B51: perubahan antarpotret (/data/perubahan_data.json, scripts/pipa/beda_potret.mjs)
 const U = { d: null, id: "", hal: 1 }, PER_U = 10, PIL_U = { baru: "jm-pil-ok", berubah: "jm-pil-warn", hilang: "jm-pil-bad" };
-const judulU = (k) => { const f = "br2.kp." + k.berkas.replace(/\.json$/, ""); return ada(f) ? t(f) : k.judul?.id || k.berkas; };
-const kolomU = (a) => [...new Set(a.map((c) => (ada("br2.kl." + c) ? t("br2.kl." + c) : t("br2.kl.lain"))))].join(", ");
+const judulU = (k) => { const f = "br2.kp." + k.berkas.replace(/\.json$/, ""); return ada(f) ? t(f) : k.judul?.[bahasaData()] || k.judul?.id || k.berkas; };
+const kolomU = (a) => [...new Set(a.filter((c) => ada("br2.kl." + c)).map((c) => t("br2.kl." + c)))].join(", ") || "-";   // kolom tanpa label = teknis, tidak disebut
 const hariWib = (det) => new Date(det * 1000 + 7 * 3600e3).toISOString().slice(0, 10);
 const dalamSitus = (u) => (typeof u === "string" && /^\/[^/\\]/.test(u) ? u : "");
 
@@ -47,10 +47,12 @@ function ubahDaftar() {
   const el = akar.querySelector("#br2UbahDaftar"), k = U.d?.kumpulan.find((x) => x.id === U.id);
   if (!el || !k) return;
   const hal = Math.min(U.hal, Math.max(1, Math.ceil(k.contoh.length / PER_U))), total = k.baru + k.berubah + k.hilang;
+  U.buka ||= !!el.querySelector("details[open]");
   const barisHtml = () => k.contoh.slice((hal - 1) * PER_U, hal * PER_U).map((c) => `<tr><td data-label="${esc(t("br2.ubah.k.data"))}">${esc(c.nama)}</td><td data-label="${esc(t("br2.ubah.k.jenis"))}"><span class="jm-pil ${PIL_U[c.jenis] || ""}">${esc(t("br2.ubah." + c.jenis))}</span></td><td data-label="${esc(t("br2.ubah.k.kolom"))}">${c.kolom ? esc(kolomU(c.kolom)) : "-"}</td></tr>`).join("");
   el.innerHTML = `<p class="br2-catat">${["baru", "berubah", "hilang"].map((j) => `<span class="jm-pil ${PIL_U[j]}">${esc(t("br2.ubah." + j))} ${esc(angka(k[j]))}</span>`).join(" ")}</p>
+    <details${U.buka ? " open" : ""}><summary>${esc(t("br2.ubah.lihat"))}</summary>
     <div class="jm-gulir"><table class="jm-tabel"><thead><tr><th scope="col">${esc(t("br2.ubah.k.data"))}</th><th scope="col">${esc(t("br2.ubah.k.jenis"))}</th><th scope="col">${esc(t("br2.ubah.k.kolom"))}</th></tr></thead><tbody>${barisHtml()}</tbody></table></div>
-    ${total > k.contoh.length ? `<p class="br2-catat">${esc(t("br2.ubah.contoh", { n: angka(k.contoh.length), total: angka(total) }))}</p>` : ""}${paginasiHtml({ hal, total: k.contoh.length, per: PER_U, satuan: "br2.ubah.u" })}`;
+    ${total > k.contoh.length ? `<p class="br2-catat">${esc(t("br2.ubah.contoh", { n: angka(k.contoh.length), total: angka(total) }))}</p>` : ""}${paginasiHtml({ hal, total: k.contoh.length, per: PER_U, satuan: "br2.ubah.u" })}</details>`;
 }
 function ubah() {
   const el = akar.querySelector("#br2Ubah"), d = U.d; if (!el || !d?.kumpulan?.length) return;
@@ -65,7 +67,7 @@ function rangka() {
   const adm = ["admin", "super"].includes(saya?.peran);
   akar.innerHTML = exHtml({ id: "br2", ikon: "bintang", topik: t("br2.eyebrow"), judulHtml: esc(t("br2.j", { n: angka(S.butir.length) })), subHtml: esc(t("br2.sub")),
     aksiHtml: `<div class="br2-aksi"><button type="button" class="jm-tbl" data-tur-ulang>${ikon("kompas", 16)}<span>${esc(t("tur.ulang"))}</span></button>${adm ? `<a class="jm-tbl" href="/admin?tab=rilis">${ikon("ubah", 16)}<span>${esc(t("br2.kelola"))}</span></a>` : ""}</div>`,
-    isiHtml: `<div class="br2-bar"><div class="sy-seg br2-seg" role="group" aria-label="${esc(t("br2.saring"))}">${JENIS.map((j) => `<button type="button" data-jenis="${esc(j)}" aria-pressed="${esc(j === S.jenis)}">${esc(t("br2.j." + j))} <b>${esc(angka(n(j)))}</b></button>`).join("")}</div></div>
+    isiHtml: `<div class="br2-bar"><div class="sy-seg br2-seg" role="group" aria-label="${esc(t("br2.saring"))}">${JENIS.filter((j) => j === "semua" || j === S.jenis || n(j)).map((j) => `<button type="button" data-jenis="${esc(j)}" aria-pressed="${esc(j === S.jenis)}">${esc(t("br2.j." + j))} <b>${esc(angka(n(j)))}</b></button>`).join("")}</div></div>
       <div id="br2Daftar" aria-live="polite"></div><p class="br2-catat">${ikon("info", 16)}<span>${esc(t("br2.catat"))}</span></p>` }) + `<div id="br2Ubah"></div>`;
   daftar();
   ubah();

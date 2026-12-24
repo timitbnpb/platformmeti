@@ -96,7 +96,7 @@ function ubin() {
   $("ubin").innerHTML = ubinHtml([
     { ikon: "linimasa", nilai: num(d.jumlah), label: tt("ubin.peristiwa"), href: "#linimasa" },
     { ikon: "tahun", nilai: num(d.peristiwa.at(-1).tahun - d.peristiwa[0].tahun), satuan: tt("satuan.tahun"), label: tt("ubin.rentang", { a: d.peristiwa[0].tahun, b: d.peristiwa.at(-1).tahun }), href: "#linimasa" },
-    { ikon: "petir", nilai: num(total / 1000, 1), satuan: tt("satuan.gw"), label: tt("ubin.kap", { tahun: k.tahun[i] }), href: "#kapasitas" },
+    { ikon: "petir", nilai: num(total / 1000, 1), satuan: tt("satuan.gw"), label: tt("ubin.kap", { tahun: k.tahun[i] }) + " (IRENA)", href: "#kapasitas" },
   ]);
 }
 function gambar() {

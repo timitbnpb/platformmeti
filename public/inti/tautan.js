@@ -57,7 +57,7 @@ export const rinci = (j, kunci) => { const r = cari(j, kunci); return r && RUTE[
 const KODE_PROV = new Set(Object.values(PROV).map((k) => String(k)));
 const NAMA_PROV = new Map(Object.entries(PROV).map(([n, k]) => [String(k), n]));
 export const kodeProvinsi = (v) => { const s = String(v ?? "").trim(); return KODE_PROV.has(s) ? s : PROV[s.toLowerCase()] != null ? String(PROV[s.toLowerCase()]) : null; };
-export const namaProvinsiKode = (k) => NAMA_PROV.get(String(k))?.replace(/\b[a-z]/g, (c) => c.toUpperCase()) ?? String(k);
+export const namaProvinsiKode = (k) => NAMA_PROV.get(String(k))?.replace(/\b[a-z]/g, (c) => c.toUpperCase()).replace(/^Dki /, "DKI ").replace(/^Di /, "DI ") ?? String(k);
 
 /* ---------- penggambar ---------- */
 const ikonKecil = (j, r, kunci) => {
@@ -89,7 +89,7 @@ export function naikkan(akar = document) {
     const j = e.dataset.tautJ;
     if (j !== "provinsi" && j !== "teknologi" && !idx[j]) continue;
     const h = bangun(j, e.dataset.tautK, e.textContent || undefined);
-    if (h.startsWith("<a")) e.outerHTML = h; else if (!h.startsWith("<span")) e.removeAttribute("data-taut-j");
+    if (h.startsWith("<a")) e.outerHTML = h; else if (!h.startsWith("<span")) { e.removeAttribute("data-taut-j"); e.textContent ||= e.dataset.tautK; } /* tidak ada di indeks: namanya tetap tampil sebagai teks */
   }
 }
 export const tautProyek = (v, teks) => bangun("proyek", v, teks);

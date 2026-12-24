@@ -23,7 +23,7 @@
    "selesai": 8,
    "ringkas": "Laporan dua tahunan laju energi terbarukan dengan angka yang sudah direkonsiliasi.",
    "tujuan": "Pemerintah dan pasar memakai satu rujukan angka energi terbarukan yang terbit tepat tanggal.",
-   "kendala": "Kebutuhan RUPTL 4,26 GW per tahun, laju historis 0,59 GW. Bauran, PLTS atap, dan kapasitas pabrik modul punya beberapa angka berbeda.",
+   "kendala": "Kebutuhan RUPTL 4,26 GW per tahun, laju historis 0,66 GW. Bauran, PLTS atap, dan kapasitas pabrik modul punya beberapa angka berbeda.",
    "kunci": "Datanya sudah ada di platform METI. Jika terbit berkala dengan angka yang direkonsiliasi, METI menjadi rujukan yang dipakai pemerintah dan pasar.",
    "kerja": [
     "Terbit dua kali setahun pada tanggal tetap",
@@ -575,7 +575,7 @@
    "selesai": 8,
    "ringkas": "Satukan 24 posisi METI menjadi Buku Putih RUU EBET dan pelacak lelang terbuka.",
    "tujuan": "Pembuat kebijakan mendapat usulan pasal per pasal dengan data keterlambatan yang bisa dicek.",
-   "kendala": "Pengadaan EBT baru 51,4% dari target RUPTL sampai 2025. Revisi Perpres 112/2022 belum terbit. Pembahasan RUU EBET diperpanjang pada September 2026.",
+   "kendala": "Pengadaan energi terbarukan baru 51,4% dari target RUPTL sampai 2025. Revisi Perpres 112/2022 belum terbit. Pembahasan RUU EBET diperpanjang pada September 2026.",
    "kunci": "METI sudah punya 24 pernyataan posisi. Jika disatukan pasal per pasal dan disertai data keterlambatan, usulan lebih mudah dipakai pembuat kebijakan.",
    "kerja": [
     "Satukan posisi menjadi Buku Putih",
@@ -1844,7 +1844,7 @@
    "selesai": 8,
    "ringkas": "Skema sertifikasi bersama LSP yang sudah ada, target 300 tenaga bersertifikat.",
    "tujuan": "Lebih banyak teknisi dan pemasang punya sertifikat tanpa METI mendirikan lembaga baru.",
-   "kendala": "Jumlah teknisi PLTS bersertifikat nasional tidak ditemukan, padahal sudah ada 34 LSP terkait EBT.",
+   "kendala": "Jumlah teknisi PLTS bersertifikat nasional tidak ditemukan, padahal sudah ada 34 LSP terkait energi terbarukan.",
    "kunci": "Bekerja sama dengan LSP yang ada lebih cepat dan murah daripada METI mendirikan lembaga baru.",
    "kerja": [
     "MoU dengan LSP",
@@ -1929,7 +1929,7 @@
    "kpi": [
     {
      "indikator": "MoU dengan LSP",
-     "awal": "34 LSP terkait EBT ada, belum bermitra",
+     "awal": "34 LSP terkait energi terbarukan ada, belum bermitra",
      "target": "Minimal 1 MoU",
      "cara": "Dokumen MoU"
     },
@@ -2337,7 +2337,7 @@
   {
    "id": "A2",
    "bidang": "Nasional",
-   "nama": "Bauran EBT 19-23% pada 2030 dan 36-40% pada 2040",
+   "nama": "Bauran energi terbarukan 19-23% pada 2030 dan 36-40% pada 2040",
    "syarat": "Selaras PP 40/2025, menggantikan target 100% pada 2035."
   },
   {
@@ -2414,7 +2414,7 @@
   }
  ],
  "NASIONAL": {
-  "kap2026": 16.63,
+  "kap2026": 15.2,
   "tahun": [
    2026,
    2028,
@@ -2424,60 +2424,61 @@
    2036
   ],
   "historis": [
-   16.6,
+   15.2,
+   16.5,
    17.8,
-   19,
-   20.2,
-   21.4,
-   22.6
+   19.2,
+   20.5,
+   21.8
   ],
   "ruptl": [
-   16.6,
-   25.1,
-   33.7,
-   42.2,
-   50.7,
-   59.2
+   15.2,
+   23.7,
+   32.2,
+   40.8,
+   49.3,
+   57.8
   ],
   "ambisi": [
-   16.6,
+   15.2,
    19.6,
    28.1,
    44.1,
    68.1,
-   100.1
+   100
   ]
  },
  "MACET": [
   [
-   "0,59",
+   "0,66",
    "GW per tahun",
-   "Laju historis, RUPTL butuh 4,26 GW"
+   "RUPTL butuh 4,26 GW per tahun. Rata-rata 2015-2025 hanya 0,66 GW per tahun, jadi butuh 6,4 kali lebih cepat. Pada 2025 tambahannya 1,3 GW, masih butuh 3,3 kali. Sumber: Laporan Kinerja Ditjen EBTKE 2025.",
+   "6,4"
   ],
   [
    "15,75%",
    "bauran 2025",
-   "Target RUEN 23% meleset"
+   "Bauran energi terbarukan dalam energi primer pada 2025 adalah 15,75%, di bawah target RUEN 23% untuk tahun itu."
   ],
   [
    "26%",
    "RUPTL bernama",
-   "Dari 42.569 MW EBT"
+   "Porsi dari 42.569 MW energi terbarukan di RUPTL yang sudah punya nama proyek. Angka Buku Saku METI 2026, belum dicek ulang."
   ],
   [
    "37%",
    "target transmisi 2025",
-   "Realisasi tambahan jaringan"
+   "Realisasi tambahan jaringan transmisi terhadap target 2025. Angka Buku Saku METI 2026, belum dicek ulang."
   ],
   [
    "19,6 GW",
    "PLTU captive",
-   "Captive EBT baru 305 MW"
+   "Kapasitas PLTU captive, yaitu pembangkit batu bara untuk industri sendiri. Pembangkit captive baru dari energi terbarukan hanya 305 MW. Angka Buku Saku METI 2026, belum dicek ulang."
   ],
   [
    "15%",
    "dana JETP tersalur",
-   "Pensiun dini 0 dari 28 kandidat"
+   "Porsi dana JETP yang sudah tersalur. Pensiun dini PLTU baru 0 dari 28 kandidat. Angka Buku Saku METI 2026, belum dicek ulang."
   ]
  ],
  "KUTIPAN": {

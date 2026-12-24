@@ -6,11 +6,13 @@ import path from 'node:path';
 
 const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data', f), 'utf-8'));
-const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-11-08').slice(10);
+const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-12-25').slice(10);
 const URL_OK = (u) => (/^https:\/\//.test(u || '') ? u : null);
+// kalender mencatat RDPU 8 Sep 2026 tanpa tautan yang boleh dipakai; pemberitaan atas peristiwa yang sama (dibaca 25 Des 2026)
+const LIPUTAN_RDPU = { url: 'https://www.ruangenergi.com/meti-dorong-ruu-ebet-tak-sekadar-jadi-payung-hukum-tapi-mesin-percepatan-investasi-energi-bersih/', label: 'Ruangenergi' };
 const DAMPAK = {
   harga: 'tarif dan harga pembelian listrik', perizinan: 'perizinan dan waktu proyek', insentif: 'insentif fiskal dan nonfiskal', jaringan: 'jaringan dan interkoneksi',
-  karbon: 'nilai ekonomi karbon', perencanaan: 'perencanaan dan target', penyimpanan: 'penyimpanan energi', bioenergi: 'bioenergi', surya: 'tenaga surya',
+  karbon: 'nilai ekonomi karbon', perencanaan: 'perencanaan dan target', penyimpanan: 'penyimpanan energi', kendaraan_listrik: 'kendaraan listrik', bioenergi: 'bioenergi', surya: 'tenaga surya',
   panas_bumi: 'panas bumi', hidro: 'tenaga air', nuklir: 'nuklir', efisiensi: 'efisiensi energi', tkdn: 'kandungan lokal', hidrogen: 'hidrogen', angin: 'tenaga angin',
 };
 
@@ -29,7 +31,8 @@ export function bangun(d) {
   const masukan = [];
   for (const k of d.kalender.baris.filter((x) => x.jenis === 'audiensi')) {
     const s = (Array.isArray(k.sumber) ? k.sumber : [k.sumber]).filter(Boolean)[0] || {};
-    masukan.push({ tanggal: k.tanggal, judul: k.judul, mitra: [].concat(k.mitra || []).filter((m) => m !== 'METI'), url: URL_OK(s.url), label: s.label || null, bukti: s.tingkat_bukti || null });
+    const g = !URL_OK(s.url) && /22 substansi/.test(k.judul) ? LIPUTAN_RDPU : s;
+    masukan.push({ tanggal: k.tanggal, judul: k.judul, mitra: [].concat(k.mitra || []).filter((m) => m !== 'METI'), url: URL_OK(g.url), label: g.label || null, bukti: s.tingkat_bukti || null });
   }
   const posisi = [];
   for (const p of d.program_analisis.baris) for (const m of p.posisi_meti || []) if (m.teks?.id) posisi.push({ program: p.kode, teks: m.teks, sumber: m.sumber });
@@ -44,12 +47,12 @@ export function bangun(d) {
   const jetp = d.jetp_cipp.baris.filter((x) => x.jenis === 'proyek' && x.ebt).map((x) => ({ nama: x.nama_id || x.nama, mw: x.kapasitas_mw ?? null, provinsi: x.lokasi?.provinsi || null, status: x.status }));
   return {
     lapis: 'publik', dibangun_pada: TANGGAL, periode: TANGGAL.slice(0, 7),
-    catatan_dpr: 'situs DPR RI melarang perayap (robots.txt, 8 Nov 2026): status tahap hanya dari arsip METI dan berita, bukan dari situs DPR.',
+    catatan_dpr: 'Status tahap diambil dari arsip METI dan berita, belum dicek ke situs DPR.',
     pelacak, program, masukan, posisi, dampak_kamus: DAMPAK, regulasi_terbaru: peristiwaAkhir, regulasi_topik_tahun: per,
     asean, target, target_sumber: sumberT, realisasi: d.target.realisasi, celah: d.target.celah, kapasitas_ebt: d.target.kapasitas_ebt, jetp,
     butuh_unduhan: {
-      prolegnas: { sumber: 'Daftar Prolegnas DPR RI dan situs Badan Keahlian DPR', url: 'https://www.dpr.go.id/', alasan: 'robots.txt DPR melarang perayap; status resmi Prolegnas perlu dicek dan diunduh pemilik.' },
-      kebijakan_asean: { sumber: 'Kementerian energi dan regulator tiap negara ASEAN', url: null, alasan: 'Tarif lelang dan target EBT per negara belum dipanen (kolom null di data energi ASEAN); perlu dokumen tiap negara.' },
+      prolegnas: { sumber: 'Daftar Prolegnas DPR RI dan situs Badan Keahlian DPR', url: 'https://www.dpr.go.id/', alasan: 'status resmi Prolegnas belum tersedia di halaman ini; lihat situs DPR.' },
+      kebijakan_asean: { sumber: 'Kementerian energi dan regulator tiap negara ASEAN', url: null, alasan: 'Tarif lelang dan target energi terbarukan per negara belum tersedia di halaman ini.' },
       masukan_lain: { sumber: 'Arsip internal METI', url: null, alasan: 'Hanya masukan yang sudah tampil di data publik yang dimuat; dokumen internal tidak dimuat.' },
     },
   };

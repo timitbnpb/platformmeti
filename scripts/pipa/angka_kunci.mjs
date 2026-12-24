@@ -8,7 +8,7 @@ import { agregat, kanonik } from '../../public/inti/agregat_proyek.js';
 const AKAR = new URL('../../', import.meta.url);
 const J = (f) => JSON.parse(fs.readFileSync(new URL(f, AKAR), 'utf8'));
 export const muat = () => ({
-  ...Object.fromEntries(['target', 'kapasitas_tren', 'statistik_pln', 'ember_bulanan', 'akses_energi', 'desa_listrik', 'proyek_terpadu', 'organisasi', 'orang', 'regulasi'].map((n) => [n, J(`public/data/${n}.json`)])),
+  ...Object.fromEntries(['target', 'kapasitas_tren', 'statistik_pln', 'ember_bulanan', 'akses_energi', 'desa_listrik', 'proyek_terpadu', 'wilayah', 'organisasi', 'orang', 'regulasi'].map((n) => [n, J(`public/data/${n}.json`)])),
   kurasi: J('data/angka_kunci_kurasi.json'),
 });
 const bulat = (x, d = 2) => Math.round(x * 10 ** d) / 10 ** d;
@@ -18,7 +18,7 @@ const T = (id, en) => ({ id, en });
 export function bangun(D) {
   const tg = D.target, sid = new Map(tg.sumber.map((s) => [s.id, s]));
   const sumberTg = (id) => ({ nama: sid.get(id).judul, url: sid.get(id).url, tanggal_periksa: tg.meta.diperbarui });
-  const stat = { ...sumberTg('stat-2024') };
+  const stat = { ...sumberTg('stat-2024') }, lakin = { ...sumberTg('lakin-ebtke-2025'), pendek: 'Kementerian ESDM' }, rilis = sumberTg('esdm-listrik-2025');
   const irena = D.kapasitas_tren.sumber.find((s) => s.id === 's-irena');
   const sIrena = { nama: irena.judul, url: irena.url, tanggal_periksa: D.kapasitas_tren.dibangun_pada };
   const irenaTh = Math.max(...D.kapasitas_tren.baris.map((b) => b.tahun));
@@ -30,6 +30,8 @@ export function bangun(D) {
   const terbarukanEmber = bulat(jumlah(D.ember_bulanan.baris.filter((b) => b.tahun === eb.tahun && ['Bioenergy', 'Hydro', 'Other renewables', 'Solar', 'Wind'].includes(b.sumber_listrik)).map((b) => b.porsi_persen)), 1);
   const akhir = (a) => a.at(-1);
   const re = tg.realisasi, kap = tg.kapasitas_ebt, kapAkhir = akhir(kap);
+  const kap24 = kap.find((x) => x.tahun === 2024); // baris Statistik Ketenagalistrikan terakhir: riwayat sekaligus penyebut yang sebanding
+  const heesi = D.wilayah.baris.map((w) => w.terpasang_mw).filter(Boolean), sHeesi = heesi[0];
   const statPln = D.statistik_pln;
   const totalMw = bulat(jumlah(statPln.baris.map((b) => b.kapasitas_terpasang_mw.total)), 0);
   const target = (id) => tg.target.find((t) => t.id === id);
@@ -50,18 +52,22 @@ export function bangun(D) {
   tambah('bauran_energi_primer', 'energi-primer', T('Bauran energi terbarukan (energi primer)', 'Renewable share of primary energy'),
     T('Porsi energi terbarukan dalam pasokan energi primer nasional menurut Kementerian ESDM.', 'Renewable share of national primary energy supply as reported by the Energy Ministry.'),
     k.nilai, '%', k.tahun, k.sumber, k.tingkat_bukti, { pembanding: [
+      banding(D.kurasi.bauran_semester.nama, D.kurasi.bauran_semester.nilai, D.kurasi.bauran_semester.tahun, D.kurasi.bauran_semester.url, D.kurasi.bauran_semester.catatan),
       banding('Energy Institute via Our World in Data', bulat(ei.nilai), ei.tahun, sumberTg('owid-energi').url, 'Metode substitusi: berbeda cara menghitung, tidak dapat disandingkan langsung.'),
       banding('Statistik Ketenagalistrikan ESDM (pembangkit PLN saja)', pln.nilai, pln.tahun, stat.url, 'Hanya energi primer pembangkit PLN, bukan nasional.')] });
-  const bang = akhir(re.pembangkitan_ebt_persen);
+  const owid = akhir(re.pembangkitan_ebt_persen), esdm = akhir(re.pembangkitan_ebt_persen_esdm);
   tambah('pangsa_listrik_terbarukan', 'pembangkitan', T('Listrik dari energi terbarukan', 'Electricity from renewables'),
-    T('Porsi energi terbarukan dalam produksi listrik (GWh), bukan dalam kapasitas atau energi primer.', 'Renewable share of electricity generation (GWh), not of capacity or primary energy.'),
-    bulat(bang.nilai, 1), '%', bang.tahun, sumberTg('owid-energi'), 'via-pihak-ketiga', {
-      pembanding: [banding('Ember', terbarukanEmber, eb.tahun, ember.url, 'Tahun lebih baru, cakupan pembangkit Ember.')],
-      seri: re.pembangkitan_ebt_persen.map((x) => ({ t: x.tahun, v: bulat(x.nilai, 1) })) });
+    T('Porsi energi terbarukan di sektor ketenagalistrikan menurut Kementerian ESDM, bukan dalam kapasitas atau energi primer.', 'Renewable share of the electricity sector as reported by the Energy Ministry, not of capacity or primary energy.'),
+    esdm.nilai, '%', esdm.tahun, { ...rilis, pendek: 'Kementerian ESDM' }, 'resmi', {
+      pembanding: [banding('Our World in Data', bulat(owid.nilai, 1), owid.tahun, sumberTg('owid-energi').url, 'Persen produksi listrik menurut cakupan OWID.'),
+        banding('Ember', terbarukanEmber, eb.tahun, ember.url, 'Persen produksi listrik menurut cakupan Ember.')] });
   tambah('kapasitas_terbarukan', 'kapasitas', T('Kapasitas terpasang energi terbarukan', 'Installed renewable capacity'),
-    T('Hidro, panas bumi, surya termasuk atap, bayu, dan bioenergi; gasifikasi batu bara tidak dihitung.', 'Hydro, geothermal, solar including rooftop, wind and bioenergy; coal gasification excluded.'),
-    bulat(kapAkhir.total_ebt_mw, 0), 'MW', kapAkhir.tahun, stat, 'resmi', {
-      pembanding: [banding('Laporan Kinerja Ditjen Ketenagalistrikan', tg.kapasitas_ebt_gw_esdm['2024'] * 1000, 2024, sumberTg('lakin-djk-2025').url, 'Sama-sama ESDM, cakupan berbeda.'),
+    T('Hidro, panas bumi, surya termasuk atap, bayu, dan bioenergi; gasifikasi batu bara dan panas buang tidak dihitung.', 'Hydro, geothermal, solar including rooftop, wind and bioenergy; coal gasification and waste heat excluded.'),
+    bulat(kapAkhir.total_ebt_mw, 0), 'MW', kapAkhir.tahun, lakin, 'resmi', {
+      pembanding: [banding('Statistik Ketenagalistrikan ESDM', bulat(kap24.total_ebt_mw, 0), kap24.tahun, stat.url, 'Riwayat; cakupan Statistik Ketenagalistrikan.'),
+        banding('Rilis Kementerian ESDM', D.kurasi.kapasitas_rilis.nilai, D.kurasi.kapasitas_rilis.tahun, rilis.url, D.kurasi.kapasitas_rilis.catatan),
+        banding('Kementerian ESDM, semester I 2026 (diberitakan CNBC Indonesia)', D.kurasi.kapasitas_semester.nilai, D.kurasi.kapasitas_semester.tahun, D.kurasi.kapasitas_semester.url, D.kurasi.kapasitas_semester.catatan),
+        banding('HEESI Kementerian ESDM (jumlah provinsi)', bulat(jumlah(heesi.map((h) => h.nilai)), 0), sHeesi.tahun, sHeesi.url, 'Rincian per provinsi, cakupan berbeda.'),
         banding('IRENA', irenaMw((b) => b.teknologi === 'total_ebt'), irenaTh, sIrena.url, 'Metode dan cakupan IRENA.')],
       seri: kap.map((x) => ({ t: x.tahun, v: bulat(x.total_ebt_mw, 0) })) });
   tambah('kapasitas_pembangkit_total', 'kapasitas', T('Kapasitas pembangkit terpasang, semua jenis', 'Installed power capacity, all sources'),
@@ -71,13 +77,13 @@ export function bangun(D) {
   const pangsaIrena = akhir(D.kapasitas_tren.pangsa);
   tambah('pangsa_kapasitas_terbarukan', 'kapasitas', T('Porsi terbarukan dalam kapasitas pembangkit', 'Renewable share of installed capacity'),
     T('Kapasitas energi terbarukan dibagi kapasitas semua jenis, keduanya Statistik Ketenagalistrikan ESDM.', 'Renewable capacity divided by total capacity, both from the Energy Ministry electricity statistics.'),
-    bulat(kapAkhir.total_ebt_mw / totalMw * 100, 1), '%', kapAkhir.tahun, stat, 'turunan', {
+    bulat(kap24.total_ebt_mw / totalMw * 100, 1), '%', kap24.tahun, stat, 'turunan', {
       pembanding: [banding('IRENA', pangsaIrena.nilai, pangsaIrena.tahun, sIrena.url, 'Metode dan cakupan IRENA.')] });
   for (const [id, kolom, tek, nama] of [['surya', 'surya_mw', 'surya', T('surya', 'solar')], ['hidro', 'hidro_mw', 'hidro', T('hidro', 'hydro')], ['panas_bumi', 'panas_bumi_mw', 'panas-bumi', T('panas bumi', 'geothermal')], ['bayu', 'bayu_mw', 'bayu', T('bayu', 'wind')], ['bioenergi', 'bioenergi_mw', 'bioenergi', T('bioenergi', 'bioenergy')]])
     tambah(`kapasitas_${id}`, 'kapasitas', T(`Kapasitas terpasang ${nama.id}`, `Installed ${nama.en} capacity`),
-      T(`Kapasitas terpasang pembangkit ${nama.id} menurut Statistik Ketenagalistrikan ESDM.`, `Installed ${nama.en} capacity per the Energy Ministry electricity statistics.`),
-      bulat(kapAkhir[kolom], 0), 'MW', kapAkhir.tahun, stat, 'resmi', {
-        pembanding: [banding('IRENA', irenaMw((b) => b.taksonomi === tek), irenaTh, sIrena.url, 'Metode dan cakupan IRENA.')],
+      T(`Kapasitas terpasang pembangkit ${nama.id} menurut Laporan Kinerja Ditjen EBTKE.`, `Installed ${nama.en} capacity per the Energy Ministry renewable directorate performance report.`),
+      bulat(kapAkhir[kolom], 0), 'MW', kapAkhir.tahun, lakin, 'resmi', {
+        pembanding: [banding('Statistik Ketenagalistrikan ESDM', bulat(kap24[kolom], 0), kap24.tahun, stat.url, 'Riwayat; cakupan Statistik Ketenagalistrikan.'), banding('IRENA', irenaMw((b) => b.taksonomi === tek), irenaTh, sIrena.url, 'Metode dan cakupan IRENA.')],
         seri: kap.map((x) => ({ t: x.tahun, v: bulat(x[kolom], 0) })) });
 
   const ken = tgt('ken-2030-ebt-primer');

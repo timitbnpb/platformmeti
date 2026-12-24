@@ -32,11 +32,13 @@ export function dariOcds(r, tglAmbil, orgIndeks = new Map()) {
     jenis_nilai: 'pagu/HPS', tahap: TAHAP[t.status] || 'lelang', tanggal, tahun: +tanggal.slice(0, 4), pemenang: pem, org_id: pem ? orgIndeks.get(norm(pem)) || null : null,
     lokasi: lokasi, provinsi: provinsiDari(lokasi), teknologi: teknologiDari(uraian), sumber_id: 'opentender', sumber_url: 'https://opentender.net', tanggal_sumber: tglAmbil, tingkat_bukti: 'resmi' };
 }
-/** Lelang WKP/PSPE 2025 dari wkp.json (sumber berita; tingkat media). Pemenang belum ada. */
+/** Lelang WKP/PSPE 2025 dari wkp.json (sumber berita; tingkat media). Wilayah yang pemenangnya sudah diberitakan tetap tampil, tahap selesai. */
 export function dariWkp(wkp, sumberById) {
-  return wkp.baris.filter((w) => w.status === 'lelang').map((w) => {
+  const AWAL = 'berita-cnbc-lelang-2025';
+  return wkp.baris.filter((w) => w.status === 'lelang' || (w.pemegang && w.sumber_ids?.includes(AWAL))).map((w) => {
     const s = sumberById.get(w.sumber_ids?.[0]); if (!s) return null;
-    return { id: 'tdw_' + w.id, judul: `Lelang ${w.jenis} panas bumi ${w.nama}`, instansi: 'Kementerian ESDM', nilai_idr: null, jenis_nilai: null, tahap: 'lelang', tanggal: s.tanggal, tahun: w.tahun, pemenang: w.pemegang, org_id: w.organisasi_id,
+    const menang = w.status !== 'lelang';
+    return { id: 'tdw_' + w.id, judul: `Lelang ${w.jenis} panas bumi ${w.nama}`, instansi: 'Kementerian ESDM', nilai_idr: null, jenis_nilai: null, tahap: menang ? 'selesai' : 'lelang', tanggal: menang ? sumberById.get(AWAL).tanggal : s.tanggal, tahun: menang ? +sumberById.get(AWAL).tanggal.slice(0, 4) : w.tahun, pemenang: w.pemegang, org_id: w.organisasi_id,
       lokasi: w.provinsi, provinsi: w.provinsi, teknologi: 'pltp', rencana_mw: w.rencana_mw, sumber_id: s.id, sumber_url: s.url, tanggal_sumber: TGL, tingkat_bukti: 'media' };
   }).filter(Boolean);
 }
@@ -51,7 +53,7 @@ export function bangun({ wkp, seed, ocds = [], organisasi = [] }) {
   const baris = [...vis.values()].map((b) => ({ ...b, org_id: b.org_id || (b.pemenang ? idx.get(norm(b.pemenang)) || null : null) }));
   const pakai = new Set(baris.map((b) => b.sumber_id)), srcOut = [...sumber.values()].filter((s) => pakai.has(s.id));
   const celah = ['opentender.net melarang semua robot (robots.txt Disallow /): unduhan JSON/CSV harus diambil pemilik secara manual ke data-panen/tender/opentender*.json; tanpa berkas itu belum ada tender 2018-2024.',
-    'Pengumuman pengadaan IPP PLN belum dipanen: halaman PLN berupa SPA tanpa daftar yang dapat dipanen sopan; hanya baris seed berkurasi yang masuk.', 'Hasil lelang WKP/PSPE 2025 (pemenang) belum ditemukan; nilai pagu/HPS null.'];
+    'Pengumuman pengadaan IPP PLN belum dipanen: halaman PLN berupa SPA tanpa daftar yang dapat dipanen sopan; hanya baris seed berkurasi yang masuk.', 'Dari lelang panas bumi 2025, baru Telaga Ranau yang pemenangnya diketahui; nilai pagu lelang belum tersedia.'];
   return bungkus({ baris, sumber: srcOut, celah, ditolak, tambahMeta: { lisensi_opentender: ODBL.lisensi, dari_opentender: baris.filter((b) => b.sumber_id === 'opentender').length } });
 }
 export function selftest() {

@@ -138,9 +138,9 @@ const KOLOM = [
   ["ps.g.pelaku", ["/direktori", "/proyek", "/regulasi", "/daftar"]],
 ];
 const KONTAK = [
-  ["jm.kaki.kantor", "Taman Sari Parama Lt. 10, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340", IK.pin, "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Taman Sari Parama, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340")],
+  ["jm.kaki.kantor", "PSW Tower, Lt. 2, Jl. Pangeran Antasari No. 75, Jakarta Selatan 12150", IK.pin, "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("PSW Tower, Jl. Pangeran Antasari No. 75, Jakarta Selatan")],
   ["jm.kaki.surel", "meti.ires@gmail.com", IK.surel, "mailto:meti.ires@gmail.com"],
-  ["jm.kaki.situs", "www.meti.or.id", IK.web, "https://www.meti.or.id"],
+  ["jm.kaki.situs", "www.metiires.or.id", IK.web, "https://www.metiires.or.id"],
 ];
 function kakiHtml() {
   const kol = KOLOM.map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map((j) => { const k = "ps.h." + kodeHal(j); return `<li><a href="${j}">${ikon(rumah(j).ikon, 16)}<span data-i18n="${k}">${t(k)}</span></a></li>`; }).join("")}</ul></nav>`).join("");
@@ -163,14 +163,13 @@ async function kakiIsi(kaki, saya) {
   try {
     /* angka milik METI sendiri (pemilik 8 Nov 2026): anggota, METI Wilayah berdiri, pengurus. Bukan proyek/organisasi ekosistem. */
     const ul = kaki.querySelector("#kakiStat"), ambil = (u) => fetch(u).then((x) => (x.ok ? x.json() : null)).catch(() => null);
-    const [mw, pg] = await Promise.all([ambil("/data/meti-wilayah.json"), ambil("/data/pengurus-meti.json")]);
-    const tambah = (n, kunci, ik, judul) => { if (Number.isFinite(n) && n > 0) ul.insertAdjacentHTML("beforeend", `<li title="${judul || ""}"><i>${ikon(ik, 18)}</i><b>${angka(n)}</b><span data-i18n="${kunci}">${t(kunci)}</span></li>`); };
+    const [mw, pg, kini] = await Promise.all([ambil("/data/meti-wilayah.json"), ambil("/data/pengurus-meti.json"), ambil("/api/meti-wilayah")]);
+    const tambah = (n, kunci, ik, judul) => { if (Number.isFinite(n) && n > 0) ul.insertAdjacentHTML("beforeend", `<li title="${esc(judul || "")}"><i>${ikon(ik, 18)}</i><b>${angka(n)}</b><span data-i18n="${kunci}">${t(kunci)}</span></li>`); };
     if (mw) {
       const anggota = (mw.provinsi || []).reduce((u, x) => u + (x.individu || 0) + (x.organisasi || 0), 0);
-      const terbaru = (mw.versi_angka || []).toSorted((x, y) => (y.tanggal || "").localeCompare(x.tanggal || ""))[0];
       tambah(anggota, "jm.kaki.anggota", "orang", mw.anggota_sumber?.label);
-      tambah(terbaru?.berdiri, "jm.kaki.wilayah", "lokasi", terbaru?.sumber);
     }
+    tambah(kini?.hitung?.berdiri, "jm.kaki.wilayah", "lokasi", kini?.sumber);
     if (pg) tambah(new Set([...Object.values(pg.unit || {}).flat(), ...(pg.bidang || []).flatMap((b) => b.anggota || [])].filter((o) => o?.nama).map((o) => o.nama)).size, "jm.kaki.pengurus_n", "direktori");
   } catch (e) { /* tanpa potret: angka disembunyikan, bukan ditebak */ }
 }
@@ -257,6 +256,7 @@ export async function mulaiHalaman() {
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); import("/inti/pengumuman.js").then((m) => m.pasangPengumuman()).catch(() => {}); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
   pasangPilih();
   if (saya.masuk) { catatHalaman(); pantauSesi(); }
+  if (saya.masuk) import("/inti/analisis_halaman.js").then((m) => m.pasangAnalisisHalaman(location.pathname.replace(/\/$/, ""))).catch(() => {});
   ringkasOtomatis();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});
   return saya;

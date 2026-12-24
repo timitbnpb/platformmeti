@@ -1,0 +1,1128 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-pwcbk-biaya-tarif": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2012",
+      "biaya": 1374,
+      "tarif": 728
+     },
+     {
+      "label": "2013",
+      "biaya": 1399,
+      "tarif": 818
+     },
+     {
+      "label": "2014",
+      "biaya": 1420,
+      "tarif": 940
+     },
+     {
+      "label": "2015",
+      "biaya": 1300,
+      "tarif": 1035
+     },
+     {
+      "label": "2016",
+      "biaya": 1265,
+      "tarif": 991
+     },
+     {
+      "label": "2017",
+      "biaya": 1318,
+      "tarif": 1105
+     },
+     {
+      "label": "2018",
+      "biaya": 1406,
+      "tarif": 1127
+     },
+     {
+      "label": "2019",
+      "biaya": 1385,
+      "tarif": 1130
+     },
+     {
+      "label": "2020",
+      "biaya": 1348,
+      "tarif": 1071
+     },
+     {
+      "label": "2021",
+      "biaya": 1333,
+      "tarif": 1083
+     },
+     {
+      "label": "2022",
+      "biaya": 1473,
+      "tarif": 1137
+     }
+    ],
+    "seri": [
+     {
+      "k": "biaya",
+      "nama": {
+       "id": "Biaya penyediaan",
+       "en": "Cost of supply",
+       "zh": "供电成本"
+      }
+     },
+     {
+      "k": "tarif",
+      "nama": {
+       "id": "Tarif rata-rata",
+       "en": "Average tariff",
+       "zh": "平均电价"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 336
+    }
+   }
+  },
+  "lp-pwcbk-subsidi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2012",
+      "v": 103.3
+     },
+     {
+      "label": "2013",
+      "v": 101.2
+     },
+     {
+      "label": "2014",
+      "v": 99.3
+     },
+     {
+      "label": "2015",
+      "v": 56.6
+     },
+     {
+      "label": "2016",
+      "v": 60.4
+     },
+     {
+      "label": "2017",
+      "v": 45.7
+     },
+     {
+      "label": "2018",
+      "v": 48.1
+     },
+     {
+      "label": "2019",
+      "v": 51.7
+     },
+     {
+      "label": "2020",
+      "v": 48.0
+     },
+     {
+      "label": "2021",
+      "v": 49.7
+     },
+     {
+      "label": "2022",
+      "v": 58.8
+     }
+    ],
+    "ringkas": {
+     "nilai": 58.8
+    }
+   }
+  },
+  "lp-pwcbk-kapasitas": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2010",
+      "batubara": 13371,
+      "gas": 11019,
+      "diesel": 3074,
+      "hidro": 4672,
+      "panas_bumi": 1206,
+      "ebt_lain": 46
+     },
+     {
+      "label": "2011",
+      "batubara": 16751,
+      "gas": 12459,
+      "diesel": 3250,
+      "hidro": 4775,
+      "panas_bumi": 1226,
+      "ebt_lain": 69
+     },
+     {
+      "label": "2012",
+      "batubara": 20741,
+      "gas": 14117,
+      "diesel": 3362,
+      "hidro": 5158,
+      "panas_bumi": 1336,
+      "ebt_lain": 768
+     },
+     {
+      "label": "2013",
+      "batubara": 22275,
+      "gas": 14552,
+      "diesel": 3562,
+      "hidro": 5211,
+      "panas_bumi": 1398,
+      "ebt_lain": 1385
+     },
+     {
+      "label": "2014",
+      "batubara": 23858,
+      "gas": 14885,
+      "diesel": 3637,
+      "hidro": 5237,
+      "panas_bumi": 1403,
+      "ebt_lain": 1427
+     },
+     {
+      "label": "2015",
+      "batubara": 26448,
+      "gas": 15890,
+      "diesel": 3824,
+      "hidro": 5307,
+      "panas_bumi": 1438,
+      "ebt_lain": 1780
+     },
+     {
+      "label": "2016",
+      "batubara": 28352,
+      "gas": 17070,
+      "diesel": 3979,
+      "hidro": 5651,
+      "panas_bumi": 1533,
+      "ebt_lain": 1831
+     },
+     {
+      "label": "2017",
+      "batubara": 30768,
+      "gas": 17660,
+      "diesel": 4396,
+      "hidro": 5688,
+      "panas_bumi": 1808,
+      "ebt_lain": 1913
+     },
+     {
+      "label": "2018",
+      "batubara": 31587,
+      "gas": 18926,
+      "diesel": 4631,
+      "hidro": 5772,
+      "panas_bumi": 1948,
+      "ebt_lain": 2090
+     },
+     {
+      "label": "2019",
+      "batubara": 34737,
+      "gas": 19860,
+      "diesel": 4780,
+      "hidro": 5976,
+      "panas_bumi": 2131,
+      "ebt_lain": 2195
+     },
+     {
+      "label": "2020",
+      "batubara": 36668,
+      "gas": 20762,
+      "diesel": 4864,
+      "hidro": 6121,
+      "panas_bumi": 2131,
+      "ebt_lain": 2206
+     },
+     {
+      "label": "2021",
+      "batubara": 37036,
+      "gas": 20979,
+      "diesel": 4986,
+      "hidro": 6601,
+      "panas_bumi": 2286,
+      "ebt_lain": 2644
+     },
+     {
+      "label": "2022",
+      "batubara": 46014,
+      "gas": 20831,
+      "diesel": 4352,
+      "hidro": 6689,
+      "panas_bumi": 2360,
+      "ebt_lain": 3566
+     }
+    ],
+    "seri": [
+     {
+      "k": "batubara",
+      "nama": {
+       "id": "Batu bara",
+       "en": "Coal",
+       "zh": "煤电"
+      }
+     },
+     {
+      "k": "gas",
+      "nama": {
+       "id": "Gas",
+       "en": "Gas",
+       "zh": "燃气"
+      }
+     },
+     {
+      "k": "diesel",
+      "nama": {
+       "id": "Diesel",
+       "en": "Diesel",
+       "zh": "柴油"
+      }
+     },
+     {
+      "k": "hidro",
+      "nama": {
+       "id": "Hidro",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "w": 0
+     },
+     {
+      "k": "panas_bumi",
+      "nama": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "w": 2
+     },
+     {
+      "k": "ebt_lain",
+      "nama": {
+       "id": "Terbarukan lain",
+       "en": "Other renewables",
+       "zh": "其他可再生能源"
+      },
+      "w": 6
+     }
+    ],
+    "ringkas": {
+     "nilai": 83.813
+    }
+   }
+  },
+  "lp-pwcbk-cadangan-2022": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Bangka",
+      "v": 0.59
+     },
+     {
+      "label": {
+       "id": "Sumatra",
+       "en": "Sumatra",
+       "zh": "苏门答腊"
+      },
+      "v": 5.82
+     },
+     {
+      "label": {
+       "id": "Flores Barat",
+       "en": "West Flores",
+       "zh": "西弗洛勒斯"
+      },
+      "v": 9.43
+     },
+     {
+      "label": {
+       "id": "Jawa-Bali",
+       "en": "Java-Bali",
+       "zh": "爪哇-巴厘"
+      },
+      "v": 10.02
+     },
+     {
+      "label": "Lombok",
+      "v": 20.65
+     },
+     {
+      "label": "Sumbawa-Bima",
+      "v": 23.07
+     },
+     {
+      "label": "Batam-Bintan",
+      "v": 24.96
+     },
+     {
+      "label": {
+       "id": "Interkoneksi Kalimantan",
+       "en": "Kalimantan interconnection",
+       "zh": "加里曼丹联网系统"
+      },
+      "v": 29.79
+     },
+     {
+      "label": "Sulbagsel",
+      "v": 31.6
+     },
+     {
+      "label": "Sulutgo",
+      "v": 35.67
+     },
+     {
+      "label": "Jayapura",
+      "v": 39.31
+     },
+     {
+      "label": "Ternate-Tidore",
+      "v": 40.38
+     },
+     {
+      "label": "Bau-bau",
+      "v": 41.3
+     },
+     {
+      "label": {
+       "id": "NTT terisolasi",
+       "en": "Isolated East Nusa Tenggara",
+       "zh": "东努沙登加拉孤立系统"
+      },
+      "v": 45.62
+     },
+     {
+      "label": "Khatulistiwa",
+      "v": 47.87
+     },
+     {
+      "label": "Belitung",
+      "v": 56.73
+     },
+     {
+      "label": {
+       "id": "Sorong dan Papua terisolasi",
+       "en": "Sorong and isolated Papua",
+       "zh": "索龙及巴布亚孤立系统"
+      },
+      "v": 58.05
+     },
+     {
+      "label": {
+       "id": "Maluku terisolasi",
+       "en": "Isolated Maluku",
+       "zh": "马鲁古孤立系统"
+      },
+      "v": 58.45
+     },
+     {
+      "label": "Manokwari",
+      "v": 58.64
+     },
+     {
+      "label": "Kupang",
+      "v": 75.99
+     },
+     {
+      "label": "Ambon",
+      "v": 86.03
+     },
+     {
+      "label": "Nias",
+      "v": 108.15
+     }
+    ],
+    "ringkas": {
+     "nilai": 0.59,
+     "nama": "Bangka"
+    }
+   }
+  },
+  "lp-pwcbk-kapita-asean": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "v": 9.8
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "v": 5.83
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "v": 4.57
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "v": 2.51
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "v": 1.17
+     },
+     {
+      "label": {
+       "id": "Laos",
+       "en": "Laos",
+       "zh": "老挝"
+      },
+      "v": 0.9
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 0.88
+     },
+     {
+      "label": {
+       "id": "Kamboja",
+       "en": "Cambodia",
+       "zh": "柬埔寨"
+      },
+      "v": 0.71
+     },
+     {
+      "label": {
+       "id": "Myanmar",
+       "en": "Myanmar",
+       "zh": "缅甸"
+      },
+      "v": 0.47
+     }
+    ],
+    "ringkas": {
+     "nilai": 1.17
+    }
+   }
+  },
+  "lp-pwcbk-transmisi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Sumatra",
+       "en": "Sumatra",
+       "zh": "苏门答腊"
+      },
+      "k500": 321.18,
+      "k275": 3661.96,
+      "k150": 17027.06,
+      "k70": 671.27
+     },
+     {
+      "label": {
+       "id": "Jawa-Bali",
+       "en": "Java-Bali",
+       "zh": "爪哇-巴厘"
+      },
+      "k500": 6649.7,
+      "k275": 0,
+      "k150": 16628.9,
+      "k70": 3093.19
+     },
+     {
+      "label": {
+       "id": "Kalimantan",
+       "en": "Kalimantan",
+       "zh": "加里曼丹"
+      },
+      "k500": 0,
+      "k275": 162.74,
+      "k150": 8009.67,
+      "k70": 123.08
+     },
+     {
+      "label": {
+       "id": "Sulawesi",
+       "en": "Sulawesi",
+       "zh": "苏拉威西"
+      },
+      "k500": 0,
+      "k275": 3.41,
+      "k150": 7947.41,
+      "k70": 599.9
+     },
+     {
+      "label": {
+       "id": "Papua dan Maluku",
+       "en": "Papua and Maluku",
+       "zh": "巴布亚和马鲁古"
+      },
+      "k500": 0,
+      "k275": 0,
+      "k150": 235.31,
+      "k70": 246.88
+     },
+     {
+      "label": {
+       "id": "Nusa Tenggara",
+       "en": "Nusa Tenggara",
+       "zh": "努沙登加拉"
+      },
+      "k500": 0,
+      "k275": 0,
+      "k150": 1547.33,
+      "k70": 1276.61
+     }
+    ],
+    "seri": [
+     {
+      "k": "k500",
+      "nama": "500 kV"
+     },
+     {
+      "k": "k275",
+      "nama": "275 kV"
+     },
+     {
+      "k": "k150",
+      "nama": "150 kV"
+     },
+     {
+      "k": "k70",
+      "nama": {
+       "id": "70 kV ke bawah",
+       "en": "70 kV and below",
+       "zh": "70千伏及以下"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 68202
+    }
+   }
+  },
+  "lp-pwcbk-bioenergi-bahan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Sawit",
+       "en": "Oil palm",
+       "zh": "油棕"
+      },
+      "sum": 8812,
+      "jmb": 60,
+      "kal": 3384,
+      "sul": 323,
+      "lain": 75
+     },
+     {
+      "label": {
+       "id": "Sekam padi",
+       "en": "Rice husk",
+       "zh": "稻壳"
+      },
+      "sum": 2255,
+      "jmb": 5353,
+      "kal": 642,
+      "sul": 1111,
+      "lain": 447
+     },
+     {
+      "label": {
+       "id": "Karet",
+       "en": "Rubber",
+       "zh": "橡胶"
+      },
+      "sum": 1918,
+      "jmb": 0,
+      "kal": 862,
+      "sul": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Sampah kota",
+       "en": "Municipal waste",
+       "zh": "城市垃圾"
+      },
+      "sum": 326,
+      "jmb": 1527,
+      "kal": 66,
+      "sul": 74,
+      "lain": 73
+     },
+     {
+      "label": {
+       "id": "Jagung",
+       "en": "Maize",
+       "zh": "玉米"
+      },
+      "sum": 408,
+      "jmb": 954,
+      "kal": 30,
+      "sul": 251,
+      "lain": 90
+     },
+     {
+      "label": {
+       "id": "Kayu",
+       "en": "Wood",
+       "zh": "木材"
+      },
+      "sum": 1212,
+      "jmb": 14,
+      "kal": 44,
+      "sul": 21,
+      "lain": 44
+     },
+     {
+      "label": {
+       "id": "Tebu",
+       "en": "Sugar cane",
+       "zh": "甘蔗"
+      },
+      "sum": 399,
+      "jmb": 854,
+      "kal": 0,
+      "sul": 42,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Kotoran sapi",
+       "en": "Cattle manure",
+       "zh": "牛粪"
+      },
+      "sum": 96,
+      "jmb": 296,
+      "kal": 16,
+      "sul": 65,
+      "lain": 62
+     },
+     {
+      "label": {
+       "id": "Singkong",
+       "en": "Cassava",
+       "zh": "木薯"
+      },
+      "sum": 110,
+      "jmb": 120,
+      "kal": 7,
+      "sul": 12,
+      "lain": 21
+     },
+     {
+      "label": {
+       "id": "Kelapa",
+       "en": "Coconut",
+       "zh": "椰子"
+      },
+      "sum": 53,
+      "jmb": 37,
+      "kal": 10,
+      "sul": 38,
+      "lain": 40
+     }
+    ],
+    "seri": [
+     {
+      "k": "sum",
+      "nama": {
+       "id": "Sumatra",
+       "en": "Sumatra",
+       "zh": "苏门答腊"
+      }
+     },
+     {
+      "k": "jmb",
+      "nama": {
+       "id": "Jawa-Madura-Bali",
+       "en": "Java-Madura-Bali",
+       "zh": "爪哇-马都拉-巴厘"
+      }
+     },
+     {
+      "k": "kal",
+      "nama": {
+       "id": "Kalimantan",
+       "en": "Kalimantan",
+       "zh": "加里曼丹"
+      }
+     },
+     {
+      "k": "sul",
+      "nama": {
+       "id": "Sulawesi",
+       "en": "Sulawesi",
+       "zh": "苏拉威西"
+      }
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "Wilayah lain",
+       "en": "Other regions",
+       "zh": "其他地区"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 32.654
+    }
+   }
+  },
+  "lp-pwcbk-plts-apung": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Sumatra",
+       "en": "Sumatra",
+       "zh": "苏门答腊"
+      },
+      "v": 7150
+     },
+     {
+      "label": {
+       "id": "Sulawesi",
+       "en": "Sulawesi",
+       "zh": "苏拉威西"
+      },
+      "v": 2191
+     },
+     {
+      "label": {
+       "id": "Jawa-Madura-Bali",
+       "en": "Java-Madura-Bali",
+       "zh": "爪哇-马都拉-巴厘"
+      },
+      "v": 1191.6
+     },
+     {
+      "label": {
+       "id": "Maluku, Papua, Nusa Tenggara",
+       "en": "Maluku, Papua, Nusa Tenggara",
+       "zh": "马鲁古、巴布亚、努沙登加拉"
+      },
+      "v": 39.4
+     },
+     {
+      "label": {
+       "id": "Kalimantan",
+       "en": "Kalimantan",
+       "zh": "加里曼丹"
+      },
+      "v": 26.7
+     }
+    ],
+    "ringkas": {
+     "nilai": 10.6
+    }
+   }
+  },
+  "lp-pwcbk-investasi-asing": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "asing": 13721,
+      "lokal": 7108
+     },
+     {
+      "label": {
+       "id": "Hidro",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "asing": 4914,
+      "lokal": 7973
+     },
+     {
+      "label": {
+       "id": "Bioenergi",
+       "en": "Bioenergy",
+       "zh": "生物质能"
+      },
+      "asing": 1207,
+      "lokal": 1303
+     },
+     {
+      "label": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风电"
+      },
+      "asing": 871,
+      "lokal": 580
+     },
+     {
+      "label": {
+       "id": "PLTS",
+       "en": "Solar",
+       "zh": "光伏"
+      },
+      "asing": 479,
+      "lokal": 290
+     }
+    ],
+    "seri": [
+     {
+      "k": "asing",
+      "nama": {
+       "id": "Asing",
+       "en": "Foreign",
+       "zh": "外资"
+      }
+     },
+     {
+      "k": "lokal",
+      "nama": {
+       "id": "Lokal",
+       "en": "Local",
+       "zh": "内资"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 55.12146907350569
+    }
+   }
+  },
+  "lp-pwcbk-program-35gw": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Beroperasi",
+       "en": "Operating",
+       "zh": "已投运"
+      },
+      "v": 30
+     },
+     {
+      "label": {
+       "id": "Konstruksi",
+       "en": "Under construction",
+       "zh": "在建"
+      },
+      "v": 50
+     },
+     {
+      "label": {
+       "id": "Kontrak diteken, belum dibangun",
+       "en": "Signed, not yet built",
+       "zh": "已签约未开工"
+      },
+      "v": 17
+     },
+     {
+      "label": {
+       "id": "Pengadaan",
+       "en": "Procurement",
+       "zh": "采购中"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Perencanaan",
+       "en": "Planning",
+       "zh": "规划中"
+      },
+      "v": 2
+     }
+    ],
+    "ringkas": {
+     "nilai": 30
+    }
+   }
+  },
+  "lp-pwcbk-porsi-swasta": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Batu bara",
+       "en": "Coal",
+       "zh": "煤电"
+      },
+      "swasta": 8872,
+      "pln": 1347,
+      "lain": 300
+     },
+     {
+      "label": {
+       "id": "Batu bara mulut tambang",
+       "en": "Mine-mouth coal",
+       "zh": "坑口煤电"
+      },
+      "swasta": 3300,
+      "pln": 0,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "swasta": 2840,
+      "pln": 515,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Gas dan gas-uap",
+       "en": "Gas and combined cycle",
+       "zh": "燃气及联合循环"
+      },
+      "swasta": 2055,
+      "pln": 3773,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Hidro termasuk pompa",
+       "en": "Hydro incl. pumped storage",
+       "zh": "水电含抽水蓄能"
+      },
+      "swasta": 5105,
+      "pln": 5286,
+      "lain": 0
+     },
+     {
+      "label": {
+       "id": "Diesel, surya, biomassa, lainnya",
+       "en": "Diesel, solar, biomass, other",
+       "zh": "柴油、光伏、生物质等"
+      },
+      "swasta": 3834,
+      "pln": 3348,
+      "lain": 0
+     }
+    ],
+    "seri": [
+     {
+      "k": "swasta",
+      "nama": {
+       "id": "Swasta",
+       "en": "Private",
+       "zh": "民营"
+      }
+     },
+     {
+      "k": "pln",
+      "nama": "PLN"
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "Lainnya",
+       "en": "Other",
+       "zh": "其他"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 64.09365372766482
+    }
+   }
+  },
+  "lp-pwcbk-gas-pipa-asean": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "hulu": 5.9,
+      "angkut": 2.39
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "hulu": 5.7,
+      "angkut": 0.8
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "hulu": 6.4,
+      "angkut": 0.8
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "hulu": 3.9,
+      "angkut": 0.8
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "hulu": 8.1,
+      "angkut": 0.4
+     }
+    ],
+    "seri": [
+     {
+      "k": "hulu",
+      "nama": {
+       "id": "Harga hulu",
+       "en": "Wellhead price",
+       "zh": "上游价格"
+      }
+     },
+     {
+      "k": "angkut",
+      "nama": {
+       "id": "Biaya angkut",
+       "en": "Transport cost",
+       "zh": "输送费"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 2.39
+    }
+   }
+  }
+ }
+}

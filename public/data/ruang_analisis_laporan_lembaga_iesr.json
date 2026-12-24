@@ -1,0 +1,339 @@
+{
+ "baris": [
+  {
+   "id": "lp-iesr-surya-100gwp-jalur",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_iesr.json"
+   ],
+   "judul": {
+    "id": "Program surya 100 GWp menurut jalur, rancangan 2026",
+    "en": "The 100 GWp solar programme by stream, 2026 design",
+    "zh": "2026年100吉瓦峰值光伏计划的实施路径"
+   },
+   "tanya": {
+    "id": "Lewat jalur apa saja program surya 100 GWp akan dipasang menurut rancangan 2026?",
+    "en": "Through which streams is the 100 GWp solar programme to be delivered in the 2026 design?",
+    "zh": "按2026年方案，100吉瓦峰值光伏计划通过哪些路径实施？"
+   },
+   "inti": {
+    "id": "total delapan jalur, ditargetkan selesai 2029",
+    "en": "total of eight streams, targeted for 2029",
+    "zh": "八条路径合计，目标2029年完成"
+   },
+   "satuan": {
+    "id": "GWp",
+    "en": "GWp",
+    "zh": "吉瓦峰值"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Solar Energy Outlook 2027, IESR, terbit 2026. Jenis angka: target program pemerintah, bukan kapasitas terpasang. Laporan mengutip Purwanti (2026) dan Evandio (2026). Rancangan program masih berubah dan belum punya payung hukum khusus. Sebagai pembanding, laporan yang sama mencatat surya terpasang 1,59 GWp pada triwulan I 2026. Jadwal tahapan di halaman yang sama baru mencakup 70 GWp untuk 2025-2028; 30 GWp sisanya belum dijadwalkan.",
+    "en": "Source: Indonesia Solar Energy Outlook 2027, IESR, published 2026. Government programme targets, not installed capacity, as quoted from Purwanti (2026) and Evandio (2026). The design is still changing and has no dedicated legal basis. The same report records 1.59 GWp installed solar in Q1 2026. The phase schedule on the same page covers only 70 GWp for 2025-2028; the other 30 GWp has no timetable yet.",
+    "zh": "来源：《2027年印尼太阳能展望》，IESR，2026年出版。数据类型：政府计划目标，并非已装机容量，引自Purwanti（2026）与Evandio（2026）。方案仍在调整，尚无专门法律依据。同一报告记录2026年第一季度光伏装机1.59吉瓦峰值。同页分阶段表仅为2025至2028年安排了70吉瓦峰值，其余30吉瓦峰值尚无时间表。"
+   },
+   "laporan": "iesr-iseo-2027",
+   "hlm": 35,
+   "tautan": [
+    "/surya",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-iesr-harga-modul-tkdn",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_lembaga_iesr.json"
+   ],
+   "judul": {
+    "id": "Harga modul surya impor lawan rakitan lokal, 2026",
+    "en": "Imported versus locally made solar module prices, 2026",
+    "zh": "2026年进口与本地组件价格对比"
+   },
+   "tanya": {
+    "id": "Seberapa mahal modul surya TOPCon buatan lokal dibanding impor Tiongkok pada 2026?",
+    "en": "How much dearer are locally made TOPCon modules than Chinese imports in 2026?",
+    "zh": "2026年本地TOPCon组件比中国进口组件贵多少？"
+   },
+   "inti": {
+    "id": "modul lokal dengan TKDN di atas 40%",
+    "en": "local module with over 40% local content",
+    "zh": "本地含量超过40%的组件"
+   },
+   "satuan": {
+    "id": "sen USD per Wp",
+    "en": "US cents per Wp",
+    "zh": "美分/瓦峰"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Solar Energy Outlook 2027, IESR, terbit 2026, mengutip SMM (2026). Jenis angka: harga pasar. FOB berarti harga di pelabuhan Tiongkok, CIF sudah memuat angkut dan asuransi sampai Indonesia, sedangkan tiga angka lain adalah modul rakitan lokal menurut tingkat komponen dalam negeri (TKDN). Titik penyerahan harga lokal tidak dirinci, jadi selisihnya perkiraan.",
+    "en": "Source: Indonesia Solar Energy Outlook 2027, IESR, published 2026, citing SMM (2026). Market prices. FOB is the price at a Chinese port, CIF includes freight and insurance to Indonesia, and the other three are locally assembled modules by local content level (TKDN). Delivery terms for local prices are not stated, so the gap is indicative.",
+    "zh": "来源：《2027年印尼太阳能展望》，IESR，2026年出版，引自SMM（2026）。数据类型：市场价格。FOB为中国港口价，CIF含至印尼的运费与保险，其余三项为按本地含量（TKDN）划分的本地组装组件。本地价格的交货条件未说明，故价差仅供参考。"
+   },
+   "laporan": "iesr-iseo-2027",
+   "hlm": 51,
+   "tautan": [
+    "/surya",
+    "/industri"
+   ]
+  },
+  {
+   "id": "lp-iesr-permintaan-2035",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "jembatan",
+   "sumber": [
+    "figur_laporan_lembaga_iesr.json"
+   ],
+   "judul": {
+    "id": "Tambahan permintaan listrik 2035 dari elektrifikasi",
+    "en": "Extra 2035 power demand from electrification",
+    "zh": "2035年电气化带来的新增用电"
+   },
+   "tanya": {
+    "id": "Sektor mana yang bisa menaikkan permintaan listrik 2035 di atas skenario biasa?",
+    "en": "Which sectors could lift 2035 electricity demand above business as usual?",
+    "zh": "哪些部门可使2035年用电量高于常规情景？"
+   },
+   "inti": {
+    "id": "permintaan 2035 pada skenario elektrifikasi tinggi",
+    "en": "2035 demand under high electrification",
+    "zh": "高电气化情景下的2035年需求"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "太瓦时"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Solar Energy Outlook 2027, IESR, terbit 2026, mengutip Powering Indonesia's Growth (ETC, Systemiq, IESR, INDEF, 2026). Jenis angka: proyeksi skenario, bukan realisasi. Laporan menutup selisih pembulatan dengan pos minus 3 TWh. Angka pusat data hanya tambahan di atas skenario biasa.",
+    "en": "Source: Indonesia Solar Energy Outlook 2027, IESR, published 2026, citing Powering Indonesia's Growth (ETC, Systemiq, IESR, INDEF, 2026). Scenario projection. The report closes the rounding gap with a minus 3 TWh item. The data centre figure is only the increment over business as usual.",
+    "zh": "来源：《2027年印尼太阳能展望》，IESR，2026年出版，引自《Powering Indonesia's Growth》（ETC、Systemiq、IESR、INDEF，2026）。数据类型：情景预测。报告以一项负3太瓦时补齐舍入差额。数据中心仅为高出常规情景的部分。"
+   },
+   "laporan": "iesr-iseo-2027",
+   "hlm": 39,
+   "tautan": [
+    "/target",
+    "/industri"
+   ]
+  },
+  {
+   "id": "lp-iesr-apbd-terbarukan",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_iesr.json"
+   ],
+   "judul": {
+    "id": "Anggaran provinsi untuk energi terbarukan, 2025",
+    "en": "Provincial budgets for renewable energy, 2025",
+    "zh": "2025年各省可再生能源预算"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang paling besar menandai anggaran energi terbarukan pada 2025?",
+    "en": "Which provinces tagged the most budget for renewable energy in 2025?",
+    "zh": "2025年哪些省份为可再生能源标记的预算最多？"
+   },
+   "inti": {
+    "id": "ditandai 33 provinsi, tahun pertama penandaan",
+    "en": "tagged by 33 provinces in the first year",
+    "zh": "33个省份在首个标记年度的合计"
+   },
+   "satuan": {
+    "id": "Rp miliar",
+    "en": "Rp billion",
+    "zh": "十亿印尼盾"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Energy Transition Outlook 2026, IESR, terbit 2025, mengolah data Kementerian Dalam Negeri dan Kementerian Keuangan (2025). Jenis angka: anggaran yang ditandai dalam APBD 2025, bukan realisasi belanja. Grafik memuat 15 provinsi teratas; total mencakup semua provinsi yang menandai. Menurut laporan, lima provinsi tidak mencantumkan anggaran.",
+    "en": "Source: Indonesia Energy Transition Outlook 2026, IESR, published 2025, using Home Affairs and Finance Ministry data (2025). Budget tagged in 2025 provincial budgets, not actual spending. The chart shows the top 15; the total covers all tagging provinces. The report says five provinces listed no budget.",
+    "zh": "来源：《2026年印尼能源转型展望》，IESR，2025年出版，基于内政部与财政部数据（2025）。数据类型：2025年省级预算中标记的金额，并非实际支出。图中为前15省；总额涵盖所有标记省份。报告称有五个省份未列预算。"
+   },
+   "laporan": "iesr-ieto-2026",
+   "hlm": 111,
+   "tautan": [
+    "/pemda",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "lp-iesr-biaya-produksi-industri",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_iesr.json"
+   ],
+   "judul": {
+    "id": "Kenaikan biaya produksi akibat dekarbonisasi industri",
+    "en": "Production cost rise from industrial decarbonisation",
+    "zh": "工业脱碳带来的生产成本上升"
+   },
+   "tanya": {
+    "id": "Industri mana yang biaya produksinya paling naik bila emisinya dipangkas sampai 2050?",
+    "en": "Which industries face the largest production cost rise from cutting emissions to 2050?",
+    "zh": "到2050年减排将使哪些行业生产成本上升最多？"
+   },
+   "inti": {
+    "id": "kenaikan pada industri kaca, tertinggi",
+    "en": "rise for glass, the highest",
+    "zh": "玻璃行业升幅最高"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Energy Transition Outlook 2026, IESR, terbit 2025, analisis IESR atas peta jalan dekarbonisasi Kementerian Perindustrian (2025) dan LBNL (2024). Jenis angka: proyeksi. Besi dan baja berkisar 12% sampai 29%, grafik memakai batas atas. Kenaikan terutama didorong hidrogen hijau dan penghilangan karbon.",
+    "en": "Source: Indonesia Energy Transition Outlook 2026, IESR, published 2025, IESR analysis of the Industry Ministry roadmap (2025) and LBNL (2024). Projection. Iron and steel ranges from 12% to 29%; the chart uses the upper end. The rise is driven mainly by green hydrogen and carbon removal.",
+    "zh": "来源：《2026年印尼能源转型展望》，IESR，2025年出版，IESR对工业部路线图（2025）与LBNL（2024）的分析。数据类型：预测。钢铁为12%至29%，图中取上限。上升主要来自绿氢与碳移除设施成本。"
+   },
+   "laporan": "iesr-ieto-2026",
+   "hlm": 45,
+   "tautan": [
+    "/industri"
+   ]
+  },
+  {
+   "id": "lp-iesr-biaya-simpan",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_iesr.json"
+   ],
+   "judul": {
+    "id": "Biaya penyimpanan energi menurut kegunaan, data 2022",
+    "en": "Energy storage cost by application, 2022 data",
+    "zh": "按用途划分的储能成本（2022年数据）"
+   },
+   "tanya": {
+    "id": "Teknologi penyimpanan mana yang termurah untuk tiap kegunaan di Indonesia menurut data 2022?",
+    "en": "Which storage technology was cheapest for each use in Indonesia on 2022 data?",
+    "zh": "按2022年数据，印尼各类用途中哪种储能技术最便宜？"
+   },
+   "inti": {
+    "id": "termurah: pompa air 4 jam untuk respons sekunder",
+    "en": "cheapest: 4-hour pumped hydro, secondary response",
+    "zh": "最低：4小时抽水蓄能用于二次调频"
+   },
+   "satuan": {
+    "id": "sen USD per kWh",
+    "en": "US cents per kWh",
+    "zh": "美分/千瓦时"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Making Energy Transition Succeed, pembaruan 2023 biaya listrik dan penyimpanan di Indonesia, IESR, terbit 2023. Jenis angka: hasil hitung biaya penyimpanan teraras (LCOS) umumnya skala 100 MW. Respons sekunder dan pengganti beban puncak memakai durasi 4 jam, jual beli energi dan keandalan 10 jam, sehingga antarkolom tidak setara. Pompa air tidak dihitung untuk keandalan. Harga baterai sudah berubah sejak itu. Tabel ini tidak memuat respons primer, penyimpanan durasi 100 jam, dan baterai timbal-asam (57,12 untuk keandalan). Tabel ringkasan laporan menulis skala keandalan 10 MW, sedangkan grafiknya 100 MW.",
+    "en": "Source: Making Energy Transition Succeed, 2023 update on levelised cost of electricity and storage in Indonesia, IESR, published 2023. Calculated LCOS mostly at 100 MW scale. Secondary response and peaker replacement use 4 hours, energy trade and reliability 10 hours, so columns are not like for like. Pumped hydro is not assessed for reliability. Battery prices have changed since. Primary response, 100-hour storage and lead-acid batteries (57.12 for reliability) are not shown. The report's summary table gives 10 MW for reliability while its chart says 100 MW.",
+    "zh": "来源：《Making Energy Transition Succeed》印尼度电与储能成本2023年更新，IESR，2023年出版。数据类型：多为100兆瓦规模的平准化储能成本测算。二次调频与调峰替代按4小时，电量交易与供电可靠性按10小时，各列不可直接比较。可靠性用途未评估抽水蓄能。此后电池价格已有变化。表中未列一次调频、100小时长时储能和铅酸电池（可靠性用途为57.12）。报告摘要表中可靠性规模为10兆瓦，图中为100兆瓦。"
+   },
+   "laporan": "iesr-lcoe-2023",
+   "hlm": 39,
+   "tautan": [
+    "/baterai-ev",
+    "/hidro"
+   ]
+  },
+  {
+   "id": "lp-iesr-rentan-batubara",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_iesr.json"
+   ],
+   "judul": {
+    "id": "Perubahan kerentanan batu bara per provinsi, 2013-2022",
+    "en": "Change in coal vulnerability by province, 2013-2022",
+    "zh": "各省煤炭脆弱性的变化（2013-2022）"
+   },
+   "tanya": {
+    "id": "Di 12 provinsi teratas, apakah kerentanan terhadap surutnya batu bara naik dari 2013 ke 2022?",
+    "en": "Among the top 12 provinces, did vulnerability to a coal decline rise from 2013 to 2022?",
+    "zh": "前12个省份对煤炭退坡的脆弱性在2013至2022年间是否上升？"
+   },
+   "inti": {
+    "id": "skor Kalimantan Timur 2022, tertinggi",
+    "en": "East Kalimantan score in 2022, the highest",
+    "zh": "东加里曼丹2022年得分最高"
+   },
+   "satuan": {
+    "id": "skor indeks",
+    "en": "index score",
+    "zh": "指数得分"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Coal Impact Tracker, IESR, terbit 2025. Jenis angka: indeks susunan IESR (CTVI) berbobot entropi; makin tinggi makin rentan. Keterangan gambar menyebut 2013 dan 2022, sedangkan kepala kolomnya tertulis 2013 dan 2020. Skor Papua dan Nusa Tenggara Barat dinolkan oleh penyusun. Indeks ini berbeda susunan dari indeks kerentanan Bank Dunia, jadi skornya tidak bisa disandingkan.",
+    "en": "Source: Coal Impact Tracker, IESR, published 2025. IESR composite index (CTVI) with entropy weights; higher means more vulnerable. The figure caption says 2013 and 2022 while its column heads read 2013 and 2020. The authors set Papua and West Nusa Tenggara to zero. It is built differently from the World Bank vulnerability index, so the scores are not comparable.",
+    "zh": "来源：《Coal Impact Tracker》，IESR，2025年出版。数据类型：IESR编制的熵权综合指数（CTVI），分值越高越脆弱。图题写2013与2022年，列标题写2013与2020年。编制者将巴布亚与西努沙登加拉的得分设为零。其构成与世界银行的脆弱性指数不同，分值不可直接比较。"
+   },
+   "laporan": "iesr-coal-tracker-2025",
+   "hlm": 55,
+   "tautan": [
+    "/transisi-pltu",
+    "/wilayah"
+   ]
+  },
+  {
+   "id": "lp-iesr-biaya-batal-pltu",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "jembatan",
+   "sumber": [
+    "figur_laporan_lembaga_iesr.json"
+   ],
+   "judul": {
+    "id": "Biaya membatalkan dan memensiunkan PLTU rencana",
+    "en": "Cost of cancelling and retiring planned coal plants",
+    "zh": "取消与提前退役规划煤电的成本"
+   },
+   "tanya": {
+    "id": "Berapa biaya membatalkan 2,9 GW PLTU dan memensiunkan dini 10,9 GW dalam RUPTL 2021-2030?",
+    "en": "What would it cost to cancel 2.9 GW and retire 10.9 GW early from the 2021-2030 coal pipeline?",
+    "zh": "取消2.9吉瓦并提前退役10.9吉瓦（RUPTL 2021-2030）需多少成本？"
+   },
+   "inti": {
+    "id": "total nilai kini, termasuk tambahan biaya sistem",
+    "en": "total present value, including extra system cost",
+    "zh": "现值总额，含新增系统成本"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "US$ million",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Delivering Power Sector Transition in Indonesia, IESR, terbit 2023. Jenis angka: perkiraan model, nilai kini 2023, dengan RUPTL PLN 2021-2030 sebagai dasar. PLTU yang dipensiunkan dini hanya beroperasi 20 tahun. Total tertulis USD 5,45 miliar. RUPTL itu sudah diganti, jadi daftar proyeknya bukan keadaan sekarang.",
+    "en": "Source: Delivering Power Sector Transition in Indonesia, IESR, published 2023. Model estimate, 2023 present value, against PLN's RUPTL 2021-2030. Early-retired plants run for only 20 years. The stated total is US$5.45 billion. That RUPTL has been replaced, so the project list is not current.",
+    "zh": "来源：《Delivering Power Sector Transition in Indonesia》，IESR，2023年出版。数据类型：模型估算，2023年现值，以PLN《RUPTL 2021-2030》为基准。提前退役电厂仅运行20年。报告总额为54.5亿美元。该版RUPTL已被替换，项目清单并非现状。"
+   },
+   "laporan": "iesr-power-transition-2023",
+   "hlm": 55,
+   "tautan": [
+    "/transisi-pltu",
+    "/investasi"
+   ]
+  }
+ ]
+}

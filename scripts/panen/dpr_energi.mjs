@@ -41,6 +41,7 @@ const anggota = A.map(([nama, fraksi, dapil, jabatan]) => ({ id: slug(nama), nam
     : nama === 'Melchias Markus Mekeng' ? { id: 'Dilantik sebagai ketua 26 Agustus 2026 (surat Fraksi Golkar 14 Agustus 2026); nomor dapil tidak terverifikasi, hanya provinsi.', en: 'Sworn in as chair on 26 August 2026 (Golkar faction letter of 14 August 2026); constituency number not verified, province only.' } : null }));
 const SM = {
   dpr_ebet: { judul: 'RUU EBET terus diprioritaskan, beri kepastian hukum transisi energi', media: 'DPR RI (Parlementaria)', url: 'https://www.dpr.go.id/kegiatan-dpr/berita/RUU-EBET-Terus-Diprioritaskan-Beri-Kepastian-Hukum-Transisi-Energi-67982', tingkat_bukti: 'resmi' },
+  cnbc_ebet: { judul: 'Kantor Bahlil ngebut tuntaskan aturan PLTS 100 GW sampai nuklir', media: 'CNBC Indonesia', url: 'https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir', tingkat_bukti: 'media' },
   li_meti: { judul: 'RUU EBET kembali didorong, isu power wheeling jadi titik krusial', media: 'Listrik Indonesia', url: 'https://listrikindonesia.com/detail/21133/ruu-ebet-kembali-didorong-power-wheeling-jadi-titik-krusial', tingkat_bukti: 'media' },
   dpr_nuklir: { judul: 'Segera tuntaskan masalah aset radioaktif dan kelembagaan nuklir', media: 'DPR RI (Parlementaria)', url: 'https://www.dpr.go.id/kegiatan-dpr/berita/Segera-Tuntaskan-Masalah-Aset-Radioaktif-dan-Kelembagaan-Nuklir-68913', tingkat_bukti: 'resmi' },
   aksara: { judul: 'Komisi XII DPR RI warning proyek PLTN Babel, rekam jejak dipertanyakan', media: 'Aksara Newsroom', url: 'https://aksaranewsroom.id/2026/02/15/komisi-xii-dpr-ri-warning-proyek-pltn-babel-rekam-jejak-dipertanyakan/', tingkat_bukti: 'media' },
@@ -76,8 +77,8 @@ export function rakit() {
     komisi: { nama: 'Komisi XII DPR RI', bidang: { id: 'Energi dan sumber daya mineral, lingkungan hidup, investasi', en: 'Energy and mineral resources, environment, investment' }, jumlah_kursi: 45, jumlah_terdaftar: anggota.length },
     fraksi: fr, anggota, sikap: SIKAP.sort((a, b) => b.tanggal.localeCompare(a.tanggal)), agenda: AGENDA.sort((a, b) => b.tanggal.localeCompare(a.tanggal)), sumber: SM,
     ruu_ebet: {
-      status: { id: 'Masuk daftar prioritas Prolegnas 2026; pembahasan disebut telah sampai tahap krusial tanpa menyebut tahap formalnya; target selesai 2026. Revisi UU Ketenagalistrikan menyusul setelahnya.', en: 'In the 2026 Prolegnas priority list; deliberations described as at a crucial stage without naming the formal stage; targeted to finish in 2026. The Electricity Law revision follows.' },
-      sumber_id: 'dpr_ebet', tanggal: '2026-08-14',
+      status: { id: 'Belum disahkan per 22 Desember 2026; target selesai 2026 kemungkinan besar tidak tercapai. RUU Migas lebih dulu diprioritaskan (18 September 2026). Revisi UU Ketenagalistrikan menyusul sesudahnya.', en: 'Not passed as of 22 December 2026; the 2026 completion target will most likely be missed. The Oil and Gas Bill was prioritised first (18 September 2026). The Electricity Law revision follows.' },
+      sumber_id: 'cnbc_ebet', tanggal: '2026-12-22',
       catatan: { id: 'Sumber berbeda soal power wheeling: Parlementaria menyebut RUU dimaksudkan memperjelas aturannya, sedangkan pembahasan RDPU 8 September 2026 mencatat power wheeling belum masuk draf dan perlu dirumuskan ulang.', en: 'Sources differ on power wheeling: Parlementaria says the bill is meant to clarify its rules, while the 8 September 2026 hearing notes it is not yet in the draft and needs redesign.' },
     },
     meta: {

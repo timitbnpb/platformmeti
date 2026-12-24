@@ -22,3 +22,11 @@ test("keandalan: 16 sistem, RM 10 tahun, tren 2015-2024, tanpa SAIDI per UID", (
   assert.equal(d.tren_nasional.at(-1).saidi_jam, 5.34);
   assert.ok(d.celah.some((c) => /UID/.test(c)));
 });
+
+// paket pemda dan indeks perizinan harus dibangun ulang tiap daftar RUED berubah
+test("RUED di perizinan dan paket pemda sama dengan rued.json", () => {
+  const rued = new Map(j("rued.json").baris.map((r) => [r.kode, r.perda]));
+  const izin = j("perizinan_provinsi.json").baris.filter((r) => r.komponen.rued.nilai).map((r) => [r.kode, r.komponen.rued.nilai.perda]);
+  const pemda = j("paket_pemda.json").provinsi.filter((r) => r.rued).map((r) => [r.kode, r.rued.perda]);
+  for (const d of [izin, pemda]) assert.deepEqual(new Map(d.sort()), new Map([...rued].sort()));
+});

@@ -1,14 +1,14 @@
 {
  "jenis": "bulanan",
  "periode": "2026-04",
- "dibekukan": "2026-11-08",
+ "dibekukan": "2026-12-25",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
  "ubin": {
   "mw_baru": null,
   "proyek_cod": null,
-  "regulasi": 1,
+  "regulasi": 2,
   "berita": 0,
   "tender": 0
  },
@@ -22,8 +22,8 @@
    0
   ],
   "regulasi": [
-   1,
-   0
+   2,
+   1
   ],
   "tender": [
    0,
@@ -38,6 +38,12 @@
    "judul": "Pengadaan Minyak Bumi, Bahan Bakar Minyak, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional",
    "tanggal": "2026-04-30",
    "jenis": "perpres"
+  },
+  {
+   "id": "permen-klhk-6-2026",
+   "judul": "Tata Cara Perdagangan Karbon Melalui Offset Emisi Gas Rumah Kaca Sektor Kehutanan",
+   "tanggal": "2026-04-06",
+   "jenis": "permen"
   }
  ],
  "berita": [],
@@ -46,25 +52,25 @@
   "pengembang": {
    "jumlah_pengembang": 58,
    "atas": 10,
-   "porsi_atas_persen": 78.5,
-   "mw_bernama": 31009,
+   "porsi_atas_persen": 79,
+   "mw_bernama": 30819,
    "mw_semua": null,
    "proyek_bernama": 138,
-   "proyek_ber_mw": 439,
+   "proyek_ber_mw": 440,
    "baris": [
     {
      "peringkat": 1,
      "nama": "PT Kayan Hydro Energy",
      "mw": 10375,
      "proyek": 6,
-     "porsi_persen": 33.5
+     "porsi_persen": 33.7
     },
     {
      "peringkat": 2,
      "nama": "PT PLN (Persero)",
      "mw": 5200,
      "proyek": 42,
-     "porsi_persen": 16.8
+     "porsi_persen": 16.9
     },
     {
      "peringkat": 3,
@@ -97,7 +103,7 @@
     {
      "peringkat": 7,
      "nama": "PT PLN Nusantara Power PT",
-     "mw": 962,
+     "mw": 964,
      "proyek": 7,
      "porsi_persen": 3.1
     },
@@ -120,14 +126,14 @@
      "nama": "PT. Inalum",
      "mw": 603,
      "proyek": 2,
-     "porsi_persen": 1.9
+     "porsi_persen": 2
     },
     {
      "peringkat": 11,
      "nama": "INCO",
-     "mw": 467,
+     "mw": 437,
      "proyek": 3,
-     "porsi_persen": 1.5
+     "porsi_persen": 1.4
     },
     {
      "peringkat": 12,
@@ -272,78 +278,16 @@
      "tanggal": "2026-11-07",
      "dilaporkan_media": true,
      "sumber_url": "https://en.wikipedia.org/wiki/List_of_power_stations_in_Indonesia"
-    },
-    {
-     "id": "wb_P040524",
-     "nama": "Java Power Distribution Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P040524"
-    },
-    {
-     "id": "wb_P121003",
-     "nama": "ID - Chiller Energy Efficiency Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P121003"
-    },
-    {
-     "id": "wb_P128568",
-     "nama": "ID-Renewable Energy for Electrification Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P128568"
-    },
-    {
-     "id": "wb_P036044",
-     "nama": "Eastern Indonesia Renewable Energy Development Project",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P036044"
-    },
-    {
-     "id": "wb_P171353",
-     "nama": "Indonesia Energy Transition Development Policy Loan",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P171353"
-    },
-    {
-     "id": "wb_P093047",
-     "nama": "Electricity Access for Rural Transformation",
-     "status": "dibatalkan",
-     "mw": null,
-     "tanggal": "2026-11-07",
-     "dilaporkan_media": false,
-     "sumber_url": "https://projects.worldbank.org/en/projects-operations/project-detail/P093047"
     }
    ],
    "catatan": "Jumlah per tahun = judul berita bernada batal, mundur, atau tunda; bukan jumlah proyek."
   },
   "terbuka": {
    "total": 548,
-   "dengan_nilai": 67,
+   "dengan_nilai": 66,
    "dengan_ppa": 0,
    "alasan_ppa": "Tidak ada kolom PPA publik di data proyek; PPA umumnya rahasia.",
    "baris": [
-    {
-     "id": "wb_P501217",
-     "nama": "Indonesia Sustainable Least-cost Electrification-2 (ISLE-2) Operation",
-     "nilai": 90000000000,
-     "satuan": "USD",
-     "jenis": "dilaporkan",
-     "mw": null
-    },
     {
      "id": "wb_P115199",
      "nama": "Public Expenditure Support Facility (DPL-DDO)",
@@ -434,7 +378,7 @@
     },
     {
      "id": "wb_P003979",
-     "nama": "Rural Electrification Project (02)",
+     "nama": "Rural Electrification Project (02) (P003979)",
      "nilai": 398000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
@@ -452,6 +396,14 @@
      "id": "wb_P004021",
      "nama": "Second Power Transmission and Distribution Project",
      "nilai": 373000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P003875",
+     "nama": "Paiton Thermal Power Project",
+     "nilai": 354000000,
      "satuan": "USD",
      "jenis": "dilaporkan",
      "mw": null

@@ -5,6 +5,7 @@
 // Sintesis buatan sendiri diberi label "Analisis METI (Hipotesis)". Tanpa jaringan saat bangun: sumber web sudah dibaca dan dicatat di sini.
 // Pakai: node scripts/pipa/topik_bayu.mjs [--selftest]
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { bersih as rapikan } from './topik_bersih.mjs';
 import { fileURLToPath } from 'node:url';
 import { perdalam } from './topik_dalam_bayu.mjs';
 import { tambahJalanModel } from './topik_jalan_lib.mjs';
@@ -47,7 +48,7 @@ export const SUMBER = {
   pm_tl: S('Tanah Laut wind power project delayed amid permitting setbacks (isi berbayar; hanya judul dibaca)', 'Petromindo', 'https://www.petromindo.com/news/article/tanah-laut-wind-power-project-delayed-amid-permitting-setbacks', HARI, null, 'media'),
   mongabay_np: S('Refleksi dari Monumen Kegagalan Proyek Energi Bersih di Bali (26 Okt 2020)', 'Mongabay Indonesia', 'https://www.mongabay.co.id/2020/10/26/refleksi-dari-monumen-kegagalan-proyek-energi-bersih-di-bali/', HARI, 2020, 'media'),
   esdm_pandan: S('Tamasya Energi Hibrida di Daerah Istimewa (tanggal artikel tidak terbaca)', 'Kementerian ESDM', 'https://esdm.go.id/id/media-center/arsip-berita/tamasya-energi-hibrida-di-daerah-istimewa', HARI, null, 'resmi'),
-  antara_sk: S('Pemkab Sukabumi dukung penambahan kuota kapasitas PLTB dari 60 MW jadi 150 MW (6 Jun 2023)', 'ANTARA Megapolitan', 'https://megapolitan.antaranews.com/berita/245658/pemkab-sukabumi-dukung-penambahan-kuota-kapasitas-pltb-dari-60-mw-jadi-150-mw', HARI, 2023, 'media'),
+  zb_sk: S('UPC Sukabumi Bayu Energi and PTPN VIII extend cooperation and seek a 150MW Sukabumi wind quota (4 Mar 2023)', 'zonaebt.com', 'https://zonaebt.com/build-a-strong-strategic-partnership-upcsukabumi-bayu-energi-and-ptpn-viiiextend-the-cooperation-agreement-andmutually-seek-sukabumi-wind-farmcapacity-quota-of-150mw/', HARI, 2023, 'media'),
   iir_sk: S('UPC Renewables negotiates PPA for Sukabumi windfarm in Indonesia (30 Nov 2022)', 'Industrial Info Resources', 'https://www.industrialinfo.com/news/article/upc-renewables-negotiates-ppa-for-sukabumi-windfarm-in-indonesia--316223', HARI, 2022, 'media'),
   wiki_ltwp: S('Lake Turkana Wind Power', 'Wikipedia (ringkasan berbagai laporan media Kenya)', 'https://en.wikipedia.org/wiki/Lake_Turkana_Wind_Power', HARI, 2025, 'via-pihak-ketiga', 'CC BY-SA 4.0'),
   ea_ltwp: S('Kenyans face higher bills over $54m fine in stalled wind power line project (hanya judul dibaca)', 'The EastAfrican', 'https://www.theeastafrican.co.ke/tea/business-tech/kenyans-face-higher-bills-over-54m-fine-in-stalled-wind-power-line-project-1375976', HARI, null, 'media'),
@@ -383,30 +384,30 @@ const KASUS_GAGAL = [
   {
     id: 'sukabumi', nama: 'PLTB Sukabumi (UPC Renewables)', jenis: 'mundur', negara: 'ID', lokasi: t('Ciemas, Sukabumi, Jawa Barat', 'Ciemas, Sukabumi, West Java'),
     profil: [
-      { label: t('Kapasitas diajukan', 'Capacity proposed'), nilai: t('60 MW lalu diminta 150 MW (Juni 2023)', '60 MW, then 150 MW requested (June 2023)') },
+      { label: t('Kapasitas diajukan', 'Capacity proposed'), nilai: t('150 MW; kuota sebesar itu masih diupayakan (Maret 2023)', '150 MW; a quota of that size was still being sought (March 2023)') },
       { label: t('Pengembang', 'Developer'), nilai: 'PT UPC Sukabumi Bayu Energi / UPC Renewables Indonesia' },
       { label: t('Angin terukur', 'Measured wind'), nilai: t('7,0 m/s di Sukabumi (30-50 m, 2017)', '7.0 m/s at Sukabumi (30-50 m, 2017)') },
       { label: t('Status di RUPTL 2025-2034', 'Status in RUPTL 2025-2034'), nilai: t('tidak tercantum di tabel PLTB (EST dari pembacaan tabel)', 'not in the wind table (EST from reading the table)') },
     ],
     kronologi: [
       { tanggal: '2022-11-30', teks: t('UPC Renewables disebut masuk tahap negosiasi PPA dengan PLN (Industrial Info).', 'UPC Renewables reported to be in PPA negotiation with PLN (Industrial Info).') },
-      { tanggal: '2023-06-06', teks: t('Pemkab Sukabumi mendukung permintaan UPC menaikkan kuota dari 60 ke 150 MW; lokasi di kawasan UNESCO Global Geopark Ciletuh-Palabuhanratu.', 'Sukabumi regency backs UPC request to raise the quota from 60 to 150 MW; site inside the UNESCO Global Geopark Ciletuh-Palabuhanratu.') },
+      { tanggal: '2023-03-04', teks: t('UPC Sukabumi Bayu Energi dan PTPN VIII memperpanjang kerja sama dan mengupayakan kuota 150 MW; proyek dikaitkan dengan UNESCO Global Geopark Ciletuh-Palabuhanratu.', 'UPC Sukabumi Bayu Energi and PTPN VIII extend their cooperation and seek a 150 MW quota; the project is linked to the UNESCO Global Geopark Ciletuh-Palabuhanratu.') },
       { tanggal: '2023-12-13', teks: t('ETP mencatat gardu 70 kV terdekat di Pelabuhan Ratu dan menyebut perlu saluran sub-transmisi lebih dari 20 km.', 'ETP notes the nearest 70 kV substation at Pelabuhan Ratu and a sub-transmission line of more than 20 km.') },
       { tanggal: '2025-05-26', teks: t('RUPTL 2025-2034 tidak memuat PLTB Sukabumi pada tabel bayunya.', 'RUPTL 2025-2034 does not list Sukabumi in its wind table.') },
     ],
     sebab: [
       t('PPA belum tercapai walau negosiasi dilaporkan sejak 2022; tanpa tempat di RUPTL tidak ada jalur pengadaan PLN.', 'No PPA despite negotiation reported since 2022; without a RUPTL slot there is no PLN procurement path.'),
       t('Jaringan: saluran sub-transmisi lebih dari 20 km ke gardu yang harus punya feeder kosong (ETP).', 'Grid: a sub-transmission line of more than 20 km to a substation that must have a free feeder (ETP).'),
-      t('Lahan dan tata ruang: lokasi di dalam kawasan geopark UNESCO sehingga perizinan dan tata ruang menjadi kunci (ANTARA).', 'Land and spatial plan: site inside a UNESCO geopark, so permits and zoning are decisive (ANTARA).'),
+      t('Lahan dan tata ruang: lokasi di dalam kawasan geopark UNESCO sehingga perizinan dan tata ruang menjadi kunci.', 'Land and spatial plan: site inside a UNESCO geopark, so permits and zoning are decisive.'),
     ],
-    terdampak: t('Sistem Jawa-Bali yang butuh pasokan terbarukan, pengembang yang menanggung biaya pengembangan sejak 2015, dan pemda yang sudah memberi dukungan perizinan.', 'The Java-Bali system that needs renewable supply, a developer bearing development costs since 2015, and the local government that has offered permitting support.'),
+    terdampak: t('Sistem Jawa-Bali yang butuh pasokan terbarukan, pengembang yang menanggung biaya pengembangan sejak 2015, dan pemilik lahan mitra (PTPN VIII).', 'The Java-Bali system that needs renewable supply, a developer bearing development costs since 2015, and the land partner (PTPN VIII).'),
     seharusnya: H('PLN dan ESDM menyatakan jelas apakah Sukabumi masuk jalur pengadaan atau tidak, dan memilih jalur lelang atau penunjukan agar investor tidak menunggu tanpa kepastian.', 'PLN and ESDM should state clearly whether Sukabumi is in the procurement path or not, choosing tender or direct selection so investors do not wait without certainty.'),
     tanda_bahaya: [
-      t('Kuota diminta naik tanpa PPA dan tanpa slot RUPTL.', 'Quota raised without a PPA and without a RUPTL slot.'),
+      t('Kuota diupayakan tanpa PPA dan tanpa slot RUPTL.', 'Quota sought without a PPA and without a RUPTL slot.'),
       t('Target selesai (2024 menurut pemberitaan) lewat tanpa konstruksi.', 'Target completion (2024 per reporting) passes without construction.'),
     ],
     faktor: { ppa_tarif: true, jaringan: true, lahan_izin: true },
-    sumber: ['iir_sk', 'antara_sk', 'etp1', 'ruptl'], hak_jawab: true, hak_jawab_catatan: HAK,
+    sumber: ['iir_sk', 'zb_sk', 'etp1', 'ruptl'], hak_jawab: true, hak_jawab_catatan: HAK,
   },
   {
     id: 'nusa-penida', nama: 'PLTB Puncak Mundi, Nusa Penida (skala kecil)', jenis: 'mati', negara: 'ID', lokasi: t('Nusa Penida, Bali', 'Nusa Penida, Bali'),
@@ -663,6 +664,7 @@ function bangunDasar() {
     { tanggal: '2025-05-26', judul: t('Kepmen RUPTL 2025-2034 disahkan', 'RUPTL 2025-2034 decree approved'), url: SUMBER.ruptl.url },
     { tanggal: '2025-07-01', judul: t('PLN dilaporkan menimbang terminasi PLTB Tanah Laut', 'PLN reported to weigh termination of Tanah Laut wind farm'), url: SUMBER.bt_tl.url },
     { tanggal: '2026-01-01', judul: t('Target COD tahun 2026 di RUPTL (Bayu Sumatera tahap pertama dan Tanah Laut, skenario RE Base)', 'RUPTL COD target year 2026 (Bayu Sumatera first stage and Tanah Laut, RE Base scenario)'), url: SUMBER.ruptl.url },
+    { tanggal: '2026-12-07', judul: t('PPA dua PLTB Sulawesi Selatan 70 MW dan 60 MW diteken', 'PPAs signed for two South Sulawesi wind farms, 70 MW and 60 MW'), url: 'https://katadata.co.id/berita/energi/6b1649e0331ab/pln-teken-ppa-2-proyek-pltb-130-mw-perkuat-pasokan-energi-bersih-sulawesi' },
     { tanggal: '2028-01-01', judul: t('Target COD tahun 2028 di RUPTL (PLTB Banten 100 MW dan Bayu Sumatera tahap kedua)', 'RUPTL COD target year 2028 (Banten 100 MW and Bayu Sumatera second stage)'), url: SUMBER.ruptl.url },
     { tanggal: '2029-01-01', judul: t('Target COD tahun 2029 sampai 2030 di RUPTL (PLTB Banten 180 MW, status tidak diketahui)', 'RUPTL COD target years 2029 to 2030 (Banten 180 MW, status unknown)'), url: SUMBER.ruptl.url },
   ], catatan: t('Entri berdata tahun saja memakai 1 Januari sebagai penanda; tanggal tepat tidak disebut sumber.', 'Entries with year-only data use 1 January as a marker; exact dates are not stated by the sources.') };
@@ -740,7 +742,7 @@ function bangunDasar() {
     t('Transaksi: Bisnis.com (8 Des 2023) melaporkan PLTB Sidrap hendak diakuisisi BREN dengan investasi proyek Rp2,3 triliun; penyelesaian akuisisi tidak diverifikasi. Industrial Info Resources (30 Nov 2022) melacak 12 proyek angin UPC Renewables lain di Indonesia senilai USD 1,45 miliar.', 'Transactions: Bisnis.com (8 Dec 2023) reported that BREN planned to acquire the Sidrap wind farm, with project investment of IDR 2.3 trillion; completion of the acquisition was not verified. Industrial Info Resources (30 Nov 2022) tracked 12 other UPC Renewables wind projects in Indonesia worth USD 1.45 billion.'),
     t('Pembanding luar negeri: Orsted mencatat penurunan nilai DKK 28,4 miliar pada sembilan bulan 2023 (DKK 19,9 miliar untuk Ocean Wind 1) dan menghentikan Hornsea 4 pada 2025.', 'Foreign comparators: Orsted booked DKK 28.4 billion of impairments in nine months of 2023 (DKK 19.9 billion for Ocean Wind 1) and stopped Hornsea 4 in 2025.'),
   ] };
-  bab['27'] = { tipe: 'teks', sumber: ['etp1', 'esdm_sidrap', 'wiki_ltwp', 'antara_sk'], paragraf: [
+  bab['27'] = { tipe: 'teks', sumber: ['etp1', 'esdm_sidrap', 'wiki_ltwp', 'zb_sk'], paragraf: [
     t('Manfaat: pengganti diesel (Tolo menghemat Rp577 per kWh dibanding PLTD), emisi operasi nol, dan lapangan kerja (Sidrap 709 pekerja, 95 persen WNI). Risiko yang harus ditelaah: kematian burung dan kelelawar, bising, bayangan kedip, keselamatan, dan dampak pada penghidupan; ETP mencatat belum ada pedoman khusus Indonesia dan jarak minimum ke permukiman belum ditetapkan.', 'Benefits: displacing diesel (Tolo saves IDR 577 per kWh against diesel plants), zero operating emissions and jobs (Sidrap 709 workers, 95 percent Indonesian). Risks to assess: bird and bat deaths, noise, shadow flicker, safety and livelihood impacts; ETP notes there is no Indonesia-specific guideline and no minimum distance to settlements has been set.'),
     t('Hak masyarakat dan pengamanan: Lake Turkana digugat atas lahan (Oktober 2014; pengadilan menolak menghentikan proyek November 2016) dan Bank Dunia mundur pada 2012; PLTB Sukabumi berada di kawasan geopark UNESCO sehingga tata ruang dan konservasi menjadi kunci. Konsultasi desa dan kompensasi lahan perlu didokumentasikan sebelum pembebasan.', 'Community rights and safeguards: Lake Turkana faced a land lawsuit (October 2014; the court declined to halt the project in November 2016) and the World Bank withdrew in 2012; the Sukabumi project sits in a UNESCO geopark so zoning and conservation are decisive. Village consultation and land compensation should be documented before acquisition.'),
   ] };
@@ -748,11 +750,11 @@ function bangunDasar() {
     t('Lapangan kerja: Sidrap memakai 709 pekerja saat konstruksi (95 persen WNI); Lake Turkana 2.500 saat konstruksi dan 200 tetap. ETP menilai tenaga kerja Indonesia belum punya kompetensi untuk pembangunan besar karena baru sekitar 154 MW terpasang, dan menyarankan program alih pengetahuan.', 'Jobs: Sidrap used 709 workers in construction (95 percent Indonesian); Lake Turkana 2,500 in construction and 200 permanent. ETP judges the Indonesian workforce lacks competencies for large roll-out as only about 154 MW is installed, and recommends knowledge-transfer programmes.'),
     t('Sertifikasi: Permen ESDM 30/2006 pernah menetapkan standar kompetensi tenaga teknik PLTB tetapi berstatus dicabut di basis regulasi METI; standar penggantinya tidak diverifikasi. Pelatihan dan LSP terkait tercantum di lapisan Pelatihan.', 'Certification: Permen ESDM 30/2006 once set competence standards for wind technicians but is revoked in the METI regulation base; its replacement was not verified. Related training and professional certification bodies are in the Training layer.'),
   ] };
-  bab['29'] = { tipe: 'tabel', per: 6, sumber: ['etp1', 'wiki_ltwp', 'ci_h4', 'cms_ar6', 'antara_sk'], kolom: [
+  bab['29'] = { tipe: 'tabel', per: 6, sumber: ['etp1', 'wiki_ltwp', 'ci_h4', 'cms_ar6', 'zb_sk'], kolom: [
     { k: 'isu', l: t('Isu', 'Issue') }, { k: 'sisi_a', l: t('Sisi pendukung', 'Supporting side') }, { k: 'sisi_b', l: t('Sisi yang mempertanyakan', 'Questioning side') },
   ], baris: [
     { isu: t('TKDN bayu', 'Wind local content'), sisi_a: t('melindungi industri dan lapangan kerja dalam negeri (Permenperin 48/2010 dan perubahannya)', 'protects domestic industry and jobs (Industry Reg. 48/2010 and amendments)'), sisi_b: t('komponen utama belum ada pabriknya sehingga TKDN dini bisa menghambat pasokan dan bankability (ETP)', 'main components have no factory yet so early local content may block supply and bankability (ETP)') },
-    { isu: t('Proyek di kawasan konservasi', 'Projects in conservation areas'), sisi_a: t('Pemkab Sukabumi mendukung perizinan dan tata ruang untuk PLTB di Ciemas', 'Sukabumi regency supports permits and zoning for the Ciemas wind farm'), sisi_b: t('ETP mewajibkan telaah dampak biodiversitas dan kawasan konservasi sebelum tapak dipilih', 'ETP requires biodiversity and conservation-area assessment before site selection') },
+    { isu: t('Proyek di kawasan konservasi', 'Projects in conservation areas'), sisi_a: t('pengembang PLTB di Ciemas menggagas pusat wisata petualangan bersama geopark', 'the Ciemas wind developer proposes an adventure tourism centre with the geopark'), sisi_b: t('ETP mewajibkan telaah dampak biodiversitas dan kawasan konservasi sebelum tapak dipilih', 'ETP requires biodiversity and conservation-area assessment before site selection') },
     { isu: t('Lepas pantai: biaya vs potensi', 'Offshore: cost vs potential'), sisi_a: t('AR6 Inggris kliring GBP 58,87/MWh dan potensi Indonesia 94,2 GW (BBSP KEBTKE)', 'UK AR6 cleared at GBP 58.87/MWh and Indonesian potential is 94.2 GW (BBSP KEBTKE)'), sisi_b: t('Orsted membatalkan Hornsea 4 dan Ocean Wind karena biaya; biaya terpasang USD 2.852/kW', 'Orsted cancelled Hornsea 4 and Ocean Wind over costs; installed cost USD 2,852/kW') },
     { isu: t('Proyek besar di wilayah terpencil', 'Large projects in remote areas'), sisi_a: t('Lake Turkana menghemat bahan bakar hingga USD 120 juta per tahun (perkiraan)', 'Lake Turkana saves up to USD 120 million of fuel a year (estimate)'), sisi_b: t('denda keterlambatan KSh14,5 miliar dan gugatan lahan; Bank Dunia mundur 2012 soal kelebihan daya', 'KSh14.5 billion delay penalties and a land lawsuit; World Bank withdrew in 2012 over excess power') },
   ] };
@@ -801,7 +803,7 @@ function bangunDasar() {
     { judul: SUMBER.iesr.judul, penerbit: 'IESR', tahun: '2025', url: SUMBER.iesr.url },
   ] };
   bab['38'] = { tipe: 'teks', paragraf: [
-    t(`Metode: angka resmi dan data repo dihitung ulang tanpa suntingan tangan (faktor kapasitas, rasio, investasi per MW diberi label EST). Teks kasus ditulis dari sumber web yang dibaca ${HARI} (UA METI-Network-research/0.1, robots dibaca, jeda 2 detik, berhenti pada 403/429); sumber yang gagal dibaca penuh (EastAfrican 403, Petromindo berbayar) hanya dipakai judulnya dan ditandai.`, `Method: official figures and repo data are recomputed without hand edits (capacity factor, ratio, investment per MW are labelled EST). Case texts were written from web sources read on ${HARI} (METI-Network-research/0.1 UA, robots read, 2 second delay, stop on 403/429); sources that could not be read in full (EastAfrican 403, Petromindo paywall) are used by headline only and flagged.`),
+    t(`Metode: angka resmi dan data METI dihitung ulang tanpa suntingan tangan (faktor kapasitas, rasio, investasi per MW diberi label EST). Teks kasus ditulis dari sumber web yang dibaca ${HARI}; sumber yang tidak terbaca penuh (misalnya artikel berbayar) hanya dipakai judulnya dan ditandai.`, `Method: official figures and repo data are recomputed without hand edits (capacity factor, ratio, investment per MW are labelled EST). Case texts were written from web sources read on ${HARI}; sources that could not be read in full (for example paywalled articles) are used by headline only and flagged.`),
     t('Celah: (1) kecepatan angin rata-rata per provinsi tidak tersedia terbuka (Global Wind Atlas tanpa API ringkasan; unduhan raster ratusan MB tidak dilakukan); (2) kapasitas serap EBT variabel per sistem PLN tidak ditemukan sebagai dokumen terbuka; (3) tarif dan nilai investasi Tolo, serta faktor kapasitas resmi, tidak ditemukan; (4) PLTB Samas (Bantul) dan Lombok Timur 115 MW: tidak ada sumber yang menunjukkan kegagalan atau kemajuan, jadi tidak dimasukkan sebagai kasus; (5) Thailand, India, Chile ditulis ringkas dari ringkasan pihak ketiga; (6) angka denda Lake Turkana berbeda antarsumber dan belum direkonsiliasi; (7) data GEM untuk proyek Indonesia punya koordinat dan status yang tidak cocok (lihat bab 10).', 'Gaps: (1) mean wind speed per province is not openly available (Global Wind Atlas has no summary API; the raster download of hundreds of MB was not done); (2) variable renewable absorption capacity per PLN system was not found as an open document; (3) Tolo tariff and investment value, and official capacity factors, were not found; (4) PLTB Samas (Bantul) and Lombok Timur 115 MW: no source shows failure or progress, so they are not included as cases; (5) Thailand, India and Chile are written briefly from third-party summaries; (6) the Lake Turkana penalty figures differ across sources and are not reconciled; (7) GEM data for Indonesian projects have mismatched coordinates and status (see chapter 10).'),
   ] };
   bab['39'] = { tipe: 'kasus', butir: KASUS_BERHASIL, catatan: t('Hanya dua PLTB utilitas yang berhasil beroperasi di Indonesia (Sidrap, Tolo); pembanding luar negeri melengkapi tiga sampai lima contoh.', 'Only two utility wind farms operate successfully in Indonesia (Sidrap, Tolo); foreign comparators complete the three to five examples.') };
@@ -831,7 +833,7 @@ function bangunDasar() {
   };
 }
 
-export function bangun() { return tambahJalanModel(perdalam(bangunDasar(), SUMBER), 'bayu'); }
+export function bangun() { return rapikan(tambahJalanModel(perdalam(bangunDasar(), SUMBER), 'bayu')); }
 
 /* ---------- pemeriksaan bentuk (dipakai --selftest dan tests/topik_bayu.test.mjs) ---------- */
 export function periksa(D) {

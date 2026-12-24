@@ -164,8 +164,8 @@ function rincian() {
 
 /* ---- dicek dengan angka terbitan PLN ---- */
 function cek() {
-  let rows = S.E.kiriman_terbit || [];
-  if (S.sel?.tipe === "sis") { const ps = new Set(provSis(S.sel.id)); rows = rows.filter((r) => r.kami && (ps.has(String(r.kami.dari)) || ps.has(String(r.kami.ke)))); }
+  let rows = (S.E.kiriman_terbit || []).filter((r) => r.kami && (r.terbit_mw ?? r.mw) != null); // hanya baris yang punya kedua angka
+  if (S.sel?.tipe === "sis") { const ps = new Set(provSis(S.sel.id)); rows = rows.filter((r) => ps.has(String(r.kami.dari)) || ps.has(String(r.kami.ke))); }
   const sbd = { langsung: "kj.al.cek.langsung", tidak: "kj.al.cek.tidak", berlawanan: "kj.al.cek.lawan" };
   const isi = rows.map((r) => {
     const kami = r.kami, mw = r.terbit_mw ?? r.mw, balik = mw < 0, a = (balik ? r.ke : r.dari) ?? "-", b = (balik ? r.dari : r.ke) ?? "-", tg = r.tanggal_terbit || r.tgl;

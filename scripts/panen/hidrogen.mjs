@@ -5,6 +5,7 @@
 // proyek, global/potensi_atlas, biaya_bangun, pendanaan_internasional, organisasi, regulasi), tidak disalin.
 // Pakai: --bangun | --selftest | --cek-url (HEAD tiap sumber lewat _panen_sopan: UA sopan, robots, jeda >= 2 dtk, stop 403/429)
 import fs from 'node:fs';
+import { bersih } from '../pipa/topik_bersih.mjs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
@@ -92,7 +93,7 @@ const TURUNAN = {
 
 /* ---------- 5. Pemakaian ---------- */
 const PEMAKAIAN = [
-  { k: 'pupuk', ikon: 'industri', angka: L('4 juta ton per tahun', '4 Mt a year'), ket: L('Permintaan hidrogen Indonesia 2024 hampir seluruhnya hidrogen abu-abu untuk pupuk (amonia) dan kilang; di Asia Tenggara hampir separuh permintaan hidrogen adalah amonia.', 'Indonesia\'s 2024 hydrogen demand is almost all grey hydrogen for fertiliser (ammonia) and refineries; in Southeast Asia nearly half of hydrogen demand is ammonia.'), org: ['en_5455f1bbf9', 'p_b1c52ad7b0'], sumber_ids: ['dpr', 'ghr25sea'], tingkat_bukti: 'resmi' },
+  { k: 'pupuk', ikon: 'industri', angka: L('1,75 juta ton per tahun', '1.75 Mt a year'), ket: L('Konsumsi hidrogen Indonesia menurut Kementerian ESDM (Februari 2026), 88 persen untuk urea; hampir seluruhnya hidrogen abu-abu. IEA memperkirakan sekitar 1,4 juta ton (2024); angka 4 juta ton dalam ringkasan DPR sama dengan total Asia Tenggara menurut IEA.', 'Indonesian hydrogen consumption per the Energy Ministry (February 2026), 88 percent for urea; almost all of it grey. The IEA puts it at about 1.4 Mt (2024); the 4 Mt in a DPR brief equals the IEA total for Southeast Asia.'), org: ['en_5455f1bbf9', 'p_b1c52ad7b0'], sumber_ids: ['esdm175', 'ghr25sea', 'dpr'], tingkat_bukti: 'media' },
   { k: 'pltu', ikon: 'petir', angka: L('Uji PLTU Suralaya 5 sampai 7', 'Suralaya units 5 to 7 trial'), ket: L('MHI dan PLN Indonesia Power (1 November 2022): tiga studi, yaitu amonia di PLTU Suralaya, biomassa Suralaya, dan hidrogen di PLTGU Tanjung Priok; uji co-firing amonia direncanakan di Suralaya unit 5 sampai 7. Hasil uji tidak ditemukan.', 'MHI and PLN Indonesia Power (1 November 2022): three studies, ammonia at the Suralaya coal plant, Suralaya biomass, and hydrogen at the Tanjung Priok gas plant; an ammonia co-firing trial was planned at Suralaya units 5 to 7. No trial result found.'), org: ['p_5a2e7d0c63', 'in_c462bee334'], sumber_ids: ['mhi-pln', 'katadata-mhi'], tingkat_bukti: 'media' },
   { k: 'transportasi', ikon: 'mobil', angka: L('128 dari 203 ton', '128 of 203 t'), ket: L('SPBU hidrogen hijau PLN Senayan (21 Februari 2024) memakai hidrogen dari 22 GHP; 128 ton dari 203 ton dialokasikan untuk transportasi. Pertamina NRE merencanakan stasiun terpadu di SPBU Daan Mogot, Jakarta.', 'PLN\'s Senayan green hydrogen station (21 February 2024) uses hydrogen from the 22 GHP; 128 t of 203 t is allocated to transport. Pertamina NRE plans an integrated station at the Daan Mogot fuel station, Jakarta.'), org: ['p_5a2e7d0c63', 'p_10e0dde689'], sumber_ids: ['hrs', 'bisnis-hrs', 'petromindo-daan'], tingkat_bukti: 'media' },
   { k: 'baja', ikon: 'pabrik', angka: L('USD 5 sampai 7 lawan di bawah 1', 'USD 5 to 7 vs under 1'), ket: L('Krakatau Steel menilai hidrogen hijau kini sekitar USD 5 sampai 7 per kg, sedangkan baja butuh di bawah USD 1 per kg agar bersaing (kata pihak). Ada MoU pipa hidrogen dengan Pertamina NRE dan RAJA (Banten, Jawa Barat, November 2022).', 'Krakatau Steel puts green hydrogen at about USD 5 to 7/kg now, while steel needs under USD 1/kg to compete (the company\'s view). There is a hydrogen pipeline MoU with Pertamina NRE and RAJA (Banten, West Java, November 2022).'), org: ['p_10e0dde689'], sumber_ids: ['bcas-krakatau', 'pertamina-krakatau-pipa'], tingkat_bukti: 'kata-pihak' },
@@ -143,7 +144,7 @@ const KEBIJAKAN = {
   fase: [
     { k: 'inisiasi', dari: 2025, sampai: 2034 }, { k: 'pengembangan', dari: 2035, sampai: 2045 }, { k: 'akselerasi', dari: 2045, sampai: 2060 },
   ],
-  target_2060: { mt: 9.9, alternatif_mt: 11.7, sumber_id: 'ibp', tingkat_bukti: 'media' },
+  target_2060: { mt: 11.7, alternatif_mt: 9.9, sumber_id: 'rhanp', tingkat_bukti: 'resmi' },
   insentif: [
     { k: 'fiskal', status: 'belum', ket: L('Belum ada insentif fiskal khusus hidrogen menurut kajian DPR Oktober 2025.', 'No hydrogen-specific fiscal incentive yet per the DPR study of October 2025.'), sumber_id: 'dpr', tingkat_bukti: 'resmi' },
     { k: 'sertifikasi', status: 'disiapkan', ket: L('Belum ada standar sertifikasi (DPR 2025); Standar Hidrogen Indonesia disiapkan ESDM (2024).', 'No certification standard yet (DPR 2025); an Indonesian Hydrogen Standard is being prepared by ESDM (2024).'), sumber_id: 'dpr', tingkat_bukti: 'resmi' },
@@ -171,11 +172,11 @@ const ISU = [
   { id: 'i2', kat: 'biaya', pihak: L('PLN', 'PLN'), ket: L('Hidrogen hijau mahal; PLN meminta pemerintah meniru lelang Jepang, termasuk kewajiban membangun pabrik elektroliser di Indonesia.', 'Green hydrogen is expensive; PLN asks the government to copy Japan\'s auction, including a duty to build electrolyser factories in Indonesia.'), sumber_id: 'kompas-pln-mahal', tingkat_bukti: 'kata-pihak' },
   { id: 'i3', kat: 'kebijakan', pihak: L('Pusat Analisis DPR RI', 'DPR RI Analysis Centre'), ket: L('Belum ada insentif fiskal, standar sertifikasi, atau kewajiban pemanfaatan hidrogen.', 'No fiscal incentive, certification standard or use mandate for hydrogen yet.'), sumber_id: 'dpr', tingkat_bukti: 'resmi' },
   { id: 'i4', kat: 'permintaan', pihak: L('Pemberitaan Townsville', 'Townsville reporting'), ket: L('Proyek hidrogen tanpa pembeli dibatalkan; proyek dengan pembeli dekat (Kuqa, NEOM) maju. Pelajaran bagi proyek ekspor Indonesia.', 'Hydrogen projects without buyers are cancelled; those with nearby buyers (Kuqa, NEOM) advance. A lesson for Indonesian export projects.'), sumber_id: 'tville', tingkat_bukti: 'media' },
-  { id: 'i5', kat: 'jadwal', pihak: L('Direktori METI (energi_baru)', 'METI directory (energi_baru)'), ket: L('Pilot Ulubelu semula ditargetkan 2023, kini akhir 2026; GHP PLN sekitar 203 ton per tahun setara sekitar 0,005 persen permintaan 4 juta ton.', 'The Ulubelu pilot was first targeted for 2023, now end-2026; PLN GHPs at about 203 t/year are about 0.005 percent of the 4 Mt demand.'), sumber_id: 'ulu', tingkat_bukti: 'media' },
+  { id: 'i5', kat: 'jadwal', pihak: L('Direktori METI (energi_baru)', 'METI directory (energi_baru)'), ket: L('Pilot Ulubelu semula ditargetkan 2023, kini akhir 2026; GHP PLN sekitar 203 ton per tahun setara sekitar 0,012 persen dari konsumsi 1,75 juta ton.', 'The Ulubelu pilot was first targeted for 2023, now end-2026; PLN GHPs at about 203 t/year are about 0.012 percent of the 1.75 Mt consumption.'), sumber_id: 'ulu', tingkat_bukti: 'media' },
   { id: 'i6', kat: 'teknologi', pihak: L('Tinjauan teknoekonomi', 'Techno-economic review'), ket: L('Umur stack SOEC masih di bawah 20.000 jam dan AEM sekitar 5.000 jam, jauh di bawah AEL dan PEM (50.000 sampai 80.000 jam).', 'SOEC stack life is still under 20,000 h and AEM about 5,000 h, far below AEL and PEM (50,000 to 80,000 h).'), sumber_id: 'pmc-elektroliser', tingkat_bukti: 'via-pihak-ketiga' },
   { id: 'i7', kat: 'rantai', pihak: L('IEA', 'IEA'), ket: L('Tiongkok memegang hampir 60 persen kapasitas pabrik elektroliser dunia; pabrikan lokal Indonesia yang ditemukan baru satu (GPI) dan data TKDN tidak ditemukan.', 'China holds nearly 60 percent of world electrolyser manufacturing capacity; only one Indonesian maker was found (GPI) and no TKDN data.'), sumber_id: 'iea-ghr25-ringkas', tingkat_bukti: 'resmi' },
   { id: 'i8', kat: 'pasar', pihak: L('Korea JoongAng Daily', 'Korea JoongAng Daily'), ket: L('Lelang listrik hidrogen bersih Korea lemah dan pemberitahuan berikutnya dibatalkan; pembeli ekspor belum pasti.', 'Korea\'s clean hydrogen power auction was weak and the next notice was cancelled; export buyers are not certain.'), sumber_id: 'joongang-chps', tingkat_bukti: 'media' },
-  { id: 'i9', kat: 'data', pihak: L('ESDM dan media', 'ESDM and media'), ket: L('Dua angka kebutuhan hidrogen 2060 beredar (9,9 dan 11,7 juta ton per tahun) dan belum dipastikan mana yang resmi.', 'Two 2060 hydrogen demand figures circulate (9.9 and 11.7 Mt/year) and which one is official is unconfirmed.'), sumber_id: 'ibp', tingkat_bukti: 'media' },
+  { id: 'i9', kat: 'data', pihak: L('ESDM dan media', 'ESDM and media'), ket: L('Kebutuhan hidrogen 2060: 11,7 juta ton per tahun menurut paparan Kementerian ESDM; pemberitaan juga menyebut 9,9 juta ton.', '2060 hydrogen demand is 11.7 Mt a year per an Energy Ministry presentation; press reports also cite 9.9 Mt.'), sumber_id: 'ibp', tingkat_bukti: 'media' },
 ];
 
 const CELAH = [
@@ -188,13 +189,14 @@ const CELAH = [
   L('Metode, kandungan lokal, dan harga elektroliser GPI tidak disebut; belum ada sumber tentang TKDN elektroliser.', 'GPI electrolyser type, local content and price are not stated; no source on electrolyser TKDN.'),
 ];
 
-export function bangun() {
+export function bangun() { return bersih(bangunMentah()); }
+function bangunMentah() {
   return {
     lapis: 'hidrogen', dibangun_pada: T,
     catatan: L('Benih modul /hidrogen. Data yang sudah ada dirujuk saat runtime, tidak disalin. Tiap butir membawa sumber dan tingkat bukti; angka hitungan METI ditandai.', 'Seed for the /hidrogen module. Existing data is referenced at runtime, not copied. Every item carries a source and evidence level; METI arithmetic is marked.'),
     sumber: SUMBER,
     rujukan: { energi_baru: ['h2-rhan', 'h2-pln21', 'h2-ulubelu', 'h2-gresik', 'h2-pertamina-mitsubishi'], pemasok_segmen: 'hidrogen', topik: 'hidrogen', biaya_bangun: 'celah', pendanaan_internasional: BIAYA.pendanaan_ids, potensi_atlas: 'global/potensi_atlas.json', proyek: 'proyek.json' },
-    kunci: { permintaan_mt_2024: 4, pln_ton_tahun: 203, lcoh_usd_kg: [4.3, 8.3], target_2060_mt: 9.9, kpi_2026_ton: 200, sumber_ids: { permintaan: 'dpr', pln: 'hrs', lcoh: 'dpr', target: 'ibp', kpi: 'esdm-asta-cita' } },
+    kunci: { permintaan_mt_2024: 1.75, pln_ton_tahun: 203, lcoh_usd_kg: [4.3, 8.3], target_2060_mt: 11.7, kpi_2026_ton: 200, sumber_ids: { permintaan: 'esdm175', pln: 'hrs', lcoh: 'dpr', target: 'rhanp', kpi: 'esdm-asta-cita' } },
     lokasi: LOKASI, lokasi_potensial_jumlah: { n: 23, sumber_id: 'li-lokasi23', tingkat_bukti: 'media' },
     elektroliser: ELEKTROLISER, produksi: PRODUKSI, turunan: TURUNAN, pemakaian: PEMAKAIAN, ekspor: EKSPOR, biaya: BIAYA, kebijakan: KEBIJAKAN, dunia: DUNIA, isu: ISU, celah: CELAH,
   };

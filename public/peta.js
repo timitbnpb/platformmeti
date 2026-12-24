@@ -1,7 +1,7 @@
 /* /peta: peta nasional terpadu. Satu peta MapLibre, lapisan dinyalakan dari panel geser (inti/panel_geser.js), dimuat malas saat dinyalakan.
    Indeks lapisan = /data/peta_lapisan.json; adapter, legenda, dan pop-up = peta_lapis.js. Keadaan (lapisan, saringan, tampilan) ada di URL.
    INP: klik lapisan menyalakan chrome seketika, muat data + gambar peta menyusul lewat nanti(). */
-import { agregat } from "/inti/agregat_proyek.js";
+import { agregat, aktif, terbarukan } from "/inti/agregat_proyek.js";
 import { t, ada } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml, debounce } from "/inti/umum.js";
@@ -257,11 +257,13 @@ function gambarPanel() {
 }
 function gambarKepala() {
   const tp = L.get("proyek_terpadu"), rows = tp && tp.semua ? tp.semua.filter((r) => (!S.tek || r.tek === S.tek) && (!S.st || r.status === S.st)) : null;
-  const nOn = [...S.on].filter((id) => L.get(id).status === "siap").length, ag = rows && agregat(rows);
+  // E-37: tanpa ditunda dan dibatalkan; penyimpanan dan nuklir hanya bila dipilih di saringan
+  const inti = rows && rows.filter((r) => aktif(r) && (S.tek || terbarukan(r)));
+  const gw = (f) => (inti ? N(agregat(inti.filter(f)).mw / 1000, 1) : "-");
   khUbin("pnAngka", [
-    { ikon: "proyek", nilai: ag ? N(ag.jumlah) : "-", label: t("pn2.kh.proyek") },
-    { ikon: "petir", nilai: ag ? N(ag.mw / 1000, 1) : "-", satuan: "GW", label: t("pn2.kh.mw") },
-    { ikon: "peta", nilai: N(nOn), satuan: t("pn2.kh.dari", { m: N(ADA().length) }), label: t("pn2.kh.lapisan") },
+    { ikon: "proyek", nilai: inti ? N(inti.length) : "-", label: t("pn2.kh.proyek") },
+    { ikon: "petir", nilai: gw((r) => r.status === "beroperasi"), satuan: "GW", label: t("pn2.kh.mw_op") },
+    { ikon: "analisis", nilai: gw((r) => ["konstruksi", "izin", "perizinan", "rencana"].includes(r.status)), satuan: "GW", label: t("pn2.kh.mw_jalan") },
     { ikon: "wilayah", nilai: rows ? N(new Set(rows.map((r) => r.prov_kode).filter(Boolean)).size) : "-", satuan: t("pn2.kh.dari", { m: N(Object.keys(PROV).length) }), label: t("pn2.kh.provinsi") },
   ]);
   const j = $("pn-peta") && $("pn-peta").querySelector(".jm-ex-j");

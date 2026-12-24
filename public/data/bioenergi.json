@@ -1,6 +1,12 @@
 {
  "lapis": "bioenergi",
  "dibangun_pada": "2026-11-08",
+ "kapasitas": {
+  "mw": 3185,
+  "tahun": 2025,
+  "sumber": "Laporan Kinerja Ditjen EBTKE Tahun 2025",
+  "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf"
+ },
  "rujukan": {
   "note": "Berkas ini merujuk, tidak menyalin. Pembaca (public/bio_*.js) membuka berkas rujukan saat runtime.",
   "biomassa_provinsi": "riset/biomassa.json",
@@ -328,7 +334,7 @@
   },
   {
    "id": "kontan-cofiring",
-   "judul": "Pasokan biomassa co-firing PLN EPI (rujukan butir pemasok_lain)",
+   "judul": "Pasokan biomassa co-firing PLN EPI",
    "penerbit": "Kontan",
    "url": "https://industri.kontan.co.id/news/pln-epi-targetkan-pasokan-biomassa-co-firing-naik-jadi-407-juta-ton-pada-2027",
    "tahun": 2026,
@@ -449,6 +455,15 @@
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20230809/44/1683069/biodiesel-b35-sedot-dana-sawit-rp404-triliun-siapa-penikmatnya",
    "tahun": 2023,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
+   "id": "kontan-pmk9",
+   "judul": "Inilah tarif ekspor sawit terbaru mulai 2 Maret 2026, CPO jadi 12,5%",
+   "penerbit": "Kontan",
+   "url": "https://nasional.kontan.co.id/news/inilah-tarif-ekspor-sawit-terbaru-mulai-2-maret-2026-cpo-jadi-125",
+   "tahun": 2026,
    "tingkat_bukti": "media",
    "tanggal_periksa": "2026-11-08"
   },
@@ -689,7 +704,7 @@
    "realisasi_kl": null,
    "sumber_alokasi": null,
    "sumber_realisasi": null,
-   "catatan": "B40/B50; alokasi dari butir pemasok_lain (siaran ESDM)",
+   "catatan": "alokasi ditetapkan pada B40 (siaran ESDM); B50 berlaku sejak Juli 2026",
    "rujuk_butir": {
     "segmen": "biofuel",
     "jenis": "kebijakan",
@@ -1041,7 +1056,10 @@
    }
   ],
   "komposisi_rujuk": "pemasok_lain#serbuk gergaji (sawdust) 54,6%",
-  "komposisi_catatan": "lain = sisa (100 - 54,6 - 22,4), dihitung; bukan angka sumber.",
+  "komposisi_catatan": {
+   "id": "Bahan lain dihitung sebagai sisa (100 dikurangi 54,6 dan 22,4); bukan angka dari sumber.",
+   "en": "Other feedstock is computed as the remainder (100 less 54.6 and 22.4); not a source figure."
+  },
   "tahunan": [
    {
     "tahun": 2023,
@@ -1079,8 +1097,8 @@
     "sumber_id": "gnfi-pltbg",
     "tingkat_bukti": "cuplikan",
     "catatan": {
-     "id": "Alamat artikel menulis 24 MW, isi artikel 2,4 MW; dipakai 2,4 MW, perlu verifikasi.",
-     "en": "The URL says 24 MW, the article text 2.4 MW; 2.4 MW used, to be verified."
+     "id": "Sumber memuat dua angka berbeda (24 MW di judul tautan, 2,4 MW di isi); dipakai 2,4 MW, perlu verifikasi.",
+     "en": "The source carries two figures (24 MW in the link title, 2.4 MW in the text); 2.4 MW used, to be verified."
     }
    }
   ],
@@ -1287,7 +1305,7 @@
     "nilai": 35,
     "satuan": "industri",
     "ket": {
-     "id": "35 industri pelet kayu berizin 3,18 juta m3; produksi riil 2024 hanya 333.971 m3 (rujukan butir pemasok_lain).",
+     "id": "35 industri pelet kayu berizin 3,18 juta m3; produksi riil 2024 hanya 333.971 m3.",
      "en": "35 licensed wood-pellet plants with 3.18 million m3 of permits; actual 2024 output only 333,971 m3 (see pemasok_lain item)."
     },
     "sumber_id": "kontan-pelet",
@@ -1302,6 +1320,18 @@
  },
  "dana": {
   "tarif": [
+   {
+    "berlaku": "2026-03-02",
+    "cpo_persen": 12.5,
+    "sebelum_persen": 10,
+    "dasar": "PMK 9/2026",
+    "sumber_id": "kontan-pmk9",
+    "tingkat_bukti": "media",
+    "ket": {
+     "id": "Olein dan stearin mentah 9,5 menjadi 12%; RBD olein 7,5 menjadi 10%; RBD olein bermerek sampai 25 kg 4,75 menjadi 7,25%; inti sawit (PKM) US$25 menjadi US$30 dan cangkang (PKS) US$3 menjadi US$5 per ton.",
+     "en": "Crude olein and stearin 9.5 to 12%; RBD olein 7.5 to 10%; branded RBD olein up to 25 kg 4.75 to 7.25%; palm kernel meal US$25 to US$30 and shells US$3 to US$5 per tonne."
+    }
+   },
    {
     "berlaku": "2025-05-17",
     "cpo_persen": 10,
@@ -1399,6 +1429,7 @@
   "regulasi": [
    {
     "id": "permen-esdm-12-2023",
+    "nama": "Permen ESDM 12/2023",
     "teks": {
      "id": "Permen ESDM 12/2023 Pemanfaatan Biomassa sebagai Bahan Bakar PLTU: harga patokan = harga batubara FOB x k (maks 1,2) x Fc.",
      "en": "Energy Ministry Reg. 12/2023 on biomass for coal plants: benchmark price = FOB coal price x k (max 1.2) x Fc."
@@ -1406,6 +1437,7 @@
    },
    {
     "id": "perpres-112-2022",
+    "nama": "Perpres 112/2022",
     "teks": {
      "id": "Perpres 112/2022 Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik.",
      "en": "Presidential Reg. 112/2022 on accelerating renewables for electricity supply."
@@ -1413,10 +1445,19 @@
    },
    {
     "id": null,
+    "nama": "PMK 9/2026",
+    "teks": {
+     "id": "Tarif pungutan ekspor CPO 12,5% sejak Maret 2026.",
+     "en": "CPO export levy 12.5% since March 2026."
+    },
+    "sumber_id": "kontan-pmk9"
+   },
+   {
+    "id": null,
     "nama": "PMK 30/2025",
     "teks": {
-     "id": "Tarif pungutan ekspor CPO 10% sejak 17 Mei 2025.",
-     "en": "CPO export levy 10% from 17 May 2025."
+     "id": "Tarif pungutan ekspor CPO 10% sejak 17 Mei 2025; sudah diganti PMK 9/2026.",
+     "en": "CPO export levy 10% from 17 May 2025; since replaced by PMK 9/2026."
     },
     "sumber_id": "kontan-pmk30"
    },
@@ -1618,8 +1659,8 @@
  ],
  "celah": [
   {
-   "id": "Luas dan produksi per kabupaten (Ditjenbun) tidak terbuka; modul memakai tingkat provinsi (BPS 2023, riset/biomassa).",
-   "en": "Area and output by district (Ditjenbun) are not open; the module uses province level (BPS 2023, riset/biomassa)."
+   "id": "Luas dan produksi per kabupaten (Ditjenbun) tidak terbuka; yang dipakai data tingkat provinsi (BPS 2023).",
+   "en": "Area and output by district (Ditjenbun) are not open; province-level data is used (BPS 2023)."
   },
   {
    "id": "Produksi tebu (batang), sekam padi, dan limbah kayu per tahun belum ditemukan dari BPS; singkong hanya dari Kementan.",
@@ -1634,8 +1675,8 @@
    "en": "Biodiesel exports (HS 3826) and HIP for September to November 2026 are unconfirmed (one outlet gives Rp15,072 for October and Rp14,312 for November, with inconsistent dating)."
   },
   {
-   "id": "Kapasitas PLTBm (biomassa) terpasang nasional dan daftar lengkap PLTU co-firing (48-52 lokasi) dengan persen campuran belum ada; hanya unit yang terbaca.",
-   "en": "National installed biomass-plant capacity and the complete co-firing list (48-52 sites) with blend percentages are missing; only readable units are shown."
+   "id": "Rincian khusus PLTBm dan daftar lengkap PLTU co-firing (48 sampai 52 lokasi) beserta persen campurannya belum tersedia; hanya sebagian unit yang tercatat.",
+   "en": "A separate figure for biomass plants and the full list of co-firing coal plants (48 to 52 sites) with blend percentages are not available; only some units are recorded."
   },
   {
    "id": "Kapasitas HVO Cilacap yang berjalan beredar dengan angka berbeda antarsumber (3.000 hingga 9.000 barel per hari); tidak dimuat sebagai angka.",

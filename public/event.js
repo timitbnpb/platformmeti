@@ -139,14 +139,14 @@ const KAL_ROW = (ik, label, nilaiHtml, subHtml = "", visHtml = "") => `<li class
 const angkaSatuan = (teks) => { const r = /^([\d.,]+)\s*(.*)$/.exec(teks || ""); return r ? `<b>${esc(r[1])}<span> ${esc(r[2])}</span></b>` : `<b>${esc(teks)}</b>`; };
 /** Skema denah: kotak 72 m2 (tingkat tertinggi) sebagai bingkai, booth tingkat ini proporsional di dalamnya. */
 const denahSvg = (m2) => { const w = Math.max(6, Math.round(40 * Math.sqrt(m2 / 72))); return `<svg class="ev-denah" viewBox="0 0 44 44" width="44" height="44" aria-hidden="true"><rect class="ev-denah-b" x="2" y="2" width="40" height="40" rx="3"/><rect class="ev-denah-i" x="${2 + (40 - w) / 2}" y="${2 + (40 - w) / 2}" width="${w}" height="${w}" rx="2"/></svg>`; };
-function kartuPaket(p, i, id) {
+function kartuPaket(p, i, id, lewat) {
   const nm = String(p.nama).toLowerCase(), lg = LOGAM.includes(nm) ? nm : "silver", h = harga(p.harga), c = ciriPaket(p.manfaat), nol = `<b class="ev-bf-nol">-</b>`;
   const nilaiHarga = h.n ? uangHtml("Rp", t(h.n >= 1e9 ? "ev.sp.m" : "ev.sp.jt", { n: angka(h.n >= 1e9 ? h.n / 1e9 : h.n / 1e6) }), p.harga) : esc(p.harga || "");
   const tiket = c.pass ? `<span class="ev-tiket" aria-hidden="true">${ikon("tiket", 16).repeat(Math.min(c.pass, 5))}</span>` : "";
   return `<li class="ev-paket ev-lg-${lg}${i === 0 ? " ev-sorot" : ""}">${i === 0 ? `<span class="ev-pita-top">${esc(t("ev.mitra.lengkap"))}</span>` : ""}
     <div class="ev-paket-kep"><h4><span class="ev-lg-ik">${ikon(IKON_LG[lg] || "lencana", 22)}</span><span>${esc(p.nama)}</span></h4><div class="ev-paket-h">${nilaiHarga}</div>${h.ppn ? `<small>${esc(h.ppn)}</small>` : ""}</div>
     <ul class="ev-paket-man">${KAL_ROW("denah", t("ev.sp.booth"), c.m2 ? `<b>${esc(t("ev.sp.m2", { n: angka(c.m2) }))}</b>` : nol, "", c.m2 ? denahSvg(c.m2) : "")}${KAL_ROW("petir", t("ev.sp.listrik"), c.a ? `<b>${esc(t("ev.sp.a", { n: c.a }))}</b>` : nol)}${KAL_ROW("mikrofon", t("ev.sp.pembicara"), c.pembicara ? `<b>${esc(c.pembicara)}</b>` : nol)}${KAL_ROW("putar", t("ev.sp.tvc"), c.tvc ? angkaSatuan(c.tvc) : nol)}${KAL_ROW("tiket", t("ev.sp.undangan"), c.pass ? `<b>${esc(angka(c.pass))} + ${esc(angka(c.pass))}</b>` : nol, tiket)}${KAL_ROW("bendera", t("ev.sp.branding"), c.spanduk ? `<b>${esc(t("ev.sp.spanduk", { n: c.spanduk }))}</b>` : nol, c.tbanner ? `<em>${esc(t("ev.sp.tbanner", { n: c.tbanner }))}</em>` : "")}${KAL_ROW("siaran", t("ev.sp.podcast"), c.podcast ? `<b>${esc(t("ev.sp.termasuk"))}</b>` : nol)}</ul>
-    <a class="jm-tbl ev-paket-btn${i === 0 ? " jm-tbl-utama" : ""}" href="${esc(subjek(id))}">${ikon("surel", 16)}<span>${esc(t("ev.mitra.ajukan"))}</span></a></li>`;
+    <a class="jm-tbl ev-paket-btn${i === 0 ? " jm-tbl-utama" : ""}" href="${esc(subjek(id))}">${ikon("surel", 16)}<span>${esc(t(lewat ? "ev.mitra.tanya" : "ev.mitra.ajukan"))}</span></a></li>`;
 }
 const subjek = (id) => `mailto:${(MITRA.kontak || {}).surel || ""}?subject=${encodeURIComponent(t("ev.mitra.subjek") + " " + t("ev.mitra.acara." + id))}`;
 function panelMitra(a) {
@@ -158,11 +158,13 @@ function panelMitra(a) {
     const foto = ev && ev.poster ? esc(ev.poster.file) : `/img/beranda/${FOTO_MITRA[a.id] || "surya-cirata"}.webp`;
     return `<div class="ev-kosong-p"><img src="${foto}" alt="" loading="lazy" decoding="async"><div class="ev-kosong-isi"><span class="ev-spons-ik">${ikon(IKON_MITRA[a.id] || "bintang", 24)}</span><h3>${esc(nama)}</h3><p><b>${esc(t("ev.mitra.disusun"))}</b></p><p>${esc(t("ev.mitra.disusun_sub"))}</p><div class="ev-spons-aksi">${hubungi}${lihat}</div></div></div>`;
   }
-  return `<div class="ev-mitra-kep"><h3>${esc(nama)}</h3><div class="ev-spons-aksi">${lihat}${prop}</div></div><ul class="ev-harga">${a.paket.map((p, i) => kartuPaket(p, i, a.id)).join("")}</ul>`;
+  const lewat = ev && (ev.akhir || ev.tanggal) < hariIni();
+  return `<div class="ev-mitra-kep"><h3>${esc(nama)}</h3><div class="ev-spons-aksi">${lihat}${prop}</div></div>${lewat ? `<p class="ev-paket-lewat">${esc(t("ev.mitra.lewat", { tahun: ev.tanggal.slice(0, 4) }))}</p>` : ""}<ul class="ev-harga">${a.paket.map((p, i) => kartuPaket(p, i, a.id, lewat)).join("")}</ul>`;
 }
 /** Paket sponsor satu acara untuk /event/<slug> (event_detail.js); kosong bila acara tidak punya baris di event_mitra. */
 export async function sponsorAcara(slug) {
   MITRA = MITRA || (await muat("event_mitra"));
+  if (!SEMUA.length) SEMUA = await muatAcara().catch(() => []);
   const a = MITRA.acara.find((x) => x.event === slug);
   return a ? panelMitra(a) : "";
 }

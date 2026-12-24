@@ -112,6 +112,23 @@ function dariTopik() {
   return keluar;
 }
 
+// Definisi pasal hanya dipakai bila layak berlabel "Definisi resmi": bukan peraturan daerah (definisinya khusus daerah itu),
+// nama tidak diawali angka, subjek kalimat menyebut istilahnya, tanpa kata ganda dan tanpa sisa kop halaman hasil pindai.
+const DAERAH = /^(perda|pergub|perbup|perwal|perwali|qanun|perdasi|perdasus)\b/i;
+// juga pasal berikutnya yang ikut terbawa dan huruf rusak hasil pindai
+const KOP = /SK\s?No\b|REPUBUK|INDONESTA|PRESIDEN\s+REP|REPUBLIK\s+INDONESIA(\s*\d|\s*$)|\.\s+(Pasal\s?\d|BAB\s)|Pasal\s?\d+\s?\.\s?\.|\.\s?\.\s?\.|[\^~|{}]|\b(clan|dart|dengart|lagr|yangm\p{L}+|lzin)\b|\s[,.](?=\s|\p{L}|$)|:\s*$/u;
+// nama yang rusak: sisa daftar, huruf pindai, atau awal kalimat yang ikut terbawa
+const NAMA_RUSAK = /^\d|^ln|^lzin|^dengan\b|\.\.|!|\bReseruoir\b/;
+export function layakResmi(nama, teks, dok = "") {
+  if (DAERAH.test(dok) || NAMA_RUSAK.test(nama) || KOP.test(teks) || /(?<![\p{L}-])(\p{L}{3,})\s+\1(?![\p{L}-])/iu.test(teks)) return false;
+  const kerja = teks.search(/\b(adalah|ialah|merupakan)\b/i);
+  const subjek = ` ${norm(teks.slice(0, kerja > 0 ? Math.min(kerja, 200) : 120))} `;
+  return aliasDari(nama).some((a) => subjek.includes(` ${norm(a)} `));
+}
+// Urutan bila satu istilah punya beberapa definisi pasal: UU, PP, Perpres, Permen ESDM, lalu lainnya.
+const PANGKAT = [/^uu-/, /^pp-/, /^perpres-/, /^permen-esdm-/];
+const pangkat = (ref) => { const i = PANGKAT.findIndex((re) => re.test(ref)); return i < 0 ? 0 : PANGKAT.length - i; };
+
 function dariHukum() {
   const p = path.join(PUB, "data/hukum/katalog.json");
   if (!fs.existsSync(p)) return [];
@@ -122,9 +139,9 @@ function dariHukum() {
     const sini = o.judul || o.nama || o.id ? o : induk;
     if (Array.isArray(o.definisi)) for (const x of o.definisi) {
       const nm = bersih(x.istilah || x.nama || x.term), ar = bersih(x.arti || x.definisi || x.isi || x.teks), aen = bersih(x.arti_en || x.en || ar);
-      if (!nm || !ar) continue;
+      if (!nm || !ar || !layakResmi(nm, ar, String(x.dok || ""))) continue;
       const reg = sini?.judul?.id || sini?.judul || sini?.nama || sini?.id || x.dok || "";
-      keluar.push({ nama: nm, id: ar, en: aen, kat: "aturan", resmi: true, sumber: { jenis: "pasal", ref: String(sini?.id || x.dok || ""), judul: typeof reg === "string" ? reg : "", pasal: String(x.pasal || (x.label || "1").replace(/^Pasal\s+/i, "")), href: x.dok ? `/regulasi#hd=${x.dok}` : `/regulasi#${sini?.id || ""}` } });
+      keluar.push({ nama: nm, id: ar, en: aen, kat: "aturan", resmi: true, sumber: { jenis: "pasal", ref: String(x.dok || sini?.id || ""), judul: typeof reg === "string" ? reg : "", pasal: String(x.pasal || (x.label || "1").replace(/^Pasal\s+/i, "")), href: x.dok ? `/regulasi#hd=${x.dok}` : `/regulasi#${sini?.id || ""}` } });
     }
     for (const v of Object.values(o)) if (v && typeof v === "object") jalan(v, sini);
   };
@@ -159,9 +176,9 @@ export function gabung(masuk) {
   }
   const kuasa = (m) => (m.resmi ? 3 : m.umum ? 2 : 1);
   const hasil = kelompok.map((g) => {
-    const urut = [...g.item].sort((a, b) => kuasa(b) - kuasa(a) || b.id.length - a.id.length);
+    const urut = [...g.item].sort((a, b) => kuasa(b) - kuasa(a) || pangkat(b.sumber.ref || "") - pangkat(a.sumber.ref || "") || b.id.length - a.id.length);
     const utama = urut[0];
-    const resmi = g.item.find((m) => m.resmi);
+    const resmi = utama.resmi;
     const nama = (g.item.find((m) => m.umum) || utama).nama;
     const panjang = g.item.map((m) => m.panjang).find(Boolean) || "";
     const alias = [...new Set(g.item.flatMap((m) => m._al).map((a) => a.trim()))];

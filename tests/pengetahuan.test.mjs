@@ -1,7 +1,7 @@
 // /pengetahuan: delapan buku, 50 poin per buku; tiap poin jujur soal hasil pemeriksaannya. BUKU=<kunci> memeriksa satu berkas saja.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 
 export const BUKU = ["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok"];
 const AKAR = new URL("../public/", import.meta.url), B3 = ["id", "en", "zh"], TGL = /^\d{4}(-\d\d(-\d\d)?)?$/;
@@ -29,4 +29,13 @@ for (const k of process.env.BUKU ? [process.env.BUKU] : BUKU) test(`buku ${k}: 5
   }
   for (const t of d.tabel) { tiga(t.judul, k + " tabel", 160); for (const c of t.kolom) tiga(c, k + " kolom", 80); for (const r of t.baris) { assert.equal(r.length, t.kolom.length); for (const s of r) if (typeof s !== "string") tiga(s, k + " sel", 300); }
     if (t.sumber.length === 0) tiga(t.catatan, k + " catatan tabel", 500); for (const s of t.sumber) assert.match(s.url, /^https:\/\//); }
+});
+
+test("teks pengetahuan tidak menyebut naskah kerja internal", () => {
+  const dir = new URL("../public/data/pengetahuan/", import.meta.url);
+  for (const sub of ["", "figur/"]) {
+    for (const f of readdirSync(new URL(sub || "./", dir))) {
+      if (f.endsWith(".json")) assert.doesNotMatch(readFileSync(new URL(sub + f, dir), "utf8"), /[Bb]ahan METI|Bahan (menyebut|menulis|memakai)|disebut bahan|menurut bahan/, sub + f);
+    }
+  }
 });

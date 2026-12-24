@@ -3,6 +3,7 @@
 // Pakai: node scripts/pipa/topik_penyimpanan.mjs [--selftest]
 // Aturan: tiap klaim bersumber (kunci peta sumber); analisis sendiri berlabel "Analisis METI (Hipotesis)"; bab tanpa data dikosongkan; kasus yang menyebut pihak wajib hak jawab.
 import fs from 'node:fs';
+import { bersih } from './topik_bersih.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validasi } from './topik_surya.mjs';
@@ -24,7 +25,8 @@ const G = (rows) => rows.map(([i, a, e]) => ({ istilah: T(i, i), arti: T(a, e) }
 const FQ = (rows) => rows.map(([a, b, c, d]) => ({ t: T(a, b), j: T(c, d) }));
 const P = (...pp) => pp.map(([a, b]) => T(a, b));
 const dasarJson = () => baca(`public/data/topik/dasar-${ID}.json`);
-const regRow = (d, id, dok, ttg, ttgEn) => { const r = d.regulasi.find((x) => x.id === id); if (!r) throw new Error('regulasi hilang ' + id); return { dok, ttg: T(ttg, ttgEn), st: r.status, u: r.url }; };
+const semuaReg = () => { const r = baca('public/data/regulasi.json'); return Array.isArray(r) ? r : r.baris; }; // aturan kendaraan listrik juga menyangkut baterai, tetapi bukan bertopik penyimpanan
+const regRow = (d, id, dok, ttg, ttgEn) => { const r = d.regulasi.find((x) => x.id === id) || semuaReg().find((x) => x.id === id); if (!r) throw new Error('regulasi hilang ' + id); return { dok, ttg: T(ttg, ttgEn), st: r.status, u: r.url }; };
 const PERAN = [L('pengembang', 'Pengembang', 'Developer'), L('investor', 'Investor', 'Investor'), L('pemda', 'Pemerintah daerah', 'Local government'), L('pusat', 'Pemerintah pusat', 'Central government'), L('pln', 'PLN', 'PLN'), L('meti', 'METI', 'METI')];
 const TAHAP = [L('lokasi', 'Penyaringan lokasi', 'Site screening'), L('izin', 'Perizinan', 'Permitting'), L('ppa', 'PPA', 'PPA'), L('dana', 'Pendanaan', 'Financing'), L('bangun', 'Konstruksi', 'Construction'), L('operasi', 'Operasi', 'Operation')];
 const FAKTOR_STD = [['lahan', 'Lahan dan lokasi siap', 'Land and site ready'], ['perizinan', 'Perizinan jelas', 'Permitting clear'], ['ppa_tarif', 'PPA dan tarif disepakati', 'PPA and tariff agreed'], ['pendanaan', 'Pendanaan dan penjaminan', 'Financing and guarantees'], ['jaringan', 'Jaringan, offtaker, dan interkoneksi', 'Grid, offtaker and interconnection'], ['pengelola_om', 'Pengelola dan O&M', 'Operator and O&M'], ['sosial', 'Dukungan masyarakat dan safeguard', 'Community support and safeguards'], ['kepastian_kebijakan', 'Kepastian kebijakan', 'Policy certainty']];
@@ -65,6 +67,7 @@ export const SUMBER = {
   hlitempo: S('Jokowi opens Southeast Asia\'s largest EV battery factory in Karawang (3 Jul 2024)', 'Tempo', 'https://en.tempo.co/amp/1886890/indonesias-jokowi-opens-southeast-asias-largest-ev-battery-factory-in-karawang', '2024-07-03', 'media'),
   hliauto: S('Hyundai and LG open battery cell plant in Indonesia (10 GWh per tahun; usaha patungan Hyundai, LG Energy Solution, IBC)', 'Just Auto', 'https://www.just-auto.com/news/hyundai-lg-open-battery-cell-plant-in-indonesia', '2024-07-03', 'media'),
   hlijp: S('Indonesia bets on Southeast Asia\'s first battery plant to become EV hub', 'The Jakarta Post', 'https://www.thejakartapost.com/business/2024/10/27/indonesia-bets-on-southeast-asias-first-battery-plant-to-become-ev-hub', '2024-10-27', 'media'),
+  catib: S('Prabowo resmikan pabrik baterai CATIB di Karawang, kapasitas awal 6,9 GWh (9 Desember 2026)', 'Investortrust', 'https://investortrust.id/business/125124/prabowo-resmikan-pabrik-baterai-catib-di-karawang-kapasitas-awal-6-9-gwh', '2026-12-09', 'media'),
   dragon: S('Prabowo groundbreaking mega proyek baterai listrik CATL, Antam, IBC (29 Jun 2025; proyek Dragon, 6,9 GWh tahap I)', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20250629/44/1888778/prabowo-groundbreaking-mega-proyek-baterai-listrik-catl-antam-antm-ibc', '2025-06-29', 'media'),
   dragon2: S('CATL breaks ground on USD 5.9 billion new battery plant in Indonesia', 'Reccessary', 'https://reccessary.com/en/news/catl-breaks-ground-new-battery-plant-indonesia', '2025-06-29', 'media'),
   lgjp: S('Govt says China\'s Huayou to replace LGES in EV battery project (24 Apr 2025)', 'The Jakarta Post', 'https://www.thejakartapost.com/business/2025/04/24/govt-says-chinas-huayou-to-replace-lges-in-ev-battery-project', '2025-04-24', 'media'),
@@ -80,7 +83,8 @@ export const SUMBER = {
   korea: S('Korea\'s ESS fires: batteries not to blame but industry takes hit anyway (sekitar 30 kebakaran ESS dilaporkan setahun)', 'Energy-Storage.news', 'https://www.energy-storage.news/koreas-ess-fires-batteries-not-to-blame-but-industry-takes-hit-anyway/', TGL, 'media'),
 };
 
-export function susun() { return tambahJalanModel(susunDasarJM(), ID); }
+export function susun() { return bersih(susunMentah()); }
+function susunMentah() { return tambahJalanModel(susunDasarJM(), ID); }
 function susunDasarJM() {
   const d0 = dasarJson();
   const ru = baca('public/data/ruptl.json');
@@ -106,11 +110,11 @@ function susunDasarJM() {
     { label: T('Target COD Upper Cisokan menurut laporan 2026', 'Upper Cisokan COD target per 2026 report'), nilai: 2030, d: 0, satuan: T('tahun', 'year'), sumber: 'petro', est: false },
   ];
 
-  bab['2'] = { tipe: 'faq', sumber: sm('ed', 'ruptl', 'hliauto', 'hprwiki'), butir: FQ([
+  bab['2'] = { tipe: 'faq', sumber: sm('ed', 'ruptl', 'hliauto', 'hprwiki', 'catib'), butir: FQ([
     ['Apa itu BESS?', 'What is a BESS?', 'Battery energy storage system: baterai skala jaringan (kebanyakan lithium-ion) yang mengisi saat listrik murah atau melimpah dan mengalirkan saat dibutuhkan. Dinyatakan dalam MW (daya) dan MWh (energi).', 'Battery energy storage system: grid-scale batteries (mostly lithium-ion) that charge when power is cheap or abundant and discharge when needed. Rated in MW (power) and MWh (energy).'],
     ['Berapa banyak penyimpanan yang direncanakan PLN?', 'How much storage does PLN plan?', `RUPTL 2025-2034 memuat ${st.length} proyek penyimpanan bernama dengan total ${totalMW} MW: sekitar ${bessMW} MW BESS dan ${pshMW} MW PLTA pompa (hitung sendiri dari tabel RUPTL).`, `The 2025-2034 RUPTL lists ${st.length} named storage projects totalling ${totalMW} MW: about ${bessMW} MW of BESS and ${pshMW} MW of pumped hydro (own calculation from the RUPTL tables).`],
     ['Apa itu IBC?', 'What is IBC?', 'Indonesia Battery Corporation, usaha patungan BUMN (Pertamina, Antam, Inalum, PLN) yang menjadi mitra Hyundai dan LG di HLI Green Power dan mitra CATL dan Antam di proyek Dragon.', 'Indonesia Battery Corporation, a state-owned joint venture (Pertamina, Antam, Inalum, PLN) that is partner to Hyundai and LG in HLI Green Power and to CATL and Antam in the Dragon project.'],
-    ['Apakah ada pabrik sel baterai di Indonesia?', 'Is there a battery cell factory in Indonesia?', 'Ya. HLI Green Power di Karawang berkapasitas 10 GWh per tahun diresmikan 3 Juli 2024; proyek CATL, Antam, dan IBC dengan 6,9 GWh tahap I dimulai pembangunannya 29 Juni 2025.', 'Yes. HLI Green Power in Karawang with 10 GWh a year was inaugurated on 3 July 2024; the CATL, Antam and IBC project with 6.9 GWh in phase I broke ground on 29 June 2025.'],
+    ['Apakah ada pabrik sel baterai di Indonesia?', 'Is there a battery cell factory in Indonesia?', 'Ya. HLI Green Power di Karawang berkapasitas 10 GWh per tahun diresmikan 3 Juli 2024; proyek CATL, Antam, dan IBC (CATIB) diresmikan 9 Desember 2026 dengan kapasitas awal 6,9 GWh dan rencana naik ke 15 GWh.', 'Yes. HLI Green Power in Karawang with 10 GWh a year was inaugurated on 3 July 2024; the CATL, Antam and IBC plant (CATIB) was inaugurated on 9 December 2026 with 6.9 GWh, planned to rise to 15 GWh.'],
     ['Apa beda BESS dan PLTA pompa?', 'What is the difference between BESS and pumped hydro?', 'BESS cepat dibangun dan merespons dalam milidetik, untuk durasi pendek; PLTA pompa lambat dan padat modal, tahan puluhan tahun, untuk durasi panjang.', 'BESS is fast to build and responds in milliseconds, for short durations; pumped hydro is slow and capital-heavy, lasts decades, for long durations.'],
     ['Apakah baterai aman dari kebakaran?', 'Are batteries safe from fire?', 'Risiko nyata: Moss Landing (California) terbakar pada 16 Januari 2025 dan Victorian Big Battery (Australia) terbakar saat uji pada 2021. Standar keselamatan dan jarak dari permukiman menentukan.', 'The risk is real: Moss Landing (California) burned on 16 January 2025 and the Victorian Big Battery (Australia) caught fire during testing in 2021. Safety standards and distance from settlements matter.'],
     ['Apa yang terjadi dengan LG di Indonesia?', 'What happened to LG in Indonesia?', 'LG Energy Solution keluar dari proyek ekosistem baterai bernilai sekitar USD 8,45 miliar pada April 2025; pemerintah menyatakan Huayou akan menggantikan. Lihat bab 40.', 'LG Energy Solution exited a battery ecosystem project worth about USD 8.45 billion in April 2025; government said Huayou would replace it. See chapter 40.'],
@@ -171,6 +175,7 @@ function susunDasarJM() {
     { tanggal: '2025-01-16', judul: T('Kebakaran fase 1 Moss Landing', 'Moss Landing phase 1 fire'), url: SUMBER.ml.url },
     { tanggal: '2025-04-24', judul: T('LG keluar, pemerintah menyebut Huayou pengganti', 'LG exits, government names Huayou replacement'), url: SUMBER.lgjp.url },
     { tanggal: '2025-05-26', judul: T('RUPTL 2025-2034 disahkan lewat Kepmen ESDM 188.K', 'RUPTL 2025-2034 approved through Energy Ministry Decree 188.K'), url: SUMBER.ruptl.url },
+    { tanggal: '2026-12-09', judul: T('Pabrik baterai CATIB di Karawang diresmikan, kapasitas awal 6,9 GWh', 'CATIB battery plant in Karawang inaugurated, initial capacity 6.9 GWh'), url: SUMBER.catib.url },
     { tanggal: '2025-06-29', judul: T('Groundbreaking proyek Dragon CATL, Antam, IBC', 'Groundbreaking of the CATL, Antam, IBC Dragon project'), url: SUMBER.dragon.url },
     { tanggal: '2030-01-01', judul: T('Target COD Upper Cisokan menurut laporan 2026 (tahun saja)', 'Upper Cisokan COD target per a 2026 report (year only)'), url: SUMBER.petro.url },
   ] };
@@ -227,7 +232,7 @@ function susunDasarJM() {
     T('Di Indonesia pasar layanan frekuensi dan kapasitas untuk BESS belum terbentuk; pendapatan bergantung kontrak PLN. Angka ekonomi proyek Indonesia belum bersumber.', 'In Indonesia a frequency and capacity service market for BESS is not formed; revenue depends on PLN contracts. Indonesian project economics are not yet sourced.'),
   ] };
   bab['26'] = { tipe: 'tabel', per: 8, sumber: sm('dragon2', 'lgscmp', 'hlitempo', 'ml'), catatan: T('Nilai dari pemberitaan yang kadang berbeda antar media; bukan audit.', 'Values from press that sometimes differ between outlets; not audited.'), kolom: [{ k: 'p', l: T('Proyek', 'Project') }, { k: 'n', l: T('Nilai', 'Value') }, { k: 'k', l: T('Keterangan', 'Note') }], baris: [
-    { p: T('Proyek Dragon CATL, Antam, IBC', 'CATL, Antam, IBC Dragon project'), n: 'USD 5,9 sampai 6 miliar', k: T('Groundbreaking 29 Juni 2025; Karawang 6,9 GWh tahap I', 'Groundbreaking 29 June 2025; Karawang 6.9 GWh phase I') },
+    { p: T('Proyek Dragon CATL, Antam, IBC', 'CATL, Antam, IBC Dragon project'), n: 'USD 5,9 sampai 6 miliar', k: T('Pabrik Karawang 6,9 GWh diresmikan 9 Desember 2026', 'Karawang 6.9 GWh plant inaugurated 9 December 2026') },
     { p: T('Paket proyek yang ditinggalkan LG', 'Package LG abandoned'), n: T('Sekitar USD 8,45 miliar', 'About USD 8.45 billion'), k: T('SCMP; sumber lain menyebut USD 9,8 miliar', 'SCMP; other sources say USD 9.8 billion') },
     { p: 'HLI Green Power', n: T('USD 1,1 miliar (sumber lain USD 3,1 miliar dari Tempo)', 'USD 1.1 billion (Tempo reports USD 3.1 billion)'), k: T('10 GWh per tahun; diresmikan 3 Juli 2024', '10 GWh a year; inaugurated 3 July 2024') },
     { p: 'Moss Landing (kebakaran)', n: T('Penghapusan buku USD 400 juta (Vistra)', 'USD 400 million write-off (Vistra)'), k: T('Menurut ringkasan Wikipedia', 'Per Wikipedia summary') },
@@ -365,7 +370,7 @@ function susunDasarJM() {
     kunci,
     penting: P(
       [`RUPTL 2025-2034 memuat ${totalMW} MW penyimpanan (sekitar ${pshMW} MW PLTA pompa), tetapi belum ada yang beroperasi di basis METI.`, `The 2025-2034 RUPTL lists ${totalMW} MW of storage (about ${pshMW} MW pumped hydro) but none is operating in the METI base.`],
-      ['Pabrik sel HLI Green Power 10 GWh per tahun sudah berdiri dan proyek CATL, Antam, IBC dimulai; LG keluar dari paket lain pada April 2025.', 'The 10 GWh a year HLI Green Power cell factory stands and the CATL, Antam, IBC project has begun; LG exited another package in April 2025.'],
+      ['Pabrik sel HLI Green Power 10 GWh per tahun sudah berdiri dan pabrik CATL, Antam, IBC (6,9 GWh) diresmikan 9 Desember 2026; LG keluar dari paket lain pada April 2025.', 'The 10 GWh a year HLI Green Power cell factory stands and the CATL, Antam, IBC plant (6.9 GWh) was inaugurated on 9 December 2026; LG exited another package in April 2025.'],
       ['Nilai baterai ada pada layanan jaringan, dan kebakaran Moss Landing 2025 menunjukkan keselamatan tidak boleh ditawar.', 'Battery value lies in grid services, and the 2025 Moss Landing fire shows safety is non-negotiable.'],
     ),
     posisi: T('Indonesia unggul di rantai sel tetapi tertinggal jauh di penyimpanan jaringan: 6.641 MW rencana dibanding 16.942 MW yang sudah dipasang California.', 'Indonesia leads in the cell chain but lags far in grid storage: 6,641 MW planned versus 16,942 MW already installed in California.'),

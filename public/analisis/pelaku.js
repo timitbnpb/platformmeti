@@ -1,9 +1,11 @@
 import { n, kunci, TEK, nama, num, jumlah, bagi, persen, turun, kelompok, silang, pipeline, cacah, multinegara } from "./alat.js";
 
 const KAT = {
-  swasta: n("Swasta", "Private", "民营"), internasional: n("Internasional", "International", "国际"), global: n("Global", "Global", "全球"), bumn: n("BUMN", "State owned", "国企"),
+  swasta: n("Swasta", "Private", "民营"), asing: n("Asing", "Foreign", "外资"), lain: n("Lembaga lain", "Other bodies", "其他机构"), bumn: n("BUMN", "State owned", "国企"),
   "kementerian-lembaga": n("Kementerian", "Ministries", "部委"), pemda: n("Pemda", "Local gov", "地方政府"), keuangan: n("Keuangan", "Finance", "金融"), asosiasi: n("Asosiasi", "Associations", "协会"),
 };
+/* satu dimensi: swasta, BUMN, asing (perusahaan internasional dan pemasok dunia), lembaga lain */
+const asal = (k) => (k === "swasta" || k === "bumn" ? k : k === "internasional" || k === "global" ? "asing" : "lain");
 const PERAN = {
   manufaktur: n("Manufaktur", "Manufacturing", "制造"), pengembang: n("Pengembang", "Developer", "开发商"), modul: n("Modul surya", "Solar module", "组件"), pemasok: n("Pemasok", "Supplier", "供应商"),
   lembaga: n("Lembaga", "Institution", "机构"), bess: n("Baterai (BESS)", "Battery (BESS)", "储能电池"), pendana: n("Pendana", "Financier", "出资方"), IPP: n("IPP", "IPP", "独立发电商"), "produsen BBN": n("Produsen BBN", "Biofuel producer", "生物燃料生产商"), epc: n("EPC", "EPC", "EPC"),
@@ -11,7 +13,7 @@ const PERAN = {
 
 export const hitung = {
   "peran-kategori": (d) => {
-    const b = d["organisasi.json"].baris.flatMap((o) => (o.peran_rantai ?? []).filter((r) => r !== "penyedia-teknologi-global").map((r) => ({ r, k: o.kategori?.kode })));
+    const b = d["organisasi.json"].baris.flatMap((o) => (o.peran_rantai ?? []).filter((r) => r !== "penyedia-teknologi-global").map((r) => ({ r, k: asal(o.kategori?.kode) })));
     const peran = cacah(b, (x) => x.r).slice(0, 8), kat = cacah(b, (x) => x.k).slice(0, 5);
     const m = silang(b, (x) => x.r, (x) => x.k);
     return { baris: peran.flatMap(([r]) => kat.map(([k]) => ({ label: PERAN[r] ?? r, kolom: KAT[k] ?? k, v: num(m.get(r)?.[k]) }))), ringkas: { nilai: peran[0]?.[1] ?? 0, nama: PERAN[peran[0]?.[0]] ?? peran[0]?.[0] } };

@@ -4,7 +4,7 @@
    Janji data tiap bentuk ada di docs/perencanaan/RUANG-ANALISIS.md. Tanpa gaya inline (CSP); semua teks dari data di-esc. */
 import { angka, t } from "/i18n.js";
 import { esc } from "/inti/umum.js";
-import { L, nf, pxHtml, W1, huruf, teksHtml, kotakHtml, titikHtml, garisHtml, svgHtml, legendaHtml, atap, bagi, ringkasAngka } from "/inti/analisis_grafik.js";
+import { L, nf, pxHtml, W1, huruf, teksHtml, labelHtml, lipat, warnaSeri, kotakHtml, titikHtml, garisHtml, svgHtml, legendaHtml, atap, bagi, ringkasAngka } from "/inti/analisis_grafik.js";
 
 const jumlah = (a) => a.reduce((x, y) => x + (y || 0), 0);
 const lebarTeks = (s) => String(s).length * W1;
@@ -16,13 +16,13 @@ const kiriTengah = (x, w, lebar) => Math.max(w / 2, Math.min(x, lebar - w / 2));
 export function mekko(h, o) {
   const rows = h.baris.map((r) => ({ ...r, n: L(r.label), tot: jumlah(h.seri.map((s) => r[s.k])) })).filter((r) => r.tot > 0).toSorted((a, b) => b.tot - a.tot);
   const semua = jumlah(rows.map((r) => r.tot)), W = o.lebar, tip = (r, s) => `${r.n}: ${L(s.nama)} ${nf(r[s.k], o.d)} ${o.satuan} (${pct((r[s.k] / r.tot) * 100)})`;
-  let s = "";
+  const wrn = warnaSeri(h.seri); let s = "";
   if (W < 480) { /* ponsel: diputar, tebal baris = besar kelompok */
     let y = 0;
     for (const r of rows) {
       const tb = Math.max(12, (r.tot / semua) * 220); let x = 0;
       s += teksHtml(0, y + 13, huruf(r.n, W - 90), "jm-gf-t1") + teksHtml(W, y + 13, nf(r.tot, o.d), "jm-gf-tb", "end");
-      h.seri.forEach((q, i) => { const w = ((r[q.k] || 0) / r.tot) * W; if (w <= 0) return; s += kotakHtml(x, y + 19, Math.max(w - 1.5, 0.5), tb, `an-s${i % 7}`, tip(r, q)); if (w > 40 && tb >= 16) s += teksHtml(x + w / 2, y + 19 + tb / 2 + 4, pct((w / W) * 100), `an-i${i % 7}`, "middle"); x += w; });
+      h.seri.forEach((q, i) => { const w = ((r[q.k] || 0) / r.tot) * W; if (w <= 0) return; s += kotakHtml(x, y + 19, Math.max(w - 1.5, 0.5), tb, `an-s${wrn[i] % 7}`, tip(r, q)); if (w > 40 && tb >= 16) s += teksHtml(x + w / 2, y + 19 + tb / 2 + 4, pct((w / W) * 100), `an-i${wrn[i] % 7}`, "middle"); x += w; });
       y += tb + 34;
     }
     return svgHtml(W, y, () => s, o.judul) + legendaHtml(h.seri);
@@ -30,7 +30,7 @@ export function mekko(h, o) {
   const T = o.ringkas ? 220 : 320, atas = 38, sela = 3, lw = W - sela * (rows.length - 1); let x = 0;
   for (const r of rows) {
     const w = (r.tot / semua) * lw; let y = atas + T;
-    h.seri.forEach((q, i) => { const v = r[q.k] || 0, hh = (v / r.tot) * T; if (hh <= 0) return; y -= hh; s += kotakHtml(x, y, w, Math.max(hh - 1.5, 0.5), `an-s${i % 7}`, tip(r, q)); if (hh > 17 && w > 34) s += teksHtml(x + w / 2, y + hh / 2 + 4, pct((v / r.tot) * 100), `an-i${i % 7}`, "middle"); });
+    h.seri.forEach((q, i) => { const v = r[q.k] || 0, hh = (v / r.tot) * T; if (hh <= 0) return; y -= hh; s += kotakHtml(x, y, w, Math.max(hh - 1.5, 0.5), `an-s${wrn[i] % 7}`, tip(r, q)); if (hh > 17 && w > 34) s += teksHtml(x + w / 2, y + hh / 2 + 4, pct((v / r.tot) * 100), `an-i${wrn[i] % 7}`, "middle"); });
     if (w > 44) s += teksHtml(x + w / 2, 14, nf(r.tot, o.d), "jm-gf-tb", "middle") + teksHtml(x + w / 2, 30, pct((r.tot / semua) * 100), "jm-gf-t2", "middle") + teksHtml(x + w / 2, atas + T + 18, huruf(r.n, w), "jm-gf-t1", "middle");
     x += w + sela;
   }
@@ -62,29 +62,29 @@ export function jembatan(h, o) {
 
 /* ---------- kurva biaya: lebar = besarnya, tinggi = biayanya, urut dari yang termurah ---------- */
 export function biaya(h, o) {
-  const rows = h.baris.map((r) => ({ ...r, n: L(r.label) })).toSorted((a, b) => a.v - b.v), W = o.lebar, kiri = 46, atas = 26, T = o.ringkas ? 200 : 290;
+  const rows = h.baris.map((r) => ({ ...r, n: L(r.label) })).toSorted((a, b) => a.v - b.v), W = o.lebar, kiri = 46, atas = 34, T = o.ringkas ? 210 : 290;
   const tot = jumlah(rows.map((r) => r.lebar)), mk = atap(Math.max(...rows.map((r) => r.v), h.ref ?? 0, 0)), mn = Math.min(...rows.map((r) => r.v), 0) < 0 ? -atap(-Math.min(...rows.map((r) => r.v))) : 0;
-  const y = (v) => atas + T - ((v - mn) / (mk - mn)) * T, x = (v) => kiri + (v / tot) * (W - kiri); let s = "", kum = 0;
+  const y = (v) => atas + T - ((v - mn) / (mk - mn)) * T, x = (v) => kiri + (v / tot) * (W - kiri); let s = "", label = "", kum = 0;
   for (const v of mn ? [mn, 0, mk / 2, mk] : Array.from({ length: bagi(mk) + 1 }, (_, i) => (mk * i) / bagi(mk))) s += garisHtml(kiri, y(v), W, y(v), v ? "jm-gf-grid" : "an-nol") + teksHtml(kiri - 6, y(v) + 4, ringkasAngka(v), "jm-gf-t2", "end");
   const muat = [], sempit = [];
   rows.forEach((r, i) => {
     const a = x(kum), w = x(kum + r.lebar) - a; kum += r.lebar;
     s += kotakHtml(a, Math.min(y(r.v), y(0)), Math.max(w - 1.5, 1), Math.abs(y(0) - y(r.v)) || 1, h.ref != null && r.v > h.ref ? "an-redup" : "an-s0", `${r.n}: ${nf(r.v, o.d)} ${o.satuan}, ${L(h.sumbu.x)} ${nf(r.lebar)}`);
     (w > 58 ? muat : sempit).push(r);
-    const ty = r.v >= 0 ? y(r.v) - 7 : y(r.v) + 16;
-    if (w > 58) s += teksHtml(a + w / 2, ty - 14 < 10 ? ty : ty - 14, huruf(r.n, w - 4), "jm-gf-t1", "middle") + (ty - 14 < 10 ? "" : teksHtml(a + w / 2, ty, nf(r.v, o.d), "jm-gf-tb", "middle"));
-    else if (w > 14) s += teksHtml(a + w / 2, ty, String(i + 1), "jm-gf-tb", "middle");
+    const ty = r.v >= 0 ? y(r.v) - 7 : y(r.v) + 16, dn = r.v < 0;
+    if (w > 58) label += teksHtml(a + w / 2, dn ? ty + 14 : ty - 14, huruf(r.n, w - 4), "jm-gf-t1 an-halo", "middle") + teksHtml(a + w / 2, ty, nf(r.v, o.d), "jm-gf-tb an-halo", "middle");
+    else if (w > 14) label += teksHtml(a + w / 2, ty, String(i + 1), "jm-gf-tb", "middle");
   });
   if (h.ref != null) s += garisHtml(kiri, y(h.ref), W, y(h.ref), "jm-gf-ref") + teksHtml(kiri + 6, y(h.ref) - 6, `${L(h.refNama)} ${nf(h.ref, o.d)}`, "jm-gf-tb an-halo");
   s += teksHtml(0, 12, huruf(L(h.sumbu.y), W), "jm-gf-tb") + teksHtml(kiri, atas + T + 18, "0", "jm-gf-t2") + teksHtml(W, atas + T + 18, `${L(h.sumbu.x)}: ${nf(tot)}`, "jm-gf-tb", "end");
-  return svgHtml(W, atas + T + 26, () => s, o.judul) + (sempit.length ? `<ol class="an-nomor">${rows.map((r, i) => (sempit.includes(r) ? `<li value="${Number(i + 1)}">${esc(r.n)}: ${esc(nf(r.v, o.d))}, ${esc(nf(r.lebar))}</li>` : "")).join("")}</ol>` : "");
+  return svgHtml(W, atas + T + 26, () => s + label, o.judul) + (sempit.length ? `<ol class="an-nomor">${rows.map((r, i) => (sempit.includes(r) ? `<li value="${Number(i + 1)}">${esc(r.n)}: ${esc(nf(r.v, o.d))}, ${esc(nf(r.lebar))}</li>` : "")).join("")}</ol>` : "");
 }
 
 /* ---------- gelembung berkuadran: dua ukuran, besar lingkaran ukuran ketiga ---------- */
 export function gelembung(h, o) {
   const rows = h.baris.map((r) => ({ ...r, n: L(r.label) })).toSorted((a, b) => b.r - a.r), W = o.lebar, kiri = 46, atas = 24, T = W < 520 ? 290 : o.ringkas ? 270 : 400, kanan = 12;
-  const lx = h.logX, X = rows.map((r) => r.x), mx = lx ? Math.max(...X) * 1.6 : atap(Math.max(...X)), nx = lx ? Math.max(Math.min(...X) / 1.8, 0.1) : 0, my = atap(Math.max(...rows.map((r) => r.y)) * 1.1), rm = Math.max(...rows.map((r) => r.r)) || 1;
-  const x = (v) => kiri + (lx ? Math.log(v / nx) / Math.log(mx / nx) : v / mx) * (W - kiri - kanan), y = (v) => atas + T - (v / my) * T, rr = (v) => Math.max(4, Math.sqrt(v / rm) * Math.min(38, W / 14));
+  const lx = h.logX, X = rows.map((r) => r.x), mx = lx ? Math.max(...X) * 1.6 : atap(Math.max(...X) * 1.1), nx = lx ? Math.max(Math.min(...X) / 1.8, 0.1) : 0, my = atap(Math.max(...rows.map((r) => r.y)) * 1.1), rm = Math.max(...rows.map((r) => r.r)) || 1;
+  const x = (v) => kiri + (lx ? Math.log(v / nx) / Math.log(mx / nx) : v / mx) * (W - kiri - kanan), rr = (v) => Math.max(4, Math.sqrt(v / rm) * Math.min(34, W / 15)), bawah = Math.min(26, rr(rm) * 0.8), y = (v) => atas + T - bawah - (v / my) * (T - bawah);
   let s = "";
   const b = h.batas;
   if (b) {
@@ -97,29 +97,30 @@ export function gelembung(h, o) {
   s += garisHtml(kiri, atas + T, W, atas + T, "an-nol") + teksHtml(0, 12, huruf(L(h.sumbu.y), W), "jm-gf-tb") + teksHtml(W, atas + T + 36, huruf(L(h.sumbu.x) + (lx ? ` (${t("ra.kg.log")})` : ""), W), "jm-gf-tb", "end");
   const pakai = [], bebas = (k) => !pakai.some((p) => k.x < p.x + p.w && k.x + k.w > p.x && k.y < p.y + p.h && k.y + k.h > p.y); let label = "";
   if (h.kuadran) h.kuadran.forEach((q, i) => { const kn = i % 2, bw = i > 1, tx = kn ? W - 6 : kiri + 6, ty = bw ? atas + T - 8 : atas + 14, n = huruf(L(q), (W - kiri) / 2 - 12); label += teksHtml(tx, ty, n, "an-kuad an-halo", kn ? "end" : "start"); pakai.push({ x: kn ? tx - lebarTeks(n) : tx, y: ty - 12, w: lebarTeks(n), h: 16 }); });
+  for (const r of rows) pakai.push({ x: x(r.x) - 3, y: y(r.y) - 3, w: 6, h: 6 });
   for (const r of rows) s += titikHtml(x(r.x), y(r.y), pxHtml(rr(r.r)), `an-gb an-gb${(r.kel ?? 0) % 5}`, `${r.n}: ${L(h.sumbu.x)} ${nf(r.x, r.x % 1 ? 1 : 0)}, ${L(h.sumbu.y)} ${nf(r.y, o.d)}, ${L(h.sumbu.r)} ${nf(r.r)}`);
   for (const r of rows) {
-    const n = huruf(r.n, 150), w = lebarTeks(n), rj = rr(r.r), cx = x(r.x), cy = y(r.y);
+    pakai.splice(pakai.findIndex((q) => q.x === x(r.x) - 3 && q.y === y(r.y) - 3), 1); const n = huruf(r.n, 150), w = lebarTeks(n), rj = rr(r.r), cx = x(r.x), cy = y(r.y);
     const calon = [w < rj * 2 - 8 && { x: cx - w / 2, y: cy - 8, dalam: 1 }, { x: cx + rj + 4, y: cy - 8 }, { x: cx - rj - 4 - w, y: cy - 8 }, { x: cx - w / 2, y: cy - rj - 17 }, { x: cx - w / 2, y: cy + rj + 3 }].filter((k) => k && k.x >= kiri && k.x + w <= W && k.y >= atas - 10 && k.y + 14 <= atas + T);
     const k = calon.find((c) => bebas({ ...c, w, h: 14 })); if (!k) continue;
     pakai.push({ x: k.x, y: k.y, w, h: 14 }); label += teksHtml(k.x, k.y + 12, n, k.dalam ? `an-i${(r.kel ?? 0) % 5}` : "jm-gf-tb an-halo");
   }
-  return svgHtml(W, atas + T + 44, () => s + label, o.judul) + (h.kelompok ? legendaHtml(h.kelompok.map((n) => ({ nama: n }))) : "") + `<p class="an-ket">${esc(t("ra.kg.besar"))}: ${esc(L(h.sumbu.r))}</p>`;
+  return svgHtml(W, atas + T + 44, () => s + label, o.judul) + (h.kelompok ? legendaHtml(h.kelompok.map((n) => (n.nama ? n : { nama: n }))) : "") + `<p class="an-ket">${esc(t("ra.kg.besar"))}: ${esc(L(h.sumbu.r))}</p>`;
 }
 
 /* ---------- rentang: dari terendah ke tertinggi, dengan titik tengah dan garis acuan ---------- */
 export function rentang(h, o) {
-  const rows = h.baris.slice(0, o.ringkas ? 9 : 40), W = o.lebar, sempit = W < 560, lk = sempit ? 0 : Math.min(210, W * 0.3), rh = sempit ? 46 : 34, atas = h.ref != null ? 22 : 4, maks = atap(Math.max(...rows.map((r) => r.b), h.ref ?? 0)), x = (v) => lk + 4 + (v / maks) * (W - lk - 60);
+  const rows = h.baris.slice(0, o.ringkas ? 9 : 40), W = o.lebar, sempit = W < 560, lk = sempit ? 0 : Math.min(210, W * 0.3), rh = sempit ? 46 : rows.some((r) => lebarTeks(L(r.label)) > lk - 14) ? 40 : 34, atas = h.ref != null ? 22 : 4, maks = atap(Math.max(...rows.map((r) => r.b), h.ref ?? 0)), x = (v) => lk + 44 + (v / maks) * (W - lk - 100);
   let s = "";
   rows.forEach((r, i) => {
     const y = atas + i * rh, n = L(r.label), by = sempit ? y + 20 : y + 8, tip = `${n}: ${nf(r.a, o.d)} ${t("ra.kg.sampai")} ${nf(r.b, o.d)} ${o.satuan}`, murah = h.ref != null && (r.t ?? (r.a + r.b) / 2) <= h.ref;
-    s += teksHtml(sempit ? 0 : lk - 12, sempit ? y + 13 : by + 13, huruf(n, sempit ? W : lk - 14), "jm-gf-t1", sempit ? "start" : "end") + kotakHtml(x(r.a), by, Math.max(x(r.b) - x(r.a), 3), 17, h.ref == null || murah ? "an-s0" : "an-redup", tip);
+    s += (sempit ? teksHtml(0, y + 13, huruf(n, W), "jm-gf-t1") : labelHtml(lk - 12, by + 13, lipat(n, lk - 14), "jm-gf-t1", "end")) + kotakHtml(x(r.a), by, Math.max(x(r.b) - x(r.a), 3), 17, h.ref == null || murah ? "an-s0" : "an-redup", tip);
     if (r.t != null) s += garisHtml(x(r.t), by - 3, x(r.t), by + 20, "an-tengah");
-    s += teksHtml(x(r.b) + 6, by + 13, nf(r.b, o.d), "jm-gf-tb an-halo") + (x(r.a) - lk > 40 ? teksHtml(x(r.a) - 6, by + 13, nf(r.a, o.d), "jm-gf-t2 an-halo", "end") : "");
+    s += teksHtml(x(r.b) + 6, by + 13, nf(r.b, o.d), "jm-gf-tb an-halo") + (r.a !== r.b ? teksHtml(x(r.a) - 6, by + 13, nf(r.a, o.d), "jm-gf-t2 an-halo", "end") : "");
   });
   const H = atas + rows.length * rh + 2;
   if (h.ref != null) { const n = `${L(h.refNama)} ${nf(h.ref, o.d)}`; s += garisHtml(x(h.ref), 18, x(h.ref), H, "jm-gf-ref") + teksHtml(kiriTengah(x(h.ref), lebarTeks(n), W), 13, n, "jm-gf-tb", "middle"); }
-  return svgHtml(W, H, () => s, o.judul) + (rows.some((r) => r.t != null) ? `<p class="an-ket">${esc(L(h.tengahNama))}</p>` : "");
+  return svgHtml(W, H, () => s, o.judul) + (rows.some((r) => r.t != null) ? `<p class="an-ket an-ket-tengah">${esc(L(h.tengahNama))}</p>` : "");
 }
 
 /* ---------- bola Harvey: perempat lingkaran per kriteria ---------- */
@@ -158,13 +159,14 @@ export function aliran(h, o) {
     const w = r.v * sk, x0 = kolX(r.i) + bw, x1 = kolX(r.i + 1), y0 = r.a.y + r.a.a, y1 = r.b.y + r.b.b, c = (x0 + x1) / 2; r.a.a += w; r.b.b += w;
     s += jalurHtml(`M${pxHtml(x0)} ${pxHtml(y0)}C${pxHtml(c)} ${pxHtml(y0)} ${pxHtml(c)} ${pxHtml(y1)} ${pxHtml(x1)} ${pxHtml(y1)}V${pxHtml(y1 + w)}C${pxHtml(c)} ${pxHtml(y1 + w)} ${pxHtml(c)} ${pxHtml(y0 + w)} ${pxHtml(x0)} ${pxHtml(y0 + w)}Z`, `an-pita an-s${(r.a.warna ?? 6) % 7}`, `${r.a.n}: ${r.b.n}, ${nf(r.v, o.d)} ${o.satuan}`);
   }
+  let dasar = 0;
   simpul.forEach((m, i) => { let akhir = 0; for (const n of [...m.values()].toSorted((p, q) => p.y - q.y)) {
     s += kotakHtml(kolX(i), n.y, bw, n.h, i ? "an-simpul" : `an-s${n.warna % 7}`, `${n.n}: ${nf(besar(n), o.d)} ${o.satuan}`);
-    const ty = Math.max(n.y + n.h / 2 + 4, akhir + 14); if (ty > n.y + n.h + 12 && n.h < 4) continue; akhir = ty;
-    const kn = i === lapis - 1, ruang = (W / (lapis - 1)) * (kn || !i ? 0.46 : 0.4), nilai = ` ${nf(besar(n), o.d)}`; label += teksHtml(kn ? kolX(i) - 6 : kolX(i) + bw + 6, ty, huruf(n.n, ruang - lebarTeks(nilai)) + nilai, "jm-gf-tb an-halo", kn ? "end" : "start");
+    const ty = Math.max(n.y + n.h / 2 + 4, akhir + 14); if (ty > dasar) dasar = ty; if (ty > n.y + n.h + 12 && n.h < 4) continue; akhir = ty;
+    const kn = i === lapis - 1, ruang = (W / (lapis - 1)) * (lapis < 3 ? 0.46 : !i ? 0.72 : kn ? 0.44 : 0.5), nilai = ` ${nf(besar(n), o.d)}`; label += teksHtml(kn ? kolX(i) - 6 : kolX(i) + bw + 6, ty, huruf(n.n, ruang - lebarTeks(nilai)) + nilai, "jm-gf-tb an-halo", kn ? "end" : "start");
   } });
   if (h.kepala) label += h.kepala.map((k, i) => teksHtml(i === lapis - 1 ? W : i ? kolX(i) : 0, 11, huruf(L(k), W / lapis), "jm-gf-t2", i === lapis - 1 ? "end" : "start")).join("");
-  const H = atas + Math.max(...simpul.flatMap((m) => [...m.values()].map((n) => n.y + n.h))) - atas + 8;
+  const H = Math.max(dasar, ...simpul.flatMap((m) => [...m.values()].map((n) => n.y + n.h))) + 8;
   return svgHtml(W, H, () => s + label, o.judul);
 }
 
@@ -191,8 +193,8 @@ export function susut(h, o) {
   rows.forEach((r, i) => {
     const ha = (r.a / 100) * T, hb = (r.b / 100) * T, n = L(r.label), k = `an-s${i % 7}`;
     s += jalurHtml(`M${pxHtml(bw)} ${pxHtml(ya)}L${pxHtml(x2)} ${pxHtml(yb)}V${pxHtml(yb + hb)}L${pxHtml(bw)} ${pxHtml(ya + ha)}Z`, `an-pita ${k}`) + kotakHtml(0, ya, bw, Math.max(ha - 1.5, 1), k, `${n}: ${L(h.kepA)} ${pct(r.a)}`) + kotakHtml(x2, yb, bw, Math.max(hb - 1.5, 1), k, `${n}: ${L(h.kepB)} ${pct(r.b)}`);
-    s += ha > 17 ? teksHtml(bw / 2, ya + ha / 2 + 4, pct(r.a), `an-i${i % 7}`, "middle") : teksHtml(bw + 6, ya + Math.max(ha / 2 + 4, 10), pct(r.a), "jm-gf-tb an-halo");
-    s += hb > 17 ? teksHtml(x2 + bw / 2, yb + hb / 2 + 4, pct(r.b), `an-i${i % 7}`, "middle") : teksHtml(x2 - 6, yb + Math.max(hb / 2 + 4, 10), pct(r.b), "jm-gf-tb an-halo", "end");
+    s += ha > 17 ? teksHtml(bw / 2, ya + ha / 2 + 4, pct(r.a), `an-i${i % 7}`, "middle") : teksHtml(bw + 6, Math.min(ya + Math.max(ha / 2 + 4, 10), atas + T), pct(r.a), "jm-gf-tb an-halo");
+    s += hb > 17 ? teksHtml(x2 + bw / 2, yb + hb / 2 + 4, pct(r.b), `an-i${i % 7}`, "middle") : teksHtml(x2 - 6, Math.min(yb + Math.max(hb / 2 + 4, 10), atas + T), pct(r.b), "jm-gf-tb an-halo", "end");
     ya += ha; yb += hb;
   });
   return svgHtml(W, atas + T + 4, () => s, o.judul) + legendaHtml(rows.map((r) => ({ nama: r.label })));
@@ -237,16 +239,17 @@ export function linimasa(h, o) {
   if (!sempit) s += teksHtml(lk, 24, huruf(o.satuan, lb), "jm-gf-t2");
   rows.forEach((r, i) => {
     const y = atas + i * rh, cy = sempit ? y + 32 : y + rh / 2, n = L(r.label); s += garisHtml(0, y + rh, W, y + rh, "an-baris") + teksHtml(0, sempit ? y + 14 : cy + 4, huruf(n, sempit ? W - 80 : lk - 8), "jm-gf-t1") + (sempit ? teksHtml(W, y + 14, `${nf(r.v, o.d)} ${o.satuan}`, "jm-gf-tb", "end") : kotakHtml(lk, cy - 8, (r.v / mv) * (lb - 48), 16, "an-redup", `${n}: ${nf(r.v, o.d)} ${o.satuan}`) + teksHtml(lk + (r.v / mv) * (lb - 48) + 5, cy + 4, nf(r.v, o.d), "jm-gf-tb"));
-    for (const q of r.titik.toSorted((p, m) => (m.r || 1) - (p.r || 1))) s += titikHtml(x(q.x), cy, pxHtml(Math.max(4, Math.sqrt((q.r || 1) / mr) * 14)), `an-gb an-gb${Number(q.k || 0) % 5}`, `${L(q.nama)}: ${q.x}${q.r ? `, ${nf(q.r, o.d)} ${o.satuan}` : ""}`);
+    for (const q of r.titik.toSorted((p, m) => (m.r || 1) - (p.r || 1))) s += titikHtml(x(q.x), cy, pxHtml(Math.max(4, Math.sqrt((q.r || 1) / mr) * 14)), `an-gb an-gb${Number(q.k || 0) % 7}`, `${L(q.nama)}: ${q.x}${q.r ? `, ${nf(q.r, o.d)} ${o.satuan}` : ""}`);
   });
-  return svgHtml(W, H + 2, () => s, o.judul) + (h.kelompok ? legendaHtml(h.kelompok.map((n) => ({ nama: n }))) : "");
+  return svgHtml(W, H + 2, () => s, o.judul) + (h.kelompok ? legendaHtml(h.kelompok.map((n) => (n.nama ? n : { nama: n }))) : "");
 }
 
 /* ---------- wafel: seratus kotak, satu kotak satu persen ---------- */
 export function wafel(h, o) {
-  const tot = jumlah(h.baris.map((r) => r.v)), bag = h.baris.map((r, i) => ({ n: L(r.label), v: r.v, i, e: (r.v / tot) * 100 })), isi = bag.map((b) => Math.floor(b.e)); /* sisa terbesar: jumlah tepat 100 */
+  let abu = 0, wrn = 0; const RD = ["an-simpul", "an-s6", "an-redup"]; /* redup: pembanding (misalnya fosil) abu bertingkat, sisanya berwarna */
+  const tot = jumlah(h.baris.map((r) => r.v)), bag = h.baris.map((r, i) => ({ n: L(r.label), v: r.v, i, e: (r.v / tot) * 100, kls: r.redup ? RD[abu++ % 3] : `an-s${wrn++ % 7}` })), isi = bag.map((b) => Math.floor(b.e)); /* sisa terbesar: jumlah tepat 100 */
   for (const b of bag.toSorted((p, q) => (q.e % 1) - (p.e % 1)).slice(0, 100 - jumlah(isi))) isi[b.i]++;
   const W = Math.min(o.lebar, 300), u = W / 10, urut = bag.flatMap((b) => Array(isi[b.i]).fill(b)); let s = "";
-  urut.forEach((b, j) => { s += `<path class="an-s${Number(b.i % 7)}" d="M${pxHtml((j % 10) * u + 1)} ${pxHtml(Math.floor(j / 10) * u + 1)}h${pxHtml(u - 3)}v${pxHtml(u - 3)}h-${pxHtml(u - 3)}Z"><title>${esc(`${b.n}: ${pct(b.e)}, ${nf(b.v, o.d)} ${o.satuan}`)}</title></path>`; });
-  return `<div class="an-wafel">${svgHtml(W, W, () => s, o.judul)}<ul>${bag.map((b) => `<li><svg width="14" height="14" aria-hidden="true"><rect class="an-s${Number(b.i % 7)}" width="14" height="14" rx="3"/></svg><b>${esc(pct(b.e))}</b><span>${esc(b.n)}</span><small>${esc(nf(b.v, o.d))} ${esc(o.satuan)}</small></li>`).join("")}</ul></div>`;
+  urut.forEach((b, j) => { s += `<path class="${esc(b.kls)}" d="M${pxHtml((j % 10) * u + 1)} ${pxHtml(Math.floor(j / 10) * u + 1)}h${pxHtml(u - 3)}v${pxHtml(u - 3)}h-${pxHtml(u - 3)}Z"><title>${esc(`${b.n}: ${pct(b.e)}, ${nf(b.v, o.d)} ${o.satuan}`)}</title></path>`; });
+  return `<div class="an-wafel">${svgHtml(W, W, () => s, o.judul)}<ul>${bag.map((b) => `<li><svg width="14" height="14" aria-hidden="true"><rect class="${esc(b.kls)}" width="14" height="14" rx="3"/></svg><b>${esc(pct(b.e))}</b><span>${esc(b.n)}</span>${/%/.test(o.satuan) ? "" : `<small>${esc(nf(b.v, o.d))} ${esc(o.satuan)}</small>`}</li>`).join("")}</ul></div>`;
 }

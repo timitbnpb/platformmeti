@@ -20,6 +20,7 @@ const PINJAM = ['irena', 'perpres112', 'uu21', 'pp7', 'pp49', 'lelang', 'lelang2
 const BUKTI = { resmi: 'resmi', media: 'media', kajian: 'kajian', 'via-pihak-ketiga': 'via-pihak-ketiga', editorial: 'editorial' };
 
 export const SUMBER_BARU = [
+  S('katadata-pge26', 'Manuver PGEO kejar target kapasitas 1 GW pada 2028, laba naik 15,4% semester I', 'Katadata', 'https://katadata.co.id/finansial/bursa/6a72ebbbb3c58/manuver-pgeo-kejar-target-kapasitas-1-gw-pada-2028-laba-naik-15-4-semester-i', 2026),
   S('metro-potensi', 'Produksi 2.744 MW, Indonesia posisi 2 dunia sebagai produsen listrik panas bumi (potensi 23.742 MW)', 'Metro TV News', 'https://www.metrotvnews.com/read/ba4CzJYx-produksi-2-744-mw-indonesia-posisi-2-dunia-sebagai-produsen-listrik-panas-bumi', 2025),
   S('cnbc-2744', 'Indonesia siap jadi negara produsen listrik panas bumi terbesar dunia (Bahlil, 17 September 2025: 2.744 MW, sekitar 10% potensi)', 'CNBC Indonesia', 'https://www.cnbcindonesia.com/news/20250917204935-4-667935/indonesia-siap-jadi-negara-produsen-listrik-panas-bumi-terbesar-dunia', 2025),
   S('esdm-terbesar', 'Indonesia siap jadi negara produsen listrik panas bumi terbesar dunia', 'Kementerian ESDM', 'https://www.esdm.go.id/id/media-center/arsip-berita/indonesia-siap-jadi-negara-produsen-listrik-panas-bumi-terbesar-dunia', 2025, 'resmi'),
@@ -27,7 +28,7 @@ export const SUMBER_BARU = [
   S('kabarbursa-24gw', 'Indonesia incar posisi raja geothermal dunia, potensi 24 GW (368 lokasi; dokumen Ditjen EBTKE 2.776 MW)', 'KabarBursa', 'https://www.kabarbursa.com/makro/indonesia-incar-posisi-raja-geothermal-dunia-potensi-24-gw-jadi-modal-utama', 2026),
   S('esdm-gd', 'Government drilling panas bumi diapresiasi (slim hole; pemerintah menanggung risiko eksplorasi, biaya sekali bukan 30 tahun)', 'Kementerian ESDM', 'https://esdm.go.id/id/media-center/arsip-berita/government-drilling-panas-bumi-diapresiasi', 2021, 'resmi'),
   S('esdm-cisolok', 'Menteri ESDM resmikan tajak pengeboran panas bumi Cisolok, proyek eksplorasi deep slim hole pertama APBN', 'Kementerian ESDM', 'https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-resmikan-tajak-pengeboran-panas-bumi-cisolok-proyek-eksplorasi-deep-slim-hole-pertama-apbn', 2021, 'resmi'),
-  S('bisnis-450', 'ESDM siapkan Rp450 miliar untuk eksplorasi panas bumi (12 Januari 2021; hanya judul dibaca, isi tidak dapat diakses)', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20210112/44/1341802/esdm-siapkan-rp450-miliar-untuk-eksplorasi-panas-bumi', 2021, 'via-pihak-ketiga'),
+  S('bisnis-450', 'ESDM siapkan Rp450 miliar untuk eksplorasi panas bumi (12 Januari 2021; rincian belum diverifikasi)', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20210112/44/1341802/esdm-siapkan-rp450-miliar-untuk-eksplorasi-panas-bumi', 2021, 'via-pihak-ketiga'),
   S('toshiba-patuha', 'Toshiba wins another equipment order for Patuha geothermal power plant (Sarulla 239 MW; Patuha 1; Lumut Balai 1; total 311 MW; Patuha 2 60,3 MW)', 'Toshiba Energy Systems & Solutions', 'https://asia.toshiba.com/press-release/english/toshiba-wins-another-equipment-order-for-patuha-geothermal-power-plant-in-indonesia/', 2025, 'via-pihak-ketiga'),
   S('tge-dieng-toshiba', 'Toshiba wins contract for Dieng small-scale geothermal plant in Indonesia (set turbin-generator kelas 10 MW)', 'ThinkGeoEnergy', 'https://www.thinkgeoenergy.com/toshiba-wins-contract-for-dieng-small-scale-geothermal-plant-in-indonesia/', 2024),
   S('li-langsung', 'Dirjen EBTKE: panas bumi dorong ekonomi lokal (pemanfaatan langsung; rancangan Permen ESDM; percontohan Patuha 2024)', 'listrikindonesia.com', 'https://listrikindonesia.com/detail/17303/dirjen-ebtke-panas-bumi-dorong-ekonomi-lokal', 2025),
@@ -57,7 +58,8 @@ export function bangun() {
     { org_id: ORG.pge, peran: ['pengembang', 'operator'], proyek_ids: acuan(/Pertamina Geothermal/i, [ORG.pge]), wkp_ids: ['wkp_ulubelu', 'wkp_lahendong'], fakta: [
       { teks: L('Target kapasitas kelolaan sendiri 1 GW pada 2028 dan 1,8 GW pada 2034 (siaran pers PGE).', 'Self-operated capacity targets of 1 GW by 2028 and 1.8 GW by 2034 (PGE press release).'), sumber_id: 'pge_1gw', tingkat_bukti: 'resmi' },
       { teks: L('Pendapatan US$318,86 juta sampai kuartal III 2025; Lumut Balai Unit 2 menambah kapasitas.', 'Revenue of US$318.86 million through Q3 2025; Lumut Balai Unit 2 added capacity.'), sumber_id: 'pge_q3', tingkat_bukti: 'resmi' },
-      { teks: L('Lapangan Kamojang: lima unit, 235 MW terpasang.', 'Kamojang field: five units, 235 MW installed.'), sumber_id: 'pge_kmj', tingkat_bukti: 'resmi' }] },
+      { teks: L('Lapangan Kamojang: lima unit, 235 MW terpasang.', 'Kamojang field: five units, 235 MW installed.'), sumber_id: 'pge_kmj', tingkat_bukti: 'resmi' },
+      { teks: L('Pada semester I 2026 PGE mengelola 15 wilayah kerja berkapasitas 1.932 MW: 727 MW dioperasikan sendiri dan 1.205 MW lewat kontrak operasi bersama.', 'In the first half of 2026 PGE held 15 working areas with 1,932 MW: 727 MW operated directly and 1,205 MW through joint operating contracts.'), sumber_id: 'katadata-pge26', tingkat_bukti: 'media' }] },
     { org_id: ORG.star, peran: ['pengembang', 'IPP'], proyek_ids: acuan(/Star Energy/i, [ORG.star]), wkp_ids: [], fakta: [
       { teks: L('Unit kedua Wayang Windu mulai beroperasi (laporan Petromindo).', 'Wayang Windu second unit started operating (Petromindo report).'), sumber_id: 'wayang', tingkat_bukti: 'media' }] },
     { org_id: ORG.supreme, peran: ['pengembang'], proyek_ids: ['pj_0265', 'pj_0266', 'gem_geothermal_L100000700146'], wkp_ids: [], fakta: [
@@ -87,7 +89,7 @@ export function bangun() {
       potensi_mw: [{ nilai: 23742, tahun: 2025, sumber_id: 'metro-potensi', tingkat_bukti: 'media', ket: L('Potensi gabungan sumber daya dan cadangan (Badan Geologi/ESDM, dikutip media).', 'Combined resources and reserves (Geological Agency/ESDM, quoted by media).') }],
       lokasi: { nilai: 368, sumber_id: 'kabarbursa-24gw', tingkat_bukti: 'media', ket: L('Jumlah lokasi potensi, bukan jumlah WKP.', 'Number of potential sites, not the number of WKP.') },
       terpasang_mw: [
-        { nilai: 2743.76, tahun: 2025, sumber_id: 'irena', tingkat_bukti: 'resmi', ket: L('IRENASTAT: dipakai sebagai angka utama (selaras topik panas bumi).', 'IRENASTAT: used as the headline figure (consistent with the geothermal topic).') },
+        { nilai: 2743.76, tahun: 2025, sumber_id: 'irena', tingkat_bukti: 'resmi', ket: L('IRENASTAT 2025. Laporan Kinerja Ditjen EBTKE 2025 mencatat 2.744 MW (angka utama nasional); HEESI 2025 mencatat 2.757,4 MW sebagai pembanding.', 'IRENASTAT 2025. The 2025 EBTKE performance report records 2,744 MW (the national headline figure); HEESI 2025 records 2,757.4 MW for comparison.') },
         { nilai: 2744, tahun: 2025, sumber_id: 'cnbc-2744', tingkat_bukti: 'media', ket: L('Pernyataan Menteri ESDM, sekitar 10% dari potensi.', 'Statement by the Minister of ESDM, around 10% of potential.') },
         { nilai: 2653, tahun: 2025, sumber_id: 'innerspace-3', tingkat_bukti: 'kajian', ket: L('19 lapangan bersuhu tinggi beroperasi komersial.', '19 high-temperature fields in commercial operation.') },
         { nilai: 2776, tahun: 2026, sumber_id: 'kabarbursa-24gw', tingkat_bukti: 'media', ket: L('Dokumen Ditjen EBTKE yang dikutip media.', 'A Directorate General of EBTKE document quoted by media.') },
@@ -108,7 +110,7 @@ export function bangun() {
       program: [
         { k: 'gd', tahun: 2021, teks: L('Government drilling: pemerintah membor slim hole untuk memastikan sumber panas dan menanggung risiko eksplorasi, sehingga biaya eksplorasi sekali bayar dan tidak terbawa selama 30 tahun.', 'Government drilling: the state drills slim holes to confirm the heat source and carries exploration risk, so exploration cost is paid once instead of over 30 years.'), sumber_id: 'esdm-gd', tingkat_bukti: 'resmi' },
         { k: 'cisolok', tahun: 2021, teks: L('Cisolok (Jawa Barat): tajak deep slim hole pertama yang dibiayai APBN.', 'Cisolok (West Java): the first APBN-funded deep slim hole spud.'), sumber_id: 'esdm-cisolok', tingkat_bukti: 'resmi' },
-        { k: 'rp450', tahun: 2021, teks: L('Anggaran Rp450 miliar untuk eksplorasi panas bumi disebut dalam judul laporan Bisnis.com; rincian belum dibaca.', 'A Rp450 billion allocation for geothermal exploration appears in a Bisnis.com headline; details not read.'), sumber_id: 'bisnis-450', tingkat_bukti: 'via-pihak-ketiga' },
+        { k: 'rp450', tahun: 2021, teks: L('Anggaran Rp450 miliar untuk eksplorasi panas bumi disebut dalam judul laporan Bisnis.com; rinciannya belum diverifikasi.', 'A Rp450 billion allocation for geothermal exploration appears in a Bisnis.com headline; details not yet verified.'), sumber_id: 'bisnis-450', tingkat_bukti: 'via-pihak-ketiga' },
       ],
       pendanaan: [
         { k: 'pisp', teks: L('Dana PISP (Pembiayaan Infrastruktur Sektor Panas Bumi) diatur PMK 80/2022 dan dikelola PT SMI.', 'The PISP fund (geothermal infrastructure financing) is set by PMK 80/2022 and managed by PT SMI.'), sumber_id: 'pmk80', tingkat_bukti: 'via-pihak-ketiga', sumber_id2: 'smi' },
@@ -135,7 +137,7 @@ export function bangun() {
     },
     ppa: {
       harga_patokan: harga, harga_sumber_id: 'perpres112', faktor_f: L('Faktor lokasi F ada di Lampiran II Perpres 112/2022 dan tidak ditranskripsi; hitungan di halaman memakai F = 1.', 'The location factor F is in Annex II of Perpres 112/2022 and is not transcribed; the page calculation uses F = 1.'),
-      transkripsi_catatan: L('Transkripsi METI dari PDF yang dibaca OCR; angka uap kelas >100 MW tahun 11-30 (3,91) terbaca samar.', 'METI transcription from an OCR-read PDF; the steam >100 MW years 11-30 figure (3.91) is faint.'),
+      transkripsi_catatan: L('Disalin dari naskah pindaian; angka uap kelas >100 MW tahun 11 sampai 30 (3,91) kurang jelas.', 'Copied from a scanned text; the steam >100 MW years 11 to 30 figure (3.91) is unclear.'),
       contoh: { mw: 55, faktor_kapasitas: 72.5, kelas: '>50-100 MW', f: 1, sumber_id: 'irena', ket: L('Faktor kapasitas 72,5% = rata-rata nasional 2024 (EST).', 'Capacity factor 72.5% = 2024 national average (EST).') },
       ppa_contoh: [
         { proyek_id: 'pj_0224', teks: L('Hululais (PGE, 110 MW): pinjaman JICA ditandatangani 30 Maret 2026; pembeli listrik PLN.', 'Hululais (PGE, 110 MW): JICA loan signed 30 March 2026; PLN is the electricity buyer.'), sumber_id: 'jica', tingkat_bukti: 'resmi' },
@@ -153,12 +155,12 @@ export function bangun() {
     },
     pemain,
     celah: [
-      'Luas WKP (hektare) tidak tersedia: Geoportal ESDM melarang semua robot dan situs EBTKE tidak punya daftar WKP yang dapat dipanen; kolom luas ditampilkan kosong sampai ada sumber yang boleh dibaca.',
+      'Luas WKP (hektare) tidak tersedia: belum ada daftar WKP terbuka yang memuat luas; kolom luas dikosongkan.',
       'Daftar WKP nasional lengkap (SK penetapan, pemegang izin) belum tersedia; basis memuat 19 WKP/PSPE kurasi (data wilayah kerja panas bumi), bukan seluruhnya.',
       'Pemenang lelang 2025 (3 WKP dan 7 PSPE) belum ditemukan; pemegang dibiarkan kosong.',
       'Koordinat proyek berpresisi provinsi atau titik GEM; sebaran peta bukan batas WKP.',
       'Pemasok turbin per unit hanya Toshiba yang tertaut siaran; Fuji, Mitsubishi, Ansaldo, dan Ormat terdaftar sebagai pemasok panas bumi di basis tetapi unit yang dipasoknya belum terverifikasi.',
-      'Anggaran government drilling tahunan dan hasil sumur belum ditemukan dalam sumber yang boleh dibaca; hanya program dan lokasi awal.',
+      'Anggaran government drilling tahunan dan hasil sumur belum ditemukan pada sumber terbuka; hanya program dan lokasi awal.',
     ],
   };
 }

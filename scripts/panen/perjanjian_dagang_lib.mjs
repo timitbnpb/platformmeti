@@ -61,7 +61,7 @@ export function bangun({ benchmark, tanggal }) {
       'Hanya preferensi RCEP (dokumen asal RCEP, asal Tiongkok) terbaca per HS; ACFTA, AKFTA, AJCEP, IJEPA, IA-CEPA, IK-CEPA belum terbaca per HS karena jdih.kemenkeu.go.id, insw.go.id tak terjangkau pembaca otomatis dan lampiran PMK berupa PDF besar. Nilai kosong = belum terbaca, bukan 0.',
       'Baris 8504.40, 8507.60, dan 8544 yang terbaca bukan baris EBT yang dimaksud (repr=false); baris inverter statis, baterai BESS/EV, dan kabel daya belum terbaca.',
       'Tarif MFN dari agregator, belum dicocokkan dengan lampiran PMK 26/2022 s.d. PMK 50/2026; verifikasi ke BTKI resmi sebelum dipakai keputusan.',
-      'BMAD/BMTP dan tarif tambahan lain tak termasuk; lihat kebijakan_dagang.json.',
+      'BMAD/BMTP dan tarif tambahan lain tak termasuk.',
     ],
   };
 }

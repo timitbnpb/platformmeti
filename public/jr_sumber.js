@@ -1,4 +1,4 @@
-/* /jaringan?tab=sumber: status fakta, tanggal data, cara menghitung, seberapa dekat, yang tidak dihitung, atribusi, daftar sumber.
+/* /jaringan?tab=sumber: status fakta, cara menghitung, seberapa dekat, yang tidak dihitung, atribusi, daftar sumber.
    Kontrak: KEMBARAN-JARINGAN.md §6 butir 8. Baris sumber ber-id `src-<id>` jadi sasaran chip id sumber di semua tab. */
 import { t, esc, num, amanUrl, kosongTab } from "/jr_umum.js";
 import { tanggal } from "/i18n.js";
@@ -18,8 +18,8 @@ const ATR = [["osm", "https://www.openstreetmap.org/copyright"], ["gem", "https:
 const bagStatus = () => `<section class="kj-sb-bag" aria-labelledby="sb-st"><h2 id="sb-st">${esc(t("kj.sb.st.j"))}</h2><dl class="kj-sb-dl">${ST.map((s) => `<div><dt>${chipSt(s)}</dt><dd>${esc(t("kj.sb.st." + s))}</dd></div>`).join("")}</dl></section>`;
 
 function bagCara() {
-  return `<section class="kj-sb-bag" aria-labelledby="sb-hit"><h2 id="sb-hit">${esc(t("kj.sb.hitung.j"))}</h2>${CARA.map(([k, ...ls]) => `<h3 class="kj-rk-h3">${esc(t("kj.sb.h." + k))}</h3>
-    <ol class="kj-sb-ol">${ls.map(([kt, ids], i) => `<li><span class="kj-sb-lg">${esc(t("kj.sb.langkah", { n: i + 1 }))}</span><p>${esc(t("kj.sb." + kt))}</p><p class="kj-kaki">${chips(ids)}</p></li>`).join("")}</ol>`).join("")}</section>`;
+  return `<section class="kj-sb-bag" aria-labelledby="sb-hit"><h2 id="sb-hit">${esc(t("kj.sb.hitung.j"))}</h2><p class="kj-cat">${esc(t("kj.sb.hitung.ringkas"))}</p><details><summary>${esc(t("kj.sb.hitung.rinci"))}</summary>${CARA.map(([k, ...ls]) => `<h3 class="kj-rk-h3">${esc(t("kj.sb.h." + k))}</h3>
+    <ol class="kj-sb-ol">${ls.map(([kt, ids], i) => `<li><span class="kj-sb-lg">${esc(t("kj.sb.langkah", { n: i + 1 }))}</span><p>${esc(t("kj.sb." + kt))}</p><p class="kj-kaki">${chips(ids)}</p></li>`).join("")}</ol>`).join("")}</details></section>`;
 }
 
 const tabel = (judul, kolom, baris) => `<h3 class="kj-rk-h3">${esc(judul)}</h3><div class="kj-tabel kj-rk-tb" tabindex="0" role="region" aria-label="${esc(judul)}"><table class="jm-tabel"><thead><tr>${kolom.map(([l, n]) => `<th scope="col"${n ? ` class="kj-rk-n"` : ""}>${esc(l)}</th>`).join("")}</tr></thead><tbody>${baris.join("")}</tbody></table></div>`;
@@ -53,21 +53,18 @@ function gabung(R, E, S0, Dr) {
   for (const a of lain) if (a?.src && a.tgl) tgl[a.src] ??= a.tgl;
   return [...peta.values()].map((s) => ({ ...s, tgl: s.tanggal_terbit || s.tgl || tgl[s.id] || "" }));
 }
-const tak = () => t("kj.sb.tak");
-function bagTanggal(S) {
-  return `<section class="kj-sb-bag" aria-labelledby="sb-tgl"><h2 id="sb-tgl">${esc(t("kj.sb.tgl.j"))}</h2><ul class="kj-rk-ul">${S.map((s) => `<li class="kj-rk-tk">${chipSrc(s.id)}<span>${esc(s.tgl ? tanggal(s.tgl) : t("kj.sb.tgl.tak"))}</span></li>`).join("")}</ul></section>`;
-}
 function bagDaftar(S) {
-  return `<section class="kj-sb-bag" aria-labelledby="sb-dft"><h2 id="sb-dft">${esc(t("kj.sb.daftar.j"))}</h2><ul class="kj-sb-src">${S.map((s) => `<li class="kj-sb-it" id="src-${esc(s.id)}"><h3><span class="kj-src">${esc(s.id)}</span> ${esc(s.judul)}</h3>
-    <dl class="kj-dl"><div><dt>${esc(t("kj.sb.f.penerbit"))}</dt><dd>${esc(s.penerbit || tak())}</dd></div><div><dt>${esc(t("kj.sb.f.tgl"))}</dt><dd>${esc(s.tgl ? tanggal(s.tgl) : tak())}</dd></div><div><dt>${esc(t("kj.sb.f.lisensi"))}</dt><dd>${esc(s.lisensi || tak())}</dd></div></dl>
-    ${amanUrl(s.url) ? `<a class="kj-lnk" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(t("kj.sb.buka"))}</a>` : `<p class="kj-cat">${esc(t("kj.sb.buka_tak"))}</p>`}</li>`).join("")}</ul></section>`;
+  const barisHtml = (k, v) => (v ? `<div><dt>${esc(t(k))}</dt><dd>${esc(v)}</dd></div>` : "");
+  return `<section class="kj-sb-bag" aria-labelledby="sb-dft"><h2 id="sb-dft">${esc(t("kj.sb.daftar.j"))}</h2><ul class="kj-sb-src">${S.map((s) => `<li class="kj-sb-it" id="src-${esc(s.id)}"><h3>${esc(s.judul)}</h3>
+    <dl class="kj-dl">${barisHtml("kj.sb.f.penerbit", s.penerbit)}${barisHtml("kj.sb.f.tgl", s.tgl ? tanggal(s.tgl) : "")}${barisHtml("kj.sb.f.lisensi", s.lisensi)}</dl>
+    ${amanUrl(s.url) ? `<a class="kj-lnk" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(t("kj.sb.buka"))}</a>` : ""}</li>`).join("")}</ul></section>`;
 }
 
 export async function mulai(panel) {
   const [R, E, SM, Dr] = await Promise.all([muatKJ("ringkas"), muatKJ("energi"), muatSumber(), muatKJ("deret")]);
   if (!R?.meta) { panel.innerHTML = kosongTab("kj.sb.kosong"); return; }
   const S = gabung(R, E, [...SM.values()], Dr);
-  panel.innerHTML = `<div class="kj-rk kj-sb"><h2 class="kj-rk-judul">${esc(t("kj.sb.judul"))}</h2>${bagStatus()}${bagTanggal(S)}${bagCara()}${bagDekat(E)}${bagTidak()}${bagAtr()}${bagDaftar(S)}</div>`;
+  panel.innerHTML = `<div class="kj-rk kj-sb"><h2 class="kj-rk-judul">${esc(t("kj.sb.judul"))}</h2>${bagStatus()}${bagCara()}${bagDekat(E)}${bagTidak()}${bagAtr()}${bagDaftar(S)}</div>`;
   const h = decodeURIComponent(location.hash || ""), el = h.startsWith("#src-") ? document.getElementById(h.slice(1)) : null;
   if (el) { el.classList.add("kj-sb-sorot"); el.scrollIntoView({ block: "center" }); }
 }

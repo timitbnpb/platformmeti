@@ -16,13 +16,13 @@
     "id": "Komitmen JETP Indonesia (2026)",
     "en": "JETP Indonesia pledges (2026)"
    },
-   "nilai": 21.4,
+   "nilai": 21.8,
    "d": 1,
    "satuan": {
     "id": "miliar USD",
     "en": "USD billion"
    },
-   "sumber": "jp_rusak",
+   "sumber": "ekon",
    "est": false,
    "deret": null
   },
@@ -43,8 +43,8 @@
   },
   {
    "label": {
-    "id": "Pensiun dini PLTU yang dibiayai JETP",
-    "en": "Coal retirement financed by JETP"
+    "id": "Alokasi pensiun dini PLTU dalam CIPP 2023 (belum terlaksana)",
+    "en": "Coal early retirement allocation in the 2023 CIPP (not yet carried out)"
    },
    "nilai": 1.7,
    "d": 1,
@@ -89,8 +89,8 @@
  ],
  "penting": [
   {
-   "id": "JETP menjanjikan USD 21,4 miliar tetapi hanya 2,6 persen berupa hibah; USD 3,1 miliar disetujui dan belum ada PLTU yang dipensiunkan (Jun 2026).",
-   "en": "JETP pledges USD 21.4 billion but only 2.6 percent is grants; USD 3.1 billion is approved and no coal plant has been retired (Jun 2026)."
+   "id": "JETP menjanjikan USD 21,8 miliar tetapi hanya 2,6 persen berupa hibah; USD 3,1 miliar disetujui dan belum ada PLTU yang dipensiunkan (Jun 2026).",
+   "en": "JETP pledges USD 21.8 billion but only 2.6 percent is grants; USD 3.1 billion is approved and no coal plant has been retired (Jun 2026)."
   },
   {
    "id": "Pensiun dini Cirebon-1 (660 MW) dibatalkan 5 Des 2025 karena penalti PPA dan biaya pengganti sekitar Rp190 triliun.",
@@ -106,6 +106,14 @@
   "en": "Indonesia has delayed coal plant retirement while Germany closed its last mine in 2018 under a 2007 social agreement; the gap lies in the agreement, not only in funds."
  },
  "sumber": {
+  "ekon": {
+   "judul": "Pencapaian Proyek JETP 2026 (komitmen USD 21,8 miliar, Feb 2026)",
+   "penerbit": "Kemenko Perekonomian",
+   "url": "https://www.ekon.go.id/publikasi/detail/6800/pencapaian-proyek-jetp-2026-perkuat-arah-transisi-energi-dan-ketahanan-energi-nasional",
+   "tanggal": "2026-12-25",
+   "tahun": 2026,
+   "bukti": "resmi"
+  },
   "ed": {
    "judul": "Ringkasan editorial METI (penjelasan umum dan definisi; bukan kutipan pasal)",
    "penerbit": "METI",
@@ -178,7 +186,7 @@
    "bukti": "kajian"
   },
   "ieefa": {
-   "judul": "Building credibility in Indonesia's energy transition (Feb 2026; sekitar USD 3,1 miliar disetujui atau 14,5 persen dari USD 21,4 miliar; dari ringkasan hasil pencarian)",
+   "judul": "Building credibility in Indonesia's energy transition (Feb 2026)",
    "penerbit": "IEEFA",
    "url": "https://ieefa.org/sites/default/files/2026-02/IEEFA%20Briefing%20Note_Building%20credibility%20in%20Indonesia%27s%20energy%20transition_February2026.pdf",
    "tanggal": "2026-11-08",
@@ -338,7 +346,8 @@
    "sumber": [
     "cpi",
     "jp_rusak",
-    "batal"
+    "batal",
+    "ekon"
    ],
    "butir": [
     {
@@ -347,8 +356,8 @@
       "en": "What is the Indonesia JETP?"
      },
      "j": {
-      "id": "Kemitraan transisi energi berkeadilan senilai USD 20 miliar dari kelompok mitra internasional (IPG); Jakarta Post/The Conversation (2 Jun 2026) menyebut total komitmen USD 21,4 miliar.",
-      "en": "A just energy transition partnership of USD 20 billion from an international partners group (IPG); the Jakarta Post/The Conversation (2 Jun 2026) puts total pledges at USD 21.4 billion."
+      "id": "Kemitraan transisi energi berkeadilan senilai USD 20 miliar dari kelompok mitra internasional (IPG); Kemenko Perekonomian (Feb 2026) menyebut total komitmen USD 21,8 miliar.",
+      "en": "A just energy transition partnership of USD 20 billion from an international partners group (IPG); the Coordinating Economic Ministry (Feb 2026) puts total pledges at USD 21.8 billion."
      },
      "bab": 3
     },
@@ -380,8 +389,8 @@
       "en": "How much coal does JETP retire?"
      },
      "j": {
-      "id": "Dana JETP mencakup 1,7 GW pensiun dini, turun dari usulan awal 5,5 GW (CPI).",
-      "en": "JETP funds cover 1.7 GW of early retirement, down from an initial 5.5 GW proposal (CPI)."
+      "id": "Belum ada. CIPP 2023 mengalokasikan dana untuk 1,7 GW pensiun dini, turun dari usulan awal 5,5 GW (CPI), tetapi belum terlaksana.",
+      "en": "None yet. The 2023 CIPP allocates funds for 1.7 GW of early retirement, down from an initial 5.5 GW proposal (CPI), but it has not happened."
      },
      "bab": 30
     },
@@ -402,8 +411,8 @@
       "en": "How much has been disbursed?"
      },
      "j": {
-      "id": "Berbeda antarsumber: sekitar USD 1,1 miliar publik hingga awal 2025 (The Conversation) sampai USD 3,5 miliar bila AZEC dihitung (laporan Feb 2026); IEEFA mencatat USD 3,1 miliar disetujui (14,5 persen).",
-      "en": "It differs by source: about USD 1.1 billion public by early 2025 (The Conversation) to USD 3.5 billion if AZEC is counted (Feb 2026 report); IEEFA records USD 3.1 billion approved (14.5 percent)."
+      "id": "Berbeda antarsumber: sekitar USD 1,1 miliar publik hingga awal 2025 (The Conversation) sampai USD 3,5 miliar bila AZEC dihitung (laporan Feb 2026); IEEFA mencatat USD 3,1 miliar disetujui (14,2 persen dari USD 21,8 miliar); Kemenko Perekonomian menyebut realisasi USD 3,4 miliar sampai Januari 2026.",
+      "en": "It differs by source: about USD 1.1 billion public by early 2025 (The Conversation) to USD 3.5 billion if AZEC is counted (Feb 2026 report); IEEFA records USD 3.1 billion approved (14.2 percent of USD 21.8 billion); the Coordinating Economic Ministry reports USD 3.4 billion realised to January 2026."
      },
      "bab": 19
     },
@@ -861,8 +870,8 @@
      "en": "Coal still underpins power, jobs and regional revenue. Retiring plants without replacement jobs and revenue shifts the burden to workers and districts; Bappenas warned it could raise poverty in coal-producing regions (19 May 2023)."
     },
     {
-     "id": "JETP dirancang menjembatani hal itu: pendanaan internasional untuk pensiun dini dan dukungan pekerja. Pada praktiknya hanya 2,6 persen dari USD 21,4 miliar berupa hibah bebas bunga; selebihnya pinjaman yang harus dibayar (The Conversation).",
-     "en": "JETP was designed to bridge it: international finance for early retirement and worker support. In practice only 2.6 percent of the USD 21.4 billion is interest-free grants; the rest is loans to be repaid (The Conversation)."
+     "id": "JETP dirancang menjembatani hal itu: pendanaan internasional untuk pensiun dini dan dukungan pekerja. Pada praktiknya hanya 2,6 persen dari USD 21,8 miliar berupa hibah bebas bunga; selebihnya pinjaman yang harus dibayar (The Conversation).",
+     "en": "JETP was designed to bridge it: international finance for early retirement and worker support. In practice only 2.6 percent of the USD 21.8 billion is interest-free grants; the rest is loans to be repaid (The Conversation)."
     },
     {
      "id": "Transisi berkeadilan berarti mengurangi batu bara tanpa membiarkan pekerja, tambang, dan daerah penghasil menanggung biayanya sendirian. Indonesia mencatat sedikitnya 70 PLTU batu bara di GPPD (29.333 MW) dan ribuan pekerja langsung di tiap klaster PLTU.",
@@ -922,16 +931,16 @@
      "en": "Replacement: about IDR 130 trillion for at least 3,600 MW of solar plus storage = about IDR 36.1 billion per MW (EST), or about 5.5 MW of replacement per MW of the 660 MW coal plant (EST)."
     },
     {
-     "id": "Hibah: 2,6 persen x USD 21,4 miliar = sekitar USD 0,56 miliar (EST).",
-     "en": "Grants: 2.6 percent x USD 21.4 billion = about USD 0.56 billion (EST)."
+     "id": "Hibah: 2,6 persen x USD 21,8 miliar = sekitar USD 0,57 miliar (EST).",
+     "en": "Grants: 2.6 percent x USD 21.8 billion = about USD 0.57 billion (EST)."
     },
     {
      "id": "Angka ilustrasi: PLTU 660 MW (seukuran Cirebon-1) dengan faktor kapasitas 70 persen membangkitkan 660 x 8.760 x 0,7 = sekitar 4,05 juta MWh per tahun (EST); dengan faktor emisi 0,9 tCO2 per MWh (asumsi) emisinya sekitar 3,6 juta tCO2.",
      "en": "Illustrative figures: a 660 MW coal plant (the size of Cirebon-1) at 70 percent capacity factor generates 660 x 8,760 x 0.7 = about 4.05 million MWh a year (EST); at an emission factor of 0.9 tCO2 per MWh (assumed) it emits about 3.6 million tCO2."
     },
     {
-     "id": "Rasio persetujuan (angka sumber naskah): USD 3,1 miliar disetujui dari USD 21,4 miliar komitmen = sekitar 14,5 persen (IEEFA).",
-     "en": "Approval ratio (figures from this text's sources): USD 3.1 billion approved of a USD 21.4 billion pledge = about 14.5 percent (IEEFA)."
+     "id": "Rasio persetujuan (hitungan dari angka sumber): USD 3,1 miliar disetujui dari USD 21,8 miliar komitmen = sekitar 14,2 persen (IEEFA; Kemenko Perekonomian).",
+     "en": "Approval ratio (figures from this text's sources): USD 3.1 billion approved of a USD 21.8 billion pledge = about 14.2 percent (IEEFA; Coordinating Economic Ministry)."
     }
    ]
   },
@@ -1094,7 +1103,8 @@
    "jenis": "kolom",
    "sumber": [
     "jp_rusak",
-    "ieefa"
+    "ieefa",
+    "ekon"
    ],
    "label": {
     "id": "JETP Indonesia: komitmen, disetujui, dan tersalur",
@@ -1112,7 +1122,7 @@
      "titik": [
       [
        "Komitmen (2026)",
-       21.4
+       21.8
       ],
       [
        "Disetujui (IEEFA, Feb 2026)",
@@ -1286,7 +1296,7 @@
       "en": "Offtaker; recommended cancelling Cirebon-1 because of PPA penalties"
      },
      "rujuk": "Petromindo, 5 Des 2025",
-     "mw": 9025.2
+     "mw": 8625.2
     },
     {
      "nama": "Indonesia Investment Authority (INA)",
@@ -1393,7 +1403,7 @@
       "en": "Owner/operator of the Suralaya coal plant and others"
      },
      "rujuk": "GPPD",
-     "mw": 1745.6
+     "mw": 3097.6
     },
     {
      "nama": "PT PLN Nusantara Power",
@@ -1404,7 +1414,7 @@
       "en": "Operator of PLN coal plants"
      },
      "rujuk": "Direktori METI",
-     "mw": 2149.8
+     "mw": 2151.8
     },
     {
      "nama": "China Shenhua Energy",
@@ -2462,7 +2472,8 @@
     "sa_us",
     "sa_ipg",
     "ruhr_wri",
-    "ruhr_cew"
+    "ruhr_cew",
+    "ekon"
    ],
    "kolom": [
     {
@@ -2505,8 +2516,8 @@
     {
      "negara": "Indonesia: JETP",
      "dana": {
-      "id": "USD 21,4 miliar komitmen; 2,6 persen hibah",
-      "en": "USD 21.4 billion pledged; 2.6 percent grants"
+      "id": "USD 21,8 miliar komitmen; 2,6 persen hibah",
+      "en": "USD 21.8 billion pledged; 2.6 percent grants"
      },
      "hasil": {
       "id": "Tidak ada PLTU dipensiunkan hingga Jun 2026",
@@ -2765,7 +2776,8 @@
     "jp_rusak",
     "ieefa",
     "cpi",
-    "iesr_pekerja"
+    "iesr_pekerja",
+    "ekon"
    ],
    "kolom": [
     {
@@ -2845,8 +2857,8 @@
       "id": "Komitmen JETP total (2026)",
       "en": "Total JETP pledges (2026)"
      },
-     "nilai": "USD 21,4 miliar",
-     "sumber": "The Conversation"
+     "nilai": "USD 21,8 miliar",
+     "sumber": "Kemenko Perekonomian"
     },
     {
      "item": {
@@ -2854,8 +2866,8 @@
       "en": "Approved (Feb 2026)"
      },
      "nilai": {
-      "id": "USD 3,1 miliar (14,5 persen)",
-      "en": "USD 3.1 billion (14.5 percent)"
+      "id": "USD 3,1 miliar (14,2 persen)",
+      "en": "USD 3.1 billion (14.2 percent)"
      },
      "sumber": "IEEFA"
     }
@@ -2985,8 +2997,8 @@
     },
     {
      "item": {
-      "id": "Pensiun dini dibiayai JETP",
-      "en": "Early retirement financed by JETP"
+      "id": "Alokasi pensiun dini dalam CIPP 2023 (belum terlaksana)",
+      "en": "Early retirement allocation in the 2023 CIPP (not yet carried out)"
      },
      "nilai": "1,7 GW",
      "tahun": {
@@ -3115,6 +3127,7 @@
     "cpi",
     "jp_rusak",
     "ruhr_wri",
+    "ekon",
     "direktori"
    ],
    "kolom": [
@@ -3535,10 +3548,10 @@
         "id": "Komitmen",
         "en": "Pledged"
        },
-       "nilai": 21.4,
+       "nilai": 21.8,
        "d": 1,
        "satuan": "miliar USD",
-       "sumber": "jp_rusak",
+       "sumber": "ekon",
        "est": false
       },
       {

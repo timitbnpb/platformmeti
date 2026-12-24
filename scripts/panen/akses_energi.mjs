@@ -46,7 +46,7 @@ export function bangun() {
     lapis: 'akses_energi', dibangun_pada: TANGGAL, tahun_data: 2026,
     nasional: {
       re_2024_persen: nas.rasio_elektrifikasi_persen, re_2026: p.re_nasional_2026,
-      konsumsi_kapita: nas.konsumsi_per_kapita, rd_pln: { periode: '2026-Q1', nilai: p.rd_pln_tw1_2026.nasional, sebelumnya: p.rd_pln_tw1_2026.nasional_tw4_2025, sumber_id: 'rdb-papua-2026' },
+      konsumsi_kapita: [...nas.konsumsi_per_kapita, p.konsumsi_kapita_2025], rd_pln: { periode: '2026-Q1', nilai: p.rd_pln_tw1_2026.nasional, sebelumnya: p.rd_pln_tw1_2026.nasional_tw4_2025, sumber_id: 'rdb-papua-2026' },
       desa_2024: { jumlah_desa: dl.nasional.jumlah_desa, desa_non_pln: dl.nasional.desa_non_pln, belum: dl.nasional.belum_berlistrik, persen: dl.nasional.persen_berlistrik, tren: dl.nasional.tren },
     },
     sumber,

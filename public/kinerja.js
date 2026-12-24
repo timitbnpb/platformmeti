@@ -40,11 +40,10 @@ function ubin() {
 
 function rangka() {
   const est = " " + pil("an.est"), ex = (o) => exHtml({ ...o, aksiHtml: aksiHtml({ csv: !!o.csv }), tingkat: "h2" });
-  const tinggi = d.nasional.toSorted((a, b) => b.fk_aktual - a.fk_aktual)[0], rendah = d.nasional.toSorted((a, b) => a.fk_aktual - b.fk_aktual)[0];
   const tabBasis = `<div class="jm-tab" role="tablist" aria-label="${esc(t("kn2.pilih_basis"))}">${["ruptl", "esdm"].map((k) => `<button type="button" role="tab" data-basis="${k}" aria-selected="${k === basis}">${esc(t("kn2.basis." + k))}</button>`).join("")}</div>`;
   const pilih = pilihHtml({ id: "pil-tek", ikon: "tek-surya", label: t("kn2.pilih_tek"), nilai: tek, opsi: TEK.map((k) => [k, ns(k), "tek:" + IKT[k]]) });
   $("isi").innerHTML = [
-    ex({ id: "teknologi", ikon: "medali", topik: t("kn2.ey.tek"), judulHtml: hlHtml("kn2.t.tek", `${n1(tinggi.fk_aktual, 0)}%`, { tinggi: ns(tinggi.id), rendah: ns(rendah.id), r: n1(rendah.fk_aktual, 0) }) + est, subHtml: esc(t("kn2.s.tek")), csv: true,
+    ex({ id: "teknologi", ikon: "medali", topik: t("kn2.ey.tek"), judulHtml: `<span id="jd-tek"></span>`, subHtml: esc(t("kn2.s.tek")), csv: true,
       isiHtml: `${tabBasis}<div id="g-tek" class="ih-bagan"></div><div id="tb-tek" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("kn2.n.tek"))}</p>${src("s-esdm", "s-ruptl-kap", "s-ruptl-energi")}` }),
     ex({ id: "wilayah", ikon: "wilayah", topik: t("kn2.ey.wil"), judulHtml: `<span id="jd-wil"></span>`, subHtml: esc(t("kn2.s.wil", { mw: MIN_MW })), csv: true,
       isiHtml: `<div class="kn-pil">${pilih}</div><div id="g-wil" class="ih-bagan"></div><div id="tb-wil" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("kn2.n.wil"))}</p>${src("s-esdm")}` }),
@@ -81,6 +80,8 @@ function tbWil() {
 
 function gTek() {
   const urut = d.nasional.toSorted((a, b) => fkNas(b) - fkNas(a));
+  const tinggi = urut[0], rendah = urut.at(-1); // judul mengikuti basis kapasitas yang dipilih
+  $("jd-tek").innerHTML = hlHtml("kn2.t.tek", `${n1(fkNas(tinggi), 0)}%`, { tinggi: ns(tinggi.id), rendah: ns(rendah.id), r: n1(fkNas(rendah), 0) }) + " " + pil("an.est");
   $("g-tek").innerHTML = batangSvg({ el: $("g-tek"), d: 1, label: t("kn2.s.tek"), satuan: "%", seri: TEK.map((k) => ({ k, kelas: KLS[k] })),
     baris: urut.map((n) => ({ label: ns(n.id), ikon: IKC[n.id], kelasIkon: KLS[n.id], tip: `${ns(n.id)}: ${pct(fkNas(n))}`,
       th: tipHtml(nm(n.id), [[t(basis === "ruptl" ? "kn2.basis.ruptl" : "kn2.basis.esdm"), pct(fkNas(n))], [t("kn2.c.bawah"), pct(n.fk_batas_bawah)], [t("kn2.c.rencana"), n.fk_rencana == null ? "-" : pct(n.fk_rencana)], [t("kn2.c.selisih"), selisihPp(n) == null ? "-" : `${selisihPp(n) > 0 ? "+" : ""}${n1(selisihPp(n), 1)} ${t("kn2.pp")}`, selisihPp(n) > 0 ? "ih-turun" : "ih-naik"], [t("kn2.c.prod"), `${num(n.produksi_gwh, 0)} GWh`], [t("kn2.c.kap"), `${num(basis === "ruptl" ? n.kapasitas_ruptl_mw : n.kapasitas_esdm_mw, 0)} MW`]]),

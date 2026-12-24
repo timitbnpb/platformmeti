@@ -84,9 +84,9 @@
         "zh": "可再生能源潜力3687 GW"
       },
       "isi": {
-        "id": "ESDM mencatat potensi 3.687 GW: surya 3.294, bayu 155, air 95, laut 63, bioenergi 57, dan panas bumi 24 GW. Pada Desember 2026 yang terpasang baru 15,2 GW atau sekitar 0,4 persen. Potensi bukan daftar proyek siap bangun, jadi periksa data lokasi dan jaringan.",
-        "en": "The energy ministry records 3,687 GW of potential: solar 3,294, wind 155, hydro 95, ocean 63, bioenergy 57 and geothermal 24 GW. As of December 2026 only 15.2 GW, about 0.4 percent, was installed. Potential is not a list of buildable projects, so check site and grid data.",
-        "zh": "能矿部记录的潜力为3687 GW：太阳能3294、风能155、水能95、海洋能63、生物质57、地热24 GW。截至2026年12月仅装机15.2 GW，约0.4%。潜力不等于可建项目清单，请核查场址和电网数据。"
+        "id": "ESDM mencatat potensi 3.687 GW: surya 3.294, bayu 155, air 95, laut 63, bioenergi 57, dan panas bumi 24 GW. Yang terpasang 15,16 GW pada akhir 2025 (laporan kinerja Ditjen EBTKE). Angka terbaru yang diberitakan media adalah 16,32 GW per Juni 2026, sekitar 0,44 persen dari potensi. Potensi bukan daftar proyek siap bangun, jadi periksa data lokasi dan jaringan.",
+        "en": "The energy ministry records 3,687 GW of potential: solar 3,294, wind 155, hydro 95, ocean 63, bioenergy 57 and geothermal 24 GW. Installed capacity was 15.16 GW at the end of 2025 (EBTKE directorate performance report). The latest media-reported figure is 16.32 GW as of June 2026, about 0.44 percent of the potential. Potential is not a list of buildable projects, so check site and grid data.",
+        "zh": "能矿部记录的潜力为3687 GW：太阳能3294、风能155、水能95、海洋能63、生物质57、地热24 GW。2025年底装机15.16 GW（EBTKE总司绩效报告）。媒体报道的最新数字为2026年6月的16.32 GW，约占潜力的0.44%。潜力不等于可建项目清单，请核查场址和电网数据。"
       },
       "periksa": "sesuai",
       "catatan": null,
@@ -95,6 +95,16 @@
           "nama": "Investortrust, diberitakan: potensi EBT 3.687 GW",
           "url": "https://investortrust.id/business/125222/potensi-ebt-indonesia-capai-3687-gw-esdm-soroti-realisasi-yang-baru-0-4",
           "tanggal": "2026-12-10"
+        },
+        {
+          "nama": "Ditjen EBTKE, Laporan Kinerja 2025",
+          "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "Diberitakan Metro TV News: 16,32 GW per Juni 2026",
+          "url": "https://www.metrotvnews.com/read/b2lC6R2D-esdm-potensi-ebt-indonesia-capai-3-687-gw-tapi-baru-dimanfaatkan-16-32-gw",
+          "tanggal": "2026-07-29"
         }
       ],
       "tautan": [
@@ -124,9 +134,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut 73 persen sebagai porsi nilai investasi Rp2.133,7 triliun. Sumber ESDM menyebut 73 persen dari kapasitas pembangkit.",
-        "en": "The material treated 73 percent as a share of the Rp2,133.7 trillion. The ministry states it as a share of generation capacity.",
-        "zh": "原材料把73%当作2133.7万亿盾投资额的占比，能矿部指的是装机容量占比。"
+        "id": "Informasi yang beredar menyebut 73 persen sebagai porsi nilai investasi Rp2.133,7 triliun. Sumber ESDM menyebut 73 persen dari kapasitas pembangkit.",
+        "en": "Circulating information treated 73 percent as a share of the Rp2,133.7 trillion. The ministry states it as a share of generation capacity.",
+        "zh": "流传说法把73%当作2133.7万亿盾投资额的占比，能矿部指的是装机容量占比。"
       },
       "sumber": [
         {
@@ -175,9 +185,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Rincian surya dan bayu cocok dengan Tabel 5.19 RUPTL. Porsi 70 persen dalam bahan tidak ditemukan, jadi tidak dimuat.",
-        "en": "The solar and wind split matches RUPTL table 5.19. The 70 percent share in the material was not found and is left out.",
-        "zh": "太阳能与风电数字与RUPTL表5.19一致。材料中的70%占比未找到，故未采用。"
+        "id": "Rincian surya dan bayu cocok dengan Tabel 5.19 RUPTL. Porsi 70 persen yang beredar tidak ditemukan, jadi tidak dimuat.",
+        "en": "The solar and wind split matches RUPTL table 5.19. The 70 percent share in the circulating information was not found and is left out.",
+        "zh": "太阳能与风电数字与RUPTL表5.19一致。流传说法的70%占比未找到，故未采用。"
       },
       "sumber": [
         {
@@ -293,9 +303,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut cadangan terbukti sebelum tanda tangan. Aturan menetapkannya sebagai syarat pembelian bagi pemegang izin; yang memakai pasokan uap perlu komitmen pasokan.",
-        "en": "The material framed it as before signing. The rule sets it as a procurement condition for resource holders; plants buying steam need a supply commitment.",
-        "zh": "原材料称签约前须有探明储量。法规将其作为资源持有人的采购条件，购汽电站则须有供汽承诺。"
+        "id": "Informasi yang beredar menyebut cadangan terbukti sebelum tanda tangan. Aturan menetapkannya sebagai syarat pembelian bagi pemegang izin; yang memakai pasokan uap perlu komitmen pasokan.",
+        "en": "Circulating information framed it as before signing. The rule sets it as a procurement condition for resource holders; plants buying steam need a supply commitment.",
+        "zh": "流传说法称签约前须有探明储量。法规将其作为资源持有人的采购条件，购汽电站则须有供汽承诺。"
       },
       "sumber": [
         {
@@ -331,9 +341,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menulis 4,3 GW, termasuk 1,14 GW di Sulawesi bagian selatan. Angka 4,3 GW adalah kapasitas pumped storage; 1,14 GW tidak ditemukan.",
-        "en": "The material said 4.3 GW, including 1.14 GW in southern Sulawesi. The 4.3 GW is the pumped storage capacity; 1.14 GW was not found.",
-        "zh": "原材料称4.3 GW，其中南苏拉威西1.14 GW。4.3 GW实为抽水蓄能容量；1.14 GW未找到出处。"
+        "id": "Informasi yang beredar menulis 4,3 GW, termasuk 1,14 GW di Sulawesi bagian selatan. Angka 4,3 GW adalah kapasitas pumped storage; 1,14 GW tidak ditemukan.",
+        "en": "Circulating information said 4.3 GW, including 1.14 GW in southern Sulawesi. The 4.3 GW is the pumped storage capacity; 1.14 GW was not found.",
+        "zh": "流传说法称4.3 GW，其中南苏拉威西1.14 GW。4.3 GW实为抽水蓄能容量；1.14 GW未找到出处。"
       },
       "sumber": [
         {
@@ -379,9 +389,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menulis 4,8 sampai 5,2 GW; rincian ESDM adalah 5,2 GW. Sebaran per pulau cocok dengan tabel RUPTL.",
-        "en": "The material said 4.8 to 5.2 GW; the ministry figure is 5.2 GW. The split by island matches the RUPTL tables.",
-        "zh": "原材料写4.8至5.2 GW，能矿部数字为5.2 GW。各岛分布与RUPTL表格一致。"
+        "id": "Informasi yang beredar menulis 4,8 sampai 5,2 GW; rincian ESDM adalah 5,2 GW. Sebaran per pulau cocok dengan tabel RUPTL.",
+        "en": "Circulating information said 4.8 to 5.2 GW; the ministry figure is 5.2 GW. The split by island matches the RUPTL tables.",
+        "zh": "流传说法写4.8至5.2 GW，能矿部数字为5.2 GW。各岛分布与RUPTL表格一致。"
       },
       "sumber": [
         {
@@ -422,9 +432,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Angka pemanfaatan 6.256 MW dan potensi 94.476 MW dari bahan tidak ditemukan sumbernya, jadi diganti angka potensi dalam RUPTL.",
-        "en": "The material's 6,256 MW in use and 94,476 MW potential could not be sourced, so they were replaced with the potential figures in the RUPTL.",
-        "zh": "原材料中已利用6,256兆瓦和潜力94,476兆瓦未找到来源，已改用 RUPTL 中的潜力数字。"
+        "id": "Angka pemanfaatan 6.256 MW dan potensi 94.476 MW yang beredar tidak ditemukan sumbernya, jadi diganti angka potensi dalam RUPTL.",
+        "en": "The circulating 6,256 MW in use and 94,476 MW potential could not be sourced, so they were replaced with the potential figures in the RUPTL.",
+        "zh": "流传说法中已利用6,256兆瓦和潜力94,476兆瓦未找到来源，已改用 RUPTL 中的潜力数字。"
       },
       "sumber": [
         {
@@ -470,9 +480,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan memakai angka Mei 2025. Sasaran rumah tangga sudah dinaikkan; dana terbarunya belum ditemukan di sumber resmi.",
-        "en": "The material used May 2025 figures. The household target has since risen; no official updated budget was found.",
-        "zh": "原材料用的是2025年5月数字。户数目标已上调；未找到官方更新后的资金数额。"
+        "id": "Informasi yang beredar memakai angka Mei 2025. Sasaran rumah tangga sudah dinaikkan; dana terbarunya belum ditemukan di sumber resmi.",
+        "en": "Circulating information used May 2025 figures. The household target has since risen; no official updated budget was found.",
+        "zh": "流传说法用的是2025年5月数字。户数目标已上调；未找到官方更新后的资金数额。"
       },
       "sumber": [
         {
@@ -655,9 +665,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan memasukkan panas bumi dalam skema tanpa eskalasi. Pasal 6 ayat 2 memberi panas bumi eskalasi.",
-        "en": "The material grouped geothermal under no escalation. Article 6(2) gives geothermal escalation.",
-        "zh": "原材料将地热归入不调价类别，第6条第2款规定地热可调价。"
+        "id": "Informasi yang beredar memasukkan panas bumi dalam skema tanpa eskalasi. Pasal 6 ayat 2 memberi panas bumi eskalasi.",
+        "en": "Circulating information grouped geothermal under no escalation. Article 6(2) gives geothermal escalation.",
+        "zh": "流传说法将地热归入不调价类别，第6条第2款规定地热可调价。"
       },
       "sumber": [
         {
@@ -1003,9 +1013,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut take or pay sebagai kewajiban pada IPP besar. Kritik atas klausul take or pay umumnya menyangkut pembangkit fosil.",
-        "en": "The material described take or pay as an obligation for large IPPs. Criticism of take or pay mostly concerns fossil plants.",
-        "zh": "原材料称大型IPP有照付不议义务。对该条款的批评主要针对化石电厂。"
+        "id": "Informasi yang beredar menyebut take or pay sebagai kewajiban pada IPP besar. Kritik atas klausul take or pay umumnya menyangkut pembangkit fosil.",
+        "en": "Circulating information described take or pay as an obligation for large IPPs. Criticism of take or pay mostly concerns fossil plants.",
+        "zh": "流传说法称大型IPP有照付不议义务。对该条款的批评主要针对化石电厂。"
       },
       "sumber": [
         {
@@ -1185,9 +1195,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Kisaran biaya PLTU dan panas bumi Indonesia dalam bahan dibuang karena sumbernya tidak ditemukan.",
-        "en": "The material's Indonesian cost ranges for coal and geothermal were removed because no source was found.",
-        "zh": "原材料中印尼煤电和地热的成本区间因找不到来源而删除。"
+        "id": "Kisaran biaya PLTU dan panas bumi Indonesia yang beredar dibuang karena sumbernya tidak ditemukan.",
+        "en": "The circulating Indonesian cost ranges for coal and geothermal were removed because no source was found.",
+        "zh": "流传说法中印尼煤电和地热的成本区间因找不到来源而删除。"
       },
       "sumber": [
         {
@@ -1223,9 +1233,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyiratkan pengembang menanggung seluruh risiko kurs.",
-        "en": "The material implied the developer bears all currency risk.",
-        "zh": "原材料暗示汇率风险全由开发商承担。"
+        "id": "Informasi yang beredar menyiratkan pengembang menanggung seluruh risiko kurs.",
+        "en": "Circulating information implied the developer bears all currency risk.",
+        "zh": "流传说法暗示汇率风险全由开发商承担。"
       },
       "sumber": [
         {
@@ -1332,9 +1342,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut GREFi sebagai program PLN; sumbernya adalah halaman proyek Bank Dunia. Nilai dan statusnya tidak terbaca di halaman itu.",
-        "en": "The material called GREFi a PLN program; the source is a World Bank project page. Amount and status were not readable there.",
-        "zh": "原材料称GREFi为PLN计划；来源实为世界银行项目页面，金额和状态未能读取。"
+        "id": "Informasi yang beredar menyebut GREFi sebagai program PLN; sumbernya adalah halaman proyek Bank Dunia. Nilai dan statusnya tidak terbaca di halaman itu.",
+        "en": "Circulating information called GREFi a PLN program; the source is a World Bank project page. Amount and status were not readable there.",
+        "zh": "流传说法称GREFi为PLN计划；来源实为世界银行项目页面，金额和状态未能读取。"
       },
       "sumber": [
         {
@@ -1380,9 +1390,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan tidak menyebut syarat kemampuan keuangan negara dan menyimpulkan keamanan kredit diperkuat.",
-        "en": "The material omitted the fiscal capacity condition and inferred stronger credit security.",
-        "zh": "原材料遗漏财政能力条件，并推断信用保障增强。"
+        "id": "Informasi yang beredar tidak menyebut syarat kemampuan keuangan negara dan menyimpulkan keamanan kredit diperkuat.",
+        "en": "Circulating information omitted the fiscal capacity condition and inferred stronger credit security.",
+        "zh": "流传说法遗漏财政能力条件，并推断信用保障增强。"
       },
       "sumber": [
         {
@@ -1418,9 +1428,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyarankan merundingkan perlindungan, padahal hak dasarnya sudah diatur.",
-        "en": "The material suggested negotiating protection although the base right is already regulated.",
-        "zh": "原材料建议争取保护，但基本权利已有规定。"
+        "id": "Informasi yang beredar menyarankan merundingkan perlindungan, padahal hak dasarnya sudah diatur.",
+        "en": "Circulating information suggested negotiating protection although the base right is already regulated.",
+        "zh": "流传说法建议争取保护，但基本权利已有规定。"
       },
       "sumber": [
         {
@@ -1662,9 +1672,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut seluruh proyek untuk kepentingan umum. Lingkupnya bergantung pada sumber dana, skema kerja sama, atau sumber daya negara.",
-        "en": "The material said all public-interest projects. Scope depends on funding source, partnership scheme or use of state resources.",
-        "zh": "原材料称所有公益项目均适用。实际范围取决于资金来源、合作模式或是否利用国家资源。"
+        "id": "Informasi yang beredar menyebut seluruh proyek untuk kepentingan umum. Lingkupnya bergantung pada sumber dana, skema kerja sama, atau sumber daya negara.",
+        "en": "Circulating information said all public-interest projects. Scope depends on funding source, partnership scheme or use of state resources.",
+        "zh": "流传说法称所有公益项目均适用。实际范围取决于资金来源、合作模式或是否利用国家资源。"
       },
       "sumber": [
         {
@@ -1807,9 +1817,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut seluruh modul; cakupan aturan adalah silikon kristalin, dan kode HS berasal dari klasifikasi lama. Perubahan aturan sesudah 2021 belum diperiksa.",
-        "en": "The material said all modules; the rule covers crystalline silicon, and the HS code is from an old classification. Amendments after 2021 were not checked.",
-        "zh": "原材料称所有组件，实际仅限晶硅，税号亦为旧版。2021年后的修订未核查。"
+        "id": "Informasi yang beredar menyebut seluruh modul; cakupan aturan adalah silikon kristalin, dan kode HS berasal dari klasifikasi lama. Perubahan aturan sesudah 2021 belum diperiksa.",
+        "en": "Circulating information said all modules; the rule covers crystalline silicon, and the HS code is from an old classification. Amendments after 2021 were not checked.",
+        "zh": "流传说法称所有组件，实际仅限晶硅，税号亦为旧版。2021年后的修订未核查。"
       },
       "sumber": [
         {
@@ -2165,9 +2175,9 @@
         }
       ],
       "catatan": {
-        "id": "Bahan menyebut nuklir di luar 42,6 GW. Rincian ESDM menunjukkan 42,6 GW sudah memuat nuklir 0,5 GW. Potensi dan tambahan RUPTL berasal dari dua sumber berbeda.",
-        "en": "The material put nuclear outside the 42.6 GW. The ministry breakdown shows the 42.6 GW already includes 0.5 GW nuclear. Potential and additions come from two different sources.",
-        "zh": "原材料称核电不在42.6 GW内。能矿部明细显示42.6 GW已含0.5 GW核电。潜力与新增数据来自两个不同来源。"
+        "id": "Informasi yang beredar menyebut nuklir di luar 42,6 GW. Rincian ESDM menunjukkan 42,6 GW sudah memuat nuklir 0,5 GW. Potensi dan tambahan RUPTL berasal dari dua sumber berbeda.",
+        "en": "Circulating information put nuclear outside the 42.6 GW. The ministry breakdown shows the 42.6 GW already includes 0.5 GW nuclear. Potential and additions come from two different sources.",
+        "zh": "流传说法称核电不在42.6 GW内。能矿部明细显示42.6 GW已含0.5 GW核电。潜力与新增数据来自两个不同来源。"
       }
     }
   ]

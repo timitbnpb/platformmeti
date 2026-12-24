@@ -10,13 +10,6 @@ export const ISU = [
   ["panasbumi", /panas\s*bumi|geotherm|\bWKP\b/i, "panas bumi"], ["tkdn", /\bTKDN\b|local content/i, "tkdn"], ["karbon", /IDXCarbon|bursa karbon|perdagangan karbon|carbon (market|credit|trading)|kredit karbon/i, "karbon"],
   ["nuklir", /nuklir|nuclear|\bPLTN\b|\bSMR\b/i, "nuklir"], ["hidrogen", /hidrogen|hydrogen/i, "hidrogen"], ["baterai", /baterai|battery|batteries|kendaraan listrik|\bEV\b|electric vehicle/i, "baterai"],
 ];
-/** Desakan publik: [id, regex topik]. Syarat tambahan: DESAK_KATA pada judul yang sama. */
-export const DESAK_KATA = /\b(desak|minta|dorong|tuntut|usul|harap|urge[sd]?|call(?:s|ed)? for|demand)/i;
-export const DESAK = [
-  ["izin", /(percepat|permudah|sederhana|simplif|streamline).{0,25}(izin|perizinan|permit)|izin.{0,25}(cepat|mudah|berbelit)|perizinan|permit/i], ["insentif", /insentif|tarif|harga|subsidi|incentive|tariff/i],
-  ["regulasi", /kepastian|regulasi|aturan|payung hukum|regulat|policy certainty/i], ["tkdn", /\bTKDN\b|local content|produk dalam negeri/i],
-  ["pensiun", /pensiun|PLTU|batu ?bara|coal/i], ["dana", /pendanaan|pembiayaan|investasi|dana\b|financ|funding|investment/i],
-];
 /** Kabar kebijakan dan tenggat. */
 export const KEBIJAKAN = [
   ["revisi", /\b(revisi|ubah|perubahan|terbitkan|terbit|teken|cabut|amend|revise)\b.{0,40}(aturan|permen|perpres|peraturan|regulasi|kepmen|\bPP\b|\bUU\b|rule|regulation)|(aturan|permen|perpres|peraturan|regulasi|kepmen).{0,30}(baru|direvisi|terbit)/i, "/regulasi"],

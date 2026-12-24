@@ -555,9 +555,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan memberi kesan desa mengalokasikan sendiri bonusnya. Dana masuk kas daerah dan pemerintah kabupaten atau kota yang mengatur.",
-        "en": "The material implied villages allocate the bonus themselves. It goes to the regional treasury and the regency or city sets the rules.",
-        "zh": "原材料让人以为由村庄自行分配。实际款项进入地方财政,由县市政府规定。"
+        "id": "Informasi yang beredar memberi kesan desa mengalokasikan sendiri bonusnya. Dana masuk kas daerah dan pemerintah kabupaten atau kota yang mengatur.",
+        "en": "Circulating information implied villages allocate the bonus themselves. It goes to the regional treasury and the regency or city sets the rules.",
+        "zh": "流传说法让人以为由村庄自行分配。实际款项进入地方财政,由县市政府规定。"
       },
       "sumber": [
         {
@@ -1314,9 +1314,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan tidak menyebut bahwa sebagian besar Dana Desa 2026 sudah diarahkan ke koperasi desa. Angka persentase dari pemberitaan.",
-        "en": "The material omits that much of the 2026 village fund is earmarked for village co-ops. The percentage is from news reports.",
-        "zh": "原材料未提及2026年村级基金大部分已定向村合作社。比例来自媒体报道。"
+        "id": "Informasi yang beredar tidak menyebut bahwa sebagian besar Dana Desa 2026 sudah diarahkan ke koperasi desa. Angka persentase dari pemberitaan.",
+        "en": "Circulating information omits that much of the 2026 village fund is earmarked for village co-ops. The percentage is from news reports.",
+        "zh": "流传说法未提及2026年村级基金大部分已定向村合作社。比例来自媒体报道。"
       },
       "sumber": [
         {
@@ -1408,9 +1408,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Nilai hibah 6.680 unit adalah Rp90,89 miliar, sepersepuluh dari angka bahan. Hibah Kubu Raya berasal dari pemerintah kabupaten, bukan langsung dari ESDM.",
-        "en": "The value of the 6,680 units is Rp90.89 billion, one tenth of the material's figure. The Kubu Raya grant came from the regency, not directly from ESDM.",
-        "zh": "6,680套设施价值为908.9亿盾,是原材料数字的十分之一。Kubu Raya的赠与来自县政府,并非能源部直接赠与。"
+        "id": "Nilai hibah 6.680 unit adalah Rp90,89 miliar, sepersepuluh dari angka yang beredar. Hibah Kubu Raya berasal dari pemerintah kabupaten, bukan langsung dari ESDM.",
+        "en": "The value of the 6,680 units is Rp90.89 billion, one tenth of the circulating figure. The Kubu Raya grant came from the regency, not directly from ESDM.",
+        "zh": "6,680套设施价值为908.9亿盾,是流传说法数字的十分之一。Kubu Raya的赠与来自县政府,并非能源部直接赠与。"
       },
       "sumber": [
         {
@@ -1635,9 +1635,9 @@
         "zh": "用AESI太阳能模拟器做初步估算"
       },
       "isi": {
-        "id": "Asosiasi Energi Surya Indonesia (AESI) punya halaman Solar Simulator di situsnya. Menurut bahan METI, Anda memilih lokasi, mengisi jumlah rumah tangga, lalu melihat perkiraan panel, baterai, dan biaya. Pakai hasilnya hanya sebagai angka awal, lalu minta survei lapangan.",
-        "en": "The Indonesian Solar Energy Association (AESI) has a Solar Simulator page on its website. According to METI material, you pick a location, enter the number of households and see estimated panels, battery and cost. Treat the result only as a first figure, then commission a site survey.",
-        "zh": "印尼太阳能协会(AESI)网站设有太阳能模拟器页面。据METI材料,选择地点并输入户数后,可查看光伏板、电池和费用估算。结果仅作初步数字,之后仍须现场勘察。"
+        "id": "Asosiasi Energi Surya Indonesia (AESI) punya halaman Solar Simulator di situsnya. Menurut METI (belum diverifikasi), Anda memilih lokasi, mengisi jumlah rumah tangga, lalu melihat perkiraan panel, baterai, dan biaya. Pakai hasilnya hanya sebagai angka awal, lalu minta survei lapangan.",
+        "en": "The Indonesian Solar Energy Association (AESI) has a Solar Simulator page on its website. According to METI, you pick a location, enter the number of households and see estimated panels, battery and cost. Treat the result only as a first figure, then commission a site survey.",
+        "zh": "印尼太阳能协会(AESI)网站设有太阳能模拟器页面。据METI,选择地点并输入户数后,可查看光伏板、电池和费用估算。结果仅作初步数字,之后仍须现场勘察。"
       },
       "periksa": "belum",
       "catatan": {

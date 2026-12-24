@@ -6,6 +6,7 @@ import { T, hp, S, ED, baca, regS, nf, SPUBFIN, teks, faq, glos, rumus, langkah,
 
 const jetp = baca('public/data/jetp_cipp.json');
 export const SUMBER = {
+  ekon: S('Pencapaian Proyek JETP 2026 (komitmen USD 21,8 miliar, Feb 2026)', 'Kemenko Perekonomian', 'https://www.ekon.go.id/publikasi/detail/6800/pencapaian-proyek-jetp-2026-perkuat-arah-transisi-energi-dan-ketahanan-energi-nasional', '2026-12-25', 2026, 'resmi'),
   ed: ED, pubfin: SPUBFIN, p112: regS('perpres-112-2022'), ken: regS('pp-40-2025'), p110: regS('perpres-110-2025'), paris: regS('uu-16-2016'),
   portal: S('JETP Indonesia Portfolio (public/data/jetp_cipp.json)', 'Sekretariat JETP Indonesia', 'https://jetp-id.org/portfolio-sub/index', '2026-11-08', 2026, 'resmi'),
   cpi: S('Highlights from Indonesia\'s JETP Comprehensive Investment and Policy Plan (CIPP diluncurkan 21 Nov 2023)', 'Climate Policy Initiative', 'https://www.climatepolicyinitiative.org/highlights-from-indonesias-jetp-comprehensive-investment-and-policy-plan/', '2026-11-08', 2023, 'kajian'),
@@ -15,7 +16,7 @@ export const SUMBER = {
   adb_tunda: S('ADB moves back funding timeline for first coal plant shutdown (13 Des 2024; hanya judul dibaca)', 'The Jakarta Post', 'https://www.thejakartapost.com/business/2024/12/13/adb-moves-back-funding-timeline-for-first-coal-plant-shutdown', '2026-11-08', 2024, 'media'),
   batal: S('Airlangga confirms Cirebon-1 early retirement canceled, ADB funds to be shifted (5 Des 2025)', 'Petromindo', 'https://www.petromindo.com/news/article/airlangga-confirms-cirebon-1-early-retirement-canceled-adb-funds-to-be-shifted', '2026-11-08', 2025, 'media'),
   jp_rusak: S('The broken promise of coal transition finance (2 Jun 2026; artikel The Conversation, penulis Daley dan Lawrie)', 'The Jakarta Post / The Conversation', 'https://www.thejakartapost.com/opinion/2026/06/05/the-broken-promise-of-coal-transition-finance', '2026-11-08', 2026, 'kajian'),
-  ieefa: S('Building credibility in Indonesia\'s energy transition (Feb 2026; sekitar USD 3,1 miliar disetujui atau 14,5 persen dari USD 21,4 miliar; dari ringkasan hasil pencarian)', 'IEEFA', 'https://ieefa.org/sites/default/files/2026-02/IEEFA%20Briefing%20Note_Building%20credibility%20in%20Indonesia%27s%20energy%20transition_February2026.pdf', '2026-11-08', 2026, 'kajian'),
+  ieefa: S('Building credibility in Indonesia\'s energy transition (Feb 2026)', 'IEEFA', 'https://ieefa.org/sites/default/files/2026-02/IEEFA%20Briefing%20Note_Building%20credibility%20in%20Indonesia%27s%20energy%20transition_February2026.pdf', '2026-11-08', 2026, 'kajian'),
   iesr_pekerja: S('Butuh Rp 38,4 Triliun untuk Pekerja Batu Bara Terdampak Transisi Energi (1 Mei 2024; hitungan IESR)', 'Kompas.com', 'https://lestari.kompas.com/read/2024/05/01/120000486/butuh-rp-38-4-triliun-untuk-pekerja-batu-bara-terdampak-transisi-energi', '2026-11-08', 2024, 'media'),
   bappenas: S('Bappenas Singgung Dampak Pensiun PLTU terhadap Ekonomi Daerah (19 Mei 2023)', 'Republika', 'https://ekonomi.republika.co.id/berita/ruwpyi349/bappenas-singgung-dampak-pensiun-pltu-terhadap-ekonomi-daerah', '2026-11-08', 2023, 'media'),
   eco_buruh: S('Indonesia\'s first early coal retirement raises concerns over labour rights and environmental damage compensation (setidaknya 14.000 pekerja kehilangan mata pencaharian di Cirebon-1 dan Pelabuhan Ratu; dari ringkasan hasil pencarian)', 'Eco-Business', 'https://www.eco-business.com/zh-hans/news/indonesias-first-early-coal-retirement-raises-concerns-over-labour-rights-and-environmental-damage-compensation-bahasa-indonesia/', '2026-11-08', 2023, 'media'),
@@ -32,13 +33,13 @@ const jr = jetp.baris;
 
 function susunAsal() {
   const bab = {};
-  bab['2'] = faq(['cpi', 'jp_rusak', 'batal'], [
-    ['Apa itu JETP Indonesia?', 'What is the Indonesia JETP?', 'Kemitraan transisi energi berkeadilan senilai USD 20 miliar dari kelompok mitra internasional (IPG); Jakarta Post/The Conversation (2 Jun 2026) menyebut total komitmen USD 21,4 miliar.', 'A just energy transition partnership of USD 20 billion from an international partners group (IPG); the Jakarta Post/The Conversation (2 Jun 2026) puts total pledges at USD 21.4 billion.'],
+  bab['2'] = faq(['cpi', 'jp_rusak', 'batal', 'ekon'], [
+    ['Apa itu JETP Indonesia?', 'What is the Indonesia JETP?', 'Kemitraan transisi energi berkeadilan senilai USD 20 miliar dari kelompok mitra internasional (IPG); Kemenko Perekonomian (Feb 2026) menyebut total komitmen USD 21,8 miliar.', 'A just energy transition partnership of USD 20 billion from an international partners group (IPG); the Coordinating Economic Ministry (Feb 2026) puts total pledges at USD 21.8 billion.'],
     ['Apa itu CIPP?', 'What is the CIPP?', 'Comprehensive Investment and Policy Plan, diluncurkan 21 Nov 2023: kebutuhan USD 97,1 miliar untuk jalur sektor listrik, termasuk USD 66,9 miliar untuk lebih dari 400 proyek prioritas (CPI).', 'The Comprehensive Investment and Policy Plan, launched 21 Nov 2023: USD 97.1 billion needed for the power sector pathway, including USD 66.9 billion for over 400 priority projects (CPI).'],
     ['Apa target emisinya?', 'What is the emission target?', 'Emisi sektor listrik puncak maksimum 250 Mt pada 2030, EBT 44 persen pembangkitan 2030, dan nol bersih 2050 (CPI).', 'Power sector emissions peak at no more than 250 Mt by 2030, renewables at 44 percent of generation by 2030 and net zero by 2050 (CPI).'],
-    ['Berapa PLTU yang dipensiunkan JETP?', 'How much coal does JETP retire?', 'Dana JETP mencakup 1,7 GW pensiun dini, turun dari usulan awal 5,5 GW (CPI).', 'JETP funds cover 1.7 GW of early retirement, down from an initial 5.5 GW proposal (CPI).'],
+    ['Berapa PLTU yang dipensiunkan JETP?', 'How much coal does JETP retire?', 'Belum ada. CIPP 2023 mengalokasikan dana untuk 1,7 GW pensiun dini, turun dari usulan awal 5,5 GW (CPI), tetapi belum terlaksana.', 'None yet. The 2023 CIPP allocates funds for 1.7 GW of early retirement, down from an initial 5.5 GW proposal (CPI), but it has not happened.'],
     ['Bagaimana nasib Cirebon-1?', 'What happened to Cirebon-1?', 'Pada 5 Des 2025 Menko Perekonomian Airlangga Hartarto mengonfirmasi pembatalan pensiun dini PLTU 660 MW ini; pendanaan ADB akan dialihkan ke PLTU lain yang lebih tua.', 'On 5 Dec 2025 Coordinating Minister Airlangga Hartarto confirmed cancellation of this 660 MW plant\'s early retirement; ADB funds will go to another, older plant.'],
-    ['Berapa dana yang sudah cair?', 'How much has been disbursed?', 'Berbeda antarsumber: sekitar USD 1,1 miliar publik hingga awal 2025 (The Conversation) sampai USD 3,5 miliar bila AZEC dihitung (laporan Feb 2026); IEEFA mencatat USD 3,1 miliar disetujui (14,5 persen).', 'It differs by source: about USD 1.1 billion public by early 2025 (The Conversation) to USD 3.5 billion if AZEC is counted (Feb 2026 report); IEEFA records USD 3.1 billion approved (14.5 percent).'],
+    ['Berapa dana yang sudah cair?', 'How much has been disbursed?', 'Berbeda antarsumber: sekitar USD 1,1 miliar publik hingga awal 2025 (The Conversation) sampai USD 3,5 miliar bila AZEC dihitung (laporan Feb 2026); IEEFA mencatat USD 3,1 miliar disetujui (14,2 persen dari USD 21,8 miliar); Kemenko Perekonomian menyebut realisasi USD 3,4 miliar sampai Januari 2026.', 'It differs by source: about USD 1.1 billion public by early 2025 (The Conversation) to USD 3.5 billion if AZEC is counted (Feb 2026 report); IEEFA records USD 3.1 billion approved (14.2 percent of USD 21.8 billion); the Coordinating Economic Ministry reports USD 3.4 billion realised to January 2026.'],
     ['Siapa pekerja yang terdampak?', 'Which workers are affected?', 'Sekitar 4.666 pekerja langsung di tiga PLTU (Langkat, Cilacap, Probolinggo) dan setidaknya 14.000 di Cirebon-1 dan Pelabuhan Ratu menurut kajian; belum ada pemetaan menyeluruh (Koaksi).', 'About 4,666 direct workers at three plants (Langkat, Cilacap, Probolinggo) and at least 14,000 at Cirebon-1 and Pelabuhan Ratu per studies; there is no comprehensive mapping (Koaksi).'],
   ]);
   bab['3'] = glos(['ed', 'cpi', 'adb'], [
@@ -54,7 +55,7 @@ function susunAsal() {
   ]);
   bab['4'] = teks(['cpi', 'bappenas', 'jp_rusak'], [
     ['Batu bara masih menopang listrik, pekerjaan, dan pendapatan daerah. Pensiun PLTU tanpa pengganti pekerjaan dan pendapatan memindahkan beban ke pekerja dan kabupaten; Bappenas mengingatkan hal itu dapat menaikkan kemiskinan di daerah penghasil batu bara (19 Mei 2023).', 'Coal still underpins power, jobs and regional revenue. Retiring plants without replacement jobs and revenue shifts the burden to workers and districts; Bappenas warned it could raise poverty in coal-producing regions (19 May 2023).'],
-    ['JETP dirancang menjembatani hal itu: pendanaan internasional untuk pensiun dini dan dukungan pekerja. Pada praktiknya hanya 2,6 persen dari USD 21,4 miliar berupa hibah bebas bunga; selebihnya pinjaman yang harus dibayar (The Conversation).', 'JETP was designed to bridge it: international finance for early retirement and worker support. In practice only 2.6 percent of the USD 21.4 billion is interest-free grants; the rest is loans to be repaid (The Conversation).'],
+    ['JETP dirancang menjembatani hal itu: pendanaan internasional untuk pensiun dini dan dukungan pekerja. Pada praktiknya hanya 2,6 persen dari USD 21,8 miliar berupa hibah bebas bunga; selebihnya pinjaman yang harus dibayar (The Conversation).', 'JETP was designed to bridge it: international finance for early retirement and worker support. In practice only 2.6 percent of the USD 21.8 billion is interest-free grants; the rest is loans to be repaid (The Conversation).'],
   ]);
   bab['5'] = rumus(['batal', 'jp_rusak', 'ed'], [
     ['Beban percepatan per tahun = Kompensasi PPA / Tahun dipercepat', 'Acceleration burden per year = PPA compensation / Years accelerated'],
@@ -63,7 +64,7 @@ function susunAsal() {
   ], [
     ['Cirebon-1: kompensasi sekitar Rp60 triliun untuk mempercepat lima tahun = sekitar Rp12 triliun per tahun dipercepat (EST; angka PLN dikutip Airlangga).', 'Cirebon-1: about IDR 60 trillion of compensation for five years of acceleration = about IDR 12 trillion per year (EST; PLN figure quoted by Airlangga).'],
     ['Pengganti: sekitar Rp130 triliun untuk sedikitnya 3.600 MW surya dan baterai = sekitar Rp36,1 miliar per MW (EST), atau sekitar 5,5 MW pengganti per 1 MW batu bara 660 MW (EST).', 'Replacement: about IDR 130 trillion for at least 3,600 MW of solar plus storage = about IDR 36.1 billion per MW (EST), or about 5.5 MW of replacement per MW of the 660 MW coal plant (EST).'],
-    ['Hibah: 2,6 persen x USD 21,4 miliar = sekitar USD 0,56 miliar (EST).', 'Grants: 2.6 percent x USD 21.4 billion = about USD 0.56 billion (EST).'],
+    ['Hibah: 2,6 persen x USD 21,8 miliar = sekitar USD 0,57 miliar (EST).', 'Grants: 2.6 percent x USD 21.8 billion = about USD 0.57 billion (EST).'],
   ]);
   bab['6'] = langkah(['ed', 'adb', 'cpi'], [
     ['Pemilik dan pembeli listrik', 'Plant owner and offtaker', 'Pemilik PLTU (contoh PT Cirebon Electric Power) dan PLN sebagai pembeli menegosiasikan akhir PPA.', 'The plant owner (e.g. PT Cirebon Electric Power) and PLN as buyer negotiate the end of the PPA.', 'IPP, PLN', 'IPP, PLN'],
@@ -71,7 +72,7 @@ function susunAsal() {
     ['Pemerintah pusat', 'Central government', 'Menetapkan kebijakan, jaminan, dan perlindungan pekerja; jaminan pemerintah atas dana IPG dapat memerlukan hingga USD 8,4 miliar dana cadangan (CPI).', 'Sets policy, guarantees and worker protection; government guarantees of IPG funds could require up to USD 8.4 billion of set-asides (CPI).', 'Kemenko Perekonomian, Kemenkeu, ESDM', 'Economic Coordinating Ministry, Finance, Energy'],
     ['Daerah dan pekerja', 'Regions and workers', 'Bappenas menyorot pendapatan daerah penghasil; belum ada pemetaan pekerja menyeluruh.', 'Bappenas highlights producing-region revenue; no comprehensive worker mapping exists.', 'Pemda, Kemnaker, serikat pekerja', 'Local governments, Manpower Ministry, unions'],
   ]);
-  bab['7'] = grafik(['jp_rusak', 'ieefa'], 'kolom', ['JETP Indonesia: komitmen, disetujui, dan tersalur', 'JETP Indonesia: pledged, approved and disbursed'], 'miliar USD', 1, [[['Nilai', 'Value'], true, [['Komitmen (2026)', 21.4], ['Disetujui (IEEFA, Feb 2026)', 3.1], ['Tersalur publik (awal 2025)', 1.1]]]],
+  bab['7'] = grafik(['jp_rusak', 'ieefa', 'ekon'], 'kolom', ['JETP Indonesia: komitmen, disetujui, dan tersalur', 'JETP Indonesia: pledged, approved and disbursed'], 'miliar USD', 1, [[['Nilai', 'Value'], true, [['Komitmen (2026)', 21.8], ['Disetujui (IEEFA, Feb 2026)', 3.1], ['Tersalur publik (awal 2025)', 1.1]]]],
     ['Angka tersalur berbeda menurut sumber (USD 1,1 miliar sampai USD 3,5 miliar bila AZEC dihitung); kolom ini memakai angka publik awal 2025 dari The Conversation.', 'The disbursed figure differs by source (USD 1.1 billion to USD 3.5 billion if AZEC is counted); this column uses the early-2025 public figure from The Conversation.']);
   bab['8'] = tabel(['green_net', 'eco_buruh', 'bappenas'], 8, [kol('wilayah', 'PLTU atau wilayah', 'Plant or region'), kol('pekerja', 'Pekerja terdampak menurut sumber', 'Affected workers per source'), kol('catatan', 'Catatan', 'Note')], [
     { wilayah: 'Langkat, Cilacap, Probolinggo', pekerja: T('sekitar 4.666 pekerja langsung (tetap dan tidak tetap)', 'about 4,666 direct workers (permanent and non-permanent)'), catatan: T('Kajian Green Network Asia; tiga PLTU', 'Green Network Asia study; three plants') },
@@ -116,8 +117,8 @@ function susunAsal() {
     ['Hasil', 'Outcome', 'Dibatalkan 5 Des 2025; dana ETM akan dialihkan ke PLTU lain.', 'Cancelled 5 Dec 2025; ETM funds to be redirected to another plant.', 'Pemerintah RI', 'Government of Indonesia'],
   ]);
   bab['17'] = teks(['adb', 'cpi'], [['Mekanisme pembiayaan: ETM ADB memakai modal konsesional dan komersial untuk memensiunkan atau mengalihfungsikan PLTU; CIPP mencantumkan jalur sektor listrik dengan 14.000 km sirkuit transmisi (hingga USD 19,7 miliar), 16,1 GW terbarukan terkendali (hingga USD 49,2 miliar), dan 40,4 GW terbarukan variabel (hingga USD 25,7 miliar) pada 2030.', 'Financing mechanism: ADB\'s ETM uses concessional and commercial capital to retire or repurpose coal plants; the CIPP lists a power sector pathway with 14,000 km of transmission circuits (up to USD 19.7 billion), 16.1 GW of dispatchable renewables (up to USD 49.2 billion) and 40.4 GW of variable renewables (up to USD 25.7 billion) by 2030.']]);
-  bab['20'] = tabel(['cpi', 'jp_rusak', 'sa_us', 'sa_ipg', 'ruhr_wri', 'ruhr_cew'], 6, [kol('negara', 'Negara dan skema', 'Country and scheme'), kol('dana', 'Dana', 'Funds'), kol('hasil', 'Hasil atau status', 'Result or status'), kol('catatan', 'Catatan', 'Note')], [
-    { negara: 'Indonesia: JETP', dana: T('USD 21,4 miliar komitmen; 2,6 persen hibah', 'USD 21.4 billion pledged; 2.6 percent grants'), hasil: T('Tidak ada PLTU dipensiunkan hingga Jun 2026', 'No plant retired as of Jun 2026'), catatan: T('Cirebon-1 dibatalkan Des 2025', 'Cirebon-1 cancelled Dec 2025') },
+  bab['20'] = tabel(['cpi', 'jp_rusak', 'sa_us', 'sa_ipg', 'ruhr_wri', 'ruhr_cew', 'ekon'], 6, [kol('negara', 'Negara dan skema', 'Country and scheme'), kol('dana', 'Dana', 'Funds'), kol('hasil', 'Hasil atau status', 'Result or status'), kol('catatan', 'Catatan', 'Note')], [
+    { negara: 'Indonesia: JETP', dana: T('USD 21,8 miliar komitmen; 2,6 persen hibah', 'USD 21.8 billion pledged; 2.6 percent grants'), hasil: T('Tidak ada PLTU dipensiunkan hingga Jun 2026', 'No plant retired as of Jun 2026'), catatan: T('Cirebon-1 dibatalkan Des 2025', 'Cirebon-1 cancelled Dec 2025') },
     { negara: T('Afrika Selatan: JETP', 'South Africa: JETP'), dana: T('USD 8,5 miliar (2021); AS menarik komitmen (2025)', 'USD 8.5 billion (2021); US withdrew pledge (2025)'), hasil: T('Mitra lain tetap berkomitmen; hibah JET-IP USD 820 juta sebelum penarikan AS USD 56 juta', 'Other partners remain committed; JET-IP grants of USD 820 million before the US withdrew USD 56 million'), catatan: T('Pencairan terkini tidak ditemukan', 'Latest disbursement not found') },
     { negara: 'Jerman: Ruhr', dana: T('Subsidi hingga EUR 337 miliar 1970 sampai 2016 (FOS via Clean Energy Wire)', 'Subsidies up to EUR 337 billion 1970 to 2016 (FOS via Clean Energy Wire)'), hasil: T('Tambang terakhir tutup 2018; pekerja 479.000 (1955) menjadi 3.371 (2018)', 'Last mine closed 2018; workers from 479,000 (1955) to 3,371 (2018)'), catatan: T('Pengangguran kota-kota Ruhr masih sekitar dua kali rata-rata nasional (2018)', 'Ruhr cities\' unemployment still about double the national average (2018)') },
   ], ['Vietnam dan Senegal (JETP lain) tidak dibaca.', 'Vietnam and Senegal (other JETPs) were not read.']);
@@ -128,14 +129,14 @@ function susunAsal() {
   bab['23'] = teks(['jp_rusak', 'sa_us', 'kat_pensiun'], [
     ['JETP didukung AS, Inggris, Jepang, dan Uni Eropa (The Conversation); AS menarik diri dari JETP Afrika Selatan pada 2025 dan, menurut utusan iklim Indonesia, belum mencairkan dolar pun (kutipan The Conversation). Katadata menyebut target pensiun 1,7 GW di bawah target Presiden Jokowi.', 'JETP is backed by the US, UK, Japan and the EU (The Conversation); the US withdrew from South Africa\'s JETP in 2025 and, per Indonesia\'s climate envoy, had not disbursed a dollar (quoted by The Conversation). Katadata notes the 1.7 GW retirement target is below President Jokowi\'s target.'],
   ]);
-  bab['24'] = tabel(['jp_rusak', 'ieefa', 'cpi', 'iesr_pekerja'], 8, [kol('item', 'Ukuran', 'Measure'), kol('nilai', 'Nilai', 'Value'), kol('sumber', 'Sumber', 'Source')], [
+  bab['24'] = tabel(['jp_rusak', 'ieefa', 'cpi', 'iesr_pekerja', 'ekon'], 8, [kol('item', 'Ukuran', 'Measure'), kol('nilai', 'Nilai', 'Value'), kol('sumber', 'Sumber', 'Source')], [
     { item: T('Kebutuhan investasi jalur listrik 2030', 'Power pathway investment need 2030'), nilai: 'USD 97,1 miliar', sumber: 'CPI' },
     { item: T('Celah pembiayaan setelah paket JETP', 'Financing gap after the JETP package'), nilai: T('sekitar 70 persen', 'about 70 percent'), sumber: 'CPI' },
     { item: T('Pensiun dini dan penghentian bertahap (IFA 2)', 'Early retirement and managed phase-out (IFA 2)'), nilai: T('hingga USD 2,4 miliar', 'up to USD 2.4 billion'), sumber: 'CPI' },
     { item: T('Hibah transisi berkeadilan IPG', 'IPG just transition grant'), nilai: T('sekitar USD 200 juta', 'about USD 200 million'), sumber: 'CPI' },
     { item: T('Kompensasi dan pelatihan pekerja (hitungan IESR)', 'Worker compensation and training (IESR calculation)'), nilai: 'Rp38,4 triliun (USD 2,4 miliar)', sumber: 'Kompas, 1 Mei 2024' },
-    { item: T('Komitmen JETP total (2026)', 'Total JETP pledges (2026)'), nilai: 'USD 21,4 miliar', sumber: 'The Conversation' },
-    { item: T('Disetujui (Feb 2026)', 'Approved (Feb 2026)'), nilai: T('USD 3,1 miliar (14,5 persen)', 'USD 3.1 billion (14.5 percent)'), sumber: 'IEEFA' },
+    { item: T('Komitmen JETP total (2026)', 'Total JETP pledges (2026)'), nilai: 'USD 21,8 miliar', sumber: 'Kemenko Perekonomian' },
+    { item: T('Disetujui (Feb 2026)', 'Approved (Feb 2026)'), nilai: T('USD 3,1 miliar (14,2 persen)', 'USD 3.1 billion (14.2 percent)'), sumber: 'IEEFA' },
   ]);
   bab['25'] = rumus(['batal', 'ed'], [
     ['Ongkos penghentian lebih awal = Kompensasi PPA + Biaya pengganti kapasitas - Biaya yang dihindari', 'Cost of earlier retirement = PPA compensation + Capacity replacement cost - Avoided cost'],
@@ -154,7 +155,7 @@ function susunAsal() {
   bab['30'] = tabel(['cpi', 'reuters', 'kabar'], 8, [kol('item', 'Sasaran', 'Target'), kol('nilai', 'Nilai', 'Value'), kol('tahun', 'Tahun', 'Year')], [
     { item: T('Emisi sektor listrik (puncak maksimum)', 'Power sector emissions (maximum peak)'), nilai: '250 Mt', tahun: '2030' },
     { item: T('Pangsa EBT pembangkitan', 'Renewable share of generation'), nilai: T('44 persen', '44 percent'), tahun: '2030' },
-    { item: T('Pensiun dini dibiayai JETP', 'Early retirement financed by JETP'), nilai: '1,7 GW', tahun: T('hingga 2040 (Reuters)', 'to 2040 (Reuters)') },
+    { item: T('Alokasi pensiun dini dalam CIPP 2023 (belum terlaksana)', 'Early retirement allocation in the 2023 CIPP (not yet carried out)'), nilai: '1,7 GW', tahun: T('hingga 2040 (Reuters)', 'to 2040 (Reuters)') },
     { item: T('Pensiun dimulai (menurut Katadata)', 'Retirement starts (per Katadata)'), nilai: '-', tahun: '2035' },
     { item: T('Sektor listrik nol bersih', 'Power sector net zero'), nilai: '-', tahun: '2050' },
     { item: T('EBT dalam bauran energi', 'Renewables in the energy mix'), nilai: T('70 sampai 72 persen', '70 to 72 percent'), tahun: '2060' },
@@ -168,7 +169,7 @@ function susunAsal() {
     ['Angka disetujui dan tersalur JETP berikutnya dari IEEFA, Sekretariat JETP, dan pemerintah.', 'Next JETP approved and disbursed figures from IEEFA, the Secretariat and the government.'],
     ['Pemetaan pekerja oleh Kementerian Ketenagakerjaan dan pembaruan CIPP.', 'Worker mapping by the Manpower Ministry and any CIPP update.'],
   ]);
-  bab['36'] = tabel(['cpi', 'jp_rusak', 'ruhr_wri'], 6, [kol('judul', 'Dokumen', 'Document', { url: 'url' }), kol('penerbit', 'Penerbit', 'Publisher'), kol('mengapa', 'Mengapa dibaca', 'Why read it')], [
+  bab['36'] = tabel(['cpi', 'jp_rusak', 'ruhr_wri', 'ekon'], 6, [kol('judul', 'Dokumen', 'Document', { url: 'url' }), kol('penerbit', 'Penerbit', 'Publisher'), kol('mengapa', 'Mengapa dibaca', 'Why read it')], [
     { judul: 'Highlights from Indonesia\'s JETP CIPP', penerbit: 'Climate Policy Initiative', url: SUMBER.cpi.url, mengapa: T('Ringkasan angka CIPP', 'Summary of CIPP figures') },
     { judul: 'The broken promise of coal transition finance', penerbit: 'The Jakarta Post / The Conversation', url: SUMBER.jp_rusak.url, mengapa: T('Kritik atas pencairan JETP', 'Critique of JETP disbursement') },
     { judul: 'Germany: The Ruhr Region\'s pivot', penerbit: 'WRI', url: SUMBER.ruhr_wri.url, mengapa: T('Pelajaran transisi pekerja', 'Worker transition lessons') },
@@ -200,7 +201,7 @@ function susunAsal() {
       faktor: { kesepakatan_sosial: false, pendanaan_panjang: false, pemetaan_pekerja: false, kepastian_kebijakan: false }, sumber: ['adb', 'batal', 'adb_tunda', 'eco_buruh'] }),
     kas({ id: 'jetp-id', nama: 'Pencairan JETP Indonesia lambat', jenis: 'mundur', negara: 'ID', lokasi: ['Nasional', 'National'],
       sebab: [['Sekretariat JETP menyebut tantangan utama adalah terbatasnya proyek siap dibiayai; kritik menunjuk dominasi pinjaman (hanya 2,6 persen hibah) dan sekitar 50 paket pendanaan dengan akuntansi berbeda (The Conversation; IEEFA).', 'The JETP Secretariat cites the main challenge as few projects ready for financing; critics point to loan dominance (only 2.6 percent grants) and about 50 funding packages with different accounting (The Conversation; IEEFA).']],
-      angka: [['Komitmen', 'Pledged', 21.4, 1, 'miliar USD', 'jp_rusak', false], ['Disetujui (Feb 2026)', 'Approved (Feb 2026)', 3.1, 1, 'miliar USD', 'ieefa', false], ['Tersalur publik awal 2025', 'Public disbursed early 2025', 1.1, 1, 'miliar USD', 'jp_rusak', false]],
+      angka: [['Komitmen', 'Pledged', 21.8, 1, 'miliar USD', 'ekon', false], ['Disetujui (Feb 2026)', 'Approved (Feb 2026)', 3.1, 1, 'miliar USD', 'ieefa', false], ['Tersalur publik awal 2025', 'Public disbursed early 2025', 1.1, 1, 'miliar USD', 'jp_rusak', false]],
       kronologi: [['2023-11-21', 'CIPP diluncurkan.', 'CIPP launched.'], ['2025-12-05', 'Cirebon-1 dibatalkan.', 'Cirebon-1 cancelled.'], ['2026-06-02', 'The Conversation: belum ada PLTU dipensiunkan.', 'The Conversation: no plant retired yet.']],
       terdampak: ['Pengembang yang menunggu pendanaan dan pekerja yang menunggu program transisi.', 'Developers awaiting finance and workers awaiting transition programmes.'],
       seharusnya: ['siapkan lumbung proyek siap dibiayai dan satu kerangka akuntansi pendanaan sebelum mengumumkan angka komitmen.', 'build a pipeline of financeable projects and one funding accounting framework before announcing pledge figures.'],
@@ -236,14 +237,14 @@ function susunAsal() {
   return rakit({ id: 'transisi-berkeadilan', judul: ['Transisi berkeadilan', 'Just transition'],
     lead: ['JETP dan CIPP, pensiun dini PLTU Cirebon-1 lewat ETM ADB, pekerja dan daerah batu bara terdampak, serta pelajaran Afrika Selatan dan Ruhr: angka, pembatalan, dan celah.', 'JETP and CIPP, early retirement of the Cirebon-1 plant through ADB\'s ETM, affected coal workers and regions, and lessons from South Africa and the Ruhr: figures, cancellation and gaps.'],
     kunci: [
-      kunci('Komitmen JETP Indonesia (2026)', 'JETP Indonesia pledges (2026)', 21.4, 1, 'miliar USD', 'USD billion', 'jp_rusak'),
+      kunci('Komitmen JETP Indonesia (2026)', 'JETP Indonesia pledges (2026)', 21.8, 1, 'miliar USD', 'USD billion', 'ekon'),
       kunci('Kebutuhan investasi jalur listrik 2030 (CIPP)', 'Power pathway investment need 2030 (CIPP)', 97.1, 1, 'miliar USD', 'USD billion', 'cpi'),
-      kunci('Pensiun dini PLTU yang dibiayai JETP', 'Coal retirement financed by JETP', 1.7, 1, 'GW', 'GW', 'cpi'),
+      kunci('Alokasi pensiun dini PLTU dalam CIPP 2023 (belum terlaksana)', 'Coal early retirement allocation in the 2023 CIPP (not yet carried out)', 1.7, 1, 'GW', 'GW', 'cpi'),
       kunci('Kebutuhan dukungan pekerja (hitungan IESR)', 'Worker support need (IESR calculation)', 38.4, 1, 'triliun Rp', 'IDR trillion', 'iesr_pekerja'),
       kunci('Cirebon-1: pensiun dini dibatalkan (Des 2025)', 'Cirebon-1: early retirement cancelled (Dec 2025)', 660, 0, 'MW', 'MW', 'batal'),
     ],
     penting: [
-      ['JETP menjanjikan USD 21,4 miliar tetapi hanya 2,6 persen berupa hibah; USD 3,1 miliar disetujui dan belum ada PLTU yang dipensiunkan (Jun 2026).', 'JETP pledges USD 21.4 billion but only 2.6 percent is grants; USD 3.1 billion is approved and no coal plant has been retired (Jun 2026).'],
+      ['JETP menjanjikan USD 21,8 miliar tetapi hanya 2,6 persen berupa hibah; USD 3,1 miliar disetujui dan belum ada PLTU yang dipensiunkan (Jun 2026).', 'JETP pledges USD 21.8 billion but only 2.6 percent is grants; USD 3.1 billion is approved and no coal plant has been retired (Jun 2026).'],
       ['Pensiun dini Cirebon-1 (660 MW) dibatalkan 5 Des 2025 karena penalti PPA dan biaya pengganti sekitar Rp190 triliun.', 'Cirebon-1 (660 MW) early retirement was cancelled on 5 Dec 2025 over PPA penalties and replacement of about IDR 190 trillion.'],
       ['Belum ada pemetaan menyeluruh pekerja dan daerah terdampak; Ruhr menunjukkan transisi butuh kesepakatan sosial dan dana panjang.', 'There is no comprehensive mapping of affected workers and regions; the Ruhr shows transition needs a social agreement and long funding.'],
     ],

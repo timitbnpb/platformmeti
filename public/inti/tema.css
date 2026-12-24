@@ -12,7 +12,7 @@
   --brand:#0A5C47; --brand2:#12896B;
   --accent:#00705A; --accent-isi:#108569; --on-accent:#FFFFFF; /* putih di --accent-isi 4,58:1 (dulu #12896B 4,36:1); gelap: #020A08 di #12896B 4,59:1 (dulu #08201A 3,91:1). Rumus WCAG 2.x, dijaga tests/gerbang-kontras-aksen.test.mjs */
   --on-brand:#FFFFFF;   /* teks di atas pita hijau METI */
-  --data1:#0A5C47; --data2:#12896B; --data3:#4AA9E0; --data4:#9DC94F; --data5:#1E7FA8; --data-teks:#0E1B17; /* teks gelap di atas data3 dan data4, sama di kedua tema */
+  --data1:#0A5C47; --data2:#12896B; --data3:#4AA9E0; --data4:#9DC94F; --data5:#1E7FA8; --data6:#D08A2A; --data-teks:#0E1B17; /* teks gelap di atas data3 dan data4, sama di kedua tema */
   --sorot:#9DC94F; --kaki-bg:#06261D;
   --ok:#066B52; --warn:#A8480A; --bad:#B3261E; --info:#186C90;
   --ok-bg:#E2F3EC; --warn-bg:#FBEBDD; --bad-bg:#FBE7E5; --info-bg:#E3F3FA;
@@ -47,7 +47,7 @@
   --isi-data:var(--accent);
   --brand:#0B3D31; --brand2:#12896B;
   --accent:#4FD3AD; --accent-isi:#12896B; --on-accent:#020A08;
-  --data1:#5BB8EC; --data2:#4FD3AD; --data3:#B3DB6E; --data4:#9FB8AE; --data5:#3E9BCB;
+  --data1:#5BB8EC; --data2:#4FD3AD; --data3:#B3DB6E; --data4:#9FB8AE; --data5:#3E9BCB; --data6:#E0A24A;
   --ok:#4FD3AD; --warn:#F2955A; --bad:#FF8A80; --info:#5BB8EC;
   --ok-bg:#123A2F; --warn-bg:#3A2616; --bad-bg:#3A1B19; --info-bg:#153A4A;
   --fokus:#5BB8EC; --kaki-bg:#041912;
@@ -66,7 +66,7 @@
   --isi-data:var(--accent);
   --brand:#0B3D31; --brand2:#12896B;
   --accent:#4FD3AD; --accent-isi:#12896B; --on-accent:#020A08;
-  --data1:#5BB8EC; --data2:#4FD3AD; --data3:#B3DB6E; --data4:#9FB8AE; --data5:#3E9BCB;
+  --data1:#5BB8EC; --data2:#4FD3AD; --data3:#B3DB6E; --data4:#9FB8AE; --data5:#3E9BCB; --data6:#E0A24A;
   --ok:#4FD3AD; --warn:#F2955A; --bad:#FF8A80; --info:#5BB8EC;
   --ok-bg:#123A2F; --warn-bg:#3A2616; --bad-bg:#3A1B19; --info-bg:#153A4A;
   --fokus:#5BB8EC; --kaki-bg:#041912;

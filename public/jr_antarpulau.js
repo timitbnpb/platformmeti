@@ -34,12 +34,18 @@ function tabelSemua() {
   ], baris: A() });
 }
 
+// judul dihitung dari data: tidak semua tautan masih rencana (ada yang sudah beroperasi, ada yang tidak layak)
+function judulDaftar() {
+  const per = (st) => A().filter((x) => x.status === st), op = per("beroperasi"), tl = per("tidak-layak"), nama = (L2) => L2.map((x) => L(x.nama)).join(", ") || "-";
+  return t("jr.a.j.daftar", { n: num(A().length), rencana: num(A().length - op.length - tl.length), op: num(op.length), namaOp: nama(op), tl: num(tl.length), namaTl: nama(tl) });
+}
+
 export function mulai(el) {
   if (!A()?.length) { el.innerHTML = kosongTab("jr.kosong_data"); return; }
   const r = ringkasAntarPulau(D.m); st = Object.keys(r.per).includes(urlGet("as")) ? urlGet("as") : "";
   const chips = Object.entries(r.per).sort((a, b) => urutStatus(a[0]) - urutStatus(b[0]));
   el.innerHTML = [
-    ex({ id: "jr-a-daftar", ikon: "sambung", topik: t("jr.a.ey.daftar"), judulHtml: esc(t("jr.a.j.daftar", { n: num(r.n) })), subHtml: esc(t("jr.a.s.daftar")),
+    ex({ id: "jr-a-daftar", ikon: "sambung", topik: t("jr.a.ey.daftar"), judulHtml: esc(judulDaftar()), subHtml: esc(t("jr.a.s.daftar")),
       isiHtml: `<div class="rg3-chips jr-filter" id="jr-a-f" role="group" aria-label="${esc(t("jr.status"))}"><button type="button" class="rg3-chip rg3-chipb jr-st-semua" data-st="" aria-pressed="${st === ""}">${esc(t("jr.semua"))} <i>${esc(num(r.n))}</i></button>${chips.map(([s, n]) => `<button type="button" class="rg3-chip rg3-chipb jr-st-${s}" data-st="${s}" aria-pressed="${st === s}">${esc(t("jr.st." + s))} <i>${esc(num(n))}</i></button>`).join("")}</div><div id="jr-a-d"></div>`, kakiHtml: sumberBerkas(D.m) }),
     ex({ id: "jr-a-kap", ikon: "petir", topik: t("jr.a.ey.kap"), judulHtml: esc(t("jr.a.j.kap")), subHtml: esc(t("jr.a.s.kap")), isiHtml: `<div id="jr-a-kl"></div><div id="jr-a-k" class="ih-bagan"></div>${catatan("jr.a.n.kap")}` }),
     ex({ id: "jr-a-tabel", ikon: "tabel", topik: t("jr.a.ey.tabel"), judulHtml: esc(t("jr.a.j.tabel")), subHtml: esc(t("jr.a.s.tabel")), isiHtml: `<div id="jr-a-tb"></div>${daftarCelah(D.m.meta?.celah?.slice(0, 1))}` }),

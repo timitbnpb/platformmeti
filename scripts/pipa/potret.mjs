@@ -22,6 +22,7 @@ import { bangunKonteks, perkaya } from '../panen/berita_wilayah.mjs';
 import { bangunOrang, orangDari, bangunLembaga, lembagaDari } from '../panen/berita_kenal.mjs';
 
 import { periksaLonjakan, gerbangLonjakan } from './jaga_lonjakan.mjs';
+import { gabungOrg } from './org_gabung.mjs';
 import { agregat, kanonik } from '../../public/inti/agregat_proyek.js';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const DP = path.join(ROOT, 'data-panen');
@@ -535,6 +536,7 @@ export function bangun(masukan = {}) {
     if (Object.keys(a).length > 1) orgAng.push(a);
     if (Object.keys(pen).length > 1) orgPen.push(pen);
   }
+  const satu = gabungOrg(organisasi.publik); organisasi.publik = satu.baris; // organisasi ganda (data/direktori/gabung_org.json)
   const orgPubSet = new Set(organisasi.publik.map((o) => o.id));
   { // profil lengkap hasil scripts/panen/profil_org.mjs (data/direktori/profil_org.json) + ringkasan disusun dari fakta (tanpa menyalin teks sumber)
     const fp = path.join(ROOT, 'data/direktori/profil_org.json'); const PO = fs.existsSync(fp) ? JSON.parse(fs.readFileSync(fp, 'utf8')).baris || {} : {};
@@ -686,6 +688,7 @@ export function bangun(masukan = {}) {
     const sapu = (x) => {
       if (Array.isArray(x)) { x.forEach(sapu); return; }
       if (!x || typeof x !== 'object') return;
+      if (satu.alias[x.organisasi_id]) x.organisasi_id = satu.alias[x.organisasi_id];
       if (typeof x.organisasi_id === 'string' && !orgPubSet.has(x.organisasi_id)) { const k = orgPerNama(x.nama || x.organisasi || x.nilai); if (k && orgPubSet.has(k)) x.organisasi_id = k; else delete x.organisasi_id; }
       if (Array.isArray(x.regulasi_ids)) { x.regulasi_ids = x.regulasi_ids.filter((i) => regPubIds.has(i)); if (!x.regulasi_ids.length) delete x.regulasi_ids; }
       Object.values(x).forEach(sapu);
@@ -699,7 +702,7 @@ export function bangun(masukan = {}) {
     anggota: { proyek: proyekAng, organisasi: orgAng, orang: orangOut.anggota, regulasi: regOut.anggota, program: kosong, berita: kosong, angka: angkaAng, keuangan: kosong, karbon: kosong, video: kosong },
     pengurus: { proyek: proyekPen, organisasi: orgPen, orang: orangOut.pengurus, regulasi: regOut.pengurus, program: kosong, berita: beritaPen, angka: kosong, keuangan: kosong, karbon: kosong, video: kosong, anggota_meti: anggotaLengkap.map((a) => { const b = bersihkanNamaAnggota(a.nama); const o = nmap.get(norm(b.nama)); const k0 = 'm_' + hash(norm(b.nama || a.nama) + '|' + (a.jenis || b.jenis_awalan || '') + '|' + (a.no_anggota || '')); const n = (idAng.get(k0) || 0) + 1; idAng.set(k0, n); return bersih({ id: n > 1 ? k0 + n : k0, ...a, ...rapikanKontak(a), nama: b.nama || a.nama, jenis: a.jenis || b.jenis_awalan, nama_lama: b.nama_lama, org_id: o && o.id }); }) },
   };
-  const ekstra = { anggota: { regulasi: { posisi_topik: posisi } } };
+  const ekstra = { publik: { organisasi: { alias: satu.alias } }, anggota: { regulasi: { posisi_topik: posisi } } };
   const ringkas = {
     publik: ringkasPub,
     anggota: { hitung: { meti_orang: Object.fromEntries([...metiOrang.values()].reduce((m, v) => m.set(v, (m.get(v) || 0) + 1), new Map())), meti_organisasi: orgAng.filter((o) => o.meti).length, delta_proyek: proyekAng.length, delta_organisasi: orgAng.length, delta_orang: orangOut.anggota.length, angka: angkaAng.length, posisi_meti: posisi.length } },

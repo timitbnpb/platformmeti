@@ -153,3 +153,12 @@ test("GET /api/admin/anggota-meti: anggota 403, pengurus 403, admin 200 dari R2 
   assert.equal((await r.json()).baris[0].no_anggota, "X1");
   await assert.rejects(() => rute[f](req(), {}, ctx, p({ id: 2, peran: "super" })), (e) => e.kode === "tidak_ditemukan");
 });
+
+test("potret per lapis: data pengurus hanya keluar ke pengurus, admin, super; anggota dan wilayah hanya publik + anggota", async () => {
+  const isi = { publik: { id: "o1", nama: "PT A" }, anggota: { id: "o1", ringkas: "lapis-anggota" }, pengurus: { id: "o1", kontak_internal: "RAHASIA-PENGURUS" } };
+  const env = { BERKAS: { get: async (k) => { const l = /^potret\/(\w+)\/organisasi\.json$/.exec(k)?.[1]; return l ? { json: async () => ({ baris: [isi[l]] }) } : null; } } };
+  const ambil = (peran) => rute["GET /api/direktori/potret/:benda"](new Request("https://uji.test/api/direktori/potret/organisasi"), env, {}, { akun: { id: 1, peran }, params: { benda: "organisasi" } });
+  for (const peran of ["pengurus", "admin", "super"]) assert.match(await (await ambil(peran)).text(), /RAHASIA-PENGURUS/, peran);
+  for (const peran of ["anggota", "wilayah"]) { const x = await (await ambil(peran)).text(); assert.match(x, /lapis-anggota/, peran); assert.doesNotMatch(x, /RAHASIA-PENGURUS/, peran); }
+  await assert.rejects(async () => ambil("entah"));
+});

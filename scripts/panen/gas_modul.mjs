@@ -6,6 +6,7 @@
 // Angka hitungan memakai label EST/Hipotesis. TIDAK mengarang. Panen mentah (bila perlu) memakai scripts/pipa/_panen_sopan.mjs (robots, jeda >= 2 dtk, stop 403/429).
 // Pakai: --bangun | --selftest | --cek-url
 import fs from 'node:fs';
+import { bersih } from '../pipa/topik_bersih.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -17,6 +18,7 @@ const L = (id, en) => ({ id, en });
 export const BUKTI_SAH = ['resmi', 'media', 'kajian', 'via-pihak-ketiga', 'editorial'];
 
 export const SUMBER = [
+  S('katadata-lng-13', 'ESDM: kebijakan harga LNG industri hanya berlaku hingga 31 Desember 2026 (US$13 per MMBTU; 10 Juli 2026)', 'Katadata', 'https://katadata.co.id/berita/energi/6a509ce2ef462/esdm-kebijakan-harga-lng-industri-hanya-berlaku-hingga-31-desember-2026', 2026, 'media'),
   S('kontan-6529', 'PLN targetkan tambahan kapasitas pembangkit gas 6.529 MW hingga 2034 (PLTG dan PLTMG; proyek bernama; target 2027 941 MW)', 'Kontan', 'https://industri.kontan.co.id/news/pln-targetkan-tambahan-kapasitas-pembangkit-gas-6529-mw-hingga-2034', 2026),
   S('ibp-ieefa', 'Gas power expansion in RI\'s RUPTL could cost the State US$60 billion: IEEFA (10,3 GW gas; faktor kapasitas gas 2024 30%; 6,3 GW gas ditambah 2018-2024)', 'Indonesia Business Post', 'https://indonesiabusinesspost.com/4590/energy-and-resources/gas-power-expansion-in-ri-s-ruptl-could-cost-the-state-us-60-billion-ieefa', 2025, 'via-pihak-ketiga'),
   S('ibp-cerah', 'Gas-fired power plants expansion could cost Indonesia up to Rp155.8 T yearly (CERAH; hanya judul dan ringkasan hasil pencarian dibaca)', 'Indonesia Business Post', 'https://indonesiabusinesspost.com/4956/society-environment-and-culture/gas-fired-power-plants-expansion-could-cost-indonesia-up-to-rp155-8-t-yearly', 2025, 'via-pihak-ketiga'),
@@ -60,7 +62,8 @@ export const SUMBER = [
 const ORG = { pln: 'su_ed074ff5', epi: 'en_9d908c0d85', ip: 'p_5a2e7d0c63', np: 'p_ff7a390a42', pertamina: 'p_b1c52ad7b0', pnre: 'p_10e0dde689', marubeni: 'p_4322497a63', ge: 'en_489bd14e4e', mhi: 'in_c462bee334', mpower: 'en_8f3dd6037a', esdm: 'l_7278e0528a', pupuk: 'en_5455f1bbf9', listrindo: 'en_0430061f85', cerah: 'l_a63f1fe4b8' };
 const F = (id, en, sumber_id, tingkat_bukti) => ({ teks: L(id, en), sumber_id, tingkat_bukti });
 
-export function bangun() {
+export function bangun() { return bersih(bangunMentah()); }
+function bangunMentah() {
   const pembangkit = {
     angka: [
       { k: 'ieefa', nilai: 10.3, satuan: 'GW', sumber_id: 'ibp-ieefa', tingkat_bukti: 'via-pihak-ketiga', ket: L('Tambahan pembangkit gas RUPTL 2025-2034 menurut IEEFA (angka yang paling sering dikutip).', 'Gas capacity additions in RUPTL 2025-2034 according to IEEFA (the most quoted figure).') },
@@ -132,6 +135,7 @@ export function bangun() {
       { k: 'pasokan2027', teks: L('Menteri ESDM disebut memastikan pasokan HGBT terpenuhi pada 2027 (hanya judul dibaca).', 'The Minister of ESDM is reported to assure HGBT supply will be met in 2027 (headline only).'), sumber_id: 'bisnis-hgbt2027', tingkat_bukti: 'via-pihak-ketiga' },
     ],
     kontrak: [
+      { k: 'lng_industri', teks: L('LNG untuk industri di luar harga gas tertentu (HGBT): US$13 per MMBTU, sebelumnya sekitar US$20 sampai 23; berlaku sampai 31 Desember 2026 dan perpanjangannya belum diputuskan.', 'LNG for industry outside the specified gas price (HGBT): US$13 per MMBTU, previously about US$20 to 23; valid until 31 December 2026, with no decision yet on an extension.'), sumber_id: 'katadata-lng-13', tingkat_bukti: 'media' },
       { k: 'jawa1_ppa', teks: L('Jawa-1: listrik dijual ke PLN dengan kontrak 25 tahun.', 'Jawa-1: power sold to PLN under a 25-year contract.'), sumber_id: 'baird-jawa1', tingkat_bukti: 'media' },
       { k: 'epi_kargo', teks: L('PLN EPI: sekitar 60 kargo LNG jangka panjang per tahun, butuh 84 kargo tahun lalu, selisih dipenuhi spot.', 'PLN EPI: about 60 long-term LNG cargoes a year, needed 84 last year, gap filled spot.'), sumber_id: 'pgj-minilng', tingkat_bukti: 'media' },
       { k: 'gasif_kargo', teks: L('Gasifikasi 20 PLTD butuh sekitar 151 BBTUD, setara sekitar 18 kargo LNG standar per tahun.', 'Gasifying 20 diesel plants needs about 151 BBTUD, about 18 standard LNG cargoes a year.'), sumber_id: 'petromindo-gasif', tingkat_bukti: 'media' },

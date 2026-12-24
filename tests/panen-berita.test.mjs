@@ -127,3 +127,12 @@ test('berita harian: judul di luar energi dan berita luar negeri tanpa Indonesia
   for (const x of [a('Wamendag Blak-blakan Mayoritas Pelaku Usaha Langgar Perizinan Dagang'), a('MRT Jakarta Kembangkan Bisnis TOD, Pendanaan di Luar APBD'), a('Masdar signs PPA for 400MW floating solar plant in Malaysia', 'gdelt', 'en'), a('Democrats to challenge Trump climate rollback', 'gdelt', 'en')]) assert.equal(relevan(x), false, x.judul);
   assert.equal(gabung({ baris: [] }, [a('MRT Jakarta Kembangkan Bisnis TOD'), a('Tarif listrik naik')], '2026-12-24').ditambah, 1);
 });
+
+test('saringan arsip berita: contoh judul lolos dan tertolak', async () => {
+  const { relevan } = await import('../scripts/pipa/berita_harian.mjs');
+  const r = (judul, bahasa = 'id', sumber_panen = 'gdelt') => relevan({ judul, bahasa, sumber_panen });
+  for (const j of ['PLTS 100 GW Dikebut Lewat Desa', 'Harga BBM Naik, Pemerintah Percepat Biodiesel B50', 'Kementerian ESDM Buka Lelang Panas Bumi', 'Ambisi Kebut Biodiesel B70', 'PLN Targetkan Seluruh Desa Teraliri Listrik', 'Kurangi BBM Impor di Bali, PLN Maksimalkan PLTS dan BESS', 'SEG Solar Kantongi Sertifikasi SNI untuk Panel Surya']) assert.equal(r(j), true, j);
+  for (const j of ['Daftar Harga BBM Terbaru 12 September', 'Cek Harga Pertalite hingga Pertamax Hari Ini', 'Antrean SPBU Mengular di Balikpapan', 'Gempuran Rudal Rusia Hantam Pembangkit Listrik', 'Meraa saayaa saath hogaa : Congress invokes Nehru', 'Kuota Solar Subsidi Sumsel Cuma 629.000 KL', 'Shell Umumkan Harga Solar Naik Jadi Rp25.420 per Liter', 'Harga Minyak Dunia Diperkirakan Turun, Ada Angin Segar']) assert.equal(r(j), false, j);
+  assert.equal(r('French military jets launch a global flight to project power', 'en'), false);
+  assert.equal(r('India solar capacity hits 288 GW', 'en'), false); // berita asing tanpa kata Indonesia
+});

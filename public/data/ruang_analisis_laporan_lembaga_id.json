@@ -1,0 +1,441 @@
+{
+ "baris": [
+  {
+   "id": "lp-tt-investasi-pembangun",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Investasi listrik Indonesia menurut pembangun, 2019-2023",
+    "en": "Indonesia's power investment by developer, 2019-2023",
+    "zh": "2019至2023年印尼电力投资（按开发方）"
+   },
+   "tanya": {
+    "id": "Berapa bagian investasi listrik 2019-2023 yang ditanam di proyek PLN, swasta, dan pembangkit milik industri sendiri?",
+    "en": "How much of 2019-2023 power investment went into projects of PLN, independent producers and captive plants?",
+    "zh": "2019至2023年电力投资中，PLN、独立发电商和自备电厂各占多少？"
+   },
+   "inti": {
+    "id": "untuk pembangkit milik industri sendiri, termasuk perkiraan yang tidak dilaporkan",
+    "en": "went to captive power, including the unreported estimate",
+    "zh": "投向自备电厂（含未申报部分估算）"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Power Sector Finance Dashboard, CPI Indonesia, terbit 2025. Jenis angka: data aliran investasi 2019-2023 ditambah perkiraan CPI untuk PLTU captive (pembangkit milik industri sendiri) yang tidak dilaporkan, USD 9,64 miliar. Keraguan: laporan juga menyebut USD 38,02 miliar sebagai investasi yang dilaporkan dan perkiraan tidak dilaporkan USD 10,63 miliar di halaman lain, sedangkan grafik yang dipakai di sini memasukkan perkiraan ke dalam total 38,02.",
+    "en": "Source: Indonesia Power Sector Finance Dashboard, CPI Indonesia, 2025. Data on 2019-2023 investment flows plus CPI's estimate of unreported captive coal plants (USD 9.64 billion). Caveat: another page calls USD 38.02 billion the reported total and puts unreported investment at USD 10.63 billion, while the chart used here includes the estimate within 38.02.",
+    "zh": "来源：CPI Indonesia《印尼电力部门融资看板》，2025年发布。2019至2023年投资流向数据，加上CPI对未申报自备燃煤电厂的估算（96.4亿美元）。注意：报告另一页称380.2亿美元为已申报总额、未申报投资为106.3亿美元，而本图把估算计入380.2亿美元之内。"
+   },
+   "laporan": "thinktank-id-1-cpi-power2025",
+   "hlm": 30,
+   "tautan": [
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-tt-investasi-jenis",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Uang energi terbarukan paling banyak ke hidro, 2019-2023",
+    "en": "Renewable money went mostly to hydro, 2019-2023",
+    "zh": "2019至2023年可再生能源资金多投向水电"
+   },
+   "tanya": {
+    "id": "Teknologi terbarukan mana yang menerima investasi listrik terbesar di Indonesia pada 2019-2023?",
+    "en": "Which renewable technology received the most power investment in Indonesia in 2019-2023?",
+    "zh": "2019至2023年印尼哪种可再生能源获得的电力投资最多？"
+   },
+   "inti": {
+    "id": "bagian surya dan bayu dari investasi pembangkit terbarukan",
+    "en": "share of solar and wind in renewable power investment",
+    "zh": "太阳能和风电在可再生能源发电投资中的占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Indonesia Power Sector Finance Dashboard, CPI Indonesia, terbit 2025. Jenis angka: data investasi yang dilaporkan, 2019-2023. Jaringan transmisi dan distribusi serta investasi serbaguna di grafik asal tidak ditampilkan. Hidro mencakup proyek besar seperti Kayan dan pompa simpan Cisokan Atas.",
+    "en": "Source: Indonesia Power Sector Finance Dashboard, CPI Indonesia, 2025. Reported investment, 2019-2023. Transmission, distribution and multipurpose investment in the original chart are not shown. Hydro includes large projects such as Kayan and the Upper Cisokan pumped storage.",
+    "zh": "来源：CPI Indonesia《印尼电力部门融资看板》，2025年发布。2019至2023年已申报投资数据。原图中的输配电和多用途投资未列出。水电包括Kayan和上Cisokan抽水蓄能等大型项目。"
+   },
+   "laporan": "thinktank-id-1-cpi-power2025",
+   "hlm": 22,
+   "tautan": [
+    "/investasi",
+    "/hidro"
+   ]
+  },
+  {
+   "id": "lp-tt-celah-teknologi",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Dana terbarukan per tahun: komitmen lawan kebutuhan, kajian 2022",
+    "en": "Annual renewable money: committed vs needed, 2022 study",
+    "zh": "可再生能源年度资金：承诺与需求（2022年研究）"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang paling kekurangan dana untuk mencapai emisi nol bersih 2060?",
+    "en": "Which technology lacks the most money to reach net zero by 2060?",
+    "zh": "要实现2060年净零排放，哪种技术资金缺口最大？"
+   },
+   "inti": {
+    "id": "kekurangan dana setahun untuk semua pembangkit terbarukan",
+    "en": "annual funding gap across renewable power",
+    "zh": "可再生能源发电的年度资金缺口"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Paris Alignment of Power Sector Finance Flows in Indonesia, CPI Indonesia, terbit 2022. Jenis angka: proyeksi. Komitmen adalah investasi tahunan menurut komitmen yang sudah dinyatakan saat itu; kebutuhan mengikuti skenario emisi nol bersih 2060 Kementerian ESDM. Kekurangan total 13,4 miliar USD juga memperhitungkan USD 0,4 miliar komitmen lintas teknologi yang tidak ditampilkan per baris. Ini keadaan 2022, bukan sekarang.",
+    "en": "Source: Paris Alignment of Power Sector Finance Flows in Indonesia, CPI Indonesia, 2022. Projection. Committed means annual investment under commitments stated at the time; needed follows the energy ministry's net zero 2060 scenario. The USD 13.4 billion total gap also nets off USD 0.4 billion of cross-technology commitments not shown as a row. This is the 2022 picture, not today's.",
+    "zh": "来源：CPI Indonesia《印尼电力部门资金流与巴黎协定的一致性》，2022年发布。预测数据。承诺指按当时已宣布承诺计算的年度投资；需求依据能矿部2060年净零情景。134亿美元总缺口还扣除了未单列的4亿美元跨技术承诺。此为2022年状况，并非现状。"
+   },
+   "laporan": "thinktank-id-1-cpi-paris",
+   "hlm": 5,
+   "tautan": [
+    "/investasi",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-tt-siap-dagang-listrik",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Kesiapan negara ASEAN berdagang listrik jangka pendek, 2026",
+    "en": "ASEAN readiness for short-term power trade, 2026",
+    "zh": "2026年东盟各国短期电力交易准备度"
+   },
+   "tanya": {
+    "id": "Seberapa siap Indonesia berdagang listrik jangka pendek dengan tetangga, dan apa yang masih kurang?",
+    "en": "How ready is Indonesia for short-term power trade with neighbours, and what is missing?",
+    "zh": "印尼与邻国开展短期电力交易的准备程度如何，还缺什么？"
+   },
+   "inti": {
+    "id": "skor Indonesia dari skala 1 sampai 5",
+    "en": "Indonesia's score on a 1 to 5 scale",
+    "zh": "印尼得分（1至5分）"
+   },
+   "satuan": {
+    "id": "skor",
+    "en": "score",
+    "zh": "分"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Layered Market Approach to ASEAN Power Grid Development, ERIA, terbit 2026. Jenis angka: penilaian penulis, bukan data terukur. Skor akhir tertimbang: sambungan fisik 25%, regulasi 25%, operasi pasar 20%, komitmen politik 15%, antrean proyek 15%; tiap dimensi bernilai 1 sampai 5.",
+    "en": "Source: Layered Market Approach to ASEAN Power Grid Development, ERIA, 2026. The authors' assessment, not measured data. Weighted total: physical links 25%, regulation 25%, market operation 20%, political backing 15%, project pipeline 15%; each dimension scores 1 to 5.",
+    "zh": "来源：ERIA《东盟电网发展的分层市场方法》，2026年发布。为作者评估，并非实测数据。总分加权：跨境线路25%、法规25%、市场运行20%、政治承诺15%、项目储备15%；各项1至5分。"
+   },
+   "laporan": "thinktank-id-1-eria-grid",
+   "hlm": 106,
+   "tautan": [
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-tt-sulit-listrik-hijau",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Cara perusahaan membeli listrik hijau, dari termudah ke tersulit",
+    "en": "Ways for firms to buy green power, easiest to hardest",
+    "zh": "企业采购绿电的方式：从易到难"
+   },
+   "tanya": {
+    "id": "Cara membeli listrik hijau mana yang dinilai paling sulit oleh perusahaan di Indonesia?",
+    "en": "Which way of buying green power do companies in Indonesia find hardest?",
+    "zh": "在印尼的企业认为哪种绿电采购方式最难？"
+   },
+   "inti": {
+    "id": "menilai kontrak langsung dengan pembangkit di luar lokasi paling sulit",
+    "en": "rank direct off-site contracts as hardest",
+    "zh": "认为场外直购合同最难"
+   },
+   "satuan": {
+    "id": "% responden",
+    "en": "% of respondents",
+    "zh": "受访者占比（%）"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Corporate Green Power Procurement Options in Indonesia, WRI Indonesia, terbit 2026. Jenis angka: survei 56 perusahaan pembeli yang memeringkat lima cara menurut besarnya hambatan; peringkat 1 dan 2 berarti paling mudah, 3 sedang, 4 dan 5 paling sulit. Jumlah per baris bisa 99 atau 101 karena pembulatan. Sampel kecil, tidak mewakili semua perusahaan.",
+    "en": "Source: Corporate Green Power Procurement Options in Indonesia, WRI Indonesia, 2026. Survey of 56 corporate buyers ranking five options by barriers; ranks 1-2 count as easiest, 3 moderate, 4-5 hardest. Rows may total 99 or 101 through rounding. A small sample that does not represent all companies.",
+    "zh": "来源：WRI Indonesia《印尼企业绿电采购选项》，2026年发布。56家采购企业按障碍大小对五种方式排序的调查；第1、2位为最容易，第3位为中等，第4、5位为最难。因四舍五入，各行合计可能为99或101。样本小，不代表所有企业。"
+   },
+   "laporan": "thinktank-id-2-wri-greenpower",
+   "hlm": 9,
+   "tautan": [
+    "/pasar-listrik-hijau"
+   ]
+  },
+  {
+   "id": "lp-tt-rec-pln",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Penjualan sertifikat listrik hijau PLN, 2021-2025",
+    "en": "PLN green power certificate sales, 2021-2025",
+    "zh": "2021至2025年PLN绿证销量"
+   },
+   "tanya": {
+    "id": "Secepat apa permintaan sertifikat energi terbarukan (REC) dari PLN tumbuh sejak 2021?",
+    "en": "How fast has demand for PLN renewable energy certificates grown since 2021?",
+    "zh": "2021年以来PLN可再生能源证书需求增长多快？"
+   },
+   "inti": {
+    "id": "sertifikat terjual pada 2025",
+    "en": "certificates sold in 2025",
+    "zh": "2025年售出绿证电量"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Corporate Green Power Procurement Options in Indonesia, WRI Indonesia, terbit 2026. Jenis angka: data penjualan tahunan, asal Antara News 2025 dan Kavitha 2026. Tidak termasuk penjualan REC yang secara hukum milik pengembang. Penjualan sertifikat tidak sama dengan tambahan pembangkit terbarukan.",
+    "en": "Source: Corporate Green Power Procurement Options in Indonesia, WRI Indonesia, 2026. Annual sales data from Antara News 2025 and Kavitha 2026. Excludes RECs legally owned by developers. Certificate sales are not the same as new renewable capacity.",
+    "zh": "来源：WRI Indonesia《印尼企业绿电采购选项》，2026年发布。年度销售数据源自Antara News 2025和Kavitha 2026。不含法律上归开发商所有的绿证。绿证销量不等于新增可再生能源装机。"
+   },
+   "laporan": "thinktank-id-2-wri-greenpower",
+   "hlm": 15,
+   "tautan": [
+    "/pasar-listrik-hijau"
+   ]
+  },
+  {
+   "id": "lp-tt-jamali-surya",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Listrik Jawa-Bali 2034 bila PLTS 63 GW masuk rencana",
+    "en": "Java-Bali power in 2034 with 63 GW of solar",
+    "zh": "若63 GW光伏纳入规划，2034年爪哇-巴厘电力"
+   },
+   "tanya": {
+    "id": "Pembangkit mana yang tergantikan bila sistem Jawa-Madura-Bali memasang 63 GW PLTS pada 2034?",
+    "en": "Which generation is displaced if the Java-Madura-Bali system installs 63 GW of solar by 2034?",
+    "zh": "若爪哇-马都拉-巴厘系统到2034年装设63 GW光伏，哪些电源会被替代？"
+   },
+   "inti": {
+    "id": "listrik gas yang tidak perlu dibangkitkan setahun",
+    "en": "less gas-fired generation per year",
+    "zh": "每年减少的燃气发电量"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "TWh"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Reformasi Perencanaan Sistem Kelistrikan untuk Integrasi 100 GW PLTS, Yayasan Indonesia CERAH, terbit 2026. Jenis angka: proyeksi hasil pemodelan per jam dengan tahun cuaca 2023. Skenario dasar mengikuti RUPTL 2025-2034; skenario pembanding memasang 63 GW PLTS (45 GW atap) dengan aturan kredit kapasitas RUPTL. Hanya sistem Jawa-Madura-Bali, bukan nasional.",
+    "en": "Source: Reforming power system planning to integrate 100 GW of solar, Yayasan Indonesia CERAH, 2026. Projection from hourly modelling with 2023 weather. The base case follows RUPTL 2025-2034; the alternative installs 63 GW of solar (45 GW rooftop) under RUPTL capacity credit rules. Java-Madura-Bali only, not national.",
+    "zh": "来源：Yayasan Indonesia CERAH《为纳入100 GW光伏改革电力系统规划》，2026年发布。以2023年气象数据逐小时建模的预测。基准情景沿用RUPTL 2025-2034；对比情景按RUPTL容量可信度规则装设63 GW光伏（其中屋顶45 GW）。仅限爪哇-马都拉-巴厘系统，非全国。"
+   },
+   "laporan": "thinktank-id-2-cerah-reformasi",
+   "hlm": 9,
+   "tautan": [
+    "/surya",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-tt-bauran-provinsi",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Bauran terbarukan provinsi: capaian 2022 lawan target 2025",
+    "en": "Provincial renewable mix: 2022 result vs 2025 target",
+    "zh": "各省可再生能源占比：2022年实绩与2025年目标"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang pada 2022 masih jauh dari target bauran energi terbarukan 2025?",
+    "en": "Which provinces were still far from their 2025 renewable mix target in 2022?",
+    "zh": "2022年哪些省份距2025年可再生能源占比目标仍很远？"
+   },
+   "inti": {
+    "id": "dari 29 provinsi sudah melampaui target 2025 pada 2022",
+    "en": "of 29 provinces had passed their 2025 target in 2022",
+    "zh": "29个省中已在2022年超过2025年目标"
+   },
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces",
+    "zh": "个省"
+   },
+   "satuanNilai": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Laporan Singkat Vol. II tentang peran pemerintah daerah dalam transisi energi, Purnomo Yusgiantoro Center, terbit 2024, mengutip Dewan Energi Nasional 2024. Jenis angka: data capaian 2022 dan target perda RUED untuk 2025; satuan persen bauran energi. Kalimantan Tengah tidak ditampilkan karena sumber menandai angkanya perlu dihitung ulang. DKI Jakarta, Kepulauan Riau, dan provinsi di Papua tidak ada di tabel. Capaian 2025 belum diketahui dari laporan ini.",
+    "en": "Source: Brief Report Vol. II on local government roles in the energy transition, Purnomo Yusgiantoro Center, 2024, quoting the National Energy Council 2024. 2022 results and 2025 targets from provincial energy plans, in percent of the energy mix. Central Kalimantan is omitted because the source flags its figure for recalculation. Jakarta, Riau Islands and the Papua provinces are not in the table. This report does not give 2025 results.",
+    "zh": "来源：Purnomo Yusgiantoro Center关于地方政府在能源转型中作用的简报第二卷，2024年发布，引自国家能源委员会2024年数据。2022年实绩与各省能源规划2025年目标，单位为能源结构占比（%）。中加里曼丹因来源标注需重新核算而未列入。雅加达、廖内群岛和巴布亚各省不在表中。本报告未给出2025年实绩。"
+   },
+   "laporan": "thinktank-id-1-pyc-br2",
+   "hlm": 15,
+   "tautan": [
+    "/wilayah",
+    "/pemda",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-tt-siap-desa",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Kesiapan transisi energi desa per provinsi, 2021 dan 2024",
+    "en": "Village energy transition readiness by province, 2021 and 2024",
+    "zh": "各省乡村能源转型准备度（2021与2024年）"
+   },
+   "tanya": {
+    "id": "Provinsi mana yang kesiapan transisi energi desanya naik atau turun antara 2021 dan 2024?",
+    "en": "Which provinces gained or lost village energy transition readiness between 2021 and 2024?",
+    "zh": "2021至2024年间哪些省份的乡村能源转型准备度上升或下降？"
+   },
+   "inti": {
+    "id": "dari 32 provinsi indeksnya turun",
+    "en": "of 32 provinces saw the index fall",
+    "zh": "32个省中指数下降"
+   },
+   "satuan": {
+    "id": "provinsi",
+    "en": "provinces",
+    "zh": "个省"
+   },
+   "satuanNilai": {
+    "id": "indeks 0-100",
+    "en": "index 0-100",
+    "zh": "指数0-100"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Energy Transition Readiness Index 2026, CELIOS, terbit 2026, diolah penulis dari data Potensi Desa 2021 dan 2024. Jenis angka: indeks gabungan 0 sampai 100 (inisiatif energi bersih, ketahanan ekonomi, dan kapasitas pemerintah), bukan ukuran kapasitas listrik. Angka dibulatkan seperti di grafik. Enam provinsi di Tanah Papua tidak ditampilkan karena pemekaran membuat 2021 dan 2024 tidak sebanding.",
+    "en": "Source: Energy Transition Readiness Index 2026, CELIOS, 2026, processed from the 2021 and 2024 Village Potential data. A composite index of 0 to 100 (clean energy initiatives, economic resilience and government capacity), not a measure of power capacity. Rounded as in the chart. The six provinces in Papua are omitted because the province splits make 2021 and 2024 incomparable.",
+    "zh": "来源：CELIOS《2026年能源转型准备度指数》，2026年发布，基于2021和2024年村庄潜力数据整理。0至100的综合指数（清洁能源行动、经济韧性、政府能力），并非电力装机指标。数值按图表取整。巴布亚地区六省因拆分导致两年不可比而未列入。"
+   },
+   "laporan": "thinktank-id-2-celios-desa",
+   "hlm": 14,
+   "tautan": [
+    "/wilayah",
+    "/desa-energi"
+   ]
+  },
+  {
+   "id": "lp-tt-proyek-layak",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_id.json"
+   ],
+   "judul": {
+    "id": "Kelayakan proyek terbarukan RUPTL pada tarif BPP, kajian 2020",
+    "en": "Viability of RUPTL renewables at BPP tariffs, 2020 study",
+    "zh": "按BPP电价评估RUPTL可再生项目可行性（2020年）"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang proyeknya tidak balik modal bila harga beli mengikuti biaya pokok daerah?",
+    "en": "Which technologies fail to pay back when the tariff follows regional generation cost?",
+    "zh": "若购电价跟随地区发电成本，哪些技术的项目无法回本？"
+   },
+   "inti": {
+    "id": "kapasitas yang layak secara finansial",
+    "en": "of capacity was financially viable",
+    "zh": "装机在财务上可行"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Unlocking Renewable Energy Potential in Indonesia: Assessment on Project Viability, LPEM FEB UI, kertas kerja 2020. Jenis angka: hasil model arus kas atas 242 proyek terbarukan di RUPTL 2019-2028; layak berarti nilai kini bersih positif dan imbal hasil di atas biaya modal. Harga beli mengikuti Permen ESDM 4/2020 berbasis BPP, aturan yang sudah diganti Perpres 112/2022, jadi tidak menggambarkan keadaan sekarang.",
+    "en": "Source: Unlocking Renewable Energy Potential in Indonesia: Assessment on Project Viability, LPEM FEB UI, 2020 working paper. Cash flow model of 242 renewable projects in RUPTL 2019-2028; viable means positive net present value and return above the cost of capital. Tariffs follow MEMR Regulation 4/2020 based on regional generation cost (BPP), since replaced by Presidential Regulation 112/2022, so this is not today's picture.",
+    "zh": "来源：LPEM FEB UI《释放印尼可再生能源潜力：项目可行性评估》，2020年工作论文。对RUPTL 2019-2028中242个可再生能源项目的现金流模型；可行指净现值为正且回报高于资本成本。电价依据能矿部2020年第4号条例按地区发电成本确定，该规定已被2022年第112号总统条例取代，故不代表现状。"
+   },
+   "laporan": "thinktank-id-1-lpem-wp052",
+   "hlm": 8,
+   "tautan": [
+    "/proyek",
+    "/regulasi"
+   ]
+  }
+ ]
+}

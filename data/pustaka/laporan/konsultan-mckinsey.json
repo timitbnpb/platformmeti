@@ -1,0 +1,883 @@
+{
+ "laporan": [
+  {
+   "id": "mckinsey-region-agenda-2022",
+   "judul": "The energy transition: A region-by-region agenda for near-term action",
+   "penerbit": "McKinsey & Company",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2022-12",
+   "url_pdf": null,
+   "url_hal": "https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/the-energy-transition-a-region-by-region-agenda-for-near-term-action",
+   "bahasa": "en",
+   "halaman": 164,
+   "wilayah": "Dunia (10 wilayah)",
+   "topik": [
+    "surya",
+    "bayu",
+    "jaringan",
+    "kebijakan",
+    "pembiayaan",
+    "mineral",
+    "transisi-berkeadilan",
+    "karbon"
+   ],
+   "relevansi": 4,
+   "ringkas": {
+    "id": "Kajian ini menyusun tindakan sampai 2030 untuk transisi energi yang lebih tertib di sepuluh wilayah. Bagian Asia Tenggara menyoroti proyek terbarukan yang layak didanai, jaringan, efisiensi, mineral kritis, dan pasar karbon.",
+    "en": "The study sets out actions to 2030 for a more orderly energy transition across ten regions. The Southeast Asia chapter focuses on bankable renewable projects, grids, efficiency, critical minerals and carbon markets.",
+    "zh": "该研究为十个地区提出到2030年的行动，以实现更有序的能源转型。东南亚章节聚焦可融资的可再生项目、电网、能效、关键矿产与碳市场。"
+   },
+   "catatan": {
+    "id": "Data sebagian besar 2020-2022, sebelum RUPTL 2025-2034; proyeksi memakai skenario McKinsey yang asumsinya tidak dirinci. Penerbit adalah konsultan dengan klien di sektor energi. Pertentangan di dalam laporan: porsi fosil Asia Tenggara ditulis di atas 90% dan di atas 82% di halaman yang sama; hidro, angin, dan surya disebut sekitar 10% pembangkitan di satu halaman, sedangkan halaman lain menulis hidro 15% dan terbarukan lain 9%; keterangan halaman 69 menulis 83 GW padahal teksnya 83 persen.",
+    "en": "Data are mostly 2020-2022, before RUPTL 2025-2034; projections use McKinsey scenarios with undetailed assumptions. The publisher is a consultancy with energy clients. Internal conflicts: the Southeast Asian fossil share is given as over 90% and over 82% on the same page; hydro, wind and solar are about 10% of generation on one page but hydro 15% plus other renewables 9% on another; a note on page 69 says 83 GW where the text says 83 percent.",
+    "zh": "数据多为2020-2022年，早于RUPTL 2025-2034；预测采用麦肯锡情景，假设未详列。发布方为服务能源客户的咨询公司。报告内部矛盾：同页称东南亚化石占比超过90%和超过82%；一页称水风光约占发电10%，另一页称水电15%加其他可再生9%；第69页旁注写83吉瓦而正文为83%。"
+   },
+   "angka": [
+    {
+     "nilai": "524",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Pemasangan surya dan angin yang dibutuhkan dunia, 2021-2030",
+      "en": "Solar and wind installs needed worldwide, 2021-2030",
+      "zh": "2021-2030年全球所需风光年新增"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 31
+    },
+    {
+     "nilai": "26",
+     "satuan": "GW per tahun",
+     "label": {
+      "id": "Kebutuhan pemasangan surya Asia Tenggara, 2021-2030",
+      "en": "Solar installs needed in Southeast Asia, 2021-2030",
+      "zh": "2021-2030年东南亚所需光伏年新增"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 33
+    },
+    {
+     "nilai": "21",
+     "satuan": "%",
+     "label": {
+      "id": "Bagian cadangan nikel dunia di Indonesia, 2022",
+      "en": "Indonesia's share of world nickel reserves, 2022",
+      "zh": "2022年印尼占全球镍储量"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 38
+    },
+    {
+     "nilai": "30",
+     "satuan": "%",
+     "label": {
+      "id": "Bagian Indonesia dari permintaan energi Asia Tenggara, terbit 2022",
+      "en": "Indonesia's share of Southeast Asian energy demand, published 2022",
+      "zh": "印尼占东南亚能源需求（2022年发布）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 148
+    },
+    {
+     "nilai": "46",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi batu bara dalam listrik empat negara Asia Tenggara, terbit 2022",
+      "en": "Coal share of power in four Southeast Asian countries, published 2022",
+      "zh": "东南亚四国电力中煤炭占比（2022年发布）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 148
+    },
+    {
+     "nilai": "255",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas surya Asia Tenggara yang dibutuhkan pada 2030",
+      "en": "Southeast Asian solar capacity needed in 2030",
+      "zh": "2030年东南亚所需光伏装机"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 148
+    },
+    {
+     "nilai": "40",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi investasi energi Asia Tenggara yang mengalir ke terbarukan, 2022",
+      "en": "Share of Southeast Asian energy investment going to renewables, 2022",
+      "zh": "2022年东南亚能源投资中可再生占比"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 148
+    },
+    {
+     "nilai": "5",
+     "satuan": "%",
+     "label": {
+      "id": "Potensi panas bumi Indonesia yang sudah dipakai, 2018",
+      "en": "Share of Indonesia's geothermal potential in use, 2018",
+      "zh": "2018年印尼地热潜力利用率"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 150
+    },
+    {
+     "nilai": "5,5",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas interkoneksi antarnegara Asia Tenggara, 2022",
+      "en": "Cross-border interconnection in Southeast Asia, 2022",
+      "zh": "2022年东南亚跨国互联容量"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 150
+    },
+    {
+     "nilai": "10",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Potensi nilai kredit karbon Asia Tenggara pada 2030",
+      "en": "Potential value of Southeast Asian carbon credits in 2030",
+      "zh": "2030年东南亚碳信用潜在价值"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 156
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Susun target terbarukan dan peta jalan yang rinci, batasi izin PLTU baru, dan tingkatkan efisiensi PLTU yang ada.",
+      "en": "Set detailed renewable targets and roadmaps, limit new coal permits and improve existing coal plant efficiency.",
+      "zh": "制定详细的可再生目标与路线图，限制新煤电许可，提升现役煤电效率。"
+     },
+     "hlm": 151
+    },
+    {
+     "teks": {
+      "id": "Geser subsidi energi fosil ke energi rendah karbon secara bertahap, dengan bantuan tunai untuk rumah tangga miskin yang terdampak.",
+      "en": "Shift fossil subsidies to low-carbon energy gradually, with cash support for affected poor households.",
+      "zh": "逐步将化石能源补贴转向低碳能源，并向受影响的贫困家庭发放现金补助。"
+     },
+     "hlm": 151
+    },
+    {
+     "teks": {
+      "id": "Kontrak transfer listrik jangka panjang yang kaku menghambat surya dan angin; selaraskan aturan jaringan dan berbagi data.",
+      "en": "Rigid long-term power transfer contracts hold back solar and wind; align grid rules and share data.",
+      "zh": "僵化的长期输电合同阻碍风光发展；应统一电网规则并共享数据。"
+     },
+     "hlm": 152
+    },
+    {
+     "teks": {
+      "id": "Terapkan standar minimum yang diperbarui berkala untuk pendingin, boiler, dan motor, serta elektrifikasi panas di bawah 1.000 derajat lewat penggantian alat.",
+      "en": "Apply regularly updated minimum standards for cooling, boilers and motors, and electrify heat below 1,000 degrees through equipment replacement.",
+      "zh": "对制冷设备、锅炉和电机实行定期更新的最低标准，并通过更换设备实现1000度以下热量电气化。"
+     },
+     "hlm": 153
+    },
+    {
+     "teks": {
+      "id": "Kurangi risiko investasi pabrik polisilikon, sel surya, dan komponen kendaraan listrik lewat jaminan kredit, insentif pajak, dan usaha patungan.",
+      "en": "De-risk factories for polysilicon, solar cells and EV parts with credit guarantees, tax incentives and joint ventures.",
+      "zh": "通过信用担保、税收优惠和合资降低多晶硅、电池片和电动车零部件工厂的投资风险。"
+     },
+     "hlm": 154
+    },
+    {
+     "teks": {
+      "id": "Jadikan proyek terbarukan besar pertama sebagai tempat pelatihan bersama pengembang berpengalaman, dengan standar kerja dan keselamatan yang jelas.",
+      "en": "Use the first large renewable projects as training grounds with experienced developers and clear work and safety standards.",
+      "zh": "以首批大型可再生项目作为与资深开发商共同培训的基地，并明确工作与安全标准。"
+     },
+     "hlm": 155
+    }
+   ]
+  },
+  {
+   "id": "mck-net-zero-2023",
+   "judul": "Accelerating the journey to net zero",
+   "penerbit": "McKinsey & Company",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2023-12",
+   "url_pdf": null,
+   "url_hal": "https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/accelerating-the-journey-to-net-zero",
+   "bahasa": "en",
+   "halaman": 156,
+   "wilayah": "Dunia, dengan contoh Amerika Serikat dan Eropa",
+   "topik": [
+    "jaringan",
+    "surya",
+    "bayu",
+    "penyimpanan",
+    "hidrogen",
+    "nuklir",
+    "kebijakan",
+    "karbon"
+   ],
+   "relevansi": 3,
+   "ringkas": {
+    "id": "Kumpulan artikel tentang cara mempercepat transisi energi: gas sebagai penyeimbang, jaringan, lahan, rantai pasok, tenaga kerja, baterai, pembangunan PLTS, nuklir, digitalisasi utilitas, dan biaya proyek hijau.",
+    "en": "A collection on speeding up the energy transition: gas as balancing power, grids, land, supply chains, workforce, batteries, solar build-out, nuclear, utility digitisation and green project costs.",
+    "zh": "关于加快能源转型的文章合集：天然气调节、电网、土地、供应链、劳动力、电池、光伏建设、核电、公用事业数字化与绿色项目成本。"
+   },
+   "catatan": {
+    "id": "Data sampai 2022-2023, hampir tanpa angka khusus Indonesia atau ASEAN. Proyeksi bergantung pada skenario McKinsey, dan angka AS serta Eropa dipengaruhi krisis energi 2022. Penerbit menjual jasa pada topik yang dibahas; artikel gas menekankan peran gas. Pertentangan di dalam laporan: teks menyebut hampir satu juta pekerja terampil Uni Eropa pada 2030 hanya untuk pengembangan dan konstruksi surya serta angin, sedangkan grafiknya menunjukkan sekitar 260 ribu untuk tahap itu dari total 990 ribu.",
+    "en": "Data run to 2022-2023 with almost nothing specific to Indonesia or ASEAN. Projections depend on McKinsey scenarios, and US and European figures reflect the 2022 energy crisis. The publisher sells services on these topics; the gas article stresses gas. Internal conflict: the text cites almost one million skilled EU workers in 2030 just to develop and construct solar and wind, while the chart shows about 260 thousand for that stage out of 990 thousand in total.",
+    "zh": "数据截至2022-2023年，几乎没有印尼或东盟专项数字。预测依赖麦肯锡情景，欧美数字受2022年能源危机影响。发布方在相关领域提供收费服务，天然气文章强调天然气作用。内部矛盾：正文称2030年欧盟仅风光开发与建设就需近百万技术工人，而图表显示该阶段约26万人，总计99万人。"
+   },
+   "angka": [
+    {
+     "nilai": "10 sampai 20",
+     "satuan": "%",
+     "label": {
+      "id": "Perkiraan McKinsey atas penghematan belanja modal proyek terbarukan lewat desain, pengadaan, dan pelaksanaan yang lebih baik, Amerika Serikat, 2023",
+      "en": "McKinsey estimate of renewable project capex savings from better design, procurement and delivery, United States, 2023",
+      "zh": "麦肯锡估计通过改进设计、采购与实施可节省的可再生项目资本开支（美国，2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "95",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi pasokan ingot surya di Tiongkok atau Taiwan, dunia, 2022",
+      "en": "Share of solar ingot supply in China or Taiwan, world, 2022",
+      "zh": "2022年全球太阳能硅锭供应中中国大陆或台湾占比"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 25
+    },
+    {
+     "nilai": "5",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi sistem baterai dunia, 2022 (lebih dari)",
+      "en": "World battery system investment, 2022 (more than)",
+      "zh": "2022年全球电池系统投资（超过）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "520 sampai 700",
+     "satuan": "GWh",
+     "label": {
+      "id": "Tambahan baterai dunia per tahun pada 2030",
+      "en": "World annual battery additions in 2030",
+      "zh": "2030年全球电池年新增"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 84
+    },
+    {
+     "nilai": "1.172",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas nuklir dunia 2050 pada skenario yang dimodelkan",
+      "en": "World nuclear capacity in 2050 in the modelled scenario",
+      "zh": "模型情景下2050年全球核电装机"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 105
+    },
+    {
+     "nilai": "5 sampai 6,5",
+     "satuan": "USD per kg",
+     "label": {
+      "id": "Biaya hidrogen hijau alkali di Amerika Serikat, 2022",
+      "en": "Alkaline green hydrogen cost in the United States, 2022",
+      "zh": "2022年美国碱性电解绿氢成本"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 154
+    },
+    {
+     "nilai": "sekitar 10",
+     "satuan": "miliar euro per tahun",
+     "label": {
+      "id": "Peluang hemat modal PLTB darat dan PLTS Uni Eropa, proyek 2019-2021",
+      "en": "EU onshore wind and solar capex savings potential, 2019-2021 projects",
+      "zh": "欧盟陆上风电与光伏资本开支节省潜力（2019-2021年项目）"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 148
+    },
+    {
+     "nilai": "3",
+     "satuan": "USD per kg",
+     "label": {
+      "id": "Ambang harga hidrogen agar ekonomis bagi sebagian besar penggunaan, 2023",
+      "en": "Hydrogen price at which most uses become economic, 2023",
+      "zh": "使多数用途具备经济性的氢价门槛（2023年）"
+     },
+     "tahun": 2023,
+     "jenis": "proyeksi",
+     "hlm": 154
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Perbaikan desain dan rekayasa, kontrak dan pengadaan, serta pelaksanaan proyek dapat menekan belanja modal proyek terbarukan.",
+      "en": "Better design and engineering, contracting and procurement, and project execution can cut renewable capex.",
+      "zh": "改进设计与工程、合同与采购以及项目实施，可降低可再生项目资本开支。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Petakan keterampilan pekerja aset yang akan pensiun dan bangun pelatihan bersama SMK, politeknik, dan industri, terutama untuk teknisi listrik.",
+      "en": "Map skills of workers at retiring assets and build training with vocational schools, polytechnics and industry, especially for electricians.",
+      "zh": "梳理即将退役资产员工的技能，与职业学校、理工学院和企业共建培训，尤其是电工。"
+     },
+     "hlm": 27
+    },
+    {
+     "teks": {
+      "id": "Lokasi PLTU yang tutup dan lahan reklamasi sudah dekat transmisi dan bisa jadi tempat surya atau baterai.",
+      "en": "Closed coal sites and reclaimed land are already near transmission and can host solar or batteries.",
+      "zh": "关停煤电厂址与复垦土地靠近输电线路，可用于光伏或储能。"
+     },
+     "hlm": 30
+    },
+    {
+     "teks": {
+      "id": "Tambang, konstruksi, dan lokasi bermedan berat yang bergantung pada genset bisa mulai dengan genset hibrida berbaterai sebelum beralih penuh ke baterai.",
+      "en": "Mining, construction and other harsh sites that rely on gensets can start with battery hybrids before moving fully to batteries.",
+      "zh": "矿山、建筑工地等依赖发电机的恶劣环境场所，可先用带电池的混合机组，再完全转向电池。"
+     },
+     "hlm": 85
+    },
+    {
+     "teks": {
+      "id": "Kontrak untuk rangkaian proyek membuat kontraktor berani melatih tenaga kerja dan menyempurnakan desain.",
+      "en": "Contracting a pipeline of projects lets contractors invest in training and refine designs.",
+      "zh": "按项目组合签约使承包商敢于培训人员并优化设计。"
+     },
+     "hlm": 97
+    },
+    {
+     "teks": {
+      "id": "Utilitas tidak perlu menunggu data sempurna: petakan data yang ada, uji coba penjadwalan kru berbasis AI, lalu perbaiki proses kerjanya.",
+      "en": "Utilities need not wait for perfect data: map what exists, pilot AI crew scheduling and fix work processes alongside.",
+      "zh": "公用事业公司不必等待完美数据：先盘点现有数据，试点人工智能班组排程，同时改进工作流程。"
+     },
+     "hlm": 130
+    }
+   ]
+  },
+  {
+   "id": "mck-epng-2022",
+   "judul": "Navigating the energy transition: Electric power and natural gas 2022",
+   "penerbit": "McKinsey & Company",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2022",
+   "url_pdf": null,
+   "url_hal": "https://www.mckinsey.com/industries/electric-power-and-natural-gas/our-insights/navigating-the-energy-transition-electric-power-and-natural-gas-2022",
+   "bahasa": "en",
+   "halaman": 100,
+   "wilayah": "Dunia, banyak contoh Eropa dan Amerika Utara",
+   "topik": [
+    "jaringan",
+    "surya",
+    "bayu",
+    "hidrogen",
+    "penyimpanan",
+    "kebijakan",
+    "efisiensi",
+    "karbon"
+   ],
+   "relevansi": 3,
+   "ringkas": {
+    "id": "Kumpulan 12 artikel: kontrak listrik bersih per jam, analitik aset jaringan, elektrifikasi, lahan dan izin, tenaga kerja, rantai pasok, hidrogen, dan fusi.",
+    "en": "Twelve articles on hourly clean power contracts, grid asset analytics, electrification, land and permits, workforce, supply chains, hydrogen and fusion.",
+    "zh": "12篇文章：按小时匹配的清洁电力合同、电网资产分析、电气化、土地与许可、劳动力、供应链、氢能与聚变。"
+   },
+   "catatan": {
+    "id": "Data dan proyeksi sampai pertengahan 2022, sebelum gejolak harga mereda; biaya surya, baterai, dan hidrogen sudah berubah. Hampir tidak ada data Indonesia atau ASEAN. McKinsey bermitra dengan Hydrogen Council dan LDES Council. Keraguan: grafik biaya surya di halaman 79 menulis satuan per kWh yang tampaknya keliru.",
+    "en": "Data and projections run to mid-2022, before price turmoil eased; solar, battery and hydrogen costs have since changed. Almost no Indonesian or ASEAN data. McKinsey partners with the Hydrogen Council and LDES Council. Doubt: the solar cost chart on page 79 uses a per kWh unit that looks wrong.",
+    "zh": "数据与预测截至2022年中，价格动荡尚未平息；光伏、电池和氢成本此后已变。几乎没有印尼或东盟数据。麦肯锡与氢能委员会及长时储能理事会合作。存疑：第79页光伏成本图的每千瓦时单位似有误。"
+   },
+   "angka": [
+    {
+     "nilai": "40 sampai 70",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan emisi nyata dari kontrak listrik terbarukan setara tahunan, Jerman dan California, 2021",
+      "en": "Real emission cut from annually matched renewable contracts, Germany and California, 2021",
+      "zh": "年度匹配可再生合同的实际减排（德国与加州，2021年）"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 30
+    },
+    {
+     "nilai": "45",
+     "satuan": "%",
+     "label": {
+      "id": "Gangguan trafo transmisi pada dua desil kondisi terburuk, satu utilitas Amerika Utara, 2021",
+      "en": "Transmission transformer failures in the two worst deciles, one North American utility, 2021",
+      "zh": "北美一公用事业公司最差两个十分位的变压器故障占比（2021年）"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 40
+    },
+    {
+     "nilai": "9",
+     "satuan": "%",
+     "label": {
+      "id": "Lahan Jerman yang lolos semua batasan untuk angin darat, 2022",
+      "en": "German land passing all constraints for onshore wind, 2022",
+      "zh": "2022年通过全部限制的德国陆上风电土地"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 61
+    },
+    {
+     "nilai": "5.232",
+     "satuan": "ribu orang",
+     "label": {
+      "id": "Tenaga kerja surya dan angin dunia tanpa Tiongkok pada 2030",
+      "en": "Solar and wind workforce in 2030, world excluding China",
+      "zh": "2030年全球（不含中国）风光劳动力"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 68
+    },
+    {
+     "nilai": "lebih dari 70",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Tiongkok dalam komponen sel dan modul surya, 2022",
+      "en": "China's share of solar cell and module components, 2022",
+      "zh": "2022年中国在太阳能电池与组件部件中的份额"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 76
+    },
+    {
+     "nilai": "2",
+     "satuan": "USD per kg",
+     "label": {
+      "id": "Biaya produksi agar hidrogen bersih bersaing di banyak penggunaan pada 2030",
+      "en": "Production cost at which clean hydrogen competes in many uses, 2030",
+      "zh": "清洁氢在多种用途中具竞争力的2030年生产成本"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 87
+    },
+    {
+     "nilai": "460",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Celah investasi langsung hidrogen dunia sampai 2030",
+      "en": "World direct hydrogen investment gap to 2030",
+      "zh": "到2030年全球氢能直接投资缺口"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 89
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Untuk proyek baru, tulis asumsi yang belum teruji dan cairkan dana per tahap sesuai bukti.",
+      "en": "For new ventures, write down untested assumptions and release funds in stages against evidence.",
+      "zh": "对新项目列明未经检验的假设，按证据分阶段拨款。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Kontrak listrik bersih 24/7 perlu standar mutu, verifikasi independen, serta data produksi dan konsumsi per jam.",
+      "en": "24/7 clean power contracts need quality standards, independent verification and hourly generation and consumption data.",
+      "zh": "24/7清洁电力合同需要质量标准、独立核证及逐时发用电数据。"
+     },
+     "hlm": 33
+    },
+    {
+     "teks": {
+      "id": "Skor kesehatan aset dikali dampak gangguan memberi urutan penggantian; gabungkan data gangguan, perawatan, uji gas trafo, dan cuaca.",
+      "en": "Asset health score times failure impact gives the replacement order; combine outage, maintenance, dissolved gas and weather data.",
+      "zh": "资产健康评分乘以故障影响得出更换顺序；应结合故障、维护、油中气体和气象数据。"
+     },
+     "hlm": 38
+    },
+    {
+     "teks": {
+      "id": "Jangan menunggu data sempurna: buktikan pada dua kelas aset dan libatkan manajer aset sejak awal.",
+      "en": "Do not wait for perfect data: prove it on two asset classes and involve asset managers from the start.",
+      "zh": "不必等待完美数据：先在两类资产上验证，并从一开始让资产经理参与。"
+     },
+     "hlm": 44
+    },
+    {
+     "teks": {
+      "id": "Bangun pembangkit terbarukan di kawasan industri besar untuk mengurangi masalah lahan dan beban jaringan.",
+      "en": "Build renewables at large industrial sites to ease land and grid constraints.",
+      "zh": "在大型工业园区建设可再生电源，缓解土地与电网压力。"
+     },
+     "hlm": 65
+    },
+    {
+     "teks": {
+      "id": "Target volume dan jadwal proyek yang konsisten mendorong investasi pabrik dan pelatihan.",
+      "en": "Consistent volume targets and project schedules draw investment in factories and training.",
+      "zh": "稳定的规模目标与项目时间表能带动工厂与培训投资。"
+     },
+     "hlm": 81
+    }
+   ]
+  },
+  {
+   "id": "mck-sustainability-3-2015",
+   "judul": "McKinsey on Sustainability & Resource Productivity, Number 3",
+   "penerbit": "McKinsey & Company",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2015-06",
+   "url_pdf": null,
+   "url_hal": "https://www.mckinsey.com/capabilities/sustainability/our-insights/mckinsey-on-sustainability-and-resource-productivity/mckinsey-on-sustainability-and-resource-productivity-number-3",
+   "bahasa": "en",
+   "halaman": 64,
+   "wilayah": "Dunia",
+   "topik": [
+    "surya",
+    "efisiensi",
+    "karbon",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "relevansi": 2,
+   "ringkas": {
+    "id": "Kumpulan artikel 2015 tentang iklim, energi terbarukan, pangan, air, produktivitas sumber daya, kawasan hijau, dan rantai pasok.",
+    "en": "A 2015 collection on climate, renewable energy, food, water, resource productivity, green districts and supply chains.",
+    "zh": "2015年文章合集，涉及气候、可再生能源、粮食、水、资源生产率、绿色园区与供应链。"
+   },
+   "catatan": {
+    "id": "Data kebanyakan 2013-2014: harga, kapasitas, dan proyeksi sudah usang dan hanya berguna sebagai rujukan sejarah. Sedikit sekali tentang Indonesia; penulisnya konsultan yang juga menawarkan jasa, termasuk alat RedE.",
+    "en": "Data are mostly 2013-2014: prices, capacity and projections are outdated and useful only as history. Very little on Indonesia; the authors are consultants who also offer services, including the RedE tool.",
+    "zh": "数据多为2013-2014年：价格、装机与预测已过时，仅供历史参考。涉及印尼极少；作者为同时推销服务（含RedE工具）的顾问。"
+   },
+   "angka": [
+    {
+     "nilai": "270",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Investasi energi bersih dunia, 2014",
+      "en": "World clean energy investment, 2014",
+      "zh": "2014年全球清洁能源投资"
+     },
+     "tahun": 2014,
+     "jenis": "data",
+     "hlm": 21
+    },
+    {
+     "nilai": "95",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas angin dan surya dunia, 2014",
+      "en": "World wind and solar additions, 2014",
+      "zh": "2014年全球风光新增装机"
+     },
+     "tahun": 2014,
+     "jenis": "data",
+     "hlm": 22
+    },
+    {
+     "nilai": "544",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Subsidi konsumsi bahan bakar fosil dunia, 2012",
+      "en": "World fossil fuel consumption subsidies, 2012",
+      "zh": "2012年全球化石燃料消费补贴"
+     },
+     "tahun": 2012,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "4,94",
+     "satuan": "USD per W",
+     "label": {
+      "id": "Biaya pasang PLTS rumah dan komersial di California, 2013",
+      "en": "Residential and commercial solar installed cost in California, 2013",
+      "zh": "2013年加州户用与商用光伏装机成本"
+     },
+     "tahun": 2013,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "2,05",
+     "satuan": "USD per W",
+     "label": {
+      "id": "Biaya pasang PLTS rumah dan komersial di Jerman, 2013",
+      "en": "Residential and commercial solar installed cost in Germany, 2013",
+      "zh": "2013年德国户用与商用光伏装机成本"
+     },
+     "tahun": 2013,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "400",
+     "satuan": "USD per kWh",
+     "label": {
+      "id": "Biaya produksi baterai litium-ion, 2015",
+      "en": "Lithium-ion battery production cost, 2015",
+      "zh": "2015年锂离子电池生产成本"
+     },
+     "tahun": 2015,
+     "jenis": "data",
+     "hlm": 25
+    },
+    {
+     "nilai": "87",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi fosil dalam energi primer dunia, 2013",
+      "en": "Fossil share of world primary energy, 2013",
+      "zh": "2013年全球一次能源化石占比"
+     },
+     "tahun": 2013,
+     "jenis": "data",
+     "hlm": 25
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Saat harga minyak jatuh, sejumlah negara termasuk Indonesia memotong subsidi konsumsi bahan bakar; ketika harga naik lagi, posisi energi terbarukan menjadi relatif lebih kuat.",
+      "en": "When oil prices fell, several countries including Indonesia cut fuel consumption subsidies; as prices rise again, renewables stand in a relatively stronger position.",
+      "zh": "油价下跌时，包括印尼在内的多国削减了燃料消费补贴；油价回升时，可再生能源的相对地位更有利。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "Jerman menekan biaya nonperangkat seperti izin, lisensi, dan pemeliharaan sehingga pemasangan PLTS jauh lebih murah daripada di California; biaya jenis ini masih bisa banyak dihemat.",
+      "en": "Germany pushed down soft costs such as permits, licences and maintenance, making solar far cheaper to install than in California; there is much room to save on these costs.",
+      "zh": "德国压低了许可、牌照与维护等软成本，使光伏安装远比加州便宜；这类成本仍有很大节省空间。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "Cara dan waktu menyelesaikan soal pembayaran biaya tetap jaringan oleh pemilik PLTS atap akan sangat menentukan seberapa cepat surya tumbuh.",
+      "en": "How and when the question of rooftop solar owners paying fixed grid costs is settled will strongly shape how fast solar grows.",
+      "zh": "屋顶光伏用户如何以及何时分担电网固定成本的问题，将在很大程度上决定光伏的增长速度。"
+     },
+     "hlm": 31
+    },
+    {
+     "teks": {
+      "id": "Gas yang murah dan andal bisa menjadi cadangan fleksibel sepanjang hari yang melengkapi listrik surya dan menurunkan biaya integrasinya ke jaringan.",
+      "en": "Cheap, reliable gas can provide round-the-clock flexible backup that complements solar and lowers its grid integration cost.",
+      "zh": "廉价可靠的天然气可提供全天候灵活备用，与光伏互补并降低其并网成本。"
+     },
+     "hlm": 32
+    },
+    {
+     "teks": {
+      "id": "Banyak contoh menunjukkan biogas dari lumpur saja sudah menutup lebih dari 60% energi yang dipakai instalasi pengolahan air limbah.",
+      "en": "In many cases biogas from sludge alone covers more than 60% of the energy a wastewater plant uses.",
+      "zh": "许多实例表明，仅污泥沼气就可满足污水处理厂60%以上的用能。"
+     },
+     "hlm": 45
+    },
+    {
+     "teks": {
+      "id": "Pembeli besar sebaiknya memberi pemasok daftar proyek hemat energi beserta perkiraan biaya dan hasil, bukan hanya rapor.",
+      "en": "Large buyers should give suppliers a list of energy saving projects with cost and payoff estimates, not only scorecards.",
+      "zh": "大型采购方应向供应商提供节能项目清单及成本收益估算，而非仅打分。"
+     },
+     "hlm": 60
+    }
+   ]
+  },
+  {
+   "id": "mck-voices-infra-2021",
+   "judul": "Voices on Infrastructure: Preparing for energy transition in infrastructure",
+   "penerbit": "McKinsey & Company",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2021-07",
+   "url_pdf": null,
+   "url_hal": "https://www.mckinsey.com/industries/infrastructure/our-insights/voices-on-infrastructure-preparing-for-energy-transition-in-infrastructure",
+   "bahasa": "en",
+   "halaman": 26,
+   "wilayah": "Dunia, Eropa, Amerika Serikat",
+   "topik": [
+    "jaringan",
+    "efisiensi",
+    "pembiayaan",
+    "kebijakan",
+    "transisi-berkeadilan"
+   ],
+   "relevansi": 2,
+   "ringkas": {
+    "id": "Terbitan 2021 tentang kesiapan infrastruktur menghadapi transisi energi: dekarbonisasi bangunan, rekayasa proses, dan investasi jaringan listrik, dengan dua wawancara pimpinan perusahaan.",
+    "en": "A 2021 issue on infrastructure readiness for the energy transition: building decarbonisation, process engineering and grid investment, with two executive interviews.",
+    "zh": "2021年专辑，讨论基础设施应对能源转型：建筑脱碳、流程工程与电网投资，含两篇企业高管访谈。"
+   },
+   "catatan": {
+    "id": "Fokus Eropa dan Amerika tanpa data Indonesia. Kurva biaya bangunan adalah hasil model untuk satu gedung hunian Eropa; dua wawancara mewakili kepentingan perusahaan yang diwawancarai.",
+    "en": "Focused on Europe and America with no Indonesian data. The building cost curve is a model of one European residential building; the two interviews reflect the firms' interests.",
+    "zh": "聚焦欧美，无印尼数据。建筑成本曲线为单一欧洲住宅楼模型；两篇访谈代表受访企业利益。"
+   },
+   "angka": [
+    {
+     "nilai": "hampir 40",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi konstruksi dalam emisi CO2 dari pembakaran bahan bakar, dunia, 2021",
+      "en": "Construction's share of CO2 from fuel combustion, world, 2021",
+      "zh": "2021年全球建筑业占燃料燃烧二氧化碳排放"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "lebih dari 2,5",
+     "satuan": "GtCO2e",
+     "label": {
+      "id": "Emisi pembangunan gedung baru dunia per tahun, 2021",
+      "en": "Annual emissions from new buildings worldwide, 2021",
+      "zh": "2021年全球新建建筑年排放"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "60",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi beton dan baja dalam karbon tertanam bangunan, 2021",
+      "en": "Concrete and steel share of embodied carbon, 2021",
+      "zh": "2021年混凝土与钢在隐含碳中的占比"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "40",
+     "satuan": "tahun",
+     "label": {
+      "id": "Batas atas umur rancang aset jaringan listrik, 2021",
+      "en": "Upper design life of grid assets, 2021",
+      "zh": "电网资产设计寿命上限（2021年）"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "lebih dari 150",
+     "satuan": "miliar euro",
+     "label": {
+      "id": "Kumpulan pendapatan jaringan listrik Eropa, 2025",
+      "en": "European grid revenue pool, 2025",
+      "zh": "2025年欧洲电网收入池"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 21
+    },
+    {
+     "nilai": "1,6",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Rata-rata nilai investasi investor keuangan di jaringan listrik dunia, 2020 (dari 0,4 miliar pada 2010)",
+      "en": "Average investment by financial investors in power grids worldwide, 2020 (up from 0.4 billion in 2010)",
+      "zh": "2020年全球金融投资者对电网的平均投资额（2010年为4亿美元）"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "87",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Total nilai merger dan akuisisi transmisi serta distribusi dunia, 2019",
+      "en": "Total transmission and distribution M&A value worldwide, 2019",
+      "zh": "2019年全球输配电并购总额"
+     },
+     "tahun": 2019,
+     "jenis": "data",
+     "hlm": 22
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penutupan PLTU yang direncanakan lama, dengan transisi pekerja dan proyek hibrida angin, surya, dan baterai di dekatnya, menjaga harga pelanggan tetap rendah (contoh di Oregon).",
+      "en": "A long-planned coal closure, with worker transition and a nearby wind, solar and battery hybrid, kept customer prices low (Oregon example).",
+      "zh": "提前长期规划煤电关停，配合员工转岗和就近风光储项目，可保持用户电价低位（俄勒冈案例）。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Hemat material lewat desain, pakai baja daur ulang, dan beralih ke bahan rendah karbon; sebagian langkah ini justru menghemat biaya.",
+      "en": "Save material through design, use recycled steel and switch to low-carbon materials; some steps also cut cost.",
+      "zh": "通过设计节材、使用再生钢、改用低碳材料；部分措施还能省钱。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Lama padam rata-rata sangat beragam antaroperator, jadi ukur per wilayah dan telusuri pemicunya.",
+      "en": "Average outage duration varies widely between operators, so measure by area and trace causes.",
+      "zh": "各运营商平均停电时长差异很大，应分区域测量并追查原因。"
+     },
+     "hlm": 21
+    },
+    {
+     "teks": {
+      "id": "Belanja jaringan bisa dipilah menjadi empat kelompok: fleksibilitas, peremajaan dan ketahanan, kebutuhan hilir baru, serta kemampuan operator.",
+      "en": "Grid spending can be sorted into four groups: flexibility, renewal and resilience, new downstream demand, and operator capabilities.",
+      "zh": "电网支出可分为四类：灵活性、更新与韧性、新兴下游需求以及运营商能力。"
+     },
+     "hlm": 21
+    },
+    {
+     "teks": {
+      "id": "Dana infrastruktur dan ekuitas swasta melirik jaringan listrik; regulator perlu menetapkan prioritas dan rencana belanja yang bisa diikuti investor.",
+      "en": "Infrastructure funds and private equity are eyeing grids; regulators should set priorities and spending plans investors can follow.",
+      "zh": "基建基金与私募股权关注电网；监管方应明确投资者可跟进的优先事项与支出计划。"
+     },
+     "hlm": 23
+    }
+   ]
+  }
+ ]
+}

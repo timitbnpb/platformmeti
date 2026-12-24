@@ -11,7 +11,7 @@ function tabLelang() {
     { label: t("ang.c.mw"), num: true, v: (x) => x.kapasitas_mw ?? -1, f: (x) => (x.kapasitas_mw != null ? `<b>${esc(num(x.kapasitas_mw, 0))}</b>` : "-") },
     { label: t("ang.c.tahun"), num: true, v: (x) => x.tahun ?? 0, f: (x) => esc(String(x.tahun ?? "-")) },
     { label: t("ang.c.tahap"), v: (x) => x.tahap || "", f: (x) => pil("ang.th.", x.tahap || "x") },
-    { label: t("ang.c.bukti"), v: () => "", f: (x) => bukti(x.tingkat_bukti || "media", { sumber: "lelang.json", tanggal: B.lel.dibangun_pada || "" }) },
+    { label: t("ang.c.bukti"), v: () => "", f: (x) => bukti(x.tingkat_bukti || "media", { tanggal: B.lel.dibangun_pada || "" }) },
   ], baris });
 }
 function tabTarif() {

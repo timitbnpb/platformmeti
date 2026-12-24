@@ -55,6 +55,27 @@
    "penerbit": "Our World in Data (CC BY 4.0)",
    "tahun": 2024,
    "url": "https://github.com/owid/energy-data"
+  },
+  {
+   "id": "lakin-ebtke-2025",
+   "judul": "Laporan Kinerja Ditjen EBTKE Tahun 2025",
+   "penerbit": "Ditjen EBTKE, Kementerian ESDM",
+   "tahun": 2025,
+   "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf"
+  },
+  {
+   "id": "esdm-listrik-2025",
+   "judul": "Bauran EBT di sektor listrik lampaui target RUKN (9 Januari 2026)",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/bauran-ebt-di-sektor-listrik-lampaui-target-rukn"
+  },
+  {
+   "id": "cat-ndc-2035",
+   "judul": "Climate Action Tracker: Indonesia 2035 NDC",
+   "penerbit": "Climate Action Tracker",
+   "tahun": 2025,
+   "url": "https://climateactiontracker.org/countries/indonesia/2035-ndc/"
   }
  ],
  "target": [
@@ -211,8 +232,18 @@
    "tahun_target": 2030,
    "min": 31.89,
    "maks": 43.2,
-   "catatan": "E-NDC 2022: 31,89 persen dengan kemampuan sendiri, 43,20 persen dengan dukungan internasional dari BAU; sektor energi 358 juta ton CO2e (12,5 persen) atau 446 juta ton (15,5 persen). Dikutip dari RUKN; Second NDC belum dipanen (dokumen tidak terbaca)",
+   "catatan": "E-NDC 2022: 31,89 persen dengan kemampuan sendiri, 43,20 persen dengan dukungan internasional dari BAU; sektor energi 358 juta ton CO2e (12,5 persen) atau 446 juta ton (15,5 persen). Dikutip dari RUKN; target 2035 dari Second NDC dicatat terpisah",
    "halaman": "RUKN hlm 89"
+  },
+  {
+   "id": "ndc-2035",
+   "dokumen": "cat-ndc-2035",
+   "ukuran": "emisi_juta_ton_co2e",
+   "tahun_target": 2035,
+   "min": 1257,
+   "maks": 1489,
+   "catatan": "Second NDC (disampaikan Oktober 2025): emisi 2035 termasuk sektor lahan sekitar 1,26 sampai 1,49 miliar ton CO2e pada dua skenario bersyarat, menurut hitungan Climate Action Tracker (studi, bukan kutipan dokumen resmi)",
+   "halaman": "laman, diperiksa 25 Desember 2026"
   }
  ],
  "kebutuhan_listrik_twh": {
@@ -378,6 +409,13 @@
     "tahun": 2024,
     "nilai": 13.0
    }
+  ],
+  "pembangkitan_ebt_persen_esdm": [
+   {
+    "tahun": 2025,
+    "nilai": 16.3,
+    "sumber_id": "esdm-listrik-2025"
+   }
   ]
  },
  "kapasitas_ebt_mw": {
@@ -470,6 +508,15 @@
    "bioenergi": 3100,
    "sumber_id": "stat-2024",
    "halaman": "Tabel 21 hlm 21; hidro=PLTA/M; PLTS termasuk PLTS Atap; PLTGB (30 MW 2022, 250 MW 2023, 450 MW 2024) tidak dihitung"
+  },
+  "2025": {
+   "hidro": 7587,
+   "panas_bumi": 2744,
+   "surya": 1494,
+   "bayu": 152,
+   "bioenergi": 3185,
+   "sumber_id": "lakin-ebtke-2025",
+   "halaman": "Tabel 3.9; 15.630 MW dikurangi 468 MW gasifikasi batu bara dan panas buang"
   }
  },
  "kapasitas_ebt_gw_esdm": {

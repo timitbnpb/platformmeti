@@ -15,7 +15,7 @@ export function mulai(el) {
   const akhir = (cod) => cod + H.ppa_tahun;
   const kartuHit = hitung().map((x) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("kalkulator", 22)}<b>${esc(t("gsj.t.fk." + x.k, { f: num(x.nilai, 0) }))}</b></div><p class="jm-md-angka">${esc(num(x.twh, 1))} <small>TWh</small></p><p class="jm-bantu">${esc(t("gsj.t.rumus", { gw: num(H.gw, 1), f: num(x.nilai, 0) }))}</p>${x.sumber_id ? buktiS(x.sumber_id, x.tingkat_bukti) : bukti(x.tingkat_bukti, { sumber: "METI" })}</div>`).join("")
     + `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("linimasa", 22)}<b>${esc(t("gsj.t.umur"))}</b></div><p class="jm-md-angka">${esc(String(akhir(2034)))} <small>${esc(t("gsj.t.umur_u"))}</small></p><p class="jm-bantu">${esc(t("gsj.t.umur_ket", { y: H.ppa_tahun, cod: 2034, akhir: akhir(2034), nol: H.target_nol }))}</p>${bukti("est", { sumber: "METI", cara: t("gsj.t.umur_cara") })}</div>`;
-  const rujuk = ids.map((b) => `<li>${ikon("info", 18)}<div><p><b>${esc(tx(b.nama))}</b></p><p>${esc(tx(b.ringkas))}</p>${bukti(b.tingkat_bukti, { sumber: "energi_baru.json", tanggal: b.tanggal_periksa || "" })}</div></li>`).join("");
+  const rujuk = ids.map((b) => `<li>${ikon("info", 18)}<div><p><b>${esc(tx(b.nama))}</b></p><p>${esc(tx(b.ringkas))}</p>${bukti(b.tingkat_bukti, { sumber: "METI", tanggal: b.tanggal_periksa || "" })}</div></li>`).join("");
   const isu = B.gs.isu.isu_ids.map((id) => (B.isu?.baris || []).find((x) => x.id === id)).filter(Boolean);
   el.innerHTML = [
     ex({ id: "gsj-t-posisi", ikon: "bendera", topik: t("gsj.t.ey.posisi"), judulHtml: esc(t("gsj.t.j.posisi")), subHtml: esc(t("gsj.t.s.posisi")), isiHtml: posisi + catatan("gsj.t.n.posisi"), kakiHtml: kakiSumber(T.posisi.map((p) => p.sumber_id)) }),

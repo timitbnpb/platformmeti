@@ -86,6 +86,7 @@ export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PU
   // Produk METI (dokumen dan keluaran kerja METI yang sudah publik): tiap butir menunjuk bagian jenisnya di /produk-meti
   for (const r of baris(data("produk_meti"))) tambah("produk", b(r.judul.id, [r.jenis, r.tanggal].filter(Boolean).join(", "), "/produk-meti#pm-" + r.jenis, [r.judul.en, r.ringkas.id, ...r.terkait.map((x) => x.id)], { b: "resmi" }));
 
+  for (const k of data("pustaka_laporan")?.dokumen || []) tambah("pustaka", b(k.judul, [k.penerbit, k.tanggal].filter(Boolean).join(", "), "/pustaka?id=" + encodeURIComponent(k.id), [k.jenis, ...(k.kepakaran || [])]));
   for (const k of baris(data("pustaka"))) tambah("pustaka", b(k.judul, [k.penerbit, k.tanggal].filter(Boolean).join(", "), "/pustaka?id=" + encodeURIComponent(k.id), [k.jenis, ...(k.kepakaran || [])]));
 
   for (const w of baris(data("wilayah"))) tambah("wilayah", b(w.nama, w.identitas?.ibu_kota, "/wilayah/" + w.kode, ["provinsi", w.identitas?.ibu_kota], { p: w.kode }));

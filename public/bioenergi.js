@@ -11,12 +11,12 @@ const TAB = [
 function kepala() {
   const a = B.bio?.alokasi?.at(-1), luas = B.bio?.bahan_baku?.komoditas?.find((k) => k.k === "sawit-luas"), tr = B.bio?.dana?.tarif?.[0];
   const kl = B.lain?.butir?.find((b) => b.jenis === "kebijakan" && b.segmen === "biofuel" && b.uraian?.includes("15.646.372"));
-  const lead = B.bio ? t("bn.lead", { m: "B50", a: juta(a?.alokasi_kl || 15646372, 2), h: luas ? juta(luas.luas_ha, 1) : "-", p: tr ? num(tr.cpo_persen) : "-" }) : t("bn.lead_kosong");
+  const lead = B.bio ? t("bn.lead", { m: "B50", a: juta(a?.alokasi_kl || 15646372, 2), h: luas ? juta(luas.luas_ha, 1) : "-", p: tr ? num(tr.cpo_persen, 1) : "-" }) : t("bn.lead_kosong");
   const ubin = [
     { ikon: "petir", nilai: "B50", label: t("bn.u.mandat") },
     { ikon: "pabrik", nilai: a ? juta(a.alokasi_kl, 2) : "-", satuan: t("bn.u.juta_kl"), label: t("bn.u.alokasi", { th: a?.tahun || "" }) },
     { ikon: "desa", nilai: luas ? juta(luas.luas_ha, 1) : "-", satuan: t("bn.u.juta_ha"), label: t("bn.u.sawit") },
-    { ikon: "tag", nilai: tr ? num(tr.cpo_persen) : "-", satuan: tr ? "%" : "", label: t("bn.u.pungutan") },
+    { ikon: "tag", nilai: tr ? num(tr.cpo_persen, 1) : "-", satuan: tr ? "%" : "", label: t("bn.u.pungutan") },
   ];
   const lencana = [bukti("cuplikan", { sumber: "Kementerian ESDM, media" }), bukti(kl ? kl.tingkat_bukti : "cuplikan", { sumber: "Kementerian ESDM" }), bukti("cuplikan", { sumber: "BPS via Jawa Pos", tanggal: "2025" }), bukti("cuplikan", { sumber: "PMK 30/2025 via Kontan", tanggal: "2025-05" })];
   return { lead, ubin: ubin.map((u, i) => ({ ...u, bukti: lencana[i] })) };

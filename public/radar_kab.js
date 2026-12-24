@@ -125,7 +125,7 @@ function barisTabel() {
   return r.sort((a, z) => {
     const x = kunci(a), y = kunci(z);
     if (x == null) return 1; if (y == null) return -1;
-    return (typeof x === "string" ? x.localeCompare(y, "id") : x - y) * S.ua || a.nama.localeCompare(z.nama, "id");
+    return (typeof x === "string" ? x.localeCompare(y, "id") : x - y) * S.ua || !!z.kab - !!a.kab || a.nama.localeCompare(z.nama, "id"); // seri: yang punya bukti kabupaten dulu
   });
 }
 const KOL = [["nama", "rd2.c.kab", ""], ["skor", "rd2.c.skor", ""], ["celah", "rd2.c.celah", "MW"], ["bpp", "rd2.c.bpp", "Rp/kWh"], ["pasar", "rd2.c.pasar", "MW"], ["dasar", "rd2.c.dasar", ""]];
@@ -144,6 +144,7 @@ function tabel() {
       ${pilihHtml({ id: "rdTprov", ikon: "peta", label: t("pj.f.provinsi"), opsi: [["", t("pj.f.provinsi")], ...Object.entries(D.provinsi).map(([k, p]) => [k, p.nama, "prov:" + k])], nilai: S.prov })}
       ${pilihHtml({ id: "rdTjenis", ikon: "jenis", label: t("rd2.jenis"), opsi: [["", t("rd2.jenis.semua"), "daftar"], ["kab", t("rd2.jenis.kab"), "wilayah"], ["kota", t("rd2.jenis.kota"), "gedung"]], nilai: S.jenis })}
       <span class="jm-hitung" role="status">${esc(t("rd2.hitung", { n: N(semua.length) }))}</span></div>
+    <p class="jm-bantu">${esc(t("rd2.seprovinsi", { n: N(semua.filter((b) => b.kab).length) }))}</p>
     <div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap rd2-tabel" data-urut="tidak"><thead><tr>${th}</tr></thead><tbody>${tr || `<tr><td colspan="6">${esc(t("jm.kosong.cocok"))}</td></tr>`}</tbody></table></div>${paginasiHtml({ hal: S.hal, total: semua.length, per: PER, satuan: "rd2.pag" })}`;
   $("rdCari").value = S.q;
 }

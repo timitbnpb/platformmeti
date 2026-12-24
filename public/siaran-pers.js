@@ -1,4 +1,4 @@
-// /siaran-pers: dua segmen (siaran pers METI, liputan kegiatan), kisi 3 kolom kartu berfoto. Liputan media ada di /berita (tautan di kepala).
+// /siaran-pers: tiga segmen (siaran pers METI, liputan kegiatan, liputan media), kisi 3 kolom kartu berfoto.
 import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import { t, angka, tanggal } from "/i18n.js";
@@ -7,10 +7,10 @@ import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml, sumberHtml } from "
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { norm, urlAman } from "/publik.js";
-import { JENIS, IKON_JENIS, muatSiaran, kartuHtml, topikLabel, pasangGalatFoto, jenisHtml, judulKartu, urlFoto } from "/siaran_umum.js";
+import { IKON_JENIS, muatSiaran, kartuHtml, topikLabel, pasangGalatFoto, jenisHtml, judulKartu, urlFoto } from "/siaran_umum.js";
 
 const PER = 12;
-const TAMPIL = JENIS.filter((j) => j !== "liputan_media");
+const TAMPIL = ["siaran_pers", "liputan_kegiatan", "liputan_media"];
 const S = { jenis: "siaran_pers", q: "", tahun: "", topik: "", hal: 1 };
 let D = null;
 

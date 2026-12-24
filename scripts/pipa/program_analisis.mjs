@@ -70,7 +70,7 @@ export function bangun(src, d) {
       .map((x) => ({ tgl: tglTampil(x.tgl), perkiraan: !!x.perkiraan, peristiwa: T(x.t), url: x.url, bukti: bukti(x.url) }));
 
     const bre = g.berita?.re ? new RegExp(g.berita.re, 'i') : null;
-    const lokal = bre ? d.berita.filter((b) => bre.test(b.judul)).map((b) => ({ id: b.id, judul: b.judul, url: b.url, media: b.media, terbit: String(b.terbit).slice(0, 10), foto: !!foto[b.id] })) : [];
+    const lokal = bre ? d.berita.filter((b) => bre.test(b.judul) && /^https:/.test(b.url)).map((b) => ({ id: b.id, judul: b.judul, url: b.url, media: b.media, terbit: String(b.terbit).slice(0, 10), foto: !!foto[b.id] })) : [];
     const luar = (g.berita?.luar || []).map((b) => ({ id: null, judul: b.judul, url: b.url, media: b.media, terbit: b.tgl, foto: false }));
     const lihat = new Set();
     const berita = [...luar, ...lokal].filter((b) => (lihat.has(b.url) ? false : lihat.add(b.url))).sort((a, b) => String(b.terbit).localeCompare(String(a.terbit))).slice(0, 8);

@@ -339,7 +339,7 @@
    "bukti": "resmi"
   },
   "adb_tolo": {
-   "judul": "The Tolo Wind Power Project represents a new frontier in Indonesia's quest to increase renewable energy generation (hanya judul dibaca)",
+   "judul": "The Tolo Wind Power Project represents a new frontier in Indonesia's quest to increase renewable energy generation (belum diverifikasi)",
    "penerbit": "Asian Development Bank",
    "url": "https://www.adb.org/node/516476",
    "tanggal": "2026-11-08",
@@ -387,7 +387,7 @@
    "bukti": "media"
   },
   "pm_tl": {
-   "judul": "Tanah Laut wind power project delayed amid permitting setbacks (isi berbayar; hanya judul dibaca)",
+   "judul": "Tanah Laut wind power project delayed amid permitting setbacks (isi berbayar; belum diverifikasi)",
    "penerbit": "Petromindo",
    "url": "https://www.petromindo.com/news/article/tanah-laut-wind-power-project-delayed-amid-permitting-setbacks",
    "tanggal": "2026-11-08",
@@ -410,10 +410,10 @@
    "tahun": null,
    "bukti": "resmi"
   },
-  "antara_sk": {
-   "judul": "Pemkab Sukabumi dukung penambahan kuota kapasitas PLTB dari 60 MW jadi 150 MW (6 Jun 2023)",
-   "penerbit": "ANTARA Megapolitan",
-   "url": "https://megapolitan.antaranews.com/berita/245658/pemkab-sukabumi-dukung-penambahan-kuota-kapasitas-pltb-dari-60-mw-jadi-150-mw",
+  "zb_sk": {
+   "judul": "UPC Sukabumi Bayu Energi and PTPN VIII extend cooperation and seek a 150MW Sukabumi wind quota (4 Mar 2023)",
+   "penerbit": "zonaebt.com",
+   "url": "https://zonaebt.com/build-a-strong-strategic-partnership-upcsukabumi-bayu-energi-and-ptpn-viiiextend-the-cooperation-agreement-andmutually-seek-sukabumi-wind-farmcapacity-quota-of-150mw/",
    "tanggal": "2026-11-08",
    "tahun": 2023,
    "bukti": "media"
@@ -436,7 +436,7 @@
    "lisensi": "CC BY-SA 4.0"
   },
   "ea_ltwp": {
-   "judul": "Kenyans face higher bills over $54m fine in stalled wind power line project (hanya judul dibaca)",
+   "judul": "Kenyans face higher bills over $54m fine in stalled wind power line project (belum diverifikasi)",
    "penerbit": "The EastAfrican",
    "url": "https://www.theeastafrican.co.ke/tea/business-tech/kenyans-face-higher-bills-over-54m-fine-in-stalled-wind-power-line-project-1375976",
    "tanggal": "2026-11-08",
@@ -581,7 +581,7 @@
    "bukti": "editorial"
   },
   "d_proyek": {
-   "judul": "Basis proyek METI (public/data/proyek.json: RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
+   "judul": "Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)",
    "penerbit": "METI dan sumber primer per proyek",
    "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
    "tanggal": "2026-11-07",
@@ -589,7 +589,7 @@
    "bukti": "via-pihak-ketiga"
   },
   "d_org": {
-   "judul": "Basis organisasi METI (public/data/organisasi.json; tiap organisasi membawa sumbernya sendiri)",
+   "judul": "Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)",
    "penerbit": "METI",
    "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
    "tanggal": "2026-11-08",
@@ -597,7 +597,7 @@
    "bukti": "via-pihak-ketiga"
   },
   "d_reg": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -605,7 +605,7 @@
    "bukti": "resmi"
   },
   "d_stat": {
-   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi (public/data/statistik_pln.json)",
+   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi",
    "penerbit": "Ditjen Ketenagalistrikan ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -613,7 +613,7 @@
    "bukti": "resmi"
   },
   "d_pot": {
-   "judul": "Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025 (public/data/peluang.json)",
+   "judul": "Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025",
    "penerbit": "DEN, Kementerian ESDM",
    "url": "https://peraturan.bpk.go.id/Details/68772",
    "tanggal": "2026-11-07",
@@ -621,7 +621,7 @@
    "bukti": "resmi"
   },
   "d_pend": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)",
    "penerbit": "METI, ADB, World Bank, AIIB, JICA dan lain-lain",
    "url": "https://platformmeti.timitbnpb.workers.dev/direktori",
    "tanggal": "2026-11-08",
@@ -629,7 +629,7 @@
    "bukti": "via-pihak-ketiga"
   },
   "d_owid": {
-   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data), diiris ke data/topik_dunia/owid_negara.json",
+   "judul": "Our World in Data energy-data (Ember Yearly Electricity Data)",
    "penerbit": "Ember via Our World in Data",
    "url": "https://github.com/owid/energy-data",
    "tanggal": "2026-11-08",
@@ -638,7 +638,7 @@
    "lisensi": "CC BY 4.0"
   },
   "d_target": {
-   "judul": "Target KEN (PP 40/2025), RUKN (Kepmen ESDM 85.K/2025), RUPTL 2025-2034 (public/data/target.json, halaman tertera di berkas)",
+   "judul": "Target KEN (PP 40/2025), RUKN (Kepmen ESDM 85.K/2025), RUPTL 2025-2034 (halaman tertera di berkas)",
    "penerbit": "Pemerintah RI, ESDM, PLN",
    "url": "https://peraturan.bpk.go.id/Details/328789",
    "tanggal": "2026-11-07",
@@ -646,7 +646,7 @@
    "bukti": "resmi"
   },
   "d_lsp": {
-   "judul": "Lembaga sertifikasi profesi BNSP dan skema EBT (public/data/prodi_pelatihan.json, situs BNSP)",
+   "judul": "Lembaga sertifikasi profesi BNSP dan skema EBT (situs BNSP)",
    "penerbit": "BNSP, METI",
    "url": "https://bnsp.go.id/",
    "tanggal": "2026-11-07",
@@ -654,7 +654,7 @@
    "bukti": "resmi"
   },
   "d_ins": {
-   "judul": "Basis insentif METI (public/data/insentif.json: PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)",
+   "judul": "Basis insentif METI (PMK 66/2015, PMK 130/2020, Permen ESDM 11/2024, Perpres 112/2022)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015",
    "tanggal": "2026-11-07",
@@ -662,7 +662,7 @@
    "bukti": "resmi"
   },
   "d_rpasok": {
-   "judul": "Kebutuhan MW per tahun dari RUPTL 2025-2034 (public/data/rantai_pasok.json)",
+   "judul": "Kebutuhan MW per tahun dari RUPTL 2025-2034",
    "penerbit": "PLN, ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -670,7 +670,7 @@
    "bukti": "resmi"
   },
   "d_izin": {
-   "judul": "Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (public/data/izin_kontrak.json, tiap jawaban membawa pasalnya)",
+   "judul": "Izin dan kontrak listrik EBT: pasal Permen ESDM 11/2021, 2/2024, Perpres 112/2022 (tiap jawaban membawa pasalnya)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/225308",
    "tanggal": "2026-11-07",
@@ -694,7 +694,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -710,7 +710,7 @@
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -718,7 +718,7 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
    "url": "https://platformmeti.timitbnpb.workers.dev/data",
    "tanggal": "2026-11-08",
@@ -879,7 +879,7 @@
       "en": "Do wind farms harm birds and bats?"
      },
      "j": {
-      "id": "Risiko kematian burung dan kelelawar nyata di dunia dan harus ditelaah dalam studi lingkungan dengan pemantauan sebelum dan sesudah pembangunan; METI belum menemukan data kematian satwa terbuka dari Sidrap atau Tolo.",
+      "id": "Risiko kematian burung dan kelelawar nyata di dunia dan harus ditelaah dalam studi lingkungan dengan pemantauan sebelum dan sesudah pembangunan; belum ada data kematian satwa terbuka dari Sidrap atau Tolo.",
       "en": "Bird and bat mortality is a real risk worldwide and must be assessed in the environmental study with monitoring before and after construction; METI has not found open wildlife mortality data from Sidrap or Tolo."
      },
      "bab": 4
@@ -1321,11 +1321,11 @@
    ],
    "contoh": [
     {
-     "id": "Contoh dari data resmi: PLTB Sulawesi Selatan 2024 memproduksi 465.39 GWh dari 151 MW. Faktor kapasitas = 465.39 / (151 x 8,76) x 100 = 35,18 persen (EST).",
+     "id": "Contoh dari data resmi: PLTB Sulawesi Selatan 2024 memproduksi 465,39 GWh dari 151 MW. Faktor kapasitas = 465,39 / (151 x 8,76) x 100 = 35,18 persen (EST).",
      "en": "Example from official data: South Sulawesi wind produced 465.39 GWh from 151 MW in 2024. Capacity factor = 465.39 / (151 x 8.76) x 100 = 35.18 percent (EST)."
     },
     {
-     "id": "Contoh nasional: 467 GWh (Ember) dari 152.3 MW (IRENA) memberi 35 persen (EST).",
+     "id": "Contoh nasional: 467 GWh (Ember) dari 152,3 MW (IRENA) memberi 35 persen (EST).",
      "en": "National example: 467 GWh (Ember) from 152.3 MW (IRENA) gives 35 percent (EST)."
     },
     {
@@ -1622,27 +1622,27 @@
       ],
       [
        "2029",
-       612.3
+       532.3
       ],
       [
        "2030",
-       612.3
+       532.3
       ],
       [
        "2031",
-       612.3
+       532.3
       ],
       [
        "2032",
-       612.3
+       532.3
       ],
       [
        "2033",
-       612.3
+       532.3
       ],
       [
        "2034",
-       612.3
+       532.3
       ]
      ]
     }
@@ -2047,7 +2047,7 @@
      "kode": "36",
      "u": "/wilayah?prov=36",
      "proyek": 2,
-     "mw": 280,
+     "mw": 200,
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 1753,
@@ -2084,8 +2084,8 @@
      "provinsi": "Nusa Tenggara Barat",
      "kode": "52",
      "u": "/wilayah?prov=52",
-     "proyek": 0,
-     "mw": 0,
+     "proyek": 1,
+     "mw": 99,
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 2605,
@@ -2255,8 +2255,8 @@
      "provinsi": "Sulawesi Selatan",
      "kode": "73",
      "u": "/wilayah?prov=73",
-     "proyek": 3,
-     "mw": 219,
+     "proyek": 4,
+     "mw": 289,
      "operasi_mw": 147,
      "terpasang_mw": 150.75,
      "potensi_mw": 4193,
@@ -3058,7 +3058,7 @@
      "u": "/o/su_ed074ff5",
      "singkatan": "-",
      "kategori": "BUMN",
-     "peran": "manufaktur",
+     "peran": "operator, pengembang",
      "relevansi": "pemilik proyek",
      "negara": "ID",
      "proyek": 93,
@@ -3316,9 +3316,7 @@
      "l": {
       "id": "Target COD",
       "en": "COD target"
-     },
-     "num": true,
-     "d": 0
+     }
     },
     {
      "k": "pemilik",
@@ -3366,20 +3364,6 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTB Banten Banten",
-     "id": "pj_0003",
-     "u": "/p/pj_0003",
-     "prov": "Banten",
-     "kode": "36",
-     "mw": 180,
-     "status": "tidak tercatat",
-     "cod": 2029,
-     "pemilik": "IPP",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "resmi"
-    },
-    {
      "nama": "Sukabumi wind farm",
      "id": "gem_wind_L100000901313",
      "u": "/p/gem_wind_L100000901313",
@@ -3422,11 +3406,25 @@
      "bukti": "resmi"
     },
     {
+     "nama": "PLTB Banten",
+     "id": "pj_0003",
+     "u": "/p/pj_0003",
+     "prov": "Banten",
+     "kode": "36",
+     "mw": 100,
+     "status": "tidak tercatat",
+     "cod": 2029,
+     "pemilik": "IPP",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
+    },
+    {
      "nama": "Lombok wind farm",
      "id": "gem_wind_L100000916669",
      "u": "/p/gem_wind_L100000916669",
-     "prov": "-",
-     "kode": null,
+     "prov": "Nusa Tenggara Barat",
+     "kode": "52",
      "mw": 99,
      "status": "rencana",
      "cod": null,
@@ -3464,7 +3462,7 @@
      "bukti": "media"
     },
     {
-     "nama": "Tolo wind farm",
+     "nama": "PLTB Tolo (Jeneponto)",
      "id": "gem_wind_L100000901004",
      "u": "/p/gem_wind_L100000901004",
      "prov": "Sulawesi Selatan",
@@ -3495,8 +3493,8 @@
      "nama": "Bantaeng wind farm",
      "id": "gem_wind_L100000916656",
      "u": "/p/gem_wind_L100000916656",
-     "prov": "-",
-     "kode": null,
+     "prov": "Sulawesi Selatan",
+     "kode": "73",
      "mw": 70,
      "status": "rencana",
      "cod": null,
@@ -4126,6 +4124,14 @@
      "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
     },
     {
+     "tanggal": "2026-12-07",
+     "judul": {
+      "id": "PPA dua PLTB Sulawesi Selatan 70 MW dan 60 MW diteken",
+      "en": "PPAs signed for two South Sulawesi wind farms, 70 MW and 60 MW"
+     },
+     "url": "https://katadata.co.id/berita/energi/6b1649e0331ab/pln-teken-ppa-2-proyek-pltb-130-mw-perkuat-pasokan-energi-bersih-sulawesi"
+    },
+    {
      "tanggal": "2028-01-01",
      "judul": {
       "id": "Target COD tahun 2028 di RUPTL (PLTB Banten 100 MW dan Bayu Sumatera tahap kedua)",
@@ -4169,32 +4175,8 @@
      "en": "Incentives: tiered tariffs under Perpres 112/2022 (9.54 to 11.22 US cents per kWh x F in years 1 to 10). Detailed wind-specific fiscal incentives were not found in the sources read; see the METI Incentives layer."
     },
     {
-     "id": "Badan usaha yang menjual listrik untuk kepentingan umum wajib memegang IUPTLU; izin ini berlaku paling lama 30 tahun dan dapat diperpanjang (Permen ESDM 11/2021 Pasal 11 dan 12).",
-     "en": "A business selling electricity for the public interest must hold an IUPTLU licence, valid for up to 30 years and renewable (Energy Ministry Reg. 11/2021, Articles 11 and 12)."
-    },
-    {
-     "id": "Pembangkit untuk kepentingan sendiri dengan total kapasitas lebih dari 500 kW dalam satu sistem instalasi wajib IUPTLS (paling lama 10 tahun, perpanjangan diajukan paling lambat 60 hari kerja sebelum berakhir); sampai 500 kW cukup menyampaikan laporan satu kali (Pasal 39 dan 40).",
-     "en": "A captive plant above 500 kW in one installation needs an IUPTLS licence (up to 10 years, renewal filed at least 60 working days before expiry); up to 500 kW only a one-time report is needed (Articles 39 and 40)."
-    },
-    {
-     "id": "Pembelian listrik PLN dari badan usaha memakai penunjukan langsung (paling lama 90 hari kalender) atau pemilihan langsung termasuk negosiasi harga (paling lama 180 hari kalender), dengan harga patokan tertinggi atau harga kesepakatan yang wajib disetujui Menteri (Perpres 112/2022 Pasal 5, 6, 15, 16).",
-     "en": "PLN buys power from businesses by direct appointment (up to 90 calendar days) or direct selection including price negotiation (up to 180 calendar days), at the ceiling price or an agreed price that the Minister must approve (Presidential Reg. 112/2022, Articles 5, 6, 15 and 16)."
-    },
-    {
-     "id": "Insentif yang dijanjikan Perpres 112/2022 Pasal 22 dan 23: insentif fiskal (PPh, bea masuk dan pajak impor, PBB), fasilitas pembiayaan atau penjaminan lewat BUMN, dan insentif nonfiskal; pemerintah daerah wajib mendukung sesuai kewenangannya.",
-     "en": "Presidential Reg. 112/2022 Articles 22 and 23 promise fiscal incentives (income tax, import duty and tax, property tax), financing or guarantee facilities through state enterprises, and non-fiscal incentives; local governments must support within their authority."
-    },
-    {
-     "id": "Bea masuk barang modal pembangkit dapat dibebaskan (PMK 66/PMK.010/2015) bila barang belum diproduksi dalam negeri, belum memenuhi spesifikasi, atau belum mencukupi; permohonan lewat BKPM dengan rencana impor yang disahkan Dirjen Ketenagalistrikan dan realisasi impor paling lama 24 bulan.",
-     "en": "Import duty on generation capital goods can be waived (MoF Reg. 66/PMK.010/2015) when goods are not made domestically, do not meet specifications, or are insufficient; applications go through BKPM with an import plan approved by the Director General of Electricity and imports must be realised within 24 months."
-    },
-    {
-     "id": "Tax holiday (PMK 130/PMK.010/2020) mengurangi PPh badan bagi usaha pionir menurut nilai investasi; apakah usaha pembangkit termasuk sektor pionir harus dicek di naskah, dan rincian persentasenya belum terbaca METI karena PDF pindai.",
-     "en": "Tax holiday (MoF Reg. 130/PMK.010/2020) reduces corporate income tax for pioneer businesses by investment value; whether power generation counts as a pioneer sector must be checked in the text, and the percentages are not yet read by METI because the PDF is a scan."
-    },
-    {
-     "id": "Kewajiban penggunaan produk dalam negeri untuk infrastruktur ketenagalistrikan diatur Permen ESDM 11/2024; ambang TKDN per komponen belum dibaca METI sehingga proyek perlu memeriksa naskahnya sebelum menyusun penawaran.",
-     "en": "Energy Ministry Reg. 11/2024 requires domestic products in electricity infrastructure; per-component TKDN thresholds are not yet read by METI, so projects must check the text before bidding."
+     "id": "Aturan izin usaha, kontrak jual beli listrik, insentif, dan TKDN berlaku sama untuk semua teknologi. Rinciannya beserta pasal ada di halaman Perizinan dan halaman Keuangan hijau.",
+     "en": "Business licences, power purchase contracts, incentives and local content rules apply to every technology. Details with articles are on the Permits page and the Green finance page."
     }
    ]
   },
@@ -4802,8 +4784,8 @@
      "porsi": 10.729,
      "lcoe": null,
      "mekanisme": {
-      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI",
-      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet harvested by METI"
+      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum tersedia",
+      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet available"
      }
     },
     {
@@ -4815,8 +4797,8 @@
      "porsi": 27.18,
      "lcoe": null,
      "mekanisme": {
-      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI",
-      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet harvested by METI"
+      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum tersedia",
+      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet available"
      }
     },
     {
@@ -4828,8 +4810,8 @@
      "porsi": 10.275,
      "lcoe": null,
      "mekanisme": {
-      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI",
-      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet harvested by METI"
+      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum tersedia",
+      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet available"
      }
     },
     {
@@ -4841,8 +4823,8 @@
      "porsi": 13.7,
      "lcoe": null,
      "mekanisme": {
-      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI",
-      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet harvested by METI"
+      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum tersedia",
+      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet available"
      }
     },
     {
@@ -4854,8 +4836,8 @@
      "porsi": 1.248,
      "lcoe": null,
      "mekanisme": {
-      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI",
-      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet harvested by METI"
+      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum tersedia",
+      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet available"
      }
     },
     {
@@ -4867,8 +4849,8 @@
      "porsi": 0.583,
      "lcoe": null,
      "mekanisme": {
-      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI",
-      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet harvested by METI"
+      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum tersedia",
+      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet available"
      }
     },
     {
@@ -4880,8 +4862,8 @@
      "porsi": 15.666,
      "lcoe": null,
      "mekanisme": {
-      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI",
-      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet harvested by METI"
+      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum tersedia",
+      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet available"
      }
     },
     {
@@ -4893,8 +4875,8 @@
      "porsi": 4.663,
      "lcoe": null,
      "mekanisme": {
-      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum dipanen METI",
-      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet harvested by METI"
+      "id": "Porsi bayu 2025 dari Ember via Our World in Data; mekanisme dukungan belum tersedia",
+      "en": "Wind share 2025 from Ember via Our World in Data; support scheme not yet available"
      }
     }
    ],
@@ -5323,7 +5305,7 @@
     "etp1",
     "esdm_sidrap",
     "wiki_ltwp",
-    "antara_sk"
+    "zb_sk"
    ],
    "paragraf": [
     {
@@ -5368,7 +5350,7 @@
     "wiki_ltwp",
     "ci_h4",
     "cms_ar6",
-    "antara_sk"
+    "zb_sk"
    ],
    "kolom": [
     {
@@ -5414,8 +5396,8 @@
       "en": "Projects in conservation areas"
      },
      "sisi_a": {
-      "id": "Pemkab Sukabumi mendukung perizinan dan tata ruang untuk PLTB di Ciemas",
-      "en": "Sukabumi regency supports permits and zoning for the Ciemas wind farm"
+      "id": "pengembang PLTB di Ciemas menggagas pusat wisata petualangan bersama geopark",
+      "en": "the Ciemas wind developer proposes an adventure tourism centre with the geopark"
      },
      "sisi_b": {
       "id": "ETP mewajibkan telaah dampak biodiversitas dan kawasan konservasi sebelum tapak dipilih",
@@ -5562,8 +5544,8 @@
       "en": "METI calculation 2030 (EST)"
      },
      "target": {
-      "id": "Sekitar 612 MW bila proyek RUPTL 2025-2034 yang ber-COD sampai 2030 terealisasi",
-      "en": "About 612 MW if RUPTL 2025-2034 projects reaching COD by 2030 are delivered"
+      "id": "Sekitar 532 MW bila proyek RUPTL 2025-2034 yang ber-COD sampai 2030 terealisasi",
+      "en": "About 532 MW if RUPTL 2025-2034 projects reaching COD by 2030 are delivered"
      },
      "realisasi": {
       "id": "Belum terealisasi; 152,3 MW terpasang 2024",
@@ -5576,8 +5558,8 @@
       "en": "METI calculation 2045 (EST)"
      },
      "target": {
-      "id": "Sekitar 31.449 MW (interpolasi lurus 2034 ke 2060); tidak ada target resmi 2045",
-      "en": "About 31,449 MW (straight-line interpolation 2034 to 2060); no official 2045 target"
+      "id": "Sekitar 31.403 MW (interpolasi lurus 2034 ke 2060); tidak ada target resmi 2045",
+      "en": "About 31,403 MW (straight-line interpolation 2034 to 2060); no official 2045 target"
      },
      "realisasi": {
       "id": "Tidak berlaku",
@@ -6015,12 +5997,12 @@
    "tipe": "teks",
    "paragraf": [
     {
-     "id": "Metode: angka resmi dan data repo dihitung ulang tanpa suntingan tangan (faktor kapasitas, rasio, investasi per MW diberi label EST). Teks kasus ditulis dari sumber web yang dibaca 2026-11-08 (UA METI-Network-research/0.1, robots dibaca, jeda 2 detik, berhenti pada 403/429); sumber yang gagal dibaca penuh (EastAfrican 403, Petromindo berbayar) hanya dipakai judulnya dan ditandai.",
-     "en": "Method: official figures and repo data are recomputed without hand edits (capacity factor, ratio, investment per MW are labelled EST). Case texts were written from web sources read on 2026-11-08 (METI-Network-research/0.1 UA, robots read, 2 second delay, stop on 403/429); sources that could not be read in full (EastAfrican 403, Petromindo paywall) are used by headline only and flagged."
+     "id": "Metode: angka resmi dan data METI dihitung ulang tanpa suntingan tangan (faktor kapasitas, rasio, investasi per MW diberi label EST). Teks kasus ditulis dari sumber web yang dibaca 2026-11-08; sumber yang tidak terbaca penuh (misalnya artikel berbayar) hanya dipakai judulnya dan ditandai.",
+     "en": "Method: official figures and repo data are recomputed without hand edits (capacity factor, ratio, investment per MW are labelled EST). Case texts were written from web sources read on 2026-11-08; sources that could not be read in full (for example paywalled articles) are used by headline only and flagged."
     },
     {
-     "id": "Celah: (1) kecepatan angin rata-rata per provinsi tidak tersedia terbuka (Global Wind Atlas tanpa API ringkasan; unduhan raster ratusan MB tidak dilakukan); (2) kapasitas serap EBT variabel per sistem PLN tidak ditemukan sebagai dokumen terbuka; (3) tarif dan nilai investasi Tolo, serta faktor kapasitas resmi, tidak ditemukan; (4) PLTB Samas (Bantul) dan Lombok Timur 115 MW: tidak ada sumber yang menunjukkan kegagalan atau kemajuan, jadi tidak dimasukkan sebagai kasus; (5) Thailand, India, Chile ditulis ringkas dari ringkasan pihak ketiga; (6) angka denda Lake Turkana berbeda antarsumber dan belum direkonsiliasi; (7) data GEM untuk proyek Indonesia punya koordinat dan status yang tidak cocok (lihat bab 10).",
-     "en": "Gaps: (1) mean wind speed per province is not openly available (Global Wind Atlas has no summary API; the raster download of hundreds of MB was not done); (2) variable renewable absorption capacity per PLN system was not found as an open document; (3) Tolo tariff and investment value, and official capacity factors, were not found; (4) PLTB Samas (Bantul) and Lombok Timur 115 MW: no source shows failure or progress, so they are not included as cases; (5) Thailand, India and Chile are written briefly from third-party summaries; (6) the Lake Turkana penalty figures differ across sources and are not reconciled; (7) GEM data for Indonesian projects have mismatched coordinates and status (see chapter 10)."
+     "id": "Celah: (1) kecepatan angin rata-rata per provinsi tidak tersedia terbuka (Global Wind Atlas tanpa API ringkasan; unduhan raster ratusan MB tidak dilakukan); (2) kapasitas serap EBT variabel per sistem PLN tidak ditemukan sebagai dokumen terbuka; (3) tarif dan nilai investasi Tolo, serta faktor kapasitas resmi, tidak ditemukan; (4) PLTB Samas (Bantul) dan Lombok Timur 115 MW: tidak ada sumber yang menunjukkan kegagalan atau kemajuan, jadi tidak dimasukkan sebagai kasus; (5) Thailand, India, Chile ditulis ringkas dari ringkasan pihak ketiga; (6) angka denda Lake Turkana berbeda antarsumber dan belum direkonsiliasi; (7) data GEM untuk proyek Indonesia punya koordinat dan status yang tidak cocok (lihat bab “Proyek”).",
+     "en": "Gaps: (1) mean wind speed per province is not openly available (Global Wind Atlas has no summary API; the raster download of hundreds of MB was not done); (2) variable renewable absorption capacity per PLN system was not found as an open document; (3) Tolo tariff and investment value, and official capacity factors, were not found; (4) PLTB Samas (Bantul) and Lombok Timur 115 MW: no source shows failure or progress, so they are not included as cases; (5) Thailand, India and Chile are written briefly from third-party summaries; (6) the Lake Turkana penalty figures differ across sources and are not reconciled; (7) GEM data for Indonesian projects have mismatched coordinates and status (see the chapter “Projects”)."
     }
    ]
   },
@@ -6445,8 +6427,8 @@
      ],
      "pelajaran": [
       {
-       "id": "Analisis METI (Hipotesis): Sumber angin kelas dunia tidak cukup: tanpa jalur transmisi tepat waktu, hasilnya menjadi denda (lihat bab 40).",
-       "en": "METI analysis (Hypothesis): A world-class wind resource is not enough: without timely transmission it becomes a penalty (see chapter 40)."
+       "id": "Analisis METI (Hipotesis): Sumber angin kelas dunia tidak cukup: tanpa jalur transmisi tepat waktu, hasilnya menjadi denda (lihat bab “Proyek gagal, mangkrak, atau mundur”).",
+       "en": "METI analysis (Hypothesis): A world-class wind resource is not enough: without timely transmission it becomes a penalty (see the chapter “Failed, stalled, or delayed projects”)."
       }
      ],
      "faktor": {
@@ -6543,8 +6525,8 @@
      ],
      "pelajaran": [
       {
-       "id": "Analisis METI (Hipotesis): Tarif tetap yang cepat bisa memicu pembangunan massal, tetapi harus disinkronkan dengan transmisi (lihat kegagalan Vietnam, bab 40).",
-       "en": "METI analysis (Hypothesis): A fast fixed tariff can trigger mass build-out but must be synchronised with transmission (see Vietnam failure, chapter 40)."
+       "id": "Analisis METI (Hipotesis): Tarif tetap yang cepat bisa memicu pembangunan massal, tetapi harus disinkronkan dengan transmisi (lihat kegagalan Vietnam, bab “Proyek gagal, mangkrak, atau mundur”).",
+       "en": "METI analysis (Hypothesis): A fast fixed tariff can trigger mass build-out but must be synchronised with transmission (see Vietnam failure, the chapter “Failed, stalled, or delayed projects”)."
       }
      ],
      "faktor": {
@@ -6992,8 +6974,8 @@
         "en": "Capacity proposed"
        },
        "nilai": {
-        "id": "60 MW lalu diminta 150 MW (Juni 2023)",
-        "en": "60 MW, then 150 MW requested (June 2023)"
+        "id": "150 MW; kuota sebesar itu masih diupayakan (Maret 2023)",
+        "en": "150 MW; a quota of that size was still being sought (March 2023)"
        }
       },
       {
@@ -7033,10 +7015,10 @@
        }
       },
       {
-       "tanggal": "2023-06-06",
+       "tanggal": "2023-03-04",
        "teks": {
-        "id": "Pemkab Sukabumi mendukung permintaan UPC menaikkan kuota dari 60 ke 150 MW; lokasi di kawasan UNESCO Global Geopark Ciletuh-Palabuhanratu.",
-        "en": "Sukabumi regency backs UPC request to raise the quota from 60 to 150 MW; site inside the UNESCO Global Geopark Ciletuh-Palabuhanratu."
+        "id": "UPC Sukabumi Bayu Energi dan PTPN VIII memperpanjang kerja sama dan mengupayakan kuota 150 MW; proyek dikaitkan dengan UNESCO Global Geopark Ciletuh-Palabuhanratu.",
+        "en": "UPC Sukabumi Bayu Energi and PTPN VIII extend their cooperation and seek a 150 MW quota; the project is linked to the UNESCO Global Geopark Ciletuh-Palabuhanratu."
        }
       },
       {
@@ -7064,13 +7046,13 @@
        "en": "Grid: a sub-transmission line of more than 20 km to a substation that must have a free feeder (ETP)."
       },
       {
-       "id": "Lahan dan tata ruang: lokasi di dalam kawasan geopark UNESCO sehingga perizinan dan tata ruang menjadi kunci (ANTARA).",
-       "en": "Land and spatial plan: site inside a UNESCO geopark, so permits and zoning are decisive (ANTARA)."
+       "id": "Lahan dan tata ruang: lokasi di dalam kawasan geopark UNESCO sehingga perizinan dan tata ruang menjadi kunci.",
+       "en": "Land and spatial plan: site inside a UNESCO geopark, so permits and zoning are decisive."
       }
      ],
      "terdampak": {
-      "id": "Sistem Jawa-Bali yang butuh pasokan terbarukan, pengembang yang menanggung biaya pengembangan sejak 2015, dan pemda yang sudah memberi dukungan perizinan.",
-      "en": "The Java-Bali system that needs renewable supply, a developer bearing development costs since 2015, and the local government that has offered permitting support."
+      "id": "Sistem Jawa-Bali yang butuh pasokan terbarukan, pengembang yang menanggung biaya pengembangan sejak 2015, dan pemilik lahan mitra (PTPN VIII).",
+      "en": "The Java-Bali system that needs renewable supply, a developer bearing development costs since 2015, and the land partner (PTPN VIII)."
      },
      "seharusnya": {
       "id": "Analisis METI (Hipotesis): PLN dan ESDM menyatakan jelas apakah Sukabumi masuk jalur pengadaan atau tidak, dan memilih jalur lelang atau penunjukan agar investor tidak menunggu tanpa kepastian.",
@@ -7078,8 +7060,8 @@
      },
      "tanda_bahaya": [
       {
-       "id": "Kuota diminta naik tanpa PPA dan tanpa slot RUPTL.",
-       "en": "Quota raised without a PPA and without a RUPTL slot."
+       "id": "Kuota diupayakan tanpa PPA dan tanpa slot RUPTL.",
+       "en": "Quota sought without a PPA and without a RUPTL slot."
       },
       {
        "id": "Target selesai (2024 menurut pemberitaan) lewat tanpa konstruksi.",
@@ -7093,7 +7075,7 @@
      },
      "sumber": [
       "iir_sk",
-      "antara_sk",
+      "zb_sk",
       "etp1",
       "ruptl"
      ],
@@ -8045,8 +8027,8 @@
      "peran": "meti",
      "tahap": "lokasi",
      "teks": {
-      "id": "Pertahankan direktori proyek bayu dan tandai data yang tidak cocok (lihat bab 10).",
-      "en": "Maintain the wind project directory and flag mismatched data (see chapter 10)."
+      "id": "Pertahankan direktori proyek bayu dan tandai data yang tidak cocok (lihat bab “Proyek”).",
+      "en": "Maintain the wind project directory and flag mismatched data (see the chapter “Projects”)."
      },
      "dasar": "meti"
     },
@@ -8063,8 +8045,8 @@
      "peran": "meti",
      "tahap": "operasi",
      "teks": {
-      "id": "Terima koreksi dan hak jawab pada bab 40 dan perbarui kasus bila ada sumber baru.",
-      "en": "Accept corrections and rights of reply on chapter 40 and update cases when new sources appear."
+      "id": "Terima koreksi dan hak jawab pada bab “Proyek gagal, mangkrak, atau mundur” dan perbarui kasus bila ada sumber baru.",
+      "en": "Accept corrections and rights of reply on the chapter “Failed, stalled, or delayed projects” and update cases when new sources appear."
      },
      "dasar": "meti"
     }
@@ -8085,7 +8067,7 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek bayu dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Hibrida dan desa, Utilitas. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek bayu dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Hibrida dan desa, Utilitas. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a bayu project from idea to commercial operation (COD), stage by stage, for these scales: Hibrida dan desa, Utilitas. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
@@ -8916,8 +8898,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -9427,12 +9409,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif B-2 -, B-3 -, R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala -); umur proyek 25 tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; B-2 tariff -, B-3 -, R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale ; project life 25 years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI; umur proyek 25 tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale ; project life 25 years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

@@ -10,18 +10,20 @@
   "Toyota Tsusho": [],
   "Mitsui & Co": [
    {
-    "url": "https://www.antaranews.com/berita/5296768/optimus-technologies-dan-mitsui-co-melaksanakan-nota-kesepahaman-strategis-untuk-distribusi-solusi-biodiesel-ke-seluruh-dunia",
-    "judul": "Optimus Technologies dan Mitsui & Co. Melaksanakan Nota Kesepahaman Strategis untuk Distribusi Solusi Biodiesel ke Seluruh Dunia",
-    "tanggal": "2025-12-10"
+    "url": "https://www.prnewswire.com/news-releases/optimus-technologies-and-mitsui--co-execute-strategic-mou-for-global-distribution-of-biodiesel-solutions-302636608.html",
+    "judul": "Optimus Technologies and Mitsui & Co. execute strategic MoU for global distribution of biodiesel solutions",
+    "tanggal": "2025-12-09",
+    "media": "PR Newswire (Optimus Technologies)"
    }
   ],
   "Sojitz Corporation": [],
   "J-Power (Electric Power Development)": [],
   "Idemitsu Kosan": [
    {
-    "url": "https://www.antaranews.com/berita/4406481/idemitsu-kosan-bakal-genjot-investasi-di-china-barat-daya",
-    "judul": "Idemitsu Kosan bakal genjot investasi di China barat daya",
-    "tanggal": "2024-10-18"
+    "url": "https://eng.yidaiyilu.gov.cn/p/0MEJ2SGS.html",
+    "judul": "Fortune Global 500 company to boost investment in SW China",
+    "tanggal": "2024-10-18",
+    "media": "Belt and Road Portal (Xinhua)"
    }
   ],
   "ENEOS": [],
@@ -35,14 +37,16 @@
   "Gentari": [],
   "Keppel": [
    {
-    "url": "https://www.antaranews.com/berita/5527895/midea-dan-keppel-berkolaborasi-mengembangkan-solusi-sistem-pendingin-modular-berbasiskan-ai-di-asia",
-    "judul": "Midea dan Keppel Berkolaborasi Mengembangkan Solusi Sistem Pendingin Modular Berbasiskan AI di Asia",
-    "tanggal": "2026-04-15"
+    "url": "https://www.keppel.com/infrastructure/news-item.aspx?aid=20443",
+    "judul": "Keppel and Midea partner to collaborate on AI-enabled modular cooling solutions opportunities across Asia",
+    "tanggal": "2026-04-13",
+    "media": "Keppel"
    },
    {
-    "url": "https://www.antaranews.com/berita/3239045/pertamina-nre-keppel-infrastructure-chevron-eksplorasi-hidrogen-hijau",
-    "judul": "Pertamina NRE-Keppel Infrastructure-Chevron eksplorasi hidrogen hijau",
-    "tanggal": "2022-11-12"
+    "url": "https://www.energyglobal.com/other-renewables/11112022/pertamina-keppel-infrastructure-and-chevron-sign-agreement-to-explore-development-of-green-hydrogen-and-ammonia-projects-in-indonesia",
+    "judul": "Pertamina, Keppel Infrastructure, and Chevron sign agreement to explore development of green hydrogen and ammonia projects in Indonesia",
+    "tanggal": "2022-11-11",
+    "media": "Energy Global"
    }
   ],
   "Shell": [],
@@ -60,48 +64,56 @@
   "Samsung SDI": [],
   "SK On": [
    {
-    "url": "https://www.antaranews.com/berita/5410850/sk-innovation-es-akan-mendukung-pengembangan-wirausahawan-muda-di-bidang-energi-dan-lingkungan-di-indonesia",
-    "judul": "SK Innovation E&S akan mendukung pengembangan wirausahawan muda di bidang energi dan lingkungan di Indonesia",
-    "tanggal": "2026-02-11"
+    "url": "https://www.prnewswire.com/apac/news-releases/sk-innovation-es-nurtures-young-entrepreneurs-in-indonesias-energy-and-environment-sectors-302684990.html",
+    "judul": "SK Innovation E&S Nurtures Young Entrepreneurs in Indonesia's Energy and Environment Sectors",
+    "tanggal": "2026-02-11",
+    "media": "PR Newswire (SK Innovation E&S)"
    }
   ],
   "Tesla": [],
   "Fluence Energy": [],
   "Wartsila": [
    {
-    "url": "https://www.antaranews.com/berita/5272437/pln-indonesia-power-dan-wartsila-perkuat-keandalan-pembangkit-melalui-penandatanganan-suplemen-kontrak",
-    "judul": "PLN Indonesia Power dan Wartsila Perkuat Keandalan Pembangkit Melalui Penandatanganan Suplemen Kontrak",
-    "tanggal": "2025-11-28"
+    "url": "https://wartaekonomi.co.id/read592124/tingkatkan-keandalan-pembangkit-pln-ip-gandeng-wartsila-untuk-dukungan-teknologi-dan-pemeliharaan",
+    "judul": "Tingkatkan Keandalan Pembangkit, PLN IP Gandeng Wartsila untuk Dukungan Teknologi dan Pemeliharaan",
+    "tanggal": "2025-12-02",
+    "media": "Warta Ekonomi"
    },
    {
-    "url": "https://www.antaranews.com/berita/4819545/wartsila-dan-itb-latih-mahasiswa-soal-stabilitas-sistem-kelistrikan",
-    "judul": "Wartsila dan ITB latih mahasiswa soal stabilitas sistem kelistrikan",
-    "tanggal": "2025-05-07"
+    "url": "https://www.wartsila.com/idn/media/local-news/07-05-2025-kolaborasi-wartsila-dan-itb-gelar-workshop-stabilitas-sistem-kelistrikan-untuk-mendukung-transisi-energi-indonesia",
+    "judul": "Kolaborasi Wärtsilä dan ITB Gelar Workshop Stabilitas Sistem Kelistrikan untuk Mendukung Transisi Energi Indonesia",
+    "tanggal": "2025-05-07",
+    "media": "Wärtsilä"
    },
    {
-    "url": "https://www.antaranews.com/berita/4646097/wartsila-luncurkan-mesin-transisi-energi-terbaru-46ts",
-    "judul": "Wartsila luncurkan mesin transisi energi terbaru 46TS",
-    "tanggal": "2025-02-13"
+    "url": "https://www.wartsila.com/idn/media/local-news/13-02-2025-wartsila-memperkenalkan-mesin-generasi-terbaru-untuk-menyeimbangkan-energi-terbarukan-dan-meningkatkan-kinerja-pembangkit-listrik",
+    "judul": "Wärtsilä memperkenalkan mesin generasi terbaru untuk menyeimbangkan energi terbarukan dan meningkatkan kinerja pembangkit listrik",
+    "tanggal": "2025-02-13",
+    "media": "Wärtsilä"
    },
    {
-    "url": "https://www.antaranews.com/berita/4338563/wartsila-sebut-ri-butuh-sumber-daya-berbasis-gas-demi-kebutuhan-energi",
-    "judul": "Wartsila sebut RI butuh sumber daya berbasis gas demi kebutuhan energi",
-    "tanggal": "2024-09-17"
+    "url": "https://investor.id/business/373656/mempercepat-transisi-energi-terbarukan-di-indonesia",
+    "judul": "Mempercepat Transisi Energi Terbarukan di Indonesia",
+    "tanggal": "2024-09-17",
+    "media": "Investor Daily"
    },
    {
-    "url": "https://www.antaranews.com/berita/4226183/wartsila-ebt-harus-sediakan-89-persen-pasokan-listrik-demi-capai-nze",
-    "judul": "Wartsila: EBT harus sediakan 89 persen pasokan listrik demi capai NZE",
-    "tanggal": "2024-07-30"
+    "url": "https://iabcindonesia.com/tag/net-zero-emission/",
+    "judul": "IABC Webinar Sustainability & ESG Series: Menilik Perkembangan Komitmen Keberlanjutan di Indonesia untuk Target Net Zero Emission (NZE)",
+    "tanggal": "2024-07-16",
+    "media": "IABC Indonesia"
    },
    {
-    "url": "https://www.antaranews.com/berita/4226115/wartsila-luncurkan-mesin-pembangkit-listrik-berbahan-bakar-hidrogen",
-    "judul": "Wartsila luncurkan mesin pembangkit listrik berbahan bakar hidrogen",
-    "tanggal": "2024-07-30"
+    "url": "https://www.wartsila.com/media/news/18-06-2024-wartsila-launches-world-s-first-large-scale-100-hydrogen-ready-engine-power-plant-3464281",
+    "judul": "Wärtsilä launches world's first large-scale 100% hydrogen-ready engine power plant",
+    "tanggal": "2024-06-18",
+    "media": "Wärtsilä"
    },
    {
-    "url": "https://www.antaranews.com/berita/3850125/wartsila-pasok-genset-untuk-dua-pembangkit-listrik-di-indonesia",
-    "judul": "Wartsila pasok genset untuk dua pembangkit listrik di Indonesia",
-    "tanggal": "2023-12-01"
+    "url": "https://www.wartsila.com/media/news/30-11-2023-wartsila-contracted-to-supply-two-30-mw-power-plants-for-indonesian-state-owned-utility-3366454",
+    "judul": "Wärtsilä contracted to supply two 30 MW power plants for Indonesian state-owned utility",
+    "tanggal": "2023-11-30",
+    "media": "Wärtsilä"
    }
   ],
   "Nordex": [],
@@ -109,102 +121,119 @@
   "Suzlon": [],
   "Siemens Energy": [
    {
-    "url": "https://www.antaranews.com/berita/4263891/pertamina-siemens-energy-siap-wujudkan-transisi-energi-berkelanjutan",
-    "judul": "Pertamina-Siemens Energy siap wujudkan transisi energi berkelanjutan",
-    "tanggal": "2024-08-15"
+    "url": "https://www.cnbcindonesia.com/news/20240814111237-4-562929/pertamina-siemens-energy-siap-wujudkan-transisi-energi-berkelanjutan",
+    "judul": "Pertamina-Siemens Energy Siap Wujudkan Transisi Energi Berkelanjutan",
+    "tanggal": "2024-08-14",
+    "media": "CNBC Indonesia"
    }
   ],
   "GE Vernova": [
    {
-    "url": "https://www.antaranews.com/berita/5225861/toshiba-dan-ge-vernova-tandatangani-mou-untuk-percepat-penurunan-emisi-karbon-dan-tingkatkan-efisiensi-pembangkit-listrik-tenaga-gas-dan-uap",
-    "judul": "Toshiba dan GE Vernova Tandatangani MoU untuk Percepat Penurunan Emisi Karbon dan Tingkatkan Efisiensi Pembangkit Listrik Tenaga Gas dan Uap",
-    "tanggal": "2025-11-07"
+    "url": "https://asia.toshiba.com/press-release/english/toshiba-and-ge-vernova-sign-mou-to-advance-carbon-reduction-and-efficiency-for-gas-turbine-fired-power-plants-in-japan-and-other-parts-of-asia/",
+    "judul": "Toshiba and GE Vernova sign MoU to advance carbon reduction and efficiency for gas turbine fired power plants in Japan and other parts of Asia",
+    "tanggal": "2025-11-06",
+    "media": "Toshiba"
    },
    {
-    "url": "https://www.antaranews.com/berita/4109436/ge-vernova-fokus-bisnis-kelistrikan-dan-dekarbonisasi-di-indonesia",
-    "judul": "GE Vernova fokus bisnis kelistrikan dan dekarbonisasi di Indonesia",
-    "tanggal": "2024-05-17"
+    "url": "https://lestari.kompas.com/read/2024/05/19/094225886/wujudkan-transisi-energi-ge-vernova-fokus-kelistrikan-dan-dekarbonisasi",
+    "judul": "Wujudkan Transisi Energi, GE Vernova Fokus Kelistrikan dan Dekarbonisasi",
+    "tanggal": "2024-05-19",
+    "media": "Kompas.com"
    }
   ],
   "Hitachi Energy": [
    {
-    "url": "https://www.antaranews.com/berita/5148929/hitachi-energy-pacu-otomasi-jaringan-listrik-transisi-energi-bersih",
-    "judul": "Hitachi Energy pacu otomasi jaringan listrik, transisi energi bersih",
-    "tanggal": "2025-10-02"
+    "url": "https://www.metrotvnews.com/read/b3JCp64m-hitachi-energy-dorong-transformasi-jaringan-listrik-untuk-energi-berkelanjutan",
+    "judul": "Hitachi Energy Dorong Transformasi Jaringan Listrik untuk Energi Berkelanjutan",
+    "tanggal": "2025-10-01",
+    "media": "Metro TV"
    },
    {
-    "url": "https://www.antaranews.com/berita/3595632/kementerian-esdm-hitachi-teken-loi-pengembangan-teknologi-energi-hijau",
-    "judul": "Kementerian ESDM-Hitachi teken LoI pengembangan teknologi energi hijau",
-    "tanggal": "2023-06-19"
+    "url": "https://esdm.go.id/id/media-center/arsip-berita/kementerian-esdm-hitachi-energy-teken-loi-pengembangan-teknologi-energi-hijau",
+    "judul": "Kementerian ESDM - Hitachi Energy Teken LoI Pengembangan Teknologi Energi Hijau",
+    "tanggal": "2023-06-19",
+    "media": "Kementerian ESDM"
    },
    {
-    "url": "https://www.antaranews.com/berita/3358935/bertemu-ceo-hitachi-energy-menteri-esdm-jelaskan-transisi-energi-ri",
-    "judul": "Bertemu CEO Hitachi Energy, Menteri ESDM jelaskan transisi energi RI",
-    "tanggal": "2023-01-20"
+    "url": "https://esdm.go.id/id/media-center/arsip-berita/selepas-agenda-wef-menteri-esdm-diterima-ceo-hitachi-energy",
+    "judul": "Selepas Agenda WEF, Menteri ESDM Diterima CEO Hitachi Energy",
+    "tanggal": "2023-01-20",
+    "media": "Kementerian ESDM"
    }
   ],
   "ABB": [
    {
-    "url": "https://www.antaranews.com/berita/5438430/abb-sebut-sdm-investasi-utama-pengembangan-teknologi-otomatisasi",
-    "judul": "ABB sebut SDM investasi utama pengembangan teknologi otomatisasi",
-    "tanggal": "2026-02-26"
+    "url": "https://www.metrotvnews.com/read/kBVCMjQM-adopsi-teknologi-jadi-langkah-nyata-peningkatan-daya-saing-tenaga-kerja",
+    "judul": "Adopsi Teknologi Jadi Langkah Nyata Peningkatan Daya Saing Tenaga Kerja (ABB Motion)",
+    "tanggal": "2026-02-12",
+    "media": "Metro TV"
    },
    {
-    "url": "https://www.antaranews.com/berita/5316109/barito-group-abb-modernisasi-pltpb-wayang-windu-perkuat-suplai-energi",
-    "judul": "Barito Group, ABB modernisasi PLTPB Wayang Windu perkuat suplai energi",
-    "tanggal": "2025-12-21"
+    "url": "https://industri.kontan.co.id/news/seg-dan-abb-tingkatkan-kapasitas-panas-bumi-pembangkit-listrik-wayang-windu",
+    "judul": "SEG dan ABB Tingkatkan Kapasitas Panas Bumi Pembangkit Listrik Wayang Windu",
+    "tanggal": "2025-12-18",
+    "media": "Kontan"
    },
    {
-    "url": "https://www.antaranews.com/berita/4689005/abb-soroti-kompleksitas-transisi-energi-di-indonesia",
-    "judul": "ABB soroti kompleksitas transisi energi di Indonesia",
-    "tanggal": "2025-03-05"
+    "url": "https://industri.kontan.co.id/news/dukung-transisi-energi-abb-fokus-modernisasi-pembangkit-listrik-di-indonesia",
+    "judul": "Dukung Transisi Energi, ABB Fokus Modernisasi Pembangkit Listrik di Indonesia",
+    "tanggal": "2025-03-05",
+    "media": "Kontan"
    },
    {
-    "url": "https://www.antaranews.com/berita/4688285/abb-bauran-ebt-indonesia-bergantung-pada-solusi-efisiensi-energi",
-    "judul": "ABB: Bauran EBT Indonesia bergantung pada solusi efisiensi energi",
-    "tanggal": "2025-03-04"
+    "url": "https://petrominer.com/solusi-abb-dukung-target-transisi-energi-indonesia/",
+    "judul": "Solusi ABB Dukung Target Transisi Energi Indonesia",
+    "tanggal": "2025-03-05",
+    "media": "Petrominer"
    }
   ],
   "Schneider Electric": [],
   "Huawei Digital Power": [
    {
-    "url": "https://www.antaranews.com/berita/5828223/huawei-gelar-ajang-7th-global-installer-summit-hadirkan-instalatur-terbaik-perkuat-ekosistem-energi-yang-baru-untuk-rumah",
-    "judul": "Huawei Gelar Ajang 7th Global Installer Summit, Hadirkan Instalatur Terbaik, Perkuat Ekosistem Energi yang Baru untuk Rumah",
-    "tanggal": "2026-11-03"
+    "url": "https://www.chinadailyhk.com/article/643085",
+    "judul": "Huawei's 7th Global Installer Summit: Meeting the Best Installers, Building New Home Energy Ecosystem for a Greener Future",
+    "tanggal": "2026-11-09",
+    "media": "China Daily HK"
    },
    {
-    "url": "https://www.antaranews.com/berita/5758307/huawei-paparkan-enam-proyek-percontohan-ketenagalistrikan-global-bangun-sistem-baru-dengan-sinergi-ai-dan-energi",
-    "judul": "Huawei Paparkan Enam Proyek Percontohan Ketenagalistrikan Global, Bangun Sistem Baru dengan Sinergi AI dan Energi",
-    "tanggal": "2026-09-25"
+    "url": "https://www.huawei.com/en/news/2026/9/hc-power-six-showcase",
+    "judul": "Huawei Unveils Six Global Power Showcases, Unlocking a New Power System with AI-Energy Synergy",
+    "tanggal": "2026-09-18",
+    "media": "Huawei"
    },
    {
-    "url": "https://www.antaranews.com/berita/5654441/huawei-luncurkan-strategi-grid-forming-terbaru-untuk-mendukung-sistem-kelistrikan-masa-depan-di-ajang-the-smarter-e-2026",
-    "judul": "Huawei Luncurkan Strategi \"Grid-Forming\" Terbaru untuk Mendukung Sistem Kelistrikan Masa Depan di Ajang The Smarter E 2026",
-    "tanggal": "2026-07-17"
+    "url": "https://www.prnewswire.com/apac/news-releases/huawei-launches-the-latest-grid-forming-strategy-for-future-power-systems-at-the-smarter-e-2026-302827354.html",
+    "judul": "Huawei Launches the latest Grid-Forming Strategy for Future Power Systems at The Smarter E 2026",
+    "tanggal": "2026-07-16",
+    "media": "PR Newswire (Huawei)"
    }
   ],
   "SMA Solar Technology": [],
   "Fuji Electric": [],
   "Mitsubishi Heavy Industries": [
    {
-    "url": "https://www.antaranews.com/berita/3306823/mitsubishi-power-terima-pesanan-pltp-55-mw-dari-pertamina",
-    "judul": "Mitsubishi Power terima pesanan PLTP 55 MW dari Pertamina",
-    "tanggal": "2022-12-15"
+    "url": "https://power.mhi.com/news/20221205.html",
+    "judul": "Mitsubishi Power Receives 55MW Geothermal Power Plant Order from Pertamina",
+    "tanggal": "2022-12-05",
+    "media": "Mitsubishi Power"
    },
    {
-    "url": "https://www.antaranews.com/berita/2693689/mitsubishi-heavy-industries-dan-itb-dorong-dekarbonisasi",
-    "judul": "Mitsubishi Heavy Industries dan ITB dorong dekarbonisasi",
-    "tanggal": "2022-02-09"
+    "url": "https://www.mhi.com/news/22020902.html",
+    "judul": "Mitsubishi Heavy Industries and Institut Teknologi Bandung Extend Collaboration to Drive Decarbonization in Indonesia",
+    "tanggal": "2022-02-09",
+    "media": "Mitsubishi Heavy Industries"
    },
    {
-    "url": "https://www.antaranews.com/berita/1872444/mitsubishi-power-terima-pesanan-untuk-tingkatkan-fasilitas-pltp-makban-filipina",
-    "judul": "Mitsubishi Power terima pesanan untuk tingkatkan fasilitas PLTP Makban Filipina",
-    "tanggal": "2020-12-02"
+    "url": "https://power.mhi.com/news/20201201.html",
+    "judul": "Mitsubishi Power Receives Order for Facility Upgrade at the Makban Geothermal Power Plant in the Philippines",
+    "tanggal": "2020-12-01",
+    "media": "Mitsubishi Power"
    },
    {
-    "url": "https://www.antaranews.com/berita/1699822/mitsubishi-power-dimapankan-dengan-komitmen-baru-untuk-mentransformasi-sistem-energi-di-seluruh-dunia",
-    "judul": "Mitsubishi Power dimapankan dengan komitmen baru untuk mentransformasi sistem energi di seluruh dunia",
-    "tanggal": "2020-09-01"
+    "url": "https://power.mhi.com/news/20200901.html",
+    "judul": "Mitsubishi Power Established with Renewed Commitment to Transforming Energy Systems Around the World",
+    "tanggal": "2020-09-01",
+    "media": "Mitsubishi Power"
    }
   ],
   "Ansaldo Energia": [],

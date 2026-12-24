@@ -36,7 +36,7 @@
  ],
  "meta": {
   "jumlah": 20,
-  "jumlah_operasi": 14,
+  "jumlah_operasi": 15,
   "jumlah_smelter_nikel": 13,
   "nikel_ton_operasi": 586966,
   "nikel_ton_konstruksi": 114000,
@@ -1789,14 +1789,10 @@
    "jenis": "sel",
    "produk": "Sel baterai",
    "kapasitas": {
-    "nilai": null,
+    "nilai": 6.9,
     "satuan": "GWh/tahun",
-    "jenis": "rencana",
-    "rentang": [
-     6.9,
-     15
-    ],
-    "ket": "Fase awal 6,9 GWh dengan rencana naik sampai 15 GWh; status operasi atau peresmian belum terkonfirmasi"
+    "jenis": "terpasang",
+    "ket": "Diresmikan 9 Desember 2026; rencana naik ke 15 GWh"
    },
    "ton_logam_tahun": null,
    "teknologi": "Sel baterai litium",
@@ -1823,7 +1819,7 @@
      "korporat": null
     }
    ],
-   "status": "konstruksi",
+   "status": "operasi",
    "ket_status": null,
    "tahun": 2026,
    "lat": -6.37,
@@ -1848,6 +1844,10 @@
    "org_id": null,
    "tingkat_bukti": "laporan-publik",
    "sumber": [
+    {
+     "judul": "Investortrust: Prabowo resmikan pabrik baterai CATIB di Karawang, kapasitas awal 6,9 GWh (9 Desember 2026)",
+     "url": "https://investortrust.id/business/125124/prabowo-resmikan-pabrik-baterai-catib-di-karawang-kapasitas-awal-6-9-gwh"
+    },
     {
      "judul": "PR Newswire: CATL dan mitra groundbreaking proyek baterai Indonesia",
      "url": "https://tools.prnewswire.com/en-us/live/20823/release/20250701EN22046"
@@ -2019,7 +2019,7 @@
    "lat": 0.91,
    "lng": 104.65,
    "zona": "bintan",
-   "kawasan_id": "ki_kabil_dir",
+   "kawasan_id": null,
    "provinsi": "Kepulauan Riau",
    "kode_prov": "21",
    "sumber_listrik": "captive-pltu",

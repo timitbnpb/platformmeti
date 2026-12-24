@@ -1,6 +1,6 @@
 /* /saya: kartu ringkasan perubahan data (B60), deterministik dan tanpa model. Sumber utama /data/perubahan_data.json (B51, beda
    antarpotret); bila belum ada, /data/beranda_rinci.json ("minggu": tujuh hari sampai tanggal potret, bukan sampai hari ini). */
-import { t, tanggal, angka, bahasa } from "/i18n.js";
+import { t, ada, tanggal, angka, bahasaData } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
 
@@ -34,7 +34,8 @@ function kartuHtml(r) {
 
 function potretHtml(r) {
   const cacahHtml = (x) => esc(t("syr.cacah", { baru: angka(x.baru || 0), berubah: angka(x.berubah || 0), hilang: angka(x.hilang || 0) }));
-  const barisHtml = (k) => `<li><span class="sy-tgl">${ikon("tabel", 14)}</span><span class="sy-baru-tx"><b>${esc(k.judul?.[bahasa()] || k.judul?.id || k.id)}</b><span>${cacahHtml(k)}</span></span></li>`;
+  const judul = (k) => { const f = "br2.kp." + String(k.berkas).replace(/\.json$/, ""); return ada(f) ? t(f) : k.judul?.[bahasaData()] || k.judul?.id || k.id; };   // sama dengan /baru
+  const barisHtml = (k) => `<li><span class="sy-tgl">${ikon("tabel", 14)}</span><span class="sy-baru-tx"><b>${esc(judul(k))}</b><span>${cacahHtml(k)}</span></span></li>`;
   return exHtml({ id: "syMinggu", ikon: "linimasa", topik: t("syr.p.topik"), judulHtml: esc(t("syr.p.judul", { n: angka(r.kumpulan.length) })), subHtml: `${esc(t("syr.p.sub", { acuan: tanggal(r.acuan), potret: tanggal(r.potret) }))} ${cacahHtml(r)}`,
     aksiHtml: `<a class="jm-tbl jm-tbl-kecil" href="/baru">${esc(t("syr.p.semua"))}</a>`, isiHtml: r.kumpulan.length ? `<ul class="sy-baru">${r.kumpulan.slice(0, 5).map((k) => barisHtml(k)).join("")}</ul>` : `<p>${esc(t("syr.p.kosong"))}</p>` });
 }

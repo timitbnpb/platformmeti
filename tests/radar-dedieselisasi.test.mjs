@@ -36,7 +36,7 @@ test('data PLTD sama dengan Statistik Ketenagalistrikan 2024 (tak mengarang)', (
 test('45 sistem terisolasi berurut BPP turun; proyek dedieselisasi RUPTL terhubung provinsi', () => {
   assert.equal(D.sistem_terisolasi.length, 45);
   for (let i = 1; i < D.sistem_terisolasi.length; i++) assert.ok(D.sistem_terisolasi[i - 1].bpp_rp_kwh >= D.sistem_terisolasi[i].bpp_rp_kwh);
-  assert.equal(D.baris.reduce((a, b) => a + b.proyek.length, 0), 7);
+  assert.equal(D.baris.reduce((a, b) => a + b.proyek.length, 0), 8); // termasuk PLTS Dedieselisasi Riau 6,5 MW (RUPTL hlm 637)
   const kepri = D.baris.find((b) => b.kode === '21'); assert.equal(kepri.proyek_mw, 15.6);
 });
 test('prioritas 0-100, dan tingkat tetap (tinggi/sedang/rendah)', () => {

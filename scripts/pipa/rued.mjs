@@ -43,12 +43,14 @@ const T = [
 ];
 
 export const TARGET = T;
+// Perda yang sudah digantikan tidak masuk baris (satu provinsi satu RUED berlaku); disimpan di riwayat.
+export const DIGANTIKAN = { 'perda-b134981-3-2019': 'perda-b356665-8-2025' };
 const EBT = ['plta', 'pltb', 'plt_bio', 'pltp', 'plts'];
 
 export function bangun() {
   const reg = new Map(bacaRef('public/data/regulasi.json').baris.map(b => [b.id, b]));
   const wil = new Map(bacaRef('public/data/wilayah.json').baris.map(b => [b.kode, b]));
-  const baris = T.map(([id, x25, xAkhir, thAkhir, jenis, kutipan, tinjau, tambah]) => {
+  const semua = T.map(([id, x25, xAkhir, thAkhir, jenis, kutipan, tinjau, tambah]) => {
     const r = reg.get(id);
     const prov = kodeProvinsi(r.instansi_penerbit.replace(/^Pemerintah Provinsi /, '').replace('Daerah Istimewa Yogyakarta', 'DI Yogyakarta').replace('Daerah Khusus Ibukota Jakarta', 'DKI Jakarta').replace('Bangka Belitung', 'Kepulauan Bangka Belitung'));
     if (!prov) throw new Error('provinsi tak dikenali: ' + r.instansi_penerbit);
@@ -64,16 +66,18 @@ export function bangun() {
       sumber_url: r.url_sumber, url_pdf: r.url_pdf, tanggal_periksa: TANGGAL, tingkat_bukti: 'resmi',
     };
   });
+  const baris = semua.filter(b => !DIGANTIKAN[b.perda_id]);
+  const riwayat = semua.filter(b => DIGANTIKAN[b.perda_id]).map(b => ({ kode: b.kode, provinsi: b.provinsi, perda: b.perda, perda_id: b.perda_id, digantikan_oleh: DIGANTIKAN[b.perda_id], sumber_url: b.sumber_url }));
   return {
     jenis: 'rued', sumber: 'Perda RUED provinsi, peraturan.bpk.go.id', tanggal_ambil: TANGGAL, tingkat_bukti: 'resmi', lisensi: 'dokumen peraturan (domain publik)',
-    jumlah: baris.length, dengan_target: baris.filter(b => b.target).length, baris,
+    jumlah: baris.length, dengan_target: baris.filter(b => b.target).length, baris, riwayat,
     meta: {
       catatan: 'Persentase = target peran/pangsa/bauran EBT dalam bauran energi (umumnya primer) menurut perda. Angka dibaca dari teks PDF dan dikutip; jenis: pasal | lampiran | pemodelan (hasil skenario) | ruen (salinan target nasional 23%/31%). Pembanding realisasi hanya kapasitas terpasang, bukan bauran energi.',
       celah: [
         `${baris.filter(b => !b.target).length} perda tanpa angka persentase di PDF (lampiran RUED-P tidak ikut atau hanya mengutip target nasional): ${baris.filter(b => !b.target).map(b => b.provinsi).join(', ')}.`,
         'Kapasitas per teknologi (MW) per provinsi TIDAK diekstrak: tabelnya berupa gambar/tabel lampiran dengan layout tidak seragam; hanya PLTS DKI (20/200 MW) yang tertulis di pasal.',
-        'Perda RUED 30 dokumen (29 provinsi; Kaltara dua perda). Belum ada: Sumatera Barat (Perda 11/2019 ada metadatanya tetapi PDF di esdm.sumbarprov.go.id kini membalas HTML SPA, tidak terunduh; tidak ada di peraturan.bpk.go.id), Sumatera Selatan, Kepulauan Riau, Maluku Utara, Papua, dan 4 provinsi Papua baru (Selatan, Tengah, Pegunungan, Barat Daya): perda tidak ditemukan di BPK maupun hasil cari web.',
-        'Riau 2050 = 46,64 (teks perda, huruf "empat puluh enam koma enam puluh empat"); panen lama memuat 44,63. Dikoreksi di wilayah.json lewat potret_wilayah.mjs (koreksiKandidat memakai rued.json). Kalimantan Utara: rued.json memuat Perda 3/2019 (tanpa angka, digantikan) dan Perda 8/2025 (berlaku, perlu_tinjau); wilayah.json memakai 8/2025.',
+        `Perda RUED yang berlaku ${baris.length} dokumen, satu per provinsi. Belum ada: Sumatera Barat (Perda 11/2019 ada metadatanya tetapi PDF di esdm.sumbarprov.go.id kini membalas HTML SPA, tidak terunduh; tidak ada di peraturan.bpk.go.id), Sumatera Selatan, Kepulauan Riau, Maluku Utara, Papua, dan 4 provinsi Papua baru (Selatan, Tengah, Pegunungan, Barat Daya): perda tidak ditemukan di BPK maupun hasil cari web.`,
+        'Riau 2050 = 46,64 (teks perda, huruf "empat puluh enam koma enam puluh empat"); panen lama memuat 44,63. Dikoreksi di wilayah.json lewat potret_wilayah.mjs (koreksiKandidat memakai rued.json). Kalimantan Utara: Perda 3/2019 (tanpa angka) digantikan Perda 8/2025 dan hanya tercatat di riwayat.',
         'Banyak PDF hasil OCR (Riau, NTT, Lampung, Sultra): kolom perlu_tinjau menandai bacaan yang rentan.',
       ],
     },

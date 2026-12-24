@@ -26,7 +26,7 @@ function tabReg() {
   const el = document.getElementById("hdr-r-reg"); if (!el) return;
   const rows = B.hd.rujukan.regulasi_ids.map((id) => (B.reg?.baris || []).find((r) => r.id === id)).filter(Boolean);
   tabel(el, { satuan: "hdr.u.reg", per: 8, urutAwal: 2, menurun: true, kolom: [
-    { label: t("hdr.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}/${r.tahun}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `${String(r.jenis).toUpperCase()} ${r.nomor}/${r.tahun}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
+    { label: t("hdr.c.peraturan"), v: (r) => `${r.jenis} ${nomorTahun(r)}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `${String(r.jenis).toUpperCase()} ${nomorTahun(r)}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
     { label: t("hdr.c.tentang"), v: (r) => r.judul, f: (r) => `<span class="rg3-teks">${esc(r.judul)}</span>` },
     { label: t("hdr.c.tahun"), num: true, v: (r) => r.tahun, f: (r) => esc(String(r.tahun)) },
     { label: t("hdr.c.status"), v: (r) => r.status, f: (r) => pil("hdr.rst.", r.status) },
@@ -34,6 +34,9 @@ function tabReg() {
     { label: t("hdr.c.bukti"), v: () => "", f: (r) => bukti("resmi", { sumber: r.instansi_penerbit || "JDIH", tanggal: r.tanggal_ambil || "" }) },
   ], baris: rows });
 }
+// Nomor yang sudah memuat tahun (mis. 09/PRT/M/2017) tidak diberi tahun lagi.
+const nomorTahun = (r) => (String(r.nomor).endsWith(`/${r.tahun}`) ? r.nomor : `${r.nomor}/${r.tahun}`);
+
 export function mulai(el) {
   if (!B.hd || !B.rup) { el.innerHTML = kosongTab("hdr.kosong"); return; }
   const R = baris(), mw = R.reduce((s, r) => s + (r.kapasitas_mw || 0), 0);

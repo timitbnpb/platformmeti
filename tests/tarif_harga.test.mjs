@@ -30,3 +30,10 @@ test('harga BBM tidak ada: tanpa sumber resmi terbaca baris dibuang, bukan diber
   assert.equal(d.baris.filter((x) => x.kelompok === 'harga_bbm').length, 0);
 });
 test('celah Q4 2026 dicatat', () => assert.ok(d.meta.celah.some((c) => c.includes('triwulan IV 2026'))));
+
+test('kalkulator PLTS atap: tarif triwulan berjalan masih berlaku saat data dibangun, R-1 tersedia', () => {
+  const h = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/plts_atap_hitung.json'), 'utf8'));
+  assert.ok(h.meta.tarif_terbaru >= h.dibangun_pada);
+  assert.ok(h.tarif.every((t) => t.berlaku_sampai >= h.dibangun_pada));
+  assert.equal(h.tarif.find((t) => t.golongan === 'R-1/TR 2.200 VA').tarif_idr_per_kwh, 1444.7);
+});

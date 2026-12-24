@@ -45,7 +45,11 @@ function daftarHtml() {
 }
 const segar = () => { const el = document.getElementById("skpDaftar"); if (el) el.innerHTML = daftarHtml(); };
 
+/* Belum ada sikap disahkan: tanpa ubin nol dan saringan, arahkan ke pandangan METI yang sudah terbit */
+const belumHtml = () => `<div class="jm-kosong" role="status">${ikon("bendera", 32)}<p>${esc(t("skp.kosong"))}</p><p>${esc(t("skp.belum.ket"))}</p><p><a class="jm-tbl" href="/kebijakan#masukan">${esc(t("skp.belum.arsip"))}</a> <a class="jm-tbl" href="/siaran-pers">${esc(t("skp.belum.siaran"))}</a></p></div>`;
+
 function gambar() {
+  if (!S.baris.length) { document.getElementById("skpUbin")?.replaceChildren(); akar.innerHTML = belumHtml(); return; }
   const berlaku = S.baris.filter((r) => r.status === "berlaku"), isuAda = [...new Set(S.baris.map((r) => r.isu))];
   khUbin("skpUbin", [{ ikon: "bendera", nilai: angka(berlaku.length), label: t("skp.u.berlaku") }, { ikon: "topik", nilai: angka(new Set(berlaku.map((r) => r.isu)).size), label: t("skp.u.isu") }, { ikon: "jejak", nilai: angka(S.baris.length - berlaku.length), label: t("skp.u.lama") }]);
   akar.innerHTML = `<section class="jm-ex" aria-labelledby="skpDaftarJ"><header class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey">${ikon("bendera", 14)}${esc(t("skp.daftar.ey"))}</span><h2 class="jm-ex-j" id="skpDaftarJ">${esc(t("skp.daftar.j"))}</h2><p class="jm-ex-sub">${esc(t("skp.daftar.sub"))}</p></div></header>

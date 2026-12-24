@@ -1,0 +1,2790 @@
+{
+ "laporan": [
+  {
+   "id": "iesr-ieto-2026",
+   "judul": "Indonesia Energy Transition Outlook 2026: Rhetoric or Reality, Aligning Economic Growth with Energy Transition",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-11",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2025/11/Indonesia-Energy-Transition-Outlook-IETO-2026-IESR.pdf",
+   "url_hal": "https://iesr.or.id/pustaka/indonesia-energy-transition-outlook-ieto-2026/",
+   "bahasa": "en",
+   "halaman": 146,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "surya",
+    "pembiayaan",
+    "jaringan",
+    "hidrogen",
+    "kendaraan-listrik",
+    "karbon",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Tinjauan tahunan IESR atas kemajuan transisi energi di sektor listrik, industri, transportasi, dan bangunan. Laporan menilai kemajuan masih lambat karena kebijakan tidak selaras, pendanaan terbatas, dan kelembagaan lemah.",
+    "en": "IESR's annual review of energy transition progress across power, industry, transport and buildings. It finds progress still slow because of inconsistent policy, limited finance and weak institutions.",
+    "zh": "IESR对电力、工业、交通和建筑领域能源转型进展的年度评估。报告认为政策不协调、资金有限和机构薄弱使进展依然缓慢。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "11,5",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam pembangkitan listrik on-grid Indonesia, 2024",
+      "en": "Renewable share of on-grid power generation in Indonesia, 2024",
+      "zh": "2024年印度尼西亚并网发电中可再生能源占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "16,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas pembangkit fosil Indonesia dalam RUPTL 2025-2034, proyeksi",
+      "en": "Additional fossil capacity planned for Indonesia in RUPTL 2025-2034, projection",
+      "zh": "印度尼西亚RUPTL 2025-2034计划新增的化石能源装机（预测）"
+     },
+     "tahun": "2034",
+     "jenis": "proyeksi",
+     "hlm": 12
+    },
+    {
+     "nilai": "1.023",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Subsidi bahan bakar fosil Indonesia 2022 sampai 2026 (sebagian proyeksi)",
+      "en": "Indonesian fossil fuel subsidies, 2022 to 2026 (partly projected)",
+      "zh": "2022至2026年印尼化石燃料补贴（部分为预测）"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "1,2",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Dana JETP yang disetujui dari komitmen 20 miliar dolar AS untuk Indonesia",
+      "en": "JETP funding approved out of USD 20 billion committed to Indonesia",
+      "zh": "JETP承诺的200亿美元中已批准的资金"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "14,6",
+     "satuan": "GWp",
+     "label": {
+      "id": "Kapasitas produksi modul surya Indonesia per September 2025",
+      "en": "Indonesian solar module manufacturing capacity as of September 2025",
+      "zh": "截至2025年9月印尼光伏组件产能"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "333",
+     "satuan": "GW",
+     "label": {
+      "id": "Proyek surya, bayu, dan mikrohidro siap komersial di Indonesia",
+      "en": "Commercial-ready solar, wind and micro hydro projects in Indonesia",
+      "zh": "印尼具备商业开发条件的太阳能、风能和微水电项目"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penggunaan energi terbarukan belum masuk rencana pasokan listrik secara memadai; RUPTL 2025-2034 masih menambah 16,6 GW pembangkit fosil, termasuk batu bara baru.",
+      "en": "Renewables are still poorly reflected in supply planning; the 2025-2034 business plan still adds 16.6 GW of fossil capacity, including new coal.",
+      "zh": "可再生能源在供电规划中体现不足；2025至2034年供电计划仍新增16.6吉瓦化石装机，包括新建煤电。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Pasar karbon Indonesia masih sangat kecil, dengan harga rata-rata jauh di bawah patokan global sehingga dampaknya pada pendanaan transisi minim.",
+      "en": "Indonesia's carbon market remains very small, with average prices far below global benchmarks, so it barely finances the transition.",
+      "zh": "印尼碳市场规模仍很小，均价远低于国际水平，对转型融资作用有限。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Biaya hidrogen hijau di Indonesia saat ini belum kompetitif tanpa insentif.",
+      "en": "Green hydrogen in Indonesia is not yet competitive without incentives.",
+      "zh": "在没有激励措施的情况下，印尼绿氢目前尚无竞争力。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Simulasi sistem 100% energi terbarukan berbasis surya dan baterai di Timor dan Sumbawa menunjukkan biaya pembangkitan bisa lebih rendah.",
+      "en": "Simulated 100% renewable systems based on solar and batteries in Timor and Sumbawa could lower generation costs.",
+      "zh": "对帝汶和松巴哇以太阳能加电池的100%可再生系统模拟显示，发电成本可降低。"
+     },
+     "hlm": 12
+    }
+   ]
+  },
+  {
+   "id": "iesr-iseo-2027",
+   "judul": "Indonesia Solar Energy Outlook 2027",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2026-11",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2026/11/Indonesia-SOlar-Energy-Outlook-2027_IESR.pdf",
+   "bahasa": "en",
+   "halaman": 68,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "jaringan",
+    "kebijakan",
+    "penyimpanan"
+   ],
+   "ringkas": {
+    "id": "Edisi ketiga pemantauan surya Indonesia: kapasitas terpasang, rantai pasok, dan jalur menuju program 100 GWp. Kesenjangan antara target dan rencana resmi masih sangat besar.",
+    "en": "Third edition of IESR's solar tracker covering installed capacity, supply chain and the path to the 100 GWp programme. The gap between the target and official plans remains very large.",
+    "zh": "第三版印尼太阳能跟踪报告，涵盖装机、供应链以及迈向100吉瓦峰值计划的路径。目标与官方规划之间差距依然很大。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "1,59",
+     "satuan": "GWp",
+     "label": {
+      "id": "Kapasitas surya terpasang di Indonesia, triwulan I 2026",
+      "en": "Installed solar capacity in Indonesia, Q1 2026",
+      "zh": "2026年第一季度印尼光伏装机"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "0,3",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi surya dalam total pembangkitan listrik Indonesia",
+      "en": "Solar share of total electricity generation in Indonesia",
+      "zh": "光伏在印尼总发电量中的占比"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "27",
+     "satuan": "GWp per tahun",
+     "label": {
+      "id": "Kapasitas produksi modul surya Indonesia 2026 (lebih dari separuhnya masih perlu diverifikasi)",
+      "en": "Indonesia solar module production capacity, 2026 (more than half still needs verification)",
+      "zh": "2026年印度尼西亚光伏组件产能（逾半数尚待核实）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "96,7",
+     "satuan": "GWp",
+     "label": {
+      "id": "Kapasitas surya Indonesia 2029 menurut model IESR, hanya bila semua jalur penyaluran berjalan termasuk tambahan pengadaan PLN 56 GWp, proyeksi",
+      "en": "Indonesia solar capacity in 2029 in the IESR model, only if every delivery channel works, including 56 GWp of extra PLN procurement, projection",
+      "zh": "IESR模型中2029年印度尼西亚光伏装机（须所有渠道落实，含PLN追加采购56 GWp，预测）"
+     },
+     "tahun": 2029,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "17,1",
+     "satuan": "GWp",
+     "label": {
+      "id": "Alokasi surya baru dalam RUPTL 2025-2034",
+      "en": "New solar allocated in the RUPTL 2025-2034 plan",
+      "zh": "2025至2034年供电计划中新增光伏"
+     },
+     "tahun": 2034,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "42,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Energi terbarukan dalam RUPTL 2025-2034, proyeksi",
+      "en": "Renewables in the RUPTL 2025-2034 plan, projection",
+      "zh": "2025至2034年供电计划中的可再生能源（预测）"
+     },
+     "tahun": 2034,
+     "jenis": "proyeksi",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Surya atap menyumbang sebagian besar tambahan kapasitas sejak akhir 2024, sementara surya captive tidak bertambah.",
+      "en": "Rooftop solar drove most of the capacity added since end-2024, while captive solar did not grow.",
+      "zh": "2024年底以来新增装机主要来自屋顶光伏，自备光伏没有增长。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Ekspor modul ke Amerika Serikat anjlok setelah bea masuk sementara Februari 2026, sehingga pasar dalam negeri perlu menjadi penopang industri.",
+      "en": "Module exports to the United States collapsed after preliminary duties in February 2026, so domestic demand needs to anchor manufacturing.",
+      "zh": "2026年2月美国初裁关税后对美组件出口骤降，需要国内需求支撑制造业。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Lima pengungkit harus bergerak bersama: permintaan, akses surya atap, pengadaan, jaringan, dan rantai pasok.",
+      "en": "Five enablers must move together: demand, rooftop access, procurement, grid and supply chain.",
+      "zh": "需求、屋顶接入、采购、电网和供应链五项条件须同步推进。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Baru sekitar 30 persen proyek surya RUPTL yang jatuh tempo 2025-2029 berjalan sesuai jadwal.",
+      "en": "Only about 30 percent of RUPTL solar projects due in 2025-2029 are on track.",
+      "zh": "2025至2029年到期的供电计划光伏项目仅约三成按期推进。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "iesr-ieto-2022",
+   "judul": "Indonesia Energy Transition Outlook 2022: Tracking Progress of Energy Transition in Indonesia, Aiming for Net-Zero Emissions by 2050",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2021-12",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2022/01/Indonesia-Energy-Transition-Outlook-2022-IESR-Digital-Version-.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2022/01/Indonesia-Energy-Transition-Outlook-2022-IESR-Digital-Version-.pdf",
+   "bahasa": "en",
+   "halaman": 122,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "surya",
+    "kendaraan-listrik",
+    "bioenergi",
+    "karbon",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Tinjauan IESR atas kemajuan transisi energi Indonesia pada 2021, mencakup listrik, transportasi, pembiayaan, dan daerah. Berguna sebagai titik awal untuk mengukur perubahan sesudahnya.",
+    "en": "IESR's review of Indonesia's energy transition in 2021, covering power, transport, finance and the regions. A useful baseline for measuring later change.",
+    "zh": "IESR对2021年印尼能源转型的评估，涵盖电力、交通、融资和地方层面，可作为衡量后续变化的基准。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "187",
+     "satuan": "unit",
+     "label": {
+      "id": "Stasiun pengisian kendaraan listrik umum di Indonesia, 2021 (target 572)",
+      "en": "Public EV charging stations in Indonesia, 2021 (target 572)",
+      "zh": "2021年印尼公共充电站数量（目标572座）"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "8,1",
+     "satuan": "juta kiloliter",
+     "label": {
+      "id": "Konsumsi biodiesel Indonesia sampai saat laporan disusun, 2021",
+      "en": "Indonesian biodiesel consumption reported in 2021",
+      "zh": "报告所载2021年印尼生物柴油消费量"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "30",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Pinjaman empat bank anggota IKBI untuk proyek energi terbarukan sampai triwulan I 2021",
+      "en": "Lending by four IKBI member banks to renewable projects as of Q1 2021",
+      "zh": "截至2021年第一季度四家银行对可再生项目放款"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "166",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Pinjaman dan penjaminan empat bank yang sama untuk proyek batu bara, 2018-2020",
+      "en": "Loans and underwriting by the same four banks to coal projects, 2018-2020",
+      "zh": "2018至2020年同四家银行对煤炭项目的贷款与承销"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "42.455",
+     "satuan": "ton CO2",
+     "label": {
+      "id": "Transaksi pada uji coba perdagangan emisi pembangkit batu bara, 2021",
+      "en": "Volume traded in the coal plant emissions trading pilot, 2021",
+      "zh": "2021年燃煤电厂排放交易试点成交量"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penjualan mobil listrik baterai masih di bawah 1% dari total penjualan mobil.",
+      "en": "Battery electric car sales were still under 1% of total car sales.",
+      "zh": "纯电动汽车销量仍不足汽车总销量的1%。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Kesiapan sektor listrik membaik, tetapi komitmen politik dan iklim investasi energi terbarukan masih dinilai rendah.",
+      "en": "Power sector readiness improved, but political will and the renewable investment climate were still rated low.",
+      "zh": "电力部门准备度有所改善，但政治意愿和可再生能源投资环境评分仍低。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Hanya 32 dari 84 operator PLTU yang memenuhi syarat ikut uji coba perdagangan emisi.",
+      "en": "Only 32 of 84 eligible coal plant operators joined the emissions trading pilot.",
+      "zh": "84家合格燃煤电厂运营商中仅32家参与排放交易试点。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "iesr-coal-tracker-2025",
+   "judul": "Coal Impact Tracker: Transforming Coal Dependence into Pathways for Sustainable Regional Growth",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-12",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2025/12/Coal-Impact-Tracker-Report-2025-IESR-1.pdf",
+   "url_hal": "https://iesr.or.id/en/pustaka/coal-impact-tracker-2025/",
+   "bahasa": "en",
+   "halaman": 88,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "data-statistik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian ini memetakan ketergantungan daerah pada batu bara dengan indeks kerentanan dan skenario penerimaan negara bukan pajak sampai 2050. Ketergantungan terpusat di beberapa provinsi Kalimantan dan Sumatra.",
+    "en": "The study maps regional coal dependence with a vulnerability index and non-tax revenue scenarios to 2050. Dependence is concentrated in a few provinces in Kalimantan and Sumatra.",
+    "zh": "研究用脆弱性指数和至2050年的非税收入情景刻画各地区对煤炭的依赖。依赖集中在加里曼丹和苏门答腊的少数省份。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "32",
+     "satuan": "provinsi",
+     "label": {
+      "id": "Cakupan provinsi tempat batu bara memengaruhi ekonomi, lapangan kerja, dan fiskal",
+      "en": "Provinces where coal affects the economy, jobs and fiscal capacity",
+      "zh": "煤炭影响经济、就业和财政的省份数"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "275",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Penduduk di 32 provinsi tersebut",
+      "en": "Population of those 32 provinces",
+      "zh": "上述32省人口"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "8,8",
+     "satuan": "miliar ton",
+     "label": {
+      "id": "Permintaan batu bara global, rekor 2024 (IEA)",
+      "en": "Global coal demand, record in 2024 (IEA)",
+      "zh": "2024年全球煤炭需求创纪录（IEA）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "68",
+     "satuan": "skor",
+     "label": {
+      "id": "Skor kerentanan transisi batu bara Kalimantan Timur 2022, naik dari sekitar 40 pada 2013 (pembobotan entropi)",
+      "en": "East Kalimantan coal transition vulnerability score, 2022, up from about 40 in 2013 (entropy weighting)",
+      "zh": "2022年东加里曼丹煤炭转型脆弱性得分（2013年约40，熵权法）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 54
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penurunan permintaan batu bara global dapat memangkas tajam penerimaan provinsi penghasil dan menekan layanan serta pembangunan daerah.",
+      "en": "Falling global coal demand could sharply cut producing provinces’ revenue, putting services and development spending at risk.",
+      "zh": "全球煤炭需求下降可能大幅减少产煤省份收入，危及公共服务和发展支出。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Armada PLTU besar dan kontrak jual beli listrik jangka panjang, terutama di Jawa-Bali dan Sumatra Selatan, membuat transisi mahal tanpa reformasi.",
+      "en": "Large coal fleets and long-term power purchase agreements, especially in Java-Bali and South Sumatra, make transition costly without reform.",
+      "zh": "大型煤电机组和长期购电协议（尤其在爪哇-巴厘和南苏门答腊）使不改革情况下的转型成本很高。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Pekerja tidak langsung di logistik, kontraktor, dan sektor informal memperluas jejak sosial batu bara dan rentan tanpa program khusus.",
+      "en": "Indirect workers in logistics, contracting and informal services widen coal’s social footprint and are vulnerable without dedicated programmes.",
+      "zh": "物流、承包和非正规服务中的间接就业扩大了煤炭的社会影响面，缺乏专门项目时非常脆弱。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "iesr-ieto-2024",
+   "judul": "Indonesia Energy Transition Outlook 2024: Peaking Indonesia's Energy Sector Emission by 2030, The Beginning or The End of Energy Transition Promise",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2023-12",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2023/12/Indonesia-Energy-Transition-Outlook-IETO-2024.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2023/12/Indonesia-Energy-Transition-Outlook-IETO-2024.pdf",
+   "bahasa": "en",
+   "halaman": 143,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "surya",
+    "jaringan",
+    "bioenergi",
+    "hidrogen",
+    "kendaraan-listrik",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Tinjauan IESR atas transisi energi Indonesia 2023 beserta proyeksi emisi sektor energi sampai 2030 dan 2060. Laporan menyimpulkan kebijakan yang ada belum cukup untuk membuat emisi memuncak. Memuat ringkasan berbahasa Indonesia.",
+    "en": "IESR's review of Indonesia's energy transition in 2023 with energy sector emission projections to 2030 and 2060. It concludes current policy is not enough to make emissions peak; includes an Indonesian-language summary.",
+    "zh": "IESR对2023年印尼能源转型的评估及至2030年和2060年的能源部门排放预测。结论是现行政策不足以使排放达峰，附印尼语摘要。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "743",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Emisi gas rumah kaca sektor energi Indonesia, 2022",
+      "en": "Energy sector greenhouse gas emissions in Indonesia, 2022",
+      "zh": "2022年印尼能源部门温室气体排放"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "963",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Emisi sektor energi Indonesia 2030 mengikuti tren, proyeksi IESR",
+      "en": "Indonesian energy sector emissions in 2030 on current trends, IESR projection",
+      "zh": "按现行趋势2030年印尼能源部门排放（IESR预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "1,6",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Investasi energi terbarukan dan efisiensi energi Indonesia, 2022",
+      "en": "Indonesian investment in renewables and energy efficiency, 2022",
+      "zh": "2022年印尼可再生能源与能效投资"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "97",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Kebutuhan dana untuk target 2030 menurut CIPP JETP Indonesia",
+      "en": "Funding needed for the 2030 targets under the Indonesia JETP CIPP",
+      "zh": "印尼JETP综合投资计划2030年目标所需资金"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 15
+    },
+    {
+     "nilai": "73",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas PLTU on-grid dan captive Indonesia pada 2030, proyeksi",
+      "en": "On-grid and captive coal capacity in Indonesia in 2030, projection",
+      "zh": "2030年印尼并网与自备煤电装机（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "30",
+     "satuan": "provinsi",
+     "label": {
+      "id": "Provinsi dari 38 yang sudah menerbitkan rencana energi daerah, Oktober 2023",
+      "en": "Provinces out of 38 with a regional energy plan, October 2023",
+      "zh": "截至2023年10月38个省中已发布地方能源规划的省份数"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 15
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tambahan energi terbarukan di sektor listrik tertinggal jauh: hanya 1 GW pada 2023 dari target 3,4 GW.",
+      "en": "Renewable additions in power lag badly: only 1 GW in 2023 against a 3.4 GW target.",
+      "zh": "电力部门可再生能源新增严重滞后：2023年仅1吉瓦，目标为3.4吉瓦。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Motor listrik dan memasak listrik dinilai sebagai langkah penurunan emisi berbiaya paling murah di sektor energi.",
+      "en": "Electric two-wheelers and electric cooking are the least-cost emission reduction measures in the energy sector.",
+      "zh": "电动两轮车和电炊事是能源部门成本最低的减排措施。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Tingkat kesiapan transisi energi 2023 tidak berubah dari tahun sebelumnya.",
+      "en": "Transition readiness in 2023 was unchanged from the previous year.",
+      "zh": "2023年能源转型准备度与上年持平。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "iesr-ievo-2023",
+   "judul": "Indonesia Electric Vehicle Outlook 2023: Electrifying Transport Sector, Tracking Indonesia EV Industries and Ecosystem Readiness",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2023-02",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2023/02/Indonesia-Electric-Vehicle-Outlook-2023.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2023/02/Indonesia-Electric-Vehicle-Outlook-2023.pdf",
+   "bahasa": "en",
+   "halaman": 44,
+   "wilayah": "indonesia",
+   "topik": [
+    "kendaraan-listrik",
+    "mineral",
+    "penyimpanan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Laporan IESR tentang adopsi kendaraan listrik, infrastruktur pengisian, industri baterai, dan kebijakan di Indonesia. Hambatan utama adalah harga mobil listrik dan sebaran pengisian daya yang tidak merata.",
+    "en": "IESR report on electric vehicle adoption, charging infrastructure, the battery industry and policy in Indonesia. The main barriers are electric car prices and uneven charging coverage.",
+    "zh": "IESR关于印尼电动汽车普及、充电设施、电池产业和政策的报告。主要障碍是电动汽车价格和充电设施分布不均。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "200",
+     "satuan": "% lebih",
+     "label": {
+      "id": "Pertumbuhan jumlah stasiun pengisian kendaraan listrik di Indonesia, 2022 dibanding 2021",
+      "en": "Growth in Indonesian charging stations, 2022 over 2021",
+      "zh": "2022年印尼充电站数量同比增长"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "88",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi stasiun pengisian yang berada di Jakarta dan Bali",
+      "en": "Share of charging stations located in Jakarta and Bali",
+      "zh": "位于雅加达和巴厘的充电站占比"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "657",
+     "satuan": "kiloton per tahun",
+     "label": {
+      "id": "Perkiraan produksi MHP (bahan baku baterai dari nikel) di Indonesia",
+      "en": "Estimated Indonesian production of MHP, a nickel battery feedstock",
+      "zh": "印尼镍电池原料MHP估计年产量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "5",
+     "satuan": "kali",
+     "label": {
+      "id": "Kenaikan adopsi motor listrik Indonesia 2020 sampai 2022",
+      "en": "Increase in electric two-wheeler adoption in Indonesia, 2020 to 2022",
+      "zh": "2020至2022年印尼电动两轮车普及增幅"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "9",
+     "satuan": "% per tahun",
+     "label": {
+      "id": "Penurunan biaya kepemilikan motor listrik 2022-2030, proyeksi ADB yang dikutip",
+      "en": "Annual fall in electric two-wheeler total cost of ownership 2022-2030, ADB projection cited",
+      "zh": "所引ADB预测：2022至2030年电动两轮车总持有成本年降幅"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sebagian mobil listrik kelas menengah masih Rp500-600 juta sesudah potongan, terjangkau kurang dari 0,1% konsumen.",
+      "en": "Some mid-class electric cars still cost IDR 500-600 million after incentives, affordable to under 0.1% of consumers.",
+      "zh": "部分中级电动车补贴后仍需5至6亿印尼盾，仅不到0.1%的消费者负担得起。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Hilirisasi nikel sudah tumbuh, tetapi produk antaranya belum terserap industri prekursor baterai dalam negeri.",
+      "en": "Nickel refining has grown, but its intermediate product is not yet absorbed by domestic precursor makers.",
+      "zh": "镍精炼已发展，但其中间品尚未被国内前驱体产业消化。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Tanpa standar baterai, stasiun penukaran baterai hanya melayani merek tertentu.",
+      "en": "Without battery standards, swapping stations serve only particular brands.",
+      "zh": "缺乏电池标准，换电站只能服务特定品牌。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "iesr-iseo-2023",
+   "judul": "Indonesia Solar Energy Outlook 2023: The Emergence of Solar PV in Fueling Indonesia's Energy Transition",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2022-10",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2022/10/IESR-Indonesia-Solar-Energy-Outlook-ISEO-2023-EN-Digital-Version.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2022/10/IESR-Indonesia-Solar-Energy-Outlook-ISEO-2023-EN-Digital-Version.pdf",
+   "bahasa": "en",
+   "halaman": 43,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "kebijakan",
+    "penyimpanan",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "Edisi pertama laporan surya tahunan IESR: kebutuhan surya untuk dekarbonisasi, harga kontrak listrik, pipa proyek, dan industri modul. Penerapan surya jauh di bawah kebutuhan.",
+    "en": "The first edition of IESR's annual solar report: solar needs for decarbonisation, power purchase prices, project pipeline and module manufacturing. Deployment is far below what is needed.",
+    "zh": "IESR首版年度太阳能报告：脱碳所需光伏、购电价格、项目储备与组件制造。部署远低于所需水平。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "0,2",
+     "satuan": "GWp",
+     "label": {
+      "id": "Kapasitas surya terpasang Indonesia, akhir 2021",
+      "en": "Installed solar capacity in Indonesia, end of 2021",
+      "zh": "2021年底印尼光伏装机"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "78",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan harga kontrak listrik surya Indonesia 2015-2022, dari 0,25 ke 0,056 dolar AS per kWh",
+      "en": "Fall in Indonesian solar PPA prices 2015-2022, from USD 0.25 to 0.056 per kWh",
+      "zh": "2015至2022年印尼光伏购电价格降幅"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "585",
+     "satuan": "MWp",
+     "label": {
+      "id": "Kapasitas delapan proyek surya yang sudah ditenderkan",
+      "en": "Capacity of eight tendered solar projects",
+      "zh": "已招标的八个光伏项目容量"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "1,6",
+     "satuan": "GWp per tahun",
+     "label": {
+      "id": "Kapasitas perakitan modul surya dalam negeri",
+      "en": "Domestic solar module assembly capacity",
+      "zh": "国内组件年组装产能"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "1.500",
+     "satuan": "GWp",
+     "label": {
+      "id": "Surya yang dibutuhkan Indonesia pada 2050 untuk dekarbonisasi penuh seluruh sektor energi, proyeksi",
+      "en": "Solar needed by 2050 for deep decarbonisation of the whole energy system, projection",
+      "zh": "2050年全能源系统深度脱碳所需光伏（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pertumbuhan surya atap tertahan pembatasan kapasitas oleh PLN sejak awal 2022 karena kelebihan pasokan.",
+      "en": "Rooftop solar stalled under capacity limits imposed by PLN from early 2022 over oversupply concerns.",
+      "zh": "因担忧供电过剩，PLN自2022年初限制容量，屋顶光伏增长受阻。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Surya terapung diperkirakan terus memimpin proyek surya skala utilitas PLN.",
+      "en": "Floating solar is expected to keep leading PLN utility-scale solar.",
+      "zh": "漂浮光伏预计继续引领PLN公用事业级光伏。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Tahap pertama konversi diesel PLN menyasar 212 MW pembangkit di 183 lokasi menjadi surya dan baterai.",
+      "en": "The first phase of PLN diesel conversion targets 212 MW at 183 sites for solar plus storage.",
+      "zh": "PLN柴油替代第一阶段针对183处共212兆瓦改为光伏加储能。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "iesr-ismo-2025",
+   "judul": "Indonesia Sustainable Mobility Outlook 2025: Driving Transport Decarbonization, Multi-pathways to Sustainable Mobility in Indonesia",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2025-07",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2025/07/Indonesia-Sustainable-Mobility-Outlook-2025-IESR-2.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2025/07/Indonesia-Sustainable-Mobility-Outlook-2025-IESR-2.pdf",
+   "bahasa": "en",
+   "halaman": 92,
+   "wilayah": "indonesia",
+   "topik": [
+    "kendaraan-listrik",
+    "bioenergi",
+    "efisiensi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian dekarbonisasi transportasi dengan kerangka hindari, alihkan, dan perbaiki, lengkap dengan proyeksi emisi jalan raya sampai 2060. Memuat ringkasan berbahasa Indonesia.",
+    "en": "Study of transport decarbonisation using an avoid, shift and improve framework, with road emission projections to 2060. Includes an Indonesian-language summary.",
+    "zh": "以“避免、转移、改进”框架研究交通脱碳，并预测至2060年道路排放，附印尼语摘要。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "202",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Emisi transportasi jalan Indonesia, 2024",
+      "en": "Road transport emissions in Indonesia, 2024",
+      "zh": "2024年印尼道路运输排放"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "17",
+     "satuan": "% APBN",
+     "label": {
+      "id": "Porsi subsidi bahan bakar terhadap anggaran negara, 2022",
+      "en": "Fuel subsidies as a share of the state budget, 2022",
+      "zh": "2022年燃油补贴占国家预算比例"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "561",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Emisi transportasi jalan 2060 tanpa tindakan tambahan, proyeksi",
+      "en": "Road emissions in 2060 without stronger action, projection",
+      "zh": "不加强行动时2060年道路排放（预测）"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "76",
+     "satuan": "%",
+     "label": {
+      "id": "Pemangkasan emisi 2060 bila strategi digabungkan, proyeksi",
+      "en": "Cut in 2060 emissions with combined strategies, projection",
+      "zh": "组合策略下2060年减排幅度（预测）"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "450",
+     "satuan": "juta rupiah",
+     "label": {
+      "id": "Harga rata-rata 10 mobil listrik terlaris, 2024 (dari Rp1 miliar pada 2023)",
+      "en": "Average price of the top 10 selling electric cars, 2024 (from IDR 1 billion in 2023)",
+      "zh": "2024年销量前十电动车均价"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penjualan motor listrik turun lebih dari 80% pada triwulan I 2025 setelah insentif dihentikan tanpa pengganti.",
+      "en": "Electric two-wheeler sales fell more than 80% in Q1 2025 after incentives stopped with no replacement.",
+      "zh": "激励停止且无替代后，2025年第一季度电动两轮车销量下降超80%。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Jumlah model mobil listrik baterai naik dari 11 pada 2022 menjadi lebih dari 50 pada awal 2025.",
+      "en": "Available battery electric models rose from 11 in 2022 to over 50 by early 2025.",
+      "zh": "纯电车型从2022年的11款增至2025年初的50多款。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Transportasi memakai lebih dari 40% konsumsi akhir minyak Indonesia, sebagian besar impor.",
+      "en": "Transport uses more than 40% of final oil consumption, mostly imported.",
+      "zh": "交通占印尼终端石油消费40%以上，且多依赖进口。"
+     },
+     "hlm": 10
+    }
+   ]
+  },
+  {
+   "id": "iesr-lcoe-2023",
+   "judul": "Making Energy Transition Succeed: A 2023's Update on the Levelized Cost of Electricity and Levelized Cost of Storage in Indonesia",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2023-03",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2023/03/IESR-2023-Making-Energy-Transition-Succeed-A-2023s-Update-on-The-Levelized-Cost-of-Electricity-and-Storage-LCOE-LCOS.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2023/03/IESR-2023-Making-Energy-Transition-Succeed-A-2023s-Update-on-The-Levelized-Cost-of-Electricity-and-Storage-LCOE-LCOS.pdf",
+   "bahasa": "en",
+   "halaman": 77,
+   "wilayah": "indonesia",
+   "topik": [
+    "data-statistik",
+    "surya",
+    "hidro",
+    "penyimpanan",
+    "bioenergi",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Perbandingan biaya pembangkitan dan penyimpanan per teknologi di Indonesia, termasuk pengaruh harga batu bara domestik, pajak karbon, co-firing, dan kandungan lokal. Menjadi acuan biaya yang berguna.",
+    "en": "Comparison of generation and storage costs by technology in Indonesia, including the effect of the domestic coal price cap, carbon pricing, co-firing and local content. A useful cost reference.",
+    "zh": "按技术比较印尼发电与储能成本，包括国内煤价上限、碳定价、混烧和本地含量要求的影响，是实用的成本参考。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "4,1",
+     "satuan": "sen dolar AS per kWh",
+     "label": {
+      "id": "Biaya listrik terendah energi terbarukan: air skala menengah, Indonesia 2023",
+      "en": "Lowest renewable generation cost: medium hydro, Indonesia 2023",
+      "zh": "印尼2023年可再生能源最低度电成本：中型水电"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "5,8",
+     "satuan": "sen dolar AS per kWh",
+     "label": {
+      "id": "Biaya listrik surya skala utilitas di Indonesia",
+      "en": "Utility-scale solar generation cost in Indonesia",
+      "zh": "印尼公用事业级光伏度电成本"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "7",
+     "satuan": "% lebih",
+     "label": {
+      "id": "Kenaikan biaya listrik surya untuk setiap kenaikan 10% biaya modal (WACC)",
+      "en": "Rise in solar cost for every 10% increase in WACC",
+      "zh": "资本成本每上升10%光伏度电成本升幅"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "21,6",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan minimal biaya surya on-grid bila ditambah baterai, proyeksi",
+      "en": "Minimum rise in on-grid utility solar cost when adding batteries, estimate",
+      "zh": "并网光伏加装电池后的最低成本升幅（估计）"
+     },
+     "tahun": 2023,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "2,5",
+     "satuan": "kali",
+     "label": {
+      "id": "Kenaikan biaya listrik PLTU bila harga batu bara domestik (DMO) dicabut",
+      "en": "Increase in coal plant cost without the domestic coal price cap",
+      "zh": "取消国内煤价上限后煤电成本升幅"
+     },
+     "tahun": 2023,
+     "jenis": "proyeksi",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Surya dengan baterai diproyeksikan setara biaya PLTU bersubsidi pada 2030 sampai 2033.",
+      "en": "Solar with batteries is projected to reach parity with subsidised coal between 2030 and 2033.",
+      "zh": "预计光伏加储能在2030至2033年与补贴煤电平价。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Kewajiban kandungan lokal menaikkan biaya investasi surya skala utilitas setidaknya 12%.",
+      "en": "Local content rules raise utility solar investment cost by at least 12%.",
+      "zh": "本地含量要求使公用事业光伏投资成本至少增加12%。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Di antara baterai, litium besi fosfat saat ini pilihan termurah.",
+      "en": "Among batteries, lithium iron phosphate is currently the cheapest option.",
+      "zh": "在电池中，磷酸铁锂目前成本最低。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "iesr-443gw",
+   "judul": "Beyond 443 GW: Indonesia's Infinite Renewable Energy Potentials",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2021-10",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2021/10/IESR-Beyond-443-GW-Indonesias-Infinite-Renewable-Energy-Potentials.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2021/10/IESR-Beyond-443-GW-Indonesias-Infinite-Renewable-Energy-Potentials.pdf",
+   "bahasa": "en",
+   "halaman": 31,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "bayu",
+    "hidro",
+    "bioenergi",
+    "penyimpanan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Pemetaan berbasis GIS atas potensi teknis surya, bayu, hidro kecil, biomassa, dan penyimpanan air pompa di Indonesia. Hasilnya jauh di atas angka potensi resmi.",
+    "en": "GIS-based mapping of the technical potential of solar, wind, small hydro, biomass and pumped hydro storage in Indonesia. Results are far above official figures.",
+    "zh": "基于GIS测算印尼太阳能、风能、小水电、生物质和抽水蓄能技术潜力，结果远高于官方数字。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "7.714,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi teknis surya Indonesia tanpa pembatasan tutupan lahan",
+      "en": "Indonesian solar technical potential with no land cover restriction",
+      "zh": "不限土地覆盖时印尼光伏技术潜力"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "106",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi bayu darat dengan kecepatan angin minimal 6 m/s pada 50 m",
+      "en": "Onshore wind potential at minimum 6 m/s wind speed at 50 m",
+      "zh": "50米高度风速不低于6米每秒的陆上风电潜力"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "28,1",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi hidro mikro dan kecil (skenario 1)",
+      "en": "Micro and small hydro potential (scenario 1)",
+      "zh": "微小水电潜力（情景一）"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "30,73",
+     "satuan": "GW",
+     "label": {
+      "id": "Potensi teknis biomassa",
+      "en": "Biomass technical potential",
+      "zh": "生物质技术潜力"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "7.308,8",
+     "satuan": "GWh",
+     "label": {
+      "id": "Potensi teknis penyimpanan energi air pompa",
+      "en": "Pumped hydro storage technical potential",
+      "zh": "抽水蓄能技术潜力"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Dengan pembatasan demi ekosistem, surya Indonesia masih mencapai 6.749,3 GW.",
+      "en": "Even with ecosystem restrictions, solar potential remains 6,749.3 GW.",
+      "zh": "即便考虑生态限制，光伏潜力仍达6749.3吉瓦。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Potensi surya hasil hitungan IESR 37 kali lebih tinggi daripada angka dalam rencana energi nasional.",
+      "en": "IESR estimates solar potential 37 times higher than the national energy plan figure.",
+      "zh": "IESR测算的光伏潜力是国家能源规划数字的37倍。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Sistem terdesentralisasi dan antarpulau tersambung perlu dipertimbangkan agar potensi di luar Jawa termanfaatkan.",
+      "en": "Decentralised systems and connected islands should be considered to use potential outside Java.",
+      "zh": "应考虑分布式系统和岛屿互联，以利用爪哇以外的潜力。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "iesr-deep-decarb-2021",
+   "judul": "Deep Decarbonization of Indonesia's Energy System: A Pathway to Zero Emissions by 2050",
+   "penerbit": "IESR, Agora Energiewende, dan LUT University",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2021-05",
+   "url_pdf": "https://www.agora-energiewende.org/fileadmin/Partnerpublikationen/2021/IESR_Deep_Decarbonization_Indonesia.pdf",
+   "url_hal": "https://www.agora-energiewende.org/fileadmin/Partnerpublikationen/2021/IESR_Deep_Decarbonization_Indonesia.pdf",
+   "bahasa": "en",
+   "halaman": 41,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "jaringan",
+    "penyimpanan",
+    "hidrogen",
+    "kendaraan-listrik",
+    "pembiayaan",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Pemodelan IESR bersama Agora Energiewende dan LUT University tentang sistem energi Indonesia tanpa emisi pada 2050. Surya menjadi tulang punggung, didukung elektrifikasi, penyimpanan, dan jaringan antarpulau.",
+    "en": "Modelling by IESR with Agora Energiewende and LUT University of a zero-emission Indonesian energy system by 2050. Solar is the backbone, supported by electrification, storage and inter-island grids.",
+    "zh": "IESR与Agora Energiewende、LUT大学对2050年印尼能源系统零排放的建模。太阳能为支柱，辅以电气化、储能和跨岛电网。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "1.492",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas surya pada 2050 dalam skenario terbaik, proyeksi",
+      "en": "Solar capacity in 2050 in the Best Policy Scenario, projection",
+      "zh": "最佳政策情景下2050年光伏装机（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "88",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi surya dalam pembangkitan listrik 2050, proyeksi",
+      "en": "Solar share of electricity generation in 2050, projection",
+      "zh": "2050年光伏发电占比（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "20-25",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Investasi transisi energi yang dibutuhkan sampai 2030, proyeksi",
+      "en": "Annual transition investment needed to 2030, projection",
+      "zh": "至2030年每年所需转型投资（预测）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "3,2",
+     "satuan": "juta",
+     "label": {
+      "id": "Lapangan kerja baru pada 2050 bila jalur dekarbonisasi mendalam diikuti, proyeksi",
+      "en": "New jobs by 2050 on the deep decarbonisation pathway, projection",
+      "zh": "深度脱碳路径下2050年新增就业（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 7
+    },
+    {
+     "nilai": "90",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi kendaraan listrik pada angkutan jalan penumpang 2050, proyeksi",
+      "en": "Electric share of road passenger vehicles in 2050, projection",
+      "zh": "2050年道路客运电动车占比（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 6
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sistem energi tanpa emisi pada 2050 dinilai layak secara teknis dan ekonomi.",
+      "en": "A zero-emission energy system by 2050 is found technically and economically feasible.",
+      "zh": "2050年实现能源系统零排放在技术和经济上可行。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Tambahan PLTU berisiko menjadi aset mangkrak sehingga moratorium diperlukan secepatnya.",
+      "en": "New coal plants risk becoming stranded assets, so a moratorium is needed quickly.",
+      "zh": "新增煤电有搁浅资产风险，需尽快暂停。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Jawa akan perlu mengimpor listrik dari pulau lain, sehingga interkonektor menjadi kunci.",
+      "en": "Java will need to import power from other islands, making interconnection essential.",
+      "zh": "爪哇需从其他岛屿输入电力，互联至关重要。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "iesr-coal-phaseout-2022",
+   "judul": "Financing Indonesia's Coal Phase-out: A Just and Accelerated Retirement Pathway to Net-Zero",
+   "penerbit": "Center for Global Sustainability (University of Maryland) dan IESR",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2022-08",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2022/06/UMD-IESR-IndonesiaCoalPhaseout-3August2022-1.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2022/06/UMD-IESR-IndonesiaCoalPhaseout-3August2022-1.pdf",
+   "bahasa": "en",
+   "halaman": 21,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "transisi-berkeadilan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Jadwal pensiun PLTU per pembangkit yang selaras dengan target 1,5 derajat, lengkap dengan hitungan biaya dan manfaatnya. Manfaat diperkirakan jauh melebihi biaya.",
+    "en": "A plant-by-plant coal retirement schedule aligned with 1.5 degrees, with cost and benefit estimates. Benefits are estimated to far exceed costs.",
+    "zh": "与1.5摄氏度目标一致的逐厂燃煤电厂退役时间表，含成本收益估算，收益远超成本。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "40,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas 86 PLTU yang beroperasi di Indonesia, 2022",
+      "en": "Capacity of the 86 operating coal plants in Indonesia, 2022",
+      "zh": "2022年印尼在运86座燃煤电厂装机"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "4,6",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Biaya pensiun dini PLTU sampai 2030, perkiraan",
+      "en": "Estimated coal retirement costs through 2030",
+      "zh": "至2030年煤电提前退役成本（估计）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "27,5",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Biaya pensiun dini PLTU sampai 2050, perkiraan",
+      "en": "Estimated coal retirement costs through 2050",
+      "zh": "至2050年煤电提前退役成本（估计）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 14
+    },
+    {
+     "nilai": "4,5",
+     "satuan": "GW",
+     "label": {
+      "id": "PLTU tua dan kotor yang bisa segera dipensiunkan",
+      "en": "Old, dirty coal plants that can be retired immediately",
+      "zh": "可立即退役的老旧高污染煤电"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "9,2",
+     "satuan": "GW",
+     "label": {
+      "id": "PLTU yang perlu pensiun sampai 2030 menurut jadwal kajian, proyeksi",
+      "en": "Coal capacity to retire by 2030 under the study schedule",
+      "zh": "按研究时间表至2030年应退役煤电"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 18
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pembangkitan batu bara harus turun lebih dari 90% pada 2040 dan habis pada 2045.",
+      "en": "Coal generation must fall over 90% by 2040 and be phased out by 2045.",
+      "zh": "煤电发电量到2040年须下降90%以上，2045年前完全退出。"
+     },
+     "hlm": 18
+    },
+    {
+     "teks": {
+      "id": "Manfaat terukur 2 sampai 4 kali biaya di tiap dekade, tetapi biaya awal yang besar memerlukan dukungan internasional.",
+      "en": "Quantified benefits are 2-4 times costs in each decade, but large upfront costs need international support.",
+      "zh": "每个十年的量化收益为成本的2至4倍，但高昂前期成本需要国际支持。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Sekitar dua pertiga biaya terkait pembangkit milik produsen listrik swasta.",
+      "en": "About two-thirds of costs relate to independent power producer plants.",
+      "zh": "约三分之二的成本与独立发电商电厂相关。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "iesr-power-transition-2023",
+   "judul": "Delivering Power Sector Transition in Indonesia: Costs, Benefits, and Implications of Intervening the 13.8 GW Coal-fired Power Plants Project Pipeline of Indonesia's State-owned Utility",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2023-05",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2023/05/IESR-2023.-Delivering-Indonesias-Power-Sector-Transition.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2023/05/IESR-2023.-Delivering-Indonesias-Power-Sector-Transition.pdf",
+   "bahasa": "en",
+   "halaman": 105,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "transisi-berkeadilan",
+    "pembiayaan",
+    "jaringan",
+    "bioenergi"
+   ],
+   "ringkas": {
+    "id": "Kajian atas pipa proyek PLTU PLN sebesar 13,8 GW: mana yang bisa dibatalkan, biayanya, dan emisi yang dihindari. Pembatalan dinilai jauh lebih murah daripada pensiun dini. Memuat ringkasan berbahasa Indonesia.",
+    "en": "Study of PLN's 13.8 GW coal pipeline: which projects can be cancelled, at what cost and with what avoided emissions. Cancellation is found far cheaper than early retirement. Includes an Indonesian summary.",
+    "zh": "研究PLN 13.8吉瓦煤电在建储备项目：哪些可取消、成本及避免的排放。取消远比提前退役便宜。附印尼语摘要。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "2.928",
+     "satuan": "MW",
+     "label": {
+      "id": "PLTU dalam pipa proyek PLN yang dapat dibatalkan, dari total 13.822 MW",
+      "en": "Coal capacity in the PLN pipeline that could be cancelled, out of 13,822 MW",
+      "zh": "PLN储备项目中可取消的煤电容量（总计13822兆瓦）"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "238",
+     "satuan": "juta dolar AS",
+     "label": {
+      "id": "Biaya langsung pembatalan 2.928 MW tersebut",
+      "en": "Direct cost of cancelling those 2,928 MW",
+      "zh": "取消这2928兆瓦的直接成本"
+     },
+     "tahun": 2023,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "460",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Emisi yang berpotensi dihindari sampai 2050, proyeksi",
+      "en": "Potential avoided emissions up to 2050, projection",
+      "zh": "至2050年潜在避免排放（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "67",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi listrik Indonesia dari pembakaran batu bara, 2022",
+      "en": "Share of Indonesian electricity from coal, 2022",
+      "zh": "2022年印尼煤电占比"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "44,6",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang PLTU Indonesia, 2022",
+      "en": "Indonesian installed coal capacity, 2022",
+      "zh": "2022年印尼煤电装机"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Membatalkan proyek yang masih di pipa adalah pilihan termurah dibanding memensiunkan PLTU yang sudah beroperasi.",
+      "en": "Cancelling pipeline projects is the cheapest option compared with retiring operating plants.",
+      "zh": "与退役在运电厂相比，取消储备项目成本最低。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Pembatalan membawa risiko hukum; pemerintah pernah kalah gugatan setelah mencoret proyek PLTU dari RUPTL.",
+      "en": "Cancellation carries legal risk; the government lost a lawsuit after removing a coal project from the plan.",
+      "zh": "取消项目存在法律风险，政府曾因将煤电项目移出规划而败诉。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Karena sebagian daya digantikan pembangkit gas dan batu bara lain, emisi yang benar-benar berkurang lebih kecil daripada potensinya.",
+      "en": "Because other gas and coal plants make up some output, actual emission cuts are smaller than the potential.",
+      "zh": "由于其他气电和煤电补位，实际减排低于潜在值。"
+     },
+     "hlm": 10
+    }
+   ]
+  },
+  {
+   "id": "iesr-flexible-cfpp-2022",
+   "judul": "Flexible Thermal Power Plant: An Analysis of Operating Coal-Fired Power Plants Flexibly to Enable the High-Level Variable Renewables in Indonesia's Power System",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2022-06",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2022/06/IESR-Flexible-Thermal-Power-Plant-2022.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2022/06/IESR-Flexible-Thermal-Power-Plant-2022.pdf",
+   "bahasa": "en",
+   "halaman": 66,
+   "wilayah": "indonesia",
+   "topik": [
+    "jaringan",
+    "kebijakan",
+    "surya"
+   ],
+   "ringkas": {
+    "id": "Kajian cara mengoperasikan PLTU secara lentur agar lebih banyak surya dan bayu bisa masuk sistem sebagai langkah sementara, dengan pelajaran dari Jerman dan India serta hitungan biaya perbaikan unit.",
+    "en": "Study of operating coal plants flexibly so more solar and wind can enter the system as a temporary measure, with lessons from Germany and India and retrofit cost estimates.",
+    "zh": "研究燃煤电厂灵活运行以暂时为更多风光接入腾出空间，借鉴德国和印度经验并估算改造成本。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "13,8",
+     "satuan": "GW",
+     "label": {
+      "id": "Tambahan kapasitas PLTU dalam RUPTL 2021-2030",
+      "en": "Additional coal capacity in the RUPTL 2021-2030 plan",
+      "zh": "2021至2030年供电计划新增煤电"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "9,2",
+     "satuan": "GW",
+     "label": {
+      "id": "PLTU yang direncanakan pemerintah untuk dipensiunkan dini",
+      "en": "Coal capacity the government planned to retire early",
+      "zh": "政府计划提前退役的煤电容量"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "30",
+     "satuan": "%",
+     "label": {
+      "id": "Beban minimum unit C setelah perbaikan untuk operasi lentur, asumsi kajian",
+      "en": "Minimum load of unit C after flexibility retrofit, study assumption",
+      "zh": "灵活性改造后C机组最低负荷（研究假设）"
+     },
+     "tahun": 2022,
+     "jenis": "proyeksi",
+     "hlm": 54
+    },
+    {
+     "nilai": "80-85",
+     "satuan": "%",
+     "label": {
+      "id": "Faktor kapasitas yang dikunci klausul take or pay dalam kontrak listrik PLTU",
+      "en": "Capacity factor locked in by take-or-pay clauses in coal power contracts",
+      "zh": "煤电购电协议照付不议条款锁定的利用率"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 57
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Operasi lentur hanya langkah sementara untuk unit muda sebelum dipensiunkan.",
+      "en": "Flexible operation is only a temporary measure for young units before retirement.",
+      "zh": "灵活运行只是年轻机组退役前的过渡措施。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Kontrak jual beli listrik perlu diubah agar operasi lentur diakui dan diberi imbalan.",
+      "en": "Power purchase agreements need revising so flexible operation is recognised and paid for.",
+      "zh": "需修订购电协议，使灵活运行得到认可与补偿。"
+     },
+     "hlm": 57
+    },
+    {
+     "teks": {
+      "id": "Pasar model pembeli tunggal perlu dilonggarkan untuk menampung energi terbarukan yang berubah-ubah.",
+      "en": "The single-buyer market needs to loosen to accommodate variable renewables.",
+      "zh": "单一购电方市场需放宽以容纳波动性可再生能源。"
+     },
+     "hlm": 57
+    }
+   ]
+  },
+  {
+   "id": "iesr-jetp-finance",
+   "judul": "Identifying Finance Needs for a Just Transformation of Indonesia's Power Sector: An Analysis Using the Just Energy Transition Finance Needs Tool",
+   "penerbit": "NewClimate Institute dan IESR",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2024-02",
+   "url_pdf": "https://newclimate.org/sites/default/files/2024-02/indonesiajetp_financeneeds_newclimate_iesr_fullreport_3.pdf",
+   "url_hal": "https://newclimate.org/sites/default/files/2024-02/indonesiajetp_financeneeds_newclimate_iesr_fullreport_3.pdf",
+   "bahasa": "en",
+   "halaman": 104,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "transisi-berkeadilan",
+    "karbon",
+    "jaringan"
+   ],
+   "ringkas": {
+    "id": "NewClimate Institute dan IESR menghitung kebutuhan dana transisi sektor listrik Indonesia untuk skenario JETP dan skenario yang lebih ambisius, termasuk kerugian pemilik PLTU.",
+    "en": "NewClimate Institute and IESR estimate the finance needed for Indonesia's power transition under the JETP scenario and a more ambitious one, including coal owners' losses.",
+    "zh": "NewClimate研究所与IESR估算JETP情景和更激进情景下印尼电力转型的资金需求，包括煤电业主损失。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "22",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Paket dukungan JETP dari negara mitra dan GFANZ",
+      "en": "JETP support package from partner countries and GFANZ",
+      "zh": "伙伴国与GFANZ的JETP支持方案"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "70",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas PLTU terpasang Indonesia pada 2030, perkiraan",
+      "en": "Expected installed coal capacity in Indonesia by 2030",
+      "zh": "预计2030年印尼煤电装机"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "20-60",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Potensi kerugian pemilik PLTU untuk memenuhi target JETP, nilai kini",
+      "en": "Potential coal owner losses to meet JETP targets, present value",
+      "zh": "为实现JETP目标煤电业主潜在损失（现值）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "5,6",
+     "satuan": "miliar ton CO2",
+     "label": {
+      "id": "Emisi kumulatif listrik 2022-2050 dalam skenario JETP, proyeksi",
+      "en": "Cumulative power emissions 2022-2050 in the JETP scenario, projection",
+      "zh": "JETP情景下2022至2050年电力累计排放（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "60-80",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Potensi penerimaan negara dari pajak karbon batu bara bertahap, nilai kini",
+      "en": "Possible government revenue from a rising coal carbon tax, present value",
+      "zh": "递增煤电碳税的潜在政府收入（现值）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 10
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Dana JETP hanya sebagian kecil dari kebutuhan; perlu tambahan besar dari swasta dan pemerintah.",
+      "en": "JETP money is only a fraction of the need; large additional private and government finance is required.",
+      "zh": "JETP资金只是所需的一小部分，还需大量私人和政府资金。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Skenario yang selaras 1,5 derajat hampir memotong separuh lebih emisi kumulatif dibanding skenario JETP.",
+      "en": "The 1.5 degree aligned scenario cuts cumulative emissions to less than half of the JETP scenario.",
+      "zh": "符合1.5度的情景使累计排放降至JETP情景的一半以下。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Hibah yang tersedia sangat terbatas, sehingga pinjaman lunak menjadi jalur kompensasi yang paling mungkin.",
+      "en": "Grants are very limited, so concessional loans are the likeliest route to compensation.",
+      "zh": "赠款极其有限，优惠贷款是最可行的补偿途径。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "iesr-industry-roadmap",
+   "judul": "Industry Decarbonization Roadmaps for Indonesia: Opportunities and Challenges to Net-Zero Emissions",
+   "penerbit": "Lawrence Berkeley National Laboratory dan IESR",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2024",
+   "url_pdf": "https://eta-publications.lbl.gov/sites/default/files/industry_decarbonization_roadmaps_for_indonesia-final-rev2.pdf",
+   "url_hal": "https://eta-publications.lbl.gov/sites/default/files/industry_decarbonization_roadmaps_for_indonesia-final-rev2.pdf",
+   "bahasa": "en",
+   "halaman": 145,
+   "wilayah": "indonesia",
+   "topik": [
+    "efisiensi",
+    "hidrogen",
+    "bioenergi",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Peta jalan dekarbonisasi industri besi baja, semen, amonia, pulp dan kertas, serta tekstil, disusun Lawrence Berkeley National Laboratory bersama IESR.",
+    "en": "Decarbonisation roadmaps for Indonesian steel, cement, ammonia, pulp and paper and textiles, by Lawrence Berkeley National Laboratory with IESR.",
+    "zh": "劳伦斯伯克利国家实验室与IESR合作的印尼钢铁、水泥、氨、纸浆造纸和纺织脱碳路线图。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "250",
+     "satuan": "juta ton setara minyak",
+     "label": {
+      "id": "Permintaan energi final industri Indonesia pada 2050 (sekitar 55% energi final nasional), proyeksi",
+      "en": "Final energy demand of Indonesian industry in 2050 (about 55% of national final energy), projection",
+      "zh": "2050年印度尼西亚工业终端能源需求（约占全国55%，预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 18
+    },
+    {
+     "nilai": "19,1",
+     "satuan": "juta orang",
+     "label": {
+      "id": "Tenaga kerja industri pengolahan Indonesia, 2022",
+      "en": "Manufacturing employment in Indonesia, 2022",
+      "zh": "2022年印尼制造业就业"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "20",
+     "satuan": "% PDB",
+     "label": {
+      "id": "Porsi industri pengolahan dalam PDB nasional",
+      "en": "Manufacturing share of national GDP",
+      "zh": "制造业占国内生产总值比重"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 17
+    },
+    {
+     "nilai": "206",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Ekspor industri pengolahan nonmigas Indonesia, 2022",
+      "en": "Non-oil and gas manufacturing exports, 2022",
+      "zh": "2022年印尼非油气制造业出口"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 17
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Perkembangan industri saat ini belum berada pada jalur menuju skenario mendekati nol 2060.",
+      "en": "Current industry development is not on track for the Near Zero 2060 scenario.",
+      "zh": "当前工业发展未走在2060年近零情景轨道上。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Besi baja diarahkan ke tanur listrik berbasis skrap lalu reduksi langsung berbasis hidrogen; penangkapan karbon berperan sangat kecil.",
+      "en": "Steel should move to scrap electric arc furnaces, then hydrogen direct reduction; carbon capture plays a very limited role.",
+      "zh": "钢铁应先转向废钢电炉，再转向氢直接还原；碳捕集作用很有限。"
+     },
+     "hlm": 14
+    },
+    {
+     "teks": {
+      "id": "Dibutuhkan target emisi per sektor yang jelas dan kerangka kebijakan untuk peralihan bahan bakar dan efisiensi.",
+      "en": "Clear sectoral emission targets and a policy framework for fuel switching and efficiency are needed.",
+      "zh": "需要明确的行业排放目标及推动燃料转换和能效的政策框架。"
+     },
+     "hlm": 15
+    }
+   ]
+  },
+  {
+   "id": "iesr-isfo-2023",
+   "judul": "Indonesia Sustainable Finance Outlook 2023: Financing the Energy Transition, Tracking Indonesia Sustainable Finance Flows Towards Meeting 2030 NDC Target",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2022-10",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2022/10/IESR-Indonesia-Sustainable-Finance-Outlook-ISFO-2023.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2022/10/IESR-Indonesia-Sustainable-Finance-Outlook-ISFO-2023.pdf",
+   "bahasa": "en",
+   "halaman": 58,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "karbon",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Laporan IESR tentang aliran pendanaan publik dan swasta untuk energi terbarukan, hambatannya, serta persiapan perdagangan karbon dan platform pensiun dini PLTU.",
+    "en": "IESR report on public and private finance flows to renewables, the barriers, and preparations for carbon trading and the coal retirement platform.",
+    "zh": "IESR关于可再生能源公私资金流动、障碍以及碳交易和煤电退役平台筹备情况的报告。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "8",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Investasi minimal yang dibutuhkan untuk bauran 23% energi terbarukan 2025",
+      "en": "Minimum annual investment needed for a 23% renewable mix by 2025",
+      "zh": "实现2025年可再生占比23%所需年最低投资"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "1,62",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Rata-rata investasi energi terbarukan lima tahun sebelum 2022",
+      "en": "Average annual renewable investment in the five years before 2022",
+      "zh": "2022年前五年可再生能源年均投资"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "3,91",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Target investasi energi terbarukan Indonesia, 2022",
+      "en": "Indonesian renewable investment target, 2022",
+      "zh": "2022年印尼可再生能源投资目标"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "1",
+     "satuan": "triliun dolar AS",
+     "label": {
+      "id": "Kebutuhan investasi menuju emisi nol bersih 2060 menurut Kementerian ESDM, proyeksi",
+      "en": "Investment needed for net zero by 2060 per the energy ministry, projection",
+      "zh": "能矿部测算2060年净零所需投资（预测）"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tarif energi terbarukan yang kurang menarik, persaingan dengan bahan bakar bersubsidi, dan pengadaan yang tidak pasti menahan investor.",
+      "en": "Unattractive tariffs, competition with subsidised fossil fuels and unpredictable procurement hold investors back.",
+      "zh": "电价缺乏吸引力、与补贴化石燃料竞争以及采购不确定，阻碍投资者。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Anggaran publik untuk energi terbarukan sangat kecil dibanding kebutuhan.",
+      "en": "Public budget for renewables is negligible compared with what is needed.",
+      "zh": "可再生能源公共预算与需求相比微不足道。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Penerapan skema pajak dan perdagangan karbon ditunda dari April 2022.",
+      "en": "The carbon cap, tax and trade scheme was postponed from April 2022.",
+      "zh": "碳限额、税与交易机制自2022年4月起推迟。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "iesr-zet-2026",
+   "judul": "Zero-Emission Trucks in Indonesia: A Policy and Regulatory Roadmap for Heavy- and Medium-Duty Freight",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2026-06",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2026/06/Zero-Emission-Trucks-in-Indonesia-A-Policy-and-Regulatory-Roadmap-for-Heavy-and-Medium-Duty-Freight-_-IESR-2026.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2026/06/Zero-Emission-Trucks-in-Indonesia-A-Policy-and-Regulatory-Roadmap-for-Heavy-and-Medium-Duty-Freight-_-IESR-2026.pdf",
+   "bahasa": "en",
+   "halaman": 55,
+   "wilayah": "indonesia",
+   "topik": [
+    "kendaraan-listrik",
+    "efisiensi",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Peta jalan truk tanpa emisi untuk angkutan barang sedang dan berat di Indonesia: emisi, biaya kepemilikan, dan penghematan subsidi. Memuat ringkasan berbahasa Indonesia.",
+    "en": "Roadmap for zero-emission medium and heavy trucks in Indonesia covering emissions, ownership costs and subsidy savings. Includes an Indonesian summary.",
+    "zh": "印尼中重型零排放货车路线图，涵盖排放、持有成本和补贴节省，附印尼语摘要。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "168",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Emisi sektor transportasi Indonesia, 2024",
+      "en": "Transport sector emissions in Indonesia, 2024",
+      "zh": "2024年印尼交通部门排放"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "33",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi emisi jalan yang berasal dari truk barang, padahal hanya 4% kendaraan",
+      "en": "Share of road emissions from freight trucks, which are only 4% of vehicles",
+      "zh": "货车仅占车辆4%，却贡献道路排放占比"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "25,9",
+     "satuan": "miliar dolar AS",
+     "label": {
+      "id": "Beban impor minyak olahan Indonesia, 2024",
+      "en": "Indonesian refined petroleum import bill, 2024",
+      "zh": "2024年印尼成品油进口支出"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "78",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan kebutuhan energi akhir bila 100% truk tanpa emisi pada 2060, proyeksi",
+      "en": "Cut in final energy demand with 100% zero-emission trucks by 2060, projection",
+      "zh": "2060年货车全面零排放时终端能耗降幅（预测）"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 9
+    },
+    {
+     "nilai": "60",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan biaya awal truk listrik dengan skema tukar baterai",
+      "en": "Upfront cost reduction of electric trucks with battery swapping",
+      "zh": "换电模式下电动货车购置成本降幅"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Truk listrik masih lebih mahal daripada truk diesel berbahan bakar bersubsidi, terutama karena biaya awal.",
+      "en": "Electric trucks still cost more than diesel trucks on subsidised fuel, mainly due to upfront cost.",
+      "zh": "与使用补贴燃油的柴油车相比电动货车仍更贵，主因购置成本高。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Tiap truk listrik menghindari beban subsidi sekitar Rp21 juta per tahun pada 2030.",
+      "en": "Each electric truck avoids about IDR 21 million a year in subsidies by 2030.",
+      "zh": "到2030年每辆电动货车每年约避免2100万印尼盾补贴。"
+     },
+     "hlm": 9
+    },
+    {
+     "teks": {
+      "id": "Efisiensi truk listrik 62 sampai 87% lebih tinggi daripada truk diesel.",
+      "en": "Electric trucks are 62-87% more efficient than diesel ones.",
+      "zh": "电动货车能效比柴油车高62%至87%。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "iesr-ev-2020",
+   "judul": "The Role of Electric Vehicles in Decarbonizing Indonesia's Road Transport Sector",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2020-03",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2020/04/Final_The-Role-of-EV-in-Decarbonizing-Road-Transport-Sector-in-Indonesia.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2020/04/Final_The-Role-of-EV-in-Decarbonizing-Road-Transport-Sector-in-Indonesia.pdf",
+   "bahasa": "en",
+   "halaman": 68,
+   "wilayah": "indonesia",
+   "topik": [
+    "kendaraan-listrik",
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Pemodelan adopsi mobil dan motor listrik Indonesia sampai 2050 dalam tiga skenario kebijakan, dengan dampaknya pada emisi. Menjadi acuan awal kebijakan kendaraan listrik.",
+    "en": "Modelling of electric car and motorcycle adoption in Indonesia to 2050 under three policy scenarios, with emission effects. An early reference for EV policy.",
+    "zh": "在三种政策情景下模拟至2050年印尼电动汽车与摩托车普及及其排放影响，是早期电动车政策参考。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "28",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi transportasi dalam emisi gas rumah kaca terkait energi, 2018",
+      "en": "Transport share of energy-related greenhouse gas emissions, 2018",
+      "zh": "2018年交通占能源相关温室气体排放比重"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "45",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi transportasi dalam konsumsi energi akhir, 2018",
+      "en": "Transport share of final energy consumption, 2018",
+      "zh": "2018年交通占终端能源消费比重"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "94",
+     "satuan": "%",
+     "label": {
+      "id": "Energi transportasi yang berasal dari bahan bakar minyak",
+      "en": "Transport energy coming from petroleum fuels",
+      "zh": "交通能源中石油燃料占比"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 11
+    },
+    {
+     "nilai": "50-70",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Emisi yang dihindari kendaraan listrik pada 2050 dalam skenario ambisius, proyeksi",
+      "en": "Emissions avoided by EVs in 2050 under the ambitious scenario, projection",
+      "zh": "激进情景下2050年电动车避免排放（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tanpa insentif pajak, adopsi mobil listrik tidak akan melewati 1% pada 2050.",
+      "en": "Without tax incentives, electric car adoption would not exceed 1% by 2050.",
+      "zh": "若无税收激励，到2050年电动汽车普及率不超过1%。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Untuk motor listrik, ketersediaan pengisian daya publik paling menentukan.",
+      "en": "For electric motorcycles, public charging availability matters most.",
+      "zh": "对电动摩托车而言，公共充电最关键。"
+     },
+     "hlm": 13
+    },
+    {
+     "teks": {
+      "id": "Studi menyarankan larangan penjualan kendaraan bermesin bakar paling lambat 2035.",
+      "en": "The study recommends banning combustion vehicle sales by 2035.",
+      "zh": "研究建议最迟2035年禁售燃油车。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "iesr-climate-transparency-2021",
+   "judul": "Laporan Climate Transparency 2021 Indonesia: Membandingkan Aksi Iklim G20 Menuju Net Zero",
+   "penerbit": "Climate Transparency (diterbitkan bersama IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2021-10",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2021/11/COMS-PUB-0036_Climate-Transparency-Report_Indonesia-Country-Profile.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2021/11/COMS-PUB-0036_Climate-Transparency-Report_Indonesia-Country-Profile.pdf",
+   "bahasa": "id",
+   "halaman": 20,
+   "wilayah": "indonesia",
+   "topik": [
+    "karbon",
+    "data-statistik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Profil Indonesia dalam laporan Climate Transparency yang membandingkan emisi, bauran energi, dan kebijakan iklim dengan negara G20. Berbahasa Indonesia.",
+    "en": "Indonesia country profile in the Climate Transparency report comparing emissions, energy mix and climate policy with the G20. Written in Indonesian.",
+    "zh": "Climate Transparency报告的印尼国别简报，将排放、能源结构和气候政策与G20比较，印尼语。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "947",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Emisi gas rumah kaca Indonesia di luar penggunaan lahan, 2018",
+      "en": "Indonesian greenhouse gas emissions excluding land use, 2018",
+      "zh": "2018年印尼温室气体排放（不含土地利用）"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "157",
+     "satuan": "%",
+     "label": {
+      "id": "Kenaikan emisi di luar penggunaan lahan, 1990-2018",
+      "en": "Rise in emissions excluding land use, 1990-2018",
+      "zh": "1990至2018年排放增幅（不含土地利用）"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "74,7",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi bahan bakar fosil dalam bauran energi, 2020",
+      "en": "Fossil fuel share of the energy mix, 2020",
+      "zh": "2020年能源结构中化石燃料占比"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "620",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Emisi CO2 pembakaran bahan bakar, puncak 2018",
+      "en": "Fuel combustion CO2 emissions, 2018 peak",
+      "zh": "燃料燃烧二氧化碳排放2018年峰值"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pembangkitan listrik penyumbang terbesar emisi pembakaran, diikuti transportasi dan industri.",
+      "en": "Power generation is the largest source of combustion emissions, followed by transport and industry.",
+      "zh": "发电是燃烧排放最大来源，其次为交通和工业。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Target iklim Indonesia 2030 dinilai belum sesuai porsi adil untuk batas 1,5 derajat.",
+      "en": "Indonesia's 2030 target is judged not a fair share for the 1.5 degree limit.",
+      "zh": "印尼2030年目标被认为未达到1.5度的公平份额。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Panas bumi menjadi porsi terbesar energi terbarukan dalam pasokan energi.",
+      "en": "Geothermal is the largest share of renewables in energy supply.",
+      "zh": "地热是能源供应中占比最大的可再生能源。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "iesr-surya-kota",
+   "judul": "Energi Surya untuk Kota: Analisa Potensi Pasar dan Rekomendasi untuk Akselerasi Pengembangan Rooftop Solar di Dua Kota Metropolitan di Indonesia",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2019-07",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2019/07/IESR-Report-Energi-Surya-Untuk-Kota-Analisa-Potensi-Pasar.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2019/07/IESR-Report-Energi-Surya-Untuk-Kota-Analisa-Potensi-Pasar.pdf",
+   "bahasa": "id",
+   "halaman": 8,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Ringkasan survei rumah tangga di Jabodetabek dan Surabaya tentang pengetahuan, minat beli, dan syarat pemasangan surya atap. Berguna untuk merancang insentif.",
+    "en": "Summary of household surveys in Greater Jakarta and Surabaya on awareness, purchase intention and conditions for rooftop solar. Useful for designing incentives.",
+    "zh": "大雅加达与泗水家庭屋顶光伏认知、购买意愿和安装条件调查摘要，可用于设计激励。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "194-655",
+     "satuan": "GWp",
+     "label": {
+      "id": "Potensi teknis surya atap seluruh rumah di Indonesia (data 2015)",
+      "en": "Rooftop solar technical potential of all Indonesian homes (2015 data)",
+      "zh": "印尼全部住宅屋顶光伏技术潜力（2015年数据）"
+     },
+     "tahun": 2015,
+     "jenis": "data",
+     "hlm": 1
+    },
+    {
+     "nilai": "17,8",
+     "satuan": "%",
+     "label": {
+      "id": "Potensi pasar realistis dari potensi teknis tersebut",
+      "en": "Realistic market share of that technical potential",
+      "zh": "该技术潜力中的现实市场比例"
+     },
+     "tahun": 2019,
+     "jenis": "survei",
+     "hlm": 1
+    },
+    {
+     "nilai": "85",
+     "satuan": "%",
+     "label": {
+      "id": "Responden Jabodetabek yang akan memasang bila diwajibkan pemerintah",
+      "en": "Greater Jakarta respondents who would install if required by government",
+      "zh": "若政府强制则会安装的大雅加达受访者"
+     },
+     "tahun": 2019,
+     "jenis": "survei",
+     "hlm": 6
+    },
+    {
+     "nilai": "63",
+     "satuan": "%",
+     "label": {
+      "id": "Responden Surabaya yang menyetujui kewajiban yang sama",
+      "en": "Surabaya respondents accepting the same obligation",
+      "zh": "接受同一强制要求的泗水受访者"
+     },
+     "tahun": 2019,
+     "jenis": "survei",
+     "hlm": 6
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Saat harga Rp15 juta per kWp diungkap, minat beli di Surabaya turun menjadi satu dari lima orang.",
+      "en": "When the price of IDR 15 million per kWp was shown, intention in Surabaya fell to one in five.",
+      "zh": "告知每千瓦峰1500万印尼盾价格后，泗水购买意愿降至五分之一。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Rumah tangga menginginkan penghematan listrik minimal 50% dan balik modal di bawah 7 tahun.",
+      "en": "Households want at least 50% bill savings and payback under 7 years.",
+      "zh": "家庭希望电费至少节省50%且回收期少于7年。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Bila kewajiban disertai subsidi atau insentif, kesediaan memasang di kedua kota melampaui 90%.",
+      "en": "If an obligation comes with subsidies, willingness in both cities exceeds 90%.",
+      "zh": "强制要求配合补贴时，两市安装意愿超过90%。"
+     },
+     "hlm": 6
+    }
+   ]
+  },
+  {
+   "id": "iesr-gov-rooftop-2019",
+   "judul": "Energi Surya dan Perannya untuk Mendorong Pembangunan Daerah: Potensi PLTS Atap untuk Bangunan Pemerintah di Indonesia",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2019-10",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2019/10/Technical-Paper-Potensi-PLTS-Atap-untuk-Bangunan-Pemerintah-di-Indonesia-1.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2019/10/Technical-Paper-Potensi-PLTS-Atap-untuk-Bangunan-Pemerintah-di-Indonesia-1.pdf",
+   "bahasa": "id",
+   "halaman": 28,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "data-statistik",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Perhitungan potensi teknis surya atap pada sampel gedung pemerintah di Sumatera Utara, Jakarta, Jawa Tengah, Bali, dan Surabaya berbasis citra satelit.",
+    "en": "Satellite-imagery estimate of rooftop solar potential on sampled government buildings in North Sumatra, Jakarta, Central Java, Bali and Surabaya.",
+    "zh": "基于卫星影像测算北苏门答腊、雅加达、中爪哇、巴厘和泗水政府建筑样本的屋顶光伏潜力。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "95",
+     "satuan": "MW",
+     "label": {
+      "id": "Total kapasitas surya terpasang Indonesia, akhir 2018",
+      "en": "Total installed solar in Indonesia, end of 2018",
+      "zh": "2018年底印尼光伏装机"
+     },
+     "tahun": 2018,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "30",
+     "satuan": "% luas atap",
+     "label": {
+      "id": "Kewajiban surya atap untuk gedung pemerintah menurut RUEN",
+      "en": "Rooftop solar obligation for government buildings under the national energy plan",
+      "zh": "国家能源规划对政府建筑屋顶光伏的要求"
+     },
+     "tahun": 2017,
+     "jenis": "data",
+     "hlm": 3
+    },
+    {
+     "nilai": "2.647,3",
+     "satuan": "kWp",
+     "label": {
+      "id": "Potensi 18 gedung kantor pemerintah provinsi Sumatera Utara dan Kota Medan",
+      "en": "Potential of 18 North Sumatra provincial and Medan city office buildings",
+      "zh": "北苏门答腊省与棉兰市18栋办公楼潜力"
+     },
+     "tahun": 2019,
+     "jenis": "data",
+     "hlm": 5
+    },
+    {
+     "nilai": "5.849",
+     "satuan": "kWp",
+     "label": {
+      "id": "Potensi gedung utama kementerian di Jakarta",
+      "en": "Potential of main ministry buildings in Jakarta",
+      "zh": "雅加达各部委主楼潜力"
+     },
+     "tahun": 2019,
+     "jenis": "data",
+     "hlm": 6
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "RUPTL 2019-2028 hanya menargetkan 2 GW surya, jauh di bawah target kebijakan energi.",
+      "en": "The 2019-2028 plan targeted only 2 GW of solar, far below energy policy targets.",
+      "zh": "2019至2028年供电计划仅列2吉瓦光伏，远低于能源政策目标。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Iradiasi Indonesia merata sepanjang tahun, 3,6 sampai 6 kWh per meter persegi per hari.",
+      "en": "Indonesian irradiation is steady all year at 3.6 to 6 kWh per square metre per day.",
+      "zh": "印尼全年日照稳定，每日每平方米3.6至6千瓦时。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Kantor wali kota dan bupati yang disampel di Sumatera Utara berpotensi 5,8 MWp.",
+      "en": "Sampled mayor and regent offices in North Sumatra have 5.8 MWp potential.",
+      "zh": "北苏门答腊抽样市长与县长办公楼潜力5.8兆瓦峰。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "iesr-ev-handbook-2025",
+   "judul": "Indonesia Electric Vehicle Handbook 2025",
+   "penerbit": "Institute for Essential Services Reform (IESR)",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2026-05",
+   "url_pdf": "https://iesr.or.id/wp-content/uploads/2026/05/Indonesia-Electric-Vehicle-Handbook-2025-_-IESR.pdf",
+   "url_hal": "https://iesr.or.id/wp-content/uploads/2026/05/Indonesia-Electric-Vehicle-Handbook-2025-_-IESR.pdf",
+   "bahasa": "en",
+   "halaman": 46,
+   "wilayah": "indonesia",
+   "topik": [
+    "kendaraan-listrik",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Buku data ringkas kendaraan listrik Indonesia: penjualan tahunan per jenis, pangsa pasar, dan jumlah mobil serta motor listrik di jalan sampai 2025.",
+    "en": "Compact data book on Indonesian electric vehicles: annual sales by type, market share and the electric car and motorcycle stock to 2025.",
+    "zh": "印尼电动车简明数据手册：按类型的年销量、市场份额以及至2025年电动汽车与摩托车保有量。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "68.827",
+     "satuan": "unit",
+     "label": {
+      "id": "Penjualan mobil listrik baterai, Januari sampai Oktober 2025",
+      "en": "Battery electric car sales, January to October 2025",
+      "zh": "2025年1至10月纯电动汽车销量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "43.554",
+     "satuan": "unit",
+     "label": {
+      "id": "Penjualan mobil listrik baterai, 2024",
+      "en": "Battery electric car sales, 2024",
+      "zh": "2024年纯电动汽车销量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "5",
+     "satuan": "%",
+     "label": {
+      "id": "Pangsa pasar mobil listrik baterai, 2024",
+      "en": "Battery electric car market share, 2024",
+      "zh": "2024年纯电动汽车市场份额"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "162.321",
+     "satuan": "unit",
+     "label": {
+      "id": "Mobil listrik roda empat di jalan, 2025",
+      "en": "Four-wheel EV stock on the road, 2025",
+      "zh": "2025年四轮电动车保有量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "233.583",
+     "satuan": "unit",
+     "label": {
+      "id": "Motor listrik di jalan, 2025",
+      "en": "Electric two-wheeler stock, 2025",
+      "zh": "2025年电动两轮车保有量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 9
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Penjualan mobil listrik baterai naik dari 10.314 pada 2022 menjadi 43.554 pada 2024.",
+      "en": "Battery electric car sales rose from 10,314 in 2022 to 43,554 in 2024.",
+      "zh": "纯电动汽车销量从2022年10314辆增至2024年43554辆。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Mobil hibrida masih terjual lebih banyak daripada mobil listrik baterai pada 2023.",
+      "en": "Hybrids still outsold battery electric cars in 2023.",
+      "zh": "2023年混动车销量仍高于纯电动车。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Stok mobil listrik roda empat hanya 205 unit pada 2020.",
+      "en": "The four-wheel EV stock was only 205 in 2020.",
+      "zh": "2020年四轮电动车保有量仅205辆。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "iesr-just-coal-sei-2023",
+   "judul": "A just coal transition in Indonesia: actors, framings and future directions",
+   "penerbit": "Stockholm Environment Institute (SEI), disusun bersama IESR",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2023-10",
+   "url_pdf": "https://www.sei.org/wp-content/uploads/2023/10/sei2023-051-coal-indonesia.pdf",
+   "url_hal": "https://doi.org/10.51414/sei2023.051",
+   "bahasa": "en",
+   "halaman": 28,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Kajian SEI bersama IESR tentang siapa saja pelaku di sektor batu bara Indonesia dan bagaimana mereka memaknai transisi yang adil. Perbedaan pandangan serta hambatan ekonomi, sosial, teknologi, dan kebijakan dinilai dapat menahan pengurangan batu bara.",
+    "en": "An SEI study co-produced with IESR on who shapes Indonesia's coal sector and how they understand a just transition. Diverging views and economic, social, technical and policy barriers could slow the coal phase-down.",
+    "zh": "SEI与IESR合作研究印度尼西亚煤炭领域的主要参与者及其对公正转型的理解。观点分歧以及经济、社会、技术和政策障碍可能延缓减煤进程。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "614",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Produksi batu bara Indonesia, 2021",
+      "en": "Indonesia coal production, 2021",
+      "zh": "2021年印度尼西亚煤炭产量"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "1,8",
+     "satuan": "% PDB",
+     "label": {
+      "id": "Porsi tambang batu bara dan lignit dalam PDB Indonesia, 2019-2020",
+      "en": "Share of coal and lignite mining in Indonesia's GDP, 2019-2020",
+      "zh": "2019-2020年煤炭与褐煤开采占印度尼西亚GDP比重"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "2,17",
+     "satuan": "miliar dolar AS per tahun",
+     "label": {
+      "id": "Rata-rata penerimaan negara Indonesia dari batu bara, 2015-2018",
+      "en": "Average annual Indonesian government revenue from coal, 2015-2018",
+      "zh": "2015-2018年印度尼西亚政府煤炭年均收入"
+     },
+     "tahun": "2018",
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi royalti batu bara yang mengalir ke pemerintah provinsi dan kabupaten di Indonesia",
+      "en": "Share of coal royalties going to Indonesian provincial and district governments",
+      "zh": "印度尼西亚煤炭特许权使用费分给省县政府的比例"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 15
+    },
+    {
+     "nilai": "250.000",
+     "satuan": "orang",
+     "label": {
+      "id": "Pekerja formal di industri batu bara dan yang bergantung padanya di Indonesia, perkiraan",
+      "en": "Formal workers in coal and coal-dependent industries in Indonesia, estimate",
+      "zh": "印度尼西亚煤炭及依赖煤炭行业的正式就业人数（估计）"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "11",
+     "satuan": "% lapangan kerja",
+     "label": {
+      "id": "Porsi industri batu bara dalam lapangan kerja Kalimantan Timur",
+      "en": "Coal industry share of jobs in East Kalimantan",
+      "zh": "煤炭行业占东加里曼丹就业的比重"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 16
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pemerintah, perusahaan, pemberi dana, dan masyarakat sipil memahami transisi yang adil secara berbeda, sehingga arah bersama sulit terbentuk.",
+      "en": "Government, companies, financiers and civil society read the just transition differently, which makes a shared direction hard to reach.",
+      "zh": "政府、企业、出资方与公民社会对公正转型理解不同，难以形成共同方向。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Secara nasional tenaga kerja formal batu bara kecil, tetapi ketergantungan di daerah penghasil jauh lebih besar.",
+      "en": "Formal coal employment is small nationally, yet dependence in producing regions is much higher.",
+      "zh": "全国范围内煤炭正式就业规模不大，但产煤地区依赖程度高得多。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Tambang ilegal melibatkan banyak orang dan hampir tidak tercakup dalam rencana transisi resmi.",
+      "en": "Illegal mining involves many people and sits largely outside formal transition planning.",
+      "zh": "非法采矿涉及大量人员，基本不在正式转型规划之内。"
+     },
+     "hlm": 11
+    }
+   ]
+  },
+  {
+   "id": "iesr-coal-pathways-2024",
+   "judul": "1.5°C-aligned Coal Power Transition Pathways in Indonesia: Additional Strategies Beyond the Comprehensive Investment and Policy Plan (CIPP)",
+   "penerbit": "Center for Global Sustainability (University of Maryland) dan IESR",
+   "jenis_lembaga": "think-tank",
+   "tanggal": "2024-06",
+   "url_pdf": "https://cgs.umd.edu/sites/default/files/2024-06/Final_Indonesia%20Report_JETP_6.4.pdf",
+   "url_hal": "https://cgs.umd.edu/sites/default/files/2024-06/Final_Indonesia%20Report_JETP_6.4.pdf",
+   "bahasa": "en",
+   "halaman": 29,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "kebijakan",
+    "jaringan",
+    "surya"
+   ],
+   "ringkas": {
+    "id": "Pemodelan jalur PLTU Indonesia yang selaras 1,5 derajat, mencakup pembangkit jaringan PLN dan captive sampai 2050. Strategi tambahan di luar rencana JETP dinilai per unit, dari pembatalan, pengurangan operasi, sampai pensiun dini.",
+    "en": "Modelling of a 1.5°C-aligned path for Indonesian coal power, covering both on-grid and captive plants to 2050. Strategies beyond the JETP plan are assessed unit by unit, from cancellation and lower utilisation to early retirement.",
+    "zh": "对印度尼西亚煤电与1.5摄氏度目标一致路径的建模，涵盖并网及自备电厂至2050年。逐台评估JETP规划之外的策略，包括取消项目、降低利用率和提前退役。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "15",
+     "satuan": "GW",
+     "label": {
+      "id": "PLTU captive yang beroperasi di Indonesia, 2023 (28% kapasitas batu bara)",
+      "en": "Operating captive coal capacity in Indonesia, 2023 (28% of coal capacity)",
+      "zh": "2023年印度尼西亚在运自备煤电装机（占煤电28%）"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "382",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Puncak emisi sektor listrik Indonesia pada 2025 dalam jalur 1,5 derajat, proyeksi",
+      "en": "Peak Indonesian power emissions in 2025 under the 1.5°C pathway, projection",
+      "zh": "1.5摄氏度路径下2025年印度尼西亚电力排放峰值（预测）"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "612",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Penurunan emisi 2025-2050 dari strategi tambahan untuk PLTU jaringan, proyeksi",
+      "en": "Emission cuts in 2025-2050 from added strategies for on-grid coal plants, projection",
+      "zh": "2025-2050年并网煤电追加策略减排量（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 17
+    },
+    {
+     "nilai": "2,6",
+     "satuan": "GW",
+     "label": {
+      "id": "PLTU captive tahap pra-konstruksi yang diusulkan dibatalkan",
+      "en": "Pre-construction captive coal capacity proposed for cancellation",
+      "zh": "建议取消的前期阶段自备煤电装机"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "11,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Surya yang menggantikan 2,5 GW PLTU captive sampai 2040, proyeksi",
+      "en": "Solar replacing 2.5 GW of captive coal by 2040, projection",
+      "zh": "到2040年替代2.5 GW自备煤电的光伏装机（预测）"
+     },
+     "tahun": "2040",
+     "jenis": "proyeksi",
+     "hlm": 15
+    },
+    {
+     "nilai": "21",
+     "satuan": "%",
+     "label": {
+      "id": "Penurunan biaya pembangkitan sistem listrik Indonesia pada 2030 dibanding 2023, proyeksi",
+      "en": "Fall in Indonesian power generation cost by 2030 versus 2023, projection",
+      "zh": "2030年印度尼西亚发电成本较2023年的降幅（预测）"
+     },
+     "tahun": "2030",
+     "jenis": "proyeksi",
+     "hlm": 23
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "PLTU captive dikecualikan dari larangan pembangunan batu bara baru dan emisinya masih akan naik karena proyek yang sedang dibangun.",
+      "en": "Captive coal is exempt from the ban on new coal plants, and its emissions will still rise because of projects under construction.",
+      "zh": "自备煤电不受新建煤电禁令限制，在建项目仍将推高其排放。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Untuk PLTU jaringan, sampai 2030 penurunan emisi terutama berasal dari pengurangan jam operasi, lalu pensiun dini makin penting sesudah 2035.",
+      "en": "For on-grid plants, cuts to 2030 come mainly from running them less, with early retirement mattering more after 2035.",
+      "zh": "并网煤电到2030年主要靠降低运行时间减排，2035年后提前退役作用增大。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Rencana investasi JETP tidak menganalisis pembangkit captive dan jalurnya dinilai belum selaras 1,5 derajat.",
+      "en": "The JETP investment plan leaves out captive plants and its pathway is judged not 1.5°C aligned.",
+      "zh": "JETP投资计划未分析自备电厂，其路径被认为未与1.5摄氏度目标一致。"
+     },
+     "hlm": 7
+    }
+   ]
+  }
+ ]
+}

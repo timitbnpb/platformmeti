@@ -42,10 +42,11 @@ function linimasa(r) {
 
 async function mulai() {
   akar.innerHTML = hantuHtml(6);
-  const id = idJalur();
+  let id = idJalur();
   let proyek, org, prog, reg, ber, foto, terpadu;
   try { [proyek, org, prog, reg, ber, foto, terpadu] = await Promise.all(["proyek", "organisasi", "program", "regulasi", "berita"].map(muat).concat(muat("berita_foto").catch(() => ({})), muat("proyek_terpadu").catch(() => null))); } catch { akar.innerHTML = galatHtml("pf.galat"); return; }
   // status dan kapasitas mengikuti dataset terpadu, sama dengan /proyek dan /peta; id yang sudah dilebur tetap memakai baris aslinya
+  id = proyek.baris.find((x) => x.id === id)?.gabung_ke || id;   // id proyek yang digabung tetap terbuka
   const p = barisRinci(terpadu, proyek).find((x) => x.id === id && x.profil) || proyek.baris.find((x) => x.id === id);
   if (!p) { akar.innerHTML = galatHtml("pf.p.tak"); return; }
   const r = barisProyek(p);

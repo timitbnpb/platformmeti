@@ -1,0 +1,670 @@
+{
+ "baris": [
+  {
+   "id": "lp-gep26-jaringan",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Investasi jaringan listrik dunia sampai 2050",
+    "en": "Global power grid investment to 2050",
+    "zh": "至2050年全球电网投资"
+   },
+   "tanya": {
+    "id": "Berapa belanja transmisi dan distribusi listrik dunia per tahun pada 2035 dan 2050 menurut proyeksi?",
+    "en": "How much is the world projected to spend on transmission and distribution each year in 2035 and 2050?",
+    "zh": "预计2035年和2050年全球每年输配电投资是多少？"
+   },
+   "inti": {
+    "id": "belanja tahunan jaringan dunia yang diproyeksikan untuk 2050",
+    "en": "projected annual global grid spending in 2050",
+    "zh": "2050年全球电网年度投资预测值"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "billion USD",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2026. Terbit September 2026. Angka 2025 sampai 2050 berupa proyeksi, di luar inflasi; sumber yang ditulis di figur: McKinsey Platform for Industrial Electrification. Laju 2025 sampai 2050 tertulis 3,2% per tahun (transmisi 1,1%, distribusi 4,2%). Angka dunia, bukan Indonesia.",
+    "en": "McKinsey & Company, Global Energy Perspective 2026. Published September 2026. Figures are projections excluding inflation; source on the exhibit: McKinsey Platform for Industrial Electrification. Stated growth 2025 to 2050 is 3.2% a year (transmission 1.1%, distribution 4.2%). World figures, not Indonesia.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2026》。2026年9月发布。数据为剔除通胀的预测值；图中注明来源为McKinsey Platform for Industrial Electrification。2025至2050年年均增速3.2%（输电1.1%，配电4.2%）。为全球数据，非印尼数据。"
+   },
+   "laporan": "gep-2026",
+   "hlm": 11,
+   "tautan": [
+    "/jaringan",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-gep26-surya-baterai-lintang",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Surya dengan baterai paling murah di lintang rendah (2026)",
+    "en": "Firmed solar is cheapest at low latitudes (2026)",
+    "zh": "低纬度地区光伏配储成本最低（2026年）"
+   },
+   "tanya": {
+    "id": "Berapa biaya listrik surya yang dimantapkan baterai pada 2026 di berbagai garis lintang?",
+    "en": "What does solar firmed with batteries cost at different latitudes in 2026?",
+    "zh": "2026年不同纬度的光伏配储度电成本是多少？"
+   },
+   "inti": {
+    "id": "biaya surya dengan baterai di lintang 10 derajat; Indonesia berada di sekitar khatulistiwa",
+    "en": "cost of firmed solar at 10 degrees latitude; Indonesia straddles the equator",
+    "zh": "纬度10度处的光伏配储成本；印尼地处赤道附近"
+   },
+   "satuan": {
+    "id": "USD per MWh",
+    "en": "USD per MWh",
+    "zh": "美元/兆瓦时"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2026. Terbit September 2026. Perkiraan model penerbit untuk 2026 dengan keandalan 90% di enam kota acuan; belum ada kota di Indonesia. Catatan kaki menulis belanja modal PV USD 800.000 dan baterai USD 250.000 dengan satuan yang tidak jelas. Pembanding gas bertentangan di dalam laporan: teks menulis sekitar 165 USD per MWh, grafik 125. Belum disandingkan dengan angka platform karena belum ada biaya surya berbaterai Indonesia.",
+    "en": "McKinsey & Company, Global Energy Perspective 2026. Published September 2026. Publisher model estimate for 2026 at 90% reliability in six reference cities; none is in Indonesia. The footnote states capex of USD 800,000 for PV and USD 250,000 for batteries with unclear units. The gas benchmark is inconsistent inside the report: about 165 USD per MWh in the text, 125 on the chart. Not set against platform data because there is no Indonesian firmed-solar cost.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2026》。2026年9月发布。为发布方模型对2026年的估算，可靠性90%，六个参考城市，不含印尼城市。脚注所列资本支出为光伏80万美元、电池25万美元，单位表述不清。报告内部燃气对比值不一致：正文约165美元/兆瓦时，图表为125。平台暂无印尼光伏配储成本，故未对比。"
+   },
+   "laporan": "gep-2026",
+   "hlm": 44,
+   "tautan": [
+    "/surya",
+    "/teknologi"
+   ]
+  },
+  {
+   "id": "lp-gep26-pusat-data",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Listrik pusat data dunia, 2025 lawan 2040",
+    "en": "Data centre power demand, 2025 versus 2040",
+    "zh": "全球数据中心用电：2025年与2040年"
+   },
+   "tanya": {
+    "id": "Seberapa besar permintaan listrik pusat data dunia bisa membesar antara 2025 dan 2040?",
+    "en": "How much could global data centre electricity demand grow between 2025 and 2040?",
+    "zh": "2025年至2040年全球数据中心用电需求可能增长多少？"
+   },
+   "inti": {
+    "id": "permintaan 2040 pada lintasan dasar, dari 800 TWh pada 2025",
+    "en": "2040 demand on the baseline path, up from 800 TWh in 2025",
+    "zh": "基准路径下2040年需求，2025年为800太瓦时"
+   },
+   "satuan": {
+    "id": "ribu TWh",
+    "en": "thousand TWh",
+    "zh": "千太瓦时"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2026. Terbit September 2026. Tiga lintasan proyeksi; sumber di figur: model pasok dan permintaan pusat data milik McKinsey. Pertumbuhan 3,8 sampai 5,2 kali tertulis. Penerbit menyebut gambaran sesudah 2030 sangat tidak pasti.",
+    "en": "McKinsey & Company, Global Energy Perspective 2026. Published September 2026. Three projected paths; source on the exhibit: McKinsey proprietary data centre supply and demand models. Stated growth is 3.8 to 5.2 times. The publisher says the picture after 2030 is highly uncertain.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2026》。2026年9月发布。三条预测路径；图中来源为McKinsey数据中心供需专有模型。增长3.8至5.2倍。发布方称2030年后前景高度不确定。"
+   },
+   "laporan": "gep-2026",
+   "hlm": 22,
+   "tautan": [
+    "/teknologi",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-gep26-premi-fragmentasi",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Tambahan biaya 2035 bila perdagangan dunia terpecah",
+    "en": "Cost premium in 2035 if world trade fragments",
+    "zh": "全球贸易碎片化下2035年的成本溢价"
+   },
+   "tanya": {
+    "id": "Teknologi dan bahan bakar mana yang paling mahal akibat rantai pasok terpecah di AS dan Uni Eropa pada 2035?",
+    "en": "Which technologies and fuels get most expensive in the US and EU by 2035 if supply chains fragment?",
+    "zh": "若供应链割裂，2035年美欧哪些技术和燃料涨价最多？"
+   },
+   "inti": {
+    "id": "tambahan biaya baterai, batas bawah dari rentang 40 sampai 50",
+    "en": "battery cost premium, low end of the 40 to 50 range",
+    "zh": "电池成本溢价，40至50区间的下限"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2026. Terbit September 2026. Skenario hipotetis: guncangan 2030, nilai sekitar lima tahun sesudahnya, dibanding lintasan dasar (indeks 100 diubah menjadi persen tambahan). Berlaku untuk AS dan Uni Eropa, bukan Indonesia. Untuk surya, angin, dan baterai angkanya belanja modal; untuk gas, minyak, dan batubara angkanya harga bahan bakar.",
+    "en": "McKinsey & Company, Global Energy Perspective 2026. Published September 2026. Hypothetical scenario: a 2030 shock, values about five years later against the baseline (index 100 converted to percent premium). Applies to the US and EU, not Indonesia. For solar, wind and batteries the figures are capital costs; for gas, oil and coal they are fuel prices.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2026》。2026年9月发布。假设情景：2030年发生冲击，约五年后的数值与基准相比（指数100换算为溢价百分比）。适用于美国和欧盟，不适用于印尼。光伏、风电和电池为资本支出，天然气、石油和煤炭为燃料价格。"
+   },
+   "laporan": "gep-2026",
+   "hlm": 41,
+   "tautan": [
+    "/rantai-global",
+    "/teknologi"
+   ]
+  },
+  {
+   "id": "lp-gep26-lahan",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Lahan untuk surya dan angin dunia pada 2050",
+    "en": "Land needed for solar and wind in 2050",
+    "zh": "2050年全球风光用地需求"
+   },
+   "tanya": {
+    "id": "Berapa luas lahan yang diperlukan surya skala besar dan angin darat pada 2050 di tiap skenario?",
+    "en": "How much land do utility solar and onshore wind need in 2050 in each scenario?",
+    "zh": "各情景下2050年集中式光伏和陆上风电需多少土地？"
+   },
+   "inti": {
+    "id": "kebutuhan lahan pada skenario dekarbonisasi tercepat",
+    "en": "land footprint in the fastest decarbonisation scenario",
+    "zh": "脱碳最快情景下的用地需求"
+   },
+   "satuan": {
+    "id": "juta km2",
+    "en": "million km2",
+    "zh": "百万平方公里"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2026. Terbit September 2026. Proyeksi lima skenario; kepadatan yang dipakai: surya 50 MW per km2, angin darat 8 MW per km2. Angka dunia; tidak mencakup surya atap, surya terapung, atau angin lepas pantai.",
+    "en": "McKinsey & Company, Global Energy Perspective 2026. Published September 2026. Projections for five scenarios using 50 MW per km2 for solar and 8 MW per km2 for onshore wind. World totals; rooftop solar, floating solar and offshore wind are not included.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2026》。2026年9月发布。五个情景的预测，功率密度取光伏50兆瓦/平方公里、陆上风电8兆瓦/平方公里。为全球总量，不含屋顶光伏、漂浮光伏和海上风电。"
+   },
+   "laporan": "gep-2026",
+   "hlm": 33,
+   "tautan": [
+    "/surya",
+    "/angin"
+   ]
+  },
+  {
+   "id": "lp-gep26-atap-pakistan",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Ledakan PLTS atap Pakistan, 2019 sampai 2026",
+    "en": "Pakistan's rooftop solar surge, 2019 to 2026",
+    "zh": "巴基斯坦屋顶光伏激增（2019至2026年）"
+   },
+   "tanya": {
+    "id": "Seberapa cepat PLTS atap Pakistan tumbuh antara 2019 dan 2026 ketika tarif naik dan panel murah?",
+    "en": "How fast did Pakistan's rooftop solar grow from 2019 to 2026 as tariffs rose and panels got cheap?",
+    "zh": "电价上涨、组件降价之际，2019至2026年巴基斯坦屋顶光伏增长多快？"
+   },
+   "inti": {
+    "id": "kapasitas surya net metering pada 2025, dari 0,6 GW pada 2022",
+    "en": "net-metered solar in 2025, up from 0.6 GW in 2022",
+    "zh": "2025年净计量光伏装机，2022年为0.6吉瓦"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2026. Terbit September 2026. Data 2019 sampai 2025 dan perkiraan 2026; sumber di figur: IEA, World Resources Institute, McKinsey. Judul grafik menyebut atap rumah tangga, teks menyebut surya net metering. Tidak disandingkan dengan kuota PLTS atap PLN karena kuota adalah batas izin, bukan kapasitas terpasang.",
+    "en": "McKinsey & Company, Global Energy Perspective 2026. Published September 2026. Data for 2019 to 2025 and an estimate for 2026; sources on the exhibit: IEA, World Resources Institute, McKinsey. The chart title says residential rooftop, the text says net-metered solar. Not set against PLN's rooftop quota, which is a permit ceiling rather than installed capacity.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2026》。2026年9月发布。2019至2025年为数据，2026年为估计；图中来源为IEA、World Resources Institute、McKinsey。图题称居民屋顶，正文称净计量光伏。未与PLN屋顶光伏配额对比，因配额是许可上限而非装机容量。"
+   },
+   "laporan": "gep-2026",
+   "hlm": 14,
+   "tautan": [
+    "/surya",
+    "/kebijakan"
+   ]
+  },
+  {
+   "id": "lp-gep26-pasang-surya",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Pemasangan surya tahunan dunia, 2025 lawan 2050",
+    "en": "Annual solar installations, 2025 versus 2050",
+    "zh": "全球年度光伏装机：2025年与2050年"
+   },
+   "tanya": {
+    "id": "Berapa surya yang dipasang dunia per tahun pada 2050 di dua skenario?",
+    "en": "How much solar would the world install each year by 2050 in two scenarios?",
+    "zh": "两种情景下2050年全球每年新增多少光伏？"
+   },
+   "inti": {
+    "id": "pemasangan tahunan 2050 bila biaya turun cepat, dari 518 GW pada 2025",
+    "en": "annual installations in 2050 if costs fall fast, from 518 GW in 2025",
+    "zh": "成本快速下降时2050年年装机，2025年为518吉瓦"
+   },
+   "satuan": {
+    "id": "GW per tahun (DC)",
+    "en": "GW per year (DC)",
+    "zh": "吉瓦/年（直流）"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2026. Terbit September 2026. Proyeksi kapasitas arus searah (DC), jadi tidak bisa dibandingkan langsung dengan kapasitas arus bolak-balik. Angka dunia.",
+    "en": "McKinsey & Company, Global Energy Perspective 2026. Published September 2026. Projected direct current (DC) capacity, so it cannot be compared directly with alternating current figures. World totals.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2026》。2026年9月发布。为直流（DC）容量预测，不能与交流容量直接比较。全球数据。"
+   },
+   "laporan": "gep-2026",
+   "hlm": 46,
+   "tautan": [
+    "/surya"
+   ]
+  },
+  {
+   "id": "lp-gep26-listrik-fosil",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Porsi listrik dan fosil dalam energi akhir dunia 2050",
+    "en": "Electricity and fossil shares of final energy, 2050",
+    "zh": "2050年全球终端能源中电力与化石能源占比"
+   },
+   "tanya": {
+    "id": "Seberapa jauh listrik menggeser fosil dalam konsumsi energi akhir dunia pada 2050 menurut tiga skenario?",
+    "en": "How far does electricity displace fossil fuels in world final energy by 2050 across three scenarios?",
+    "zh": "三种情景下，到2050年电力能在多大程度上替代化石能源？"
+   },
+   "inti": {
+    "id": "porsi listrik pada 2050 di lintasan dasar",
+    "en": "electricity share in 2050 on the baseline path",
+    "zh": "基准路径下2050年电力占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2026. Terbit September 2026. Proyeksi; porsi listrik dan fosil tidak berjumlah 100 karena ada sumber lain. Laporan menulis 32% listrik di teks dan 31% di grafik untuk lintasan dasar. Edisi 2025 menulis porsi listrik lintasan dasar 38%, jadi proyeksi antaredisi berubah besar.",
+    "en": "McKinsey & Company, Global Energy Perspective 2026. Published September 2026. Projections; the two shares do not sum to 100 because other sources exist. For the baseline the text says 32% electricity and the chart 31%. The 2025 edition put the baseline electricity share at 38%, a large revision between editions.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2026》。2026年9月发布。为预测值；两项占比之和不为100，因还有其他能源。基准路径电力占比正文为32%，图表为31%。2025年版为38%，两版之间修订幅度大。"
+   },
+   "laporan": "gep-2026",
+   "hlm": 35,
+   "tautan": [
+    "/teknologi",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-gep25-energi-orang",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Energi per orang: Indonesia dan negara lain, 2024",
+    "en": "Energy use per person: Indonesia and others, 2024",
+    "zh": "人均能源消费：印尼与他国（2024年）"
+   },
+   "tanya": {
+    "id": "Seberapa besar konsumsi energi akhir per orang Indonesia dibanding negara lain pada 2024?",
+    "en": "How did Indonesia's final energy use per person compare with other countries in 2024?",
+    "zh": "2024年印尼人均终端能源消费与其他国家相比如何？"
+   },
+   "inti": {
+    "id": "konsumsi energi akhir per orang Indonesia",
+    "en": "Indonesia's final energy use per person",
+    "zh": "印尼人均终端能源消费量"
+   },
+   "satuan": {
+    "id": "GJ per orang",
+    "en": "GJ per person",
+    "zh": "吉焦/人"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2025. Terbit Oktober 2025. Data 2024; sumber di figur: Bank Dunia dan analisis McKinsey. Energi akhir (dipakai pengguna sesudah susut), bukan energi primer. Negara dipilih oleh penerbit.",
+    "en": "McKinsey & Company, Global Energy Perspective 2025. Published October 2025. 2024 data; sources on the exhibit: World Bank and McKinsey analysis. Final energy (used by end users after losses), not primary energy. Countries chosen by the publisher.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2025》。2025年10月发布。2024年数据；图中来源为世界银行和McKinsey分析。为终端能源（扣除损耗后用户消费），非一次能源。国家由发布方选取。"
+   },
+   "laporan": "gep-2025",
+   "hlm": 12,
+   "tautan": [
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-gep25-primer-kawasan",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Laju permintaan energi primer per kawasan, 2023 sampai 2050",
+    "en": "Primary energy demand growth by region, 2023 to 2050",
+    "zh": "各地区一次能源需求增速（2023至2050年）"
+   },
+   "tanya": {
+    "id": "Di kawasan mana permintaan energi primer tumbuh paling cepat antara 2023 dan 2050?",
+    "en": "Where does primary energy demand grow fastest between 2023 and 2050?",
+    "zh": "2023至2050年哪些地区一次能源需求增长最快？"
+   },
+   "inti": {
+    "id": "laju tahunan ASEAN, kedua sesudah India",
+    "en": "ASEAN's annual growth, second only to India",
+    "zh": "东盟年均增速，仅次于印度"
+   },
+   "satuan": {
+    "id": "% per tahun",
+    "en": "% per year",
+    "zh": "%/年"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2025. Terbit Oktober 2025. Proyeksi lintasan dasar (Continued Momentum), laju tahunan majemuk energi primer. Permintaan dunia naik sekitar 10% sampai 2050. ASEAN tampil sebagai satu kawasan.",
+    "en": "McKinsey & Company, Global Energy Perspective 2025. Published October 2025. Baseline (Continued Momentum) projection of compound annual growth in primary energy. World demand rises about 10% by 2050. ASEAN is shown as one region.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2025》。2025年10月发布。基准情景（Continued Momentum）下一次能源年均复合增速预测。全球需求到2050年增长约10%。东盟作为一个地区呈现。"
+   },
+   "laporan": "gep-2025",
+   "hlm": 13,
+   "tautan": [
+    "/target",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-gep25-industri-asean",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Industri ASEAN, India, dan Tiongkok sampai 2050",
+    "en": "Industry in ASEAN, India and China to 2050",
+    "zh": "至2050年东盟、印度与中国的工业用能"
+   },
+   "tanya": {
+    "id": "Apakah industri ASEAN ikut beralih ke listrik ketika permintaan energinya naik sampai 2050?",
+    "en": "Does ASEAN industry shift to electricity as its energy demand rises to 2050?",
+    "zh": "到2050年东盟工业能源需求增长时，是否同步电气化？"
+   },
+   "inti": {
+    "id": "kenaikan permintaan energi industri ASEAN, 2025 sampai 2050",
+    "en": "rise in ASEAN industrial energy demand, 2025 to 2050",
+    "zh": "2025至2050年东盟工业能源需求增幅"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2025. Terbit Oktober 2025. Proyeksi lintasan dasar; sumber di figur: Oxford Economics dan McKinsey. Angka bertentangan di halaman yang sama: teks menulis permintaan industri ASEAN naik 57%, grafik 76%. Yang dipakai angka grafik.",
+    "en": "McKinsey & Company, Global Energy Perspective 2025. Published October 2025. Baseline projection; sources on the exhibit: Oxford Economics and McKinsey. The same page conflicts: the text says ASEAN industrial demand rises 57%, the chart 76%. The chart figure is used.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2025》。2025年10月发布。基准情景预测；图中来源为Oxford Economics和McKinsey。同页数字矛盾：正文称东盟工业需求增长57%，图表为76%，此处采用图表值。"
+   },
+   "laporan": "gep-2025",
+   "hlm": 16,
+   "tautan": [
+    "/industri"
+   ]
+  },
+  {
+   "id": "lp-gep25-waktu-tunggu",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Waktu tunggu peralatan listrik, 2019 sampai 2024",
+    "en": "Lead times for power equipment, 2019 to 2024",
+    "zh": "电力设备交货周期（2019至2024年）"
+   },
+   "tanya": {
+    "id": "Berapa lama waktu tunggu trafo dan peralatan listrik pada 2019, 2023, dan 2024?",
+    "en": "How long were lead times for transformers and power equipment in 2019, 2023 and 2024?",
+    "zh": "2019、2023和2024年变压器等电力设备交货期多长？"
+   },
+   "inti": {
+    "id": "batas atas waktu tunggu trafo tegangan menengah secara global pada 2024",
+    "en": "upper global lead time for medium-voltage transformers in 2024",
+    "zh": "2024年全球中压变压器交货期上限"
+   },
+   "satuan": {
+    "id": "bulan",
+    "en": "months",
+    "zh": "个月"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2025. Terbit Oktober 2025. Rentang global dari wawancara pakar dan McKinsey Platform for Industrial Electrification; jumlah responden tidak tertulis. Di Eropa dan AS rentang 2024 lebih panjang (trafo sampai 24 bulan di AS).",
+    "en": "McKinsey & Company, Global Energy Perspective 2025. Published October 2025. Global ranges from expert interviews and the McKinsey Platform for Industrial Electrification; the number of interviewees is not stated. Ranges for 2024 are longer in Europe and the US (transformers up to 24 months in the US).",
+    "zh": "McKinsey & Company《Global Energy Perspective 2025》。2025年10月发布。全球区间来自专家访谈和McKinsey Platform for Industrial Electrification；未说明受访人数。2024年欧美交货期更长（美国变压器最长24个月）。"
+   },
+   "laporan": "gep-2025",
+   "hlm": 18,
+   "tautan": [
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-gep25-tambahan-listrik",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Sumber tambahan konsumsi listrik dunia, 2024 sampai 2050",
+    "en": "Where new electricity demand comes from, 2024 to 2050",
+    "zh": "全球新增用电来自哪里（2024至2050年）"
+   },
+   "tanya": {
+    "id": "Sektor mana yang paling banyak menambah konsumsi listrik dunia antara 2024 dan 2050?",
+    "en": "Which sector adds the most electricity consumption between 2024 and 2050?",
+    "zh": "2024至2050年哪个部门新增用电最多？"
+   },
+   "inti": {
+    "id": "tambahan dari industri, dari total 30,8 ribu TWh",
+    "en": "added by industry, out of 30.8 thousand TWh in total",
+    "zh": "工业新增量，总新增30.8千太瓦时"
+   },
+   "satuan": {
+    "id": "ribu TWh",
+    "en": "thousand TWh",
+    "zh": "千太瓦时"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2025. Terbit Oktober 2025. Proyeksi McKinsey; angka dunia, tambahan 2024 sampai 2050 per sektor. Angkanya lintasan dasar (Continued Momentum).",
+    "en": "McKinsey & Company, Global Energy Perspective 2025. Published October 2025. McKinsey projection; world totals, additions from 2024 to 2050 by sector. The figures are for the baseline (Continued Momentum) path.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2025》。2025年10月发布。McKinsey预测；全球数据，为2024至2050年分部门新增量。数据为基准情景（Continued Momentum）。"
+   },
+   "laporan": "gep-2025",
+   "hlm": 21,
+   "tautan": [
+    "/teknologi",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-gep25-porsi-terbarukan",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Porsi terbarukan listrik dunia 1995 sampai 2050",
+    "en": "Renewable share of world power, 1995 to 2050",
+    "zh": "全球发电中可再生能源占比（1995至2050年）"
+   },
+   "tanya": {
+    "id": "Ke mana porsi energi terbarukan dalam pembangkitan listrik dunia bergerak sampai 2050?",
+    "en": "Where is the renewable share of world electricity heading by 2050?",
+    "zh": "到2050年全球发电中可再生能源占比走向何方？"
+   },
+   "inti": {
+    "id": "porsi dunia pada 2050 di lintasan dasar, dari 35% pada 2023",
+    "en": "world share in 2050 on the baseline, from 35% in 2023",
+    "zh": "基准路径2050年全球占比，2023年为35%"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2025. Terbit Oktober 2025. Data sampai 2023, sesudahnya proyeksi lintasan dasar (Continued Momentum). Pembangkitan dari penyimpanan tidak dihitung; proyeksi mencakup BECCS dan turbin hidrogen. Menurut catatan kaki grafik, bioenergi tanpa penangkapan karbon tidak dihitung sebagai terbarukan, sehingga tidak disandingkan dengan porsi terbarukan listrik Indonesia (ESDM) yang definisinya berbeda.",
+    "en": "McKinsey & Company, Global Energy Perspective 2025. Published October 2025. Data to 2023, then the baseline (Continued Momentum) projection. Generation from storage is excluded; projections include BECCS and hydrogen turbines. Per the chart footnotes, bioenergy without carbon capture is not counted as renewable, so it is not set against Indonesia's renewable power share (ESDM), which is defined differently.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2025》。2025年10月发布。2023年及以前为数据，之后为基准情景预测。不含储能放电；预测含BECCS和氢燃机。按图注，未配碳捕集的生物质能不计入可再生能源，定义与印尼（ESDM）可再生电力占比不同，故不对比。"
+   },
+   "laporan": "gep-2025",
+   "hlm": 28,
+   "tautan": [
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-gep25-rendah-karbon",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Porsi listrik rendah karbon per kawasan pada 2050",
+    "en": "Low-carbon share of power by region in 2050",
+    "zh": "2050年各地区低碳电力占比"
+   },
+   "tanya": {
+    "id": "Kawasan mana yang diproyeksikan tertinggal dalam listrik rendah karbon pada 2050?",
+    "en": "Which regions are projected to lag on low-carbon power in 2050?",
+    "zh": "预计2050年哪些地区低碳电力占比落后？"
+   },
+   "inti": {
+    "id": "porsi Asia non-OECD termasuk ASEAN, terendah dari enam kawasan",
+    "en": "share for non-OECD Asia including ASEAN, lowest of six regions",
+    "zh": "含东盟的非经合组织亚洲占比，六地区中最低"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2025. Terbit Oktober 2025. Proyeksi McKinsey untuk 2050. Rendah karbon lebih luas daripada energi terbarukan (antara lain memasukkan nuklir), jadi tidak disandingkan dengan porsi terbarukan Indonesia. Lintasan dasar (Continued Momentum), angka kira-kira, tidak semua kawasan ditampilkan. Asia non-OECD mencakup Asia Tengah dan ASEAN, tanpa Tiongkok dan India.",
+    "en": "McKinsey & Company, Global Energy Perspective 2025. Published October 2025. McKinsey projection for 2050. Low-carbon is broader than renewable (it includes nuclear, among others), so it is not set against Indonesia's renewable share. Baseline (Continued Momentum), approximate values, not all regions shown. Non-OECD Asia covers Central Asia and ASEAN, excluding China and India.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2025》。2025年10月发布。McKinsey对2050年的预测。低碳范围大于可再生能源（含核电等），故不与印尼可再生占比对比。基准情景（Continued Momentum），数值为近似值，未列出全部地区。非经合组织亚洲含中亚和东盟，不含中国和印度。"
+   },
+   "laporan": "gep-2025",
+   "hlm": 31,
+   "tautan": [
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-gep25-biaya-abatemen",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_dunia.json"
+   ],
+   "judul": {
+    "id": "Persen terakhir dekarbonisasi listrik paling mahal",
+    "en": "The last slice of power decarbonisation costs most",
+    "zh": "电力脱碳的最后部分成本最高"
+   },
+   "tanya": {
+    "id": "Berapa biaya rata-rata menurunkan satu ton emisi pembangkitan pada tiap tahap dekarbonisasi selama 2024 sampai 2050?",
+    "en": "What does it cost on average to cut a tonne of power emissions at each stage over 2024 to 2050?",
+    "zh": "2024至2050年间，各脱碳阶段削减一吨发电排放的平均成本是多少？"
+   },
+   "inti": {
+    "id": "biaya rata-rata tahap 95 sampai 100%, batas atasnya 170",
+    "en": "average cost of the 95 to 100% stage, with an upper value of 170",
+    "zh": "95至100%阶段平均成本，上限170"
+   },
+   "satuan": {
+    "id": "USD per ton CO2",
+    "en": "USD per tonne CO2",
+    "zh": "美元/吨二氧化碳"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "McKinsey & Company, Global Energy Perspective 2025. Terbit Oktober 2025. Proyeksi skenario Sustainable Transformation, 2024 sampai 2050, penurunan dibanding 2023: belanja modal dan operasi kumulatif dibagi emisi yang dihindari. Angka dunia.",
+    "en": "McKinsey & Company, Global Energy Perspective 2025. Published October 2025. Sustainable Transformation scenario, 2024 to 2050, reductions against 2023: cumulative capex and opex divided by emissions avoided. World figures.",
+    "zh": "McKinsey & Company《Global Energy Perspective 2025》。2025年10月发布。Sustainable Transformation情景，2024至2050年，相对2023年的减排：累计资本与运营支出除以避免的排放量。全球数据。"
+   },
+   "laporan": "gep-2025",
+   "hlm": 32,
+   "tautan": [
+    "/kebijakan",
+    "/karbon"
+   ]
+  }
+ ]
+}

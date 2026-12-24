@@ -12,18 +12,6 @@
   ],
   "entitas_tambahan": [
     {
-      "id": "k_pln-epi",
-      "nama": "PT PLN Energi Primer Indonesia",
-      "kategori": "bumn",
-      "alias": [
-        "pln energi primer indonesia",
-        "pln epi"
-      ],
-      "peran": [
-        "pemasok energi primer"
-      ]
-    },
-    {
       "id": "k_pln-nr",
       "nama": "PT PLN Nusantara Renewables",
       "kategori": "bumn",
@@ -32,20 +20,6 @@
       ],
       "peran": [
         "pengembang"
-      ]
-    },
-    {
-      "id": "k_geodipa",
-      "nama": "PT Geo Dipa Energi (Persero)",
-      "kategori": "bumn",
-      "alias": [
-        "geo dipa energi",
-        "geo dipa",
-        "geo dipa energi gde"
-      ],
-      "peran": [
-        "pengembang",
-        "IPP"
       ]
     }
   ],
@@ -98,6 +72,22 @@
     "p_45c7d8a27f": [
       "masdar",
       "masdar clean energy"
+    ],
+    "p_7b70728bb7": [
+      "geo dipa energi",
+      "geo dipa",
+      "geo dipa energi gde"
+    ],
+    "en_9d908c0d85": [
+      "pln energi primer indonesia",
+      "pln epi"
+    ],
+    "pm_129dbx35045": [
+      "vale"
+    ],
+    "pm_96562xbec1f": [
+      "kalla group",
+      "hadji kalla"
     ]
   },
   "kepemilikan": [
@@ -127,7 +117,7 @@
     },
     {
       "induk": "su_ed074ff5",
-      "anak": "k_pln-epi",
+      "anak": "en_9d908c0d85",
       "persen": null,
       "judul": "Jakarta Post: PLN Energi Primer Indonesia ialah sub-holding hasil restrukturisasi PLN (persen tidak diterbitkan di sumber ini)",
       "url": "https://www.thejakartapost.com/opinion/2022/10/05/analysis-pln-restructuring-paves-way-for-subsidiary-privatization",

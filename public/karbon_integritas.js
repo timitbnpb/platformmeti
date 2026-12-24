@@ -17,12 +17,12 @@ export async function integritas(el) {
   try { [D, K] = await Promise.all([muatJson("/data/integritas_karbon.json"), muatJson("/data/klaim_lahan.json")]); } catch (e) { el.innerHTML = `<p class="kl2-kos">${esc(t("kl2.i.gagal"))}</p>`; return; }
   const tk = Object.fromEntries(D.jenis.map((j) => [j.id, j.tingkat])), ik = Object.fromEntries(D.jenis.map((j) => [j.id, j.ikon]));
   const prov = (kode) => (kode ? K.provinsi[kode]?.nama || kode : "-");
-  const sektor = [...new Set(D.baris.map((b) => b.teknologi).filter(Boolean))].sort();
-  const provs = [...new Set(D.baris.map((b) => b.prov).filter(Boolean))].sort((a, b) => prov(a).localeCompare(prov(b)));
+  const sektor = [...new Set(D.baris.map((b) => b.sektor).filter(Boolean))].sort();
+  const provs = [...new Set(D.baris.filter((b) => b.prov).map((b) => prov(b.prov)))].sort((a, b) => a.localeCompare(b));
   const filter = `<div class="kl2-saring">
     ${pilihHtml({ id: "kl2-fj", ikon: "peringatan", label: t("kl2.i.f_jenis"), opsi: [["", t("kl2.i.f_jenis"), "peringatan"], ...D.jenis.map((j) => [j.id, t("kl2.i.j." + j.id), j.ikon])] })}
-    ${pilihHtml({ id: "kl2-fp", ikon: "wilayah", label: t("kl2.i.f_prov"), opsi: [["", t("kl2.i.f_prov"), "wilayah"], ...provs.map((p) => [p, prov(p), "prov:" + prov(p)])] })}
-    ${pilihHtml({ id: "kl2-fs", ikon: "jenis", label: t("kl2.i.f_sektor"), opsi: [["", t("kl2.i.f_sektor"), "jenis"], ...sektor.map((s) => [s, s.replace(/-/g, " "), "tek:" + s])] })}</div>`;
+    ${pilihHtml({ id: "kl2-fp", ikon: "wilayah", label: t("kl2.i.f_prov"), opsi: [["", t("kl2.i.f_prov"), "wilayah"], ...provs.map((p) => [p, p, "prov:" + p])] })}
+    ${pilihHtml({ id: "kl2-fs", ikon: "jenis", label: t("kl2.i.f_sektor"), opsi: [["", t("kl2.i.f_sektor"), "jenis"], ...sektor.map((s) => [s, s.replace(/[-_]/g, " "), "jenis"])] })}</div>`;
   const hitung = Object.entries(D.hitung).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<div class="kl2-u">${pilTingkat(tk[k], t("kl2.i.j." + k))}<b>${n}</b><small>${esc(t("kl2.i.proyek"))}</small></div>`).join("");
   const tidak = D.tidak_diperiksa.map((x) => `<p><b>${esc(t("kl2.i.td." + x.id))}</b>: ${esc(x.alasan)}</p>`).join("");
   el.innerHTML = exHtml({ id: "integritas", ikon: "perisai", topik: t("kl2.i.ey"), judulHtml: hlHtml("kl2.i.j", String(D.dengan_bendera), { total: D.jumlah_proyek }), subHtml: `${esc(t("kl2.i.sub"))} <span class="kl2-hip">${esc(t("kl2.hip"))}</span>`, aksiHtml: aksiHtml({ csv: false }),
@@ -30,10 +30,10 @@ export async function integritas(el) {
   const tbl = el.querySelector("#kl2-tbl"), nilai = (i) => el.querySelector(i).value;
   const gambar = () => {
     const j = nilai("#kl2-fj"), p = nilai("#kl2-fp"), s = nilai("#kl2-fs");
-    const b = D.baris.filter((r) => (!p || r.prov === p) && (!s || r.teknologi === s) && (!j || r.bendera.some((x) => x.jenis === j)))
+    const b = D.baris.filter((r) => (!p || prov(r.prov) === p) && (!s || r.sektor === s) && (!j || r.bendera.some((x) => x.jenis === j)))
       .sort((a, c) => Math.max(0, ...c.bendera.map((x) => RANK[tk[x.jenis]])) - Math.max(0, ...a.bendera.map((x) => RANK[tk[x.jenis]])) || a.nama.localeCompare(c.nama));
     el.querySelector("#kl2-n").textContent = t("kl2.i.n", { n: b.length });
-    tbl.innerHTML = b.length ? `<table class="jm-tabel kl2-tbl"><colgroup><col class="kl2-k1"><col class="kl2-k2"><col class="kl2-k3"></colgroup><thead><tr><th>${esc(t("kl2.i.c_proyek"))}</th><th>${esc(t("kl2.i.c_wilayah"))}</th><th>${esc(t("kl2.i.c_bendera"))}</th></tr></thead><tbody>${b.map((r) => `<tr data-id="${esc(r.id)}" tabindex="0"><td><b>${esc(r.nama)}</b><br><small class="kl2-x">${registriHtml(r)}</small></td><td>${esc(prov(r.prov))}${r.teknologi ? `<br><small class="kl2-x">${esc(r.teknologi.replace(/-/g, " "))}</small>` : ""}</td><td><div class="kl2-bn">${r.bendera.map((x) => pilTingkat(tk[x.jenis], t("kl2.i.j." + x.jenis))).join("")}</div></td></tr>`).join("")}</tbody></table>` : `<p class="kl2-kos">${esc(t("kl2.i.kosong"))}</p>`;
+    tbl.innerHTML = b.length ? `<table class="jm-tabel kl2-tbl"><colgroup><col class="kl2-k1"><col class="kl2-k2"><col class="kl2-k3"></colgroup><thead><tr><th>${esc(t("kl2.i.c_proyek"))}</th><th>${esc(t("kl2.i.c_wilayah"))}</th><th>${esc(t("kl2.i.c_bendera"))}</th></tr></thead><tbody>${b.map((r) => `<tr data-id="${esc(r.id)}" tabindex="0"><td><b>${esc(r.nama)}</b><br><small class="kl2-x">${registriHtml(r)}</small></td><td>${esc(prov(r.prov))}${r.sektor ? `<br><small class="kl2-x">${esc(r.sektor.replace(/-/g, " "))}</small>` : ""}</td><td><div class="kl2-bn">${r.bendera.map((x) => pilTingkat(tk[x.jenis], t("kl2.i.j." + x.jenis))).join("")}</div></td></tr>`).join("")}</tbody></table>` : `<p class="kl2-kos">${esc(t("kl2.i.kosong"))}</p>`;
   };
   el.addEventListener("change", (e) => { if (e.target.id?.startsWith("kl2-f")) gambar(); });
   const rinci = (id) => {

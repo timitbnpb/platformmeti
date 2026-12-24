@@ -104,8 +104,10 @@ export function bangun(d) {
   urut.forEach((b, i) => { b.indeks.peringkat = i + 1; });
   // kabupaten/kota
   const kab = new Map();
-  const kunci = (s) => String(s).toLowerCase().replace(/^(kabupaten|kab\.?|kota)\s+/, '').replace(/\s+/g, ' ').trim();
-  const ensure = (nama, kode) => { const k = kunci(nama); if (!k) return null; const o = kab.get(k) || { nama: String(nama).replace(/^(kabupaten|kab\.?|kota)\s+/i, ''), kode: null, proyek_n: 0, proyek_mw: 0, amdal_n: 0, perda_n: 0 }; if (kode && !o.kode) o.kode = kode; kab.set(k, o); return o; };
+  // nama Inggris dan nama lama (PP 14/2020) disatukan ke nama baku
+  const baku = (s) => String(s).replace(/^(kabupaten|kab\.?|kota)\s+/i, '').replace(/^East Luwu$/i, 'Luwu Timur').replace(/^Toba Samosir$/i, 'Toba');
+  const kunci = (s) => baku(s).toLowerCase().replace(/\s+/g, ' ').trim();
+  const ensure = (nama, kode) => { const k = kunci(nama); if (!k) return null; const o = kab.get(k) || { nama: baku(nama), kode: null, proyek_n: 0, proyek_mw: 0, amdal_n: 0, perda_n: 0 }; if (kode && !o.kode) o.kode = kode; kab.set(k, o); return o; };
   for (const x of d.proyek.baris) {
     if (x.teknologi === 'penyimpanan' || x.status?.[0]?.nilai === 'dibatalkan') continue;
     const kk = x.lokasi?.kabupaten_kota?.[0]?.nilai; if (!kk) continue;
@@ -124,22 +126,22 @@ export function bangun(d) {
   return {
     lapis: 'publik', dibangun_pada: TANGGAL, periode: TANGGAL.slice(0, 7), jumlah: baris.length,
     metode: {
-      indeks: 'Hipotesis. Lima komponen berbobot sama (0,2): ada Perda RUED (1 atau 0); capaian RUED = realisasi pangsa kapasitas dibagi target 2025, batas atas 1; rasio elektrifikasi min-maks antarprovinsi; pipeline EBT = MW proyek (tanpa penyimpanan dan dibatalkan) per 100 ribu penduduk, peringkat persentil; kelembagaan = jumlah Perda/Pergub provinsi bertopik perizinan, insentif, perencanaan, karbon, peringkat persentil. Komponen tanpa data dilewati dan bobot dinormalkan ulang; minimal 4 komponen. Ambang: siap 0,75 ke atas, berkembang 0,5 ke atas, selebihnya awal.',
+      indeks: 'Hipotesis. Lima komponen berbobot sama (0,2): ada Perda RUED (1 atau 0); capaian RUED = realisasi pangsa kapasitas dibagi target 2025, batas atas 1; rasio elektrifikasi min-maks antarprovinsi; pipeline = MW proyek energi terbarukan (tanpa penyimpanan dan dibatalkan) per 100 ribu penduduk, peringkat persentil; kelembagaan = jumlah Perda/Pergub provinsi bertopik perizinan, insentif, perencanaan, karbon, peringkat persentil. Komponen tanpa data dilewati dan bobot dinormalkan ulang; minimal 4 komponen. Ambang: siap 0,75 ke atas, berkembang 0,5 ke atas, selebihnya awal.',
       bobot: BOBOT, ambang: AMBANG, min_komponen: MIN_KOMPONEN,
     },
     sumber: [
-      { id: 'rued', judul: 'Perda RUED provinsi dan capaian pangsa kapasitas EBT', penerbit: 'peraturan.bpk.go.id; Statistik Ketenagalistrikan 2024 (ESDM)', tahun: 2024, url: 'https://peraturan.bpk.go.id/' },
+      { id: 'rued', judul: 'Perda RUED provinsi dan capaian pangsa kapasitas energi terbarukan', penerbit: 'peraturan.bpk.go.id; Statistik Ketenagalistrikan 2024 (ESDM)', tahun: 2024, url: 'https://peraturan.bpk.go.id/' },
       { id: 'gatrik', judul: 'Statistik Ketenagalistrikan Tahun 2024', penerbit: 'Ditjen Ketenagalistrikan, Kementerian ESDM', tahun: 2024, url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf' },
-      { id: 'proyek', judul: 'Direktori proyek EBT METI (RUPTL 2025-2034, GEM, berita)', penerbit: 'METI', tahun: 2026, url: '/proyek' },
+      { id: 'proyek', judul: 'Direktori proyek energi terbarukan METI (RUPTL 2025-2034, GEM, berita)', penerbit: 'METI', tahun: 2026, url: '/proyek' },
       { id: 'regulasi', judul: 'Direktori regulasi METI (peraturan.bpk.go.id)', penerbit: 'METI', tahun: 2026, url: '/regulasi' },
       { id: 'organisasi', judul: 'Situs resmi dinas energi (direktori METI)', penerbit: 'Pemerintah daerah masing-masing', tahun: 2026, url: '/direktori' },
       { id: 'climate-trace', judul: 'Emisi pembangkit listrik per provinsi', penerbit: 'Climate TRACE v6', tahun: 2024, url: 'https://climatetrace.org/' },
     ],
     butuh_unduhan: {
-      apbd: { sumber: 'Portal data keuangan daerah, Ditjen Perimbangan Keuangan (DJPK) Kemenkeu', url: 'https://djpk.kemenkeu.go.id/', alasan: 'Situs tidak terjangkau dari mesin panen pada 8 Nov 2026; realisasi belanja urusan energi per provinsi perlu diunduh pemilik.' },
-      bps_kab: { sumber: 'BPS (Podes dan Statistik Daerah) per kabupaten/kota', url: 'https://www.bps.go.id/', alasan: 'bps.go.id tanpa berkas terbuka yang dapat dipanen; rasio elektrifikasi dan potensi per kabupaten/kota perlu diunduh pemilik.' },
-      grk: { sumber: 'SRN PPI dan SIGN-SMART, Kementerian Lingkungan Hidup', url: 'https://srn.menlhk.go.id/', alasan: 'Status pelaporan inventarisasi GRK daerah tidak tersedia sebagai berkas terbuka; perlu diunduh pemilik.' },
-      kontak: { sumber: 'Situs resmi tiap pemerintah provinsi', url: null, alasan: 'Alamat dan telepon kantor belum dipanen; hanya situs resmi dinas yang tersedia.' },
+      apbd: { sumber: 'Portal data keuangan daerah, Ditjen Perimbangan Keuangan (DJPK) Kemenkeu', url: 'https://djpk.kemenkeu.go.id/', alasan: 'Data belanja APBD urusan energi per provinsi belum tersedia.' },
+      bps_kab: { sumber: 'BPS (Podes dan Statistik Daerah) per kabupaten/kota', url: 'https://www.bps.go.id/', alasan: 'Rasio elektrifikasi dan potensi per kabupaten/kota belum tersedia.' },
+      grk: { sumber: 'SRN PPI dan SIGN-SMART, Kementerian Lingkungan Hidup', url: 'https://srn.menlhk.go.id/', alasan: 'Status pelaporan inventarisasi GRK daerah belum tersedia.' },
+      kontak: { sumber: 'Situs resmi tiap pemerintah provinsi', url: null, alasan: 'Alamat dan telepon kantor belum tersedia; hanya situs resmi dinas yang dimuat.' },
     },
     provinsi: baris, kabkota,
   };

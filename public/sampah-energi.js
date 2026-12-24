@@ -17,7 +17,7 @@ function kepala() {
     { ikon: "petir", nilai: P.length ? num(P.length, 0) : "-", satuan: t("swe.u.proyek_k"), label: t("swe.u.proyek", { ton: num(ton, 0) }) },
     { ikon: "kawasan", nilai: B.sw ? num(B.sw.program.ringkas.kota, 0) : "-", satuan: t("swe.u.kota_k"), label: t("swe.u.kota_l") },
   ];
-  const lencana = [bukti(tm?.timbulan.tingkat_bukti, { sumber: "KLH/BPLH (SIPSN)", tanggal: "2025" }), bukti(tm?.tpa.tingkat_bukti, { sumber: "KLH/BPLH", tanggal: "2025" }), bukti("media", { sumber: "psel.json (kurasi METI)", tanggal: B.psel?.dibangun_pada || "" }), bukti("media", { sumber: "Detik, Bisnis.com", tanggal: "2025" })];
+  const lencana = [bukti(tm?.timbulan.tingkat_bukti, { sumber: "KLH/BPLH (SIPSN)", tanggal: "2025" }), bukti(tm?.tpa.tingkat_bukti, { sumber: "KLH/BPLH", tanggal: "2025" }), bukti("media", { sumber: "METI", tanggal: B.psel?.dibangun_pada || "" }), bukti("media", { sumber: "Detik, Bisnis.com", tanggal: "2025" })];
   return { lead, ubin: ubin.map((u, i) => ({ ...u, bukti: lencana[i] })) };
 }
 halamanModul({ kode: "swe", tab: TAB, kosong: "swe.kosong", kepala, muat: async () => { await muat(); return !!B.sw; } });

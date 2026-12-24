@@ -77,11 +77,11 @@ test("R3a laju per IP: percobaan ke-11 dari satu IP = 429", async () => {
   assert.equal(kode[10], 429);
 });
 
-test("R3b laju per surel: 11 percobaan dari IP berbeda = 429; sandi benar pun ditahan", async () => {
+test("R3b laju per surel: 51 percobaan dari IP berbeda = 429; sandi benar pun ditahan", async () => {
   const surel = await buatAkun();
   const kode = [];
-  for (let i = 0; i < 11; i++) kode.push((await masuk(surel, "salah-salah-salah")).status);
-  assert.equal(kode[10], 429);
+  for (let i = 0; i < 51; i++) kode.push((await masuk(surel, "salah-salah-salah")).status);
+  assert.ok(kode.slice(0, 50).every((k) => k === 401)); assert.equal(kode[50], 429);
   assert.equal((await masuk(surel)).status, 429);
 });
 

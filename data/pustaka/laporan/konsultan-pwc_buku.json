@@ -1,0 +1,230 @@
+{
+ "laporan": [
+  {
+   "id": "pwc-power-guide-2023",
+   "judul": "Power in Indonesia: Investment and Taxation Guide (7th Edition)",
+   "penerbit": "PwC Indonesia",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2023-08",
+   "url_pdf": null,
+   "url_hal": "https://www.pwc.com/id/en/pwc-publications/industries-publications/energy--utilities---mining-publications/power-guide-2023.html",
+   "bahasa": "en",
+   "halaman": 204,
+   "wilayah": "Indonesia",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "pembiayaan",
+    "surya",
+    "hidro",
+    "panas-bumi",
+    "bioenergi",
+    "bayu",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Panduan investasi dan pajak sektor listrik Indonesia: pasokan, jaringan, aturan, skema listrik swasta, potensi dan hambatan tiap energi terbarukan, insentif fiskal, serta akuntansi kontrak listrik. Datanya sampai 2022.",
+    "en": "An investment and tax guide to Indonesia's power sector: supply, grids, regulation, private power schemes, renewable potential and barriers, fiscal incentives and contract accounting. Data run to 2022.",
+    "zh": "印尼电力行业投资与税务指南，涵盖供应、电网、法规、独立发电商机制、可再生能源潜力与障碍、财税激励及购电合同会计处理。数据截至2022年。"
+   },
+   "relevansi": 4,
+   "catatan": {
+    "id": "Data umumnya sampai 2022 dan aturan per 1 Juli 2023. RUPTL 2021-2030 dan KEN 2014 sudah digantikan; aturan pajak dan PLTS atap sudah berubah; PwC sudah menerbitkan edisi 8 (Desember 2025). Ada salah cetak dan angka bertentangan: satuan produksi listrik GWh mestinya TWh (hlm 17), potensi panas bumi 23.966 di teks tetapi 23.766 di tabel, dua angka proyeksi produksi tampak salah ketik (hlm 19), dan baris hidro serta panas bumi RUPTL 2019 (hlm 78) tampak janggal, dan kapasitas beroperasi program 35 GW tidak cocok antara grafik dan teks (hlm 80).",
+    "en": "Data mostly run to 2022 and rules are as of 1 July 2023. RUPTL 2021-2030 and the 2014 energy policy are superseded, tax and rooftop solar rules have changed, and PwC has issued an 8th edition (December 2025). There are misprints and conflicts: GWh should be TWh (p. 17), geothermal potential is 23,966 in text but 23,766 in the table, two generation projections look mistyped (p. 19), and the RUPTL 2019 hydro and geothermal rows (p. 78) look odd, and 35 GW operating capacity differs between chart and text (p. 80).",
+    "zh": "数据大多截至2022年，法规截至2023年7月1日。RUPTL 2021-2030与2014年能源政策已被取代，税收和屋顶光伏规定已变，普华永道已发布第8版(2025年12月)。存在印刷错误和矛盾：第17页GWh应为TWh，地热潜力正文为23,966而表中为23,766，第19页两个发电预测疑似笔误，第78页RUPTL 2019水电与地热两行异常，第80页35吉瓦计划投运容量图文不一。"
+   },
+   "angka": [
+    {
+     "nilai": "83,8",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas pembangkit terpasang Indonesia, 2022",
+      "en": "Indonesia installed capacity, 2022",
+      "zh": "2022年印尼发电装机"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 16
+    },
+    {
+     "nilai": "1.173",
+     "satuan": "kWh",
+     "label": {
+      "id": "Konsumsi listrik per orang Indonesia, 2022",
+      "en": "Indonesia electricity use per person, 2022",
+      "zh": "2022年印尼人均用电量"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "58,8",
+     "satuan": "Rp triliun",
+     "label": {
+      "id": "Subsidi listrik Indonesia, 2022",
+      "en": "Indonesia electricity subsidy, 2022",
+      "zh": "2022年印尼电力补贴"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "12,2",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi energi terbarukan dalam pasokan energi primer Indonesia, 2021",
+      "en": "Renewables share of Indonesia primary energy, 2021",
+      "zh": "2021年印尼一次能源中可再生能源占比"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 10
+    },
+    {
+     "nilai": "1,6",
+     "satuan": "miliar USD",
+     "label": {
+      "id": "Realisasi investasi energi terbarukan Indonesia, 2022 (41% dari target)",
+      "en": "Indonesia renewable energy investment, 2022 (41% of target)",
+      "zh": "2022年印尼可再生能源实际投资(目标的41%)"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 113
+    },
+    {
+     "nilai": "24",
+     "satuan": "proyek",
+     "label": {
+      "id": "Proyek terbarukan beroperasi dari 83 yang diteken sejak 2017, per Juli 2020",
+      "en": "Renewable projects operating out of 83 signed since 2017, July 2020",
+      "zh": "2017年以来签约的83个可再生能源项目中已投运数量(2020年7月)"
+     },
+     "tahun": 2020,
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "8,6",
+     "satuan": "GW",
+     "label": {
+      "id": "PLTU yang perlu dipensiunkan sampai 2030 untuk sasaran JETP",
+      "en": "Coal capacity to retire by 2030 for JETP goals",
+      "zh": "为实现JETP目标到2030年需退役的煤电"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 17
+    },
+    {
+     "nilai": "46.962",
+     "satuan": "km",
+     "label": {
+      "id": "Kebutuhan transmisi baru menurut RUPTL 2021-2030",
+      "en": "New transmission needed under RUPTL 2021-2030",
+      "zh": "RUPTL 2021-2030所需新增输电线路"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 26
+    },
+    {
+     "nilai": "87,8",
+     "satuan": "Rp triliun per tahun",
+     "label": {
+      "id": "Perkiraan investasi PLN rata-rata sampai 2030",
+      "en": "Projected average PLN investment to 2030",
+      "zh": "到2030年PLN年均投资预测"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 77
+    },
+    {
+     "nilai": "30.000",
+     "satuan": "Rp per ton CO2e",
+     "label": {
+      "id": "Tarif minimum pajak karbon Indonesia menurut UU 7/2021",
+      "en": "Indonesia minimum carbon tax rate under Law 7/2021",
+      "zh": "第7/2021号法律规定的印尼最低碳税"
+     },
+     "tahun": 2021,
+     "jenis": "data",
+     "hlm": 109
+    },
+    {
+     "nilai": "8,6",
+     "satuan": "% biaya proyek",
+     "label": {
+      "id": "Dampak PPN tak terkreditkan setelah pajak pada proyek listrik, paling tinggi (PPN 11%, PPh 22%)",
+      "en": "Maximum after-tax impact of non-creditable VAT on power projects (11% VAT, 22% income tax)",
+      "zh": "电力项目不可抵扣增值税的税后影响上限(增值税11%，所得税22%)"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 167
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Banyak kontrak energi terbarukan tertahan sebelum pembiayaan karena dianggap tidak layak bank. Ukur kemajuan sampai pembiayaan cair, bukan hanya jumlah kontrak.",
+      "en": "Many renewable contracts stall before financing because they are not bankable. Track progress to financial close, not just signatures.",
+      "zh": "许多可再生能源合同因缺乏可融资性而卡在融资前。应跟踪到融资落实，而非只数签约。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "Harga patokan terbarukan lebih tinggi pada 10 tahun pertama dan faktor lokasi hanya berlaku di tahap itu. Model keuangan perlu menghitung penurunan pendapatan mulai tahun ke-11.",
+      "en": "Renewable ceiling prices are higher for the first 10 years and the location factor applies only then. Models must show the revenue drop from year 11.",
+      "zh": "可再生能源上限电价前10年较高，区位系数仅适用于该阶段。财务模型须计入第11年起的收入下降。"
+     },
+     "hlm": 54
+    },
+    {
+     "teks": {
+      "id": "Jaminan kelayakan usaha dari Kementerian Keuangan (proyek FTP II dan 35 GW) gugur bila pembiayaan tidak tercapai 12 bulan sejak terbit (24 bulan untuk panas bumi). Jadwal studi dan uji kelayakan perlu dikunci.",
+      "en": "The finance ministry's business viability guarantee (FTP II and 35 GW projects) lapses if financial close is missed within 12 months of issue (24 for geothermal). Lock study and due diligence timelines.",
+      "zh": "财政部的商业可行性担保(FTP II与35吉瓦项目)若在签发后12个月内(地热为24个月)未完成融资即告失效。须锁定研究与尽调时间表。"
+     },
+     "hlm": 72
+    },
+    {
+     "teks": {
+      "id": "Potensi teknis tidak memperhitungkan keekonomian dan jarak ke pusat beban. Sandingkan peta potensi dengan permintaan dan jaringan sebelum memilih lokasi.",
+      "en": "Technical potential ignores economics and distance to load. Check potential maps against demand and grid before choosing sites.",
+      "zh": "技术潜力未考虑经济性和与负荷中心的距离。选址前应对照需求与电网。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Harga panas bumi baru disepakati setelah cadangan terbukti, sehingga pengembang menanam modal tanpa kepastian pembeli. Kesepakatan awal (HoA) tidak mengikat, jadi belum cukup meredam risiko ini.",
+      "en": "Geothermal prices are agreed only after reserves are proven, so developers invest without a committed buyer. An early heads of agreement is not binding and does not fully cover this risk.",
+      "zh": "地热电价在储量证实后才商定，开发商在买方未承诺时就投资。前期框架协议不具约束力，未能充分化解该风险。"
+     },
+     "hlm": 128
+    },
+    {
+     "teks": {
+      "id": "Listrik desa terpencil bisa dikelola BUMD, swasta, atau koperasi lewat wilayah usaha tersendiri dengan energi lokal.",
+      "en": "Regional enterprises, private firms or cooperatives can serve remote villages through their own business area using local energy.",
+      "zh": "偏远村庄供电可由地方国企、民企或合作社以独立经营区方式利用本地能源承担。"
+     },
+     "hlm": 83
+    },
+    {
+     "teks": {
+      "id": "Mini hidro perlu USD 2,0 sampai 2,5 juta per MW, biasanya terlalu kecil untuk pembiayaan proyek sehingga sponsor diminta agunan besar. Skema pembiayaan hijau perlu menutup celah ini.",
+      "en": "Mini hydro needs USD 2.0 to 2.5 million per MW, usually too small for project finance, so sponsors must post large collateral. Green finance schemes need to fill this gap.",
+      "zh": "小水电每兆瓦需投资200至250万美元，规模通常不足以做项目融资，发起方须提供大量抵押。绿色融资机制应填补这一缺口。"
+     },
+     "hlm": 132
+    }
+   ]
+  }
+ ]
+}

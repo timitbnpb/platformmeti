@@ -1,0 +1,1271 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-iea-surya-bayu-porsi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "a": 1,
+      "b": 17
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "a": 2,
+      "b": 6
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "a": 4,
+      "b": 33
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "a": 4,
+      "b": 9
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Viet Nam",
+       "zh": "越南"
+      },
+      "a": 15,
+      "b": 26
+     }
+    ],
+    "kepA": {
+     "id": "2023",
+     "en": "2023",
+     "zh": "2023年"
+    },
+    "kepB": {
+     "id": "Rencana 2035",
+     "en": "2035 plan",
+     "zh": "2035年规划"
+    },
+    "ringkas": {
+     "nilai": 17
+    }
+   }
+  },
+  "lp-iea-surya-beban-harian": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "naik",
+      "judul": {
+       "id": "Laju naik beban 3 jam",
+       "en": "Max 3-hour ramp",
+       "zh": "3小时最大爬坡"
+      }
+     },
+     {
+      "k": "surya",
+      "judul": {
+       "id": "Porsi surya",
+       "en": "Solar share",
+       "zh": "光伏占比"
+      }
+     },
+     {
+      "k": "sebar",
+      "judul": {
+       "id": "Surya tersebar",
+       "en": "Distributed solar",
+       "zh": "分布式光伏"
+      }
+     },
+     {
+      "k": "minim",
+      "judul": {
+       "id": "Beban bersih terendah",
+       "en": "Minimum net load",
+       "zh": "最小净负荷"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia 2030",
+       "en": "Indonesia 2030",
+       "zh": "印度尼西亚（2030年）"
+      },
+      "naik": 25,
+      "surya": 3,
+      "sebar": 33,
+      "minim": 62
+     },
+     {
+      "label": {
+       "id": "Thailand 2030",
+       "en": "Thailand 2030",
+       "zh": "泰国（2030年）"
+      },
+      "naik": 17,
+      "surya": 6,
+      "sebar": 35,
+      "minim": 25
+     },
+     {
+      "label": {
+       "id": "Vietnam 2030",
+       "en": "Viet Nam 2030",
+       "zh": "越南（2030年）"
+      },
+      "naik": 31,
+      "surya": 10,
+      "sebar": 55,
+      "minim": 17
+     },
+     {
+      "label": {
+       "id": "Italia 2024",
+       "en": "Italy 2024",
+       "zh": "意大利（2024年）"
+      },
+      "naik": 36,
+      "surya": 13,
+      "sebar": 77,
+      "minim": 10
+     },
+     {
+      "label": {
+       "id": "Jepang 2024",
+       "en": "Japan 2024",
+       "zh": "日本（2024年）"
+      },
+      "naik": 30,
+      "surya": 10,
+      "sebar": 57,
+      "minim": 13
+     },
+     {
+      "label": {
+       "id": "Spanyol 2024",
+       "en": "Spain 2024",
+       "zh": "西班牙（2024年）"
+      },
+      "naik": 53,
+      "surya": 18,
+      "sebar": 27,
+      "minim": -1
+     }
+    ],
+    "ringkas": {
+     "nilai": 25
+    }
+   }
+  },
+  "lp-iea-paparan-batu-bara": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "kolom": {
+       "id": "Ketergantungan energi",
+       "en": "Energy dependence",
+       "zh": "能源依赖"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "kolom": {
+       "id": "Kesenjangan pembangunan",
+       "en": "Development gap",
+       "zh": "发展差距"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "kolom": {
+       "id": "Ketergantungan ekonomi",
+       "en": "Economic dependence",
+       "zh": "经济依赖"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "kolom": {
+       "id": "Aset terkunci",
+       "en": "Lock-in",
+       "zh": "锁定效应"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "kolom": {
+       "id": "Ketergantungan energi",
+       "en": "Energy dependence",
+       "zh": "能源依赖"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "kolom": {
+       "id": "Kesenjangan pembangunan",
+       "en": "Development gap",
+       "zh": "发展差距"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "kolom": {
+       "id": "Ketergantungan ekonomi",
+       "en": "Economic dependence",
+       "zh": "经济依赖"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "kolom": {
+       "id": "Aset terkunci",
+       "en": "Lock-in",
+       "zh": "锁定效应"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Viet Nam",
+       "zh": "越南"
+      },
+      "kolom": {
+       "id": "Ketergantungan energi",
+       "en": "Energy dependence",
+       "zh": "能源依赖"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Viet Nam",
+       "zh": "越南"
+      },
+      "kolom": {
+       "id": "Kesenjangan pembangunan",
+       "en": "Development gap",
+       "zh": "发展差距"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Viet Nam",
+       "zh": "越南"
+      },
+      "kolom": {
+       "id": "Ketergantungan ekonomi",
+       "en": "Economic dependence",
+       "zh": "经济依赖"
+      },
+      "v": 1
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Viet Nam",
+       "zh": "越南"
+      },
+      "kolom": {
+       "id": "Aset terkunci",
+       "en": "Lock-in",
+       "zh": "锁定效应"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "kolom": {
+       "id": "Ketergantungan energi",
+       "en": "Energy dependence",
+       "zh": "能源依赖"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "kolom": {
+       "id": "Kesenjangan pembangunan",
+       "en": "Development gap",
+       "zh": "发展差距"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "kolom": {
+       "id": "Ketergantungan ekonomi",
+       "en": "Economic dependence",
+       "zh": "经济依赖"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "kolom": {
+       "id": "Aset terkunci",
+       "en": "Lock-in",
+       "zh": "锁定效应"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Afrika Selatan",
+       "en": "South Africa",
+       "zh": "南非"
+      },
+      "kolom": {
+       "id": "Ketergantungan energi",
+       "en": "Energy dependence",
+       "zh": "能源依赖"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Afrika Selatan",
+       "en": "South Africa",
+       "zh": "南非"
+      },
+      "kolom": {
+       "id": "Kesenjangan pembangunan",
+       "en": "Development gap",
+       "zh": "发展差距"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Afrika Selatan",
+       "en": "South Africa",
+       "zh": "南非"
+      },
+      "kolom": {
+       "id": "Ketergantungan ekonomi",
+       "en": "Economic dependence",
+       "zh": "经济依赖"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Afrika Selatan",
+       "en": "South Africa",
+       "zh": "南非"
+      },
+      "kolom": {
+       "id": "Aset terkunci",
+       "en": "Lock-in",
+       "zh": "锁定效应"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "kolom": {
+       "id": "Ketergantungan energi",
+       "en": "Energy dependence",
+       "zh": "能源依赖"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "kolom": {
+       "id": "Kesenjangan pembangunan",
+       "en": "Development gap",
+       "zh": "发展差距"
+      },
+      "v": 0
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "kolom": {
+       "id": "Ketergantungan ekonomi",
+       "en": "Economic dependence",
+       "zh": "经济依赖"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Australia",
+       "en": "Australia",
+       "zh": "澳大利亚"
+      },
+      "kolom": {
+       "id": "Aset terkunci",
+       "en": "Lock-in",
+       "zh": "锁定效应"
+      },
+      "v": 1
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "kolom": {
+       "id": "Ketergantungan energi",
+       "en": "Energy dependence",
+       "zh": "能源依赖"
+      },
+      "v": 1
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "kolom": {
+       "id": "Kesenjangan pembangunan",
+       "en": "Development gap",
+       "zh": "发展差距"
+      },
+      "v": 1
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "kolom": {
+       "id": "Ketergantungan ekonomi",
+       "en": "Economic dependence",
+       "zh": "经济依赖"
+      },
+      "v": 0
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "kolom": {
+       "id": "Aset terkunci",
+       "en": "Lock-in",
+       "zh": "锁定效应"
+      },
+      "v": 2
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "kolom": {
+       "id": "Ketergantungan energi",
+       "en": "Energy dependence",
+       "zh": "能源依赖"
+      },
+      "v": 1
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "kolom": {
+       "id": "Kesenjangan pembangunan",
+       "en": "Development gap",
+       "zh": "发展差距"
+      },
+      "v": 0
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "kolom": {
+       "id": "Ketergantungan ekonomi",
+       "en": "Economic dependence",
+       "zh": "经济依赖"
+      },
+      "v": 3
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "kolom": {
+       "id": "Aset terkunci",
+       "en": "Lock-in",
+       "zh": "锁定效应"
+      },
+      "v": 0
+     }
+    ],
+    "skala": [
+     {
+      "id": "rendah",
+      "en": "low",
+      "zh": "低"
+     },
+     {
+      "id": "sangat tinggi",
+      "en": "very high",
+      "zh": "很高"
+     }
+    ],
+    "ringkas": {
+     "nilai": 5.76
+    }
+   }
+  },
+  "lp-iea-batu-bara-ekspor": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2025",
+      "produksi": 817,
+      "ekspor": 524
+     },
+     {
+      "label": "2026",
+      "produksi": 744,
+      "ekspor": 483
+     },
+     {
+      "label": "2028",
+      "produksi": 704,
+      "ekspor": 419
+     },
+     {
+      "label": "2031",
+      "produksi": 661,
+      "ekspor": 342
+     }
+    ],
+    "seri": [
+     {
+      "k": "produksi",
+      "nama": {
+       "id": "Produksi",
+       "en": "Production",
+       "zh": "产量"
+      }
+     },
+     {
+      "k": "ekspor",
+      "nama": {
+       "id": "Ekspor",
+       "en": "Exports",
+       "zh": "出口"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 35
+    }
+   }
+  },
+  "lp-iea-harga-karbon-nze": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2021",
+      "v": 0
+     },
+     {
+      "label": "2030",
+      "v": 40
+     },
+     {
+      "label": "2040",
+      "v": 110
+     },
+     {
+      "label": "2050",
+      "v": 160
+     }
+    ],
+    "ringkas": {
+     "nilai": 160
+    }
+   }
+  },
+  "lp-iea-nikel-proyeksi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2021",
+      "tambang": 1105,
+      "olah": 907
+     },
+     {
+      "label": "2025",
+      "tambang": 2637,
+      "olah": 1681
+     },
+     {
+      "label": "2030",
+      "tambang": 3567,
+      "olah": 2080
+     },
+     {
+      "label": "2040",
+      "tambang": 3568,
+      "olah": 2081
+     }
+    ],
+    "seri": [
+     {
+      "k": "tambang",
+      "nama": {
+       "id": "Tambang",
+       "en": "Mining",
+       "zh": "开采"
+      }
+     },
+     {
+      "k": "olah",
+      "nama": {
+       "id": "Pengolahan",
+       "en": "Refining",
+       "zh": "精炼"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 63
+    }
+   }
+  },
+  "lp-iea-impor-bahan-bakar": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "produk",
+      "judul": {
+       "id": "Produk minyak",
+       "en": "Oil products",
+       "zh": "成品油"
+      }
+     },
+     {
+      "k": "mentah",
+      "judul": {
+       "id": "Minyak mentah",
+       "en": "Crude oil",
+       "zh": "原油"
+      }
+     },
+     {
+      "k": "gas",
+      "judul": {
+       "id": "Gas bumi",
+       "en": "Natural gas",
+       "zh": "天然气"
+      }
+     },
+     {
+      "k": "batu",
+      "judul": {
+       "id": "Batu bara",
+       "en": "Coal",
+       "zh": "煤炭"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Brunei",
+       "en": "Brunei",
+       "zh": "文莱"
+      },
+      "produk": 0,
+      "mentah": 43,
+      "gas": 0,
+      "batu": 100
+     },
+     {
+      "label": {
+       "id": "Kamboja",
+       "en": "Cambodia",
+       "zh": "柬埔寨"
+      },
+      "produk": 100,
+      "mentah": null,
+      "gas": null,
+      "batu": 99
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "produk": 36,
+      "mentah": 32,
+      "gas": 0,
+      "batu": 0
+     },
+     {
+      "label": {
+       "id": "Laos",
+       "en": "Lao PDR",
+       "zh": "老挝"
+      },
+      "produk": 100,
+      "mentah": null,
+      "gas": null,
+      "batu": 0
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "produk": 0,
+      "mentah": 25,
+      "gas": 15,
+      "batu": 90
+     },
+     {
+      "label": {
+       "id": "Myanmar",
+       "en": "Myanmar",
+       "zh": "缅甸"
+      },
+      "produk": 97,
+      "mentah": 100,
+      "gas": 1,
+      "batu": 2
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "produk": 78,
+      "mentah": 97,
+      "gas": 58,
+      "batu": 62
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "produk": 0,
+      "mentah": 100,
+      "gas": 100,
+      "batu": 100
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "produk": 0,
+      "mentah": 87,
+      "gas": 37,
+      "batu": 60
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Viet Nam",
+       "zh": "越南"
+      },
+      "produk": 42,
+      "mentah": 56,
+      "gas": 9,
+      "batu": 55
+     }
+    ],
+    "ringkas": {
+     "nilai": 36
+    }
+   }
+  },
+  "lp-iea-hidro-asean": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Viet Nam",
+       "zh": "越南"
+      },
+      "air": 24154,
+      "pompa": 0
+     },
+     {
+      "label": {
+       "id": "Laos",
+       "en": "Lao PDR",
+       "zh": "老挝"
+      },
+      "air": 9916,
+      "pompa": 0
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "air": 7699,
+      "pompa": 0
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "air": 6297,
+      "pompa": 0
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "air": 3038,
+      "pompa": 1531
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "air": 3721,
+      "pompa": 729
+     },
+     {
+      "label": {
+       "id": "Myanmar",
+       "en": "Myanmar",
+       "zh": "缅甸"
+      },
+      "air": 3225,
+      "pompa": 0
+     },
+     {
+      "label": {
+       "id": "Kamboja",
+       "en": "Cambodia",
+       "zh": "柬埔寨"
+      },
+      "air": 1801,
+      "pompa": 0
+     }
+    ],
+    "seri": [
+     {
+      "k": "air",
+      "nama": {
+       "id": "Tenaga air biasa",
+       "en": "Conventional hydro",
+       "zh": "常规水电"
+      },
+      "w": 0
+     },
+     {
+      "k": "pompa",
+      "nama": {
+       "id": "Penyimpanan terpompa",
+       "en": "Pumped storage",
+       "zh": "抽水蓄能"
+      },
+      "w": 5
+     }
+    ],
+    "ringkas": {
+     "nilai": 7699
+    }
+   },
+   "kita": {
+    "id": "kapasitas_hidro",
+    "label": {
+     "id": "ESDM, 2025",
+     "en": "ESDM, 2025",
+     "zh": "能矿部2025"
+    },
+    "kolom": "air"
+   }
+  },
+  "lp-iea-biodiesel-produsen": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2014",
+      "idn": 4,
+      "ue": 12,
+      "bra": 3,
+      "as": 5,
+      "cn": 1
+     },
+     {
+      "label": "2015",
+      "idn": 1,
+      "ue": 11,
+      "bra": 4,
+      "as": 5,
+      "cn": 1
+     },
+     {
+      "label": "2016",
+      "idn": 4,
+      "ue": 11,
+      "bra": 4,
+      "as": 6,
+      "cn": 1
+     },
+     {
+      "label": "2017",
+      "idn": 3,
+      "ue": 12,
+      "bra": 4,
+      "as": 6,
+      "cn": 1
+     },
+     {
+      "label": "2018",
+      "idn": 6,
+      "ue": 12,
+      "bra": 5,
+      "as": 7,
+      "cn": 1
+     },
+     {
+      "label": "2019",
+      "idn": 8,
+      "ue": 13,
+      "bra": 6,
+      "as": 7,
+      "cn": 1
+     },
+     {
+      "label": "2020",
+      "idn": 9,
+      "ue": 12,
+      "bra": 6,
+      "as": 7,
+      "cn": 1
+     },
+     {
+      "label": "2021",
+      "idn": 10,
+      "ue": 12,
+      "bra": 7,
+      "as": 6,
+      "cn": 2
+     },
+     {
+      "label": "2022",
+      "idn": 11,
+      "ue": 13,
+      "bra": 6,
+      "as": 6,
+      "cn": 2
+     },
+     {
+      "label": "2023",
+      "idn": 14,
+      "ue": 13,
+      "bra": 8,
+      "as": 6,
+      "cn": 3
+     }
+    ],
+    "seri": [
+     {
+      "k": "idn",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      }
+     },
+     {
+      "k": "ue",
+      "nama": {
+       "id": "Uni Eropa",
+       "en": "European Union",
+       "zh": "欧盟"
+      }
+     },
+     {
+      "k": "bra",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil",
+       "zh": "巴西"
+      }
+     },
+     {
+      "k": "as",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      }
+     },
+     {
+      "k": "cn",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 14
+    }
+   }
+  },
+  "lp-iea-listrik-asean-2050": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "2024",
+       "en": "2024",
+       "zh": "2024年"
+      },
+      "air": 225,
+      "bio": 55,
+      "surya": 44,
+      "bayu": 18,
+      "batu": 691,
+      "gas": 379,
+      "lain": 45
+     },
+     {
+      "label": {
+       "id": "2035 kebijakan dinyatakan",
+       "en": "2035 stated policies",
+       "zh": "2035既定政策"
+      },
+      "air": 311,
+      "bio": 77,
+      "surya": 198,
+      "bayu": 174,
+      "batu": 887,
+      "gas": 612,
+      "lain": 75
+     },
+     {
+      "label": {
+       "id": "2035 janji iklim",
+       "en": "2035 pledges",
+       "zh": "2035承诺目标"
+      },
+      "air": 347,
+      "bio": 87,
+      "surya": 452,
+      "bayu": 272,
+      "batu": 709,
+      "gas": 453,
+      "lain": 125
+     },
+     {
+      "label": {
+       "id": "2050 kebijakan dinyatakan",
+       "en": "2050 stated policies",
+       "zh": "2050既定政策"
+      },
+      "air": 498,
+      "bio": 111,
+      "surya": 542,
+      "bayu": 523,
+      "batu": 886,
+      "gas": 745,
+      "lain": 220
+     },
+     {
+      "label": {
+       "id": "2050 janji iklim",
+       "en": "2050 pledges",
+       "zh": "2050承诺目标"
+      },
+      "air": 558,
+      "bio": 244,
+      "surya": 1742,
+      "bayu": 1081,
+      "batu": 208,
+      "gas": 174,
+      "lain": 562
+     }
+    ],
+    "seri": [
+     {
+      "k": "air",
+      "nama": {
+       "id": "Air",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "w": 0
+     },
+     {
+      "k": "bio",
+      "nama": {
+       "id": "Bioenergi",
+       "en": "Bioenergy",
+       "zh": "生物质能"
+      },
+      "w": 1
+     },
+     {
+      "k": "surya",
+      "nama": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "光伏"
+      },
+      "w": 3
+     },
+     {
+      "k": "bayu",
+      "nama": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风电"
+      },
+      "w": 4
+     },
+     {
+      "k": "batu",
+      "nama": {
+       "id": "Batu bara",
+       "en": "Coal",
+       "zh": "煤电"
+      }
+     },
+     {
+      "k": "gas",
+      "nama": {
+       "id": "Gas",
+       "en": "Gas",
+       "zh": "气电"
+      }
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "Lainnya",
+       "en": "Other",
+       "zh": "其他"
+      },
+      "w": 6
+     }
+    ],
+    "ringkas": {
+     "nilai": 84
+    }
+   }
+  }
+ }
+}

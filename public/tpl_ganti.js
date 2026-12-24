@@ -47,7 +47,7 @@ export function mulai(el) {
     ex({ id: "tpl-g-gex", ikon: "grafik", topik: t("tpl.gn.ey.g"), judulHtml: esc(t("tpl.gn.j.g")), subHtml: esc(t("tpl.gn.s.g")), isiHtml: `<div id="tpl-g-l"></div><div id="tpl-g-g" class="ih-bagan"></div>${catatan("tpl.gn.n.g")}` }),
     ex({ id: "tpl-g-provex", ikon: "wilayah", topik: t("tpl.gn.ey.prov"), judulHtml: esc(t("tpl.gn.j.prov")), subHtml: esc(t("tpl.gn.s.prov")), isiHtml: `<div id="tpl-g-prov"></div>${catatan("tpl.gn.n.prov")}` }),
     ex({ id: "tpl-g-tabex", ikon: "daftar2", topik: t("tpl.gn.ey.tab"), judulHtml: esc(t("tpl.gn.j.tab", { n: G().baris.length })), subHtml: esc(t("tpl.gn.s.tab")), isiHtml: `<div id="tpl-g-tab"></div>` }),
-    daftarCelah([tx({ id: B.tp.meta.celah[4], en: B.tp.meta.celah_en[4] })]),
+    daftarCelah([tx({ id: B.tp.meta.celah[3], en: B.tp.meta.celah_en[3] })]),
   ].join("");
   grafik(); tabProv(); tabPltu();
 }

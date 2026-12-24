@@ -5,7 +5,7 @@ import { PERISTIWA } from "./sejarah_data.mjs";
 import { namaProyek } from "../../public/inti/nama_proyek.js";
 import { logoOrgSatu } from "../../public/inti/logo_org.js";
 
-const TOPIK = { surya: ["Energi surya", "Solar energy"], bayu: ["Energi bayu", "Wind energy"], hidro: ["Hidro", "Hydro"], "panas-bumi": ["Panas bumi", "Geothermal"], karbon: ["Karbon", "Carbon"], "transisi-berkeadilan": ["Transisi berkeadilan", "Just transition"], "pembiayaan-hijau": ["Pembiayaan hijau", "Green finance"], "sampah-energi": ["Sampah menjadi energi", "Waste to energy"] };
+const TOPIK = { bioenergi: ["Bioenergi", "Bioenergy"], surya: ["Energi surya", "Solar energy"], bayu: ["Energi bayu", "Wind energy"], hidro: ["Hidro", "Hydro"], "panas-bumi": ["Panas bumi", "Geothermal"], karbon: ["Karbon", "Carbon"], "transisi-berkeadilan": ["Transisi berkeadilan", "Just transition"], "pembiayaan-hijau": ["Pembiayaan hijau", "Green finance"], "sampah-energi": ["Sampah menjadi energi", "Waste to energy"] };
 const JENIS = { uu: "UU", pp: "PP", perpres: "Perpres", keppres: "Keppres", inpres: "Inpres", "permen-esdm": "Permen ESDM", "permen-kemenkeu": "PMK", "permen-kemenperin": "Permenperin", perda: "Perda" };
 export const labelReg = (r) => `${JENIS[r.id.replace(/-\d+-\d{4}$/, "").replace(/-b?\d+.*$/, "")] ?? JENIS[r.jenis] ?? r.jenis} ${r.nomor}/${r.tahun}`;
 

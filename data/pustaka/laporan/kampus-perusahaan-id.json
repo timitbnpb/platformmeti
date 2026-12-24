@@ -1,0 +1,2685 @@
+{
+ "laporan": [
+  {
+   "id": "kampus-perusahaan-id-pertamina-outlook23",
+   "judul": "Pertamina Energy Outlook 2023: Panduan Transisi Energi Indonesia, Risiko dan Peluang Terkait Iklim",
+   "penerbit": "Pertamina Energy Institute, PT Pertamina (Persero)",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2023",
+   "url_pdf": "https://app-pertamina.azurewebsites.net///Media/File/PERTAMINA%20OUTLOOK%20ENERGY%202023-IDN.pdf",
+   "url_hal": "https://app-pertamina.azurewebsites.net///Media/File/PERTAMINA%20OUTLOOK%20ENERGY%202023-IDN.pdf",
+   "bahasa": "id",
+   "halaman": 126,
+   "wilayah": "indonesia",
+   "topik": [
+    "transisi-berkeadilan",
+    "data-statistik",
+    "bioenergi",
+    "kendaraan-listrik",
+    "nuklir",
+    "hidrogen",
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Proyeksi permintaan energi, pembangkitan, dan emisi Indonesia sampai 2060 dalam tiga skenario, disertai penilaian risiko transisi dan risiko fisik iklim. Porsi energi baru dan terbarukan serta emisi sangat berbeda antarskenario.",
+    "en": "Projects Indonesian energy demand, power generation and emissions to 2060 under three scenarios, with an assessment of climate transition and physical risks. The share of new and renewable energy and the emissions path differ sharply between scenarios.",
+    "zh": "以三种情景预测印度尼西亚至2060年的能源需求、发电与排放，并评估气候转型风险和物理风险。各情景下新能源与可再生能源占比及排放路径差异显著。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "1.450",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Emisi sektor energi Indonesia pada 2060, skenario Ordinary State (proyeksi)",
+      "en": "Indonesia energy-sector emissions in 2060, Ordinary State scenario (projection)",
+      "zh": "2060年印尼能源部门排放，常规情景（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "896",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Emisi sektor energi Indonesia pada 2060, skenario Appropriate Sustainability (proyeksi)",
+      "en": "Indonesia energy-sector emissions in 2060, Appropriate Sustainability scenario (projection)",
+      "zh": "2060年印尼能源部门排放，适度可持续情景（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "302",
+     "satuan": "juta ton",
+     "label": {
+      "id": "Emisi sektor energi Indonesia pada akhir proyeksi, skenario Economic Renaissance (proyeksi)",
+      "en": "Indonesia energy-sector emissions at the end of the horizon, Economic Renaissance scenario (projection)",
+      "zh": "预测期末印尼能源部门排放，经济复兴情景（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "38",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi baru dan terbarukan di luar bioenergi dalam bauran energi primer Indonesia pada 2060, skenario Appropriate Sustainability (proyeksi)",
+      "en": "Share of new and renewable energy excluding bioenergy in Indonesia primary energy mix in 2060, Appropriate Sustainability scenario (projection)",
+      "zh": "2060年印尼一次能源结构中新能源和可再生能源（不含生物能源）占比，Appropriate Sustainability情景（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 72
+    },
+    {
+     "nilai": "62",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi baru dan terbarukan di luar bioenergi dalam bauran energi primer Indonesia pada 2060, skenario Economic Renaissance (proyeksi)",
+      "en": "Share of new and renewable energy excluding bioenergy in Indonesia primary energy mix in 2060, Economic Renaissance scenario (projection)",
+      "zh": "2060年印尼一次能源结构中新能源和可再生能源（不含生物能源）占比，Economic Renaissance情景（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 72
+    },
+    {
+     "nilai": "2,6",
+     "satuan": "persen per tahun",
+     "label": {
+      "id": "Pertumbuhan konsumsi energi final Indonesia sampai 2060, skenario Ordinary State (proyeksi)",
+      "en": "Annual growth of Indonesia final energy consumption to 2060, Ordinary State (projection)",
+      "zh": "至2060年印尼终端能源消费年均增速，常规情景（预测）"
+     },
+     "tahun": "2060",
+     "jenis": "proyeksi",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hanya skenario pertumbuhan tinggi yang disertai transisi kuat yang membuat emisi energi memuncak pada 2039 lalu turun tajam.",
+      "en": "Only the high-growth scenario with a strong transition sees energy emissions peak in 2039 and then fall steeply.",
+      "zh": "只有高增长且强力转型的情景能使能源排放在2039年达峰后大幅下降。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Kapasitas pembangkit diproyeksikan tumbuh paling cepat pada skenario Economic Renaissance, dan tenaga nuklir sudah masuk pada dua skenario transisi.",
+      "en": "Power capacity grows fastest under Economic Renaissance, and nuclear power enters the system in both transition scenarios.",
+      "zh": "经济复兴情景下装机增长最快，两种转型情景均已纳入核电。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Jumlah energi dari bioenergi tetap diproyeksikan naik, antara lain karena campuran biodiesel yang lebih tinggi, walaupun porsinya dalam bauran menyusut.",
+      "en": "Bioenergy is still projected to grow in absolute terms, partly on higher biodiesel blends, even as its share of the mix shrinks.",
+      "zh": "生物能源的总量预计仍会增加，部分原因是生物柴油掺混比例提高，但其在能源结构中的占比下降。"
+     },
+     "hlm": 72
+    },
+    {
+     "teks": {
+      "id": "Potensi hidrogen hijau berbiaya sangat rendah di Indonesia terbatas pada lokasi kecil seperti Nusa Tenggara.",
+      "en": "Very low cost green hydrogen potential in Indonesia is limited to small areas such as Nusa Tenggara.",
+      "zh": "印尼极低成本绿氢潜力仅限于努沙登加拉等小范围地区。"
+     },
+     "hlm": 75
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-plnnp-x3",
+   "judul": "Accelerating Sustainable Growth for a Greener Energy: Laporan Keberlanjutan 2025 PT PLN Nusantara Power",
+   "penerbit": "PT PLN Nusantara Power",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2026",
+   "url_pdf": "https://plnnusantarapower.co.id/storage/investor_sustainability_report/files/Bsp1oqLgDWi3kf81lWb9urOr2kB12d2OaN8bmOk6.pdf",
+   "url_hal": "https://plnnusantarapower.co.id/investor/sustainability-report",
+   "bahasa": "id",
+   "halaman": 491,
+   "wilayah": "indonesia",
+   "topik": [
+    "hidro",
+    "bioenergi",
+    "surya",
+    "transisi-berkeadilan",
+    "karbon",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan keberlanjutan anak usaha pembangkitan PLN untuk tahun 2025, memuat bauran produksi listrik, program co-firing biomassa, PLTS terapung, dan target kapasitas energi baru terbarukan.",
+    "en": "Sustainability report of a PLN generation subsidiary for 2025, covering its generation mix, biomass co-firing, floating solar and new and renewable capacity targets.",
+    "zh": "PLN旗下发电子公司2025年可持续发展报告，涵盖发电结构、生物质混燃、漂浮光伏及新能源与可再生能源装机目标。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "6.861,28",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik energi baru terbarukan PLN Nusantara Power, 2025",
+      "en": "PLN Nusantara Power new and renewable electricity output, 2025",
+      "zh": "2025年PLN Nusantara Power新能源与可再生能源发电量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 64
+    },
+    {
+     "nilai": "8,77",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi baru terbarukan dalam produksi listrik PLN Nusantara Power, 2025",
+      "en": "New and renewable share of PLN Nusantara Power generation, 2025",
+      "zh": "2025年PLN Nusantara Power发电量中新能源与可再生能源占比"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 64
+    },
+    {
+     "nilai": "5",
+     "satuan": "GW",
+     "label": {
+      "id": "Target kapasitas kumulatif energi baru terbarukan PLN Nusantara Power pada 2028, lebih dari (proyeksi)",
+      "en": "PLN Nusantara Power cumulative new and renewable capacity target for 2028, more than (projection)",
+      "zh": "PLN Nusantara Power 2028年累计新能源与可再生能源装机目标，超过（预测）"
+     },
+     "tahun": "2028",
+     "jenis": "proyeksi",
+     "hlm": 43
+    },
+    {
+     "nilai": "15",
+     "satuan": "GW",
+     "label": {
+      "id": "Target kapasitas kumulatif energi baru terbarukan PLN Nusantara Power pada 2037 (proyeksi)",
+      "en": "PLN Nusantara Power cumulative new and renewable capacity target for 2037 (projection)",
+      "zh": "PLN Nusantara Power 2037年累计新能源与可再生能源装机目标（预测）"
+     },
+     "tahun": "2037",
+     "jenis": "proyeksi",
+     "hlm": 43
+    },
+    {
+     "nilai": "25",
+     "satuan": "PLTU",
+     "label": {
+      "id": "Jumlah PLTU Grup PLN Nusantara Power yang menjalankan co-firing biomassa, 2025",
+      "en": "Number of PLN Nusantara Power coal plants co-firing biomass, 2025",
+      "zh": "2025年开展生物质混燃的PLN Nusantara Power燃煤电厂数量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 65
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Energi terbarukan perusahaan masih bertumpu hampir seluruhnya pada tenaga air, dengan biomassa co-firing sebagai pelengkap yang tumbuh.",
+      "en": "The company renewable output still rests mostly on hydro, with growing biomass co-firing as a supplement.",
+      "zh": "公司可再生能源发电仍主要依靠水电，生物质混燃作为补充持续增长。"
+     },
+     "hlm": 64
+    },
+    {
+     "teks": {
+      "id": "Batu bara tetap sumber produksi listrik terbesar pada 2025.",
+      "en": "Coal remained the largest source of the company generation in 2025.",
+      "zh": "2025年煤炭仍是公司最大的发电来源。"
+     },
+     "hlm": 64
+    },
+    {
+     "teks": {
+      "id": "Peta jalan perusahaan juga memasukkan studi teknologi generasi berikut seperti reaktor modular kecil, hidrogen, CCUS, dan penyimpanan energi.",
+      "en": "The roadmap also includes feasibility work on next generation options such as small modular reactors, hydrogen, CCUS and energy storage.",
+      "zh": "路线图还包括小型模块化反应堆、氢能、CCUS和储能等新一代技术的可行性研究。"
+     },
+     "hlm": 43
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-plnnp-x8",
+   "judul": "Building a Resilient Energy Future with Sustainable Practices and Renewable Solutions: Laporan Keberlanjutan 2024 PT PLN Nusantara Power",
+   "penerbit": "PT PLN Nusantara Power",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2025",
+   "url_pdf": "https://plnnusantarapower.co.id/storage/investor_sustainability_report/files/VluDq8NgNU3eCXs9bRltHCKZRCAzDmthxSrlLtx9.pdf",
+   "url_hal": "https://plnnusantarapower.co.id/investor/sustainability-report",
+   "bahasa": "id",
+   "halaman": 433,
+   "wilayah": "indonesia",
+   "topik": [
+    "hidro",
+    "bioenergi",
+    "surya",
+    "karbon",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan keberlanjutan tahun 2024 yang merinci produksi listrik energi baru terbarukan, hasil co-firing biomassa, PLTS terapung Cirata dan Tembesi, serta pengurangan emisi.",
+    "en": "The 2024 sustainability report details new and renewable electricity output, biomass co-firing results, the Cirata and Tembesi floating solar projects and emission reductions.",
+    "zh": "2024年可持续发展报告详列新能源与可再生能源发电量、生物质混燃成果、Cirata与Tembesi漂浮光伏项目及减排情况。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "6.102,80",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik energi baru terbarukan PLN Nusantara Power, 2024",
+      "en": "PLN Nusantara Power new and renewable electricity output, 2024",
+      "zh": "2024年PLN Nusantara Power新能源与可再生能源发电量"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 84
+    },
+    {
+     "nilai": "9,10",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan dan hijau dalam produksi listrik PLN Nusantara Power, 2024",
+      "en": "Renewable and green share of PLN Nusantara Power generation, 2024",
+      "zh": "2024年PLN Nusantara Power发电量中可再生与绿色能源占比"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 84
+    },
+    {
+     "nilai": "854,73",
+     "satuan": "GWh",
+     "label": {
+      "id": "Listrik hijau dari co-firing biomassa di PLTU kelolaan PLN Nusantara Power, 2024",
+      "en": "Green electricity from biomass co-firing at PLN Nusantara Power plants, 2024",
+      "zh": "2024年PLN Nusantara Power电厂生物质混燃绿色发电量"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 78
+    },
+    {
+     "nilai": "942.863",
+     "satuan": "ton CO2",
+     "label": {
+      "id": "Pengurangan emisi karbon dari co-firing biomassa PLN Nusantara Power, 2024",
+      "en": "Carbon emission reduction from PLN Nusantara Power biomass co-firing, 2024",
+      "zh": "2024年PLN Nusantara Power生物质混燃减排量"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 78
+    },
+    {
+     "nilai": "192",
+     "satuan": "MWp",
+     "label": {
+      "id": "Kapasitas PLTS terapung Cirata",
+      "en": "Capacity of the Cirata floating solar plant",
+      "zh": "Cirata漂浮光伏电站容量"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 85
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Produksi energi terbarukan naik 7,70 persen dibanding 2023.",
+      "en": "Renewable output rose 7.70 percent compared with 2023.",
+      "zh": "可再生能源发电量较2023年增长7.70%。"
+     },
+     "hlm": 84
+    },
+    {
+     "teks": {
+      "id": "Co-firing biomassa sudah berjalan di 25 PLTU kelolaan perusahaan.",
+      "en": "Biomass co-firing was in place at 25 coal plants managed by the company.",
+      "zh": "公司管理的25座燃煤电厂已实施生物质混燃。"
+     },
+     "hlm": 78
+    },
+    {
+     "teks": {
+      "id": "Pengembangan tanaman energi kaliandra dan gamal dipakai untuk memasok co-firing sekaligus memulihkan lahan.",
+      "en": "Calliandra and gliricidia energy crops are used to supply co-firing and restore land.",
+      "zh": "种植朱缨花和南洋樱能源作物，用于供应混燃并修复土地。"
+     },
+     "hlm": 78
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-bren-sr25",
+   "judul": "Mengoptimalkan Energi Terbarukan untuk Masa Depan Rendah Karbon: Laporan Keberlanjutan 2025 Barito Renewables",
+   "penerbit": "PT Barito Renewables Energy Tbk",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2026",
+   "url_pdf": "https://baritorenewables.co.id/uploads/2026/05/a38f6f6633dc75b6fd36f0f23b7bafc1_9827281103d538b6da61148209a4197f.pdf",
+   "url_hal": "https://baritorenewables.co.id/en/sustainability-report",
+   "bahasa": "id",
+   "halaman": 162,
+   "wilayah": "indonesia",
+   "topik": [
+    "panas-bumi",
+    "bayu",
+    "karbon",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan keberlanjutan 2025 perusahaan pemilik Star Energy Geothermal dan PLTB Sidrap, memuat kapasitas panas bumi dan angin, produksi listrik, emisi, dan target keberlanjutan.",
+    "en": "The 2025 sustainability report of the owner of Star Energy Geothermal and the Sidrap wind farm, covering geothermal and wind capacity, output, emissions and sustainability targets.",
+    "zh": "Star Energy Geothermal与Sidrap风电场所有者的2025年可持续发展报告，涵盖地热与风电装机、发电量、排放及可持续发展目标。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "910,3",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang gabungan PLTP Wayang Windu, Salak, dan Darajat, 2025",
+      "en": "Combined installed capacity of Wayang Windu, Salak and Darajat geothermal plants, 2025",
+      "zh": "2025年Wayang Windu、Salak与Darajat地热电站合计装机"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "79",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas PLTB Sidrap-1, Sulawesi Selatan",
+      "en": "Capacity of the Sidrap-1 wind farm, South Sulawesi",
+      "zh": "南苏拉威西Sidrap-1风电场装机"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "7.034,41",
+     "satuan": "GWh",
+     "label": {
+      "id": "Listrik panas bumi dan angin yang dipasok ke PLN, 2025",
+      "en": "Geothermal and wind electricity supplied to PLN, 2025",
+      "zh": "2025年向PLN供应的地热与风电电量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 7
+    },
+    {
+     "nilai": "0,0676",
+     "satuan": "tCO2e/MWh",
+     "label": {
+      "id": "Intensitas emisi cakupan 1 dan 2 pada tahun dasar 2025",
+      "en": "Scope 1 and 2 emission intensity in the 2025 baseline year",
+      "zh": "2025基准年范围1和2排放强度"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 39
+    },
+    {
+     "nilai": "10.700.000",
+     "satuan": "MWh",
+     "label": {
+      "id": "Target produksi listrik bersih per tahun pada 2035, lebih dari (proyeksi)",
+      "en": "Target clean electricity generation by 2035, more than (projection)",
+      "zh": "2035年清洁发电目标，超过（预测）"
+     },
+     "tahun": "2035",
+     "jenis": "proyeksi",
+     "hlm": 39
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Portofolio perusahaan hanya terdiri atas panas bumi dan tenaga angin, dengan panas bumi sebagai porsi terbesar.",
+      "en": "The portfolio consists only of geothermal and wind, with geothermal by far the larger part.",
+      "zh": "公司资产仅含地热与风电，其中地热占绝大部分。"
+     },
+     "hlm": 30
+    },
+    {
+     "teks": {
+      "id": "Intensitas emisi dijadikan target tahunan, yaitu di bawah 0,1 ton CO2e per MWh.",
+      "en": "Emission intensity is an annual target, kept below 0.1 tonnes CO2e per MWh.",
+      "zh": "排放强度被设为年度目标，即低于每兆瓦时0.1吨二氧化碳当量。"
+     },
+     "hlm": 39
+    },
+    {
+     "teks": {
+      "id": "Retrofit menara pendingin di Wayang Windu menaikkan pembangkitan sekitar 8.783 MWh per tahun.",
+      "en": "A cooling tower retrofit at Wayang Windu raises generation by about 8,783 MWh a year.",
+      "zh": "Wayang Windu冷却塔改造每年增加发电约8783兆瓦时。"
+     },
+     "hlm": 85
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-bren-sr24",
+   "judul": "Memimpin Transisi Hijau: Menuju Net Zero untuk Indonesia dan Dunia, Laporan Keberlanjutan 2024 Barito Renewables",
+   "penerbit": "PT Barito Renewables Energy Tbk",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2025",
+   "url_pdf": "https://baritorenewables.co.id/uploads/2025/05/46b24fa7311cdf13ab9ce0c650e04d5f_fb265b8737345f195743966df5ad6a84.pdf",
+   "url_hal": "https://baritorenewables.co.id/en/sustainability-report",
+   "bahasa": "id",
+   "halaman": 148,
+   "wilayah": "indonesia",
+   "topik": [
+    "panas-bumi",
+    "bayu",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan tahun 2024 yang mencatat akuisisi PLTB Sidrap, rencana tambahan kapasitas panas bumi, proyek angin tahap pengembangan, dan target pasokan jangka panjang.",
+    "en": "The 2024 report records the Sidrap wind acquisition, planned geothermal additions, wind projects under development and the long-term supply target.",
+    "zh": "2024年报告记录了收购Sidrap风电场、地热扩容计划、在建风电项目及长期供能目标。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "886",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang panas bumi Barito Renewables, 2024",
+      "en": "Barito Renewables geothermal installed capacity, 2024",
+      "zh": "2024年Barito Renewables地热装机"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 37
+    },
+    {
+     "nilai": "6.888,2",
+     "satuan": "GWh",
+     "label": {
+      "id": "Listrik panas bumi dan angin yang dipasok ke PLN, 2024",
+      "en": "Geothermal and wind electricity supplied to PLN, 2024",
+      "zh": "2024年向PLN供应的地热与风电电量"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "1.032",
+     "satuan": "MW",
+     "label": {
+      "id": "Perkiraan kapasitas terpasang bruto pada 2027 (proyeksi)",
+      "en": "Expected gross installed capacity in 2027 (projection)",
+      "zh": "预计2027年总装机（预测）"
+     },
+     "tahun": "2027",
+     "jenis": "proyeksi",
+     "hlm": 8
+    },
+    {
+     "nilai": "2.200",
+     "satuan": "MW",
+     "label": {
+      "id": "Komitmen pasokan energi panas bumi dan angin pada 2032 (proyeksi)",
+      "en": "Commitment to supply geothermal and wind energy by 2032 (projection)",
+      "zh": "2032年前供应地热与风电的承诺（预测）"
+     },
+     "tahun": "2032",
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "318",
+     "satuan": "MW",
+     "label": {
+      "id": "Potensi total tiga proyek angin dalam pengembangan (Sidrap 2, Sukabumi, Lombok)",
+      "en": "Total potential of three wind projects in development (Sidrap 2, Sukabumi, Lombok)",
+      "zh": "三个在开发风电项目（Sidrap 2、Sukabumi、Lombok）总潜力"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 11
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Tambahan panas bumi direncanakan lewat Wayang Windu Unit 3 sebesar 23 MW pada 2026 dan Salak Unit 7 sekitar 40 MW.",
+      "en": "Geothermal additions are planned through Wayang Windu Unit 3 (23 MW in 2026) and Salak Unit 7 (about 40 MW).",
+      "zh": "地热扩容计划包括2026年Wayang Windu 3号机组23兆瓦和Salak 7号机组约40兆瓦。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Perusahaan memegang izin eksplorasi di Gunung Hamiding dan Sekincau Selatan untuk cadangan panas bumi baru.",
+      "en": "The company holds exploration permits at Mount Hamiding and South Sekincau for new geothermal resources.",
+      "zh": "公司持有Hamiding山与南Sekincau的勘探许可以开发新地热资源。"
+     },
+     "hlm": 42
+    },
+    {
+     "teks": {
+      "id": "PLTB Sidrap-1 yang diakuisisi April 2024 disebut sebagai PLTB terbesar di Indonesia.",
+      "en": "Sidrap-1, acquired in April 2024, is described as the largest wind farm in Indonesia.",
+      "zh": "2024年4月收购的Sidrap-1被称为印尼最大风电场。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-medco-sr25",
+   "judul": "MedcoEnergi 2025 Sustainability Report: Value. Focus. Growth.",
+   "penerbit": "PT Medco Energi Internasional Tbk",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2026",
+   "url_pdf": "https://www.medcoenergi.com/uploads/sreports/2025/MEDC_SR2025_ENG.pdf",
+   "url_hal": "https://www.medcoenergi.com/en/our-sustainability/sustainability-disclosures/sustainability-report/",
+   "bahasa": "en",
+   "halaman": 176,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "panas-bumi",
+    "hidro",
+    "transisi-berkeadilan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan keberlanjutan 2025 perusahaan energi dengan lini listrik bersih, memuat penjualan listrik, porsi terbarukan, proyek panas bumi Ijen dan Sarulla, PLTS, serta target iklim.",
+    "en": "The 2025 sustainability report of an energy company with a clean power arm, covering power sales, renewable share, Ijen and Sarulla geothermal, solar projects and climate targets.",
+    "zh": "一家拥有清洁电力业务的能源公司2025年可持续发展报告，涵盖售电量、可再生占比、Ijen与Sarulla地热、光伏项目及气候目标。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "4.371",
+     "satuan": "GWh",
+     "label": {
+      "id": "Penjualan listrik MedcoEnergi, 2025",
+      "en": "MedcoEnergi power sales, 2025",
+      "zh": "2025年MedcoEnergi售电量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 26
+    },
+    {
+     "nilai": "25",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi terbarukan dalam penjualan listrik MedcoEnergi, 2025",
+      "en": "Renewable share of MedcoEnergi power sales, 2025",
+      "zh": "2025年MedcoEnergi售电量中可再生占比"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 26
+    },
+    {
+     "nilai": "26",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi terbarukan dalam kapasitas terpasang, 2025",
+      "en": "Renewable share of installed capacity, 2025",
+      "zh": "2025年装机中可再生占比"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 68
+    },
+    {
+     "nilai": "330",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas PLTP Sarulla, Sumatera Utara",
+      "en": "Capacity of the Sarulla geothermal plant, North Sumatra",
+      "zh": "北苏门答腊Sarulla地热电站装机"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 20
+    },
+    {
+     "nilai": "2.000",
+     "satuan": "MWp",
+     "label": {
+      "id": "Kapasitas rencana proyek PLTS Bulan yang masih dikembangkan (proyeksi)",
+      "en": "Planned capacity of the Bulan solar project still under development (projection)",
+      "zh": "开发中的Bulan光伏项目规划容量（预测）"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 20
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Target antara porsi terbarukan 26 persen dalam kapasitas terpasang tercapai pada 2025.",
+      "en": "The interim target of a 26 percent renewable share of installed capacity was met in 2025.",
+      "zh": "2025年实现了装机中可再生占26%的中期目标。"
+     },
+     "hlm": 68
+    },
+    {
+     "teks": {
+      "id": "Gas alam tetap diposisikan sebagai energi transisi utama di portofolio perusahaan.",
+      "en": "Natural gas is still positioned as the key transition fuel in the portfolio.",
+      "zh": "天然气仍被定位为公司组合中的关键过渡能源。"
+     },
+     "hlm": 16
+    },
+    {
+     "teks": {
+      "id": "Perusahaan menargetkan emisi nol bersih cakupan 1 dan 2 pada 2050 serta cakupan 3 pada 2060.",
+      "en": "The company targets net zero for Scope 1 and 2 by 2050 and Scope 3 by 2060.",
+      "zh": "公司目标是2050年实现范围1和2净零、2060年范围3净零。"
+     },
+     "hlm": 41
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-medco-sr24",
+   "judul": "MedcoEnergi 2024 Sustainability Report",
+   "penerbit": "PT Medco Energi Internasional Tbk",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2025",
+   "url_pdf": "https://www.medcoenergi.com/uploads/sreports/2024/MEDC_SR2024_ENG_2506.pdf",
+   "url_hal": "https://www.medcoenergi.com/en/our-sustainability/sustainability-disclosures/sustainability-report/",
+   "bahasa": "en",
+   "halaman": 176,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "panas-bumi",
+    "hidro",
+    "transisi-berkeadilan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan 2024 MedcoEnergi tentang tata kelola iklim, penjualan listrik, porsi energi terbarukan, proyek PLTS dan panas bumi, serta peran gas sebagai bahan bakar transisi.",
+    "en": "MedcoEnergi 2024 report on climate governance, power sales, renewable share, solar and geothermal projects and the transition role of gas.",
+    "zh": "MedcoEnergi 2024年报告涵盖气候治理、售电量、可再生占比、光伏与地热项目及天然气的过渡作用。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "4.108",
+     "satuan": "GWh",
+     "label": {
+      "id": "Penjualan listrik MedcoEnergi, 2024",
+      "en": "MedcoEnergi power sales, 2024",
+      "zh": "2024年MedcoEnergi售电量"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 87
+    },
+    {
+     "nilai": "23",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran MedcoEnergi, 2024",
+      "en": "Renewable share of MedcoEnergi energy mix, 2024",
+      "zh": "2024年MedcoEnergi能源结构中可再生占比"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 87
+    },
+    {
+     "nilai": "26",
+     "satuan": "persen",
+     "label": {
+      "id": "Target porsi terbarukan MedcoEnergi pada 2025 (proyeksi)",
+      "en": "MedcoEnergi renewable share target for 2025 (projection)",
+      "zh": "MedcoEnergi 2025年可再生占比目标（预测）"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 87
+    },
+    {
+     "nilai": "30",
+     "satuan": "persen",
+     "label": {
+      "id": "Penurunan emisi gas rumah kaca cakupan 1 dan 2 dari tahun dasar 2019",
+      "en": "Reduction in Scope 1 and 2 greenhouse gas emissions against the 2019 baseline",
+      "zh": "范围1和2温室气体较2019基准年减排"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 72
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Porsi terbarukan 23 persen tercatat pada 2024 dan perusahaan menargetkan 30 persen pada 2030.",
+      "en": "A 23 percent renewable share was recorded in 2024, with a 30 percent goal for 2030.",
+      "zh": "2024年可再生占比为23%，目标是2030年达30%。"
+     },
+     "hlm": 87
+    },
+    {
+     "teks": {
+      "id": "Emisi metana bisnis migas turun 46 persen dari tingkat 2019.",
+      "en": "Oil and gas methane emissions fell 46 percent from 2019 levels.",
+      "zh": "油气业务甲烷排放较2019年下降46%。"
+     },
+     "hlm": 72
+    },
+    {
+     "teks": {
+      "id": "Proyek PLTS 25 MWp di Bali Timur selesai secara teknis pada Desember 2024.",
+      "en": "The 25 MWp East Bali solar project reached technical completion in December 2024.",
+      "zh": "东巴厘25兆瓦峰光伏项目于2024年12月完成技术建设。"
+     },
+     "hlm": 87
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-sunenergy-sr25",
+   "judul": "Laporan Tahunan dan Keberlanjutan 2025 SUN Energy",
+   "penerbit": "SUN Energy",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2026",
+   "url_pdf": "https://sunenergy.id/cfind/source/files/sun-laporan-tahunan-2025.pdf",
+   "url_hal": "https://sunenergy.id",
+   "bahasa": "id",
+   "halaman": 314,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "penyimpanan",
+    "kendaraan-listrik",
+    "akses-listrik",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Laporan tahunan pengembang energi surya swasta: kapasitas terpasang, proyek atap dan terapung, energi bersih yang dihasilkan, dampak sosial, dan prospek pasar Indonesia.",
+    "en": "Annual report of a private solar developer covering installed capacity, rooftop and floating projects, clean energy output, social impact and the Indonesian market outlook.",
+    "zh": "民营光伏开发商年报：装机容量、屋顶与漂浮项目、清洁发电量、社会影响及印尼市场前景。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "385",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang SUN Energy di Asia Pasifik, 2025",
+      "en": "SUN Energy installed capacity across Asia Pacific, 2025",
+      "zh": "2025年SUN Energy亚太装机"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 25
+    },
+    {
+     "nilai": "322",
+     "satuan": "GWh",
+     "label": {
+      "id": "Energi bersih yang dihasilkan SUN Energy, lebih dari, 2025",
+      "en": "Clean energy generated by SUN Energy, more than, 2025",
+      "zh": "2025年SUN Energy清洁发电量，超过"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 31
+    },
+    {
+     "nilai": "250.765",
+     "satuan": "ton",
+     "label": {
+      "id": "Pengurangan emisi karbon SUN Energy, lebih dari, 2025",
+      "en": "Carbon emissions reduced by SUN Energy, more than, 2025",
+      "zh": "2025年SUN Energy减排量，超过"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 31
+    },
+    {
+     "nilai": "460",
+     "satuan": "juta kWh",
+     "label": {
+      "id": "Produksi energi bersih kumulatif Grup SUN sejak 2016, lebih dari",
+      "en": "Cumulative clean energy from SUN Group since 2016, more than",
+      "zh": "SUN集团2016年以来累计清洁发电量，超过"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 76
+    },
+    {
+     "nilai": "15,75",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan dalam bauran listrik Indonesia, 2025, dikutip laporan",
+      "en": "Renewable share of Indonesia electricity mix, 2025, as cited in the report",
+      "zh": "报告引用的2025年印尼电力结构可再生占比"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 89
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pasar utama perusahaan adalah pelanggan industri, komersial, dan rumah tangga, dengan arah perluasan ke proyek IPP untuk kawasan industri dan pusat data.",
+      "en": "Core segments are industrial, commercial and residential customers, with IPP expansion aimed at industrial estates and data centres.",
+      "zh": "核心客户为工业、商业与居民，并拓展面向工业园区与数据中心的独立电厂项目。"
+     },
+     "hlm": 22
+    },
+    {
+     "teks": {
+      "id": "Sekitar 70 proyek baru dikembangkan dan dioperasikan sepanjang 2025.",
+      "en": "About 70 new projects were developed and operated during 2025.",
+      "zh": "2025年开发并运营约70个新项目。"
+     },
+     "hlm": 25
+    },
+    {
+     "teks": {
+      "id": "Perusahaan menautkan proyek surya dengan lapangan kerja hijau dan akses listrik bersih di desa.",
+      "en": "The company links its solar work to green jobs and clean electricity access in villages.",
+      "zh": "公司将光伏业务与绿色就业和乡村清洁用电相联系。"
+     },
+     "hlm": 31
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-ptsmi-sr24",
+   "judul": "Meretas Jalan Mewujudkan Keuangan Berkelanjutan yang Bermanfaat: Laporan Keberlanjutan 2024 PT SMI",
+   "penerbit": "PT Sarana Multi Infrastruktur (Persero)",
+   "jenis_lembaga": "bank",
+   "tanggal": "2025",
+   "url_pdf": "https://www.ptsmi.co.id/cfind/source/files/sustainability-report/sustainability-report-pt-smi-2024.pdf",
+   "url_hal": "https://www.ptsmi.co.id/sustainability-reports",
+   "bahasa": "id",
+   "halaman": 354,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "transisi-berkeadilan",
+    "surya",
+    "karbon",
+    "kebijakan"
+   ],
+   "ringkas": {
+    "id": "Laporan lembaga pembiayaan infrastruktur milik negara tentang portofolio hijau, pembiayaan energi terbarukan, pembatasan batu bara, dan perannya sebagai pengelola platform Energy Transition Mechanism.",
+    "en": "Report of the state infrastructure financier on its green portfolio, renewable energy lending, coal limits and its role managing the Energy Transition Mechanism platform.",
+    "zh": "国有基础设施融资机构报告，介绍绿色资产组合、可再生能源融资、煤电限额及其作为能源转型机制平台管理方的角色。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "14,8",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Komitmen pembiayaan proyek energi baru terbarukan PT SMI per akhir 2024",
+      "en": "PT SMI committed financing for renewable energy projects at end 2024",
+      "zh": "PT SMI 2024年末可再生能源项目承诺融资"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 229
+    },
+    {
+     "nilai": "10,7",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Saldo pembiayaan energi baru terbarukan PT SMI per akhir 2024",
+      "en": "PT SMI outstanding renewable energy financing at end 2024",
+      "zh": "PT SMI 2024年末可再生能源融资余额"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 229
+    },
+    {
+     "nilai": "4,4",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi pembiayaan PLTU batu bara dalam total saldo PT SMI, akhir 2024",
+      "en": "Coal power share of PT SMI outstanding financing, end 2024",
+      "zh": "2024年末PT SMI融资余额中煤电占比"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 101
+    },
+    {
+     "nilai": "17,419",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Saldo pembiayaan proyek hijau dan sosial PT SMI, akhir 2024",
+      "en": "PT SMI outstanding green and social project financing, end 2024",
+      "zh": "2024年末PT SMI绿色与社会项目融资余额"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 101
+    },
+    {
+     "nilai": "500",
+     "satuan": "juta ton CO2",
+     "label": {
+      "id": "Emisi yang dapat dihindari lewat pensiun dini PLTU, 2023 sampai 2043 (proyeksi)",
+      "en": "Emissions avoidable through early coal retirement, 2023 to 2043 (projection)",
+      "zh": "煤电提前退役2023至2043年可避免排放（预测）"
+     },
+     "tahun": "2043",
+     "jenis": "proyeksi",
+     "hlm": 201
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Komitmen pembiayaan energi terbarukan naik dari Rp10,1 triliun pada 2023 menjadi Rp14,8 triliun pada 2024.",
+      "en": "Renewable energy commitments rose from IDR 10.1 trillion in 2023 to IDR 14.8 trillion in 2024.",
+      "zh": "可再生能源承诺融资由2023年的10.1万亿印尼盾增至2024年的14.8万亿。"
+     },
+     "hlm": 229
+    },
+    {
+     "teks": {
+      "id": "Perseroan menetapkan batas pembiayaan PLTU batu bara paling banyak 5 persen dari saldo dan mencapainya pada 2024.",
+      "en": "The company caps coal power at no more than 5 percent of outstanding financing and met the cap in 2024.",
+      "zh": "公司将煤电融资上限设为余额的5%，并于2024年达标。"
+     },
+     "hlm": 101
+    },
+    {
+     "teks": {
+      "id": "Sejak 2022 sebagian besar kegiatan pengembangan proyek energi terbarukan dialihkan ke divisi pembiayaan publik.",
+      "en": "Since 2022 most renewable project development work has moved to a public financing division.",
+      "zh": "2022年起大部分可再生项目开发工作转至公共融资部门。"
+     },
+     "hlm": 229
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-ptsmi-sr25",
+   "judul": "Mewujudkan Dampak Melalui Pembangunan Berkelanjutan: Laporan Keberlanjutan 2025 PT SMI",
+   "penerbit": "PT Sarana Multi Infrastruktur (Persero)",
+   "jenis_lembaga": "bank",
+   "tanggal": "2026",
+   "url_pdf": "https://www.ptsmi.co.id/cfind/source/files/sustainability-report/sustainability-report-ptsmi-2025-1.pdf",
+   "url_hal": "https://www.ptsmi.co.id/sustainability-reports",
+   "bahasa": "id",
+   "halaman": 412,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "transisi-berkeadilan",
+    "panas-bumi",
+    "kebijakan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan 2025 tentang keuangan berkelanjutan PT SMI, komitmen pembiayaan energi terbarukan, kapasitas yang dibiayai, serta strategi pengurangan eksposur batu bara dan mekanisme transisi energi.",
+    "en": "The 2025 report on PT SMI sustainable finance, renewable energy commitments, financed capacity, coal exposure reduction and the energy transition mechanism.",
+    "zh": "2025年报告涵盖PT SMI可持续金融、可再生能源承诺、融资装机、煤电敞口削减及能源转型机制。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "18,5",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Komitmen pembiayaan proyek energi baru terbarukan PT SMI per akhir 2025",
+      "en": "PT SMI committed renewable energy financing at end 2025",
+      "zh": "PT SMI 2025年末可再生能源承诺融资"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 260
+    },
+    {
+     "nilai": "9,8",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Saldo pembiayaan energi baru terbarukan PT SMI per akhir 2025",
+      "en": "PT SMI outstanding renewable energy financing at end 2025",
+      "zh": "PT SMI 2025年末可再生能源融资余额"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 260
+    },
+    {
+     "nilai": "26,21",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi pembiayaan berkelanjutan dalam portofolio PT SMI, 2025",
+      "en": "Sustainable finance share of the PT SMI portfolio, 2025",
+      "zh": "2025年PT SMI组合中可持续融资占比"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 210
+    },
+    {
+     "nilai": "247",
+     "satuan": "MW",
+     "label": {
+      "id": "Tambahan kapasitas pembangkit energi terbarukan yang dibiayai PT SMI, 2025",
+      "en": "Renewable capacity added by PT SMI financing, 2025",
+      "zh": "2025年PT SMI融资新增可再生装机"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 26
+    },
+    {
+     "nilai": "1,84",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi proyek PLTU yang dibiayai, 2025, batas maksimum 5 persen",
+      "en": "Share of financed coal power projects, 2025, cap 5 percent",
+      "zh": "2025年煤电融资项目占比，上限5%"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 26
+    },
+    {
+     "nilai": "15,2",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang energi terbarukan Indonesia pada pertengahan 2025, menurut laporan",
+      "en": "Indonesia renewable installed capacity by mid 2025, as cited in the report",
+      "zh": "报告所述2025年中印尼可再生装机"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 259
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Porsi pembiayaan berkelanjutan melonjak dari 9,33 persen pada 2023 menjadi 26,21 persen pada 2025, meski cakupan hitungannya diperluas sejak 2024.",
+      "en": "The sustainable finance share jumped from 9.33 percent in 2023 to 26.21 percent in 2025, although its scope was widened from 2024.",
+      "zh": "可持续融资占比由2023年的9.33%升至2025年的26.21%，但统计范围自2024年起扩大。"
+     },
+     "hlm": 210
+    },
+    {
+     "teks": {
+      "id": "Menurut laporan, bauran energi terbarukan baru sekitar 13 sampai 14,5 persen pada pertengahan 2025 karena kendala investasi, kesiapan proyek, dan pelaksanaan kebijakan.",
+      "en": "The report puts the renewable mix at about 13 to 14.5 percent in mid 2025, held back by investment, project readiness and implementation.",
+      "zh": "报告称2025年中可再生占比仅约13%至14.5%，受投资、项目准备和政策执行制约。"
+     },
+     "hlm": 259
+    },
+    {
+     "teks": {
+      "id": "Sejak 2022 PT SMI ditugaskan Kementerian Keuangan mengelola platform Energy Transition Mechanism.",
+      "en": "Since 2022 PT SMI has been assigned by the Ministry of Finance to manage the Energy Transition Mechanism platform.",
+      "zh": "2022年起PT SMI受财政部委托管理能源转型机制平台。"
+     },
+     "hlm": 223
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-smi-sff",
+   "judul": "PT SMI Sustainable Funding Framework",
+   "penerbit": "PT Sarana Multi Infrastruktur (Persero)",
+   "jenis_lembaga": "bank",
+   "tanggal": "2025",
+   "url_pdf": "https://www.ptsmi.co.id/cfind/source/files/sustainable-funding/smi-sustainable-funding-framework-english-version-160625.pdf",
+   "url_hal": "https://www.ptsmi.co.id/sustainable-funding-framework",
+   "bahasa": "en",
+   "halaman": 25,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "surya",
+    "bayu",
+    "hidro",
+    "panas-bumi",
+    "laut",
+    "efisiensi"
+   ],
+   "ringkas": {
+    "id": "Kerangka pendanaan berkelanjutan yang menetapkan proyek hijau dan sosial yang layak didanai obligasi, sukuk, dan pinjaman, termasuk syarat emisi untuk energi terbarukan.",
+    "en": "A sustainable funding framework defining green and social projects eligible for bonds, sukuk and loans, including emission thresholds for renewable energy.",
+    "zh": "可持续融资框架，界定可由债券、伊斯兰债券和贷款支持的绿色与社会项目，并规定可再生能源排放门槛。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "100",
+     "satuan": "gCO2e/kWh",
+     "label": {
+      "id": "Ambang emisi maksimum agar proyek energi terbarukan layak didanai hijau",
+      "en": "Maximum emission level for renewable projects to be eligible for green funding",
+      "zh": "可再生项目获绿色融资资格的排放上限"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "10",
+     "satuan": "MW",
+     "label": {
+      "id": "Batas kapasitas tenaga air yang layak, hanya mini hidro",
+      "en": "Capacity limit for eligible hydropower, mini hydro only",
+      "zh": "合格水电装机上限，仅限小水电"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "16,54",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Target pembiayaan proyek hijau dan sosial PT SMI sampai 2029, hingga (proyeksi)",
+      "en": "PT SMI green and social financing target by 2029, up to (projection)",
+      "zh": "PT SMI至2029年绿色与社会融资目标，最高（预测）"
+     },
+     "tahun": "2029",
+     "jenis": "proyeksi",
+     "hlm": 5
+    },
+    {
+     "nilai": "20",
+     "satuan": "persen",
+     "label": {
+      "id": "Penurunan konsumsi energi minimum agar proyek efisiensi layak",
+      "en": "Minimum energy consumption reduction for efficiency project eligibility",
+      "zh": "能效项目资格所需最低节能幅度"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Sejak 2019 PT SMI tidak lagi membiayai baru proyek yang menambah kapasitas atau memperpanjang umur PLTU batu bara.",
+      "en": "Since 2019 PT SMI has provided no new financing that adds coal capacity or extends plant life.",
+      "zh": "2019年起PT SMI不再为新增煤电装机或延寿提供新融资。"
+     },
+     "hlm": 5
+    },
+    {
+     "teks": {
+      "id": "Energi laut seperti angin lepas pantai, surya terapung di pesisir, dan arus pasang surut masuk daftar proyek hijau yang layak.",
+      "en": "Marine renewables such as offshore wind, coastal floating solar and tidal stream are eligible green projects.",
+      "zh": "海上风电、近海漂浮光伏和潮流能等海洋可再生能源被列为合格绿色项目。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Akreditasi Green Climate Fund membuka akses PT SMI ke pendanaan iklim global.",
+      "en": "Green Climate Fund accreditation gives PT SMI access to global climate finance.",
+      "zh": "绿色气候基金认证使PT SMI可获取全球气候资金。"
+     },
+     "hlm": 5
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-bri-sr25",
+   "judul": "Strengthening Economic Resilience, Accelerating the Sustainable Transition: BRI Sustainability Report 2025",
+   "penerbit": "PT Bank Rakyat Indonesia (Persero) Tbk",
+   "jenis_lembaga": "bank",
+   "tanggal": "2026",
+   "url_pdf": "https://ir-bri.com/misc/SR/SR-2025-EN.pdf",
+   "url_hal": "https://www.ir-bri.com/sustainability_reports.html",
+   "bahasa": "en",
+   "halaman": 298,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "hidro",
+    "karbon",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan keberlanjutan BRI 2025 memuat penyaluran kredit ke sektor energi terbarukan dan tak terbarukan, hasil obligasi hijau, serta dampak lingkungan proyek yang didanai.",
+    "en": "BRI 2025 sustainability report shows lending to renewable and non-renewable energy, green bond allocation and the environmental impact of financed projects.",
+    "zh": "BRI 2025年可持续发展报告披露可再生与不可再生能源贷款、绿色债券资金分配及项目环境效益。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "6,85",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Kredit BRI ke energi baru terbarukan, 2025",
+      "en": "BRI lending to new and renewable energy, 2025",
+      "zh": "2025年BRI新能源与可再生能源贷款"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 220
+    },
+    {
+     "nilai": "37,21",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Kredit BRI ke energi tak terbarukan, 2025",
+      "en": "BRI lending to non-renewable energy, 2025",
+      "zh": "2025年BRI不可再生能源贷款"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 220
+    },
+    {
+     "nilai": "1.134.272",
+     "satuan": "MWh per tahun",
+     "label": {
+      "id": "Produksi listrik PLTA yang didanai obligasi hijau BRI",
+      "en": "Electricity from the hydro project funded by BRI green bond",
+      "zh": "BRI绿色债券资助水电项目年发电量"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 255
+    },
+    {
+     "nilai": "1.097.045",
+     "satuan": "ton CO2e per tahun",
+     "label": {
+      "id": "Emisi terhindar dari PLTA yang didanai obligasi hijau BRI",
+      "en": "Emissions avoided by the hydro project funded by BRI green bond",
+      "zh": "BRI绿色债券资助水电项目年减排"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 256
+    },
+    {
+     "nilai": "35,09",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi dana obligasi hijau BRI tahap II untuk PLTA",
+      "en": "Share of BRI green bond phase II proceeds used for hydropower",
+      "zh": "BRI二期绿色债券资金投向水电占比"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 256
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Kredit energi tak terbarukan naik jauh lebih cepat daripada kredit energi terbarukan pada 2025.",
+      "en": "Non-renewable energy lending grew far faster than renewable lending in 2025.",
+      "zh": "2025年不可再生能源贷款增速远快于可再生能源贷款。"
+     },
+     "hlm": 220
+    },
+    {
+     "teks": {
+      "id": "Dana obligasi hijau tahap II dipakai untuk membiayai ulang PLTA, perkebunan sawit bersertifikat, dan kredit mikro.",
+      "en": "Green bond phase II proceeds refinanced hydropower, certified oil palm and micro credit.",
+      "zh": "二期绿色债券资金用于水电、认证棕榈种植和小微贷款再融资。"
+     },
+     "hlm": 256
+    },
+    {
+     "teks": {
+      "id": "Penelaah lingkungan untuk obligasi hijau berasal dari SDGs Center Universitas Diponegoro.",
+      "en": "The external environmental reviewer of the green bond is the SDGs Center of Diponegoro University.",
+      "zh": "绿色债券的外部环境评估方为迪波内戈罗大学SDGs中心。"
+     },
+     "hlm": 255
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-bri-climate24",
+   "judul": "2024 Climate-Related Report: Ensuring Climate Resilience",
+   "penerbit": "PT Bank Rakyat Indonesia (Persero) Tbk",
+   "jenis_lembaga": "bank",
+   "tanggal": "2024",
+   "url_pdf": "https://ir-bri.com/misc/BRI_Climate_Report_2024.pdf",
+   "url_hal": "https://www.ir-bri.com/sustainability_reports.html",
+   "bahasa": "en",
+   "halaman": 29,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan risiko iklim BRI dengan uji ketahanan berbasis skenario NGFS atas kualitas kredit dan kecukupan modal sampai 2050, serta tata kelola dan target nol bersih.",
+    "en": "BRI climate risk report with NGFS scenario stress tests on credit quality and capital adequacy to 2050, plus governance and net zero goals.",
+    "zh": "BRI气候风险报告，基于NGFS情景对信贷质量与资本充足率做至2050年的压力测试，并介绍治理与净零目标。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "71,41",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi portofolio BRI dengan data emisi karbon yang diuji",
+      "en": "Share of BRI portfolio with carbon emission data used in the stress test",
+      "zh": "压力测试中有碳排放数据的BRI资产组合占比"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 13
+    },
+    {
+     "nilai": "4,4",
+     "satuan": "poin persen",
+     "label": {
+      "id": "Kenaikan tertinggi peluang gagal bayar pada skenario nol bersih, sampai (proyeksi)",
+      "en": "Highest rise in default probability in the net zero scenario, up to (projection)",
+      "zh": "净零情景下违约概率最高增幅（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "2,7",
+     "satuan": "poin persen",
+     "label": {
+      "id": "Penurunan terbesar rasio kecukupan modal pada skenario Net Zero 2050, sampai (proyeksi)",
+      "en": "Largest fall in capital adequacy ratio under Net Zero 2050, up to (projection)",
+      "zh": "2050净零情景下资本充足率最大降幅（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "2050",
+     "satuan": "tahun",
+     "label": {
+      "id": "Target nol bersih BRI (proyeksi)",
+      "en": "BRI net zero target year (projection)",
+      "zh": "BRI净零目标年（预测）"
+     },
+     "tahun": "2050",
+     "jenis": "proyeksi",
+     "hlm": 3
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Risiko gagal bayar paling tinggi muncul pada skenario nol bersih karena harga karbon diperkirakan paling mahal.",
+      "en": "Default risk is highest in the net zero scenario because carbon prices are expected to be highest.",
+      "zh": "净零情景下违约风险最高，因预期碳价最高。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Sektor berintensitas tinggi mencakup listrik, gas dan air, pertambangan, serta pertanian.",
+      "en": "High intensity sectors include electricity, gas and water, mining and agriculture.",
+      "zh": "高强度行业包括电力、燃气和水、采矿及农业。"
+     },
+     "hlm": 11
+    },
+    {
+     "teks": {
+      "id": "Uji ketahanan dilakukan atas aset per akhir 2023 dengan metode manajemen risiko iklim OJK dan model internal.",
+      "en": "The stress test used end 2023 assets with the OJK climate risk method and an internal model.",
+      "zh": "压力测试以2023年末资产为基础，采用OJK气候风险方法与内部模型。"
+     },
+     "hlm": 13
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-mandiri-sr25",
+   "judul": "Bank Mandiri Sustainability Report 2025",
+   "penerbit": "PT Bank Mandiri (Persero) Tbk",
+   "jenis_lembaga": "bank",
+   "tanggal": "2026",
+   "url_pdf": "https://bankmandiri.co.id/documents/20143/572643040/Final_SR+Bank+Mandiri+2025+-+English_Medium.pdf/8b05cde2-44df-2a29-585d-9cccfaf0e30a?t=1782995503475",
+   "url_hal": "https://www.bankmandiri.co.id/en/esg-sustainability-report",
+   "bahasa": "en",
+   "halaman": 490,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "surya",
+    "hidro",
+    "kendaraan-listrik",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan keberlanjutan Bank Mandiri 2025 tentang pembiayaan berkelanjutan, pertumbuhan kredit energi terbarukan, obligasi hijau, emisi yang dibiayai, dan contoh proyek surya, mikrohidro, serta bus listrik.",
+    "en": "Bank Mandiri 2025 report on sustainable finance, renewable lending growth, green bonds, financed emissions and solar, micro hydro and electric bus examples.",
+    "zh": "Bank Mandiri 2025年报告：可持续融资、可再生能源贷款增长、绿色债券、融资排放及光伏、微水电与电动公交案例。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "315,8",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Total pembiayaan berkelanjutan Bank Mandiri, 2025",
+      "en": "Bank Mandiri total sustainable financing, 2025",
+      "zh": "2025年Bank Mandiri可持续融资总额"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 25
+    },
+    {
+     "nilai": "166,2",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Pembiayaan hijau Bank Mandiri, 2025",
+      "en": "Bank Mandiri green financing, 2025",
+      "zh": "2025年Bank Mandiri绿色融资"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 25
+    },
+    {
+     "nilai": "12,9",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Pembiayaan energi terbarukan Bank Mandiri, 2025",
+      "en": "Bank Mandiri renewable energy financing, 2025",
+      "zh": "2025年Bank Mandiri可再生能源融资"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 23
+    },
+    {
+     "nilai": "12,4",
+     "satuan": "persen",
+     "label": {
+      "id": "Penurunan emisi yang dibiayai dibanding tahun sebelumnya, 2025",
+      "en": "Fall in financed emissions versus the previous year, 2025",
+      "zh": "2025年融资排放同比降幅"
+     },
+     "tahun": "2025",
+     "jenis": "data",
+     "hlm": 25
+    },
+    {
+     "nilai": "2.967",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Kebutuhan investasi Indonesia untuk transisi energi dan energi bersih, dikutip laporan (proyeksi)",
+      "en": "Indonesia investment need for energy transition and clean energy, as cited (projection)",
+      "zh": "报告引用的印尼能源转型与清洁能源投资需求（预测）"
+     },
+     "tahun": "2025",
+     "jenis": "proyeksi",
+     "hlm": 23
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pembiayaan energi terbarukan tumbuh 9,4 persen, jauh di bawah pertumbuhan transportasi bersih.",
+      "en": "Renewable energy financing grew 9.4 percent, far below the growth of clean transportation.",
+      "zh": "可再生能源融资增长9.4%，远低于清洁交通增速。"
+     },
+     "hlm": 23
+    },
+    {
+     "teks": {
+      "id": "Obligasi hijau tahap II Rp5 triliun terbit pada 2025 dengan kelebihan permintaan 2,55 kali.",
+      "en": "A second IDR 5 trillion green bond was issued in 2025, 2.55 times oversubscribed.",
+      "zh": "2025年发行第二期5万亿印尼盾绿色债券，超额认购2.55倍。"
+     },
+     "hlm": 25
+    },
+    {
+     "teks": {
+      "id": "Contoh yang dibiayai meliputi PLTS sekitar 5,4 MWp di kebun di Kalimantan Timur untuk mengganti diesel.",
+      "en": "Financed examples include about 5.4 MWp of solar at East Kalimantan plantations to replace diesel.",
+      "zh": "融资案例包括东加里曼丹种植园约5.4兆瓦峰光伏以替代柴油。"
+     },
+     "hlm": 204
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-mandiri-sr24",
+   "judul": "Leading with Impact: Becoming Indonesia's Sustainability Champion, Bank Mandiri Sustainability Report 2024",
+   "penerbit": "PT Bank Mandiri (Persero) Tbk",
+   "jenis_lembaga": "bank",
+   "tanggal": "2025",
+   "url_pdf": "https://bankmandiri.co.id/documents/20143/420931186/SR+Mandiri+2024+English_Lowres.pdf/d11f2502-103e-bbeb-e007-b330f7994185?t=1745463107485",
+   "url_hal": "https://www.bankmandiri.co.id/en/esg-sustainability-report",
+   "bahasa": "en",
+   "halaman": 334,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "kendaraan-listrik",
+    "efisiensi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan 2024 berisi tabel portofolio kegiatan usaha berkelanjutan per kategori tiga tahun, termasuk energi terbarukan, serta kerangka obligasi hijau dan keberlanjutan.",
+    "en": "The 2024 report gives a three year table of sustainable business lending by category, including renewable energy, and the green and sustainability bond frameworks.",
+    "zh": "2024年报告按类别列出三年可持续业务融资组合（含可再生能源），并介绍绿色与可持续债券框架。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "11.773",
+     "satuan": "miliar rupiah",
+     "label": {
+      "id": "Portofolio kredit energi terbarukan Bank Mandiri, 2024",
+      "en": "Bank Mandiri renewable energy loan portfolio, 2024",
+      "zh": "2024年Bank Mandiri可再生能源贷款组合"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 283
+    },
+    {
+     "nilai": "292.507",
+     "satuan": "miliar rupiah",
+     "label": {
+      "id": "Total kredit kegiatan usaha berkelanjutan Bank Mandiri, 2024",
+      "en": "Bank Mandiri total sustainable business loans, 2024",
+      "zh": "2024年Bank Mandiri可持续业务贷款总额"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 283
+    },
+    {
+     "nilai": "7.545",
+     "satuan": "miliar rupiah",
+     "label": {
+      "id": "Portofolio transportasi bersih Bank Mandiri, 2024",
+      "en": "Bank Mandiri clean transportation portfolio, 2024",
+      "zh": "2024年Bank Mandiri清洁交通组合"
+     },
+     "tahun": "2024",
+     "jenis": "data",
+     "hlm": 283
+    },
+    {
+     "nilai": "300",
+     "satuan": "juta dolar AS",
+     "label": {
+      "id": "Obligasi keberlanjutan perdana Bank Mandiri, 2021",
+      "en": "Bank Mandiri inaugural sustainability bond, 2021",
+      "zh": "Bank Mandiri 2021年首期可持续债券"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 158
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Portofolio energi terbarukan hampir dua kali lipat dalam dua tahun, dari Rp6,1 triliun pada 2022 menjadi Rp11,8 triliun pada 2024.",
+      "en": "The renewable portfolio nearly doubled in two years, from IDR 6.1 trillion in 2022 to IDR 11.8 trillion in 2024.",
+      "zh": "可再生能源组合两年内近乎翻倍，由2022年6.1万亿增至2024年11.8万亿印尼盾。"
+     },
+     "hlm": 283
+    },
+    {
+     "teks": {
+      "id": "Porsi kegiatan usaha berkelanjutan dalam total kredit turun dari 24,50 persen pada 2022 menjadi 22,32 persen pada 2024.",
+      "en": "The sustainable share of total loans slipped from 24.50 percent in 2022 to 22.32 percent in 2024.",
+      "zh": "可持续业务贷款占比由2022年24.50%降至2024年22.32%。"
+     },
+     "hlm": 283
+    },
+    {
+     "teks": {
+      "id": "Kerangka obligasi hijau mengacu POJK 60 Tahun 2017 dan penggunaan dananya diverifikasi SDGs Hub UI.",
+      "en": "The green bond framework follows OJK Regulation 60 of 2017 and allocations are verified by SDGs Hub UI.",
+      "zh": "绿色债券框架依据OJK 2017年第60号条例，资金分配由UI的SDGs Hub验证。"
+     },
+     "hlm": 158
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-iif-b",
+   "judul": "Creating Greater Contributions towards Sustainable Development: Laporan Keberlanjutan 2022 PT Indonesia Infrastructure Finance",
+   "penerbit": "PT Indonesia Infrastructure Finance (IIF)",
+   "jenis_lembaga": "bank",
+   "tanggal": "2023",
+   "url_pdf": "https://cms.iif.co.id/storage/files/a1BmzBKHuSuZprRTR2DD4FJbn4wZz5uwr08T3bzz.pdf",
+   "url_hal": "https://iif.co.id",
+   "bahasa": "id",
+   "halaman": 114,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "hidro",
+    "panas-bumi",
+    "bayu",
+    "bioenergi",
+    "surya",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan lembaga pembiayaan infrastruktur tentang proyek energi terbarukan yang dibiayai, kapasitasnya per provinsi dibandingkan target RUED, dan emisi yang dikurangi.",
+    "en": "Report of an infrastructure financier on its renewable energy projects, capacity by province against regional energy plan targets and emissions avoided.",
+    "zh": "基础设施融资机构报告：所融资可再生项目、各省装机与地区能源规划目标对比及减排量。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "14",
+     "satuan": "proyek",
+     "label": {
+      "id": "Jumlah proyek energi terbarukan yang dibiayai IIF, 2022",
+      "en": "Number of renewable energy projects financed by IIF, 2022",
+      "zh": "2022年IIF融资的可再生项目数"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "671",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas 19 proyek energi terbarukan yang masih aktif dibiayai IIF, akhir 2022",
+      "en": "Capacity of the 19 renewable energy projects still actively financed by IIF, end of 2022",
+      "zh": "2022年末IIF仍在融资的19个可再生能源项目装机容量"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 101
+    },
+    {
+     "nilai": "9,82",
+     "satuan": "persen",
+     "label": {
+      "id": "Kontribusi terhadap total kapasitas energi terbarukan terpasang di Indonesia, 2022",
+      "en": "Contribution to total installed renewable energy in Indonesia, 2022",
+      "zh": "2022年占印尼可再生总装机比重"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "1.589.633",
+     "satuan": "ton CO2e",
+     "label": {
+      "id": "Perkiraan pengurangan emisi 14 proyek energi terbarukan, 2022",
+      "en": "Estimated emissions reduced by 14 renewable projects, 2022",
+      "zh": "2022年14个可再生项目估计减排量"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 24
+    },
+    {
+     "nilai": "1,7",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Komitmen pembiayaan baru IIF (seluruh sektor), 2022",
+      "en": "IIF new financing commitments, all sectors, 2022",
+      "zh": "2022年IIF新增融资承诺（全部行业）"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 38
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Laporan membandingkan kapasitas yang dibiayai di tiap provinsi dengan target Rencana Umum Energi Daerah, dan di sebagian besar provinsi porsinya hanya beberapa persen.",
+      "en": "The report compares financed capacity with regional energy plan targets by province, where the share is mostly a few percent.",
+      "zh": "报告按省对比融资装机与地区能源总体规划目标，多数省份占比仅为个位数百分比。"
+     },
+     "hlm": 76
+    },
+    {
+     "teks": {
+      "id": "Sulawesi Selatan memiliki 70 MW PLTB yang dibiayai, sementara panas bumi terbesar berada di Jawa Barat.",
+      "en": "South Sulawesi has 70 MW of financed wind, while the largest geothermal is in West Java.",
+      "zh": "南苏拉威西有70兆瓦融资风电，最大的地热项目位于西爪哇。"
+     },
+     "hlm": 76
+    },
+    {
+     "teks": {
+      "id": "Energi terbarukan termasuk tiga sektor dengan porsi pembiayaan terbesar IIF pada 2022.",
+      "en": "Renewables were among the three largest sectors in IIF financing in 2022.",
+      "zh": "可再生能源是2022年IIF融资占比最大的三个行业之一。"
+     },
+     "hlm": 38
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-aprobi-b30",
+   "judul": "Biodiesel, Jejak Panjang Sebuah Perjuangan",
+   "penerbit": "Badan Penelitian dan Pengembangan ESDM, Kementerian ESDM",
+   "jenis_lembaga": "pemerintah",
+   "tanggal": "2021",
+   "url_pdf": "https://www.aprobi.or.id/Biodiesel_Jejak_Panjang_Sebuah_Perjuangan.pdf",
+   "url_hal": "https://www.aprobi.or.id",
+   "bahasa": "id",
+   "halaman": 107,
+   "wilayah": "indonesia",
+   "topik": [
+    "bioenergi",
+    "kebijakan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Buku tentang sejarah riset, industri, dan mandatori biodiesel Indonesia sampai B30, berikut data produksi, konsumsi, penghematan devisa, dan penurunan emisi.",
+    "en": "A book on the history of Indonesian biodiesel research, industry and blending mandate up to B30, with production, consumption, import savings and emission data.",
+    "zh": "该书记述印尼生物柴油研发、产业与掺混强制政策至B30的历程，并提供产量、消费、外汇节约和减排数据。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "8.634.867",
+     "satuan": "kiloliter",
+     "label": {
+      "id": "Produksi biodiesel nasional Indonesia, 2020",
+      "en": "Indonesia biodiesel production, 2020",
+      "zh": "2020年印尼生物柴油产量"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 47
+    },
+    {
+     "nilai": "190.000",
+     "satuan": "kiloliter",
+     "label": {
+      "id": "Produksi biodiesel nasional Indonesia, 2009",
+      "en": "Indonesia biodiesel production, 2009",
+      "zh": "2009年印尼生物柴油产量"
+     },
+     "tahun": "2009",
+     "jenis": "data",
+     "hlm": 47
+    },
+    {
+     "nilai": "9,59",
+     "satuan": "juta kiloliter",
+     "label": {
+      "id": "Konsumsi domestik biodiesel dengan mandatori B30, 2020",
+      "en": "Domestic biodiesel consumption under B30, 2020",
+      "zh": "2020年B30政策下国内生物柴油消费"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 96
+    },
+    {
+     "nilai": "63,4",
+     "satuan": "triliun rupiah",
+     "label": {
+      "id": "Penghematan devisa dari berkurangnya impor solar, 2020",
+      "en": "Foreign exchange saved from lower diesel imports, 2020",
+      "zh": "2020年减少柴油进口节约的外汇"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 97
+    },
+    {
+     "nilai": "14,34",
+     "satuan": "juta ton CO2e",
+     "label": {
+      "id": "Pengurangan emisi gas rumah kaca dari biodiesel, 2020",
+      "en": "Greenhouse gas reduction from biodiesel, 2020",
+      "zh": "2020年生物柴油带来的温室气体减排"
+     },
+     "tahun": "2020",
+     "jenis": "data",
+     "hlm": 97
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Konsumsi biodiesel naik dari 6,39 juta kiloliter dengan B20 pada 2019 menjadi 9,59 juta dengan B30 pada 2020.",
+      "en": "Biodiesel use rose from 6.39 million kilolitres under B20 in 2019 to 9.59 million under B30 in 2020.",
+      "zh": "生物柴油消费由2019年B20下的639万千升增至2020年B30下的959万千升。"
+     },
+     "hlm": 96
+    },
+    {
+     "teks": {
+      "id": "Menurut buku ini, rata-rata impor solar bulanan 2019 turun 45 persen dan pada 2020 impor praktis berhenti.",
+      "en": "According to the book, average monthly diesel imports fell 45 percent in 2019 and practically stopped in 2020.",
+      "zh": "据该书，2019年月均柴油进口下降45%，2020年基本停止进口。"
+     },
+     "hlm": 97
+    },
+    {
+     "teks": {
+      "id": "Titik balik terjadi pada 2005 ketika harga BBM melonjak dan pemerintah mencari bahan bakar pengganti demi menghemat devisa.",
+      "en": "The turning point came in 2005, when fuel prices surged and the government sought substitutes to save foreign exchange.",
+      "zh": "转折点在2005年，燃油价格飙升，政府为节约外汇寻找替代燃料。"
+     },
+     "hlm": 31
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-lpem-wp076",
+   "judul": "Policy Modelling in Indonesia: Gaps, Potential, and the Way Forward",
+   "penerbit": "LPEM FEB Universitas Indonesia",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2023-11",
+   "url_pdf": "https://lpem.org/repec/lpe/papers/WP202376.pdf",
+   "url_hal": "https://lpem.org/repec/lpe/papers/WP202376.pdf",
+   "bahasa": "en",
+   "halaman": 11,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "transisi-berkeadilan",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Kertas kerja yang memetakan model yang dipakai dokumen perencanaan iklim dan energi Indonesia, menunjukkan kesenjangan antarkeluarga model, dan menyarankan asumsi yang lebih terbuka.",
+    "en": "A working paper mapping the models behind Indonesian climate and energy planning documents, showing gaps between model families and urging more open assumptions.",
+    "zh": "该工作论文梳理印尼气候与能源规划文件所用模型，指出模型体系间的缺口，并建议公开假设。"
+   },
+   "relevansi": 3,
+   "angka": [
+    {
+     "nilai": "31,89",
+     "satuan": "persen",
+     "label": {
+      "id": "Target penurunan emisi tanpa syarat Indonesia dalam Enhanced NDC, 2030",
+      "en": "Indonesia unconditional emission cut target in the Enhanced NDC, 2030",
+      "zh": "印尼强化NDC中2030年无条件减排目标"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "43,20",
+     "satuan": "persen",
+     "label": {
+      "id": "Target penurunan emisi bersyarat dalam Enhanced NDC, 2030",
+      "en": "Conditional emission cut target in the Enhanced NDC, 2030",
+      "zh": "强化NDC中2030年有条件减排目标"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 4
+    },
+    {
+     "nilai": "75",
+     "satuan": "persen",
+     "label": {
+      "id": "Penurunan emisi maksimum terhadap baseline pada skenario LCDI Plus sampai 2045 (proyeksi)",
+      "en": "Maximum emission cut against baseline in the LCDI Plus scenario to 2045 (projection)",
+      "zh": "LCDI Plus情景至2045年相对基线最大减排（预测）"
+     },
+     "tahun": "2045",
+     "jenis": "proyeksi",
+     "hlm": 6
+    },
+    {
+     "nilai": "1,6",
+     "satuan": "persen",
+     "label": {
+      "id": "Rata-rata selisih pertumbuhan ekonomi di bawah proyeksi RUEN, 2015 sampai 2018",
+      "en": "Average shortfall of economic growth against the RUEN projection, 2015 to 2018",
+      "zh": "2015至2018年经济增速低于RUEN预测的平均幅度"
+     },
+     "tahun": "2018",
+     "jenis": "data",
+     "hlm": 6
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Proyeksi ekonomi yang terlalu tinggi dalam RUEN membuat kebutuhan listrik berlebih dan mendorong investasi PLTU yang kebanyakan, terutama di Jawa-Bali.",
+      "en": "Overstated economic projections in RUEN inflated electricity demand and drove excess coal plant investment, mainly in Java-Bali.",
+      "zh": "RUEN经济预测过高导致电力需求高估，引发煤电过度投资，尤以爪哇和巴厘地区为甚。"
+     },
+     "hlm": 6
+    },
+    {
+     "teks": {
+      "id": "Model kebijakan di Indonesia mengelompok sekaligus terpencar, sehingga hasil antarkeluarga model sulit dibandingkan.",
+      "en": "Indonesian policy models are clustered yet scattered, so results across model families are hard to compare.",
+      "zh": "印尼政策模型既集中又分散，不同体系结果难以比较。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Penulis mengusulkan pustaka skenario bersama agar lintasan antarmodel bisa diterjemahkan dan diperiksa.",
+      "en": "The authors propose a shared scenario library so pathways across models can be translated and checked.",
+      "zh": "作者建议建立共享情景库，使不同模型路径可转换和核查。"
+     },
+     "hlm": 7
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-itb-geo23",
+   "judul": "Geothermal Business Outlook in Indonesia",
+   "penerbit": "Stanford Geothermal Workshop (penulis SBM ITB, GeothermEx, Kementerian ESDM)",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2023-02",
+   "url_pdf": "https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2023/Habibi.pdf",
+   "url_hal": "https://pangea.stanford.edu/ERE/db/GeoConf/papers/SGW/2023/Habibi.pdf",
+   "bahasa": "en",
+   "halaman": 12,
+   "wilayah": "indonesia",
+   "topik": [
+    "panas-bumi",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Makalah lokakarya tentang regulasi, tarif, perusahaan, kapasitas terpasang, dan hambatan pengembangan panas bumi di Indonesia.",
+    "en": "A workshop paper on regulation, tariffs, companies, installed capacity and barriers for geothermal development in Indonesia.",
+    "zh": "该研讨会论文介绍印尼地热开发的法规、电价、企业、装机与障碍。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "23,36",
+     "satuan": "GW",
+     "label": {
+      "id": "Sumber daya panas bumi Indonesia di 356 lokasi, Badan Geologi 2021",
+      "en": "Indonesia geothermal resource across 356 locations, Geological Agency 2021",
+      "zh": "印尼356处地热资源量（地质局2021年）"
+     },
+     "tahun": "2021",
+     "jenis": "data",
+     "hlm": 1
+    },
+    {
+     "nilai": "2.342,63",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang PLTP Indonesia per akhir 2022",
+      "en": "Indonesia installed geothermal capacity at end 2022",
+      "zh": "2022年末印尼地热装机"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "9,81",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi potensi panas bumi yang sudah dimanfaatkan",
+      "en": "Share of geothermal potential in use",
+      "zh": "已开发地热潜力占比"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 2
+    },
+    {
+     "nilai": "9.300",
+     "satuan": "MW",
+     "label": {
+      "id": "Target kapasitas PLTP dalam peta jalan, 2035 (proyeksi)",
+      "en": "Geothermal capacity target in the roadmap, 2035 (projection)",
+      "zh": "路线图2035年地热装机目标（预测）"
+     },
+     "tahun": "2035",
+     "jenis": "proyeksi",
+     "hlm": 2
+    },
+    {
+     "nilai": "40",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi biaya eksplorasi terhadap total biaya proyek, sampai",
+      "en": "Exploration cost as a share of total project cost, up to",
+      "zh": "勘探成本占项目总成本比例，最高"
+     },
+     "tahun": "2022",
+     "jenis": "data",
+     "hlm": 8
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Hambatan utama adalah modal awal tinggi, dukungan regulasi yang belum cukup, serta insentif dan harga yang belum mencerminkan risiko.",
+      "en": "Main barriers are high upfront capital, weak regulatory support, and incentives and pricing that do not reflect risk.",
+      "zh": "主要障碍是前期资本高、法规支持不足、激励与定价未反映风险。"
+     },
+     "hlm": 2
+    },
+    {
+     "teks": {
+      "id": "Pemerintah mulai menanggung eksplorasi di 13 wilayah panas bumi untuk menurunkan risiko pengembang.",
+      "en": "The government has started exploration in 13 geothermal areas to lower developer risk.",
+      "zh": "政府开始在13个地热区开展勘探以降低开发风险。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Perpres 112 Tahun 2022 memberi tarif baru menurut kapasitas dan lokasi, dengan pengali lokasi lebih tinggi untuk Indonesia timur.",
+      "en": "Presidential Regulation 112 of 2022 set tariffs by capacity and location, with higher multipliers for eastern Indonesia.",
+      "zh": "2022年第112号总统令按装机和区位定价，东部地区区位系数更高。"
+     },
+     "hlm": 9
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-plnnp-x9",
+   "judul": "Leading the Energy Transition towards Sustainable Future: Laporan Keberlanjutan 2023 PT PLN Nusantara Power",
+   "penerbit": "PT PLN Nusantara Power",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2024",
+   "url_pdf": "https://plnnusantarapower.co.id/storage/investor_sustainability_report/files/dDTEuZPX5yztZznN5sBvCCLm7kbjrEARffARROkB.pdf",
+   "url_hal": "https://plnnusantarapower.co.id/investor/sustainability-report",
+   "bahasa": "id",
+   "halaman": 343,
+   "wilayah": "indonesia",
+   "topik": [
+    "surya",
+    "hidro",
+    "bioenergi",
+    "hidrogen",
+    "karbon",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Laporan dwibahasa anak usaha pembangkitan PLN tentang bauran energi 2020 sampai 2023, PLTS Terapung Cirata, co-firing biomassa, hidrogen hijau pertama, dan emisi gas rumah kaca.",
+    "en": "A bilingual report from PLN generation subsidiary on its 2020 to 2023 energy mix, the Cirata floating solar plant, biomass co-firing, first green hydrogen plant and emissions.",
+    "zh": "PLN发电子公司双语报告，涵盖2020至2023年能源结构、Cirata漂浮光伏、生物质掺烧、首个绿氢装置及排放。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "5.666,25",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik energi terbarukan PLN Nusantara Power, 2023",
+      "en": "PLN Nusantara Power renewable generation, 2023",
+      "zh": "2023年PLN Nusantara Power可再生发电量"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 76
+    },
+    {
+     "nilai": "511,18",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik biomassa PLN Nusantara Power, 2023",
+      "en": "PLN Nusantara Power biomass generation, 2023",
+      "zh": "2023年生物质发电量"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 76
+    },
+    {
+     "nilai": "192",
+     "satuan": "MWp",
+     "label": {
+      "id": "Kapasitas PLTS Terapung Cirata, diresmikan 2023",
+      "en": "Cirata floating solar capacity, inaugurated 2023",
+      "zh": "Cirata漂浮光伏装机（2023年投运）"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 73
+    },
+    {
+     "nilai": "51",
+     "satuan": "ton hidrogen per tahun",
+     "label": {
+      "id": "Kapasitas produksi Green Hydrogen Plant Muara Karang",
+      "en": "Muara Karang green hydrogen plant annual output capacity",
+      "zh": "Muara Karang绿氢装置年产能"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 73
+    },
+    {
+     "nilai": "49.556.898",
+     "satuan": "ton CO2e",
+     "label": {
+      "id": "Emisi gas rumah kaca lingkup 1 PLN Nusantara Power, 2023",
+      "en": "PLN Nusantara Power scope 1 emissions, 2023",
+      "zh": "2023年范围一温室气体排放"
+     },
+     "tahun": "2023",
+     "jenis": "data",
+     "hlm": 80
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Bauran perusahaan tetap didominasi fosil: batu bara, gas, dan minyak jauh melampaui hidro dan biomassa pada 2023.",
+      "en": "The company mix remains fossil dominated, with coal, gas and oil far exceeding hydro and biomass in 2023.",
+      "zh": "公司结构仍以化石能源为主，2023年煤、气、油远超水电和生物质。"
+     },
+     "hlm": 76
+    },
+    {
+     "teks": {
+      "id": "Co-firing biomassa sudah diterapkan di 25 PLTU dalam grup pada 2023.",
+      "en": "Biomass co-firing was in place at 25 coal plants in the group in 2023.",
+      "zh": "2023年集团内25座燃煤电厂实施生物质掺烧。"
+     },
+     "hlm": 76
+    },
+    {
+     "teks": {
+      "id": "Intensitas emisi lingkup 1 turun 6,02 persen dibanding 2022 menjadi 0,78 ton CO2 ekuivalen per MWh.",
+      "en": "Scope 1 emission intensity fell 6.02 percent from 2022 to 0.78 tonnes CO2 equivalent per MWh.",
+      "zh": "范围一排放强度较2022年下降6.02%，至每兆瓦时0.78吨二氧化碳当量。"
+     },
+     "hlm": 80
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-lpem-dtu25",
+   "judul": "Accelerating Energy Transition in Indonesia: Unlocking Renewable Energy Investments",
+   "penerbit": "LPEM FEB Universitas Indonesia",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2025-10",
+   "url_pdf": "https://lpem.org/wp-content/uploads/2025/10/Policy-Brief-DTU-opt.pdf",
+   "url_hal": "https://lpem.org/accelerating-energy-transition-in-indonesia-unlocking-renewable-energy-investments/",
+   "bahasa": "en",
+   "halaman": 11,
+   "wilayah": "indonesia",
+   "topik": [
+    "kebijakan",
+    "pembiayaan",
+    "surya",
+    "bayu",
+    "karbon",
+    "transisi-berkeadilan"
+   ],
+   "ringkas": {
+    "id": "Ringkasan kebijakan tentang cara mempercepat investasi energi terbarukan di sektor listrik: hasil pemodelan harga batu bara, lelang, dan pajak karbon, hambatan pengadaan oleh PLN, serta peran JETP.",
+    "en": "A policy brief on speeding up renewable investment in the power sector, covering modelling of coal pricing, auctions and carbon tax, procurement barriers at PLN, and the role of JETP.",
+    "zh": "一份关于加快电力行业可再生能源投资的政策简报，涵盖煤价、拍卖和碳税的模型结果、PLN采购障碍以及JETP的作用。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "37,6",
+     "satuan": "persen",
+     "label": {
+      "id": "Penurunan asumsi biaya modal PLTS bila lelang yang kredibel diterapkan, skenario pemodelan Indonesia (proyeksi)",
+      "en": "Assumed reduction in solar PV capital cost under credible auctions in the Indonesia model (projection)",
+      "zh": "印尼模型中实行可信拍卖后光伏资本支出的假定降幅（预测）"
+     },
+     "tahun": 2025,
+     "jenis": "proyeksi",
+     "hlm": 2
+    },
+    {
+     "nilai": "34",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan dalam produksi listrik Indonesia pada 2060 bila batas harga batu bara dicabut dan lelang diterapkan, sampai (proyeksi)",
+      "en": "Renewable share of Indonesia electricity output in 2060 with the coal price cap removed and auctions, up to (projection)",
+      "zh": "取消煤价上限并实行拍卖后，2060年印尼发电量中可再生能源占比上限（预测）"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "40",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi energi terbarukan pada 2050 bila ditambah pajak karbon rendah 9 dolar AS per ton (proyeksi)",
+      "en": "Renewable share in 2050 when a low USD 9 per tonne carbon tax is added (projection)",
+      "zh": "加征每吨9美元的低碳税后2050年可再生能源占比（预测）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "93",
+     "satuan": "persen",
+     "label": {
+      "id": "Porsi listrik terbarukan pada 2060 bila pajak karbon naik sampai 90 dolar AS per ton (proyeksi)",
+      "en": "Renewable share of generation in 2060 with a carbon tax rising to USD 90 per tonne (projection)",
+      "zh": "碳税升至每吨90美元时2060年可再生能源发电占比（预测）"
+     },
+     "tahun": 2060,
+     "jenis": "proyeksi",
+     "hlm": 4
+    },
+    {
+     "nilai": "22",
+     "satuan": "responden",
+     "label": {
+      "id": "Jumlah responden yang ditanya soal hambatan investasi dan pengadaan energi terbarukan di Indonesia",
+      "en": "Number of respondents asked about barriers to renewable investment and procurement in Indonesia",
+      "zh": "受访讨论印尼可再生能源投资与采购障碍的受访者人数"
+     },
+     "tahun": 2025,
+     "jenis": "survei",
+     "hlm": 5
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Menurunkan biaya lewat lelang saja tidak cukup, karena listrik surya dan angin tetap lebih mahal daripada batu bara yang harganya diatur.",
+      "en": "Auctions alone are not enough, since solar and wind remain costlier than price-controlled coal power.",
+      "zh": "仅靠拍卖并不够，因为在煤价受管制的情况下，风光电力仍比煤电贵。"
+     },
+     "hlm": 3
+    },
+    {
+     "teks": {
+      "id": "Untuk mencapai nol emisi bersih 2060 dibutuhkan harga karbon yang jauh lebih tinggi daripada tarif pajak karbon awal.",
+      "en": "Reaching net zero by 2060 needs a carbon price far above the initial tax rate.",
+      "zh": "要在2060年实现净零排放，碳价需远高于最初的碳税水平。"
+     },
+     "hlm": 4
+    },
+    {
+     "teks": {
+      "id": "Tidak adanya program pengadaan energi terbarukan yang kredibel dinilai sebagai penghambat utama investasi swasta.",
+      "en": "The lack of a credible renewable procurement programme is seen as the main block to private investment.",
+      "zh": "缺乏可信的可再生能源采购计划被视为私人投资的主要障碍。"
+     },
+     "hlm": 1
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-lpem-pltp24",
+   "judul": "Buku Putih: Analisis Bisnis dan Kebijakan untuk Mendorong Investasi Pembangkit Listrik Tenaga Panas Bumi (PLTP) di Indonesia",
+   "penerbit": "LPEM FEB Universitas Indonesia (didukung Asosiasi Panas Bumi Indonesia)",
+   "jenis_lembaga": "kampus",
+   "tanggal": "2023-11",
+   "url_pdf": "https://lpem.org/wp-content/uploads/2024/02/Buku_Putih_Analisis_Bisnis_dan_Kebijakan.pdf",
+   "url_hal": "https://lpem.org/analisis-bisnis-dan-kebijakan-untuk-mendorong-investasi-pembangkit-listrik-tenaga-panas-bumi-pltp-di-indonesia/",
+   "bahasa": "id",
+   "halaman": 43,
+   "wilayah": "indonesia",
+   "topik": [
+    "panas-bumi",
+    "kebijakan",
+    "pembiayaan"
+   ],
+   "ringkas": {
+    "id": "Kajian mengapa investasi panas bumi kurang menarik, perbandingan dengan negara lain, perhitungan ulang harga keekonomian listrik PLTP dibanding Perpres 112 Tahun 2022, dan rekomendasi perizinan serta kontrak.",
+    "en": "A study of why geothermal investment is unattractive, with country comparisons, a recalculation of economic tariffs against Presidential Regulation 112/2022, and advice on permits and contracts.",
+    "zh": "研究地热投资为何缺乏吸引力，包括国际比较、对照2022年第112号总统条例重新测算经济电价，以及许可和合同建议。"
+   },
+   "relevansi": 5,
+   "angka": [
+    {
+     "nilai": "22,77",
+     "satuan": "sen dolar AS per kWh",
+     "label": {
+      "id": "Harga keekonomian tahun pertama listrik PLTP 10 MW dengan IRR 14 persen",
+      "en": "Economic first-year tariff for a 10 MW geothermal plant at 14 percent IRR",
+      "zh": "内部收益率14%时10兆瓦地热电站首年经济电价"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 31
+    },
+    {
+     "nilai": "11,80",
+     "satuan": "sen dolar AS per kWh",
+     "label": {
+      "id": "Harga keekonomian tahun pertama listrik PLTP 220 MW dengan IRR 14 persen",
+      "en": "Economic first-year tariff for a 220 MW geothermal plant at 14 percent IRR",
+      "zh": "内部收益率14%时220兆瓦地热电站首年经济电价"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 31
+    },
+    {
+     "nilai": "8,42",
+     "satuan": "sen dolar AS per kWh",
+     "label": {
+      "id": "Batas bawah rentang harga tertinggi Perpres 112/2022 untuk sepuluh tahun pertama, faktor lokasi Sumatera",
+      "en": "Lower end of the Presidential Regulation 112/2022 ceiling tariff for the first ten years, Sumatra location factor",
+      "zh": "2022年第112号总统条例前十年上限电价区间下限（苏门答腊区位系数）"
+     },
+     "tahun": 2022,
+     "jenis": "data",
+     "hlm": 31
+    },
+    {
+     "nilai": "50",
+     "satuan": "persen",
+     "label": {
+      "id": "Perkiraan tingkat keberhasilan pengeboran sumur eksplorasi panas bumi di Indonesia",
+      "en": "Approximate success rate of geothermal exploration drilling in Indonesia",
+      "zh": "印尼地热勘探钻井的大致成功率"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 6
+    },
+    {
+     "nilai": "2,38",
+     "satuan": "GW",
+     "label": {
+      "id": "Kapasitas terpasang PLTP Indonesia, 2023",
+      "en": "Installed geothermal capacity in Indonesia, 2023",
+      "zh": "2023年印尼地热装机容量"
+     },
+     "tahun": 2023,
+     "jenis": "data",
+     "hlm": 13
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Harga tertinggi dalam Perpres dinilai terlalu rendah, bahkan bila target imbal hasil diturunkan ke 12 persen.",
+      "en": "The regulated ceiling tariff is judged too low even if the target return is cut to 12 percent.",
+      "zh": "即使将目标回报率降至12%，条例上限电价仍被认为过低。"
+     },
+     "hlm": 31
+    },
+    {
+     "teks": {
+      "id": "Masa izin yang terbatas, ditambah eksplorasi dan pengadaan yang panjang, membuat masa operasi proyek kurang dari 30 tahun.",
+      "en": "A capped permit term plus long exploration and procurement leave less than 30 years of operation.",
+      "zh": "许可期限有限，加上漫长的勘探和采购，使项目运营期不足30年。"
+     },
+     "hlm": 7
+    },
+    {
+     "teks": {
+      "id": "Penulis menyarankan perjanjian jual beli listrik disepakati sebelum eksplorasi dimulai.",
+      "en": "The authors advise agreeing the power purchase contract before exploration starts.",
+      "zh": "作者建议在勘探开始前就商定购电协议。"
+     },
+     "hlm": 8
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-bca-sr25",
+   "judul": "Unity for a Sustainable Future: PT Bank Central Asia Tbk Sustainability Report 2025",
+   "penerbit": "PT Bank Central Asia Tbk",
+   "jenis_lembaga": "bank",
+   "tanggal": "2026-02",
+   "url_pdf": "https://pustaka.bca.co.id/ESG/2026/File/20260212-SR25-BCA-EN.pdf",
+   "url_hal": "https://pustaka.bca.co.id/ESG/2026/File/20260212-SR25-BCA-EN.pdf",
+   "bahasa": "en",
+   "halaman": 136,
+   "wilayah": "indonesia",
+   "topik": [
+    "pembiayaan",
+    "kendaraan-listrik",
+    "efisiensi",
+    "surya",
+    "karbon"
+   ],
+   "ringkas": {
+    "id": "Laporan keberlanjutan BCA 2025 dengan tabel portofolio pembiayaan hijau tiga tahun per sektor, termasuk energi terbarukan dan efisiensi energi, serta pemakaian PLTS di gedung bank.",
+    "en": "BCA sustainability report for 2025 with a three year green financing table by sector, including renewable energy and energy efficiency, and solar use in bank buildings.",
+    "zh": "BCA 2025年可持续发展报告，列出三年按行业划分的绿色融资组合，包括可再生能源和能效，以及银行建筑的光伏使用情况。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "6.199",
+     "satuan": "miliar rupiah",
+     "label": {
+      "id": "Portofolio pembiayaan energi terbarukan BCA, 2025",
+      "en": "BCA renewable energy financing portfolio, 2025",
+      "zh": "2025年BCA可再生能源融资组合"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 57
+    },
+    {
+     "nilai": "113.075",
+     "satuan": "miliar rupiah",
+     "label": {
+      "id": "Total portofolio pembiayaan hijau BCA, 2025",
+      "en": "BCA total green financing portfolio, 2025",
+      "zh": "2025年BCA绿色融资组合总额"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 57
+    },
+    {
+     "nilai": "539",
+     "satuan": "miliar rupiah",
+     "label": {
+      "id": "Portofolio pembiayaan efisiensi energi BCA, 2025",
+      "en": "BCA energy efficiency financing portfolio, 2025",
+      "zh": "2025年BCA能效融资组合"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 57
+    },
+    {
+     "nilai": "10.198",
+     "satuan": "miliar rupiah",
+     "label": {
+      "id": "Portofolio pembiayaan transportasi ramah lingkungan BCA, 2025",
+      "en": "BCA eco-friendly transport financing portfolio, 2025",
+      "zh": "2025年BCA环保交通融资组合"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 57
+    },
+    {
+     "nilai": "1.413",
+     "satuan": "kWp",
+     "label": {
+      "id": "Kapasitas puncak seluruh panel surya di BCA, 2025",
+      "en": "Total peak capacity of solar panels at BCA, 2025",
+      "zh": "2025年BCA光伏板总峰值容量"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 95
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Pembiayaan energi terbarukan lebih dari dua kali lipat dibanding 2024, meski masih jauh di bawah porsi pengelolaan lahan dan sumber daya alam.",
+      "en": "Renewable financing more than doubled from 2024 but remains far behind land and natural resource management.",
+      "zh": "可再生能源融资较2024年增加一倍多，但仍远低于土地和自然资源管理类。"
+     },
+     "hlm": 57
+    },
+    {
+     "teks": {
+      "id": "Sektor dengan saldo hijau terbesar adalah pengelolaan sumber daya alam dan lahan berkelanjutan, sekitar Rp77,5 triliun.",
+      "en": "The largest green exposure is sustainable natural resource and land management, about Rp77.5 trillion.",
+      "zh": "最大的绿色敞口是可持续自然资源与土地管理，约77.5万亿印尼盾。"
+     },
+     "hlm": 57
+    },
+    {
+     "teks": {
+      "id": "Pemakaian PLTS di gedung sendiri masih kecil dibandingkan skala bank, yakni 1.308 MWh energi terbarukan pada Januari sampai September 2025.",
+      "en": "Own solar use is small for a bank of this size: 1,308 MWh of renewable energy from January to September 2025.",
+      "zh": "相对该行规模，自用光伏较少：2025年1月至9月可再生能源用量为1308兆瓦时。"
+     },
+     "hlm": 95
+    }
+   ]
+  },
+  {
+   "id": "kampus-perusahaan-id-pertamina-sr24",
+   "judul": "Transforming Today, Sustaining Tomorrow: Laporan Keberlanjutan 2024 PT Pertamina (Persero)",
+   "penerbit": "PT Pertamina (Persero)",
+   "jenis_lembaga": "perusahaan",
+   "tanggal": "2025-06",
+   "url_pdf": "https://www.pertamina.com/file/files/2025/06/sustainability-report-pt-pertamina-persero-2024-2.pdf",
+   "url_hal": "https://www.pertamina.com/file/files/2025/06/sustainability-report-pt-pertamina-persero-2024-2.pdf",
+   "bahasa": "id",
+   "halaman": 282,
+   "wilayah": "indonesia",
+   "topik": [
+    "panas-bumi",
+    "bioenergi",
+    "surya",
+    "hidrogen",
+    "kendaraan-listrik",
+    "karbon",
+    "penyimpanan"
+   ],
+   "ringkas": {
+    "id": "Laporan keberlanjutan dwibahasa grup Pertamina untuk 2024: kapasitas dan produksi energi baru terbarukan, reduksi emisi, serta peta jalan bisnis hijau tiap subholding sampai jangka panjang.",
+    "en": "The bilingual 2024 sustainability report of the Pertamina group, covering renewable capacity and output, emission reductions, and each subholding long term green business roadmap.",
+    "zh": "Pertamina集团2024年双语可持续发展报告，涵盖可再生能源装机与产量、减排以及各子控股公司的长期绿色业务路线图。"
+   },
+   "relevansi": 4,
+   "angka": [
+    {
+     "nilai": "1.878",
+     "satuan": "MW",
+     "label": {
+      "id": "Kapasitas terpasang panas bumi di 15 wilayah kerja yang dikelola PGE, 2024",
+      "en": "Installed geothermal capacity across the 15 working areas managed by PGE, 2024",
+      "zh": "2024年PGE管理的15个地热工作区装机容量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 68
+    },
+    {
+     "nilai": "4.600",
+     "satuan": "GWh",
+     "label": {
+      "id": "Produksi listrik panas bumi grup Pertamina, 2024",
+      "en": "Pertamina group geothermal output, 2024",
+      "zh": "2024年Pertamina集团地热发电量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "1.711.306",
+     "satuan": "ton CO2e",
+     "label": {
+      "id": "Reduksi emisi gas rumah kaca grup Pertamina dari program operasi, 2024",
+      "en": "Pertamina group greenhouse gas reductions from operational programmes, 2024",
+      "zh": "2024年Pertamina集团运营项目温室气体减排量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 9
+    },
+    {
+     "nilai": "58,67",
+     "satuan": "MW",
+     "label": {
+      "id": "Realisasi tonggak pengembangan energi baru terbarukan Pertamina, 2024",
+      "en": "Pertamina new and renewable energy development milestone realised, 2024",
+      "zh": "2024年Pertamina新能源与可再生能源开发里程碑完成量"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 80
+    },
+    {
+     "nilai": "6,1",
+     "satuan": "GW",
+     "label": {
+      "id": "Target jangka panjang kapasitas pembangkit Pertamina NRE (proyeksi)",
+      "en": "Pertamina NRE long term generation capacity target (projection)",
+      "zh": "Pertamina NRE长期发电装机目标（预测）"
+     },
+     "tahun": 2024,
+     "jenis": "proyeksi",
+     "hlm": 74
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Peta jalan jangka panjang Pertamina NRE mencakup produksi listrik 13 TWh, hidrogen hijau, bioetanol, baterai, dan penangkapan karbon.",
+      "en": "Pertamina NRE long term roadmap covers 13 TWh of power, green hydrogen, bioethanol, batteries and carbon capture.",
+      "zh": "Pertamina NRE长期路线图包括13太瓦时发电、绿氢、生物乙醇、电池和碳捕集。"
+     },
+     "hlm": 74
+    },
+    {
+     "teks": {
+      "id": "Perusahaan menargetkan porsi portofolio energi baru terbarukan 17 persen pada 2030.",
+      "en": "The company targets a 17 percent new and renewable share of its portfolio by 2030.",
+      "zh": "公司目标是到2030年新能源与可再生能源业务占组合的17%。"
+     },
+     "hlm": 80
+    },
+    {
+     "teks": {
+      "id": "Pasokan kredit karbon grup pada 2024 berasal dari PLTP Lahendong dan pembangkit gas Jawa-1.",
+      "en": "The group 2024 carbon credit supply came from the Lahendong geothermal units and the Java-1 gas plant.",
+      "zh": "集团2024年碳信用来自Lahendong地热机组和Java-1燃气电厂。"
+     },
+     "hlm": 68
+    }
+   ]
+  }
+ ]
+}

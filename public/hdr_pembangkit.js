@@ -8,7 +8,7 @@ const SERI = { beroperasi: "hdr-s-op", konstruksi: "hdr-s-kon", izin: "hdr-s-izi
 function saring() { return proyekHidro().filter((p) => (!st || p.status === st) && (!kl || p.kelas === kl)); }
 function tabProyek() {
   const el = document.getElementById("hdr-b-tab"); if (!el) return;
-  tabel(el, { satuan: "hdr.u.proyek", per: 10, urutAwal: 3, menurun: true, kolom: [
+  tabel(el, { satuan: "hdr.u.proyek_k", per: 10, urutAwal: 3, menurun: true, kolom: [
     { label: t("hdr.c.pembangkit"), v: (p) => p.nama, f: (p) => `<span class="rg3-idk"><b>${p.url ? `<a class="rg3-tautan" href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.nama)}</a>` : esc(p.nama)}</b><small>${esc(p.prov || "")}</small></span>` },
     { label: t("hdr.c.kelas"), v: (p) => p.kelas, f: (p) => pil("hdr.kelas.", p.kelas) },
     { label: t("hdr.c.status"), v: (p) => p.status, f: (p) => pil("hdr.st.", p.status) },

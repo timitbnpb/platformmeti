@@ -28,6 +28,9 @@ const strip = () => `<span class="jm-strip" title="${esc(t("jm.belum"))}">-</spa
 const opsi = (f) => [...new Set(D.baris.map(f).filter(Boolean))];
 const $ = (id) => host.querySelector("#" + id);
 const lencana = (r) => { const f = LOGO.find(([x]) => x.test(r.instansi || "")), u = f ? f[1] : logoOrgSatu(null, r.instansi); return `<span class="td-lg">${u ? `<img src="${esc(u)}" alt="" loading="lazy" decoding="async" data-ini="1">` : ikon("gedung", 14)}</span>`; };
+/* lelang lebih dari setahun tanpa pemenang: hasilnya belum ditemukan, rinciannya di /lelang */
+const tanpaHasilHtml = (r) => (r.tahap === "lelang" && !r.pemenang && r.tanggal && Date.now() - Date.parse(r.tanggal) > 365 * 864e5
+  ? `<small class="jm-bantu">${esc(t("td.hasil_belum", { tgl: tanggal(r.tanggal_sumber) }))} <a href="/lelang">${esc(t("td.lihat_lelang"))}</a></small>` : "");
 const pilTahap = (k) => `<span class="jm-pil td-pil ${KELAS_TAHAP[k] || ""}">${ikon(IK_TAHAP[k] || "info", 14)}<span>${esc(label("td.tahap.", k))}</span></span>`;
 const provSel = (p) => { const k = kodeProv(p); return p ? `<span class="td-prov">${k ? `<img class="td-lb" src="/img/provinsi/${k}.png" width="18" height="18" alt="" loading="lazy" decoding="async">` : ikon("lokasi", 16)}<span>${esc(p)}</span></span>` : strip(); };
 
@@ -49,7 +52,7 @@ function baris(r, i) {
   return `<tr><td class="td-no" data-label="${esc(t("td.col.no"))}">${i + 1}</td>
     <td class="td-judul" data-label="${esc(t("td.col.tender"))}"><b>${esc(r.judul)}</b><span class="td-inst">${lencana(r)}<span>${esc(r.instansi || "-")}</span>${r.tingkat_bukti ? `<span class="jm-pil td-bukti" title="${esc(t("td.bukti_tip"))}">${esc(label("td.bukti.", r.tingkat_bukti))}</span>` : ""}</span></td>
     <td data-label="${esc(t("td.col.tek"))}">${r.teknologi ? pilTek(TEK[r.teknologi] || "jaringan") : strip()}</td><td data-label="${esc(t("td.col.prov"))}">${provSel(r.provinsi)}</td>
-    <td data-label="${esc(t("td.col.tahap"))}">${pilTahap(r.tahap)}</td>
+    <td data-label="${esc(t("td.col.tahap"))}">${pilTahap(r.tahap)}${tanpaHasilHtml(r)}</td>
     <td class="td-n" data-label="${esc(t("td.col.tanggal"))}">${r.tanggal ? esc(tanggal(r.tanggal)) : strip()}</td>
     <td class="td-n" data-label="${esc(t("td.col.mw"))}">${r.rencana_mw != null ? esc(angka(r.rencana_mw)) : strip()}</td>
     <td class="td-aksi" data-label="${esc(t("td.col.aksi"))}"><span class="td-aksi-b">${src}${tombolIkuti({ jenis: "tender", id: r.id, nama: r.judul })}</span></td></tr>`;

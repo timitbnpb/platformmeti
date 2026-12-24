@@ -65,7 +65,7 @@ Hal mengejutkan: tidak ada CD (deploy manual oleh pemilik), cadangan hanya diren
 
 **K1. Akun dan repo bukan milik pihak yang menjual.** [F]
 - Remote `origin` = `https://github.com/timitbnpb/platformmeti.git`.
-- `docs/perencanaan/INFRASTRUKTUR.md:66` dan `:78`: akun Cloudflare adalah "Timitbnpb@gmail.com's Account" milik tim IT BNPB, dengan catatan "serah ke METI (§12)". Surel pihak ketiga tertulis di repo publik.
+- `docs/perencanaan/INFRASTRUKTUR.md:66` dan `:78`: akun Cloudflare adalah "[surel disamarkan]'s Account" milik tim IT BNPB, dengan catatan "serah ke METI (§12)". Surel pihak ketiga tertulis di repo publik.
 - Konsekuensi: Worker, D1 (`wrangler.jsonc:16`), R2, dan domain tidak dapat dipindahkan oleh penjual bila akunnya bukan miliknya; pembeli bisa menerima kode saja.
 
 **K2. Data berlisensi nonkomersial dan berbagi-serupa tertanam, bertentangan dengan dokumen sendiri.** [F]
@@ -86,7 +86,7 @@ Hal mengejutkan: tidak ada CD (deploy manual oleh pemilik), cadangan hanya diren
 
 **T1. Riwayat git berat dan membawa artefak internal.** [F] `.git` 528 MB, pack 396 MB; blob 29.651.937 byte `Claude outputs/agenda-struktur-v2.bundle` ada di riwayat (kini di-gitignore); `agenda-struktur.bundle` (95 KB) masih terlacak di root. Tidak ditemukan `PRIVATE KEY` atau pola kunci panjang di berkas terlacak. Pemindaian riwayat penuh dengan alat khusus belum dijalankan [D].
 
-**T2. Metadata commit memuat surel pribadi.** [F] Penulis: `pinkatitan@gmail.com`, `mbgbangkabelitung@gmail.com` (205 commit), `68919761+pinkaariffia@users.noreply.github.com`. Konsekuensi: surel pribadi ikut terjual bersama riwayat.
+**T2. Metadata commit memuat surel pribadi.** [F] Penulis: `[surel disamarkan]`, `[surel disamarkan]` (205 commit), `[surel disamarkan]`. Konsekuensi: surel pribadi ikut terjual bersama riwayat.
 
 **T3. Jalur lokal dan rujukan proyek lain di kode dan dokumen.** [F]
 - `scripts/pipa/klaim_lahan.mjs:15` bawaan `/Users/priyankaalfatehan28/Documents/GitHub/poskokarhutla/public/geo/kabupaten`.

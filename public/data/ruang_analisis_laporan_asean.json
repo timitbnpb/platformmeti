@@ -1,0 +1,590 @@
+{
+ "baris": [
+  {
+   "id": "lp-bain-sea-jembatan-emisi-2030",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "jembatan",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Berapa emisi Asia Tenggara 2030 yang dipangkas tiga solusi?",
+    "en": "How much can three solutions cut from 2030 emissions?",
+    "zh": "三项方案能削减多少2030年排放？"
+   },
+   "tanya": {
+    "id": "Berapa bagian selisih emisi 2030 yang bisa ditutup bioekonomi, jaringan listrik, dan kendaraan listrik?",
+    "en": "How much of the 2030 emissions gap can bioeconomy, power grid and electric vehicles close?",
+    "zh": "生物经济、电网和电动汽车能弥合多少2030年排放缺口？"
+   },
+   "inti": {
+    "id": "penurunan dari tiga solusi, sekitar separuh selisih menuju jalur janji 2030",
+    "en": "cut by the three solutions, about half the gap to the 2030 pledges path",
+    "zh": "为三项方案的减排量，约为与2030年承诺路径差距的一半"
+   },
+   "satuan": {
+    "id": "juta ton CO2e",
+    "en": "Mt CO2e",
+    "zh": "百万吨二氧化碳当量"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 57. Jenis angka: proyeksi penulis untuk Asia Tenggara 2030, memakai skenario IEA kebijakan tertulis (STEPS) dan janji diumumkan (APS) per Agustus 2024; sumber di figur: IEA, Climate Watch, US EPA, Euromonitor, analisis Bain. Jalur sesuai target dan janji adalah 3.690 juta ton, jadi setelah tiga solusi masih tersisa sekitar 276 juta ton. Penurunan bergantung pada tingkat adopsi yang diperkirakan penulis.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 57. Author projection for Southeast Asia in 2030 using the IEA stated policies (STEPS) and announced pledges (APS) scenarios as of August 2024; sources cited: IEA, Climate Watch, US EPA, Euromonitor, Bain analysis. The pledges path is 3,690 Mt, so about 276 Mt remains after the three solutions. Reductions depend on adoption rates assumed by the authors.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第57页。作者对2030年东南亚的预测，采用IEA截至2024年8月的既定政策情景（STEPS）和承诺情景（APS）；图中来源：IEA、Climate Watch、美国环保署、Euromonitor、贝恩分析。承诺路径为36.9亿吨，实施三项方案后仍差约2.76亿吨。减排量取决于作者假设的普及率。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 57,
+   "tautan": [
+    "/target",
+    "/karbon"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-emisi-sektor-2023",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "mekko",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Sumber emisi enam negara ASEAN menurut sektor, 2023",
+    "en": "Emissions of six ASEAN countries by sector, 2023",
+    "zh": "2023年东盟六国分部门排放"
+   },
+   "tanya": {
+    "id": "Sektor apa yang membuat emisi Indonesia berbeda dari lima tetangganya pada 2023?",
+    "en": "Which sector set Indonesia's emissions apart from five neighbours in 2023?",
+    "zh": "2023年哪个部门使印尼的排放结构区别于五个邻国？"
+   },
+   "inti": {
+    "id": "emisi Indonesia 2023 berasal dari alih guna lahan dan kehutanan",
+    "en": "of Indonesia's 2023 emissions came from land use and forestry",
+    "zh": "的印尼2023年排放来自土地利用和林业"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "satuanNilai": {
+    "id": "juta ton CO2e",
+    "en": "Mt CO2e",
+    "zh": "百万吨二氧化碳当量"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman negara 163 sampai 173. Jenis angka: data 2023; sumber di halaman: NDC, Climate Watch, IRENA, IEA, UNFCCC. Juta ton per sektor dihitung platform dari porsi persen dikali total negara, sehingga ada pembulatan. Porsi lahan Vietnam bernilai negatif (serapan 3%) tidak digambar; Singapura tidak mencantumkan lahan dan pertanian. Listrik Indonesia versi laporan sekitar 298 juta ton (18% dari 1.655), sedangkan seri Ember di platform untuk 2023 adalah 337 juta ton; metodenya berbeda sehingga tidak disandingkan.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Country pages 163 to 173. 2023 data; sources cited: NDC, Climate Watch, IRENA, IEA, UNFCCC. Tonnes per sector are computed by the platform as share times country total, so they are rounded. Vietnam's negative land share (a 3% sink) is not drawn; Singapore lists no land or agriculture. Indonesia's power emissions in the report are about 298 Mt (18% of 1,655), while the platform's Ember series gives 337 Mt for 2023; methods differ, so they are not set side by side.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第163至173页国别页。2023年数据；页面来源：NDC、Climate Watch、IRENA、IEA、UNFCCC。各部门吨数由平台按占比乘以国家总量计算，存在舍入。越南土地部门为负值（3%碳汇）未绘出；新加坡未列土地和农业。报告中印尼电力排放约2.98亿吨（16.55亿吨的18%），本平台Ember序列2023年为3.37亿吨；方法不同，故不并列比较。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 163,
+   "tautan": [
+    "/karbon",
+    "/banding"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-susut-listrik",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Listrik hilang di jaringan lima negara ASEAN, 2024 dan 2030",
+    "en": "Grid losses in five ASEAN countries, 2024 and 2030",
+    "zh": "2024与2030年东盟五国电网损耗"
+   },
+   "tanya": {
+    "id": "Berapa listrik yang diperkirakan hilang di transmisi dan distribusi pada 2030 dibanding 2024?",
+    "en": "How much power is expected to be lost in transmission and distribution in 2030 versus 2024?",
+    "zh": "与2024年相比，2030年输配电预计损失多少电量？"
+   },
+   "inti": {
+    "id": "perkiraan susut Indonesia 2030, terbesar di antara lima negara",
+    "en": "expected Indonesian losses in 2030, the largest of the five",
+    "zh": "为印尼2030年预计损耗，五国中最高"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "太瓦时"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 75. Jenis angka: 2024 dan proyeksi 2030; sumber di figur: S&P Global, GlobalData, IEA, Ember. Satuannya TWh senegara, bukan persen susut PLN. Platform mencatat susut PLN 2024 sebesar 8,58% (transmisi 2,05%, distribusi 6,53%), basisnya berbeda sehingga tidak disandingkan. Satu baris berbendera Tiongkok di figur asli janggal dan tidak diambil.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 75. 2024 and a 2030 projection; sources cited: S&P Global, GlobalData, IEA, Ember. The unit is economy-wide TWh, not PLN's loss percentage. The platform records PLN's 2024 losses at 8.58% (transmission 2.05%, distribution 6.53%), a different basis, so the two are not set side by side. One odd China-flagged row in the original figure is left out.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第75页。2024年数据与2030年预测；图中来源：S&P Global、GlobalData、IEA、Ember。单位为全国太瓦时，并非PLN的线损率。本平台记录PLN 2024年线损率8.58%（输电2.05%，配电6.53%），口径不同，故不并列比较。原图中一行带中国国旗的异常数据未采用。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 75,
+   "tautan": [
+    "/keandalan",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-investasi-banding-fdi",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Kebutuhan investasi hijau 2030 dibanding investasi asing 2023",
+    "en": "2030 green investment need against 2023 foreign investment",
+    "zh": "2030年绿色投资需求与2023年外资对比"
+   },
+   "tanya": {
+    "id": "Seberapa besar kebutuhan investasi hijau tahunan 2030 dibanding investasi asing yang masuk pada 2023?",
+    "en": "How large is the yearly 2030 green investment need next to 2023 foreign direct investment?",
+    "zh": "2030年每年绿色投资需求相对2023年外商直接投资有多大？"
+   },
+   "inti": {
+    "id": "dari investasi asing 2023: sebesar itu kebutuhan investasi hijau tahunan Indonesia pada 2030",
+    "en": "of 2023 foreign investment equals Indonesia's yearly green need in 2030",
+    "zh": "：印尼2030年每年绿色投资需求相当于2023年外资的这一比例"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 25. Jenis angka: kebutuhan 2030 adalah proyeksi penulis, hanya untuk tiga solusi (bioekonomi, jaringan, kendaraan listrik), total enam negara 48 sampai 55 miliar dolar AS; investasi asing adalah data 2023. Sumber di figur: Reuters, The Guardian, Business Insider, ASEAN Investment Report 2024, World Bank. Tidak disandingkan dengan nilai proyek di platform karena itu total proyek pembangkit, bukan kebutuhan tahunan.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 25. The 2030 need is the authors' projection for three solutions only (bioeconomy, grid, electric vehicles), USD 48 to 55 billion across six countries; foreign investment is 2023 data. Sources cited: Reuters, The Guardian, Business Insider, ASEAN Investment Report 2024, World Bank. Not compared with the platform's project values, which are total generation project costs rather than a yearly need.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第25页。2030年需求为作者预测，仅涵盖三项方案（生物经济、电网、电动汽车），六国合计480亿至550亿美元；外资为2023年数据。图中来源：路透社、卫报、Business Insider、《2024年东盟投资报告》、世界银行。本平台的项目金额是发电项目总投资而非年度需求，故不作对比。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 25,
+   "tautan": [
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-investasi-energi-bersih",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Investasi energi bersih Asia Tenggara per tahun, 2016 sampai 2030",
+    "en": "Yearly clean energy investment in Southeast Asia, 2016 to 2030",
+    "zh": "2016至2030年东南亚年度清洁能源投资"
+   },
+   "tanya": {
+    "id": "Seberapa jauh investasi energi bersih 2024 dari kebutuhan 2026 sampai 2030?",
+    "en": "How far is 2024 clean energy investment from what 2026 to 2030 requires?",
+    "zh": "2024年清洁能源投资距2026至2030年所需还差多远？"
+   },
+   "inti": {
+    "id": "perlu ditanam tiap tahun pada 2026-2030, hampir dua kali nilai 2024",
+    "en": "needed each year in 2026-2030, nearly double the 2024 level",
+    "zh": "为2026至2030年每年所需，接近2024年的两倍"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD bn",
+    "zh": "十亿美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 106. Jenis angka: rata-rata tahunan per periode, dibulatkan di sumber (ditulis sekitar). 2016-2023 realisasi, 2024 perkiraan, 2026-2030 kebutuhan menurut skenario janji diumumkan (APS) IEA per Agustus 2024. Sumber di figur: IEA World Energy Investment 2024. Belum ada seri sebanding di platform.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 106. Annual averages per period, rounded in the source (written as approximate). 2016-2023 actual, 2024 estimate, 2026-2030 the requirement under the IEA announced pledges scenario (APS) as of August 2024. Source cited: IEA World Energy Investment 2024. The platform has no comparable series.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第106页。各时期年均值，原文为约数。2016至2023年为实际值，2024年为估计值，2026至2030年为IEA承诺情景（APS，截至2024年8月）下的需求。图中来源：IEA《2024年世界能源投资》。本平台暂无可比序列。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 106,
+   "tautan": [
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-investasi-hijau-negara",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Investasi hijau swasta enam negara ASEAN, 2023 dan 2024",
+    "en": "Private green investment in six ASEAN countries, 2023 and 2024",
+    "zh": "2023与2024年东盟六国私人绿色投资"
+   },
+   "tanya": {
+    "id": "Negara mana yang menarik lebih banyak investasi hijau swasta pada 2024, dan mana yang turun?",
+    "en": "Which countries drew more private green investment in 2024 and which drew less?",
+    "zh": "2024年哪些国家吸引的私人绿色投资增加，哪些减少？"
+   },
+   "inti": {
+    "id": "investasi hijau swasta Indonesia 2024, turun 22% dari 2023",
+    "en": "of private green investment in Indonesia in 2024, down 22% from 2023",
+    "zh": "为印尼2024年私人绿色投资，较2023年下降22%"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "USD m",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 156 dan halaman investasi tiap negara (164 sampai 174). Jenis angka: data transaksi tertutup di atas 10 juta dolar AS, tanpa utang, penawaran saham perdana, dan dana pemerintah; sumber di figur: AVCJ, S&P Capital IQ, Preqin, PitchBook, Global Energy Monitor, Bain. Jumlah transaksi kecil (Indonesia 11 pada 2023, 10 pada 2024), sehingga satu transaksi besar mengubah angka. Penurunan Indonesia dikaitkan dengan proyek LNG 2023 yang tidak berulang. Bukan total investasi energi terbarukan.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 156 and the country investment pages (164 to 174). Closed deals above USD 10 million, excluding debt, initial public offerings and government money; sources cited: AVCJ, S&P Capital IQ, Preqin, PitchBook, Global Energy Monitor, Bain. Deal counts are small (Indonesia 11 in 2023, 10 in 2024), so one large deal moves the figure. Indonesia's fall is linked to a 2023 LNG project that did not recur. This is not total renewable energy investment.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第156页及各国投资页（第164至174页）。金额超过1000万美元的已完成交易，不含债务、首次公开募股和政府资金；图中来源：AVCJ、S&P Capital IQ、Preqin、PitchBook、Global Energy Monitor、贝恩。交易笔数少（印尼2023年11笔、2024年10笔），单笔大额交易即可改变数字。印尼下降与2023年的液化天然气项目未再出现有关。并非可再生能源投资总额。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 156,
+   "tautan": [
+    "/investasi",
+    "/banding"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-pembiayaan-campuran",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Modal pembiayaan campuran menurut negara, 2021 dan 2023",
+    "en": "Blended finance capital by country, 2021 and 2023",
+    "zh": "2021与2023年各国混合融资资本"
+   },
+   "tanya": {
+    "id": "Di negara mana modal pembiayaan campuran Asia Tenggara terkumpul sampai 2023?",
+    "en": "Where had Southeast Asia's blended finance capital accumulated by 2023?",
+    "zh": "截至2023年东南亚混合融资资本集中在哪些国家？"
+   },
+   "inti": {
+    "id": "kumulatif di Indonesia pada 2023, separuh dari 15,9 miliar kawasan",
+    "en": "cumulative in Indonesia in 2023, half of the region's 15.9 billion",
+    "zh": "为印尼2023年累计额，占地区159亿美元的一半"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD bn",
+    "zh": "十亿美元"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 108. Jenis angka: data kumulatif; sumber di figur: Convergence. Jumlah transaksi kawasan 127 (2021) dan 149 (2023). Pembiayaan campuran memadukan dana publik atau filantropi dengan modal komersial. Tidak disandingkan dengan komitmen JETP 20 miliar dolar AS karena itu janji dana, bukan modal yang sudah tercatat.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 108. Cumulative data; source cited: Convergence. Regional deal count 127 (2021) and 149 (2023). Blended finance combines public or philanthropic money with commercial capital. Not compared with the USD 20 billion JETP commitment, which is a pledge rather than recorded capital.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第108页。累计数据；图中来源：Convergence。全地区交易数2021年127笔、2023年149笔。混合融资指公共或慈善资金与商业资本结合。200亿美元的JETP是承诺而非已记录资本，故不作对比。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 108,
+   "tautan": [
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-biaya-kerja-sama",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Biaya dekarbonisasi jaringan ASEAN 2050: sendiri atau bersama",
+    "en": "ASEAN grid decarbonisation cost to 2050: alone or together",
+    "zh": "至2050年东盟电网脱碳成本：单干还是合作"
+   },
+   "tanya": {
+    "id": "Berapa penghematan bila negara Asia Tenggara bekerja sama mendekarbonisasi jaringan listrik sampai 2050?",
+    "en": "How much is saved if Southeast Asian countries decarbonise their grids together up to 2050?",
+    "zh": "若东南亚各国合作推进电网脱碳，至2050年能节省多少？"
+   },
+   "inti": {
+    "id": "biaya dengan kerja sama kawasan, sekitar 11% lebih murah",
+    "en": "is the cost with regional cooperation, about 11% cheaper",
+    "zh": "为区域合作下的成本，约节省11%"
+   },
+   "satuan": {
+    "id": "triliun USD",
+    "en": "USD tn",
+    "zh": "万亿美元"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 76. Jenis angka: proyeksi biaya sampai 2050 dalam nilai sekarang, mencakup energi terbarukan, penyimpanan, elektroliser, sambungan antarnegara, dan jaringan hidrogen; sumber di figur: IEA, DNV. Skenario kerja sama mengandaikan aliran listrik dan hidrogen tanpa batas antarnegara, sehingga penghematannya adalah batas atas yang optimistis. Platform memuat daftar sambungan lintas negara tanpa hitungan biaya.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 76. Projected net present cost to 2050, covering renewables, storage, electrolysers, interconnectors and hydrogen networks; sources cited: IEA, DNV. The cooperation scenario assumes electricity and hydrogen flow across borders without limits, so the saving is an optimistic upper bound. The platform lists cross-border interconnections without costs.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第76页。至2050年的成本现值预测，涵盖可再生能源、储能、电解槽、联网线路和氢能管网；图中来源：IEA、DNV。合作情景假设电力和氢能跨境自由流动，节省额属于乐观上限。本平台列有跨国联网项目，但无成本测算。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 76,
+   "tautan": [
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-potensi-kredit-alam",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Potensi mitigasi berbasis alam di Asia-Pasifik per negara, 2024",
+    "en": "Nature-based mitigation potential in Asia-Pacific by country, 2024",
+    "zh": "2024年亚太各国基于自然的减排潜力"
+   },
+   "tanya": {
+    "id": "Seberapa besar bagian Indonesia dalam potensi penurunan emisi tahunan dari proyek berbasis alam di Asia-Pasifik?",
+    "en": "How large is Indonesia's share of Asia-Pacific's yearly nature-based mitigation potential?",
+    "zh": "印尼在亚太基于自然的年度减排潜力中占多大份额？"
+   },
+   "inti": {
+    "id": "potensi Asia-Pasifik ada di Indonesia, kedua setelah Tiongkok",
+    "en": "of Asia-Pacific's potential is in Indonesia, second only to China",
+    "zh": "的亚太潜力在印尼，仅次于中国"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 68. Jenis angka: potensi teoretis 2024, sekitar 2.100 juta ton CO2e per tahun untuk Asia-Pasifik; sumber di figur: Naturebase, Berkeley Carbon Database. Potensi nyata lebih rendah karena cadangan penyangga dan syarat lain. Laporan mencatat kredit berbasis alam yang terbit di enam negara ASEAN sekitar 1% potensinya (5 sampai 10 juta ton per tahun, 2020-2024); angka sekitar 3% di halaman 120 memakai basis lain, yaitu 20 juta ton pada 2024.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 68. Theoretical potential in 2024, about 2,100 Mt CO2e a year for Asia-Pacific; sources cited: Naturebase, Berkeley Carbon Database. Achievable potential is lower because of buffers and other requirements. The report puts nature-based credits issued in the six ASEAN countries at about 1% of potential (5 to 10 Mt a year, 2020-2024); the figure of about 3% on page 120 uses another base, 20 Mt in 2024.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第68页。2024年理论潜力，亚太约每年21亿吨二氧化碳当量；图中来源：Naturebase、伯克利碳数据库。因缓冲储备等要求，实际潜力更低。报告称东盟六国基于自然的碳信用签发量约为潜力的1%（2020至2024年每年500万至1000万吨）；第120页的约3%采用另一口径，即2024年的2000万吨。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 68,
+   "tautan": [
+    "/karbon"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-mobil-listrik-2030",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Proyeksi porsi mobil listrik baterai dalam penjualan, 2030",
+    "en": "Projected battery electric share of car sales, 2030",
+    "zh": "2030年纯电动汽车销量占比预测"
+   },
+   "tanya": {
+    "id": "Berapa porsi mobil listrik baterai dalam penjualan mobil baru yang diperkirakan untuk Indonesia pada 2030?",
+    "en": "What share of new car sales is battery electric expected to reach in Indonesia by 2030?",
+    "zh": "预计2030年印尼纯电动车在新车销量中占比多少？"
+   },
+   "inti": {
+    "id": "batas bawah proyeksi Indonesia 2030, rentangnya 15 sampai 20%",
+    "en": "is the low end for Indonesia in 2030, within a 15 to 20% range",
+    "zh": "为印尼2030年预测下限，区间为15%至20%"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 92. Jenis angka: proyeksi penulis per pasar; sumber di figur: S&P Global, Fitch, EVAT, DOE Filipina, Euromonitor, FTI, MAA, wawancara. Proyeksi ini disusun dari basis 2024 (Indonesia 5 sampai 10%). Data platform: porsi mobil listrik baterai Indonesia 5% pada 2024 dan 12,9% pada 2025, sudah mendekati batas bawah proyeksi 2030.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 92. Author projection by market; sources cited: S&P Global, Fitch, EVAT, Philippines DOE, Euromonitor, FTI, MAA, interviews. Built from a 2024 base (Indonesia 5 to 10%). Platform data: Indonesia's battery electric share was 5% in 2024 and 12.9% in 2025, already close to the low end of the 2030 projection.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第92页。作者按市场所做预测；图中来源：S&P Global、Fitch、EVAT、菲律宾能源部、Euromonitor、FTI、MAA及访谈。以2024年为基数（印尼5%至10%）。本平台数据：印尼纯电动车占比2024年为5%，2025年为12.9%，已接近2030年预测下限。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 92,
+   "tautan": [
+    "/baterai-ev"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-motor-listrik-2024",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Porsi motor listrik dalam penjualan motor baru, 2024",
+    "en": "Electric share of new motorcycle sales, 2024",
+    "zh": "2024年电动摩托车在新车销量中的占比"
+   },
+   "tanya": {
+    "id": "Seberapa tertinggal Indonesia dalam penjualan motor listrik pada 2024?",
+    "en": "How far behind was Indonesia on electric motorcycle sales in 2024?",
+    "zh": "2024年印尼电动摩托车销售落后多少？"
+   },
+   "inti": {
+    "id": "sekitar, porsi motor listrik baterai dalam penjualan motor baru Indonesia 2024",
+    "en": "is roughly the battery electric share of Indonesia's 2024 motorcycle sales",
+    "zh": "左右为印尼2024年摩托车销量中的纯电动占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 91. Jenis angka: data 2024, sebagian ditulis sebagai rentang atau perkiraan bulat; sumber di figur: Euromonitor, IEA, Marklines. Singapura dan Malaysia ditulis di bawah 1% dan tidak digambar. Platform mencatat 77.078 unit motor listrik pada 2024 dari data uji tipe, ukuran yang berbeda dari porsi penjualan.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 91. 2024 data, partly written as ranges or rounded estimates; sources cited: Euromonitor, IEA, Marklines. Singapore and Malaysia are written as below 1% and are not drawn. The platform records 77,078 electric motorcycles in 2024 from type-test registrations, a different measure from sales share.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第91页。2024年数据，部分以区间或约数表示；图中来源：Euromonitor、IEA、Marklines。新加坡和马来西亚标为低于1%，未绘出。本平台依据型式检验登记记录2024年电动摩托车77078辆，与销量占比口径不同。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 91,
+   "tautan": [
+    "/baterai-ev"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-margin-rantai-ev",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Margin tiap mata rantai kendaraan listrik ASEAN, proyeksi 2030",
+    "en": "Margins along ASEAN's electric vehicle chain, 2030 projection",
+    "zh": "2030年东盟电动汽车产业链各环节利润率预测"
+   },
+   "tanya": {
+    "id": "Mata rantai kendaraan listrik mana yang diperkirakan bermargin paling tinggi pada 2030?",
+    "en": "Which part of the electric vehicle chain is expected to earn the highest margin in 2030?",
+    "zh": "预计2030年电动汽车产业链哪个环节利润率最高？"
+   },
+   "inti": {
+    "id": "batas atas margin laba operasi bahan baku baterai, tertinggi di rantai",
+    "en": "is the top operating margin for battery raw materials, highest in the chain",
+    "zh": "为电池原材料营业利润率上限，全链最高"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 102. Jenis angka: proyeksi penulis untuk Asia Tenggara 2030; margin adalah laba sebelum bunga dan pajak; sumber di figur: situs perusahaan, Euromonitor, wawancara, Bain. Ukuran pasar menurut laporan (miliar dolar AS): bahan baku 1 sampai 5, bahan aktif dan sel baterai 15 sampai 20, perakitan mobil 60 sampai 65, pengisian daya 2 sampai 3.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 102. Author projection for Southeast Asia in 2030; margin is earnings before interest and tax; sources cited: company websites, Euromonitor, interviews, Bain. Market size per the report (USD billion): raw materials 1 to 5, active materials and cells 15 to 20, car assembly 60 to 65, charging 2 to 3.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第102页。作者对2030年东南亚的预测；利润率为息税前利润率；图中来源：企业网站、Euromonitor、访谈、贝恩。报告给出的市场规模（十亿美元）：原材料1至5，活性材料与电芯15至20，整车组装60至65，充电2至3。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 102,
+   "tautan": [
+    "/baterai-ev",
+    "/industri"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-daya-pusat-data",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "kolom",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Daya pusat data Asia Tenggara, 2022 sampai proyeksi 2030",
+    "en": "Southeast Asia data centre power, 2022 to a 2030 projection",
+    "zh": "2022年至2030年预测的东南亚数据中心用电功率"
+   },
+   "tanya": {
+    "id": "Berapa daya yang akan dibutuhkan pusat data Asia Tenggara pada 2030?",
+    "en": "How much power will Southeast Asia's data centres need by 2030?",
+    "zh": "到2030年东南亚数据中心需要多大电力容量？"
+   },
+   "inti": {
+    "id": "proyeksi 2030, sekitar tiga kali daya 2024",
+    "en": "projected for 2030, about three times the 2024 level",
+    "zh": "为2030年预测值，约为2024年的三倍"
+   },
+   "satuan": {
+    "id": "GW",
+    "en": "GW",
+    "zh": "吉瓦"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 133 sampai 135. Jenis angka: 2022 sampai 2024 realisasi, sesudahnya proyeksi; 2028 sampai 2030 ekstrapolasi dari laju 2023-2027; sumber di figur: CGSI, DC Byte, Maybank IBG, Bloomberg. IEA memperkirakan lebih rendah, sekitar 5 GW pada 2030. Tanpa percepatan AI laporan menghitung 4,5 GW.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Pages 133 to 135. 2022 to 2024 actual, later years projected; 2028 to 2030 extrapolated from the 2023-2027 growth rate; sources cited: CGSI, DC Byte, Maybank IBG, Bloomberg. The IEA expects less, about 5 GW in 2030. Without AI acceleration the report estimates 4.5 GW.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第133至135页。2022至2024年为实际值，之后为预测；2028至2030年按2023至2027年增速外推；图中来源：CGSI、DC Byte、Maybank IBG、彭博。IEA预测更低，2030年约5吉瓦。若无AI加速，报告估计为4.5吉瓦。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 133,
+   "tautan": [
+    "/kawasan",
+    "/jaringan"
+   ]
+  },
+  {
+   "id": "lp-bain-sea-pangsa-pusat-data",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_asean.json"
+   ],
+   "judul": {
+    "id": "Pembagian daya pusat data ASEAN, 2022 dan proyeksi 2027",
+    "en": "Split of ASEAN data centre power, 2022 and 2027 projection",
+    "zh": "东盟数据中心功率分布：2022年与2027年预测"
+   },
+   "tanya": {
+    "id": "Apakah porsi Indonesia dalam daya pusat data kawasan diperkirakan naik pada 2027?",
+    "en": "Is Indonesia's share of regional data centre power expected to rise by 2027?",
+    "zh": "印尼在地区数据中心功率中的占比到2027年会上升吗？"
+   },
+   "inti": {
+    "id": "porsi Indonesia yang diperkirakan pada 2027, naik dari 11% pada 2022",
+    "en": "is Indonesia's projected share in 2027, up from 11% in 2022",
+    "zh": "为印尼2027年预计占比，高于2022年的11%"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Southeast Asia's Green Economy 2025, Bain & Company bersama GenZero, Google, Standard Chartered, dan Temasek, terbit 2025. Halaman 133. Jenis angka: 2022 data, 2027 proyeksi; sumber di figur: CGSI, DC Byte, Maybank, Bloomberg. Porsi dihitung dari total 1,2 GW (2022) dan 2,8 GW (2027). Total ini berbeda dari grafik daya di halaman yang sama (1,6 GW pada 2022), jadi porsi jangan dikalikan dengan angka daya tersebut.",
+    "en": "Source: Southeast Asia's Green Economy 2025, Bain & Company with GenZero, Google, Standard Chartered and Temasek, published 2025. Page 133. 2022 data, 2027 projection; sources cited: CGSI, DC Byte, Maybank, Bloomberg. Shares are of a 1.2 GW (2022) and 2.8 GW (2027) total. These totals differ from the power chart on the same page (1.6 GW in 2022), so the shares should not be multiplied by those figures.",
+    "zh": "来源：《2025年东南亚绿色经济》，贝恩公司与GenZero、谷歌、渣打银行、淡马锡合著，2025年发布。第133页。2022年为数据，2027年为预测；图中来源：CGSI、DC Byte、Maybank、彭博。占比基于1.2吉瓦（2022年）和2.8吉瓦（2027年）的总量。该总量与同页功率图（2022年1.6吉瓦）不一致，不应将占比与后者相乘。"
+   },
+   "laporan": "bain-sea-green-2025",
+   "hlm": 133,
+   "tautan": [
+    "/kawasan",
+    "/banding"
+   ]
+  }
+ ]
+}

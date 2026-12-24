@@ -1,0 +1,1006 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-tt-investasi-pembangun": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Produsen listrik swasta",
+       "en": "Independent producers",
+       "zh": "独立发电商"
+      },
+      "v": 12.23
+     },
+     {
+      "label": {
+       "id": "Captive, perkiraan",
+       "en": "Captive, estimated",
+       "zh": "自备电厂（估算）"
+      },
+      "v": 9.64
+     },
+     {
+      "label": "PLN",
+      "v": 7.45
+     },
+     {
+      "label": {
+       "id": "Captive, dilaporkan",
+       "en": "Captive, reported",
+       "zh": "自备电厂（已申报）"
+      },
+      "v": 6.52
+     },
+     {
+      "label": {
+       "id": "Penerima campuran",
+       "en": "Mixed recipients",
+       "zh": "混合接收方"
+      },
+      "v": 2.17
+     }
+    ],
+    "ringkas": {
+     "nilai": 43
+    }
+   }
+  },
+  "lp-tt-investasi-jenis": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Hidro",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "v": 4.8
+     },
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "v": 1.65
+     },
+     {
+      "label": {
+       "id": "Terbarukan tak dirinci",
+       "en": "Unspecified renewables",
+       "zh": "未细分可再生能源"
+      },
+      "v": 1.23
+     },
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "太阳能"
+      },
+      "v": 0.59
+     },
+     {
+      "label": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风能"
+      },
+      "v": 0.42
+     },
+     {
+      "label": {
+       "id": "Bioenergi",
+       "en": "Bioenergy",
+       "zh": "生物质能"
+      },
+      "v": 0.22
+     }
+    ],
+    "ringkas": {
+     "nilai": 11
+    }
+   }
+  },
+  "lp-tt-celah-teknologi": {
+   "hasil": {
+    "kepA": {
+     "id": "Komitmen saat 2022",
+     "en": "Committed, 2022",
+     "zh": "2022年承诺"
+    },
+    "kepB": {
+     "id": "Kebutuhan NZE 2060",
+     "en": "Needed for net zero",
+     "zh": "净零所需"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "太阳能"
+      },
+      "a": 0.04,
+      "b": 4.7
+     },
+     {
+      "label": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风能"
+      },
+      "a": 1.2,
+      "b": 5.7
+     },
+     {
+      "label": {
+       "id": "Hidro",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "a": 0.1,
+      "b": 2.6
+     },
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "a": 0.7,
+      "b": 1.9
+     },
+     {
+      "label": {
+       "id": "Bioenergi",
+       "en": "Bioenergy",
+       "zh": "生物质能"
+      },
+      "a": 0.3,
+      "b": 1.2
+     }
+    ],
+    "ringkas": {
+     "nilai": 13.4
+    }
+   }
+  },
+  "lp-tt-siap-dagang-listrik": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "skor",
+      "judul": {
+       "id": "Skor akhir",
+       "en": "Total score",
+       "zh": "总分"
+      },
+      "d": 1
+     },
+     {
+      "k": "fisik",
+      "judul": {
+       "id": "Sambungan fisik",
+       "en": "Physical links",
+       "zh": "跨境线路"
+      },
+      "d": 0
+     },
+     {
+      "k": "atur",
+      "judul": {
+       "id": "Regulasi",
+       "en": "Regulation",
+       "zh": "法规"
+      },
+      "d": 0
+     },
+     {
+      "k": "pasar",
+      "judul": {
+       "id": "Operasi pasar",
+       "en": "Market operation",
+       "zh": "市场运行"
+      },
+      "d": 0
+     },
+     {
+      "k": "politik",
+      "judul": {
+       "id": "Komitmen politik",
+       "en": "Political backing",
+       "zh": "政治承诺"
+      },
+      "d": 0
+     },
+     {
+      "k": "proyek",
+      "judul": {
+       "id": "Antrean proyek",
+       "en": "Project pipeline",
+       "zh": "项目储备"
+      },
+      "d": 0
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "skor": 4.8,
+      "fisik": 4,
+      "atur": 5,
+      "pasar": 5,
+      "politik": 5,
+      "proyek": 5
+     },
+     {
+      "label": {
+       "id": "Laos",
+       "en": "Lao PDR",
+       "zh": "老挝"
+      },
+      "skor": 4.6,
+      "fisik": 5,
+      "atur": 4,
+      "pasar": 4,
+      "politik": 5,
+      "proyek": 5
+     },
+     {
+      "label": "Malaysia",
+      "skor": 4.6,
+      "fisik": 4,
+      "atur": 5,
+      "pasar": 4,
+      "politik": 5,
+      "proyek": 5
+     },
+     {
+      "label": "Thailand",
+      "skor": 4.5,
+      "fisik": 5,
+      "atur": 4,
+      "pasar": 4,
+      "politik": 5,
+      "proyek": 4
+     },
+     {
+      "label": "Vietnam",
+      "skor": 3.4,
+      "fisik": 3,
+      "atur": 3,
+      "pasar": 3,
+      "politik": 4,
+      "proyek": 4
+     },
+     {
+      "label": {
+       "id": "Kamboja",
+       "en": "Cambodia",
+       "zh": "柬埔寨"
+      },
+      "skor": 3.1,
+      "fisik": 3,
+      "atur": 3,
+      "pasar": 2,
+      "politik": 4,
+      "proyek": 4
+     },
+     {
+      "label": "Indonesia",
+      "skor": 2.3,
+      "fisik": 2,
+      "atur": 2,
+      "pasar": 2,
+      "politik": 3,
+      "proyek": 3
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "skor": 1.9,
+      "fisik": 1,
+      "atur": 2,
+      "pasar": 2,
+      "politik": 3,
+      "proyek": 2
+     },
+     {
+      "label": "Myanmar",
+      "skor": 1.6,
+      "fisik": 2,
+      "atur": 1,
+      "pasar": 1,
+      "politik": 2,
+      "proyek": 2
+     },
+     {
+      "label": {
+       "id": "Brunei",
+       "en": "Brunei",
+       "zh": "文莱"
+      },
+      "skor": 1.5,
+      "fisik": 1,
+      "atur": 1,
+      "pasar": 1,
+      "politik": 2,
+      "proyek": 2
+     }
+    ],
+    "ringkas": {
+     "nilai": 2.3,
+     "nama": "Indonesia"
+    }
+   }
+  },
+  "lp-tt-sulit-listrik-hijau": {
+   "hasil": {
+    "seri": [
+     {
+      "k": "mudah",
+      "nama": {
+       "id": "Paling mudah",
+       "en": "Easiest",
+       "zh": "最容易"
+      }
+     },
+     {
+      "k": "sedang",
+      "nama": {
+       "id": "Sedang",
+       "en": "Moderate",
+       "zh": "中等"
+      }
+     },
+     {
+      "k": "sulit",
+      "nama": {
+       "id": "Paling sulit",
+       "en": "Hardest",
+       "zh": "最难"
+      }
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Sertifikat REC lepas",
+       "en": "Unbundled RECs",
+       "zh": "单独购买绿证"
+      },
+      "mudah": 82,
+      "sedang": 11,
+      "sulit": 7
+     },
+     {
+      "label": {
+       "id": "Pembangkit milik sendiri",
+       "en": "Own on-site generation",
+       "zh": "自有现场发电"
+      },
+      "mudah": 46,
+      "sedang": 19,
+      "sulit": 35
+     },
+     {
+      "label": {
+       "id": "Kontrak dengan PLN",
+       "en": "Contract with utility",
+       "zh": "与电力公司签约"
+      },
+      "mudah": 40,
+      "sedang": 8,
+      "sulit": 51
+     },
+     {
+      "label": {
+       "id": "Kontrak langsung di lokasi",
+       "en": "Direct on-site contract",
+       "zh": "现场直购合同"
+      },
+      "mudah": 25,
+      "sedang": 45,
+      "sulit": 31
+     },
+     {
+      "label": {
+       "id": "Kontrak langsung luar lokasi",
+       "en": "Direct off-site contract",
+       "zh": "场外直购合同"
+      },
+      "mudah": 7,
+      "sedang": 19,
+      "sulit": 74
+     }
+    ],
+    "ringkas": {
+     "nilai": 74
+    }
+   }
+  },
+  "lp-tt-rec-pln": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2021",
+      "v": 0.31
+     },
+     {
+      "label": "2022",
+      "v": 1.76
+     },
+     {
+      "label": "2023",
+      "v": 3.54
+     },
+     {
+      "label": "2024",
+      "v": 5.38
+     },
+     {
+      "label": "2025",
+      "v": 6.43
+     }
+    ],
+    "ringkas": {
+     "nilai": 6.43
+    }
+   }
+  },
+  "lp-tt-jamali-surya": {
+   "hasil": {
+    "kepA": {
+     "id": "Rencana RUPTL",
+     "en": "RUPTL plan",
+     "zh": "RUPTL规划"
+    },
+    "kepB": {
+     "id": "Dengan 63 GW PLTS",
+     "en": "With 63 GW solar",
+     "zh": "含63 GW光伏"
+    },
+    "baris": [
+     {
+      "label": {
+       "id": "Batu bara",
+       "en": "Coal",
+       "zh": "煤电"
+      },
+      "a": 194,
+      "b": 173
+     },
+     {
+      "label": {
+       "id": "Gas",
+       "en": "Gas",
+       "zh": "天然气"
+      },
+      "a": 72.5,
+      "b": 25.4
+     },
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "太阳能"
+      },
+      "a": 22,
+      "b": 90
+     },
+     {
+      "label": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "a": 30,
+      "b": 30
+     },
+     {
+      "label": {
+       "id": "Air, impor, sampah",
+       "en": "Hydro, imports, waste",
+       "zh": "水电、进口、垃圾"
+      },
+      "a": 28,
+      "b": 28
+     },
+     {
+      "label": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风能"
+      },
+      "a": 9,
+      "b": 9
+     }
+    ],
+    "ringkas": {
+     "nilai": 47.1
+    }
+   }
+  },
+  "lp-tt-bauran-provinsi": {
+   "hasil": {
+    "kepA": {
+     "id": "Capaian 2022",
+     "en": "2022 result",
+     "zh": "2022年实绩"
+    },
+    "kepB": {
+     "id": "Target 2025",
+     "en": "2025 target",
+     "zh": "2025年目标"
+    },
+    "baris": [
+     {
+      "label": "Aceh",
+      "a": 10.91,
+      "b": 25.5
+     },
+     {
+      "label": "Bali",
+      "a": 3.8,
+      "b": 11
+     },
+     {
+      "label": "Bangka Belitung",
+      "a": 17.58,
+      "b": 17.21
+     },
+     {
+      "label": "Banten",
+      "a": 2.39,
+      "b": 11.2
+     },
+     {
+      "label": "Bengkulu",
+      "a": 22.86,
+      "b": 37
+     },
+     {
+      "label": "DI Yogyakarta",
+      "a": 6.74,
+      "b": 9
+     },
+     {
+      "label": "Gorontalo",
+      "a": 16.92,
+      "b": 15.4
+     },
+     {
+      "label": "Jambi",
+      "a": 14.15,
+      "b": 24
+     },
+     {
+      "label": "Jawa Barat",
+      "a": 23.56,
+      "b": 20.1
+     },
+     {
+      "label": "Jawa Tengah",
+      "a": 9.6,
+      "b": 21.3
+     },
+     {
+      "label": "Jawa Timur",
+      "a": 9.36,
+      "b": 17.09
+     },
+     {
+      "label": "Kalimantan Barat",
+      "a": 31.1,
+      "b": 32.2
+     },
+     {
+      "label": "Kalimantan Selatan",
+      "a": 10.43,
+      "b": 19.6
+     },
+     {
+      "label": "Kalimantan Timur",
+      "a": 7.22,
+      "b": 12.39
+     },
+     {
+      "label": "Kalimantan Utara",
+      "a": 10.23,
+      "b": 55.95
+     },
+     {
+      "label": "Lampung",
+      "a": 30.23,
+      "b": 35
+     },
+     {
+      "label": "Maluku",
+      "a": 0.17,
+      "b": 21.3
+     },
+     {
+      "label": "Maluku Utara",
+      "a": 0.34,
+      "b": 17.94
+     },
+     {
+      "label": "Nusa Tenggara Barat",
+      "a": 17.77,
+      "b": 28.2
+     },
+     {
+      "label": "Nusa Tenggara Timur",
+      "a": 15.74,
+      "b": 24
+     },
+     {
+      "label": "Riau",
+      "a": 29.34,
+      "b": 31.22
+     },
+     {
+      "label": "Sulawesi Barat",
+      "a": 21.68,
+      "b": 46
+     },
+     {
+      "label": "Sulawesi Selatan",
+      "a": 27.59,
+      "b": 20
+     },
+     {
+      "label": "Sulawesi Tengah",
+      "a": 7.94,
+      "b": 30.51
+     },
+     {
+      "label": "Sulawesi Tenggara",
+      "a": 1.45,
+      "b": 7
+     },
+     {
+      "label": "Sulawesi Utara",
+      "a": 29.56,
+      "b": 35.32
+     },
+     {
+      "label": "Sumatera Barat",
+      "a": 29.28,
+      "b": 51.7
+     },
+     {
+      "label": "Sumatera Selatan",
+      "a": 23.58,
+      "b": 21
+     },
+     {
+      "label": "Sumatera Utara",
+      "a": 35.48,
+      "b": 23.98
+     }
+    ],
+    "ringkas": {
+     "nilai": 6
+    }
+   }
+  },
+  "lp-tt-siap-desa": {
+   "hasil": {
+    "kepA": {
+     "id": "Indeks 2021",
+     "en": "2021 index",
+     "zh": "2021年指数"
+    },
+    "kepB": {
+     "id": "Indeks 2024",
+     "en": "2024 index",
+     "zh": "2024年指数"
+    },
+    "baris": [
+     {
+      "label": "DKI Jakarta",
+      "a": 84,
+      "b": 92
+     },
+     {
+      "label": "DI Yogyakarta",
+      "a": 67,
+      "b": 54
+     },
+     {
+      "label": "Banten",
+      "a": 59,
+      "b": 46
+     },
+     {
+      "label": "Jawa Tengah",
+      "a": 55,
+      "b": 43
+     },
+     {
+      "label": "Jawa Barat",
+      "a": 55,
+      "b": 47
+     },
+     {
+      "label": "Jawa Timur",
+      "a": 53,
+      "b": 48
+     },
+     {
+      "label": "Lampung",
+      "a": 52,
+      "b": 41
+     },
+     {
+      "label": "Nusa Tenggara Barat",
+      "a": 50,
+      "b": 45
+     },
+     {
+      "label": "Aceh",
+      "a": 49,
+      "b": 40
+     },
+     {
+      "label": "Gorontalo",
+      "a": 47,
+      "b": 40
+     },
+     {
+      "label": "Sumatera Utara",
+      "a": 47,
+      "b": 41
+     },
+     {
+      "label": "Maluku Utara",
+      "a": 45,
+      "b": 32
+     },
+     {
+      "label": "Sumatera Selatan",
+      "a": 45,
+      "b": 40
+     },
+     {
+      "label": "Sulawesi Barat",
+      "a": 45,
+      "b": 39
+     },
+     {
+      "label": "Kalimantan Timur",
+      "a": 44,
+      "b": 50
+     },
+     {
+      "label": "Nusa Tenggara Timur",
+      "a": 43,
+      "b": 41
+     },
+     {
+      "label": "Sulawesi Tenggara",
+      "a": 43,
+      "b": 36
+     },
+     {
+      "label": "Bali",
+      "a": 43,
+      "b": 48
+     },
+     {
+      "label": "Kalimantan Tengah",
+      "a": 42,
+      "b": 45
+     },
+     {
+      "label": "Kalimantan Barat",
+      "a": 42,
+      "b": 45
+     },
+     {
+      "label": "Kalimantan Selatan",
+      "a": 42,
+      "b": 40
+     },
+     {
+      "label": "Sumatera Barat",
+      "a": 42,
+      "b": 41
+     },
+     {
+      "label": "Sulawesi Selatan",
+      "a": 41,
+      "b": 42
+     },
+     {
+      "label": "Riau",
+      "a": 41,
+      "b": 46
+     },
+     {
+      "label": "Kepulauan Riau",
+      "a": 41,
+      "b": 48
+     },
+     {
+      "label": "Sulawesi Utara",
+      "a": 41,
+      "b": 35
+     },
+     {
+      "label": "Jambi",
+      "a": 40,
+      "b": 38
+     },
+     {
+      "label": "Maluku",
+      "a": 36,
+      "b": 32
+     },
+     {
+      "label": "Bengkulu",
+      "a": 35,
+      "b": 38
+     },
+     {
+      "label": "Kalimantan Utara",
+      "a": 33,
+      "b": 40
+     },
+     {
+      "label": "Bangka Belitung",
+      "a": 31,
+      "b": 37
+     },
+     {
+      "label": "Sulawesi Tengah",
+      "a": 29,
+      "b": 39
+     }
+    ],
+    "ringkas": {
+     "nilai": 20
+    }
+   }
+  },
+  "lp-tt-proyek-layak": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "pmw",
+      "judul": {
+       "id": "MW layak (%)",
+       "en": "Viable MW (%)",
+       "zh": "可行装机占比(%)"
+      },
+      "d": 0
+     },
+     {
+      "k": "mwl",
+      "judul": {
+       "id": "MW layak",
+       "en": "Viable MW",
+       "zh": "可行MW"
+      },
+      "d": 0
+     },
+     {
+      "k": "mw",
+      "judul": {
+       "id": "MW diuji",
+       "en": "MW tested",
+       "zh": "评估MW"
+      },
+      "d": 0
+     },
+     {
+      "k": "nl",
+      "judul": {
+       "id": "Proyek layak",
+       "en": "Viable projects",
+       "zh": "可行项目"
+      },
+      "d": 0
+     },
+     {
+      "k": "n",
+      "judul": {
+       "id": "Proyek diuji",
+       "en": "Projects tested",
+       "zh": "评估项目"
+      },
+      "d": 0
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Hidro",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "pmw": 66,
+      "mwl": 1953,
+      "mw": 2981,
+      "nl": 23,
+      "n": 32
+     },
+     {
+      "label": {
+       "id": "Biomassa",
+       "en": "Biomass",
+       "zh": "生物质"
+      },
+      "pmw": 51,
+      "mwl": 68,
+      "mw": 133,
+      "nl": 14,
+      "n": 19
+     },
+     {
+      "label": {
+       "id": "Minihidro",
+       "en": "Mini hydro",
+       "zh": "小水电"
+      },
+      "pmw": 50,
+      "mwl": 365,
+      "mw": 725,
+      "nl": 55,
+      "n": 134
+     },
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "太阳能"
+      },
+      "pmw": 19,
+      "mwl": 110,
+      "mw": 581,
+      "nl": 12,
+      "n": 30
+     },
+     {
+      "label": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风能"
+      },
+      "pmw": 0,
+      "mwl": 0,
+      "mw": 1448,
+      "nl": 0,
+      "n": 19
+     },
+     {
+      "label": {
+       "id": "Biogas",
+       "en": "Biogas",
+       "zh": "沼气"
+      },
+      "pmw": 0,
+      "mwl": 0,
+      "mw": 17,
+      "nl": 0,
+      "n": 8
+     }
+    ],
+    "ringkas": {
+     "nilai": 42
+    }
+   }
+  }
+ }
+}

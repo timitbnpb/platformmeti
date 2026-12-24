@@ -63,7 +63,7 @@ Singkatan: KP = KEPUTUSAN-METI, GD = GRAND-DESIGN, DT = DESAIN-TEKNIS, KPV = KEA
 | K-I9 | KPV §2.10 vs DT §8.3 vs matriks KPV §1 | KPV §2.10: tombol dummy "tidak menulis ke server"; matriks KPV: SA bisa T baris dummy; DT §8.3: `POST /api/admin/dummy/:halaman` menulis `dummy = 1`. | Untuk infrastruktur: staging DIISI lewat tombol dummy server (DT §8.3) dan produksi hanya SA. Tolong sesi induk memilih satu bunyi. | Memengaruhi §2.4 dan §14. |
 | K-I10 | KP C-31, repo publik | C-31 bawaan "tertutup di organisasi" tetapi repo `timitbnpb/platformmeti` PUBLIK. | Repo publik tanpa `LICENSE` berarti semua hak dicadangkan penulis, tetapi tampak terbuka. Putuskan: tetap publik (branch protection dan Environments gratis, §3.3) atau privat (butuh paket GitHub berbayar untuk fitur sama) `(verifikasi)`. Bawaan INFRA: tetap publik, README memuat pernyataan hak cipta METI sampai C-31 dijawab. | Pertanyaan C-42. |
 | K-I11 | TK §5 jalur kerja | `scripts/**` milik jalur P (pipa); `.github/**` dan `wrangler.jsonc` tidak punya pemilik jelas selain JM-A02 (mekanik). | Pemilik tunggal untuk `.github/**`, `wrangler.jsonc`, `package.json`, `.nvmrc`, dan `scripts/rilis/**` adalah jalur M (mekanik). `scripts/panen/**` dan `scripts/potret/**` tetap jalur P. | Perbarui TK §5 dan roster. |
-| K-I12 | KP C-06 | Bawaan "akun lu dulu". Fakta baru: akun adalah "Timitbnpb@gmail.com's Account" milik tim IT BNPB. | Boleh untuk purwarupa (T0). Data METI nyata (T1 ke atas) di akun yang dikuasai METI. Ditanyakan di C-48. | OP §8.2 dan §12. |
+| K-I12 | KP C-06 | Bawaan "akun lu dulu". Fakta baru: akun adalah "[surel disamarkan]'s Account" milik tim IT BNPB. | Boleh untuk purwarupa (T0). Data METI nyata (T1 ke atas) di akun yang dikuasai METI. Ditanyakan di C-48. | OP §8.2 dan §12. |
 
 ---
 
@@ -75,7 +75,7 @@ Kolom "Bayar" mengikuti angka R6 §4.1 dan OP §5.1; semua harga berbayar `(veri
 
 | Sumber daya | Nama | Binding atau jenis | Ling. | Pemilik | Free | Paid | Batas dan pemicu naik |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Akun Cloudflare | "Timitbnpb@gmail.com's Account" | akun | S P | PEMILIK, serah ke METI (§12) | gratis | n/a | Anggota akun dan 2FA wajib (§6.1) |
+| Akun Cloudflare | "[surel disamarkan]'s Account" | akun | S P | PEMILIK, serah ke METI (§12) | gratis | n/a | Anggota akun dan 2FA wajib (§6.1) |
 | Worker | `platformmeti` | Worker + static assets | P | DEV | 100.000 permintaan per hari, CPU 10 ms, 50 subrequest, 128 MB | USD 5 per bulan, tanpa batas harian, CPU jauh lebih besar `(verifikasi)` | Naik bila rata-rata > 60.000 permintaan per hari 3 hari berturut, atau login > 10 ms CPU (ADR-04), atau sebelum T2 (§8.4) |
 | Worker | `platformmeti-staging` | Worker | S | DEV | Memakai kuota akun yang SAMA (100.000 per hari dibagi bersama) | sama | Uji beban tidak dijalankan di staging Free |
 | Static assets | `ASSETS` | di Worker | S P | DEV | Permintaan aset statis tidak dihitung sebagai permintaan Worker bila Worker tidak dipanggil `(verifikasi)`; 20.000 berkas, 25 MiB per berkas `(verifikasi)` | batas lebih besar | Gerbang plafon 15.000 berkas dan 25 MB total (R10 §1.6) |

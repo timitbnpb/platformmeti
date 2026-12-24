@@ -46,7 +46,7 @@ const pihakHtml = (p) => {
   const n = `<span class="tr3-pn">${logoSel(p)}${bendera(p.negara, 16)}<span>${esc(p.nama)}</span></span>`;
   return p.org_id ? `<a class="tr3-pt" href="/o/${esc(p.org_id)}">${n}</a>` : n;
 };
-const proyekHtml = (r) => r.proyek_id.length ? r.proyek_id.map((id) => `<a class="ih-tautan tr3-pj" href="/p/${esc(id)}">${esc(id)}</a>`).join(" ") : "";
+const proyekHtml = (r) => r.proyek_id.length ? r.proyek_id.map((id, i) => `<a class="ih-tautan tr3-pj" href="/p/${esc(id)}">${esc(r.proyek_nama?.[i] || t("tr3.proyek"))}</a>`).join(" ") : "";
 document.addEventListener("error", (e) => { const i = e.target; if (i?.tagName === "IMG" && i.classList.contains("tr3-lg")) i.remove(); }, true);
 
 /* ---------- agregasi ---------- */
@@ -204,7 +204,7 @@ const nilaiSel = (r) => {
 const transaksiSel = (r) => {
   const urut = ["pembeli", "penjual", "penerbit", "penerima", "pendana", "investor", "mitra"], per = Object.groupBy(r.pihak, p => p.peran);
   const baris2 = urut.filter((k) => per[k]).slice(0, 3).map((k) => `<span class="tr3-pr"><em>${esc(t("tr3.p." + k))}</em><span>${per[k].slice(0, 3).map(pihakHtml).join("")}${per[k].length > 3 ? `<small>+${per[k].length - 3} ${esc(t("tr3.pihak_lain"))}</small>` : ""}</span></span>`).join("");
-  return `<div class="tr3-tx"><b>${esc(r.aset)}</b>${proyekHtml(r) ? `<span class="tr3-pjs">${proyekHtml(r)}</span>` : ""}${baris2}</div>`;
+  return `<div class="tr3-tx"><b>${esc(r.aset)}</b>${proyekHtml(r) ? `<span class="tr3-pjs">${proyekHtml(r)}</span>` : ""}${r.keterangan ? `<small>${esc(r.keterangan)}</small>` : ""}${baris2}</div>`;
 };
 const sumberSel = (r) => `<span class="tr3-sm"><a class="ih-tautan tr3-src" href="${esc(r.sumber.url)}" target="_blank" rel="noopener noreferrer" title="${esc(r.sumber.judul)}">${esc(r.sumber.penerbit)}</a>${buktiHtml(r.tingkat_bukti, { sumber: r.sumber.penerbit, tanggal: r.tanggal_ambil })}</span>`;
 function tb() {

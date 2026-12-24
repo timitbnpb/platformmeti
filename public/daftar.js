@@ -15,6 +15,8 @@ const isi = $("dft-isi");
 // Tarif resmi bersumber (public/data/keanggotaan.json): 6 kategori, manfaat, dokumen.
 const D = await fetch("/data/keanggotaan.json").then((r) => (r.ok ? r.json() : null)).catch(() => null) || { kategori: [], manfaat: [], dokumen: [], sumber: {} };
 const KAT = D.kategori, kat = (k) => KAT.find((x) => x.kode === k);
+const KEBIJAKAN = "https://metiires.or.id/policy";
+const sebelumHtml = () => `<div class="dft-info">${ikon("info", 18)}<div><b ${tx("dft.sbl.j")}>${esc(t("dft.sbl.j"))}</b><ul>${[1, 2, 3].map((n) => `<li data-i18n="dft.sbl.${esc(n)}">${esc(t("dft.sbl." + n))}</li>`).join("")}</ul><a href="${esc(KEBIJAKAN)}/membership" target="_blank" rel="noopener noreferrer" ${tx("jm.kaki.kebijakan")}>${esc(t("jm.kaki.kebijakan"))}</a></div></div>`;
 const L = (o) => (o && (o[bahasaData()] ?? o.id)) || "";
 const IK_LANGKAH = ["topik", "ubah", "kartu", "unduh", "perisai"];
 const ukuran = (b) => (b >= 1048576 ? angka(b / 1048576, { desimal: 1 }) + " MB" : angka(Math.round(b / 1024)) + " KB");
@@ -66,6 +68,8 @@ function bentuk() {
       <p class="dft-sub" ${tx("dft.foto")}>${esc(t("dft.foto"))}</p>
       ${unggahHtml({ id: "foto", terima: "image/jpeg,image/png,image/webp", maks: 2 * 1024 * 1024, bantu: t("dft.foto.bantu"), ikon: "gambar" })}
       <label class="jm-cek dft-setuju"><input type="checkbox" id="setuju" required>${ikon("perisai", 18)}<span ${tx("dft.setuju")}>${esc(t("dft.setuju"))}</span></label>
+      <p class="dft-kecil"><a href="${esc(KEBIJAKAN)}" target="_blank" rel="noopener noreferrer" ${tx("dft.privasi")}>${esc(t("dft.privasi"))}</a></p>
+      ${sebelumHtml()}
       <p class="dft-info">${ikon("info", 18)}<span ${tx("dft.tanpa_nik")}>${esc(t("dft.tanpa_nik"))}</span></p>
       <input class="dft-madu" type="text" id="situs_web" name="situs_web" tabindex="-1" autocomplete="off" aria-hidden="true">
     </fieldset>
@@ -162,7 +166,7 @@ async function lacak(token) {
     <section class="dft-blok"><h2>${ikon("kartu", 20)}<span ${tx("dft.iuran")}>${esc(t("dft.iuran"))}</span></h2>
       <p class="dft-besar">${p.iuran ? esc(rupiah(p.iuran)) : esc(t("dft.iuran.kosong"))} ${pil("dft.bayar." + p.bayar, by)}</p>
       <p class="dft-kecil">${esc(L(kat(p.jenis)?.nama))}${kat(p.jenis)?.iuran_tahunan ? `, ${esc(t("dft.tahunan.nilai", { n: rupiah(kat(p.jenis).iuran_tahunan) }))}` : ""}</p>
-      ${p.status === "ditolak" ? "" : rek}
+      ${p.status === "ditolak" ? "" : (bisaBayar ? sebelumHtml() : "") + rek}
       ${bisaBayar ? `<div id="dft-pesan" aria-live="polite"></div>${unggahHtml({ id: "bukti", terima: "image/jpeg,image/png,image/webp,application/pdf", maks: 5 * 1024 * 1024, bantu: t("dft.bukti.bantu", { n: d.bukti_maks }), ikon: "unduh" })}
         <div class="dft-aksi"><button type="button" class="jm-tbl jm-tbl-utama" id="dft-unggah" disabled>${ikon("unduh", 18)}<span ${tx("dft.bukti.kirim")}>${esc(t("dft.bukti.kirim"))}</span></button>${d.online ? `<button type="button" class="jm-tbl" id="dft-online">${ikon("kartu", 18)}<span ${tx("dft.online")}>${esc(t("dft.online"))}</span></button>` : ""}</div>` : ""}
       ${bukti}</section></div>

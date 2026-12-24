@@ -19,9 +19,9 @@ async function muatKatalog(env, req) {
     if (!r.ok) throw new Galat("layanan");
     try { return await r.json(); } catch { throw new Galat("layanan"); }
   };
-  const [dasar, ulasan] = await Promise.all([ambil("/data/pustaka.json"), ambil("/data/pustaka_ulasan.json").catch(() => ({ dokumen: [], ulasan: {} }))]);
+  const [dasar, ulasan, laporan] = await Promise.all([ambil("/data/pustaka.json"), ambil("/data/pustaka_ulasan.json").catch(() => ({ dokumen: [], ulasan: {} })), ambil("/data/pustaka_laporan.json").catch(() => ({ dokumen: [] }))]);
   const peta = new Map();
-  for (const d of [...(dasar.baris || []), ...(ulasan.dokumen || [])]) {
+  for (const d of [...(dasar.baris || []), ...(ulasan.dokumen || []), ...(laporan.dokumen || [])]) {
     if (d.lapis !== "publik" || d.rahasia) continue; // hanya lapis publik; rahasia tak pernah dilayani
     const u = ulasan.ulasan?.[d.id] || {};
     const berkas = (u.berkas || (d.format ? [{ id: "utama", nama: null, format: d.format, ukuran: d.ukuran ?? null, halaman: d.halaman ?? null, r2: false }] : [])).map((b) => ({ ...b }));

@@ -27,16 +27,16 @@
   },
   {
    "label": {
-    "id": "Permintaan hidrogen Indonesia (2024)",
-    "en": "Indonesia hydrogen demand (2024)"
+    "id": "Konsumsi hidrogen Indonesia (ESDM)",
+    "en": "Indonesia hydrogen consumption (MEMR)"
    },
-   "nilai": 4,
-   "d": 0,
+   "nilai": 1.75,
+   "d": 2,
    "satuan": {
     "id": "juta ton per tahun",
     "en": "million tonnes a year"
    },
-   "sumber": "dpr",
+   "sumber": "esdm175",
    "est": false
   },
   {
@@ -84,8 +84,8 @@
  ],
  "penting": [
   {
-   "id": "PLN memiliki 22 pabrik hidrogen hijau (sekitar 203 ton per tahun), sekitar 0,005 persen dari permintaan 4 juta ton.",
-   "en": "PLN has 22 green hydrogen plants (about 203 tonnes a year), about 0.005 percent of the 4 million tonne demand."
+   "id": "PLN memiliki 22 pabrik hidrogen hijau (sekitar 203 ton per tahun), sekitar 0,012 persen dari konsumsi 1,75 juta ton.",
+   "en": "PLN has 22 green hydrogen plants (about 203 tonnes a year), about 0.012 percent of the 1.75 million tonne consumption."
   },
   {
    "id": "DPR mencatat belum ada insentif fiskal, standar sertifikasi, atau kewajiban pemanfaatan; biaya produksi USD 4,3 sampai 8,3 per kg.",
@@ -97,8 +97,8 @@
   }
  ],
  "posisi": {
-  "id": "Indonesia adalah pasar hidrogen terbesar di Asia Tenggara (35 persen permintaan kawasan) tetapi produksi hijaunya masih skala demonstrasi.",
-  "en": "Indonesia is the largest hydrogen market in Southeast Asia (35 percent of regional demand) but its green production is still demonstration scale."
+  "id": "Indonesia adalah pasar hidrogen terbesar di Asia Tenggara (lebih dari sepertiga permintaan kawasan menurut IEA) tetapi produksi hijaunya masih skala demonstrasi.",
+  "en": "Indonesia is the largest hydrogen market in Southeast Asia (over a third of regional demand per the IEA) but its green production is still demonstration scale."
  },
  "sumber": {
   "ed": {
@@ -109,7 +109,7 @@
    "bukti": "editorial"
   },
   "proyek": {
-   "judul": "Direktori METI: proyek (public/data/proyek.json, RUPTL 2025-2034, GEM, OSM, media)",
+   "judul": "Direktori METI: proyek (RUPTL 2025-2034, GEM, OSM, media)",
    "penerbit": "METI",
    "url": "https://platformmeti.timitbnpb.workers.dev",
    "tanggal": "2026-11-07",
@@ -117,7 +117,7 @@
    "bukti": "via-pihak-ketiga"
   },
   "regul": {
-   "judul": "Basis regulasi METI (public/data/regulasi.json, naskah BPK JDIH)",
+   "judul": "Basis regulasi METI (naskah BPK JDIH)",
    "penerbit": "BPK JDIH, METI",
    "url": "https://peraturan.bpk.go.id/",
    "tanggal": "2026-11-07",
@@ -125,7 +125,7 @@
    "bukti": "resmi"
   },
   "pendanaan": {
-   "judul": "Basis pendanaan METI (public/data/pendanaan.json: skema dan proyek pendana)",
+   "judul": "Basis pendanaan METI (skema dan proyek pendana)",
    "penerbit": "METI, ADB, World Bank, AIIB dan lain-lain",
    "url": "https://www.adb.org/projects",
    "tanggal": "2026-11-08",
@@ -133,7 +133,7 @@
    "bukti": "via-pihak-ketiga"
   },
   "ruuebet": {
-   "judul": "Pelacak RUU EBET di arsip METI (public/data/kebijakan_info.json; situs DPR melarang perayap sehingga tahap bukan dari DPR)",
+   "judul": "Pelacak RUU EBET di arsip METI (situs DPR melarang perayap sehingga tahap bukan dari DPR)",
    "penerbit": "METI, Liputan6",
    "url": "https://www.liputan6.com/bisnis/read/6312024/meti-minta-ruu-ebet-segera-disahkan",
    "tanggal": "2026-09-08",
@@ -156,13 +156,13 @@
    "tahun": 2023,
    "bukti": "resmi"
   },
-  "mcantara": {
-   "judul": "Pertama di Indonesia, PLN produksi green hydrogen 100 persen dari EBT kapasitas 51 ton per tahun",
-   "penerbit": "Antara Babel",
-   "url": "https://babel.antaranews.com/berita/373428/pertama-di-indonesia-pln-produksi-green-hydrogen-100-persen-dari-ebt-kapasitas-51-ton-per-tahun",
-   "tanggal": "2023-10-10",
+  "mcesdm": {
+   "judul": "Green Hydrogen Plant Pertama di Indonesia Resmi Beroperasi",
+   "penerbit": "Kementerian ESDM",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/green-hydrogen-plant-pertama-di-indonesia-resmi-beroperasi",
+   "tanggal": "2023-10-11",
    "tahun": 2023,
-   "bukti": "media"
+   "bukti": "resmi"
   },
   "ghp21": {
    "judul": "PLN resmikan 21 unit green hydrogen plant (sekitar 191 sampai 199 ton per tahun menurut judul dan ringkasan berbeda)",
@@ -203,6 +203,22 @@
    "tanggal": "2026-01-01",
    "tahun": 2026,
    "bukti": "media"
+  },
+  "esdm175": {
+   "judul": "Konsumsi hidrogen di RI capai 1,75 juta ton per tahun, pupuk pengguna tertinggi (Wakil Menteri ESDM, GHES, 10 Februari 2026)",
+   "penerbit": "IDXChannel",
+   "url": "https://www.idxchannel.com/economics/konsumsi-hidrogen-di-ri-capai-175-juta-ton-per-tahun-industri-pupuk-pengguna-tertinggi",
+   "tanggal": "2026-02-11",
+   "tahun": 2026,
+   "bukti": "media"
+  },
+  "rhanp": {
+   "judul": "Paparan Kementerian ESDM (Ditjen EBTKE): peta jalan hidrogen dan amonia nasional (permintaan 11,7 juta ton pada 2060; tahap 2025-2034, 2035-2045, 2045-2060)",
+   "penerbit": "Kementerian ESDM, dimuat IESR",
+   "url": "https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf",
+   "tanggal": "2025-09-01",
+   "tahun": 2025,
+   "bukti": "resmi"
   },
   "ibp": {
    "judul": "Government outlines hydrogen adoption plan through 2060 (target 9,9 Mtpa pada 2060 menurut data ESDM; angka lain 11,7 juta ton dalam draf peta jalan)",
@@ -328,7 +344,7 @@
    "bukti": "resmi"
   },
   "jm_izin": {
-   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (public/data/izin_kontrak.json; Permen ESDM 11/2021, 2/2024)",
+   "judul": "Izin dan kontrak listrik EBT: IUPTLU 30 tahun, IUPTLS 10 tahun, ambang 500 kW (Permen ESDM 11/2021, 2/2024)",
    "penerbit": "Pemerintah RI via BPK JDIH",
    "url": "https://peraturan.bpk.go.id/Details/175261",
    "tanggal": "2026-11-07",
@@ -344,7 +360,7 @@
    "bukti": "editorial"
   },
   "jm_tarif": {
-   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional (public/data/plts_atap_hitung.json, biaya_listrik.json)",
+   "judul": "Tarif tenaga listrik PLN triwulan dan BPP nasional",
    "penerbit": "Kementerian ESDM dan PLN",
    "url": "https://www.esdm.go.id/",
    "tanggal": "2026-11-08",
@@ -352,7 +368,7 @@
    "bukti": "resmi"
   },
   "jm_biaya": {
-   "judul": "Biaya bangun per teknologi dan skala (public/data/biaya_bangun.json)",
+   "judul": "Biaya bangun per teknologi dan skala",
    "penerbit": "METI",
    "url": "https://platformmeti.timitbnpb.workers.dev/data",
    "tanggal": "2026-11-08",
@@ -401,8 +417,8 @@
       "en": "How much hydrogen does Indonesia use?"
      },
      "j": {
-      "id": "Sekitar 4 juta ton per tahun pada 2024 menurut DPR; produksi hijau PLN sekitar 0.0051 persen dari itu (hitung sendiri).",
-      "en": "About 4 million tonnes a year in 2024 per the DPR; PLN green output is about 0.0051 percent of that (own calculation)."
+      "id": "Sekitar 1,75 juta ton per tahun menurut Kementerian ESDM (Februari 2026), 88 persen untuk urea; produksi hijau PLN sekitar 0.012 persen dari itu (hitung sendiri). Angka lain: IEA memperkirakan sekitar 1,4 juta ton (2024), sedangkan ringkasan DPR menulis 4 juta ton, yang menurut IEA adalah total Asia Tenggara.",
+      "en": "About 1.75 million tonnes a year per the Energy Ministry (February 2026), 88 percent for urea; PLN green output is about 0.012 percent of that (own calculation). Other figures: the IEA puts it at about 1.4 million tonnes (2024), while a DPR brief says 4 million tonnes, which per the IEA is the Southeast Asian total."
      },
      "bab": 5
     },
@@ -423,8 +439,8 @@
       "en": "What is the government plan?"
      },
      "j": {
-      "id": "Strategi Hidrogen Nasional diluncurkan Desember 2023, dan Roadmap Hidrogen dan Amonia Nasional (RHAN) 2025 membagi tiga tahap: inisiasi 2025-2030, integrasi 2031-2044, akselerasi 2045-2060.",
-      "en": "The National Hydrogen Strategy was launched in December 2023, and the 2025 National Hydrogen and Ammonia Roadmap (RHAN) has three stages: initiation 2025-2030, integration 2031-2044, acceleration 2045-2060."
+      "id": "Strategi Hidrogen Nasional diluncurkan Desember 2023, dan Roadmap Hidrogen dan Amonia Nasional (RHAN) 2025 membagi tiga tahap: inisiasi 2025-2034, integrasi 2035-2045, akselerasi 2045-2060.",
+      "en": "The National Hydrogen Strategy was launched in December 2023, and the 2025 National Hydrogen and Ammonia Roadmap (RHAN) has three stages: initiation 2025-2034, integration 2035-2045, acceleration 2045-2060."
      },
      "bab": 30
     },
@@ -456,8 +472,8 @@
       "en": "Why are hydrogen projects cancelled abroad?"
      },
      "j": {
-      "id": "Contoh Australia: Fortescue membatalkan dua proyek pada Juli 2025, BP keluar dari hub 26 GW, dan proyek Townsville dihentikan karena tidak menemukan pembeli. Lihat bab 40.",
-      "en": "Australian examples: Fortescue cancelled two projects in July 2025, BP exited a 26 GW hub, and the Townsville project was scrapped for lack of buyers. See chapter 40."
+      "id": "Contoh Australia: Fortescue membatalkan dua proyek pada Juli 2025, BP keluar dari hub 26 GW, dan proyek Townsville dihentikan karena tidak menemukan pembeli. Lihat bab “Proyek gagal, mangkrak, atau mundur”.",
+      "en": "Australian examples: Fortescue cancelled two projects in July 2025, BP exited a 26 GW hub, and the Townsville project was scrapped for lack of buyers. See the chapter “Failed, stalled, or delayed projects”."
      },
      "bab": 10
     },
@@ -467,10 +483,10 @@
       "en": "What is Indonesian hydrogen demand per the IEA?"
      },
      "j": {
-      "id": "IEA Global Hydrogen Review 2025 mencatat permintaan Asia Tenggara 4 Mt pada 2024 dan Indonesia lebih dari sepertiganya, kira-kira 1.3 Mt (EST). Angka ini lebih kecil daripada 4 juta ton yang dikutip DPR untuk Indonesia; selisihnya belum direkonsiliasi dan perlu dicek ke sumber DPR.",
-      "en": "The IEA Global Hydrogen Review 2025 records Southeast Asian demand of 4 Mt in 2024 with Indonesia over a third, roughly 1.3 Mt (EST). That is lower than the 4 million tonnes cited by the DPR for Indonesia; the gap has not been reconciled and the DPR source should be checked."
+      "id": "IEA Global Hydrogen Review 2025 mencatat permintaan Asia Tenggara 4 Mt pada 2024 dan Indonesia lebih dari sepertiganya, kira-kira 1,3 Mt atau lebih (EST). Angka utama di halaman ini adalah 1,75 juta ton per tahun dari Kementerian ESDM. Angka 4 juta ton yang ditulis ringkasan DPR untuk Indonesia sama dengan total Asia Tenggara menurut IEA.",
+      "en": "The IEA Global Hydrogen Review 2025 records Southeast Asian demand of 4 Mt in 2024 with Indonesia over a third, roughly 1.3 Mt or more (EST). The main figure on this page is 1.75 million tonnes a year from the Energy Ministry. The 4 million tonnes a DPR brief gives for Indonesia equals the IEA total for Southeast Asia."
      },
-     "bab": 20
+     "bab": 27
     },
     {
      "t": {
@@ -489,8 +505,8 @@
       "en": "How much electricity does green hydrogen need?"
      },
      "j": {
-      "id": "Sekitar 50 sampai 55 kWh per kg di sistem elektroliser. Bila seluruh 1.3 Mt permintaan Indonesia dihijaukan, dibutuhkan sekitar 0 TWh per tahun, 0 persen dari seluruh listrik Indonesia 2024 (371.54 TWh) (EST).",
-      "en": "About 50 to 55 kWh per kg at system level. Greening all 1.3 Mt of Indonesian demand would need about 0 TWh a year, 0 percent of all Indonesian electricity in 2024 (371.54 TWh) (EST)."
+      "id": "Sekitar 50 sampai 55 kWh per kg di sistem elektroliser. Bila seluruh 1,75 Mt konsumsi Indonesia dihijaukan, dibutuhkan sekitar 0 TWh per tahun, 0 persen dari seluruh listrik Indonesia 2024 (371,54 TWh) (EST).",
+      "en": "About 50 to 55 kWh per kg at system level. Greening all 1.75 Mt of Indonesian consumption would need about 0 TWh a year, 0 percent of all Indonesian electricity in 2024 (371.54 TWh) (EST)."
      },
      "bab": 5
     },
@@ -544,8 +560,8 @@
       "en": "Can hydrogen be burned in coal and gas plants?"
      },
      "j": {
-      "id": "RHAN menargetkan co-firing hidrogen 60 persen di PLTG pada 2045 dan pembangkit hidrogen murni 25,3 GW pada 2060 (bab 30); amonia dapat dicampur di PLTU. Keduanya masih tahap uji.",
-      "en": "The RHAN targets 60 percent hydrogen co-firing in gas turbines by 2045 and 25.3 GW of pure hydrogen power by 2060 (chapter 30); ammonia can be blended in coal plants. Both are still at trial stage."
+      "id": "RHAN menargetkan co-firing hidrogen 60 persen di PLTG pada 2045 dan pembangkit hidrogen murni 25,3 GW pada 2060 (bab “Proyeksi dan skenario”); amonia dapat dicampur di PLTU. Keduanya masih tahap uji.",
+      "en": "The RHAN targets 60 percent hydrogen co-firing in gas turbines by 2045 and 25.3 GW of pure hydrogen power by 2060 (the chapter “Projections and scenarios”); ammonia can be blended in coal plants. Both are still at trial stage."
      },
      "bab": 30
     }
@@ -900,8 +916,8 @@
    ],
    "paragraf": [
     {
-     "id": "Hidrogen penting untuk sektor yang sulit dilistrikkan langsung: kilang, pupuk, baja, dan transportasi berat. Permintaan Indonesia sekitar 4 juta ton per tahun menurut DPR, hampir seluruhnya hidrogen yang belum hijau.",
-     "en": "Hydrogen matters for sectors hard to electrify directly: refineries, fertiliser, steel and heavy transport. Indonesian demand is about 4 million tonnes a year per the DPR, almost all of it not yet green."
+     "id": "Hidrogen penting untuk sektor yang sulit dilistrikkan langsung: kilang, pupuk, baja, dan transportasi berat. Konsumsi Indonesia sekitar 1,75 juta ton per tahun menurut ESDM, hampir seluruhnya hidrogen yang belum hijau.",
+     "en": "Hydrogen matters for sectors hard to electrify directly: refineries, fertiliser, steel and heavy transport. Indonesian consumption is about 1.75 million tonnes a year per the Energy Ministry, almost all of it not yet green."
     },
     {
      "id": "Pasokan hijau Indonesia baru dimulai: PLN memulai dengan 51 ton per tahun di Muara Karang dan kini memiliki jaringan 22 GHP dengan sekitar 203 ton per tahun serta stasiun pengisian Senayan.",
@@ -961,15 +977,15 @@
    ],
    "contoh": [
     {
-     "id": "PLN 203 ton per tahun setara sekitar 6.8 GWh energi hidrogen; NEOM 600 ton per hari setara sekitar 20 GWh per hari atau 7.3 TWh per tahun bila penuh (EST, hitung sendiri).",
+     "id": "PLN 203 ton per tahun setara sekitar 6,8 GWh energi hidrogen; NEOM 600 ton per hari setara sekitar 20 GWh per hari atau 7,3 TWh per tahun bila penuh (EST, hitung sendiri).",
      "en": "PLN's 203 tonnes a year equals about 6.8 GWh of hydrogen energy; NEOM at 600 tonnes a day is about 20 GWh a day or 7.3 TWh a year at full output (EST, own calculation)."
     },
     {
-     "id": "Ulubelu 100 kg per hari berarti sekitar 36.5 ton per tahun bila beroperasi penuh (EST).",
+     "id": "Ulubelu 100 kg per hari berarti sekitar 36,5 ton per tahun bila beroperasi penuh (EST).",
      "en": "Ulubelu at 100 kg a day is about 36.5 tonnes a year at full operation (EST)."
     },
     {
-     "id": "Dengan asumsi hipotesis konsumsi 50 kWh per kg dan listrik 5 sen USD per kWh, komponen listrik sekitar USD 2.5 per kg; sisanya modal dan operasi menjelaskan LCOH USD 4,3 sampai 8,3 yang dicatat DPR (EST, konsumsi 50 kWh per kg adalah asumsi).",
+     "id": "Dengan asumsi hipotesis konsumsi 50 kWh per kg dan listrik 5 sen USD per kWh, komponen listrik sekitar USD 2,5 per kg; sisanya modal dan operasi menjelaskan LCOH USD 4,3 sampai 8,3 yang dicatat DPR (EST, konsumsi 50 kWh per kg adalah asumsi).",
      "en": "Assuming a hypothetical 50 kWh per kg and power at 5 US cents per kWh, the electricity component is about USD 2.5 per kg; capital and operations explain the USD 4.3 to 8.3 LCOH the DPR records (EST, 50 kWh per kg is an assumption)."
     },
     {
@@ -977,11 +993,11 @@
      "en": "A hypothetical 100 MW electrolyser at a 50 percent capacity factor (solar) and 55 kWh per kg gives 7964 tonnes of hydrogen a year (EST). Compare PLN's roughly 203 tonnes a year from 22 plants."
     },
     {
-     "id": "Untuk 1 juta ton amonia per tahun dibutuhkan sekitar 176 ribu ton hidrogen; pada 55 kWh per kg itu 9.7 TWh listrik (EST).",
+     "id": "Untuk 1 juta ton amonia per tahun dibutuhkan sekitar 176 ribu ton hidrogen; pada 55 kWh per kg itu 9,7 TWh listrik (EST).",
      "en": "One million tonnes of ammonia a year needs about 176 thousand tonnes of hydrogen; at 55 kWh per kg that is 9.7 TWh of electricity (EST)."
     },
     {
-     "id": "Biaya instal elektroliser di luar Tiongkok USD 2.000 sampai 2.600 per kW (IEA 2024). Pada 100 MW itu USD 200 sampai 260 juta, setara USD 2.9 sampai 3.8 per kg hanya dari biaya modal (EST, anuitas 0,1168 hipotesis, di luar listrik).",
+     "id": "Biaya instal elektroliser di luar Tiongkok USD 2.000 sampai 2.600 per kW (IEA 2024). Pada 100 MW itu USD 200 sampai 260 juta, setara USD 2,9 sampai 3,8 per kg hanya dari biaya modal (EST, anuitas 0,1168 hipotesis, di luar listrik).",
      "en": "Electrolyser installed cost outside China is USD 2,000 to 2,600 per kW (IEA 2024). At 100 MW that is USD 200 to 260 million, or USD 2.9 to 3.8 per kg from capital alone (EST, hypothetical annuity 0.1168, excluding power)."
     }
    ]
@@ -1317,7 +1333,7 @@
      },
      "proyek": 93,
      "u": "/o/su_ed074ff5",
-     "mw": 8039
+     "mw": 7639
     },
     {
      "nama": "PT PLN Indonesia Power",
@@ -1506,15 +1522,6 @@
      "mw": 0
     },
     {
-     "nama": "PT Pertamina Power Indonesia",
-     "id": "en_b4b69f8dcc",
-     "kategori": "Swasta",
-     "peran": "pengembang",
-     "proyek": 0,
-     "u": "/o/en_b4b69f8dcc",
-     "mw": 0
-    },
-    {
      "nama": "Pupuk Indonesia",
      "id": "en_5455f1bbf9",
      "kategori": "BUMN",
@@ -1590,16 +1597,16 @@
    ],
    "paragraf": [
     {
-     "id": "Pasar hidrogen Indonesia besar tetapi belum hijau: permintaan sekitar 4 juta ton per tahun (35 persen dari Asia Tenggara) menurut DPR, dibanding produksi hijau PLN sekitar 203 ton per tahun (0.0051 persen, EST).",
-     "en": "The Indonesian hydrogen market is large but not green: demand of about 4 million tonnes a year (35 percent of Southeast Asia) per the DPR, versus PLN green production of about 203 tonnes a year (0.0051 percent, EST)."
+     "id": "Pasar hidrogen Indonesia besar tetapi belum hijau: konsumsi sekitar 1,75 juta ton per tahun menurut ESDM, dibanding produksi hijau PLN sekitar 203 ton per tahun (0.012 persen, EST).",
+     "en": "The Indonesian hydrogen market is large but not green: consumption of about 1.75 million tonnes a year per the Energy Ministry, versus PLN green production of about 203 tonnes a year (0.012 percent, EST)."
     },
     {
      "id": "Dari 203 ton, 128 ton dialokasikan untuk transportasi menurut Indonesia Business Post; sisanya untuk pendingin generator dan kebutuhan internal PLN. DPR mencatat belum ada kewajiban pemanfaatan hidrogen hijau di sektor tertentu sehingga pasar domestik belum berkembang.",
      "en": "Of the 203 tonnes, 128 are allocated to transport per Indonesia Business Post; the rest is for generator cooling and PLN internal needs. The DPR notes there is no mandatory use of green hydrogen in any sector so the domestic market has not developed."
     },
     {
-     "id": "Skala global: permintaan hampir 100 Mt pada 2024; hidrogen rendah emisi kurang dari 1 persen, tumbuh 10 persen setahun, menuju 1 Mt pada 2025 (IEA). Indonesia: produksi PLN 203 ton setara sekitar 0.0152 persen dari perkiraan permintaan 1.3 Mt (EST).",
-     "en": "Global scale: demand nearly 100 Mt in 2024; low-emissions hydrogen under 1 percent, growing 10 percent a year toward 1 Mt in 2025 (IEA). Indonesia: PLN output of 203 tonnes is about 0.0152 percent of the estimated 1.3 Mt demand (EST)."
+     "id": "Skala global: permintaan hampir 100 Mt pada 2024; hidrogen rendah emisi kurang dari 1 persen, tumbuh 10 persen setahun, menuju 1 Mt pada 2025 (IEA). Indonesia: produksi PLN 203 ton setara sekitar 0.012 persen dari konsumsi 1,75 Mt menurut ESDM (EST).",
+     "en": "Global scale: demand nearly 100 Mt in 2024; low-emissions hydrogen under 1 percent, growing 10 percent a year toward 1 Mt in 2025 (IEA). Indonesia: PLN output of 203 tonnes is about 0.012 percent of the 1.75 Mt consumption reported by the Energy Ministry (EST)."
     },
     {
      "id": "Jalur proyek: Asia Tenggara memiliki sekitar 480 ktpa proyek rendah emisi sampai 2030, lebih dari 90 persen di Indonesia dan Malaysia, dan hanya 6 persen telah FID (IEA). Dua proyek menyumbang hampir separuhnya.",
@@ -1610,8 +1617,8 @@
      "en": "Cost: the DPR records USD 4.3 to 8.3 per kg from solar, heading to about USD 2 per kg before 2040; the IEA records the gap with fossil hydrogen widened in 2023-2025 because of cheap gas and costly electrolysers but narrows toward 2030."
     },
     {
-     "id": "Peta jalan: RHAN 2025 membagi inisiasi 2025-2030, integrasi 2031-2044, akselerasi 2045-2060 dengan target permintaan 2060 antara 9,9 dan 11,7 juta ton per tahun (dua sumber berbeda).",
-     "en": "Roadmap: the 2025 RHAN splits initiation 2025-2030, integration 2031-2044 and acceleration 2045-2060 with 2060 demand targets between 9.9 and 11.7 million tonnes a year (two differing sources)."
+     "id": "Peta jalan: RHAN 2025 membagi inisiasi 2025-2034, integrasi 2035-2045, akselerasi 2045-2060 dengan permintaan 2060 sekitar 11,7 juta ton per tahun menurut paparan Kementerian ESDM (angka lain dalam pemberitaan 9,9 juta ton).",
+     "en": "Roadmap: the 2025 RHAN splits initiation 2025-2034, integration 2035-2045 and acceleration 2045-2060 with 2060 demand of about 11.7 million tonnes a year per an Energy Ministry presentation (press reports also cite 9.9 million)."
     }
    ]
   },
@@ -1669,8 +1676,8 @@
     {
      "dok": "RHAN 2025",
      "isi": {
-      "id": "Tiga tahap: 2025-2030, 2031-2044, 2045-2060; empat sektor (industri, transportasi, pembangkit, gas)",
-      "en": "Three stages: 2025-2030, 2031-2044, 2045-2060; four sectors (industry, transport, power, gas)"
+      "id": "Tiga tahap: 2025-2034, 2035-2045, 2045-2060; empat sektor (industri, transportasi, pembangkit, gas)",
+      "en": "Three stages: 2025-2034, 2035-2045, 2045-2060; four sectors (industry, transport, power, gas)"
      },
      "st": {
       "id": "peta jalan",
@@ -2180,8 +2187,8 @@
    ],
    "paragraf": [
     {
-     "id": "Produksi hijau Indonesia (203 ton per tahun) sekitar 1 persen dari rencana Kuqa (20.000 ton) dan jauh di bawah sehari NEOM (600 ton), namun Indonesia adalah pasar hidrogen terbesar di Asia Tenggara (35 persen dari permintaan kawasan menurut DPR).",
-     "en": "Indonesian green production (203 tonnes a year) is about 1 percent of the Kuqa plan (20,000 tonnes) and far below one NEOM day (600 tonnes), yet Indonesia is the largest hydrogen market in Southeast Asia (35 percent of regional demand per the DPR)."
+     "id": "Produksi hijau Indonesia (203 ton per tahun) sekitar 1 persen dari rencana Kuqa (20.000 ton) dan jauh di bawah sehari NEOM (600 ton), namun Indonesia adalah pasar hidrogen terbesar di Asia Tenggara (lebih dari sepertiga permintaan kawasan menurut IEA).",
+     "en": "Indonesian green production (203 tonnes a year) is about 1 percent of the Kuqa plan (20,000 tonnes) and far below one NEOM day (600 tonnes), yet Indonesia is the largest hydrogen market in Southeast Asia (over a third of regional demand per the IEA)."
     },
     {
      "id": "Analisis METI (Hipotesis): keunggulan Indonesia ada pada permintaan besar yang sudah ada (pupuk, kilang) dan sumber panas bumi yang stabil, bukan pada skala elektroliser saat ini.",
@@ -2473,12 +2480,13 @@
    "per": 8,
    "sumber": [
     "dpr",
+    "rhanp",
     "ibp",
     "ghes"
    ],
    "catatan": {
-    "id": "Dua angka permintaan 2060 berbeda antar sumber (9,9 dan 11,7 juta ton); keduanya dimuat tanpa memilih.",
-    "en": "Two 2060 demand numbers differ between sources (9.9 and 11.7 million tonnes); both are carried without choosing."
+    "id": "Angka utama permintaan 2060 adalah 11,7 juta ton dari paparan Kementerian ESDM; 9,9 juta ton adalah angka lain menurut pemberitaan.",
+    "en": "The main 2060 demand figure is 11.7 million tonnes from an Energy Ministry presentation; 9.9 million tonnes is another figure reported by the press."
    },
    "kolom": [
     {
@@ -2538,10 +2546,10 @@
     },
     {
      "d": {
-      "id": "Permintaan 2060 menurut Indonesia Business Post (data ESDM)",
-      "en": "2060 demand per Indonesia Business Post (ESDM data)"
+      "id": "Permintaan 2060 menurut paparan Kementerian ESDM",
+      "en": "2060 demand per an Energy Ministry presentation"
      },
-     "v": 9.9,
+     "v": 11.7,
      "sat": {
       "id": "juta ton per tahun",
       "en": "million tonnes a year"
@@ -2549,10 +2557,10 @@
     },
     {
      "d": {
-      "id": "Permintaan 2060 menurut draf peta jalan (Listrik Indonesia)",
-      "en": "2060 demand per roadmap draft (Listrik Indonesia)"
+      "id": "Permintaan 2060, angka lain menurut Indonesia Business Post",
+      "en": "2060 demand, another figure per Indonesia Business Post"
      },
-     "v": 11.7,
+     "v": 9.9,
      "sat": {
       "id": "juta ton per tahun",
       "en": "million tonnes a year"
@@ -2595,8 +2603,8 @@
      "en": "To watch: (1) Ulubelu pilot operation in 2026; (2) certification standard and hydrogen fiscal incentives; (3) RUU EBET deliberation; (4) NEOM commercial operation in 2027 as a scale test; (5) new cancellations or FIDs in Australia and Asia."
     },
     {
-     "id": "Tambahan daftar pantau: (6) keputusan FID proyek hidrogen Asia Tenggara dari jalur 480 ktpa; (7) pembaruan IEA Global Hydrogen Review 2026; (8) rekonsiliasi angka permintaan Indonesia; (9) skema sertifikasi nasional; (10) harga elektroliser dan konsolidasi pabrikan.",
-     "en": "Added watch list: (6) FID decisions on Southeast Asian hydrogen projects from the 480 ktpa pipeline; (7) the IEA Global Hydrogen Review 2026 update; (8) reconciliation of Indonesian demand figures; (9) a national certification scheme; (10) electrolyser prices and manufacturer consolidation."
+     "id": "Tambahan daftar pantau: (6) keputusan FID proyek hidrogen Asia Tenggara dari jalur 480 ktpa; (7) pembaruan IEA Global Hydrogen Review 2026; (8) pembaruan angka konsumsi Indonesia dari ESDM; (9) skema sertifikasi nasional; (10) harga elektroliser dan konsolidasi pabrikan.",
+     "en": "Added watch list: (6) FID decisions on Southeast Asian hydrogen projects from the 480 ktpa pipeline; (7) the IEA Global Hydrogen Review 2026 update; (8) updates to the Energy Ministry consumption figure; (9) a national certification scheme; (10) electrolyser prices and manufacturer consolidation."
     }
    ]
   },
@@ -2718,8 +2726,8 @@
      ],
      "pelajaran": [
       {
-       "id": "Memulai dari pemakai sendiri menghindari masalah pembeli, tetapi skala 203 ton per tahun jauh dari permintaan 4 juta ton.",
-       "en": "Starting from own users avoids the buyer problem, but 203 tonnes a year is far from a 4 million tonne demand."
+       "id": "Memulai dari pemakai sendiri menghindari masalah pembeli, tetapi skala 203 ton per tahun jauh dari konsumsi 1,75 juta ton.",
+       "en": "Starting from own users avoids the buyer problem, but 203 tonnes a year is far from a 1.75 million tonne consumption."
       }
      ],
      "faktor": {
@@ -2729,7 +2737,7 @@
      },
      "sumber": [
       "mc",
-      "mcantara",
+      "mcesdm",
       "ghp21",
       "hrs"
      ],
@@ -3124,10 +3132,10 @@
      "profil": [
       {
        "label": {
-        "id": "Permintaan 2024",
-        "en": "2024 demand"
+        "id": "Konsumsi per tahun (ESDM)",
+        "en": "Annual consumption (MEMR)"
        },
-       "nilai": 4,
+       "nilai": 1.75,
        "satuan": {
         "id": "juta ton per tahun",
         "en": "million tonnes a year"
@@ -3195,13 +3203,13 @@
         "id": "Pangsa produksi hijau PLN terhadap permintaan (hitung sendiri)",
         "en": "PLN green share of demand (own calculation)"
        },
-       "nilai": 0.0051,
-       "d": 4,
+       "nilai": 0.012,
+       "d": 3,
        "satuan": {
         "id": "persen",
         "en": "percent"
        },
-       "sumber": "dpr",
+       "sumber": "esdm175",
        "est": true
       }
      ],
@@ -3536,8 +3544,8 @@
     "ed"
    ],
    "catatan": {
-    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab 39 dan 40.",
-    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in chapters 39 and 40."
+    "id": "Sel dibangun dari bendera faktor tiap kasus; pemetaan faktor ke kasus adalah analisis METI (Hipotesis) atas fakta di bab “Proyek mercusuar” dan “Proyek gagal, mangkrak, atau mundur”.",
+    "en": "Cells are built from each case factor flags; mapping factors to cases is METI analysis (Hypothesis) on facts in the chapters “Lighthouse projects” and “Failed, stalled, or delayed projects”."
    },
    "faktor": [
     {
@@ -3794,7 +3802,7 @@
    ],
    "intro": [
     {
-     "id": "Bab ini memetakan jalan sebuah proyek hidrogen dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Pilot elektrolisis, Komersial. Setiap tahap memuat kisaran lama, biaya (dari berkas biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
+     "id": "Bab ini memetakan jalan sebuah proyek hidrogen dari gagasan sampai operasi komersial (COD), tahap demi tahap, untuk skala: Pilot elektrolisis, Komersial. Setiap tahap memuat kisaran lama, biaya (data biaya bangun METI bila sudah tersedia), pihak terlibat, regulasi, risiko utama, dan cara mitigasinya. Bab 44 membahas model bisnis yang mengisi tahap pendanaan dan pendapatan.",
      "en": "This chapter maps the path of a hidrogen project from idea to commercial operation (COD), stage by stage, for these scales: Pilot elektrolisis, Komersial. Each stage lists the duration range, cost (from the METI build-cost file when available), parties involved, regulations, main risks and mitigation. Chapter 44 covers the business models that fill the financing and revenue stages."
     },
     {
@@ -4612,8 +4620,8 @@
     "Hipotesis"
    ],
    "catatan": {
-    "id": "Biaya per tahap diambil dari public/data/biaya_bangun.json dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
-    "en": "Costs per stage come from public/data/biaya_bangun.json by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
+    "id": "Biaya per tahap diambil dari data biaya bangun METI dengan kunci teknologi, skala, dan tahap. Bila berkas atau barisnya belum ada, kolom biaya kosong; METI tidak mengisi angka karangan. Urutan dan ketergantungan tahap bersifat umum; proyek nyata sering menumpuk atau menukar tahap.",
+    "en": "Costs per stage come from METI construction cost data by technology, scale and stage key. If the file or row is missing, the cost column stays empty; METI does not fill invented numbers. Stage order and dependencies are generic; real projects often overlap or swap stages."
    }
   },
   "44": {
@@ -4900,12 +4908,12 @@
      "en": "Illustrative cumulative cash flow per revenue model (Rp thousand per kW)"
     },
     "asumsi": {
-     "id": "Harga jual per model memakai jangkar tarif repo (BPP nasional 1027.7 Rp per kWh; tarif B-2 -, B-3 -, R-1 - Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari biaya_bangun.json (skala -); umur proyek - tahun adalah Hipotesis METI karena berkas tidak memuat umur. Harga adalah jangkar acuan, bukan harga PPA proyek.",
-     "en": "Selling price per model uses repository tariff anchors (national BPP 1027.7 Rp per kWh; B-2 tariff -, B-3 -, R-1 - Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from biaya_bangun.json scale ; project life - years is a METI Hypothesis because the file holds no life. Prices are reference anchors, not project PPA prices."
+     "id": "Harga jual per model memakai tarif acuan (BPP nasional 1027,7 Rp per kWh; tarif R-1 1444,7 Rp per kWh, EST), diskon sewa atap 15 persen dan ESCO 10 persen (Hipotesis), degradasi 0,5 persen per tahun, tanpa pajak dan utang (arus kas proyek sebelum pajak). Biaya modal, faktor kapasitas, dan biaya operasi dari data biaya bangun METI; umur proyek adalah Hipotesis METI. Harga adalah jangkar acuan, bukan harga PPA proyek.",
+     "en": "Selling price per model uses reference tariffs (national BPP 1027.7 Rp per kWh; R-1 1444.7 Rp per kWh, EST), a 15 percent rooftop-rental and 10 percent ESCO discount (Hypothesis), 0.5 percent per year degradation, and no tax or debt (pre-tax project cash flow). Cost inputs (capex, capacity factor, operating cost) from METI construction cost data scale ; project lifetime is a METI Hypothesis. Prices are reference anchors, not project PPA prices."
     },
     "menunggu": {
-     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena public/data/biaya_bangun.json belum memuat biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
-     "en": "The cash-flow chart, IRR and payback are not computed because public/data/biaya_bangun.json does not yet hold sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
+     "id": "Grafik arus kas, IRR, dan payback belum dihitung karena belum ada biaya modal, faktor kapasitas, dan biaya operasi bersumber untuk skala utilitas teknologi ini (atau teknologinya tidak punya sumber terbuka yang terbaca). Begitu berkas itu terisi, bangun ulang topik dan angka muncul otomatis; METI tidak memasukkan angka karangan.",
+     "en": "The cash-flow chart, IRR and payback are not computed because there is no sourced capital cost, capacity factor and operating cost for the utility scale of this technology (or no open source could be read). Once the file is filled, rebuild the topic and the numbers appear automatically; METI does not enter invented figures."
     }
    },
    "bukti": "Hipotesis",

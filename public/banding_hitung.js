@@ -11,12 +11,12 @@ export const METRIK_PROV = [
   { k: "mw_proyek", ikon: "proyek", sat: "MW", d: 0 },
   { k: "proyek", ikon: "tingkat", sat: "", d: 0 },
   { k: "potensi", ikon: "globe", sat: "MW", d: 0 },
-  { k: "rued", ikon: "regulasi", sat: "%", d: 1 },
+  { k: "rued", ikon: "regulasi", sat: "%", d: 1, est: true, netral: true, hip: true }, // pangsa kapasitas lawan target energi primer: bukan ukuran unggul
   { k: "kesiapan", ikon: "berlian", sat: "", d: 1 },
   { k: "peluang", ikon: "kompas", sat: "", d: 1 },
   { k: "perda", ikon: "palu", sat: "", d: 0 },
   { k: "pakar", ikon: "orang", sat: "", d: 0 },
-  { k: "berita", ikon: "berita", sat: "", d: 0 },
+  { k: "berita", ikon: "berita", sat: "", d: 0, netral: true },
   /* Dari banding_provinsi.json. lanjut: tampil di tabel saja (bukan batang). bagian: tempat sumber_id dan tahun dibaca.
      est = angka turunan (wajib berlabel EST); indikasi = angka lama yang hanya memberi gambaran; netral = tanpa piala (tinggi bukan berarti lebih baik). */
   { k: "ebt_hidro", ikon: "hidro", sat: "MW", d: 1, lanjut: true, bagian: "ebt" },

@@ -6,6 +6,7 @@ import "/inti/tip_grafik.js";
 import { t, tanggal } from "/i18n.js";
 import { esc, ikon, nanti, hantuHtml } from "/inti/umum.js";
 import { susunKajian } from "/indeks_kajian.js";
+import { barisRinci } from "/inti/agregat_proyek.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { pilTek, pilStatus, ikonTek } from "/inti/ikon_tek.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -104,7 +105,7 @@ function popupProyek(id) {
   const sub = gabung([pilKat(p.kategori), lencana(p.skor), esc(teksStatus(p.status)), pil("ix.hipotesis")]) + `<br>${esc(alasanTeks(p.alasan))}`;
   const ajak = p.data_tipis ? `<p class="ix-ajak">${esc(t("ix.p.ajak"))}</p>` : "";
   const catat = p.alasan_tipis.length ? `<p class="jm-bantu">${esc(t("ix.p.alasan_tipis"))}: ${esc(alasanTeks(p.alasan_tipis))}</p>` : "";
-  bukaPopup(p.nama, sub, tabelPop(kol, bar(p.sinyal, m.bobot), t("ix.p.kes")) + tabelPop(kol, bar(p.sinyal_lengkap, m.bobot_kelengkapan), t("ix.p.lk")) + catat + ajak, `<a class="ix-btn" href="/p/${encodeURIComponent(p.id)}">${ikon("proyek", 18)}<span>${esc(t("ix.p.ke_proyek"))}</span></a>`);
+  bukaPopup(p.nama, sub, tabelPop(kol, bar(p.sinyal, m.bobot), t("ix.p.kes")) + tabelPop(kol, bar(p.sinyal_lengkap, m.bobot_kelengkapan), t("ix.p.lk")) + catat + ajak, S.pj.get(p.id)?.profil ? `<a class="ix-btn" href="/p/${encodeURIComponent(p.id)}">${ikon("proyek", 18)}<span>${esc(t("ix.p.ke_proyek"))}</span></a>` : "");
 }
 
 /* ---------- peta ---------- */
@@ -166,7 +167,7 @@ const kartuKj = (kepala, isi) => `<article class="ix-kb">${kepala}<ol class="ix-
 function kajianHtml(k, n) {
   const kartu = k.paling.map((c) => `<article class="ix-kj-k"><header>${lambang(c.kode, 56)}<div><h4>${esc(c.nama)}</h4><span class="jm-pil ix-pil-ik">${ikon("analisis", 14)}${esc(t("ix.p.rank_pil", { r: c.peringkat, n }))}</span></div><span class="ix-skor ix-skor-b ${kelasSkor(c.skor)}">${esc(num(c.skor, 1))}</span></header>
     <ul class="ix-kj-al">${c.alasan.map(ceklis).join("")}</ul>
-    ${c.risiko ? `<p class="ix-kj-rs">${ikon("peringatan", 16)}<span>${esc(t(c.risiko.k, { komp: t("ix.k." + c.risiko.id), skor: num(c.risiko.p.skor, 1) }))}</span></p>` : ""}
+    ${c.terlemah ? `<p class="ix-kj-rs">${ikon("peringatan", 16)}<span>${esc(t(c.terlemah.k, { komp: t("ix.k." + c.terlemah.id), skor: num(c.terlemah.p.skor, 1) }))}</span></p>` : ""}
     ${c.tek ? `<p class="ix-kj-tk">${pilTek(tekKode(c.tek.tek))}<span>${esc(t("ix.kj.tek", { tek: t("ix.kj.tk." + c.tek.tek), sisa: num(c.tek.sisa), persen: num(c.tek.persen_sisa, 1) }))}</span></p>` : ""}
     <footer><a class="ix-btn" href="/wilayah/${esc(c.kode)}">${ikon("wilayah", 16)}<span>${esc(t("ix.kj.l.profil"))}</span></a><a class="ix-btn ix-btn-pinggir" href="/investasi#peluang">${ikon("insight", 16)}<span>${esc(t("ix.kj.l.peluang"))}</span></a></footer></article>`).join("");
   return `<div class="ix-kj"><div class="ix-kj-kartu">${kartu}</div></div>`;
@@ -185,7 +186,7 @@ function tekHtml(k) {
 }
 function peranHtml(k, n) {
   const P = [
-    ["investor", "grafik", k.peran.investor, (b) => ({ nilai: num(b.rasio, 2), satuan: t("ix.kj.m.rasio"), pils: `<span class="jm-pil jm-pil-ok">${esc(t("ix.kj.m.peluang", { v: num(b.peluang, 1) }))}</span><span class="jm-pil jm-pil-warn">${esc(t("ix.kj.m.risiko", { v: num(b.risiko, 1) }))}</span>` })],
+    ["investor", "grafik", k.peran.investor, (b) => ({ nilai: num(b.peluang, 1), satuan: t("ix.kj.m.skor"), pils: (b.tipis ? `<span class="jm-pil jm-pil-warn">${esc(t("ix.kj.m.tipis"))}</span>` : "") + (b.tanpaRued ? `<span class="jm-pil ix-pil-netral">${esc(t("ix.kj.m.rued"))}</span>` : "") })],
     ["pemda", "regulasi", k.peran.pemda, (b) => ({ nilai: num(b.skor, 1), satuan: t("ix.kj.m.skor"), pils: `<span class="jm-pil ix-pil-ik">${esc(t("ix.p.rank_pil", { r: b.peringkat, n }))}</span><span class="jm-pil jm-pil-warn">${esc(t("ix.kj.m.rued"))}</span>` })],
     ["pemasok", "tek-surya", k.peran.pemasok, (b) => ({ nilai: num(b.total), satuan: t("ix.kj.mw"), pils: `<span class="jm-pil jm-pil-ok">${esc(t("ix.kj.m.plts", { v: num(b.plts) }))}</span><span class="jm-pil ix-pil-netral">${esc(t("ix.kj.m.ruptl", { v: num(b.ruptl) }))}</span>` })],
   ];
@@ -203,10 +204,10 @@ function batasHtml(k) {
 function kajianBagian() {
   const k = susunKajian(S.d, S.pel), n = jmlRank();
   const sisaMaks = k.perTek.flatMap((g) => g.baris).sort((a, b) => b.sisa - a.sisa)[0];
-  const rasio = k.peran.investor[0], rendah = k.tertinggal[0];
+  const atas = k.peran.investor[0], rendah = k.tertinggal[0];
   return exHtml({ id: "ixKajian", ikon: "insight", topik: t("ix.kj.ey"), judulHtml: esc(t("ix.kj.j")), subHtml: esc(t("ix.kj.sub")) + " " + pil("ix.hipotesis"), aksiHtml: aksiHtml({ png: false, bagi: false, pdf: true }), isiHtml: kajianHtml(k, n), kelas: "ix-kj-ex" })
     + (sisaMaks ? exHtml({ id: "ixKjTek", ikon: "tek-surya", topik: t("ix.kj.tek.ey"), judulHtml: hlHtml("ix.kj.tek.j", num(sisaMaks.sisa), { nama: sisaMaks.nama }), subHtml: esc(t("ix.kj.tek.sub")) + " " + pil("an.est"), isiHtml: tekHtml(k) }) : "")
-    + (rasio ? exHtml({ id: "ixKjPeran", ikon: "orang", topik: t("ix.kj.peran.ey"), judulHtml: hlHtml("ix.kj.peran.j", num(rasio.rasio, 2), { nama: rasio.nama }), subHtml: esc(t("ix.kj.peran.sub")) + " " + pil("ix.hipotesis") + " " + sumberHtml(esc(t("ix.kj.rasio")), t("ix.kj.f.label")), isiHtml: peranHtml(k, n) }) : "")
+    + (atas ? exHtml({ id: "ixKjPeran", ikon: "orang", topik: t("ix.kj.peran.ey"), judulHtml: hlHtml("ix.kj.peran.j", num(atas.peluang, 1), { nama: atas.nama }), subHtml: esc(t("ix.kj.peran.sub")) + " " + pil("ix.hipotesis") + " " + sumberHtml(esc(t("ix.kj.rasio")), t("ix.kj.f.label")), isiHtml: peranHtml(k, n) }) : "")
     + (rendah ? exHtml({ id: "ixKjTg", ikon: "peringatan", topik: t("ix.kj.tg.ey"), judulHtml: hlHtml("ix.kj.tg.j", num(rendah.skor, 1), { nama: rendah.nama }), subHtml: esc(t("ix.kj.tg.sub")), isiHtml: tertinggalHtml(k, n) }) : "")
     + exHtml({ id: "ixKjBt", ikon: "info", topik: t("ix.kj.bt.ey"), judulHtml: hlHtml("ix.kj.bt.j", "3"), isiHtml: batasHtml(k) });
 }
@@ -306,8 +307,8 @@ async function muat() {
   $("isi").innerHTML = hantuHtml(6);
   try { [S.d, S.geo] = await Promise.all([muatData("indeks.json"), geoProvinsi()]); } catch { tampilGalat($("isi"), muat); return; }
   S.pel = await muatData("peluang.json").catch(() => null);
-  const pj = await muatData("proyek.json").catch(() => null);
-  for (const r of pj?.baris || []) S.pj.set(r.id, { tek: r.teknologi, pemilik: r.pihak?.pemilik?.[0]?.nilai || "" });
+  const [pj, tp] = await Promise.all(["proyek.json", "proyek_terpadu.json"].map((f) => muatData(f).catch(() => null)));
+  for (const r of barisRinci(tp, pj)) S.pj.set(r.id, { tek: r.teknologi, pemilik: r.pihak?.pemilik?.[0]?.nilai || "", profil: r.profil });
   kerangka();
 }
 

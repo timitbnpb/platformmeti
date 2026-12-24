@@ -1,0 +1,473 @@
+{
+ "baris": [
+  {
+   "id": "lp-jetp-investasi-fokus",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Ke mana investasi listrik skenario JETP 2023-2030 mengalir",
+    "en": "Where JETP scenario power investment goes, 2023-2030",
+    "zh": "2023至2030年JETP情景电力投资投向"
+   },
+   "tanya": {
+    "id": "Berapa dana yang dibutuhkan tiap fokus investasi JETP sepanjang 2023 sampai 2030?",
+    "en": "How much money does each JETP focus area need over 2023 to 2030?",
+    "zh": "2023至2030年JETP各投资重点需要多少资金？"
+   },
+   "inti": {
+    "id": "total minimum menurut rencana 2023",
+    "en": "minimum total in the 2023 plan",
+    "zh": "2023年规划中的最低总额"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Comprehensive Investment and Policy Plan (CIPP) JETP, Sekretariat JETP Indonesia, terbit November 2023. Jenis angka: proyeksi skenario JETP (Tabel 7.2-1), bukan realisasi. Nilai dalam dolar harga konstan 2019. Pos surya dan bayu sudah memuat penyimpanan. Untuk transisi berkeadilan baru biaya kajian yang dihitung (paling sedikit 0,2 miliar USD). Efisiensi energi, elektrifikasi, rantai pasok, dan program transisi berkeadilan belum diberi angka. Jumlah batang 97,2 karena pembulatan. Skenario ini hanya untuk sistem yang tersambung jaringan, tidak termasuk pembangkit captive industri. Ringkasan laporan menulis 97,1 miliar USD, tabel ini 97,3 miliar USD.",
+    "en": "Source: JETP Comprehensive Investment and Policy Plan (CIPP), Indonesia JETP Secretariat, November 2023. Scenario projection (Table 7.2-1), not spending to date. Real 2019 US dollars. The solar and wind item includes storage. For just transition only the assessment is costed (at least USD 0.2 billion). Energy efficiency, electrification, supply chain and just transition programmes are not yet costed. Bars add to 97.2 because of rounding. The scenario covers the on-grid system only, excluding captive industrial plants. The report summary gives USD 97.1 billion, this table USD 97.3 billion.",
+    "zh": "来源：印尼JETP秘书处《综合投资与政策计划》（CIPP），2023年11月。数据类型：JETP情景预测（表7.2-1），并非实际支出。金额为2019年不变价美元。太阳能与风能一项含储能。公正转型目前仅测算评估费用（至少2亿美元）。能效、电气化、供应链和公正转型项目尚未测算。因四舍五入，各项合计为972亿美元。情景仅涵盖并网系统，不含工业自备电厂。报告摘要写971亿美元，本表为973亿美元。"
+   },
+   "laporan": "pemerintah-id-jetp-cipp",
+   "hlm": 154,
+   "tautan": [
+    "/investasi",
+    "/transisi-pltu"
+   ]
+  },
+  {
+   "id": "lp-jetp-pekerjaan",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Perkiraan pekerjaan langsung dari program JETP 2023-2030",
+    "en": "Estimated direct jobs from the JETP programme, 2023-2030",
+    "zh": "2023至2030年JETP项目直接就业估算"
+   },
+   "tanya": {
+    "id": "Pos program JETP mana yang menciptakan paling banyak pekerjaan sampai 2030?",
+    "en": "Which part of the JETP programme creates the most jobs by 2030?",
+    "zh": "到2030年JETP哪一部分创造的就业最多？"
+   },
+   "inti": {
+    "id": "pekerjaan langsung yang diperkirakan, termasuk jaringan",
+    "en": "estimated direct jobs, grid included",
+    "zh": "预计直接就业（含电网）"
+   },
+   "satuan": {
+    "id": "ribu pekerjaan",
+    "en": "thousand jobs",
+    "zh": "千个岗位"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Comprehensive Investment and Policy Plan (CIPP) JETP, Sekretariat JETP Indonesia, terbit November 2023. Jenis angka: perkiraan (Tabel 4.3-1), yaitu kapasitas atau belanja dikali faktor pekerjaan per MW atau per juta USD. Faktor jaringan (11,5) diambil dari operator sistem di Amerika Serikat (MISO, 2015), jadi angkanya kasar. Pekerjaan konstruksi tidak sama dengan pekerjaan tetap. Laporan menulis 383 ribu sebagai total di luar transmisi, padahal penjumlahan barisnya menunjukkan 383 ribu sudah memuat transmisi. Pekerjaan yang hilang di batu bara dihitung nol karena tidak ada PLTU yang dipensiunkan sampai 2030 di tabel itu.",
+    "en": "Source: JETP Comprehensive Investment and Policy Plan (CIPP), Indonesia JETP Secretariat, November 2023. Estimate (Table 4.3-1): capacity or spending times job factors per MW or per USD million. The grid factor (11.5) comes from a US system operator (MISO, 2015), so it is rough. Construction jobs are not permanent jobs. The report labels 383 thousand as the total excluding transmission, but its rows show 383 thousand includes it. Coal job losses are zero because the table retires no coal capacity by 2030.",
+    "zh": "来源：印尼JETP秘书处《综合投资与政策计划》（CIPP），2023年11月。数据类型：估算（表4.3-1），即装机或支出乘以每兆瓦或每百万美元就业系数。电网系数（11.5）取自美国系统运营商（MISO，2015），较粗略。建设岗位不等于长期岗位。报告称38.3万为不含输电的总数，但分项加总显示该数已含输电。表中到2030年无煤电退役，故煤电岗位损失记为零。"
+   },
+   "laporan": "pemerintah-id-jetp-cipp",
+   "hlm": 54,
+   "tautan": [
+    "/kerja",
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-jetp-janji-publik",
+   "grup": "pelaku",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Janji dana publik JETP per negara dan bentuknya, 2023",
+    "en": "JETP public pledges by country and instrument, 2023",
+    "zh": "2023年JETP各国公共资金承诺及形式"
+   },
+   "tanya": {
+    "id": "Siapa menjanjikan dana publik JETP, dan berapa yang berupa hibah atau pinjaman?",
+    "en": "Who pledged JETP public money, and how much is grant or loan?",
+    "zh": "谁承诺了JETP公共资金，其中赠款和贷款各多少？"
+   },
+   "inti": {
+    "id": "dana publik yang dijanjikan menurut rencana 2023",
+    "en": "public money pledged in the 2023 plan",
+    "zh": "2023年规划中的公共资金承诺"
+   },
+   "satuan": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   },
+   "satuanNilai": {
+    "id": "juta USD",
+    "en": "USD million",
+    "zh": "百万美元"
+   },
+   "desimal": 1,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Comprehensive Investment and Policy Plan (CIPP) JETP, Sekretariat JETP Indonesia, terbit November 2023. Jenis angka: janji (Tabel 7.4-1, halaman 162 dan 163), bukan pencairan. Nilai dalam mata uang asal dikonversi ke dolar sehingga bersifat indikatif. Hanya bagian publik; angka 20 miliar USD yang sering dikutip juga memuat bagian swasta. Susunan penyumbang dan nilainya bisa sudah berubah sejak 2023, termasuk posisi Amerika Serikat. Dana ETM berasal dari Climate Investment Funds dan bank pembangunan multilateral.",
+    "en": "Source: JETP Comprehensive Investment and Policy Plan (CIPP), Indonesia JETP Secretariat, November 2023. Pledges (Table 7.4-1, pages 162 and 163), not disbursements. Home-currency amounts converted to US dollars are indicative. Public share only; the often quoted USD 20 billion also includes private finance. Donors and amounts may have changed since 2023, including the US position. ETM funds come from the Climate Investment Funds and multilateral development banks.",
+    "zh": "来源：印尼JETP秘书处《综合投资与政策计划》（CIPP），2023年11月。数据类型：承诺（表7.4-1，第162至163页），并非拨付。原币金额折算美元仅供参考。仅为公共部分；常引用的200亿美元还包括私人资金。2023年以来出资方和金额可能已变化，包括美国的立场。"
+   },
+   "laporan": "pemerintah-id-jetp-cipp",
+   "hlm": 162,
+   "tautan": [
+    "/investasi"
+   ]
+  },
+  {
+   "id": "lp-dea-lcoe-2023-2050",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "dumbbell",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Biaya listrik pembangkit baru di Indonesia, 2023 dan 2050",
+    "en": "New-build power costs in Indonesia, 2023 and 2050",
+    "zh": "印尼新建电源度电成本：2023与2050年"
+   },
+   "tanya": {
+    "id": "Teknologi mana yang biaya listriknya paling banyak turun antara 2023 dan 2050?",
+    "en": "Which technology's cost of power falls most between 2023 and 2050?",
+    "zh": "2023至2050年哪种技术的度电成本降幅最大？"
+   },
+   "inti": {
+    "id": "penurunan terbesar sampai 2050, pada bayu terapung",
+    "en": "largest fall to 2050, floating wind",
+    "zh": "到2050年的最大降幅（漂浮式风电）"
+   },
+   "satuan": {
+    "id": "USD/MWh",
+    "en": "USD/MWh",
+    "zh": "美元/MWh"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Technology Cost Perspectives in the Indonesian Power Sector, Danish Energy Agency, Ditjen Ketenagalistrikan ESDM, dan Ea Energy Analyses, terbit 2024. Jenis angka: perhitungan biaya listrik teraras (LCOE) pembangkit baru, harga konstan 2022, biaya modal riil seragam 10%. Angka 2050 adalah proyeksi dari katalog teknologi Indonesia. Belum memuat biaya jaringan dan penyimpanan untuk surya dan bayu. Reaktor modular kecil tidak ditampilkan karena belum ada angka 2023.",
+    "en": "Source: Technology Cost Perspectives in the Indonesian Power Sector, Danish Energy Agency, MEMR Directorate General of Electricity and Ea Energy Analyses, 2024. Levelised cost of new plants, 2022 prices, uniform 10% real cost of capital. 2050 values are projections from the Indonesian technology catalogue. Grid and storage costs for solar and wind are excluded. Small modular reactors are omitted as there is no 2023 value.",
+    "zh": "来源：丹麦能源署、印尼能矿部电力总司与Ea Energy Analyses《印尼电力部门技术成本展望》，2024年。数据类型：新建电厂平准化度电成本，2022年价格，统一实际资本成本10%。2050年为印尼技术目录预测。未含风光的电网与储能成本。小型模块化反应堆无2023年数值，故未列出。"
+   },
+   "laporan": "jetp-pemda-biaya-teknologi-2024",
+   "hlm": 15,
+   "tautan": [
+    "/teknologi",
+    "/surya",
+    "/angin"
+   ]
+  },
+  {
+   "id": "lp-dea-modal-rentang",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "rentang",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Rentang biaya bangun per MW di Indonesia, acuan 2020",
+    "en": "Range of build cost per MW in Indonesia, 2020 reference",
+    "zh": "印尼每兆瓦造价区间（2020年基准）"
+   },
+   "tanya": {
+    "id": "Berapa biaya terendah, tengah, dan tertinggi membangun 1 MW pembangkit pada 2020?",
+    "en": "What were the low, central and high costs of building 1 MW in 2020?",
+    "zh": "2020年建设1兆瓦电源的最低、中值和最高造价是多少？"
+   },
+   "inti": {
+    "id": "nilai tengah PLTS skala besar; rentangnya bisa lebar",
+    "en": "central value for utility-scale solar",
+    "zh": "大型光伏的中值"
+   },
+   "satuan": {
+    "id": "juta USD per MW",
+    "en": "USD million per MW",
+    "zh": "百万美元/MW"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Technology Data for the Indonesian Power Sector, Ditjen Ketenagalistrikan ESDM, Danish Energy Agency, dan Ea Energy Analyses, terbit 2021. Jenis angka: perkiraan katalog teknologi untuk proyek 2020, harga 2019, dengan batas bawah dan atas ketidakpastian. Halaman lembar data berbeda tiap teknologi (29 sampai 148). Ini acuan lama: harga surya sudah turun sejak itu, jadi jangan dibaca sebagai harga sekarang. Katalog edisi 2024 sudah ada dan angkanya tidak dipakai di sini.",
+    "en": "Source: Technology Data for the Indonesian Power Sector, MEMR Directorate General of Electricity, Danish Energy Agency and Ea Energy Analyses, 2021. Catalogue estimates for 2020 projects in 2019 prices with lower and upper uncertainty bounds; data sheets are on pages 29 to 148. This is an old reference: solar costs have fallen since, so do not read it as today's price. A 2024 edition of the catalogue exists and is not used here.",
+    "zh": "来源：印尼能矿部电力总司、丹麦能源署与Ea Energy Analyses《印尼电力部门技术数据》，2021年。数据类型：2020年项目的目录估算（2019年价格），含不确定性上下限；各技术数据页为第29至148页。此为旧基准，光伏成本此后已下降，不代表当前价格。目录已有2024年版，本图未采用。"
+   },
+   "laporan": "jetp-pemda-tekdata-listrik-2021",
+   "hlm": 58,
+   "tautan": [
+    "/teknologi",
+    "/investasi",
+    "/proyek"
+   ]
+  },
+  {
+   "id": "lp-klhk-aksi-emisi",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Aksi pemangkas emisi energi terbesar, tahun 2023",
+    "en": "Largest energy emission-cutting actions, 2023",
+    "zh": "2023年能源部门最大减排行动"
+   },
+   "tanya": {
+    "id": "Aksi mana yang tercatat paling banyak memangkas emisi sektor energi pada 2023?",
+    "en": "Which actions cut the most energy sector emissions in 2023?",
+    "zh": "2023年哪些行动对能源部门减排贡献最大？"
+   },
+   "inti": {
+    "id": "pengurangan terverifikasi seluruh sektor energi pada 2023",
+    "en": "verified cut for the whole energy sector, 2023",
+    "zh": "2023年能源部门核证减排总量"
+   },
+   "satuan": {
+    "id": "juta ton CO2e",
+    "en": "million t CO2e",
+    "zh": "百万吨CO2e"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Laporan Inventarisasi GRK dan MPV 2024, Kementerian Lingkungan Hidup dan Kehutanan, terbit 2024. Jenis angka: data pengurangan emisi 2023 terhadap garis dasar (Tabel 5.3, halaman 135 sampai 136), bukan penurunan emisi nyata dari tahun sebelumnya. Hanya sepuluh aksi terbesar, jadi jumlah batang bukan total. PLT biomassa melonjak dari 1,39 juta ton pada 2022 dan perlu dibaca hati-hati. Baris PLTMH (9,86 juta ton) tidak ditampilkan karena tidak cocok dengan rinciannya. PLTU superkritis dan gas dihitung sebagai aksi walaupun masih memakai fosil.",
+    "en": "Source: GHG Inventory and MRV Report 2024, Ministry of Environment and Forestry. 2023 reductions against a baseline (Table 5.3, pages 135 to 136), not an actual year-on-year fall. Only the ten largest actions, so bars do not sum to the total. Biomass power jumped from 1.39 million t in 2022 and needs caution. The micro hydro row (9.86 million t) is omitted as it does not match its sub-rows. Supercritical coal and gas count as actions although they still burn fossil fuel.",
+    "zh": "来源：环境与林业部《2024年温室气体清单与MRV报告》。数据类型：2023年相对基线的减排量（表5.3，第135至136页），并非同比实际下降。仅列最大十项，条形之和不等于总量。生物质发电较2022年的139万吨大幅跃升，需谨慎解读。微水电一行（986万吨）与其分项不符，未列出。超临界煤电和燃气虽仍用化石燃料，也计为减排行动。"
+   },
+   "laporan": "pemerintah-id-igrk2024",
+   "hlm": 136,
+   "tautan": [
+    "/karbon",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-esdm-investasi-ebtke",
+   "grup": "kebijakan",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Realisasi investasi energi terbarukan dan konservasi 2020-2025",
+    "en": "Renewables and conservation investment, 2020-2025",
+    "zh": "2020至2025年可再生能源与节能投资"
+   },
+   "tanya": {
+    "id": "Apakah investasi energi terbarukan dan konservasi energi naik sepanjang 2020 sampai 2025?",
+    "en": "Did investment in renewables and energy conservation rise from 2020 to 2025?",
+    "zh": "2020至2025年可再生能源与节能投资是否增长？"
+   },
+   "inti": {
+    "id": "realisasi 2025, status akhir Januari 2026",
+    "en": "realised in 2025, as of end January 2026",
+    "zh": "2025年实际投资（截至2026年1月底）"
+   },
+   "satuan": {
+    "id": "juta USD",
+    "en": "USD million",
+    "zh": "百万美元"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Laporan Kinerja Kementerian ESDM 2025 (Tabel 47), terbit 2026, untuk 2025; Laporan Kinerja Kementerian ESDM 2024 (Tabel 97) untuk 2020 sampai 2024, ditulis dalam miliar USD dengan dua desimal. Jenis angka: realisasi yang dilaporkan badan usaha. Laporan 2024 mencatat sebagian badan usaha enggan menyampaikan data, jadi angkanya bisa lebih rendah dari keadaan sebenarnya. Target 2025 adalah 1.535 juta USD. Angka antarterbitan tidak sama persis: grafik di Laporan 2025 (halaman 151) menulis total 2022 sebesar 1.555 juta USD, sedangkan tabel Laporan 2024 menulis 1,64 miliar USD.",
+    "en": "Source: MEMR Performance Report 2025 (Table 47), published 2026, for 2025; MEMR Performance Report 2024 (Table 97) for 2020 to 2024, given in USD billion to two decimals. Realised investment as reported by companies. The 2024 report notes some companies are reluctant to report, so figures may understate reality. The 2025 target was USD 1,535 million. Editions differ: the chart in the 2025 report (page 151) shows a 2022 total of USD 1,555 million, while the 2024 report table gives USD 1.64 billion.",
+    "zh": "来源：2025年数据取自能矿部《2025年绩效报告》（表47，2026年出版）；2020至2024年取自《2024年绩效报告》（表97，单位十亿美元、两位小数）。数据类型：企业申报的实际投资。2024年报告指出部分企业不愿申报，数字可能偏低。2025年目标为15.35亿美元。两版数字不完全一致：2025年报告图表（第151页）显示2022年合计15.55亿美元，而2024年报告表格为16.4亿美元。"
+   },
+   "laporan": "pemerintah-id-lakin-esdm2025",
+   "hlm": 150,
+   "tautan": [
+    "/investasi",
+    "/target"
+   ]
+  },
+  {
+   "id": "lp-pln-biaya-operasi-kwh",
+   "grup": "teknologi",
+   "modul": "paket_laporan",
+   "bentuk": "tabel",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Biaya operasi pembangkit milik PLN per kWh, 2025",
+    "en": "Operating cost per kWh of PLN-owned plants, 2025",
+    "zh": "2025年PLN自有电厂每kWh运行成本"
+   },
+   "tanya": {
+    "id": "Berapa biaya menjalankan tiap jenis pembangkit PLN per kWh pada 2025?",
+    "en": "What did each PLN plant type cost to run per kWh in 2025?",
+    "zh": "2025年PLN各类电厂每kWh运行成本是多少？"
+   },
+   "inti": {
+    "id": "per kWh di PLTA, terendah di antara jenis pembangkit PLN",
+    "en": "per kWh at hydro, the lowest among PLN plant types",
+    "zh": "水电每kWh成本，为各类中最低"
+   },
+   "satuan": {
+    "id": "Rp per kWh",
+    "en": "Rp per kWh",
+    "zh": "印尼盾/kWh"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Statistik PLN 2025, PT PLN (Persero), terbit 2026. Jenis angka: data akuntansi (Tabel 38) untuk pembangkit milik PLN termasuk proyek, tidak termasuk listrik yang dibeli dari swasta. Ini biaya operasi, bukan biaya listrik seumur pembangkit. PLTD mencakup PLTMG. Armada PLTS milik PLN kecil sehingga angkanya tidak mewakili biaya PLTS baru. Biaya PLTG dan PLTGU berubah tajam dari 2024 (Tabel 68), jadi perlu dibaca hati-hati. Kolom Lainnya menggabungkan biaya pegawai, beban bunga, dan biaya lain.",
+    "en": "Source: PLN Statistics 2025, PT PLN (Persero), published 2026. Accounting data (Table 38) for PLN-owned plants including projects, excluding power bought from private producers. Operating cost, not lifetime cost. Diesel includes gas engines. PLN's own solar fleet is small, so its figure does not represent new solar. Gas turbine and combined cycle costs shifted sharply from 2024 (Table 68) and need caution. The Other column combines staff, interest and other costs.",
+    "zh": "来源：PLN《2025年统计》，2026年出版。数据类型：PLN自有电厂（含项目）的会计数据（表38），不含向私营企业购电。为运行成本而非全寿命成本。柴油含燃气内燃机。PLN自有光伏规模很小，不代表新建光伏成本。燃气轮机与联合循环成本较2024年变化剧烈（表68），需谨慎解读。“其他”一栏合并了人员费用、利息及其他费用。"
+   },
+   "laporan": "pemerintah-id-pln-statistik2025",
+   "hlm": 79,
+   "tautan": [
+    "/teknologi",
+    "/sistem"
+   ]
+  },
+  {
+   "id": "lp-pln-susut-jaringan",
+   "grup": "data",
+   "modul": "paket_laporan",
+   "bentuk": "garis",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Listrik yang hilang di jaringan PLN, 2016 sampai 2025",
+    "en": "Power lost in PLN's grid, 2016 to 2025",
+    "zh": "2016至2025年PLN电网损耗"
+   },
+   "tanya": {
+    "id": "Apakah susut transmisi dan distribusi PLN membaik sepanjang 2016 sampai 2025?",
+    "en": "Did PLN's transmission and distribution losses improve from 2016 to 2025?",
+    "zh": "2016至2025年PLN输配电损耗是否改善？"
+   },
+   "inti": {
+    "id": "susut di jaringan distribusi pada 2025",
+    "en": "distribution losses in 2025",
+    "zh": "2025年配电损耗率"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Statistik PLN 2025, PT PLN (Persero), terbit 2026. Jenis angka: data (Tabel 53). Persentase transmisi dan distribusi dihitung terhadap dasar yang berbeda sehingga tidak dijumlahkan. Laporan menulis susut energi 2025 sebesar 8,19% di ringkasan (halaman 7), sedangkan kolom jumlah di Tabel 53 menulis 8,87%.",
+    "en": "Source: PLN Statistics 2025, PT PLN (Persero), published 2026. Data (Table 53). Transmission and distribution percentages use different bases, so they are not added. The summary (page 7) gives 2025 energy losses of 8.19%, while the total column of Table 53 shows 8.87%.",
+    "zh": "来源：PLN《2025年统计》，2026年出版。数据类型：实际数据（表53）。输电与配电损耗率的计算基数不同，不可相加。摘要（第7页）称2025年损耗为8.19%，而表53合计栏为8.87%。"
+   },
+   "laporan": "pemerintah-id-pln-statistik2025",
+   "hlm": 91,
+   "tautan": [
+    "/jaringan",
+    "/keandalan",
+    "/kinerja"
+   ]
+  },
+  {
+   "id": "lp-giz-hidrogen-pupuk",
+   "grup": "proyek",
+   "modul": "paket_laporan",
+   "bentuk": "batang",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Pabrik pupuk sebagai pembeli hidrogen: perkiraan 2025",
+    "en": "Fertiliser plants as hydrogen buyers: 2025 estimate",
+    "zh": "化肥厂的氢需求：2025年估算"
+   },
+   "tanya": {
+    "id": "Pabrik pupuk mana yang paling besar kebutuhan hidrogennya?",
+    "en": "Which fertiliser plants need the most hydrogen?",
+    "zh": "哪些化肥厂的氢需求最大？"
+   },
+   "inti": {
+    "id": "total maksimum lima produsen pupuk per tahun",
+    "en": "maximum total for five fertiliser makers per year",
+    "zh": "五家化肥企业年需求合计上限"
+   },
+   "satuan": {
+    "id": "ribu ton hidrogen",
+    "en": "thousand t of hydrogen",
+    "zh": "千吨氢"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: Sector Analysis Indonesia: Green Hydrogen for the C&I Sector, German Energy Solutions Initiative, disusun GIZ dan Fichtner, terbit 2025. Jenis angka: perkiraan dari kapasitas amonia terpasang dikali 0,177 ton hidrogen per ton amonia, dengan anggapan pabrik berjalan penuh. Ini kebutuhan hidrogen dari sumber apa pun (sekarang umumnya dari gas), bukan permintaan hidrogen hijau yang sudah dikontrak.",
+    "en": "Source: Sector Analysis Indonesia: Green Hydrogen for the C&I Sector, German Energy Solutions Initiative, by GIZ and Fichtner, 2025. Estimated from installed ammonia capacity times 0.177 t hydrogen per t ammonia, assuming full-load operation. Hydrogen need from any source (mostly gas today), not contracted green hydrogen demand.",
+    "zh": "来源：德国能源解决方案倡议《印尼行业分析：工商业绿氢》，GIZ与Fichtner编制，2025年。数据类型：按合成氨装机乘以每吨氨0.177吨氢估算，假设满负荷运行。为任意来源的氢需求（目前多来自天然气），并非已签约的绿氢需求。"
+   },
+   "laporan": "jetp-pemda-giz-h2",
+   "hlm": 24,
+   "tautan": [
+    "/hidrogen",
+    "/industri"
+   ]
+  },
+  {
+   "id": "lp-dea-potensi-ntb",
+   "grup": "wilayah",
+   "modul": "paket_laporan",
+   "bentuk": "tumpuk",
+   "sumber": [
+    "figur_laporan_lembaga_pemerintah.json"
+   ],
+   "judul": {
+    "id": "Potensi terbarukan NTB: Lombok lawan Sumbawa, 2023",
+    "en": "NTB renewable potential: Lombok vs Sumbawa, 2023",
+    "zh": "西努沙登加拉可再生潜力：龙目与松巴哇（2023）"
+   },
+   "tanya": {
+    "id": "Di pulau mana potensi pembangkit terbarukan Nusa Tenggara Barat berada?",
+    "en": "On which island does West Nusa Tenggara's renewable potential lie?",
+    "zh": "西努沙登加拉的可再生潜力位于哪个岛？"
+   },
+   "inti": {
+    "id": "potensi surya di Sumbawa saja",
+    "en": "solar potential on Sumbawa alone",
+    "zh": "仅松巴哇的太阳能潜力"
+   },
+   "satuan": {
+    "id": "MW",
+    "en": "MW",
+    "zh": "MW"
+   },
+   "desimal": 0,
+   "bukti": "kajian",
+   "metode": {
+    "id": "Sumber: NTB Energy Masterplan, Danish Energy Agency, Ea Energy Analyses, dan mitra, terbit Desember 2023. Jenis angka: potensi (Tabel 1), bukan kapasitas terpasang atau proyek. Sumber asal yang disebut laporan: Kementerian ESDM. Potensi teknis belum tentu layak secara jaringan, lahan, atau biaya. Bioenergi terutama biomassa, ditambah sebagian kecil sampah dan biogas.",
+    "en": "Source: NTB Energy Masterplan, Danish Energy Agency, Ea Energy Analyses and partners, December 2023. Potential (Table 1), not installed capacity or projects; the report attributes it to the Ministry of Energy. Technical potential may not be viable for grid, land or cost reasons. Bioenergy is mainly biomass with small amounts of waste and biogas.",
+    "zh": "来源：丹麦能源署、Ea Energy Analyses及伙伴《西努沙登加拉能源总体规划》，2023年12月。数据类型：资源潜力（表1），并非装机或项目；报告注明源自能矿部。技术潜力未必在电网、土地或成本上可行。生物质能以生物质为主，含少量垃圾和沼气。"
+   },
+   "laporan": "jetp-pemda-masterplan-ntb",
+   "hlm": 9,
+   "tautan": [
+    "/wilayah",
+    "/teknologi"
+   ]
+  }
+ ]
+}

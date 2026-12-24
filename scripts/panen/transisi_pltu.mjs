@@ -2,6 +2,7 @@
 // public/data/transisi_pltu.json: transisi PLTU ujung ke ujung. Hanya data baru + rujukan id ke pltu.json, captive_power.json, energi_baru.json,
 // pasar_listrik.json, isu.json, radar_kabupaten.json, regulasi.json (tanpa menyalin). Offline: node scripts/panen/transisi_pltu.mjs
 import fs from 'node:fs';
+import { bersih } from '../pipa/topik_bersih.mjs';
 import { fileURLToPath } from 'node:url';
 import { TGL, SUMBER, PRODUKSI, BIAYA, PENDANAAN, PEKERJA, PASAL3, CELAH } from './transisi_pltu_kurasi.mjs';
 
@@ -11,7 +12,8 @@ export const ISU_IDS = ['pensiun-dini-pltu', 'pltu-captive', 'jetp-cipp', 'co-fi
 export const REGULASI_IDS = ['perpres-112-2022', 'pp-40-2025', 'permen-esdm-12-2023', 'permen-esdm-19-2017', 'uu-30-2009', 'perpres-110-2025'];
 const r1 = (x, d = 0) => Math.round(x * 10 ** d) / 10 ** d;
 
-export function bangun(w = {}) {
+export function bangun(w = {}) { const r = bangunMentah(w); return { ...r, data: bersih(r.data) }; }
+function bangunMentah(w = {}) {
   const pltu = w.pltu || baca('pltu.json'), cap = w.cap || baca('captive_power.json'), radar = w.radar || baca('radar_kabupaten.json');
   const enb = w.enb || baca('energi_baru.json'), isu = w.isu || baca('isu.json'), reg = w.reg || baca('regulasi.json');
   const galat = [];

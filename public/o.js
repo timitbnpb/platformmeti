@@ -43,18 +43,19 @@ function tabelProgram(prog, rows) {
 
 async function mulai() {
   akar.innerHTML = hantuHtml(6);
-  const id = idJalur();
+  let id = idJalur();
   let org, proyek, prog, reg, berT, orang, mitra, foto, kbl;
   try {
     [org, proyek, prog, reg, berT, orang, mitra, foto, kbl] = await Promise.all(["organisasi", "proyek", "program", "regulasi", "berita", "orang", "mitra-meti"].map(muat).concat(muat("berita_foto").catch(() => ({})), muat("keberlanjutan").catch(() => ({}))));
   } catch { akar.innerHTML = galatHtml("pf.galat"); return; }
   await terapkanRevisi(orang.baris);
+  id = org.alias?.[id] || id; // id lama organisasi yang digabung
   const o = org.baris.find((x) => x.id === id);
   if (!o) { akar.innerHTML = galatHtml("pf.o.tak"); return; }
   document.title = `${o.nama} | ${t("pf.situs")}`;
 
   const idProyek = new Set(o.proyek_ids || []);
-  for (const p of proyek.baris) if (Object.values(p.pihak || {}).flat().some((x) => x.organisasi_id === id)) idProyek.add(p.id);
+  for (const p of proyek.baris) if (Object.values(p.pihak || {}).flat().some((x) => (org.alias?.[x.organisasi_id] || x.organisasi_id) === id)) idProyek.add(p.id);
   const rows = proyek.baris.filter((p) => idProyek.has(p.id)).map(barisProyek).sort((a, b) => (b.kap ?? -1) - (a.kap ?? -1) || a.nama.localeCompare(b.nama));
   const nProv = new Set(rows.map((r) => r.prov).filter(Boolean)).size;
   const kapMw = rows.filter((r) => r.kap !== null && /^MWp?$/i.test(r.sat)).reduce((s, r) => s + r.kap, 0);

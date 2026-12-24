@@ -20,7 +20,7 @@ function tabKonsorsium() {
 function tabPengembang() {
   const el = document.getElementById("swe-c-peng"); if (!el) return;
   const baris = pselRows().filter((r) => r.pengembang.length);
-  tabel(el, { satuan: "swe.u.proyek", per: 8, urutAwal: 0, menurun: false, kolom: [
+  tabel(el, { satuan: "swe.u.proyek_psel", per: 8, urutAwal: 0, menurun: false, kolom: [
     { label: t("swe.c.proyek_kota"), v: (r) => r.kota, f: (r) => `<span class="rg3-idk"><b>${esc(r.kota)}</b><small>${esc(r.provinsi)}</small></span>` },
     { label: t("swe.c.pengembang"), v: (r) => r.pengembang.map((p) => p.nama).join(), f: (r) => r.pengembang.map((p) => orgLogoSel(p.organisasi_id, p.nama.replace(/^Badan Pengelola Investasi Daya Anagata Nusantara \(Danantara\)$/, "Danantara"))).join("") },
     { label: t("swe.c.status"), v: (r) => statusDari(r), f: (r) => pil("swe.st.", statusDari(r)) },

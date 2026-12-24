@@ -3865,7 +3865,7 @@
  "pembanding_iesr": [
   {
    "id": "ieto-004",
-   "label": "Pangsa EBT dalam pembangkitan listrik, jenis baseload (hidro, panas bumi, bioenergi)",
+   "label": "Pangsa energi terbarukan dalam pembangkitan listrik, jenis baseload (hidro, panas bumi, bioenergi)",
    "nilai": 18.6,
    "satuan": "persen",
    "tahun_data": 2023,
@@ -3876,7 +3876,7 @@
   },
   {
    "id": "ieto-005",
-   "label": "Pangsa EBT variabel (surya, bayu) dalam pembangkitan listrik",
+   "label": "Pangsa energi terbarukan variabel (surya, bayu) dalam pembangkitan listrik",
    "nilai": 0.4,
    "satuan": "persen (batas atas, 'di bawah 0,4')",
    "tahun_data": 2023,
@@ -3931,7 +3931,7 @@
   },
   {
    "id": "ieto-017",
-   "label": "Draf RUKN 2024-2060: kapasitas pembangkit EBT 2040",
+   "label": "Draf RUKN 2024-2060: kapasitas pembangkit energi terbarukan 2040",
    "nilai": 117,
    "satuan": "GW",
    "tahun_data": 2040,
@@ -3942,7 +3942,7 @@
   },
   {
    "id": "ieto-018",
-   "label": "Draf RUKN 2024-2060: kapasitas pembangkit EBT 2060",
+   "label": "Draf RUKN 2024-2060: kapasitas pembangkit energi terbarukan 2060",
    "nilai": 281,
    "satuan": "GW",
    "tahun_data": 2060,
@@ -3953,7 +3953,7 @@
   },
   {
    "id": "ieto-020",
-   "label": "Draf RUKN: pangsa EBT dalam pembangkitan 2040",
+   "label": "Draf RUKN: pangsa energi terbarukan dalam pembangkitan 2040",
    "nilai": 47,
    "satuan": "persen",
    "tahun_data": 2040,
@@ -3964,7 +3964,7 @@
   },
   {
    "id": "ieto-022",
-   "label": "Draf RUKN: pangsa EBT dalam pembangkitan 2060",
+   "label": "Draf RUKN: pangsa energi terbarukan dalam pembangkitan 2060",
    "nilai": 49,
    "satuan": "persen",
    "tahun_data": 2060,
@@ -3975,7 +3975,7 @@
   },
   {
    "id": "ieto-027",
-   "label": "Rencana ARED PLN: tambahan pembangkit baru dan EBT sampai 2040",
+   "label": "Rencana ARED PLN: tambahan pembangkit baru dan energi terbarukan sampai 2040",
    "nilai": 100,
    "satuan": "GW",
    "tahun_data": 2040,
@@ -3986,7 +3986,7 @@
   },
   {
    "id": "ieto-031",
-   "label": "Seruan IESR: kapasitas EBT nasional menjadi tiga kali lipat pada 2030",
+   "label": "Seruan IESR: kapasitas energi terbarukan nasional menjadi tiga kali lipat pada 2030",
    "nilai": 100,
    "satuan": "GW",
    "tahun_data": 2030,
@@ -4021,12 +4021,12 @@
   }
  ],
  "celah": [
-  "Kurtailmen (energi EBT variabel yang dibuang): tidak ada angka publik per sistem di RUPTL 2025-2034 maupun Statistik Ketenagalistrikan 2024; belum tersedia (menunggu dokumen sumber) (laporan operasi sistem PLN atau permintaan data ke ESDM).",
-  "Faktor kapasitas per operator panas bumi dan hidro: laporan tahunan operator (PGE, Star Energy, Medco Power, PLN Indonesia Power) tidak dipanen; halaman memakai faktor kapasitas EST per provinsi dari Statistik 2024.",
-  "Faktor emisi grid resmi ESDM per sistem (Kepmen ESDM faktor emisi GRK sistem ketenagalistrikan): dokumen tidak ada di korpus lokal; belum tersedia (menunggu dokumen sumber). Halaman memakai intensitas emisi turunan dari tabel RUPTL (emisi GRK dibagi produksi).",
-  "Pajak karbon: tarif Rp30 per kg CO2e (UU 7/2021 Pasal 13) dan penundaan pemberlakuan tidak ada naskahnya di korpus regulasi lokal; hanya Perpres 98/2021 (dicabut) dan Perpres 110/2025 yang tercatat. UU HPP dan PMK terkait belum ada di korpus.",
-  "Status SRN PPI per proyek EBT: portal SRN (srn.menlhk.go.id) tidak dipanen; yang tampil adalah proyek terdaftar di IDXCarbon dan registri Gold Standard/Verra yang sudah ada di karbon.json dan karbon_proyek.json.",
-  "Tambahan kapasitas EBT per bulan: siaran pers ESDM/PLN tidak memuat deret bulanan terstruktur; yang tampil deret tahunan Statistik Ketenagalistrikan (rata-rata per bulan = EST).",
-  "Kapasitas serap EBT variabel per sistem (batas penetrasi PLN) dan skenario Ember 14 persen 2030 ke 36 persen 2050: tidak ada tabel terbaca di RUPTL; halaman memakai rasio PLTS+PLTB rencana RUPTL terhadap beban puncak neto 2034 (EST)."
+  "Kurtailmen (energi terbarukan variabel yang dibuang): tidak ada angka publik per sistem di RUPTL 2025-2034 maupun Statistik Ketenagalistrikan 2024; belum tersedia (menunggu dokumen sumber) (laporan operasi sistem PLN atau permintaan data ke ESDM).",
+  "Faktor kapasitas per operator panas bumi dan hidro (PGE, Star Energy, Medco Power, PLN Indonesia Power) belum tersedia di halaman ini; yang dipakai angka perkiraan per provinsi dari Statistik 2024.",
+  "Faktor emisi grid resmi ESDM per sistem belum tersedia di halaman ini. Yang dipakai intensitas emisi turunan dari tabel RUPTL.",
+  "Tarif pajak karbon dan penundaan pemberlakuannya (UU 7/2021 dan aturan turunannya) belum tersedia di halaman ini. Yang tercatat hanya Perpres 98/2021 (dicabut) dan Perpres 110/2025.",
+  "Status SRN PPI per proyek energi terbarukan belum tersedia di halaman ini. Yang tampil adalah proyek terdaftar di IDXCarbon dan registri Gold Standard atau Verra.",
+  "Tambahan kapasitas energi terbarukan per bulan: siaran pers ESDM/PLN tidak memuat deret bulanan terstruktur; yang tampil deret tahunan Statistik Ketenagalistrikan (rata-rata per bulan = EST).",
+  "Kapasitas serap energi terbarukan variabel per sistem (batas penetrasi PLN) dan skenario Ember 14 persen 2030 ke 36 persen 2050: tidak ada tabel terbaca di RUPTL; halaman memakai rasio PLTS+PLTB rencana RUPTL terhadap beban puncak neto 2034 (EST)."
  ]
 }

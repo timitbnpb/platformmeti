@@ -28,7 +28,7 @@ const grupHtml = ([k, daftar, awalan], p) => `<fieldset class="bo-pilih jm-penuh
 function profilHtml() {
   const p = SAYA.profil || {};
   const medan = [{ nama: "provinsi", label: "dang.f.provinsi", jenis: "pilih", nilai: p.provinsi, opsi: [["", "-"], ...PROV] }, { nama: "cari", label: "dang.f.cari", jenis: "panjang", nilai: p.cari, maks: 300 }, { nama: "ikut", label: "dang.f.ikut", jenis: "cek", nilai: p.ikut }];
-  return `${SAYA.kta ? "" : pesanHtml("info", t("dang.perlu_kta"))}<form class="bo-form" id="dangProfil">${GRUP.map((g) => grupHtml(g, p)).join("")}<div class="jm-form-grid">${medan.map((m) => medanHtml(m)).join("")}</div><div class="bo-status" aria-live="polite"></div><div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama">${ikon("centang", 16)}<span>${esc(t("dang.simpan"))}</span></button></div></form>`;
+  return `<form class="bo-form" id="dangProfil">${GRUP.map((g) => grupHtml(g, p)).join("")}<div class="jm-form-grid">${medan.map((m) => medanHtml(m)).join("")}</div><div class="bo-status" aria-live="polite"></div><div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama">${ikon("centang", 16)}<span>${esc(t("dang.simpan"))}</span></button></div></form>`;
 }
 const sertHtml = (s, milik) => `<li>${esc(s.nama)}, ${esc(s.penerbit)}, ${esc(s.nomor)}${s.berlaku_sampai ? `, ${esc(t("dang.s.sd", { tanggal: tanggal(s.berlaku_sampai) }))}` : ""} <span class="jm-pil ${s.status === "diperiksa" ? "jm-pil-ok" : "jm-pil-warn"}">${esc(t("dang.st." + s.status))}</span>${milik ? ` <button type="button" class="jm-tbl jm-tbl-kecil" data-hapus="${Number(s.id)}">${ikon("silang", 16)}<span>${esc(t("dang.hapus"))}</span></button>` : ""}</li>`;
 const alasanHtml = (a) => `<li>${esc(t("dang.cocok." + a.k, { v: a.v.map((x) => (a.k === "wilayah" ? namaProv(x) : t((a.k === "subsektor" ? "pj.tek." : "dang.peran.") + x))).join(", ") }))}</li>`;
@@ -48,10 +48,12 @@ async function muatDaftar() {
 }
 async function gambar() {
   try { SAYA = await api("/api/direktori-anggota/saya"); } catch (e) { akar.innerHTML = e.kode === "fitur_belum_aktif" ? kosongHtml("sv.nonaktif") : galatHtml(e.kode || "umum"); return; }
-  akar.innerHTML = exHtml({ id: "cari", ikon: "direktori", judulHtml: esc(t("dang.cari_j")), isiHtml: `<form class="jm-form-grid" id="dangSaring">${saringMedan().map((m) => medanHtml({ ...m, wajib: true })).join("")}</form><div id="dang-daftar">${hantuHtml(3)}</div>` })
+  const cari = SAYA.kta ? `<form class="jm-form-grid" id="dangSaring">${saringMedan().map((m) => medanHtml({ ...m, wajib: true })).join("")}</form><div id="dang-daftar">${hantuHtml(3)}</div>`
+    : `${pesanHtml("info", t("dang.siapkan"))}<div class="jm-aksi"><a class="jm-tbl jm-tbl-utama" href="/kta">${ikon("kartu", 16)}<span>${esc(t("dang.ke_kta"))}</span></a><a class="jm-tbl" href="/daftar">${ikon("centang", 16)}<span>${esc(t("dang.ke_daftar"))}</span></a></div>`;
+  akar.innerHTML = exHtml({ id: "cari", ikon: "direktori", judulHtml: esc(t("dang.cari_j")), isiHtml: cari })
     + exHtml({ id: "profil", ikon: "orang", judulHtml: esc(t("dang.profil_j")), isiHtml: profilHtml() })
     + exHtml({ id: "sert", ikon: "perisai", judulHtml: esc(t("dang.sert_j")), isiHtml: `<ul class="bo-titik">${SAYA.sertifikat.map((s) => sertHtml(s, true)).join("")}</ul><form class="bo-form" id="dangSert"><div class="jm-form-grid">${sertMedan().map((m) => medanHtml(m)).join("")}</div><div class="bo-status" aria-live="polite"></div><div class="jm-aksi"><button type="submit" class="jm-tbl">${ikon("tambah", 16)}<span>${esc(t("dang.s.tambah"))}</span></button></div></form>` });
-  muatDaftar();
+  if (SAYA.kta) muatDaftar();
 }
 akar.addEventListener("change", (e) => {
   const f = e.target.closest("#dangSaring");
@@ -64,7 +66,7 @@ akar.addEventListener("submit", async (e) => {
   if (f.id !== "dangProfil") return;
   const d = new FormData(f);
   const badan = { ikut: f.elements.ikut.checked, provinsi: d.get("provinsi") || null, cari: d.get("cari").trim() || null, ...Object.fromEntries(GRUP.map(([k]) => [k, d.getAll(k)])) };
-  if (await kirimBorang(f, () => api("/api/direktori-anggota/saya", { metode: "PUT", badan }))) { f.querySelector(".bo-status").innerHTML = pesanHtml("ok", t("dang.tersimpan")); SAYA.profil = badan; muatDaftar(); }
+  if (await kirimBorang(f, () => api("/api/direktori-anggota/saya", { metode: "PUT", badan }))) { f.querySelector(".bo-status").innerHTML = pesanHtml("ok", t("dang.tersimpan")); SAYA.profil = badan; if (SAYA.kta) muatDaftar(); }
 });
 akar.addEventListener("click", async (e) => {
   if (e.target.closest("[data-aksi=ulang]")) return void gambar();

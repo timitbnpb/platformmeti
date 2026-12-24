@@ -49,6 +49,7 @@ function indeks() {
     { k: "rmmin", label: t("sp2.kol.rmmin"), v: rmMin, num: true, f: (s) => (rmMin(s) == null ? "-" : num(rmMin(s), 1) + "%") },
     { k: "bpp", label: t("sp2.kol.bpp"), v: (s) => bppRentang(s)?.[1] ?? null, num: true, f: bppTeks },
     { k: "ruptl", label: t("sp2.kol.ruptl"), v: (s) => s.ruptl.mw, num: true, f: (s) => num(s.ruptl.mw) },
+    { k: "simpan", label: t("sp2.kol.simpan"), v: (s) => s.ruptl.penyimpanan_mw, num: true, f: (s) => num(s.ruptl.penyimpanan_mw) },
   ];
   $("isi").innerHTML = `<div id="s-kap"></div><div id="s-bauran"></div><div id="s-tabel"></div><div id="s-inter"></div><div id="s-celah"></div>`;
   $("s-kap").innerHTML = seksi({ id: "kap", ik: "grafik", topik: t("sp2.kap.topik"), judul: t("sp2.kap.judul", { n: num(S.length), mw: num(tot) }), sub: t("sp2.kap.sub"), turunan: false, isi: `${narasi(t("sp2.kap.narasi"))}${lgJenis(JENIS)}<div id="bar-kap">${bar}</div>` });

@@ -1,7 +1,7 @@
 /* /baterai-ev: pembantu bersama semua tab. Memakai ulang rg3_umum.js (logo, bendera, label bukti, kerangka exhibit) dan memuat berkas data
    tambahan saat runtime. Semua berkas tahan kosong: yang tidak ada menjadi null dan tab menampilkan keadaan kosong. */
 import { D, muatSemua, berisi, ex, t, esc, ikon, num, bukti, luar, logoHtml, namaOrg, negaraSel, bendera, chip, lbl, daftarCelah, catatan, sumberBerkas, urlGet, urlSet, kosongTab, amanUrl, namaNegara, warnaIdx } from "/rg3_umum.js";
-import { bahasa, bahasaData } from "/i18n.js";
+import { bahasa, bahasaData, tanggal } from "/i18n.js";
 
 export { D, berisi, ex, t, esc, ikon, num, bukti, luar, logoHtml, namaOrg, negaraSel, bendera, chip, lbl, daftarCelah, catatan, sumberBerkas, urlGet, urlSet, kosongTab, namaNegara, warnaIdx };
 export const X = {};
@@ -25,6 +25,7 @@ export function buktiBe(r, sumberId = r.sumber_id) {
 }
 export const tautSumber = (id) => { const s = sumberBe(id); return s ? luar(s.url, s.penerbit) : ""; };
 export const sumberHtmlBe = (ids) => { const l = [...new Set(ids)].map(sumberBe).filter(Boolean); return l.length ? `<span class="bev-sumber">${l.map((s) => luar(s.url, s.penerbit)).join(", ")}</span>` : ""; };
+export const tglBaca = (iso) => tanggal(iso, { gaya: "panjang" });
 export const tahapData = (id) => (X.be?.tahap || []).find((x) => x.id === id) || null;
 export const juta = (usd, d = 1) => num(usd / 1e6, d);
 /** Deret nilai GWh, ton, dan sebagainya dengan satuan; rentang {min,max} ditulis dengan kata sambung dari kamus. */

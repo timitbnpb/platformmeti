@@ -103,6 +103,8 @@ function unduhCsv() {
 
 /* ---------- 1. proyeksi ---------- */
 const AKHIR = 2050;
+/* sama dengan halaman Target: tahun sesudah 2070 tidak ditulis sebagai tahun */
+const tahunTeks = (y) => (y == null ? t("al.proyeksi.tak") : y > 2070 ? t("st.lewat2070") : String(y));
 function layarProyeksi(d) {
   const tek = Object.keys(d.tek), awal = d.total.at(-1), bAwal = d.bauran, eiAkhir = d.bauranEi.at(-1), r = d.target.ruptl;
   S.laju ??= { ...d.laju };
@@ -123,7 +125,7 @@ function layarProyeksi(d) {
       t("al.proyeksi.uji_bauran", { n: N(u.bauran.n), g: N(u.bauran.galat, 2), naif: N(u.bauran.galatNaif, 2) })],
     kiri: `${angkaHtml([["alA1", t("al.proyeksi.a1", { tahun: r.tahun })], ["alA2", t("al.proyeksi.a2")], ["alA3", t("al.proyeksi.a3", { p: ken[0].persen, tahun: ken[0].tahun })], ["alA4", t("al.proyeksi.a4", { p: ken[1].persen, tahun: ken[1].tahun })]])}
       <p class="al-catat">${esc(t("al.proyeksi.banding", { mw: N(awal[1]), tm: awal[0], imw: N(irena[1]), ti: irena[0], p: N(bAwal[1], 2), tp: bAwal[0], e: N(eiAkhir[1], 2), te: eiAkhir[0] }))}</p>
-      <p class="al-catat">${esc(t("al.proyeksi.beda_target", { e: N(eiAkhir[1], 2), a: d.tahunEi[0] ?? "-", b: d.tahunEi[1] ?? "-" }))}</p>
+      <p class="al-catat">${esc(t("al.proyeksi.beda_target", { e: N(eiAkhir[1], 2), a: tahunTeks(d.tahunEi[0]), b: tahunTeks(d.tahunEi[1]) }))}</p>
       <div class="al-kendali">${tek.map((k) => geserHtml("laju-" + k, t("al.tek." + k), 6000, 1, S.laju[k])).join("")}${geserHtml("lajuB", t("al.proyeksi.geser_bauran"), 5, 0.01, S.lajuB)}
       <button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="reset">${esc(t("al.reset"))}</button></div>`,
     kanan: grafKotakHtml("alG1", t("al.proyeksi.g1"), [["al-b1", t("al.proyeksi.s_anda")], ["al-b2", "RUPTL"], ["al-b3", t("al.proyeksi.s_nyata")], ["al-b4", t("al.proyeksi.s_irena")]]) + grafKotakHtml("alG2", t("al.proyeksi.g2"), [["al-b1", t("al.proyeksi.s_anda")], ["al-b2", "KEN"], ["al-b3", t("al.proyeksi.s_nyata")], ["al-b4", t("al.proyeksi.s_ei")]]),
@@ -132,7 +134,6 @@ function layarProyeksi(d) {
     alG1: (w, h) => garisSvg(w, h, { label: t("al.proyeksi.g1"), pitaT: pitaJumlah(Object.values(d.tek), r.tahun), seri: [{ nama: t("al.proyeksi.s_irena"), g: "al-g4", titik: d.irena.filter((x) => x[0] >= 2015) }, { nama: t("al.proyeksi.s_nyata"), g: "al-g3", titik: d.total }, { nama: t("al.proyeksi.s_anda"), g: "al-g1", titik: proyeksi(d.total, jumlah(), r.tahun) }, { nama: "RUPTL", g: "al-g2", titik: jalurRuptl() }] }),
     alG2: (w, h) => garisSvg(w, h, { label: t("al.proyeksi.g2"), d: 0, pitaT: pita(d.bauranEi, AKHIR, 10, bAwal).map((p) => p.map((v, i) => (i ? batas(v) : v))), seri: [{ nama: t("al.proyeksi.s_ei"), g: "al-g4", titik: d.bauranEi }, { nama: t("al.proyeksi.s_nyata"), g: "al-g3", titik: [bAwal] }, { nama: t("al.proyeksi.s_anda"), g: "al-g1", titik: proyeksi([bAwal], S.lajuB, AKHIR).map(([y, v]) => [y, batas(v)]) }, { nama: "KEN", g: "al-g2", titik: jalurKen() }] }),
   };
-  const tahunTeks = (y) => (y == null || y > 2200 ? t("al.proyeksi.tak") : String(y));
   segar = () => {
     for (const k of tek) document.getElementById(`laju-${k}-o`).textContent = `${N(S.laju[k])} MW`;
     document.getElementById("lajuB-o").textContent = `${N(S.lajuB, 2)} ${t("al.proyeksi.poin")}`;
@@ -384,7 +385,7 @@ akar.addEventListener("change", (e) => {
 async function kepalaUbin() {
   const semua = await Promise.all(TAB.map(([a]) => muat(a).catch(() => null)));
   const [p, , m] = semua, lolos = Number(!!p?.uji.total.lolos) + Number(m?.uji.vonis === "lebih_baik");
-  const tgl = semua.map((d) => d?.dibangun_pada).filter(Boolean).sort().at(-1);
+  const tgl = semua.map((d) => d?.dibangun_pada).filter(Boolean).sort()[0]; // data tertua yang dipakai, bukan tanggal bangun terbaru
   khUbin("alUbin", [{ ikon: "analisis", nilai: N(TAB.length), label: t("al.u.analisis") }, { ikon: "centang", nilai: N(lolos), label: t("al.u.lolos") }, { ikon: "info", nilai: tanggal(tgl), label: t("al.u.tgl") }]);
 }
 const minta = new URLSearchParams(location.search).get("a");

@@ -17,7 +17,7 @@ test('celah: kapasitas null tidak jadi nol; kelebihan kapasitas = impor 0', () =
 });
 test('kebutuhan modul = MW surya RUPTL; skenario 100 GWp menambah tepat PLTS100', () => {
   const a = kebutuhanTahunan(rantai, false).modul, b = kebutuhanTahunan(rantai, true).modul;
-  assert.equal(a[2025], 275.4);
+  assert.equal(a[2025], 276.6);
   for (const th of TAHUN) assert.ok(Math.abs(b[th] - a[th] - (PLTS100[th] || 0)) < 0.2, String(th));
 });
 test('kapasitas modul domestik tidak memuat pabrik berorientasi ekspor', () => {

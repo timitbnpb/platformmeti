@@ -44,10 +44,10 @@ function saring(semua) {
 function ubin(semua) {
   const a = D.analisis, tahunPuncak = puncak().tahun;
   khUbin("kjAngka", [
-    { ikon: "koper", nilai: angka(semua.length), label: t("kj.u.lowongan") },
-    { ikon: "gedung", nilai: angka(new Set(semua.map((r) => r.org_id)).size), label: t("kj.u.org") },
+    ...(semua.length ? [{ ikon: "koper", nilai: angka(semua.length), label: t("kj.u.lowongan") },
+    { ikon: "gedung", nilai: angka(new Set(semua.map((r) => r.org_id)).size), label: t("kj.u.org") }] : []),
     { ikon: "grafik", nilai: angka(puncak().nilai), satuan: t("kj.u.sat"), label: t("kj.u.puncak", { tahun: tahunPuncak }) },
-    { ikon: "cari2", nilai: angka(D.periksa?.diperiksa || 0), label: t("kj.u.situs", { n: angka(D.periksa?.dengan_lowongan || 0) }) },
+    ...(semua.length ? [{ ikon: "cari2", nilai: angka(D.periksa?.diperiksa || 0), label: t("kj.u.situs", { n: angka(D.periksa?.dengan_lowongan || 0) }) }] : []),
   ]);
   return a;
 }
@@ -68,6 +68,7 @@ function kartu(r) {
   </article>`;
 }
 function gambarDaftar() {
+  if (!$("kjDaftar")) return;
   const semua = semuaLowongan(), hasil = saring(semua), jml = Math.max(1, Math.ceil(hasil.length / HAL));
   S.hal = Math.min(S.hal, jml);
   const aktif = S.q || S.tek || S.prov || S.jenjang;
@@ -80,6 +81,9 @@ function gambarDaftar() {
 }
 function bagianLowongan() {
   const semua = semuaLowongan();
+  // Belum ada lowongan: satu kalimat hasil pemeriksaan dan ajakan, tanpa saringan dan angka nol.
+  if (!semua.length) return exHtml({ id: "lowongan", ikon: "koper", topik: t("kj.ey.lowongan"), judulHtml: esc(t("kj.t.lowongan_kosong")),
+    isiHtml: `<p class="pt-bantu">${ikon("info", 16)}<span>${esc(t("kj.kosong_ringkas", { n: angka(D.periksa?.diperiksa || 0), tgl: D.periksa ? tanggal(D.periksa.tanggal) : "" }))}</span></p><div class="jm-aksi pt-aksi"><a class="jm-tbl jm-tbl-utama" href="#pasang">${ikon("tambah", 16)}<span>${esc(t("kj.t.pasang"))}</span></a></div>` });
   const hit = (f) => semua.filter((r) => r[f.k] === f.v).length;
   const tek = TEK.filter((k) => semua.some((r) => r.tek === k)).map((k) => [k, t("pj.tek." + k), "tek:" + k, hit({ k: "tek", v: k })]);
   const prov = [...new Set(semua.map((r) => r.kode).filter(Boolean))].sort((a, b) => namaProv(a).localeCompare(namaProv(b))).map((k) => [k, namaProv(k), "prov:" + k, hit({ k: "kode", v: k })]);
@@ -114,7 +118,8 @@ function bagianAnalisis() {
     subHtml: esc(t("kj.s.analisis", { n: angka(a.proyek), mw: angka(a.mw) })), aksiHtml: aksiHtml({ csv: false }),
     isiHtml: `<div class="kj-segmen">${segHtml("kjMetrik", "kj.metrik", [["total", "kj.m.total"], ["konstruksi", "kj.m.konstruksi"], ["om", "kj.m.om"]], S.metrik)}${segHtml("kjBasis", "kj.basis", [["oecd", "kj.b.oecd"], ["asia", "kj.b.asia"]], S.basis)}</div>
       <div id="kjLegenda"></div><div id="kjGrafik" class="ih-bagan"></div>
-      <p class="jm-bantu kj-catatan">${ikon("info", 16)}<span>${esc(t("kj.n.analisis", { m: angka(a.dikeluarkan.penyimpanan_mw), asia: angka(D.faktor.pengali_asia, { desimal: 1 }) }))}</span></p>
+      <p class="jm-bantu kj-catatan">${ikon("info", 16)}<span>${esc(t("kj.n.resmi"))}</span></p>
+      <p class="jm-bantu kj-catatan">${ikon("info", 16)}<span>${esc(t("kj.n.analisis", { m: angka(a.dikeluarkan.penyimpanan_mw), nuk: angka(a.dikeluarkan.nuklir_mw), asia: angka(D.faktor.pengali_asia, { desimal: 1 }) }))}</span></p>
       ${sumberLipat(D.sumber.filter((s) => s.id !== "irena-jobs").map((s) => ({ sumber: s.penerbit, halaman: s.judul, url: s.url, tanggal: D.diperbarui })))}`,
   });
 }
@@ -285,7 +290,7 @@ async function putus(tombol) {
   const k = tombol.closest(".kj-antre"), catatan = k.querySelector("[data-catatan]").value.trim(), aksi = tombol.dataset.aksi;
   if (aksi === "tolak" && !catatan) { k.querySelector("[data-catatan]").focus(); return; }
   tombol.disabled = true;
-  try { await api(`/api/admin/kerja/${k.dataset.id}`, { metode: "POST", badan: { aksi, catatan: catatan || null } }); await muatAntrean(); if (aksi === "terbit") { await muatAnggota(); gambarDaftar(); } }
+  try { await api(`/api/admin/kerja/${k.dataset.id}`, { metode: "POST", badan: { aksi, catatan: catatan || null } }); await muatAntrean(); if (aksi === "terbit") { await muatAnggota(); if ($("kjDaftar")) gambarDaftar(); else await muat(); } }
   catch (e) { tombol.disabled = false; k.insertAdjacentHTML("beforeend", `<p class="jm-pesan jm-pesan-galat" role="alert">${esc(galatTeks(e.kode))}</p>`); }
 }
 
@@ -331,8 +336,10 @@ async function muat() {
   const muatOrg = fetch("/data/organisasi.json", { credentials: "same-origin" }).then((r) => r.json()).then((o) => { ORG = new Map((o.baris || []).map((x) => [x.id, x.nama])); }).catch(() => {});
   await Promise.all([muatAnggota(), muatSaya(), muatOrg]);
   ubin(semuaLowongan());
-  isi.innerHTML = [bagianLowongan(), bagianAnalisis(), bagianPeta(), V ? bagianVokasi() : "", bagianSertifikasi(), `<div id="kjPasangW" class="jm-hal-pf">${bagianPasang()}</div>`, saya_admin ? bagianAntre() : ""].join("");
-  pasangMinat($("kjDaftar"), () => new Set((saya?.lowongan || []).map((x) => x.id))); gambarDaftar(); pasangLowongan(); gambarGrafik(); gambarPeta(); if (V) gambarVokasi(); pasangSegmen(); pasangForm();
+  const ada = semuaLowongan().length > 0, kebutuhan = [bagianAnalisis(), bagianPeta()];
+  isi.innerHTML = [...(ada ? [bagianLowongan(), ...kebutuhan] : [...kebutuhan, bagianLowongan()]), V ? bagianVokasi() : "", bagianSertifikasi(), `<div id="kjPasangW" class="jm-hal-pf">${bagianPasang()}</div>`, saya_admin ? bagianAntre() : ""].join("");
+  if (ada) { pasangMinat($("kjDaftar"), () => new Set((saya?.lowongan || []).map((x) => x.id))); gambarDaftar(); pasangLowongan(); }
+  gambarGrafik(); gambarPeta(); if (V) gambarVokasi(); pasangSegmen(); pasangForm();
   if (saya_admin) { muatAntrean(); $("kjAntre").addEventListener("click", (e) => { const b = e.target.closest("[data-aksi]"); if (b) putus(b); }); }
   import("/inti/pilih.js").then((m) => m.pasangPilih()).catch(() => {});
 }

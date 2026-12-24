@@ -3,6 +3,14 @@
  "dibangun_pada": "2026-11-08",
  "sumber": [
   {
+   "id": "investortrust-prod-2025",
+   "penerbit": "Investortrust (keterangan Menteri ESDM)",
+   "judul": "Produksi batu bara 2025 turun jadi 790 juta ton, DMO 32% (8 Januari 2026)",
+   "url": "https://investortrust.id/business/90736/produksi-batu-bara-2025-turun-jadi-790-juta-ton-dmo-32",
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
    "id": "esdm-dmo-2023",
    "penerbit": "Kementerian ESDM",
    "judul": "DMO terpenuhi, produksi batubara lampaui target 2023 (tabel 2020-2023: produksi, DMO, ekspor)",
@@ -159,6 +167,19 @@
     "catatan": {
      "id": "Data MODI awal 2025; ekspor dan DMO tidak berjumlah produksi (sisa = stok dan penjualan lain).",
      "en": "Early-2025 MODI data; export and DMO do not sum to production (remainder = stock and other sales)."
+    },
+    "tanggal": "2026-11-08"
+   },
+   {
+    "tahun": 2025,
+    "produksi": 790,
+    "dmo": 254,
+    "ekspor": 514,
+    "sumber_id": "investortrust-prod-2025",
+    "tingkat_bukti": "media",
+    "catatan": {
+     "id": "Keterangan Menteri ESDM 8 Januari 2026; ekspor, DMO, dan stok dibulatkan sehingga jumlahnya tidak persis sama dengan produksi. Sumber yang sama menyebut produksi 2024 sebesar 836 juta ton.",
+     "en": "Energy Minister statement, 8 January 2026; export, DMO and stock are rounded so they do not add exactly to production. The same source gives 836 Mt for 2024."
     },
     "tanggal": "2026-11-08"
    }
@@ -2294,16 +2315,14 @@
   "celah": [
    "Produksi batubara per provinsi dan tenaga kerja tambang per provinsi (Sakernas BPS, Minerba One Data) tidak ditemukan dalam bentuk terbuka yang bisa dibaca; tab Pekerja memakai faktor per juta ton dan proksi MW PLTU per provinsi.",
    "Ketergantungan PAD/DBH batubara per kabupaten tidak diterbitkan sebagai tabel terbuka; hanya total DBH Kaltim (semua jenis) yang terlihat di siaran DJPb, jadi tidak ditampilkan sebagai angka batubara.",
-   "Produksi 2025 penuh belum dirujuk: sumber media menyebut turun tetapi angka semester I berbeda antar media (317,7 vs 357,6 juta ton).",
    "Biaya pensiun dini per MW dihitung dari total dan MW yang dilaporkan (EST); ruang lingkup tiap taksiran berbeda (kompensasi kontrak, pembiayaan ulang, dukungan pekerja).",
-   "MW EBT pengganti memakai nameplate x faktor kapasitas dan bauran yang sama dengan captive_power.json (Hipotesis): tanpa baterai, transmisi, atau lahan; satu titik potensi tidak sama dengan lokasi tapak."
+   "MW EBT pengganti memakai nameplate x faktor kapasitas dan bauran yang sama dengan data pembangkit industri METI (Hipotesis): tanpa baterai, transmisi, atau lahan; satu titik potensi tidak sama dengan lokasi tapak."
   ],
   "celah_en": [
    "Coal output and mining jobs by province (BPS Sakernas, Minerba One Data) were not found in an openly readable form; the Workers tab uses a per-megatonne factor and plant MW per province as a proxy.",
    "Coal PAD/DBH dependence per regency is not published as an open table; only total East Kalimantan DBH (all types) appears in DJPb releases, so it is not shown as a coal figure.",
-   "Full-year 2025 output is not cited: media report a fall but the H1 figures differ (317.7 vs 357.6 Mt).",
    "Early-retirement cost per MW is derived from reported totals and MW (EST); scope differs across estimates (contract compensation, refinancing, worker support).",
-   "Replacement renewable MW uses nameplate x capacity factor and the same mix as captive_power.json (Hypothesis): no storage, transmission or land; a potential point is not a site."
+   "Replacement renewable MW uses nameplate x capacity factor and the same mix as METI industrial power data (Hypothesis): no storage, transmission or land; a potential point is not a site."
   ]
  }
 }

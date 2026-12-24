@@ -1,0 +1,1538 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-bcg-id-hambatan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Umur pembangkit fosil",
+       "en": "Age of fossil fleet",
+       "zh": "化石电厂机龄"
+      },
+      "kolom": "Indonesia",
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Umur pembangkit fosil",
+       "en": "Age of fossil fleet",
+       "zh": "化石电厂机龄"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Umur pembangkit fosil",
+       "en": "Age of fossil fleet",
+       "zh": "化石电厂机龄"
+      },
+      "kolom": "Texas",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Jangkauan dan kesiapan jaringan",
+       "en": "Grid reach and readiness",
+       "zh": "电网覆盖与准备度"
+      },
+      "kolom": "Indonesia",
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Jangkauan dan kesiapan jaringan",
+       "en": "Grid reach and readiness",
+       "zh": "电网覆盖与准备度"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Jangkauan dan kesiapan jaringan",
+       "en": "Grid reach and readiness",
+       "zh": "电网覆盖与准备度"
+      },
+      "kolom": "Texas",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Rumah tangga",
+       "en": "Households",
+       "zh": "居民家庭"
+      },
+      "kolom": "Indonesia",
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Rumah tangga",
+       "en": "Households",
+       "zh": "居民家庭"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Rumah tangga",
+       "en": "Households",
+       "zh": "居民家庭"
+      },
+      "kolom": "Texas",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Keselarasan pasar dan harga",
+       "en": "Market and price alignment",
+       "zh": "市场与价格协调"
+      },
+      "kolom": "Indonesia",
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Keselarasan pasar dan harga",
+       "en": "Market and price alignment",
+       "zh": "市场与价格协调"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Keselarasan pasar dan harga",
+       "en": "Market and price alignment",
+       "zh": "市场与价格协调"
+      },
+      "kolom": "Texas",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Kestabilan kebijakan",
+       "en": "Policy stability",
+       "zh": "政策稳定性"
+      },
+      "kolom": "Indonesia",
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Kestabilan kebijakan",
+       "en": "Policy stability",
+       "zh": "政策稳定性"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Kestabilan kebijakan",
+       "en": "Policy stability",
+       "zh": "政策稳定性"
+      },
+      "kolom": "Texas",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Biaya dan akses modal",
+       "en": "Cost of and access to capital",
+       "zh": "资本成本与获取"
+      },
+      "kolom": "Indonesia",
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Biaya dan akses modal",
+       "en": "Cost of and access to capital",
+       "zh": "资本成本与获取"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Biaya dan akses modal",
+       "en": "Cost of and access to capital",
+       "zh": "资本成本与获取"
+      },
+      "kolom": "Texas",
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Kelancaran perizinan",
+       "en": "Ease of permitting",
+       "zh": "审批顺畅度"
+      },
+      "kolom": "Indonesia",
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Kelancaran perizinan",
+       "en": "Ease of permitting",
+       "zh": "审批顺畅度"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Kelancaran perizinan",
+       "en": "Ease of permitting",
+       "zh": "审批顺畅度"
+      },
+      "kolom": "Texas",
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Hidro dan panas bumi (pasokan tetap)",
+       "en": "Hydro and geothermal (firm supply)",
+       "zh": "水电与地热（稳定供应）"
+      },
+      "kolom": "Indonesia",
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Hidro dan panas bumi (pasokan tetap)",
+       "en": "Hydro and geothermal (firm supply)",
+       "zh": "水电与地热（稳定供应）"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Hidro dan panas bumi (pasokan tetap)",
+       "en": "Hydro and geothermal (firm supply)",
+       "zh": "水电与地热（稳定供应）"
+      },
+      "kolom": "Texas",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Mineral kritis",
+       "en": "Critical minerals",
+       "zh": "关键矿产"
+      },
+      "kolom": "Indonesia",
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Mineral kritis",
+       "en": "Critical minerals",
+       "zh": "关键矿产"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Mineral kritis",
+       "en": "Critical minerals",
+       "zh": "关键矿产"
+      },
+      "kolom": "Texas",
+      "v": 0,
+      "teks": {
+       "id": "hambatan",
+       "en": "barrier",
+       "zh": "阻碍"
+      }
+     },
+     {
+      "label": {
+       "id": "Surya dan bayu",
+       "en": "Solar and wind",
+       "zh": "太阳能与风能"
+      },
+      "kolom": "Indonesia",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Surya dan bayu",
+       "en": "Solar and wind",
+       "zh": "太阳能与风能"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Surya dan bayu",
+       "en": "Solar and wind",
+       "zh": "太阳能与风能"
+      },
+      "kolom": "Texas",
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Kebijakan publik",
+       "en": "Public policy",
+       "zh": "公共政策"
+      },
+      "kolom": "Indonesia",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Kebijakan publik",
+       "en": "Public policy",
+       "zh": "公共政策"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Kebijakan publik",
+       "en": "Public policy",
+       "zh": "公共政策"
+      },
+      "kolom": "Texas",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Investor",
+       "en": "Investors",
+       "zh": "投资者"
+      },
+      "kolom": "Indonesia",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Investor",
+       "en": "Investors",
+       "zh": "投资者"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Investor",
+       "en": "Investors",
+       "zh": "投资者"
+      },
+      "kolom": "Texas",
+      "v": 4,
+      "teks": {
+       "id": "dorongan",
+       "en": "enabler",
+       "zh": "推动"
+      }
+     },
+     {
+      "label": {
+       "id": "Industri",
+       "en": "Industry",
+       "zh": "工业企业"
+      },
+      "kolom": "Indonesia",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Industri",
+       "en": "Industry",
+       "zh": "工业企业"
+      },
+      "kolom": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     },
+     {
+      "label": {
+       "id": "Industri",
+       "en": "Industry",
+       "zh": "工业企业"
+      },
+      "kolom": "Texas",
+      "v": 2,
+      "teks": {
+       "id": "campuran",
+       "en": "mixed",
+       "zh": "喜忧参半"
+      }
+     }
+    ],
+    "skala": [
+     {
+      "id": "hambatan",
+      "en": "barrier",
+      "zh": "阻碍"
+     },
+     {
+      "id": "dorongan",
+      "en": "enabler",
+      "zh": "推动"
+     }
+    ],
+    "ringkas": {
+     "nilai": 7
+    }
+   }
+  },
+  "lp-bcg-id-energi-primer": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Indonesia",
+      "a": 2000,
+      "b": 3200
+     },
+     {
+      "label": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "a": 2100,
+      "b": 1600
+     },
+     {
+      "label": "Texas",
+      "a": 4100,
+      "b": 4100
+     }
+    ],
+    "kepA": {
+     "id": "2025",
+     "en": "2025",
+     "zh": "2025年"
+    },
+    "kepB": {
+     "id": "2045",
+     "en": "2045",
+     "zh": "2045年"
+    },
+    "ringkas": {
+     "nilai": 60,
+     "nama": "Indonesia"
+    }
+   }
+  },
+  "lp-bcg-permintaan-listrik": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "ASEAN (6 negara)",
+       "en": "ASEAN (6 countries)",
+       "zh": "东盟六国"
+      },
+      "a": 5,
+      "b": 4
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "a": 5,
+      "b": 2
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "a": 3,
+      "b": 2
+     },
+     {
+      "label": {
+       "id": "Eropa",
+       "en": "Europe",
+       "zh": "欧洲"
+      },
+      "a": 2,
+      "b": 3
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "a": 6,
+      "b": 4
+     },
+     {
+      "label": {
+       "id": "Timur Tengah",
+       "en": "Middle East",
+       "zh": "中东"
+      },
+      "a": 4,
+      "b": 3
+     },
+     {
+      "label": {
+       "id": "Amerika Selatan",
+       "en": "South America",
+       "zh": "南美"
+      },
+      "a": 2,
+      "b": 3
+     },
+     {
+      "label": {
+       "id": "Afrika",
+       "en": "Africa",
+       "zh": "非洲"
+      },
+      "a": 3,
+      "b": 4
+     }
+    ],
+    "kepA": {
+     "id": "2020-2029",
+     "en": "2020-2029",
+     "zh": "2020-2029年"
+    },
+    "kepB": {
+     "id": "2030-2039",
+     "en": "2030-2039",
+     "zh": "2030-2039年"
+    },
+    "ringkas": {
+     "nilai": 5,
+     "nama": "ASEAN"
+    }
+   }
+  },
+  "lp-bcg-gas-tambahan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 200
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "v": 40
+     },
+     {
+      "label": {
+       "id": "Mesir",
+       "en": "Egypt",
+       "zh": "埃及"
+      },
+      "v": 35
+     },
+     {
+      "label": {
+       "id": "Arab Saudi",
+       "en": "Saudi Arabia",
+       "zh": "沙特阿拉伯"
+      },
+      "v": 25
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "v": 25
+     },
+     {
+      "label": {
+       "id": "Brasil",
+       "en": "Brazil",
+       "zh": "巴西"
+      },
+      "v": 20
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "v": 15
+     },
+     {
+      "label": "Indonesia",
+      "v": 15
+     },
+     {
+      "label": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 15
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 15
+     },
+     {
+      "label": {
+       "id": "Korea Selatan",
+       "en": "South Korea",
+       "zh": "韩国"
+      },
+      "v": 15
+     }
+    ],
+    "ringkas": {
+     "nilai": 15,
+     "nama": "Indonesia"
+    }
+   }
+  },
+  "lp-bcg-pltu-dunia": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 1147
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "v": 240
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "v": 196
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "v": 55
+     },
+     {
+      "label": "Indonesia",
+      "v": 52
+     },
+     {
+      "label": {
+       "id": "Afrika Selatan",
+       "en": "South Africa",
+       "zh": "南非"
+      },
+      "v": 44
+     },
+     {
+      "label": {
+       "id": "Korea Selatan",
+       "en": "South Korea",
+       "zh": "韩国"
+      },
+      "v": 41
+     },
+     {
+      "label": {
+       "id": "Rusia",
+       "en": "Russia",
+       "zh": "俄罗斯"
+      },
+      "v": 38
+     },
+     {
+      "label": {
+       "id": "Jerman",
+       "en": "Germany",
+       "zh": "德国"
+      },
+      "v": 32
+     },
+     {
+      "label": {
+       "id": "Polandia",
+       "en": "Poland",
+       "zh": "波兰"
+      },
+      "v": 28
+     }
+    ],
+    "ringkas": {
+     "nilai": 52,
+     "nama": "Indonesia"
+    }
+   }
+  },
+  "lp-bcg-biaya-modal": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "2015, WACC 5%",
+       "en": "2015, WACC 5%",
+       "zh": "2015年，WACC 5%"
+      },
+      "modal": 25,
+      "tetap": 25,
+      "variabel": 50
+     },
+     {
+      "label": {
+       "id": "2030, WACC 5%",
+       "en": "2030, WACC 5%",
+       "zh": "2030年，WACC 5%"
+      },
+      "modal": 40,
+      "tetap": 40,
+      "variabel": 20
+     },
+     {
+      "label": {
+       "id": "2030, WACC 7,5%",
+       "en": "2030, WACC 7.5%",
+       "zh": "2030年，WACC 7.5%"
+      },
+      "modal": 50,
+      "tetap": 35,
+      "variabel": 20
+     },
+     {
+      "label": {
+       "id": "2030, WACC 10%",
+       "en": "2030, WACC 10%",
+       "zh": "2030年，WACC 10%"
+      },
+      "modal": 55,
+      "tetap": 30,
+      "variabel": 20
+     }
+    ],
+    "seri": [
+     {
+      "k": "modal",
+      "nama": {
+       "id": "Biaya modal",
+       "en": "Capital cost",
+       "zh": "资本成本"
+      }
+     },
+     {
+      "k": "tetap",
+      "nama": {
+       "id": "Biaya tetap",
+       "en": "Fixed cost",
+       "zh": "固定成本"
+      }
+     },
+     {
+      "k": "variabel",
+      "nama": {
+       "id": "Biaya variabel",
+       "en": "Variable cost",
+       "zh": "可变成本"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 55
+    }
+   }
+  },
+  "lp-bcg-jaringan-ruang": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Tinjau batas operasi dan kontingensi",
+       "en": "Review operating limits and contingencies",
+       "zh": "复核运行限值与故障裕度"
+      },
+      "a": 5,
+      "b": 15
+     },
+     {
+      "label": {
+       "id": "Optimalkan topologi dan aliran daya",
+       "en": "Optimise topology and power flows",
+       "zh": "优化拓扑与潮流"
+      },
+      "a": 4,
+      "b": 6
+     },
+     {
+      "label": {
+       "id": "Fleksibilitas skala besar",
+       "en": "Flexibility at scale",
+       "zh": "规模化灵活性资源"
+      },
+      "a": 10,
+      "b": 15
+     },
+     {
+      "label": {
+       "id": "Arahkan lokasi beban dan pembangkit",
+       "en": "Steer location of load and generation",
+       "zh": "引导负荷与电源选址"
+      },
+      "a": 5,
+      "b": 10
+     }
+    ],
+    "ringkas": {
+     "nilai": 45
+    }
+   }
+  },
+  "lp-bcg-biaya-naik": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Hidrogen hijau, Eropa Tengah",
+       "en": "Green hydrogen, Central Europe",
+       "zh": "绿氢，中欧"
+      },
+      "v": 100
+     },
+     {
+      "label": {
+       "id": "PLTGU terima kunci",
+       "en": "Combined cycle, turnkey",
+       "zh": "燃气联合循环（交钥匙）"
+      },
+      "v": 100
+     },
+     {
+      "label": {
+       "id": "Gardu HVDC",
+       "en": "HVDC substation",
+       "zh": "HVDC换流站"
+      },
+      "v": 65
+     },
+     {
+      "label": {
+       "id": "CCUS, Texas",
+       "en": "CCUS, Texas",
+       "zh": "CCUS，得州"
+      },
+      "v": 25
+     }
+    ],
+    "ringkas": {
+     "nilai": 100
+    }
+   }
+  },
+  "lp-bcg-pangkas-emisi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Listrik",
+       "en": "Power",
+       "zh": "电力"
+      },
+      "siap": 42,
+      "kecil": 2,
+      "besar": 3
+     },
+     {
+      "label": {
+       "id": "Transportasi",
+       "en": "Transport",
+       "zh": "交通"
+      },
+      "siap": 12,
+      "kecil": 7,
+      "besar": 5
+     },
+     {
+      "label": {
+       "id": "Industri",
+       "en": "Industry",
+       "zh": "工业"
+      },
+      "siap": 6,
+      "kecil": 10,
+      "besar": 7
+     },
+     {
+      "label": {
+       "id": "Bangunan",
+       "en": "Buildings",
+       "zh": "建筑"
+      },
+      "siap": 4,
+      "kecil": null,
+      "besar": null
+     }
+    ],
+    "seri": [
+     {
+      "k": "siap",
+      "nama": {
+       "id": "Sudah atau segera bersaing",
+       "en": "Competitive now or soon",
+       "zh": "现已或即将具竞争力"
+      }
+     },
+     {
+      "k": "kecil",
+      "nama": {
+       "id": "Selisih kecil",
+       "en": "Small gap",
+       "zh": "差距较小"
+      }
+     },
+     {
+      "k": "besar",
+      "nama": {
+       "id": "Selisih besar",
+       "en": "Large gap",
+       "zh": "差距较大"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 64
+    }
+   }
+  },
+  "lp-bcg-dana-jaringan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Surya dan bayu",
+       "en": "Solar and wind",
+       "zh": "太阳能与风能"
+      },
+      "a": 650,
+      "b": 950
+     },
+     {
+      "label": {
+       "id": "Jaringan listrik",
+       "en": "Power grids",
+       "zh": "电网"
+      },
+      "a": 700,
+      "b": 900
+     }
+    ],
+    "ringkas": {
+     "nilai": 21
+    }
+   }
+  },
+  "lp-bcg-rantai-pasok": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Nikel ditambang (Indonesia)",
+       "en": "Nickel mined (Indonesia)",
+       "zh": "镍开采（印尼）"
+      },
+      "satu": 33,
+      "duatiga": 23,
+      "lain": 44
+     },
+     {
+      "label": {
+       "id": "Nikel dimurnikan (Tiongkok)",
+       "en": "Nickel refined (China)",
+       "zh": "镍精炼（中国）"
+      },
+      "satu": 35,
+      "duatiga": 23,
+      "lain": 42
+     },
+     {
+      "label": {
+       "id": "Tembaga ditambang (Cile)",
+       "en": "Copper mined (Chile)",
+       "zh": "铜开采（智利）"
+      },
+      "satu": 28,
+      "duatiga": 20,
+      "lain": 52
+     },
+     {
+      "label": {
+       "id": "Litium ditambang (Australia)",
+       "en": "Lithium mined (Australia)",
+       "zh": "锂开采（澳大利亚）"
+      },
+      "satu": 52,
+      "duatiga": 35,
+      "lain": 13
+     },
+     {
+      "label": {
+       "id": "Kobalt ditambang (RD Kongo)",
+       "en": "Cobalt mined (DR Congo)",
+       "zh": "钴开采（刚果（金））"
+      },
+      "satu": 69,
+      "duatiga": 8,
+      "lain": 23
+     },
+     {
+      "label": {
+       "id": "Tanah jarang dimurnikan (Tiongkok)",
+       "en": "Rare earths refined (China)",
+       "zh": "稀土精炼（中国）"
+      },
+      "satu": 87,
+      "duatiga": 12,
+      "lain": 1
+     },
+     {
+      "label": {
+       "id": "Polisilikon (Tiongkok)",
+       "en": "Polysilicon (China)",
+       "zh": "多晶硅（中国）"
+      },
+      "satu": 79,
+      "duatiga": 13,
+      "lain": 8
+     },
+     {
+      "label": {
+       "id": "Sel surya (Tiongkok)",
+       "en": "Solar cells (China)",
+       "zh": "太阳能电池片（中国）"
+      },
+      "satu": 85,
+      "duatiga": 12,
+      "lain": 3
+     },
+     {
+      "label": {
+       "id": "Sel baterai (Tiongkok)",
+       "en": "Battery cells (China)",
+       "zh": "电芯（中国）"
+      },
+      "satu": 76,
+      "duatiga": 8,
+      "lain": 16
+     },
+     {
+      "label": {
+       "id": "Turbin bayu (Tiongkok)",
+       "en": "Wind turbines (China)",
+       "zh": "风机（中国）"
+      },
+      "satu": 58,
+      "duatiga": 29,
+      "lain": 14
+     }
+    ],
+    "seri": [
+     {
+      "k": "satu",
+      "nama": {
+       "id": "Negara teratas",
+       "en": "Top country",
+       "zh": "第一大国"
+      }
+     },
+     {
+      "k": "duatiga",
+      "nama": {
+       "id": "Kedua dan ketiga",
+       "en": "Second and third",
+       "zh": "第二和第三"
+      }
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "Lainnya",
+       "en": "Others",
+       "zh": "其他"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 33,
+     "nama": "Indonesia"
+    }
+   }
+  },
+  "lp-bcg-lima-tuas": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Listrik bersih",
+       "en": "Clean power",
+       "zh": "电力脱碳"
+      },
+      "v": 26
+     },
+     {
+      "label": {
+       "id": "Efisiensi energi",
+       "en": "Energy efficiency",
+       "zh": "能源效率"
+      },
+      "v": 23
+     },
+     {
+      "label": {
+       "id": "Elektrifikasi pemakaian akhir",
+       "en": "End-use electrification",
+       "zh": "终端电气化"
+      },
+      "v": 22
+     },
+     {
+      "label": {
+       "id": "Bahan bakar rendah karbon",
+       "en": "Low-carbon fuels",
+       "zh": "低碳燃料"
+      },
+      "v": 16
+     },
+     {
+      "label": {
+       "id": "Penangkapan karbon",
+       "en": "Carbon capture",
+       "zh": "碳捕集"
+      },
+      "v": 13
+     }
+    ],
+    "ringkas": {
+     "nilai": 71
+    }
+   }
+  },
+  "lp-bcg-celah-dana": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Pemakaian akhir",
+       "en": "End use",
+       "zh": "终端使用"
+      },
+      "a": 6.1,
+      "b": 9.3
+     },
+     {
+      "label": {
+       "id": "Listrik",
+       "en": "Power",
+       "zh": "电力"
+      },
+      "a": 2.8,
+      "b": 7.8
+     },
+     {
+      "label": {
+       "id": "Infrastruktur",
+       "en": "Infrastructure",
+       "zh": "基础设施"
+      },
+      "a": -0.3,
+      "b": 2.3
+     },
+     {
+      "label": {
+       "id": "Bahan bakar",
+       "en": "Fuels",
+       "zh": "燃料"
+      },
+      "a": 2.7,
+      "b": -1.1
+     }
+    ],
+    "kepA": {
+     "id": "Skenario APS",
+     "en": "APS scenario",
+     "zh": "APS情景"
+    },
+    "kepB": {
+     "id": "Skenario NZE",
+     "en": "NZE scenario",
+     "zh": "NZE情景"
+    },
+    "ringkas": {
+     "nilai": 18.3
+    }
+   }
+  },
+  "lp-bcg-ppa-atau-milik": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Modal awal, PPA",
+       "en": "Upfront capital, PPA",
+       "zh": "初始投资，购电协议"
+      },
+      "a": 0,
+      "b": 0
+     },
+     {
+      "label": {
+       "id": "Modal awal, milik sendiri",
+       "en": "Upfront capital, ownership",
+       "zh": "初始投资，自持"
+      },
+      "a": 180,
+      "b": 240
+     },
+     {
+      "label": {
+       "id": "Penghematan bersih 25 tahun, PPA",
+       "en": "25-year net savings, PPA",
+       "zh": "25年净节省，购电协议"
+      },
+      "a": 500,
+      "b": 600
+     },
+     {
+      "label": {
+       "id": "Penghematan bersih 25 tahun, milik sendiri",
+       "en": "25-year net savings, ownership",
+       "zh": "25年净节省，自持"
+      },
+      "a": 1100,
+      "b": 1200
+     },
+     {
+      "label": {
+       "id": "Nilai kini bersih, PPA",
+       "en": "Net present value, PPA",
+       "zh": "净现值，购电协议"
+      },
+      "a": 140,
+      "b": 170
+     },
+     {
+      "label": {
+       "id": "Nilai kini bersih, milik sendiri",
+       "en": "Net present value, ownership",
+       "zh": "净现值，自持"
+      },
+      "a": 200,
+      "b": 250
+     }
+    ],
+    "ringkas": {
+     "nilai": 35
+    }
+   }
+  },
+  "lp-bcg-ambang-surya-diesel": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Jaringan kecil diesel",
+       "en": "Small diesel grids",
+       "zh": "小型柴油电网"
+      },
+      "a": 32,
+      "b": 40
+     },
+     {
+      "label": {
+       "id": "Beban puncak di pasar tumbuh",
+       "en": "Peak load in growth markets",
+       "zh": "成长市场的高峰负荷"
+      },
+      "a": 12,
+      "b": 14
+     },
+     {
+      "label": {
+       "id": "Pembangkit besar baru",
+       "en": "New large-scale power",
+       "zh": "新建大型电站"
+      },
+      "a": 6,
+      "b": 8
+     }
+    ],
+    "ringkas": {
+     "nilai": 32
+    }
+   }
+  }
+ }
+}

@@ -14,6 +14,7 @@ import { namaMedia, logoLokal } from "/inti/nama_media.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { namaProyek } from "/inti/nama_proyek.js";
 import { muat, namaRegulasi, kelasStatus } from "/publik.js";
+import { aktif, barisRinci } from "/inti/agregat_proyek.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
 
 /* pel = kunci peluang.json; harga = kunci harga_patokan; reg = topik regulasi; kep = kepakaran berita/organisasi; tkdn = kategori TKDN */
@@ -63,7 +64,8 @@ function olah() {
   const ber = (BER?.baris || []).filter((b) => (b.kepakaran || []).includes(C.kep)).sort((a, z) => urut(a.terbit, z.terbit));
   return { prov, proyek, ruptl, reg, org, ber };
 }
-const kapProyek = (p) => Number(p.kapasitas?.[0]?.nilai) || 0;
+const kapProyek = (p) => (/^MWp?$/.test(p.kapasitas?.[0]?.satuan) ? Number(p.kapasitas[0].nilai) || 0 : 0);   // ton/hari bukan daya
+const dijumlah = (a) => a.filter((p) => aktif({ status: p.status?.[0]?.nilai }));
 
 /* gaya halaman lama dimuat sekali bila modul belum memilikinya */
 for (const h of ["/analisis.css", "/grafik.css", "/teknologi.css"]) if (!document.querySelector(`link[href="${h}"]`)) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" href="${h}">`);
@@ -117,7 +119,7 @@ function sProyek(D) {
   }).join("");
   const lebih = navLokal({ total: urutP.length, per: BATAS_PROYEK, satuan: "jm.pag.u.proyek" });
   return bagian("tk-proyek", "proyek", "proyek", {
-    judulHtml: hlHtml("tk.s.proyek.j", num(urutP.length), { mw: num(jumlah(D.proyek.map(kapProyek))) }), sub: esc(t("tk.s.proyek.sub")),
+    judulHtml: hlHtml("tk.s.proyek.j", num(dijumlah(urutP).length), { mw: num(jumlah(dijumlah(urutP).map(kapProyek))) }), sub: esc(t("tk.s.proyek.sub")),
     isiHtml: tabel(["tk.c.nama", "tk.c.prov", "tk.c.kap", "tk.c.status", "tk.c.cod"], baris) + lebih,
     sumber: src("tk.src.proyek", PROY.dibangun_pada), csv: true,
     kakiHtml: lihatSemuaHtml(`/proyek?teknologi=${encodeURIComponent(KODE)}`, t("tk.lihat.proyek"), num(urutP.length)),
@@ -257,6 +259,7 @@ export async function mulai(el) {
   [PEL, RUPTL, PROY, RANTAI, TKDN, REG, ORG, BER, FOTO, WKP, ATAP] = await Promise.all(
     ["peluang", "ruptl", "proyek", C.rantai ? "rantai_plts" : null, C.tkdn ? "tkdn" : null, "regulasi", "organisasi", "berita", "berita_foto", C.wkp ? "wkp" : null, C.atap ? "plts_atap" : null].map((n) => (n ? ambil(n) : null)),
   );
+  const terpadu = await ambil("proyek_terpadu"); if (PROY && terpadu) PROY = { ...PROY, baris: barisRinci(terpadu, PROY) };   // daftar yang sama dengan /proyek dan hub
   if (!PEL && !PROY && !REG && !BER) { el.replaceChildren(); tampilGalat(el, () => location.reload()); return; }
   const D = olah();
   el.innerHTML = [sPotensi(D), sRuptl(D), sProyek(D), C.rantai || C.tkdn ? sRantai() : "", C.wkp ? sWkp() : "", C.atap ? sAtap() : "", sHarga(), sReg(D), sPemain(D), sBerita(D), sTelusur(), sCara(D)].join("");

@@ -398,6 +398,7 @@ export default {
     }
     res = new Response(res.body, res);
     if (!res.headers.has("x-content-type-options")) res.headers.set("x-content-type-options", "nosniff");
+    if (!res.headers.has("strict-transport-security")) res.headers.set("strict-transport-security", "max-age=31536000; includeSubDomains");
     res.headers.set("x-permintaan", idMinta);
     // Lalu lintas orang vs AI: dihitung sebelum gerbang masuk berlaku (bot yang menabrak /masuk tetap tercatat); galat tak pernah mengganggu respons.
     ctx?.waitUntil?.(catatHit(env, req, res.status).catch((e) => console.error("lalin", e?.message)));

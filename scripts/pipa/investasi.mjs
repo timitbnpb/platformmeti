@@ -16,6 +16,8 @@ export const TEK_DIPAKAI = ['surya', 'hidro', 'bayu', 'panas-bumi', 'bioenergi']
 export const STATUS_DIPAKAI = ['rencana', 'izin'];
 export const MW_MIN = 5;
 const PER_PROYEK_MAKS = 6;
+/* Listrik untuk ekspor: harga patokan Perpres 112 tidak berlaku. Bulan Island: izin bersyarat impor listrik dari EMA Singapura (8 Sep 2023). */
+const EKSPOR = new Set(['gem_solar_L100000808624']);
 const bulat = (x, d = 3) => (x == null || !Number.isFinite(x) ? null : Math.round(x * 10 ** d) / 10 ** d);
 const median = (a) => { const s = a.filter((x) => x != null).sort((p, q) => p - q); return s.length ? (s.length % 2 ? s[(s.length - 1) / 2] : (s[s.length / 2 - 1] + s[s.length / 2]) / 2) : null; };
 
@@ -60,7 +62,7 @@ export function bangun(D) {
   const kandidat = semua.filter((x) => x.prov_kode && radar[x.prov_kode]);
   const baris = kandidat.map((x) => {
     const prov = x.prov_kode;
-    const m = modelProyek(x, D);
+    const m = EKSPOR.has(x.id) ? { galat: ['tarif-ekspor'] } : modelProyek(x, D);
     const rk = risiko.get(x.id), iz = izinProv.get(x.prov_kode);
     const garduOk = prov && ['titik_persis', 'kabupaten'].includes(x.presisi) && Number.isFinite(x.lat);
     let jarak = null;
@@ -113,7 +115,7 @@ export function bangun(D) {
       { id: 'risiko', judul: 'Skor risiko proyek (kawasan hutan, gambut, bahaya)', berkas: 'risiko_proyek.json', tanggal: D.risiko.dibangun_pada },
       { id: 'izin', judul: 'Indeks perizinan provinsi', berkas: 'perizinan_provinsi.json', tanggal: D.perizinan.dibangun_pada },
       { id: 'radar', judul: 'Radar peluang investasi (sumber daya per provinsi)', berkas: 'radar_kabupaten.json', tanggal: D.radar.dibangun_pada },
-      { id: 'harga', judul: 'Harga patokan Perpres 112/2022', berkas: 'peluang.json', tanggal: D.peluang.dibangun_pada },
+      { id: 'harga', judul: 'Harga patokan Perpres 112/2022', berkas: 'peluang.json', tanggal: D.peluang.meta.diperbarui },
       { id: 'biaya', judul: 'Biaya bangun (IRENA, ESDM, proyek Indonesia)', berkas: 'biaya_bangun.json', tanggal: D.bangun.dibangun_pada },
       { id: 'gardu', judul: 'Gardu induk 150 kV ke atas (OpenStreetMap, ODbL)', berkas: 'geo/gardu.json', tanggal: D.gardu.meta.diperbarui },
       { id: 'pendanaan', judul: 'Skema dan pemberi dana (data pendanaan, pembiayaan luar negeri, pelaku global)', berkas: 'pendanaan.json', tanggal: D.pendanaan.dibangun_pada },

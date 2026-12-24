@@ -66,8 +66,8 @@ const ikTek = (k) => IKT[k] || ikon(TEMA_IKON[k] || "tek-listrik", 18);
 const klsTek = (k) => "jm-tek-" + (TEK_WARNA.has(k) ? k : "lain");
 const PROGRAM = { "plts-100gw": [/100\s*GW/i, "100 GW"], b50: [/\bB-?50\b|biodiesel/i, "B50"], e20: [/\bE-?20\b|etanol/i, "E20"], jetp: [/\bJETP\b/i, "JETP"], wte: [/\bPSEL\b|waste to energy|\bWtE\b|sampah.{0,25}(energi|listrik)|(energi|listrik).{0,25}sampah/i, "sampah"], ruptl: [/RUPTL/i, "RUPTL"], psn: [/\bPSN\b|Proyek Strategis Nasional/i, "PSN"] };
 const regulasiDisebut = () => { const m = new Map(); for (const r of B) for (const id of r.regulasi_ids || []) m.set(id, (m.get(id) || 0) + 1); return [...m].map(([id, n]) => ({ g: REG.find((q) => q.id === id), n })).filter((x) => x.g).sort((a, b) => b.n - a.n); };
-/** Perubahan 7 hari terakhir terhadap 7 hari sebelumnya (kosong bila sebelumnya nol). */
-const tren = (f) => { const ak = Date.parse(B[0].terbit), d = (r) => (ak - Date.parse(r.terbit)) / HARI; const a = B.filter((r) => f(r) && d(r) < 7).length, b = B.filter((r) => f(r) && d(r) >= 7 && d(r) < 14).length; return b ? Math.round((a / b - 1) * 100) : null; };
+/** Perubahan 7 hari terakhir terhadap 7 hari sebelumnya (kosong bila sebelumnya di bawah 5 berita: persennya tidak bermakna). */
+const tren = (f) => { const ak = Date.parse(B[0].terbit), d = (r) => (ak - Date.parse(r.terbit)) / HARI; const a = B.filter((r) => f(r) && d(r) < 7).length, b = B.filter((r) => f(r) && d(r) >= 7 && d(r) < 14).length; return b >= 5 ? Math.round((a / b - 1) * 100) : null; };
 const urutHitung = (f) => { const m = new Map(); for (const r of B) for (const k of f(r)) m.set(k, (m.get(k) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]); };
 
 function gambarPeta() {

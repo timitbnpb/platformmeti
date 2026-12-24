@@ -49,7 +49,7 @@ const pitaHtml = () => PITA.map(([f, ik, lab, lok, pencipta, lis], i) => {
 }).join("");
 $("panggung").innerHTML = `<div class="jm-pg-pitas">${pitaHtml()}</div>
 `;
-$("kaki-akun").innerHTML = `<nav><a href="${MI}/about" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_tentang">${t("masuk.k_tentang")}</a><a href="${MI}/policy/membership" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_privasi">${t("masuk.k_privasi")}</a><a href="${MI}" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_kontak">${t("masuk.k_kontak")}</a></nav><div class="jm-ig-sosial">${sosmedHtml(SOSMED, 18)}</div><small>&copy; 2026 METI</small>`;
+$("kaki-akun").innerHTML = `<nav><a href="${MI}/about" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_tentang">${t("masuk.k_tentang")}</a><a href="${MI}/policy" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_privasi">${t("masuk.k_privasi")}</a><a href="${MI}" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_kontak">${t("masuk.k_kontak")}</a></nav><div class="jm-ig-sosial">${sosmedHtml(SOSMED, 18)}</div><small>&copy; 2026 METI</small>`;
 
 // titik info kredit foto: satu popover terbuka; klik di luar atau Escape menutup
 const tutupKredit = () => { for (const b of $("panggung").querySelectorAll(".jm-pg-info[aria-expanded=true]")) { b.setAttribute("aria-expanded", "false"); b.nextElementSibling.hidden = true; b.closest(".jm-pg-pita").classList.remove("buka"); } };

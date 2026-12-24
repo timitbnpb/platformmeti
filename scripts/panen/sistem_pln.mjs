@@ -5,6 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { barisRinci } from '../../public/inti/agregat_proyek.js';
 
 const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const j = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data', f), 'utf8'));
@@ -37,6 +38,7 @@ const EBT = ['hidro', 'bayu', 'bioenergi', 'panas-bumi', 'surya'];
 // Id sistem riset (jaringan/curtailment/permintaan_baru, kunci RUPTL) -> id sistem PLN di sini. Sumatera satu tabel untuk dua sistem: nilainya bersama, bukan dibagi.
 const RISET_ID = { 'jawa-bali': ['jawabali'], sumbagut: ['sumatera'], sumbagselteng: ['sumatera'], kalbar: ['kalbar'], kalseltengtimra: ['kalseltengtimra'], sulbagut: ['sulbagut'], sulbagsel: ['sulbagsel'], 'nusa-tenggara': ['lombok', 'timor'], maluku: ['ambon', 'halmahera'], papua: ['jayapura', 'manokwari', 'merauke', 'nabire', 'wamena', 'sorong'] };
 const LINGKUP = { 'jawa-bali': 'Jawa-Bali', sumbagut: 'Sumatera', sumbagselteng: 'Sumatera' };
+const terbarukan = (b) => b.teknologi !== 'penyimpanan' && b.teknologi !== 'nuklir';
 const jum = (o, ks) => Math.round(ks.reduce((s, k) => s + (o?.[k] || 0), 0) * 100) / 100;
 
 export function rakit() {
@@ -59,14 +61,16 @@ export function rakit() {
     const beban = deret.length && (s.id !== 'sumbagut' && s.id !== 'sumbagselteng') ? Array.from({ length: 10 }, (_, i) => deret.reduce((a, x) => a + x.beban_puncak_neto_mw[i], 0)) : null;
     const rm = deret.length ? Array.from({ length: 10 }, (_, i) => Math.min(...deret.map((x) => x.rm_persen[i]))) : null;
     const prov = s.prov.map((k) => ({ kode: k, nama: w.baris.find((b) => b.kode === k)?.nama }));
-    const proy = pj.baris.filter((p) => p.teknologi && sistemDari.get(kodeNama.get(p.lokasi?.provinsi)) === s.id);
+    const proy = barisRinci(j('proyek_terpadu.json'), pj).filter((p) => p.teknologi && sistemDari.get(kodeNama.get(p.lokasi?.provinsi)) === s.id);
     const ringkas = (p) => ({ id: p.id, nama: p.nama, teknologi: p.teknologi, mw: mw(p), status: p.status?.[0]?.nilai ?? null, provinsi: p.lokasi.provinsi });
     const urut = (a) => a.sort((x, z) => (z.mw || 0) - (x.mw || 0));
     const beroperasi = urut(proy.filter((p) => p.status?.[0]?.nilai === 'beroperasi').map(ringkas)).slice(0, 8);
     const rencana = urut(proy.filter((p) => ['konstruksi', 'rencana'].includes(p.status?.[0]?.nilai)).map(ringkas)).slice(0, 8);
-    const rup = rp.baris.filter((b) => sistemDari.get(kodeNama.get(b.provinsi)) === s.id && b.cod_tahun?.length);
+    // tabel C9 dan C10 (gabungan Papua) tidak berprovinsi; penyimpanan dan nuklir bukan energi terbarukan
+    const semuaRup = rp.baris.filter((b) => (sistemDari.get(kodeNama.get(b.provinsi)) || (!b.provinsi && /^C(9|10)$/.test(b.tabel_ruptl) ? 'papua' : null)) === s.id && b.cod_tahun?.length);
+    const rup = semuaRup.filter(terbarukan), simpan = semuaRup.filter((b) => b.teknologi === 'penyimpanan');
     const perTahun = {};
-    for (const b of rup) { const th = b.cod_tahun[0]; if (th < 2025 || th > 2034) continue; perTahun[th] ??= {}; perTahun[th][b.teknologi] = Math.round(((perTahun[th][b.teknologi] || 0) + (b.kapasitas_mw || 0)) * 10) / 10; }
+    for (const b of semuaRup) { const th = b.cod_tahun[0]; if (th < 2025 || th > 2034) continue; perTahun[th] ??= {}; perTahun[th][b.teknologi] = Math.round(((perTahun[th][b.teknologi] || 0) + (b.kapasitas_mw || 0)) * 10) / 10; }
     const bpp = s.bpp.map((k) => bl.bpp_sistem.find((x) => x.kunci === k)).filter(Boolean).map((x) => ({ kunci: x.kunci, nama: x.nama, rp_kwh: x.rp_kwh }));
     const rid = RISET_ID[s.id], bersama = rid.includes('sumatera');
     const jar = rj.baris.filter((x) => rid.includes(x.sistem_id));
@@ -87,7 +91,7 @@ export function rakit() {
       beban_puncak_mw: beban, rm_persen: rm, rm_ket: s.rm && !sub.length ? 'sistem-sumatera' : sub.length > 1 ? 'terendah-subsistem' : 'sistem',
       ebt_dmn_mw: deret.length && beban ? Array.from({ length: 10 }, (_, i) => deret.reduce((a, x) => a + x.ebt_dmn_mw[i], 0)) : null,
       penyimpanan_ruptl_mw: deret.reduce((a, x) => a + x.penyimpanan_ruptl_mw, 0) || null, tahun_awal_neraca: kea.tahun_neraca,
-      susut_persen: null, bpp, ruptl: { per_tahun: perTahun, jumlah_proyek: rup.length, mw: Math.round(rup.reduce((a, b) => a + (b.kapasitas_mw || 0), 0)) },
+      susut_persen: null, bpp, ruptl: { per_tahun: perTahun, jumlah_proyek: rup.length, mw: Math.round(rup.reduce((a, b) => a + (b.kapasitas_mw || 0), 0)), penyimpanan_mw: Math.round(simpan.reduce((a, b) => a + (b.kapasitas_mw || 0), 0)) },
       interkoneksi: INTERKONEKSI.filter((x) => x.antara.includes(s.id)).map((x) => x.id), pembangkit_beroperasi: beroperasi, pembangkit_rencana: rencana,
     };
   });

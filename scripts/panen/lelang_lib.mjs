@@ -11,10 +11,11 @@ const TGL_OK = /^\d{4}(-\d{2}(-\d{2})?)?$/;
 /** Rakit lelang.json. seed = lelang_seed.mjs; tender = tender.json (ESDM); regulasi = regulasi.json. */
 export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
   const reg = new Map((regulasi?.baris || []).map((r) => [r.id, r]));
-  const sumber = seed.SUMBER.map((s) => ({ ...s, tanggal_ambil: seed.TGL_AMBIL }));
+  const sumber = seed.SUMBER.map((s) => ({ tanggal_ambil: seed.TGL_AMBIL, ...s }));
   const ada = new Set(sumber.map((s) => s.id));
   const SUM = { "berita-cnbc-lelang-2025": "s-cnbc-lelang-2025" };
-  const dariTender = (tender?.baris || []).map((r) => {
+  const dariSeed = new Set(seed.PUTARAN.map((p) => p.id)); // putaran yang sudah dikurasi mengalahkan baris tender
+  const dariTender = (tender?.baris || []).filter((r) => !dariSeed.has("lel_" + r.id)).map((r) => {
     const kode = kodeProv(r.provinsi);
     return {
       id: "lel_" + r.id, nama: r.judul, kategori: "pemerintah", penyelenggara: { nama: r.instansi, org_id: null }, teknologi: r.teknologi === "pltp" ? "panas-bumi" : "campuran",
@@ -31,7 +32,7 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
   return {
     lapis: "publik", dibangun_pada: tanggal || seed.TGL_AMBIL, jumlah: putaran.length,
     meta: {
-      metode: "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov 2026 (media, siaran, kajian) ditambah tender.json; tanpa login, tanpa CAPTCHA. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar dari peluang.json.",
+      metode: "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah tender.json; tanpa login, tanpa CAPTCHA. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar dari peluang.json.",
       celah: [
         "Portal pengadaan resmi PLN (eproc.pln.co.id) dan LPSE berCAPTCHA/login tidak dibaca; hasil tender per paket (peserta, harga tawar) hampir seluruhnya tidak diumumkan di sumber terbuka.",
         "Hanya satu putaran (Cirata) yang punya harga PPA publik pada seed ini; harga tawar peserta kalah tidak ditemukan.",

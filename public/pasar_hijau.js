@@ -34,14 +34,15 @@ function ubin() {
 function rangka() {
   const sw = jml("swasta-atau-lain"), pln = jml("pln"), est = " " + pil("an.est");
   const ex = (o) => exHtml({ ...o, aksiHtml: aksiHtml({ csv: !!o.csv }), tingkat: "h2" });
-  const w = d.proyek_wilayah, top = w.find((r) => r.provinsi !== "tanpa-provinsi");
+  const w = d.proyek_wilayah, top = w.filter((r) => r.provinsi !== "tanpa-provinsi").reduce((a, r) => (r.beroperasi_mw > a.beroperasi_mw ? r : a));
   $("isi").innerHTML = [
     ex({ id: "ipp", ikon: "gedung", topik: t("pm.ey.ipp"), judulHtml: hlHtml("pm.t.ipp", `${num((sw / (sw + pln)) * 100, 0)}%`, { n: d.pemilik_pembangkit.length, gw: n1(sw / 1000, 1) }) + est, subHtml: esc(t("pm.s.ipp")), csv: true,
-      isiHtml: `${legendaHtml([{ kelas: GRUP["swasta-atau-lain"], label: t("pm.grup.swasta-atau-lain") }, { kelas: GRUP.pln, label: t("pm.grup.pln") }])}<div id="g-ipp" class="ih-bagan"></div>${detailHtml()}<div id="tb-ipp" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("pm.n.ipp"))}</p>${src("gppd")}` }),
-    ex({ id: "wilayah", ikon: "peta", topik: t("pm.ey.wilayah"), judulHtml: hlHtml("pm.t.wilayah", `${num(top.mw, 0)} MW`, { prov: top.provinsi, n: w.length }), subHtml: esc(t("pm.s.wilayah")), csv: true,
+      isiHtml: `<details id="gppd"><summary>${esc(t("pm.lipat_gppd"))}</summary>${legendaHtml([{ kelas: GRUP["swasta-atau-lain"], label: t("pm.grup.swasta-atau-lain") }, { kelas: GRUP.pln, label: t("pm.grup.pln") }])}<div id="g-ipp" class="ih-bagan"></div>${detailHtml()}<div id="tb-ipp" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("pm.n.ipp"))}</p>${src("gppd")}</details>` }),
+    ex({ id: "wilayah", ikon: "peta", topik: t("pm.ey.wilayah"), judulHtml: hlHtml("pm.t.wilayah", `${num(top.beroperasi_mw, 0)} MW`, { prov: top.provinsi, n: w.length }), subHtml: esc(t("pm.s.wilayah")), csv: true,
       isiHtml: `${legendaHtml([{ kelas: "ih-ebt", label: t("pm.st.beroperasi") }, { kelas: "ih-s1", label: t("pm.st.konstruksi") }, { kelas: "ih-netral", label: t("pm.st.rencana") }])}<div id="g-wilayah" class="ih-bagan"></div>${detailHtml()}<div id="tb-wilayah" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("pm.n.wilayah"))}</p>${src("proyek")}` }),
     km && ex({ id: "komitmen", ikon: "perisai", topik: t("km.ey"), judulHtml: hlHtml("km.judul", String(km.baris.length), { n: km.meta.sbti, r: km.meta.re100 }), subHtml: esc(t("km.sub")), csv: true,
       isiHtml: `<div id="tb-komitmen" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("km.catatan", { tgl: tanggal(km.dibangun_pada) }))}</p>${sumberLipat(km.sumber.map((s) => ({ sumber: s.penerbit, halaman: s.judul, url: s.url, tahun: s.tahun, tanggal: km.dibangun_pada })))}` }),
+    ex({ id: "rec", ikon: "tag", topik: t("pm.ey.rec"), judulHtml: hlHtml("pm.t.rec", "6,43 TWh"), subHtml: esc(t("pm.s.rec")), isiHtml: `<ul>${d.rec.map((r) => `<li>${esc(t("pm.rec." + r.kunci))} <a class="ih-tautan" href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.penerbit)}, ${esc(tanggal(r.tanggal))}</a></li>`).join("")}</ul>` }),
     ex({ id: "celah", ikon: "unduh", topik: t("pm.ey.celah"), judulHtml: hlHtml("pm.t.celah", String(d.celah.length)), subHtml: esc(t("pm.s.celah")), isiHtml: celahHtml(d.celah, "pm.celah") }),
   ].filter(Boolean).join("");
   tabelTabel();
@@ -63,6 +64,8 @@ function tabelTabel() {
     { label: t("pm.st.beroperasi"), num: true, v: (r) => r.beroperasi_mw, f: (r) => num(r.beroperasi_mw, 0) },
     { label: t("pm.st.konstruksi"), num: true, v: (r) => r.konstruksi_mw, f: (r) => num(r.konstruksi_mw, 0) },
     { label: t("pm.st.rencana"), num: true, v: (r) => r.rencana_mw, f: (r) => num(r.rencana_mw, 0) },
+    { label: t("pm.st.belum"), num: true, v: (r) => r.belum_diketahui_mw, f: (r) => num(r.belum_diketahui_mw, 0) },
+    { label: t("pm.st.tunda"), num: true, v: (r) => r.tunda_batal_mw, f: (r) => num(r.tunda_batal_mw, 0) },
   ], baris: d.proyek_wilayah });
 }
 
@@ -97,6 +100,8 @@ async function mulai() {
   gambar();
   saatBahasa(gambar);
   pasangDetail($("isi"));
+  // grafik di dalam lipatan baru punya lebar sesudah dibuka
+  $("isi").addEventListener("toggle", (e) => { if (e.target.id === "gppd" && e.target.open) nanti(bagan); }, true);
   // formulir minat listrik hijau korporat + agregat per provinsi (F65-207)
   $("isi").insertAdjacentHTML("afterend", '<div id="krHijauW"></div>');
   import("/kiriman.js").then((m) => m.pasangHijau($("krHijauW"))).catch(() => {});

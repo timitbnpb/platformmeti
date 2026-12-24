@@ -73,13 +73,15 @@ export const rute = {
     return json({ kta: r ? await bentukSaya(env, req, r) : null }, 200, PRIVAT);
   },
 
-  // Pencarian nama untuk klaim: minimal 3 huruf, paling banyak 8 hasil, hanya nama + instansi + jenis (tanpa kontak).
+  // Pencarian nama untuk klaim: hanya akun yang belum punya KTA, minimal 4 huruf dari awal kata, paling banyak 8 hasil,
+  // hanya nama + instansi + jenis (tanpa kontak). Batas ini mencegah daftar anggota dipanen sedikit demi sedikit.
   "GET /api/kta/anggota": async (req, env, ctx, p) => {
     const akun = perlu(p);
     const q = (new URL(req.url).searchParams.get("cari") || "").trim().toLowerCase();
-    if (q.length < 3 || q.length > 60) return json({ baris: [] }, 200, PRIVAT);
-    if (await lajuLewat(env, "ka|" + akun.id, 90)) return gagal("laju_terlampaui");
-    const baris = (await semuaAnggota(env, akun)).filter((r) => r.status !== "nonaktif" && String(r.nama || "").toLowerCase().includes(q)).slice(0, 8)
+    if (q.length < 4 || q.length > 60) return json({ baris: [] }, 200, PRIVAT);
+    if (await lajuLewat(env, "ka|" + akun.id, 30)) return gagal("laju_terlampaui");
+    if (!["admin", "super"].includes(akun.peran) && (await hak.ktaSaya(env, akun))?.status_ef === "aktif") return json({ baris: [] }, 200, PRIVAT);
+    const baris = (await semuaAnggota(env, akun)).filter((r) => r.status !== "nonaktif" && (" " + String(r.nama || "").toLowerCase()).includes(" " + q)).slice(0, 8)
       .map((r) => ({ id: r.id, nama: r.nama, instansi: r.instansi || null, jenis: r.jenis || null }));
     return json({ baris }, 200, PRIVAT);
   },

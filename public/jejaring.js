@@ -83,7 +83,8 @@ ${[...grup].map(([jn, arr]) => `<section><h4>${esc(t("jj.k." + jn))} <b>${arr.le
 
 function gambarSaring() {
   const tot = new Map(JENIS.map((j) => [j, G.simpul.filter((n) => n.j === j && derajat.get(n.k)).length]));
-  document.getElementById("jjSaring").innerHTML = cariHtml({ id: "jjQ", label: t("jj.cari") }) + `<div class="jj-jenis" role="group" aria-label="${esc(t("jj.jenis"))}">${JENIS.map((j) => `<button type="button" class="jj-chip jj-n-${j}" data-j="${j}" aria-pressed="${S.aktif.has(j)}">${ikon(IKON[j], 16)}<span>${esc(t("jj.k." + j))}</span><b>${angka(tot.get(j))}</b></button>`).join("")}</div>` + hitungHtml({ id: "jjHitung", teks: "" });
+  document.getElementById("jjSaring").innerHTML = cariHtml({ id: "jjQ", label: t("jj.cari") }) + `<div class="jj-jenis" role="group" aria-label="${esc(t("jj.jenis"))}">${JENIS.map((j) => `<button type="button" class="jj-chip jj-n-${j}" data-j="${j}" aria-pressed="${S.aktif.has(j)}">${ikon(IKON[j], 16)}<span>${esc(t("jj.k." + j))}</span><b>${angka(tot.get(j))}</b></button>`).join("")}</div>` + hitungHtml({ id: "jjHitung", teks: "" })
+    + `<p class="jm-bantu">${esc(t("jj.hanya_terhubung", { org: angka(tot.get("org")), pendana: angka(tot.get("pendana")), semua: angka(G.simpul.filter((n) => n.j === "org" || n.j === "pendana").length) }))}</p>`;
   document.getElementById("jjQ").value = S.q;
 }
 

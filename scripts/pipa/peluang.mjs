@@ -69,6 +69,9 @@ function bppProvinsi(bpp, kode) {
     catatan: `BPP pembangkitan sistem utama provinsi, BPP tahun ${akhir.tahun} (Kepmen ESDM ${akhir.kepmen}); bukan BPP tersambung/tegangan. Sistem kecil terisolasi dan "sub sistem kecil lainnya" tercantum di sistem[]` };
 }
 
+/* Potensi nasional terbaru (dilaporkan media, dibuka 25 Des 2026). Potensi per provinsi tetap RUEN 2015. */
+const POTENSI_ESDM = { total_gw: 3687, gw: { surya: 3294, bayu: 155, hidro: 95, laut: 63, bioenergi: 57, panas_bumi: 24 }, tingkat_bukti: 'media', penerbit: 'CNBC Indonesia, mengutip Dirjen EBTKE', url: 'https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04', tanggal: '2026-12-10' };
+
 export function bangun({ ruen, harga, wilayah, proyek, bpp }) {
   const baris = wilayah.baris;
   const kodeNama = Object.fromEntries(baris.map((b) => [b.kode, b.nama]));
@@ -159,6 +162,7 @@ export function bangun({ ruen, harga, wilayah, proyek, bpp }) {
       definisi_tanpa_pengembang: 'status proyek "rencana" dan tidak ada pemilik, atau pemilik hanya label generik "IPP" (RUPTL); proyek tanpa provinsi atau tanpa status tidak dihitung',
       catatan: 'Potensi RUEN bertahun data 2015 (34 provinsi); hidro RUEN Tabel 37 memang per kelompok wilayah (14 baris, total 75.091 MW cocok; hanya 7 baris tunggal provinsi): null per provinsi dengan kelompok_mw terisi; angka Papua/Papua Barat induk tampil pada provinsi induk (pra_pemekaran) dan tidak dibagi ke provinsi pemekaran. Terpasang dan rasio dari HEESI 2025. BPP: Kepmen ESDM terbaru yang ada di berkas = BPP 2020 (Kepmen 169.K/2021); BPP 2021 ke atas belum terambil. Mikrohidro terpasang tidak dipisah dari hidro. Laut: potensi praktis RUEN, tanpa terpasang.',
       celah: [...celah],
+      potensi_nasional_esdm: POTENSI_ESDM,
     },
     sumber: SUMBER,
     harga_patokan: { sumber_id: 'perpres112', tahun: harga.tahun, satuan: harga.satuan, catatan: harga.catatan, teknologi: harga.teknologi, faktor_lokasi: harga.faktor_lokasi, faktor_lokasi_kecil: harga.faktor_lokasi_kecil },

@@ -3,7 +3,7 @@
  "dibangun_pada": "2026-11-08",
  "jumlah": 30,
  "meta": {
-  "metode": "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov 2026 (media, siaran, kajian) ditambah tender.json; tanpa login, tanpa CAPTCHA. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar dari peluang.json.",
+  "metode": "Seed terkurasi dari halaman terbuka yang dibaca 8 Nov sampai 25 Des 2026 (media, siaran, kajian) ditambah tender.json; tanpa login, tanpa CAPTCHA. Harga hanya ditulis bila sumber menyebut angkanya; selisih terhadap patokan Perpres 112/2022 dihitung di layar dari peluang.json.",
   "celah": [
    "Portal pengadaan resmi PLN (eproc.pln.co.id) dan LPSE berCAPTCHA/login tidak dibaca; hasil tender per paket (peserta, harga tawar) hampir seluruhnya tidak diumumkan di sumber terbuka.",
    "Hanya satu putaran (Cirata) yang punya harga PPA publik pada seed ini; harga tawar peserta kalah tidak ditemukan.",
@@ -33,175 +33,302 @@
  },
  "sumber": [
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-kontan-giga1",
    "judul": "PLN luncurkan Giga One PLTS 1,22 GW, catat jadwal tender dan target proyeknya",
    "penerbit": "Kontan",
    "url": "https://industri.kontan.co.id/news/pln-luncurkan-giga-one-plts-122-gw-catat-jadwal-tender-dan-target-proyeknya",
-   "terbit": "2026-05-04",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2026-05-04"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-pvmag-giga1",
    "judul": "Indonesia tenders 1.2 GW of solar",
    "penerbit": "pv magazine",
    "url": "https://www.pv-magazine.com/2026/05/05/indonesia-tenders-1-2-gw-of-solar/",
-   "terbit": "2026-05-05",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2026-05-05"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-listrik-7plts",
    "judul": "Bahlil buka 7 proyek PLTS untuk swasta, ini daftarnya",
    "penerbit": "Listrik Indonesia",
    "url": "https://listrikindonesia.com/detail/21012/bahlil-buka-7-proyek-plts-untuk-swasta-ini-daftarnya",
-   "terbit": "2026-08-26",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2026-08-26"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-warta-tobelo",
    "judul": "KEEN menang tender PLTS Tobelo 10 MW dari PLN",
    "penerbit": "Warta Ekonomi",
    "url": "https://wartaekonomi.co.id/read592539/keen-menang-tender-plts-tobelo-10-mw-dari-pln",
-   "terbit": "2025-12-05",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2025-12-05"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-kontan-bali",
    "judul": "PLN sudah dapatkan pemenang lelang PLTS Bali Barat dan Bali Timur di tahun lalu",
    "penerbit": "Kontan",
    "url": "https://industri.kontan.co.id/news/pln-sudah-dapatkan-pemenang-lelang-plts-bali-barat-dan-bali-timur-di-tahun-lalu",
-   "terbit": "2020-08-07",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2020-08-07"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-solarq-hijaunesia",
    "judul": "PLN Indonesia Power invites bids for Hijaunesia 2023 renewable energy project",
    "penerbit": "SolarQuarter",
    "url": "https://solarquarter.com/2023/03/15/pln-indonesia-power-invites-bids-for-hijaunesia-2023-renewable-energy-project/",
-   "terbit": "2023-03-15",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2023-03-15"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-dunia-hijaunesia",
    "judul": "PLN Indonesia Power kebut pembangunan PLTS 500 MW dari proyek Hijaunesia",
    "penerbit": "Dunia Energi",
    "url": "https://www.dunia-energi.com/?p=64882",
-   "terbit": "2024-04-09",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2024-04-09"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-cnbc-adb300",
    "judul": "PLN gandeng ADB garap 3 PLTS berkapasitas 300 MW",
    "penerbit": "CNBC Indonesia",
    "url": "https://www.cnbcindonesia.com/news/20251104152449-4-682209/pln-gandeng-adb-garap-3-plts-berkapasitas-300-mw",
-   "terbit": "2025-11-04",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2025-11-04"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-pvtech-masdar",
    "judul": "Masdar, PLN sign two floating PV agreements for Indonesian projects",
    "penerbit": "PV Tech",
    "url": "https://www.pv-tech.org/masdar-pln-sign-two-indonesian-floating-pv-deals",
-   "terbit": "2025-04-14",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2025-04-14"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-kontan-cirata",
    "judul": "PLTS Cirata dilelang, tapi Masdar dapat hak istimewa",
    "penerbit": "Kontan",
    "url": "https://insight.kontan.co.id/news/plts-cirata-dilelang-tapi-masdar-dapat-hak-istimewa",
-   "terbit": "2019-07-05",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2019-07-05"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-nse-cirata",
    "judul": "Cirata Floating Solar PV Power Plant, Indonesia",
    "penerbit": "NS Energy",
    "url": "https://www.nsenergybusiness.com/projects/cirata-floating-solar-photovoltaic-power-plant-indonesia",
-   "terbit": null,
-   "tanggal_ambil": "2026-11-08"
+   "terbit": null
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-cnbc-lelang2proyek",
    "judul": "PLTS Terapung Cirata sukses, RI bakal lelang 2 proyek lagi",
    "penerbit": "CNBC Indonesia",
    "url": "https://www.cnbcindonesia.com/news/20231110113125-4-488006/plts-terapung-cirata-sukses-ri-bakal-lelang-2-proyek-lagi",
-   "terbit": "2023-11-10",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2023-11-10"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-petro-sumatra",
    "judul": "PLN to launch first 350 MW tranche of GIGA ONE Sumatra Hydro project",
    "penerbit": "Petromindo",
    "url": "https://www.petromindo.com/news/article/pln-to-launch-first-350-mw-tranche-of-giga-one-sumatra-hydro-project",
-   "terbit": "2026-08-05",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2026-08-05"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-petro-sulawesi",
    "judul": "PLN to launch tender for 200 MW hydropower plants in Sulawesi",
    "penerbit": "Petromindo",
    "url": "https://www.petromindo.com/news/article/pln-to-launch-tender-for-200-mw-hydropower-plants-in-sulawesi",
-   "terbit": "2024-06-15",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2024-06-15"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-kontan-dpt20",
    "judul": "PLN syaratkan ini bagi pengembang untuk mengikuti proyek EBT",
    "penerbit": "Kontan",
    "url": "https://industri.kontan.co.id/news/pln-syaratkan-ini-bagi-pengembang-untuk-mengikuti-proyek-ebt?page=all",
-   "terbit": "2020-12-10",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2020-12-10"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-cnbc-18gw",
    "judul": "PLN proses pengadaan 18 GW listrik hijau",
    "penerbit": "CNBC Indonesia",
    "url": "https://www.cnbcindonesia.com/news/20250523160653-4-635758/pln-proses-pengadaan-18-gw-listrik-hijau",
-   "terbit": "2025-05-23",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2025-05-23"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-iesr21",
    "judul": "Hitting record-low solar electricity prices in Indonesia (IESR)",
    "penerbit": "IESR",
    "url": "https://iesr.or.id/wp-content/uploads/2021/08/2021-08-19_Solar-Auction-Paper_Report-Launch-1.pdf",
-   "terbit": "2021-08-19",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2021-08-19"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-listrik-permen5",
    "judul": "Permen ESDM 2025 jadi katalis, PLN kejar target EBT 4,1 GW",
    "penerbit": "Listrik Indonesia",
    "url": "https://listrikindonesia.com/detail/15967/permen-esdm-2025-jadi-katalis-pln-kejar-target-ebt-41-gw",
-   "terbit": "2025-03-12",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2025-03-12"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-bisnis-bren",
    "judul": "Manuver BREN Prajogo Pangestu incar tender proyek pembangkit listrik PLN",
    "penerbit": "Bisnis.com",
    "url": "https://market.bisnis.com/read/20250221/192/1841464/manuver-bren-prajogo-pangestu-incar-tender-proyek-pembangkit-listrik-pln",
-   "terbit": "2025-02-21",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2025-02-21"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-bisnis-tanah",
    "judul": "PLN buka seleksi penyedia tanah untuk PLTS dan BESS",
    "penerbit": "Bisnis.com",
    "url": "https://ekonomi.bisnis.com/read/20261008/44/2010962/pln-buka-seleksi-penyedia-tanah-untuk-plts-dan-bess",
-   "terbit": "2026-10-08",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2026-10-08"
   },
   {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-cnbc-lelang-2025",
    "judul": "Bahlil lelang 10 wilayah panas bumi RI tahun 2025, ini daftarnya",
    "penerbit": "CNBC Indonesia",
    "url": "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya",
-   "terbit": "2025-09-17",
-   "tanggal_ambil": "2026-11-08"
+   "terbit": "2025-09-17"
+  },
+  {
+   "tanggal_ambil": "2026-11-08",
+   "id": "s-kontan-telaga",
+   "judul": "Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera",
+   "penerbit": "Kontan",
+   "url": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
+   "terbit": "2026-02-18"
+  },
+  {
+   "tanggal_ambil": "2026-12-25",
+   "id": "s-rmol-ranau",
+   "judul": "Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang",
+   "penerbit": "RMOL",
+   "url": "https://rmol.id/read/2026/12/22/732665/mangkrak-sejak-2011-proyek-panas-bumi-danau-ranau-kembali-dilelang",
+   "terbit": "2026-12-22"
   }
  ],
  "putaran": [
+  {
+   "id": "lel_tdw_wkp_telaga_ranau",
+   "nama": "Lelang WKP panas bumi Telaga Ranau (Telaga Ranu)",
+   "kategori": "pemerintah",
+   "penyelenggara": {
+    "nama": "Kementerian ESDM",
+    "org_id": null
+   },
+   "teknologi": "panas-bumi",
+   "kapasitas_mw": 40,
+   "kapasitas_satuan": "MW",
+   "lokasi": {
+    "teks": "Halmahera Barat, Maluku Utara",
+    "kode_bps": [
+     "82"
+    ]
+   },
+   "skema": "lelang_pemerintah",
+   "tahap": "pemenang",
+   "tahun": 2025,
+   "riwayat": [
+    {
+     "tahap": "pengumuman",
+     "tanggal": "2025-09-17",
+     "presisi": "hari",
+     "catatan": "Masuk daftar lelang panas bumi 2025.",
+     "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pemenang",
+     "tanggal": "2026-01-08",
+     "presisi": "hari",
+     "catatan": "Pemenang ditetapkan lewat Kepmen ESDM 8.K/EK.04/MEM.E/2026.",
+     "sumber_id": "s-kontan-telaga"
+    }
+   ],
+   "peserta_jumlah": null,
+   "peserta": [],
+   "pemenang": [
+    {
+     "nama": "PT Ormat Geothermal Indonesia",
+     "org_id": null
+    }
+   ],
+   "harga": null,
+   "investasi_usd_juta": null,
+   "proyek_id": [],
+   "program_id": [],
+   "regulasi_id": [],
+   "sumber_id": "s-kontan-telaga",
+   "tingkat_bukti": "media",
+   "catatan": "CNBC menulis 40 MW; Kontan menulis potensi setara sekitar 85 MW.",
+   "tanggal": "2026-01-08"
+  },
+  {
+   "id": "lel_tdw_wkp_danau_ranau",
+   "nama": "Lelang WKP panas bumi Danau Ranau",
+   "kategori": "pemerintah",
+   "penyelenggara": {
+    "nama": "Kementerian ESDM",
+    "org_id": null
+   },
+   "teknologi": "panas-bumi",
+   "kapasitas_mw": 40,
+   "kapasitas_satuan": "MW",
+   "lokasi": {
+    "teks": "Lampung",
+    "kode_bps": [
+     "18"
+    ]
+   },
+   "skema": "lelang_pemerintah",
+   "tahap": "pengumuman",
+   "tahun": 2026,
+   "riwayat": [
+    {
+     "tahap": "pengumuman",
+     "tanggal": "2025-09-17",
+     "presisi": "hari",
+     "catatan": "Masuk daftar lelang panas bumi 2025.",
+     "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pengumuman",
+     "tanggal": "2026-12-21",
+     "presisi": "hari",
+     "catatan": "Dilelang ulang; pendaftaran dibuka 21 Desember 2026.",
+     "sumber_id": "s-rmol-ranau"
+    },
+    {
+     "tahap": "penawaran",
+     "tanggal": "2027-01-25",
+     "presisi": "hari",
+     "tentatif": true,
+     "catatan": "Batas akhir pendaftaran.",
+     "sumber_id": "s-rmol-ranau"
+    }
+   ],
+   "peserta_jumlah": null,
+   "peserta": [],
+   "pemenang": [],
+   "harga": null,
+   "investasi_usd_juta": null,
+   "proyek_id": [],
+   "program_id": [],
+   "regulasi_id": [],
+   "sumber_id": "s-rmol-ranau",
+   "tingkat_bukti": "media",
+   "catatan": "Cadangan sekitar 42,6 MWe menurut RMOL.",
+   "tanggal": "2026-12-21"
+  },
   {
    "id": "lel_cirata_2019",
    "nama": "PLTS Terapung Cirata (PJB dan mitra IPP)",
@@ -1566,48 +1693,6 @@
    "tanggal": "2025-09-17"
   },
   {
-   "id": "lel_tdw_wkp_danau_ranau",
-   "nama": "Lelang WKP panas bumi Danau Ranau",
-   "kategori": "pemerintah",
-   "penyelenggara": {
-    "nama": "Kementerian ESDM",
-    "org_id": null
-   },
-   "teknologi": "panas-bumi",
-   "kapasitas_mw": 40,
-   "kapasitas_satuan": "MW",
-   "lokasi": {
-    "teks": "Lampung",
-    "kode_bps": [
-     "18"
-    ]
-   },
-   "skema": "lelang_pemerintah",
-   "tahap": "pengumuman",
-   "tahun": 2025,
-   "riwayat": [
-    {
-     "tahap": "pengumuman",
-     "tanggal": "2025-09-17",
-     "presisi": "hari",
-     "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
-     "sumber_id": "s-cnbc-lelang-2025"
-    }
-   ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
-   "harga": null,
-   "investasi_usd_juta": null,
-   "proyek_id": [],
-   "program_id": [],
-   "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
-   "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
-   "tanggal": "2025-09-17"
-  },
-  {
    "id": "lel_tdw_wkp_songgoriti",
    "nama": "Lelang WKP panas bumi Songgoriti",
    "kategori": "pemerintah",
@@ -1622,48 +1707,6 @@
     "teks": "Jawa Timur",
     "kode_bps": [
      "35"
-    ]
-   },
-   "skema": "lelang_pemerintah",
-   "tahap": "pengumuman",
-   "tahun": 2025,
-   "riwayat": [
-    {
-     "tahap": "pengumuman",
-     "tanggal": "2025-09-17",
-     "presisi": "hari",
-     "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
-     "sumber_id": "s-cnbc-lelang-2025"
-    }
-   ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
-   "harga": null,
-   "investasi_usd_juta": null,
-   "proyek_id": [],
-   "program_id": [],
-   "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
-   "tingkat_bukti": "media",
-   "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
-   "tanggal": "2025-09-17"
-  },
-  {
-   "id": "lel_tdw_wkp_telaga_ranau",
-   "nama": "Lelang WKP panas bumi Telaga Ranau",
-   "kategori": "pemerintah",
-   "penyelenggara": {
-    "nama": "Kementerian ESDM",
-    "org_id": null
-   },
-   "teknologi": "panas-bumi",
-   "kapasitas_mw": 40,
-   "kapasitas_satuan": "MW",
-   "lokasi": {
-    "teks": "Maluku Utara",
-    "kode_bps": [
-     "82"
     ]
    },
    "skema": "lelang_pemerintah",

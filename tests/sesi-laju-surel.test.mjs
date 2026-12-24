@@ -34,15 +34,24 @@ test("bacaLaju tidak menulis", async () => {
   assert.equal(await hak.bacaLaju(env, k, 900), 1);
 });
 
-test("10 gagal mengunci surel (429), termasuk untuk sandi benar; surel lain tetap bisa", async () => {
-  for (let i = 0; i < 10; i++) assert.equal((await masuk("a@contoh.id", "salah")).status, 401);
-  assert.equal(await hak.bacaLaju(env, await kunci("a@contoh.id"), 900), 10);
+const naikkan = async (surel, n) => { const k = await kunci(surel); for (let i = 0; i < n; i++) await hak.catatLaju(env, k, 900); };
+
+test("satu IP yang menebak sampai terkunci tidak mengunci pemilik akun di IP lain", async () => {
+  for (let i = 0; i < 10; i++) assert.equal((await masuk("a@contoh.id", "salah", "192.0.2.9")).status, 401);
+  assert.equal((await masuk("a@contoh.id", "salah", "192.0.2.9")).status, 429);
+  assert.equal((await masuk("a@contoh.id", "sandi-benar-1")).status, 200);
+});
+
+test("50 gagal dari banyak IP mengunci surel (429), termasuk untuk sandi benar; surel lain tetap bisa", async () => {
+  await naikkan("a@contoh.id", 50 - (await hak.bacaLaju(env, await kunci("a@contoh.id"), 900)));
+  assert.equal(await hak.bacaLaju(env, await kunci("a@contoh.id"), 900), 50);
   assert.equal((await masuk("a@contoh.id", "sandi-benar-1")).status, 429);
   assert.equal((await masuk("lain@contoh.id", "salah")).status, 401);
 });
 
 test("20 percobaan paralel ke satu surel: paling banyak 10 yang sampai PBKDF2, sisanya 429", async () => {
   const s = "paralel@contoh.id";
+  await naikkan(s, 40);
   const hasil = await Promise.all(Array.from({ length: 20 }, () => masuk(s, "salah")));
   const kode = hasil.map((r) => r.status);
   assert.equal(kode.filter((k) => k === 401).length, 10);

@@ -1,0 +1,1172 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-irn-lcoe-id-2019": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Surya skala besar",
+       "en": "Large-scale solar",
+       "zh": "大型光伏"
+      },
+      "a": 5.84,
+      "b": 10.28
+     },
+     {
+      "label": {
+       "id": "Panas bumi besar",
+       "en": "Large geothermal",
+       "zh": "大型地热"
+      },
+      "a": 4.56,
+      "b": 8.7
+     },
+     {
+      "label": {
+       "id": "Biomassa",
+       "en": "Biomass",
+       "zh": "生物质"
+      },
+      "a": 4.68,
+      "b": 11.4
+     },
+     {
+      "label": {
+       "id": "Bayu darat",
+       "en": "Onshore wind",
+       "zh": "陆上风电"
+      },
+      "a": 7.39,
+      "b": 16.1
+     },
+     {
+      "label": {
+       "id": "PLTU mulut tambang",
+       "en": "Mine-mouth coal",
+       "zh": "坑口煤电"
+      },
+      "a": 5.01,
+      "b": 7.31
+     },
+     {
+      "label": {
+       "id": "PLTU subkritis",
+       "en": "Subcritical coal",
+       "zh": "亚临界煤电"
+      },
+      "a": 6.11,
+      "b": 8.41
+     },
+     {
+      "label": {
+       "id": "PLTU superkritis",
+       "en": "Supercritical coal",
+       "zh": "超临界煤电"
+      },
+      "a": 5.77,
+      "b": 8.05
+     },
+     {
+      "label": {
+       "id": "PLTU ultra-superkritis",
+       "en": "Ultra-supercritical coal",
+       "zh": "超超临界煤电"
+      },
+      "a": 5.83,
+      "b": 8.38
+     },
+     {
+      "label": {
+       "id": "Gas siklus gabungan",
+       "en": "Combined-cycle gas",
+       "zh": "燃气联合循环"
+      },
+      "a": 6.69,
+      "b": 8.93
+     },
+     {
+      "label": {
+       "id": "Gas siklus terbuka",
+       "en": "Open-cycle gas",
+       "zh": "燃气单循环"
+      },
+      "a": 9.2,
+      "b": 12.94
+     }
+    ],
+    "ringkas": {
+     "nilai": 4.56,
+     "nama": {
+      "id": "Panas bumi besar",
+      "en": "Large geothermal",
+      "zh": "大型地热"
+     }
+    }
+   }
+  },
+  "lp-irn-pekerjaan-asean": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Bioenergi",
+       "en": "Bioenergy",
+       "zh": "生物能"
+      },
+      "a": 812,
+      "b": 2100
+     },
+     {
+      "label": {
+       "id": "Surya",
+       "en": "Solar",
+       "zh": "太阳能"
+      },
+      "a": 100,
+      "b": 1900
+     },
+     {
+      "label": {
+       "id": "Air",
+       "en": "Hydropower",
+       "zh": "水电"
+      },
+      "a": 203,
+      "b": 253
+     },
+     {
+      "label": {
+       "id": "Bayu",
+       "en": "Wind",
+       "zh": "风电"
+      },
+      "a": 50,
+      "b": 220
+     }
+    ],
+    "kepA": {
+     "id": "2021",
+     "en": "2021",
+     "zh": "2021年"
+    },
+    "kepB": {
+     "id": "2050, proyeksi",
+     "en": "2050, projected",
+     "zh": "2050年预测"
+    },
+    "ringkas": {
+     "nilai": 4.6
+    }
+   }
+  },
+  "lp-irn-sumber-dana": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "pd": 28,
+      "pi": 16,
+      "gd": 18,
+      "gi": 38
+     },
+     {
+      "label": {
+       "id": "Argentina",
+       "en": "Argentina",
+       "zh": "阿根廷"
+      },
+      "pd": 58,
+      "pi": 23,
+      "gd": 2,
+      "gi": 17
+     },
+     {
+      "label": {
+       "id": "Brasil",
+       "en": "Brazil",
+       "zh": "巴西"
+      },
+      "pd": 72,
+      "pi": 8,
+      "gd": 14.5,
+      "gi": 5.5
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "pd": 61,
+      "pi": 16,
+      "gd": 17,
+      "gi": 6
+     },
+     {
+      "label": {
+       "id": "Meksiko",
+       "en": "Mexico",
+       "zh": "墨西哥"
+      },
+      "pd": 55,
+      "pi": 29,
+      "gd": 5,
+      "gi": 11
+     },
+     {
+      "label": {
+       "id": "Arab Saudi",
+       "en": "Saudi Arabia",
+       "zh": "沙特阿拉伯"
+      },
+      "pd": 54,
+      "pi": 31,
+      "gd": 12,
+      "gi": 3
+     },
+     {
+      "label": {
+       "id": "Afrika Selatan",
+       "en": "South Africa",
+       "zh": "南非"
+      },
+      "pd": 61,
+      "pi": 11,
+      "gd": 5.5,
+      "gi": 22.5
+     },
+     {
+      "label": {
+       "id": "Turki",
+       "en": "Türkiye",
+       "zh": "土耳其"
+      },
+      "pd": 88,
+      "pi": 1,
+      "gd": 4,
+      "gi": 7
+     }
+    ],
+    "seri": [
+     {
+      "k": "pd",
+      "nama": {
+       "id": "Swasta dalam negeri",
+       "en": "Domestic private",
+       "zh": "国内私营"
+      }
+     },
+     {
+      "k": "pi",
+      "nama": {
+       "id": "Swasta luar negeri",
+       "en": "International private",
+       "zh": "国际私营"
+      }
+     },
+     {
+      "k": "gd",
+      "nama": {
+       "id": "Publik dalam negeri",
+       "en": "Domestic public",
+       "zh": "国内公共"
+      }
+     },
+     {
+      "k": "gi",
+      "nama": {
+       "id": "Publik luar negeri",
+       "en": "International public",
+       "zh": "国际公共"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 56
+    }
+   }
+  },
+  "lp-irn-panasbumi-negara": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "x": 6042,
+      "y": 0.09,
+      "r": 85
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "x": 4865,
+      "y": 0.081,
+      "r": 79
+     },
+     {
+      "label": {
+       "id": "Jepang",
+       "en": "Japan",
+       "zh": "日本"
+      },
+      "x": 4934,
+      "y": 0.065,
+      "r": 88
+     },
+     {
+      "label": {
+       "id": "Selandia Baru",
+       "en": "New Zealand",
+       "zh": "新西兰"
+      },
+      "x": 2987,
+      "y": 0.042,
+      "r": 91
+     },
+     {
+      "label": {
+       "id": "Turki",
+       "en": "Türkiye",
+       "zh": "土耳其"
+      },
+      "x": 1217,
+      "y": 0.033,
+      "r": 91
+     }
+    ],
+    "sumbu": {
+     "x": {
+      "id": "Biaya pasang, USD/kW",
+      "en": "Installed cost, USD/kW",
+      "zh": "装机成本（美元/千瓦）"
+     },
+     "y": {
+      "id": "Biaya listrik, USD/kWh",
+      "en": "Cost of power, USD/kWh",
+      "zh": "度电成本（美元/千瓦时）"
+     },
+     "r": {
+      "id": "Faktor kapasitas, %",
+      "en": "Capacity factor, %",
+      "zh": "容量因子（%）"
+     }
+    },
+    "ringkas": {
+     "nilai": 0.09,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-irn-surya-lepas-jaringan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2015",
+      "mini": 34.056,
+      "lain": 5.069,
+      "rumah": 2.18,
+      "pompa": 0.181
+     },
+     {
+      "label": "2016",
+      "mini": 34.106,
+      "lain": 5.125,
+      "rumah": 2.037,
+      "pompa": 0.378
+     },
+     {
+      "label": "2017",
+      "mini": 35.025,
+      "lain": 5.226,
+      "rumah": 1.85,
+      "pompa": 0.521
+     },
+     {
+      "label": "2018",
+      "mini": 36.225,
+      "lain": 10.509,
+      "rumah": 9.333,
+      "pompa": 0.831
+     },
+     {
+      "label": "2019",
+      "mini": 37.915,
+      "lain": 14.459,
+      "rumah": 12.54,
+      "pompa": 1.057
+     },
+     {
+      "label": "2020",
+      "mini": 38.745,
+      "lain": 21.269,
+      "rumah": 12.529,
+      "pompa": 1.126
+     },
+     {
+      "label": "2021",
+      "mini": 44.585,
+      "lain": 29.179,
+      "rumah": 5.617,
+      "pompa": 1.184
+     },
+     {
+      "label": "2022",
+      "mini": 91.885,
+      "lain": 34.995,
+      "rumah": 2.705,
+      "pompa": 1.225
+     },
+     {
+      "label": "2023",
+      "mini": 275.315,
+      "lain": 42.435,
+      "rumah": 2.784,
+      "pompa": 1.33
+     },
+     {
+      "label": "2024",
+      "mini": 492.125,
+      "lain": 43.655,
+      "rumah": 2.773,
+      "pompa": 1.39
+     }
+    ],
+    "seri": [
+     {
+      "k": "mini",
+      "nama": {
+       "id": "Mini-grid surya",
+       "en": "Solar mini-grids",
+       "zh": "光伏微电网"
+      }
+     },
+     {
+      "k": "lain",
+      "nama": {
+       "id": "PLTS lepas jaringan lain",
+       "en": "Other off-grid PV",
+       "zh": "其他离网光伏"
+      }
+     },
+     {
+      "k": "rumah",
+      "nama": {
+       "id": "Lampu dan sistem rumah",
+       "en": "Lights and home systems",
+       "zh": "太阳能灯与户用系统"
+      }
+     },
+     {
+      "k": "pompa",
+      "nama": {
+       "id": "Pompa surya",
+       "en": "Solar pumps",
+       "zh": "光伏水泵"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 539.9
+    }
+   }
+  },
+  "lp-irn-potensi-asean": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "pv": 2898,
+      "bd": 19.6,
+      "bl": 589,
+      "ai": 94.6,
+      "pb": 29.5
+     },
+     {
+      "label": {
+       "id": "Myanmar",
+       "en": "Myanmar",
+       "zh": "缅甸"
+      },
+      "pv": 5310,
+      "bd": 2.4,
+      "bl": null,
+      "ai": 40.4,
+      "pb": null
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "pv": 3509,
+      "bd": 32.4,
+      "bl": 29.6,
+      "ai": 15,
+      "pb": null
+     },
+     {
+      "label": {
+       "id": "Kamboja",
+       "en": "Cambodia",
+       "zh": "柬埔寨"
+      },
+      "pv": 1597,
+      "bd": 2.5,
+      "bl": 88.8,
+      "ai": 10,
+      "pb": null
+     },
+     {
+      "label": {
+       "id": "Laos",
+       "en": "Lao PDR",
+       "zh": "老挝"
+      },
+      "pv": 983,
+      "bd": 11.9,
+      "bl": null,
+      "ai": 26,
+      "pb": 0.1
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Viet Nam",
+       "zh": "越南"
+      },
+      "pv": 844,
+      "bd": 31.1,
+      "bl": 322.1,
+      "ai": 35,
+      "pb": 0.3
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "pv": 337,
+      "bd": null,
+      "bl": 53.3,
+      "ai": 29,
+      "pb": null
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "pv": 122.5,
+      "bd": 3.5,
+      "bl": 69.4,
+      "ai": 10.5,
+      "pb": 4
+     },
+     {
+      "label": {
+       "id": "Brunei",
+       "en": "Brunei",
+       "zh": "文莱"
+      },
+      "pv": 1.9,
+      "bd": null,
+      "bl": null,
+      "ai": 0.1,
+      "pb": null
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "pv": 0.3,
+      "bd": 0.1,
+      "bl": null,
+      "ai": null,
+      "pb": null
+     }
+    ],
+    "kolom": [
+     {
+      "k": "pv",
+      "judul": {
+       "id": "Surya",
+       "en": "Solar PV",
+       "zh": "光伏"
+      },
+      "d": 0
+     },
+     {
+      "k": "bd",
+      "judul": {
+       "id": "Bayu darat",
+       "en": "Onshore wind",
+       "zh": "陆上风电"
+      },
+      "d": 1
+     },
+     {
+      "k": "bl",
+      "judul": {
+       "id": "Bayu lepas pantai",
+       "en": "Offshore wind",
+       "zh": "海上风电"
+      },
+      "d": 1
+     },
+     {
+      "k": "ai",
+      "judul": {
+       "id": "Air",
+       "en": "Hydro",
+       "zh": "水电"
+      },
+      "d": 1
+     },
+     {
+      "k": "pb",
+      "judul": {
+       "id": "Panas bumi",
+       "en": "Geothermal",
+       "zh": "地热"
+      },
+      "d": 1
+     }
+    ],
+    "ringkas": {
+     "nilai": 2898,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-irn-investasi-asean-2030": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Penjualan mobil listrik",
+       "en": "Electric car sales",
+       "zh": "电动汽车销售"
+      },
+      "v": 349
+     },
+     {
+      "label": {
+       "id": "PLTS",
+       "en": "Solar PV",
+       "zh": "光伏"
+      },
+      "v": 156
+     },
+     {
+      "label": {
+       "id": "Transmisi nasional",
+       "en": "National transmission",
+       "zh": "国内输电"
+      },
+      "v": 92
+     },
+     {
+      "label": {
+       "id": "Terbarukan lain non-hidro",
+       "en": "Other non-hydro renewables",
+       "zh": "其他非水可再生"
+      },
+      "v": 90
+     },
+     {
+      "label": {
+       "id": "Distribusi",
+       "en": "Distribution",
+       "zh": "配电"
+      },
+      "v": 69
+     },
+     {
+      "label": {
+       "id": "Pasokan bahan bakar nabati",
+       "en": "Biofuel supply",
+       "zh": "生物燃料供应"
+      },
+      "v": 66
+     },
+     {
+      "label": {
+       "id": "Tenaga air",
+       "en": "Hydropower",
+       "zh": "水电"
+      },
+      "v": 56
+     },
+     {
+      "label": {
+       "id": "Pengisi daya kendaraan",
+       "en": "EV chargers",
+       "zh": "充电桩"
+      },
+      "v": 47
+     },
+     {
+      "label": {
+       "id": "Transmisi antarnegara",
+       "en": "Cross-border lines",
+       "zh": "跨境输电"
+      },
+      "v": 13
+     },
+     {
+      "label": {
+       "id": "Penyimpanan",
+       "en": "Storage",
+       "zh": "储能"
+      },
+      "v": 8
+     }
+    ],
+    "ringkas": {
+     "nilai": 156,
+     "nama": {
+      "id": "PLTS",
+      "en": "Solar PV",
+      "zh": "光伏"
+     }
+    }
+   }
+  },
+  "lp-irn-bahan-biomassa": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "2025",
+      "sawit": 13.1,
+      "pome": 7.0,
+      "padi": 4.2,
+      "tebu": 0.8,
+      "karet": 3.7,
+      "akasia": 1.3,
+      "kassava": 0.9
+     },
+     {
+      "label": "2030",
+      "sawit": 41.6,
+      "pome": 22.3,
+      "padi": 12.5,
+      "tebu": 2.4,
+      "karet": 6.5,
+      "akasia": 2.4,
+      "kassava": 2.8
+     },
+     {
+      "label": "2050",
+      "sawit": 110.5,
+      "pome": 59.1,
+      "padi": 31.2,
+      "tebu": 6.3,
+      "karet": 12.4,
+      "akasia": 4.5,
+      "kassava": 7.5
+     }
+    ],
+    "seri": [
+     {
+      "k": "sawit",
+      "nama": {
+       "id": "Residu padat sawit",
+       "en": "Oil palm solids",
+       "zh": "油棕固体残余"
+      }
+     },
+     {
+      "k": "pome",
+      "nama": {
+       "id": "Limbah cair sawit",
+       "en": "Palm oil mill effluent",
+       "zh": "棕榈油厂废水"
+      }
+     },
+     {
+      "k": "padi",
+      "nama": {
+       "id": "Sekam dan jerami",
+       "en": "Rice husk and straw",
+       "zh": "稻壳与稻草"
+      }
+     },
+     {
+      "k": "tebu",
+      "nama": {
+       "id": "Ampas dan daun tebu",
+       "en": "Sugarcane residues",
+       "zh": "甘蔗残余"
+      }
+     },
+     {
+      "k": "karet",
+      "nama": {
+       "id": "Kayu karet",
+       "en": "Rubber wood",
+       "zh": "橡胶木"
+      }
+     },
+     {
+      "k": "akasia",
+      "nama": {
+       "id": "Kayu akasia",
+       "en": "Acacia",
+       "zh": "相思树"
+      }
+     },
+     {
+      "k": "kassava",
+      "nama": {
+       "id": "Ampas singkong",
+       "en": "Cassava pulp",
+       "zh": "木薯渣"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 231.5
+    }
+   }
+  },
+  "lp-irn-lelang-asean": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "v": 2260
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 2200
+     },
+     {
+      "label": {
+       "id": "Myanmar",
+       "en": "Myanmar",
+       "zh": "缅甸"
+      },
+      "v": 1540
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "v": 1188
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "v": 496
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "v": 435
+     },
+     {
+      "label": {
+       "id": "Kamboja",
+       "en": "Cambodia",
+       "zh": "柬埔寨"
+      },
+      "v": 100
+     }
+    ],
+    "ringkas": {
+     "nilai": 1188,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  },
+  "lp-irn-lelang-panasbumi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Gunung Lawu 2016, menang",
+       "en": "Gunung Lawu 2016, won",
+       "zh": "Gunung Lawu 2016，中标"
+      },
+      "mw": 165,
+      "cad": 195
+     },
+     {
+      "label": {
+       "id": "Way Ratai 2016, menang",
+       "en": "Way Ratai 2016, won",
+       "zh": "Way Ratai 2016，中标"
+      },
+      "mw": 55,
+      "cad": 105
+     },
+     {
+      "label": {
+       "id": "Talang 2016, menang",
+       "en": "Talang 2016, won",
+       "zh": "Talang 2016，中标"
+      },
+      "mw": 20,
+      "cad": 65
+     },
+     {
+      "label": {
+       "id": "Marana 2016, tanpa peminat",
+       "en": "Marana 2016, no bids",
+       "zh": "Marana 2016，无人投标"
+      },
+      "mw": 20,
+      "cad": 36
+     },
+     {
+      "label": {
+       "id": "Gunung Willis 2016, tanpa peminat",
+       "en": "Gunung Willis 2016, no bids",
+       "zh": "Gunung Willis 2016，无人投标"
+      },
+      "mw": 20,
+      "cad": 50
+     },
+     {
+      "label": {
+       "id": "Galunggung 2016, tanpa peminat",
+       "en": "Galunggung 2016, no bids",
+       "zh": "Galunggung 2016，无人投标"
+      },
+      "mw": 110,
+      "cad": 160
+     },
+     {
+      "label": {
+       "id": "Ciremai 2016, tanpa peminat",
+       "en": "Ciremai 2016, no bids",
+       "zh": "Ciremai 2016，无人投标"
+      },
+      "mw": 110,
+      "cad": 150
+     },
+     {
+      "label": {
+       "id": "Danau Ranau I 2015, ditunda",
+       "en": "Danau Ranau I 2015, postponed",
+       "zh": "Danau Ranau I 2015，推迟"
+      },
+      "mw": 110,
+      "cad": 210
+     },
+     {
+      "label": {
+       "id": "Danau Ranau II 2015, ditunda",
+       "en": "Danau Ranau II 2015, postponed",
+       "zh": "Danau Ranau II 2015，推迟"
+      },
+      "mw": 55,
+      "cad": 210
+     },
+     {
+      "label": {
+       "id": "Hamiding 2016, ditunda",
+       "en": "Hamiding 2016, postponed",
+       "zh": "Hamiding 2016，推迟"
+      },
+      "mw": 20,
+      "cad": 265
+     },
+     {
+      "label": {
+       "id": "Graho Nyabu 2016, ditunda",
+       "en": "Graho Nyabu 2016, postponed",
+       "zh": "Graho Nyabu 2016，推迟"
+      },
+      "mw": 110,
+      "cad": 200
+     },
+     {
+      "label": {
+       "id": "Simbolon 2016, ditunda",
+       "en": "Simbolon 2016, postponed",
+       "zh": "Simbolon 2016，推迟"
+      },
+      "mw": 110,
+      "cad": 150
+     },
+     {
+      "label": {
+       "id": "Lainea 2019, ditunda",
+       "en": "Lainea 2019, postponed",
+       "zh": "Lainea 2019，推迟"
+      },
+      "mw": 20,
+      "cad": 66
+     },
+     {
+      "label": {
+       "id": "Wilis 2019, ditunda",
+       "en": "Wilis 2019, postponed",
+       "zh": "Wilis 2019，推迟"
+      },
+      "mw": 20,
+      "cad": 50
+     },
+     {
+      "label": {
+       "id": "Galunggung 2019, ditunda",
+       "en": "Galunggung 2019, postponed",
+       "zh": "Galunggung 2019，推迟"
+      },
+      "mw": 55,
+      "cad": 130
+     }
+    ],
+    "kolom": [
+     {
+      "k": "mw",
+      "judul": {
+       "id": "Kapasitas dilelang, MW",
+       "en": "Capacity offered, MW",
+       "zh": "招标容量（兆瓦）"
+      }
+     },
+     {
+      "k": "cad",
+      "judul": {
+       "id": "Perkiraan cadangan, MW",
+       "en": "Estimated reserve, MW",
+       "zh": "估计储量（兆瓦）"
+      }
+     }
+    ],
+    "ringkas": {
+     "nilai": 3
+    }
+   }
+  },
+  "lp-irn-pekerjaan-bbn": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Brasil",
+       "en": "Brazil",
+       "zh": "巴西"
+      },
+      "v": 762
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "v": 750.6
+     },
+     {
+      "label": {
+       "id": "Amerika Serikat",
+       "en": "United States",
+       "zh": "美国"
+      },
+      "v": 330
+     },
+     {
+      "label": {
+       "id": "India",
+       "en": "India",
+       "zh": "印度"
+      },
+      "v": 165
+     },
+     {
+      "label": {
+       "id": "Kolombia",
+       "en": "Colombia",
+       "zh": "哥伦比亚"
+      },
+      "v": 159.15
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "v": 120.4
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "v": 106.2
+     },
+     {
+      "label": {
+       "id": "Tiongkok",
+       "en": "China",
+       "zh": "中国"
+      },
+      "v": 65
+     }
+    ],
+    "ringkas": {
+     "nilai": 750.6,
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     }
+    }
+   }
+  }
+ }
+}

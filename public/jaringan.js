@@ -24,11 +24,11 @@ const $ = (id) => document.getElementById(id);
 
 function kepala() {
   const n = nasional(D.m), ap = ringkasAntarPulau(D.m), ek = ringkasEkspor(D.m);
-  $("jawab").textContent = n ? t("jr.lead", { kms: num(n.kms.total.jumlah), mva: num(n.mva.total.jumlah), p: num(ap.n) }) : t("jr.lead_kosong");
+  $("jawab").textContent = n ? t("jr.lead", { kms: num(n.kms.total.jumlah), mva: num(n.mva.total.jumlah), p: num(ap.rencana) }) : t("jr.lead_kosong");
   const ubin = [
     { ikon: "menara", nilai: n ? num(n.kms.total.jumlah) : "-", satuan: n ? "kms" : "", label: t("jr.u.kms") },
     { ikon: "petir", nilai: n ? num(n.mva.total.jumlah) : "-", satuan: n ? "MVA" : "", label: t("jr.u.mva") },
-    { ikon: "sambung", nilai: ap.n ? num(ap.n) : "-", label: t("jr.u.antarpulau") },
+    { ikon: "sambung", nilai: ap.n ? num(ap.rencana) : "-", label: t("jr.u.antarpulau") },
     { ikon: "globe", nilai: ek.n ? num(ek.total, 1) : "-", satuan: ek.n ? "GW" : "", label: t("jr.u.ekspor") },
   ];
   const sisi = khSisi("#p-kebijakan .jm-kh", { ubin });

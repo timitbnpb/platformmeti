@@ -150,9 +150,11 @@ function olah() {
   }).sort((a, b) => a.akhir - b.akhir || a.nama.localeCompare(b.nama));
   D.tambah = H.tambahanTahunan(T.kapasitas_ebt);
   D.laju = H.lajuRata(T.kapasitas_ebt);
+  T.meta.tahun_dasar_laju = Math.max(...T.kapasitas_ebt.filter((x) => !String(x.sumber_id).startsWith("lakin")).map((x) => x.tahun)); // tahun akhir jendela laju
   D.dekomp = H.dekomposisiBauran(T.realisasi.pembangkitan_ebt_persen);
   D.rukn = tg("rukn-2025-pembangkitan").seri;
-  D.real = Object.fromEntries(T.realisasi.pembangkitan_ebt_persen.map((r) => [r.tahun, r.nilai]));
+  /* tabel terhadap RUKN: angka resmi ESDM menimpa deret pembanding pada tahun yang sama atau baru (E-36) */
+  D.real = Object.fromEntries([...T.realisasi.pembangkitan_ebt_persen, ...(T.realisasi.pembangkitan_ebt_persen_esdm ?? [])].map((r) => [r.tahun, r.nilai]));
   D.sis = D.tr.sistem.map((s) => ({
     ...s, nama_penuh: s.nama, nama: s.id === "sumatera" ? "Sumatera" : s.nama, n0: s.beban_puncak_neto_mw[0], n9: s.beban_puncak_neto_mw[9], cagr: H.cagr(s.beban_puncak_neto_mw[0], s.beban_puncak_neto_mw[9], 9),
     rm0: s.reserve_margin_persen[0], rm9: s.reserve_margin_persen[9], ebt0: s.bauran_ebt_persen[0], ebt9: s.bauran_ebt_persen[9], bb9: s.bauran_batubara_persen[9],
@@ -192,7 +194,7 @@ function tTambah() {
     ...["hidro", "panas_bumi", "surya", "bayu", "bioenergi"].map((k) => ({ k, l: "tr.tek." + k, v: (x) => x.per[k + "_mw"], f: (x) => mw(x.per[k + "_mw"]), num: true })),
   ], a.toReversed(), 5);
   return ex("tambah", "grafik", "tambah", {
-    judul: hlHtml("tr.tambah.judul", num(rata), { bln: num(rata / 12), a: D.target.kapasitas_ebt[0].tahun, z: D.target.kapasitas_ebt.at(-1).tahun }) + EST(),
+    judul: hlHtml("tr.tambah.judul", num(rata), { bln: num(rata / 12), a: D.target.kapasitas_ebt[0].tahun, z: D.target.meta.tahun_dasar_laju }) + EST(),
     isi: kolom(items, { rata, teksRata: t("tr.tambah.rata"), label: t("tr.tambah.grafik") }) + `<p class="jm-bantu">${esc(t("tr.tambah.catatan"))}</p>` + tab,
     sumber: srcTarget("stat-2024", "Tabel 3") + srcTarget("stat-2020", "Tabel 3 hlm 11-12"), csv: true,
   });
@@ -207,11 +209,11 @@ function tSkenario() {
   const fx = (v) => num(v, v % 1 ? 1 : 0), nilaiT = (g) => (g.maks != null && g.maks !== g.min ? `${fx(g.min)} - ${fx(g.maks)}` : fx(g.min));
   const sat = (u) => (u.endsWith("persen") ? "%" : u.endsWith("_mw") ? "MW" : u.endsWith("twh") ? "TWh" : "");
   const baris = [
-    ...T.target.filter((g) => g.tahun_target && g.min != null && !["ken-2025-ebt-primer", "ken-2050-ebt-primer-lama"].includes(g.id)).map((g) => ({ dok: g.dokumen, tahun: g.tahun_target, uk: g.ukuran, nilai: nilaiT(g), s: sat(g.ukuran), bukti: "resmi", hal: g.halaman })),
+    ...T.target.filter((g) => g.tahun_target && g.min != null && !["ken-2025-ebt-primer", "ken-2050-ebt-primer-lama"].includes(g.id)).map((g) => ({ dok: g.dokumen, tahun: g.tahun_target, uk: g.ukuran, nilai: nilaiT(g), s: sat(g.ukuran), bukti: g.dokumen.startsWith("cat-") ? "kajian" : "resmi", hal: g.halaman })),
     ...[2030, 2040, 2050, 2060].map((y) => ({ dok: "rukn-2025", tahun: y, uk: "bauran_pembangkitan_ebt_persen", nilai: num(D.rukn[y], 1), s: "%", bukti: "resmi", hal: "Tabel 8 hlm 177" })),
     ...D.tr.pembanding_iesr.filter((a) => ["ieto-017", "ieto-018", "ieto-020", "ieto-022", "ieto-031"].includes(a.id)).map((a) => ({ dok: a.sumber_id, tahun: a.tahun_data, uk: a.id, nilai: String(a.nilai), s: a.satuan.replace("persen", "%"), bukti: "kajian", hal: "hlm " + a.halaman, eng: a.label })),
   ];
-  const docNama = (d) => (d.startsWith("ken") ? "KEN" : d.startsWith("ruptl") ? "RUPTL" : d.startsWith("rukn") ? "RUKN" : d.startsWith("iesr") ? "IESR" : d);
+  const docNama = (d) => (d.startsWith("ken") ? "KEN" : d.startsWith("ruptl") ? "RUPTL" : d.startsWith("rukn") ? "RUKN" : d.startsWith("iesr") ? "IESR" : d.startsWith("cat-") ? "Climate Action Tracker" : d);
   const tab = daftarTabel("skenario", [
     { k: "d", l: "tr.c.dokumen", v: (x) => docNama(x.dok), f: (x) => esc(docNama(x.dok)) },
     { k: "y", l: "tr.c.tahun", v: (x) => x.tahun, f: (x) => x.tahun, num: true },

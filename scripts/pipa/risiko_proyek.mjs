@@ -49,7 +49,8 @@ export function bangun() {
   for (const r of terpadu.baris) {
     // presisi 'provinsi' = titik pusat provinsi, bukan tapak proyek: hutan, gambut, dan bahaya di situ tidak berkata apa-apa tentang proyeknya
     const m = mentah.titik[r.id]; if (!m || r.presisi === 'provinsi') continue;
-    const h = skor(m);
+    // ubin gambut global menandai lokasi di Jawa dan Bali yang bukan gambut (mis. Saguling, Kedung Ombo): tidak dinilai di sana
+    const h = skor(/^(3[1-6]|51)$/.test(r.prov_kode || '') ? { ...m, gambut: null } : m);
     baris.push({ id: r.id, nama: r.nama, tek: r.tek, status: r.status, mw: r.mw, prov: r.prov, prov_kode: r.prov_kode, pemilik: r.pemilik ? { nama: r.pemilik.nama, org_id: r.pemilik.org_id, logo: r.pemilik.logo } : null,
       lat: r.lat, lng: r.lng, presisi: r.presisi, profil: !!r.profil, ...h });
   }
@@ -70,7 +71,7 @@ export function bangun() {
         { id: 'bahaya', judul: 'Indeks bahaya multi-bencana dan lapisan bahaya (InaRISK)', penerbit: 'BNPB', url: 'https://inarisk.bnpb.go.id/', lisensi: 'data publik BNPB; layanan ArcGIS terbuka, robots mengizinkan' },
         { id: 'proyek', judul: 'Pelacak proyek terpadu METI (RUPTL, Global Energy Monitor CC BY 4.0)', penerbit: 'METI', url: '/proyek#terpadu', lisensi: 'CC BY 4.0 (GEM)' },
       ],
-      celah: ['Wilayah adat: BRWA tidak menyediakan unduhan publik yang dapat dipanen; dipakai LandMark (agregat, belum lengkap).', 'Gambut: peta KLHK/BRG tidak terjangkau dari jaringan panen; dipakai peta gambut global GFW (piksel sekitar 150 m).', 'Rawan bencana: indeks InaRISK raster 100 m; bukan penilaian tapak.'],
+      celah: ['Gambut tidak dinilai di Jawa dan Bali karena peta global yang dipakai salah menandai lokasi di sana.', 'Wilayah adat: BRWA tidak menyediakan unduhan publik yang dapat dipanen; dipakai LandMark (agregat, belum lengkap).', 'Gambut: peta KLHK/BRG tidak terjangkau dari jaringan panen; dipakai peta gambut global GFW (piksel sekitar 150 m).', 'Rawan bencana: indeks InaRISK raster 100 m; bukan penilaian tapak.'],
     },
     per_tek: per, baris,
   };

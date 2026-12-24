@@ -243,23 +243,20 @@
    "peringkat": 5
   },
   {
-   "id": "bintan",
-   "nama": "Bintan, Batam, Galang (Kepri)",
-   "kawasan_id": "ki_kabil_dir",
+   "id": "galang",
+   "nama": "KEK Galang Batang (Bintan)",
+   "kawasan_id": "kek_galang-batang",
    "prov": "Kepulauan Riau",
    "kode": "21",
-   "lat": 0.95,
-   "lng": 104.4,
-   "r": 60,
-   "jumlah_pembangkit": 4,
+   "lat": 0.912,
+   "lng": 104.655,
+   "r": 10,
+   "jumlah_pembangkit": 1,
    "mw_operasi": 180,
-   "mw_konstruksi": 1650,
-   "mw_rencana": 4450,
+   "mw_konstruksi": 300,
+   "mw_rencana": 750,
    "pembangkit_ids": [
-    "L100000104619",
-    "L100001047944",
-    "L100001082959",
-    "L100001000090"
+    "L100000104619"
    ],
    "mw_aktual_terukur": 180,
    "mwh_tahun": 768390,
@@ -273,11 +270,7 @@
     "total": 338
    },
    "rasio_ebt_per_mw_batubara": 1.88,
-   "proyek_konversi_ids": [
-    "gem-solar-L100000808624",
-    "gem-solar-L100000830289",
-    "gem-solar-L100001080948"
-   ],
+   "proyek_konversi_ids": [],
    "peringkat": 6
   },
   {
@@ -314,7 +307,7 @@
   {
    "id": "kaltara",
    "nama": "Kaltara KIPI (Tanah Kuning)",
-   "kawasan_id": "ki_delma_dir",
+   "kawasan_id": null,
    "prov": "Kalimantan Utara",
    "kode": "65",
    "lat": 2.5,
@@ -348,6 +341,43 @@
     "gem-hydropower-L100000602115"
    ],
    "peringkat": 8
+  },
+  {
+   "id": "bintan",
+   "nama": "Bintan, Batam, Rempang (Kepri)",
+   "kawasan_id": null,
+   "prov": "Kepulauan Riau",
+   "kode": "21",
+   "lat": 0.95,
+   "lng": 104.4,
+   "r": 60,
+   "jumlah_pembangkit": 3,
+   "mw_operasi": 0,
+   "mw_konstruksi": 1350,
+   "mw_rencana": 3700,
+   "pembangkit_ids": [
+    "L100001047944",
+    "L100001082959",
+    "L100001000090"
+   ],
+   "mw_aktual_terukur": 0,
+   "mwh_tahun": 0,
+   "emisi_tco2e": 0,
+   "pct_batubara": null,
+   "ebt_operasi_mw": 0,
+   "ebt_sepadan_mw": {
+    "surya": 0,
+    "bayu": 0,
+    "firm": 0,
+    "total": 0
+   },
+   "rasio_ebt_per_mw_batubara": null,
+   "proyek_konversi_ids": [
+    "gem-solar-L100000808624",
+    "gem-solar-L100000830289",
+    "gem-solar-L100001080948"
+   ],
+   "peringkat": 9
   }
  ],
  "pembangkit": [
@@ -1182,7 +1212,7 @@
    "lat": 0.911643,
    "lng": 104.6505404,
    "akurasi": "exact",
-   "zona": "bintan",
+   "zona": "galang",
    "karbon_id": "ct_25457270",
    "mwh_aktual": 768390,
    "emisi_tco2e": 859450,
@@ -2638,7 +2668,7 @@
    "sumber": "GEM",
    "url": "https://www.gem.wiki/Pulau_Bulan_solar_farm",
    "tingkat_bukti": "via-pihak-ketiga",
-   "zona_nama": "Bintan, Batam, Galang (Kepri)"
+   "zona_nama": "Bintan, Batam, Rempang (Kepri)"
   },
   {
    "id": "gem-solar-L100000830289",
@@ -2657,7 +2687,7 @@
    "sumber": "GEM",
    "url": "https://www.gem.wiki/Tembesi_Reservoir_floating_solar_farm",
    "tingkat_bukti": "via-pihak-ketiga",
-   "zona_nama": "Bintan, Batam, Galang (Kepri)"
+   "zona_nama": "Bintan, Batam, Rempang (Kepri)"
   },
   {
    "id": "gem-solar-L100001020724",
@@ -2738,7 +2768,7 @@
    "sumber": "GEM",
    "url": "https://www.gem.wiki/Tembesi_Batam_floating_solar_farm",
    "tingkat_bukti": "via-pihak-ketiga",
-   "zona_nama": "Bintan, Batam, Galang (Kepri)"
+   "zona_nama": "Bintan, Batam, Rempang (Kepri)"
   },
   {
    "id": "pj_0310",

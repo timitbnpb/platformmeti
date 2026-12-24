@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { barisRinci } from '../../public/inti/agregat_proyek.js';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 export const VERSI = '1.0.0';
 export const MIN_LENGKAP = 0.6; // peringkat hanya untuk provinsi dengan bobot data tersedia >= 60 persen
@@ -30,12 +31,12 @@ const EBT_PASANG = ['hidro', 'panas_bumi', 'surya', 'bayu', 'bioenergi'];
 
 /** Daftar komponen provinsi: id, bobot (jumlah 100), mode normalisasi, sumber, dan cara mengambil nilai mentah per kode. */
 export const KOMPONEN = [
-  { id: 'potensi', bobot: 15, mode: 'persentil', sumber: ['peluang.json (RUEN 2015, HEESI 2025)'], deskripsi: 'Jumlah potensi energi terbarukan (MW) semua jenis yang tercatat; makin besar makin banyak yang bisa dibangun.', mentah: (c) => SUM(c.pel?.potensi, ['surya', 'bayu', 'hidro', 'mikrohidro', 'bioenergi', 'panas_bumi', 'laut']) },
+  { id: 'potensi', bobot: 15, mode: 'persentil', sumber: ['peluang.json (RUEN 2015, HEESI 2025)'], deskripsi: 'Jumlah potensi energi terbarukan (MW) semua jenis yang tercatat, data 2015, total jauh lebih kecil dari angka ESDM 2026; makin besar makin banyak yang bisa dibangun.', mentah: (c) => SUM(c.pel?.potensi, ['surya', 'bayu', 'hidro', 'mikrohidro', 'bioenergi', 'panas_bumi', 'laut']) },
   { id: 'terpasang', bobot: 15, mode: 'persentil', sumber: ['peluang.json (HEESI 2025)'], deskripsi: 'Kapasitas energi terbarukan terpasang (MW): bukti rantai pasok, jaringan, dan pengalaman izin sudah jalan.', mentah: (c) => SUM(c.pel?.terpasang, EBT_PASANG) },
   { id: 'elektrifikasi', bobot: 10, mode: 'minmax', sumber: ['kelistrikan.json (Statistik Ketenagalistrikan 2024)'], deskripsi: 'Rasio elektrifikasi (persen): fondasi jaringan yang ada.', mentah: (c) => c.lis?.rasio_elektrifikasi_persen ?? null },
   { id: 'bpp', bobot: 5, mode: 'minmax', sumber: ['peluang.json (BPP Kepmen ESDM 169.K/2021)'], deskripsi: 'BPP pembangkitan setempat (Rp/kWh): makin tinggi, harga patokan energi terbarukan makin menarik bagi pengembang (hipotesis arah).', mentah: (c) => c.pel?.bpp?.nilai_rp_kwh ?? null },
   { id: 'ruptl', bobot: 15, mode: 'persentil', sumber: ['ruptl.json (RUPTL 2025-2034)'], deskripsi: 'Kapasitas pembangkit energi terbarukan bernama di RUPTL (MW): permintaan resmi PLN. Tanpa baris = 0 (tidak ada proyek bernama).', mentah: (c) => bulat(jumlah(c.rup.map((r) => r.kapasitas_mw).filter(Number.isFinite)), 2) },
-  { id: 'proyek', bobot: 15, mode: 'persentil', sumber: ['proyek.json'], deskripsi: 'Jumlah proyek terlacak di provinsi.', mentah: (c) => c.proyek },
+  { id: 'proyek', bobot: 15, mode: 'persentil', sumber: ['proyek_terpadu.json'], deskripsi: 'Jumlah proyek terlacak di provinsi, tanpa yang ditunda atau dibatalkan.', mentah: (c) => c.proyek },
   { id: 'organisasi', bobot: 10, mode: 'persentil', sumber: ['wilayah.json'], deskripsi: 'Jumlah organisasi (pengembang, koperasi, lembaga) tercatat di provinsi.', mentah: (c) => c.org },
   { id: 'rued', bobot: 7, mode: 'biner', sumber: ['wilayah.json (regulasi)'], deskripsi: 'Perda RUED terbit: 100. Tidak ditemukan: tak diketahui (belum dipanen atau belum terbit), bukan nol.', mentah: (c) => (c.wil?.rued?.perda ? 1 : null) },
   { id: 'plts_atap', bobot: 4, mode: 'persentil', sumber: ['plts_atap.json (RUPTL tabel 2.6)'], deskripsi: 'Kuota PLTS atap 2025-2034 (MW) pada regional PLN provinsi itu; angka tingkat regional, bukan provinsi.', mentah: (c) => c.atap },
@@ -49,7 +50,7 @@ export function indeksProvinsi({ peluang, kelistrikan, ruptl, wilayah, proyek, p
   for (const r of ruptl.baris) if (nama.has(r.provinsi) && r.regional) regional.set(nama.get(r.provinsi), r.regional);
   const kuota = {}; for (const b of plts_atap.baris) kuota[b.regional] = (kuota[b.regional] || 0) + (b.kuota_mw || 0);
   const hit = (arr, f) => { const m = new Map(); for (const x of arr) { const k = nama.get(f(x)); if (k) m.set(k, (m.get(k) || 0) + 1); } return m; };
-  const nProyek = hit(proyek.baris, (p) => p.lokasi?.provinsi), nWkp = hit(wkp.baris, (w) => w.provinsi);
+  const nProyek = hit(proyek.baris.filter((p) => !['ditunda', 'dibatalkan'].includes(p.status?.[0]?.nilai)), (p) => p.lokasi?.provinsi), nWkp = hit(wkp.baris, (w) => w.provinsi);
   const konteks = (k) => ({ pel: pel.get(k), lis: lis.get(k), wil: wil.get(k), rup: ruptl.baris.filter((r) => nama.get(r.provinsi) === k), proyek: nProyek.get(k) || 0, org: wil.get(k)?.organisasi?.length ?? 0, wkp: nWkp.get(k) || 0, atap: regional.has(k) ? (kuota[regional.get(k)] ?? null) : null });
   const ctx = new Map(kode.map((k) => [k, konteks(k)]));
   const skor = {};
@@ -91,7 +92,7 @@ export function indeksProyek({ proyek, berita }, tanggal) {
     const st = p.status?.[0]?.nilai ?? 'tidak-diketahui', aktif = !['beroperasi', 'dibatalkan'].includes(st);
     const cods = (p.cod_target || []).map((x) => x.nilai).filter(Number.isFinite), cod = cods.length ? Math.min(...cods) : null;
     const telat = cod !== null && cod < tahun && aktif ? tahun - cod : 0;
-    const berhenti = st === 'dibatalkan' || (st !== 'beroperasi' && (p.status || []).some((s) => /tunda|henti|mangkrak/i.test(s.status_asli || '')));
+    const berhenti = st === 'dibatalkan' || st === 'ditunda' || (st !== 'beroperasi' && (p.status || []).some((s) => /tunda|henti|mangkrak/i.test(s.status_asli || '')));
     const kb = kabar.get(p.id) || null, umur = kb ? hari(kb, tanggal) : null;
     const sinyal = [], tipis = [];
     // (a) kesehatan: hanya sinyal nyata
@@ -122,7 +123,7 @@ export function bangun(masukan, tanggal) {
       ringkas: 'Skor 0-100 dari komponen yang dinormalisasi lalu dibobot. Komponen tanpa data dikeluarkan dari penyebut (bobot tersisa dinormalisasi ulang) dan ditandai; tidak pernah diisi nol diam-diam.',
       min_lengkap: MIN_LENGKAP, batas_kabar_hari: BATAS_KABAR,
       provinsi: { rumus: 'skor = jumlah(bobot_i x norma_i) / jumlah(bobot_i) atas komponen yang ada. Persentil: (jumlah nilai lebih kecil + setengah jumlah seri lain) / (n - 1) x 100. Min-max: (x - min) / (maks - min) x 100.', komponen: KOMPONEN.map((k) => ({ id: k.id, bobot: k.bobot, normalisasi: k.mode, deskripsi: k.deskripsi, sumber: k.sumber })) },
-      proyek: { rumus: 'Dua dimensi terpisah. (a) Kesehatan = jumlah(bobot x sinyal) / jumlah(bobot sinyal yang ada), hanya dari sinyal nyata: jadwal (100 - 40 x tahun lewat COD rencana tanpa beroperasi, min 0; 0 bila dibatalkan) dan status (0 bila tertunda, berhenti, mangkrak, atau dibatalkan). Label "bermasalah" hanya bila lewat COD tanpa realisasi atau berhenti. (b) Kelengkapan data = kabar (100 bila kabar terakhir <= 180 hari, 0 bila >= 730 hari atau tanpa kabar; hanya proyek aktif) dan field (pemilik, kapasitas, lokasi, sumber). Skor kelengkapan di bawah 75 = "data perlu diperbarui": label netral, bukan masalah.', bobot: BOBOT_PROYEK, bobot_kelengkapan: BOBOT_LENGKAP, min_data_tipis: MIN_DATA_TIPIS, sumber: ['proyek.json', 'berita.json'] },
+      proyek: { rumus: 'Dua dimensi terpisah. (a) Kesehatan = jumlah(bobot x sinyal) / jumlah(bobot sinyal yang ada), hanya dari sinyal nyata: jadwal (100 - 40 x tahun lewat COD rencana tanpa beroperasi, min 0; 0 bila dibatalkan) dan status (0 bila tertunda, berhenti, mangkrak, atau dibatalkan). Label "bermasalah" hanya bila lewat COD tanpa realisasi atau berhenti. (b) Kelengkapan data = kabar (100 bila kabar terakhir <= 180 hari, 0 bila >= 730 hari atau tanpa kabar; hanya proyek aktif) dan field (pemilik, kapasitas, lokasi, sumber). Skor kelengkapan di bawah 75 = "data perlu diperbarui": label netral, bukan masalah.', bobot: BOBOT_PROYEK, bobot_kelengkapan: BOBOT_LENGKAP, min_data_tipis: MIN_DATA_TIPIS, sumber: ['proyek_terpadu.json', 'berita.json'] },
       keterbatasan: ['Potensi RUEN bertahun data 2015; terpasang HEESI 2025 (beda tahun).', 'Bobot adalah pilihan penyusun (hipotesis), belum divalidasi terhadap hasil nyata.', 'Berita tidak lengkap: proyek tanpa kabar tercatat belum tentu mati, karena itu hanya memengaruhi kelengkapan data, tidak pernah label bermasalah.', 'Persentil mengukur urutan, bukan selisih besar.'],
     },
     provinsi: prov, proyek: proy,
@@ -132,6 +133,8 @@ export function bangun(masukan, tanggal) {
 const baca = (n) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', n + '.json'), 'utf8'));
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
   const masukan = Object.fromEntries(['peluang', 'kelistrikan', 'ruptl', 'wilayah', 'proyek', 'berita', 'plts_atap', 'wkp'].map((n) => [n, baca(n)]));
+  const terpadu = baca('proyek_terpadu'); // daftar yang sama dengan /proyek
+  masukan.proyek = { dibangun_pada: terpadu.dibangun_pada, baris: barisRinci(terpadu, masukan.proyek) };
   const tanggal = process.argv[2] || masukan.proyek.dibangun_pada;
   const out = bangun(masukan, tanggal);
   fs.writeFileSync(path.join(ROOT, 'public/data/indeks.json'), JSON.stringify(out) + '\n', 'utf8');

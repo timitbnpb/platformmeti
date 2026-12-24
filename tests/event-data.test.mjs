@@ -31,5 +31,7 @@ test("video kanal METI dan ConEx: id 11 karakter, tanpa em dash, unggulan ada", 
 test("event_mitra dan podcast: kerangka tanpa angka karangan", () => {
   const m = baca("public/data/event_mitra.json");
   assert.ok(m.acara.every((a) => Array.isArray(a.paket) && !("harga" in a)));
+  assert.doesNotMatch(JSON.stringify(m), /sumber_paket|belum_disetujui|persetujuan/);
+  for (const a of baca("data/event_mitra.json").acara.filter((x) => x.belum_disetujui)) assert.deepEqual(m.acara.find((x) => x.id === a.id).paket, [], a.id);
   assert.equal(baca("public/data/podcast.json").meti.length, 0);
 });

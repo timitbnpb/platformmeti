@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { kodeProvinsi } from './_panen_umum.mjs';
 import { barisRinci } from '../../public/inti/agregat_proyek.js';
 import { proyekProvinsi } from './potret_wilayah.mjs';
+import { bacaKoreksi, terapkanProyek, terapkanTerpadu } from './proyek_koreksi.mjs';
 
 export const AMBANG_GABUNG = 0.85;
 export const AMBANG_RAGU = 0.6;
@@ -90,12 +91,12 @@ export const KOREKSI_LOKASI = {
 };
 /** Profil dan peta /proyek memakai titik yang sama dengan daftar terpadu: titik yang ditolak atau dikoreksi disalin ke proyek.json,
     titik sumbernya disimpan di lokasi.titik_asli supaya bangun ulang tetap membaca masukan yang sama. Mengembalikan jumlah baris berubah. */
-export function samakanTitik(baris, d) {
-  const per = new Map(d.baris.map((r) => [r.id, r])), ubah = new Set([...d.titik_ditolak.map((x) => x.id), ...TITIK_KEMBAR, ...Object.keys(KOREKSI_LOKASI)]);
+export function samakanTitik(baris, d, koreksi = []) {
+  const per = new Map(d.baris.map((r) => [r.id, r])), ubah = new Set([...d.titik_ditolak.map((x) => x.id), ...TITIK_KEMBAR, ...Object.keys(KOREKSI_LOKASI), ...koreksi.filter((k) => k.medan === 'lokasi').map((k) => k.id)]);
   let n = 0;
   for (const p of baris) {
     const r = ubah.has(p.id) && per.get(p.id), L = p.lokasi;
-    if (!r || !L || r.lat == null || (L.lat === r.lat && L.lng === r.lng)) continue;
+    if (!r || !L || r.lat == null || (L.lat === r.lat && L.lng === r.lng && L.presisi === r.presisi)) continue;
     L.titik_asli ??= { lat: L.lat, lng: L.lng, presisi: L.presisi };
     Object.assign(L, { lat: r.lat, lng: r.lng, presisi: r.presisi }); n++;
   }
@@ -112,7 +113,7 @@ function leburKembar(a, b) {
 }
 
 /** masukan: {proyek, ruptl, gem, peristiwa, organisasi}; kembalikan objek keluaran. */
-export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum }, tanggal) {
+export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum, koreksi = [] }, tanggal) {
   const tahunData = Number(String(tanggal).slice(0, 4));
   const io = indeksOrganisasi(organisasi);
   const rilis = Object.fromEntries((gem.sumber || []).map((s) => [s.tracker, s.rilis]));
@@ -207,6 +208,10 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     baris.push(t);
   }
 
+  // koreksi tulisan tangan menang atas semua sumber; PLTM (minihidro) di atas 10 MW = salah urai, ditahan sampai ditinjau
+  terapkanTerpadu(baris, koreksi);
+  for (const r of baris) if (/^PLTM\b/.test(r.nama) && r.mw > 10) r.ragu = true;
+
   // ---- 3. pasangan mirip di dalam baris dasar dilaporkan saja (tidak digabung)
   const dasar = baris.filter((r) => !r.ragu);
   for (let i = 0; i < dasar.length; i++) for (let j = i + 1; j < dasar.length; j++) {
@@ -293,10 +298,12 @@ export function pusatProvinsi(geo) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const J = (f) => JSON.parse(fs.readFileSync(f, 'utf8'));
   const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + new Date().toISOString().slice(0, 10)).slice(10);
-  const d = bangun({ proyek: J('public/data/proyek.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
+  const P = J('public/data/proyek.json'), koreksi = bacaKoreksi();
+  terapkanProyek(P.baris, koreksi);
+  const d = bangun({ proyek: P, koreksi, ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
   fs.writeFileSync('public/data/proyek_terpadu.json', JSON.stringify(d));
-  const P = J('public/data/proyek.json');
-  if (samakanTitik(P.baris, d)) fs.writeFileSync('public/data/proyek.json', JSON.stringify(P));
+  samakanTitik(P.baris, d, koreksi);
+  fs.writeFileSync('public/data/proyek.json', JSON.stringify(P));
   // wilayah.json dibangun potret.mjs sebelum berkas ini: daftar dan jumlah proyek disamakan dengan agregat kanonik
   if (fs.existsSync('public/data/wilayah.json')) {
     const w = J('public/data/wilayah.json'), teks = fs.readFileSync('public/data/wilayah.json', 'utf8');

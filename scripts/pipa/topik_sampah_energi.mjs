@@ -3,6 +3,7 @@
 // Pakai: node scripts/pipa/topik_sampah_energi.mjs [--selftest]
 // Aturan: tiap klaim bersumber (kunci peta sumber); analisis sendiri berlabel "Analisis METI (Hipotesis)"; bab tanpa data dikosongkan; kasus yang menyebut pihak wajib hak jawab.
 import fs from 'node:fs';
+import { bersih } from './topik_bersih.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validasi } from './topik_surya.mjs';
@@ -33,7 +34,8 @@ const HAK = T('Hak jawab: pihak yang disebut dapat mengirim koreksi atau tanggap
 const kasus = (o) => ({ negara: 'ID', ...o });
 const pendRows = (fn, n = 10) => baca('public/data/pendanaan.json').pendanaan.filter(fn).slice(0, n).map((x) => ({ nama: x.nama, pem: x.pemberi, jenis: x.jenis_entri === 'skema' ? T('skema', 'scheme') : T('proyek', 'project'), u: x.url }));
 const PEND_KOL = [{ k: 'nama', l: T('Skema atau proyek', 'Scheme or project'), url: 'u' }, { k: 'pem', l: T('Pemberi', 'Provider') }, { k: 'jenis', l: T('Jenis', 'Type') }];
-const dataProv = (tek) => { const m = {}; for (const p of baca('public/data/proyek.json').baris.filter((x) => tek.includes(x.teknologi))) { const pv = p.lokasi?.provinsi; if (!pv) continue; const o = (m[pv] ||= { prov: pv, n: 0, mw: 0, op: 0 }); o.n++; o.mw += p.kapasitas?.[0]?.nilai || 0; if (p.status?.[0]?.nilai === 'beroperasi') o.op++; } return Object.values(m).map((o) => ({ ...o, mw: Math.round(o.mw) })).sort((a, b) => b.mw - a.mw); };
+/** Daya per provinsi: hanya kapasitas bersatuan MW atau MWp; ton per hari bukan daya (E-37). Tanpa angka daya = kosong, bukan 0. */
+export const dataProv = (tek, baris = baca('public/data/proyek.json').baris) => { const m = {}; for (const p of baris.filter((x) => tek.includes(x.teknologi))) { const pv = p.lokasi?.provinsi; if (!pv) continue; const o = (m[pv] ||= { prov: pv, n: 0, mw: null, op: 0 }); o.n++; const k = p.kapasitas?.[0]; if (/^MWp?$/.test(k?.satuan) && Number.isFinite(k.nilai)) o.mw += k.nilai; if (p.status?.[0]?.nilai === 'beroperasi') o.op++; } return Object.values(m).map((o) => ({ ...o, mw: o.mw === null ? null : Math.round(o.mw) })).sort((a, b) => (b.mw ?? -1) - (a.mw ?? -1) || b.n - a.n); };
 const KOL_PROV = [{ k: 'prov', l: T('Provinsi', 'Province') }, { k: 'n', l: T('Jumlah proyek', 'Projects'), num: true, d: 0 }, { k: 'mw', l: T('Kapasitas (MW)', 'Capacity (MW)'), num: true, d: 0 }, { k: 'op', l: T('Beroperasi', 'Operating'), num: true, d: 0 }];
 const tren = (tak) => baca('public/data/kapasitas_tren.json').baris.filter((r) => r.taksonomi === tak).sort((a, b) => a.tahun - b.tahun);
 const lcoeSeri = (tek) => baca('public/data/biaya_listrik.json').lcoe.filter((x) => x.negara === 'Dunia' && x.teknologi === tek).sort((a, b) => a.tahun - b.tahun);
@@ -81,7 +83,8 @@ export const SUMBER = {
   reppie18: S('The Reppie project: Ethiopia opens Africa\'s first waste-to-energy facility (20 Agu 2018)', 'Africanews', 'https://www.africanews.com/2018/08/20/the-reppie-project-ethiopia-opens-africa-s-first-waste-to-energy-facility/', '2018-08-20', 'media'),
 };
 
-export function susun() { return tambahJalanModel(susunDasarJM(), ID); }
+export function susun() { return bersih(susunMentah()); }
+function susunMentah() { return tambahJalanModel(susunDasarJM(), ID); }
 function susunDasarJM() {
   const d0 = baca('public/data/topik/dasar-bioenergi.json');
   const kp = tren('biomassa-sampah');

@@ -1,0 +1,600 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "figur": {
+  "lp-asean-kesehatan-pltu": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "mati",
+      "judul": {
+       "id": "Kematian sejak 2024",
+       "en": "Deaths from 2024",
+       "zh": "2024年起死亡"
+      },
+      "d": 0
+     },
+     {
+      "k": "biaya",
+      "judul": {
+       "id": "Biaya, miliar USD",
+       "en": "Cost, USD billion",
+       "zh": "成本（十亿美元）"
+      },
+      "d": 1
+     },
+     {
+      "k": "m35",
+      "judul": {
+       "id": "Kematian pada 2035",
+       "en": "Deaths in 2035",
+       "zh": "2035年死亡"
+      },
+      "d": 0
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Perpres 112/2022",
+       "en": "PR 112/2022",
+       "zh": "112/2022号条例"
+      },
+      "mati": 302800,
+      "biaya": 212.5,
+      "m35": 12216
+     },
+     {
+      "label": {
+       "id": "Perpres 112 dengan APC",
+       "en": "PR 112 with APC",
+       "zh": "112号条例加APC"
+      },
+      "mati": 174200,
+      "biaya": 112.1,
+      "m35": 3931
+     },
+     {
+      "label": {
+       "id": "Skenario 1,5 derajat",
+       "en": "1.5 degree path",
+       "zh": "1.5度情景"
+      },
+      "mati": 121000,
+      "biaya": 85.0,
+      "m35": 1792
+     },
+     {
+      "label": {
+       "id": "1,5 derajat dengan APC",
+       "en": "1.5 degree with APC",
+       "zh": "1.5度加APC"
+      },
+      "mati": 115800,
+      "biaya": 81.4,
+      "m35": 1119
+     }
+    ],
+    "ringkas": {
+     "nilai": 302800
+    }
+   }
+  },
+  "lp-asean-interkoneksi-ri": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Batam ke Singapura, 2035",
+       "en": "Batam to Singapore, 2035",
+       "zh": "巴淡至新加坡，2035"
+      },
+      "v": 4000
+     },
+     {
+      "label": {
+       "id": "Sumatra ke Jawa, 2031",
+       "en": "Sumatra to Java, 2031",
+       "zh": "苏门答腊至爪哇，2031"
+      },
+      "v": 2600
+     },
+     {
+      "label": {
+       "id": "Sumatra ke Malaysia, 2034",
+       "en": "Sumatra to Malaysia, 2034",
+       "zh": "苏门答腊至马来西亚，2034"
+      },
+      "v": 2000
+     },
+     {
+      "label": {
+       "id": "Kaltara ke Sabah, 2034",
+       "en": "North Kalimantan to Sabah, 2034",
+       "zh": "北加里曼丹至沙巴，2034"
+      },
+      "v": 400
+     },
+     {
+      "label": {
+       "id": "Kalbar ke Sarawak, 2016",
+       "en": "West Kalimantan to Sarawak, 2016",
+       "zh": "西加里曼丹至沙捞越，2016"
+      },
+      "v": 230
+     }
+    ],
+    "ringkas": {
+     "nilai": 4000
+    }
+   }
+  },
+  "lp-asean-surya-koridor": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Kalimantan Tengah",
+      "v": 6875
+     },
+     {
+      "label": "Lampung",
+      "v": 4360
+     },
+     {
+      "label": "Kalimantan Timur",
+      "v": 2700
+     },
+     {
+      "label": "Kalimantan Selatan",
+      "v": 2150
+     }
+    ],
+    "ringkas": {
+     "nilai": 6875,
+     "nama": "Kalimantan Tengah"
+    }
+   }
+  },
+  "lp-asean-potensi-atap": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Jawa",
+       "en": "Java",
+       "zh": "爪哇"
+      },
+      "tanah": 12.5,
+      "atap": 334.3,
+      "bayu": 0.5
+     },
+     {
+      "label": {
+       "id": "Sumatra",
+       "en": "Sumatra",
+       "zh": "苏门答腊"
+      },
+      "tanah": 84.1,
+      "atap": 111.1,
+      "bayu": 0.1
+     },
+     {
+      "label": {
+       "id": "Kalimantan",
+       "en": "Kalimantan",
+       "zh": "加里曼丹"
+      },
+      "tanah": 120.8,
+      "atap": 34.5,
+      "bayu": 0.8
+     },
+     {
+      "label": {
+       "id": "Maluku dan Papua",
+       "en": "Maluku and Papua",
+       "zh": "马鲁古与巴布亚"
+      },
+      "tanah": 112.1,
+      "atap": 26.1,
+      "bayu": 8.5
+     },
+     {
+      "label": {
+       "id": "Sulawesi dan Nusa Tenggara",
+       "en": "Sulawesi and Nusa Tenggara",
+       "zh": "苏拉威西与努沙登加拉"
+      },
+      "tanah": 13.4,
+      "atap": 41.1,
+      "bayu": 0.3
+     }
+    ],
+    "seri": [
+     {
+      "k": "atap",
+      "nama": {
+       "id": "Surya di bangunan",
+       "en": "Solar on buildings",
+       "zh": "建筑光伏"
+      }
+     },
+     {
+      "k": "tanah",
+      "nama": {
+       "id": "Surya di tanah",
+       "en": "Ground solar",
+       "zh": "地面光伏"
+      },
+      "w": 3
+     },
+     {
+      "k": "bayu",
+      "nama": {
+       "id": "Angin darat",
+       "en": "Onshore wind",
+       "zh": "陆上风电"
+      },
+      "w": 4
+     }
+    ],
+    "ringkas": {
+     "nilai": 547.1
+    }
+   }
+  },
+  "lp-asean-kerja-2060": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Hilang: ritel, kilang BBM",
+       "en": "Lost: fuel retail, refining",
+       "zh": "减少：燃料零售与炼制"
+      },
+      "v": 1750
+     },
+     {
+      "label": {
+       "id": "Tambah: listrik bersih",
+       "en": "Gained: clean power",
+       "zh": "增加：清洁电力运营"
+      },
+      "v": 620
+     },
+     {
+      "label": {
+       "id": "Hilang: distribusi LPG",
+       "en": "Lost: LPG distribution",
+       "zh": "减少：液化石油气分销"
+      },
+      "v": 595
+     },
+     {
+      "label": {
+       "id": "Hilang: listrik fosil",
+       "en": "Lost: fossil power",
+       "zh": "减少：化石电力运营"
+      },
+      "v": 141
+     },
+     {
+      "label": {
+       "id": "Hilang: tambang batu bara",
+       "en": "Lost: coal mining",
+       "zh": "减少：煤炭开采"
+      },
+      "v": 48
+     }
+    ],
+    "ringkas": {
+     "nilai": 1910
+    }
+   }
+  },
+  "lp-asean-celah-investasi": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "ETM ASEAN 2025",
+      "v": 170
+     },
+     {
+      "label": "Standard Chartered 2025",
+      "v": 138.75
+     },
+     {
+      "label": "WEF 2024",
+      "v": 120
+     },
+     {
+      "label": "IEA 2024",
+      "v": 68
+     }
+    ],
+    "ringkas": {
+     "nilai": 170
+    }
+   }
+  },
+  "lp-asean-surya-bayu-negara": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "v": 19.5
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "v": 3.1
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "v": 3.0
+     },
+     {
+      "label": {
+       "id": "Malaysia",
+       "en": "Malaysia",
+       "zh": "马来西亚"
+      },
+      "v": 1.6
+     },
+     {
+      "label": {
+       "id": "Kamboja",
+       "en": "Cambodia",
+       "zh": "柬埔寨"
+      },
+      "v": 0.4
+     },
+     {
+      "label": {
+       "id": "Myanmar",
+       "en": "Myanmar",
+       "zh": "缅甸"
+      },
+      "v": 0.2
+     },
+     {
+      "label": {
+       "id": "Singapura",
+       "en": "Singapore",
+       "zh": "新加坡"
+      },
+      "v": 0.2
+     },
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "v": 0.2
+     }
+    ],
+    "ringkas": {
+     "nilai": 0.2,
+     "nama": "Indonesia"
+    }
+   }
+  },
+  "lp-asean-captive-kawasan": {
+   "hasil": {
+    "baris": [
+     {
+      "label": "Xinyi, Kepulauan Riau",
+      "v": 2.5
+     },
+     {
+      "label": "Gallant Venture, Kepulauan Riau",
+      "v": 2.25
+     },
+     {
+      "label": "Hongshi, Jawa Barat",
+      "v": 2.0
+     },
+     {
+      "label": "IHIP, Sulawesi Tengah",
+      "v": 0.1
+     }
+    ],
+    "ringkas": {
+     "nilai": 2.5,
+     "nama": "Xinyi"
+    }
+   }
+  },
+  "lp-asean-ruptl-komponen": {
+   "hasil": {
+    "baris": [
+     {
+      "label": {
+       "id": "Pembangkit dasar terbarukan",
+       "en": "Renewable baseload",
+       "zh": "可再生基荷"
+      },
+      "v": 63
+     },
+     {
+      "label": {
+       "id": "Surya dan angin",
+       "en": "Solar and wind",
+       "zh": "风电与光伏"
+      },
+      "v": 34
+     },
+     {
+      "label": {
+       "id": "Pembangkit dasar termal",
+       "en": "Thermal baseload",
+       "zh": "火电基荷"
+      },
+      "v": 26
+     },
+     {
+      "label": {
+       "id": "Transmisi dan gardu induk",
+       "en": "Transmission",
+       "zh": "输电与变电"
+      },
+      "v": 24
+     },
+     {
+      "label": {
+       "id": "Perawatan dan bunga",
+       "en": "Upkeep and interest",
+       "zh": "维护与建设期利息"
+      },
+      "v": 17
+     },
+     {
+      "label": {
+       "id": "Distribusi",
+       "en": "Distribution",
+       "zh": "配电"
+      },
+      "v": 11
+     },
+     {
+      "label": {
+       "id": "Jaringan pintar",
+       "en": "Smart grid",
+       "zh": "智能电网"
+      },
+      "v": 5
+     },
+     {
+      "label": {
+       "id": "Baterai",
+       "en": "Battery storage",
+       "zh": "电池储能"
+      },
+      "v": 4
+     },
+     {
+      "label": {
+       "id": "Nuklir",
+       "en": "Nuclear",
+       "zh": "核电"
+      },
+      "v": 3.2
+     }
+    ],
+    "ringkas": {
+     "nilai": 188
+    }
+   }
+  },
+  "lp-asean-tambang-batubara": {
+   "hasil": {
+    "kolom": [
+     {
+      "k": "prod",
+      "judul": {
+       "id": "Produksi, juta ton",
+       "en": "Output, Mt",
+       "zh": "产量（百万吨）"
+      },
+      "d": 1
+     },
+     {
+      "k": "kap",
+      "judul": {
+       "id": "Kapasitas, juta ton",
+       "en": "Capacity, Mt",
+       "zh": "产能（百万吨）"
+      },
+      "d": 1
+     },
+     {
+      "k": "n",
+      "judul": {
+       "id": "Jumlah tambang",
+       "en": "Mines",
+       "zh": "煤矿数"
+      },
+      "d": 0
+     }
+    ],
+    "baris": [
+     {
+      "label": {
+       "id": "Indonesia",
+       "en": "Indonesia",
+       "zh": "印度尼西亚"
+      },
+      "prod": 703.91,
+      "kap": 539.96,
+      "n": 435
+     },
+     {
+      "label": {
+       "id": "Vietnam",
+       "en": "Vietnam",
+       "zh": "越南"
+      },
+      "prod": 46.26,
+      "kap": 26.75,
+      "n": 25
+     },
+     {
+      "label": {
+       "id": "Filipina",
+       "en": "Philippines",
+       "zh": "菲律宾"
+      },
+      "prod": 16.0,
+      "kap": 22.0,
+      "n": 3
+     },
+     {
+      "label": {
+       "id": "Thailand",
+       "en": "Thailand",
+       "zh": "泰国"
+      },
+      "prod": 12.74,
+      "kap": 8.0,
+      "n": 1
+     },
+     {
+      "label": {
+       "id": "Laos",
+       "en": "Laos",
+       "zh": "老挝"
+      },
+      "prod": 7.7,
+      "kap": 8.3,
+      "n": 3
+     },
+     {
+      "label": {
+       "id": "Myanmar",
+       "en": "Myanmar",
+       "zh": "缅甸"
+      },
+      "prod": 0.46,
+      "kap": 0.9,
+      "n": 5
+     }
+    ],
+    "ringkas": {
+     "nilai": 703.9,
+     "nama": "Indonesia"
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,444 @@
+{
+ "jenis": "bulanan",
+ "periode": "2026-12",
+ "dibekukan": "2026-12-25",
+ "cakupan": {
+  "berita_sejak": "2026-07"
+ },
+ "ubin": {
+  "mw_baru": null,
+  "proyek_cod": null,
+  "regulasi": 0,
+  "berita": 83,
+  "tender": 0
+ },
+ "alasan": {
+  "mw_baru": "COD proyek di data hanya per tahun, tidak per bulan; lihat rapor tahunan."
+ },
+ "banding": {
+  "periode_lalu": "2026-11",
+  "berita": [
+   83,
+   75
+  ],
+  "regulasi": [
+   0,
+   0
+  ],
+  "tender": [
+   0,
+   0
+  ],
+  "mw_baru": null
+ },
+ "kapasitas_baru": null,
+ "regulasi": [],
+ "berita": [
+  {
+   "id": "9fa3036a63",
+   "judul": "Pertama di Dunia! RI Resmi Jalankan Mandatori Biodiesel B50",
+   "media": "CNBC Indonesia",
+   "tanggal": "2026-12-24",
+   "url": "https://www.cnbcindonesia.com/news/20261224182017-4-797067/pertama-di-dunia-ri-resmi-jalankan-mandatori-biodiesel-b50"
+  },
+  {
+   "id": "8d44a6de1b",
+   "judul": "PLN Teken 11 Kontrak Jual Beli EBT-Jaringan Listrik",
+   "media": "Detik Finance",
+   "tanggal": "2026-12-24",
+   "url": "https://finance.detik.com/energi/d-8812277/pln-teken-11-kontrak-jual-beli-ebt-jaringan-listrik"
+  },
+  {
+   "id": "1b92b114ae",
+   "judul": "Permudah Pengguna Mobil Listrik, SPKLU Beroperasi 24 jam di Sumbar",
+   "media": "CNBC Indonesia",
+   "tanggal": "2026-12-24",
+   "url": "https://www.cnbcindonesia.com/news/20261224200351-4-797093/permudah-pengguna-mobil-listrik-spklu-beroperasi-24-jam-di-sumbar"
+  },
+  {
+   "id": "437b17d0f2",
+   "judul": "Video: Bantu Efisiensi Perusahaan Lewat Solusi Listrik Hemat Energi",
+   "media": "CNBC Indonesia",
+   "tanggal": "2026-12-24",
+   "url": "https://www.cnbcindonesia.com/market/20261214150209-19-794035/video-bantu-efisiensi-perusahaan-lewat-solusi-listrik-hemat-energi"
+  },
+  {
+   "id": "cc46893622",
+   "judul": "PGE–PLN Teken PJBL 45 MW, Perkuat Kolaborasi Panas Bumi di Ulubelu dan Lahendong",
+   "media": "Ruang Energi",
+   "tanggal": "2026-12-24",
+   "url": "https://www.ruangenergi.com/pge-pln-teken-pjbl-45-mw-perkuat-kolaborasi-panas-bumi-di-ulubelu-dan-lahendong/"
+  },
+  {
+   "id": "afca242d9d",
+   "judul": "Jabar Jadi Jalur Strategis Perjalanan EV Saat Nataru, PLN Siagakan 717 SPKLU di 366 Lokasi",
+   "media": "Republika",
+   "tanggal": "2026-12-24",
+   "url": "https://ekonomi.republika.co.id/berita/tqjkc4522/jabar-jadi-jalur-strategis-perjalanan-ev-saat-nataru-pln-siagakan-717-spklu-di-366-lokasi"
+  }
+ ],
+ "tender": [],
+ "bagian": {
+  "pengembang": {
+   "jumlah_pengembang": 58,
+   "atas": 10,
+   "porsi_atas_persen": 79,
+   "mw_bernama": 30819,
+   "mw_semua": null,
+   "proyek_bernama": 138,
+   "proyek_ber_mw": 440,
+   "baris": [
+    {
+     "peringkat": 1,
+     "nama": "PT Kayan Hydro Energy",
+     "mw": 10375,
+     "proyek": 6,
+     "porsi_persen": 33.7
+    },
+    {
+     "peringkat": 2,
+     "nama": "PT PLN (Persero)",
+     "mw": 5200,
+     "proyek": 42,
+     "porsi_persen": 16.9
+    },
+    {
+     "peringkat": 3,
+     "nama": "Sunseap Group Pte Ltd",
+     "mw": 2200,
+     "proyek": 1,
+     "porsi_persen": 7.1
+    },
+    {
+     "peringkat": 4,
+     "nama": "PT. Indonesia Power",
+     "mw": 1352,
+     "proyek": 5,
+     "porsi_persen": 4.4
+    },
+    {
+     "peringkat": 5,
+     "nama": "PT. Pembangkitan Jawa Bali",
+     "mw": 1203,
+     "proyek": 4,
+     "porsi_persen": 3.9
+    },
+    {
+     "peringkat": 6,
+     "nama": "PT PLN Indonesia Power",
+     "mw": 998,
+     "proyek": 10,
+     "porsi_persen": 3.2
+    },
+    {
+     "peringkat": 7,
+     "nama": "PT PLN Nusantara Power PT",
+     "mw": 964,
+     "proyek": 7,
+     "porsi_persen": 3.1
+    },
+    {
+     "peringkat": 8,
+     "nama": "PT Poso Energy",
+     "mw": 795,
+     "proyek": 3,
+     "porsi_persen": 2.6
+    },
+    {
+     "peringkat": 9,
+     "nama": "PacificLight Power Pte Ltd",
+     "mw": 670,
+     "proyek": 1,
+     "porsi_persen": 2.2
+    },
+    {
+     "peringkat": 10,
+     "nama": "PT. Inalum",
+     "mw": 603,
+     "proyek": 2,
+     "porsi_persen": 2
+    },
+    {
+     "peringkat": 11,
+     "nama": "INCO",
+     "mw": 437,
+     "proyek": 3,
+     "porsi_persen": 1.4
+    },
+    {
+     "peringkat": 12,
+     "nama": "PT Kerinci Merangin Hydro",
+     "mw": 350,
+     "proyek": 1,
+     "porsi_persen": 1.1
+    },
+    {
+     "peringkat": 13,
+     "nama": "Sarulla Operations Ltd",
+     "mw": 330,
+     "proyek": 1,
+     "porsi_persen": 1.1
+    },
+    {
+     "peringkat": 14,
+     "nama": "PT Vale Indonesia Tbk",
+     "mw": 305,
+     "proyek": 2,
+     "porsi_persen": 1
+    },
+    {
+     "peringkat": 15,
+     "nama": "PT. Poso Energi (IPP)",
+     "mw": 260,
+     "proyek": 1,
+     "porsi_persen": 0.8
+    }
+   ]
+  },
+  "pendana": {
+   "jumlah_pendana": 33,
+   "satu_saja": 3,
+   "jumlah_aktivitas": 235,
+   "baris": [
+    {
+     "peringkat": 1,
+     "nama": "Asian Development Bank",
+     "proyek": 37,
+     "nilai_usd": 6486400064
+    },
+    {
+     "peringkat": 2,
+     "nama": "Federal Ministry for Economic Cooperation and Development (BMZ)",
+     "proyek": 24,
+     "nilai_usd": 1474293034
+    },
+    {
+     "peringkat": 3,
+     "nama": "Netherlands Enterprise Agency",
+     "proyek": 24,
+     "nilai_usd": 1333129
+    },
+    {
+     "peringkat": 4,
+     "nama": "Green Climate Fund",
+     "proyek": 12,
+     "nilai_usd": 10867477630
+    },
+    {
+     "peringkat": 5,
+     "nama": "U.S. Agency for International Development",
+     "proyek": 11,
+     "nilai_usd": 230465854
+    },
+    {
+     "peringkat": 6,
+     "nama": "UK - Foreign, Commonwealth Development Office (FCDO)",
+     "proyek": 11,
+     "nilai_usd": 28234503
+    },
+    {
+     "peringkat": 7,
+     "nama": "Ministry for Foreign Affairs of Finland",
+     "proyek": 11,
+     "nilai_usd": 8611636
+    },
+    {
+     "peringkat": 8,
+     "nama": "Sweden",
+     "proyek": 8,
+     "nilai_usd": 26254903
+    },
+    {
+     "peringkat": 9,
+     "nama": "UK - Foreign, Commonwealth and Development Office",
+     "proyek": 8,
+     "nilai_usd": 5098840
+    },
+    {
+     "peringkat": 10,
+     "nama": "Foreign Affairs, Trade and Development Canada (DFATD)",
+     "proyek": 6,
+     "nilai_usd": 1020957383
+    },
+    {
+     "peringkat": 11,
+     "nama": "Australia Aid",
+     "proyek": 6,
+     "nilai_usd": 192841171
+    },
+    {
+     "peringkat": 12,
+     "nama": "Ministry of Foreign Affairs of the Netherlands",
+     "proyek": 6,
+     "nilai_usd": 46033638
+    },
+    {
+     "peringkat": 13,
+     "nama": "Office for Government Policy Coordination",
+     "proyek": 6,
+     "nilai_usd": 32713874
+    },
+    {
+     "peringkat": 14,
+     "nama": "Ministry of Foreign Affairs, Denmark",
+     "proyek": 6,
+     "nilai_usd": 12171807
+    },
+    {
+     "peringkat": 15,
+     "nama": "DEPARTMENT FOR SCIENCE, INNOVATION AND TECHNOLOGY",
+     "proyek": 6,
+     "nilai_usd": 8648663
+    }
+   ]
+  },
+  "berhenti": {
+   "per_tahun": [
+    {
+     "tahun": "2026",
+     "jumlah": 2
+    }
+   ],
+   "proyek": [
+    {
+     "id": "pj_0362",
+     "nama": "Batam floating solar",
+     "status": "ditunda",
+     "mw": 2200,
+     "tanggal": "2026-11-07",
+     "dilaporkan_media": true,
+     "sumber_url": "https://en.wikipedia.org/wiki/List_of_power_stations_in_Indonesia"
+    }
+   ],
+   "catatan": "Jumlah per tahun = judul berita bernada batal, mundur, atau tunda; bukan jumlah proyek."
+  },
+  "terbuka": {
+   "total": 548,
+   "dengan_nilai": 66,
+   "dengan_ppa": 0,
+   "alasan_ppa": "Tidak ada kolom PPA publik di data proyek; PPA umumnya rahasia.",
+   "baris": [
+    {
+     "id": "wb_P115199",
+     "nama": "Public Expenditure Support Facility (DPL-DDO)",
+     "nilai": 2000000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P172439",
+     "nama": "Indonesia Investment and Trade Reforms DPL",
+     "nilai": 800000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P178788",
+     "nama": "Indonesia Grid and Renewable Energy Financing Facility (GREFI)",
+     "nilai": 750000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P107163",
+     "nama": "ID-Infrastructure DPL (IDPL)",
+     "nilai": 700000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P112158",
+     "nama": "Pumped Storage Technical Assistance Project",
+     "nilai": 640000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P172256",
+     "nama": "Development of Pumped Storage Hydropower in Java Bali System Project",
+     "nilai": 610000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P174350",
+     "nama": "Indonesia Sustainable Least-cost Electrification-1 (ISLE-1) Program",
+     "nilai": 500000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P154291",
+     "nama": "Indonesia Energy Sector DPL",
+     "nilai": 500000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P171353",
+     "nama": "Indonesia Energy Transition Development Policy Loan",
+     "nilai": 500000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P003916",
+     "nama": "Suralaya Thermal Power",
+     "nilai": 423600000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "pj_0043",
+     "nama": "Energi asal sampah Bandung (PSN nomor 154)",
+     "nilai": 400000000,
+     "satuan": "USD",
+     "jenis": "perkiraan",
+     "mw": 40.79
+    },
+    {
+     "id": "wb_P003979",
+     "nama": "Rural Electrification Project (02) (P003979)",
+     "nilai": 398000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P040524",
+     "nama": "Java Power Distribution Project",
+     "nilai": 395000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P004021",
+     "nama": "Second Power Transmission and Distribution Project",
+     "nilai": 373000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    },
+    {
+     "id": "wb_P003875",
+     "nama": "Paiton Thermal Power Project",
+     "nilai": 354000000,
+     "satuan": "USD",
+     "jenis": "dilaporkan",
+     "mw": null
+    }
+   ]
+  }
+ }
+}

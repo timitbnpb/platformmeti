@@ -19,9 +19,10 @@ const BUKTI = { resmi: 'resmi', media: 'media', kajian: 'kajian', 'via-pihak-ket
 const PINJAM = ['kap', 'ruptl', 'perpres112', 'aiib', 'btjp', 'btbhr', 'btboc', 'btcgs', 'jgsync', 'petro', 'bisnis24', 'rricis', 'enerdata', 'kybn', 'kybhr', 'dak'];
 
 export const SUMBER_BARU = [
+  S('akurat-bt', 'Lebih cepat dari target, PLTA Batang Toru 510 MW siap beroperasi', 'Akurat', 'https://akurat.co/riil/916263/lebih-cepat-dari-target-plta-batang-toru-510-mw-siap-beroperasi', 2026),
   S('esdm-hidro', 'Percepat upaya transisi energi, Menteri ESDM dorong pemanfaatan tenaga hidro (potensi 95 GW; terpasang 6,7 GW per November 2023)', 'Kementerian ESDM', 'https://www.esdm.go.id/id/media-center/arsip-berita/percepat-upaya-transisi-energi-menteri-esdm-dorong-pemanfaatan-tenaga-hidro', 2023, 'resmi'),
   S('kompas-95gw', 'Potensi energi hidro 95 GW, pemanfaatan PLTA baru 7 persen', 'Kompas Lestari', 'https://lestari.kompas.com/read/2023/10/31/180000986/potensi-energi-hidro-95-gw-pemanfaatan-plta-baru-7-persen', 2023),
-  S('undip-potensi', 'Jurnal Energi Baru dan Terbarukan (Undip): potensi tenaga air nasional sekitar 94.449 MW, PLTA sekitar 75.091 MW (angka dari cuplikan hasil pencarian)', 'Universitas Diponegoro', 'https://ejournal2.undip.ac.id/index.php/jebt/article/download/10036/6592', 2023, 'kajian'),
+  S('undip-potensi', 'Jurnal Energi Baru dan Terbarukan (Undip): potensi tenaga air nasional sekitar 94.449 MW, PLTA sekitar 75.091 MW (belum diverifikasi)', 'Universitas Diponegoro', 'https://ejournal2.undip.ac.id/index.php/jebt/article/download/10036/6592', 2023, 'kajian'),
   S('li-72gw', 'Kapasitas PLTA akan melonjak menjadi 72 GW pada 2060 (target lebih dari 10 GW pada 2030; pumped storage 4,2 GW)', 'listrikindonesia.com', 'https://listrikindonesia.com/detail/11752/kapasitas-plta-akan-melonjak-menjadi-72-gw-pada-2060', 2023),
   S('it-247', 'PUPR sebut 247 bendungan berpotensi hasilkan listrik hijau 1.470 MW (PLTS), PLTA 925 MW di 73 bendungan; studi awal belum dikoordinasikan dengan PLN', 'InvestorTrust', 'https://investortrust.id/business/43130/pupr-sebut-247-bendungan-berpotensi-hasilkan-listrik-hijau-sebesar-1470-mw', 2024),
   S('idx-64', 'Rampung bangun 64 bendungan, PUPR mampu hasilkan listrik 143 MW (PLTA)', 'IDX Channel', 'https://www.idxchannel.com/economics/rampung-bangun-64-bendungan-pupr-mampu-hasilkan-listrik-143-megawatt/all', 2022),
@@ -82,7 +83,7 @@ export function bangun() {
     sumber_daya: {
       potensi_mw: [
         { nilai: 95000, tahun: 2023, sumber_id: 'esdm-hidro', tingkat_bukti: 'resmi', ket: L('Potensi tenaga hidro nasional menurut Kementerian ESDM; pemanfaatan baru sekitar 7%.', 'National hydropower potential per the Ministry of ESDM; utilisation only about 7%.') },
-        { nilai: 94449, tahun: 2023, sumber_id: 'undip-potensi', tingkat_bukti: 'kajian', ket: L('Jurnal Undip: total sekitar 94.449 MW, di antaranya PLTA sekitar 75.091 MW (cuplikan pencarian, belum dibaca penuh).', 'Undip journal: about 94,449 MW in total, of which PLTA about 75,091 MW (search snippet, not read in full).') },
+        { nilai: 94449, tahun: 2023, sumber_id: 'undip-potensi', tingkat_bukti: 'kajian', ket: L('Jurnal Undip: total sekitar 94.449 MW, di antaranya PLTA sekitar 75.091 MW (belum diverifikasi).', 'Undip journal: about 94,449 MW in total, of which PLTA about 75,091 MW (search snippet, not read in full).') },
       ],
       terpasang_mw: [
         { nilai: 7587.47, tahun: 2025, sumber_id: 'kap', tingkat_bukti: 'resmi', ket: L('IRENA: dipakai sebagai angka utama (selaras topik hidro).', 'IRENA: used as the headline figure (consistent with the hydro topic).') },
@@ -136,7 +137,7 @@ export function bangun() {
         { nama: 'Sinohydro (PowerChina)', org_id: 'en_babe1b2206', proyek: L('PLTA Batang Toru 510 MW: kontraktor pekerjaan sipil/EPC (rincian paket belum ditemukan)', 'Batang Toru 510 MW: civil/EPC contractor (package details not found)'), sumber_id: 'btcgs', tingkat_bukti: 'via-pihak-ketiga' },
         { nama: 'Daelim Industrial', org_id: null, proyek: L('Upper Cisokan: pimpinan kerja sama operasi pekerjaan sipil dan bendungan', 'Upper Cisokan: leader of the dam and civil works joint venture'), sumber_id: 'petro-cisokan-siap', tingkat_bukti: 'media' },
         { nama: 'Astaldi', org_id: null, proyek: L('Upper Cisokan: anggota kerja sama operasi (30%)', 'Upper Cisokan: joint venture member (30%)'), sumber_id: 'astaldi-cisokan', tingkat_bukti: 'resmi' },
-        { nama: 'PT Wijaya Karya (Persero) Tbk', org_id: 'p_a363064837', proyek: L('Upper Cisokan: anggota kerja sama operasi (30%)', 'Upper Cisokan: joint venture member (30%)'), sumber_id: 'astaldi-cisokan', tingkat_bukti: 'resmi' },
+        { nama: 'PT Wijaya Karya (Persero) Tbk', org_id: 'p_a363064837', proyek: L('Upper Cisokan: anggota kerja sama operasi (30%)', 'Upper Cisokan: joint venture member (30%)'), sumber_id: 'astaldi-cisokan', tingkat_bukti: 'media' },
       ],
     },
     pendanaan: {
@@ -151,7 +152,7 @@ export function bangun() {
       baru: [
         { id: 'mentarang', nama: 'PLTA Mentarang Induk (1.375 MW)', jenis: 'berjalan', lokasi: L('Malinau, Kalimantan Utara', 'Malinau, North Kalimantan'), proyek_id: 'gem_hydropower_L100000602132', org_id: 'p_cab3e74cce', teks: L('Bendungan setinggi 235 m (CFRD) dengan genangan sekitar 22.604 ha menurut dokumen AMDAL yang dikutip Nugal; sekitar 243,66 ha Taman Nasional Kayan Mentarang berpotensi tergenang. Batu pertama 1 Maret 2023; 28 keluarga Punan Tebunyau direlokasi dari Seboyo ke Paking. Pengembang menyatakan proyek masih tahap awal (April 2026). Tanggapan pengembang belum ada.', 'A 235 m CFRD dam with a reservoir of about 22,604 ha per the AMDAL as cited by Nugal; about 243.66 ha of Kayan Mentarang National Park may be flooded. Groundbreaking 1 March 2023; 28 Punan Tebunyau families relocated from Seboyo to Paking. The developer said the project is still at an early stage (April 2026). No developer response yet.'), sumber_id: 'mb-mentarang-26', sumber_id2: 'mb-seboyo', tingkat_bukti: 'media' },
         { id: 'kayan_2026', nama: 'Kayan Cascade, kelanjutan', jenis: 'mundur', lokasi: L('Kalimantan Utara', 'North Kalimantan'), proyek_id: 'gem_hydropower_L100000602115', org_id: 'p_cab3e74cce', teks: L('Konstruksi dimulai 2023 untuk rencana hingga 14 GW di Kalimantan; mitra besar mundur dan penutupan pembiayaan ditargetkan kuartal I 2026. Realisasi penutupan pembiayaan belum ditemukan.', 'Construction began in 2023 for a plan of up to 14 GW in Kalimantan; major partners withdrew and financial close was targeted for Q1 2026. Actual financial close has not been found.'), sumber_id: 'enerdata-borneo', sumber_id2: 'petro-kayan-fc', tingkat_bukti: 'media' },
-        { id: 'batangtoru_2026', nama: 'PLTA Batang Toru, status 2026', jenis: 'berjalan', lokasi: L('Tapanuli, Sumatera Utara', 'Tapanuli, North Sumatra'), proyek_id: 'pj_0066', org_id: 'p_ff7a390a42', teks: L('Pemerintah mempercepat operasi (target komersial akhir 2026) untuk menopang jaringan Sumatra; penggenangan waduk dimulai, tetapi izin pinjam pakai kawasan hutan dan relokasi menara transmisi masih diproses, dan izin NSHE termasuk yang dicabut Januari 2026 lalu dipersoalkan lewat audit ulang.', 'The government is accelerating operation (commercial target end-2026) to support the Sumatra grid; reservoir impoundment has begun, but the forest-area use permit and transmission tower relocation are still being processed, and NSHE permit revocation in January 2026 is contested through a re-audit.'), sumber_id: 'esdm-bt-26', sumber_id2: 'it-bt-banjir', tingkat_bukti: 'resmi' },
+        { id: 'batangtoru_2026', nama: 'PLTA Batang Toru, status 2026', jenis: 'berjalan', lokasi: L('Tapanuli, Sumatera Utara', 'Tapanuli, North Sumatra'), proyek_id: 'pj_0066', org_id: 'p_ff7a390a42', teks: L('Pemerintah mempercepat operasi untuk menopang jaringan Sumatra; pada 19 Desember 2026 ESDM menargetkan operasi komersial 31 Desember 2026 dan belum ada konfirmasi sudah beroperasi; penggenangan waduk dimulai, tetapi izin pinjam pakai kawasan hutan dan relokasi menara transmisi masih diproses, dan izin NSHE termasuk yang dicabut Januari 2026 lalu dipersoalkan lewat audit ulang.', 'The government is accelerating operation to support the Sumatra grid; on 19 December 2026 ESDM targeted commercial operation on 31 December 2026, not yet confirmed as operating; reservoir impoundment has begun, but the forest-area use permit and transmission tower relocation are still being processed, and NSHE permit revocation in January 2026 is contested through a re-audit.'), sumber_id: 'akurat-bt', sumber_id2: 'it-bt-banjir', tingkat_bukti: 'media' },
       ],
     },
     celah: [
@@ -162,7 +163,7 @@ export function bangun() {
       'Biaya modal dan LCOE khusus Indonesia untuk PLTA besar tidak tersedia; hitungan memakai data IRENA (rata-rata dunia 2024) dan WACC asumsi METI.',
       'Harga patokan PLTA menurut Perpres 112/2022 belum ditranskripsi di basis; hitungan pendapatan tidak ditampilkan.',
       'UU 17/2019 tentang Sumber Daya Air dan aturan izin pemanfaatan air belum ada di basis regulasi METI.',
-      'Jumlah warga terdampak Kayan dan Mentarang secara total belum dilaporkan sumber yang dibaca; hanya kasus relokasi Seboyo (28 keluarga).',
+      'Jumlah warga terdampak Kayan dan Mentarang secara total belum ditemukan pada sumber terbuka; hanya kasus relokasi Seboyo (28 keluarga).',
       'Pencocokan tertaut pembiayaan Kayan (penutupan pembiayaan 2026) dan pesanan turbin Mentarang belum ditemukan.',
     ],
   };

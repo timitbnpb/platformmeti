@@ -15,7 +15,8 @@ let K = null, SEG = null, RW = null;
 const st = { q: "", tema: "" };
 const ikTema = (id) => K.tema.find((x) => x.id === id)?.ikon ?? "tabel";
 const cocok = (b, q) => !q || [b.berkas, b.judul.id, b.judul.en, b.deskripsi.id, b.deskripsi.en, b.sumber.nama, ...b.halaman].some((s) => s && String(s).toLowerCase().includes(q));
-const saring = () => K.berkas.filter((b) => (!st.tema || b.tema === st.tema) && cocok(b, st.q.trim().toLowerCase()));
+/* daftar awal tanpa tema Pelaku (ratusan berkas profil); muncul saat temanya dipilih atau saat mencari */
+const saring = () => K.berkas.filter((b) => (st.tema ? b.tema === st.tema : st.q.trim() || b.tema !== "pelaku") && cocok(b, st.q.trim().toLowerCase()));
 const sitasi = (b) => { const x = bahanSitasi(b, { origin: location.origin, akses: new Date().toISOString().slice(0, 10), bahasa: bahasa() }); return t("kdt.sit.fmt", { sumber: x.sumber, tahun: x.tahun, judul: x.judul, tgl: tanggal(x.tanggal), url: x.url, akses: tanggal(x.akses) }); };
 const ukuran = (n) => (n >= 1048576 ? `${num(n / 1048576, 1)} MB` : `${num(Math.max(1, Math.round(n / 1024)))} KB`);
 
@@ -32,11 +33,13 @@ function ubin() {
 }
 
 const sarHtml = () => {
-  const tema = [["", t("kdt.tema.semua"), "tabel", K.jumlah], ...K.tema.map((x) => [x.id, t("kdt.tema." + x.id), x.ikon, K.berkas.filter((b) => b.tema === x.id).length])].filter((x) => x[3] > 0);
+  const tema = [["", t("kdt.tema.semua"), "tabel", K.berkas.filter((b) => b.tema !== "pelaku").length], ...K.tema.map((x) => [x.id, t("kdt.tema." + x.id), x.ikon, K.berkas.filter((b) => b.tema === x.id).length])].filter((x) => x[3] > 0);
   return `<div class="kdt-tema" role="group" aria-label="${esc(t("kdt.tema.label"))}">${tema.map(([id, l, ik, n]) => `<button type="button" data-tema="${esc(id)}" aria-pressed="${id === st.tema}">${ikon(ik, 16)}<span>${esc(l)}</span><b>${esc(num(n))}</b></button>`).join("")}</div>
   <div class="jm-saring kdt-sar">${cariHtml({ id: "kdtQ", label: t("kdt.cari"), placeholder: t("kdt.cari.ph") })}${hitungHtml({ id: "kdtN", teks: "" })}${hapusHtml({ id: "kdtHapus", label: t("kdt.hapus") })}</div>`;
 };
 
+const UTAMA = [["kapasitas", "kapasitas_tren"], ["proyek", "proyek_terpadu"], ["peluang", "peluang"], ["keuangan", "keuangan"], ["karbon", "karbon"], ["regulasi", "regulasi"], ["bpp", "dokumen/kepmen-bpp-pembangkitan"]];
+const utamaHtml = () => `<h3 class="kdt-sub">${esc(t("kdt.utama.t"))}</h3><div class="kdt-dua">${UTAMA.map(([k, f]) => { const b = K.berkas.find((x) => x.berkas === f + ".json"); return b ? `<div><h4 class="kdt-sub">${esc(t("kdt.utama." + k))}</h4><p class="jm-bantu">${esc(t("kdt.utama." + k + ".d"))}</p>${unduhHtml(b)}</div>` : ""; }).join("")}</div><h3 class="kdt-sub">${esc(t("kdt.utama.semua"))}</h3><p class="jm-bantu">${esc(t("kdt.utama.pelaku"))}</p>`;
 const chip = (h) => `<a href="/${esc(h)}">${esc("/" + h)}</a>`;
 /* analisis Ruang Analisis yang membaca berkas ini (B50), dari katalog analisisnya sendiri */
 let AN = new Map();
@@ -86,7 +89,7 @@ function isiTabel() {
 }
 
 function katalog() {
-  $("kdtKat").innerHTML = seksi({ id: "katalog", ik: "tabel", topik: t("kdt.kat.t"), judul: t("kdt.kat.j", { n: num(K.jumlah) }), turunan: false, sub: t("kdt.kat.s"), csv: true, isi: `${sarHtml()}<div id="kdtTabel"></div>` });
+  $("kdtKat").innerHTML = seksi({ id: "katalog", ik: "tabel", topik: t("kdt.kat.t"), judul: t("kdt.kat.j", { n: num(K.jumlah) }), turunan: false, sub: t("kdt.kat.s"), csv: true, isi: `${utamaHtml()}${sarHtml()}<div id="kdtTabel"></div>` });
   isiTabel();
   const ex = $("katalog");
   pasangCsv();

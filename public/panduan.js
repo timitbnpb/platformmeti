@@ -4,7 +4,8 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
 import { esc, ikon, hantuHtml, nanti, rupiah } from "/inti/umum.js";
-import { tanggal } from "/i18n.js";
+import { t as tx, tanggal, bahasa } from "/i18n.js";
+import { periodePlts } from "/panduan_periode.js";
 import { muatData, tampilGalat, ubinHtml, batangHtml, pasangBar, pil } from "/analisis.js";
 import { muatTeks, tt, L, num, tautan, seksi, catatan, narasi, sumber, saatBahasa } from "/info_kerangka.js";
 import { estPil, hipPil } from "/inti/bukti.js";
@@ -67,8 +68,8 @@ function panel(g) {
   const faq = g.faq.map((f) => `<details><summary>${ikon("tanya", 18)}<span>${esc(L(f.q))}</span></summary><p>${esc(L(f.a))}</p></details>`).join("");
   return `<article class="pd-panel" id="g-${esc(g.id)}" aria-labelledby="gh-${esc(g.id)}">
 <header class="pd-ph"><span class="pd-ik">${ikon(g.ikon, 28)}</span><div><p class="pd-aud">${esc(L(g.audiens))}</p><h3 id="gh-${esc(g.id)}">${esc(L(g.judul))}</h3><p>${esc(L(g.ringkas))}</p></div></header>
-<div class="pd-fakta"><div class="pd-fk"><h4>${ikon("jam", 18)}${esc(tt("fk.durasi"))}</h4>${durasiHtml(g)}</div><div class="pd-fk"><h4>${ikon("kartu", 18)}${esc(tt("fk.biaya"))}</h4>${biayaHtml(g)}</div></div>
-<div class="pd-blok"><h4>${ikon("daftar2", 18)}${esc(tt("blok.langkah", { n: g.langkah.length }))}</h4><ol class="pd-langkah">${langkah}</ol></div>
+<div class="pd-fakta"><div class="pd-fk"><h4>${ikon("jam", 18)}${esc(tt("fk.durasi"))}</h4>${durasiHtml(g)}</div><div class="pd-fk"><h4>${ikon("kartu", 18)}${esc(tt("fk.biaya"))}</h4>${biayaHtml(g)}${g.id === "plts-rumah" ? `<p class="jm-bantu">${esc(tx("pd.banding_harga"))}</p>` : ""}</div></div>
+<div class="pd-blok"><h4>${ikon("daftar2", 18)}${esc(tt("blok.langkah", { n: g.langkah.length }))}</h4><ol class="pd-langkah">${langkah}</ol>${g.id === "plts-rumah" ? `<p><b>${esc(tx("pd.periode", { periode: periodePlts(new Date(), bahasa()) }))}</b></p>` : ""}</div>
 <div class="pd-blok"><h4>${ikon("pdf", 18)}${esc(tt("blok.dokumen"))}</h4><ul class="pd-dok">${dok}</ul></div>
 ${kotakChip("regulasi", g.taut.regulasi, "blok.regulasi")}${kotakChip("org", g.taut.org, "blok.org")}${kotakChip("istilah", g.taut.istilah, "blok.istilah")}
 ${g.id === "desa-komunal" ? pelajaranDesa() : ""}

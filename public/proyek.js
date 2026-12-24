@@ -18,7 +18,7 @@ import { muatRekon, cakupanHtml } from "/inti/cakupan.js";
 import { pasangKeputusan } from "/proyek_keputusan.js";
 import { pasangTender } from "/proyek_tender.js";
 import { peristiwaPopupHtml } from "/peristiwa_komitmen.js";
-import { barisRinci } from "/inti/agregat_proyek.js";
+import { aktif, barisRinci, terbarukan } from "/inti/agregat_proyek.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const $ = (id) => document.getElementById(id);
@@ -92,7 +92,7 @@ const SEMUA = DATA.baris.map((p) => {
     psn: /\(PSN nomor \d+\)/i.test(p.nama || ""), peng: pengembang(p),
     cod: cods.length ? Math.min(...cods) : null, ada: Number.isFinite(L.lat) && Number.isFinite(L.lng),
   };
-  r.telat = Math.max(0, p.telat || 0);   // definisi satu: scripts/pipa/proyek_terpadu.mjs keterlambatan()
+  r.telat = p.lewat || 0;   // definisi satu: lewatCod() di inti/agregat_proyek.js
   r.cari = [r.nama, pemilik, r.prov, kab, ...(p.nama_lain || [])].join(" ").toLowerCase();
   return r;
 });
@@ -152,9 +152,10 @@ const progNamaPendek = (id) => (ada("pj.pn." + id) ? t("pj.pn." + id) : progNama
 let REKON = null;
 muatRekon().then((r) => { REKON = r; if (r) { const el = document.getElementById("pjCakupan"); if (el) el.innerHTML = cakupanHtml(r, { id: "selisih" }); gambarHero(); if (location.hash === "#selisih") document.getElementById("selisih")?.scrollIntoView(); } });
 function gambarHero() {
-  const n = SEMUA.length, mw = jumlahMW(SEMUA), st = hitung(SEMUA, (r) => r.st);
+  // E-37: jumlah utama tanpa ditunda dan dibatalkan; MW juga tanpa penyimpanan dan nuklir
+  const utama = SEMUA.filter((r) => aktif({ status: r.st })), mwRows = utama.filter((r) => terbarukan(r)), n = utama.length, mw = jumlahMW(mwRows), st = hitung(SEMUA, (r) => r.st);
   const [kv, ks] = mw >= 10000 ? [num(mw / 1000, 1), "GW"] : [num(mw, 0), "MW"];
-  khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(SEMUA.length) }) }, { ikon: "status", nilai: num(st.konstruksi || 0), label: labSt("konstruksi") }, { ikon: "centang", nilai: num(st.beroperasi || 0), label: labSt("beroperasi") }, { ikon: "kalender", nilai: num(SEMUA.filter((r) => r.telat).length), label: t("pj.k.telat") }]);
+  khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(mwRows.length) }) }, { ikon: "status", nilai: num(st.konstruksi || 0), label: labSt("konstruksi") }, { ikon: "centang", nilai: num(st.beroperasi || 0), label: labSt("beroperasi") }, { ikon: "kalender", nilai: num(SEMUA.filter((r) => r.telat).length), label: t("pj.k.telat") }]);
   segarHero(); kepalaSeksi();
 }
 function segarHero() {

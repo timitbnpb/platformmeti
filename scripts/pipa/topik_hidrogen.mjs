@@ -3,6 +3,7 @@
 // Pakai: node scripts/pipa/topik_hidrogen.mjs [--selftest]
 // Aturan: tiap klaim bersumber (kunci peta sumber); analisis sendiri berlabel "Analisis METI (Hipotesis)"; bab tanpa data dikosongkan; kasus yang menyebut pihak wajib hak jawab.
 import fs from 'node:fs';
+import { bersih } from './topik_bersih.mjs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { validasi } from './topik_surya.mjs';
@@ -57,13 +58,15 @@ export const SUMBER = {
   ...SUM_REPO,
   dpr: S('DPR RI Pusat Analisis, Info Singkat: Membangun ekosistem hidrogen hijau di Indonesia (Okt 2025; RHAN 2025, LCOH USD 4,3 sampai 8,3 per kg, permintaan 4 Mtpa pada 2024)', 'DPR RI', 'https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XVII-19-I-P3DI-Oktober-2025-245.pdf', '2025-10-01', 'resmi'),
   mc: S('Green hydrogen plant pertama di Indonesia resmi beroperasi (Muara Karang, 9 Okt 2023; 51 ton per tahun; PLTS ditambah REC dari PLTP Kamojang)', 'Kementerian ESDM', 'https://esdm.go.id/en/media-center/news-archives/green-hydrogen-plant-pertama-di-indonesia-resmi-beroperasi', '2023-10-11', 'resmi'),
-  mcantara: S('Pertama di Indonesia, PLN produksi green hydrogen 100 persen dari EBT kapasitas 51 ton per tahun', 'Antara Babel', 'https://babel.antaranews.com/berita/373428/pertama-di-indonesia-pln-produksi-green-hydrogen-100-persen-dari-ebt-kapasitas-51-ton-per-tahun', '2023-10-10', 'media'),
+  mcesdm: S('Green Hydrogen Plant Pertama di Indonesia Resmi Beroperasi', 'Kementerian ESDM', 'https://www.esdm.go.id/id/media-center/arsip-berita/green-hydrogen-plant-pertama-di-indonesia-resmi-beroperasi', '2023-10-11', 'resmi'),
   ghp21: S('PLN resmikan 21 unit green hydrogen plant (sekitar 191 sampai 199 ton per tahun menurut judul dan ringkasan berbeda)', 'Listrik Indonesia', 'https://listrikindonesia.com/detail/11939/pln-resmikan-21-unit-green-hydrogen-plant-memiliki-kapasitas-191-ton', '2023-11-22', 'media'),
   ghp199: S('Utilisasi pembangkit thermal, PLN produksi 199 ton hidrogen hijau (23 Nov 2023)', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20231123/44/1717163/utilisasi-pembangkit-thermal-pln-produksi-199-ton-hidrogen-hijau', '2023-11-23', 'media'),
   hrs: S('Indonesia\'s first: PLN launches green hydrogen refueling station (Senayan; 203 ton per tahun dari 22 GHP, 128 ton untuk transportasi)', 'Indonesia Business Post', 'https://indonesiabusinesspost.com/2178/business-and-investment/indonesias-first-pln-launches-green-hydrogen-refueling-station', TGL, 'media'),
   hrsrri: S('RI launches first hydrogen refueling station, eyes green future', 'RRI', 'https://rri.co.id/en/national/1478128/ri-launches-first-hydrogen-refueling-station-eyes-green-future', TGL, 'media'),
   ulu: S('Proyek pilot plant green hydrogen di Ulubelu dimulai (groundbreaking 9 Sep 2025; 100 kg per hari; sekitar USD 3 juta; target operasi 2026)', 'Listrik Indonesia', 'https://listrikindonesia.com/detail/17800/proyek-pilot-plant-green-hydrogen-di-ulubelu-dimulai', '2025-09-09', 'media'),
   ghes: S('GHES 2026 buka peluang investasi hidrogen nasional (Strategi Hidrogen Nasional diluncurkan Desember 2023)', 'Listrik Indonesia', 'https://listrikindonesia.com/detail/19181/ghes-2026-buka-peluang-investasi-hidrogen-nasional', '2026-01-01', 'media'),
+  esdm175: S('Konsumsi hidrogen di RI capai 1,75 juta ton per tahun, pupuk pengguna tertinggi (Wakil Menteri ESDM, GHES, 10 Februari 2026)', 'IDXChannel', 'https://www.idxchannel.com/economics/konsumsi-hidrogen-di-ri-capai-175-juta-ton-per-tahun-industri-pupuk-pengguna-tertinggi', '2026-02-11', 'media'),
+  rhanp: S('Paparan Kementerian ESDM (Ditjen EBTKE): peta jalan hidrogen dan amonia nasional (permintaan 11,7 juta ton pada 2060; tahap 2025-2034, 2035-2045, 2045-2060)', 'Kementerian ESDM, dimuat IESR', 'https://iesr.or.id/wp-content/uploads/2025/09/Mendorong-Ekosistem-Hidrogen-Hijau-Melalui-Realisasi-Peta-Jalan-Nasional-RHAN-KESDM-EBTKE-Muhammad-Alhaqurahman-Isa.pdf', '2025-09-01', 'resmi'),
   ibp: S('Government outlines hydrogen adoption plan through 2060 (target 9,9 Mtpa pada 2060 menurut data ESDM; angka lain 11,7 juta ton dalam draf peta jalan)', 'Indonesia Business Post', 'https://indonesiabusinesspost.com/1952/Politics/government-outlines-hydrogen-adoption-plan-through-2060', TGL, 'media'),
   neom: S('Construction completed on USD 8.5bn Neom hydrogen project (komisioning, operasi komersial 2027)', 'MEED', 'https://guest.meed.com/acwa-completes-construction-of-85bn-hydrogen-project/', '2026-08-01', 'media'),
   neom80: S('Saudi Arabia\'s NEOM green hydrogen project hits 80 percent completion (Jun 2025)', 'Solar Quarter', 'https://solarquarter.com/2025/06/03/saudi-arabias-neom-green-hydrogen-project-hits-80-completion-paving-the-way-for-worlds-largest-carbon-free-fuel-facility-by-2026/', '2025-06-03', 'media'),
@@ -79,12 +82,13 @@ export const SUMBER = {
   repay: S('Albanese government tells Fortescue to repay hydrogen grant for dumped Gladstone project', 'BD Times', 'https://www.bdtimes.com.au/business/energy/hand-it-back-albanese-government-tells-fortescue-to-repay-hydrogen-grant-for-dumped-gladstone-project-c-19468162', TGL, 'media'),
 };
 
-export function susun() { return tambahJalanModel(susunDasarJM(), ID); }
+export function susun() { return bersih(susunMentah()); }
+function susunMentah() { return tambahJalanModel(susunDasarJM(), ID); }
 function susunDasarJM() {
   const bab = {};
   const rf = (n, d = 2) => Math.round(n * 10 ** d) / 10 ** d;
   const LHV = 33.3; // kWh per kg, nilai fisika
-  const gwh203 = rf(203000 * LHV / 1e6, 1), pang = rf(203 / 4e6 * 100, 4);
+  const gwh203 = rf(203000 * LHV / 1e6, 1), pang = rf(203 / 1.75e6 * 100, 3);
   const neomGwhDay = rf(600000 * LHV / 1e6, 1), neomTwh = rf(neomGwhDay * 365 / 1000, 1);
   const ulu = rf(100 * 365 / 1000, 1);
   const elektr = rf(50 * 0.05, 2);
@@ -92,7 +96,7 @@ function susunDasarJM() {
 
   const kunci = [
     { label: T('Produksi hidrogen hijau PLN (22 GHP)', 'PLN green hydrogen production (22 GHP)'), nilai: 203, d: 0, satuan: T('ton per tahun', 'tonnes a year'), sumber: 'hrs', est: false },
-    { label: T('Permintaan hidrogen Indonesia (2024)', 'Indonesia hydrogen demand (2024)'), nilai: 4, d: 0, satuan: T('juta ton per tahun', 'million tonnes a year'), sumber: 'dpr', est: false },
+    { label: T('Konsumsi hidrogen Indonesia (ESDM)', 'Indonesia hydrogen consumption (MEMR)'), nilai: 1.75, d: 2, satuan: T('juta ton per tahun', 'million tonnes a year'), sumber: 'esdm175', est: false },
     { label: T('Biaya hidrogen dari PLTS (batas bawah)', 'Hydrogen cost from solar (lower bound)'), nilai: 4.3, d: 1, satuan: T('USD per kg', 'USD per kg'), sumber: 'dpr', est: false },
     { label: T('Pilot Pertamina Ulubelu', 'Pertamina Ulubelu pilot'), nilai: 100, d: 0, satuan: T('kg per hari', 'kg a day'), sumber: 'ulu', est: false },
     { label: T('NEOM, Arab Saudi (kemampuan produksi)', 'NEOM, Saudi Arabia (production capability)'), nilai: 600, d: 0, satuan: T('ton per hari', 'tonnes a day'), sumber: 'neomceo', est: false },
@@ -101,9 +105,9 @@ function susunDasarJM() {
   bab['2'] = { tipe: 'faq', sumber: sm('ed', 'dpr', 'hrs', 'ulu', 'mc'), butir: FQ([
     ['Apa itu hidrogen hijau?', 'What is green hydrogen?', 'Hidrogen yang dibuat dengan elektrolisis air memakai listrik terbarukan. Hidrogen abu-abu dibuat dari gas alam dan melepas CO2; hidrogen biru menambah penangkapan karbon.', 'Hydrogen made by electrolysing water with renewable power. Grey hydrogen comes from natural gas and releases CO2; blue hydrogen adds carbon capture.'],
     ['Sudah ada hidrogen hijau di Indonesia?', 'Is there green hydrogen in Indonesia yet?', 'Ya, kecil. PLN mengoperasikan 22 pabrik hidrogen hijau (GHP) dengan total sekitar 203 ton per tahun; yang pertama di Muara Karang (51 ton per tahun, 9 Oktober 2023).', 'Yes, small. PLN runs 22 green hydrogen plants (GHP) with about 203 tonnes a year in total; the first at Muara Karang (51 tonnes a year, 9 October 2023).'],
-    ['Berapa permintaan hidrogen Indonesia?', 'How much hydrogen does Indonesia use?', `Sekitar 4 juta ton per tahun pada 2024 menurut DPR; produksi hijau PLN sekitar ${pang} persen dari itu (hitung sendiri).`, `About 4 million tonnes a year in 2024 per the DPR; PLN green output is about ${pang} percent of that (own calculation).`],
+    ['Berapa permintaan hidrogen Indonesia?', 'How much hydrogen does Indonesia use?', `Sekitar 1,75 juta ton per tahun menurut Kementerian ESDM (Februari 2026), 88 persen untuk urea; produksi hijau PLN sekitar ${pang} persen dari itu (hitung sendiri). Angka lain: IEA memperkirakan sekitar 1,4 juta ton (2024), sedangkan ringkasan DPR menulis 4 juta ton, yang menurut IEA adalah total Asia Tenggara.`, `About 1.75 million tonnes a year per the Energy Ministry (February 2026), 88 percent for urea; PLN green output is about ${pang} percent of that (own calculation). Other figures: the IEA puts it at about 1.4 million tonnes (2024), while a DPR brief says 4 million tonnes, which per the IEA is the Southeast Asian total.`],
     ['Berapa biaya hidrogen hijau?', 'How much does green hydrogen cost?', 'DPR mencatat biaya dari PLTS sekitar USD 4,3 sampai 8,3 per kg, diperkirakan turun ke sekitar USD 2 per kg sebelum 2040.', 'The DPR records a cost from solar of about USD 4.3 to 8.3 per kg, expected to fall to about USD 2 per kg before 2040.'],
-    ['Apa rencana pemerintah?', 'What is the government plan?', 'Strategi Hidrogen Nasional diluncurkan Desember 2023, dan Roadmap Hidrogen dan Amonia Nasional (RHAN) 2025 membagi tiga tahap: inisiasi 2025-2030, integrasi 2031-2044, akselerasi 2045-2060.', 'The National Hydrogen Strategy was launched in December 2023, and the 2025 National Hydrogen and Ammonia Roadmap (RHAN) has three stages: initiation 2025-2030, integration 2031-2044, acceleration 2045-2060.'],
+    ['Apa rencana pemerintah?', 'What is the government plan?', 'Strategi Hidrogen Nasional diluncurkan Desember 2023, dan Roadmap Hidrogen dan Amonia Nasional (RHAN) 2025 membagi tiga tahap: inisiasi 2025-2034, integrasi 2035-2045, akselerasi 2045-2060.', 'The National Hydrogen Strategy was launched in December 2023, and the 2025 National Hydrogen and Ammonia Roadmap (RHAN) has three stages: initiation 2025-2034, integration 2035-2045, acceleration 2045-2060.'],
     ['Apa itu pilot Ulubelu?', 'What is the Ulubelu pilot?', 'Pilot Pertamina Geothermal di PLTP Ulubelu, Lampung: groundbreaking 9 September 2025, 100 kg per hari, sekitar USD 3 juta, target operasi 2026.', 'A Pertamina Geothermal pilot at the Ulubelu geothermal plant, Lampung: groundbreaking 9 September 2025, 100 kg a day, about USD 3 million, operation targeted for 2026.'],
     ['Apakah ada stasiun pengisian hidrogen?', 'Is there a hydrogen refuelling station?', 'Ya, stasiun pertama PLN di Senayan, Jakarta, dipasok dari GHP PLN.', 'Yes, PLN\'s first station in Senayan, Jakarta, supplied from PLN GHPs.'],
     ['Kenapa proyek hidrogen dibatalkan di luar negeri?', 'Why are hydrogen projects cancelled abroad?', 'Contoh Australia: Fortescue membatalkan dua proyek pada Juli 2025, BP keluar dari hub 26 GW, dan proyek Townsville dihentikan karena tidak menemukan pembeli. Lihat bab 40.', 'Australian examples: Fortescue cancelled two projects in July 2025, BP exited a 26 GW hub, and the Townsville project was scrapped for lack of buyers. See chapter 40.'],
@@ -119,7 +123,7 @@ function susunDasarJM() {
     ['CCS', 'Penangkapan dan penyimpanan karbon.', 'Carbon capture and storage.'],
   ]) };
   bab['4'] = { tipe: 'teks', sumber: sm('dpr', 'mc', 'hrs'), paragraf: P(
-    ['Hidrogen penting untuk sektor yang sulit dilistrikkan langsung: kilang, pupuk, baja, dan transportasi berat. Permintaan Indonesia sekitar 4 juta ton per tahun menurut DPR, hampir seluruhnya hidrogen yang belum hijau.', 'Hydrogen matters for sectors hard to electrify directly: refineries, fertiliser, steel and heavy transport. Indonesian demand is about 4 million tonnes a year per the DPR, almost all of it not yet green.'],
+    ['Hidrogen penting untuk sektor yang sulit dilistrikkan langsung: kilang, pupuk, baja, dan transportasi berat. Konsumsi Indonesia sekitar 1,75 juta ton per tahun menurut ESDM, hampir seluruhnya hidrogen yang belum hijau.', 'Hydrogen matters for sectors hard to electrify directly: refineries, fertiliser, steel and heavy transport. Indonesian consumption is about 1.75 million tonnes a year per the Energy Ministry, almost all of it not yet green.'],
     ['Pasokan hijau Indonesia baru dimulai: PLN memulai dengan 51 ton per tahun di Muara Karang dan kini memiliki jaringan 22 GHP dengan sekitar 203 ton per tahun serta stasiun pengisian Senayan.', 'Indonesian green supply has just begun: PLN began with 51 tonnes a year at Muara Karang and now has a network of 22 GHP with about 203 tonnes a year and the Senayan refuelling station.'],
     ['Kunci ekonomi hidrogen hijau adalah harga listrik terbarukan dan pembeli jangka panjang; keduanya terbukti menentukan proyek di luar negeri.', 'The keys to green hydrogen economics are renewable power price and long-term buyers; both proved decisive in projects abroad.'],
   ) };
@@ -148,12 +152,12 @@ function susunDasarJM() {
     { lok: 'Ulubelu, Lampung', pel: 'Pertamina Geothermal', f: T('Pilot 100 kg per hari, groundbreaking 9 September 2025', 'Pilot of 100 kg a day, groundbreaking 9 September 2025') },
   ] };
   bab['11'] = { tipe: 'teks', sumber: sm('dpr', 'hrs'), paragraf: P(
-    [`Pasar hidrogen Indonesia besar tetapi belum hijau: permintaan sekitar 4 juta ton per tahun (35 persen dari Asia Tenggara) menurut DPR, dibanding produksi hijau PLN sekitar 203 ton per tahun (${pang} persen, EST).`, `The Indonesian hydrogen market is large but not green: demand of about 4 million tonnes a year (35 percent of Southeast Asia) per the DPR, versus PLN green production of about 203 tonnes a year (${pang} percent, EST).`],
+    [`Pasar hidrogen Indonesia besar tetapi belum hijau: konsumsi sekitar 1,75 juta ton per tahun menurut ESDM, dibanding produksi hijau PLN sekitar 203 ton per tahun (${pang} persen, EST).`, `The Indonesian hydrogen market is large but not green: consumption of about 1.75 million tonnes a year per the Energy Ministry, versus PLN green production of about 203 tonnes a year (${pang} percent, EST).`],
     ['Dari 203 ton, 128 ton dialokasikan untuk transportasi menurut Indonesia Business Post; sisanya untuk pendingin generator dan kebutuhan internal PLN. DPR mencatat belum ada kewajiban pemanfaatan hidrogen hijau di sektor tertentu sehingga pasar domestik belum berkembang.', 'Of the 203 tonnes, 128 are allocated to transport per Indonesia Business Post; the rest is for generator cooling and PLN internal needs. The DPR notes there is no mandatory use of green hydrogen in any sector so the domestic market has not developed.'],
   ) };
   bab['12'] = { tipe: 'tabel', per: 8, sumber: sm('dpr', 'ghes', 'regul'), catatan: T('Belum ditemukan undang-undang atau peraturan presiden khusus hidrogen; yang ada adalah dokumen strategi dan peta jalan.', 'No hydrogen-specific law or presidential regulation was found; what exists are strategy and roadmap documents.'), kolom: [{ k: 'dok', l: T('Dokumen', 'Document') }, { k: 'isi', l: T('Isi', 'Content') }, { k: 'st', l: T('Status', 'Status') }], baris: [
     { dok: T('Strategi Hidrogen Nasional', 'National Hydrogen Strategy'), isi: T('Diluncurkan Desember 2023 sebagai panduan percepatan', 'Launched December 2023 as an acceleration guide'), st: T('berlaku sebagai strategi', 'in force as strategy') },
-    { dok: 'RHAN 2025', isi: T('Tiga tahap: 2025-2030, 2031-2044, 2045-2060; empat sektor (industri, transportasi, pembangkit, gas)', 'Three stages: 2025-2030, 2031-2044, 2045-2060; four sectors (industry, transport, power, gas)'), st: T('peta jalan', 'roadmap') },
+    { dok: 'RHAN 2025', isi: T('Tiga tahap: 2025-2034, 2035-2045, 2045-2060; empat sektor (industri, transportasi, pembangkit, gas)', 'Three stages: 2025-2034, 2035-2045, 2045-2060; four sectors (industry, transport, power, gas)'), st: T('peta jalan', 'roadmap') },
     { dok: T('Standar sertifikasi hidrogen', 'Hydrogen certification standard'), isi: T('Belum ada menurut DPR Oktober 2025', 'Not yet in place per DPR October 2025'), st: T('belum ada', 'not yet') },
     { dok: T('Insentif fiskal hidrogen', 'Hydrogen fiscal incentive'), isi: T('Belum ada menurut DPR Oktober 2025', 'Not yet in place per DPR October 2025'), st: T('belum ada', 'not yet') },
   ] };
@@ -197,7 +201,7 @@ function susunDasarJM() {
     ['Kegagalan Australia punya pola sama dari sisi sebaliknya: pembeli tidak ada (Townsville dihentikan karena tidak menemukan pembeli) dan strategi perusahaan berubah (BP).', 'The Australian failures share the same pattern from the other side: no buyers (Townsville was scrapped for lack of buyers) and changing corporate strategy (BP).'],
   ) };
   bab['22'] = { tipe: 'teks', sumber: sm('dpr', 'hrs', 'kuqa', 'neomceo'), paragraf: P(
-    [`Produksi hijau Indonesia (203 ton per tahun) sekitar 1 persen dari rencana Kuqa (20.000 ton) dan jauh di bawah sehari NEOM (600 ton), namun Indonesia adalah pasar hidrogen terbesar di Asia Tenggara (35 persen dari permintaan kawasan menurut DPR).`, `Indonesian green production (203 tonnes a year) is about 1 percent of the Kuqa plan (20,000 tonnes) and far below one NEOM day (600 tonnes), yet Indonesia is the largest hydrogen market in Southeast Asia (35 percent of regional demand per the DPR).`],
+    [`Produksi hijau Indonesia (203 ton per tahun) sekitar 1 persen dari rencana Kuqa (20.000 ton) dan jauh di bawah sehari NEOM (600 ton), namun Indonesia adalah pasar hidrogen terbesar di Asia Tenggara (lebih dari sepertiga permintaan kawasan menurut IEA).`, `Indonesian green production (203 tonnes a year) is about 1 percent of the Kuqa plan (20,000 tonnes) and far below one NEOM day (600 tonnes), yet Indonesia is the largest hydrogen market in Southeast Asia (over a third of regional demand per the IEA).`],
     [HIP + 'keunggulan Indonesia ada pada permintaan besar yang sudah ada (pupuk, kilang) dan sumber panas bumi yang stabil, bukan pada skala elektroliser saat ini.', HIPE + 'Indonesia\'s edge is its existing large demand (fertiliser, refineries) and stable geothermal power, not its current electrolyser scale.'],
   ) };
   bab['23'] = { tipe: 'teks', sumber: sm('ghes', 'ibp'), paragraf: P(
@@ -230,12 +234,12 @@ function susunDasarJM() {
     ['Seberapa hijau: pendukung (ESDM, PLN) menyebut produksi PLN 100 persen hijau; kritik menekankan perlunya standar dan menilai klaim berbasis REC rawan. Kedua sisi menyepakati bahwa sertifikasi belum ada.', 'How green: supporters (ESDM, PLN) call PLN production 100 percent green; critics stress the need for standards and see REC-based claims as fragile. Both sides agree certification does not yet exist.'],
     ['Hype dan koreksi: Fortescue menyatakan target nol bersih tetap berjalan meski proyeknya dibatalkan, sementara pemerintah Australia dilaporkan meminta hibah proyek Gladstone dikembalikan. NEOM tetap berlanjut meski jadwalnya bergeser dari 2026 ke 2027.', 'Hype and correction: Fortescue says its real zero target stays on track despite cancelling projects, while the Australian government was reported to ask for the Gladstone grant to be repaid. NEOM continues although its schedule slipped from 2026 to 2027.'],
   ) };
-  bab['30'] = { tipe: 'tabel', per: 8, sumber: sm('dpr', 'ibp', 'ghes'), catatan: T('Dua angka permintaan 2060 berbeda antar sumber (9,9 dan 11,7 juta ton); keduanya dimuat tanpa memilih.', 'Two 2060 demand numbers differ between sources (9.9 and 11.7 million tonnes); both are carried without choosing.'), kolom: [{ k: 'd', l: T('Target', 'Target') }, { k: 'v', l: T('Nilai', 'Value'), num: true, d: 1 }, { k: 'sat', l: T('Satuan', 'Unit') }], baris: [
+  bab['30'] = { tipe: 'tabel', per: 8, sumber: sm('dpr', 'rhanp', 'ibp', 'ghes'), catatan: T('Angka utama permintaan 2060 adalah 11,7 juta ton dari paparan Kementerian ESDM; 9,9 juta ton adalah angka lain menurut pemberitaan.', 'The main 2060 demand figure is 11.7 million tonnes from an Energy Ministry presentation; 9.9 million tonnes is another figure reported by the press.'), kolom: [{ k: 'd', l: T('Target', 'Target') }, { k: 'v', l: T('Nilai', 'Value'), num: true, d: 1 }, { k: 'sat', l: T('Satuan', 'Unit') }], baris: [
     { d: T('Produksi hidrogen hijau 2030 (proyeksi IEA, dikutip DPR)', 'Green hydrogen production 2030 (IEA projection cited by DPR)'), v: 0.48, sat: T('juta ton', 'million tonnes') },
     { d: T('Co-firing hidrogen 60 persen di PLTG, 2045', 'Hydrogen co-firing 60 percent in gas turbines, 2045'), v: 60, sat: T('persen', 'percent') },
     { d: T('Pembangkit hidrogen murni 2060', 'Pure hydrogen power 2060'), v: 25.3, sat: 'GW' },
-    { d: T('Permintaan 2060 menurut Indonesia Business Post (data ESDM)', '2060 demand per Indonesia Business Post (ESDM data)'), v: 9.9, sat: T('juta ton per tahun', 'million tonnes a year') },
-    { d: T('Permintaan 2060 menurut draf peta jalan (Listrik Indonesia)', '2060 demand per roadmap draft (Listrik Indonesia)'), v: 11.7, sat: T('juta ton per tahun', 'million tonnes a year') },
+    { d: T('Permintaan 2060 menurut paparan Kementerian ESDM', '2060 demand per an Energy Ministry presentation'), v: 11.7, sat: T('juta ton per tahun', 'million tonnes a year') },
+    { d: T('Permintaan 2060, angka lain menurut Indonesia Business Post', '2060 demand, another figure per Indonesia Business Post'), v: 9.9, sat: T('juta ton per tahun', 'million tonnes a year') },
   ] };
   bab['31'] = { tipe: 'teks', sumber: sm('ed', 'dpr', 'tville'), paragraf: P(
     [HIP + 'Pengembang: mulai dari pembeli yang sudah ada (pupuk, kilang, pendingin pembangkit) dan kontrak jangka panjang sebelum membangun elektroliser; proyek Townsville gagal karena tidak ada pembeli. Investor: tunggu standar sertifikasi dan kewajiban pemanfaatan. Pemda: lahan dan air dekat PLTP dan PLTS lebih menarik daripada ekspor jauh. Akademisi: elektrolisis AEM, penyimpanan, dan LCOH lokal.', HIPE + 'Developers: start with existing buyers (fertiliser, refineries, plant cooling) and long-term contracts before building electrolysers; the Townsville project failed for lack of buyers. Investors: wait for a certification standard and a use mandate. Local government: land and water near geothermal and solar plants are more attractive than distant export. Academics: AEM electrolysis, storage and local LCOH.'],
@@ -254,8 +258,8 @@ function susunDasarJM() {
       tindakan: P(['Memasang elektroliser kecil di pembangkit PLN yang ada, memakai PLTS di lokasi ditambah REC dari PLTP Kamojang.', 'Installing small electrolysers at existing PLN plants, using on-site solar plus RECs from the Kamojang geothermal plant.'], ['Menambah 21 GHP dalam sebulan setelah yang pertama, lalu stasiun pengisian Senayan.', 'Adding 21 GHP within a month of the first, then the Senayan refuelling station.']),
       sebab: P(['Pemakai internal sendiri (pendingin generator) sehingga ada permintaan awal tanpa pembeli luar.', 'Own internal users (generator cooling) give initial demand without external buyers.'], ['Memakai lahan, listrik, dan air pembangkit yang sudah ada.', 'Uses the land, power and water of existing plants.']),
       angka: [{ label: T('GHP pertama', 'First GHP'), nilai: 51, d: 0, satuan: T('ton per tahun', 'tonnes a year'), sumber: 'mc', est: false }, { label: T('Jaringan 22 GHP', '22-GHP network'), nilai: 203, d: 0, satuan: T('ton per tahun', 'tonnes a year'), sumber: 'hrs', est: false }],
-      pelajaran: P(['Memulai dari pemakai sendiri menghindari masalah pembeli, tetapi skala 203 ton per tahun jauh dari permintaan 4 juta ton.', 'Starting from own users avoids the buyer problem, but 203 tonnes a year is far from a 4 million tonne demand.']),
-      faktor: { lahan: true, pengelola_om: true, jaringan: true }, sumber: ['mc', 'mcantara', 'ghp21', 'hrs'], hak_jawab: true }),
+      pelajaran: P(['Memulai dari pemakai sendiri menghindari masalah pembeli, tetapi skala 203 ton per tahun jauh dari konsumsi 1,75 juta ton.', 'Starting from own users avoids the buyer problem, but 203 tonnes a year is far from a 1.75 million tonne consumption.']),
+      faktor: { lahan: true, pengelola_om: true, jaringan: true }, sumber: ['mc', 'mcesdm', 'ghp21', 'hrs'], hak_jawab: true }),
     cs({ id: 'senayan', nama: 'Stasiun pengisian hidrogen Senayan', jenis: 'berhasil', lokasi: T('Senayan, Jakarta', 'Senayan, Jakarta'),
       profil: [{ label: T('Pasokan', 'Supply'), nilai: T('Dari GHP PLN', 'From PLN GHPs') }, { label: T('Alokasi transportasi', 'Transport allocation'), nilai: 128, satuan: T('ton per tahun dari 203', 'tonnes a year of 203') }],
       tindakan: P(['Membuka stasiun pengisian hidrogen pertama Indonesia yang dipasok dari jaringan GHP PLN.', 'Opening Indonesia\'s first hydrogen refuelling station supplied from the PLN GHP network.']),
@@ -290,13 +294,13 @@ function susunDasarJM() {
   ] };
   bab['40'] = { tipe: 'kasus', sumber: sm('dpr', 'bp', 'fort', 'tville'), catatan: HAK, butir: [
     cs({ id: 'pasarhijau', nama: 'Pasar hidrogen hijau domestik belum terbentuk', jenis: 'mundur', lokasi: T('Nasional', 'National'),
-      profil: [{ label: T('Permintaan 2024', '2024 demand'), nilai: 4, satuan: T('juta ton per tahun', 'million tonnes a year') }, { label: T('Produksi hijau PLN', 'PLN green production'), nilai: 203, satuan: T('ton per tahun', 'tonnes a year') }],
+      profil: [{ label: T('Konsumsi per tahun (ESDM)', 'Annual consumption (MEMR)'), nilai: 1.75, satuan: T('juta ton per tahun', 'million tonnes a year') }, { label: T('Produksi hijau PLN', 'PLN green production'), nilai: 203, satuan: T('ton per tahun', 'tonnes a year') }],
       kronologi: [{ tanggal: '2023-12-01', teks: T('Strategi Hidrogen Nasional diluncurkan (bulan saja).', 'National Hydrogen Strategy launched (month only).') }, { tanggal: '2025-10-01', teks: T('DPR mencatat belum ada insentif fiskal, standar sertifikasi, atau kewajiban pemanfaatan (bulan saja).', 'The DPR notes no fiscal incentive, certification standard or use mandate (month only).') }],
       sebab: P(['Biaya produksi tinggi (USD 4,3 sampai 8,3 per kg).', 'High production cost (USD 4.3 to 8.3 per kg).'], ['Tidak ada kewajiban pemanfaatan sehingga tidak ada pembeli jangka panjang.', 'No use mandate so no long-term buyers.'], ['Infrastruktur penyimpanan dan distribusi belum memadai.', 'Storage and distribution infrastructure is inadequate.']),
       terdampak: T('Pengembang dan investor yang menunggu kepastian; ini belum proyek gagal, melainkan pasar yang tertahan.', 'Developers and investors waiting for certainty; this is not yet a failed project but a stalled market.'),
       seharusnya: T('Menetapkan kewajiban pemanfaatan awal (pupuk, kilang), standar sertifikasi, dan insentif sebelum membangun proyek besar.', 'Set an initial use mandate (fertiliser, refineries), a certification standard and incentives before building large projects.'),
       tanda_bahaya: P(['Rencana besar tanpa pembeli kontrak.', 'Large plans without contracted buyers.']),
-      angka: [{ label: T('Pangsa produksi hijau PLN terhadap permintaan (hitung sendiri)', 'PLN green share of demand (own calculation)'), nilai: pang, d: 4, satuan: T('persen', 'percent'), sumber: 'dpr', est: true }],
+      angka: [{ label: T('Pangsa produksi hijau PLN terhadap permintaan (hitung sendiri)', 'PLN green share of demand (own calculation)'), nilai: pang, d: 3, satuan: T('persen', 'percent'), sumber: 'esdm175', est: true }],
       faktor: { ppa_tarif: true, kepastian_kebijakan: true, pendanaan: true }, sumber: ['dpr', 'hrs'], hak_jawab: true }),
     cs({ id: 'fortescue', nama: 'Fortescue membatalkan PEM50 Gladstone dan proyek AS', jenis: 'dibatalkan', negara: 'AU', lokasi: T('Gladstone, Queensland dan Arizona', 'Gladstone, Queensland and Arizona'),
       profil: [{ label: T('Ukuran PEM50', 'PEM50 size'), nilai: 50, satuan: 'MW' }, { label: T('Penghapusan buku', 'Write-down'), nilai: 150, satuan: T('juta USD', 'million USD') }],
@@ -355,11 +359,11 @@ function susunDasarJM() {
     lead: T('Pilot PLN dan Pertamina sudah jalan di skala ratusan ton, tetapi pasar domestik, standar, dan insentif belum terbentuk, dan dunia sedang memilah proyek yang layak.', 'PLN and Pertamina pilots run at hundreds of tonnes, but the domestic market, standards and incentives are not yet formed, and the world is sorting viable projects.'),
     kunci,
     penting: P(
-      ['PLN memiliki 22 pabrik hidrogen hijau (sekitar 203 ton per tahun), sekitar 0,005 persen dari permintaan 4 juta ton.', 'PLN has 22 green hydrogen plants (about 203 tonnes a year), about 0.005 percent of the 4 million tonne demand.'],
+      ['PLN memiliki 22 pabrik hidrogen hijau (sekitar 203 ton per tahun), sekitar 0,012 persen dari konsumsi 1,75 juta ton.', 'PLN has 22 green hydrogen plants (about 203 tonnes a year), about 0.012 percent of the 1.75 million tonne consumption.'],
       ['DPR mencatat belum ada insentif fiskal, standar sertifikasi, atau kewajiban pemanfaatan; biaya produksi USD 4,3 sampai 8,3 per kg.', 'The DPR notes no fiscal incentive, certification standard or use mandate; production cost is USD 4.3 to 8.3 per kg.'],
       ['Di luar negeri proyek dengan pembeli dekat (Kuqa, NEOM) maju; yang tanpa pembeli dibatalkan (Townsville, Fortescue).', 'Abroad, projects with nearby buyers (Kuqa, NEOM) advance; those without buyers are cancelled (Townsville, Fortescue).'],
     ),
-    posisi: T('Indonesia adalah pasar hidrogen terbesar di Asia Tenggara (35 persen permintaan kawasan) tetapi produksi hijaunya masih skala demonstrasi.', 'Indonesia is the largest hydrogen market in Southeast Asia (35 percent of regional demand) but its green production is still demonstration scale.'),
+    posisi: T('Indonesia adalah pasar hidrogen terbesar di Asia Tenggara (lebih dari sepertiga permintaan kawasan menurut IEA) tetapi produksi hijaunya masih skala demonstrasi.', 'Indonesia is the largest hydrogen market in Southeast Asia (over a third of regional demand per the IEA) but its green production is still demonstration scale.'),
     sumber: Object.fromEntries(Object.entries(SUMBER).filter(([id]) => JSON.stringify({ kunci, bab }).includes(`"${id}"`))),
     bab,
   };

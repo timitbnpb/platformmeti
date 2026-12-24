@@ -217,11 +217,11 @@
    "bukti": "resmi",
    "dibuka": 200
   },
-  "plts100-antara": {
-   "judul": "Danantara: pengembangan PLTS 100 GW butuh investasi Rp1.130 triliun",
-   "penerbit": "Antara",
-   "url": "https://www.antaranews.com/berita/5711995/danantara-pengembangan-plts-100-gw-butuh-investasi-rp1130-triliun",
-   "tanggal": "2026",
+  "plts100-cnbc": {
+   "judul": "Kantor Bahlil Ngebut Tuntaskan Aturan PLTS 100 GW sampai Nuklir",
+   "penerbit": "CNBC Indonesia",
+   "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir",
+   "tanggal": "2026-12-22",
    "bukti": "media",
    "dibuka": 200
   },
@@ -417,11 +417,11 @@
    "bukti": "media",
    "dibuka": 200
   },
-  "ptfi-antara": {
-   "judul": "Smelter Freeport ditargetkan mulai berproduksi September 2026",
-   "penerbit": "Antara Jatim",
-   "url": "https://jatim.antaranews.com/berita/1074657/smelter-freeport-ditargetkan-mulai-berproduksi-september-2026",
-   "tanggal": "2026",
+  "ptfi-cnn": {
+   "judul": "Freeport Pastikan Smelter Manyar Gresik Produksi Lagi Mulai September",
+   "penerbit": "CNN Indonesia",
+   "url": "https://www.cnnindonesia.com/ekonomi/20260807204055-85-1389951/freeport-pastikan-smelter-manyar-gresik-produksi-lagi-mulai-september",
+   "tanggal": "2026-08-07",
    "bukti": "media",
    "dibuka": 200
   },
@@ -1194,8 +1194,8 @@
    },
    "investasi": {
     "rp_triliun": 1140,
-    "ket": "perkiraan resmi untuk program 100 GW; Danantara menyebut Rp1.130 triliun",
-    "sumber": "plts100-antara"
+    "ket": "perkiraan pemerintah untuk program 100 GW",
+    "sumber": "plts100-cnbc"
    },
    "dana": [
     "swasta",
@@ -1219,7 +1219,7 @@
    "isu": [],
    "sumber": [
     "plts100",
-    "plts100-antara"
+    "plts100-cnbc"
    ]
   },
   "125": {
@@ -2007,7 +2007,7 @@
     {
      "tgl": "2026-09",
      "teks": "Target smelter Manyar kembali berproduksi",
-     "sumber": "ptfi-antara"
+     "sumber": "ptfi-cnn"
     }
    ],
    "isu": [
@@ -2019,7 +2019,7 @@
    ],
    "sumber": [
     "ptfi-kata",
-    "ptfi-antara"
+    "ptfi-cnn"
    ]
   },
   "P1a": {

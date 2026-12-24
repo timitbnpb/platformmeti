@@ -2,10 +2,25 @@
  "meta": {
   "diperbarui": "2026-11-07",
   "jumlah": 38,
-  "proyek_tanpa_provinsi": 105,
+  "proyek_tanpa_provinsi": 103,
   "definisi_tanpa_pengembang": "status proyek \"rencana\" dan tidak ada pemilik, atau pemilik hanya label generik \"IPP\" (RUPTL); proyek tanpa provinsi atau tanpa status tidak dihitung",
   "catatan": "Potensi RUEN bertahun data 2015 (34 provinsi); hidro RUEN Tabel 37 memang per kelompok wilayah (14 baris, total 75.091 MW cocok; hanya 7 baris tunggal provinsi): null per provinsi dengan kelompok_mw terisi; angka Papua/Papua Barat induk tampil pada provinsi induk (pra_pemekaran) dan tidak dibagi ke provinsi pemekaran. Terpasang dan rasio dari HEESI 2025. BPP: Kepmen ESDM terbaru yang ada di berkas = BPP 2020 (Kepmen 169.K/2021); BPP 2021 ke atas belum terambil. Mikrohidro terpasang tidak dipisah dari hidro. Laut: potensi praktis RUEN, tanpa terpasang.",
-  "celah": []
+  "celah": [],
+  "potensi_nasional_esdm": {
+   "total_gw": 3687,
+   "gw": {
+    "surya": 3294,
+    "bayu": 155,
+    "hidro": 95,
+    "laut": 63,
+    "bioenergi": 57,
+    "panas_bumi": 24
+   },
+   "tingkat_bukti": "media",
+   "penerbit": "CNBC Indonesia, mengutip Dirjen EBTKE",
+   "url": "https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04",
+   "tanggal": "2026-12-10"
+  }
  },
  "sumber": [
   {
@@ -790,7 +805,7 @@
    "proyek": {
     "rencana": 11,
     "rencana_tanpa_pengembang": 7,
-    "mw_rencana_tanpa_pengembang": 218.8,
+    "mw_rencana_tanpa_pengembang": 68.8,
     "sumber_id": "proyek-meti"
    }
   },
@@ -1385,7 +1400,7 @@
     "catatan": "F pulau kecil/Mentawai lebih tinggi; tidak dipetakan"
    },
    "proyek": {
-    "rencana": 2,
+    "rencana": 1,
     "rencana_tanpa_pengembang": 1,
     "mw_rencana_tanpa_pengembang": 107,
     "sumber_id": "proyek-meti"
@@ -1583,9 +1598,9 @@
     "catatan": "F pulau kecil/Mentawai lebih tinggi; tidak dipetakan"
    },
    "proyek": {
-    "rencana": 6,
+    "rencana": 5,
     "rencana_tanpa_pengembang": 2,
-    "mw_rencana_tanpa_pengembang": 825,
+    "mw_rencana_tanpa_pengembang": 434,
     "sumber_id": "proyek-meti"
    }
   },
@@ -2404,7 +2419,7 @@
    "proyek": {
     "rencana": 4,
     "rencana_tanpa_pengembang": 3,
-    "mw_rencana_tanpa_pengembang": 26,
+    "mw_rencana_tanpa_pengembang": 30,
     "sumber_id": "proyek-meti"
    }
   },
@@ -2795,8 +2810,8 @@
     "catatan": "F pulau kecil/Mentawai lebih tinggi; tidak dipetakan"
    },
    "proyek": {
-    "rencana": 26,
-    "rencana_tanpa_pengembang": 15,
+    "rencana": 24,
+    "rencana_tanpa_pengembang": 14,
     "mw_rencana_tanpa_pengembang": 414.5,
     "sumber_id": "proyek-meti"
    }
@@ -4002,7 +4017,7 @@
     "catatan": "F pulau kecil/Mentawai lebih tinggi; tidak dipetakan"
    },
    "proyek": {
-    "rencana": 2,
+    "rencana": 3,
     "rencana_tanpa_pengembang": 2,
     "mw_rencana_tanpa_pengembang": 15.5,
     "sumber_id": "proyek-meti"
@@ -5821,7 +5836,7 @@
     "catatan": "F pulau kecil/Mentawai lebih tinggi; tidak dipetakan"
    },
    "proyek": {
-    "rencana": 9,
+    "rencana": 10,
     "rencana_tanpa_pengembang": 4,
     "mw_rencana_tanpa_pengembang": 30.1,
     "sumber_id": "proyek-meti"

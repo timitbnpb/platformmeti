@@ -4,10 +4,10 @@
   "judul": "Keanggotaan METI: Pilih Jenis Keanggotaan",
   "url": "https://metiires.or.id/membership",
   "penerbit": "Masyarakat Energi Terbarukan Indonesia",
-  "diambil": "2026-11-08",
+  "diambil": "2026-12-25",
   "tarif_ditetapkan": "2026-07-01",
   "tempat": "Jakarta",
-  "catatan": "Iuran awal dan kapasitas perwakilan dari tabel pilihan di halaman membership. Iuran tahunan dari data terstruktur (harga per tahun) halaman yang sama. Deskripsi kategori selain Organisasi NGO dan teks manfaat disusun ulang ringkas dari halaman itu. Tarif bawaan; admin dapat mengubah besaran di pengaturan."
+  "catatan": "Iuran awal dan kapasitas perwakilan dari tabel pilihan di halaman membership. Iuran tahunan dari data terstruktur (harga per tahun) halaman yang sama, diperiksa 25 Des 2026; tabel yang tampil di halaman itu hanya memuat iuran awal. Jumlah perwakilan di tabel (Perusahaan 5, Utama 20) berbeda dari teks manfaat di halaman yang sama (hingga 4 dan hingga 8); belum ada jawaban sekretariat mana yang berlaku. Deskripsi kategori selain Organisasi NGO dan teks manfaat disusun ulang ringkas dari halaman itu. Tarif bawaan; admin dapat mengubah besaran di pengaturan."
  },
  "kategori": [
   {
@@ -19,7 +19,7 @@
    },
    "perwakilan": 1,
    "iuran_awal": 100000,
-   "iuran_tahunan": null,
+   "iuran_tahunan": 200000,
    "rekomendasi": false,
    "organisasi": false,
    "deskripsi": {

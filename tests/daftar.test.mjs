@@ -232,7 +232,7 @@ test("Midtrans: tanpa secret 503 (tombol tidak tampil); webhook verifikasi SHA51
 test("6 kategori resmi: tarif bawaan dari keanggotaan.json, kategori lama dipetakan, badan wajib untuk kategori organisasi", async () => {
   const d = JSON.parse(readFileSync("public/data/keanggotaan.json", "utf8"));
   assert.deepEqual(d.kategori.map((k) => [k.kode, k.iuran_awal, k.perwakilan]), [["pelajar", 100000, 1], ["individu", 450000, 1], ["ngo", 1600000, 2], ["usaha_kecil", 25000000, 5], ["usaha_besar", 50000000, 5], ["utama", 175000000, 20]]);
-  assert.deepEqual(d.kategori.map((k) => k.iuran_tahunan), [null, 350000, 600000, 2000000, 2500000, 5000000]);
+  assert.deepEqual(d.kategori.map((k) => k.iuran_tahunan), [200000, 350000, 600000, 2000000, 2500000, 5000000]);
   assert.equal(d.kategori.filter((k) => k.rekomendasi).map((k) => k.kode).join(), "ngo");
   assert.equal(d.sumber.tarif_ditetapkan, "2026-07-01"); assert.match(d.sumber.url, /^https:\/\/metiires\.or\.id\//); assert.equal(d.dokumen.length, 3);
   const badan = { badan_nama: "PT Contoh", pj_nama: "Siti", pj_kontak: "081200000009" };

@@ -2,6 +2,7 @@
 // Naskah topik Nuklir dan SMR -> public/data/topik/nuklir.json (TOPIK-SKEMA.md). Pakai: node scripts/pipa/topik_nuklir.mjs [--selftest]
 // Teks dari sumber publik yang dibaca 8 Nov 2026; tabel dari berkas repo (proyek, keuangan_hijau, asean_energi, regulasi).
 import { dalam } from './topik_nuklir_dalam.mjs';
+import { bersih } from './topik_bersih.mjs';
 import { T, hp, S, ED, baca, regS, nf, nfe, SPUBFIN, teks, faq, glos, rumus, langkah, tabel, grafik, linimasa, kol, L, kunci, kas, rakit, selftest as st, jalankan, tabelRegulasi, kolRegulasi, validasi as val } from './topik_enam_lib.mjs';
 import { tambahJalanModel } from './topik_jalan_lib.mjs';
 
@@ -18,6 +19,7 @@ export const SUMBER = {
   den26: S('Ambisi RI 2060 Bisa Punya 44 GW Pembangkit Nuklir (3 Mar 2026; pernyataan Sekjen Dewan Energi Nasional)', 'CNBC Indonesia', 'https://www.cnbcindonesia.com/news/20260303145941-4-715590/ambisi-ri-2060-bisa-punya-44-gw-pembangkit-nuklir', '2026-11-08', 2026, 'media'),
   ibp25: S('Indonesia targets first nuclear power plant by 2032 (24 Feb 2025; pernyataan Dirjen EBTKE 22 Feb 2025)', 'Indonesia Business Post', 'https://indonesiabusinesspost.com/3648/energy-and-resources/profiles', '2026-11-08', 2025, 'media'),
   detik_tapak: S('ESDM Tegaskan Belum Terbitkan Izin Tapak PLTN Thorcon di Bangka Belitung (12 Agu 2025)', 'detikFinance', 'https://finance.detik.com/energi/d-8056649/esdm-tegaskan-belum-terbitkan-izin-tapak-pltn-thorcon-di-bangka-belitung', '2026-11-08', 2025, 'media'),
+  plnnp_mentok: S('Bapeten Setujui Evaluasi Tapak PLTN di Bangka, PLN NP Usung Reaktor SMR 250 MWe (27 November 2026)', 'Investortrust', 'https://investortrust.id/business/123864/bapeten-setujui-evaluasi-tapak-pltn-di-bangka-pln-np-usung-reaktor-smr-250-mwe', '2026-11-27', 2026, 'media'),
   mongabay_gelasa: S('Tuai Kritik, Bagaimana Perkembangan PLTN di Pulau Gelasa? (23 Feb 2025)', 'Mongabay Indonesia', 'https://mongabay.co.id/2025/02/23/tuai-kritik-bagaimana-perkembangan-pltn-di-pulau-gelasa/', '2026-11-08', 2025, 'media'),
   tapak_kontan: S('Thorcon Persiapkan Izin Tapak untuk PLTN di Pulau Kelasa, Bangka Belitung (hanya judul dibaca)', 'Kontan', 'https://industri.kontan.co.id/news/thorcon-persiapkan-izin-tapak-untuk-pltn-di-pulau-kelasa-bangka-belitung', '2026-11-08', 2025, 'media'),
   bahlil: S('Bahlil Belum Teken Izin Tapak untuk Pembangkit Listrik Nuklir Thorcon (11 Agu 2025; hanya judul dibaca)', 'Bisnis.com', 'https://ekonomi.bisnis.com/read/20250811/44/1901293/bahlil-belum-teken-izin-tapak-untuk-pembangkit-listrik-nuklir-thorcon', '2026-11-08', 2025, 'media'),
@@ -36,9 +38,9 @@ const barakahPerKw = Math.round(20.4e9 / 5.6e6);
 
 function susunAsal() {
   const bab = {};
-  bab['2'] = faq(['den26', 'ibp25', 'detik_tapak'], [
+  bab['2'] = faq(['den26', 'ibp25', 'detik_tapak', 'plnnp_mentok'], [
     ['Kapan PLTN pertama Indonesia?', 'When is Indonesia\'s first nuclear plant?', 'Target pemerintah 2032 sampai 2034 dengan kapasitas awal 500 MW (Dewan Energi Nasional, 3 Mar 2026). Pada Februari 2025 Dirjen EBTKE menyebut 250 MW pada 2032; angka awal berbeda antarpernyataan.', 'The government target is 2032 to 2034 with an initial 500 MW (National Energy Council, 3 Mar 2026). In February 2025 the EBTKE director general cited 250 MW in 2032; initial figures differ between statements.'],
-    ['Apakah sudah ada izin tapak?', 'Is there a site permit yet?', 'Belum per 12 Agu 2025: Bapeten baru menerbitkan persetujuan evaluasi tapak untuk Thorcon 500 di Pulau Kelasa, dan Direktur Jenderal EBTKE menyatakan belum ada yang menerima izin tapak.', 'Not as of 12 Aug 2025: Bapeten has only issued a site evaluation approval for Thorcon 500 on Kelasa Island, and the EBTKE director general said no one has received a site permit.'],
+    ['Apakah sudah ada izin tapak?', 'Is there a site permit yet?', 'Belum. Bapeten sudah menerbitkan persetujuan evaluasi tapak untuk dua pengusul: Thorcon 500 di Pulau Kelasa (2025) dan PLN Nusantara Power di Teluk Menggris, Mentok, Bangka Barat (SMR 250 MWe, November 2026). Persetujuan evaluasi tapak bukan izin tapak atau izin konstruksi.', 'Not yet. Bapeten has issued site evaluation approvals for two applicants: Thorcon 500 on Kelasa Island (2025) and PLN Nusantara Power at Teluk Menggris, Mentok, West Bangka (250 MWe SMR, November 2026). A site evaluation approval is neither a site permit nor a construction licence.'],
     ['Siapa pengawas nuklir?', 'Who regulates nuclear?', 'Bapeten (Badan Pengawas Tenaga Nuklir) menerbitkan persetujuan evaluasi tapak dan izin tahapan lain; keputusan akhir proyek di tangan Menteri ESDM menurut Dirjen EBTKE.', 'Bapeten (Nuclear Energy Regulatory Agency) issues the site evaluation approval and later-stage permits; per the EBTKE director general the project\'s final decision rests with the Energy Minister.'],
     ['Apa dasar hukumnya?', 'What is the legal basis?', 'UU 10/1997 tentang Ketenaganukliran, PP 54/2012 (keselamatan instalasi), PP 2/2014 (perizinan), dan PP 40/2025 tentang Kebijakan Energi Nasional yang menempatkan nuklir bukan opsi terakhir.', 'Law 10/1997 on nuclear energy, PP 54/2012 (installation safety), PP 2/2014 (licensing) and PP 40/2025 on National Energy Policy, which no longer treats nuclear as a last resort.'],
     ['Berapa target jangka panjang?', 'What is the long-term target?', 'DEN menyebut 44 GW pada 2060 (35 GW listrik dan 9 GW untuk hidrogen mulai 2045); Februari 2025 ESDM menyebut 42 GW pada 2060.', 'DEN cites 44 GW by 2060 (35 GW for electricity and 9 GW for hydrogen from 2045); in February 2025 the ministry cited 42 GW by 2060.'],
@@ -115,6 +117,7 @@ function susunAsal() {
     ['1997-04-10', 'UU 10/1997 tentang Ketenaganukliran ditetapkan', 'Law 10/1997 on nuclear energy enacted', UU10_URL],
     ['2025-01-21', 'PT Thorcon Power Indonesia mengajukan evaluasi tapak', 'PT Thorcon Power Indonesia applies for site evaluation', 'https://mongabay.co.id/2025/02/23/tuai-kritik-bagaimana-perkembangan-pltn-di-pulau-gelasa/'],
     ['2025-02-22', 'Dirjen EBTKE: PLTN pertama 2032, 29 lokasi potensial di 13 wilayah', 'EBTKE director general: first plant in 2032, 29 potential sites in 13 regions', 'https://indonesiabusinesspost.com/3648/energy-and-resources/profiles'],
+    ['2026-11-27', 'Bapeten menyetujui evaluasi tapak PLN Nusantara Power di Teluk Menggris, Bangka Barat', 'Bapeten approves PLN Nusantara Power site evaluation at Teluk Menggris, West Bangka', 'https://investortrust.id/business/123864/bapeten-setujui-evaluasi-tapak-pltn-di-bangka-pln-np-usung-reaktor-smr-250-mwe'],
     ['2025-07-30', 'Keputusan Bapeten persetujuan evaluasi tapak Thorcon 500', 'Bapeten decision on Thorcon 500 site evaluation approval', 'https://finance.detik.com/energi/d-8056649/esdm-tegaskan-belum-terbitkan-izin-tapak-pltn-thorcon-di-bangka-belitung'],
     ['2025-08-11', 'ESDM: belum ada yang menerima izin tapak', 'Energy Ministry: no one has received a site permit', 'https://finance.detik.com/energi/d-8056649/esdm-tegaskan-belum-terbitkan-izin-tapak-pltn-thorcon-di-bangka-belitung'],
     ['2025-09-15', 'PP 40/2025 tentang Kebijakan Energi Nasional ditetapkan', 'PP 40/2025 on National Energy Policy enacted', null],
@@ -268,15 +271,15 @@ function susunAsal() {
       kunci('Daya reaktor riset Serpong', 'Serpong research reactor power', 30, 0, 'MWt', 'MWt', 'rsg'),
     ],
     penting: [
-      ['PP 40/2025 menempatkan nuklir bukan opsi terakhir; target PLTN pertama 2032 sampai 2034, tetapi belum ada izin tapak per Agustus 2025.', 'PP 40/2025 places nuclear as no longer a last resort; the first plant is targeted for 2032 to 2034, but no site permit existed as of August 2025.'],
-      ['Satu-satunya pemohon yang diketahui, Thorcon di Pulau Gelasa, baru memegang persetujuan evaluasi tapak Bapeten dan menghadapi penolakan lokal.', 'The only known applicant, Thorcon on Gelasa Island, holds only a Bapeten site evaluation approval and faces local opposition.'],
+      ['PP 40/2025 menempatkan nuklir bukan opsi terakhir; target PLTN pertama 2032 sampai 2034, tetapi belum ada izin tapak.', 'PP 40/2025 places nuclear as no longer a last resort; the first plant is targeted for 2032 to 2034, but no site permit has been issued.'],
+      ['Dua pengusul, Thorcon di Pulau Gelasa dan PLN Nusantara Power di Teluk Menggris (Bangka Barat), baru memegang persetujuan evaluasi tapak Bapeten, bukan izin tapak. Rencana di Gelasa menghadapi penolakan lokal.', 'Two applicants, Thorcon on Gelasa Island and PLN Nusantara Power at Teluk Menggris (West Bangka), hold only Bapeten site evaluation approvals, not site permits. The Gelasa plan faces local opposition.'],
       ['Dunia menunjukkan dua jalan: Barakah selesai tepat dengan kontrak harga tetap, sedangkan Bataan mangkrak dan proyek SMR NuScale dibatalkan.', 'The world shows two paths: Barakah finished with a fixed-price contract, while Bataan stalled and NuScale\'s SMR project was cancelled.'],
     ],
     posisi: ['Indonesia belum memiliki PLTN dan porsi nuklirnya 0 persen (2024), sementara tiga reaktor riset BRIN menjadi satu-satunya fasilitas nuklir beroperasi.', 'Indonesia has no nuclear plant and a 0 percent nuclear share (2024); three BRIN research reactors are its only operating nuclear facilities.'],
     sumber: SUMBER, bab });
 }
 
-export function susun() { return tambahJalanModel(dalam(susunAsal()), 'nuklir'); }
+export function susun() { return bersih(tambahJalanModel(dalam(susunAsal()), 'nuklir')); }
 export const validasi = val;
 export const selftest = () => st(susun);
 jalankan(import.meta.url, 'nuklir', susun);

@@ -1,5 +1,5 @@
 /* /keandalan: keandalan sistem listrik PLN. Data /data/keandalan.json (scripts/panen/keandalan_ruptl.mjs): SAIDI/SAIFI dan susut nasional,
-   neraca daya per sistem RUPTL 2025-2034. Per UID dan curtailment tidak terbit terbuka: ditulis sebagai celah, tidak dikarang. Teks lewat kamus kd2.*. */
+   SAIDI/SAIFI per unit PLN (/data/kembaran/energi.json), neraca daya per sistem RUPTL 2025-2034. Curtailment tidak punya angka bersumber: ditulis sebagai celah. Teks lewat kamus kd2.*. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka } from "/i18n.js";
 import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
@@ -8,8 +8,49 @@ import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, pasangSeg } from "/analisis.js";
 import { seksi, catatan, narasi, sumber, lambang, saatBahasa, garisSvg } from "/info_kerangka.js";
 import { petaKoroplet, pasangPeta } from "/peta_koroplet.js";
+import { tabel } from "/info_hijau.js";
 
 const $ = (id) => document.getElementById(id);
+const PUTUS = 2016; // lompatan SAIDI/SAIFI 2015 ke 2016 tanpa penjelasan resmi: garis diputus, tidak dibandingkan
+
+/* Nama unit PLN berganti antar-edisi (Wilayah, Distribusi, UIW, UID, edisi Inggris): disamakan supaya satu deret. Agregat Jawa/Luar Jawa dibuang. */
+const UNIT_LAIN = {
+  "westjava": "Jawa Barat", "westjavabanten": "Jawa Barat dan Banten", "centraljavayogyakarta": "Jawa Tengah dan Yogyakarta", "eastjava": "Jawa Timur",
+  "jakartarayatangerang": "Jakarta Raya", "eastkalimantannorth": "Kalimantan Timur dan Utara", "eastnusatenggara": "Nusa Tenggara Timur", "westnusatenggara": "Nusa Tenggara Barat",
+  "malukunorthmaluku": "Maluku dan Maluku Utara", "ncsulawesigorontalo": "Sulawesi Utara, Tengah dan Gorontalo", "northcentralsulawesigorontalo": "Sulawesi Utara, Tengah dan Gorontalo", "sulutsultenggorontalo": "Sulawesi Utara, Tengah dan Gorontalo",
+  "northsumatera": "Sumatera Utara", "westsumatera": "Sumatera Barat", "westkalimantan": "Kalimantan Barat", "papua": "Papua dan Papua Barat",
+  "riau": "Riau dan Kepulauan Riau", "riaukepulauanriu": "Riau dan Kepulauan Riau",
+  "sckalimantan": "Kalimantan Selatan dan Tengah", "southcentralkalimantan": "Kalimantan Selatan dan Tengah", "kalimantanselatankalimantantengah": "Kalimantan Selatan dan Tengah", "kalselkalteng": "Kalimantan Selatan dan Tengah",
+  "ssewsulawesi": "Sulawesi Selatan, Tenggara dan Barat", "southsoutheastwestsulawesi": "Sulawesi Selatan, Tenggara dan Barat", "sulselsultrasulbar": "Sulawesi Selatan, Tenggara dan Barat",
+  "southsumaterajambibengkulu": "Sumatera Selatan, Jambi dan Bengkulu", "sumseljambibengkulu": "Sumatera Selatan, Jambi dan Bengkulu",
+};
+export const namaUnit = (u) => {
+  if (/^(Jawa|Java|Luar Jawa|Outside Java)$/.test(u)) return null;
+  const n = u.replace(/^(UIW|UID|Dist\. of|Dist\.|Distribution of|Distribusi|Region of|Wilayah)\s+/, "");
+  return UNIT_LAIN[n.toLowerCase().replace(/\b(and|dan)\b|[^a-z]/g, "")] ?? n;
+};
+/** Baris keandalan per unit dan tahun menjadi satu baris per unit: { unit, saidi: {tahun: nilai}, saifi }. Induk berulang per provinsi dihitung sekali. */
+export function deretUnit(baris) {
+  const m = new Map();
+  for (const r of baris) {
+    const unit = namaUnit(r.unit); if (!unit) continue;
+    const a = m.get(unit) ?? m.set(unit, { unit, saidi: {}, saifi: {} }).get(unit);
+    if (r.saidi != null) a.saidi[r.tahun] = r.saidi;
+    if (r.saifi != null) a.saifi[r.tahun] = r.saifi;
+  }
+  return [...m.values()].filter((a) => Object.keys(a.saidi).length).sort((a, z) => a.unit.localeCompare(z.unit, "id"));
+}
+let U = [], n1sis = null, ukur = "saidi";
+function gambarUnit() {
+  const th = [...new Set(U.flatMap((u) => Object.keys(u.saidi)))].map(Number).sort((a, b) => a - b), kini = th.at(-1);
+  const ada = U.filter((u) => u[ukur][kini] != null).sort((a, z) => z[ukur][kini] - a[ukur][kini]);
+  $("unit-bar").innerHTML = batangHtml(ada.map((u) => ({ id: u.unit, label: u.unit, bagian: [{ nilai: u[ukur][kini], kelas: "jm-an-id" }], teks: num(u[ukur][kini], 2) })), { label: t("kd2.unit.bar", { u: ukur.toUpperCase(), tahun: kini }) });
+  pasangBar($("unit-bar"));
+  tabel($("unit-tb"), { satuan: "kd2.unit.satuan", menurun: false, baris: U, kolom: [
+    { label: t("kd2.unit.kol"), v: (u) => u.unit, f: (u) => esc(u.unit) },
+    ...th.map((y) => ({ label: String(y), num: true, v: (u) => u[ukur][y] ?? null, f: (u) => (u[ukur][y] == null ? "-" : num(u[ukur][y], 2)) })),
+  ] });
+}
 const PER = 8;
 let d = null, S = [], metrik = "rm0", prov = new Map();
 const st = { k: "bp", arah: -1, hal: 1 };
@@ -27,9 +68,15 @@ const butuh = (s) => M.rmmin.f(s) <= d.ambang_penyimpanan.rm_persen_maks && M.eb
 const status = (s) => (butuh(s) ? pilIk("warn", "peringatan", t("kd2.status.butuh")) : M.rmmin.f(s) < d.ambang_penyimpanan.rm_persen_maks ? pilIk("", "info", t("kd2.status.tipis")) : pilIk("ok", "centang", t("kd2.status.aman")));
 const turun = (a, b) => Math.round(((b - a) / a) * 100);
 
+// memutus garis di tahun PUTUS
+function putusHtml(svg, kunci, tahunData) {
+  const i = tahunData.findIndex((x) => x.tahun === PUTUS);
+  return kunci !== "jumlah" && i > 0 ? svg.replace(/(<polyline class="g g1" points=")([^"]*)/, (m, awal, p) => { const a = p.split(" "); return `${awal}${a.slice(0, i).join(" ")}"/>${awal}${a.slice(i).join(" ")}`; }) : svg;
+}
+
 function garis(kunci, label, satuanKey, tahunData = d.tren_nasional) {
-  const titik = tahunData.map((x, i) => ({ x: x.tahun, y: x[kunci], teks: `${x.tahun}: ${t(satuanKey, { v: num(x[kunci], 2) })}${i ? ` (${turun(tahunData[i - 1][kunci], x[kunci]) > 0 ? "+" : ""}${num(turun(tahunData[i - 1][kunci], x[kunci]))}% ${t("kd2.dari_tahun_lalu")})` : ""}` }));
-  return `<div><h3 class="jm-bantu">${esc(label)}</h3><div class="jm-gf">${garisSvg({ titik, lebar: 520, tinggi: 240, label })}</div></div>`;
+  const titik = tahunData.map((x, i) => ({ x: x.tahun, y: x[kunci], teks: `${x.tahun}: ${t(satuanKey, { v: num(x[kunci], 2) })}${i && !(x.tahun === PUTUS && kunci !== "jumlah") ? ` (${turun(tahunData[i - 1][kunci], x[kunci]) > 0 ? "+" : ""}${num(turun(tahunData[i - 1][kunci], x[kunci]))}% ${t("kd2.dari_tahun_lalu")})` : ""}` }));
+  return `<div><h3 class="jm-bantu">${esc(label)}</h3><div class="jm-gf">${putusHtml(garisSvg({ titik, lebar: 520, tinggi: 240, label }), kunci, tahunData)}</div></div>`;
 }
 
 function rincian(kode) {
@@ -92,6 +139,9 @@ function pasangTabel(akar) {
   ulang();
 }
 
+const segUnitHtml = () => ["saidi", "saifi"].map((k) => `<button type="button" data-u="${esc(k)}" aria-pressed="${esc(k === ukur)}">${esc(k.toUpperCase())}</button>`).join("");
+const sumberUnitHtml = () => sumber([{ sumber: t("kd2.unit.sumber"), url: "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf", tahun: 2024 }]);
+
 async function gambar() {
   const tn = d.tren_nasional, a = tn.at(-1), b = tn.find((x) => x.tahun === 2020), flagged = S.filter(butuh);
   khUbin("ubin", [
@@ -99,9 +149,15 @@ async function gambar() {
     { ikon: "petir", nilai: num(a.saifi_kali, 2), satuan: t("kd2.sat.kali"), label: t("kd2.ubin.saifi", { tahun: a.tahun }) },
     { ikon: "peringatan", nilai: num(flagged.length), satuan: `/ ${num(S.length)}`, label: t("kd2.ubin.butuh") },
   ]);
-  $("isi").innerHTML = `<div id="s-tren"></div><div id="s-peta"></div><div id="s-sorot"></div><div id="s-tabel"></div><div id="s-metode"></div>`;
+  $("isi").innerHTML = `<div id="s-tren"></div><div id="s-unit"></div><div id="s-peta"></div><div id="s-sorot"></div><div id="s-tabel"></div><div id="s-metode"></div>`;
   $("s-tren").innerHTML = seksi({ id: "tren", ik: "grafik", topik: t("kd2.tren.topik"), judul: t("kd2.tren.judul", { a: num(turun(b.saidi_jam, a.saidi_jam) * -1), v: num(a.saidi_jam, 2) }), sub: t("kd2.tren.sub"), turunan: false,
-    isi: `${narasi(t("kd2.tren.narasi"))}<div class="kd-grid2">${garis("saidi_jam", t("kd2.tren.saidi"), "kd2.tip.saidi")}${garis("saifi_kali", t("kd2.tren.saifi"), "kd2.tip.saifi")}${garis("jumlah", t("kd2.tren.susut"), "kd2.tip.susut", d.susut_nasional)}</div>${catatan(t("kd2.tren.cat"))}` });
+    isi: `${narasi(t("kd2.tren.narasi"))}<div class="kd-grid2">${garis("saidi_jam", t("kd2.tren.saidi"), "kd2.tip.saidi")}${garis("saifi_kali", t("kd2.tren.saifi"), "kd2.tip.saifi")}${garis("jumlah", t("kd2.tren.susut"), "kd2.tip.susut", d.susut_nasional)}</div>${catatan(t("kd2.tren.lompat"))}${catatan(t("kd2.tren.cat"))}` });
+  if (U.length) {
+    $("s-unit").innerHTML = seksi({ id: "unit", ik: "tabel", topik: t("kd2.unit.topik"), judul: t("kd2.unit.judul", { n: num(U.length) }), sub: t("kd2.unit.sub"), turunan: false,
+      isi: `${narasi(t("kd2.unit.narasi"))}${n1sis ? narasi(t("kd2.unit.n1", { v: esc(num(n1sis.nilai, 1)), tahun: esc(n1sis.tahun) })) : ""}<div class="jm-seg" role="group" aria-label="${esc(t("kd2.unit.seg"))}" id="kdUnitSeg">${segUnitHtml()}</div><details><summary>${esc(t("kd2.unit.buka_bar"))}</summary><div id="unit-bar"></div></details><div id="unit-tb"></div>${sumberUnitHtml()}` });
+    pasangSeg($("kdUnitSeg"), "u", () => ukur, (v) => { ukur = v; }, gambarUnit, nanti);
+    gambarUnit();
+  }
   const seg = ["rm0", "rmmin", "ebt"].map((k) => `<button type="button" data-m="${k}" aria-pressed="${k === metrik}">${esc(t("kd2.m." + k))}</button>`).join("");
   $("s-peta").innerHTML = seksi({ id: "peta", ik: "peta", topik: t("kd2.peta.topik"), judul: t("kd2.peta.judul", { n: num(S.length), r: num(Math.min(...S.map(M.rmmin.f)), 0) }), sub: t("kd2.peta.sub"), turunan: false,
     isi: `${narasi(t("kd2.peta.narasi"))}<div class="jm-seg" role="group" aria-label="${esc(t("kd2.peta.seg"))}" id="kdSeg">${seg}</div><div id="peta-isi"></div><h3 class="jm-bantu">${esc(t("kd2.bar.judul"))}</h3><div id="bar-isi"></div><p class="jm-bantu inf-cat">${esc(t("kd2.peta.klik"))}</p>` });
@@ -125,6 +181,10 @@ async function gambar() {
     const [k, w] = await Promise.all([muatData("keandalan.json"), muatData("wilayah.json")]);
     d = k; S = k.sistem; prov = new Map(w.baris.map((b) => [b.kode, b.nama]));
   } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
+  // seksi per unit bersifat tambahan: bila berkasnya gagal dimuat, halaman nasional tetap tampil
+  const [en, rk] = await Promise.all(["kembaran/energi.json", "kembaran/ringkas.json"].map((f) => muatData(f).catch(() => null)));
+  U = deretUnit(en?.keandalan ?? []);
+  n1sis = rk?.angka_pln?.find((x) => x.id === "AP-nas-n1") ?? null;
   await gambar();
   $("kdDlg").addEventListener("click", (e) => { if (e.target === e.currentTarget || e.target.closest("[data-tutup]")) e.currentTarget.close(); });
   saatBahasa(() => gambar());

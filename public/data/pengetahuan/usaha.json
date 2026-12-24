@@ -264,9 +264,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut K umumnya 1,4 sampai 1,6 kali; angka itu tidak kami temukan. Jam WBP ditetapkan PLN. Media sering menulis Rp1.114,74 sebagai tarif per kWh B-3 dan I-3, padahal itu biaya kVArh.",
-        "en": "The material says K is usually 1.4 to 1.6; we did not find that figure. PLN sets the peak hours. Media often list Rp1,114.74 as the B-3 and I-3 price per kWh, but it is the kVArh charge.",
-        "zh": "材料称K一般为1.4至1.6，我们未找到依据。峰时由PLN规定。媒体常把1,114.74印尼盾写成B-3和I-3的每kWh电价，其实是无功电量费。"
+        "id": "Informasi yang beredar menyebut K umumnya 1,4 sampai 1,6 kali; angka itu tidak kami temukan. Jam WBP ditetapkan PLN. Media sering menulis Rp1.114,74 sebagai tarif per kWh B-3 dan I-3, padahal itu biaya kVArh.",
+        "en": "Circulating information says K is usually 1.4 to 1.6; we did not find that figure. PLN sets the peak hours. Media often list Rp1,114.74 as the B-3 and I-3 price per kWh, but it is the kVArh charge.",
+        "zh": "流传说法称K一般为1.4至1.6，我们未找到依据。峰时由PLN规定。媒体常把1,114.74印尼盾写成B-3和I-3的每kWh电价，其实是无功电量费。"
       },
       "sumber": [
         {
@@ -354,9 +354,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut I-3 Rp1.114,74 sebagai tarif resmi. Dalam struktur tarif, Rp1.114,74 adalah biaya kVArh, sedangkan LWBP Rp1.035,78. Produksi 25.000 kWh adalah asumsi vendor.",
-        "en": "The material calls Rp1,114.74 the I-3 tariff. In the tariff structure it is the kVArh charge; off-peak is Rp1,035.78. The 25,000 kWh yield is a vendor assumption.",
-        "zh": "材料称I-3电价为1,114.74，实为无功电量费；谷平价为1,035.78。25,000 kWh发电量是供应商假设。"
+        "id": "Informasi yang beredar menyebut I-3 Rp1.114,74 sebagai tarif resmi. Dalam struktur tarif, Rp1.114,74 adalah biaya kVArh, sedangkan LWBP Rp1.035,78. Produksi 25.000 kWh adalah asumsi vendor.",
+        "en": "Circulating information calls Rp1,114.74 the I-3 tariff. In the tariff structure it is the kVArh charge; off-peak is Rp1,035.78. The 25,000 kWh yield is a vendor assumption.",
+        "zh": "流传说法称I-3电价为1,114.74，实为无功电量费；谷平价为1,035.78。25,000 kWh发电量是供应商假设。"
       },
       "sumber": [
         {
@@ -392,9 +392,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyiratkan skema sewa sudah bisa dipakai pabrik. Aturan pelaksana dan praktiknya sampai 2026 belum kami pastikan, dan PP ini pernah diubah; cek teks terbarunya.",
-        "en": "The material implies factories can already use grid leasing. We have not confirmed implementing rules or practice up to 2026, and this regulation has been amended; check the latest text.",
-        "zh": "材料暗示工厂已可使用租赁方案。截至2026年的实施细则和实践我们尚未确认，且该条例已修订，请查阅最新文本。"
+        "id": "Informasi yang beredar menyiratkan skema sewa sudah bisa dipakai pabrik. Aturan pelaksana dan praktiknya sampai 2026 belum kami pastikan, dan PP ini pernah diubah; cek teks terbarunya.",
+        "en": "Circulating information implies factories can already use grid leasing. We have not confirmed implementing rules or practice up to 2026, and this regulation has been amended; check the latest text.",
+        "zh": "流传说法暗示工厂已可使用租赁方案。截至2026年的实施细则和实践我们尚未确认，且该条例已修订，请查阅最新文本。"
       },
       "sumber": [
         {
@@ -521,9 +521,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan tidak menyebut bahwa emisi listrik belum dihitung untuk baja dan aluminium. Penerimaan REC bagi semen dan pupuk belum kami pastikan.",
-        "en": "The material does not say electricity emissions are not yet counted for steel and aluminium. We have not confirmed whether RECs are accepted for cement and fertilisers.",
-        "zh": "材料未说明钢铁和铝暂不计入电力排放。水泥和化肥是否认可REC尚未确认。"
+        "id": "Informasi yang beredar tidak menyebut bahwa emisi listrik belum dihitung untuk baja dan aluminium. Penerimaan REC bagi semen dan pupuk belum kami pastikan.",
+        "en": "Circulating information does not say electricity emissions are not yet counted for steel and aluminium. We have not confirmed whether RECs are accepted for cement and fertilisers.",
+        "zh": "流传说法未说明钢铁和铝暂不计入电力排放。水泥和化肥是否认可REC尚未确认。"
       },
       "sumber": [
         {
@@ -598,9 +598,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menulis 31 September 2027; September hanya sampai tanggal 30. Pada 17 Juli 2026 Komisi Eropa mengusulkan penghapusan alokasi gratis diperpanjang sampai 2038; usulan itu belum menjadi aturan.",
-        "en": "The material says 31 September 2027; September has 30 days. On 17 July 2026 the European Commission proposed extending the free allocation phase-out to 2038; that proposal is not yet law.",
-        "zh": "材料写2027年9月31日，但9月只有30天。2026年7月17日欧盟委员会提议将免费配额淘汰期延至2038年，该提议尚未成为法规。"
+        "id": "Informasi yang beredar menulis 31 September 2027; September hanya sampai tanggal 30. Pada 17 Juli 2026 Komisi Eropa mengusulkan penghapusan alokasi gratis diperpanjang sampai 2038; usulan itu belum menjadi aturan.",
+        "en": "Circulating information says 31 September 2027; September has 30 days. On 17 July 2026 the European Commission proposed extending the free allocation phase-out to 2038; that proposal is not yet law.",
+        "zh": "流传说法写2027年9月31日，但9月只有30天。2026年7月17日欧盟委员会提议将免费配额淘汰期延至2038年，该提议尚未成为法规。"
       },
       "sumber": [
         {
@@ -641,9 +641,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Angka bahan (peringkat 12 G20, €383 juta, €390 per ton, €635 per ton) kami ganti: peringkat dan simulasi IISIA hanya terbaca di media dan memakai data lama.",
-        "en": "We replaced the material's figures (12th in G20, EUR 383 million, EUR 390 and 635 per tonne): the ranking and IISIA simulation appear only in media and use old data.",
-        "zh": "替换了材料中的数字（G20第12位、3.83亿欧元、每吨390和635欧元）：排名与IISIA测算仅见于媒体且数据较旧。"
+        "id": "Angka yang beredar (peringkat 12 G20, €383 juta, €390 per ton, €635 per ton) kami ganti: peringkat dan simulasi IISIA hanya terbaca di media dan memakai data lama.",
+        "en": "We replaced the circulating figures (12th in G20, EUR 383 million, EUR 390 and 635 per tonne): the ranking and IISIA simulation appear only in media and use old data.",
+        "zh": "替换了流传说法的数字（G20第12位、3.83亿欧元、每吨390和635欧元）：排名与IISIA测算仅见于媒体且数据较旧。"
       },
       "sumber": [
         {
@@ -752,9 +752,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyandingkan ISO 14064 dengan metodologi Uni Eropa seolah setara; CBAM memakai metodologinya sendiri.",
-        "en": "The material treats ISO 14064 as equivalent; CBAM uses its own methodology.",
-        "zh": "材料将ISO 14064与欧盟方法等同；CBAM有自己的方法学。"
+        "id": "Informasi yang beredar menyandingkan ISO 14064 dengan metodologi Uni Eropa seolah setara; CBAM memakai metodologinya sendiri.",
+        "en": "Circulating information treats ISO 14064 as equivalent; CBAM uses its own methodology.",
+        "zh": "流传说法将ISO 14064与欧盟方法等同；CBAM有自己的方法学。"
       },
       "sumber": [
         {
@@ -795,9 +795,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Angka bahan 705 g pada 2025 dan 710 g pada 2024 tidak kami temukan. Sumber kami memberi 680 g untuk 2024 dan belum memuat 2025.",
-        "en": "We could not find the material's 705 g (2025) and 710 g (2024). Our source gives 680 g for 2024 and has no 2025 value.",
-        "zh": "未找到材料中2025年705克和2024年710克；本来源2024年为680克，尚无2025年数据。"
+        "id": "Angka yang beredar 705 g pada 2025 dan 710 g pada 2024 tidak kami temukan. Sumber kami memberi 680 g untuk 2024 dan belum memuat 2025.",
+        "en": "We could not find the circulating 705 g (2025) and 710 g (2024). Our source gives 680 g for 2024 and has no 2025 value.",
+        "zh": "未找到流传说法2025年705克和2024年710克；本来源2024年为680克，尚无2025年数据。"
       },
       "sumber": [
         {
@@ -867,9 +867,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyatakan EAF dengan listrik hijau langsung memperkuat daya saing di Eropa; untuk biaya CBAM 2026 itu tidak tepat. Kapasitas EAF nasional 6 juta ton belum terverifikasi.",
-        "en": "The material says EAFs on green power directly boost competitiveness in the EU; for 2026 CBAM costs that is not accurate. The national EAF capacity of 6 million tonnes is unverified.",
-        "zh": "材料称电弧炉使用绿电可直接提升在欧盟的竞争力；就2026年CBAM成本而言并不准确。全国600万吨电弧炉产能未核实。"
+        "id": "Informasi yang beredar menyatakan EAF dengan listrik hijau langsung memperkuat daya saing di Eropa; untuk biaya CBAM 2026 itu tidak tepat. Kapasitas EAF nasional 6 juta ton belum terverifikasi.",
+        "en": "Circulating information says EAFs on green power directly boost competitiveness in the EU; for 2026 CBAM costs that is not accurate. The national EAF capacity of 6 million tonnes is unverified.",
+        "zh": "流传说法称电弧炉使用绿电可直接提升在欧盟的竞争力；就2026年CBAM成本而言并不准确。全国600万吨电弧炉产能未核实。"
       },
       "sumber": [
         {
@@ -939,9 +939,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut PSAK terkait transisi 2026 sampai 2027; standar yang berlaku adalah PSPK, standar pengungkapan, bukan PSAK.",
-        "en": "The material refers to PSAK; the standards in question are PSPK disclosure standards.",
-        "zh": "材料称PSAK，实际是PSPK披露准则。"
+        "id": "Informasi yang beredar menyebut PSAK terkait transisi 2026 sampai 2027; standar yang berlaku adalah PSPK, standar pengungkapan, bukan PSAK.",
+        "en": "Circulating information refers to PSAK; the standards in question are PSPK disclosure standards.",
+        "zh": "流传说法称PSAK，实际是PSPK披露准则。"
       },
       "sumber": [
         {
@@ -1005,9 +1005,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut kuota per gardu induk dengan siapa cepat dia dapat. Permen memuat kuota per sistem yang dirinci per unit layanan pelanggan dan daftar tunggu, bukan per gardu induk.",
-        "en": "The material says quotas are per substation, first come first served. The regulation sets quotas per system, broken down by customer service unit, with a waiting list, not per substation.",
-        "zh": "材料称配额按变电站先到先得。条例规定按系统设配额并细分到客户服务单位，设候补名单，而非按变电站。"
+        "id": "Informasi yang beredar menyebut kuota per gardu induk dengan siapa cepat dia dapat. Permen memuat kuota per sistem yang dirinci per unit layanan pelanggan dan daftar tunggu, bukan per gardu induk.",
+        "en": "Circulating information says quotas are per substation, first come first served. The regulation sets quotas per system, broken down by customer service unit, with a waiting list, not per substation.",
+        "zh": "流传说法称配额按变电站先到先得。条例规定按系统设配额并细分到客户服务单位，设候补名单，而非按变电站。"
       },
       "sumber": [
         {
@@ -1051,9 +1051,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyatakan perangkat dan surat pernyataan zero export wajib. Kami tidak menemukannya di Permen.",
-        "en": "The material says the device and a zero export statement are mandatory. We did not find this in the regulation.",
-        "zh": "材料称装置和声明为强制项，条例中未见。"
+        "id": "Informasi yang beredar menyatakan perangkat dan surat pernyataan zero export wajib. Kami tidak menemukannya di Permen.",
+        "en": "Circulating information says the device and a zero export statement are mandatory. We did not find this in the regulation.",
+        "zh": "流传说法称装置和声明为强制项，条例中未见。"
       },
       "sumber": [
         {
@@ -1367,9 +1367,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut fasilitas PMK 130/2020 masih tersedia; masa pengajuannya sudah habis.",
-        "en": "The material presents it as still available; the application window has closed.",
-        "zh": "材料称仍可申请，实际受理期已结束。"
+        "id": "Informasi yang beredar menyebut fasilitas PMK 130/2020 masih tersedia; masa pengajuannya sudah habis.",
+        "en": "Circulating information presents it as still available; the application window has closed.",
+        "zh": "流传说法称仍可申请，实际受理期已结束。"
       },
       "sumber": [
         {
@@ -1487,9 +1487,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut persetujuan otomatis 5 hari; aturan menyebut paling lambat 7 hari kerja sejak permohonan lengkap (Pasal 9). Kami memakai naskah satu kesatuan per April 2024, jadi cek perubahan sesudahnya.",
-        "en": "The material says automatic approval in 5 days; the rule says within 7 working days of a complete application (Article 9). We used the April 2024 consolidated text, so check later changes.",
-        "zh": "材料称5天自动批准；条例规定自申请齐全起7个工作日内（第9条）。我们使用2024年4月的合并文本，请核查此后修订。"
+        "id": "Informasi yang beredar menyebut persetujuan otomatis 5 hari; aturan menyebut paling lambat 7 hari kerja sejak permohonan lengkap (Pasal 9). Kami memakai naskah satu kesatuan per April 2024, jadi cek perubahan sesudahnya.",
+        "en": "Circulating information says automatic approval in 5 days; the rule says within 7 working days of a complete application (Article 9). We used the April 2024 consolidated text, so check later changes.",
+        "zh": "流传说法称5天自动批准；条例规定自申请齐全起7个工作日内（第9条）。我们使用2024年4月的合并文本，请核查此后修订。"
       },
       "sumber": [
         {
@@ -1525,9 +1525,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebutnya TKDN. Aturan ini memakai nilai kandungan lokal dengan cara hitung nilai regional (RVC), berbeda dari sertifikat TKDN.",
-        "en": "The material calls it TKDN. This rule uses local value content on a regional value (RVC) method, which differs from a TKDN certificate.",
-        "zh": "材料称之为TKDN。该规定采用区域价值成分（RVC）计算的本地价值含量，与TKDN证书不同。"
+        "id": "Informasi yang beredar menyebutnya TKDN. Aturan ini memakai nilai kandungan lokal dengan cara hitung nilai regional (RVC), berbeda dari sertifikat TKDN.",
+        "en": "Circulating information calls it TKDN. This rule uses local value content on a regional value (RVC) method, which differs from a TKDN certificate.",
+        "zh": "流传说法称之为TKDN。该规定采用区域价值成分（RVC）计算的本地价值含量，与TKDN证书不同。"
       },
       "sumber": [
         {
@@ -1631,9 +1631,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan merujuk PMK 153/2020 untuk riset; aturan itu dicabut PMK 81/2024 sejak 1 Januari 2025. Angka 300% terbaca di abstrak PMK 153/2020; pastikan syarat terbarunya di PMK 81/2024.",
-        "en": "The material cites MoF 153/2020 for research; it was revoked by MoF 81/2024 from 1 January 2025. The 300% figure is from the abstract of MoF 153/2020; confirm current terms in MoF 81/2024.",
-        "zh": "材料引用的研发规定（财政部2020年第153号）自2025年1月1日起被2024年第81号废止。300%见于第153号摘要，请在第81号中确认现行条件。"
+        "id": "Informasi yang beredar merujuk PMK 153/2020 untuk riset; aturan itu dicabut PMK 81/2024 sejak 1 Januari 2025. Angka 300% terbaca di abstrak PMK 153/2020; pastikan syarat terbarunya di PMK 81/2024.",
+        "en": "Circulating information cites MoF 153/2020 for research; it was revoked by MoF 81/2024 from 1 January 2025. The 300% figure is from the abstract of MoF 153/2020; confirm current terms in MoF 81/2024.",
+        "zh": "流传说法引用的研发规定（财政部2020年第153号）自2025年1月1日起被2024年第81号废止。300%见于第153号摘要，请在第81号中确认现行条件。"
       },
       "sumber": [
         {
@@ -1679,9 +1679,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Bahan menyebut kajian Kementerian Keuangan dan temuan BPK tentang alasan pengembang ragu; keduanya tidak ditemukan, jadi diganti dengan penilaian UGM yang bisa dibaca.",
-        "en": "The material cited a Ministry of Finance study and findings by BPK (the state audit board) on why developers hesitate; neither was found, so they were replaced with the UGM assessment that could be read.",
-        "zh": "原资料引用财政部研究和国家审计署（BPK）的结论来说明开发商的顾虑；两者均未找到，已改用可查阅的 UGM 评估。"
+        "id": "Informasi yang beredar menyebut kajian Kementerian Keuangan dan temuan BPK tentang alasan pengembang ragu; keduanya tidak ditemukan, jadi diganti dengan penilaian UGM yang bisa dibaca.",
+        "en": "Circulating information cited a Ministry of Finance study and findings by BPK (the state audit board) on why developers hesitate; neither was found, so they were replaced with the UGM assessment that could be read.",
+        "zh": "流传说法引用财政部研究和国家审计署（BPK）的结论来说明开发商的顾虑；两者均未找到，已改用可查阅的 UGM 评估。"
       },
       "sumber": [
         {
@@ -1870,9 +1870,9 @@
         }
       ],
       "catatan": {
-        "id": "Bahan memuat Rp1.112 untuk I-2; golongan I-2 tidak ada di daftar tarif nonsubsidi yang kami baca. Rp1.114,74 untuk B-3 dan I-3 adalah biaya kVArh, walau media menulisnya per kWh. Periksa rekening Anda.",
-        "en": "The material lists Rp1,112 for I-2, which is not in the non-subsidised list we read. Rp1,114.74 for B-3 and I-3 is the kVArh charge, although media list it per kWh. Check your bill.",
-        "zh": "材料称I-2为1,112，非补贴清单中未见该类别。B-3、I-3的1,114.74为无功电量费（媒体误写为每kWh电价），请核对账单。"
+        "id": "Informasi yang beredar memuat Rp1.112 untuk I-2; golongan I-2 tidak ada di daftar tarif nonsubsidi yang kami baca. Rp1.114,74 untuk B-3 dan I-3 adalah biaya kVArh, walau media menulisnya per kWh. Periksa rekening Anda.",
+        "en": "Circulating information lists Rp1,112 for I-2, which is not in the non-subsidised list we read. Rp1,114.74 for B-3 and I-3 is the kVArh charge, although media list it per kWh. Check your bill.",
+        "zh": "流传说法称I-2为1,112，非补贴清单中未见该类别。B-3、I-3的1,114.74为无功电量费（媒体误写为每kWh电价），请核对账单。"
       }
     },
     {
@@ -1933,17 +1933,17 @@
             "zh": "安装成本区间"
           },
           {
-            "id": "Menurut bahan Rp10 sampai 16 juta per kWp, hipotesis",
-            "en": "Material says Rp10 to 16 million per kWp, a hypothesis",
-            "zh": "材料称每kWp 1000万至1600万盾，属假设"
+            "id": "Perkiraan awal Rp10 sampai 16 juta per kWp, hipotesis",
+            "en": "Initial estimate: Rp10 to 16 million per kWp, a hypothesis",
+            "zh": "流传说法称每kWp 1000万至1600万盾，属假设"
           }
         ]
       ],
       "sumber": [],
       "catatan": {
-        "id": "Ringkasan dari bahan METI; ciri dan kisaran harga belum diverifikasi dengan penawaran atau survei.",
-        "en": "Summary of METI material; features and price range are not verified against quotes or surveys.",
-        "zh": "METI材料摘要，特点和价格区间未经报价或调查核实。"
+        "id": "Ringkasan METI; ciri dan kisaran harga belum diverifikasi dengan penawaran atau survei.",
+        "en": "Summary of METI; features and price range are not verified against quotes or surveys.",
+        "zh": "METI摘要，特点和价格区间未经报价或调查核实。"
       }
     }
   ]

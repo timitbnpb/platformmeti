@@ -582,9 +582,9 @@
         "zh": "供应链与质量检查"
       },
       "isi": {
-        "id": "Menurut bahan METI, pemeriksa vendor perlu mencocokkan sertifikat SNI IEC 61215, pabrik yang tercantum dalam cakupannya, dan dokumen TKDN. Cocokkan nomor, tipe modul, dan masa berlaku langsung ke penerbitnya. SNI ini wajib untuk modul silikon kristalin menurut Permen ESDM 2/2021. Permen ESDM 11/2024 mengatur penggunaan produk dalam negeri di proyek ketenagalistrikan.",
-        "en": "According to METI material: Vendor auditors should match SNI IEC 61215 certificates, the factories covered and local content (TKDN) documents. Verify number, module type and validity with the issuer. This SNI is mandatory for crystalline silicon modules under Energy Ministry Regulation 2/2021. Ministerial Regulation 11/2024 governs local content in power projects.",
-        "zh": "根据METI材料，供应商审核人员应核对SNI IEC 61215证书、认证覆盖的工厂和本地成分（TKDN）文件，并向发证机构核实编号、组件型号和有效期。依据能矿部第2/2021号条例，该SNI对晶体硅组件为强制标准。能矿部第11/2024号条例规定电力项目的本地成分。"
+        "id": "Menurut METI (belum diverifikasi), pemeriksa vendor perlu mencocokkan sertifikat SNI IEC 61215, pabrik yang tercantum dalam cakupannya, dan dokumen TKDN. Cocokkan nomor, tipe modul, dan masa berlaku langsung ke penerbitnya. SNI ini wajib untuk modul silikon kristalin menurut Permen ESDM 2/2021. Permen ESDM 11/2024 mengatur penggunaan produk dalam negeri di proyek ketenagalistrikan.",
+        "en": "According to METI: Vendor auditors should match SNI IEC 61215 certificates, the factories covered and local content (TKDN) documents. Verify number, module type and validity with the issuer. This SNI is mandatory for crystalline silicon modules under Energy Ministry Regulation 2/2021. Ministerial Regulation 11/2024 governs local content in power projects.",
+        "zh": "根据METI，供应商审核人员应核对SNI IEC 61215证书、认证覆盖的工厂和本地成分（TKDN）文件，并向发证机构核实编号、组件型号和有效期。依据能矿部第2/2021号条例，该SNI对晶体硅组件为强制标准。能矿部第11/2024号条例规定电力项目的本地成分。"
       },
       "periksa": "sesuai",
       "catatan": null,
@@ -627,9 +627,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Nama skema biogas dibetulkan sesuai daftar BNSP (bukan pengawasan unit produksi biogas). Rentang tahun dari bahan dibuang.",
-        "en": "The biogas scheme names were corrected to match the BNSP list (not supervision of a biogas production unit). The year range from the source material was removed.",
-        "zh": "沼气认证方案名称已按 BNSP 清单更正（并非沼气生产单元监督）。删去原材料中的年份区间。"
+        "id": "Nama skema biogas dibetulkan sesuai daftar BNSP (bukan pengawasan unit produksi biogas). Rentang tahun yang beredar dibuang.",
+        "en": "The biogas scheme names were corrected to match the BNSP list (not supervision of a biogas production unit). The year range from circulating information was removed.",
+        "zh": "沼气认证方案名称已按 BNSP 清单更正（并非沼气生产单元监督）。删去流传说法中的年份区间。"
       },
       "sumber": [
         {
@@ -1154,9 +1154,9 @@
       },
       "periksa": "dikoreksi",
       "catatan": {
-        "id": "Kisaran lowongan dan angka Loker.id dari bahan dibuang karena tidak bisa kami buka.",
-        "en": "The vacancy range and Loker.id figures from the source material were removed because we could not open them.",
-        "zh": "删去原材料中的招聘薪资区间和 Loker.id 数字，因为无法打开核实。"
+        "id": "Kisaran lowongan dan angka Loker.id yang beredar dibuang karena tidak bisa kami buka.",
+        "en": "The vacancy range and Loker.id figures from circulating information were removed because we could not open them.",
+        "zh": "删去流传说法中的招聘薪资区间和 Loker.id 数字，因为无法打开核实。"
       },
       "sumber": [
         {
@@ -1242,9 +1242,9 @@
         "zh": "薪资数据代表性不足"
       },
       "isi": {
-        "id": "Rilis upah BPS yang kami baca memuat rata-rata nasional, Rp3,42 juta pada Agustus 2026, bukan upah per profesi energi terbarukan, dan sampel portal lowongan masih kecil. Bahan METI mengusulkan survei kompensasi tahunan anggota. Sebelum ada survei, pakai beberapa sumber dan tanyakan rentang gaji saat wawancara.",
-        "en": "The BPS wage release we read gives a national average, Rp3.42 million in August 2026, not wages by renewable energy occupation and job portal samples are small. METI material proposes an annual member pay survey. Until then, use several sources and ask for the salary range at interview.",
-        "zh": "我们查阅的BPS工资公报只给出全国平均值（2026年8月为342万印尼盾），没有可再生能源细分职业工资，招聘网站样本也小。METI材料建议开展年度会员薪酬调查。在此之前请参考多个来源，并在面试时询问薪资区间。"
+        "id": "Rilis upah BPS yang kami baca memuat rata-rata nasional, Rp3,42 juta pada Agustus 2026, bukan upah per profesi energi terbarukan, dan sampel portal lowongan masih kecil. METI mengusulkan survei kompensasi tahunan anggota. Sebelum ada survei, pakai beberapa sumber dan tanyakan rentang gaji saat wawancara.",
+        "en": "The BPS wage release we read gives a national average, Rp3.42 million in August 2026, not wages by renewable energy occupation and job portal samples are small. METI proposes an annual member pay survey. Until then, use several sources and ask for the salary range at interview.",
+        "zh": "我们查阅的BPS工资公报只给出全国平均值（2026年8月为342万印尼盾），没有可再生能源细分职业工资，招聘网站样本也小。METI建议开展年度会员薪酬调查。在此之前请参考多个来源，并在面试时询问薪资区间。"
       },
       "periksa": "sesuai",
       "catatan": null,
@@ -2016,9 +2016,9 @@
     },
     {
       "judul": {
-        "id": "Kisaran gaji menurut bahan METI (belum terverifikasi)",
-        "en": "Pay ranges in METI material (unverified)",
-        "zh": "METI材料中的薪资区间（未核实）"
+        "id": "Kisaran gaji (belum terverifikasi)",
+        "en": "Pay ranges (unverified)",
+        "zh": "薪资区间（未核实）"
       },
       "kolom": [
         {

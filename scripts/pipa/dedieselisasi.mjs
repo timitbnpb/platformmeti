@@ -51,7 +51,7 @@ export function bangun() {
     harga_solar: { label: dex.label ?? null, alasan: dex.alasan ?? null, produk: dex.produk, rp_per_liter: dex.harga_idr_per_liter, berlaku_sejak: dex.berlaku_sejak, wilayah: dex.wilayah, sumber_url: dex.sumber_url, pembanding_subsidi: bio ? { produk: bio.produk, rp_per_liter: bio.harga_idr_per_liter, berlaku_sejak: bio.berlaku_sejak } : null },
     asumsi: ASUMSI, bobot_prioritas: BOBOT,
     metode: {
-      rumus: ['Energi diganti (kWh) = produksi PLTD tahunan (GWh) x 1 juta x pangsa diganti.', 'Solar hemat (liter) = energi diganti x konsumsi spesifik PLTD (liter per kWh).', 'Hemat BBM (Rp) = solar hemat x harga Dexlite terbaru.', 'Biaya PLTS + baterai (Rp) = energi diganti x biaya (sen USD per kWh) x kurs.', 'Hemat bersih = hemat BBM dikurangi biaya PLTS + baterai.', 'PLTS dibutuhkan (MWp) = energi diganti / (PVOUT provinsi x efisiensi sistem) / 1000.'],
+      rumus: ['Energi diganti (kWh) = produksi PLTD tahunan (GWh) x 1 juta x pangsa diganti.', 'Solar hemat (liter) = energi diganti x konsumsi spesifik PLTD (liter per kWh).', 'Hemat BBM (Rp) = solar hemat x harga solar.', 'Biaya PLTS + baterai (Rp) = energi diganti x biaya (sen USD per kWh) x kurs.', 'Hemat bersih = hemat BBM dikurangi biaya PLTS + baterai.', 'PLTS dibutuhkan (MWp) = energi diganti / (PVOUT provinsi x efisiensi sistem) / 1000.'],
       prioritas: 'Skor 0-100 = rata-rata berbobot dari pangsa PLTD dalam produksi PLN (0,4), log produksi PLTD (0,3), BPP tertinggi sistem terisolasi (0,2), dan PVOUT (0,1), masing-masing min-maks antar provinsi; komponen kosong dikeluarkan dan bobot dihitung ulang.',
     },
     sumber: [
@@ -64,7 +64,7 @@ export function bangun() {
     celah: [
       'Kapasitas diesel dan produksi PLTD hanya ada per provinsi (Statistik Ketenagalistrikan 2024); tidak ada per sistem terisolasi. Sistem terisolasi hanya memiliki BPP (Kepmen 2020).',
       'Statistik PLN per sistem (web.pln.co.id) tidak terjangkau dan RUPTL per pulau tidak dipanen; angka per pulau belum ada.',
-      'Biaya PLTS + baterai, konsumsi spesifik PLTD, kurs, dan efisiensi sistem adalah asumsi HIPOTESIS terbuka (tidak ada seri harga baterai terbuka di repo); harga solar memakai Dexlite Jabodetabek sebagai tolok, bukan harga beli PLN.',
+      'Biaya PLTS + baterai, konsumsi spesifik PLTD, kurs, dan efisiensi sistem adalah asumsi HIPOTESIS terbuka (tidak ada seri harga baterai terbuka di repo); harga solar adalah asumsi tanpa sumber resmi, bukan harga beli PLN.',
       'Produksi PLTD yang diganti memakai pangsa seragam; kebutuhan baterai (MWh) tidak dihitung.',
     ],
     baris, sistem_terisolasi: sistemTerisolasi.sort((a, z) => z.bpp_rp_kwh - a.bpp_rp_kwh),

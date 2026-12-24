@@ -1,6 +1,7 @@
 // Kurasi tangan untuk /transisi-pltu: hanya angka yang tertulis di sumber yang dibuka pada TGL. Tanpa mengarang; yang tidak ditemukan masuk CELAH.
 export const TGL = '2026-11-08';
 export const SUMBER = [
+  { id: 'investortrust-prod-2025', penerbit: 'Investortrust (keterangan Menteri ESDM)', judul: 'Produksi batu bara 2025 turun jadi 790 juta ton, DMO 32% (8 Januari 2026)', url: 'https://investortrust.id/business/90736/produksi-batu-bara-2025-turun-jadi-790-juta-ton-dmo-32', tingkat_bukti: 'media' },
   { id: 'esdm-dmo-2023', penerbit: 'Kementerian ESDM', judul: 'DMO terpenuhi, produksi batubara lampaui target 2023 (tabel 2020-2023: produksi, DMO, ekspor)', url: 'https://www.esdm.go.id/id/media-center/arsip-berita/dmo-terpenuhi-produksi-batubara-lampaui-target-2023-', tahun: 2024, tingkat_bukti: 'resmi' },
   { id: 'bisnis-prod-2024', penerbit: 'Bisnis.com (data MODI ESDM)', judul: 'RI produksi batu bara 813,05 juta ton, ESDM: lewati target 2024', url: 'https://ekonomi.bisnis.com/read/20250111/44/1830804/ri-produksi-batu-bara-81305-juta-ton-esdm-lewati-target-2024', tahun: 2025, tingkat_bukti: 'media' },
   { id: 'bisnis-prod-2025', penerbit: 'Bisnis.com', judul: 'Produksi batu bara Indonesia anjlok pada 2025, pemerintah kendalikan pasokan', url: 'https://ekonomi.bisnis.com/read/20251230/44/1940504/produksi-batu-bara-indonesia-anjlok-pada-2025-pemerintah-kendalikan-pasokan', tahun: 2025, tingkat_bukti: 'media' },
@@ -21,6 +22,7 @@ export const PRODUKSI = [
   { tahun: 2022, produksi: 687, dmo: 216, ekspor: 465, sumber_id: 'esdm-dmo-2023', tingkat_bukti: 'resmi' },
   { tahun: 2023, produksi: 775, dmo: 213, ekspor: 518, sumber_id: 'esdm-dmo-2023', tingkat_bukti: 'resmi' },
   { tahun: 2024, produksi: 815.05, dmo: 209.93, ekspor: 434.11, sumber_id: 'bisnis-prod-2024', tingkat_bukti: 'media', catatan: { id: 'Data MODI awal 2025; ekspor dan DMO tidak berjumlah produksi (sisa = stok dan penjualan lain).', en: 'Early-2025 MODI data; export and DMO do not sum to production (remainder = stock and other sales).' } },
+  { tahun: 2025, produksi: 790, dmo: 254, ekspor: 514, sumber_id: 'investortrust-prod-2025', tingkat_bukti: 'media', catatan: { id: 'Keterangan Menteri ESDM 8 Januari 2026; ekspor, DMO, dan stok dibulatkan sehingga jumlahnya tidak persis sama dengan produksi. Sumber yang sama menyebut produksi 2024 sebesar 836 juta ton.', en: 'Energy Minister statement, 8 January 2026; export, DMO and stock are rounded so they do not add exactly to production. The same source gives 836 Mt for 2024.' } },
 ];
 // Biaya pensiun dini: nilai asal + satuan; per MW dihitung skrip (EST), bukan angka sumber.
 export const BIAYA = [
@@ -48,7 +50,6 @@ export const PASAL3 = [
 export const CELAH = [
   { id: 'Produksi batubara per provinsi dan tenaga kerja tambang per provinsi (Sakernas BPS, Minerba One Data) tidak ditemukan dalam bentuk terbuka yang bisa dibaca; tab Pekerja memakai faktor per juta ton dan proksi MW PLTU per provinsi.', en: 'Coal output and mining jobs by province (BPS Sakernas, Minerba One Data) were not found in an openly readable form; the Workers tab uses a per-megatonne factor and plant MW per province as a proxy.' },
   { id: 'Ketergantungan PAD/DBH batubara per kabupaten tidak diterbitkan sebagai tabel terbuka; hanya total DBH Kaltim (semua jenis) yang terlihat di siaran DJPb, jadi tidak ditampilkan sebagai angka batubara.', en: 'Coal PAD/DBH dependence per regency is not published as an open table; only total East Kalimantan DBH (all types) appears in DJPb releases, so it is not shown as a coal figure.' },
-  { id: 'Produksi 2025 penuh belum dirujuk: sumber media menyebut turun tetapi angka semester I berbeda antar media (317,7 vs 357,6 juta ton).', en: 'Full-year 2025 output is not cited: media report a fall but the H1 figures differ (317.7 vs 357.6 Mt).' },
   { id: 'Biaya pensiun dini per MW dihitung dari total dan MW yang dilaporkan (EST); ruang lingkup tiap taksiran berbeda (kompensasi kontrak, pembiayaan ulang, dukungan pekerja).', en: 'Early-retirement cost per MW is derived from reported totals and MW (EST); scope differs across estimates (contract compensation, refinancing, worker support).' },
   { id: 'MW EBT pengganti memakai nameplate x faktor kapasitas dan bauran yang sama dengan captive_power.json (Hipotesis): tanpa baterai, transmisi, atau lahan; satu titik potensi tidak sama dengan lokasi tapak.', en: 'Replacement renewable MW uses nameplate x capacity factor and the same mix as captive_power.json (Hypothesis): no storage, transmission or land; a potential point is not a site.' },
 ];

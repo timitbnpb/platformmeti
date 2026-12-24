@@ -1,0 +1,368 @@
+{
+ "laporan": [
+  {
+   "id": "gep-2026",
+   "judul": "Global Energy Perspective 2026",
+   "penerbit": "McKinsey & Company",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2026-09",
+   "url_pdf": null,
+   "url_hal": "https://www.mckinsey.com/industries/energy-and-materials/our-insights/blog/global-energy-perspective-2026-key-takeaways",
+   "bahasa": "en",
+   "halaman": 53,
+   "wilayah": "Global",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "penyimpanan",
+    "surya",
+    "bayu",
+    "nuklir",
+    "pembiayaan",
+    "mineral",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Kajian skenario energi dunia sampai 2050 yang menambah empat skenario baru dan menimbang keterjangkauan, keamanan pasok, dan biaya sistem di samping dekarbonisasi. Jaringan, penyimpanan, dan rantai pasok peralatan disebut sebagai pembatas utama.",
+    "en": "A global energy scenario study to 2050 that adds four new scenarios and weighs affordability, supply security and system cost alongside decarbonisation. Grids, storage and equipment supply chains are the main constraints.",
+    "zh": "展望至2050年的全球能源情景研究，新增四个情景，在脱碳之外兼顾可负担性、供应安全和系统成本。电网、储能和设备供应链是主要制约。"
+   },
+   "relevansi": 4,
+   "catatan": {
+    "id": "Proyeksi model milik penerbit yang juga menjual data dan konsultasi. Hanya skenario inti punya data penuh; empat skenario baru bersifat arah. Angka Indonesia tidak ditulis; hanya terlihat sebagai posisi titik pada dua grafik. Di dalam laporan: porsi listrik 2050 ditulis 32% di teks dan 31% di grafik; pembanding gas 165 USD per MWh di teks dan 125 di grafik.",
+    "en": "Projections from the publisher's own model; it also sells data and consulting. Only the core scenarios have full data; the four new ones are directional. No Indonesian values are printed; it appears only as point positions on two charts. Internal conflicts: 2050 electricity share is 32% in the text and 31% on the chart; the gas benchmark is 165 USD per MWh in the text and 125 on the chart.",
+    "zh": "预测来自发布方自有模型，发布方同时销售数据和咨询服务。仅核心情景有完整数据，四个新情景为方向性描述。报告未列出印尼数值，仅在两张图中以数据点位置呈现。报告内部矛盾：2050年电力占比正文32%、图表31%；燃气对比值正文165美元/兆瓦时、图表125。"
+   },
+   "angka": [
+    {
+     "nilai": "970",
+     "satuan": "miliar USD per tahun",
+     "label": {
+      "id": "Investasi transmisi dan distribusi listrik dunia, 2050 (dari 443 pada 2025)",
+      "en": "World transmission and distribution investment, 2050 (443 in 2025)",
+      "zh": "2050年全球输配电投资（2025年为443）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 11
+    },
+    {
+     "nilai": "5 sampai 15",
+     "satuan": "tahun",
+     "label": {
+      "id": "Waktu dari perencanaan sampai selesainya jaringan baru, dunia, menurut IEA 2026",
+      "en": "Time from planning to completion of new grids, world, per IEA 2026",
+      "zh": "全球新电网从规划到建成所需时间（IEA 2026）"
+     },
+     "tahun": 2026,
+     "jenis": "data",
+     "hlm": 8
+    },
+    {
+     "nilai": "94",
+     "satuan": "USD per MWh",
+     "label": {
+      "id": "Surya dengan baterai, keandalan 90%, lintang 10 derajat (Caracas), 2026",
+      "en": "Firmed solar at 90% reliability, latitude 10 (Caracas), 2026",
+      "zh": "2026年纬度10度（加拉加斯）可靠性90%的光伏配储成本"
+     },
+     "tahun": 2026,
+     "jenis": "proyeksi",
+     "hlm": 44
+    },
+    {
+     "nilai": "80",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi Tiongkok dalam produksi modul surya dunia, mengutip terbitan IEA 2022 dan 2024",
+      "en": "China's share of world solar module output, citing IEA publications of 2022 and 2024",
+      "zh": "中国占全球光伏组件产量比重（引自IEA 2022年和2024年出版物）"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 19
+    },
+    {
+     "nilai": "24",
+     "satuan": "% per tahun",
+     "label": {
+      "id": "Pertumbuhan listrik pusat data dunia sampai 2030, lintasan dasar",
+      "en": "Global data centre power growth to 2030, baseline",
+      "zh": "至2030年全球数据中心用电年增速（基准）"
+     },
+     "tahun": 2030,
+     "jenis": "proyeksi",
+     "hlm": 3
+    },
+    {
+     "nilai": "6,3",
+     "satuan": "GW",
+     "label": {
+      "id": "Surya net metering Pakistan, 2025 (sekitar 0,6 GW pada 2022)",
+      "en": "Pakistan net-metered solar, 2025 (about 0.6 GW in 2022)",
+      "zh": "2025年巴基斯坦净计量光伏（2022年约0.6吉瓦）"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 14
+    },
+    {
+     "nilai": "40 sampai 50",
+     "satuan": "%",
+     "label": {
+      "id": "Tambahan biaya baterai di AS dan Uni Eropa bila dunia terpecah, 2035",
+      "en": "Battery cost premium in the US and EU under fragmentation, 2035",
+      "zh": "碎片化情景下2035年美欧电池成本溢价"
+     },
+     "tahun": 2035,
+     "jenis": "proyeksi",
+     "hlm": 41
+    },
+    {
+     "nilai": "1,6",
+     "satuan": "juta km2",
+     "label": {
+      "id": "Lahan surya skala besar dan angin darat dunia, 2050, skenario dekarbonisasi cepat",
+      "en": "Land for utility solar and onshore wind, 2050, fast decarbonisation",
+      "zh": "快速脱碳情景下2050年风光用地"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 33
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Transmisi, gardu, dan pengadaan trafo perlu dijadwalkan bertahun-tahun sebelum pembangkit terbarukan siap. Pengadaan kabel dan trafo daya besar dapat memakan 2 sampai 4 tahun.",
+      "en": "Transmission, substations and transformer orders must be scheduled years before renewable plants are ready; large cables and transformers can take 2 to 4 years.",
+      "zh": "输电、变电站和变压器采购须在可再生电站就绪前数年排定；大型电缆和变压器采购需2至4年。"
+     },
+     "hlm": 8
+    },
+    {
+     "teks": {
+      "id": "Biaya pembangkitan surya dan angin turun, tetapi investasi jaringan naik dan memakan sebagian penghematan. Keterjangkauan perlu dinilai dari biaya sistem, bukan biaya pembangkit saja.",
+      "en": "Solar and wind generation costs fall, but rising grid investment eats part of the saving; affordability should be judged on system cost, not generation cost alone.",
+      "zh": "风光发电成本下降，但电网投资上升抵消了部分节省；可负担性应按系统成本而非仅按发电成本判断。"
+     },
+     "hlm": 10
+    },
+    {
+     "teks": {
+      "id": "Pengalaman Pakistan: pelanggan besar yang membangkit sendiri dapat mengalihkan biaya tetap ke pelanggan lain. Aturan kompensasi PLTS atap dan struktur tarif perlu disiapkan sebelum lonjakan.",
+      "en": "Pakistan shows large self-generating customers can shift fixed costs to others; rooftop compensation and tariff design should be set before a surge.",
+      "zh": "巴基斯坦经验表明，自发电大用户可能把固定成本转嫁给他人；屋顶光伏补偿和电价结构应在激增前设计好。"
+     },
+     "hlm": 15
+    },
+    {
+     "teks": {
+      "id": "Untuk Indonesia, grafik keterjangkauan G20 memperlihatkan PDB diproyeksikan tumbuh lebih cepat daripada biaya sistem listrik sampai 2050.",
+      "en": "For Indonesia, the G20 affordability chart shows GDP projected to grow faster than power system cost to 2050.",
+      "zh": "G20可负担性图显示，到2050年印尼GDP增速预计快于电力系统成本增速。"
+     },
+     "hlm": 12
+    },
+    {
+     "teks": {
+      "id": "Indonesia diproyeksikan tetap sangat mandiri energi, tetapi masih sangat bergantung pada batubara dan minyak dengan bauran yang hanya melebar bertahap sampai 2050.",
+      "en": "Indonesia is projected to stay highly energy self-sufficient but heavily reliant on coal and oil, with its mix broadening only gradually to 2050.",
+      "zh": "预计印尼能源自给率仍高，但到2050年仍严重依赖煤炭和石油，能源结构仅逐步多元化。"
+     },
+     "hlm": 17
+    },
+    {
+     "teks": {
+      "id": "Dalam andaian serangan siber besar pada sistem energi, kemampuan black start, operasi pulau, kendali manual, dan pembangkit cadangan menjadi jauh lebih bernilai.",
+      "en": "In a hypothetical systemic cyberattack, black start, islanding, manual controls and dispatchable backup become far more valuable.",
+      "zh": "在假设的系统性网络攻击中，黑启动、孤岛运行、手动控制和可调度备用电源的价值大幅上升。"
+     },
+     "hlm": 20
+    },
+    {
+     "teks": {
+      "id": "Pantau sedikit penanda yang benar-benar mengubah keputusan, misalnya antrean sambungan jaringan atau lonjakan beban pusat data, dan siapkan tindakan untuk tiap penanda.",
+      "en": "Track a few signposts that would change decisions, such as grid connection queues or data centre load, with an action set for each.",
+      "zh": "跟踪少数真正影响决策的指标（如并网排队或数据中心负荷），并为每项预设行动。"
+     },
+     "hlm": 49
+    }
+   ]
+  },
+  {
+   "id": "gep-2025",
+   "judul": "Global Energy Perspective 2025",
+   "penerbit": "McKinsey & Company",
+   "jenis_lembaga": "konsultan",
+   "tanggal": "2025-10",
+   "url_pdf": null,
+   "url_hal": "https://www.mckinsey.com/industries/energy-and-materials/our-insights/blog/global-energy-perspective-2025",
+   "bahasa": "en",
+   "halaman": 42,
+   "wilayah": "Global",
+   "topik": [
+    "kebijakan",
+    "jaringan",
+    "surya",
+    "bayu",
+    "penyimpanan",
+    "hidrogen",
+    "karbon",
+    "efisiensi",
+    "data-statistik"
+   ],
+   "ringkas": {
+    "id": "Tiga skenario transisi energi sampai 2050 (pemanasan 2,7, 2,3, dan 1,9 derajat C pada 2100) memuat proyeksi permintaan, listrik, bahan bakar, dan investasi. Permintaan listrik diperkirakan naik kuat, sedangkan bahan bakar fosil bertahan lebih lama daripada perkiraan sebelumnya.",
+    "en": "Three transition scenarios to 2050 (2.7, 2.3 and 1.9 degrees C by 2100) project demand, power, fuels and investment. Electricity demand rises strongly while fossil fuels persist longer than earlier expected.",
+    "zh": "至2050年的三个转型情景（2100年升温2.7、2.3和1.9摄氏度），预测需求、电力、燃料和投资。电力需求强劲增长，化石燃料存续时间长于此前预期。"
+   },
+   "relevansi": 4,
+   "catatan": {
+    "id": "Data historis sebagian sampai 2023 dan sebagian proyeksinya sudah diperbarui edisi 2026. Proyeksi model milik penerbit; ASEAN tampil sebagai satu kawasan. Halaman yang sama menulis kenaikan permintaan industri ASEAN 57% di teks dan 76% di grafik.",
+    "en": "Historical data partly end in 2023 and some projections were updated by the 2026 edition. Publisher's own model; ASEAN is shown as one region. One page gives ASEAN industrial demand growth as 57% in the text and 76% on the chart.",
+    "zh": "部分历史数据仅至2023年，部分预测已被2026年版更新。预测来自发布方自有模型；东盟作为一个地区呈现。同一页面东盟工业需求增幅正文为57%，图表为76%。"
+   },
+   "angka": [
+    {
+     "nilai": "sekitar dua pertiga",
+     "satuan": "pembangkitan listrik",
+     "label": {
+      "id": "Ketergantungan Indonesia pada batubara untuk listrik",
+      "en": "Indonesia's reliance on coal for power",
+      "zh": "印尼发电对煤炭的依赖"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 30
+    },
+    {
+     "nilai": "25",
+     "satuan": "GJ per orang",
+     "label": {
+      "id": "Konsumsi energi akhir per orang, Indonesia, 2024",
+      "en": "Final energy use per person, Indonesia, 2024",
+      "zh": "2024年印尼人均终端能源消费"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 12
+    },
+    {
+     "nilai": "1,2",
+     "satuan": "% per tahun",
+     "label": {
+      "id": "Laju permintaan energi primer ASEAN, 2023 sampai 2050",
+      "en": "ASEAN primary energy demand growth, 2023 to 2050",
+      "zh": "2023至2050年东盟一次能源需求年增速"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 13
+    },
+    {
+     "nilai": "59",
+     "satuan": "ribu TWh",
+     "label": {
+      "id": "Konsumsi listrik dunia, 2050, lintasan dasar (27 pada 2023)",
+      "en": "World electricity consumption, 2050, baseline (27 in 2023)",
+      "zh": "基准情景2050年全球用电量（2023年为27）"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 23
+    },
+    {
+     "nilai": "61 sampai 67",
+     "satuan": "%",
+     "label": {
+      "id": "Porsi terbarukan dalam pembangkitan listrik dunia, 2050, tiga skenario",
+      "en": "Renewable share of world generation, 2050, three scenarios",
+      "zh": "2050年三情景全球可再生发电占比"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 28
+    },
+    {
+     "nilai": "90 sampai 170",
+     "satuan": "USD per ton CO2",
+     "label": {
+      "id": "Biaya lima persen terakhir dekarbonisasi listrik dunia",
+      "en": "Cost of the last five percent of power decarbonisation",
+      "zh": "电力脱碳最后5%的成本"
+     },
+     "tahun": 2050,
+     "jenis": "proyeksi",
+     "hlm": 32
+    },
+    {
+     "nilai": "14 sampai 16",
+     "satuan": "bulan",
+     "label": {
+      "id": "Waktu tunggu trafo tegangan menengah, global, 2024",
+      "en": "Medium-voltage transformer lead time, global, 2024",
+      "zh": "2024年全球中压变压器交货期"
+     },
+     "tahun": 2024,
+     "jenis": "data",
+     "hlm": 18
+    },
+    {
+     "nilai": "2 sampai 3",
+     "satuan": "kali",
+     "label": {
+      "id": "Kenaikan harga trafo tegangan tinggi di Eropa dan AS sejak 2020",
+      "en": "Rise in high-voltage transformer prices in Europe and the US since 2020",
+      "zh": "2020年以来欧美高压变压器价格涨幅"
+     },
+     "tahun": 2025,
+     "jenis": "data",
+     "hlm": 18
+    }
+   ],
+   "temuan": [
+    {
+     "teks": {
+      "id": "Waktu tunggu trafo tegangan menengah masih panjang di sejumlah pasar, sehingga jadwal lelang dan konstruksi perlu memasukkan pemesanan peralatan lebih awal.",
+      "en": "Transformer lead times remain long in several markets, so tender and construction schedules should include early equipment orders.",
+      "zh": "多个市场变压器交货期仍长，招标和施工进度应计入提前订货。"
+     },
+     "hlm": 18
+    },
+    {
+     "teks": {
+      "id": "Kemajuan target 2030 diukur dari proyek yang beroperasi, sedang dibangun, atau sudah keputusan investasi final. Dengan ukuran itu, baterai di Eropa, AS, dan Tiongkok masih kurang 50 sampai 81% dari target.",
+      "en": "Progress to 2030 targets is measured by projects operating, under construction or past final investment decision; on that basis batteries in Europe, the US and China are still 50 to 81% short.",
+      "zh": "2030年目标进展按在运、在建或已作最终投资决定的项目衡量；按此口径，欧洲、美国和中国的电池仍距目标差50%至81%。"
+     },
+     "hlm": 33
+    },
+    {
+     "teks": {
+      "id": "Sebelum mengejar persen terakhir dekarbonisasi listrik, bandingkan biaya per ton dengan pilihan penurunan emisi di sektor lain.",
+      "en": "Before chasing the last percent of power decarbonisation, compare cost per tonne with options in other sectors.",
+      "zh": "在追求电力脱碳最后部分之前，应与其他部门减排方案比较每吨成本。"
+     },
+     "hlm": 32
+    },
+    {
+     "teks": {
+      "id": "Batubara untuk listrik di Asia Tenggara masih bisa bertahan dalam jangka pendek karena sumber daya domestik melimpah, perannya di ekonomi setempat, infrastruktur yang sudah ada, dan dukungan pemangku kepentingan.",
+      "en": "Thermal coal in Southeast Asia may stay resilient in the near term because of abundant domestic resources, its role in local economies, existing infrastructure and stakeholder support.",
+      "zh": "东南亚动力煤短期内可能保持韧性，原因是本地资源丰富、在地方经济中的作用、现有基础设施和利益相关方支持。"
+     },
+     "hlm": 30
+    },
+    {
+     "teks": {
+      "id": "Tiap wilayah punya sumber daya dan harga energi berbeda, sehingga jalur transisi perlu disusun per sistem dengan melihat biaya total.",
+      "en": "Resources and energy prices differ by region, so transition pathways should be built system by system on total cost.",
+      "zh": "各地资源和能源价格不同，转型路径应按系统逐一制定并考虑总成本。"
+     },
+     "hlm": 35
+    }
+   ]
+  }
+ ]
+}

@@ -29,7 +29,7 @@ export const TEMA = [
     orang_alias foto_orang foto_pakar kuadran kerja kerja_vokasi prodi_pelatihan pusat_studi riset_kampus`) },
   { id: 'data', ikon: 'analisis', berkas: daftar(`angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover kapasitas_tren kesegaran kesegaran_publik
     konsistensi lembar_fakta rekonsiliasi ringkas ringkasan_eksekutif riwayat_publik sumber_katalog sistem_data terpadu aset_riset dataset_riset hibah_riset riset riset_ebt
-    topik_riset pustaka pustaka_ulasan panduan sejarah transisi analisis_kartu ruang_analisis analisis_dampak analisis_finansial analisis_macet analisis_proyeksi analisis_siap ruang_analisis_daerah ruang_analisis_buku_warga_usaha ruang_analisis_buku_investor_kebijakan ruang_analisis_buku_kerja_teknik ruang_analisis_buku_desa_pemasok ruang_analisis_ekosistem ruang_analisis_investor alat_asumsi perubahan_data riwayat_angka rilis_platform pasar kebutuhan beranda beranda_peta beranda_rinci teks_akses_energi teks_desa teks_katalog teks_panduan teks_sejarah teks_tur`) },
+    topik_riset pustaka pustaka_ulasan panduan sejarah transisi analisis_kartu ruang_analisis analisis_dampak analisis_finansial analisis_macet analisis_proyeksi analisis_siap ruang_analisis_daerah ruang_analisis_buku_warga_usaha ruang_analisis_buku_investor_kebijakan ruang_analisis_buku_kerja_teknik ruang_analisis_buku_desa_pemasok ruang_analisis_ekosistem ruang_analisis_investor ruang_analisis_strategi_energi ruang_analisis_strategi_pasar ruang_analisis_strategi_proyek figur_laporan_asean figur_laporan_bcg figur_laporan_dunia figur_laporan_mckinsey figur_laporan_pwc_buku figur_laporan_pwc_survei ruang_analisis_laporan_asean ruang_analisis_laporan_bcg ruang_analisis_laporan_dunia ruang_analisis_laporan_mckinsey ruang_analisis_laporan_pwc_buku ruang_analisis_laporan_pwc_survei alat_asumsi perubahan_data riwayat_angka rilis_platform pasar kebutuhan beranda beranda_peta beranda_rinci teks_akses_energi teks_desa teks_katalog teks_panduan teks_sejarah teks_tur`) },
   { id: 'kabar', ikon: 'berita', berkas: daftar(`berita berita_foto siaran_pers kalender kalender_rilis libur media_tier podcast video video_kanal galeri sosmed_pilihan kredit_foto kredit-foto
     tentang-kredit event_mitra peristiwa_ebt`) },
   { id: 'meti', ikon: 'perisai', berkas: daftar(`akademi meti-wilayah mitra-meti pengurus-meti produk_meti roadmap`) },
@@ -161,6 +161,7 @@ export function bangun() {
   for (const [i, abs] of semuaAbs.entries()) {
     if (/^(istilah|kembaran\/inti|kembaran\/fakta)\//.test(rels[i])) { dikecualikan.push({ berkas: rels[i], alasan: 'potongan' }); continue; } // turunan potong_data.mjs dari berkas utuh yang sudah tercatat
     const rel = rels[i], teks = fs.readFileSync(abs, 'utf-8');
+    if (/^teks_[^/]+\.json$/.test(rel)) { dikecualikan.push({ berkas: rel, alasan: 'teks-layar' }); continue; } // teks antarmuka, bukan set data
     let d;
     try { d = JSON.parse(teks); } catch { dikecualikan.push({ berkas: rel, alasan: 'bukan-json' }); continue; }
     if (adaKunciKontak(d) || POLA_KONTAK.test(teks)) { dikecualikan.push({ berkas: rel, alasan: 'kontak-atau-akun' }); continue; }

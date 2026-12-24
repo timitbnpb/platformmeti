@@ -21,9 +21,12 @@ export const kakiSumber = (meta) => sumberBerkas({ sumber: (meta?.sumber || []).
 /** Chip status fakta: sumber | hitung | menunggu | est. */
 export const chipSt = (st) => (st ? `<span class="kj-st kj-st-${esc(st)}">${esc(t("kj.st." + st))}</span>` : "");
 /** Chip id sumber, menaut ke baris di tab Sumber. */
-export const chipSrc = (id) => (id ? `<a class="kj-src" href="?tab=sumber#src-${encodeURIComponent(id)}">${esc(id)}</a>` : "");
+// label chip = penerbit (dari sumber.json), bukan id mesin
+export const chipSrc = (id) => (id ? `<a class="kj-src" href="?tab=sumber#src-${encodeURIComponent(id)}" title="${esc(SUMBER.get(id)?.judul || "")}">${esc(SUMBER.get(id)?.penerbit || t("kj.sumber1"))}</a>` : "");
 /** Baris kaki fakta: status + sumber + tanggal. */
-export const kakiFakta = (st, src, tgl) => `<p class="kj-kaki">${chipSt(st)}${[].concat(src || []).map(chipSrc).join("")}${tgl ? `<span class="kj-tgl">${esc(t("kj.per", { tgl }))}</span>` : ""}</p>`;
+// satu chip per penerbit, bukan per dokumen
+export const chipUnik = (ids) => [...new Map(ids.map((id) => [SUMBER.get(id)?.penerbit || id, id])).values()].map(chipSrc).join("");
+export const kakiFakta = (st, src, tgl) => `<p class="kj-kaki">${chipSt(st)}${chipUnik([].concat(src || []))}${tgl ? `<span class="kj-tgl">${esc(t("kj.per", { tgl }))}</span>` : ""}</p>`;
 
 /** Tempel relasi yang dipindah pipa ke objek-rs (jl.rs dari jl_rs, jl.gi dari a/b berawalan gi_) dan ruas ke objek inti. Mengubah jl di tempat. */
 export function gabungObjek(inti, rsb) {

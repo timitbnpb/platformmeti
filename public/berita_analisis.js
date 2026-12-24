@@ -7,7 +7,7 @@ import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { muat, urlAman, label } from "/publik.js";
 import { IKON_TEK as IKT } from "/inti/ikon_tek.js";
 import { logoLokal } from "/inti/nama_media.js";
-import { ISU, DESAK, DESAK_KATA, KEBIJAKAN, klaster, hitungIsu, harian, sparkPoin, tierMedia, negaraMedia, hostDari, BENDERA_ADA, banding } from "/berita_kamus.js";
+import { ISU, KEBIJAKAN, klaster, hitungIsu, harian, sparkPoin, tierMedia, negaraMedia, hostDari, BENDERA_ADA, banding } from "/berita_kamus.js";
 
 const HARI = 86400000, TIER = ["utama", "nasional", "daerah", "internasional", "rilis"];
 let K = null; // konteks terakhir {B, FOTO, TIER, ak}
@@ -56,13 +56,13 @@ const spark = (d, ak) => {
     <span class="brt-an-sx"><span>${esc(tgl(0))}</span><b>${esc(t("brt.an.tren.puncak", { n: angka(d[pk]), d: tgl(pk) }))}</b><span>${esc(tgl(n - 1))}</span></span>`;
 };
 function tren(K0) {
-  const hitung = (f) => { const m = new Map(); for (const r of K0.B) for (const k of f(r)) m.set(k, (m.get(k) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]).slice(0, 6); };
+  const hitung = (f, B = K0.B) => { const m = new Map(); for (const r of B) for (const k of f(r)) m.set(k, (m.get(k) || 0) + 1); return [...m].sort((a, b) => b[1] - a[1]).slice(0, 6); };
   const kartu = (jenis, k, nama, ikonHtml) => {
     const cocok = (r) => (jenis === "tek" ? (r.kepakaran || []).includes(k) : r.media === k);
     const d = harian(K0.B, cocok, K0.ak), n = d.reduce((a, b) => a + b, 0);
     return `<li><button type="button" class="brt-an-k brt-an-tr" data-bukti="${jenis}:${esc(k)}"><span class="brt-an-n">${ikonHtml}<b>${esc(nama)}</b></span>${spark(d, K0.ak)}<span class="brt-an-ft2"><span>${esc(t("brt.an.tren.30", { n: angka(n) }))}</span><span class="jm-aksi-b" title="${esc(t("brt.an.buka"))}" aria-label="${esc(t("brt.an.buka"))}">${ikon("berita", 18)}</span></span></button></li>`;
   };
-  const tk = hitung((r) => r.kepakaran || []), md = hitung((r) => [r.media]);
+  const tk = hitung((r) => r.kepakaran || []), md = hitung((r) => [r.media], K0.B.filter((r) => K0.ak - Date.parse(r.terbit) <= 30 * HARI)); // media teratas 30 hari terakhir, sama dengan jendela grafiknya
   const tkH = tk.map(([k]) => kartu("tek", k, label("brt.tek.", k), `<span class="brt-an-ic">${IKT[k] || ikon("tek-listrik", 18)}</span>`)).join(""), mdH = md.map(([k]) => kartu("media", k, k, logo(K0.B.find((r) => r.media === k)))).join("");
   const d0 = tk.length ? harian(K0.B, (r) => (r.kepakaran || []).includes(tk[0][0]), K0.ak) : [0];
   return bagian(K0, { id: "ex-an-tren", ik: "analisis", ey: "brt.an.tren.ey", judulHtml: hlHtml("brt.an.tren.j", angka(Math.max(...d0))), sub: "brt.an.tren.sub",
@@ -76,13 +76,6 @@ function tier(K0) {
     isi: `<ul class="brt-an-grid brt-an-c5">${ubin}</ul><ul class="brt-an-list" id="brAnTier" aria-live="polite"></ul>`, cara: "brt.an.tier.cara" });
 }
 /* 5 */
-function desak(K0) {
-  const dalam = K0.B.filter((r) => DESAK_KATA.test(r.judul));
-  const [hs, gk] = rata(DESAK.map(([id, re]) => ({ id, rows: dalam.filter((r) => re.test(r.judul)) })).filter((x) => x.rows.length).sort((a, b) => b.rows.length - a.rows.length));
-  const isi = hs.length ? `<ul class="${gk}">${hs.map((x) => `<li class="brt-an-k"><span class="brt-an-n"><b>${esc(t("brt.an.d." + x.id))}</b></span><span class="brt-an-v">${angka(x.rows.length)}</span><ul class="brt-an-list">${x.rows.slice(0, 2).map(baris).join("")}</ul></li>`).join("")}</ul>` : kartuKosong("brt.an.desak.kosong");
-  return bagian(K0, { id: "ex-an-desak", ik: "orang", ey: "brt.an.desak.ey", judulHtml: hlHtml("brt.an.desak.j", angka(dalam.length)), sub: "brt.an.desak.sub", isi, cara: "brt.an.desak.cara" });
-}
-/* 6 */
 function kebijakan(K0) {
   const baru = K0.B.filter((r) => K0.ak - Date.parse(r.terbit) <= 30 * HARI);
   const [hs, gk] = rata(KEBIJAKAN.map(([id, re, ke]) => ({ id, ke, rows: baru.filter((r) => re.test(r.judul)) })).filter((x) => x.rows.length));
@@ -91,7 +84,7 @@ function kebijakan(K0) {
     <a class="brt-an-ln jm-aksi-b" href="${x.ke}" title="${esc(t(x.ke === "/regulasi" ? "brt.an.k.regulasi" : "brt.an.k.kalender"))}" aria-label="${esc(t(x.ke === "/regulasi" ? "brt.an.k.regulasi" : "brt.an.k.kalender"))}">${ikon("panah-kanan", 18)}</a></li>`).join("")}</ul>` : kartuKosong("brt.an.keb.kosong");
   return bagian(K0, { id: "ex-an-keb", ik: "regulasi", ey: "brt.an.keb.ey", judulHtml: hlHtml("brt.an.keb.j", angka(total)), sub: "brt.an.keb.sub", isi, cara: "brt.an.keb.cara" });
 }
-/* 7 */
+/* 6 */
 function dunia(K0) {
   const baru = K0.B.filter((r) => r.bahasa === "en" && K0.ak - Date.parse(r.terbit) <= 30 * HARI).map((r) => ({ r, n: negaraMedia(hostDari(r)) })).filter((x) => x.n && x.n !== "id");
   const per = new Map();
@@ -141,7 +134,7 @@ export async function gambarAnalisis(el, { B, FOTO, dibangun }) {
   const tb = (r) => (tabel.nama?.[r.media] ? { ...r, media: tabel.nama[r.media] } : r);
   for (const r of B) r._tier = tierMedia(tb(r), tabel);
   K = { B, FOTO: FOTO || {}, dibangun, ak: Math.max(...B.map((r) => Date.parse(r.terbit))) };
-  el.innerHTML = [ramai, isu, tren, tier, desak, kebijakan, dunia].map((f) => f(K)).join("");
+  el.innerHTML = [ramai, isu, tren, tier, kebijakan, dunia].map((f) => f(K)).join("");
   pasang(el);
   el.addEventListener("error", (e) => { if (e.target.tagName === "IMG") e.target.closest(".brt-an-ft")?.remove(); }, true);
 }

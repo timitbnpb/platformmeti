@@ -57,10 +57,11 @@ function bagMasukan() {
 function bagDampak() {
   const per = {};
   for (const r of d.regulasi_terbaru) for (const t of r.topik) per[t] = (per[t] || 0) + 1;
-  const urut = Object.entries(per).sort((a, z) => z[1] - a[1]), [tp, n] = urut[0] || ["", 0];
+  const urut = Object.entries(per).sort((a, z) => z[1] - a[1]), n = urut[0]?.[1] || 0;
+  const teratas = urut.filter(([, c]) => c === n).map(([t]) => tt("bd." + t)).join(", "); // seri disebut semua
   const bar = batangHtml(urut.slice(0, 8).map(([t, c]) => ({ id: t, label: tt("bd." + t), bagian: [{ nilai: c, kelas: "jm-an-c1" }], teks: `${num(c)} ${tt("satuan.aturan")}` })), { label: tt("dampak.bar") });
   $("s-dampak").innerHTML = seksi({
-    id: "dampak", ik: "analisis", topik: tt("dampak.topik"), judul: tt("dampak.judul", { n: d.regulasi_terbaru.length, bidang: tt("bd." + tp), k: n }), sub: tt("dampak.sub"), csv: true,
+    id: "dampak", ik: "analisis", topik: tt("dampak.topik"), judul: tt("dampak.judul", { n: d.regulasi_terbaru.length, bidang: teratas, k: n }), sub: tt("dampak.sub"), csv: true,
     isi: `${narasi(tt("dampak.narasi"))}<h3 class="jm-bantu">${esc(tt("dampak.bar"))}</h3>${bar}<div id="t-dampak"></div>${catatan(tt("dampak.catatan"))}${sumber(SUM())}`,
   });
   pasangBar($("s-dampak"));

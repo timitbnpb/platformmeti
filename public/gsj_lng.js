@@ -35,7 +35,7 @@ export function mulai(el) {
       isiHtml: `<p>${mini.map((m) => pil("gsj.l.m.", m.k.toLowerCase())).join(" ")}</p><p class="jm-bantu">${esc(tx(L.mini_ket))}</p>${buktiS(mini[0].sumber_id, mini[0].tingkat_bukti)}<ul class="jm-md-daftar">${[L.kargo].map((x) => `<li>${ikon("info", 18)}<div><p>${esc(tx(x.teks))}</p>${buktiS(x.sumber_id, x.tingkat_bukti)}</div></li>`).join("")}</ul>`,
       kakiHtml: kakiSumber(["petromindo-6lng", "pgj-minilng"]) }),
     ex({ id: "gsj-l-rujuk", ikon: "tautan", topik: t("gsj.l.ey.rujuk"), judulHtml: esc(t("gsj.l.j.rujuk")), subHtml: esc(t("gsj.l.s.rujuk")),
-      isiHtml: `<ul class="jm-md-daftar">${pi.map((b) => `<li>${ikon("kartu", 18)}<div><p><b>${esc(b.nama)}</b></p><p class="jm-bantu">${esc(b.pemberi || "")}${b.nilai_usd != null ? ", US$ " + esc(num(b.nilai_usd, 0)) : ""}</p>${bukti("via-pihak-ketiga", { sumber: "pendanaan_internasional.json (IATI)", tanggal: B.pi?.dibangun_pada || "" })}</div></li>`).join("") || `<li>${ikon("tanya", 18)}<div><p>${esc(t("gsj.belum_ada"))}</p></div></li>`}</ul>${daftarCelah(B.gs.celah.slice(3, 4))}`,
+      isiHtml: `<ul class="jm-md-daftar">${pi.map((b) => `<li>${ikon("kartu", 18)}<div><p><b>${esc(b.nama)}</b></p><p class="jm-bantu">${esc(b.pemberi || "")}${b.nilai_usd != null ? ", US$ " + esc(num(b.nilai_usd, 0)) : ""}</p>${bukti("via-pihak-ketiga", { sumber: "IATI", tanggal: B.pi?.dibangun_pada || "" })}</div></li>`).join("") || `<li>${ikon("tanya", 18)}<div><p>${esc(t("gsj.belum_ada"))}</p></div></li>`}</ul>${daftarCelah(B.gs.celah.slice(3, 4))}`,
       kakiHtml: "" }),
   ].join("");
   grafik(); tabTerminal();
