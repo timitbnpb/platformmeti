@@ -44,6 +44,11 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
   const og = baris(data("organisasi")), orgIds = new Set();
   for (const o of og) { orgIds.add(o.id); tambah("org", b(o.nama, o.kategori?.label, "/o/" + o.id, [o.singkatan, ...(o.nama_lain || []), o.kode_saham], { l: 1 })); }
 
+  // pemain dunia tanpa profil direktori, dan forum dunia
+  const ld = data("global/lanskap_dunia");
+  for (const j of ["perusahaan", "startup", "organisasi"]) for (const r of ld?.[j] || []) if (r.id) tambah("org", b(r.nama, j === "perusahaan" ? "Perusahaan dunia" : j === "startup" ? "Startup dunia" : "Organisasi", "/o/" + r.id, [r.singkatan]));
+  for (const f of baris(data("forum_dunia"))) tambah("program", b(f.nama, "Forum dunia", "/kalender#dunia", f.penyelenggara.map((p) => p.id ?? p)));
+
   // orang publik (tokoh publik berorganisasi, sama seperti palet lama): nama + jabatan
   for (const p of baris(data("orang"))) if (p.kelompok?.kode === "tokoh-publik" && orgIds.has(p.organisasi_id))
     tambah("orang", b(namaGelar(p.nama, p.gelar), p.jabatan_terkini, "/o/" + p.organisasi_id, [p.jabatan_terkini, p.organisasi_terkini]));

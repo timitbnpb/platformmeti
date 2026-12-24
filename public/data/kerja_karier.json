@@ -1,0 +1,273 @@
+{
+ "diperbarui": "2026-12-25",
+ "program": [
+  {
+   "judul": {
+    "id": "Pemagangan Nasional 2026, Batch 3B",
+    "en": "National Internship 2026, Batch 3B"
+   },
+   "penyelenggara": "Kementerian Ketenagakerjaan (MagangHub)",
+   "jenis": "magang",
+   "bidang": [],
+   "tingkat": {
+    "id": "Lulusan diploma atau sarjana, lulus paling lama 1 tahun",
+    "en": "Diploma or bachelor graduates, at most 1 year out"
+   },
+   "ringkas": {
+    "id": "Magang 6 bulan mulai 14 Desember 2026 dengan uang saku setara upah minimum. Pendaftaran peserta sudah lewat.",
+    "en": "Six-month internship from 14 December 2026 with a stipend at minimum wage level. Participant registration has passed."
+   },
+   "buka": "2026-11-23",
+   "tutup": "2026-12-01",
+   "sumber_url": "https://maganghub.kemnaker.go.id/",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "judul": {
+    "id": "GERILYA, magang dan studi independen PLTS atap",
+    "en": "GERILYA rooftop solar internship and independent study"
+   },
+   "penyelenggara": "Kementerian ESDM",
+   "jenis": "magang",
+   "bidang": [
+    "surya"
+   ],
+   "tingkat": {
+    "id": "Mahasiswa eksakta minimal semester 6, IPK minimal 2,75",
+    "en": "Science and engineering students, semester 6 or later, GPA 2.75 or higher"
+   },
+   "ringkas": {
+    "id": "Jadwal terbaru di halaman resmi adalah Batch 4 (tutup Januari 2023). Belum ada jadwal angkatan baru.",
+    "en": "The latest schedule on the official page is Batch 4 (closed January 2023). No newer intake is listed."
+   },
+   "buka": "2022-12-22",
+   "tutup": "2023-01-15",
+   "sumber_url": "https://esdm.go.id/id/page/gerilya",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "judul": {
+    "id": "Pelatihan Vokasi Nasional 2026, Batch 1",
+    "en": "National Vocational Training 2026, Batch 1"
+   },
+   "penyelenggara": "Kementerian Ketenagakerjaan",
+   "jenis": "vokasi",
+   "bidang": [
+    "surya"
+   ],
+   "tingkat": {
+    "id": "Minimal 17 tahun, diprioritaskan lulusan SMA/SMK/MA 2023 sampai 2025",
+    "en": "Age 17 or older, priority for 2023 to 2025 secondary school graduates"
+   },
+   "ringkas": {
+    "id": "Salah satu programnya instalasi panel surya. Daftar lewat Skillhub.",
+    "en": "Solar panel installation is one of the courses. Registration through Skillhub."
+   },
+   "buka": "2026-02-23",
+   "tutup": "2026-03-06",
+   "sumber_url": "https://setneg.go.id/baca/index/pemerintah_buka_program_pelatihan_vokasi_nasional_2026_untuk_70000_peserta_simak_ketentuannya",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "judul": {
+    "id": "Diklat operator PLTS terpusat (angkatan 2020)",
+    "en": "Centralised solar plant operator training (2020 intake)"
+   },
+   "penyelenggara": "PPSDM KEBTKE, Kementerian ESDM",
+   "jenis": "vokasi",
+   "bidang": [
+    "surya"
+   ],
+   "tingkat": {
+    "id": "Belum ada data",
+    "en": "No data yet"
+   },
+   "ringkas": {
+    "id": "Berita 3 Februari 2020: diklat teknis dan sertifikasi operator PLTS terpusat pada 3-15 Februari 2020. Jadwal angkatan baru belum ditemukan.",
+    "en": "News item of 3 February 2020: technical training and certification for centralised solar operators, 3-15 February 2020. No newer intake schedule was found."
+   },
+   "buka": null,
+   "tutup": null,
+   "sumber_url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/ppsdm-kebtke-selenggarakan-diklat-dan-sertifikasi-operator-plts-bagi-masyarakat-",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "judul": {
+    "id": "Beasiswa LPDP 2026, Tahap 2",
+    "en": "LPDP Scholarship 2026, Round 2"
+   },
+   "penyelenggara": "LPDP, Kementerian Keuangan",
+   "jenis": "beasiswa",
+   "bidang": [],
+   "tingkat": {
+    "id": "Lihat syarat tiap program di situs LPDP",
+    "en": "See each programme's requirements on the LPDP site"
+   },
+   "ringkas": {
+    "id": "Mencakup STEM Industri Strategis, SHARE, kemitraan, gelar ganda, kerja sama khusus, dan non-gelar.",
+    "en": "Covers strategic industry STEM, SHARE, partnership, double degree, special cooperation and non-degree tracks."
+   },
+   "buka": "2026-06-30",
+   "tutup": "2026-07-31",
+   "sumber_url": "https://lpdp.kemenkeu.go.id/beasiswa/pendaftaran-beasiswa/",
+   "tanggal_periksa": "2026-12-25"
+  }
+ ],
+ "cari": [
+  {
+   "nama": "Karirhub Kemnaker",
+   "ket": {
+    "id": "Lowongan dalam negeri, pencarian kata \"energi terbarukan\"",
+    "en": "Domestic vacancies, search for \"energi terbarukan\""
+   },
+   "url": "https://karirhub.kemnaker.go.id/lowongan-dalam-negeri/lowongan?keywords=energi%20terbarukan"
+  },
+  {
+   "nama": "MagangHub Kemnaker",
+   "ket": {
+    "id": "Lowongan Pemagangan Nasional",
+    "en": "National Internship openings"
+   },
+   "url": "https://maganghub.kemnaker.go.id/magang-nasional/lowongan"
+  },
+  {
+   "nama": "Rekrutmen PLN",
+   "ket": {
+    "id": "Satu-satunya kanal resmi pengumuman rekrutmen PLN",
+    "en": "The only official channel for PLN recruitment notices"
+   },
+   "url": "https://rekrutmen.pln.co.id/"
+  },
+  {
+   "nama": "Rekrutmen Pertamina",
+   "ket": {
+    "id": "Dipakai juga oleh Pertamina Geothermal Energy",
+    "en": "Also used by Pertamina Geothermal Energy"
+   },
+   "url": "https://recruitment.pertamina.com/"
+  },
+  {
+   "nama": "Karier Pertamina Geothermal Energy",
+   "ket": {
+    "id": "Halaman karier perusahaan panas bumi",
+    "en": "Career page of the geothermal company"
+   },
+   "url": "https://pertaminapge.com/career"
+  },
+  {
+   "nama": "LinkedIn",
+   "ket": {
+    "id": "Tautan pencarian saja",
+    "en": "Search link only"
+   },
+   "url": "https://www.linkedin.com/jobs/search/?keywords=energi%20terbarukan&location=Indonesia"
+  }
+ ],
+ "cari_periksa": "2026-12-25",
+ "jalur": [
+  {
+   "bidang": "surya",
+   "jurusan": {
+    "id": "Teknik elektro, teknik energi, SMK ketenagalistrikan",
+    "en": "Electrical or energy engineering, electrical vocational school"
+   },
+   "pekerjaan": {
+    "id": "Pemasang, teknisi, perencana PLTS",
+    "en": "Solar installer, technician, designer"
+   },
+   "pola": "surya"
+  },
+  {
+   "bidang": "hidro",
+   "jurusan": {
+    "id": "Teknik mesin, sipil, elektro",
+    "en": "Mechanical, civil or electrical engineering"
+   },
+   "pekerjaan": {
+    "id": "Operator dan perencana PLTA kecil",
+    "en": "Small hydro operator and designer"
+   },
+   "pola": "hidro|plta|pltmh"
+  },
+  {
+   "bidang": "panas-bumi",
+   "jurusan": {
+    "id": "Geologi, geofisika, geokimia, perminyakan, mesin",
+    "en": "Geology, geophysics, geochemistry, petroleum or mechanical engineering"
+   },
+   "pekerjaan": {
+    "id": "Ahli kebumian, operator lapangan uap",
+    "en": "Geoscientist, steam field operator"
+   },
+   "pola": "panas bumi|geotherm"
+  },
+  {
+   "bidang": "bayu",
+   "jurusan": {
+    "id": "Teknik elektro, mesin, sipil",
+    "en": "Electrical, mechanical or civil engineering"
+   },
+   "pekerjaan": {
+    "id": "Perencana dan pelaksana pemasangan PLTB",
+    "en": "Wind plant designer and installation crew"
+   },
+   "pola": "bayu|pltb|angin"
+  },
+  {
+   "bidang": "bioenergi",
+   "jurusan": {
+    "id": "Teknik kimia, teknik industri, teknologi pertanian",
+    "en": "Chemical, industrial or agricultural engineering"
+   },
+   "pekerjaan": {
+    "id": "Pengawas unit produksi biogas",
+    "en": "Biogas production unit supervisor"
+   },
+   "pola": "biogas|biomassa"
+  },
+  {
+   "bidang": "",
+   "jurusan": {
+    "id": "Teknik fisika, elektro, mesin",
+    "en": "Engineering physics, electrical or mechanical engineering"
+   },
+   "pekerjaan": {
+    "id": "Auditor energi, manajer energi",
+    "en": "Energy auditor, energy manager"
+   },
+   "pola": "auditor energi|manajer energi"
+  }
+ ],
+ "gaji": [
+  {
+   "cakupan": {
+    "id": "Buruh, karyawan, pegawai: semua lapangan usaha, rata-rata nasional",
+    "en": "Employees, all industries, national average"
+   },
+   "nilai": 3420000,
+   "periode": {
+    "id": "Agustus 2026",
+    "en": "August 2026"
+   },
+   "terbit": "2026-11-05",
+   "penerbit": "BPS",
+   "sumber_url": "https://www.bps.go.id/id/pressrelease/2026/11/05/169961/tingkat-pengangguran-terbuka--tpt--sebesar-4-75-persen---rata-rata-upah-buruh-sebesar-3-42-juta-rupiah.html",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "cakupan": {
+    "id": "Penyediaan listrik dan gas, rata-rata nasional",
+    "en": "Electricity and gas supply, national average"
+   },
+   "nilai": null,
+   "periode": {
+    "id": "Agustus 2026",
+    "en": "August 2026"
+   },
+   "terbit": null,
+   "penerbit": "BPS",
+   "sumber_url": "https://www.bps.go.id/id/statistics-table/2/MjgxOSMy/kbli-2025-rata-rata-upah-gaji-bersih-sebulan-buruh-karyawan-pegawai-menurut-provinsi-dan-lapangan-usaha-di-17-sektor.html",
+   "tanggal_periksa": "2026-12-25"
+  }
+ ]
+}

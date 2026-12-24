@@ -1,0 +1,365 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//METI//Direktori METI//ID
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Forum dunia EBT
+X-WR-TIMEZONE:Asia/Jakarta
+BEGIN:VEVENT
+UID:forum_unclimatechangeconference@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271108
+DTEND;VALUE=DATE:20271120
+SUMMARY:UN Climate Change Conference 8-19 Nov
+DESCRIPTION:UNFCCC
+LOCATION:Addis Ababa
+URL:https://unfccc.int/sites/default/files/resource/COP31_2g_dates_venues_auv..pdf
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_irenaassembly@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270112
+SUMMARY:IRENA Assembly 10-11 Jan
+DESCRIPTION:IRENA
+LOCATION:Abu Dhabi
+URL:https://abudhabisustainabilityweek.com
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_ieaannualglobalconferenceonenergyefficiency@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270526
+SUMMARY:IEA Annual Global Conference on Energy Efficiency 24-25 Mei
+DESCRIPTION:IEA
+LOCATION:Dublin
+URL:https://www.iea.org/news/global-energy-leaders-to-gather-in-dublin-in-may-2027-for-ieas-annual-energy-efficiency-conference
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_worldenergycongress@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270430
+SUMMARY:World Energy Congress 26-29 Apr
+DESCRIPTION:World Energy Council
+LOCATION:Riyadh
+URL:https://www.worldenergy.org/congress
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_bnefsummitnewyork@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270427
+DTEND;VALUE=DATE:20270429
+SUMMARY:BNEF Summit New York 27-28 Apr
+DESCRIPTION:BloombergNEF
+LOCATION:New York
+URL:https://about.bnef.com/events/summit-agenda-newyork-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_abudhabisustainabilityweekworldfutureenergysummit@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270112
+DTEND;VALUE=DATE:20270115
+SUMMARY:Abu Dhabi Sustainability Week / World Future Energy Summit 12-14 Jan
+DESCRIPTION:Masdar\, RX
+LOCATION:Abu Dhabi
+URL:https://rxglobal.com/world-future-energy-summit-delivers-unprecedented-global-reach
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_africaenergyforum@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270612
+SUMMARY:Africa Energy Forum 8-11 Jun
+DESCRIPTION:EnergyNet
+LOCATION:Berlin
+URL:https://www.africa-energy-forum.com
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_africanenergyweek@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271004
+DTEND;VALUE=DATE:20271009
+SUMMARY:African Energy Week 4-8 Okt
+DESCRIPTION:African Energy Chamber
+LOCATION:Cape Town
+URL:https://aecweek.com
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_africaenergyindaba@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270302
+DTEND;VALUE=DATE:20270305
+SUMMARY:Africa Energy Indaba 2-4 Mar
+DESCRIPTION:Africa Energy Indaba
+LOCATION:Cape Town
+URL:https://africaenergyindaba.com
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_snecpvinternationalphotovoltaicandsmartenergyexhibition@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270602
+DTEND;VALUE=DATE:20270605
+SUMMARY:SNEC PV+ International Photovoltaic and Smart Energy Exhibition 2-4 Jun
+DESCRIPTION:SNEC
+LOCATION:Shanghai
+URL:https://news.metal.com/newscontent/104067954-snec-20th-international-solar-pv-and-smart-energy-energy-storage-and-battery-shanghai-conference-and-exhibition
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_intersolareuropethesmartereeurope@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270608
+DTEND;VALUE=DATE:20270611
+SUMMARY:Intersolar Europe (The smarter E Europe) 8-10 Jun
+DESCRIPTION:Solar Promotion\, FWTM
+LOCATION:Munich
+URL:https://www.intersolar.de
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_re@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271119
+SUMMARY:RE+ 15-18 Nov
+DESCRIPTION:RE+ Events
+LOCATION:Las Vegas
+URL:https://www.re-plus.com
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_intersolarsouthamerica@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270824
+DTEND;VALUE=DATE:20270827
+SUMMARY:Intersolar South America 24-26 Agu
+DESCRIPTION:The smarter E South America
+LOCATION:Sao Paulo
+URL:https://intersolar.net.br
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_europeanpvsolarenergyconferenceandexhibition@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20270925
+SUMMARY:European PV Solar Energy Conference and Exhibition 20-24 Sep
+DESCRIPTION:EU PVSEC
+LOCATION:Freiburg
+URL:https://www.eupvsec.org/index.php/home/announcement-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_solarstorageliveuk@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270924
+SUMMARY:Solar & Storage Live UK 21-23 Sep
+DESCRIPTION:Terrapinn
+LOCATION:Birmingham
+URL:https://www.terrapinn.com/exhibition/solar-storage-live/?trc=trpn-ft1
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_solartechindonesia@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270424
+SUMMARY:Solartech Indonesia 21-23 Apr
+LOCATION:Jakarta
+URL:https://solartech-exhibition.net/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_pvexposmartenergyweek@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:PV EXPO (Smart Energy Week) 24-26 Mar
+DESCRIPTION:RX Japan
+LOCATION:Tokyo
+URL:https://www.wsew.jp/hub/en-gb/about/sg.html
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_renewableenergyindiaexpo@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271107
+SUMMARY:Renewable Energy India Expo 4-6 Nov
+DESCRIPTION:Informa Markets
+LOCATION:Greater Noida
+URL:https://renewableenergyindiaexpo.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_allenergyaustralia@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271029
+SUMMARY:All-Energy Australia 27-28 Okt
+DESCRIPTION:RX\, Clean Energy Council
+LOCATION:Melbourne
+URL:https://www.all-energy.com.au
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_windenergyhamburg@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20280926
+DTEND;VALUE=DATE:20280930
+SUMMARY:WindEnergy Hamburg 26-29 Sep
+DESCRIPTION:Hamburg Messe und Congress
+LOCATION:Hamburg
+URL:https://windenergyhamburg.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_globaloffshorewind@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270616
+DTEND;VALUE=DATE:20270618
+SUMMARY:Global Offshore Wind 16-17 Jun
+DESCRIPTION:RenewableUK
+LOCATION:London
+URL:https://tethys.pnnl.gov/events/renewableuk-global-offshore-wind-2027
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_windexposmartenergyweek@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270327
+SUMMARY:WIND EXPO (Smart Energy Week) 24-26 Mar
+DESCRIPTION:RX Japan
+LOCATION:Tokyo
+URL:https://www.wsew.jp/spring/en-gb/about.html
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_acpcleanpower@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270528
+SUMMARY:ACP CLEANPOWER 24-27 Mei
+DESCRIPTION:American Clean Power Association
+LOCATION:Anaheim
+URL:https://cleanpower.org/expo/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_thebatteryshoweurope@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:The Battery Show Europe 22-24 Jun
+DESCRIPTION:Informa Markets
+LOCATION:Stuttgart
+URL:https://www.thebatteryshow.eu/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_thebatteryshownorthamerica@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271015
+SUMMARY:The Battery Show North America 11-14 Okt
+DESCRIPTION:Informa Markets
+LOCATION:Detroit
+URL:https://www.thebatteryshow.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_worldhydrogensummitandexhibition@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270518
+DTEND;VALUE=DATE:20270521
+SUMMARY:World Hydrogen Summit and Exhibition 18-20 Mei
+DESCRIPTION:Sustainable Energy Council / RX
+LOCATION:Rotterdam
+URL:https://www.world-hydrogen-summit.com/en-gb.html
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_hydrogentechnologyworldexpo@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271022
+SUMMARY:Hydrogen Technology World Expo 19-21 Okt
+DESCRIPTION:Trans-Global Events
+LOCATION:Hamburg
+URL:https://www.hydrogen-worldexpo.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_worldhydropowercongress@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:World Hydropower Congress 6-8 Apr
+DESCRIPTION:International Hydropower Association
+LOCATION:Sydney
+URL:https://www.hydropower.org/news/the-next-world-hydropower-congress-will-be-held-in-2027-in-sydney-australia
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_hydrointernationalconferenceandexhibitiononhydropower@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271021
+SUMMARY:HYDRO (International Conference and Exhibition on Hydropower) 18-20 Okt
+DESCRIPTION:Aqua-Media
+URL:https://hydropower-dams.com/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_distributechinternational@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270305
+SUMMARY:DISTRIBUTECH International 1-4 Mar
+DESCRIPTION:Clarion Events
+LOCATION:Atlanta
+URL:https://chargedevs.com/event/distributech-international-dtech-2027/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_enlitasia@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270928
+DTEND;VALUE=DATE:20271001
+SUMMARY:Enlit Asia 28-30 Sep
+DESCRIPTION:Clarion Events
+LOCATION:Bangkok
+URL:https://www.enlit-asia.com
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_worldnuclearexhibition@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271207
+DTEND;VALUE=DATE:20271210
+SUMMARY:World Nuclear Exhibition 7-9 Des
+DESCRIPTION:GIFEN
+LOCATION:Villepinte (Paris)
+URL:https://www.world-nuclear-exhibition.com/en-gb/the-show.html
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_worldnuclearsymposium@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270908
+DTEND;VALUE=DATE:20270911
+SUMMARY:World Nuclear Symposium 8-10 Sep
+DESCRIPTION:World Nuclear Association
+LOCATION:London
+URL:https://www.wna-symposium.org/
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_adipec@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271105
+SUMMARY:ADIPEC 1-4 Nov
+DESCRIPTION:ADNOC\, dmg events
+LOCATION:Abu Dhabi
+URL:https://www.adipec.com
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_middleeastenergy@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:Middle East Energy 11-13 Mei
+DESCRIPTION:Informa Markets
+LOCATION:Dubai
+URL:https://www.middleeast-energy.com/en/home.html
+END:VEVENT
+BEGIN:VEVENT
+UID:forum_aseansustainableenergyweek@meti
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20270707
+DTEND;VALUE=DATE:20270710
+SUMMARY:ASEAN Sustainable Energy Week 7-9 Jul
+DESCRIPTION:Informa Markets
+LOCATION:Bangkok
+URL:https://asew-expo.com/enewsletter/2027/02/ASE2027_02_EN.html
+END:VEVENT
+END:VCALENDAR

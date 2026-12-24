@@ -50,6 +50,7 @@ export const BAGIAN_INSIGHT = [
 export const BAGIAN_PETA = [
   { href: "/peta", ikon: "globe", kunci: "nav.sub.peta" },
   { href: "/wilayah", ikon: "peta", kunci: "nav.sub.provinsi" },
+  { href: "/atlas", ikon: "analisis", kunci: "nav.sub.atlas" },
   { href: "/cek-lokasi", ikon: "sasaran", kunci: "nav.sub.cek_titik" },
 ];
 const SUBNAV = [{ aria: "nav.insight", daftar: BAGIAN_INSIGHT }, { aria: "nav.peta_sub", daftar: BAGIAN_PETA }];

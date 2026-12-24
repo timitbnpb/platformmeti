@@ -34,7 +34,7 @@ test("validasi murni", () => {
   assert.equal(ok.teknologi, "hidro"); assert.equal(ok.kodeProv, "11");
   for (const b of [
     { ...LOW, teknologi: "fusi" }, { ...LOW, jenjang: "dewa" }, { ...LOW, tautan: "http://tidak-aman.example" }, { ...LOW, tautan: "https://wa.me/62812" },
-    { ...LOW, deskripsi: "hubungi budi@gmail.com" }, { ...LOW, deskripsi: "WA 081234567890" }, { ...LOW, kode_prov: "ab" }, { ...LOW, batas: "2020-01-01" }, { ...LOW, judul: "" }, { ...LOW, ekstra: 1 },
+    { ...LOW, deskripsi: "hubungi budi@gmail.com" }, { ...LOW, deskripsi: "WA 081234567890" }, { ...LOW, kode_prov: "ab" }, { ...LOW, batas: "2020-01-01" }, { ...LOW, batas: "2027-02-31" }, { ...LOW, batas: "2027-13-01" }, { ...LOW, judul: "" }, { ...LOW, ekstra: 1 },
   ]) assert.throws(() => periksaLowongan(b), (e) => e.status === 422, JSON.stringify(b));
 });
 

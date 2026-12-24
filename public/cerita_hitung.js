@@ -39,7 +39,7 @@ function target(s) {
   const sm = (x) => unik([x.sumberRealisasi && src(x.sumberRealisasi.judul, x.sumberRealisasi.url, x.sumberRealisasi.tgl), src(x.dokumen, x.url, s.target.dibangun_pada)]);
   const deret = (id, pid) => {
     const x = cari(id), a = x?.seri?.at(-1);
-    return a && { id: pid, p: { v: [a.v, 1], t: Math.floor(a.t), n: [x.nilai, x.nilai % 1 ? 1 : 0], th: x.tahun }, grafik: { jenis: "kolom", d: 1, rata: x.nilai, baris: x.seri.map((r) => ({ l: String(Math.floor(r.t)), v: r.v })) }, sumber: sm(x) };
+    return a && { id: pid, p: { v: [a.v, 1], t: Math.floor(a.t), n: x.maks ? `${x.nilai}-${x.maks}` : [x.nilai, x.nilai % 1 ? 1 : 0], th: x.tahun }, grafik: { jenis: "kolom", d: 1, rata: x.nilai, baris: x.seri.map((r) => ({ l: String(Math.floor(r.t)), v: r.v })) }, sumber: sm(x) };
   };
   const listrik = deret("rukn-2030", "listrik");
   if (listrik) { const x = cari("rukn-2030"), a = x.seri.at(-1); Object.assign(listrik, { est: true }); listrik.p.laju = [bulat((x.nilai - a.v) / (x.tahun - Math.floor(a.t))), 1]; }
@@ -50,7 +50,7 @@ function target(s) {
   };
   const hit = STATUS.map((k) => ({ k, n: T.filter((x) => x.status === k).length })).filter((x) => x.n);
   return [
-    deret("ken-2025-lama", "primer"), listrik, duaBatang("ruptl-ebt-2034", "ruptl"), duaBatang("plts-100gw", "plts"),
+    deret("ken-2030", "primer"), listrik, duaBatang("ruptl-ebt-2034", "ruptl"), duaBatang("plts-100gw", "plts"),
     { id: "status", est: true, p: { n: [T.filter((x) => x.status === "jauh-tertinggal").length, 0], m: [T.length, 0] }, grafik: { jenis: "batang", d: 0, baris: hit.map((x) => ({ l: { k: "status." + x.k }, v: x.n })) }, sumber: [src("METI, /target", "/target", s.target.dibangun_pada)] },
   ].filter(Boolean);
 }

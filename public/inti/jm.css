@@ -77,6 +77,9 @@ dialog.jm-dlg::backdrop{background:rgb(11 23 38/.55)}
 .jm-tabel td.jm-num,.jm-tabel td[data-num],.jm-tabel td.jm-tengah{width:1%}
 .jm-tabel td.jm-tengah{text-align:center;white-space:nowrap}
 .jm-tabel tbody tr:last-child td{border-bottom:0}
+/* th label baris (tabel label-nilai): tanpa ini ikut gaya kepala, teks putih di latar kartu */
+.jm-tabel :where(tbody) th:where([scope="row"]){color:var(--ink);text-align:left;white-space:normal;vertical-align:top;font-weight:600;border-bottom:1px solid var(--line-cell)}
+.jm-tabel :where(tbody tr:last-child) th:where([scope="row"]){border-bottom:0}
 .jm-tabel tbody tr:nth-child(even) td{background:color-mix(in srgb,var(--surface) 55%,transparent)}
 .jm-tabel tbody tr:hover td{background:var(--soft-hijau)}
 .jm-tabel td.jm-num,.jm-tabel td[data-num]{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -373,6 +376,9 @@ p.jm-hitung.sr,.sr{position:absolute!important;width:1px;height:1px;overflow:hid
 .jm-saring>.jm-hitung,.jm-saring>.jm-hapus{justify-self:end}
 .jm-saring+*{margin-top:20px}
 .jm-saring{grid-auto-flow:row!important}
+/* empat saringan atau lebih: kotak cari satu baris penuh supaya teks pilihan tidak terpotong */
+.jm-saring.jm-saring-lebar{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.jm-saring-lebar>.jm-cari{grid-column:1/-1}
 
 /* linimasa regulasi */
 .jm-lg{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:16px 20px;margin:0 0 24px}

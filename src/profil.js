@@ -13,12 +13,18 @@ async function muatIndeks(env, url, jenis) {
   const berkas = jenis === "o" ? "organisasi" : "proyek";
   const d = await bacaPotret(env, url, berkas);
   if (!d) throw new Error("data-" + berkas);
-  return (indeks[jenis] = new Map(d.baris.map((x) => [x.id, x])));
+  const peta = new Map(d.baris.map((x) => [x.id, x]));
+  if (jenis === "o") { // pemain dunia tanpa profil direktori (id dn_*)
+    const l = await bacaPotret(env, url, "global/lanskap_dunia");
+    for (const x of [...(l?.perusahaan || []), ...(l?.startup || []), ...(l?.organisasi || [])]) if (x.id) peta.set(x.id, { id: x.id, nama: x.nama, dunia: true });
+  }
+  return (indeks[jenis] = peta);
 }
 
 const TEK = { surya: "PLTS", bayu: "PLTB", hidro: "PLTA", "panas-bumi": "PLTP", bioenergi: "Bioenergi", "biomassa-sampah": "Biomassa dan sampah", nuklir: "Nuklir", penyimpanan: "Penyimpanan energi" };
 
 export function meta(jenis, x) {
+  if (x.dunia) return { judul: x.nama, deskripsi: `${x.nama}: pemain energi bersih dunia, dengan sumber dan tanggal periksa.` };
   if (jenis === "o") {
     const lok = x.lokasi || {}, tempat = [lok.kota, lok.provinsi].filter(Boolean).join(", ");
     return { judul: x.nama, deskripsi: `${x.nama}${x.kategori?.label ? ", " + x.kategori.label : ""}${tempat ? " di " + tempat : ""}. Profil organisasi di jaringan METI: proyek, program, regulasi, dan berita terkait, dengan sumber dan tanggal.` };

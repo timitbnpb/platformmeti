@@ -65,6 +65,8 @@ path.kj-q[data-tip]{cursor:pointer}
 .kj-lg i.kj-q{border:0}
 .kj-lg i.kj-q1{background:color-mix(in srgb,var(--accent) 22%,var(--card))}.kj-lg i.kj-q2{background:color-mix(in srgb,var(--accent) 40%,var(--card))}.kj-lg i.kj-q3{background:color-mix(in srgb,var(--accent) 60%,var(--card))}.kj-lg i.kj-q4{background:color-mix(in srgb,var(--accent) 80%,var(--card))}.kj-lg i.kj-q5{background:var(--accent)}
 #kjCelah .ih-sorot .ih-bar{color:var(--tp-adil)}
+/* saringan lowongan: enam butir, pilihan turun baris daripada terpotong */
+@media (min-width:761px){#kjSaring{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}}
 /* minat lowongan (F65-212) */
 .kjm{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:12px;padding-top:12px;border-top:1px solid var(--line-cell)}
 .kjm:empty{display:none}
@@ -84,3 +86,6 @@ path.kj-q[data-tip]{cursor:pointer}
 .kjm-taut{padding:0;border:0;background:none;color:var(--accent);font:inherit;font-weight:600;cursor:pointer;min-height:var(--target)}
 .kjm-taut:hover{text-decoration:underline}
 .kjm .jm-pil{gap:6px}
+.kj-panel{display:grid;gap:24px;min-width:0}
+.kj-panel[hidden]{display:none}
+.kj-skema{display:grid;gap:6px;margin:0;padding:0;list-style:none}

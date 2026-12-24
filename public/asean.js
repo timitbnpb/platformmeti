@@ -52,9 +52,10 @@ function band() {
   $("temuan-band").innerHTML = temuanHtml(m === "karbon" ? t("arg.karbon.judul", isian) : t("as.t.band", isian), true);
   const baris = [...ada, ...tanpa].map((n) => {
     const v = nilaiN(n, m);
-    return { id: n.iso3, pilih: pilih === n.iso3, label: namaN(n), labelHtml: `${bendera(n, n.iso3 === "IDN" ? 32 : 20)}<span>${esc(namaN(n))}</span>`, sorot: n.iso3 === "IDN", bagian: [{ nilai: v ?? 0, kelas: n.iso3 === "IDN" ? "jm-an-id" : "jm-an-c" + (1 + ISO_URUT.indexOf(n.iso3) % 4) }], teks: v === null ? t("an.tanpa_data") : `${num(v, M[m].d)} ${M[m].satuan} (${n[M[m].nilai].tahun})` };
+    return { id: n.iso3, pilih: pilih === n.iso3, label: namaN(n), labelHtml: `${bendera(n, n.iso3 === "IDN" ? 32 : 20)}<span>${esc(namaN(n))}${n[M[m].nilai]?.tahun ? ` <small class="jm-bantu">${esc(n[M[m].nilai].tahun)}</small>` : ""}</span>`, sorot: n.iso3 === "IDN", bagian: [{ nilai: v ?? 0, kelas: n.iso3 === "IDN" ? "jm-an-id" : "jm-an-c" + (1 + ISO_URUT.indexOf(n.iso3) % 4) }], teks: v === null ? t("an.tanpa_data") : `${num(v, M[m].d)} ${M[m].satuan} (${n[M[m].nilai].tahun})` };
   });
-  $("grafik-band").innerHTML = batangHtml(baris, { label: namaM(m), aksi: true, satuan: M[m].satuan }) + sumber(m);
+  const campur = new Set(ada.map((n) => n[M[m].nilai]?.tahun).filter(Boolean)).size > 1;
+  $("grafik-band").innerHTML = batangHtml(baris, { label: namaM(m), aksi: true, satuan: M[m].satuan }) + (campur ? `<p class="jm-bantu">${esc(t("as.tahun_campur"))}</p>` : "") + sumber(m);
   pasangBar($("grafik-band"));
   for (const b of $("grafik-band").querySelectorAll("button[data-id]")) { b.setAttribute("aria-haspopup", "dialog"); b.setAttribute("aria-label", t("asp.buka", { nama: namaN(d.baris.find((n) => n.iso3 === b.dataset.id)) })); }
 }
@@ -140,5 +141,10 @@ async function mulai() {
   $("tabel-tren").addEventListener("click", (e) => { const tr = e.target.closest("tr[data-iso]"); if (tr) buka(tr.dataset.iso, tr.querySelector("button")); });
   profil.dariUrl();
   pasangBanding($("banding"));
+  /* Pemain dunia: modul dan datanya baru dimuat saat bagian mendekati layar */
+  const dunia = $("dunia");
+  const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); import("/dunia.js").then((m) => m.pasangPemain(dunia, { grafik: true })); } }, { rootMargin: "400px" });
+  io.observe(dunia);
+  if (location.hash === "#dunia") dunia.scrollIntoView();
 }
 mulai();

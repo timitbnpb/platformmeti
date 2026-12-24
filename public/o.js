@@ -41,6 +41,7 @@ function tabelProgram(prog, rows) {
 async function mulai() {
   akar.innerHTML = hantuHtml(6);
   const id = idJalur();
+  if (id.startsWith("dn_")) return (await import("/dunia.js")).profilDunia(akar, id); // pemain dunia tanpa profil direktori
   let org, proyek, prog, reg, berT, orang, mitra, foto, kbl;
   try {
     [org, proyek, prog, reg, berT, orang, mitra, foto, kbl] = await Promise.all(["organisasi", "proyek", "program", "regulasi", "berita", "orang", "mitra-meti"].map(muat).concat(muat("berita_foto").catch(() => ({})), muat("keberlanjutan").catch(() => ({}))));
@@ -92,6 +93,7 @@ async function mulai() {
   // lencana verifikasi yang sudah ditinjau admin (F65-213)
   akar.querySelector(".pf-bagian")?.insertAdjacentHTML("beforeend", '<div id="pfLencana" class="pf-kiriman"></div>');
   import("/kiriman.js").then((m) => m.pasangLencana(document.getElementById("pfLencana"), { id, nama: o.nama })).catch(() => {});
+  import("/dunia.js").then((m) => m.profilDunia(akar.querySelector(".pf-bagian"), id, true)).catch(() => {});
   pasangIkuti(akar); muatPembaruan("organisasi", id, akar.querySelector(".pf-bagian"));
   pasangLogoCadangan(akar);
   petaTitik(document.getElementById("pfPeta"), tampilProyek, {});

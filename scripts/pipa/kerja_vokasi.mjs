@@ -12,6 +12,7 @@ import { kodeProvLokasi } from './kerja_panen.mjs';
 
 const AKAR = fileURLToPath(new URL('../..', import.meta.url));
 const TGL = '2026-11-08';
+const DIPERBARUI = '2026-12-25';
 const ESDM = 'https://esdm.go.id/id/media-center/arsip-berita/program-d4-spesialisasi-1-tahun-energi-terbarukan-dibuka-di-5-politeknik-ini';
 export const PRODI = [
   { nama: 'D4 Spesialisasi Energi Terbarukan (1 tahun)', kampus: 'Politeknik Negeri Bali', jenis: 'politeknik', provinsi: '51', sumber_url: ESDM, catatan: 'Spesialisasi surya, hidro, dan hibrida bagi lulusan D3 teknik; kuliah perdana September 2022' },
@@ -23,7 +24,8 @@ export const PRODI = [
   { nama: 'D4 Teknologi Pembangkit Tenaga Listrik', kampus: 'Politeknik Negeri Bandung', jenis: 'politeknik', provinsi: '32', sumber_url: 'https://www.polban.ac.id/upload/profil/D4_Teknologi_Pembangkit_Tenaga%20Listrik_POLBAN.pdf', catatan: 'Profil lulusan mencakup energi baru dan terbarukan' },
   { nama: 'D4 Teknologi Rekayasa Pembangkit Energi', kampus: 'Politeknik Negeri Batam', jenis: 'politeknik', provinsi: '21', sumber_url: 'https://polibatam.ac.id/wp-content/uploads/2021/12/Sarjana-Terapan-Teknologi-Rekayasa-Pembangkit-Energi.pdf', catatan: '' },
   { nama: 'D4 Teknik Energi Terbarukan', kampus: 'Politeknik Negeri Jember', jenis: 'politeknik', provinsi: '35', sumber_url: 'https://sipora.polije.ac.id/view/divisions/tet-3/2021.default.html', catatan: 'Sumber hanya repositori publikasi prodi; periksa langsung ke kampus' },
-].map((p) => ({ ...p, lulusan_per_tahun: null, tanggal_periksa: TGL, tingkat_bukti: 'resmi' }));
+  { nama: 'S1 Teknik Energi Terbarukan', kampus: 'Universitas Pendidikan Indonesia', jenis: 'perguruan-tinggi', provinsi: '32', sumber_url: 'https://kurikulum.upi.edu/struktur/prodi/E575', catatan: 'Fakultas Pendidikan Teknologi dan Industri', tanggal_periksa: '2026-12-25' },
+].map((p) => ({ ...p, lulusan_per_tahun: null, tanggal_periksa: p.tanggal_periksa ?? TGL, tingkat_bukti: 'resmi' }));
 
 export function lspBaris(pp) {
   return pp.lsp.filter((l) => l.status_lisensi === 'Aktif' && l.skema_ebt?.length).map((l) => ({
@@ -36,7 +38,7 @@ function utama() {
   const pp = JSON.parse(fs.readFileSync(AKAR + 'public/data/prodi_pelatihan.json', 'utf8'));
   const lsp = lspBaris(pp);
   const out = {
-    diperbarui: TGL, prodi: PRODI, lsp, smk: [],
+    diperbarui: DIPERBARUI, prodi: PRODI, lsp, smk: [],
     sumber: [
       { id: 'esdm-d4', judul: 'Program D4 spesialisasi 1 tahun energi terbarukan dibuka di 5 politeknik', penerbit: 'Kementerian ESDM', url: ESDM },
       { id: 'bnsp', judul: 'Daftar LSP berlisensi', penerbit: 'BNSP', url: 'https://bnsp.go.id/lsp' },

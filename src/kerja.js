@@ -17,7 +17,7 @@ export function periksaLowongan(b, hariIni = new Date().toISOString().slice(0, 1
   const kodeProv = teks(b.kode_prov, 2);
   if (kodeProv && !/^\d{2}$/.test(kodeProv)) throw SALAH();
   const batas = teks(b.batas, 10);
-  if (batas && (!RE_TGL.test(batas) || Number.isNaN(Date.parse(batas)) || batas < hariIni)) throw SALAH();
+  if (batas && (!RE_TGL.test(batas) || Number.isNaN(Date.parse(batas)) || new Date(batas).toISOString().slice(0, 10) !== batas || batas < hariIni)) throw SALAH();
   return {
     organisasiId, judul: teks(b.judul, 160, { wajib: true }), kodeProv, lokasi: teks(b.lokasi, 80),
     teknologi: pilih(b.teknologi, hak.TEK_KERJA), jenjang: pilih(b.jenjang, hak.JENJANG_KERJA),
