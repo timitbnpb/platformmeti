@@ -3845,7 +3845,7 @@
  "alat.h.listrik_hari": "日发电量",
  "alat.h.biogas_hari": "日产沼气",
  "alat.h.lpg_setara": "相当于液化石油气（炊事用）",
- "alat.c.dibatasi_daya": "光伏容量受报装容量限制。",
+ "alat.c.dibatasi_daya": "为谨慎起见，光伏容量按报装容量封顶，并非法规上限。",
  "alat.c.tak_balik": "按当前输入，项目寿命内无法收回投资。",
  "alat.c.offgrid_cek": "购买前请与系统设计者核对峰值负荷和雨季情况。",
  "alat.c.biaya_ebt_termasuk_modal": "光储度电成本已含投资，故不另算回收期。",

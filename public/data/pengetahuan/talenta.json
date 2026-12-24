@@ -1,2167 +1,2101 @@
 {
- "lapis": "publik",
- "dibangun_pada": "2026-12-25",
- "k": "talenta",
- "nama": {
-  "id": "Pekerja, mahasiswa, dan pencari kerja",
-  "en": "Workers, students and job seekers",
-  "zh": "从业者、学生与求职者"
- },
- "tema": [
-  {
-   "k": "pasar",
-   "nama": {
-    "id": "Kebutuhan tenaga kerja",
-    "en": "Workforce demand",
-    "zh": "劳动力需求"
-   }
+  "lapis": "publik",
+  "dibangun_pada": "2026-12-25",
+  "k": "talenta",
+  "nama": {
+    "id": "Pekerja, mahasiswa, dan pencari kerja",
+    "en": "Workers, students and job seekers",
+    "zh": "从业者、学生与求职者"
   },
-  {
-   "k": "sertifikasi",
-   "nama": {
-    "id": "Sertifikasi",
-    "en": "Certification",
-    "zh": "资格认证"
-   }
-  },
-  {
-   "k": "keterampilan",
-   "nama": {
-    "id": "Keterampilan",
-    "en": "Skills",
-    "zh": "技能"
-   }
-  },
-  {
-   "k": "peran",
-   "nama": {
-    "id": "Peran kerja",
-    "en": "Job roles",
-    "zh": "岗位角色"
-   }
-  },
-  {
-   "k": "gaji",
-   "nama": {
-    "id": "Gaji",
-    "en": "Pay",
-    "zh": "薪酬"
-   }
-  },
-  {
-   "k": "belajar",
-   "nama": {
-    "id": "Pelatihan dan kampus",
-    "en": "Training and campus",
-    "zh": "培训与校园"
-   }
-  },
-  {
-   "k": "karier",
-   "nama": {
-    "id": "Strategi karier",
-    "en": "Career strategy",
-    "zh": "职业规划"
-   }
-  }
- ],
- "butir": [
-  {
-   "n": 1,
-   "k": "skttk",
-   "tema": "sertifikasi",
-   "judul": {
-    "id": "Sertifikat kompetensi ketenagalistrikan wajib",
-    "en": "Electricity competency certificate is mandatory",
-    "zh": "电力从业能力证书是强制要求"
-   },
-   "isi": {
-    "id": "UU 30/2009 Pasal 44 ayat 6 mewajibkan setiap tenaga teknik dalam usaha ketenagalistrikan memiliki sertifikat kompetensi. Uji kompetensinya mengacu pada SKTTK (Standar Kompetensi Tenaga Teknik Ketenagalistrikan) dan dilakukan lembaga sertifikasi kompetensi terakreditasi. Sebelum melamar ke perusahaan instalasi atau inspeksi, periksa apakah sertifikat Anda tercatat di siujang.esdm.go.id.",
-    "en": "Article 44(6) of Law 30/2009 requires every technical worker in electricity businesses to hold a competency certificate. The test follows SKTTK (the national electrical technician competency standard) and is run by an accredited certification body. Before applying to installation or inspection firms, check that your certificate is recorded at siujang.esdm.go.id.",
-    "zh": "第30/2009号法律第44条第6款要求电力行业的每名技术人员持有能力证书。考核依据SKTTK（电力技术人员能力标准），由经认可的认证机构实施。应聘安装或检验企业前，请确认您的证书已在siujang.esdm.go.id登记。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "SKTTK adalah standar kompetensi, bukan nama sertifikatnya. Syarat pendaftaran di SIUJANG untuk pengurusan SBUJPTL atau IUJPTL belum kami verifikasi.",
-    "en": "SKTTK is the competency standard, not the name of the certificate. The SIUJANG registration requirement for business licences has not been verified.",
-    "zh": "SKTTK是能力标准而非证书名称。为办理经营许可而须在SIUJANG登记的要求尚未核实。"
-   },
-   "sumber": [
+  "tema": [
     {
-     "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
-     "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
-     "tanggal": "2018-09-03"
+      "k": "pasar",
+      "nama": {
+        "id": "Kebutuhan tenaga kerja",
+        "en": "Workforce demand",
+        "zh": "劳动力需求"
+      }
     },
     {
-     "nama": "UU 30/2009 Ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/38767",
-     "tanggal": "2009-09-23"
+      "k": "sertifikasi",
+      "nama": {
+        "id": "Sertifikasi",
+        "en": "Certification",
+        "zh": "资格认证"
+      }
     },
     {
-     "nama": "Permen ESDM 6/2021 Standardisasi Kompetensi Tenaga Teknik",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No%206%20Tahun%202021%20tentang%20SKTTK_salinan-1.pdf",
-     "tanggal": "2021"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari peraturan",
-      "en": "Search regulations",
-      "zh": "查询法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "k": "lsp-ebtke",
-   "tema": "sertifikasi",
-   "judul": {
-    "id": "Uji kompetensi BNSP lewat LSP bidang energi terbarukan",
-    "en": "BNSP competency tests through energy certification bodies",
-    "zh": "通过能源类认证机构参加BNSP考核"
-   },
-   "isi": {
-    "id": "LSP EBTKE Indonesia tercatat di BNSP sebagai LSP pihak ketiga berstatus aktif, dengan skema seperti auditor energi, manajer energi, dan panas bumi. LSP lain juga punya skema surya, mikrohidro, dan bayu. Cek status lisensi dan daftar skema di situs BNSP sebelum membayar.",
-    "en": "BNSP lists LSP EBTKE Indonesia as an active third-party certification body with schemes such as energy auditor, energy manager and geothermal. Other bodies also offer solar, micro-hydro and wind schemes. Check licence status and schemes on the BNSP site before paying.",
-    "zh": "BNSP将LSP EBTKE Indonesia列为有效的第三方认证机构，项目包括能源审计师、能源经理和地热等。其他机构还提供光伏、微水电和风电项目。缴费前请在BNSP网站核对许可状态和项目清单。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "BNSP, LSP EBTKE Indonesia",
-     "url": "https://bnsp.go.id/lsp/ebtke-indonesia",
-     "tanggal": "2026-11-08"
+      "k": "keterampilan",
+      "nama": {
+        "id": "Keterampilan",
+        "en": "Skills",
+        "zh": "技能"
+      }
     },
     {
-     "nama": "BNSP, LSP Energi Terbarukan",
-     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
-     "tanggal": "2026-11-08"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Peta kerja hijau",
-      "en": "Green jobs map",
-      "zh": "绿色就业地图"
-     },
-     "href": "/kerja"
-    }
-   ]
-  },
-  {
-   "n": 3,
-   "k": "sertifikasi-plts",
-   "tema": "sertifikasi",
-   "judul": {
-    "id": "Sertifikasi pemasang dan perancang PLTS",
-    "en": "Certification for solar installers and designers",
-    "zh": "光伏安装与设计人员认证"
-   },
-   "isi": {
-    "id": "Acuan kompetensi pemasangan PLTS atap adalah SKKNI 138 dan 166 Tahun 2019. Di BNSP ada skema pelaksana pemasangan, pemeliharaan, operator, inspektur, dan perancang PLTS on grid maupun off grid. Pilih skema sesuai pekerjaan Anda, lalu siapkan bukti latihan memasang modul, merangkai DC, dan menghubungkan inverter.",
-    "en": "Rooftop solar competency follows national work standards SKKNI 138 and 166 of 2019. BNSP lists installer, maintenance, operator, inspector and on-grid or off-grid design schemes. Pick the scheme that matches your job and prepare evidence of module mounting, DC wiring and inverter connection practice.",
-    "zh": "屋顶光伏能力依据2019年第138号和166号国家工作能力标准（SKKNI）。BNSP设有安装、维护、运行、检验以及并网和离网设计等项目。按岗位选择项目，并准备组件安装、直流接线和逆变器连接的实操证明。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Kemnaker, program pelatihan PLTS atap (SKKNI 138 dan 166 Tahun 2019)",
-     "url": "https://proglat-assets.kemnaker.go.id/programs/dffd6deb-198a-4009-9646-7c0a91cd44cc/664d79a481f47.pdf",
-     "tanggal": "2019"
+      "k": "peran",
+      "nama": {
+        "id": "Peran kerja",
+        "en": "Job roles",
+        "zh": "岗位角色"
+      }
     },
     {
-     "nama": "BNSP, LSP Energi Terbarukan",
-     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
-     "tanggal": "2026-11-08"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Halaman surya",
-      "en": "Solar page",
-      "zh": "太阳能专页"
-     },
-     "href": "/surya"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "k": "auditor-manajer-energi",
-   "tema": "sertifikasi",
-   "judul": {
-    "id": "Auditor energi dan manajer energi untuk industri",
-    "en": "Energy auditors and energy managers for industry",
-    "zh": "工业能源审计师与能源经理"
-   },
-   "isi": {
-    "id": "PP 33/2023 mewajibkan pengguna energi besar menjalankan manajemen energi, sehingga manajer energi dan auditor energi bersertifikat dibutuhkan. Skema keduanya tersedia di beberapa LSP berlisensi BNSP. Tugasnya meliputi audit konsumsi, menghitung peluang hemat, dan menyusun rencana efisiensi pabrik.",
-    "en": "Government Regulation 33/2023 requires large energy users to run energy management, which creates demand for certified energy managers and auditors. Several BNSP-licensed bodies offer both schemes. The work covers consumption audits, savings estimates and plant efficiency plans.",
-    "zh": "第33/2023号政府条例要求用能大户实施能源管理，因此需要持证的能源经理和审计师。多家BNSP许可机构提供这两类认证。工作包括能耗审计、节能测算和工厂能效规划。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "PP 33/2023 Konservasi Energi",
-     "url": "https://peraturan.bpk.go.id/Details/252083",
-     "tanggal": "2023-06-16"
+      "k": "gaji",
+      "nama": {
+        "id": "Gaji",
+        "en": "Pay",
+        "zh": "薪酬"
+      }
     },
     {
-     "nama": "BNSP, LSP EBTKE Indonesia",
-     "url": "https://bnsp.go.id/lsp/ebtke-indonesia",
-     "tanggal": "2026-11-08"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari peraturan",
-      "en": "Search regulations",
-      "zh": "查询法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 5,
-   "k": "simulasi-plts",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Kuasai perancangan dan simulasi PLTS",
-    "en": "Master solar design and simulation",
-    "zh": "掌握光伏设计与仿真"
-   },
-   "isi": {
-    "id": "Latih diri menghitung perkiraan produksi kWh, menganalisis bayangan, menyusun tata letak modul, dan menggambar diagram garis tunggal. Skema perancangan PLTS on grid dan off grid di BNSP bisa menjadi target uji. Simpan setiap hasil latihan sebagai portofolio.",
-    "en": "Practise estimating kWh output, shading analysis, module layout and single-line diagrams. BNSP's on-grid and off-grid solar design schemes make good exam targets. Keep every exercise in a portfolio.",
-    "zh": "练习估算发电量、遮挡分析、组件布局和绘制单线图。BNSP的并网与离网光伏设计认证可作为考核目标。把每次练习存入作品集。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "BNSP, LSP Energi Terbarukan",
-     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
-     "tanggal": "2026-11-08"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Kalkulator PLTS atap",
-      "en": "Rooftop solar calculator",
-      "zh": "屋顶光伏计算器"
-     },
-     "href": "/alat"
-    }
-   ]
-  },
-  {
-   "n": 6,
-   "k": "karbon-cbam",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Belajar menghitung emisi karbon dan CBAM",
-    "en": "Learn carbon accounting and CBAM",
-    "zh": "学习碳核算与CBAM"
-   },
-   "isi": {
-    "id": "CBAM Uni Eropa masuk tahap penuh sejak 1 Januari 2026 untuk semen, besi dan baja, aluminium, pupuk, listrik, dan hidrogen. Yang dihitung adalah emisi yang melekat pada barang impor. Pelajari juga ISO 14064 dan cara pemantauan, pelaporan, serta verifikasi (MRV) untuk inventaris emisi perusahaan.",
-    "en": "The EU CBAM entered its definitive phase on 1 January 2026 for cement, iron and steel, aluminium, fertilisers, electricity and hydrogen. It counts emissions embedded in imported goods. Also learn ISO 14064 and monitoring, reporting and verification (MRV) for company inventories.",
-    "zh": "欧盟CBAM自2026年1月1日起进入正式阶段，涵盖水泥、钢铁、铝、化肥、电力和氢，核算进口货物的隐含排放。同时应学习ISO 14064以及企业排放清单的监测、报告与核查（MRV）。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "CBAM hanya berlaku untuk barang di sektor tertentu dan menghitung emisi melekat pada barang, bukan seluruh Cakupan 1 sampai 3 perusahaan.",
-    "en": "CBAM applies only to goods in specific sectors and counts embedded emissions, not a company's full Scope 1 to 3.",
-    "zh": "CBAM仅适用于特定行业的货物，核算其隐含排放，而非企业全部范围一至三排放。"
-   },
-   "sumber": [
-    {
-     "nama": "Komisi Eropa, Carbon Border Adjustment Mechanism",
-     "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Karbon dan CBAM",
-      "en": "Carbon and CBAM",
-      "zh": "碳与CBAM"
-     },
-     "href": "/karbon"
-    }
-   ]
-  },
-  {
-   "n": 7,
-   "k": "k3-listrik-ketinggian",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "K3 listrik dan kerja di ketinggian",
-    "en": "Electrical and work-at-height safety",
-    "zh": "电气与高空作业安全"
-   },
-   "isi": {
-    "id": "Pemasangan PLTS atap dan turbin angin berarti bekerja di ketinggian dan di dekat arus listrik. Permenaker 9/2016 mengatur K3 pekerjaan pada ketinggian, termasuk syarat kompetensi pekerja. Minta pelatihan, alat pelindung diri, dan prosedur isolasi listrik sebelum naik ke atap.",
-    "en": "Rooftop solar and wind work means working at height and near live circuits. Manpower Ministry Regulation 9/2016 governs work-at-height safety, including worker competency. Insist on training, protective equipment and electrical isolation procedures before climbing.",
-    "zh": "屋顶光伏和风电作业意味着高空且靠近带电线路。人力部第9/2016号条例规定高空作业安全及人员资质。上屋顶前应要求培训、防护装备和断电隔离程序。"
-   },
-   "periksa": "sesuai",
-   "catatan": {
-    "id": "Permenaker 11/2026 mencabut sebagian aturan ini: Pasal 1 angka 14 dan Pasal 29 ayat (3). Ketentuan lainnya tetap berlaku menurut basis data BPK.",
-    "en": "Manpower Ministry Regulation 11/2026 revoked parts of this rule: Article 1 point 14 and Article 29 paragraph (3). The rest remains in force according to the BPK database.",
-    "zh": "人力部第11/2026号条例废止了该规定的部分内容：第1条第14项和第29条第(3)款。据BPK数据库，其余条款仍有效。"
-   },
-   "sumber": [
-    {
-     "nama": "Permenaker 9/2016 K3 Pekerjaan pada Ketinggian",
-     "url": "https://peraturan.bpk.go.id/Details/146109/permenaker-no-9-tahun-2016",
-     "tanggal": "2016-03-10"
+      "k": "belajar",
+      "nama": {
+        "id": "Pelatihan dan kampus",
+        "en": "Training and campus",
+        "zh": "培训与校园"
+      }
     },
     {
-     "nama": "Permenaker 11/2026, daftar ketentuan yang dicabut (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026",
-     "tanggal": "2026"
+      "k": "karier",
+      "nama": {
+        "id": "Strategi karier",
+        "en": "Career strategy",
+        "zh": "职业规划"
+      }
     }
-   ],
-   "tautan": [
+  ],
+  "butir": [
     {
-     "label": {
-      "id": "Cari peraturan",
-      "en": "Search regulations",
-      "zh": "查询法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 8,
-   "k": "keahlian-baterai",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Keahlian penyimpanan energi baterai",
-    "en": "Battery storage skills",
-    "zh": "电池储能技能"
-   },
-   "isi": {
-    "id": "RUPTL 2025 sampai 2034 memuat 10,3 GW penyimpanan: baterai 6,0 GW dan PLTA pompa 4,3 GW. Untuk baterai diperkirakan terbuka 68.193 pekerjaan. Pelajari sistem manajemen baterai, inverter hybrid, dan proteksi panas.",
-    "en": "The 2025 to 2034 PLN plan (RUPTL) includes 10.3 GW of storage: 6.0 GW of batteries and 4.3 GW of pumped hydro. Battery storage is estimated at 68,193 jobs. Learn battery management systems, hybrid inverters and thermal protection.",
-    "zh": "2025至2034年电力规划（RUPTL）含10.3吉瓦储能：电池6.0吉瓦、抽水蓄能4.3吉瓦。电池储能预计带来68,193个岗位。应学习电池管理系统、混合逆变器和热防护。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Baterai di RUPTL adalah 6,0 GW, bukan rentang 4,3 sampai 6,0 GW. Angka 4,3 GW adalah PLTA pompa.",
-    "en": "Batteries in the plan are 6.0 GW, not a 4.3 to 6.0 GW range; 4.3 GW is pumped hydro.",
-    "zh": "规划中电池为6.0吉瓦，而非4.3至6.0吉瓦区间；4.3吉瓦是抽水蓄能。"
-   },
-   "sumber": [
-    {
-     "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
-     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
-     "tanggal": "2025-06-19"
+      "n": 1,
+      "k": "skttk",
+      "tema": "sertifikasi",
+      "judul": {
+        "id": "Sertifikat kompetensi ketenagalistrikan wajib",
+        "en": "Electricity competency certificate is mandatory",
+        "zh": "电力从业能力证书是强制要求"
+      },
+      "isi": {
+        "id": "UU 30/2009 Pasal 44 ayat 6 mewajibkan setiap tenaga teknik dalam usaha ketenagalistrikan memiliki sertifikat kompetensi. Uji kompetensinya mengacu pada SKTTK (Standar Kompetensi Tenaga Teknik Ketenagalistrikan) dan dilakukan lembaga sertifikasi kompetensi terakreditasi. Sebelum melamar ke perusahaan instalasi atau inspeksi, periksa apakah sertifikat Anda tercatat di siujang.esdm.go.id.",
+        "en": "Article 44(6) of Law 30/2009 requires every technical worker in electricity businesses to hold a competency certificate. The test follows SKTTK (the national electrical technician competency standard) and is run by an accredited certification body. Before applying to installation or inspection firms, check that your certificate is recorded at siujang.esdm.go.id.",
+        "zh": "第30/2009号法律第44条第6款要求电力行业的每名技术人员持有能力证书。考核依据SKTTK（电力技术人员能力标准），由经认可的认证机构实施。应聘安装或检验企业前，请确认您的证书已在siujang.esdm.go.id登记。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "SKTTK adalah standar kompetensi, bukan nama sertifikatnya. Syarat pendaftaran di SIUJANG untuk pengurusan SBUJPTL atau IUJPTL belum kami verifikasi.",
+        "en": "SKTTK is the competency standard, not the name of the certificate. The SIUJANG registration requirement for business licences has not been verified.",
+        "zh": "SKTTK是能力标准而非证书名称。为办理经营许可而须在SIUJANG登记的要求尚未核实。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
+          "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
+          "tanggal": "2018-09-03"
+        },
+        {
+          "nama": "UU 30/2009 Ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/38767",
+          "tanggal": "2009-09-23"
+        },
+        {
+          "nama": "Permen ESDM 6/2021 Standardisasi Kompetensi Tenaga Teknik",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No%206%20Tahun%202021%20tentang%20SKTTK_salinan-1.pdf",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari peraturan",
+            "en": "Search regulations",
+            "zh": "查询法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
     },
     {
-     "nama": "Kontan, diberitakan: penyimpanan 10,3 GW di RUPTL",
-     "url": "https://industri.kontan.co.id/news/plts-dan-bess-bakal-jadi-andalan-pln-capai-target-ruptl-hingga-dedieselisasi",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baterai dan kendaraan listrik",
-      "en": "Batteries and EVs",
-      "zh": "电池与电动车"
-     },
-     "href": "/baterai-ev"
-    }
-   ]
-  },
-  {
-   "n": 9,
-   "k": "limbah-b3",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Pengelolaan limbah B3 untuk posisi K3 dan ESG",
-    "en": "Hazardous waste handling for HSE and ESG roles",
-    "zh": "面向HSE与ESG岗位的危险废物管理"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, aki dan baterai bekas termasuk limbah B3 (bahan berbahaya dan beracun). Pelajari cara menyimpan, mencatat, dan menyerahkannya ke pengangkut berizin. Serah terimanya dicatat lewat Festronik, yaitu manifes elektronik. Pelaporan limbah dijadwalkan pindah ke SPEED 2.0 mulai 1 Januari 2027, dengan masa transisi.",
-    "en": "According to METI material, used batteries are hazardous (B3) waste. Learn storage, record keeping and handover to licensed transporters. Handover is recorded in Festronik, the electronic manifest. Waste reporting is scheduled to move to SPEED 2.0 from 1 January 2027, with a transition period.",
-    "zh": "根据METI材料，废旧蓄电池属于危险废物（B3）。应学习储存、记录及移交持证运输方。交接通过电子联单Festronik登记。废物申报计划自2027年1月1日起转入SPEED 2.0，并设过渡期。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Festronik dan jadwal SPEED 2.0 sudah kami baca di sumber resmi. Yang belum terbaca adalah daftar kode limbah untuk aki dan baterai di Lampiran IX PP 22/2021.",
-    "en": "Festronik and the SPEED 2.0 schedule were read in official sources. The waste code list for batteries in Annex IX of Government Regulation 22/2021 was not.",
-    "zh": "Festronik与SPEED 2.0时间表已在官方来源中读到；第22/2021号政府条例附件九中的电池废物代码表尚未读到。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen LHK 6/2021 tentang Pengelolaan Limbah B3 (salinan Pemkab Pemalang)",
-     "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
-     "tanggal": "2021-04-01"
+      "n": 2,
+      "k": "lsp-ebtke",
+      "tema": "sertifikasi",
+      "judul": {
+        "id": "Uji kompetensi BNSP lewat LSP bidang energi terbarukan",
+        "en": "BNSP competency tests through energy certification bodies",
+        "zh": "通过能源类认证机构参加BNSP考核"
+      },
+      "isi": {
+        "id": "LSP EBTKE Indonesia tercatat di BNSP sebagai LSP pihak ketiga berstatus aktif, dengan skema seperti auditor energi, manajer energi, dan panas bumi. LSP lain juga punya skema surya, mikrohidro, dan bayu. Cek status lisensi dan daftar skema di situs BNSP sebelum membayar.",
+        "en": "BNSP lists LSP EBTKE Indonesia as an active third-party certification body with schemes such as energy auditor, energy manager and geothermal. Other bodies also offer solar, micro-hydro and wind schemes. Check licence status and schemes on the BNSP site before paying.",
+        "zh": "BNSP将LSP EBTKE Indonesia列为有效的第三方认证机构，项目包括能源审计师、能源经理和地热等。其他机构还提供光伏、微水电和风电项目。缴费前请在BNSP网站核对许可状态和项目清单。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "BNSP, LSP EBTKE Indonesia",
+          "url": "https://bnsp.go.id/lsp/ebtke-indonesia",
+          "tanggal": "2026-11-08"
+        },
+        {
+          "nama": "BNSP, LSP Energi Terbarukan",
+          "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+          "tanggal": "2026-11-08"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Peta kerja hijau",
+            "en": "Green jobs map",
+            "zh": "绿色就业地图"
+          },
+          "href": "/kerja"
+        }
+      ]
     },
     {
-     "nama": "Kementerian Lingkungan Hidup, SPEED 2.0 siap diluncurkan 2027",
-     "url": "https://kemenlh.go.id/news/detail/satu-platform-untuk-pelaporan-limbah-nasional-speed-20-siap-diluncurkan-2027",
-     "tanggal": "2026-12-11"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari peraturan",
-      "en": "Search regulations",
-      "zh": "查询法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 10,
-   "k": "literasi-regulasi",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Kenali aturan energi utama",
-    "en": "Know the core energy regulations",
-    "zh": "熟悉主要能源法规"
-   },
-   "isi": {
-    "id": "Mulai dari empat aturan: Permen ESDM 2/2024 (PLTS atap), Perpres 112/2022 (percepatan energi terbarukan), Permen ESDM 5/2025 (perjanjian jual beli listrik), dan Permen ESDM 11/2024 (produk dalam negeri). Baca teks resminya dan cek perubahannya: revisi Perpres 112 diberitakan masih harmonisasi pada Desember 2026.",
-    "en": "Start with four rules: Ministerial Regulation 2/2024 (rooftop solar), Presidential Regulation 112/2022 (renewable acceleration), 5/2025 (power purchase agreements) and 11/2024 (local content). Read the official texts and check whether they have been amended or repealed. A revision of Perpres 112 was reported to be in harmonisation in December 2026.",
-    "zh": "从四项法规入手：能矿部第2/2024号（屋顶光伏）、第112/2022号总统条例（加速可再生能源）、第5/2025号（购电协议）和第11/2024号（本地成分）。阅读官方文本并确认是否已修订或废止。据报道，第112号总统条例的修订在2026年12月仍处于协调阶段。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 PLTS Atap",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-29"
+      "n": 3,
+      "k": "sertifikasi-plts",
+      "tema": "sertifikasi",
+      "judul": {
+        "id": "Sertifikasi pemasang dan perancang PLTS",
+        "en": "Certification for solar installers and designers",
+        "zh": "光伏安装与设计人员认证"
+      },
+      "isi": {
+        "id": "Acuan kompetensi pemasangan PLTS atap adalah SKKNI 138 dan 166 Tahun 2019. Di BNSP ada skema pelaksana pemasangan, pemeliharaan, operator, inspektur, dan perancang PLTS on grid maupun off grid. Pilih skema sesuai pekerjaan Anda, lalu siapkan bukti latihan memasang modul, merangkai DC, dan menghubungkan inverter.",
+        "en": "Rooftop solar competency follows national work standards SKKNI 138 and 166 of 2019. BNSP lists installer, maintenance, operator, inspector and on-grid or off-grid design schemes. Pick the scheme that matches your job and prepare evidence of module mounting, DC wiring and inverter connection practice.",
+        "zh": "屋顶光伏能力依据2019年第138号和166号国家工作能力标准（SKKNI）。BNSP设有安装、维护、运行、检验以及并网和离网设计等项目。按岗位选择项目，并准备组件安装、直流接线和逆变器连接的实操证明。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Kemnaker, program pelatihan PLTS atap (SKKNI 138 dan 166 Tahun 2019)",
+          "url": "https://proglat-assets.kemnaker.go.id/programs/dffd6deb-198a-4009-9646-7c0a91cd44cc/664d79a481f47.pdf",
+          "tanggal": "2019"
+        },
+        {
+          "nama": "BNSP, LSP Energi Terbarukan",
+          "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+          "tanggal": "2026-11-08"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Halaman surya",
+            "en": "Solar page",
+            "zh": "太阳能专页"
+          },
+          "href": "/surya"
+        }
+      ]
     },
     {
-     "nama": "Perpres 112/2022",
-     "url": "https://peraturan.bpk.go.id/Details/225308",
-     "tanggal": "2022-09-13"
+      "n": 4,
+      "k": "auditor-manajer-energi",
+      "tema": "sertifikasi",
+      "judul": {
+        "id": "Auditor energi dan manajer energi untuk industri",
+        "en": "Energy auditors and energy managers for industry",
+        "zh": "工业能源审计师与能源经理"
+      },
+      "isi": {
+        "id": "PP 33/2023 mewajibkan pengguna energi besar menjalankan manajemen energi, sehingga manajer energi dan auditor energi bersertifikat dibutuhkan. Skema keduanya tersedia di beberapa LSP berlisensi BNSP. Tugasnya meliputi audit konsumsi, menghitung peluang hemat, dan menyusun rencana efisiensi pabrik.",
+        "en": "Government Regulation 33/2023 requires large energy users to run energy management, which creates demand for certified energy managers and auditors. Several BNSP-licensed bodies offer both schemes. The work covers consumption audits, savings estimates and plant efficiency plans.",
+        "zh": "第33/2023号政府条例要求用能大户实施能源管理，因此需要持证的能源经理和审计师。多家BNSP许可机构提供这两类认证。工作包括能耗审计、节能测算和工厂能效规划。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PP 33/2023 Konservasi Energi",
+          "url": "https://peraturan.bpk.go.id/Details/252083",
+          "tanggal": "2023-06-16"
+        },
+        {
+          "nama": "BNSP, LSP EBTKE Indonesia",
+          "url": "https://bnsp.go.id/lsp/ebtke-indonesia",
+          "tanggal": "2026-11-08"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari peraturan",
+            "en": "Search regulations",
+            "zh": "查询法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
     },
     {
-     "nama": "Permen ESDM 5/2025 Perjanjian Jual Beli Tenaga Listrik",
-     "url": "https://peraturan.bpk.go.id/Details/317619",
-     "tanggal": "2025-02-27"
+      "n": 5,
+      "k": "simulasi-plts",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Kuasai perancangan dan simulasi PLTS",
+        "en": "Master solar design and simulation",
+        "zh": "掌握光伏设计与仿真"
+      },
+      "isi": {
+        "id": "Latih diri menghitung perkiraan produksi kWh, menganalisis bayangan, menyusun tata letak modul, dan menggambar diagram garis tunggal. Skema perancangan PLTS on grid dan off grid di BNSP bisa menjadi target uji. Simpan setiap hasil latihan sebagai portofolio.",
+        "en": "Practise estimating kWh output, shading analysis, module layout and single-line diagrams. BNSP's on-grid and off-grid solar design schemes make good exam targets. Keep every exercise in a portfolio.",
+        "zh": "练习估算发电量、遮挡分析、组件布局和绘制单线图。BNSP的并网与离网光伏设计认证可作为考核目标。把每次练习存入作品集。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "BNSP, LSP Energi Terbarukan",
+          "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+          "tanggal": "2026-11-08"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kalkulator PLTS atap",
+            "en": "Rooftop solar calculator",
+            "zh": "屋顶光伏计算器"
+          },
+          "href": "/alat"
+        }
+      ]
     },
     {
-     "nama": "Permen ESDM 11/2024 Produk Dalam Negeri Ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/296563/permen-esdm-no-11-tahun-2024",
-     "tanggal": "2024"
+      "n": 6,
+      "k": "karbon-cbam",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Belajar menghitung emisi karbon dan CBAM",
+        "en": "Learn carbon accounting and CBAM",
+        "zh": "学习碳核算与CBAM"
+      },
+      "isi": {
+        "id": "CBAM Uni Eropa masuk tahap penuh sejak 1 Januari 2026 untuk semen, besi dan baja, aluminium, pupuk, listrik, dan hidrogen. Yang dihitung adalah emisi yang melekat pada barang impor. Pelajari juga ISO 14064 dan cara pemantauan, pelaporan, serta verifikasi (MRV) untuk inventaris emisi perusahaan.",
+        "en": "The EU CBAM entered its definitive phase on 1 January 2026 for cement, iron and steel, aluminium, fertilisers, electricity and hydrogen. It counts emissions embedded in imported goods. Also learn ISO 14064 and monitoring, reporting and verification (MRV) for company inventories.",
+        "zh": "欧盟CBAM自2026年1月1日起进入正式阶段，涵盖水泥、钢铁、铝、化肥、电力和氢，核算进口货物的隐含排放。同时应学习ISO 14064以及企业排放清单的监测、报告与核查（MRV）。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "CBAM hanya berlaku untuk barang di sektor tertentu dan menghitung emisi melekat pada barang, bukan seluruh Cakupan 1 sampai 3 perusahaan.",
+        "en": "CBAM applies only to goods in specific sectors and counts embedded emissions, not a company's full Scope 1 to 3.",
+        "zh": "CBAM仅适用于特定行业的货物，核算其隐含排放，而非企业全部范围一至三排放。"
+      },
+      "sumber": [
+        {
+          "nama": "Komisi Eropa, Carbon Border Adjustment Mechanism",
+          "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism_en",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Karbon dan CBAM",
+            "en": "Carbon and CBAM",
+            "zh": "碳与CBAM"
+          },
+          "href": "/karbon"
+        }
+      ]
     },
     {
-     "nama": "CNBC Indonesia, diberitakan: status Perpres PLTS 100 GWp dan revisi Perpres 112",
-     "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir",
-     "tanggal": "2026-12-22"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari peraturan",
-      "en": "Search regulations",
-      "zh": "查询法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 11,
-   "k": "keuangan-proyek",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Keuangan proyek hijau untuk jalur non-teknis",
-    "en": "Green project finance for non-technical paths",
-    "zh": "非技术路线的绿色项目融资"
-   },
-   "isi": {
-    "id": "Pelajari analisis kelayakan, arus kas, struktur perjanjian jual beli listrik, dan skema tanpa modal awal di sisi pelanggan. Permen ESDM 5/2025 adalah bahan baca wajib untuk kontrak pembangkit energi terbarukan dengan PLN. Latih dengan membuat model kelayakan satu proyek kecil.",
-    "en": "Study feasibility analysis, cash flows, power purchase structures and zero upfront cost models for customers. Ministerial Regulation 5/2025 is essential reading for renewable power contracts with PLN. Practise by building a feasibility model for one small project.",
-    "zh": "学习可行性分析、现金流、购电协议结构以及客户零首付模式。能矿部第5/2025号条例是与PLN签订可再生能源购电合同的必读文件。可为一个小项目建立财务模型加以练习。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 Perjanjian Jual Beli Tenaga Listrik",
-     "url": "https://peraturan.bpk.go.id/Details/317619",
-     "tanggal": "2025-02-27"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Halaman investasi",
-      "en": "Investment page",
-      "zh": "投资专页"
-     },
-     "href": "/investasi"
-    }
-   ]
-  },
-  {
-   "n": 12,
-   "k": "smart-grid-scada",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Dasar smart grid dan SCADA",
-    "en": "Smart grid and SCADA basics",
-    "zh": "智能电网与SCADA基础"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, engineer operasi dan perawatan serta operator pembangkit perlu akrab dengan pemantauan jarak jauh (IoT dan SCADA) dan analisis gangguan. Mulai dari membaca data inverter, alarm, dan kurva beban, lalu pelajari protokol komunikasi yang dipakai di tempat kerja Anda.",
-    "en": "According to METI material, operations and maintenance engineers and plant operators should know remote monitoring (IoT and SCADA) and fault analysis. Start with inverter data, alarms and load curves, then learn the protocols used at your workplace.",
-    "zh": "根据METI材料，运维工程师和电站运行人员应熟悉远程监控（物联网与SCADA）和故障分析。可从逆变器数据、告警和负荷曲线入手，再学习工作场所使用的通信协议。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Halaman jaringan",
-      "en": "Grid page",
-      "zh": "电网专页"
-     },
-     "href": "/jaringan"
-    }
-   ]
-  },
-  {
-   "n": 13,
-   "k": "komunikasi-klien",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Komunikasi teknis dan konsultasi klien",
-    "en": "Technical communication and client consulting",
-    "zh": "技术沟通与客户咨询"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, engineer penjualan perlu mengubah data tagihan PLN menjadi usulan penghematan dan titik balik modal yang mudah dipahami. Latih dengan satu halaman ringkasan: pemakaian sekarang, perkiraan penghematan, biaya, waktu balik modal, dan asumsinya.",
-    "en": "According to METI material, sales engineers need to turn PLN bill data into a clear savings and payback proposal. Practise with a one-page summary: current use, estimated savings, cost, payback period and assumptions.",
-    "zh": "根据METI材料，售前工程师需把PLN电费数据转化为清晰的节费与回本方案。可练习撰写一页摘要：现用电量、预计节省、成本、回本期及假设。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Biaya listrik dan kalkulator",
-      "en": "Calculators",
-      "zh": "计算器"
-     },
-     "href": "/alat"
-    }
-   ]
-  },
-  {
-   "n": 14,
-   "k": "rantai-pasok-qc",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Rantai pasok dan pemeriksaan mutu",
-    "en": "Supply chain and quality checks",
-    "zh": "供应链与质量检查"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, pemeriksa vendor perlu mencocokkan sertifikat SNI IEC 61215, pabrik yang tercantum dalam cakupannya, dan dokumen TKDN. Cocokkan nomor, tipe modul, dan masa berlaku langsung ke penerbitnya. SNI ini wajib untuk modul silikon kristalin menurut Permen ESDM 2/2021. Permen ESDM 11/2024 mengatur penggunaan produk dalam negeri di proyek ketenagalistrikan.",
-    "en": "According to METI material: Vendor auditors should match SNI IEC 61215 certificates, the factories covered and local content (TKDN) documents. Verify number, module type and validity with the issuer. This SNI is mandatory for crystalline silicon modules under Energy Ministry Regulation 2/2021. Ministerial Regulation 11/2024 governs local content in power projects.",
-    "zh": "根据METI材料，供应商审核人员应核对SNI IEC 61215证书、认证覆盖的工厂和本地成分（TKDN）文件，并向发证机构核实编号、组件型号和有效期。依据能矿部第2/2021号条例，该SNI对晶体硅组件为强制标准。能矿部第11/2024号条例规定电力项目的本地成分。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, penerapan SNI modul silikon kristalin (Permen ESDM 2/2021)",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/penerapan-sni-silikon-kristalin-jaminan-kualitas-produk-plts",
-     "tanggal": "2021-09-06"
+      "n": 7,
+      "k": "k3-listrik-ketinggian",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "K3 listrik dan kerja di ketinggian",
+        "en": "Electrical and work-at-height safety",
+        "zh": "电气与高空作业安全"
+      },
+      "isi": {
+        "id": "Pemasangan PLTS atap dan turbin angin berarti bekerja di ketinggian dan di dekat arus listrik. Permenaker 9/2016 mengatur K3 pekerjaan pada ketinggian, termasuk syarat kompetensi pekerja. Minta pelatihan, alat pelindung diri, dan prosedur isolasi listrik sebelum naik ke atap.",
+        "en": "Rooftop solar and wind work means working at height and near live circuits. Manpower Ministry Regulation 9/2016 governs work-at-height safety, including worker competency. Insist on training, protective equipment and electrical isolation procedures before climbing.",
+        "zh": "屋顶光伏和风电作业意味着高空且靠近带电线路。人力部第9/2016号条例规定高空作业安全及人员资质。上屋顶前应要求培训、防护装备和断电隔离程序。"
+      },
+      "periksa": "sesuai",
+      "catatan": {
+        "id": "Permenaker 11/2026 mencabut sebagian aturan ini: Pasal 1 angka 14 dan Pasal 29 ayat (3). Ketentuan lainnya tetap berlaku menurut basis data BPK.",
+        "en": "Manpower Ministry Regulation 11/2026 revoked parts of this rule: Article 1 point 14 and Article 29 paragraph (3). The rest remains in force according to the BPK database.",
+        "zh": "人力部第11/2026号条例废止了该规定的部分内容：第1条第14项和第29条第(3)款。据BPK数据库，其余条款仍有效。"
+      },
+      "sumber": [
+        {
+          "nama": "Permenaker 9/2016 K3 Pekerjaan pada Ketinggian",
+          "url": "https://peraturan.bpk.go.id/Details/146109/permenaker-no-9-tahun-2016",
+          "tanggal": "2016-03-10"
+        },
+        {
+          "nama": "Permenaker 11/2026, daftar ketentuan yang dicabut (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/351282/permenaker-no-11-tahun-2026",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari peraturan",
+            "en": "Search regulations",
+            "zh": "查询法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
     },
     {
-     "nama": "Permen ESDM 11/2024 Produk Dalam Negeri Ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/296563/permen-esdm-no-11-tahun-2024",
-     "tanggal": "2024"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Produk dalam negeri dan industri",
-      "en": "Local industry",
-      "zh": "本地产业"
-     },
-     "href": "/industri"
-    }
-   ]
-  },
-  {
-   "n": 15,
-   "k": "hidrogen-bioenergi",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Hidrogen hijau dan bioenergi untuk jangka menengah",
-    "en": "Green hydrogen and bioenergy for the medium term",
-    "zh": "中期方向：绿氢与生物能源"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, untuk jangka menengah, pelajari elektrolisis air, keselamatan gas hidrogen, co-firing biomassa, dan produksi biogas. BNSP sudah mencatat skema pemasangan instalasi biogas dan operasi biodigester. Jangan menunggu lowongan banyak: mulai dari proyek kampus atau magang.",
-    "en": "According to METI material: For the medium term, study water electrolysis, hydrogen safety, biomass co-firing and biogas production. BNSP already lists biogas installation and biodigester operation schemes. Do not wait for many vacancies: start with campus projects or internships.",
-    "zh": "根据METI材料，中期可学习水电解、氢气安全、生物质掺烧和沼气生产。BNSP已设有沼气装置安装和沼气池运行认证。不必等大量岗位出现，可从校园项目或实习开始。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Rentang waktu 2026 sampai 2040 adalah pandangan bahan METI, belum ada sumber resminya.",
-    "en": "The 2026 to 2040 time frame is METI's view without an official source.",
-    "zh": "2026至2040年的时间框架为METI观点，无官方来源。"
-   },
-   "sumber": [
-    {
-     "nama": "BNSP, LSP Energi Terbarukan",
-     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
-     "tanggal": "2026-11-08"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hidrogen",
-      "en": "Hydrogen",
-      "zh": "氢能"
-     },
-     "href": "/hidrogen"
+      "n": 8,
+      "k": "keahlian-baterai",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Keahlian penyimpanan energi baterai",
+        "en": "Battery storage skills",
+        "zh": "电池储能技能"
+      },
+      "isi": {
+        "id": "RUPTL 2025 sampai 2034 memuat 10,3 GW penyimpanan: baterai 6,0 GW dan PLTA pompa 4,3 GW. Untuk baterai diperkirakan terbuka 68.193 pekerjaan. Pelajari sistem manajemen baterai, inverter hybrid, dan proteksi panas.",
+        "en": "The 2025 to 2034 PLN plan (RUPTL) includes 10.3 GW of storage: 6.0 GW of batteries and 4.3 GW of pumped hydro. Battery storage is estimated at 68,193 jobs. Learn battery management systems, hybrid inverters and thermal protection.",
+        "zh": "2025至2034年电力规划（RUPTL）含10.3吉瓦储能：电池6.0吉瓦、抽水蓄能4.3吉瓦。电池储能预计带来68,193个岗位。应学习电池管理系统、混合逆变器和热防护。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Baterai di RUPTL adalah 6,0 GW, bukan rentang 4,3 sampai 6,0 GW. Angka 4,3 GW adalah PLTA pompa.",
+        "en": "Batteries in the plan are 6.0 GW, not a 4.3 to 6.0 GW range; 4.3 GW is pumped hydro.",
+        "zh": "规划中电池为6.0吉瓦，而非4.3至6.0吉瓦区间；4.3吉瓦是抽水蓄能。"
+      },
+      "sumber": [
+        {
+          "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
+          "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
+          "tanggal": "2025-06-19"
+        },
+        {
+          "nama": "Kontan, diberitakan: penyimpanan 10,3 GW di RUPTL",
+          "url": "https://industri.kontan.co.id/news/plts-dan-bess-bakal-jadi-andalan-pln-capai-target-ruptl-hingga-dedieselisasi",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai dan kendaraan listrik",
+            "en": "Batteries and EVs",
+            "zh": "电池与电动车"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Bioenergi",
-      "en": "Bioenergy",
-      "zh": "生物能源"
-     },
-     "href": "/bioenergi"
-    }
-   ]
-  },
-  {
-   "n": 16,
-   "k": "bahasa-inggris",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Bahasa Inggris teknis",
-    "en": "Technical English",
-    "zh": "专业英语"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, bahasa Inggris diperlukan untuk membaca lembar data komponen, standar IEC, kontrak lintas negara, dan melamar di perusahaan multinasional. Biasakan membaca satu lembar data modul atau inverter tiap pekan dan catat istilah barunya.",
-    "en": "According to METI material, English is needed for component datasheets, IEC standards, cross-border contracts and multinational employers. Read one module or inverter datasheet a week and note new terms.",
-    "zh": "根据METI材料，阅读元件数据表、IEC标准、跨国合同以及应聘跨国公司都需要英语。每周阅读一份组件或逆变器数据表并记录新术语。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 17,
-   "k": "transisi-berkeadilan",
-   "tema": "keterampilan",
-   "judul": {
-    "id": "Transisi berkeadilan dan pelibatan warga",
-    "en": "Just transition and community engagement",
-    "zh": "公正转型与社区参与"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, peran hubungan masyarakat dan ESG memerlukan kemampuan bernegosiasi, menangani penolakan warga, dan melibatkan desa serta BUMDes. Latih dengar pendapat warga, catat kekhawatiran, dan laporkan tindak lanjutnya secara terbuka.",
-    "en": "According to METI material, community relations and ESG roles need negotiation skills, handling local objections and involving villages and village enterprises. Practise hearings, record concerns and report follow-up openly.",
-    "zh": "根据METI材料，社区关系和ESG岗位需要谈判、处理当地异议以及让村庄和村属企业参与的能力。练习听取意见、记录关切并公开反馈后续处理。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daerah terdampak transisi",
-      "en": "Transition regions",
-      "zh": "转型受影响地区"
-     },
-     "href": "/transisi-pltu"
-    }
-   ]
-  },
-  {
-   "n": 18,
-   "k": "solar-engineer",
-   "tema": "peran",
-   "judul": {
-    "id": "Solar PV engineer dan site supervisor",
-    "en": "Solar PV engineer and site supervisor",
-    "zh": "光伏工程师与现场主管"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, tugasnya survei, desain, mengawasi konstruksi, komisioning, dan membantu pengurusan NIDI serta SLO. BNSP mencatat skema surveyor, perancang, dan inspektur PLTS. Siapkan contoh laporan survei atap dan diagram garis tunggal saat melamar.",
-    "en": "According to METI material: The job covers survey, design, construction supervision, commissioning and helping obtain the installation ID (NIDI) and operation worthiness certificate (SLO). BNSP lists solar surveyor, design and inspector schemes. Bring a sample roof survey and single-line diagram.",
-    "zh": "根据METI材料，职责包括勘察、设计、施工监督、调试，并协助办理安装识别号（NIDI）和运行合格证（SLO）。BNSP设有光伏勘察、设计和检验认证。应聘时可带屋顶勘察报告和单线图样例。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Uraian tugas berasal dari bahan METI; yang terlihat di daftar BNSP hanya nama skema sertifikasinya.",
-    "en": "The duties come from METI material; the BNSP list only shows scheme names.",
-    "zh": "职责描述来自METI材料；BNSP名录仅列出认证项目名称。"
-   },
-   "sumber": [
-    {
-     "nama": "BNSP, LSP Energi Terbarukan",
-     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
-     "tanggal": "2026-11-08"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Halaman surya",
-      "en": "Solar page",
-      "zh": "太阳能专页"
-     },
-     "href": "/surya"
-    }
-   ]
-  },
-  {
-   "n": 19,
-   "k": "project-manager",
-   "tema": "peran",
-   "judul": {
-    "id": "Project engineer dan project manager",
-    "en": "Project engineer and project manager",
-    "zh": "项目工程师与项目经理"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, peran ini mengelola jadwal, anggaran, kontraktor, dan kepatuhan izin, dari pengajuan kuota sampai pembangkit beroperasi (COD). Pelajari alur izin dan manajemen proyek, lalu catat proyek yang pernah Anda bantu beserta hasilnya.",
-    "en": "According to METI material, this role manages schedule, budget, contractors and permits, from quota application to commercial operation (COD). Learn permitting and project management and record projects you supported with their results.",
-    "zh": "根据METI材料，该岗位管理进度、预算、承包商和许可合规，从申请配额到投入商业运行（COD）。应学习许可流程和项目管理，并记录参与过的项目及成果。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Perizinan",
-      "en": "Permits",
-      "zh": "许可"
-     },
-     "href": "/perizinan"
-    }
-   ]
-  },
-  {
-   "n": 20,
-   "k": "om-technician",
-   "tema": "peran",
-   "judul": {
-    "id": "Teknisi operasi dan perawatan",
-    "en": "O&M technician and performance engineer",
-    "zh": "运维技术员与性能工程师"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, tugasnya menjaga pembangkit tetap tersedia, merawat berkala, dan memperbaiki inverter atau sistem. BNSP mencatat skema pemeliharaan PLTS serta operator PLTS dan mikrohidro. Biasakan menulis laporan gangguan: gejala, penyebab, tindakan, dan hasil.",
-    "en": "According to METI material: The job keeps plants available through routine maintenance and inverter or system troubleshooting. BNSP lists solar maintenance and solar and micro-hydro operator schemes. Get used to writing fault reports: symptom, cause, action and result.",
-    "zh": "根据METI材料，职责是通过定期维护和排查逆变器或系统故障保持电站可用。BNSP设有光伏维护以及光伏和微水电运行员认证。养成撰写故障报告的习惯：现象、原因、措施、结果。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Uraian tugas berasal dari bahan METI; yang terlihat di daftar BNSP hanya nama skema sertifikasinya.",
-    "en": "The duties come from METI material; the BNSP list only shows scheme names.",
-    "zh": "职责描述来自METI材料；BNSP名录仅列出认证项目名称。"
-   },
-   "sumber": [
-    {
-     "nama": "BNSP, LSP Energi Terbarukan",
-     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
-     "tanggal": "2026-11-08"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Peta kerja hijau",
-      "en": "Green jobs map",
-      "zh": "绿色就业地图"
-     },
-     "href": "/kerja"
-    }
-   ]
-  },
-  {
-   "n": 21,
-   "k": "esg-carbon",
-   "tema": "peran",
-   "judul": {
-    "id": "Spesialis ESG, karbon, dan keberlanjutan",
-    "en": "ESG, carbon and sustainability specialist",
-    "zh": "ESG、碳与可持续发展专员"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, peran ini menghitung emisi pabrik, mengelola pembelian sertifikat energi terbarukan (REC), menyiapkan laporan CBAM atau ISO 14064, dan menyusun laporan keberlanjutan tahunan. Mulai dengan menyusun inventaris emisi listrik satu gedung.",
-    "en": "According to METI material, this role calculates plant emissions, manages renewable energy certificate (REC) purchases, prepares CBAM or ISO 14064 reports and annual sustainability reports. Start with an electricity emissions inventory for one building.",
-    "zh": "根据METI材料，该岗位核算工厂排放、管理可再生能源证书（REC）采购、编制CBAM或ISO 14064报告及年度可持续发展报告。可先为一栋建筑编制用电排放清单。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Karbon dan CBAM",
-      "en": "Carbon and CBAM",
-      "zh": "碳与CBAM"
-     },
-     "href": "/karbon"
+      "n": 9,
+      "k": "limbah-b3",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Pengelolaan limbah B3 untuk posisi K3 dan ESG",
+        "en": "Hazardous waste handling for HSE and ESG roles",
+        "zh": "面向HSE与ESG岗位的危险废物管理"
+      },
+      "isi": {
+        "id": "Aki dan baterai bekas masuk daftar limbah B3 (bahan berbahaya dan beracun) di Lampiran IX PP 22/2021, kode A102d, kategori bahaya 1. Pelajari cara menyimpan, mencatat, dan menyerahkannya ke pengangkut yang berizin. Serah terimanya dicatat dengan manifes elektronik (Festronik) yang diatur Permen LHK 6/2021.",
+        "en": "Used accumulators and batteries are on the B3 (hazardous and toxic) waste list in Annex IX of Government Regulation PP 22/2021, code A102d, hazard category 1. Learn how to store, record and hand them over to a licensed transporter. The handover is recorded in the electronic manifest (Festronik) governed by Environment and Forestry Ministry Regulation 6/2021.",
+        "zh": "废蓄电池和电池列于政府条例 PP 22/2021 附件九的 B3（危险有毒）废物清单，代码 A102d，危险类别 1。请学习如何贮存、登记并移交给持证运输方。移交记录使用环境与林业部长条例 6/2021 规定的电子联单（Festronik）。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "JDIH BPK: PP 22/2021, Lampiran IX",
+          "url": "https://peraturan.bpk.go.id/Details/161852/pp-no-22-tahun-2021",
+          "tanggal": "2021-02-02"
+        },
+        {
+          "nama": "Pasal.id: Permen LHK 6/2021",
+          "url": "https://pasal.id/peraturan/permen/permen-lhk-no-6-tahun-2021",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari peraturan",
+            "en": "Search regulations",
+            "zh": "查询法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Listrik hijau",
-      "en": "Green power",
-      "zh": "绿电市场"
-     },
-     "href": "/pasar-listrik-hijau"
-    }
-   ]
-  },
-  {
-   "n": 22,
-   "k": "grid-engineer",
-   "tema": "peran",
-   "judul": {
-    "id": "Engineer integrasi jaringan dan listrik",
-    "en": "Grid integration and electrical engineer",
-    "zh": "电网接入与电气工程师"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, peran ini menganalisis dampak interkoneksi pembangkit energi terbarukan pada stabilitas jaringan dan merancang proteksi zero export serta anti islanding (inverter berhenti saat jaringan padam). Kuatkan dasar sistem tenaga dan studi aliran daya.",
-    "en": "According to METI material, this role studies how renewable connections affect grid stability and designs zero export and anti-islanding protection (inverters stop during grid outages). Strengthen power system basics and load flow studies.",
-    "zh": "根据METI材料，该岗位分析可再生能源并网对电网稳定的影响，设计零上网和防孤岛保护（电网停电时逆变器停机）。应夯实电力系统基础和潮流计算。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Halaman jaringan",
-      "en": "Grid page",
-      "zh": "电网专页"
-     },
-     "href": "/jaringan"
-    }
-   ]
-  },
-  {
-   "n": 23,
-   "k": "analis-kebijakan",
-   "tema": "peran",
-   "judul": {
-    "id": "Analis energi dan peneliti kebijakan",
-    "en": "Energy analyst and policy researcher",
-    "zh": "能源分析师与政策研究员"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, lowongannya ada di lembaga kajian, asosiasi seperti METI, AESI, dan APLSI, kementerian, atau konsultan. Isinya menganalisis kebijakan bauran energi dan dampak ekonomi. Tulis satu ulasan kebijakan bersumber sebagai contoh karya.",
-    "en": "According to METI material, employers include think tanks, associations such as METI, AESI and APLSI, ministries and consultancies. The work analyses energy mix policy and economic impact. Write one sourced policy brief as a work sample.",
-    "zh": "根据METI材料，雇主包括智库、METI、AESI、APLSI等协会、政府部门和咨询公司，工作是分析能源结构政策及经济影响。可撰写一份有出处的政策简报作为作品。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Direktori organisasi",
-      "en": "Organisation directory",
-      "zh": "机构名录"
-     },
-     "href": "/direktori"
+      "n": 10,
+      "k": "literasi-regulasi",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Kenali aturan energi utama",
+        "en": "Know the core energy regulations",
+        "zh": "熟悉主要能源法规"
+      },
+      "isi": {
+        "id": "Mulai dari empat aturan: Permen ESDM 2/2024 (PLTS atap), Perpres 112/2022 (percepatan energi terbarukan), Permen ESDM 5/2025 (perjanjian jual beli listrik), dan Permen ESDM 11/2024 (produk dalam negeri). Baca teks resminya dan cek perubahannya: revisi Perpres 112 diberitakan masih harmonisasi pada Desember 2026.",
+        "en": "Start with four rules: Ministerial Regulation 2/2024 (rooftop solar), Presidential Regulation 112/2022 (renewable acceleration), 5/2025 (power purchase agreements) and 11/2024 (local content). Read the official texts and check whether they have been amended or repealed. A revision of Perpres 112 was reported to be in harmonisation in December 2026.",
+        "zh": "从四项法规入手：能矿部第2/2024号（屋顶光伏）、第112/2022号总统条例（加速可再生能源）、第5/2025号（购电协议）和第11/2024号（本地成分）。阅读官方文本并确认是否已修订或废止。据报道，第112号总统条例的修订在2026年12月仍处于协调阶段。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 PLTS Atap",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-29"
+        },
+        {
+          "nama": "Perpres 112/2022",
+          "url": "https://peraturan.bpk.go.id/Details/225308",
+          "tanggal": "2022-09-13"
+        },
+        {
+          "nama": "Permen ESDM 5/2025 Perjanjian Jual Beli Tenaga Listrik",
+          "url": "https://peraturan.bpk.go.id/Details/317619",
+          "tanggal": "2025-02-27"
+        },
+        {
+          "nama": "Permen ESDM 11/2024 Produk Dalam Negeri Ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/296563/permen-esdm-no-11-tahun-2024",
+          "tanggal": "2024"
+        },
+        {
+          "nama": "CNBC Indonesia, diberitakan: status Perpres PLTS 100 GWp dan revisi Perpres 112",
+          "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir",
+          "tanggal": "2026-12-22"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari peraturan",
+            "en": "Search regulations",
+            "zh": "查询法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Insight",
-      "en": "Insight",
-      "zh": "洞察"
-     },
-     "href": "/insight"
-    }
-   ]
-  },
-  {
-   "n": 24,
-   "k": "business-development",
-   "tema": "peran",
-   "judul": {
-    "id": "Pengembangan bisnis energi terbarukan",
-    "en": "Renewable energy business development",
-    "zh": "可再生能源业务拓展"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, peran ini merancang tawaran perjanjian jual beli listrik atau tanpa modal awal untuk pelanggan komersial, mengurus kuota industri, dan membangun kemitraan dengan investor atau kawasan industri. Pelajari cara membaca profil beban dan kontrak.",
-    "en": "According to METI material, this role designs power purchase or zero upfront cost offers for commercial clients, secures industrial quotas and builds partnerships with investors or industrial estates. Learn to read load profiles and contracts.",
-    "zh": "根据METI材料，该岗位为工商业客户设计购电或零首付方案，争取工业配额，并与投资者或工业园区建立合作。应学会阅读负荷曲线和合同。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Kawasan industri",
-      "en": "Industrial estates",
-      "zh": "工业园区"
-     },
-     "href": "/kawasan"
-    }
-   ]
-  },
-  {
-   "n": 25,
-   "k": "kerja-panas-bumi",
-   "tema": "pasar",
-   "judul": {
-    "id": "Peluang kerja panas bumi",
-    "en": "Geothermal jobs",
-    "zh": "地热就业机会"
-   },
-   "isi": {
-    "id": "RUPTL 2025 sampai 2034 diperkirakan membuka 42.700 pekerjaan hijau di panas bumi (PLTP), dengan rencana tambahan 5,2 GW. Angka ini perkiraan sepanjang periode, bukan lowongan yang sedang dibuka. Siapkan sertifikasi panas bumi sesuai peran, misalnya operator, inspektur, atau ahli kebumian.",
-    "en": "The 2025 to 2034 PLN plan is estimated to create 42,700 green jobs in geothermal, with 5.2 GW of planned additions. This is a ten-year estimate, not current vacancies. Prepare the geothermal certificate that fits your role, such as operator, inspector or geoscientist.",
-    "zh": "2025至2034年电力规划预计在地热领域带来42,700个绿色岗位，规划新增5.2吉瓦。这是十年期估算，并非当前招聘数。请按岗位准备地热认证，如运行员、检验员或地学专家。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
-     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
-     "tanggal": "2025-06-19"
+      "n": 11,
+      "k": "keuangan-proyek",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Keuangan proyek hijau untuk jalur non-teknis",
+        "en": "Green project finance for non-technical paths",
+        "zh": "非技术路线的绿色项目融资"
+      },
+      "isi": {
+        "id": "Pelajari analisis kelayakan, arus kas, struktur perjanjian jual beli listrik, dan skema tanpa modal awal di sisi pelanggan. Permen ESDM 5/2025 adalah bahan baca wajib untuk kontrak pembangkit energi terbarukan dengan PLN. Latih dengan membuat model kelayakan satu proyek kecil.",
+        "en": "Study feasibility analysis, cash flows, power purchase structures and zero upfront cost models for customers. Ministerial Regulation 5/2025 is essential reading for renewable power contracts with PLN. Practise by building a feasibility model for one small project.",
+        "zh": "学习可行性分析、现金流、购电协议结构以及客户零首付模式。能矿部第5/2025号条例是与PLN签订可再生能源购电合同的必读文件。可为一个小项目建立财务模型加以练习。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 Perjanjian Jual Beli Tenaga Listrik",
+          "url": "https://peraturan.bpk.go.id/Details/317619",
+          "tanggal": "2025-02-27"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Halaman investasi",
+            "en": "Investment page",
+            "zh": "投资专页"
+          },
+          "href": "/investasi"
+        }
+      ]
     },
     {
-     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
-     "tanggal": "2025-05-26"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panas bumi",
-      "en": "Geothermal",
-      "zh": "地热"
-     },
-     "href": "/panas-bumi"
-    }
-   ]
-  },
-  {
-   "n": 26,
-   "k": "kerja-bayu",
-   "tema": "pasar",
-   "judul": {
-    "id": "Peluang kerja energi angin",
-    "en": "Wind jobs",
-    "zh": "风电就业机会"
-   },
-   "isi": {
-    "id": "RUPTL diperkirakan membuka 58.938 pekerjaan hijau di energi angin (PLTB) untuk rencana tambahan 7,2 GW hingga 2034. Ini perkiraan, bukan jumlah lowongan. Ikuti lokasi proyek dan pengadaan PLN agar tahu kapan kebutuhan konstruksinya muncul.",
-    "en": "The plan is estimated to create 58,938 green jobs in wind for 7.2 GW of additions to 2034. It is an estimate, not a vacancy count. Follow project sites and PLN procurement to see when construction demand appears.",
-    "zh": "规划预计为2034年前新增的7.2吉瓦风电带来58,938个绿色岗位。这是估算而非招聘数。请关注项目地点和PLN采购，掌握施工用工时点。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
-     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
-     "tanggal": "2025-06-19"
+      "n": 12,
+      "k": "smart-grid-scada",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Dasar smart grid dan SCADA",
+        "en": "Smart grid and SCADA basics",
+        "zh": "智能电网与SCADA基础"
+      },
+      "isi": {
+        "id": "Jika Anda membidik posisi operasi dan perawatan atau operator pembangkit, biasakan diri dengan pemantauan jarak jauh (IoT dan SCADA) dan analisis gangguan. Mulai dari membaca data inverter, alarm, dan kurva beban. Lalu pelajari protokol komunikasi yang dipakai di tempat kerja Anda.",
+        "en": "If you aim for operation and maintenance or plant operator roles, get comfortable with remote monitoring (IoT and SCADA) and fault analysis. Start by reading inverter data, alarms and load curves. Then learn the communication protocols used at your workplace.",
+        "zh": "如果您目标是运维或电站操作岗位，请熟悉远程监控（IoT 和 SCADA）与故障分析。先从阅读逆变器数据、告警和负荷曲线开始，再学习您工作场所使用的通信协议。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Halaman jaringan",
+            "en": "Grid page",
+            "zh": "电网专页"
+          },
+          "href": "/jaringan"
+        }
+      ]
     },
     {
-     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
-     "tanggal": "2025-05-26"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Energi angin",
-      "en": "Wind",
-      "zh": "风能"
-     },
-     "href": "/angin"
+      "n": 13,
+      "k": "komunikasi-klien",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Komunikasi teknis dan konsultasi klien",
+        "en": "Technical communication and client consulting",
+        "zh": "技术沟通与客户咨询"
+      },
+      "isi": {
+        "id": "Engineer penjualan perlu mengubah data tagihan PLN menjadi usulan penghematan dan titik balik modal yang mudah dipahami. Latih dengan satu halaman ringkasan: pemakaian sekarang, perkiraan penghematan, biaya, waktu balik modal, dan asumsinya.",
+        "en": "Sales engineers need to turn PLN electricity bill data into a savings proposal and payback point that are easy to understand. Practise with a one-page summary: current use, estimated savings, cost, payback time and the assumptions.",
+        "zh": "销售工程师需要把 PLN（国家电力公司）电费数据变成通俗易懂的节电方案和回本点。可用一页摘要练习：当前用电量、预计节省、成本、回本时间以及所用假设。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Biaya listrik dan kalkulator",
+            "en": "Calculators",
+            "zh": "计算器"
+          },
+          "href": "/alat"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Lelang PLN",
-      "en": "PLN tenders",
-      "zh": "PLN招标"
-     },
-     "href": "/lelang"
-    }
-   ]
-  },
-  {
-   "n": 27,
-   "k": "kerja-baterai",
-   "tema": "pasar",
-   "judul": {
-    "id": "Peluang kerja baterai penyimpanan",
-    "en": "Battery storage jobs",
-    "zh": "储能电池就业机会"
-   },
-   "isi": {
-    "id": "Untuk baterai penyimpanan (BESS), RUPTL diperkirakan membuka 68.193 pekerjaan. PLTA pompa dihitung terpisah, sekitar 94.195 pekerjaan. Keduanya angka perkiraan sepanjang 2025 sampai 2034.",
-    "en": "Battery energy storage is estimated at 68,193 jobs under the plan. Pumped hydro storage is counted separately at about 94,195. Both are estimates for 2025 to 2034.",
-    "zh": "按规划，电池储能预计带来68,193个岗位；抽水蓄能另计，约94,195个。两者均为2025至2034年的估算。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
-     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
-     "tanggal": "2025-06-19"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baterai",
-      "en": "Batteries",
-      "zh": "电池"
-     },
-     "href": "/baterai-ev"
-    }
-   ]
-  },
-  {
-   "n": 28,
-   "k": "kerja-jaringan",
-   "tema": "pasar",
-   "judul": {
-    "id": "Peluang kerja transmisi, gardu induk, dan distribusi",
-    "en": "Transmission, substation and distribution jobs",
-    "zh": "输电、变电站与配电就业"
-   },
-   "isi": {
-    "id": "Dari lebih 1,7 juta pekerjaan dalam RUPTL, sekitar 881 ribu ada di transmisi, gardu induk, dan distribusi, lebih dari separuhnya. Rencana mencakup hampir 48.000 kms transmisi dan 108.000 MVA gardu induk. Keterampilan tegangan menengah dan tinggi sangat relevan.",
-    "en": "Of the more than 1.7 million jobs in the plan, about 881,000 are in transmission, substations and distribution, over half. The plan includes nearly 48,000 circuit-km of transmission and 108,000 MVA of substations. Medium and high voltage skills are highly relevant.",
-    "zh": "规划中超过170万个岗位里，约88.1万个在输电、变电站和配电环节，占一半以上。规划含近48,000回路公里线路和108,000兆伏安变电容量。中高压技能很有用。"
-   },
-   "periksa": "sesuai",
-   "catatan": {
-    "id": "Kementerian ESDM menulis 881.132 tenaga kerja. Satu laporan media menulis 811.132, yang tidak cocok dengan totalnya.",
-    "en": "The energy ministry states 881,132 workers. One media report gives 811,132, which does not fit the total.",
-    "zh": "能矿部公布为881,132人。一家媒体写作811,132，与总数不符。"
-   },
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, pembangunan transmisi 47 ribu kms",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/alirkan-setrum-bersih-ke-wilayah-pelosok-pemerintah-bangun-transmisi-47-ribu-kms",
-     "tanggal": "2025-05-30"
+      "n": 14,
+      "k": "rantai-pasok-qc",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Rantai pasok dan pemeriksaan mutu",
+        "en": "Supply chain and quality checks",
+        "zh": "供应链与质量检查"
+      },
+      "isi": {
+        "id": "Menurut bahan METI, pemeriksa vendor perlu mencocokkan sertifikat SNI IEC 61215, pabrik yang tercantum dalam cakupannya, dan dokumen TKDN. Cocokkan nomor, tipe modul, dan masa berlaku langsung ke penerbitnya. SNI ini wajib untuk modul silikon kristalin menurut Permen ESDM 2/2021. Permen ESDM 11/2024 mengatur penggunaan produk dalam negeri di proyek ketenagalistrikan.",
+        "en": "According to METI material: Vendor auditors should match SNI IEC 61215 certificates, the factories covered and local content (TKDN) documents. Verify number, module type and validity with the issuer. This SNI is mandatory for crystalline silicon modules under Energy Ministry Regulation 2/2021. Ministerial Regulation 11/2024 governs local content in power projects.",
+        "zh": "根据METI材料，供应商审核人员应核对SNI IEC 61215证书、认证覆盖的工厂和本地成分（TKDN）文件，并向发证机构核实编号、组件型号和有效期。依据能矿部第2/2021号条例，该SNI对晶体硅组件为强制标准。能矿部第11/2024号条例规定电力项目的本地成分。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, penerapan SNI modul silikon kristalin (Permen ESDM 2/2021)",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/penerapan-sni-silikon-kristalin-jaminan-kualitas-produk-plts",
+          "tanggal": "2021-09-06"
+        },
+        {
+          "nama": "Permen ESDM 11/2024 Produk Dalam Negeri Ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/296563/permen-esdm-no-11-tahun-2024",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Produk dalam negeri dan industri",
+            "en": "Local industry",
+            "zh": "本地产业"
+          },
+          "href": "/industri"
+        }
+      ]
     },
     {
-     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
-     "tanggal": "2025-05-26"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Halaman jaringan",
-      "en": "Grid page",
-      "zh": "电网专页"
-     },
-     "href": "/jaringan"
-    }
-   ]
-  },
-  {
-   "n": 29,
-   "k": "kerja-hidro-surya-desa",
-   "tema": "pasar",
-   "judul": {
-    "id": "Peluang di hidro, surya, bioenergi, dan desa",
-    "en": "Hydro, solar, bioenergy and village jobs",
-    "zh": "水电、光伏、生物能源与乡村岗位"
-   },
-   "isi": {
-    "id": "Surya adalah penyerap terbesar, diperkirakan 348.057 pekerjaan hijau di RUPTL. Selain tenaga teknik besar, desa butuh operator PLTMH dan PLTS yang bisa dikelola BUMDes atau koperasi desa. BNSP mencatat skema operator mikrohidro dan PLTS.",
-    "en": "Solar is the largest employer, estimated at 348,057 green jobs in the plan. Villages also need micro-hydro and solar operators, possibly run by village enterprises or cooperatives. BNSP lists micro-hydro and solar operator schemes.",
-    "zh": "光伏吸纳就业最多，规划中预计348,057个绿色岗位。村庄还需要微水电和光伏运行员，可由村属企业或合作社管理。BNSP设有微水电和光伏运行认证。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
-     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
-     "tanggal": "2025-06-19"
+      "n": 15,
+      "k": "hidrogen-bioenergi",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Hidrogen hijau dan bioenergi untuk jangka menengah",
+        "en": "Green hydrogen and bioenergy for the medium term",
+        "zh": "中期方向：绿氢与生物能源"
+      },
+      "isi": {
+        "id": "Untuk jangka menengah, pelajari elektrolisis air, keselamatan gas hidrogen, co-firing biomassa, dan produksi biogas. Daftar skema LSP Energi Terbarukan di BNSP sudah memuat, antara lain, pengolahan biogas pada PLTBg (pembangkit listrik tenaga biogas) dan pengoperasian biodigester. Jangan menunggu lowongan banyak: mulai dari proyek kampus atau magang.",
+        "en": "For the medium term, study water electrolysis, hydrogen gas safety, biomass co-firing and biogas production. The scheme list of the Renewable Energy certification body (LSP Energi Terbarukan) at BNSP already includes, among others, biogas processing at biogas power plants (PLTBg) and biodigester operation. Do not wait for many vacancies: start with a campus project or internship.",
+        "zh": "中期可学习水电解、氢气安全、生物质掺烧和沼气生产。BNSP（国家职业认证局）下可再生能源认证机构（LSP Energi Terbarukan）的认证方案清单中已包括沼气电站（PLTBg）沼气处理和沼气池运行等。不要等岗位多了才行动：从校园项目或实习开始。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Nama skema biogas dibetulkan sesuai daftar BNSP (bukan pengawasan unit produksi biogas). Rentang tahun dari bahan dibuang.",
+        "en": "The biogas scheme names were corrected to match the BNSP list (not supervision of a biogas production unit). The year range from the source material was removed.",
+        "zh": "沼气认证方案名称已按 BNSP 清单更正（并非沼气生产单元监督）。删去原材料中的年份区间。"
+      },
+      "sumber": [
+        {
+          "nama": "BNSP, LSP Energi Terbarukan: daftar skema sertifikasi",
+          "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+          "tanggal": "2026-12-25"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hidrogen",
+            "en": "Hydrogen",
+            "zh": "氢能"
+          },
+          "href": "/hidrogen"
+        },
+        {
+          "label": {
+            "id": "Bioenergi",
+            "en": "Bioenergy",
+            "zh": "生物能源"
+          },
+          "href": "/bioenergi"
+        }
+      ]
     },
     {
-     "nama": "BNSP, LSP Energi Terbarukan",
-     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
-     "tanggal": "2026-11-08"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Energi desa",
-      "en": "Village energy",
-      "zh": "乡村能源"
-     },
-     "href": "/desa-energi"
-    }
-   ]
-  },
-  {
-   "n": 30,
-   "k": "gaji-awal-menengah",
-   "tema": "gaji",
-   "judul": {
-    "id": "Kisaran gaji awal dan menengah",
-    "en": "Entry and mid-level pay range",
-    "zh": "初中级薪资区间"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, lowongan 2025 sampai 2026 menawarkan Rp4 sampai 10 juta per bulan, rata-rata Loker.id Rp8,3 juta dari 5 lowongan, satu posisi di Jakarta Selatan hingga Rp20,5 juta. Sebagai pembanding umum, BPS mencatat rata-rata upah buruh nasional Agustus 2026 Rp3,42 juta. Bandingkan beberapa lowongan untuk peran dan kota yang sama.",
-    "en": "According to METI material, 2025 to 2026 vacancies offer Rp4 to 10 million a month, with a Loker.id average of Rp8.3 million from 5 ads and one South Jakarta post up to Rp20.5 million. For general comparison, BPS puts the August 2026 average wage at Rp3.42 million. Compare several ads for the same role and city.",
-    "zh": "根据METI材料，2025至2026年招聘月薪为400万至1000万印尼盾，Loker.id基于5条招聘的平均值为830万，南雅加达一岗位最高2050万。作为一般参照，BPS公布2026年8月全国工人平均工资为342万。请比较同岗位同城市的多条招聘。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Angka berasal dari sampel terbuka yang sangat kecil dan tidak bisa kami buka; jangan dipakai sebagai patokan tawaran.",
-    "en": "These figures come from a very small public sample we could not open; do not use them as a benchmark.",
-    "zh": "数据来自样本极小的公开页面且无法打开核对，请勿作为议价基准。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Jawaban untuk pencari kerja",
-      "en": "Answers for job seekers",
-      "zh": "求职者问答"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 31,
-   "k": "gaji-staf-pembangkit",
-   "tema": "gaji",
-   "judul": {
-    "id": "Gaji staf pembangkit dan sektor publik",
-    "en": "Plant staff and public sector pay",
-    "zh": "电站员工与公共部门薪资"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, gaji pokok awal staf energi terbarukan di Kementerian ESDM sekitar Rp5 juta di luar tunjangan, dan rata-rata staf pembangkit sekitar Rp7 juta. Untuk ASN, gaji pokok dan tunjangan diatur terpisah, jadi periksa pengumuman rekrutmen resmi.",
-    "en": "According to METI material, starting base pay for renewable energy staff at the energy ministry is about Rp5 million excluding allowances, and plant staff average about Rp7 million. Civil service pay and allowances are set separately, so check official recruitment notices.",
-    "zh": "根据METI材料，能矿部可再生能源新员工基本工资约500万印尼盾（不含津贴），电站员工平均约700万。公务员工资与津贴分别规定，请以官方招聘公告为准。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Tidak ada sumber yang bisa kami baca untuk kedua angka ini.",
-    "en": "No readable source for either figure.",
-    "zh": "两项数字均无可读来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Jawaban untuk pencari kerja",
-      "en": "Answers for job seekers",
-      "zh": "求职者问答"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 32,
-   "k": "gaji-senior",
-   "tema": "gaji",
-   "judul": {
-    "id": "Gaji senior engineer dan spesialis",
-    "en": "Senior engineer and specialist pay",
-    "zh": "高级工程师与专家薪资"
-   },
-   "isi": {
-    "id": "Menurut artikel panduan karier yang dikutip bahan METI, profesional berpengalaman lebih dari 5 tahun yang memimpin proyek surya, angin, atau bioenergi berskala besar bisa mencapai Rp20 sampai 35 juta per bulan. Anggap ini batas atas yang mungkin, bukan jaminan.",
-    "en": "According to a career guide cited in METI material, professionals with over 5 years leading large solar, wind or bioenergy projects may reach Rp20 to 35 million a month. Treat it as a possible upper range, not a guarantee.",
-    "zh": "METI材料引用的职业指南称，拥有5年以上经验、主导大型光伏、风电或生物能源项目的专业人员月薪可达2000万至3500万印尼盾。仅视为可能的上限，并非保证。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Artikel aslinya tidak kami temukan.",
-    "en": "The original article was not found.",
-    "zh": "未找到原始文章。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Jawaban untuk pencari kerja",
-      "en": "Answers for job seekers",
-      "zh": "求职者问答"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 33,
-   "k": "survei-gaji",
-   "tema": "gaji",
-   "judul": {
-    "id": "Data gaji belum mewakili, perlu survei",
-    "en": "Pay data is not representative yet",
-    "zh": "薪资数据代表性不足"
-   },
-   "isi": {
-    "id": "Rilis upah BPS yang kami baca memuat rata-rata nasional, Rp3,42 juta pada Agustus 2026, bukan upah per profesi energi terbarukan, dan sampel portal lowongan masih kecil. Bahan METI mengusulkan survei kompensasi tahunan anggota. Sebelum ada survei, pakai beberapa sumber dan tanyakan rentang gaji saat wawancara.",
-    "en": "The BPS wage release we read gives a national average, Rp3.42 million in August 2026, not wages by renewable energy occupation and job portal samples are small. METI material proposes an annual member pay survey. Until then, use several sources and ask for the salary range at interview.",
-    "zh": "我们查阅的BPS工资公报只给出全国平均值（2026年8月为342万印尼盾），没有可再生能源细分职业工资，招聘网站样本也小。METI材料建议开展年度会员薪酬调查。在此之前请参考多个来源，并在面试时询问薪资区间。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "BPS, upah buruh Agustus 2026",
-     "url": "https://www.bps.go.id/id/pressrelease/2026/11/05/169961/tingkat-pengangguran-terbuka--tpt--sebesar-4-75-persen---rata-rata-upah-buruh-sebesar-3-42-juta-rupiah.html",
-     "tanggal": "2026-11-05"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Jawaban untuk pencari kerja",
-      "en": "Answers for job seekers",
-      "zh": "求职者问答"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 34,
-   "k": "reskilling-fosil",
-   "tema": "karier",
-   "judul": {
-    "id": "Pekerja sektor fosil bisa beralih",
-    "en": "Fossil sector workers can transfer",
-    "zh": "化石能源从业者可转岗"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, keterampilan pembangkitan dan kelistrikan bisa dialihkan ke proyek energi terbarukan, co-firing biomassa, dan jaringan baru. Petakan tugas Anda sekarang ke skema sertifikasi yang paling dekat, lalu tambahkan modul surya, baterai, atau jaringan.",
-    "en": "According to METI material, generation and electrical skills transfer to renewable projects, biomass co-firing and new grids. Map your current tasks to the closest certification scheme, then add solar, battery or grid modules.",
-    "zh": "根据METI材料，发电与电气技能可转用于可再生能源项目、生物质掺烧和新型电网。把现有工作对应到最接近的认证项目，再补充光伏、电池或电网课程。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Transisi PLTU",
-      "en": "Coal transition",
-      "zh": "煤电转型"
-     },
-     "href": "/transisi-pltu"
+      "n": 16,
+      "k": "bahasa-inggris",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Bahasa Inggris teknis",
+        "en": "Technical English",
+        "zh": "专业英语"
+      },
+      "isi": {
+        "id": "Bahasa Inggris membantu Anda membaca lembar data komponen, standar IEC, kontrak lintas negara, dan melamar di perusahaan multinasional. Biasakan membaca satu lembar data modul atau inverter tiap pekan dan catat istilah barunya.",
+        "en": "English helps you read component datasheets, IEC standards and cross-border contracts, and apply to multinational companies. Make it a habit to read one module or inverter datasheet each week and note the new terms.",
+        "zh": "英语有助于阅读元器件数据手册、IEC 标准和跨国合同，以及应聘跨国公司。养成每周阅读一份组件或逆变器数据手册并记录新术语的习惯。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
     },
     {
-     "label": {
-      "id": "Peta kerja hijau",
-      "en": "Green jobs map",
-      "zh": "绿色就业地图"
-     },
-     "href": "/kerja"
-    }
-   ]
-  },
-  {
-   "n": 35,
-   "k": "ppsdm-kebtke",
-   "tema": "belajar",
-   "judul": {
-    "id": "Pelatihan resmi PPSDM KEBTKE",
-    "en": "Official training from PPSDM KEBTKE",
-    "zh": "PPSDM KEBTKE官方培训"
-   },
-   "isi": {
-    "id": "PPSDM KEBTKE, pusat pengembangan SDM di bawah Kementerian ESDM, menyelenggarakan diklat dan sertifikasi, termasuk untuk operator PLTS terpusat pada Februari 2020. Sertifikasi ketenagalistrikan lewat lembaga sertifikasinya mengacu pada SKTTK. Tanyakan jadwal, biaya, dan syarat peserta langsung ke lembaga.",
-    "en": "PPSDM KEBTKE, the energy ministry's training centre, runs training and certification including one for solar plant operators in February 2020. Its electricity certification follows SKTTK. Ask the centre directly about schedules, fees and entry requirements.",
-    "zh": "PPSDM KEBTKE是能矿部的人力培训中心，开展培训与认证，例如2020年2月的光伏电站运行员班，其电力认证依据SKTTK。日程、费用和条件请直接咨询该机构。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, diklat dan sertifikasi operator PLTS PPSDM KEBTKE",
-     "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/ppsdm-kebtke-selenggarakan-diklat-dan-sertifikasi-operator-plts-bagi-masyarakat-",
-     "tanggal": "2020-02-03"
+      "n": 17,
+      "k": "transisi-berkeadilan",
+      "tema": "keterampilan",
+      "judul": {
+        "id": "Transisi berkeadilan dan pelibatan warga",
+        "en": "Just transition and community engagement",
+        "zh": "公正转型与社区参与"
+      },
+      "isi": {
+        "id": "Peran hubungan masyarakat dan ESG (lingkungan, sosial, tata kelola) memerlukan kemampuan bernegosiasi, menangani penolakan warga, dan melibatkan desa serta BUMDes (badan usaha milik desa). Latih dengar pendapat warga, catat kekhawatiran, dan laporkan tindak lanjutnya secara terbuka.",
+        "en": "Community relations and ESG (environmental, social, governance) roles need negotiation skills, handling of residents' objections, and involvement of villages and BUMDes (village-owned enterprises). Practise public hearings, record concerns and report follow-up openly.",
+        "zh": "社区关系和 ESG（环境、社会、治理）岗位需要谈判能力、处理居民异议，并吸纳村庄和 BUMDes（村办企业）参与。练习召开居民听证会，记录担忧，并公开报告后续处理情况。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daerah terdampak transisi",
+            "en": "Transition regions",
+            "zh": "转型受影响地区"
+          },
+          "href": "/transisi-pltu"
+        }
+      ]
     },
     {
-     "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
-     "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
-     "tanggal": "2018-09-03"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Peta kerja hijau",
-      "en": "Green jobs map",
-      "zh": "绿色就业地图"
-     },
-     "href": "/kerja"
-    }
-   ]
-  },
-  {
-   "n": 36,
-   "k": "pket",
-   "tema": "belajar",
-   "judul": {
-    "id": "Pusat Keterampilan Energi Terbarukan (PKET)",
-    "en": "Renewable Energy Skills Center (PKET)",
-    "zh": "可再生能源技能中心（PKET）"
-   },
-   "isi": {
-    "id": "PKET dibentuk untuk meningkatkan keterampilan tenaga kerja agar sesuai kebutuhan industri, termasuk menyusun standar dan kurikulum bersama pemerintah, usaha, lembaga riset, dan pendidikan. Pada Desember 2026 PKET mengadakan Power Up 2026 untuk pelajar di Universitas Indonesia. Pantau kegiatannya untuk peluang pelatihan.",
-    "en": "PKET was formed to raise workforce skills to industry needs, including developing standards and curricula with government, business, research and education bodies. In December 2026 it held Power Up 2026 for school students at Universitas Indonesia. Watch its activities for training opportunities.",
-    "zh": "PKET旨在使劳动者技能匹配产业需求，包括与政府、企业、科研和教育机构共同制定标准和课程。2026年12月在印尼大学为学生举办Power Up 2026。可关注其活动寻找培训机会。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Listrik Indonesia, MoU Pusat Keterampilan Energi Terbarukan",
-     "url": "https://listrikindonesia.com/detail/17101/pket-tandatangani-mou-kolaborasi-lintas-sektor-targetkan-sdm-unggul-energi-bersih",
-     "tanggal": "2025-07-01"
+      "n": 18,
+      "k": "solar-engineer",
+      "tema": "peran",
+      "judul": {
+        "id": "Solar PV engineer dan site supervisor",
+        "en": "Solar PV engineer and site supervisor",
+        "zh": "光伏工程师与现场主管"
+      },
+      "isi": {
+        "id": "Tugas lazimnya meliputi survei, desain, mengawasi konstruksi, komisioning, dan membantu pengurusan NIDI serta SLO (nomor identitas instalasi dan sertifikat laik operasi). Di BNSP ada skema surveyor, engineer perencanaan, pelaksana pemasangan, dan inspektur PLTS. Siapkan contoh laporan survei atap dan diagram garis tunggal saat melamar.",
+        "en": "Typical tasks include surveys, design, construction supervision, commissioning, and helping obtain NIDI and SLO (installation identity number and operating worthiness certificate). BNSP lists solar PV (PLTS) schemes for surveyors, design engineers, installation executors and inspectors. Bring a sample roof survey report and a single-line diagram when applying.",
+        "zh": "常见工作包括现场勘查、设计、施工监督、调试，以及协助办理 NIDI 和 SLO（装置识别号和运行合格证）。BNSP 列有光伏（PLTS）的勘测员、设计工程师、安装实施员和检验员认证方案。应聘时请准备屋顶勘查报告样例和单线图。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Nama skema dibetulkan: daftar BNSP yang dibaca tidak memuat skema bernama supervisor PLTS. Uraian tugas adalah gambaran umum.",
+        "en": "Scheme names corrected: the BNSP list we read has no scheme called PV supervisor. The task description is a general picture.",
+        "zh": "认证方案名称已更正：所查 BNSP 清单中没有名为光伏主管的方案。工作内容为一般性描述。"
+      },
+      "sumber": [
+        {
+          "nama": "BNSP, LSP Energi Terbarukan: daftar skema sertifikasi",
+          "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+          "tanggal": "2026-12-25"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Halaman surya",
+            "en": "Solar page",
+            "zh": "太阳能专页"
+          },
+          "href": "/surya"
+        }
+      ]
     },
     {
-     "nama": "Koran Jakarta, PKET Power Up 2026",
-     "url": "https://koran-jakarta.com/2026-12-13/transisi-energi-butuh-sdm-kompeten-generasi-muda-jadi-kunci",
-     "tanggal": "2026-12-13"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 37,
-   "k": "aesi-academy",
-   "tema": "belajar",
-   "judul": {
-    "id": "Belajar mandiri lewat AESI Academy",
-    "en": "Self-study through AESI Academy",
-    "zh": "通过AESI Academy自学"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, AESI Academy di aesiacademy.id menyediakan kelas daring surya dari praktisi, mulai instalasi hingga perencanaan proyek. Periksa daftar kelas, pengajar, biaya, dan bentuk sertifikatnya sebelum mendaftar. Sertifikat kelas bukan pengganti sertifikat kompetensi resmi.",
-    "en": "According to METI material, AESI Academy at aesiacademy.id offers online solar classes by practitioners, from installation to project planning. Check classes, instructors, fees and certificate type before enrolling. A course certificate does not replace an official competency certificate.",
-    "zh": "根据METI材料，aesiacademy.id的AESI Academy提供由从业者讲授的光伏网课，涵盖安装到项目规划。报名前请核对课程、讲师、费用和证书类型。结业证书不能代替官方能力证书。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Halaman situsnya hanya menampilkan sistem belajar tanpa keterangan kelas.",
-    "en": "The site shows only a learning system with no course details.",
-    "zh": "该网站仅显示学习系统，未列课程信息。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 38,
-   "k": "in-house-skttk",
-   "tema": "belajar",
-   "judul": {
-    "id": "Pelatihan dan uji kompetensi untuk kelompok",
-    "en": "Group training and competency tests",
-    "zh": "团体培训与考核"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, sebagian penyedia menawarkan pembekalan daring dan uji kompetensi tatap muka untuk kelompok minimal 5 orang, di lokasi atau kampus. Pastikan penyelenggara ujinya lembaga terakreditasi, dan minta penawaran tertulis berisi biaya, skema, dan jadwal.",
-    "en": "According to METI material, some providers offer online preparation and in-person tests for groups of at least 5, on site or on campus. Make sure the examiner is accredited and ask for a written quote with fees, scheme and schedule.",
-    "zh": "根据METI材料，部分机构为至少5人的团体提供线上辅导和现场考核，可在工地或校园进行。请确认考核机构经认可，并索取载明费用、项目和日程的书面报价。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Penyedia dan syarat minimal 5 peserta tidak kami temukan.",
-    "en": "The providers and the 5-person minimum were not found.",
-    "zh": "未查到相关机构及5人起报条件。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 39,
-   "k": "kunjungan-lapangan",
-   "tema": "belajar",
-   "judul": {
-    "id": "Kunjungan industri ke pembangkit",
-    "en": "Field visits to power plants",
-    "zh": "电站实地参访"
-   },
-   "isi": {
-    "id": "Kunjungan lapangan membantu menghubungkan teori dengan operasi nyata. MoU METI dan Institut Teknologi PLN (2026) membuka kunjungan industri mahasiswa ke unit kerja anggota METI. Minta dosen atau himpunan mengajukan kunjungan dan siapkan daftar pertanyaan teknis.",
-    "en": "Field visits link theory with real operations. The 2026 MoU between METI and Institut Teknologi PLN opens student industry visits to METI member sites. Ask your lecturer or student association to request a visit and prepare technical questions.",
-    "zh": "实地参访有助于把理论与实际运行联系起来。2026年METI与PLN理工学院的谅解备忘录为学生开放会员单位参访。请让老师或学生会提出申请并准备技术问题。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Contoh kunjungan mahasiswa ke PLTP Sarulla 330 MW tidak kami temukan sumbernya, jadi tidak dipakai sebagai fakta.",
-    "en": "No source was found for the student visit to the 330 MW Sarulla plant, so it is not stated as fact.",
-    "zh": "未找到学生参访330兆瓦Sarulla地热电站的来源，故不作为事实引用。"
-   },
-   "sumber": [
-    {
-     "nama": "Dunia Energi, MoU METI dan Institut Teknologi PLN",
-     "url": "https://www.dunia-energi.com/kolaborasi-meti-itpln-perkuat-sdm-energi-terbarukan/",
-     "tanggal": "2026-09-03"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 40,
-   "k": "magang-epc-ipp",
-   "tema": "belajar",
-   "judul": {
-    "id": "Magang di perusahaan EPC dan pengembang listrik",
-    "en": "Internships at EPC firms and power developers",
-    "zh": "在EPC与独立发电企业实习"
-   },
-   "isi": {
-    "id": "Magang di tim survei, desain, atau ESG memberi pengalaman memakai data tagihan dan aturan PLN yang nyata. MoU METI dan Institut Teknologi PLN membuka magang dan rekrutmen alumni sesuai kebutuhan anggota. Di kampus lain, kirim surat ke perusahaan dengan contoh desain Anda.",
-    "en": "Internships in survey, design or ESG teams give real experience with bills and PLN rules. The METI and Institut Teknologi PLN MoU opens internships and alumni recruitment based on member needs. Elsewhere, write to firms and attach a sample design.",
-    "zh": "在勘察、设计或ESG团队实习，可接触真实电费数据和PLN规则。METI与PLN理工学院的备忘录按会员需求开放实习和校友招聘。其他学校学生可附设计样例向企业自荐。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Dunia Energi, MoU METI dan Institut Teknologi PLN",
-     "url": "https://www.dunia-energi.com/kolaborasi-meti-itpln-perkuat-sdm-energi-terbarukan/",
-     "tanggal": "2026-09-03"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Direktori organisasi",
-      "en": "Organisation directory",
-      "zh": "机构名录"
-     },
-     "href": "/direktori"
-    }
-   ]
-  },
-  {
-   "n": 41,
-   "k": "tugas-akhir-riset",
-   "tema": "belajar",
-   "judul": {
-    "id": "Riset tugas akhir bersama industri dan BRIN",
-    "en": "Final project research with industry and BRIN",
-    "zh": "与企业及BRIN合作毕业研究"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, topik terapan yang bisa dipilih: daur ulang baterai lithium ion, sel surya perovskit, elektrolisis hidrogen, dan co-firing biomassa. Cari pembimbing yang punya akses data atau alat, lalu sepakati hak publikasi sejak awal. LPDP memasukkan energi sebagai bidang strategis untuk studi lanjut.",
-    "en": "According to METI material: Applied topics include lithium ion battery recycling, perovskite solar cells, hydrogen electrolysis and biomass co-firing. Find a supervisor with data or equipment access and agree publication rights early. LPDP lists energy as a strategic field for further study.",
-    "zh": "根据METI材料，可选应用课题：锂离子电池回收、钙钛矿电池、电解制氢和生物质掺烧。找有数据或设备条件的导师，尽早约定发表权。LPDP将能源列为深造的战略领域。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Daftar topik adalah usulan bahan METI; program riset BRIN khusus topik ini belum kami periksa.",
-    "en": "The topic list is METI's suggestion; BRIN programmes for these topics were not checked.",
-    "zh": "课题清单为METI建议；尚未核查BRIN相关专项。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Sektor dan riset",
-      "en": "Sectors",
-      "zh": "行业"
-     },
-     "href": "/sektor"
-    }
-   ]
-  },
-  {
-   "n": 42,
-   "k": "super-deduction",
-   "tema": "belajar",
-   "judul": {
-    "id": "Pengurangan pajak untuk perusahaan yang menerima magang",
-    "en": "Tax deduction for firms hosting interns",
-    "zh": "接收实习企业的税收扣除"
-   },
-   "isi": {
-    "id": "PMK 128/PMK.010/2019 memberi pengurangan penghasilan bruto sampai 200% dari biaya praktik kerja, magang, atau pembelajaran: 100% biaya biasa ditambah paling banyak 100%. Berlaku bagi wajib pajak badan dengan syarat, antara lain tidak sedang rugi fiskal, perjanjian kerja sama dan kompetensi yang tercantum dalam aturan. Sebutkan peluang ini saat mengusulkan magang ke perusahaan.",
-    "en": "Finance Ministry Regulation 128/2019 allows a deduction of up to 200% of practical work, internship or teaching costs: the normal 100% plus up to 100% extra. It applies to corporate taxpayers meeting conditions such as no fiscal loss, a cooperation agreement and listed competencies. Mention it when proposing internships.",
-    "zh": "财政部第128/2019号条例允许按实习、学徒或教学费用最高200%做税前扣除：正常100%加最多额外100%。适用于满足条件的企业纳税人，如无税务亏损、签订合作协议且属于所列能力。向企业提议实习时可提及。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "PMK 128/PMK.010/2019, Direktorat Jenderal Pajak",
-     "url": "https://pajak.go.id/id/peraturan/4O1aw7elPG-128-pmk-010-2019",
-     "tanggal": "2019-09-06"
+      "n": 19,
+      "k": "project-manager",
+      "tema": "peran",
+      "judul": {
+        "id": "Project engineer dan project manager",
+        "en": "Project engineer and project manager",
+        "zh": "项目工程师与项目经理"
+      },
+      "isi": {
+        "id": "Project engineer dan project manager mengelola jadwal, anggaran, kontraktor, dan kepatuhan izin, dari pengajuan kuota sampai pembangkit beroperasi (COD). Pelajari alur izin dan manajemen proyek, lalu catat proyek yang pernah Anda bantu beserta hasilnya.",
+        "en": "Project engineers and project managers handle schedule, budget, contractors and permit compliance, from the quota application until the plant starts commercial operation (COD). Learn the permit flow and project management, then record the projects you have helped with and their results.",
+        "zh": "项目工程师和项目经理负责进度、预算、承包商和许可合规，从配额申请直到电站投入商业运行（COD）。学习许可流程和项目管理，并记录您参与过的项目及其成果。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Permits",
+            "zh": "许可"
+          },
+          "href": "/perizinan"
+        }
+      ]
     },
     {
-     "nama": "PMK 128/PMK.010/2019, status berlaku (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/128156/pmk-no-128pmk0102019",
-     "tanggal": "2019-09-06"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Insentif",
-      "en": "Incentives",
-      "zh": "激励政策"
-     },
-     "href": "/kebijakan"
-    }
-   ]
-  },
-  {
-   "n": 43,
-   "k": "portofolio",
-   "tema": "karier",
-   "judul": {
-    "id": "Bangun portofolio proyek sejak kuliah",
-    "en": "Build a project portfolio while studying",
-    "zh": "在校期间积累项目作品集"
-   },
-   "isi": {
-    "id": "Buat studi kasus desain PLTS desa: beban, ukuran modul dan baterai, perkiraan produksi, biaya, dan asumsinya, lalu simpan sebagai PDF. Kalkulator PLTS atap di situs ini bisa jadi titik awal hitungan. Menurut bahan METI, AESI juga punya Solar Simulator gratis.",
-    "en": "Make a village solar design case: load, module and battery size, expected output, cost and assumptions, saved as PDF. The rooftop solar calculator on this site is a starting point. METI material says AESI also offers a free Solar Simulator.",
-    "zh": "制作乡村光伏设计案例：负荷、组件与电池容量、预计发电量、成本及假设，存为PDF。本站屋顶光伏计算器可作为起点。METI材料称AESI还提供免费Solar Simulator。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Solar Simulator AESI tidak kami temukan.",
-    "en": "The AESI Solar Simulator was not found.",
-    "zh": "未查到AESI Solar Simulator。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Kalkulator",
-      "en": "Calculator",
-      "zh": "计算器"
-     },
-     "href": "/alat"
+      "n": 20,
+      "k": "om-technician",
+      "tema": "peran",
+      "judul": {
+        "id": "Teknisi operasi dan perawatan",
+        "en": "O&M technician",
+        "zh": "运维技术员"
+      },
+      "isi": {
+        "id": "Tugasnya menjaga pembangkit tetap tersedia, merawat berkala, dan memperbaiki inverter atau sistem. BNSP mencatat skema pelaksana junior dan senior pemeliharaan PLTS (surya) serta operator PLTMH (mikrohidro). Biasakan menulis laporan gangguan: gejala, penyebab, tindakan, dan hasil.",
+        "en": "The job is to keep the plant available, carry out periodic maintenance, and repair inverters or systems. BNSP lists schemes for junior and senior solar PV (PLTS) maintenance executors and for micro-hydro (PLTMH) operators. Make a habit of writing fault reports: symptom, cause, action and result.",
+        "zh": "工作内容是保持电站可用、定期维护并修理逆变器或系统。BNSP 列有光伏（PLTS）初级和高级维护实施员以及微水电（PLTMH）操作员认证方案。养成撰写故障报告的习惯：现象、原因、措施和结果。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Nama skema disesuaikan dengan daftar BNSP (pelaksana pemeliharaan, bukan teknisi). Uraian tugas adalah gambaran umum.",
+        "en": "Scheme names aligned with the BNSP list (maintenance executor, not technician). The task description is a general picture.",
+        "zh": "认证方案名称已按 BNSP 清单调整（为维护实施员而非技术员）。工作内容为一般性描述。"
+      },
+      "sumber": [
+        {
+          "nama": "BNSP, LSP Energi Terbarukan: daftar skema sertifikasi",
+          "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+          "tanggal": "2026-12-25"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Peta kerja hijau",
+            "en": "Green jobs map",
+            "zh": "绿色就业地图"
+          },
+          "href": "/kerja"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Energi desa",
-      "en": "Village energy",
-      "zh": "乡村能源"
-     },
-     "href": "/desa-energi"
-    }
-   ]
-  },
-  {
-   "n": 44,
-   "k": "komunitas",
-   "tema": "karier",
-   "judul": {
-    "id": "Aktif di organisasi profesi dan komunitas",
-    "en": "Join professional groups and communities",
-    "zh": "加入行业组织与社区"
-   },
-   "isi": {
-    "id": "Jejaring membuka akses ke lowongan, mentor, dan pelatihan. Forum METI, asosiasi energi, dan komunitas pemuda bisa jadi pintu awal. Pilih satu, hadir rutin, dan ambil peran kecil seperti relawan acara.",
-    "en": "Networks open access to vacancies, mentors and training. METI forums, energy associations and youth communities are good entry points. Pick one, attend regularly and take a small role such as event volunteer.",
-    "zh": "人脉带来招聘、导师和培训机会。METI论坛、能源协会和青年社区是很好的入口。选定一个，经常参加，并承担活动志愿者等小角色。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktis dari bahan METI; belum ada sumber resmi yang kami baca untuk seluruh isinya.",
-    "en": "Practical advice from METI material; we have not read an official source covering all of it.",
-    "zh": "来自METI材料的实用建议；尚未找到可完整佐证的官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Direktori organisasi",
-      "en": "Organisation directory",
-      "zh": "机构名录"
-     },
-     "href": "/direktori"
+      "n": 21,
+      "k": "esg-carbon",
+      "tema": "peran",
+      "judul": {
+        "id": "Spesialis ESG, karbon, dan keberlanjutan",
+        "en": "ESG, carbon and sustainability specialist",
+        "zh": "ESG、碳与可持续发展专员"
+      },
+      "isi": {
+        "id": "Spesialis ESG, karbon, dan keberlanjutan menghitung emisi pabrik, mengelola pembelian sertifikat energi terbarukan (REC), menyiapkan data untuk CBAM (mekanisme karbon perbatasan Uni Eropa), dan menyusun laporan keberlanjutan tahunan. Mulai dengan menyusun inventaris emisi listrik satu gedung.",
+        "en": "ESG, carbon and sustainability specialists calculate factory emissions, manage purchases of renewable energy certificates (REC), prepare data for CBAM (the EU carbon border mechanism) and write annual sustainability reports. Start by building an electricity emissions inventory for one building.",
+        "zh": "ESG、碳和可持续发展专员核算工厂排放、管理可再生能源证书（REC）采购、为 CBAM（欧盟碳边境机制）准备数据，并编写年度可持续发展报告。可从编制一栋建筑的用电排放清单开始。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Karbon dan CBAM",
+            "en": "Carbon and CBAM",
+            "zh": "碳与CBAM"
+          },
+          "href": "/karbon"
+        },
+        {
+          "label": {
+            "id": "Listrik hijau",
+            "en": "Green power",
+            "zh": "绿电市场"
+          },
+          "href": "/pasar-listrik-hijau"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Kalender acara",
-      "en": "Events calendar",
-      "zh": "活动日历"
-     },
-     "href": "/kalender"
-    }
-   ]
-  },
-  {
-   "n": 45,
-   "k": "pilih-prodi",
-   "tema": "karier",
-   "judul": {
-    "id": "Banyak jurusan dibutuhkan",
-    "en": "Many majors are needed",
-    "zh": "多种专业都有需求"
-   },
-   "isi": {
-    "id": "Tidak hanya Teknik Energi Terbarukan: lulusan Elektro, Mesin, Lingkungan, Industri, Keuangan, dan Hukum juga dibutuhkan. Untuk vokasi, Kementerian ESDM mengumumkan D4 spesialisasi energi terbarukan satu tahun di lima politeknik mulai 2022. Periksa apakah program itu masih dibuka.",
-    "en": "Not only renewable energy engineering: electrical, mechanical, environmental, industrial, finance and law graduates are needed too. For vocational study, the energy ministry announced a one-year D4 renewable specialisation at five polytechnics from 2022. Check whether it is still open.",
-    "zh": "不仅是可再生能源工程，电气、机械、环境、工业、金融和法律专业毕业生同样需要。职业教育方面，能矿部宣布自2022年起在五所理工学院开设一年制可再生能源D4专业方向，请确认是否仍在招生。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, program D4 spesialisasi energi terbarukan",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/program-d4-spesialisasi-1-tahun-energi-terbarukan-dibuka-di-5-politeknik-ini",
-     "tanggal": "2022"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Peta kerja hijau",
-      "en": "Green jobs map",
-      "zh": "绿色就业地图"
-     },
-     "href": "/kerja"
-    }
-   ]
-  },
-  {
-   "n": 46,
-   "k": "sertifikasi-jenjang",
-   "tema": "sertifikasi",
-   "judul": {
-    "id": "Pilih sertifikasi sesuai jenjang",
-    "en": "Choose certification by career level",
-    "zh": "按职级选择认证"
-   },
-   "isi": {
-    "id": "Teknisi lapangan sebaiknya mendahulukan sertifikat pelaksana atau teknisi instalasi. Engineer dan manajer proyek membidik skema perancang, inspektur, auditor energi, atau manajer energi. Untuk pekerjaan ketenagalistrikan, pastikan skemanya memenuhi kewajiban sertifikat kompetensi.",
-    "en": "Field technicians should start with installer or technician certificates. Engineers and project managers can aim for design, inspector, energy auditor or energy manager schemes. For electricity work, make sure the scheme satisfies the mandatory certificate requirement.",
-    "zh": "现场技术员宜先考安装或技术员证书；工程师和项目经理可考设计、检验、能源审计师或能源经理认证。从事电力工作时，请确认所考项目满足强制证书要求。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "BNSP, LSP Energi Terbarukan",
-     "url": "https://bnsp.go.id/lsp/energi-terbarukan",
-     "tanggal": "2026-11-08"
+      "n": 22,
+      "k": "grid-engineer",
+      "tema": "peran",
+      "judul": {
+        "id": "Engineer integrasi jaringan dan listrik",
+        "en": "Grid integration and electrical engineer",
+        "zh": "电网接入与电气工程师"
+      },
+      "isi": {
+        "id": "Engineer integrasi jaringan menganalisis dampak interkoneksi pembangkit energi terbarukan pada stabilitas jaringan. Ia juga merancang proteksi zero export (tanpa kirim listrik ke jaringan) dan anti islanding (inverter berhenti saat jaringan padam). Kuatkan dasar sistem tenaga dan studi aliran daya.",
+        "en": "Grid integration engineers analyse how connecting renewable power plants affects grid stability. They also design zero export protection (no power sent to the grid) and anti-islanding protection (the inverter stops when the grid goes down). Strengthen your power system basics and load flow studies.",
+        "zh": "并网工程师分析可再生能源电站接入对电网稳定性的影响，还设计零上网（不向电网送电）和防孤岛（电网停电时逆变器停机）保护。请打牢电力系统基础和潮流分析功底。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Halaman jaringan",
+            "en": "Grid page",
+            "zh": "电网专页"
+          },
+          "href": "/jaringan"
+        }
+      ]
     },
     {
-     "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
-     "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
-     "tanggal": "2018-09-03"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Peta kerja hijau",
-      "en": "Green jobs map",
-      "zh": "绿色就业地图"
-     },
-     "href": "/kerja"
-    }
-   ]
-  },
-  {
-   "n": 47,
-   "k": "waspada-pelatihan",
-   "tema": "sertifikasi",
-   "judul": {
-    "id": "Waspadai pelatihan tanpa lisensi",
-    "en": "Beware of unlicensed training",
-    "zh": "警惕无证培训"
-   },
-   "isi": {
-    "id": "Sebelum membayar, cek apakah penyelenggara ujinya LSP berlisensi BNSP atau lembaga sertifikasi kompetensi yang diakui Ditjen Ketenagalistrikan. Periksa status aktif, masa berlaku lisensi, dan apakah skema yang ditawarkan tercantum. Minta nama skema dan nomor lisensi secara tertulis.",
-    "en": "Before paying, check that the examiner is a BNSP-licensed body or a certification body recognised by the electricity directorate. Check active status, licence expiry and that the offered scheme is listed. Ask for scheme name and licence number in writing.",
-    "zh": "缴费前请确认考核方是BNSP许可的认证机构或电力总局认可的能力认证机构，核对状态、许可有效期以及所售项目是否在列，并索取书面项目名称和许可编号。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "BNSP, daftar Lembaga Sertifikasi Profesi",
-     "url": "https://bnsp.go.id/lsp",
-     "tanggal": "2026-11-08"
+      "n": 23,
+      "k": "analis-kebijakan",
+      "tema": "peran",
+      "judul": {
+        "id": "Analis energi dan peneliti kebijakan",
+        "en": "Energy analyst and policy researcher",
+        "zh": "能源分析师与政策研究员"
+      },
+      "isi": {
+        "id": "Lowongan analis energi dan peneliti kebijakan bisa Anda cari di lembaga kajian, asosiasi seperti METI, AESI, dan APLSI, kementerian, atau konsultan. Pekerjaannya antara lain menganalisis kebijakan bauran energi dan dampak ekonominya. Tulis satu ulasan kebijakan bersumber sebagai contoh karya.",
+        "en": "Look for energy analyst and policy researcher openings at think tanks, associations such as METI, AESI and APLSI, ministries or consultancies. The work includes analysing energy mix policy and its economic effects. Write one policy review with sources as a work sample.",
+        "zh": "能源分析师和政策研究员的岗位可在智库、METI、AESI、APLSI 等协会、政府部委或咨询公司寻找。工作包括分析能源结构政策及其经济影响。可撰写一篇注明来源的政策评论作为作品样本。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Direktori organisasi",
+            "en": "Organisation directory",
+            "zh": "机构名录"
+          },
+          "href": "/direktori"
+        },
+        {
+          "label": {
+            "id": "Insight",
+            "en": "Insight",
+            "zh": "洞察"
+          },
+          "href": "/insight"
+        }
+      ]
     },
     {
-     "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
-     "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
-     "tanggal": "2018-09-03"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Jawaban untuk pencari kerja",
-      "en": "Answers for job seekers",
-      "zh": "求职者问答"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 48,
-   "k": "program-sdm-industri",
-   "tema": "belajar",
-   "judul": {
-    "id": "Program peningkatan SDM yang terhubung industri",
-    "en": "Industry-linked workforce programmes",
-    "zh": "对接产业的人才培养项目"
-   },
-   "isi": {
-    "id": "Pada 2026 METI meneken MoU dengan Institut Teknologi PLN untuk menghubungkan kuliah dengan kebutuhan industri. Kementerian ESDM dan Swiss juga menjalankan Renewable Energy Skills Development tahap II (2025 sampai 2028) di 19 politeknik dan lembaga pelatihan di 15 provinsi. Cek apakah kampus Anda termasuk.",
-    "en": "In 2026 METI signed an MoU with Institut Teknologi PLN to link study with industry needs. The energy ministry and Switzerland also run Renewable Energy Skills Development phase II (2025 to 2028) at 19 polytechnics and training bodies in 15 provinces. Check whether your campus is included.",
-    "zh": "2026年METI与PLN理工学院签署备忘录，使教学对接产业需求。能矿部与瑞士还在15个省的19所理工学院和培训机构实施可再生能源技能发展二期（2025至2028年）。请确认您的学校是否在内。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Dunia Energi, MoU METI dan Institut Teknologi PLN",
-     "url": "https://www.dunia-energi.com/kolaborasi-meti-itpln-perkuat-sdm-energi-terbarukan/",
-     "tanggal": "2026-09-03"
+      "n": 24,
+      "k": "business-development",
+      "tema": "peran",
+      "judul": {
+        "id": "Pengembangan bisnis energi terbarukan",
+        "en": "Renewable energy business development",
+        "zh": "可再生能源业务拓展"
+      },
+      "isi": {
+        "id": "Peran pengembangan bisnis merancang tawaran perjanjian jual beli listrik atau tanpa modal awal untuk pelanggan komersial, mengurus kuota industri, dan membangun kemitraan dengan investor atau kawasan industri. Pelajari cara membaca profil beban dan kontrak.",
+        "en": "Business development roles design power purchase agreement or zero upfront cost offers for commercial customers, handle industrial quotas, and build partnerships with investors or industrial estates. Learn how to read load profiles and contracts.",
+        "zh": "业务拓展岗位为商业客户设计购电协议或零首付方案、办理工业配额，并与投资者或工业园区建立合作。请学会阅读负荷曲线和合同。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kawasan industri",
+            "en": "Industrial estates",
+            "zh": "工业园区"
+          },
+          "href": "/kawasan"
+        }
+      ]
     },
     {
-     "nama": "Kementerian ESDM, kerja sama Indonesia dan Swiss tahap II",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/indonesia-swiss-kolaborasi-bangun-talenta-unggul-di-sektor-energi-bersih",
-     "tanggal": "2026-01-22"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Kalender acara",
-      "en": "Events calendar",
-      "zh": "活动日历"
-     },
-     "href": "/kalender"
-    }
-   ]
-  },
-  {
-   "n": 49,
-   "k": "luar-jawa",
-   "tema": "karier",
-   "judul": {
-    "id": "Siap ditempatkan di luar Jawa",
-    "en": "Be ready to work outside Java",
-    "zh": "做好外岛工作准备"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, sebagian besar proyek panas bumi, hidro, dan listrik desa berada di Sumatera, Sulawesi, Kalimantan, Nusa Tenggara, Maluku, dan Papua. Program listrik desa menargetkan 5.758 desa yang belum berlistrik PLN sampai 2029. Lihat peta proyek per provinsi sebelum memilih lokasi.",
-    "en": "According to METI material, most geothermal, hydro and village electrification projects are in Sumatra, Sulawesi, Kalimantan, Nusa Tenggara, Maluku and Papua. The village electricity programme targets 5,758 villages without PLN power by 2029. Check the provincial project map before choosing.",
-    "zh": "根据METI材料，多数地热、水电和乡村通电项目位于苏门答腊、苏拉威西、加里曼丹、努沙登加拉、马鲁古和巴布亚。乡村通电计划目标是到2029年覆盖5,758个尚无PLN供电的村庄。择地前请查看各省项目地图。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Angka 5.758 desa sudah kami baca di rilis Kementerian ESDM. Porsi proyek di luar Jawa belum kami hitung.",
-    "en": "The 5,758 villages figure was read in an energy ministry release. The share of projects outside Java was not calculated.",
-    "zh": "5,758个村庄这一数字已在能矿部新闻稿中核实；外岛项目占比未经测算。"
-   },
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, listrik desa menjangkau 1,2 juta rumah tangga",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
-     "tanggal": "2025-09-02"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Peta proyek",
-      "en": "Project map",
-      "zh": "项目地图"
-     },
-     "href": "/proyek"
+      "n": 25,
+      "k": "kerja-panas-bumi",
+      "tema": "pasar",
+      "judul": {
+        "id": "Peluang kerja panas bumi",
+        "en": "Geothermal jobs",
+        "zh": "地热就业机会"
+      },
+      "isi": {
+        "id": "RUPTL 2025 sampai 2034 diperkirakan membuka 42.700 pekerjaan hijau di panas bumi (PLTP), dengan rencana tambahan 5,2 GW. Angka ini perkiraan sepanjang periode, bukan lowongan yang sedang dibuka. Siapkan sertifikasi panas bumi sesuai peran, misalnya operator, inspektur, atau ahli kebumian.",
+        "en": "The 2025 to 2034 PLN plan is estimated to create 42,700 green jobs in geothermal, with 5.2 GW of planned additions. This is a ten-year estimate, not current vacancies. Prepare the geothermal certificate that fits your role, such as operator, inspector or geoscientist.",
+        "zh": "2025至2034年电力规划预计在地热领域带来42,700个绿色岗位，规划新增5.2吉瓦。这是十年期估算，并非当前招聘数。请按岗位准备地热认证，如运行员、检验员或地学专家。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
+          "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
+          "tanggal": "2025-06-19"
+        },
+        {
+          "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+          "tanggal": "2025-05-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panas bumi",
+            "en": "Geothermal",
+            "zh": "地热"
+          },
+          "href": "/panas-bumi"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Akses energi",
-      "en": "Energy access",
-      "zh": "能源可及性"
-     },
-     "href": "/akses-energi"
+      "n": 26,
+      "k": "kerja-bayu",
+      "tema": "pasar",
+      "judul": {
+        "id": "Peluang kerja energi angin",
+        "en": "Wind jobs",
+        "zh": "风电就业机会"
+      },
+      "isi": {
+        "id": "RUPTL diperkirakan membuka 58.938 pekerjaan hijau di energi angin (PLTB) untuk rencana tambahan 7,2 GW hingga 2034. Ini perkiraan, bukan jumlah lowongan. Ikuti lokasi proyek dan pengadaan PLN agar tahu kapan kebutuhan konstruksinya muncul.",
+        "en": "The plan is estimated to create 58,938 green jobs in wind for 7.2 GW of additions to 2034. It is an estimate, not a vacancy count. Follow project sites and PLN procurement to see when construction demand appears.",
+        "zh": "规划预计为2034年前新增的7.2吉瓦风电带来58,938个绿色岗位。这是估算而非招聘数。请关注项目地点和PLN采购，掌握施工用工时点。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
+          "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
+          "tanggal": "2025-06-19"
+        },
+        {
+          "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+          "tanggal": "2025-05-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi angin",
+            "en": "Wind",
+            "zh": "风能"
+          },
+          "href": "/angin"
+        },
+        {
+          "label": {
+            "id": "Lelang PLN",
+            "en": "PLN tenders",
+            "zh": "PLN招标"
+          },
+          "href": "/lelang"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "k": "kerja-baterai",
+      "tema": "pasar",
+      "judul": {
+        "id": "Peluang kerja baterai penyimpanan",
+        "en": "Battery storage jobs",
+        "zh": "储能电池就业机会"
+      },
+      "isi": {
+        "id": "Untuk baterai penyimpanan (BESS), RUPTL diperkirakan membuka 68.193 pekerjaan. PLTA pompa dihitung terpisah, sekitar 94.195 pekerjaan. Keduanya angka perkiraan sepanjang 2025 sampai 2034.",
+        "en": "Battery energy storage is estimated at 68,193 jobs under the plan. Pumped hydro storage is counted separately at about 94,195. Both are estimates for 2025 to 2034.",
+        "zh": "按规划，电池储能预计带来68,193个岗位；抽水蓄能另计，约94,195个。两者均为2025至2034年的估算。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
+          "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
+          "tanggal": "2025-06-19"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baterai",
+            "en": "Batteries",
+            "zh": "电池"
+          },
+          "href": "/baterai-ev"
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "k": "kerja-jaringan",
+      "tema": "pasar",
+      "judul": {
+        "id": "Peluang kerja transmisi, gardu induk, dan distribusi",
+        "en": "Transmission, substation and distribution jobs",
+        "zh": "输电、变电站与配电就业"
+      },
+      "isi": {
+        "id": "Dari lebih 1,7 juta pekerjaan dalam RUPTL, sekitar 881 ribu ada di transmisi, gardu induk, dan distribusi, lebih dari separuhnya. Rencana mencakup hampir 48.000 kms transmisi dan 108.000 MVA gardu induk. Keterampilan tegangan menengah dan tinggi sangat relevan.",
+        "en": "Of the more than 1.7 million jobs in the plan, about 881,000 are in transmission, substations and distribution, over half. The plan includes nearly 48,000 circuit-km of transmission and 108,000 MVA of substations. Medium and high voltage skills are highly relevant.",
+        "zh": "规划中超过170万个岗位里，约88.1万个在输电、变电站和配电环节，占一半以上。规划含近48,000回路公里线路和108,000兆伏安变电容量。中高压技能很有用。"
+      },
+      "periksa": "sesuai",
+      "catatan": {
+        "id": "Kementerian ESDM menulis 881.132 tenaga kerja. Satu laporan media menulis 811.132, yang tidak cocok dengan totalnya.",
+        "en": "The energy ministry states 881,132 workers. One media report gives 811,132, which does not fit the total.",
+        "zh": "能矿部公布为881,132人。一家媒体写作811,132，与总数不符。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, pembangunan transmisi 47 ribu kms",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/alirkan-setrum-bersih-ke-wilayah-pelosok-pemerintah-bangun-transmisi-47-ribu-kms",
+          "tanggal": "2025-05-30"
+        },
+        {
+          "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+          "tanggal": "2025-05-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Halaman jaringan",
+            "en": "Grid page",
+            "zh": "电网专页"
+          },
+          "href": "/jaringan"
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "k": "kerja-hidro-surya-desa",
+      "tema": "pasar",
+      "judul": {
+        "id": "Peluang di hidro, surya, bioenergi, dan desa",
+        "en": "Hydro, solar, bioenergy and village jobs",
+        "zh": "水电、光伏、生物能源与乡村岗位"
+      },
+      "isi": {
+        "id": "Surya adalah penyerap terbesar, diperkirakan 348.057 pekerjaan hijau di RUPTL. Selain tenaga teknik besar, desa butuh operator PLTMH dan PLTS yang bisa dikelola BUMDes atau koperasi desa. BNSP mencatat skema operator mikrohidro dan PLTS.",
+        "en": "Solar is the largest employer, estimated at 348,057 green jobs in the plan. Villages also need micro-hydro and solar operators, possibly run by village enterprises or cooperatives. BNSP lists micro-hydro and solar operator schemes.",
+        "zh": "光伏吸纳就业最多，规划中预计348,057个绿色岗位。村庄还需要微水电和光伏运行员，可由村属企业或合作社管理。BNSP设有微水电和光伏运行认证。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
+          "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
+          "tanggal": "2025-06-19"
+        },
+        {
+          "nama": "BNSP, LSP Energi Terbarukan",
+          "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+          "tanggal": "2026-11-08"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Energi desa",
+            "en": "Village energy",
+            "zh": "乡村能源"
+          },
+          "href": "/desa-energi"
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "k": "gaji-awal-menengah",
+      "tema": "gaji",
+      "judul": {
+        "id": "Membaca kisaran gaji awal",
+        "en": "Reading entry-level salary figures",
+        "zh": "如何看待起薪数字"
+      },
+      "isi": {
+        "id": "Sebagai pembanding umum, rata-rata upah buruh nasional menurut BPS adalah Rp3,42 juta per bulan pada Agustus 2026. Angka ini mencakup semua bidang, bukan khusus energi terbarukan. Untuk menilai tawaran, bandingkan beberapa lowongan untuk peran dan kota yang sama, dan pastikan apakah gaji yang disebut sudah termasuk tunjangan.",
+        "en": "As a general benchmark, the national average worker wage according to BPS (Statistics Indonesia) was Rp3.42 million per month in August 2026. It covers all sectors, not renewable energy specifically. To judge an offer, compare several vacancies for the same role and city, and confirm whether the stated salary includes allowances.",
+        "zh": "作为总体参照，BPS（印尼统计局）数据显示 2026 年 8 月全国工人平均工资为每月 342 万印尼盾。该数字涵盖所有行业，并非专指可再生能源。评估报价时，请比较同一岗位、同一城市的多个招聘启事，并确认所列薪资是否含津贴。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Kisaran lowongan dan angka Loker.id dari bahan dibuang karena tidak bisa kami buka.",
+        "en": "The vacancy range and Loker.id figures from the source material were removed because we could not open them.",
+        "zh": "删去原材料中的招聘薪资区间和 Loker.id 数字，因为无法打开核实。"
+      },
+      "sumber": [
+        {
+          "nama": "Databoks (diberitakan dari BPS): rata-rata upah buruh Agustus 2026",
+          "url": "https://databoks.katadata.co.id/ketenagakerjaan/statistik/6aed33e65398f/rata-rata-upah-buruh-indonesia-agustus-2026-terendah-di-jawa-tengah",
+          "tanggal": "2026-11-06"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Jawaban untuk pencari kerja",
+            "en": "Answers for job seekers",
+            "zh": "求职者问答"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "k": "gaji-staf-pembangkit",
+      "tema": "gaji",
+      "judul": {
+        "id": "Gaji staf pembangkit dan sektor publik",
+        "en": "Pay for power plant and public sector staff",
+        "zh": "电站与公共部门人员薪资"
+      },
+      "isi": {
+        "id": "Untuk posisi di pembangkit maupun sektor publik, jangan berpegang pada angka gaji yang beredar. Baca pengumuman rekrutmen resmi, lalu tanyakan gaji pokok, tunjangan, lembur, dan penempatannya. Untuk formasi ASN (aparatur sipil negara), minta rincian gaji pokok dan tunjangan secara terpisah.",
+        "en": "For power plant or public sector posts, do not rely on salary figures passed around. Read the official recruitment notice, then ask about base pay, allowances, overtime and placement. For ASN (civil servant) posts, ask for base pay and allowances to be itemised separately.",
+        "zh": "无论电站岗位还是公共部门岗位，都不要依赖流传的薪资数字。请阅读官方招聘公告，并询问基本工资、津贴、加班费和派驻地点。对于 ASN（国家公务员）岗位，请要求分别列明基本工资和津贴。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Jawaban untuk pencari kerja",
+            "en": "Answers for job seekers",
+            "zh": "求职者问答"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "k": "gaji-senior",
+      "tema": "gaji",
+      "judul": {
+        "id": "Gaji senior engineer dan spesialis",
+        "en": "Senior engineer and specialist pay",
+        "zh": "高级工程师与专家薪资"
+      },
+      "isi": {
+        "id": "Gaji senior engineer dan spesialis sangat bergantung pada tanggung jawab, skala proyek, teknologi, dan lokasi. Sebelum bernegosiasi, kumpulkan beberapa lowongan setara dan tanya rekan seprofesi. Siapkan bukti proyek yang pernah Anda pimpin beserta hasilnya.",
+        "en": "Pay for senior engineers and specialists depends heavily on responsibility, project scale, technology and location. Before negotiating, gather several comparable vacancies and ask peers. Prepare evidence of projects you have led and their results.",
+        "zh": "高级工程师和专家的薪酬很大程度上取决于职责、项目规模、技术和地点。谈薪前请收集若干同级招聘信息并向同行打听，准备好您主导过的项目及成果的证明。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Jawaban untuk pencari kerja",
+            "en": "Answers for job seekers",
+            "zh": "求职者问答"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "k": "survei-gaji",
+      "tema": "gaji",
+      "judul": {
+        "id": "Data gaji belum mewakili, perlu survei",
+        "en": "Pay data is not representative yet",
+        "zh": "薪资数据代表性不足"
+      },
+      "isi": {
+        "id": "Rilis upah BPS yang kami baca memuat rata-rata nasional, Rp3,42 juta pada Agustus 2026, bukan upah per profesi energi terbarukan, dan sampel portal lowongan masih kecil. Bahan METI mengusulkan survei kompensasi tahunan anggota. Sebelum ada survei, pakai beberapa sumber dan tanyakan rentang gaji saat wawancara.",
+        "en": "The BPS wage release we read gives a national average, Rp3.42 million in August 2026, not wages by renewable energy occupation and job portal samples are small. METI material proposes an annual member pay survey. Until then, use several sources and ask for the salary range at interview.",
+        "zh": "我们查阅的BPS工资公报只给出全国平均值（2026年8月为342万印尼盾），没有可再生能源细分职业工资，招聘网站样本也小。METI材料建议开展年度会员薪酬调查。在此之前请参考多个来源，并在面试时询问薪资区间。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "BPS, upah buruh Agustus 2026",
+          "url": "https://www.bps.go.id/id/pressrelease/2026/11/05/169961/tingkat-pengangguran-terbuka--tpt--sebesar-4-75-persen---rata-rata-upah-buruh-sebesar-3-42-juta-rupiah.html",
+          "tanggal": "2026-11-05"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Jawaban untuk pencari kerja",
+            "en": "Answers for job seekers",
+            "zh": "求职者问答"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "k": "reskilling-fosil",
+      "tema": "karier",
+      "judul": {
+        "id": "Pekerja sektor fosil bisa beralih",
+        "en": "Fossil sector workers can transfer",
+        "zh": "化石能源从业者可转岗"
+      },
+      "isi": {
+        "id": "Keterampilan pembangkitan dan kelistrikan dari sektor fosil bisa dialihkan ke proyek energi terbarukan, co-firing biomassa, dan jaringan baru. Petakan tugas Anda sekarang ke skema sertifikasi yang paling dekat, lalu tambahkan modul surya, baterai, atau jaringan.",
+        "en": "Power generation and electrical skills from the fossil sector can be transferred to renewable energy projects, biomass co-firing and new grids. Map your current tasks to the closest certification scheme, then add solar, battery or grid modules.",
+        "zh": "化石能源行业的发电和电气技能可以转用于可再生能源项目、生物质掺烧和新建电网。把目前的工作对应到最接近的认证方案，再补修光伏、电池或电网课程。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Transisi PLTU",
+            "en": "Coal transition",
+            "zh": "煤电转型"
+          },
+          "href": "/transisi-pltu"
+        },
+        {
+          "label": {
+            "id": "Peta kerja hijau",
+            "en": "Green jobs map",
+            "zh": "绿色就业地图"
+          },
+          "href": "/kerja"
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "k": "ppsdm-kebtke",
+      "tema": "belajar",
+      "judul": {
+        "id": "Pelatihan resmi PPSDM KEBTKE",
+        "en": "Official training from PPSDM KEBTKE",
+        "zh": "PPSDM KEBTKE官方培训"
+      },
+      "isi": {
+        "id": "PPSDM KEBTKE, pusat pengembangan SDM di bawah Kementerian ESDM, menyelenggarakan diklat dan sertifikasi, termasuk untuk operator PLTS terpusat pada Februari 2020. Sertifikasi ketenagalistrikan lewat lembaga sertifikasinya mengacu pada SKTTK. Tanyakan jadwal, biaya, dan syarat peserta langsung ke lembaga.",
+        "en": "PPSDM KEBTKE, the energy ministry's training centre, runs training and certification including one for solar plant operators in February 2020. Its electricity certification follows SKTTK. Ask the centre directly about schedules, fees and entry requirements.",
+        "zh": "PPSDM KEBTKE是能矿部的人力培训中心，开展培训与认证，例如2020年2月的光伏电站运行员班，其电力认证依据SKTTK。日程、费用和条件请直接咨询该机构。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, diklat dan sertifikasi operator PLTS PPSDM KEBTKE",
+          "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/ppsdm-kebtke-selenggarakan-diklat-dan-sertifikasi-operator-plts-bagi-masyarakat-",
+          "tanggal": "2020-02-03"
+        },
+        {
+          "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
+          "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
+          "tanggal": "2018-09-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Peta kerja hijau",
+            "en": "Green jobs map",
+            "zh": "绿色就业地图"
+          },
+          "href": "/kerja"
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "k": "pket",
+      "tema": "belajar",
+      "judul": {
+        "id": "Pusat Keterampilan Energi Terbarukan (PKET)",
+        "en": "Renewable Energy Skills Center (PKET)",
+        "zh": "可再生能源技能中心（PKET）"
+      },
+      "isi": {
+        "id": "PKET dibentuk untuk meningkatkan keterampilan tenaga kerja agar sesuai kebutuhan industri, termasuk menyusun standar dan kurikulum bersama pemerintah, usaha, lembaga riset, dan pendidikan. Pada Desember 2026 PKET mengadakan Power Up 2026 untuk pelajar di Universitas Indonesia. Pantau kegiatannya untuk peluang pelatihan.",
+        "en": "PKET was formed to raise workforce skills to industry needs, including developing standards and curricula with government, business, research and education bodies. In December 2026 it held Power Up 2026 for school students at Universitas Indonesia. Watch its activities for training opportunities.",
+        "zh": "PKET旨在使劳动者技能匹配产业需求，包括与政府、企业、科研和教育机构共同制定标准和课程。2026年12月在印尼大学为学生举办Power Up 2026。可关注其活动寻找培训机会。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Listrik Indonesia, MoU Pusat Keterampilan Energi Terbarukan",
+          "url": "https://listrikindonesia.com/detail/17101/pket-tandatangani-mou-kolaborasi-lintas-sektor-targetkan-sdm-unggul-energi-bersih",
+          "tanggal": "2025-07-01"
+        },
+        {
+          "nama": "Koran Jakarta, PKET Power Up 2026",
+          "url": "https://koran-jakarta.com/2026-12-13/transisi-energi-butuh-sdm-kompeten-generasi-muda-jadi-kunci",
+          "tanggal": "2026-12-13"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 37,
+      "k": "aesi-academy",
+      "tema": "belajar",
+      "judul": {
+        "id": "Belajar mandiri lewat kelas daring surya",
+        "en": "Self-study through online solar courses",
+        "zh": "通过在线光伏课程自学"
+      },
+      "isi": {
+        "id": "Kelas daring surya bisa jadi cara belajar mandiri. Sebelum mendaftar, periksa daftar kelas, pengajar, biaya, dan bentuk sertifikatnya. Sertifikat kelas bukan pengganti sertifikat kompetensi resmi.",
+        "en": "Online solar courses can be a way to study on your own. Before enrolling, check the course list, instructors, fees and type of certificate. A course certificate does not replace an official competency certificate.",
+        "zh": "在线光伏课程可作为自学途径。报名前请查看课程清单、讲师、费用和证书类型。课程结业证书不能代替官方职业能力证书。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 38,
+      "k": "in-house-skttk",
+      "tema": "belajar",
+      "judul": {
+        "id": "Pelatihan dan uji kompetensi untuk kelompok",
+        "en": "Group training and competency tests",
+        "zh": "团体培训与考核"
+      },
+      "isi": {
+        "id": "Jika Anda belajar bersama rekan sekantor atau sekampus, tanyakan apakah penyedia bisa memberi pembekalan dan uji kompetensi untuk kelompok. Pastikan penyelenggara ujinya lembaga berlisensi, dan minta penawaran tertulis berisi biaya, skema, jumlah peserta, dan jadwal.",
+        "en": "If you study with colleagues or classmates, ask whether a provider can offer preparation and competency testing for a group. Make sure the testing body is licensed, and ask for a written offer stating fees, scheme, number of participants and schedule.",
+        "zh": "如果您与同事或同学一起学习，可询问培训方能否为团体提供考前辅导和能力考核。请确认考核机构持有许可，并索取写明费用、认证方案、人数和时间安排的书面报价。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 39,
+      "k": "kunjungan-lapangan",
+      "tema": "belajar",
+      "judul": {
+        "id": "Kunjungan industri ke pembangkit",
+        "en": "Field visits to power plants",
+        "zh": "电站实地参访"
+      },
+      "isi": {
+        "id": "Kunjungan lapangan membantu menghubungkan teori dengan operasi nyata. MoU METI dan Institut Teknologi PLN (2026) membuka kunjungan industri mahasiswa ke unit kerja anggota METI. Minta dosen atau himpunan mengajukan kunjungan dan siapkan daftar pertanyaan teknis.",
+        "en": "Field visits link theory with real operations. The 2026 MoU between METI and Institut Teknologi PLN opens student industry visits to METI member sites. Ask your lecturer or student association to request a visit and prepare technical questions.",
+        "zh": "实地参访有助于把理论与实际运行联系起来。2026年METI与PLN理工学院的谅解备忘录为学生开放会员单位参访。请让老师或学生会提出申请并准备技术问题。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Contoh kunjungan mahasiswa ke PLTP Sarulla 330 MW tidak kami temukan sumbernya, jadi tidak dipakai sebagai fakta.",
+        "en": "No source was found for the student visit to the 330 MW Sarulla plant, so it is not stated as fact.",
+        "zh": "未找到学生参访330兆瓦Sarulla地热电站的来源，故不作为事实引用。"
+      },
+      "sumber": [
+        {
+          "nama": "Dunia Energi, MoU METI dan Institut Teknologi PLN",
+          "url": "https://www.dunia-energi.com/kolaborasi-meti-itpln-perkuat-sdm-energi-terbarukan/",
+          "tanggal": "2026-09-03"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 40,
+      "k": "magang-epc-ipp",
+      "tema": "belajar",
+      "judul": {
+        "id": "Magang di perusahaan EPC dan pengembang listrik",
+        "en": "Internships at EPC firms and power developers",
+        "zh": "在EPC与独立发电企业实习"
+      },
+      "isi": {
+        "id": "Magang di tim survei, desain, atau ESG memberi pengalaman memakai data tagihan dan aturan PLN yang nyata. MoU METI dan Institut Teknologi PLN membuka magang dan rekrutmen alumni sesuai kebutuhan anggota. Di kampus lain, kirim surat ke perusahaan dengan contoh desain Anda.",
+        "en": "Internships in survey, design or ESG teams give real experience with bills and PLN rules. The METI and Institut Teknologi PLN MoU opens internships and alumni recruitment based on member needs. Elsewhere, write to firms and attach a sample design.",
+        "zh": "在勘察、设计或ESG团队实习，可接触真实电费数据和PLN规则。METI与PLN理工学院的备忘录按会员需求开放实习和校友招聘。其他学校学生可附设计样例向企业自荐。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Dunia Energi, MoU METI dan Institut Teknologi PLN",
+          "url": "https://www.dunia-energi.com/kolaborasi-meti-itpln-perkuat-sdm-energi-terbarukan/",
+          "tanggal": "2026-09-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Direktori organisasi",
+            "en": "Organisation directory",
+            "zh": "机构名录"
+          },
+          "href": "/direktori"
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "k": "tugas-akhir-riset",
+      "tema": "belajar",
+      "judul": {
+        "id": "Riset tugas akhir bersama industri dan BRIN",
+        "en": "Final project research with industry and BRIN",
+        "zh": "与企业及BRIN合作毕业研究"
+      },
+      "isi": {
+        "id": "Contoh topik terapan: daur ulang baterai lithium ion, sel surya perovskit, elektrolisis hidrogen, dan co-firing biomassa. Tanyakan ke dosen dan BRIN (Badan Riset dan Inovasi Nasional) soal peluang bimbingan, data, atau alat, dan sepakati hak publikasi sejak awal. Untuk studi lanjut, LPDP mencantumkan energi di antara bidang strategis beasiswanya.",
+        "en": "Example applied topics: lithium-ion battery recycling, perovskite solar cells, hydrogen electrolysis and biomass co-firing. Ask your lecturers and BRIN (the National Research and Innovation Agency) about supervision, data or equipment, and agree on publication rights early. For further study, LPDP (the state scholarship fund) lists energy among its strategic scholarship fields.",
+        "zh": "应用课题示例：锂离子电池回收、钙钛矿太阳能电池、电解制氢和生物质掺烧。向导师和 BRIN（国家研究与创新署）咨询指导、数据或设备机会，并尽早约定发表权。如需深造，LPDP（国家奖学金基金）将能源列为奖学金战略领域之一。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Daftar topik kini ditulis sebagai contoh, bukan program riset BRIN yang sudah dipastikan.",
+        "en": "The topic list is now presented as examples, not as confirmed BRIN research programmes.",
+        "zh": "课题清单现作为示例列出，并非已确认的 BRIN 研究项目。"
+      },
+      "sumber": [
+        {
+          "nama": "LPDP: transformasi beasiswa 2026",
+          "url": "https://lpdp.kemenkeu.go.id/en/informasi/berita/lpdp-perkuat-transformasi-beasiswa-untuk-cetak-talenta-unggul-indonesia-menuju-2045",
+          "tanggal": "2026-02-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Sektor dan riset",
+            "en": "Sectors",
+            "zh": "行业"
+          },
+          "href": "/sektor"
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "k": "super-deduction",
+      "tema": "belajar",
+      "judul": {
+        "id": "Pengurangan pajak untuk perusahaan yang menerima magang",
+        "en": "Tax deduction for firms hosting interns",
+        "zh": "接收实习企业的税收扣除"
+      },
+      "isi": {
+        "id": "PMK 128/PMK.010/2019 memberi pengurangan penghasilan bruto sampai 200% dari biaya praktik kerja, magang, atau pembelajaran: 100% biaya biasa ditambah paling banyak 100%. Berlaku bagi wajib pajak badan dengan syarat, antara lain tidak sedang rugi fiskal, perjanjian kerja sama dan kompetensi yang tercantum dalam aturan. Sebutkan peluang ini saat mengusulkan magang ke perusahaan.",
+        "en": "Finance Ministry Regulation 128/2019 allows a deduction of up to 200% of practical work, internship or teaching costs: the normal 100% plus up to 100% extra. It applies to corporate taxpayers meeting conditions such as no fiscal loss, a cooperation agreement and listed competencies. Mention it when proposing internships.",
+        "zh": "财政部第128/2019号条例允许按实习、学徒或教学费用最高200%做税前扣除：正常100%加最多额外100%。适用于满足条件的企业纳税人，如无税务亏损、签订合作协议且属于所列能力。向企业提议实习时可提及。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PMK 128/PMK.010/2019, Direktorat Jenderal Pajak",
+          "url": "https://pajak.go.id/id/peraturan/4O1aw7elPG-128-pmk-010-2019",
+          "tanggal": "2019-09-06"
+        },
+        {
+          "nama": "PMK 128/PMK.010/2019, status berlaku (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/128156/pmk-no-128pmk0102019",
+          "tanggal": "2019-09-06"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Insentif",
+            "en": "Incentives",
+            "zh": "激励政策"
+          },
+          "href": "/kebijakan"
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "k": "portofolio",
+      "tema": "karier",
+      "judul": {
+        "id": "Bangun portofolio proyek sejak kuliah",
+        "en": "Build a project portfolio while studying",
+        "zh": "在校期间积累项目作品集"
+      },
+      "isi": {
+        "id": "Buat studi kasus desain PLTS desa: beban, ukuran modul dan baterai, perkiraan produksi, biaya, dan asumsinya, lalu simpan sebagai PDF. Kalkulator PLTS atap di situs ini bisa jadi titik awal hitungan.",
+        "en": "Make a case study of a village solar PV (PLTS) design: load, module and battery sizing, estimated output, cost and assumptions, then save it as a PDF. The rooftop solar calculator on this site can be a starting point for the numbers.",
+        "zh": "做一个乡村光伏（PLTS）设计案例：负荷、组件与电池容量、预计发电量、成本和假设，并存为 PDF。本网站的屋顶光伏计算器可作为计算起点。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kalkulator",
+            "en": "Calculator",
+            "zh": "计算器"
+          },
+          "href": "/alat"
+        },
+        {
+          "label": {
+            "id": "Energi desa",
+            "en": "Village energy",
+            "zh": "乡村能源"
+          },
+          "href": "/desa-energi"
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "k": "komunitas",
+      "tema": "karier",
+      "judul": {
+        "id": "Aktif di organisasi profesi dan komunitas",
+        "en": "Join professional groups and communities",
+        "zh": "加入行业组织与社区"
+      },
+      "isi": {
+        "id": "Jejaring membuka akses ke lowongan, mentor, dan pelatihan. Forum METI, asosiasi energi, dan komunitas pemuda bisa jadi pintu awal. Pilih satu, hadir rutin, dan ambil peran kecil seperti relawan acara.",
+        "en": "Networking opens access to jobs, mentors and training. METI forums, energy associations and youth communities can be a first door. Pick one, attend regularly and take a small role such as event volunteer.",
+        "zh": "人脉能带来工作机会、导师和培训。METI 论坛、能源协会和青年社群都可以作为起点。选一个，定期参加，并承担一些小角色，例如活动志愿者。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Direktori organisasi",
+            "en": "Organisation directory",
+            "zh": "机构名录"
+          },
+          "href": "/direktori"
+        },
+        {
+          "label": {
+            "id": "Kalender acara",
+            "en": "Events calendar",
+            "zh": "活动日历"
+          },
+          "href": "/kalender"
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "k": "pilih-prodi",
+      "tema": "karier",
+      "judul": {
+        "id": "Banyak jurusan dibutuhkan",
+        "en": "Many majors are needed",
+        "zh": "多种专业都有需求"
+      },
+      "isi": {
+        "id": "Tidak hanya Teknik Energi Terbarukan: lulusan Elektro, Mesin, Lingkungan, Industri, Keuangan, dan Hukum juga dibutuhkan. Untuk vokasi, Kementerian ESDM mengumumkan D4 spesialisasi energi terbarukan satu tahun di lima politeknik mulai 2022. Periksa apakah program itu masih dibuka.",
+        "en": "Not only renewable energy engineering: electrical, mechanical, environmental, industrial, finance and law graduates are needed too. For vocational study, the energy ministry announced a one-year D4 renewable specialisation at five polytechnics from 2022. Check whether it is still open.",
+        "zh": "不仅是可再生能源工程，电气、机械、环境、工业、金融和法律专业毕业生同样需要。职业教育方面，能矿部宣布自2022年起在五所理工学院开设一年制可再生能源D4专业方向，请确认是否仍在招生。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, program D4 spesialisasi energi terbarukan",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/program-d4-spesialisasi-1-tahun-energi-terbarukan-dibuka-di-5-politeknik-ini",
+          "tanggal": "2022"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Peta kerja hijau",
+            "en": "Green jobs map",
+            "zh": "绿色就业地图"
+          },
+          "href": "/kerja"
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "k": "sertifikasi-jenjang",
+      "tema": "sertifikasi",
+      "judul": {
+        "id": "Pilih sertifikasi sesuai jenjang",
+        "en": "Choose certification by career level",
+        "zh": "按职级选择认证"
+      },
+      "isi": {
+        "id": "Teknisi lapangan sebaiknya mendahulukan sertifikat pelaksana atau teknisi instalasi. Engineer dan manajer proyek membidik skema perancang, inspektur, auditor energi, atau manajer energi. Untuk pekerjaan ketenagalistrikan, pastikan skemanya memenuhi kewajiban sertifikat kompetensi.",
+        "en": "Field technicians should start with installer or technician certificates. Engineers and project managers can aim for design, inspector, energy auditor or energy manager schemes. For electricity work, make sure the scheme satisfies the mandatory certificate requirement.",
+        "zh": "现场技术员宜先考安装或技术员证书；工程师和项目经理可考设计、检验、能源审计师或能源经理认证。从事电力工作时，请确认所考项目满足强制证书要求。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "BNSP, LSP Energi Terbarukan",
+          "url": "https://bnsp.go.id/lsp/energi-terbarukan",
+          "tanggal": "2026-11-08"
+        },
+        {
+          "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
+          "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
+          "tanggal": "2018-09-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Peta kerja hijau",
+            "en": "Green jobs map",
+            "zh": "绿色就业地图"
+          },
+          "href": "/kerja"
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "k": "waspada-pelatihan",
+      "tema": "sertifikasi",
+      "judul": {
+        "id": "Waspadai pelatihan tanpa lisensi",
+        "en": "Beware of unlicensed training",
+        "zh": "警惕无证培训"
+      },
+      "isi": {
+        "id": "Sebelum membayar, cek apakah penyelenggara ujinya LSP berlisensi BNSP atau lembaga sertifikasi kompetensi yang diakui Ditjen Ketenagalistrikan. Periksa status aktif, masa berlaku lisensi, dan apakah skema yang ditawarkan tercantum. Minta nama skema dan nomor lisensi secara tertulis.",
+        "en": "Before paying, check that the examiner is a BNSP-licensed body or a certification body recognised by the electricity directorate. Check active status, licence expiry and that the offered scheme is listed. Ask for scheme name and licence number in writing.",
+        "zh": "缴费前请确认考核方是BNSP许可的认证机构或电力总局认可的能力认证机构，核对状态、许可有效期以及所售项目是否在列，并索取书面项目名称和许可编号。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "BNSP, daftar Lembaga Sertifikasi Profesi",
+          "url": "https://bnsp.go.id/lsp",
+          "tanggal": "2026-11-08"
+        },
+        {
+          "nama": "Kementerian ESDM, LSP PPSDM KEBTKE (memuat Pasal 44 ayat 6 UU 30/2009)",
+          "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke",
+          "tanggal": "2018-09-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Jawaban untuk pencari kerja",
+            "en": "Answers for job seekers",
+            "zh": "求职者问答"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "k": "program-sdm-industri",
+      "tema": "belajar",
+      "judul": {
+        "id": "Program peningkatan SDM yang terhubung industri",
+        "en": "Industry-linked workforce programmes",
+        "zh": "对接产业的人才培养项目"
+      },
+      "isi": {
+        "id": "Pada 2026 METI meneken MoU dengan Institut Teknologi PLN untuk menghubungkan kuliah dengan kebutuhan industri. Kementerian ESDM dan Swiss juga menjalankan Renewable Energy Skills Development tahap II (2025 sampai 2028) di 19 politeknik dan lembaga pelatihan di 15 provinsi. Cek apakah kampus Anda termasuk.",
+        "en": "In 2026 METI signed an MoU with Institut Teknologi PLN to link study with industry needs. The energy ministry and Switzerland also run Renewable Energy Skills Development phase II (2025 to 2028) at 19 polytechnics and training bodies in 15 provinces. Check whether your campus is included.",
+        "zh": "2026年METI与PLN理工学院签署备忘录，使教学对接产业需求。能矿部与瑞士还在15个省的19所理工学院和培训机构实施可再生能源技能发展二期（2025至2028年）。请确认您的学校是否在内。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Dunia Energi, MoU METI dan Institut Teknologi PLN",
+          "url": "https://www.dunia-energi.com/kolaborasi-meti-itpln-perkuat-sdm-energi-terbarukan/",
+          "tanggal": "2026-09-03"
+        },
+        {
+          "nama": "Kementerian ESDM, kerja sama Indonesia dan Swiss tahap II",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/indonesia-swiss-kolaborasi-bangun-talenta-unggul-di-sektor-energi-bersih",
+          "tanggal": "2026-01-22"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kalender acara",
+            "en": "Events calendar",
+            "zh": "活动日历"
+          },
+          "href": "/kalender"
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "k": "luar-jawa",
+      "tema": "karier",
+      "judul": {
+        "id": "Siap ditempatkan di luar Jawa",
+        "en": "Be ready to work outside Java",
+        "zh": "做好外岛工作准备"
+      },
+      "isi": {
+        "id": "Program listrik desa 2025 sampai 2029 menargetkan 5.758 desa yang belum berlistrik PLN, dengan prioritas wilayah 3T (tertinggal, terdepan, terluar). Proyek energi terbarukan juga bisa berada jauh dari kota besar. Sebelum melamar, lihat lokasi proyeknya per provinsi dan tanyakan pola penempatan, rotasi, serta fasilitasnya.",
+        "en": "The 2025 to 2029 village electricity programme targets 5,758 villages not yet supplied by PLN, with priority for 3T areas (disadvantaged, frontier and outermost). Renewable energy projects can also be far from big cities. Before applying, check project locations by province and ask about placement, rotation and facilities.",
+        "zh": "2025 至 2029 年乡村通电计划的目标是 5,758 个尚未接入 PLN 供电的村庄，优先照顾 3T 地区（落后、边境和外围地区）。可再生能源项目也可能远离大城市。应聘前请按省份查看项目地点，并询问派驻、轮岗和配套设施安排。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Angka 5.758 desa dipastikan dari Kementerian ESDM. Klaim bahwa sebagian besar proyek berada di luar Jawa dibuang karena belum dihitung.",
+        "en": "The 5,758 village figure is confirmed by the ESDM Ministry. The claim that most projects are outside Java was removed because it has not been counted.",
+        "zh": "5,758 个村庄的数字经能矿部确认。“多数项目位于爪哇以外”的说法因未经统计已删除。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM: peningkatan akses listrik desa",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+          "tanggal": "2025-09-02"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Peta proyek",
+            "en": "Project map",
+            "zh": "项目地图"
+          },
+          "href": "/proyek"
+        },
+        {
+          "label": {
+            "id": "Akses energi",
+            "en": "Energy access",
+            "zh": "能源可及性"
+          },
+          "href": "/akses-energi"
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "k": "belajar-seumur-hidup",
+      "tema": "karier",
+      "judul": {
+        "id": "Terus perbarui keterampilan",
+        "en": "Keep your skills current",
+        "zh": "持续更新技能"
+      },
+      "isi": {
+        "id": "Teknologi modul, kimia baterai, dan aturan berubah cepat. Jadwalkan pemeriksaan tiap enam bulan: aturan yang diubah, standar baru, dan masa berlaku sertifikat Anda. Pantau juga aturan pelaksanaan program surya besar pemerintah.",
+        "en": "Module technology, battery chemistry and regulations change quickly. Schedule a check every six months: amended rules, new standards and the validity of your certificates. Also watch the implementing rules of the government's large solar programme.",
+        "zh": "组件技术、电池化学体系和法规变化很快。请每六个月安排一次检查：修订的规定、新标准以及您证书的有效期。同时关注政府大型光伏计划的实施细则。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari peraturan",
+            "en": "Search regulations",
+            "zh": "查询法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
     }
-   ]
-  },
-  {
-   "n": 50,
-   "k": "belajar-seumur-hidup",
-   "tema": "karier",
-   "judul": {
-    "id": "Terus perbarui keterampilan",
-    "en": "Keep your skills current",
-    "zh": "持续更新技能"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, teknologi modul, kimia baterai seperti LFP, dan aturan berubah cepat. Jadwalkan pemeriksaan tiap enam bulan: aturan yang diubah, standar baru, dan masa berlaku sertifikat Anda. Target program surya 100 GWp masih perlu dipantau bentuk aturannya.",
-    "en": "According to METI material: Module technology, battery chemistry such as LFP and regulations change quickly. Every six months review amended rules, new standards and your certificate expiry. The 100 GWp solar programme's legal form still needs watching.",
-    "zh": "根据METI材料，组件技术、磷酸铁锂等电池体系和法规变化很快。每半年检查一次法规修订、新标准和证书有效期。100吉瓦峰值光伏计划的法律形式仍需关注。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Per 22 Desember 2026 Peraturan Presiden program 100 GWp diberitakan masih disusun. Kecepatan perubahan teknologi adalah pandangan bahan METI.",
-    "en": "As of 22 December 2026 the presidential regulation for the 100 GWp programme was reported to be still in drafting. The pace of technology change is the view of the METI material.",
-    "zh": "据报道，截至2026年12月22日，100吉瓦峰值计划的总统条例仍在起草。技术变化速度为METI材料的观点。"
-   },
-   "sumber": [
+  ],
+  "tabel": [
     {
-     "nama": "CNBC Indonesia, diberitakan: status Perpres PLTS 100 GWp dan revisi Perpres 112",
-     "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir",
-     "tanggal": "2026-12-22"
+      "judul": {
+        "id": "Kebutuhan tenaga kerja menurut RUPTL 2025 sampai 2034",
+        "en": "Workforce estimates under RUPTL 2025 to 2034",
+        "zh": "RUPTL 2025至2034年用工估算"
+      },
+      "kolom": [
+        {
+          "id": "Segmen",
+          "en": "Segment",
+          "zh": "环节"
+        },
+        {
+          "id": "Perkiraan pekerjaan",
+          "en": "Estimated jobs",
+          "zh": "估计岗位"
+        },
+        {
+          "id": "Catatan",
+          "en": "Note",
+          "zh": "说明"
+        }
+      ],
+      "baris": [
+        [
+          {
+            "id": "Semua segmen",
+            "en": "All segments",
+            "zh": "全部环节"
+          },
+          {
+            "id": "Lebih dari 1,7 juta",
+            "en": "More than 1.7 million",
+            "zh": "170万以上"
+          },
+          {
+            "id": "Perkiraan selama sepuluh tahun",
+            "en": "Ten-year estimate",
+            "zh": "十年估算"
+          }
+        ],
+        [
+          {
+            "id": "Pembangkit",
+            "en": "Generation",
+            "zh": "发电"
+          },
+          "836.696",
+          {
+            "id": "Manufaktur, konstruksi, operasi dan perawatan",
+            "en": "Manufacturing, construction, O&M",
+            "zh": "制造、建设、运维"
+          }
+        ],
+        [
+          {
+            "id": "Pekerjaan hijau di pembangkit",
+            "en": "Green jobs in generation",
+            "zh": "发电绿色岗位"
+          },
+          {
+            "id": "Sekitar 760 ribu",
+            "en": "About 760,000",
+            "zh": "约76万"
+          },
+          {
+            "id": "91% dari pembangkit; sebagian media menulis lebih dari 790 ribu",
+            "en": "91% of generation; some media say over 790,000",
+            "zh": "占发电的91%；部分媒体称超79万"
+          }
+        ],
+        [
+          {
+            "id": "Transmisi, gardu induk, distribusi",
+            "en": "Transmission, substations, distribution",
+            "zh": "输变配电"
+          },
+          "881.132",
+          {
+            "id": "Angka Kementerian ESDM; satu media menulis 811.132",
+            "en": "Energy ministry figure; one outlet says 811,132",
+            "zh": "能矿部数据；一家媒体写作811,132"
+          }
+        ],
+        [
+          "PLTS",
+          "348.057",
+          {
+            "id": "Pekerjaan hijau",
+            "en": "Green jobs",
+            "zh": "绿色岗位"
+          }
+        ],
+        [
+          {
+            "id": "PLTA pompa",
+            "en": "Pumped hydro",
+            "zh": "抽水蓄能"
+          },
+          "94.195",
+          {
+            "id": "Pekerjaan hijau",
+            "en": "Green jobs",
+            "zh": "绿色岗位"
+          }
+        ],
+        [
+          {
+            "id": "Baterai",
+            "en": "Batteries",
+            "zh": "电池"
+          },
+          "68.193",
+          {
+            "id": "Pekerjaan hijau",
+            "en": "Green jobs",
+            "zh": "绿色岗位"
+          }
+        ],
+        [
+          "PLTB",
+          "58.938",
+          {
+            "id": "Pekerjaan hijau",
+            "en": "Green jobs",
+            "zh": "绿色岗位"
+          }
+        ],
+        [
+          "PLTP",
+          "42.700",
+          {
+            "id": "Pekerjaan hijau",
+            "en": "Green jobs",
+            "zh": "绿色岗位"
+          }
+        ]
+      ],
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+          "tanggal": "2025-05-26"
+        },
+        {
+          "nama": "detikFinance, konferensi pers RUPTL",
+          "url": "https://finance.detik.com/energi/d-7933997/sektor-kelistrikan-bisa-serap-1-7-juta-tenaga-kerja-bahlil-supaya-ri-terang",
+          "tanggal": "2025-05-26"
+        },
+        {
+          "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
+          "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
+          "tanggal": "2025-06-19"
+        },
+        {
+          "nama": "Kementerian ESDM, pembangunan transmisi 47 ribu kms",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/alirkan-setrum-bersih-ke-wilayah-pelosok-pemerintah-bangun-transmisi-47-ribu-kms",
+          "tanggal": "2025-05-30"
+        }
+      ],
+      "catatan": {
+        "id": "Angka ini perkiraan pemerintah dan PLN, bukan lowongan. Halaman Green jobs memakai metode lain sehingga angkanya berbeda dan tidak bisa dijumlahkan.",
+        "en": "These are government and PLN estimates, not vacancies. The Green jobs page uses another method, so its figures differ and cannot be added.",
+        "zh": "以上为政府和PLN估算，并非招聘数。本站绿色就业页采用另一方法，数字不同且不可相加。"
+      }
+    },
+    {
+      "judul": {
+        "id": "Kisaran gaji menurut bahan METI (belum terverifikasi)",
+        "en": "Pay ranges in METI material (unverified)",
+        "zh": "METI材料中的薪资区间（未核实）"
+      },
+      "kolom": [
+        {
+          "id": "Peran",
+          "en": "Role",
+          "zh": "岗位"
+        },
+        {
+          "id": "Per bulan",
+          "en": "Per month",
+          "zh": "月薪"
+        },
+        {
+          "id": "Dasar",
+          "en": "Basis",
+          "zh": "依据"
+        }
+      ],
+      "baris": [
+        [
+          {
+            "id": "Staf pembangkit pemula",
+            "en": "Entry plant staff",
+            "zh": "电站初级员工"
+          },
+          {
+            "id": "Rp5 sampai 7 juta",
+            "en": "Rp5 to 7 million",
+            "zh": "500万至700万印尼盾"
+          },
+          {
+            "id": "Artikel karier dan portal",
+            "en": "Career articles and portals",
+            "zh": "职业文章与网站"
+          }
+        ],
+        [
+          {
+            "id": "Solar PV atau project engineer",
+            "en": "Solar PV or project engineer",
+            "zh": "光伏或项目工程师"
+          },
+          {
+            "id": "Rp4 sampai 10 juta, rata-rata Rp8,3 juta",
+            "en": "Rp4 to 10 million, average Rp8.3 million",
+            "zh": "400万至1000万，平均830万印尼盾"
+          },
+          {
+            "id": "Loker.id, 5 lowongan",
+            "en": "Loker.id, 5 ads",
+            "zh": "Loker.id，5条招聘"
+          }
+        ],
+        [
+          {
+            "id": "Senior engineer, lebih dari 5 tahun",
+            "en": "Senior engineer, over 5 years",
+            "zh": "5年以上高级工程师"
+          },
+          {
+            "id": "Rp20 sampai 35 juta",
+            "en": "Rp20 to 35 million",
+            "zh": "2000万至3500万印尼盾"
+          },
+          {
+            "id": "Artikel panduan karier",
+            "en": "Career guide",
+            "zh": "职业指南"
+          }
+        ]
+      ],
+      "sumber": [],
+      "catatan": {
+        "id": "Sumber asli tidak bisa kami buka. Pembanding umum: rata-rata upah buruh nasional Agustus 2026 Rp3,42 juta (BPS).",
+        "en": "We could not open the original sources. General comparison: the August 2026 national average wage was Rp3.42 million (BPS).",
+        "zh": "原始来源无法打开。一般参照：2026年8月全国工人平均工资342万印尼盾（BPS）。"
+      }
     }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari peraturan",
-      "en": "Search regulations",
-      "zh": "查询法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  }
- ],
- "tabel": [
-  {
-   "judul": {
-    "id": "Kebutuhan tenaga kerja menurut RUPTL 2025 sampai 2034",
-    "en": "Workforce estimates under RUPTL 2025 to 2034",
-    "zh": "RUPTL 2025至2034年用工估算"
-   },
-   "kolom": [
-    {
-     "id": "Segmen",
-     "en": "Segment",
-     "zh": "环节"
-    },
-    {
-     "id": "Perkiraan pekerjaan",
-     "en": "Estimated jobs",
-     "zh": "估计岗位"
-    },
-    {
-     "id": "Catatan",
-     "en": "Note",
-     "zh": "说明"
-    }
-   ],
-   "baris": [
-    [
-     {
-      "id": "Semua segmen",
-      "en": "All segments",
-      "zh": "全部环节"
-     },
-     {
-      "id": "Lebih dari 1,7 juta",
-      "en": "More than 1.7 million",
-      "zh": "170万以上"
-     },
-     {
-      "id": "Perkiraan selama sepuluh tahun",
-      "en": "Ten-year estimate",
-      "zh": "十年估算"
-     }
-    ],
-    [
-     {
-      "id": "Pembangkit",
-      "en": "Generation",
-      "zh": "发电"
-     },
-     "836.696",
-     {
-      "id": "Manufaktur, konstruksi, operasi dan perawatan",
-      "en": "Manufacturing, construction, O&M",
-      "zh": "制造、建设、运维"
-     }
-    ],
-    [
-     {
-      "id": "Pekerjaan hijau di pembangkit",
-      "en": "Green jobs in generation",
-      "zh": "发电绿色岗位"
-     },
-     {
-      "id": "Sekitar 760 ribu",
-      "en": "About 760,000",
-      "zh": "约76万"
-     },
-     {
-      "id": "91% dari pembangkit; sebagian media menulis lebih dari 790 ribu",
-      "en": "91% of generation; some media say over 790,000",
-      "zh": "占发电的91%；部分媒体称超79万"
-     }
-    ],
-    [
-     {
-      "id": "Transmisi, gardu induk, distribusi",
-      "en": "Transmission, substations, distribution",
-      "zh": "输变配电"
-     },
-     "881.132",
-     {
-      "id": "Angka Kementerian ESDM; satu media menulis 811.132",
-      "en": "Energy ministry figure; one outlet says 811,132",
-      "zh": "能矿部数据；一家媒体写作811,132"
-     }
-    ],
-    [
-     "PLTS",
-     "348.057",
-     {
-      "id": "Pekerjaan hijau",
-      "en": "Green jobs",
-      "zh": "绿色岗位"
-     }
-    ],
-    [
-     {
-      "id": "PLTA pompa",
-      "en": "Pumped hydro",
-      "zh": "抽水蓄能"
-     },
-     "94.195",
-     {
-      "id": "Pekerjaan hijau",
-      "en": "Green jobs",
-      "zh": "绿色岗位"
-     }
-    ],
-    [
-     {
-      "id": "Baterai",
-      "en": "Batteries",
-      "zh": "电池"
-     },
-     "68.193",
-     {
-      "id": "Pekerjaan hijau",
-      "en": "Green jobs",
-      "zh": "绿色岗位"
-     }
-    ],
-    [
-     "PLTB",
-     "58.938",
-     {
-      "id": "Pekerjaan hijau",
-      "en": "Green jobs",
-      "zh": "绿色岗位"
-     }
-    ],
-    [
-     "PLTP",
-     "42.700",
-     {
-      "id": "Pekerjaan hijau",
-      "en": "Green jobs",
-      "zh": "绿色岗位"
-     }
-    ]
-   ],
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, pengumuman RUPTL PLN 2025 sampai 2034",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
-     "tanggal": "2025-05-26"
-    },
-    {
-     "nama": "detikFinance, konferensi pers RUPTL",
-     "url": "https://finance.detik.com/energi/d-7933997/sektor-kelistrikan-bisa-serap-1-7-juta-tenaga-kerja-bahlil-supaya-ri-terang",
-     "tanggal": "2025-05-26"
-    },
-    {
-     "nama": "Katadata, lapangan kerja hijau RUPTL per teknologi",
-     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6853792e8ead8/sektor-energi-terbarukan-berpotensi-cetak-760-ribu-lapangan-kerja-hijau/",
-     "tanggal": "2025-06-19"
-    },
-    {
-     "nama": "Kementerian ESDM, pembangunan transmisi 47 ribu kms",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/alirkan-setrum-bersih-ke-wilayah-pelosok-pemerintah-bangun-transmisi-47-ribu-kms",
-     "tanggal": "2025-05-30"
-    }
-   ],
-   "catatan": {
-    "id": "Angka ini perkiraan pemerintah dan PLN, bukan lowongan. Halaman Green jobs memakai metode lain sehingga angkanya berbeda dan tidak bisa dijumlahkan.",
-    "en": "These are government and PLN estimates, not vacancies. The Green jobs page uses another method, so its figures differ and cannot be added.",
-    "zh": "以上为政府和PLN估算，并非招聘数。本站绿色就业页采用另一方法，数字不同且不可相加。"
-   }
-  },
-  {
-   "judul": {
-    "id": "Kisaran gaji menurut bahan METI (belum terverifikasi)",
-    "en": "Pay ranges in METI material (unverified)",
-    "zh": "METI材料中的薪资区间（未核实）"
-   },
-   "kolom": [
-    {
-     "id": "Peran",
-     "en": "Role",
-     "zh": "岗位"
-    },
-    {
-     "id": "Per bulan",
-     "en": "Per month",
-     "zh": "月薪"
-    },
-    {
-     "id": "Dasar",
-     "en": "Basis",
-     "zh": "依据"
-    }
-   ],
-   "baris": [
-    [
-     {
-      "id": "Staf pembangkit pemula",
-      "en": "Entry plant staff",
-      "zh": "电站初级员工"
-     },
-     {
-      "id": "Rp5 sampai 7 juta",
-      "en": "Rp5 to 7 million",
-      "zh": "500万至700万印尼盾"
-     },
-     {
-      "id": "Artikel karier dan portal",
-      "en": "Career articles and portals",
-      "zh": "职业文章与网站"
-     }
-    ],
-    [
-     {
-      "id": "Solar PV atau project engineer",
-      "en": "Solar PV or project engineer",
-      "zh": "光伏或项目工程师"
-     },
-     {
-      "id": "Rp4 sampai 10 juta, rata-rata Rp8,3 juta",
-      "en": "Rp4 to 10 million, average Rp8.3 million",
-      "zh": "400万至1000万，平均830万印尼盾"
-     },
-     {
-      "id": "Loker.id, 5 lowongan",
-      "en": "Loker.id, 5 ads",
-      "zh": "Loker.id，5条招聘"
-     }
-    ],
-    [
-     {
-      "id": "Senior engineer, lebih dari 5 tahun",
-      "en": "Senior engineer, over 5 years",
-      "zh": "5年以上高级工程师"
-     },
-     {
-      "id": "Rp20 sampai 35 juta",
-      "en": "Rp20 to 35 million",
-      "zh": "2000万至3500万印尼盾"
-     },
-     {
-      "id": "Artikel panduan karier",
-      "en": "Career guide",
-      "zh": "职业指南"
-     }
-    ]
-   ],
-   "sumber": [],
-   "catatan": {
-    "id": "Sumber asli tidak bisa kami buka. Pembanding umum: rata-rata upah buruh nasional Agustus 2026 Rp3,42 juta (BPS).",
-    "en": "We could not open the original sources. General comparison: the August 2026 national average wage was Rp3.42 million (BPS).",
-    "zh": "原始来源无法打开。一般参照：2026年8月全国工人平均工资342万印尼盾（BPS）。"
-   }
-  }
- ]
+  ]
 }

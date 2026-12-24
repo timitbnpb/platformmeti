@@ -69,7 +69,8 @@ test("dengan sesi: terpasang, cache hanya kerangka, offline, pembaruan tanpa ses
 
   // daring tanpa sesi: gerbang D19 tetap berlaku lewat service worker, dan /masuk membersihkan perangkat (sesi habis atau akun berganti)
   await context.clearCookies();
-  await page.goto("/regulasi");
+  // kepala.js boleh lebih dulu memuat ulang halaman karena melihat sesi berubah, dan itu membatalkan goto; tujuannya tetap wajib /masuk
+  await page.goto("/regulasi").catch((e) => { if (!/ERR_ABORTED|interrupted/.test(e.message)) throw e; });
   await expect(page).toHaveURL(/\/masuk\?ke=%2Fregulasi$/);
   await expect.poll(() => page.evaluate(async () => [(await caches.keys()).length, (await navigator.serviceWorker.getRegistrations()).length])).toEqual([0, 0]);
   await context.addCookies(kue.anggota);

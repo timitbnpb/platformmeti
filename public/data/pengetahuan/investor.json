@@ -1,2124 +1,2174 @@
 {
- "lapis": "publik",
- "dibangun_pada": "2026-12-25",
- "k": "investor",
- "nama": {
-  "id": "Investor dan Pengembang Proyek",
-  "en": "Investors and Project Developers",
-  "zh": "投资者与项目开发商"
- },
- "tema": [
-  {
-   "k": "peta-peluang",
-   "nama": {
-    "id": "Peta peluang dan RUPTL",
-    "en": "Opportunity map and RUPTL",
-    "zh": "机会版图与RUPTL"
-   }
+  "lapis": "publik",
+  "dibangun_pada": "2026-12-25",
+  "k": "investor",
+  "nama": {
+    "id": "Investor dan Pengembang Proyek",
+    "en": "Investors and Project Developers",
+    "zh": "投资者与项目开发商"
   },
-  {
-   "k": "sumber-daya",
-   "nama": {
-    "id": "Sumber daya dan lokasi",
-    "en": "Resources and sites",
-    "zh": "资源与选址"
-   }
-  },
-  {
-   "k": "harga",
-   "nama": {
-    "id": "Harga dan pengadaan",
-    "en": "Pricing and procurement",
-    "zh": "电价与采购"
-   }
-  },
-  {
-   "k": "kontrak",
-   "nama": {
-    "id": "Kontrak PJBL",
-    "en": "Power purchase contract",
-    "zh": "购电协议"
-   }
-  },
-  {
-   "k": "keuangan",
-   "nama": {
-    "id": "Keuangan dan pembiayaan",
-    "en": "Finance and funding",
-    "zh": "财务与融资"
-   }
-  },
-  {
-   "k": "risiko",
-   "nama": {
-    "id": "Risiko proyek",
-    "en": "Project risk",
-    "zh": "项目风险"
-   }
-  },
-  {
-   "k": "tkdn",
-   "nama": {
-    "id": "Kandungan lokal dan standar",
-    "en": "Local content and standards",
-    "zh": "本地含量与标准"
-   }
-  },
-  {
-   "k": "kemitraan",
-   "nama": {
-    "id": "Kemitraan dan advokasi",
-    "en": "Partnerships and advocacy",
-    "zh": "合作与倡导"
-   }
-  }
- ],
- "butir": [
-  {
-   "n": 1,
-   "k": "potensi-ebt",
-   "tema": "peta-peluang",
-   "judul": {
-    "id": "Potensi energi terbarukan 3.687 GW",
-    "en": "Renewable potential of 3,687 GW",
-    "zh": "可再生能源潜力3687 GW"
-   },
-   "isi": {
-    "id": "ESDM mencatat potensi 3.687 GW: surya 3.294, bayu 155, air 95, laut 63, bioenergi 57, dan panas bumi 24 GW. Pada Desember 2026 yang terpasang baru 15,2 GW atau sekitar 0,4 persen. Potensi bukan daftar proyek siap bangun, jadi periksa data lokasi dan jaringan.",
-    "en": "The energy ministry records 3,687 GW of potential: solar 3,294, wind 155, hydro 95, ocean 63, bioenergy 57 and geothermal 24 GW. As of December 2026 only 15.2 GW, about 0.4 percent, was installed. Potential is not a list of buildable projects, so check site and grid data.",
-    "zh": "能矿部记录的潜力为3687 GW：太阳能3294、风能155、水能95、海洋能63、生物质57、地热24 GW。截至2026年12月仅装机15.2 GW，约0.4%。潜力不等于可建项目清单，请核查场址和电网数据。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
+  "tema": [
     {
-     "nama": "Investortrust, diberitakan: potensi EBT 3.687 GW",
-     "url": "https://investortrust.id/business/125222/potensi-ebt-indonesia-capai-3687-gw-esdm-soroti-realisasi-yang-baru-0-4",
-     "tanggal": "2026-12-10"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Target energi",
-      "en": "Energy targets",
-      "zh": "能源目标"
-     },
-     "href": "/target"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "k": "tambahan-ruptl",
-   "tema": "peta-peluang",
-   "judul": {
-    "id": "Tambahan 69,5 GW dalam RUPTL 2025 sampai 2034",
-    "en": "69.5 GW of additions in RUPTL 2025 to 2034",
-    "zh": "RUPTL 2025至2034新增69.5 GW"
-   },
-   "isi": {
-    "id": "Dari 69,5 GW, energi terbarukan 42,6 GW (61 persen) dan penyimpanan 10,3 GW (15 persen). Periode 2025 sampai 2029 memuat 12,2 GW terbarukan dan 3 GW penyimpanan. ESDM menyebut peluang investasi Rp2.133,7 triliun untuk pembangkit, dan total Rp2.967,4 triliun bila jaringan dan listrik desa dihitung. Angka 73 persen untuk swasta adalah porsi kapasitas.",
-    "en": "Of 69.5 GW, renewables are 42.6 GW (61 percent) and storage 10.3 GW (15 percent). 2025 to 2029 holds 12.2 GW of renewables and 3 GW of storage. The ministry cites Rp2,133.7 trillion of generation investment and Rp2,967.4 trillion in total including grid and village power. The 73 percent private share refers to capacity.",
-    "zh": "69.5 GW中可再生能源42.6 GW（61%），储能10.3 GW（15%）。2025至2029年含12.2 GW可再生能源和3 GW储能。能矿部称发电投资机会2133.7万亿盾，计入电网和乡村供电后总计2967.4万亿盾。73%的私营份额指装机容量。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut 73 persen sebagai porsi nilai investasi Rp2.133,7 triliun. Sumber ESDM menyebut 73 persen dari kapasitas pembangkit.",
-    "en": "The material treated 73 percent as a share of the Rp2,133.7 trillion. The ministry states it as a share of generation capacity.",
-    "zh": "原材料把73%当作投资额占比，能矿部指的是装机容量占比。"
-   },
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
-     "tanggal": "2025-05-27"
+      "k": "peta-peluang",
+      "nama": {
+        "id": "Peta peluang dan RUPTL",
+        "en": "Opportunity map and RUPTL",
+        "zh": "机会版图与RUPTL"
+      }
     },
     {
-     "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
-     "tanggal": "2025-05-26"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Investasi",
-      "en": "Investment",
-      "zh": "投资"
-     },
-     "href": "/investasi"
+      "k": "sumber-daya",
+      "nama": {
+        "id": "Sumber daya dan lokasi",
+        "en": "Resources and sites",
+        "zh": "资源与选址"
+      }
     },
     {
-     "label": {
-      "id": "Daftar proyek",
-      "en": "Project list",
-      "zh": "项目列表"
-     },
-     "href": "/proyek"
-    }
-   ]
-  },
-  {
-   "n": 3,
-   "k": "konsentrasi-jamali",
-   "tema": "sumber-daya",
-   "judul": {
-    "id": "Proyek terpusat di Jawa, Madura, dan Bali",
-    "en": "Projects concentrate in Java, Madura and Bali",
-    "zh": "项目集中于爪哇、马都拉和巴厘"
-   },
-   "isi": {
-    "id": "ESDM mencatat 19,6 GW tambahan terbarukan berada di Jawa, Madura, dan Bali. Menurut bahan METI, 10.932 MW di antaranya surya dan 5.377 MW bayu. Di luar Jawa, radiasi bisa tinggi tetapi jaringan sering terbatas, jadi cek gardu induk dan beban setempat.",
-    "en": "The ministry places 19.6 GW of new renewables in Java, Madura and Bali. According to METI material, 10,932 MW of it is solar and 5,377 MW wind. Outside Java irradiation can be high but grids are often limited, so check substations and local load.",
-    "zh": "能矿部称19.6 GW新增可再生能源位于爪哇、马都拉和巴厘。据METI材料，其中太阳能10932 MW、风电5377 MW。爪哇以外日照可能很好，但电网常受限，请核查变电站和当地负荷。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Rincian surya dan bayu per wilayah serta porsi 70 persen belum dicocokkan dengan tabel RUPTL.",
-    "en": "The regional solar and wind split and the 70 percent share were not checked against the RUPTL tables.",
-    "zh": "区域光伏和风电细分及70%占比尚未与RUPTL表格核对。"
-   },
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
-     "tanggal": "2025-05-27"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar proyek",
-      "en": "Project list",
-      "zh": "项目列表"
-     },
-     "href": "/proyek"
+      "k": "harga",
+      "nama": {
+        "id": "Harga dan pengadaan",
+        "en": "Pricing and procurement",
+        "zh": "电价与采购"
+      }
     },
     {
-     "label": {
-      "id": "Jaringan transmisi",
-      "en": "Transmission grid",
-      "zh": "输电网"
-     },
-     "href": "/jaringan"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "k": "rencana-transmisi",
-   "tema": "sumber-daya",
-   "judul": {
-    "id": "Rencana transmisi 47.758 kms",
-    "en": "47,758 circuit-km of transmission planned",
-    "zh": "规划输电线路47758回路公里"
-   },
-   "isi": {
-    "id": "Skenario utama RUPTL merencanakan 47.758 kms transmisi; ESDM membulatkannya menjadi hampir 48.000 kms dengan gardu induk 108.000 MVA. Rencana belum berarti tersedia. Ukur jarak tapak ke gardu induk dan tanyakan jadwal serta sisa kapasitasnya.",
-    "en": "The RUPTL base scenario plans 47,758 circuit-km of transmission; the ministry rounds it to nearly 48,000 with 108,000 MVA of substations. Planned does not mean available. Measure the distance from your site to the substation and ask for its schedule and spare capacity.",
-    "zh": "RUPTL基准情景规划47758回路公里输电线路，能矿部表述为近48000回路公里，变电容量108000 MVA。规划不等于可用。请测算场址到变电站的距离，并询问投运时间和剩余容量。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
-     "tanggal": "2025-05-26"
+      "k": "kontrak",
+      "nama": {
+        "id": "Kontrak PJBL",
+        "en": "Power purchase contract",
+        "zh": "购电协议"
+      }
     },
     {
-     "nama": "RUPTL PLN 2025 sampai 2034 (Ditjen Ketenagalistrikan)",
-     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
-     "tanggal": "2025-05-26"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Jaringan transmisi",
-      "en": "Transmission grid",
-      "zh": "输电网"
-     },
-     "href": "/jaringan"
-    }
-   ]
-  },
-  {
-   "n": 5,
-   "k": "solar-map-aesi",
-   "tema": "sumber-daya",
-   "judul": {
-    "id": "Skrining awal dengan peta surya",
-    "en": "Early screening with solar maps",
-    "zh": "利用光伏地图做初筛"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, Solar Map dan Solar Simulator dari AESI bisa dipakai untuk skrining awal potensi atap industri atau desa. Anggap hasilnya perkiraan. Studi kelayakan penuh tetap memerlukan survei atap, data beban, dan penilaian jaringan.",
-    "en": "According to METI material, the AESI Solar Map and Solar Simulator can screen industrial roofs or village sites early. Treat results as estimates. A full feasibility study still needs roof surveys, load data and grid assessment.",
-    "zh": "据METI材料，AESI的Solar Map和Solar Simulator可用于工业屋顶或村庄的初步筛查。结果仅为估算，完整可行性研究仍需屋顶勘察、负荷数据和电网评估。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Layanan AESI tersebut belum diperiksa.",
-    "en": "The AESI tools were not checked.",
-    "zh": "未核查AESI工具。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Surya",
-      "en": "Solar",
-      "zh": "太阳能"
-     },
-     "href": "/surya"
-    }
-   ]
-  },
-  {
-   "n": 6,
-   "k": "data-sumber-daya",
-   "tema": "sumber-daya",
-   "judul": {
-    "id": "Data sumber daya harus layak dibiayai",
-    "en": "Resource data must be bankable",
-    "zh": "资源数据须达到可融资标准"
-   },
-   "isi": {
-    "id": "Untuk air, bayu, dan panas bumi, kumpulkan pengukuran jangka panjang yang diterima pemberi pinjaman. Untuk panas bumi, Perpres 112/2022 Pasal 19 mensyaratkan pemegang izin sudah selesai eksplorasi dan memiliki cadangan terbukti. Biomassa dan biogas perlu pasokan bahan bakar cukup selama PJBL.",
-    "en": "For hydro, wind and geothermal, gather long-term measurements lenders accept. For geothermal, article 19 of Perpres 112/2022 requires permit holders to have finished exploration and hold proven reserves. Biomass and biogas need enough feedstock for the whole contract.",
-    "zh": "水电、风电和地热应收集贷款方认可的长期实测数据。总统令112/2022第19条要求地热持证方完成勘探并拥有足够的探明储量。生物质和沼气须保证整个合同期的燃料供应。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut cadangan terbukti sebelum tanda tangan. Aturan menetapkannya sebagai syarat pembelian bagi pemegang izin; yang memakai pasokan uap perlu komitmen pasokan.",
-    "en": "The material framed it as before signing. The rule sets it as a procurement condition for resource holders; plants buying steam need a supply commitment.",
-    "zh": "原材料称签约前须有探明储量。法规将其作为资源持有人的采购条件，购汽电站则须有供汽承诺。"
-   },
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 7,
-   "k": "surya-baterai",
-   "tema": "sumber-daya",
-   "judul": {
-    "id": "PLTS dipasangkan dengan baterai",
-    "en": "Solar paired with batteries",
-    "zh": "光伏配储能"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, sekitar 4,3 GW proyek surya di RUPTL dipasangkan dengan baterai, termasuk sekitar 1,14 GW di Sulawesi bagian selatan. Menurut Perpres 112/2022, harga fasilitas baterai paling tinggi 60 persen dari harga listrik tanpa persetujuan khusus. Cek daftar proyek per wilayah sebelum menyusun penawaran.",
-    "en": "According to METI material, about 4.3 GW of RUPTL solar is paired with batteries, including about 1.14 GW in southern Sulawesi. Under Perpres 112/2022 the battery component is capped at 60 percent of the power price unless the minister approves. Check the regional project list before bidding.",
-    "zh": "据METI材料，RUPTL中约4.3 GW光伏配套储能，其中南苏拉威西约1.14 GW。依总统令112/2022，储能价格不超过电价的60%，超出须部长批准。投标前请核查区域项目清单。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Angka 4,3 GW dan 1,14 GW belum dicocokkan dengan RUPTL. Perhatikan bahwa 4,3 GW juga beredar sebagai angka pumped storage.",
-    "en": "The 4.3 GW and 1.14 GW figures were not checked against the RUPTL. Note that 4.3 GW is also reported as pumped storage.",
-    "zh": "4.3 GW和1.14 GW未与RUPTL核对。4.3 GW也被报道为抽水蓄能数据。"
-   },
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar proyek",
-      "en": "Project list",
-      "zh": "项目列表"
-     },
-     "href": "/proyek"
-    }
-   ]
-  },
-  {
-   "n": 8,
-   "k": "sebaran-panas-bumi",
-   "tema": "sumber-daya",
-   "judul": {
-    "id": "Tambahan panas bumi 5,2 GW",
-    "en": "5.2 GW of new geothermal",
-    "zh": "新增地热5.2 GW"
-   },
-   "isi": {
-    "id": "RUPTL memuat tambahan panas bumi 5,2 GW. Menurut bahan METI, sekitar 2,5 GW di Jawa dan Bali serta 2 GW di Sumatera, sisanya di Sulawesi, Maluku, dan Papua. Periksa lokasi, wilayah kerja, dan jadwal tiap proyek.",
-    "en": "The RUPTL adds 5.2 GW of geothermal. According to METI material, about 2.5 GW is in Java and Bali and 2 GW in Sumatra, the rest in Sulawesi, Maluku and Papua. Check each project's location, working area and schedule.",
-    "zh": "RUPTL规划新增地热5.2 GW。据METI材料，约2.5 GW在爪哇和巴厘、2 GW在苏门答腊，其余在苏拉威西、马鲁古和巴布亚。请核查各项目位置、工作区和时间表。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menulis 4,8 sampai 5,2 GW; rincian ESDM adalah 5,2 GW. Sebaran per pulau belum dicocokkan.",
-    "en": "The material gave 4.8 to 5.2 GW; the ministry breakdown is 5.2 GW. The island split was not checked.",
-    "zh": "原材料写4.8至5.2 GW，能矿部明细为5.2 GW。各岛分布未核对。"
-   },
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
-     "tanggal": "2025-05-27"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panas bumi",
-      "en": "Geothermal",
-      "zh": "地热"
-     },
-     "href": "/panas-bumi"
-    }
-   ]
-  },
-  {
-   "n": 9,
-   "k": "potensi-hidro",
-   "tema": "sumber-daya",
-   "judul": {
-    "id": "Ruang pengembangan tenaga air",
-    "en": "Room to grow hydropower",
-    "zh": "水电开发空间"
-   },
-   "isi": {
-    "id": "Menurut bahan METI yang merujuk Ditjen EBTKE 2025, baru sekitar 6.256 MW dari 94.476 MW potensi air yang dipakai. Statistik Ketenagalistrikan 2024 mencatat hidro terpasang 7.056 MW. Bedanya bisa berasal dari cakupan, jadi pakai satu sumber secara konsisten. RUPTL menambah 11,7 GW.",
-    "en": "According to METI material citing the 2025 EBTKE directorate, about 6,256 MW of 94,476 MW hydro potential is used. The 2024 electricity statistics record 7,056 MW installed. Scope may explain the gap, so use one source consistently. The RUPTL adds 11.7 GW.",
-    "zh": "据METI材料引述能矿部新能源总司2025年数据，94476 MW水能潜力中仅开发约6256 MW。《2024年电力统计》记录水电装机7056 MW，差异可能源于统计口径，请统一来源。RUPTL新增11.7 GW。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Angka 6.256 dan 94.476 MW belum ditemukan di sumber yang dibaca.",
-    "en": "The 6,256 and 94,476 MW figures were not found in any source read.",
-    "zh": "未在所读来源中找到6256和94476 MW。"
-   },
-   "sumber": [
-    {
-     "nama": "Statistik Ketenagalistrikan 2024 (ESDM)",
-     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
-     "tanggal": "2024"
+      "k": "keuangan",
+      "nama": {
+        "id": "Keuangan dan pembiayaan",
+        "en": "Finance and funding",
+        "zh": "财务与融资"
+      }
     },
     {
-     "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
-     "tanggal": "2025-05-27"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hidro",
-      "en": "Hydro",
-      "zh": "水电"
-     },
-     "href": "/hidro"
-    }
-   ]
-  },
-  {
-   "n": 10,
-   "k": "listrik-desa",
-   "tema": "peta-peluang",
-   "judul": {
-    "id": "Program listrik desa 2025 sampai 2029",
-    "en": "Village electrification 2025 to 2029",
-    "zh": "2025至2029年乡村电气化"
-   },
-   "isi": {
-    "id": "ESDM menargetkan listrik untuk 5.758 desa yang belum berlistrik, dengan pembangkit 394 MW dan sambungan sekitar 780 ribu rumah tangga. Menurut bahan METI, investasinya Rp50,01 triliun. Tanyakan skema pengadaan dan peran swasta sebelum menghitung pasar.",
-    "en": "The ministry targets power for 5,758 unelectrified villages with 394 MW of generation and about 780,000 household connections. According to METI material the investment is Rp50.01 trillion. Ask about the procurement scheme and private role before sizing the market.",
-    "zh": "能矿部计划为5758个无电村庄供电，建设394 MW电源并接通约78万户。据METI材料，投资额为50.01万亿盾。估算市场前请询问采购方式和私营部门角色。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Nilai Rp50,01 triliun belum ditemukan di sumber ESDM yang dibaca; desa dan kapasitas cocok.",
-    "en": "The Rp50.01 trillion was not found in the ministry source read; villages and capacity match.",
-    "zh": "所读能矿部资料未见50.01万亿盾；村数和容量相符。"
-   },
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
-     "tanggal": "2025-05-26"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Desa energi",
-      "en": "Energy villages",
-      "zh": "能源村"
-     },
-     "href": "/desa-energi"
-    }
-   ]
-  },
-  {
-   "n": 11,
-   "k": "plts-100-gwp",
-   "tema": "peta-peluang",
-   "judul": {
-    "id": "Rencana PLTS 100 GWp di desa",
-    "en": "The 100 GWp village solar plan",
-    "zh": "乡村100 GWp光伏计划"
-   },
-   "isi": {
-    "id": "Program PLTS 100 GWp diluncurkan pada Agustus 2026, dengan rencana 80 GW di desa lewat Koperasi Desa Merah Putih dan 20 GW terpusat. Pada Desember 2026 Menteri ESDM diberitakan baru meneken rancangan Perpres. Jangan anggap pipeline pasti sebelum Perpres, skema beli, dan dana terbit.",
-    "en": "The 100 GWp solar program was launched in August 2026, planning 80 GW in villages through Merah Putih village cooperatives and 20 GW centralised. In December 2026 the energy minister was reported to have signed only the draft presidential regulation. Do not treat it as a firm pipeline until the regulation, offtake scheme and funding are issued.",
-    "zh": "100 GWp光伏计划于2026年8月启动，拟由红白乡村合作社在村庄建设80 GW，另建20 GW集中式。2026年12月报道称能矿部长仅签署了总统条例草案。在条例、购电机制和资金出台前，请勿视为确定项目储备。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Perpres yang berlaku belum ditemukan; rincian 80 dan 20 GW berasal dari pemberitaan.",
-    "en": "No enacted presidential regulation was found; the 80 and 20 GW split comes from media reports.",
-    "zh": "未找到已生效的总统条例；80与20 GW的划分来自媒体报道。"
-   },
-   "sumber": [
-    {
-     "nama": "Katadata, diberitakan: rancangan Perpres PLTS 100 GWp",
-     "url": "https://katadata.co.id/berita/energi/6b1a6aae4de02/bahlil-teken-rancangan-perpres-plts-100-gwp-implementasi-dikebut",
-     "tanggal": "2026-12-10"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Program",
-      "en": "Programs",
-      "zh": "政策项目"
-     },
-     "href": "/program"
-    }
-   ]
-  },
-  {
-   "n": 12,
-   "k": "proyeksi-permintaan",
-   "tema": "peta-peluang",
-   "judul": {
-    "id": "Proyeksi permintaan per wilayah",
-    "en": "Regional demand outlook",
-    "zh": "分区域需求预测"
-   },
-   "isi": {
-    "id": "RUPTL disusun sejalan dengan target pertumbuhan ekonomi 8 persen pada 2029. Permintaan tambahan datang dari kawasan industri, kawasan ekonomi khusus, dan pariwisata prioritas. Cocokkan lokasi proyek dengan proyeksi beban sistemnya, bukan angka nasional saja.",
-    "en": "The RUPTL aligns with an 8 percent economic growth target for 2029. Extra demand comes from industrial estates, special economic zones and priority tourism areas. Match your site to its system's load forecast, not just national figures.",
-    "zh": "RUPTL与2029年经济增长8%的目标相衔接。新增需求来自工业园区、经济特区和重点旅游区。请将场址与所在电力系统的负荷预测对照，不要只看全国数字。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
-     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
-     "tanggal": "2025-05-26"
+      "k": "risiko",
+      "nama": {
+        "id": "Risiko proyek",
+        "en": "Project risk",
+        "zh": "项目风险"
+      }
     },
     {
-     "nama": "RUPTL PLN 2025 sampai 2034 (Ditjen Ketenagalistrikan)",
-     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
-     "tanggal": "2025-05-26"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Sistem listrik",
-      "en": "Power systems",
-      "zh": "电力系统"
-     },
-     "href": "/sistem"
+      "k": "tkdn",
+      "nama": {
+        "id": "Kandungan lokal dan standar",
+        "en": "Local content and standards",
+        "zh": "本地含量与标准"
+      }
     },
     {
-     "label": {
-      "id": "Kawasan",
-      "en": "Zones",
-      "zh": "园区"
-     },
-     "href": "/kawasan"
+      "k": "kemitraan",
+      "nama": {
+        "id": "Kemitraan dan advokasi",
+        "en": "Partnerships and advocacy",
+        "zh": "合作与倡导"
+      }
     }
-   ]
-  },
-  {
-   "n": 13,
-   "k": "harga-di-busbar",
-   "tema": "harga",
-   "judul": {
-    "id": "Harga berlaku di busbar pembangkit",
-    "en": "The price applies at the plant busbar",
-    "zh": "电价在电厂母线处结算"
-   },
-   "isi": {
-    "id": "Perpres 112/2022 Pasal 7 menetapkan harga pada busbar pembangkit, di luar harga fasilitas jaringan. Pisahkan biaya penyambungan dalam model keuangan dan pastikan siapa yang membangun jalur sampai gardu induk.",
-    "en": "Article 7 of Perpres 112/2022 sets the price at the plant busbar, excluding network facilities. Model connection costs separately and confirm who builds the line to the substation.",
-    "zh": "总统令112/2022第7条规定电价以电厂母线为计价点，不含电网设施费用。请在财务模型中单列接网成本，并确认由谁建设到变电站的线路。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
+  ],
+  "butir": [
     {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Jaringan transmisi",
-      "en": "Transmission grid",
-      "zh": "输电网"
-     },
-     "href": "/jaringan"
+      "n": 1,
+      "k": "potensi-ebt",
+      "tema": "peta-peluang",
+      "judul": {
+        "id": "Potensi energi terbarukan 3.687 GW",
+        "en": "Renewable potential of 3,687 GW",
+        "zh": "可再生能源潜力3687 GW"
+      },
+      "isi": {
+        "id": "ESDM mencatat potensi 3.687 GW: surya 3.294, bayu 155, air 95, laut 63, bioenergi 57, dan panas bumi 24 GW. Pada Desember 2026 yang terpasang baru 15,2 GW atau sekitar 0,4 persen. Potensi bukan daftar proyek siap bangun, jadi periksa data lokasi dan jaringan.",
+        "en": "The energy ministry records 3,687 GW of potential: solar 3,294, wind 155, hydro 95, ocean 63, bioenergy 57 and geothermal 24 GW. As of December 2026 only 15.2 GW, about 0.4 percent, was installed. Potential is not a list of buildable projects, so check site and grid data.",
+        "zh": "能矿部记录的潜力为3687 GW：太阳能3294、风能155、水能95、海洋能63、生物质57、地热24 GW。截至2026年12月仅装机15.2 GW，约0.4%。潜力不等于可建项目清单，请核查场址和电网数据。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Investortrust, diberitakan: potensi EBT 3.687 GW",
+          "url": "https://investortrust.id/business/125222/potensi-ebt-indonesia-capai-3687-gw-esdm-soroti-realisasi-yang-baru-0-4",
+          "tanggal": "2026-12-10"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Target energi",
+            "en": "Energy targets",
+            "zh": "能源目标"
+          },
+          "href": "/target"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 14,
-   "k": "harga-patokan-tertinggi",
-   "tema": "harga",
-   "judul": {
-    "id": "Harga patokan tertinggi, bukan feed-in tariff",
-    "en": "Ceiling price, not a feed-in tariff",
-    "zh": "最高指导价而非固定上网电价"
-   },
-   "isi": {
-    "id": "Harga patokan tertinggi adalah batas atas negosiasi, dua tahap (tahun 1 sampai 10 lalu tahun 11 sampai 30), dengan faktor lokasi F untuk tahap pertama. Untuk PLTA, PLTS, PLTB, dan biomassa tidak ada eskalasi. Panas bumi berbeda: harganya harga dasar dengan eskalasi selama kontrak.",
-    "en": "The ceiling price caps negotiation, in two stages (years 1 to 10, then 11 to 30), with location factor F on the first. Hydro, solar, wind and biomass get no escalation. Geothermal differs: its price is a base price that escalates over the contract.",
-    "zh": "最高指导价是谈判上限，分两阶段（第1至10年、第11至30年），第一阶段乘以区位系数F。水电、光伏、风电和生物质合同期内不调价。地热不同：其价格为基础价，合同期内可递增。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan memasukkan panas bumi dalam skema tanpa eskalasi. Pasal 6 ayat 2 memberi panas bumi eskalasi.",
-    "en": "The material grouped geothermal under no escalation. Article 6(2) gives geothermal escalation.",
-    "zh": "原材料将地热归入不调价类别，第6条第2款规定地热可调价。"
-   },
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
+      "n": 2,
+      "k": "tambahan-ruptl",
+      "tema": "peta-peluang",
+      "judul": {
+        "id": "Tambahan 69,5 GW dalam RUPTL 2025 sampai 2034",
+        "en": "69.5 GW of additions in RUPTL 2025 to 2034",
+        "zh": "RUPTL 2025至2034新增69.5 GW"
+      },
+      "isi": {
+        "id": "Dari 69,5 GW, energi terbarukan 42,6 GW (61 persen) dan penyimpanan 10,3 GW (15 persen). Periode 2025 sampai 2029 memuat 12,2 GW terbarukan dan 3 GW penyimpanan. ESDM menyebut peluang investasi Rp2.133,7 triliun untuk pembangkit, dan total Rp2.967,4 triliun bila jaringan dan listrik desa dihitung. Angka 73 persen untuk swasta adalah porsi kapasitas.",
+        "en": "Of 69.5 GW, renewables are 42.6 GW (61 percent) and storage 10.3 GW (15 percent). 2025 to 2029 holds 12.2 GW of renewables and 3 GW of storage. The ministry cites Rp2,133.7 trillion of generation investment and Rp2,967.4 trillion in total including grid and village power. The 73 percent private share refers to capacity.",
+        "zh": "69.5 GW中可再生能源42.6 GW（61%），储能10.3 GW（15%）。2025至2029年含12.2 GW可再生能源和3 GW储能。能矿部称发电投资机会2133.7万亿盾，计入电网和乡村供电后总计2967.4万亿盾。73%的私营份额指装机容量。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut 73 persen sebagai porsi nilai investasi Rp2.133,7 triliun. Sumber ESDM menyebut 73 persen dari kapasitas pembangkit.",
+        "en": "The material treated 73 percent as a share of the Rp2,133.7 trillion. The ministry states it as a share of generation capacity.",
+        "zh": "原材料把73%当作2133.7万亿盾投资额的占比，能矿部指的是装机容量占比。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
+          "tanggal": "2025-05-27"
+        },
+        {
+          "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+          "tanggal": "2025-05-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Investasi",
+            "en": "Investment",
+            "zh": "投资"
+          },
+          "href": "/investasi"
+        },
+        {
+          "label": {
+            "id": "Daftar proyek",
+            "en": "Project list",
+            "zh": "项目列表"
+          },
+          "href": "/proyek"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Perizinan",
-      "en": "Permits",
-      "zh": "许可"
-     },
-     "href": "/perizinan"
-    }
-   ]
-  },
-  {
-   "n": 15,
-   "k": "harga-kesepakatan",
-   "tema": "harga",
-   "judul": {
-    "id": "Jenis pembangkit dengan harga kesepakatan",
-    "en": "Plant types with negotiated prices",
-    "zh": "协议定价的电站类型"
-   },
-   "isi": {
-    "id": "PLTA peaker, PLT bahan bakar nabati, dan PLT energi laut memakai harga kesepakatan lewat negosiasi. Hasilnya wajib disetujui Menteri ESDM. Siapkan struktur biaya lengkap karena tidak ada angka patokan.",
-    "en": "Peaking hydro, biofuel plants and ocean energy use negotiated prices. The result needs the energy minister's approval. Prepare a full cost breakdown, as there is no ceiling figure.",
-    "zh": "调峰水电、生物燃料电站和海洋能电站实行协议定价，结果须经能矿部长批准。由于没有指导价，请准备完整的成本构成。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 16,
-   "k": "batas-jaringan-baterai",
-   "tema": "harga",
-   "judul": {
-    "id": "Batas harga fasilitas jaringan dan baterai",
-    "en": "Caps for grid and battery facilities",
-    "zh": "电网设施与储能价格上限"
-   },
-   "isi": {
-    "id": "Harga fasilitas jaringan disepakati paling tinggi 30 persen dari harga listrik. Untuk baterai pada PLTS atau PLTB, batasnya 60 persen. Dalam batas itu kesepakatan berlaku sebagai persetujuan Menteri; di atasnya perlu persetujuan harga dari Menteri.",
-    "en": "Network facilities are agreed at no more than 30 percent of the power price. For batteries on solar or wind the cap is 60 percent. Within the caps the agreement counts as ministerial approval; above them the minister must approve the price.",
-    "zh": "电网设施价格最高为电价的30%，光伏或风电配套储能上限为60%。上限内的约定视同部长批准，超出须另经部长核价。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 17,
-   "k": "pemilihan-langsung",
-   "tema": "harga",
-   "judul": {
-    "id": "Pengadaan lewat pemilihan langsung",
-    "en": "Procurement by direct selection",
-    "zh": "直接遴选采购"
-   },
-   "isi": {
-    "id": "Pemilihan langsung berlaku untuk PLTA, PLTS, PLTB, biomassa, biogas, PLTA peaker, bahan bakar nabati, dan energi laut. Dari pemasukan dokumen sampai tanda tangan PJBL paling lama 180 hari kalender. PLN menerbitkan daftar penyedia terseleksi tiap 3 bulan, jadi urus seleksi awal lebih dulu.",
-    "en": "Direct selection covers hydro, solar, wind, biomass, biogas, peaking hydro, biofuel and ocean energy. From document submission to signing takes at most 180 calendar days. PLN publishes its list of prequalified developers every 3 months, so get prequalified early.",
-    "zh": "直接遴选适用于水电、光伏、风电、生物质、沼气、调峰水电、生物燃料和海洋能。从递交文件到签署购电协议最长180个日历日。PLN每3个月公布入围开发商名单，请尽早通过资格预审。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Perizinan",
-      "en": "Permits",
-      "zh": "许可"
-     },
-     "href": "/perizinan"
+      "n": 3,
+      "k": "konsentrasi-jamali",
+      "tema": "sumber-daya",
+      "judul": {
+        "id": "Proyek terpusat di Jawa, Madura, dan Bali",
+        "en": "Projects concentrate in Java, Madura and Bali",
+        "zh": "项目集中于爪哇、马都拉和巴厘"
+      },
+      "isi": {
+        "id": "ESDM mencatat 19,6 GW tambahan terbarukan berada di Jawa, Madura, dan Bali. Tabel RUPTL untuk wilayah ini memuat 10.932 MW surya (613 MW di antaranya berpasangan dengan baterai) dan 5.377 MW bayu. Di luar Jawa, radiasi bisa tinggi tetapi jaringan sering terbatas, jadi cek gardu induk dan beban setempat.",
+        "en": "The ministry places 19.6 GW of new renewables in Java, Madura and Bali. The RUPTL table for this region lists 10,932 MW of solar (613 MW of it paired with batteries) and 5,377 MW of wind. Outside Java irradiation can be high but grids are often limited, so check substations and local load.",
+        "zh": "能矿部称19.6 GW新增可再生能源位于爪哇、马都拉和巴厘。RUPTL该区域表格列有太阳能10932 MW（其中613 MW配储能）、风电5377 MW。爪哇以外日照可能很好，但电网常受限，请核查变电站和当地负荷。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Rincian surya dan bayu cocok dengan Tabel 5.19 RUPTL. Porsi 70 persen dalam bahan tidak ditemukan, jadi tidak dimuat.",
+        "en": "The solar and wind split matches RUPTL table 5.19. The 70 percent share in the material was not found and is left out.",
+        "zh": "太阳能与风电数字与RUPTL表5.19一致。材料中的70%占比未找到，故未采用。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
+          "tanggal": "2025-05-27"
+        },
+        {
+          "nama": "PLN, RUPTL 2025 sampai 2034",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+          "tanggal": "2025-05-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar proyek",
+            "en": "Project list",
+            "zh": "项目列表"
+          },
+          "href": "/proyek"
+        },
+        {
+          "label": {
+            "id": "Jaringan transmisi",
+            "en": "Transmission grid",
+            "zh": "输电网"
+          },
+          "href": "/jaringan"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Lelang",
-      "en": "Tenders",
-      "zh": "招标"
-     },
-     "href": "/lelang"
-    }
-   ]
-  },
-  {
-   "n": 18,
-   "k": "penunjukan-langsung",
-   "tema": "harga",
-   "judul": {
-    "id": "Pengadaan lewat penunjukan langsung",
-    "en": "Procurement by direct appointment",
-    "zh": "直接指定采购"
-   },
-   "isi": {
-    "id": "Penunjukan langsung berlaku untuk PLTA di waduk atau irigasi milik negara, panas bumi dari pemegang izin, ekspansi, kelebihan listrik, dan bila hanya tersisa 1 peserta setelah pemilihan ulang. Pembangkit hasil hibah pemerintah dibeli lewat penugasan Menteri. Batas prosesnya 90 hari kalender.",
-    "en": "Direct appointment covers hydro on state dams or irrigation, geothermal from permit holders, expansions, excess power, and cases with only 1 bidder after a repeat selection. Government-granted plants are bought on ministerial assignment. The process limit is 90 calendar days.",
-    "zh": "直接指定适用于国有水库或灌渠水电、持证地热、扩建项目、余电，以及重新遴选后仅剩1家投标人的情形。政府赠予电站按部长指派采购。流程期限90个日历日。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Perizinan",
-      "en": "Permits",
-      "zh": "许可"
-     },
-     "href": "/perizinan"
-    }
-   ]
-  },
-  {
-   "n": 19,
-   "k": "evaluasi-rupiah",
-   "tema": "harga",
-   "judul": {
-    "id": "Rupiah dan evaluasi harga tahunan",
-    "en": "Rupiah payment and annual price review",
-    "zh": "盾结算与年度价格评估"
-   },
-   "isi": {
-    "id": "Pembayaran memakai rupiah dengan kurs JISDOR pada waktu yang disepakati dalam PJBL. Harga patokan tertinggi dievaluasi tiap tahun dengan melihat harga kontrak PLN terbaru. Cek apakah ada perubahan sebelum memakai angka Lampiran Perpres.",
-    "en": "Payment is in rupiah at the JISDOR rate on the date agreed in the contract. Ceiling prices are reviewed yearly against PLN's latest contract prices. Check for changes before using the annex figures.",
-    "zh": "以印尼盾支付，按购电协议约定时点的JISDOR汇率换算。最高指导价每年参照PLN最新合同价评估。使用附件数字前请确认是否有调整。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 20,
-   "k": "tarif-panas-bumi",
-   "tema": "harga",
-   "judul": {
-    "id": "Usulan revisi tarif panas bumi",
-    "en": "Proposals to revise geothermal tariffs",
-    "zh": "地热电价修订呼声"
-   },
-   "isi": {
-    "id": "Pelaku panas bumi menilai harga patokan belum mencerminkan risiko eksplorasi. Pada 2026 pemerintah diberitakan masih membahas perubahan aturan harga. Sampai ada aturan baru, hitung dengan Perpres 112/2022 dan buat skenario terpisah untuk perubahan.",
-    "en": "Geothermal players say the ceiling price does not reflect exploration risk. In 2026 the government was reported to be still discussing price rule changes. Until a new rule exists, model on Perpres 112/2022 with a separate change scenario.",
-    "zh": "地热业界认为指导价未反映勘探风险。2026年有报道称政府仍在讨论修改定价规则。新规出台前请按总统令112/2022测算，并另设变动情景。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Sikap asosiasi dan status advokasi sepanjang 2026 belum diperiksa langsung.",
-    "en": "Association positions and the advocacy status through 2026 were not checked directly.",
-    "zh": "协会立场及2026年倡导进展未直接核实。"
-   },
-   "sumber": [
-    {
-     "nama": "CNBC Indonesia, diberitakan: rencana batas tarif listrik terbarukan",
-     "url": "https://www.cnbcindonesia.com/news/20260205161013-4-708547/siap-siap-pemerintah-mau-tetapkan-batas-atas-bawah-tarif-listrik-ebt",
-     "tanggal": "2026-02-05"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Isu yang diperdebatkan",
-      "en": "Debated issues",
-      "zh": "争议议题"
-     },
-     "href": "/isu"
-    }
-   ]
-  },
-  {
-   "n": 21,
-   "k": "jangka-pjbl",
-   "tema": "kontrak",
-   "judul": {
-    "id": "PJBL paling lama 30 tahun",
-    "en": "Contracts run up to 30 years",
-    "zh": "购电协议最长30年"
-   },
-   "isi": {
-    "id": "Permen ESDM 5/2025 membatasi PJBL paling lama 30 tahun sejak COD. Kontrak dapat diperpanjang tanpa memperhitungkan investasi awal, dengan harga mengacu tahap kedua. PLN menentukan jangkanya menurut keekonomian dan jenis pembangkit, jadi jangan otomatis memakai 30 tahun.",
-    "en": "Permen ESDM 5/2025 limits contracts to 30 years from COD. Extensions ignore initial investment and price from the second stage. PLN sets the term by project economics and plant type, so do not assume 30 years.",
-    "zh": "能矿部令5/2025规定购电协议自商运日起最长30年。可续期但不再计初始投资，价格参照第二阶段。期限由PLN按项目经济性和电站类型确定，不要默认按30年测算。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Perizinan",
-      "en": "Permits",
-      "zh": "许可"
-     },
-     "href": "/perizinan"
+      "n": 4,
+      "k": "rencana-transmisi",
+      "tema": "sumber-daya",
+      "judul": {
+        "id": "Rencana transmisi 47.758 kms",
+        "en": "47,758 circuit-km of transmission planned",
+        "zh": "规划输电线路47758回路公里"
+      },
+      "isi": {
+        "id": "Skenario utama RUPTL merencanakan 47.758 kms transmisi; ESDM membulatkannya menjadi hampir 48.000 kms dengan gardu induk 108.000 MVA. Rencana belum berarti tersedia. Ukur jarak tapak ke gardu induk dan tanyakan jadwal serta sisa kapasitasnya.",
+        "en": "The RUPTL base scenario plans 47,758 circuit-km of transmission; the ministry rounds it to nearly 48,000 with 108,000 MVA of substations. Planned does not mean available. Measure the distance from your site to the substation and ask for its schedule and spare capacity.",
+        "zh": "RUPTL基准情景规划47758回路公里输电线路，能矿部表述为近48000回路公里，变电容量108000 MVA。规划不等于可用。请测算场址到变电站的距离，并询问投运时间和剩余容量。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+          "tanggal": "2025-05-26"
+        },
+        {
+          "nama": "RUPTL PLN 2025 sampai 2034 (Ditjen Ketenagalistrikan)",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+          "tanggal": "2025-05-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Jaringan transmisi",
+            "en": "Transmission grid",
+            "zh": "输电网"
+          },
+          "href": "/jaringan"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 22,
-   "k": "ce-dan-af",
-   "tema": "kontrak",
-   "judul": {
-    "id": "Kewajiban beli sesuai CE atau AF",
-    "en": "Purchase duty based on CE or AF",
-    "zh": "按约定电量或可用率购电"
-   },
-   "isi": {
-    "id": "Pasal 16 mewajibkan PLN membeli listrik sesuai energi yang diperjanjikan (CE) atau faktor ketersediaan (AF) dengan harga di PJBL. Kelebihan di atas itu dibayar paling besar 80 persen dari harga PJBL dan hanya bila sistem membutuhkan. Jangan memasukkan kelebihan produksi sebagai pendapatan pasti.",
-    "en": "Article 16 obliges PLN to buy power per the contracted energy (CE) or availability factor (AF) at the contract price. Output above that is paid at no more than 80 percent and only if the system needs it. Do not book surplus output as firm revenue.",
-    "zh": "第16条要求PLN按约定电量（CE）或可用系数（AF）及合同价购电。超出部分最高按合同价80%支付，且仅在系统需要时购买。不要将超发电量计为确定收入。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 23,
-   "k": "kewajiban-bayar-minimum",
-   "tema": "kontrak",
-   "judul": {
-    "id": "Perlindungan penyerapan dalam PJBL",
-    "en": "Offtake protection in the contract",
-    "zh": "购电协议中的消纳保护"
-   },
-   "isi": {
-    "id": "Permen ESDM 5/2025 tidak memakai istilah take or pay. Perlindungannya berupa kewajiban beli sesuai CE atau AF dan pembayaran deemed dispatch bila PLN membatasi penyaluran. Kreditur akan memeriksa bunyi klausul itu di draf PJBL, termasuk tenggang waktunya.",
-    "en": "Permen ESDM 5/2025 does not use the term take or pay. Protection comes from the CE or AF purchase duty and deemed dispatch payment when PLN curtails. Lenders will read these clauses in your draft, including grace periods.",
-    "zh": "能矿部令5/2025未使用照付不议一词。保护来自按CE或AF购电的义务，以及PLN限电时的视同调度付款。贷款方会审查协议草案中的相关条款及宽限期。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut take or pay sebagai kewajiban pada IPP besar. Kritik atas klausul take or pay umumnya menyangkut pembangkit fosil.",
-    "en": "The material described take or pay as an obligation for large IPPs. Criticism of take or pay mostly concerns fossil plants.",
-    "zh": "原材料称大型IPP有照付不议义务。对该条款的批评主要针对化石电厂。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Isu yang diperdebatkan",
-      "en": "Debated issues",
-      "zh": "争议议题"
-     },
-     "href": "/isu"
-    }
-   ]
-  },
-  {
-   "n": 24,
-   "k": "prakiraan-produksi",
-   "tema": "kontrak",
-   "judul": {
-    "id": "PLTS dan PLTB wajib mengirim prakiraan",
-    "en": "Solar and wind must submit forecasts",
-    "zh": "光伏和风电须报送发电预测"
-   },
-   "isi": {
-    "id": "Pasal 38 mewajibkan pembangkit intermiten menyampaikan estimasi produksi bulanan dan tahunan kepada PLN. Siapkan data historis, alat pencatat, metode yang disepakati pengatur beban, dan batas kesalahan. Masukkan biayanya ke anggaran operasi.",
-    "en": "Article 38 requires intermittent plants to give PLN monthly and annual output estimates. Prepare historical data, metering, a method agreed with the dispatcher and an error tolerance. Budget the operating cost.",
-    "zh": "第38条要求间歇性电站向PLN报送月度和年度发电估计。需准备历史数据、计量设备、经调度方认可的方法和误差限值，并列入运营预算。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Surya",
-      "en": "Solar",
-      "zh": "太阳能"
-     },
-     "href": "/surya"
+      "n": 5,
+      "k": "solar-map-aesi",
+      "tema": "sumber-daya",
+      "judul": {
+        "id": "Skrining awal dengan peta surya",
+        "en": "Early screening with solar maps",
+        "zh": "利用光伏地图做初筛"
+      },
+      "isi": {
+        "id": "Peta potensi surya daring, misalnya Global Solar Atlas, bisa dipakai untuk skrining awal potensi atap industri atau desa. Anggap hasilnya perkiraan. Studi kelayakan penuh tetap memerlukan survei atap, data beban, dan penilaian jaringan.",
+        "en": "Online solar resource maps, such as the Global Solar Atlas, can be used for early screening of industrial roofs or village sites. Treat the results as estimates. A full feasibility study still needs roof surveys, load data and a grid assessment.",
+        "zh": "在线太阳能资源地图（例如 Global Solar Atlas）可用于初步筛选工业屋顶或村庄的潜力。结果只能视为估算。完整的可行性研究仍需屋顶勘查、负荷数据和电网评估。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Surya",
+            "en": "Solar",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Angin",
-      "en": "Wind",
-      "zh": "风能"
-     },
-     "href": "/angin"
-    }
-   ]
-  },
-  {
-   "n": 25,
-   "k": "atribut-lingkungan",
-   "tema": "kontrak",
-   "judul": {
-    "id": "Atribut lingkungan dan nilai karbon",
-    "en": "Environmental attributes and carbon value",
-    "zh": "环境属性与碳价值"
-   },
-   "isi": {
-    "id": "Pasal 34 mencakup kredit karbon, sertifikat energi terbarukan, label hijau, dan manfaat penurunan emisi. Bila belum ada aturan yang mengatur haknya, kepemilikan mengikuti kesepakatan para pihak. Tulis pembagiannya dengan jelas di PJBL sebelum memasukkan pendapatan karbon.",
-    "en": "Article 34 covers carbon credits, renewable certificates, green labels and emission reduction benefits. Where no rule governs a right, ownership follows the parties' agreement. Write the split into the contract before counting carbon revenue.",
-    "zh": "第34条涵盖碳信用、可再生能源证书、绿色标签和减排收益。若无法规规定权属，则依双方约定。计入碳收入前应在协议中写明分配。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Karbon",
-      "en": "Carbon",
-      "zh": "碳市场"
-     },
-     "href": "/karbon"
-    }
-   ]
-  },
-  {
-   "n": 26,
-   "k": "laporan-enam-bulan",
-   "tema": "kontrak",
-   "judul": {
-    "id": "Kemajuan dan TKDN dilaporkan tiap 6 bulan",
-    "en": "Progress and local content reported every 6 months",
-    "zh": "每6个月报告进度与本地含量"
-   },
-   "isi": {
-    "id": "Perpres 112/2022 Pasal 29 mewajibkan PLN melaporkan kemajuan pembangunan dan capaian TKDN kepada Menteri tiap 6 bulan sampai COD. PLN juga melaporkan PJBL dan model keuangan paling lambat 5 hari kerja sesudah tanda tangan. Siapkan data Anda dengan jadwal yang sama.",
-    "en": "Article 29 of Perpres 112/2022 makes PLN report construction progress and local content to the minister every 6 months until COD. PLN also files the contract data and financial model within 5 working days of signing. Keep your data on the same schedule.",
-    "zh": "总统令112/2022第29条要求PLN在商运前每6个月向部长报告建设进度和本地含量。签约后5个工作日内还须报送协议资料和财务模型。请按同一节奏准备数据。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 27,
-   "k": "pjbl-lama",
-   "tema": "kontrak",
-   "judul": {
-    "id": "PJBL lama tetap berlaku",
-    "en": "Older contracts remain valid",
-    "zh": "旧协议继续有效"
-   },
-   "isi": {
-    "id": "Pasal 48 menyatakan PJBL yang ditandatangani sebelum Permen ESDM 5/2025 tetap berlaku sampai berakhir. Bila diperpanjang, perpanjangannya mengikuti aturan baru. Pembelian di atas CE atau AF untuk kontrak lama bisa diatur lewat perjanjian tambahan.",
-    "en": "Article 48 keeps contracts signed before Permen ESDM 5/2025 valid until they end. Any extension follows the new rule. Purchases above CE or AF under old contracts can be added by supplementary agreement.",
-    "zh": "第48条规定能矿部令5/2025之前签署的协议持续有效至期满，续期适用新规。旧协议超CE或AF的购电可通过补充协议约定。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 28,
-   "k": "biaya-listrik-banding",
-   "tema": "keuangan",
-   "judul": {
-    "id": "Pembanding biaya listrik",
-    "en": "Electricity cost benchmarks",
-    "zh": "发电成本基准"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, biaya listrik PLTU sekitar 0,05 sampai 0,084 dolar AS per kWh dan panas bumi mulai 0,0456 dolar AS. Sebagai pembanding dunia, data IRENA untuk panas bumi 2025 sekitar 8,87 sen dolar per kWh. Proyek kecil umumnya lebih mahal per MW. Hitung dengan data tapak Anda.",
-    "en": "According to METI material, coal power costs about US$0.05 to 0.084 per kWh and geothermal from US$0.0456. For world comparison, IRENA data puts 2025 geothermal near 8.87 US cents per kWh. Smaller projects usually cost more per MW. Run your own site data.",
-    "zh": "据METI材料，煤电成本约每千瓦时0.05至0.084美元，地热低至0.0456美元。全球对照：IRENA数据显示2025年地热约8.87美分。小型项目单位容量成本通常更高，请用场址数据测算。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Kisaran Indonesia dalam bahan belum ditemukan sumbernya. Angka IRENA adalah rata-rata dunia.",
-    "en": "No source was found for the Indonesian ranges. The IRENA figure is a world average.",
-    "zh": "未找到原材料印尼区间的出处。IRENA数字为全球均值。"
-   },
-   "sumber": [
-    {
-     "nama": "IRENA via Our World in Data, biaya listrik",
-     "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Alat hitung",
-      "en": "Calculators",
-      "zh": "计算工具"
-     },
-     "href": "/alat"
-    }
-   ]
-  },
-  {
-   "n": 29,
-   "k": "risiko-kurs",
-   "tema": "keuangan",
-   "judul": {
-    "id": "Siapa menanggung risiko kurs",
-    "en": "Who carries currency risk",
-    "zh": "汇率风险由谁承担"
-   },
-   "isi": {
-    "id": "Permen ESDM 5/2025 Pasal 9 menempatkan volatilitas nilai tukar pada PLN dan konvertibilitas mata uang pada pengembang. Pembayaran rupiah mengacu JISDOR. Periksa waktu kurs ditetapkan dalam PJBL, lalu lindungi nilai sisa selisih waktu antara kurs itu, belanja impor, dan cicilan valas.",
-    "en": "Article 9 of Permen ESDM 5/2025 puts exchange rate volatility on PLN and currency convertibility on the developer. Payment is in rupiah at JISDOR. Check when the contract fixes the rate, then hedge the timing gap against imports and foreign currency debt.",
-    "zh": "能矿部令5/2025第9条将汇率波动风险划归PLN，货币可兑换风险划归开发商。按JISDOR以盾支付。请核查协议的汇率锁定时点，再对进口支出和外币还款的时间差做套保。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyiratkan pengembang menanggung seluruh risiko kurs.",
-    "en": "The material implied the developer bears all currency risk.",
-    "zh": "原材料暗示汇率风险全由开发商承担。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
+      "n": 6,
+      "k": "data-sumber-daya",
+      "tema": "sumber-daya",
+      "judul": {
+        "id": "Data sumber daya harus layak dibiayai",
+        "en": "Resource data must be bankable",
+        "zh": "资源数据须达到可融资标准"
+      },
+      "isi": {
+        "id": "Untuk air, bayu, dan panas bumi, kumpulkan pengukuran jangka panjang yang diterima pemberi pinjaman. Untuk panas bumi, Perpres 112/2022 Pasal 19 mensyaratkan pemegang izin sudah selesai eksplorasi dan memiliki cadangan terbukti. Biomassa dan biogas perlu pasokan bahan bakar cukup selama PJBL.",
+        "en": "For hydro, wind and geothermal, gather long-term measurements lenders accept. For geothermal, article 19 of Perpres 112/2022 requires permit holders to have finished exploration and hold proven reserves. Biomass and biogas need enough feedstock for the whole contract.",
+        "zh": "水电、风电和地热应收集贷款方认可的长期实测数据。总统令112/2022第19条要求地热持证方完成勘探并拥有足够的探明储量。生物质和沼气须保证整个合同期的燃料供应。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut cadangan terbukti sebelum tanda tangan. Aturan menetapkannya sebagai syarat pembelian bagi pemegang izin; yang memakai pasokan uap perlu komitmen pasokan.",
+        "en": "The material framed it as before signing. The rule sets it as a procurement condition for resource holders; plants buying steam need a supply commitment.",
+        "zh": "原材料称签约前须有探明储量。法规将其作为资源持有人的采购条件，购汽电站则须有供汽承诺。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
     },
     {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Alat hitung",
-      "en": "Calculators",
-      "zh": "计算工具"
-     },
-     "href": "/alat"
-    }
-   ]
-  },
-  {
-   "n": 30,
-   "k": "insentif-dan-harga",
-   "tema": "keuangan",
-   "judul": {
-    "id": "Dampak insentif fiskal pada harga jual",
-    "en": "Effect of fiscal incentives on the selling price",
-    "zh": "财政优惠对售电价的影响"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, kajian Badan Kebijakan Fiskal pada PLTMH dan PLTS 1 sampai 10 MW menemukan insentif emisi menurunkan harga jual PLTMH 38,27 persen, subsidi bunga 3 persen menurunkan 12,57 persen, dan tax holiday 8,35 persen. Kajian itu dari sekitar 2019. Uji ulang dengan aturan pajak yang berlaku sekarang.",
-    "en": "According to METI material, a Fiscal Policy Agency study of 1 to 10 MW small hydro and solar found emission incentives cut small hydro selling prices by 38.27 percent, a 3 percent interest subsidy by 12.57 percent and a tax holiday by 8.35 percent. The study dates from about 2019. Retest under current tax rules.",
-    "zh": "据METI材料，财政政策署对1至10 MW小水电和光伏的研究发现：减排激励使小水电售价降38.27%，3%利息补贴降12.57%，免税期降8.35%。研究约成于2019年，请按现行税法重新测算。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Berkas kajian tidak bisa dibuka saat diperiksa; angka, termasuk untuk PLTS, belum dibaca di sumber aslinya.",
-    "en": "The study file could not be opened; the figures, including for solar, were not read at source.",
-    "zh": "研究文件无法打开，包括光伏在内的数字未经原文核对。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Alat hitung",
-      "en": "Calculators",
-      "zh": "计算工具"
-     },
-     "href": "/alat"
-    }
-   ]
-  },
-  {
-   "n": 31,
-   "k": "tunda-financial-close",
-   "tema": "risiko",
-   "judul": {
-    "id": "Insentif tertunda bisa menunda pendanaan",
-    "en": "Delayed incentives can delay financing",
-    "zh": "优惠审批拖延影响融资关闭"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, verifikasi lintas instansi untuk pembebasan PPN impor dan bea masuk bisa lambat dan memaksa dana talangan. Ajukan sejak awal, catat masa berlaku fasilitas, dan masukkan skenario tanpa pembebasan dalam model IRR.",
-    "en": "According to METI material, cross-agency checks for import VAT and duty exemptions can be slow and force bridge funding. Apply early, track facility expiry and model an IRR case without exemptions.",
-    "zh": "据METI材料，进口增值税和关税减免的跨部门核查可能缓慢，迫使开发商过桥融资。请尽早申请，留意优惠有效期，并测算无减免情景的内部收益率。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Kejadian keterlambatan yang dimaksud belum diperiksa.",
-    "en": "The delays referred to were not checked.",
-    "zh": "所述延误情况未经核实。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Investasi",
-      "en": "Investment",
-      "zh": "投资"
-     },
-     "href": "/investasi"
-    }
-   ]
-  },
-  {
-   "n": 32,
-   "k": "pembiayaan-hijau",
-   "tema": "keuangan",
-   "judul": {
-    "id": "Sumber pembiayaan hijau",
-    "en": "Green finance sources",
-    "zh": "绿色融资来源"
-   },
-   "isi": {
-    "id": "Perpres 112/2022 Pasal 22 membuka dukungan pembiayaan atau penjaminan lewat BUMN yang ditugaskan. Pinjaman multilateral juga mengalir ke PLN, dan portofolio JETP masih berjalan. Menurut bahan METI ada program GREFi PLN. Tanyakan syarat kelayakan dan mata uang tiap sumber.",
-    "en": "Article 22 of Perpres 112/2022 allows finance or guarantee support through assigned state firms. Multilateral loans also flow to PLN, and the JETP portfolio continues. METI material mentions a PLN program called GREFi. Ask each source about eligibility and currency.",
-    "zh": "总统令112/2022第22条允许通过受指派的国企提供融资或担保支持。多边贷款也流向PLN，JETP项目组合仍在推进。据METI材料，PLN另有GREFi计划。请向各来源确认资格与币种。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Program GREFi belum ditemukan sumbernya.",
-    "en": "No source was found for GREFi.",
-    "zh": "未找到GREFi计划的出处。"
-   },
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
+      "n": 7,
+      "k": "surya-baterai",
+      "tema": "sumber-daya",
+      "judul": {
+        "id": "PLTS dipasangkan dengan baterai",
+        "en": "Solar paired with batteries",
+        "zh": "光伏配储能"
+      },
+      "isi": {
+        "id": "RUPTL memuat sekitar 3,6 GW PLTS yang dipasangkan dengan baterai: 1.530 MW di Sulawesi, 1.470 MW di Maluku, Papua, dan Nusa Tenggara, 613 MW di Jawa, Madura, dan Bali, serta 17 MW di Kalimantan. Menurut Perpres 112/2022, harga fasilitas baterai paling tinggi 60 persen dari harga listrik tanpa persetujuan khusus. Cek daftar proyek per wilayah sebelum menyusun penawaran.",
+        "en": "The RUPTL lists about 3.6 GW of solar paired with batteries: 1,530 MW in Sulawesi, 1,470 MW in Maluku, Papua and Nusa Tenggara, 613 MW in Java, Madura and Bali, and 17 MW in Kalimantan. Under Perpres 112/2022 the battery component is capped at 60 percent of the power price unless specially approved. Check the regional project list before bidding.",
+        "zh": "RUPTL列有约3.6 GW配储能光伏：苏拉威西1530 MW，马鲁古、巴布亚和努沙登加拉1470 MW，爪哇、马都拉和巴厘613 MW，加里曼丹17 MW。依总统令112/2022，未经特别批准，储能价格不超过电价的60%。投标前请核查区域项目清单。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menulis 4,3 GW, termasuk 1,14 GW di Sulawesi bagian selatan. Angka 4,3 GW adalah kapasitas pumped storage; 1,14 GW tidak ditemukan.",
+        "en": "The material said 4.3 GW, including 1.14 GW in southern Sulawesi. The 4.3 GW is the pumped storage capacity; 1.14 GW was not found.",
+        "zh": "原材料称4.3 GW，其中南苏拉威西1.14 GW。4.3 GW实为抽水蓄能容量；1.14 GW未找到出处。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        },
+        {
+          "nama": "PLN, RUPTL 2025 sampai 2034",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+          "tanggal": "2025-05-26"
+        },
+        {
+          "nama": "Diberitakan Katadata: penjelasan ESDM soal RUPTL",
+          "url": "https://katadata.co.id/amp/berita/energi/683d43f281975/esdm-sebut-pltu-dalam-ruptl-sudah-beroperasi-dan-kontruksi-tidak-bangun-baru/",
+          "tanggal": "2025-06-02"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar proyek",
+            "en": "Project list",
+            "zh": "项目列表"
+          },
+          "href": "/proyek"
+        }
+      ]
     },
     {
-     "nama": "Sekretariat JETP Indonesia, portofolio",
-     "url": "https://jetp-id.org/portfolio-sub/index",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Investasi",
-      "en": "Investment",
-      "zh": "投资"
-     },
-     "href": "/investasi"
-    }
-   ]
-  },
-  {
-   "n": 33,
-   "k": "kompensasi-pln",
-   "tema": "risiko",
-   "judul": {
-    "id": "Kompensasi untuk PLN",
-    "en": "Compensation for PLN",
-    "zh": "对PLN的补偿"
-   },
-   "isi": {
-    "id": "Perpres 112/2022 Pasal 24: bila pembelian listrik terbarukan menaikkan biaya pokok PLN, PLN harus diberi kompensasi atas biaya yang dikeluarkan. Pembayarannya sesuai kemampuan keuangan negara. Ini membantu PLN, tetapi bukan jaminan pemerintah langsung bagi pengembang.",
-    "en": "Article 24 of Perpres 112/2022: if renewable purchases raise PLN's generation cost, PLN must be compensated. Payment depends on state fiscal capacity. It helps PLN but is not a direct government guarantee to developers.",
-    "zh": "总统令112/2022第24条：若购买可再生电力推高PLN发电成本，应补偿其支出，但按国家财政能力支付。这有利于PLN，但并非政府对开发商的直接担保。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan tidak menyebut syarat kemampuan keuangan negara dan menyimpulkan keamanan kredit diperkuat.",
-    "en": "The material omitted the fiscal capacity condition and inferred stronger credit security.",
-    "zh": "原材料遗漏财政能力条件，并推断信用保障增强。"
-   },
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 34,
-   "k": "deemed-dispatch",
-   "tema": "risiko",
-   "judul": {
-    "id": "Pembatasan penyaluran dan deemed dispatch",
-    "en": "Curtailment and deemed dispatch",
-    "zh": "限电与视同调度"
-   },
-   "isi": {
-    "id": "Permen ESDM 5/2025 sudah memberi pengembang hak deemed dispatch bila PLN membatasi karena pemeliharaan, perbaikan, atau keadaan darurat sistem. Haknya gugur bila sebabnya pelanggaran grid code oleh pengembang. Yang perlu dirundingkan adalah masa tenggang, hitungan, dan kasus keterbatasan transmisi.",
-    "en": "Permen ESDM 5/2025 already grants deemed dispatch when PLN curtails for maintenance, repair or system emergencies. It is lost if the cause is the developer's grid code breach. Negotiate the grace period, calculation and transmission constraint cases.",
-    "zh": "能矿部令5/2025已规定：PLN因检修、维修或系统紧急情况限电时，开发商享有视同调度权利；因开发商违反电网规范所致则除外。需谈判的是宽限期、计算方式和输电受限情形。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyarankan merundingkan perlindungan, padahal hak dasarnya sudah diatur.",
-    "en": "The material suggested negotiating protection although the base right is already regulated.",
-    "zh": "原材料建议争取保护，但基本权利已有规定。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Jaringan transmisi",
-      "en": "Transmission grid",
-      "zh": "输电网"
-     },
-     "href": "/jaringan"
-    }
-   ]
-  },
-  {
-   "n": 35,
-   "k": "lahan-dan-hutan",
-   "tema": "risiko",
-   "judul": {
-    "id": "Risiko lahan, hutan, dan penolakan warga",
-    "en": "Land, forest and community risk",
-    "zh": "土地、林区与社区风险"
-   },
-   "isi": {
-    "id": "Permen ESDM 5/2025 Pasal 9 menempatkan risiko lahan dan perizinan, termasuk izin lingkungan dan tata ruang, pada pengembang. Cek status kawasan hutan dan tata ruang sebelum mengunci lokasi. Libatkan warga sejak awal; proyek panas bumi pernah ditolak warga.",
-    "en": "Article 9 of Permen ESDM 5/2025 puts land and permit risk, including environmental and spatial approvals, on the developer. Check forest status and zoning before fixing a site. Engage residents early; geothermal projects have faced local opposition.",
-    "zh": "能矿部令5/2025第9条将土地和许可风险（含环评与空间规划）划归开发商。锁定场址前请核查林区属性和空间规划，并尽早与居民沟通；地热项目曾遭当地反对。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cek lokasi",
-      "en": "Site check",
-      "zh": "选址检查"
-     },
-     "href": "/cek-lokasi"
+      "n": 8,
+      "k": "sebaran-panas-bumi",
+      "tema": "sumber-daya",
+      "judul": {
+        "id": "Tambahan panas bumi 5,2 GW",
+        "en": "5.2 GW of new geothermal",
+        "zh": "新增地热5.2 GW"
+      },
+      "isi": {
+        "id": "RUPTL memuat tambahan panas bumi 5,2 GW. Sekitar 2,5 GW ada di Jawa dan Bali serta 2 GW di Sumatera, sisanya di Sulawesi, Maluku, Papua, dan Nusa Tenggara. Periksa lokasi, wilayah kerja, dan jadwal tiap proyek.",
+        "en": "The RUPTL adds 5.2 GW of geothermal. About 2.5 GW is in Java and Bali and 2 GW in Sumatra, the rest in Sulawesi, Maluku, Papua and Nusa Tenggara. Check each project's location, working area and schedule.",
+        "zh": "RUPTL规划新增地热5.2 GW。约2.5 GW在爪哇和巴厘、2 GW在苏门答腊，其余在苏拉威西、马鲁古、巴布亚和努沙登加拉。请核查各项目位置、工作区和时间表。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menulis 4,8 sampai 5,2 GW; rincian ESDM adalah 5,2 GW. Sebaran per pulau cocok dengan tabel RUPTL.",
+        "en": "The material said 4.8 to 5.2 GW; the ministry figure is 5.2 GW. The split by island matches the RUPTL tables.",
+        "zh": "原材料写4.8至5.2 GW，能矿部数字为5.2 GW。各岛分布与RUPTL表格一致。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
+          "tanggal": "2025-05-27"
+        },
+        {
+          "nama": "PLN, RUPTL 2025 sampai 2034",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+          "tanggal": "2025-05-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panas bumi",
+            "en": "Geothermal",
+            "zh": "地热"
+          },
+          "href": "/panas-bumi"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Perizinan",
-      "en": "Permits",
-      "zh": "许可"
-     },
-     "href": "/perizinan"
-    }
-   ]
-  },
-  {
-   "n": 36,
-   "k": "dukungan-pemda",
-   "tema": "kemitraan",
-   "judul": {
-    "id": "Dukungan pemerintah daerah",
-    "en": "Local government support",
-    "zh": "地方政府支持"
-   },
-   "isi": {
-    "id": "Perpres 112/2022 Pasal 23 meminta pemda memberi kemudahan perizinan, insentif, dan jaminan ketersediaan lahan sesuai peruntukannya. Insentifnya dapat berupa keringanan PBB. Minta bentuk dukungan itu secara tertulis dan cek peraturan daerahnya.",
-    "en": "Article 23 of Perpres 112/2022 asks local governments to ease permits, give incentives and ensure land availability per zoning. Incentives can include land and building tax relief. Get the support in writing and check local bylaws.",
-    "zh": "总统令112/2022第23条要求地方政府简化许可、给予优惠并保障符合用途规划的土地。优惠可包括土地和建筑税减免。请取得书面承诺并核查地方条例。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Pemerintah daerah",
-      "en": "Local government",
-      "zh": "地方政府"
-     },
-     "href": "/pemda"
-    }
-   ]
-  },
-  {
-   "n": 37,
-   "k": "uji-sensitivitas",
-   "tema": "keuangan",
-   "judul": {
-    "id": "Uji sensitivitas model keuangan",
-    "en": "Stress test the financial model",
-    "zh": "财务模型敏感性测试"
-   },
-   "isi": {
-    "id": "Uji ROI, DSCR, dan IRR ekuitas terhadap COD terlambat, ongkos logistik laut, dan biaya modal. Keterlambatan COD dapat terkena denda harian sampai 180 hari menurut Permen ESDM 5/2025 Pasal 14. Kalkulator publik hanya indikatif; model final memakai dokumen tender.",
-    "en": "Test ROI, DSCR and equity IRR against late COD, sea freight costs and cost of capital. Late COD can draw daily liquidated damages for up to 180 days under article 14 of Permen ESDM 5/2025. Public calculators are indicative; the final model uses tender documents.",
-    "zh": "针对商运延误、海运成本和资本成本测试ROI、DSCR和股本内部收益率。依能矿部令5/2025第14条，商运延误可按日计违约金，最长180天。公开计算器仅供参考，最终模型以招标文件为准。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Alat hitung",
-      "en": "Calculators",
-      "zh": "计算工具"
-     },
-     "href": "/alat"
-    }
-   ]
-  },
-  {
-   "n": 38,
-   "k": "perubahan-aturan",
-   "tema": "risiko",
-   "judul": {
-    "id": "Klausul perubahan aturan",
-    "en": "Change in law clause",
-    "zh": "法律变更条款"
-   },
-   "isi": {
-    "id": "Pasal 28 memungkinkan penyesuaian harga bila berubah kewajiban pajak, lingkungan, atau penerimaan negara bukan pajak, serta ketentuan lain yang disepakati. Perubahan TKDN tidak disebut khusus. Masukkan secara tertulis di PJBL bila ingin dilindungi.",
-    "en": "Article 28 allows price adjustment when tax, environmental or non-tax revenue obligations change, plus other agreed conditions. Local content changes are not named. Write them into the contract if you want cover.",
-    "zh": "第28条允许在税费、环保或非税收入义务变化及双方约定的其他条件下调整价格。本地含量变化未单列，如需保护应写入协议。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 39,
-   "k": "pengalihan-hak",
-   "tema": "kontrak",
-   "judul": {
-    "id": "Pengalihan hak dan hak ambil alih kreditur",
-    "en": "Transfers and lender step-in",
-    "zh": "股权转让与贷款人介入权"
-   },
-   "isi": {
-    "id": "Sebelum COD, pengalihan saham sangat dibatasi. Pengecualiannya antara lain ke afiliasi yang dimiliki lebih dari 90 persen oleh sponsor, atau ke pemberi pinjaman bila pengembang wanprestasi. Perlu persetujuan tertulis PLN. Pastikan klausulnya sesuai syarat bank.",
-    "en": "Share transfers before COD are tightly limited. Exceptions include affiliates more than 90 percent owned by the sponsor, or lender step-in on developer default. PLN's written consent is needed. Check the clause against bank terms.",
-    "zh": "商运前股权转让受严格限制。例外包括转给发起人持股超90%的关联公司，或开发商违约时贷款人介入。须经PLN书面同意。请核对条款是否满足银行要求。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
-     "tanggal": "2025-03-04"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 40,
-   "k": "konsultan-independen",
-   "tema": "risiko",
-   "judul": {
-    "id": "Pemeriksaan teknis dan hukum independen",
-    "en": "Independent technical and legal review",
-    "zh": "独立技术与法律尽调"
-   },
-   "isi": {
-    "id": "Sebelum financial close, minta pihak independen menguji studi radiasi, angin, atau hidrologi, garansi EPC, dan draf PJBL. Tetapkan lingkup dan tanggung jawabnya sejak awal agar temuan sempat ditindaklanjuti.",
-    "en": "Before financial close, have independent parties test the irradiation, wind or hydrology studies, EPC guarantees and contract draft. Fix scope and liability early so findings can be acted on.",
-    "zh": "融资关闭前，请独立第三方复核辐照、风能或水文研究、EPC担保和协议草案。尽早明确范围和责任，以便落实整改。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Praktik umum pembiayaan proyek; belum dirujukkan ke panduan tertentu.",
-    "en": "General project finance practice; not tied to a specific guide here.",
-    "zh": "项目融资通行做法，此处未对应具体指南。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Direktori pelaku",
-      "en": "Directory",
-      "zh": "机构名录"
-     },
-     "href": "/direktori"
-    }
-   ]
-  },
-  {
-   "n": 41,
-   "k": "buku-apresiasi-tkdn",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Buku apresiasi produk dalam negeri",
-    "en": "Domestic product appreciation book",
-    "zh": "国产产品评价目录"
-   },
-   "isi": {
-    "id": "Permen ESDM 11/2024 mewajibkan pengadaan proyek ketenagalistrikan yang masuk lingkupnya memakai buku apresiasi produk dalam negeri. Barang dibagi diwajibkan, dimaksimalkan, dan diberdayakan. Bila buku belum ada, pakai daftar produk dalam negeri Kementerian Perindustrian.",
-    "en": "Permen ESDM 11/2024 requires covered power projects to procure using the domestic product appreciation book. Goods are classed as mandatory, maximised or empowered. Where no book exists, use the industry ministry's domestic product list.",
-    "zh": "能矿部令11/2024要求适用范围内的电力项目采购使用国产产品评价目录。货物分为强制、优先最大化和扶持三类。目录未出台时，采用工业部国产产品清单。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut seluruh proyek untuk kepentingan umum. Lingkupnya bergantung pada sumber dana, skema kerja sama, atau sumber daya negara.",
-    "en": "The material said all public-interest projects. Scope depends on funding source, partnership scheme or use of state resources.",
-    "zh": "原材料称所有公益项目均适用。实际范围取决于资金来源、合作模式或是否利用国家资源。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2024 tentang produk dalam negeri (JDIH ESDM)",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20Nomor%2011%20Tahun%202024.pdf",
-     "tanggal": "2024-07-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Industri",
-      "en": "Industry",
-      "zh": "产业"
-     },
-     "href": "/industri"
-    }
-   ]
-  },
-  {
-   "n": 42,
-   "k": "relaksasi-tkdn-berakhir",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Relaksasi impor modul surya sudah berakhir",
-    "en": "The solar module import relaxation has ended",
-    "zh": "光伏组件进口放宽已结束"
-   },
-   "isi": {
-    "id": "Relaksasi Permen ESDM 11/2024 hanya untuk PLTS dengan PJBL paling lambat 31 Desember 2024 dan COD paling lambat 30 Juni 2026. Impor utuh diizinkan sampai 30 Juni 2025 bagi produsen yang berkomitmen investasi, dengan produksi sesuai TKDN paling lambat 31 Desember 2025. Yang gagal masuk daftar hitam.",
-    "en": "The relaxation in Permen ESDM 11/2024 applied only to solar with contracts signed by 31 December 2024 and COD by 30 June 2026. Whole-module imports ran to 30 June 2025 for makers committed to invest, with compliant production due by 31 December 2025. Failures are blacklisted.",
-    "zh": "能矿部令11/2024的放宽仅适用于2024年12月31日前签约、2026年6月30日前商运的光伏项目。承诺投资的厂商可整件进口至2025年6月30日，并须在2025年12月31日前实现合规生产，违者列入黑名单。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2024 tentang produk dalam negeri (JDIH ESDM)",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20Nomor%2011%20Tahun%202024.pdf",
-     "tanggal": "2024-07-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Surya",
-      "en": "Solar",
-      "zh": "太阳能"
-     },
-     "href": "/surya"
-    }
-   ]
-  },
-  {
-   "n": 43,
-   "k": "barang-impor",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Kapan barang impor boleh dipakai",
-    "en": "When imports are allowed",
-    "zh": "允许进口的情形"
-   },
-   "isi": {
-    "id": "Impor dibolehkan bila barang belum dapat dibuat di dalam negeri, spesifikasinya belum memenuhi syarat, atau jumlah produksi tidak cukup. Kekurangan produksi harus dinyatakan pabrikan atau asosiasi. Persyaratan diverifikasi lembaga independen dengan biaya ditanggung pengguna barang.",
-    "en": "Imports are allowed when goods cannot yet be made locally, local specifications fall short, or output is insufficient. A shortfall must be stated by makers or an association. An independent verifier checks the conditions, paid by the buyer.",
-    "zh": "当国内尚不能生产、规格不达标或产量不足时允许进口。产量不足须由厂商或协会声明。条件由独立核查机构验证，费用由采购方承担。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2024 tentang produk dalam negeri (JDIH ESDM)",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20Nomor%2011%20Tahun%202024.pdf",
-     "tanggal": "2024-07-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 44,
-   "k": "hitung-tkdn-surya",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Cara hitung TKDN modul surya",
-    "en": "How solar module local content is counted",
-    "zh": "光伏组件本地含量计算"
-   },
-   "isi": {
-    "id": "Sejak 31 Juli 2024 TKDN modul surya dihitung menurut Permenperin 34/2024, yang mencabut Permenperin 04/2017. Menurut bahan METI, Permenperin 33/2024 mencabut Permenperin 54/2012. Minta sertifikat TKDN dari pemasok dan cek di situs Kementerian Perindustrian.",
-    "en": "Since 31 July 2024 solar module local content follows Permenperin 34/2024, which revoked Permenperin 04/2017. According to METI material, Permenperin 33/2024 revoked Permenperin 54/2012. Ask suppliers for certificates and check them on the industry ministry site.",
-    "zh": "自2024年7月31日起，光伏组件本地含量依工业部令34/2024计算，该令废止了工业部令04/2017。据METI材料，工业部令33/2024废止了54/2012。请向供应商索取证书并在工业部网站核验。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Pencabutan 54/2012 oleh 33/2024 belum diperiksa.",
-    "en": "The revocation of 54/2012 by 33/2024 was not checked.",
-    "zh": "33/2024废止54/2012一事未核实。"
-   },
-   "sumber": [
-    {
-     "nama": "Permenperin 34/2024 (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/296131",
-     "tanggal": "2024-07-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Daftar regulasi",
-      "en": "Regulation list",
-      "zh": "法规列表"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 45,
-   "k": "sni-modul",
-   "tema": "tkdn",
-   "judul": {
-    "id": "SNI wajib modul surya",
-    "en": "Mandatory SNI for solar modules",
-    "zh": "光伏组件强制SNI认证"
-   },
-   "isi": {
-    "id": "Permen ESDM 2/2021 mewajibkan SNI bagi modul silikon kristalin, buatan lokal maupun impor, dengan SPPT-SNI dari LSPro terakreditasi KAN. Aturan memakai kode HS lama ex. 8541.40.22; cek kode yang berlaku sekarang dan urus sertifikat sebelum pengapalan.",
-    "en": "Permen ESDM 2/2021 makes SNI mandatory for crystalline silicon modules, local or imported, with an SPPT-SNI from a KAN-accredited certifier. It uses the old HS code ex. 8541.40.22; check the current code and secure certificates before shipping.",
-    "zh": "能矿部令2/2021规定晶硅组件（国产与进口）须强制符合SNI，并取得经KAN认可机构颁发的SPPT-SNI。该令沿用旧税号ex. 8541.40.22，请核对现行税号并在装运前办妥证书。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut seluruh modul; cakupan aturan adalah silikon kristalin, dan kode HS berasal dari klasifikasi lama. Perubahan aturan sesudah 2021 belum diperiksa.",
-    "en": "The material said all modules; the rule covers crystalline silicon, and the HS code is from an old classification. Later amendments were not checked.",
-    "zh": "原材料称所有组件，实际仅限晶硅，税号亦为旧版。2021年后的修订未核查。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2021 (JDIH ESDM)",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
-     "tanggal": "2021"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Surya",
-      "en": "Solar",
-      "zh": "太阳能"
-     },
-     "href": "/surya"
-    }
-   ]
-  },
-  {
-   "n": 46,
-   "k": "bonus-produksi",
-   "tema": "kemitraan",
-   "judul": {
-    "id": "Bonus produksi panas bumi untuk daerah",
-    "en": "Geothermal production bonus for regions",
-    "zh": "地热生产分红归地方"
-   },
-   "isi": {
-    "id": "Menurut PP 28/2016, bonus produksi sebesar 1 persen dari pendapatan kotor penjualan uap atau 0,5 persen dari penjualan listrik, dibayar sejak unit pertama komersial ke pemerintah daerah penghasil. Jelaskan alirannya kepada warga; penggunaan untuk desa sekitar diatur daerah.",
-    "en": "Under PP 28/2016 the production bonus is 1 percent of gross steam sales or 0.5 percent of electricity sales, paid from first commercial operation to the producing region. Explain the flow to residents; spending for nearby villages is set locally.",
-    "zh": "依政府条例28/2016，生产分红为蒸汽销售总收入的1%或售电总收入的0.5%，自首台机组商运起支付给产地政府。请向居民说明资金流向；用于周边村庄的方式由地方规定。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "PP 28/2016 bonus produksi panas bumi",
-     "url": "https://peraturan.go.id/files/pp28-2016bt.pdf",
-     "tanggal": "2016-07-14"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panas bumi",
-      "en": "Geothermal",
-      "zh": "地热"
-     },
-     "href": "/panas-bumi"
-    }
-   ]
-  },
-  {
-   "n": 47,
-   "k": "hibah-studi",
-   "tema": "keuangan",
-   "judul": {
-    "id": "Hibah studi kelayakan",
-    "en": "Feasibility study grants",
-    "zh": "可行性研究赠款"
-   },
-   "isi": {
-    "id": "Hibah teknis dapat menekan biaya awal. Contohnya, USTDA memberi PLN hibah sekitar 1 juta dolar AS pada Februari 2024 untuk studi mini-grid di daerah terpencil. Hibah itu diberikan kepada PLN, bukan terbuka otomatis bagi pengembang. Cek pengumuman terbaru pemberi hibah.",
-    "en": "Technical grants can cut early costs. For example, USTDA gave PLN about US$1 million in February 2024 to study mini-grids in remote areas. It went to PLN and is not automatically open to developers. Check the funder's latest calls.",
-    "zh": "技术赠款可降低前期成本。例如USTDA于2024年2月向PLN提供约100万美元赠款研究偏远地区微电网。该款授予PLN，并非自动向开发商开放。请查看资助方最新公告。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Sumber berupa pemberitaan; hibah aktif 2025 sampai 2026 tidak ditemukan.",
-    "en": "The source is a media report; no active 2025 or 2026 grant was found.",
-    "zh": "来源为媒体报道；未发现2025至2026年的在办赠款。"
-   },
-   "sumber": [
-    {
-     "nama": "USTDA, diberitakan: hibah studi untuk PLN",
-     "url": "https://voi.id/en/amp/356708",
-     "tanggal": "2024-02"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Investasi",
-      "en": "Investment",
-      "zh": "投资"
-     },
-     "href": "/investasi"
-    }
-   ]
-  },
-  {
-   "n": 48,
-   "k": "mitra-anak-usaha-pln",
-   "tema": "kemitraan",
-   "judul": {
-    "id": "Mengembangkan bersama BUMN atau anak usaha PLN",
-    "en": "Co-develop with state firms or PLN subsidiaries",
-    "zh": "与国企或PLN子公司联合开发"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, bermitra dengan anak usaha PLN bidang energi terbarukan dapat memudahkan koordinasi proyek dan titik sambung. Kemitraan tidak menghapus kewajiban pengadaan. Sepakati porsi saham, peran, dan jalan keluar sejak awal.",
-    "en": "According to METI material, partnering with PLN's renewable subsidiaries can ease coordination and grid connection. A partnership does not remove procurement rules. Agree shares, roles and exit early.",
-    "zh": "据METI材料，与PLN的可再生能源子公司合作有助于项目协调和并网。合作并不免除采购规则。请尽早约定股比、职责和退出机制。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Manfaat ini penilaian bahan, belum diperiksa.",
-    "en": "The benefit is the material's judgement and was not checked.",
-    "zh": "该益处为原材料判断，未经核实。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Korporat",
-      "en": "Companies",
-      "zh": "企业"
-     },
-     "href": "/korporat"
-    }
-   ]
-  },
-  {
-   "n": 49,
-   "k": "pabrik-sel-surya",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Pasokan sel surya dalam negeri",
-    "en": "Domestic solar cell supply",
-    "zh": "本土电池片供应"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, BCI menambah pabrik sel surya 7,5 GW di Indonesia sehingga pasokan modul lokal menguat. Kapasitas pabrik adalah klaim perusahaan. Minta bukti produksi, jadwal kirim, dan sertifikat TKDN sebelum memasukkannya ke rencana pengadaan.",
-    "en": "According to METI material, BCI is adding a 7.5 GW solar cell plant in Indonesia, strengthening local module supply. Plant capacity is a company claim. Ask for production evidence, delivery schedule and local content certificates before relying on it.",
-    "zh": "据METI材料，BCI在印尼新增7.5 GW电池片产能，将增强本地组件供应。产能为企业自称数据。纳入采购计划前请索取生产证明、交货期和本地含量证书。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Kapasitas 7,5 GW belum dikonfirmasi oleh sumber yang dapat dirujuk.",
-    "en": "The 7.5 GW capacity is not confirmed by a citable source.",
-    "zh": "7.5 GW产能未获可引用来源证实。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Rantai pasok",
-      "en": "Supply chain",
-      "zh": "供应链"
-     },
-     "href": "/rantai-global"
-    }
-   ]
-  },
-  {
-   "n": 50,
-   "k": "masukan-kebijakan",
-   "tema": "kemitraan",
-   "judul": {
-    "id": "Ikut memberi masukan kebijakan",
-    "en": "Take part in policy consultation",
-    "zh": "参与政策建言"
-   },
-   "isi": {
-    "id": "Pengembang dapat memberi masukan lewat forum METI dan APLSI tentang keadilan PJBL, skema lelang, dan kesiapan jaringan. Bawa contoh pasal, data biaya, dan usulan rumusan agar masukan bisa dipakai. Cek agenda konsultasi yang sedang dibuka.",
-    "en": "Developers can give input through METI and APLSI forums on contract fairness, tender design and grid readiness. Bring specific clauses, cost data and proposed wording so it can be used. Check open consultations.",
-    "zh": "开发商可通过METI和APLSI论坛就协议公平性、招标机制和电网准备情况建言。请附具体条款、成本数据和修改建议。查看正在进行的征询活动。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Forum APLSI bersama METI belum diperiksa.",
-    "en": "Joint APLSI and METI forums were not checked.",
-    "zh": "APLSI与METI联合论坛未核实。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Sikap METI",
-      "en": "METI positions",
-      "zh": "METI立场"
-     },
-     "href": "/sikap"
+      "n": 9,
+      "k": "potensi-hidro",
+      "tema": "sumber-daya",
+      "judul": {
+        "id": "Ruang pengembangan tenaga air",
+        "en": "Room to grow hydropower",
+        "zh": "水电开发空间"
+      },
+      "isi": {
+        "id": "Statistik Ketenagalistrikan 2024 mencatat hidro terpasang 7.056 MW, dan RUPTL menambah 11,7 GW. Angka potensi air berbeda menurut studi: RUPTL mengutip 75.000 MW dari studi 1983 dan 26.321 MW sesudah penyaringan pada 2011. Pakai satu sumber secara konsisten dan uji tiap lokasi.",
+        "en": "The 2024 Electricity Statistics record 7,056 MW of installed hydro, and the RUPTL adds 11.7 GW. Hydro potential differs by study: the RUPTL cites 75,000 MW from a 1983 study and 26,321 MW after screening in 2011. Use one source consistently and test each site.",
+        "zh": "《2024年电力统计》记录水电装机7,056兆瓦，RUPTL（电力供应规划）将新增11.7吉瓦。水能潜力因研究而异：RUPTL 引用1983年研究的75,000兆瓦，以及2011年筛选后的26,321兆瓦。请始终使用同一来源，并逐一验证每个站点。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Angka pemanfaatan 6.256 MW dan potensi 94.476 MW dari bahan tidak ditemukan sumbernya, jadi diganti angka potensi dalam RUPTL.",
+        "en": "The material's 6,256 MW in use and 94,476 MW potential could not be sourced, so they were replaced with the potential figures in the RUPTL.",
+        "zh": "原材料中已利用6,256兆瓦和潜力94,476兆瓦未找到来源，已改用 RUPTL 中的潜力数字。"
+      },
+      "sumber": [
+        {
+          "nama": "Statistik Ketenagalistrikan 2024 (ESDM)",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+          "tanggal": "2024"
+        },
+        {
+          "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
+          "tanggal": "2025-05-27"
+        },
+        {
+          "nama": "RUPTL PLN 2025 sampai 2034 (Ditjen Gatrik ESDM)",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+          "tanggal": "2025-05"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hidro",
+            "en": "Hydro",
+            "zh": "水电"
+          },
+          "href": "/hidro"
+        }
+      ]
     },
     {
-     "label": {
-      "id": "Kalender",
-      "en": "Calendar",
-      "zh": "日程"
-     },
-     "href": "/kalender"
+      "n": 10,
+      "k": "listrik-desa",
+      "tema": "peta-peluang",
+      "judul": {
+        "id": "Program listrik desa 2025 sampai 2029",
+        "en": "Village electrification 2025 to 2029",
+        "zh": "2025至2029年乡村电气化"
+      },
+      "isi": {
+        "id": "ESDM menargetkan listrik untuk 5.758 desa yang belum dialiri PLN. Rencana Mei 2025 menyebut pembangkit 394 MW, sekitar 780 ribu rumah tangga, dan dana Rp50,01 triliun. Pada September 2025 ESDM menyebut sekitar 1,2 juta rumah tangga, jadi kebutuhan dana bisa berubah. Tanyakan skema pengadaan dan peran swasta sebelum menghitung pasar.",
+        "en": "The ministry targets power for 5,758 villages without PLN supply. The May 2025 plan cited 394 MW of generation, about 780,000 households and Rp50.01 trillion. In September 2025 the ministry cited about 1.2 million households, so the funding need may change. Ask about the procurement scheme and private role before sizing the market.",
+        "zh": "能矿部计划为5758个无PLN供电的村庄通电。2025年5月的规划为394 MW电源、约78万户、50.01万亿盾。2025年9月能矿部称约120万户，资金需求可能变化。估算市场前请询问采购方式和私营部门角色。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan memakai angka Mei 2025. Sasaran rumah tangga sudah dinaikkan; dana terbarunya belum ditemukan di sumber resmi.",
+        "en": "The material used May 2025 figures. The household target has since risen; no official updated budget was found.",
+        "zh": "原材料用的是2025年5月数字。户数目标已上调；未找到官方更新后的资金数额。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+          "tanggal": "2025-05-26"
+        },
+        {
+          "nama": "Kementerian ESDM: peningkatan akses listrik desa, menjangkau 1,2 juta rumah tangga",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/peningkatan-akses-listrik-desa-jadi-prioritas-pemerintah-menjangkau-12-juta-rumah-tangga",
+          "tanggal": "2025-09-02"
+        },
+        {
+          "nama": "Diberitakan Bloomberg Technoz: dana listrik desa Rp50 triliun hingga 2029",
+          "url": "https://www.bloombergtechnoz.com/detail-news/72373/dana-listrik-desa-rp50-t-hingga-2029-bidik-780-ribu-rumah-tangga/2",
+          "tanggal": "2025-05-14"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Desa energi",
+            "en": "Energy villages",
+            "zh": "能源村"
+          },
+          "href": "/desa-energi"
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "k": "plts-100-gwp",
+      "tema": "peta-peluang",
+      "judul": {
+        "id": "Rencana PLTS 100 GWp di desa",
+        "en": "The 100 GWp village solar plan",
+        "zh": "乡村100 GWp光伏计划"
+      },
+      "isi": {
+        "id": "Program PLTS 100 GWp diluncurkan pada 25 Agustus 2026. Tahap awal diberitakan memuat 14 proyek dengan total sekitar 5,2 GWp. Per 22 Desember 2026 Perpresnya masih disusun dan RUPTL belum disesuaikan. Jangan anggap 100 GWp sebagai pipeline pasti sebelum Perpres, skema beli, dan dana terbit.",
+        "en": "The 100 GWp solar program was launched on 25 August 2026. Its first phase reportedly covers 14 projects totalling about 5.2 GWp. As of 22 December 2026 the presidential regulation was still being drafted and the RUPTL had not been adjusted. Do not treat 100 GWp as a firm pipeline until the regulation, offtake scheme and funding are issued.",
+        "zh": "100 GWp光伏计划于2026年8月25日启动。据报道，首期含14个项目，合计约5.2 GWp。截至2026年12月22日，总统条例仍在起草，RUPTL尚未调整。在条例、购电机制和资金出台前，请勿将100 GWp视为确定项目储备。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Pembagian 80 GW di desa dan 20 GW terpusat berasal dari pernyataan 2025 dan tidak ada di sumber yang dibaca, jadi tidak dimuat.",
+        "en": "The split of 80 GW in villages and 20 GW centralised dates from 2025 statements and is absent from the sources read, so it is left out.",
+        "zh": "村庄80 GW与集中式20 GW的划分出自2025年表态，所查来源未载，故未采用。"
+      },
+      "sumber": [
+        {
+          "nama": "Katadata, diberitakan: rancangan Perpres PLTS 100 GWp",
+          "url": "https://katadata.co.id/berita/energi/6b1a6aae4de02/bahlil-teken-rancangan-perpres-plts-100-gwp-implementasi-dikebut",
+          "tanggal": "2026-12-10"
+        },
+        {
+          "nama": "Diberitakan CNBC Indonesia: status aturan energi terbarukan Desember 2026",
+          "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir",
+          "tanggal": "2026-12-22"
+        },
+        {
+          "nama": "Diberitakan Metro TV: peluncuran program PLTS 100 GWp",
+          "url": "https://www.metrotvnews.com/read/NrWC8q28-prabowo-targetkan-pembangunan-plts-100-gwp-rampung-3-tahun",
+          "tanggal": "2026-08-25"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Program",
+            "en": "Programs",
+            "zh": "政策项目"
+          },
+          "href": "/program"
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "k": "proyeksi-permintaan",
+      "tema": "peta-peluang",
+      "judul": {
+        "id": "Proyeksi permintaan per wilayah",
+        "en": "Regional demand outlook",
+        "zh": "分区域需求预测"
+      },
+      "isi": {
+        "id": "RUPTL disusun sejalan dengan target pertumbuhan ekonomi 8 persen pada 2029. Permintaan tambahan datang dari kawasan industri, kawasan ekonomi khusus, dan pariwisata prioritas. Cocokkan lokasi proyek dengan proyeksi beban sistemnya, bukan angka nasional saja.",
+        "en": "The RUPTL aligns with an 8 percent economic growth target for 2029. Extra demand comes from industrial estates, special economic zones and priority tourism areas. Match your site to its system's load forecast, not just national figures.",
+        "zh": "RUPTL与2029年经济增长8%的目标相衔接。新增需求来自工业园区、经济特区和重点旅游区。请将场址与所在电力系统的负荷预测对照，不要只看全国数字。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, pengumuman RUPTL 2025 sampai 2034",
+          "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+          "tanggal": "2025-05-26"
+        },
+        {
+          "nama": "RUPTL PLN 2025 sampai 2034 (Ditjen Ketenagalistrikan)",
+          "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+          "tanggal": "2025-05-26"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Sistem listrik",
+            "en": "Power systems",
+            "zh": "电力系统"
+          },
+          "href": "/sistem"
+        },
+        {
+          "label": {
+            "id": "Kawasan",
+            "en": "Zones",
+            "zh": "园区"
+          },
+          "href": "/kawasan"
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "k": "harga-di-busbar",
+      "tema": "harga",
+      "judul": {
+        "id": "Harga berlaku di busbar pembangkit",
+        "en": "The price applies at the plant busbar",
+        "zh": "电价在电厂母线处结算"
+      },
+      "isi": {
+        "id": "Perpres 112/2022 Pasal 7 menetapkan harga pada busbar pembangkit, di luar harga fasilitas jaringan. Pisahkan biaya penyambungan dalam model keuangan dan pastikan siapa yang membangun jalur sampai gardu induk.",
+        "en": "Article 7 of Perpres 112/2022 sets the price at the plant busbar, excluding network facilities. Model connection costs separately and confirm who builds the line to the substation.",
+        "zh": "总统令112/2022第7条规定电价以电厂母线为计价点，不含电网设施费用。请在财务模型中单列接网成本，并确认由谁建设到变电站的线路。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Jaringan transmisi",
+            "en": "Transmission grid",
+            "zh": "输电网"
+          },
+          "href": "/jaringan"
+        },
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "k": "harga-patokan-tertinggi",
+      "tema": "harga",
+      "judul": {
+        "id": "Harga patokan tertinggi, bukan feed-in tariff",
+        "en": "Ceiling price, not a feed-in tariff",
+        "zh": "最高指导价而非固定上网电价"
+      },
+      "isi": {
+        "id": "Harga patokan tertinggi adalah batas atas negosiasi, dua tahap (tahun 1 sampai 10 lalu tahun 11 sampai 30; untuk biomassa sampai 25 dan biogas sampai 20), dengan faktor lokasi F untuk tahap pertama. Untuk PLTA, PLTS, PLTB, dan biomassa tidak ada eskalasi. Panas bumi berbeda: harganya harga dasar dengan eskalasi selama kontrak.",
+        "en": "The ceiling price caps negotiation, in two stages (years 1 to 10, then 11 to 30; to 25 for biomass and 20 for biogas), with location factor F on the first. Hydro, solar, wind and biomass get no escalation. Geothermal differs: its price is a base price that escalates over the contract.",
+        "zh": "最高指导价是谈判上限，分两阶段（第1至10年、第11至30年；生物质至25年，沼气至20年），第一阶段乘以区位系数F。水电、光伏、风电和生物质合同期内不调价。地热不同：其价格为基础价，合同期内可递增。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan memasukkan panas bumi dalam skema tanpa eskalasi. Pasal 6 ayat 2 memberi panas bumi eskalasi.",
+        "en": "The material grouped geothermal under no escalation. Article 6(2) gives geothermal escalation.",
+        "zh": "原材料将地热归入不调价类别，第6条第2款规定地热可调价。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        },
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Permits",
+            "zh": "许可"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "k": "harga-kesepakatan",
+      "tema": "harga",
+      "judul": {
+        "id": "Jenis pembangkit dengan harga kesepakatan",
+        "en": "Plant types with negotiated prices",
+        "zh": "协议定价的电站类型"
+      },
+      "isi": {
+        "id": "PLTA peaker, PLT bahan bakar nabati, dan PLT energi laut memakai harga kesepakatan lewat negosiasi. Hasilnya wajib disetujui Menteri ESDM. Siapkan struktur biaya lengkap karena tidak ada angka patokan.",
+        "en": "Peaking hydro, biofuel plants and ocean energy use negotiated prices. The result needs the energy minister's approval. Prepare a full cost breakdown, as there is no ceiling figure.",
+        "zh": "调峰水电、生物燃料电站和海洋能电站实行协议定价，结果须经能矿部长批准。由于没有指导价，请准备完整的成本构成。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "k": "batas-jaringan-baterai",
+      "tema": "harga",
+      "judul": {
+        "id": "Batas harga fasilitas jaringan dan baterai",
+        "en": "Caps for grid and battery facilities",
+        "zh": "电网设施与储能价格上限"
+      },
+      "isi": {
+        "id": "Harga fasilitas jaringan disepakati paling tinggi 30 persen dari harga listrik. Untuk baterai pada PLTS atau PLTB, batasnya 60 persen. Dalam batas itu kesepakatan berlaku sebagai persetujuan Menteri; di atasnya perlu persetujuan harga dari Menteri.",
+        "en": "Network facilities are agreed at no more than 30 percent of the power price. For batteries on solar or wind the cap is 60 percent. Within the caps the agreement counts as ministerial approval; above them the minister must approve the price.",
+        "zh": "电网设施价格最高为电价的30%，光伏或风电配套储能上限为60%。上限内的约定视同部长批准，超出须另经部长核价。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "k": "pemilihan-langsung",
+      "tema": "harga",
+      "judul": {
+        "id": "Pengadaan lewat pemilihan langsung",
+        "en": "Procurement by direct selection",
+        "zh": "直接遴选采购"
+      },
+      "isi": {
+        "id": "Pemilihan langsung berlaku untuk PLTA, PLTS, PLTB, biomassa, biogas, PLTA peaker, bahan bakar nabati, dan energi laut. Dari pemasukan dokumen sampai tanda tangan PJBL paling lama 180 hari kalender. PLN menerbitkan daftar penyedia terseleksi tiap 3 bulan, jadi urus seleksi awal lebih dulu.",
+        "en": "Direct selection covers hydro, solar, wind, biomass, biogas, peaking hydro, biofuel and ocean energy. From document submission to signing takes at most 180 calendar days. PLN publishes its list of prequalified developers every 3 months, so get prequalified early.",
+        "zh": "直接遴选适用于水电、光伏、风电、生物质、沼气、调峰水电、生物燃料和海洋能。从递交文件到签署购电协议最长180个日历日。PLN每3个月公布入围开发商名单，请尽早通过资格预审。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Permits",
+            "zh": "许可"
+          },
+          "href": "/perizinan"
+        },
+        {
+          "label": {
+            "id": "Lelang",
+            "en": "Tenders",
+            "zh": "招标"
+          },
+          "href": "/lelang"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "k": "penunjukan-langsung",
+      "tema": "harga",
+      "judul": {
+        "id": "Pengadaan lewat penunjukan langsung",
+        "en": "Procurement by direct appointment",
+        "zh": "直接指定采购"
+      },
+      "isi": {
+        "id": "Penunjukan langsung berlaku untuk PLTA di waduk atau irigasi milik negara, panas bumi dari pemegang izin, ekspansi, kelebihan listrik, dan bila hanya tersisa 1 peserta setelah pemilihan ulang. Pembangkit hasil hibah pemerintah dibeli lewat penugasan Menteri. Batas prosesnya 90 hari kalender.",
+        "en": "Direct appointment covers hydro on state dams or irrigation, geothermal from permit holders, expansions, excess power, and cases with only 1 bidder after a repeat selection. Government-granted plants are bought on ministerial assignment. The process limit is 90 calendar days.",
+        "zh": "直接指定适用于国有水库或灌渠水电、持证地热、扩建项目、余电，以及重新遴选后仅剩1家投标人的情形。政府赠予电站按部长指派采购。流程期限90个日历日。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Permits",
+            "zh": "许可"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "k": "evaluasi-rupiah",
+      "tema": "harga",
+      "judul": {
+        "id": "Rupiah dan evaluasi harga tahunan",
+        "en": "Rupiah payment and annual price review",
+        "zh": "盾结算与年度价格评估"
+      },
+      "isi": {
+        "id": "Pembayaran memakai rupiah dengan kurs JISDOR satu hari sebelum tanggal pembayaran (Permen ESDM 5/2025 Pasal 19). Harga patokan tertinggi dievaluasi tiap tahun dengan melihat harga kontrak PLN terbaru. Cek apakah ada perubahan sebelum memakai angka Lampiran Perpres.",
+        "en": "Payment is in rupiah at the JISDOR rate one day before the payment date (Permen ESDM 5/2025 article 19). Ceiling prices are reviewed yearly against PLN's latest contract prices. Check for changes before using the annex figures.",
+        "zh": "以印尼盾支付，按付款日前一天的JISDOR汇率（能矿部令5/2025第19条）换算。最高指导价每年参照PLN最新合同价评估。使用附件数字前请确认是否有调整。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        },
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "k": "tarif-panas-bumi",
+      "tema": "harga",
+      "judul": {
+        "id": "Usulan revisi tarif panas bumi",
+        "en": "Proposals to revise geothermal tariffs",
+        "zh": "地热电价修订呼声"
+      },
+      "isi": {
+        "id": "Asosiasi Panasbumi Indonesia diberitakan mengusulkan harga patokan tertinggi diganti tarif tetap (feed-in tariff), karena dukungan yang diasumsikan dalam harga itu sulit diperoleh. Pada Februari 2026 ESDM diberitakan sedang memproses revisi Perpres 112/2022 dengan batas atas dan batas bawah tarif. Sampai ada aturan baru, hitung dengan Perpres itu dan buat skenario terpisah.",
+        "en": "The Indonesian Geothermal Association was reported to propose replacing the ceiling price with a feed-in tariff, because the support assumed in that price is hard to obtain. In February 2026 ESDM (the energy ministry) was reported to be processing a revision of Perpres 112/2022 (a presidential regulation) with upper and lower tariff limits. Until a new rule exists, model on that Perpres and add a separate scenario.",
+        "zh": "据报道，印尼地热协会建议以固定上网电价（feed-in tariff）取代最高指导价，因为该价格所假定的政府支持难以获得。据2026年2月报道，能源与矿产资源部（ESDM）正在推进修订 Perpres 112/2022（总统条例），拟设电价上限和下限。新规出台前，请按该条例测算，并另设情景。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Alasan usulan dibetulkan: yang disebut adalah sulitnya memperoleh dukungan yang diasumsikan, bukan risiko eksplorasi.",
+        "en": "The reason for the proposal was corrected: it cites the difficulty of obtaining the assumed support, not exploration risk.",
+        "zh": "建议理由已更正：所述原因是假定的支持难以获得，而非勘探风险。"
+      },
+      "sumber": [
+        {
+          "nama": "Bloomberg Technoz, diberitakan: kajian revisi tarif panas bumi",
+          "url": "https://www.bloombergtechnoz.com/detail-news/115055/esdm-pacu-ebt-dari-panas-bumi-kaji-revisi-tarif-listrik-pltp/2",
+          "tanggal": "2025-12"
+        },
+        {
+          "nama": "CNBC Indonesia, diberitakan: rencana batas tarif listrik terbarukan",
+          "url": "https://www.cnbcindonesia.com/news/20260205161013-4-708547/siap-siap-pemerintah-mau-tetapkan-batas-atas-bawah-tarif-listrik-ebt",
+          "tanggal": "2026-02-05"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Isu yang diperdebatkan",
+            "en": "Debated issues",
+            "zh": "争议议题"
+          },
+          "href": "/isu"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "k": "jangka-pjbl",
+      "tema": "kontrak",
+      "judul": {
+        "id": "PJBL paling lama 30 tahun",
+        "en": "Contracts run up to 30 years",
+        "zh": "购电协议最长30年"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 membatasi PJBL paling lama 30 tahun sejak COD. Kontrak dapat diperpanjang tanpa memperhitungkan investasi awal, dengan harga mengacu tahap kedua. PLN menentukan jangkanya menurut keekonomian dan jenis pembangkit, jadi jangan otomatis memakai 30 tahun.",
+        "en": "Permen ESDM 5/2025 limits contracts to 30 years from COD. Extensions ignore initial investment and price from the second stage. PLN sets the term by project economics and plant type, so do not assume 30 years.",
+        "zh": "能矿部令5/2025规定购电协议自商运日起最长30年。可续期但不再计初始投资，价格参照第二阶段。期限由PLN按项目经济性和电站类型确定，不要默认按30年测算。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Permits",
+            "zh": "许可"
+          },
+          "href": "/perizinan"
+        },
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "k": "ce-dan-af",
+      "tema": "kontrak",
+      "judul": {
+        "id": "Kewajiban beli sesuai CE atau AF",
+        "en": "Purchase duty based on CE or AF",
+        "zh": "按约定电量或可用率购电"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 Pasal 16 mewajibkan PLN membeli listrik sesuai energi yang diperjanjikan (CE) atau faktor ketersediaan (AF) dengan harga di PJBL. Kelebihan di atas itu dibayar paling besar 80 persen dari harga PJBL dan hanya bila sistem membutuhkan. Jangan memasukkan kelebihan produksi sebagai pendapatan pasti.",
+        "en": "Article 16 of Permen ESDM 5/2025 obliges PLN to buy power per the contracted energy (CE) or availability factor (AF) at the contract price. Output above that is paid at no more than 80 percent and only if the system needs it. Do not book surplus output as firm revenue.",
+        "zh": "能矿部令5/2025第16条要求PLN按约定电量（CE）或可用系数（AF）及合同价购电。超出部分最高按合同价80%支付，且仅在系统需要时购买。不要将超发电量计为确定收入。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "k": "kewajiban-bayar-minimum",
+      "tema": "kontrak",
+      "judul": {
+        "id": "Perlindungan penyerapan dalam PJBL",
+        "en": "Offtake protection in the contract",
+        "zh": "购电协议中的消纳保护"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 tidak memakai istilah take or pay. Perlindungannya berupa kewajiban beli sesuai CE atau AF dan pembayaran deemed dispatch bila PLN membatasi penyaluran. Kreditur akan memeriksa bunyi klausul itu di draf PJBL, termasuk tenggang waktunya.",
+        "en": "Permen ESDM 5/2025 does not use the term take or pay. Protection comes from the CE or AF purchase duty and deemed dispatch payment when PLN curtails. Lenders will read these clauses in your draft, including grace periods.",
+        "zh": "能矿部令5/2025未使用照付不议一词。保护来自按CE或AF购电的义务，以及PLN限电时的视同调度付款。贷款方会审查协议草案中的相关条款及宽限期。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut take or pay sebagai kewajiban pada IPP besar. Kritik atas klausul take or pay umumnya menyangkut pembangkit fosil.",
+        "en": "The material described take or pay as an obligation for large IPPs. Criticism of take or pay mostly concerns fossil plants.",
+        "zh": "原材料称大型IPP有照付不议义务。对该条款的批评主要针对化石电厂。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Isu yang diperdebatkan",
+            "en": "Debated issues",
+            "zh": "争议议题"
+          },
+          "href": "/isu"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "k": "prakiraan-produksi",
+      "tema": "kontrak",
+      "judul": {
+        "id": "PLTS dan PLTB wajib mengirim prakiraan",
+        "en": "Solar and wind must submit forecasts",
+        "zh": "光伏和风电须报送发电预测"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 Pasal 38 mewajibkan pembangkit intermiten menyampaikan estimasi produksi bulanan dan tahunan kepada PLN. Siapkan data historis, alat pencatat, metode yang disepakati pengatur beban, dan batas kesalahan. Masukkan biayanya ke anggaran operasi.",
+        "en": "Article 38 of Permen ESDM 5/2025 requires intermittent plants to give PLN monthly and annual output estimates. Prepare historical data, metering, a method agreed with the dispatcher and an error tolerance. Budget the operating cost.",
+        "zh": "能矿部令5/2025第38条要求间歇性电站向PLN报送月度和年度发电估计。需准备历史数据、计量设备、经调度方认可的方法和误差限值，并列入运营预算。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Surya",
+            "en": "Solar",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        },
+        {
+          "label": {
+            "id": "Angin",
+            "en": "Wind",
+            "zh": "风能"
+          },
+          "href": "/angin"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "k": "atribut-lingkungan",
+      "tema": "kontrak",
+      "judul": {
+        "id": "Atribut lingkungan dan nilai karbon",
+        "en": "Environmental attributes and carbon value",
+        "zh": "环境属性与碳价值"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 Pasal 34 mencakup kredit karbon, sertifikat energi terbarukan, label hijau, dan manfaat penurunan emisi. Bila belum ada aturan yang mengatur haknya, kepemilikan mengikuti kesepakatan para pihak. Tulis pembagiannya dengan jelas di PJBL sebelum memasukkan pendapatan karbon.",
+        "en": "Article 34 of Permen ESDM 5/2025 covers carbon credits, renewable certificates, green labels and emission reduction benefits. Where no rule governs a right, ownership follows the parties' agreement. Write the split into the contract before counting carbon revenue.",
+        "zh": "能矿部令5/2025第34条涵盖碳信用、可再生能源证书、绿色标签和减排收益。若无法规规定权属，则依双方约定。计入碳收入前应在协议中写明分配。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Karbon",
+            "en": "Carbon",
+            "zh": "碳市场"
+          },
+          "href": "/karbon"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "k": "laporan-enam-bulan",
+      "tema": "kontrak",
+      "judul": {
+        "id": "Kemajuan dan TKDN dilaporkan tiap 6 bulan",
+        "en": "Progress and local content reported every 6 months",
+        "zh": "每6个月报告进度与本地含量"
+      },
+      "isi": {
+        "id": "Perpres 112/2022 Pasal 29 mewajibkan PLN melaporkan kemajuan pembangunan dan capaian TKDN kepada Menteri tiap 6 bulan sampai COD. PLN juga melaporkan PJBL dan model keuangan paling lambat 5 hari kerja sesudah tanda tangan. Siapkan data Anda dengan jadwal yang sama.",
+        "en": "Article 29 of Perpres 112/2022 makes PLN report construction progress and local content to the minister every 6 months until COD. PLN also files the contract data and financial model within 5 working days of signing. Keep your data on the same schedule.",
+        "zh": "总统令112/2022第29条要求PLN在商运前每6个月向部长报告建设进度和本地含量。签约后5个工作日内还须报送协议资料和财务模型。请按同一节奏准备数据。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "k": "pjbl-lama",
+      "tema": "kontrak",
+      "judul": {
+        "id": "PJBL lama tetap berlaku",
+        "en": "Older contracts remain valid",
+        "zh": "旧协议继续有效"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 Pasal 48 menyatakan PJBL yang ditandatangani sebelum aturan itu tetap berlaku sampai berakhir. Bila diperpanjang, perpanjangannya mengikuti aturan baru. Pembelian di atas CE atau AF untuk kontrak lama bisa diatur lewat perjanjian tambahan.",
+        "en": "Article 48 of Permen ESDM 5/2025 keeps contracts signed before that rule valid until they end. Any extension follows the new rule. Purchases above CE or AF under old contracts can be added by supplementary agreement.",
+        "zh": "能矿部令5/2025第48条规定该令之前签署的协议持续有效至期满，续期适用新规。旧协议超CE或AF的购电可通过补充协议约定。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "k": "biaya-listrik-banding",
+      "tema": "keuangan",
+      "judul": {
+        "id": "Pembanding biaya listrik",
+        "en": "Electricity cost benchmarks",
+        "zh": "发电成本基准"
+      },
+      "isi": {
+        "id": "Sebagai pembanding dunia, data IRENA untuk panas bumi 2025 sekitar 8,87 sen dolar AS per kWh. Ini rata-rata dunia, bukan harga Indonesia. Biaya proyek Anda bisa jauh berbeda, jadi hitung biaya listrik dengan data tapak Anda sendiri.",
+        "en": "For a world comparison, IRENA data puts 2025 geothermal at about 8.87 US cents per kWh. This is a global average, not an Indonesian price. Your project cost may differ widely, so calculate the cost of electricity with your own site data.",
+        "zh": "作为全球参照，IRENA（国际可再生能源署）数据显示2025年地热发电成本约为每千瓦时8.87美分。这是全球平均值，并非印尼价格。您的项目成本可能相差很大，请用自己的场址数据测算度电成本。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Kisaran biaya PLTU dan panas bumi Indonesia dalam bahan dibuang karena sumbernya tidak ditemukan.",
+        "en": "The material's Indonesian cost ranges for coal and geothermal were removed because no source was found.",
+        "zh": "原材料中印尼煤电和地热的成本区间因找不到来源而删除。"
+      },
+      "sumber": [
+        {
+          "nama": "IRENA via Our World in Data, biaya listrik",
+          "url": "https://ourworldindata.org/grapher/levelized-cost-of-energy",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Alat hitung",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "k": "risiko-kurs",
+      "tema": "keuangan",
+      "judul": {
+        "id": "Siapa menanggung risiko kurs",
+        "en": "Who carries currency risk",
+        "zh": "汇率风险由谁承担"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 Pasal 9 menempatkan volatilitas nilai tukar pada PLN dan konvertibilitas mata uang pada pengembang. Pembayaran rupiah mengacu JISDOR. Kurs yang dipakai adalah kurs satu hari sebelum pembayaran (Pasal 19). Lindungi sisa selisih waktu antara kurs itu, belanja impor, dan cicilan valas.",
+        "en": "Article 9 of Permen ESDM 5/2025 puts exchange rate volatility on PLN and currency convertibility on the developer. Payment is in rupiah at JISDOR. The rate used is that of one day before payment (article 19). Hedge the remaining timing gap against imports and foreign currency debt.",
+        "zh": "能矿部令5/2025第9条将汇率波动风险划归PLN，货币可兑换风险划归开发商。按JISDOR以盾支付。所用汇率为付款前一天的汇率（第19条）。请对该汇率与进口支出、外币还款之间的时间差做套保。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyiratkan pengembang menanggung seluruh risiko kurs.",
+        "en": "The material implied the developer bears all currency risk.",
+        "zh": "原材料暗示汇率风险全由开发商承担。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        },
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Alat hitung",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "k": "insentif-dan-harga",
+      "tema": "keuangan",
+      "judul": {
+        "id": "Dampak insentif fiskal pada harga jual",
+        "en": "Effect of fiscal incentives on the selling price",
+        "zh": "财政优惠对售电价的影响"
+      },
+      "isi": {
+        "id": "Kajian Badan Kebijakan Fiskal pada PLTMH dan PLTS 1 sampai 10 MW menemukan bahwa untuk PLTMH, insentif penurunan emisi menurunkan harga jual 38,27 persen, subsidi bunga 3 persen menurunkan 12,57 persen, dan tax holiday 5 tahun 8,35 persen. Kajian itu memakai aturan pajak sampai 2018. Uji ulang dengan aturan pajak yang berlaku sekarang.",
+        "en": "A Fiscal Policy Agency study of 1 to 10 MW mini-hydro (PLTMH) and solar plants found that for mini-hydro, an emission reduction incentive lowers the selling price by 38.27 percent, a 3 percent interest subsidy by 12.57 percent and a 5 year tax holiday by 8.35 percent. The study uses tax rules up to 2018. Retest it under current tax rules.",
+        "zh": "财政政策署对1至10兆瓦小水电（PLTMH）和光伏电站的研究发现：对小水电而言，减排激励可使售电价格下降38.27%，3%利息补贴下降12.57%，5年免税期下降8.35%。该研究采用截至2018年的税收规定。请按现行税收规定重新测算。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Tahun kajian tidak tertulis di dokumen. Aturan terbaru yang dirujuknya adalah PMK 35/PMK.010/2018, jadi hasilnya perlu dibaca sebagai hitungan lama.",
+        "en": "The document does not state its year. The newest rule it cites is PMK 35/PMK.010/2018 (a finance ministry regulation), so treat the results as an older calculation.",
+        "zh": "文件未注明年份。其引用的最新规定是 PMK 35/PMK.010/2018（财政部条例），因此结果应视为较早的测算。"
+      },
+      "sumber": [
+        {
+          "nama": "Badan Kebijakan Fiskal, ringkasan kajian insentif energi terbarukan",
+          "url": "https://fiskal.kemenkeu.go.id/files/berita-kajian/file/RingkasanKajianEBT.pdf",
+          "tanggal": "2018"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Alat hitung",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "k": "tunda-financial-close",
+      "tema": "risiko",
+      "judul": {
+        "id": "Insentif tertunda bisa menunda pendanaan",
+        "en": "Delayed incentives can delay financing",
+        "zh": "优惠审批拖延影响融资关闭"
+      },
+      "isi": {
+        "id": "Verifikasi lintas instansi untuk pembebasan pajak dan bea masuk impor bisa memakan waktu dan memaksa dana talangan. Ajukan sejak awal, catat masa berlaku fasilitas, dan masukkan skenario tanpa pembebasan dalam model IRR.",
+        "en": "Cross-agency checks for import tax and duty exemptions can take time and force bridge funding. Apply early, track how long each facility is valid, and include a scenario without exemptions in your IRR model.",
+        "zh": "进口税和关税减免的跨部门核查可能耗时，迫使项目垫付资金。请尽早申请，记录各项优惠的有效期，并在内部收益率（IRR）模型中加入无减免情景。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Investasi",
+            "en": "Investment",
+            "zh": "投资"
+          },
+          "href": "/investasi"
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "k": "pembiayaan-hijau",
+      "tema": "keuangan",
+      "judul": {
+        "id": "Sumber pembiayaan hijau",
+        "en": "Green finance sources",
+        "zh": "绿色融资来源"
+      },
+      "isi": {
+        "id": "Perpres 112/2022 Pasal 22 membuka dukungan pembiayaan atau penjaminan lewat BUMN yang ditugaskan. Pinjaman multilateral juga mengalir ke PLN, dan portofolio JETP masih berjalan. Bank Dunia mencantumkan GREFI, fasilitas pembiayaan jaringan dan energi terbarukan Indonesia (proyek P178788). Tanyakan syarat kelayakan dan mata uang tiap sumber.",
+        "en": "Article 22 of Perpres 112/2022 allows finance or guarantee support through assigned state firms. Multilateral loans also flow to PLN, and the JETP portfolio continues. The World Bank lists GREFI, an Indonesian grid and renewable energy financing facility (project P178788). Ask each source about eligibility and currency.",
+        "zh": "总统令112/2022第22条允许通过受指派的国企提供融资或担保支持。多边贷款也流向PLN，JETP项目组合仍在推进。世界银行列有印尼电网与可再生能源融资机制GREFI（项目P178788）。请向各来源确认资格与币种。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut GREFi sebagai program PLN; sumbernya adalah halaman proyek Bank Dunia. Nilai dan statusnya tidak terbaca di halaman itu.",
+        "en": "The material called GREFi a PLN program; the source is a World Bank project page. Amount and status were not readable there.",
+        "zh": "原材料称GREFi为PLN计划；来源实为世界银行项目页面，金额和状态未能读取。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        },
+        {
+          "nama": "Sekretariat JETP Indonesia, portofolio",
+          "url": "https://jetp-id.org/portfolio-sub/index",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "Bank Dunia, GREFI (P178788)",
+          "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P178788",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Investasi",
+            "en": "Investment",
+            "zh": "投资"
+          },
+          "href": "/investasi"
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "k": "kompensasi-pln",
+      "tema": "risiko",
+      "judul": {
+        "id": "Kompensasi untuk PLN",
+        "en": "Compensation for PLN",
+        "zh": "对PLN的补偿"
+      },
+      "isi": {
+        "id": "Perpres 112/2022 Pasal 24: bila pembelian listrik terbarukan menaikkan biaya pokok PLN, PLN harus diberi kompensasi atas biaya yang dikeluarkan. Pembayarannya sesuai kemampuan keuangan negara. Ini membantu PLN, tetapi bukan jaminan pemerintah langsung bagi pengembang.",
+        "en": "Article 24 of Perpres 112/2022: if renewable purchases raise PLN's generation cost, PLN must be compensated. Payment depends on state fiscal capacity. It helps PLN but is not a direct government guarantee to developers.",
+        "zh": "总统令112/2022第24条：若购买可再生电力推高PLN发电成本，应补偿其支出，但按国家财政能力支付。这有利于PLN，但并非政府对开发商的直接担保。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan tidak menyebut syarat kemampuan keuangan negara dan menyimpulkan keamanan kredit diperkuat.",
+        "en": "The material omitted the fiscal capacity condition and inferred stronger credit security.",
+        "zh": "原材料遗漏财政能力条件，并推断信用保障增强。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "k": "deemed-dispatch",
+      "tema": "risiko",
+      "judul": {
+        "id": "Pembatasan penyaluran dan deemed dispatch",
+        "en": "Curtailment and deemed dispatch",
+        "zh": "限电与视同调度"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 sudah memberi pengembang hak deemed dispatch bila PLN membatasi karena pemeliharaan, perbaikan, atau keadaan darurat sistem. Haknya gugur bila sebabnya pelanggaran grid code oleh pengembang. Yang perlu dirundingkan adalah masa tenggang, hitungan, dan kasus keterbatasan transmisi.",
+        "en": "Permen ESDM 5/2025 already grants deemed dispatch when PLN curtails for maintenance, repair or system emergencies. It is lost if the cause is the developer's grid code breach. Negotiate the grace period, calculation and transmission constraint cases.",
+        "zh": "能矿部令5/2025已规定：PLN因检修、维修或系统紧急情况限电时，开发商享有视同调度权利；因开发商违反电网规范所致则除外。需谈判的是宽限期、计算方式和输电受限情形。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyarankan merundingkan perlindungan, padahal hak dasarnya sudah diatur.",
+        "en": "The material suggested negotiating protection although the base right is already regulated.",
+        "zh": "原材料建议争取保护，但基本权利已有规定。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Jaringan transmisi",
+            "en": "Transmission grid",
+            "zh": "输电网"
+          },
+          "href": "/jaringan"
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "k": "lahan-dan-hutan",
+      "tema": "risiko",
+      "judul": {
+        "id": "Risiko lahan, hutan, dan penolakan warga",
+        "en": "Land, forest and community risk",
+        "zh": "土地、林区与社区风险"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 Pasal 9 menempatkan risiko lahan dan perizinan, termasuk izin lingkungan dan tata ruang, pada pengembang. Cek status kawasan hutan dan tata ruang sebelum mengunci lokasi. Libatkan warga sejak awal; proyek panas bumi pernah ditolak warga.",
+        "en": "Article 9 of Permen ESDM 5/2025 puts land and permit risk, including environmental and spatial approvals, on the developer. Check forest status and zoning before fixing a site. Engage residents early; geothermal projects have faced local opposition.",
+        "zh": "能矿部令5/2025第9条将土地和许可风险（含环评与空间规划）划归开发商。锁定场址前请核查林区属性和空间规划，并尽早与居民沟通；地热项目曾遭当地反对。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cek lokasi",
+            "en": "Site check",
+            "zh": "选址检查"
+          },
+          "href": "/cek-lokasi"
+        },
+        {
+          "label": {
+            "id": "Perizinan",
+            "en": "Permits",
+            "zh": "许可"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "k": "dukungan-pemda",
+      "tema": "kemitraan",
+      "judul": {
+        "id": "Dukungan pemerintah daerah",
+        "en": "Local government support",
+        "zh": "地方政府支持"
+      },
+      "isi": {
+        "id": "Perpres 112/2022 Pasal 23 meminta pemda memberi kemudahan perizinan, insentif, dan jaminan ketersediaan lahan sesuai peruntukannya. Insentifnya dapat berupa keringanan PBB. Minta bentuk dukungan itu secara tertulis dan cek peraturan daerahnya.",
+        "en": "Article 23 of Perpres 112/2022 asks local governments to ease permits, give incentives and ensure land availability per zoning. Incentives can include land and building tax relief. Get the support in writing and check local bylaws.",
+        "zh": "总统令112/2022第23条要求地方政府简化许可、给予优惠并保障符合用途规划的土地。优惠可包括土地和建筑税减免。请取得书面承诺并核查地方条例。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Pemerintah daerah",
+            "en": "Local government",
+            "zh": "地方政府"
+          },
+          "href": "/pemda"
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "k": "uji-sensitivitas",
+      "tema": "keuangan",
+      "judul": {
+        "id": "Uji sensitivitas model keuangan",
+        "en": "Stress test the financial model",
+        "zh": "财务模型敏感性测试"
+      },
+      "isi": {
+        "id": "Uji ROI, DSCR, dan IRR ekuitas terhadap COD terlambat, ongkos logistik laut, dan biaya modal. Keterlambatan COD dapat terkena denda harian sampai 180 hari menurut Permen ESDM 5/2025 Pasal 14. Kalkulator publik hanya indikatif; model final memakai dokumen tender.",
+        "en": "Test ROI, DSCR and equity IRR against late COD, sea freight costs and cost of capital. Late COD can draw daily liquidated damages for up to 180 days under article 14 of Permen ESDM 5/2025. Public calculators are indicative; the final model uses tender documents.",
+        "zh": "针对商运延误、海运成本和资本成本测试ROI、DSCR和股本内部收益率。依能矿部令5/2025第14条，商运延误可按日计违约金，最长180天。公开计算器仅供参考，最终模型以招标文件为准。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Alat hitung",
+            "en": "Calculators",
+            "zh": "计算工具"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "k": "perubahan-aturan",
+      "tema": "risiko",
+      "judul": {
+        "id": "Klausul perubahan aturan",
+        "en": "Change in law clause",
+        "zh": "法律变更条款"
+      },
+      "isi": {
+        "id": "Permen ESDM 5/2025 Pasal 28 memungkinkan penyesuaian harga bila berubah kewajiban pajak, lingkungan, atau penerimaan negara bukan pajak, serta ketentuan lain yang disepakati. Harga hasil penyesuaian tetap dibatasi harga patokan tertinggi. Perubahan TKDN tidak disebut khusus. Masukkan secara tertulis di PJBL bila ingin dilindungi.",
+        "en": "Article 28 of Permen ESDM 5/2025 allows price adjustment when tax, environmental or non-tax revenue obligations change, plus other agreed conditions. The adjusted price stays within the ceiling price. Local content changes are not named. Write them into the contract if you want cover.",
+        "zh": "能矿部令5/2025第28条允许在税费、环保或非税收入义务变化及双方约定的其他条件下调整价格。调整后价格仍受最高指导价限制。本地含量变化未单列，如需保护应写入协议。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "k": "pengalihan-hak",
+      "tema": "kontrak",
+      "judul": {
+        "id": "Pengalihan hak dan hak ambil alih kreditur",
+        "en": "Transfers and lender step-in",
+        "zh": "股权转让与贷款人介入权"
+      },
+      "isi": {
+        "id": "Sebelum COD, pengalihan saham sangat dibatasi. Pengecualiannya antara lain ke afiliasi yang dimiliki lebih dari 90 persen oleh sponsor, atau ke pemberi pinjaman bila pengembang wanprestasi. Perlu persetujuan tertulis PLN. Pastikan klausulnya sesuai syarat bank.",
+        "en": "Share transfers before COD are tightly limited. Exceptions include affiliates more than 90 percent owned by the sponsor, or lender step-in on developer default. PLN's written consent is needed. Check the clause against bank terms.",
+        "zh": "商运前股权转让受严格限制。例外包括转给发起人持股超90%的关联公司，或开发商违约时贷款人介入。须经PLN书面同意。请核对条款是否满足银行要求。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 5/2025 tentang pedoman PJBL (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/317619/permen-esdm-no-5-tahun-2025",
+          "tanggal": "2025-03-04"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "k": "konsultan-independen",
+      "tema": "risiko",
+      "judul": {
+        "id": "Pemeriksaan teknis dan hukum independen",
+        "en": "Independent technical and legal review",
+        "zh": "独立技术与法律尽调"
+      },
+      "isi": {
+        "id": "Sebelum financial close, minta pihak independen menguji studi radiasi, angin, atau hidrologi, garansi EPC, dan draf PJBL. Tetapkan lingkup dan tanggung jawabnya sejak awal agar temuan sempat ditindaklanjuti.",
+        "en": "Before financial close, have independent parties test the irradiation, wind or hydrology studies, EPC guarantees and contract draft. Fix scope and liability early so findings can be acted on.",
+        "zh": "融资关闭前，请独立第三方复核辐照、风能或水文研究、EPC担保和协议草案。尽早明确范围和责任，以便落实整改。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Direktori pelaku",
+            "en": "Directory",
+            "zh": "机构名录"
+          },
+          "href": "/direktori"
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "k": "buku-apresiasi-tkdn",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Buku apresiasi produk dalam negeri",
+        "en": "Domestic product appreciation book",
+        "zh": "国产产品评价目录"
+      },
+      "isi": {
+        "id": "Permen ESDM 11/2024 mewajibkan pengadaan proyek ketenagalistrikan yang masuk lingkupnya memakai buku apresiasi produk dalam negeri. Barang dibagi diwajibkan, dimaksimalkan, dan diberdayakan. Bila buku belum ada, pakai daftar produk dalam negeri Kementerian Perindustrian.",
+        "en": "Permen ESDM 11/2024 requires covered power projects to procure using the domestic product appreciation book. Goods are classed as mandatory, maximised or empowered. Where no book exists, use the industry ministry's domestic product list.",
+        "zh": "能矿部令11/2024要求适用范围内的电力项目采购使用国产产品评价目录。货物分为强制、优先最大化和扶持三类。目录未出台时，采用工业部国产产品清单。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut seluruh proyek untuk kepentingan umum. Lingkupnya bergantung pada sumber dana, skema kerja sama, atau sumber daya negara.",
+        "en": "The material said all public-interest projects. Scope depends on funding source, partnership scheme or use of state resources.",
+        "zh": "原材料称所有公益项目均适用。实际范围取决于资金来源、合作模式或是否利用国家资源。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2024 tentang produk dalam negeri (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20Nomor%2011%20Tahun%202024.pdf",
+          "tanggal": "2024-07-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Industri",
+            "en": "Industry",
+            "zh": "产业"
+          },
+          "href": "/industri"
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "k": "relaksasi-tkdn-berakhir",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Relaksasi impor modul surya sudah berakhir",
+        "en": "The solar module import relaxation has ended",
+        "zh": "光伏组件进口放宽已结束"
+      },
+      "isi": {
+        "id": "Relaksasi Permen ESDM 11/2024 hanya untuk PLTS dengan PJBL paling lambat 31 Desember 2024 dan COD paling lambat 30 Juni 2026. Impor utuh diizinkan sampai 30 Juni 2025 bagi produsen yang berkomitmen investasi, dengan produksi sesuai TKDN paling lambat 31 Desember 2025. Yang gagal masuk daftar hitam.",
+        "en": "The relaxation in Permen ESDM 11/2024 applied only to solar with contracts signed by 31 December 2024 and COD by 30 June 2026. Whole-module imports ran to 30 June 2025 for makers committed to invest, with compliant production due by 31 December 2025. Failures are blacklisted.",
+        "zh": "能矿部令11/2024的放宽仅适用于2024年12月31日前签约、2026年6月30日前商运的光伏项目。承诺投资的厂商可整件进口至2025年6月30日，并须在2025年12月31日前实现合规生产，违者列入黑名单。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2024 tentang produk dalam negeri (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20Nomor%2011%20Tahun%202024.pdf",
+          "tanggal": "2024-07-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Surya",
+            "en": "Solar",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "k": "barang-impor",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Kapan barang impor boleh dipakai",
+        "en": "When imports are allowed",
+        "zh": "允许进口的情形"
+      },
+      "isi": {
+        "id": "Impor dibolehkan bila barang belum dapat dibuat di dalam negeri, spesifikasinya belum memenuhi syarat, atau jumlah produksi tidak cukup. Kekurangan produksi harus dinyatakan pabrikan atau asosiasi. Persyaratan diverifikasi lembaga independen dengan biaya ditanggung pengguna barang.",
+        "en": "Imports are allowed when goods cannot yet be made locally, local specifications fall short, or output is insufficient. A shortfall must be stated by makers or an association. An independent verifier checks the conditions, paid by the buyer.",
+        "zh": "当国内尚不能生产、规格不达标或产量不足时允许进口。产量不足须由厂商或协会声明。条件由独立核查机构验证，费用由采购方承担。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2024 tentang produk dalam negeri (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20Nomor%2011%20Tahun%202024.pdf",
+          "tanggal": "2024-07-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "k": "hitung-tkdn-surya",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Cara hitung TKDN modul surya",
+        "en": "How solar module local content is counted",
+        "zh": "光伏组件本地含量计算"
+      },
+      "isi": {
+        "id": "Sejak 31 Juli 2024 TKDN modul surya dihitung menurut Permenperin 34/2024, yang mencabut Permenperin 04/2017. Permenperin 33/2024 mencabut Permenperin 54/2012. Minta sertifikat TKDN dari pemasok dan cek di situs Kementerian Perindustrian.",
+        "en": "Since 31 July 2024 solar module local content follows Permenperin 34/2024, which revoked Permenperin 04/2017. Permenperin 33/2024 revoked Permenperin 54/2012. Ask suppliers for certificates and check them on the industry ministry site.",
+        "zh": "自2024年7月31日起，光伏组件本地含量依工业部令34/2024计算，该令废止了工业部令04/2017。工业部令33/2024废止了54/2012。请向供应商索取证书并在工业部网站核验。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permenperin 34/2024 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/296131",
+          "tanggal": "2024-07-31"
+        },
+        {
+          "nama": "Permenperin 33/2024 (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/296084",
+          "tanggal": "2024-07-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Daftar regulasi",
+            "en": "Regulation list",
+            "zh": "法规列表"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "k": "sni-modul",
+      "tema": "tkdn",
+      "judul": {
+        "id": "SNI wajib modul surya",
+        "en": "Mandatory SNI for solar modules",
+        "zh": "光伏组件强制SNI认证"
+      },
+      "isi": {
+        "id": "Permen ESDM 2/2021 mewajibkan SNI bagi modul silikon kristalin, buatan lokal maupun impor, dengan SPPT-SNI dari LSPro terakreditasi KAN. Aturan memakai kode HS lama ex. 8541.40.22; cek kode yang berlaku sekarang dan urus sertifikat sebelum pengapalan.",
+        "en": "Permen ESDM 2/2021 makes SNI mandatory for crystalline silicon modules, local or imported, with an SPPT-SNI from a KAN-accredited certifier. It uses the old HS code ex. 8541.40.22; check the current code and secure certificates before shipping.",
+        "zh": "能矿部令2/2021规定晶硅组件（国产与进口）须强制符合SNI，并取得经KAN认可机构颁发的SPPT-SNI。该令沿用旧税号ex. 8541.40.22，请核对现行税号并在装运前办妥证书。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut seluruh modul; cakupan aturan adalah silikon kristalin, dan kode HS berasal dari klasifikasi lama. Perubahan aturan sesudah 2021 belum diperiksa.",
+        "en": "The material said all modules; the rule covers crystalline silicon, and the HS code is from an old classification. Amendments after 2021 were not checked.",
+        "zh": "原材料称所有组件，实际仅限晶硅，税号亦为旧版。2021年后的修订未核查。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2021 (JDIH ESDM)",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Surya",
+            "en": "Solar",
+            "zh": "太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "k": "bonus-produksi",
+      "tema": "kemitraan",
+      "judul": {
+        "id": "Bonus produksi panas bumi untuk daerah",
+        "en": "Geothermal production bonus for regions",
+        "zh": "地热生产分红归地方"
+      },
+      "isi": {
+        "id": "Menurut PP 28/2016, bonus produksi sebesar 1 persen dari pendapatan kotor penjualan uap atau 0,5 persen dari penjualan listrik, dibayar sejak unit pertama komersial ke pemerintah daerah penghasil. Jelaskan alirannya kepada warga; penggunaan untuk desa sekitar diatur daerah.",
+        "en": "Under PP 28/2016 the production bonus is 1 percent of gross steam sales or 0.5 percent of electricity sales, paid from first commercial operation to the producing region. Explain the flow to residents; spending for nearby villages is set locally.",
+        "zh": "依政府条例28/2016，生产分红为蒸汽销售总收入的1%或售电总收入的0.5%，自首台机组商运起支付给产地政府。请向居民说明资金流向；用于周边村庄的方式由地方规定。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PP 28/2016 bonus produksi panas bumi",
+          "url": "https://peraturan.go.id/files/pp28-2016bt.pdf",
+          "tanggal": "2016-07-14"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panas bumi",
+            "en": "Geothermal",
+            "zh": "地热"
+          },
+          "href": "/panas-bumi"
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "k": "hibah-studi",
+      "tema": "keuangan",
+      "judul": {
+        "id": "Hibah studi kelayakan",
+        "en": "Feasibility study grants",
+        "zh": "可行性研究赠款"
+      },
+      "isi": {
+        "id": "Hibah teknis dapat menekan biaya awal. Contohnya, USTDA memberi PLN hibah sekitar 1 juta dolar AS pada Februari 2024 untuk studi mini-grid di lima daerah terpencil. Hibah itu diberikan kepada PLN, bukan terbuka otomatis bagi pengembang. Cek pengumuman terbaru pemberi hibah.",
+        "en": "Technical grants can cut early costs. For example, USTDA gave PLN about US$1 million in February 2024 to study mini-grids in five remote areas. It went to PLN and is not automatically open to developers. Check the funder's latest calls.",
+        "zh": "技术赠款可降低前期成本。例如USTDA于2024年2月向PLN提供约100万美元赠款研究五个偏远地区的微电网。该款授予PLN，并非自动向开发商开放。请查看资助方最新公告。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "USTDA, hibah studi mini-grid untuk PLN",
+          "url": "https://ustda.gov/?p=27411",
+          "tanggal": "2024-02-20"
+        },
+        {
+          "nama": "Diberitakan detikFinance: PLN dapat hibah Rp15,6 miliar",
+          "url": "https://finance.detik.com/energi/d-7192508/pln-dapat-hibah-rp-15-6-miliar-untuk-studi-infrastruktur-ebt-di-wilayah-3t",
+          "tanggal": "2024-02-14"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Investasi",
+            "en": "Investment",
+            "zh": "投资"
+          },
+          "href": "/investasi"
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "k": "mitra-anak-usaha-pln",
+      "tema": "kemitraan",
+      "judul": {
+        "id": "Mengembangkan bersama BUMN atau anak usaha PLN",
+        "en": "Co-develop with state firms or PLN subsidiaries",
+        "zh": "与国企或PLN子公司联合开发"
+      },
+      "isi": {
+        "id": "Bermitra dengan BUMN atau anak usahanya di bidang energi terbarukan dapat membantu koordinasi proyek dan titik sambung. Kemitraan tidak menghapus kewajiban pengadaan. Sepakati porsi saham, peran, dan jalan keluar sejak awal.",
+        "en": "Partnering with a state-owned enterprise or its renewable energy subsidiary can help coordinate the project and grid connection point. A partnership does not remove procurement obligations. Agree on shareholding, roles and exit terms from the start.",
+        "zh": "与国有企业或其可再生能源子公司合作，有助于协调项目和并网点。合作并不免除采购义务。请从一开始就约定股权比例、职责和退出方式。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Korporat",
+            "en": "Companies",
+            "zh": "企业"
+          },
+          "href": "/korporat"
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "k": "pabrik-sel-surya",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Pasokan sel surya dalam negeri",
+        "en": "Domestic solar cell supply",
+        "zh": "本土电池片供应"
+      },
+      "isi": {
+        "id": "BCI, anak usaha Yingfa Ruineng, meluncurkan pabrik sel surya berkapasitas 7,5 GW di Indonesia. Kapasitas itu klaim perusahaan, dan berita yang dibaca tidak menyebut tanggal mulai produksi komersial. Minta bukti produksi, jadwal kirim, dan sertifikat TKDN sebelum memasukkannya ke rencana pengadaan.",
+        "en": "BCI, a subsidiary of Yingfa Ruineng, unveiled a 7.5 GW solar cell plant in Indonesia. The capacity is a company claim, and the report read gives no commercial production start date. Ask for production evidence, a delivery schedule and local content (TKDN) certificates before putting it in your procurement plan.",
+        "zh": "英发睿能（Yingfa Ruineng）子公司 BCI 在印尼发布了7.5吉瓦太阳能电池工厂。该产能为企业自称，所查报道未给出商业投产日期。纳入采购计划前，请索取生产证明、交货时间表和本地含量（TKDN）证书。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "pv magazine, diberitakan: pabrik sel surya Yingfa Ruineng di Indonesia",
+          "url": "https://www.pv-magazine.com/2026/11/03/yingfa-ruineng-establishes-7-5-gw-pv-manufacturing-plant-in-indonesia/",
+          "tanggal": "2026-11-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Rantai pasok",
+            "en": "Supply chain",
+            "zh": "供应链"
+          },
+          "href": "/rantai-global"
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "k": "masukan-kebijakan",
+      "tema": "kemitraan",
+      "judul": {
+        "id": "Ikut memberi masukan kebijakan",
+        "en": "Take part in policy consultation",
+        "zh": "参与政策建言"
+      },
+      "isi": {
+        "id": "Pengembang dapat memberi masukan lewat asosiasi usaha, misalnya METI, tentang keadilan PJBL, skema lelang, dan kesiapan jaringan. Bawa contoh pasal, data biaya, dan usulan rumusan agar masukan bisa dipakai. Cek agenda konsultasi yang sedang dibuka.",
+        "en": "Developers can give input through business associations, such as METI, on power purchase agreement (PJBL) fairness, auction design and grid readiness. Bring specific clauses, cost data and proposed wording so the input can be used. Check which consultations are open.",
+        "zh": "开发商可通过 METI 等行业协会，就购电协议（PJBL）的公平性、招标机制和电网准备情况提出意见。请附上具体条款、成本数据和建议措辞，使意见可被采纳。请查看正在开放的咨询。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Sikap METI",
+            "en": "METI positions",
+            "zh": "METI立场"
+          },
+          "href": "/sikap"
+        },
+        {
+          "label": {
+            "id": "Kalender",
+            "en": "Calendar",
+            "zh": "日程"
+          },
+          "href": "/kalender"
+        }
+      ]
     }
-   ]
-  }
- ],
- "tabel": [
-  {
-   "judul": {
-    "id": "Potensi dan tambahan kapasitas energi terbarukan (GW)",
-    "en": "Renewable potential and planned additions (GW)",
-    "zh": "可再生能源潜力与规划新增容量（GW）"
-   },
-   "kolom": [
+  ],
+  "tabel": [
     {
-     "id": "Sumber energi",
-     "en": "Source",
-     "zh": "能源类型"
-    },
-    {
-     "id": "Potensi nasional ESDM",
-     "en": "National potential (ESDM)",
-     "zh": "全国潜力（能矿部）"
-    },
-    {
-     "id": "Tambahan RUPTL 2025 sampai 2034",
-     "en": "RUPTL 2025 to 2034 additions",
-     "zh": "RUPTL 2025至2034年新增"
-    },
-    {
-     "id": "Catatan",
-     "en": "Notes",
-     "zh": "说明"
+      "judul": {
+        "id": "Potensi dan tambahan kapasitas energi terbarukan (GW)",
+        "en": "Renewable potential and planned additions (GW)",
+        "zh": "可再生能源潜力与规划新增容量（GW）"
+      },
+      "kolom": [
+        {
+          "id": "Sumber energi",
+          "en": "Source",
+          "zh": "能源类型"
+        },
+        {
+          "id": "Potensi nasional ESDM",
+          "en": "National potential (ESDM)",
+          "zh": "全国潜力（能矿部）"
+        },
+        {
+          "id": "Tambahan RUPTL 2025 sampai 2034",
+          "en": "RUPTL 2025 to 2034 additions",
+          "zh": "RUPTL 2025至2034年新增"
+        },
+        {
+          "id": "Catatan",
+          "en": "Notes",
+          "zh": "说明"
+        }
+      ],
+      "baris": [
+        [
+          {
+            "id": "Surya",
+            "en": "Solar",
+            "zh": "太阳能"
+          },
+          "3.294",
+          "17,1",
+          {
+            "id": "Sebagian besar di Jawa, Madura, dan Bali",
+            "en": "Mostly in Java, Madura and Bali",
+            "zh": "大部分位于爪哇、马都拉和巴厘"
+          }
+        ],
+        [
+          {
+            "id": "Air",
+            "en": "Hydro",
+            "zh": "水电"
+          },
+          "95",
+          "11,7",
+          {
+            "id": "Belum termasuk pumped storage",
+            "en": "Excludes pumped storage",
+            "zh": "不含抽水蓄能"
+          }
+        ],
+        [
+          {
+            "id": "Bayu",
+            "en": "Wind",
+            "zh": "风电"
+          },
+          "155",
+          "7,2",
+          {
+            "id": "Perlu pengukuran angin di lokasi",
+            "en": "Needs on-site wind measurement",
+            "zh": "需现场测风"
+          }
+        ],
+        [
+          {
+            "id": "Panas bumi",
+            "en": "Geothermal",
+            "zh": "地热"
+          },
+          "24",
+          "5,2",
+          {
+            "id": "Beban dasar",
+            "en": "Baseload",
+            "zh": "基荷电源"
+          }
+        ],
+        [
+          {
+            "id": "Bioenergi",
+            "en": "Bioenergy",
+            "zh": "生物质能"
+          },
+          "57",
+          "0,9",
+          {
+            "id": "Limbah pertanian, perkebunan, dan sampah",
+            "en": "Farm, plantation and municipal waste",
+            "zh": "农业、种植园废弃物和城市垃圾"
+          }
+        ],
+        [
+          {
+            "id": "Laut",
+            "en": "Ocean",
+            "zh": "海洋能"
+          },
+          "63",
+          {
+            "id": "Belum ada angka",
+            "en": "No figure",
+            "zh": "暂无数据"
+          },
+          {
+            "id": "Harga kesepakatan menurut Perpres 112/2022",
+            "en": "Negotiated price under Perpres 112/2022",
+            "zh": "依总统令112/2022协议定价"
+          }
+        ],
+        [
+          {
+            "id": "Nuklir",
+            "en": "Nuclear",
+            "zh": "核电"
+          },
+          {
+            "id": "Tidak dihitung",
+            "en": "Not counted",
+            "zh": "未计入"
+          },
+          "0,5",
+          {
+            "id": "Dua unit kecil 250 MW",
+            "en": "Two small 250 MW units",
+            "zh": "两座250 MW小型机组"
+          }
+        ],
+        [
+          {
+            "id": "Jumlah",
+            "en": "Total",
+            "zh": "合计"
+          },
+          "3.687",
+          "42,6",
+          {
+            "id": "Sudah termasuk nuklir 0,5 GW; penyimpanan 10,3 GW di luar angka ini",
+            "en": "Includes 0.5 GW nuclear; 10.3 GW storage is on top",
+            "zh": "已含0.5 GW核电；10.3 GW储能另计"
+          }
+        ]
+      ],
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
+          "tanggal": "2025-05-27"
+        },
+        {
+          "nama": "Investortrust, diberitakan: potensi EBT 3.687 GW",
+          "url": "https://investortrust.id/business/125222/potensi-ebt-indonesia-capai-3687-gw-esdm-soroti-realisasi-yang-baru-0-4",
+          "tanggal": "2026-12-10"
+        }
+      ],
+      "catatan": {
+        "id": "Bahan menyebut nuklir di luar 42,6 GW. Rincian ESDM menunjukkan 42,6 GW sudah memuat nuklir 0,5 GW. Potensi dan tambahan RUPTL berasal dari dua sumber berbeda.",
+        "en": "The material put nuclear outside the 42.6 GW. The ministry breakdown shows the 42.6 GW already includes 0.5 GW nuclear. Potential and additions come from two different sources.",
+        "zh": "原材料称核电不在42.6 GW内。能矿部明细显示42.6 GW已含0.5 GW核电。潜力与新增数据来自两个不同来源。"
+      }
     }
-   ],
-   "baris": [
-    [
-     {
-      "id": "Surya",
-      "en": "Solar",
-      "zh": "太阳能"
-     },
-     "3.294",
-     "17,1",
-     {
-      "id": "Sebagian besar di Jawa, Madura, dan Bali",
-      "en": "Mostly in Java, Madura and Bali",
-      "zh": "大部分位于爪哇、马都拉和巴厘"
-     }
-    ],
-    [
-     {
-      "id": "Air",
-      "en": "Hydro",
-      "zh": "水电"
-     },
-     "95",
-     "11,7",
-     {
-      "id": "Belum termasuk pumped storage",
-      "en": "Excludes pumped storage",
-      "zh": "不含抽水蓄能"
-     }
-    ],
-    [
-     {
-      "id": "Bayu",
-      "en": "Wind",
-      "zh": "风电"
-     },
-     "155",
-     "7,2",
-     {
-      "id": "Perlu pengukuran angin di lokasi",
-      "en": "Needs on-site wind measurement",
-      "zh": "需现场测风"
-     }
-    ],
-    [
-     {
-      "id": "Panas bumi",
-      "en": "Geothermal",
-      "zh": "地热"
-     },
-     "24",
-     "5,2",
-     {
-      "id": "Beban dasar",
-      "en": "Baseload",
-      "zh": "基荷电源"
-     }
-    ],
-    [
-     {
-      "id": "Bioenergi",
-      "en": "Bioenergy",
-      "zh": "生物质能"
-     },
-     "57",
-     "0,9",
-     {
-      "id": "Limbah pertanian, perkebunan, dan sampah",
-      "en": "Farm, plantation and municipal waste",
-      "zh": "农业、种植园废弃物和城市垃圾"
-     }
-    ],
-    [
-     {
-      "id": "Laut",
-      "en": "Ocean",
-      "zh": "海洋能"
-     },
-     "63",
-     {
-      "id": "Belum ada angka",
-      "en": "No figure",
-      "zh": "暂无数据"
-     },
-     {
-      "id": "Harga kesepakatan menurut Perpres 112/2022",
-      "en": "Negotiated price under Perpres 112/2022",
-      "zh": "依总统令112/2022协议定价"
-     }
-    ],
-    [
-     {
-      "id": "Nuklir",
-      "en": "Nuclear",
-      "zh": "核电"
-     },
-     {
-      "id": "Tidak dihitung",
-      "en": "Not counted",
-      "zh": "未计入"
-     },
-     "0,5",
-     {
-      "id": "Dua unit kecil 250 MW",
-      "en": "Two small 250 MW units",
-      "zh": "两座250 MW小型机组"
-     }
-    ],
-    [
-     {
-      "id": "Jumlah",
-      "en": "Total",
-      "zh": "合计"
-     },
-     "3.687",
-     "42,6",
-     {
-      "id": "Sudah termasuk nuklir 0,5 GW; penyimpanan 10,3 GW di luar angka ini",
-      "en": "Includes 0.5 GW nuclear; 10.3 GW storage is on top",
-      "zh": "已含0.5 GW核电；10.3 GW储能另计"
-     }
-    ]
-   ],
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, komitmen pelaksanaan RUPTL",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/dongkrak-energi-bersih-menteri-esdm-tekankan-pentingnya-komitmen-laksanakan-ruptl",
-     "tanggal": "2025-05-27"
-    },
-    {
-     "nama": "Investortrust, diberitakan: potensi EBT 3.687 GW",
-     "url": "https://investortrust.id/business/125222/potensi-ebt-indonesia-capai-3687-gw-esdm-soroti-realisasi-yang-baru-0-4",
-     "tanggal": "2026-12-10"
-    }
-   ],
-   "catatan": {
-    "id": "Bahan menyebut nuklir di luar 42,6 GW. Rincian ESDM menunjukkan 42,6 GW sudah memuat nuklir 0,5 GW. Potensi dan tambahan RUPTL berasal dari dua sumber berbeda.",
-    "en": "The material put nuclear outside the 42.6 GW. The ministry breakdown shows the 42.6 GW already includes 0.5 GW nuclear. Potential and additions come from two different sources.",
-    "zh": "原材料称核电不在42.6 GW内。能矿部明细显示42.6 GW已含0.5 GW核电。潜力与新增数据来自两个不同来源。"
-   }
-  }
- ]
+  ]
 }

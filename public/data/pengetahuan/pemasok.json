@@ -1,1612 +1,1611 @@
 {
- "lapis": "publik",
- "dibangun_pada": "2026-12-25",
- "k": "pemasok",
- "nama": {
-  "id": "Pemasok dan kontraktor",
-  "en": "Suppliers and contractors",
-  "zh": "供应商与承包商"
- },
- "tema": [
-  {
-   "k": "standar",
-   "nama": {
-    "id": "Standar dan sertifikasi",
-    "en": "Standards and certification",
-    "zh": "标准与认证"
-   }
+  "lapis": "publik",
+  "dibangun_pada": "2026-12-25",
+  "k": "pemasok",
+  "nama": {
+    "id": "Pemasok dan kontraktor",
+    "en": "Suppliers and contractors",
+    "zh": "供应商与承包商"
   },
-  {
-   "k": "tkdn",
-   "nama": {
-    "id": "Kandungan lokal",
-    "en": "Local content",
-    "zh": "本地成分"
-   }
-  },
-  {
-   "k": "pasokan",
-   "nama": {
-    "id": "Pabrikan dan pasokan",
-    "en": "Makers and supply",
-    "zh": "厂商与供应"
-   }
-  },
-  {
-   "k": "logistik",
-   "nama": {
-    "id": "Logistik dan penyimpanan",
-    "en": "Logistics and storage",
-    "zh": "物流与仓储"
-   }
-  },
-  {
-   "k": "usaha",
-   "nama": {
-    "id": "Kontrak dan mitra",
-    "en": "Contracts and partners",
-    "zh": "合同与伙伴"
-   }
-  },
-  {
-   "k": "biaya",
-   "nama": {
-    "id": "Bea, fasilitas, dan harga",
-    "en": "Duties, facilities and prices",
-    "zh": "关税、便利与价格"
-   }
-  },
-  {
-   "k": "izin",
-   "nama": {
-    "id": "Perizinan kontraktor",
-    "en": "Contractor licensing",
-    "zh": "承包商许可"
-   }
-  },
-  {
-   "k": "lingkungan",
-   "nama": {
-    "id": "Keselamatan dan lingkungan",
-    "en": "Safety and environment",
-    "zh": "安全与环境"
-   }
-  }
- ],
- "butir": [
-  {
-   "n": 1,
-   "k": "sni-modul-wajib",
-   "tema": "standar",
-   "judul": {
-    "id": "SNI wajib untuk modul surya silikon kristalin",
-    "en": "Mandatory SNI for crystalline silicon modules",
-    "zh": "晶硅光伏组件强制性 SNI"
-   },
-   "isi": {
-    "id": "Menurut Permen ESDM 2/2021, modul silikon kristalin lokal dan impor (HS ex. 8541.40.22) yang beredar wajib memenuhi SNI IEC 61215-1:2016, 61215-2:2016, dan 61215-1-1:2016. Cocokkan ketiga nomor itu di sertifikat sebelum membeli. Modul yang sudah dipakai sebelum aturan berlaku tidak diwajibkan.",
-    "en": "Under Permen ESDM 2/2021 (an Energy Ministry regulation), local and imported crystalline silicon modules (HS ex. 8541.40.22) on the market must meet SNI IEC 61215-1:2016, 61215-2:2016 and 61215-1-1:2016. Match these three numbers on the certificate before buying. Modules already in use before the rule are exempt.",
-    "zh": "根据 Permen ESDM 2/2021（能源部条例），市场上的国产和进口晶硅组件（HS ex. 8541.40.22）必须符合 SNI IEC 61215-1:2016、61215-2:2016 和 61215-1-1:2016。采购前请在证书上核对这三个编号。条例实施前已投入使用的组件不受此限。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
+  "tema": [
     {
-     "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
-     "tanggal": "2021-01-07"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari aturannya",
-      "en": "Look up the rule",
-      "zh": "查阅法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "k": "sppt-sni",
-   "tema": "standar",
-   "judul": {
-    "id": "SPPT-SNI dari LSPro terakreditasi",
-    "en": "SPPT-SNI from an accredited certification body",
-    "zh": "须由认可认证机构签发 SPPT-SNI"
-   },
-   "isi": {
-    "id": "Produsen dan importir wajib memiliki Sertifikat Produk Penggunaan Tanda SNI (SPPT-SNI) untuk membubuhkan Tanda SNI. Ajukan ke Lembaga Sertifikasi Produk (LSPro) yang diakreditasi Komite Akreditasi Nasional (KAN). Importir yang dimaksud adalah perwakilan resmi produsen luar negeri.",
-    "en": "Producers and importers need an SPPT-SNI (product certificate for using the SNI mark) before affixing the mark. Apply to a product certification body (LSPro) accredited by KAN, the national accreditation committee. An importer here means the official representative of a foreign producer.",
-    "zh": "生产商和进口商须取得 SPPT-SNI（SNI 标志使用产品证书）方可加贴标志。向经 KAN（国家认可委员会）认可的产品认证机构（LSPro）申请。此处的进口商指国外生产商的官方代表。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
-     "tanggal": "2021-01-07"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 3,
-   "k": "tanda-sni",
-   "tema": "standar",
-   "judul": {
-    "id": "Tanda SNI pada setiap modul",
-    "en": "SNI mark on every module",
-    "zh": "每块组件须有 SNI 标志"
-   },
-   "isi": {
-    "id": "Tanda SNI wajib dibubuhkan di setiap modul, di tempat yang mudah dibaca, dengan cara penandaan yang tidak mudah hilang. Saat barang datang, periksa tanda itu pada modulnya, bukan hanya di kardus.",
-    "en": "Every module must carry the SNI mark in an easily readable place, applied so that it does not easily come off. On delivery, check the mark on the module itself, not only on the carton.",
-    "zh": "每块组件都须在易于辨读处加贴 SNI 标志，且标记方式不易脱落。到货时请检查组件本体上的标志，而不仅是外箱。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut aturan BSN dan kata permanen. Rumusan yang dibaca ada di Permen ESDM 2/2021: mudah dibaca dan tidak mudah hilang.",
-    "en": "The material cites BSN rules and 'permanent'. The text read is Permen ESDM 2/2021: easily readable and not easily removed.",
-    "zh": "原材料称依 BSN 规则并用“永久”一词。实际查阅的条文见 Permen ESDM 2/2021：易于辨读、不易脱落。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
-     "tanggal": "2021-01-07"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 4,
-   "k": "pengecualian-sampel",
-   "tema": "standar",
-   "judul": {
-    "id": "Pengecualian SNI untuk sampel uji dan riset",
-    "en": "SNI exemption for test and research samples",
-    "zh": "检测与研发样品可豁免"
-   },
-   "isi": {
-    "id": "Modul untuk sampel uji penerbitan SPPT-SNI atau penelitian dan pengembangan boleh tanpa Tanda SNI bila punya surat pengecualian. Ajukan ke Menteri ESDM lewat Direktur Jenderal sebelum pengujian dimulai. Keputusan paling lambat 5 hari kerja sejak permohonan lengkap.",
-    "en": "Modules used as SPPT-SNI test samples or for research and development may go without the mark if they hold an exemption letter. Apply to the Energy Minister through the Director General before testing starts. A decision is due within 5 working days of a complete application.",
-    "zh": "用于 SPPT-SNI 认证检测或研发的组件，持豁免函可不加贴标志。须在检测开始前经总司长向能源部长申请。材料齐全后最迟 5 个工作日作出决定。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
-     "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
-     "tanggal": "2021-01-07"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 5,
-   "k": "tkdn-dasar",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Dasar TKDN ketenagalistrikan dan siapa yang terikat",
-    "en": "Local content basis and who is bound",
-    "zh": "电力本地成分依据及适用范围"
-   },
-   "isi": {
-    "id": "Permen ESDM 11/2024 mewajibkan produk dalam negeri untuk pembangkit energi terbarukan (PLTA, PLTP, PLTS, PLTB, PLTBm, PLTBg, PLTSa), transmisi, distribusi, dan gardu induk yang dibangun untuk kepentingan umum, misalnya berdana negara, kerja sama pemerintah, atau mengusahakan sumber daya milik negara. Periksa dulu apakah proyek Anda masuk cakupan itu.",
-    "en": "Permen ESDM 11/2024 requires domestic products for renewable plants (hydro, geothermal, solar, wind, biomass, biogas, waste), transmission, distribution and substations built for public supply, such as state-funded projects, government partnerships or use of state-controlled resources. Check first whether your project is covered.",
-    "zh": "Permen ESDM 11/2024 要求为公共供电建设的可再生能源电站（水电、地热、光伏、风电、生物质、沼气、垃圾发电）以及输电、配电和变电站使用国产产品，例如国家出资、政府合作或开发国家所有资源的项目。请先确认您的项目是否在范围内。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan tidak menyebut batas cakupan: aturan ini untuk penyediaan tenaga listrik bagi kepentingan umum, bukan semua pemasangan swasta.",
-    "en": "The material omits the scope limit: the rule concerns public electricity supply, not every private installation.",
-    "zh": "原材料未提适用范围限制：该条例针对公共供电，而非所有私人安装项目。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/296563",
-     "tanggal": "2024-07-30"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari aturannya",
-      "en": "Look up the rule",
-      "zh": "查阅法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 6,
-   "k": "buku-apresiasi",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Wajib merujuk Buku Apresiasi Produk Dalam Negeri",
-    "en": "Use the domestic product reference book",
-    "zh": "须使用国产产品评价手册"
-   },
-   "isi": {
-    "id": "Pasal 6 Permen ESDM 11/2024 mewajibkan pengadaan memakai buku apresiasi produk dalam negeri: daftar barang yang diwajibkan, dimaksimalkan, dan diberdayakan, daftar penyedia jasa, serta kemampuan produsen. Bila buku belum tersedia, pakai daftar produk dalam negeri dari Kementerian Perindustrian.",
-    "en": "Article 6 of Permen ESDM 11/2024 requires procurement to use the domestic product reference book: goods listed as mandatory, to be maximised or to be empowered, service providers, and producer capacity. If the book is not yet available, use the Industry Ministry's domestic product list.",
-    "zh": "Permen ESDM 11/2024 第 6 条要求采购使用国产产品评价手册：列明必须使用、优先使用和扶持的货物清单、服务商清单及生产商能力。手册未发布时，使用工业部的国产产品清单。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/296563",
-     "tanggal": "2024-07-30"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 7,
-   "k": "cabut-tkdn-lama",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Aturan TKDN lama sudah dicabut",
-    "en": "Old local content rules are revoked",
-    "zh": "旧本地成分规定已废止"
-   },
-   "isi": {
-    "id": "Permenperin 33/2024 mencabut Permenperin 54/2012 tentang produk dalam negeri ketenagalistrikan. Permenperin 34/2024, berlaku 31 Juli 2024, mengatur cara hitung TKDN modul surya dan mencabut Permenperin 04/2017. Pastikan dokumen penawaran tidak lagi mengutip aturan yang dicabut.",
-    "en": "Permenperin 33/2024 (Industry Ministry) revoked Permenperin 54/2012 on domestic products in electricity. Permenperin 34/2024, in force from 31 July 2024, sets the local content calculation for solar modules and revoked Permenperin 04/2017. Make sure your bid documents no longer cite revoked rules.",
-    "zh": "Permenperin 33/2024（工业部条例）废止了关于电力国产产品的 Permenperin 54/2012。2024 年 7 月 31 日生效的 Permenperin 34/2024 规定光伏组件本地成分计算方法，并废止 Permenperin 04/2017。请确认投标文件不再引用已废止条例。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permenperin 33/2024",
-     "url": "https://peraturan.bpk.go.id/Details/296084",
-     "tanggal": "2024-07-31"
+      "k": "standar",
+      "nama": {
+        "id": "Standar dan sertifikasi",
+        "en": "Standards and certification",
+        "zh": "标准与认证"
+      }
     },
     {
-     "nama": "Permenperin 34/2024, penghitungan TKDN modul surya",
-     "url": "https://peraturan.bpk.go.id/Details/296131",
-     "tanggal": "2024-07-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari aturannya",
-      "en": "Look up the rule",
-      "zh": "查阅法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 8,
-   "k": "relaksasi-plts",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Relaksasi TKDN PLTS sudah berakhir",
-    "en": "The solar local content relaxation has ended",
-    "zh": "光伏本地成分放宽期已结束"
-   },
-   "isi": {
-    "id": "Relaksasi hanya untuk PLTS dengan perjanjian jual beli listrik paling lambat 31 Desember 2024 dan rencana operasi paling lambat 30 Juni 2026. Impor modul utuh dalam relaksasi berlaku sampai 30 Juni 2025, dan produksi sesuai TKDN harus selesai paling lambat 31 Desember 2025. Untuk proyek baru, anggap TKDN berlaku penuh.",
-    "en": "The relaxation only covered solar projects with a power purchase agreement signed by 31 December 2024 and planned operation by 30 June 2026. Imports of complete modules under it ran until 30 June 2025, and module production meeting local content had to be completed by 31 December 2025. For new projects, assume local content applies in full.",
-    "zh": "放宽仅适用于 2024 年 12 月 31 日前签署购电协议、计划 2026 年 6 月 30 日前投运的光伏项目。放宽项下整件组件进口至 2025 年 6 月 30 日止，符合本地成分要求的组件生产须在 2025 年 12 月 31 日前完成。新项目应按本地成分全面适用处理。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menghilangkan syarat tanggal perjanjian jual beli listrik dan rencana operasi.",
-    "en": "The material drops the conditions on the power purchase agreement date and planned operation.",
-    "zh": "原材料遗漏了购电协议签署日期和计划投运日期两项条件。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/296563",
-     "tanggal": "2024-07-30"
+      "k": "tkdn",
+      "nama": {
+        "id": "Kandungan lokal",
+        "en": "Local content",
+        "zh": "本地成分"
+      }
     },
     {
-     "nama": "Kementerian ESDM, Beri Relaksasi TKDN PLTS, Ini Batas Waktunya",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/beri-relaksasi-tkdn-plts-ini-batas-waktunya",
-     "tanggal": "2024"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 9,
-   "k": "daftar-hitam",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Siapa yang kena daftar hitam, siapa kena sanksi lain",
-    "en": "Who is blacklisted and who faces other penalties",
-    "zh": "谁会被列入黑名单，谁受其他处罚"
-   },
-   "isi": {
-    "id": "Daftar hitam diberikan kepada perusahaan industri modul surya yang gagal memenuhi komitmen dalam masa relaksasi (Pasal 19). Pengguna barang dan jasa, yaitu pemegang izin penyediaan listrik untuk kepentingan umum, yang tidak memenuhi TKDN gabungan dikenai peringatan, penghentian sementara, denda, atau pencabutan izin (Pasal 12).",
-    "en": "Blacklisting applies to solar module makers that fail their commitments under the relaxation (Article 19). Users of goods and services, meaning holders of public electricity supply licences, that miss the combined local content minimum face warnings, suspension, fines or licence revocation (Article 12).",
-    "zh": "黑名单针对未履行放宽期承诺的光伏组件生产企业（第 19 条）。货物与服务使用方（即公共供电许可持有者）未达综合本地成分下限的，面临警告、暂停、罚款或吊销许可（第 12 条）。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut pengguna barang dan jasa juga kena daftar hitam. Teks aturan memisahkan keduanya.",
-    "en": "The material says users are also blacklisted. The regulation separates the two.",
-    "zh": "原材料称使用方也会列入黑名单，条例对两者作了区分。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/296563",
-     "tanggal": "2024-07-30"
+      "k": "pasokan",
+      "nama": {
+        "id": "Pabrikan dan pasokan",
+        "en": "Makers and supply",
+        "zh": "厂商与供应"
+      }
     },
     {
-     "nama": "Kementerian ESDM, Beri Relaksasi TKDN PLTS, Ini Batas Waktunya",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/beri-relaksasi-tkdn-plts-ini-batas-waktunya",
-     "tanggal": "2024"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 10,
-   "k": "empat-cek-tkdn",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Empat hal yang dicek pada sertifikat TKDN",
-    "en": "Four checks on a local content certificate",
-    "zh": "本地成分证书的四项核查"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, sebelum membeli modul cocokkan model atau seri, masa berlaku sampai tanggal serah terima, lokasi pabrik dengan dokumen pengapalan, serta daftar komponen dan negara asal. Menurut Permenperin 35/2025, nilai TKDN pada sertifikat berlaku 5 tahun sejak terbit. Sertifikat modul surya dari Permenperin 34/2024 tetap berlaku sampai masanya habis.",
-    "en": "According to METI material, before buying modules match the model or series, validity up to handover, factory location against shipping documents, and the component and origin list. Under Permenperin 35/2025 (industry ministry rule), the TKDN value on a certificate is valid for 5 years from issue. Solar module certificates issued under Permenperin 34/2024 stay valid until they expire.",
-    "zh": "据 METI 材料，采购组件前应核对型号系列、有效期是否覆盖移交日期、证书工厂地址与装运单据是否一致，以及部件与原产国清单。根据 Permenperin 35/2025，证书所载 TKDN 值自签发起 5 年有效。依 Permenperin 34/2024 签发的光伏组件证书在到期前继续有效。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Masa berlaku dan aturan peralihan dibaca di Pasal 45 dan Pasal 72. Empat titik periksa tetap saran praktik, bukan kewajiban dari aturan itu.",
-    "en": "Validity and transition rules were read in Articles 45 and 72. The four checks remain practical advice, not duties under that rule.",
-    "zh": "有效期与过渡规定见第 45 条和第 72 条。四项核查仍为实务建议，并非该规定的义务。"
-   },
-   "sumber": [
-    {
-     "nama": "Permenperin 35/2025, ketentuan dan tata cara sertifikasi TKDN",
-     "url": "https://peraturan.bpk.go.id/Details/333003/permenperin-no-35-tahun-2025",
-     "tanggal": "2025-09-11"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 11,
-   "k": "seri-produk",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Sertifikat berlaku untuk seri yang tertulis saja",
-    "en": "A certificate covers only the listed series",
-    "zh": "证书仅覆盖所列型号"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, sertifikat SNI atau TKDN untuk satu seri modul tidak otomatis berlaku untuk seri atau varian daya lain, walau selnya sama. Minta daftar tipe dalam sertifikat dan cocokkan dengan tipe di faktur dan label.",
-    "en": "According to METI material, an SNI or TKDN certificate for one module series does not automatically cover other series or power variants, even with the same cells. Ask for the list of types in the certificate and match it with the invoice and labels.",
-    "zh": "据 METI 材料，某一组件系列的 SNI 或 TKDN 证书并不自动适用于其他系列或功率型号，即使电池片相同。请索取证书所列型号清单，与发票和标签核对。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Ketentuan cakupan seri belum dibaca pada lampiran sertifikasi.",
-    "en": "The series coverage rule was not read in the certification annex.",
-    "zh": "型号覆盖规则未在认证附件中核实。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 12,
-   "k": "inverter-baterai",
-   "tema": "standar",
-   "judul": {
-    "id": "Standar keselamatan inverter dan baterai",
-    "en": "Safety standards for inverters and batteries",
-    "zh": "逆变器与电池安全标准"
-   },
-   "isi": {
-    "id": "Acuan keselamatan yang lazim diminta adalah IEC 62109 untuk inverter dan IEC 62619 untuk baterai. Kabel dan instalasi PLTS atap mengikuti SNI 0225:2020. Status wajib SNI untuk inverter dan baterai belum dipastikan, jadi minta nomor sertifikat dan cocokkan merek serta tipenya.",
-    "en": "The usual safety references are IEC 62109 for inverters and IEC 62619 for batteries. Rooftop solar cables and installation follow SNI 0225:2020. Whether inverters and batteries have a mandatory SNI is not confirmed, so ask for the certificate number and match brand and type.",
-    "zh": "通常要求的安全依据是逆变器 IEC 62109、电池 IEC 62619。屋顶光伏电缆与安装遵循 SNI 0225:2020。逆变器和电池是否有强制 SNI 尚未核实，应索取证书编号并核对品牌和型号。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut kewajiban tanpa nama standar. IEC 62619 dan status wajibnya tidak dipastikan.",
-    "en": "The material states a requirement without naming standards. IEC 62619 and mandatory status were not confirmed.",
-    "zh": "原材料未列标准名称。IEC 62619 及其强制性未经确认。"
-   },
-   "sumber": [
-    {
-     "nama": "IEC 62109-1:2026, keselamatan peralatan konversi daya surya",
-     "url": "https://webstore.iec.ch/en/publication/86154",
-     "tanggal": "2026-11-27"
+      "k": "logistik",
+      "nama": {
+        "id": "Logistik dan penyimpanan",
+        "en": "Logistics and storage",
+        "zh": "物流与仓储"
+      }
     },
     {
-     "nama": "Permen ESDM 2/2024, PLTS atap",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 13,
-   "k": "peran-mitra",
-   "tema": "usaha",
-   "judul": {
-    "id": "Bedakan distributor, perakit, dan kontraktor EPC",
-    "en": "Tell distributors, assemblers and EPC contractors apart",
-    "zh": "区分经销商、组装商与 EPC 承包商"
-   },
-   "isi": {
-    "id": "Tanyakan peran mitra: importir atau distributor hanya memasok barang, perakit membuat produk, sedangkan kontraktor EPC merancang dan memasang. Pekerjaan jasa ketenagalistrikan memerlukan perizinan berusaha dan sertifikat badan usaha. Minta nomornya sebelum kontrak dan tulis siapa yang bertanggung jawab atas kinerja sistem.",
-    "en": "Ask what role your partner plays: an importer or distributor supplies goods, an assembler makes products, and an EPC contractor designs and installs. Electricity support services need a business licence and a business entity certificate. Ask for the numbers before signing and state who is responsible for system performance.",
-    "zh": "请问清合作方角色：进口商或经销商只供货，组装商制造产品，EPC 承包商负责设计安装。电力支持服务需要经营许可和企业资质证书。签约前索取编号，并写明系统性能责任方。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2021, pelaksanaan usaha ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/175261",
-     "tanggal": "2021-06-11"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 14,
-   "k": "audit-bom",
-   "tema": "usaha",
-   "judul": {
-    "id": "Audit daftar material (BOM)",
-    "en": "Audit the bill of materials",
-    "zh": "审核物料清单"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, cantumkan merek, tipe, dan jumlah komponen utama dalam kontrak, lalu cocokkan dengan barang yang datang dan yang terpasang. Penggantian komponen hanya lewat persetujuan tertulis. Ini mencegah penurunan mutu diam-diam.",
-    "en": "According to METI material, list make, type and quantity of main components in the contract, then match them with delivered and installed items. Allow substitutions only with written approval. This prevents silent downgrades.",
-    "zh": "据 METI 材料，应在合同中列明主要部件的品牌、型号和数量，并与到货和已安装实物核对。替换须经书面同意，以防暗中降低质量。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice; no official source read.",
-    "zh": "实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 15,
-   "k": "tier-1",
-   "tema": "usaha",
-   "judul": {
-    "id": "Tier 1 ukuran kelayakan dibiayai, bukan mutu",
-    "en": "Tier 1 is about bankability, not quality",
-    "zh": "Tier 1 反映可融资性而非质量"
-   },
-   "isi": {
-    "id": "Daftar Tier 1 BloombergNEF menunjukkan pabrikan yang produknya dipakai di proyek yang belakangan ini dibiayai bank. BloombergNEF sendiri menegaskan daftar itu bukan rekomendasi dan bukan ukuran mutu. Jangan berhenti di status Tier 1: periksa hasil uji, syarat garansi, kekuatan keuangan pabrikan, dan lakukan uji tuntas teknis.",
-    "en": "The BloombergNEF Tier 1 list shows makers whose products were used in projects recently financed by banks. BloombergNEF itself says it is not a recommendation or a measure of quality. Do not stop at Tier 1: check test results, warranty terms and the maker's finances, and do technical due diligence.",
-    "zh": "BloombergNEF 的 Tier 1 名单表明该厂商产品近期被银行融资的项目采用。BloombergNEF 自身声明名单不是推荐，也不是质量指标。请勿止步于 Tier 1：应核查测试结果、质保条款和厂商财务，并做技术尽调。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyiratkan Tier 1 meminimalkan risiko klaim garansi. Sumbernya menyatakan bukan ukuran mutu; dokumen yang dibaca berjudul metodologi inverter.",
-    "en": "The material implies Tier 1 lowers warranty risk. The source says it is not a quality measure; the document read covers inverter methodology.",
-    "zh": "原材料暗示 Tier 1 可降低质保风险。来源称其非质量指标；所读文件为逆变器方法说明。"
-   },
-   "sumber": [
-    {
-     "nama": "BloombergNEF, metodologi Tier 1 (dokumen pabrikan inverter)",
-     "url": "https://assets.bnef.com/public/tiering/invertermethodology",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 16,
-   "k": "pabrik-sel-lokal",
-   "tema": "pasokan",
-   "judul": {
-    "id": "Pabrik sel surya 7,5 GW dan TKDN",
-    "en": "A 7.5 GW solar cell plant and local content",
-    "zh": "7.5 GW 电池片工厂与本地成分"
-   },
-   "isi": {
-    "id": "Pada November 2026 Yingfa Ruineng memperkenalkan pabrik sel surya TOPCon berkapasitas 7,5 GW di Indonesia lewat anak usahanya, BCI. Ini bisa menambah pasokan sel dalam negeri, tetapi TKDN tetap dibuktikan per produk dengan sertifikat. Tanyakan ketersediaan, jadwal kirim, dan nilai TKDN modul yang memakai sel itu.",
-    "en": "In November 2026 Yingfa Ruineng introduced a 7.5 GW TOPCon solar cell plant in Indonesia through its subsidiary BCI. It may add domestic cell supply, but local content is still proven per product by certificate. Ask about availability, delivery schedule and the TKDN value of modules using these cells.",
-    "zh": "2026 年 11 月，英发睿能通过子公司 BCI 在印尼推出 7.5 GW TOPCon 电池片工厂。这可能增加本土电池片供应，但本地成分仍须按产品以证书证明。请询问供货、交期及采用该电池片组件的 TKDN 值。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyatakan pabrik ini membantu memenuhi ambang TKDN. Itu belum terbukti; 7,5 GW adalah kapasitas yang diumumkan perusahaan, dan mulai produksinya tidak dipastikan.",
-    "en": "The material says the plant helps meet local content thresholds. That is unproven; 7.5 GW is the company's announced capacity, and the production start is unconfirmed.",
-    "zh": "原材料称该厂有助达到本地成分门槛，尚未证实；7.5 GW 为企业公布产能，投产时间未确认。"
-   },
-   "sumber": [
-    {
-     "nama": "pv magazine, Yingfa Ruineng establishes 7.5 GW PV manufacturing plant in Indonesia",
-     "url": "https://www.pv-magazine.com/2026/11/03/yingfa-ruineng-establishes-7-5-gw-pv-manufacturing-plant-in-indonesia/",
-     "tanggal": "2026-11-03"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Lihat rantai pasok surya",
-      "en": "See the solar supply chain",
-      "zh": "查看太阳能供应链"
-     },
-     "href": "/surya"
-    }
-   ]
-  },
-  {
-   "n": 17,
-   "k": "apamsi",
-   "tema": "pasokan",
-   "judul": {
-    "id": "APAMSI sebagai rujukan pabrikan lokal",
-    "en": "APAMSI as a contact point for local makers",
-    "zh": "APAMSI 作为本土厂商参考"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, Asosiasi Pabrikan Modul Surya Indonesia (APAMSI) membantu memantau kesiapan kapasitas dan standar pabrikan dalam negeri. Keanggotaan asosiasi bukan bukti sertifikasi, jadi tetap periksa sertifikat tiap produk.",
-    "en": "According to METI material, APAMSI (the Indonesian solar module makers association) helps track local capacity and standards. Membership is not proof of certification, so check each product's certificates.",
-    "zh": "据 METI 材料，印尼太阳能组件制造商协会（APAMSI）有助于跟踪本土产能与标准情况。会员身份并非认证证明，仍须逐一核查产品证书。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Peran APAMSI belum diverifikasi dari sumber asosiasi.",
-    "en": "APAMSI's role was not verified from an association source.",
-    "zh": "APAMSI 职能未经协会来源核实。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Buka direktori organisasi",
-      "en": "Open the organisation directory",
-      "zh": "打开机构名录"
-     },
-     "href": "/direktori"
-    }
-   ]
-  },
-  {
-   "n": 18,
-   "k": "klausul-sanksi",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Cantumkan sanksi TKDN di kontrak",
-    "en": "Write local content penalties into contracts",
-    "zh": "合同须载明本地成分处罚"
-   },
-   "isi": {
-    "id": "Pasal 13 Permen ESDM 11/2024 mewajibkan sanksi administratif Pasal 12 dicantumkan dalam setiap kontrak pembangunan infrastruktur ketenagalistrikan. Periksa rancangan kontrak Anda dan sepakati juga siapa yang menanggung akibat bila TKDN tidak tercapai.",
-    "en": "Article 13 of Permen ESDM 11/2024 requires the Article 12 administrative penalties to be written into every electricity infrastructure construction contract. Check your draft and also agree who bears the consequences if local content is missed.",
-    "zh": "Permen ESDM 11/2024 第 13 条要求将第 12 条行政处罚写入每份电力基础设施建设合同。请检查合同草案，并约定未达本地成分时由谁承担后果。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/296563",
-     "tanggal": "2024-07-30"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 19,
-   "k": "stok-pengganti",
-   "tema": "logistik",
-   "judul": {
-    "id": "Stok cadangan seri yang sama",
-    "en": "Spare stock of the same series",
-    "zh": "同系列备件库存"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, tanyakan sejak awal apakah pemasok menyimpan modul dan inverter pengganti dari seri yang sama, karena tipe modul cepat berganti. Bila tidak, sepakati aturan penggantian setara beserta batas waktunya.",
-    "en": "According to METI material, ask early whether the supplier keeps replacement modules and inverters of the same series, because module types change fast. If not, agree on equivalent replacement rules and deadlines.",
-    "zh": "据 METI 材料，应尽早询问供应商是否备有同系列替换组件和逆变器，因组件型号更新快。否则应约定等效替换规则与时限。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 20,
-   "k": "lead-time",
-   "tema": "logistik",
-   "judul": {
-    "id": "Hitung waktu tunggu komponen impor",
-    "en": "Plan lead time for imports",
-    "zh": "规划进口部件交期"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, masukkan waktu produksi, pengapalan laut, dan izin impor ke jadwal proyek, beserta cadangan waktu. Pesan komponen kritis lebih dulu agar tanggal operasi komersial tidak mundur.",
-    "en": "According to METI material, include manufacturing, sea freight and import permits in the schedule, with a buffer. Order critical parts first so commercial operation is not delayed.",
-    "zh": "据 METI 材料，在工期中计入生产、海运和进口许可时间并留余量。关键部件先行订购，以免商业运行日期延后。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 21,
-   "k": "suku-cadang",
-   "tema": "usaha",
-   "judul": {
-    "id": "Suku cadang minimum dalam kontrak",
-    "en": "Minimum spare parts in the contract",
-    "zh": "合同约定最低备件"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, minta paket suku cadang penting sejak serah terima pertama, misalnya konektor, sekring, dan pelindung surja. Tulis daftar, jumlah, dan pihak yang menyimpannya.",
-    "en": "According to METI material, ask for a package of essential spares from first handover, such as connectors, fuses and surge protectors. Write down the list, quantities and who stores them.",
-    "zh": "据 METI 材料，要求在首次移交时即配套关键备件，如连接器、熔断器和浪涌保护器，并写明清单、数量与保管方。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 22,
-   "k": "purna-jual",
-   "tema": "usaha",
-   "judul": {
-    "id": "Utamakan layanan purna jual di Indonesia",
-    "en": "Prefer local after-sales support",
-    "zh": "优先选择本地售后"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, pilih merek inverter dan baterai yang punya pusat layanan resmi di Indonesia. Tanyakan lama waktu tanggapan, lokasi teknisi, dan siapa yang membayar pengiriman saat klaim.",
-    "en": "According to METI material, choose inverter and battery brands with an official service centre in Indonesia. Ask about response time, technician location and who pays shipping on a claim.",
-    "zh": "据 METI 材料，选择在印尼设有官方服务中心的逆变器和电池品牌，询问响应时间、技术人员所在地及索赔运费由谁承担。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 23,
-   "k": "angkut-modul",
-   "tema": "logistik",
-   "judul": {
-    "id": "Angkut modul dengan hati-hati",
-    "en": "Transport modules with care",
-    "zh": "组件运输须谨慎"
-   },
-   "isi": {
-    "id": "Guncangan dan beban mekanis selama pengangkutan bisa membuat sel retak halus yang tidak selalu terlihat. Ikuti petunjuk kemas dan susun dari pabrikan, ikat palet dengan baik, dan jangan menginjak modul. Untuk pengiriman besar, pertimbangkan uji elektroluminesensi pada sampel.",
-    "en": "Shocks and mechanical loads in transit can cause microcracks in cells that are not always visible. Follow the maker's packing and stacking instructions, secure pallets and do not step on modules. For large shipments, consider electroluminescence testing on samples.",
-    "zh": "运输中的震动和机械载荷可能使电池片产生肉眼未必可见的隐裂。按厂商的包装堆叠要求操作，固定托盘，禁止踩踏组件。大批量到货可对样品做电致发光检测。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "IEA PVPS Task 13, Review of Failures of Photovoltaic Modules",
-     "url": "https://iea-pvps.org/key-topics/review-of-failures-of-photovoltaic-modules-final/",
-     "tanggal": "2014"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 24,
-   "k": "uji-terima",
-   "tema": "logistik",
-   "judul": {
-    "id": "Uji penerimaan barang di gudang",
-    "en": "Incoming inspection at the warehouse",
-    "zh": "到货验收抽检"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, untuk proyek besar, periksa kemasan, jumlah, nomor seri, dan sampel uji di gudang sebelum modul naik ke atap. Sepakati ukuran sampel, batas lulus, dan cara klaim sebelum barang dikirim.",
-    "en": "According to METI material, for large projects, check packaging, quantity, serial numbers and test samples at the warehouse before modules go up. Agree sample size, pass limits and claim steps before shipment.",
-    "zh": "据 METI 材料，大型项目应在组件上屋顶前于仓库检查包装、数量、序列号并抽样测试。发货前约定抽样量、合格限值和索赔流程。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 25,
-   "k": "logistik-3t",
-   "tema": "logistik",
-   "judul": {
-    "id": "Logistik ke daerah 3T dan kepulauan",
-    "en": "Logistics to remote and island areas",
-    "zh": "偏远与海岛地区物流"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, proyek listrik desa di pulau terpencil perlu kemasan tahan lembap, rencana kapal lanjutan, dan jadwal yang memperhitungkan musim gelombang. Survei dermaga dan jalan sebelum memesan ukuran kemasan.",
-    "en": "According to METI material, village power projects on remote islands need moisture-proof packing, onward sea transport planning and a schedule that allows for wave seasons. Survey jetties and roads before fixing package sizes.",
-    "zh": "据 METI 材料，偏远海岛的乡村供电项目需要防潮包装、转运船只安排，并考虑风浪季节。确定包装尺寸前应勘察码头和道路。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Lihat energi desa",
-      "en": "See village energy",
-      "zh": "查看乡村能源"
-     },
-     "href": "/desa-energi"
-    }
-   ]
-  },
-  {
-   "n": 26,
-   "k": "angkut-baterai",
-   "tema": "logistik",
-   "judul": {
-    "id": "Pengangkutan baterai litium",
-    "en": "Transporting lithium batteries",
-    "zh": "锂电池运输"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, baterai litium baru maupun bekas diperlakukan sebagai barang berbahaya saat diangkut. Minta laporan uji pengangkutan UN 38.3, kemasan yang sesuai, pengangkut berizin, dan rencana bila terjadi kebakaran.",
-    "en": "According to METI material, new and used lithium batteries are treated as dangerous goods in transport. Ask for the UN 38.3 transport test report, suitable packaging, a licensed carrier and a fire response plan.",
-    "zh": "据 METI 材料，新旧锂电池运输均按危险品对待。索取 UN 38.3 运输测试报告、合规包装、持证承运人及火情应对预案。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Teks UN 38.3 dan aturan pengangkutan Indonesia belum dibaca.",
-    "en": "The UN 38.3 text and Indonesian transport rules were not read.",
-    "zh": "未查阅 UN 38.3 正文和印尼运输法规。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 27,
-   "k": "harga-berfluktuasi",
-   "tema": "usaha",
-   "judul": {
-    "id": "Batasi masa berlaku penawaran harga",
-    "en": "Limit price validity",
-    "zh": "限定报价有效期"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, harga logam dan komponen elektronik naik turun. Tulis masa berlaku penawaran, mata uang, dan rumus penyesuaian harga yang jelas dalam kontrak pasok.",
-    "en": "According to METI material, metal and electronics prices move. State the quote validity, currency and a clear price adjustment formula in the supply contract.",
-    "zh": "据 METI 材料，金属和电子元件价格波动。供货合同应写明报价有效期、币种和清晰的调价公式。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 28,
-   "k": "fasilitas-kek",
-   "tema": "biaya",
-   "judul": {
-    "id": "Fasilitas kepabeanan di KEK",
-    "en": "Customs facilities in special economic zones",
-    "zh": "经济特区关税便利"
-   },
-   "isi": {
-    "id": "Pelaku usaha yang berada dan ditetapkan di Kawasan Ekonomi Khusus (KEK) dapat memperoleh penangguhan bea masuk dan PPN tidak dipungut atas barang tertentu, dengan syarat antara lain memakai sistem persediaan berbasis teknologi informasi. Distributor di luar KEK tidak otomatis mendapatkannya.",
-    "en": "Businesses established in a special economic zone (KEK) can get deferred import duty and VAT not collected on certain goods, subject to conditions such as an IT-based inventory system. Distributors outside a KEK do not get this automatically.",
-    "zh": "在经济特区（KEK）内并获认定的企业，可对特定货物享受关税缓征和增值税不征收，条件包括使用信息化库存系统。区外经销商不自动享受。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut distributor berskala besar; syaratnya status pelaku usaha di KEK, bukan skala. PPnBM tidak diperiksa.",
-    "en": "The material refers to large distributors; the condition is KEK business status, not size. Luxury goods tax was not checked.",
-    "zh": "原材料称大型经销商可用；条件是区内企业身份而非规模。未核实奢侈品税。"
-   },
-   "sumber": [
-    {
-     "nama": "PMK 33/PMK.010/2021, perubahan atas PMK 237/PMK.010/2020 tentang fasilitas KEK",
-     "url": "https://peraturan.bpk.go.id/Details/165336/pmk-no-33pmk0102021",
-     "tanggal": "2021"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 29,
-   "k": "garansi-berjenjang",
-   "tema": "usaha",
-   "judul": {
-    "id": "Selaraskan garansi pabrikan dan EPC",
-    "en": "Align maker and EPC warranties",
-    "zh": "厂商与 EPC 质保衔接"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, samakan periode, cakupan, dan cara klaim garansi pabrikan dengan garansi yang dijanjikan kontraktor kepada pemilik. Catat siapa yang menanggung biaya bongkar pasang dan pengiriman.",
-    "en": "According to METI material, match the period, scope and claim steps of the maker's warranty with what the contractor promises the owner. Record who pays removal, refitting and shipping.",
-    "zh": "据 METI 材料，使厂商质保的期限、范围和索赔流程与承包商对业主的承诺一致，并写明拆装和运输费用由谁承担。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 30,
-   "k": "nomor-seri",
-   "tema": "usaha",
-   "judul": {
-    "id": "Catat semua nomor seri",
-    "en": "Record every serial number",
-    "zh": "记录全部序列号"
-   },
-   "isi": {
-    "id": "Rekam nomor seri modul, inverter, dan baterai beserta posisinya saat pemasangan, lalu serahkan bersama dokumen proyek. IEC 62446-1 mengatur dokumentasi yang diberikan kepada pelanggan PLTS tersambung jaringan. Catatan ini mempermudah audit, klaim asuransi, dan garansi.",
-    "en": "Record serial numbers of modules, inverters and batteries with their positions at installation, and hand them over with the project documents. IEC 62446-1 covers documentation given to customers of grid-connected solar systems. The record helps audits, insurance and warranty claims.",
-    "zh": "安装时记录组件、逆变器、电池的序列号及位置，随项目文件移交。IEC 62446-1 规定了并网光伏系统应交付客户的文件。该记录便于审计、保险和质保索赔。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "IEC 62446-1, pengujian, dokumentasi, dan komisioning PLTS tersambung jaringan",
-     "url": "https://webstore.iec.ch/en/publication/63726",
-     "tanggal": "2018"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 31,
-   "k": "simpan-di-lokasi",
-   "tema": "logistik",
-   "judul": {
-    "id": "Simpan barang di tempat kering",
-    "en": "Store goods somewhere dry",
-    "zh": "现场干燥存放"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, simpan panel, inverter, dan kabel di tempat kering, teduh, tidak tergenang, dan sesuai batas suhu serta susunan dari pabrikan. Jaga kemasan tetap utuh sampai dipasang dan amankan dari pencurian.",
-    "en": "According to METI material, store panels, inverters and cables somewhere dry, shaded and flood-free, within the maker's temperature and stacking limits. Keep packaging intact until installation and secure against theft.",
-    "zh": "据 METI 材料，组件、逆变器和电缆应存放在干燥、遮阴、无积水处，并符合厂商的温度和堆叠限制。安装前保持包装完好并防盗。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 32,
-   "k": "mutu-bos",
-   "tema": "standar",
-   "judul": {
-    "id": "Jangan hemat pada komponen pendukung",
-    "en": "Do not skimp on balance of system",
-    "zh": "勿在配套部件上省钱"
-   },
-   "isi": {
-    "id": "Kabel surya, combiner box, baut, dan dudukan bekerja selama bertahun-tahun di bawah panas dan hujan. Untuk kabel sisi DC, minta produk yang diuji menurut IEC 62930. Bandingkan spesifikasi, bukan hanya harga.",
-    "en": "PV cables, combiner boxes, bolts and mounts work for years under heat and rain. For DC-side cables, ask for products tested to IEC 62930. Compare specifications, not only price.",
-    "zh": "光伏电缆、汇流箱、螺栓和支架要在高温多雨环境中长年工作。直流侧电缆应要求按 IEC 62930 测试的产品。比较规格，而非只比价格。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "IEC 62930:2017, kabel listrik untuk sistem surya",
-     "url": "https://webstore.iec.ch/en/publication/28067",
-     "tanggal": "2017"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 33,
-   "k": "kabel-proteksi",
-   "tema": "standar",
-   "judul": {
-    "id": "Kabel dan proteksi berstandar",
-    "en": "Certified cables and protection",
-    "zh": "合格电缆与保护装置"
-   },
-   "isi": {
-    "id": "IEC 62930 mengatur kabel untuk sisi DC sistem surya sampai 1,5 kV, dan IEC 61643-31 mengatur pelindung surja (SPD) sisi DC. Standar SPD itu tidak mencakup sistem dengan baterai, jadi minta rancangan proteksi tersendiri. Untuk MCB dan kabel AC, periksa SNI atau IEC yang berlaku. Pastikan rating tegangan, arus, dan suhu cocok dengan kondisi tropis di lokasi.",
-    "en": "IEC 62930 covers cables for the DC side of PV systems up to 1.5 kV, and IEC 61643-31 covers DC-side surge protective devices. That SPD standard excludes systems with batteries, so ask for a separate protection design. For breakers and AC cables, check the applicable SNI or IEC. Make sure voltage, current and temperature ratings suit the tropical site.",
-    "zh": "IEC 62930 适用于光伏系统直流侧 1.5 kV 及以下电缆，IEC 61643-31 适用于直流侧浪涌保护器。该浪涌标准不涵盖带电池的系统，应另行要求保护设计。断路器和交流电缆请查适用的 SNI 或 IEC。确认电压、电流、温度额定值适应当地热带环境。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Ruang lingkup IEC 61643-31 mengecualikan PLTS dengan penyimpan energi; batas ini semula tidak disebut.",
-    "en": "The scope of IEC 61643-31 excludes PV systems with energy storage; this limit was not stated before.",
-    "zh": "IEC 61643-31 的适用范围不含带储能的光伏系统；原文未说明此限制。"
-   },
-   "sumber": [
-    {
-     "nama": "IEC 62930:2017, kabel listrik untuk sistem surya",
-     "url": "https://webstore.iec.ch/en/publication/28067",
-     "tanggal": "2017"
+      "k": "usaha",
+      "nama": {
+        "id": "Kontrak dan mitra",
+        "en": "Contracts and partners",
+        "zh": "合同与伙伴"
+      }
     },
     {
-     "nama": "IEC 61643-31:2018, pelindung surja untuk sisi DC PLTS",
-     "url": "https://webstore.iec.ch/en/publication/26931",
-     "tanggal": "2018"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 34,
-   "k": "banyak-pemasok",
-   "tema": "usaha",
-   "judul": {
-    "id": "Siapkan lebih dari satu pemasok",
-    "en": "Keep more than one supplier",
-    "zh": "备有多家供应商"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, siapkan minimal dua pemasok terverifikasi untuk tiap komponen utama. Pastikan pengganti memenuhi SNI, TKDN, dan kecocokan teknis yang sama sebelum dipakai.",
-    "en": "According to METI material, keep at least two verified suppliers for each main component. Make sure the alternative meets the same SNI, TKDN and technical fit before using it.",
-    "zh": "据 METI 材料，每类主要部件至少备两家经核实的供应商。启用替代品前确认其 SNI、TKDN 和技术匹配性相同。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Buka direktori organisasi",
-      "en": "Open the organisation directory",
-      "zh": "打开机构名录"
-     },
-     "href": "/direktori"
-    }
-   ]
-  },
-  {
-   "n": 35,
-   "k": "limbah-akhir-pakai",
-   "tema": "lingkungan",
-   "judul": {
-    "id": "Siapkan jalur limbah akhir pakai",
-    "en": "Plan end-of-life waste handling",
-    "zh": "规划报废处置"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, pemasok dan importir besar sebaiknya bermitra dengan pengangkut dan pengolah limbah B3 berizin untuk baterai dan komponen elektronik rusak. Tanyakan ke dinas lingkungan hidup cara pelaporan dan pencatatan pengangkutannya.",
-    "en": "According to METI material, large suppliers and importers should partner with licensed hazardous waste (B3) carriers and processors for batteries and damaged electronics. Ask the environment office how transport must be reported and recorded.",
-    "zh": "据 METI 材料，大型供应商和进口商应与持证危险废物（B3）运输和处理单位合作处置电池与损坏电子部件。向环保部门了解运输申报与记录要求。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Sistem Festronik dan SPEED KLH serta status limbah tiap komponen belum diperiksa.",
-    "en": "The ministry's Festronik and SPEED systems and the waste status of each component were not checked.",
-    "zh": "未核实环境部 Festronik 与 SPEED 系统及各部件的废物类别。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 36,
-   "k": "sbu-iujptl",
-   "tema": "izin",
-   "judul": {
-    "id": "Kontraktor wajib punya izin dan sertifikat badan usaha",
-    "en": "Contractors need a licence and business certificate",
-    "zh": "承包商须持许可与企业资质"
-   },
-   "isi": {
-    "id": "Jasa penunjang tenaga listrik, termasuk pembangunan dan pemasangan instalasi, memerlukan perizinan berusaha (IUJPTL) dan sertifikat badan usaha (SBUJPTL) sesuai bidangnya. Instalasi yang baru dipasang juga harus punya Sertifikat Laik Operasi (SLO). Minta nomor izin dan cek masa berlakunya sebelum kontrak.",
-    "en": "Electricity support services, including building and installing, need a business licence (IUJPTL) and a business entity certificate (SBUJPTL) for the relevant field. New installations also need an operating feasibility certificate (SLO). Ask for the licence numbers and validity before signing.",
-    "zh": "电力支持服务（含建设安装）需要相应领域的经营许可（IUJPTL）和企业资质证书（SBUJPTL）。新装设施还须取得运行合格证（SLO）。签约前索取许可编号并核对有效期。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2021, pelaksanaan usaha ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/175261",
-     "tanggal": "2021-06-11"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Lihat perizinan",
-      "en": "See licensing",
-      "zh": "查看许可事项"
-     },
-     "href": "/perizinan"
-    }
-   ]
-  },
-  {
-   "n": 37,
-   "k": "skttk",
-   "tema": "izin",
-   "judul": {
-    "id": "Tenaga teknik harus bersertifikat kompetensi",
-    "en": "Technical staff need competency certificates",
-    "zh": "技术人员须持能力证书"
-   },
-   "isi": {
-    "id": "Penanggung jawab teknik dan tenaga teknik badan usaha jasa penunjang tenaga listrik harus memiliki sertifikat kompetensi tenaga teknik ketenagalistrikan sesuai bidangnya. SKTTK sebenarnya nama standar kompetensinya. Minta salinan sertifikat, lalu cek nomornya di layanan SIUJANG Gatrik ESDM.",
-    "en": "The technical person in charge and technical staff of an electricity support business must hold an electrical technician competency certificate for their field. SKTTK is actually the name of the competency standard. Ask for certificate copies and check the numbers on the ministry's SIUJANG service.",
-    "zh": "电力支持服务企业的技术负责人和技术人员须持有相应领域的电力技术人员能力证书。SKTTK 实为能力标准名称。索取证书副本，并在能源部 SIUJANG 系统核对编号。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut SKTTK sebagai sertifikat dan mencakup seluruh pengawas. SKTTK adalah standar kompetensi. Aturan yang dibaca menyebut penanggung jawab teknik dan tenaga teknik; pendaftaran di SIUJANG belum diperiksa.",
-    "en": "The material calls SKTTK a certificate and covers all supervisors. SKTTK is a competency standard. The text read names the technical person in charge and technical staff; SIUJANG registration was not checked.",
-    "zh": "原材料将 SKTTK 当作证书并称适用于所有监理人员。SKTTK 实为能力标准。所读条文指技术负责人和技术人员；SIUJANG 登记未核实。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 11/2021, pelaksanaan usaha ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/175261",
-     "tanggal": "2021-06-11"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Lihat kerja dan kompetensi",
-      "en": "See jobs and skills",
-      "zh": "查看就业与技能"
-     },
-     "href": "/kerja"
-    }
-   ]
-  },
-  {
-   "n": 38,
-   "k": "sbu-konstruksi-vs-listrik",
-   "tema": "izin",
-   "judul": {
-    "id": "Bedakan SBU konstruksi dan SBUJPTL",
-    "en": "Construction SBU differs from electricity SBU",
-    "zh": "区分建筑与电力资质"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, SBU konstruksi dicek di layanan LPJK Kementerian Pekerjaan Umum, sedangkan SBUJPTL ketenagalistrikan dicek di siujang.esdm.go.id. Keduanya tidak saling menggantikan, jadi periksa yang sesuai lingkup kerja.",
-    "en": "According to METI material, the construction certificate is checked with the LPJK service of the Public Works Ministry, while the electricity certificate is checked at siujang.esdm.go.id. One does not replace the other, so check what matches the scope.",
-    "zh": "据 METI 材料，建筑资质在公共工程部 LPJK 系统查询，电力资质在 siujang.esdm.go.id 查询。二者不可互相替代，应按工作范围核对。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Alamat layanan cek belum dibuka saat pemeriksaan.",
-    "en": "The lookup services were not opened during checking.",
-    "zh": "查询系统在核查时未打开。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 39,
-   "k": "nidi-slo",
-   "tema": "izin",
-   "judul": {
-    "id": "Periksa keaslian NIDI dan SLO",
-    "en": "Verify NIDI and SLO documents",
-    "zh": "核验 NIDI 与 SLO"
-   },
-   "isi": {
-    "id": "SLO wajib untuk instalasi tenaga listrik. Menurut bahan METI, pastikan juga Nomor Identitas Instalasi (NIDI) terbit dari instalatur resmi dan SLO dari lembaga inspeksi resmi. Pindai QR Code dan pastikan tautannya menuju domain pemerintah berakhiran go.id sebelum membayar tahap akhir.",
-    "en": "An SLO is mandatory for electrical installations. According to METI material, also make sure the installation ID (NIDI) comes from a registered installer and the SLO from an accredited inspection body. Scan the QR code and check it leads to a go.id government domain before the final payment.",
-    "zh": "电气装置必须取得 SLO。据 METI 材料，还应确认装置识别号（NIDI）由正规安装商办理、SLO 由正规检验机构签发。支付尾款前扫描二维码，确认链接指向 go.id 政府域名。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Hanya kewajiban SLO yang terbaca. Ketentuan NIDI dan QR belum diperiksa.",
-    "en": "Only the SLO requirement was read. NIDI and QR rules were not checked.",
-    "zh": "仅核实 SLO 要求。NIDI 与二维码规定未核查。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 40,
-   "k": "lapor-tkdn",
-   "tema": "tkdn",
-   "judul": {
-    "id": "Siapkan rekap TKDN untuk PLN",
-    "en": "Prepare local content records for PLN",
-    "zh": "为 PLN 准备本地成分记录"
-   },
-   "isi": {
-    "id": "Perpres 112/2022 mewajibkan PLN melaporkan kemajuan pembangunan dan capaian produk dalam negeri pembangkit energi terbarukan kepada Menteri ESDM setiap 6 bulan sampai operasi komersial. Permen ESDM 11/2024 juga mensyaratkan verifikasi TKDN sebelum serah terima proyek. Kumpulkan dokumen asal barang dan jasa sejak awal.",
-    "en": "Presidential Regulation 112/2022 requires PLN to report construction progress and domestic content of renewable plants to the Energy Minister every 6 months until commercial operation. Permen ESDM 11/2024 also requires local content verification before project handover. Collect origin documents for goods and services from the start.",
-    "zh": "第 112/2022 号总统条例要求 PLN 在商业运行前每 6 个月向能源部长报告可再生能源电站建设进度和国产成分。Permen ESDM 11/2024 还要求项目移交前完成本地成分核验。应从一开始收集货物与服务来源文件。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Kewajiban laporan 6 bulan ada pada PLN (Perpres 112/2022), bukan kewajiban kontraktor; rekap dari kontraktor bergantung pada kontrak.",
-    "en": "The 6-monthly report is PLN's duty under Perpres 112/2022, not the contractor's; contractor records depend on the contract.",
-    "zh": "半年报是 PLN 依第 112/2022 号总统条例承担的义务，非承包商义务；承包商记录依合同约定。"
-   },
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022, percepatan energi terbarukan",
-     "url": "https://peraturan.bpk.go.id/Details/225308",
-     "tanggal": "2022-09-13"
+      "k": "biaya",
+      "nama": {
+        "id": "Bea, fasilitas, dan harga",
+        "en": "Duties, facilities and prices",
+        "zh": "关税、便利与价格"
+      }
     },
     {
-     "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
-     "url": "https://peraturan.bpk.go.id/Details/296563",
-     "tanggal": "2024-07-30"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 41,
-   "k": "k3-ketinggian",
-   "tema": "lingkungan",
-   "judul": {
-    "id": "Keselamatan kerja di ketinggian",
-    "en": "Safety for work at height",
-    "zh": "高处作业安全"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, terapkan rencana K3 untuk pekerjaan atap dan listrik: pelindung jatuh, pemutusan sumber DC, alat pelindung diri, dan pekerja yang terlatih. Ikuti juga aturan keselamatan milik kawasan industri tempat proyek.",
-    "en": "According to METI material, apply a safety plan for roof and electrical work: fall protection, DC isolation, protective equipment and trained workers. Also follow the safety rules of the industrial site.",
-    "zh": "据 METI 材料，为屋顶和电气作业制定安全计划：防坠落、直流隔离、个人防护装备和培训人员，并遵守所在工业区安全规定。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Aturan K3 ketinggian Indonesia belum dibaca.",
-    "en": "Indonesian work-at-height rules were not read.",
-    "zh": "未查阅印尼高处作业法规。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 42,
-   "k": "komisioning",
-   "tema": "lingkungan",
-   "judul": {
-    "id": "Komisioning terdokumentasi sebelum serah terima",
-    "en": "Documented commissioning before handover",
-    "zh": "移交前完成书面调试"
-   },
-   "isi": {
-    "id": "Pakai IEC 62446-1 sebagai acuan inspeksi, uji komisioning, dan dokumen PLTS tersambung jaringan. Uji antara lain pembumian, isolasi kabel, dan proteksi. Bila sistem dibatasi tidak mengekspor listrik, uji juga fungsi itu dan simpan hasilnya.",
-    "en": "Use IEC 62446-1 as the reference for inspection, commissioning tests and documents of grid-connected PV. Test earthing, cable insulation and protection among others. If the system is set not to export power, test that function too and keep the results.",
-    "zh": "以 IEC 62446-1 作为并网光伏检查、调试试验和文件的依据。试验包括接地、电缆绝缘和保护装置等。若系统设定不向电网送电，也应测试该功能并保存结果。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "IEC 62446-1, pengujian, dokumentasi, dan komisioning PLTS tersambung jaringan",
-     "url": "https://webstore.iec.ch/en/publication/63726",
-     "tanggal": "2018"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Lihat energi surya",
-      "en": "See solar energy",
-      "zh": "查看太阳能"
-     },
-     "href": "/surya"
-    }
-   ]
-  },
-  {
-   "n": 43,
-   "k": "bebas-bea-masuk",
-   "tema": "biaya",
-   "judul": {
-    "id": "Cek syarat pembebasan bea masuk sebelum memesan",
-    "en": "Check duty exemption terms before ordering",
-    "zh": "订货前核对关税减免条件"
-   },
-   "isi": {
-    "id": "PMK 66/PMK.010/2015 memberi pembebasan bea masuk barang modal pembangkit untuk kepentingan umum: PLN, pemilik wilayah usaha, atau pembangkit yang seluruh listriknya dibeli mereka. Barangnya belum dibuat di dalam negeri, atau belum cukup spesifikasi atau jumlahnya. Keputusan tidak berlaku surut, jadi ajukan sebelum impor dan cek aturan terbaru.",
-    "en": "PMK 66/PMK.010/2015 exempts capital goods for public power plants from import duty: PLN, business area holders, or plants selling all their power to them. The goods must not be made locally, or fall short in specification or quantity. Approval is not retroactive, so apply before importing and check the latest rule.",
-    "zh": "PMK 66/PMK.010/2015 对公共供电电厂的资本货物免征进口关税：适用于 PLN、供电营业区持有者，或全部电量售予二者的电厂。货物须为国内未生产，或规格、数量不足。批准不溯及既往，应在进口前申请并核对最新规定。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan tidak menyebut batas kepentingan umum. Suku cadang, transmisi, dan distribusi tidak termasuk. PPN impor dan kemungkinan perubahan aturan tidak diperiksa.",
-    "en": "The material omits the public-supply limit. Spare parts, transmission and distribution are excluded. Import VAT and possible later amendments were not checked.",
-    "zh": "原材料未提公共供电限制。备件、输电和配电不在范围内。进口增值税及后续修订未核实。"
-   },
-   "sumber": [
-    {
-     "nama": "PMK 66/PMK.010/2015, bea masuk barang modal pembangkit",
-     "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015",
-     "tanggal": "2015-03-27"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cari aturan insentif",
-      "en": "Look up incentive rules",
-      "zh": "查阅激励法规"
-     },
-     "href": "/regulasi"
-    }
-   ]
-  },
-  {
-   "n": 44,
-   "k": "subkontrak",
-   "tema": "usaha",
-   "judul": {
-    "id": "Kendalikan subkontraktor pemasangan",
-    "en": "Control installation subcontractors",
-    "zh": "管控安装分包"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, bila pekerjaan atap atau listrik disubkontrakkan, pastikan tim lokal punya sertifikat kompetensi, perlindungan K3, dan kewajiban mutu yang sama. Tulis bahwa tanggung jawab tetap pada kontraktor utama.",
-    "en": "According to METI material, if roof or electrical work is subcontracted, make sure the local team has equal competency certificates, safety protection and quality duties. State that the main contractor remains responsible.",
-    "zh": "据 METI 材料，屋顶或电气工作分包时，确保本地团队具备同等能力证书、安全保障和质量义务，并写明总承包商仍负责。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 45,
-   "k": "dudukan-atap",
-   "tema": "standar",
-   "judul": {
-    "id": "Sesuaikan dudukan dengan jenis atap",
-    "en": "Match mounting to the roof type",
-    "zh": "支架须匹配屋面类型"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, pilih dudukan sesuai jenis atap, misalnya genteng, metal, atau beton. Periksa kekuatan struktur, beban angin, dan cara menutup lubang agar tidak bocor. Minta perhitungan tertulis untuk atap besar.",
-    "en": "According to METI material, choose mounting for the roof type, such as tile, metal or concrete. Check structural strength, wind load and how penetrations are sealed. Ask for written calculations for large roofs.",
-    "zh": "据 METI 材料，按屋面类型（瓦、金属、混凝土）选择支架。检查结构强度、风荷载和穿孔防水。大型屋面应要求书面计算书。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Buka kalkulator",
-      "en": "Open calculators",
-      "zh": "打开计算工具"
-     },
-     "href": "/alat"
-    }
-   ]
-  },
-  {
-   "n": 46,
-   "k": "tender-pln",
-   "tema": "usaha",
-   "judul": {
-    "id": "Tender PLN: jaga dokumen tetap berlaku",
-    "en": "PLN tenders: keep documents valid",
-    "zh": "PLN 招标：保持文件有效"
-   },
-   "isi": {
-    "id": "Perpres 112/2022 membatasi proses pemilihan langsung sampai tanda tangan perjanjian jual beli listrik paling lama 180 hari kalender, dan penunjukan langsung 90 hari. Itu batas proses, bukan tenggat menyerahkan dokumen: ikuti jadwal dalam dokumen pengadaan dan pastikan pajak, SBUJPTL, serta dokumen teknis masih berlaku.",
-    "en": "Perpres 112/2022 caps direct selection, up to signing of the power purchase agreement, at 180 calendar days and direct appointment at 90 days. That is a process limit, not your submission deadline: follow the tender schedule and keep tax, SBUJPTL and technical documents valid.",
-    "zh": "第 112/2022 号总统条例规定直接遴选至签署购电协议最长 180 个日历日，直接指定最长 90 日。这是流程时限，并非您提交文件的截止日：应按招标文件日程执行，并确保税务、SBUJPTL 和技术文件有效。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut batas waktu 180 hari seolah tenggat bagi peserta.",
-    "en": "The material presents 180 days as a deadline for bidders.",
-    "zh": "原材料将 180 日当作投标人的截止期限。"
-   },
-   "sumber": [
-    {
-     "nama": "Perpres 112/2022, percepatan energi terbarukan",
-     "url": "https://peraturan.bpk.go.id/Details/225308",
-     "tanggal": "2022-09-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Lihat lelang",
-      "en": "See tenders",
-      "zh": "查看招标"
-     },
-     "href": "/lelang"
-    }
-   ]
-  },
-  {
-   "n": 47,
-   "k": "harga-terlalu-murah",
-   "tema": "biaya",
-   "judul": {
-    "id": "Curigai harga yang terlalu murah",
-    "en": "Be wary of very low prices",
-    "zh": "警惕过低报价"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, harga jauh di bawah kisaran pasar sering berarti komponen pendukung atau proteksi diturunkan, atau biaya izin diabaikan. Bandingkan beberapa penawaran dengan daftar spesifikasi yang sama.",
-    "en": "According to METI material, a price far below market often means cheaper balance of system or protection, or missing permit costs. Compare several quotes against the same specification.",
-    "zh": "据 METI 材料，远低于市场的报价常意味着配套或保护部件降级，或漏计许可费用。应按同一规格比较多家报价。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Saran praktik dari bahan, belum ada sumber resmi yang dibaca.",
-    "en": "Practical advice from the material; no official source read.",
-    "zh": "原材料中的实务建议，未查到官方来源。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung perkiraan biaya",
-      "en": "Estimate costs",
-      "zh": "估算成本"
-     },
-     "href": "/alat"
-    }
-   ]
-  },
-  {
-   "n": 48,
-   "k": "kepatuhan-lingkungan",
-   "tema": "lingkungan",
-   "judul": {
-    "id": "Kewajiban lingkungan di lokasi proyek",
-    "en": "Site environmental duties",
-    "zh": "项目所在地环境义务"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, kontraktor perlu mengikuti dokumen lingkungan yang melekat pada lokasi, misalnya RKL-RPL di kawasan industri atau KEK. Minta salinannya, catat kewajiban pengelolaan limbah, dan simpan bukti pelaksanaannya.",
-    "en": "According to METI material, contractors should follow the environmental documents of the site, such as the RKL-RPL management and monitoring plans in industrial estates or KEK. Get a copy, note waste duties and keep evidence.",
-    "zh": "据 METI 材料，承包商应遵守项目所在地的环境文件，如工业区或 KEK 的 RKL-RPL（环境管理与监测计划）。索取副本，记录废物义务并保存执行证据。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Aturan lingkungan terkait belum dibaca untuk poin ini.",
-    "en": "The related environmental rules were not read for this point.",
-    "zh": "此项未查阅相关环境法规。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 49,
-   "k": "temu-bisnis",
-   "tema": "usaha",
-   "judul": {
-    "id": "Temukan mitra lewat direktori dan acara",
-    "en": "Find partners through directory and events",
-    "zh": "通过名录与活动寻找伙伴"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, pemasok dan kontraktor dapat memakai direktori dan acara di platform METI untuk mencari pengembang proyek dan pemilik pabrik, serta membaca rencana RUPTL 2025 sampai 2034. Verifikasi sendiri setiap calon mitra sebelum bertransaksi.",
-    "en": "According to METI material, suppliers and contractors can use the METI platform's directory and events to find project developers and factory owners, and read the RUPTL 2025 to 2034 plan. Verify every partner yourself before trading.",
-    "zh": "据 METI 材料，供应商和承包商可利用 METI 平台的名录和活动寻找项目开发商与工厂业主，并查阅 RUPTL 2025 至 2034 规划。交易前请自行核实每位伙伴。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Bahan menyebut direktori terverifikasi dan forum METI dan AESI; status verifikasi dan kerja sama itu belum dipastikan.",
-    "en": "The material mentions a verified directory and a METI and AESI forum; neither was confirmed.",
-    "zh": "原材料称有经核实名录及 METI 与 AESI 论坛，均未确认。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Buka direktori organisasi",
-      "en": "Open the organisation directory",
-      "zh": "打开机构名录"
-     },
-     "href": "/direktori"
+      "k": "izin",
+      "nama": {
+        "id": "Perizinan kontraktor",
+        "en": "Contractor licensing",
+        "zh": "承包商许可"
+      }
     },
     {
-     "label": {
-      "id": "Lihat proyek",
-      "en": "See projects",
-      "zh": "查看项目"
-     },
-     "href": "/proyek"
+      "k": "lingkungan",
+      "nama": {
+        "id": "Keselamatan dan lingkungan",
+        "en": "Safety and environment",
+        "zh": "安全与环境"
+      }
     }
-   ]
-  },
-  {
-   "n": 50,
-   "k": "data-katalog",
-   "tema": "usaha",
-   "judul": {
-    "id": "Data yang sebaiknya dilampirkan per produk",
-    "en": "Data to attach to each product",
-    "zh": "每个产品应附的信息"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, saat menawarkan atau mendaftarkan produk, lampirkan tautan datasheet resmi, nomor SPPT-SNI aktif, nilai dan masa berlaku TKDN, lokasi pabrik, garansi produk dan kinerja, serta kontak pusat servis di Indonesia.",
-    "en": "According to METI material, when offering or listing a product, attach the official datasheet link, active SPPT-SNI number, TKDN value and validity, factory location, product and performance warranties, and the Indonesian service contact.",
-    "zh": "据 METI 材料，推介或登记产品时应附官方规格书链接、有效 SPPT-SNI 编号、TKDN 值及有效期、工厂地址、产品与性能质保及印尼服务中心联系方式。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Usulan standar isian; belum menjadi ketentuan yang berlaku di platform.",
-    "en": "A proposed data standard, not yet a platform rule.",
-    "zh": "拟议的填报标准，尚非平台现行规定。"
-   },
-   "sumber": [],
-   "tautan": []
-  }
- ],
- "tabel": [
-  {
-   "judul": {
-    "id": "Pabrikan modul surya lokal yang disebut bahan",
-    "en": "Local module makers named in the material",
-    "zh": "材料提及的本土组件厂商"
-   },
-   "kolom": [
+  ],
+  "butir": [
     {
-     "id": "Perusahaan",
-     "en": "Company",
-     "zh": "企业"
+      "n": 1,
+      "k": "sni-modul-wajib",
+      "tema": "standar",
+      "judul": {
+        "id": "SNI wajib untuk modul surya silikon kristalin",
+        "en": "Mandatory SNI for crystalline silicon modules",
+        "zh": "晶硅光伏组件强制性 SNI"
+      },
+      "isi": {
+        "id": "Menurut Permen ESDM 2/2021, modul silikon kristalin lokal dan impor (HS ex. 8541.40.22) yang beredar wajib memenuhi SNI IEC 61215-1:2016, 61215-2:2016, dan 61215-1-1:2016. Cocokkan ketiga nomor itu di sertifikat sebelum membeli. Modul yang sudah dipakai sebelum aturan berlaku tidak diwajibkan.",
+        "en": "Under Permen ESDM 2/2021 (an Energy Ministry regulation), local and imported crystalline silicon modules (HS ex. 8541.40.22) on the market must meet SNI IEC 61215-1:2016, 61215-2:2016 and 61215-1-1:2016. Match these three numbers on the certificate before buying. Modules already in use before the rule are exempt.",
+        "zh": "根据 Permen ESDM 2/2021（能源部条例），市场上的国产和进口晶硅组件（HS ex. 8541.40.22）必须符合 SNI IEC 61215-1:2016、61215-2:2016 和 61215-1-1:2016。采购前请在证书上核对这三个编号。条例实施前已投入使用的组件不受此限。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+          "tanggal": "2021-01-07"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari aturannya",
+            "en": "Look up the rule",
+            "zh": "查阅法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
     },
     {
-     "id": "Kota",
-     "en": "City",
-     "zh": "城市"
+      "n": 2,
+      "k": "sppt-sni",
+      "tema": "standar",
+      "judul": {
+        "id": "SPPT-SNI dari LSPro terakreditasi",
+        "en": "SPPT-SNI from an accredited certification body",
+        "zh": "须由认可认证机构签发 SPPT-SNI"
+      },
+      "isi": {
+        "id": "Produsen dan importir wajib memiliki Sertifikat Produk Penggunaan Tanda SNI (SPPT-SNI) untuk membubuhkan Tanda SNI. Ajukan ke Lembaga Sertifikasi Produk (LSPro) yang diakreditasi Komite Akreditasi Nasional (KAN). Importir yang dimaksud adalah perwakilan resmi produsen luar negeri.",
+        "en": "Producers and importers need an SPPT-SNI (product certificate for using the SNI mark) before affixing the mark. Apply to a product certification body (LSPro) accredited by KAN, the national accreditation committee. An importer here means the official representative of a foreign producer.",
+        "zh": "生产商和进口商须取得 SPPT-SNI（SNI 标志使用产品证书）方可加贴标志。向经 KAN（国家认可委员会）认可的产品认证机构（LSPro）申请。此处的进口商指国外生产商的官方代表。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+          "tanggal": "2021-01-07"
+        }
+      ],
+      "tautan": []
     },
     {
-     "id": "Kapasitas tercatat",
-     "en": "Recorded capacity",
-     "zh": "记录产能"
+      "n": 3,
+      "k": "tanda-sni",
+      "tema": "standar",
+      "judul": {
+        "id": "Tanda SNI pada setiap modul",
+        "en": "SNI mark on every module",
+        "zh": "每块组件须有 SNI 标志"
+      },
+      "isi": {
+        "id": "Tanda SNI wajib dibubuhkan di setiap modul, di tempat yang mudah dibaca, dengan cara penandaan yang tidak mudah hilang. Saat barang datang, periksa tanda itu pada modulnya, bukan hanya di kardus.",
+        "en": "Every module must carry the SNI mark in an easily readable place, applied so that it does not easily come off. On delivery, check the mark on the module itself, not only on the carton.",
+        "zh": "每块组件都须在易于辨读处加贴 SNI 标志，且标记方式不易脱落。到货时请检查组件本体上的标志，而不仅是外箱。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut aturan BSN dan kata permanen. Rumusan yang dibaca ada di Permen ESDM 2/2021: mudah dibaca dan tidak mudah hilang.",
+        "en": "The material cites BSN rules and 'permanent'. The text read is Permen ESDM 2/2021: easily readable and not easily removed.",
+        "zh": "原材料称依 BSN 规则并用“永久”一词。实际查阅的条文见 Permen ESDM 2/2021：易于辨读、不易脱落。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+          "tanggal": "2021-01-07"
+        }
+      ],
+      "tautan": []
     },
     {
-     "id": "TKDN tercatat",
-     "en": "Recorded local content",
-     "zh": "记录本地成分"
+      "n": 4,
+      "k": "pengecualian-sampel",
+      "tema": "standar",
+      "judul": {
+        "id": "Pengecualian SNI untuk sampel uji dan riset",
+        "en": "SNI exemption for test and research samples",
+        "zh": "检测与研发样品可豁免"
+      },
+      "isi": {
+        "id": "Modul untuk sampel uji penerbitan SPPT-SNI atau penelitian dan pengembangan boleh tanpa Tanda SNI bila punya surat pengecualian. Ajukan ke Menteri ESDM lewat Direktur Jenderal sebelum pengujian dimulai. Keputusan paling lambat 5 hari kerja sejak permohonan lengkap.",
+        "en": "Modules used as SPPT-SNI test samples or for research and development may go without the mark if they hold an exemption letter. Apply to the Energy Minister through the Director General before testing starts. A decision is due within 5 working days of a complete application.",
+        "zh": "用于 SPPT-SNI 认证检测或研发的组件，持豁免函可不加贴标志。须在检测开始前经总司长向能源部长申请。材料齐全后最迟 5 个工作日作出决定。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2021, penerapan standar kualitas modul fotovoltaik silikon kristalin",
+          "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+          "tanggal": "2021-01-07"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 5,
+      "k": "tkdn-dasar",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Dasar TKDN ketenagalistrikan dan siapa yang terikat",
+        "en": "Local content basis and who is bound",
+        "zh": "电力本地成分依据及适用范围"
+      },
+      "isi": {
+        "id": "Permen ESDM 11/2024 mewajibkan produk dalam negeri untuk pembangkit energi terbarukan (PLTA, PLTP, PLTS, PLTB, PLTBm, PLTBg, PLTSa), transmisi, distribusi, dan gardu induk yang dibangun untuk kepentingan umum, misalnya berdana negara, kerja sama pemerintah, atau mengusahakan sumber daya milik negara. Periksa dulu apakah proyek Anda masuk cakupan itu.",
+        "en": "Permen ESDM 11/2024 requires domestic products for renewable plants (hydro, geothermal, solar, wind, biomass, biogas, waste), transmission, distribution and substations built for public supply, such as state-funded projects, government partnerships or use of state-controlled resources. Check first whether your project is covered.",
+        "zh": "Permen ESDM 11/2024 要求为公共供电建设的可再生能源电站（水电、地热、光伏、风电、生物质、沼气、垃圾发电）以及输电、配电和变电站使用国产产品，例如国家出资、政府合作或开发国家所有资源的项目。请先确认您的项目是否在范围内。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan tidak menyebut batas cakupan: aturan ini untuk penyediaan tenaga listrik bagi kepentingan umum, bukan semua pemasangan swasta.",
+        "en": "The material omits the scope limit: the rule concerns public electricity supply, not every private installation.",
+        "zh": "原材料未提适用范围限制：该条例针对公共供电，而非所有私人安装项目。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/296563",
+          "tanggal": "2024-07-30"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari aturannya",
+            "en": "Look up the rule",
+            "zh": "查阅法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "k": "buku-apresiasi",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Wajib merujuk Buku Apresiasi Produk Dalam Negeri",
+        "en": "Use the domestic product reference book",
+        "zh": "须使用国产产品评价手册"
+      },
+      "isi": {
+        "id": "Pasal 6 Permen ESDM 11/2024 mewajibkan pengadaan memakai buku apresiasi produk dalam negeri: daftar barang yang diwajibkan, dimaksimalkan, dan diberdayakan, daftar penyedia jasa, serta kemampuan produsen. Bila buku belum tersedia, pakai daftar produk dalam negeri dari Kementerian Perindustrian.",
+        "en": "Article 6 of Permen ESDM 11/2024 requires procurement to use the domestic product reference book: goods listed as mandatory, to be maximised or to be empowered, service providers, and producer capacity. If the book is not yet available, use the Industry Ministry's domestic product list.",
+        "zh": "Permen ESDM 11/2024 第 6 条要求采购使用国产产品评价手册：列明必须使用、优先使用和扶持的货物清单、服务商清单及生产商能力。手册未发布时，使用工业部的国产产品清单。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/296563",
+          "tanggal": "2024-07-30"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 7,
+      "k": "cabut-tkdn-lama",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Aturan TKDN lama sudah dicabut",
+        "en": "Old local content rules are revoked",
+        "zh": "旧本地成分规定已废止"
+      },
+      "isi": {
+        "id": "Permenperin 33/2024 mencabut Permenperin 54/2012 tentang produk dalam negeri ketenagalistrikan. Permenperin 34/2024, berlaku 31 Juli 2024, mengatur cara hitung TKDN modul surya dan mencabut Permenperin 04/2017. Pastikan dokumen penawaran tidak lagi mengutip aturan yang dicabut.",
+        "en": "Permenperin 33/2024 (Industry Ministry) revoked Permenperin 54/2012 on domestic products in electricity. Permenperin 34/2024, in force from 31 July 2024, sets the local content calculation for solar modules and revoked Permenperin 04/2017. Make sure your bid documents no longer cite revoked rules.",
+        "zh": "Permenperin 33/2024（工业部条例）废止了关于电力国产产品的 Permenperin 54/2012。2024 年 7 月 31 日生效的 Permenperin 34/2024 规定光伏组件本地成分计算方法，并废止 Permenperin 04/2017。请确认投标文件不再引用已废止条例。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permenperin 33/2024",
+          "url": "https://peraturan.bpk.go.id/Details/296084",
+          "tanggal": "2024-07-31"
+        },
+        {
+          "nama": "Permenperin 34/2024, penghitungan TKDN modul surya",
+          "url": "https://peraturan.bpk.go.id/Details/296131",
+          "tanggal": "2024-07-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari aturannya",
+            "en": "Look up the rule",
+            "zh": "查阅法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "k": "relaksasi-plts",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Relaksasi TKDN PLTS sudah berakhir",
+        "en": "The solar local content relaxation has ended",
+        "zh": "光伏本地成分放宽期已结束"
+      },
+      "isi": {
+        "id": "Relaksasi hanya untuk PLTS dengan perjanjian jual beli listrik paling lambat 31 Desember 2024 dan rencana operasi paling lambat 30 Juni 2026. Impor modul utuh dalam relaksasi berlaku sampai 30 Juni 2025, dan produksi sesuai TKDN harus selesai paling lambat 31 Desember 2025. Untuk proyek baru, anggap TKDN berlaku penuh.",
+        "en": "The relaxation only covered solar projects with a power purchase agreement signed by 31 December 2024 and planned operation by 30 June 2026. Imports of complete modules under it ran until 30 June 2025, and module production meeting local content had to be completed by 31 December 2025. For new projects, assume local content applies in full.",
+        "zh": "放宽仅适用于 2024 年 12 月 31 日前签署购电协议、计划 2026 年 6 月 30 日前投运的光伏项目。放宽项下整件组件进口至 2025 年 6 月 30 日止，符合本地成分要求的组件生产须在 2025 年 12 月 31 日前完成。新项目应按本地成分全面适用处理。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menghilangkan syarat tanggal perjanjian jual beli listrik dan rencana operasi.",
+        "en": "The material drops the conditions on the power purchase agreement date and planned operation.",
+        "zh": "原材料遗漏了购电协议签署日期和计划投运日期两项条件。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/296563",
+          "tanggal": "2024-07-30"
+        },
+        {
+          "nama": "Kementerian ESDM, Beri Relaksasi TKDN PLTS, Ini Batas Waktunya",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/beri-relaksasi-tkdn-plts-ini-batas-waktunya",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 9,
+      "k": "daftar-hitam",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Siapa yang kena daftar hitam, siapa kena sanksi lain",
+        "en": "Who is blacklisted and who faces other penalties",
+        "zh": "谁会被列入黑名单，谁受其他处罚"
+      },
+      "isi": {
+        "id": "Daftar hitam diberikan kepada perusahaan industri modul surya yang gagal memenuhi komitmen dalam masa relaksasi (Pasal 19). Pengguna barang dan jasa, yaitu pemegang izin penyediaan listrik untuk kepentingan umum, yang tidak memenuhi TKDN gabungan dikenai peringatan, penghentian sementara, denda, atau pencabutan izin (Pasal 12).",
+        "en": "Blacklisting applies to solar module makers that fail their commitments under the relaxation (Article 19). Users of goods and services, meaning holders of public electricity supply licences, that miss the combined local content minimum face warnings, suspension, fines or licence revocation (Article 12).",
+        "zh": "黑名单针对未履行放宽期承诺的光伏组件生产企业（第 19 条）。货物与服务使用方（即公共供电许可持有者）未达综合本地成分下限的，面临警告、暂停、罚款或吊销许可（第 12 条）。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut pengguna barang dan jasa juga kena daftar hitam. Teks aturan memisahkan keduanya.",
+        "en": "The material says users are also blacklisted. The regulation separates the two.",
+        "zh": "原材料称使用方也会列入黑名单，条例对两者作了区分。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/296563",
+          "tanggal": "2024-07-30"
+        },
+        {
+          "nama": "Kementerian ESDM, Beri Relaksasi TKDN PLTS, Ini Batas Waktunya",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/beri-relaksasi-tkdn-plts-ini-batas-waktunya",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 10,
+      "k": "empat-cek-tkdn",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Empat hal yang dicek pada sertifikat TKDN",
+        "en": "Four checks on a local content certificate",
+        "zh": "本地成分证书的四项核查"
+      },
+      "isi": {
+        "id": "Menurut bahan METI, sebelum membeli modul cocokkan model atau seri, masa berlaku sampai tanggal serah terima, lokasi pabrik dengan dokumen pengapalan, serta daftar komponen dan negara asal. Menurut Permenperin 35/2025, nilai TKDN pada sertifikat berlaku 5 tahun sejak terbit. Sertifikat modul surya dari Permenperin 34/2024 tetap berlaku sampai masanya habis.",
+        "en": "According to METI material, before buying modules match the model or series, validity up to handover, factory location against shipping documents, and the component and origin list. Under Permenperin 35/2025 (industry ministry rule), the TKDN value on a certificate is valid for 5 years from issue. Solar module certificates issued under Permenperin 34/2024 stay valid until they expire.",
+        "zh": "据 METI 材料，采购组件前应核对型号系列、有效期是否覆盖移交日期、证书工厂地址与装运单据是否一致，以及部件与原产国清单。根据 Permenperin 35/2025，证书所载 TKDN 值自签发起 5 年有效。依 Permenperin 34/2024 签发的光伏组件证书在到期前继续有效。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Masa berlaku dan aturan peralihan dibaca di Pasal 45 dan Pasal 72. Empat titik periksa tetap saran praktik, bukan kewajiban dari aturan itu.",
+        "en": "Validity and transition rules were read in Articles 45 and 72. The four checks remain practical advice, not duties under that rule.",
+        "zh": "有效期与过渡规定见第 45 条和第 72 条。四项核查仍为实务建议，并非该规定的义务。"
+      },
+      "sumber": [
+        {
+          "nama": "Permenperin 35/2025, ketentuan dan tata cara sertifikasi TKDN",
+          "url": "https://peraturan.bpk.go.id/Details/333003/permenperin-no-35-tahun-2025",
+          "tanggal": "2025-09-11"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 11,
+      "k": "seri-produk",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Sertifikat berlaku untuk seri yang tertulis saja",
+        "en": "A certificate covers only the listed series",
+        "zh": "证书仅覆盖所列型号"
+      },
+      "isi": {
+        "id": "Sertifikat TKDN mencantumkan jenis, tipe, spesifikasi, dan merek barang. Jangan menganggapnya berlaku untuk tipe atau varian daya lain yang tidak tertulis. Cocokkan tipe di sertifikat TKDN dan SNI dengan tipe di faktur dan label.",
+        "en": "A TKDN certificate lists the kind, type, specification and brand of the goods. Do not assume it covers another type or power variant that is not written on it. Match the type on the TKDN and SNI certificates with the type on the invoice and label.",
+        "zh": "TKDN 证书载明货物的种类、型号、规格和品牌。证书上未列出的其他型号或功率版本，不要默认适用。请将 TKDN 和 SNI 证书上的型号与发票及标签上的型号核对。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Cakupan seri pada sertifikat SNI belum dibaca, jadi bagian SNI adalah saran kehati-hatian.",
+        "en": "How SNI certificates treat product series was not checked, so the SNI part is precautionary advice.",
+        "zh": "未查阅 SNI 证书对产品系列的覆盖规定，因此 SNI 部分仅为谨慎建议。"
+      },
+      "sumber": [
+        {
+          "nama": "Permenperin 35/2025, ketentuan dan tata cara sertifikasi TKDN dan BMP (Pasal 44)",
+          "url": "https://peraturan.bpk.go.id/Details/333003",
+          "tanggal": "2025-09-11"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 12,
+      "k": "inverter-baterai",
+      "tema": "standar",
+      "judul": {
+        "id": "Standar keselamatan inverter dan baterai",
+        "en": "Safety standards for inverters and batteries",
+        "zh": "逆变器与电池安全标准"
+      },
+      "isi": {
+        "id": "Acuan keselamatan yang lazim diminta adalah IEC 62109 untuk inverter dan IEC 62619 untuk baterai. Kabel dan instalasi PLTS atap mengikuti SNI 0225:2020. Status wajib SNI untuk inverter dan baterai belum dipastikan, jadi minta nomor sertifikat dan cocokkan merek serta tipenya.",
+        "en": "The usual safety references are IEC 62109 for inverters and IEC 62619 for batteries. Rooftop solar cables and installation follow SNI 0225:2020. Whether inverters and batteries have a mandatory SNI is not confirmed, so ask for the certificate number and match brand and type.",
+        "zh": "通常要求的安全依据是逆变器 IEC 62109、电池 IEC 62619。屋顶光伏电缆与安装遵循 SNI 0225:2020。逆变器和电池是否有强制 SNI 尚未核实，应索取证书编号并核对品牌和型号。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut kewajiban tanpa nama standar. IEC 62619 dan status wajibnya tidak dipastikan.",
+        "en": "The material states a requirement without naming standards. IEC 62619 and mandatory status were not confirmed.",
+        "zh": "原材料未列标准名称。IEC 62619 及其强制性未经确认。"
+      },
+      "sumber": [
+        {
+          "nama": "IEC 62109-1:2026, keselamatan peralatan konversi daya surya",
+          "url": "https://webstore.iec.ch/en/publication/86154",
+          "tanggal": "2026-11-27"
+        },
+        {
+          "nama": "Permen ESDM 2/2024, PLTS atap",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 13,
+      "k": "peran-mitra",
+      "tema": "usaha",
+      "judul": {
+        "id": "Bedakan distributor, perakit, dan kontraktor EPC",
+        "en": "Tell distributors, assemblers and EPC contractors apart",
+        "zh": "区分经销商、组装商与 EPC 承包商"
+      },
+      "isi": {
+        "id": "Tanyakan peran mitra: importir atau distributor hanya memasok barang, perakit membuat produk, sedangkan kontraktor EPC merancang dan memasang. Pekerjaan jasa ketenagalistrikan memerlukan perizinan berusaha dan sertifikat badan usaha. Minta nomornya sebelum kontrak dan tulis siapa yang bertanggung jawab atas kinerja sistem.",
+        "en": "Ask what role your partner plays: an importer or distributor supplies goods, an assembler makes products, and an EPC contractor designs and installs. Electricity support services need a business licence and a business entity certificate. Ask for the numbers before signing and state who is responsible for system performance.",
+        "zh": "请问清合作方角色：进口商或经销商只供货，组装商制造产品，EPC 承包商负责设计安装。电力支持服务需要经营许可和企业资质证书。签约前索取编号，并写明系统性能责任方。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2021, pelaksanaan usaha ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/175261",
+          "tanggal": "2021-06-11"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 14,
+      "k": "audit-bom",
+      "tema": "usaha",
+      "judul": {
+        "id": "Audit daftar material (BOM)",
+        "en": "Audit the bill of materials",
+        "zh": "审核物料清单"
+      },
+      "isi": {
+        "id": "Cantumkan merek, tipe, dan jumlah komponen utama dalam kontrak, lalu cocokkan dengan barang yang datang dan yang terpasang. Penggantian komponen hanya lewat persetujuan tertulis. Ini membantu mencegah penurunan mutu diam-diam.",
+        "en": "Write the brand, type and quantity of each main component into the contract, then check them against what arrives and what is installed. Allow substitutions only with written approval. This helps prevent silent downgrades.",
+        "zh": "在合同中写明主要部件的品牌、型号和数量，并与到货和实际安装的物品核对。更换部件须经书面同意。这有助于防止暗中降低质量。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 15,
+      "k": "tier-1",
+      "tema": "usaha",
+      "judul": {
+        "id": "Tier 1 ukuran kelayakan dibiayai, bukan mutu",
+        "en": "Tier 1 is about bankability, not quality",
+        "zh": "Tier 1 反映可融资性而非质量"
+      },
+      "isi": {
+        "id": "Daftar Tier 1 BloombergNEF menunjukkan pabrikan yang produknya dipakai di proyek yang belakangan ini dibiayai bank. BloombergNEF sendiri menegaskan daftar itu bukan rekomendasi dan bukan ukuran mutu. Jangan berhenti di status Tier 1: periksa hasil uji, syarat garansi, kekuatan keuangan pabrikan, dan lakukan uji tuntas teknis.",
+        "en": "The BloombergNEF Tier 1 list shows makers whose products were used in projects recently financed by banks. BloombergNEF itself says it is not a recommendation or a measure of quality. Do not stop at Tier 1: check test results, warranty terms and the maker's finances, and do technical due diligence.",
+        "zh": "BloombergNEF 的 Tier 1 名单表明该厂商产品近期被银行融资的项目采用。BloombergNEF 自身声明名单不是推荐，也不是质量指标。请勿止步于 Tier 1：应核查测试结果、质保条款和厂商财务，并做技术尽调。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyiratkan Tier 1 meminimalkan risiko klaim garansi. Sumbernya menyatakan bukan ukuran mutu; dokumen yang dibaca berjudul metodologi inverter.",
+        "en": "The material implies Tier 1 lowers warranty risk. The source says it is not a quality measure; the document read covers inverter methodology.",
+        "zh": "原材料暗示 Tier 1 可降低质保风险。来源称其非质量指标；所读文件为逆变器方法说明。"
+      },
+      "sumber": [
+        {
+          "nama": "BloombergNEF, metodologi Tier 1 (dokumen pabrikan inverter)",
+          "url": "https://assets.bnef.com/public/tiering/invertermethodology",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 16,
+      "k": "pabrik-sel-lokal",
+      "tema": "pasokan",
+      "judul": {
+        "id": "Pabrik sel surya 7,5 GW dan TKDN",
+        "en": "A 7.5 GW solar cell plant and local content",
+        "zh": "7.5 GW 电池片工厂与本地成分"
+      },
+      "isi": {
+        "id": "Pada November 2026 Yingfa Ruineng memperkenalkan pabrik sel surya TOPCon berkapasitas 7,5 GW di Indonesia lewat anak usahanya, BCI. Ini bisa menambah pasokan sel dalam negeri, tetapi TKDN tetap dibuktikan per produk dengan sertifikat. Tanyakan ketersediaan, jadwal kirim, dan nilai TKDN modul yang memakai sel itu.",
+        "en": "In November 2026 Yingfa Ruineng introduced a 7.5 GW TOPCon solar cell plant in Indonesia through its subsidiary BCI. It may add domestic cell supply, but local content is still proven per product by certificate. Ask about availability, delivery schedule and the TKDN value of modules using these cells.",
+        "zh": "2026 年 11 月，英发睿能通过子公司 BCI 在印尼推出 7.5 GW TOPCon 电池片工厂。这可能增加本土电池片供应，但本地成分仍须按产品以证书证明。请询问供货、交期及采用该电池片组件的 TKDN 值。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyatakan pabrik ini membantu memenuhi ambang TKDN. Itu belum terbukti; 7,5 GW adalah kapasitas yang diumumkan perusahaan, dan mulai produksinya tidak dipastikan.",
+        "en": "The material says the plant helps meet local content thresholds. That is unproven; 7.5 GW is the company's announced capacity, and the production start is unconfirmed.",
+        "zh": "原材料称该厂有助达到本地成分门槛，尚未证实；7.5 GW 为企业公布产能，投产时间未确认。"
+      },
+      "sumber": [
+        {
+          "nama": "pv magazine, Yingfa Ruineng establishes 7.5 GW PV manufacturing plant in Indonesia",
+          "url": "https://www.pv-magazine.com/2026/11/03/yingfa-ruineng-establishes-7-5-gw-pv-manufacturing-plant-in-indonesia/",
+          "tanggal": "2026-11-03"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Lihat rantai pasok surya",
+            "en": "See the solar supply chain",
+            "zh": "查看太阳能供应链"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "k": "apamsi",
+      "tema": "pasokan",
+      "judul": {
+        "id": "APAMSI sebagai rujukan pabrikan lokal",
+        "en": "APAMSI as a contact point for local makers",
+        "zh": "APAMSI 作为本土厂商参考"
+      },
+      "isi": {
+        "id": "Asosiasi Pabrikan Modul Surya Indonesia (APAMSI) dapat menjadi titik awal mencari pabrikan modul dalam negeri. Kementerian ESDM memberitakan asosiasi ini menyediakan informasi dan kontak pabrikan anggotanya lewat apamsi.org. Keanggotaan asosiasi bukan bukti sertifikasi, jadi tetap periksa sertifikat tiap produk.",
+        "en": "The Indonesian Solar Module Manufacturers Association (APAMSI) can be a starting point for finding local module makers. The Energy Ministry reported that the association provides information and contacts for its member manufacturers through apamsi.org. Membership is not proof of certification, so still check each product's certificates.",
+        "zh": "印度尼西亚光伏组件制造商协会（APAMSI）可作为寻找本土组件厂商的起点。能源部报道称，该协会通过 apamsi.org 提供会员厂商的信息和联系方式。会员身份不等于认证证明，仍须逐一核查产品证书。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Peran memantau kapasitas dan standar pabrikan tidak ditemukan sumbernya dan dihapus. Berita ESDM yang dirujuk sudah lama, jadi pastikan situs asosiasi masih aktif.",
+        "en": "No source was found for a role in monitoring capacity and standards, so it was removed. The ministry article cited is old, so confirm the association's site is still active.",
+        "zh": "未找到该协会监测产能和标准这一职能的来源，已删除。所引能源部报道较早，请确认协会网站仍在运行。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, APAMSI tawarkan solusi pemasangan PLTS atap",
+          "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/apamsi-tawarkan-solusi-pemasangan-plts-atap-konsumen-ritel",
+          "tanggal": "2019-10-17"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Buka direktori organisasi",
+            "en": "Open the organisation directory",
+            "zh": "打开机构名录"
+          },
+          "href": "/direktori"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "k": "klausul-sanksi",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Cantumkan sanksi TKDN di kontrak",
+        "en": "Write local content penalties into contracts",
+        "zh": "合同须载明本地成分处罚"
+      },
+      "isi": {
+        "id": "Pasal 13 Permen ESDM 11/2024 mewajibkan sanksi administratif Pasal 12 dicantumkan dalam setiap kontrak pembangunan infrastruktur ketenagalistrikan. Periksa rancangan kontrak Anda dan sepakati juga siapa yang menanggung akibat bila TKDN tidak tercapai.",
+        "en": "Article 13 of Permen ESDM 11/2024 requires the Article 12 administrative penalties to be written into every electricity infrastructure construction contract. Check your draft and also agree who bears the consequences if local content is missed.",
+        "zh": "Permen ESDM 11/2024 第 13 条要求将第 12 条行政处罚写入每份电力基础设施建设合同。请检查合同草案，并约定未达本地成分时由谁承担后果。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/296563",
+          "tanggal": "2024-07-30"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 19,
+      "k": "stok-pengganti",
+      "tema": "logistik",
+      "judul": {
+        "id": "Stok cadangan seri yang sama",
+        "en": "Spare stock of the same series",
+        "zh": "同系列备件库存"
+      },
+      "isi": {
+        "id": "Tanyakan sejak awal apakah pemasok menyimpan modul dan inverter pengganti dari seri yang sama, karena tipe produk cepat berganti. Bila tidak, sepakati aturan penggantian setara beserta batas waktunya.",
+        "en": "Ask early whether the supplier keeps replacement modules and inverters from the same series, because product types change quickly. If not, agree on a rule for equivalent replacements and a deadline.",
+        "zh": "尽早询问供应商是否保留同系列的备用组件和逆变器，因为产品型号更新很快。如没有，应约定同等替换规则和期限。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 20,
+      "k": "lead-time",
+      "tema": "logistik",
+      "judul": {
+        "id": "Hitung waktu tunggu komponen impor",
+        "en": "Plan lead time for imports",
+        "zh": "规划进口部件交期"
+      },
+      "isi": {
+        "id": "Masukkan waktu produksi, pengapalan laut, dan izin impor ke jadwal proyek, beserta cadangan waktu. Pesan komponen kritis lebih dulu agar tanggal operasi komersial tidak mundur.",
+        "en": "Put production time, sea shipping and import permits into the project schedule, with a time buffer. Order critical components first so the commercial operation date does not slip.",
+        "zh": "将生产周期、海运和进口许可纳入项目进度，并预留缓冲时间。关键部件应优先订购，以免商业运营日期推迟。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 21,
+      "k": "suku-cadang",
+      "tema": "usaha",
+      "judul": {
+        "id": "Suku cadang minimum dalam kontrak",
+        "en": "Minimum spare parts in the contract",
+        "zh": "合同约定最低备件"
+      },
+      "isi": {
+        "id": "Minta paket suku cadang penting sejak serah terima pertama, misalnya konektor, sekring, dan pelindung surja. Tulis daftar, jumlah, dan pihak yang menyimpannya. Serahkan penggantian komponen listrik kepada teknisi bersertifikat.",
+        "en": "Ask for a package of key spare parts from the first handover, such as connectors, fuses and surge protectors. Write down the list, quantities and who stores them. Leave replacement of electrical parts to certified technicians.",
+        "zh": "从首次移交起就要求配备关键备件，例如连接器、熔断器和浪涌保护器。写明清单、数量和保管方。电气部件的更换应交由持证技术人员完成。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 22,
+      "k": "purna-jual",
+      "tema": "usaha",
+      "judul": {
+        "id": "Utamakan layanan purna jual di Indonesia",
+        "en": "Prefer local after-sales support",
+        "zh": "优先选择本地售后"
+      },
+      "isi": {
+        "id": "Utamakan merek inverter dan baterai yang punya pusat layanan resmi di Indonesia. Tanyakan lama waktu tanggapan, lokasi teknisi, dan siapa yang membayar pengiriman saat klaim.",
+        "en": "Prefer inverter and battery brands with an official service centre in Indonesia. Ask about response time, where technicians are based and who pays shipping for a claim.",
+        "zh": "优先选择在印度尼西亚设有官方服务中心的逆变器和电池品牌。询问响应时间、技术人员所在地以及索赔时运费由谁承担。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 23,
+      "k": "angkut-modul",
+      "tema": "logistik",
+      "judul": {
+        "id": "Angkut modul dengan hati-hati",
+        "en": "Transport modules with care",
+        "zh": "组件运输须谨慎"
+      },
+      "isi": {
+        "id": "Guncangan dan beban mekanis selama pengangkutan bisa membuat sel retak halus yang tidak selalu terlihat. Ikuti petunjuk kemas dan susun dari pabrikan, ikat palet dengan baik, dan jangan menginjak modul. Untuk pengiriman besar, pertimbangkan uji elektroluminesensi pada sampel.",
+        "en": "Shocks and mechanical loads in transit can cause microcracks in cells that are not always visible. Follow the maker's packing and stacking instructions, secure pallets and do not step on modules. For large shipments, consider electroluminescence testing on samples.",
+        "zh": "运输中的震动和机械载荷可能使电池片产生肉眼未必可见的隐裂。按厂商的包装堆叠要求操作，固定托盘，禁止踩踏组件。大批量到货可对样品做电致发光检测。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "IEA PVPS Task 13, Review of Failures of Photovoltaic Modules",
+          "url": "https://iea-pvps.org/key-topics/review-of-failures-of-photovoltaic-modules-final/",
+          "tanggal": "2014"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 24,
+      "k": "uji-terima",
+      "tema": "logistik",
+      "judul": {
+        "id": "Uji penerimaan barang di gudang",
+        "en": "Incoming inspection at the warehouse",
+        "zh": "到货验收抽检"
+      },
+      "isi": {
+        "id": "Untuk proyek besar, periksa kemasan, jumlah, nomor seri, dan sampel uji di gudang sebelum modul naik ke atap. Sepakati ukuran sampel, batas lulus, dan cara klaim sebelum barang dikirim.",
+        "en": "For large projects, check packaging, quantities, serial numbers and test samples at the warehouse before modules go up on the roof. Agree on sample size, pass limits and the claim procedure before shipment.",
+        "zh": "大型项目应在组件上屋顶前，在仓库检查包装、数量、序列号和抽检样品。发货前约定抽样数量、合格界限和索赔方式。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 25,
+      "k": "logistik-3t",
+      "tema": "logistik",
+      "judul": {
+        "id": "Logistik ke daerah 3T dan kepulauan",
+        "en": "Logistics to remote and island areas",
+        "zh": "偏远与海岛地区物流"
+      },
+      "isi": {
+        "id": "Proyek listrik desa di pulau terpencil perlu kemasan tahan lembap, rencana kapal lanjutan, dan jadwal yang memperhitungkan musim gelombang. Survei dermaga dan jalan sebelum menentukan ukuran kemasan.",
+        "en": "Village power projects on remote islands need moisture-proof packaging, a plan for onward boats and a schedule that allows for the rough-sea season. Survey jetties and roads before deciding package sizes.",
+        "zh": "偏远海岛的乡村供电项目需要防潮包装、中转船运方案，以及考虑风浪季节的进度安排。确定包装尺寸前应先勘察码头和道路。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Lihat energi desa",
+            "en": "See village energy",
+            "zh": "查看乡村能源"
+          },
+          "href": "/desa-energi"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "k": "angkut-baterai",
+      "tema": "logistik",
+      "judul": {
+        "id": "Pengangkutan baterai litium",
+        "en": "Transporting lithium batteries",
+        "zh": "锂电池运输"
+      },
+      "isi": {
+        "id": "Perlakukan baterai litium sebagai barang berbahaya saat diangkut. Minta ringkasan hasil uji UN 38.3 dan tanyakan kemasan serta cara mencegah korsleting. Jangan mengirim baterai yang rusak atau cacat lewat udara; kemasannya juga perlu lebih ketat, jadi beri tahu pengangkut sejak awal. Pastikan juga aturan pengangkutan Indonesia untuk jalur darat, laut, atau udara yang dipakai.",
+        "en": "Treat lithium batteries as dangerous goods in transport. Ask for the UN 38.3 test summary and check the packaging and short-circuit protection. Do not send damaged or defective batteries by air; they also need stricter packaging, so tell the carrier early. Also confirm the Indonesian rules for the road, sea or air route you use.",
+        "zh": "运输锂电池时应按危险品处理。索取 UN 38.3 试验摘要，并确认包装和防短路措施。损坏或有缺陷的电池不要空运，其包装要求也更严格，应提前告知承运人。另须确认所用陆运、海运或空运方式的印尼规定。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Sumber yang dibaca adalah aturan Amerika Serikat yang merujuk uji PBB UN 38.3. Aturan pengangkutan Indonesia belum diperiksa.",
+        "en": "The source read is a United States regulation that refers to the UN 38.3 tests. Indonesian transport rules were not checked.",
+        "zh": "所查阅的来源是引用联合国 UN 38.3 试验的美国法规。未核查印度尼西亚的运输规定。"
+      },
+      "sumber": [
+        {
+          "nama": "49 CFR 173.185, Lithium cells and batteries (Cornell LII)",
+          "url": "https://www.law.cornell.edu/cfr/text/49/173.185",
+          "tanggal": "2026-12-25"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 27,
+      "k": "harga-berfluktuasi",
+      "tema": "usaha",
+      "judul": {
+        "id": "Batasi masa berlaku penawaran harga",
+        "en": "Limit price validity",
+        "zh": "限定报价有效期"
+      },
+      "isi": {
+        "id": "Harga logam dan komponen elektronik bisa naik turun. Tulis masa berlaku penawaran, mata uang, dan rumus penyesuaian harga yang jelas dalam kontrak pasok.",
+        "en": "Prices of metals and electronic components can move up and down. State the quotation validity, currency and a clear price adjustment formula in the supply contract.",
+        "zh": "金属和电子元件价格可能波动。应在供货合同中写明报价有效期、币种和清晰的价格调整公式。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 28,
+      "k": "fasilitas-kek",
+      "tema": "biaya",
+      "judul": {
+        "id": "Fasilitas kepabeanan di KEK",
+        "en": "Customs facilities in special economic zones",
+        "zh": "经济特区关税便利"
+      },
+      "isi": {
+        "id": "Pelaku usaha yang berada dan ditetapkan di Kawasan Ekonomi Khusus (KEK) dapat memperoleh penangguhan bea masuk dan PPN tidak dipungut atas barang tertentu, dengan syarat antara lain memakai sistem persediaan berbasis teknologi informasi. Distributor di luar KEK tidak otomatis mendapatkannya.",
+        "en": "Businesses established in a special economic zone (KEK) can get deferred import duty and VAT not collected on certain goods, subject to conditions such as an IT-based inventory system. Distributors outside a KEK do not get this automatically.",
+        "zh": "在经济特区（KEK）内并获认定的企业，可对特定货物享受关税缓征和增值税不征收，条件包括使用信息化库存系统。区外经销商不自动享受。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut distributor berskala besar; syaratnya status pelaku usaha di KEK, bukan skala. PPnBM tidak diperiksa.",
+        "en": "The material refers to large distributors; the condition is KEK business status, not size. Luxury goods tax was not checked.",
+        "zh": "原材料称大型经销商可用；条件是区内企业身份而非规模。未核实奢侈品税。"
+      },
+      "sumber": [
+        {
+          "nama": "PMK 33/PMK.010/2021, perubahan atas PMK 237/PMK.010/2020 tentang fasilitas KEK",
+          "url": "https://peraturan.bpk.go.id/Details/165336/pmk-no-33pmk0102021",
+          "tanggal": "2021"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 29,
+      "k": "garansi-berjenjang",
+      "tema": "usaha",
+      "judul": {
+        "id": "Selaraskan garansi pabrikan dan EPC",
+        "en": "Align maker and EPC warranties",
+        "zh": "厂商与 EPC 质保衔接"
+      },
+      "isi": {
+        "id": "Samakan periode, cakupan, dan cara klaim garansi pabrikan dengan garansi yang dijanjikan kontraktor kepada pemilik. Catat siapa yang menanggung biaya bongkar pasang dan pengiriman.",
+        "en": "Align the period, coverage and claim procedure of the manufacturer warranty with what the contractor promises the owner. Record who pays for removal, reinstallation and shipping.",
+        "zh": "使厂商质保的期限、范围和索赔方式与承包商向业主承诺的质保一致。记录拆装费和运费由谁承担。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 30,
+      "k": "nomor-seri",
+      "tema": "usaha",
+      "judul": {
+        "id": "Catat semua nomor seri",
+        "en": "Record every serial number",
+        "zh": "记录全部序列号"
+      },
+      "isi": {
+        "id": "Rekam nomor seri modul, inverter, dan baterai beserta posisinya saat pemasangan, lalu serahkan bersama dokumen proyek. IEC 62446-1 mengatur dokumentasi yang diberikan kepada pelanggan PLTS tersambung jaringan. Catatan ini mempermudah audit, klaim asuransi, dan garansi.",
+        "en": "Record serial numbers of modules, inverters and batteries with their positions at installation, and hand them over with the project documents. IEC 62446-1 covers documentation given to customers of grid-connected solar systems. The record helps audits, insurance and warranty claims.",
+        "zh": "安装时记录组件、逆变器、电池的序列号及位置，随项目文件移交。IEC 62446-1 规定了并网光伏系统应交付客户的文件。该记录便于审计、保险和质保索赔。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "IEC 62446-1, pengujian, dokumentasi, dan komisioning PLTS tersambung jaringan",
+          "url": "https://webstore.iec.ch/en/publication/63726",
+          "tanggal": "2018"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 31,
+      "k": "simpan-di-lokasi",
+      "tema": "logistik",
+      "judul": {
+        "id": "Simpan barang di tempat kering",
+        "en": "Store goods somewhere dry",
+        "zh": "现场干燥存放"
+      },
+      "isi": {
+        "id": "Simpan panel, inverter, dan kabel di tempat kering, teduh, tidak tergenang, dan sesuai batas suhu serta susunan dari pabrikan. Jaga kemasan tetap utuh sampai dipasang dan amankan dari pencurian.",
+        "en": "Store panels, inverters and cables in a dry, shaded place free of standing water, within the manufacturer's temperature and stacking limits. Keep packaging intact until installation and guard against theft.",
+        "zh": "将组件、逆变器和电缆存放在干燥、阴凉、不积水处，遵守厂商的温度和堆叠限制。安装前保持包装完好并做好防盗。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 32,
+      "k": "mutu-bos",
+      "tema": "standar",
+      "judul": {
+        "id": "Jangan hemat pada komponen pendukung",
+        "en": "Do not skimp on balance of system",
+        "zh": "勿在配套部件上省钱"
+      },
+      "isi": {
+        "id": "Kabel surya, combiner box, baut, dan dudukan bekerja selama bertahun-tahun di bawah panas dan hujan. Untuk kabel sisi DC, minta produk yang diuji menurut IEC 62930. Bandingkan spesifikasi, bukan hanya harga.",
+        "en": "PV cables, combiner boxes, bolts and mounts work for years under heat and rain. For DC-side cables, ask for products tested to IEC 62930. Compare specifications, not only price.",
+        "zh": "光伏电缆、汇流箱、螺栓和支架要在高温多雨环境中长年工作。直流侧电缆应要求按 IEC 62930 测试的产品。比较规格，而非只比价格。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "IEC 62930:2017, kabel listrik untuk sistem surya",
+          "url": "https://webstore.iec.ch/en/publication/28067",
+          "tanggal": "2017"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 33,
+      "k": "kabel-proteksi",
+      "tema": "standar",
+      "judul": {
+        "id": "Kabel dan proteksi berstandar",
+        "en": "Certified cables and protection",
+        "zh": "合格电缆与保护装置"
+      },
+      "isi": {
+        "id": "IEC 62930 mengatur kabel untuk sisi DC sistem surya sampai 1,5 kV, dan IEC 61643-31 mengatur pelindung surja (SPD) sisi DC. Standar SPD itu tidak mencakup sistem dengan baterai, jadi minta rancangan proteksi tersendiri. Untuk MCB dan kabel AC, periksa SNI atau IEC yang berlaku. Pastikan rating tegangan, arus, dan suhu cocok dengan kondisi tropis di lokasi.",
+        "en": "IEC 62930 covers cables for the DC side of PV systems up to 1.5 kV, and IEC 61643-31 covers DC-side surge protective devices. That SPD standard excludes systems with batteries, so ask for a separate protection design. For breakers and AC cables, check the applicable SNI or IEC. Make sure voltage, current and temperature ratings suit the tropical site.",
+        "zh": "IEC 62930 适用于光伏系统直流侧 1.5 kV 及以下电缆，IEC 61643-31 适用于直流侧浪涌保护器。该浪涌标准不涵盖带电池的系统，应另行要求保护设计。断路器和交流电缆请查适用的 SNI 或 IEC。确认电压、电流、温度额定值适应当地热带环境。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Ruang lingkup IEC 61643-31 mengecualikan PLTS dengan penyimpan energi; batas ini semula tidak disebut.",
+        "en": "The scope of IEC 61643-31 excludes PV systems with energy storage; this limit was not stated before.",
+        "zh": "IEC 61643-31 的适用范围不含带储能的光伏系统；原文未说明此限制。"
+      },
+      "sumber": [
+        {
+          "nama": "IEC 62930:2017, kabel listrik untuk sistem surya",
+          "url": "https://webstore.iec.ch/en/publication/28067",
+          "tanggal": "2017"
+        },
+        {
+          "nama": "IEC 61643-31:2018, pelindung surja untuk sisi DC PLTS",
+          "url": "https://webstore.iec.ch/en/publication/26931",
+          "tanggal": "2018"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 34,
+      "k": "banyak-pemasok",
+      "tema": "usaha",
+      "judul": {
+        "id": "Siapkan lebih dari satu pemasok",
+        "en": "Keep more than one supplier",
+        "zh": "备有多家供应商"
+      },
+      "isi": {
+        "id": "Siapkan pemasok terverifikasi cadangan untuk tiap komponen utama. Pastikan pengganti memenuhi SNI, TKDN, dan kecocokan teknis yang dipersyaratkan sebelum dipakai.",
+        "en": "Keep a verified backup supplier for each main component. Before using a substitute, confirm it meets the required SNI (national standard), TKDN (local content) and technical compatibility.",
+        "zh": "为每种主要部件准备经过核实的备选供应商。使用替代品前，确认其符合要求的 SNI（国家标准）、TKDN（本地成分）和技术兼容性。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Buka direktori organisasi",
+            "en": "Open the organisation directory",
+            "zh": "打开机构名录"
+          },
+          "href": "/direktori"
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "k": "limbah-akhir-pakai",
+      "tema": "lingkungan",
+      "judul": {
+        "id": "Siapkan jalur limbah akhir pakai",
+        "en": "Plan end-of-life waste handling",
+        "zh": "规划报废处置"
+      },
+      "isi": {
+        "id": "Baterai atau komponen elektronik rusak yang tergolong limbah B3 harus ditangani lewat pihak berizin. Menurut Permen LHK 6/2021, pengangkutan limbah B3 wajib disertai Festronik, yaitu dokumen elektronik serah terima: pengangkut mengisi data, lalu penghasil dan penerima mengonfirmasi. Ada pengecualian tertentu, jadi tanyakan status limbah dan kewajiban Anda ke dinas lingkungan hidup.",
+        "en": "Damaged batteries or electronic parts classed as B3 (hazardous) waste must be handled through licensed parties. Under Permen LHK 6/2021 (an Environment Ministry regulation), transporting B3 waste requires Festronik, an electronic handover manifest: the transporter enters the data, then the generator and receiver confirm it. Some exceptions apply, so ask the environmental agency about your waste's status and your duties.",
+        "zh": "属于 B3（危险）废物的损坏电池或电子部件，须通过持证单位处理。根据 Permen LHK 6/2021（环境部条例），运输 B3 废物必须附带 Festronik，即电子交接联单：承运人填报数据，再由产废方和接收方确认。存在某些例外，请向环保部门咨询废物属性和您的义务。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Status limbah B3 tiap komponen belum diperiksa. Alamat sistem dapat berubah sejak penataan ulang kementerian, dan perubahan aturan sesudahnya belum diperiksa.",
+        "en": "The waste classification of each component was not checked. The system's web address may have changed since the ministry reorganisation, and later amendments were not checked.",
+        "zh": "未逐一核查各部件的废物分类。部委改组后系统网址可能已变更，后续修订也未核查。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen LHK 6/2021, tata cara pengelolaan limbah B3 (Pasal 99 dan 100)",
+          "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+          "tanggal": "2021-04-01"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 36,
+      "k": "sbu-iujptl",
+      "tema": "izin",
+      "judul": {
+        "id": "Kontraktor wajib punya izin dan sertifikat badan usaha",
+        "en": "Contractors need a licence and business certificate",
+        "zh": "承包商须持许可与企业资质"
+      },
+      "isi": {
+        "id": "Jasa penunjang tenaga listrik, termasuk pembangunan dan pemasangan instalasi, memerlukan perizinan berusaha (IUJPTL) dan sertifikat badan usaha (SBUJPTL) sesuai bidangnya. Instalasi yang baru dipasang juga harus punya Sertifikat Laik Operasi (SLO). Minta nomor izin dan cek masa berlakunya sebelum kontrak.",
+        "en": "Electricity support services, including building and installing, need a business licence (IUJPTL) and a business entity certificate (SBUJPTL) for the relevant field. New installations also need an operating feasibility certificate (SLO). Ask for the licence numbers and validity before signing.",
+        "zh": "电力支持服务（含建设安装）需要相应领域的经营许可（IUJPTL）和企业资质证书（SBUJPTL）。新装设施还须取得运行合格证（SLO）。签约前索取许可编号并核对有效期。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2021, pelaksanaan usaha ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/175261",
+          "tanggal": "2021-06-11"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Lihat perizinan",
+            "en": "See licensing",
+            "zh": "查看许可事项"
+          },
+          "href": "/perizinan"
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "k": "skttk",
+      "tema": "izin",
+      "judul": {
+        "id": "Tenaga teknik harus bersertifikat kompetensi",
+        "en": "Technical staff need competency certificates",
+        "zh": "技术人员须持能力证书"
+      },
+      "isi": {
+        "id": "Penanggung jawab teknik dan tenaga teknik badan usaha jasa penunjang tenaga listrik harus memiliki sertifikat kompetensi tenaga teknik ketenagalistrikan sesuai bidangnya. SKTTK sebenarnya nama standar kompetensinya. Minta salinan sertifikat, lalu cek nomornya di layanan SIUJANG Gatrik ESDM.",
+        "en": "The technical person in charge and technical staff of an electricity support business must hold an electrical technician competency certificate for their field. SKTTK is actually the name of the competency standard. Ask for certificate copies and check the numbers on the ministry's SIUJANG service.",
+        "zh": "电力支持服务企业的技术负责人和技术人员须持有相应领域的电力技术人员能力证书。SKTTK 实为能力标准名称。索取证书副本，并在能源部 SIUJANG 系统核对编号。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut SKTTK sebagai sertifikat dan mencakup seluruh pengawas. SKTTK adalah standar kompetensi. Aturan yang dibaca menyebut penanggung jawab teknik dan tenaga teknik; pendaftaran di SIUJANG belum diperiksa.",
+        "en": "The material calls SKTTK a certificate and covers all supervisors. SKTTK is a competency standard. The text read names the technical person in charge and technical staff; SIUJANG registration was not checked.",
+        "zh": "原材料将 SKTTK 当作证书并称适用于所有监理人员。SKTTK 实为能力标准。所读条文指技术负责人和技术人员；SIUJANG 登记未核实。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 11/2021, pelaksanaan usaha ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/175261",
+          "tanggal": "2021-06-11"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Lihat kerja dan kompetensi",
+            "en": "See jobs and skills",
+            "zh": "查看就业与技能"
+          },
+          "href": "/kerja"
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "k": "sbu-konstruksi-vs-listrik",
+      "tema": "izin",
+      "judul": {
+        "id": "Bedakan SBU konstruksi dan SBUJPTL",
+        "en": "Construction SBU differs from electricity SBU",
+        "zh": "区分建筑与电力资质"
+      },
+      "isi": {
+        "id": "SBU konstruksi diurus lewat lembaga sertifikasi di bawah pembinaan LPJK, Kementerian Pekerjaan Umum, dan informasinya ada di lpjk.pu.go.id. Sertifikat badan usaha ketenagalistrikan dapat dicek di siujang.esdm.go.id milik Kementerian ESDM. Minta nomor sertifikat, lalu periksa yang sesuai dengan lingkup kerja kontraktor.",
+        "en": "Construction business certificates (SBU) are issued through certification bodies overseen by LPJK under the Public Works Ministry, with information at lpjk.pu.go.id. Electricity-sector business certificates can be checked at siujang.esdm.go.id, run by the Energy Ministry. Ask for the certificate number and check the one that matches the contractor's scope of work.",
+        "zh": "建筑业企业证书（SBU）由公共工程部 LPJK 监管的认证机构办理，相关信息见 lpjk.pu.go.id。电力行业企业证书可在能源部的 siujang.esdm.go.id 查询。索取证书编号，并核查与承包商工作范围相符的证书。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Kalimat bahwa keduanya tidak saling menggantikan tidak dibaca di sumber dan dihapus.",
+        "en": "The statement that neither can replace the other was not found in the sources and was removed.",
+        "zh": "来源中未见两者不能互相替代的表述，已删除。"
+      },
+      "sumber": [
+        {
+          "nama": "LPJK Kementerian Pekerjaan Umum",
+          "url": "https://lpjk.pu.go.id/",
+          "tanggal": "2026-12-25"
+        },
+        {
+          "nama": "SI UJANG Gatrik, Kementerian ESDM",
+          "url": "https://siujang.esdm.go.id/",
+          "tanggal": "2026-12-25"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 39,
+      "k": "nidi-slo",
+      "tema": "izin",
+      "judul": {
+        "id": "Periksa keaslian NIDI dan SLO",
+        "en": "Verify NIDI and SLO documents",
+        "zh": "核验 NIDI 与 SLO"
+      },
+      "isi": {
+        "id": "Instalasi tenaga listrik yang beroperasi wajib memiliki SLO (sertifikat laik operasi). NIDI (Nomor Identitas Instalasi Tenaga Listrik) menjadi syarat terbitnya SLO dan diberikan untuk instalasi yang dipasang badan usaha berizin. Sebelum membayar tahap akhir, buka sendiri halaman cek sertifikat di siujang.esdm.go.id dan cocokkan nomor sertifikat, nomor register, atau NIDI. Halaman itu juga menyediakan pemindai QR Code sertifikat.",
+        "en": "Electrical installations in operation must have an SLO (certificate of operational worthiness). The NIDI (installation identity number) is a condition for issuing it and is given for installations built by a licensed business. Before the final payment, open the certificate check page at siujang.esdm.go.id yourself and match the certificate number, register number or NIDI. The page also offers a scanner for the certificate's QR code.",
+        "zh": "投入运行的电力装置必须取得 SLO（运行合格证）。NIDI（装置识别号）是签发 SLO 的条件，授予由持证企业安装的装置。支付尾款前，请自行打开 siujang.esdm.go.id 的证书查询页面，核对证书号、登记号或 NIDI。该页面还提供证书二维码扫描功能。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Pemindaian QR Code sebaiknya dimulai dari halaman resmi, bukan dari tautan yang diberikan pihak lain. Ini saran kehati-hatian.",
+        "en": "Start any QR code scan from the official page, not from a link someone else gives you. This is precautionary advice.",
+        "zh": "扫描二维码应从官方页面开始，不要使用他人提供的链接。此为谨慎建议。"
+      },
+      "sumber": [
+        {
+          "nama": "UU 30/2009 tentang Ketenagalistrikan (Pasal 44 ayat 4)",
+          "url": "https://peraturan.bpk.go.id/Download/28096/UU%20Nomor%2030%20Tahun%202009.pdf",
+          "tanggal": "2009-09-23"
+        },
+        {
+          "nama": "Kementerian ESDM, Pentingnya NIDI untuk Keselamatan Ketenagalistrikan",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/pentingnya-nidi-untuk-keselamatan-ketenagalistrikan",
+          "tanggal": "2022-02-03"
+        },
+        {
+          "nama": "SI UJANG Gatrik, cek validitas sertifikat",
+          "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
+          "tanggal": "2026-12-25"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 40,
+      "k": "lapor-tkdn",
+      "tema": "tkdn",
+      "judul": {
+        "id": "Siapkan rekap TKDN untuk PLN",
+        "en": "Prepare local content records for PLN",
+        "zh": "为 PLN 准备本地成分记录"
+      },
+      "isi": {
+        "id": "Perpres 112/2022 mewajibkan PLN melaporkan kemajuan pembangunan dan capaian produk dalam negeri pembangkit energi terbarukan kepada Menteri ESDM setiap 6 bulan sampai operasi komersial. Permen ESDM 11/2024 juga mensyaratkan verifikasi TKDN sebelum serah terima proyek. Kumpulkan dokumen asal barang dan jasa sejak awal.",
+        "en": "Presidential Regulation 112/2022 requires PLN to report construction progress and domestic content of renewable plants to the Energy Minister every 6 months until commercial operation. Permen ESDM 11/2024 also requires local content verification before project handover. Collect origin documents for goods and services from the start.",
+        "zh": "第 112/2022 号总统条例要求 PLN 在商业运行前每 6 个月向能源部长报告可再生能源电站建设进度和国产成分。Permen ESDM 11/2024 还要求项目移交前完成本地成分核验。应从一开始收集货物与服务来源文件。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Kewajiban laporan 6 bulan ada pada PLN (Perpres 112/2022), bukan kewajiban kontraktor; rekap dari kontraktor bergantung pada kontrak.",
+        "en": "The 6-monthly report is PLN's duty under Perpres 112/2022, not the contractor's; contractor records depend on the contract.",
+        "zh": "半年报是 PLN 依第 112/2022 号总统条例承担的义务，非承包商义务；承包商记录依合同约定。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022, percepatan energi terbarukan",
+          "url": "https://peraturan.bpk.go.id/Details/225308",
+          "tanggal": "2022-09-13"
+        },
+        {
+          "nama": "Permen ESDM 11/2024, produk dalam negeri untuk infrastruktur ketenagalistrikan",
+          "url": "https://peraturan.bpk.go.id/Details/296563",
+          "tanggal": "2024-07-30"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 41,
+      "k": "k3-ketinggian",
+      "tema": "lingkungan",
+      "judul": {
+        "id": "Keselamatan kerja di ketinggian",
+        "en": "Safety for work at height",
+        "zh": "高处作业安全"
+      },
+      "isi": {
+        "id": "Permenaker 9/2016 mewajibkan K3 untuk bekerja pada ketinggian: perencanaan, prosedur tertulis, teknik aman, alat pelindung diri, pelindung jatuh dan angkur, serta tenaga kerja kompeten bersertifikat. Untuk pekerjaan listrik, rencanakan juga pemutusan sumber DC. Ikuti aturan keselamatan kawasan industri tempat proyek.",
+        "en": "Permenaker 9/2016 (a Manpower Ministry regulation) requires occupational safety measures for work at height: planning, written procedures, safe techniques, personal protective equipment, fall protection and anchors, and competent certified workers. For electrical work, also plan how to disconnect DC sources. Follow the safety rules of the industrial estate where the project is.",
+        "zh": "Permenaker 9/2016（人力部条例）要求高处作业落实职业安全措施：作业计划、书面程序、安全操作方法、个人防护用品、防坠装置和锚点，以及持证的合格人员。电气作业还应规划直流电源的断开。同时遵守项目所在工业园区的安全规定。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Pemutusan sumber DC dan aturan kawasan adalah saran praktik, bukan isi peraturan tersebut.",
+        "en": "Disconnecting DC sources and estate rules are practical advice, not part of that regulation.",
+        "zh": "断开直流电源和园区规定属于实务建议，并非该条例内容。"
+      },
+      "sumber": [
+        {
+          "nama": "Permenaker 9/2016, K3 dalam pekerjaan pada ketinggian (Pasal 2, 3, 32 dan bab prosedur kerja)",
+          "url": "https://peraturan.go.id/files/bn386-2016.pdf",
+          "tanggal": "2016-03-10"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 42,
+      "k": "komisioning",
+      "tema": "lingkungan",
+      "judul": {
+        "id": "Komisioning terdokumentasi sebelum serah terima",
+        "en": "Documented commissioning before handover",
+        "zh": "移交前完成书面调试"
+      },
+      "isi": {
+        "id": "Pakai IEC 62446-1 sebagai acuan inspeksi, uji komisioning, dan dokumen PLTS tersambung jaringan. Uji antara lain pembumian, isolasi kabel, dan proteksi. Bila sistem dibatasi tidak mengekspor listrik, uji juga fungsi itu dan simpan hasilnya.",
+        "en": "Use IEC 62446-1 as the reference for inspection, commissioning tests and documents of grid-connected PV. Test earthing, cable insulation and protection among others. If the system is set not to export power, test that function too and keep the results.",
+        "zh": "以 IEC 62446-1 作为并网光伏检查、调试试验和文件的依据。试验包括接地、电缆绝缘和保护装置等。若系统设定不向电网送电，也应测试该功能并保存结果。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "IEC 62446-1, pengujian, dokumentasi, dan komisioning PLTS tersambung jaringan",
+          "url": "https://webstore.iec.ch/en/publication/63726",
+          "tanggal": "2018"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Lihat energi surya",
+            "en": "See solar energy",
+            "zh": "查看太阳能"
+          },
+          "href": "/surya"
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "k": "bebas-bea-masuk",
+      "tema": "biaya",
+      "judul": {
+        "id": "Cek syarat pembebasan bea masuk sebelum memesan",
+        "en": "Check duty exemption terms before ordering",
+        "zh": "订货前核对关税减免条件"
+      },
+      "isi": {
+        "id": "PMK 66/PMK.010/2015 memberi pembebasan bea masuk barang modal pembangkit untuk kepentingan umum: PLN, pemilik wilayah usaha, atau pembangkit yang seluruh listriknya dibeli mereka. Barangnya belum dibuat di dalam negeri, atau belum cukup spesifikasi atau jumlahnya. Keputusan tidak berlaku surut, jadi ajukan sebelum impor dan cek aturan terbaru.",
+        "en": "PMK 66/PMK.010/2015 exempts capital goods for public power plants from import duty: PLN, business area holders, or plants selling all their power to them. The goods must not be made locally, or fall short in specification or quantity. Approval is not retroactive, so apply before importing and check the latest rule.",
+        "zh": "PMK 66/PMK.010/2015 对公共供电电厂的资本货物免征进口关税：适用于 PLN、供电营业区持有者，或全部电量售予二者的电厂。货物须为国内未生产，或规格、数量不足。批准不溯及既往，应在进口前申请并核对最新规定。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan tidak menyebut batas kepentingan umum. Suku cadang, transmisi, dan distribusi tidak termasuk. PPN impor dan kemungkinan perubahan aturan tidak diperiksa.",
+        "en": "The material omits the public-supply limit. Spare parts, transmission and distribution are excluded. Import VAT and possible later amendments were not checked.",
+        "zh": "原材料未提公共供电限制。备件、输电和配电不在范围内。进口增值税及后续修订未核实。"
+      },
+      "sumber": [
+        {
+          "nama": "PMK 66/PMK.010/2015, bea masuk barang modal pembangkit",
+          "url": "https://peraturan.bpk.go.id/Details/146740/pmk-no-66pmk0102015",
+          "tanggal": "2015-03-27"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cari aturan insentif",
+            "en": "Look up incentive rules",
+            "zh": "查阅激励法规"
+          },
+          "href": "/regulasi"
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "k": "subkontrak",
+      "tema": "usaha",
+      "judul": {
+        "id": "Kendalikan subkontraktor pemasangan",
+        "en": "Control installation subcontractors",
+        "zh": "管控安装分包"
+      },
+      "isi": {
+        "id": "Bila pekerjaan atap atau listrik disubkontrakkan, pastikan tim lokal punya sertifikat kompetensi, perlindungan K3, dan kewajiban mutu yang sama. Tulis bahwa tanggung jawab tetap pada kontraktor utama.",
+        "en": "If roof or electrical work is subcontracted, make sure the local team has competency certificates, occupational safety protection and the same quality duties. Put in writing that the main contractor remains responsible.",
+        "zh": "屋顶或电气工程分包时，确保当地团队持有资格证书、具备职业安全防护并承担同样的质量义务。书面写明总承包商仍负全责。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 45,
+      "k": "dudukan-atap",
+      "tema": "standar",
+      "judul": {
+        "id": "Sesuaikan dudukan dengan jenis atap",
+        "en": "Match mounting to the roof type",
+        "zh": "支架须匹配屋面类型"
+      },
+      "isi": {
+        "id": "Pilih dudukan sesuai jenis atap, misalnya genteng, metal, atau beton. Periksa kekuatan struktur, beban angin, dan cara menutup lubang agar tidak bocor. Minta perhitungan tertulis untuk atap besar.",
+        "en": "Choose mounting to suit the roof type, such as tile, metal or concrete. Check structural strength, wind load and how holes are sealed against leaks. Ask for written calculations for large roofs.",
+        "zh": "按屋顶类型选择支架，例如瓦屋面、金属屋面或混凝土屋面。检查结构强度、风荷载以及开孔防水做法。大型屋顶应索取书面计算书。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Buka kalkulator",
+            "en": "Open calculators",
+            "zh": "打开计算工具"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "k": "tender-pln",
+      "tema": "usaha",
+      "judul": {
+        "id": "Tender PLN: jaga dokumen tetap berlaku",
+        "en": "PLN tenders: keep documents valid",
+        "zh": "PLN 招标：保持文件有效"
+      },
+      "isi": {
+        "id": "Perpres 112/2022 membatasi proses pemilihan langsung sampai tanda tangan perjanjian jual beli listrik paling lama 180 hari kalender, dan penunjukan langsung 90 hari. Itu batas proses, bukan tenggat menyerahkan dokumen: ikuti jadwal dalam dokumen pengadaan dan pastikan pajak, SBUJPTL, serta dokumen teknis masih berlaku.",
+        "en": "Perpres 112/2022 caps direct selection, up to signing of the power purchase agreement, at 180 calendar days and direct appointment at 90 days. That is a process limit, not your submission deadline: follow the tender schedule and keep tax, SBUJPTL and technical documents valid.",
+        "zh": "第 112/2022 号总统条例规定直接遴选至签署购电协议最长 180 个日历日，直接指定最长 90 日。这是流程时限，并非您提交文件的截止日：应按招标文件日程执行，并确保税务、SBUJPTL 和技术文件有效。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut batas waktu 180 hari seolah tenggat bagi peserta.",
+        "en": "The material presents 180 days as a deadline for bidders.",
+        "zh": "原材料将 180 日当作投标人的截止期限。"
+      },
+      "sumber": [
+        {
+          "nama": "Perpres 112/2022, percepatan energi terbarukan",
+          "url": "https://peraturan.bpk.go.id/Details/225308",
+          "tanggal": "2022-09-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Lihat lelang",
+            "en": "See tenders",
+            "zh": "查看招标"
+          },
+          "href": "/lelang"
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "k": "harga-terlalu-murah",
+      "tema": "biaya",
+      "judul": {
+        "id": "Curigai harga yang terlalu murah",
+        "en": "Be wary of very low prices",
+        "zh": "警惕过低报价"
+      },
+      "isi": {
+        "id": "Harga yang jauh di bawah penawaran lain bisa berarti komponen pendukung atau proteksi diturunkan, atau biaya izin tidak dihitung. Bandingkan beberapa penawaran dengan daftar spesifikasi yang sama.",
+        "en": "A price far below other offers may mean supporting parts or protection were downgraded, or permit costs were left out. Compare several quotations against the same specification list.",
+        "zh": "远低于其他报价的价格，可能意味着辅件或保护装置缩水，或未计入许可费用。请按同一规格清单比较多份报价。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung perkiraan biaya",
+            "en": "Estimate costs",
+            "zh": "估算成本"
+          },
+          "href": "/alat"
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "k": "kepatuhan-lingkungan",
+      "tema": "lingkungan",
+      "judul": {
+        "id": "Kewajiban lingkungan di lokasi proyek",
+        "en": "Site environmental duties",
+        "zh": "项目所在地环境义务"
+      },
+      "isi": {
+        "id": "Bila proyek berada di kawasan industri, Permenperin 2/2026 mewajibkan pelaku usaha yang akan berlokasi di sana memiliki RKL-RPL Rinci. Laporan pelaksanaannya disampaikan tiap 6 bulan kepada perusahaan kawasan industri lewat sistem informasi lingkungan hidup: paling lambat 1 Agustus dan 1 Februari. Minta salinan dokumennya dari pemilik lokasi, catat kewajiban limbah, dan simpan bukti pelaksanaan.",
+        "en": "If the project is in an industrial estate, Permenperin 2/2026 (an Industry Ministry regulation) requires businesses that will be located there to hold a detailed environmental management and monitoring plan (RKL-RPL Rinci). Implementation reports go to the estate company every 6 months through the environmental information system, by 1 August and 1 February. Get a copy from the site owner, note waste duties and keep evidence of compliance.",
+        "zh": "如项目位于工业园区，Permenperin 2/2026（工业部条例）要求拟入驻园区的经营者持有详细的环境管理与监测计划（RKL-RPL Rinci）。执行报告每 6 个月通过环境信息系统提交给园区公司，截止日期为 8 月 1 日和 2 月 1 日。向场地业主索取文件副本，记录废物管理义务并保存执行证据。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Aturan yang dibaca mengatur kawasan industri. Ketentuan untuk KEK dan lokasi lain belum diperiksa.",
+        "en": "The regulation read covers industrial estates. Rules for special economic zones (KEK) and other locations were not checked.",
+        "zh": "所查阅条例适用于工业园区。未核查经济特区（KEK）及其他地点的规定。"
+      },
+      "sumber": [
+        {
+          "nama": "Permenperin 2/2026, RKL-RPL Rinci di kawasan industri (Pasal 2 dan 19)",
+          "url": "https://peraturan.go.id/files/permenperin-no-2-tahun-2026.pdf",
+          "tanggal": "2026-02-06"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 49,
+      "k": "temu-bisnis",
+      "tema": "usaha",
+      "judul": {
+        "id": "Temukan mitra lewat direktori dan acara",
+        "en": "Find partners through directory and events",
+        "zh": "通过名录与活动寻找伙伴"
+      },
+      "isi": {
+        "id": "Pemasok dan kontraktor dapat memakai direktori organisasi dan daftar proyek di platform ini untuk mencari calon mitra, serta membaca rencana penyediaan listrik (RUPTL). Verifikasi sendiri setiap calon mitra sebelum bertransaksi.",
+        "en": "Suppliers and contractors can use the organisation directory and project list on this platform to look for partners, and read the electricity supply plan (RUPTL). Verify every prospective partner yourself before doing business.",
+        "zh": "供应商和承包商可利用本平台的机构名录和项目列表寻找潜在伙伴，并阅读电力供应规划（RUPTL）。交易前请自行核实每一位潜在伙伴。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": [
+        {
+          "label": {
+            "id": "Buka direktori organisasi",
+            "en": "Open the organisation directory",
+            "zh": "打开机构名录"
+          },
+          "href": "/direktori"
+        },
+        {
+          "label": {
+            "id": "Lihat proyek",
+            "en": "See projects",
+            "zh": "查看项目"
+          },
+          "href": "/proyek"
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "k": "data-katalog",
+      "tema": "usaha",
+      "judul": {
+        "id": "Data yang sebaiknya dilampirkan per produk",
+        "en": "Data to attach to each product",
+        "zh": "每个产品应附的信息"
+      },
+      "isi": {
+        "id": "Saat menawarkan atau mendaftarkan produk, lampirkan tautan datasheet resmi, nomor SPPT-SNI yang aktif, nilai dan masa berlaku TKDN, lokasi pabrik, garansi produk dan kinerja, serta kontak pusat servis di Indonesia.",
+        "en": "When offering or listing a product, attach the official datasheet link, an active SPPT-SNI (national standard certificate) number, the TKDN (local content) value and validity, factory location, product and performance warranties, and the service centre contact in Indonesia.",
+        "zh": "推介或登记产品时，请附上官方数据表链接、有效的 SPPT-SNI（国家标准认证）编号、TKDN（本地成分）数值及有效期、工厂所在地、产品与性能质保，以及印尼服务中心联系方式。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
     }
-   ],
-   "baris": [
-    [
-     "PT Len Industri (Persero)",
-     "Bandung",
-     "71 MWp",
-     "46,62%"
-    ],
-    [
-     "PT Wijaya Karya Industri & Energi",
-     "Bogor",
-     "20 MWp",
-     "38,5%"
-    ],
-    [
-     "PT Sky Energi Indonesia",
-     "Bogor",
-     {
-      "id": "tidak tercatat",
-      "en": "not recorded",
-      "zh": "未记录"
-     },
-     "47,5%"
-    ],
-    [
-     "PT Adyawinsa Electrical & Power",
-     "Bekasi",
-     "6 MWp",
-     "47,5%"
-    ],
-    [
-     "PT Sankeindo",
-     "Tangerang Selatan",
-     "120 MWp",
-     "46,5%"
-    ],
-    [
-     "PT Azet Surya Lestari",
-     "Tangerang",
-     "15 MWp",
-     "40%"
-    ],
-    [
-     "PT Deltamas Solusindo",
-     "Bogor",
-     "5 MWp",
-     "47,5%"
-    ],
-    [
-     "PT Jembo Energindo",
-     "Tangerang",
-     "100 MWp",
-     "54,48%"
-    ],
-    [
-     "PT Surya Utama Putra",
-     "Kabupaten Bandung",
-     "45 MWp",
-     "47,5%"
-    ],
-    [
-     "PT Swadaya Prima Utama",
-     "Jakarta",
-     "40 MWp",
-     "47,5%"
-    ]
-   ],
-   "sumber": [],
-   "catatan": {
-    "id": "Angka dari daftar pabrikan modul surya Ditjen EBTKE yang dipakai situs ini, diterima 7 November 2026, tanpa tautan publik. Angkanya berbeda dari rentang 30 sampai 75 MWp di bahan, dan tempat Wijaya Karya tercatat Bogor, bukan khusus Cileungsi. TKDN, SPPT-SNI, dan kapasitas berubah, jadi periksa sertifikat aktif sebelum kontrak. Nama Indondaya di bahan tidak ada di daftar itu.",
-    "en": "Figures come from the EBTKE solar module maker list used by this site, received 7 November 2026, with no public link. They differ from the 30 to 75 MWp range in the material. Local content, SPPT-SNI and capacity change, so check active certificates before contracting. The name Indondaya in the material is not on that list.",
-    "zh": "数据来自本站采用的 EBTKE 组件厂商清单（2026 年 11 月 7 日收到，无公开链接），与原材料所称 30 至 75 MWp 区间不同。本地成分、SPPT-SNI 和产能会变化，签约前请核查有效证书。材料中的 Indondaya 不在该清单内。"
-   }
-  }
- ]
+  ],
+  "tabel": [
+    {
+      "judul": {
+        "id": "Pabrikan modul surya lokal yang disebut bahan",
+        "en": "Local module makers named in the material",
+        "zh": "材料提及的本土组件厂商"
+      },
+      "kolom": [
+        {
+          "id": "Perusahaan",
+          "en": "Company",
+          "zh": "企业"
+        },
+        {
+          "id": "Kota",
+          "en": "City",
+          "zh": "城市"
+        },
+        {
+          "id": "Kapasitas tercatat",
+          "en": "Recorded capacity",
+          "zh": "记录产能"
+        },
+        {
+          "id": "TKDN tercatat",
+          "en": "Recorded local content",
+          "zh": "记录本地成分"
+        }
+      ],
+      "baris": [
+        [
+          "PT Len Industri (Persero)",
+          "Bandung",
+          "71 MWp",
+          "46,62%"
+        ],
+        [
+          "PT Wijaya Karya Industri & Energi",
+          "Bogor",
+          "20 MWp",
+          "38,5%"
+        ],
+        [
+          "PT Sky Energi Indonesia",
+          "Bogor",
+          {
+            "id": "tidak tercatat",
+            "en": "not recorded",
+            "zh": "未记录"
+          },
+          "47,5%"
+        ],
+        [
+          "PT Adyawinsa Electrical & Power",
+          "Bekasi",
+          "6 MWp",
+          "47,5%"
+        ],
+        [
+          "PT Sankeindo",
+          "Tangerang Selatan",
+          "120 MWp",
+          "46,5%"
+        ],
+        [
+          "PT Azet Surya Lestari",
+          "Tangerang",
+          "15 MWp",
+          "40%"
+        ],
+        [
+          "PT Deltamas Solusindo",
+          "Bogor",
+          "5 MWp",
+          "47,5%"
+        ],
+        [
+          "PT Jembo Energindo",
+          "Tangerang",
+          "100 MWp",
+          "54,48%"
+        ],
+        [
+          "PT Surya Utama Putra",
+          "Kabupaten Bandung",
+          "45 MWp",
+          "47,5%"
+        ],
+        [
+          "PT Swadaya Prima Utama",
+          "Jakarta",
+          "40 MWp",
+          "47,5%"
+        ]
+      ],
+      "sumber": [],
+      "catatan": {
+        "id": "Angka dari daftar pabrikan modul surya Ditjen EBTKE yang dipakai situs ini, diterima 7 November 2026, tanpa tautan publik. Angkanya berbeda dari rentang 30 sampai 75 MWp di bahan, dan tempat Wijaya Karya tercatat Bogor, bukan khusus Cileungsi. TKDN, SPPT-SNI, dan kapasitas berubah, jadi periksa sertifikat aktif sebelum kontrak. Nama Indondaya di bahan tidak ada di daftar itu.",
+        "en": "Figures come from the EBTKE solar module maker list used by this site, received 7 November 2026, with no public link. They differ from the 30 to 75 MWp range in the material. Local content, SPPT-SNI and capacity change, so check active certificates before contracting. The name Indondaya in the material is not on that list.",
+        "zh": "数据来自本站采用的 EBTKE 组件厂商清单（2026 年 11 月 7 日收到，无公开链接），与原材料所称 30 至 75 MWp 区间不同。本地成分、SPPT-SNI 和产能会变化，签约前请核查有效证书。材料中的 Indondaya 不在该清单内。"
+      }
+    }
+  ]
 }

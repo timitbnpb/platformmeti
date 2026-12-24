@@ -1,2120 +1,2120 @@
 {
- "lapis": "publik",
- "dibangun_pada": "2026-12-25",
- "k": "rumah-tangga",
- "nama": {
-  "id": "Rumah tangga dan konsumen",
-  "en": "Households and consumers",
-  "zh": "家庭与消费者"
- },
- "tema": [
-  {
-   "k": "tarif-biaya",
-   "nama": {
-    "id": "Tarif, biaya, dan balik modal",
-    "en": "Tariffs, costs and payback",
-    "zh": "电价、成本与回收期"
-   }
+  "lapis": "publik",
+  "dibangun_pada": "2026-12-25",
+  "k": "rumah-tangga",
+  "nama": {
+    "id": "Rumah tangga dan konsumen",
+    "en": "Households and consumers",
+    "zh": "家庭与消费者"
   },
-  {
-   "k": "aturan-kuota",
-   "nama": {
-    "id": "Aturan dan kuota",
-    "en": "Rules and quota",
-    "zh": "法规与配额"
-   }
-  },
-  {
-   "k": "desain",
-   "nama": {
-    "id": "Ukuran sistem dan baterai",
-    "en": "System size and batteries",
-    "zh": "系统容量与电池"
-   }
-  },
-  {
-   "k": "perawatan",
-   "nama": {
-    "id": "Perawatan dan umur alat",
-    "en": "Care and equipment life",
-    "zh": "维护与设备寿命"
-   }
-  },
-  {
-   "k": "vendor-izin",
-   "nama": {
-    "id": "Memilih vendor dan dokumen",
-    "en": "Choosing a vendor and documents",
-    "zh": "选择安装商与文件"
-   }
-  }
- ],
- "butir": [
-  {
-   "n": 1,
-   "k": "pakai-sendiri-bukan-jual",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Fokus pada pemakaian sendiri, bukan menjual ke PLN",
-    "en": "Focus on self-consumption, not selling to PLN",
-    "zh": "重点是自用，而不是卖电给PLN"
-   },
-   "isi": {
-    "id": "Sejak Permen ESDM 2/2024, kelebihan listrik PLTS atap yang masuk ke jaringan PLN tidak mengurangi tagihan (Pasal 13). Penghematan hanya datang dari listrik yang Anda pakai langsung. Sebelum membeli, catat pemakaian siang dan malam, golongan tarif, dan legalitas pemasang.",
-    "en": "Under Permen ESDM 2/2024 (the energy minister's regulation on rooftop solar), surplus power sent into the PLN grid does not reduce your bill (Article 13). You save only on electricity you use directly. Before buying, note your day and night use, your tariff class and the installer's legal standing.",
-    "zh": "根据Permen ESDM 2/2024（能源部屋顶光伏部长条例）第13条，送入PLN电网的多余电量不抵扣电费。只有直接自用的电才能省钱。购买前请记录白天与夜间用电、电价类别，并核实安装商资质。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
+  "tema": [
     {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 2,
-   "k": "tarif-nonsubsidi-menentukan",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Makin tinggi tarif Anda, makin cepat balik modal",
-    "en": "The higher your tariff, the faster the payback",
-    "zh": "电价越高，回本越快"
-   },
-   "isi": {
-    "id": "Pada triwulan IV 2026 tarif tidak berubah: Rp1.352 per kWh untuk 900 VA rumah tangga mampu, Rp1.444,70 untuk 1.300 sampai 2.200 VA, dan Rp1.699,53 untuk 3.500 VA ke atas. Cek golongan di tagihan atau PLN Mobile, lalu cek ulang tarif tiap triwulan.",
-    "en": "Tariffs were unchanged in Q4 2026: Rp1,352 per kWh for 900 VA non-subsidised households, Rp1,444.70 for 1,300 to 2,200 VA, and Rp1,699.53 for 3,500 VA and above. Check your class on your bill or in PLN Mobile, and re-check the tariff every quarter.",
-    "zh": "2026年第四季度电价不变：900 VA非补贴家庭每kWh 1,352印尼盾，1,300至2,200 VA为1,444.70印尼盾，3,500 VA及以上为1,699.53印尼盾。请在账单或PLN Mobile上确认类别，并每季度复核电价。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "PLN, tarif triwulan IV 2026 tetap",
-     "url": "https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap",
-     "tanggal": "2026-11-03"
+      "k": "tarif-biaya",
+      "nama": {
+        "id": "Tarif, biaya, dan balik modal",
+        "en": "Tariffs, costs and payback",
+        "zh": "电价、成本与回收期"
+      }
     },
     {
-     "nama": "Diberitakan Kompas.com, daftar tarif listrik November 2026",
-     "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan",
-     "tanggal": "2026-11-02"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 3,
-   "k": "pelanggan-subsidi-kurang-cocok",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Pelanggan bersubsidi jarang untung dari PLTS atap",
-    "en": "Subsidised customers rarely gain from rooftop solar",
-    "zh": "补贴用户安装屋顶光伏通常不划算"
-   },
-   "isi": {
-    "id": "Tarif subsidi hanya Rp415 per kWh (450 VA) dan Rp605 per kWh (900 VA). Perkiraan kasar kami untuk biaya listrik surya sekitar Rp1.100 per kWh: modal Rp15 juta per kWp, 25 tahun, bunga 8%, perawatan 1% per tahun, produksi 1.440 kWh per kWp per tahun. Kalau tujuan Anda hanya berhemat, lebih baik kurangi pemakaian yang boros dulu.",
-    "en": "Subsidised tariffs are only Rp415 per kWh (450 VA) and Rp605 per kWh (900 VA). Our rough estimate of solar cost is about Rp1,100 per kWh: Rp15 million per kWp, 25 years, 8% interest, 1% yearly upkeep and 1,440 kWh per kWp a year. If your only goal is saving money, cut wasteful use first.",
-    "zh": "补贴电价仅为每kWh 415印尼盾（450 VA）和605印尼盾（900 VA）。我们粗略估算光伏成本约为每kWh 1,100印尼盾：每kWp投资1500万印尼盾、25年、利率8%、每年维护1%、每kWp年发电1,440 kWh。如果只为省钱，请先减少浪费用电。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Diberitakan Kompas.com, daftar tarif listrik November 2026",
-     "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan",
-     "tanggal": "2026-11-02"
+      "k": "aturan-kuota",
+      "nama": {
+        "id": "Aturan dan kuota",
+        "en": "Rules and quota",
+        "zh": "法规与配额"
+      }
     },
     {
-     "nama": "Diberitakan Metro TV News, tarif listrik 7 sampai 13 Desember 2026",
-     "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya",
-     "tanggal": "2026-12"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 4,
-   "k": "harga-on-grid-vendor",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Perkiraan harga sistem on-grid dari vendor",
-    "en": "Vendor price estimates for on-grid systems",
-    "zh": "安装商的并网系统报价参考"
-   },
-   "isi": {
-    "id": "Satu vendor memperkirakan paket on-grid 2026: 3 kW Rp35 sampai 45 juta, 5 kW Rp55 sampai 70 juta, 7 kW Rp75 sampai 95 juta, 10 kW Rp100 sampai 130 juta. Perizinan PLN dan PPN belum termasuk. Ini bukan harga pasar resmi, jadi minta penawaran tertulis.",
-    "en": "One vendor estimates 2026 on-grid packages at Rp35 to 45 million for 3 kW, Rp55 to 70 million for 5 kW, Rp75 to 95 million for 7 kW and Rp100 to 130 million for 10 kW. PLN permitting and VAT are excluded. This is not an official market price, so ask for written quotes.",
-    "zh": "某安装商估计2026年并网套餐价格：3 kW为3500万至4500万印尼盾，5 kW为5500万至7000万，7 kW为7500万至9500万，10 kW为1亿至1.3亿。不含PLN手续和增值税。这并非官方市场价，请索取书面报价。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
+      "k": "desain",
+      "nama": {
+        "id": "Ukuran sistem dan baterai",
+        "en": "System size and batteries",
+        "zh": "系统容量与电池"
+      }
     },
     {
-     "nama": "Diberitakan Industry.co.id, biaya dan hitungan panel surya",
-     "url": "https://www.industry.co.id/read/157290/panel-surya-bisa-hemat-tagihan-ini-biaya-dan-hitungannya",
-     "tanggal": "2026-10-12"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 5,
-   "k": "harga-hybrid-baterai",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Harga sistem hybrid dengan baterai sangat bervariasi",
-    "en": "Hybrid system prices vary widely",
-    "zh": "带电池的混合系统价格差异很大"
-   },
-   "isi": {
-    "id": "Contoh paket satu vendor pada 2026, terpasang dan belum termasuk PPN: 2,2 kWp dengan baterai 5 kWh Rp52 juta, 3,3 kWp dengan 5 kWh Rp72 juta, 4 kWp dengan 10 kWh Rp95 juta, dan 7,1 kWp dengan 20 kWh Rp195 juta. Bandingkan harga bersama kapasitas baterai, merek, dan PPN.",
-    "en": "One vendor's 2026 packages, installed and before VAT: 2.2 kWp with a 5 kWh battery Rp52 million, 3.3 kWp with 5 kWh Rp72 million, 4 kWp with 10 kWh Rp95 million and 7.1 kWp with 20 kWh Rp195 million. Compare price together with battery size, brand and VAT.",
-    "zh": "某商家2026年套餐（含安装、不含增值税）：2.2 kWp配5 kWh电池5200万印尼盾，3.3 kWp配5 kWh为7200万，4 kWp配10 kWh为9500万，7.1 kWp配20 kWh为1.95亿。比价时请同时比较电池容量、品牌和增值税。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Kisaran bahan (Rp58,8 juta untuk 3,57 kWp sampai Rp181,8 juta untuk 15,47 kWp) tidak ditemukan di sumber, jadi diganti harga yang bisa dibaca. Penawaran vendor itu tertulis berlaku sampai 30 April 2026; minta harga terbaru.",
-    "en": "The material's range (Rp58.8 million for 3.57 kWp to Rp181.8 million for 15.47 kWp) was not found in any source, so readable prices replace it. The vendor offer is stated as valid until 30 April 2026; ask for current prices.",
-    "zh": "资料所列区间（3.57 kWp 5880万至15.47 kWp 1.818亿印尼盾）未找到来源，故改用可查价格。该报价注明有效期至2026年4月30日，请索取最新价格。"
-   },
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), paket residensial hybrid",
-     "url": "https://partnersurya.id/paket-residensial/",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 6,
-   "k": "harga-off-grid",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Off-grid cocok bila jaringan PLN tidak ada",
-    "en": "Off-grid suits places without a PLN grid",
-    "zh": "无PLN电网地区适合离网系统"
-   },
-   "isi": {
-    "id": "Sistem off-grid masuk akal bila jaringan PLN tidak ada. Contoh harga toko daring yang dicatat satu vendor pada 2026: 3,1 kWp dengan baterai 5 kWh Rp58,9 juta dan 4,96 kWp dengan 10 kWh Rp83 juta. Harga sangat bergantung pada baterai, jadi minta penawaran berdasarkan daftar beban dan lama cadangan.",
-    "en": "Off-grid systems make sense where there is no PLN grid. Online shop prices recorded by one vendor in 2026: 3.1 kWp with a 5 kWh battery Rp58.9 million and 4.96 kWp with 10 kWh Rp83 million. Price depends heavily on the battery, so ask for quotes based on your load list and backup duration.",
-    "zh": "没有PLN电网时离网系统才合理。某商家2026年记录的网店价格：3.1 kWp配5 kWh电池5890万印尼盾，4.96 kWp配10 kWh为8300万。价格主要取决于电池，请按负载清单和备用时长索取报价。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Rentang bahan (Rp45 sampai 55 juta untuk 3 kWp, sampai Rp165 juta untuk 10 kWp) tidak ditemukan sumbernya; contoh yang terbaca lebih mahal untuk ukuran sekitar 3 kWp.",
-    "en": "No source was found for the material's range (Rp45 to 55 million for 3 kWp, up to Rp165 million for 10 kWp); the example we could read costs more at about 3 kWp.",
-    "zh": "资料区间（3 kWp 4500万至5500万，10 kWp最高1.65亿印尼盾）未找到来源；可查到的约3 kWp示例更贵。"
-   },
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), paket residensial hybrid",
-     "url": "https://partnersurya.id/paket-residensial/",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung baterai cadangan",
-      "en": "Size a backup battery",
-      "zh": "计算备用电池"
-     },
-     "href": "/alat?a=C05"
-    }
-   ]
-  },
-  {
-   "n": 7,
-   "k": "rumus-balik-modal",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Rumus balik modal sederhana",
-    "en": "A simple payback formula",
-    "zh": "简单的回本公式"
-   },
-   "isi": {
-    "id": "Balik modal (tahun) = biaya investasi dibagi penghematan per tahun. Contoh vendor: Rp65 juta untuk 5 kW dengan produksi 600 kWh per bulan pada tarif Rp1.700 menghemat Rp12,24 juta setahun, jadi sekitar 5,3 tahun. Itu berlaku bila semua produksi terpakai; kalau sebagian terbuang, balik modal lebih lama.",
-    "en": "Payback (years) = investment divided by yearly savings. A vendor example: Rp65 million for 5 kW producing 600 kWh a month at Rp1,700 saves Rp12.24 million a year, about 5.3 years. That holds only if all output is used; wasted output lengthens payback.",
-    "zh": "回本年数 = 投资额 ÷ 每年节省额。安装商示例：5 kW系统投资6500万印尼盾，月发电600 kWh，电价1,700印尼盾，年省1224万，约5.3年回本。前提是发电全部自用；若有浪费，回本期更长。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 8,
-   "k": "rentang-balik-modal",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Balik modal bisa lebih lama dari 5 sampai 7 tahun",
-    "en": "Payback can be longer than 5 to 7 years",
-    "zh": "回本期可能超过5至7年"
-   },
-   "isi": {
-    "id": "Angka 5 sampai 7 tahun adalah klaim vendor, bukan jaminan. Simulasi lain, dengan tarif Rp1.699,53 dan 70 sampai 80% listrik surya dipakai langsung, memperkirakan 8,4 tahun untuk 3 kWp, 7,3 tahun untuk 5 kWp, dan 6,6 tahun untuk 7 kWp. Hitung dari tagihan dan pemakaian siang Anda sendiri, bukan dari rata-rata.",
-    "en": "The 5 to 7 year figure is a vendor claim, not a guarantee. Another simulation, at a Rp1,699.53 tariff with 70 to 80% of output self-used, gives 8.4 years for 3 kWp, 7.3 years for 5 kWp and 6.6 years for 7 kWp. Calculate from your own bill and daytime use, not from an average.",
-    "zh": "5至7年是商家说法，并非保证。另一项测算（电价1,699.53印尼盾，自用70至80%）为：3 kWp约8.4年，5 kWp约7.3年，7 kWp约6.6年。请按您自己的电费和白天用电计算，而不是参照平均值。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Rentang bahan terlalu sempit; sistem kecil atau pemakaian siang rendah bisa jauh lebih lama.",
-    "en": "The stated range is too narrow; small systems or low daytime use can take much longer.",
-    "zh": "原区间过窄；小系统或白天用电少时回本要久得多。"
-   },
-   "sumber": [
-    {
-     "nama": "Diberitakan Industry.co.id, biaya dan hitungan panel surya",
-     "url": "https://www.industry.co.id/read/157290/panel-surya-bisa-hemat-tagihan-ini-biaya-dan-hitungannya",
-     "tanggal": "2026-10-12"
+      "k": "perawatan",
+      "nama": {
+        "id": "Perawatan dan umur alat",
+        "en": "Care and equipment life",
+        "zh": "维护与设备寿命"
+      }
     },
     {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
+      "k": "vendor-izin",
+      "nama": {
+        "id": "Memilih vendor dan dokumen",
+        "en": "Choosing a vendor and documents",
+        "zh": "选择安装商与文件"
+      }
     }
-   ],
-   "tautan": [
+  ],
+  "butir": [
     {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 9,
-   "k": "ukuran-dari-beban-siang",
-   "tema": "desain",
-   "judul": {
-    "id": "Ukur sistem dari beban siang, bukan luas atap",
-    "en": "Size from daytime load, not roof area",
-    "zh": "按白天负荷而非屋顶面积定容量"
-   },
-   "isi": {
-    "id": "Tanpa baterai, produksi yang melebihi pemakaian siang masuk jaringan dan tidak mengurangi tagihan. Ambil tagihan 12 bulan, catat alat yang menyala antara pagi dan sore, lalu pilih kapasitas yang hampir seluruhnya terpakai. Aturan juga meminta kapasitas sesuai kebutuhan dan kuota.",
-    "en": "Without a battery, output above your daytime use goes to the grid and does not cut your bill. Take 12 months of bills, list what runs from morning to afternoon, and choose a size you will use almost fully. The rules also tie capacity to your need and the quota.",
-    "zh": "没有电池时，超出白天用电的发电量会送入电网且不抵扣电费。请查看12个月账单，列出白天运行的电器，选择几乎能全部自用的容量。条例也要求容量与需求和配额相符。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 10,
-   "k": "faktor-mempercepat",
-   "tema": "desain",
-   "judul": {
-    "id": "Hal yang mempercepat balik modal",
-    "en": "What speeds up payback",
-    "zh": "加快回本的因素"
-   },
-   "isi": {
-    "id": "Tagihan tinggi, beban siang besar (AC, pompa, kerja dari rumah, mengisi mobil listrik), atap tanpa bayangan, dan sistem on-grid tanpa baterai. Arah atap ideal bergantung pada letak: di selatan khatulistiwa (misalnya Jawa dan Bali) utara, di utara khatulistiwa selatan.",
-    "en": "High bills, large daytime load (air conditioning, pumps, working from home, charging an electric car), an unshaded roof and an on-grid system without battery. The best roof direction depends on location: north if south of the equator (Java, Bali), south if north of it.",
-    "zh": "电费高、白天负荷大（空调、水泵、居家办公、给电动车充电）、屋顶无遮挡、无电池的并网系统。最佳朝向取决于位置：赤道以南（如爪哇、巴厘）朝北，赤道以北朝南。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut atap menghadap utara untuk semua; itu hanya tepat di selatan khatulistiwa. Di dekat khatulistiwa selisihnya kecil bila panel dipasang landai.",
-    "en": "The material says north-facing for everyone; that is right only south of the equator. Near the equator the difference is small on low tilts.",
-    "zh": "原文称一律朝北，仅适用于赤道以南。赤道附近低倾角安装时差别很小。"
-   },
-   "sumber": [
-    {
-     "nama": "Energy Education, University of Calgary, Solar panel orientation",
-     "url": "https://energyeducation.ca/encyclopedia/Solar_panel_orientation",
-     "tanggal": "2026"
+      "n": 1,
+      "k": "pakai-sendiri-bukan-jual",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Fokus pada pemakaian sendiri, bukan menjual ke PLN",
+        "en": "Focus on self-consumption, not selling to PLN",
+        "zh": "重点是自用，而不是卖电给PLN"
+      },
+      "isi": {
+        "id": "Sejak Permen ESDM 2/2024, kelebihan listrik PLTS atap yang masuk ke jaringan PLN tidak mengurangi tagihan (Pasal 13). Penghematan hanya datang dari listrik yang Anda pakai langsung. Sebelum membeli, catat pemakaian siang dan malam, golongan tarif, dan legalitas pemasang.",
+        "en": "Under Permen ESDM 2/2024 (the energy minister's regulation on rooftop solar), surplus power sent into the PLN grid does not reduce your bill (Article 13). You save only on electricity you use directly. Before buying, note your day and night use, your tariff class and the installer's legal standing.",
+        "zh": "根据Permen ESDM 2/2024（能源部屋顶光伏部长条例）第13条，送入PLN电网的多余电量不抵扣电费。只有直接自用的电才能省钱。购买前请记录白天与夜间用电、电价类别，并核实安装商资质。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 11,
-   "k": "faktor-memperlambat",
-   "tema": "desain",
-   "judul": {
-    "id": "Hal yang memperlambat balik modal",
-    "en": "What slows payback",
-    "zh": "拖慢回本的因素"
-   },
-   "isi": {
-    "id": "Tagihan kecil (bahan memakai patokan di bawah Rp500 ribu per bulan), pemakaian dominan malam, bayangan pohon atau gedung, dan baterai. Vendor memperkirakan baterai menaikkan biaya sekitar 30 sampai 50%. Patokan Rp500 ribu hanya pegangan kasar, hitung pemakaian siang Anda.",
-    "en": "Small bills (the material uses under Rp500,000 a month), mostly night-time use, shade from trees or buildings, and batteries. A vendor estimates a battery adds about 30 to 50% to cost. The Rp500,000 mark is only a rule of thumb; calculate your daytime use.",
-    "zh": "电费低（资料以每月低于50万印尼盾为参考）、主要夜间用电、树木或建筑遮挡以及加装电池。某商家估计电池使成本增加约30至50%。50万只是经验值，请计算您的白天用电量。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 12,
-   "k": "jam-matahari-produksi",
-   "tema": "desain",
-   "judul": {
-    "id": "Produksi 1 kWp berbeda antardaerah",
-    "en": "Output per kWp differs by region",
-    "zh": "每kWp发电量因地区而异"
-   },
-   "isi": {
-    "id": "Vendor sering memakai 3,7 jam matahari efektif atau sekitar 120 kWh per kWp per bulan. Data Global Solar Atlas untuk ibu kota provinsi berkisar 1.252 sampai 1.688 kWh per kWp per tahun, atau sekitar 104 sampai 141 kWh per bulan. Pakai angka provinsi Anda, lalu kurangi bila atap terbayang.",
-    "en": "Vendors often use 3.7 peak sun hours, about 120 kWh per kWp a month. Global Solar Atlas values for provincial capitals range from 1,252 to 1,688 kWh per kWp a year, about 104 to 141 kWh a month. Use your province's figure and deduct for shading.",
-    "zh": "商家常按3.7个峰值日照小时、即每kWp每月约120 kWh估算。Global Solar Atlas各省会数据为每kWp每年1,252至1,688 kWh，约合每月104至141 kWh。请采用本省数值，有遮挡时再下调。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Satu angka 120 kWh tidak berlaku untuk semua daerah.",
-    "en": "A single 120 kWh figure does not fit every region.",
-    "zh": "单一的120 kWh并不适用于所有地区。"
-   },
-   "sumber": [
-    {
-     "nama": "Global Solar Atlas (World Bank Group), potensi produksi PV",
-     "url": "https://globalsolaratlas.info/",
-     "tanggal": "2026"
+      "n": 2,
+      "k": "tarif-nonsubsidi-menentukan",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Makin tinggi tarif Anda, makin cepat balik modal",
+        "en": "The higher your tariff, the faster the payback",
+        "zh": "电价越高，回本越快"
+      },
+      "isi": {
+        "id": "Pada triwulan IV 2026 tarif tidak berubah: Rp1.352 per kWh untuk 900 VA rumah tangga mampu, Rp1.444,70 untuk 1.300 sampai 2.200 VA, dan Rp1.699,53 untuk 3.500 VA ke atas. Cek golongan di tagihan atau PLN Mobile, lalu cek ulang tarif tiap triwulan.",
+        "en": "Tariffs were unchanged in Q4 2026: Rp1,352 per kWh for 900 VA non-subsidised households, Rp1,444.70 for 1,300 to 2,200 VA, and Rp1,699.53 for 3,500 VA and above. Check your class on your bill or in PLN Mobile, and re-check the tariff every quarter.",
+        "zh": "2026年第四季度电价不变：900 VA非补贴家庭每kWh 1,352印尼盾，1,300至2,200 VA为1,444.70印尼盾，3,500 VA及以上为1,699.53印尼盾。请在账单或PLN Mobile上确认类别，并每季度复核电价。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PLN, tarif triwulan IV 2026 tetap",
+          "url": "https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap",
+          "tanggal": "2026-11-03"
+        },
+        {
+          "nama": "Diberitakan Kompas.com, daftar tarif listrik November 2026",
+          "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan",
+          "tanggal": "2026-11-02"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 13,
-   "k": "pajak-listrik-daerah",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Pajak daerah atas listrik ikut mengubah penghematan",
-    "en": "Local electricity tax changes your savings",
-    "zh": "地方电力税影响节省额"
-   },
-   "isi": {
-    "id": "Pajak atas listrik kini bernama PBJT tenaga listrik dan diatur tiap daerah. Di Jakarta tarifnya 2,4% untuk listrik yang dibeli pelanggan di luar industri dan migas, tidak bertingkat menurut daya rumah. Listrik yang dihasilkan sendiri di bawah 200 kVA dan tidak memerlukan izin dikecualikan (Pasal 46), jadi PLTS rumah umumnya tidak kena. Cek Perda daerah Anda. Pelanggan prabayar yang memasang PLTS atap diubah menjadi pascabayar.",
-    "en": "The tax is now called PBJT on electricity and is set by each region. In Jakarta it is 2.4% on power bought by customers outside industry and oil and gas, not tiered by household capacity. Self-generated power below 200 kVA that needs no permit is exempt (Article 46), so home solar is generally not taxed. Check your region's bylaw. Prepaid customers who install rooftop solar are moved to postpaid.",
-    "zh": "电力税现称PBJT，由各地区规定。雅加达对工业和油气以外用户的外购电统一征2.4%，不按家庭容量分档。200 kVA以下且无需许可的自发电免税（第46条），因此家用光伏一般不征税。请查阅本地区条例。安装屋顶光伏的预付费用户须改为后付费。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Tarif Jakarta 2,4%, 3%, dan 4% menurut daya sudah tidak berlaku sejak Perda 1/2024. Tarif 1,5% untuk listrik yang dihasilkan sendiri hanya kena di luar pengecualian Pasal 46.",
-    "en": "Jakarta's 2.4%, 3% and 4% rates by capacity ended with Perda (regional bylaw) 1/2024. The 1.5% rate on self-generated power applies only outside the Article 46 exemption.",
-    "zh": "雅加达按容量征2.4%、3%、4%的税率自2024年第1号地方条例（Perda）起失效。自发电1.5%的税率仅适用于第46条免税范围之外。"
-   },
-   "sumber": [
-    {
-     "nama": "Perda DKI Jakarta 1/2024 tentang Pajak Daerah, Pasal 46 dan 53",
-     "url": "https://peraturan.bpk.go.id/Details/279709/perda-prov-dki-jakarta-no-1-tahun-2024",
-     "tanggal": "2024-01-05"
+      "n": 3,
+      "k": "pelanggan-subsidi-kurang-cocok",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Pelanggan bersubsidi jarang untung dari PLTS atap",
+        "en": "Subsidised customers rarely gain from rooftop solar",
+        "zh": "补贴用户安装屋顶光伏通常不划算"
+      },
+      "isi": {
+        "id": "Tarif subsidi hanya Rp415 per kWh (450 VA) dan Rp605 per kWh (900 VA). Perkiraan kasar kami untuk biaya listrik surya sekitar Rp1.100 per kWh: modal Rp15 juta per kWp, 25 tahun, bunga 8%, perawatan 1% per tahun, produksi 1.440 kWh per kWp per tahun. Kalau tujuan Anda hanya berhemat, lebih baik kurangi pemakaian yang boros dulu.",
+        "en": "Subsidised tariffs are only Rp415 per kWh (450 VA) and Rp605 per kWh (900 VA). Our rough estimate of solar cost is about Rp1,100 per kWh: Rp15 million per kWp, 25 years, 8% interest, 1% yearly upkeep and 1,440 kWh per kWp a year. If your only goal is saving money, cut wasteful use first.",
+        "zh": "补贴电价仅为每kWh 415印尼盾（450 VA）和605印尼盾（900 VA）。我们粗略估算光伏成本约为每kWh 1,100印尼盾：每kWp投资1500万印尼盾、25年、利率8%、每年维护1%、每kWp年发电1,440 kWh。如果只为省钱，请先减少浪费用电。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Diberitakan Kompas.com, daftar tarif listrik November 2026",
+          "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan",
+          "tanggal": "2026-11-02"
+        },
+        {
+          "nama": "Diberitakan Metro TV News, tarif listrik 7 sampai 13 Desember 2026",
+          "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya",
+          "tanggal": "2026-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 14,
-   "k": "tolak-janji-jual-listrik",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Tolak janji jual listrik ke PLN",
-    "en": "Reject promises of selling power to PLN",
-    "zh": "拒绝“卖电给PLN”的承诺"
-   },
-   "isi": {
-    "id": "Penawaran sistem baru yang menghitung hemat dari ekspor ke PLN salah. Kelebihan listrik tidak mengurangi tagihan (Pasal 13), dan Pasal 41 melarang memperjualbelikan listrik dari PLTS atap. Minta vendor menghitung ulang hanya dari pemakaian sendiri. Pengecualian hanya untuk pelanggan lama selama 10 tahun sejak disetujui.",
-    "en": "A new-system offer that counts savings from export to PLN is wrong. Surplus does not reduce your bill (Article 13), and Article 41 bans trading rooftop solar power. Ask the vendor to recalculate from self-consumption only. The exception covers older customers for 10 years from their approval.",
-    "zh": "新装系统报价若把向PLN送电算作节省，就是错误的。多余电量不抵电费（第13条），第41条还禁止买卖屋顶光伏电力。请要求商家仅按自用重新计算。仅老用户在获批后10年内例外。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baca Permen ESDM 2/2024",
-      "en": "Read Permen ESDM 2/2024",
-      "zh": "查看Permen ESDM 2/2024"
-     },
-     "href": "/regulasi?id=permen-esdm-2-2024"
-    }
-   ]
-  },
-  {
-   "n": 15,
-   "k": "tanpa-batas-100-persen",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Batas 100% daya tersambung sudah tidak ada",
-    "en": "The 100% of connected capacity cap is gone",
-    "zh": "接入容量100%上限已取消"
-   },
-   "isi": {
-    "id": "Permen ESDM 2/2024 tidak membatasi kapasitas sebesar 100% daya PLN. Kapasitas disesuaikan dengan kebutuhan Anda dan kuota wilayah (Pasal 12). Tetap sesuaikan dengan pemakaian siang, karena kelebihan tidak dibayar.",
-    "en": "Permen ESDM 2/2024 does not cap capacity at 100% of your PLN connection. Capacity follows your need and the area quota (Article 12). Still size it to daytime use, because surplus is not paid.",
-    "zh": "Permen ESDM 2/2024未将容量限制为PLN接入容量的100%。容量按您的需求和区域配额确定（第12条）。仍应按白天用电选型，因为多余电量没有报酬。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baca Permen ESDM 2/2024",
-      "en": "Read Permen ESDM 2/2024",
-      "zh": "查看Permen ESDM 2/2024"
-     },
-     "href": "/regulasi?id=permen-esdm-2-2024"
-    }
-   ]
-  },
-  {
-   "n": 16,
-   "k": "tanpa-biaya-paralel",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Tidak ada biaya paralel atau biaya kapasitas baru",
-    "en": "No new parallel or capacity charges",
-    "zh": "不再收取并网并联费和容量费"
-   },
-   "isi": {
-    "id": "Sistem PLTS atap tidak dikenai biaya operasi paralel (Pasal 29), dan aturan baru tidak memungut biaya kapasitas. Pelanggan lama yang memakai skema ekspor-impor tetap mengikuti ketentuan lamanya selama 10 tahun sejak disetujui. Periksa agar penawaran tidak memasukkan biaya tersebut.",
-    "en": "Rooftop solar systems pay no parallel operation fee (Article 29), and the new rules levy no capacity charge. Older export-import customers keep their old terms for 10 years from approval. Make sure your quote does not include such fees.",
-    "zh": "屋顶光伏系统不收并联运行费（第29条），新规也不收容量费。沿用净计量的老用户在获批后10年内仍按旧条款执行。请确认报价中未包含此类费用。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baca Permen ESDM 2/2024",
-      "en": "Read Permen ESDM 2/2024",
-      "zh": "查看Permen ESDM 2/2024"
-     },
-     "href": "/regulasi?id=permen-esdm-2-2024"
-    }
-   ]
-  },
-  {
-   "n": 17,
-   "k": "jadwal-januari-juli",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Permohonan diajukan Januari atau Juli",
-    "en": "Apply in January or July",
-    "zh": "每年1月或7月提交申请"
-   },
-   "isi": {
-    "id": "Permohonan PLTS atap tersambung PLN diajukan pada bulan Januari atau Juli (Pasal 14), lewat layanan PLN seperti PLN Mobile. Siapkan data pelanggan dan rencana kapasitas sebelum bulan itu. Kementerian ESDM merencanakan pendaftaran dibuka sepanjang tahun setelah Perpres 100 GWp terbit.",
-    "en": "Applications for grid-connected rooftop solar are filed in January or July (Article 14) through PLN services such as PLN Mobile. Prepare your customer data and capacity plan beforehand. The ministry plans year-round registration once the 100 GWp presidential regulation is issued.",
-    "zh": "并网屋顶光伏须在1月或7月通过PLN Mobile等PLN渠道申请（第14条）。请提前备好用户资料和容量方案。能源部计划在100 GWp总统条例出台后改为全年受理。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
+      "n": 4,
+      "k": "harga-on-grid-vendor",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Perkiraan harga sistem on-grid dari vendor",
+        "en": "Vendor price estimates for on-grid systems",
+        "zh": "安装商的并网系统报价参考"
+      },
+      "isi": {
+        "id": "Satu vendor memperkirakan paket on-grid 2026: 3 kW Rp35 sampai 45 juta, 5 kW Rp55 sampai 70 juta, 7 kW Rp75 sampai 95 juta, 10 kW Rp100 sampai 130 juta. Perizinan PLN dan PPN belum termasuk. Ini bukan harga pasar resmi, jadi minta penawaran tertulis.",
+        "en": "One vendor estimates 2026 on-grid packages at Rp35 to 45 million for 3 kW, Rp55 to 70 million for 5 kW, Rp75 to 95 million for 7 kW and Rp100 to 130 million for 10 kW. PLN permitting and VAT are excluded. This is not an official market price, so ask for written quotes.",
+        "zh": "某安装商估计2026年并网套餐价格：3 kW为3500万至4500万印尼盾，5 kW为5500万至7000万，7 kW为7500万至9500万，10 kW为1亿至1.3亿。不含PLN手续和增值税。这并非官方市场价，请索取书面报价。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        },
+        {
+          "nama": "Diberitakan Industry.co.id, biaya dan hitungan panel surya",
+          "url": "https://www.industry.co.id/read/157290/panel-surya-bisa-hemat-tagihan-ini-biaya-dan-hitungannya",
+          "tanggal": "2026-10-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "Diberitakan Kontan, skema baru pendaftaran PLTS atap",
-     "url": "https://industri.kontan.co.id/news/kementerian-esdm-siapkan-skema-baru-untuk-pendaftaran-pasang-plts-atap",
-     "tanggal": "2026-12-13"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panduan langkah pasang PLTS atap",
-      "en": "Step-by-step rooftop solar guide",
-      "zh": "屋顶光伏安装步骤指南"
-     },
-     "href": "/panduan"
-    }
-   ]
-  },
-  {
-   "n": 18,
-   "k": "kuota-kapasitas-inverter",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Kapasitas dihitung dari inverter",
-    "en": "Capacity is counted by the inverter",
-    "zh": "容量按逆变器计算"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, sejak Januari 2026 kuota dihitung dari daya keluaran inverter (watt), bukan total Wp modul. Permen ESDM 2/2024 memang memakai kapasitas total inverter untuk izin dan SLO (Pasal 19 dan 27). Isi formulir sesuai data inverter dan tanyakan PLN.",
-    "en": "According to METI's material, since January 2026 quota is counted by inverter output (watts), not total module Wp. Permen ESDM 2/2024 does use total inverter capacity for licensing and SLO (Articles 19 and 27). Fill in forms with inverter data and ask PLN.",
-    "zh": "据METI资料，自2026年1月起配额按逆变器输出功率（瓦）而非组件总Wp计算。Permen ESDM 2/2024在许可和SLO方面确实按逆变器总容量认定（第19、27条）。请按逆变器数据填表并向PLN确认。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Aturan tertulis tentang perhitungan kuota sejak Januari 2026 tidak ditemukan.",
-    "en": "No written rule on quota counting from January 2026 was found.",
-    "zh": "未找到关于2026年1月起配额计算方式的书面规定。"
-   },
-   "sumber": [],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panduan langkah pasang PLTS atap",
-      "en": "Step-by-step rooftop solar guide",
-      "zh": "屋顶光伏安装步骤指南"
-     },
-     "href": "/panduan"
-    }
-   ]
-  },
-  {
-   "n": 19,
-   "k": "persetujuan-30-hari",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Tenggat 30 hari dihitung sejak periode pendaftaran ditutup",
-    "en": "The 30 days run from the close of the application period",
-    "zh": "30天自申请期结束起算"
-   },
-   "isi": {
-    "id": "PLN harus menyetujui atau menolak paling lambat 30 hari kalender sejak batas pengajuan (Januari atau Juli) berakhir (Pasal 15). Bila tidak ada jawaban, permohonan dianggap disetujui. Bila ditolak karena kuota habis, Anda masuk daftar tunggu periode berikutnya.",
-    "en": "PLN must approve or reject within 30 calendar days after the application window (January or July) closes (Article 15). With no answer, the application is deemed approved. If rejected for lack of quota, you join the waiting list for the next period.",
-    "zh": "PLN须在申请期（1月或7月）结束后30个日历日内批准或拒绝（第15条）。逾期未答复视为批准。因配额不足被拒的，列入下一期候补名单。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Hitungan bukan sejak permohonan lengkap diajukan, melainkan sejak periode pengajuan berakhir.",
-    "en": "The clock starts when the application window closes, not when your complete application is filed.",
-    "zh": "起算点是申请期结束，而非您提交完整申请之日。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baca Permen ESDM 2/2024",
-      "en": "Read Permen ESDM 2/2024",
-      "zh": "查看Permen ESDM 2/2024"
-     },
-     "href": "/regulasi?id=permen-esdm-2-2024"
-    }
-   ]
-  },
-  {
-   "n": 20,
-   "k": "rencana-hapus-kuota",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Kuota masih berlaku, perubahan sedang disiapkan",
-    "en": "The quota still applies; changes are being prepared",
-    "zh": "配额仍有效，调整正在筹备"
-   },
-   "isi": {
-    "id": "Per Desember 2026 kuota masih wajib. Kontan memberitakan skema baru tetap memakai istilah kuota dengan jumlah jauh lebih besar dan pendaftaran sepanjang tahun. Suara.com mengutip Dirjen EBTKE bahwa tidak ada lagi sistem kuota. Keduanya menunggu Perpres 100 GWp, jadi ikuti aturan yang berlaku.",
-    "en": "As of December 2026 the quota still applies. Kontan reports the new scheme keeps the term quota, with a far larger volume and year-round registration. Suara.com quotes the director general saying the quota system will end. Both await the 100 GWp presidential regulation, so follow current rules.",
-    "zh": "截至2026年12月，配额仍须遵守。Kontan报道新方案仍沿用“配额”一词，但额度大幅增加并全年受理。Suara.com引述总司长称将不再设配额。两者都有待100 GWp总统条例，请按现行规定办理。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Belum pasti kuota dihapus; pemberitaan tidak seragam.",
-    "en": "It is not settled that the quota will be removed; reports differ.",
-    "zh": "是否取消配额尚无定论，各报道不一致。"
-   },
-   "sumber": [
-    {
-     "nama": "Diberitakan Kontan, skema baru pendaftaran PLTS atap",
-     "url": "https://industri.kontan.co.id/news/kementerian-esdm-siapkan-skema-baru-untuk-pendaftaran-pasang-plts-atap",
-     "tanggal": "2026-12-13"
+      "n": 5,
+      "k": "harga-hybrid-baterai",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Harga sistem hybrid dengan baterai sangat bervariasi",
+        "en": "Hybrid system prices vary widely",
+        "zh": "带电池的混合系统价格差异很大"
+      },
+      "isi": {
+        "id": "Contoh paket satu vendor pada 2026, terpasang dan belum termasuk PPN: 2,2 kWp dengan baterai 5 kWh Rp52 juta, 3,3 kWp dengan 5 kWh Rp72 juta, 4 kWp dengan 10 kWh Rp95 juta, dan 7,1 kWp dengan 20 kWh Rp195 juta. Bandingkan harga bersama kapasitas baterai, merek, dan PPN.",
+        "en": "One vendor's 2026 packages, installed and before VAT: 2.2 kWp with a 5 kWh battery Rp52 million, 3.3 kWp with 5 kWh Rp72 million, 4 kWp with 10 kWh Rp95 million and 7.1 kWp with 20 kWh Rp195 million. Compare price together with battery size, brand and VAT.",
+        "zh": "某商家2026年套餐（含安装、不含增值税）：2.2 kWp配5 kWh电池5200万印尼盾，3.3 kWp配5 kWh为7200万，4 kWp配10 kWh为9500万，7.1 kWp配20 kWh为1.95亿。比价时请同时比较电池容量、品牌和增值税。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Kisaran bahan (Rp58,8 juta untuk 3,57 kWp sampai Rp181,8 juta untuk 15,47 kWp) tidak ditemukan di sumber, jadi diganti harga yang bisa dibaca. Penawaran vendor itu tertulis berlaku sampai 30 April 2026; minta harga terbaru.",
+        "en": "The material's range (Rp58.8 million for 3.57 kWp to Rp181.8 million for 15.47 kWp) was not found in any source, so readable prices replace it. The vendor offer is stated as valid until 30 April 2026; ask for current prices.",
+        "zh": "资料所列区间（3.57 kWp 5880万至15.47 kWp 1.818亿印尼盾）未找到来源，故改用可查价格。该报价注明有效期至2026年4月30日，请索取最新价格。"
+      },
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), paket residensial hybrid",
+          "url": "https://partnersurya.id/paket-residensial/",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "Diberitakan Suara.com, PLTS atap tanpa kuota",
-     "url": "https://www.suara.com/bisnis/2026/12/17/161728/plts-atap-tanpa-kuota-segera-berlaku-kabar-baik-untuk-publik-dan-pln",
-     "tanggal": "2026-12-17"
+      "n": 6,
+      "k": "harga-off-grid",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Off-grid cocok bila jaringan PLN tidak ada",
+        "en": "Off-grid suits places without a PLN grid",
+        "zh": "无PLN电网地区适合离网系统"
+      },
+      "isi": {
+        "id": "Sistem off-grid masuk akal bila jaringan PLN tidak ada. Contoh harga toko daring yang dicatat satu vendor pada 2026: 3,1 kWp dengan baterai 5 kWh Rp58,9 juta dan 4,96 kWp dengan 10 kWh Rp83 juta. Harga sangat bergantung pada baterai, jadi minta penawaran berdasarkan daftar beban dan lama cadangan.",
+        "en": "Off-grid systems make sense where there is no PLN grid. Online shop prices recorded by one vendor in 2026: 3.1 kWp with a 5 kWh battery Rp58.9 million and 4.96 kWp with 10 kWh Rp83 million. Price depends heavily on the battery, so ask for quotes based on your load list and backup duration.",
+        "zh": "没有PLN电网时离网系统才合理。某商家2026年记录的网店价格：3.1 kWp配5 kWh电池5890万印尼盾，4.96 kWp配10 kWh为8300万。价格主要取决于电池，请按负载清单和备用时长索取报价。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Rentang bahan (Rp45 sampai 55 juta untuk 3 kWp, sampai Rp165 juta untuk 10 kWp) tidak ditemukan sumbernya; contoh yang terbaca lebih mahal untuk ukuran sekitar 3 kWp.",
+        "en": "No source was found for the material's range (Rp45 to 55 million for 3 kWp, up to Rp165 million for 10 kWp); the example we could read costs more at about 3 kWp.",
+        "zh": "资料区间（3 kWp 4500万至5500万，10 kWp最高1.65亿印尼盾）未找到来源；可查到的约3 kWp示例更贵。"
+      },
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), paket residensial hybrid",
+          "url": "https://partnersurya.id/paket-residensial/",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung baterai cadangan",
+            "en": "Size a backup battery",
+            "zh": "计算备用电池"
+          },
+          "href": "/alat?a=C05"
+        }
+      ]
     },
     {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baca Permen ESDM 2/2024",
-      "en": "Read Permen ESDM 2/2024",
-      "zh": "查看Permen ESDM 2/2024"
-     },
-     "href": "/regulasi?id=permen-esdm-2-2024"
-    }
-   ]
-  },
-  {
-   "n": 21,
-   "k": "iuptls-di-atas-500-kw",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Sampai 500 kW cukup lapor sekali",
-    "en": "Up to 500 kW, one report is enough",
-    "zh": "500 kW以下只需报告一次"
-   },
-   "isi": {
-    "id": "Sistem dengan total kapasitas inverter lebih dari 500 kW wajib punya izin usaha untuk kepentingan sendiri (IUPTLS). Sampai 500 kW cukup satu kali laporan kepada Menteri atau gubernur sebelum pembangunan (Pasal 17 dan 18). Rumah tangga hampir selalu masuk kelompok kedua.",
-    "en": "Systems with total inverter capacity above 500 kW need an own-use business licence (IUPTLS). Up to 500 kW, a single report to the minister or governor before construction is enough (Articles 17 and 18). Households almost always fall in the second group.",
-    "zh": "逆变器总容量超过500 kW须取得自用供电营业许可（IUPTLS）。500 kW以下只需在施工前向部长或省长报告一次（第17、18条）。家庭用户几乎都属于后者。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Ukurannya kW inverter, bukan kWp panel, dan laporan bisa kepada Menteri atau gubernur sesuai kewenangan.",
-    "en": "The measure is inverter kW, not panel kWp, and the report goes to the minister or governor by jurisdiction.",
-    "zh": "衡量标准是逆变器kW而非组件kWp，报告对象按管辖权为部长或省长。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baca Permen ESDM 2/2024",
-      "en": "Read Permen ESDM 2/2024",
-      "zh": "查看Permen ESDM 2/2024"
-     },
-     "href": "/regulasi?id=permen-esdm-2-2024"
-    }
-   ]
-  },
-  {
-   "n": 22,
-   "k": "alur-sesudah-kuota",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Urutan setelah permohonan disetujui",
-    "en": "Steps after approval",
-    "zh": "获批后的流程"
-   },
-   "isi": {
-    "id": "Setelah disetujui, sistem dipasang badan usaha bersertifikat. Sistem sampai 500 kW dengan panel kontrol menyatu, satu inverter (atau beberapa dengan total di bawah 10 kW), cukup memakai surat pernyataan, tetapi wajib mendapat nomor registrasi Menteri dalam 3 bulan sejak disetujui. Sistem lain wajib punya sertifikat laik operasi (SLO) dalam 6 bulan. Bila lewat, PLN membatalkan persetujuan (Pasal 24 sampai 26). Setelah itu PLN memasang meter dua arah.",
-    "en": "Once approved, a certified company installs the system. Systems up to 500 kW with an integrated control panel and one inverter (or several totalling under 10 kW) need only a statement letter, but must obtain the minister's registration number within 3 months of approval. Others need an operating worthiness certificate (SLO) within 6 months. Miss the deadline and PLN cancels the approval (Articles 24 to 26). PLN then fits the two-way meter.",
-    "zh": "获批后由持证企业安装。500 kW以下、控制柜一体且只有一台逆变器（或多台合计低于10 kW）的系统只需声明书，但须在获批后3个月内取得部长登记号；其他系统须在6个月内取得运行合格证（SLO）。逾期PLN将撤销批准（第24至26条）。之后PLN安装双向电表。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut SLO untuk semua sistem. Rumah biasanya masuk jalur surat pernyataan dengan tenggat 3 bulan, bukan 6 bulan.",
-    "en": "The material says every system needs an SLO. Homes usually follow the statement letter route, with a 3 month deadline, not 6.",
-    "zh": "资料称所有系统都需SLO。家庭通常走声明书途径，期限为3个月而非6个月。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panduan langkah pasang PLTS atap",
-      "en": "Step-by-step rooftop solar guide",
-      "zh": "屋顶光伏安装步骤指南"
-     },
-     "href": "/panduan"
-    }
-   ]
-  },
-  {
-   "n": 23,
-   "k": "meter-ditanggung-pln",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Meter dua arah disediakan PLN",
-    "en": "PLN provides the two-way meter",
-    "zh": "双向电表由PLN提供"
-   },
-   "isi": {
-    "id": "Sistem wajib dilengkapi advanced meter, meter kWh dua arah yang bisa berkomunikasi. PLN menyediakan dan memasangnya dengan biaya sendiri, paling lambat 15 hari kerja setelah PLN menerima SLO atau nomor registrasi dari Anda (Pasal 28). Serahkan segera, catat tanggalnya, dan tagih bila lewat.",
-    "en": "The system must have an advanced meter, a communicating two-way kWh meter. PLN supplies and installs it at its own cost within 15 working days after PLN receives your SLO or registration number (Article 28). Hand it over promptly, note the date and follow up if it slips.",
-    "zh": "系统必须配备可通信的双向智能电表。PLN须在收到您的SLO或登记号后15个工作日内自费提供并安装（第28条）。请记录日期，逾期可催办。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panduan langkah pasang PLTS atap",
-      "en": "Step-by-step rooftop solar guide",
-      "zh": "屋顶光伏安装步骤指南"
-     },
-     "href": "/panduan"
-    }
-   ]
-  },
-  {
-   "n": 24,
-   "k": "off-grid-lawan-hybrid",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Off-grid di luar aturan ini, hybrid tidak",
-    "en": "Off-grid is outside these rules, hybrid is not",
-    "zh": "离网不受此规约束，混合系统受约束"
-   },
-   "isi": {
-    "id": "Permen ESDM 2/2024 mengatur sistem yang terhubung ke jaringan PLN, baik mengirim listrik maupun tidak. Hybrid yang tetap tersambung wajib ikut kuota dan perizinan yang sama. Sistem yang benar-benar terputus dari PLN tidak masuk kuota, tetapi tetap harus aman secara listrik.",
-    "en": "Permen ESDM 2/2024 covers systems connected to the PLN grid, whether or not they export. A hybrid that stays connected follows the same quota and permits. A system fully separated from PLN is outside the quota but must still be electrically safe.",
-    "zh": "Permen ESDM 2/2024适用于接入PLN电网的系统，无论是否送电。保持并网的混合系统须遵守相同的配额和许可。完全脱网的系统不占配额，但仍须保证用电安全。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baca Permen ESDM 2/2024",
-      "en": "Read Permen ESDM 2/2024",
-      "zh": "查看Permen ESDM 2/2024"
-     },
-     "href": "/regulasi?id=permen-esdm-2-2024"
-    }
-   ]
-  },
-  {
-   "n": 25,
-   "k": "jangan-pasang-sebelum-disetujui",
-   "tema": "aturan-kuota",
-   "judul": {
-    "id": "Jangan memasang sebelum disetujui",
-    "en": "Do not install before approval",
-    "zh": "获批前不要安装"
-   },
-   "isi": {
-    "id": "Sistem hanya boleh dibangun setelah disetujui (Pasal 22). Yang terlanjur dipasang baru boleh tersambung setelah disetujui. Bila sudah beroperasi tersambung tanpa persetujuan, Anda diminta memutus dan membayar penalti: kapasitas inverter x 240 jam x tarif. Bila tidak dipenuhi dalam 1 bulan, PLN dapat memutus sementara layanan Anda (Pasal 23).",
-    "en": "A system may be built only after approval (Article 22). One installed early may connect only once approved. If it already runs connected without approval, you must disconnect it and pay a penalty: inverter capacity x 240 hours x tariff. If you do not comply within 1 month, PLN may temporarily cut your service (Article 23).",
-    "zh": "系统须获批后方可建设（第22条）。提前装好的须获批后才能并网。若未经批准已并网运行，须断开并缴纳罚金：逆变器容量 × 240小时 × 电价。1个月内未履行的，PLN可暂停供电（第23条）。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Sistem yang terpasang lebih awal tidak selamanya ditolak; bisa tersambung setelah disetujui. Risiko penaltinya yang perlu diketahui.",
-    "en": "An early installation is not barred for good; it can connect after approval. The penalty risk is what matters.",
-    "zh": "提前安装并非永远不能并网，获批后可接入；需注意的是罚金风险。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Baca Permen ESDM 2/2024",
-      "en": "Read Permen ESDM 2/2024",
-      "zh": "查看Permen ESDM 2/2024"
-     },
-     "href": "/regulasi?id=permen-esdm-2-2024"
-    }
-   ]
-  },
-  {
-   "n": 26,
-   "k": "rumah-kontrakan",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Rumah kontrakan: aturan menyebut bangunan milik pelanggan",
-    "en": "Rented homes: the rules refer to the customer's own building",
-    "zh": "租房：条例指用户自有建筑"
-   },
-   "isi": {
-    "id": "Permen ESDM 2/2024 mendefinisikan PLTS atap dipasang pada bangunan milik pelanggan. Bila Anda menyewa, minta pemilik rumah terlibat dan tanyakan PLN siapa yang bisa mengajukan sebelum membayar. Kalau akan pindah, hitung biaya bongkar pasang dan sisa masa balik modal.",
-    "en": "Permen ESDM 2/2024 defines rooftop solar as installed on a building owned by the customer. If you rent, involve the owner and ask PLN who may apply before paying. If you may move, count the cost of removal and reinstallation against the remaining payback.",
-    "zh": "Permen ESDM 2/2024将屋顶光伏定义为安装在用户自有建筑上。租房者请让房东参与，付款前向PLN确认由谁申请。若可能搬家，请把拆装费用和剩余回本期一并计算。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Izin tertulis pemilik saja mungkin tidak cukup.",
-    "en": "Written permission from the owner may not be enough.",
-    "zh": "仅有房东书面同意可能不够。"
-   },
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 27,
-   "k": "tarif-sosial",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Yayasan dan rumah ibadah: tarif sosial jauh lebih murah",
-    "en": "Foundations and places of worship pay low social tariffs",
-    "zh": "基金会和宗教场所享受社会优惠电价"
-   },
-   "isi": {
-    "id": "Tarif pelayanan sosial Rp325 (S-1 450 VA), Rp455 (900 VA), Rp708 (1.300 VA), Rp760 (2.200 VA), Rp900 (3.500 VA sampai 200 kVA), dan Rp925 per kWh (S-2 di atas 200 kVA). Karena murah, balik modal PLTS lebih lama. Hitung ulang dengan tarif golongan Anda.",
-    "en": "Social service tariffs are Rp325 (S-1 450 VA), Rp455 (900 VA), Rp708 (1,300 VA), Rp760 (2,200 VA), Rp900 (3,500 VA to 200 kVA) and Rp925 per kWh (S-2 above 200 kVA). Cheap power means slower solar payback. Recalculate with your tariff class.",
-    "zh": "社会服务类电价：S-1 450 VA为325印尼盾，900 VA为455，1,300 VA为708，2,200 VA为760，3,500 VA至200 kVA为900，200 kVA以上的S-2为925（每kWh）。电价低意味着光伏回本更慢，请按本类别重新计算。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Diberitakan Metro TV News, tarif listrik 7 sampai 13 Desember 2026",
-     "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya",
-     "tanggal": "2026-12"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  },
-  {
-   "n": 28,
-   "k": "simpan-dokumen",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Simpan perjanjian dan bukti persetujuan",
-    "en": "Keep your agreement and approval records",
-    "zh": "保存协议和批准文件"
-   },
-   "isi": {
-    "id": "Simpan salinan perjanjian jual beli tenaga listrik dengan PLN, bukti persetujuan, laporan perizinan, serta SLO atau surat pernyataan beserta nomor registrasinya. Dokumen ini membantu Anda menunjukkan bahwa instalasi sudah diurus dengan benar saat diperiksa, saat mengklaim garansi, atau saat rumah dijual.",
-    "en": "Keep copies of your power purchase agreement with PLN, the approval, the licensing report, and the SLO or statement letter with its registration number. These help you show the installation was handled properly during inspections, warranty claims or when you sell the house.",
-    "zh": "请保存与PLN的购电协议、批准文件、许可报告，以及SLO或声明书及其登记号。检查、质保理赔或出售房屋时，这些文件有助于说明装置手续齐全。"
-   },
-   "periksa": "saran",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panduan langkah pasang PLTS atap",
-      "en": "Step-by-step rooftop solar guide",
-      "zh": "屋顶光伏安装步骤指南"
-     },
-     "href": "/panduan"
-    }
-   ]
-  },
-  {
-   "n": 29,
-   "k": "mendung-hujan",
-   "tema": "desain",
-   "judul": {
-    "id": "Panel tetap menghasilkan saat mendung, tetapi lebih sedikit",
-    "en": "Panels still produce under cloud, only less",
-    "zh": "阴雨天仍发电，只是较少"
-   },
-   "isi": {
-    "id": "Awan menyebarkan sinar matahari, sehingga cahaya difus tetap sampai ke panel dan sistem tetap berproduksi. Hasilnya lebih rendah daripada hari cerah. Nilai kinerja sistem dari total bulanan atau tahunan, bukan dari satu hari hujan.",
-    "en": "Clouds scatter sunlight, so diffuse light still reaches the panels and the system keeps producing, though less than on a clear day. Judge performance by monthly or yearly totals, not by one rainy day.",
-    "zh": "云层会散射阳光，散射光仍能到达组件，系统继续发电，但少于晴天。评估性能应看月度或年度总量，而不是某个雨天。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "US Department of Energy, Solar Radiation Basics",
-     "url": "https://www.energy.gov/eere/solar/solar-radiation-basics",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 30,
-   "k": "mati-saat-pln-padam",
-   "tema": "desain",
-   "judul": {
-    "id": "Sistem on-grid mati saat PLN padam",
-    "en": "On-grid systems shut off during blackouts",
-    "zh": "停电时并网系统会停机"
-   },
-   "isi": {
-    "id": "Inverter PLTS atap wajib punya fungsi anti-islanding, yaitu berhenti menyalurkan listrik saat jaringan padam agar petugas aman. Kalau butuh listrik saat padam, pilih sistem hybrid dengan baterai dan sakelar pemisah, dan pastikan beban mana yang dicadangkan.",
-    "en": "Rooftop solar inverters must have anti-islanding, which stops output when the grid is down so line workers stay safe. If you need power during outages, choose a hybrid with battery and a transfer switch, and agree which loads are backed up.",
-    "zh": "屋顶光伏逆变器必须具备防孤岛功能，电网停电时停止输出以保护抢修人员。如需停电供电，请选带电池和切换开关的混合系统，并明确哪些负载有备用。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Tanya jawab kebutuhan rumah tangga",
-      "en": "Household questions and answers",
-      "zh": "家庭常见问题"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 31,
-   "k": "kapasitas-baterai",
-   "tema": "desain",
-   "judul": {
-    "id": "Hitung baterai dari beban dan lama cadangan",
-    "en": "Size batteries from load and backup time",
-    "zh": "按负载和备用时长计算电池"
-   },
-   "isi": {
-    "id": "Rumus kasar: kWh baterai = daya beban (kW) x jam cadangan, dibagi sekitar 0,7 untuk batas pengosongan dan rugi. Contoh 0,5 kW selama 7 jam perlu sekitar 5 kWh. Vendor menawarkan 5, 10, sampai 20 kWh; beban besar semalaman perlu yang lebih tinggi.",
-    "en": "Rough formula: battery kWh = load (kW) x backup hours, divided by about 0.7 for discharge depth and losses. For example 0.5 kW for 7 hours needs about 5 kWh. Vendors offer 5, 10 and up to 20 kWh; heavy overnight loads need more.",
-    "zh": "粗略公式：电池kWh = 负载（kW）× 备用小时数 ÷ 约0.7（放电深度与损耗）。例如0.5 kW用7小时约需5 kWh。商家提供5、10直至20 kWh；整夜大负载需要更大容量。"
-   },
-   "periksa": "sesuai",
-   "catatan": {
-    "id": "Pembagi 0,7 adalah asumsi kami untuk batas pengosongan dan rugi. Vendor hanya menyebut ukuran baterai dan perkiraan lama cadangan. Pakai batas pengosongan di lembar data baterai Anda.",
-    "en": "The 0.7 divisor is our assumption for discharge depth and losses. The vendor only lists battery sizes and estimated backup hours. Use the discharge limit in your battery's data sheet.",
-    "zh": "0.7为我们对放电深度与损耗的假设。商家只列出电池容量和预计备用时长。请采用电池数据表中的放电限值。"
-   },
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), paket residensial hybrid",
-     "url": "https://partnersurya.id/paket-residensial/",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung baterai cadangan",
-      "en": "Size a backup battery",
-      "zh": "计算备用电池"
-     },
-     "href": "/alat?a=C05"
-    }
-   ]
-  },
-  {
-   "n": 32,
-   "k": "umur-panel",
-   "tema": "perawatan",
-   "judul": {
-    "id": "Umur panel sekitar 20 sampai 25 tahun atau lebih",
-    "en": "Panels last about 20 to 25 years or more",
-    "zh": "组件寿命约20至25年或更长"
-   },
-   "isi": {
-    "id": "Panel rumah umumnya dipakai 20 sampai 25 tahun. Sebagian vendor memberi garansi kinerja minimal 80% sampai tahun ke-25. Garansi bukan jaminan umur, jadi minta isi garansi tertulis dan cara klaimnya.",
-    "en": "Home panels generally serve 20 to 25 years. Some vendors give a performance warranty of at least 80% to year 25. A warranty is not a lifetime guarantee, so ask for the written terms and claim process.",
-    "zh": "家用组件一般可使用20至25年。部分商家承诺第25年输出不低于80%。质保不等于寿命保证，请索取书面条款和理赔流程。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "\"Di atas 25 tahun\" berlebihan sebagai patokan umum.",
-    "en": "\"Over 25 years\" overstates the general expectation.",
-    "zh": "“超过25年”作为一般预期偏高。"
-   },
-   "sumber": [
-    {
-     "nama": "US Department of Energy, Consumer's Guide to Buying a House with Solar Panels",
-     "url": "https://www.energy.gov/eere/solar/consumers-guide-buying-house-solar-panels",
-     "tanggal": "2026"
+      "n": 7,
+      "k": "rumus-balik-modal",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Rumus balik modal sederhana",
+        "en": "A simple payback formula",
+        "zh": "简单的回本公式"
+      },
+      "isi": {
+        "id": "Balik modal (tahun) = biaya investasi dibagi penghematan per tahun. Contoh vendor: Rp65 juta untuk 5 kW dengan produksi 600 kWh per bulan pada tarif Rp1.700 menghemat Rp12,24 juta setahun, jadi sekitar 5,3 tahun. Itu berlaku bila semua produksi terpakai; kalau sebagian terbuang, balik modal lebih lama.",
+        "en": "Payback (years) = investment divided by yearly savings. A vendor example: Rp65 million for 5 kW producing 600 kWh a month at Rp1,700 saves Rp12.24 million a year, about 5.3 years. That holds only if all output is used; wasted output lengthens payback.",
+        "zh": "回本年数 = 投资额 ÷ 每年节省额。安装商示例：5 kW系统投资6500万印尼盾，月发电600 kWh，电价1,700印尼盾，年省1224万，约5.3年回本。前提是发电全部自用；若有浪费，回本期更长。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "PartnerSurya (vendor), paket residensial hybrid",
-     "url": "https://partnersurya.id/paket-residensial/",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Tanya jawab kebutuhan rumah tangga",
-      "en": "Household questions and answers",
-      "zh": "家庭常见问题"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 33,
-   "k": "garansi-komponen",
-   "tema": "perawatan",
-   "judul": {
-    "id": "Garansi tiap komponen berbeda antarvendor",
-    "en": "Warranties differ by component and vendor",
-    "zh": "各部件质保因商家而异"
-   },
-   "isi": {
-    "id": "Contoh satu vendor: produk panel 12 tahun, kinerja 25 tahun, inverter hybrid 10 tahun, baterai LiFePO4 10 tahun, jasa pasang 1 tahun. Paket lain bisa lebih pendek. Tulis lama garansi tiap komponen dan siapa yang melayani klaim di kontrak.",
-    "en": "One vendor's example: panel product 12 years, performance 25 years, hybrid inverter 10 years, LiFePO4 battery 10 years, installation 1 year. Other packages may be shorter. Write each warranty period and who handles claims into the contract.",
-    "zh": "某商家示例：组件产品质保12年、功率质保25年、混合逆变器10年、磷酸铁锂电池10年、安装服务1年。其他套餐可能更短。请在合同中写明各部件质保期和理赔责任方。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Angka 15 tahun panel dan 5 tahun inverter serta baterai bukan patokan umum.",
-    "en": "The 15-year panel and 5-year inverter and battery figures are not a general norm.",
-    "zh": "组件15年、逆变器和电池5年并非通行标准。"
-   },
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), paket residensial hybrid",
-     "url": "https://partnersurya.id/paket-residensial/",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Tanya jawab kebutuhan rumah tangga",
-      "en": "Household questions and answers",
-      "zh": "家庭常见问题"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 34,
-   "k": "bersihkan-panel",
-   "tema": "perawatan",
-   "judul": {
-    "id": "Bersihkan bila kotor, servis berkala",
-    "en": "Clean when dirty and service regularly",
-    "zh": "脏了就清洗，定期检修"
-   },
-   "isi": {
-    "id": "Tidak ada jadwal baku dua bulan. Kotoran pada panel miring sering luruh oleh hujan. Bila perlu, siram pelan dari tanah tanpa selang bertekanan, dan pakai jasa profesional paling lama tiap 2 tahun. Perhatikan produksi turun dan lampu peringatan inverter; di musim berdebu periksa lebih sering.",
-    "en": "There is no fixed two-month schedule. Rain often washes dirt off tilted panels. If needed, hose gently from the ground without a pressure washer, and book a professional service at least every 2 years. Watch for falling output and inverter warnings; check more often in dusty seasons.",
-    "zh": "并无固定的两个月周期。倾斜组件上的污物常被雨水冲掉。需要时从地面轻柔冲洗，勿用高压水枪，至少每2年请专业人员检修。留意发电下降和逆变器告警，多尘季节勤查。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Jadwal dua bulan tidak didukung sumber; ikuti buku panduan pabrikan.",
-    "en": "The two-month interval is unsupported; follow the manufacturer's manual.",
-    "zh": "两个月周期缺乏依据，请遵循厂商手册。"
-   },
-   "sumber": [
-    {
-     "nama": "Solar Victoria, How to clean and maintain solar panels",
-     "url": "https://www.solar.vic.gov.au/solar-panel-maintenance-guide",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Kapan panel layak dicuci",
-      "en": "When cleaning pays off",
-      "zh": "何时值得清洗"
-     },
-     "href": "/alat?a=C07"
-    }
-   ]
-  },
-  {
-   "n": 35,
-   "k": "larangan-perawatan",
-   "tema": "perawatan",
-   "judul": {
-    "id": "Jangan injak panel dan jangan pakai bahan keras",
-    "en": "Do not step on panels or use harsh cleaners",
-    "zh": "勿踩踏组件，勿用强力清洁剂"
-   },
-   "isi": {
-    "id": "Cukup air; hindari sabun atau bahan kimia keras, alat kasar, dan selang bertekanan. Jangan berdiri atau menaruh beban di atas panel. Lebih aman membersihkan dari tanah; pekerjaan di atap serahkan kepada tenaga berperlengkapan keselamatan.",
-    "en": "Water is usually enough; avoid harsh soap or chemicals, abrasive tools and pressure hoses. Never stand or rest anything on panels. Cleaning from the ground is safer; leave roof work to people with safety gear.",
-    "zh": "通常清水即可；避免强力肥皂或化学品、粗糙工具和高压水枪。切勿站在组件上或在其上放置物品。在地面清洗更安全，屋顶作业交给配备安全装备的人员。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Solar Victoria, How to clean and maintain solar panels",
-     "url": "https://www.solar.vic.gov.au/solar-panel-maintenance-guide",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 36,
-   "k": "proteksi-listrik",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Pastikan pengaman sisi DC dan AC lengkap",
-    "en": "Make sure DC and AC protection is complete",
-    "zh": "确保直流与交流侧保护齐全"
-   },
-   "isi": {
-    "id": "Aturan mensyaratkan inverter dengan anti-islanding, pelindung tegangan dan frekuensi, surge arrester, proteksi arus lebih, dan detektor gangguan tanah DC, plus pembumian dan sakelar sesuai SNI 0225:2020. Minta daftar merek sakelar DC, MCB, SPD, dan ATS (untuk hybrid) di penawaran.",
-    "en": "The rules require inverters with anti-islanding, voltage and frequency protection, surge arrester, overcurrent protection and DC ground fault detection, plus earthing and switchgear to SNI 0225:2020. Ask for the brands of DC switch, breakers, SPD and ATS (for hybrids) in the quote.",
-    "zh": "条例要求逆变器具备防孤岛、电压与频率保护、浪涌保护器、过流保护和直流接地故障检测，接地与开关须符合SNI 0225:2020。请在报价中列明直流开关、断路器、SPD及（混合系统的）ATS品牌。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 37,
-   "k": "aplikasi-pemantauan",
-   "tema": "perawatan",
-   "judul": {
-    "id": "Pantau produksi lewat aplikasi",
-    "en": "Monitor output through the app",
-    "zh": "用应用监测发电"
-   },
-   "isi": {
-    "id": "Menurut Pasal 33 Permen ESDM 2/2024, badan usaha pemasang menyediakan aplikasi pemantauan produksi listrik. Minta akses atas nama Anda saat serah terima. Cek tiap minggu dan bandingkan dengan bulan yang sama; penurunan tajam berarti perlu diperiksa.",
-    "en": "Under Article 33 of Permen ESDM 2/2024, the installing company provides an app to monitor power production. Get access in your name at handover. Check weekly and compare with the same month; a sharp drop calls for inspection.",
-    "zh": "根据Permen ESDM 2/2024第33条，安装企业提供发电监测应用。交付时取得以您名义的账号。每周查看并与同月比较，明显下降应检修。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Cek rasio performa bulanan",
-      "en": "Check monthly performance ratio",
-      "zh": "查看月度性能比"
-     },
-     "href": "/alat?a=C08"
-    }
-   ]
-  },
-  {
-   "n": 38,
-   "k": "suhu-dan-ventilasi",
-   "tema": "perawatan",
-   "judul": {
-    "id": "Panas menurunkan produksi panel",
-    "en": "Heat lowers panel output",
-    "zh": "高温降低组件发电量"
-   },
-   "isi": {
-    "id": "Sel surya bekerja paling baik saat dingin; suhu tinggi menurunkan tegangan dan daya, dan panas berlebih memperpendek umur. Minta rangka yang menyisakan celah udara di bawah panel dan inverter diletakkan di tempat teduh berventilasi.",
-    "en": "Solar cells work best when cool; high temperatures reduce voltage and power, and extreme heat shortens life. Ask for mounting that leaves an air gap under the panels and place the inverter somewhere shaded and ventilated.",
-    "zh": "光伏电池在低温下表现最好；高温降低电压和功率，过热缩短寿命。请要求支架在组件下留出通风间隙，逆变器置于阴凉通风处。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "US Department of Energy, Solar Performance and Efficiency",
-     "url": "https://www.energy.gov/eere/solar/articles/solar-performance-and-efficiency",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 39,
-   "k": "struktur-atap",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Periksa atap sebelum memasang",
-    "en": "Check the roof before installing",
-    "zh": "安装前检查屋顶"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, gunakan rangka aluminium yang sesuai jenis atap (genteng, spandek, atau dak beton) dan pemasangan anti bocor. Perbaiki atap yang sudah tua lebih dulu karena panel dipakai puluhan tahun. Minta garansi kebocoran tertulis.",
-    "en": "According to METI's material, use aluminium mounting suited to your roof (tile, metal sheet or concrete slab) with leak-proof fixing. Repair an ageing roof first, since panels stay for decades. Ask for a written leak warranty.",
-    "zh": "据METI资料，应按屋面类型（瓦、金属板或混凝土平屋顶）选用铝合金支架和防水固定。屋面老旧应先修缮，因为组件要用几十年。请索要书面防漏质保。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Spesifikasi rangka dan metode anti bocor belum terverifikasi; panduan DOE hanya mendukung pemeriksaan kondisi atap.",
-    "en": "Mounting and waterproofing specifics are unverified; only the roof condition check is supported by a DOE guide.",
-    "zh": "支架与防水细节未经核实；仅屋顶状况检查有DOE指南支持。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 40,
-   "k": "dana-cadangan",
-   "tema": "perawatan",
-   "judul": {
-    "id": "Siapkan dana ganti inverter dan baterai",
-    "en": "Set money aside for inverter and battery replacement",
-    "zh": "预留逆变器和电池更换资金"
-   },
-   "isi": {
-    "id": "Inverter jenis string umumnya berumur 10 sampai 15 tahun, lebih pendek daripada panel. Baterai juga aus karena siklus. Masukkan penggantian di pertengahan umur proyek ke hitungan balik modal, misalnya dengan menabung tiap tahun.",
-    "en": "String inverters typically last 10 to 15 years, shorter than the panels. Batteries also wear with cycling. Include a mid-life replacement in your payback calculation, for example by saving each year.",
-    "zh": "组串式逆变器寿命一般为10至15年，短于组件。电池也会随循环衰减。请在回本测算中计入中期更换费用，例如每年储蓄一部分。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "US Department of Energy, Consumer's Guide to Buying a House with Solar Panels",
-     "url": "https://www.energy.gov/eere/solar/consumers-guide-buying-house-solar-panels",
-     "tanggal": "2026"
+      "n": 8,
+      "k": "rentang-balik-modal",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Balik modal bisa lebih lama dari 5 sampai 7 tahun",
+        "en": "Payback can be longer than 5 to 7 years",
+        "zh": "回本期可能超过5至7年"
+      },
+      "isi": {
+        "id": "Angka 5 sampai 7 tahun adalah klaim vendor, bukan jaminan. Simulasi lain, dengan tarif Rp1.699,53 dan 70 sampai 80% listrik surya dipakai langsung, memperkirakan 8,4 tahun untuk 3 kWp, 7,3 tahun untuk 5 kWp, dan 6,6 tahun untuk 7 kWp. Hitung dari tagihan dan pemakaian siang Anda sendiri, bukan dari rata-rata.",
+        "en": "The 5 to 7 year figure is a vendor claim, not a guarantee. Another simulation, at a Rp1,699.53 tariff with 70 to 80% of output self-used, gives 8.4 years for 3 kWp, 7.3 years for 5 kWp and 6.6 years for 7 kWp. Calculate from your own bill and daytime use, not from an average.",
+        "zh": "5至7年是商家说法，并非保证。另一项测算（电价1,699.53印尼盾，自用70至80%）为：3 kWp约8.4年，5 kWp约7.3年，7 kWp约6.6年。请按您自己的电费和白天用电计算，而不是参照平均值。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Rentang bahan terlalu sempit; sistem kecil atau pemakaian siang rendah bisa jauh lebih lama.",
+        "en": "The stated range is too narrow; small systems or low daytime use can take much longer.",
+        "zh": "原区间过窄；小系统或白天用电少时回本要久得多。"
+      },
+      "sumber": [
+        {
+          "nama": "Diberitakan Industry.co.id, biaya dan hitungan panel surya",
+          "url": "https://www.industry.co.id/read/157290/panel-surya-bisa-hemat-tagihan-ini-biaya-dan-hitungannya",
+          "tanggal": "2026-10-12"
+        },
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "PartnerSurya (vendor), paket residensial hybrid",
-     "url": "https://partnersurya.id/paket-residensial/",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung biaya sampai akhir umur",
-      "en": "Calculate lifetime cost",
-      "zh": "计算全寿命成本"
-     },
-     "href": "/alat?a=C04"
-    }
-   ]
-  },
-  {
-   "n": 41,
-   "k": "cek-sbu-vendor",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Cek sertifikat badan usaha pemasang",
-    "en": "Check the installer's business certificate",
-    "zh": "核查安装商企业证书"
-   },
-   "isi": {
-    "id": "Sebelum tanda tangan, cari nama perusahaan di daftar badan usaha pembangunan dan pemasangan di SI UJANG Gatrik, lalu uji nomor sertifikatnya (SBU) di halaman Cek Validitas. Pastikan masih aktif dan ruang lingkupnya sesuai.",
-    "en": "Before signing, find the company in the SI UJANG Gatrik list of installation businesses, then test its certificate number (SBU) on the validity check page. Make sure it is active and the scope fits.",
-    "zh": "签约前，在SI UJANG Gatrik的安装企业名录中查找该公司，再到有效性查询页核验其企业证书（SBU）编号。确认有效且业务范围相符。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Daftar Badan Usaha",
-     "url": "https://siujang.esdm.go.id/Dokumen/Daftar-Badan-Usaha?jenis_usaha=pembangunan_dan_pemasangan",
-     "tanggal": "2026"
+      "n": 9,
+      "k": "ukuran-dari-beban-siang",
+      "tema": "desain",
+      "judul": {
+        "id": "Ukur sistem dari beban siang, bukan luas atap",
+        "en": "Size from daytime load, not roof area",
+        "zh": "按白天负荷而非屋顶面积定容量"
+      },
+      "isi": {
+        "id": "Tanpa baterai, produksi yang melebihi pemakaian siang masuk jaringan dan tidak mengurangi tagihan. Ambil tagihan 12 bulan, catat alat yang menyala antara pagi dan sore, lalu pilih kapasitas yang hampir seluruhnya terpakai. Aturan juga meminta kapasitas sesuai kebutuhan dan kuota.",
+        "en": "Without a battery, output above your daytime use goes to the grid and does not cut your bill. Take 12 months of bills, list what runs from morning to afternoon, and choose a size you will use almost fully. The rules also tie capacity to your need and the quota.",
+        "zh": "没有电池时，超出白天用电的发电量会送入电网且不抵扣电费。请查看12个月账单，列出白天运行的电器，选择几乎能全部自用的容量。条例也要求容量与需求和配额相符。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Cek Validitas Sertifikat",
-     "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Tanya jawab kebutuhan rumah tangga",
-      "en": "Household questions and answers",
-      "zh": "家庭常见问题"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 42,
-   "k": "pemasang-berizin",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Pemasangan wajib oleh badan usaha berizin",
-    "en": "Installation must be by a licensed company",
-    "zh": "必须由持证企业安装"
-   },
-   "isi": {
-    "id": "Pembangunan dan pemasangan PLTS atap wajib dilakukan badan usaha jasa penunjang tenaga listrik yang punya sertifikat, serta mengikuti keselamatan ketenagalistrikan (Pasal 21). Tanyakan siapa tenaga teknik bersertifikat yang akan bekerja di rumah Anda.",
-    "en": "Construction and installation must be done by a certified electricity support services company following electrical safety rules (Article 21). Ask which certified technicians will work on your home.",
-    "zh": "屋顶光伏的施工安装须由持证的电力配套服务企业承担，并遵守电力安全规定（第21条）。请询问到您家施工的持证技术人员是谁。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
+      "n": 10,
+      "k": "faktor-mempercepat",
+      "tema": "desain",
+      "judul": {
+        "id": "Hal yang mempercepat balik modal",
+        "en": "What speeds up payback",
+        "zh": "加快回本的因素"
+      },
+      "isi": {
+        "id": "Tagihan tinggi, beban siang besar (AC, pompa, kerja dari rumah, mengisi mobil listrik), atap tanpa bayangan, dan sistem on-grid tanpa baterai. Arah atap ideal bergantung pada letak: di selatan khatulistiwa (misalnya Jawa dan Bali) utara, di utara khatulistiwa selatan.",
+        "en": "High bills, large daytime load (air conditioning, pumps, working from home, charging an electric car), an unshaded roof and an on-grid system without battery. The best roof direction depends on location: north if south of the equator (Java, Bali), south if north of it.",
+        "zh": "电费高、白天负荷大（空调、水泵、居家办公、给电动车充电）、屋顶无遮挡、无电池的并网系统。最佳朝向取决于位置：赤道以南（如爪哇、巴厘）朝北，赤道以北朝南。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut atap menghadap utara untuk semua; itu hanya tepat di selatan khatulistiwa. Di dekat khatulistiwa selisihnya kecil bila panel dipasang landai.",
+        "en": "The material says north-facing for everyone; that is right only south of the equator. Near the equator the difference is small on low tilts.",
+        "zh": "原文称一律朝北，仅适用于赤道以南。赤道附近低倾角安装时差别很小。"
+      },
+      "sumber": [
+        {
+          "nama": "Energy Education, University of Calgary, Solar panel orientation",
+          "url": "https://energyeducation.ca/encyclopedia/Solar_panel_orientation",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Daftar Badan Usaha",
-     "url": "https://siujang.esdm.go.id/Dokumen/Daftar-Badan-Usaha?jenis_usaha=pembangunan_dan_pemasangan",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Tanya jawab kebutuhan rumah tangga",
-      "en": "Household questions and answers",
-      "zh": "家庭常见问题"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 43,
-   "k": "nidi",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "NIDI diperlukan sebelum SLO",
-    "en": "You need a NIDI before the SLO",
-    "zh": "办理SLO前需先取得NIDI"
-   },
-   "isi": {
-    "id": "NIDI adalah Nomor Identitas Instalasi Tenaga Listrik. Sesudah instalasi dikerjakan pemasang resmi, NIDI diperoleh, lalu SLO diajukan ke Lembaga Inspeksi Teknik, langsung atau lewat SI UJANG Gatrik. Minta nomor NIDI dari pemasang, lalu uji di halaman Cek Validitas SI UJANG.",
-    "en": "NIDI is the electricity installation identity number. After a licensed installer completes the work, the NIDI is obtained and the SLO is requested from a technical inspection body, directly or through SI UJANG Gatrik. Ask your installer for the NIDI number, then test it on the SI UJANG validity check page.",
-    "zh": "NIDI是电力装置识别号。持证安装商完工后取得NIDI，再向技术检验机构直接或通过SI UJANG Gatrik申请SLO。请向安装商索要NIDI号，并在SI UJANG有效性查询页核验。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahwa NIDI diterbitkan sendiri oleh badan usaha pemasang belum terbukti dari sumber yang dibaca.",
-    "en": "That the installer itself issues the NIDI is not shown by the source read.",
-    "zh": "所读来源未证实NIDI由安装商自行签发。"
-   },
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, Mengenal SLO Syarat Penyambungan Listrik yang Aman",
-     "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/mengenal-slo-syarat-penyambungan-listrik-yang-aman",
-     "tanggal": "2022"
+      "n": 11,
+      "k": "faktor-memperlambat",
+      "tema": "desain",
+      "judul": {
+        "id": "Hal yang memperlambat balik modal",
+        "en": "What slows payback",
+        "zh": "拖慢回本的因素"
+      },
+      "isi": {
+        "id": "Tagihan kecil (bahan memakai patokan di bawah Rp500 ribu per bulan), pemakaian dominan malam, bayangan pohon atau gedung, dan baterai. Vendor memperkirakan baterai menaikkan biaya sekitar 30 sampai 50%. Patokan Rp500 ribu hanya pegangan kasar, hitung pemakaian siang Anda.",
+        "en": "Small bills (the material uses under Rp500,000 a month), mostly night-time use, shade from trees or buildings, and batteries. A vendor estimates a battery adds about 30 to 50% to cost. The Rp500,000 mark is only a rule of thumb; calculate your daytime use.",
+        "zh": "电费低（资料以每月低于50万印尼盾为参考）、主要夜间用电、树木或建筑遮挡以及加装电池。某商家估计电池使成本增加约30至50%。50万只是经验值，请计算您的白天用电量。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Cek Validitas Sertifikat",
-     "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panduan langkah pasang PLTS atap",
-      "en": "Step-by-step rooftop solar guide",
-      "zh": "屋顶光伏安装步骤指南"
-     },
-     "href": "/panduan"
-    }
-   ]
-  },
-  {
-   "n": 44,
-   "k": "cek-slo",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Cek keaslian SLO di SI UJANG",
-    "en": "Verify your SLO on SI UJANG",
-    "zh": "在SI UJANG核验SLO"
-   },
-   "isi": {
-    "id": "Buka siujang.esdm.go.id, pilih Cek Validitas Sertifikat, pilih SLO TR (tegangan rendah), lalu masukkan data dari sertifikat. Cocokkan nama, alamat, dan daya dengan rumah Anda. Bila data tidak muncul, tanyakan ke lembaga inspeksi penerbit.",
-    "en": "Open siujang.esdm.go.id, choose certificate validity check, pick SLO TR (low voltage) and enter the certificate details. Match name, address and capacity with your home. If nothing appears, ask the inspection body that issued it.",
-    "zh": "打开siujang.esdm.go.id，选择证书有效性查询，选SLO TR（低压），输入证书信息。核对姓名、地址和容量是否与您家一致。查不到时向签发的检验机构询问。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Batas tegangan rendah 198 kVA dan klaim pengecekan tanpa biaya tidak dipastikan dari sumber.",
-    "en": "The 198 kVA low-voltage limit and the free-of-charge claim are not confirmed by the source.",
-    "zh": "198 kVA低压界限和免费查询的说法未获来源证实。"
-   },
-   "sumber": [
-    {
-     "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Cek Validitas Sertifikat",
-     "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
-     "tanggal": "2026"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Tanya jawab kebutuhan rumah tangga",
-      "en": "Household questions and answers",
-      "zh": "家庭常见问题"
-     },
-     "href": "/kebutuhan"
-    }
-   ]
-  },
-  {
-   "n": 45,
-   "k": "ciri-dokumen-bermasalah",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Waspadai NIDI atau SLO yang tidak cocok",
-    "en": "Watch for NIDI or SLO documents that do not match",
-    "zh": "警惕不符的NIDI或SLO文件"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, tanda bahaya: data tidak muncul di SI UJANG, lokasi atau spesifikasi beda dengan fisik, QR tidak mengarah ke alamat .go.id, atau tanda tangan hanya pindaian buram. Bila ragu, tahan pelunasan dan laporkan ke Ditjen Ketenagalistrikan.",
-    "en": "According to METI's material, warning signs are: no record on SI UJANG, location or specification differing from reality, a QR code not leading to a .go.id address, or only a blurry scanned signature. If in doubt, hold final payment and report it.",
-    "zh": "据METI资料，危险信号包括：SI UJANG查无记录、地点或规格与实物不符、二维码未指向.go.id网址、签名仅为模糊扫描件。有疑问时暂缓尾款并向电力总局反映。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Daftar ciri ini tidak ditemukan dalam sumber resmi.",
-    "en": "This list of signs was not found in an official source.",
-    "zh": "该特征清单未见于官方来源。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 46,
-   "k": "sni-wajib-modul",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Modul surya wajib bertanda SNI",
-    "en": "Solar modules must carry the SNI mark",
-    "zh": "光伏组件须带SNI标志"
-   },
-   "isi": {
-    "id": "Permen ESDM 2/2021 mewajibkan modul silikon kristalin yang dijual di Indonesia bertanda SNI, mengacu SNI IEC 61215, baik buatan lokal maupun impor. Periksa tanda SNI dan minta nomor sertifikat produk sesuai tipe yang dipasang.",
-    "en": "Permen ESDM 2/2021 requires crystalline silicon modules sold in Indonesia, local or imported, to carry the SNI (Indonesian national standard) mark based on SNI IEC 61215. Check the mark and ask for the product certificate number for your model.",
-    "zh": "Permen ESDM 2/2021要求在印尼销售的晶体硅组件（国产与进口）均须带基于SNI IEC 61215的SNI（印尼国家标准）标志。请查验标志，并索取所装型号的产品证书编号。"
-   },
-   "periksa": "sesuai",
-   "catatan": null,
-   "sumber": [
-    {
-     "nama": "Kementerian ESDM, Penerapan SNI Silikon Kristalin",
-     "url": "https://esdm.go.id/id/media-center/arsip-berita/penerapan-sni-silikon-kristalin-jaminan-kualitas-produk-plts",
-     "tanggal": "2021-09-06"
+      "n": 12,
+      "k": "jam-matahari-produksi",
+      "tema": "desain",
+      "judul": {
+        "id": "Produksi 1 kWp berbeda antardaerah",
+        "en": "Output per kWp differs by region",
+        "zh": "每kWp发电量因地区而异"
+      },
+      "isi": {
+        "id": "Vendor sering memakai 3,7 jam matahari efektif atau sekitar 120 kWh per kWp per bulan. Data Global Solar Atlas untuk ibu kota provinsi berkisar 1.252 sampai 1.688 kWh per kWp per tahun, atau sekitar 104 sampai 141 kWh per bulan. Pakai angka provinsi Anda, lalu kurangi bila atap terbayang.",
+        "en": "Vendors often use 3.7 peak sun hours, about 120 kWh per kWp a month. Global Solar Atlas values for provincial capitals range from 1,252 to 1,688 kWh per kWp a year, about 104 to 141 kWh a month. Use your province's figure and deduct for shading.",
+        "zh": "商家常按3.7个峰值日照小时、即每kWp每月约120 kWh估算。Global Solar Atlas各省会数据为每kWp每年1,252至1,688 kWh，约合每月104至141 kWh。请采用本省数值，有遮挡时再下调。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Satu angka 120 kWh tidak berlaku untuk semua daerah.",
+        "en": "A single 120 kWh figure does not fit every region.",
+        "zh": "单一的120 kWh并不适用于所有地区。"
+      },
+      "sumber": [
+        {
+          "nama": "Global Solar Atlas (World Bank Group), potensi produksi PV",
+          "url": "https://globalsolaratlas.info/",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     },
     {
-     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
-     "url": "https://peraturan.bpk.go.id/Details/288519",
-     "tanggal": "2024-01-31"
-    }
-   ],
-   "tautan": []
-  },
-  {
-   "n": 47,
-   "k": "merek-dan-garansi-lokal",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Pilih merek dengan layanan klaim di Indonesia",
-    "en": "Choose brands with claim service in Indonesia",
-    "zh": "选择在印尼有售后理赔的品牌"
-   },
-   "isi": {
-    "id": "Menurut bahan METI, pilih modul tier 1 yang didukung distributor resmi di Indonesia agar klaim mudah. Sebutan tier 1 bukan sertifikat mutu, jadi tetap cek SNI, isi garansi, dan alamat pihak yang menerima klaim.",
-    "en": "According to METI's material, choose tier 1 modules backed by an official distributor in Indonesia so claims are easy. Tier 1 is not a quality certificate, so still check SNI, warranty terms and who receives claims.",
-    "zh": "据METI资料，应选择在印尼有官方经销商支持的一线组件，便于理赔。“一线”并非质量认证，仍须查验SNI、质保条款和理赔受理方。"
-   },
-   "periksa": "belum",
-   "catatan": {
-    "id": "Manfaat label tier 1 bagi klaim konsumen belum terverifikasi.",
-    "en": "The benefit of the tier 1 label for consumer claims is unverified.",
-    "zh": "一线标签对消费者理赔的益处未经核实。"
-   },
-   "sumber": [],
-   "tautan": []
-  },
-  {
-   "n": 48,
-   "k": "survei-dan-tagihan",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Minta survei lokasi dan analisis tagihan",
-    "en": "Ask for a site survey and bill analysis",
-    "zh": "要求现场勘察和账单分析"
-   },
-   "isi": {
-    "id": "Serahkan tagihan PLN 12 bulan terakhir, bukan hanya 3 bulan, supaya variasi pemakaian terlihat. Minta vendor datang memeriksa atap dan bayangan sebelum memberi harga final. Tolak harga final yang diberikan tanpa survei.",
-    "en": "Hand over your last 12 months of PLN bills, not just 3, so variation in use is visible. Ask the vendor to inspect the roof and shading on site before quoting a final price. Decline final prices given without a survey.",
-    "zh": "请提供最近12个月的PLN账单，而不只是3个月，以便看出用电变化。要求商家先到现场查看屋顶和遮挡再给最终报价。不要接受未经勘察的最终报价。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut tagihan 3 bulan; panduan yang kami baca menyarankan 12 bulan dan survei di lokasi.",
-    "en": "The material says 3 months of bills; the guide we read advises 12 months and an on-site survey.",
-    "zh": "资料称3个月账单；我们查阅的指南建议12个月账单并现场勘察。"
-   },
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Panduan langkah pasang PLTS atap",
-      "en": "Step-by-step rooftop solar guide",
-      "zh": "屋顶光伏安装步骤指南"
-     },
-     "href": "/panduan"
-    }
-   ]
-  },
-  {
-   "n": 49,
-   "k": "bandingkan-tiga-penawaran",
-   "tema": "vendor-izin",
-   "judul": {
-    "id": "Bandingkan minimal tiga penawaran secara setara",
-    "en": "Compare at least three quotes like for like",
-    "zh": "同口径比较至少三份报价"
-   },
-   "isi": {
-    "id": "Bandingkan 2 sampai 3 penawaran atau lebih, bukan hanya dari harga per kWp. Susun dalam satu tabel: tipe modul, kapasitas inverter, kWh baterai, kelengkapan pengaman, garansi, dan siapa mengurus PLN serta SLO. Selisih harga baru berarti bila isinya setara.",
-    "en": "Compare 2 to 3 quotes or more, and not only on price per kWp. Put them in one table: module type, inverter capacity, battery kWh, protection, warranties and who handles PLN and SLO. A price gap only means something when the contents match.",
-    "zh": "请比较2至3份或更多报价，不要只看每kWp价格。列成一张表：组件型号、逆变器容量、电池kWh、保护配置、质保，以及由谁办理PLN和SLO手续。内容对等时价差才有意义。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Bahan menyebut minimal tiga; panduan yang kami baca menyebut minimal 2 sampai 3 pemasang.",
-    "en": "The material says at least three; the guide we read says at least 2 to 3 installers.",
-    "zh": "资料称至少三份；我们查阅的指南称至少2至3家安装商。"
-   },
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Banding penawaran vendor",
-      "en": "Compare vendor quotes",
-      "zh": "比较商家报价"
-     },
-     "href": "/alat?a=C12"
-    }
-   ]
-  },
-  {
-   "n": 50,
-   "k": "cicilan-dan-emisi",
-   "tema": "tarif-biaya",
-   "judul": {
-    "id": "Tanyakan cicilan dan hitung emisi terhindar",
-    "en": "Ask about instalments and estimate avoided emissions",
-    "zh": "询问分期并估算减排量"
-   },
-   "isi": {
-    "id": "Tanyakan bunga efektif, tenor, dan biaya total cicilan dari bank atau fintech yang diawasi OJK. Untuk emisi, listrik Indonesia rata-rata sekitar 680 gram CO2 per kWh pada 2024, jadi 1.000 kWh surya yang dipakai sendiri menghindari kira-kira 680 kg CO2.",
-    "en": "Ask for the effective interest rate, tenor and total cost of instalments from OJK-supervised banks or fintechs. Indonesia's electricity averaged about 680 grams of CO2 per kWh in 2024, so 1,000 kWh of self-used solar avoids roughly 680 kg of CO2.",
-    "zh": "向受OJK监管的银行或金融科技公司询问实际利率、期限和分期总成本。2024年印尼电力平均约为每kWh 680克二氧化碳，因此自用1,000 kWh光伏电约减排680千克。"
-   },
-   "periksa": "dikoreksi",
-   "catatan": {
-    "id": "Angka 705 kg untuk 2025 tidak ditemukan; yang tersedia 680 kg (2024, Ember lewat Our World in Data).",
-    "en": "The 705 kg figure for 2025 was not found; 680 kg (2024, Ember via Our World in Data) is what is available.",
-    "zh": "未找到2025年705千克的数据；可查到的是680千克（2024年，Ember经Our World in Data）。"
-   },
-   "sumber": [
-    {
-     "nama": "Our World in Data, energy data (bersumber Ember)",
-     "url": "https://github.com/owid/energy-data",
-     "tanggal": "2024"
-    }
-   ],
-   "tautan": [
-    {
-     "label": {
-      "id": "Hitung dengan kalkulator PLTS atap",
-      "en": "Use the rooftop solar calculator",
-      "zh": "使用屋顶光伏计算器"
-     },
-     "href": "/investasi#plts-atap"
-    }
-   ]
-  }
- ],
- "tabel": [
-  {
-   "judul": {
-    "id": "Tarif listrik rumah tangga, triwulan IV 2026",
-    "en": "Household electricity tariffs, Q4 2026",
-    "zh": "2026年第四季度家庭电价"
-   },
-   "kolom": [
-    {
-     "id": "Golongan",
-     "en": "Class",
-     "zh": "类别"
+      "n": 13,
+      "k": "pajak-listrik-daerah",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Pajak daerah atas listrik ikut mengubah penghematan",
+        "en": "Local electricity tax changes your savings",
+        "zh": "地方电力税影响节省额"
+      },
+      "isi": {
+        "id": "Pajak atas listrik kini bernama PBJT tenaga listrik dan diatur tiap daerah. Di Jakarta tarifnya 2,4% untuk listrik yang dibeli pelanggan di luar industri dan migas, tidak bertingkat menurut daya rumah. Listrik yang dihasilkan sendiri di bawah 200 kVA dan tidak memerlukan izin dikecualikan (Pasal 46), jadi PLTS rumah umumnya tidak kena. Cek Perda daerah Anda. Pelanggan prabayar yang memasang PLTS atap diubah menjadi pascabayar.",
+        "en": "The tax is now called PBJT on electricity and is set by each region. In Jakarta it is 2.4% on power bought by customers outside industry and oil and gas, not tiered by household capacity. Self-generated power below 200 kVA that needs no permit is exempt (Article 46), so home solar is generally not taxed. Check your region's bylaw. Prepaid customers who install rooftop solar are moved to postpaid.",
+        "zh": "电力税现称PBJT，由各地区规定。雅加达对工业和油气以外用户的外购电统一征2.4%，不按家庭容量分档。200 kVA以下且无需许可的自发电免税（第46条），因此家用光伏一般不征税。请查阅本地区条例。安装屋顶光伏的预付费用户须改为后付费。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Tarif Jakarta 2,4%, 3%, dan 4% menurut daya sudah tidak berlaku sejak Perda 1/2024. Tarif 1,5% untuk listrik yang dihasilkan sendiri hanya kena di luar pengecualian Pasal 46.",
+        "en": "Jakarta's 2.4%, 3% and 4% rates by capacity ended with Perda (regional bylaw) 1/2024. The 1.5% rate on self-generated power applies only outside the Article 46 exemption.",
+        "zh": "雅加达按容量征2.4%、3%、4%的税率自2024年第1号地方条例（Perda）起失效。自发电1.5%的税率仅适用于第46条免税范围之外。"
+      },
+      "sumber": [
+        {
+          "nama": "Perda DKI Jakarta 1/2024 tentang Pajak Daerah, Pasal 46 dan 53",
+          "url": "https://peraturan.bpk.go.id/Details/279709/perda-prov-dki-jakarta-no-1-tahun-2024",
+          "tanggal": "2024-01-05"
+        },
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": []
     },
     {
-     "id": "Daya",
-     "en": "Capacity",
-     "zh": "容量"
+      "n": 14,
+      "k": "tolak-janji-jual-listrik",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Tolak janji jual listrik ke PLN",
+        "en": "Reject promises of selling power to PLN",
+        "zh": "拒绝“卖电给PLN”的承诺"
+      },
+      "isi": {
+        "id": "Penawaran sistem baru yang menghitung hemat dari ekspor ke PLN salah. Kelebihan listrik tidak mengurangi tagihan (Pasal 13), dan Pasal 41 melarang memperjualbelikan listrik dari PLTS atap. Minta vendor menghitung ulang hanya dari pemakaian sendiri. Pengecualian hanya untuk pelanggan lama selama 10 tahun sejak disetujui.",
+        "en": "A new-system offer that counts savings from export to PLN is wrong. Surplus does not reduce your bill (Article 13), and Article 41 bans trading rooftop solar power. Ask the vendor to recalculate from self-consumption only. The exception covers older customers for 10 years from their approval.",
+        "zh": "新装系统报价若把向PLN送电算作节省，就是错误的。多余电量不抵电费（第13条），第41条还禁止买卖屋顶光伏电力。请要求商家仅按自用重新计算。仅老用户在获批后10年内例外。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
     },
     {
-     "id": "Tarif per kWh",
-     "en": "Tariff per kWh",
-     "zh": "每kWh电价"
+      "n": 15,
+      "k": "tanpa-batas-100-persen",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Batas 100% daya tersambung sudah tidak ada",
+        "en": "The 100% of connected capacity cap is gone",
+        "zh": "接入容量100%上限已取消"
+      },
+      "isi": {
+        "id": "Permen ESDM 2/2024 tidak membatasi kapasitas sebesar 100% daya PLN. Kapasitas disesuaikan dengan kebutuhan Anda dan kuota wilayah (Pasal 12). Tetap sesuaikan dengan pemakaian siang, karena kelebihan tidak dibayar.",
+        "en": "Permen ESDM 2/2024 does not cap capacity at 100% of your PLN connection. Capacity follows your need and the area quota (Article 12). Still size it to daytime use, because surplus is not paid.",
+        "zh": "Permen ESDM 2/2024未将容量限制为PLN接入容量的100%。容量按您的需求和区域配额确定（第12条）。仍应按白天用电选型，因为多余电量没有报酬。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
     },
     {
-     "id": "Catatan PLTS atap",
-     "en": "Rooftop solar note",
-     "zh": "屋顶光伏说明"
+      "n": 16,
+      "k": "tanpa-biaya-paralel",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Tidak ada biaya paralel atau biaya kapasitas baru",
+        "en": "No new parallel or capacity charges",
+        "zh": "不再收取并网并联费和容量费"
+      },
+      "isi": {
+        "id": "Sistem PLTS atap tidak dikenai biaya operasi paralel (Pasal 29), dan aturan baru tidak memungut biaya kapasitas. Pelanggan lama yang memakai skema ekspor-impor tetap mengikuti ketentuan lamanya selama 10 tahun sejak disetujui. Periksa agar penawaran tidak memasukkan biaya tersebut.",
+        "en": "Rooftop solar systems pay no parallel operation fee (Article 29), and the new rules levy no capacity charge. Older export-import customers keep their old terms for 10 years from approval. Make sure your quote does not include such fees.",
+        "zh": "屋顶光伏系统不收并联运行费（第29条），新规也不收容量费。沿用净计量的老用户在获批后10年内仍按旧条款执行。请确认报价中未包含此类费用。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "k": "jadwal-januari-juli",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Permohonan diajukan Januari atau Juli",
+        "en": "Apply in January or July",
+        "zh": "每年1月或7月提交申请"
+      },
+      "isi": {
+        "id": "Permohonan PLTS atap tersambung PLN diajukan pada bulan Januari atau Juli (Pasal 14), lewat layanan PLN seperti PLN Mobile. Siapkan data pelanggan dan rencana kapasitas sebelum bulan itu. Kementerian ESDM merencanakan pendaftaran dibuka sepanjang tahun setelah Perpres 100 GWp terbit.",
+        "en": "Applications for grid-connected rooftop solar are filed in January or July (Article 14) through PLN services such as PLN Mobile. Prepare your customer data and capacity plan beforehand. The ministry plans year-round registration once the 100 GWp presidential regulation is issued.",
+        "zh": "并网屋顶光伏须在1月或7月通过PLN Mobile等PLN渠道申请（第14条）。请提前备好用户资料和容量方案。能源部计划在100 GWp总统条例出台后改为全年受理。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        },
+        {
+          "nama": "Diberitakan Kontan, skema baru pendaftaran PLTS atap",
+          "url": "https://industri.kontan.co.id/news/kementerian-esdm-siapkan-skema-baru-untuk-pendaftaran-pasang-plts-atap",
+          "tanggal": "2026-12-13"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan langkah pasang PLTS atap",
+            "en": "Step-by-step rooftop solar guide",
+            "zh": "屋顶光伏安装步骤指南"
+          },
+          "href": "/panduan"
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "k": "kuota-kapasitas-inverter",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Kapasitas dihitung dari inverter",
+        "en": "Capacity is counted by the inverter",
+        "zh": "容量按逆变器计算"
+      },
+      "isi": {
+        "id": "Untuk periode pengajuan Januari 2026, kapasitas PLTS atap yang diajukan ditetapkan dari kapasitas inverter, bukan total Wp modul, sebagaimana disampaikan pejabat Kementerian ESDM dan diberitakan Suara.com. Isi formulir sesuai data inverter. Ketentuan periode berikutnya bisa berubah, jadi pastikan ke PLN sebelum mendaftar.",
+        "en": "For the January 2026 application period, the rooftop solar capacity applied for is set by inverter capacity, not total module Wp, as stated by an Energy Ministry (ESDM) official and reported by Suara.com. Fill in forms with inverter data. Rules for later periods may change, so confirm with PLN before applying.",
+        "zh": "据Suara.com报道，能源与矿产资源部（ESDM）官员表示，2026年1月申请期的屋顶光伏申请容量按逆变器容量而非组件总Wp认定。请按逆变器数据填表。之后各期规定可能变化，申请前请向PLN确认。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Diberitakan Suara.com, kuota pemasangan PLTS atap 2026 dibuka",
+          "url": "https://www.suara.com/bisnis/2025/12/18/144603/kuota-pemasangan-plts-atap-2026-dibuka-ini-ketentuan-yang-harus-diketahui",
+          "tanggal": "2025-12-18"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan langkah pasang PLTS atap",
+            "en": "Step-by-step rooftop solar guide",
+            "zh": "屋顶光伏安装步骤指南"
+          },
+          "href": "/panduan"
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "k": "persetujuan-30-hari",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Tenggat 30 hari dihitung sejak periode pendaftaran ditutup",
+        "en": "The 30 days run from the close of the application period",
+        "zh": "30天自申请期结束起算"
+      },
+      "isi": {
+        "id": "PLN harus menyetujui atau menolak paling lambat 30 hari kalender sejak batas pengajuan (Januari atau Juli) berakhir (Pasal 15). Bila tidak ada jawaban, permohonan dianggap disetujui. Bila ditolak karena kuota habis, Anda masuk daftar tunggu periode berikutnya.",
+        "en": "PLN must approve or reject within 30 calendar days after the application window (January or July) closes (Article 15). With no answer, the application is deemed approved. If rejected for lack of quota, you join the waiting list for the next period.",
+        "zh": "PLN须在申请期（1月或7月）结束后30个日历日内批准或拒绝（第15条）。逾期未答复视为批准。因配额不足被拒的，列入下一期候补名单。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Hitungan bukan sejak permohonan lengkap diajukan, melainkan sejak periode pengajuan berakhir.",
+        "en": "The clock starts when the application window closes, not when your complete application is filed.",
+        "zh": "起算点是申请期结束，而非您提交完整申请之日。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "k": "rencana-hapus-kuota",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Kuota masih berlaku, perubahan sedang disiapkan",
+        "en": "The quota still applies; changes are being prepared",
+        "zh": "配额仍有效，调整正在筹备"
+      },
+      "isi": {
+        "id": "Per Desember 2026 kuota masih wajib. Kontan memberitakan skema baru tetap memakai istilah kuota dengan jumlah jauh lebih besar dan pendaftaran sepanjang tahun. Suara.com mengutip Dirjen EBTKE bahwa tidak ada lagi sistem kuota. Keduanya menunggu Perpres 100 GWp, jadi ikuti aturan yang berlaku.",
+        "en": "As of December 2026 the quota still applies. Kontan reports the new scheme keeps the term quota, with a far larger volume and year-round registration. Suara.com quotes the director general saying the quota system will end. Both await the 100 GWp presidential regulation, so follow current rules.",
+        "zh": "截至2026年12月，配额仍须遵守。Kontan报道新方案仍沿用“配额”一词，但额度大幅增加并全年受理。Suara.com引述总司长称将不再设配额。两者都有待100 GWp总统条例，请按现行规定办理。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Belum pasti kuota dihapus; pemberitaan tidak seragam.",
+        "en": "It is not settled that the quota will be removed; reports differ.",
+        "zh": "是否取消配额尚无定论，各报道不一致。"
+      },
+      "sumber": [
+        {
+          "nama": "Diberitakan Kontan, skema baru pendaftaran PLTS atap",
+          "url": "https://industri.kontan.co.id/news/kementerian-esdm-siapkan-skema-baru-untuk-pendaftaran-pasang-plts-atap",
+          "tanggal": "2026-12-13"
+        },
+        {
+          "nama": "Diberitakan Suara.com, PLTS atap tanpa kuota",
+          "url": "https://www.suara.com/bisnis/2026/12/17/161728/plts-atap-tanpa-kuota-segera-berlaku-kabar-baik-untuk-publik-dan-pln",
+          "tanggal": "2026-12-17"
+        },
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "k": "iuptls-di-atas-500-kw",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Sampai 500 kW cukup lapor sekali",
+        "en": "Up to 500 kW, one report is enough",
+        "zh": "500 kW以下只需报告一次"
+      },
+      "isi": {
+        "id": "Sistem dengan total kapasitas inverter lebih dari 500 kW wajib punya izin usaha untuk kepentingan sendiri (IUPTLS). Sampai 500 kW cukup satu kali laporan kepada Menteri atau gubernur sebelum pembangunan (Pasal 17 dan 18). Rumah tangga hampir selalu masuk kelompok kedua.",
+        "en": "Systems with total inverter capacity above 500 kW need an own-use business licence (IUPTLS). Up to 500 kW, a single report to the minister or governor before construction is enough (Articles 17 and 18). Households almost always fall in the second group.",
+        "zh": "逆变器总容量超过500 kW须取得自用供电营业许可（IUPTLS）。500 kW以下只需在施工前向部长或省长报告一次（第17、18条）。家庭用户几乎都属于后者。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Ukurannya kW inverter, bukan kWp panel, dan laporan bisa kepada Menteri atau gubernur sesuai kewenangan.",
+        "en": "The measure is inverter kW, not panel kWp, and the report goes to the minister or governor by jurisdiction.",
+        "zh": "衡量标准是逆变器kW而非组件kWp，报告对象按管辖权为部长或省长。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "k": "alur-sesudah-kuota",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Urutan setelah permohonan disetujui",
+        "en": "Steps after approval",
+        "zh": "获批后的流程"
+      },
+      "isi": {
+        "id": "Setelah disetujui, sistem dipasang badan usaha bersertifikat. Sistem sampai 500 kW dengan panel kontrol menyatu, satu inverter (atau beberapa dengan total di bawah 10 kW), cukup memakai surat pernyataan, tetapi wajib mendapat nomor registrasi Menteri dalam 3 bulan sejak disetujui. Sistem lain wajib punya sertifikat laik operasi (SLO) dalam 6 bulan. Bila lewat, PLN membatalkan persetujuan (Pasal 24 sampai 26). Setelah itu PLN memasang meter dua arah.",
+        "en": "Once approved, a certified company installs the system. Systems up to 500 kW with an integrated control panel and one inverter (or several totalling under 10 kW) need only a statement letter, but must obtain the minister's registration number within 3 months of approval. Others need an operating worthiness certificate (SLO) within 6 months. Miss the deadline and PLN cancels the approval (Articles 24 to 26). PLN then fits the two-way meter.",
+        "zh": "获批后由持证企业安装。500 kW以下、控制柜一体且只有一台逆变器（或多台合计低于10 kW）的系统只需声明书，但须在获批后3个月内取得部长登记号；其他系统须在6个月内取得运行合格证（SLO）。逾期PLN将撤销批准（第24至26条）。之后PLN安装双向电表。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut SLO untuk semua sistem. Rumah biasanya masuk jalur surat pernyataan dengan tenggat 3 bulan, bukan 6 bulan.",
+        "en": "The material says every system needs an SLO. Homes usually follow the statement letter route, with a 3 month deadline, not 6.",
+        "zh": "资料称所有系统都需SLO。家庭通常走声明书途径，期限为3个月而非6个月。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan langkah pasang PLTS atap",
+            "en": "Step-by-step rooftop solar guide",
+            "zh": "屋顶光伏安装步骤指南"
+          },
+          "href": "/panduan"
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "k": "meter-ditanggung-pln",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Meter dua arah disediakan PLN",
+        "en": "PLN provides the two-way meter",
+        "zh": "双向电表由PLN提供"
+      },
+      "isi": {
+        "id": "Sistem wajib dilengkapi advanced meter, meter kWh dua arah yang bisa berkomunikasi. PLN menyediakan dan memasangnya dengan biaya sendiri, paling lambat 15 hari kerja setelah PLN menerima SLO atau nomor registrasi dari Anda (Pasal 28). Serahkan segera, catat tanggalnya, dan tagih bila lewat.",
+        "en": "The system must have an advanced meter, a communicating two-way kWh meter. PLN supplies and installs it at its own cost within 15 working days after PLN receives your SLO or registration number (Article 28). Hand it over promptly, note the date and follow up if it slips.",
+        "zh": "系统必须配备可通信的双向智能电表。PLN须在收到您的SLO或登记号后15个工作日内自费提供并安装（第28条）。请记录日期，逾期可催办。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan langkah pasang PLTS atap",
+            "en": "Step-by-step rooftop solar guide",
+            "zh": "屋顶光伏安装步骤指南"
+          },
+          "href": "/panduan"
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "k": "off-grid-lawan-hybrid",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Off-grid di luar aturan ini, hybrid tidak",
+        "en": "Off-grid is outside these rules, hybrid is not",
+        "zh": "离网不受此规约束，混合系统受约束"
+      },
+      "isi": {
+        "id": "Permen ESDM 2/2024 mengatur sistem yang terhubung ke jaringan PLN, baik mengirim listrik maupun tidak. Hybrid yang tetap tersambung wajib ikut kuota dan perizinan yang sama. Sistem yang benar-benar terputus dari PLN tidak masuk kuota, tetapi tetap harus aman secara listrik.",
+        "en": "Permen ESDM 2/2024 covers systems connected to the PLN grid, whether or not they export. A hybrid that stays connected follows the same quota and permits. A system fully separated from PLN is outside the quota but must still be electrically safe.",
+        "zh": "Permen ESDM 2/2024适用于接入PLN电网的系统，无论是否送电。保持并网的混合系统须遵守相同的配额和许可。完全脱网的系统不占配额，但仍须保证用电安全。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "k": "jangan-pasang-sebelum-disetujui",
+      "tema": "aturan-kuota",
+      "judul": {
+        "id": "Jangan memasang sebelum disetujui",
+        "en": "Do not install before approval",
+        "zh": "获批前不要安装"
+      },
+      "isi": {
+        "id": "Sistem hanya boleh dibangun setelah disetujui (Pasal 22). Yang terlanjur dipasang baru boleh tersambung setelah disetujui. Bila sudah beroperasi tersambung tanpa persetujuan, Anda diminta memutus dan membayar penalti: kapasitas inverter x 240 jam x tarif. Bila tidak dipenuhi dalam 1 bulan, PLN dapat memutus sementara layanan Anda (Pasal 23).",
+        "en": "A system may be built only after approval (Article 22). One installed early may connect only once approved. If it already runs connected without approval, you must disconnect it and pay a penalty: inverter capacity x 240 hours x tariff. If you do not comply within 1 month, PLN may temporarily cut your service (Article 23).",
+        "zh": "系统须获批后方可建设（第22条）。提前装好的须获批后才能并网。若未经批准已并网运行，须断开并缴纳罚金：逆变器容量 × 240小时 × 电价。1个月内未履行的，PLN可暂停供电（第23条）。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Sistem yang terpasang lebih awal tidak selamanya ditolak; bisa tersambung setelah disetujui. Risiko penaltinya yang perlu diketahui.",
+        "en": "An early installation is not barred for good; it can connect after approval. The penalty risk is what matters.",
+        "zh": "提前安装并非永远不能并网，获批后可接入；需注意的是罚金风险。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Baca Permen ESDM 2/2024",
+            "en": "Read Permen ESDM 2/2024",
+            "zh": "查看Permen ESDM 2/2024"
+          },
+          "href": "/regulasi?id=permen-esdm-2-2024"
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "k": "rumah-kontrakan",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Rumah kontrakan: aturan menyebut bangunan milik pelanggan",
+        "en": "Rented homes: the rules refer to the customer's own building",
+        "zh": "租房：条例指用户自有建筑"
+      },
+      "isi": {
+        "id": "Permen ESDM 2/2024 mendefinisikan PLTS atap dipasang pada bangunan milik pelanggan. Bila Anda menyewa, minta pemilik rumah terlibat dan tanyakan PLN siapa yang bisa mengajukan sebelum membayar. Kalau akan pindah, hitung biaya bongkar pasang dan sisa masa balik modal.",
+        "en": "Permen ESDM 2/2024 defines rooftop solar as installed on a building owned by the customer. If you rent, involve the owner and ask PLN who may apply before paying. If you may move, count the cost of removal and reinstallation against the remaining payback.",
+        "zh": "Permen ESDM 2/2024将屋顶光伏定义为安装在用户自有建筑上。租房者请让房东参与，付款前向PLN确认由谁申请。若可能搬家，请把拆装费用和剩余回本期一并计算。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Izin tertulis pemilik saja mungkin tidak cukup.",
+        "en": "Written permission from the owner may not be enough.",
+        "zh": "仅有房东书面同意可能不够。"
+      },
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 27,
+      "k": "tarif-sosial",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Yayasan dan rumah ibadah: tarif sosial jauh lebih murah",
+        "en": "Foundations and places of worship pay low social tariffs",
+        "zh": "基金会和宗教场所享受社会优惠电价"
+      },
+      "isi": {
+        "id": "Tarif pelayanan sosial Rp325 (S-1 450 VA), Rp455 (900 VA), Rp708 (1.300 VA), Rp760 (2.200 VA), Rp900 (3.500 VA sampai 200 kVA), dan Rp925 per kWh (S-2 di atas 200 kVA). Karena murah, balik modal PLTS lebih lama. Hitung ulang dengan tarif golongan Anda.",
+        "en": "Social service tariffs are Rp325 (S-1 450 VA), Rp455 (900 VA), Rp708 (1,300 VA), Rp760 (2,200 VA), Rp900 (3,500 VA to 200 kVA) and Rp925 per kWh (S-2 above 200 kVA). Cheap power means slower solar payback. Recalculate with your tariff class.",
+        "zh": "社会服务类电价：S-1 450 VA为325印尼盾，900 VA为455，1,300 VA为708，2,200 VA为760，3,500 VA至200 kVA为900，200 kVA以上的S-2为925（每kWh）。电价低意味着光伏回本更慢，请按本类别重新计算。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Diberitakan Metro TV News, tarif listrik 7 sampai 13 Desember 2026",
+          "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya",
+          "tanggal": "2026-12"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "k": "simpan-dokumen",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Simpan perjanjian dan bukti persetujuan",
+        "en": "Keep your agreement and approval records",
+        "zh": "保存协议和批准文件"
+      },
+      "isi": {
+        "id": "Simpan salinan perjanjian jual beli tenaga listrik dengan PLN, bukti persetujuan, laporan perizinan, serta SLO atau surat pernyataan beserta nomor registrasinya. Dokumen ini membantu Anda menunjukkan bahwa instalasi sudah diurus dengan benar saat diperiksa, saat mengklaim garansi, atau saat rumah dijual.",
+        "en": "Keep copies of your power purchase agreement with PLN, the approval, the licensing report, and the SLO or statement letter with its registration number. These help you show the installation was handled properly during inspections, warranty claims or when you sell the house.",
+        "zh": "请保存与PLN的购电协议、批准文件、许可报告，以及SLO或声明书及其登记号。检查、质保理赔或出售房屋时，这些文件有助于说明装置手续齐全。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan langkah pasang PLTS atap",
+            "en": "Step-by-step rooftop solar guide",
+            "zh": "屋顶光伏安装步骤指南"
+          },
+          "href": "/panduan"
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "k": "mendung-hujan",
+      "tema": "desain",
+      "judul": {
+        "id": "Panel tetap menghasilkan saat mendung, tetapi lebih sedikit",
+        "en": "Panels still produce under cloud, only less",
+        "zh": "阴雨天仍发电，只是较少"
+      },
+      "isi": {
+        "id": "Awan menyebarkan sinar matahari, sehingga cahaya difus tetap sampai ke panel dan sistem tetap berproduksi. Hasilnya lebih rendah daripada hari cerah. Nilai kinerja sistem dari total bulanan atau tahunan, bukan dari satu hari hujan.",
+        "en": "Clouds scatter sunlight, so diffuse light still reaches the panels and the system keeps producing, though less than on a clear day. Judge performance by monthly or yearly totals, not by one rainy day.",
+        "zh": "云层会散射阳光，散射光仍能到达组件，系统继续发电，但少于晴天。评估性能应看月度或年度总量，而不是某个雨天。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "US Department of Energy, Solar Radiation Basics",
+          "url": "https://www.energy.gov/eere/solar/solar-radiation-basics",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 30,
+      "k": "mati-saat-pln-padam",
+      "tema": "desain",
+      "judul": {
+        "id": "Sistem on-grid mati saat PLN padam",
+        "en": "On-grid systems shut off during blackouts",
+        "zh": "停电时并网系统会停机"
+      },
+      "isi": {
+        "id": "Inverter PLTS atap wajib punya fungsi anti-islanding, yaitu berhenti menyalurkan listrik saat jaringan padam agar petugas aman. Kalau butuh listrik saat padam, pilih sistem hybrid dengan baterai dan sakelar pemisah, dan pastikan beban mana yang dicadangkan.",
+        "en": "Rooftop solar inverters must have anti-islanding, which stops output when the grid is down so line workers stay safe. If you need power during outages, choose a hybrid with battery and a transfer switch, and agree which loads are backed up.",
+        "zh": "屋顶光伏逆变器必须具备防孤岛功能，电网停电时停止输出以保护抢修人员。如需停电供电，请选带电池和切换开关的混合系统，并明确哪些负载有备用。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Tanya jawab kebutuhan rumah tangga",
+            "en": "Household questions and answers",
+            "zh": "家庭常见问题"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "k": "kapasitas-baterai",
+      "tema": "desain",
+      "judul": {
+        "id": "Hitung baterai dari beban dan lama cadangan",
+        "en": "Size batteries from load and backup time",
+        "zh": "按负载和备用时长计算电池"
+      },
+      "isi": {
+        "id": "Rumus kasar: kWh baterai = daya beban (kW) x jam cadangan, dibagi sekitar 0,7 untuk batas pengosongan dan rugi. Contoh 0,5 kW selama 7 jam perlu sekitar 5 kWh. Vendor menawarkan 5, 10, sampai 20 kWh; beban besar semalaman perlu yang lebih tinggi.",
+        "en": "Rough formula: battery kWh = load (kW) x backup hours, divided by about 0.7 for discharge depth and losses. For example 0.5 kW for 7 hours needs about 5 kWh. Vendors offer 5, 10 and up to 20 kWh; heavy overnight loads need more.",
+        "zh": "粗略公式：电池kWh = 负载（kW）× 备用小时数 ÷ 约0.7（放电深度与损耗）。例如0.5 kW用7小时约需5 kWh。商家提供5、10直至20 kWh；整夜大负载需要更大容量。"
+      },
+      "periksa": "sesuai",
+      "catatan": {
+        "id": "Pembagi 0,7 adalah asumsi kami untuk batas pengosongan dan rugi. Vendor hanya menyebut ukuran baterai dan perkiraan lama cadangan. Pakai batas pengosongan di lembar data baterai Anda.",
+        "en": "The 0.7 divisor is our assumption for discharge depth and losses. The vendor only lists battery sizes and estimated backup hours. Use the discharge limit in your battery's data sheet.",
+        "zh": "0.7为我们对放电深度与损耗的假设。商家只列出电池容量和预计备用时长。请采用电池数据表中的放电限值。"
+      },
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), paket residensial hybrid",
+          "url": "https://partnersurya.id/paket-residensial/",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung baterai cadangan",
+            "en": "Size a backup battery",
+            "zh": "计算备用电池"
+          },
+          "href": "/alat?a=C05"
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "k": "umur-panel",
+      "tema": "perawatan",
+      "judul": {
+        "id": "Umur panel sekitar 20 sampai 25 tahun atau lebih",
+        "en": "Panels last about 20 to 25 years or more",
+        "zh": "组件寿命约20至25年或更长"
+      },
+      "isi": {
+        "id": "Panel rumah umumnya dipakai 20 sampai 25 tahun. Sebagian vendor memberi garansi kinerja minimal 80% sampai tahun ke-25. Garansi bukan jaminan umur, jadi minta isi garansi tertulis dan cara klaimnya.",
+        "en": "Home panels generally serve 20 to 25 years. Some vendors give a performance warranty of at least 80% to year 25. A warranty is not a lifetime guarantee, so ask for the written terms and claim process.",
+        "zh": "家用组件一般可使用20至25年。部分商家承诺第25年输出不低于80%。质保不等于寿命保证，请索取书面条款和理赔流程。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "\"Di atas 25 tahun\" berlebihan sebagai patokan umum.",
+        "en": "\"Over 25 years\" overstates the general expectation.",
+        "zh": "“超过25年”作为一般预期偏高。"
+      },
+      "sumber": [
+        {
+          "nama": "US Department of Energy, Consumer's Guide to Buying a House with Solar Panels",
+          "url": "https://www.energy.gov/eere/solar/consumers-guide-buying-house-solar-panels",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "PartnerSurya (vendor), paket residensial hybrid",
+          "url": "https://partnersurya.id/paket-residensial/",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Tanya jawab kebutuhan rumah tangga",
+            "en": "Household questions and answers",
+            "zh": "家庭常见问题"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "k": "garansi-komponen",
+      "tema": "perawatan",
+      "judul": {
+        "id": "Garansi tiap komponen berbeda antarvendor",
+        "en": "Warranties differ by component and vendor",
+        "zh": "各部件质保因商家而异"
+      },
+      "isi": {
+        "id": "Contoh satu vendor: produk panel 12 tahun, kinerja 25 tahun, inverter hybrid 10 tahun, baterai LiFePO4 10 tahun, jasa pasang 1 tahun. Paket lain bisa lebih pendek. Tulis lama garansi tiap komponen dan siapa yang melayani klaim di kontrak.",
+        "en": "One vendor's example: panel product 12 years, performance 25 years, hybrid inverter 10 years, LiFePO4 battery 10 years, installation 1 year. Other packages may be shorter. Write each warranty period and who handles claims into the contract.",
+        "zh": "某商家示例：组件产品质保12年、功率质保25年、混合逆变器10年、磷酸铁锂电池10年、安装服务1年。其他套餐可能更短。请在合同中写明各部件质保期和理赔责任方。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Angka 15 tahun panel dan 5 tahun inverter serta baterai bukan patokan umum.",
+        "en": "The 15-year panel and 5-year inverter and battery figures are not a general norm.",
+        "zh": "组件15年、逆变器和电池5年并非通行标准。"
+      },
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), paket residensial hybrid",
+          "url": "https://partnersurya.id/paket-residensial/",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Tanya jawab kebutuhan rumah tangga",
+            "en": "Household questions and answers",
+            "zh": "家庭常见问题"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "k": "bersihkan-panel",
+      "tema": "perawatan",
+      "judul": {
+        "id": "Bersihkan bila kotor, servis berkala",
+        "en": "Clean when dirty and service regularly",
+        "zh": "脏了就清洗，定期检修"
+      },
+      "isi": {
+        "id": "Tidak ada jadwal baku dua bulan. Kotoran pada panel miring sering luruh oleh hujan. Bila perlu, siram pelan dari tanah tanpa selang bertekanan, dan pakai jasa profesional paling lama tiap 2 tahun. Perhatikan produksi turun dan lampu peringatan inverter; di musim berdebu periksa lebih sering.",
+        "en": "There is no fixed two-month schedule. Rain often washes dirt off tilted panels. If needed, hose gently from the ground without a pressure washer, and book a professional service at least every 2 years. Watch for falling output and inverter warnings; check more often in dusty seasons.",
+        "zh": "并无固定的两个月周期。倾斜组件上的污物常被雨水冲掉。需要时从地面轻柔冲洗，勿用高压水枪，至少每2年请专业人员检修。留意发电下降和逆变器告警，多尘季节勤查。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Jadwal dua bulan tidak didukung sumber; ikuti buku panduan pabrikan.",
+        "en": "The two-month interval is unsupported; follow the manufacturer's manual.",
+        "zh": "两个月周期缺乏依据，请遵循厂商手册。"
+      },
+      "sumber": [
+        {
+          "nama": "Solar Victoria, How to clean and maintain solar panels",
+          "url": "https://www.solar.vic.gov.au/solar-panel-maintenance-guide",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Kapan panel layak dicuci",
+            "en": "When cleaning pays off",
+            "zh": "何时值得清洗"
+          },
+          "href": "/alat?a=C07"
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "k": "larangan-perawatan",
+      "tema": "perawatan",
+      "judul": {
+        "id": "Jangan injak panel dan jangan pakai bahan keras",
+        "en": "Do not step on panels or use harsh cleaners",
+        "zh": "勿踩踏组件，勿用强力清洁剂"
+      },
+      "isi": {
+        "id": "Cukup air; hindari sabun atau bahan kimia keras, alat kasar, dan selang bertekanan. Jangan berdiri atau menaruh beban di atas panel. Lebih aman membersihkan dari tanah; pekerjaan di atap serahkan kepada tenaga berperlengkapan keselamatan.",
+        "en": "Water is usually enough; avoid harsh soap or chemicals, abrasive tools and pressure hoses. Never stand or rest anything on panels. Cleaning from the ground is safer; leave roof work to people with safety gear.",
+        "zh": "通常清水即可；避免强力肥皂或化学品、粗糙工具和高压水枪。切勿站在组件上或在其上放置物品。在地面清洗更安全，屋顶作业交给配备安全装备的人员。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Solar Victoria, How to clean and maintain solar panels",
+          "url": "https://www.solar.vic.gov.au/solar-panel-maintenance-guide",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 36,
+      "k": "proteksi-listrik",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Pastikan pengaman sisi DC dan AC lengkap",
+        "en": "Make sure DC and AC protection is complete",
+        "zh": "确保直流与交流侧保护齐全"
+      },
+      "isi": {
+        "id": "Aturan mensyaratkan inverter dengan anti-islanding, pelindung tegangan dan frekuensi, surge arrester, proteksi arus lebih, dan detektor gangguan tanah DC, plus pembumian dan sakelar sesuai SNI 0225:2020. Minta daftar merek sakelar DC, MCB, SPD, dan ATS (untuk hybrid) di penawaran.",
+        "en": "The rules require inverters with anti-islanding, voltage and frequency protection, surge arrester, overcurrent protection and DC ground fault detection, plus earthing and switchgear to SNI 0225:2020. Ask for the brands of DC switch, breakers, SPD and ATS (for hybrids) in the quote.",
+        "zh": "条例要求逆变器具备防孤岛、电压与频率保护、浪涌保护器、过流保护和直流接地故障检测，接地与开关须符合SNI 0225:2020。请在报价中列明直流开关、断路器、SPD及（混合系统的）ATS品牌。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 37,
+      "k": "aplikasi-pemantauan",
+      "tema": "perawatan",
+      "judul": {
+        "id": "Pantau produksi lewat aplikasi",
+        "en": "Monitor output through the app",
+        "zh": "用应用监测发电"
+      },
+      "isi": {
+        "id": "Menurut Pasal 33 Permen ESDM 2/2024, badan usaha pemasang menyediakan aplikasi pemantauan produksi listrik. Minta akses atas nama Anda saat serah terima. Cek tiap minggu dan bandingkan dengan bulan yang sama; penurunan tajam berarti perlu diperiksa.",
+        "en": "Under Article 33 of Permen ESDM 2/2024, the installing company provides an app to monitor power production. Get access in your name at handover. Check weekly and compare with the same month; a sharp drop calls for inspection.",
+        "zh": "根据Permen ESDM 2/2024第33条，安装企业提供发电监测应用。交付时取得以您名义的账号。每周查看并与同月比较，明显下降应检修。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Cek rasio performa bulanan",
+            "en": "Check monthly performance ratio",
+            "zh": "查看月度性能比"
+          },
+          "href": "/alat?a=C08"
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "k": "suhu-dan-ventilasi",
+      "tema": "perawatan",
+      "judul": {
+        "id": "Panas menurunkan produksi panel",
+        "en": "Heat lowers panel output",
+        "zh": "高温降低组件发电量"
+      },
+      "isi": {
+        "id": "Sel surya bekerja paling baik saat dingin; suhu tinggi menurunkan tegangan dan daya, dan panas berlebih memperpendek umur. Minta rangka yang menyisakan celah udara di bawah panel dan inverter diletakkan di tempat teduh berventilasi.",
+        "en": "Solar cells work best when cool; high temperatures reduce voltage and power, and extreme heat shortens life. Ask for mounting that leaves an air gap under the panels and place the inverter somewhere shaded and ventilated.",
+        "zh": "光伏电池在低温下表现最好；高温降低电压和功率，过热缩短寿命。请要求支架在组件下留出通风间隙，逆变器置于阴凉通风处。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "US Department of Energy, Solar Performance and Efficiency",
+          "url": "https://www.energy.gov/eere/solar/articles/solar-performance-and-efficiency",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 39,
+      "k": "struktur-atap",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Periksa atap sebelum memasang",
+        "en": "Check the roof before installing",
+        "zh": "安装前检查屋顶"
+      },
+      "isi": {
+        "id": "Minta pemasang memeriksa kekuatan dan kondisi atap, lalu memilih rangka yang cocok dengan jenis atap Anda, misalnya genteng, spandek, atau dak beton. Perbaiki atap yang sudah tua lebih dulu karena panel dipakai lama. Minta cara pencegahan bocor dijelaskan dan garansi kebocoran ditulis di kontrak.",
+        "en": "Ask the installer to check the roof's strength and condition, then choose mounting that suits your roof type, such as tile, metal sheet or concrete slab. Repair an ageing roof first, since panels stay for a long time. Ask how leaks will be prevented and have the leak warranty written into the contract.",
+        "zh": "请安装商检查屋顶的承重和状况，再按屋面类型（如瓦、金属板或混凝土平屋顶）选择合适的支架。屋面老旧应先修缮，因为组件要用很长时间。请对方说明防漏做法，并把防漏质保写进合同。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 40,
+      "k": "dana-cadangan",
+      "tema": "perawatan",
+      "judul": {
+        "id": "Siapkan dana ganti inverter dan baterai",
+        "en": "Set money aside for inverter and battery replacement",
+        "zh": "预留逆变器和电池更换资金"
+      },
+      "isi": {
+        "id": "Inverter jenis string umumnya berumur 10 sampai 15 tahun, lebih pendek daripada panel. Baterai juga aus karena siklus. Masukkan penggantian di pertengahan umur proyek ke hitungan balik modal, misalnya dengan menabung tiap tahun.",
+        "en": "String inverters typically last 10 to 15 years, shorter than the panels. Batteries also wear with cycling. Include a mid-life replacement in your payback calculation, for example by saving each year.",
+        "zh": "组串式逆变器寿命一般为10至15年，短于组件。电池也会随循环衰减。请在回本测算中计入中期更换费用，例如每年储蓄一部分。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "US Department of Energy, Consumer's Guide to Buying a House with Solar Panels",
+          "url": "https://www.energy.gov/eere/solar/consumers-guide-buying-house-solar-panels",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "PartnerSurya (vendor), paket residensial hybrid",
+          "url": "https://partnersurya.id/paket-residensial/",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung biaya sampai akhir umur",
+            "en": "Calculate lifetime cost",
+            "zh": "计算全寿命成本"
+          },
+          "href": "/alat?a=C04"
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "k": "cek-sbu-vendor",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Cek sertifikat badan usaha pemasang",
+        "en": "Check the installer's business certificate",
+        "zh": "核查安装商企业证书"
+      },
+      "isi": {
+        "id": "Sebelum tanda tangan, cari nama perusahaan di daftar badan usaha pembangunan dan pemasangan di SI UJANG Gatrik, lalu uji nomor sertifikatnya (SBU) di halaman Cek Validitas. Pastikan masih aktif dan ruang lingkupnya sesuai.",
+        "en": "Before signing, find the company in the SI UJANG Gatrik list of installation businesses, then test its certificate number (SBU) on the validity check page. Make sure it is active and the scope fits.",
+        "zh": "签约前，在SI UJANG Gatrik的安装企业名录中查找该公司，再到有效性查询页核验其企业证书（SBU）编号。确认有效且业务范围相符。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Daftar Badan Usaha",
+          "url": "https://siujang.esdm.go.id/Dokumen/Daftar-Badan-Usaha?jenis_usaha=pembangunan_dan_pemasangan",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Cek Validitas Sertifikat",
+          "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Tanya jawab kebutuhan rumah tangga",
+            "en": "Household questions and answers",
+            "zh": "家庭常见问题"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "k": "pemasang-berizin",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Pemasangan wajib oleh badan usaha berizin",
+        "en": "Installation must be by a licensed company",
+        "zh": "必须由持证企业安装"
+      },
+      "isi": {
+        "id": "Pembangunan dan pemasangan PLTS atap wajib dilakukan badan usaha jasa penunjang tenaga listrik yang punya sertifikat, serta mengikuti keselamatan ketenagalistrikan (Pasal 21). Tanyakan siapa tenaga teknik bersertifikat yang akan bekerja di rumah Anda.",
+        "en": "Construction and installation must be done by a certified electricity support services company following electrical safety rules (Article 21). Ask which certified technicians will work on your home.",
+        "zh": "屋顶光伏的施工安装须由持证的电力配套服务企业承担，并遵守电力安全规定（第21条）。请询问到您家施工的持证技术人员是谁。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        },
+        {
+          "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Daftar Badan Usaha",
+          "url": "https://siujang.esdm.go.id/Dokumen/Daftar-Badan-Usaha?jenis_usaha=pembangunan_dan_pemasangan",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Tanya jawab kebutuhan rumah tangga",
+            "en": "Household questions and answers",
+            "zh": "家庭常见问题"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "k": "nidi",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "NIDI diperlukan sebelum SLO",
+        "en": "You need a NIDI before the SLO",
+        "zh": "办理SLO前需先取得NIDI"
+      },
+      "isi": {
+        "id": "NIDI adalah Nomor Identitas Instalasi Tenaga Listrik. Sesudah instalasi dikerjakan pemasang resmi, NIDI diperoleh, lalu SLO diajukan ke Lembaga Inspeksi Teknik, langsung atau lewat SI UJANG Gatrik. Minta nomor NIDI dari pemasang, lalu uji di halaman Cek Validitas SI UJANG.",
+        "en": "NIDI is the electricity installation identity number. After a licensed installer completes the work, the NIDI is obtained and the SLO is requested from a technical inspection body, directly or through SI UJANG Gatrik. Ask your installer for the NIDI number, then test it on the SI UJANG validity check page.",
+        "zh": "NIDI是电力装置识别号。持证安装商完工后取得NIDI，再向技术检验机构直接或通过SI UJANG Gatrik申请SLO。请向安装商索要NIDI号，并在SI UJANG有效性查询页核验。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahwa NIDI diterbitkan sendiri oleh badan usaha pemasang belum terbukti dari sumber yang dibaca.",
+        "en": "That the installer itself issues the NIDI is not shown by the source read.",
+        "zh": "所读来源未证实NIDI由安装商自行签发。"
+      },
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, Mengenal SLO Syarat Penyambungan Listrik yang Aman",
+          "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/mengenal-slo-syarat-penyambungan-listrik-yang-aman",
+          "tanggal": "2022"
+        },
+        {
+          "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Cek Validitas Sertifikat",
+          "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan langkah pasang PLTS atap",
+            "en": "Step-by-step rooftop solar guide",
+            "zh": "屋顶光伏安装步骤指南"
+          },
+          "href": "/panduan"
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "k": "cek-slo",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Cek keaslian SLO di SI UJANG",
+        "en": "Verify your SLO on SI UJANG",
+        "zh": "在SI UJANG核验SLO"
+      },
+      "isi": {
+        "id": "Buka siujang.esdm.go.id, pilih Cek Validitas Sertifikat, pilih SLO TR (tegangan rendah), lalu masukkan data dari sertifikat. Cocokkan nama, alamat, dan daya dengan rumah Anda. Bila data tidak muncul, tanyakan ke lembaga inspeksi penerbit.",
+        "en": "Open siujang.esdm.go.id, choose certificate validity check, pick SLO TR (low voltage) and enter the certificate details. Match name, address and capacity with your home. If nothing appears, ask the inspection body that issued it.",
+        "zh": "打开siujang.esdm.go.id，选择证书有效性查询，选SLO TR（低压），输入证书信息。核对姓名、地址和容量是否与您家一致。查不到时向签发的检验机构询问。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Batas tegangan rendah 198 kVA dan klaim pengecekan tanpa biaya tidak dipastikan dari sumber.",
+        "en": "The 198 kVA low-voltage limit and the free-of-charge claim are not confirmed by the source.",
+        "zh": "198 kVA低压界限和免费查询的说法未获来源证实。"
+      },
+      "sumber": [
+        {
+          "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Cek Validitas Sertifikat",
+          "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
+          "tanggal": "2026"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Tanya jawab kebutuhan rumah tangga",
+            "en": "Household questions and answers",
+            "zh": "家庭常见问题"
+          },
+          "href": "/kebutuhan"
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "k": "ciri-dokumen-bermasalah",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Waspadai NIDI atau SLO yang tidak cocok",
+        "en": "Watch for NIDI or SLO documents that do not match",
+        "zh": "警惕不符的NIDI或SLO文件"
+      },
+      "isi": {
+        "id": "Periksa NIDI dan SLO di halaman validasi SI UJANG Gatrik (siujang.esdm.go.id) dengan nomor sertifikat dan nomor register, atau pindai kode QR di sertifikat. Bila data tidak muncul, atau lokasi dan spesifikasinya berbeda dengan yang terpasang, tahan pelunasan sesuai ketentuan kontrak. Tanyakan ke Call Center ESDM 136.",
+        "en": "Check NIDI and SLO on the SI UJANG Gatrik validation page (siujang.esdm.go.id) using the certificate number and register number, or scan the QR code on the certificate. If no record appears, or the location or specification differs from what was installed, hold the final payment as your contract allows. Ask ESDM Call Center 136.",
+        "zh": "请在SI UJANG Gatrik验证页面（siujang.esdm.go.id）用证书编号和登记号核对NIDI和SLO，或扫描证书上的二维码。若查无记录，或地点、规格与实际安装不符，请按合同约定暂缓支付尾款，并拨打ESDM呼叫中心136咨询。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Ciri berupa alamat QR dan tanda tangan buram dihapus karena tidak ditemukan dalam sumber resmi. Menahan pelunasan adalah saran praktis.",
+        "en": "The signs about the QR web address and blurry signatures were removed as no official source states them. Holding payment is practical advice.",
+        "zh": "关于二维码网址和签名模糊的特征未见于官方来源，已删除。暂缓付款为实用建议。"
+      },
+      "sumber": [
+        {
+          "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Cek Validitas Sertifikat",
+          "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
+          "tanggal": "2026-12-25"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 46,
+      "k": "sni-wajib-modul",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Modul surya wajib bertanda SNI",
+        "en": "Solar modules must carry the SNI mark",
+        "zh": "光伏组件须带SNI标志"
+      },
+      "isi": {
+        "id": "Permen ESDM 2/2021 mewajibkan modul silikon kristalin yang dijual di Indonesia bertanda SNI, mengacu SNI IEC 61215, baik buatan lokal maupun impor. Periksa tanda SNI dan minta nomor sertifikat produk sesuai tipe yang dipasang.",
+        "en": "Permen ESDM 2/2021 requires crystalline silicon modules sold in Indonesia, local or imported, to carry the SNI (Indonesian national standard) mark based on SNI IEC 61215. Check the mark and ask for the product certificate number for your model.",
+        "zh": "Permen ESDM 2/2021要求在印尼销售的晶体硅组件（国产与进口）均须带基于SNI IEC 61215的SNI（印尼国家标准）标志。请查验标志，并索取所装型号的产品证书编号。"
+      },
+      "periksa": "sesuai",
+      "catatan": null,
+      "sumber": [
+        {
+          "nama": "Kementerian ESDM, Penerapan SNI Silikon Kristalin",
+          "url": "https://esdm.go.id/id/media-center/arsip-berita/penerapan-sni-silikon-kristalin-jaminan-kualitas-produk-plts",
+          "tanggal": "2021-09-06"
+        },
+        {
+          "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+          "url": "https://peraturan.bpk.go.id/Details/288519",
+          "tanggal": "2024-01-31"
+        }
+      ],
+      "tautan": []
+    },
+    {
+      "n": 47,
+      "k": "merek-dan-garansi-lokal",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Pilih merek dengan layanan klaim di Indonesia",
+        "en": "Choose brands with claim service in Indonesia",
+        "zh": "选择在印尼有售后理赔的品牌"
+      },
+      "isi": {
+        "id": "Pilih modul dan inverter yang punya distributor atau pusat layanan resmi di Indonesia agar klaim lebih mudah. Sebutan tier 1 bukan sertifikat mutu, jadi tetap periksa SNI, isi garansi, dan alamat pihak yang menerima klaim. Simpan nomor seri dan bukti beli.",
+        "en": "Choose modules and inverters with an official distributor or service centre in Indonesia so claims are easier. Tier 1 is not a quality certificate, so still check SNI (the Indonesian national standard), warranty terms and who receives claims. Keep serial numbers and proof of purchase.",
+        "zh": "选择在印尼有官方经销商或服务中心的组件和逆变器，理赔更方便。“一线”（tier 1）并非质量认证，仍须查验SNI（印尼国家标准）、质保条款和理赔受理方。请保存序列号和购买凭证。"
+      },
+      "periksa": "saran",
+      "catatan": null,
+      "sumber": [],
+      "tautan": []
+    },
+    {
+      "n": 48,
+      "k": "survei-dan-tagihan",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Minta survei lokasi dan analisis tagihan",
+        "en": "Ask for a site survey and bill analysis",
+        "zh": "要求现场勘察和账单分析"
+      },
+      "isi": {
+        "id": "Serahkan tagihan PLN 12 bulan terakhir, bukan hanya 3 bulan, supaya variasi pemakaian terlihat. Minta vendor datang memeriksa atap dan bayangan sebelum memberi harga final. Tolak harga final yang diberikan tanpa survei.",
+        "en": "Hand over your last 12 months of PLN bills, not just 3, so variation in use is visible. Ask the vendor to inspect the roof and shading on site before quoting a final price. Decline final prices given without a survey.",
+        "zh": "请提供最近12个月的PLN账单，而不只是3个月，以便看出用电变化。要求商家先到现场查看屋顶和遮挡再给最终报价。不要接受未经勘察的最终报价。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut tagihan 3 bulan; panduan yang kami baca menyarankan 12 bulan dan survei di lokasi.",
+        "en": "The material says 3 months of bills; the guide we read advises 12 months and an on-site survey.",
+        "zh": "资料称3个月账单；我们查阅的指南建议12个月账单并现场勘察。"
+      },
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Panduan langkah pasang PLTS atap",
+            "en": "Step-by-step rooftop solar guide",
+            "zh": "屋顶光伏安装步骤指南"
+          },
+          "href": "/panduan"
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "k": "bandingkan-tiga-penawaran",
+      "tema": "vendor-izin",
+      "judul": {
+        "id": "Bandingkan minimal tiga penawaran secara setara",
+        "en": "Compare at least three quotes like for like",
+        "zh": "同口径比较至少三份报价"
+      },
+      "isi": {
+        "id": "Bandingkan 2 sampai 3 penawaran atau lebih, bukan hanya dari harga per kWp. Susun dalam satu tabel: tipe modul, kapasitas inverter, kWh baterai, kelengkapan pengaman, garansi, dan siapa mengurus PLN serta SLO. Selisih harga baru berarti bila isinya setara.",
+        "en": "Compare 2 to 3 quotes or more, and not only on price per kWp. Put them in one table: module type, inverter capacity, battery kWh, protection, warranties and who handles PLN and SLO. A price gap only means something when the contents match.",
+        "zh": "请比较2至3份或更多报价，不要只看每kWp价格。列成一张表：组件型号、逆变器容量、电池kWh、保护配置、质保，以及由谁办理PLN和SLO手续。内容对等时价差才有意义。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Bahan menyebut minimal tiga; panduan yang kami baca menyebut minimal 2 sampai 3 pemasang.",
+        "en": "The material says at least three; the guide we read says at least 2 to 3 installers.",
+        "zh": "资料称至少三份；我们查阅的指南称至少2至3家安装商。"
+      },
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Banding penawaran vendor",
+            "en": "Compare vendor quotes",
+            "zh": "比较商家报价"
+          },
+          "href": "/alat?a=C12"
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "k": "cicilan-dan-emisi",
+      "tema": "tarif-biaya",
+      "judul": {
+        "id": "Tanyakan cicilan dan hitung emisi terhindar",
+        "en": "Ask about instalments and estimate avoided emissions",
+        "zh": "询问分期并估算减排量"
+      },
+      "isi": {
+        "id": "Tanyakan bunga efektif, tenor, dan biaya total cicilan dari bank atau fintech yang diawasi OJK. Untuk emisi, listrik Indonesia rata-rata sekitar 680 gram CO2 per kWh pada 2024, jadi 1.000 kWh surya yang dipakai sendiri menghindari kira-kira 680 kg CO2.",
+        "en": "Ask for the effective interest rate, tenor and total cost of instalments from OJK-supervised banks or fintechs. Indonesia's electricity averaged about 680 grams of CO2 per kWh in 2024, so 1,000 kWh of self-used solar avoids roughly 680 kg of CO2.",
+        "zh": "向受OJK监管的银行或金融科技公司询问实际利率、期限和分期总成本。2024年印尼电力平均约为每kWh 680克二氧化碳，因此自用1,000 kWh光伏电约减排680千克。"
+      },
+      "periksa": "dikoreksi",
+      "catatan": {
+        "id": "Angka 705 kg untuk 2025 tidak ditemukan; yang tersedia 680 kg (2024, Ember lewat Our World in Data).",
+        "en": "The 705 kg figure for 2025 was not found; 680 kg (2024, Ember via Our World in Data) is what is available.",
+        "zh": "未找到2025年705千克的数据；可查到的是680千克（2024年，Ember经Our World in Data）。"
+      },
+      "sumber": [
+        {
+          "nama": "Our World in Data, energy data (bersumber Ember)",
+          "url": "https://github.com/owid/energy-data",
+          "tanggal": "2024"
+        }
+      ],
+      "tautan": [
+        {
+          "label": {
+            "id": "Hitung dengan kalkulator PLTS atap",
+            "en": "Use the rooftop solar calculator",
+            "zh": "使用屋顶光伏计算器"
+          },
+          "href": "/investasi#plts-atap"
+        }
+      ]
     }
-   ],
-   "baris": [
-    [
-     "R-1/TR",
-     {
-      "id": "450 VA subsidi",
-      "en": "450 VA subsidised",
-      "zh": "450 VA补贴"
-     },
-     "Rp415",
-     {
-      "id": "Secara hitungan belum menguntungkan",
-      "en": "Not yet worthwhile by the numbers",
-      "zh": "按测算尚不划算"
-     }
-    ],
-    [
-     "R-1/TR",
-     {
-      "id": "900 VA subsidi",
-      "en": "900 VA subsidised",
-      "zh": "900 VA补贴"
-     },
-     "Rp605",
-     {
-      "id": "Secara hitungan belum menguntungkan",
-      "en": "Not yet worthwhile by the numbers",
-      "zh": "按测算尚不划算"
-     }
-    ],
-    [
-     "R-1/TR",
-     {
-      "id": "900 VA rumah tangga mampu",
-      "en": "900 VA non-subsidised",
-      "zh": "900 VA非补贴"
-     },
-     {
-      "id": "Rp1.352",
-      "en": "Rp1,352",
-      "zh": "Rp1,352"
-     },
-     {
-      "id": "Hitung dari pemakaian siang",
-      "en": "Calculate from daytime use",
-      "zh": "按白天用电测算"
-     }
-    ],
-    [
-     "R-1/TR",
-     {
-      "id": "1.300 sampai 2.200 VA",
-      "en": "1,300 to 2,200 VA",
-      "zh": "1,300至2,200 VA"
-     },
-     {
-      "id": "Rp1.444,70",
-      "en": "Rp1,444.70",
-      "zh": "Rp1,444.70"
-     },
-     {
-      "id": "Hitung dari pemakaian siang",
-      "en": "Calculate from daytime use",
-      "zh": "按白天用电测算"
-     }
-    ],
-    [
-     "R-2, R-3/TR",
-     {
-      "id": "3.500 VA ke atas",
-      "en": "3,500 VA and above",
-      "zh": "3,500 VA及以上"
-     },
-     {
-      "id": "Rp1.699,53",
-      "en": "Rp1,699.53",
-      "zh": "Rp1,699.53"
-     },
-     {
-      "id": "Paling menarik di antara rumah tangga",
-      "en": "Most attractive among households",
-      "zh": "家庭用户中最划算"
-     }
-    ]
-   ],
-   "sumber": [
+  ],
+  "tabel": [
     {
-     "nama": "Diberitakan Kompas.com, daftar tarif listrik November 2026",
-     "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan",
-     "tanggal": "2026-11-02"
+      "judul": {
+        "id": "Tarif listrik rumah tangga, triwulan IV 2026",
+        "en": "Household electricity tariffs, Q4 2026",
+        "zh": "2026年第四季度家庭电价"
+      },
+      "kolom": [
+        {
+          "id": "Golongan",
+          "en": "Class",
+          "zh": "类别"
+        },
+        {
+          "id": "Daya",
+          "en": "Capacity",
+          "zh": "容量"
+        },
+        {
+          "id": "Tarif per kWh",
+          "en": "Tariff per kWh",
+          "zh": "每kWh电价"
+        },
+        {
+          "id": "Catatan PLTS atap",
+          "en": "Rooftop solar note",
+          "zh": "屋顶光伏说明"
+        }
+      ],
+      "baris": [
+        [
+          "R-1/TR",
+          {
+            "id": "450 VA subsidi",
+            "en": "450 VA subsidised",
+            "zh": "450 VA补贴"
+          },
+          "Rp415",
+          {
+            "id": "Secara hitungan belum menguntungkan",
+            "en": "Not yet worthwhile by the numbers",
+            "zh": "按测算尚不划算"
+          }
+        ],
+        [
+          "R-1/TR",
+          {
+            "id": "900 VA subsidi",
+            "en": "900 VA subsidised",
+            "zh": "900 VA补贴"
+          },
+          "Rp605",
+          {
+            "id": "Secara hitungan belum menguntungkan",
+            "en": "Not yet worthwhile by the numbers",
+            "zh": "按测算尚不划算"
+          }
+        ],
+        [
+          "R-1/TR",
+          {
+            "id": "900 VA rumah tangga mampu",
+            "en": "900 VA non-subsidised",
+            "zh": "900 VA非补贴"
+          },
+          {
+            "id": "Rp1.352",
+            "en": "Rp1,352",
+            "zh": "Rp1,352"
+          },
+          {
+            "id": "Hitung dari pemakaian siang",
+            "en": "Calculate from daytime use",
+            "zh": "按白天用电测算"
+          }
+        ],
+        [
+          "R-1/TR",
+          {
+            "id": "1.300 sampai 2.200 VA",
+            "en": "1,300 to 2,200 VA",
+            "zh": "1,300至2,200 VA"
+          },
+          {
+            "id": "Rp1.444,70",
+            "en": "Rp1,444.70",
+            "zh": "Rp1,444.70"
+          },
+          {
+            "id": "Hitung dari pemakaian siang",
+            "en": "Calculate from daytime use",
+            "zh": "按白天用电测算"
+          }
+        ],
+        [
+          "R-2, R-3/TR",
+          {
+            "id": "3.500 VA ke atas",
+            "en": "3,500 VA and above",
+            "zh": "3,500 VA及以上"
+          },
+          {
+            "id": "Rp1.699,53",
+            "en": "Rp1,699.53",
+            "zh": "Rp1,699.53"
+          },
+          {
+            "id": "Paling menarik di antara rumah tangga",
+            "en": "Most attractive among households",
+            "zh": "家庭用户中最划算"
+          }
+        ]
+      ],
+      "sumber": [
+        {
+          "nama": "Diberitakan Kompas.com, daftar tarif listrik November 2026",
+          "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan",
+          "tanggal": "2026-11-02"
+        },
+        {
+          "nama": "Diberitakan Metro TV News, tarif listrik 7 sampai 13 Desember 2026",
+          "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya",
+          "tanggal": "2026-12"
+        },
+        {
+          "nama": "PLN, tarif triwulan IV 2026 tetap",
+          "url": "https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap",
+          "tanggal": "2026-11-03"
+        }
+      ],
+      "catatan": null
     },
     {
-     "nama": "Diberitakan Metro TV News, tarif listrik 7 sampai 13 Desember 2026",
-     "url": "https://www.metrotvnews.com/read/N4ECvxXY-tarif-listrik-pln-per-kwh-7-13-desember-2026-cek-daftarnya",
-     "tanggal": "2026-12"
-    },
-    {
-     "nama": "PLN, tarif triwulan IV 2026 tetap",
-     "url": "https://www.pln.co.id/tarif-listrik-triwulan-iv-2026-tetap",
-     "tanggal": "2026-11-03"
+      "judul": {
+        "id": "Perkiraan harga paket dari vendor, 2026",
+        "en": "Vendor package price estimates, 2026",
+        "zh": "2026年商家套餐参考价"
+      },
+      "kolom": [
+        {
+          "id": "Sistem",
+          "en": "System",
+          "zh": "系统"
+        },
+        {
+          "id": "Kapasitas",
+          "en": "Capacity",
+          "zh": "容量"
+        },
+        {
+          "id": "Harga",
+          "en": "Price",
+          "zh": "价格"
+        },
+        {
+          "id": "Perkiraan produksi",
+          "en": "Estimated output",
+          "zh": "预计发电量"
+        }
+      ],
+      "baris": [
+        [
+          "On-grid",
+          "3 kW",
+          {
+            "id": "Rp35 sampai 45 juta",
+            "en": "Rp35 to 45 million",
+            "zh": "3500万至4500万印尼盾"
+          },
+          {
+            "id": "sekitar 360 kWh per bulan",
+            "en": "about 360 kWh a month",
+            "zh": "每月约360 kWh"
+          }
+        ],
+        [
+          "On-grid",
+          "5 kW",
+          {
+            "id": "Rp55 sampai 70 juta",
+            "en": "Rp55 to 70 million",
+            "zh": "5500万至7000万印尼盾"
+          },
+          {
+            "id": "sekitar 600 kWh per bulan",
+            "en": "about 600 kWh a month",
+            "zh": "每月约600 kWh"
+          }
+        ],
+        [
+          "On-grid",
+          "10 kW",
+          {
+            "id": "Rp100 sampai 130 juta",
+            "en": "Rp100 to 130 million",
+            "zh": "1亿至1.3亿印尼盾"
+          },
+          {
+            "id": "sekitar 1.200 kWh per bulan",
+            "en": "about 1,200 kWh a month",
+            "zh": "每月约1,200 kWh"
+          }
+        ],
+        [
+          "Hybrid",
+          {
+            "id": "2,2 kWp dengan baterai 5 kWh",
+            "en": "2.2 kWp with 5 kWh battery",
+            "zh": "2.2 kWp配5 kWh电池"
+          },
+          {
+            "id": "Rp52 juta",
+            "en": "Rp52 million",
+            "zh": "5200万印尼盾"
+          },
+          {
+            "id": "sekitar 264 kWh per bulan",
+            "en": "about 264 kWh a month",
+            "zh": "每月约264 kWh"
+          }
+        ],
+        [
+          "Hybrid",
+          {
+            "id": "3,3 kWp dengan baterai 5 kWh",
+            "en": "3.3 kWp with 5 kWh battery",
+            "zh": "3.3 kWp配5 kWh电池"
+          },
+          {
+            "id": "Rp72 juta",
+            "en": "Rp72 million",
+            "zh": "7200万印尼盾"
+          },
+          {
+            "id": "sekitar 396 kWh per bulan",
+            "en": "about 396 kWh a month",
+            "zh": "每月约396 kWh"
+          }
+        ],
+        [
+          "Hybrid",
+          {
+            "id": "4 kWp dengan baterai 10 kWh",
+            "en": "4 kWp with 10 kWh battery",
+            "zh": "4 kWp配10 kWh电池"
+          },
+          {
+            "id": "Rp95 juta",
+            "en": "Rp95 million",
+            "zh": "9500万印尼盾"
+          },
+          {
+            "id": "sekitar 480 kWh per bulan",
+            "en": "about 480 kWh a month",
+            "zh": "每月约480 kWh"
+          }
+        ],
+        [
+          "Hybrid",
+          {
+            "id": "7,1 kWp dengan baterai 20 kWh",
+            "en": "7.1 kWp with 20 kWh battery",
+            "zh": "7.1 kWp配20 kWh电池"
+          },
+          {
+            "id": "Rp195 juta",
+            "en": "Rp195 million",
+            "zh": "1.95亿印尼盾"
+          },
+          {
+            "id": "sekitar 852 kWh per bulan",
+            "en": "about 852 kWh a month",
+            "zh": "每月约852 kWh"
+          }
+        ]
+      ],
+      "sumber": [
+        {
+          "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
+          "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
+          "tanggal": "2026-05-18"
+        },
+        {
+          "nama": "PartnerSurya (vendor), paket residensial hybrid",
+          "url": "https://partnersurya.id/paket-residensial/",
+          "tanggal": "2026"
+        },
+        {
+          "nama": "Diberitakan Industry.co.id, biaya dan hitungan panel surya",
+          "url": "https://www.industry.co.id/read/157290/panel-surya-bisa-hemat-tagihan-ini-biaya-dan-hitungannya",
+          "tanggal": "2026-10-12"
+        }
+      ],
+      "catatan": {
+        "id": "Semua harga dari satu vendor dan belum termasuk PPN; harga on-grid juga belum termasuk perizinan PLN. Penawaran hybrid tertulis berlaku sampai 30 April 2026. Produksi adalah perkiraan vendor, bukan jaminan.",
+        "en": "All prices come from one vendor and exclude VAT; on-grid prices also exclude PLN permitting. The hybrid offer is stated as valid until 30 April 2026. Output figures are vendor estimates, not guarantees.",
+        "zh": "所有价格均来自同一商家且不含增值税；并网价格亦不含PLN手续。混合系统报价注明有效期至2026年4月30日。发电量为商家估计，并非保证。"
+      }
     }
-   ],
-   "catatan": null
-  },
-  {
-   "judul": {
-    "id": "Perkiraan harga paket dari vendor, 2026",
-    "en": "Vendor package price estimates, 2026",
-    "zh": "2026年商家套餐参考价"
-   },
-   "kolom": [
-    {
-     "id": "Sistem",
-     "en": "System",
-     "zh": "系统"
-    },
-    {
-     "id": "Kapasitas",
-     "en": "Capacity",
-     "zh": "容量"
-    },
-    {
-     "id": "Harga",
-     "en": "Price",
-     "zh": "价格"
-    },
-    {
-     "id": "Perkiraan produksi",
-     "en": "Estimated output",
-     "zh": "预计发电量"
-    }
-   ],
-   "baris": [
-    [
-     "On-grid",
-     "3 kW",
-     {
-      "id": "Rp35 sampai 45 juta",
-      "en": "Rp35 to 45 million",
-      "zh": "3500万至4500万印尼盾"
-     },
-     {
-      "id": "sekitar 360 kWh per bulan",
-      "en": "about 360 kWh a month",
-      "zh": "每月约360 kWh"
-     }
-    ],
-    [
-     "On-grid",
-     "5 kW",
-     {
-      "id": "Rp55 sampai 70 juta",
-      "en": "Rp55 to 70 million",
-      "zh": "5500万至7000万印尼盾"
-     },
-     {
-      "id": "sekitar 600 kWh per bulan",
-      "en": "about 600 kWh a month",
-      "zh": "每月约600 kWh"
-     }
-    ],
-    [
-     "On-grid",
-     "10 kW",
-     {
-      "id": "Rp100 sampai 130 juta",
-      "en": "Rp100 to 130 million",
-      "zh": "1亿至1.3亿印尼盾"
-     },
-     {
-      "id": "sekitar 1.200 kWh per bulan",
-      "en": "about 1,200 kWh a month",
-      "zh": "每月约1,200 kWh"
-     }
-    ],
-    [
-     "Hybrid",
-     {
-      "id": "2,2 kWp dengan baterai 5 kWh",
-      "en": "2.2 kWp with 5 kWh battery",
-      "zh": "2.2 kWp配5 kWh电池"
-     },
-     {
-      "id": "Rp52 juta",
-      "en": "Rp52 million",
-      "zh": "5200万印尼盾"
-     },
-     {
-      "id": "sekitar 264 kWh per bulan",
-      "en": "about 264 kWh a month",
-      "zh": "每月约264 kWh"
-     }
-    ],
-    [
-     "Hybrid",
-     {
-      "id": "3,3 kWp dengan baterai 5 kWh",
-      "en": "3.3 kWp with 5 kWh battery",
-      "zh": "3.3 kWp配5 kWh电池"
-     },
-     {
-      "id": "Rp72 juta",
-      "en": "Rp72 million",
-      "zh": "7200万印尼盾"
-     },
-     {
-      "id": "sekitar 396 kWh per bulan",
-      "en": "about 396 kWh a month",
-      "zh": "每月约396 kWh"
-     }
-    ],
-    [
-     "Hybrid",
-     {
-      "id": "4 kWp dengan baterai 10 kWh",
-      "en": "4 kWp with 10 kWh battery",
-      "zh": "4 kWp配10 kWh电池"
-     },
-     {
-      "id": "Rp95 juta",
-      "en": "Rp95 million",
-      "zh": "9500万印尼盾"
-     },
-     {
-      "id": "sekitar 480 kWh per bulan",
-      "en": "about 480 kWh a month",
-      "zh": "每月约480 kWh"
-     }
-    ],
-    [
-     "Hybrid",
-     {
-      "id": "7,1 kWp dengan baterai 20 kWh",
-      "en": "7.1 kWp with 20 kWh battery",
-      "zh": "7.1 kWp配20 kWh电池"
-     },
-     {
-      "id": "Rp195 juta",
-      "en": "Rp195 million",
-      "zh": "1.95亿印尼盾"
-     },
-     {
-      "id": "sekitar 852 kWh per bulan",
-      "en": "about 852 kWh a month",
-      "zh": "每月约852 kWh"
-     }
-    ]
-   ],
-   "sumber": [
-    {
-     "nama": "PartnerSurya (vendor), panduan biaya dan balik modal 2026",
-     "url": "https://partnersurya.id/berapa-biaya-pasang-plts-di-rumah-berapa-lama-bep-nya-panduan-2026/",
-     "tanggal": "2026-05-18"
-    },
-    {
-     "nama": "PartnerSurya (vendor), paket residensial hybrid",
-     "url": "https://partnersurya.id/paket-residensial/",
-     "tanggal": "2026"
-    },
-    {
-     "nama": "Diberitakan Industry.co.id, biaya dan hitungan panel surya",
-     "url": "https://www.industry.co.id/read/157290/panel-surya-bisa-hemat-tagihan-ini-biaya-dan-hitungannya",
-     "tanggal": "2026-10-12"
-    }
-   ],
-   "catatan": {
-    "id": "Semua harga dari satu vendor dan belum termasuk PPN; harga on-grid juga belum termasuk perizinan PLN. Penawaran hybrid tertulis berlaku sampai 30 April 2026. Produksi adalah perkiraan vendor, bukan jaminan.",
-    "en": "All prices come from one vendor and exclude VAT; on-grid prices also exclude PLN permitting. The hybrid offer is stated as valid until 30 April 2026. Output figures are vendor estimates, not guarantees.",
-    "zh": "所有价格均来自同一商家且不含增值税；并网价格亦不含PLN手续。混合系统报价注明有效期至2026年4月30日。发电量为商家估计，并非保证。"
-   }
-  }
- ]
+  ]
 }
