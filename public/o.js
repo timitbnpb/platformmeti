@@ -1,9 +1,11 @@
 /* /o/<id>: profil publik organisasi dari /data/organisasi.json (lapis publik) + proyek, program, regulasi, berita, orang. */
 import { mulaiHalaman } from "/inti/kepala.js";
-import { tombolKoreksi } from "/inti/koreksi.js";
+import { tombolKoreksi, catatanDikoreksi } from "/inti/koreksi.js";
 import { tombolIkuti, pasangIkuti } from "/inti/ikuti.js";
 import { muatPembaruan } from "/inti/pembaruan.js";
 import { hantuHtml } from "/inti/umum.js";
+import { pasangHalaman } from "/inti/halaman_lembaga.js";
+import { pasangTombolSurat } from "/inti/surat.js";
 import { terkaitHtml } from "/inti/komponen.js";
 import { muatSensus } from "/inti/org_sensus.js";
 import { terapkanRevisi } from "/inti/revisi_orang.js";
@@ -83,12 +85,15 @@ async function mulai() {
   const dataBaru = await bagianOrg(id, { proyekAda: new Set(proyek.baris.map((p) => p.id)) }).catch(() => "");
   const terkait = await terkaitHtml("org", id, { kecuali: ["proyek", "berita", "regulasi", "orang", "program"] });
   akar.innerHTML = `<div class="oj">${ringkasHtml({ ...o, meti: anggotaMeti }, S, { tombolIkuti, tombolKoreksi })}</div>`
-    + `<div class="pf-bagian oj-bag">${pro.html}<div class="tp-wadah" id="tpAnalisis"></div>`
+    + `<div class="pf-bagian oj-bag"><div class="hl-wadah" id="hlHalaman"></div>${pro.html}<div class="tp-wadah" id="tpAnalisis"></div>`
     + seksi({ id: "program", ik: "analisis", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(progT.n)), isiHtml: progT.html, csv: false, sumber: sumberRingkas })
     + seksi({ id: "regulasi", ik: "regulasi", topik: t("pf.ey.regulasi"), judulHtml: hlHtml("pf.j.regulasi", angka(regs.length)), isiHtml: tabelRegulasi(regs), csv: true, sumber: esc(t("pf.sumber_data", { tanggal: ringkasTgl(reg.dibangun_pada) })) })
     + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + rl.html + terkait + '<div class="tp-wadah" id="tpRapor"></div>'
     + `</div>`;
   pasangRingkas(akar, o);
+  pasangTombolSurat(akar.querySelector(".oj-aksi"), "org:" + id, "oj-tb"); // hubungi pengelola lembaga
+  catatanDikoreksi("organisasi", id, akar.querySelector(".oj-kepala-kiri"));
+  pasangHalaman(akar.querySelector("#hlHalaman"), { jenis: "organisasi", ref: id }); // halaman susunan lembaga sendiri
   pro.pasang(akar); ber.pasang(akar); pen.pasang(akar); kb.pasang(akar); rl.pasang(akar);
   // lencana verifikasi yang sudah ditinjau admin (F65-213)
   akar.querySelector(".pf-bagian")?.insertAdjacentHTML("beforeend", '<div id="pfLencana" class="pf-kiriman"></div>');
