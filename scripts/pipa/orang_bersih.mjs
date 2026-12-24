@@ -323,6 +323,20 @@ function koreksi(o, k) {
     if (k.mulai) Object.assign(j, { mulai: k.mulai, sumber_url: k.sumber });
   }
 }
+/** Satu orang tercatat dua kali: id lama -> id yang dipakai. Isian kosong diambil dari baris lama, jabatan disatukan bersihkan(). */
+export const GABUNG_ORANG = { o_abdf056c28: 'o_a203f6bf28' }; // Rosan Perkasa Roeslani = Rosan Roeslani
+export function gabungOrang(d, peta = GABUNG_ORANG) {
+  const per = new Map(d.baris.map((o) => [o.id, o]));
+  for (const [dari, ke] of Object.entries(peta)) {
+    const a = per.get(dari), b = per.get(ke);
+    if (!a || !b) continue;
+    for (const [k, v] of Object.entries(a)) if (b[k] === undefined || b[k] === null || b[k] === '') b[k] = v;
+    b.jabatan = [...(b.jabatan || []), ...(a.jabatan || [])];
+    if (a.nama.length > b.nama.length) b.nama = a.nama; // nama lengkap
+  }
+  d.baris = d.baris.filter((o) => !(peta[o.id] && per.has(peta[o.id])));
+  return d;
+}
 /** Undangan yang belum dijawab bukan jabatan; pejabat yang sudah selesai tidak tampil seolah masih menjabat. */
 export function selaraskanStatus(d) {
   for (const o of d.baris) {
@@ -367,11 +381,16 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     assert.deepEqual(D.baris[0].jabatan.map((x) => [x.jabatan, x.kini, x.selesai]), [['Ketua Umum', true, undefined], ['Anggota Bidang 6', false, '2026']]);
     assert.equal(D.baris[1].jabatan_terkini, 'Anggota Bidang 6, kepengurusan 2025'); assert.equal(D.baris[2].jabatan_terkini, 'Mantan Direktur'); assert.equal(D.baris[2].jabatan[0].kini, false); assert.equal(G.pengurus.length, 2);
     assert.equal(labelJabatan('Independent Commissioner'), 'Komisaris Independen'); assert.equal(labelJabatan('Managing Director, Finance'), 'Direktur Pelaksana, Keuangan');
+    const g = gabungOrang({ baris: [{ id: 'x', nama: 'Ani', foto: null }, { id: 'y', nama: 'Ani Wijaya', foto: '/f.webp', jabatan: [{ jabatan: 'A' }] }] }, { y: 'x' });
+    assert.equal(g.baris.length, 1); assert.equal(g.baris[0].id, 'x'); assert.equal(g.baris[0].nama, 'Ani Wijaya'); assert.equal(g.baris[0].foto, '/f.webp');
     console.log('orang_bersih selftest ok'); process.exit(0);
   }
   if (process.argv[2] !== 'terapkan') { console.error('pakai: terapkan | --selftest'); process.exit(1); }
   const baca = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', f), 'utf8'));
   const d = baca('orang.json'), O = baca('organisasi.json');
+  gabungOrang(d);
+  for (const f of ['wilayah.json']) { const p = path.join(ROOT, 'public/data', f); let s = fs.readFileSync(p, 'utf8'); for (const [a, b] of Object.entries(GABUNG_ORANG)) s = s.replaceAll(a, b); fs.writeFileSync(p, s); }
+  for (const o of O.baris) for (const x of o.pengurus || []) if (GABUNG_ORANG[x.orang_id]) x.orang_id = GABUNG_ORANG[x.orang_id];
   selaraskanMeti(d, O.baris.find((x) => x.id === ORG_METI), baca('pengurus-meti.json')); selaraskanStatus(d); selaraskanPengurus(O.baris);
   const s = bersihkan(d);
   fs.writeFileSync(BERKAS, JSON.stringify(d), 'utf8'); fs.writeFileSync(path.join(ROOT, 'public/data/organisasi.json'), JSON.stringify(O), 'utf8'); console.log('orang.json:', d.baris.length, 'orang', JSON.stringify(s));

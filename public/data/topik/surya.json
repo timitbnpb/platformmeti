@@ -3015,6 +3015,18 @@
      "mw": 0
     },
     {
+     "nama": "JA Solar Technology",
+     "id": "en_8ce6cc9a41",
+     "u": "/o/en_8ce6cc9a41",
+     "singkatan": "-",
+     "kategori": "Pemasok Global (rantai pasok dunia)",
+     "peran": "penyedia-teknologi-global, sel, modul",
+     "relevansi": "teknologi",
+     "negara": "ID",
+     "proyek": 0,
+     "mw": 0
+    },
+    {
      "nama": "DNV",
      "id": "en_8f25170bad",
      "u": "/o/en_8f25170bad",
@@ -3191,18 +3203,6 @@
      "peran": "penyedia-teknologi-global, sel, modul, pemasok",
      "relevansi": "teknologi",
      "negara": "CN",
-     "proyek": 0,
-     "mw": 0
-    },
-    {
-     "nama": "Tuv Sud",
-     "id": "en_e4b898a277",
-     "u": "/o/en_e4b898a277",
-     "singkatan": "-",
-     "kategori": "Perusahaan Internasional di Indonesia",
-     "peran": "lembaga",
-     "relevansi": "teknologi",
-     "negara": "ID",
      "proyek": 0,
      "mw": 0
     }

@@ -25,7 +25,10 @@ export function gabungOrg(baris, k = kurasi()) {
   }
   for (const [id, peran] of Object.entries(k.peran || {})) if (per.has(id)) per.get(id).peran_rantai = peran;
   for (const id of new Set([...k.gabung.map((g) => g.ke), ...Object.keys(k.peran || {})])) rapikanRingkasan(per.get(id));
-  return { baris: baris.filter((o) => !buang.has(o.id)), alias: Object.fromEntries(k.gabung.filter((g) => per.has(g.ke)).map((g) => [g.dari, g.ke])) };
+  const alias = Object.fromEntries(k.gabung.filter((g) => per.has(g.ke)).map((g) => [g.dari, g.ke]));
+  // rujukan baris lain (relasi, induk, anggota) ikut pindah ke id yang dipakai
+  const sisa = baris.filter((o) => !buang.has(o.id)).map((o) => JSON.parse(JSON.stringify(o), (_, v) => (typeof v === 'string' && Object.hasOwn(alias, v) ? alias[v] : v)));
+  return { baris: sisa, alias };
 }
 
 /** Kalimat peran dan jumlah proyek pada ringkasan yang sudah tersusun ikut disesuaikan. */

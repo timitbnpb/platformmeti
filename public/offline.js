@@ -6,6 +6,8 @@ import { bacaKta } from "/kta_dompet.js";
 const $ = (id) => document.getElementById(id);
 $("ofCoba").addEventListener("click", () => location.reload());
 addEventListener("online", () => location.reload());
+// peristiwa online bisa terlewat bila jaringan kembali saat halaman ini masih dimuat: tanya server tiap 3 detik
+setInterval(() => { if (navigator.onLine) fetch("/manifest.webmanifest", { method: "HEAD", cache: "no-store" }).then(() => location.reload(), () => {}); }, 3000);
 
 try { await mulaiBahasa(); } catch (e) { /* kamus belum tersimpan: teks bawaan HTML */ }
 

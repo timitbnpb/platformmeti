@@ -50,8 +50,8 @@ test("dengan sesi: terpasang, cache hanya kerangka, offline, pembaruan tanpa ses
 
   // sesi habis: pemeriksaan pembaruan ditolak (302), service worker lama tetap aktif dan tetap melayani offline
   await context.clearCookies();
-  const tanpa = await page.evaluate(() => navigator.serviceWorker.ready.then((r) => r.update().then(() => "ok", (e) => "ditolak").then((h) => [h, !!r.active])));
-  expect(tanpa).toEqual(["ditolak", true]);
+  // pembaruan yang masih berjalan sejak sebelum kuki dihapus digabung peramban dengan panggilan pertama, jadi ditunggu sampai permintaan baru
+  await expect.poll(() => page.evaluate(() => navigator.serviceWorker.ready.then((r) => r.update().then(() => "ok", () => "ditolak").then((h) => [h, !!r.active])))).toEqual(["ditolak", true]);
   await context.addCookies(kue.anggota);
 
   // offline: navigasi gagal jatuh ke halaman offline

@@ -1,6 +1,8 @@
 {
  "catatan": "Organisasi yang tercatat dua kali digabung (id lama jadi alias, profil lama tetap terbuka) dan koreksi peran. Dipakai scripts/pipa/org_gabung.mjs dan potret.mjs.",
  "gabung": [
+  { "dari": "p_ab7de55eca", "ke": "en_15a69db346", "alasan": "Jinko dan JinkoSolar satu perusahaan (situs yang sama)", "sumber_url": "https://www.jinkosolar.com/", "tanggal": "2026-12-25" },
+  { "dari": "p_6d13cca956", "ke": "en_8ce6cc9a41", "alasan": "Jasolar adalah ejaan lain JA Solar", "sumber_url": "https://www.jasolar.com", "tanggal": "2026-12-25" },
   { "dari": "en_f5c43fed6f", "ke": "p_5a2e7d0c63", "alasan": "PT Indonesia Power adalah nama lama PT PLN Indonesia Power (2022)", "sumber_url": "https://www.cnbcindonesia.com/news/20220922112508-4-374118/pln-resmi-punya-4-subholding-ini-perbedaan-tugasnya/amp", "tanggal": "2026-12-25" },
   { "dari": "en_b4b69f8dcc", "ke": "p_10e0dde689", "alasan": "PT Pertamina Power Indonesia adalah badan hukum Pertamina NRE", "sumber_url": "https://finance.detik.com/energi/d-5721756/restrukturisasi-tuntas-pertamina-nre-tancap-gas-kawal-transisi-energi", "tanggal": "2026-12-25" },
   { "dari": "in_fe91e3c6a5", "ke": "pm_129dbx35045", "alasan": "Baris GEM \"Vale\" memuat pembangkit yang sama dengan PT Vale Indonesia Tbk", "sumber_url": "https://www.gem.wiki/Larona_hydroelectric_plant", "tanggal": "2026-12-25" }

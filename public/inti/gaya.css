@@ -230,3 +230,6 @@ h1,h2,h3,.jm-kh h1{letter-spacing:-.015em}
 .jm-kaki-atas:hover{transform:translateY(-3px)}
 @media (max-width:600px){.jm-kaki-merek strong{font-size:var(--t-h2)}.jm-kaki-kol>ul>li>a:not(.jm-kaki-ln){white-space:normal}.jm-kaki-bawah{gap:10px 16px}}
 @media (prefers-reduced-motion:reduce){.jm-kaki *{transition:none!important}.jm-kaki-sos a:hover,.jm-kaki-atas:hover,.jm-kaki-lg:hover,.jm-kaki-merek:hover .jm-kaki-logo,.jm-kaki-kol>ul>li>a:hover{transform:none!important}}
+/* cadangan tempat saat memuat: bagian Analisis baru tampil sesudah isi utama ada; ubin akses energi dua baris */
+#isi:empty~#anHal,#isi:has(.jm-hantu)~#anHal{display:none}
+@media (min-width:1024px){.jm-kh-ubin-dua:empty,.jm-kh-ubin-dua:has(.jm-hantu){min-height:365px}}
