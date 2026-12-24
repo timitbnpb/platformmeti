@@ -42,7 +42,7 @@ function isiLinimasa() {
   if (!a.length) { $("sj-daftar").innerHTML = `<p class="jm-bantu">${esc(tt("kosong"))}</p>`; return; }
   const per = new Map();
   for (const e of a) (per.get(e.dekade) ?? per.set(e.dekade, []).get(e.dekade)).push(e);
-  $("sj-daftar").innerHTML = [...per].map(([dk, es]) => `<section class="sj-dekade" aria-labelledby="dk-${dk}"><h3 id="dk-${dk}" class="sj-dh">${ikon("tahun", 18)}${esc(dekadeLabel(dk))}<span class="jm-bantu">${esc(tt("n_peristiwa", { n: es.length }))}</span></h3><ol class="sj-gar">${es.map(kartu).join("")}</ol></section>`).join("");
+  $("sj-daftar").innerHTML = [...per].map(([dk, es], i, semua) => `<details class="sj-dekade"${i === semua.length - 1 || per.size < 5 ? " open" : ""}><summary><h3 id="dk-${dk}" class="sj-dh">${ikon("tahun", 18)}${esc(dekadeLabel(dk))}<span class="jm-bantu">${esc(tt("n_peristiwa", { n: es.length }))}</span></h3></summary><ol class="sj-gar">${es.map(kartu).join("")}</ol></details>`).join("");
 }
 function chipsHtml() {
   const hit = (k) => d.peristiwa.filter((e) => e.kat === k).length;

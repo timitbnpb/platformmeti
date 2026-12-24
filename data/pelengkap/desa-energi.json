@@ -1,0 +1,15 @@
+{
+ "berkas": "desa_energi_mandiri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "de-mangkiki",
+   "isi": {
+    "tahun_bangun": 2010
+   },
+   "sumber": {
+    "tahun_bangun": "https://mongabay.co.id/2026/02/26/ketika-upaya-warga-meratus-mandiri-energi-minim-dukungan-pemerintah/"
+   }
+  }
+ ]
+}

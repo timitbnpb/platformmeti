@@ -724,6 +724,7 @@ li.jm-gf-on{stroke:none;outline:2px solid var(--fokus);outline-offset:2px;border
   body:has(.jm-cetak-aktif)::before{display:none}
 }
 /* G2 label kepercayaan (inti/bukti.js): Resmi / Media / EST / Hipotesis / Kata pihak / Kajian / Perlu tinjau. Selalu ikon + teks, tidak hanya warna. */
+@media (pointer:coarse){.jm-kh.jm-md-kepala .jm-pres-tb{min-height:44px;min-width:44px}}
 .jm-bukti{position:relative;display:inline-flex;align-items:center;gap:5px;min-height:24px;padding:0 10px 0 8px;border:0;border-radius:var(--r-pil);font:600 var(--t-kecil)/1 var(--font);white-space:nowrap;cursor:help;vertical-align:middle;background:var(--info-bg);color:var(--info)}
 .jm-bukti .jm-ik{width:14px;height:14px;flex:none}
 .jm-bukti:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}

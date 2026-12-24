@@ -65,8 +65,8 @@ async function mulai() {
   const beritas = berT.baris.filter((x) => (x.organisasi_ids || []).includes(id) || (o.berita_ids || []).includes(x.id));
   const p0 = new Map();
   const orangId = new Map(orang.baris.map((p) => [p.id, p]));
-  for (const p of o.pengurus || []) { const q = orangId.get(p.orang_id) || {}; const rv = !!q._revisi; p0.set(p.orang_id || p.nama, { nama: rv ? q.nama : p.nama, gelar: q.gelar, jabatan: (rv && q.jabatan_terkini) || p.jabatan, jenis: q.jenis, foto: (rv && /^\/api\//.test(q.foto || "") && q.foto) || p.foto || q.foto || (q.id ? `/img/orang/${q.id}.webp` : ""), sumber_url: p.sumber_url }); }
-  for (const p of orang.baris) if (p.organisasi_id === id && !p0.has(p.id)) p0.set(p.id, { nama: p.nama, gelar: p.gelar, jabatan: p.jabatan_terkini, jenis: p.jenis, foto: p.foto || `/img/orang/${p.id}.webp`, sumber_url: "" });
+  for (const p of o.pengurus || []) { const q = orangId.get(p.orang_id) || {}; const rv = !!q._revisi; p0.set(p.orang_id || p.nama, { nama: rv ? q.nama : p.nama, gelar: q.gelar, jabatan: (rv && q.jabatan_terkini) || p.jabatan, jenis: q.jenis, foto: (rv && /^\/api\//.test(q.foto || "") && q.foto) || p.foto || q.foto || "", sumber_url: p.sumber_url }); }
+  for (const p of orang.baris) if (p.organisasi_id === id && !p0.has(p.id)) p0.set(p.id, { nama: p.nama, gelar: p.gelar, jabatan: p.jabatan_terkini, jenis: p.jenis, foto: p.foto || "", sumber_url: "" });
   const pengurus = [...p0.values()];
   const rel = relasi(o, org.baris), progT = tabelProgram(prog.baris, rows);
   const anggotaMeti = o.meti || new Set((org.baris.find((x) => x.id === "l_41bf1f0b41")?.anggota || []).map((a) => a.organisasi_id)).has(id) || (mitra.anggota || []).some((a) => norm(o.nama).includes(norm(a.nama)));

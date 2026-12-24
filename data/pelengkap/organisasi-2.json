@@ -1,0 +1,987 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_06c40b090e",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2011,
+    "deskripsi": "DCI Indonesia membangun dan mengoperasikan pusat data bersertifikasi Tier IV di Indonesia untuk pelanggan seperti bank internasional, dengan fasilitas pertama beroperasi pada 2013."
+   },
+   "sumber": {
+    "lokasi": "https://dci-indonesia.com/about-us",
+    "tahun_berdiri": "https://dci-indonesia.com/about-us",
+    "deskripsi": "https://dci-indonesia.com/about-us"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_9babc68051",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 1957,
+    "deskripsi": "Astra adalah kelompok usaha Indonesia yang beragam, meliputi otomotif, jasa keuangan, alat berat, pertambangan, konstruksi, energi, agribisnis, infrastruktur, teknologi informasi, dan properti."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Astra_International",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Astra_International",
+    "deskripsi": "https://en.wikipedia.org/wiki/Astra_International"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e1508f7503",
+   "isi": {
+    "lokasi": {
+     "kota": "Neckarsulm (Jerman)"
+    },
+    "tahun_berdiri": 1999,
+    "deskripsi": "KACO new energy adalah produsen Jerman untuk inverter surya, inverter baterai, pemantauan sistem fotovoltaik, dan layanan pendukungnya."
+   },
+   "sumber": {
+    "lokasi": "https://kaco-newenergy.com/company/history",
+    "tahun_berdiri": "https://kaco-newenergy.com/company/history",
+    "deskripsi": "https://kaco-newenergy.com/company/history"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_1025f6f5ce",
+   "isi": {
+    "lokasi": {
+     "kota": "Yongin (Korea Selatan)"
+    },
+    "tahun_berdiri": 1970,
+    "deskripsi": "Samsung SDI adalah produsen Korea Selatan untuk baterai isi ulang bagi perangkat elektronik, kendaraan, dan penyimpanan energi, serta material elektronik untuk semikonduktor dan layar."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Samsung_SDI",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Samsung_SDI",
+    "deskripsi": "https://en.wikipedia.org/wiki/Samsung_SDI"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_eb7ac55bdd",
+   "isi": {
+    "lokasi": {
+     "kota": "Ningde (Tiongkok)"
+    },
+    "tahun_berdiri": 2011,
+    "deskripsi": "Contemporary Amperex Technology atau CATL adalah produsen baterai dan sistem penyimpanan energi asal Tiongkok yang mengoperasikan pabrik baterai di Karawang, Indonesia."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/CATL",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/CATL",
+    "deskripsi": "https://en.wikipedia.org/wiki/CATL"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_7906ed1464",
+   "isi": {
+    "lokasi": {
+     "kota": "Oslo (Norwegia)"
+    },
+    "tahun_berdiri": 2007,
+    "deskripsi": "Scatec adalah perusahaan energi terbarukan asal Norwegia yang mengembangkan pembangkit surya, hidro, angin, surya terapung, dan penyimpanan energi di negara berkembang."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Scatec",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Scatec",
+    "deskripsi": "https://en.wikipedia.org/wiki/Scatec"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_658261fe08",
+   "isi": {
+    "lokasi": {
+     "kota": "Oslo (Norwegia)"
+    },
+    "tahun_berdiri": 1927,
+    "deskripsi": "Nel adalah perusahaan Norwegia yang memasok teknologi hidrogen, mencakup peralatan untuk memproduksi, menyimpan, dan menyalurkan hidrogen yang dibuat dari energi terbarukan."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Nel_ASA",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Nel_ASA",
+    "deskripsi": "https://en.wikipedia.org/wiki/Nel_ASA"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e6bf020c42",
+   "isi": {
+    "lokasi": {
+     "kota": "Tangerang",
+     "provinsi": "Banten"
+    },
+    "tahun_berdiri": 1973,
+    "deskripsi": "Jembo Cable Company memproduksi kabel listrik tegangan rendah dan menengah, konduktor saluran transmisi dan distribusi, kabel serat optik, serta kabel khusus lainnya."
+   },
+   "sumber": {
+    "lokasi": "https://jembo.co.id/en/profile/brief-history",
+    "tahun_berdiri": "https://jembo.co.id/en/profile/brief-history",
+    "deskripsi": "https://jembo.co.id/en/profile/brief-history"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a23a859808",
+   "isi": {
+    "deskripsi": "Terrasmart memasok struktur pemasangan panel surya di darat, pelacak matahari, kanopi surya, dan perangkat lunak pendukung untuk proyek pembangkit surya."
+   },
+   "sumber": {
+    "deskripsi": "https://www.terrasmart.com/about-terrasmart/company/history/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_5f0becbac3",
+   "isi": {
+    "tahun_berdiri": 2014,
+    "deskripsi": "RE100 adalah prakarsa global yang dipimpin Climate Group, tempat perusahaan besar berkomitmen memenuhi seluruh kebutuhan listriknya dari sumber terbarukan."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.theclimategroup.org/re100/about-us",
+    "deskripsi": "https://www.theclimategroup.org/re100/about-us"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_5f27d254a7",
+   "isi": {
+    "situs": "https://www.taqa.com",
+    "lokasi": {
+     "kota": "Abu Dhabi (Uni Emirat Arab)"
+    },
+    "tahun_berdiri": 2005,
+    "deskripsi": "TAQA adalah perusahaan induk energi yang dikendalikan pemerintah Abu Dhabi, bergerak di pembangkitan listrik, desalinasi air, jaringan pipa, serta minyak dan gas."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/TAQA",
+    "lokasi": "https://en.wikipedia.org/wiki/TAQA",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/TAQA",
+    "deskripsi": "https://en.wikipedia.org/wiki/TAQA"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_15d96a5828",
+   "isi": {
+    "lokasi": {
+     "kota": "Wina (Austria)"
+    },
+    "deskripsi": "Biogest membangun pabrik biogas dan biometana, mulai dari pengembangan proyek sampai pengoperasian, untuk mengolah limbah organik menjadi gas dan pupuk."
+   },
+   "sumber": {
+    "lokasi": "https://www.biogest.at/",
+    "deskripsi": "https://www.biogest.at/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a7d55f1484",
+   "isi": {
+    "situs": "https://www.jababeka.com/",
+    "lokasi": {
+     "kota": "Bekasi",
+     "provinsi": "Jawa Barat"
+    },
+    "tahun_berdiri": 1989,
+    "deskripsi": "Jababeka mengembangkan kota berbasis industri, mencakup kawasan industri, properti, infrastruktur, dan pengelolaan kawasan, dengan pembangkit listrik 130 MW untuk para penghuninya."
+   },
+   "sumber": {
+    "situs": "https://www.jababeka.com/about-us/",
+    "lokasi": "https://www.jababeka.com/contact-us/",
+    "tahun_berdiri": "https://www.jababeka.com/about-us/",
+    "deskripsi": "https://www.jababeka.com/about-us/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_95da3452e6",
+   "isi": {
+    "situs": "http://www.cici.citic.com",
+    "lokasi": {
+     "kota": "Beijing (Tiongkok)"
+    },
+    "deskripsi": "CITIC Construction adalah lengan konstruksi dan rekayasa CITIC Group, badan usaha milik negara Tiongkok, yang menggarap infrastruktur perumahan, transportasi, energi, dan pertambangan."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/CITIC_Construction",
+    "lokasi": "https://en.wikipedia.org/wiki/CITIC_Construction",
+    "deskripsi": "https://en.wikipedia.org/wiki/CITIC_Construction"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_1ea1f9d661",
+   "isi": {
+    "lokasi": {
+     "kota": "London (Inggris)"
+    },
+    "tahun_berdiri": 1885,
+    "deskripsi": "Intertek adalah perusahaan multinasional yang menyediakan jasa penjaminan mutu, inspeksi, pengujian produk, dan sertifikasi untuk berbagai industri."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Intertek",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Intertek",
+    "deskripsi": "https://en.wikipedia.org/wiki/Intertek"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_6f822225e2",
+   "isi": {
+    "lokasi": {
+     "kota": "Kendal (Inggris)"
+    },
+    "tahun_berdiri": 1853,
+    "deskripsi": "Gilbert Gilkes & Gordon atau Gilkes adalah produsen turbin pembangkit listrik tenaga air, termasuk turbin Turgo, serta pompa pendingin mesin."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Gilbert_Gilkes_%26_Gordon",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Gilbert_Gilkes_%26_Gordon",
+    "deskripsi": "https://en.wikipedia.org/wiki/Gilbert_Gilkes_%26_Gordon"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_af671a8f3f",
+   "isi": {
+    "lokasi": {
+     "kota": "Paris (Prancis)"
+    },
+    "tahun_berdiri": 1919,
+    "deskripsi": "Danone adalah perusahaan makanan multinasional asal Prancis yang bergerak di produk susu dan nabati, nutrisi khusus, serta air minum dalam kemasan."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Danone",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Danone",
+    "deskripsi": "https://en.wikipedia.org/wiki/Danone"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f102476ae6",
+   "isi": {
+    "lokasi": {
+     "kota": "Gurugram (India)"
+    },
+    "tahun_berdiri": 2011,
+    "deskripsi": "ReNew adalah pengembang energi bersih asal India yang membangkitkan listrik dari angin, surya, surya atap, dan tenaga air di berbagai negara bagian India."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/ReNew_Energy_Global",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/ReNew_Energy_Global",
+    "deskripsi": "https://en.wikipedia.org/wiki/ReNew_Energy_Global"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_2515eb345c",
+   "isi": {
+    "lokasi": {
+     "kota": "Vechta (Jerman)"
+    },
+    "tahun_berdiri": 2001,
+    "deskripsi": "Weltec Biopower adalah perusahaan teknologi biogas asal Jerman yang merencanakan, membangun, dan melayani pabrik biogas serta biometana di berbagai negara."
+   },
+   "sumber": {
+    "lokasi": "https://bioenergyinternational.com/25-years-of-weltec-biopower/",
+    "tahun_berdiri": "https://bioenergyinternational.com/25-years-of-weltec-biopower/",
+    "deskripsi": "https://bioenergyinternational.com/25-years-of-weltec-biopower/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_b4e8346115",
+   "isi": {
+    "lokasi": {
+     "kota": "Sheffield (Inggris)"
+    },
+    "deskripsi": "ITM Power merancang dan memproduksi elektroliser membran pertukaran proton untuk menghasilkan hidrogen hijau dari listrik terbarukan dan air."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/ITM_Power",
+    "deskripsi": "https://en.wikipedia.org/wiki/ITM_Power"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f471cbc18d",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura (Singapura)"
+    },
+    "deskripsi": "KS Orka adalah pengembang panas bumi hasil patungan Hugar Orka dari Islandia dan Kaishan dari Tiongkok, yang mengambil alih kendali proyek Sorik Marapi di Indonesia."
+   },
+   "sumber": {
+    "lokasi": "https://www.thinkgeoenergy.com/ks-orka-acquires-controlling-stake-in-240-mw-sorik-marapi-project-in-indonesia/",
+    "deskripsi": "https://www.thinkgeoenergy.com/ks-orka-acquires-controlling-stake-in-240-mw-sorik-marapi-project-in-indonesia/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_cd6da9ed54",
+   "isi": {
+    "situs": "https://www.veolia.com/en",
+    "lokasi": {
+     "kota": "Aubervilliers (Prancis)"
+    },
+    "tahun_berdiri": 1853,
+    "deskripsi": "Veolia adalah perusahaan asal Prancis yang menyediakan jasa pengelolaan air, pengelolaan limbah, dan layanan energi di berbagai negara."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Veolia",
+    "lokasi": "https://en.wikipedia.org/wiki/Veolia",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Veolia",
+    "deskripsi": "https://en.wikipedia.org/wiki/Veolia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_05f5439f98",
+   "isi": {
+    "lokasi": {
+     "kota": "Santa Clara (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1993,
+    "deskripsi": "Nvidia adalah perusahaan teknologi asal Amerika Serikat yang merancang prosesor grafis, sistem dalam satu cip, dan perangkat lunak untuk komputasi serta kecerdasan buatan."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Nvidia",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Nvidia",
+    "deskripsi": "https://en.wikipedia.org/wiki/Nvidia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_563e009773",
+   "isi": {
+    "lokasi": {
+     "kota": "Herzliya (Israel)"
+    },
+    "tahun_berdiri": 2006,
+    "deskripsi": "SolarEdge memproduksi inverter surya, pengoptimal daya, baterai penyimpanan energi, dan sistem pemantauan untuk pembangkit fotovoltaik."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/SolarEdge",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/SolarEdge",
+    "deskripsi": "https://en.wikipedia.org/wiki/SolarEdge"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e1421af365",
+   "isi": {
+    "situs": "https://www.lgensol.com",
+    "lokasi": {
+     "kota": "Seoul (Korea Selatan)"
+    },
+    "tahun_berdiri": 2020,
+    "deskripsi": "LG Energy Solution adalah produsen baterai litium ion untuk kendaraan listrik dan penyimpanan energi, hasil pemisahan usaha baterai dari LG Chem."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/LG_Energy_Solution",
+    "lokasi": "https://en.wikipedia.org/wiki/LG_Energy_Solution",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/LG_Energy_Solution",
+    "deskripsi": "https://en.wikipedia.org/wiki/LG_Energy_Solution"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_99f5618b71",
+   "isi": {
+    "tahun_berdiri": 1988,
+    "deskripsi": "Kehua Data adalah perusahaan Tiongkok yang menyediakan catu daya tak terputus, infrastruktur pusat data, serta produk energi terbarukan."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.kehua.com/about-us.html",
+    "deskripsi": "https://www.kehua.com/about-us.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_3b887e9870",
+   "isi": {
+    "situs": "http://www.cggc.ceec.net.cn/",
+    "lokasi": {
+     "kota": "Wuhan (Tiongkok)"
+    },
+    "deskripsi": "China Gezhouba Group adalah perusahaan konstruksi Tiongkok yang membangun pembangkit listrik tenaga air, bendungan, jalan, jembatan, dan pekerjaan sipil lain di berbagai negara."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Gezhouba_Group",
+    "lokasi": "https://en.wikipedia.org/wiki/Gezhouba_Group",
+    "deskripsi": "https://en.wikipedia.org/wiki/Gezhouba_Group"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_28323x5315",
+   "isi": {
+    "lokasi": {
+     "kota": "Tangerang",
+     "provinsi": "Banten"
+    },
+    "tahun_berdiri": 1981,
+    "deskripsi": "Sumi Indo Kabel memproduksi kabel listrik tegangan rendah dan menengah, konduktor, dan kabel khusus termasuk kabel surya, sebagai anak usaha Sumitomo Electric Industries."
+   },
+   "sumber": {
+    "lokasi": "https://stockanalysis.com/quote/idx/IKBI/company",
+    "tahun_berdiri": "https://stockanalysis.com/quote/idx/IKBI/company",
+    "deskripsi": "https://stockanalysis.com/quote/idx/IKBI/company"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f99309c07b",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2004,
+    "deskripsi": "Harita Nickel menambang dan mengolah bijih nikel menjadi feronikel serta produk kimia nikel dan kobalt yang dipakai antara lain untuk bahan baterai."
+   },
+   "sumber": {
+    "lokasi": "https://stockanalysis.com/quote/idx/NCKL/company",
+    "tahun_berdiri": "https://stockanalysis.com/quote/idx/NCKL/company",
+    "deskripsi": "https://stockanalysis.com/quote/idx/NCKL/company"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_bbd16127e1",
+   "isi": {
+    "lokasi": {
+     "kota": "Esbjerg (Denmark)"
+    },
+    "tahun_berdiri": 1898,
+    "deskripsi": "Babcock & Wilcox Vølund adalah perusahaan asal Denmark yang memasok teknologi pembangkit energi dari sampah dan biomassa."
+   },
+   "sumber": {
+    "lokasi": "https://opencorporates.com/companies/dk/25053664",
+    "tahun_berdiri": "https://www.babcock.com/about/history",
+    "deskripsi": "https://www.babcock.com/about/history"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_0b9f1d6242",
+   "isi": {
+    "tahun_berdiri": 1995,
+    "deskripsi": "UPC Renewables mengembangkan pembangkit tenaga angin dan surya skala besar serta bioenergi di Asia Pasifik, termasuk di Indonesia."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.upcrenewables.com/",
+    "deskripsi": "https://www.upcrenewables.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_56b4c07eae",
+   "isi": {
+    "situs": "https://www.agricapture.com",
+    "lokasi": {
+     "kota": "Nashville (Amerika Serikat)"
+    },
+    "tahun_berdiri": 2021,
+    "deskripsi": "AgriCapture adalah perusahaan iklim pertanian yang membayar petani untuk mengubah pengelolaan air, memverifikasi hasilnya, lalu menyalurkan pengurangan emisi tersertifikasi kepada perusahaan."
+   },
+   "sumber": {
+    "situs": "https://www.agricapture.com/about",
+    "lokasi": "https://www.agricapture.com/about",
+    "tahun_berdiri": "https://www.agricapture.com/about",
+    "deskripsi": "https://www.agricapture.com/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_e997aa7fda",
+   "isi": {
+    "situs": "https://www.mfat.govt.nz",
+    "lokasi": {
+     "kota": "Wellington (Selandia Baru)"
+    },
+    "tahun_berdiri": 1943,
+    "deskripsi": "Kementerian Luar Negeri dan Perdagangan Selandia Baru menangani hubungan luar negeri, perundingan dagang, dan program bantuan pembangunan internasional negara tersebut."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_and_Trade_(New_Zealand)",
+    "lokasi": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_and_Trade_(New_Zealand)",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_and_Trade_(New_Zealand)",
+    "deskripsi": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_and_Trade_(New_Zealand)"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_5a68ee7d5d",
+   "isi": {
+    "situs": "https://www.auswaertiges-amt.de/en",
+    "lokasi": {
+     "kota": "Berlin (Jerman)"
+    },
+    "tahun_berdiri": 1870,
+    "deskripsi": "Kementerian Luar Negeri Federal Jerman menangani kebijakan luar negeri Jerman serta hubungannya dengan Uni Eropa."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Federal_Foreign_Office",
+    "lokasi": "https://en.wikipedia.org/wiki/Federal_Foreign_Office",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Federal_Foreign_Office",
+    "deskripsi": "https://en.wikipedia.org/wiki/Federal_Foreign_Office"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_d529dc5c3b",
+   "isi": {
+    "deskripsi": "Jolywood adalah produsen Tiongkok untuk lembar pelindung belakang, film enkapsulan, sel TOPCon tipe-n, modul surya, dan sistem fotovoltaik."
+   },
+   "sumber": {
+    "deskripsi": "https://www.jolywood.com/en/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_8f3dd6037a",
+   "isi": {
+    "lokasi": {
+     "kota": "Yokohama (Jepang)"
+    },
+    "tahun_berdiri": 2014,
+    "deskripsi": "Mitsubishi Power adalah perusahaan Jepang yang memasok pembangkit siklus gabungan, turbin gas dan uap, ketel uap, generator, serta sistem kendali pembangkit."
+   },
+   "sumber": {
+    "lokasi": "https://power.mhi.com/about-mitsubishi.html",
+    "tahun_berdiri": "https://power.mhi.com/about-mitsubishi.html",
+    "deskripsi": "https://power.mhi.com/about-mitsubishi.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_69296f786c",
+   "isi": {
+    "deskripsi": "Unit di bawah Ditjen Energi Baru, Terbarukan, dan Konservasi Energi Kementerian ESDM yang menangani bidang aneka energi baru dan energi terbarukan."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.go.id/id/profil/tugas-fungsi/direktorat-jenderal-energi-baru-terbarukan-dan-konservasi-energi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_15bc6ff298",
+   "isi": {
+    "deskripsi": "Unit di bawah Ditjen Energi Baru, Terbarukan, dan Konservasi Energi Kementerian ESDM yang menangani bidang konservasi energi di Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.go.id/id/profil/tugas-fungsi/direktorat-jenderal-energi-baru-terbarukan-dan-konservasi-energi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_e8e29e2356",
+   "isi": {
+    "deskripsi": "Perangkat daerah Jawa Timur yang mengurus energi dan sumber daya mineral, termasuk ketenagalistrikan, pertambangan, air tanah, serta energi baru terbarukan."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.jatimprov.go.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_415a233f4b",
+   "isi": {
+    "deskripsi": "Wiraky memasok dan memasang sistem catu daya telekomunikasi, penyearah, dan baterai di Indonesia, serta turut menggarap bidang energi baru terbarukan."
+   },
+   "sumber": {
+    "deskripsi": "https://wiraky.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_00b67x9e389",
+   "isi": {
+    "deskripsi": "Poso Energy membangun dan mengoperasikan pembangkit listrik tenaga air di Kabupaten Poso, Sulawesi Tengah, berkapasitas total 515 MW dengan skema produsen listrik swasta."
+   },
+   "sumber": {
+    "deskripsi": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/presiden-jokowi-resmikan-plta-poso-energy-dan-malea-energy"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_9360358a6e",
+   "isi": {
+    "deskripsi": "Intibenua Perkasatama adalah produsen biodiesel anggota APROBI yang berbasis di Medan, dengan kapasitas produksi tercatat 385.000 ton per tahun."
+   },
+   "sumber": {
+    "deskripsi": "https://www.aprobi.or.id/about-us/members/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_e5ec8867cf",
+   "isi": {
+    "deskripsi": "LDC Indonesia adalah produsen biodiesel anggota APROBI yang berkantor di Jakarta, dengan kapasitas produksi tercatat 420.000 ton per tahun."
+   },
+   "sumber": {
+    "deskripsi": "https://www.aprobi.or.id/about-us/members/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_67ed5e1422",
+   "isi": {
+    "tahun_berdiri": 2010,
+    "deskripsi": "APAMSI menghimpun pabrikan modul surya di Indonesia untuk memperkuat industri modul dalam negeri serta mendukung kemandirian dan ketahanan energi."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://listrikindonesia.com/detail/12205/dukung-infrastruktur-kelistrikan-berbasis-ebt-made-sandika-terpilih-menjadi-ketua-umum-apamsi",
+    "deskripsi": "https://listrikindonesia.com/detail/12205/dukung-infrastruktur-kelistrikan-berbasis-ebt-made-sandika-terpilih-menjadi-ketua-umum-apamsi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "kp_2486c24859",
+   "isi": {
+    "deskripsi": "Koperasi di Desa Tepal, Sumbawa, yang mengelola pembangkit listrik tenaga mikrohidro desa dan memungut iuran listrik warga untuk operasional serta perawatan."
+   },
+   "sumber": {
+    "deskripsi": "https://mongabay.co.id/2026/04/02/jalan-terjal-desa-tepal-wujudkan-kemandirian-energi/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_ac80578463",
+   "isi": {
+    "deskripsi": "Bintan Cellular Indonesia memproduksi sel surya tipe-n TOPCon di Indonesia sebagai anak usaha Yingfa Ruineng dari Tiongkok."
+   },
+   "sumber": {
+    "deskripsi": "https://listrikindonesia.com/detail/21608/bci-siapkan-kapasitas-produksi-lokal-75-gw-dukung-target-energi-surya-100-gw"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_7493cxb037b",
+   "isi": {
+    "deskripsi": "Indo Green Power menandatangani perjanjian jual beli listrik dengan PLN untuk pembangkit listrik tenaga sampah 17,7 MW di Kota Palembang."
+   },
+   "sumber": {
+    "deskripsi": "https://listrikindonesia.com/detail/12215/pln-serap-377-mw-listrik-dari-energi-bersih-lokal-sampah-dan-minihidro"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_d4696xffa8b",
+   "isi": {
+    "deskripsi": "Sulawesi Mini Hydro Power adalah perusahaan khusus energi terbarukan yang mengembangkan proyek pembangkit listrik tenaga air Bonto Batu di Sulawesi Selatan."
+   },
+   "sumber": {
+    "deskripsi": "https://www.power-technology.com/marketdata/bonto-batu-indonesia/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_214ed0e7e3",
+   "isi": {
+    "deskripsi": "Pradana Nusa Energi adalah lembaga sertifikasi ketenagalistrikan yang meraih peringkat kinerja hijau dari Kementerian ESDM untuk periode 2020 sampai 2021."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/kementerian-esdm-apresiasi-lembaga-sertifikasi-ketenagalistrikan-berkinerja-baik"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_7583f2d0af",
+   "isi": {
+    "situs": "https://www.ampotech.com",
+    "lokasi": {
+     "kota": "Singapura (Singapura)"
+    },
+    "deskripsi": "Ampotech adalah perusahaan asal Singapura yang menyediakan layanan efisiensi energi berbasis kecerdasan buatan dan pengelolaan sumber energi terdistribusi bagi pelanggan komersial dan industri."
+   },
+   "sumber": {
+    "situs": "https://www.ampotech.com/",
+    "lokasi": "https://www.ampotech.com/",
+    "deskripsi": "https://www.ampotech.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_68919c25c9",
+   "isi": {
+    "deskripsi": "Prima Perkasa Teknik Indonesia terdaftar sebagai anggota Asosiasi Energi Surya Indonesia pada kelompok perusahaan rekayasa, pengadaan, dan konstruksi."
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_7feef44518",
+   "isi": {
+    "deskripsi": "Etrama Nusa Energi adalah perusahaan rekayasa, pengadaan, dan konstruksi yang menjadi anggota Asosiasi Energi Surya Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_a0b4bd211a",
+   "isi": {
+    "deskripsi": "Solar Jaya Energy Indonesia bergerak di bidang rekayasa, pengadaan, dan konstruksi serta tercatat sebagai anggota Asosiasi Energi Surya Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_67607bb5a7",
+   "isi": {
+    "deskripsi": "Prasetia merupakan anggota Asosiasi Energi Surya Indonesia dari kelompok kontraktor rekayasa, pengadaan, dan konstruksi."
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_fd20702691",
+   "isi": {
+    "deskripsi": "Integral Energy tampil dalam daftar anggota Asosiasi Energi Surya Indonesia sebagai pelaku usaha rekayasa, pengadaan, dan konstruksi."
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "om_478c2c7716",
+   "isi": {
+    "situs": "https://sreui.carrd.co/",
+    "deskripsi": "SRE UI adalah organisasi mahasiswa Universitas Indonesia yang mendorong peralihan ke energi terbarukan lewat berbagi pengetahuan dan pelibatan anak muda."
+   },
+   "sumber": {
+    "situs": "https://sreui.carrd.co/",
+    "deskripsi": "https://sreui.carrd.co/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "su_c0e971fa",
+   "isi": {
+    "tahun_berdiri": 2023,
+    "deskripsi": "Banyu adalah perusahaan rumput laut Indonesia yang memasok bibit, teknik budidaya, dan akses pasar kepada petani pesisir."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://thefishsite.com/articles/banyu-secures-seed-funding-to-transform-indonesias-seaweed-industry",
+    "deskripsi": "https://thefishsite.com/articles/banyu-secures-seed-funding-to-transform-indonesias-seaweed-industry"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_039ffe3689",
+   "isi": {
+    "tahun_berdiri": 1991,
+    "deskripsi": "Surveyor Indonesia adalah badan usaha negara di bidang inspeksi, verifikasi, konsultasi, dan sertifikasi, termasuk untuk sektor energi dan program tingkat komponen dalam negeri."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Surveyor_Indonesia",
+    "deskripsi": "https://id.wikipedia.org/wiki/Surveyor_Indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_9421b538",
+   "isi": {
+    "tahun_berdiri": 2001
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.baskara.co.id/"
+   }
+  },
+  {
+   "id": "en_35b2f8ab9a",
+   "isi": {
+    "deskripsi": "Tianjin TEDA Environmental Protection, anak usaha TEDASTOCK asal Tiongkok, terpilih oleh Danantara sebagai pemasok proyek pengolahan sampah menjadi energi di Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://longbridge.com/news/264016716.md"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_86072f0d50",
+   "isi": {
+    "deskripsi": "Yayasan Bumi Sasmaya adalah pengembang proyek pemulihan sampah di Desa Temesi, Gianyar, Bali, yang mengolah sampah perkotaan menjadi kompos dan bersertifikat Gold Standard."
+   },
+   "sumber": {
+    "deskripsi": "https://public-api.goldstandard.org/projects/2066"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_485379cee4",
+   "isi": {
+    "situs": "https://livelihoods.eu",
+    "tahun_berdiri": 2011,
+    "deskripsi": "Dana karbon Livelihoods membiayai pemulihan ekosistem, agroforestri, dan energi perdesaan di Asia, Afrika, serta Amerika Latin dengan imbalan kredit karbon bagi investor."
+   },
+   "sumber": {
+    "situs": "https://livelihoods.eu/lcf/",
+    "tahun_berdiri": "https://livelihoods.eu/lcf/",
+    "deskripsi": "https://livelihoods.eu/lcf/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_b4b538a044",
+   "isi": {
+    "lokasi": {
+     "kota": "Hangzhou (Tiongkok)"
+    },
+    "deskripsi": "Hangzhou Jinjiang Group adalah kelompok usaha asal Tiongkok yang mengoperasikan pembangkit listrik dan menyediakan solusi pembakaran sampah, serta berusaha di bidang logam nonfero dan kimia."
+   },
+   "sumber": {
+    "lokasi": "https://www.power-technology.com/marketdata/power-plant-profile-henan-yima-jinjiang-power-plant-china/",
+    "deskripsi": "https://www.power-technology.com/marketdata/power-plant-profile-henan-yima-jinjiang-power-plant-china/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1065 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_367481c74e",
+   "isi": {
+    "deskripsi": "Produsen panel surya yang berkantor pusat di California dan membangun fasilitas produksi modul surya pertamanya di Amerika Serikat di Orangeburg, Carolina Selatan.",
+    "lokasi": {
+     "kota": "Chino (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://www.areadevelopment.com/newsitems/3-16-2023/hounen-solar-orangeburg-county-south-carolina.shtml",
+    "lokasi": "https://www.areadevelopment.com/newsitems/3-16-2023/hounen-solar-orangeburg-county-south-carolina.shtml"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_87f82449ee",
+   "isi": {
+    "deskripsi": "Perusahaan yang membantu pengembang proyek menerbitkan dan menjual sertifikat energi terbarukan serta kredit karbon dari pasar berkembang kepada pembeli di berbagai negara.",
+    "tahun_berdiri": 2011,
+    "lokasi": {
+     "kota": "Singapura (Singapura)"
+    },
+    "situs": "https://monsooncarbon.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://monsooncarbon.com/",
+    "tahun_berdiri": "https://monsooncarbon.com/",
+    "lokasi": "https://monsooncarbon.com/",
+    "situs": "https://monsooncarbon.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_c7c54fd72d",
+   "isi": {
+    "deskripsi": "Produsen baterai asal Tiongkok yang membuat sel dan sistem baterai untuk kendaraan listrik serta penyimpanan energi, dengan kantor pusat di Changzhou.",
+    "tahun_berdiri": 2018,
+    "lokasi": {
+     "kota": "Changzhou (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/SVOLT",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/SVOLT",
+    "lokasi": "https://en.wikipedia.org/wiki/SVOLT"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_114f742f83",
+   "isi": {
+    "deskripsi": "Perusahaan Amerika Serikat yang merancang dan membuat perangkat penunjang, pelindung, dan penyambung kabel untuk jaringan listrik serta telekomunikasi.",
+    "tahun_berdiri": 1947,
+    "lokasi": {
+     "kota": "Mayfield (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://stockanalysis.com/stocks/plpc/company/",
+    "tahun_berdiri": "https://stockanalysis.com/stocks/plpc/company/",
+    "lokasi": "https://stockanalysis.com/stocks/plpc/company/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "kp_533bd1ffe3",
+   "isi": {
+    "deskripsi": "Koperasi peternak di Lampung Selatan yang anggotanya mengolah kotoran sapi menjadi biogas untuk memasak dan memanfaatkan sisanya sebagai pupuk kompos."
+   },
+   "sumber": {
+    "deskripsi": "https://mongabay.co.id/2021/03/27/biogas-yang-membuat-peternak-sapi-di-lampung-selatan-mandiri-energi/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_26bb8a81e4",
+   "isi": {
+    "deskripsi": "Penyedia layanan energi bagi pelanggan komersial dan industri yang membangun, memiliki, serta mengoperasikan solusi energi terdistribusi tanpa mewajibkan pelanggan menanam modal.",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://be-cis.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/becis-pt-symbior-cahaya-indonesia/",
+    "lokasi": "https://aesi.or.id/anggota/becis-pt-symbior-cahaya-indonesia/",
+    "situs": "https://aesi.or.id/anggota/becis-pt-symbior-cahaya-indonesia/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_cb78565ed3",
+   "isi": {
+    "deskripsi": "Perusahaan hilir kelapa sawit dengan kompleks di Balikpapan yang menjalankan pemurnian, fraksinasi, dan produksi biodiesel, dilengkapi dermaga sendiri untuk pengapalan.",
+    "situs": "https://wahanaprimasejati.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://wahanaprimasejati.com/",
+    "situs": "https://wahanaprimasejati.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_ae1f2893",
+   "isi": {
+    "deskripsi": "Produsen modul surya di Kota Batam yang produknya, antara lain tipe monokristalin berdaya ratusan watt puncak, telah mengantongi sertifikat tingkat komponen dalam negeri."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya&page=2"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_4585ec0b9b",
+   "isi": {
+    "deskripsi": "Perusahaan elektronik dan keramik asal Jepang yang berkantor pusat di Kyoto, dengan produk mulai dari komponen industri, semikonduktor, hingga peralatan kantor.",
+    "tahun_berdiri": 1959,
+    "lokasi": {
+     "kota": "Kyoto (Jepang)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Kyocera",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Kyocera",
+    "lokasi": "https://en.wikipedia.org/wiki/Kyocera"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_8ce6cc9a41",
+   "isi": {
+    "deskripsi": "Produsen sel dan modul surya asal Tiongkok yang merancang, membuat, serta memasarkan produk fotovoltaik ke berbagai pasar dunia.",
+    "tahun_berdiri": 2005,
+    "lokasi": {
+     "kota": "Beijing (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/JA_Solar_Holdings",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/JA_Solar_Holdings",
+    "lokasi": "https://en.wikipedia.org/wiki/JA_Solar_Holdings"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_d041b6ee85",
+   "isi": {
+    "deskripsi": "Pengembang proyek karbon yang menyediakan jasa nasihat iklim, pengembangan proyek penurunan emisi, dan investasi karbon, serta terlibat sejak awal Mekanisme Pembangunan Bersih.",
+    "tahun_berdiri": 1997,
+    "lokasi": {
+     "kota": "Jenewa (Swiss)"
+    },
+    "situs": "https://ecosecurities.com/about/"
+   },
+   "sumber": {
+    "deskripsi": "https://ecosecurities.com/about/",
+    "tahun_berdiri": "https://ecosecurities.com/about/",
+    "lokasi": "https://ecosecurities.com/contact/",
+    "situs": "https://ecosecurities.com/about/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_09bd6fb0a8",
+   "isi": {
+    "deskripsi": "Perangkat daerah yang menangani urusan energi dan sumber daya mineral di Provinsi Sumatera Barat."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.sumbarprov.go.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_35375c3fcd",
+   "isi": {
+    "deskripsi": "Dikenal dengan nama IconGreen, anak usaha dalam kelompok PLN Icon Plus yang menjalankan bisnis PLTS atap serta menyediakan solusi energi terbarukan dan efisiensi energi.",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://icongreen.id/"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-terang-wahana-hijau/",
+    "lokasi": "https://aesi.or.id/anggota/pt-terang-wahana-hijau/",
+    "situs": "https://aesi.or.id/anggota/pt-terang-wahana-hijau/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_de8c288239",
+   "isi": {
+    "deskripsi": "Bagian dari Tianneng Group asal Tiongkok yang bergerak pada baterai kendaraan listrik ringan, aki kendaraan, daur ulang baterai, dan penyimpanan energi berbasis litium.",
+    "lokasi": {
+     "kota": "Kabupaten Tangerang",
+     "provinsi": "Banten"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-tianneng-power-indonesia/",
+    "lokasi": "https://aesi.or.id/anggota/pt-tianneng-power-indonesia/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_e1f48b1b",
+   "isi": {
+    "deskripsi": "Produsen di Kabupaten Tangerang yang membuat profil aluminium anodisasi, terdaftar bersertifikat tingkat komponen dalam negeri dalam kelompok produk terkait panel surya."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=panel%20surya&page=2"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_4943f59989",
+   "isi": {
+    "deskripsi": "Kelompok usaha asal Tiongkok yang anak perusahaannya, IRICO Group New Energy di Xianyang, menjalankan bisnis fotovoltaik surya, terutama kaca untuk modul surya."
+   },
+   "sumber": {
+    "deskripsi": "https://stockanalysis.com/quote/hkg/0438/company/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_9028b85a2f",
+   "isi": {
+    "deskripsi": "Perusahaan pembangkit listrik asal Inggris yang mengoperasikan pembangkit Drax di North Yorkshire, termasuk pembangkitan berbahan bakar biomassa.",
+    "tahun_berdiri": 2005,
+    "lokasi": {
+     "kota": "Drax (Inggris)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Drax_Group",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Drax_Group",
+    "lokasi": "https://en.wikipedia.org/wiki/Drax_Group"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_d6dc34ecc6",
+   "isi": {
+    "deskripsi": "Pemasok struktur penyangga panel surya dan sistem pelacak matahari asal Xiamen untuk pemasangan di atap, di tanah, carport, serta lahan pertanian.",
+    "tahun_berdiri": 2006,
+    "lokasi": {
+     "kota": "Xiamen (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://www.antaisolar.com/",
+    "tahun_berdiri": "https://www.antaisolar.com/",
+    "lokasi": "https://www.antaisolar.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_4227ab3084",
+   "isi": {
+    "deskripsi": "Badan kerja sama pembangunan milik Jerman yang bekerja di Indonesia sejak 1975, antara lain mendukung elektrifikasi perdesaan berbasis energi terbarukan.",
+    "tahun_berdiri": 2011,
+    "lokasi": {
+     "kota": "Bonn (Jerman)"
+    },
+    "situs": "https://www.giz.de/"
+   },
+   "sumber": {
+    "deskripsi": "https://www.giz.de/en/regions/asia/indonesia",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Deutsche_Gesellschaft_f%C3%BCr_Internationale_Zusammenarbeit",
+    "lokasi": "https://en.wikipedia.org/wiki/Deutsche_Gesellschaft_f%C3%BCr_Internationale_Zusammenarbeit",
+    "situs": "https://www.giz.de/en/regions/asia/indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_21d3901823",
+   "isi": {
+    "deskripsi": "Unit di bawah Direktorat Jenderal Energi Baru, Terbarukan, dan Konservasi Energi Kementerian ESDM yang menangani kebijakan, pembinaan, dan pengawasan pengusahaan panas bumi."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.go.id/id/profil/tugas-fungsi/direktorat-jenderal-energi-baru-terbarukan-dan-konservasi-energi"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_476a6bf2fb",
+   "isi": {
+    "tahun_berdiri": 1997
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Pertamina_Patra_Niaga"
+   }
+  },
+  {
+   "id": "p_eac19cc9b7",
+   "isi": {
+    "deskripsi": "Pengembang PLTS yang dikenal sebagai SMSolar, melayani konsultasi, rekayasa, pengadaan, konstruksi, dan pembiayaan proyek surya untuk rumah, bisnis, serta industri.",
+    "lokasi": {
+     "kota": "Bogor",
+     "provinsi": "Jawa Barat"
+    },
+    "situs": "https://www.smsolarindo.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-surya-mitra-sentral-smsolar/",
+    "lokasi": "https://aesi.or.id/anggota/pt-surya-mitra-sentral-smsolar/",
+    "situs": "https://aesi.or.id/anggota/pt-surya-mitra-sentral-smsolar/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_02df1fdd54",
+   "isi": {
+    "deskripsi": "Produsen bahan silikon berkantor di Norwegia, sebelumnya bernama Renewable Energy Corporation, yang memasok industri semikonduktor dan rantai pasok sel surya.",
+    "tahun_berdiri": 1996,
+    "lokasi": {
+     "kota": "Lysaker (Norwegia)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://stockanalysis.com/quote/osl/RECSI/company/",
+    "tahun_berdiri": "https://stockanalysis.com/quote/osl/RECSI/company/",
+    "lokasi": "https://stockanalysis.com/quote/osl/RECSI/company/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_52cae60ac9",
+   "isi": {
+    "deskripsi": "Perusahaan sosial penyedia saringan air minum tanpa listrik dan tanpa perebusan, sehingga menekan pemakaian bahan bakar dan emisi yang dapat dijadikan kredit karbon.",
+    "tahun_berdiri": 2009,
+    "lokasi": {
+     "kota": "Kabupaten Bandung",
+     "provinsi": "Jawa Barat"
+    },
+    "situs": "https://www.nazava.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://global.nazava.com/carbon-credits/",
+    "tahun_berdiri": "https://impulse-foundation.com/solutions/ecosystem/nazava-water-filters",
+    "lokasi": "https://impulse-foundation.com/solutions/ecosystem/nazava-water-filters",
+    "situs": "https://global.nazava.com/about-us/company-profile-nazava-water-filters/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_97fda94e39",
+   "isi": {
+    "deskripsi": "Produsen turbin angin asal Jerman yang merancang, membuat, dan menjual turbin, dengan fasilitas produksi di sejumlah negara.",
+    "tahun_berdiri": 1985,
+    "lokasi": {
+     "kota": "Hamburg (Jerman)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Nordex",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Nordex",
+    "lokasi": "https://en.wikipedia.org/wiki/Nordex"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_dd47bc7aee",
+   "isi": {
+    "deskripsi": "Perusahaan Norwegia yang membuat silinder tekanan tinggi dan sistem untuk penyimpanan serta distribusi hidrogen, juga sistem baterai untuk kendaraan tanpa emisi.",
+    "tahun_berdiri": 2017,
+    "lokasi": {
+     "kota": "Oslo (Norwegia)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://hexagonpurus.com/about",
+    "tahun_berdiri": "https://stockanalysis.com/quote/osl/HPUR/company/",
+    "lokasi": "https://stockanalysis.com/quote/osl/HPUR/company/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_54c23478f6",
+   "isi": {
+    "deskripsi": "Kelompok usaha panas bumi yang mengoperasikan pembangkit listrik tenaga panas bumi di Indonesia untuk menghasilkan listrik dan uap.",
+    "tahun_berdiri": 2003,
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://www.cbinsights.com/company/star-energy-geothermal",
+    "tahun_berdiri": "https://www.cbinsights.com/company/star-energy-geothermal",
+    "lokasi": "https://www.cbinsights.com/company/star-energy-geothermal"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_488614e2c7",
+   "isi": {
+    "deskripsi": "Lembaga riset independen di Jakarta yang mengkaji keadilan fiskal, keadilan iklim, dan ekonomi yang lebih setara, termasuk program transisi energi."
+   },
+   "sumber": {
+    "deskripsi": "https://celios.co.id/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_f9282cbf6b",
+   "isi": {
+    "deskripsi": "Produsen modul surya di Batam dengan merek NE Solar yang memiliki sertifikat tingkat komponen dalam negeri dari Kementerian Perindustrian."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya&page=2"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_0bab89da0f",
+   "isi": {
+    "deskripsi": "Unit usaha Korindo Group yang memproduksi menara turbin angin di Cilegon dan memasoknya untuk proyek di dalam negeri, termasuk PLTB Sidrap, serta ekspor.",
+    "tahun_berdiri": 2006,
+    "lokasi": {
+     "kota": "Cilegon",
+     "provinsi": "Banten"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://wartaekonomi.co.id/read564569/mengenal-kenertec-power-system-produsen-menara-angin-dari-indonesia-yang-mendunia",
+    "tahun_berdiri": "https://wartaekonomi.co.id/read564569/mengenal-kenertec-power-system-produsen-menara-angin-dari-indonesia-yang-mendunia",
+    "lokasi": "https://wartaekonomi.co.id/read564569/mengenal-kenertec-power-system-produsen-menara-angin-dari-indonesia-yang-mendunia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_5be2e42beb",
+   "isi": {
+    "deskripsi": "Perusahaan asal Austria yang memproduksi mesin gas Jenbacher serta layanan pendukungnya untuk pembangkitan listrik dan panas, termasuk dengan bahan bakar terbarukan.",
+    "lokasi": {
+     "kota": "Jenbach (Austria)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://www.innio.com/en/imprint/",
+    "lokasi": "https://www.innio.com/en/imprint/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_9f6f2809d5",
+   "isi": {
+    "deskripsi": "Lembaga anggota Kelompok Bank Dunia yang memberikan jaminan risiko politik untuk mendorong penanaman modal asing di negara berkembang.",
+    "tahun_berdiri": 1988,
+    "lokasi": {
+     "kota": "Washington, D.C. (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Multilateral_Investment_Guarantee_Agency",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Multilateral_Investment_Guarantee_Agency",
+    "lokasi": "https://en.wikipedia.org/wiki/Multilateral_Investment_Guarantee_Agency"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e27160fee2",
+   "isi": {
+    "deskripsi": "Perusahaan Italia anggota Mitsubishi Heavy Industries yang merancang dan membuat sistem siklus Rankine organik untuk listrik dari panas bumi, biomassa, serta panas buang.",
+    "tahun_berdiri": 1980,
+    "lokasi": {
+     "kota": "Brescia (Italia)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://www.turboden.com/company",
+    "tahun_berdiri": "https://www.turboden.com/company",
+    "lokasi": "https://www.turboden.com/company"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_6abe276544",
+   "isi": {
+    "deskripsi": "Anak usaha lembaga pembangunan Prancis AFD yang membiayai sektor swasta di negara berkembang, termasuk proyek energi surya, angin, air, dan biomassa.",
+    "tahun_berdiri": 1977,
+    "lokasi": {
+     "kota": "Paris (Prancis)"
+    },
+    "situs": "https://www.proparco.fr/"
+   },
+   "sumber": {
+    "deskripsi": "https://www.proparco.fr/en/themes/promoting-access-reliable-affordable-and-decarbonised-energy",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Proparco",
+    "lokasi": "https://en.wikipedia.org/wiki/Proparco",
+    "situs": "https://en.wikipedia.org/wiki/Proparco"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_98d7f7f18f",
+   "isi": {
+    "deskripsi": "Anggota asosiasi surya yang mengusung merek Volt Solar, menyediakan jasa rekayasa, pengadaan, dan konstruksi untuk merancang serta membangun pembangkit listrik tenaga surya."
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-utama-niaga-optimal/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_f43d3e8638",
+   "isi": {
+    "deskripsi": "Perangkat daerah Pemerintah Aceh yang menangani urusan energi dan sumber daya mineral, termasuk program instalasi listrik rumah sederhana dan lampu penerangan jalan."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.acehprov.go.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_bcf8b93f68",
+   "isi": {
+    "deskripsi": "Perangkat daerah Provinsi Bengkulu yang mengurus mineral dan batu bara, ketenagalistrikan, energi terbarukan dan konservasi energi, serta geologi dan air tanah."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.bengkuluprov.go.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "su_a3230f7b",
+   "isi": {
+    "deskripsi": "Perusahaan yang menjalankan proyek karbon secara menyeluruh, mulai dari penjajakan, pendanaan, pengembangan, hingga pelaksanaan bersama masyarakat dan konservasi."
+   },
+   "sumber": {
+    "deskripsi": "https://www.carbonxco.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_297dd3c8ec",
+   "isi": {
+    "deskripsi": "Anak usaha Sungrow Power Supply asal Tiongkok yang membuat elektroliser alkali dan PEM, catu daya produksi hidrogen, serta peralatan pemurnian hidrogen.",
+    "tahun_berdiri": 2021
+   },
+   "sumber": {
+    "deskripsi": "https://dealroom.co/news/177979-sungrow-s-hydrogen-unit-draws-hefei-state-funds-lifting-capital-to-rmb42/",
+    "tahun_berdiri": "https://dealroom.co/news/177979-sungrow-s-hydrogen-unit-draws-hefei-state-funds-lifting-capital-to-rmb42/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_7bc9a7dec6",
+   "isi": {
+    "deskripsi": "Produsen modul surya asal San Antonio, Texas, yang memasok pasar perumahan, komersial, dan pembangkit skala besar di Amerika Serikat.",
+    "tahun_berdiri": 2014,
+    "lokasi": {
+     "kota": "San Antonio (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://www.missionsolar.com/our-brand/",
+    "tahun_berdiri": "https://www.missionsolar.com/our-brand/",
+    "lokasi": "https://www.missionsolar.com/our-brand/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_bc7a3bb97c",
+   "isi": {
+    "deskripsi": "Produsen kabel yang membuat konduktor transmisi, kabel distribusi, dan kabel instalasi bangunan untuk jaringan kelistrikan Indonesia, dengan pabrik di Bogor.",
+    "tahun_berdiri": 1993,
+    "lokasi": {
+     "kota": "Bogor",
+     "provinsi": "Jawa Barat"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://magnakabel.com/company",
+    "tahun_berdiri": "https://magnakabel.com/company",
+    "lokasi": "https://magnakabel.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_fb240f76aa",
+   "isi": {
+    "deskripsi": "Produsen sel dan modul surya asal Quzhou, Tiongkok, yang mengembangkan teknologi fotovoltaik efisiensi tinggi dan tumbuh pesat sejak berdiri.",
+    "tahun_berdiri": 2018,
+    "lokasi": {
+     "kota": "Quzhou (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://www.perovskite-info.com/das-solar",
+    "tahun_berdiri": "https://regional.chinadaily.com.cn/ezhejiang/equzhou/2024-11/04/c_1052026.htm",
+    "lokasi": "https://regional.chinadaily.com.cn/ezhejiang/equzhou/2024-11/04/c_1052026.htm"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_ec3f049b8f",
+   "isi": {
+    "deskripsi": "Kementerian Luar Negeri Denmark, yang menaungi Danida, yaitu kerja sama pembangunan negara tersebut dengan negara mitra di berbagai bidang.",
+    "lokasi": {
+     "kota": "Kopenhagen (Denmark)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://um.dk/en/danida",
+    "lokasi": "https://en.wikipedia.org/wiki/Ministry_of_Foreign_Affairs_of_Denmark"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_0896a75287",
+   "isi": {
+    "deskripsi": "Perusahaan energi terbarukan yang berfokus pada tenaga surya, mengerjakan PLTS jaringan mini di Jawa dan Kalimantan serta PLTS atap untuk pabrik dan tambang.",
+    "lokasi": {
+     "kota": "Tangerang Selatan",
+     "provinsi": "Banten"
+    },
+    "situs": "http://www.k2sinergi.com"
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-kencana-dua-sinergi/",
+    "lokasi": "https://aesi.or.id/anggota/pt-kencana-dua-sinergi/",
+    "situs": "https://aesi.or.id/anggota/pt-kencana-dua-sinergi/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_aff207f8de",
+   "isi": {
+    "deskripsi": "Usaha patungan Indika Energy dan Fourth Partner Energy yang mengembangkan PLTS untuk komersial, industri, jaringan mini, dan skala utilitas, termasuk dengan skema pembiayaan.",
+    "tahun_berdiri": 2021,
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://aesi.or.id/anggota/pt-empat-mitra-indika-tenaga-surya-emits/",
+    "tahun_berdiri": "https://www.energetica-india.net/news/fourth-partner-energy-teams-up-with-indonesias-indika-energy",
+    "lokasi": "https://aesi.or.id/anggota/pt-empat-mitra-indika-tenaga-surya-emits/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_18ad2fe6",
+   "isi": {
+    "deskripsi": "Penyedia struktur pemasangan panel surya yang memproduksi dan memasang sistem penyangga PLTS untuk perumahan, bangunan komersial, dan industri."
+   },
+   "sumber": {
+    "deskripsi": "https://pylarsurya.com/about.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_365c6a2bd7",
+   "isi": {
+    "deskripsi": "Perusahaan asuransi kredit ekspor milik negara Tiongkok yang menjamin risiko ekspor dan investasi luar negeri perusahaan Tiongkok.",
+    "tahun_berdiri": 2001,
+    "lokasi": {
+     "kota": "Beijing (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Sinosure",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Sinosure",
+    "lokasi": "https://en.wikipedia.org/wiki/Sinosure"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_872fddc5ba",
+   "isi": {
+    "deskripsi": "Perancang dan produsen sistem pemasangan panel surya dengan pusat riset dan manufaktur di Tiongkok, yang berupaya membuat energi terbarukan lebih terjangkau.",
+    "tahun_berdiri": 2007
+   },
+   "sumber": {
+    "deskripsi": "https://www.eco-business.com/press-releases/clenergy-celebrates-the-grand-opening-of-its-china-headquarters-clenergy-technology-park/",
+    "tahun_berdiri": "https://www.eco-business.com/press-releases/clenergy-celebrates-the-grand-opening-of-its-china-headquarters-clenergy-technology-park/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_c7c1d80082",
+   "isi": {
+    "deskripsi": "Merek teknologi energi bersih milik Cummins yang menyediakan sistem baterai, poros listrik, sistem penggerak, dan elektroliser untuk menekan emisi.",
+    "tahun_berdiri": 2023
+   },
+   "sumber": {
+    "deskripsi": "https://www.accelerazero.com/about",
+    "tahun_berdiri": "https://www.accelerazero.com/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_102d767a80",
+   "isi": {
+    "deskripsi": "Bank komersial besar asal Jepang dalam grup SMBC yang berkantor pusat di Tokyo dan memiliki jaringan layanan di banyak negara, termasuk Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://www.smbc.co.jp/global/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "kp_4f5b67b1e2",
+   "isi": {
+    "deskripsi": "Koperasi di Kecamatan Jabung, Kabupaten Malang, yang pernah tercatat sebagai penerima Penghargaan Energi dari Kementerian ESDM untuk kategori prakarsa kelompok."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.go.id/en/media-center/news-archives/peningkatan-kapasitas-produk-penerima-penghargaan-energi-2011"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_236f2f34ab",
+   "isi": {
+    "deskripsi": "Pengembang tenaga surya yang menyediakan PLTS atap bagi pemilik bangunan komersial dan industri, mencakup kajian kelayakan, pemasangan, operasional, dan pemeliharaan.",
+    "tahun_berdiri": 2018
+   },
+   "sumber": {
+    "deskripsi": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/668277af9f294/dilirik-investor-asing-ini-daftar-startup-plts-di-indonesia",
+    "tahun_berdiri": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/668277af9f294/dilirik-investor-asing-ini-daftar-startup-plts-di-indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_cab3e74cce",
+   "isi": {
+    "deskripsi": "Pengembang proyek PLTA Kayan Cascade di Kabupaten Bulungan, Kalimantan Utara, rangkaian bendungan berkapasitas besar yang digarap bersama mitra asing."
+   },
+   "sumber": {
+    "deskripsi": "https://www.jawapos.com/energi/2210060086/kayan-hydro-energy-gandeng-sumitomo-corporation-bangun-plta-kayan"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_ac531297",
+   "isi": {
+    "deskripsi": "Produsen di Tangerang yang membuat baterai litium ion, dengan produk bersertifikat tingkat komponen dalam negeri dari Kementerian Perindustrian."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=baterai%20lithium&page=5"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_129dbx35045",
+   "isi": {
+    "deskripsi": "Perusahaan pertambangan nikel di Sulawesi yang mengoperasikan PLTA Larona, Balambano, dan Karebbe untuk memasok listrik bagi kegiatan pengolahannya."
+   },
+   "sumber": {
+    "deskripsi": "https://id.wikipedia.org/wiki/Vale_Indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_631ec58416",
+   "isi": {
+    "deskripsi": "Perusahaan teknologi energi asal Amerika Serikat yang menyediakan peralatan dan jasa untuk industri minyak, gas, serta energi.",
+    "tahun_berdiri": 1987,
+    "lokasi": {
+     "kota": "Houston (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Baker_Hughes",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Baker_Hughes",
+    "lokasi": "https://en.wikipedia.org/wiki/Baker_Hughes"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a46cb9a990",
+   "isi": {
+    "deskripsi": "Perusahaan yang merancang, membuat, dan merawat sistem siklus Rankine organik untuk menghasilkan listrik dari panas bumi, biomassa, serta panas buang.",
+    "tahun_berdiri": 2009
+   },
+   "sumber": {
+    "deskripsi": "https://exergyint.com/who-we-are/company/",
+    "tahun_berdiri": "https://exergyint.com/who-we-are/company/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e966348c26",
+   "isi": {
+    "deskripsi": "Perusahaan energi bersih milik Petronas asal Malaysia yang berfokus pada energi terbarukan, hidrogen, dan mobilitas hijau.",
+    "tahun_berdiri": 2022
+   },
+   "sumber": {
+    "deskripsi": "https://www.thestar.com.my/news/nation/2022/06/17/petronas-supplies-global-clean-energy-demand-with-gentari",
+    "tahun_berdiri": "https://www.thestar.com.my/news/nation/2022/06/17/petronas-supplies-global-clean-energy-demand-with-gentari"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_8a021ac7f6",
+   "isi": {
+    "deskripsi": "Departemen pemerintah Australia yang mengurusi hubungan luar negeri dan perdagangan, termasuk mengelola bantuan pembangunan bagi negara mitra.",
+    "tahun_berdiri": 1987,
+    "lokasi": {
+     "kota": "Canberra (Australia)"
+    },
+    "situs": "https://www.dfat.gov.au/"
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Department_of_Foreign_Affairs_and_Trade_(Australia)",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Department_of_Foreign_Affairs_and_Trade_(Australia)",
+    "lokasi": "https://en.wikipedia.org/wiki/Department_of_Foreign_Affairs_and_Trade_(Australia)",
+    "situs": "https://en.wikipedia.org/wiki/Department_of_Foreign_Affairs_and_Trade_(Australia)"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_96562xbec1f",
+   "isi": {
+    "deskripsi": "Induk Kalla Group di Makassar yang usahanya mencakup perdagangan, transportasi, infrastruktur, properti, manufaktur, energi, dan pendidikan.",
+    "tahun_berdiri": 1952,
+    "lokasi": {
+     "kota": "Makassar",
+     "provinsi": "Sulawesi Selatan"
+    },
+    "situs": "https://kalla.co.id/"
+   },
+   "sumber": {
+    "deskripsi": "https://kalla.co.id/home",
+    "tahun_berdiri": "https://kalla.co.id/en/sejarah",
+    "lokasi": "https://id.wikipedia.org/wiki/Kalla_Group",
+    "situs": "https://kalla.co.id/en/sejarah"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_20bf5c0bea",
+   "isi": {
+    "deskripsi": "Perusahaan rekayasa asal Jepang yang menangani desain, pengadaan, dan konstruksi pabrik, terutama di sektor minyak, gas, dan petrokimia.",
+    "tahun_berdiri": 1961,
+    "lokasi": {
+     "kota": "Chiba (Jepang)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Toyo_Engineering",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Toyo_Engineering",
+    "lokasi": "https://en.wikipedia.org/wiki/Toyo_Engineering"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_7082cf4e28",
+   "isi": {
+    "deskripsi": "Pengembang kawasan kota di Cikarang, anak usaha kelompok Lippo, yang membangun area industri, komersial, hunian, beserta prasarana pendukungnya.",
+    "tahun_berdiri": 1987,
+    "lokasi": {
+     "kota": "Kabupaten Bekasi",
+     "provinsi": "Jawa Barat"
+    },
+    "situs": "https://www.lippo-cikarang.com/"
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Lippo_Cikarang",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Lippo_Cikarang",
+    "lokasi": "https://en.wikipedia.org/wiki/Lippo_Cikarang",
+    "situs": "https://en.wikipedia.org/wiki/Lippo_Cikarang"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_affc395481",
+   "isi": {
+    "deskripsi": "Perusahaan barang konsumsi multinasional yang berkantor pusat di London dan memiliki beragam merek makanan, perawatan diri, serta kebersihan rumah.",
+    "tahun_berdiri": 1930,
+    "lokasi": {
+     "kota": "London (Inggris)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Unilever",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Unilever",
+    "lokasi": "https://en.wikipedia.org/wiki/Unilever"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_f18429c874",
+   "isi": {
+    "deskripsi": "Organisasi nirlaba Jerman yang menawarkan kompensasi emisi, terutama dari penerbangan, dengan mendanai proyek energi terbarukan dan efisiensi energi di negara berkembang.",
+    "tahun_berdiri": 2005,
+    "lokasi": {
+     "kota": "Bonn (Jerman)"
+    },
+    "situs": "https://www.atmosfair.de/en/"
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Atmosfair",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Atmosfair",
+    "lokasi": "https://en.wikipedia.org/wiki/Atmosfair",
+    "situs": "https://en.wikipedia.org/wiki/Atmosfair"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_b87ab519c7",
+   "isi": {
+    "deskripsi": "Perusahaan energi multinasional yang berkantor pusat di London dan bergerak pada minyak, gas, serta berbagai produk energi lain.",
+    "tahun_berdiri": 1907,
+    "lokasi": {
+     "kota": "London (Inggris)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Shell_plc",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Shell_plc",
+    "lokasi": "https://en.wikipedia.org/wiki/Shell_plc"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_26ea775ad0",
+   "isi": {
+    "deskripsi": "Perusahaan energi asal Queensland, Australia, yang mengembangkan proyek hidrogen hijau di Tasmania dan di Kepulauan Riau, Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://www.pv-magazine-australia.com/2022/11/23/renu-completes-capital-raise-to-progress-australian-indonesian-green-hydrogen-projects"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  }
+ ]
+}

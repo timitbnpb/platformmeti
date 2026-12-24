@@ -1,0 +1,234 @@
+{
+ "berkas": "karbon_registri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kr_gs12112",
+   "isi": {
+    "kapasitas_mw": 88.81
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/4163"
+   }
+  },
+  {
+   "id": "kr_gs2297",
+   "isi": {
+    "kapasitas_mw": 110
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/315"
+   }
+  },
+  {
+   "id": "kr_gs4813",
+   "isi": {
+    "kapasitas_mw": 75,
+    "verifikator": "Carbon Check (India) Private Ltd."
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/1618",
+    "verifikator": "https://projects.climatepartner.com/1149"
+   }
+  },
+  {
+   "id": "kr_gs7164",
+   "isi": {
+    "verifikator": "Applus+ LGAI Technological Center, S.A."
+   },
+   "sumber": {
+    "verifikator": "https://projects.climatepartner.com/1260"
+   }
+  },
+  {
+   "id": "kr_gs2419",
+   "isi": {
+    "kapasitas_mw": 30
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/335"
+   }
+  },
+  {
+   "id": "kr_gs7553",
+   "isi": {
+    "kapasitas_mw": 42
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/2055"
+   }
+  },
+  {
+   "id": "kr_gs11719",
+   "isi": {
+    "kapasitas_mw": 14.35
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/3747"
+   }
+  },
+  {
+   "id": "kr_gs1143",
+   "isi": {
+    "kapasitas_mw": 0.6
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/98"
+   }
+  },
+  {
+   "id": "kr_gs2298",
+   "isi": {
+    "kapasitas_mw": 110
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/316"
+   }
+  },
+  {
+   "id": "kr_gs2299",
+   "isi": {
+    "kapasitas_mw": 110
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/317"
+   }
+  },
+  {
+   "id": "kr_gs794",
+   "isi": {
+    "kapasitas_mw": 1.168
+   },
+   "sumber": {
+    "kapasitas_mw": "https://public-api.goldstandard.org/projects/1183"
+   }
+  },
+  {
+   "id": "kr_gs2418",
+   "isi": {
+    "kapasitas_mw": 35
+   },
+   "sumber": {
+    "kapasitas_mw": "https://www.power-technology.com/marketdata/power-plant-profile-kamojang-geothermal-power-plant-indonesia"
+   }
+  },
+  {
+   "id": "kr_gs4290",
+   "isi": {
+    "validator": "ERM Certification and Verification Services",
+    "verifikator": "Bureau Veritas (India) Private Limited"
+   },
+   "sumber": {
+    "validator": "https://global.nazava.com/gs4290_nazava-water-filters-indonesia-carbon-project-validation-report_22-12-2015_v2-2/",
+    "verifikator": "https://www.nazava.com/wp-content/uploads/2019/03/Verification-Report-Final-Approved-06032019.pdf"
+   }
+  },
+  {
+   "id": "kr_gs1174",
+   "isi": {
+    "verifikator": "AENOR International, S.A.U.",
+    "metodologi": "Technologies and Practices to Displace Decentralized Thermal Energy Consumption"
+   },
+   "sumber": {
+    "verifikator": "https://carbonmeld.com/docs/indonesia-biogas-programme-5e086a/e0429f75eb5b43c4.pdf",
+    "metodologi": "https://carbonmeld.com/docs/indonesia-biogas-programme-5e086a/e0429f75eb5b43c4.pdf"
+   }
+  },
+  {
+   "id": "kr_gs1172",
+   "isi": {
+    "verifikator": "AENOR International, S.A.U.",
+    "metodologi": "Technologies and Practices to Displace Decentralized Thermal Energy Consumption"
+   },
+   "sumber": {
+    "verifikator": "https://carbonmeld.com/docs/indonesia-biogas-programme-5e086a/e0429f75eb5b43c4.pdf",
+    "metodologi": "https://carbonmeld.com/docs/indonesia-biogas-programme-5e086a/e0429f75eb5b43c4.pdf"
+   }
+  },
+  {
+   "id": "kr_pv_nanga_lauk",
+   "isi": {
+    "validator": "IDEAS Consultancy Services",
+    "verifikator": "PT Mutuagung Lestari Tbk (Mutu International)",
+    "tanggal_registrasi": "2019-10-01"
+   },
+   "sumber": {
+    "validator": "https://s3.eu-west-2.amazonaws.com/assets.planvivo.org/documents/PV-Climate-Certified-Projects/Nanga-Lauk-Project-Documents/Nanga_Lauk_2017_Validation.pdf",
+    "verifikator": "https://s3.eu-west-2.amazonaws.com/assets.planvivo.org/documents/PV-Climate-Certified-Projects/Nanga-Lauk-Project-Documents/Nanga-Lauk-Verification-Report-2018-2022.pdf",
+    "tanggal_registrasi": "https://s3.eu-west-2.amazonaws.com/assets.planvivo.org/documents/PV-Climate-Certified-Projects/Nanga-Lauk-Project-Documents/Nanga-Lauk-Registration-Certificate.pdf"
+   }
+  },
+  {
+   "id": "kr_vcs144",
+   "isi": {
+    "kapasitas_mw": 180
+   },
+   "sumber": {
+    "kapasitas_mw": "https://projects.climatepartner.com/1177"
+   }
+  },
+  {
+   "id": "kr_vcs688",
+   "isi": {
+    "kapasitas_mw": 117
+   },
+   "sumber": {
+    "kapasitas_mw": "https://aecom.com/projects/wayang-windu-geothermal-power-plant/"
+   }
+  },
+  {
+   "id": "kr_vcs238",
+   "isi": {
+    "kapasitas_mw": 3
+   },
+   "sumber": {
+    "kapasitas_mw": "https://journal.trunojoyo.ac.id/edutic/article/view/1575"
+   }
+  },
+  {
+   "id": "kr_vcs1778",
+   "isi": {
+    "kapasitas_mw": 40
+   },
+   "sumber": {
+    "kapasitas_mw": "https://www.cnnindonesia.com/ekonomi/20161127110328-85-175605/pge-kebut-pembangunan-proyek-pltp-lahendong"
+   }
+  },
+  {
+   "id": "kr_spe_10_pr_vi_2023_14464",
+   "isi": {
+    "kapasitas_mw": 40
+   },
+   "sumber": {
+    "kapasitas_mw": "https://www.cnnindonesia.com/ekonomi/20161127110328-85-175605/pge-kebut-pembangunan-proyek-pltp-lahendong"
+   }
+  },
+  {
+   "id": "kr_spe_10_pr_x_2023_16887",
+   "isi": {
+    "kapasitas_mw": 3
+   },
+   "sumber": {
+    "kapasitas_mw": "https://www.emitennews.com/news/hutama-karya-rampungkan-4-proyek-epc-zero-carbon-senilai-rp141-miliar"
+   }
+  },
+  {
+   "id": "kr_spe_11_pr_v_2023_10867",
+   "isi": {
+    "kapasitas_mw": 500
+   },
+   "sumber": {
+    "kapasitas_mw": "https://www.esdm.go.id/id/media-center/arsip-berita/kontrak-epc-pltgu-muara-karang-ditandatangani"
+   }
+  },
+  {
+   "id": "kr_spe_11_pr_iv_2024_17421",
+   "isi": {
+    "kapasitas_mw": 880
+   },
+   "sumber": {
+    "kapasitas_mw": "https://wartaekonomi.co.id/read233075/pltgu-jawa-2-berkapasitas-880-mw-tambah-keandalan-listrik-jawa-bali"
+   }
+  }
+ ]
+}

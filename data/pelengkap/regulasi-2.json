@@ -1,0 +1,1014 @@
+{
+ "berkas": "regulasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "inpres-14-2025",
+   "isi": {
+    "ringkasan": "Presiden menginstruksikan para menteri, kepala lembaga, gubernur, dan bupati atau wali kota mempercepat pembangunan kawasan swasembada pangan, energi, dan air nasional, terutama di Papua Selatan, Kalimantan Tengah, Kalimantan Selatan, dan Sumatera Selatan, mulai dari perencanaan, anggaran, sampai pemantauan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/389996/Inpres%20Nomor%2014%20Tahun%202025.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "inpres-9-1982",
+   "isi": {
+    "ringkasan": "Instruksi ini mewajibkan instansi pemerintah pusat dan daerah, bank pemerintah, serta badan usaha milik negara menghemat energi pada penerangan, pendingin ruangan, peralatan listrik kantor, dan kendaraan dinas. Inspektur jenderal atau pejabat pengawasan ditugasi mengawasi pelaksanaannya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/346233/Inpres%20Nomor%209%20Tahun%201982.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "keppres-174-1999",
+   "isi": {
+    "ringkasan": "Keputusan ini mengatur remisi atau pengurangan masa pidana bagi narapidana dan anak pidana yang berkelakuan baik. Remisi umum diberikan setiap 17 Agustus dan remisi khusus pada hari besar keagamaan, dengan besaran yang bertambah sesuai lama pidana yang sudah dijalani."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/48384/Keppres_No_174_Th_1999.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "keppres-22-1989",
+   "isi": {
+    "ringkasan": "Pajak Pertambahan Nilai atas jasa pencarian dan pengeboran minyak, gas, dan panas bumi boleh ditunda pembayarannya bagi kontraktor yang belum berproduksi. Penundaan berlaku sejak 1 April 1989 sampai kontraktor mulai berproduksi."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/54327/KEPPRES%20NO%2022%20TH%201989.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "keppres-44-2004",
+   "isi": {
+    "ringkasan": "Keputusan ini membubarkan tim koordinasi penanggulangan pertambangan tanpa izin, penyalahgunaan bahan bakar minyak, perusakan instalasi listrik, dan pencurian listrik. Tugasnya diteruskan oleh instansi terkait, sedangkan temuan dan penyidikan diserahkan kepada kepolisian dan kejaksaan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/45048/KEPPRES%20No.44%20TH%202004.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "keppres-75-1984",
+   "isi": {
+    "ringkasan": "Keputusan ini mengubah susunan Badan Koordinasi Energi Nasional yang diketuai Menteri Pertambangan dan Energi, dengan anggota sejumlah menteri dan pimpinan lembaga terkait. Sekretariat badan diselenggarakan oleh Direktorat Jenderal Listrik dan Energi Baru."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/55773/KEPPRES%20NO%2075%20TH%201984.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "lainnya-b191435-kep-12-2010",
+   "isi": {
+    "ringkasan": "Peraturan Kepala BMKG ini menetapkan prosedur baku pembuatan gas hidrogen untuk pengamatan cuaca udara atas. Petugas stasiun wajib bersertifikat, menjaga keselamatan kerja dan lingkungan, merawat tabung gas, serta membuat laporan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/185149/Perka%20BMKG%20Nomor%2012%20Tahun%202010.PDF"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "lainnya-b307107-6-2023",
+   "isi": {
+    "ringkasan": "Peraturan Menteri Investasi ini mengatur insentif impor dan penyerahan mobil listrik berbasis baterai bagi produsen yang berinvestasi di Indonesia. Isinya mencakup syarat penerima, tata cara pengajuan, jaminan bank atas komitmen produksi, pengawasan, sanksi, dan pencairan jaminan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/367446/2023Permeninvest006.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b104234-8-2016",
+   "isi": {
+    "ringkasan": "Peraturan Gubernur Lampung ini mengubah aturan pembinaan dan pengawasan usaha ketenagalistrikan di provinsi itu, yang berlaku bagi pelaku usaha penyediaan dan penunjang tenaga listrik, termasuk ketentuan yang berkaitan dengan sertifikat laik operasi instalasi."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/94949/PERGUB%208%20TAHUN%202016%20KETENAGALISTRIKAN.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b111724-10-2016",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mencabut Perda Kabupaten Buru Selatan tentang usaha ketenagalistrikan tahun 2015. Alasannya, setelah UU Pemerintahan Daerah tahun 2014, kabupaten tidak lagi berwenang mengatur urusan ketenagalistrikan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/102676/PERDA%20NO.%2010%20TAHUN%202016_PEMBATALAN%20PERDA%20USAHA%20KETENAGALISTRIKAN.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b120378-18-2016",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mencabut Perda Kabupaten Kayong Utara Nomor 8 Tahun 2012 tentang Ketenagalistrikan. Setelah UU Pemerintahan Daerah tahun 2014, urusan listrik menjadi kewenangan pemerintah pusat dan provinsi, tidak lagi kabupaten."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/111109/PERDA%20NO%2018%20THN%202016%20TTG%20PENCABUTAN%20PERDA%20NO%208%20THN%202012%20TTG%20KETENAGALISTRIKAN.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b124395-3-2019",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini menetapkan Rencana Umum Energi Daerah Nusa Tenggara Barat sebagai arah pengelolaan energi provinsi. Isinya mencakup kelembagaan, koordinasi, perubahan rencana, kerja sama, peran masyarakat, lingkungan dan keselamatan, pembinaan, pengawasan, serta pendanaan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/115352/Perda%20Nomor%203%20Tahun%202019%20tentang%20RUED-dikompresi.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b138377-13-2019",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini menetapkan Rencana Umum Energi Daerah Provinsi Jambi tahun 2019 sampai 2050, yang menjabarkan rencana energi nasional di tingkat provinsi. Diatur pula pengelolaan energi, kelembagaan, peran masyarakat, pembinaan, pengawasan, kerja sama, dan pendanaan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/129567/8399PERDANo.13Tahun2019.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b148301-9-2020",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini menetapkan Rencana Umum Energi Daerah Provinsi Bali tahun 2020 sampai 2050 sebagai pedoman pengelolaan energi, dengan penekanan pada energi terbarukan dan energi bersih. Diatur juga kelembagaan, kerja sama, pembinaan, pengawasan, evaluasi, dan pendanaan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/252196/Perda-9-Prov-2020.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b161746-13-2019",
+   "isi": {
+    "ringkasan": "Perda ini mengubah aturan ketenagalistrikan Jawa Tengah tahun 2012, antara lain soal kewenangan pemerintah daerah, rencana umum ketenagalistrikan, izin usaha penyediaan dan penunjang tenaga listrik, jaringan listrik, serta sanksi administratif. Aturannya mengikat pelaku usaha listrik di provinsi itu."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/154411/perda_13_th_20191.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b168752-10-2019",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini menjadi pedoman Rencana Umum Energi Daerah Provinsi Nusa Tenggara Timur tahun 2019 sampai 2050. Isinya terdiri atas delapan pasal yang memuat pengertian, asas, tujuan, sistematika, dan kedudukan rencana tersebut sebagai pedoman."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Details/168752"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b17366-37-2016",
+   "isi": {
+    "ringkasan": "Peraturan Bupati Pohuwato ini mengatur bantuan keuangan khusus kepada desa dan kelurahan untuk membantu listrik rumah tangga tidak mampu pengguna daya 450 VA pada 2016, termasuk sasaran, sumber dan besaran dana, penyaluran, pertanggungjawaban, serta pengawasannya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Details/17366"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b177907-19-2019",
+   "isi": {
+    "ringkasan": "Peraturan Gubernur ini menetapkan Rencana Umum Ketenagalistrikan Daerah Jawa Tengah tahun 2018 sampai 2037, berisi kebijakan, kondisi pasokan, proyeksi kebutuhan listrik, dan kebutuhan investasi. Pelaku usaha penyediaan tenaga listrik wajib menjadikannya pedoman pembangunan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/171292/pergub_19_th_2019.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b194168-69-2018",
+   "isi": {
+    "ringkasan": "Peraturan Wali Kota Semarang ini menugaskan perseroan daerah PT Bhumi Pandanaran Sejahtera mengelola fasilitas di tempat pemrosesan akhir Jatibarang yang mengolah sampah menjadi gas metana lalu listrik, mulai dari perencanaan, pengoperasian, sampai penjualannya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/295514/Perwal69_2018%20(ketik).pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b202840-9-2013",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mengatur pengelolaan ketenagalistrikan di Kabupaten Bandung Barat, meliputi rencana umum ketenagalistrikan daerah, usaha penyediaan dan penunjang tenaga listrik, serta perizinannya. Aturannya berlaku bagi badan usaha dan perorangan yang menyediakan listrik di kabupaten itu."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/196809/Perda%20No%209%202013%20Ketenagalistrikan.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b219399-2-2022",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini menetapkan Rencana Umum Energi Daerah Sulawesi Selatan tahun 2021 sampai 2050 sebagai arah pengelolaan energi provinsi. Diatur pula kelembagaan, koordinasi, perubahan rencana, kerja sama, peran masyarakat, lingkungan dan keselamatan, pengawasan, serta pendanaan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/213806/Perda%20Sulsel%20Nomor%202%20Tahun%202022.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b226292-4-2022",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini menetapkan Rencana Umum Energi Daerah Provinsi Sumatera Utara tahun 2022 sampai 2050, penjabaran rencana energi nasional di tingkat provinsi. Diatur juga koordinasi, pembinaan, pengawasan, evaluasi, kerja sama, peran masyarakat, dan pendanaan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/220948/Perda%20No.%204%20Tahun%202022.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b233430-6-2022",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mengubah sejumlah pasal Perda Kalimantan Timur Nomor 4 Tahun 2016 tentang Penyelenggaraan Ketenagalistrikan. Perubahan menyangkut pemerintah provinsi, pelaku usaha listrik, dan konsumen di Kalimantan Timur, termasuk satu pasal tambahan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/283703/PERDA%206-20222%20ttg%20Perubahan%20Atas%20Peraturan%20Daerah%20Nomor%204%20Tahun%202016%20Tentang%20Penyelenggaraan%20Ketenagalistrikan.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b243729-7-2022",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini menetapkan Rencana Umum Energi Daerah Banten tahun 2022 sampai 2050, yang memuat kondisi energi daerah saat ini dan arah pengelolaannya. Diatur pula koordinasi, pembinaan, pengawasan, evaluasi, kerja sama, dan pendanaan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/329537/2022pd0036007.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b252427-49-2023",
+   "isi": {
+    "ringkasan": "Peraturan Wali Kota Batam ini mengatur penggunaan kendaraan listrik berbasis baterai di Kota Batam, termasuk hal terkait pengisian daya di stasiun pengisian umum dan pengujian kendaraan, dalam rangka mendorong pemakaian energi yang lebih bersih."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/309053/Perwali%20Batam%20No%2049%20Tahun%202023.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b27178-18-2011",
+   "isi": {
+    "ringkasan": "Peraturan Bupati Sampang ini menjadi petunjuk teknis pengadaan jaringan instalasi listrik desa dan listrik tenaga surya yang dibiayai Dana Alokasi Umum 2011. Isinya mencakup perencanaan, pelaksanaan, pengawasan, penggunaan dana, dan pelaporan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/16018/Perbup%2018%20Th%202011.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b277372-9-2023",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mencabut Perda Kabupaten Purbalingga Nomor 14 Tahun 2013 tentang Ketenagalistrikan. Pemerintah kabupaten tidak lagi berwenang mengelola urusan ketenagalistrikan menurut undang-undang pemerintahan daerah."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/335965/Perda%209%20Tahun%202023-OCR.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b291323-9-2011",
+   "isi": {
+    "ringkasan": "Peraturan Bupati Banyumas ini mengatur izin usaha ketenagalistrikan, baik untuk penyediaan listrik bagi kepentingan umum maupun untuk kepentingan sendiri. Badan usaha dan perorangan yang menyediakan tenaga listrik di Banyumas wajib mengikuti tata cara perizinan tersebut."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/350612/Peraturan-Nomor-9-Tahun-2011-tentang-peraturan-bupati-banyumas-nomor-9-tahun-2011-tentang-izin-usaha-ketenagalistrikan-OCR.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b301216-8-2022",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini menetapkan Rencana Umum Energi Daerah Sulawesi Utara sampai 2050 yang dapat ditinjau setiap lima tahun. Rencana ini menjadi rujukan perencanaan pembangunan dan anggaran daerah, pedoman perangkat daerah, serta dasar partisipasi masyarakat."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/361023/Perda%20No.%208%20Tahun%202022.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b315216-7-2024",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mengatur penyelenggaraan ketenagalistrikan di Jawa Barat, mulai dari perencanaan, keselamatan, peningkatan rasio elektrifikasi, listrik desa, pengembangan teknologi, sampai pengawasan, larangan, dan sanksi pidana. Perda ini menggantikan Perda Nomor 21 Tahun 2014 beserta perubahannya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Details/315216"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b321801-3-2024",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mengubah Perda Jawa Timur Nomor 6 Tahun 2019 tentang Rencana Umum Energi Daerah 2019 sampai 2050. Yang diubah adalah Pasal 6, Pasal 7, serta Lampiran I dan Lampiran II."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Details/321801"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b333153-27-2011",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mengatur ketenagalistrikan di Kabupaten Luwu Timur, mulai dari kewenangan pengelolaan, sumber energi primer, rencana umum, usaha dan perizinan, penggunaan tanah, tarif, lingkungan dan keteknikan, sampai pengawasan, penyidikan, serta sanksi administratif dan pidana."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/395346/PERDA%20NO%2027%20TAHUN%202011_01.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b342704-4-2014",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mengatur ketenagalistrikan di Kabupaten Luwu Utara, meliputi usaha dan perizinan listrik, hak dan kewajiban, harga jual dan tarif, lingkungan, penyertaan modal, pemberdayaan masyarakat, pengawasan, serta sanksi administratif dan pidana bagi pelaku usaha."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/405865/NO.%204.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b350217-13-2026",
+   "isi": {
+    "ringkasan": "Peraturan Bupati Bondowoso ini mengatur penganggaran, pembagian, dan peruntukan bonus produksi panas bumi. Bonus itu wajib dibayar pemegang izin atau kontrak pengusahaan panas bumi dari pendapatan kotor penjualan uap atau listrik pembangkit panas bumi."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/413929/PERBUP_BONDOWOSO_NOMOR_13_TAHUN_2026.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b36123-34-2015",
+   "isi": {
+    "ringkasan": "Peraturan Gubernur Kalimantan Tengah ini mengatur tata cara izin usaha penyediaan tenaga listrik, izin prinsip, pemanfaatan jaringan listrik untuk telekomunikasi, sertifikat laik operasi instalasi, dan sertifikasi kompetensi tenaga teknik bagi pelaku usaha listrik di provinsi itu."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/25290/Pergub_34_2015%20tentang%20Tata%20Cara%20Pemberian%20Izin%20Usaha%20Penyediaan%20Tenaga%20Listrik%20dan%20Sertifikat%20Layak%20Operasi%20Bidang%20Ketenagalistrikan%20di%20Kalimantan%20Tengah.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b43645-41-2016",
+   "isi": {
+    "ringkasan": "Peraturan Wali Kota Banjarmasin ini mengatur gerakan penggunaan biogas dengan memanfaatkan tumpukan sampah di tempat pemrosesan akhir. Kegiatannya meliputi pembentukan tim, sosialisasi, penyediaan alat pengolah biogas, serta pemantauan, dengan biaya dari anggaran daerah."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/272655/PERWALI%20NO%2041%20THN%202016%20edit.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b48527-7-2012",
+   "isi": {
+    "ringkasan": "Peraturan daerah ini mengatur ketenagalistrikan di Kabupaten Nias Utara, termasuk penyediaan tenaga listrik oleh pelaku usaha dan pelayanan kepada konsumen. Perda ini juga mengenal pembangkit energi terbarukan seperti panas bumi, biogas, mikrohidro, angin, dan surya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/247839/PERDA%20KAB.NIAS%20UTARA%20NO.7%20TAHUN%202012.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b58669-76-2017",
+   "isi": {
+    "ringkasan": "Peraturan Bupati Tanah Laut ini memberi Perusahaan Daerah Baratala Tuntung Pandang kewenangan mengelola pembangkit listrik biogas dari limbah cair kelapa sawit di Kecamatan Jorong serta penyalur solar untuk nelayan di Batakan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/48190/Perbup%20Tanah%20Laut%20Nomor%2076%20Tahun%202017.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b71492-16-2009",
+   "isi": {
+    "ringkasan": "Peraturan Bupati Kutai Barat ini mengatur tata cara perizinan usaha listrik, baik untuk kepentingan umum maupun kepentingan sendiri. Koperasi, swasta, dan badan usaha milik negara atau daerah wajib memiliki izin serta membayar retribusi sesuai ketentuan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/61930/Perbup%20Nomor%2016%20tahun%202009%20ttg%20TATA%20CARA%20PERIZINAN%20KETENAGALISTRIKAN.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b79115-48-2009",
+   "isi": {
+    "ringkasan": "Peraturan Bupati Wakatobi ini mengatur cara pembayaran, penyetoran, dan tempat pembayaran retribusi ketenagalistrikan, termasuk penagihan, kedaluwarsa, keberatan, dan pengembalian kelebihan bayar. Aturannya berlaku bagi wajib retribusi dan petugas pemungut di kabupaten itu."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/71117/Perbup%20Wakatobi%20No.48%20Tahun%202009.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-b159770-09-prt-m-2017-2017",
+   "isi": {
+    "ringkasan": "Peraturan Menteri PUPR ini mengatur cara memilih badan usaha yang menyewa infrastruktur sumber daya air milik negara, seperti bendungan, bendung, dan waduk, untuk membangun pembangkit listrik tenaga air, minihidro, mikrohidro, atau surya, termasuk panitia pemilihan, pengawasan, dan pembiayaannya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/152308/PermenPUPR09-2017.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-b283703-39-2023",
+   "isi": {
+    "ringkasan": "Peraturan Menteri Perhubungan ini mengatur konversi sepeda motor berbahan bakar menjadi sepeda motor listrik berbasis baterai. Motor yang sudah terdaftar, dengan bukti BPKB dan STNK, boleh dikonversi oleh bengkel yang memenuhi syarat teknis dan administrasi, lalu diuji."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Details/283703"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-10-2005",
+   "isi": {
+    "ringkasan": "Peraturan Menteri ESDM ini mengatur tata cara izin usaha listrik yang melintasi provinsi atau terhubung dengan jaringan transmisi nasional, baik untuk kepentingan umum maupun kepentingan sendiri, mencakup antara lain usaha pembangkitan, transmisi, dan distribusi tenaga listrik."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/134757/Permen%20ESDM%20Nomor%2010%20Tahun%202005.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-12-2014",
+   "isi": {
+    "ringkasan": "Peraturan Menteri ESDM ini menugaskan PLN membeli listrik dari pembangkit listrik tenaga air berkapasitas sampai 10 MW milik badan usaha, koperasi, atau swadaya masyarakat. Diatur harga pembelian, pengajuan minat, dan perjanjian jual beli listriknya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/133987/Permen%20ESDM%20Nomor%2012%20Tahun%202014.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-13-2019",
+   "isi": {
+    "ringkasan": "Peraturan ini mengubah aturan PLTS atap bagi pelanggan PLN. Pelanggan yang memasang wajib memiliki izin operasi dan instalasinya wajib bersertifikat laik operasi dari lembaga inspeksi terakreditasi, dengan ketentuan peralihan bagi sistem yang sedang diurus atau dibangun."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/133717/Permen%20ESDM%20Nomor%2013%20Tahun%202019.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-16-2019",
+   "isi": {
+    "ringkasan": "Peraturan ini mengubah aturan PLTS atap untuk pelanggan industri PLN. Sistem yang tersambung ke jaringan PLN dikenai biaya kapasitas bulanan, yaitu kapasitas inverter dikalikan 5 jam dan tarif listrik, tanpa biaya pembelian energi listrik darurat."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/133740/Permen%20ESDM%20Nomor%2016%20Tahun%202019.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-19-2016",
+   "isi": {
+    "ringkasan": "Peraturan Menteri ESDM ini mengatur pembelian listrik tenaga surya oleh PLN lewat penawaran kuota kapasitas bertahap, total paling sedikit 5.000 MW, dengan harga yang ditetapkan menteri. Pengembang terpilih menandatangani perjanjian jual beli listrik dan memperhatikan komponen dalam negeri."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/133989/Permen%20ESDM%20Nomor%2019%20Tahun%202016.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-2-2025",
+   "isi": {
+    "ringkasan": "Peraturan ini mengubah aturan mutu pelayanan listrik PLN. Jika lama padam melampaui standar mutu pelayanan, pelanggan berhak memperoleh kompensasi berupa pengurangan tagihan, mulai 50 persen dari biaya beban atau rekening minimum, dan PLN wajib melaporkannya setiap triwulan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/390821/permen-esdm-no-2-tahun-2025.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-25-2013",
+   "isi": {
+    "ringkasan": "Peraturan ini mengubah Permen ESDM Nomor 32 Tahun 2008 tentang penyediaan, pemanfaatan, dan perdagangan bahan bakar nabati seperti biodiesel, bioetanol, dan minyak nabati murni. Perubahannya mengikat badan usaha yang membeli, mengolah, menjual, mengimpor, atau mendistribusikan bahan bakar tersebut."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/134992/Permen%20ESDM%20Nomor%2025%20Tahun%202013.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-27-2014",
+   "isi": {
+    "ringkasan": "Peraturan Menteri ESDM ini menugaskan PLN membeli listrik biomassa dan biogas berkapasitas sampai 10 MW. Harganya, misalnya pada tegangan menengah, Rp1.150 per kWh untuk biomassa dan Rp1.050 per kWh untuk biogas, dikalikan faktor wilayah."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/258695/Permen%20ESDM%20Nomor%2027%20Tahun%202014.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-3-2015",
+   "isi": {
+    "ringkasan": "Peraturan ini mengatur cara dan harga patokan PLN membeli listrik dari PLTU mulut tambang, PLTU batu bara, pembangkit gas, dan PLTA melalui pemilihan langsung atau penunjukan langsung, beserta kriteria yang harus dipenuhi masing-masing cara."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/258709/Permen%20ESDM%20Nomor%203%20Tahun%202015.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-32-2008",
+   "isi": {
+    "ringkasan": "Peraturan Menteri ESDM ini mengatur penyediaan, pemanfaatan, dan tata niaga bahan bakar nabati seperti biodiesel dan bioetanol sebagai bahan bakar lain, termasuk ketentuan bagi badan usaha yang ingin menjalankan usaha niaganya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/134990/Permen%20ESDM%20Nomor%2032%20Tahun%202008.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-35-2013",
+   "isi": {
+    "ringkasan": "Peraturan Menteri ESDM ini mengatur tata cara perizinan ketenagalistrikan yang diterbitkan menteri, yakni izin usaha penyediaan listrik untuk kepentingan umum, izin operasi untuk kepentingan sendiri, dan izin usaha jasa penunjang tenaga listrik."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/134756/Permen%20ESDM%20Nomor%2035%20Tahun%202013.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-46-2005",
+   "isi": {
+    "ringkasan": "Peraturan ini menetapkan tarif listrik PT PLN Batam menurut golongan pelanggan. Tarif dapat disesuaikan tiap tiga bulan mengikuti kurs dolar, harga bahan bakar, dan inflasi, dengan batas penyesuaian 5 persen naik atau turun."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/133973/Permen%20ESDM%20Nomor%2046%20Tahun%202005.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-5-2025",
+   "isi": {
+    "ringkasan": "Peraturan Menteri ESDM ini menjadi pedoman perjanjian jual beli listrik antara PLN dan pengembang pembangkit energi terbarukan. Isinya mengatur pokok-pokok perjanjian, pembinaan, pengawasan, dan peralihan bagi perjanjian yang sudah berjalan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/378980/permen-esdm-no-5-tahun-2025.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-esdm-8-2016",
+   "isi": {
+    "ringkasan": "Peraturan ini mengubah Permen ESDM Nomor 33 Tahun 2014 tentang mutu pelayanan dan biaya penyaluran listrik PLN. Ketentuan yang tersentuh berkaitan dengan hak pelanggan listrik pascabayar maupun prabayar, seperti biaya penyambungan dan jaminan langganan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/134751/Permen%20ESDM%20Nomor%208%20Tahun%202016.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-kemenkeu-159-pmk-02-2022-2022",
+   "isi": {
+    "ringkasan": "Peraturan Menteri Keuangan ini mengubah cara penyediaan, pencairan, dan pertanggungjawaban dana kompensasi, yaitu pembayaran pemerintah kepada badan usaha atas kekurangan penerimaan karena harga eceran bahan bakar minyak dan tarif listrik ditahan di bawah perhitungan formula."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/259626/159_PMK.05_2022.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-kemenkeu-20-2025",
+   "isi": {
+    "ringkasan": "Peraturan ini mengatur penyediaan, penghitungan, pembayaran, dan pertanggungjawaban subsidi listrik, yaitu belanja negara agar pelanggan golongan tertentu memperoleh listrik PLN dengan tarif terjangkau. Diatur rumus subsidi, biaya pokok penyediaan, pencairan, dan verifikasinya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/377321/20%20th%202025.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-kemenkeu-73-2025",
+   "isi": {
+    "ringkasan": "Peraturan ini mengatur dana kompensasi yang dibayar pemerintah kepada badan usaha, termasuk untuk bahan bakar minyak dan listrik nonsubsidi yang harganya tidak mengikuti formula. Diatur pengalokasian, rumus hitung, peninjauan, pembayaran, koreksi, pelaporan, dan pertanggungjawabannya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/396481/73%20th%202024.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-kemenperin-27-2020",
+   "isi": {
+    "ringkasan": "Peraturan Menteri Perindustrian ini menetapkan spesifikasi, peta jalan pengembangan, dan cara menghitung tingkat komponen dalam negeri kendaraan listrik berbasis baterai. Penilaiannya mencakup antara lain manufaktur, perakitan, serta pengembangan, dan berlaku bagi industri kendaraan listrik."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/159939/Permenperin_No._27_Tahun_2020_.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-kemenperin-6-2022",
+   "isi": {
+    "ringkasan": "Peraturan Menteri Perindustrian ini menetapkan spesifikasi, peta jalan, dan cara menghitung tingkat komponen dalam negeri kendaraan listrik berbasis baterai. Industri dinilai dari komponen utama dan pendukung, perakitan, serta kegiatan pengembangan seperti riset, perancangan, pengujian, dan sertifikasi."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/222350/2022pmperin06.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "permen-klhk-28-2025",
+   "isi": {
+    "ringkasan": "Peraturan Menteri Kehutanan ini menetapkan cara menghitung pungutan tahunan bagi pemegang izin panas bumi di taman nasional, taman wisata alam, dan taman hutan raya. Besarnya ditentukan luas areal usaha dikalikan nilai per hektare, termasuk nilai keanekaragaman hayati."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/404223/PERMENHUT_28_2025.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-109-2025",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini mengatur pengolahan sampah perkotaan menjadi listrik, bioenergi, atau bahan bakar terbarukan. Untuk pembangkit listrik sampah, daerah perlu memasok paling sedikit 1.000 ton per hari, dan PLN membeli listriknya USD 0,20 per kWh selama 30 tahun."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/397285/Perpres%20Nomor%20109%20Tahun%202025.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-18-2016",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini mempercepat pembangunan pembangkit listrik tenaga sampah di DKI Jakarta, Tangerang, Bandung, Semarang, Surakarta, Surabaya, dan Makassar. Sampah diubah menjadi listrik lewat proses panas seperti gasifikasi, insinerator, dan pirolisis oleh badan usaha pengembang."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/261821/Perpres%20Nomor%2018%20Tahun%202016.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-27-2010",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini mengatur honorarium bulanan, kendaraan dinas, dan biaya perjalanan dinas bagi Ketua Harian dan anggota Dewan Energi Nasional. Dalam naskah 2010, Ketua Harian menerima Rp6,4 juta dan anggota dari unsur pemangku kepentingan Rp14,375 juta per bulan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/69762/Perpres%20No.27%20Tahun%202010.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-45-2014",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini mengubah daftar proyek pembangkit listrik tenaga batu bara di luar Jawa dan Bali yang ditugaskan kepada PLN dalam program percepatan pembangunan pembangkit berdasarkan Perpres Nomor 71 Tahun 2006."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/66141/Perpres%20Nomor%2045%20Tahun%202014.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-48-2011",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini mengubah Pasal 11 Perpres Nomor 4 Tahun 2010 tentang percepatan pembangunan pembangkit energi terbarukan, batu bara, dan gas. PLN wajib melaporkan kemajuan proyek pembangkit dan transmisinya setiap tiga bulan kepada Menteri ESDM dan Menteri BUMN."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/69522/Perpres_no_48_2011.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-61-2011",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini menetapkan Rencana Aksi Nasional Penurunan Emisi Gas Rumah Kaca, yaitu rencana kerja berbagai kegiatan penurunan emisi sesuai target pembangunan. Daerah menyusun rencana aksi serupa di tingkatnya masing-masing."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/69554/Perpres_no_61_2011.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-72-2006",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini membentuk tim koordinasi percepatan pembangunan pembangkit listrik yang diketuai Menteri Koordinator Perekonomian. Tim menangani hambatan pendanaan, lahan, perizinan, pajak, amdal, pasokan batu bara, dan pembelian listrik dari swasta."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/71046/PERPRES%20No.72%20TH%202006.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-8-2011",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini menetapkan Tarif Dasar Listrik PLN menurut golongan pelanggan, antara lain pelayanan sosial, rumah tangga, dan bisnis, masing-masing dibedakan berdasarkan daya tersambung mulai dari 220 VA."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/69301/Perpres_no_8_2011.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perpres-89-2025",
+   "isi": {
+    "ringkasan": "Peraturan Presiden ini mengubah Perpres Nomor 4 Tahun 2016 tentang percepatan infrastruktur listrik. PLN melaksanakan proyek secara swakelola atau bekerja sama dengan anak perusahaan atau pengembang swasta, dan Menteri ESDM menetapkan batas minimum komponen dalam negeri."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/390891/Perpres%20Nomor%2089%20Tahun%202025.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-11-1969",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini mengubah susunan direksi Perusahaan Listrik Negara dan Perusahaan Gas Negara. PLN dipimpin seorang direktur utama dengan paling banyak empat direktur, sedangkan PGN paling banyak tiga direktur, berlaku surut sejak 1 Maret 1969."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/60637/pp%20no%20011%20tahun%201969.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-17-1990",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini mengatur Perusahaan Umum Listrik Negara sebagai badan usaha milik negara penyedia tenaga listrik, termasuk pendirian, direksi, dewan pengawas, pembinaan, pengawasan, pemeriksaan, dan pengelolaan perusahaannya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/50309/PP%20NO%2017%20TH%201990.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-23-1994",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini mengubah Perusahaan Umum Listrik Negara menjadi Perusahaan Perseroan (PLN Persero). Seluruh hak, kewajiban, kekayaan, dan pegawai beralih ke perseroan, yang bertugas menyediakan listrik bagi kepentingan umum sekaligus mencari keuntungan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/46666/PP%20No.%2023%20Th%201994.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-28-1948",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini menempatkan Jawatan Listrik dan Gas di bawah pengawasan Angkatan Perang sejak 21 September 1948 demi keamanan dan pertahanan. Pekerjaan sehari-hari tetap dipimpin Menteri Pekerjaan Umum, sedangkan pegawainya terikat disiplin dan hukum ketentaraan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/53629/PP%20No%2028%20Tahun%201948-kumham.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-33-2023",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini mewajibkan manajemen energi bagi pengguna energi besar: penyedia energi mulai 6.000 setara ton minyak per tahun, industri dan transportasi mulai 4.000, serta bangunan gedung mulai 500. Diatur pula insentif, disinsentif, data, dan pengawasan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/308697/PP%20Nomor%2033%20Tahun%202023.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-43-2006",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini mengatur izin reaktor nuklir, baik reaktor pembangkit listrik maupun reaktor penelitian. Izin mencakup kegiatan pembangunan, pengoperasian, dan penutupan reaktor, termasuk penilaian lokasi demi keselamatan."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/38465/PP_no_43_th_2006.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-54-1981",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini mengubah aturan Perum Listrik Negara tahun 1972. PLN ditegaskan sebagai satu-satunya perusahaan negara yang membangkitkan dan menyalurkan listrik untuk umum, direksi menetapkan tarif dasar dengan persetujuan menteri, dan pembinaan dilakukan oleh menteri."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/56804/PP%20NO%2054%20TH%201981.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-64-2000",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini mengatur izin pemanfaatan tenaga nuklir, termasuk sumber radiasi dan zat radioaktif. Lembaga atau badan usaha yang menggunakan, mengangkut, menyimpan, mengekspor, atau mengimpornya wajib berizin dari badan pengawas dan diperiksa inspektur keselamatan nuklir."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/42731/PP%20No.64%20TH%202000.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "pp-77-2005",
+   "isi": {
+    "ringkasan": "Peraturan Pemerintah ini menetapkan jenis dan tarif penerimaan negara bukan pajak di Badan Tenaga Nuklir Nasional, antara lain kalibrasi, analisis radiasi, pelatihan, iradiasi, dan pengelolaan limbah radioaktif. Mahasiswa Sekolah Tinggi Teknologi Nuklir yang tidak mampu dibebaskan dari biaya."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/39144/PP%20NO%2077%20TH%202005.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "uu-10-1997",
+   "isi": {
+    "ringkasan": "Undang-undang ini mengatur pemanfaatan, penelitian, dan pengawasan tenaga nuklir di Indonesia, mulai dari bahan galian dan bahan bakar nuklir, instalasi, sampai pengelolaan limbah radioaktif, dengan tujuan meningkatkan kesejahteraan rakyat secara aman."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/34484/UU%20Nomor%2010%20Tahun%201997.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "uu-20-2002",
+   "isi": {
+    "ringkasan": "Undang-undang ini mengatur penyediaan dan pemanfaatan listrik, termasuk pemisahan usaha pembangkitan, transmisi, distribusi, dan penjualan. Mahkamah Konstitusi kemudian menyatakan seluruh undang-undang ini tidak mempunyai kekuatan hukum mengikat lewat putusan tahun 2004."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/DownloadUjiMateri/126/Putusan001021022PUUI2003.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "uu-55-1957",
+   "isi": {
+    "ringkasan": "Undang-undang ini menetapkan anggaran tahun 1954 untuk perusahaan negara pembangkit tenaga listrik, dengan rincian pada lampirannya. Berlakunya surut sejak 1 Januari 1954."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/42037/UU%20Nomor%2055%20Tahun%201957.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  },
+  {
+   "id": "perda-b143000-4-2019",
+   "isi": {
+    "ringkasan": "Qanun ini menetapkan Rencana Umum Energi Aceh, memuat kebijakan dan strategi pengelolaan energi, pendataan dan pemetaan sumber energi, peran badan usaha milik Aceh, peninjauan berkala, penyidikan, serta sanksi administratif."
+   },
+   "sumber": {
+    "ringkasan": "https://peraturan.bpk.go.id/Download/286496/Qanun%20No%204%20Thn%202019%20Ttg%20Rencana%20Umum%20Energi%20Aceh.pdf"
+   },
+   "ganti": [
+    "ringkasan"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,490 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0331",
+   "isi": {
+    "pemilik": {
+     "nama": "Medco Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 1
+    },
+    "lat": -8.3667,
+    "lng": 115.5167,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.medcoenergi.com/en/our-businesses/power/east-bali-solar-pv/",
+    "lat": "https://www.wikidata.org/wiki/Q11501",
+    "lng": "https://www.wikidata.org/wiki/Q11501",
+    "presisi": "https://www.wikidata.org/wiki/Q11501"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0246_sisa",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Medco Cahaya Geothermal",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.medcoenergi.com/en/our-businesses/power/ijen-geothermal/"
+   }
+  },
+  {
+   "id": "pj_0351",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN Nusantara Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 1
+    },
+    "lat": -1.2917,
+    "lng": 116.5138,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.thejakartapost.com/front-row/2023/11/03/president-jokowi-breaks-ground-for-pln-plts-50-mw-construction-in-ikn-nusantara",
+    "lat": "https://www.wikidata.org/wiki/Q14479",
+    "lng": "https://www.wikidata.org/wiki/Q14479",
+    "presisi": "https://www.wikidata.org/wiki/Q14479"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0049",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Solo Citra Metro Plasma Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/pltsa-putri-cempo-targetkan-produksi-listrik-hingga-10-mw"
+   }
+  },
+  {
+   "id": "pj_0104",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Indonesia Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -6.8825,
+    "lng": 109.67,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://pusdataru.jatengprov.go.id/dokumen/2023/230203-PBUMKU%20PT.%20Indonesia%20Power%20-%20PLTM%20harjosari%20-%203%20feb%202023.pdf",
+    "lat": "https://www.wikidata.org/wiki/Q10623",
+    "lng": "https://www.wikidata.org/wiki/Q10623",
+    "presisi": "https://www.wikidata.org/wiki/Q10623"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0165",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Arkora Hydro Malili",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -2.6,
+    "lng": 121.133,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://investortrust.id/market/37806/bangun-plta-tomoni-arkora-hydro-arko-kantongi-pembiayaan-rp-223-miliar-dari-smi",
+    "lat": "https://www.wikidata.org/wiki/Q14597",
+    "lng": "https://www.wikidata.org/wiki/Q14597",
+    "presisi": "https://www.wikidata.org/wiki/Q14597"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "rp_b71ad750",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Terregra Asia Energy Tbk",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.emitennews.com/news/sedot-investasi-rp12-triliun-terregra-asia-tgra-kebut-ground-breaking-pltmh-juni-2022"
+   }
+  },
+  {
+   "id": "pj_0055",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": 2.6422,
+    "lng": 98.0042,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.dunia-energi.com/pln-mulai-proyek-pembangunan-konstruksi-plta-kumbih-iii/",
+    "lat": "https://www.wikidata.org/wiki/Q5789",
+    "lng": "https://www.wikidata.org/wiki/Q5789",
+    "presisi": "https://www.wikidata.org/wiki/Q5789"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0294",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://wartaekonomi.co.id/read590463/pln-gandeng-uni-eropa-kfw-dan-smi-kembangkan-proyek-ebt-di-sumatera-utara-dan-jawa-timur-untuk-dukung-net-zero-2060"
+   }
+  },
+  {
+   "id": "pj_0226",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -3.629,
+    "lng": 102.6009,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.gem.wiki/Kepahiang_geothermal_power_plant",
+    "lat": "https://www.gem.wiki/Kepahiang_geothermal_power_plant",
+    "lng": "https://www.gem.wiki/Kepahiang_geothermal_power_plant",
+    "presisi": "https://www.gem.wiki/Kepahiang_geothermal_power_plant"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0258",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -8.6829,
+    "lng": 120.5001,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.thinkgeoenergy.com/pln-to-build-40-mw-ulumbu-geothermal-power-plant-on-flores-island-indonesia/",
+    "lat": "https://www.gem.wiki/Ulumbu_geothermal_power_plant",
+    "lng": "https://www.gem.wiki/Ulumbu_geothermal_power_plant",
+    "presisi": "https://www.gem.wiki/Ulumbu_geothermal_power_plant"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0342",
+   "isi": {
+    "lat": -8.1583,
+    "lng": 112.4485,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.gem.wiki/Karangkates_floating_solar_farm",
+    "lng": "https://www.gem.wiki/Karangkates_floating_solar_farm",
+    "presisi": "https://www.gem.wiki/Karangkates_floating_solar_farm"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0318",
+   "isi": {
+    "lat": -8.414,
+    "lng": 123.5523,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.wikidata.org/wiki/Q14142",
+    "lng": "https://www.wikidata.org/wiki/Q14142",
+    "presisi": "https://www.wikidata.org/wiki/Q14142"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0308",
+   "isi": {
+    "lat": 2.3,
+    "lng": 128.4,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.wikidata.org/wiki/Q17053892",
+    "lng": "https://www.wikidata.org/wiki/Q17053892",
+    "presisi": "https://www.wikidata.org/wiki/Q17053892"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0311",
+   "isi": {
+    "lat": -3.1031,
+    "lng": 130.4908,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.wikidata.org/wiki/Q16569",
+    "lng": "https://www.wikidata.org/wiki/Q16569",
+    "presisi": "https://www.wikidata.org/wiki/Q16569"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0008",
+   "isi": {
+    "lat": 4.4667,
+    "lng": 97.95,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.wikidata.org/wiki/Q5781",
+    "lng": "https://www.wikidata.org/wiki/Q5781",
+    "presisi": "https://www.wikidata.org/wiki/Q5781"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0280",
+   "isi": {
+    "prov": "Papua",
+    "lat": -2.4167,
+    "lng": 139.0833,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "prov": "https://www.wikidata.org/wiki/Q27784",
+    "lat": "https://www.wikidata.org/wiki/Q27784",
+    "lng": "https://www.wikidata.org/wiki/Q27784",
+    "presisi": "https://www.wikidata.org/wiki/Q27784"
+   }
+  },
+  {
+   "id": "gem-wind-L100000916670",
+   "isi": {
+    "lat": -3.5475,
+    "lng": 118.9579,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.wikidata.org/wiki/Q15344",
+    "lng": "https://www.wikidata.org/wiki/Q15344",
+    "presisi": "https://www.wikidata.org/wiki/Q15344"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "gem-wind-L100000916658",
+   "isi": {
+    "lat": 1.4472,
+    "lng": 125.1978,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.wikidata.org/wiki/Q15845",
+    "lng": "https://www.wikidata.org/wiki/Q15845",
+    "presisi": "https://www.wikidata.org/wiki/Q15845"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "gem-wind-L100000916661",
+   "isi": {
+    "lat": -6.7578,
+    "lng": 108.4805,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://www.wikidata.org/wiki/Q10368",
+    "lng": "https://www.wikidata.org/wiki/Q10368",
+    "presisi": "https://www.wikidata.org/wiki/Q10368"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "gem-wind-L100001020765",
+   "isi": {
+    "lat": -6.8667,
+    "lng": 109.15,
+    "presisi": "kabupaten",
+    "pemilik": {
+     "nama": "PT Java Energi Eoliana",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "lat": "https://www.wikidata.org/wiki/Q10705",
+    "lng": "https://www.wikidata.org/wiki/Q10705",
+    "presisi": "https://www.wikidata.org/wiki/Q10705",
+    "pemilik": "https://www.power-technology.com/data-insights/power-plant-profile-tegal-wind-farm-indonesia/"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0259",
+   "isi": {
+    "prov": "Jawa Barat"
+   },
+   "sumber": {
+    "prov": "https://www.gem.wiki/Karaha_geothermal_power_plant"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100001025662",
+   "isi": {
+    "prov": "Sumatera Utara"
+   },
+   "sumber": {
+    "prov": "https://www.gem.wiki/Sarulla_2_geothermal_power_plant"
+   }
+  },
+  {
+   "id": "gem-wind-L100000916673",
+   "isi": {
+    "prov": "Nusa Tenggara Timur"
+   },
+   "sumber": {
+    "prov": "https://www.gem.wiki/Oelbubuk_-_Timor_wind_farm"
+   }
+  },
+  {
+   "id": "gem_solar_L100001024227",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Len Industri (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://esdm.go.id/id/berita-unit/direktorat-jenderal-ketenagalistrikan/plts-kupang-sokong-kebutuhan-listrik-pulau-timor"
+   }
+  },
+  {
+   "id": "gem_solar_L100001066585",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN Indonesia Power",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://kumparan.com/kumparanbisnis/pln-indonesia-power-tambah-pembangkit-hijau-di-nusa-penida-22K7mTSRMUO"
+   }
+  },
+  {
+   "id": "gem_solar_L100001066558",
+   "isi": {
+    "pemilik": {
+     "nama": "Pertamina NRE",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 1
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.idxchannel.com/economics/pertamina-dan-ptpn-iii-kolaborasi-kembangkan-kawasan-hijau-di-sei-mangkei/2"
+   }
+  }
+ ]
+}

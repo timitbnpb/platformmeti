@@ -1,0 +1,434 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0277",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=831"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0155",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -2.5394,
+    "lng": 119.3889,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1055",
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Mamuju",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Mamuju",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Mamuju"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0146",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1121"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0172",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=980"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0320",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -10.687,
+    "lng": 123.2084,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1177",
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Rote%20Ndao",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Rote%20Ndao",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Rote%20Ndao"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0270",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Pertamina Geothermal Energy Tbk",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.jawapos.com/energi/2604180024/pge-bidik-pltp-lumut-balai-unit-4-beroperasi-2032-tambah-kapasitas-jadi-220-mw"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0222",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Bali Energy Limited",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 1
+    },
+    "lat": -8.4403,
+    "lng": 115.0716,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://esdm.go.id/id/media-center/arsip-berita/kunjungan-wamen-esdm-ke-proyek-pltp-bedugul",
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Tabanan",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Tabanan",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Tabanan"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0234",
+   "isi": {
+    "pemilik": {
+     "nama": "Kopjasa Ahli Teknosa",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.thinkgeoenergy.com/geo-dipa-kkt-to-collaborate-on-north-patuha-geothermal-project-indonesia/"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0345",
+   "isi": {
+    "pemilik": {
+     "nama": "Vena Energy",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 1
+    }
+   },
+   "sumber": {
+    "pemilik": "https://indonesiabusinesspost.com/8135/energy-and-resources/singapores-vena-energy-secures-us-80m-for-129-mwp-solar-and-battery-project-in-east-java"
+   },
+   "ganti": []
+  },
+  {
+   "id": "rp_9d499933",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Arkora Hydro Tbk",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -5.5141,
+    "lng": 104.7771,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://lestari.kompas.com/read/2026/02/26/141500886/pltm-kukusan-2-di-lampung-beroperasi-produksi-listrik-35-02-gwh-per-tahun",
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Tanggamus",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Tanggamus",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Tanggamus"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "rp_e361e3b9",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Adimitra Energi Hidro",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -5.1117,
+    "lng": 104.3058,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/tbs-energi-utama-toba-akan-bangun-pltm-sumber-jaya-di-lampung-barat",
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lampung%20Barat",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lampung%20Barat",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lampung%20Barat"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "jica_hululais",
+   "isi": {
+    "pemilik": {
+     "nama": "PT PLN (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "mw": 110,
+    "cod_rencana": 2030
+   },
+   "sumber": {
+    "pemilik": "https://www.jica.go.jp/english/information/press/2025/20260330_11.html",
+    "mw": "https://www.thinkgeoenergy.com/jica-signs-loan-agreement-to-support-hululais-geothermal-project-in-indonesia/",
+    "cod_rencana": "https://www.jica.go.jp/english/information/press/2025/20260330_11.html"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0040",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Indoplas Tianying Energy",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "mw": 25
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/19979/ada-grup-bakrie-di-proyek-psel-tangsel-senilai-rp203-triliun",
+    "mw": "https://listrikindonesia.com/detail/19979/ada-grup-bakrie-di-proyek-psel-tangsel-senilai-rp203-triliun"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pjb_001",
+   "isi": {
+    "cod_rencana": 2028
+   },
+   "sumber": {
+    "cod_rencana": "https://investortrust.id/esg/116597/atasi-darurat-sampah-psel-bogor-raya-1-mulai-dibangun-dan-targetkan-beroperasi-2028"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pjb_007",
+   "isi": {
+    "cod_rencana": 2028
+   },
+   "sumber": {
+    "cod_rencana": "https://industri.kontan.co.id/news/denera-ungkap-progres-11-proyek-psel-target-beroperasi-mulai-2028"
+   },
+   "ganti": []
+  },
+  {
+   "id": "gem_solar_L100000808624",
+   "isi": {
+    "cod_rencana": 2028
+   },
+   "sumber": {
+    "cod_rencana": "https://pacificlight.com.sg/media-centre/newsroom-article/pacific-medco-solar-energy-granted-conditional-approval-by-ema-for-600mw-solar-import-project-from-indonesia"
+   },
+   "ganti": []
+  },
+  {
+   "id": "gem_geothermal_L100001025604",
+   "isi": {
+    "cod_rencana": 2029,
+    "prov": "Sulawesi Utara"
+   },
+   "sumber": {
+    "cod_rencana": "https://www.thinkgeoenergy.com/toka-tindung-geothermal-project-in-sulawesi-indonesia-targeting-2029-cod/",
+    "prov": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kota%20Bitung"
+   },
+   "ganti": []
+  },
+  {
+   "id": "gem-geothermal-L100001025607",
+   "isi": {
+    "prov": "Nusa Tenggara Timur"
+   },
+   "sumber": {
+    "prov": "https://www.thinkgeoenergy.com/tender-announced-for-46-mw-nage-geothermal-working-site-in-indonesia/"
+   },
+   "ganti": []
+  },
+  {
+   "id": "gem_hydropower_L100001064154",
+   "isi": {
+    "prov": "Jawa Timur"
+   },
+   "sumber": {
+    "prov": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Tulungagung"
+   },
+   "ganti": []
+  },
+  {
+   "id": "pj_0139",
+   "isi": {
+    "prov": "Jawa Tengah",
+    "lat": -7.8373,
+    "lng": 110.9264,
+    "presisi": "titik_persis"
+   },
+   "sumber": {
+    "prov": "https://en.wikipedia.org/wiki/Gajah_Mungkur_Dam",
+    "lat": "https://www.openstreetmap.org/way/1367427420",
+    "lng": "https://www.openstreetmap.org/way/1367427420",
+    "presisi": "https://www.openstreetmap.org/way/1367427420"
+   },
+   "ganti": [
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0068",
+   "isi": {
+    "lat": -3.0534,
+    "lng": 102.209,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lebong",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lebong",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lebong"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0064",
+   "isi": {
+    "lat": -6.6432,
+    "lng": 106.1869,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lebak",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lebak",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Lebak"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0282",
+   "isi": {
+    "prov": "Papua Tengah",
+    "lat": -4.5875,
+    "lng": 136.9478,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "prov": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Mimika",
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Mimika",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Mimika",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Mimika"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0281",
+   "isi": {
+    "prov": "Papua",
+    "lat": -1.7558,
+    "lng": 136.3665,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "prov": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Kepulauan%20Yapen",
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Kepulauan%20Yapen",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Kepulauan%20Yapen",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Kepulauan%20Yapen"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0032",
+   "isi": {
+    "prov": "Papua Selatan",
+    "lat": -8.4903,
+    "lng": 140.3956,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "prov": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Merauke",
+    "lat": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Merauke",
+    "lng": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Merauke",
+    "presisi": "https://nominatim.openstreetmap.org/search?format=jsonv2&addressdetails=1&limit=1&countrycodes=id&q=Kabupaten%20Merauke"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  }
+ ]
+}

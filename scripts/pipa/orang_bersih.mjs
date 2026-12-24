@@ -260,7 +260,7 @@ export function bersihkan(d) {
     stat.jabatan_sebelum += (o.jabatan || []).length; stat.pendidikan_sebelum += (o.pendidikan || []).length; stat.tautan_sebelum += (o.tautan || []).length;
     const x = bersihkanOrang(o, d.dibangun_pada, labelOrg);
     // ringkasan: yang ditulis tangan/panjang dipertahankan; selainnya dibangun dari fakta
-    if (!o.ringkasan || o.ringkasan.length < 160 || o.ringkasan_otomatis) { const r = ringkas(x); if (r) { x.ringkasan = r; x.ringkasan_otomatis = true; } }
+    if (!o.sumber_isian?.ringkasan && (!o.ringkasan || o.ringkasan.length < 160 || o.ringkasan_otomatis)) { const r = ringkas(x); if (r) { x.ringkasan = r; x.ringkasan_otomatis = true; } }
     stat.jabatan_sesudah += x.jabatan.length; stat.pendidikan_sesudah += (x.pendidikan || []).length; stat.tautan_sesudah += (x.tautan || []).length;
     return x;
   });
@@ -298,13 +298,25 @@ export const KOREKSI = {
   o_3bafdaed86: { selesai: '2025-06', sumber: 'https://market.bisnis.com/read/20250612/192/1884355/rups-inalum-tunjuk-melati-sarnita-jadi-dirut-baru-ini-profilnya' },
   o_ea913a8630: { selesai: '2025-08-04', sumber: 'https://id.wikipedia.org/wiki/Darmawan_Junaidi' },
   o_01edfd91a7: { kini: 'Direktur Teknologi, Engineering, dan Keberlanjutan' },
+  // struktur Kadin: di laman resminya nama mendahului jabatan; panen awal memasangkan nama dengan jabatan di atasnya (dicek 25 Desember 2026)
+  o_02b0410b12: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Investasi, Hilirisasi, Energi, dan Lingkungan Hidup', organisasi_id: 'l_2f86ba4616' },
+  o_1cabf6c3b2: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Hukum dan HAM, Sarana dan Prasarana', organisasi_id: 'l_2f86ba4616' },
+  o_267ac590b3: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Pembangunan Manusia, Kebudayaan, dan Pembangunan Berkelanjutan', organisasi_id: 'l_2f86ba4616' },
+  o_33d3d555f9: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Pengembangan Ekspor', organisasi_id: 'l_2f86ba4616' },
+  o_695debe5f6: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Organisasi, Komunikasi, dan Pemberdayaan Daerah', organisasi_id: 'l_2f86ba4616' },
+  o_71be393193: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Infrastruktur dan Pembangunan Kewilayahan', organisasi_id: 'l_2f86ba4616' },
+  o_7bcf5383e7: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Pangan', organisasi_id: 'l_2f86ba4616' },
+  o_b479e14c9c: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Koperasi dan UMKM', organisasi_id: 'l_2f86ba4616' },
+  o_c423673886: { jabatan: 'Wakil Ketua Umum Koordinator Bidang Luar Negeri', organisasi_id: 'l_2f86ba4616' },
+  o_e05f2b2afb: { jabatan: 'Wakil Ketua Umum Bidang Pengembangan Asosiasi, Himpunan, dan Anggota Luar Biasa', organisasi_id: 'l_2f86ba4616' },
 };
 function koreksi(o, k) {
   if (!k) return;
   if (k.selesai) o.status = 'mantan';
-  if (k.kini) o.jabatan_terkini = k.kini;
+  if (k.kini || k.jabatan) o.jabatan_terkini = k.kini || k.jabatan;
   for (const j of o.jabatan || []) {
     if (metiKah(j)) continue;
+    if (k.jabatan && j.organisasi_id === k.organisasi_id) j.jabatan = k.jabatan;
     if (k.kini && j.jabatan !== k.kini) j.kini = false;
     if (k.selesai) Object.assign(j, { kini: false, selesai: k.selesai, sumber_url: k.sumber });
     if (k.mulai) Object.assign(j, { mulai: k.mulai, sumber_url: k.sumber });

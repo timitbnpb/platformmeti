@@ -21,7 +21,7 @@ const gambarNode = (n) => {
   if (n.lambang) return [n.lambang];
   if (n.iso) return [`/img/bendera/${String(n.iso).toLowerCase()}.svg`];
   if (n.j === "org" || n.j === "pendana") return logoOrg(n.id, n.nama, n.logo);
-  if (n.j === "orang") return [`/img/orang/${n.id}.webp`, `/img/pakar/${n.id}.webp`];
+  if (n.j === "orang") return n.foto ? [n.foto] : [];
   return [];
 };
 

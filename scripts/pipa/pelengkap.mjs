@@ -12,7 +12,7 @@ const URL_SAH = /^https?:\/\/[^\s"'<>]{4,}$/;
 
 /** Semua baris ber-id di sebuah berkas, di larik mana pun letaknya. */
 export function barisBerId(akar, peta = new Map()) {
-  if (Array.isArray(akar)) for (const x of akar) { if (x && typeof x === "object" && typeof x.id === "string" && !peta.has(x.id)) peta.set(x.id, x); }
+  if (Array.isArray(akar)) for (const x of akar) { if (x && typeof x === "object" && typeof (x.id ?? x.kode) === "string" && !peta.has(x.id ?? x.kode)) peta.set(x.id ?? x.kode, x); }
   else if (akar && typeof akar === "object") for (const v of Object.values(akar)) if (v && typeof v === "object") barisBerId(v, peta);
   return peta;
 }
@@ -29,12 +29,17 @@ export function pasang(data, pelengkap) {
       if (!kosong(r[k]) && !(b.ganti || []).includes(k)) continue;
       if (JSON.stringify(r[k]) === JSON.stringify(v)) continue;
       r[k] = v;
+      if (k === "ringkasan") delete r.ringkasan_otomatis;   // ringkasan bersumber tidak dibangun ulang oleh orang_bersih.mjs
       r.sumber_isian = { ...r.sumber_isian, [k]: b.sumber[k] };
       terpasang++;
     }
   }
   return { terpasang, hilang };
 }
+
+/** Semua berkas pelengkap untuk satu berkas data; dipakai pembangun yang menulis ulang berkasnya (proyek_terpadu.mjs). */
+export const bacaPelengkap = (berkas) => fs.readdirSync(path.join(AKAR, "data/pelengkap")).filter((x) => x.endsWith(".json")).sort()
+  .map((f) => JSON.parse(fs.readFileSync(path.join(AKAR, "data/pelengkap", f), "utf8"))).filter((p) => p.berkas === berkas);
 
 function utama(cek) {
   const dir = path.join(AKAR, "data/pelengkap"), per = new Map();

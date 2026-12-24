@@ -222,7 +222,8 @@ export const KEPMEN = [
 const ringkas = (jenis, nomor, tahun, judul, id) => {
   if (RINGKAS_MANUAL[id]) return RINGKAS_MANUAL[id];
   const kata = `${judul.toLowerCase()}`.split(/\s+/).slice(0, 18).join(' ');
-  return `${tahun ? `${jenis.toUpperCase()} ${nomor}/${tahun}` : nomor} mengatur ${kata}.`;
+  const nama = { uu: 'Undang-Undang', perppu: 'Perppu', pp: 'Peraturan Pemerintah', perpres: 'Peraturan Presiden', inpres: 'Instruksi Presiden', permen: 'Peraturan Menteri', perda: 'Peraturan Daerah', kepmen: 'Keputusan Menteri' }[jenis] || 'Peraturan lembaga';
+  return `${tahun ? `${nama} Nomor ${nomor} Tahun ${tahun}` : nomor} mengatur ${kata.replace(/\bpt\b/g, 'PT')}.`;
 };
 function bangun() {
   const today = new Date().toISOString().slice(0, 10);

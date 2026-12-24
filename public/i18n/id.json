@@ -24088,5 +24088,8 @@
  "kdt.kol.n": "Jumlah",
  "kdt.kol.tgl": "Tanggal",
  "pj.p.ipp.pendek": "Swasta (IPP)",
- "pj.p.pln.pendek": "PLN"
+ "pj.p.pln.pendek": "PLN",
+ "brt.t.terbaru": "Terbaru",
+ "brt.t.analisis": "Analisis berita",
+ "brt.t.semua": "Semua berita"
 }

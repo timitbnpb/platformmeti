@@ -27,13 +27,13 @@ export function barisRinci(terpadu, proyek) {
     const kap = p?.kapasitas?.[0];
     return {
       id: r.id, nama: r.nama, teknologi: r.tek, ...p, profil: !!p,
-      lokasi: p?.lokasi ? { ...p.lokasi, provinsi: p.lokasi.provinsi || r.prov || "" } : { provinsi: r.prov || "", lat: r.lat, lng: r.lng, presisi: r.presisi },
+      lokasi: p?.lokasi ? { ...p.lokasi, ...(p.lokasi.lat == null && r.lat != null && { lat: r.lat, lng: r.lng, presisi: r.presisi }), provinsi: p.lokasi.provinsi || r.prov || "" } : { provinsi: r.prov || "", lat: r.lat, lng: r.lng, presisi: r.presisi },
       kapasitas: r.mw == null ? [] : [{ ...kap, nilai: r.mw, satuan: /^MWp?$/.test(kap?.satuan) ? kap.satuan : "MW" }],
       status: [{ ...p?.status?.[0], nilai: r.status }], telat: r.telat ?? null,
       lewat: lewatCod(r, tahun) ? tahun - (r.cod_terbaru || r.cod_rencana) : 0,
       cod_target: p?.cod_target?.length ? p.cod_target : r.cod_rencana ? [{ nilai: r.cod_rencana }] : [],
-      pihak: p?.pihak || (r.pemilik ? { pemilik: [{ nilai: r.pemilik.nama, organisasi_id: r.pemilik.org_id || undefined }] } : {}),
-      sumber: p?.sumber || (s.jenis ? [{ jenis: s.jenis, tanggal: s.tanggal, url: s.url }] : []),
+      pihak: p?.pihak && !(r.sumber_isian?.pemilik && r.pemilik) ? p.pihak : (r.pemilik ? { ...p?.pihak, pemilik: [{ nilai: r.pemilik.nama, organisasi_id: r.pemilik.org_id || undefined }] } : {}),
+      sumber: p?.sumber ? [...p.sumber, ...Object.entries(r.sumber_isian || {}).filter(([, u], i, a) => a.findIndex(([, x]) => x === u) === i && !p.sumber.some((x) => x.url === u)).map(([, url]) => ({ url }))] : (s.jenis ? [{ jenis: s.jenis, tanggal: s.tanggal, url: s.url }] : []),
     };
   });
 }

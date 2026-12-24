@@ -1498,7 +1498,12 @@
    "rantai": "smelter",
    "jenis": "rkef",
    "produk": "NPI",
-   "kapasitas": null,
+   "kapasitas": {
+    "nilai": 300000,
+    "satuan": "ton NPI/tahun",
+    "jenis": "terpasang",
+    "ket": "Kapasitas smelter NPI menurut pemberitaan 2020"
+   },
    "ton_logam_tahun": null,
    "teknologi": "RKEF",
    "pemilik": [
@@ -1543,7 +1548,10 @@
      "judul": "GEM Wiki: Sulawesi Mining power station",
      "url": "https://www.gem.wiki/Sulawesi_Mining_power_station"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kapasitas": "https://www.cnbcindonesia.com/news/20201013135417-4-193956/bermula-dari-taruhan-ini-cerita-soal-smelter-nikel-morowali"
+   }
   },
   {
    "id": "gni-morut",
@@ -1551,7 +1559,12 @@
    "rantai": "smelter",
    "jenis": "rkef",
    "produk": "NPI",
-   "kapasitas": null,
+   "kapasitas": {
+    "nilai": 1800000,
+    "satuan": "ton NPI/tahun",
+    "jenis": "terpasang",
+    "ket": "Kadar nikel 10 sampai 12 persen"
+   },
    "ton_logam_tahun": null,
    "teknologi": "RKEF",
    "pemilik": [
@@ -1596,7 +1609,10 @@
      "judul": "GEM Wiki: Delong Nickel Phase III power station",
      "url": "https://www.gem.wiki/Delong_Nickel_Phase_III_power_station"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kapasitas": "https://katadata.co.id/berita/industri/63c63c2d05f49/smelter-pt-gni-morowali-olah-21-juta-ton-bijih-nikel-diekspor-ke-cina"
+   }
   },
   {
    "id": "vdni-konawe",
@@ -1604,7 +1620,12 @@
    "rantai": "smelter",
    "jenis": "rkef",
    "produk": "NPI dan baja nirkarat",
-   "kapasitas": null,
+   "kapasitas": {
+    "nilai": 800000,
+    "satuan": "ton NPI/tahun",
+    "jenis": "terpasang",
+    "ket": "Kapasitas 15 tungku VDNI menurut Kemenperin (2019); belum termasuk Obsidian"
+   },
    "ton_logam_tahun": null,
    "teknologi": "RKEF",
    "pemilik": [
@@ -1650,7 +1671,10 @@
      "judul": "GEM Wiki: Delong Nickel Phase II power station",
      "url": "https://www.gem.wiki/Delong_Nickel_Phase_II_power_station"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kapasitas": "https://kemenperin.go.id/artikel/20345/Industri-Smelter-Nikel-Senilai-USD-1-Miliar-Beroperasi-di-Konawe"
+   }
   },
   {
    "id": "iwip-weda",
@@ -1768,7 +1792,10 @@
      "iso": "kr"
     }
    ],
-   "ekspor_utama": [],
+   "ekspor_utama": [
+    "kr",
+    "in"
+   ],
    "org_id": "en_fc2382eb45",
    "tingkat_bukti": "laporan-publik",
    "sumber": [
@@ -1780,7 +1807,10 @@
      "judul": "Tempo: Jokowi resmikan pabrik baterai Karawang",
      "url": "https://en.tempo.co/amp/1886890/indonesias-jokowi-opens-southeast-asias-largest-ev-battery-factory-in-karawang"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "ekspor_utama": "https://www.thejakartapost.com/business/2024/02/29/indonesias-first-ev-battery-cell-factory-to-begin-production-in-april"
+   }
   },
   {
    "id": "catl-ibc",
@@ -2001,7 +2031,12 @@
    "rantai": "logam",
    "jenis": "alumina",
    "produk": "Alumina",
-   "kapasitas": null,
+   "kapasitas": {
+    "nilai": 4000000,
+    "satuan": "ton alumina/tahun",
+    "jenis": "terpasang",
+    "ket": "Kapasitas desain setelah perluasan Desember 2025"
+   },
    "ton_logam_tahun": null,
    "teknologi": "Kilang alumina (proses Bayer)",
    "pemilik": [
@@ -2044,7 +2079,10 @@
      "judul": "GEM Wiki: Nanshan Industrial Park power station",
      "url": "https://www.gem.wiki/Nanshan_Industrial_Park_power_station"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "kapasitas": "https://en.nanshan.com.cn/News_1/189.html"
+   }
   },
   {
    "id": "ptfi-manyar",
@@ -2089,8 +2127,25 @@
    "mw_rata": null,
    "faktor_emisi": null,
    "intensitas_tco2e_per_ton": null,
-   "pembeli": [],
-   "ekspor_utama": [],
+   "pembeli": [
+    {
+     "nama": "Pembeli katoda di Malaysia",
+     "iso": "my"
+    },
+    {
+     "nama": "Pembeli katoda di Thailand",
+     "iso": "th"
+    },
+    {
+     "nama": "Pembeli katoda di Vietnam",
+     "iso": "vn"
+    }
+   ],
+   "ekspor_utama": [
+    "my",
+    "th",
+    "vn"
+   ],
    "org_id": null,
    "tingkat_bukti": "laporan-publik",
    "sumber": [
@@ -2106,7 +2161,11 @@
      "judul": "Jakarta Post: penutupan smelter Freeport (menulis 1,3 juta ton)",
      "url": "https://www.thejakartapost.com/business/2025/08/21/prolonged-freeport-smelter-shutdown-frees-up-scarce-ore-for-copper-market"
     }
-   ]
+   ],
+   "sumber_isian": {
+    "ekspor_utama": "https://www.bloombergtechnoz.com/detail-news/87384/freeport-sebut-pembeli-katoda-tembaga-domestik-masih-minim",
+    "pembeli": "https://www.bloombergtechnoz.com/detail-news/87384/freeport-sebut-pembeli-katoda-tembaga-domestik-masih-minim"
+   }
   }
  ]
 }

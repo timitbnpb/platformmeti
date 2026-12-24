@@ -20,7 +20,7 @@ async function data(env, url, jalur) {
   cache.set(jalur, j);
   return j;
 }
-const cari = async (env, url, berkas, id) => (await data(env, url, berkas + ".json"))?.baris?.find((x) => x.id === id) ?? null;
+const cari = async (env, url, berkas, id) => { const b = (await data(env, url, berkas + ".json"))?.baris, x = b?.find((r) => r.id === id); return (x?.gabung_ke && b.find((r) => r.id === x.gabung_ke)) || x || null; };
 
 // Tiap pembangun mengembalikan { judul, sub, angka:[[ikon,nilai,label]x3], tanggal, logo? } atau null.
 export const PEMBANGUN = {

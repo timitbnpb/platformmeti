@@ -1,4 +1,5 @@
 import { mulaiHalaman } from "/inti/kepala.js";
+import { tabHalaman } from "/inti/tab_halaman.js";
 import { khUbin } from "/inti/kh.js";
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, nanti, debounce, hantuHtml, galatHtml, ikon, fotoBerita } from "/inti/umum.js";
@@ -79,7 +80,10 @@ function gambarPeta() {
     aksiHtml: aksiHtml({ csv: false }) + sumberHtml(`${esc(t("brt.sumber.peta"))} ${esc(tanggal(DIBANGUN))}.`) }) + petaHtml();
   pasangPeta(B, { onCari: (nama) => cariKe(nama), baris: barisMini });
 }
-function cariKe(q) { ubah(() => { S.tab = "berita"; S.q = q; gambarTab(); gambarSaring(); }); document.getElementById("ex-semua").scrollIntoView({ block: "start" }); }
+let tabUtama;
+/** Penyaringan dari grafik atau kartu menampilkan daftarnya di tab Semua berita. */
+const keSemua = () => { tabUtama?.buka("semua"); document.getElementById("brtTab").scrollIntoView({ block: "start" }); };
+function cariKe(q) { ubah(() => { S.tab = "berita"; S.q = q; gambarTab(); gambarSaring(); }); keSemua(); }
 
 function gambarRingkas() {
   const ak = B[0].terbit, est = `<span class="jm-pil jm-pil-est">${esc(t("an.est"))}</span>`;
@@ -247,7 +251,7 @@ async function mulai() {
     if (e.target.closest("[data-aksi=ulang]")) return mulai();
     const ds = e.target.closest("[data-ds]");
     if (ds) { const r = B.find((x) => x.id === ds.dataset.ds); return bukaDiskusi({ jenis: "berita", id: r.id, judul: r.judul, url: "/diskusi?jenis=berita&id=" + encodeURIComponent(r.id) }, () => isiHitung(ds.parentElement, "berita")); }
-    const pg = e.target.closest("[data-hal]"); if (pg) { S.n = Number(pg.dataset.hal); sorotHalaman(pg, S.n); nanti(gambarIsi); return document.getElementById("ex-semua").scrollIntoView({ block: "start" }); }
+    const pg = e.target.closest("[data-hal]"); if (pg) { S.n = Number(pg.dataset.hal); sorotHalaman(pg, S.n); nanti(gambarIsi); return keSemua(); }
     const c = e.target.closest("[data-topik]"); if (c) { ubah(() => { S.tek = c.dataset.topik; document.getElementById("f-tek").value = S.tek; }); }
   });
   document.getElementById("tab").addEventListener("click", (e) => {
@@ -260,7 +264,7 @@ async function mulai() {
     const c = e.target.closest("[data-cari]"); if (c && !c.closest("#brPn")) return cariKe(c.dataset.cari);
     const k = e.target.closest("[data-topik],[data-media],[data-lihat],[data-org]"); if (!k) return;
     ubah(() => { S.tab = "berita"; if (k.dataset.lihat) S.tek = k.dataset.lihat; else if (k.dataset.topik) S.tek = k.dataset.topik; else if (k.dataset.org) S.org = k.dataset.org; else S.media = k.dataset.media; gambarTab(); gambarSaring(); });
-    document.getElementById("ex-semua").scrollIntoView({ block: "start" });
+    keSemua();
   });
   addEventListener("error", (e) => { const i = e.target; if (i.tagName !== "IMG" || !i.closest(".brt-sampul,.brt-lg,.brt-lb")) return; if (i.dataset.fav) { i.src = i.dataset.fav; i.className = "brt-fv"; delete i.dataset.fav; } else i.remove(); }, true);
   const cariTunda = debounce(() => ubah(() => {}), 120);
@@ -268,5 +272,11 @@ async function mulai() {
   sr.addEventListener("input", (e) => { if (e.target.id === "f-q") { S.q = e.target.value; cariTunda(); } });
   sr.addEventListener("change", (e) => { const k = e.target.id.slice(2); if (e.target.id.startsWith("f-") && k in S && k !== "q") ubah(() => { S[k] = e.target.value; }); });
   sr.addEventListener("click", (e) => { if (e.target.closest("#f-hapus")) ubah(() => { Object.assign(S, { q: "", tek: "", media: "", periode: "", bahasa: "", org: "" }); gambarSaring(); }); });
+  tabUtama = tabHalaman("brtTab", { label: "brt.eyebrow", judul: "brt.title", tab: [
+    { k: "terbaru", ikon: "berita", teks: "brt.t.terbaru", panel: "pnBrTerbaru", muat: async () => {} },
+    { k: "analisis", hash: "analisis-berita", ikon: "analisis", teks: "brt.t.analisis", panel: "pnBrAnalisis", muat: async () => {} },
+    { k: "semua", hash: "semua-berita", ikon: "daftar", teks: "brt.t.semua", panel: "pnBrSemua", muat: async () => {} },
+  ] });
   await mulai();
+  if (["q", "tek", "media", "org"].some((k) => S[k])) tabUtama.buka("semua");
 })();

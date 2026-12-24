@@ -1,0 +1,995 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_2a7fdc9ac6",
+   "isi": {
+    "deskripsi": "PT Gotion Green Energy Solutions Indonesia bekerja sama dengan PT Neta Auto Indonesia untuk menyediakan baterai mobil listrik Neta, antara lain guna menaikkan komponen dalam negeri."
+   },
+   "sumber": {
+    "deskripsi": "https://swa.co.id/read/446338/gotion-green-energy-solutions-indonesia-siap-produksi-baterai-neta"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_7c871da63b",
+   "isi": {
+    "lokasi": {
+     "kota": "Baar (Swiss)"
+    },
+    "tahun_berdiri": 1878,
+    "deskripsi": "SGS adalah perusahaan asal Swiss yang menyediakan jasa inspeksi, verifikasi, pengujian, dan sertifikasi melalui jaringan kantor serta laboratorium di berbagai negara."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/SGS_S.A.",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/SGS_S.A.",
+    "deskripsi": "https://en.wikipedia.org/wiki/SGS_S.A."
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_bdc737b081",
+   "isi": {
+    "lokasi": {
+     "kota": "Lyngby (Denmark)"
+    },
+    "tahun_berdiri": 2024,
+    "deskripsi": "Novonesis adalah perusahaan bioteknologi asal Denmark yang menyediakan enzim dan kultur mikroba, terbentuk pada 2024 dari penggabungan Novozymes dan Chr. Hansen."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Novonesis",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Novonesis",
+    "deskripsi": "https://en.wikipedia.org/wiki/Novonesis"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_fbfe8d2404",
+   "isi": {
+    "deskripsi": "Indorama Ventures Global Services Limited adalah anak usaha Indorama Ventures, produsen petrokimia asal Thailand, dan pernah menjadi penerima usulan pinjaman dari IFC."
+   },
+   "sumber": {
+    "deskripsi": "https://ewsdata.rightsindevelopment.org/projects/IFC-46999/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_ef4c0b53eb",
+   "isi": {
+    "lokasi": {
+     "kota": "Xi'an (Tiongkok)"
+    },
+    "tahun_berdiri": 2000,
+    "deskripsi": "LONGi Green Energy Technology adalah perusahaan teknologi energi surya asal Tiongkok yang didirikan pada 2000 dan berkantor pusat di Xi'an."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/LONGi",
+    "tahun_berdiri": "https://www.longi.com/en/about-longi/",
+    "deskripsi": "https://www.longi.com/en/about-longi/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_0e6d34a26d",
+   "isi": {
+    "deskripsi": "ACWA Power adalah perusahaan asal Arab Saudi yang mengembangkan pembangkit listrik, instalasi desalinasi air, dan proyek hidrogen hijau, serta memiliki kantor di Jakarta."
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/ACWA_Power"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_b331ed2843",
+   "isi": {
+    "deskripsi": "Akuo adalah produsen listrik independen asal Prancis yang khusus mengembangkan dan mengoperasikan pembangkit energi terbarukan; PT Akuo Energy Indonesia menyandang nama kelompok tersebut."
+   },
+   "sumber": {
+    "deskripsi": "https://www.akuoenergy.com/en"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_20a22668",
+   "isi": {
+    "deskripsi": "CV PCB Expres di Sleman membuat perangkat telemetri pemantauan curah hujan dan tinggi muka air yang tercatat bersertifikat Tingkat Komponen Dalam Negeri."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=PCB%20Expres"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_338e1a0bef",
+   "isi": {
+    "lokasi": {
+     "kota": "Kabupaten Bogor",
+     "provinsi": "Jawa Barat"
+    },
+    "deskripsi": "PT Sutrakabel Intimandiri adalah produsen dan pemasok kawat serta kabel listrik di Indonesia, dengan lokasi usaha di Sukaraja, Kabupaten Bogor."
+   },
+   "sumber": {
+    "lokasi": "https://sutrakabel.com/contact-us/",
+    "deskripsi": "https://sutrakabel.com/contact-us/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_835bbfc83d",
+   "isi": {
+    "tahun_berdiri": 1983,
+    "deskripsi": "PT Toba Pulp Lestari adalah produsen bubur kertas di Indonesia yang juga mengelola hutan tanaman sebagai sumber bahan baku produksinya."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.tobapulp.com/about-us/",
+    "deskripsi": "https://www.tobapulp.com/about-us/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_04729906cc",
+   "isi": {
+    "lokasi": {
+     "kota": "London (Inggris)"
+    },
+    "tahun_berdiri": 2023,
+    "deskripsi": "Departemen Sains, Inovasi, dan Teknologi adalah bekas kementerian Inggris yang menangani riset dan inovasi, dibentuk pada 2023 dan dibubarkan pada Juli 2026."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Department_for_Science,_Innovation_and_Technology",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Department_for_Science,_Innovation_and_Technology",
+    "deskripsi": "https://en.wikipedia.org/wiki/Department_for_Science,_Innovation_and_Technology"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_fe6aa1aba4",
+   "isi": {
+    "tahun_berdiri": 2013,
+    "deskripsi": "Solar Philippines adalah perusahaan energi surya asal Filipina yang mengembangkan ladang surya skala utilitas untuk menambah pasokan listrik di negaranya."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.solarphilippines.ph/about-us/",
+    "deskripsi": "https://www.solarphilippines.ph/about-us/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_1c8afc71de",
+   "isi": {
+    "situs": "http://www.sxenergy.com",
+    "deskripsi": "PT Shine Green Energy Investment Indonesia adalah anggota AESI yang terkait dengan Shine Green Energy, investor dan operator pembangkit surya serta angin asal Beijing."
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-shine-green-energy-investment-indonesia/",
+    "deskripsi": "https://aesi.or.id/anggota/pt-shine-green-energy-investment-indonesia/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_c1cec8a54e",
+   "isi": {
+    "situs": "https://ajenergy.co.id/",
+    "deskripsi": "PT Aneka Jaringan Energy adalah perusahaan rekayasa, pengadaan, dan konstruksi panel surya di Indonesia untuk PLTS atap, ladang surya, dan sistem industri."
+   },
+   "sumber": {
+    "situs": "https://ajenergy.co.id/",
+    "deskripsi": "https://ajenergy.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_7d9f65bf",
+   "isi": {
+    "tahun_berdiri": 2020,
+    "deskripsi": "Perusahaan patungan Masdar dan anak usaha PLN, Pembangkitan Jawa Bali, ini dibentuk untuk mengembangkan PLTS terapung Cirata di Jawa Barat."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://masdar.ae/en/news/newsroom/masdar-and-pt-pjbi-form-joint-venture-to-drive-development-of-indonesia",
+    "deskripsi": "https://masdar.ae/en/news/newsroom/masdar-and-pt-pjbi-form-joint-venture-to-drive-development-of-indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_897708503e",
+   "isi": {
+    "tahun_berdiri": 2015,
+    "deskripsi": "Tesla Energy adalah divisi energi berkelanjutan milik Tesla yang mengembangkan, membuat, dan memasang sistem panel surya serta penyimpanan energi baterai."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Tesla_Energy",
+    "deskripsi": "https://en.wikipedia.org/wiki/Tesla_Energy"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_c8668edbb7",
+   "isi": {
+    "lokasi": {
+     "kota": "Chicago (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1949,
+    "deskripsi": "Baker McKenzie adalah firma hukum multinasional yang berkantor pusat di Chicago, dikenal antara lain karena praktik hukum pajak dan perdagangan lintas negara."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Baker_McKenzie",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Baker_McKenzie",
+    "deskripsi": "https://en.wikipedia.org/wiki/Baker_McKenzie"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_12838779f4",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura"
+    },
+    "deskripsi": "PacificLight adalah pembangkit dan pengecer listrik di Singapura yang mengoperasikan pembangkit berbahan bakar gas alam cair di Pulau Jurong."
+   },
+   "sumber": {
+    "lokasi": "https://www.pacificlight.com.sg/about-us",
+    "deskripsi": "https://en.wikipedia.org/wiki/PacificLight"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "kp_c7741d9b8b",
+   "isi": {
+    "deskripsi": "Koperasi ini mengelola PLTS di Pulau Sembur, Batam, yang dibangun bersama Pertamina untuk memenuhi kebutuhan listrik warga dan mendukung usaha perikanan."
+   },
+   "sumber": {
+    "deskripsi": "https://www.dunia-energi.com/plts-koperasi-merah-putih-resmi-beroperasi-di-batam/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_2869285953",
+   "isi": {
+    "situs": "https://inecosolar.com/",
+    "lokasi": {
+     "kota": "Kabupaten Badung",
+     "provinsi": "Bali"
+    },
+    "deskripsi": "Inecosolar adalah anak usaha Yinson Renewables yang mengembangkan dan memasang PLTS siap pakai bagi pelanggan komersial, industri, dan rumah tangga di Indonesia."
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-ineco-solar-solutions/",
+    "lokasi": "https://inecosolar.com/",
+    "deskripsi": "https://aesi.or.id/anggota/pt-ineco-solar-solutions/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_cdd8f43abe",
+   "isi": {
+    "situs": "https://eternal.co.id/",
+    "lokasi": {
+     "kota": "Surabaya",
+     "provinsi": "Jawa Timur"
+    },
+    "deskripsi": "PT Energi Terbarukan Internasional (ETERNAL) adalah kontraktor rekayasa, pengadaan, dan konstruksi proyek energi terbarukan, terutama PLTS, sejak 2020."
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-energi-terbarukan-internasional",
+    "lokasi": "https://eternal.co.id/",
+    "deskripsi": "https://aesi.or.id/anggota/pt-energi-terbarukan-internasional"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_bac43920",
+   "isi": {
+    "deskripsi": "PT Sentramitra Dayautama di Kabupaten Bekasi memproduksi baterai lithium iron phosphate yang tercatat memiliki sertifikat Tingkat Komponen Dalam Negeri."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=baterai%20lithium&page=8"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_36d37582ec",
+   "isi": {
+    "situs": "https://iml.co.id/",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2004,
+    "deskripsi": "PT Indo Matra Lestari menyediakan jasa rancang bangun, pengadaan, dan pemasangan sistem energi terbarukan, terutama tenaga surya, di Indonesia sejak 2004."
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-indo-matra-lestari/",
+    "lokasi": "https://iml.co.id/",
+    "tahun_berdiri": "https://iml.co.id/",
+    "deskripsi": "https://aesi.or.id/anggota/pt-indo-matra-lestari/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_e0ca80d46a",
+   "isi": {
+    "situs": "https://www.solar-radiance.co.id/en",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2022,
+    "deskripsi": "Solar Radiance adalah perusahaan patungan Masdar dan PT Mitrabara Adiperdana yang menyediakan PLTS bagi pelanggan komersial dan industri di Indonesia."
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-masdar-mitra-solar-radiance/",
+    "lokasi": "https://aesi.or.id/anggota/pt-masdar-mitra-solar-radiance/",
+    "tahun_berdiri": "https://masdar.ae/en/news/newsroom/masdar-and-mitrabara-form-solar-radiance",
+    "deskripsi": "https://masdar.ae/en/news/newsroom/masdar-and-mitrabara-form-solar-radiance"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_ef000fe4",
+   "isi": {
+    "deskripsi": "PT Puncak Jaya Solusindo di Tangerang Selatan membuat mesin penyaring dan pemilah sampah yang tercatat bersertifikat Tingkat Komponen Dalam Negeri."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=Puncak%20Jaya%20Solusindo"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_d6f7fcab42",
+   "isi": {
+    "tahun_berdiri": 1992,
+    "deskripsi": "PT Minahasa Permai Resort Development adalah anak usaha Sintesa Group yang mengembangkan kawasan wisata di Teluk Pulisan, Likupang, Sulawesi Utara."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://sintesagroup.com/pt-minahasa-permai-resort-development",
+    "deskripsi": "https://sintesagroup.com/pt-minahasa-permai-resort-development"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_43cfaca072",
+   "isi": {
+    "lokasi": {
+     "kota": "Stuttgart (Jerman)"
+    },
+    "tahun_berdiri": 1959,
+    "deskripsi": "LAPP adalah produsen kabel dan teknologi sambungan asal Jerman; di Indonesia, PT JJ-Lapp tercatat sebagai anggota AESI dengan layanan solusi PLTS."
+   },
+   "sumber": {
+    "lokasi": "https://e.lapp.com/in/company/about-us/history",
+    "tahun_berdiri": "https://e.lapp.com/in/company/about-us/history",
+    "deskripsi": "https://aesi.or.id/anggota/pt-jj-lapp-indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_2c27d00604",
+   "isi": {
+    "deskripsi": "Unit kajian energi Universitas Indonesia yang berawal dari Pusat Pengkajian Energi, didirikan pada 1994 sebagai wadah para peminat studi energi."
+   },
+   "sumber": {
+    "deskripsi": "https://energy.eng.ui.ac.id/history/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_4c271cb5c5",
+   "isi": {
+    "deskripsi": "PT Permata Hijau Palm Oleo merupakan bagian dari Permata Hijau Group, kelompok usaha sawit terintegrasi yang produknya antara lain biodiesel dan oleokimia."
+   },
+   "sumber": {
+    "deskripsi": "https://emitennews.com/news/ini-profil-tiga-perusahaan-sawit-yang-ditangkap-karena-ekspor-bahan-baku-minyak-goreng"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_ef20787d46",
+   "isi": {
+    "deskripsi": "Vena Energy, sebelumnya bernama Equis Energy, adalah produsen listrik independen energi terbarukan di Asia Pasifik yang berkantor pusat di Singapura."
+   },
+   "sumber": {
+    "deskripsi": "https://www.pv-magazine-australia.com/press-releases/equis-energy-announced-corporate-name-change-to-vena-energy/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_0430061f85",
+   "isi": {
+    "situs": "https://www.listrindo.com/",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "deskripsi": "PT Cikarang Listrindo adalah produsen listrik swasta yang memasok kawasan industri Cikarang dan menggunakan biomassa untuk mengurangi batu bara di PLTU Babelan."
+   },
+   "sumber": {
+    "situs": "https://www.listrindo.com/en/",
+    "lokasi": "https://www.listrindo.com/en/",
+    "deskripsi": "https://www.listrindo.com/en/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_5473168b99",
+   "isi": {
+    "lokasi": {
+     "kota": "Washington, D.C. (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1934,
+    "deskripsi": "Bank Ekspor-Impor Amerika Serikat adalah lembaga pembiayaan milik pemerintah Amerika Serikat yang mendukung ekspor barang dan jasa dari negara tersebut."
+   },
+   "sumber": {
+    "lokasi": "https://www.exim.gov/about",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Export%E2%80%93Import_Bank_of_the_United_States",
+    "deskripsi": "https://en.wikipedia.org/wiki/Export%E2%80%93Import_Bank_of_the_United_States"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_98df522cd8",
+   "isi": {
+    "deskripsi": "BDx mengembangkan dan mengoperasikan pusat data di Asia Pasifik, termasuk beberapa lokasi di Indonesia seperti Jakarta, Tangerang, Jatiluhur, dan Karawang."
+   },
+   "sumber": {
+    "deskripsi": "https://www.bdxworld.com/about/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_df52dd9f61",
+   "isi": {
+    "situs": "https://www.astronergy.com/",
+    "lokasi": {
+     "kota": "Haining (Tiongkok)"
+    },
+    "tahun_berdiri": 2006,
+    "deskripsi": "Astronergy adalah produsen sel dan modul surya asal Tiongkok bagian dari kelompok Chint, yang berfokus pada riset serta produksi panel berefisiensi tinggi."
+   },
+   "sumber": {
+    "situs": "https://www.astronergy.com/about-astronergy/",
+    "lokasi": "https://www.astronergy.com/contact-us/",
+    "tahun_berdiri": "https://www.astronergy.com/about-astronergy/",
+    "deskripsi": "https://www.astronergy.com/about-astronergy/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_553d02ab56",
+   "isi": {
+    "situs": "https://www.siemens.com/",
+    "lokasi": {
+     "kota": "Munich (Jerman)"
+    },
+    "tahun_berdiri": 1847,
+    "deskripsi": "Siemens adalah perusahaan teknologi asal Jerman yang berfokus pada otomasi industri, otomasi gedung, transportasi rel, dan teknologi kesehatan."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Siemens",
+    "lokasi": "https://en.wikipedia.org/wiki/Siemens",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Siemens",
+    "deskripsi": "https://en.wikipedia.org/wiki/Siemens"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_5938d6a581",
+   "isi": {
+    "deskripsi": "Dinas Energi dan Sumber Daya Mineral Provinsi Sumatera Selatan adalah perangkat daerah yang menangani urusan energi dan sumber daya mineral di provinsi tersebut."
+   },
+   "sumber": {
+    "deskripsi": "https://desdm.sumselprov.go.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_6347e2ad8b",
+   "isi": {
+    "situs": "https://atwsolar.com/",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "deskripsi": "ATW Solar adalah perusahaan energi surya di Indonesia yang menawarkan panel surya dan solusi listrik bersih untuk rumah, bisnis, serta industri."
+   },
+   "sumber": {
+    "situs": "https://atwsolar.com/",
+    "lokasi": "https://atwsolar.com/",
+    "deskripsi": "https://atwsolar.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_fa5d521131",
+   "isi": {
+    "deskripsi": "Alam Energy membantu pelanggan beralih ke energi bersih melalui PLTS di lokasi pelanggan, terutama PLTS atap untuk pasar komersial dan industri."
+   },
+   "sumber": {
+    "deskripsi": "https://alamenergy.co.id/about-us/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_145197e470",
+   "isi": {
+    "lokasi": {
+     "kota": "Tokyo (Jepang)"
+    },
+    "tahun_berdiri": 1917,
+    "deskripsi": "Mitsui E&S adalah perusahaan permesinan dan galangan kapal asal Jepang yang bergerak antara lain dalam mesin penggerak kapal dan sistem logistik."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Mitsui_E%26S",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Mitsui_E%26S",
+    "deskripsi": "https://en.wikipedia.org/wiki/Mitsui_E%26S"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_6352f2452e",
+   "isi": {
+    "lokasi": {
+     "kota": "Yokohama (Jepang)"
+    },
+    "tahun_berdiri": 2007,
+    "deskripsi": "AESC, sebelumnya Envision AESC, adalah produsen baterai lithium-ion asal Jepang untuk kendaraan listrik dan sistem penyimpanan energi."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Automotive_Energy_Supply_Corporation",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Automotive_Energy_Supply_Corporation",
+    "deskripsi": "https://en.wikipedia.org/wiki/Automotive_Energy_Supply_Corporation"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a5ce039e0e",
+   "isi": {
+    "deskripsi": "PT Bangun Palu Sulawesi Tengah terlibat dalam pengembangan Kawasan Ekonomi Khusus Palu dan meneken nota kesepahaman proyek baterai penyimpan energi serta hub LNG."
+   },
+   "sumber": {
+    "deskripsi": "https://katadata.co.id/berita/industri/6a0a964400d46/proyek-bess-dan-lng-hub-masuk-kek-palu-nilai-in"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_ea0965c54d",
+   "isi": {
+    "lokasi": {
+     "kota": "Hannover (Jerman)"
+    },
+    "tahun_berdiri": 1869,
+    "deskripsi": "TUV Nord adalah kelompok jasa teknik asal Jerman yang menyediakan pengujian, inspeksi, dan sertifikasi bagi industri di berbagai negara."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/T%C3%9CV_Nord",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/T%C3%9CV_Nord",
+    "deskripsi": "https://en.wikipedia.org/wiki/T%C3%9CV_Nord"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_8ad0a593f5",
+   "isi": {
+    "situs": "https://greenvolt.com/",
+    "lokasi": {
+     "kota": "Lisbon (Portugal)"
+    },
+    "deskripsi": "Greenvolt adalah kelompok energi terbarukan asal Portugal; di Indonesia, Greenvolt Power Indonesia membantu dunia usaha beralih ke energi bersih."
+   },
+   "sumber": {
+    "situs": "https://greenvolt.com/contacts/",
+    "lokasi": "https://greenvolt.com/contacts/",
+    "deskripsi": "https://aesi.or.id/anggota/pt-greenvolt-power-indonesia/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_c00dc8580a",
+   "isi": {
+    "deskripsi": "Dinas Energi dan Sumber Daya Mineral Provinsi Kepulauan Bangka Belitung adalah perangkat daerah yang menangani urusan energi dan pertambangan di provinsi tersebut."
+   },
+   "sumber": {
+    "deskripsi": "https://esdm.babelprov.go.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_79eb048bbd",
+   "isi": {
+    "tahun_berdiri": 2020,
+    "deskripsi": "PT Helio Synar Energi mengembangkan PLTS dan infrastruktur pengisian kendaraan listrik di Indonesia, termasuk untuk dukungan elektrifikasi transportasi umum."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://heliosynar.com/about-us/",
+    "deskripsi": "https://heliosynar.com/about-us/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_98da7xe7dc6",
+   "isi": {
+    "deskripsi": "Nusantara Tembesi Baru Energi adalah perusahaan patungan PLN Nusantara Renewables dan Batam Tirta Surya yang mengembangkan PLTS terapung Tembesi di Batam."
+   },
+   "sumber": {
+    "deskripsi": "https://industri.kontan.co.id/news/progres-plts-terapung-tembesi-di-batam-sudah-mencapai-74"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_727f78b7f5",
+   "isi": {
+    "lokasi": {
+     "kota": "Hangzhou (Tiongkok)"
+    },
+    "deskripsi": "Hangzhou First adalah perusahaan asal Tiongkok yang memproduksi bahan pelindung modul surya, seperti film enkapsulasi dan lembar belakang panel."
+   },
+   "sumber": {
+    "lokasi": "https://www.firstpvm.com/en",
+    "deskripsi": "https://www.firstpvm.com/en"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_bad1f1473c",
+   "isi": {
+    "lokasi": {
+     "kota": "Tokyo (Jepang)"
+    },
+    "tahun_berdiri": 1952,
+    "deskripsi": "J-Power atau Electric Power Development adalah perusahaan listrik asal Jepang yang didirikan sebagai badan pemerintah dan diprivatisasi serta melantai di bursa pada 2004."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Electric_Power_Development_Company",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Electric_Power_Development_Company",
+    "deskripsi": "https://en.wikipedia.org/wiki/Electric_Power_Development_Company"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_pjci_asosiasi",
+   "isi": {
+    "tahun_berdiri": 2015,
+    "deskripsi": "Perkumpulan Prakarsa Jaringan Cerdas Indonesia mendorong pengembangan jaringan listrik cerdas melalui diskusi dan kerja bersama pemerintah, industri, akademisi, serta komunitas."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://aseanenergy.org/articles/asean-centre-for-energy-ace-at-the-decagrid-symposium-celebrating-indonesias-smart-grid-achievements",
+    "deskripsi": "https://aseanenergy.org/articles/asean-centre-for-energy-ace-at-the-decagrid-symposium-celebrating-indonesias-smart-grid-achievements"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "su_a8dd3976",
+   "isi": {
+    "deskripsi": "WaterHub menyediakan stasiun isi ulang air minum berbasis kuota di ruang publik Indonesia untuk mengurangi sampah plastik dan emisi karbon."
+   },
+   "sumber": {
+    "deskripsi": "https://waterhub.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_2a538ae49a",
+   "isi": {
+    "lokasi": {
+     "kota": "Hong Kong (Tiongkok)"
+    },
+    "tahun_berdiri": 2008,
+    "deskripsi": "InfiniteEARTH adalah pengembang proyek konservasi asal Hong Kong yang dibentuk untuk menggarap cadangan keanekaragaman hayati Rimba Raya di Kalimantan Tengah."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/InfiniteEARTH",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/InfiniteEARTH",
+    "deskripsi": "https://en.wikipedia.org/wiki/InfiniteEARTH"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_7bdbd04e39",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura"
+    },
+    "deskripsi": "Equis Energy adalah pengembang energi terbarukan asal Singapura yang diakuisisi Global Infrastructure Partners pada 2018 lalu berganti nama menjadi Vena Energy."
+   },
+   "sumber": {
+    "lokasi": "https://www.pv-magazine-australia.com/press-releases/equis-energy-announced-corporate-name-change-to-vena-energy/",
+    "deskripsi": "https://www.pv-magazine-australia.com/press-releases/equis-energy-announced-corporate-name-change-to-vena-energy/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_bce3927f4a",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura"
+    },
+    "deskripsi": "UPC Renewables adalah pengembang pembangkit angin dan surya yang berkantor pusat di Singapura, antara lain menggarap PLTB Sidrap di Sulawesi Selatan."
+   },
+   "sumber": {
+    "lokasi": "https://upcrenewables.com/",
+    "deskripsi": "https://www.acenrenewables.com/2017/01/ayala-invests-in-indonesia-wind-farm-project/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_fbdc00f0a0",
+   "isi": {
+    "lokasi": {
+     "kota": "Vevey (Swiss)"
+    },
+    "tahun_berdiri": 1866,
+    "deskripsi": "Nestle adalah perusahaan makanan dan minuman multinasional asal Swiss yang berkantor pusat di Vevey dan beroperasi di banyak negara."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Nestl%C3%A9",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Nestl%C3%A9",
+    "deskripsi": "https://en.wikipedia.org/wiki/Nestl%C3%A9"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_ec6d8569f9",
+   "isi": {
+    "deskripsi": "Inpex adalah perusahaan minyak dan gas asal Jepang yang juga ikut dalam proyek panas bumi Sarulla di Sumatera Utara, Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://www.inpex.com/english/business/project/sarulla.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_0df9b8a888",
+   "isi": {
+    "situs": "https://www.msig.co.id/",
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 1975,
+    "deskripsi": "PT Asuransi MSIG Indonesia adalah perusahaan asuransi umum bagian dari MS&AD Insurance Group asal Jepang yang melayani nasabah perorangan dan korporasi."
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-asuransi-msig-indonesia-2/",
+    "lokasi": "https://www.msig.co.id/sites/msig_id/files/2021-02/MSIG_Company_Profile_2020.pdf",
+    "tahun_berdiri": "https://www.msig.co.id/sites/msig_id/files/2021-02/MSIG_Company_Profile_2020.pdf",
+    "deskripsi": "https://aesi.or.id/anggota/pt-asuransi-msig-indonesia-2/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_b1c52ad7b0",
+   "isi": {
+    "tahun_berdiri": 1957,
+    "deskripsi": "PT Pertamina (Persero) adalah badan usaha milik negara di bidang minyak dan gas yang berkantor pusat di Jakarta."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://id.wikipedia.org/wiki/Pertamina",
+    "deskripsi": "https://en.wikipedia.org/wiki/Pertamina"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_1fabef51",
+   "isi": {
+    "deskripsi": "PT Indosun Karya Maju di Kota Tangerang menyediakan produk dan sistem tenaga surya, antara lain panel surya, inverter, dan lampu penerangan jalan."
+   },
+   "sumber": {
+    "deskripsi": "https://www.indosun.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_2acc58947a",
+   "isi": {
+    "situs": "https://www.ifc.org/",
+    "lokasi": {
+     "kota": "Washington, D.C. (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1956,
+    "deskripsi": "International Finance Corporation adalah lembaga anggota Kelompok Bank Dunia yang membiayai dan memberi nasihat bagi sektor swasta di negara berkembang."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/International_Finance_Corporation",
+    "lokasi": "https://en.wikipedia.org/wiki/International_Finance_Corporation",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/International_Finance_Corporation",
+    "deskripsi": "https://en.wikipedia.org/wiki/International_Finance_Corporation"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_46452x4745",
+   "isi": {
+    "lokasi": {
+     "kota": "Irving (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1925,
+    "deskripsi": "Caterpillar adalah produsen asal Amerika Serikat yang membuat alat berat konstruksi dan pertambangan serta berbagai peralatan teknik lainnya."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Caterpillar_Inc.",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Caterpillar_Inc.",
+    "deskripsi": "https://en.wikipedia.org/wiki/Caterpillar_Inc."
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_d260771935",
+   "isi": {
+    "tahun_berdiri": 2011,
+    "deskripsi": "Seraphim adalah produsen modul surya yang meneliti, mengembangkan, membuat, dan menjual produk fotovoltaik sejak 2011."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.seraphim-energy.com/",
+    "deskripsi": "https://www.seraphim-energy.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_8d7c565560",
+   "isi": {
+    "deskripsi": "Sarulla Operations adalah pengelola proyek panas bumi Sarulla di Sumatera Utara yang dimiliki konsorsium, antara lain Medco, Itochu, Kyushu, Inpex, dan Ormat."
+   },
+   "sumber": {
+    "deskripsi": "https://www.inpex.com/english/business/project/sarulla.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_0cbcc8e8b6",
+   "isi": {
+    "tahun_berdiri": 1953,
+    "deskripsi": "LPEM adalah lembaga riset di Fakultas Ekonomi dan Bisnis Universitas Indonesia yang mengerjakan penelitian kebijakan ekonomi serta pendidikan dan pelatihan."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://lpem.org/about-us-tentang-kami/",
+    "deskripsi": "https://lpem.org/about-us-tentang-kami/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_9248dae6ff",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2006,
+    "deskripsi": "Korindo Wind adalah merek menara turbin angin dari Korindo, kelompok usaha asal Indonesia, yang dipasarkan antara lain ke Amerika Utara."
+   },
+   "sumber": {
+    "lokasi": "https://www.korindo.co.id/group-profile/",
+    "tahun_berdiri": "https://www.windtech-international.com/company-news/korindo-begins-marketing-towers-as-korindo-wind-in-north-america",
+    "deskripsi": "https://www.windtech-international.com/company-news/korindo-begins-marketing-towers-as-korindo-wind-in-north-america"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  }
+ ]
+}

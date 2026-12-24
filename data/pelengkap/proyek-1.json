@@ -1,0 +1,713 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0327",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=622"
+   }
+  },
+  {
+   "id": "pj_0305",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=720"
+   }
+  },
+  {
+   "id": "pj_0306",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=720"
+   }
+  },
+  {
+   "id": "pj_0285",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=851"
+   }
+  },
+  {
+   "id": "pj_0390",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=622"
+   }
+  },
+  {
+   "id": "pj_0176",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1039"
+   }
+  },
+  {
+   "id": "pj_0177",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -3.3,
+    "lng": 121.0,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1039",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Kolaka_Utara",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Kolaka_Utara",
+    "presisi": "https://ejurnal.itenas.ac.id/index.php/rekaelkomika/article/download/118/103"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0178",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1039"
+   }
+  },
+  {
+   "id": "pj_0261",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": 0.75,
+    "lng": 124.08333,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=963",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Bolaang_Mongondow",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Bolaang_Mongondow",
+    "presisi": "https://esdm.go.id/id/media-center/arsip-berita/mengenal-pltp-di-indonesia-3-pltp-tompaso-dan-pltp-kotamobagu-siap-beroperasi-2012"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0352",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=781"
+   }
+  },
+  {
+   "id": "pj_0356",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=803"
+   }
+  },
+  {
+   "id": "pj_0376",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -10.757917,
+    "lng": 123.062583,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1177",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Rote_Ndao",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Rote_Ndao",
+    "presisi": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1177"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0379",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Papua Barat",
+    "lat": -0.86,
+    "lng": 134.06,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1144",
+    "prov": "https://id.wikipedia.org/wiki/Kabupaten_Manokwari",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Manokwari",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Manokwari",
+    "presisi": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1144"
+   },
+   "ganti": [
+    "presisi"
+   ]
+  },
+  {
+   "id": "rp_9836157b",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=662"
+   }
+  },
+  {
+   "id": "rp_ec40f20c",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Papua Pegunungan",
+    "lat": -4.08333,
+    "lng": 139.08333,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1122",
+    "prov": "https://id.wikipedia.org/wiki/Kabupaten_Jayawijaya",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Jayawijaya",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Jayawijaya",
+    "presisi": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1122"
+   },
+   "ganti": [
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0150",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Papua",
+    "lat": -0.7,
+    "lng": 135.6,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1121",
+    "prov": "https://id.wikipedia.org/wiki/Kabupaten_Supiori",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Supiori",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Supiori",
+    "presisi": "https://industri.kontan.co.id/news/pln-membangun-pembangkit-listrik-tenaga-minihidro-12-mw-di-supiori-papua"
+   },
+   "ganti": [
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0173",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=980"
+   }
+  },
+  {
+   "id": "pj_0310",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": 0.48056,
+    "lng": 128.25,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1097",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Tengah",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Tengah",
+    "presisi": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1097"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0319",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1176"
+   }
+  },
+  {
+   "id": "pj_0244",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Geo Dipa Energi (Persero)",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -7.206305,
+    "lng": 109.827148,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://industri.kontan.co.id/news/geo-dipa-energi-mulai-pembangunan-pltp-dieng-unit-2-kapasitas-55-mw",
+    "lat": "https://id.wikipedia.org/wiki/Batur,_Banjarnegara",
+    "lng": "https://id.wikipedia.org/wiki/Batur,_Banjarnegara",
+    "presisi": "https://id.wikipedia.org/wiki/Batur,_Banjarnegara"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0271",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Pertamina Geothermal Energy Tbk",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.jawapos.com/energi/2604180024/pge-bidik-pltp-lumut-balai-unit-4-beroperasi-2032-tambah-kapasitas-jadi-220-mw"
+   }
+  },
+  {
+   "id": "pj_0069",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Kanz Sapta Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -3.671227,
+    "lng": 102.387562,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://listrikindonesia.com/detail/16866/transisi-energi-presiden-prabowo-diakselerasi-pln-gandeng-swasta-hadirkan-pltm-kanzy-3",
+    "lat": "https://www.openstreetmap.org/relation/16196020",
+    "lng": "https://www.openstreetmap.org/relation/16196020",
+    "presisi": "https://listrikindonesia.com/detail/16866/transisi-energi-presiden-prabowo-diakselerasi-pln-gandeng-swasta-hadirkan-pltm-kanzy-3"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0186",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Bayang Nyalo Hidro",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -1.35,
+    "lng": 100.567,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.esdm.go.id/en/media-center/news-archives/smi-bayang-nyalo-hidro-sign-financing-agreement-for-mini-hydro-power-plant",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Pesisir_Selatan",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Pesisir_Selatan",
+    "presisi": "https://www.esdm.go.id/en/media-center/news-archives/smi-bayang-nyalo-hidro-sign-financing-agreement-for-mini-hydro-power-plant"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0209",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Terregra Asia Energy Tbk",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://emitennews.com/news/bangun-7-proyek-pembangkit-listrik-terregra-asia-tgra-siapkan-investasi-rp1238-triliun"
+   }
+  },
+  {
+   "id": "pj_0059",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Brantas Energi",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "lat": -8.2,
+    "lng": 114.95,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://www.detik.com/bali/bisnis/d-7232615/inggris-hibah-rp-3-7-miliar-untuk-proyek-pltmh-titab-di-buleleng",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Buleleng",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Buleleng",
+    "presisi": "https://www.detik.com/bali/bisnis/d-7232615/inggris-hibah-rp-3-7-miliar-untuk-proyek-pltmh-titab-di-buleleng"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0378",
+   "isi": {
+    "pemilik": {
+     "nama": "PLN",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    },
+    "prov": "Kepulauan Bangka Belitung",
+    "lat": -2.87,
+    "lng": 107.7,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "pemilik": "https://investortrust.id/business/114781/plts-78-kwp-pln-bikin-pulau-rengit-nikmati-listrik-24-jam",
+    "prov": "https://investortrust.id/business/114781/plts-78-kwp-pln-bikin-pulau-rengit-nikmati-listrik-24-jam",
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Belitung",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Belitung",
+    "presisi": "https://investortrust.id/business/114781/plts-78-kwp-pln-bikin-pulau-rengit-nikmati-listrik-24-jam"
+   },
+   "ganti": [
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0278",
+   "isi": {
+    "prov": "Papua Pegunungan"
+   },
+   "sumber": {
+    "prov": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1121"
+   }
+  },
+  {
+   "id": "pj_0075",
+   "isi": {
+    "prov": "Jawa Tengah"
+   },
+   "sumber": {
+    "prov": "https://id.wikipedia.org/wiki/Pembangkit_Listrik_Tenaga_Air_Tulis"
+   }
+  },
+  {
+   "id": "pj_0138",
+   "isi": {
+    "prov": "Jawa Tengah"
+   },
+   "sumber": {
+    "prov": "https://ceb.wikipedia.org/wiki/Bendung_Pejengkolan"
+   }
+  },
+  {
+   "id": "gem-geothermal-L100001025884",
+   "isi": {
+    "prov": "Nusa Tenggara Barat"
+   },
+   "sumber": {
+    "prov": "https://www.thinkgeoenergy.com/exploration-ongoing-to-develop-huu-daha-geothermal-site-to-power-mining-operations-in-indonesia/"
+   }
+  },
+  {
+   "id": "pjb_013",
+   "isi": {
+    "mw": 55,
+    "cod_rencana": 2027
+   },
+   "sumber": {
+    "mw": "https://infobanknews.com/pltp-patuha-unit-2-siap-beroperasi-pada-2027/",
+    "cod_rencana": "https://infobanknews.com/pltp-patuha-unit-2-siap-beroperasi-pada-2027/"
+   }
+  },
+  {
+   "id": "pj_0292",
+   "isi": {
+    "mw": 1000,
+    "cod_rencana": 2033
+   },
+   "sumber": {
+    "mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=915",
+    "cod_rencana": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=915"
+   }
+  },
+  {
+   "id": "wkp25_danau_ranau",
+   "isi": {
+    "cod_rencana": 2033
+   },
+   "sumber": {
+    "cod_rencana": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=700"
+   }
+  },
+  {
+   "id": "pj_0336",
+   "isi": {
+    "lat": -6.856389,
+    "lng": 108.094722,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Waduk_Jatigede",
+    "lng": "https://id.wikipedia.org/wiki/Waduk_Jatigede",
+    "presisi": "https://katadata.co.id/berita/energi/6a8d7b860157a/14-plts-dibangun-target-hemat-apbn-rp-4-6-triliun-tiap-tahun"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0341",
+   "isi": {
+    "lat": -8.1144,
+    "lng": 114.3294,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kalipuro,_Banyuwangi",
+    "lng": "https://id.wikipedia.org/wiki/Kalipuro,_Banyuwangi",
+    "presisi": "https://infopublik.id/kategori/nusantara/985773/proyek-plts-nasional-masuk-banyuwangi-kapasitasnya-1302-mwp"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0160",
+   "isi": {
+    "lat": -3.8,
+    "lng": 119.6,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Pinrang",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Pinrang",
+    "presisi": "https://www.detik.com/sulsel/berita/d-7063293/plta-bakaru-malea-perlahan-pulih-listrik-di-makassar-berangsur-normal"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0185",
+   "isi": {
+    "lat": -0.16593,
+    "lng": 100.304142,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Palupuh,_Agam",
+    "lng": "https://id.wikipedia.org/wiki/Palupuh,_Agam",
+    "presisi": "https://padek.jawapos.com/sumbar/2363750891/pln-tanam-1800-pohon-dorong-electrifying-agriculture-di-sumbar"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0103",
+   "isi": {
+    "lat": -7.425,
+    "lng": 109.23,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Banyumas",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Banyumas",
+    "presisi": "https://nasional.kontan.co.id/news/tender-pltmh-dua-bendungan-telah-dapat-pemenang"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "wkp25_cisurupan_kertasari",
+   "isi": {
+    "lat": -7.19192,
+    "lng": 107.676953,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kertasari,_Bandung",
+    "lng": "https://id.wikipedia.org/wiki/Kertasari,_Bandung",
+    "presisi": "https://id.wikipedia.org/wiki/Kertasari,_Bandung"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0309",
+   "isi": {
+    "lat": 1.7319,
+    "lng": 128.0078,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Utara",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Utara",
+    "presisi": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1096"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  },
+  {
+   "id": "pj_0027",
+   "isi": {
+    "lat": -3.25983,
+    "lng": 127.10289,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Buru",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Buru",
+    "presisi": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=1077"
+   },
+   "ganti": [
+    "lat",
+    "lng",
+    "presisi"
+   ]
+  }
+ ]
+}

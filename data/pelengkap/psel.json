@@ -1,0 +1,390 @@
+{
+ "berkas": "psel.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "psel_pj_0038",
+   "isi": {
+    "kapasitas_mw": [
+     30
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 3000000000000,
+      "satuan": "IDR",
+      "catatan": "perkiraan sekitar Rp3 triliun"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_mw": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
+    "nilai_investasi": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027"
+   }
+  },
+  {
+   "id": "psel_pj_0044",
+   "isi": {
+    "kapasitas_mw": [
+     27.4
+    ],
+    "pengembang": [
+     {
+      "nama": "PT Wangneng Bekasi Environment Nusantara",
+      "organisasi_id": null,
+      "catatan": "perusahaan pengembang proyek"
+     }
+    ],
+    "cod_target": [
+     2027
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 3000000000000,
+      "satuan": "IDR",
+      "catatan": "perkiraan sekitar Rp3 triliun"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_mw": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
+    "pengembang": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
+    "cod_target": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
+    "nilai_investasi": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027"
+   }
+  },
+  {
+   "id": "psel_pjb_001",
+   "isi": {
+    "kapasitas_mw": [
+     28.9
+    ],
+    "cod_target": [
+     2027
+    ]
+   },
+   "sumber": {
+    "kapasitas_mw": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
+    "cod_target": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027"
+   }
+  },
+  {
+   "id": "psel_pj_0040",
+   "isi": {
+    "kapasitas_mw": [
+     25
+    ],
+    "teknologi": "Insinerator moving grate",
+    "pengembang": [
+     {
+      "nama": "PT Indoplas Energi Hijau",
+      "organisasi_id": null,
+      "catatan": "konsorsium bersama China Tianying, pemenang lelang 2025; skema dapat berubah mengikuti Perpres 109/2025"
+     }
+    ],
+    "penyedia_teknologi": [
+     {
+      "pemasok_id": null,
+      "nama": "China Tianying",
+      "peran": "mitra konsorsium pemenang lelang"
+     }
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 2600000000000,
+      "satuan": "IDR",
+      "catatan": "sekitar Rp2,6 triliun"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_mw": "https://industri.kontan.co.id/news/astrindo-bipi-garap-bisnis-sampah-psel-lampung-raya-ditargetkan-cod-oktober-2028",
+    "teknologi": "https://listrikindonesia.com/detail/16550/pemkot-tangsel-dan-maharaksa-mantapkan-kolaborasi-strategis-bangun-psel-tpa-cipeucang",
+    "pengembang": "https://listrikindonesia.com/detail/16550/pemkot-tangsel-dan-maharaksa-mantapkan-kolaborasi-strategis-bangun-psel-tpa-cipeucang",
+    "penyedia_teknologi": "https://listrikindonesia.com/detail/16550/pemkot-tangsel-dan-maharaksa-mantapkan-kolaborasi-strategis-bangun-psel-tpa-cipeucang",
+    "nilai_investasi": "https://listrikindonesia.com/detail/16255/proyek-maharaksa-biru-energi-dan-mitra-tiongkok-olah-sampah-jadi-listrik-di-tangsel"
+   }
+  },
+  {
+   "id": "psel_pj_0046",
+   "isi": {
+    "kapasitas_ton_hari": [
+     100
+    ],
+    "kapasitas_mw": [
+     0.7
+    ],
+    "teknologi": "Insinerator",
+    "pengembang": [
+     {
+      "nama": "Badan Riset dan Inovasi Nasional (BRIN)",
+      "organisasi_id": null,
+      "catatan": "fasilitas percontohan yang dimulai BPPT bersama Pemerintah Provinsi DKI Jakarta"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_ton_hari": "https://ecobiz.asia/brin-kembangkan-pilot-pltsa-merah-putih-olah-sampah-jadi-energi-hingga-80/",
+    "kapasitas_mw": "https://ecobiz.asia/brin-kembangkan-pilot-pltsa-merah-putih-olah-sampah-jadi-energi-hingga-80/",
+    "teknologi": "https://ecobiz.asia/brin-kembangkan-pilot-pltsa-merah-putih-olah-sampah-jadi-energi-hingga-80/",
+    "pengembang": "https://ecobiz.asia/brin-kembangkan-pilot-pltsa-merah-putih-olah-sampah-jadi-energi-hingga-80/"
+   }
+  },
+  {
+   "id": "psel_pj_0049",
+   "isi": {
+    "kapasitas_ton_hari": [
+     545
+    ],
+    "teknologi": "Gasifikasi",
+    "pengembang": [
+     {
+      "nama": "PT Solo Citra Metro Plasma Power",
+      "organisasi_id": null,
+      "catatan": "operator fasilitas"
+     }
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 300000000000,
+      "satuan": "IDR",
+      "catatan": "sekitar Rp300 miliar"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_ton_hari": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+    "teknologi": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+    "pengembang": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi",
+    "nilai_investasi": "https://www.cnnindonesia.com/ekonomi/20231031081324-85-1017954/pltsa-putri-cempo-solo-resmi-beroperasi"
+   }
+  },
+  {
+   "id": "psel_pj_0051",
+   "isi": {
+    "teknologi": "Gasifikasi dan pembangkit gas dari timbunan sampah",
+    "nilai_investasi": [
+     {
+      "nilai": 49860000,
+      "satuan": "USD",
+      "catatan": "investasi pembangunan"
+     }
+    ]
+   },
+   "sumber": {
+    "teknologi": "https://www.kabarbursa.com/ekonomi-hijau/energi-sampah-di-tpa-benowo-disebut-jadi-contoh-pengelolaan-limbah-di-indonesia",
+    "nilai_investasi": "https://www.kabarbursa.com/ekonomi-hijau/energi-sampah-di-tpa-benowo-disebut-jadi-contoh-pengelolaan-limbah-di-indonesia"
+   }
+  },
+  {
+   "id": "psel_pj_0054",
+   "isi": {
+    "teknologi": "Insinerator moving grate",
+    "penyedia_teknologi": [
+     {
+      "pemasok_id": null,
+      "nama": "China Power Engineering Consulting Group",
+      "peran": "kontraktor EPC"
+     }
+    ]
+   },
+   "sumber": {
+    "teknologi": "https://kemenlh.go.id/news/detail/segera-rampung-menteri-lh-cek-progres-proyek-sampah-jadi-listrik-di-palembang",
+    "penyedia_teknologi": "https://www.iea.org/reports/chinas-official-energy-finance-in-emerging-and-developing-economies/case-7-palembang-waste-to-energy-plant"
+   }
+  },
+  {
+   "id": "psel_pj_0047",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 141000000,
+      "satuan": "USD",
+      "catatan": "perkiraan belanja modal"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik"
+   }
+  },
+  {
+   "id": "psel_pjb_003",
+   "isi": {
+    "kapasitas_ton_hari": [
+     1700
+    ],
+    "cod_target": [
+     2029
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 213000000,
+      "satuan": "USD",
+      "catatan": "perkiraan belanja modal"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_ton_hari": "https://insight.kontan.co.id/news/danantara-garap-8-proyek-waste-to-energy-simak-peluang-cdia-bipi-bnbr-dan-oasa",
+    "cod_target": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik",
+    "nilai_investasi": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik"
+   }
+  },
+  {
+   "id": "psel_pjb_005",
+   "isi": {
+    "kapasitas_ton_hari": [
+     1167
+    ],
+    "kapasitas_mw": [
+     20,
+     25
+    ],
+    "cod_target": [
+     2028
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 152000000,
+      "satuan": "USD",
+      "catatan": "perkiraan belanja modal"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_ton_hari": "https://industri.kontan.co.id/news/astrindo-bipi-garap-bisnis-sampah-psel-lampung-raya-ditargetkan-cod-oktober-2028",
+    "kapasitas_mw": "https://industri.kontan.co.id/news/astrindo-bipi-garap-bisnis-sampah-psel-lampung-raya-ditargetkan-cod-oktober-2028",
+    "cod_target": "https://industri.kontan.co.id/news/astrindo-bipi-garap-bisnis-sampah-psel-lampung-raya-ditargetkan-cod-oktober-2028",
+    "nilai_investasi": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik"
+   }
+  },
+  {
+   "id": "psel_pjb_006",
+   "isi": {
+    "kapasitas_ton_hari": [
+     1161
+    ],
+    "cod_target": [
+     2028,
+     2029
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 149000000,
+      "satuan": "USD",
+      "catatan": "perkiraan belanja modal"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_ton_hari": "https://www.jawapos.com/energi/2609080239/pembangunan-proyek-psel-serang-raya-dimulai-akhir-tahun-olah-1161-ton-sampah-per-hari",
+    "cod_target": "https://www.jawapos.com/energi/2609080239/pembangunan-proyek-psel-serang-raya-dimulai-akhir-tahun-olah-1161-ton-sampah-per-hari",
+    "nilai_investasi": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik"
+   }
+  },
+  {
+   "id": "psel_pjb_007",
+   "isi": {
+    "kapasitas_ton_hari": [
+     1100
+    ],
+    "cod_target": [
+     2029
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 139000000,
+      "satuan": "USD",
+      "catatan": "perkiraan belanja modal"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_ton_hari": "https://insight.kontan.co.id/news/danantara-garap-8-proyek-waste-to-energy-simak-peluang-cdia-bipi-bnbr-dan-oasa",
+    "cod_target": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik",
+    "nilai_investasi": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik"
+   }
+  },
+  {
+   "id": "psel_pjb_008",
+   "isi": {
+    "cod_target": [
+     2029
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 147000000,
+      "satuan": "USD",
+      "catatan": "perkiraan belanja modal"
+     }
+    ]
+   },
+   "sumber": {
+    "cod_target": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik",
+    "nilai_investasi": "https://listrikindonesia.com/detail/21518/investasi-rp25-triliun-untuk-proyek-sampah-jadi-listrik"
+   }
+  },
+  {
+   "id": "psel_pjb_002",
+   "isi": {
+    "kapasitas_mw": [
+     18,
+     20
+    ]
+   },
+   "sumber": {
+    "kapasitas_mw": "https://ecobiz.asia/investasi-rp3-triliun-masuk-psel-piyungan-ditargetkan-hasilkan-listrik-20-mw/"
+   }
+  },
+  {
+   "id": "psel_pj_0053",
+   "isi": {
+    "kapasitas_ton_hari": [
+     800
+    ],
+    "cod_target": [
+     2027
+    ]
+   },
+   "sumber": {
+    "kapasitas_ton_hari": "https://vivasulut.id/2026/04/13/minut-jadi-tuan-rumah-pembangunan-psel-manado-raya-joune-ganda-ambil-peran-strategis/",
+    "cod_target": "https://vivasulut.id/2026/04/13/minut-jadi-tuan-rumah-pembangunan-psel-manado-raya-joune-ganda-ambil-peran-strategis/"
+   }
+  },
+  {
+   "id": "psel_pj_0052",
+   "isi": {
+    "pengembang": [
+     {
+      "nama": "PT Sarana Utama Synergy",
+      "organisasi_id": null,
+      "catatan": "pemenang tender 2023; kelanjutan kontrak masih dibahas mengikuti Perpres 109/2025"
+     }
+    ],
+    "penyedia_teknologi": [
+     {
+      "pemasok_id": "en_8a41127c54",
+      "nama": "SUS Environment",
+      "peran": "pendukung konsorsium pemenang tender"
+     }
+    ],
+    "kapasitas_ton_hari": [
+     1000
+    ],
+    "nilai_investasi": [
+     {
+      "nilai": 3000000000000,
+      "satuan": "IDR",
+      "catatan": "sekitar Rp3 triliun"
+     }
+    ]
+   },
+   "sumber": {
+    "pengembang": "https://sulsel.idntimes.com/news/sulawesi-selatan/psel-makassar-bakal-dilelang-ulang-ikuti-skema-perpres-109-2025-00-ghkwk-729gzj",
+    "penyedia_teknologi": "https://sulsel.idntimes.com/news/sulawesi-selatan/psel-makassar-bakal-dilelang-ulang-ikuti-skema-perpres-109-2025-00-ghkwk-729gzj",
+    "kapasitas_ton_hari": "https://www.cnnindonesia.com/ekonomi/20260508132200-532-1356509/purbaya-sentil-proyek-psel-makassar-kusut-pantes-enggak-jalan/amp",
+    "nilai_investasi": "https://sulsel.suara.com/read/2026/05/07/190308/breaking-news-lokasi-psel-makassar-tetap-di-tamalanrea-purbaya-presiden-mau-cepat"
+   }
+  }
+ ]
+}

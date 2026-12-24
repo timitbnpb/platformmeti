@@ -1,0 +1,102 @@
+{
+ "berkas": "hilirisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "smi-imip",
+   "isi": {
+    "kapasitas": {
+     "nilai": 300000,
+     "satuan": "ton NPI/tahun",
+     "jenis": "terpasang",
+     "ket": "Kapasitas smelter NPI menurut pemberitaan 2020"
+    }
+   },
+   "sumber": {
+    "kapasitas": "https://www.cnbcindonesia.com/news/20201013135417-4-193956/bermula-dari-taruhan-ini-cerita-soal-smelter-nikel-morowali"
+   }
+  },
+  {
+   "id": "gni-morut",
+   "isi": {
+    "kapasitas": {
+     "nilai": 1800000,
+     "satuan": "ton NPI/tahun",
+     "jenis": "terpasang",
+     "ket": "Kadar nikel 10 sampai 12 persen"
+    }
+   },
+   "sumber": {
+    "kapasitas": "https://katadata.co.id/berita/industri/63c63c2d05f49/smelter-pt-gni-morowali-olah-21-juta-ton-bijih-nikel-diekspor-ke-cina"
+   }
+  },
+  {
+   "id": "vdni-konawe",
+   "isi": {
+    "kapasitas": {
+     "nilai": 800000,
+     "satuan": "ton NPI/tahun",
+     "jenis": "terpasang",
+     "ket": "Kapasitas 15 tungku VDNI menurut Kemenperin (2019); belum termasuk Obsidian"
+    }
+   },
+   "sumber": {
+    "kapasitas": "https://kemenperin.go.id/artikel/20345/Industri-Smelter-Nikel-Senilai-USD-1-Miliar-Beroperasi-di-Konawe"
+   }
+  },
+  {
+   "id": "nanshan-bintan",
+   "isi": {
+    "kapasitas": {
+     "nilai": 4000000,
+     "satuan": "ton alumina/tahun",
+     "jenis": "terpasang",
+     "ket": "Kapasitas desain setelah perluasan Desember 2025"
+    }
+   },
+   "sumber": {
+    "kapasitas": "https://en.nanshan.com.cn/News_1/189.html"
+   }
+  },
+  {
+   "id": "ptfi-manyar",
+   "isi": {
+    "ekspor_utama": [
+     "my",
+     "th",
+     "vn"
+    ],
+    "pembeli": [
+     {
+      "nama": "Pembeli katoda di Malaysia",
+      "iso": "my"
+     },
+     {
+      "nama": "Pembeli katoda di Thailand",
+      "iso": "th"
+     },
+     {
+      "nama": "Pembeli katoda di Vietnam",
+      "iso": "vn"
+     }
+    ]
+   },
+   "sumber": {
+    "ekspor_utama": "https://www.bloombergtechnoz.com/detail-news/87384/freeport-sebut-pembeli-katoda-tembaga-domestik-masih-minim",
+    "pembeli": "https://www.bloombergtechnoz.com/detail-news/87384/freeport-sebut-pembeli-katoda-tembaga-domestik-masih-minim"
+   }
+  },
+  {
+   "id": "hli-karawang",
+   "isi": {
+    "ekspor_utama": [
+     "kr",
+     "in"
+    ]
+   },
+   "sumber": {
+    "ekspor_utama": "https://www.thejakartapost.com/business/2024/02/29/indonesias-first-ev-battery-cell-factory-to-begin-production-in-april"
+   }
+  }
+ ]
+}

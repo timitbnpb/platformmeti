@@ -13,7 +13,15 @@
    "perda": "3/2019",
    "judul": "PEDOMAN PENYUSUNAN RENCANA UMUM ENERGI DAERAH PROVINSI",
    "perda_id": "perda-b124395-3-2019",
-   "target": null,
+   "target": {
+    "ebt_2025_persen": 23,
+    "ebt_akhir": {
+     "tahun": 2050,
+     "persen": 31
+    },
+    "jenis": "ruen",
+    "catatan": "Target bauran energi keseluruhan menurut paparan Dinas ESDM NTB yang dikutip DPRD DIY; lampiran Perda 3/2019 tidak tersedia"
+   },
    "kutipan": "tak ada angka persentase: PDF hanya batang tubuh (lampiran RUED-P tidak ikut)",
    "realisasi": {
     "tahun": 2024,
@@ -27,7 +35,10 @@
    "sumber_url": "https://peraturan.bpk.go.id/Details/124395",
    "url_pdf": "https://peraturan.bpk.go.id/Download/115352/Perda%20Nomor%203%20Tahun%202019%20tentang%20RUED-dikompresi.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "resmi"
+   "tingkat_bukti": "resmi",
+   "sumber_isian": {
+    "target": "https://dprd-diy.jogjaprov.go.id/dprd-diy-dalami-energi-terbarukan-di-lombok-ntb/"
+   }
   },
   {
    "kode": "75",
@@ -202,7 +213,15 @@
    "perda": "7/2019",
    "judul": "Rencana Umum Energi Daerah Provinsi Bengkulu",
    "perda_id": "perda-b149415-7-2019",
-   "target": null,
+   "target": {
+    "ebt_2025_persen": 37,
+    "ebt_akhir": {
+     "tahun": 2050,
+     "persen": 52
+    },
+    "jenis": "pemodelan",
+    "catatan": "Hasil pemodelan bauran energi primer pada lampiran Perda 7/2019; porsi 2025 sama dengan porsi 2015"
+   },
    "kutipan": "tak ada sasaran persentase energi baru dan terbarukan daerah di teks (hanya mengutip target nasional)",
    "realisasi": {
     "tahun": 2024,
@@ -216,7 +235,10 @@
    "sumber_url": "https://peraturan.bpk.go.id/Details/149415",
    "url_pdf": "https://peraturan.bpk.go.id/Download/141455/Perda%202019-7%20Rencana%20Umum%20Energi%20Daerah.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "resmi"
+   "tingkat_bukti": "resmi",
+   "sumber_isian": {
+    "target": "https://peraturan.bpk.go.id/Download/141455/Perda%202019-7%20Rencana%20Umum%20Energi%20Daerah.pdf"
+   }
   },
   {
    "kode": "53",

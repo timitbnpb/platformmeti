@@ -32,6 +32,7 @@ const TOPIK = [
 
 const TOPIK_DALAM = new Set(["surya", "bayu", "panas-bumi", "hidro"]);
 const proyek = baca("proyek").baris, org = baca("organisasi").baris, reg = baca("regulasi").baris, inov = baca("inovasi").inovasi;
+const ADA_PROFIL = new Set(org.map((o) => o.id));   // pusat studi tanpa profil ditautkan ke webnya
 const berita = baca("berita").baris, kal = baca("kalender").baris, pus = baca("pustaka").baris, pakar = baca("pakar_riset"), studi = baca("pusat_studi"), riset = baca("riset");
 const sama = (a, b) => (a || []).some((x) => b.includes(x));
 const urut = (a, f, arah = -1) => [...a].sort((x, y) => (f(x) > f(y) ? arah : f(x) < f(y) ? -arah : 0));
@@ -66,7 +67,7 @@ const rinci = {
   acara: (k) => ({ id: k.id, slug: k.slug || null, judul: k.judul, tanggal: k.tanggal, mitra: k.mitra, jenis: k.jenis, url: k.sumber?.[0]?.url || null, diperiksa: k.sumber?.[0]?.tanggal_periksa || null }),
   pustaka: (p) => ({ id: p.id, judul: p.judul, jenis: p.jenis, penerbit: p.penerbit, tanggal: String(p.tanggal || ""), ringkasan: (p.ringkasan || "").slice(0, 260) }),
   pakar: (p) => ({ id: p.id, nama: p.nama, kampus: p.kampus, prov: p.prov, karya: p.karya, url: p.sumber_url, diperiksa: p.tanggal_periksa }),
-  studi: (s) => ({ id: s.id, nama: s.nama, singkatan: s.singkatan, kota: s.kota, web: s.web, logo: s.logo || null, diperiksa: s.diperiksa }),
+  studi: (s) => ({ id: s.id, nama: s.nama, singkatan: s.singkatan, kota: s.kota, web: s.web, logo: s.logo || null, diperiksa: s.diperiksa, ...(ADA_PROFIL.has(s.id) ? {} : { profil: false }) }),
   riset: (r) => ({ id: r.id, judul: r.judul, penulis: (r.penulis || []).slice(0, 3), jurnal: r.jurnal, tahun: r.tahun, sitasi: r.sitasi, url: r.doi ? "https://doi.org/" + r.doi : r.sumber_url, diperiksa: r.tanggal_periksa }),
 };
 

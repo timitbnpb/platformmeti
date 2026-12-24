@@ -24088,5 +24088,8 @@
  "kdt.kol.n": "Count",
  "kdt.kol.tgl": "Date",
  "pj.p.ipp.pendek": "Private (IPP)",
- "pj.p.pln.pendek": "PLN"
+ "pj.p.pln.pendek": "PLN",
+ "brt.t.terbaru": "Latest",
+ "brt.t.analisis": "News analysis",
+ "brt.t.semua": "All news"
 }

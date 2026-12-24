@@ -1,0 +1,735 @@
+{
+ "berkas": "orang.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "o_01edfd91a7",
+   "isi": {
+    "ringkasan": "Edwin Nugraha Putra adalah Direktur Teknologi, Engineering, dan Keberlanjutan PLN sejak Juni 2026. Sebelumnya ia memimpin perencanaan sistem ketenagalistrikan PLN dan menjadi Direktur Utama PLN Indonesia Power pada 2022 sampai 2025."
+   },
+   "sumber": {
+    "ringkasan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_049a6d113f",
+   "isi": {
+    "ringkasan": "Ryo Ogawa menjabat direktur di PT Alam Energy Renewables, perusahaan yang bergerak dalam percepatan peralihan ke energi terbarukan di Indonesia."
+   },
+   "sumber": {
+    "ringkasan": "https://alamenergy.co.id/about-us/"
+   }
+  },
+  {
+   "id": "o_09aeb8c2b0",
+   "isi": {
+    "ringkasan": "Eddy Soeparno adalah politikus Partai Amanat Nasional yang menjabat Wakil Ketua MPR RI. Ia pernah menjadi Sekretaris Jenderal partai tersebut pada 2015 sampai 2024."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Eddy_Soeparno"
+   }
+  },
+  {
+   "id": "o_0e7743e552",
+   "isi": {
+    "ringkasan": "Arifin Tasrif adalah Menteri Energi dan Sumber Daya Mineral pada Oktober 2019 sampai Agustus 2024. Sebelumnya ia menjadi Duta Besar Indonesia untuk Jepang dan Direktur Utama PT Pupuk Indonesia."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Arifin_Tasrif"
+   }
+  },
+  {
+   "id": "o_11c27e7091",
+   "isi": {
+    "ringkasan": "Erick Thohir duduk sebagai Ketua Dewan Pengawas Badan Pengelola Investasi Daya Anagata Nusantara (Danantara), lembaga pengelola investasi milik negara."
+   },
+   "sumber": {
+    "ringkasan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_1337a59b6a",
+   "isi": {
+    "ringkasan": "Eddy Soeparno adalah politikus Partai Amanat Nasional yang menjabat Wakil Ketua MPR RI. Ia pernah menjadi Sekretaris Jenderal partai tersebut pada 2015 sampai 2024."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Eddy_Soeparno"
+   }
+  },
+  {
+   "id": "o_176392c1c3",
+   "isi": {
+    "ringkasan": "F.X. Sutijastoto pernah memimpin Direktorat Jenderal Energi Baru, Terbarukan, dan Konservasi Energi Kementerian ESDM. Jabatan itu ia tinggalkan saat memasuki masa purnabakti pada November 2020."
+   },
+   "sumber": {
+    "ringkasan": "https://www.esdm.go.id/id/media-center/arsip-berita/tunjuk-dadan-kusdiana-jadi-dirjen-ebtke-ini-harapan-menteri-esdm"
+   }
+  },
+  {
+   "id": "o_1a630ff975",
+   "isi": {
+    "ringkasan": "Sugeng Suparwoto adalah Wakil Ketua Komisi XII DPR RI dari Partai NasDem yang mewakili Jawa Tengah VIII. Pada periode 2019 sampai 2024 ia memimpin Komisi VII yang membidangi energi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Sugeng_Suparwoto"
+   }
+  },
+  {
+   "id": "o_1fd25741a4",
+   "isi": {
+    "ringkasan": "Kartadjaja Intan adalah komisaris independen sekaligus ketua komite audit di kelompok usaha Molindo, produsen etanol. Ia berpengalaman di bidang perbankan investasi dan keuangan korporasi."
+   },
+   "sumber": {
+    "ringkasan": "https://molindo.co.id/company/board_of_commissioners"
+   }
+  },
+  {
+   "id": "o_267ac590b3",
+   "isi": {
+    "ringkasan": "Shinta W. Kamdani adalah Wakil Ketua Umum Koordinator Kadin Indonesia yang membidangi pembangunan manusia, kebudayaan, dan pembangunan berkelanjutan."
+   },
+   "sumber": {
+    "ringkasan": "https://kadin.id/tentang-kadin/struktur-organisasi-kadin/"
+   }
+  },
+  {
+   "id": "o_2874ad8764",
+   "isi": {
+    "ringkasan": "Priscila Souza memimpin bidang evaluasi kebijakan di Climate Policy Initiative, lembaga analisis kebijakan dan pendanaan iklim."
+   },
+   "sumber": {
+    "ringkasan": "https://www.climatepolicyinitiative.org/about-cpi/team/"
+   }
+  },
+  {
+   "id": "o_2d203e7837",
+   "isi": {
+    "ringkasan": "Agus Sandy Widyanto adalah direktur PT Barito Renewables Energy Tbk, perusahaan induk usaha energi terbarukan di kelompok Barito Pacific."
+   },
+   "sumber": {
+    "ringkasan": "https://www.baritorenewables.co.id/en/board-of-directors"
+   }
+  },
+  {
+   "id": "o_30cadc520b",
+   "isi": {
+    "ringkasan": "Rizal H. Damanik menjabat Direktur Produksi dan Pengembangan PTPN III (Persero). Pada November 2026 ia memaparkan rencana PTPN Group menaikkan produksi gula hingga 2030."
+   },
+   "sumber": {
+    "ringkasan": "https://industri.kontan.co.id/news/ptpn-group-memacu-produksi-gula-dan-efisiensi-perkebunan-melalui-digitalisasi"
+   }
+  },
+  {
+   "id": "o_33bece74ae",
+   "isi": {
+    "ringkasan": "M. Kamal Farid adalah Wakil Rektor Bidang Keuangan dan Sumber Daya Organisasi Universitas Pertamina."
+   },
+   "sumber": {
+    "ringkasan": "https://universitaspertamina.ac.id/profile/organisasi"
+   }
+  },
+  {
+   "id": "o_3677e7141e",
+   "isi": {
+    "ringkasan": "Komang Parmita adalah direktur PLN Nusantara Power yang membawahkan operasi pembangkit listrik berbahan bakar gas."
+   },
+   "sumber": {
+    "ringkasan": "https://www.plnnusantarapower.co.id/about-us/board-of-directors"
+   }
+  },
+  {
+   "id": "o_3878da3eba",
+   "isi": {
+    "ringkasan": "Suahasil Nazara adalah ekonom dan guru besar Universitas Indonesia yang diangkat menjadi Wakil Komisaris Utama PLN pada November 2024. Keahliannya mencakup kebijakan fiskal, ekonomi makro, dan pembangunan."
+   },
+   "sumber": {
+    "ringkasan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_3dad06c8d4",
+   "isi": {
+    "ringkasan": "Kardaya Warnika dilantik sebagai Direktur Jenderal Energi Baru, Terbarukan, dan Konservasi Energi pada 2011."
+   },
+   "sumber": {
+    "ringkasan": "https://www.esdm.go.id/en/media-center/news-archives/kardaya-warnika-dilantik-menjadi-dirjen-ebtke"
+   }
+  },
+  {
+   "id": "o_3f9ce81d75",
+   "isi": {
+    "ringkasan": "Nevi Zuairina adalah anggota DPR RI dari Partai Keadilan Sejahtera, daerah pemilihan Sumatera Barat II. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Komisi_XII_Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "o_40ef9f4e8d",
+   "isi": {
+    "ringkasan": "Aminuddin Ma'ruf diangkat sebagai komisaris PLN pada November 2024."
+   },
+   "sumber": {
+    "ringkasan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_4569762026",
+   "isi": {
+    "ringkasan": "Catra De Thouars adalah wakil ketua bidang promosi dan komunikasi Asosiasi Produsen Biofuel Indonesia (APROBI) periode 2026 sampai 2029."
+   },
+   "sumber": {
+    "ringkasan": "https://www.aprobi.or.id/about-us/board-of-directors/"
+   }
+  },
+  {
+   "id": "o_47591127b5",
+   "isi": {
+    "ringkasan": "Arif Haendra adalah Direktur Strategi Korporasi, Pengembangan Usaha, dan Komersial PT Indonesia Asahan Aluminium (Inalum)."
+   },
+   "sumber": {
+    "ringkasan": "https://www.inalum.id/id/tentang-kami/organisasi/direksi"
+   }
+  },
+  {
+   "id": "o_4a858000ff",
+   "isi": {
+    "ringkasan": "Agus Salim adalah Direktur Utama PT Pratiwi Putri Sulung, perusahaan rekayasa dan konstruksi jaringan pipa serta distribusi gas."
+   },
+   "sumber": {
+    "ringkasan": "https://www.pratiwi.com/management-and-organization"
+   }
+  },
+  {
+   "id": "o_4db28a7f3c",
+   "isi": {
+    "ringkasan": "Fransetya Hutabarat diangkat menjadi Direktur Keuangan PT Pertamina Geothermal Energy Tbk pada April 2026. Sebelumnya ia memimpin keuangan subholding kilang dan petrokimia di PT Kilang Pertamina Internasional."
+   },
+   "sumber": {
+    "ringkasan": "https://investortrust.id/market/100825/gelar-rups-pge-pgeo-catat-produksi-listrik-tertinggi-dan-rombak-direksi"
+   }
+  },
+  {
+   "id": "o_4f99fe937c",
+   "isi": {
+    "ringkasan": "Bambang Patijaya adalah Ketua Komisi XII DPR RI yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi. Politikus Partai Golkar ini mewakili Kepulauan Bangka Belitung."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Bambang_Patijaya"
+   }
+  },
+  {
+   "id": "o_51c45c46e9",
+   "isi": {
+    "ringkasan": "Muhammad Rohid adalah anggota DPR RI dari Partai Gerindra, daerah pemilihan Riau II. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Komisi_XII_Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "o_57020e35a4",
+   "isi": {
+    "ringkasan": "Pahala Nugraha Mansury pernah menjadi Wakil Menteri BUMN dan Wakil Menteri Luar Negeri, dengan pengalaman di bidang keuangan, investasi, dan kebijakan publik. Kini ia memimpin bidang hubungan global dan komunikasi di Danantara."
+   },
+   "sumber": {
+    "ringkasan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_597089b015",
+   "isi": {
+    "ringkasan": "Tony Susandy dilantik menjadi direktur yang menangani energi terbarukan di Direktorat Jenderal Energi Baru, Terbarukan, dan Konservasi Energi Kementerian ESDM."
+   },
+   "sumber": {
+    "ringkasan": "https://esdm.go.id/id/media-center/arsip-berita/menteri-esdm-lantik-pejabat-tinggi-pratama-kementerian-esdm"
+   }
+  },
+  {
+   "id": "o_5dfc34a165",
+   "isi": {
+    "ringkasan": "Teguh Widhi Harsono adalah Direktur Keuangan dan Manajemen Risiko PLN Nusantara Power, anak usaha PLN di bidang pembangkitan listrik."
+   },
+   "sumber": {
+    "ringkasan": "https://www.plnnusantarapower.co.id/about-us/board-of-directors"
+   }
+  },
+  {
+   "id": "o_622a5140d7",
+   "isi": {
+    "ringkasan": "Jonathon Allaway adalah direktur pelaksana bidang solusi digital di Danantara, lembaga pengelola investasi milik negara."
+   },
+   "sumber": {
+    "ringkasan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_65905445bb",
+   "isi": {
+    "ringkasan": "Yudo Dwinanda Priaadi pernah dilantik sebagai Direktur Jenderal Energi Baru, Terbarukan, dan Konservasi Energi Kementerian ESDM pada masa Menteri Arifin Tasrif."
+   },
+   "sumber": {
+    "ringkasan": "https://www.esdm.go.id/en/media-center/news-archives/lantik-pejabat-tinggi-madya-menteri-arifin-minta-percepatan-prioritas-target-kinerja"
+   }
+  },
+  {
+   "id": "o_6942b6c4c3",
+   "isi": {
+    "ringkasan": "Abdul Muhaimin Iskandar duduk sebagai anggota Dewan Pengawas Badan Pengelola Investasi Daya Anagata Nusantara (Danantara), lembaga pengelola investasi milik negara."
+   },
+   "sumber": {
+    "ringkasan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_6ba09a26a8",
+   "isi": {
+    "ringkasan": "Pua Seck Guan adalah direktur eksekutif dan Chief Operating Officer Wilmar International, kelompok usaha agribisnis. Ia juga berpengalaman di bisnis properti dan layanan kesehatan."
+   },
+   "sumber": {
+    "ringkasan": "https://www.wilmar-international.com/about-us/leadership"
+   }
+  },
+  {
+   "id": "o_6e5d3327da",
+   "isi": {
+    "ringkasan": "Ade Armando adalah akademisi ilmu komunikasi yang menjabat komisaris PLN Nusantara Power. Ia pernah menjadi anggota Komisi Penyiaran Indonesia."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Ade_Armando"
+   }
+  },
+  {
+   "id": "o_72c694e012",
+   "isi": {
+    "ringkasan": "Apri Artoto adalah Komisaris Utama PT Wijaya Karya (Persero) Tbk, badan usaha milik negara di bidang konstruksi."
+   },
+   "sumber": {
+    "ringkasan": "https://www.wika.co.id/en/company/management/report-of-the-board-of-comissioners"
+   }
+  },
+  {
+   "id": "o_771aff7bda",
+   "isi": {
+    "ringkasan": "Yan Arianto adalah anggota direksi PT Adhi Karya (Persero) Tbk sejak April 2024. Sebelumnya ia menjadi Direktur Utama PT Adhi Persada Gedung."
+   },
+   "sumber": {
+    "ringkasan": "https://adhi.co.id/tentang-adhi/manajemen/direksi/"
+   }
+  },
+  {
+   "id": "o_7a3d78f1b3",
+   "isi": {
+    "ringkasan": "Moeharmein Zein Chaniago adalah Direktur Utama PT Adhi Karya (Persero) Tbk sejak Desember 2025. Sebelumnya ia memimpin PT Nindya Karya dan menjadi Wakil Direktur Utama PT Hutama Karya."
+   },
+   "sumber": {
+    "ringkasan": "https://adhi.co.id/tentang-adhi/manajemen/direksi/"
+   }
+  },
+  {
+   "id": "o_7cf8cb3284",
+   "isi": {
+    "ringkasan": "Lana Saria menjabat Kepala Badan Geologi Kementerian ESDM sejak 2026."
+   },
+   "sumber": {
+    "ringkasan": "https://esdm.go.id/id/profil/profil-pimpinan"
+   }
+  },
+  {
+   "id": "o_806858e1b4",
+   "isi": {
+    "ringkasan": "Yusril Ihza Mahendra duduk sebagai anggota Dewan Pengawas Badan Pengelola Investasi Daya Anagata Nusantara (Danantara), lembaga pengelola investasi milik negara."
+   },
+   "sumber": {
+    "ringkasan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_82238a8b1a",
+   "isi": {
+    "ringkasan": "Shanty Alda Nathalia adalah anggota DPR RI dari PDI Perjuangan, daerah pemilihan Jawa Tengah IX. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Komisi_XII_Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "o_88392a98f2",
+   "isi": {
+    "ringkasan": "Jalal Abdul Nasir adalah anggota DPR RI dari Partai Keadilan Sejahtera, daerah pemilihan Jawa Barat VII. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Komisi_XII_Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "o_8c1a593067",
+   "isi": {
+    "ringkasan": "Moreno Soeprapto adalah anggota DPR RI dari Partai Gerindra, daerah pemilihan Jawa Timur V. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Moreno_Soeprapto"
+   }
+  },
+  {
+   "id": "o_8e54d39af0",
+   "isi": {
+    "ringkasan": "Feri Wibisono adalah komisaris independen PT Indika Energy Tbk."
+   },
+   "sumber": {
+    "ringkasan": "https://indikaenergy.co.id/governance/"
+   }
+  },
+  {
+   "id": "o_8fe3622b26",
+   "isi": {
+    "ringkasan": "Dwi Anita Suryandari adalah Wakil Rektor Bidang Akademik dan Kemahasiswaan Universitas Pertamina."
+   },
+   "sumber": {
+    "ringkasan": "https://universitaspertamina.ac.id/profile/organisasi"
+   }
+  },
+  {
+   "id": "o_91305f1e0f",
+   "isi": {
+    "ringkasan": "Ade Jona Prasetyo adalah anggota DPR RI dari Partai Gerindra, daerah pemilihan Sumatera Utara I. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Komisi_XII_Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "o_946a3a1186",
+   "isi": {
+    "ringkasan": "Laode Sulaeman menjabat Direktur Jenderal Minyak dan Gas Bumi Kementerian ESDM."
+   },
+   "sumber": {
+    "ringkasan": "https://esdm.go.id/id/profil/profil-pimpinan"
+   }
+  },
+  {
+   "id": "o_973538c595",
+   "isi": {
+    "ringkasan": "Ricardo Irwan Rei adalah direktur pelaksana bidang inisiatif teknologi strategis di Danantara, lembaga pengelola investasi milik negara."
+   },
+   "sumber": {
+    "ringkasan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_982c4f1738",
+   "isi": {
+    "ringkasan": "Christiany Eugenia Tetty Paruntu adalah anggota DPR RI dari Partai Golkar, daerah pemilihan Sulawesi Utara. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Komisi_XII_Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "o_a37f57f36e",
+   "isi": {
+    "ringkasan": "STJ. Budi Santoso adalah Direktur Perencanaan dan Pengelolaan Sumber Daya Alam MIND ID, induk badan usaha milik negara di bidang pertambangan."
+   },
+   "sumber": {
+    "ringkasan": "https://mind.id/pages/board-of-director"
+   }
+  },
+  {
+   "id": "o_a62d6c2bda",
+   "isi": {
+    "ringkasan": "Irmawaty Habie adalah komisaris PT Biro Klasifikasi Indonesia (Persero)."
+   },
+   "sumber": {
+    "ringkasan": "https://www.bki.co.id/company-profile"
+   }
+  },
+  {
+   "id": "o_ab64440035",
+   "isi": {
+    "ringkasan": "Rohan Hafas adalah direktur pelaksana bidang pengelolaan pemangku kepentingan di Danantara, lembaga pengelola investasi milik negara."
+   },
+   "sumber": {
+    "ringkasan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_ad49e4fd32",
+   "isi": {
+    "ringkasan": "A.A.A. Indira Pratyaksa Yukthi adalah Direktur Sumber Daya Manusia dan Penunjang Bisnis Pertamina New & Renewable Energy, subholding Pertamina untuk energi terbarukan."
+   },
+   "sumber": {
+    "ringkasan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_b0153171c4",
+   "isi": {
+    "ringkasan": "Muliaman D. Hadad adalah Wakil Ketua Dewan Pengawas Danantara. Ekonom ini pernah menjadi Deputi Gubernur Bank Indonesia, Ketua Dewan Komisioner OJK, dan Duta Besar Indonesia untuk Swiss."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Muliaman_Darmansyah_Hadad"
+   }
+  },
+  {
+   "id": "o_b51978ef93",
+   "isi": {
+    "ringkasan": "Ego Syahrial adalah doktor teknik perminyakan yang menjabat komisaris independen PT Medco Power Indonesia. Ia pernah menjadi Sekretaris Jenderal Kementerian ESDM dan Komisaris Utama PT Pertamina Patra Niaga."
+   },
+   "sumber": {
+    "ringkasan": "https://medcopower.co.id/about-us-commissioner/"
+   }
+  },
+  {
+   "id": "o_b7db2a88de",
+   "isi": {
+    "ringkasan": "Sandojo Rustanto adalah Komisaris Utama di kelompok usaha Molindo, produsen etanol, sekaligus komisaris di sejumlah perusahaan terafiliasi."
+   },
+   "sumber": {
+    "ringkasan": "https://molindo.co.id/company/board_of_commissioners"
+   }
+  },
+  {
+   "id": "o_ba106c57f8",
+   "isi": {
+    "ringkasan": "Pambudi Soenarsihanto adalah Direktur Sumber Daya Manusia dan Transformasi Korporasi MIND ID, induk badan usaha milik negara di bidang pertambangan."
+   },
+   "sumber": {
+    "ringkasan": "https://mind.id/pages/board-of-director"
+   }
+  },
+  {
+   "id": "o_bdc9ec787d",
+   "isi": {
+    "ringkasan": "Sikin Hutomo adalah wakil ketua bidang keberlanjutan Asosiasi Produsen Biofuel Indonesia (APROBI) periode 2026 sampai 2029."
+   },
+   "sumber": {
+    "ringkasan": "https://www.aprobi.or.id/about-us/board-of-directors/"
+   }
+  },
+  {
+   "id": "o_c25d95fc47",
+   "isi": {
+    "ringkasan": "Masayuki Omoto adalah Presiden dan CEO Marubeni Corporation, perusahaan dagang dan investasi asal Jepang."
+   },
+   "sumber": {
+    "ringkasan": "https://www.marubeni.com/en/company/profile/"
+   }
+  },
+  {
+   "id": "o_c423673886",
+   "isi": {
+    "ringkasan": "James T. Riady adalah Wakil Ketua Umum Koordinator Bidang Luar Negeri Kadin Indonesia."
+   },
+   "sumber": {
+    "ringkasan": "https://kadin.id/tentang-kadin/struktur-organisasi-kadin/"
+   }
+  },
+  {
+   "id": "o_c86184ae04",
+   "isi": {
+    "ringkasan": "Yudhiawan adalah perwira tinggi Polri yang menjabat Inspektur Jenderal Kementerian ESDM."
+   },
+   "sumber": {
+    "ringkasan": "https://esdm.go.id/id/profil/profil-pimpinan"
+   }
+  },
+  {
+   "id": "o_cee98fb58c",
+   "isi": {
+    "ringkasan": "Oey Albert adalah komisaris PT Tunas Baru Lampung Tbk."
+   },
+   "sumber": {
+    "ringkasan": "https://www.tunasbarulampung.com/pedoman-kerja-dewan-komisaris/"
+   }
+  },
+  {
+   "id": "o_d0c6948086",
+   "isi": {
+    "ringkasan": "Ramson Siagian adalah anggota DPR RI dari Partai Gerindra, daerah pemilihan Jawa Tengah X. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Komisi_XII_Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "o_d7f4bc0ff4",
+   "isi": {
+    "ringkasan": "Pradana Murti adalah direktur PT Sarana Multi Infrastruktur, lembaga pembiayaan infrastruktur milik negara. Sebelumnya ia memimpin divisi pembiayaan berkelanjutan dan divisi pengembangan proyek di perusahaan itu."
+   },
+   "sumber": {
+    "ringkasan": "https://www.ptsmi.co.id/management"
+   }
+  },
+  {
+   "id": "o_dd64c81944",
+   "isi": {
+    "ringkasan": "Syafruddin adalah anggota DPR RI dari Partai Kebangkitan Bangsa, daerah pemilihan Kalimantan Timur. Ia duduk di Komisi XII yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Komisi_XII_Dewan_Perwakilan_Rakyat_Republik_Indonesia"
+   }
+  },
+  {
+   "id": "o_e05f2b2afb",
+   "isi": {
+    "ringkasan": "Benny Soetrisno adalah Wakil Ketua Umum Kadin Indonesia yang membidangi pengembangan asosiasi, himpunan, dan anggota luar biasa."
+   },
+   "sumber": {
+    "ringkasan": "https://kadin.id/tentang-kadin/struktur-organisasi-kadin/"
+   }
+  },
+  {
+   "id": "o_e25d7b7af5",
+   "isi": {
+    "ringkasan": "Jaya Wahono adalah wakil ketua dewan pakar bidang kebijakan dan regulasi di Asosiasi Energi Surya Indonesia (AESI)."
+   },
+   "sumber": {
+    "ringkasan": "https://aesi.or.id/tentang-kami"
+   }
+  },
+  {
+   "id": "o_e45f072671",
+   "isi": {
+    "ringkasan": "Bhima Yudhistira Adhinegara adalah Direktur Eksekutif Center of Economic and Law Studies (CELIOS), lembaga riset dan advokasi kebijakan."
+   },
+   "sumber": {
+    "ringkasan": "https://celios.co.id/about"
+   }
+  },
+  {
+   "id": "o_e7c00e5697",
+   "isi": {
+    "ringkasan": "Raja Juli Antoni menjabat Menteri Kehutanan sejak Oktober 2024. Sebelumnya ia menjadi Wakil Menteri Agraria dan Tata Ruang."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Raja_Juli_Antoni"
+   }
+  },
+  {
+   "id": "o_ea913a8630",
+   "isi": {
+    "ringkasan": "Darmawan Junaidi adalah bankir yang memimpin Bank Mandiri sebagai direktur utama pada Oktober 2020 sampai Agustus 2025."
+   },
+   "sumber": {
+    "ringkasan": "https://id.wikipedia.org/wiki/Darmawan_Junaidi"
+   }
+  },
+  {
+   "id": "o_ebcfb1babf",
+   "isi": {
+    "ringkasan": "Justinus Aditya Sidharta adalah komisaris independen PT Tunas Baru Lampung Tbk."
+   },
+   "sumber": {
+    "ringkasan": "https://www.tunasbarulampung.com/pedoman-kerja-dewan-komisaris/"
+   }
+  },
+  {
+   "id": "o_ed365de05f",
+   "isi": {
+    "ringkasan": "Daniel K. F. Tampubolon adalah Direktur Transmisi dan Perencanaan Sistem PLN."
+   },
+   "sumber": {
+    "ringkasan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_eeb6470d78",
+   "isi": {
+    "ringkasan": "Bambang Eko Suhariyanto diangkat sebagai komisaris PLN pada Juni 2025. Ia berkeahlian di hukum publik dan tata kelola pemerintahan serta pernah menjadi Wakil Menteri Sekretaris Negara."
+   },
+   "sumber": {
+    "ringkasan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_efc857baa5",
+   "isi": {
+    "ringkasan": "Milton Pakpahan adalah anggota Dewan Pengawas Asosiasi Energi Surya Indonesia (AESI)."
+   },
+   "sumber": {
+    "ringkasan": "https://aesi.or.id/tentang-kami"
+   }
+  },
+  {
+   "id": "o_f684ef4d55",
+   "isi": {
+    "ringkasan": "R. Anggakara Pratama adalah wakil sekretaris jenderal Asosiasi Produsen Biofuel Indonesia (APROBI)."
+   },
+   "sumber": {
+    "ringkasan": "https://www.aprobi.or.id/about-us/board-of-directors/"
+   }
+  },
+  {
+   "id": "o_f9babcc03d",
+   "isi": {
+    "ringkasan": "Harris Arthur Hedar adalah komisaris independen PT Wijaya Karya (Persero) Tbk."
+   },
+   "sumber": {
+    "ringkasan": "https://www.wika.co.id/en/company/management/report-of-the-board-of-comissioners"
+   }
+  },
+  {
+   "id": "o_faf870e17b",
+   "isi": {
+    "ringkasan": "Arsyadany Ghana Akmalaputri ditetapkan sebagai Direktur Distribusi PLN dalam rapat pemegang saham pada Juni 2025."
+   },
+   "sumber": {
+    "ringkasan": "https://investortrust.id/business/69914/pln-ubah-susunan-direksi-dan-komisaris-di-rupslb-dirut-dan-komut-tetap"
+   }
+  },
+  {
+   "id": "o_fd2abc2ff0",
+   "isi": {
+    "ringkasan": "Sripeni Inten Cahyani adalah anggota Dewan Pengawas Asosiasi Energi Surya Indonesia (AESI)."
+   },
+   "sumber": {
+    "ringkasan": "https://aesi.or.id/tentang-kami"
+   }
+  },
+  {
+   "id": "o_fecaf7d558",
+   "isi": {
+    "ringkasan": "Soichiro Nishimori adalah Direktur Utama PT Alam Energy Renewables, perusahaan yang bergerak dalam percepatan peralihan ke energi terbarukan di Indonesia."
+   },
+   "sumber": {
+    "ringkasan": "https://alamenergy.co.id/about-us/"
+   }
+  },
+  {
+   "id": "ot_22d62d4fc9",
+   "isi": {
+    "ringkasan": "Agus Sebayang adalah perintis pembangkit listrik tenaga mikrohidro asal Medan yang membangun 55 unit berkapasitas 1.450 kW untuk 2.500 keluarga. Ia menerima Penghargaan Energi Prakarsa Perorangan pada 2013."
+   },
+   "sumber": {
+    "ringkasan": "https://migas.esdm.go.id/post/Menteri-ESDM-Anugerahkan-Penghargaan-Energi-ke-3-Tahun-2013"
+   }
+  },
+  {
+   "id": "ot_85c13e7ef1",
+   "isi": {
+    "ringkasan": "Musdah adalah tokoh energi terbarukan dari Lombok Barat, Nusa Tenggara Barat, yang meraih peringkat ketiga pada ajang apresiasi pejuang transisi energi."
+   },
+   "sumber": {
+    "ringkasan": "https://listrikindonesia.com/detail/11666/apresiasi-tinggi-untuk-pejuang-transisi-energi-indonesia"
+   }
+  },
+  {
+   "id": "ot_ccdf2eeb58",
+   "isi": {
+    "ringkasan": "I Wayan Nyarka adalah penggerak biogas dari Bangli, Bali, yang membangun 36 unit digester dari bahan limbah. Ia menerima Penghargaan Energi Prakarsa Perorangan pada 2013."
+   },
+   "sumber": {
+    "ringkasan": "https://migas.esdm.go.id/post/Menteri-ESDM-Anugerahkan-Penghargaan-Energi-ke-3-Tahun-2013"
+   }
+  },
+  {
+   "id": "ot_f799d20782",
+   "isi": {
+    "ringkasan": "Mustafa Bin Dolah adalah tokoh energi terbarukan dari Pulau Mecan, Batam, yang meraih peringkat kedua pada ajang apresiasi pejuang transisi energi."
+   },
+   "sumber": {
+    "ringkasan": "https://listrikindonesia.com/detail/11666/apresiasi-tinggi-untuk-pejuang-transisi-energi-indonesia"
+   }
+  }
+ ]
+}

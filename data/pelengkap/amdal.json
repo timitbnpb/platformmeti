@@ -1,0 +1,656 @@
+{
+ "berkas": "amdal.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "amdal_13492",
+   "isi": {
+    "pemrakarsa": "PT Kanz Sapta Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=25"
+   }
+  },
+  {
+   "id": "amdal_13485",
+   "isi": {
+    "pemrakarsa": "PT Dong Feng Energy Indonesia"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=25"
+   }
+  },
+  {
+   "id": "amdal_14128",
+   "isi": {
+    "pemrakarsa": "PT Sorbu Agro Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=47"
+   }
+  },
+  {
+   "id": "amdal_11406",
+   "isi": {
+    "pemrakarsa": "PT Citra Hydro Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=53"
+   }
+  },
+  {
+   "id": "amdal_12099",
+   "isi": {
+    "kapasitas_mw": 40
+   },
+   "sumber": {
+    "kapasitas_mw": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=53"
+   }
+  },
+  {
+   "id": "amdal_10133",
+   "isi": {
+    "pemrakarsa": "PT Kokoh Abadi Marine"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=66"
+   }
+  },
+  {
+   "id": "amdal_11758",
+   "isi": {
+    "pemrakarsa": "PT Weiming Nusantara Bali New Energy"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=66"
+   }
+  },
+  {
+   "id": "amdal_9974",
+   "isi": {
+    "pemrakarsa": "PT Sucden Coffee Indonesia"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=67"
+   }
+  },
+  {
+   "id": "amdal_9883",
+   "isi": {
+    "pemrakarsa": "PT Karya Energi Dinamika"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=68"
+   }
+  },
+  {
+   "id": "amdal_11674",
+   "isi": {
+    "pemrakarsa": "PT Dwi Damar Tirta"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=82"
+   }
+  },
+  {
+   "id": "amdal_8947",
+   "isi": {
+    "pemrakarsa": "PT Teguh Jayaprima Abadi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=85"
+   }
+  },
+  {
+   "id": "amdal_8490",
+   "isi": {
+    "pemrakarsa": "PT Kaltim Prima Energi Lestari"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=87"
+   }
+  },
+  {
+   "id": "amdal_7616",
+   "isi": {
+    "kapasitas_mw": 2.71
+   },
+   "sumber": {
+    "kapasitas_mw": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=100"
+   }
+  },
+  {
+   "id": "amdal_7580",
+   "isi": {
+    "pemrakarsa": "PT PLN (Persero)"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=101"
+   }
+  },
+  {
+   "id": "amdal_7479",
+   "isi": {
+    "pemrakarsa": "PT Kievit Indonesia"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=102"
+   }
+  },
+  {
+   "id": "amdal_9000",
+   "isi": {
+    "pemrakarsa": "PT Wapsalit Geothermal Power"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=105"
+   }
+  },
+  {
+   "id": "amdal_7024",
+   "isi": {
+    "pemrakarsa": "PT Surya Trinusa Gemilang"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=110"
+   }
+  },
+  {
+   "id": "amdal_9750",
+   "isi": {
+    "kapasitas_mw": 1.5
+   },
+   "sumber": {
+    "kapasitas_mw": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=112"
+   }
+  },
+  {
+   "id": "amdal_6816",
+   "isi": {
+    "pemrakarsa": "PT PLN (Persero)"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=114"
+   }
+  },
+  {
+   "id": "amdal_11672",
+   "isi": {
+    "pemrakarsa": "PT Bayu Mega Wisma"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=120"
+   }
+  },
+  {
+   "id": "amdal_6271",
+   "isi": {
+    "pemrakarsa": "PT Prisma Mitra Globalindo Utama"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=122"
+   }
+  },
+  {
+   "id": "amdal_6224",
+   "isi": {
+    "pemrakarsa": "PT Nusantara Guodian Karangkates Indonesia"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=123"
+   }
+  },
+  {
+   "id": "amdal_6216",
+   "isi": {
+    "pemrakarsa": "PT Berjaya Bumi Mandiri"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=123"
+   }
+  },
+  {
+   "id": "amdal_10987",
+   "isi": {
+    "pemrakarsa": "PT Gunung Sawit Selatan Lestari"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=123"
+   }
+  },
+  {
+   "id": "amdal_5796",
+   "isi": {
+    "pemrakarsa": "PT Sumber Anugerah Utama"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=128"
+   }
+  },
+  {
+   "id": "amdal_5751",
+   "isi": {
+    "pemrakarsa": "PT Parbue Mora Raja"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=129"
+   }
+  },
+  {
+   "id": "amdal_5607",
+   "isi": {
+    "pemrakarsa": "PT Semesta Indah Abadi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=130"
+   }
+  },
+  {
+   "id": "amdal_5563",
+   "isi": {
+    "pemrakarsa": "PT Pasifik Propertindo Perkasa"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=130"
+   }
+  },
+  {
+   "id": "amdal_5214",
+   "isi": {
+    "pemrakarsa": "PT Semesta Indah Abadi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=136"
+   }
+  },
+  {
+   "id": "amdal_5085",
+   "isi": {
+    "pemrakarsa": "PT PLN (Persero)"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=137"
+   }
+  },
+  {
+   "id": "amdal_4753",
+   "isi": {
+    "pemrakarsa": "PT Agro Gunung Mas"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=142"
+   }
+  },
+  {
+   "id": "amdal_4700",
+   "isi": {
+    "pemrakarsa": "PT Geo Dipa Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=143"
+   }
+  },
+  {
+   "id": "amdal_4103",
+   "isi": {
+    "pemrakarsa": "PT Izmi Power Mandiri"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=152"
+   }
+  },
+  {
+   "id": "amdal_4422",
+   "isi": {
+    "kapasitas_mw": 26
+   },
+   "sumber": {
+    "kapasitas_mw": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=153"
+   }
+  },
+  {
+   "id": "amdal_11253",
+   "isi": {
+    "kapasitas_mw": 1.5
+   },
+   "sumber": {
+    "kapasitas_mw": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=155"
+   }
+  },
+  {
+   "id": "amdal_4074",
+   "isi": {
+    "pemrakarsa": "PT Central Pacific Development"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=157"
+   }
+  },
+  {
+   "id": "amdal_5315",
+   "isi": {
+    "pemrakarsa": "PT Fuyuan Paper Industry"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=158"
+   }
+  },
+  {
+   "id": "amdal_6708",
+   "isi": {
+    "pemrakarsa": "PT Medco Pasifik Solar Transmisi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=159"
+   }
+  },
+  {
+   "id": "amdal_3725",
+   "isi": {
+    "pemrakarsa": "PT Batam Energi Surya Sentosa"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=160"
+   }
+  },
+  {
+   "id": "amdal_3498",
+   "isi": {
+    "pemrakarsa": "PT Hartana Tamita Bersama"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=160"
+   }
+  },
+  {
+   "id": "amdal_4278",
+   "isi": {
+    "kapasitas_mw": 15.7
+   },
+   "sumber": {
+    "kapasitas_mw": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=161"
+   }
+  },
+  {
+   "id": "amdal_3459",
+   "isi": {
+    "pemrakarsa": "PT Bahana Sumber Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=161"
+   }
+  },
+  {
+   "id": "amdal_3159",
+   "isi": {
+    "pemrakarsa": "PT Mega Biomass Sejahtera"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=164"
+   }
+  },
+  {
+   "id": "amdal_2993",
+   "isi": {
+    "pemrakarsa": "PT Ketapang Bangun Sarana"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=167"
+   }
+  },
+  {
+   "id": "amdal_3000",
+   "isi": {
+    "pemrakarsa": "PT Krakatau Chandra Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=167"
+   }
+  },
+  {
+   "id": "amdal_2824",
+   "isi": {
+    "pemrakarsa": "PT Roy Surya Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=169"
+   }
+  },
+  {
+   "id": "amdal_13255",
+   "isi": {
+    "pemrakarsa": "PT Geo Dipa Energi (Persero)"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=175"
+   }
+  },
+  {
+   "id": "amdal_2445",
+   "isi": {
+    "pemrakarsa": "PT Surya Mataram Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=176"
+   }
+  },
+  {
+   "id": "amdal_2386",
+   "isi": {
+    "pemrakarsa": "PT Solusi Energi Bersama"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=177"
+   }
+  },
+  {
+   "id": "amdal_2815",
+   "isi": {
+    "pemrakarsa": "PT Kinarya Prima Utama"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=177"
+   }
+  },
+  {
+   "id": "amdal_2330",
+   "isi": {
+    "pemrakarsa": "PT Sumarah Sinergi Kaligua"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=178"
+   }
+  },
+  {
+   "id": "amdal_2314",
+   "isi": {
+    "pemrakarsa": "PT Bahana Sumber Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=178"
+   }
+  },
+  {
+   "id": "amdal_2313",
+   "isi": {
+    "pemrakarsa": "PT Karimun Sarana Surya"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=181"
+   }
+  },
+  {
+   "id": "amdal_2666",
+   "isi": {
+    "pemrakarsa": "PT Keia Lestari Indonesia"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=182"
+   }
+  },
+  {
+   "id": "amdal_1983",
+   "isi": {
+    "pemrakarsa": "PT Rafano Putra Energy"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=184"
+   }
+  },
+  {
+   "id": "amdal_2318",
+   "isi": {
+    "pemrakarsa": "PT Batam Sarana Surya"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=184"
+   }
+  },
+  {
+   "id": "amdal_2328",
+   "isi": {
+    "pemrakarsa": "PT Bongka Nova Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=185"
+   }
+  },
+  {
+   "id": "amdal_3640",
+   "isi": {
+    "pemrakarsa": "PT Indo Acwa Tenaga Saguling"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=185"
+   }
+  },
+  {
+   "id": "amdal_1878",
+   "isi": {
+    "pemrakarsa": "PT Meutuah Raya Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=186"
+   }
+  },
+  {
+   "id": "amdal_2116",
+   "isi": {
+    "pemrakarsa": "PT Bumi Global Energy",
+    "kapasitas_mw": 41.7
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=186",
+    "kapasitas_mw": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=186"
+   }
+  },
+  {
+   "id": "amdal_1923",
+   "isi": {
+    "pemrakarsa": "PT Suryatindo Bangun Persada"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=186"
+   }
+  },
+  {
+   "id": "amdal_1675",
+   "isi": {
+    "pemrakarsa": "PT Pertamina Geothermal Energy"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=189"
+   }
+  },
+  {
+   "id": "amdal_1964",
+   "isi": {
+    "pemrakarsa": "PT Indonesia Power"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=189"
+   }
+  },
+  {
+   "id": "amdal_1644",
+   "isi": {
+    "pemrakarsa": "PT Orion Nusantara Energi"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=190"
+   }
+  },
+  {
+   "id": "amdal_1596",
+   "isi": {
+    "pemrakarsa": "PT Raisan Energi Indonesia"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=190"
+   }
+  },
+  {
+   "id": "amdal_12056",
+   "isi": {
+    "pemrakarsa": "PT Aceh Energi Eoliana"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=191"
+   }
+  },
+  {
+   "id": "amdal_1462",
+   "isi": {
+    "pemrakarsa": "PT Ema Pia Senaren"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=192"
+   }
+  },
+  {
+   "id": "amdal_1513",
+   "isi": {
+    "pemrakarsa": "PT Malaka Energi Bersama"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=193"
+   }
+  },
+  {
+   "id": "amdal_2101",
+   "isi": {
+    "pemrakarsa": "PT Lobu Dolom Hydropower"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=193"
+   }
+  },
+  {
+   "id": "amdal_1608",
+   "isi": {
+    "kapasitas_mw": 37
+   },
+   "sumber": {
+    "kapasitas_mw": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=194"
+   }
+  },
+  {
+   "id": "amdal_5076",
+   "isi": {
+    "pemrakarsa": "PT Kayan Bahau Listrindo"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=194"
+   }
+  },
+  {
+   "id": "amdal_1602",
+   "isi": {
+    "pemrakarsa": "PT Bengkulu Energi Persada"
+   },
+   "sumber": {
+    "pemrakarsa": "https://amdalnet.kemenlh.go.id/api/announcements?limit=100&page=196"
+   }
+  }
+ ]
+}

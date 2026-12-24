@@ -1,0 +1,980 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_3306d3387c",
+   "isi": {
+    "situs": "https://www.jiep.co.id",
+    "tahun_berdiri": 1973,
+    "deskripsi": "Jakarta Industrial Estate Pulogadung mengembangkan dan mengelola kawasan industri Pulogadung di Jakarta Timur, dengan kepemilikan saham bersama Pemerintah Republik Indonesia dan Pemerintah Provinsi DKI Jakarta."
+   },
+   "sumber": {
+    "situs": "https://www.jiep.co.id/",
+    "tahun_berdiri": "https://invest.jakarta.go.id/news/223/investing-in-strategic-urban-development-with-jakarta-industrial-estate-pulogadung-at-jakarta-investment-festival-2025",
+    "deskripsi": "https://invest.jakarta.go.id/news/223/investing-in-strategic-urban-development-with-jakarta-industrial-estate-pulogadung-at-jakarta-investment-festival-2025"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_82d21f5a44",
+   "isi": {
+    "lokasi": {
+     "kota": "Zamudio (Spanyol)"
+    },
+    "deskripsi": "Gamesa Electric merancang dan memproduksi peralatan listrik untuk energi terbarukan, antara lain inverter surya, konverter angin, motor, dan generator, dengan kantor pusat di Zamudio, Spanyol."
+   },
+   "sumber": {
+    "lokasi": "https://www.gamesaelectric.com/our-company/",
+    "deskripsi": "https://www.gamesaelectric.com/our-company/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_c1bc33af16",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Timur",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 1972,
+    "deskripsi": "KMI Wire and Cable memproduksi konduktor telanjang serta kabel listrik tegangan rendah, menengah, dan tinggi yang dipakai pada jaringan ketenagalistrikan, dengan pabrik di Cakung, Jakarta Timur."
+   },
+   "sumber": {
+    "lokasi": "https://www.kmicable.com/contact",
+    "tahun_berdiri": "https://www.kmicable.com/",
+    "deskripsi": "https://www.kmicable.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_034df13777",
+   "isi": {
+    "lokasi": {
+     "kota": "Makati (Filipina)"
+    },
+    "tahun_berdiri": 1998,
+    "deskripsi": "AboitizPower adalah perusahaan induk asal Filipina di bidang pembangkitan dan distribusi listrik; bersama Scatec, perusahaan ini mengelola pembangkit tenaga air melalui usaha patungan SN Aboitiz Power."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/AboitizPower",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/AboitizPower",
+    "deskripsi": "https://www.scatec.com/en/?p=4918"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_fe3d8a30c8",
+   "isi": {
+    "situs": "https://www.rikudenko.co.jp",
+    "lokasi": {
+     "kota": "Toyama (Jepang)"
+    },
+    "tahun_berdiri": 1944,
+    "deskripsi": "Hokuriku Electrical Construction adalah kontraktor asal Jepang untuk pekerjaan listrik, tata udara, jaringan distribusi dan transmisi, serta pembangkit energi terbarukan, dengan anak usaha teknik surya di Indonesia."
+   },
+   "sumber": {
+    "situs": "https://www.rikudenko.co.jp/company/outline.html",
+    "lokasi": "https://www.rikudenko.co.jp/company/outline.html",
+    "tahun_berdiri": "https://www.rikudenko.co.jp/company/outline.html",
+    "deskripsi": "https://www.rikudenko.co.jp/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_1a272e3233",
+   "isi": {
+    "tahun_berdiri": 2010,
+    "deskripsi": "Energi Agro Nusantara (Enero) memproduksi etanol, termasuk untuk bahan bakar nabati, dan pendiriannya berawal dari kerja sama antarpemerintah Indonesia dan Jepang."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://enero.co.id/tentang-kami/",
+    "deskripsi": "https://enero.co.id/tentang-kami/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_c029c82e47",
+   "isi": {
+    "deskripsi": "Bumiraya Energi Hijau, anak usaha Xolare RCR Energy, mengerjakan instalasi dan konstruksi pembangkit listrik tenaga surya, termasuk PLTS berkapasitas 495 kWp dengan baterai di Pulau Gag, Raja Ampat."
+   },
+   "sumber": {
+    "deskripsi": "https://emitennews.com/news/konsentrasi-di-bisnis-ebt-sola-rampungkan-proyek-plts-di-raja-ampat"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_752a2f43",
+   "isi": {
+    "situs": "https://asprosbinarekasmg.com",
+    "deskripsi": "Aspros Binareka di Semarang bergerak dalam rekayasa dan pembuatan struktur baja serta galvanisasi, dan memiliki sertifikat tingkat komponen dalam negeri untuk rangka modul surya."
+   },
+   "sumber": {
+    "situs": "https://asprosbinarekasmg.com/about-us/",
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya&page=4"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_3d0d3a25c2",
+   "isi": {
+    "lokasi": {
+     "kota": "London (Britania Raya)"
+    },
+    "tahun_berdiri": 1817,
+    "deskripsi": "Johnson Matthey adalah perusahaan bahan kimia khusus dan teknologi berkelanjutan asal Britania Raya yang antara lain memproduksi katalis, dengan kantor pusat di London."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Johnson_Matthey",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Johnson_Matthey",
+    "deskripsi": "https://en.wikipedia.org/wiki/Johnson_Matthey"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_885e56b555",
+   "isi": {
+    "lokasi": {
+     "kota": "Lanxi (Tiongkok)"
+    },
+    "tahun_berdiri": 1994,
+    "deskripsi": "Hongshi Holding Group adalah kelompok usaha Tiongkok di bidang semen, perlindungan lingkungan, dan investasi, yang mengembangkan pabrik semen terpadu di Kutai Timur, Kalimantan Timur."
+   },
+   "sumber": {
+    "lokasi": "https://zhejiang.chinadaily.com.cn/2019-04/19/c_393268.htm",
+    "tahun_berdiri": "https://zhejiang.chinadaily.com.cn/2019-04/19/c_393268.htm",
+    "deskripsi": "https://www.industrialinfo.com/news/article/chinese-cement-maker-invests-in-indonesia-an-industrial-info-market-brief--272403"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_c7ea880cc6",
+   "isi": {
+    "tahun_berdiri": 2011,
+    "deskripsi": "Growatt merancang dan memproduksi inverter surya, sistem penyimpanan energi, dan sistem pengelolaan energi pintar untuk pengguna rumah tangga maupun usaha di berbagai negara."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.growatt.com/about",
+    "deskripsi": "https://www.growatt.com/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_12222945f1",
+   "isi": {
+    "situs": "https://www.afd.fr",
+    "lokasi": {
+     "kota": "Paris (Prancis)"
+    },
+    "tahun_berdiri": 1941,
+    "deskripsi": "Agence Francaise de Developpement adalah lembaga keuangan pembangunan milik Prancis yang mendukung transisi energi Indonesia, antara lain melalui bantuan teknis dan pinjaman untuk PLN."
+   },
+   "sumber": {
+    "situs": "https://www.afd.fr/en",
+    "lokasi": "https://en.wikipedia.org/wiki/French_Development_Agency",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/French_Development_Agency",
+    "deskripsi": "https://www.afd.fr/en/press-releases/afd-and-pt-pln-strengthen-their-cooperation-acceleration-indonesias-clean-energy"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_27ae5a4203",
+   "isi": {
+    "tahun_berdiri": 2004
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.medcoenergi.com/en/our-businesses/power/"
+   }
+  },
+  {
+   "id": "p_cbc53a2908",
+   "isi": {
+    "tahun_berdiri": 1965,
+    "deskripsi": "Molindo Raya Industrial memproduksi etanol berbahan tetes tebu dan karbon dioksida cair di Lawang, Jawa Timur, serta menyalurkan produknya melalui perusahaan distribusi sendiri."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.molindo.co.id/",
+    "deskripsi": "https://www.molindo.co.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_b660bb07",
+   "isi": {
+    "deskripsi": "Karya Tinawa Persada adalah badan usaha di Klaten yang memproduksi lampu penerangan jalan bertenaga panel surya dan tercatat dalam sertifikasi tingkat komponen dalam negeri Kementerian Perindustrian."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya&page=5"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_45e1e455cf",
+   "isi": {
+    "lokasi": {
+     "kota": "Changzhou (Tiongkok)"
+    },
+    "tahun_berdiri": 2007,
+    "deskripsi": "CALB meneliti dan memproduksi baterai litium serta sistem manajemen baterai untuk kendaraan listrik dan penyimpanan energi, dengan kantor pusat di Changzhou, Tiongkok."
+   },
+   "sumber": {
+    "lokasi": "https://en.calb-tech.com/",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/CALB",
+    "deskripsi": "https://en.calb-tech.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_8d3a3df921",
+   "isi": {
+    "lokasi": {
+     "kota": "Pune (India)"
+    },
+    "tahun_berdiri": 1966,
+    "deskripsi": "Thermax adalah perusahaan rekayasa asal India di bidang energi bersih, udara bersih, dan air bersih, yang antara lain memproduksi ketel uap serta sistem pemurnian biogas."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Thermax",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Thermax",
+    "deskripsi": "https://en.wikipedia.org/wiki/Thermax"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_d0be2dc421",
+   "isi": {
+    "lokasi": {
+     "kota": "Cupertino (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1976,
+    "deskripsi": "Apple adalah perusahaan teknologi asal Amerika Serikat yang membuat perangkat elektronik konsumen, perangkat lunak, dan layanan daring, dengan kantor pusat di Cupertino."
+   },
+   "sumber": {
+    "lokasi": "https://www.apple.com/contact/",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Apple_Inc.",
+    "deskripsi": "https://en.wikipedia.org/wiki/Apple_Inc."
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_284d3c9557",
+   "isi": {
+    "lokasi": {
+     "kota": "Kuala Lumpur (Malaysia)"
+    },
+    "tahun_berdiri": 1993,
+    "deskripsi": "Khazanah Nasional adalah dana investasi negara Malaysia yang mengelola portofolio jangka panjang di berbagai sektor dan berkantor pusat di Kuala Lumpur."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Khazanah_Nasional",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Khazanah_Nasional",
+    "deskripsi": "https://en.wikipedia.org/wiki/Khazanah_Nasional"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_09d0bbc3f0",
+   "isi": {
+    "deskripsi": "Institut Teknologi Del adalah perguruan tinggi swasta di Laguboti, Toba, Sumatera Utara, yang menyelenggarakan pendidikan, penelitian, dan pengabdian masyarakat di bidang teknologi."
+   },
+   "sumber": {
+    "deskripsi": "https://www.del.ac.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_499906219d",
+   "isi": {
+    "lokasi": {
+     "kota": "Deventer (Belanda)"
+    },
+    "tahun_berdiri": 2004,
+    "deskripsi": "Esdec, bagian dari kelompok Enstall, merancang dan memasok sistem dudukan untuk pemasangan panel surya atap, baik pada atap miring maupun atap datar."
+   },
+   "sumber": {
+    "lokasi": "https://www.esdec.com/",
+    "tahun_berdiri": "https://careers.enstall.com/en/about-esg/",
+    "deskripsi": "https://enstall.com/about/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_e7228d6d",
+   "isi": {
+    "deskripsi": "Bhuana Agrotech adalah badan usaha di Banyumas yang memproduksi pompa air irigasi bertenaga surya dan tercatat dalam sertifikasi tingkat komponen dalam negeri Kementerian Perindustrian."
+   },
+   "sumber": {
+    "deskripsi": "https://tkdn.kemenperin.go.id/sertifikat?q=panel%20surya&page=4"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_9115ead072",
+   "isi": {
+    "lokasi": {
+     "kota": "Vancouver (Kanada)"
+    },
+    "tahun_berdiri": 1986,
+    "deskripsi": "Greenlane Renewables memasok sistem desulfurisasi dan pemurnian biogas menjadi biometana untuk disalurkan ke jaringan gas atau dipakai langsung sebagai bahan bakar kendaraan."
+   },
+   "sumber": {
+    "lokasi": "https://biogasassociation.ca/featured_member/member/greenlane_renewables",
+    "tahun_berdiri": "https://biogasassociation.ca/featured_member/member/greenlane_renewables",
+    "deskripsi": "https://biogasassociation.ca/featured_member/member/greenlane_renewables"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_d6e5a3c083",
+   "isi": {
+    "deskripsi": "Suez adalah perusahaan asal Prancis yang menyediakan layanan pengelolaan air dan limbah bagi pemerintah daerah dan industri di berbagai negara."
+   },
+   "sumber": {
+    "deskripsi": "https://www.suez.com/en/group"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_4354ac2f54",
+   "isi": {
+    "lokasi": {
+     "kota": "London (Britania Raya)"
+    },
+    "tahun_berdiri": 2002,
+    "deskripsi": "Private Infrastructure Development Group didanai sejumlah pemerintah untuk menggalang pembiayaan infrastruktur yang berkelanjutan di Afrika serta Asia Selatan dan Tenggara."
+   },
+   "sumber": {
+    "lokasi": "https://pidg.org/contact-us/",
+    "tahun_berdiri": "https://pidg.org/about-us/",
+    "deskripsi": "https://pidg.org/about-us/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_268f74ec67",
+   "isi": {
+    "deskripsi": "International Renewable Energy Agency adalah organisasi antarpemerintah berkantor pusat di Abu Dhabi yang memfasilitasi kerja sama, pengetahuan, dan pemanfaatan energi terbarukan secara berkelanjutan."
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/International_Renewable_Energy_Agency"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_ee426b396d",
+   "isi": {
+    "deskripsi": "Cahaya Power Indonesia memasang sistem pembangkit listrik tenaga surya atap untuk pelanggan komersial, antara lain di sejumlah toko bahan bangunan Depo Bangunan."
+   },
+   "sumber": {
+    "deskripsi": "https://www.petromindo.com/news/article/cahaya-power-installs-rooftop-solar-panels-at-depo-bangunan-stores"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_03251d5001",
+   "isi": {
+    "lokasi": {
+     "kota": "Paris (Prancis)"
+    },
+    "deskripsi": "Rothschild and Co adalah kelompok jasa keuangan internasional yang memberi jasa penasihat perbankan investasi serta mengelola kekayaan dan aset, dengan kantor di Paris dan London."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Rothschild_%26_Co",
+    "deskripsi": "https://en.wikipedia.org/wiki/Rothschild_%26_Co"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_5455f1bbf9",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Barat",
+     "provinsi": "DKI Jakarta"
+    },
+    "deskripsi": "Pupuk Indonesia adalah badan usaha milik negara produsen pupuk dan bahan kimia yang juga mengembangkan amonia hijau berbasis hidrogen dari energi terbarukan."
+   },
+   "sumber": {
+    "lokasi": "https://www.pupuk-indonesia.com/contact-us",
+    "deskripsi": "https://pupuk-indonesia.com/media-info/623/detail"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_98de632a79",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura (Singapura)"
+    },
+    "tahun_berdiri": 1996,
+    "deskripsi": "REC Group adalah produsen panel surya yang didirikan di Norwegia dan menjalankan kantor pusat operasionalnya di Singapura, dengan pusat regional di beberapa benua."
+   },
+   "sumber": {
+    "lokasi": "https://www.recgroup.com/en/about-rec",
+    "tahun_berdiri": "https://www.recgroup.com/en/about-rec",
+    "deskripsi": "https://www.recgroup.com/en/about-rec"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_de55e4dc64",
+   "isi": {
+    "lokasi": {
+     "kota": "Singapura (Singapura)"
+    },
+    "tahun_berdiri": 2018,
+    "deskripsi": "Princeton Digital Group mengembangkan dan mengoperasikan pusat data berskala besar di Asia Pasifik, termasuk di Indonesia, yang merupakan salah satu pengguna listrik besar."
+   },
+   "sumber": {
+    "lokasi": "https://www.princetondg.com/contact/",
+    "tahun_berdiri": "https://princetondg.com/about/",
+    "deskripsi": "https://princetondg.com/about/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_55021b70c7",
+   "isi": {
+    "lokasi": {
+     "kota": "Zurich (Swiss)"
+    },
+    "tahun_berdiri": 2006,
+    "deskripsi": "South Pole membantu organisasi menurunkan emisi melalui jasa penasihat iklim, pengembangan proyek karbon, dan akses ke pasar kredit karbon serta energi terbarukan."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/South_Pole_(company)",
+    "tahun_berdiri": "https://www.southpole.com/about-us",
+    "deskripsi": "https://www.southpole.com/about-us"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_5fc1234af4",
+   "isi": {
+    "deskripsi": "BMT Asia Indonesia adalah konsultan lingkungan dan rekayasa bagian dari BMT Group, yang di Jakarta juga membuka fasilitas pengujian lingkungan."
+   },
+   "sumber": {
+    "deskripsi": "https://www.petromindo.com/news/article/bmt-opens-environmental-testing-facility-in-ri"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_f9b341c0f2",
+   "isi": {
+    "deskripsi": "Wilmar Bioenergi Indonesia adalah produsen biodiesel dari kelompok Wilmar yang terdaftar sebagai anggota Asosiasi Produsen Biofuel Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://www.aprobi.or.id/about-us/members/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_0bd63971c5",
+   "isi": {
+    "lokasi": {
+     "kota": "Arlington (Amerika Serikat)"
+    },
+    "tahun_berdiri": 2018,
+    "deskripsi": "Fluence Energy menyediakan teknologi penyimpanan energi skala besar, layanan pendukung, dan perangkat lunak pengoptimalan untuk aset energi terbarukan dan penyimpanan."
+   },
+   "sumber": {
+    "lokasi": "https://stockanalysis.com/stocks/flnc/company/",
+    "tahun_berdiri": "https://stockanalysis.com/stocks/flnc/company/",
+    "deskripsi": "https://fluenceenergy.com/about/our-story/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_5c6dfc8215",
+   "isi": {
+    "lokasi": {
+     "kota": "Kopenhagen (Denmark)"
+    },
+    "tahun_berdiri": 2008,
+    "deskripsi": "Cadeler menyediakan kapal dan jasa pemasangan turbin serta fondasi untuk pembangkit listrik tenaga angin lepas pantai."
+   },
+   "sumber": {
+    "lokasi": "https://www.cadeler.com/contact",
+    "tahun_berdiri": "https://www.cadeler.com/about-us",
+    "deskripsi": "https://www.cadeler.com/about-us"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_9fe7442b27",
+   "isi": {
+    "situs": "https://www.synopex.com",
+    "lokasi": {
+     "kota": "Pohang (Korea Selatan)"
+    },
+    "tahun_berdiri": 1985,
+    "deskripsi": "Synopex adalah perusahaan Korea Selatan produsen komponen elektronik serta filter dan membran pengolahan air, yang memiliki anak usaha penyedia air bersih di Indonesia."
+   },
+   "sumber": {
+    "situs": "https://www.synopex.com/",
+    "lokasi": "https://stockanalysis.com/quote/kosdaq/025320/company/",
+    "tahun_berdiri": "https://stockanalysis.com/quote/kosdaq/025320/company/",
+    "deskripsi": "https://www.synopex.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_e375586366",
+   "isi": {
+    "tahun_berdiri": 1981,
+    "deskripsi": "Bukit Asam adalah badan usaha milik negara di bidang pertambangan batu bara, dengan sejarah tambang di Tanjung Enim, Sumatera Selatan, yang turut memasok bahan bakar pembangkit listrik."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.fortuneidn.com/news/profil-dan-sejarah-pt-bukit-asam-00-29s55-vrgwfz",
+    "deskripsi": "https://www.fortuneidn.com/news/profil-dan-sejarah-pt-bukit-asam-00-29s55-vrgwfz"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_6e80dc5e53",
+   "isi": {
+    "situs": "https://www.china-cdt.com",
+    "lokasi": {
+     "kota": "Beijing (Tiongkok)"
+    },
+    "tahun_berdiri": 2002,
+    "deskripsi": "China Datang adalah badan usaha milik negara Tiongkok dan salah satu dari lima perusahaan pembangkit listrik besar di negara tersebut."
+   },
+   "sumber": {
+    "situs": "https://www.china-cdt.com/",
+    "lokasi": "https://en.wikipedia.org/wiki/China_Datang_Corporation",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/China_Datang_Corporation",
+    "deskripsi": "https://en.wikipedia.org/wiki/China_Datang_Corporation"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_774a8755e8",
+   "isi": {
+    "tahun_berdiri": 2024,
+    "deskripsi": "Komisi XII adalah alat kelengkapan DPR yang membidangi energi dan sumber daya mineral, lingkungan hidup, serta investasi, termasuk pengawasan terhadap kebijakan energi nasional."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://katadata.co.id/berita/nasional/67178490e1244/komisi-xii-dpr-bidangi-energi-anggotanya-bambang-pacul-hingga-ibas",
+    "deskripsi": "https://katadata.co.id/berita/nasional/67178490e1244/komisi-xii-dpr-bidangi-energi-anggotanya-bambang-pacul-hingga-ibas"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_6e68d013ec",
+   "isi": {
+    "deskripsi": "Sukajadi Sawit Mekar adalah perusahaan kelapa sawit dari kelompok Musim Mas yang juga memproduksi biodiesel dan terdaftar sebagai anggota Asosiasi Produsen Biofuel Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://www.aprobi.or.id/about-us/members/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_155f6x74c8d",
+   "isi": {
+    "tahun_berdiri": 2023,
+    "deskripsi": "Cahaya Anagata Energy adalah perusahaan patungan Chevron New Energies dan Pertamina Geothermal Energy untuk mengeksplorasi dan mengembangkan panas bumi di Wilayah Kerja Way Ratai, Lampung."
+   },
+   "sumber": {
+    "tahun_berdiri": "https://investortrust.id/market/15474/garap-panas-bumi-way-ratai-pgeo-dan-chevron-bentuk-anak-usaha",
+    "deskripsi": "https://investortrust.id/market/15474/garap-panas-bumi-way-ratai-pgeo-dan-chevron-bentuk-anak-usaha"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_180361c530",
+   "isi": {
+    "deskripsi": "Schneider Indonesia memproduksi peralatan listrik tegangan rendah dan menengah di kompleks pabrik Cikarang, Bekasi, untuk pasar dalam negeri dan ekspor."
+   },
+   "sumber": {
+    "deskripsi": "https://www.nationthailand.com/business/30307753"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_a92c58d4e6",
+   "isi": {
+    "lokasi": {
+     "kota": "Scottsdale (Amerika Serikat)"
+    },
+    "tahun_berdiri": 1968,
+    "deskripsi": "TPI Composites adalah produsen bilah turbin angin berbahan komposit asal Amerika Serikat, yang pada awalnya bergerak di pembuatan kapal layar."
+   },
+   "sumber": {
+    "lokasi": "https://tpicomposites.com/about/",
+    "tahun_berdiri": "https://tpicomposites.com/our-history/",
+    "deskripsi": "https://tpicomposites.com/our-history/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_edb412a2f5",
+   "isi": {
+    "lokasi": {
+     "kota": "Bengaluru (India)"
+    },
+    "tahun_berdiri": 2007,
+    "deskripsi": "Emmvee adalah perusahaan energi terbarukan asal India yang memproduksi modul dan sel surya fotovoltaik serta sistem pemanas air tenaga surya."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Emmvee_Group",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Emmvee_Group",
+    "deskripsi": "https://en.wikipedia.org/wiki/Emmvee_Group"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_9d25098c0a",
+   "isi": {
+    "situs": "https://www.egco.com",
+    "lokasi": {
+     "kota": "Bangkok (Thailand)"
+    },
+    "tahun_berdiri": 1992,
+    "deskripsi": "Electricity Generating PCL (EGCO) adalah produsen listrik independen asal Thailand yang pernah memiliki saham pada pembangkit panas bumi Wayang Windu, Salak, dan Darajat di Jawa Barat."
+   },
+   "sumber": {
+    "situs": "https://www.egco.com/en/home",
+    "lokasi": "https://stockanalysis.com/quote/bkk/EGCO/company/",
+    "tahun_berdiri": "https://stockanalysis.com/quote/bkk/EGCO/company/",
+    "deskripsi": "https://www.egco.com/en/newsroom/press-releases/330/egco-group-divests-its-entire-shares-in-star-energy-group-s-geothermal-power-plants-in-indonesia"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "l_dd9289bda7",
+   "isi": {
+    "deskripsi": "Dinas Energi dan Sumber Daya Mineral Provinsi Sulawesi Tengah adalah perangkat daerah yang menangani urusan energi dan sumber daya mineral di provinsi tersebut."
+   },
+   "sumber": {
+    "deskripsi": "https://desdm.sultengprov.go.id/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_87d9e75a06",
+   "isi": {
+    "deskripsi": "JJ Lapp Indonesia memasok kabel, konektor, dan aksesori kabel industri, termasuk untuk energi terbarukan, sebagai bagian dari jaringan Lapp di Asia Tenggara."
+   },
+   "sumber": {
+    "deskripsi": "https://lapp.com.sg/?p=3405"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "pm_f8479x13a71",
+   "isi": {
+    "situs": "https://soma-inc.com",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "tahun_berdiri": 2010,
+    "deskripsi": "Soma Power Indonesia adalah bagian dari SOMA Group, pengembang swasta yang membangun, memiliki, dan mengoperasikan pembangkit listrik di Indonesia, termasuk proyek tenaga air, biodiesel, dan surya."
+   },
+   "sumber": {
+    "situs": "https://www.soma-inc.com/",
+    "lokasi": "https://www.soma-inc.com/",
+    "tahun_berdiri": "https://www.soma-inc.com/",
+    "deskripsi": "https://www.soma-inc.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_26327x1969",
+   "isi": {
+    "lokasi": {
+     "kota": "Beijing (Tiongkok)"
+    },
+    "tahun_berdiri": 1998,
+    "deskripsi": "Goldwind adalah produsen turbin angin asal Tiongkok yang juga menyediakan solusi internet energi dan perlindungan lingkungan dengan jaringan usaha di berbagai benua."
+   },
+   "sumber": {
+    "lokasi": "https://www.goldwind.com/en/about/",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Goldwind",
+    "deskripsi": "https://www.goldwind.com/en/about/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_78058d49da",
+   "isi": {
+    "lokasi": {
+     "kota": "Thun (Swiss)"
+    },
+    "tahun_berdiri": 1953,
+    "deskripsi": "Meyer Burger Technology adalah perusahaan asal Swiss di bidang sel dan modul surya, yang anak usahanya di Jerman mengajukan proses kepailitan pada 2025."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Meyer_Burger",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Meyer_Burger",
+    "deskripsi": "https://www.pv-magazine.com/2025/06/02/meyer-burgers-german-subsidiaries-file-for-insolvency/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_b66c86b2ed",
+   "isi": {
+    "lokasi": {
+     "kota": "London (Britania Raya)"
+    },
+    "tahun_berdiri": 1919,
+    "deskripsi": "UK Export Finance adalah lembaga kredit ekspor pemerintah Britania Raya yang menyediakan pembiayaan dan asuransi agar ekspor yang layak dapat terlaksana."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/UK_Export_Finance",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/UK_Export_Finance",
+    "deskripsi": "https://www.gov.uk/government/organisations/uk-export-finance/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_d74dc14459",
+   "isi": {
+    "deskripsi": "Hyundai Engineering & Construction adalah perusahaan konstruksi besar asal Korea Selatan yang mengerjakan proyek teknik sipil, gedung, dan infrastruktur di berbagai negara."
+   },
+   "sumber": {
+    "deskripsi": "https://en.wikipedia.org/wiki/Hyundai_Engineering_%26_Construction"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "su_e15e7d2e",
+   "isi": {
+    "deskripsi": "Bantubumi mengumpulkan minyak jelantah dari hotel, restoran, dan katering dengan sistem yang dapat ditelusuri, lalu mendaur ulangnya menjadi bahan bakar nabati."
+   },
+   "sumber": {
+    "deskripsi": "https://bantubumi.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_321b14fadf",
+   "isi": {
+    "lokasi": {
+     "kota": "Kunshan (Tiongkok)"
+    },
+    "tahun_berdiri": 2009,
+    "deskripsi": "Arctech Solar mengembangkan dan memproduksi struktur penyangga serta pelacak surya untuk pembangkit fotovoltaik, dengan pabrik di Tiongkok, India, Arab Saudi, dan Brasil."
+   },
+   "sumber": {
+    "lokasi": "https://stockanalysis.com/quote/sha/688408/company/",
+    "tahun_berdiri": "https://stockanalysis.com/quote/sha/688408/company/",
+    "deskripsi": "https://www.arctechsolar.com/about"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_82a1a4fb97",
+   "isi": {
+    "lokasi": {
+     "kota": "Weifang (Tiongkok)"
+    },
+    "tahun_berdiri": 2002,
+    "deskripsi": "Weichai Power adalah pengembang dan produsen mesin diesel asal Tiongkok yang juga membuat forklift dan komponen otomotif."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Weichai_Power",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Weichai_Power",
+    "deskripsi": "https://en.wikipedia.org/wiki/Weichai_Power"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_c116cdd8b2",
+   "isi": {
+    "lokasi": {
+     "kota": "Shenzhen (Tiongkok)"
+    },
+    "tahun_berdiri": 2013,
+    "deskripsi": "Sofar Solar menyediakan inverter surya, inverter hibrida, dan baterai penyimpanan energi untuk rumah tangga, usaha, dan pembangkit skala besar."
+   },
+   "sumber": {
+    "lokasi": "https://stockanalysis.com/quote/she/301658/company/",
+    "tahun_berdiri": "https://www.sofarsolar.com/AboutSOFAR.html",
+    "deskripsi": "https://www.sofarsolar.com/AboutSOFAR.html"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "en_ff545e913d",
+   "isi": {
+    "lokasi": {
+     "kota": "Woking (Britania Raya)"
+    },
+    "tahun_berdiri": 1879,
+    "deskripsi": "Linde adalah pemasok gas industri terbesar di dunia menurut pangsa pasar dan pendapatan, berawal dari Wiesbaden, Jerman, dan kini berkantor pusat di Woking."
+   },
+   "sumber": {
+    "lokasi": "https://en.wikipedia.org/wiki/Linde_plc",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Linde_plc",
+    "deskripsi": "https://en.wikipedia.org/wiki/Linde_plc"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "in_f702e0408e",
+   "isi": {
+    "lokasi": {
+     "kota": "Berlin (Jerman)"
+    },
+    "tahun_berdiri": 2002,
+    "deskripsi": "ib vogt mengembangkan pembangkit listrik tenaga surya skala besar, berinvestasi pada teknologi penyimpanan baterai, dan menjalankan usaha sebagai produsen listrik independen."
+   },
+   "sumber": {
+    "lokasi": "https://builtin.com/company/ib-vogt-gmbh",
+    "tahun_berdiri": "https://builtin.com/company/ib-vogt-gmbh",
+    "deskripsi": "https://www.ibvogt.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "p_18be3c85ca",
+   "isi": {
+    "situs": "https://www.sembcorp.com",
+    "lokasi": {
+     "kota": "Singapura (Singapura)"
+    },
+    "tahun_berdiri": 1998,
+    "deskripsi": "Sembcorp adalah perusahaan energi dan pengembangan perkotaan asal Singapura yang sebagian dimiliki negara."
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Sembcorp",
+    "lokasi": "https://en.wikipedia.org/wiki/Sembcorp",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Sembcorp",
+    "deskripsi": "https://en.wikipedia.org/wiki/Sembcorp"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  },
+  {
+   "id": "tk_6d4297ef",
+   "isi": {
+    "deskripsi": "Surya Semesta Cemerlang adalah perusahaan energi terbarukan yang terutama bekerja sebagai integrator sistem pembangkit listrik tenaga surya di Indonesia."
+   },
+   "sumber": {
+    "deskripsi": "https://suryasemestacemerlang.com/"
+   },
+   "ganti": [
+    "deskripsi"
+   ]
+  }
+ ]
+}

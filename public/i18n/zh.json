@@ -6578,5 +6578,8 @@
  "kdt.kol.n": "数量",
  "kdt.kol.tgl": "日期",
  "pj.p.ipp.pendek": "私营（IPP）",
- "pj.p.pln.pendek": "PLN"
+ "pj.p.pln.pendek": "PLN",
+ "brt.t.terbaru": "最新",
+ "brt.t.analisis": "新闻分析",
+ "brt.t.semua": "全部新闻"
 }

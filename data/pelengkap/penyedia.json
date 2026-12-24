@@ -1,0 +1,996 @@
+{
+ "berkas": "penyedia_teknologi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kand_28a088eb32",
+   "isi": {
+    "situs": "https://www.segsolar.com/",
+    "kontak_kantor": {
+     "surel": [
+      "info@segsolar.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.segsolar.com/",
+    "kontak_kantor": "https://www.segsolar.com/contact/globalization"
+   }
+  },
+  {
+   "id": "kand_956e29f89f",
+   "isi": {
+    "situs": "https://www.segsolar.com/",
+    "kontak_kantor": {
+     "surel": [
+      "info@segsolar.com"
+     ]
+    },
+    "produk_merek": [
+     "modul surya"
+    ]
+   },
+   "sumber": {
+    "situs": "https://www.segsolar.com/",
+    "kontak_kantor": "https://www.segsolar.com/contact/globalization",
+    "produk_merek": "https://www.segsolar.com/products"
+   }
+  },
+  {
+   "id": "kand_9b0730cbad",
+   "isi": {
+    "situs": "https://azetsurya.id/",
+    "kontak_kantor": {
+     "surel": [
+      "azet.info@azetsurya.id"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://azetsurya.id/",
+    "kontak_kantor": "https://azetsurya.id/"
+   }
+  },
+  {
+   "id": "kand_c995ae5ab4",
+   "isi": {
+    "situs": "https://sky.co.id/",
+    "produk_merek": [
+     "panel surya",
+     "rel laci"
+    ]
+   },
+   "sumber": {
+    "situs": "https://sky.co.id/",
+    "produk_merek": "https://sky.co.id/product"
+   }
+  },
+  {
+   "id": "pt_p_5380eeb9d6",
+   "isi": {
+    "situs": "https://eleskaiatki.com/",
+    "lokasi": {
+     "kota": "Bandung",
+     "provinsi": "Jawa Barat"
+    }
+   },
+   "sumber": {
+    "situs": "https://eleskaiatki.com/",
+    "lokasi": "https://eleskaiatki.com/"
+   }
+  },
+  {
+   "id": "pt_p_5fc1234af4",
+   "isi": {
+    "situs": "https://bmtasiaindonesia.com/",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "kontak_kantor": {
+     "surel": [
+      "admin.support@bmtindonesia.com",
+      "support@bmtindonesia.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://bmtasiaindonesia.com/",
+    "lokasi": "https://bmtasiaindonesia.com/",
+    "kontak_kantor": "https://bmtasiaindonesia.com/"
+   }
+  },
+  {
+   "id": "pt_p_6671d875f7",
+   "isi": {
+    "situs": "https://www.wedosolarindonesia.com/",
+    "lokasi": {
+     "kota": "Tangerang",
+     "provinsi": "Banten"
+    },
+    "kontak_kantor": {
+     "surel": [
+      "sales@wedosolarindonesia.com",
+      "cs@wedosolarindonesia.com"
+     ]
+    },
+    "produk_merek": [
+     "lampu jalan surya PBOX",
+     "sistem PLTS atap",
+     "sistem surya rumah"
+    ]
+   },
+   "sumber": {
+    "situs": "https://www.wedosolarindonesia.com/",
+    "lokasi": "https://www.wedosolarindonesia.com/",
+    "kontak_kantor": "https://www.wedosolarindonesia.com/",
+    "produk_merek": "https://www.wedosolarindonesia.com/"
+   }
+  },
+  {
+   "id": "pt_p_8e8a5c07cc",
+   "isi": {
+    "situs": "https://hexamultienergi.com/",
+    "lokasi": {
+     "kota": "Surabaya",
+     "provinsi": "Jawa Timur"
+    },
+    "kontak_kantor": {
+     "surel": [
+      "info@hexamultienergi.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://hexamultienergi.com/",
+    "lokasi": "https://hexamultienergi.com/",
+    "kontak_kantor": "https://hexamultienergi.com/"
+   }
+  },
+  {
+   "id": "pt_p_9cc79df071",
+   "isi": {
+    "situs": "https://deltamas-solusindo.com/",
+    "kontak_kantor": {
+     "surel": [
+      "info@deltamas-solusindo.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://deltamas-solusindo.com/",
+    "kontak_kantor": "https://deltamas-solusindo.com/"
+   }
+  },
+  {
+   "id": "pt_p_a0b4bd211a",
+   "isi": {
+    "situs": "https://www.solarjayaenergy.co.id/",
+    "lokasi": {
+     "kota": "Medan",
+     "provinsi": "Sumatera Utara"
+    },
+    "kontak_kantor": {
+     "telepon": [
+      "+62 61 4277 8085"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.solarjayaenergy.co.id/",
+    "lokasi": "https://www.solarjayaenergy.co.id/",
+    "kontak_kantor": "https://www.solarjayaenergy.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_a3b5b106e6",
+   "isi": {
+    "situs": "https://pertaminanre.com/id",
+    "lokasi": {
+     "kota": "Jakarta Pusat",
+     "provinsi": "DKI Jakarta"
+    },
+    "kontak_kantor": {
+     "surel": [
+      "pertaminanre@pertamina.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://pertaminanre.com/id",
+    "lokasi": "https://pertaminanre.com/id/hubungi-kami",
+    "kontak_kantor": "https://pertaminanre.com/id/hubungi-kami"
+   }
+  },
+  {
+   "id": "pt_p_10e0dde689",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "pertaminanre@pertamina.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://pertaminanre.com/id/hubungi-kami"
+   }
+  },
+  {
+   "id": "pt_tk_0931efe8",
+   "isi": {
+    "situs": "https://microvision.co.id/",
+    "kontak_kantor": {
+     "surel": [
+      "info@microvision.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://microvision.co.id/",
+    "kontak_kantor": "https://microvision.co.id/"
+   }
+  },
+  {
+   "id": "pt_tk_61a53c30",
+   "isi": {
+    "situs": "https://gridtech.co.id/",
+    "kontak_kantor": {
+     "surel": [
+      "info@gridtech.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://gridtech.co.id/",
+    "kontak_kantor": "https://gridtech.co.id/"
+   }
+  },
+  {
+   "id": "pt_tk_752a2f43",
+   "isi": {
+    "situs": "https://asprosbinareka.com/",
+    "kontak_kantor": {
+     "surel": [
+      "info@asprosbinareka.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://asprosbinareka.com/",
+    "kontak_kantor": "https://asprosbinareka.com/"
+   }
+  },
+  {
+   "id": "pt_tk_ae1f2893",
+   "isi": {
+    "situs": "https://greenvision.co.id/"
+   },
+   "sumber": {
+    "situs": "https://greenvision.co.id/"
+   }
+  },
+  {
+   "id": "pt_tk_bac43920",
+   "isi": {
+    "situs": "https://sentramitradayautama.com/home",
+    "kontak_kantor": {
+     "telepon": [
+      "+62 21 649 0669",
+      "+62 21 649 0691"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://sentramitradayautama.com/home",
+    "kontak_kantor": "https://sentramitradayautama.com/home"
+   }
+  },
+  {
+   "id": "pt_p_0df9b8a888",
+   "isi": {
+    "situs": "https://www.msig.co.id/",
+    "kontak_kantor": {
+     "telepon": [
+      "+62 21 252 3110"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.msig.co.id/",
+    "kontak_kantor": "https://www.msig.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_8841495321",
+   "isi": {
+    "situs": "https://www.wpd.de/",
+    "kontak_kantor": {
+     "surel": [
+      "info@wpd.de"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.wpd.de/",
+    "kontak_kantor": "https://www.wpd.de/kontakt/"
+   }
+  },
+  {
+   "id": "pt_p_7583f2d0af",
+   "isi": {
+    "situs": "https://www.ampotech.com/",
+    "kontak_kantor": {
+     "surel": [
+      "info@ampotech.com"
+     ]
+    },
+    "lokasi": {
+     "kota": "Jakarta",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "situs": "https://www.ampotech.com/",
+    "kontak_kantor": "https://www.ampotech.com/contact/",
+    "lokasi": "https://www.ampotech.com/contact/"
+   }
+  },
+  {
+   "id": "pt_p_6aa90e3b2d",
+   "isi": {
+    "situs": "https://www.seraphim-energy.com/",
+    "kontak_kantor": {
+     "surel": [
+      "info@seraphim-energy.com"
+     ]
+    },
+    "produk_merek": [
+     "modul surya",
+     "sel surya"
+    ]
+   },
+   "sumber": {
+    "situs": "https://www.seraphim-energy.com/",
+    "kontak_kantor": "https://www.seraphim-energy.com/contact-us",
+    "produk_merek": "https://www.seraphim-energy.com/"
+   }
+  },
+  {
+   "id": "kand_9db52fb978",
+   "isi": {
+    "situs": "https://www.reptbattero.com/",
+    "kontak_kantor": {
+     "surel": [
+      "market@reptbattero.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.reptbattero.com/",
+    "kontak_kantor": "https://www.reptbattero.com/contact/"
+   }
+  },
+  {
+   "id": "kand_d65b6ab5c1",
+   "isi": {
+    "situs": "https://www.catl.com/en/",
+    "kontak_kantor": {
+     "surel": [
+      "contact@catl.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.catl.com/en/",
+    "kontak_kantor": "https://www.catl.com/contactus/"
+   }
+  },
+  {
+   "id": "kand_a25e828999",
+   "isi": {
+    "situs": "https://hligreenpower.com/en"
+   },
+   "sumber": {
+    "situs": "https://hligreenpower.com/en"
+   }
+  },
+  {
+   "id": "kand_b5a2fd54eb",
+   "isi": {
+    "situs": "https://www.len.co.id/",
+    "kontak_kantor": {
+     "surel": [
+      "komunikasi.korporasi@len.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.len.co.id/",
+    "kontak_kantor": "https://www.len.co.id/kontak/"
+   }
+  },
+  {
+   "id": "kand_edf2b2c73d",
+   "isi": {
+    "situs": "https://www.thornova-solar.com/",
+    "kontak_kantor": {
+     "surel": [
+      "info@thornova-solar.com"
+     ]
+    },
+    "produk_merek": [
+     "modul surya"
+    ]
+   },
+   "sumber": {
+    "situs": "https://www.thornova-solar.com/",
+    "kontak_kantor": "https://www.thornova-solar.com/",
+    "produk_merek": "https://www.thornova-solar.com/products/"
+   }
+  },
+  {
+   "id": "kand_51d8556881",
+   "isi": {
+    "situs": "https://www.elite-solar.com/",
+    "kontak_kantor": {
+     "surel": [
+      "info@elite-solar.com"
+     ]
+    },
+    "produk_merek": [
+     "modul surya",
+     "sel surya"
+    ]
+   },
+   "sumber": {
+    "situs": "https://www.elite-solar.com/",
+    "kontak_kantor": "https://www.elite-solar.com/",
+    "produk_merek": "https://www.elite-solar.com/"
+   }
+  },
+  {
+   "id": "kand_2faa583af5",
+   "isi": {
+    "situs": "https://puragroup.com/"
+   },
+   "sumber": {
+    "situs": "https://puragroup.com/"
+   }
+  },
+  {
+   "id": "kand_4930b19366",
+   "isi": {
+    "situs": "https://adyawinsa.com/",
+    "kontak_kantor": {
+     "telepon": [
+      "+62 21 8984 1301"
+     ]
+    },
+    "produk_merek": [
+     "panel surya"
+    ]
+   },
+   "sumber": {
+    "situs": "https://adyawinsa.com/",
+    "kontak_kantor": "https://adyawinsa.com/contact-us",
+    "produk_merek": "https://adyawinsa.com/products/details/solar-panel"
+   }
+  },
+  {
+   "id": "pt_tk_7ffb6866",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+62 21 8984 1301"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://adyawinsa.com/contact-us"
+   }
+  },
+  {
+   "id": "kand_e4bd3fb50b",
+   "isi": {
+    "situs": "https://www.xinyiglass.com/",
+    "kontak_kantor": {
+     "surel": [
+      "idadmin@xinyiglass.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.xinyiglass.com/",
+    "kontak_kantor": "https://www.xinyiglass.com/contactus/index.aspx"
+   }
+  },
+  {
+   "id": "pt_p_de8c288239",
+   "isi": {
+    "situs": "https://www.tianneng.com/",
+    "produk_merek": [
+     "baterai timbal",
+     "baterai litium",
+     "sistem penyimpanan energi"
+    ]
+   },
+   "sumber": {
+    "situs": "https://www.tianneng.com/",
+    "produk_merek": "https://www.tianneng.com/"
+   }
+  },
+  {
+   "id": "pt_p_19a0c30f94",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "market@longi.com"
+     ]
+    },
+    "produk_merek": [
+     "modul surya Hi-MO",
+     "elektroliser hidrogen"
+    ]
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.longi.com/en/contact-us/",
+    "produk_merek": "https://www.longi.com/en/"
+   }
+  },
+  {
+   "id": "pt_p_42ff2c8aad",
+   "isi": {
+    "produk_merek": [
+     "modul surya Tiger Neo"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://www.jinkosolar.com/en/site/dwproduct"
+   }
+  },
+  {
+   "id": "pt_p_636350291c",
+   "isi": {
+    "produk_merek": [
+     "modul surya",
+     "TrinaTracker",
+     "Trina Storage"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://www.trinasolar.com/en-glb/"
+   }
+  },
+  {
+   "id": "pt_p_6d6378747b",
+   "isi": {
+    "produk_merek": [
+     "inverter surya",
+     "sistem penyimpanan energi",
+     "PLTS terapung",
+     "pengisi daya kendaraan listrik"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://www.sungrowpower.com/en/products"
+   }
+  },
+  {
+   "id": "pt_p_af0f14186a",
+   "isi": {
+    "produk_merek": [
+     "modul surya",
+     "inverter",
+     "sistem penyimpanan energi"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://www.csisolar.com/productsforutility/"
+   }
+  },
+  {
+   "id": "pt_p_27ae5a4203",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "corsec.mpi@medcoenergi.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://medcopower.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_a6ae037cc5",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+62 22 4283 0750",
+      "+62 22 7351 8273"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://suryaenergi.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_b1c52ad7b0",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "infopublik@pertamina.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.pertamina.com/"
+   }
+  },
+  {
+   "id": "pt_p_bdd0f2d140",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "corpsec@baritorenewables.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.baritorenewables.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_11c6f0d460",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+62 21 875 9261",
+      "+62 21 875 9263"
+     ]
+    },
+    "produk_merek": [
+     "JouleBox",
+     "JouleStick",
+     "Ulitium",
+     "sistem surya mandiri"
+    ]
+   },
+   "sumber": {
+    "kontak_kantor": "https://sundaya.com/",
+    "produk_merek": "https://sundaya.com/"
+   }
+  },
+  {
+   "id": "pt_tk_18ad2fe6",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "inquiry@pylarsurya.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://pylarsurya.com/"
+   }
+  },
+  {
+   "id": "pt_tk_65d260f1",
+   "isi": {
+    "kontak_kantor": {
+     "telepon": [
+      "+62 22 200 0190",
+      "+62 21 4288 4911"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://wiraky.co.id/"
+   }
+  },
+  {
+   "id": "pt_tk_8f1a2d3a",
+   "isi": {
+    "kontak_kantor": {
+     "surel": [
+      "procurement@usahabaktiperkasa.com"
+     ]
+    }
+   },
+   "sumber": {
+    "kontak_kantor": "https://www.usahabaktiperkasa.com/"
+   }
+  },
+  {
+   "id": "kand_2d95b50052",
+   "isi": {
+    "situs": "https://tmai.co.id/",
+    "kontak_kantor": {
+     "surel": [
+      "commercial@tmai.co.id"
+     ]
+    },
+    "produk_merek": [
+     "modul surya",
+     "sel surya"
+    ]
+   },
+   "sumber": {
+    "situs": "https://tmai.co.id/",
+    "kontak_kantor": "https://tmai.co.id/contact",
+    "produk_merek": "https://tmai.co.id/products"
+   }
+  },
+  {
+   "id": "kand_fde76386df",
+   "isi": {
+    "situs": "https://celesta.asia/",
+    "kontak_kantor": {
+     "surel": [
+      "info@celesta.co.id"
+     ]
+    },
+    "produk_merek": [
+     "Celesta",
+     "panel surya",
+     "inverter",
+     "lampu jalan surya",
+     "pengendali pengisian surya"
+    ]
+   },
+   "sumber": {
+    "situs": "https://celesta.asia/",
+    "kontak_kantor": "https://celesta.asia/",
+    "produk_merek": "https://celesta.asia/?product_cat=solar-panel"
+   }
+  },
+  {
+   "id": "pt_p_2b3245fb7a",
+   "isi": {
+    "situs": "https://www.hijau.co.id/",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "kontak_kantor": {
+     "surel": [
+      "marketing@hijau.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.hijau.co.id/",
+    "lokasi": "https://www.hijau.co.id/",
+    "kontak_kantor": "https://www.hijau.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_4edccffadf",
+   "isi": {
+    "situs": "https://belsolar.co.id/",
+    "lokasi": {
+     "kota": "Jakarta Utara",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "situs": "https://belsolar.co.id/",
+    "lokasi": "https://belsolar.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_77262177a9",
+   "isi": {
+    "situs": "https://jarwinn.com/",
+    "lokasi": {
+     "kota": "Tangerang Selatan",
+     "provinsi": "Banten"
+    }
+   },
+   "sumber": {
+    "situs": "https://jarwinn.com/",
+    "lokasi": "https://jarwinn.com/contact/"
+   }
+  },
+  {
+   "id": "pt_p_eac19cc9b7",
+   "isi": {
+    "situs": "https://www.smsolarindo.com/",
+    "lokasi": {
+     "kota": "Bogor",
+     "provinsi": "Jawa Barat"
+    },
+    "kontak_kantor": {
+     "surel": [
+      "sales@smsolarindo.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.smsolarindo.com/",
+    "lokasi": "https://www.smsolarindo.com/",
+    "kontak_kantor": "https://www.smsolarindo.com/"
+   }
+  },
+  {
+   "id": "pt_p_cdd8f43abe",
+   "isi": {
+    "situs": "https://eternal.co.id/",
+    "lokasi": {
+     "kota": "Surabaya",
+     "provinsi": "Jawa Timur"
+    },
+    "kontak_kantor": {
+     "surel": [
+      "info@pteternal.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://eternal.co.id/",
+    "lokasi": "https://eternal.co.id/",
+    "kontak_kantor": "https://eternal.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_54c31c66e1",
+   "isi": {
+    "situs": "https://plp.com/au/international-operations-overview/asia-pacific/plp-indonesia",
+    "lokasi": {
+     "kota": "Bekasi",
+     "provinsi": "Jawa Barat"
+    },
+    "kontak_kantor": {
+     "telepon": [
+      "+62 21 893 4866"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://plp.com/au/international-operations-overview/asia-pacific/plp-indonesia",
+    "lokasi": "https://plp.com/au/international-operations-overview/asia-pacific/plp-indonesia",
+    "kontak_kantor": "https://plp.com/au/international-operations-overview/asia-pacific/plp-indonesia"
+   }
+  },
+  {
+   "id": "pt_p_9e2c1b705c",
+   "isi": {
+    "situs": "https://www.leinpower.com/",
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "situs": "https://www.leinpower.com/",
+    "lokasi": "https://www.leinpower.com/about/"
+   }
+  },
+  {
+   "id": "pt_p_ab4c81173f",
+   "isi": {
+    "situs": "https://www.tmlenergy.co.id/",
+    "lokasi": {
+     "kota": "Bandung",
+     "provinsi": "Jawa Barat"
+    },
+    "kontak_kantor": {
+     "surel": [
+      "marketing@tmlenergy.co.id"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://www.tmlenergy.co.id/",
+    "lokasi": "https://www.tmlenergy.co.id/",
+    "kontak_kantor": "https://www.tmlenergy.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_2869285953",
+   "isi": {
+    "situs": "https://inecosolar.com/",
+    "kontak_kantor": {
+     "surel": [
+      "contact@inecosolar.com"
+     ]
+    }
+   },
+   "sumber": {
+    "situs": "https://inecosolar.com/",
+    "kontak_kantor": "https://inecosolar.com/"
+   }
+  },
+  {
+   "id": "pt_p_0ed65b38b8",
+   "isi": {
+    "situs": "https://denera.co.id/"
+   },
+   "sumber": {
+    "situs": "https://denera.co.id/"
+   }
+  },
+  {
+   "id": "kand_8f51f4a02a",
+   "isi": {
+    "kapasitas_mwp_tahun": 25
+   },
+   "sumber": {
+    "kapasitas_mwp_tahun": "https://iesr.or.id/wp-content/uploads/2025/07/Industri-Modul-Surya-Dalam-Negeri-dalam-Transisi-Energi-Nasional-Solehan-Direktorat-Jenderal-ILMATE-Kementerian-Perindustrian-RI.pdf"
+   }
+  },
+  {
+   "id": "kand_9243eafbe2",
+   "isi": {
+    "kapasitas_mwp_tahun": 50
+   },
+   "sumber": {
+    "kapasitas_mwp_tahun": "https://iesr.or.id/wp-content/uploads/2025/07/Industri-Modul-Surya-Dalam-Negeri-dalam-Transisi-Energi-Nasional-Solehan-Direktorat-Jenderal-ILMATE-Kementerian-Perindustrian-RI.pdf"
+   }
+  },
+  {
+   "id": "pt_p_bd4e2d9bd2",
+   "isi": {
+    "produk_merek": [
+     "aluminium ingot",
+     "aluminium billet",
+     "aluminium alloy"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://www.inalum.id/id/produksi"
+   }
+  },
+  {
+   "id": "pt_p_a8773dd238",
+   "isi": {
+    "produk_merek": [
+     "inverter SMA",
+     "inverter Huawei",
+     "inverter Deye",
+     "panel surya Trina"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://www.inutec.id/"
+   }
+  },
+  {
+   "id": "pt_p_a583775fbb",
+   "isi": {
+    "produk_merek": [
+     "panel listrik tegangan rendah"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://deltajaya.id/"
+   }
+  },
+  {
+   "id": "pt_p_f05b131e81",
+   "isi": {
+    "produk_merek": [
+     "modul surya",
+     "Nusa PV"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://www.idnsolar.co.id/"
+   }
+  },
+  {
+   "id": "pt_p_8f492fd02b",
+   "isi": {
+    "produk_merek": [
+     "panel tegangan menengah dan rendah",
+     "UPS",
+     "perangkat kelistrikan"
+    ]
+   },
+   "sumber": {
+    "produk_merek": "https://distritamaperkasa.com/produk"
+   }
+  }
+ ]
+}

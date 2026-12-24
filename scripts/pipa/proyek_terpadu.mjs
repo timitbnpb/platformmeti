@@ -10,6 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { kodeProvinsi } from './_panen_umum.mjs';
 import { barisRinci } from '../../public/inti/agregat_proyek.js';
 import { mwProyek, proyekProvinsi } from './potret_wilayah.mjs';
+import { pasang, bacaPelengkap } from './pelengkap.mjs';
 import { bacaKoreksi, terapkanProyek, terapkanTerpadu } from './proyek_koreksi.mjs';
 
 export const AMBANG_GABUNG = 0.85;
@@ -136,7 +137,7 @@ function leburKembar(a, b) {
 }
 
 /** masukan: {proyek, ruptl, gem, peristiwa, organisasi}; kembalikan objek keluaran. */
-export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum, koreksi = [] }, tanggal) {
+export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas, sebelum, koreksi = [], pelengkap = [] }, tanggal) {
   const tahunData = Number(String(tanggal).slice(0, 4));
   const io = indeksOrganisasi(organisasi);
   const rilis = Object.fromEntries((gem.sumber || []).map((s) => [s.tracker, s.rilis]));
@@ -237,6 +238,12 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
 
   // koreksi tulisan tangan menang atas semua sumber; PLTM (minihidro) di atas 10 MW = salah urai, ditahan sampai ditinjau
   terapkanTerpadu(baris, koreksi);
+  // isian dari sumber publik (data/pelengkap/proyek-*.json) sebelum titik dan jenis pemilik diturunkan
+  for (const p of pelengkap) pasang({ baris }, p);
+  for (const r of baris) {
+    if (r.sumber_isian?.prov) Object.assign(r, provDari(r.prov));
+    if (r.sumber_isian?.pemilik) r.pemilik = pemilikDari([{ nilai: r.pemilik.nama, organisasi_id: r.pemilik.org_id }], io) || r.pemilik;
+  }
   for (const r of baris) if (/^PLTM\b/.test(r.nama) && r.mw > 10) r.ragu = true;
   for (const r of baris) { const n = namaIndonesia(r.nama, r.tek); if (n !== r.nama) { r.nama_sumber = r.nama; r.nama = n; } }
 
@@ -334,7 +341,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + new Date().toISOString().slice(0, 10)).slice(10);
   const P = J('public/data/proyek.json'), koreksi = bacaKoreksi();
   terapkanProyek(P.baris, koreksi);
-  const d = bangun({ proyek: P, koreksi, ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
+  const d = bangun({ proyek: P, koreksi, pelengkap: bacaPelengkap('proyek_terpadu.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
   fs.writeFileSync('public/data/proyek_terpadu.json', JSON.stringify(d));
   samakanTitik(P.baris, d, koreksi);
   for (const p of P.baris) { const n = namaIndonesia(p.nama, p.teknologi); if (n !== p.nama) { p.nama_sumber = p.nama; p.nama_asal ??= p.nama; p.nama = n; } }
