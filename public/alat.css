@@ -1,7 +1,7 @@
 /* /alat: tata letak daftar alat, formulir, dan hasil. Kartu, tombol, dan isian memakai inti. */
 .al-cari{max-width:520px}
-.al-klp{display:grid;gap:12px}
-.al-daftar{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.al-klp{display:grid;gap:14px;margin-top:20px}
+.al-daftar{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
 .al-daftar li{display:grid}
 .al-daftar li[hidden],.al-klp[hidden]{display:none}
 .al-butir{display:grid;gap:8px;align-content:start;justify-items:start;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow);color:var(--ink);text-decoration:none}

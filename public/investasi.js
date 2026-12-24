@@ -57,13 +57,13 @@ function daftar() {
 const tunda = () => nanti(daftar);
 
 /* ---------- kerangka ---------- */
-const opsiTek = () => [["", t("iv.f.semua_tek"), "tek:surya"], ...["surya", "hidro", "bayu", "panas-bumi", "bioenergi"].filter((k) => D.baris.some((b) => b.tek === k)).map((k) => [k, t("pj.tek." + k), "tek:" + k, D.baris.filter((b) => b.tek === k).length])];
+const opsiTek = () => [["", t("iv.f.tek"), "tek:surya"], ...["surya", "hidro", "bayu", "panas-bumi", "bioenergi"].filter((k) => D.baris.some((b) => b.tek === k)).map((k) => [k, t("pj.tek." + k), "tek:" + k, D.baris.filter((b) => b.tek === k).length])];
 const opsiProv = () => {
   const m = new Map(D.baris.map((b) => [b.prov_kode, b.prov]));
-  return [["", t("iv.f.semua_prov"), "peta"], ...[...m].sort((a, z) => a[1].localeCompare(z[1], "id")).map(([k, n]) => [k, n, "prov:" + k, D.baris.filter((b) => b.prov_kode === k).length])];
+  return [["", t("iv.f.prov"), "peta"], ...[...m].sort((a, z) => a[1].localeCompare(z[1], "id")).map(([k, n]) => [k, n, "prov:" + k, D.baris.filter((b) => b.prov_kode === k).length])];
 };
-const opsiUkuran = () => [["", t("iv.f.semua_ukuran"), "petir"], ...KELAS_UKURAN.map(([k]) => [k, t("iv.uk." + k), "petir", D.baris.filter((b) => b.ukuran === k).length])];
-const opsiSkor = () => [["", t("iv.f.semua_skor"), "grafik"], ...["t", "s", "r"].map((k) => [k, t("iv.sk." + k, { a: AMBANG.tinggi, b: AMBANG.sedang }), "grafik", D.baris.filter((b) => b.tingkat === k).length])];
+const opsiUkuran = () => [["", t("iv.f.ukuran"), "petir"], ...KELAS_UKURAN.map(([k]) => [k, t("iv.uk." + k), "petir", D.baris.filter((b) => b.ukuran === k).length])];
+const opsiSkor = () => [["", t("iv.f.skor"), "grafik"], ...["t", "s", "r"].map((k) => [k, t("iv.sk." + k, { a: AMBANG.tinggi, b: AMBANG.sedang }), "grafik", D.baris.filter((b) => b.tingkat === k).length])];
 const opsiUrut = () => Object.keys(URUT).map((k) => [k, t("iv.urut." + k), "tabel"]);
 
 function kerangka() {

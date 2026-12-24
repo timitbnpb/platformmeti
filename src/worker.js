@@ -184,6 +184,13 @@ const TERKUNCI = [
 ];
 const NAMA_BIDANG = { organisasi: "Organisasi & antarlembaga", advokasi: "Advokasi & regulasi", sdm: "SDM & sertifikasi", pendanaan: "Pendanaan & investasi", umkm: "UMKM & koperasi", esg: "ESG", komunikasi: "Komunikasi publik", internasional: "Kerja sama internasional", data: "Data & digital" };
 const TIDAK_ADA = () => new Response("Tidak ditemukan", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
+/* profil atau halaman yang alamatnya sah tetapi isinya tidak ada: halaman 404 situs, bukan teks polos */
+async function tidakAdaHalaman(env, url) {
+  const r = await env.ASSETS.fetch(new Request(new URL("/404", url)));
+  if (!r.ok && r.status !== 404) return TIDAK_ADA();
+  const h = new Headers(r.headers); h.set("cache-control", "no-store"); h.delete("etag");
+  return new Response(r.body, { status: 404, headers: h });
+}
 const LANGSUNG_404 = /^\/(direktori|admin)\.html$/;
 // Halaman yang digabung (Peluang+Kelayakan, Kalender+Event, Galeri+Video+Podcast): tautan lama dialihkan 301 ke tab barunya, query dipertahankan.
 // Tujuan ?tab= (bukan #) dipakai bila halaman lama punya jangkar sendiri (#lahan, #<besaran>): peramban membawanya ke alamat baru.
@@ -257,7 +264,7 @@ async function halaman(req, env, url, akun) {
   }
   let m;
   if ((m = path.match(/^\/([op])\/([^/]+)$/)) && (req.method === "GET" || req.method === "HEAD")) {
-    return (await halamanProfil(req, env, url, m[1], m[2])) ?? TIDAK_ADA();
+    return (await halamanProfil(req, env, url, m[1], m[2])) ?? tidakAdaHalaman(env, url);
   }
   // Tautan berhenti newsletter (terbuka, bertoken di query): halaman yang sama dengan /langganan, mode dipilih skrip dari jalurnya.
   // Token lacak hidup di fragmen (/daftar/lacak#<token>), tidak pernah dikirim ke server. Rute lama bertoken di jalur dialihkan ke versi fragmen.
@@ -267,29 +274,29 @@ async function halaman(req, env, url, akun) {
   if (/^\/sertifikat\/[va]\/\d{1,9}\.[0-9a-f]{32}$/.test(path) && (req.method === "GET" || req.method === "HEAD")) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/sertifikat_v", url), { method: req.method })));
   if (/^\/kta\/v\/\d{1,9}\.[0-9a-f]{32}$/.test(path) && (req.method === "GET" || req.method === "HEAD")) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/kta_v", url), { method: req.method })));
   if ((m = path.match(/^\/siaran-pers\/([^/]+)$/)) && (req.method === "GET" || req.method === "HEAD")) {
-    return (await halamanSiaran(req, env, url, m[1])) ?? TIDAK_ADA();
+    return (await halamanSiaran(req, env, url, m[1])) ?? tidakAdaHalaman(env, url);
   }
   // /meti-wilayah/<kode BPS>: halaman yang sama dengan /meti-wilayah, judul diisi dari katalog (SSR judul); kode tak dikenal = 404.
   if ((m = path.match(/^\/meti-wilayah\/(\d{2})\/kelola$/)) && namaProvinsi(m[1])) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/meti-wilayah-kelola", url), req)));
   if ((m = path.match(/^\/meti-wilayah\/([^/]+)$/))) {
     const nama = namaProvinsi(m[1]);
-    if (!nama) return TIDAK_ADA();
+    if (!nama) return tidakAdaHalaman(env, url);
     const res = await env.ASSETS.fetch(new Request(new URL("/meti-wilayah", url), req));
     if (!res.ok || req.method === "HEAD") return res;
     return halamanPrivat(halamanHtml(gantiJudul(await res.text(), `METI Wilayah ${nama} | Direktori METI`), res));
   }
   if ((m = path.match(/^\/wilayah\/([^/]+)$/))) {
-    if (!/^\d{2}$/.test(m[1])) return TIDAK_ADA();
+    if (!/^\d{2}$/.test(m[1])) return tidakAdaHalaman(env, url);
     return env.ASSETS.fetch(new Request(new URL("/wilayah", url), req));
   }
   if ((m = path.match(/^\/event\/([a-z0-9][a-z0-9-]{0,78})$/))) return env.ASSETS.fetch(new Request(new URL("/event_detail", url), req));
   if ((m = path.match(/^\/video\/([\w-]{11})$/))) return halamanVideo(req, env, url, m[1]);
   // Profil anggota lain: cangkang statis /anggota (public/anggota.html); data dari /api/profil/<id> menurut privasi.
   if ((m = path.match(/^\/anggota\/\d{1,12}$/))) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/anggota", url), req)));
-  if ((m = path.match(/^\/(event|video)\/.+$/))) return TIDAK_ADA();
+  if ((m = path.match(/^\/(event|video)\/.+$/))) return tidakAdaHalaman(env, url);
   if ((m = path.match(/^\/teknologi\/([^/]+)$/))) {
     const nama = NAMA_TEKNOLOGI[m[1]];
-    if (!nama) return TIDAK_ADA();
+    if (!nama) return tidakAdaHalaman(env, url);
     const res = await env.ASSETS.fetch(new Request(new URL("/teknologi", url), req));
     if (!res.ok || req.method === "HEAD") return res;
     return halamanHtml(gantiJudul(await res.text(), `${nama} | Direktori METI`), res);
@@ -297,7 +304,7 @@ async function halaman(req, env, url, akun) {
   // Ruang bidang METI (menu Bidang): satu cangkang statis /bidang, isi dari public/bidang.js menurut slug.
   if ((m = path.match(/^\/bidang\/([a-z]{2,20})$/))) {
     const nama = NAMA_BIDANG[m[1]];
-    if (!nama) return TIDAK_ADA();
+    if (!nama) return tidakAdaHalaman(env, url);
     const res = await env.ASSETS.fetch(new Request(new URL("/bidang", url), req));
     if (!res.ok || req.method === "HEAD") return res;
     return halamanHtml(gantiJudul(await res.text(), `${nama} | Direktori METI`), res);
@@ -319,7 +326,7 @@ export async function halamanSistemKawasan(req, env, url, jenis, id) {
   try {
     nama = (await petaNama(env, url, jenis === "sistem" ? "sistem_pln" : "kawasan_industri", "id", namaStr)).get(id) ?? null;
   } catch { nama = null; }
-  if (!nama) return TIDAK_ADA();
+  if (!nama) return tidakAdaHalaman(env, url);
   const res = await env.ASSETS.fetch(new Request(new URL("/" + jenis, url), req));
   if (!res.ok || req.method === "HEAD") return res;
   return halamanHtml(gantiJudul(await res.text(), `${String(nama).slice(0, 140)} | ${jenis === "sistem" ? "Sistem kelistrikan PLN" : "Kawasan industri dan KEK"} | Direktori METI`), res);
@@ -329,7 +336,7 @@ export async function halamanSistemKawasan(req, env, url, jenis, id) {
 export async function halamanProgram(req, env, url, kode) {
   let nama = null;
   nama = (await petaNama(env, url, "program_analisis", "kode", (g) => g.nama?.id)).get(kode) ?? null;
-  if (!nama) return TIDAK_ADA();
+  if (!nama) return tidakAdaHalaman(env, url);
   const res = await env.ASSETS.fetch(new Request(new URL("/program", url), req));
   if (!res.ok || req.method === "HEAD") return res;
   return halamanHtml(gantiJudul(await res.text(), `${String(nama).slice(0, 140)} | Program energi METI`), res);

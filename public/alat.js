@@ -5,7 +5,7 @@ import { esc, ikon, hantuHtml, debounce, rupiah } from "/inti/umum.js";
 import { t, angka } from "/i18n.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, saatBahasa } from "/analisis.js";
 import { khSisi } from "/inti/kh.js";
-import { exHtml } from "/inti/komponen.js";
+import { exHtml, cariHtml } from "/inti/komponen.js";
 import { hipPil, buktiHtml } from "/inti/bukti.js";
 import { unduhBlob, kabar } from "/inti/aksi_ex.js";
 import { ALAT, KELOMPOK, nilaiMedan } from "/alat/registri.js";
@@ -32,7 +32,7 @@ const tulis = (n, sat, d) => pisah(n, sat, d).filter(Boolean).join(" ");
 /* ---------- daftar ---------- */
 const butirHtml = (x) => `<li data-cari="${esc((x.id + " " + t("alat." + x.id + ".judul") + " " + t("alat." + x.id + ".ringkas")).toLowerCase())}"><a class="al-butir" href="/alat?a=${esc(x.id)}"><span class="jm-kpi-ik">${ikon(x.ikon, 20)}</span><b>${esc(t("alat." + x.id + ".judul"))}</b><span class="jm-bantu">${esc(t("alat." + x.id + ".ringkas"))}</span></a></li>`;
 function gambarDaftar() {
-  $("isiAlat").innerHTML = `<div class="jm-medan al-cari"><label for="alCari">${esc(t("alat.cari"))}</label><input class="jm-isian" type="search" id="alCari" autocomplete="off" enterkeyhint="search"></div>
+  $("isiAlat").innerHTML = `<div class="jm-saring al-cari">${cariHtml({ id: "alCari", label: t("alat.cari") })}</div>
     <p class="jm-bantu" id="alNihil" role="status" hidden>${esc(t("alat.nihil"))}</p>
     ${KELOMPOK.map((k) => {
       const isi = ALAT.filter((x) => x.untuk === k);
