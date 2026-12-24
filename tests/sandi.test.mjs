@@ -44,7 +44,10 @@ test("S4 perbandingan waktu tetap: samaTetap tanpa keluar awal, panjang beda fal
   const A = "a".repeat(64), awal = "b" + "a".repeat(63), akhir = "a".repeat(63) + "b";
   const ukur = (x) => { const t = process.hrtime.bigint(); for (let i = 0; i < 20000; i++) samaTetap(A, x); return Number(process.hrtime.bigint() - t); };
   ukur(awal); ukur(akhir);
-  const r = ukur(awal) / ukur(akhir);
+  // minimum 9 putaran selang-seling: jeda penjadwal saat komputer sibuk hanya menambah waktu, tidak pernah menguranginya
+  let a = Infinity, b = Infinity;
+  for (let i = 0; i < 9; i++) { a = Math.min(a, ukur(awal)); b = Math.min(b, ukur(akhir)); }
+  const r = a / b;
   assert.ok(r > 0.5 && r < 2, `rasio waktu ${r}`);
 });
 

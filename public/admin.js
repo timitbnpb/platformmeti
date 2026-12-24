@@ -1,5 +1,6 @@
 /* /admin: tab Akun (JM-B05) dan tab Jejak (JM-B07). Hak ditegakkan di server; layar hanya tidak menampilkan yang bukan haknya.
    INP: chrome (tab aktif, nilai filter, tombol) berubah seketika di handler; render tabel menyusul lewat nanti(). */
+import { segarkan } from "/inti/kesegaran.js";
 import { t, ada, angka, tanggal, tanggalDariUnix, jam } from "/i18n.js";
 import { esc, api, nanti, debounce, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
@@ -51,6 +52,8 @@ if (!saya.masuk) {
 } else if (!STAF.includes(saya.peran)) {
   isi.innerHTML = kosongHtml("jm.akses.ditolak");
 } else {
+  // Server menolak perubahan akun selama dua langkah belum dipasang (totp_wajib): ajak di depan, bukan sesudah gagal.
+  if (saya.perlu_totp) isi.insertAdjacentHTML("beforebegin", `<div class="jm-pesan jm-pesan-galat" role="status">${ikon("perisai")}<span>${esc(t("adm.totp.ajak"))} <a href="/profil-saya#keamanan">${esc(t("adm.totp.buka"))}</a></span></div>`);
   jalan();
 }
 
@@ -99,7 +102,7 @@ function jalan() {
     const kaki = $("sisiKaki");
     if (!kaki || !adm) return;
     const d = await fetch("/data/kesegaran.json").then((r) => (r.ok ? r.json() : null)).catch(() => null);
-    const n = d?.ringkas || {};
+    const n = segarkan(d)?.ringkas || {};
     if (!d || !kaki.isConnected) return;
     kaki.innerHTML = `<p class="jm-sisi-j">${ikon("jam", 18)}<span>${esc(t("adm.rs.segar"))}</span></p>${["segar", "perlu", "basi"].map((s) => `<button type="button" class="jm-sisi-s" data-ke="kesegaran"><span>${esc(t("kes.s." + s))}</span><b class="jm-pil ${s === "segar" ? "jm-pil-ok" : s === "perlu" ? "jm-pil-warn" : "jm-pil-bad"}">${esc(angka(n[s] || 0))}</b></button>`).join("")}`;
   };

@@ -50,6 +50,7 @@
       "GET /api/admin/macet": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/meti-wilayah": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/org": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/pantau": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pendaftaran": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pendaftaran/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pendaftaran/:id/foto": "tests/e2e/rute-peran.test.mjs",
@@ -313,6 +314,7 @@
       "POST /api/otorisasi/:sumber/:ref/revisi": "tests/naskah.test.mjs",
       "POST /api/otorisasi/:sumber/:ref/setujui": "tests/naskah.test.mjs",
       "POST /api/otorisasi/:sumber/:ref/tolak": "tests/naskah.test.mjs",
+      "POST /api/pantau": "tests/e2e/rute-peran.test.mjs",
       "POST /api/perkenalan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/perkenalan/:id/jawab": "tests/e2e/rute-peran.test.mjs",
       "POST /api/permintaan-hijau": "tests/e2e/rute-peran.test.mjs",
@@ -338,7 +340,9 @@
       "POST /api/surel": "tests/e2e/rute-peran.test.mjs",
       "POST /api/survei-tahunan": "tests/e2e/sisa-audit.test.mjs",
       "POST /api/tanya": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/tanya/nilai": "tests/tanya-nilai.test.mjs",
       "POST /api/tur/:tur/selesai": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wa/tanya": "tests/wa-bot.test.mjs",
       "PUT /api/admin/konten-beranda": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/kotak/tugas": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/kuis/:rekaman": "tests/e2e/rute-peran.test.mjs",
@@ -989,6 +993,19 @@
         ]
       },
       "GET /api/admin/org": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/pantau": {
         "benar": [
           "admin",
           "super"
@@ -4402,6 +4419,19 @@
           "admin"
         ]
       },
+      "POST /api/pantau": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/perkenalan": {
         "benar": [
           "anggota",
@@ -4714,6 +4744,14 @@
           "tamu"
         ]
       },
+      "POST /api/tanya/nilai": {
+        "benar": [
+          "anggota"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/tanya": {
         "benar": [
           "anggota",
@@ -4739,6 +4777,18 @@
         "salah": [
           "tamu"
         ]
+      },
+      "POST /api/wa/tanya": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
       },
       "PUT /api/admin/konten-beranda": {
         "benar": [
@@ -4993,9 +5043,10 @@
       "POST /api/langganan": "Ajakan newsletter publik, K19 turunan (API_PUBLIK).",
       "POST /api/langganan/berhenti": "Berhenti newsletter bertoken (API_PUBLIK).",
       "POST /api/masuk": "Alur masuk (API_PUBLIK).",
-      "POST /api/masuk/totp": "Langkah kedua masuk (API_PUBLIK): sesi belum ada; bukti = tiket 5 menit dari sandi atau Google + kode TOTP atau pemulihan, laju per IP dan per akun."
+      "POST /api/masuk/totp": "Langkah kedua masuk (API_PUBLIK): sesi belum ada; bukti = tiket 5 menit dari sandi atau Google + kode TOTP atau pemulihan, laju per IP dan per akun.",
+      "POST /api/wa/tanya": "Bot WhatsApp 24 Des (E-18): tanpa sesi, dijaga secret WA_RAHASIA dan batas laju (API_PUBLIK)."
     },
-    "jumlah_minimal": 358,
+    "jumlah_minimal": 361,
     "belum_batas": 2
   }
 }
