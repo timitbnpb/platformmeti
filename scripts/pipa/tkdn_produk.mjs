@@ -28,7 +28,22 @@ export function tanggalIso(t) { // "03 Sep 2027" -> "2027-09-03"
   const m = String(t || '').trim().match(/^(\d{1,2}) ([A-Za-z]{3})[a-z]* (\d{4})$/); const b = m && BULAN[m[2].toLowerCase()];
   return b ? `${m[3]}-${String(b).padStart(2, '0')}-${m[1].padStart(2, '0')}` : null;
 }
-export const kategori = (r) => { const t = [r.produk, r.tipe, ...(r.spesifikasi || [])].join(' '); if (BUKAN.test(t + ' ' + (r.kelompok_barang || ''))) return null; return (KAT.find(([, re]) => re.test(t)) || [])[0] || null; };
+/* Barang yang hanya MENYEBUT inverter, baterai, atau panel surya di spesifikasinya (mesin cuci, mikrofon, alat medis, lampu jalan, UPS, panel motor) bukan komponen energi. */
+export const BUKAN_KOMPONEN = /mesin cuci|ironn?er|setrika|pemilah sampah|ball mill|mikropon|microphone|stadiometer|specimen|\becg\b|bus listrik|luminer|penerangan|panel inverter|starter|genset|trolley|pressure vessel|\bups\b|uninterrupt|dilengkapi dengan panel surya/i;
+const PENYANGGA = /floater|pelampung|penyangga|rangka|solar mont|mounting/i;
+export const kategori = (r) => {
+  const t = [r.produk, r.tipe, ...(r.spesifikasi || [])].join(' ');
+  if (BUKAN.test(t + ' ' + (r.kelompok_barang || '')) || BUKAN_KOMPONEN.test(t)) return null;
+  const k = (KAT.find(([, re]) => re.test(t)) || [])[0] || null;
+  if (k === 'modul') return PENYANGGA.test(r.produk || '') ? 'struktur' : /bater|batter/i.test(r.produk || '') ? 'baterai' : k;
+  return k;
+};
+/** Terapkan aturan kategori terbaru ke baris yang sudah terbit (bahan mentah tidak ada di repo). Id lama tetap. */
+export function rapikan(d) {
+  const baris = d.baris.flatMap((b) => { const k = kategori(b); return k ? [{ ...b, kategori: k }] : []; }), per = {};
+  for (const b of baris) per[b.kategori] = (per[b.kategori] || 0) + 1;
+  return { ...d, jumlah: baris.length, baris, meta: { ...d.meta, per_kategori: per, jumlah_pabrikan: new Set(baris.map((b) => b.pabrikan)).size, celah: CELAH } };
+}
 
 export function bangun(rowsDariBerkas, org = []) {
   const idx = indeksOrg(org), cache = new Map(), lihat = new Set(), out = [];
@@ -47,7 +62,7 @@ export function bangun(rowsDariBerkas, org = []) {
 export const CELAH = [
   'Hanya hasil pencarian kata kunci (rantai_teknologi_panen.mjs, hingga 8 halaman per kata); sertifikat yang namanya tidak memuat kata kunci tidak tercakup. Bukan sensus semua sertifikat.',
   'Nomor sertifikat tidak tampil di daftar hasil pencarian publik; halaman detail dan /api/ tidak dipanen (robots.txt). Kolom ini tidak ada.',
-  'Kategori ditentukan dari kata kunci pada nama produk/tipe/spesifikasi: "struktur" hanya tiang/menara/mounting; bisa meleset pada nama ganjil. Pabrikan ditautkan ke organisasi hanya bila nama bersih cocok persis (atau Jaccard >= 0,8 tanpa pesaing).',
+  'Kategori ditentukan dari kata kunci pada nama produk/tipe/spesifikasi: "struktur" hanya tiang/menara/mounting; barang yang hanya menyebut inverter, baterai, atau panel surya di spesifikasinya (peralatan rumah tangga, alat medis, lampu jalan, UPS) dikeluarkan; bisa meleset pada nama ganjil. Pabrikan ditautkan ke organisasi hanya bila nama bersih cocok persis (atau Jaccard >= 0,8 tanpa pesaing).',
   'aktif dihitung terhadap tanggal akses data (2026-11-08), bukan jam saat ini.',
 ];
 function selftest() {
@@ -56,6 +71,10 @@ function selftest() {
   assert.equal(kategori({ produk: 'Kabel Serat Optik', spesifikasi: [] }), null);
   assert.equal(kategori({ produk: 'Inverter Pendingin Ruangan', spesifikasi: [] }), null);
   assert.equal(kategori({ produk: 'Modul Surya Inverter', spesifikasi: [] }), 'modul');
+  assert.equal(kategori({ produk: 'MESIN CUCI', spesifikasi: ['Steam Inverter Low Watt'] }), null);
+  assert.equal(kategori({ produk: 'Mikropon Wireless', spesifikasi: ['battery pack 3100 mAh'] }), null);
+  assert.equal(kategori({ produk: 'Floater Panel Surya', spesifikasi: [] }), 'struktur');
+  assert.equal(kategori({ produk: 'Inverter', tipe: 'Inverter Off Grid', spesifikasi: [] }), 'inverter');
   const b = bangun([{ url: 'https://tkdn.kemenperin.go.id/sertifikat?q=x', rows: [{ perusahaan: 'PT Uji', produk: 'Kabel Listrik', tipe: 'A', berlaku_sd: '01 Jan 2020', tkdn_persen: 40, spesifikasi: [] }, { perusahaan: 'PT Uji', produk: 'Kabel Listrik', tipe: 'A', berlaku_sd: '01 Jan 2020', tkdn_persen: 40, spesifikasi: [] }] }], [{ id: 'o1', nama: 'PT Uji' }]);
   assert.equal(b.length, 1); assert.equal(b[0].aktif, false); assert.equal(b[0].pabrikan_org_id, 'o1');
   console.log('selftest ok');
@@ -69,5 +88,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const o = bungkus({ baris: ok, sumber: SUMBER, celah: CELAH, ditolak, tambahMeta: { per_kategori: per, jumlah_pabrikan: new Set(ok.map((b) => b.pabrikan)).size } });
     o.dibangun_pada = TGL; o.meta.diperbarui = TGL;
     console.log(tulis('tkdn_produk', o), ok.length, JSON.stringify(per));
-  } else console.log('pakai: --bangun | --selftest');
+  } else if (process.argv[2] === '--rapikan') {
+    const d = baca('public/data/tkdn_produk.json'), o = rapikan(d);
+    console.log(tulis('tkdn_produk', o), d.baris.length, 'jadi', o.jumlah, JSON.stringify(o.meta.per_kategori));
+  } else console.log('pakai: --bangun | --rapikan | --selftest');
 }

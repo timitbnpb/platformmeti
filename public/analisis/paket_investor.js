@@ -31,7 +31,7 @@ function tanggalBukti(s, panen) {
 const GRUP = [[/\bPLN\b|Indonesia Power|Nusantara Power|Pembangkitan Jawa Bali/i, "PLN"], [/Barito Renewables/i, "Barito Renewables"], [/^(PT\.? )?Pertamina( Geothermal Energy)?( Tbk| \(Persero\))*$/i, "Pertamina"]];
 export const grupPemilik = (nm) => GRUP.find(([r]) => r.test(nm))?.[1] ?? nm.replace(/^PT\.?\s+|\s+(Tbk|\(Persero\))\.?/gi, "").trim().toLowerCase();
 /* Pengumuman AMDAL ulang: teknologi dan MW sama, provinsi tidak bertentangan, dan nama kegiatan berbagi kata khas. Yang terbaru dipakai. */
-const UMUM = /^(rencana|kegiatan|pembangunan|pembangkit|tenaga|listrik|surya|minihidro|minihydro|mikrohidro|hydro|terapung|kapasitas|waduk|special|facilit\w*|penunjang\w*|sarana|beserta|pengoperasian|energi|sumber|terbarukan|bendungan|panas|eksplorasi|fasilitas|pendukung\w*|operasional)$/;
+const UMUM = /^(rencana|kegiatan|pembangunan|pembangkit|tenaga|listrik|surya|minihidro|minihydro|mikrohidro|hydro|terapung|kapasitas|waduk|special|facilit\w*|penunjang\w*|sarana|beserta|pengoperasian|energi|sumber|terbarukan|bendungan|panas|eksplorasi|fasilitas|pendukung\w*|operasional|untuk|dengan|dalam|serta|kabupaten|provinsi|kecamatan|kelurahan|penambahan|pengembangan|access|wellpad|lokasi|proyek)$/;
 const khas = (x) => (x.nama_kegiatan || "").toLowerCase().split(/[^a-z]+/).filter((w) => w.length >= 5 && !UMUM.test(w));
 export function tanpaUlang(a) {
   const hasil = [];
@@ -98,7 +98,7 @@ export const hitung = {
   },
   "inv-macet": (d) => {
     const pt = new Map(PT(d).map((x) => [x.id, x]));
-    const b = d["proyek_macet.json"].baris.flatMap((x) => { const q = pt.get(x.id); return q?.mw > 0 ? [{ tek: q.tek, mw: q.mw, tanda: x.kelas !== "normal" }] : []; });
+    const b = d["proyek_macet.json"].baris.flatMap((x) => { const q = pt.get(x.id); return q?.mw > 0 && !["beroperasi", "dibatalkan"].includes(q.status) ? [{ tek: q.tek, mw: q.mw, tanda: x.kelas !== "normal" }] : []; });
     const baris = [...kelompok(b, (x) => x.tek)].map(([k, r]) => {
       const t = r.filter((x) => x.tanda);
       return { label: nama(TEK, k), mw: jumlah(t, (x) => x.mw), pct: persen(jumlah(t, (x) => x.mw), jumlah(r, (x) => x.mw)), nilai: jumlah(r, (x) => x.mw), jml: t.length };

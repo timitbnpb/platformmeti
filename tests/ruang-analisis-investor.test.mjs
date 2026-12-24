@@ -78,7 +78,7 @@ test("lewat jadwal: tahun sudah lewat dan belum beroperasi, tanpa median tahun b
 });
 
 test("macet: porsi terhadap yang dinilai", () => {
-  const m = hitung["inv-macet"]({ ...pt(P("hidro", 25, { id: "a" }), P("hidro", 75, { id: "b" })), "proyek_macet.json": { baris: [{ id: "a", kelas: "waspada" }, { id: "b", kelas: "normal" }, { id: "z", kelas: "waspada" }] } });
+  const m = hitung["inv-macet"]({ ...pt(P("hidro", 25, { id: "a" }), P("hidro", 75, { id: "b" }), P("hidro", 55, { id: "op", status: "beroperasi" })), "proyek_macet.json": { baris: [{ id: "a", kelas: "waspada" }, { id: "b", kelas: "normal" }, { id: "z", kelas: "waspada" }, { id: "op", kelas: "waspada" }] } });
   assert.deepEqual([m.baris[0].mw, m.baris[0].nilai, m.ringkas.nilai], [25, 100, 25]);
 });
 
@@ -93,6 +93,9 @@ test("AMDAL: pengumuman ulang dihitung sekali, proyek lain tetap", () => {
   const a = (nama_kegiatan, tanggal_mulai, x = {}) => ({ teknologi: "surya", kapasitas_mw: 100, nama_kegiatan, tanggal_mulai, lokasi: { provinsi: "Jawa Tengah" }, ...x });
   const u = tanpaUlang([a("PLTS Terapung Kedungombo 100 MW", "2023-03-29"), a("Pembangunan PLTS Terapung di Waduk Kedungombo", "2024-09-26"), a("PLTS Terapung Jatigede 100 MW", "2023-04-05"), a("Pembangunan PLTS Terapung Kedungombo", "2022-01-01", { kapasitas_mw: 50 })]);
   assert.deepEqual(u.map((x) => x.tanggal_mulai), ["2024-09-26", "2023-04-05", "2022-01-01"]);
+  // kata umum "untuk" bukan bukti dua kegiatan sama
+  const pb = { teknologi: "panas-bumi", kapasitas_mw: 40, lokasi: { provinsi: "Nusa Tenggara Timur" } };
+  assert.equal(tanpaUlang([a("Penambahan Wellpad dan Access Road Eksplorasi Panas Bumi untuk PLTP Ulumbu 5-6", "2023-01-01", pb), a("Pembangunan PLTP Nage untuk listrik di Kabupaten Ngada", "2024-01-01", pb)]).length, 2);
 });
 
 test("konsentrasi: 3 terbesar dari MW bernama, kurang dari 4 pemilik dilewati", () => {
@@ -201,7 +204,10 @@ test("cakupan sempit tertulis di kalimat inti, angkanya cocok dengan data", () =
   const i = (id) => K.find((a) => a.id === id).inti.id;
   const gw = (x) => x.reduce((s, r) => s + (r.kapasitas_mw || 0), 0) / 1000;
   const bernama = gw(baca("ruptl.json").baris.filter((r) => !["penyimpanan", "nuklir"].includes(r.teknologi)));
-  for (const id of ["inv-lelang-ruptl", "inv-modal-ruptl"]) assert.match(i(id), new RegExp(`sekitar ${Math.round(bernama)} GW dari 42,6 GW`), id);
+  assert.match(i("inv-modal-ruptl"), new RegExp(`sekitar ${Math.round(bernama)} GW dari 42,6 GW`));
+  // pembanding lelang disaring sampai 2030, jadi angkanya bukan 11 GW seluruh periode
+  const p30 = (ks) => gw(baca("ruptl.json").baris.filter((r) => r.cod_tahun?.[0] <= 2030 && ks.includes(r.teknologi))).toFixed(1).replace(".", ",");
+  assert.ok(i("inv-lelang-ruptl").includes(`sekitar ${p30(["surya", "hidro", "panas-bumi", "bayu"])} GW energi terbarukan dan ${p30(["penyimpanan"])} GW penyimpanan`));
   assert.match(i("inv-modal-dana"), /tercatat di IATI/);
   assert.match(i("inv-gardu"), /tanpa Kepulauan Riau/);
   assert.match(i("inv-sistem-beban"), /Sumatera/);

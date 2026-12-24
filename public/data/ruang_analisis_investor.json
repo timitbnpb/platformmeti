@@ -163,8 +163,8 @@
    "desimal": 1,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Kelas waspada ke atas dari skor proyek macet (bobot belum diuji balik) digabung dengan kapasitas pelacak terpadu. Proyek yang tak dinilai tidak dihitung. Tanda bukan pernyataan proyek gagal.",
-    "en": "Watch class or higher from the stall score (weights not backtested) joined with tracker capacity. Unscored projects are excluded. A flag does not mean failure."
+    "id": "Kelas waspada ke atas dari skor proyek macet (bobot belum diuji balik) digabung dengan kapasitas pelacak terpadu. Proyek yang sudah beroperasi, dibatalkan, atau tidak dinilai tidak dihitung. Tanda bukan pernyataan proyek gagal.",
+    "en": "Watch class or higher from the stall score (weights not backtested) joined with tracker capacity. Operating, cancelled and unscored projects are excluded. A flag does not mean failure."
    },
    "tautan": [
     "/proyek",
@@ -503,8 +503,8 @@
    "desimal": 0,
    "bukti": "turunan",
    "metode": {
-    "id": "Nilai dagang menurut kode HS (UN Comtrade), termasuk pemakaian di luar pembangkit seperti baterai gawai. Pabrikan dan median TKDN dari sertifikat aktif Kemenperin. Turbin hanya dihitung bila sertifikatnya menyebut turbin angin; sertifikat turbin air tidak masuk, dan belum ada sertifikat turbin angin di data.",
-    "en": "Trade value by HS code (UN Comtrade), including non-power uses such as device batteries. Makers and median TKDN from active certificates. Turbines count only when the certificate names a wind turbine; hydro turbine certificates are excluded, and the data holds no wind turbine certificate."
+    "id": "Nilai dagang menurut kode HS (UN Comtrade), termasuk pemakaian di luar pembangkit seperti baterai gawai. Pabrikan dan median TKDN dari sertifikat aktif Kemenperin. Turbin hanya dihitung bila sertifikatnya menyebut turbin angin; sertifikat turbin air tidak masuk, dan belum ada sertifikat turbin angin di data. Peralatan rumah tangga, alat medis, dan lampu jalan yang hanya menyebut inverter, baterai, atau panel surya dikeluarkan; penyangga dan pelampung modul tidak dihitung sebagai modul.",
+    "en": "Trade value by HS code (UN Comtrade), including non-power uses such as device batteries. Makers and median TKDN from active certificates. Turbines count only when the certificate names a wind turbine; hydro turbine certificates are excluded, and the data holds no wind turbine certificate. Appliances, medical devices and street lights that merely mention an inverter, battery or panel are excluded; module mounts and floats do not count as modules."
    },
    "tautan": [
     "/industri",
@@ -816,9 +816,9 @@
     "zh": "各技术2023年起招标与2030年前列名项目各多少？"
    },
    "inti": {
-    "id": "ditenderkan sejak 2023; pembanding RUPTL hanya proyek bernama (sekitar 11 GW dari 42,6 GW)",
-    "en": "tendered since 2023; the RUPTL side covers named projects only (about 11 of 42.6 GW)",
-    "zh": "为2023年起招标量；RUPTL仅含列名项目 (42.6吉瓦中约11吉瓦)"
+    "id": "ditenderkan sejak 2023; pembanding RUPTL sampai 2030 hanya proyek bernama (sekitar 7,5 GW energi terbarukan dan 4,1 GW penyimpanan)",
+    "en": "tendered since 2023; the RUPTL side to 2030 covers named projects only (about 7.5 GW renewables and 4.1 GW storage)",
+    "zh": "为2023年起招标量；2030年前RUPTL仅含列名项目 (可再生约7.5吉瓦，储能约4.1吉瓦)"
    },
    "satuan": {
     "id": "MW",
@@ -828,8 +828,8 @@
    "desimal": 0,
    "bukti": "hipotesis",
    "metode": {
-    "id": "Putaran terlacak (tidak lengkap, sebagian MWp) yang tendernya sudah dibuka; rencana, batal, penunjukan langsung, dan paket campuran dikeluarkan. Tender mencakup program kuota seperti PLTS, sedangkan RUPTL di sini hanya proyek bernama (sekitar 11 GW dari 42,6 GW energi terbarukan; PLTS kuota tidak ikut). Keduanya tidak setara, jadi tidak dipersentasekan.",
-    "en": "Tracked rounds (incomplete, some MWp) whose tender has opened; planned, cancelled, direct appointment and mixed packages are left out. Tenders include quota programmes such as solar, while RUPTL here covers named projects only (about 11 of 42.6 GW renewables; quota solar excluded). The two are not like for like, so no percentage is shown."
+    "id": "Putaran terlacak (tidak lengkap, sebagian MWp) yang tendernya sudah dibuka; rencana, batal, penunjukan langsung, dan paket campuran dikeluarkan. Tender mencakup program kuota seperti PLTS, sedangkan RUPTL di sini hanya proyek bernama yang jatuh tempo sampai 2030 (sekitar 7,5 GW energi terbarukan dan 4,1 GW penyimpanan); RUPTL 2025-2034 seluruhnya memuat 42,6 GW energi terbarukan, dan PLTS kuota tidak ikut. Keduanya tidak setara, jadi tidak dipersentasekan.",
+    "en": "Tracked rounds (incomplete, some MWp) whose tender has opened; planned, cancelled, direct appointment and mixed packages are left out. Tenders include quota programmes such as solar, while RUPTL here covers named projects due by 2030 only (about 7.5 GW renewables and 4.1 GW storage); the full 2025-2034 RUPTL holds 42.6 GW of renewables, and quota solar is excluded. The two are not like for like, so no percentage is shown."
    },
    "tautan": [
     "/lelang",
