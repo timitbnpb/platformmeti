@@ -81,7 +81,7 @@ export function bangun() {
     },
     sumber_daya: {
       potensi_mw: [
-        { nilai: 95000, tahun: 2023, sumber_id: 'esdm-hidro', tingkat_bukti: 'resmi', ket: L('Potensi tenaga hidro nasional menurut Kementerian ESDM; pemanfaatan baru sekitar 7%.', 'National hydropower potential per the Ministry of ESDM; utilisation only about 7%.') },
+        { nilai: 95000, tahun: 2023, sumber_id: 'esdm-hidro', tingkat_bukti: 'resmi', ket: L('Potensi tenaga hidro nasional menurut Kementerian ESDM; pemanfaatan baru sekitar 7% (angka 2023).', 'National hydropower potential per the Ministry of ESDM; utilisation only about 7% (2023 figure).') },
         { nilai: 94449, tahun: 2023, sumber_id: 'undip-potensi', tingkat_bukti: 'kajian', ket: L('Jurnal Undip: total sekitar 94.449 MW, di antaranya PLTA sekitar 75.091 MW (cuplikan pencarian, belum dibaca penuh).', 'Undip journal: about 94,449 MW in total, of which PLTA about 75,091 MW (search snippet, not read in full).') },
       ],
       terpasang_mw: [

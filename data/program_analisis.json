@@ -993,8 +993,8 @@
    "gambar": "bioenergi-sawit",
    "tahap": "berjalan",
    "tahap_ket": [
-    "B40 berlaku sejak 1 Januari 2025; B50 berlaku sejak 1 Juli 2026 dengan masa transisi tiga bulan, penyaluran penuh ditargetkan 1 Oktober 2026.",
-    "B40 applied from 1 January 2025; B50 applies from 1 July 2026 with a three-month transition, full distribution targeted for 1 October 2026."
+    "B40 berlaku sejak 1 Januari 2025; B50 berlaku sejak 1 Juli 2026 dengan masa transisi tiga bulan, penyaluran penuh ditargetkan 1 Oktober 2026. Tenggat itu sudah lewat; data ini belum punya angka resmi sesudah Juli 2026.",
+    "B40 applied from 1 January 2025; B50 applies from 1 July 2026 with a three-month transition, full distribution targeted for 1 October 2026. That date has passed; this data has no official figure after July 2026."
    ],
    "ringkasan": [
     "Mandatori campuran biodiesel berbasis sawit (FAME) pada solar. B40 berlaku 2025 dan B50 ditetapkan lewat Kepmen ESDM 257.K/EK.01/MEM.E/2026 mulai 1 Juli 2026. Distribusi B50 mencapai sekitar 67 persen pada pertengahan Juli 2026.",
@@ -3199,8 +3199,8 @@
     "Operating under annual quotas in ESDM Regulation 2/2024; the 2026 national quota is 1,065 MW."
    ],
    "ringkasan": [
-    "Pelanggan PLN memasang PLTS atap yang terhubung jaringan di bawah kuota tahunan sistem ketenagalistrikan. Kuota nasional 901 MW (2024), 1.004 MW (2025), dan 1.065 MW (2026). Realisasi sampai Mei 2025 baru 445 MW dari sekitar 10.600 pelanggan.",
-    "PLN customers install grid-connected rooftop solar under annual quotas per power system. The national quota is 901 MW (2024), 1,004 MW (2025), and 1,065 MW (2026). Installed capacity through May 2025 was only 445 MW from about 10,600 customers."
+    "Pelanggan PLN memasang PLTS atap yang terhubung jaringan di bawah kuota tahunan sistem ketenagalistrikan. Kuota nasional 901 MW (2024), 1.004 MW (2025), dan 1.065 MW (2026). Realisasi pelanggan PLN 772,9 MWp dari sekitar 11.300 pelanggan per November 2025.",
+    "PLN customers install grid-connected rooftop solar under annual quotas per power system. The national quota is 901 MW (2024), 1,004 MW (2025), and 1,065 MW (2026). PLN customers had installed 772.9 MWp across about 11,300 customers as of November 2025."
    ],
    "dasar_hukum": [
     {
@@ -3294,12 +3294,12 @@
       "Installed rooftop solar"
      ],
      "nilai": [
-      "445 MW dari 10.632 pelanggan",
-      "445 MW from 10,632 customers"
+      "772,9 MWp dari 11.329 pelanggan",
+      "772.9 MWp from 11,329 customers"
      ],
-     "per": "2025-05",
-     "url": "https://insight.kontan.co.id/news/rapor-setahun-permen-esdm-plts-atap-iklim-usaha-dinilai-jadi-lebih-pasti"
-    }
+     "per": "2025-11",
+      "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6a561cff17b08/pln-usulkan-penambahan-229-mw-kuota-plts-atap"
+     }
    ],
    "proyek": {},
    "pelaksana": [

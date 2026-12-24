@@ -1,4 +1,5 @@
 import { pasangPita } from "/inti/riwayat.js";
+import { pasangBasi } from "/inti/umur.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, nanti, hantuHtml, kosongHtml, ikon, fotoBerita } from "/inti/umum.js";
@@ -96,6 +97,7 @@ function gambarKartu() {
     <div class="jm-kpi-lab"><span>${esc(t("beranda.kk." + k.kode))}</span></div>
     <div class="jm-kpi-n"><b>${esc(angka(k.nilai))}</b><small>${esc(t("beranda.u." + k.satuan))}</small></div>
     <div class="jm-kpi-ctx">${k.kode === "kapasitas" ? `<span class="jm-pil jm-pil-est">EST</span> ` : ""}${k.ctx ? esc(k.ctx) : ""}</div></div>`).join("");
+  pasangBasi(el, R.dibangun_pada, (n) => t("umur.basi", { tanggal: tgl, n: angka(n) }));
   pasangSumber(tgl);
 }
 
@@ -209,6 +211,8 @@ async function gambarSorotan() {
   const n = new Date(), hari = `${n.getFullYear()}-${String(n.getMonth() + 1).padStart(2, "0")}-${String(n.getDate()).padStart(2, "0")}`;
   /* sama dengan Kalender: semua agenda pada bulan agenda terdekat, tanggal urut (pemilik 9 Nov 2026) */
   const akanDatang = (d.baris || []).filter((r) => r && r.judul && r.jenis !== "regulasi" && String(r.tanggal_selesai || r.tanggal || "") >= hari).sort((a, b) => String(a.tanggal).localeCompare(String(b.tanggal)));
+  // agenda terdekat lebih dari 60 hari lagi: blok sorotan disembunyikan
+  if (akanDatang[0] && Date.parse(akanDatang[0].tanggal) - Date.parse(hari) > 60 * 864e5) { el.hidden = true; el.replaceChildren(); return; }
   const bulanIni = akanDatang[0] ? String(akanDatang[0].tanggal < hari ? hari : akanDatang[0].tanggal).slice(0, 7) : "";
   const baris = akanDatang.filter((r) => String(r.tanggal).slice(0, 7) <= bulanIni);
   if (!baris.length) { el.hidden = true; el.replaceChildren(); return; }

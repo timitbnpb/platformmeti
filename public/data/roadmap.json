@@ -2452,32 +2452,38 @@
   [
    "0,59",
    "GW per tahun",
-   "Laju historis, RUPTL butuh 4,26 GW"
+   "Laju historis, RUPTL butuh 4,26 GW",
+   {"sumber": "Hitungan METI dari deret kapasitas dan RUPTL 2025-2034", "url": null}
   ],
   [
    "15,75%",
    "bauran 2025",
-   "Target RUEN 23% meleset"
+   "Target RUEN 23% meleset",
+   {"sumber": "Katadata, bauran energi primer 2025", "url": "https://katadata.co.id/berita/energi/695f76f7412bc/bauran-ebt-capai-15-75-pada-akhir-2025-plta-masih-yang-terbesar"}
   ],
   [
    "26%",
    "RUPTL bernama",
-   "Dari 42.569 MW EBT"
+   "Dari 42.569 MW EBT",
+   {"sumber": "Hitungan METI: proyek bernama di RUPTL 2025-2034 dibagi 42.569 MW", "url": "/data/ruptl.json"}
   ],
   [
    "37%",
    "target transmisi 2025",
-   "Realisasi tambahan jaringan"
+   "Realisasi tambahan jaringan",
+   {"sumber": "Sumber belum tercatat", "url": null}
   ],
   [
    "19,6 GW",
    "PLTU captive",
-   "Captive EBT baru 305 MW"
+   "Captive EBT baru 305 MW",
+   {"sumber": "Global Energy Monitor, diolah METI (captive power)", "url": "/data/captive_power.json"}
   ],
   [
    "15%",
    "dana JETP tersalur",
-   "Pensiun dini 0 dari 28 kandidat"
+   "Pensiun dini 0 dari 28 kandidat",
+   {"sumber": "Merdeka.com (31 Jan 2026): US$3,4 miliar dari US$21,4 miliar", "url": "https://www.merdeka.com/uang/read/8078535/menko-airlangga-sebut-realisasi-pendanaan-jetp-capai-usd34-miliar"}
   ]
  ],
  "KUTIPAN": {

@@ -98,7 +98,7 @@ function sumberDari(d) {
   };
   if (Array.isArray(calon)) calon.slice(0, 3).forEach(ambil); else ambil(calon);
   url ||= m.url || m.sumber_url || m.meta?.url || null;
-  if (typeof nama !== 'string') nama = null;
+  if (typeof nama !== 'string') nama = typeof m.penerbit === 'string' ? m.penerbit : 'Disusun Direktori METI; sumber per baris bila ada';
   return { nama: nama ? potong(nama, 140) : null, url: typeof url === 'string' && /^https:\/\//.test(url) ? url : null };
 }
 
@@ -137,6 +137,7 @@ export function bangun() {
   const berkas = [], dikecualikan = [];
   for (const [i, abs] of semuaAbs.entries()) {
     if (/^(istilah|kembaran\/inti|kembaran\/fakta)\//.test(rels[i])) { dikecualikan.push({ berkas: rels[i], alasan: 'potongan' }); continue; } // turunan potong_data.mjs dari berkas utuh yang sudah tercatat
+    if (/^(pemangku|cari)\//.test(rels[i])) { dikecualikan.push({ berkas: rels[i], alasan: 'internal' }); continue; } // potongan internal halaman, bukan dataset
     const rel = rels[i], teks = fs.readFileSync(abs, 'utf-8');
     let d;
     try { d = JSON.parse(teks); } catch { dikecualikan.push({ berkas: rel, alasan: 'bukan-json' }); continue; }

@@ -68,7 +68,7 @@ function lembarIsi(p) {
   const kv = (l, v) => `<div class="inf-ubin"><b>${v}</b><span>${esc(l)}</span></div>`;
   const r = p.rued, ind = p.indeks;
   const baca = [];
-  baca.push(r ? tt("lembar.b_rued", { perda: r.perda, t: num(r.target_2025, 1), r: persen(r.realisasi, 1), s: tt("st." + (r.status || "tertinggal")) }) : tt("lembar.b_norued"));
+  baca.push(r?.status ? tt("lembar.b_rued", { perda: r.perda, t: num(r.target_2025, 1), r: persen(r.realisasi, 1), s: tt("st." + r.status) }) : tt(r ? "lembar.b_rued_kosong" : "lembar.b_norued"));
   baca.push(tt("lembar.b_pipa", { mw: num(p.proyek.mw), op: num(p.proyek.operasi_mw), n: num(p.proyek.n) }));
   baca.push(p.desa ? tt("lembar.b_desa", { n: num(p.desa.non_pln), j: num(p.desa.jumlah) }) : tt("lembar.b_nodesa"));
   return `<div class="inf-lembar-kop">${lambang(p.kode, 44)}<div><h3>${esc(p.nama)}</h3><p class="jm-bantu">${esc(tt("lembar.periode", { periode: d.periode }))}</p></div>${tkPil(ind.tingkat)}</div>
@@ -121,10 +121,6 @@ function bagKebijakan() {
   ] });
 }
 
-function bagAnggaran() {
-  $("s-anggaran").innerHTML = seksi({ id: "anggaran", ik: "tabel", topik: tt("anggaran.topik"), judul: tt("anggaran.judul"), turunan: false, sub: tt("anggaran.sub"), isi: `${narasi(tt("anggaran.narasi"))}${butuhDaftar(d.butuh_unduhan, ["apbd"])}` });
-}
-
 function bagKabkota() {
   const top = d.kabkota[0], punya = d.kabkota.length;
   $("s-kabkota").innerHTML = seksi({
@@ -161,14 +157,13 @@ function bagGrk() {
   const bar = batangHtml(ada.slice(0, 10).map((p) => ({ id: p.kode, label: p.nama, labelHtml: namaL(p), bagian: [{ nilai: p.emisi.tco2e / 1e6, kelas: "jm-an-c3" }], teks: `${num(p.emisi.tco2e / 1e6, 1)} Mt` })), { label: tt("grk.bar"), satuan: "Mt" });
   $("s-grk").innerHTML = seksi({
     id: "grk", ik: "kompas", topik: tt("grk.topik"), judul: tt("grk.judul", { top: top.nama, mt: num(top.emisi.tco2e / 1e6, 1), tahun: top.emisi.tahun }), sub: tt("grk.sub"), csv: true,
-    isi: `${narasi(tt("grk.narasi"))}<h3 class="jm-bantu">${esc(tt("grk.bar"))}</h3>${bar}<div id="t-grk"></div>${butuhDaftar(d.butuh_unduhan, ["grk"])}${sumber([SUMBER_UTAMA()[5]])}`,
+    isi: `${narasi(tt("grk.narasi"))}<h3 class="jm-bantu">${esc(tt("grk.bar"))}</h3>${bar}<div id="t-grk"></div>${sumber([SUMBER_UTAMA()[5]])}`,
   });
   pasangBar($("s-grk"));
   tabel($("t-grk"), { baris: d.provinsi, per: 10, urut: { k: "emisi", arah: -1 }, label: tt("grk.topik"), kolom: [
     { k: "nama", label: tt("tabel.provinsi"), v: (p) => p.nama, f: namaL },
     { k: "emisi", label: tt("tabel.emisi"), num: true, v: (p) => p.emisi?.tco2e ?? null, f: (p) => (p.emisi ? num(p.emisi.tco2e / 1e6, 2) : esc(tt("tabel.kosong"))) },
     { k: "karbon", label: tt("tabel.perda_karbon"), num: true, v: (p) => p.perda.karbon, f: (p) => num(p.perda.karbon) },
-    { k: "lapor", label: tt("tabel.lapor"), tengah: true, v: () => null, f: () => labelPil("butuh.pil", "warn") },
   ] });
 }
 
@@ -176,14 +171,14 @@ function bagMetode() {
   const b = d.metode.bobot;
   $("s-metode").innerHTML = seksi({
     id: "metode", ik: "metode", topik: tt("metode.topik"), judul: tt("metode.judul"), turunan: false, sub: tt("metode.sub"),
-    isi: `${narasi(tt("metode.isi"))}<ul class="inf-daftar">${Object.keys(b).map((k) => `<li><b>${esc(tt("komp." + k))} (${num(b[k], 1)})</b><span>${esc(tt("kd." + k))}</span></li>`).join("")}</ul>${catatan(tt("metode.ambang", { siap: num(d.metode.ambang.siap, 2), kembang: num(d.metode.ambang.berkembang, 2), min: d.metode.min_komponen }))}${catatan(tt("metode.tanggal", { tanggal: tgl(d.dibangun_pada) }))}`,
+    isi: `${butuhDaftar(d.butuh_unduhan, ["apbd", "grk"].filter((k) => d.butuh_unduhan[k]))}${narasi(tt("metode.isi"))}<ul class="inf-daftar">${Object.keys(b).map((k) => `<li><b>${esc(tt("komp." + k))} (${num(b[k], 1)})</b><span>${esc(tt("kd." + k))}</span></li>`).join("")}</ul>${catatan(tt("metode.ambang", { siap: num(d.metode.ambang.siap, 2), kembang: num(d.metode.ambang.berkembang, 2), min: d.metode.min_komponen }))}${catatan(tt("metode.tanggal", { tanggal: tgl(d.dibangun_pada) }))}`,
   });
 }
 
 async function gambar() {
   ubin();
-  for (const id of ["s-indeks", "s-rapor", "s-lembar", "s-kebijakan", "s-anggaran", "s-kabkota", "s-kontak", "s-grk", "s-metode"]) if (!$(id)) $("isi").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
-  bagRapor(); bagLembar(); bagKebijakan(); bagAnggaran(); bagKabkota(); bagKontak(); bagGrk(); bagMetode();
+  for (const id of ["s-indeks", "s-rapor", "s-lembar", "s-kebijakan", "s-kabkota", "s-kontak", "s-grk", "s-metode"]) if (!$(id)) $("isi").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
+  bagRapor(); bagLembar(); bagKebijakan(); bagKabkota(); bagKontak(); bagGrk(); bagMetode();
   await bagIndeks();
   document.querySelectorAll("[data-k]").forEach((e) => { e.textContent = tt(e.dataset.k); });
   document.title = tt("judul.halaman");

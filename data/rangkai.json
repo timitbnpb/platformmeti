@@ -42,6 +42,12 @@
      ]
     },
     {
+     "skrip": "scripts/pipa/basis_angka.mjs",
+     "jadwal": [
+      "mingguan"
+     ]
+    },
+    {
      "skrip": "scripts/pipa/indeks_cari.mjs",
      "jadwal": [
       "manual"
@@ -79,6 +85,12 @@
     },
     {
      "skrip": "scripts/pipa/data_energi.mjs",
+     "jadwal": [
+      "manual"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/hitung_asumsi.mjs",
      "jadwal": [
       "manual"
      ]

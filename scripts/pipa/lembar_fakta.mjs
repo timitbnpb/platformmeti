@@ -105,7 +105,15 @@ export function bangun({ tren, wilayah, proyek, target, rekon, terpadu = baca('p
       const rows = tren.baris.filter((r) => t.tren.includes(r.taksonomi) && ada(r.pembangkitan_gwh));
       if (!rows.length) return null;
       const th = Math.max(...rows.map((r) => r.tahun)), isi = rows.filter((r) => r.tahun === th);
-      return { tahun: th, nilai: bulat(isi.reduce((a, r) => a + r.pembangkitan_gwh, 0)), baris: isi[0], gabung: isi.length > 1 };
+      const label = bi(`Pembangkitan listrik ${th}`, `Electricity generation ${th}`);
+      const r = t.rekon ? besaran.get(`pembangkitan-${t.rekon}-${th}`) : null;
+      if (r?.rujukan && r.satuan === 'GWh') {
+        return angka({ id: 'pembangkitan', label, nilai: bulat(r.rujukan.nilai), satuan: 'GWh', tahun: r.rujukan.tahun_data, sumber: `Angka rujukan rekonsiliasi: ${r.nama.id} (${r.rujukan.id.toUpperCase()})`, url: r.rujukan.url, tanggal: r.rujukan.tanggal_periksa, tingkat_bukti: r.rujukan.tingkat_bukti, rekon: r.id });
+      }
+      const nilai = bulat(isi.reduce((a, x) => a + x.pembangkitan_gwh, 0));
+      // faktor kapasitas di bawah 5 persen pada armada >= 100 MW tidak masuk akal: lebih baik kosong daripada dikutip
+      if (k && k.tahun >= th && k.nilai >= 100 && nilai / (k.nilai * 8.76) < 0.05) return null;
+      return angka({ id: 'pembangkitan', label, nilai, satuan: 'GWh', tahun: th, ...dariTren(isi[0]), est: isi.length > 1, cara: bi('Jumlah beberapa kelas sumber IRENA pada tahun yang sama.', 'Sum of several IRENA source classes in the same year.') });
     })();
     const lama = k && tren.baris.filter((r) => t.tren.includes(r.taksonomi) && r.tahun === k.tahun - 5 && ada(r.kapasitas_mw));
     const mwProyek = pb(t).map((p) => p.kapasitas?.find((c) => /^MWp?$/.test(c.satuan))?.nilai).filter(ada);
@@ -116,7 +124,7 @@ export function bangun({ tren, wilayah, proyek, target, rekon, terpadu = baca('p
       jenis: 'teknologi', ref: t.ref, nama: bi(t.id, t.en),
       angka: [
         kapasitasAngka(t, 'kapasitas'),
-        pembangkit && angka({ id: 'pembangkitan', label: bi(`Pembangkitan listrik ${pembangkit.tahun}`, `Electricity generation ${pembangkit.tahun}`), nilai: pembangkit.nilai, satuan: 'GWh', tahun: pembangkit.tahun, ...dariTren(pembangkit.baris), est: pembangkit.gabung, cara: bi('Jumlah beberapa kelas sumber IRENA pada tahun yang sama.', 'Sum of several IRENA source classes in the same year.') }),
+        pembangkit,
         k && totalEbt && totalEbt.tahun === k.tahun && angka({ id: 'pangsa_ebt', label: bi(`Pangsa dalam kapasitas EBT nasional ${k.tahun}`, `Share of national renewable capacity ${k.tahun}`), nilai: bulat((k.nilai / totalEbt.kapasitas_mw) * 100, 1), satuan: '%', tahun: k.tahun, ...dariTren(k.baris), est: true, cara: bi('Kapasitas teknologi dibagi total kapasitas EBT nasional (IRENA, tahun sama).', 'Technology capacity divided by total national renewable capacity (IRENA, same year).') }),
         k && lama?.length && angka({ id: 'tambahan_5_tahun', label: bi(`Perubahan kapasitas ${k.tahun - 5} sampai ${k.tahun}`, `Capacity change ${k.tahun - 5} to ${k.tahun}`), nilai: bulat(k.nilai - lama.reduce((a, r) => a + r.kapasitas_mw, 0)), satuan: 'MW', tahun: k.tahun, ...dariTren(k.baris), est: true, cara: bi(`Kapasitas ${k.tahun} dikurangi kapasitas ${k.tahun - 5} (IRENA).`, `${k.tahun} capacity minus ${k.tahun - 5} capacity (IRENA).`) }),
         angka({ id: 'proyek_terlacak', label: bi('Proyek di daftar rinci platform', 'Projects in the detailed platform list'), nilai: pb(t).length, satuan: 'proyek', ...proyekSrc, est: true, cara: bi('Jumlah baris basis proyek platform untuk teknologi ini; bukan semua proyek di Indonesia.', 'Number of platform project-base rows for this technology; not all projects in Indonesia.') }),

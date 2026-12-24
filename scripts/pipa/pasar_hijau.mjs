@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// public/data/pasar_hijau.json (FITUR-200 B05, M10, B11): pembangkit swasta (IPP) dari GPPD dan proyek METI per wilayah; REC/RE100 dicatat sebagai celah.
+// public/data/pasar_hijau.json (FITUR-200 B05, M10, B11): pembangkit swasta (IPP) dari GPPD dan proyek METI per wilayah; tarif hijau dicatat sebagai celah (REC dan komitmen RE100 sudah ada di korporat.json dan tabel komitmen).
 //   node scripts/pipa/pasar_hijau.mjs  (offline; membaca public/data/gppd.json dan proyek.json)
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -14,17 +14,24 @@ export const SUMBER = [
   { id: 'proyek', judul: 'Daftar proyek METI (proyek.json), bersumber RUPTL dan sumber per baris', penerbit: 'Platform Jaringan METI', tahun: 2026, url: 'https://platformmeti.timitbnpb.workers.dev/proyek', lisensi: 'Data METI; sumber per baris', tingkat_bukti: 'kata-pihak' },
 ];
 export const CELAH = [
-  { kunci: 'rec', url: 'https://web.pln.co.id' },
   { kunci: 'tarif_hijau', url: 'https://web.pln.co.id' },
-  { kunci: 're100', url: 'https://www.there100.org' },
-  { kunci: 'komitmen', url: 'https://www.cdp.net' },
 ];
+/* Baris GPPD yang bertentangan dengan GEM: satu baris 'Paiton I Unit 7 & 8' 5.355 MW, GEM Paiton-1 (dua unit 615 MW) 1.230 MW. */
+export const KOREKSI_MW = { WRI1000941: { mw: 1230, sumber: 'https://www.gem.wiki/Paiton-1_power_station' } };
+/* Satu entitas, banyak ejaan di GPPD. Nama sekarang (subholding PLN sejak Sep 2022). Konsorsium dan anak usaha lain dibiarkan. */
+export function namaPemilik(n) {
+  if (/Bajradaya|Bukit Pembangkit|electrindo|\+/.test(n)) return n;
+  if (/Indonesia Power/i.test(n)) return 'PT PLN Indonesia Power';
+  if (/Java Bali Generation|^PT\.? PJB$/i.test(n)) return 'PT PLN Nusantara Power';
+  if (/^(PT\.? )?PLN( Persero)?($|\s*[(\/]|\s*[-–]\s*(rental|sewa|Pandan)|.*(Unit|Sector)\b)/i.test(n)) return 'PT PLN (Persero)';
+  return n;
+}
 export function bangun() {
-  const g = baca('public/data/gppd.json').baris;
+  const g = baca('public/data/gppd.json').baris.map((x) => (KOREKSI_MW[x.id] ? { ...x, kapasitas_mw: KOREKSI_MW[x.id].mw } : x));
   const pem = new Map();
   for (const x of g) {
-    const nama = (x.pemilik || '').trim() || 'tanpa-nama';
-    if (!pem.has(nama)) pem.set(nama, { pemilik: nama, grup: GRUP_PLN.test(nama) ? 'pln' : 'swasta-atau-lain', unit: 0, kapasitas_mw: 0, bahan: {} });
+    const nama = namaPemilik((x.pemilik || '').trim()) || 'tanpa-nama';
+    if (!pem.has(nama)) pem.set(nama, { pemilik: nama, grup: GRUP_PLN.test(nama.replace(/\(.*$/, '')) ? 'pln' : 'swasta-atau-lain', unit: 0, kapasitas_mw: 0, bahan: {} });
     const p = pem.get(nama); p.unit++; p.kapasitas_mw += x.kapasitas_mw || 0;
     const b = BAHAN[x.bahan_bakar] || x.bahan_bakar; p.bahan[b] = (p.bahan[b] || 0) + (x.kapasitas_mw || 0);
   }
@@ -38,6 +45,6 @@ export function bangun() {
     if (p.pihak?.pemilik?.some((x) => /PLN/.test(x.nilai))) r.pln++;
   }
   const wilayah = [...prov.values()].map((r) => ({ ...r, mw: Math.round(r.mw), beroperasi_mw: Math.round(r.beroperasi_mw), konstruksi_mw: Math.round(r.konstruksi_mw), rencana_mw: Math.round(r.rencana_mw), sumber_id: 'proyek', tingkat_bukti: 'kata-pihak', tanggal: TGL })).sort((a, b) => b.mw - a.mw);
-  return { lapis: 'publik', dibangun_pada: TGL, sumber: SUMBER, pemilik_pembangkit: pemilik, proyek_wilayah: wilayah, celah: CELAH, meta: { diperbarui: TGL, catatan_klasifikasi: 'grup pln dicocokkan dari nama pemilik (EST); sisanya swasta atau lain', celah_gppd: 'GPPD berhenti 2021 dan tanpa surya/bayu' } };
+  return { lapis: 'publik', dibangun_pada: TGL, sumber: SUMBER, pemilik_pembangkit: pemilik, proyek_wilayah: wilayah, celah: CELAH, meta: { diperbarui: TGL, catatan_klasifikasi: 'grup pln dicocokkan dari nama pemilik (EST); sisanya swasta atau lain', celah_gppd: 'Ejaan pemilik yang sama digabung ke nama sekarang; baris Paiton dikoreksi ke angka GEM. GPPD berhenti 2021 dan tanpa surya/bayu' } };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) { const d = bangun(); fs.writeFileSync(AKAR + 'public/data/pasar_hijau.json', JSON.stringify(d) + '\n'); console.log('pemilik', d.pemilik_pembangkit.length, d.pemilik_pembangkit.slice(0, 5).map((p) => p.pemilik + ' ' + p.grup + ' ' + p.kapasitas_mw), 'wilayah', d.proyek_wilayah.length); }

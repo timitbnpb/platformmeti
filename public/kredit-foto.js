@@ -28,6 +28,7 @@ const gambar = () => {
   khUbin("kfUbin", [
     { ikon: "gambar", nilai: angka(d.jumlah), label: t("kf.ubin.foto") },
     { ikon: "regulasi", nilai: angka(new Set(d.kelompok.flatMap((g) => g.baris.map((b) => b.lisensi))).size), label: t("kf.ubin.lisensi") },
+    { ikon: "peringatan", nilai: angka(d.kelompok.flatMap((g) => g.baris).filter((b) => /^milik /.test(b.lisensi)).length), label: t("kf.ubin.tanpa") },
   ]);
   document.getElementById("kfIsi").innerHTML = d.kelompok.map(kelompok).join("") + `<p class="kf-cat">${esc(t("kf.catatan"))}</p>`;
 };

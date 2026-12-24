@@ -210,7 +210,7 @@ const PENDANAAN = {
   ids_iati: ["pi_XM_DAC_46004_41074_013_GRNT0354", "pi_XM_DAC_46004_41074_013_LN3015", "pi_XM_DAC_46004_42362_013_LN3083", "pi_XM_DAC_46004_49080_001_LN3339", "pi_XM_DAC_46004_50016_001_LN3560", "pi_XM_DAC_46004_51114_001_LN4009", "pi_XM_DAC_46025_IDN1007", "pi_GB_GOV_1_400400_402"],
   pernyataan_pln: [
     { id: "kebutuhan-supergrid", usd_miliar: 25, teks: lt("Estimasi PLN: jaringan antar-wilayah untuk menyambung sumber EBT membutuhkan sekitar US$25 miliar.", "PLN estimate: an inter-regional grid to connect renewable sources needs about US$25 billion."), sumber_id: "ecobusiness-grid-2024", bukti: "media" },
-    { id: "jetp-mobilisasi", usd_miliar: 20, teks: lt("JETP: sekitar US$20 miliar dimobilisasi untuk transisi energi (bukan khusus transmisi).", "JETP: about US$20 billion mobilised for the energy transition (not transmission-specific)."), sumber_id: "ecobusiness-grid-2024", bukti: "media" },
+    { id: "jetp-mobilisasi", usd_miliar: 20, teks: lt("JETP: US$20 miliar menurut pernyataan PLN Juni 2024, komitmen CIPP US$21,6 miliar; untuk transisi energi, tidak khusus transmisi.", "JETP: US$20 billion per a PLN statement of June 2024, CIPP commitment US$21.6 billion; for the energy transition, not transmission-specific."), sumber_id: "ecobusiness-grid-2024", bukti: "media" },
     { id: "adb-etm", usd_miliar: 4, teks: lt("Energy Transition Mechanism ADB: lebih dari US$4 miliar (bukan khusus transmisi).", "ADB Energy Transition Mechanism: over US$4 billion (not transmission-specific)."), sumber_id: "ecobusiness-grid-2024", bukti: "media" },
   ],
   pemberi_org: { "Asian Development Bank": "in_9a375db244", "Islamic Development Bank": "in_41e3e0c573" },

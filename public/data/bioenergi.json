@@ -75,6 +75,15 @@
    "tanggal_periksa": "2026-11-08"
   },
   {
+   "id": "esdm-b40-2025",
+   "judul": "Realisasi mandatori B40 berhasil tekan impor solar (biodiesel 2025: 14,2 juta kl)",
+   "penerbit": "Kementerian ESDM",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/realisasi-mandatori-b40-berhasil-tekan-impor-solar-indonesia-targetkan-bebas-impor-di-tahun-2026",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
    "id": "databoks-tebu",
    "judul": "Produksi tebu seluruh Indonesia 2024 (Kementan, via Databoks)",
    "penerbit": "Databoks Katadata",
@@ -678,10 +687,10 @@
   {
    "tahun": 2025,
    "alokasi_kl": 15600000,
-   "realisasi_kl": null,
+   "realisasi_kl": 14200000,
    "sumber_alokasi": "cnbc-b40-2025",
-   "sumber_realisasi": null,
-   "catatan": "B40; semester I 2025 terpakai 6,8 juta kl (Katadata)"
+   "sumber_realisasi": "esdm-b40-2025",
+   "catatan": "B40; realisasi Januari-Desember 2025 menurut Kementerian ESDM (8 Januari 2026); pemberitaan Aprobi menyebut 14,94 juta kl"
   },
   {
    "tahun": 2026,
@@ -1484,8 +1493,8 @@
     "tingkat_bukti": "via-pihak-ketiga",
     "perlu_tinjau": true,
     "pakai": {
-     "id": "Molase hasil samping gula = satu-satunya bahan baku E10 versi ESDM. Satuan angka perlu dicek (tampak produksi gula, bukan batang tebu).",
-     "en": "Molasses from sugar is the only E10 feedstock per ESDM. Unit needs checking (looks like sugar output, not cane stalks)."
+     "id": "Molase hasil samping gula = satu-satunya bahan baku E10 versi ESDM. Angka 2,47 juta ton ini setara produksi gula nasional 2024, bukan batang tebu.",
+     "en": "Molasses from sugar is the only E10 feedstock per ESDM. The 2.47 million tonne figure matches national sugar output for 2024, not cane stalks."
     }
    },
    {

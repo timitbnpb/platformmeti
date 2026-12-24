@@ -125,7 +125,7 @@ async function bukaButir(id) {
   gambarTab(); gambarSaring(); gambarIsi();
   const arsip = document.createElement("div");
   arsip.id = "sp-arsip";
-  document.getElementById("sp-ex").before(arsip);
+  document.querySelector("main").append(arsip);
   nanti(gambarArsip);
   document.addEventListener("jm:bahasa", gambarArsip);
   const klikArsip = (e) => { const k = e.target.closest("[data-th]"); if (k) { e.preventDefault(); pilihTahun(k.dataset.th); } };

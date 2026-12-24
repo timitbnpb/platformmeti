@@ -31,7 +31,10 @@ export const ZONA = [
   { id: 'obi', nama: 'Pulau Obi', kawasan_id: 'ki_pulauobi_dir', prov: 'Maluku Utara', kode: '82', lat: -1.55, lng: 127.42, r: 25 },
   { id: 'sorowako', nama: 'Sorowako (Vale)', kawasan_id: null, prov: 'Sulawesi Selatan', kode: '73', lat: -2.55, lng: 121.36, r: 30 },
   { id: 'kaltara', nama: 'Kaltara KIPI (Tanah Kuning)', kawasan_id: 'ki_delma_dir', prov: 'Kalimantan Utara', kode: '65', lat: 2.5, lng: 117.9, r: 60 },
-  { id: 'bintan', nama: 'Bintan, Batam, Galang (Kepri)', kawasan_id: 'ki_kabil_dir', prov: 'Kepulauan Riau', kode: '21', lat: 0.95, lng: 104.4, r: 60 },
+  { id: 'bintan', nama: 'Bintan (KEK Galang Batang)', kawasan_id: 'kek_galang-batang', prov: 'Kepulauan Riau', kode: '21', lat: 0.91, lng: 104.65, r: 30 },
+  { id: 'sauh', nama: 'Tanjung Sauh (KEK)', kawasan_id: 'kek_tanjung-sauh', prov: 'Kepulauan Riau', kode: '21', lat: 1.043, lng: 104.173, r: 8 },
+  // Batam dan Rempang: tidak ada bukti PLTU ini milik kawasan tertentu, jadi tanpa kawasan_id
+  { id: 'batam', nama: 'Batam dan Rempang', kawasan_id: null, prov: 'Kepulauan Riau', kode: '21', lat: 0.95, lng: 104.1, r: 30 },
 ];
 const INDUSTRI = [['nickel', 'nikel'], ['aluminum', 'aluminium'], ['iron & steel', 'baja'], ['cement', 'semen'], ['pulp', 'pulp-kertas'], ['chemicals', 'kimia'], ['textiles', 'tekstil'], ['industrial park', 'kawasan-industri'], ['other metals', 'logam-lain']];
 const jenisIndustri = (c) => [...new Set(INDUSTRI.filter(([k]) => String(c).includes(k)).map(([, v]) => v))];

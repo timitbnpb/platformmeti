@@ -131,7 +131,7 @@ function kepalaDetail(g) {
   const tg = g.target[0], pr = g.proyek_ringkas;
   const kand = [
     tg && { ikon: "analisis", nilai: angkaTampil(tg.angka), satuan: L(tg.satuan), label: `${L(tg.label)}${tg.tahun ? ", " + tg.tahun : ""}`, href: "#pg-posisi" },
-    { ikon: "proyek", nilai: pr.jumlah ? num(pr.jumlah) : "-", satuan: pr.kapasitas_mw ? `${num(pr.kapasitas_mw)} MW` : "", label: t("pg.u.proyek"), href: pr.jumlah ? "#pg-proyek" : "#pg-pihak" },
+    pr.jumlah && { ikon: "proyek", nilai: num(pr.jumlah), satuan: pr.kapasitas_mw ? `${num(pr.kapasitas_mw)} MW` : "", label: t("pg.u.proyek"), href: "#pg-proyek" },
     { ikon: "peringatan", nilai: berat(g) ? num(berat(g)) : num(g.isu.length), satuan: "", label: t(berat(g) ? "pg.u.isu" : "pg.u.isu_semua"), href: "#pg-isu" },
   ].filter(Boolean);
   $("ubin").innerHTML = ubinHtml(kand);

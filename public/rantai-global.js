@@ -19,9 +19,11 @@ function kepala() {
   const semua = [...(D.surya?.baris || []), ...(D.lain?.baris || []), ...(D.wte?.baris || [])];
   const negara = new Set(semua.map((b) => String(b.negara_iso2 || b.negara || "").toLowerCase()).filter(Boolean));
   const cn = (D.logistik?.risiko?.konsentrasi || []).find((k) => k.komponen === "surya");
-  $("jawab").textContent = semua.length ? t("rg3.lead", { n: num(semua.length), m: num(negara.size), p: num((D.produk?.baris || []).length) }) : t("rg3.lead_kosong");
+  // satu perusahaan bisa ada di beberapa daftar (mis. Andritz, TBEA): dihitung sekali menurut nama
+  const nPem = new Set(semua.map((b) => String(b.nama || "").toLowerCase().replace(/[^a-z0-9]/g, ""))).size;
+  $("jawab").textContent = semua.length ? t("rg3.lead", { n: num(nPem), m: num(negara.size), p: num((D.produk?.baris || []).length) }) : t("rg3.lead_kosong");
   const ubin = [
-    { ikon: "gedung", nilai: semua.length ? num(semua.length) : "-", label: t("rg3.u.pemasok") },
+    { ikon: "gedung", nilai: semua.length ? num(nPem) : "-", label: t("rg3.u.pemasok") },
     { ikon: "globe", nilai: negara.size ? num(negara.size) : "-", label: t("rg3.u.negara") },
     { ikon: "daftar2", nilai: berisi("produk") ? num(D.produk.baris.length) : "-", label: t("rg3.u.produk") },
     { ikon: "peringatan", nilai: cn ? num(cn.china_pangsa_persen, 1) : "-", satuan: cn ? "%" : "", label: t("rg3.u.cn") },

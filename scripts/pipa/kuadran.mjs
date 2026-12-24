@@ -41,12 +41,16 @@ export function bangun({ organisasi, proyek, berita, kurs, gem, profil, kurasi, 
   const daftar = (e, ...ns) => { for (const n of [e.nama, ...(kurasi.alias[e.id] || []), ...ns]) { const k = norm(n); if (k && !alias.has(k)) alias.set(k, e.id); } };
   const baru = (o) => { const e = { id: o.id, nama: o.nama, kategori: o.kategori, di_direktori: !!o.di_direktori, peran: o.peran || [], o, op: {}, pipe: {}, mandek: 0, coal: 0, n_proy: 0, n_aktif: 0, prog: new Set(), n_prog: 0, n_ruptl: 0, baris: [], berita: [], est: false }; E.set(e.id, e); daftar(e, ...(o.alias || [])); return e; };
   const sertakan = new Set(kurasi.sertakan_id);
+  // entitas ganda (nama lama atau id kedua): tidak dibuat sendiri, nama dan id-nya menunjuk ke entitas utama
+  const gabung = kurasi.gabung || {};
   for (const o of organisasi) {
-    const p = o.peran_rantai || [];
+    if (gabung[o.id]) continue;
+    const p = kurasi.peran?.[o.id] || o.peran_rantai || []; // koreksi: peran otomatis dari sertifikat TKDN bisa keliru
     if (sertakan.has(o.id) || p.some((r) => /pengembang|IPP|operator/.test(r))) baru({ id: o.id, nama: o.nama, kategori: kurasi.kategori?.[o.id] || KAT[o.kategori.kode] || 'lainnya', di_direktori: true, peran: p, org: o });
   }
   for (const k of kurasi.entitas_tambahan) baru({ id: k.id, nama: k.nama, kategori: k.kategori, di_direktori: false, peran: k.peran, alias: k.alias });
-  const cari = (nama, id) => (id && E.has(id) ? E.get(id) : E.get(alias.get(norm(nama))));
+  for (const o of organisasi) if (E.has(gabung[o.id])) alias.set(norm(o.nama), gabung[o.id]);
+  const cari = (nama, id) => (id && E.has(gabung[id] || id) ? E.get(gabung[id] || id) : E.get(alias.get(norm(nama))));
 
   // ---- GEM: kapasitas, pipeline, mandek, batubara ----
   const kand = new Map(); // norm -> {nama, mw}

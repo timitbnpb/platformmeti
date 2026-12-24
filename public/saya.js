@@ -1,6 +1,7 @@
 /* /saya: dasbor anggota "METI untuk saya" (PLAN-UTAMA G3). Tanpa rute server baru: memakai /api/profil/saya, /api/ikuti (+ /ringkasan, /lihat),
    /api/kerja, /api/konsultasi dan potret /data/*.json. Logika cocok murni ada di /saya_cocok.js (diuji tests/saya.test.mjs).
    INP: klik tab/halaman = chrome urgent sinkron (aria-selected, nomor), isi berat dirender sesudahnya lewat nanti(). */
+import { hariIni } from "/event_umum.js";
 import { rumahTopik } from "/inti/rumah_tek.js";
 import { t, tanggal, tanggalDariUnix, jam, angka } from "/i18n.js";
 import { api, esc, ikon, nanti, rupiah } from "/inti/umum.js";
@@ -34,7 +35,6 @@ let ORG = new Map(), PROY = new Map(), REG = new Map(), KONS = new Map(), D = {}
 
 const muatJson = (n) => fetch(`/data/${n}.json`).then((r) => (r.ok ? r.json() : null)).catch(NOL);
 const aman = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "");
-const hariIni = () => new Date().toISOString().slice(0, 10);
 const hl = (kunci, nilai, param = {}) => esc(t(kunci, { ...param, hl: "\u0001" })).replace("\u0001", `<span class="jm-hl">${esc(nilai)}</span>`);
 const kapital = (s) => { const v = String(s ?? ""); return v ? v[0].toUpperCase() + v.slice(1) : v; };
 const WARNA = 6;

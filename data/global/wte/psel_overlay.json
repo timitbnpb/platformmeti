@@ -1,5 +1,8 @@
 {
  "tanggal_periksa": "2026-11-08",
+ "status": {
+  "pj_0044": {"nilai": "konstruksi", "asli": "peletakan batu pertama 26 Agustus 2026 di Ciketing Udik, Bantargebang; target beroperasi 2028", "tanggal": "2026-08-26", "url": "https://investortrust.id/business/114145/danantara-mulai-groundbreaking-proyek-psel-bekasi-senilai-rp-3-triliun-target-beroperasi-2028", "tingkat_bukti": "media", "diperiksa": "2026-12-25"}
+ },
  "regulasi": [
   {"id": "perpres-35-2018", "nomor": "35/2018", "status": "dicabut oleh Perpres 109/2025", "url": "https://peraturan.bpk.go.id/Details/73958", "pdf": "https://peraturan.bpk.go.id/Download/254520/Perpres%20Nomor%2035%20Tahun%202018.pdf", "tingkat_bukti": "resmi", "tanggal": "2026-11-08",
    "kota": ["DKI Jakarta", "Kota Tangerang", "Kota Tangerang Selatan", "Kota Bekasi", "Kota Bandung", "Kota Semarang", "Kota Surakarta", "Kota Surabaya", "Kota Makassar", "Kota Denpasar", "Kota Palembang", "Kota Manado"],

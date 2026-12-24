@@ -26,7 +26,7 @@ const TOPIK = [
   { id: "transisi-berkeadilan", ikon: "transisi-adil", foto: "/img/beranda/transisi-berkeadilan.webp", kep: ["transisi-adil"], tek: [], reg: [], kata: /transisi berkeadilan|transisi yang adil|just energy|jetp|pensiun dini|phase.?out|pltu/i, regKata: /transisi energi|pensiun dini|percepatan pengembangan energi terbarukan/i, regTolak: /remisi/i },
   { id: "pembiayaan-hijau", ikon: "pembiayaan", foto: "/img/beranda/pembiayaan-hijau.webp", kep: ["pembiayaan"], tek: [], reg: ["insentif", "harga"], kata: /obligasi hijau|sukuk hijau|pembiayaan hijau|green bond|jetp|pendanaan|investasi hijau|blended/i },
   { id: "energi-laut", ikon: "laut", foto: "/img/beranda/energi-laut.webp", kep: ["laut"], tek: ["laut"], reg: [], kata: /energi laut|arus laut|gelombang laut|pasang surut|otec|ocean energy|tidal|wave energy/i },
-  { id: "sampah-energi", ikon: "biomassa-sampah", foto: "/img/beranda/sampah-psel.webp", kep: ["sampah", "biomassa-sampah"], tek: ["biomassa-sampah"], reg: [], kata: /psel|pltsa|sampah jadi energi|waste.to.energy|pengolahan sampah/i },
+  { id: "sampah-energi", ikon: "biomassa-sampah", foto: "/img/beranda/sampah-psel.webp", kep: ["sampah", "biomassa-sampah"], tek: ["biomassa-sampah"], reg: [], kata: /psel|pltsa|sampah jadi energi|waste.to.energy|pengolahan sampah/i, regKata: /sampah.*(energi|listrik)|\bpsel\b|\bpltsa\b/i },
 ];
 
 const TOPIK_DALAM = new Set(["surya", "bayu", "panas-bumi", "hidro"]);
@@ -136,7 +136,7 @@ for (const T of TOPIK) {
   writeFileSync(D + `topik/dasar-${T.id}.json`, JSON.stringify(out));
   const angkaHitung = ["proyek", "mw", "regulasi", "organisasi", "pakar", "riset", "inovasi", "berita"].filter((k) => hitung[k] > 0).slice(0, 3).map((k) => ({ k: "kartu.angka." + k, nilai: hitung[k], d: 0, satuan: "" }));
   let angka = angkaHitung;
-  if (naskah?.kunci?.length && naskah.kunci.every((x) => x.nilai !== undefined)) angka = naskah.kunci.slice(0, 3).map((x) => ({ label: x.label, nilai: typeof x.nilai === "number" ? x.nilai : null, d: x.d || 0, satuan: x.satuan || "" }));
+  if (naskah?.kunci?.length && naskah.kunci.every((x) => x.nilai !== undefined)) angka = naskah.kunci.slice(0, 3).map((x) => ({ label: x.label, nilai: typeof x.nilai === "number" || typeof x.nilai === "string" ? x.nilai : null, d: x.d || 0, satuan: x.satuan || "" }));
   if (T.id === "karbon" && existsSync(D + "topik/luar_karbon.json")) {
     const idn = JSON.parse(readFileSync(D + "topik/luar_karbon.json", "utf8")).negara.find((n) => n.kode === "IDN"), b = out.karbon.bursa.at(-1);
     angka = [{ k: "kref.cakupan", nilai: Math.round(idn.cakupan.semua * 10) / 10, d: 1, satuan: "%" }, { k: "kref.bursa_vol", nilai: b.volume_ytd, d: 0, satuan: "tCO2e" }, { k: "kref.kredit_terbit", nilai: out.karbon.kredit.per_registri.reduce((a, r) => a + r.terbit, 0), d: 0, satuan: "tCO2e" }];

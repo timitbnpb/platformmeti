@@ -48,18 +48,18 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 66,
+   "nilai": 70,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
     "terlambat": 45,
     "dasar": 251,
-    "total": 607,
+    "total": 594,
     "beroperasi": 135
    },
    "sumber": {
-    "judul": "Proyek terlacak (607); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
+    "judul": "Proyek terlacak (594); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
     "penerbit": "Direktori METI",
     "url": "/proyek",
     "tingkat_bukti": "campuran"
@@ -76,7 +76,7 @@
     "bulan_ini": 0
    },
    "sumber": {
-    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 499 aturan tercatat (BPK JDIH dan sumber resmi lain)",
+    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 500 aturan tercatat (BPK JDIH dan sumber resmi lain)",
     "penerbit": "Direktori METI",
     "url": "/regulasi",
     "tingkat_bukti": "resmi"

@@ -19,12 +19,12 @@ import { mwProyek } from "/inti/mw.js";
 
 /* pel = kunci peluang.json; harga = kunci harga_patokan; reg = topik regulasi; kep = kepakaran berita/organisasi; tkdn = kategori TKDN */
 const CFG = {
-  surya: { pel: "surya", harga: ["surya"], reg: ["surya"], kep: "surya", tkdn: ["modul_surya", "inverter"], rantai: true, atap: true },
-  bayu: { pel: "bayu", harga: ["bayu"], reg: ["angin"], kep: "bayu", tkdn: ["turbin"] },
-  hidro: { pel: "hidro", harga: ["hidro"], reg: ["hidro"], kep: "hidro" },
-  "panas-bumi": { pel: "panas_bumi", harga: ["panas_bumi"], reg: ["panas_bumi"], kep: "panas-bumi", wkp: true },
+  surya: { dobel: ["proyek", "reg"], pel: "surya", harga: ["surya"], reg: ["surya"], kep: "surya", tkdn: ["modul_surya", "inverter"], rantai: true, atap: true },
+  bayu: { dobel: ["proyek", "reg", "pemain"], pel: "bayu", harga: ["bayu"], reg: ["angin"], kep: "bayu", tkdn: ["turbin"] },
+  hidro: { dobel: ["proyek"], pel: "hidro", harga: ["hidro"], reg: ["hidro"], kep: "hidro" },
+  "panas-bumi": { dobel: ["proyek", "reg", "pemain"], pel: "panas_bumi", harga: ["panas_bumi"], reg: ["panas_bumi"], kep: "panas-bumi", wkp: true },
   bioenergi: { pel: "bioenergi", harga: ["bioenergi"], reg: ["bioenergi"], kep: "bioenergi" },
-  "biomassa-sampah": { reg: ["bioenergi"], kep: "biomassa-sampah" },
+  "biomassa-sampah": { dobel: ["proyek", "reg"], reg: ["bioenergi"], kep: "biomassa-sampah" },
   penyimpanan: { reg: ["penyimpanan"], kep: "penyimpanan", tkdn: ["baterai"] },
   hidrogen: { reg: ["hidrogen"], kep: "hidrogen" },
   nuklir: { reg: ["nuklir"], kep: "nuklir" },
@@ -66,6 +66,8 @@ function olah() {
 }
 const kapProyek = (p) => mwProyek(p) ?? 0;
 
+/* daftar yang sudah punya tab sendiri di modulnya tidak diulang di Ringkasan */
+const tampil = (k) => !C.dobel?.includes(k);
 /* gaya halaman lama dimuat sekali bila modul belum memilikinya */
 for (const h of ["/analisis.css", "/grafik.css", "/teknologi.css"]) if (!document.querySelector(`link[href="${h}"]`)) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" href="${h}">`);
 
@@ -260,7 +262,7 @@ export async function mulai(el) {
   );
   if (!PEL && !PROY && !REG && !BER) { el.replaceChildren(); tampilGalat(el, () => location.reload()); return; }
   const D = olah();
-  el.innerHTML = [sPotensi(D), sRuptl(D), sProyek(D), C.rantai || C.tkdn ? sRantai() : "", C.wkp ? sWkp() : "", C.atap ? sAtap() : "", sHarga(), sReg(D), sPemain(D), sBerita(D), sTelusur(), sCara(D)].join("");
+  el.innerHTML = [sPotensi(D), sRuptl(D), tampil("proyek") ? sProyek(D) : "", C.rantai || C.tkdn ? sRantai() : "", C.wkp ? sWkp() : "", C.atap ? sAtap() : "", sHarga(), tampil("reg") ? sReg(D) : "", tampil("pemain") ? sPemain(D) : "", sBerita(D), sTelusur(), sCara(D)].join("");
   pasangBar(el);
   const wProduk = el.appendChild(document.createElement("div")); wProduk.hidden = true;
   pasangProdukTerkait(wProduk, { j: "tek", k: KODE });

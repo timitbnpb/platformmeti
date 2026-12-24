@@ -11,7 +11,7 @@ import { namaGelar } from "/inti/nama_baku.js";
 const muat = (n) => fetch(`/data/${n}.json`).then((r) => { if (!r.ok) throw new Error(n); return r.json(); });
 const MI = "https://metiires.or.id";
 const SURELP = "meti.ires@gmail.com";
-const KONTAK = [["jm.kaki.surel", SURELP, "berita"], ["jm.kaki.situs", "www.meti.or.id", "tautan"], ["jm.kaki.kantor", "Taman Sari Parama Lt. 10, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340", "wilayah"]];
+const KONTAK = [["jm.kaki.surel", SURELP, "berita"], ["jm.kaki.situs", "metiires.or.id", "tautan"], ["jm.kaki.kantor", "Taman Sari Parama Lt. 10, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340", "wilayah"]];
 const inisial = (n) => String(n).replace(/[^\p{L} ]/gu, "").split(/\s+/).filter((w) => w.length > 1).slice(0, 2).map((w) => w[0]).join("").toUpperCase() || "?";
 const avatar = (o, besar) => o.foto ? `<img class="tn-av${besar ? " besar" : ""}" src="${esc(o.foto)}" alt="" width="${besar ? 96 : 48}" height="${besar ? 96 : 48}" loading="lazy">` : `<span class="tn-av tn-ini tn-w${(inisial(o.nama).charCodeAt(0) || 0) % 5}${besar ? " besar" : ""}" aria-hidden="true">${esc(inisial(o.nama))}</span>`;
 const PERS = new Map();
@@ -72,7 +72,7 @@ function hero(f) {
   const kol = KOLFOTO.map(([k, fl], i) => `<a class="tn-kol" href="/proyek?teknologi=${k}" aria-label="${esc(t("tn.foto.buka", { nama: t("tn.foto." + k) }))}"><img src="/img/beranda/${fl}.webp" alt="" width="1600" height="900" ${i ? 'loading="lazy"' : 'fetchpriority="high"'}><span class="tn-kol-isi">${ikonTek(k)}${esc(t("tn.foto." + k))}</span></a>`).join("");
   const st = [["kalender", 1999, t("tn.stat.berdiri")], ["orang", f.pengurus, t("tn.stat.pengurus")], ["tautan", f.mitra, t("tn.stat.mitra")], ["proyek", f.proyek, t("tn.stat.proyek")]];
   return `<section class="tn-hero" aria-labelledby="tn-judul"><div class="tn-kolom">${kol}</div><div class="tn-wrap tn-hero-isi"><h1 id="tn-judul">${esc(t("tn.judul"))}</h1><p class="tn-lead tn-hero-lead">${esc(t("tn.lead"))}</p>
-    <div class="tn-aksi"><a class="tn-tbl tn-tbl-putih" href="/direktori">${esc(t("tn.cta_direktori"))}</a><a class="tn-tbl tn-tbl-garis" href="${MI}/membership" target="_blank" rel="noopener noreferrer">${esc(t("tn.cta_gabung"))}</a></div>
+    <div class="tn-aksi"><a class="tn-tbl tn-tbl-putih" href="/direktori">${esc(t("tn.cta_direktori"))}</a><a class="tn-tbl tn-tbl-garis" href="/daftar">${esc(t("tn.cta_gabung"))}</a></div>
     <dl class="tn-angka" aria-label="${esc(t("tn.hero.aria"))}">${st.map(([ik, n, l]) => `<div><span class="tn-angka-ik">${ikon(ik, 20)}</span><dd>${esc(n === 1999 ? "1999" : angka(Number(n)))}</dd><dt>${esc(l)}</dt></div>`).join("")}</dl></div></section>`;
 }
 
@@ -146,7 +146,7 @@ function faq(k) {
 function kotakKontak() {
   return `<aside class="tn-ada" id="kontak" aria-labelledby="tn-ada"><span class="tn-ada-ik jm-batik">${ikon("orang", 28)}</span><h3 id="tn-ada">${esc(t("tn.faq.ada"))}</h3><p class="tn-isi">${esc(t("tn.faq.ada_isi"))}</p>
   <ul class="tn-kk">${KONTAK.map(([k, v, ik]) => `<li>${ikon(ik, 20)}<span><small>${esc(t(k))}</small><b>${esc(v)}</b></span><button type="button" class="tn-salin" data-salin="${esc(v)}" title="${esc(t("tn.salin"))}" aria-label="${esc(t("tn.salin"))}">${ikon("salin", 16)}<span>${esc(t("tn.salin"))}</span></button></li>`).join("")}</ul>
-  <div class="tn-aksi"><a class="tn-tbl tn-tbl-hijau" href="mailto:${SURELP}">${esc(t("tn.faq.surel"))}</a><a class="tn-tbl tn-tbl-tepi" href="${MI}/membership" target="_blank" rel="noopener noreferrer">${esc(t("tn.cta_gabung"))}</a></div></aside>`;
+  <div class="tn-aksi"><a class="tn-tbl tn-tbl-hijau" href="mailto:${SURELP}">${esc(t("tn.faq.surel"))}</a><a class="tn-tbl tn-tbl-tepi" href="/daftar">${esc(t("tn.cta_gabung"))}</a></div></aside>`;
 }
 
 await mulaiHalaman();
@@ -156,7 +156,7 @@ try {
   /* angka anggota dan wilayah dari meti-wilayah.json (sama dengan kaki situs) */
   const prov = mw.provinsi || [], terbaru = [...(mw.versi_angka || [])].sort((x, y) => (y.tanggal || "").localeCompare(x.tanggal || ""))[0];
   const nama = new Set([...Object.values(p.unit).flat(), ...p.bidang.flatMap((b) => b.anggota)].filter((o) => o.nama).map((o) => o.nama));
-  isi.innerHTML = hero({ pengurus: nama.size, mitra: m.asosiasi.length, proyek: r.hitung.proyek }) + `<div class="tn-wrap">` + tentang({ pengurus: nama.size, individu: prov.reduce((u, x) => u + (x.individu || 0), 0), organisasi: prov.reduce((u, x) => u + (x.organisasi || 0), 0), wilayah: terbaru?.berdiri || 0, asosiasi: m.asosiasi.length }) + visiMisi() + (rm ? roadmap(rm) : "") + struktur(p) + faq(k) + `</div>`;
+  isi.innerHTML = hero({ pengurus: nama.size, mitra: m.asosiasi.length, proyek: r.kartu.find((x) => x.kode === "proyek")?.nilai ?? r.hitung.proyek }) + `<div class="tn-wrap">` + tentang({ pengurus: nama.size, individu: prov.reduce((u, x) => u + (x.individu || 0), 0), organisasi: prov.reduce((u, x) => u + (x.organisasi || 0), 0), wilayah: terbaru?.berdiri || 0, asosiasi: m.asosiasi.length }) + visiMisi() + (rm ? roadmap(rm) : "") + struktur(p) + faq(k) + `</div>`;
 } catch (e) {
   console.error("tentang", e);
   isi.innerHTML = `<p class="tn-wrap tn-galat jm-galat" role="alert">${esc(t("tn.galat"))}</p>`;

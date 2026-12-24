@@ -93,7 +93,7 @@ function cCelah() {
 function cPlts() {
   const r = D.rantai_plts?.ringkas, pr = D.rantai_plts?.program;
   if (!r || !pr?.target_gwp) return null;
-  const butuh = pr.target_gwp / 10, lokal = r.lokal_mwp / 1000, persen = (lokal / butuh) * 100;
+  const butuh = pr.target_gwp / 5, /* 2025-2029, satu basis dengan /target dan /rantai */ lokal = r.lokal_mwp / 1000, persen = (lokal / butuh) * 100;
   return {
     id: "plts", topik: "rantai", bobot: 85, est: true, hip: true,
     judul: t("ins.plt.j", { persen: num(persen, 0), butuh: num(butuh, 1), lokal: num(lokal, 1) }),
@@ -167,7 +167,7 @@ function cBerita() {
   const [k, n] = top[0], m = lama[k] ?? 0;
   return {
     id: "berita", topik: "berita", bobot: 72, est: true,
-    judul: t("ins.ber.j", { tek: namaTek(k), n: num(n), m: num(m) }),
+    judul: t("ins.ber.j", { tek: namaTek(k), n: num(n), m: num(m), tgl: tanggal(D.berita.dibangun_pada) }),
     nilai: num(n), satuan: t("ins.berita"),
     penyebut: t("an.n_dari", { n: jumlah(Object.values(baru)), total: D.berita.baris.length }),
     chart: () => dumbbell([...top].map(([kk, nn]) => ({ label: namaTek(kk), a: lama[kk] ?? 0, b: nn, sorot: kk === k })).sort((x, y) => (y.b - y.a) - (x.b - x.a)), { kepA: t("ins.ber.sebelum"), kepB: t("ins.ber.kini"), label: t("ins.ber.chart") }),

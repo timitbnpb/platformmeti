@@ -6,6 +6,7 @@ import { t, ada, tanggal, angka } from "/i18n.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
 import { seksi, catatan, tabel, L } from "/info_kerangka.js";
 import { hrefEntitas, IKON_DS } from "/inti/riwayat.js";
+import { segarKini } from "/inti/umur.js";
 
 const $ = (id) => document.getElementById(id);
 const STATUS = { segar: ["ok", "centang"], lambat: ["warn", "jam"], gagal: ["bad", "peringatan"] };
@@ -14,7 +15,8 @@ const statusHtml = (s) => { const [warna, ik] = STATUS[s] || STATUS.lambat; retu
 const MAKS_SUMBER = 4; // sisanya diringkas "+n lainnya" (daftar lengkap di title dan di CSV)
 const sumberSelHtml = (r) => (r.sumber?.length ? `<ul class="kdt-sum">${r.sumber.slice(0, MAKS_SUMBER).map((s) => `<li>${esc(s)}</li>`).join("")}${r.sumber.length > MAKS_SUMBER ? `<li class="kdt-sum-l" title="${esc(r.sumber.slice(MAKS_SUMBER).join(", "))}">${esc(t("kdt.seg.sumber_lain", { n: angka(r.sumber.length - MAKS_SUMBER) }))}</li>` : ""}</ul>` : stripHtml("kdt.seg.tanpa_sumber"));
 
-export function kesegaranBagian(el, K) {
+export function kesegaranBagian(el, data) {
+  const K = segarKini(data);
   const n = K.baris.length, r = K.ringkas || {};
   el.innerHTML = seksi({ id: "kesegaran", ik: "jam", topik: t("kdt.seg.t"), judul: t("kdt.seg.j", { n: angka(r.segar ?? 0), total: angka(n) }), turunan: false, csv: true,
     sub: t("kdt.seg.s", { lambat: angka(r.lambat ?? 0), gagal: angka(r.gagal ?? 0), tgl: tanggal(K.dibangun_pada) }),

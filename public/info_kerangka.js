@@ -14,7 +14,8 @@ let kamus = { id: {}, en: {} };
 export async function muatTeks(nama) {
   const r = await fetch(`/data/teks_${nama}.json`, { credentials: "same-origin" });
   if (!r.ok) throw new Error("teks");
-  kamus = await r.json();
+  const baru = await r.json(); // digabung: satu halaman boleh memakai dua kamus
+  kamus = { id: { ...kamus.id, ...baru.id }, en: { ...kamus.en, ...baru.en } };
 }
 export function tt(k, p) {
   const s = kamus[bahasaData()]?.[k] ?? kamus.id[k];

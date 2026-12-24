@@ -15,11 +15,11 @@ let kini = "";
 const $ = (id) => document.getElementById(id);
 
 function kepala() {
-  const A = X.sy?.atap, rl = A?.realisasi?.at(-1), kuota = A?.jumlah?.[A.tahun.indexOf(2026)], rp = X.rantaiPlts?.ringkas, P = X.sy?.program;
+  const A = X.sy?.atap, rl = A?.realisasi?.at(-1), kuota = A?.jumlah?.[A.tahun.indexOf(2026)], rp = X.rantaiPlts?.ringkas, P = X.sy?.program, klaim = A?.klaim_belum_rekonsiliasi?.[0];
   $("jawab").textContent = X.sy ? t("sur.lead", { n: num(TAB.length), a: rl ? num(rl.mw, 0) : "-", g: rp ? num(rp.total_mwp / 1000, 1) : "-", t: P ? num(P.target.gw) : "-" }) : t("sur.lead_kosong");
   const ubin = [
-    { ikon: "panel-surya", nilai: rl ? num(rl.mw, 0) : "-", satuan: rl ? "MWp" : "", label: t("sur.u.atap", { bln: rl ? bulanTeks(rl.tanggal) : "" }) },
-    { ikon: "kalender", nilai: kuota ? num(kuota) : "-", satuan: kuota ? "MW" : "", label: t("sur.u.kuota") },
+    { ikon: "panel-surya", nilai: rl ? num(rl.mw, 0) : "-", satuan: rl ? "MWp" : "", label: t("sur.u.atap", { bln: rl ? bulanTeks(rl.tanggal) : "", k: klaim ? num(klaim.mw / 1000, 1) : "-" }) },
+    { ikon: "kalender", nilai: kuota ? num(kuota) : "-", satuan: kuota ? "MW" : "", label: t("sur.u.kuota", { b: A?.kuota_2026_januari ? num(A.kuota_2026_januari.dibuka_mw) : "-" }) },
     { ikon: "pabrik", nilai: rp ? num(rp.total_mwp / 1000, 1) : "-", satuan: rp ? "GWp/th" : "", label: t("sur.u.modul", { n: rp ? num(rp.pabrikan) : "-" }) },
     { ikon: "bendera", nilai: P ? num(P.target.gw) : "-", satuan: P ? "GWp" : "", label: t("sur.u.target", { th: P?.target.tahun_selesai || "" }) },
   ];

@@ -140,12 +140,14 @@ function kutipHtml() {
   return `<figure class="rm-kutip"><blockquote><p>${esc(k.teks)}</p></blockquote><figcaption><b>${esc(k.oleh)}</b><span>${esc(k.konteks)}</span></figcaption></figure>`;
 }
 
+const sumberKartuHtml = (sb) => (!sb ? "" : `<p class="jm-bantu">${sb.url ? `<a href="${esc(sb.url)}" target="_blank" rel="noopener noreferrer">${esc(sb.sumber)}</a>` : esc(sb.sumber)}</p>`);
+
 function kondisiHtml() {
   const [u, ...lain] = D.MACET, num = (s) => parseFloat(String(s).replace(",", "."));
   const m = /(\d+(?:,\d+)?)\s*GW/.exec(u[2]), a = num(u[0]), b = m ? num(m[1]) : 0;
   const bar = (v, kt, kelas) => `<div class="rm-bt"><p>${esc(t(kt))}</p><div class="rm-bt-j jm-gx"><i class="rm-bt-i ${kelas}" data-v="${v}" data-maks="${Math.max(a, b)}" data-tip="${esc(t(kt) + ": " + t("rm.kond.gw", { n: angka(v, { desimal: 2 }) }))}"></i><b>${esc(t("rm.kond.gw", { n: angka(v, { desimal: 2 }) }))}</b></div></div>`;
-  const utama = `<div class="rm-bn rm-bn-utama rm-rv"><p class="rm-bn-j">${esc(t("rm.kond.utama"))}</p>${b ? `<p class="rm-kali">${esc(t("rm.kond.kali", { n: angka(b / a, { desimal: 1 }) }))}</p>` : ""}${b ? bar(a, "rm.kond.b_historis", "rm-bt-a") + bar(b, "rm.kond.b_butuh", "rm-bt-b") : `<p class="rm-m-angka">${angkaStr(u[0])}</p>`}<p class="rm-m-cat">${esc(u[2])}</p></div>`;
-  const sel = lain.map(([x, s, c], i) => `<div class="rm-bn rm-bn-${i + 1} rm-rv"><p class="rm-m-angka">${angkaStr(x)}</p><p class="rm-m-satuan">${esc(s)}</p><p class="rm-m-cat">${esc(c)}</p></div>`).join("");
+  const utama = `<div class="rm-bn rm-bn-utama rm-rv"><p class="rm-bn-j">${esc(t("rm.kond.utama"))}</p>${sumberKartuHtml(u[3])}${b ? `<p class="rm-kali">${esc(t("rm.kond.kali", { n: angka(b / a, { desimal: 1 }) }))}</p>` : ""}${b ? bar(a, "rm.kond.b_historis", "rm-bt-a") + bar(b, "rm.kond.b_butuh", "rm-bt-b") : `<p class="rm-m-angka">${angkaStr(u[0])}</p>`}<p class="rm-m-cat">${esc(u[2])}</p></div>`;
+  const sel = lain.map(([x, s, c, sb], i) => `<div class="rm-bn rm-bn-${i + 1} rm-rv"><p class="rm-m-angka">${angkaStr(x)}</p><p class="rm-m-satuan">${esc(s)}</p><p class="rm-m-cat">${esc(c)}</p>${sumberKartuHtml(sb)}</div>`).join("");
   return bab("kondisi", "", `${kepalaBag("grafik", "kondisi", t("rm.kond.j"), t("rm.kond.lead"))}<div class="rm-bento">${utama}${sel}</div><p class="rm-sumber">${esc(t("rm.sumber_versi", { tgl: tgl() }))}</p>`);
 }
 

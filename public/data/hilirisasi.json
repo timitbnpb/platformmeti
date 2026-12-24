@@ -36,9 +36,11 @@
  ],
  "meta": {
   "jumlah": 20,
-  "jumlah_operasi": 14,
+  "jumlah_operasi": 15,
   "jumlah_smelter_nikel": 13,
   "nikel_ton_operasi": 586966,
+  "nikel_fasilitas_berangka": 5,
+  "nikel_fasilitas_tanpa_angka": 6,
   "nikel_ton_konstruksi": 114000,
   "tanpa_kapasitas": 7,
   "mwh_per_ton": {
@@ -1789,14 +1791,14 @@
    "jenis": "sel",
    "produk": "Sel baterai",
    "kapasitas": {
-    "nilai": null,
+    "nilai": 6.9,
     "satuan": "GWh/tahun",
-    "jenis": "rencana",
+    "jenis": "terpasang",
     "rentang": [
      6.9,
      15
     ],
-    "ket": "Fase awal 6,9 GWh dengan rencana naik sampai 15 GWh; status operasi atau peresmian belum terkonfirmasi"
+    "ket": "Fase 1 6,9 GWh, beroperasi bertahap sejak Agustus 2026 (peresmian menunggu jadwal); rencana naik sampai 15 GWh"
    },
    "ton_logam_tahun": null,
    "teknologi": "Sel baterai litium",
@@ -1823,7 +1825,7 @@
      "korporat": null
     }
    ],
-   "status": "konstruksi",
+   "status": "operasi",
    "ket_status": null,
    "tahun": 2026,
    "lat": -6.37,
@@ -1848,6 +1850,10 @@
    "org_id": null,
    "tingkat_bukti": "laporan-publik",
    "sumber": [
+    {
+     "judul": "RMOL: IBC mulai produksi baterai di Karawang, kapasitas awal 6,9 GWh (15 Sep 2026)",
+     "url": "https://rmol.id/bisnis/read/2026/09/15/721769/ibc-mulai-produksi-baterai-di-karawang-kapasitas-awal-6-9-gwh"
+    },
     {
      "judul": "PR Newswire: CATL dan mitra groundbreaking proyek baterai Indonesia",
      "url": "https://tools.prnewswire.com/en-us/live/20823/release/20250701EN22046"
@@ -2019,7 +2025,7 @@
    "lat": 0.91,
    "lng": 104.65,
    "zona": "bintan",
-   "kawasan_id": "ki_kabil_dir",
+   "kawasan_id": "kek_galang-batang",
    "provinsi": "Kepulauan Riau",
    "kode_prov": "21",
    "sumber_listrik": "captive-pltu",

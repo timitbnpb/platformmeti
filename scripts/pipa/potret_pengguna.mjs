@@ -33,7 +33,7 @@ export function kesegaranPublik(k = J('kesegaran.json')) {
     sumber: x.sumber.map((s) => s.domain),
     tanggal_panen_terakhir: x.dibangun,
     umur_hari: x.umur,
-    jadwal: { target_hari: x.segar, id: `Diperbarui paling lambat tiap ${x.segar} hari`, en: `Refreshed at least every ${x.segar} days` },
+    jadwal: { target_hari: x.segar, basi_hari: x.basi, id: `Diperbarui paling lambat tiap ${x.segar} hari`, en: `Refreshed at least every ${x.segar} days` },
     status: STATUS[x.status],
   }));
   const ringkas = { segar: 0, lambat: 0, gagal: 0 };

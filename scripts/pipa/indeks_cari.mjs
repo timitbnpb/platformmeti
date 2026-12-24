@@ -3,6 +3,7 @@
    l=1 logo organisasi, p kode lambang provinsi, t teknologi, st status, k kunci i18n (halaman). Normalisasi + peringkat ada di public/inti/cari_rumus.js.
    Pakai: node scripts/pipa/indeks_cari.mjs   (hukum: public/data/hukum/katalog.json dipakai bila ada) */
 import { rumahTek, rumahTopik } from "../../public/inti/rumah_tek.js";
+import { namaGelar } from "../../public/inti/nama_baku.js";
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, unlinkSync } from "node:fs";
 import { join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -23,7 +24,7 @@ const HALAMAN = [["/", "nav.beranda"], ["/insight", "nav.insight_ringkasan"], ["
   ["/pustaka", "nav.pustaka"], ["/program", "nav.program"], ["/topik", "nav.topik"], ["/investasi#peluang", "nav.peluang", "peluang"], ["/investasi#model", "nav.model_keuangan", "model keuangan"], ["/investasi#harga-komponen", "hk2.nav", "harga komponen"], ["/cek-lokasi#kawasan-hijau", "lh2.nav", "lokasi hijau"], ["/indeks", "nav.indeks"], ["/target#strategi", "nav.strategi"],
   ["/direktori", "nav.direktori"], ["/target#transisi", "nav.transisi"], ["/pelacak", "nav.pelacak"], ["/kuadran", "nav.kuadran"], ["/target#rapor", "nav.rapor"], ["/kerja", "nav.kerja"],
   ["/radar", "nav.radar"], ["/investasi", "iv.nav"], ["/investasi#biaya", "nav.biaya_listrik", "biaya listrik"], ["/investasi#pembiayaan", "nav.keuangan_hijau", "keuangan hijau"], ["/pasar-listrik-hijau", "nav.pasar_hijau"], ["/dokumen-data", "nav.dokumen_data"],
-  ["/investasi#hitung", "nav.kelayakan", "kelayakan"], ["/cari", "cari.judul"],
+  ["/investasi#hitung", "nav.kelayakan", "kelayakan"], ["/cari", "cari.judul"], ["/hitung", "hit.nav", "kalkulator alat hitung simulasi plts pltmh roi capex"],
   ["/kebijakan#pantau", "crk.h_pantau", "pantau regulasi resmi"], ["/kebijakan#matriks", "crk.h_matriks", "matriks program teknologi"], ["/asean#banding", "crk.h_banding", "banding negara asean"], ["/investasi#jalur", "crk.h_jalur", "jalur masuk investor perizinan"], ["/risiko#isu-kebijakan", "crk.h_isu", "peta panas isu kebijakan"], ["/sejarah#balapan", "crk.h_balapan", "balapan kapasitas"]];
 
 // halaman yang bukan tujuan pencarian: akun, detail berparameter, kerangka
@@ -45,7 +46,7 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
 
   // orang publik (tokoh publik berorganisasi, sama seperti palet lama): nama + jabatan
   for (const p of baris(data("orang"))) if (p.kelompok?.kode === "tokoh-publik" && orgIds.has(p.organisasi_id))
-    tambah("orang", b([p.gelar, p.nama].filter(Boolean).join(" "), p.jabatan_terkini, "/o/" + p.organisasi_id, [p.jabatan_terkini, p.organisasi_terkini]));
+    tambah("orang", b(namaGelar(p.nama, p.gelar), p.jabatan_terkini, "/o/" + p.organisasi_id, [p.jabatan_terkini, p.organisasi_terkini]));
 
   for (const p of baris(data("proyek"))) tambah("proyek", b(p.nama, p.lokasi?.provinsi, "/p/" + p.id, [p.teknologi, ...Object.values(p.pihak || {}).flat().map((x) => x?.nilai)], { t: p.teknologi, st: p.status?.[0]?.nilai, b: p.tingkat_bukti }));
 

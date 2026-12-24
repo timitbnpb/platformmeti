@@ -40,7 +40,7 @@ function angkaKartu(k) {
   if (!PRY) return reg;
   /* tanpa proyek tercatat (mis. hidrogen): jangan tampilkan MW "-"; satu catatan menggantikannya */
   if (!pj.length) return [...reg, ["proyek", null, "tk.kt.kosong"]];
-  return [["proyek", angka(pj.length), "tk.kt.proyek"], ["analisis", mw ? angka(Math.round(mw)) : null, "tk.kt.mw"], ...reg, ["centang", angka(pj.filter((p) => p.status?.[0]?.nilai === "beroperasi").length), "tk.kt.op"]];
+  return [["proyek", angka(pj.length), "tk.kt.rinci"], ["analisis", mw ? angka(Math.round(mw)) : null, "tk.kt.mw"], ...reg, ["centang", angka(pj.filter((p) => p.status?.[0]?.nilai === "beroperasi").length), "tk.kt.op"]];
 }
 const sel = ([ik, v, kunci]) => v == null && ik === "proyek" ? `<span class="jm-tk-kt-nol">${ikon("info", 16)}<small>${esc(t(kunci))}</small></span>`
   : `<span><i>${ikon(ik, 16)}</i><b>${v == null ? esc(t("tk.kt.belum")) : esc(v)}</b><small>${esc(t(kunci))}</small></span>`;

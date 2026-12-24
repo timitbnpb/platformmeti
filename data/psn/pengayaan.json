@@ -1187,16 +1187,7 @@
   },
   "P1b": {
    "status": "rencana",
-   "kapasitas": {
-    "nilai": 100,
-    "satuan": "GWp (program PLTS nasional, terpisah dari butir PLTS Atap)",
-    "ket": "20 GW terpusat dan 80 GW terdistribusi di 80.000 desa; kaitan formal dengan butir PLTS Atap Nasional belum dikonfirmasi dokumen"
-   },
-   "investasi": {
-    "rp_triliun": 1140,
-    "ket": "perkiraan resmi untuk program 100 GW; Danantara menyebut Rp1.130 triliun",
-    "sumber": "plts100-antara"
-   },
+   "catatan": "Angka program PLTS 100 GWp (kapasitas dan perkiraan investasi Rp1.140 triliun) tidak diisi di butir ini: belum ada dokumen yang menyatakan program itu sama dengan butir PLTS Atap Nasional. Lihat halaman Program.",
    "dana": [
     "swasta",
     "bumn"

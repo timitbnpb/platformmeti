@@ -652,10 +652,10 @@
     "k": "ruptl",
     "nilai": 500,
     "satuan": "MW",
-    "tahun": 2034,
+    "tahun": 2033,
     "ket": {
-     "id": "RUPTL 2025-2034: 250 MW di Sumatera (target 2032) dan 250 MW di Kalimantan (target 2034).",
-     "en": "RUPTL 2025-2034: 250 MW in Sumatra (target 2032) and 250 MW in Kalimantan (target 2034)."
+     "id": "RUPTL 2025-2034, skenario RE Base: 250 MW di Sumatera (2032) dan 250 MW di Kalimantan Barat (2033). Daftar proyek platform baru memuat yang di Sumatera.",
+     "en": "RUPTL 2025-2034, RE Base scenario: 250 MW in Sumatra (2032) and 250 MW in West Kalimantan (2033). The platform project list only holds the Sumatra one so far."
     },
     "sumber_id": "ruptlp",
     "tingkat_bukti": "resmi"
@@ -1578,8 +1578,8 @@
     "ukuran_mw": 500,
     "status": "rencana",
     "ket": {
-     "id": "RUPTL 2025-2034: 500 MW; hanya reaktor riset yang beroperasi; NEPIO belum disahkan.",
-     "en": "RUPTL 2025-2034: 500 MW; only research reactors operate; NEPIO not yet established."
+     "id": "RUPTL 2025-2034: 500 MW; di luar RUPTL ada kesepakatan Rosatom PLTN terapung 200 MW (Oktober 2026). Hanya reaktor riset yang beroperasi; NEPIO belum disahkan.",
+     "en": "RUPTL 2025-2034: 500 MW; outside the RUPTL there is a Rosatom agreement for a 200 MW floating plant (October 2026). Only research reactors operate; NEPIO not yet established."
     },
     "sumber_id": "ruptlp",
     "tingkat_bukti": "resmi"

@@ -49,3 +49,12 @@ test('data/risiko_proyek.json: bobot Hipotesis, geometri <= 5 MB total, tiap sum
   assert.ok(byte <= 5 * 1024 * 1024, 'geometri ' + byte);
   for (const s of d.meta.sumber.filter((s) => s.id !== 'proyek')) assert.match(s.url, /^https:\/\//);
 });
+
+test('bahaya tak terbaca: skor nol tidak diberi kelas "rendah"', async () => {
+  const kosong = { hutan: [], gambut: 0, bahaya: { gempa: 0, banjir: null } };
+  assert.equal(skor(kosong).skor, null);
+  assert.equal(skor(kosong).kelas, null);
+  assert.ok(skor(kosong).dikeluarkan.includes('bahaya'));
+  assert.equal(skor({ hutan: [], gambut: 0 }).skor, null);
+  assert.equal(skor({ hutan: [], gambut: 0, bahaya: { multi: 0 } }).kelas, 'rendah');
+});

@@ -326,7 +326,7 @@ const SM_ID = new Map(SM.map((s) => [s.id, s]));
 function hilirKerangka() {
   isiH.innerHTML = `<div id="inHPeta"></div><div id="inHIntens"></div><div id="inHEkspor"></div><div id="inHTabel"></div>`;
   const seg = ["semua", "smelter", "prekursor", "sel", "logam"].map((k) => `<button type="button" data-rt="${k}" aria-pressed="${H.rt === k}">${ikon(IKON_RT[k] || "analisis", 18)}<span>${esc(t("in3.rt." + k))}</span><small>${N(k === "semua" ? SM.length : SM.filter((s) => s.rantai === k).length)}</small></button>`).join("");
-  $("inHPeta").innerHTML = exHtml({ ikon: "rantai", topik: t("in3.h.peta"), judulHtml: hlHtml("in3.h.peta.j", N(HI.meta.nikel_ton_operasi / 1000) + " " + t("in3.rb2"), { n: N(HI.meta.jumlah) }), subHtml: `${esc(t("in3.h.peta.s"))} ${estPil()}`, aksiHtml: aksiHtml() + sumberHtml(sumberLink(HI.sumber)),
+  $("inHPeta").innerHTML = exHtml({ ikon: "rantai", topik: t("in3.h.peta"), judulHtml: hlHtml("in3.h.peta.j", N(HI.meta.nikel_ton_operasi / 1000) + " " + t("in3.rb2"), { n: N(HI.meta.nikel_fasilitas_berangka), k: N(HI.meta.nikel_fasilitas_tanpa_angka) }), subHtml: `${esc(t("in3.h.peta.s"))} ${estPil()}`, aksiHtml: aksiHtml() + sumberHtml(sumberLink(HI.sumber)),
     isiHtml: `<div class="jm-seg in3-seg" id="inSegRt" role="group" aria-label="${esc(t("in3.h.seg"))}">${seg}</div>
       <div class="in3-peta"><div id="inHKanvas" class="in3-kanvas" role="application" aria-label="${esc(t("in3.h.peta.label"))}"></div><div id="inHTip" class="in3-tip" role="status" hidden></div>
       <details class="in3-lapis" id="inHLapis" open><summary><span>${esc(t("in3.lapis"))}</span></summary><div class="in3-lapis-isi" id="inHLapisIsi"></div></details>

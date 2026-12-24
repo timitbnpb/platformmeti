@@ -45,7 +45,7 @@ function rangka() {
   const adm = ["admin", "super"].includes(saya?.peran);
   akar.innerHTML = exHtml({ id: "br2", ikon: "bintang", topik: t("br2.eyebrow"), judulHtml: esc(t("br2.j", { n: angka(S.butir.length) })), subHtml: esc(t("br2.sub")),
     aksiHtml: `<div class="br2-aksi"><button type="button" class="jm-tbl" data-tur-ulang>${ikon("kompas", 16)}<span>${esc(t("tur.ulang"))}</span></button>${adm ? `<a class="jm-tbl" href="/admin?tab=rilis">${ikon("ubah", 16)}<span>${esc(t("br2.kelola"))}</span></a>` : ""}</div>`,
-    isiHtml: `<div class="br2-bar"><div class="sy-seg br2-seg" role="group" aria-label="${esc(t("br2.saring"))}">${JENIS.map((j) => `<button type="button" data-jenis="${esc(j)}" aria-pressed="${esc(j === S.jenis)}">${esc(t("br2.j." + j))} <b>${esc(angka(n(j)))}</b></button>`).join("")}</div></div>
+    isiHtml: `<div class="br2-bar"><div class="sy-seg br2-seg" role="group" aria-label="${esc(t("br2.saring"))}">${JENIS.filter((j) => j !== "data" || n(j)).map((j) => `<button type="button" data-jenis="${esc(j)}" aria-pressed="${esc(j === S.jenis)}">${esc(t("br2.j." + j))} <b>${esc(angka(n(j)))}</b></button>`).join("")}</div></div>
       <div id="br2Daftar" aria-live="polite"></div><p class="br2-catat">${ikon("info", 16)}<span>${esc(t("br2.catat"))}</span></p>` });
   daftar();
 }

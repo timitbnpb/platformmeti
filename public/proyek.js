@@ -156,7 +156,7 @@ function gambarHero() {
   const n = REKON?.angka_proyek?.terlacak ?? SEMUA.length, mw = jumlahMW(SEMUA), st = hitung(SEMUA, (r) => r.st);
   const [kv, ks] = mw >= 10000 ? [num(mw / 1000, 1), "GW"] : [num(mw, 0), "MW"];
   const rinci = (s) => `${s} ${t("ap.daftar_rinci")}`, terpadu = Number.isFinite(RINGKAS?.tambahan?.beroperasi);
-  khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(SEMUA.length) }) }, { ikon: "status", nilai: num(terpadu ? RINGKAS.nilai : st.konstruksi || 0), label: terpadu ? labSt("konstruksi") : rinci(labSt("konstruksi")) }, { ikon: "centang", nilai: num(terpadu ? RINGKAS.tambahan.beroperasi : st.beroperasi || 0), label: terpadu ? labSt("beroperasi") : rinci(labSt("beroperasi")) }, { ikon: "kalender", nilai: num(SEMUA.filter((r) => r.telat).length), label: rinci(t("pj.k.telat")) }]);
+  khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(SEMUA.length) }) }, { ikon: "status", nilai: num(terpadu ? RINGKAS.nilai : st.konstruksi || 0), label: terpadu ? labSt("konstruksi") : rinci(labSt("konstruksi")) }, { ikon: "centang", nilai: num(terpadu ? RINGKAS.tambahan.beroperasi : st.beroperasi || 0), label: terpadu ? labSt("beroperasi") : rinci(labSt("beroperasi")) }, { ikon: "kalender", nilai: num(terpadu ? RINGKAS.tambahan.terlambat : SEMUA.filter((r) => r.telat).length), label: terpadu ? t("pj.k.telat") : rinci(t("pj.k.telat")) }]);
   segarHero(); kepalaSeksi();
 }
 function segarHero() {

@@ -215,7 +215,7 @@ export function gambarBelakang(c, d) {
   for (const b of bungkus(c, t("kta.belakang.alamat"), sl)) { c.fillText(b, sx, yy); yy += 44; }
   yy += 14;
   c.fillStyle = warna("--meti-navy"); huruf(c, 600, "0px", 31);
-  c.fillText("meti.ires@gmail.com", sx, yy); yy += 46; c.fillText("www.meti.or.id", sx, yy);
+  c.fillText("meti.ires@gmail.com", sx, yy); yy += 46; c.fillText("metiires.or.id", sx, yy);
   // pengesahan sekretariat sebagai teks (bukan tanda tangan gambar)
   c.fillStyle = lembut(gelap(), 0.78); c.fillRect(sx, 884, 380, 2);
   huruf(c, 600, "0px", 28); c.fillText(t("kta.belakang.sekretariat") + " METI", sx, 924);

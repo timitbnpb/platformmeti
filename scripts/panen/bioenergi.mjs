@@ -19,6 +19,7 @@ export const SUMBER = [
   S('bps-jagung-2024', 'Luas panen jagung pipilan 2024 sekitar 2,55 juta ha, produksi 15,14 juta ton (KA 14%)', 'Badan Pusat Statistik', 'https://www.bps.go.id/id/pressrelease/2025/02/03/2412', 2025, 'resmi'),
   S('kementan-ubikayu', 'Statistik Pertanian 2025: produksi ubi kayu nasional 2024 sekitar 16,71 juta ton', 'Kementerian Pertanian', 'https://repository.pertanian.go.id/bitstreams/18d86d4e-c3da-4686-81cb-4d29f5a7cfc3/download', 2025, 'resmi'),
   S('satudata-ubikayu', 'Analisis kinerja perdagangan ubi kayu 2025: Lampung 47,32% produksi 2024', 'Pusdatin Kementan (Satu Data)', 'https://satudata.pertanian.go.id/details/publikasi/938', 2025, 'resmi'),
+  { ...S('esdm-b40-2025', 'Realisasi mandatori B40 berhasil tekan impor solar (biodiesel 2025: 14,2 juta kl)', 'Kementerian ESDM', 'https://www.esdm.go.id/id/media-center/arsip-berita/realisasi-mandatori-b40-berhasil-tekan-impor-solar-indonesia-targetkan-bebas-impor-di-tahun-2026', 2026, 'resmi'), tanggal_periksa: '2026-12-25' },
   S('databoks-tebu', 'Produksi tebu seluruh Indonesia 2024 (Kementan, via Databoks)', 'Databoks Katadata', 'https://databoks.katadata.co.id/en/demographics/multiple/bfa98644c7be700/sugar-cane-production-20132024-period', 2025, 'via-pihak-ketiga'),
   S('jawapos-sawit', 'Luas sawit 2024 16.005,1 ribu ha (BPS): kebun besar 9.222, rakyat 6.783,1 ribu ha', 'Jawa Pos', 'https://www.jawapos.com/nasional/2512110055/5-wilayah-dengan-lahan-sawit-paling-luas-di-indonesia-bukan-sumatera-justru-didominasi-pulau-kalimantan', 2025),
   S('esdm-alokasi-2023', 'Penetapan alokasi biodiesel 2023 sebesar 13,15 juta kiloliter', 'Kementerian ESDM', 'https://esdm.go.id/id/media-center/arsip-berita/penetapan-alokasi-biodiesel-tahun-2023-sebesar-1315-juta-kiloliter', 2023, 'resmi'),
@@ -100,7 +101,7 @@ export function bangun() {
     alokasi: [
       A(2020, null, 8400000, null, 'li-tren-bd', 'B30'), A(2021, null, 9300000, null, 'li-tren-bd', 'B30'), A(2022, null, 10400000, null, 'li-tren-bd', 'B30'),
       A(2023, 13148594, 12300000, 'esdm-alokasi-2023', 'li-tren-bd', 'B35'), A(2024, 13410000, 13200000, 'ibp-alokasi-2024', 'li-tren-bd', 'B35'),
-      A(2025, 15600000, null, 'cnbc-b40-2025', null, 'B40; semester I 2025 terpakai 6,8 juta kl (Katadata)'),
+      A(2025, 15600000, 14200000, 'cnbc-b40-2025', 'esdm-b40-2025', 'B40; realisasi Januari-Desember 2025 menurut Kementerian ESDM (8 Januari 2026); pemberitaan Aprobi menyebut 14,94 juta kl'),
       { ...A(2026, 15646372, null, null, null, 'B40/B50; alokasi dari butir pemasok_lain (siaran ESDM)'), rujuk_butir: { segmen: 'biofuel', jenis: 'kebijakan', org: null, cocok: '15.646.372' } },
     ],
     hip: [
@@ -211,7 +212,7 @@ export function bangun() {
       komoditas: [
         { k: 'jagung', luas_ha: 2550000, produksi_ton: 15140000, tahun: 2024, satuan_catatan: 'pipilan kering KA 14%', sumber_id: 'bps-jagung-2024', tingkat_bukti: 'resmi', pakai: L('Bahan baku etanol alternatif (dibahas pemerintah); bersaing dengan pakan.', 'Alternative ethanol feedstock (discussed by government); competes with feed.') },
         { k: 'singkong', luas_ha: null, produksi_ton: 16710000, tahun: 2024, sentra: 'Lampung 47,32%', sumber_id: 'kementan-ubikayu', tingkat_bukti: 'resmi', pakai: L('Bahan baku etanol, jenis tidak bersaing dengan pangan (mukibat) dipertimbangkan; pabrik belum ada.', 'Ethanol feedstock; non-food varieties (mukibat) considered; plant not yet built.') },
-        { k: 'tebu', luas_ha: null, produksi_ton: 2465530, tahun: 2024, sumber_id: 'databoks-tebu', tingkat_bukti: 'via-pihak-ketiga', perlu_tinjau: true, pakai: L('Molase hasil samping gula = satu-satunya bahan baku E10 versi ESDM. Satuan angka perlu dicek (tampak produksi gula, bukan batang tebu).', 'Molasses from sugar is the only E10 feedstock per ESDM. Unit needs checking (looks like sugar output, not cane stalks).') },
+        { k: 'tebu', luas_ha: null, produksi_ton: 2465530, tahun: 2024, sumber_id: 'databoks-tebu', tingkat_bukti: 'via-pihak-ketiga', perlu_tinjau: true, pakai: L('Molase hasil samping gula = satu-satunya bahan baku E10 versi ESDM. Angka 2,47 juta ton ini setara produksi gula nasional 2024, bukan batang tebu.', 'Molasses from sugar is the only E10 feedstock per ESDM. The 2.47 million tonne figure matches national sugar output for 2024, not cane stalks.') },
         { k: 'sawit-luas', luas_ha: 16005100, produksi_ton: null, tahun: 2024, sumber_id: 'jawapos-sawit', tingkat_bukti: 'cuplikan', pakai: L('Luas sawit 2024 (BPS via Jawa Pos): kebun besar 9,22 juta ha, rakyat 6,78 juta ha. Produksi per provinsi: tabel BPS 2023 dari riset/biomassa.', 'Oil palm area 2024 (BPS via Jawa Pos): estates 9.22 million ha, smallholders 6.78 million ha. Output by province: BPS 2023 table in riset/biomassa.') },
       ],
     },

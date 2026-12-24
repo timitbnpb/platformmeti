@@ -6,7 +6,7 @@ function produksi() {
   const g = document.getElementById("tpl-t-g"); if (!g) return;
   document.getElementById("tpl-t-l").innerHTML = legendaHtml([{ kelas: "tpl-s-dmo", label: t("tpl.tb.dmo") }, { kelas: "tpl-s-ekspor", label: t("tpl.tb.ekspor") }, { kelas: "tpl-s-lain", label: t("tpl.tb.lain") }]);
   g.innerHTML = kolomSvg({ el: g, satuan: t("tpl.u.juta_t"), label: t("tpl.tb.j.prod"), seri: [{ k: "d", kelas: "tpl-s-dmo" }, { k: "e", kelas: "tpl-s-ekspor" }, { k: "l", kelas: "tpl-s-lain" }],
-    kategori: P().map((x) => { const lain = Math.max(0, x.produksi - x.dmo - x.ekspor); return { label: String(x.tahun), nilai: { d: x.dmo, e: x.ekspor, l: lain }, tip: String(x.tahun), th: tipHtml(String(x.tahun), [[t("tpl.tb.produksi"), `${num(x.produksi, 1)} ${t("tpl.u.juta_t")}`], [t("tpl.tb.dmo"), `${num(x.dmo, 1)}`], [t("tpl.tb.ekspor"), `${num(x.ekspor, 1)}`], [t("tpl.tb.lain"), `${num(lain, 1)} (EST)`]]) }; }) });
+    kategori: P().map((x) => { const lain = Math.max(0, x.produksi - x.dmo - (x.ekspor || 0)), tanpa = x.ekspor == null; return { label: String(x.tahun), nilai: { d: x.dmo, e: x.ekspor || 0, l: lain }, tip: String(x.tahun), th: tipHtml(String(x.tahun), [[t("tpl.tb.produksi"), `${num(x.produksi, 1)} ${t("tpl.u.juta_t")}`], [t("tpl.tb.dmo"), `${num(x.dmo, 1)}`], [t("tpl.tb.ekspor"), tanpa ? t("tpl.tb.tanpa") : `${num(x.ekspor, 1)}`], [t(tanpa ? "tpl.tb.takrinci" : "tpl.tb.lain"), `${num(lain, 1)} (EST)`]]) }; }) });
 }
 function hba() {
   const g = document.getElementById("tpl-t-hba"); if (!g) return;

@@ -392,7 +392,6 @@
    "gem_hydropower_L100000602116",
    "pj_0080",
    "gem_hydropower_L100000602115",
-   "pj_0095",
    "gem_hydropower_L100000602142",
    "pj_0179",
    "pj_0066",
@@ -413,18 +412,13 @@
    "gem-hydropower-L100000602133",
    "pj_0166",
    "pj_0055",
-   "pj_0067",
    "gem_hydropower_L100000602134",
    "pj_0165",
    "pj_0161",
    "gem_hydropower_L100001045705",
-   "pj_0159",
    "pj_0142",
-   "pj_0156",
    "gem_hydropower_L100000602113",
-   "pj_0082",
    "pj_0101",
-   "pj_0097",
    "pj_0193",
    "pj_0081",
    "pj_0076",
@@ -432,7 +426,6 @@
    "pj_0194",
    "gem_hydropower_L100000602124",
    "pj_0212",
-   "pj_0157",
    "gem_hydropower_L100000602103",
    "pj_0160",
    "pj_0158",
@@ -446,7 +439,6 @@
    "gem_hydropower_L100000602105",
    "rp_27a5c6df",
    "pj_0115",
-   "pj_0111",
    "pj_0106",
    "pj_0121",
    "gem_hydropower_L100000602106",
@@ -718,8 +710,8 @@
     "sumber_id": "esdm-hidro",
     "tingkat_bukti": "resmi",
     "ket": {
-     "id": "Potensi tenaga hidro nasional menurut Kementerian ESDM; pemanfaatan baru sekitar 7%.",
-     "en": "National hydropower potential per the Ministry of ESDM; utilisation only about 7%."
+     "id": "Potensi tenaga hidro nasional menurut Kementerian ESDM; pemanfaatan baru sekitar 7% (angka 2023).",
+     "en": "National hydropower potential per the Ministry of ESDM; utilisation only about 7% (2023 figure)."
     }
    },
    {

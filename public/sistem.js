@@ -29,8 +29,10 @@ const bppTeks = (s) => { const r = bppRentang(s); return r ? (r[0] === r[1] ? nu
 const lgJenis = (arr) => legendaHtml(arr.map((j) => ({ kelas: "sp-t-" + j.replace(/^t:/, ""), teks: j.startsWith("t:") ? teksTek(j.slice(2)) : namaJenis(j) })));
 const celahHtml = () => `<ul class="sp-celah">${d.meta.celah.map((_, i) => `<li>${ikon("info", 18)}<p>${esc(t("sp2.celah." + (i + 1)))}</p></li>`).join("")}</ul>`;
 const sumberHtml = () => sumberKartu(d.sumber, d.dibangun_pada);
+/* deret sesuai cetakan RUPTL: penurunan tajam 2034 diberi catatan, bukan diubah */
+const turunHtml = (a) => (a?.[9] < a?.[8] * 0.8 ? catatan(t("sp2.ebt_turun", { a: num(a[8]), b: num(a[9]) })) : "");
 const keJaringan = () => `<p class="jm-bantu inf-cat"><a class="jm-tbl" href="/jaringan?tab=antar-pulau">${ikon("sambung", 16)}<span>${esc(t("jr.dari.sistem"))}</span></a></p>`;
-const interHtml = (ids) => `<ul class="sp-kartu">${d.interkoneksi.filter((x) => ids.includes(x.id)).map((x) => `<li><h3>${ikon("petir", 16)} ${esc(L(x.nama, bahasa()))}</h3><p>${esc(L(x.ket, bahasa()))}</p><div class="sp-baris"><span class="jm-pil jm-pil-warn">${esc(t("sp2.cod_null"))}</span>${tautan(x.url, t("sp2.sumber"))}</div></li>`).join("")}</ul>`;
+const interHtml = (ids) => `<ul class="sp-kartu">${d.interkoneksi.filter((x) => ids.includes(x.id)).map((x) => `<li><h3>${ikon("petir", 16)} ${esc(L(x.nama, bahasa()))}</h3><p>${esc(L(x.ket, bahasa()))}</p><div class="sp-baris"><span class="jm-pil jm-pil-warn">${esc(x.cod_target ? t("sp2.cod_target", { y: x.cod_target }) : t("sp2.cod_null"))}</span>${tautan(x.url, t("sp2.sumber"))}</div></li>`).join("")}</ul>`;
 
 function indeks() {
   const S = d.baris, tot = S.reduce((a, s) => a + s.kapasitas_mw.total, 0), terendah = S.filter(rmMin).sort((a, z) => rmMin(a) - rmMin(z))[0];
@@ -62,7 +64,7 @@ function indeks() {
   petaLuas();
   $("s-tabel").innerHTML = seksi({ id: "tabel", ik: "tabel", topik: t("sp2.tabel.topik"), judul: t("sp2.tabel.judul", { n: num(S.length) }), sub: t("sp2.tabel.sub"), turunan: false, csv: true, isi: `<div id="t-sp"></div>` });
   tabelUrut($("t-sp"), { kolom: kol, baris: S, per: 10, urut: { k: "kap", arah: -1 }, label: t("sp2.tabel.label") });
-  $("s-inter").innerHTML = seksi({ id: "inter", ik: "petir", topik: t("sp2.inter.topik"), judul: t("sp2.inter.judul", { n: num(d.interkoneksi.length) }), sub: t("sp2.inter.sub"), turunan: false, isi: `${narasi(t("sp2.inter.narasi"))}${interHtml(d.interkoneksi.map((x) => x.id))}${keJaringan()}` });
+  $("s-inter").innerHTML = seksi({ id: "inter", ik: "petir", topik: t("sp2.inter.topik"), judul: t("sp2.inter.judul", { n: num(d.interkoneksi.length) }), sub: t("sp2.inter.sub"), turunan: false, isi: `${narasi(t("sp2.inter.narasi"))}${keJaringan()}` });
   $("s-celah").innerHTML = seksi({ id: "metode", ik: "metode", topik: t("sp2.metode.topik"), judul: t("sp2.metode.judul"), sub: t("sp2.metode.sub"), turunan: false, isi: `${celahHtml()}${catatan(t("sp2.metode.tanggal", { tanggal: d.dibangun_pada }))}${sumberHtml()}` });
 }
 
@@ -137,7 +139,7 @@ function profil(s) {
   $("p-prod").innerHTML = seksi({ id: "prod", ik: "tek-bio", topik: t("sp2.prod.topik"), judul: t("sp2.prod.judul", { v: num(s.bauran_ebt_persen, 1), g: num(p.total) }), sub: t("sp2.prod.sub"), turunan: false, isi: `${narasi(t("sp2.prod.narasi"))}<div id="b-prod">${barJenis(p, JENIS_PROD, "GWh")}</div>` });
   if (s.beban_puncak_mw || s.rm_persen) {
     $("p-neraca").innerHTML = seksi({ id: "neraca", ik: "jam", topik: t("sp2.neraca.topik"), judul: t("sp2.neraca.judul", { rm: s.rm_persen ? num(Math.min(...s.rm_persen), 1) : "-", bp: s.beban_puncak_mw ? num(s.beban_puncak_mw[9]) : "-" }), sub: t("sp2.neraca.sub"), turunan: false,
-      isi: `${narasi(t("sp2.neraca.narasi." + s.rm_ket))}<div class="sp-grid2">${s.rm_persen ? garisDeret(s.rm_persen, t("sp2.dlg.rm"), "sp2.tip.rm", ambang) : ""}${s.beban_puncak_mw ? garisDeret(s.beban_puncak_mw, t("sp2.dlg.bp"), "sp2.tip.mw") : ""}${s.ebt_dmn_mw ? garisDeret(s.ebt_dmn_mw, t("sp2.dlg.ebt"), "sp2.tip.mw") : ""}</div>${s.penyimpanan_ruptl_mw ? catatan(t("sp2.simpan", { mw: num(s.penyimpanan_ruptl_mw) })) : ""}` });
+      isi: `${narasi(t("sp2.neraca.narasi." + s.rm_ket))}<div class="sp-grid2">${s.rm_persen ? garisDeret(s.rm_persen, t("sp2.dlg.rm"), "sp2.tip.rm", ambang) : ""}${s.beban_puncak_mw ? garisDeret(s.beban_puncak_mw, t("sp2.dlg.bp"), "sp2.tip.mw") : ""}${s.ebt_dmn_mw ? garisDeret(s.ebt_dmn_mw, t("sp2.dlg.ebt"), "sp2.tip.mw") : ""}</div>${turunHtml(s.ebt_dmn_mw)}${s.penyimpanan_ruptl_mw ? catatan(t("sp2.simpan", { mw: num(s.penyimpanan_ruptl_mw) })) : ""}` });
   } else $("p-neraca").replaceChildren();
   $("p-ruptl").innerHTML = seksi({ id: "ruptl", ik: "kalender", topik: t("sp2.ruptl.topik"), judul: t("sp2.ruptl.judul", { n: num(s.ruptl.jumlah_proyek), mw: num(s.ruptl.mw) }), sub: t("sp2.ruptl.sub"), turunan: false,
     isi: ruptlTh.length ? `${narasi(t("sp2.ruptl.narasi"))}${lgJenis(adaTek.map((x) => "t:" + x))}<div id="b-ruptl">${barRuptl}</div>` : `<p class="jm-bantu">${esc(t("sp2.ruptl.kosong"))}</p>` });

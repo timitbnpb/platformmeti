@@ -105,7 +105,7 @@ function saringE_html() {
 
 /* kartu ringkas per bagian: tombol saring */
 function kartuBagian() {
-  return `<ul class="enb-kartu">${BAG.map((k) => {
+  return `<ul class="enb-kartu">${BAG.filter((k) => E.baris.some((b) => b.bagian === k)).map((k) => {
     const rs = E.baris.filter((b) => b.bagian === k), mw = rs.filter((b) => b.kapasitas && /MW/.test(b.kapasitas.satuan)).length;
     return `<li><button type="button" class="enb-kb enb-b-${k}" data-bag="${k}" aria-pressed="${SE.bag === k}"><span class="enb-kb-ik">${IK_BAG[k]}</span><span class="enb-kb-t"><b>${esc(t("enb.bag." + k))}</b><small>${esc(t("enb.bag." + k + ".d"))}</small></span><span class="enb-kb-n">${N(rs.length)}</span>${mw ? "" : ""}</button></li>`;
   }).join("")}</ul>`;
@@ -120,7 +120,7 @@ function linimasaSvg() {
     for (const l of b.linimasa) { const x = tglAngka(l.tgl); if (x >= 2021.5) ev.push({ b, x, tgl: l.tgl, teks: L(l.teks), tipe: "p" }); }
     if (b.target_tahun && b.target_tahun <= 2035) ev.push({ b, x: b.target_tahun + 0.5, tgl: String(b.target_tahun), teks: t("enb.lin.target"), tipe: "t" });
   }
-  const bagTampil = BAG.filter((k) => !SE.bag || k === SE.bag), W = Math.max(el.clientWidth || 720, 560), M = { a: 16, k: 210, b: 34, r: 24 }, rh = 46, H = M.a + M.b + rh * bagTampil.length;
+  const bagTampil = BAG.filter((k) => (!SE.bag || k === SE.bag) && E.baris.some((b) => b.bagian === k)), W = Math.max(el.clientWidth || 720, 560), M = { a: 16, k: 210, b: 34, r: 24 }, rh = 46, H = M.a + M.b + rh * bagTampil.length;
   const x0 = 2021.5, x1 = 2036, xs = (v) => M.k + ((v - x0) / (x1 - x0)) * (W - M.k - M.r);
   let g = "";
   for (let y = 2022; y <= Math.floor(x1); y += 1) g += `<line class="enb-grid" x1="${xs(y)}" x2="${xs(y)}" y1="${M.a}" y2="${H - M.b}"/><text class="enb-tx" x="${xs(y)}" y="${H - 12}" text-anchor="middle">${y}</text>`;
@@ -179,11 +179,11 @@ function rincianButir(id) {
 
 function panelEnergi() {
   const el = PAN;
-  el.innerHTML = `<p class="enb-def">${ikon("info", 16)}<span>${esc(L(E.meta.definisi))}</span></p>` + kartuBagian()
+  el.innerHTML = `<p class="enb-def">${ikon("info", 16)}<span>${esc(L(E.meta.definisi))}</span></p><p class="jm-bantu inf-cat"><a class="jm-tbl" href="/nuklir">${ikon("nuklir", 16)}${esc(t("enb.lihat_nkl"))}</a> <a class="jm-tbl" href="/hidrogen">${ikon("hidrogen", 16)}${esc(t("enb.lihat_h2"))}</a></p>` + kartuBagian()
     + exHtml({ id: "ex-lin", ikon: "linimasa", topik: t("enb.lin.ey"), judulHtml: hlHtml("enb.lin.j", N(E.baris.reduce((s, b) => s + b.linimasa.length, 0))), subHtml: esc(t("enb.lin.sub")), aksiHtml: aksiHtml({ csv: false }), isiHtml: `<div id="enbLin"></div>` })
-    + exHtml({ id: "ex-butir", ikon: "tabel", topik: t("enb.tb.ey"), judulHtml: hlHtml("enb.tb.j", N(E.jumlah)), subHtml: esc(t("enb.tb.sub")), aksiHtml: aksiHtml({ csv: true }) + sumberHtml(esc(t("enb.sumber.e", { tanggal: tanggal(E.dibangun_pada) }))),
+    + exHtml({ id: "ex-butir", ikon: "tabel", topik: t("enb.tb.ey"), judulHtml: hlHtml("enb.tb.j", N(E.baris.length)), subHtml: esc(t("enb.tb.sub")), aksiHtml: aksiHtml({ csv: true }) + sumberHtml(esc(t("enb.sumber.e", { tanggal: tanggal(E.dibangun_pada) }))),
       isiHtml: `<div class="jm-saring" id="enbESaring"></div><div id="enbEIsi"></div><div class="jm-hal" id="enbEHal"></div>` })
-    + exHtml({ id: "ex-negara", ikon: "globe", topik: t("enb.ng.ey"), judulHtml: hlHtml("enb.ng.j", N(E.meta.negara.length)), subHtml: esc(t("enb.ng.sub")), aksiHtml: aksiHtml({ csv: false }), isiHtml: negaraHtml() })
+    + exHtml({ id: "ex-negara", ikon: "globe", topik: t("enb.ng.ey"), judulHtml: hlHtml("enb.ng.j", N(new Set(E.baris.flatMap(negaraButir)).size)), subHtml: esc(t("enb.ng.sub")), aksiHtml: aksiHtml({ csv: false }), isiHtml: negaraHtml() })
     + `<details class="enb-celah"><summary>${ikon("tanya", 16)}${esc(t("enb.celah"))}</summary><ul>${E.meta.celah.map((c) => `<li>${esc(c)}</li>`).join("")}</ul></details>`;
   saringE_html(); tabelE(); linimasaSvg();
   const tunda = debounce(() => { SE.hal = 1; tabelE(); }, 160);
@@ -206,7 +206,9 @@ function panelEnergi() {
 
 
 export async function mulai(panel) {
-  PAN = panel; panel.classList.add("enb-halaman"); E = B.enb; P = B.pltu;
+  PAN = panel; panel.classList.add("enb-halaman"); P = B.pltu;
+  // nuklir dan hidrogen punya halaman sendiri: di sini cukup tautan
+  E = B.enb && { ...B.enb, baris: B.enb.baris.filter((b) => b.bagian !== "nuklir" && b.bagian !== "hidrogen") };
   if (!E) { panel.innerHTML = galatHtml("layanan"); return; }
   await siapTautan("org", "regulasi", "proyek");
   SUMBER_E = new Map(E.sumber.map((s) => [s.id, s]));

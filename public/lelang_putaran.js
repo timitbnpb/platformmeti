@@ -5,7 +5,7 @@ import { exHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { kolomSvg, batangSvg, legendaHtml, tabel, tipHtml } from "/info_hijau.js";
-import { D, TAHAP, SKEMA, TEK, baris, num, kosong, tglTeks, kapTeks, pilTahap, pilSkema, pilKat, pilTeknologi, labelTek, orgDaftar, orgHtml, proyekTaut, programTaut, regTaut, sumberSel, cariSumber, luar, ikTahap, ikSkema } from "/lelang_umum.js";
+import { D, TAHAP, SKEMA, TEK, baris, num, kosong, tglTeks, kapTeks, pilTahap, pilSkema, pilKat, pilTeknologi, labelTek, orgDaftar, orgHtml, proyekTaut, programTaut, regTaut, sumberSel, cariSumber, luar, ikTahap, ikSkema, tanpaKabar } from "/lelang_umum.js";
 
 import { kunciSaringan, rapikanSaringan, tambahSaringan } from "/lelang_hitung.js";
 
@@ -105,7 +105,7 @@ function tb() {
     { label: t("lel.c.tek"), v: (p) => p.teknologi, f: (p) => pilTeknologi(p.teknologi) },
     { label: t("lel.c.kap"), num: true, v: (p) => p.kapasitas_mw, f: (p) => (p.kapasitas_mw != null ? `<b>${esc(kapTeks(p))}</b>` : kosong) },
     { label: t("lel.c.skema"), v: (p) => t("lel.skema." + p.skema), f: (p) => pilSkema(p.skema) },
-    { label: t("lel.c.tahap"), v: (p) => TAHAP.indexOf(p.tahap), f: (p) => pilTahap(p.tahap) },
+    { label: t("lel.c.tahap"), v: (p) => TAHAP.indexOf(p.tahap), f: (p) => pilTahap(p.tahap) + (tanpaKabar(p) ? `<small class="jm-bantu">${esc(t("lel.tanpa_kabar", { tgl: tglTeks(p.tanggal) }))}</small>` : "") },
     { label: t("lel.c.pemenang"), v: (p) => p.pemenang[0]?.nama || null, f: (p) => `<div class="lel-pml">${orgDaftar(p.pemenang)}</div>` },
     { label: t("lel.c.sumber"), v: (p) => cariSumber(p.sumber_id)?.penerbit || "", f: (p) => sumberSel(p.sumber_id, p.tingkat_bukti) },
   ], baris: B });

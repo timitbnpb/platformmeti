@@ -41,3 +41,9 @@ export const kunciGalat = (s) => (s === 413 ? "ps.err.besar" : s === 415 ? "ps.e
 /** Beritahu lencana (tab Pesan, ikon admin di navbar) bahwa jumlah belum dibaca berubah. */
 export const umumkanBelum = (n) => document.dispatchEvent(new CustomEvent("pesan-belum", { detail: n }));
 export const teksLencana = (n) => (n > 99 ? "99+" : String(n));
+
+/* Lonceng di kepala (menumpang modul yang sudah dimuat kepala agar tidak menambah permintaan). Kunci butir = "jenis:jumlah", jadi butir yang
+   hitungannya berubah muncul lagi. Tanda dibaca yang kuncinya tidak lagi dikirim server dibuang: hitungan yang kembali ke angka lama juga muncul. */
+export const rapikanDibaca = (butir, dibaca) => dibaca.filter((k) => butir.some((b) => b.kunci === k));
+export const belumDibaca = (butir, dibaca) => butir.filter((b) => !dibaca.includes(b.kunci));
+export const jumlahBelum = (butir, dibaca) => belumDibaca(butir, dibaca).reduce((a, b) => a + b.jumlah, 0);

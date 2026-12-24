@@ -80,7 +80,8 @@ function halamanSemua() {
   const ada = [...SEK.values()], uniq = new Set(ORG.baris.map((o) => o.id));
   const besar = ada.toSorted((a, b) => b.org - a.org).slice(0, 3).map((s) => `${nama(s.id)} (${angka(s.org)})`).join(", ");
   $("judul").textContent = t("sk.judul");
-  $("jawab").textContent = t("sk.lead", { tgl: tgl(), n: angka(uniq.size), m: angka(ada.length), besar });
+  const masuk = new Set(ada.flatMap((s) => s.rows.map((x) => x.o.id))).size;
+  $("jawab").textContent = t("sk.lead", { tgl: tgl(), n: angka(masuk), total: angka(uniq.size), luar: angka(uniq.size - masuk), m: angka(ada.length), besar });
   $("aksi").innerHTML = `<a href="/direktori?tampil=lembaga">${ikon("direktori", 18)}${esc(t("sk.ke_direktori"))}</a><a href="/wilayah">${ikon("peta", 18)}${esc(t("sk.ke_peta"))}</a><a href="/proyek">${ikon("proyek", 18)}${esc(t("sk.ke_proyek"))}</a>`;
   const totProy = new Set(ORG.baris.flatMap((o) => o.proyek_ids || [])).size;
   $("ubin").dataset.n = 4;

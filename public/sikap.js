@@ -33,7 +33,7 @@ const kartuHtml = (r) => `<article class="skp-kartu${r.ref === S.sorot ? " skp-s
     ${r.status === "dicabut" && r.alasan_cabut ? `<p class="skp-cabut">${ikon("info", 16)}<span>${esc(t("skp.dicabut_karena", { alasan: r.alasan_cabut }))}</span></p>` : ""}
     <dl class="skp-meta"><div><dt>${esc(t("skp.m.berlaku"))}</dt><dd>${esc(tanggal(r.berlaku_dari))}</dd></div>
       ${r.tinjau_ulang ? `<div><dt>${esc(t("skp.m.tinjau"))}</dt><dd>${esc(tanggal(r.tinjau_ulang))}</dd></div>` : ""}
-      <div><dt>${esc(t("skp.m.naskah"))}</dt><dd><a href="/otorisasi#sah">${esc(r.naskah_judul || r.naskah_ref)}</a>${r.naskah_jenis ? ` <span class="jm-pil jm-pil-mati">${esc(t("ot.j." + r.naskah_jenis))}</span>` : ""}</dd></div>
+      <div><dt>${esc(t("skp.m.naskah"))}</dt><dd>${STAF ? `<a href="/otorisasi#sah">${esc(r.naskah_judul || r.naskah_ref)}</a>` : esc(r.naskah_judul || r.naskah_ref)}${r.naskah_jenis ? ` <span class="jm-pil jm-pil-mati">${esc(t("ot.j." + r.naskah_jenis))}</span>` : ""}</dd></div>
       ${r.regulasi_ref ? `<div><dt>${esc(t("skp.m.regulasi"))}</dt><dd><a href="/regulasi?id=${encodeURIComponent(r.regulasi_ref)}">${esc(r.regulasi_ref)}</a></dd></div>` : ""}
       ${r.konsultasi_id ? `<div><dt>${esc(t("skp.m.konsultasi"))}</dt><dd><a href="/regulasi?kd=${encodeURIComponent(r.konsultasi_id)}#konsultasi">${esc(t("skp.buka_konsultasi"))}</a></dd></div>` : ""}</dl>
     <details class="skp-riwayat" data-versi="${esc(r.ref)}"${S.versi.has(r.ref) ? " open" : ""}><summary>${ikon("jejak", 16)}<span>${esc(t("skp.versi"))}</span></summary><div class="skp-versi-isi">${S.versi.has(r.ref) ? versiHtml(r.ref) : ""}</div></details></article>`;

@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync, statSync } from 'node:fs';
-import { skor, keterlambatan, AMBANG_GABUNG, AMBANG_RAGU } from '../scripts/pipa/proyek_terpadu.mjs';
+import { skor, keterlambatan, AMBANG_GABUNG, AMBANG_RAGU, GANDA, STATUS_BERITA } from '../scripts/pipa/proyek_terpadu.mjs';
 import { kvMaks, sederhana, fitur, BATAS_BYTE } from '../scripts/panen/osm_jaringan.mjs';
 const J = (f) => JSON.parse(readFileSync(new URL('../' + f, import.meta.url), 'utf8'));
 const B = (o) => ({ nama: 'PLTP Ijen', tek: 'panas-bumi', mw: 110, prov: 'Jawa Timur', lat: null, lng: null, presisi: 'provinsi', ...o });
@@ -44,4 +44,10 @@ test('jaringan_osm.geojson: atribusi ODbL dan ukuran <= 3 MB', { skip: !existsSy
   assert.match(d.attribution, /OpenStreetMap contributors/);
   assert.match(d.lisensi, /ODbL/);
   assert.ok(d.features.every((x) => x.properties.v >= 150));
+});
+test('kurasi: baris ganda tidak muncul lagi, PLTS 100 GWp dan panas bumi Jawa Barat berstatus', () => {
+  const by = new Map(J('public/data/proyek_terpadu.json').baris.map((r) => [r.id, r]));
+  for (const [buang, ke] of Object.entries(GANDA)) { assert.ok(!by.has(buang), buang); assert.ok(by.has(ke), ke); }
+  for (const [id, st] of Object.entries(STATUS_BERITA)) assert.equal(by.get(id).status, st, id);
+  for (const id of ['pj_0239', 'pj_0228', 'pj_0235']) assert.equal(by.get(id).status, 'beroperasi', id);
 });

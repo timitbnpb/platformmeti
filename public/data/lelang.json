@@ -33,6 +33,14 @@
  },
  "sumber": [
   {
+   "id": "s-kontan-telaga-ranu",
+   "judul": "Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera",
+   "penerbit": "Kontan",
+   "url": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
+   "terbit": "2026-02-18",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
    "id": "s-kontan-giga1",
    "judul": "PLN luncurkan Giga One PLTS 1,22 GW, catat jadwal tender dan target proyeknya",
    "penerbit": "Kontan",
@@ -574,11 +582,11 @@
     ]
    },
    "skema": "kerja_sama_anak_usaha",
-   "tahap": "pemenang",
+   "tahap": "pengumuman",
    "tahun": 2025,
    "riwayat": [
     {
-     "tahap": "pemenang",
+     "tahap": "pengumuman",
      "tanggal": "2025-04-14",
      "presisi": "hari",
      "catatan": "MoU menyusul kemenangan Masdar atas tarif terendah di Hijaunesia 2023; pengembangan dimulai 2025, operasi pertama 2027 (target).",
@@ -587,13 +595,7 @@
    ],
    "peserta_jumlah": null,
    "peserta": [],
-   "pemenang": [
-    {
-     "nama": "Masdar",
-     "org_id": "p_45c7d8a27f",
-     "negara": "ae"
-    }
-   ],
+   "pemenang": [],
    "harga": null,
    "investasi_usd_juta": null,
    "proyek_id": [
@@ -605,7 +607,7 @@
    "regulasi_id": [],
    "sumber_id": "s-pvtech-masdar",
    "tingkat_bukti": "media",
-   "catatan": "Kapasitas tidak disebut pada sumber (daftar pemerintah Agustus 2026 menulis 636 MWp untuk lokasi yang sama).",
+   "catatan": "Nota kesepahaman PLN-Masdar, bukan penetapan pemenang lelang. Kapasitas tidak disebut pada sumber. Waduk yang sama (636 MWp) ditawarkan ke IPP pada 26 Agustus 2026; hubungannya dengan nota ini belum diumumkan.",
    "tanggal": "2025-04-14"
   },
   {
@@ -657,7 +659,7 @@
    "regulasi_id": [],
    "sumber_id": "s-pvtech-masdar",
    "tingkat_bukti": "media",
-   "catatan": "Kapasitas 'hingga 500 MW' berasal dari NS Energy; PV Tech tidak menyebut angka. Skema dicatat penunjukan langsung karena berupa perjanjian prinsip dengan pengembang eksisting, bukan tender terbuka.",
+   "catatan": "Kapasitas 'hingga 500 MW' berasal dari NS Energy; PV Tech tidak menyebut angka. Skema dicatat penunjukan langsung karena berupa perjanjian prinsip dengan pengembang eksisting, bukan tender terbuka. Waduk Cirata (1.250 MWp) juga ditawarkan ke IPP pada 26 Agustus 2026; hubungannya dengan perjanjian ini belum diumumkan.",
    "tanggal": "2025-04-14"
   },
   {
@@ -1268,7 +1270,7 @@
    ],
    "sumber_id": "s-listrik-7plts",
    "tingkat_bukti": "media",
-   "catatan": "Jumlah paket dijumlah dari daftar sumber: 4.666 MWp. Madura, Gilimanuk, dan Buleleng tidak dirinci jenis PLTS-nya; provinsi Madura dan Bali diambil dari nama lokasi.",
+   "catatan": "Cirata dan Jatigede dalam daftar ini juga disebut dalam perjanjian PLN-Masdar April 2025; hubungannya belum diumumkan. Jumlah paket dijumlah dari daftar sumber: 4.666 MWp. Madura, Gilimanuk, dan Buleleng tidak dirinci jenis PLTS-nya; provinsi Madura dan Bali diambil dari nama lokasi.",
    "tanggal": "2026-08-26"
   },
   {
@@ -1667,7 +1669,7 @@
     ]
    },
    "skema": "lelang_pemerintah",
-   "tahap": "pengumuman",
+   "tahap": "pemenang",
    "tahun": 2025,
    "riwayat": [
     {
@@ -1676,20 +1678,33 @@
      "presisi": "hari",
      "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
      "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pemenang",
+     "tanggal": "2026-01-08",
+     "presisi": "hari",
+     "catatan": "Ditetapkan lewat Keputusan Menteri ESDM 8.K/EK.04/MEM.E/2026 (ditulis Telaga Ranu pada sumber).",
+     "sumber_id": "s-kontan-telaga-ranu"
     }
    ],
    "peserta_jumlah": null,
    "peserta": [],
-   "pemenang": [],
+   "pemenang": [
+    {
+     "nama": "PT Ormat Geothermal Indonesia",
+     "org_id": null,
+     "negara": "id"
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": null,
    "proyek_id": [],
    "program_id": [],
    "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
+   "sumber_id": "s-kontan-telaga-ranu",
    "tingkat_bukti": "media",
    "catatan": "Baris dari tender.json (lelang WKP/PSPE 2025).",
-   "tanggal": "2025-09-17"
+   "tanggal": "2026-01-08"
   }
  ],
  "dpt": [

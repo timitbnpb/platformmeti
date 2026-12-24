@@ -109,7 +109,7 @@ KATA_CARI = ["energi terbarukan", "ketenagalistrikan", "panas bumi", "bioenergi"
              "kendaraan bermotor listrik", "tingkat komponen dalam negeri", "pembangkit listrik tenaga surya", "jual beli tenaga listrik",
              "usaha penyediaan tenaga listrik", "energi baru", "kebijakan energi nasional", "rencana umum energi", "bahan bakar nabati",
              "tenaga air", "biomassa", "hidrogen", "penyimpanan energi", "insentif perpajakan energi", "karbon", "tenaga angin"]
-TOPIK_KATA = {"surya": r"surya|plts", "angin": r"\bangin\b|\bbayu\b", "hidro": r"\bhidro\b|tenaga air|plta", "panas_bumi": r"panas\s*bumi",
+TOPIK_KATA = {"surya": r"surya(?!\s+sembada)|plts", "angin": r"\bangin\b|\bbayu\b", "hidro": r"\bhidro\b|tenaga air|plta", "panas_bumi": r"panas\s*bumi",
               "bioenergi": r"bioenergi|biomassa|biogas|biodiesel|nabati|bioetanol", "karbon": r"karbon|emisi|iklim", "efisiensi": r"konservasi|efisiensi",
               "tkdn": r"komponen dalam negeri|tkdn", "hidrogen": r"hidrogen", "nuklir": r"nuklir", "penyimpanan": r"baterai|penyimpanan",
               "jaringan": r"ketenagalistrikan|tenaga listrik|jual beli", "insentif": r"insentif|pajak|fiskal", "kendaraan_listrik": r"kendaraan.*listrik"}

@@ -20,7 +20,7 @@ function kepala() {
   const ubin = [
     { ikon: "air-energi", nilai: p ? num(p.nilai / 1000, 0) : "-", satuan: "GW", label: t("hdr.u.potensi") },
     { ikon: "petir", nilai: terp ? num(terp.nilai / 1000, 2) : "-", satuan: "GW", label: t("hdr.u.terpasang", { th: terp?.tahun || "" }) },
-    { ikon: "tabel", nilai: P.length ? num(P.length, 0) : "-", satuan: t("hdr.u.proyek_k"), label: t("hdr.u.proyek", { mw: num(jumlahMw(P), 0) }) },
+    { ikon: "tabel", nilai: P.length ? num(P.length, 0) : "-", satuan: t("hdr.u.proyek_k"), label: t("hdr.u.proyek", { mw: num(jumlahMw(P.filter((x) => !["ditunda", "dibatalkan"].includes(x.status))), 0) }) },
     { ikon: "baterai", nilai: nPs ? num(nPs, 0) : "-", satuan: t("hdr.u.ps_k"), label: t("hdr.u.ps") },
   ];
   const sisi = khSisi(".jm-kh", { ubin });

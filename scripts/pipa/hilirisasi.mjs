@@ -64,7 +64,9 @@ export function bangun({ cp, ekspor, org, entitas, korporat, logoAda = () => fal
     sumber: [{ id: 'kurasi', judul: 'Kurasi smelter dan baterai (scripts/panen/smelter_kurasi.mjs), sumber per baris', penerbit: 'METI Network', url: 'https://platformmeti.timitbnpb.workers.dev', tingkat_bukti: 'laporan-publik' }, ekspor.sumber],
     meta: {
       jumlah: baris.length, jumlah_operasi: op.length, jumlah_smelter_nikel: baris.filter((b) => ['matte', 'rkef', 'feni', 'hpal'].includes(b.jenis)).length,
-      nikel_ton_operasi: konstruksi('operasi'), nikel_ton_konstruksi: konstruksi('konstruksi'), tanpa_kapasitas: baris.filter((b) => !b.kapasitas).length,
+      nikel_ton_operasi: konstruksi('operasi'),
+      nikel_fasilitas_berangka: nikel.filter((b) => b.status === 'operasi').length, // yang membentuk angka ton di atas
+      nikel_fasilitas_tanpa_angka: baris.filter((b) => b.status === 'operasi' && !b.ton_logam_tahun && ['matte', 'rkef', 'feni', 'hpal'].includes(b.jenis)).length, nikel_ton_konstruksi: konstruksi('konstruksi'), tanpa_kapasitas: baris.filter((b) => !b.kapasitas).length,
       mwh_per_ton: PARAMETER.mwh_per_ton,
     },
     ekspor: { hs: ekspor.hs, nilai: ekspor.nilai, diambil: ekspor.diambil },

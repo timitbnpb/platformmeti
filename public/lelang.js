@@ -5,7 +5,7 @@ import { tabHalaman } from "/inti/tab_halaman.js";
 import { hantuHtml } from "/inti/umum.js";
 import { t } from "/i18n.js";
 import { ubinHtml, tampilGalat } from "/analisis.js";
-import { D, muat, baris, num } from "/lelang_umum.js";
+import { D, muat, baris, num, tanpaKabar } from "/lelang_umum.js";
 
 const $ = (id) => document.getElementById(id);
 const MOD = { putaran: "/lelang_putaran.js", pemenang: "/lelang_pemenang.js", harga: "/lelang_harga.js", linimasa: "/lelang_linimasa.js", dunia: "/lelang_dunia.js" };
@@ -20,7 +20,7 @@ function kepala() {
   $("ubin").innerHTML = ubinHtml([
     { ikon: "lelang", nilai: num(B.length), label: t("lel.u1"), href: "#putaran" },
     { ikon: "piala", nilai: num(pemenang), label: t("lel.u2"), href: "#pemenang" },
-    { ikon: "jam", nilai: num(jalan), label: t("lel.u3"), href: "#putaran" },
+    { ikon: "jam", nilai: num(jalan), label: t("lel.u3", { n: num(B.filter((p) => tanpaKabar(p)).length) }), href: "#putaran" },
     { ikon: "tag", nilai: `${num(berharga)}/${num(B.length)}`, label: t("lel.u4"), href: "#harga" },
   ]);
 }

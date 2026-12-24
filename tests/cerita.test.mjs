@@ -22,7 +22,7 @@ test("angka kunci dihitung sendiri dari berkas sumber", () => {
   assert.equal(panel("surya", "pabrik").p.gwp[0], Math.round(jumlah(modul.map((p) => p.mwp)) / 10) / 100);
   assert.equal(panel("surya", "pabrik").p.n[0], modul.length);
   const t = J("target_realisasi.json").target;
-  assert.equal(panel("target", "primer").p.v[0], t.find((x) => x.id === "ken-2025-lama").seri.at(-1).v);
+  assert.equal(panel("target", "primer").p.v[0], t.find((x) => x.id === "ken-2030").seri.at(-1).v);
   assert.equal(panel("jetp", "dana").p.v[0], t.find((x) => x.id === "jetp-dana").seri.at(-1).v);
   assert.equal(panel("jetp", "porto").p.n[0], J("jetp_cipp.json").baris.length);
   assert.equal(panel("seabad", "regulasi").p.n[0], J("sejarah.json").peristiwa.filter((e) => e.kat === "regulasi").length);

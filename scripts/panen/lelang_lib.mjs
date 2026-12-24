@@ -11,7 +11,7 @@ const TGL_OK = /^\d{4}(-\d{2}(-\d{2})?)?$/;
 /** Rakit lelang.json. seed = lelang_seed.mjs; tender = tender.json (ESDM); regulasi = regulasi.json. */
 export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
   const reg = new Map((regulasi?.baris || []).map((r) => [r.id, r]));
-  const sumber = seed.SUMBER.map((s) => ({ ...s, tanggal_ambil: seed.TGL_AMBIL }));
+  const sumber = seed.SUMBER.map((s) => ({ ...s, tanggal_ambil: s.tanggal_ambil || seed.TGL_AMBIL }));
   const ada = new Set(sumber.map((s) => s.id));
   const SUM = { "berita-cnbc-lelang-2025": "s-cnbc-lelang-2025" };
   const dariTender = (tender?.baris || []).map((r) => {
@@ -23,6 +23,10 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
       peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: SUM[r.sumber_id] || r.sumber_id, tingkat_bukti: r.tingkat_bukti, catatan: "Baris dari tender.json (lelang WKP/PSPE 2025).",
     };
   });
+  for (const p of dariTender) {
+    const h = seed.HASIL_TENDER?.[p.id];
+    if (h) Object.assign(p, h, { riwayat: [...p.riwayat, h.riwayat], sumber_id: h.riwayat.sumber_id, tingkat_bukti: "media" });
+  }
   const putaran = [...seed.PUTARAN, ...dariTender].map((p) => ({ ...p, tanggal: (p.riwayat.filter((x) => !x.tentatif).at(-1) || p.riwayat.at(-1)).tanggal }));
   const peristiwa = seed.PERISTIWA.map((e) => {
     const r = e.regulasi_id && reg.get(e.regulasi_id);

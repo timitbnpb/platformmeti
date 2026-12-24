@@ -1844,8 +1844,8 @@
    "periode": "2026-04",
    "jumlah": 486231,
    "ket": {
-    "id": "Populasi kendaraan listrik, Kementerian Perindustrian (roda dua sekitar 242 ribu, roda empat sekitar 223 ribu)",
-    "en": "Electric vehicle population, Ministry of Industry (two-wheel about 242 thousand, four-wheel about 223 thousand)"
+    "id": "Populasi kendaraan listrik, Kementerian Perindustrian (roda dua sekitar 242 ribu, roda empat sekitar 223 ribu; sisa sekitar 21 ribu tidak dirinci)",
+    "en": "Electric vehicle population, Ministry of Industry (two-wheel about 242 thousand, four-wheel about 223 thousand; the remaining 21 thousand or so are not broken down)"
    },
    "sumber_id": "kbl-kemenperin-2026"
   },

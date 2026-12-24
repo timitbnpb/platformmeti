@@ -164,8 +164,8 @@ function tabelRued() {
   const sel = (v) => (v == null ? `<span class="jm-kosong" title="${esc(t("tg2.rued.kosong"))}">-</span>` : esc(num(v, des(v)) + "%"));
   const baris = D.o.rued.map((r) => `<tr><td class="tg-prov"><span class="tg-pr-id"><img src="/img/provinsi/${esc(r.kode)}.png" width="28" height="28" alt="" loading="lazy" decoding="async"><span><b>${esc(r.provinsi)}</b><small>Perda ${esc(r.perda)}</small></span></span></td>
     <td data-label="${esc(t("tg2.rued.c.target"))}" class="jm-num">${sel(r.target)}</td><td data-label="${esc(t("tg2.rued.c.real"))}" class="jm-num">${sel(r.realisasi)}</td>
-    <td data-label="${esc(t("tg2.rued.c.rasio"))}" class="jm-num" data-urut="${r.rasio ?? ""}">${r.rasio == null ? sel(null) : `<span class="tg-dot tg-d-${r.status}">${esc(num(r.rasio, 0))}%</span>`}</td>
-    <td data-label="${esc(t("tg2.rued.c.status"))}" class="jm-num">${pilSt(r.status)}</td><td data-label="${esc(t("tg2.rued.c.naskah"))}" class="jm-num">${unduhRegHtml({ judul: "Perda RUED " + r.provinsi, url_pdf: r.pdf, url_sumber: r.url })}</td></tr>`).join("");
+    <td data-label="${esc(t("tg2.rued.c.rasio"))}" class="jm-num" data-urut="${r.rasio ?? ""}">${r.rasio == null ? sel(null) : `<span class="tg-dot tg-d-${esc(r.status)}">${esc(num(r.rasio, 0))}%</span>`}</td>
+    <td data-label="${esc(t("tg2.rued.c.status"))}" class="jm-num">${r.status === "tidak-ada-data" ? pilSt(r.status) : `<span class="tg-dot tg-d-${esc(r.status)}">${esc(t("wp.cap.st." + r.status))}</span>`}</td><td data-label="${esc(t("tg2.rued.c.naskah"))}" class="jm-num">${unduhRegHtml({ judul: "Perda RUED " + r.provinsi, url_pdf: r.pdf, url_sumber: r.url })}</td></tr>`).join("");
   return `<div class="jm-gulir"><table class="jm-tabel tg-tabel"><colgroup><col class="tg-c1"><col><col><col><col class="tg-c5"><col></colgroup><thead><tr>${kep}</tr></thead><tbody>${baris}</tbody></table></div>`;
 }
 

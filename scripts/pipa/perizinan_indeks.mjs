@@ -41,22 +41,22 @@ const baris = wilayah.map((w) => {
   const rr = rued.find((r) => kode(r.provinsi) === w.kode);
   const pd = perdaProv.get(w.kode) || [], ber = beritaProv.get(w.kode) || [], wk = wkpProv.get(w.kode) || [];
   const komp = {
-    rued: { skor: rr ? (rr.target != null ? 100 : 60) : 0, nilai: rr ? { perda: rr.perda, tahun: Number(String(rr.perda).split('/')[1]) || null, target_angka: rr.target != null, url: rr.sumber_url, pdf: rr.url_pdf } : null, catatan: rr ? null : 'tidak tercatat di repo' },
-    perda: { skor: Math.round((Math.min(pd.length, maksPerda) / maksPerda) * 100), nilai: { n: pd.length, daftar: pd } },
+    rued: { skor: rr ? (rr.target != null ? 100 : 60) : null, nilai: rr ? { perda: rr.perda, tahun: Number(String(rr.perda).split('/')[1]) || null, target_angka: rr.target != null, url: rr.sumber_url, pdf: rr.url_pdf } : null, catatan: rr ? null : 'belum ada data: tidak tercatat di repo' },
+    perda: { skor: pd.length ? Math.round((Math.min(pd.length, maksPerda) / maksPerda) * 100) : null, nilai: { n: pd.length, daftar: pd }, catatan: pd.length ? null : 'belum ada data' },
     wkp: wk.length ? { skor: wk.some((x) => x.status === 'lelang') ? 100 : wk.some((x) => ['produksi', 'pengembangan'].includes(x.status)) ? 80 : 50, nilai: { n: wk.length, daftar: wk } } : { skor: null, nilai: null, catatan: 'tidak ada WKP tercatat' },
     berita: ber.length ? { skor: Math.max(0, 100 - 40 * ber.length), nilai: { n: ber.length, daftar: ber.slice(0, 3) } } : { skor: null, nilai: null, catatan: 'tidak ada berita kendala izin' },
     oss: { skor: null, nilai: null, catatan: 'tidak ada data publik terpanen' },
   };
   let b = 0, s = 0;
   for (const [k, v] of Object.entries(komp)) if (v.skor != null) { b += BOBOT[k]; s += v.skor * BOBOT[k]; }
-  const bukti = !!rr || pd.length > 0 || wk.length > 0 || ber.length > 0;
-  return { kode: w.kode, nama: w.nama, skor: b && bukti ? Math.round(s / b) : null, bobot_terpakai: b, komponen: komp };
+  const bukti = Object.values(komp).filter((v) => v.skor != null).length >= 2; // satu komponen saja belum cukup untuk memeringkat
+  return { kode: w.kode, nama: w.nama, skor: bukti ? Math.round(s / b) : null, bobot_terpakai: b, komponen: komp };
 });
 const urut = baris.filter((r) => r.skor != null).sort((a, z) => z.skor - a.skor);
 urut.forEach((r, i) => { r.peringkat = i + 1; });
 const out = {
   lapis: 'publik', dibangun_pada: new Date().toISOString().slice(0, 10), hipotesis: true, bobot: BOBOT,
-  metode: 'Skor 0-100 = rata-rata tertimbang komponen yang punya data; komponen tanpa data dikeluarkan dan bobot dibagi ulang. Hipotesis: bukan ukuran resmi kemudahan berusaha.',
+  metode: 'Skor 0-100 = rata-rata tertimbang komponen yang punya data; komponen tanpa data dikeluarkan dan bobot dibagi ulang; provinsi dengan kurang dari dua komponen berdata tidak diberi skor. Hipotesis: bukan ukuran resmi kemudahan berusaha.',
   celah: [
     'Rata-rata lama izin realisasi tidak tersedia sebagai data publik (OSS tidak menerbitkan); hanya 3 pasangan AMDAL-COD di halaman izin dan kontrak, terlalu sedikit: tidak dipakai.',
     'Layanan OSS dan PTSP daerah: belum dipanen, komponen dikeluarkan dari semua provinsi.',

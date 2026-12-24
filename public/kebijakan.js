@@ -12,7 +12,6 @@ const $ = (id) => document.getElementById(id);
 let d = null;
 const SUM = () => [{ sumber: tt("sumber.direktori"), url: "/regulasi", tanggal: d.dibangun_pada, tahun: 2026 }];
 const tahapPil = (tp) => labelPil("th." + tp, { konstruksi: "ok", berjalan: "ok", lelang: "warn", pembahasan: "warn", rencana: "bad" }[tp] || "warn");
-const sumberT = (id) => d.target_sumber[id] || { judul: id, url: null };
 const hitung = (arr, f) => arr.reduce((m, x) => { const k = f(x); m[k] = (m[k] || 0) + 1; return m; }, {});
 const puncak = (m) => Object.entries(m).sort((a, z) => z[1] - a[1])[0];
 
@@ -26,19 +25,12 @@ function ubin() {
 
 function bagPelacak() {
   const lintas = (r) => `<div class="inf-lintasan" role="list">${r.langkah.map((l) => `<span role="listitem" class="${l === r.tahap ? "on" : ""}">${esc(tt("lk." + l))}</span>`).join("")}</div>`;
-  const kartu = d.pelacak.map((r) => `<li><b>${esc(r.nama)}</b>${lintas(r)}<span>${esc(tt("pelacak.status", { tahap: tt("lk." + r.tahap), instansi: r.instansi, tanggal: tgl(r.tanggal) }))} ${r.url ? tautan(r.url, tt("pelacak.sumber")) : ""} ${labelPil("pelacak.belum_dpr")}</span></li>`).join("");
+  const kartu = d.pelacak.map((r) => `<li><b>${esc(r.nama)}</b>${lintas(r)}<span>${esc(tt("pelacak.status", { tahap: tt("lk." + r.tahap), instansi: r.instansi, tanggal: tgl(r.tanggal) }))} ${r.url ? tautan(r.url, tt("pelacak.sumber")) : ""} ${r.resmi ? esc(L(r.resmi)) : labelPil("pelacak.belum_dpr")}</span></li>`).join("");
   const per = hitung(d.program, (p) => p.tahap), [tp, n] = puncak(per);
   $("s-pelacak").innerHTML = seksi({
-    id: "pelacak", ik: "linimasa", topik: tt("pelacak.topik"), judul: tt("pelacak.judul", { n: d.pelacak.length, m: d.program.length, tahap: tt("th." + tp), k: n }), sub: tt("pelacak.sub"), csv: true,
-    isi: `${narasi(tt("pelacak.narasi"))}<ul class="inf-daftar">${kartu}</ul><h3 class="jm-bantu">${esc(tt("pelacak.program"))}</h3><div id="t-program"></div>${butuhDaftar(d.butuh_unduhan, ["prolegnas"])}${sumber(SUM())}`,
+    id: "pelacak", ik: "linimasa", topik: tt("pelacak.topik"), judul: tt("pelacak.judul", { n: d.pelacak.length, m: d.program.length, tahap: tt("th." + tp), k: n }), sub: tt("pelacak.sub"), csv: false,
+    isi: `${narasi(tt("pelacak.narasi"))}<ul class="inf-daftar">${kartu}</ul><p class="jm-bantu"><a href="/program">${esc(tt("pelacak.ke_program", { n: d.program.length }))}</a></p>${butuhDaftar(d.butuh_unduhan, ["prolegnas"])}${sumber(SUM())}`,
   });
-  tabel($("t-program"), { baris: d.program, per: 8, urut: { k: "nama", arah: 1 }, label: tt("pelacak.program"), kolom: [
-    { k: "nama", label: tt("tabel.program"), v: (p) => L(p.nama) },
-    { k: "tahap", label: tt("tabel.tahap"), tengah: true, v: (p) => tt("th." + p.tahap), f: (p) => tahapPil(p.tahap) },
-    { k: "ket", label: tt("tabel.keterangan"), v: (p) => L(p.tahap_ket) },
-    { k: "dasar", label: tt("tabel.dasar"), v: (p) => p.dasar.map((x) => x.nama).join(", "), f: (p) => p.dasar.slice(0, 3).map((x) => tautan(x.url, x.nama)).join("<br>") || "-" },
-    { k: "tonggak", label: tt("tabel.tonggak"), v: (p) => p.tonggak_terakhir?.tgl ?? null, f: (p) => (p.tonggak_terakhir ? tautan(p.tonggak_terakhir.url, p.tonggak_terakhir.tgl) : "-") },
-  ] });
 }
 
 function bagMasukan() {
@@ -92,23 +84,15 @@ function bagAsean() {
   ] });
 }
 
-const nilaiTarget = (x) => (x.min == null ? "-" : x.maks != null ? `${num(x.min, 2)} sampai ${num(x.maks, 2)}`.replace("sampai", tt("target.sampai")) : num(x.min, 2));
 function bagTarget() {
   const seri = d.realisasi.pembangkitan_ebt_persen.map((p) => ({ x: p.tahun, y: p.nilai, teks: `${p.tahun}: ${num(p.nilai, 1)}%` }));
   const rup = d.target.find((x) => x.id === "ruptl-2034-bauran"), ndc = d.target.find((x) => x.id === "ndc-2030");
   const g = garisSvg({ titik: seri, ref: [{ y: rup.min, teks: tt("target.ref_ruptl", { v: num(rup.min, 1) }) }], lebar: Math.min(720, ($("isi").clientWidth || 640) - 40), label: tt("target.grafik") });
   const akhir = seri[seri.length - 1];
   $("s-target").innerHTML = seksi({
-    id: "target", ik: "grafik", topik: tt("target.topik"), judul: tt("target.judul", { v: num(akhir.y, 1), tahun: akhir.x, t: num(rup.min, 1), ndc: num(ndc.min, 1) }), sub: tt("target.sub"), csv: true,
-    isi: `${narasi(tt("target.narasi"))}<h3 class="jm-bantu">${esc(tt("target.grafik"))}</h3>${g}<div id="t-target"></div>${catatan(tt("target.catatan"))}${sumber(Object.values(d.target_sumber).slice(0, 4).map((s) => ({ sumber: s.judul, url: s.url, tanggal: d.dibangun_pada })))}`,
+    id: "target", ik: "grafik", topik: tt("target.topik"), judul: tt("target.judul", { v: num(akhir.y, 1), tahun: akhir.x, t: num(rup.min, 1), ndc: num(ndc.min, 1) }), sub: tt("target.sub"), csv: false,
+    isi: `${narasi(tt("target.narasi"))}<h3 class="jm-bantu">${esc(tt("target.grafik"))}</h3>${g}<p class="jm-bantu"><a href="/target">${esc(tt("target.ke_target"))}</a></p>${catatan(tt("target.catatan"))}${sumber(Object.values(d.target_sumber).slice(0, 4).map((s) => ({ sumber: s.judul, url: s.url, tanggal: d.dibangun_pada })))}`,
   });
-  tabel($("t-target"), { baris: d.target, per: 8, urut: { k: "tahun", arah: 1 }, label: tt("target.topik"), kolom: [
-    { k: "dokumen", label: tt("tabel.dokumen"), v: (x) => sumberT(x.dokumen).judul, f: (x) => tautan(sumberT(x.dokumen).url, sumberT(x.dokumen).judul) },
-    { k: "ukuran", label: tt("tabel.ukuran"), v: (x) => tt("uk." + x.ukuran) },
-    { k: "tahun", label: tt("tabel.tahun"), num: true, v: (x) => x.tahun, f: (x) => (x.tahun ? String(x.tahun) : "-") },
-    { k: "nilai", label: tt("tabel.nilai"), num: true, v: (x) => x.min, f: (x) => esc(nilaiTarget(x)) },
-    { k: "halaman", label: tt("tabel.halaman"), v: (x) => x.halaman },
-  ] });
 }
 
 let emisi = null;

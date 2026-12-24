@@ -17,7 +17,7 @@ const $ = (id) => document.getElementById(id);
 function kepala() {
   const a = B.bio?.alokasi?.at(-1), luas = B.bio?.bahan_baku?.komoditas?.find((k) => k.k === "sawit-luas"), tr = B.bio?.dana?.tarif?.[0];
   const kl = B.lain?.butir?.find((b) => b.jenis === "kebijakan" && b.segmen === "biofuel" && b.uraian?.includes("15.646.372"));
-  $("jawab").textContent = B.bio ? t("bn.lead", { m: "B50", a: juta(a?.alokasi_kl || 15646372, 2), h: luas ? juta(luas.luas_ha, 1) : "-", p: tr ? num(tr.cpo_persen) : "-" }) : t("bn.lead_kosong");
+  $("jawab").textContent = B.bio ? t("bn.lead", { m: "B50", a: juta(a?.alokasi_kl || 15646372, 2), h: luas ? juta(luas.luas_ha, 1) : "-", p: tr ? num(tr.cpo_persen) : "-", b: B.bio.neraca?.energi_b50_kl ? juta(B.bio.neraca.energi_b50_kl, 1) : "-" }) : t("bn.lead_kosong");
   const ubin = [
     { ikon: "petir", nilai: "B50", label: t("bn.u.mandat") },
     { ikon: "pabrik", nilai: a ? juta(a.alokasi_kl, 2) : "-", satuan: t("bn.u.juta_kl"), label: t("bn.u.alokasi", { th: a?.tahun || "" }) },

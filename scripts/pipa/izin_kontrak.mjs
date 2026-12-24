@@ -1,14 +1,16 @@
 // Perizinan dan kontrak (informasi): tanya jawab izin per jenis pembangkit, kamus klausul PPA/PJBL beserta risikonya, lead time AMDAL ke COD.
 // Isi kurasi di bawah SEMUA dibaca dari teks resmi (pdftotext) pada 8 Nov 2026: Permen ESDM 11/2021, Permen ESDM 2/2024, Perpres 112/2022, UU 25/1992 (tautan bpk).
+// Permen ESDM 5/2025 (pedoman PJBL) dibaca 25 Des 2026 dari hukum/permen/2025/permen-esdm-5-2025.md.
 // Kolom "risiko" = bacaan METI atas pasal (EST), bukan bunyi pasal. Pakai: node scripts/pipa/izin_kontrak.mjs [--tanggal=YYYY-MM-DD]. Keluaran: public/data/izin_kontrak.json.
 import fs from 'node:fs';
 import path from 'node:path';
 
 const AKAR = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..', '..');
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data', f), 'utf-8'));
-const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-11-08').slice(10);
+const TANGGAL = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=2026-12-25').slice(10);
 
 export const DOK = {
+  m5: { nama: 'Permen ESDM 5/2025', url: 'https://peraturan.bpk.go.id/Details/317619', pdf: 'https://peraturan.bpk.go.id/Download/378980/permen-esdm-no-5-tahun-2025.pdf' },
   p112: { nama: 'Perpres 112/2022', url: 'https://peraturan.bpk.go.id/Details/225308', pdf: 'https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf' },
   m11: { nama: 'Permen ESDM 11/2021', url: 'https://peraturan.bpk.go.id/Details/175261', pdf: 'https://peraturan.bpk.go.id/Download/168537/Permen%20ESDM%20No.%2011%20Tahun%202021.pdf' },
   m2: { nama: 'Permen ESDM 2/2024', url: 'https://peraturan.bpk.go.id/Details/288519', pdf: 'https://peraturan.bpk.go.id/Download/347764/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf' },
@@ -78,7 +80,7 @@ export const KLAUSUL = [
   { id: 'mata-uang', nama: bi('Mata uang dan kurs', 'Currency and exchange rate'),
     arti: bi('Pembayaran dalam rupiah dengan nilai tukar JISDOR pada waktu yang disepakati dalam PJBL.', 'Payment in rupiah at the JISDOR rate at the time agreed in the PPA.'),
     risiko: bi('Pinjaman dolar dengan pendapatan rupiah menyisakan risiko kurs di pengembang, kecuali ditangani pada waktu kurs yang disepakati.', 'Dollar loans with rupiah revenue leave exchange risk with the developer unless handled via the agreed rate timing.'),
-    pasal: [p('p112', 'Pasal 13')], risiko_tingkat: 'tinggi' },
+    pasal: [p('p112', 'Pasal 13'), p('m5', 'Pasal 19 ayat (1)')], risiko_tingkat: 'tinggi' },
   { id: 'faktor-kapasitas', nama: bi('Faktor kapasitas minimum', 'Minimum capacity factor'),
     arti: bi('PLTA aliran atau terjunan sungai sampai 5 MW harus mampu beroperasi dengan faktor kapasitas paling sedikit 60 persen; di atas 5 MW sesuai kebutuhan sistem.', 'Run-of-river hydro up to 5 MW must operate at a capacity factor of at least 60 percent; above 5 MW per system needs.'),
     risiko: bi('Pengembang PLTMH menanggung risiko hidrologi: data debit pendek meningkatkan risiko tidak memenuhi syarat.', 'Mini-hydro developers carry hydrology risk: short flow records raise the risk of not meeting the requirement.'),
@@ -96,9 +98,41 @@ export const KLAUSUL = [
     risiko: bi('Batas waktu ada di sisi proses pengadaan; pasal tidak memuat akibat bila batas terlewati.', 'The limit applies to the procurement process; the article states no consequence if exceeded.'),
     pasal: [p('p112', 'Pasal 15 ayat (1), Pasal 16 ayat (2)')], risiko_tingkat: 'rendah' },
   { id: 'pedoman', nama: bi('Pedoman PJBL dan pelaporan', 'PPA guideline and reporting'),
-    arti: bi('Menteri menetapkan pedoman PJBL. PLN melapor ke Menteri paling lambat 5 hari kerja setelah tanda tangan, dengan NIB dan struktur biaya, lalu laporan kemajuan dan TKDN tiap 6 bulan sampai COD.', 'The Minister sets the PPA guideline. PLN reports to the Minister within 5 working days of signing with the business ID and cost structure, then progress and local-content reports every 6 months until COD.'),
+    arti: bi('Menteri menetapkan pedoman PJBL lewat Permen ESDM 5/2025. PLN melapor ke Menteri paling lambat 5 hari kerja setelah tanda tangan, dengan NIB dan struktur biaya, lalu laporan kemajuan dan TKDN tiap 6 bulan sampai COD.', 'The Minister set the PPA guideline in Permen ESDM 5/2025. PLN reports to the Minister within 5 working days of signing with the business ID and cost structure, then progress and local-content reports every 6 months until COD.'),
     risiko: bi('Struktur biaya model keuangan dilaporkan ke pemerintah; pengembang perlu siap membuka data biaya.', 'The financial model cost structure is reported to government; developers should be ready to disclose cost data.'),
-    pasal: [p('p112', 'Pasal 21 ayat (4), Pasal 29')], risiko_tingkat: 'rendah' },
+    pasal: [p('p112', 'Pasal 21 ayat (4), Pasal 29'), p('m5', 'Pasal 4, Pasal 44')], risiko_tingkat: 'rendah' },
+  { id: 'jangka-waktu', nama: bi('Jangka waktu PJBL', 'PPA term'),
+    arti: bi('Paling lama 30 tahun sejak COD dan dapat diperpanjang tanpa memperhitungkan biaya investasi awal. PLN menentukan jangkanya menurut keekonomian proyek dan jenis pembangkit.', 'At most 30 years from COD, extendable without counting the initial investment cost. PLN sets the term by project economics and plant type.'),
+    risiko: bi('Harga perpanjangan mengacu pada harga patokan tertinggi tahap setelah tahun ke-10, jadi pendapatan setelah masa awal tidak sama dengan masa awal.', 'The extension price follows the ceiling price for years after the tenth, so later revenue differs from the initial term.'),
+    pasal: [p('m5', 'Pasal 5')], risiko_tingkat: 'sedang' },
+  { id: 'deemed-dispatch', nama: bi('Deemed dispatch (dianggap menyalurkan)', 'Deemed dispatch'),
+    arti: bi('Bila PLN membatasi (curtail) penyaluran karena inspeksi, pemeliharaan, perbaikan, atau keadaan darurat sistem, pengembang berhak dibayar atas kWh yang dibatasi sepanjang serapan PLN kurang dari CE atau AF dalam PJBL, dengan tenggang waktu (grace period) yang diatur PJBL.', 'If PLN curtails delivery for inspection, maintenance, repair or a system emergency, the developer is paid for the curtailed kWh to the extent PLN offtake falls below the CE or AF in the PPA, subject to the grace period the PPA sets.'),
+    risiko: bi('Lamanya tenggang waktu tidak diatur di peraturan, jadi harus diperiksa di PJBL. Pembatasan karena pengembang tidak memenuhi Grid Code atau Distribution Code tidak dibayar.', 'The regulation does not fix the grace period, so check the PPA. Curtailment caused by the developer failing the Grid or Distribution Code is not paid.'),
+    pasal: [p('m5', 'Pasal 8 ayat (2) huruf b, Pasal 17, Pasal 18')], risiko_tingkat: 'tinggi' },
+  { id: 'deemed-commissioning', nama: bi('Deemed commissioning dan deemed COD', 'Deemed commissioning and deemed COD'),
+    arti: bi('Bila COD terlambat sementara pembangkit dalam kondisi deemed commissioning akibat kondisi tertentu dari PLN (di luar keadaan kahar), pengembang berhak dibayar atas listrik yang dianggap disalurkan sejak tanggal deemed COD.', 'If COD is late while the plant is in deemed commissioning because of certain conditions on PLN side (not force majeure), the developer is paid for deemed delivery from the deemed COD date.'),
+    risiko: bi('Kondisi tertentu dari PLN yang diakui dirinci di PJBL, bukan di peraturan.', 'Which PLN-side conditions qualify is detailed in the PPA, not in the regulation.'),
+    pasal: [p('m5', 'Pasal 14 ayat (4) dan (5)')], risiko_tingkat: 'sedang' },
+  { id: 'denda-cod', nama: bi('Denda keterlambatan COD (liquidated damage)', 'Late COD liquidated damages'),
+    arti: bi('Keterlambatan COD yang bukan deemed commissioning dikenai liquidated damage per hari, paling banyak 180 hari kalender.', 'A COD delay outside deemed commissioning draws daily liquidated damages for at most 180 calendar days.'),
+    risiko: bi('PLN berhak mengakhiri PJBL bila liquidated damage sudah mencapai nilai maksimal.', 'PLN may terminate the PPA once liquidated damages reach the maximum.'),
+    pasal: [p('m5', 'Pasal 14 ayat (1) sampai (3), Pasal 25 ayat (2)')], risiko_tingkat: 'tinggi' },
+  { id: 'jaminan-proyek', nama: bi('Jaminan pelaksanaan proyek', 'Project performance security'),
+    arti: bi('Paling banyak 10 persen dari total biaya proyek, dibagi paling banyak 3 dokumen jaminan, diserahkan pada tanggal efektif PJBL.', 'At most 10 percent of total project cost, split into at most 3 security documents, handed over on the PPA effective date.'),
+    risiko: bi('Modal atau fasilitas bank terikat sejak awal, sebelum konstruksi menghasilkan pendapatan.', 'Equity or bank facilities are tied up from the start, before the plant earns.'),
+    pasal: [p('m5', 'Pasal 10')], risiko_tingkat: 'sedang' },
+  { id: 'alokasi-risiko', nama: bi('Alokasi risiko PLN dan pengembang', 'Risk allocation between PLN and developer'),
+    arti: bi('PLN menanggung kebutuhan beban, kesiapan transmisi dan distribusi, serta volatilitas nilai tukar. Pengembang menanggung lahan, perizinan, jadwal, konvertibilitas mata uang, performa pembangkit, dan bahan bakar (biomassa, biogas, BBN, panas bumi).', 'PLN bears load demand, transmission and distribution readiness and exchange rate volatility. The developer bears land, permits, schedule, currency convertibility, plant performance and fuel (biomass, biogas, biofuel, geothermal).'),
+    risiko: bi('Pembebasan lahan dan izin lingkungan ada di pengembang: keterlambatan di sini tidak menunda kewajiban COD.', 'Land acquisition and environmental permits sit with the developer: delays there do not move the COD obligation.'),
+    pasal: [p('m5', 'Pasal 9')], risiko_tingkat: 'tinggi' },
+  { id: 'energi-lebih', nama: bi('Listrik di atas CE atau AF', 'Energy above CE or AF'),
+    arti: bi('PLN membeli listrik di atas CE atau AF sampai kapasitas pengenal dengan harga paling besar 80 persen dari harga PJBL dan sesuai kebutuhan sistem setempat.', 'PLN buys energy above CE or AF up to rated capacity at no more than 80 percent of the PPA price and according to local system need.'),
+    risiko: bi('Pendapatan dari produksi berlebih tidak pasti, jangan dimasukkan sebagai pendapatan dasar.', 'Revenue from extra production is uncertain and should not sit in the base case.'),
+    pasal: [p('m5', 'Pasal 16 ayat (2)')], risiko_tingkat: 'sedang' },
+  { id: 'atribut-karbon', nama: bi('Atribut lingkungan dan nilai ekonomi karbon', 'Environmental attributes and carbon value'),
+    arti: bi('Hak atas kredit karbon, sertifikat energi terbarukan, label hijau, dan sejenisnya mengikuti peraturan; selama belum ada peraturannya, kepemilikan mengikuti kesepakatan para pihak di PJBL.', 'Rights to carbon credits, renewable certificates, green labels and similar follow the regulations; where none exists, ownership follows the parties agreement in the PPA.'),
+    risiko: bi('Pendapatan karbon atau REC bukan hak otomatis pengembang.', 'Carbon or REC income is not automatically the developer right.'),
+    pasal: [p('m5', 'Pasal 34')], risiko_tingkat: 'sedang' },
   { id: 'peralihan', nama: bi('PJBL lama tetap berlaku', 'Existing PPAs stay valid'),
     arti: bi('PJBL dan PJBU yang ditandatangani sebelum Perpres 112/2022 berlaku tetap berlaku sampai berakhir.', 'PPAs and steam contracts signed before the regulation took effect remain valid until they expire.'),
     risiko: bi('Aturan harga baru tidak otomatis menggantikan kontrak lama; renegosiasi PLTP lebih tinggi dari patokan perlu persetujuan Menteri.', 'New pricing rules do not automatically replace old contracts; geothermal renegotiation above the ceiling needs ministerial approval.'),
@@ -134,7 +168,7 @@ export function bangun(d) {
     ],
     lead_time: { daftar: lt, ringkas: ringkas(lt), metode: 'EST. Bulan dari tanggal mulai pengumuman AMDALNET sampai COD target (tahun, dihitung pertengahan tahun) pada proyek yang tertaut pasti dengan pengumuman. COD target adalah rencana RUPTL atau sumber proyek, bukan realisasi. Pasangan sedikit, jangan dibaca sebagai rata-rata industri.', sumber: ['amdal.json', 'proyek.json'] },
     butuh_unduhan: {
-      ppa: { sumber: 'Naskah PJBL standar PLN dan Permen ESDM pedoman PJBL', url: null, alasan: 'Pedoman PJBL ditetapkan Menteri (Perpres 112/2022 Pasal 21 ayat 4) tetapi naskahnya belum ditemukan sebagai berkas terbuka; klausul di atas dibaca dari Perpres, bukan dari PJBL aktual.' },
+      ppa: { sumber: 'Naskah PJBL standar PLN', url: null, alasan: 'Pedomannya (Permen ESDM 5/2025) sudah dibaca dan dirangkum di atas; naskah PJBL yang benar-benar ditandatangani PLN tidak diterbitkan sebagai berkas terbuka, jadi angka seperti lamanya tenggang waktu deemed dispatch belum ada datanya.' },
       pp28: { sumber: 'PP 28/2025 beserta lampiran kegiatan usaha sektor ESDM', url: DOK.pp28.pdf, alasan: 'Lampiran dan pasal belum dibaca; durasi izin per kegiatan perlu diunduh pemilik.' },
       lama_izin: { sumber: 'Data realisasi waktu izin dari OSS', url: null, alasan: 'Tidak ada data publik waktu izin realisasi; lead time di atas hanya pendekatan dari data proyek.' },
     },

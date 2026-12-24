@@ -23,6 +23,14 @@ export const LANGKAH = [
   { id: 'shu', judul: bi('Bagi hasil ke anggota', 'Share results with members'), isi: bi('Sisa hasil usaha setelah dikurangi dana cadangan dibagikan kepada anggota sebanding dengan jasa usaha masing-masing anggota, dan sebagian untuk pendidikan perkoperasian, sesuai keputusan Rapat Anggota.', 'Surplus after reserves is distributed to members in proportion to each member\'s business with the cooperative, and partly for cooperative education, per the Members\' Meeting.'), pasal: [p('uu25', 'Pasal 45 ayat (1) dan (2)')] },
 ];
 
+const UMUM_HIDRO = /^(pembangkit|listrik|tenaga|mini|mikro|minihidro|minihydro|hidro|hydro|pltm|pltmh|plta|rencana|pembangunan|pengembangan|pengoperasian|kegiatan|kapasitas|bendungan|dam|energi|oleh|kecamatan|kabupaten|provinsi)$/;
+const inti = (h) => h.nama.toLowerCase().split(/[^a-z]+/).filter((w) => w.length > 3 && !UMUM_HIDRO.test(w));
+export const tanpaGanda = (daftar) => daftar.reduce((a, h) => {
+  const kembar = h.sumber === 'amdal' && a.some((x) => x.mw === h.mw && (!x.kode || !h.kode || x.kode === h.kode) && inti(h).some((w) => inti(x).includes(w)));
+  if (!kembar) a.push(h);
+  return a;
+}, []);
+
 export function bangun(d) {
   const prov = Object.entries(PROV).map(([kode, [nama]]) => ({ kode, nama }));
   const dl = new Map(d.desa_listrik.baris.map((r) => [r.kode, r]));
@@ -42,6 +50,9 @@ export function bangun(d) {
     if (a.teknologi !== 'hidro' || !(a.kapasitas_mw > 0) || a.kapasitas_mw > BATAS_HIDRO_KECIL_MW || a.proyek_id) continue;
     daftar.push({ sumber: 'amdal', id: a.id, nama: a.nama_kegiatan, kode: kodeProv(a.lokasi?.provinsi) || null, kab: null, mw: a.kapasitas_mw, status: 'pengumuman-amdal', url: a.sumber_url || null, tingkat_bukti: a.tingkat_bukti || null });
   }
+  // entri AMDAL yang namanya, kapasitas, dan provinsinya sama dengan entri lain dihitung sekali (proyek didahulukan)
+  const unik = tanpaGanda(daftar);
+  daftar.length = 0; daftar.push(...unik);
   daftar.sort((a, z) => z.mw - a.mw || a.nama.localeCompare(z.nama, 'id'));
   for (const h of daftar) if (h.kode) { const o = kecil.get(h.kode) || { n: 0, mw: 0 }; o.n++; o.mw += h.mw; kecil.set(h.kode, o); }
   const baris = prov.filter((x) => dl.has(x.kode)).map((x) => {

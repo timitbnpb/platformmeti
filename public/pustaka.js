@@ -122,7 +122,8 @@ function tulisUrl() {
 }
 const adaFilter = () => !!(S.q || S.jenis || S.topik || S.tahun || S.penerbit);
 const urutan = {
-  pilihan: (a, b) => (!!b.u.sampul - !!a.u.sampul) || (!!b.u.temuan - !!a.u.temuan) || String(b.tanggal || "").localeCompare(String(a.tanggal || "")),
+  // bawaan: kajian, laporan, dan paparan dulu; salinan daftar regulasi (mayoritas koleksi) sesudahnya
+  pilihan: (a, b) => ((a.jenis === "regulasi") - (b.jenis === "regulasi")) || (!!b.u.sampul - !!a.u.sampul) || (!!b.u.temuan - !!a.u.temuan) || String(b.tanggal || "").localeCompare(String(a.tanggal || "")),
   terbaru: (a, b) => String(b.tanggal || "").localeCompare(String(a.tanggal || "")),
   terunduh: (a, b) => b.n - a.n || String(b.tanggal || "").localeCompare(String(a.tanggal || "")),
 };

@@ -59,7 +59,7 @@ export function gabung(kelompok) {
   return kelompok.map(([kunci, baris]) => ({
     kunci,
     baris: baris.filter((b) => b.foto && b.subjek && !lihat.has(b.foto) && lihat.add(b.foto))
-      .map((b) => ({ ...b, lisensi_url: b.lisensi_url || lisensiUrl(b.lisensi) }))
+      .map((b) => ({ ...b, lisensi: b.lisensi === 'Domain publik' ? 'Public domain' : b.lisensi, lisensi_url: b.lisensi_url || lisensiUrl(b.lisensi) })) // satu nama per lisensi
       .sort((a, b) => a.subjek.localeCompare(b.subjek, 'id')),
   })).filter((k) => k.baris.length);
 }

@@ -112,6 +112,11 @@ function dariTopik() {
   return keluar;
 }
 
+// Teks perda hasil pindai: kata terulang, nomor urut menempel, dan salah baca huruf. "Daerah Daerah Istimewa" sah.
+const SALAH_PINDAI = [[/\[nstalasi/g, "Instalasi"], [/pernrakarsa\s+/g, ""], [/\bGubemur\b/g, "Gubernur"], [/\bkeija\b/g, "kerja"], [/\byaing\b/g, "yang"], [/^lin Izin/, "Izin"], [/\bSadan Badan\b/g, "Badan"], [/PenjuaJan/g, "Penjualan"]];
+export const bersihPindai = (s) => SALAH_PINDAI.reduce((a, [re, ke]) => a.replace(re, ke), bersih(s).replace(/^\d+\.\s+/, ""))
+  .replace(/(?<![\p{L}-])(\p{L}{3,})(?:\s+\1(?![\p{L}-]))+(?!\s+Istimewa)/giu, "$1");
+
 function dariHukum() {
   const p = path.join(PUB, "data/hukum/katalog.json");
   if (!fs.existsSync(p)) return [];
@@ -121,8 +126,8 @@ function dariHukum() {
     if (!o || typeof o !== "object") return;
     const sini = o.judul || o.nama || o.id ? o : induk;
     if (Array.isArray(o.definisi)) for (const x of o.definisi) {
-      const nm = bersih(x.istilah || x.nama || x.term), ar = bersih(x.arti || x.definisi || x.isi || x.teks), aen = bersih(x.arti_en || x.en || ar);
-      if (!nm || !ar) continue;
+      const nm = bersihPindai(x.istilah || x.nama || x.term), ar = bersihPindai(x.arti || x.definisi || x.isi || x.teks), aen = bersih(x.arti_en || x.en) || "[Indonesian legal text] " + ar;
+      if (!nm || !ar || /^\d+$|^disebut\b/i.test(nm)) continue; // bukan istilah
       const reg = sini?.judul?.id || sini?.judul || sini?.nama || sini?.id || x.dok || "";
       keluar.push({ nama: nm, id: ar, en: aen, kat: "aturan", resmi: true, sumber: { jenis: "pasal", ref: String(sini?.id || x.dok || ""), judul: typeof reg === "string" ? reg : "", pasal: String(x.pasal || (x.label || "1").replace(/^Pasal\s+/i, "")), href: x.dok ? `/regulasi#hd=${x.dok}` : `/regulasi#${sini?.id || ""}` } });
     }
