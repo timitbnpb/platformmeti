@@ -126,6 +126,19 @@ function gambarPeluang() {
   });
 }
 
+/* ---------- pilihan redaksi METI (diatur di /admin, tab beranda); tidak ada pilihan = kartu tidak tampil ---------- */
+const SUMBER_PILIH = { berita: ["berita", "berita", (r) => [r.judul, r.url, [r.media, r.terbit && tanggal(r.terbit)]]], proyek: ["proyek", "proyek", (r) => [r.nama, "/p/" + r.id, [r.kapasitas?.mw && angka(r.kapasitas.mw) + " MW"]]],
+  organisasi: ["organisasi", "gedung", (r) => [r.nama, "/o/" + r.id, []]], agenda: ["kalender", "kalender", (r) => [r.judul, r.slug ? "/event/" + r.slug : "/kalender", [r.tanggal && tanggal(r.tanggal)]]] };
+async function gambarPilihan() {
+  const { kontenBeranda, daftarKonten } = await import("/inti/konten_beranda.js"), k = await kontenBeranda();
+  const pilih = [...daftarKonten(k, "sorotan").filter((x) => x?.id).map((x) => [x.jenis, String(x.id)]), ...daftarKonten(k, "berita_pilihan").map((x) => ["berita", String(x)]), ...daftarKonten(k, "agenda").map((x) => ["agenda", String(x)])].filter(([j]) => SUMBER_PILIH[j]);
+  if (!pilih.length) return;
+  const data = Object.fromEntries(await Promise.all([...new Set(pilih.map(([j]) => j))].map(async (j) => [j, new Map((await ambil(`/data/${SUMBER_PILIH[j][0]}.json`)).baris.map((r) => [String(r.id), r]))])));
+  const isi = pilih.flatMap(([j, id]) => { const r = data[j].get(id); return r ? [[j, SUMBER_PILIH[j][2](r)]] : []; });
+  if (isi.length) $("bdPilihan").innerHTML = exHtml({ ikon: "bintang", topik: t("bd.pil.ey"), judulHtml: esc(t("bd.pil.j")),
+    isiHtml: `<ul class="bd-d bd-d3">${isi.map(([j, [jd, u, ket]]) => `<li><a class="bd-b" ${tautan(u)}><span class="bd-ik">${ikon(SUMBER_PILIH[j][1], 20)}</span><span><strong>${esc(nama(jd))}</strong><small>${esc(ket.filter(Boolean).join(", "))}</small></span></a></li>`).join("")}</ul>` });
+}
+
 /* ---------- jelajah menurut kebutuhan (E-01) ---------- */
 const JALUR = { investor: ["/proyek", "/lelang", "/investasi", "/analisis-lima", "/cek-lokasi"], pemda: ["/wilayah", "/indeks", "/regulasi", "/akses-energi", "/desa-energi"], anggota: ["/direktori", "/ruang-analisis", "/tanya", "/pustaka", "/kalender"] };
 function gambarJelajah() {
@@ -156,6 +169,7 @@ async function main() {
   $("bdBaru").addEventListener("click", (e) => { const b = e.target.closest("[data-j]"); if (!b || b.dataset.j === jenis) return; jenis = b.dataset.j; nanti(() => { gambarMinggu(); $("bdBaru").querySelector(`[data-j="${CSS.escape(jenis)}"]`)?.focus(); }); });
   document.addEventListener("jm:bahasa", () => B && nanti(gambar));
   if (SAYA?.masuk) {
+    gambarPilihan().catch(() => {});
     import("/inti/beranda_peran.js").then((m) => m.pasangBerandaPeran($("berandaPeran"), SAYA)).catch(() => {});
     import("/inti/tur.js").then((m) => m.pasangTur()).catch(() => {});
     import("/inti/produk_meti.js").then((m) => m.pasangProdukTerkait("produkBeranda", { halaman: "beranda" }, { maks: 3 })).catch(() => {});

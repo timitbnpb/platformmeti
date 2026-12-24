@@ -121,7 +121,7 @@ header.top{padding-inline:clamp(12px,2vw,28px)}
 .jm-kaki-isi{grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,.95fr)) minmax(0,1.5fr)}
 
 /* kaki: tautan empat kolom, kontak satu baris mendatar di bawah garis tipis */
-.jm-kaki-isi{grid-template-columns:minmax(0,1.5fr) repeat(3,minmax(0,1fr));padding-bottom:28px}
+.jm-kaki-isi{grid-template-columns:minmax(0,1.5fr) repeat(4,minmax(0,1fr));padding-block:32px 20px}
 .jm-kaki-stat{max-width:none}
 .jm-kaki-stat b{font-size:var(--t-h2)}
 .jm-kaki-kontak{max-width:var(--maks);margin-inline:auto;padding:24px clamp(16px,4vw,32px) 28px;border-top:1px solid color-mix(in srgb,var(--on-brand) 12%,transparent)}

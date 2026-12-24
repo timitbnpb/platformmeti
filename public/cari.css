@@ -5,7 +5,7 @@
 @media (max-width:720px){.cari-seg{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 .cari-seg button{display:inline-flex;align-items:center;justify-content:center;gap:6px}
 .cari-seg b{font-weight:700;opacity:.8}
-.cari-hasil{display:grid;gap:4px;min-height:160px}
+.cari-hasil{display:grid;gap:4px;align-content:start;min-height:160px}
 .cari-hasil mark{background:none;color:var(--accent);font-weight:700;padding:0}
 .cari-hasil .jm-cari-grup{padding:6px 0 14px}
 .cari-hasil .jm-cari-baris{border:1px solid transparent}

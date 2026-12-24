@@ -74,7 +74,7 @@ test("sasaran komponen: RUU EBET di isu, regulasi, program, advokasi, beranda, d
 
 test("komponen terpasang di halaman sasaran, dan /produk-meti ada di menu Tentang METI", () => {
   for (const f of ["isu_detail.js", "regulasi.js", "program.js", "tek_ringkasan.js", "bidang.js", "beranda.js"]) assert.match(baca("public/" + f), /pasangProdukTerkait\(/, f);
-  assert.match(baca("public/inti/kepala.js"), /href: "\/produk-meti", kunci: "n7\.produk", ikon: "lencana"/);
+  assert.match(baca("public/inti/peta_situs.js"), /\["\/produk-meti", "lencana"/);
   assert.match(baca("public/produk-meti.html"), /src="\/produk-meti\.js"/);
 });
 

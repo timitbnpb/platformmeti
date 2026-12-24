@@ -8,7 +8,7 @@ import { potensiTotal, rasioPersen } from "/inti/rasio_rumus.js";
 import { muatData, tampilGalat, sumberHtml, sumberLipat, pasangAksi, kartuHtml, batangHtml, pasangBar, temuanHtml, heroVisual, ubinHtml, pil, teksTek, teksStatus, num, saatBahasa, amanUrl } from "/analisis.js";
 
 const $ = (id) => document.getElementById(id);
-const param = new URLSearchParams(location.search).get("prov");
+const param = new URLSearchParams(location.search).get("prov") || location.pathname.match(/^\/wilayah\/(\d{2})$/)?.[1]; /* dua alamat: ?prov=35 dan /wilayah/35 */
 const paramKab = new URLSearchParams(location.search).get("kab"); /* profil kabupaten/kota: modul sendiri (wilayah_kab.js) */
 const REG = new Map();
 let data = null, geo = null, metrik = "terpasang", peta = null, petaSiap = false, tek = "semua";
