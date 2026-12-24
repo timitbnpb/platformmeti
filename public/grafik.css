@@ -1,4 +1,5 @@
 /* Gaya modul /grafik.js. Hanya token tema.css: satu warna sorot (hijau METI), abu untuk konteks. */
+jm-grafik{display:block;min-width:0}
 .jm-gf{width:100%;height:auto;display:block;font-family:var(--font);font-variant-numeric:tabular-nums}
 .jm-gf-grid{stroke:var(--line);stroke-width:1;opacity:.6}
 .jm-gf-t1{fill:var(--ink)}

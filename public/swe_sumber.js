@@ -3,11 +3,11 @@ import { B, t, ex, num, esc, ikon, tx, buktiS, kakiSumber, tabel, batangSvg, tip
 
 function kartu() {
   const T = B.sw.timbulan, tak = T.timbulan.nilai - T.terkelola.nilai;
-  const k = (ik, judul, nilai, satuan, ket, sid, tb) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="swe-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
+  const k = (ik, judul, nilai, satuan, ket, sid, tb) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="jm-md-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
   return [
     k("tabel", t("swe.s.timbulan", { th: T.timbulan.tahun }), num(T.timbulan.nilai, 2), tx(T.timbulan.satuan), tx(T.timbulan.ket), T.timbulan.sumber_id, T.timbulan.tingkat_bukti),
     k("centang", t("swe.s.terkelola"), `${num(T.terkelola.nilai, 2)}`, `${tx(T.terkelola.satuan)} (${num(T.terkelola.persen, 2)}%)`, tx(T.terkelola.ket), T.terkelola.sumber_id, T.terkelola.tingkat_bukti),
-    `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("peringatan", 22)}<b>${esc(t("swe.s.tak"))}</b></div><p class="swe-angka">${esc(num(tak, 2))} <small>${esc(tx(T.timbulan.satuan))}</small></p><p class="jm-bantu">${esc(t("swe.s.tak_ket"))}</p>${buktiS(T.timbulan.sumber_id, "est")}</div>`,
+    `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("peringatan", 22)}<b>${esc(t("swe.s.tak"))}</b></div><p class="jm-md-angka">${esc(num(tak, 2))} <small>${esc(tx(T.timbulan.satuan))}</small></p><p class="jm-bantu">${esc(t("swe.s.tak_ket"))}</p>${buktiS(T.timbulan.sumber_id, "est")}</div>`,
     k("tek-bio", t("swe.s.tpa"), `${num(T.tpa.open_dumping, 0)} / ${num(T.tpa.total, 0)}`, "TPA", tx(T.tpa.ket), T.tpa.sumber_id, T.tpa.tingkat_bukti),
     k("bendera", t("swe.s.target"), String(T.target.tahun), `${num(T.target.persen, 0)}%`, tx(T.target.ket), T.target.sumber_id, T.target.tingkat_bukti),
   ].join("");

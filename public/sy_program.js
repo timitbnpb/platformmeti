@@ -6,7 +6,7 @@ const P = () => X.sy.program;
 const PA = () => (X.program?.baris || []).find((b) => b.program_id === X.sy.rujukan.program);
 export function bagianProgram() {
   const p = P(), pa = PA();
-  const kartu = (l, v, u, b) => `<div class="rg3-kartu sur-ubin"><span class="jm-kh-lbl">${esc(l)}</span><p class="sur-angka"><b>${esc(v)}</b><span>${esc(u)}</span></p><span class="rg3-ab">${b}</span></div>`;
+  const kartu = (l, v, u, b) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(l)}</span><p class="sur-angka"><b>${esc(v)}</b><span>${esc(u)}</span></p><span class="rg3-ab">${b}</span></div>`;
   const t1 = p.tahap_pertama;
   const ub = [
     kartu(t("sur.g.u.target", { th: p.target.tahun_selesai }), num(p.target.gw), "GWp", buktiSy(p.target)),
@@ -18,7 +18,7 @@ export function bagianProgram() {
   return ex({ id: "sur-p-prog", ikon: "bendera", topik: t("sur.g.ey"), judulHtml: esc(t("sur.g.j", { g: num(p.target.gw) })), subHtml: esc(t("sur.g.s")),
     isiHtml: `<div class="rg3-kisi">${ub}</div><p class="rg3-info">${ikon("info", 18)}<span>${esc(L(p.struktur_catatan))}</span></p>
       <h3 class="rg3-sub">${esc(t("sur.g.h.tahun"))}</h3><p class="rg3-info rg3-info-bad">${ikon("tanya", 18)}<span>${esc(L(p.target.catatan))} ${bukti("hipotesis", { cara: t("sur.g.cara_hip") })}</span></p><div id="sur-g-th" class="ih-bagan"></div>
-      <h3 class="rg3-sub">${esc(t("sur.g.h.tahap"))}</h3><ol class="sur-tl">${tl.map((x) => `<li class="sur-tl-i"><div class="sur-tl-t"><b>${esc(x.tgl)}</b>${chip("rg3-w1", "", x.k)}${x.b}</div><p>${esc(x.teks)}</p>${x.url ? `<p>${luar(x.url, t("sur.g.sumber"))}</p>` : ""}</li>`).join("")}</ol>
+      <h3 class="rg3-sub">${esc(t("sur.g.h.tahap"))}</h3><ol class="sur-tl">${tl.map((x) => `<li class="sur-tl-i"><div class="jm-md-tl-t"><b>${esc(x.tgl)}</b>${chip("rg3-w1", "", x.k)}${x.b}</div><p>${esc(x.teks)}</p>${x.url ? `<p>${luar(x.url, t("sur.g.sumber"))}</p>` : ""}</li>`).join("")}</ol>
       <h3 class="rg3-sub">${esc(t("sur.g.h.proyek"))}</h3><div id="sur-g-pj"></div><p class="jm-bantu ih-catatan">${esc(L(p.proyek_catatan))}</p>
       <h3 class="rg3-sub">${esc(t("sur.g.h.tender"))}</h3><p class="jm-bantu">${esc(t("sur.g.tender", { n: p.tender_pln.nama, mw: num(p.tender_pln.mw_total), tgl: p.tender_pln.tanggal }))} ${buktiSy(p.tender_pln)}</p><div id="sur-g-td" class="ih-bagan"></div>
       <h3 class="rg3-sub">${esc(t("sur.g.h.pelaksana"))}</h3><div id="sur-g-pl"></div>
@@ -38,10 +38,10 @@ export function gambarProgram(el) {
     { label: t("sur.c.proyek"), v: (r) => r.nama, f: (r) => (r.id ? `<a class="rg3-tautan" href="/p/${encodeURIComponent(r.id)}"><b>${esc(r.nama)}</b></a>` : `<b>${esc(r.nama)}</b>`) },
     { label: t("sur.c.provinsi"), v: (r) => r.prov || "", f: (r) => esc(r.prov || "-") },
     { label: "MW", num: true, v: (r) => r.mw ?? -1, f: (r) => (r.mw != null ? `<b>${esc(num(r.mw, r.mw < 10 ? 2 : 0))}</b>` : "-") },
-    { label: t("sur.c.status"), v: (r) => r.st || "", f: (r) => chip("sur-st-" + (r.st === "rencana" ? "warn" : r.st === "konstruksi" ? "info" : "x"), "", t("sur.st." + (r.st || "tidak-diketahui"))) },
+    { label: t("sur.c.status"), v: (r) => r.st || "", f: (r) => chip("jm-md-st-" + (r.st === "rencana" ? "warn" : r.st === "konstruksi" ? "info" : "x"), "", t("sur.st." + (r.st || "tidak-diketahui"))) },
     { label: t("sur.c.bukti"), v: (r) => r.b || "", f: (r) => bukti(r.b || "media", { sumber: r.s || "program_analisis.json" }) },
   ], baris: [...(pa?.proyek || []).map((r) => ({ id: r.id, nama: r.nama, prov: r.prov, mw: r.sat?.toLowerCase().startsWith("gw") ? r.kap * 1000 : r.kap, st: r.st, b: "media", s: "METI (RUPTL, materi publik)" })),
     ...p.proyek_disebut.filter((d) => !(pa?.proyek || []).some((r) => (d.proyek_id && r.id === d.proyek_id) || r.nama.toLowerCase().replace(/^plts\s+(terapung\s+)?/, "") === d.nama.toLowerCase().replace(/^plts\s+(terapung\s+)?/, ""))).map((d) => ({ id: d.proyek_id, nama: d.nama, prov: "", mw: d.mw, st: "", b: d.tingkat_bukti, s: "TaiyangNews" }))] });
   const pl = el.querySelector("#sur-g-pl");
-  if (pl) pl.innerHTML = `<div class="rg3-kisi">${(pa?.pelaksana || []).map((x) => `<div class="rg3-kartu sur-ubin"><div class="rg3-k-kep">${logoHtml(x.org_id, x.nama, x.logo)}<div><b>${namaOrg(x.org_id, x.nama)}</b><p class="jm-bantu">${esc(L(x.peran))}</p></div></div></div>`).join("")}${p.pelaksana.filter((x) => !(pa?.pelaksana || []).some((y) => x.pihak.toLowerCase().includes(y.nama.toLowerCase()))).map((x) => `<div class="rg3-kartu sur-ubin"><div class="rg3-k-kep">${ikon("orang", 22)}<div><b>${esc(x.pihak)}</b><p class="jm-bantu">${esc(L(x.peran))}</p></div></div><span class="rg3-ab">${buktiSy(x)}</span></div>`).join("")}</div>`;
+  if (pl) pl.innerHTML = `<div class="rg3-kisi">${(pa?.pelaksana || []).map((x) => `<div class="rg3-kartu jm-md-ubin"><div class="rg3-k-kep">${logoHtml(x.org_id, x.nama, x.logo)}<div><b>${namaOrg(x.org_id, x.nama)}</b><p class="jm-bantu">${esc(L(x.peran))}</p></div></div></div>`).join("")}${p.pelaksana.filter((x) => !(pa?.pelaksana || []).some((y) => x.pihak.toLowerCase().includes(y.nama.toLowerCase()))).map((x) => `<div class="rg3-kartu jm-md-ubin"><div class="rg3-k-kep">${ikon("orang", 22)}<div><b>${esc(x.pihak)}</b><p class="jm-bantu">${esc(L(x.peran))}</p></div></div><span class="rg3-ab">${buktiSy(x)}</span></div>`).join("")}</div>`;
 }

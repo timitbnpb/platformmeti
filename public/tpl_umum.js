@@ -19,7 +19,7 @@ export const tx = (o) => (o && typeof o === "object" ? o[bahasa()] || o.id || ""
 export const src = (id) => (B.tp?.sumber || []).find((s) => s.id === id) || (B.pltu?.sumber || []).find((s) => s.id === id) || (B.pasar?.sumber || []).find((s) => s.id === id) || (B.enb?.sumber || []).find((s) => s.id === id) || null;
 export const buktiS = (id, tingkat) => { const s = src(id); return bukti(tingkat || s?.tingkat_bukti, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || s?.tanggal || "" }); };
 export const sumberLink = (id) => { const s = src(id); return s ? luar(s.url, `${s.penerbit}${s.tahun ? ", " + s.tahun : ""}`) : ""; };
-export const kakiSumber = (ids) => `<div class="tpl-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="tpl-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
+export const kakiSumber = (ids) => `<div class="jm-md-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="jm-md-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
 export const orgBaris = (id) => (B.org?.baris || []).find((b) => b.id === id) || null;
 export const orgSel = (id, nama) => (id ? tautOrg(id, orgBaris(id)?.nama || nama || id) : esc(nama || "-"));
 export const orgLogo = (id) => { const l = orgBaris(id)?.logo; return typeof l === "string" && l.startsWith("/img/") ? l : ""; };

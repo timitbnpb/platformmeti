@@ -10,7 +10,7 @@ export function bagianKapasitas(id) {
   const td = tahapData(id), k = td?.kapasitas || [];
   if (!k.length) return "";
   return ex({ id: `bev-${id}-kap`, ikon: "grafik", topik: t("bev.ey.kap"), judulHtml: esc(t("bev.j.kap")), subHtml: esc(t("bev.s.kap")),
-    isiHtml: `<div class="rg3-kisi">${k.map((x) => `<div class="rg3-kartu bev-ubin"><span class="jm-kh-lbl">${esc(L(x.label))}</span><p class="bev-angka"><b>${esc(num(x.nilai, x.nilai < 10 && x.nilai % 1 ? 1 : 0))}</b><span>${esc(x.satuan)}</span></p><small class="rg3-catat">${esc(t("bev.tahun", { th: x.tahun }))}. ${esc(L(x.catatan))}</small><span class="rg3-ab">${buktiBe(x)}${tautSumber(x.sumber_id)}</span></div>`).join("")}</div>` });
+    isiHtml: `<div class="rg3-kisi">${k.map((x) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(L(x.label))}</span><p class="bev-angka"><b>${esc(num(x.nilai, x.nilai < 10 && x.nilai % 1 ? 1 : 0))}</b><span>${esc(x.satuan)}</span></p><small class="rg3-catat">${esc(t("bev.tahun", { th: x.tahun }))}. ${esc(L(x.catatan))}</small><span class="rg3-ab">${buktiBe(x)}${tautSumber(x.sumber_id)}</span></div>`).join("")}</div>` });
 }
 
 /* ---------- harga ---------- */
@@ -104,7 +104,7 @@ export function bagianKebijakan(id) {
 export function bagianIsu(id) {
   const I = tahapData(id)?.isu || [];
   if (!I.length) return "";
-  const kartu = I.map((i) => `<article class="rg3-kartu bev-isu bev-isu-${esc(i.tingkat)}"><div class="rg3-k-kep"><span class="bev-isu-ik">${ikon(i.tingkat === "tinggi" ? "peringatan" : "info", 20)}</span><span class="rg3-idk"><b>${esc(L(i.judul))}</b></span></div>${chip("bev-it-" + i.tingkat, "", t("bev.it." + i.tingkat))}<p>${esc(L(i.uraian))}</p><span class="rg3-ab">${buktiBe(i)}${tautSumber(i.sumber_id)}${(i.sumber_lain || []).map(tautSumber).join(" ")}</span></article>`).join("");
+  const kartu = I.map((i) => `<article class="rg3-kartu bev-isu bev-isu-${esc(i.tingkat)}"><div class="rg3-k-kep"><span class="jm-md-isu-ik">${ikon(i.tingkat === "tinggi" ? "peringatan" : "info", 20)}</span><span class="rg3-idk"><b>${esc(L(i.judul))}</b></span></div>${chip("jm-md-it-" + i.tingkat, "", t("bev.it." + i.tingkat))}<p>${esc(L(i.uraian))}</p><span class="rg3-ab">${buktiBe(i)}${tautSumber(i.sumber_id)}${(i.sumber_lain || []).map(tautSumber).join(" ")}</span></article>`).join("");
   return ex({ id: `bev-${id}-isu`, ikon: "peringatan", topik: t("bev.ey.isu"), judulHtml: esc(t("bev.j.isu", { n: num(I.length) })), subHtml: esc(t("bev.s.isu")), isiHtml: `<div class="rg3-kisi">${kartu}</div>` });
 }
 export const bagianCelah = (id) => (id === "daur" ? ex({ id: "bev-celah", ikon: "tanya", topik: t("bev.ey.celah"), judulHtml: esc(t("bev.j.celah")), subHtml: esc(t("bev.s.celah")), isiHtml: daftarCelah((X.be?.meta?.celah || []).map(L)) }) : "");

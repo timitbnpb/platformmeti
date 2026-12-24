@@ -5,6 +5,7 @@ import { esc, hantuHtml, rupiah } from "/inti/umum.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisis.js";
 import { t, angka } from "/i18n.js";
 import { ikon, nanti } from "/inti/umum.js";
+import { tabModul } from "/inti/modul.js";
 import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
@@ -27,14 +28,13 @@ const dok = (k) => d.dok[k];
 const pasalHtml = (psl) => psl.map((x) => `${tautan(dok(x.dok).pdf, dok(x.dok).nama)}: ${esc(x.pasal)}`).join("; ");
 
 function ubin() {
-  const top = [...d.provinsi].filter((p) => p.peringkat).sort((a, z) => a.peringkat - z.peringkat)[0], hk = d.hidro_kecil.reduce((s, h) => s + h.mw, 0);
+  const hk = d.hidro_kecil.reduce((s, h) => s + h.mw, 0);
   $("ubin").innerHTML = ubinHtml([
     { ikon: "lokasi", nilai: num(d.nasional.non_pln), label: tt("ubin.nonpln"), href: "#peta" },
     { ikon: "tek-listrik", nilai: num(d.hidro_kecil.length), label: tt("ubin.hidro", { mw: num(hk) }), href: "#hidro", turunan: true },
     { ikon: "orang", nilai: num(d.langkah.length), label: tt("ubin.langkah"), href: "#koperasi" },
     ...(K ? [{ ikon: "peringatan", nilai: `${num(K.baris.filter((r) => r.status !== "hidup").length)}/${num(K.baris.length)}`, label: t("de2.ubin.mati"), href: "#de-sebab" }] : []),
   ]);
-  void top;
 }
 
 async function bagPeta() {
@@ -312,29 +312,35 @@ function pasangKasus() {
   $("deCek").addEventListener("change", (e) => { const c = e.target.closest("[data-cek]"); if (!c) return; DT.cek[c.checked ? "add" : "delete"](c.dataset.cek); nanti(cekK); });
 }
 async function bagKasus() {
-  if (!K) { try { K = await muatData("desa_energi_mandiri.json"); } catch (e) { return; } }
   if (DT.petaObj) { DT.petaObj.remove(); DT.petaObj = null; DT.siap = false; }
   kerangkaKasus(); pasangKasus();
   if (innerWidth >= 1000) { geserPanel($("deLapis"), { kunci: "lapis" }); geserPanel($("dePanel"), { kunci: "panel" }); }
   gambarKasus(); cekK(); bukaPetaK();
 }
 
-async function gambar() {
-  await bagKasus();
+/* tab: tiap bagian digambar saat pertama dibuka; jangkar lama (#peta, #hidro, #koperasi, ...) membuka tabnya */
+const TAB = [
+  { k: "kasus", ikon: "tabel", panel: "de2", hash: ["de-saring", "de-peta", "de-sebab", "de-cek", "de-kasus"], muat: bagKasus },
+  { k: "peta", ikon: "peta", panel: "pnPeta", muat: bagPeta },
+  { k: "hidro", ikon: "air-energi", panel: "pnHidro", muat: async () => bagHidro() },
+  { k: "koperasi", ikon: "orang", panel: "pnKoperasi", hash: ["mandiri", "pembiayaan"], muat: async () => { bagMandiri(); bagKoperasi(); bagPembiayaan(); } },
+  { k: "diesel", ikon: "kalkulator", panel: "pnDiesel", muat: async () => { bagDiesel(); } },
+  { k: "metode", ikon: "metode", panel: "pnMetode", muat: async () => bagMetode() },
+].map((x) => ({ ...x, teks: "de2.tab." + x.k }));
+
+function kepala() {
   ubin();
-  for (const id of ["s-peta", "s-hidro", "s-mandiri", "s-koperasi", "s-diesel", "s-biaya", "s-metode"]) if (!$(id)) $("isi").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
-  bagHidro(); bagMandiri(); bagKoperasi(); bagDiesel(); bagPembiayaan(); bagMetode();
-  await bagPeta();
   document.querySelectorAll("[data-k]").forEach((e) => { e.textContent = tt(e.dataset.k); });
   document.title = tt("judul.halaman");
 }
 
 (async () => {
   await mulaiHalaman();
-  $("isi").innerHTML = hantuHtml(6);
+  $("ubin").innerHTML = hantuHtml(2);
   try { [d] = await Promise.all([muatData("desa_akses.json"), muatTeks("desa")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
-  $("isi").replaceChildren();
-  await gambar();
-  saatBahasa(() => gambar());
-  if (location.hash) $(location.hash.slice(1))?.scrollIntoView();
+  K = await muatData("desa_energi_mandiri.json").catch(() => null);
+  kepala();
+  saatBahasa(() => location.reload());
+  tabModul({ kode: "de2", tab: K ? TAB : TAB.slice(1) });
+  if (!K) $("de2").hidden = true;
 })();

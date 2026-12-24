@@ -203,6 +203,7 @@ async function pasangDas() {
 }
 function pasangLapisan() {
   const il = rapikanPeta(peta);
+  if (peta.getSource("ae")) return; // gaya lama masih terpasang (ganti bahasa)
   peta.addSource("ae", { type: "geojson", data: fitur(terpilih()) });
   peta.addLayer({ id: "ae-titik", type: "circle", source: "ae", paint: {
     "circle-color": ["match", ["get", "k"], ...KELAS.flatMap((k) => [k, warna(WARNA[k])]), warna("--ink2")], "circle-radius": RAD,

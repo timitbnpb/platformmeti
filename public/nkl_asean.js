@@ -15,7 +15,7 @@ function tabNegara() {
     { label: t("nkl.a.ukuran"), num: true, v: (n) => n.ukuran_mw, f: (n) => `<b>${esc(num(n.ukuran_mw, 0))}</b> <small>MW</small>` },
     { label: t("nkl.c.status"), v: (n) => n.status, f: (n) => pil("nkl.st.", n.status) },
     { label: t("nkl.c.uraian"), v: (n) => tx(n.ket), f: (n) => `<span class="rg3-teks">${esc(tx(n.ket))}</span>` },
-    { label: t("nkl.c.bukti"), v: (n) => n.tingkat_bukti, f: (n) => `${buktiS(n.sumber_id, n.tingkat_bukti)}<span class="nkl-sumber">${idSumber(n).filter(Boolean).slice(0, 2).map(sumberLink).join("")}</span>` },
+    { label: t("nkl.c.bukti"), v: (n) => n.tingkat_bukti, f: (n) => `${buktiS(n.sumber_id, n.tingkat_bukti)}<span class="jm-md-sumber">${idSumber(n).filter(Boolean).slice(0, 2).map(sumberLink).join("")}</span>` },
   ], baris: B.nk.asean.negara });
 }
 function tabBanding() {

@@ -30,7 +30,7 @@ function grafik() {
 export function mulai(el) {
   if (!B.hd || !B.pt) { el.innerHTML = kosongTab("hdr.kosong"); return; }
   const P = proyekHidro(), per = urut().map((s) => [s, P.filter((p) => p.status === s)]).filter(([, a]) => a.length);
-  const ubin = per.map(([s, a]) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("air-energi", 22)}<b>${esc(t("hdr.st." + s))}</b></div><p class="hdr-angka">${esc(num(jumlahMw(a), 0))} <small>MW</small></p><p class="jm-bantu">${esc(t("hdr.p.n", { n: a.length }))}</p></div>`).join("");
+  const ubin = per.map(([s, a]) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("air-energi", 22)}<b>${esc(t("hdr.st." + s))}</b></div><p class="jm-md-angka">${esc(num(jumlahMw(a), 0))} <small>MW</small></p><p class="jm-bantu">${esc(t("hdr.p.n", { n: a.length }))}</p></div>`).join("");
   const opsiSt = [["", t("hdr.semua"), P.length], ...per.map(([s, a]) => [s, t("hdr.st." + s), a.length])];
   const opsiKl = [["", t("hdr.semua"), P.length], ...["besar", "mini", "x"].map((k) => [k, t("hdr.kelas." + k), P.filter((p) => p.kelas === k).length])].filter((o) => o[2] > 0);
   const chips = (nama, opsi, cur, label) => `<div class="rg3-chips" role="group" aria-label="${esc(label)}">${opsi.map(([k, l, n]) => `<button type="button" class="rg3-chip rg3-chipb" data-${nama}="${esc(k)}" aria-pressed="${cur === k}"><span>${esc(l)}</span> <i>${n}</i></button>`).join("")}</div>`;

@@ -12,7 +12,7 @@ function tabSorot() {
     { label: t("nkl.c.status"), v: (x) => x.status, f: (x) => pil("nkl.st.", x.status) },
     { label: t("nkl.c.pihak"), v: (x) => x.pihak.join(), f: (x) => (x.pihak.length ? x.pihak.map((p) => `<span class="jm-pil">${esc(p)}</span>`).join(" ") : "-") },
     { label: t("nkl.c.uraian"), v: (x) => tx(x.ket), f: (x) => `<span class="rg3-teks">${esc(tx(x.ket))}</span>` },
-    { label: t("nkl.c.bukti"), v: (x) => x.tingkat_bukti, f: (x) => `${buktiS(x.sumber_id, x.tingkat_bukti)}<span class="nkl-sumber">${idSumber(x).filter(Boolean).slice(0, 2).map(sumberLink).join("")}</span>` },
+    { label: t("nkl.c.bukti"), v: (x) => x.tingkat_bukti, f: (x) => `${buktiS(x.sumber_id, x.tingkat_bukti)}<span class="jm-md-sumber">${idSumber(x).filter(Boolean).slice(0, 2).map(sumberLink).join("")}</span>` },
   ], baris });
   siapTautan("provinsi").then(() => naikkan(el));
 }

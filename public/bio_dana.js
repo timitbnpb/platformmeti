@@ -23,7 +23,7 @@ export function mulai(el) {
   const D = B.bio.dana, tr = D.tarif[0];
   el.innerHTML = [
     ex({ id: "bn-f-tarif", ikon: "palu", topik: t("bn.df.ey.tarif"), judulHtml: esc(t("bn.df.j.tarif", { n: num(tr.cpo_persen) })), subHtml: esc(t("bn.df.s.tarif")),
-      isiHtml: `<div class="rg3-kisi"><div class="rg3-kartu"><div class="rg3-k-kep">${ikon("tag", 22)}<b class="bn-angka">${esc(num(tr.sebelum_persen, 1))}% > ${esc(num(tr.cpo_persen))}%</b></div><p>${esc(t("bn.df.berlaku", { tgl: tr.berlaku, dasar: tr.dasar }))}</p><p class="jm-bantu">${esc(tx(tr.ket))}</p>${buktiS(tr.sumber_id, tr.tingkat_bukti)}</div></div>`, kakiHtml: kakiSumber([tr.sumber_id]) }),
+      isiHtml: `<div class="rg3-kisi"><div class="rg3-kartu"><div class="rg3-k-kep">${ikon("tag", 22)}<b class="jm-md-angka">${esc(num(tr.sebelum_persen, 1))}% > ${esc(num(tr.cpo_persen))}%</b></div><p>${esc(t("bn.df.berlaku", { tgl: tr.berlaku, dasar: tr.dasar }))}</p><p class="jm-bantu">${esc(tx(tr.ket))}</p>${buktiS(tr.sumber_id, tr.tingkat_bukti)}</div></div>`, kakiHtml: kakiSumber([tr.sumber_id]) }),
     ex({ id: "bn-f-terima", ikon: "grafik", topik: t("bn.df.ey.terima"), judulHtml: esc(t("bn.df.j.terima")), subHtml: esc(t("bn.df.s.terima")), isiHtml: `<div id="bn-f-l"></div><div id="bn-f-g" class="ih-bagan"></div>${catatan("bn.df.n.terima")}`, kakiHtml: kakiSumber(D.penerimaan.map((x) => x.sumber_id)) }),
     ex({ id: "bn-f-butuh", ikon: "kartu", topik: t("bn.df.ey.butuh"), judulHtml: esc(t("bn.df.j.butuh")), subHtml: esc(t("bn.df.s.butuh")), isiHtml: `<div id="bn-f-tab"></div>`, kakiHtml: kakiSumber(D.kebutuhan.map((x) => x.sumber_id)) }),
     ex({ id: "bn-f-reg", ikon: "regulasi", topik: t("bn.df.ey.reg"), judulHtml: esc(t("bn.df.j.reg")), subHtml: esc(t("bn.df.s.reg")),

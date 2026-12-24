@@ -4,13 +4,13 @@ import { B, t, ex, num, esc, ikon, tx, buktiS, butir, kakiSumber, tabel, kosongT
 function peta() {
   const kartu = (p) => {
     const nama = p.nama || orgNama(p.org_id);
-    return `<article class="nkl-pemain"><header class="nkl-pemain-k">${orgLogoSel(p.org_id, nama)}<p>${p.peran.map((r) => `<span class="jm-pil">${esc(t("nkl.peran." + r))}</span>`).join(" ")}</p></header>
-      <ul class="nkl-daftar">${p.fakta.map((f) => `<li>${ikon("info", 16)}<div><p>${esc(tx(f.teks))}</p>${buktiS(f.sumber_id, f.tingkat_bukti)}</div></li>`).join("")}</ul></article>`;
+    return `<article class="jm-md-pemain"><header class="nkl-pemain-k">${orgLogoSel(p.org_id, nama)}<p>${p.peran.map((r) => `<span class="jm-pil">${esc(t("nkl.peran." + r))}</span>`).join(" ")}</p></header>
+      <ul class="jm-md-daftar">${p.fakta.map((f) => `<li>${ikon("info", 16)}<div><p>${esc(tx(f.teks))}</p>${buktiS(f.sumber_id, f.tingkat_bukti)}</div></li>`).join("")}</ul></article>`;
   };
   return `<div class="nkl-pemain-kisi">${B.nk.lembaga.peta.map(kartu).join("")}</div>`;
 }
 const langkah = () => `<ol class="nkl-langkah">${B.nk.lembaga.tahap_izin.map((x, i) => `<li><span class="nkl-no" aria-hidden="true">${i + 1}</span><div><b>${esc(t("nkl.l.th." + x.k))}</b><p>${esc(tx(x.teks))}</p>${buktiS(x.sumber_id, x.tingkat_bukti)}</div></li>`).join("")}</ol>`;
-const kerja = () => `<ul class="nkl-daftar">${B.nk.lembaga.kerja_sama.map((x) => `<li>${ikon("tautan", 18)}<div><p><span class="rg3-neg">${bendera(x.iso2, 18)}<span>${esc(namaNegara(x.iso2))}</span></span></p><p>${esc(tx(x.teks))}</p>${buktiS(x.sumber_id, x.tingkat_bukti)}</div></li>`).join("")}</ul>`;
+const kerja = () => `<ul class="jm-md-daftar">${B.nk.lembaga.kerja_sama.map((x) => `<li>${ikon("tautan", 18)}<div><p><span class="rg3-neg">${bendera(x.iso2, 18)}<span>${esc(namaNegara(x.iso2))}</span></span></p><p>${esc(tx(x.teks))}</p>${buktiS(x.sumber_id, x.tingkat_bukti)}</div></li>`).join("")}</ul>`;
 function tabReg() {
   const el = document.getElementById("nkl-l-reg"); if (!el) return;
   tabel(el, { satuan: "nkl.u.reg", per: 8, urutAwal: 2, menurun: true, kolom: [

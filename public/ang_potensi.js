@@ -6,7 +6,7 @@ import { pasangAngkaLain } from "/inti/komponen.js";
 
 /* bs (G45-406): id besaran di registri rekonsiliasi (kapasitas-<taksonomi>-<tahun>); tautan "ada angka lain" hanya muncul bila besarannya terdaftar dengan dua sumber atau lebih */
 function kartu(ik, judul, nilai, satuan, ket, sid, tb, bs = "") {
-  return `<div class="rg3-kartu"${bs ? ` data-besaran="${esc(bs)}"` : ""}><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="ang-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
+  return `<div class="rg3-kartu"${bs ? ` data-besaran="${esc(bs)}"` : ""}><div class="rg3-k-kep">${ikon(ik, 22)}<b>${esc(judul)}</b></div><p class="jm-md-angka">${esc(nilai)} <small>${esc(satuan)}</small></p><p class="jm-bantu">${esc(ket)}</p>${buktiS(sid, tb)}</div>`;
 }
 function angka() {
   const P = B.ang.potensi, d = P.darat_gw, l = P.lepas_gw, w = P.lepas_wb_gw, terp = P.terpasang_mw[0];

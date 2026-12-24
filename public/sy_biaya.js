@@ -26,7 +26,7 @@ function lama() {
   if (!b?.total) return "";
   const urut = Object.entries(b.total);
   return ex({ id: "sur-c-lama", ikon: "linimasa", topik: t("sur.bi.ey.lama"), judulHtml: esc(t("sur.bi.j.lama")), subHtml: esc(t("sur.bi.s.lama")),
-    isiHtml: `<div class="rg3-kisi">${urut.map(([k, [a, z]]) => `<div class="rg3-kartu sur-ubin"><span class="jm-kh-lbl">${esc(L(sk.get(k)?.l) || k)}</span><p class="sur-angka"><b>${esc(num(a))} - ${esc(num(z))}</b><span>${esc(t("sur.u.bulan"))}</span></p><span class="rg3-ab">${bukti("hipotesis", { sumber: "METI", cara: t("sur.bi.cara_lama") })}</span></div>`).join("")}</div>${catatan("sur.bi.n.lama")}<p class="jm-bantu"><a class="rg3-tautan" href="/surya?tab=dasar#bab-43">${esc(t("sur.bi.ke_bab43"))}</a></p>` });
+    isiHtml: `<div class="rg3-kisi">${urut.map(([k, [a, z]]) => `<div class="rg3-kartu jm-md-ubin"><span class="jm-kh-lbl">${esc(L(sk.get(k)?.l) || k)}</span><p class="sur-angka"><b>${esc(num(a))} - ${esc(num(z))}</b><span>${esc(t("sur.u.bulan"))}</span></p><span class="rg3-ab">${bukti("hipotesis", { sumber: "METI", cara: t("sur.bi.cara_lama") })}</span></div>`).join("")}</div>${catatan("sur.bi.n.lama")}<p class="jm-bantu"><a class="rg3-tautan" href="/surya?tab=dasar#bab-43">${esc(t("sur.bi.ke_bab43"))}</a></p>` });
 }
 function model() {
   const m = X.topikSurya?.bab?.["44"]?.models; if (!m?.length) return "";

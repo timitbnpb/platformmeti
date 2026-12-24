@@ -28,7 +28,7 @@ function tabPemasok() {
     { label: t("swe.c.negara"), v: (b) => b.negara, f: (b) => bendNeg(b.negara) },
     { label: t("swe.c.teknologi"), v: (b) => (b.teknologi || []).join(), f: (b) => chipList(b.teknologi, "swe.tek.") },
     { label: t("swe.c.komponen"), v: (b) => (b.komponen || []).join(), f: (b) => chipList(b.komponen, "swe.komp.") },
-    { label: t("swe.c.proyek_id"), num: true, v: (b) => (b.indonesia || []).length, f: (b) => ((b.indonesia || []).length ? `<ul class="swe-mini">${b.indonesia.map((x) => `<li>${tautProyek(x.proyek_id, x.proyek)}</li>`).join("")}</ul>` : `<span class="jm-bantu">${esc(t("swe.belum_ada"))}</span>`) },
+    { label: t("swe.c.proyek_id"), num: true, v: (b) => (b.indonesia || []).length, f: (b) => ((b.indonesia || []).length ? `<ul class="jm-md-mini">${b.indonesia.map((x) => `<li>${tautProyek(x.proyek_id, x.proyek)}</li>`).join("")}</ul>` : `<span class="jm-bantu">${esc(t("swe.belum_ada"))}</span>`) },
     { label: t("swe.c.situs"), v: () => "", f: (b) => luar(b.situs, t("swe.situs")) },
   ], baris: B.wte.baris });
   siapTautan("org", "proyek").then(() => naikkan(el));
@@ -39,7 +39,7 @@ export function mulai(el) {
   el.innerHTML = [
     ex({ id: "swe-p-negara", ikon: "globe", topik: t("swe.p.ey.negara"), judulHtml: esc(t("swe.p.j.negara", { n: B.wte.baris.length, k: N.length })), subHtml: esc(t("swe.p.s.negara")), isiHtml: `<div id="swe-p-gr"></div><div id="swe-p-neg"></div>${catatan("swe.p.n.negara")}`, kakiHtml: kakiSumber(["teknologi", "bisnis-asing", "katadata-85"]) }),
     ex({ id: "swe-p-pem", ikon: "pabrik", topik: t("swe.p.ey.pem"), judulHtml: esc(t("swe.p.j.pem", { n: B.wte.baris.length })), subHtml: esc(t("swe.p.s.pem")), isiHtml: `<div id="swe-p-tab"></div>${catatan("swe.p.n.pem")}` }),
-    ex({ id: "swe-p-kait", ikon: "info", topik: t("swe.p.ey.kait"), judulHtml: esc(t("swe.p.j.kait")), subHtml: esc(t("swe.p.s.kait")), isiHtml: `<ul class="swe-daftar">${butir}</ul><p class="jm-bantu ih-catatan">${esc(B.wte.alur_impor?.catatan || "")}</p>${daftarCelah([B.sw.celah[5]])}`, kakiHtml: kakiSumber(B.sw.pemasok.butir.map((x) => x.sumber_id)) }),
+    ex({ id: "swe-p-kait", ikon: "info", topik: t("swe.p.ey.kait"), judulHtml: esc(t("swe.p.j.kait")), subHtml: esc(t("swe.p.s.kait")), isiHtml: `<ul class="jm-md-daftar">${butir}</ul><p class="jm-bantu ih-catatan">${esc(B.wte.alur_impor?.catatan || "")}</p>${daftarCelah([B.sw.celah[5]])}`, kakiHtml: kakiSumber(B.sw.pemasok.butir.map((x) => x.sumber_id)) }),
   ].join("");
   grafik(); tabNegara(); tabPemasok();
   siapTautan("org").then(() => naikkan(el));

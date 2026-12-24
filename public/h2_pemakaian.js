@@ -11,7 +11,7 @@ function alokasi() {
 }
 export function mulai(el) {
   const P = H.h2.pemakaian, ulu = enbBaris("h2-ulubelu");
-  const kartu = P.map((s) => `<div class="rg3-kartu h2-kartu"><div class="h2-kartu-kep">${ikon(s.ikon, 22)}<div><h3 class="jm-h3">${esc(t("h2.m.k." + s.k))}</h3><p class="h2-angka">${esc(tx(s.angka))}</p></div></div><p>${esc(tx(s.ket))}</p><div>${orgDaftar(s.org)}</div><p>${bukti(s.tingkat_bukti, { sumber: (H.h2.sumber.find((x) => x.id === s.sumber_ids[0]) || {}).penerbit || "", tanggal: "2026-11-08" })}</p>${kakiSumber(s.sumber_ids)}</div>`).join("");
+  const kartu = P.map((s) => `<div class="rg3-kartu h2-kartu"><div class="h2-kartu-kep">${ikon(s.ikon, 22)}<div><h3 class="jm-h3">${esc(t("h2.m.k." + s.k))}</h3><p class="jm-md-angka">${esc(tx(s.angka))}</p></div></div><p>${esc(tx(s.ket))}</p><div>${orgDaftar(s.org)}</div><p>${bukti(s.tingkat_bukti, { sumber: (H.h2.sumber.find((x) => x.id === s.sumber_ids[0]) || {}).penerbit || "", tanggal: "2026-11-08" })}</p>${kakiSumber(s.sumber_ids)}</div>`).join("");
   el.innerHTML = [
     ex({ id: "h2-m-kx", ikon: "mobil", topik: t("h2.m.ey.k"), judulHtml: esc(t("h2.m.j.k")), subHtml: esc(t("h2.m.s.k")), isiHtml: `<div class="rg3-kisi">${kartu}</div>${catatan("h2.m.n.k")}` }),
     ex({ id: "h2-m-gx", ikon: "grafik", topik: t("h2.m.ey.g"), judulHtml: esc(t("h2.m.j.g")), subHtml: esc(t("h2.m.s.g")), isiHtml: `<div id="h2-m-g-l"></div><div id="h2-m-g" class="ih-bagan"></div>${catatan("h2.m.n.g")}`, kakiHtml: kakiSumber(["hrs", "bisnis-hrs"]) }),

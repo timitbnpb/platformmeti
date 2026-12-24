@@ -19,7 +19,7 @@ function tabProyek() {
 export function mulai(el) {
   if (!B.pb || !B.pt) { el.innerHTML = kosongTab("pbm.kosong"); return; }
   const P = proyekPB(), per = urut().map((s) => [s, P.filter((p) => p.status === s)]).filter(([, a]) => a.length);
-  const ubin = per.map(([s, a]) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("tek-panas", 22)}<b>${esc(t("pbm.st." + s))}</b></div><p class="pbm-angka">${esc(num(jumlahMw(a), 0))} <small>MW</small></p><p class="jm-bantu">${esc(t("pbm.p.n", { n: a.length }))}</p></div>`).join("");
+  const ubin = per.map(([s, a]) => `<div class="rg3-kartu"><div class="rg3-k-kep">${ikon("tek-panas", 22)}<b>${esc(t("pbm.st." + s))}</b></div><p class="jm-md-angka">${esc(num(jumlahMw(a), 0))} <small>MW</small></p><p class="jm-bantu">${esc(t("pbm.p.n", { n: a.length }))}</p></div>`).join("");
   const opsi = [["", t("pbm.semua"), P.length], ...per.map(([s, a]) => [s, t("pbm.st." + s), a.length])];
   el.innerHTML = [
     ex({ id: "pbm-p-ringkas", ikon: "petir", topik: t("pbm.p.ey.ringkas"), judulHtml: esc(t("pbm.p.j.ringkas", { n: P.length, mw: num(jumlahMw(P), 0) })), subHtml: esc(t("pbm.p.s.ringkas")), isiHtml: `<div class="rg3-kisi">${ubin}</div>`, kakiHtml: kakiSumber(["ruptl"]) }),

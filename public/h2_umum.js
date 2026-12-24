@@ -20,7 +20,7 @@ export const src = (id) => (H.h2?.sumber || []).find((s) => s.id === id) || null
 /** Lencana bukti satu butir: tingkat = tingkat butir, sumber = penerbit. */
 export const buktiS = (id, tingkat) => { const s = src(id); return bukti(tingkat || s?.tingkat_bukti, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "" }); };
 export const sumberLink = (id) => { const s = src(id); return s ? luar(s.url, `${s.penerbit}, ${s.tahun}`) : ""; };
-export const kakiSumber = (ids) => `<div class="h2-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="h2-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
+export const kakiSumber = (ids) => `<div class="jm-md-kaki">${[...new Set(ids.filter(Boolean))].map((i) => `<span class="jm-md-sumber">${sumberLink(i)}</span>`).join("")}</div>`;
 export const orgBaris = (id) => (H.org?.baris || []).find((b) => b.id === id) || null;
 export const orgNama = (id) => orgBaris(id)?.nama || id;
 export const orgSel = (id) => `<span class="h2-org">${logoHtml(id, orgNama(id), orgBaris(id)?.logo, "rg3-lg rg3-lg-k")}${tautOrg(id, orgNama(id))}</span>`;

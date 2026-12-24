@@ -35,57 +35,21 @@ Bila dua sumber bertentangan: DS menang atas R5 (riset), R5 menang atas Asal unt
 
 Berkas: `public/inti/tema.css`, dipasang SEBELUM `gaya.css` dan `jm.css`. Tidak ada hex di berkas CSS lain (gerbang `gerbang-token-meti`, kecuali logo SVG dan `theme-color`).
 
-```css
-:root{
-  /* palet inti METI, sama di dua tema */
-  --meti-navy:#122B4A; --meti-petrol:#155B79; --meti-teal:#0A896A;
-  --meti-cyan:#65C7EC; --meti-lime:#B9D75A; --meti-cloud:#F3F7FB; --meti-oranye:#C55A11;
+Nilai tidak disalin ke sini; `tema.css` satu-satunya sumber. Palet hijau METI dari logo (KEPUTUSAN E-08), bukan navy.
 
-  --paper:#FFFFFF;        /* latar halaman */
-  --surface:#F3F7FB;      /* Cloud White: kotak lembut, kolom pertama tabel */
-  --card:#FFFFFF;
-  --soft-biru:#E3F4FB;    /* catatan, insight, zebra */
-  --soft-hijau:#E3F2EC;   /* output, status baik */
-  --line:#D5DEE8;         /* garis kartu (dekoratif) */
-  --line-cell:#DCE6EF;    /* garis sel tabel */
-  --line-ctl:#6F7F90;     /* batas input dan kontrol, 4,11:1 */
-  --ink:#0B1726;          /* isi dan angka */
-  --ink2:#4A5A6B;         /* sekunder */
-  --head:#122B4A;         /* judul */
-  --brand:#122B4A;        /* kepala situs, kartu hero, segmen aktif */
-  --brand2:#155B79;       /* header tabel, struktur */
-  --accent:#07705A;       /* tautan, tombol utama, teks teal (6,04:1) */
-  --accent-isi:#0A896A;   /* isian ikon, tag, grafik; BUKAN teks */
-  --on-accent:#FFFFFF;
-  --data1:#122B4A; --data2:#0A896A; --data3:#65C7EC; --data4:#B9D75A; --data5:#155B79; /* seri grafik, urutan tetap */
-  --sorot:#B9D75A;        /* lime: nomor, highlight, 5 sampai 10 persen luas */
-  --ok:#066B52; --warn:#A8480A; --bad:#B3261E; --info:#155B79;
-  --ok-bg:#E3F2EC; --warn-bg:#FBEBDD; --bad-bg:#FBE7E5; --info-bg:#E3F4FB;
-  --fokus:#155B79;
-  --shadow:0 2px 14px rgb(18 43 74/.08); --shadow-lg:0 8px 28px rgb(18 43 74/.16);
-  --pendar:0 0 0 1px rgb(101 199 236/.35),0 8px 28px rgb(101 199 236/.18);
-  --r:14px; --r-sm:10px; --r-lg:16px; --r-pil:999px;
-  --top:60px; --maks:1240px; --gut:20px; --gap:12px; --target:44px;
-  --display:"Poppins",system-ui,sans-serif;
-  --font:"Inter",Arial,system-ui,sans-serif;
-  color-scheme:light;
-}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){ /* isi sama persis dengan blok data-theme="dark" */ }}
-:root[data-theme="dark"]{
-  --paper:#0C1D33; --surface:#122B4A; --card:#122B4A;
-  --soft-biru:#163456; --soft-hijau:#10382F;
-  --line:#25405F; --line-cell:#25405F; --line-ctl:#6E88A3;
-  --ink:#EAF1F8; --ink2:#A9BBCD; --head:#FFFFFF;
-  --brand:#0A1830; --brand2:#1B4F6E;
-  --accent:#3FC9A2; --accent-isi:#0A896A; --on-accent:#0C1D33;
-  --data1:#65C7EC; --data2:#3FC9A2; --data3:#B9D75A; --data4:#9FB3C6; --data5:#2C7FA3;
-  --ok:#3FC9A2; --warn:#F2955A; --bad:#FF8A80; --info:#65C7EC;
-  --ok-bg:#10382F; --warn-bg:#3A2616; --bad-bg:#3A1B19; --info-bg:#163456;
-  --fokus:#65C7EC;
-  --shadow:0 2px 14px rgb(0 0 0/.35); --shadow-lg:0 8px 28px rgb(0 0 0/.5);
-  color-scheme:dark;
-}
-```
+| Kelompok | Token |
+| --- | --- |
+| Permukaan | `--paper`, `--surface`, `--card`, `--soft-biru`, `--soft-hijau`, `--akun-isi`, `--akun-krem`, `--akun-biru` |
+| Garis | `--line` (kartu), `--line-cell` (sel tabel), `--line-ctl` (input dan kontrol) |
+| Teks | `--ink`, `--ink2`, `--head`, `--on-accent`, `--on-brand` |
+| Merek | `--brand`, `--brand2`, `--accent` (teks dan tautan), `--accent-isi` (isian, bukan teks), `--sorot` |
+| Status | `--ok`, `--warn`, `--bad`, `--info` beserta `-bg` |
+| Grafik dan topik | `--data1` sampai `--data5`, `--tp-*` (satu warna per teknologi) |
+| Bentuk | `--r`, `--r-sm`, `--r-lg`, `--r-pil`, `--shadow`, `--shadow-lg`, `--fokus` |
+| Ukuran | `--maks` 1600px, `--gut` 16/24/32px, `--gap` 12px, `--target` 44px |
+| Huruf | `--display`, `--font` (keduanya Inter), skala `--t-*`, `--lh-*` |
+
+Breakpoint baku: 480, 600, 640, 768, 900, 1000, 1100, 1200 (max-width memakai angka kurang satu).
 
 Aturan token:
 1. Dua blok gelap (`@media` dan `[data-theme="dark"]`) wajib identik; gerbang `gerbang-tema-kembar` membandingkannya.
@@ -583,6 +547,18 @@ Urutan bagian (selaras JM-E03): kepala (logo bundar, nama, nama badan hukum, pil
 - Kolom kontak hanya dirender bila peran berhak (KEAMANAN-PRIVASI §1); peran lain tidak menerima datanya dari server, bukan disembunyikan di klien.
 - Memuat: kerangka bertahap per bagian. Kosong: bagian yang tak punya isi dibuang (bukan kartu kosong). Galat: kartu galat di dalam laci.
 - Gelap: token. 390 px: lembar bawah penuh lebar dengan pegangan tarik, tombol Tutup 44px.
+
+### 6.18 Kerangka modul energi (`/inti/modul.js`, `/inti/modul.css`)
+
+Dipakai 13 halaman energi (KEPUTUSAN E-10): surya, angin, hidro, panas bumi, bioenergi, sampah energi, hidrogen, nuklir, baterai EV, gas, transisi PLTU, akses energi, desa energi.
+
+- API: `halamanModul({kode, muat, kosong, kepala, tab})`; halaman yang memuat datanya sendiri memakai `kepalaModul({lead, ubin})` dan `tabModul({kode, tab})`. Pembantu `num`, `urlGet`, `kosong`, `bukti` diekspor dari sini.
+- Kepala `.jm-kh.jm-md-kepala`: judul, satu kalimat, tiga sampai empat angka sebaris; sekitar 150px di 1440.
+- Tab `#jmdTab`: satu baris, digeser bila tidak muat, `?tab=`, panah, Home, End. Tanda aktif seketika, isi lewat `nanti()`.
+- Blok bersama `.jm-md-*`: angka, daftar, isu, pemain, garis waktu, peta pin, kaki sumber. Aturan khusus modul tetap di CSS modulnya.
+- Tabel `.jm-tabel` menjadi kartu di bawah 768px: label kolom kiri, isi kolom kanan.
+- Grafik `/grafik.js` digambar selebar wadah, teks minimal 12px, label panjang di atas batang, `status` baris berwarna sama dengan pin peta.
+- Utang CSS dijaga `tests/seragam.json` dan `tests/seragam.test.mjs`: batas hanya boleh turun.
 
 ## 7. Kalimat antarmuka
 

@@ -17,13 +17,14 @@
 <link rel="stylesheet" href="/info.css">
 <link rel="stylesheet" href="/proyek_besar.css">
 <link rel="stylesheet" href="/pelacak-proyek.css">
+<link rel="stylesheet" href="/inti/modul.css">
 <link rel="stylesheet" href="/desa-energi.css">
 <script src="/tema.js"></script>
 </head>
 <body>
 <header class="top" id="kepala"></header>
 <main class="jm-halaman jm-wadah jm-an">
-<section class="jm-kh" aria-labelledby="judul">
+<section class="jm-kh jm-md-kepala" aria-labelledby="judul">
   <div class="jm-kh-teks">
     <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-lokasi"/></svg><span data-k="kh.ey">Desa dan akses energi</span></p>
     <h1 id="judul" data-k="kh.judul">Desa dan akses energi</h1>
@@ -31,8 +32,15 @@
   </div>
   <div class="jm-kh-ubin" id="ubin" aria-live="polite"></div>
 </section>
+<div id="jmdTab"></div>
 <div id="de2" class="jm-pt2 jm-de2"></div>
-<div id="isi" class="inf-isi"></div>
+<div id="isi" class="inf-isi">
+  <div id="pnPeta" hidden><div id="s-peta"></div></div>
+  <div id="pnHidro" hidden><div id="s-hidro"></div></div>
+  <div id="pnKoperasi" hidden><div id="s-mandiri"></div><div id="s-koperasi"></div><div id="s-biaya"></div></div>
+  <div id="pnDiesel" hidden><div id="s-diesel"></div></div>
+  <div id="pnMetode" hidden><div id="s-metode"></div></div>
+</div>
 </main>
 <footer class="jm-kaki" id="kaki"></footer>
 <script type="module" src="/desa-energi.js"></script>
