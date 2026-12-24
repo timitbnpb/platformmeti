@@ -1,10 +1,12 @@
 // Rapor "Kondisi EBT Indonesia" bulanan dan tahunan -> public/data/rapor/<YYYY-MM>.json, <YYYY>.json, indeks.json.
 // Pakai: node scripts/pipa/rapor_bulanan.mjs [--tanggal=YYYY-MM-DD]   (tanggal beku dari masukan, bukan jam)
+// --triwulan: hanya menulis rapor triwulanan (<YYYY>-T<n>.json) dan daftarnya di indeks.json; rapor bulanan/tahunan yang sudah beku tidak disentuh.
 // Angka hanya dari berkas yang ada (proyek, berita, regulasi, tender, pendanaan_internasional). Tidak ada data = null + alasan, bukan tebakan.
 // Keterbatasan data: COD proyek hanya per tahun (bukan bulan), sehingga MW baru hanya ada di rapor tahunan; berita hanya sejak Juli 2026.
 import fs from 'node:fs';
 import path from 'node:path';
 import { AKAR, TANGGAL, tulis } from './_panen_umum.mjs';
+import { triwulan, triwulanAda } from '../../public/rapor_triwulan_hitung.js';
 
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data', f), 'utf-8'));
 const NAMA_UMUM = /status pengembang menurut RUPTL/i; // IPP / SH-PLN bukan perusahaan
@@ -93,11 +95,30 @@ export function periodeAda(D) {
   return { bulanan: [...bulan].sort().reverse(), tahunan: [...tahun].sort().reverse() };
 }
 
+export function dataTriwulan() {
+  return { target: baca('target.json'), capaian: baca('target_realisasi.json'), ember: baca('ember_bulanan.json'), peristiwa: baca('peristiwa_ebt.json'), proyek: baca('proyek_peristiwa.json'),
+    lelang: baca('lelang.json'), tender: baca('tender.json'), regulasi: baca('regulasi.json'), dana: baca('pendanaan_internasional.json') };
+}
+
+function tulisTriwulan(dir) {
+  const D = dataTriwulan(), daftar = triwulanAda(TANGGAL);
+  for (const p of daftar) tulis(path.join(dir, p + '.json'), triwulan(p, D, TANGGAL));
+  return daftar;
+}
+
 if (process.argv[1] === new URL(import.meta.url).pathname) {
-  const D = { proyek: baca('proyek.json').baris, berita: baca('berita.json').baris, regulasi: baca('regulasi.json').baris, tender: baca('tender.json').baris, pendanaan: baca('pendanaan_internasional.json').baris };
-  const { bulanan, tahunan } = periodeAda(D), dir = path.join(AKAR, 'public/data/rapor');
-  for (const p of bulanan) tulis(path.join(dir, p + '.json'), rapor('bulanan', p, D));
-  for (const p of tahunan) tulis(path.join(dir, p + '.json'), rapor('tahunan', p, D));
-  tulis(path.join(dir, 'indeks.json'), { dibangun_pada: TANGGAL, bulanan, tahunan });
-  console.log('rapor:', bulanan.length, 'bulanan,', tahunan.length, 'tahunan');
+  const dir = path.join(AKAR, 'public/data/rapor');
+  if (process.argv.includes('--triwulan')) {
+    const triwulanan = tulisTriwulan(dir);
+    tulis(path.join(dir, 'indeks.json'), { ...baca('rapor/indeks.json'), triwulanan });
+    console.log('rapor:', triwulanan.length, 'triwulanan');
+  } else {
+    const D = { proyek: baca('proyek.json').baris, berita: baca('berita.json').baris, regulasi: baca('regulasi.json').baris, tender: baca('tender.json').baris, pendanaan: baca('pendanaan_internasional.json').baris };
+    const { bulanan, tahunan } = periodeAda(D);
+    for (const p of bulanan) tulis(path.join(dir, p + '.json'), rapor('bulanan', p, D));
+    for (const p of tahunan) tulis(path.join(dir, p + '.json'), rapor('tahunan', p, D));
+    const triwulanan = tulisTriwulan(dir);
+    tulis(path.join(dir, 'indeks.json'), { dibangun_pada: TANGGAL, bulanan, tahunan, triwulanan });
+    console.log('rapor:', bulanan.length, 'bulanan,', tahunan.length, 'tahunan,', triwulanan.length, 'triwulanan');
+  }
 }

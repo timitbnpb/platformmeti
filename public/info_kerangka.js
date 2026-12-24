@@ -8,6 +8,7 @@ import { exHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { temuanHtml, sumberLipat, pil } from "/analisis.js";
 import { estPil } from "/inti/bukti.js";
+import { jagaFokus } from "/sistem_umum.js";
 
 let kamus = { id: {}, en: {} };
 export async function muatTeks(nama) {
@@ -23,8 +24,9 @@ export function tt(k, p) {
 export const L = (o) => (o && typeof o === "object" ? o[bahasaData()] ?? o.id ?? "" : o ?? "");
 export const num = (v, d = 0) => angka(v, { desimal: d });
 export const tgl = (s) => tanggal(s);
-export const url = (u) => (/^https:\/\//.test(u || "") ? u : null);
-export const tautan = (u, teks) => (url(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(teks)}</a>` : esc(teks));
+/* https, atau jalur internal ("/x", bukan "//", "/\", atau berisi karakter kendali yang dibuang peramban) */
+export const url = (u) => (/^(https:\/\/|\/(?![/\\])[^\x00-\x1f]*$)/.test(u || "") ? u : null);
+export const tautan = (u, teks) => (url(u) ? `<a href="${esc(u)}"${u.startsWith("/") ? "" : ' target="_blank" rel="noopener noreferrer"'}>${esc(teks)}</a>` : esc(teks));
 export const labelPil = (k, jenis = "warn") => `<span class="jm-pil jm-pil-${jenis}">${esc(tt(k))}</span>`;
 export { estPil };
 
@@ -36,7 +38,10 @@ export const catatan = (teks) => `<p class="jm-bantu inf-cat">${esc(teks)}</p>`;
 export const narasi = (teks) => `<p class="inf-narasi">${esc(teks)}</p>`;
 
 /** Sumber bertanggal (dilipat): [{sumber, halaman?, url?, tanggal, tahun?}] */
-export const sumber = (daftar) => sumberLipat(daftar.map((s) => ({ ...s, url: url(s.url) })));
+// sumberLipat (analisis.js) hanya menautkan http(s) dan selalu di tab baru: jalur internal dititipkan lewat host semu lalu dikembalikan.
+const SEMU = "https://dalam.invalid";
+export const sumber = (daftar) => sumberLipat(daftar.map((s) => { const u = url(s.url); return { ...s, url: u?.startsWith("/") ? SEMU + u : u }; }))
+  .replaceAll(/href="https:\/\/dalam\.invalid([^"]*)" target="_blank" rel="noopener noreferrer"/g, 'href="$1"');
 
 // Kartu "butuh unduhan pemilik" = label internal: tidak ditampilkan ke publik (JM-S06).
 export const butuhDaftar = () => "";
@@ -58,7 +63,7 @@ export function tabel(akar, { kolom, baris, per = 10, satuan = "jm.pag.u.data", 
     const a = susun(), mulai = (st.hal - 1) * per;
     const th = `<th class="jm-tengah" data-urut="tidak">${esc(tt("tabel.no"))}</th>` + kolom.map((c) => `<th aria-sort="${st.k === c.k ? (st.arah > 0 ? "ascending" : "descending") : "none"}"><button type="button" class="jm-urut" data-kol="${esc(c.k)}">${esc(c.label)}</button></th>`).join("");
     const tr = a.slice(mulai, mulai + per).map((r, i) => `<tr><td class="jm-tengah" data-label="${esc(tt("tabel.no"))}">${num(mulai + i + 1)}</td>${kolom.map((c) => `<td data-label="${esc(c.label)}"${c.num ? ' class="jm-num"' : c.tengah ? ' class="jm-tengah"' : ""}><span>${c.f ? c.f(r) : esc(c.v(r) ?? "-")}</span></td>`).join("")}</tr>`).join("");
-    akar.innerHTML = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak" aria-label="${esc(label)}"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${paginasiHtml({ hal: st.hal, total: a.length, per, satuan })}`;
+    jagaFokus(akar, () => akar.innerHTML = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak" aria-label="${esc(label)}"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${paginasiHtml({ hal: st.hal, total: a.length, per, satuan })}`);
   };
   akar.addEventListener("click", (e) => {
     const u = e.target.closest(".jm-urut"), h = e.target.closest("[data-hal]");

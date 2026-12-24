@@ -2,10 +2,12 @@
    neraca daya RUPTL 2025-2034, BPP terakhir yang terbaca, proyek METI. Susut dan BPP terbaru per sistem tidak terbit: celah tertulis, bukan angka karangan. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, bahasa } from "/i18n.js";
-import { esc, ikon, hantuHtml } from "/inti/umum.js";
+import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
-import { muatData, tampilGalat, batangHtml, pasangBar, teksTek } from "/analisis.js";
-import { seksi, catatan, narasi, saatBahasa, garisSvg } from "/info_kerangka.js";
+import { muatData, tampilGalat, batangHtml, pasangBar, teksTek, temuanHtml } from "/analisis.js";
+import { seksi, catatan, narasi, saatBahasa, garisSvg, muatTeks, tt, sumber, tabel } from "/info_kerangka.js";
+import { treemap, itemKapasitas } from "/grafik.js";
+import { ikonTek } from "/inti/ikon_tek.js";
 import { num, L, legendaHtml, tabelUrut, sumberKartu, tautan } from "/sistem_umum.js";
 
 const $ = (id) => document.getElementById(id);
@@ -15,7 +17,8 @@ const EBT = new Set(["hidro", "panas-bumi", "surya", "bayu", "bioenergi"]);
 const TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah", "nuklir", "penyimpanan"];
 const namaJenis = (j) => t("sp2.jenis." + j);
 const nama = (s) => L(s.nama, bahasa());
-let d = null, kw = null;
+let d = null, kw = null, wil = null;
+if (!document.querySelector('link[href="/grafik.css"]')) document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/grafik.css">');
 const mw0 = (s) => s.beban_puncak_mw?.[0] ?? null;
 const rmMin = (s) => (s.rm_persen ? Math.min(...s.rm_persen) : null);
 const lamb = (k, u = 18) => `<img class="inf-lb-kecil" src="/img/provinsi/${esc(k)}.png" width="${u}" height="${u}" alt="" loading="lazy">`;
@@ -50,16 +53,62 @@ function indeks() {
     { k: "bpp", label: t("sp2.kol.bpp"), v: (s) => bppRentang(s)?.[1] ?? null, num: true, f: bppTeks },
     { k: "ruptl", label: t("sp2.kol.ruptl"), v: (s) => s.ruptl.mw, num: true, f: (s) => num(s.ruptl.mw) },
   ];
-  $("isi").innerHTML = `<div id="s-kap"></div><div id="s-bauran"></div><div id="s-tabel"></div><div id="s-inter"></div><div id="s-celah"></div>`;
+  $("isi").innerHTML = `<div id="s-kap"></div><div id="s-bauran"></div><div id="s-treemap"></div><div id="s-tabel"></div><div id="s-inter"></div><div id="s-celah"></div>`;
   $("s-kap").innerHTML = seksi({ id: "kap", ik: "grafik", topik: t("sp2.kap.topik"), judul: t("sp2.kap.judul", { n: num(S.length), mw: num(tot) }), sub: t("sp2.kap.sub"), turunan: false, isi: `${narasi(t("sp2.kap.narasi"))}${lgJenis(JENIS)}<div id="bar-kap">${bar}</div>` });
   pasangBar($("bar-kap"));
   const top = S.toSorted((a, z) => z.bauran_ebt_persen - a.bauran_ebt_persen)[0];
   $("s-bauran").innerHTML = seksi({ id: "bauran", ik: "tek-bio", topik: t("sp2.bauran.topik"), judul: t("sp2.bauran.judul", { s: nama(top), v: num(top.bauran_ebt_persen, 1) }), sub: t("sp2.bauran.sub"), turunan: false, isi: `${narasi(t("sp2.bauran.narasi"))}<div id="bar-bauran">${bauran}</div>` });
   pasangBar($("bar-bauran"));
+  petaLuas();
   $("s-tabel").innerHTML = seksi({ id: "tabel", ik: "tabel", topik: t("sp2.tabel.topik"), judul: t("sp2.tabel.judul", { n: num(S.length) }), sub: t("sp2.tabel.sub"), turunan: false, csv: true, isi: `<div id="t-sp"></div>` });
   tabelUrut($("t-sp"), { kolom: kol, baris: S, per: 10, urut: { k: "kap", arah: -1 }, label: t("sp2.tabel.label") });
   $("s-inter").innerHTML = seksi({ id: "inter", ik: "petir", topik: t("sp2.inter.topik"), judul: t("sp2.inter.judul", { n: num(d.interkoneksi.length) }), sub: t("sp2.inter.sub"), turunan: false, isi: `${narasi(t("sp2.inter.narasi"))}${interHtml(d.interkoneksi.map((x) => x.id))}${keJaringan()}` });
   $("s-celah").innerHTML = seksi({ id: "metode", ik: "metode", topik: t("sp2.metode.topik"), judul: t("sp2.metode.judul"), sub: t("sp2.metode.sub"), turunan: false, isi: `${celahHtml()}${catatan(t("sp2.metode.tanggal", { tanggal: d.dibangun_pada }))}${sumberHtml()}` });
+}
+
+/* GM-18: treemap kapasitas EBT terpasang per provinsi (data /data/wilayah.json, satu satuan: MW) + tabel pendamping.
+   Segmen teknologi: chrome berubah seketika, grafik dan tabel digambar ulang sesudah satu bingkai. */
+let tekTm = "";
+const TEK_TM = ["", "hidro", "panas-bumi", "surya", "bayu", "bioenergi"];
+function isiTreemap(el) {
+  const ada = itemKapasitas(wil.baris, tekTm), tot = ada.reduce((a, p) => a + p.v, 0), s = wil.baris.find((p) => p.terpasang_mw).terpasang_mw;
+  const mw = (p) => (tekTm ? p.per_teknologi_mw?.[tekTm] : p.terpasang_mw?.nilai) ?? null;
+  const judul = tekTm ? tt("tm.judul_tek", { mw: num(tot, 0), n: num(ada.length), tek: teksTek(tekTm) }) : tt("tm.judul", { mw: num(tot, 0), n: num(ada.length) });
+  el.querySelector(".jm-ex-j").innerHTML = temuanHtml(judul);
+  el.querySelector("#tm-isi").innerHTML = treemap(ada.map((p) => ({ ...p, tip: `${p.label}: ${num(p.v, 1)} MW (${num((p.v / tot) * 100, 1)}%)` })), { label: judul, satuan: "MW", d: 1 })
+    + catatan(tt("tm.catatan", { kosong: num(wil.baris.length - ada.length), n: num(ada.length), m: num(wil.baris.length) })) + '<div id="t-tm"></div>' + sumber([{ sumber: s.sumber, halaman: s.halaman, url: s.url, tahun: s.tahun, tanggal: s.tanggal }]);
+  tabel(el.querySelector("#t-tm"), { per: 10, label: tt("tm.label"), urut: { k: "mw", arah: -1 }, baris: wil.baris, kolom: [
+    { k: "prov", label: tt("tm.kol.prov"), v: (p) => p.nama, f: (p) => `<a href="/wilayah/${esc(p.kode)}">${esc(p.nama)}</a>` },
+    { k: "mw", label: tt("tm.kol.mw"), v: mw, num: true, f: (p) => (mw(p) == null ? "-" : num(mw(p), 1)) },
+    { k: "porsi", label: tt("tm.kol.porsi"), v: (p) => (mw(p) == null || !tot ? null : (mw(p) / tot) * 100), num: true, f: (p) => (mw(p) == null || !tot ? "-" : num((mw(p) / tot) * 100, 1) + "%") },
+  ] });
+}
+function petaLuas() {
+  const el = $("s-treemap");
+  if (!el) return;
+  /* data dimuat saat bagian mendekati layar; gagal = bagian treemap tidak muncul */
+  if (!wil) {
+    const io = new IntersectionObserver((es) => {
+      if (!es.some((x) => x.isIntersecting)) return;
+      io.disconnect();
+      Promise.all([muatData("wilayah.json"), muatTeks("treemap")]).then(([w]) => { wil = w; petaLuas(); }).catch((e) => console.error(e));
+    }, { rootMargin: "600px 0px" });
+    io.observe(el);
+    return;
+  }
+  if (!itemKapasitas(wil.baris).length) return;
+  const ikonTmHtml = (k) => (k ? ikonTek(k) : ikon("petir", 16));
+  const segHtml = `<div class="jm-seg jm-gf-seg" role="group" aria-label="${esc(tt("tm.pilih"))}">${TEK_TM.map((k) => `<button type="button" data-tek="${esc(k)}" aria-pressed="${k === tekTm ? "true" : "false"}">` + ikonTmHtml(k) + `<span>${esc(k ? teksTek(k) : tt("tm.semua"))}</span></button>`).join("")}</div>`;
+  const tahun = wil.baris.find((p) => p.terpasang_mw).terpasang_mw.tahun;
+  el.innerHTML = seksi({ id: "treemap", ik: "grafik", topik: tt("tm.topik"), judul: " ", sub: tt("tm.sub", { tahun }), csv: true, isi: segHtml + '<div id="tm-isi"></div>' });
+  el.querySelector(".jm-gf-seg").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-tek]");
+    if (!b || b.dataset.tek === tekTm) return;
+    tekTm = b.dataset.tek;
+    for (const x of b.parentElement.children) x.setAttribute("aria-pressed", String(x === b));
+    nanti(() => isiTreemap(el));
+  });
+  isiTreemap(el);
 }
 
 function profil(s) {

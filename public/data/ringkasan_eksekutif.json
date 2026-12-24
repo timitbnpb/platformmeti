@@ -1,6 +1,6 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-11-08",
+ "dibangun_pada": "2026-11-07",
  "angka": [
   {
    "kode": "kapasitas",
@@ -34,12 +34,12 @@
   {
    "kode": "investasi",
    "ikon": "kartu",
-   "nilai": 24.3,
+   "nilai": 23.4,
    "satuan": "USD miliar",
    "tahun": 2026,
    "tingkat": "campuran",
    "sumber": {
-    "judul": "Pendanaan tercatat di Direktori METI (338 skema, nilai per pemberi)",
+    "judul": "Pendanaan tercatat di Direktori METI: jumlah nilai 265 entri proyek bernilai, tanpa yang batal atau ditarik",
     "penerbit": "Direktori METI",
     "url": "/pendanaan",
     "tingkat_bukti": "campuran"
@@ -48,16 +48,18 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 63,
+   "nilai": 66,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
-    "terlambat": 40,
-    "dasar": 238
+    "terlambat": 45,
+    "dasar": 251,
+    "total": 607,
+    "beroperasi": 135
    },
    "sumber": {
-    "judul": "Proyek terlacak (548); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
+    "judul": "Proyek terlacak (607); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
     "penerbit": "Direktori METI",
     "url": "/proyek",
     "tingkat_bukti": "campuran"
@@ -74,7 +76,7 @@
     "bulan_ini": 0
    },
    "sumber": {
-    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 496 aturan tercatat (BPK JDIH dan sumber resmi lain)",
+    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 499 aturan tercatat (BPK JDIH dan sumber resmi lain)",
     "penerbit": "Direktori METI",
     "url": "/regulasi",
     "tingkat_bukti": "resmi"
@@ -132,14 +134,14 @@
   "riwayat": {
    "hari": 30,
    "awal": "2026-11-07",
-   "jumlah": 1768,
+   "jumlah": 1999,
    "per": {
-    "proyek": 308,
+    "proyek": 309,
     "regulasi": 69,
-    "organisasi": 563,
+    "organisasi": 894,
     "orang": 214,
     "program": 9,
-    "berita": 605
+    "berita": 504
    }
   },
   "rapor": {
@@ -187,9 +189,9 @@
    "kode": "lambat",
    "ikon": "peringatan",
    "angka": {
-    "lambat": 40,
-    "dari": 238,
-    "persen": 17,
+    "lambat": 45,
+    "dari": 251,
+    "persen": 18,
     "tahun": 2026
    }
   },

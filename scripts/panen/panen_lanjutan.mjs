@@ -167,7 +167,7 @@ async function wb() {
     const blob = nm + ' ' + sek.join(' ');
     const tgl = (s) => (s ? String(s).slice(0, 10) : null);
     const closing = p.closingdate ? new Date(p.closingdate) : null;
-    const status = { Active: 'konstruksi', Pipeline: 'rencana', Closed: 'beroperasi', Dropped: 'dibatalkan' }[p.status] || null;
+    const status = { Active: 'konstruksi', Pipeline: 'rencana', Closed: null /* pinjaman ditutup bukan berarti pembangkit beroperasi */, Dropped: 'dibatalkan' }[p.status] || null;
     rows.push({ id: 'wb_' + p.id, nama: p.project_name, teknologi: /DPL|Development Policy|Empower/i.test(nm) ? null : teknologiDari(blob), sumber_jenis: 'pembiayaan-multilateral', pemberi_dana: 'Bank Dunia (IBRD/IDA)',
       peminjam: p.borrower || null, lembaga_pelaksana: p.impagency || null, nilai_komitmen_usd: p.totalcommamt ? +String(p.totalcommamt).replace(/,/g, '') : null,
       instrumen: p.lendinginstr || null, tanggal_persetujuan: tgl(p.boardapprovaldate), tanggal_penutupan: closing && !isNaN(closing) ? closing.toISOString().slice(0, 10) : null,

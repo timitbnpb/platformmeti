@@ -1,0 +1,252 @@
+{
+ "jenis": "triwulanan",
+ "periode": "2026-T4",
+ "mulai": "2026-10-01",
+ "akhir": "2026-12-31",
+ "dibekukan": "2026-11-08",
+ "berjalan": true,
+ "sebelumnya": "2026-T3",
+ "ambang": {
+  "ukuran_persen": 2,
+  "hitungan": 1
+ },
+ "bidang": [
+  {
+   "kode": "bauran",
+   "angka": {
+    "nilai": 18.1,
+    "satuan": "persen",
+    "label": "2024",
+    "sumber": {
+     "judul": "Energy dataset (Our World in Data; bersumber Ember Yearly Electricity Data dan Energy Institute Statistical Review)",
+     "url": "https://github.com/owid/energy-data",
+     "tanggal": "2026-11-08"
+    }
+   },
+   "arah": "turun",
+   "alasan": null,
+   "banding": {
+    "sebelum": 18.6,
+    "label_sebelum": "2023",
+    "sekarang": 18.1,
+    "label_sekarang": "2024",
+    "persen": -2.7
+   },
+   "seri": [
+    {
+     "t": 2015,
+     "v": 13.8
+    },
+    {
+     "t": 2016,
+     "v": 15.37
+    },
+    {
+     "t": 2017,
+     "v": 16.25
+    },
+    {
+     "t": 2018,
+     "v": 17.05
+    },
+    {
+     "t": 2019,
+     "v": 16.26
+    },
+    {
+     "t": 2020,
+     "v": 18.12
+    },
+    {
+     "t": 2021,
+     "v": 18.17
+    },
+    {
+     "t": 2022,
+     "v": 19.61
+    },
+    {
+     "t": 2023,
+     "v": 18.6
+    },
+    {
+     "t": 2024,
+     "v": 18.09
+    }
+   ],
+   "jumlah_peristiwa": 1,
+   "peristiwa": [
+    {
+     "tanggal": "2026-10-19",
+     "judul": "Pusat Data Butuh Tambahan 20 GW, Bahlil Siapkan Energi Bersih dan Hub Baru di Batam-Karimun-Bintan",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pusat-data-butuh-tambahan-20-gw-bahlil-siapkan-energi-bersih-dan-hub-baru-di-batam-karimun-bintan",
+     "sumber": "Kementerian ESDM"
+    }
+   ]
+  },
+  {
+   "kode": "kapasitas",
+   "angka": {
+    "nilai": 13856,
+    "satuan": "mw",
+    "label": "2024",
+    "sumber": {
+     "judul": "Statistik Ketenagalistrikan Tahun 2024",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+     "tanggal": "2026-11-08"
+    }
+   },
+   "arah": "naik",
+   "alasan": null,
+   "banding": {
+    "sebelum": 13313,
+    "label_sebelum": "2023",
+    "sekarang": 13856,
+    "label_sekarang": "2024",
+    "persen": 4.1
+   },
+   "seri": [
+    {
+     "t": 2020,
+     "v": 10458
+    },
+    {
+     "t": 2021,
+     "v": 11531
+    },
+    {
+     "t": 2022,
+     "v": 12585
+    },
+    {
+     "t": 2023,
+     "v": 13312.51
+    },
+    {
+     "t": 2024,
+     "v": 13855.76
+    }
+   ],
+   "jumlah_peristiwa": 2,
+   "peristiwa": [
+    {
+     "tanggal": "2026-10-15",
+     "judul": "Bahlil Sambut Baik Rekomendasi Akademisi Terkait PLTN",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/bahlil-sambut-baik-rekomendasi-akademisi-terkait-pltn",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-10-10",
+     "judul": "Waduk PLTA Batang Toru Mulai Digenangi, Pasokan Listrik Sumatera Utara Kian Andal Jelang Nataru",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/waduk-plta-batang-toru-mulai-digenangi-pasokan-listrik-sumatera-utara-kian-andal-jelang-nataru",
+     "sumber": "Kementerian ESDM"
+    }
+   ]
+  },
+  {
+   "kode": "pengadaan",
+   "angka": null,
+   "arah": null,
+   "alasan": "triwulan_berjalan",
+   "banding": null,
+   "seri": null,
+   "jumlah_peristiwa": 0,
+   "peristiwa": []
+  },
+  {
+   "kode": "regulasi",
+   "angka": null,
+   "arah": null,
+   "alasan": "triwulan_berjalan",
+   "banding": null,
+   "seri": null,
+   "jumlah_peristiwa": 0,
+   "peristiwa": []
+  },
+  {
+   "kode": "pendanaan",
+   "angka": {
+    "nilai": 3.4,
+    "satuan": "usd_miliar",
+    "label": "2026-01",
+    "sumber": {
+     "judul": "Merdeka.com: realisasi pendanaan JETP US$3,4 miliar (Menko Airlangga)",
+     "url": "https://www.merdeka.com/uang/read/8078535/menko-airlangga-sebut-realisasi-pendanaan-jetp-capai-usd34-miliar",
+     "tanggal": "2026-01-31"
+    }
+   },
+   "arah": null,
+   "alasan": "tak_sebanding",
+   "banding": null,
+   "seri": null,
+   "jumlah_peristiwa": 0,
+   "peristiwa": []
+  },
+  {
+   "kode": "emisi",
+   "angka": {
+    "nilai": 372.6,
+    "satuan": "mt_co2e",
+    "label": "2025",
+    "sumber": {
+     "judul": "Ember Yearly Electricity Data (release_generation_yearly_global), baris Indonesia",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tanggal": "2026-11-07"
+    }
+   },
+   "arah": "naik",
+   "alasan": null,
+   "banding": {
+    "sebelum": 360.3,
+    "label_sebelum": "2024",
+    "sekarang": 372.6,
+    "label_sekarang": "2025",
+    "persen": 3.4
+   },
+   "seri": [
+    {
+     "t": 2016,
+     "v": 218.42
+    },
+    {
+     "t": 2017,
+     "v": 229.24
+    },
+    {
+     "t": 2018,
+     "v": 247.33
+    },
+    {
+     "t": 2019,
+     "v": 266.88
+    },
+    {
+     "t": 2020,
+     "v": 263
+    },
+    {
+     "t": 2021,
+     "v": 282.95
+    },
+    {
+     "t": 2022,
+     "v": 309.22
+    },
+    {
+     "t": 2023,
+     "v": 337.04
+    },
+    {
+     "t": 2024,
+     "v": 360.34
+    },
+    {
+     "t": 2025,
+     "v": 372.56
+    }
+   ],
+   "jumlah_peristiwa": 0,
+   "peristiwa": []
+  }
+ ]
+}

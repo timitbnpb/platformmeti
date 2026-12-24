@@ -211,7 +211,10 @@ export function kartu(H) {
       return `<tr><td data-label="${esc(t("wp.col.ukuran"))}"><span class="jm-wp-uk-n"><span class="jm-wp-uk-ik">${IKON_UK[k]}</span>${esc(t("wp.uk." + k))}</span></td><td data-label="${esc(p.nama)}" class="jm-num" data-urut="${r.v ?? ""}">${r.v == null ? kos() : `<span class="jm-wp-v">${nilaiHtml(k, r.v)}</span>`}</td><td data-label="${esc(t("wp.col.rank"))}" data-urut="${r.r ?? ""}">${rank}</td><td data-label="${esc(t("wb.col.posisi"))}">${strip}</td><td data-label="${esc(t("wp.col.tertinggi"))}">${tert}</td></tr>`;
     }).join("");
     const tb = `<div class="jm-gulir"><table class="jm-tabel jm-wp-bd"><thead><tr><th>${esc(t("wp.col.ukuran"))}</th><th class="jm-num">${esc(p.nama)}</th><th>${esc(t("wp.col.rank"))}</th><th data-urut="tidak">${esc(t("wb.col.posisi"))}</th><th data-urut="tidak">${esc(t("wp.col.tertinggi"))}</th></tr></thead><tbody>${baris}</tbody></table></div>`;
-    return seksi({ id: "banding", ikon: "tabel", topik: t("wp.ey.banding"), judulHtml: j, aksiHtml: aksiHtml({ csv: true }), isiHtml: tb, kakiHtml: `<p class="jm-bantu">${esc(t("wb.cat"))}</p>` });
+    const urut = data.baris.filter((b) => UKUR.ebt.f(b) != null).sort((a, b) => UKUR.ebt.f(b) - UKUR.ebt.f(a)), i = urut.findIndex((b) => b.kode === p.kode);
+    const lawan = (i < 0 ? urut.find((b) => b.kode !== p.kode) : urut[i - 1] || urut[i + 1])?.kode;
+    const tautB = lawan ? `<p><a class="jm-tbl" href="/banding?m=prov&p=${encodeURIComponent(p.kode)},${encodeURIComponent(lawan)}">${ikon("analisis", 16)}<span>${esc(t("wpr.bandingkan"))}</span></a></p>` : "";
+    return seksi({ id: "banding", ikon: "tabel", topik: t("wp.ey.banding"), judulHtml: j, aksiHtml: aksiHtml({ csv: true }), isiHtml: tb + tautB, kakiHtml: `<p class="jm-bantu">${esc(t("wb.cat"))}</p>` });
   }
 
   /* ============ interaksi (delegasi, sekali per profil) ============ */

@@ -49,3 +49,23 @@ test("mirip1: sisip, hapus, ganti, tukar", () => {
   for (const [a, b] of [["pertamina", "pertmina"], ["cirata", "cirats"], ["surya", "suyra"], ["bayu", "bayuu"]]) assert.ok(mirip1(a, b), a + b);
   assert.ok(!mirip1("surya", "bayu"));
 });
+test("kawasan dan sistem membuka profilnya, bukan daftar", () => {
+  const profil = (u) => /^\/(sistem|kawasan)\/[a-z0-9_.-]{1,80}$/.test(u);   // pola rute di src/worker.js
+  for (const g of ["sistem", "kawasan"]) for (const e of ix[g]) assert.ok(profil(e.u) && e.u.startsWith(`/${g}/`), e.u);
+  for (const u of ["/kawasan#kek_bitung", "/sistem", "/kawasan/"]) assert.ok(!profil(u), u);
+});
+test("kabupaten/kota masuk jenis wilayah dengan nama provinsi", () => {
+  assert.equal(ix.wilayah.length, 552);
+  const kab = ix.wilayah.filter((e) => e.u.startsWith("/wilayah?kab="));
+  assert.equal(kab.length, 514);
+  assert.ok(kab.every((e) => /^\/wilayah\?kab=\d{4}$/.test(e.u) && e.s));
+  assert.equal(kab.find((e) => e.u.endsWith("=1101")).s, "Aceh");
+  assert.ok(teratas("simeulue", "wilayah").includes("Kabupaten Simeulue"));
+});
+test("indeks halaman terbit sama dengan bangunIndeks(), tanpa akhiran situs atau halaman non-tujuan", () => {
+  assert.deepEqual(JSON.parse(readFileSync(PUB + "data/cari/halaman.json", "utf8")), ix.halaman);
+  const u = new Set(ix.halaman.map((e) => e.u));
+  for (const h of ["/cerita", "/sikap", "/kebijakan#pantau", "/kebijakan#matriks", "/asean#banding", "/investasi#jalur", "/risiko#isu-kebijakan", "/sejarah#balapan"]) assert.ok(u.has(h), h);
+  for (const h of ["/offline", "/sertifikat_v", "/masuk"]) assert.ok(!u.has(h), h);
+  for (const e of ix.halaman) assert.ok(!/\|\s*METI\s*$/.test(e.j) && !e.j.startsWith("/"), e.j);
+});

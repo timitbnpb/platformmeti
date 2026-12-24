@@ -116,9 +116,15 @@ function buatPop() {
   return pop;
 }
 let pemicu = null;
-function tampil(el) {
-  const rek = D?.d?.[el.dataset.ist]; if (!rek) return;
+/* Definisi (berkas terpisah) diunduh saat istilah pertama disentuh; gagal = boleh dicoba lagi. */
+let defJanji = null, minta = null;
+const muatDef = () => (defJanji ??= fetch("/data/istilah_hover_def.json", { credentials: "same-origin" })
+  .then((r) => { if (!r.ok) throw new Error("def"); return r.json(); }).then((j) => j.d).catch(() => { defJanji = null; return null; }));
+async function tampil(el) {
   clearTimeout(tutup);
+  minta = el;
+  const rek = (await muatDef())?.[el.dataset.ist];
+  if (!rek || minta !== el || !el.isConnected) return;
   const p = buatPop(), b = bahasa();
   p.innerHTML = `<p class="jm-ist-n"><b>${esc(rek[0])}</b>${rek[3] ? `<span class="jm-pil jm-pil-ok">${esc(t("is2.h.resmi"))}</span>` : ""}</p><p class="jm-ist-a">${esc(b === "id" ? rek[1] : rek[2] || rek[1])}</p><p class="jm-ist-aksi"><a href="/panduan#istilah-${encodeURIComponent(el.dataset.ist)}">${esc(t("is2.h.selengkapnya"))}</a><button type="button" data-ist-mati>${esc(t("is2.h.matikan"))}</button></p>`;
   p.hidden = false;
@@ -129,7 +135,7 @@ function tampil(el) {
   p.style.left = Math.max(8, Math.min(vw - pw - 8, r.left + r.width / 2 - pw / 2)) + "px";
   p.style.top = (atas ? r.top - ph - 8 : r.bottom + 8) + "px";
 }
-function sembunyiSegera() { clearTimeout(tutup); if (pop) pop.hidden = true; if (pemicu) { pemicu.removeAttribute("aria-describedby"); pemicu = null; } }
+function sembunyiSegera() { clearTimeout(tutup); minta = null; if (pop) pop.hidden = true; if (pemicu) { pemicu.removeAttribute("aria-describedby"); pemicu = null; } }
 function sembunyi() { clearTimeout(tutup); tutup = setTimeout(sembunyiSegera, 160); }
 
 function pasangEvent() {
@@ -139,7 +145,7 @@ function pasangEvent() {
   document.addEventListener("focusout", (e) => { if (e.target.closest?.(".jm-ist") && !pop?.contains(e.relatedTarget)) sembunyi(); });
   document.addEventListener("click", (e) => {
     const el = e.target.closest?.(".jm-ist");
-    if (el) { if (pemicu === el && !pop.hidden && e.detail) return; tampil(el); return; }
+    if (el) { if (pemicu === el && pop?.hidden === false && e.detail) return; tampil(el); return; }
     if (!e.target.closest?.(".jm-ist-pop")) sembunyiSegera();
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") sembunyiSegera(); });

@@ -223,3 +223,7 @@
 @media (min-width:900px){.rg3-tab .jm-tab>button{min-height:48px;height:auto;gap:6px}.rg3-tab .jm-tab>button .jm-ik{flex:none}.rg3-tab .jm-tab>button span{min-width:0;white-space:normal;overflow-wrap:normal;text-align:left;line-height:1.15}}
 /* tab lebih dari 8: dua baris dengan lebar cukup, bukan satu baris sempit */
 @media (min-width:900px){.rg3-tab .jm-tab:has(>button:nth-child(9)){grid-auto-flow:row!important;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))!important;border-radius:var(--r-lg)}}
+
+/* skenario bea (GM-08) dan pabrik baru (GM-09) */
+.rg3-sk td{vertical-align:top}
+.rg3-sk small{display:block;color:var(--ink2);font-size:var(--t-kecil)}

@@ -15,12 +15,25 @@ export function tabHalaman(wadah, { label, tab }) {
     const h = location.hash;
     return tab.find((d) => (d.cocok ? d.cocok(h) : h === "#" + (d.hash || d.k))) || tab[0];
   };
+  const gagal = new Set(); // tab yang muat()-nya ditolak; tetap galat sampai halaman dimuat ulang
+  const tulisHash = (d) => history.replaceState(null, "", location.pathname + location.search + (d.hash ? "#" + d.hash : d === tab[0] ? "" : "#" + d.k));
+  /* Galat disisipkan di atas isi panel (pembungkus kosong pun kena). Ulang memuat ulang halaman: penanda "sudah dimuat", promise,
+     dan import() yang gagal di modul pemanggil ikut tersimpan, jadi memanggil muat() saja tidak memulihkan apa pun. */
+  const galat = (panel, d) => {
+    for (const h of panel.querySelectorAll(".jm-hantu")) h.remove();
+    panel.insertAdjacentHTML("afterbegin", galatHtml("layanan"));
+    panel.firstElementChild.classList.add("jm-galat-tab"); // galat milik modul sendiri tidak ikut dibuang
+    panel.firstElementChild.querySelector("[data-aksi=ulang]").addEventListener("click", () => { if (dariHash() !== d) tulisHash(d); location.reload(); });
+  };
   const buka = (k) => {
     const d = tab.find((x) => x.k === k) || tab[0];
     for (const b of el.querySelectorAll("[role=tab]")) { const on = b.dataset.tab === d.k; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; } // chrome urgent
     for (const x of tab) { const p = document.getElementById(x.panel); if (p) p.hidden = x.panel !== d.panel; }
     return new Promise((selesai) => nanti(async () => {
-      try { await d.muat(); } catch { const p = document.getElementById(d.panel); if (p && !p.firstElementChild) p.innerHTML = galatHtml("layanan"); }
+      const panel = document.getElementById(d.panel);
+      panel?.querySelector(":scope > .jm-galat-tab")?.remove(); // panel bisa dipakai dua tab
+      try { if (!gagal.has(d.k)) await d.muat(); } catch (e) { console.error(e); gagal.add(d.k); }
+      if (panel && gagal.has(d.k)) galat(panel, d);
       dispatchEvent(new Event("resize")); // peta yang dibuat saat panel tersembunyi menyesuaikan ukuran
       selesai();
     }));
@@ -28,7 +41,7 @@ export function tabHalaman(wadah, { label, tab }) {
   el.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tab]"); if (!b) return;
     const d = tab.find((x) => x.k === b.dataset.tab);
-    history.replaceState(null, "", location.pathname + location.search + (d.hash ? "#" + d.hash : d === tab[0] ? "" : "#" + d.k));
+    tulisHash(d);
     buka(b.dataset.tab);
   });
   el.addEventListener("keydown", (e) => {

@@ -15,6 +15,7 @@ import { logoOrgSatu } from "/inti/logo_org.js";
 import { namaProyek } from "/inti/nama_proyek.js";
 import { muat, namaRegulasi, kelasStatus } from "/publik.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
+import { mwProyek } from "/inti/mw.js";
 
 /* pel = kunci peluang.json; harga = kunci harga_patokan; reg = topik regulasi; kep = kepakaran berita/organisasi; tkdn = kategori TKDN */
 const CFG = {
@@ -63,7 +64,7 @@ function olah() {
   const ber = (BER?.baris || []).filter((b) => (b.kepakaran || []).includes(C.kep)).sort((a, z) => urut(a.terbit, z.terbit));
   return { prov, proyek, ruptl, reg, org, ber };
 }
-const kapProyek = (p) => Number(p.kapasitas?.[0]?.nilai) || 0;
+const kapProyek = (p) => mwProyek(p) ?? 0;
 
 /* gaya halaman lama dimuat sekali bila modul belum memilikinya */
 for (const h of ["/analisis.css", "/grafik.css", "/teknologi.css"]) if (!document.querySelector(`link[href="${h}"]`)) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" href="${h}">`);

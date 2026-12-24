@@ -328,7 +328,7 @@ async function muat() {
   } catch { isi.innerHTML = `<p class="jm-pesan jm-pesan-galat" role="alert">${esc(t("kj.galat"))}</p>`; return; }
   geo = await geoProvinsi();
   try { V = await (await fetch("/data/kerja_vokasi.json", { credentials: "same-origin" })).json(); } catch { V = null; }
-  const muatOrg = fetch("/data/organisasi.json", { credentials: "same-origin" }).then((r) => r.json()).then((o) => { ORG = new Map((o.baris || []).map((x) => [x.id, x.nama])); }).catch(() => {});
+  const muatOrg = fetch("/data/org_nama.json", { credentials: "same-origin" }).then((r) => r.json()).then((o) => { ORG = new Map((o.baris || []).map((x) => [x.id, x.nama])); }).catch(() => {});
   await Promise.all([muatAnggota(), muatSaya(), muatOrg]);
   ubin(semuaLowongan());
   isi.innerHTML = [bagianLowongan(), bagianAnalisis(), bagianPeta(), V ? bagianVokasi() : "", bagianSertifikasi(), `<div id="kjPasangW" class="jm-hal-pf">${bagianPasang()}</div>`, saya_admin ? bagianAntre() : ""].join("");

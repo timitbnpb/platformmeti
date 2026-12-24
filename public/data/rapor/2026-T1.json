@@ -1,0 +1,379 @@
+{
+ "jenis": "triwulanan",
+ "periode": "2026-T1",
+ "mulai": "2026-01-01",
+ "akhir": "2026-03-31",
+ "dibekukan": "2026-11-08",
+ "berjalan": false,
+ "sebelumnya": "2025-T4",
+ "ambang": {
+  "ukuran_persen": 2,
+  "hitungan": 1
+ },
+ "bidang": [
+  {
+   "kode": "bauran",
+   "angka": {
+    "nilai": 18.1,
+    "satuan": "persen",
+    "label": "2024",
+    "sumber": {
+     "judul": "Energy dataset (Our World in Data; bersumber Ember Yearly Electricity Data dan Energy Institute Statistical Review)",
+     "url": "https://github.com/owid/energy-data",
+     "tanggal": "2026-11-08"
+    }
+   },
+   "arah": "turun",
+   "alasan": null,
+   "banding": {
+    "sebelum": 18.6,
+    "label_sebelum": "2023",
+    "sekarang": 18.1,
+    "label_sekarang": "2024",
+    "persen": -2.7
+   },
+   "seri": [
+    {
+     "t": 2015,
+     "v": 13.8
+    },
+    {
+     "t": 2016,
+     "v": 15.37
+    },
+    {
+     "t": 2017,
+     "v": 16.25
+    },
+    {
+     "t": 2018,
+     "v": 17.05
+    },
+    {
+     "t": 2019,
+     "v": 16.26
+    },
+    {
+     "t": 2020,
+     "v": 18.12
+    },
+    {
+     "t": 2021,
+     "v": 18.17
+    },
+    {
+     "t": 2022,
+     "v": 19.61
+    },
+    {
+     "t": 2023,
+     "v": 18.6
+    },
+    {
+     "t": 2024,
+     "v": 18.09
+    }
+   ],
+   "jumlah_peristiwa": 3,
+   "peristiwa": [
+    {
+     "tanggal": "2026-03-12",
+     "judul": "Kurangi Ketergantungan Energi Fosil, Pemerintah Percepat Pemanfaatan EBT",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/kurangi-ketergantungan-energi-fosil-pemerintah-percepat-pemanfaatan-ebt",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-01-22",
+     "judul": "Indonesia - Swiss Kolaborasi Bangun Talenta Unggul di Sektor Energi Bersih",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/indonesia-swiss-kolaborasi-bangun-talenta-unggul-di-sektor-energi-bersih",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-01-09",
+     "judul": "Bauran EBT di Sektor Listrik Lampaui Target RUKN",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/bauran-ebt-di-sektor-listrik-lampaui-target-rukn",
+     "sumber": "Kementerian ESDM"
+    }
+   ]
+  },
+  {
+   "kode": "kapasitas",
+   "angka": {
+    "nilai": 13856,
+    "satuan": "mw",
+    "label": "2024",
+    "sumber": {
+     "judul": "Statistik Ketenagalistrikan Tahun 2024",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+     "tanggal": "2026-11-08"
+    }
+   },
+   "arah": "naik",
+   "alasan": null,
+   "banding": {
+    "sebelum": 13313,
+    "label_sebelum": "2023",
+    "sekarang": 13856,
+    "label_sekarang": "2024",
+    "persen": 4.1
+   },
+   "seri": [
+    {
+     "t": 2020,
+     "v": 10458
+    },
+    {
+     "t": 2021,
+     "v": 11531
+    },
+    {
+     "t": 2022,
+     "v": 12585
+    },
+    {
+     "t": 2023,
+     "v": 13312.51
+    },
+    {
+     "t": 2024,
+     "v": 13855.76
+    }
+   ],
+   "jumlah_peristiwa": 3,
+   "peristiwa": [
+    {
+     "tanggal": "2026-03-16",
+     "judul": "Wamen ESDM: PLTA Saguling Mampu Stabilkan Pasokan Listrik Jamali",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/wamen-esdm-plta-saguling-mampu-stabilkan-pasokan-listrik-jamali",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-02-13",
+     "judul": "Belajar Pemanfaatan PLTS dari India, Kementerian ESDM Gelar Lokakarya Internasional",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/belajar-pemanfaatan-plts-dari-india-kementerian-esdm-gelar-lokakarya-internasional",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-01-23",
+     "judul": "Menteri ESDM Dorong PLTS untuk Listriki Pulau-Pulau Terpencil",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-dorong-plts-untuk-listriki-pulau-pulau-terpencil",
+     "sumber": "Kementerian ESDM"
+    }
+   ]
+  },
+  {
+   "kode": "pengadaan",
+   "angka": {
+    "nilai": 0,
+    "satuan": "tahap",
+    "label": "2026-T1",
+    "sumber": {
+     "judul": null,
+     "url": "/proyek#tender",
+     "tanggal": "2026-11-07"
+    }
+   },
+   "arah": "turun",
+   "alasan": null,
+   "banding": {
+    "sebelum": 2,
+    "label_sebelum": "2025-T4",
+    "sekarang": 0,
+    "label_sekarang": "2026-T1"
+   },
+   "seri": null,
+   "jumlah_peristiwa": 0,
+   "peristiwa": []
+  },
+  {
+   "kode": "regulasi",
+   "angka": {
+    "nilai": 6,
+    "satuan": "aturan",
+    "label": "2026-T1",
+    "sumber": {
+     "judul": null,
+     "url": "/regulasi",
+     "tanggal": "2026-11-08"
+    }
+   },
+   "arah": "turun",
+   "alasan": null,
+   "banding": {
+    "sebelum": 12,
+    "label_sebelum": "2025-T4",
+    "sekarang": 6,
+    "label_sekarang": "2026-T1"
+   },
+   "seri": null,
+   "jumlah_peristiwa": 6,
+   "peristiwa": [
+    {
+     "tanggal": "2026-03-16",
+     "judul": "Pemanfaatan dan pembagian bonus produksi panas bumi",
+     "url": "https://peraturan.bpk.go.id/Details/350217",
+     "sumber": "Pemerintah Kabupaten Bondowoso"
+    },
+    {
+     "tanggal": "2026-02-05",
+     "judul": "Efisiensi Energi Dan Air Pada Bangunan Gedung",
+     "url": "https://peraturan.bpk.go.id/Details/345755",
+     "sumber": "Pemerintah Provinsi Daerah Khusus Ibukota Jakarta"
+    },
+    {
+     "tanggal": "2026-01-13",
+     "judul": "Sertifikasi Kelapa Sawit Berkelanjutan Indonesia Terhadap Usaha Bioenergi Kelapa Sawit",
+     "url": "https://peraturan.bpk.go.id/Details/350242",
+     "sumber": "Kementerian Energi dan Sumber Daya Mineral"
+    },
+    {
+     "tanggal": "2026-01-12",
+     "judul": "Sistem Proteksi Fisik Instalasi Nuklir dan Bahan Nuklir",
+     "url": "https://peraturan.bpk.go.id/Details/344440",
+     "sumber": "Badan Pengawas Tenaga Nuklir"
+    },
+    {
+     "tanggal": "2026-01-12",
+     "judul": "Sistem Proteksi Fisik Instalasi Nuklir dan Bahan Nuklir",
+     "url": "https://peraturan.bpk.go.id/Details/349123",
+     "sumber": "Badan Tenaga Nuklir Nasional"
+    },
+    {
+     "tanggal": "2026-01-05",
+     "judul": "Usaha Jasa Konservasi Energi",
+     "url": "https://peraturan.bpk.go.id/Details/350156",
+     "sumber": "Kementerian Energi dan Sumber Daya Mineral"
+    }
+   ]
+  },
+  {
+   "kode": "pendanaan",
+   "angka": {
+    "nilai": 3.4,
+    "satuan": "usd_miliar",
+    "label": "2026-01",
+    "sumber": {
+     "judul": "Merdeka.com: realisasi pendanaan JETP US$3,4 miliar (Menko Airlangga)",
+     "url": "https://www.merdeka.com/uang/read/8078535/menko-airlangga-sebut-realisasi-pendanaan-jetp-capai-usd34-miliar",
+     "tanggal": "2026-01-31"
+    }
+   },
+   "arah": null,
+   "alasan": "tak_sebanding",
+   "banding": null,
+   "seri": null,
+   "jumlah_peristiwa": 6,
+   "peristiwa": [
+    {
+     "tanggal": "2026-03-30",
+     "judul": "Japan International Cooperation Agency (JICA): フルライス地熱発電事業",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-701-8-201942390",
+     "sumber": "IATI"
+    },
+    {
+     "tanggal": "2026-03-28",
+     "judul": "Green Climate Fund: Navis Decarbonization Fund I",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-41317-FP296",
+     "sumber": "IATI"
+    },
+    {
+     "tanggal": "2026-03-09",
+     "judul": "Federal Ministry for Economic Cooperation and Development (BMZ): Accelerating Indonesias Clean Energy Transition (AICET) - Phase 1 (RBL)",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=DE-1-202467991",
+     "sumber": "IATI"
+    },
+    {
+     "tanggal": "2026-03-03",
+     "judul": "Office for Government Policy Coordination: Establishment of hydrogen mobility ecosystem in West Java, Indonesia",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=KR-GOV-120-1480000_2026_005",
+     "sumber": "IATI"
+    },
+    {
+     "tanggal": "2026-02-27",
+     "judul": "United Nations Development Programme: GEF PIMS 9602 FSP Indonesia NZNP Project",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-41114-OUTPUT-01003970",
+     "sumber": "IATI"
+    },
+    {
+     "tanggal": "2026-01-01",
+     "judul": "Office for Government Policy Coordination: Capacity Building of Alternative Energy Smart Agriculture Responding to Climate Change in Indonesia('25-'27)(2026)",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=KR-GOV-010-KR-GOV-051-2026040101564000",
+     "sumber": "IATI"
+    }
+   ]
+  },
+  {
+   "kode": "emisi",
+   "angka": {
+    "nilai": 372.6,
+    "satuan": "mt_co2e",
+    "label": "2025",
+    "sumber": {
+     "judul": "Ember Yearly Electricity Data (release_generation_yearly_global), baris Indonesia",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tanggal": "2026-11-07"
+    }
+   },
+   "arah": "naik",
+   "alasan": null,
+   "banding": {
+    "sebelum": 360.3,
+    "label_sebelum": "2024",
+    "sekarang": 372.6,
+    "label_sekarang": "2025",
+    "persen": 3.4
+   },
+   "seri": [
+    {
+     "t": 2016,
+     "v": 218.42
+    },
+    {
+     "t": 2017,
+     "v": 229.24
+    },
+    {
+     "t": 2018,
+     "v": 247.33
+    },
+    {
+     "t": 2019,
+     "v": 266.88
+    },
+    {
+     "t": 2020,
+     "v": 263
+    },
+    {
+     "t": 2021,
+     "v": 282.95
+    },
+    {
+     "t": 2022,
+     "v": 309.22
+    },
+    {
+     "t": 2023,
+     "v": 337.04
+    },
+    {
+     "t": 2024,
+     "v": 360.34
+    },
+    {
+     "t": 2025,
+     "v": 372.56
+    }
+   ],
+   "jumlah_peristiwa": 1,
+   "peristiwa": [
+    {
+     "tanggal": "2026-01-23",
+     "judul": "Mandatori Biodiesel Perkuat Ketahanan Energi, Pemerintah Targetkan Stop Impor Solar 2026",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/mandatori-biodiesel-perkuat-ketahanan-energi-pemerintah-targetkan-stop-impor-solar-2026",
+     "sumber": "Kementerian ESDM"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 /* /transisi-pltu: pembantu bersama semua tab. Data baru: transisi_pltu.json; pltu.json, captive_power.json, pasar_listrik.json, energi_baru.json,
    isu.json, jetp_cipp.json, pembiayaan_luar.json, organisasi.json DIRUJUK saat runtime (tidak disalin). Berkas hilang = null, tab tetap rapi. */
-import { t, ada, tanggal } from "/i18n.js";
+import { t, ada, tanggal, bahasaData } from "/i18n.js";
 import { D as R, ex, bukti, luar, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, cariSumber } from "/rg3_umum.js";
 import { tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan } from "/inti/tautan.js";
 import { tipHtml, tabel, batangSvg, kolomSvg, legendaHtml } from "/info_hijau.js";
@@ -15,7 +15,7 @@ export async function muat() {
   return B;
 }
 export const bahasa = () => (document.documentElement.lang !== "id" ? "en" : "id");
-export const tx = (o) => (o && typeof o === "object" ? o[bahasa()] || o.id || "" : o ?? "");
+export const tx = (o) => (o && typeof o === "object" ? o[bahasaData()] || o.id || "" : o ?? "");
 export const src = (id) => (B.tp?.sumber || []).find((s) => s.id === id) || (B.pltu?.sumber || []).find((s) => s.id === id) || (B.pasar?.sumber || []).find((s) => s.id === id) || (B.enb?.sumber || []).find((s) => s.id === id) || null;
 export const buktiS = (id, tingkat) => { const s = src(id); return bukti(tingkat || s?.tingkat_bukti, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || s?.tanggal || "" }); };
 export const sumberLink = (id) => { const s = src(id); return s ? luar(s.url, `${s.penerbit}${s.tahun ? ", " + s.tahun : ""}`) : ""; };

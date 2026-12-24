@@ -1,0 +1,8 @@
+/* Kartu "Tahukah Anda" (inti/tahukah.js). Hanya token tema.css. */
+.jm-th{display:grid;gap:12px;padding:18px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);text-align:left;min-width:0}
+.jm-th h2{display:flex;align-items:center;gap:8px;margin:0;font:700 var(--t-h3)/var(--lh-rapat) var(--font)}
+.jm-th h2 .jm-ik{color:var(--accent)}
+.jm-th-f{margin:0 0 8px;color:var(--ink);line-height:var(--lh-isi)}
+.jm-th-s{margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi);overflow-wrap:anywhere}
+.jm-th-a{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:8px}
+.jm-th-a .jm-tbl{min-height:var(--target);justify-content:center}

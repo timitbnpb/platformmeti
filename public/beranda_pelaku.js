@@ -1,4 +1,5 @@
 /* Exhibit "Pelaku" di beranda: grafik komposisi jenis + satu kartu per jenis (ikon, angka, persen, deret logo/monogram), bertaut ke direktori tersaring. */
+import { mwProyek } from "/inti/mw.js";
 import { t, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { sumberHtml, exHtml, lihatSemuaHtml } from "/inti/komponen.js";
@@ -28,7 +29,7 @@ const mono = (n) => { const w = String(n).split(/\s+/).filter((x) => /^[A-Za-z0-
 
 /** org: baris organisasi; pro: katalog proyek (untuk mengurutkan logo menurut kapasitas). */
 export function pelakuHtml(org, pro) {
-  const mw = new Map(pro.baris.map((p) => [p.id, p.kapasitas?.[0]?.nilai || 0]));
+  const mw = new Map(pro.baris.map((p) => [p.id, mwProyek(p) ?? 0]));
   const skor = (o) => (o.proyek_ids || []).reduce((s, i) => s + (mw.get(i) || 0), 0);
   const kartu = JENIS.map(([k, warna, ik]) => {
     const isi = org.filter((o) => o.kategori?.kode === k).sort((a, b) => skor(b) - skor(a));

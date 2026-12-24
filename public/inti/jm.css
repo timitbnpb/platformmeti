@@ -97,6 +97,14 @@ th[aria-sort="descending"] .jm-urut::after{opacity:1;clip-path:polygon(0 0,100% 
   .jm-tabel--kartu td:first-child,.jm-tabel:has(td[data-label]) td:first-child,.jm-tabel:has(td[data-l]) td:first-child{border-top:0}
   .jm-tabel--kartu td::before,.jm-tabel:has(td[data-label]) td::before{content:attr(data-label);font:600 var(--t-kecil)/var(--lh-isi) var(--display);color:var(--ink2)}
   .jm-tabel:has(td[data-l]) td::before{content:attr(data-l);font:600 var(--t-kecil)/var(--lh-isi) var(--display);color:var(--ink2)}
+  /* sel kartu selebar kartu dan boleh bungkus: width:1% dan nowrap kolom angka membuat label menimpa angka */
+  .jm-tabel td:is([data-label],[data-l]),.jm-tabel--kartu td{width:auto;white-space:normal}
+  /* urut tetap bisa di ponsel: thead berisi .jm-urut jadi baris tombol bungkus; th tanpa tombol disembunyikan */
+  :is(.jm-tabel--kartu,.jm-tabel:has(td[data-label]),.jm-tabel:has(td[data-l])) thead:has(.jm-urut){position:static;display:block;width:auto;height:auto;overflow:visible;clip:auto;margin-bottom:10px;border-radius:var(--r-sm)}
+  :is(.jm-tabel--kartu,.jm-tabel:has(td[data-label]),.jm-tabel:has(td[data-l])) thead:has(.jm-urut) tr{display:flex;flex-wrap:wrap;gap:4px 16px;margin:0;padding:0 12px;border:0;overflow:visible;background:transparent}
+  :is(.jm-tabel--kartu,.jm-tabel:has(td[data-label]),.jm-tabel:has(td[data-l])) thead:has(.jm-urut) th{display:flex;padding:0;border:0}
+  :is(.jm-tabel--kartu,.jm-tabel:has(td[data-label]),.jm-tabel:has(td[data-l])) thead:has(.jm-urut) th:not(:has(.jm-urut)){display:none}
+  :is(.jm-tabel--kartu,.jm-tabel:has(td[data-label]),.jm-tabel:has(td[data-l])) thead .jm-urut{min-width:44px;min-height:44px;justify-content:center}
 }
 
 /* ---- baris filter ---- */

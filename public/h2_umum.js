@@ -1,6 +1,6 @@
 /* /hidrogen: pembantu bersama semua tab. Data baru ada di hidrogen.json; data yang sudah ada DIRUJUK saat runtime (energi_baru, global/pemasok_lain,
    proyek, global/potensi_atlas, biaya_bangun, pendanaan_internasional, organisasi, regulasi), tidak disalin. Berkas yang tidak ada = null, tab tetap tampil rapi. */
-import { t, ada, tanggal } from "/i18n.js";
+import { t, ada, tanggal, bahasaData } from "/i18n.js";
 import { D as R, ex, bukti, luar, bendera, namaNegara, negaraSel, logoHtml, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, cariSumber } from "/rg3_umum.js";
 import { tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan } from "/inti/tautan.js";
 import { tipHtml, tabel, batangSvg, kolomSvg, legendaHtml } from "/info_hijau.js";
@@ -15,7 +15,7 @@ export async function muat() {
   return H;
 }
 export const bahasa = () => (document.documentElement.lang !== "id" ? "en" : "id");
-export const tx = (o) => (o && typeof o === "object" ? o[bahasa()] || o.id || "" : o ?? "");
+export const tx = (o) => (o && typeof o === "object" ? o[bahasaData()] || o.id || "" : o ?? "");
 export const src = (id) => (H.h2?.sumber || []).find((s) => s.id === id) || null;
 /** Lencana bukti satu butir: tingkat = tingkat butir, sumber = penerbit. */
 export const buktiS = (id, tingkat) => { const s = src(id); return bukti(tingkat || s?.tingkat_bukti, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "" }); };

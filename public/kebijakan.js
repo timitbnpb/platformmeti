@@ -1,9 +1,12 @@
-/* /kebijakan: pelacak rancangan dan program, arsip masukan METI (yang publik), dampak aturan, pelengkap ASEAN, pemetaan target dan NDC, ringkasan satu halaman.
+/* /kebijakan: pelacak rancangan dan program, arsip masukan METI (yang publik), dampak aturan, pelengkap ASEAN, pemetaan target dan NDC, deret penurunan emisi ketenagalistrikan, ringkasan satu halaman.
+   Pantau resmi dan matriks program x teknologi di keb_pantau.js.
    Data /data/kebijakan_info.json (scripts/pipa/kebijakan_info.mjs); teks /data/teks_kebijakan.json. Hanya informasi. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, hantuHtml } from "/inti/umum.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisis.js";
 import { muatTeks, tt, L, num, tgl, tautan, url, seksi, catatan, narasi, sumber, butuhDaftar, tabel, labelPil, garisSvg, bendera, saatBahasa } from "/info_kerangka.js";
+import { bagPantau, bagMatriks, gayaGrafik, batasiGrafik } from "/keb_pantau.js";
+import { kolom } from "/grafik.js";
 
 const $ = (id) => document.getElementById(id);
 let d = null;
@@ -108,6 +111,23 @@ function bagTarget() {
   ] });
 }
 
+let emisi = null;
+/* penurunan emisi (mitigasi), BUKAN emisi: lihat catatan di emisi_provinsi.json */
+async function bagMitigasi() {
+  try { emisi ??= await muatData("emisi_provinsi.json"); } catch { return; }
+  const a = emisi.nasional?.mitigasi_ketenagalistrikan?.baris ?? [];
+  if (!a.length) return;
+  gayaGrafik();
+  const awal = a[0], akhir = a[a.length - 1];
+  const judul = tt("mitigasi.judul", { a: num(awal.juta_ton_co2, 2), b: num(akhir.juta_ton_co2, 2), th1: awal.tahun, th2: akhir.tahun });
+  $("s-mitigasi").innerHTML = seksi({
+    id: "mitigasi", ik: "grafik", topik: tt("mitigasi.topik"), judul, turunan: false, sub: tt("mitigasi.sub"), csv: true,
+    isi: `${kolom(a.map((x) => ({ label: String(x.tahun), v: x.juta_ton_co2, tip: tt("mitigasi.tip", { th: x.tahun, v: num(x.juta_ton_co2, 2) }) })), { d: 2, label: judul })}${catatan(tt("mitigasi.catatan"))}${sumber([{ sumber: emisi.sumber, url: emisi.url, tanggal: emisi.tanggal_ambil, tahun: 2024 }])}`,
+  });
+  batasiGrafik($("s-mitigasi"));
+  $("s-mitigasi").querySelector(".jm-ex").addEventListener("jm:csv", (e) => { e.detail.baris = [[tt("tabel.tahun"), tt("mitigasi.satuan")], ...a.map((x) => [x.tahun, x.juta_ton_co2])]; });
+}
+
 function bagRingkas() {
   const c = d.celah.find((x) => x.target_id === "ruptl-2034-kapasitas"), rup = d.target.find((x) => x.id === "ruptl-2034-kapasitas");
   const kunci = ["perpres-110-2025", "pp-40-2025", "perpres-89-2025", "pp-28-2025"].map((id) => d.regulasi_terbaru.find((r) => r.id === id)).filter(Boolean);
@@ -135,8 +155,8 @@ function bagMetode() {
 
 async function gambar() {
   ubin();
-  for (const id of ["s-pelacak", "s-masukan", "s-dampak", "s-asean", "s-target", "s-ringkas", "s-metode"]) if (!$(id)) $("isi").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
-  bagPelacak(); bagMasukan(); bagDampak(); bagAsean(); bagTarget(); bagRingkas(); bagMetode();
+  for (const id of ["s-pelacak", "s-pantau", "s-matriks", "s-masukan", "s-dampak", "s-asean", "s-target", "s-mitigasi", "s-ringkas", "s-metode"]) if (!$(id)) $("isi").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
+  bagPelacak(); bagPantau($("s-pantau")); bagMatriks($("s-matriks"), d.program); bagMasukan(); bagDampak(); bagAsean(); bagTarget(); await bagMitigasi(); bagRingkas(); bagMetode();
   document.querySelectorAll("[data-k]").forEach((e) => { e.textContent = tt(e.dataset.k); });
   document.title = tt("judul.halaman");
 }
@@ -148,5 +168,5 @@ async function gambar() {
   $("isi").replaceChildren();
   await gambar();
   saatBahasa(() => gambar());
-  if (location.hash) $(location.hash.slice(1))?.scrollIntoView();
+  if (location.hash && !/^#(pantau|matriks)$/.test(location.hash)) $(location.hash.slice(1))?.scrollIntoView();
 })();

@@ -69,7 +69,12 @@
 "met.tanggal": "Data dibangun {tanggal}.",
 "celah.0": "Durasi adalah perkiraan editorial (EST), bukan janji instansi.",
 "celah.1": "Angka biaya dibaca dari data biaya METI (hipotesis atau EST di sana); panduan tidak menambah angka baru.",
-"celah.2": "Syarat dokumen bersifat umum; PLN setempat dan pemberi dana dapat meminta tambahan."
+"celah.2": "Syarat dokumen bersifat umum; PLN setempat dan pemberi dana dapat meminta tambahan.",
+"cek.langkah": "Tandai langkah ini selesai",
+"cek.hitung": "{n} dari {m} butir dicentang, tersimpan di perangkat ini",
+"cek.hitung_gagal": "{n} dari {m} butir dicentang, tidak bisa disimpan di perangkat ini",
+"cek.cetak": "Cetak panduan ini",
+"cek.tautan": "Tautan panduan ini"
 },
 "en": {
 "judul.halaman": "Practical renewable-energy guides | METI Directory",
@@ -141,6 +146,11 @@
 "met.tanggal": "Data built {tanggal}.",
 "celah.0": "Durations are editorial estimates (EST), not agency promises.",
 "celah.1": "Cost figures are read from METI cost data (hypothesis or EST there); the guides add no new numbers.",
-"celah.2": "Document lists are general; local PLN and funders may ask for more."
+"celah.2": "Document lists are general; local PLN and funders may ask for more.",
+"cek.langkah": "Mark this step done",
+"cek.hitung": "{n} of {m} items checked, saved on this device",
+"cek.hitung_gagal": "{n} of {m} items checked, could not be saved on this device",
+"cek.cetak": "Print this guide",
+"cek.tautan": "Link to this guide"
 }
 }

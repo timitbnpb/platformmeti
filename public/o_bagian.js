@@ -11,6 +11,8 @@ import { namaMedia, logoLokal } from "/inti/nama_media.js";
 import { namaGelar } from "/inti/nama_baku.js";
 import { hlHtml, lambang } from "/profil.js";
 import "/inti/tip_grafik.js";
+import { gantt } from "/grafik.js";
+import { pimpinanLembaga, tahunDes } from "/inti/pimpinan_hitung.js";
 
 const inisial = (n) => String(n || "?").replace(/^(PT|CV|Yayasan|Pemerintah|Kementerian)\.?\s+/i, "").split(/\s+/).slice(0, 2).map((w) => w[0] || "").join("").toUpperCase();
 const tglKey = (s) => String(s || "").slice(0, 10);
@@ -216,6 +218,27 @@ export function bagPengurus({ daftar, sumber }) {
       akar.addEventListener("error", (e) => { const im = e.target; if (im.matches?.(".oj-or-f img")) im.replaceWith(document.createTextNode(im.dataset.ini || "")); }, true);
     },
   };
+}
+
+/* ---------- linimasa pimpinan (GM-21): satu baris per orang, hanya bila datanya cukup ---------- */
+export function bagLinimasa({ orang, id, dibangun }) {
+  const h = pimpinanLembaga(orang, id);
+  if (!h.tampil) return "";
+  const per = new Map();
+  for (const r of h.baris) {
+    const mulai = tahunDes(r.mulai), selesai = tahunDes(r.selesai);
+    if (!per.has(r.nama)) per.set(r.nama, { label: r.nama, rentang: [] });
+    per.get(r.nama).rentang.push({ mulai, selesai, tip: `${r.nama}: ${r.jabatan}, ${r.mulai.slice(0, 4)} ${t("gfi.lini.sd")} ${r.selesai ? r.selesai.slice(0, 4) : t("gfi.lini.kini")}` });
+  }
+  const dari = Math.floor(tahunDes(h.baris[0].mulai)), sampai = Math.max(tahunDes(String(dibangun).slice(0, 10)) ?? 0, dari + 1);
+  const judul = t("gfi.lini.judul", { n: angka(h.baris.length), o: angka(per.size), th: String(dari) });
+  const tautan = [...new Set(h.baris.map((r) => r.sumber_url).filter((u) => /^https?:\/\//.test(u)))].map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(new URL(u).hostname)}</a>`);
+  const catatan = [t("gfi.lini.catatan", { n: angka(h.tanpaMulai), m: angka(h.tanpaSelesai) }), h.dibatasi ? t("gfi.lini.batas") : ""].filter(Boolean).join(" ");
+  return exHtml({
+    id: "linimasa", ikon: "orang", topik: t("gfi.lini.topik"), judulHtml: esc(judul),
+    aksiHtml: sumberHtml(`${esc(t("pf.sumber_data", { tanggal: tanggal(dibangun) }))}<br>${tautan.join("<br>")}`),
+    isiHtml: `<div class="oj-bag-isi">` + gantt([...per.values()], { dari, sampai, label: judul }) + `<p class="jm-bantu">${esc(catatan)}</p></div>`,
+  });
 }
 
 /* ---------- bagan organisasi: induk di atas, organisasi ini, anak usaha dan anggota di bawah ---------- */

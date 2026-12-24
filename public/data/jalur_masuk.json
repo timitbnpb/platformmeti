@@ -1,0 +1,155 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "catatan": {
+  "id": "Jalur ini untuk badan usaha yang membangun pembangkit dan menjual listriknya ke PLN. Pengelompokan langkah dan instansi disusun METI untuk memudahkan membaca, bukan urutan yang ditetapkan peraturan. Isi tiap langkah dirujuk dari Izin dan kontrak, Panduan, Perizinan provinsi, dan daftar insentif.",
+  "en": "This path is for companies building a power plant and selling its electricity to PLN. METI grouped the steps and agencies for readability; it is not an order set by regulation. Each step refers to Permits and contracts, the Guide, provincial permitting, and the incentive list."
+ },
+ "teknologi": [
+  "surya",
+  "bayu",
+  "hidro",
+  "panas-bumi",
+  "bioenergi"
+ ],
+ "asal": [
+  "domestik",
+  "asing"
+ ],
+ "kepemilikan_asing": {
+  "terverifikasi": false,
+  "peraturan": [
+   "Perpres 10/2021 tentang Bidang Usaha Penanaman Modal",
+   "Perpres 49/2021 (perubahan atas Perpres 10/2021)"
+  ]
+ },
+ "langkah": [
+  {
+   "id": "lokasi",
+   "instansi": {
+    "id": "Pemerintah daerah dan PLN",
+    "en": "Regional government and PLN"
+   },
+   "panduan": 0,
+   "provinsi": true
+  },
+  {
+   "id": "modal",
+   "asal": [
+    "asing"
+   ],
+   "instansi": {
+    "id": "Kementerian Investasi/BKPM",
+    "en": "Ministry of Investment/BKPM"
+   },
+   "judul": {
+    "id": "Status penanaman modal asing dan batas kepemilikan",
+    "en": "Foreign investment status and ownership limit"
+   },
+   "kepemilikan": true
+  },
+  {
+   "id": "nib",
+   "instansi": {
+    "id": "OSS (perizinan berusaha)",
+    "en": "OSS (business licensing)"
+   },
+   "panduan": 1,
+   "tanya": [
+    "oss"
+   ]
+  },
+  {
+   "id": "lingkungan",
+   "instansi": {
+    "id": "Instansi lingkungan hidup",
+    "en": "Environmental agency"
+   },
+   "panduan": 2
+  },
+  {
+   "id": "pjbl",
+   "instansi": {
+    "id": "PLN",
+    "en": "PLN"
+   },
+   "panduan": 3,
+   "tanya": [
+    "waktu"
+   ],
+   "tanya_tek": {
+    "surya": [
+     "surya-bayu-ipp"
+    ],
+    "bayu": [
+     "surya-bayu-ipp"
+    ],
+    "hidro": [
+     "hidro"
+    ],
+    "panas-bumi": [
+     "panas-bumi"
+    ],
+    "bioenergi": [
+     "bioenergi"
+    ]
+   }
+  },
+  {
+   "id": "iuptlu",
+   "instansi": {
+    "id": "Kementerian ESDM",
+    "en": "Ministry of Energy and Mineral Resources"
+   },
+   "judul": {
+    "id": "Izin usaha penyediaan tenaga listrik (IUPTLU)",
+    "en": "Electricity supply business licence (IUPTLU)"
+   },
+   "tanya": [
+    "iuptlu"
+   ]
+  },
+  {
+   "id": "insentif",
+   "instansi": {
+    "id": "Kementerian Keuangan dan ESDM",
+    "en": "Ministry of Finance and Ministry of Energy"
+   },
+   "judul": {
+    "id": "Periksa insentif dan harga patokan",
+    "en": "Check incentives and ceiling price"
+   },
+   "tanya": [
+    "insentif"
+   ],
+   "insentif": {
+    "semua": [
+     "ins_harga_patokan_perpres112",
+     "ins_bea_masuk_pembangkit",
+     "ins_bea_masuk_mesin",
+     "ins_tax_holiday",
+     "ins_tkdn_esdm"
+    ],
+    "panas-bumi": [
+     "ins_ppn_panas_bumi"
+    ]
+   }
+  },
+  {
+   "id": "dana",
+   "instansi": {
+    "id": "Pemberi dana",
+    "en": "Funders"
+   },
+   "panduan": 4
+  },
+  {
+   "id": "cod",
+   "instansi": {
+    "id": "Sektor ketenagalistrikan (ESDM)",
+    "en": "Electricity sector (ESDM)"
+   },
+   "panduan": 5
+  }
+ ]
+}

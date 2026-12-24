@@ -1,6 +1,7 @@
 /* /ringkasan: ringkasan eksekutif nasional, satu halaman siap cetak, dari /data/ringkasan_eksekutif.json (scripts/pipa/ringkasan_eksekutif.mjs).
    Delapan angka kunci berlabel bukti dan sumber, perubahan bulan ini, lima temuan bernomor, peta mini provinsi; cetak/PDF dan bagikan.
-   Semua teks dari kamus (re2.*). Angka tanpa sumber tidak tampil. INP: cetak hanya menandai kelas lalu memanggil print. */
+   Semua teks dari kamus (re2.*). Angka tanpa sumber tidak tampil. INP: cetak hanya menandai kelas lalu memanggil print.
+   Tiap angka (GM-05): deret mini dan selisih tahunan hanya bila deretnya satu sumber, jangkar ?angka=<kode>#ringkasan, dan tombol koreksi dataset. */
 import { khUbin } from "/inti/kh.js";
 import "/inti/tip_grafik.js";
 import { t, angka, tanggal } from "/i18n.js";
@@ -10,9 +11,13 @@ import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { muatData, tampilGalat, saatBahasa, amanUrl } from "/analisis.js";
 import { buktiAtau } from "/inti/bukti.js";
+import { laporAngkaHtml } from "/inti/koreksi.js";
+import { muatTeks, tt } from "/info_kerangka.js";
+import { deretAngka, deretSvgHtml } from "/rapor_triwulan_hitung.js";
 
 const $ = (id) => document.getElementById(id);
-const S = { d: null, geo: null };
+const S = { d: null, geo: null, deret: {} };
+const jangkar = (kode) => `/insight?angka=${encodeURIComponent(kode)}#ringkasan`;
 const fmt = (v, d = 0) => angka(v, { desimal: d });
 const KELAS_BUKTI = { resmi: "jm-pil-ok", "via-pihak-ketiga": "jm-pil", campuran: "jm-pil", riset: "jm-pil", est: "jm-pil-warn" };
 const DESIMAL = { kapasitas: 0, bauran: 1, investasi: 1, proyek: 0, regulasi: 0, kerja: 0, modul: 2, emisi: 1 };
@@ -25,15 +30,30 @@ function sumberIsi(a) {
 }
 const buktiPil = (tingkat) => buktiAtau(tingkat, `<span class="jm-pil ${KELAS_BUKTI[tingkat] || "jm-pil"}">${esc(t("re2.bukti." + tingkat))}</span>`, { tag: "span", fokus: true });
 
+/* selisih tahunan: angka persen dibandingkan dalam poin, lainnya dalam persen perubahan */
+function deretHtml(a) {
+  const d = S.deret[a.kode];
+  if (!d) return "";
+  const seri = d.seri.slice(-10), s = d.selisih, poin = a.satuan === "%", v = s ? (poin ? s.sekarang.v - s.sebelum.v : s.persen) : null;
+  const bedaHtml = () => (v == null || a.kode === "modul" ? "" : `<span class="jm-pil">${esc(tt(poin ? "re.selisih_poin" : "re.selisih_persen", { n: (v > 0 ? "+" : "") + fmt(v, 1), tahun: s.sebelum.t }))}</span>`);
+  return `<div class="re-ang-d">${deretSvgHtml(seri, tt("re.deret", { a: seri[0].t, z: seri.at(-1).t }), "re-deret")}${bedaHtml()}</div>`;
+}
+/* satuan di data berbahasa Indonesia; terjemahannya di teks_ringkasan.json, satuan internasional (MW, %) dipakai apa adanya */
+const satuanTeks = (u) => { const k = "satuan." + u, v = tt(k); return v === k ? u : v; };
+function aksiAngkaHtml(a) {
+  const nilai = `${fmt(a.nilai, DESIMAL[a.kode] ?? 0)} ${satuanTeks(a.satuan)}`;
+  return `<div class="re-ang-a no-cetak"><button type="button" class="jm-bagi-b" data-jm-salin="${esc(location.origin + jangkar(a.kode))}" title="${esc(t("aksi.salin"))}" aria-label="${esc(t("aksi.salin"))}: ${esc(t("re2.a." + a.kode))}">${ikon("tautan", 16)}</button>${laporAngkaHtml({ entitas: "dataset", id: "ringkasan_eksekutif.json", nama: t("re2.a." + a.kode), kolom: a.kode, nilai })}</div>`;
+}
+
 function kartuAngka(a) {
   const x = a.tambahan || {};
   const ekstra = a.kode === "proyek" ? `<span class="jm-pil jm-pil-warn">${ikon("peringatan", 14)}${esc(t("re2.lambat", { n: fmt(x.terlambat) }))}</span>`
     : a.kode === "regulasi" ? `<span class="jm-pil">${esc(t("re2.bulan_ini", { n: fmt(x.bulan_ini) }))}</span>`
     : a.kode === "modul" ? `<span class="jm-pil jm-pil-ok">${esc(t("re2.modul_ubah", { p: fmt(((a.nilai - x.sebelum) / x.sebelum) * 100, 1), tahun: x.tahun_sebelum }))}</span>` : "";
-  return `<li class="re-ang"><div class="re-ang-k"><span class="re-ang-ik">${ikon(a.ikon, 20)}</span><h3 class="re-ang-l">${esc(t("re2.a." + a.kode))}</h3>${sumberHtml(sumberIsi(a))}</div>
-    <p class="re-ang-n"><b>${esc(fmt(a.nilai, DESIMAL[a.kode] ?? 0))}</b><span>${esc(a.satuan)}</span></p>
-    <p class="re-ang-s">${esc(t("re2.as." + a.kode, { tahun: a.tahun }))}</p>
-    <div class="re-ang-b">${buktiPil(a.est ? "est" : a.tingkat)}${ekstra}</div></li>`;
+  return `<li class="re-ang" id="angka-${esc(a.kode)}" tabindex="-1"><div class="re-ang-k"><span class="re-ang-ik">${ikon(a.ikon, 20)}</span><h3 class="re-ang-l">${esc(t("re2.a." + a.kode))}</h3>${sumberHtml(sumberIsi(a))}</div>
+    <p class="re-ang-n"><b>${esc(fmt(a.nilai, DESIMAL[a.kode] ?? 0))}</b><span>${esc(satuanTeks(a.satuan))}</span></p>
+    <p class="re-ang-s">${esc(t("re2.as." + a.kode, { tahun: a.tahun }))}</p>${deretHtml(a)}
+    <div class="re-ang-b">${buktiPil(a.est ? "est" : a.tingkat)}${ekstra}${aksiAngkaHtml(a)}</div></li>`;
 }
 
 function temuanHtml(f) {
@@ -100,13 +120,33 @@ function cetak() {
   requestAnimationFrame(() => requestAnimationFrame(() => window.print()));
 }
 
+/* deret mini dimuat sesudah halaman tergambar; tanpa berkas atau tanpa kamus, kartu tampil tanpa deret */
+let kamus;
+async function muatDeret() {
+  try {
+    const [, target, harga, ember] = await Promise.all([kamus, muatData("target.json"), muatData("harga_komponen.json"), muatData("ember_bulanan.json")]);
+    for (const a of S.d.angka) S.deret[a.kode] = deretAngka(a, { target, harga, ember }, DESIMAL[a.kode] ?? 0);
+  } catch (e) { return; }
+  for (const a of S.d.angka) if (S.deret[a.kode]) $("angka-" + a.kode)?.querySelector(".re-ang-s")?.insertAdjacentHTML("afterend", deretHtml(a));
+}
+function keJangkar() {
+  const el = $("angka-" + new URLSearchParams(location.search).get("angka"));
+  if (!el) return;
+  el.classList.add("re-ang-pilih");
+  el.scrollIntoView({ block: "center" });
+  el.focus({ preventScroll: true });
+}
+
 async function mulai() {
   $("reIsi").innerHTML = hantuHtml(6);
+  kamus = muatTeks("ringkasan");
   try {
+    await kamus.catch(() => {});
     [S.d, S.geo] = await Promise.all([muatData("ringkasan_eksekutif.json"), fetch("/geo/provinsi.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
   } catch (e) { return tampilGalat($("reIsi"), mulai); }
   document.title = `${t("re2.judul")} | ${t("jm.merek")}`;
   gambar();
+  muatDeret().then(keJangkar);
   $("reAksi").addEventListener("click", (e) => { if (e.target.closest("[data-re=cetak]")) cetak(); });
 }
 saatBahasa(() => { if (S.d) gambar(); });

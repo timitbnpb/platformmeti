@@ -7,6 +7,8 @@ import { namaProyek } from "/inti/nama_proyek.js";
 import { sumberHtml, unduhRegHtml, exHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { penerbitHtml } from "/penerbit.js";
 import { jumlahProyek } from "/inti/cakupan.js";
+import { mwProyek } from "/inti/mw.js";
+import { statusProyek } from "/inti/status_proyek.js";
 import { muat, label, namaRegulasi, sembunyi } from "/publik.js";
 
 import { LOGO_ORG, LOGO_NAMA, logoOrg } from "/inti/logo_org.js";
@@ -22,8 +24,8 @@ const IKON_DS = { proyek: "proyek", pengembang: "direktori", regulasi: "regulasi
 const BELUM = "IPP?";
 const BUMN = /^(PLN|Indonesia Power|Pembangkitan Jawa Bali|Inalum|Jasa Tirta)/i;
 const jml = (a, f) => a.reduce((s, x) => s + (f(x) || 0), 0);
-const sat = (p) => p.kapasitas?.[0]?.nilai || 0;
-const st = (p) => p.status?.[0]?.nilai;
+const sat = (p) => mwProyek(p) ?? 0;
+const st = statusProyek;
 const inisial = (n) => { const w = String(n).split(/\s+/).filter(Boolean); const r = w.length > 1 ? w[0][0] + w[1][0] : (w[0] || "").slice(0, 2); return r[0].toUpperCase() + r.slice(1).toLowerCase(); };
 
 function pemilik(nilai) {

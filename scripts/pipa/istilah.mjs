@@ -188,7 +188,7 @@ export function gabung(masuk) {
 
 const adaSingkatan = (a) => (a.match(/[A-Z]/g) || []).length >= 2;
 const pendek = (s) => { const k = s.split(/(?<=[.])\s/)[0]; return k.length > 150 ? k.slice(0, 147).replace(/\s+\S*$/, "") + "..." : k; };
-/** Indeks ringan untuk hover seluruh situs: m = [alias, id, peka-huruf], d = {id: [nama, id, en, resmi]}. Alias ambigu dibuang. */
+/** Hover seluruh situs (ditulis ke dua berkas: istilah_hover.json = m, istilah_hover_def.json = d): m = [alias, id, peka-huruf], d = {id: [nama, id, en, resmi]}. Alias ambigu dibuang. */
 export function hover(daftar) {
   const hit = new Map();
   for (const h of daftar) for (const a of new Set([h.nama, ...h.alias])) {
@@ -213,7 +213,9 @@ export function bangun() {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const out = bangun();
   fs.writeFileSync(path.join(PUB, "data/istilah.json"), JSON.stringify(out) + "\n");
-  fs.writeFileSync(path.join(PUB, "data/istilah_hover.json"), JSON.stringify(hover(out.istilah)) + "\n");
+  const { m, d } = hover(out.istilah); // indeks dimuat di tiap halaman, definisi baru saat istilah disentuh
+  fs.writeFileSync(path.join(PUB, "data/istilah_hover.json"), JSON.stringify({ m }) + "\n");
+  fs.writeFileSync(path.join(PUB, "data/istilah_hover_def.json"), JSON.stringify({ d }) + "\n");
   (await import("./potong_data.mjs")).tulis(); // potongan untuk layar /panduan#istilah
   console.log(out.jumlah, "istilah gabungan;", JSON.stringify(out.sumber_hitung));
 }

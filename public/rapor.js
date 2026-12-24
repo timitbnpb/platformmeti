@@ -1,6 +1,7 @@
 /* /rapor: rapor bulanan dan tahunan "Kondisi EBT Indonesia" dari /data/rapor/<periode>.json (scripts/pipa/rapor_bulanan.mjs).
    Kepala standar (judul, 4 ubin, segmen jenis, pilih periode, PNG/PDF), kartu perbandingan hanya metrik sebanding, empat bagian bernomor dengan logo dan nama yang digabung (rapor_nama.js),
-   kartu regulasi dan berita, arsip, kutipan. Sel kosong "-" bertooltip alasan. Teks layar dari kamus. */
+   kartu regulasi dan berita, arsip, kutipan. Sel kosong "-" bertooltip alasan. Teks layar dari kamus.
+   Jenis triwulanan (GM-04): enam bidang dari /data/rapor/<YYYY>-T<n>.json (rumus di rapor_triwulan_hitung.js), teks di /data/teks_rapor.json. */
 import { khUbin } from "/inti/kh.js";
 import { t, ada, angka, tanggal, bahasa } from "/i18n.js";
 import { esc, ikon, hantuHtml } from "/inti/umum.js";
@@ -12,6 +13,8 @@ import { namaMedia, logoLokal } from "/inti/nama_media.js";
 import { NORM } from "/inti/org_sensus.js";
 import { muatData, tampilGalat, saatBahasa } from "/analisis.js";
 import { gabungPengembang, gabungPendana, namaPendanaBaku, logoHtml, uangRingkas } from "/rapor_nama.js";
+import { muatTeks, tt } from "/info_kerangka.js";
+import { deretSvgHtml, matriksTriwulan } from "/rapor_triwulan_hitung.js";
 
 const $ = (id) => document.getElementById(id);
 const S = { idx: null, r: null, jenis: "bulanan", periode: "", ref: null };
@@ -19,7 +22,8 @@ const TB = new Map();
 const PER = 10;
 const num = (n, d = 0) => angka(n, { desimal: d });
 
-const namaPeriode = (jenis, p) => (jenis === "tahunan" ? p : new Intl.DateTimeFormat(bahasa(), { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(p + "-01T00:00:00Z")));
+const namaTw = (p) => tt("tw.periode", { q: p.slice(-1), tahun: p.slice(0, 4) });
+const namaPeriode = (jenis, p) => (jenis === "triwulanan" ? namaTw(p) : jenis === "tahunan" ? p : new Intl.DateTimeFormat(bahasa(), { month: "long", year: "numeric", timeZone: "UTC" }).format(new Date(p + "-01T00:00:00Z")));
 const namaTek = (k) => (ada("an.tek." + k) ? t("an.tek." + k) : k);
 const kosong = (alasanKunci) => `<span class="rp-kosong" title="${esc(t(alasanKunci))}" tabindex="0">-</span>`;
 const sel = (label, isi, kelas = "") => `<td data-label="${esc(label)}"${kelas ? ` class="${kelas}"` : ""}>${isi}</td>`;
@@ -33,8 +37,9 @@ function tabelH(id, kolom, baris, { per = PER, satuan = "jm.pag.u.data", kosongK
 function isiTabel(id) {
   const s = TB.get(id), n = s.baris.length, maks = Math.max(1, Math.ceil(n / s.per)); s.hal = Math.min(s.hal, maks);
   const lihat = s.baris.slice((s.hal - 1) * s.per, s.hal * s.per);
-  const kep = s.kolom.map((c) => `<th scope="col" class="${c.kelas || ""}">${esc(t(c.k))}</th>`).join("");
-  const isi = lihat.map((b, i) => `<tr>${s.kolom.map((c) => sel(t(c.k), c.sel(b, (s.hal - 1) * s.per + i), c.kelas || "")).join("")}</tr>`).join("") || `<tr><td colspan="${s.kolom.length}">${kosong("rp.kosong.data")}</td></tr>`;
+  const label = (c) => c.label ?? t(c.k);
+  const kep = s.kolom.map((c) => `<th scope="col" class="${c.kelas || ""}">${esc(label(c))}</th>`).join("");
+  const isi = lihat.map((b, i) => `<tr>${s.kolom.map((c) => sel(label(c), c.sel(b, (s.hal - 1) * s.per + i), c.kelas || "")).join("")}</tr>`).join("") || `<tr><td colspan="${s.kolom.length}">${kosong("rp.kosong.data")}</td></tr>`;
   return `<div class="jm-gulir"><table class="jm-tabel rp-t"><thead><tr>${kep}</tr></thead><tbody>${isi}</tbody></table></div>${n > s.per ? paginasiHtml({ hal: s.hal, total: n, per: s.per, satuan: s.satuan }) : ""}`;
 }
 
@@ -61,6 +66,10 @@ function kartuBanding(r) {
 }
 
 function ubinData(r) {
+  if (r.jenis === "triwulanan") {
+    const n = (a) => num(r.bidang.filter((b) => b.arah === a).length);
+    return [{ ikon: "grafik", nilai: n("naik"), label: tt("tw.ubin.naik") }, { ikon: "tingkat", nilai: n("turun"), label: tt("tw.ubin.turun") }, { ikon: "centang", nilai: n("tetap"), label: tt("tw.ubin.tetap") }, { ikon: "info", nilai: n(null), label: tt("tw.ubin.belum") }];
+  }
   const u = r.ubin, sejak = r.cakupan?.berita_sejak || "", belumB = sejak && bulanKe(r.periode) < sejak;
   const nilai = (v) => (v == null ? "-" : num(v, v % 1 ? 1 : 0));
   return [{ ikon: "proyek", nilai: nilai(u.mw_baru), satuan: u.mw_baru == null ? "" : "MW", label: t("rp.u.mw") }, { ikon: "centang", nilai: nilai(u.proyek_cod), label: t("rp.u.cod") }, { ikon: "regulasi", nilai: nilai(u.regulasi), label: t("rp.u.reg") }, { ikon: "berita", nilai: belumB ? "-" : nilai(u.berita), label: t("rp.u.berita") }];
@@ -74,7 +83,7 @@ function dataGrafik(r) {
 }
 function grafikSvg(g) {
   const maks = Math.max(1, ...g.kol.map((k) => k.v)), W = 360, H = 190, dasar = 150, lebar = Math.min(48, (W - 20) / g.kol.length - 10), langkah = (W - 20) / g.kol.length;
-  const batang = g.kol.map((k, i) => { const h = Math.max(1, k.v / maks * 120), x = 10 + i * langkah + (langkah - lebar) / 2; return `<rect x="${x}" y="${dasar - h}" width="${lebar}" height="${h}" rx="4" class="rp-b"/><text x="${x + lebar / 2}" y="${dasar - h - 5}" text-anchor="middle" class="rp-bv" font-size="11">${esc(num(k.v, k.v % 1 ? 1 : 0))}</text><text x="${x + lebar / 2}" y="${dasar + 16}" text-anchor="middle" class="rp-bl" font-size="10">${esc(k.label.length > 11 ? k.label.slice(0, 10) + "." : k.label)}</text>`; }).join("");
+  const batang = g.kol.map((k, i) => { const h = k.v ? Math.max(1, k.v / maks * 120) : 0, x = 10 + i * langkah + (langkah - lebar) / 2; return `<rect x="${x}" y="${dasar - h}" width="${lebar}" height="${h}" rx="4" class="rp-b"/><text x="${x + lebar / 2}" y="${dasar - h - 5}" text-anchor="middle" class="rp-bv" font-size="11">${esc(k.v == null ? "-" : num(k.v, k.v % 1 ? 1 : 0))}</text><text x="${x + lebar / 2}" y="${dasar + 16}" text-anchor="middle" class="rp-bl" font-size="10">${esc(k.label.length > 11 ? k.label.slice(0, 10) + "." : k.label)}</text>`; }).join("");
   return `<svg viewBox="0 0 ${W} ${H}" class="rp-grafik" role="img" aria-label="${esc(g.judul)}"><line x1="6" x2="${W - 6}" y1="${dasar}" y2="${dasar}" class="rp-sumbu"/>${batang}</svg>`;
 }
 
@@ -145,7 +154,7 @@ const ENERGI_UMUM = /minyak|lpg|bbm|migas|batubara|batu bara|gas bumi/i;
 const logoPenerbit = (inst) => (/ESDM|Energi dan Sumber/i.test(inst) ? "/img/logo/esdm.png" : /Pemerintah|Provinsi|Kota|Kabupaten|Gubernur|Bupati|Walikota/i.test(inst) ? "/img/penerbit/garuda.png" : "");
 function kartuReg(x) {
   const full = S.ref?.reg.get(x.id) || {}, inst = full.instansi_penerbit || "", lg = logoPenerbit(inst), nomor = full.nomor ? `${(full.jenis || x.jenis || "").toUpperCase()} ${full.nomor}/${full.tahun}` : (x.jenis || "").toUpperCase();
-  return `<li class="rp-kt"><span class="rp-lg rp-lg-b">${lg ? `<img src="${esc(lg)}" alt="" loading="lazy" decoding="async">` : ikon("regulasi", 20)}</span><div class="rp-kt-t"><a class="rp-kt-j" href="/regulasi#${esc(x.id)}">${esc(x.judul)}</a><div class="rp-kt-m"><span class="jm-pil">${esc(nomor)}</span><time datetime="${esc(x.tanggal)}">${esc(tanggal(x.tanggal))}</time>${ENERGI_UMUM.test(x.judul) ? `<span class="jm-pil jm-pil-warn">${esc(t("rp.terkait_energi"))}</span>` : ""}</div>${inst ? `<small>${esc(inst)}</small>` : ""}</div>${unduhRegHtml({ judul: x.judul, url_pdf: full.url_pdf, url_sumber: full.url_sumber || full.url_sumber })}</li>`;
+  return `<li class="rp-kt"><span class="rp-lg rp-lg-b">${lg ? `<img src="${esc(lg)}" alt="" loading="lazy" decoding="async">` : ikon("regulasi", 20)}</span><div class="rp-kt-t"><a class="rp-kt-j" href="/regulasi?id=${esc(encodeURIComponent(x.id))}">${esc(x.judul)}</a><div class="rp-kt-m"><span class="jm-pil">${esc(nomor)}</span><time datetime="${esc(x.tanggal)}">${esc(tanggal(x.tanggal))}</time>${ENERGI_UMUM.test(x.judul) ? `<span class="jm-pil jm-pil-warn">${esc(t("rp.terkait_energi"))}</span>` : ""}</div>${inst ? `<small>${esc(inst)}</small>` : ""}</div>${unduhRegHtml({ judul: x.judul, url_pdf: full.url_pdf, url_sumber: full.url_sumber || full.url_sumber })}</li>`;
 }
 const TEKB = [[/surya|plts|solar|panel/i, "surya"], [/bayu|angin|wind/i, "bayu"], [/panas bumi|geothermal|pltp/i, "panas-bumi"], [/hidro|plta|air /i, "hidro"], [/nuklir|pltn/i, "nuklir"], [/baterai|storage|penyimpanan/i, "penyimpanan"], [/biomassa|bioenergi|biodiesel|bioetanol|sampah/i, "bioenergi"], [/regulasi|kebijakan|aturan|tarif|insentif/i, "kebijakan"], [/listrik|pln|jaringan/i, "jaringan"]];
 function kartuBerita(x) {
@@ -159,7 +168,7 @@ function daftarKartu(judulKunci, ik, baris, kartu, tambah = "") {
 /* ---------- badan rapor ---------- */
 function kutipHtml(r, nama) {
   const kutip = t("rp.kutip.isi", { nama, tgl: tanggal(r.dibekukan), url: `${location.origin}/target#${r.periode}` });
-  return `<section class="rp-bag rp-kutip-k no-cetak"><span class="rp-kutip-ik">${ikon("salin", 20)}</span><div class="rp-kutip-t"><b>${esc(t("rp.kutip"))}</b><p class="rp-kutip" id="rpKutip">${esc(kutip)}</p></div><button type="button" class="jm-tbl" data-aksi="salin">${ikon("salin", 16)}<span>${esc(t("rp.salin"))}</span></button><details class="rp-info"><summary aria-label="${esc(t("rp.info"))}" title="${esc(t("rp.info"))}">${ikon("info", 18)}</summary><div class="rp-pop"><p>${esc(t("rp.beku", { tgl: tanggal(r.dibekukan) }))}</p><p>${esc(t("rp.catatan_data", { sejak: r.cakupan.berita_sejak || "-" }))}</p></div></details></section>`;
+  return `<section class="rp-bag rp-kutip-k no-cetak"><span class="rp-kutip-ik">${ikon("salin", 20)}</span><div class="rp-kutip-t"><b>${esc(t("rp.kutip"))}</b><p class="rp-kutip" id="rpKutip">${esc(kutip)}</p></div><button type="button" class="jm-tbl" data-aksi="salin">${ikon("salin", 16)}<span>${esc(t("rp.salin"))}</span></button>${r.cakupan ? `<details class="rp-info"><summary aria-label="${esc(t("rp.info"))}" title="${esc(t("rp.info"))}">${ikon("info", 18)}</summary><div class="rp-pop"><p>${esc(t("rp.beku", { tgl: tanggal(r.dibekukan) }))}</p><p>${esc(t("rp.catatan_data", { sejak: r.cakupan.berita_sejak || "-" }))}</p></div></details>` : ""}</section>`;
 }
 function badanRapor(r) {
   const nama = namaPeriode(r.jenis, r.periode), g = dataGrafik(r), th = r.jenis === "tahunan";
@@ -170,6 +179,48 @@ function badanRapor(r) {
     ${bagian1(r.bagian)}${bagian2(r.bagian)}${bagian3(r.bagian)}${bagian4(r.bagian)}${kutipHtml(r, nama)}</article>`;
 }
 
+/* ---------- triwulanan: enam bidang ---------- */
+const IKON_BIDANG = { bauran: "grafik", kapasitas: "petir", pengadaan: "palu", regulasi: "regulasi", pendanaan: "kartu", emisi: "globe" };
+const des = (v) => num(v, v % 1 ? 1 : 0);
+const tglPendek = (s) => (s.length === 7 ? namaPeriode("bulanan", s) : tanggal(s));
+const labelBanding = (l) => (/-T[1-4]$/.test(l) ? namaTw(l) : /^\d{4}-\d{2}$/.test(l) ? namaPeriode("bulanan", l) : l);
+function kartuBidangHtml(b, i) {
+  const a = b.angka, bd = b.banding;
+  const arahHtml = () => (b.arah ? `<span class="jm-pil">${esc(tt("tw.arah." + b.arah))}</span><span class="jm-pil jm-pil-warn">${esc(tt("tw.hipotesis"))}</span>` : `<span class="jm-pil jm-pil-warn">${esc(tt("tw.arah.belum"))}</span>`);
+  const tautHtml = () => (a?.sumber?.url ? `<a href="${esc(a.sumber.url)}"${a.sumber.url.startsWith("/") ? "" : ' target="_blank" rel="noopener noreferrer"'}>${esc(a.sumber.judul || tt("tw.sumber_situs"))}</a>` : "");
+  const isiAngkaHtml = () => (a
+    ? `<p class="rp-tw-n"><b>${esc(des(a.nilai))}</b><span>${esc(tt("tw.satuan." + a.satuan))}</span></p><p class="rp-tw-k">${esc(tt("tw.angka." + b.kode, { label: labelBanding(a.label) }))}</p>${deretSvgHtml(b.seri, b.seri ? tt("tw.deret", { a: b.seri[0]?.t, z: b.seri.at(-1)?.t }) : "", "rp-deret")}<p class="rp-tw-s">${tautHtml()}${a.sumber?.tanggal ? `<span>${esc(tt("tw.per", { tgl: tanggal(a.sumber.tanggal) }))}</span>` : ""}</p>`
+    : `<p class="rp-tw-n"><b>-</b></p><p class="rp-tw-k">${esc(tt("tw.alasan." + (b.alasan || "tanpa_data")))}</p>`);
+  const mengapa = bd
+    ? tt(bd.persen == null ? "tw.banding.hitung" : "tw.banding.ukur", { a: des(bd.sebelum), la: labelBanding(bd.label_sebelum), b: des(bd.sekarang), lb: labelBanding(bd.label_sekarang), p: bd.persen == null ? "" : (bd.persen > 0 ? "+" : "") + num(bd.persen, 1) })
+    : tt("tw.alasan." + b.alasan);
+  const kol = [
+    { label: tt("tw.k.tanggal"), sel: (x) => esc(tglPendek(x.tanggal)) },
+    { label: tt("tw.k.peristiwa"), kelas: "rp-nama", sel: (x) => (x.url ? `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.judul)}</a>` : esc(x.judul)) },
+    { label: tt("tw.k.sumber"), sel: (x) => esc(x.sumber || "-") },
+  ];
+  const lebih = b.jumlah_peristiwa > b.peristiwa.length ? `<p class="rp-cat">${ikon("info", 14)}<span>${esc(tt("tw.dipotong", { n: num(b.peristiwa.length), t: num(b.jumlah_peristiwa) }))}</span></p>` : "";
+  const daftarHtml = () => (b.peristiwa.length ? tabelH("tw-" + b.kode, kol, b.peristiwa, { per: 5 }) + lebih : `<p class="rp-cat">${ikon("info", 14)}<span>${esc(tt("tw.tanpa_peristiwa"))}</span></p>`);
+  return `<section class="rp-bag" aria-labelledby="rpTw${esc(i)}"><div class="rp-bag-k"><span class="rp-no" aria-hidden="true">${esc(i + 1)}</span><div class="rp-bag-t"><h2 id="rpTw${esc(i)}">${esc(tt("tw.bidang." + b.kode))}</h2><p class="rp-tw-arah">${arahHtml()}</p></div><span class="rp-tw-ik">${ikon(IKON_BIDANG[b.kode] || "info", 20)}</span></div>
+    <div class="rp-tw-atas"><div class="rp-tw-kotak">${isiAngkaHtml()}</div><div class="rp-tw-kotak"><h3 class="rp-sub">${esc(tt("tw.arah_j"))}</h3><p class="rp-lead">${esc(mengapa)}</p></div></div>
+    <div class="rp-sub-w"><h3 class="rp-sub">${ikon("kalender", 16)}<span>${esc(tt("tw.peristiwa"))}</span><small>${esc(num(b.jumlah_peristiwa))}</small></h3>${daftarHtml()}</div></section>`;
+}
+const kolomHtml = (g) => grafikSvg(g);
+/* empat triwulan x enam bidang; klik sel membuka periodenya (penangan data-p di mulai) */
+function matriksHtml() {
+  const m = matriksTriwulan(S.tw || []);
+  if (!m?.periode?.length) return "";
+  const q = (p) => tt("tw.m.q", { q: p.slice(-1), tahun: p.slice(0, 4) });
+  const semua = m.baris.flatMap((b) => b.sel), n = (a) => num(semua.filter((s) => s.arah === a).length);
+  const selHtml = (b, s) => `<td data-label="${esc(q(s.periode))}" class="jm-tengah"><button type="button" class="rp-mx" data-j="triwulanan" data-p="${esc(s.periode)}" aria-label="${esc(tt("tw.bidang." + b.kode) + ", " + namaTw(s.periode))}"><b>${s.arah ? esc(tt("tw.arah." + s.arah)) : "-"}</b><span>${s.angka ? esc(`${des(s.angka.nilai)} ${tt("tw.satuan." + s.angka.satuan)} (${labelBanding(s.angka.label)})`) : "-"}</span><small>${s.jumlah == null ? "-" : esc(tt("tw.m.peristiwa", { n: num(s.jumlah) }))}</small></button></td>`;
+  const kepHtml = () => m.periode.map((p) => `<th scope="col">${esc(q(p.periode))}${p.berjalan ? ` <span class="jm-pil jm-pil-warn">${esc(tt("tw.m.berjalan"))}</span>` : ""}</th>`).join("");
+  const kol = { judul: tt("tw.m.kolom"), kol: m.periode.map((p) => ({ label: "T" + p.periode.slice(-1) + (p.berjalan ? "*" : ""), v: p.jumlah })) };
+  return `<section class="rp-bag" aria-labelledby="rpMx"><h2 id="rpMx" class="rp-h2">${ikon("tabel", 20)}<span>${esc(tt("tw.m.j", { naik: n("naik"), turun: n("turun"), total: num(semua.length) }))}</span></h2><p class="rp-lead">${esc(tt("tw.m.s"))} <span class="jm-pil jm-pil-warn">${esc(tt("tw.hipotesis"))}</span></p><div class="jm-gulir"><table class="jm-tabel rp-t rp-mxt"><thead><tr><th scope="col">${esc(tt("tw.m.bidang"))}</th>${kepHtml()}</tr></thead><tbody>${m.baris.map((b) => `<tr><td data-label="${esc(tt("tw.m.bidang"))}" class="rp-nama">${esc(tt("tw.bidang." + b.kode))}</td>${b.sel.map((s) => selHtml(b, s)).join("")}</tr>`).join("")}</tbody></table></div><h3 class="rp-sub">${esc(kol.judul)}</h3>${kolomHtml(kol)}${m.periode.some((p) => p.berjalan) ? `<p class="rp-cat">${ikon("info", 14)}<span>${esc(tt("tw.m.ket_berjalan"))}</span></p>` : ""}<p class="rp-cat">${ikon("info", 14)}<span>${esc(tt("tw.m.sumber", { tgl: tanggal(S.r.dibekukan) }))}</span></p></section>`;
+}
+function badanTriwulan(r) {
+  const caraHtml = () => `<section class="rp-bag"><details class="rp-cara" open><summary>${ikon("info", 18)}<span>${esc(tt("tw.cara"))}</span></summary><ul><li>${esc(tt("tw.cara.ukur", { p: num(r.ambang.ukuran_persen) }))}</li><li>${esc(tt("tw.cara.hitung", { n: num(r.ambang.hitungan) }))}</li><li>${esc(tt("tw.cara.belum"))}</li><li>${esc(tt("tw.cara.siaran"))}</li></ul></details></section>`;
+  return `<article class="rp-rapor" id="rpRapor">${matriksHtml()}${caraHtml()}${r.bidang.map((b, i) => kartuBidangHtml(b, i)).join("")}${kutipHtml(r, namaTw(r.periode))}</article>`;
+}
 
 /* ---------- PNG lewat kanvas ---------- */
 function unduhPng() {
@@ -193,14 +244,17 @@ function unduhPng() {
 /* ---------- arsip dan kepala ---------- */
 function arsipHtml() {
   const baru = (p, daftar) => daftar[0] === p;
-  const kel = (jenis, ik, daftar) => `<div class="rp-arsip-k"><h3 class="rp-sub">${ikon(ik, 16)}<span>${esc(t("rp.arsip." + jenis))}</span><small>${esc(num(daftar.length))}</small></h3><ul class="rp-arsip-l">${daftar.map((p) => `<li><a class="rp-ar${S.periode === p ? " rp-ar-on" : ""}" href="#${p}" data-p="${p}" data-j="${jenis}"${S.periode === p ? ' aria-current="page"' : ""}>${ikon("kalender", 16)}<span>${esc(namaPeriode(jenis, p))}</span>${baru(p, daftar) ? `<span class="jm-pil jm-pil-ok">${esc(t("rp.baru"))}</span>` : ""}</a></li>`).join("")}</ul></div>`;
-  return `<section class="rp-bag rp-arsip no-cetak"><h2 class="rp-h2">${ikon("kalender", 20)}<span>${esc(t("rp.arsip"))}</span></h2><div class="rp-arsip-g">${kel("bulanan", "kalender", S.idx.bulanan)}${kel("tahunan", "tahun", S.idx.tahunan)}</div></section>`;
+  const kel = (jenis, ik, daftar, judul = t("rp.arsip." + jenis)) => `<div class="rp-arsip-k"><h3 class="rp-sub">${ikon(ik, 16)}<span>${esc(judul)}</span><small>${esc(num(daftar.length))}</small></h3><ul class="rp-arsip-l">${daftar.map((p) => `<li><a class="rp-ar${S.periode === p ? " rp-ar-on" : ""}" href="#${p}" data-p="${p}" data-j="${jenis}"${S.periode === p ? ' aria-current="page"' : ""}>${ikon("kalender", 16)}<span>${esc(namaPeriode(jenis, p))}</span>${baru(p, daftar) ? `<span class="jm-pil jm-pil-ok">${esc(t("rp.baru"))}</span>` : ""}</a></li>`).join("")}</ul></div>`;
+  const arsipTwHtml = () => (S.idx.triwulanan?.length ? kel("triwulanan", "linimasa", S.idx.triwulanan, tt("tw.arsip")) : "");
+  return `<section class="rp-bag rp-arsip no-cetak"><h2 class="rp-h2">${ikon("kalender", 20)}<span>${esc(t("rp.arsip"))}</span></h2><div class="rp-arsip-g${S.idx.triwulanan?.length ? " rp-arsip-g3" : ""}">${kel("bulanan", "kalender", S.idx.bulanan)}${arsipTwHtml()}${kel("tahunan", "tahun", S.idx.tahunan)}</div></section>`;
 }
 function kepala(r, jenis, periode) {
   const nama = namaPeriode(jenis, periode), daftar = S.idx[jenis];
-  $("rpKhJ").textContent = t("rp.h1", { nama });
-  $("rpJawab").textContent = t(jenis === "tahunan" ? "rp.lead_th" : "rp.lead_bl", { nama, tgl: tanggal(r.dibekukan) });
-  $("rpAksi").innerHTML = `<div class="rp-seg" role="group" aria-label="${esc(t("rp.jenis"))}"><button type="button" data-j="bulanan" aria-pressed="${jenis === "bulanan"}">${ikon("kalender", 16)}<span>${esc(t("rp.bulanan"))}</span></button><button type="button" data-j="tahunan" aria-pressed="${jenis === "tahunan"}">${ikon("tahun", 16)}<span>${esc(t("rp.tahunan"))}</span></button></div>${pilihHtml({ id: "rpPeriode", ikon: "kalender", label: t("rp.periode"), nilai: periode, opsi: daftar.map((p) => [p, namaPeriode(jenis, p)]) })}<span class="rp-tombol"><button type="button" class="jm-tbl" data-aksi="png">${ikon("gambar", 16)}<span>${esc(t("rp.png"))}</span></button><button type="button" class="jm-tbl" data-aksi="cetak">${ikon("pdf", 16)}<span>${esc(t("rp.pdf"))}</span></button></span>`;
+  const tw = jenis === "triwulanan";
+  $("rpKhJ").textContent = tw ? tt("tw.h1", { nama }) : t("rp.h1", { nama });
+  $("rpJawab").textContent = tw ? tt("tw.lead", { nama, tgl: tanggal(r.dibekukan) }) : t(jenis === "tahunan" ? "rp.lead_th" : "rp.lead_bl", { nama, tgl: tanggal(r.dibekukan) });
+  if (tw && r.berjalan) $("rpJawab").insertAdjacentHTML("afterbegin", `<span class="jm-pil jm-pil-warn">${esc(tt("tw.berjalan"))}</span> `);
+  $("rpAksi").innerHTML = `<div class="rp-seg" role="group" aria-label="${esc(t("rp.jenis"))}"><button type="button" data-j="bulanan" aria-pressed="${jenis === "bulanan"}">${ikon("kalender", 16)}<span>${esc(t("rp.bulanan"))}</span></button>${S.idx.triwulanan?.length ? `<button type="button" data-j="triwulanan" aria-pressed="${esc(tw)}">${ikon("linimasa", 16)}<span>${esc(tt("tw.seg"))}</span></button>` : ""}<button type="button" data-j="tahunan" aria-pressed="${jenis === "tahunan"}">${ikon("tahun", 16)}<span>${esc(t("rp.tahunan"))}</span></button></div>${pilihHtml({ id: "rpPeriode", ikon: "kalender", label: t("rp.periode"), nilai: periode, opsi: daftar.map((p) => [p, namaPeriode(jenis, p)]) })}<span class="rp-tombol">${tw ? "" : `<button type="button" class="jm-tbl" data-aksi="png">${ikon("gambar", 16)}<span>${esc(t("rp.png"))}</span></button>`}<button type="button" class="jm-tbl" data-aksi="cetak">${ikon("pdf", 16)}<span>${esc(t("rp.pdf"))}</span></button></span>`;
 }
 
 async function referensi() {
@@ -210,23 +264,29 @@ async function referensi() {
   S.ref = { orgs, reg, pembTotal: pemb.length, pembDenganNilai: pemb.filter((x) => (x.nilai_investasi || []).length).length };
 }
 
+let urutTampil = 0; /* klik beruntun: hanya permintaan terakhir yang boleh merender */
 async function tampil(jenis, periode) {
+  const no = ++urutTampil;
+  let r;
   S.jenis = jenis; S.periode = periode;
   const isi = $("rpIsi");
   isi.innerHTML = hantuHtml(6);
-  try { S.r = await muatData(`rapor/${periode}.json`); await referensi(); } catch (e) { return tampilGalat(isi, () => tampil(jenis, periode)); }
+  try { r = await muatData(`rapor/${periode}.json`); if (jenis !== "triwulanan") await referensi(); else S.tw = await Promise.all(S.idx.triwulanan.slice(0, 4).map((p) => muatData(`rapor/${p}.json`).catch(() => null))); } catch (e) { return no === urutTampil ? tampilGalat(isi, () => tampil(jenis, periode)) : undefined; }
+  if (no !== urutTampil) return;
+  S.r = r;
   khUbin("rpUbin", ubinData(S.r).filter((u) => u.nilai !== "-")); /* ubin tanpa nilai disembunyikan */
   TB.clear();
   kepala(S.r, jenis, periode);
-  isi.innerHTML = badanRapor(S.r) + `<div id="rpJanji"></div>` + arsipHtml();
+  isi.innerHTML = (jenis === "triwulanan" ? badanTriwulan(S.r) : badanRapor(S.r)) + `<div id="rpJanji"></div>` + arsipHtml();
   import("/rapor_janji.js").then((m) => m.pasangJanji($("rpJanji"))).catch(() => {}); /* F65-113: kartu skor target vs realisasi, dimuat malas */
-  document.title = t("rp.h1", { nama: namaPeriode(jenis, periode) }) + " | Direktori METI";
+  document.title = $("rpKhJ").textContent + " | Direktori METI";
 }
 
 async function mulai() {
   $("rpIsi").innerHTML = hantuHtml(6);
   try { S.idx = await muatData("rapor/indeks.json"); } catch (e) { return tampilGalat($("rpIsi"), mulai); }
-  const h = decodeURIComponent(location.hash.slice(1)), jenis = S.idx.tahunan.includes(h) ? "tahunan" : "bulanan";
+  await muatTeks("rapor").catch(() => { S.idx.triwulanan = []; }); // tanpa kamus, jenis triwulanan tidak ditawarkan
+  const h = decodeURIComponent(location.hash.slice(1)), jenis = S.idx.tahunan.includes(h) ? "tahunan" : S.idx.triwulanan?.includes(h) ? "triwulanan" : "bulanan";
   await tampil(jenis, S.idx[jenis].includes(h) ? h : S.idx.bulanan[0]);
   const klik = (e) => {
     const hl = e.target.closest("[data-hal]");

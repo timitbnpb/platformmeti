@@ -1,12 +1,14 @@
 /* /rantai-global, tab Pabrik: peta pabrik dunia berbendera, ringkasan ASEAN, daftar pabrik, neraca pasokan Indonesia per komponen per tahun.
    Sumber: pabrik_dunia.json, neraca_pasokan.json. Koordinat = pusat kota/negara (bukan gerbang pabrik); neraca = Hipotesis (faktor konversi tanpa standar resmi).
    INP: pilihan komponen/skenario seketika, grafik menyusul lewat nanti(). */
-import { D, berisi, ex, t, esc, ikon, num, bukti, cariSumber, kosongTab, urlGet, urlSet, sumberBerkas, catatan, daftarCelah, bendera, namaNegara, namaOrg, logoHtml, chip, warnaIdx, lbl, PUSAT } from "/rg3_umum.js";
-import { nanti } from "/inti/umum.js";
+import { D, berisi, ex, t, esc, ikon, num, bukti, cariSumber, kosongTab, urlGet, urlSet, sumberBerkas, catatan, daftarCelah, bendera, namaNegara, namaOrg, logoHtml, chip, warnaIdx, lbl, PUSAT, luar, tanggal } from "/rg3_umum.js";
+import { nanti, galatHtml } from "/inti/umum.js";
 import { pilihHtml } from "/inti/komponen.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { muatMapLibre } from "/inti/maplibre.js";
 import { batangSvg, kolomSvg, legendaHtml, tabel, tipHtml } from "/info_hijau.js";
+import { muatTeks, tt } from "/info_kerangka.js";
+import { peristiwaPabrik, fasilitasPabrik } from "/rg3_skenario_hitung.js";
 
 let petaObj = null, nk = "", skn = "ruptl";
 const PB = () => D.pabrik?.baris || [], NR = () => D.neraca?.baris || [];
@@ -67,6 +69,20 @@ function tabelPb() {
   ], baris: PB() });
 }
 
+/* ---------- pabrik baru di Indonesia (GM-09) ---------- */
+/* sambungan string: isiHtml sudah di-escape di pemanggil */
+const tdHtml = (k, isiHtml) => '<td data-label="' + esc(tt(k)) + '">' + isiHtml + "</td>";
+const tabelIdHtml = (kepala, isiHtml) => '<div class="jm-gulir"><table class="jm-tabel rg3-sk" data-urut="tidak"><thead><tr>' + kepala.map((k) => `<th>${esc(tt(k))}</th>`).join("") + "</tr></thead><tbody>" + isiHtml + "</tbody></table></div>";
+const statusHtml = (s) => `<span class="jm-pil jm-pil-${s === "beroperasi" ? "ok" : "warn"}">${esc(tt("pb.st." + s))}</span>`;
+function pabrikIdHtml(fasilitas) {
+  const P = peristiwaPabrik(D.radar?.baris), F = fasilitasPabrik(fasilitas);
+  if (!P.length && !F.length) return "";
+  const beritaHtml = () => tabelIdHtml(["pb.tanggal", "pb.status", "pb.ringkas", "pb.sumber"], P.map((b) => `<tr>${tdHtml("pb.tanggal", esc(tanggal(b.tanggal)))}${tdHtml("pb.status", statusHtml(b.status))}${tdHtml("pb.ringkas", esc(b.ringkas))}${tdHtml("pb.sumber", luar(b.url, b.media || b.sumber) + " " + bukti(b.tingkat_bukti, { sumber: b.media || "", tanggal: b.tanggal_periksa }))}</tr>`).join(""));
+  const fasHtml = () => tabelIdHtml(["pb.nama", "pb.status", "pb.investor", "pb.kap", "pb.sumber"], F.map((f) => `<tr>${tdHtml("pb.nama", `<b>${esc(f.nama)}</b><small>${esc(f.lokasi?.kota || f.lokasi?.provinsi || "-")}</small>`)}${tdHtml("pb.status", statusHtml(f.status))}${tdHtml("pb.investor", esc(f.negara_investor || "-"))}${tdHtml("pb.kap", f.kapasitas == null ? "-" : `${esc(num(f.kapasitas, f.kapasitas % 1 ? 1 : 0))} ${esc(f.satuan || "")}`)}${tdHtml("pb.sumber", luar(f.sumber[0].url, f.sumber[0].media) + " " + bukti(f.sumber[0].tingkat_bukti, { sumber: f.sumber[0].media, tanggal: f.tanggal }) + `<small>${esc(tanggal(f.tanggal))}</small>`)}</tr>`).join(""));
+  return ex({ id: "rg3-b-id", ikon: "pabrik", topik: tt("pb.topik"), judulHtml: esc(tt("pb.judul", { n: num(P.length) })), subHtml: esc(tt("pb.sub")), aksi: false,
+    isiHtml: `${beritaHtml()}<p class="jm-bantu ih-catatan">${esc(tt("pb.aturan"))}</p><h3 class="rg3-sub">${esc(tt("pb.fas"))}</h3>${fasHtml()}<p class="jm-bantu ih-catatan">${esc(tt("pb.fas_cat"))}</p>` });
+}
+
 /* ---------- neraca pasokan ---------- */
 const komp = () => NR().filter((b) => (b.skenario?.ruptl || []).length);
 function neraca() {
@@ -82,11 +98,18 @@ function neraca() {
   document.getElementById("rg3-b-nv").innerHTML = v ? `<p class="jm-bantu ih-catatan">${esc(t("rg3.pb.validasi", { hs: v.hs, th: v.tahun, usd: num(v.usd / 1e6, 0) }))}</p>` : "";
 }
 
-export function mulai(el) {
+export async function mulai(el) {
   if (!berisi("pabrik") && !komp().length) { el.innerHTML = kosongTab("rg3.pb.kosong_data"); return; }
   nk = urlGet("bk"); skn = urlGet("bs") === "ruptl_plts100" ? "ruptl_plts100" : "ruptl";
+  let teks = true, fas = [];
+  await Promise.all([
+    muatTeks("rg3_negara").catch(() => { teks = false; }),
+    fetch("/data/rantai_plts.json", { credentials: "same-origin" }).then(async (r) => { if (r.ok) fas = (await r.json()).fasilitas_lain; }).catch((e) => console.error(e)),
+  ]);
+  const idHtml = teks ? pabrikIdHtml(fas) : galatHtml("layanan"); // tanpa kamus bagian ini gagal terlihat, sisanya tetap tampil
   const nNeg = new Set(PB().map((b) => b.negara_iso2)).size, N = komp();
   el.innerHTML = [
+    idHtml,
     berisi("pabrik") ? ex({ id: "rg3-b-pt", ikon: "globe", topik: t("rg3.pb.ey.peta"), judulHtml: esc(t("rg3.pb.j.peta", { n: num(PB().length), m: num(nNeg) })), subHtml: esc(t("rg3.pb.s.peta")), isiHtml: `<div id="rg3-b-peta" class="rg3-peta" role="region" aria-label="${esc(t("rg3.map.label"))}"></div>${catatan("rg3.pb.n.peta")}`, kakiHtml: sumberBerkas(D.pabrik) }) : "",
     D.pabrik?.ringkasan_asean?.negara?.length ? ex({ id: "rg3-b-asean", ikon: "asean", topik: t("rg3.pb.ey.asean"), judulHtml: esc(t("rg3.pb.j.asean", { m: num(D.pabrik.ringkasan_asean.indonesia_dalam_negeri?.kapasitas_mwp ? D.pabrik.ringkasan_asean.indonesia_dalam_negeri.kapasitas_mwp / 1000 : 0, 1), n: num(D.pabrik.ringkasan_asean.indonesia_dalam_negeri?.produsen_modul || 0) })), subHtml: esc(t("rg3.pb.s.asean", { per: D.pabrik.ringkasan_asean.per })), isiHtml: `<div id="rg3-b-as-l"></div><div id="rg3-b-as" class="ih-bagan"></div><p class="jm-bantu ih-catatan">${bukti(D.pabrik.ringkasan_asean.tingkat_bukti, { sumber: cariSumber(D.pabrik, D.pabrik.ringkasan_asean.sumber_id)?.penerbit || "" })} ${esc(D.pabrik.ringkasan_asean.indonesia_dalam_negeri?.ket || "")}</p>` }) : "",
     berisi("pabrik") ? ex({ id: "rg3-b-daftar", ikon: "pabrik", topik: t("rg3.pb.ey.daftar"), judulHtml: esc(t("rg3.pb.j.daftar", { n: num(PB().length) })), subHtml: esc(t("rg3.pb.s.daftar")), isiHtml: `<div id="rg3-b-tb"></div>${daftarCelah(D.pabrik.meta?.celah)}` }) : "",
@@ -94,6 +117,7 @@ export function mulai(el) {
       isiHtml: `<div class="jm-saring rg3-saring rg3-saring-2">${pilihHtml({ id: "rg3-b-k", ikon: "tag", label: t("rg3.pb.f.komp"), opsi: N.map((b) => [b.id, b.nama, "tag"]), nilai: nk })}${pilihHtml({ id: "rg3-b-s", ikon: "jenis", label: t("rg3.pb.f.skenario"), opsi: [["ruptl", t("rg3.pb.sk.ruptl"), "kalender"], ["ruptl_plts100", t("rg3.pb.sk.plts100"), "bintang"]], nilai: skn })}</div><div id="rg3-b-nk"></div><div id="rg3-b-nl"></div><div id="rg3-b-ng" class="ih-bagan"></div><div id="rg3-b-nv"></div>${catatan("rg3.pb.n.neraca")}${daftarCelah(D.neraca.celah)}`, kakiHtml: sumberBerkas(D.neraca) }) : "",
   ].join("");
   pasangPilih();
+  el.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
   asean(); tabelPb(); neraca(); nanti(peta);
   el.querySelector("#rg3-b-k")?.addEventListener("change", (e) => { nk = e.target.value; urlSet({ bk: nk }); nanti(neraca); });
   el.querySelector("#rg3-b-s")?.addEventListener("change", (e) => { skn = e.target.value; urlSet({ bs: skn === "ruptl" ? "" : skn }); nanti(neraca); });

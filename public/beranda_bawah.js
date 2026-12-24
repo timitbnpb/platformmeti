@@ -10,6 +10,8 @@ import { aksiHtml } from "/inti/aksi_ex.js";
 import { sumberHtml, exHtml } from "/inti/komponen.js";
 import { BATAS_ID, rapikanPeta, pasangBatas, geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { muatRekon, cakupanHtml } from "/inti/cakupan.js";
+import { mwProyek } from "/inti/mw.js";
+import { statusProyek } from "/inti/status_proyek.js";
 import { muat, label, sembunyi } from "/publik.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { muatMapLibre } from "/inti/maplibre.js";
@@ -47,7 +49,7 @@ export const IKON = {
 const TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah", "nuklir", "penyimpanan"];
 const TEK_WARNA = { surya: "--data4", bayu: "--data3", hidro: "--data5", "panas-bumi": "--warn", bioenergi: "--data2", "biomassa-sampah": "--data1", penyimpanan: "--ink2", nuklir: "--bad" };
 const jml = (a, f) => a.reduce((s, x) => s + (f(x) || 0), 0);
-const mwDari = (p) => Number(p.kapasitas?.[0]?.nilai) || 0;
+const mwDari = (p) => mwProyek(p) ?? 0;
 const $ = (id) => document.getElementById(id);
 /* berkas foto, pembuat, kunci lisensi: sama dengan public/img/beranda/KREDIT.md */
 const FOTO = { surya: ["surya-cirata", "indonesiagoid", "pd"], bayu: ["bayu-sidrap", "USAID Indonesia", "pd"], hidro: ["hidro-saguling", "NFarras", "bysa4"], "panas-bumi": ["panas-bumi-sibayak", "Kenrick95", "bysa3"],
@@ -88,7 +90,7 @@ async function bento() {
     const dot = (cls, r) => (x) => `<circle class="${cls}" cx="${X(x.lokasi.lng).toFixed(1)}" cy="${Y(x.lokasi.lat).toFixed(1)}" r="${r}"/>`;
     const prov = geo ? jalurPerProvinsi(geo, W, H).map((p) => `<path class="jm-bb-prov" data-p="${esc(nama[p.kode] || "")}" d="${p.d}"/>`).join("") : "";
     const mini = `<svg class="jm-bb-mini" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("beranda.bt.peta"))}">${prov}${loc.map(dot("jm-bb-pro", 1.7)).join("")}${og.map(dot("jm-bb-org", 2.8)).join("")}</svg>`;
-    const lewat = pro.baris.filter((p) => p.status?.[0]?.nilai !== "beroperasi" && p.cod_target?.length && Math.min(...p.cod_target.map((c) => c.nilai)) < tahun);
+    const lewat = pro.baris.filter((p) => statusProyek(p) !== "beroperasi" && p.cod_target?.length && Math.min(...p.cod_target.map((c) => c.nilai)) < tahun);
     const top = (obj, n = 2) => Object.entries(obj).sort((a, b) => b[1] - a[1]).slice(0, n);
     const perTek = {}; for (const p of lewat) perTek[p.teknologi || "lain"] = (perTek[p.teknologi || "lain"] || 0) + 1;
     const jenis = {}; for (const d of pk.baris) jenis[d.jenis] = (jenis[d.jenis] || 0) + 1;
@@ -96,9 +98,9 @@ async function bento() {
     const kartu = (href, ik, judul, nomor, satuan, rows) => `<a class="jm-bb-ov" href="${href}"><span class="jm-bb-ov-h"><span class="jm-bb-ov-ik">${IKON[ik]}</span><strong>${esc(judul)}</strong></span><span class="jm-bb-ov-n"><b>${esc(nomor)}</b> <small>${esc(satuan)}</small></span>${rows.map(([a, n]) => `<span class="jm-bb-ov-r"><span>${esc(a)}</span><b>${esc(angka(n))}</b></span>`).join("")}</a>`;
     const kisi = [
       kartu("/rantai-global?tab=tkdn", "pabrik", t("beranda.bt.rantai"), angka(r.total_mwp / 1000, { desimal: 1 }), "GWp", [[t("beranda.ds.l.lokal"), r.lokal_mwp], [t("beranda.ds.l.ekspor"), r.ekspor_mwp]]),
-      kartu("/proyek#terlambat", "waktu", t("beranda.bt.lewat"), angka(lewat.length), t("beranda.tek.n"), top(perTek).map(([k, n]) => [k === "lain" ? t("beranda.peta.lain") : label("beranda.tek.", k), n])),
+      kartu("/proyek#exTelat", "waktu", t("beranda.bt.lewat"), angka(lewat.length), t("beranda.tek.n"), top(perTek).map(([k, n]) => [k === "lain" ? t("beranda.peta.lain") : label("beranda.tek.", k), n])),
       kartu("/direktori?tampil=pustaka", "buku", t("beranda.bt.riset"), angka(pk.baris.length), t("beranda.ds.l.dok"), top(jenis).map(([k, n]) => [label("beranda.bt.j.", k), n])),
-      kartu("/tentang#metode", "lapis", t("beranda.bt.cakupan"), angka(jmlPro + org.baris.length + reg.baris.length), t("beranda.bt.cakupan.u"), [[t("beranda.bt.c.pro"), Math.max(0, jmlPro - loc.length)], [t("beranda.bt.c.org"), org.baris.length - og.length]]),
+      kartu("/metode", "lapis", t("beranda.bt.cakupan"), angka(jmlPro + org.baris.length + reg.baris.length), t("beranda.bt.cakupan.u"), [[t("beranda.bt.c.pro"), Math.max(0, jmlPro - loc.length)], [t("beranda.bt.c.org"), org.baris.length - og.length]]),
     ].join("");
     const panel = `<div class="jm-bb-bw"><div class="jm-bb-bpeta"><span class="jm-bb-bkiri"><a class="jm-bb-chip" href="/direktori"><b>${esc(angka(og.length))}</b> ${esc(t("beranda.bt.peta.u", { total: angka(org.baris.length) }))}</a><span class="jm-bb-leg"><span><i class="jm-bb-org"></i>${esc(t("beranda.bt.peta.l.org"))}</span><span><i class="jm-bb-pro"></i>${esc(t("beranda.bt.peta.l.pro"))}</span></span></span>${mini}</div><div class="jm-bb-bov">${kisi}</div><div class="jm-bb-tip" hidden></div></div>`;
     el.innerHTML = exHtml({ ikon: "peta", topik: t("beranda.s06.l"), judulHtml: jud("beranda.ex.bento.j", angka(og.length)), subHtml: esc(t("beranda.bt.peta.d")), aksiHtml: aksiHtml() + sumberHtml(esc(t("beranda.ex.bento.s", { tanggal: tanggal(org.dibangun_pada) }))), isiHtml: panel });

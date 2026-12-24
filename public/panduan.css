@@ -58,6 +58,21 @@ a.pd-taut:hover{border-color:var(--accent)}
 .pd-data{display:flex;flex-wrap:wrap;align-items:center;gap:6px;padding:10px 12px;border-radius:var(--r-sm);background:var(--surface);font-size:var(--t-kecil)}
 .pd-sm{margin:0;padding-left:18px;font-size:var(--t-kecil);display:grid;gap:4px}
 .pd-celah{margin:0 0 var(--gap);padding-left:20px;display:grid;gap:8px;color:var(--ink2)}
+.pd-cek{display:flex;gap:10px;align-items:center;min-height:var(--target);cursor:pointer}
+.pd-cek input{width:20px;height:20px;flex:none;accent-color:var(--accent)}
+.pd-cek input:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.pd-langkah .pd-cek{font-size:var(--t-kecil);color:var(--ink2)}
+.pd-alat{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+.pd-alat p{margin:0 auto 0 0;font-weight:600;color:var(--head)}
+.pd-alat .pd-taut{min-height:var(--target)}
+/* cetak hanya panduan yang tampil: sembunyikan semua selain panel, leluhurnya, dan isinya */
+@media print{
+  body:has(#pnPanduan:not([hidden]) .pd-panel) :not(:has(.pd-panel),.pd-panel,.pd-panel *),.pd-alat>:not(p){display:none!important}
+  .pd-panel,.pd-panel *{color:black!important;background-color:white!important;box-shadow:none!important}
+  .pd-panel{border:0;padding:0;display:block}
+  .pd-panel>*{margin-bottom:12px}
+  .pd-langkah li,.pd-fk,.pd-mitos{break-inside:avoid}
+}
 @media (max-width:639px){
   .pd-panel{padding:14px}
   .pd-ph{grid-template-columns:minmax(0,1fr)}

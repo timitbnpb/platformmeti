@@ -17,6 +17,7 @@ import { namaProyek } from "/inti/nama_proyek.js";
 import { muat, namaRegulasi, kelasStatus, label } from "/publik.js";
 import { TEK, TEK_AWAL, tekById, saring, ikonPelacak } from "/pelacak_cfg.js";
 import { MODUL_PELACAK } from "/inti/rumah_tek.js";
+import { mwProyek } from "/inti/mw.js";
 import { tabelHtml, pasangTabel, gambarSemua } from "/pelacak_tabel.js";
 import { industriHtml, logoHtml, gantiMonogram } from "/pelacak_industri.js";
 
@@ -25,7 +26,7 @@ const BATAS_LINI = 8;
 let cfg, D = {}, X = {}, isi, indSiap = false;
 const jumlah = (a) => a.reduce((s, x) => s + (x || 0), 0);
 const nm = () => t("pl.tek." + cfg.id);
-const kap = (p) => Number(p.kapasitas?.[0]?.nilai) || 0;
+const kap = (p) => mwProyek(p) ?? 0;
 const cod = (p) => { const a = (p.cod_target || []).map((c) => c.nilai).filter(Number.isFinite); return a.length ? Math.min(...a) : null; };
 const src = (kunci, tgl, url) => sumberLipat([{ sumber: t(kunci), url, tanggal: tgl }]);
 const urut = (a, z) => String(z).localeCompare(String(a));

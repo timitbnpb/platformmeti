@@ -25,7 +25,7 @@
 .tn-aksi{display:flex;flex-wrap:wrap;gap:12px}
 .tn-tbl{display:inline-flex;align-items:center;justify-content:center;min-height:var(--target);padding:0 22px;border-radius:var(--r-pil);font:700 var(--t-body)/1 var(--font);border:1.5px solid transparent;transition:background-color .15s,border-color .15s,color .15s}
 .tn-tbl-putih{background:var(--on-brand);color:var(--brand)}
-.tn-tbl-putih:hover{background:var(--meti-lime);color:var(--head)}
+.tn-tbl-putih:hover{background:var(--soft-hijau);color:var(--head)}
 .tn-tbl-garis{background:transparent;color:var(--on-brand);border-color:color-mix(in srgb,var(--on-brand) 65%,transparent)}
 .tn-tbl-garis:hover{border-color:var(--on-brand);background:color-mix(in srgb,var(--on-brand) 10%,transparent)}
 .tn-tbl-hijau{background:var(--accent);color:var(--on-accent)}.tn-tbl-hijau:hover{background:var(--head)}

@@ -16,6 +16,7 @@ import { sosmedHtml } from "/inti/sosmed.js";
 import { teksLencana } from "/inti/pesan_umum.js";
 import { akunMenuHtml, pasangAkunMenu } from "/inti/akun_menu.js";
 import { jumlahBaru } from "/inti/baru_hitung.js";
+import { bacaHtml, pasangBaca } from "/inti/baca.js";
 import "/inti/mata_sandi.js";
 import "/inti/galat_gambar.js";
 import "/inti/sejajar.js";
@@ -29,7 +30,7 @@ const TAB = [
   /* Navigasi 7 menu (pemilik 8 Nov 2026, desain disetujui): Beranda, Tentang METI, EBT Indonesia, Bidang, Kewilayahan, Pustaka, Media. Ikon unik di seluruh nav (gerbang-ikon-nav). */
   { href: "/", kunci: "nav.beranda", ikon: "beranda", hak: null },
   { kunci: "n7.tentang", ikon: "perisai", hak: null, grup: [
-    { href: "/tentang", kunci: "n7.profil", ikon: "info" }, { href: "/roadmap", kunci: "n7.roadmap", ikon: "kompas" }, { href: "/produk-meti", kunci: "n7.produk", ikon: "lencana" }, { href: "/meti-wilayah", kunci: "nav.meti_wilayah", ikon: "lokasi" }, { href: "/kalender", kunci: "n7.agenda", ikon: "kalender" }, { href: "/galeri", kunci: "nav.foto", ikon: "gambar" }, { href: "/siaran-pers", kunci: "n7.meti_berita", ikon: "mikrofon" }] },
+    { href: "/tentang", kunci: "n7.profil", ikon: "info" }, { href: "/roadmap", kunci: "n7.roadmap", ikon: "kompas" }, { href: "/produk-meti", kunci: "n7.produk", ikon: "lencana" }, { href: "/meti-wilayah", kunci: "nav.meti_wilayah", ikon: "lokasi" }, { href: "/kalender", kunci: "n7.agenda", ikon: "kalender" }, { href: "/galeri", kunci: "nav.foto", ikon: "gambar" }, { href: "/siaran-pers", kunci: "n7.meti_berita", ikon: "mikrofon" }, { href: "/sikap", kunci: "crk.nav_sikap", ikon: "kutip" }] },
   { kunci: "n7.ebt", ikon: "insight", hak: null, grup: [
     { href: "/insight", kunci: "n7.gambaran", ikon: "kajian" }, { href: "/teknologi", kunci: "n7.teknologi", ikon: "tek-bio" }, { href: "/sistem", kunci: "sp2.nav", ikon: "sistem-listrik" }, { href: "/jaringan", kunci: "jr.nav", ikon: "menara" }, { href: "/target", kunci: "n7.target", ikon: "bendera" }, { href: "/program", kunci: "n7.program_psn", ikon: "bintang" }, { href: "/industri", kunci: "in3.nav", ikon: "industri" }, { href: "/lelang", kunci: "lel.nav", ikon: "lelang" }, { href: "/investasi", kunci: "iv.nav", ikon: "medali" }] },
   { kunci: "n7.bidang", ikon: "direktori", hak: null, grup: [
@@ -37,7 +38,7 @@ const TAB = [
   { kunci: "n7.wilayah", ikon: "wilayah", hak: null, grup: [
     { href: "/peta", kunci: "nav.peta", ikon: "globe", juga: ["/wilayah", "/cek-lokasi"] }, { href: "/proyek", kunci: "nav.proyek", ikon: "proyek" }, { href: "/kawasan", kunci: "kw2.nav", ikon: "kawasan" }] },
   { kunci: "nav.pustaka", ikon: "buku", hak: null, grup: [
-    { href: "/pustaka", kunci: "nav.dokumen", ikon: "pdf" }, { href: "/direktori?tampil=riset", kunci: "nav.d_riset", ikon: "wisuda" }, { href: "/direktori?tampil=inovasi", kunci: "nav.d_inovasi", ikon: "tek-surya" }, { href: "/topik", kunci: "nav.topik", ikon: "topik" }, { href: "/regulasi", kunci: "nav.regulasi", ikon: "regulasi" }, { href: "/sejarah", kunci: "sjr.nav", ikon: "linimasa" }, { href: "/panduan", kunci: "pdu.nav", ikon: "daftar2" }] },
+    { href: "/pustaka", kunci: "nav.dokumen", ikon: "pdf" }, { href: "/direktori?tampil=riset", kunci: "nav.d_riset", ikon: "wisuda" }, { href: "/direktori?tampil=inovasi", kunci: "nav.d_inovasi", ikon: "tek-surya" }, { href: "/topik", kunci: "nav.topik", ikon: "topik" }, { href: "/regulasi", kunci: "nav.regulasi", ikon: "regulasi" }, { href: "/sejarah", kunci: "sjr.nav", ikon: "linimasa" }, { href: "/panduan", kunci: "pdu.nav", ikon: "daftar2" }, { href: "/cerita", kunci: "cer.nav", ikon: "grafik" }] },
   // Media = kabar EBT umum (/berita); siaran pers dan liputan METI ada di Tentang METI (pemilik 8 Nov 2026)
   { href: "/berita", kunci: "nav.media", ikon: "kamera", hak: null },
 ];
@@ -163,6 +164,7 @@ function kakiHtml() {
     <nav class="jm-kaki-kol jm-kaki-hub" aria-labelledby="jm-kaki-hubungi"><h2 id="jm-kaki-hubungi" data-i18n="jm.kaki.hubungi">${t("jm.kaki.hubungi")}</h2><ul>${kontak}<li class="jm-kaki-lgli"><a class="jm-tbl jm-kaki-lg" href="/langganan">${SVG(IK.surel, 16)}<span data-i18n="jm.kaki.langganan">${t("jm.kaki.langganan")}</span></a><div class="jm-kaki-sos">${sosmedHtml()}</div></li></ul></nav>
   </div>
   <div class="jm-kaki-bawah jm-wadah"><p>&copy; 2026 METI</p><a href="/kredit-foto" data-i18n="jm.kaki.kredit_foto">${t("jm.kaki.kredit_foto")}</a><a href="${MI}/policy/membership" target="_blank" rel="noopener noreferrer" data-i18n="jm.kaki.kebijakan">${t("jm.kaki.kebijakan")}</a>
+    ${bacaHtml(t, document.documentElement)}
     <button type="button" class="jm-kaki-atas" id="kakiAtas" aria-label="${t("jm.kaki.atas")}" title="${t("jm.kaki.atas")}" data-i18n-attr="aria-label:jm.kaki.atas;title:jm.kaki.atas">${SVG(IK.atas, 16)}</button></div>`;
 }
 /* angka kaki: hanya yang bersumber; ringkas.json (lapis sesuai peran) bila sudah masuk; title = sumber dan tanggal bangun */
@@ -218,7 +220,24 @@ if (typeof window !== "undefined" && !window.__jmPageshow) {
     }).catch(() => {});
   });
 }
+/* Tautan seksi (#id): isi di atasnya dan seksinya sendiri dimuat belakangan, jadi gulir diulang tiap halaman berubah, juga bila elemennya sudah ada.
+   Berhenti begitu pengguna bertindak atau lewat batas. */
+export function gulirKeHash({ doc = document, win = window, hash = win.location.hash, batas = 8000 } = {}) {
+  let id = "";
+  try { id = decodeURIComponent(hash.slice(1)); } catch { return null; }
+  if (!id || !win.MutationObserver) return null;
+  const AKSI = ["wheel", "touchstart", "keydown", "pointerdown", "mousedown"]; // mousedown: menyeret bilah gulir
+  let jeda;
+  const henti = () => { amati.disconnect(); win.clearTimeout(jeda); for (const a of AKSI) win.removeEventListener(a, henti); };
+  const amati = new win.MutationObserver(() => doc.getElementById(id)?.scrollIntoView());
+  amati.observe(doc.documentElement, { childList: true, subtree: true });
+  for (const a of AKSI) win.addEventListener(a, henti, { passive: true });
+  jeda = win.setTimeout(henti, batas);
+  return henti;
+}
+
 export async function mulaiHalaman() {
+  gulirKeHash();
   const saya = await ambilSaya();
   await mulaiBahasa(saya.bahasa);
   const kepala = document.getElementById("kepala");
@@ -241,7 +260,7 @@ export async function mulaiHalaman() {
     pita.innerHTML = `${ikon("info", 18)}<span data-i18n="jm.pita">${t("jm.pita")}</span>`;
   }
   const kaki = document.getElementById("kaki");
-  if (kaki) { kaki.innerHTML = kakiHtml(); kakiIsi(kaki, saya); }
+  if (kaki) { kaki.innerHTML = kakiHtml(); pasangBaca(kaki, nanti); kakiIsi(kaki, saya); }
   pasangRel();
   pasangGerak();
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk

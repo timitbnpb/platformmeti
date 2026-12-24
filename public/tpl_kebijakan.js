@@ -23,7 +23,7 @@ export function mulai(el) {
     ex({ id: "tpl-b-reg", ikon: "palu", topik: t("tpl.kb.ey.reg"), judulHtml: esc(t("tpl.kb.j.reg", { n: rg.length })), subHtml: esc(t("tpl.kb.s.reg")),
       isiHtml: `<ul class="tpl-daftar">${rg.map((r) => `<li>${ikon("regulasi", 18)}<div>${tautRegulasi(r.id, r.judul)}<p class="jm-bantu">${esc(r.ringkasan || "")}</p></div>${unduhRegHtml(r)}</li>`).join("")}</ul>` }),
     ru ? ex({ id: "tpl-b-ruptl", ikon: "bendera", topik: t("tpl.kb.ey.ruptl"), judulHtml: esc(t("tpl.kb.j.ruptl", { p: ru.meta.periode })), subHtml: esc(t("tpl.kb.s.ruptl", { n: ru.meta.jumlah })),
-      isiHtml: `<p>${esc(t("tpl.kb.ruptl", { mw: num((ru.ringkasan.mw_per_status.rencana || 0) + (ru.ringkasan.mw_per_status.konstruksi || 0), 0) }))} <a class="rg3-tautan" href="/ruptl">${esc(t("tpl.kb.lihat_ruptl"))}</a></p>${daftarCelah([ru.meta.celah.at(-1)])}` }) : "",
+      isiHtml: `<p>${esc(t("tpl.kb.ruptl", { mw: num((ru.ringkasan.mw_per_status.rencana || 0) + (ru.ringkasan.mw_per_status.konstruksi || 0), 0) }))} <a class="rg3-tautan" href="/jaringan?tab=rencana">${esc(t("tpl.kb.lihat_ruptl"))}</a></p>${daftarCelah([ru.meta.celah.at(-1)])}` }) : "",
   ].join("");
   dmo();
   siapTautan("regulasi").then(() => naikkan(el));

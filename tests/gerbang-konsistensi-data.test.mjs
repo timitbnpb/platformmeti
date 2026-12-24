@@ -56,3 +56,31 @@ test('fixture jahat: dipakai_di bernilai beda dan asal basi MERAH', () => {
   const s = bangun(jahat, putNyata(), bacaData).selisih_registri;
   assert.deepEqual(s.map((x) => x.jenis).sort(), ['asal', 'dipakai_di']);
 });
+
+// Satu angka "proyek terlacak": semua potret berlabel itu harus sama (basis proyek_terpadu tanpa pasangan yang diragukan).
+const pot = (f) => JSON.parse(fs.readFileSync(new URL('../public/data/' + f, import.meta.url), 'utf8'));
+function angkaTerlacak({ ringkas, rekon, terpadu, lembar, eksekutif }) {
+  const e = eksekutif.angka.find((a) => a.kode === 'proyek');
+  return {
+    ringkas: ringkas.kartu.find((k) => k.kode === 'proyek').nilai,
+    rekon: rekon.angka_proyek.terlacak,
+    terpadu: terpadu.baris.filter((r) => !r.ragu).length,
+    eksekutif: e.tambahan.total,
+    eksekutif_judul: Number(/Proyek terlacak \((\d+)\)/.exec(e.sumber.judul)?.[1]),
+    // tiap angka lembar berlabel "terlacak di platform" (bukan "di daftar rinci"), termasuk bila muncul di lembar lain
+    ...Object.fromEntries(lembar.lembar.flatMap((l) => l.angka.filter((a) => a.id === 'proyek_terlacak' && /terlacak/i.test(a.label.id)).map((a) => ['lembar_' + l.ref, a.nilai]))),
+  };
+}
+const potretNyata = () => ({ ringkas: pot('ringkas.json'), rekon: pot('proyek_rekon.json'), terpadu: pot('proyek_terpadu.json'), lembar: pot('lembar_fakta.json'), eksekutif: pot('ringkasan_eksekutif.json') });
+
+test('potret berlabel "proyek terlacak" bernilai sama', () => {
+  const a = angkaTerlacak(potretNyata());
+  assert.ok('lembar_indonesia' in a, 'penjaga: lembar nasional terbaca');
+  assert.equal(new Set(Object.values(a)).size, 1, JSON.stringify(a));
+});
+
+test('fixture jahat: angka daftar rinci yang diberi label "terlacak" MERAH', () => {
+  const p = potretNyata();
+  p.lembar.lembar[1].angka.push({ id: 'proyek_terlacak', label: { id: 'Proyek terlacak di platform' }, nilai: 12 });
+  assert.ok(new Set(Object.values(angkaTerlacak(p))).size > 1);
+});

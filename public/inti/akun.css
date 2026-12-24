@@ -60,7 +60,7 @@
 .jm-hal-akun .jm-tbl{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:var(--r-pil);font:700 var(--t-body)/1 var(--font);transition:transform .12s ease-out,box-shadow .15s,background-color .15s}
 .jm-hal-akun .jm-tbl:active{transform:scale(.985)}
 .jm-hal-akun .jm-tbl-utama{background:var(--brand);border-color:transparent;color:var(--on-brand)}
-.jm-hal-akun .jm-tbl-utama:hover{background:var(--brand2);color:var(--on-brand);border-color:transparent;box-shadow:var(--shadow-lg)}
+.jm-hal-akun .jm-tbl-utama:hover{background:var(--brand);filter:brightness(1.12);color:var(--on-brand);border-color:transparent;box-shadow:var(--shadow-lg)}
 
 .jm-lupa{display:grid;gap:6px;padding:12px 14px;border-radius:var(--r-sm);background:var(--info-bg);color:var(--ink);font-size:var(--t-body);line-height:var(--lh-isi)}
 .jm-lupa strong{color:var(--info)}

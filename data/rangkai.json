@@ -178,6 +178,12 @@
      "jadwal": [
       "manual"
      ]
+    },
+    {
+     "skrip": "scripts/pipa/katalog_data.mjs",
+     "jadwal": [
+      "mingguan"
+     ]
     }
    ]
   },
@@ -251,6 +257,7 @@
  ],
  "pensiun": {
   "scripts/mesin/cek_mobile.mjs": "alat pemeriksa tampilan lokal, bukan data",
+  "scripts/mesin/periksa_tulisan.mjs": "pemeriksa gaya tulisan (GAYA-TULIS.md), bukan data",
   "scripts/mesin/seed_lokal.mjs": "benih D1 lokal untuk pengembangan, bukan data produksi",
   "scripts/pipa/seed_konsultasi.mjs": "benih konsultasi sekali jalan; kini dikurasi di D1",
   "scripts/panen/foto_inovasi.mjs": "unduh foto sekali; aset sudah di public/img",

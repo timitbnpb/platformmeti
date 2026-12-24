@@ -12,7 +12,9 @@ const baca = (n) => { const p = join(PUB, "data", n + ".json"); return existsSyn
 const baris = (d) => (Array.isArray(d) ? d : d?.baris || []);
 const httpAman = (u) => /^https?:\/\//i.test(u || "");
 const bersih = (o) => Object.fromEntries(Object.entries(o).filter(([, v]) => v !== "" && v != null && v !== false));
-const b = (j, s, u, x, o = {}) => bersih({ j: String(j ?? "").trim(), s, u, x: Array.isArray(x) ? x.filter(Boolean).join(" ") : x, ...o });
+/* kutipan kantor berita dalam kurung tidak ikut indeks; atribusinya tampil di halaman asal */
+const tanpaKantor = (x) => (typeof x === "string" ? x.replace(/\s*\(ANTARA[^)]*\)/gi, "") : x);
+const b = (j, s, u, x, o = {}) => bersih({ j: String(j ?? "").trim(), s, u, x: tanpaKantor(Array.isArray(x) ? x.filter(Boolean).join(" ") : x), ...o });
 const tanggalPendek = (t) => String(t || "").slice(0, 10);
 
 // halaman situs: judul dari kamus (kunci disimpan, klien memakai t(k) agar mengikuti bahasa)
@@ -21,12 +23,19 @@ const HALAMAN = [["/", "nav.beranda"], ["/insight", "nav.insight_ringkasan"], ["
   ["/pustaka", "nav.pustaka"], ["/program", "nav.program"], ["/topik", "nav.topik"], ["/investasi#peluang", "nav.peluang", "peluang"], ["/investasi#model", "nav.model_keuangan", "model keuangan"], ["/investasi#harga-komponen", "hk2.nav", "harga komponen"], ["/cek-lokasi#kawasan-hijau", "lh2.nav", "lokasi hijau"], ["/indeks", "nav.indeks"], ["/target#strategi", "nav.strategi"],
   ["/direktori", "nav.direktori"], ["/target#transisi", "nav.transisi"], ["/pelacak", "nav.pelacak"], ["/kuadran", "nav.kuadran"], ["/target#rapor", "nav.rapor"], ["/kerja", "nav.kerja"],
   ["/radar", "nav.radar"], ["/investasi", "iv.nav"], ["/investasi#biaya", "nav.biaya_listrik", "biaya listrik"], ["/investasi#pembiayaan", "nav.keuangan_hijau", "keuangan hijau"], ["/pasar-listrik-hijau", "nav.pasar_hijau"], ["/dokumen-data", "nav.dokumen_data"],
-  ["/investasi#hitung", "nav.kelayakan", "kelayakan"], ["/cari", "cari.judul"]];
+  ["/investasi#hitung", "nav.kelayakan", "kelayakan"], ["/cari", "cari.judul"],
+  ["/kebijakan#pantau", "crk.h_pantau", "pantau regulasi resmi"], ["/kebijakan#matriks", "crk.h_matriks", "matriks program teknologi"], ["/asean#banding", "crk.h_banding", "banding negara asean"], ["/investasi#jalur", "crk.h_jalur", "jalur masuk investor perizinan"], ["/risiko#isu-kebijakan", "crk.h_isu", "peta panas isu kebijakan"], ["/sejarah#balapan", "crk.h_balapan", "balapan kapasitas"]];
 
 // halaman yang bukan tujuan pencarian: akun, detail berparameter, kerangka
-const TANPA_CARI = /^(index|404|masuk|aktivasi|ganti-sandi|daftar|admin|langganan|kta|kta_v|portal|profil-saya|diikuti|event_detail|video_detail|siaran-pers-rinci|o|p|cari)$/;
+const TANPA_CARI = /^(index|404|masuk|aktivasi|ganti-sandi|daftar|offline|sertifikat_v|admin|langganan|kta|kta_v|portal|profil-saya|diikuti|event_detail|video_detail|siaran-pers-rinci|o|p|cari)$/;
 
-export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PUB, "i18n/id.json"), "utf8")), dirTopik = join(PUB, "data/topik") } = {}) {
+// kamus id + kunci paket yang belum digabung ke id.json
+function kamusId() {
+  const muat = (n) => (existsSync(join(PUB, "i18n", n)) ? JSON.parse(readFileSync(join(PUB, "i18n", n), "utf8")) : null);
+  return { ...muat("_tambahan/cari-rangka.json")?.id, ...muat("id.json") };
+}
+
+export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB, "data/topik") } = {}) {
   const out = {};
   const tambah = (g, e) => { if (e.j) (out[g] ||= []).push(e); };
 
@@ -86,13 +95,15 @@ export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PU
   for (const k of baris(data("pustaka"))) tambah("pustaka", b(k.judul, [k.penerbit, k.tanggal].filter(Boolean).join(", "), "/pustaka?id=" + encodeURIComponent(k.id), [k.jenis, ...(k.kepakaran || [])]));
 
   for (const w of baris(data("wilayah"))) tambah("wilayah", b(w.nama, w.identitas?.ibu_kota, "/wilayah/" + w.kode, ["provinsi", w.identitas?.ibu_kota], { p: w.kode }));
+  const nmProv = new Map(baris(data("wilayah")).map((w) => [w.kode, w.nama]));
+  for (const k of baris(data("radar_kabupaten"))) tambah("wilayah", b(k.nama, nmProv.get(k.prov), "/wilayah?kab=" + encodeURIComponent(k.kode), [k.jenis === "kota" ? "kota" : "kabupaten"]));
 
   // entitas modul baru: isu, PSN, PLTU, sistem PLN, kawasan, pemasok global (tiap butir menunjuk halaman modulnya)
   for (const r of baris(data("isu"))) tambah("isu", b(r.judul, [r.tema, r.status].filter(Boolean).join(", "), "/isu#" + encodeURIComponent(r.id), [r.tema, r.ringkas?.slice(0, 120)], { b: r.bukti }));
   for (const r of baris(data("psn"))) tambah("psn", b(r.nama, [r.sektor, r.lokasi].filter(Boolean).join(", "), "/program#" + encodeURIComponent(r.id), [r.sektor, r.lokasi], { b: "resmi" }));
   for (const r of baris(data("pltu"))) tambah("pltu", b(r.nama, [r.mw_operasi ? r.mw_operasi + " MW" : "", r.kab, r.pulau].filter(Boolean).join(", "), `/peta?l=pltu&v=${r.lng},${r.lat},9`, [r.pemilik?.nama, r.prov, "PLTU", "batubara"], { b: "kajian" }));
-  for (const r of baris(data("sistem_pln"))) tambah("sistem", b(r.nama?.id || r.singkat, "Sistem kelistrikan PLN", "/sistem", [r.singkat, r.nama?.en, ...(r.provinsi || []).map((x) => x.nama)], { b: "resmi" }));
-  for (const r of baris(data("kawasan"))) tambah("kawasan", b(r.nama, [String(r.jenis || "").toUpperCase(), r.provinsi].filter(Boolean).join(", "), "/kawasan#" + encodeURIComponent(r.id), [r.sektor, r.pengelola], { b: r.tingkat_bukti }));
+  for (const r of baris(data("sistem_pln"))) tambah("sistem", b(r.nama?.id || r.singkat, "Sistem kelistrikan PLN", "/sistem/" + encodeURIComponent(r.id), [r.singkat, r.nama?.en, ...(r.provinsi || []).map((x) => x.nama)], { b: "resmi" }));
+  for (const r of baris(data("kawasan"))) tambah("kawasan", b(r.nama, [String(r.jenis || "").toUpperCase(), r.provinsi].filter(Boolean).join(", "), "/kawasan/" + encodeURIComponent(r.id), [r.sektor, r.pengelola], { b: r.tingkat_bukti }));
   const seenP = new Set();
   const pasok = (d, tab, f) => { for (const r of baris(d)) { if (!r.nama || seenP.has(r.id)) continue; seenP.add(r.id); const t = f(r); tambah("pemasok", b(r.nama, [t.sub, r.negara_iso2 || r.negara].filter(Boolean).join(", "), orgIds.has(r.organisasi_id || r.id) ? "/o/" + (r.organisasi_id || r.id) : "/rantai-global?tab=" + encodeURIComponent(t.tab), [...(r.nama_lain || []), ...(t.x || [])], { b: "via-pihak-ketiga" })); } };
   pasok(data("global/pemasok_surya"), "surya", (r) => ({ sub: (r.segmen || []).join("/"), tab: "surya", x: r.segmen }));
@@ -105,7 +116,7 @@ export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PU
   for (const f of readdirSync(PUB).filter((n) => n.endsWith(".html") && !n.startsWith("_"))) {
     const slug = f.replace(/\.html$/, ""), href = "/" + slug;
     if (ada.has(href) || TANPA_CARI.test(slug)) continue;
-    const ttl = readFileSync(join(PUB, f), "utf8").match(/<title[^>]*>([^<]+)<\/title>/)?.[1]?.replace(/\s*\|\s*Direktori METI\s*$/, "").trim();
+    const ttl = readFileSync(join(PUB, f), "utf8").match(/<title[^>]*>([^<]+)<\/title>/)?.[1]?.replace(/\s*\|\s*(Direktori )?METI\s*$/, "").trim();
     if (ttl) tambah("halaman", b(ttl, "", href, slug.replace(/-/g, " ")));
   }
 

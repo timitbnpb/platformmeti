@@ -50,7 +50,23 @@
 "celah.0": "Sebelum 2000 tidak ada deret kapasitas terbuka yang kami baca; grafik mulai 2000.",
 "celah.1": "Tahun PLTA kolonial (Bengkok, Plengan, Tonsealama, Rasak Bungo) berasal dari media dan bervariasi antar sumber; belum diverifikasi ke arsip primer.",
 "celah.2": "Bengkok dan Plengan belum ada di data proyek sehingga belum bertaut ke profil proyek.",
-"satuan.tahun": "tahun"
+"satuan.tahun": "tahun",
+"tampil.judul": "Tampilan",
+"tampil.lajur": "Garis waktu",
+"tampil.daftar": "Daftar",
+"lajur.label": "Garis waktu berlajur per kategori, geser ke samping",
+"lajur.bantu": "Geser ke samping, pilih dekade untuk memperbesar, pilih titik untuk rincian dan sumber.",
+"tutup": "Tutup",
+"satuan.mw": "MW",
+"balap.topik": "Balapan kapasitas",
+"balap.judul": "Urutan lima teknologi dari {a} sampai {b}",
+"balap.sub": "Kapasitas akhir tahun per teknologi, MW, skala batang sama untuk semua tahun",
+"balap.putar": "Putar",
+"balap.jeda": "Jeda",
+"balap.tahun": "Geser tahun",
+"balap.tanpa_data": "tanpa data",
+"balap.peristiwa": "Peristiwa {tahun}",
+"balap.sepi": "Tidak ada peristiwa terkurasi untuk tahun ini."
 },
 "en": {
 "judul.halaman": "History of renewable energy in Indonesia | METI Directory",
@@ -103,6 +119,22 @@
 "celah.0": "We found no open capacity series before 2000; the chart starts in 2000.",
 "celah.1": "Years for colonial hydropower (Bengkok, Plengan, Tonsealama, Rasak Bungo) come from media and differ between sources; not yet checked against primary archives.",
 "celah.2": "Bengkok and Plengan are not in the project data yet, so they do not link to a project profile.",
-"satuan.tahun": "years"
+"satuan.tahun": "years",
+"tampil.judul": "View",
+"tampil.lajur": "Timeline",
+"tampil.daftar": "List",
+"lajur.label": "Timeline with one lane per category, scroll sideways",
+"lajur.bantu": "Scroll sideways, pick a decade to zoom in, select a dot for details and sources.",
+"tutup": "Close",
+"satuan.mw": "MW",
+"balap.topik": "Capacity race",
+"balap.judul": "Ranking of five technologies from {a} to {b}",
+"balap.sub": "Year-end capacity per technology, MW, same bar scale for every year",
+"balap.putar": "Play",
+"balap.jeda": "Pause",
+"balap.tahun": "Year",
+"balap.tanpa_data": "no data",
+"balap.peristiwa": "Events in {tahun}",
+"balap.sepi": "No curated event for this year."
 }
 }

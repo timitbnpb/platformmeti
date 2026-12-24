@@ -55,3 +55,15 @@ test("kunci is2.* ada di id dan en", () => {
   assert.ok(k.length > 30);
   for (const x of k) assert.ok(en[x], x);
 });
+test("hover: indeks dan definisi terpisah, lengkap, dan definisi hanya diunduh saat istilah disentuh", () => {
+  const baca = (p) => readFileSync(new URL(`../public/${p}`, import.meta.url), "utf8");
+  const h = hover(JSON.parse(baca("data/istilah.json")).istilah);
+  const i = JSON.parse(baca("data/istilah_hover.json")), d = JSON.parse(baca("data/istilah_hover_def.json"));
+  assert.deepEqual(i, { m: h.m });
+  assert.deepEqual(d, { d: h.d });
+  for (const [, id] of i.m) assert.ok(d.d[id], id);
+  const js = baca("inti/istilah.js");
+  assert.equal(js.split("istilah_hover_def.json").length, 2);
+  assert.ok(js.includes("await muatDef()"));
+  assert.ok(!/muatIndeks\(\)[^\n]*muatDef|D\?\.d/.test(js));
+});

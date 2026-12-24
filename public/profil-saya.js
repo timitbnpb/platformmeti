@@ -442,9 +442,9 @@ async function hapusFoto() {
   catch (e) { pesan("galat", galatTeks(e.kode)); }
 }
 
-/* ---------- kolom bersaran (sumber dimuat malas: organisasi 430 KB, proyek 390 KB; hasil dibatasi 8 baris) ---------- */
+/* ---------- kolom bersaran (sumber dimuat malas: indeks nama organisasi, proyek 390 KB; hasil dibatasi 8 baris) ---------- */
 const SUMBER = {
-  org: async () => (S.orgs ??= fetch("/data/organisasi.json").then((r) => r.json()).then((j) => j.baris.map((x) => ({ id: x.id, nama: x.nama }))).catch(() => [])),
+  org: async () => (S.orgs ??= fetch("/data/org_nama.json").then((r) => r.json()).then((j) => j.baris.map((x) => ({ id: x.id, nama: x.nama }))).catch(() => [])),
   proyek: async () => (S.proyek ??= fetch("/data/proyek.json").then((r) => r.json()).then((j) => j.baris.map((x) => ({ id: x.id, nama: namaProyek(x) }))).catch(() => [])),
 };
 function pasangCombo(input, daftarEl, sumber, pilih) {

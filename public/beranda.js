@@ -12,6 +12,9 @@ import { pasangProdukTerkait } from "/inti/produk_meti.js";
 import { sumberHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { kontenBeranda, daftarKonten } from "/inti/konten_beranda.js";
 import { jumlahProyek } from "/inti/cakupan.js";
+import { pasangTahukah } from "/inti/tahukah.js";
+import { mwProyek } from "/inti/mw.js";
+import { statusProyek } from "/inti/status_proyek.js";
 import { muat, label, urlAman, namaRegulasi, sembunyi } from "/publik.js";
 
 const KARTU = ["kapasitas", "proyek", "regulasi", "organisasi"];
@@ -34,7 +37,7 @@ const PIN = {
 };
 function delapan(org, pro) {
   const proyek = new Map(pro.baris.map((p) => [p.id, p]));
-  const skor = (o) => (o.proyek_ids || []).map((i) => proyek.get(i)).filter(Boolean).reduce((s, p) => s + (p.kapasitas?.[0]?.nilai || 0), 0);
+  const skor = (o) => (o.proyek_ids || []).map((i) => proyek.get(i)).filter(Boolean).reduce((s, p) => s + (mwProyek(p) ?? 0), 0);
   const kat = (k) => org.filter((o) => o.kategori?.kode === k || (k === "swasta" && o.id === "p_d99d5987f7"));
   const semua = new Map(org.map((o) => [o.id, o]));
   const hasil = {};
@@ -48,6 +51,13 @@ function delapan(org, pro) {
   return hasil;
 }
 let R = null; // ringkas
+/* konteks kartu proyek memakai basis yang sama dengan kartunya (proyek_terpadu), lewat ringkasan_eksekutif.json yang kecil */
+let KONSTRUKSI = null;
+const sudah = new Set(); // bagian malas yang sudah digambar (digambar ulang saat ganti bahasa)
+function saatDekat(nama, ids, gambar) {
+  const io = new IntersectionObserver((e) => { if (!e.some((x) => x.isIntersecting)) return; io.disconnect(); sudah.add(nama); gambar(); }, { rootMargin: "300px" });
+  for (const id of ids) { const el = document.getElementById(id); if (el) io.observe(el); }
+}
 
 const IK = (d) => `<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
 const IKON_KPI = {
@@ -70,7 +80,7 @@ function gambarKartu() {
   const el = document.getElementById("kartu"), tgl = tanggal(R.dibangun_pada);
   const urut = (k) => KARTU.indexOf(k.kode);
   const kartu = R.kartu.filter((k) => KARTU.includes(k.kode)).sort((a, b) => urut(a) - urut(b)).map((k) => ({ kode: k.kode, nilai: k.nilai, satuan: k.satuan }));
-  const konstruksi = R.proyek_per_status?.konstruksi, pr = kartu.find((k) => k.kode === "proyek");
+  const konstruksi = KONSTRUKSI, pr = kartu.find((k) => k.kode === "proyek");
   if (pr && Number.isFinite(konstruksi)) pr.ctx = t("beranda.kpi.konstruksi", { n: angka(konstruksi) });
   for (const k of kartu) {
     if (k.kode === "kapasitas") k.ctx = t("beranda.kpi.kapasitas");
@@ -111,7 +121,7 @@ async function gambarProyek() {
     const baru = manual.length ? manual : p.baris.toSorted((a, b) => String(b.sumber?.[0]?.tanggal).localeCompare(String(a.sumber?.[0]?.tanggal)) || b.id.localeCompare(a.id)).slice(0, 6);
     const foto = await muat("berita_foto").catch(() => ({}));
     el.innerHTML = `<ul class="jm-feed">${baru.map((x) => {
-      const st = x.status?.[0]?.nilai || "tidak-diketahui", href = "/p/" + encodeURIComponent(x.id);
+      const st = statusProyek(x), href = "/p/" + encodeURIComponent(x.id);
       return `<li><div class="jm-feed-i"><a class="jm-feed-th jm-pt-k jm-tek-${esc(x.teknologi || "lain")}" href="${href}" tabindex="-1" aria-hidden="true">${ubinProyek(x, foto)}</a><span class="jm-feed-t"><span class="jm-feed-nm"><a class="jm-feed-j" href="${href}"><strong>${esc(namaProyek(x))}</strong></a>${x.teknologi ? pilTek(x.teknologi) : ""}${pilStatus(st)}</span><span class="jm-baris-meta">${lokasiHtml(x)}</span></span></div></li>`;
     }).join("")}</ul>${lihatSemuaHtml("/proyek", t("beranda.lihat.proyek"))}`;
   } catch (e) { sembunyi(el, e); el.closest(".jm-ex").hidden = true; }
@@ -230,10 +240,12 @@ async function main() {
   document.getElementById("kartu").innerHTML = hantuHtml(2);
   const mulai = async () => {
     try { R = await muat("ringkas"); } catch (e) { sembunyi(document.getElementById("kartu"), e); return; }
-    try { const g = await muat("regulasi"); R.hitung.regulasi = g.jumlah; const k = R.kartu.find((x) => x.kode === "regulasi"); if (k) k.nilai = g.jumlah; } catch (e) { /* tetap pakai angka ringkasan */ }
-    gambarKartu(); nanti(() => { gambarEkosistem(); gambarJalur(); gambarDataset(R); gambarBerita(); gambarProyek(); gambarAgenda(); gambarAkses(); });
+    gambarKartu(); nanti(() => { gambarBerita(); gambarProyek(); gambarAgenda(); gambarAkses(); });
+    muat("ringkasan_eksekutif").then((d) => { KONSTRUKSI = d.angka.find((a) => a.kode === "proyek")?.nilai ?? null; gambarKartu(); }).catch(() => {});
+    saatDekat("eko", ["ekoLogo", "ekoHitung"], gambarEkosistem); saatDekat("jalur", ["ekoJalur"], gambarJalur);
   };
   nanti(gambarSorotan);
+  nanti(() => pasangTahukah(document.getElementById("tahukah")));
   await mulai();
   pasangBawah(R);
   /* modul per peran (G45-1303) dan tur pertama masuk (G45-1404): dimuat malas sesudah beranda dapat dipakai */
@@ -254,6 +266,6 @@ async function main() {
   input.addEventListener("keydown", (e) => { if (e.isComposing || e.keyCode === 229) return; if (e.key === "Enter") { e.preventDefault(); bukaPanel(); } });
   document.getElementById("cariTbl").addEventListener("click", bukaPanel);
   input.addEventListener("keydown", (e) => !e.isComposing && e.keyCode !== 229 && e.key === "Enter" && cari(input.value));
-  document.addEventListener("jm:bahasa", () => nanti(() => { gambarSorotan(); R && gambarKartu(); gambarEkosistem(); gambarJalur(); R && gambarDataset(R); gambarBerita(); gambarProyek(); gambarAgenda(); gambarAkses(); pasangPita(document.getElementById("pitaRiwayat")); input.value && cari(input.value); }));
+  document.addEventListener("jm:bahasa", () => nanti(() => { gambarSorotan(); R && gambarKartu(); sudah.has("eko") && gambarEkosistem(); sudah.has("jalur") && gambarJalur(); R && document.querySelector("#dataset .jm-ds") && gambarDataset(R); gambarBerita(); gambarProyek(); gambarAgenda(); gambarAkses(); pasangPita(document.getElementById("pitaRiwayat")); input.value && cari(input.value); }));
 }
 main();

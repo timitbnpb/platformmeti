@@ -1,0 +1,20 @@
+{
+ "id": {
+  "re.selisih_persen": "{n}% dari {tahun}",
+  "re.selisih_poin": "{n} poin dari {tahun}",
+  "re.deret": "Deret tahunan {a} sampai {z}, satu sumber",
+  "satuan.USD miliar": "USD miliar",
+  "satuan.proyek": "proyek",
+  "satuan.aturan": "aturan",
+  "satuan.orang": "orang"
+ },
+ "en": {
+  "re.selisih_persen": "{n}% from {tahun}",
+  "re.selisih_poin": "{n} points from {tahun}",
+  "re.deret": "Annual series {a} to {z}, single source",
+  "satuan.USD miliar": "USD billion",
+  "satuan.proyek": "projects",
+  "satuan.aturan": "rules",
+  "satuan.orang": "people"
+ }
+}

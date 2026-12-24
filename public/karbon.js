@@ -13,6 +13,7 @@ import { batangHtml, pasangBar, pil as pilAn } from "/analisis.js";
 import { logoOrg } from "/inti/logo_org.js";
 import { kodeProv, singkatProv } from "/inti/prov_singkat.js";
 import "/inti/tip_grafik.js";
+import { garis } from "/grafik.js";
 import { integritas } from "/karbon_integritas.js";
 import { hitungHindar } from "/inti/karbon_rumus.js";
 
@@ -91,6 +92,7 @@ function gambarTabel() {
     ? `<div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap kb-tabel" data-urut="tidak"><thead><tr>${`<th class="jm-no">${esc(t("kb2.c.no"))}</th>`}${th("kb2.c.proyek", "", "nama")}${th("kb2.c.sektor", "jm-tengah", "sektor")}${th("kb2.c.registri", "jm-tengah", "registri")}${th("kb2.c.pengembang", "", "pengembang")}${th("kb2.c.prov", "jm-tengah", "prov")}${th("kb2.c.status", "jm-tengah", "status")}${th("kb2.c.terbit", "jm-num", "terbit")}${th("kb2.c.pensiun", "jm-num", "pensiun")}</tr></thead><tbody>${potong.map(barisHtml).join("")}</tbody></table></div>`
     : kosongHtml("kb2.kosong", { data: "reset", kunci: "jm.kosong.reset" });
   document.getElementById("kbHal").innerHTML = paginasiHtml({ hal: S.hal, total: rows.length, per: HAL, satuan: "jm.pag.u.proyek" });
+  for (const b of document.querySelectorAll("#kbStatus .jm-bar-aksi")) b.setAttribute("aria-pressed", String(b.dataset.id === S.status));
 }
 function gambarSaring() {
   const hitung = (f) => R.baris.reduce((m, r) => (f(r).forEach((k) => m.set(k, (m.get(k) || 0) + 1)), m), new Map());
@@ -131,9 +133,15 @@ function bukaRincian(id) {
 }
 function panelRegistri() {
   const el = document.getElementById("panelRegistri");
-  el.innerHTML = exHtml({ id: "ex-reg", ikon: "tabel", topik: t("kb2.reg.ey"), judulHtml: hlHtml("kb2.reg.j", angka(R.jumlah)), subHtml: esc(t("kb2.reg.sub")), aksiHtml: aksiHtml({ csv: true }) + sumberHtml(esc(t("kb2.sumber.registri", { tanggal: tanggal(R.dibangun_pada) }))),
+  el.innerHTML = `<div id="kbStatus"></div>` + exHtml({ id: "ex-reg", ikon: "tabel", topik: t("kb2.reg.ey"), judulHtml: hlHtml("kb2.reg.j", angka(R.jumlah)), subHtml: esc(t("kb2.reg.sub")), aksiHtml: aksiHtml({ csv: true }) + sumberHtml(esc(t("kb2.sumber.registri", { tanggal: tanggal(R.dibangun_pada) }))),
     isiHtml: `<div class="jm-saring" id="kbSaring"></div><div id="kbIsi"></div><div class="jm-hal" id="kbHal"></div>` }) + antreanHtml();
-  gambarSaring(); gambarTabel();
+  gambarStatus(); gambarSaring(); gambarTabel();
+  document.getElementById("kbStatus").addEventListener("click", (e) => {
+    const b = e.target.closest(".jm-bar-aksi"); if (!b) return;
+    S.status = S.status === b.dataset.id ? "" : b.dataset.id; S.hal = 1;
+    for (const x of e.currentTarget.querySelectorAll(".jm-bar-aksi")) x.setAttribute("aria-pressed", String(x.dataset.id === S.status));
+    gambarSaring(); nanti(() => { gambarTabel(); document.getElementById("ex-reg").scrollIntoView({ block: "start" }); });
+  });
   const tunda = debounce(() => { S.hal = 1; gambarTabel(); }, 160);
   const ex = document.getElementById("ex-reg");
   ex.addEventListener("input", (e) => { if (e.target.id === "kbQ") { S.q = e.target.value; tunda(); } });
@@ -147,6 +155,70 @@ function panelRegistri() {
   ex.addEventListener("jm:csv", (e) => { const rows = urutkan(saring()); e.detail.baris = [["id", t("kb2.c.proyek"), t("kb2.c.sektor"), t("kb2.c.registri"), t("kb2.c.pengembang"), t("kb2.c.prov"), t("kb2.c.status"), t("kb2.c.terbit"), t("kb2.c.pensiun")], ...rows.map((r) => [r.id, r.nama, t("kb2.s." + r.sektor), r.registri.map((x) => x.nama + " " + x.id).join(" | "), r.pengembang, r.lokasi.provinsi, t("kb2.st." + r.status), r.kredit.diterbitkan, r.kredit.dipensiunkan])]; });
   const dlg = document.getElementById("lembar");
   dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.closest("[data-aksi=tutup]")) dlg.close(); });
+}
+
+/* murni:mulai (diuji tests/karbon-industri_grafik.test.mjs) */
+const ALUR_STATUS = ["pipa_pengembangan", "pengajuan_registrasi", "validasi", "dicantumkan", "desain_tersertifikasi", "terdaftar", "terdaftar_terlambat_verifikasi", "tersertifikasi", "tercatat_bursa", "nonaktif", "ditarik", "lainnya"];
+/* hitungan per status menurut alur; status di luar daftar masuk "lainnya" */
+const hitungStatus = (baris) => {
+  const m = {};
+  for (const r of baris) { const k = ALUR_STATUS.includes(r.status) ? r.status : "lainnya"; m[k] = (m[k] || 0) + 1; }
+  return ALUR_STATUS.filter((k) => m[k]).map((k) => [k, m[k]]);
+};
+/* n proyek penerbit terbesar; pensiun + sisa = diterbitkan. Angka pensiun kosong atau melebihi terbit tidak dipecah (pensiun null). */
+const penerbitTeratas = (baris, n = 10) => {
+  const ada = baris.filter((r) => r.kredit?.diterbitkan > 0);
+  return {
+    total: ada.reduce((a, r) => a + r.kredit.diterbitkan, 0), menerbitkan: ada.length, belum: baris.length - ada.length,
+    rows: ada.toSorted((a, b) => b.kredit.diterbitkan - a.kredit.diterbitkan).slice(0, n).map((r) => {
+      const terbit = r.kredit.diterbitkan, p = r.kredit.dipensiunkan, sah = Number.isFinite(p) && p >= 0 && p <= terbit;
+      return { id: r.id, nama: r.nama, terbit, pensiun: sah ? p : null, sisa: sah ? terbit - p : terbit };
+    }),
+  };
+};
+/* tooltip titik garis: angka utuh tCO2e (sumbu ribuan 1 desimal membulatkan 11 jadi 0,0). Kunci = awalan <title> buatan garis(). */
+const tipUnit = (bulanan, label, nama, num) => new Map(bulanan.flatMap((b, i) => [b.unit_tersedia, b.unit_pensiun].map((v, j) => {
+  const awal = `${nama[j]}, ${label[i]}: `;
+  return [awal, `${awal}${Number.isFinite(v) && v >= 0 ? `${num(v)} tCO2e` : "-"}`];
+})));
+/* seri bulanan IDXCarbon dalam ribu tCO2e; angka bukan bilangan jadi null (titik tidak digambar) */
+const seriUnit = (bulanan) => {
+  const ribu = (v) => (Number.isFinite(v) && v >= 0 ? v / 1000 : null);
+  return { periode: bulanan.map((b) => b.periode), tersedia: bulanan.map((b) => ribu(b.unit_tersedia)), pensiun: bulanan.map((b) => ribu(b.unit_pensiun)) };
+};
+/* murni:selesai */
+
+/* ---------- jumlah proyek per status (klik menyaring tabel) ---------- */
+function gambarStatus() {
+  const el = document.getElementById("kbStatus"); if (!el) return;
+  const h = hitungStatus(R.baris), top = h.reduce((a, b) => (b[1] > a[1] ? b : a), h[0]);
+  el.innerHTML = exHtml({ id: "ex-status", ikon: "status", topik: t("kig.st.ey"), judulHtml: hlHtml("kig.st.j", angka(top[1]), { total: angka(R.baris.length), status: t("kb2.st." + top[0]) }), subHtml: esc(t("kig.st.sub", { n: angka(h.reduce((a, x) => a + x[1], 0)), total: angka(R.baris.length) })), aksiHtml: sumberHtml(esc(t("kb2.sumber.registri", { tanggal: tanggal(R.dibangun_pada) }))),
+    isiHtml: batangHtml(h.map(([k, n]) => ({ id: k, label: t("kb2.st." + k), bagian: [{ nilai: n, kelas: "kb-b-gr" }], teks: angka(n), pilih: S.status === k })), { label: t("kig.st.label"), aksi: true }) });
+  pasangBar(el);
+}
+
+/* ---------- 10 penerbit kredit terbesar ---------- */
+const jt = (n) => angka(n / 1e6, { desimal: 2 });
+const petak = (k) => `<svg width="12" height="12" aria-hidden="true" focusable="false"><rect class="${esc(k)}" width="12" height="12" rx="3"/></svg>`;
+function gambarPenerbit() {
+  const el = document.getElementById("kbTop"); if (!el) return;
+  const h = penerbitTeratas(R.baris), sum = h.rows.reduce((a, r) => a + r.terbit, 0);
+  el.innerHTML = exHtml({ id: "ex-penerbit", ikon: "grafik", topik: t("kig.top.ey"), judulHtml: hlHtml("kig.top.j", angka((sum / h.total) * 100, { desimal: 1 }) + "%", { n: angka(h.rows.length) }), subHtml: esc(t("kig.top.sub")), aksiHtml: sumberHtml(esc(t("kb2.sumber.registri", { tanggal: tanggal(R.dibangun_pada) }))),
+    isiHtml: `<ul class="kb-leg"><li>${petak("kb-b-ebt")} ${esc(t("kig.top.pensiun"))}</li><li>${petak("kb-b-gr")} ${esc(t("kig.top.sisa"))}</li></ul>`
+      + batangHtml(h.rows.map((r) => ({ id: r.id, label: r.nama, bagian: [{ nilai: (r.pensiun || 0) / 1e6, kelas: "kb-b-ebt" }, { nilai: r.sisa / 1e6, kelas: "kb-b-gr" }], teks: t("kig.top.teks", { terbit: jt(r.terbit), pensiun: r.pensiun == null ? "-" : jt(r.pensiun) }) })), { label: t("kig.top.label"), satuan: t("kig.top.sat") })
+      + `<p class="jm-bantu">${esc(t("kig.top.cakupan", { belum: angka(h.belum), total: angka(R.baris.length), ada: angka(h.menerbitkan) }))}</p>` });
+  pasangBar(el);
+}
+
+/* ---------- unit tersedia lawan dipensiunkan di IDXCarbon ---------- */
+function gambarUnit() {
+  const el = document.getElementById("kbUnit"); if (!el) return;
+  const b = P.idxcarbon.bulanan, s = seriUnit(b), z = b.at(-1), num = (v) => (Number.isFinite(v) ? angka(v) : "-"), label = s.periode.map(blnPendek), nama = [t("kig.un.tersedia"), t("kig.un.pensiun")];
+  el.innerHTML = exHtml({ id: "ex-unit", ikon: "grafik", topik: t("kig.un.ey"), judulHtml: hlHtml("kig.un.j", num(z.unit_tersedia), { bulan: BLN(z.periode), pensiun: num(z.unit_pensiun) }), subHtml: esc(t("kig.un.sub", { n: angka(b.length), awal: BLN(b[0].periode), akhir: BLN(z.periode) })), aksiHtml: sumberHtml(esc(t("kb2.sumber.pasar", { tanggal: tanggal(P.dibangun_pada) }))),
+    isiHtml: garis(label, [{ nama: nama[0], v: s.tersedia, sorot: true }, { nama: nama[1], v: s.pensiun }], { d: 1, label: t("kig.un.label") }) + `<p class="jm-bantu">${esc(t("kig.un.sat", { bulan: BLN(z.periode) }))}</p>` });
+  /* sebelum tip_grafik memindahkan <title> ke data-tip */
+  const tip = tipUnit(b, label, nama, angka);
+  for (const x of el.querySelectorAll("circle title")) x.textContent = tip.get(x.textContent.slice(0, x.textContent.lastIndexOf(": ") + 2)) ?? x.textContent;
 }
 
 /* ---------- grafik kolom SVG (bertumpuk atau satu deret); tooltip lewat data-tip ---------- */
@@ -185,9 +257,10 @@ function gambarKredit() {
 }
 function panelKredit() {
   document.getElementById("panelKredit").innerHTML = exHtml({ id: "ex-kredit", ikon: "grafik", topik: t("kb2.gr.ey"), judulHtml: "", subHtml: esc(t("kb2.gr.sub")), aksiHtml: aksiHtml({ csv: false }) + sumberHtml(esc(t("kb2.sumber.registri", { tanggal: tanggal(R.dibangun_pada) }))),
-    isiHtml: `<div class="jm-tab" role="tablist" id="kbSeri" aria-label="${esc(t("kb2.gr.seri"))}">${["terbit", "pensiun"].map((k) => `<button type="button" role="tab" data-seri="${k}" aria-selected="${S.seri === k}">${ikon(k === "terbit" ? "tambah" : "centang", 18)}<span>${esc(t("kb2.gr." + k))}</span></button>`).join("")}</div><div id="kbGr" class="kb-gr"></div><div id="kbLeg"></div>` });
+    isiHtml: `<div class="jm-tab" role="tablist" id="kbSeri" aria-label="${esc(t("kb2.gr.seri"))}">${["terbit", "pensiun"].map((k) => `<button type="button" role="tab" data-seri="${k}" aria-selected="${S.seri === k}">${ikon(k === "terbit" ? "tambah" : "centang", 18)}<span>${esc(t("kb2.gr." + k))}</span></button>`).join("")}</div><div id="kbGr" class="kb-gr"></div><div id="kbLeg"></div>` }) + `<div id="kbTop"></div>`;
   document.getElementById("kbSeri").addEventListener("click", (e) => { const b = e.target.closest("[data-seri]"); if (!b) return; S.seri = b.dataset.seri; for (const x of e.currentTarget.children) x.setAttribute("aria-selected", String(x === b)); nanti(gambarKredit); });
   gambarKredit();
+  gambarPenerbit();
 }
 
 /* ---------- pasar karbon energi ---------- */
@@ -213,7 +286,7 @@ function panelPasar() {
   const pil = pilAn("an.est");
   el.innerHTML = exHtml({ id: "ex-pasar", ikon: "kartu", topik: t("kb2.ps.ey"), judulHtml: hlHtml("kb2.ps.j", `Rp ${angka(ak.harga_rata)}`, { bulan: BLN(ak.periode) }), subHtml: esc(t("kb2.ps.sub")), aksiHtml: aksiHtml({ csv: false }) + sumberHtml(sumber),
     isiHtml: `<div class="jm-tab" role="tablist" id="kbPsTab" aria-label="${esc(t("kb2.gr.seri"))}">${[["harga", "tag"], ["volume", "grafik"], ["nilai", "transaksi"]].map(([k, ik]) => `<button type="button" role="tab" data-ps="${k}" aria-selected="${S.pasar === k}">${ikon(ik, 18)}<span>${esc(t("kb2.ps." + k))}</span></button>`).join("")}</div><div id="kbPs" class="kb-gr"></div><p class="kb-ref-ket" id="kbPsRef"><span class="kb-ref-sw"></span>${esc(t("kb2.ps.ref"))}: Rp ${esc(angka(pj.tarif_minimum_rp_per_ton))} per ton</p>` })
-    + `<div class="kb-kol2"><div class="kb-kol">`
+    + `<div id="kbUnit"></div><div class="kb-kol2"><div class="kb-kol">`
     + exHtml({ id: "ex-ptbae", ikon: "perisai", topik: t("kb2.pt.ey"), judulHtml: hlHtml("kb2.pt.j", angka(pt.kategori.length)), subHtml: esc(t("kb2.pt.sub")), aksiHtml: sumberHtml(sumber),
       isiHtml: `<p class="kb-est">${pil}<span>${esc(t("kb2.est.ket"))}</span></p><ol class="kb-fase">${pt.fase.map((f, i) => `<li><b>${esc(t("kb2.pt.fase"))} ${i + 1}</b><span>${esc(t("kb2.pt.f" + (i + 1)))}</span></li>`).join("")}</ol>${bd(barPt, { label: t("kb2.pt.label") })}` })
     + exHtml({ id: "ex-grid", ikon: "petir", topik: t("kb2.fe.ey"), judulHtml: hlHtml("kb2.fe.j", angka(gTop.intensitas_t_per_mwh, { desimal: 2 }), { nama: gTop.nama }), subHtml: esc(t("kb2.fe.sub") + " " + t("kb2.fe.top", { k: angka(8), n: angka(grid.length) })), aksiHtml: sumberHtml(sumber), isiHtml: `<p class="kb-est">${pil}<span>${esc(t("kb2.est.ket"))}</span></p>` + bd(barGrid, { label: t("kb2.fe.label") }) })
@@ -226,6 +299,7 @@ function panelPasar() {
   for (const u of el.querySelectorAll(".kb-kol2 .jm-batang")) pasangBar(u.parentElement);
   document.getElementById("kbPsTab").addEventListener("click", (e) => { const x = e.target.closest("[data-ps]"); if (!x) return; S.pasar = x.dataset.ps; for (const y of e.currentTarget.children) y.setAttribute("aria-selected", String(y === x)); nanti(gambarPasar); });
   gambarPasar();
+  gambarUnit();
 }
 
 /* ---------- daya saing EBT lawan PLTU (EST, rumus terbuka) ---------- */
@@ -297,7 +371,9 @@ function panelHukum() {
 }
 
 /* ---------- mulai ---------- */
+document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/grafik.css">'); // karbon.html belum memuatnya
 await mulaiHalaman();
+document.addEventListener("jm:bahasa", () => { gambarStatus(); gambarPenerbit(); gambarUnit(); });
 try {
   [R, P] = await Promise.all([muatJson("/data/karbon_registri.json"), muatJson("/data/karbon_pasar.json")]);
 } catch {

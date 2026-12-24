@@ -86,3 +86,24 @@ dialog.jm-asp[open]{animation:jm-asp-pop .22s ease-out}
   .jm-asp-rank li{grid-template-columns:1fr auto;align-items:center;text-align:left}
   .jm-asp-bag{padding:14px}
 }
+
+/* banding 2 sampai 4 negara (#banding) */
+.jm-asb-pilih{display:flex;flex-wrap:wrap;gap:8px}
+.jm-asb-chip{display:inline-flex;align-items:center;gap:8px;min-height:var(--target);padding:0 14px;border:1px solid var(--line-ctl);border-radius:999px;background:var(--card);color:var(--ink);cursor:pointer}
+.jm-asb-chip[aria-pressed="true"]{border-color:var(--accent);background:var(--soft-hijau);color:var(--head)}
+.jm-asb-chip:disabled{cursor:default}
+.jm-asb-chip:disabled[aria-pressed="false"]{opacity:.5}
+.jm-asb-chip:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.jm-asb-tabel td{vertical-align:top;overflow-wrap:anywhere}
+.jm-asb-tabel small{display:block;color:var(--ink2);font-size:var(--t-kecil)}
+.jm-asb-tabel ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}
+.jm-asb-id{background:var(--soft-hijau)}
+@media (max-width:767px){.jm-asb-tabel td>small,.jm-asb-tabel td>ul{grid-column:2}}
+
+/* bauran listrik per sumber dan grafik banding (token teknologi) */
+#bauran-sumber .jm-bar-lbl{display:flex;flex-wrap:wrap;align-items:center;gap:4px 8px}
+#bauran-sumber .jm-bar-lbl small{flex-basis:100%;color:var(--ink2)}
+.arg-s-batubara{background:var(--tp-karbon)}.arg-s-gas{background:var(--tp-industri)}.arg-s-minyak{background:var(--tp-sampah)}.arg-s-nuklir{background:var(--tp-nuklir)}.arg-s-hidro{background:var(--tp-hidro)}.arg-s-surya{background:var(--tp-surya)}.arg-s-angin{background:var(--tp-bayu)}.arg-s-bioenergi{background:var(--tp-bio)}.arg-s-ebt_lain_termasuk_panas_bumi{background:var(--tp-panas)}
+.arg-gr{display:grid;gap:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));margin-top:16px}
+.arg-gr h3{margin:0 0 8px;font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+.arg-t-surya .jm-gf-sorot{fill:var(--tp-surya)}.arg-t-bayu_darat .jm-gf-sorot{fill:var(--tp-bayu)}.arg-t-air .jm-gf-sorot{fill:var(--tp-hidro)}.arg-t-panas_bumi .jm-gf-sorot{fill:var(--tp-panas)}

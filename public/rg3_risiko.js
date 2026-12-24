@@ -7,7 +7,8 @@ import { pilihHtml } from "/inti/komponen.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { hhi, kelasHhi, pangsaMitra } from "/rantai_global_hitung.js";
-import { batangSvg, legendaHtml, tipHtml, tabel } from "/info_hijau.js";
+import { batangSvg, garisSvg, legendaHtml, tipHtml, tabel } from "/info_hijau.js";
+import { imporTren } from "/asean_banding_hitung.js";
 
 const IK_RADAR = { "pabrik-baru": "pabrik", ekspansi: "grafik", penutupan: "silang", kebangkrutan: "peringatan", akuisisi: "transaksi", tarif: "tag", kebijakan: "palu" };
 const KOMP = ["surya", "baterai", "angin", "inverter"], PER = 8;
@@ -27,6 +28,24 @@ function konsentrasi() {
     <li class="rg3-ub rg3-hhi-${kl}"><span class="jm-kpi-ik">${ikon("peringatan", 18)}</span><b>${esc(num(h, 0))}</b><small>${esc(t("rg3.r.hhi"))}: ${esc(t("rg3.r.hhi." + kl))}</small>${bukti("est", { cara: t("rg3.r.cara_hhi") })}</li></ul>`;
   el.innerHTML = batangSvg({ el, d: 1, label: t("rg3.r.ey.negara"), satuan: "%", seri: [{ k: "p", kelas: "rg3-s-pangsa" }],
     baris: top.map((m) => { const mi = iso[m.kode]; return { label: mi?.iso2 ? namaNegara(mi.iso2) : mi?.nama || String(m.kode), bendera: mi?.iso2, ikon: mi?.iso2 ? "" : "globe", tip: `${mi?.nama}: ${num(m.pct, 1)}%`, th: tipHtml(mi?.nama || String(m.kode), [[t("rg3.r.pangsa"), `${num(m.pct, 1)}%`], [t("rg3.r.nilai"), `US$ ${num(m.usd / 1e6, 1)} ${t("rg3.r.juta")}`]], { img: mi?.iso2 ? `/img/bendera/${mi.iso2}.svg` : "" }), bagian: [{ k: "p", nilai: m.pct }] }; }) });
+}
+/* 10 tahun impor per komponen dan pangsa Tiongkok, dua grafik terpisah */
+const KELAS_K = { surya: "rg3-s-surya", baterai: "rg3-s-penyimpanan", angin: "rg3-s-bayu", inverter: "rg3-s-jaringan" };
+const trenKomp = () => KOMP.map((k) => ({ k, r: imporTren(D.dagang?.tahunan, k) })).filter((x) => x.r.length > 1);
+function trenImpor() {
+  const S = trenKomp();
+  for (const [id, kunci, satuan, d] of [["rg3-r-tn", "juta", t("arg.rg3.u_nilai"), 0], ["rg3-r-tp", "pangsa", "%", 0]]) {
+    const el = document.getElementById(id); if (!el) continue;
+    const seri = S.map(({ k, r }) => ({ id: k, kelas: KELAS_K[k], label: lbl("rg3.r.komp.", k), titik: r.filter((p) => p[kunci] != null).map((p) => ({ x: p.th, y: p[kunci] })) }));
+    el.innerHTML = garisSvg({ el, seri, satuan, label: t("arg.rg3." + kunci), anot: [seri[0].titik[0]?.x, seri[0].titik.at(-1)?.x] });
+  }
+}
+function trenImporHtml() {
+  const S = trenKomp(); if (!S.length) return "";
+  const { k, r } = S[0], a = r[0], z = r.at(-1), legHtml = () => legendaHtml(S.map(({ k: x }) => ({ id: x, kelas: KELAS_K[x], label: lbl("rg3.r.komp.", x) })));
+  const bagan = (kunci, id) => `<div class="jm-ex"><div class="jm-ex-bd"><h3 class="rg3-sub">${esc(t("arg.rg3." + kunci))}</h3>${legHtml()}<div id="${esc(id)}" class="ih-bagan"></div></div></div>`;
+  return ex({ id: "rg3-r-tren", ikon: "grafik", topik: t("arg.rg3.ey"), judulHtml: esc(t("arg.rg3.judul", { komp: lbl("rg3.r.komp.", k).toLowerCase(), a: num(a.pangsa, 0), ta: a.th, b: num(z.pangsa, 0), tb: z.th })), subHtml: esc(t("arg.rg3.sub")),
+    isiHtml: `${bagan("juta", "rg3-r-tn")}${bagan("pangsa", "rg3-r-tp")}<p class="jm-bantu ih-catatan">${esc(t("arg.rg3.catatan", { n: S.length, m: KOMP.length }))}</p>`, kakiHtml: sumberBerkas(D.dagang) });
 }
 function hhiPemasok() {
   const el = document.getElementById("rg3-r-hp"); if (!el) return;
@@ -112,6 +131,7 @@ export function mulai(el) {
   el.innerHTML = [
     adaDagang ? ex({ id: "rg3-r-konsentrasi", ikon: "globe", topik: t("rg3.r.ey.negara"), judulHtml: esc(t("rg3.r.j.negara")), subHtml: esc(t("rg3.r.s.negara")),
       isiHtml: `${kpiChina()}<div class="jm-saring rg3-saring rg3-saring-1">${pilihHtml({ id: "rg3-r-kp", ikon: "tag", label: t("rg3.r.f.komp"), opsi: KOMP.filter((k) => impor(k)).map((k) => [k, lbl("rg3.r.komp.", k), k === "surya" ? "tek:surya" : k === "angin" ? "tek:bayu" : k === "baterai" ? "tek:penyimpanan" : "petir"]), nilai: dk })}</div><div id="rg3-r-k"></div><div id="rg3-r-g" class="ih-bagan"></div>${catatan("rg3.r.n.negara")}`, kakiHtml: sumberBerkas(D.dagang) }) : "",
+    adaDagang ? trenImporHtml() : "",
     berisi("surya") ? ex({ id: "rg3-r-hhi", ikon: "pabrik", topik: t("rg3.r.ey.hhi"), judulHtml: esc(t("rg3.r.j.hhi")), subHtml: esc(t("rg3.r.s.hhi")), isiHtml: `<div id="rg3-r-hp-l"></div><div id="rg3-r-hp" class="ih-bagan"></div>${catatan("rg3.r.n.hhi")}` }) : "",
     adaEsg ? ex({ id: "rg3-r-esg", ikon: "perisai", topik: t("rg3.r.ey.esg"), judulHtml: esc(t("rg3.r.j.esg")), subHtml: esc(t("rg3.r.s.esg")), isiHtml: esg() + catatan("rg3.r.n.esg"), kakiHtml: sumberBerkas(D.kebijakan) + (D.esg ? sumberBerkas(D.esg) : "") }) : "",
     adaRadar ? ex({ id: "rg3-r-radar", ikon: "berita", topik: t("rg3.r.ey.radar"), judulHtml: esc(t("rg3.r.j.radar", { n: num(RB().length), p: D.radar.periode || "" })), subHtml: esc(t("rg3.r.s.radar")),
@@ -119,7 +139,7 @@ export function mulai(el) {
     gangguan() ? ex({ id: "rg3-r-ganggu", ikon: "peringatan", topik: t("rg3.r.ey.ganggu"), judulHtml: esc(t("rg3.r.j.ganggu")), subHtml: esc(t("rg3.r.s.ganggu")), isiHtml: gangguan(), kakiHtml: sumberBerkas(D.logistik, ["s-wiki-redsea", "s-drewry-wci", "s-unctad-rmt24"]) }) : "",
   ].join("");
   pasangPilih();
-  konsentrasi(); hhiPemasok(); radar(); nanti(esgGrafik);
+  konsentrasi(); hhiPemasok(); radar(); nanti(trenImpor); nanti(esgGrafik);
   el.querySelector("#rg3-r-kp")?.addEventListener("change", (e) => { dk = e.target.value; urlSet({ rk: dk === "surya" ? "" : dk }); nanti(konsentrasi); });
   el.querySelector("#rg3-r-n")?.addEventListener("change", (e) => { rn = e.target.value; rhal = 1; urlSet({ rn, rh: "" }); nanti(radar); });
   el.addEventListener("click", (e) => {

@@ -1,5 +1,6 @@
 /* /risiko: peta risiko sosial dan lingkungan per proyek (F2). Data /data/risiko_proyek.json (scripts/pipa/risiko_proyek.mjs),
    lapisan /data/geo/risiko_{hutan,gambut,adat}.geojson (dimuat saat dinyalakan) dan /img/risiko/bahaya_multi.png (InaRISK).
+   Peta panas isu kebijakan per teknologi di risiko_kebijakan.js.
    INP: saringan menyalakan chrome seketika, peta, grafik, tabel menyusul lewat nanti(). */
 import { t, angka } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
@@ -15,6 +16,7 @@ import { geserPanel } from "/inti/panel_geser.js";
 import { siapTautan, tautOrg, tautProvinsi } from "/inti/tautan.js";
 import { batangHtml, pasangBar, saatBahasa } from "/analisis.js";
 import { pasangTabel, labTek } from "/proyek_besar_umum.js";
+import { pasangPanasKebijakan } from "/risiko_kebijakan.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -287,7 +289,7 @@ function pasangEvent() {
 function mulai() {
   kerangka(); gambarKepala(); pasangEvent();
   if (innerWidth >= 1000) { geserPanel($("rsLapis"), { kunci: "lapis" }); geserPanel($("rsPanel"), { kunci: "panel" }); }
-  gambarSemua(); bukaPeta();
+  gambarSemua(); bukaPeta(); pasangPanasKebijakan(isi);
 }
 mulai();
 saatBahasa(() => { if (peta) { peta.remove(); peta = null; petaSiap = false; } mulai(); });

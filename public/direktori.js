@@ -503,9 +503,9 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
   const provT = v => PROV[v] || (v == null ? "" : String(v));
   const kapital = s => s ? s[0].toUpperCase() + s.slice(1) : "";
   const dlist = a => Array.isArray(a) ? a : [];
-  /* bulatkan dulu, lalu naik satuan bila hasilnya >= 1000 (tidak ada "1.000 juta") */
+  /* bulatkan dulu; >= 1000 naik satuan */
   const SATUAN = [[1e12, "triliun"], [1e9, "miliar"], [1e6, "juta"]];
-  const ringkasUang = (n, awal) => { n = Number(n) || 0; for (let i = SATUAN.length - 1; i >= 0; i--) { if (n < SATUAN[i][0]) continue; let k = i, v = Math.round(n / SATUAN[k][0] * 10) / 10; while (v >= 1000 && k > 0) { k--; v = Math.round(n / SATUAN[k][0] * 10) / 10; } return `${awal} ${angka(v)} ${SATUAN[k][1]}`; } return awal + " " + angka(Math.round(n)); };
+  const ringkasUang = (n, awal) => { n = Number(n) || 0; for (let i = SATUAN.length - 1; i >= 0; i--) { if (n < SATUAN[i][0]) continue; let k = i, v = Math.round(n / SATUAN[k][0] * 10) / 10; while (v >= 1000 && k > 0) { k--; v = Math.round(n / SATUAN[k][0] * 10) / 10; } return `${awal} ${(v % 1 ? fmt1 : angka)(v)} ${t("mk.u." + SATUAN[k][1])}`; } return awal + " " + angka(Math.round(n)); };
   const rpRingkas = n => ringkasUang(n, "Rp");
   const IK_KAMPUS = '<path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/>', IK_SEMUA = '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>';
   const lbl = (c, ik, t) => `<em${c ? ` class="${c}"` : ""} title="${esc(t)}">${ik ? ikon(ik, "currentColor") : ""}<span>${esc(t)}</span></em>`;

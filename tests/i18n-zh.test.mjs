@@ -2,7 +2,7 @@
 // rantai cadangan zh -> en -> id, tanggal dan angka zh, zh tidak dikirim ke akun (CHECK D1 hanya id/en).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync } from "node:fs";
+import { readFileSync, readdirSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
 const baca = (n) => JSON.parse(readFileSync(fileURLToPath(new URL(`../public/i18n/${n}.json`, import.meta.url)), "utf8"));
@@ -64,4 +64,23 @@ test("pilihan zh tidak dikirim ke /api/saya (CHECK akun.bahasa hanya id/en)", as
   await i18n.gantiBahasa("en", { masuk: true });
   assert.ok(panggilan.some(([u, m]) => u === "/api/saya" && m === "PATCH"));
   await i18n.gantiBahasa("id");
+});
+
+test("muat awal en dan zh tidak mengunduh id.json; id mengunduh id.json saja", async () => {
+  for (const [b, minta] of [["en", ["en"]], ["zh", ["en", "zh"]], ["id", ["id"]]]) {
+    const m = await import(`../public/i18n.js?mulai=${b}`);
+    panggilan.length = 0;
+    globalThis.location.search = `?lang=${b}`;
+    await m.mulaiBahasa();
+    assert.deepEqual(panggilan.map(([u]) => /(\w+)\.json/.exec(u)[1]).sort(), minta, b);
+    if (b === "zh") assert.equal(m.t(Object.keys(en).find((k) => !(k in zh))), en[Object.keys(en).find((k) => !(k in zh))]);
+  }
+  globalThis.location.search = "";
+});
+
+test("data dwibahasa modul topik lewat bahasaData(), bukan o[bahasa()]", () => {
+  const dir = fileURLToPath(new URL("../public", import.meta.url));
+  const berkas = readdirSync(dir).filter((f) => f.endsWith("_umum.js"));
+  assert.ok(berkas.length >= 9);
+  for (const f of berkas) assert.ok(!/\bo\[bahasa\(\)\]/.test(readFileSync(`${dir}/${f}`, "utf8")), f);
 });

@@ -1,0 +1,361 @@
+{
+ "jenis": "triwulanan",
+ "periode": "2026-T2",
+ "mulai": "2026-04-01",
+ "akhir": "2026-06-30",
+ "dibekukan": "2026-11-08",
+ "berjalan": false,
+ "sebelumnya": "2026-T1",
+ "ambang": {
+  "ukuran_persen": 2,
+  "hitungan": 1
+ },
+ "bidang": [
+  {
+   "kode": "bauran",
+   "angka": {
+    "nilai": 18.1,
+    "satuan": "persen",
+    "label": "2024",
+    "sumber": {
+     "judul": "Energy dataset (Our World in Data; bersumber Ember Yearly Electricity Data dan Energy Institute Statistical Review)",
+     "url": "https://github.com/owid/energy-data",
+     "tanggal": "2026-11-08"
+    }
+   },
+   "arah": "turun",
+   "alasan": null,
+   "banding": {
+    "sebelum": 18.6,
+    "label_sebelum": "2023",
+    "sekarang": 18.1,
+    "label_sekarang": "2024",
+    "persen": -2.7
+   },
+   "seri": [
+    {
+     "t": 2015,
+     "v": 13.8
+    },
+    {
+     "t": 2016,
+     "v": 15.37
+    },
+    {
+     "t": 2017,
+     "v": 16.25
+    },
+    {
+     "t": 2018,
+     "v": 17.05
+    },
+    {
+     "t": 2019,
+     "v": 16.26
+    },
+    {
+     "t": 2020,
+     "v": 18.12
+    },
+    {
+     "t": 2021,
+     "v": 18.17
+    },
+    {
+     "t": 2022,
+     "v": 19.61
+    },
+    {
+     "t": 2023,
+     "v": 18.6
+    },
+    {
+     "t": 2024,
+     "v": 18.09
+    }
+   ],
+   "jumlah_peristiwa": 3,
+   "peristiwa": [
+    {
+     "tanggal": "2026-06-19",
+     "judul": "Wamen ESDM Tinjau Jargas Sleman, Perluas Akses Energi Bersih dan Hemat bagi Masyarakat",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/wamen-esdm-tinjau-jargas-sleman-perluas-akses-energi-bersih-dan-hemat-bagi-masyarakat",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-05-14",
+     "judul": "Di Forum RI-Rusia, Wamen ESDM Soroti Kerja Sama Energi Bersih dan Ketahanan Energi",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/di-forum-ri-rusia-wamen-esdm-soroti-kerja-sama-energi-bersih-dan-ketahanan-energi",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-04-09",
+     "judul": "Pacu Energi Bersih, Pemerintah Perkuat Ekosistem Kendaraan Listrik",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pacu-energi-bersih-pemerintah-perkuat-ekosistem-kendaraan-listrik",
+     "sumber": "Kementerian ESDM"
+    }
+   ]
+  },
+  {
+   "kode": "kapasitas",
+   "angka": {
+    "nilai": 13856,
+    "satuan": "mw",
+    "label": "2024",
+    "sumber": {
+     "judul": "Statistik Ketenagalistrikan Tahun 2024",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+     "tanggal": "2026-11-08"
+    }
+   },
+   "arah": "naik",
+   "alasan": null,
+   "banding": {
+    "sebelum": 13313,
+    "label_sebelum": "2023",
+    "sekarang": 13856,
+    "label_sekarang": "2024",
+    "persen": 4.1
+   },
+   "seri": [
+    {
+     "t": 2020,
+     "v": 10458
+    },
+    {
+     "t": 2021,
+     "v": 11531
+    },
+    {
+     "t": 2022,
+     "v": 12585
+    },
+    {
+     "t": 2023,
+     "v": 13312.51
+    },
+    {
+     "t": 2024,
+     "v": 13855.76
+    }
+   ],
+   "jumlah_peristiwa": 4,
+   "peristiwa": [
+    {
+     "tanggal": "2026-05-29",
+     "judul": "PLTS 100 GW, Wamen ESDM: Kita Lakukan Percepatan",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/plts-100-gw-wamen-esdm-kita-lakukan-percepatan",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-05-08",
+     "judul": "Indonesia Pacu PLTS 100 GW, Prabowo Tekankan Kolaborasi Energi Bersih ASEAN",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/indonesia-pacu-plts-100-gw-prabowo-tekankan-kolaborasi-energi-bersih-asean",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-04-29",
+     "judul": "DWP Kementerian ESDM Kunjungi PLTP Kamojang, Perkuat Pemahaman Peran Panas Bumi bagi Ketahanan Energi Nasional",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/dwp-kementerian-esdm-kunjungi-pltp-kamojang-perkuat-pemahaman-peran-panas-bumi-bagi-ketahanan-energi-nasional",
+     "sumber": "Kementerian ESDM"
+    },
+    {
+     "tanggal": "2026-04-16",
+     "judul": "Kementerian ESDM Akselerasi Proyek PLTSa, Benowo Jadi Model Pengolahan Sampah Jadi Energi",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/kementerian-esdm-akselerasi-proyek-pltsa-benowo-jadi-model-pengolahan-sampah-jadi-energi",
+     "sumber": "Kementerian ESDM"
+    }
+   ]
+  },
+  {
+   "kode": "pengadaan",
+   "angka": {
+    "nilai": 2,
+    "satuan": "tahap",
+    "label": "2026-T2",
+    "sumber": {
+     "judul": null,
+     "url": "/proyek#tender",
+     "tanggal": "2026-11-07"
+    }
+   },
+   "arah": "naik",
+   "alasan": null,
+   "banding": {
+    "sebelum": 0,
+    "label_sebelum": "2026-T1",
+    "sekarang": 2,
+    "label_sekarang": "2026-T2"
+   },
+   "seri": null,
+   "jumlah_peristiwa": 2,
+   "peristiwa": [
+    {
+     "tanggal": "2026-06-15",
+     "judul": "GIGA ONE: PLTS Mentari Nusantara I (22 lokasi, 1.225 MW): Batas proposal menurut Kontan; pv magazine (5 Mei) menulis tenggat belum diumumkan.",
+     "url": "https://industri.kontan.co.id/news/pln-luncurkan-giga-one-plts-122-gw-catat-jadwal-tender-dan-target-proyeknya",
+     "sumber": "Kontan"
+    },
+    {
+     "tanggal": "2026-04-30",
+     "judul": "GIGA ONE: PLTS Mentari Nusantara I (22 lokasi, 1.225 MW): Tender dimulai; terbuka bagi IPP berstatus DPT PLTS PLN, dalam dan luar negeri; peserta boleh menawar lebih dari satu paket sampai batas kapasitas.",
+     "url": "https://industri.kontan.co.id/news/pln-luncurkan-giga-one-plts-122-gw-catat-jadwal-tender-dan-target-proyeknya",
+     "sumber": "Kontan"
+    }
+   ]
+  },
+  {
+   "kode": "regulasi",
+   "angka": {
+    "nilai": 3,
+    "satuan": "aturan",
+    "label": "2026-T2",
+    "sumber": {
+     "judul": null,
+     "url": "/regulasi",
+     "tanggal": "2026-11-08"
+    }
+   },
+   "arah": "turun",
+   "alasan": null,
+   "banding": {
+    "sebelum": 6,
+    "label_sebelum": "2026-T1",
+    "sekarang": 3,
+    "label_sekarang": "2026-T2"
+   },
+   "seri": null,
+   "jumlah_peristiwa": 3,
+   "peristiwa": [
+    {
+     "tanggal": "2026-06-08",
+     "judul": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
+     "url": "https://peraturan.bpk.go.id/Details/350238",
+     "sumber": "Kementerian Energi dan Sumber Daya Mineral"
+    },
+    {
+     "tanggal": "2026-04-30",
+     "judul": "Pengadaan Minyak Bumi, Bahan Bakar Minyak, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional",
+     "url": "https://peraturan.bpk.go.id/Details/349426",
+     "sumber": "Pemerintah Pusat"
+    },
+    {
+     "tanggal": "2026-04-06",
+     "judul": "Tata Cara Perdagangan Karbon Melalui Offset Emisi Gas Rumah Kaca Sektor Kehutanan",
+     "url": "https://peraturan.bpk.go.id/Details/350948",
+     "sumber": "Kementerian Kehutanan"
+    }
+   ]
+  },
+  {
+   "kode": "pendanaan",
+   "angka": {
+    "nilai": 3.4,
+    "satuan": "usd_miliar",
+    "label": "2026-01",
+    "sumber": {
+     "judul": "Merdeka.com: realisasi pendanaan JETP US$3,4 miliar (Menko Airlangga)",
+     "url": "https://www.merdeka.com/uang/read/8078535/menko-airlangga-sebut-realisasi-pendanaan-jetp-capai-usd34-miliar",
+     "tanggal": "2026-01-31"
+    }
+   },
+   "arah": null,
+   "alasan": "tak_sebanding",
+   "banding": null,
+   "seri": null,
+   "jumlah_peristiwa": 4,
+   "peristiwa": [
+    {
+     "tanggal": "2026-06-24",
+     "judul": "UK - Foreign, Commonwealth Development Office (FCDO): TEA Demonstrator - Energy Catalyst Solar-Powered Intelligent Aquaculture System (SOLAQUA) project",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=GB-1-204867-414",
+     "sumber": "IATI"
+    },
+    {
+     "tanggal": "2026-04-13",
+     "judul": "Norad - Norwegian Agency for Development Cooperation: Tinfos. Hydropower feasibility studies and infrastructure support in Indonesia (phase 4)",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=NO-BRC-971277882-INS-25%2F0011",
+     "sumber": "IATI"
+    },
+    {
+     "tanggal": "2026-04-01",
+     "judul": "UK - Foreign, Commonwealth Development Office (FCDO): MENTARI 2 - RDEL ICF - Indonesia National Grid Interconnection Initiative",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=GB-GOV-1-400400-402",
+     "sumber": "IATI"
+    },
+    {
+     "tanggal": "2026-04-01",
+     "judul": "UK - Foreign, Commonwealth Development Office (FCDO): MENTARI 2 - RDEL ICF - Policy Reform and Investment Support",
+     "url": "https://d-portal.org/ctrack.html#view=act&aid=GB-GOV-1-400400-403",
+     "sumber": "IATI"
+    }
+   ]
+  },
+  {
+   "kode": "emisi",
+   "angka": {
+    "nilai": 372.6,
+    "satuan": "mt_co2e",
+    "label": "2025",
+    "sumber": {
+     "judul": "Ember Yearly Electricity Data (release_generation_yearly_global), baris Indonesia",
+     "url": "https://ember-energy.org/data/yearly-electricity-data/",
+     "tanggal": "2026-11-07"
+    }
+   },
+   "arah": "naik",
+   "alasan": null,
+   "banding": {
+    "sebelum": 360.3,
+    "label_sebelum": "2024",
+    "sekarang": 372.6,
+    "label_sekarang": "2025",
+    "persen": 3.4
+   },
+   "seri": [
+    {
+     "t": 2016,
+     "v": 218.42
+    },
+    {
+     "t": 2017,
+     "v": 229.24
+    },
+    {
+     "t": 2018,
+     "v": 247.33
+    },
+    {
+     "t": 2019,
+     "v": 266.88
+    },
+    {
+     "t": 2020,
+     "v": 263
+    },
+    {
+     "t": 2021,
+     "v": 282.95
+    },
+    {
+     "t": 2022,
+     "v": 309.22
+    },
+    {
+     "t": 2023,
+     "v": 337.04
+    },
+    {
+     "t": 2024,
+     "v": 360.34
+    },
+    {
+     "t": 2025,
+     "v": 372.56
+    }
+   ],
+   "jumlah_peristiwa": 0,
+   "peristiwa": []
+  }
+ ]
+}

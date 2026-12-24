@@ -9,12 +9,23 @@ import { susunKertas, cocokRegulasi } from "../public/konsultasi_kertas.js";
 const baca = (f) => JSON.parse(readFileSync(new URL("../public/data/" + f, import.meta.url), "utf8"));
 
 test("ringkasan: 8 angka bersumber, temuan 3-5, tanpa angka tanpa sumber", () => {
-  const D = { target: baca("target.json"), proyek: baca("proyek.json").baris, regulasi: baca("regulasi.json").baris, kerja: baca("kerja.json"), harga: baca("harga_komponen.json"), ember: baca("ember_bulanan.json"), pendanaan: baca("pendanaan.json"), wilayah: baca("wilayah.json"), riwayat: { hari: 30, jumlah_total: 0, per: {} }, rapor: null };
+  const D = { target: baca("target.json"), terpadu: baca("proyek_terpadu.json").baris, regulasi: baca("regulasi.json").baris, kerja: baca("kerja.json"), harga: baca("harga_komponen.json"), ember: baca("ember_bulanan.json"), pendanaan: baca("pendanaan.json"), wilayah: baca("wilayah.json"), riwayat: { hari: 30, jumlah_total: 0, per: {} }, rapor: null };
   const r = bangun(D, "2026-11-08");
   assert.equal(r.angka.length, 8);
   for (const a of r.angka) { assert.ok(Number.isFinite(a.nilai), a.kode); assert.ok(a.sumber.judul && a.tingkat, a.kode + " tanpa sumber"); }
   assert.ok(r.temuan.length >= 3 && r.temuan.length <= 5);
   assert.equal(r.angka.find((a) => a.kode === "kerja").est, true);
+});
+
+test("ringkasan: berkas terbit = keluaran skrip; pendanaan batal atau ditarik tidak terhitung", () => {
+  const rap = baca("rapor/indeks.json").bulanan[0];
+  const D = { target: baca("target.json"), terpadu: baca("proyek_terpadu.json").baris, regulasi: baca("regulasi.json").baris, kerja: baca("kerja.json"), harga: baca("harga_komponen.json"), ember: baca("ember_bulanan.json"), pendanaan: baca("pendanaan.json"), wilayah: baca("wilayah.json"), riwayat: baca("riwayat/perubahan_terbaru.json"), rapor: baca(`rapor/${rap}.json`) };
+  const terbit = baca("ringkasan_eksekutif.json");
+  assert.deepEqual(terbit, JSON.parse(JSON.stringify(bangun(D, terbit.dibangun_pada))), "jalankan node scripts/pipa/ringkasan_eksekutif.mjs");
+  const dana = (pendanaan) => bangun({ ...D, pendanaan }, "2026-11-08").angka.find((a) => a.kode === "investasi").nilai;
+  const e = (nilai_usd, status, jenis_entri = "proyek") => ({ nilai_usd, status, jenis_entri });
+  assert.equal(dana({ ...D.pendanaan, pendanaan: [e(2e9, "berjalan"), e(3e9, ""), e(5e9, "batal"), e(7e9, "ditarik"), e(9e9, "berjalan", "skema")] }), 5);
+  assert.ok(D.pendanaan.pendanaan.some((x) => x.status === "batal" && x.nilai_usd), "penjaga: data memuat baris batal bernilai");
 });
 
 test("pemenang: tertinggi, seri semua, butuh dua nilai", () => {
