@@ -50,11 +50,9 @@ test("peta alih sisi Worker dan sisi layar sama", () => {
   assert.equal(cermin.rumahTopik("bayu", 39), "/angin?tab=dasar#bab-39");
   assert.equal(cermin.rumahTopik("karbon"), "/topik?id=karbon");
 });
-test("menu tidak lagi memuat modul per teknologi; Teknologi tetap", () => {
-  const kepala = readFileSync("public/inti/kepala.js", "utf8");
-  const tab = kepala.slice(kepala.indexOf("const TAB = ["));
-  for (const h of Object.values(MODUL_TEK)) assert.ok(!tab.includes(`href: "${h}"`), h);
-  assert.ok(tab.includes('href: "/teknologi"'));
+test("modul per teknologi serumah di grup teknologi (E-05, menggantikan aturan 8 Nov)", async () => {
+  const { rumah } = await import("../public/inti/peta_situs.js");
+  for (const h of new Set(Object.values(MODUL_TEK))) assert.equal(rumah(h)?.grup, "teknologi", h);
 });
 test("tiap modul bertab Ringkasan dan Dasar memuat tek_ringkasan / tek_dasar", () => {
   for (const [f, ada] of [["surya", 1], ["angin", 1], ["hidro", 1], ["panas-bumi", 1], ["bioenergi", 1], ["sampah-energi", 1], ["hidrogen", 1], ["baterai-ev", 1], ["transisi-pltu", 0]]) {

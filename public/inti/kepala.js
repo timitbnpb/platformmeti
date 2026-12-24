@@ -1,11 +1,11 @@
 /* Kepala situs navy bersama + pita draf + kaki (DS §5). Dipakai semua halaman buatan layar:
    const saya = await mulaiHalaman();
    Halaman memberi <header class="top" id="kepala"></header>, opsional <div id="pita"></div> dan <footer class="jm-kaki" id="kaki"></footer>. */
-import { MODUL_TEK } from "/inti/rumah_tek.js";
+import { SITUS, rumah, kodeHal } from "/inti/peta_situs.js";
 import { mulaiPwa, bersihkanPerangkat } from "/inti/pwa.js";
 import { t, angka, mulaiBahasa, gantiBahasa, bahasa } from "/i18n.js";
 import { api, esc, ikon, nanti } from "/inti/umum.js";
-import { subnavHtml, diBagianInsight } from "/inti/komponen.js";
+import { subnavHtml } from "/inti/komponen.js";
 import { pasangRel } from "/inti/rel.js";
 import { pasangGerak } from "/inti/gerak.js";
 import { pasangPilih } from "/inti/pilih.js";
@@ -23,24 +23,6 @@ import "/inti/istilah.js";
 
 export const PITA_DRAF = false; // pemilik 7 Nov 2026: pita draf tidak ditampilkan
 const STAF = ["pengurus", "kurator", "admin", "super"];
-
-/* Satu tabel halaman. Tambah baris saat halamannya benar-benar ada (F1, F2). hak: null = semua, "masuk", "staf". */
-const TAB = [
-  /* Navigasi 7 menu (pemilik 8 Nov 2026, desain disetujui): Beranda, Tentang METI, EBT Indonesia, Bidang, Kewilayahan, Pustaka, Media. Ikon unik di seluruh nav (gerbang-ikon-nav). */
-  { href: "/", kunci: "nav.beranda", ikon: "beranda", hak: null },
-  { kunci: "n7.tentang", ikon: "perisai", hak: null, grup: [
-    { href: "/tentang", kunci: "n7.profil", ikon: "info" }, { href: "/roadmap", kunci: "n7.roadmap", ikon: "kompas" }, { href: "/produk-meti", kunci: "n7.produk", ikon: "lencana" }, { href: "/meti-wilayah", kunci: "nav.meti_wilayah", ikon: "lokasi" }, { href: "/kalender", kunci: "n7.agenda", ikon: "kalender" }, { href: "/galeri", kunci: "nav.foto", ikon: "gambar" }, { href: "/siaran-pers", kunci: "n7.meti_berita", ikon: "mikrofon" }] },
-  { kunci: "n7.ebt", ikon: "insight", hak: null, grup: [
-    { href: "/insight", kunci: "n7.gambaran", ikon: "kajian" }, { href: "/teknologi", kunci: "n7.teknologi", ikon: "tek-bio" }, { href: "/sistem", kunci: "sp2.nav", ikon: "sistem-listrik" }, { href: "/jaringan", kunci: "jr.nav", ikon: "menara" }, { href: "/target", kunci: "n7.target", ikon: "bendera" }, { href: "/program", kunci: "n7.program_psn", ikon: "bintang" }, { href: "/industri", kunci: "in3.nav", ikon: "industri" }, { href: "/lelang", kunci: "lel.nav", ikon: "lelang" }, { href: "/investasi", kunci: "iv.nav", ikon: "medali" }] },
-  { kunci: "n7.bidang", ikon: "direktori", hak: null, grup: [
-    { href: "/bidang/organisasi", kunci: "bid.n.organisasi", ikon: "gedung" }, { href: "/bidang/advokasi", kunci: "bid.n.advokasi", ikon: "parlemen" }, { href: "/bidang/sdm", kunci: "bid.n.sdm", ikon: "akademi" }, { href: "/bidang/pendanaan", kunci: "bid.n.pendanaan", ikon: "kartu" }, { href: "/bidang/umkm", kunci: "bid.n.umkm", ikon: "tag" }, { href: "/bidang/esg", kunci: "bid.n.esg", ikon: "karbon" }, { href: "/bidang/komunikasi", kunci: "bid.n.komunikasi", ikon: "presentasi" }, { href: "/bidang/internasional", kunci: "bid.n.internasional", ikon: "asean" }, { href: "/bidang/data", kunci: "bid.n.data", ikon: "tabel" }] },
-  { kunci: "n7.wilayah", ikon: "wilayah", hak: null, grup: [
-    { href: "/peta", kunci: "nav.peta", ikon: "globe", juga: ["/wilayah", "/cek-lokasi"] }, { href: "/proyek", kunci: "nav.proyek", ikon: "proyek" }, { href: "/kawasan", kunci: "kw2.nav", ikon: "kawasan" }] },
-  { kunci: "nav.pustaka", ikon: "buku", hak: null, grup: [
-    { href: "/pustaka", kunci: "nav.dokumen", ikon: "pdf" }, { href: "/direktori?tampil=riset", kunci: "nav.d_riset", ikon: "wisuda" }, { href: "/direktori?tampil=inovasi", kunci: "nav.d_inovasi", ikon: "tek-surya" }, { href: "/topik", kunci: "nav.topik", ikon: "topik" }, { href: "/regulasi", kunci: "nav.regulasi", ikon: "regulasi" }, { href: "/sejarah", kunci: "sjr.nav", ikon: "linimasa" }, { href: "/panduan", kunci: "pdu.nav", ikon: "daftar2" }] },
-  // Media = kabar EBT umum (/berita); siaran pers dan liputan METI ada di Tentang METI (pemilik 8 Nov 2026)
-  { href: "/berita", kunci: "nav.media", ikon: "kamera", hak: null },
-];
 
 const PILIHAN_BAHASA = [["id", "Bahasa Indonesia"], ["zh", "中文"], ["en", "English"]]; // urutan persis: Indonesia, Mandarin, Inggris
 const benderaImg = (b) => `<img src="/img/bendera/${b === "zh" ? "cn" : b === "en" ? "gb" : "id"}.svg" alt="" width="24" height="24">`;
@@ -66,14 +48,13 @@ function sasaranIsi(kepala) {
 
 function gambarKepala(el, saya) {
   const jalur = location.pathname;
-  /* modul per teknologi tak lagi di menu: rumahnya di bawah entri Teknologi, jadi entri itu tetap menyala di jalur modul */
-  const cocok = (h) => (h === "/" ? jalur === "/" || jalur === "/index.html" : jalur === h || jalur.startsWith(h + "/") || (h === "/teknologi" && Object.values(MODUL_TEK).includes(jalur)));
-  const tab = TAB.filter((x) => boleh(x.hak, saya)).map((x) => {
-    if (x.grup) {
-      const aktif = x.grup.some((g) => cocok(g.href) || (g.juga || []).some(cocok)), id = "grup-" + x.kunci.replace(/\./g, "-");
-      return `<div class="jm-grup"><button type="button" class="jm-grup-tbl" aria-expanded="false" aria-controls="${id}"${aktif ? ' aria-current="page"' : ""}>${ikon(x.ikon, 18)}<span data-i18n="${x.kunci}">${t(x.kunci)}</span><svg class="jm-caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button><div class="jm-sub" id="${id}" hidden>${x.grup.map((g) => `<a href="${g.href}"${cocok(g.href) || (g.juga || []).some(cocok) ? ' aria-current="page"' : ""}>${ikon(g.ikon, 18)}<span data-i18n="${g.kunci}">${t(g.kunci)}</span></a>`).join("")}</div></div>`;
-    }
-    return `<a href="${x.href}" data-kunci="${x.kunci}" title="${t(x.kunci)}"${cocok(x.href) ? ' aria-current="page"' : ""}>${ikon(x.ikon, 18)}<span data-i18n="${x.kunci}">${t(x.kunci)}</span></a>`;
+  const kini = rumah(jalur), CARET = '<svg class="jm-caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
+  const teks = (k) => `<span data-i18n="${k}">${t(k)}</span>`;
+  const butir = (x) => `<a href="${x[0]}"${kini?.jalur === x[0] ? ' aria-current="page"' : ""}>${ikon(x[1], 18)}${teks("ps.h." + kodeHal(x[0]))}</a>`;
+  /* menu dari peta situs: satu grup satu panel, satu subkelompok satu kolom; grup pintu dan akun tidak masuk menu */
+  const tab = `<a class="jm-nav-a" href="/"${kini?.jalur === "/" ? ' aria-current="page"' : ""}>${ikon("beranda", 18)}${teks("ps.g.pintu")}</a>` + SITUS.filter((g) => g.k !== "pintu" && g.k !== "akun").map((g) => {
+    const id = "grup-" + g.k, sub = g.sub.map((s) => [s, s.hal.filter((x) => x[2]?.menu !== 0)]).filter(([, h]) => h.length);
+    return `<div class="jm-grup"><button type="button" class="jm-nav-a jm-grup-tbl" aria-expanded="false" aria-controls="${id}"${kini?.grup === g.k ? ' aria-current="true"' : ""}>${ikon(g.ikon, 18)}${teks("ps.g." + g.k)}${CARET}</button><div class="jm-sub" id="${id}" data-kolom="${sub.length}" hidden>${sub.map(([s, h]) => `<div class="jm-sub-k"><p class="jm-sub-j" data-i18n="ps.s.${s.k}">${t("ps.s." + s.k)}</p>${h.map(butir).join("")}</div>`).join("")}</div></div>`;
   }).join("");
   const b = bahasa();
   const akun = saya.masuk
@@ -139,12 +120,12 @@ const MI = "https://metiires.or.id";
 const SVG = (d, u = 18) => `<svg viewBox="0 0 24 24" width="${u}" height="${u}" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${d}</svg>`;
 const IK = { kunci: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/>', pin: '<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>', surel: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/>', web: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
   linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>', instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/>', atas: '<path d="M12 19V5M5 12l7-7 7 7"/>' };
-/* ikon tiap tautan kaki (pemilik 8 Nov 2026: "kasih icon semua") */
-const IK_KAKI = { "jm.kaki.siapa": "info", "jm.kaki.pengurus": "orang", "jm.kaki.gabung": "tambah", "jm.kaki.kemitraan": "tautan", "jm.kaki.berita_l": "berita", "jm.kaki.event": "kalender-bintang", "jm.kaki.evoting": "centang", "jm.kaki.materi": "pdf", "jm.kaki.d_proyek": "proyek", "jm.kaki.d_org": "gedung", "jm.kaki.d_orang": "direktori", "jm.kaki.d_reg": "regulasi", "jm.kaki.d_pustaka": "buku" };
+/* kaki dari peta situs (E-04: platform ini rumah resminya); ikon dan label sama dengan menu */
 const KOLOM = [
-  ["jm.kaki.tentang", [["jm.kaki.siapa", `${MI}/about`], ["jm.kaki.pengurus", `${MI}/about/meettheteam`], ["jm.kaki.gabung", `${MI}/membership`], ["jm.kaki.kemitraan", `${MI}/about/partnership`]]],
-  ["jm.kaki.berita", [["jm.kaki.berita_l", `${MI}/news`], ["jm.kaki.event", `${MI}/news/events`], ["jm.kaki.evoting", `${MI}/login?redirect=/news/evoting`, 1], ["jm.kaki.materi", `${MI}/login?redirect=/news/materials`, 1]]],
-  ["jm.kaki.direktori", [["jm.kaki.d_proyek", "/proyek"], ["jm.kaki.d_org", "/direktori?tampil=lembaga"], ["jm.kaki.d_orang", "/direktori?tampil=pakar"], ["jm.kaki.d_reg", "/regulasi"], ["jm.kaki.d_pustaka", "/pustaka"]]],
+  ["ps.g.meti", ["/tentang", "/roadmap", "/produk-meti", "/meti-wilayah"]],
+  ["ps.g.kabar", ["/berita", "/siaran-pers", "/kalender", "/galeri"]],
+  ["ps.g.data", ["/insight", "/ruang-analisis", "/data", "/metode"]],
+  ["ps.g.pelaku", ["/direktori", "/proyek", "/regulasi", "/daftar"]],
 ];
 const KONTAK = [
   ["jm.kaki.kantor", "Taman Sari Parama Lt. 10, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340", IK.pin, "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Taman Sari Parama, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340")],
@@ -152,7 +133,7 @@ const KONTAK = [
   ["jm.kaki.situs", "www.meti.or.id", IK.web, "https://www.meti.or.id"],
 ];
 function kakiHtml() {
-  const kol = KOLOM.map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map(([k, u, kunci]) => `<li><a href="${u}"${u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${IK_KAKI[k] ? ikon(IK_KAKI[k], 16) : ""}<span data-i18n="${k}">${t(k)}</span>${kunci ? `<span class="jm-kaki-kunci" title="${t("jm.kaki.perlu_masuk")}" data-i18n-attr="title:jm.kaki.perlu_masuk">${SVG(IK.kunci, 13)}<span class="sr" data-i18n="jm.kaki.perlu_masuk">${t("jm.kaki.perlu_masuk")}</span></span>` : ""}</a></li>`).join("")}</ul></nav>`).join("");
+  const kol = KOLOM.map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map((j) => { const k = "ps.h." + kodeHal(j); return `<li><a href="${j}">${ikon(rumah(j).ikon, 16)}<span data-i18n="${k}">${t(k)}</span></a></li>`; }).join("")}</ul></nav>`).join("");
   const kontak = KONTAK.map(([k, v, ik, u]) => `<li><span class="jm-kaki-ik">${SVG(ik, 16)}</span><span><small data-i18n="${k}">${t(k)}</small><a href="${u}"${u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${v}</a></span></li>`).join("");
   return `<div class="jm-kaki-isi jm-wadah">
     <div class="jm-kaki-k1"><div class="jm-kaki-merek"><span class="jm-kaki-logo"><img src="/img/logo-meti-tanda.png" width="40" height="38" alt=""></span><div><strong>METI</strong><span data-i18n="jm.kaki_org_pendek">${t("jm.kaki_org_pendek")}</span></div></div>
@@ -233,7 +214,12 @@ export async function mulaiHalaman() {
   }
   if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); pasangCari(kepala); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); } }
   pasangBukti();
-  if (kepala && diBagianInsight(location.pathname) && !document.getElementById("subnav")) { kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname, location.hash)); addEventListener("hashchange", () => { const s = document.getElementById("subnav"); if (s) s.outerHTML = subnavHtml(location.pathname, location.hash); }); }
+  if (kepala && !document.getElementById("subnav")) {
+    kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname));
+    /* halaman aktif terlihat walau deretnya lebih lebar dari layar */
+    const s = document.querySelector("#subnav .jm-tab"), a = s?.querySelector("[aria-current]");
+    if (a) s.scrollLeft = a.offsetLeft - (s.clientWidth - a.offsetWidth) / 2;
+  }
   const pita = document.getElementById("pita");
   if (pita && PITA_DRAF) {
     pita.className = "jm-pita";

@@ -4,7 +4,7 @@ import { nanti, esc, hantuHtml, ikon } from "/inti/umum.js";
 import { t, ada, tanggal } from "/i18n.js";
 import { pasangBagi, IKON_BAGI } from "/insight_bagi.js";
 import { kolom, batang, dumbbell, garis } from "/grafik.js";
-import { pilihHtml } from "/inti/komponen.js";
+import { pilihHtml, tabTautan } from "/inti/komponen.js";
 import { muatData, sumberLipat, pil, num, saatBahasa } from "/analisis.js";
 
 const $ = (id) => document.getElementById(id);
@@ -421,10 +421,12 @@ function sorotHash() {
   setTimeout(() => a.classList.remove("jm-ins-sorot"), 3000);
 }
 
-/* Temuan, Tren (#tren) dan Ringkasan eksekutif (#ringkasan, modul ringkasan.js dimuat malas) adalah tampilan terpisah, dipilih lewat subnav Insight. */
+/* Temuan, Tren (#tren) dan Ringkasan eksekutif (#ringkasan, modul ringkasan.js dimuat malas) adalah tampilan terpisah, dipilih lewat tab di kepala halaman. */
+const TAMPIL = [["", "kajian", "nav.sub.ringkasan"], ["tren", "linimasa", "nav.sub.tren"], ["ringkasan", "ringkasan", "ins.tab.ringkasan"]];
 let eksekutif = false;
 function bagian() {
   const h = decodeURIComponent(location.hash.slice(1));
+  $("insTab").innerHTML = tabTautan(TAMPIL.map(([k, ik, l]) => ({ href: "/insight#" + k, ikon: ik, label: t(l), aktif: k === (h === "tren" || h === "ringkasan" ? h : "") })));
   $("pnRingkasan").hidden = h !== "ringkasan"; $("pnTemuan").hidden = h === "ringkasan";
   if (h === "ringkasan" && !eksekutif) { eksekutif = true; import("/ringkasan.js"); }
   const kartu = h.startsWith("ins-") ? document.getElementById(h) : null;
