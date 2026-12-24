@@ -31,6 +31,9 @@ Permintaan pemilik 25 Des 2026, dikumpulkan dari satu sesi. Sasarannya: satu tem
 | P24 | Atlas energi per wilayah | Peta bertingkat provinsi ke kabupaten/kota seperti rujukan "Peta Desil" (25 Des 2026): pilih ukuran, cari wilayah, klik untuk masuk, satu angka besar, tabel peringkat, unduh PNG dan CSV pilihan. Batas 519 kabupaten/kota tersedia di geoBoundaries (BPS 2020, CC BY 3.0 IGO). Nilai provinsi tidak diwariskan ke kabupaten seolah-olah data kabupaten | `radar_kabupaten.json`, `/wilayah`, `/desa-energi` |
 | P25 | Karier dan magang EBT | Halaman `/kerja` diperluas: bidang kerja, magang, lokasi, info gaji, perusahaan berlogo, "diperbarui kapan", jalur dari jurusan ke pekerjaan, sertifikat yang diminta, tautan ke program resmi. Lowongan dari situs karier resmi yang mengizinkan dan kiriman anggota; LinkedIn dan situs lowongan lain hanya ditautkan karena syaratnya melarang pengambilan otomatis | `/kerja`, `lowongan` (0028), `kerja_vokasi.json` |
 | P26 | 1.000 informasi baru bergambar | Lihat bagian "Seribu informasi" | semua halaman |
+| P27 | 20 alat hitung EBT dipandu dari lokasi sampai izin dan pendanaan | Rancangan dan kontrak di `ALAT-HITUNG.md`, rumah `/hitung` | `model_keuangan_rumus.js`, `kelayakan_rumus.js`, `biaya_bangun.json` |
+| A3 | Dashboard admin bergaya Sistem Pabrik | Kotak cari yang sekaligus menyaring, tabel yang bisa diurut, atur akun dan sandi sementara, lonceng pemberitahuan, ubah nama, surel, dan sandi sendiri | `/admin`, `/otorisasi`, `/profil-saya` |
+| A4 | Alamat surel METI | Pengajuan `nama@metiires.or.id` dari `/saya` dan putusan admin sudah ada (migrasi 0030). Dirapikan: saran nama, antrean admin, pemberitahuan. Kotak surelnya tetap dibuat admin di penyedia surel | `/saya`, `/admin` |
 | P14 | Media ala Kompas, kirim tulisan | Lihat `MEDIA-TULISAN.md` | tetap wajib login |
 
 Catatan P13: PDF menyebut dirinya rekonstruksi editorial dan meminta klaim serta status regulasi diperiksa ulang sebelum terbit. Rujukan R1 sampai R240 di dalamnya kebanyakan hanya alamat situs. Jadi tiap angka dan aturan dicari sumbernya dulu; poin yang tidak menemukan sumber tetap masuk sebagai langkah praktis tanpa angka.
@@ -59,8 +62,8 @@ Catatan P13: PDF menyebut dirinya rekonstruksi editorial dan meminta klaim serta
 
 1. **100 poin** selesai, diperiksa, lalu di-commit.
 2. **Tampilan bersama** T1 sampai T8, karena semua halaman baru memakainya.
-3. **Riset** P1 sampai P13 dan P15 sampai P26 dengan pemeriksa sumber terpisah.
-4. **Halaman** untuk P1 sampai P13 dan P15 sampai P26, dibagi per berkas.
+3. **Riset** P1 sampai P13 dan P15 sampai P27 dengan pemeriksa sumber terpisah.
+4. **Halaman** untuk P1 sampai P13 dan P15 sampai P27, dibagi per berkas.
 5. **Media** P14, lalu **admin dan hak** A1, A2.
 6. Uji penuh, tinjauan browser, ukur waktu muat, commit per kelompok.
 
