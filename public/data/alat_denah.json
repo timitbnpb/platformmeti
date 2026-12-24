@@ -1,0 +1,1286 @@
+{
+ "diperiksa": "2026-12-25",
+ "baris": [
+  {
+   "id": "plts-bess",
+   "nama": {
+    "id": "PLTS dan baterai",
+    "en": "Solar plant with battery"
+   },
+   "ringkas": {
+    "id": "Listrik dari modul surya diubah menjadi arus bolak-balik, dinaikkan tegangannya, lalu dikirim ke jaringan atau disimpan di baterai.",
+    "en": "Power from solar modules is turned into alternating current, stepped up, then sent to the grid or stored in a battery."
+   },
+   "simpul": [
+    {
+     "k": "modul",
+     "alat": "modul-surya",
+     "pos": [
+      -11,
+      0
+     ],
+     "nama": {
+      "id": "Deretan modul surya",
+      "en": "Solar module rows"
+     },
+     "ket": {
+      "id": "Mengubah cahaya matahari menjadi listrik arus searah.",
+      "en": "Turn sunlight into direct current."
+     },
+     "n": [
+      4,
+      3,
+      1.3,
+      3.2
+     ]
+    },
+    {
+     "k": "penggabung",
+     "bentuk": "penggabung",
+     "pos": [
+      -6.5,
+      0
+     ],
+     "nama": {
+      "id": "Kotak penggabung",
+      "en": "Combiner box"
+     },
+     "ket": {
+      "id": "Menyatukan kabel dari banyak deretan modul dan memberi pengaman.",
+      "en": "Joins the cables from many module strings and protects them."
+     }
+    },
+    {
+     "k": "inverter",
+     "alat": "inverter-string",
+     "pos": [
+      -3.5,
+      0
+     ],
+     "nama": null,
+     "ket": {
+      "id": "Mengubah arus searah dari modul menjadi arus bolak-balik.",
+      "en": "Converts the direct current from the modules into alternating current."
+     }
+    },
+    {
+     "k": "trafo",
+     "alat": "trafo-distribusi",
+     "pos": [
+      -0.5,
+      0
+     ],
+     "nama": {
+      "id": "Trafo penaik",
+      "en": "Step-up transformer"
+     },
+     "ket": {
+      "id": "Menaikkan tegangan agar daya bisa dikirim dengan rugi kecil. Modelnya memakai trafo distribusi.",
+      "en": "Raises the voltage so power travels with low losses. Shown with the distribution transformer model."
+     }
+    },
+    {
+     "k": "panel",
+     "alat": "panel-tegangan-menengah",
+     "pos": [
+      3,
+      0
+     ],
+     "nama": null,
+     "ket": {
+      "id": "Menyambung dan memutus aliran ke jaringan dan baterai, dan mengamankannya.",
+      "en": "Switches and protects the connection to the grid and the battery."
+     }
+    },
+    {
+     "k": "bess",
+     "alat": "wadah-bess",
+     "pos": [
+      3,
+      -5.5
+     ],
+     "nama": null,
+     "ket": {
+      "id": "Menyimpan sebagian listrik siang untuk dipakai saat matahari turun.",
+      "en": "Stores part of the daytime power for use after the sun goes down."
+     }
+    },
+    {
+     "k": "jaringan",
+     "bentuk": "jaringan",
+     "pos": [
+      10,
+      0
+     ],
+     "nama": {
+      "id": "Jaringan listrik",
+      "en": "Power grid"
+     },
+     "ket": {
+      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
+      "en": "The utility network that takes or supplies power."
+     }
+    }
+   ],
+   "alur": [
+    {
+     "dari": "modul",
+     "ke": "penggabung",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik DC",
+      "en": "DC power"
+     }
+    },
+    {
+     "dari": "penggabung",
+     "ke": "inverter",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik DC",
+      "en": "DC power"
+     }
+    },
+    {
+     "dari": "inverter",
+     "ke": "trafo",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     }
+    },
+    {
+     "dari": "trafo",
+     "ke": "panel",
+     "jenis": "listrik",
+     "label": {
+      "id": "Tegangan menengah",
+      "en": "Medium voltage"
+     }
+    },
+    {
+     "dari": "panel",
+     "ke": "bess",
+     "label_geser": [3, 0],
+     "jenis": "listrik",
+     "label": {
+      "id": "Isi dan lepas baterai",
+      "en": "Battery charge and discharge"
+     }
+    },
+    {
+     "dari": "panel",
+     "ke": "jaringan",
+     "jenis": "listrik",
+     "label": {
+      "id": "Tegangan menengah",
+      "en": "Medium voltage"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pltb",
+   "nama": {
+    "id": "PLTB (tenaga angin)",
+    "en": "Wind farm"
+   },
+   "ringkas": {
+    "id": "Angin memutar bilah, generator di nasel membuat listrik, lalu trafo di kaki menara dan gardu menaikkan tegangannya.",
+    "en": "Wind turns the blades, the generator in the nacelle makes power, and transformers at the tower base and substation raise the voltage."
+   },
+   "simpul": [
+    {
+     "k": "turbin",
+     "alat": "turbin-angin",
+     "pos": [
+      -9,
+      -3
+     ],
+     "nama": null,
+     "ket": {
+      "id": "Mengubah gerak angin menjadi listrik. Tiga turbin digambar, ladang angin sebenarnya bisa berisi lebih banyak.",
+      "en": "Turns wind into electricity. Three turbines are drawn; a real wind farm can have many more."
+     },
+     "n": [
+      3,
+      1,
+      7,
+      0
+     ],
+     "skala": 0.7
+    },
+    {
+     "k": "trafo_menara",
+     "alat": "trafo-distribusi",
+     "pos": [
+      -2,
+      3
+     ],
+     "nama": {
+      "id": "Trafo menara",
+      "en": "Turbine transformer"
+     },
+     "ket": {
+      "id": "Menaikkan tegangan keluaran turbin sebelum masuk kabel pengumpul. Modelnya memakai trafo distribusi.",
+      "en": "Raises the turbine output voltage before the collector cable. Shown with the distribution transformer model."
+     }
+    },
+    {
+     "k": "gardu",
+     "alat": "trafo-daya",
+     "pos": [
+      6,
+      3
+     ],
+     "nama": {
+      "id": "Trafo gardu",
+      "en": "Substation transformer"
+     },
+     "ket": {
+      "id": "Menaikkan tegangan lagi ke tingkat jaringan transmisi.",
+      "en": "Raises the voltage again to transmission level."
+     }
+    },
+    {
+     "k": "jaringan",
+     "bentuk": "jaringan",
+     "pos": [
+      14,
+      3
+     ],
+     "nama": {
+      "id": "Jaringan listrik",
+      "en": "Power grid"
+     },
+     "ket": {
+      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
+      "en": "The utility network that takes or supplies power."
+     }
+    }
+   ],
+   "alur": [
+    {
+     "dari": "turbin",
+     "ke": "trafo_menara",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     },
+     "lewat": [
+      [
+       -2,
+       -3
+      ]
+     ]
+    },
+    {
+     "dari": "trafo_menara",
+     "ke": "gardu",
+     "jenis": "listrik",
+     "label": {
+      "id": "Kabel pengumpul",
+      "en": "Collector cable"
+     }
+    },
+    {
+     "dari": "gardu",
+     "ke": "jaringan",
+     "jenis": "listrik",
+     "label": {
+      "id": "Tegangan tinggi",
+      "en": "High voltage"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pltp",
+   "nama": {
+    "id": "PLTP (panas bumi)",
+    "en": "Geothermal plant"
+   },
+   "ringkas": {
+    "id": "Uap dari dalam bumi dipisahkan dari air panas, memutar turbin, diembunkan, lalu airnya dikembalikan ke bawah tanah.",
+    "en": "Steam from underground is separated from hot water, drives a turbine, is condensed, and the water goes back underground."
+   },
+   "simpul": [
+    {
+     "k": "sumur",
+     "alat": "kepala-sumur-panas-bumi",
+     "pos": [
+      -12,
+      0
+     ],
+     "nama": {
+      "id": "Sumur produksi",
+      "en": "Production well"
+     },
+     "ket": {
+      "id": "Membuka dan mengatur aliran uap bercampur air panas dari reservoir.",
+      "en": "Opens and throttles the mix of steam and hot water from the reservoir."
+     }
+    },
+    {
+     "k": "pemisah",
+     "bentuk": "pemisah",
+     "pos": [
+      -6,
+      0
+     ],
+     "nama": {
+      "id": "Pemisah uap",
+      "en": "Steam separator"
+     },
+     "ket": {
+      "id": "Memisahkan uap dari air panas. Uap ke turbin, air panas disuntikkan kembali.",
+      "en": "Splits steam from hot water. Steam goes to the turbine, the water is reinjected."
+     }
+    },
+    {
+     "k": "injeksi",
+     "bentuk": "injeksi",
+     "pos": [
+      -6,
+      6
+     ],
+     "nama": {
+      "id": "Sumur injeksi",
+      "en": "Injection well"
+     },
+     "ket": {
+      "id": "Mengembalikan air ke reservoir agar tekanannya terjaga.",
+      "en": "Returns water to the reservoir to keep up its pressure."
+     }
+    },
+    {
+     "k": "turbin",
+     "bentuk": "turbin_uap",
+     "pos": [
+      0,
+      0
+     ],
+     "nama": {
+      "id": "Turbin uap dan generator",
+      "en": "Steam turbine and generator"
+     },
+     "ket": {
+      "id": "Uap memutar sudu turbin, turbin memutar generator.",
+      "en": "Steam turns the turbine blades and the turbine turns the generator."
+     }
+    },
+    {
+     "k": "kondensor",
+     "bentuk": "kondensor",
+     "pos": [
+      0,
+      -5
+     ],
+     "nama": {
+      "id": "Kondensor",
+      "en": "Condenser"
+     },
+     "ket": {
+      "id": "Mengembunkan uap bekas menjadi air dengan bantuan air dingin.",
+      "en": "Condenses the spent steam back into water using cool water."
+     }
+    },
+    {
+     "k": "menara",
+     "bentuk": "menara_pendingin",
+     "pos": [
+      7,
+      -5
+     ],
+     "nama": {
+      "id": "Menara pendingin",
+      "en": "Cooling tower"
+     },
+     "ket": {
+      "id": "Membuang panas air pendingin ke udara lalu mengalirkannya kembali.",
+      "en": "Releases heat from the cooling water into the air and sends it back."
+     }
+    },
+    {
+     "k": "gardu",
+     "alat": "trafo-daya",
+     "pos": [
+      7,
+      2
+     ],
+     "nama": {
+      "id": "Trafo gardu",
+      "en": "Substation transformer"
+     },
+     "ket": {
+      "id": "Menaikkan tegangan listrik dari generator ke tingkat jaringan.",
+      "en": "Raises the generator voltage to grid level."
+     }
+    },
+    {
+     "k": "jaringan",
+     "bentuk": "jaringan",
+     "pos": [
+      15,
+      2
+     ],
+     "nama": {
+      "id": "Jaringan listrik",
+      "en": "Power grid"
+     },
+     "ket": {
+      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
+      "en": "The utility network that takes or supplies power."
+     }
+    }
+   ],
+   "alur": [
+    {
+     "dari": "sumur",
+     "ke": "pemisah",
+     "jenis": "uap",
+     "label": {
+      "id": "Uap dan air panas",
+      "en": "Steam and hot water"
+     }
+    },
+    {
+     "dari": "pemisah",
+     "ke": "turbin",
+     "jenis": "uap",
+     "label": {
+      "id": "Uap",
+      "en": "Steam"
+     }
+    },
+    {
+     "dari": "pemisah",
+     "ke": "injeksi",
+     "label_geser": [-4.6, 1.2],
+     "jenis": "panas",
+     "label": {
+      "id": "Air panas kembali",
+      "en": "Hot water back"
+     }
+    },
+    {
+     "dari": "turbin",
+     "ke": "kondensor",
+     "label_geser": [-2.6, 0],
+     "jenis": "uap",
+     "label": {
+      "id": "Uap bekas",
+      "en": "Spent steam"
+     }
+    },
+    {
+     "dari": "kondensor",
+     "ke": "menara",
+     "label_geser": [0, -1.8],
+     "jenis": "panas",
+     "label": {
+      "id": "Air hangat",
+      "en": "Warm water"
+     },
+     "lewat": [
+      [
+       0,
+       -6.4
+      ],
+      [
+       7,
+       -6.4
+      ]
+     ]
+    },
+    {
+     "dari": "menara",
+     "ke": "kondensor",
+     "label_geser": [0, 1.6],
+     "jenis": "air",
+     "label": {
+      "id": "Air dingin",
+      "en": "Cool water"
+     },
+     "lewat": [
+      [
+       7,
+       -3.8
+      ],
+      [
+       0,
+       -3.8
+      ]
+     ]
+    },
+    {
+     "dari": "turbin",
+     "ke": "gardu",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     },
+     "lewat": [
+      [
+       2,
+       2
+      ]
+     ]
+    },
+    {
+     "dari": "gardu",
+     "ke": "jaringan",
+     "jenis": "listrik",
+     "label": {
+      "id": "Tegangan tinggi",
+      "en": "High voltage"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plta",
+   "nama": {
+    "id": "PLTA (tenaga air)",
+    "en": "Hydropower plant"
+   },
+   "ringkas": {
+    "id": "Air ditahan bendung, turun lewat pipa pesat, memutar turbin dan generator, lalu kembali ke sungai.",
+    "en": "Water is held by a weir, drops through a penstock, turns the turbine and generator, then returns to the river."
+   },
+   "simpul": [
+    {
+     "k": "bendung",
+     "bentuk": "bendung",
+     "pos": [
+      -11,
+      0
+     ],
+     "nama": {
+      "id": "Bendung",
+      "en": "Weir or dam"
+     },
+     "ket": {
+      "id": "Menahan dan mengarahkan air sungai ke pipa.",
+      "en": "Holds the river and guides water into the pipe."
+     }
+    },
+    {
+     "k": "pipa",
+     "bentuk": "pipa_pesat",
+     "pos": [
+      -5.5,
+      0
+     ],
+     "nama": {
+      "id": "Pipa pesat",
+      "en": "Penstock"
+     },
+     "ket": {
+      "id": "Membawa air turun sehingga tekanannya naik.",
+      "en": "Carries water downhill so its pressure builds up."
+     }
+    },
+    {
+     "k": "turbin",
+     "alat": "turbin-francis",
+     "pos": [
+      1.5,
+      0
+     ],
+     "nama": {
+      "id": "Turbin Francis dan generator",
+      "en": "Francis turbine and generator"
+     },
+     "ket": {
+      "id": "Air bertekanan memutar roda turbin; generator di atasnya membuat listrik.",
+      "en": "Pressurised water spins the runner; the generator above makes power."
+     }
+    },
+    {
+     "k": "gardu",
+     "alat": "trafo-daya",
+     "pos": [
+      8,
+      0
+     ],
+     "nama": {
+      "id": "Trafo gardu",
+      "en": "Substation transformer"
+     },
+     "ket": {
+      "id": "Menaikkan tegangan ke tingkat jaringan.",
+      "en": "Raises the voltage to grid level."
+     }
+    },
+    {
+     "k": "jaringan",
+     "bentuk": "jaringan",
+     "pos": [
+      15,
+      0
+     ],
+     "nama": {
+      "id": "Jaringan listrik",
+      "en": "Power grid"
+     },
+     "ket": {
+      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
+      "en": "The utility network that takes or supplies power."
+     }
+    }
+   ],
+   "gedung": [
+    [
+     1.5,
+     0,
+     6,
+     7
+    ]
+   ],
+   "alur": [
+    {
+     "dari": "bendung",
+     "ke": "pipa",
+     "jenis": "air",
+     "label": {
+      "id": "Air masuk",
+      "en": "Water intake"
+     }
+    },
+    {
+     "dari": "pipa",
+     "ke": "turbin",
+     "jenis": "air",
+     "label": {
+      "id": "Air bertekanan",
+      "en": "Pressurised water"
+     }
+    },
+    {
+     "dari": "turbin",
+     "ke": "sungai",
+     "jenis": "air",
+     "label": {
+      "id": "Air kembali ke sungai",
+      "en": "Water back to the river"
+     }
+    },
+    {
+     "dari": "turbin",
+     "ke": "gardu",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     },
+     "lewat": [
+      [
+       4,
+       -1.5
+      ],
+      [
+       8,
+       -1.5
+      ]
+     ]
+    },
+    {
+     "dari": "gardu",
+     "ke": "jaringan",
+     "jenis": "listrik",
+     "label": {
+      "id": "Tegangan tinggi",
+      "en": "High voltage"
+     }
+    }
+   ],
+   "titik": {
+    "sungai": [
+     1.5,
+     7
+    ]
+   }
+  },
+  {
+   "id": "biogas",
+   "nama": {
+    "id": "Pembangkit biogas",
+    "en": "Biogas plant"
+   },
+   "ringkas": {
+    "id": "Bakteri di digester membuat gas, gasnya dibersihkan, dibakar di mesin yang memutar generator, lalu listrik dibagi lewat panel.",
+    "en": "Bacteria in the digester make gas, the gas is cleaned and burned in an engine that turns a generator, and a panel distributes the power."
+   },
+   "simpul": [
+    {
+     "k": "digester",
+     "alat": "digester-biogas",
+     "pos": [
+      -9,
+      0
+     ],
+     "nama": null,
+     "ket": {
+      "id": "Tangki tertutup tempat bakteri mengurai kotoran atau sisa makanan menjadi gas.",
+      "en": "A sealed tank where bacteria turn manure or food waste into gas."
+     }
+    },
+    {
+     "k": "pembersih",
+     "bentuk": "pembersih",
+     "pos": [
+      -2.5,
+      0
+     ],
+     "nama": {
+      "id": "Pembersih gas",
+      "en": "Gas cleaner"
+     },
+     "ket": {
+      "id": "Mengurangi uap air dan hidrogen sulfida yang merusak mesin.",
+      "en": "Removes water vapour and hydrogen sulphide that damage engines."
+     }
+    },
+    {
+     "k": "mesin",
+     "alat": "genset",
+     "pos": [
+      2.5,
+      0
+     ],
+     "nama": {
+      "id": "Mesin gas dan generator",
+      "en": "Gas engine and generator"
+     },
+     "ket": {
+      "id": "Membakar biogas untuk memutar generator. Modelnya memakai genset.",
+      "en": "Burns biogas to turn a generator. Shown with the generator set model."
+     }
+    },
+    {
+     "k": "panel",
+     "alat": "panel-tegangan-menengah",
+     "pos": [
+      7.5,
+      0
+     ],
+     "nama": {
+      "id": "Panel listrik",
+      "en": "Electrical panel"
+     },
+     "ket": {
+      "id": "Membagi dan mengamankan listrik. Modelnya memakai panel tegangan menengah.",
+      "en": "Distributes and protects the power. Shown with the medium voltage switchgear model."
+     }
+    },
+    {
+     "k": "beban",
+     "bentuk": "rumah",
+     "pos": [
+      13,
+      0
+     ],
+     "nama": {
+      "id": "Pemakai listrik",
+      "en": "Power users"
+     },
+     "ket": {
+      "id": "Rumah, kandang, atau pabrik yang memakai listriknya.",
+      "en": "Homes, barns or factories that use the power."
+     }
+    }
+   ],
+   "alur": [
+    {
+     "dari": "digester",
+     "ke": "pembersih",
+     "jenis": "gas",
+     "label": {
+      "id": "Biogas kotor",
+      "en": "Raw biogas"
+     }
+    },
+    {
+     "dari": "pembersih",
+     "ke": "mesin",
+     "jenis": "gas",
+     "label": {
+      "id": "Biogas bersih",
+      "en": "Clean biogas"
+     }
+    },
+    {
+     "dari": "mesin",
+     "ke": "panel",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     }
+    },
+    {
+     "dari": "panel",
+     "ke": "beban",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     }
+    }
+   ]
+  },
+  {
+   "id": "plts-desa",
+   "nama": {
+    "id": "PLTS desa dengan genset",
+    "en": "Village solar with diesel backup"
+   },
+   "ringkas": {
+    "id": "Di desa tanpa jaringan, modul surya mengisi baterai dan melayani rumah; genset menyala saat matahari dan baterai tidak cukup.",
+    "en": "In a village without a grid, solar modules charge a battery and serve homes; the generator runs when sun and storage fall short."
+   },
+   "simpul": [
+    {
+     "k": "modul",
+     "alat": "modul-surya",
+     "pos": [
+      -9,
+      0
+     ],
+     "nama": {
+      "id": "Modul surya",
+      "en": "Solar modules"
+     },
+     "ket": {
+      "id": "Sumber utama listrik pada siang hari.",
+      "en": "The main source of power during the day."
+     },
+     "n": [
+      4,
+      2,
+      1.3,
+      3.2
+     ]
+    },
+    {
+     "k": "inverter",
+     "alat": "inverter-string",
+     "pos": [
+      -3,
+      0
+     ],
+     "nama": {
+      "id": "Inverter",
+      "en": "Inverter"
+     },
+     "ket": {
+      "id": "Mengubah arus searah menjadi arus bolak-balik dan mengatur isi baterai. Modelnya memakai inverter string.",
+      "en": "Converts direct to alternating current and manages the battery. Shown with the string inverter model."
+     }
+    },
+    {
+     "k": "baterai",
+     "alat": "wadah-bess",
+     "pos": [
+      -3,
+      -5
+     ],
+     "nama": {
+      "id": "Baterai",
+      "en": "Battery"
+     },
+     "ket": {
+      "id": "Menyimpan listrik siang untuk malam. Modelnya memakai wadah BESS.",
+      "en": "Stores daytime power for the night. Shown with the BESS container model."
+     },
+     "skala": 0.6
+    },
+    {
+     "k": "genset",
+     "alat": "genset",
+     "pos": [
+      -3,
+      5
+     ],
+     "nama": null,
+     "ket": {
+      "id": "Cadangan saat matahari dan baterai tidak cukup.",
+      "en": "Backup when sun and battery are not enough."
+     }
+    },
+    {
+     "k": "beban",
+     "bentuk": "rumah",
+     "pos": [
+      6,
+      0
+     ],
+     "nama": {
+      "id": "Rumah warga",
+      "en": "Village homes"
+     },
+     "ket": {
+      "id": "Pemakai listrik: lampu, pompa, dan peralatan rumah.",
+      "en": "The users: lights, pumps and household appliances."
+     }
+    }
+   ],
+   "alur": [
+    {
+     "dari": "modul",
+     "ke": "inverter",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik DC",
+      "en": "DC power"
+     }
+    },
+    {
+     "dari": "inverter",
+     "ke": "baterai",
+     "label_geser": [3, 0],
+     "jenis": "listrik",
+     "label": {
+      "id": "Isi dan lepas baterai",
+      "en": "Battery charge and discharge"
+     }
+    },
+    {
+     "dari": "genset",
+     "ke": "inverter",
+     "label_geser": [2.8, 2],
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik cadangan",
+      "en": "Backup power"
+     }
+    },
+    {
+     "dari": "inverter",
+     "ke": "beban",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     }
+    }
+   ]
+  },
+  {
+   "id": "pusat-data",
+   "nama": {
+    "id": "Pusat data berlistrik hijau",
+    "en": "Green powered data centre"
+   },
+   "ringkas": {
+    "id": "Listrik dari jaringan dan surya melewati trafo, panel, dan UPS ke rak server; baterai dan genset menahan saat padam, pendingin membuang panasnya.",
+    "en": "Grid and solar power pass through the transformer, switchgear and UPS to the server racks; battery and generator cover outages, and cooling removes the heat."
+   },
+   "simpul": [
+    {
+     "k": "jaringan",
+     "bentuk": "jaringan",
+     "pos": [
+      -13,
+      -3
+     ],
+     "nama": {
+      "id": "Jaringan listrik",
+      "en": "Power grid"
+     },
+     "ket": {
+      "id": "Jaringan milik operator listrik yang menerima atau memasok daya.",
+      "en": "The utility network that takes or supplies power."
+     }
+    },
+    {
+     "k": "surya",
+     "alat": "modul-surya",
+     "pos": [
+      -12,
+      4
+     ],
+     "nama": {
+      "id": "Modul surya",
+      "en": "Solar modules"
+     },
+     "ket": {
+      "id": "Menambah pasokan listrik pada siang hari. Inverternya tidak digambar.",
+      "en": "Adds supply during the day. Its inverter is not drawn."
+     },
+     "n": [
+      3,
+      2,
+      1.3,
+      3.2
+     ]
+    },
+    {
+     "k": "trafo",
+     "alat": "trafo-daya",
+     "pos": [
+      -6,
+      0
+     ],
+     "nama": {
+      "id": "Trafo",
+      "en": "Transformer"
+     },
+     "ket": {
+      "id": "Menurunkan tegangan masuk.",
+      "en": "Steps the incoming voltage down."
+     },
+     "skala": 0.7
+    },
+    {
+     "k": "panel",
+     "alat": "panel-tegangan-menengah",
+     "pos": [
+      -1,
+      0
+     ],
+     "nama": null,
+     "ket": {
+      "id": "Membagi daya ke UPS dan pendingin, dan memilih sumber saat padam.",
+      "en": "Feeds the UPS and cooling, and switches sources during an outage."
+     }
+    },
+    {
+     "k": "genset",
+     "alat": "genset",
+     "pos": [
+      -1,
+      6
+     ],
+     "nama": null,
+     "ket": {
+      "id": "Mengambil alih bila jaringan padam lama.",
+      "en": "Takes over if the grid stays down."
+     }
+    },
+    {
+     "k": "ups",
+     "bentuk": "ups",
+     "pos": [
+      3.5,
+      0
+     ],
+     "nama": {
+      "id": "UPS",
+      "en": "UPS"
+     },
+     "ket": {
+      "id": "Menjaga server tetap menyala tanpa jeda sampai genset siap.",
+      "en": "Keeps servers running without a break until the generator is ready."
+     }
+    },
+    {
+     "k": "baterai",
+     "alat": "wadah-bess",
+     "pos": [
+      3.5,
+      6
+     ],
+     "nama": {
+      "id": "Baterai",
+      "en": "Battery"
+     },
+     "ket": {
+      "id": "Cadangan daya untuk UPS. Modelnya memakai wadah BESS.",
+      "en": "Stored energy behind the UPS. Shown with the BESS container model."
+     },
+     "skala": 0.6
+    },
+    {
+     "k": "rak",
+     "bentuk": "rak",
+     "pos": [
+      9,
+      0
+     ],
+     "nama": {
+      "id": "Rak server",
+      "en": "Server racks"
+     },
+     "ket": {
+      "id": "Komputer yang memakai listrik dan mengeluarkan panas.",
+      "en": "The computers that use the power and give off heat."
+     }
+    },
+    {
+     "k": "pendingin",
+     "bentuk": "pendingin",
+     "pos": [
+      9,
+      -6
+     ],
+     "nama": {
+      "id": "Pendingin",
+      "en": "Cooling plant"
+     },
+     "ket": {
+      "id": "Memompa air dingin ke ruang server dan membuang panas ke luar.",
+      "en": "Pumps cool water to the server hall and rejects the heat outdoors."
+     }
+    }
+   ],
+   "gedung": [
+    [
+     6.5,
+     -0.5,
+     10,
+     7
+    ]
+   ],
+   "alur": [
+    {
+     "dari": "jaringan",
+     "ke": "trafo",
+     "jenis": "listrik",
+     "label": {
+      "id": "Tegangan tinggi",
+      "en": "High voltage"
+     },
+     "lewat": [
+      [
+       -9,
+       -3
+      ],
+      [
+       -9,
+       0
+      ]
+     ]
+    },
+    {
+     "dari": "surya",
+     "ke": "panel",
+     "label_geser": [-2.6, 1.4],
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC lewat inverter",
+      "en": "AC power via inverter"
+     },
+     "lewat": [
+      [
+       -8,
+       4
+      ],
+      [
+       -3,
+       4
+      ],
+      [
+       -3,
+       0.8
+      ]
+     ]
+    },
+    {
+     "dari": "trafo",
+     "ke": "panel",
+     "jenis": "listrik",
+     "label": {
+      "id": "Tegangan menengah",
+      "en": "Medium voltage"
+     }
+    },
+    {
+     "dari": "genset",
+     "ke": "panel",
+     "label_geser": [2.6, 0],
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik cadangan",
+      "en": "Backup power"
+     }
+    },
+    {
+     "dari": "panel",
+     "ke": "ups",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     }
+    },
+    {
+     "dari": "baterai",
+     "ke": "ups",
+     "label_geser": [2.8, 1.8],
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik DC",
+      "en": "DC power"
+     }
+    },
+    {
+     "dari": "ups",
+     "ke": "rak",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     }
+    },
+    {
+     "dari": "panel",
+     "ke": "pendingin",
+     "jenis": "listrik",
+     "label": {
+      "id": "Listrik AC",
+      "en": "AC power"
+     },
+     "lewat": [
+      [
+       -1,
+       -6
+      ]
+     ]
+    },
+    {
+     "dari": "pendingin",
+     "ke": "rak",
+     "jenis": "air",
+     "label": {
+      "id": "Air dingin",
+      "en": "Cool water"
+     },
+     "lewat": [
+      [
+       6.4,
+       -6
+      ],
+      [
+       6.4,
+       0
+      ]
+     ]
+    },
+    {
+     "dari": "rak",
+     "ke": "pendingin",
+     "jenis": "panas",
+     "label": {
+      "id": "Air hangat",
+      "en": "Warm water"
+     },
+     "lewat": [
+      [
+       11.8,
+       0
+      ],
+      [
+       11.8,
+       -6
+      ]
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,13 +1,13 @@
-/* Ikon aksi kepala seksi (.jm-ex): Bagikan, PNG, PDF, CSV. Satu pendengar klik pada document (pola sumber di komponen.js).
+/* Ikon aksi kepala seksi (.jm-ex): Bagikan, PNG, PDF, CSV, Excel (ikut csv). Satu pendengar klik pada document (pola sumber di komponen.js).
    Dipakai: aksiHtml({ csv: true, png: true, pdf: true, bagi: true }) di dalam aksiHtml milik exHtml(); seksi = .jm-ex terdekat (id = jangkar tautan).
    PNG: salinan seksi dibungkus SVG foreignObject lalu digambar ke kanvas (dari insight_bagi.js). PDF: window.print() dengan seluruh sisa halaman disembunyikan. */
-import { t, tanggal } from "/i18n.js";
+import { t, tanggal, bahasa } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { sitasiTeks } from "/inti/bagi.js";
 
-const TOMBOL = { bagi: "bagikan", kutip: "kutip", png: "gambar", pdf: "pdf", csv: "csv", sajian: "presentasi" };
+const TOMBOL = { bagi: "bagikan", kutip: "kutip", png: "gambar", pdf: "pdf", csv: "csv", xlsx: "xlsx", sajian: "presentasi" };
 export const aksiHtml = ({ csv = false, png = true, pdf = true, bagi = true, sajian = true, kutip = true } = {}) =>
-  `<span class="jm-aksi" role="group" aria-label="${esc(t("aksi.grup"))}">${[["sajian", sajian], ["bagi", bagi], ["kutip", kutip], ["png", png], ["pdf", pdf], ["csv", csv]].filter((x) => x[1])
+  `<span class="jm-aksi" role="group" aria-label="${esc(t("aksi.grup"))}">${[["sajian", sajian], ["bagi", bagi], ["kutip", kutip], ["png", png], ["pdf", pdf], ["csv", csv], ["xlsx", csv]].filter((x) => x[1])
     .map(([k]) => `<button type="button" class="jm-aksi-b" data-jm-aksi="${k}" aria-label="${esc(t("aksi." + k))}" title="${esc(t("aksi." + k))}"${k === "bagi" ? ' aria-haspopup="menu" aria-expanded="false"' : ""}>${ikon(TOMBOL[k], 24)}</button>`).join("")}</span>`;
 
 /** Judul satu kalimat: kunci kamus memakai {hl} untuk angka/nama kunci, dibungkus <span class="jm-hl">. */
@@ -17,8 +17,10 @@ let seq = 0;
 export const idSeksi = (ex) => ex.id || (ex.id = "ex-" + (++seq));
 export const judul = (ex) => ex.querySelector(".jm-ex-j")?.textContent.trim() ?? document.title;
 const tautan = (ex) => `${location.origin}${location.pathname}#${idSeksi(ex)}`;
-const hariIni = () => tanggal(new Date().toISOString().slice(0, 10));
-export const sumberTeks = (ex) => (ex.querySelector(".jm-sumber-isi")?.textContent ?? "").replace(/\s+/g, " ").replace(/(\S)(Sumber:)/g, "$1 | $2").trim();
+const hariIni = () => { const d = new Date(); return tanggal([d.getFullYear(), d.getMonth() + 1, d.getDate()].map((n) => String(n).padStart(2, "0")).join("-")); }; // waktu lokal, bukan UTC
+/* Semua catatan sumber seksi; catatan per baris (di dalam tabel) bukan sumber seluruh seksi. <br> jadi koma supaya teks tak menempel. */
+const teksCatatan = (el) => { const k = el.cloneNode(true); k.querySelectorAll("br").forEach((b) => b.replaceWith(", ")); return k.textContent.replace(/\s+/g, " ").replace(/(\S)(Sumber:)/g, "$1 | $2").trim(); };
+export const sumberTeks = (ex) => [...new Set([...ex.querySelectorAll(".jm-sumber-isi")].filter((el) => !el.closest("table")).map(teksCatatan))].filter(Boolean).join(" | ");
 
 /* Tanggal data seksi: data-per di .jm-ex (diisi pemanggil) atau <time datetime> di catatan sumber; kosong bila tak ada (tidak dikarang). */
 const perData = (ex) => { const v = ex.dataset.per || ex.querySelector(".jm-sumber-isi time[datetime], .jm-ex-ft time[datetime]")?.getAttribute("datetime") || ""; const tg = v ? tanggal(String(v).slice(0, 10)) : ""; return tg === "-" ? v : tg; };
@@ -113,18 +115,32 @@ export async function renderPng(ex, { isi = false, lebar = 1080, tema = "", maks
 }
 export const unduhPng = async (ex) => unduhBlob((await renderPng(ex)).blob, `meti-${idSeksi(ex)}.png`);
 
-/* ---- CSV: baris/kolom yang tampak, UTF-8 BOM, pemisah ';' (Excel Indonesia) ---- */
-const sel = (c) => `"${c.innerText.replace(/\s+/g, " ").trim().replace(/"/g, '""')}"`;
-export function unduhCsv(ex) {
+/* ---- CSV dan Excel: baris/kolom yang tampak; CSV memakai UTF-8 BOM, pemisah ';' (Excel Indonesia) ---- */
+function barisEkspor(ex) {
   const d = {};
   ex.dispatchEvent(new CustomEvent("jm:csv", { detail: d })); // seksi tanpa tabel (mis. kalender) mengisi d.baris = [[sel, ...], ...]
-  if (d.baris) return unduhBlob(new Blob(["\uFEFF" + d.baris.map((r) => r.map((c) => `"${String(c ?? "").replace(/"/g, '""')}"`).join(";")).join("\r\n") + "\r\n"], { type: "text/csv;charset=utf-8" }), `meti-${idSeksi(ex)}.csv`);
+  if (d.baris) return d.baris;
   const tb = ex.querySelector("table.jm-tabel");
   if (!tb) throw new Error("csv");
   const baris = [...tb.rows].filter((r) => r.offsetParent !== null);
   const kolom = [...(baris[0]?.cells ?? [])].map((c, i) => (c.offsetParent !== null ? i : -1)).filter((i) => i >= 0);
-  const out = baris.map((r) => kolom.map((i) => (r.cells[i] ? sel(r.cells[i]) : '""')).join(";"));
-  unduhBlob(new Blob(["﻿" + out.join("\r\n") + "\r\n"], { type: "text/csv;charset=utf-8" }), `meti-${idSeksi(ex)}.csv`);
+  return baris.map((r) => kolom.map((i) => r.cells[i]?.innerText.replace(/\s+/g, " ").trim() ?? ""));
+}
+export function unduhCsv(ex) {
+  const teks = barisEkspor(ex).map((r) => r.map((c) => `"${String(c ?? "").replace(/"/g, '""')}"`).join(";")).join("\r\n");
+  unduhBlob(new Blob(["\uFEFF" + teks + "\r\n"], { type: "text/csv;charset=utf-8" }), `meti-${idSeksi(ex)}.csv`);
+}
+/* Excel dimuat saat diklik: pembuat buku + JSZip dari bundel PPT. Lembar kedua: sumber dan tanggal. */
+export async function unduhXlsx(ex) {
+  const baris = barisEkspor(ex);
+  const [{ bukuXlsx }, { muatPptx }] = await Promise.all([import("/inti/xlsx_buat.js"), import("/inti/aksi_presentasi.js")]);
+  await muatPptx();
+  const kosong = t("aksi.xlsx.kosong");
+  const rujukan = [...ex.querySelectorAll(".jm-sumber-isi a[href]")].map((a) => [t("aksi.xlsx.rujukan"), a.textContent.trim(), a.href]);
+  const sumber = [[t("aksi.xlsx.judul"), judul(ex)], [t("aksi.kutip.sumber"), sumberTeks(ex) || (baris[0]?.some((h) => /sumber|source/i.test(h)) ? t("aksi.xlsx.per_baris") : kosong)], ...rujukan,
+    [t("aksi.kutip.per"), perData(ex) || kosong], [t("aksi.kutip.akses"), hariIni()], [t("aksi.xlsx.tautan"), tautan(ex)]];
+  const buku = bukuXlsx(window.JSZip, [{ nama: t("aksi.xlsx.data"), baris, kepala: true }, { nama: t("aksi.kutip.sumber"), baris: sumber, kepala: false }], bahasa() === "id" ? "id" : "en");
+  unduhBlob(await buku.generateAsync({ type: "blob", compression: "DEFLATE", mimeType: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }), `meti-${idSeksi(ex)}.xlsx`);
 }
 
 /* ---- PDF: sisa halaman disembunyikan lewat kelas (CSS @media print di jm.css), tema dipaksa terang selama cetak ---- */
@@ -165,9 +181,9 @@ if (typeof document !== "undefined" && !window.__jmAksi) {
     b.disabled = true;
     try {
       kabar(t("aksi.menyiapkan"));
-      if (a === "png") await unduhPng(ex); else unduhCsv(ex);
+      if (a === "png") await unduhPng(ex); else if (a === "xlsx") await unduhXlsx(ex); else unduhCsv(ex);
       kabar(t("aksi.selesai"));
-    } catch (err) { kabar(t(a === "csv" ? "aksi.csv.kosong" : "aksi.gagal")); }
+    } catch (err) { kabar(t(err.message === "csv" ? "aksi.csv.kosong" : "aksi.gagal")); }
     b.disabled = false;
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") { const b = document.querySelector(".jm-aksi-menu")?.__b; tutupMenu(); b?.focus(); } });

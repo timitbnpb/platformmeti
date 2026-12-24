@@ -181,6 +181,8 @@
       "GET /api/pustaka": "tests/e2e/rute-peran.test.mjs",
       "GET /api/pustaka-unggah": "tests/e2e/rute-peran.test.mjs",
       "GET /api/pustaka-unggah/:ref/unduh": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/redaksi/tulisan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/redaksi/tulisan/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/riwayat": "tests/e2e/rute-peran.test.mjs",
       "GET /api/roadmap/komentar": "tests/roadmap.test.mjs",
       "GET /api/roadmap/ringkas": "tests/roadmap.test.mjs",
@@ -194,6 +196,10 @@
       "GET /api/surel/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/survei-tahunan": "tests/e2e/sisa-audit.test.mjs",
       "GET /api/survei-tahunan/agregat": "tests/e2e/sisa-audit.test.mjs",
+      "GET /api/tulisan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan-saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan-saya/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan/:slug": "tests/e2e/rute-peran.test.mjs",
       "GET /api/tur": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/berkas/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/kelola": "tests/e2e/rute-peran.test.mjs",
@@ -213,7 +219,9 @@
       "PATCH /api/naskah/:ref": "tests/naskah.test.mjs",
       "PATCH /api/org/:oid/pengguna/:akun": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/pustaka-unggah/:ref": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/redaksi/tulisan/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/riwayat/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/tulisan-saya/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun/:id/aktivasi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun/:id/matikan-dua-langkah": "tests/e2e/rute-peran.test.mjs",
@@ -340,6 +348,8 @@
       "POST /api/proyek/:id/laporan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/pustaka-unggah": "tests/e2e/rute-peran.test.mjs",
       "POST /api/pustaka/:id/unduh": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/redaksi/tulisan/:id/koreksi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/redaksi/tulisan/:id/putus": "tests/e2e/rute-peran.test.mjs",
       "POST /api/riwayat": "tests/e2e/rute-peran.test.mjs",
       "POST /api/roadmap/komentar": "tests/roadmap.test.mjs",
       "POST /api/roadmap/suka": "tests/roadmap.test.mjs",
@@ -347,6 +357,8 @@
       "POST /api/surel": "tests/e2e/rute-peran.test.mjs",
       "POST /api/survei-tahunan": "tests/e2e/sisa-audit.test.mjs",
       "POST /api/tanya": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/tulisan-saya": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/tulisan-saya/:id/kirim": "tests/e2e/rute-peran.test.mjs",
       "POST /api/tur/:tur/selesai": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/akun/:id/surel": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/konten-beranda": "tests/e2e/rute-peran.test.mjs",
@@ -2709,6 +2721,32 @@
           "tamu"
         ]
       },
+      "GET /api/redaksi/tulisan": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
+      "GET /api/redaksi/tulisan/:id": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
       "GET /api/riwayat": {
         "benar": [
           "pengurus",
@@ -2874,6 +2912,58 @@
           "anggota",
           "kurator",
           "wilayah"
+        ]
+      },
+      "GET /api/tulisan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan-saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan-saya/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan/:slug": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
         ]
       },
       "GET /api/tur": {
@@ -3123,6 +3213,19 @@
           "wilayah"
         ]
       },
+      "PATCH /api/redaksi/tulisan/:id": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
       "PATCH /api/riwayat/:id": {
         "benar": [
           "pengurus",
@@ -3134,6 +3237,19 @@
           "anggota",
           "kurator",
           "wilayah"
+        ]
+      },
+      "PATCH /api/tulisan-saya/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
         ]
       },
       "POST /api/admin/akun": {
@@ -4763,6 +4879,32 @@
           "tamu"
         ]
       },
+      "POST /api/redaksi/tulisan/:id/koreksi": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah",
+          "admin"
+        ]
+      },
+      "POST /api/redaksi/tulisan/:id/putus": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
       "POST /api/riwayat": {
         "benar": [
           "pengurus",
@@ -4842,6 +4984,32 @@
         ]
       },
       "POST /api/tanya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/tulisan-saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/tulisan-saya/:id/kirim": {
         "benar": [
           "anggota",
           "pengurus",
@@ -5135,7 +5303,7 @@
       "POST /api/masuk": "Alur masuk (API_PUBLIK).",
       "POST /api/masuk/totp": "Langkah kedua masuk (API_PUBLIK): sesi belum ada; bukti = tiket 5 menit dari sandi atau Google + kode TOTP atau pemulihan, laju per IP dan per akun."
     },
-    "jumlah_minimal": 368,
+    "jumlah_minimal": 380,
     "belum_batas": 2
   }
 }

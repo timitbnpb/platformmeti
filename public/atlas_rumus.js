@@ -47,3 +47,6 @@ export function terdekat(titik, px, py, maks) {
   for (const t of titik) { const j = Math.hypot(t.x - px, t.y - py); if (j <= jarak) { hasil = t; jarak = j; } }
   return hasil;
 }
+
+/** Kode provinsi dari kode wilayah. Bukan awalan kode: 34 kab/kota di Papua masih berawalan provinsi induknya. */
+export const provDari = (D, kode) => (kode.length === 2 ? kode : D.kab.find((b) => b.kode === kode)?.prov ?? null);

@@ -11,7 +11,7 @@ const HARI = 86400;
 /* [jenis, ikon, sumber, alat tujuan]. sumber d1 = tabel antrean di D1; data = berkas JSON publik. */
 const JENIS = [
   ["koreksi", "ubah", "d1", "/admin?tab=koreksi"], ["portal", "centang", "d1", "/admin?tab=portal"], ["surel", "surel", "d1", "/admin?tab=surel"],
-  ["gantisurel", "surel", "d1", "/admin?tab=akun"], ["pendaftaran", "orang", "d1", "/admin?tab=persetujuan"], ["lowongan", "kartu", "d1", "/kerja"],
+  ["gantisurel", "surel", "d1", "/admin?tab=akun"], ["pendaftaran", "orang", "d1", "/admin?tab=persetujuan"], ["lowongan", "kartu", "d1", "/kerja"], ["tulisan", "daftar", "d1", "/otorisasi#redaksi"],
   ["logo", "gambar", "data"], ["belum", "peringatan", "data"], ["pemasok", "perisai", "data"], ["psn", "tabel", "data"],
   ["kawasan", "direktori", "data"], ["dedup", "salin", "data"], ["tautan", "tautan", "data"],
 ];

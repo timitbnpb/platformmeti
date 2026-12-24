@@ -1,0 +1,639 @@
+{
+ "id": "modul-surya",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Modul surya",
+  "en": "Solar PV module"
+ },
+ "apa": {
+  "id": "Lempengan kaca berisi sel silikon yang mengubah cahaya matahari menjadi listrik arus searah.",
+  "en": "A glass panel of silicon cells that turns sunlight into direct current electricity."
+ },
+ "guna": {
+  "id": "Dipakai di PLTS atap, PLTS darat, PLTS terapung, dan sistem desa. Posisinya paling hulu: semua listrik PLTS berasal dari modul.",
+  "en": "Used in rooftop, ground-mounted, floating and village solar systems. It sits at the very start: all solar electricity comes from the modules."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Cahaya menembus kaca depan dan lapisan perekat.",
+    "en": "Light passes through the front glass and the encapsulant."
+   },
+   "sorot": [
+    "kaca_depan",
+    "perekat_depan"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sel silikon menyerap cahaya. Energinya melepaskan elektron, dan sambungan di dalam sel mendorongnya ke satu arah.",
+    "en": "The silicon cells absorb the light. Its energy frees electrons, and the junction inside each cell pushes them one way."
+   },
+   "sorot": [
+    "sel"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Garis logam tipis di muka sel mengumpulkan arus. Sel disambung seri sehingga tegangannya bertambah.",
+    "en": "Thin metal lines on the cell surface collect the current. Cells are wired in series so their voltages add up."
+   },
+   "sorot": [
+    "pita_logam",
+    "sel"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Arus keluar lewat kotak sambung di punggung modul. Dioda di dalamnya melewati bagian yang tertutup bayangan.",
+    "en": "The current leaves through the junction box on the back. Diodes inside it bypass a shaded section."
+   },
+   "sorot": [
+    "kotak_sambung"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Kabel dan konektor membawa arus searah ke modul berikutnya, lalu ke inverter.",
+    "en": "Cables and connectors carry the direct current to the next module and on to the inverter."
+   },
+   "sorot": [
+    "kabel_konektor"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "bingkai",
+   "nama": {
+    "id": "Bingkai aluminium",
+    "en": "Aluminium frame"
+   },
+   "ket": {
+    "id": "Menguatkan tepi dan menjadi tempat klem.",
+    "en": "Stiffens the edges and takes the mounting clamps."
+   }
+  },
+  {
+   "kunci": "kaca_depan",
+   "nama": {
+    "id": "Kaca depan",
+    "en": "Front glass"
+   },
+   "ket": {
+    "id": "Kaca berlapis antipantul yang menahan hujan es dan beban angin.",
+    "en": "Anti-reflective glass that takes hail and wind load."
+   }
+  },
+  {
+   "kunci": "perekat_depan",
+   "nama": {
+    "id": "Perekat depan",
+    "en": "Front encapsulant"
+   },
+   "ket": {
+    "id": "Lembar polimer bening yang mengikat sel ke kaca dan menahan air.",
+    "en": "Clear polymer sheet that bonds the cells to the glass and keeps water out."
+   }
+  },
+  {
+   "kunci": "sel",
+   "nama": {
+    "id": "Sel surya",
+    "en": "Solar cells"
+   },
+   "ket": {
+    "id": "Keping silikon yang membangkitkan listrik. Model ini memakai 132 setengah sel.",
+    "en": "Silicon wafers that generate the electricity. This model has 132 half cells."
+   }
+  },
+  {
+   "kunci": "pita_logam",
+   "nama": {
+    "id": "Garis pengumpul arus",
+    "en": "Busbars"
+   },
+   "ket": {
+    "id": "Jalur logam tipis yang menyalurkan arus antarsel.",
+    "en": "Thin metal strips that pass current from cell to cell."
+   }
+  },
+  {
+   "kunci": "perekat_belakang",
+   "nama": {
+    "id": "Perekat belakang",
+    "en": "Rear encapsulant"
+   },
+   "ket": {
+    "id": "Lembar polimer di bawah sel.",
+    "en": "Polymer sheet under the cells."
+   }
+  },
+  {
+   "kunci": "kaca_belakang",
+   "nama": {
+    "id": "Kaca belakang",
+    "en": "Rear glass"
+   },
+   "ket": {
+    "id": "Menutup punggung modul. Sel dua muka menangkap cahaya pantulan lewat sisi ini.",
+    "en": "Closes the back. Bifacial cells catch reflected light through this side."
+   }
+  },
+  {
+   "kunci": "kotak_sambung",
+   "nama": {
+    "id": "Kotak sambung",
+    "en": "Junction box"
+   },
+   "ket": {
+    "id": "Kotak kedap air berisi sambungan keluar dan dioda pintas.",
+    "en": "Sealed box with the output terminals and bypass diodes."
+   }
+  },
+  {
+   "kunci": "kabel_konektor",
+   "nama": {
+    "id": "Kabel dan konektor",
+    "en": "Cables and connectors"
+   },
+   "ket": {
+    "id": "Dua kabel arus searah, positif dan negatif.",
+    "en": "Two direct current leads, positive and negative."
+   }
+  },
+  {
+   "kunci": "penyangga",
+   "nama": {
+    "id": "Rangka penyangga",
+    "en": "Mounting structure"
+   },
+   "ket": {
+    "id": "Bukan bagian modul. Menahan modul pada sudut miring.",
+    "en": "Not part of the module. Holds it at a tilt."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Mono PERC (silikon tipe p)",
+    "en": "Mono PERC (p-type silicon)"
+   },
+   "kelebihan": {
+    "id": "Teknologi yang sudah lama dipakai massal.",
+    "en": "Long-established in mass production."
+   },
+   "kekurangan": {
+    "id": "Efisiensinya paling rendah di tabel silikon ini dan pangsanya terus turun.",
+    "en": "Lowest efficiency among the silicon types here, and its share keeps falling."
+   },
+   "angka": {
+    "id": "Efisiensi modul 21,7% (2025)",
+    "en": "Module efficiency 21.7% (2025)"
+   },
+   "sumber": [
+    "itrpv"
+   ]
+  },
+  {
+   "nama": {
+    "id": "TOPCon (silikon tipe n)",
+    "en": "TOPCon (n-type silicon)"
+   },
+   "kelebihan": {
+    "id": "Teknologi yang memimpin pasar pada 2025.",
+    "en": "Led the market in 2025."
+   },
+   "kekurangan": {
+    "id": "Butuh perak: sekitar 10 mg per watt pada sel dua muka.",
+    "en": "Needs silver: about 10 mg per watt in bifacial cells."
+   },
+   "angka": {
+    "id": "Efisiensi modul 23,5% (2025)",
+    "en": "Module efficiency 23.5% (2025)"
+   },
+   "sumber": [
+    "itrpv"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Heterojunction (HJT)",
+    "en": "Heterojunction (HJT)"
+   },
+   "kelebihan": {
+    "id": "Efisiensi setara TOPCon.",
+    "en": "Efficiency on par with TOPCon."
+   },
+   "kekurangan": {
+    "id": "Butuh perak lebih banyak, sekitar 12 mg per watt.",
+    "en": "Needs more silver, about 12 mg per watt."
+   },
+   "angka": {
+    "id": "Efisiensi modul 23,5% (2025)",
+    "en": "Module efficiency 23.5% (2025)"
+   },
+   "sumber": [
+    "itrpv"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kontak belakang (IBC, TBC)",
+    "en": "Back contact (IBC, TBC)"
+   },
+   "kelebihan": {
+    "id": "Tanpa garis logam di muka. Efisiensi tertinggi di tabel ini.",
+    "en": "No metal lines on the front. Highest efficiency in this table."
+   },
+   "kekurangan": {
+    "id": "Butuh perak sekitar 12,2 mg per watt (TBC).",
+    "en": "Needs about 12.2 mg of silver per watt (TBC)."
+   },
+   "angka": {
+    "id": "Efisiensi modul TBC 24,1% (2025)",
+    "en": "TBC module efficiency 24.1% (2025)"
+   },
+   "sumber": [
+    "itrpv"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Film tipis CdTe",
+    "en": "CdTe thin film"
+   },
+   "kelebihan": {
+    "id": "Tidak memakai keping silikon.",
+    "en": "Uses no silicon wafer."
+   },
+   "kekurangan": {
+    "id": "Efisiensinya di bawah modul silikon.",
+    "en": "Lower efficiency than silicon modules."
+   },
+   "angka": {
+    "id": "Efisiensi modul hampir 20%",
+    "en": "Module efficiency almost 20%"
+   },
+   "sumber": [
+    "ise"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Luas atap atau lahan terbatas",
+    "en": "Roof or land area is limited"
+   },
+   "jenis": {
+    "id": "Kontak belakang, TOPCon, atau HJT",
+    "en": "Back contact, TOPCon or HJT"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Lahan luas dan mengejar harga per watt",
+    "en": "Large site, lowest price per watt"
+   },
+   "jenis": {
+    "id": "TOPCon",
+    "en": "TOPCon"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Modul untuk dijual di Indonesia berbahan silikon kristalin",
+    "en": "Crystalline silicon modules sold in Indonesia"
+   },
+   "jenis": {
+    "id": "Wajib bertanda SNI IEC 61215",
+    "en": "Must carry the SNI IEC 61215 mark"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Cahaya matahari",
+    "en": "Sunlight"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Kotak penggabung arus searah",
+    "en": "DC combiner box"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Inverter",
+    "en": "Inverter"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "LONGi Green Energy Technology",
+   "negara": "CN",
+   "org_id": "en_5812c37694",
+   "sumber": [
+    "m_longi"
+   ]
+  },
+  {
+   "nama": "JinkoSolar",
+   "negara": "CN",
+   "org_id": "en_15a69db346",
+   "sumber": [
+    "m_jinko"
+   ]
+  },
+  {
+   "nama": "Trina Solar",
+   "negara": "CN",
+   "org_id": "en_2684d348da",
+   "sumber": [
+    "lembar"
+   ]
+  },
+  {
+   "nama": "Huasun Energy",
+   "negara": "CN",
+   "org_id": "en_b4a91c2432",
+   "sumber": [
+    "m_huasun"
+   ]
+  },
+  {
+   "nama": "First Solar (CdTe)",
+   "negara": "US",
+   "org_id": "en_2adae77ad6",
+   "sumber": [
+    "m_first"
+   ]
+  },
+  {
+   "nama": "PT Len Industri",
+   "negara": "ID",
+   "sumber": [
+    "m_len"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Ukuran modul kelas utilitas",
+    "en": "Utility-scale module size"
+   },
+   "nilai": {
+    "id": "2.382 x 1.134 x 30 mm, lembar data 2025 untuk 625 sampai 650 Wp",
+    "en": "2,382 x 1,134 x 30 mm, 2025 datasheet for 625 to 650 Wp"
+   },
+   "sumber": [
+    "lembar"
+   ]
+  },
+  {
+   "label": {
+    "id": "Berat",
+    "en": "Weight"
+   },
+   "nilai": {
+    "id": "33 kg pada tipe yang sama",
+    "en": "33 kg for the same type"
+   },
+   "sumber": [
+    "lembar"
+   ]
+  },
+  {
+   "label": {
+    "id": "Efisiensi rata-rata modul silikon yang dijual",
+    "en": "Average efficiency of silicon modules on sale"
+   },
+   "nilai": {
+    "id": "23,3% (kuartal 4 2025 sampai kuartal 3 2026)",
+    "en": "23.3% (Q4 2025 to Q3 2026)"
+   },
+   "sumber": [
+    "ise"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Modul TOPCon di bawah 645 W, FOB Tiongkok",
+    "en": "TOPCon module below 645 W, FOB China"
+   },
+   "nilai": {
+    "id": "US$0,106 per watt (17 November 2026), belum termasuk ongkos kirim dan pajak",
+    "en": "US$0.106 per watt (17 November 2026), excluding shipping and tax"
+   },
+   "sumber": [
+    "opis"
+   ]
+  },
+  {
+   "label": {
+    "id": "Harga eceran di Indonesia",
+    "en": "Retail price in Indonesia"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 61215-1:2021",
+   "ket": {
+    "id": "Uji kualifikasi desain modul untuk pemakaian di darat.",
+    "en": "Design qualification testing for terrestrial modules."
+   },
+   "sumber": [
+    "iec61215"
+   ]
+  },
+  {
+   "kode": "IEC 61730-1:2023",
+   "ket": {
+    "id": "Syarat konstruksi agar modul aman dari sengatan listrik dan kebakaran.",
+    "en": "Construction requirements for protection against electric shock and fire."
+   },
+   "sumber": [
+    "iec61730"
+   ]
+  },
+  {
+   "kode": "SNI IEC 61215:2016",
+   "ket": {
+    "id": "Wajib untuk modul silikon kristalin menurut Permen ESDM 2/2021.",
+    "en": "Mandatory for crystalline silicon modules under ministerial regulation ESDM 2/2021."
+   },
+   "sumber": [
+    "sni"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": {
+    "id": "Sekitar 30 tahun",
+    "en": "About 30 years"
+   },
+   "sumber": [
+    "irena"
+   ]
+  },
+  {
+   "label": {
+    "id": "Contoh garansi daya",
+    "en": "Example power warranty"
+   },
+   "nilai": {
+    "id": "30 tahun: turun 1% di tahun pertama, lalu 0,4% per tahun",
+    "en": "30 years: 1% loss in year one, then 0.4% a year"
+   },
+   "sumber": [
+    "lembar"
+   ]
+  },
+  {
+   "label": {
+    "id": "Balik energi",
+    "en": "Energy payback"
+   },
+   "nilai": {
+    "id": "Sekitar 1 tahun untuk sistem silikon di Sisilia",
+    "en": "About 1 year for a silicon system in Sicily"
+   },
+   "sumber": [
+    "ise"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Yang paling sering rusak",
+    "en": "Most common failure"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Untai modul bisa bertegangan sampai 1.500 V arus searah selama terkena cahaya",
+    "en": "A module string can carry up to 1,500 V DC whenever it is lit"
+   },
+   "sumber": [
+    "lembar"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": {
+    "id": "Sebagian besar berupa kaca dan bisa didaur ulang. Limbah panel dunia diproyeksikan sampai 78 juta ton pada 2050.",
+    "en": "Mostly glass and recyclable. World panel waste is projected at up to 78 million tonnes by 2050."
+   },
+   "sumber": [
+    "irena"
+   ]
+  }
+ ],
+ "sumber": {
+  "lembar": {
+   "judul": {"id": "Trina Solar, lembar data TSM-NEG19RC.20 625 sampai 650 W (versi 2025 D)", "en": "Trina Solar, TSM-NEG19RC.20 625 to 650 W datasheet (version 2025 D)"},
+   "url": "https://www-cdn.trinasolar.com/wwwstorage/sites/13/DT-M-0045_Datasheet_210R_NEG19RC.20_EN_2025D_web_20251104.pdf",
+   "diakses": "2026-12-25"
+  },
+  "ise": {
+   "judul": "Fraunhofer ISE, Photovoltaics Report",
+   "url": "https://www.ise.fraunhofer.de/content/dam/ise/de/documents/publications/studies/Photovoltaics-Report.pdf",
+   "diakses": "2026-12-25"
+  },
+  "itrpv": {
+   "judul": {"id": "PV Tech, ringkasan ITRPV 2026", "en": "PV Tech, ITRPV 2026 summary"},
+   "url": "https://www.pv-tech.org/itrpv-2026-solar-industry-maintains-historic-learning-curve-despite-market-turbulence/",
+   "diakses": "2026-12-25"
+  },
+  "opis": {
+   "judul": {"id": "pv magazine, harga modul TOPCon menurut OPIS", "en": "pv magazine, TOPCon module prices according to OPIS"},
+   "url": "https://www.pv-magazine.com/2026/11/20/chinas-topcon-solar-module-export-prices-slip-as-makers-clear-low-efficiency-stock-ahead-of-new-standard/",
+   "tanggal": "2026-11-20",
+   "diakses": "2026-12-25"
+  },
+  "irena": {
+   "judul": {"id": "IEA-PVPS dan IRENA, siaran pers End-of-Life Management: Solar PV Panels", "en": "IEA-PVPS and IRENA, press release on End-of-Life Management: Solar PV Panels"},
+   "url": "https://iea-pvps.org/wp-content/uploads/2020/02/Press_Release_160613.pdf",
+   "tanggal": "2016-06-20",
+   "diakses": "2026-12-25"
+  },
+  "iec61215": {
+   "judul": "IEC Webstore, IEC 61215-1:2021",
+   "url": "https://webstore.iec.ch/en/publication/61345",
+   "tanggal": "2021-02-23",
+   "diakses": "2026-12-25"
+  },
+  "iec61730": {
+   "judul": "IEC Webstore, IEC 61730-1:2023",
+   "url": "https://webstore.iec.ch/en/publication/59803",
+   "tanggal": "2023-09-13",
+   "diakses": "2026-12-25"
+  },
+  "sni": {
+   "judul": {"id": "Kementerian ESDM, sosialisasi wajib SNI modul fotovoltaik silikon kristalin", "en": "Ministry of Energy and Mineral Resources, briefing on mandatory SNI for crystalline silicon PV modules (in Indonesian)"},
+   "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/sosialisasi-peraturan-wajib-sni-bagi-modul-fotovoltaik-silikon-kristalin",
+   "diakses": "2026-12-25"
+  },
+  "m_longi": {
+   "judul": {"id": "LONGi, daftar produk modul", "en": "LONGi, module product list"},
+   "url": "https://www.longi.com/en/products/modules/",
+   "diakses": "2026-12-25"
+  },
+  "m_jinko": {
+   "judul": {"id": "JinkoSolar, halaman modul Tiger Neo 3.0", "en": "JinkoSolar, Tiger Neo 3.0 module page"},
+   "url": "https://www.jinkosolar.com/en/site/tigerneo_3",
+   "diakses": "2026-12-25"
+  },
+  "m_huasun": {
+   "judul": {"id": "Huasun, daftar produk modul HJT", "en": "Huasun, HJT module product list"},
+   "url": "https://www.huasunsolar.com/",
+   "diakses": "2026-12-25"
+  },
+  "m_first": {
+   "judul": {"id": "First Solar, situs perusahaan", "en": "First Solar, company website"},
+   "url": "https://www.firstsolar.com/en/Products",
+   "diakses": "2026-12-25"
+  },
+  "m_len": {
+   "judul": {"id": "Industry.co.id, kapasitas produksi modul surya PT Len Industri", "en": "Industry.co.id, PT Len Industri solar module production capacity (in Indonesian)"},
+   "url": "https://www.industry.co.id/read/92932/kemenperin-dan-dpr-dorong-len-industri-kembangkan-industri-sel-surya",
+   "tanggal": "2021-09-10",
+   "diakses": "2026-12-25"
+  }
+ }
+}

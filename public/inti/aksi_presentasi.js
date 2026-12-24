@@ -82,7 +82,7 @@ export function presentasi(mulai = 0) {
 
 /* ---- PPT ---- */
 let muat = null;
-const muatPptx = () => (muat ??= new Promise((ok, gagal) => {
+export const muatPptx = () => (muat ??= new Promise((ok, gagal) => {
   if (window.PptxGenJS) return ok();
   const s = document.createElement("script");
   s.src = "/vendor/pptxgenjs/pptxgen.bundle.js"; s.onload = ok; s.onerror = () => { muat = null; gagal(new Error("pptx")); };

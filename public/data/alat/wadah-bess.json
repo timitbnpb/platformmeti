@@ -1,0 +1,562 @@
+{
+ "id": "wadah-bess",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Wadah BESS",
+  "en": "BESS container"
+ },
+ "apa": {
+  "id": "Peti kemas berisi baterai yang menyimpan listrik lalu melepasnya lagi saat dibutuhkan.",
+  "en": "A shipping container full of batteries that stores electricity and releases it when needed."
+ },
+ "guna": {
+  "id": "Dipasang di PLTS, PLTB, atau gardu untuk memindahkan listrik siang ke malam, meredam naik turunnya keluaran surya dan angin, dan menjaga frekuensi jaringan.",
+  "en": "Sits at a solar plant, wind farm or substation to shift daytime power into the evening, smooth solar and wind output and support grid frequency."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Listrik masuk dari jaringan atau pembangkit, lalu PCS mengubah arus bolak-balik menjadi arus searah.",
+    "en": "Power arrives from the grid or plant and the PCS turns alternating current into direct current."
+   },
+   "sorot": [
+    "pcs"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Arus searah disalurkan lewat sakelar dan rel ke rak baterai.",
+    "en": "Direct current goes through the switch gear and busbars to the battery racks."
+   },
+   "sorot": [
+    "sakelar_dc",
+    "rak_baterai"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sel litium besi fosfat di dalam modul menyimpan energi.",
+    "en": "Lithium iron phosphate cells inside the modules store the energy."
+   },
+   "sorot": [
+    "modul_baterai"
+   ]
+  },
+  {
+   "teks": {
+    "id": "BMS memantau tegangan dan suhu sel, dan memutus rak bila ada yang di luar batas.",
+    "en": "The BMS watches cell voltage and temperature and disconnects a rack that goes out of range."
+   },
+   "sorot": [
+    "bms"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Cairan pendingin mengalir ke tiap rak dan membawa panas ke unit berkipas.",
+    "en": "Coolant flows to every rack and carries heat to the fan unit."
+   },
+   "sorot": [
+    "pipa_pendingin",
+    "unit_pendingin"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Saat dibutuhkan, arus searah diubah PCS menjadi arus bolak-balik dan dikirim keluar.",
+    "en": "When power is needed the PCS converts it back to alternating current and sends it out."
+   },
+   "sorot": [
+    "pcs"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "rangka",
+   "nama": {
+    "id": "Rangka wadah",
+    "en": "Frame"
+   },
+   "ket": {
+    "id": "Rangka baja peti kemas 20 kaki.",
+    "en": "Steel frame of a 20 foot container."
+   }
+  },
+  {
+   "kunci": "dinding",
+   "nama": {
+    "id": "Dinding",
+    "en": "Walls"
+   },
+   "ket": {
+    "id": "Panel bergelombang di belakang dan kedua ujung.",
+    "en": "Corrugated panels at the back and both ends."
+   }
+  },
+  {
+   "kunci": "atap",
+   "nama": {
+    "id": "Atap",
+    "en": "Roof"
+   },
+   "ket": {
+    "id": "Penutup atas wadah.",
+    "en": "Top cover of the container."
+   }
+  },
+  {
+   "kunci": "ventilasi_ledak",
+   "nama": {
+    "id": "Panel pelepas tekanan",
+    "en": "Pressure relief panels"
+   },
+   "ket": {
+    "id": "Membuka ke atas bila gas menumpuk dan tekanan naik.",
+    "en": "Open upwards if gas builds up and pressure rises."
+   }
+  },
+  {
+   "kunci": "pintu",
+   "nama": {
+    "id": "Pintu",
+    "en": "Doors"
+   },
+   "ket": {
+    "id": "Akses ke rak dari depan. Dua daun tengah sengaja dilepas di model ini.",
+    "en": "Front access to the racks. The two middle leaves are left off this model."
+   }
+  },
+  {
+   "kunci": "rak_baterai",
+   "nama": {
+    "id": "Rak baterai",
+    "en": "Battery racks"
+   },
+   "ket": {
+    "id": "Rangka tempat modul disusun bertingkat.",
+    "en": "Frames holding the modules in tiers."
+   }
+  },
+  {
+   "kunci": "modul_baterai",
+   "nama": {
+    "id": "Modul baterai",
+    "en": "Battery modules"
+   },
+   "ket": {
+    "id": "Kumpulan sel LFP yang disambung seri.",
+    "en": "Groups of LFP cells wired in series."
+   }
+  },
+  {
+   "kunci": "bms",
+   "nama": {
+    "id": "Pengelola baterai (BMS)",
+    "en": "Battery management system"
+   },
+   "ket": {
+    "id": "Elektronik yang memantau dan melindungi sel.",
+    "en": "Electronics that monitor and protect the cells."
+   }
+  },
+  {
+   "kunci": "pcs",
+   "nama": {
+    "id": "Pengubah daya (PCS)",
+    "en": "Power conversion system"
+   },
+   "ket": {
+    "id": "Mengubah arus searah ke bolak-balik dan sebaliknya.",
+    "en": "Converts direct current to alternating current and back."
+   }
+  },
+  {
+   "kunci": "sakelar_dc",
+   "nama": {
+    "id": "Sakelar dan rel arus searah",
+    "en": "DC switch gear and busbars"
+   },
+   "ket": {
+    "id": "Menghubungkan dan memutus rak dari PCS.",
+    "en": "Connects the racks to the PCS and isolates them."
+   }
+  },
+  {
+   "kunci": "unit_pendingin",
+   "nama": {
+    "id": "Unit pendingin",
+    "en": "Cooling unit"
+   },
+   "ket": {
+    "id": "Membuang panas cairan ke udara.",
+    "en": "Rejects heat from the coolant to the air."
+   }
+  },
+  {
+   "kunci": "pipa_pendingin",
+   "nama": {
+    "id": "Pipa pendingin",
+    "en": "Coolant pipes"
+   },
+   "ket": {
+    "id": "Mengalirkan cairan ke tiap rak.",
+    "en": "Carry coolant to each rack."
+   }
+  },
+  {
+   "kunci": "pemadam",
+   "nama": {
+    "id": "Pemadam api",
+    "en": "Fire suppression"
+   },
+   "ket": {
+    "id": "Tabung dan pipa bahan pemadam di dalam wadah.",
+    "en": "Extinguishant cylinder and pipes inside the container."
+   }
+  },
+  {
+   "kunci": "detektor",
+   "nama": {
+    "id": "Detektor",
+    "en": "Detectors"
+   },
+   "ket": {
+    "id": "Sensor asap, panas, dan gas mudah terbakar.",
+    "en": "Smoke, heat and flammable gas sensors."
+   }
+  },
+  {
+   "kunci": "pondasi",
+   "nama": {
+    "id": "Pondasi",
+    "en": "Foundation"
+   },
+   "ket": {
+    "id": "Balok beton tempat wadah diletakkan.",
+    "en": "Concrete beams the container rests on."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "LFP berpendingin cairan, 2 jam",
+    "en": "Liquid cooled LFP, 2 hour"
+   },
+   "kelebihan": {
+    "id": "Daya besar untuk ukuran wadah yang sama.",
+    "en": "More power from the same container."
+   },
+   "kekurangan": {
+    "id": "Energi habis dalam dua jam pada daya penuh.",
+    "en": "Empties in two hours at full power."
+   },
+   "angka": {
+    "id": "5.015 kWh, PCS 210 kVA x 12",
+    "en": "5,015 kWh, PCS 210 kVA x 12"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "nama": {
+    "id": "LFP berpendingin cairan, 4 jam",
+    "en": "Liquid cooled LFP, 4 hour"
+   },
+   "kelebihan": {
+    "id": "Menyalurkan listrik lebih lama, cocok memindahkan surya ke malam.",
+    "en": "Delivers for longer, suited to shifting solar into the evening."
+   },
+   "kekurangan": {
+    "id": "Daya puncak separuh dari jenis 2 jam.",
+    "en": "Half the peak power of the 2 hour type."
+   },
+   "angka": {
+    "id": "5.015 kWh, PCS 210 kVA x 6",
+    "en": "5,015 kWh, PCS 210 kVA x 6"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Modular rakitan dalam negeri",
+    "en": "Modular, assembled in Indonesia"
+   },
+   "kelebihan": {
+    "id": "Bisa mulai dari kapasitas rumah tangga lalu ditambah.",
+    "en": "Can start at household size and grow."
+   },
+   "kekurangan": {
+    "id": "Selnya masih dari Tiongkok.",
+    "en": "The cells still come from China."
+   },
+   "angka": {
+    "id": "Sekitar 5 kWh sampai 5 MWh",
+    "en": "About 5 kWh to 5 MWh"
+   },
+   "sumber": [
+    "dharma"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Menahan naik turun keluaran dan menjaga frekuensi",
+    "en": "Smoothing output and holding frequency"
+   },
+   "jenis": {
+    "id": "LFP 2 jam atau lebih singkat",
+    "en": "LFP, 2 hours or shorter"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Memindahkan listrik surya ke beban puncak malam",
+    "en": "Shifting solar to the evening peak"
+   },
+   "jenis": {
+    "id": "LFP 4 jam",
+    "en": "LFP, 4 hour"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Rumah, usaha kecil, atau kapasitas di bawah satu wadah",
+    "en": "Homes, small business or less than one container"
+   },
+   "jenis": {
+    "id": "Modular",
+    "en": "Modular"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Modul surya",
+    "en": "Solar PV module"
+   },
+   "id": "modul-surya"
+  },
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Turbin angin",
+    "en": "Wind turbine"
+   },
+   "id": "turbin-angin"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Panel tegangan menengah",
+    "en": "Medium voltage switchgear"
+   },
+   "id": "panel-tegangan-menengah"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Sungrow",
+   "negara": "CN",
+   "org_id": "en_e7d96993c7",
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "nama": "Fluence Energy",
+   "negara": "US",
+   "org_id": "en_0bd63971c5",
+   "sumber": [
+    "fluence"
+   ]
+  },
+  {
+   "nama": "Dharma Group",
+   "negara": "ID",
+   "sumber": [
+    "dharma"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Ukuran luar (panjang x tinggi x lebar)",
+    "en": "Outside size (length x height x width)"
+   },
+   "nilai": {
+    "id": "6.058 x 2.896 x 2.438 mm",
+    "en": "6,058 x 2,896 x 2,438 mm"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "label": {
+    "id": "Kapasitas",
+    "en": "Capacity"
+   },
+   "nilai": {
+    "id": "5.015 kWh per wadah",
+    "en": "5,015 kWh per container"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "label": {
+    "id": "Berat",
+    "en": "Weight"
+   },
+   "nilai": {
+    "id": "42.000 sampai 42.500 kg",
+    "en": "42,000 to 42,500 kg"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "label": {
+    "id": "Suhu lingkungan kerja",
+    "en": "Operating ambient temperature"
+   },
+   "nilai": {
+    "id": "-30 sampai 50 °C, daya diturunkan di atas 45 °C",
+    "en": "-30 to 50 °C, derated above 45 °C"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga terpasang per kWh",
+    "en": "Installed price per kWh"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 62619:2022",
+   "ket": {
+    "id": "Keselamatan sel dan baterai litium untuk pemakaian industri.",
+    "en": "Safety of lithium cells and batteries for industrial use."
+   },
+   "sumber": [
+    "iec62619"
+   ]
+  },
+  {
+   "kode": "IEC 62933-5-2:2025",
+   "ket": {
+    "id": "Keselamatan sistem simpan energi elektrokimia yang tersambung ke jaringan.",
+    "en": "Safety of grid connected electrochemical energy storage systems."
+   },
+   "sumber": [
+    "iec62933"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Api baterai litium sangat sulit dipadamkan, bisa menyala lagi berjam-jam atau berhari-hari kemudian, dan melepas gas beracun.",
+    "en": "Lithium battery fires are very hard to put out, can reignite hours or days later and release harmful gases."
+   },
+   "sumber": [
+    "epa"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": {
+    "id": "Baterai yang rusak perlu pembersihan dan pembuangan khusus.",
+    "en": "Damaged batteries need specialised cleanup and disposal."
+   },
+   "sumber": [
+    "epa"
+   ]
+  }
+ ],
+ "sumber": {
+  "sungrow": {
+   "judul": {"id": "Sungrow, lembar data PowerTitan 2.0 ST5015kWh", "en": "Sungrow, PowerTitan 2.0 ST5015kWh datasheet"},
+   "url": "https://uk.sungrowpower.com/upload/file/20240307/EN_DS_ST5015kWh-2500kW-2h_1250kW-4h_Datasheet.pdf",
+   "diakses": "2026-12-25"
+  },
+  "dharma": {
+   "judul": {"id": "Industry.co.id, BESS Dharma Group", "en": "Industry.co.id, Dharma Group BESS (in Indonesian)"},
+   "url": "https://www.industry.co.id/read/154257/dharma-group-andalkan-bess-bidik-pasar-penyimpanan-energi-dari-rumah-tangga-hingga-industri",
+   "tanggal": "2026-08-08",
+   "diakses": "2026-12-25"
+  },
+  "fluence": {
+   "judul": "Fluence, Gridstack",
+   "url": "https://fluenceenergy.com/energy-storage-technology/gridstack/",
+   "diakses": "2026-12-25"
+  },
+  "iec62619": {
+   "judul": "IEC Webstore, IEC 62619:2022",
+   "url": "https://webstore.iec.ch/publication/64073",
+   "tanggal": "2022-05-24",
+   "diakses": "2026-12-25"
+  },
+  "iec62933": {
+   "judul": "IEC Webstore, IEC 62933-5-2:2025",
+   "url": "https://webstore.iec.ch/en/publication/110836",
+   "tanggal": "2025-12-09",
+   "diakses": "2026-12-25"
+  },
+  "epa": {
+   "judul": {"id": "US EPA, pertimbangan keselamatan sistem simpan baterai", "en": "US EPA, safety considerations for battery energy storage systems"},
+   "url": "https://epa.gov/electronics-batteries-management/battery-energy-storage-systems-main-considerations-safe",
+   "diakses": "2026-12-25"
+  }
+ }
+}

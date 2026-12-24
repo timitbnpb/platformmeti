@@ -21,6 +21,7 @@ const TAB = [
   ["tunggu", "ot.tab.tunggu", "perisai", PUTUS.includes(peran)],
   ["sah", "ot.tab.sah", "centang", true],
   ["riwayat", "ot.tab.riwayat", "jejak", STAF.includes(peran)],
+  ["redaksi", "med.red.tab", "daftar", ["kurator", "admin", "pengurus", "super"].includes(peran)], // meja redaksi media (admin_tulisan.js)
   ["sikap", "sks.tab", "bendera", STAF.includes(peran)], // G45-706: pengelolaan sikap resmi (admin_sikap.js)
   // Gelombang 4 (pemilik 7 Nov 2026: /admin hanya admin dan super): tab untuk pengurus, kurator, dan wilayah tersedia di sini. Modul dan saringan peran sama dengan /admin.
   ["perkenalan", "apk.tab", "sambung", PERAN_TAB_G4.perkenalan.includes(peran)],
@@ -91,6 +92,7 @@ async function buka(tab) {
     return;
   }
   if (tab === "survei") { const { pasangSurveiAgregat } = await import("/survei_agregat.js"); if (S.tab === "survei") await pasangSurveiAgregat(p); return; }
+  if (tab === "redaksi") { await gaya("/media.css"); const { panelRedaksi } = await import("/admin_tulisan.js"); if (S.tab === "redaksi") panelRedaksi(p, saya); return; }
   if (tab === "sikap") { const { panelSikap } = await import("/admin_sikap.js"); if (S.tab === "sikap") panelSikap(p, saya); return; }
   try { S.daftar[tab] = await muat(tab); } catch (e) { if (e.name === "AbortError") return; p.innerHTML = galatHtml(e.kode || "umum"); return; }
   nanti(() => { isiPanel(); muatAntrean(); });

@@ -24,9 +24,9 @@ Rubrik: kabar, analisis, opini, penjelasan, cerita lapangan, wawancara. Opini se
 
 ## Data
 
-Migrasi baru `0057_media.sql`, idempoten, tanpa ALTER. Dijalankan pemilik di produksi.
+Migrasi baru `0076_media.sql`, idempoten, tanpa ALTER. Dijalankan pemilik di produksi.
 
-- `tulisan`: `id`, `slug` unik, `judul` (10 sampai 140), `ringkasan` (40 sampai 300), `rubrik`, `isi` (JSON blok, maks 60 KB), `topik`, `prov`, `kepentingan`, `bantuan_ai` (0/1), `status`, `versi`, `oleh`, `penyunting`, `terbit_pada`, `dibuat`, `diubah`.
+- `tulisan`: `id`, `slug` unik, `judul` (10 sampai 140), `ringkasan` (40 sampai 300), `rubrik`, `isi` (JSON blok, maks 60 KB), `topik`, `prov`, `kepentingan`, `bantuan_ai` (0/1), `status`, `versi`, `revisi` (naik tiap simpan isi; PATCH wajib membawa revisi yang dibaca, basi = 409), `oleh`, `penyunting`, `terbit_pada`, `dibuat`, `diubah`.
 - `tulisan_versi`: isi beku tiap kali dikirim atau diterbitkan; hanya bisa ditambah.
 - `tulisan_sumber`: judul, penerbit, url `https`, tanggal.
 - `tulisan_catatan`: catatan redaksi dan koreksi; hanya bisa ditambah.

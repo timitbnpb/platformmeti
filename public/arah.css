@@ -1,0 +1,13 @@
+/* Matriks dan panel rincian arah.js. */
+.ar-matriks td { vertical-align: top; }
+.ar-sel { font: inherit; color: var(--brand); background: none; border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; min-height: 32px; cursor: pointer; text-align: start; }
+.ar-sel:hover, .ar-sel:focus-visible { border-color: currentColor; }
+.ar-panel { width: min(560px, calc(100vw - 32px)); max-height: 85vh; border: 1px solid var(--line); border-radius: 14px; padding: 0; background: var(--paper); color: var(--ink); overscroll-behavior: contain; }
+.ar-panel::backdrop { background: rgb(0 0 0 / .5); }
+.ar-isi { padding: 20px; display: grid; gap: 10px; overflow-wrap: anywhere; }
+.ar-isi h3, .ar-isi h4, .ar-isi p, .ar-isi dl, .ar-isi ul { margin: 0; }
+.ar-isi dt { font-weight: 600; margin-top: 8px; }
+.ar-isi dd { margin: 0; }
+.ar-isi > button { justify-self: end; }
+.ar-saring, .ar-geser { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.ar-saring select, .ar-geser input { font: inherit; min-height: 36px; }

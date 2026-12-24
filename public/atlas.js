@@ -6,7 +6,7 @@ import { esc, ikon, nanti } from "/inti/umum.js";
 import { muatTeks, tt, num, tgl, tautan, seksi, catatan, sumber, tabel, saatBahasa } from "/info_kerangka.js";
 import { muatData, tampilGalat, ubinHtml } from "/analisis.js";
 import { geoProvinsi, jalurPerProvinsi, BATAS_ID } from "/inti/peta_indonesia.js";
-import { barisTampil, ringkas, kelasKuantil, kotakPeta, proyeksi, terdekat } from "/atlas_rumus.js";
+import { barisTampil, ringkas, kelasKuantil, kotakPeta, proyeksi, terdekat, provDari } from "/atlas_rumus.js";
 import "/inti/tip_grafik.js";
 
 const $ = (id) => document.getElementById(id);
@@ -31,7 +31,7 @@ function pergi(baru) {
 
 async function batasKab(prov) {
   if (!D.batas.includes(prov)) return null;
-  if (!BATAS.has(prov)) BATAS.set(prov, await fetch(`/geo/kab/${prov}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null));
+  if (!BATAS.has(prov)) BATAS.set(prov, await fetch(`/data/atlas/${prov}.json`).then((r) => (r.ok ? r.json() : null)).catch(() => null));
   return BATAS.get(prov);
 }
 
@@ -54,7 +54,9 @@ async function svgHtml(baris) {
     const tingkatProv = uk().tingkat.includes("prov");
     bentukIsi = bentuk.map(({ kode, d }) => (tingkatProv ? `<path class="inf-pv ${clsHtml(per.get(kode))}" d="${esc(d)}" ${atrHtml(per.get(kode))}/>` : `<path class="inf-pv inf-kx" d="${esc(d)}" data-kode="${esc(kode)}" data-tip="${esc(nama(kode))}" tabindex="0" role="button" aria-label="${esc(nama(kode))}"/>`)).join("") + (tingkatProv ? "" : baris.map(titikHtml).join(""));
   } else if (kabGeo) {
-    bentukIsi = jalurPerProvinsi(kabGeo, W, H, kotak, 0.4).filter((x) => per.has(x.kode)).map(({ kode, d }) => `<path class="inf-pv ${clsHtml(per.get(kode))}${st.kab === kode ? " on" : ""}" d="${esc(d)}" ${atrHtml(per.get(kode))}/>`).join("");
+    // eps 0: penipisan per cincin membuat celah di garis bersama. Kab/kota tanpa batas (pemekaran) tetap titik.
+    const jalur = jalurPerProvinsi(kabGeo, W, H, kotak, 0).filter((x) => per.has(x.kode) && x.d), berbatas = new Set(jalur.map((x) => x.kode));
+    bentukIsi = jalur.map(({ kode, d }) => `<path class="inf-pv ${clsHtml(per.get(kode))}${st.kab === kode ? " on" : ""}" d="${esc(d)}" ${atrHtml(per.get(kode))}/>`).join("") + baris.filter((r) => !berbatas.has(r.kode)).map(titikHtml).join("");
   } else {
     bentukIsi = bentuk.map(({ d }) => `<path class="atl-batas" d="${esc(d)}"/>`).join("") + baris.map(titikHtml).join("");
   }
@@ -85,22 +87,23 @@ async function gambar() {
   // ukuran khusus provinsi: judul memakai nilai provinsi. Proyek: cakupan kabupaten terlalu sebagian untuk disebut "tertinggi".
   if (prov && !st.kab && !u.tingkat.includes("kab") && r.v !== null) judul = tt("judul.prov", { ukuran: namaU, tempat, nilai: nilaiTeks(r.v) });
   if (prov?.v.proyek && (u.id === "proyek" || u.id === "mw_proyek")) judul = tt("judul.cakupan", { n: prov.proyek_berkab, total: prov.v.proyek, tempat: prov.nama });
-  const ket = [st.prov && !u.tingkat.includes("kab") ? tt("ket.hanya_prov") : "", tt("ket." + u.id), u.tingkat.includes("kab") && (st.prov || !u.tingkat.includes("prov")) && !D.batas.includes(st.prov) ? tt("ket.titik") : ""].filter(Boolean).join(" ");
   const sumberDaftar = [{ sumber: src.judul, url: src.url, tanggal: src.tanggal }, { sumber: tt("batas.sumber"), url: "https://www.geoboundaries.org/", tanggal: D.batas_tanggal }];
   const petaHtml = await svgHtml(baris);
   if (giliran !== urutGambar) return;
+  const adaTitik = petaHtml.includes('class="atl-titik');
+  const ket = [st.prov && !u.tingkat.includes("kab") ? tt("ket.hanya_prov") : "", tt("ket." + u.id), adaTitik ? tt(D.batas.includes(st.prov) ? "ket.sebagian" : "ket.titik") : ""].filter(Boolean).join(" ");
   $("isi").innerHTML = seksi({ id: "peta", ik: "peta", topik: namaU, judul, turunan: false, sub: tt("sub", { tempat, tingkat, n: terisi.length, total: baris.length }), isi: petaHtml + catatan(ket) + catatan(tt(D.batas.length ? "atribusi_batas" : "atribusi") + (src.lisensi ? ` ${namaU}: ${src.judul}, ${src.lisensi}.` : ` ${namaU}: ${src.judul}.`)) + sumber(sumberDaftar) })
     + seksi({ id: "h-tabel", ik: "tabel", topik: tt("tabel.topik"), judul: tt("tabel.judul", { ukuran: namaU, tempat }), turunan: false, sub: tt("tabel.sub", { tingkat, tanggal: tgl(src.tanggal) }), isi: `<div id="atl-tabel"></div>`, csv: true });
   const kolom = [
-    { k: "nama", label: tt("t.wilayah"), v: (x) => x.nama, f: (x) => tautan(hrefSt(x.kode.length === 2 ? { u: st.u, prov: x.kode } : { u: st.u, prov: x.kode.slice(0, 2), kab: x.kode }), x.nama) },
-    ...(!st.prov && tingkat === tt("t.kab") ? [{ k: "prov", label: tt("tabel.provinsi"), v: (x) => nama(x.kode.slice(0, 2)) }] : []),
+    { k: "nama", label: tt("t.wilayah"), v: (x) => x.nama, f: (x) => tautan(hrefSt(x.kode.length === 2 ? { u: st.u, prov: x.kode } : { u: st.u, prov: provDari(D, x.kode), kab: x.kode }), x.nama) },
+    ...(!st.prov && tingkat === tt("t.kab") ? [{ k: "prov", label: tt("tabel.provinsi"), v: (x) => nama(provDari(D, x.kode)) }] : []),
     { k: "v", label: u.satuan ? `${tt("t.nilai")} (${u.satuan})` : tt("t.nilai"), num: true, v: (x) => x.v, f: (x) => (x.v === null ? `<span class="atl-kosong">${esc(tt("kosong"))}</span>` : esc(num(x.v, u.desimal))) },
   ];
   tabel($("atl-tabel"), { kolom, baris, urut: { k: "v", arah: -1 }, per: 15, label: namaU });
   // CSV: seluruh baris berikut kode, satuan, sumber, dan tanggal periksa
   $("h-tabel").addEventListener("jm:csv", (e) => {
     e.detail.baris = [["kode", tt("t.wilayah"), tt("tabel.provinsi"), namaU, tt("csv.satuan"), tt("csv.sumber"), "sumber_url", "tanggal_periksa"],
-      ...baris.toSorted((a, z) => (z.v ?? -Infinity) - (a.v ?? -Infinity)).map((x) => { const s = x.asal?.[u.id] ?? src; return [x.kode, x.nama, nama(x.kode.slice(0, 2)), x.v ?? tt("kosong"), u.satuan, x.v === null ? "" : s.judul, x.v === null ? "" : new URL(s.url, location.origin).href, x.v === null ? "" : s.tanggal]; })];
+      ...baris.toSorted((a, z) => (z.v ?? -Infinity) - (a.v ?? -Infinity)).map((x) => { const s = x.asal?.[u.id] ?? src; return [x.kode, x.nama, nama(provDari(D, x.kode)), x.v ?? tt("kosong"), u.satuan, x.v === null ? "" : s.judul, x.v === null ? "" : new URL(s.url, location.origin).href, x.v === null ? "" : s.tanggal]; })];
   });
 }
 
@@ -111,9 +114,9 @@ function pasang() {
     const kode = [...$("daftar-wil").options].find((o) => o.value.toLowerCase() === e.target.value.trim().toLowerCase())?.dataset.kode;
     if (!kode) return;
     e.target.value = "";
-    pergi({ prov: kode.slice(0, 2), kab: kode.length === 4 ? kode : null });
+    pergi({ prov: provDari(D, kode), kab: kode.length === 4 ? kode : null });
   });
-  const keWil = (kode) => pergi({ prov: kode ? kode.slice(0, 2) : null, kab: kode.length === 4 ? kode : null });
+  const keWil = (kode) => pergi({ prov: kode ? provDari(D, kode) : null, kab: kode.length === 4 ? kode : null });
   const klikPeta = (e) => {
     let p = e.target.closest("#peta [data-kode]"), kode = p?.dataset.kode;
     const svg = e.detail ? e.target.closest("#peta .inf-peta svg") : null; // detail 0 = papan ketik: elemen terfokus sudah tepat
@@ -121,7 +124,7 @@ function pasang() {
       const titik = [...svg.querySelectorAll(".atl-titik")].map((el) => { const k = el.getBoundingClientRect(); return { el, x: k.x + k.width / 2, y: k.y + k.height / 2 }; });
       const t = terdekat(titik, e.clientX, e.clientY, 12);
       if (t) { p = t.el; kode = p.dataset.kode; }
-    } else if (svg && kode?.length === 4 && matchMedia("(max-width:600px)").matches) kode = kode.slice(0, 2); // 514 titik tak bisa disentuh satu-satu
+    } else if (svg && kode?.length === 4 && matchMedia("(max-width:600px)").matches) kode = provDari(D, kode); // 514 titik tak bisa disentuh satu-satu
     if (!p) return false;
     p.classList.add("on");
     keWil(kode);

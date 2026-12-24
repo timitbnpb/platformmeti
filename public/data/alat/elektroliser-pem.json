@@ -1,0 +1,534 @@
+{
+ "id": "elektroliser-pem",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Elektroliser PEM",
+  "en": "PEM electrolyser"
+ },
+ "apa": {
+  "id": "Mesin yang memakai listrik untuk memecah air menjadi gas hidrogen dan oksigen.",
+  "en": "A machine that uses electricity to split water into hydrogen and oxygen gas."
+ },
+ "guna": {
+  "id": "Mengubah listrik surya, angin, atau panas bumi menjadi hidrogen yang bisa disimpan untuk industri atau bahan bakar.",
+  "en": "Turns solar, wind or geothermal power into hydrogen that can be stored for industry or fuel."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Air dibersihkan dulu sampai sangat murni, lalu dipompa ke tumpukan sel.",
+    "en": "Water is purified and then pumped to the cell stack."
+   },
+   "sorot": [
+    "pengolah_air",
+    "pompa",
+    "pipa_air"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Penyearah mengubah listrik arus bolak-balik menjadi arus searah untuk tumpukan.",
+    "en": "The rectifier turns alternating current into direct current for the stack."
+   },
+   "sorot": [
+    "penyearah",
+    "busbar"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Di tiap sel, membran penghantar proton memisahkan sisi oksigen dan sisi hidrogen. Air pecah, proton menembus membran dan menjadi hidrogen.",
+    "en": "In each cell a proton conducting membrane separates the oxygen and hydrogen sides. Water splits, protons cross the membrane and become hydrogen."
+   },
+   "sorot": [
+    "membran",
+    "pelat_bipolar"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Campuran gas dan air keluar ke dua bejana pemisah.",
+    "en": "The gas and water mixtures leave for two separator vessels."
+   },
+   "sorot": [
+    "pemisah_hidrogen",
+    "pemisah_oksigen"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Hidrogen dikeringkan sebelum dikirim ke tangki atau pemakai; panas dibuang lewat penukar panas.",
+    "en": "Hydrogen is dried before going to storage or the user; heat leaves through the heat exchanger."
+   },
+   "sorot": [
+    "pengering",
+    "penukar_panas"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "pelat_bipolar",
+   "nama": {
+    "id": "Pelat bipolar",
+    "en": "Bipolar plates"
+   },
+   "ket": {
+    "id": "Pelat logam yang mengalirkan air, gas, dan arus di antara sel.",
+    "en": "Metal plates that carry water, gas and current between cells."
+   }
+  },
+  {
+   "kunci": "membran",
+   "nama": {
+    "id": "Membran dan elektrode",
+    "en": "Membrane and electrodes"
+   },
+   "ket": {
+    "id": "Lembaran polimer berlapis katalis tempat air dipecah.",
+    "en": "Catalyst coated polymer sheet where water is split."
+   }
+  },
+  {
+   "kunci": "pelat_ujung",
+   "nama": {
+    "id": "Pelat ujung",
+    "en": "End plates"
+   },
+   "ket": {
+    "id": "Pelat tebal yang menjepit tumpukan.",
+    "en": "Thick plates that clamp the stack."
+   }
+  },
+  {
+   "kunci": "batang_pengikat",
+   "nama": {
+    "id": "Batang pengikat",
+    "en": "Tie rods"
+   },
+   "ket": {
+    "id": "Menekan sel agar rapat dan tidak bocor.",
+    "en": "Compress the cells so they stay sealed."
+   }
+  },
+  {
+   "kunci": "busbar",
+   "nama": {
+    "id": "Rel arus",
+    "en": "Busbars"
+   },
+   "ket": {
+    "id": "Batang tembaga pembawa arus searah.",
+    "en": "Copper bars carrying direct current."
+   }
+  },
+  {
+   "kunci": "penyearah",
+   "nama": {
+    "id": "Penyearah",
+    "en": "Rectifier"
+   },
+   "ket": {
+    "id": "Lemari elektronik pengubah arus untuk tumpukan.",
+    "en": "Power electronics cabinet feeding the stack."
+   }
+  },
+  {
+   "kunci": "pemisah_hidrogen",
+   "nama": {
+    "id": "Pemisah hidrogen",
+    "en": "Hydrogen separator"
+   },
+   "ket": {
+    "id": "Memisahkan gas hidrogen dari air.",
+    "en": "Separates hydrogen gas from water."
+   }
+  },
+  {
+   "kunci": "pemisah_oksigen",
+   "nama": {
+    "id": "Pemisah oksigen",
+    "en": "Oxygen separator"
+   },
+   "ket": {
+    "id": "Memisahkan gas oksigen dari air yang dipakai lagi.",
+    "en": "Separates oxygen gas from the recirculating water."
+   }
+  },
+  {
+   "kunci": "pengering",
+   "nama": {
+    "id": "Pengering gas",
+    "en": "Gas dryer"
+   },
+   "ket": {
+    "id": "Dua tabung penyerap uap air yang bekerja bergantian.",
+    "en": "Two adsorber columns that take turns removing water vapour."
+   }
+  },
+  {
+   "kunci": "pengolah_air",
+   "nama": {
+    "id": "Pengolah air",
+    "en": "Water purification"
+   },
+   "ket": {
+    "id": "Saringan dan penukar ion untuk air umpan.",
+    "en": "Filters and ion exchange for the feed water."
+   }
+  },
+  {
+   "kunci": "pompa",
+   "nama": {
+    "id": "Pompa sirkulasi",
+    "en": "Circulation pump"
+   },
+   "ket": {
+    "id": "Memutar air melalui tumpukan.",
+    "en": "Circulates water through the stack."
+   }
+  },
+  {
+   "kunci": "penukar_panas",
+   "nama": {
+    "id": "Penukar panas",
+    "en": "Heat exchanger"
+   },
+   "ket": {
+    "id": "Menjaga suhu air sirkulasi.",
+    "en": "Holds the circulating water at temperature."
+   }
+  },
+  {
+   "kunci": "pipa_air",
+   "nama": {
+    "id": "Pipa air",
+    "en": "Water pipes"
+   },
+   "ket": {
+    "id": "Jalur air umpan dan sirkulasi.",
+    "en": "Feed and circulation water lines."
+   }
+  },
+  {
+   "kunci": "pipa_hidrogen",
+   "nama": {
+    "id": "Pipa hidrogen",
+    "en": "Hydrogen pipes"
+   },
+   "ket": {
+    "id": "Jalur gas hidrogen.",
+    "en": "Hydrogen gas line."
+   }
+  },
+  {
+   "kunci": "pipa_oksigen",
+   "nama": {
+    "id": "Pipa oksigen",
+    "en": "Oxygen pipes"
+   },
+   "ket": {
+    "id": "Jalur buang atau ambil oksigen.",
+    "en": "Oxygen vent or off-take line."
+   }
+  },
+  {
+   "kunci": "rangka",
+   "nama": {
+    "id": "Rangka skid",
+    "en": "Skid frame"
+   },
+   "ket": {
+    "id": "Alas baja agar unit bisa diangkut utuh.",
+    "en": "Steel base so the unit ships in one piece."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "PEM",
+    "en": "PEM"
+   },
+   "kelebihan": {
+    "id": "Naik dari beban minimum ke penuh dalam kurang dari 15 detik (Nel MC).",
+    "en": "Ramps from minimum to full load in under 15 seconds (Nel MC)."
+   },
+   "kekurangan": {
+    "id": "Modal sistem sekitar dua kali jenis alkali.",
+    "en": "System capital cost about twice that of alkaline."
+   },
+   "angka": {
+    "id": "55 kWh/kg H2 sistem; 40.000 jam (status DOE 2022)",
+    "en": "55 kWh/kg H2 system; 40,000 hours (DOE 2022 status)"
+   },
+   "sumber": [
+    "doe_pem",
+    "nel",
+    "doe_alk"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Alkali cair",
+    "en": "Liquid alkaline"
+   },
+   "kelebihan": {
+    "id": "Modal lebih rendah dan umur tumpukan lebih panjang.",
+    "en": "Lower capital cost and longer stack life."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "55 kWh/kg H2 sistem; 60.000 jam (status DOE 2022)",
+    "en": "55 kWh/kg H2 system; 60,000 hours (DOE 2022 status)"
+   },
+   "sumber": [
+    "doe_alk"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Listrik naik turun cepat, misalnya langsung dari surya atau angin",
+    "en": "Fast changing supply, for example direct solar or wind"
+   },
+   "jenis": {
+    "id": "PEM",
+    "en": "PEM"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Beban rata dan modal awal jadi pertimbangan utama",
+    "en": "Steady load where upfront cost matters most"
+   },
+   "jenis": {
+    "id": "Alkali cair",
+    "en": "Liquid alkaline"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Modul surya",
+    "en": "Solar PV module"
+   },
+   "id": "modul-surya"
+  },
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Turbin angin",
+    "en": "Wind turbine"
+   },
+   "id": "turbin-angin"
+  },
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Tangki hidrogen",
+    "en": "Hydrogen tank"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Sel bahan bakar atau pemakai industri",
+    "en": "Fuel cell or industrial user"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Nel",
+   "negara": "NO",
+   "org_id": "en_658261fe08",
+   "sumber": [
+    "nel"
+   ]
+  },
+  {
+   "nama": "Siemens Energy",
+   "negara": "DE",
+   "org_id": "en_a87d146e17",
+   "sumber": [
+    "siemens"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Contoh unit modular",
+    "en": "Example modular unit"
+   },
+   "nilai": {
+    "id": "Kelas 5 MW: 984 Nm³/jam (2.124 kg per hari), 30 barg, tapak 315 m²",
+    "en": "5 MW class: 984 Nm³/h (2,124 kg per day), 30 barg, 315 m² footprint"
+   },
+   "sumber": [
+    "nel"
+   ]
+  },
+  {
+   "label": {
+    "id": "Listrik yang dipakai unit itu",
+    "en": "Power used by that unit"
+   },
+   "nilai": {
+    "id": "56,8 kWh per kg H2 di tingkat sistem",
+    "en": "56.8 kWh per kg H2 at system level"
+   },
+   "sumber": [
+    "nel"
+   ]
+  },
+  {
+   "label": {
+    "id": "Air umpan",
+    "en": "Feed water"
+   },
+   "nilai": {
+    "id": "15,9 liter air layak minum per kg H2",
+    "en": "15.9 litres of potable water per kg H2"
+   },
+   "sumber": [
+    "nel"
+   ]
+  },
+  {
+   "label": {
+    "id": "Contoh pabrik besar",
+    "en": "Example large plant"
+   },
+   "nilai": {
+    "id": "Sekitar 110 MW, 2.000 kg H2 per jam, lahan 186 x 90 m",
+    "en": "About 110 MW, 2,000 kg H2 per hour, 186 x 90 m site"
+   },
+   "sumber": [
+    "siemens"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Modal sistem belum terpasang",
+    "en": "Uninstalled system capital cost"
+   },
+   "nilai": {
+    "id": "US$1.000 per kW (status 2022, asumsi produksi massal)",
+    "en": "US$1,000 per kW (2022 status, high volume manufacturing)"
+   },
+   "sumber": [
+    "doe_pem"
+   ]
+  }
+ ],
+ "standar": [
+  {
+   "kode": "ISO 22734-1:2025",
+   "ket": {
+    "id": "Keselamatan pembangkit hidrogen dengan elektrolisis air.",
+    "en": "Safety of hydrogen generators using water electrolysis."
+   },
+   "sumber": [
+    "iso22734"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur tumpukan sel",
+    "en": "Stack life"
+   },
+   "nilai": {
+    "id": "40.000 jam operasi (status 2022); sasaran 80.000 jam",
+    "en": "40,000 operating hours (2022 status); target 80,000"
+   },
+   "sumber": [
+    "doe_pem"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Hidrogen mudah menyala pada rentang campuran yang lebar dan apinya hampir tak terlihat, jadi perlu ventilasi, detektor bocor, dan detektor api.",
+    "en": "Hydrogen ignites over a wide range of mixtures and burns with a nearly invisible flame, so ventilation, leak detection and flame detectors are needed."
+   },
+   "sumber": [
+    "doe_h2"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "doe_pem": {
+   "judul": {"id": "US DOE, sasaran teknis elektrolisis PEM", "en": "US DOE, technical targets for PEM electrolysis"},
+   "url": "https://www.energy.gov/eere/fuelcells/technical-targets-proton-exchange-membrane-electrolysis",
+   "tanggal": "2026-05-29",
+   "diakses": "2026-12-25"
+  },
+  "doe_alk": {
+   "judul": {"id": "US DOE, sasaran teknis elektrolisis alkali cair", "en": "US DOE, technical targets for liquid alkaline electrolysis"},
+   "url": "https://www.energy.gov/cmei/fuels/technical-targets-liquid-alkaline-electrolysis",
+   "diakses": "2026-12-25"
+  },
+  "doe_h2": {
+   "judul": {"id": "US DOE, pemakaian hidrogen yang aman", "en": "US DOE, safe use of hydrogen"},
+   "url": "https://www.energy.gov/eere/fuelcells/safe-use-hydrogen",
+   "diakses": "2026-12-25"
+  },
+  "nel": {
+   "judul": {"id": "Nel, lembar data MC Series Modular Plants", "en": "Nel, MC Series Modular Plants datasheet"},
+   "url": "https://nelhydrogen.com/wp-content/uploads/2025/10/MC-Series-Modular-Plants-PD-0600-0145-Rev-A-1.pdf",
+   "tanggal": "2025-10",
+   "diakses": "2026-12-25"
+  },
+  "siemens": {
+   "judul": {"id": "Siemens Energy, lembar fakta pabrik Elyzer 100 MW", "en": "Siemens Energy, Elyzer 100 MW plant factsheet"},
+   "url": "https://assets.siemens-energy.com/dam/ea4fa194-2ce8-4645-bdea-b35300798c29/Electrolyzer-Factsheet-Elyzer-plant-100MW-pdf_Original%20file.pdf",
+   "tanggal": "2025",
+   "diakses": "2026-12-25"
+  },
+  "iso22734": {
+   "judul": "European Hydrogen Observatory, ISO 22734-1:2025",
+   "url": "https://observatory.clean-hydrogen.europa.eu/hydrogen-landscape/policies-and-standards/codes-and-standards/code-and-standard/iso-22734-12025",
+   "tanggal": "2025",
+   "diakses": "2026-12-25"
+  }
+ }
+}

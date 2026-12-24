@@ -160,7 +160,7 @@ function gambarIsi() {
   ex.querySelector(".jm-ex-ey").lastChild.textContent = t("reg.ex.ey." + S.tampil);
   ex.querySelector(".jm-ex-j").innerHTML = hlHtml("reg.ex.j", angka(rows.length), { total: angka(D.baris.length) });
   ex.querySelector(".jm-ex-sub").textContent = t("reg.ex.sub." + S.tampil);
-  ex.querySelector("[data-jm-aksi=csv]")?.toggleAttribute("hidden", tl);
+  ex.querySelectorAll("[data-jm-aksi=csv], [data-jm-aksi=xlsx]").forEach((b) => b.toggleAttribute("hidden", tl));
   (S.tampil === "linimasa" ? gambarLinimasa : gambarDaftar)(rows);
 }
 

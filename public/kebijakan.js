@@ -152,5 +152,8 @@ async function gambar() {
   $("isi").replaceChildren();
   await gambar();
   saatBahasa(() => gambar());
+  /* skenario, praktik luar negeri, dan celah target (P7, P9, P20): di atas metode; modulnya menggambar ulang sendiri saat bahasa berganti */
+  $("s-metode").insertAdjacentHTML("beforebegin", `<div id="s-arah"></div>`);
+  import("/arah.js").then((x) => x.saatDekat($("s-arah"), x.pasangKebijakan, ["celah", "skenario", "praktik"])).catch((e) => console.error(e));
   if (location.hash && !/^#(pantau|matriks)$/.test(location.hash)) $(location.hash.slice(1))?.scrollIntoView();
 })();

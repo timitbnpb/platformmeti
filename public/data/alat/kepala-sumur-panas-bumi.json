@@ -1,0 +1,517 @@
+{
+ "id": "kepala-sumur-panas-bumi",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Kepala sumur panas bumi",
+  "en": "Geothermal wellhead"
+ },
+ "apa": {
+  "id": "Susunan katup dan sambungan di mulut sumur untuk membuka, mengatur, dan menutup aliran uap dari dalam bumi.",
+  "en": "A stack of valves and fittings at the top of a well that opens, throttles and shuts the steam coming from underground."
+ },
+ "guna": {
+  "id": "Dipakai di tiap sumur produksi dan sumur injeksi PLTP. Posisinya sebelum pemisah uap.",
+  "en": "Used on every production and injection well of a geothermal plant. It sits ahead of the steam separator."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Fluida panas naik lewat pipa selubung yang disemen di dalam sumur.",
+    "en": "Hot fluid rises through the casing cemented into the well."
+   },
+   "sorot": [
+    "pipa_selubung",
+    "kepala_selubung"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sambungan ekspansi memberi ruang saat pipa memuai karena panas.",
+    "en": "The expansion spool lets the casing grow as it heats."
+   },
+   "sorot": [
+    "spul_ekspansi"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Katup induk menutup sumur. Katup operasi di atasnya dipakai sehari-hari.",
+    "en": "The master valve shuts in the well. The operating valve above it is used day to day."
+   },
+   "sorot": [
+    "katup_induk",
+    "katup_operasi"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Aliran belok di sambungan T, lalu katup kendali mengatur debit sesuai kebutuhan pembangkit.",
+    "en": "Flow turns at the tee, then the control valve meters it to what the plant needs."
+   },
+   "sorot": [
+    "sambungan_t",
+    "katup_kendali",
+    "pipa_alir"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Saat sumur tidak dipakai, aliran kecil dibuang lewat peredam supaya kepala sumur tetap panas.",
+    "en": "When the well is idle, a small flow bleeds to a muffler to keep the wellhead hot."
+   },
+   "sorot": [
+    "pipa_pintas",
+    "peredam_uap"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "bak_sumur",
+   "nama": {
+    "id": "Bak sumur",
+    "en": "Cellar"
+   },
+   "ket": {
+    "id": "Lubang beton di sekeliling mulut sumur.",
+    "en": "Concrete pit around the well mouth."
+   }
+  },
+  {
+   "kunci": "pipa_selubung",
+   "nama": {
+    "id": "Pipa selubung",
+    "en": "Casing"
+   },
+   "ket": {
+    "id": "Pipa baja berlapis yang disemen ke batuan.",
+    "en": "Nested steel pipes cemented to the rock."
+   }
+  },
+  {
+   "kunci": "kepala_selubung",
+   "nama": {
+    "id": "Kepala selubung",
+    "en": "Casing head"
+   },
+   "ket": {
+    "id": "Dudukan seluruh susunan di atas pipa selubung.",
+    "en": "Base of the stack on top of the casing."
+   }
+  },
+  {
+   "kunci": "katup_samping",
+   "nama": {
+    "id": "Katup samping",
+    "en": "Side outlet valves"
+   },
+   "ket": {
+    "id": "Untuk menguji ruang antarpipa dan mematikan sumur.",
+    "en": "For testing the annulus and killing the well."
+   }
+  },
+  {
+   "kunci": "spul_ekspansi",
+   "nama": {
+    "id": "Sambungan ekspansi",
+    "en": "Expansion spool"
+   },
+   "ket": {
+    "id": "Memberi ruang muai pipa.",
+    "en": "Takes up casing expansion."
+   }
+  },
+  {
+   "kunci": "katup_induk",
+   "nama": {
+    "id": "Katup induk",
+    "en": "Master valve"
+   },
+   "ket": {
+    "id": "Penutup utama sumur.",
+    "en": "The main shut-off of the well."
+   }
+  },
+  {
+   "kunci": "katup_operasi",
+   "nama": {
+    "id": "Katup operasi",
+    "en": "Operating valve"
+   },
+   "ket": {
+    "id": "Dibuka dan ditutup sehari-hari supaya katup induk awet.",
+    "en": "Used routinely to spare the master valve."
+   }
+  },
+  {
+   "kunci": "sambungan_t",
+   "nama": {
+    "id": "Sambungan T",
+    "en": "Tee"
+   },
+   "ket": {
+    "id": "Membelokkan aliran ke pipa produksi.",
+    "en": "Turns the flow into the flowline."
+   }
+  },
+  {
+   "kunci": "katup_atas",
+   "nama": {
+    "id": "Katup atas",
+    "en": "Top valve"
+   },
+   "ket": {
+    "id": "Jalan alat ukur masuk ke sumur.",
+    "en": "Access for logging tools."
+   }
+  },
+  {
+   "kunci": "manometer",
+   "nama": {
+    "id": "Manometer",
+    "en": "Pressure gauge"
+   },
+   "ket": {
+    "id": "Menunjukkan tekanan kepala sumur.",
+    "en": "Shows wellhead pressure."
+   }
+  },
+  {
+   "kunci": "katup_kendali",
+   "nama": {
+    "id": "Katup kendali",
+    "en": "Control valve"
+   },
+   "ket": {
+    "id": "Mengatur debit.",
+    "en": "Meters the flow."
+   }
+  },
+  {
+   "kunci": "pipa_pintas",
+   "nama": {
+    "id": "Pipa pintas",
+    "en": "Bypass"
+   },
+   "ket": {
+    "id": "Aliran kecil melewati katup yang tertutup.",
+    "en": "A small flow around closed valves."
+   }
+  },
+  {
+   "kunci": "pipa_alir",
+   "nama": {
+    "id": "Pipa produksi",
+    "en": "Flowline"
+   },
+   "ket": {
+    "id": "Membawa uap dan air ke pemisah.",
+    "en": "Carries steam and water to the separator."
+   }
+  },
+  {
+   "kunci": "peredam_uap",
+   "nama": {
+    "id": "Peredam",
+    "en": "Muffler"
+   },
+   "ket": {
+    "id": "Meredam suara dan menampung buangan.",
+    "en": "Quietens and takes the bleed flow."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Konvensional dengan flensa",
+    "en": "Conventional flanged"
+   },
+   "kelebihan": {
+    "id": "Disusun dari bagian terpisah yang bisa diganti.",
+    "en": "Built from separate parts that can be replaced."
+   },
+   "kekurangan": {
+    "id": "Lebih tinggi dan banyak sambungan.",
+    "en": "Taller, with many joints."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "slb"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kompak",
+    "en": "Compact"
+   },
+   "kelebihan": {
+    "id": "Lebih pendek, bisa menekan biaya pengeboran dan konstruksi.",
+    "en": "Shorter, can lower drilling and construction cost."
+   },
+   "kekurangan": {
+    "id": "Rancangan khusus satu pemasok.",
+    "en": "A design specific to its supplier."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "slb"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Sumur suhu rendah berpompa",
+    "en": "Pumped low-temperature well"
+   },
+   "kelebihan": {
+    "id": "Susunannya sederhana. Pompa dipasang di kepala selubung.",
+    "en": "Simple assembly. The pump sits on the casing head."
+   },
+   "kekurangan": {
+    "id": "Perlu pompa karena sumur jarang menyembur sendiri.",
+    "en": "Needs pumping as such wells rarely flow on their own."
+   },
+   "angka": {
+    "id": "Sumur artesis sampai 15 sampai 25 bar (Islandia)",
+    "en": "Artesian wells up to 15 to 25 bar (Iceland)"
+   },
+   "sumber": [
+    "unu"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Sumur uap atau air bersuhu tinggi",
+    "en": "High-temperature steam or water well"
+   },
+   "jenis": {
+    "id": "Kepala sumur dengan katup induk",
+    "en": "Wellhead with a master valve"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Ruang terbatas, ingin biaya konstruksi rendah",
+    "en": "Tight space, lower construction cost"
+   },
+   "jenis": {
+    "id": "Kompak",
+    "en": "Compact"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Sumur suhu rendah yang dipompa",
+    "en": "Pumped low-temperature well"
+   },
+   "jenis": {
+    "id": "Susunan sederhana dengan pompa",
+    "en": "Simple assembly with a pump"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Sumur panas bumi",
+    "en": "Geothermal well"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Pemisah uap",
+    "en": "Steam separator"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Turbin uap",
+    "en": "Steam turbine"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "SLB",
+   "negara": "US",
+   "org_id": "en_ab0a9744bd",
+   "sumber": [
+    "slb"
+   ]
+  },
+  {
+   "nama": "Hartmann Valves",
+   "negara": "DE",
+   "sumber": [
+    "hartmann"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Batas suhu rancangan (Hartmann)",
+    "en": "Design temperature limit (Hartmann)"
+   },
+   "nilai": {
+    "id": "Sampai 400 °C",
+    "en": "Up to 400 °C"
+   },
+   "sumber": [
+    "hartmann"
+   ]
+  },
+  {
+   "label": {
+    "id": "Batas tekanan rancangan (Hartmann)",
+    "en": "Design pressure limit (Hartmann)"
+   },
+   "nilai": {
+    "id": "Sampai 10.000 psi",
+    "en": "Up to 10,000 psi"
+   },
+   "sumber": [
+    "hartmann"
+   ]
+  },
+  {
+   "label": {
+    "id": "Ukuran dan berat",
+    "en": "Size and weight"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga kepala sumur",
+    "en": "Price of a wellhead"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Biaya terpasang PLTP, rata-rata dunia",
+    "en": "Installed cost of geothermal power, world average"
+   },
+   "nilai": {
+    "id": "US$4.015 per kW (proyek 2024), untuk seluruh pembangkit",
+    "en": "US$4,015 per kW (2024 projects), for the whole plant"
+   },
+   "sumber": [
+    "irena"
+   ]
+  }
+ ],
+ "standar": [
+  {
+   "kode": "API 6A",
+   "ket": {
+    "id": "Standar peralatan kepala sumur dari industri migas, juga dipakai pemasok panas bumi.",
+    "en": "Oil and gas standard for wellhead equipment, also used by geothermal suppliers."
+   },
+   "sumber": [
+    "hartmann"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": {
+    "id": "Sumur umur 20 sampai 40 tahun bisa perlu kepala sumur diganti penuh (pengalaman Islandia)",
+    "en": "Wells 20 to 40 years old may need the whole wellhead replaced (Icelandic experience)"
+   },
+   "sumber": [
+    "unu"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": {
+    "id": "Periksa mata tiap minggu, isi ulang paking katup, lumasi roda putar",
+    "en": "Weekly visual check, repacking of valve seals, lubrication of handwheels"
+   },
+   "sumber": [
+    "unu"
+   ]
+  },
+  {
+   "label": {
+    "id": "Yang sering rusak",
+    "en": "Common failures"
+   },
+   "nilai": {
+    "id": "Bocor pada flensa, tangkai katup, dan katup kecil di samping",
+    "en": "Leaks at flanges, valve stems and the small side valves"
+   },
+   "sumber": [
+    "unu"
+   ]
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Gas H2S dan CO2 bisa berkumpul di bak sumur",
+    "en": "H2S and CO2 gas can collect in the cellar"
+   },
+   "sumber": [
+    "unu"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "unu": {
+   "judul": "S. Thorhallsson, Geothermal well operation and maintenance (UNU-GTP)",
+   "url": "https://orkustofnun.is/gogn/unu-gtp-report/UNU-GTP-2003-01-13.pdf",
+   "diakses": "2026-12-25"
+  },
+  "slb": {
+   "judul": "SLB, Geothermal wellhead systems",
+   "url": "https://www.slb.com/products-and-services/scaling-new-energy-systems/geothermal/geothermal-field-development/geothermal-well-construction/geothermal-wellhead-system",
+   "tanggal": "2022-10-22",
+   "diakses": "2026-12-25"
+  },
+  "hartmann": {
+   "judul": "Hartmann Valves, Wellheads for Geothermal Energy",
+   "url": "https://www.hartmann-valves.com/wp-content/uploads/2024/02/Hartmann_Flyer_Wellheads_for_Geothermal_Energy.pdf",
+   "diakses": "2026-12-25"
+  },
+  "irena": {
+   "judul": "IRENA, Renewable Power Generation Costs in 2024",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf",
+   "diakses": "2026-12-25"
+  }
+ }
+}

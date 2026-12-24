@@ -1,0 +1,1216 @@
+{
+ "diperiksa": "2026-12-25",
+ "sumber": {
+  "potensi": {
+   "judul": "CNBC Indonesia, 10 Desember 2026: potensi EBT per jenis",
+   "url": "https://cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "irena": {
+   "judul": "IRENASTAT Renewable Energy Statistics 2026, Indonesia",
+   "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "ruptl": {
+   "judul": "Kementerian ESDM, siaran pers RUPTL PLN 2025-2034, 26 Mei 2025",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "ruptlp": {
+   "judul": "RUPTL PT PLN (Persero) 2025-2034",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "rukn60": {
+   "judul": "Permen ESDM 10/2025 (peta jalan transisi energi ketenagalistrikan), lampiran hal. 11-12: kapasitas 2060",
+   "url": "https://peraturan.bpk.go.id/Download/379115/permen-esdm-no-10-tahun-2025.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "rukn": {
+   "judul": "RUKN, Kepmen ESDM 85.K/TL.01/MEM.L/2025",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/28dd4-rukn.pdf",
+   "tanggal_periksa": "2026-11-07"
+  },
+  "revisi": {
+   "judul": "ANTARA, 9 Juni 2026: RUPTL akan direvisi untuk PLTS 100 GW",
+   "url": "https://www.antaranews.com/berita/5600285/kementerian-esdm-akan-revisi-ruptl-pln-untuk-dukung-plts-100-gw",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "ember": {
+   "judul": "Ember, 25 November 2026: tata kelola untuk PLTS 100 GWp",
+   "url": "https://ember-energy.org/latest-insights/governance-reforms-can-accelerate-the-deployment-of-indonesias-100-gwp-solar-target/",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "emberdata": {
+   "judul": "Ember Yearly Electricity Data (porsi pembangkitan terbarukan)",
+   "url": "https://ember-energy.org/data/yearly-electricity-data/",
+   "tanggal_periksa": "2026-11-07"
+  },
+  "owid": {
+   "judul": "Our World in Data, energy-data",
+   "url": "https://github.com/owid/energy-data",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "esmap": {
+   "judul": "ESMAP, data pengeboran panas bumi (2012)",
+   "url": "https://esmap.org/sites/esmap.org/files/Harding_Drilling%20data_%28Day%203%29.pdf",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "kayan": {
+   "judul": "Enerdata: pembangunan PLTA 14 GW di Kalimantan",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/indonesia-launches-construction-14-gw-hydro-project-borneo.html",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "angin": {
+   "judul": "Roadmap Onshore Wind Energy Development in Indonesia v5.0 (ETP)",
+   "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2024/09/20240919-Roadmap-Onshore-Wind-Energy-v5.0-EN.pdf",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "etanol": {
+   "judul": "Kontan: peta jalan bioetanol E10",
+   "url": "https://industri.kontan.co.id/news/kementerian-esdm-siapkan-roadmap-mandatori-bioetanol-e10-pada-2027",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "nepio": {
+   "judul": "Katadata: aturan lembaga NEPIO belum disahkan",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6ae089077b2af/pltn-terus-dibicarakan-mengapa-aturan-lembaga-nepio-tak-kunjung-disahkan",
+   "tanggal_periksa": "2026-11-08"
+  },
+  "ken": {
+   "judul": "PP 40/2025 tentang Kebijakan Energi Nasional",
+   "url": "https://peraturan.bpk.go.id/Details/328789",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "pp33": {
+   "judul": "PP 33/2023 tentang Konservasi Energi",
+   "url": "https://peraturan.bpk.go.id/Details/252083",
+   "tanggal_periksa": "2026-11-11"
+  },
+  "p112": {
+   "judul": "Perpres 112/2022",
+   "url": "https://peraturan.bpk.go.id/Details/225308",
+   "tanggal_periksa": "2026-11-11"
+  },
+  "pm10": {
+   "judul": "Permen ESDM 10/2025, peta jalan transisi energi sektor ketenagalistrikan",
+   "url": "https://peraturan.bpk.go.id/Details/317729",
+   "tanggal_periksa": "2026-11-11"
+  },
+  "pm2": {
+   "judul": "Permen ESDM 2/2024, PLTS atap",
+   "url": "https://jdih.esdm.go.id/dokumen/view?id=2428",
+   "tanggal_periksa": "2026-11-11"
+  },
+  "tkbi": {
+   "judul": "OJK, Taksonomi untuk Keuangan Berkelanjutan Indonesia versi 3",
+   "url": "https://ojk.go.id/id/Publikasi/Roadmap-dan-Pedoman/Sektor-Jasa-Keuangan/Keuangan-Berkelanjutan/Pages/TKBI-Versi-3-2026.aspx",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "jetp": {
+   "judul": "JETP CIPP 2023, ringkasan eksekutif",
+   "url": "https://jetp-id.org/storage/executive-summary-jetp-cipp-2023",
+   "tanggal_periksa": "2026-11-07"
+  },
+  "vn": {
+   "judul": "Norton Rose Fulbright: Decree 57/2025 Vietnam",
+   "url": "https://www.nortonrosefulbright.com/en-hk/insights/publications/2025/05/decree-57-2025-key-features-and-impact-on-direct-power-purchase-agreements-in-vietnam",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "my1": {
+   "judul": "Chambers: pedoman CRESS Malaysia, 11 Desember 2024",
+   "url": "https://chambers.com/articles/third-party-access-to-the-electricity-grid-the-release-of-cress-guidelines",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "my2": {
+   "judul": "pv magazine, 21 September 2026: biaya jaringan tetap CRESS",
+   "url": "https://www.pv-magazine.com/2026/09/21/malaysia-sets-fixed-grid-charge-10-year-contracts-for-corporate-solar/",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "in1": {
+   "judul": "pv magazine, 6 April 2023: India melelang 50 GW per tahun",
+   "url": "http://www.pv-magazine.com/2023/04/06/india-to-annually-tender-50-gw-of-renewables-over-next-5-years/",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "in2": {
+   "judul": "pv magazine, 14 Januari 2026: India memasang 37,9 GW surya pada 2025",
+   "url": "https://www.pv-magazine.com/2026/01/14/india-deploys-37-9-gw-of-solar-in-2025/",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "ph": {
+   "judul": "pv magazine, 10 November 2025: lelang hijau Filipina ke-4",
+   "url": "http://www.pv-magazine.com/2025/11/10/philippines-increases-allocation-under-fourth-energy-auction/",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "au": {
+   "judul": "Australian Energy Council, 30 November 2023: Capacity Investment Scheme",
+   "url": "https://www.energycouncil.com.au/analysis/expanded-national-cis-what-are-the-pros-and-cons",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "br": {
+   "judul": "EIA, 26 September 2025: pembangkit tersebar Brasil",
+   "url": "https://www.eia.gov/todayinenergy/detail.php?id=66184",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "de": {
+   "judul": "Bundesnetzagentur: aturan perangkat surya colok",
+   "url": "https://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/ErneuerbareEnergien/Solaranlagen/Balkon_table.html",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "vn2": {
+   "judul": "Norton Rose Fulbright, Juli 2026: Decree 243/2026 memperluas DPPA Vietnam",
+   "url": "https://www.nortonrosefulbright.com/en/insights/publications/2026/07/vietnam-expands-its-dppa-framework",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "in3": {
+   "judul": "Outlook Business, 27 Januari 2026: India menghentikan target lelang tahunan",
+   "url": "https://www.outlookbusiness.com/planet/industry/india-halts-annual-clean-energy-tender-targets-project-backlog",
+   "tanggal_periksa": "2026-12-25"
+  }
+ },
+ "potensi": [
+  {
+   "tek": "surya",
+   "potensi": {
+    "n": 3294,
+    "s": [
+     "potensi"
+    ]
+   },
+   "pasang": {
+    "n": 1.49,
+    "s": [
+     "irena"
+    ]
+   },
+   "r2034": {
+    "n": 17.1,
+    "s": [
+     "ruptl"
+    ]
+   },
+   "r2060": {
+    "n": 108.7,
+    "s": [
+     "rukn60"
+    ]
+   },
+   "kendala": {
+    "id": "Kelebihan daya PLTS atap yang masuk ke jaringan tidak dikreditkan sejak 2024.",
+    "en": "Surplus rooftop power exported to the grid has earned no credit since 2024.",
+    "s": [
+     "ember"
+    ]
+   }
+  },
+  {
+   "tek": "angin",
+   "potensi": {
+    "n": 155,
+    "s": [
+     "potensi"
+    ]
+   },
+   "pasang": {
+    "n": 0.15,
+    "s": [
+     "irena"
+    ]
+   },
+   "r2034": {
+    "n": 7.2,
+    "s": [
+     "ruptl"
+    ]
+   },
+   "r2060": {
+    "n": 73.5,
+    "s": [
+     "rukn60"
+    ]
+   },
+   "kendala": {
+    "id": "Di proyek Sidrap pelabuhan harus dimodifikasi karena kapasitas bongkar dan simpan tidak cukup.",
+    "en": "At Sidrap the port had to be modified because offloading and storage capacity fell short.",
+    "s": [
+     "angin"
+    ]
+   }
+  },
+  {
+   "tek": "hidro",
+   "potensi": {
+    "n": 95,
+    "s": [
+     "potensi"
+    ]
+   },
+   "pasang": {
+    "n": 7.59,
+    "s": [
+     "irena"
+    ]
+   },
+   "r2034": {
+    "n": 11.7,
+    "s": [
+     "ruptl"
+    ]
+   },
+   "r2060": {
+    "n": 70.5,
+    "s": [
+     "rukn60"
+    ]
+   },
+   "kendala": {
+    "id": "Proyek besar di Kalimantan Utara (rencana hingga 14 GW) kehilangan mitra besar; penutupan pembiayaannya belum ditemukan.",
+    "en": "A large North Kalimantan scheme (planned up to 14 GW) lost major partners; its financial close has not been found.",
+    "s": [
+     "kayan"
+    ]
+   }
+  },
+  {
+   "tek": "panas-bumi",
+   "potensi": {
+    "n": 24,
+    "s": [
+     "potensi"
+    ]
+   },
+   "pasang": {
+    "n": 2.74,
+    "s": [
+     "irena"
+    ]
+   },
+   "r2034": {
+    "n": 5.2,
+    "s": [
+     "ruptl"
+    ]
+   },
+   "r2060": {
+    "n": 22.7,
+    "s": [
+     "rukn60"
+    ]
+   },
+   "kendala": {
+    "id": "Risiko pengeboran: tingkat sukses sumur eksplorasi 59 persen.",
+    "en": "Drilling risk: exploration wells succeed 59 percent of the time.",
+    "s": [
+     "esmap"
+    ]
+   }
+  },
+  {
+   "tek": "bioenergi",
+   "potensi": {
+    "n": 57,
+    "s": [
+     "potensi"
+    ]
+   },
+   "pasang": {
+    "n": 3.18,
+    "s": [
+     "irena"
+    ]
+   },
+   "r2034": {
+    "n": 0.9,
+    "s": [
+     "ruptl"
+    ]
+   },
+   "r2060": {
+    "n": 4.5,
+    "s": [
+     "rukn60"
+    ]
+   },
+   "kendala": {
+    "id": "Pasokan etanol bahan bakar sekitar 70.500 kl, kebutuhan awal E10 400 sampai 500 ribu kl.",
+    "en": "Fuel ethanol supply is about 70,500 kl against an initial E10 need of 400 to 500 thousand kl.",
+    "s": [
+     "etanol"
+    ]
+   }
+  },
+  {
+   "tek": "energi-laut",
+   "potensi": {
+    "n": 63,
+    "s": [
+     "potensi"
+    ]
+   },
+   "pasang": null,
+   "r2034": null,
+   "r2060": {
+    "n": 1.4,
+    "s": [
+     "rukn60"
+    ]
+   },
+   "kendala": null
+  },
+  {
+   "tek": "nuklir",
+   "potensi": null,
+   "pasang": null,
+   "r2034": {
+    "n": 0.5,
+    "s": [
+     "ruptlp"
+    ]
+   },
+   "r2060": {
+    "n": 35,
+    "s": [
+     "rukn60"
+    ]
+   },
+   "kendala": {
+    "id": "Aturan pembentukan organisasi pelaksana program nuklir (NEPIO) belum disahkan menurut laporan yang diperiksa.",
+    "en": "The rule creating the nuclear programme body (NEPIO) was not yet issued in the report checked.",
+    "s": [
+     "nepio"
+    ]
+   }
+  }
+ ],
+ "beda": {
+  "id": "Sumber bisa berbeda definisi dan tanggal: panas bumi ditulis 23 GW pada siaran ESDM lama dan 24 GW pada artikel 2026. RUPTL sedang direvisi untuk memuat PLTS 100 GW, sehingga kolom 2034 bisa berubah.",
+  "en": "Sources can differ in definition and date: geothermal appears as 23 GW in older ministry material and 24 GW in a 2026 article. RUPTL is being revised to add the 100 GW solar programme, so the 2034 column may change."
+ },
+ "skenario": [
+  {
+   "id": "ken",
+   "nama": {
+    "id": "KEN (PP 40/2025)",
+    "en": "National Energy Policy (PP 40/2025)"
+   },
+   "jenis": "primer",
+   "label": {
+    "id": "Bauran energi primer",
+    "en": "Primary energy mix"
+   },
+   "nilai": {
+    "2030": "19-23%",
+    "2040": "36-40%",
+    "2060": "70-72%"
+   },
+   "s": [
+    "ken"
+   ],
+   "catatan": {
+    "id": "Bauran energi baru dan terbarukan, termasuk nuklir.",
+    "en": "New and renewable energy share, nuclear included."
+   }
+  },
+  {
+   "id": "rukn",
+   "nama": {
+    "id": "RUKN 2025",
+    "en": "RUKN 2025"
+   },
+   "jenis": "listrik",
+   "label": {
+    "id": "Porsi di produksi listrik",
+    "en": "Share of power generation"
+   },
+   "nilai": {
+    "2030": "21%",
+    "2034": {
+     "id": "29,4%",
+     "en": "29.4%"
+    }
+   },
+   "s": [
+    "rukn"
+   ],
+   "catatan": {
+    "id": "Rencana ketenagalistrikan nasional.",
+    "en": "National electricity plan."
+   }
+  },
+  {
+   "id": "ruptl",
+   "nama": {
+    "id": "RUPTL PLN 2025-2034",
+    "en": "PLN RUPTL 2025-2034"
+   },
+   "jenis": "listrik",
+   "label": {
+    "id": "Porsi di pembangkitan",
+    "en": "Share of generation"
+   },
+   "nilai": {
+    "2034": {
+     "id": "34,3%",
+     "en": "34.3%"
+    }
+   },
+   "s": [
+    "ruptlp"
+   ],
+   "catatan": {
+    "id": "Rencana pengadaan PLN; sedang direvisi.",
+    "en": "PLN procurement plan; under revision."
+   }
+  },
+  {
+   "id": "jetp",
+   "nama": {
+    "id": "JETP CIPP 2023",
+    "en": "JETP CIPP 2023"
+   },
+   "jenis": "listrik",
+   "label": {
+    "id": "Porsi di pembangkitan",
+    "en": "Share of generation"
+   },
+   "nilai": {
+    "2030": "44%"
+   },
+   "s": [
+    "jetp"
+   ],
+   "catatan": {
+    "id": "Rencana kemitraan internasional, hanya sistem on-grid menurut cakupannya.",
+    "en": "International partnership plan; its scope covers on-grid systems."
+   }
+  },
+  {
+   "id": "ndc",
+   "nama": {
+    "id": "NDC 2022",
+    "en": "NDC 2022"
+   },
+   "jenis": "emisi",
+   "label": {
+    "id": "Penurunan emisi GRK",
+    "en": "GHG emission cut"
+   },
+   "nilai": {
+    "2030": {
+     "id": "31,89-43,2%",
+     "en": "31.89-43.2%"
+    }
+   },
+   "s": [
+    "rukn"
+   ],
+   "catatan": {
+    "id": "Seluruh sektor, bukan hanya energi: sendiri sampai dengan dukungan luar.",
+    "en": "All sectors, not energy alone: unconditional to conditional."
+   }
+  }
+ ],
+ "penggeser": {
+  "awal_gw": 15.18,
+  "awal_tahun": 2025,
+  "akhir_tahun": 2034,
+  "sasaran_gw": 56.42,
+  "historis": 0.66,
+  "butuh": 4.58,
+  "s": [
+   "irena",
+   "ruptlp"
+  ]
+ },
+ "praktik": [
+  {
+   "id": "dppa",
+   "negara": {
+    "id": "Vietnam",
+    "en": "Vietnam"
+   },
+   "nama": {
+    "id": "Jual beli listrik langsung pembangkit ke pelanggan besar (DPPA)",
+    "en": "Direct power purchase agreements (DPPA)"
+   },
+   "isi": {
+    "id": "Decree 57/2025 (3 Maret 2025), diubah Decree 243/2026 (26 Juni 2026), membolehkan pembangkit terbarukan menjual langsung ke pelanggan besar lewat jaringan sendiri atau jaringan nasional. Perubahan 2026 menambah pihak yang boleh ikut, membebaskan harga DPPA dari batas atas, dan menaikkan batas kelebihan listrik dari 20% ke 50%.",
+    "en": "Decree 57/2025 (3 March 2025), amended by Decree 243/2026 (26 June 2026), lets renewable generators sell directly to large buyers over a private line or the national grid. The 2026 changes admit more participants, free DPPA prices from the cap, and raise the surplus sales limit from 20% to 50%."
+   },
+   "hasil": null,
+   "butuh": {
+    "id": "Aturan pemakaian bersama jaringan, tarif sewa jaringan, dan syarat pelanggan.",
+    "en": "Rules for shared grid use, a wheeling charge and buyer eligibility."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Modal swasta masuk ke pembangkit tanpa menambah pembelian PLN.",
+     "en": "Private capital can fund plants without adding to PLN purchases."
+    },
+    "sosial": {
+     "id": "Pabrik dapat memenuhi tuntutan listrik bersih pembeli ekspor.",
+     "en": "Factories could meet export buyers' clean power demands."
+    },
+    "lingkungan": {
+     "id": "Emisi turun bila pembangkit yang dibangun memang tambahan.",
+     "en": "Emissions fall if the plants are additional."
+    }
+   },
+   "risiko": {
+    "id": "Pendapatan PLN berkurang bila pelanggan besar berpindah.",
+    "en": "PLN loses revenue if large buyers move."
+   },
+   "status_id": {
+    "id": "Belum ada mekanisme VPPA; pemakaian jaringan bersama masih diperdebatkan di RUU EBET.",
+    "en": "No VPPA mechanism yet; wheeling is still debated in the renewable energy bill."
+   },
+   "s": [
+    "vn",
+    "vn2",
+    "ember"
+   ]
+  },
+  {
+   "id": "akses",
+   "negara": {
+    "id": "Malaysia",
+    "en": "Malaysia"
+   },
+   "nama": {
+    "id": "Akses pihak ketiga ke jaringan dengan biaya terbuka (CRESS)",
+    "en": "Open grid access with a published charge (CRESS)"
+   },
+   "isi": {
+    "id": "Sejak 2024 pengembang menjual listrik ke perusahaan lewat jaringan nasional dengan biaya akses yang diumumkan.",
+    "en": "Since 2024 developers sell to companies over the national grid for a published access charge."
+   },
+   "hasil": {
+    "id": "Per September 2026: 11 pengembang dan 8 konsumen terdaftar, 3.148 MW proyek terdaftar (belum tentu dibangun).",
+    "en": "As of September 2026: 11 developers and 8 consumers registered, 3,148 MW of registered projects (not necessarily built)."
+   },
+   "butuh": {
+    "id": "Biaya akses jaringan yang ditetapkan regulator dan pihak penampung pendaftaran.",
+    "en": "A regulator-set access charge and a body that registers projects."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Investasi dari pembeli swasta.",
+     "en": "Investment from corporate buyers."
+    },
+    "sosial": {
+     "id": "Pelanggan memilih sumber listriknya.",
+     "en": "Buyers choose their supply."
+    },
+    "lingkungan": {
+     "id": "Tambahan kapasitas terbarukan bila proyek terdaftar dibangun.",
+     "en": "New renewable capacity if registered projects are built."
+    }
+   },
+   "risiko": {
+    "id": "Biaya akses terlalu tinggi membuat proyek tidak jalan; Malaysia sudah menurunkannya dua kali.",
+    "en": "A high charge stalls projects; Malaysia has lowered it twice."
+   },
+   "status_id": {
+    "id": "Belum ada biaya akses jaringan yang diumumkan untuk penjualan ke pelanggan.",
+    "en": "No published grid access charge for sales to customers."
+   },
+   "s": [
+    "my1",
+    "my2",
+    "ember"
+   ]
+  },
+  {
+   "id": "lelang",
+   "negara": {
+    "id": "India dan Filipina",
+    "en": "India and the Philippines"
+   },
+   "nama": {
+    "id": "Lelang terjadwal dengan volume diumumkan bertahun-tahun",
+    "en": "Scheduled auctions with volumes announced years ahead"
+   },
+   "isi": {
+    "id": "Pada 2023 India menjadwalkan 50 GW lelang per tahun untuk 2023-24 sampai 2027-28, lalu menghentikan target tahunan itu pada Januari 2026. Filipina menjalankan putaran lelang hijau berulang.",
+    "en": "In 2023 India scheduled 50 GW of tenders a year for 2023-24 to 2027-28, then dropped the annual target in January 2026. The Philippines runs repeated green energy auction rounds."
+   },
+   "hasil": {
+    "id": "India memasang 37,9 GW surya dan 6,3 GW angin pada 2025. Putaran ke-4 Filipina menetapkan pemenang 10.195 MW untuk operasi 2026-2029. Angka ini tidak semuanya akibat jadwal lelang.",
+    "en": "India added 37.9 GW solar and 6.3 GW wind in 2025. The Philippines' fourth round awarded 10,195 MW for 2026-2029 delivery. Not all of it follows from the schedule."
+   },
+   "butuh": {
+    "id": "Jadwal volume per tahun, lahan dan titik sambung yang disiapkan, serta kontrak baku.",
+    "en": "A yearly volume calendar, prepared land and grid points, and standard contracts."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Harga terbentuk dari persaingan; pabrik komponen bisa merencanakan.",
+     "en": "Prices come from competition; component makers can plan."
+    },
+    "sosial": {
+     "id": "Pengadaan terbuka mengurangi ruang tawar tertutup.",
+     "en": "Open procurement leaves less room for closed deals."
+    },
+    "lingkungan": {
+     "id": "Kapasitas fosil yang dijadwalkan bisa digeser lebih cepat.",
+     "en": "Planned fossil capacity can be displaced sooner."
+    }
+   },
+   "risiko": {
+    "id": "Target lelang yang tidak mengikuti permintaan pembeli menumpuk proyek: India menenderkan sekitar 15 GW dari rencana 50 GW pada 2025, sekitar 43 GW belum punya pembeli, dan target tahunan dihentikan. Pemenang dengan harga terlalu rendah juga bisa gagal membangun.",
+    "en": "Auction targets that outrun buyer demand leave projects stranded: India tendered about 15 GW of a planned 50 GW in 2025, about 43 GW had no buyer, and the annual target was dropped. Winners who bid too low may also fail to build."
+   },
+   "status_id": {
+    "id": "Harga PLTS skala besar memakai tarif batas atas Perpres 112/2022, bukan lelang terbalik.",
+    "en": "Utility solar uses ceiling tariffs under Perpres 112/2022, not reverse auctions."
+   },
+   "s": [
+    "in1",
+    "in3",
+    "in2",
+    "ph",
+    "ember"
+   ]
+  },
+  {
+   "id": "jaminan",
+   "negara": {
+    "id": "Australia",
+    "en": "Australia"
+   },
+   "nama": {
+    "id": "Negara menjamin batas bawah dan atas pendapatan proyek (CIS)",
+    "en": "Government floor and ceiling on project revenue (CIS)"
+   },
+   "isi": {
+    "id": "Pemenang lelang mendapat kontrak berjangka: negara menutup sebagian bila pendapatan di bawah batas bawah dan mengambil bagian bila di atas batas atas. Saat dibahas pada 2023, jangka 10 sampai 15 tahun disebut lazim dianggap cukup untuk pembiayaan; jangka kontrak yang berlaku: belum ada data.",
+    "en": "Auction winners get fixed-term contracts: the state tops up revenue below a floor and takes a share above a ceiling. In the 2023 discussion, 10 to 15 years was described as typically considered enough to finance a project; no data yet on the term actually applied."
+   },
+   "hasil": null,
+   "butuh": {
+    "id": "Pasar listrik atau acuan pendapatan, anggaran penjaminan, dan lembaga pelaksana lelang.",
+    "en": "A power market or revenue benchmark, a guarantee budget and an auction body."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Bunga pinjaman turun karena risiko pendapatan berkurang.",
+     "en": "Cheaper debt as revenue risk falls."
+    },
+    "sosial": {
+     "id": "Beban ditanggung pembayar pajak, bukan tagihan listrik.",
+     "en": "Taxpayers carry the cost, not power bills."
+    },
+    "lingkungan": {
+     "id": "Mendorong pembangkit terbarukan dan penyimpanan.",
+     "en": "Supports renewables and storage."
+    }
+   },
+   "risiko": {
+    "id": "Anggaran negara bisa membayar lebih dari perkiraan saat produksi rendah.",
+    "en": "The budget pays more than planned when output is low."
+   },
+   "status_id": {
+    "id": "Perpres 112/2022 mengatur harga patokan dan negosiasi; jaminan batas bawah dan atas belum ditemukan.",
+    "en": "Perpres 112/2022 sets benchmark and negotiated prices; no floor and ceiling guarantee was found."
+   },
+   "s": [
+    "au",
+    "p112"
+   ]
+  },
+  {
+   "id": "kredit",
+   "negara": {
+    "id": "Brasil",
+    "en": "Brazil"
+   },
+   "nama": {
+    "id": "Kredit untuk kelebihan listrik PLTS atap",
+    "en": "Bill credit for surplus rooftop power"
+   },
+   "isi": {
+    "id": "Sejak 2012 kelebihan listrik menjadi kredit tagihan; UU 14.300 (2022) mengatur ulang kerangkanya.",
+    "en": "Since 2012 surplus power earns bill credits; Law 14.300 (2022) reframed the scheme."
+   },
+   "hasil": {
+    "id": "Surya tersebar tumbuh dari di bawah 1 GW (2018) ke 40 GW (Juni 2025), lebih dari 3,7 juta sistem.",
+    "en": "Distributed solar grew from under 1 GW (2018) to 40 GW (June 2025), with more than 3.7 million systems."
+   },
+   "butuh": {
+    "id": "Meter dua arah dan aturan kredit yang memuat biaya jaringan.",
+    "en": "Two-way meters and a credit rule that recovers grid costs."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Rumah dan usaha membiayai sendiri pembangkit. Ember memperkirakan net billing menambah sekitar 1,4 GW PLTS atap di Indonesia sampai 2030.",
+     "en": "Households and firms fund their own plants. Ember estimates net billing would add about 1.4 GW of rooftop solar in Indonesia by 2030."
+    },
+    "sosial": {
+     "id": "Tagihan rumah turun bagi yang mampu memasang.",
+     "en": "Bills fall for those who can afford to install."
+    },
+    "lingkungan": {
+     "id": "Mengurangi produksi pembangkit fosil pada siang hari.",
+     "en": "Cuts daytime fossil generation."
+    }
+   },
+   "risiko": {
+    "id": "Biaya jaringan bergeser ke pelanggan tanpa PLTS.",
+    "en": "Grid costs shift to customers without solar."
+   },
+   "status_id": {
+    "id": "Permen ESDM 2/2024 menghapus ekspor-impor listrik PLTS atap.",
+    "en": "ESDM Regulation 2/2024 removed rooftop export-import credit."
+   },
+   "s": [
+    "br",
+    "pm2",
+    "ember"
+   ]
+  },
+  {
+   "id": "colok",
+   "negara": {
+    "id": "Jerman",
+    "en": "Germany"
+   },
+   "nama": {
+    "id": "Surya kecil colok untuk rumah dan apartemen",
+    "en": "Plug-in solar for homes and flats"
+   },
+   "isi": {
+    "id": "Perangkat hingga 2.000 W modul dan 800 VA inverter cukup didaftarkan sederhana, tanpa lapor ke operator jaringan.",
+    "en": "Devices up to 2,000 W of modules and 800 VA of inverter need only a simple registry entry, with no notice to the grid operator."
+   },
+   "hasil": null,
+   "butuh": {
+    "id": "Standar produk dan stopkontak, meter yang tidak berputar mundur, dan pendaftaran daring.",
+    "en": "Product and socket standards, meters that do not run backwards and online registration."
+   },
+   "dampak": {
+    "ekonomi": {
+     "id": "Pasar alat murah untuk rumah tangga.",
+     "en": "A low-cost household equipment market."
+    },
+    "sosial": {
+     "id": "Penyewa bisa ikut tanpa atap sendiri.",
+     "en": "Tenants can join without owning a roof."
+    },
+    "lingkungan": {
+     "id": "Kecil per unit, bertambah dengan jumlah pemasang.",
+     "en": "Small per unit, grows with uptake."
+    }
+   },
+   "risiko": {
+    "id": "Instalasi rumah lama berisiko panas dan kebakaran.",
+    "en": "Old home wiring risks overheating and fire."
+   },
+   "status_id": {
+    "id": "Aturan khusus perangkat colok belum ditemukan.",
+    "en": "No dedicated plug-in rule was found."
+   },
+   "s": [
+    "de"
+   ]
+  }
+ ],
+ "langkah": [
+  {
+   "id": "pusat-target",
+   "pihak": "pusat",
+   "tahun": null,
+   "jenis": "diatur",
+   "apa": {
+    "id": "Tetapkan target dekarbonisasi sektor energi dan muat dalam rencana umum energi nasional (Pasal 44).",
+    "en": "Set energy sector decarbonisation targets in the national energy plan (Art. 44)."
+   },
+   "ukuran": {
+    "id": "Bauran primer, intensitas emisi, target penurunan emisi.",
+    "en": "Primary mix, emission intensity, emission cut target."
+   },
+   "prasyarat": null,
+   "s": [
+    "ken"
+   ]
+  },
+  {
+   "id": "pusat-pltu",
+   "pihak": "pusat",
+   "tahun": null,
+   "jenis": "diatur",
+   "apa": {
+    "id": "Evaluasi peta jalan transisi ketenagalistrikan tiap 6 bulan.",
+    "en": "Review the power transition roadmap every 6 months."
+   },
+   "ukuran": {
+    "id": "Jumlah evaluasi terbit per tahun.",
+    "en": "Reviews published per year."
+   },
+   "prasyarat": null,
+   "s": [
+    "pm10"
+   ]
+  },
+  {
+   "id": "pusat-lelang",
+   "pihak": "pusat",
+   "tahun": 2027,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Umumkan jadwal volume lelang EBT lima tahun ke depan.",
+    "en": "Publish a five-year renewable auction volume calendar."
+   },
+   "ukuran": {
+    "id": "GW dilelang dan GW terkontrak per tahun.",
+    "en": "GW tendered and contracted per year."
+   },
+   "prasyarat": {
+    "id": "Lahan dan titik sambung tiap paket sudah dipastikan, dan volume mengikuti permintaan pembeli.",
+    "en": "Land and grid point secured for each lot, with volume matched to buyer demand."
+   },
+   "s": [
+    "ember",
+    "in1",
+    "in3"
+   ]
+  },
+  {
+   "id": "pusat-jaringan",
+   "pihak": "pusat",
+   "tahun": 2028,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Terbitkan aturan pemakaian bersama jaringan dengan biaya akses terbuka.",
+    "en": "Issue shared grid access rules with a published charge."
+   },
+   "ukuran": {
+    "id": "MW terkontrak lewat akses jaringan.",
+    "en": "MW contracted through grid access."
+   },
+   "prasyarat": {
+    "id": "Perhitungan biaya jaringan oleh pihak independen.",
+    "en": "Independent calculation of grid costs."
+   },
+   "s": [
+    "ember",
+    "my1"
+   ]
+  },
+  {
+   "id": "pusat-atap",
+   "pihak": "pusat",
+   "tahun": 2027,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Kaji kembali kredit ekspor PLTS atap dengan skema net billing.",
+    "en": "Revisit rooftop export credit through net billing."
+   },
+   "ukuran": {
+    "id": "MWp atap terpasang per tahun (acuan: 773 MW per November 2025).",
+    "en": "Rooftop MWp installed per year (baseline: 773 MW, November 2025)."
+   },
+   "prasyarat": {
+    "id": "Biaya jaringan berbasis kapasitas sebagai pengaman.",
+    "en": "Capacity-based network fee as a safeguard."
+   },
+   "s": [
+    "ember"
+   ]
+  },
+  {
+   "id": "daerah-rencana",
+   "pihak": "daerah",
+   "tahun": null,
+   "jenis": "diatur",
+   "apa": {
+    "id": "Muat target dekarbonisasi daerah dalam Rencana Umum Energi Daerah (Pasal 44).",
+    "en": "Put regional decarbonisation targets in the Regional Energy Plan (Art. 44)."
+   },
+   "ukuran": {
+    "id": "Provinsi dengan RUED yang memuat target PP 40/2025.",
+    "en": "Provinces whose plan carries the PP 40/2025 targets."
+   },
+   "prasyarat": null,
+   "s": [
+    "ken"
+   ]
+  },
+  {
+   "id": "daerah-hemat",
+   "pihak": "daerah",
+   "tahun": null,
+   "jenis": "diatur",
+   "apa": {
+    "id": "Jalankan manajemen energi pada pemakaian energi pemerintah daerah (PP 33/2023 Pasal 37).",
+    "en": "Run energy management on regional government energy use (PP 33/2023 Art. 37)."
+   },
+   "ukuran": {
+    "id": "Gedung pemda yang sudah diaudit energi.",
+    "en": "Government buildings with an energy audit."
+   },
+   "prasyarat": {
+    "id": "Anggaran konservasi energi di APBD.",
+    "en": "Energy conservation budget line."
+   },
+   "s": [
+    "pp33"
+   ]
+  },
+  {
+   "id": "pln-beli",
+   "pihak": "pln",
+   "tahun": null,
+   "jenis": "diatur",
+   "apa": {
+    "id": "Utamakan pembelian listrik dari pembangkit terbarukan dalam pelaksanaan RUPTL (Perpres 112/2022 Pasal 2).",
+    "en": "Give renewable plants purchase priority when carrying out RUPTL (Perpres 112/2022 Art. 2)."
+   },
+   "ukuran": {
+    "id": "MW EBT terkontrak terhadap rencana RUPTL per tahun.",
+    "en": "Contracted renewable MW against the yearly RUPTL plan."
+   },
+   "prasyarat": null,
+   "s": [
+    "p112"
+   ]
+  },
+  {
+   "id": "pln-sambung",
+   "pihak": "pln",
+   "tahun": 2027,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Terbitkan peta kapasitas sambung per gardu untuk pengembang.",
+    "en": "Publish available hosting capacity per substation."
+   },
+   "ukuran": {
+    "id": "Gardu dengan data terbuka.",
+    "en": "Substations with open data."
+   },
+   "prasyarat": null,
+   "s": [
+    "ember"
+   ]
+  },
+  {
+   "id": "swasta-manajemen",
+   "pihak": "swasta",
+   "tahun": null,
+   "jenis": "diatur",
+   "apa": {
+    "id": "Pemakai industri dan transportasi 4.000 setara ton minyak per tahun ke atas, serta gedung 500 ke atas, wajib menjalankan manajemen energi (PP 33/2023 Pasal 31, 32, 34). Penyedia energi 6.000 ke atas juga (Pasal 29).",
+    "en": "Industry and transport users from 4,000 toe a year, and buildings from 500, must run energy management (PP 33/2023 Arts. 31, 32, 34). So must providers from 6,000 toe (Art. 29)."
+   },
+   "ukuran": {
+    "id": "Laporan manajemen energi tahunan.",
+    "en": "Annual energy management report."
+   },
+   "prasyarat": {
+    "id": "Manajer dan auditor energi.",
+    "en": "Energy manager and auditor."
+   },
+   "s": [
+    "pp33"
+   ]
+  },
+  {
+   "id": "keuangan-tkbi",
+   "pihak": "keuangan",
+   "tahun": 2027,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Kelompokkan portofolio energi dengan TKBI versi 3 dan laporkan porsinya.",
+    "en": "Classify the energy portfolio under TKBI version 3 and report the share."
+   },
+   "ukuran": {
+    "id": "Porsi kredit energi terbarukan terhadap kredit energi.",
+    "en": "Renewable share of energy lending."
+   },
+   "prasyarat": {
+    "id": "Data teknologi per debitur.",
+    "en": "Borrower-level technology data."
+   },
+   "s": [
+    "tkbi"
+   ]
+  },
+  {
+   "id": "kampus-data",
+   "pihak": "kampus",
+   "tahun": 2028,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Terbitkan data ukur sumber daya angin, surya, dan panas bumi yang dibiayai publik.",
+    "en": "Publish publicly funded wind, solar and geothermal resource measurements."
+   },
+   "ukuran": {
+    "id": "Stasiun ukur dengan data terbuka minimal satu tahun.",
+    "en": "Stations with at least one year of open data."
+   },
+   "prasyarat": {
+    "id": "Izin lokasi dan dana alat ukur.",
+    "en": "Site permission and instrument funding."
+   },
+   "s": [
+    "ken",
+    "angin"
+   ]
+  },
+  {
+   "id": "sipil-pantau",
+   "pihak": "sipil",
+   "tahun": null,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Terbitkan pantauan tahunan realisasi bauran, proyek, dan keluhan warga, dengan sumber tiap angka.",
+    "en": "Publish a yearly tracker of the mix, projects and community grievances with sources."
+   },
+   "ukuran": {
+    "id": "Laporan terbit per tahun.",
+    "en": "Reports published per year."
+   },
+   "prasyarat": {
+    "id": "Akses dokumen proyek.",
+    "en": "Access to project documents."
+   },
+   "s": [
+    "emberdata"
+   ]
+  },
+  {
+   "id": "rumah-hemat",
+   "pihak": "rumah",
+   "tahun": null,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Pakai peralatan yang efisien di rumah. PP 33/2023 Pasal 33 menyebut cara ini tanpa mewajibkannya.",
+    "en": "Use efficient appliances at home. PP 33/2023 Art. 33 names this route without making it a duty."
+   },
+   "ukuran": {
+    "id": "Peralatan berlabel hemat energi yang dipakai.",
+    "en": "Energy-labelled appliances in use."
+   },
+   "prasyarat": null,
+   "s": [
+    "pp33"
+   ]
+  },
+  {
+   "id": "rumah-atap",
+   "pihak": "rumah",
+   "tahun": null,
+   "jenis": "usulan",
+   "apa": {
+    "id": "Sebelum memasang PLTS atap, ukur pemakaian siang hari: kelebihan daya tidak dikreditkan.",
+    "en": "Before installing rooftop solar, measure daytime use: surplus earns no credit."
+   },
+   "ukuran": {
+    "id": "Porsi listrik PLTS yang dipakai sendiri.",
+    "en": "Share of solar output used on site."
+   },
+   "prasyarat": {
+    "id": "Kuota PLTS atap sistem setempat tersedia.",
+    "en": "Rooftop quota available in the local grid."
+   },
+   "s": [
+    "pm2",
+    "ember"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "bauran-rukn",
+   "nama": {
+    "id": "Porsi listrik terbarukan terhadap RUKN 2034",
+    "en": "Renewable power share against RUKN 2034"
+   },
+   "kini": 15.81,
+   "kini_tahun": 2025,
+   "target": 29.4,
+   "tahun": 2034,
+   "satuan": "%",
+   "butuh": {
+    "id": "1,51 poin persen per tahun; laju 2015-2025 turun 0,24 poin per tahun (EST, regresi situs).",
+    "en": "1.51 points a year; the 2015-2025 trend was minus 0.24 points a year (EST, site regression)."
+   },
+   "s": [
+    "emberdata",
+    "rukn"
+   ]
+  },
+  {
+   "id": "bauran-ruptl",
+   "nama": {
+    "id": "Porsi listrik terbarukan terhadap RUPTL 2034",
+    "en": "Renewable power share against RUPTL 2034"
+   },
+   "kini": 15.81,
+   "kini_tahun": 2025,
+   "target": 34.3,
+   "tahun": 2034,
+   "satuan": "%",
+   "butuh": {
+    "id": "2,05 poin persen per tahun (EST: selisih dibagi 9 tahun).",
+    "en": "2.05 points a year (EST: gap over 9 years)."
+   },
+   "s": [
+    "emberdata",
+    "ruptlp"
+   ]
+  },
+  {
+   "id": "kapasitas",
+   "nama": {
+    "id": "Kapasitas terbarukan terhadap RUPTL 2034",
+    "en": "Renewable capacity against RUPTL 2034"
+   },
+   "kini": 15.18,
+   "kini_tahun": 2025,
+   "target": 56.42,
+   "tahun": 2034,
+   "satuan": "GW",
+   "butuh": {
+    "id": "4,58 GW per tahun; rata-rata 2015-2025 sekitar 0,66 GW (EST). Sasaran = 13,86 GW (2024) ditambah 42,57 GW.",
+    "en": "4.58 GW a year; the 2015-2025 average was about 0.66 GW (EST). Target = 13.86 GW (2024) plus 42.57 GW."
+   },
+   "s": [
+    "irena",
+    "ruptlp"
+   ]
+  }
+ ],
+ "penyebab": [
+  {
+   "id": "Harga PLTS skala besar ditetapkan sebagai tarif batas atas, tanpa lelang terbalik.",
+   "en": "Utility solar prices are administered ceilings with no reverse auctions.",
+   "s": [
+    "ember"
+   ]
+  },
+  {
+   "id": "Penyiapan lahan lewat jalur kepentingan umum bisa sampai sekitar 362 hari kerja.",
+   "en": "Land acquisition through the public interest route can take about 362 working days.",
+   "s": [
+    "ember"
+   ]
+  },
+  {
+   "id": "Kelebihan daya PLTS atap tidak dikreditkan.",
+   "en": "Rooftop surplus earns no credit.",
+   "s": [
+    "ember"
+   ]
+  },
+  {
+   "id": "Belum ada mekanisme beli langsung perusahaan (VPPA).",
+   "en": "No corporate direct purchase (VPPA) mechanism yet.",
+   "s": [
+    "ember"
+   ]
+  }
+ ],
+ "rekon": {
+  "id": "Bauran listrik 2024 tertulis 18,1 persen di data Our World in Data dan 14,8 persen di data Ember yang dipakai halaman ini; 2025 tertulis 15,8 persen di Ember. Selisih itu antardata, bukan penurunan. Grafik memakai satu deret: Ember. Penyebab selisih belum ditelusuri.",
+  "en": "The 2024 power mix reads 18.1 percent in Our World in Data and 14.8 percent in the Ember series used here; Ember gives 15.8 percent for 2025. That is a difference between datasets, not a fall. The chart uses one series, Ember. The cause of the difference has not been traced."
+ }
+}

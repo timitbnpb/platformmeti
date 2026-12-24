@@ -1,0 +1,511 @@
+{
+ "id": "panel-tegangan-menengah",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Panel tegangan menengah",
+  "en": "Medium voltage switchgear"
+ },
+ "apa": {
+  "id": "Deretan lemari logam berisi sakelar dan pengaman untuk listrik 20.000 volt.",
+  "en": "A row of metal cubicles holding the switches and protection for 20,000 volt power."
+ },
+ "guna": {
+  "id": "Menghubungkan pembangkit, trafo, dan beban di sisi 20 kV, serta memutus bagian yang terganggu tanpa memadamkan semuanya.",
+  "en": "Connects generators, transformers and loads at 20 kV and cuts off a faulty section without blacking out the rest."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Kabel masuk dari bawah dan tersambung di terminal tiap lemari.",
+    "en": "Cables enter from below and land on the terminals of each cubicle."
+   },
+   "sorot": [
+    "kabel",
+    "terminal_kabel"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Rel daya di bagian atas membagi listrik ke semua lemari.",
+    "en": "The busbar at the top shares power among all cubicles."
+   },
+   "sorot": [
+    "rel_daya"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Trafo arus dan trafo tegangan mengukur, lalu relai memutuskan apakah ada gangguan.",
+    "en": "Current and voltage transformers measure and the relay decides whether there is a fault."
+   },
+   "sorot": [
+    "trafo_arus",
+    "trafo_tegangan",
+    "relai_proteksi"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Bila ada gangguan, pemutus daya membuka dan memadamkan busur api.",
+    "en": "On a fault the circuit breaker opens and extinguishes the arc."
+   },
+   "sorot": [
+    "pemutus_daya",
+    "mekanisme_pemutus"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Untuk perbaikan, saklar pemisah dibuka dan bagian itu disambungkan ke bumi.",
+    "en": "For work, the disconnector is opened and the section is earthed."
+   },
+   "sorot": [
+    "saklar_pemisah",
+    "rel_bumi"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "rangka_dasar",
+   "nama": {
+    "id": "Rangka",
+    "en": "Frame"
+   },
+   "ket": {
+    "id": "Alas dan tiang lemari.",
+    "en": "Base and uprights of the cubicles."
+   }
+  },
+  {
+   "kunci": "selubung",
+   "nama": {
+    "id": "Selungkup",
+    "en": "Enclosure"
+   },
+   "ket": {
+    "id": "Dinding logam dan sekat antar lemari.",
+    "en": "Metal skin and partitions between cubicles."
+   }
+  },
+  {
+   "kunci": "pintu",
+   "nama": {
+    "id": "Pintu",
+    "en": "Doors"
+   },
+   "ket": {
+    "id": "Berjendela dan bergambar skema sambungan. Dua pintu dibuka di model ini.",
+    "en": "With window and single line diagram. Two are open in this model."
+   }
+  },
+  {
+   "kunci": "rel_daya",
+   "nama": {
+    "id": "Rel daya",
+    "en": "Busbars"
+   },
+   "ket": {
+    "id": "Tiga batang tembaga, satu per fasa.",
+    "en": "Three copper bars, one per phase."
+   }
+  },
+  {
+   "kunci": "isolator",
+   "nama": {
+    "id": "Isolator",
+    "en": "Insulators"
+   },
+   "ket": {
+    "id": "Menahan bagian bertegangan dari logam lemari.",
+    "en": "Hold live parts off the metalwork."
+   }
+  },
+  {
+   "kunci": "saklar_pemisah",
+   "nama": {
+    "id": "Saklar pemisah",
+    "en": "Disconnector"
+   },
+   "ket": {
+    "id": "Membuka rangkaian tanpa beban agar aman dikerjakan.",
+    "en": "Opens the circuit off load so it is safe to work on."
+   }
+  },
+  {
+   "kunci": "pemutus_daya",
+   "nama": {
+    "id": "Pemutus daya",
+    "en": "Circuit breaker"
+   },
+   "ket": {
+    "id": "Membuka arus beban dan arus gangguan.",
+    "en": "Breaks load and fault current."
+   }
+  },
+  {
+   "kunci": "mekanisme_pemutus",
+   "nama": {
+    "id": "Mekanisme penggerak",
+    "en": "Operating mechanism"
+   },
+   "ket": {
+    "id": "Pegas dan tuas penggerak pemutus.",
+    "en": "Springs and linkage that drive the breaker."
+   }
+  },
+  {
+   "kunci": "trafo_arus",
+   "nama": {
+    "id": "Trafo arus",
+    "en": "Current transformers"
+   },
+   "ket": {
+    "id": "Cincin pengukur arus di tiap fasa.",
+    "en": "Ring sensors measuring each phase current."
+   }
+  },
+  {
+   "kunci": "trafo_tegangan",
+   "nama": {
+    "id": "Trafo tegangan",
+    "en": "Voltage transformers"
+   },
+   "ket": {
+    "id": "Menurunkan tegangan untuk pengukuran.",
+    "en": "Scale voltage down for metering."
+   }
+  },
+  {
+   "kunci": "terminal_kabel",
+   "nama": {
+    "id": "Terminal kabel",
+    "en": "Cable terminations"
+   },
+   "ket": {
+    "id": "Ujung kabel dengan isolasi pelapis.",
+    "en": "Insulated cable ends."
+   }
+  },
+  {
+   "kunci": "kabel",
+   "nama": {
+    "id": "Kabel daya",
+    "en": "Power cables"
+   },
+   "ket": {
+    "id": "Masuk dan keluar lewat bawah.",
+    "en": "Enter and leave from below."
+   }
+  },
+  {
+   "kunci": "rel_bumi",
+   "nama": {
+    "id": "Rel pembumian",
+    "en": "Earth bar"
+   },
+   "ket": {
+    "id": "Menyatukan badan lemari ke tanah.",
+    "en": "Bonds the cubicles to earth."
+   }
+  },
+  {
+   "kunci": "kompartemen_tr",
+   "nama": {
+    "id": "Kompartemen tegangan rendah",
+    "en": "Low voltage compartment"
+   },
+   "ket": {
+    "id": "Kotak kabel kendali, terpisah dari bagian 20 kV.",
+    "en": "Control wiring box, separated from the 20 kV parts."
+   }
+  },
+  {
+   "kunci": "relai_proteksi",
+   "nama": {
+    "id": "Relai proteksi",
+    "en": "Protection relays"
+   },
+   "ket": {
+    "id": "Layar, tombol, dan lampu penunjuk di tiap lemari.",
+    "en": "Screen, buttons and lamps on each cubicle."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Berinsulasi udara (AIS)",
+    "en": "Air insulated (AIS)"
+   },
+   "kelebihan": {
+    "id": "Modular, lemari bisa ditambah, isolasi utamanya udara.",
+    "en": "Modular and extendable; air is the main insulation."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "Contoh SM6-24: sampai 24 kV, 1.250 A",
+    "en": "Example SM6-24: up to 24 kV, 1,250 A"
+   },
+   "sumber": [
+    "se_range"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Berinsulasi gas SF6",
+    "en": "SF6 gas insulated"
+   },
+   "kelebihan": {
+    "id": "Gas mengisolasi dan memadamkan busur.",
+    "en": "The gas both insulates and quenches the arc."
+   },
+   "kekurangan": {
+    "id": "SF6 adalah gas rumah kaca yang sangat kuat.",
+    "en": "SF6 is a very potent greenhouse gas."
+   },
+   "angka": {
+    "id": "23.500 kali CO2 dalam 100 tahun",
+    "en": "23,500 times CO2 over 100 years"
+   },
+   "sumber": [
+    "sf6"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Tanpa SF6",
+    "en": "SF6 free"
+   },
+   "kelebihan": {
+    "id": "Boleh dipasang di Uni Eropa setelah larangan SF6 2026.",
+    "en": "Allowed in the EU after the 2026 SF6 ban."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "Contoh: SM AirSeT",
+    "en": "Example: SM AirSeT"
+   },
+   "sumber": [
+    "se_range"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Gardu atau ruang listrik dengan tempat cukup",
+    "en": "Substation or electrical room with enough space"
+   },
+   "jenis": {
+    "id": "Berinsulasi udara",
+    "en": "Air insulated"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Ingin menghindari gas SF6",
+    "en": "Avoiding SF6 gas"
+   },
+   "jenis": {
+    "id": "Jenis tanpa SF6",
+    "en": "SF6 free"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  },
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Inverter string lewat trafo penaik",
+    "en": "String inverter via step-up transformer"
+   },
+   "id": "inverter-string"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo distribusi",
+    "en": "Distribution transformer"
+   },
+   "id": "trafo-distribusi"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Jaringan 20 kV",
+    "en": "20 kV network"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Schneider Electric",
+   "negara": "FR",
+   "org_id": "en_eab75dcb58",
+   "sumber": [
+    "se_range"
+   ]
+  },
+  {
+   "nama": "PT CHINT Indonesia bersama PT NURINDA",
+   "negara": "ID",
+   "sumber": [
+    "chint"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Kelas tegangan dan arus (contoh)",
+    "en": "Voltage and current class (example)"
+   },
+   "nilai": {
+    "id": "Sampai 24 kV dan 1.250 A",
+    "en": "Up to 24 kV and 1,250 A"
+   },
+   "sumber": [
+    "se_range"
+   ]
+  },
+  {
+   "label": {
+    "id": "Lebar satu lemari (contoh)",
+    "en": "Width of one cubicle (example)"
+   },
+   "nilai": {
+    "id": "375 mm untuk unit 630 A",
+    "en": "375 mm for a 630 A unit"
+   },
+   "sumber": [
+    "se_unit"
+   ]
+  },
+  {
+   "label": {
+    "id": "Tinggi, kedalaman, dan berat",
+    "en": "Height, depth and weight"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Kapasitas produksi dalam negeri yang direncanakan",
+    "en": "Planned domestic production capacity"
+   },
+   "nilai": {
+    "id": "2.000 panel AIS 24 kV per tahun di Cikupa, Tangerang (2024)",
+    "en": "2,000 AIS 24 kV panels a year in Cikupa, Tangerang (2024)"
+   },
+   "sumber": [
+    "chint"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga per lemari",
+    "en": "Price per cubicle"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 62271-200:2021+AMD1:2024",
+   "ket": {
+    "id": "Panel tegangan tinggi berselungkup logam di atas 1 kV sampai 52 kV.",
+    "en": "Metal enclosed switchgear above 1 kV up to 52 kV."
+   },
+   "sumber": [
+    "iec62271"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Busur api dan sengatan 20 kV. Unit contoh berklasifikasi tahan busur dalam 12,5 kA selama 1 detik.",
+    "en": "Arc flash and 20 kV shock. The example unit has an internal arc rating of 12.5 kA for 1 second."
+   },
+   "sumber": [
+    "se_unit"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "se_range": {
+   "judul": {"id": "Schneider Electric, rangkaian SM6-24", "en": "Schneider Electric, SM6-24 range"},
+   "url": "https://www.se.com/ie/en/product-range/970",
+   "diakses": "2026-12-25"
+  },
+  "se_unit": {
+   "judul": {"id": "Schneider Electric, kubikel SM6-24 IM 375 mm", "en": "Schneider Electric, SM6-24 IM 375 mm cubicle"},
+   "url": "https://www.se.com/hk/en/product/SM6SW24I2CHI30601/cubicle-sm624-im-width-375mm-9-to-179kv-630a-iac-125ka-1s-afl-ci1-manual/",
+   "diakses": "2026-12-25"
+  },
+  "chint": {
+   "judul": {"id": "Jawa Pos, produksi panel kubikel CHINT dan NURINDA", "en": "Jawa Pos, CHINT and NURINDA switchgear panel production (in Indonesian)"},
+   "url": "https://www.jawapos.com/bisnis/015069946/kebutuhan-makin-berkembang-produksi-panel-kubikel-listrik-kedepankan-penggunaan-tkdn",
+   "tanggal": "2024-09-09",
+   "diakses": "2026-12-25"
+  },
+  "sf6": {
+   "judul": {"id": "US EPA, dasar-dasar SF6", "en": "US EPA, SF6 basics"},
+   "url": "https://www.epa.gov/eps-partnership/sulfur-hexafluoride-sf6-basics",
+   "diakses": "2026-12-25"
+  },
+  "iec62271": {
+   "judul": "IEC Webstore, IEC 62271-200",
+   "url": "https://webstore.iec.ch/publication/63466",
+   "tanggal": "2021-05-27",
+   "diakses": "2026-12-25"
+  }
+ }
+}

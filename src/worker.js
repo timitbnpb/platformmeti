@@ -44,6 +44,7 @@ import { rute as ruteSikap } from "./sikap.js";
 import { rute as ruteKlub } from "./klub.js";
 import { rute as ruteBeranda } from "./beranda_saya.js";
 import { rute as ruteRilis } from "./rilis.js";
+import { rute as ruteTulisan } from "./tulisan.js";
 import { icsLengkap } from "./kalender_ics.js";
 import { rute as ruteSurelKeluar, jalankanPengingat, buletinTerjadwal } from "./surel_keluar.js";
 import { catatHit, perbaruiRentang } from "./lalin.js";
@@ -78,7 +79,7 @@ const rutePemilik = {
 };
 
 // Tabel rute dikompilasi sekali: { metode, bagian[], fn }.
-const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteBeranda, ...ruteRilis, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
+const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteBeranda, ...ruteRilis, ...ruteTulisan, ...ruteSurelKeluar, ...ruteDaftar, ...rutePemilik }).map(([k, fn]) => {
   const [metode, jalur] = k.split(" ");
   return { metode, bagian: jalur.split("/").slice(1), fn };
 });
@@ -277,9 +278,13 @@ async function halaman(req, env, url, akun) {
   }
   if ((m = path.match(/^\/event\/([a-z0-9][a-z0-9-]{0,78})$/))) return env.ASSETS.fetch(new Request(new URL("/event_detail", url), req));
   if ((m = path.match(/^\/video\/([\w-]{11})$/))) return halamanVideo(req, env, url, m[1]);
+  // Media: /media/tulis (penyunting) dan /media/<slug> (baca) memakai cangkang statis.
+  if ((m = path.match(/^\/media\/([a-z0-9-]{3,100})$/))) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL(m[1] === "tulis" ? "/media_tulis" : "/media_baca", url), req)));
   // Profil anggota lain: cangkang statis /anggota (public/anggota.html); data dari /api/profil/<id> menurut privasi.
   if ((m = path.match(/^\/anggota\/\d{1,12}$/))) return halamanPrivat(await env.ASSETS.fetch(new Request(new URL("/anggota", url), req)));
   if ((m = path.match(/^\/(event|video)\/.+$/))) return TIDAK_ADA();
+  if ((m = path.match(/^\/alat-3d\/denah\/([a-z0-9-]{1,60})$/)) && (req.method === "GET" || req.method === "HEAD")) return halamanAlat(req, env, url, m[1], "alat_denah");
+  if ((m = path.match(/^\/alat-3d\/([a-z0-9-]{1,60})$/)) && (req.method === "GET" || req.method === "HEAD")) return halamanAlat(req, env, url, m[1]);
   if ((m = path.match(/^\/teknologi\/([^/]+)$/))) {
     const nama = NAMA_TEKNOLOGI[m[1]];
     if (!nama) return TIDAK_ADA();
@@ -311,6 +316,15 @@ export async function halamanSistemKawasan(req, env, url, jenis, id) {
   const res = await env.ASSETS.fetch(new Request(new URL("/" + jenis, url), req));
   if (!res.ok || req.method === "HEAD") return res;
   return halamanHtml(gantiJudul(await res.text(), `${String(nama).slice(0, 140)} | ${jenis === "sistem" ? "Sistem kelistrikan PLN" : "Kawasan industri dan KEK"} | Direktori METI`), res);
+}
+
+// /alat-3d/<id> dan /alat-3d/denah/<id>: cangkang /alat-3d, <title> diisi dari data/alat.json atau alat_denah.json; id tak dikenal = 404.
+export async function halamanAlat(req, env, url, id, potret = "alat") {
+  const nama = (await petaNama(env, url, potret, "id", (b) => b.nama?.id)).get(id);
+  if (!nama) return TIDAK_ADA();
+  const res = await env.ASSETS.fetch(new Request(new URL("/alat-3d", url), req));
+  if (!res.ok || req.method === "HEAD") return res;
+  return halamanHtml(gantiJudul(await res.text(), `${nama} | Direktori METI`), res);
 }
 
 // /program/<kode>: cangkang /program, <title> diisi dari potret program_analisis (SSR judul); kode tak dikenal = 404.

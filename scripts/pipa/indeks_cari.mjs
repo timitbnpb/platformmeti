@@ -24,7 +24,7 @@ const HALAMAN = [["/", "nav.beranda"], ["/insight", "nav.insight_ringkasan"], ["
   ["/pustaka", "nav.pustaka"], ["/program", "nav.program"], ["/topik", "nav.topik"], ["/investasi#peluang", "nav.peluang", "peluang"], ["/investasi#model", "nav.model_keuangan", "model keuangan"], ["/investasi#harga-komponen", "hk2.nav", "harga komponen"], ["/cek-lokasi#kawasan-hijau", "lh2.nav", "lokasi hijau"], ["/indeks", "nav.indeks"], ["/target#strategi", "nav.strategi"],
   ["/direktori", "nav.direktori"], ["/target#transisi", "nav.transisi"], ["/pelacak", "nav.pelacak"], ["/kuadran", "nav.kuadran"], ["/target#rapor", "nav.rapor"], ["/kerja", "nav.kerja"],
   ["/radar", "nav.radar"], ["/investasi", "iv.nav"], ["/investasi#biaya", "nav.biaya_listrik", "biaya listrik"], ["/investasi#pembiayaan", "nav.keuangan_hijau", "keuangan hijau"], ["/pasar-listrik-hijau", "nav.pasar_hijau"], ["/dokumen-data", "nav.dokumen_data"],
-  ["/investasi#hitung", "nav.kelayakan", "kelayakan"], ["/cari", "cari.judul"], ["/hitung", "hit.nav", "kalkulator alat hitung simulasi plts pltmh roi capex"],
+  ["/investasi#hitung", "nav.kelayakan", "kelayakan"], ["/cari", "cari.judul"], ["/sertifikasi", "sert.nav", "sertifikat tkdn slo iso 50001 rec greenship edge spe-grk kompetensi"], ["/hitung", "hit.nav", "kalkulator alat hitung simulasi plts pltmh roi capex"],
   ["/kebijakan#pantau", "crk.h_pantau", "pantau regulasi resmi"], ["/kebijakan#matriks", "crk.h_matriks", "matriks program teknologi"], ["/asean#banding", "crk.h_banding", "banding negara asean"], ["/investasi#jalur", "crk.h_jalur", "jalur masuk investor perizinan"], ["/risiko#isu-kebijakan", "crk.h_isu", "peta panas isu kebijakan"], ["/sejarah#balapan", "crk.h_balapan", "balapan kapasitas"]];
 
 // halaman yang bukan tujuan pencarian: akun, detail berparameter, kerangka
@@ -115,6 +115,9 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
   pasok(data("global/pemasok_surya"), "surya", (r) => ({ sub: (r.segmen || []).join("/"), tab: "surya", x: r.segmen }));
   pasok(data("global/pemasok_lain"), "lain", (r) => ({ sub: (r.segmen || []).join("/"), tab: (r.segmen || [])[0] || "lain", x: r.produk }));
   pasok(data("global/pemasok_wte"), "wte", (r) => ({ sub: (r.teknologi || []).join("/"), tab: "wte", x: r.komponen }));
+
+  for (const a of baris(data("alat"))) tambah("halaman", b(a.nama.id, "Alat dalam 3D", "/alat-3d/" + a.id, [a.nama.en, a.ringkas.id]));
+  for (const d of baris(data("alat_denah"))) tambah("halaman", b(d.nama.id, "Denah hidup 3D", "/alat-3d/denah/" + d.id, [d.nama.en, d.ringkas.id]));
 
   for (const [href, k, kata] of HALAMAN) tambah("halaman", b(id[k] || href, "", href, kata ?? href.slice(1), { k }));
   // halaman/modul baru: pindai public/*.html, judul dari <title> (tanpa akhiran situs); yang sudah ada di daftar atas dilewati
