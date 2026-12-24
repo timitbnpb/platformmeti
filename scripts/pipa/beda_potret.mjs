@@ -7,7 +7,7 @@ import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 
 export const BATAS = 150 * 1024, CONTOH = 30;
-const DIRI = 'perubahan_data.json', LEWATI = new Set([DIRI, 'katalog_data.json']);
+const DIRI = 'perubahan_data.json', LEWATI = new Set([DIRI, 'katalog_data.json', 'kesegaran_publik.json', 'beranda.json', 'beranda_rinci.json']) /* potret tentang potret, bukan data */;
 const berbaris = (a) => Array.isArray(a) && a.length > 0 && a.every((x) => x && typeof x === 'object' && ['string', 'number'].includes(typeof x.id));
 /** Kumpulan baris ber-id di satu berkas: larik paling atas ('') atau tiap properti berupa larik ber-id. */
 export const kumpulan = (d) => new Map(Array.isArray(d) ? (berbaris(d) ? [['', d]] : []) : Object.entries(d || {}).filter(([, v]) => berbaris(v)));
@@ -17,8 +17,9 @@ const nama = (r) => String(teks(r.nama) || teks(r.judul) || r.id).slice(0, 90);
 /** {baru, berubah, hilang, kolom: [[nama, n]], contoh} atau null bila sama. */
 export function beda(lama, kini) {
   const L = new Map(lama.map((r) => [r.id, r])), K = new Map(kini.map((r) => [r.id, r])), kolom = new Map();
+  const dilebur = new Set(kini.flatMap((r) => r.id_lama || []));   // baris yang dilebur ke baris lain tidak hilang
   const baru = [...K.values()].filter((r) => !L.has(r.id)).map((r) => ({ jenis: 'baru', id: r.id, nama: nama(r) }));
-  const hilang = [...L.values()].filter((r) => !K.has(r.id)).map((r) => ({ jenis: 'hilang', id: r.id, nama: nama(r) }));
+  const hilang = [...L.values()].filter((r) => !K.has(r.id) && !dilebur.has(r.id)).map((r) => ({ jenis: 'hilang', id: r.id, nama: nama(r) }));
   const berubah = [];
   for (const r of K.values()) {
     const d = L.get(r.id); if (!d) continue;
@@ -53,10 +54,11 @@ export function bangun(pasangan, tanggal, acuan, judul = {}) {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const AKAR = fileURLToPath(new URL('../../', import.meta.url));
   const git = (...a) => execFileSync('git', a, { cwd: AKAR, encoding: 'utf8', maxBuffer: 256e6 });
-  const ubah = git('diff', '--name-only', 'HEAD', '--', 'public/data').split('\n').filter((f) => /^public\/data\/[^/]+\.json$/.test(f) && !LEWATI.has(f.split('/').at(-1)) && fs.existsSync(AKAR + f));
-  const pasangan = ubah.map((f) => ({ berkas: f.slice('public/data/'.length), lama: JSON.parse(git('show', 'HEAD:' + f)), kini: JSON.parse(fs.readFileSync(AKAR + f, 'utf8')) }));
+  const ACUAN = (process.argv.find((a) => a.startsWith('--acuan=')) || '--acuan=HEAD').slice(8);   // sebelum terbit: --acuan=origin/main, yaitu yang terakhir dilihat pembaca
+  const ubah = git('diff', '--name-only', '--diff-filter=M', ACUAN, '--', 'public/data').split('\n').filter((f) => /^public\/data\/[^/]+\.json$/.test(f) && !LEWATI.has(f.split('/').at(-1)) && fs.existsSync(AKAR + f));
+  const pasangan = ubah.map((f) => ({ berkas: f.slice('public/data/'.length), lama: JSON.parse(git('show', ACUAN + ':' + f)), kini: JSON.parse(fs.readFileSync(AKAR + f, 'utf8')) }));
   const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + (process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10))).slice(10, 20);
-  const [sha, tgl] = git('log', '-1', '--format=%h %cs').trim().split(' ');
+  const [sha, tgl] = git('log', '-1', '--format=%h %cs', ACUAN).trim().split(' ');
   const judul = Object.fromEntries(JSON.parse(fs.readFileSync(AKAR + 'public/data/katalog_data.json', 'utf8')).berkas.map((b) => [b.berkas, b.judul]));
   const out = bangun(pasangan, tanggal, { commit: sha, tanggal: tgl }, judul);
   if (out.jumlah || !fs.existsSync(AKAR + 'public/data/' + DIRI)) fs.writeFileSync(AKAR + 'public/data/' + DIRI, JSON.stringify(out) + '\n');

@@ -48,3 +48,9 @@ test('proyek besar dan wilayah mengikuti agregat kanonik', () => {
   const rinci = barisRinci(t, baca('public/data/proyek.json'));
   for (const w of baca('public/data/wilayah.json').baris) assert.equal(w.jumlah_proyek, rinci.filter((r) => namaProv(r.lokasi?.provinsi) === w.nama).length, w.nama);
 });
+
+test("B51: baris yang dilebur ke baris lain (id_lama) tidak dihitung hilang", async () => {
+  const { beda } = await import("../scripts/pipa/beda_potret.mjs");
+  const b = beda([{ id: "a", nama: "A" }, { id: "b", nama: "A" }, { id: "c", nama: "C" }], [{ id: "a", nama: "A", id_lama: ["b"] }]);
+  assert.equal(b.hilang, 1); assert.equal(b.contoh.find((x) => x.jenis === "hilang").id, "c");
+});
