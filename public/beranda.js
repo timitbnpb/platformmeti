@@ -13,12 +13,12 @@ const $ = (id) => document.getElementById(id);
 const nama = (x) => (typeof x === "string" ? x : x?.[bahasa()] ?? x?.en ?? x?.id ?? "");
 const ambil = (u) => fetch(u, { credentials: "same-origin" }).then((r) => { if (!r.ok) throw new Error(u + " " + r.status); return r.json(); });
 const aman = (u) => (/^(https?:\/\/|\/(?!\/))/i.test(u || "") ? u : "");
-const tautan = (u) => `href="${esc(aman(u) || "/")}"${/^https?:/i.test(u || "") ? ' target="_blank" rel="noopener noreferrer"' : ""}`;
+const tautanHtml = (u) => `href="${esc(aman(u) || "/")}"${/^https?:/i.test(u || "") ? ' target="_blank" rel="noopener noreferrer"' : ""}`;
 const fmt = (n) => angka(n, { desimal: Number.isInteger(n) ? 0 : n < 20 && Math.abs(n * 10 - Math.round(n * 10)) > 1e-6 ? 2 : 1 });
 let B = null, P = null, SAYA = null, jenis = "semua";
 
 /* ---------- kondisi nasional ---------- */
-const sumber = (a) => `<p class="bd-sbr">${a.sumber?.url ? `<a ${tautan(a.sumber.url)}>${esc(a.sumber.pendek || a.sumber.nama)}</a>` : esc(a.sumber?.nama)}${String(a.sumber?.nama).includes(a.tahun) ? "" : ", " + esc(a.tahun)}</p>`;
+const sumber = (a) => `<p class="bd-sbr">${a.sumber?.url ? `<a ${tautanHtml(a.sumber.url)}>${esc(a.sumber.pendek || a.sumber.nama)}</a>` : esc(a.sumber?.nama)}${String(a.sumber?.nama).includes(a.tahun) ? "" : ", " + esc(a.tahun)}</p>`;
 function gambarBauran() {
   const a = angkaKunci("bauran_energi_primer"), g = angkaKunci("target_ken_2030"), el = $("bdBauran");
   if (!a) { el.hidden = true; return; }
@@ -85,7 +85,7 @@ function gambarMinggu() {
   el.innerHTML = exHtml({
     ikon: "lonceng", topik: t("bd.baru.ey"), judulHtml: esc(t("bd.baru.j")), subHtml: esc(t("bd.baru.s", { tanggal: tanggal(B.dibangun_pada) })),
     isiHtml: `<div class="bd-saring" role="group" aria-label="${esc(t("bd.baru.j"))}">${ada1.map((k) => `<button type="button" data-j="${k}" aria-pressed="${k === jenis}">${esc(t("bd.j." + k))}</button>`).join("")}</div>
-      <ul class="bd-d">${pilih.map((x) => `<li><a class="bd-b" ${tautan(x.tautan)}><span class="bd-ik bd-ik-${esc(x.jenis)}">${x.foto && SAYA?.masuk ? `<img src="/api/foto-berita/${encodeURIComponent(x.foto.split("/").pop().replace(".webp", ""))}" alt="" width="40" height="40" loading="lazy">` : ikon(IK_J[x.jenis] || "berita", 20)}</span>
+      <ul class="bd-d">${pilih.map((x) => `<li><a class="bd-b" ${tautanHtml(x.tautan)}><span class="bd-ik bd-ik-${esc(x.jenis)}">${x.foto && SAYA?.masuk ? `<img src="/api/foto-berita/${encodeURIComponent(x.foto.split("/").pop().replace(".webp", ""))}" alt="" width="40" height="40" loading="lazy">` : ikon(IK_J[x.jenis] || "berita", 20)}</span>
         <span><strong>${esc(nama(x.judul))}</strong><small>${esc([t("bd.j." + x.jenis), x.tanggal && tanggal(x.tanggal), x.sumber].filter(Boolean).join(", "))}</small></span></a></li>`).join("")}</ul>`,
     kakiHtml: lihatSemuaHtml("/baru", t("bd.baru.semua")),
   });
@@ -103,7 +103,7 @@ function gambarAgenda() {
   if (!a.length) { gambarIsi(); return; }
   $("bdAgenda").innerHTML = exHtml({
     ikon: "kalender", topik: t("bd.agenda.ey"), judulHtml: esc(t("bd.agenda.j")),
-    isiHtml: `<ul class="bd-d">${a.map((x) => { const [h, b] = tanggal(x.tanggal).split(" "); return `<li><a class="bd-b" ${tautan(x.tautan || "/kalender")}><time class="bd-tgl" datetime="${esc(x.tanggal)}"><b>${esc(h)}</b>${esc(b)}</time><span><strong>${esc(nama(x.judul))}</strong><small>${esc([tanggal(x.tanggal), x.tempat || x.provinsi].filter(Boolean).join(", "))}</small></span></a></li>`; }).join("")}</ul>`,
+    isiHtml: `<ul class="bd-d">${a.map((x) => { const [h, b] = tanggal(x.tanggal).split(" "); return `<li><a class="bd-b" ${tautanHtml(x.tautan || "/kalender")}><time class="bd-tgl" datetime="${esc(x.tanggal)}"><b>${esc(h)}</b>${esc(b)}</time><span><strong>${esc(nama(x.judul))}</strong><small>${esc([tanggal(x.tanggal), x.tempat || x.provinsi].filter(Boolean).join(", "))}</small></span></a></li>`; }).join("")}</ul>`,
     kakiHtml: lihatSemuaHtml("/kalender", t("bd.agenda.semua")),
   });
 }
@@ -113,7 +113,7 @@ function gambarPeluang() {
   const p = (B.peluang || []).slice(0, 7), el = $("bdPeluang");
   if (!p.length) { el.hidden = true; } else el.innerHTML = exHtml({
     ikon: "lelang", topik: t("bd.pel.ey"), judulHtml: esc(t("bd.pel.j")), subHtml: esc(t("bd.pel.s")),
-    isiHtml: `<ul class="bd-d">${p.map((x) => `<li><a class="bd-b" ${tautan(x.tautan)}><span class="bd-ik">${ikon(IK_TEK[x.teknologi] || "tek-listrik", 20)}</span><span><strong>${esc(nama(x.nama))}</strong><small>${esc([x.teknologi && ada("beranda.tek." + x.teknologi) && t("beranda.tek." + x.teknologi), x.provinsi, x.tahap && (ada("bd.tahap." + x.tahap) ? t("bd.tahap." + x.tahap) : nama(x.tahap))].filter(Boolean).join(", "))}</small></span>${Number.isFinite(x.mw) ? `<span class="bd-mw">${esc(fmt(x.mw))} <small>MW</small></span>` : ""}</a></li>`).join("")}</ul>`,
+    isiHtml: `<ul class="bd-d">${p.map((x) => `<li><a class="bd-b" ${tautanHtml(x.tautan)}><span class="bd-ik">${ikon(IK_TEK[x.teknologi] || "tek-listrik", 20)}</span><span><strong>${esc(nama(x.nama))}</strong><small>${esc([x.teknologi && ada("beranda.tek." + x.teknologi) && t("beranda.tek." + x.teknologi), x.provinsi, x.tahap && (ada("bd.tahap." + x.tahap) ? t("bd.tahap." + x.tahap) : nama(x.tahap))].filter(Boolean).join(", "))}</small></span>${Number.isFinite(x.mw) ? `<span class="bd-mw">${esc(fmt(x.mw))} <small>MW</small></span>` : ""}</a></li>`).join("")}</ul>`,
     kakiHtml: lihatSemuaHtml("/lelang", t("bd.pel.semua")),
   });
   const s = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi", "ditunda", "dibatalkan"].map((k) => [k, B.tahap?.[k]]).filter(([, v]) => v?.n);
@@ -136,14 +136,14 @@ async function gambarPilihan() {
   const data = Object.fromEntries(await Promise.all([...new Set(pilih.map(([j]) => j))].map(async (j) => [j, new Map((await ambil(`/data/${SUMBER_PILIH[j][0]}.json`)).baris.map((r) => [String(r.id), r]))])));
   const isi = pilih.flatMap(([j, id]) => { const r = data[j].get(id); return r ? [[j, SUMBER_PILIH[j][2](r)]] : []; });
   if (isi.length) $("bdPilihan").innerHTML = exHtml({ ikon: "bintang", topik: t("bd.pil.ey"), judulHtml: esc(t("bd.pil.j")),
-    isiHtml: `<ul class="bd-d bd-d3">${isi.map(([j, [jd, u, ket]]) => `<li><a class="bd-b" ${tautan(u)}><span class="bd-ik">${ikon(SUMBER_PILIH[j][1], 20)}</span><span><strong>${esc(nama(jd))}</strong><small>${esc(ket.filter(Boolean).join(", "))}</small></span></a></li>`).join("")}</ul>` });
+    isiHtml: `<ul class="bd-d bd-d3">${isi.map(([j, [jd, u, ket]]) => `<li><a class="bd-b" ${tautanHtml(u)}><span class="bd-ik">${ikon(SUMBER_PILIH[j][1], 20)}</span><span><strong>${esc(nama(jd))}</strong><small>${esc(ket.filter(Boolean).join(", "))}</small></span></a></li>`).join("")}</ul>` });
 }
 
 /* ---------- jelajah menurut kebutuhan (E-01) ---------- */
 const JALUR = { investor: ["/proyek", "/lelang", "/investasi", "/analisis-lima", "/cek-lokasi"], pemda: ["/wilayah", "/indeks", "/regulasi", "/akses-energi", "/desa-energi"], anggota: ["/direktori", "/ruang-analisis", "/tanya", "/pustaka", "/kalender"] };
 function gambarJelajah() {
   const peta = new Map(SEMUA.map((x) => [x.jalur, x]));
-  $("bdJelajah").innerHTML = `<h2>${esc(t("bd.jl.j"))}</h2><div class="bd-j">${Object.entries(JALUR).map(([k, v]) => `<section><h3>${esc(t("bd.jl." + k))}</h3><ul>${v.filter((j) => peta.has(j)).map((j) => `<li><a href="${j}">${ikon(peta.get(j).ikon, 20)}<span>${esc(t("ps.h." + kodeHal(j)))}</span></a></li>`).join("")}</ul></section>`).join("")}</div>`;
+  $("bdJelajah").innerHTML = `<h2>${esc(t("bd.jl.j"))}</h2><div class="bd-j">${Object.entries(JALUR).map(([k, v]) => `<section><h3>${esc(t("bd.jl." + k))}</h3><ul>${v.filter((j) => peta.has(j)).map((j) => `<li><a href="${esc(j)}">${ikon(peta.get(j).ikon, 20)}<span>${esc(t("ps.h." + kodeHal(j)))}</span></a></li>`).join("")}</ul></section>`).join("")}</div>`;
 }
 const pintuMasuk = () => `<div class="bd-masuk"><a href="/masuk">${esc(t("jm.masuk"))}</a><a href="/daftar">${esc(t("bd.daftar"))}</a></div>`;
 function gambarTamu() {

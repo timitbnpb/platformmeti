@@ -1,0 +1,48 @@
+/* Kartu analisis; dimuat oleh inti/analisis_kartu.js di halaman mana pun. Hanya token tema.css. */
+.an-kartu{display:flex;flex-direction:column;height:100%;min-width:0;margin:0}
+.an-kartu>.jm-ex-bd{flex:1;display:flex;flex-direction:column;gap:12px;min-width:0}
+.an-kartu .jm-ex-aksi{display:flex;gap:4px;flex:none}
+.an-ik{display:inline-grid;place-items:center;width:var(--target);height:var(--target);border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);color:var(--ink2);cursor:pointer}
+.an-ik:hover{border-color:var(--accent);color:var(--accent)}
+.an-ik[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.an-menu{position:fixed;inset:auto;margin:0;padding:6px;min-width:220px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow)}
+.an-menu:popover-open{display:grid}
+.an-menu button{display:flex;align-items:center;gap:10px;min-height:var(--target);padding:0 12px;border:0;border-radius:var(--r-sm);background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
+.an-menu button:hover{background:var(--surface)}
+.an-angka{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:0}
+.an-angka b{font-family:var(--display);font-size:var(--t-h2);color:var(--head);white-space:nowrap;font-variant-numeric:tabular-nums}
+.an-angka b small{font-size:var(--t-kecil);font-weight:600;color:var(--ink2)}
+.an-angka span{flex:1 1 180px;color:var(--ink2);font-size:var(--t-kecil)}
+.an-angka em{font-style:normal;font-weight:700;color:var(--ink)}
+.an-pilihan{display:flex;flex-wrap:wrap;gap:8px}
+.an-grafik{min-width:0}
+.an-grafik .an-gf{max-width:100%;height:auto}
+.an-b{fill:var(--data1);fill-opacity:.6}.an-b1,.an-b:hover{fill-opacity:1}
+.an-s0{fill:var(--data1)}.an-s1{fill:var(--data2)}.an-s2{fill:var(--data3)}.an-s3{fill:var(--data4)}.an-s4{fill:var(--data5)}.an-s5{fill:var(--accent-isi)}.an-s6{fill:var(--line-ctl)}
+.an-gar{fill:none;stroke-width:2.5;stroke-linejoin:round}
+.an-g0{stroke:var(--data1)}.an-g1{stroke:var(--data2)}.an-g2{stroke:var(--data3)}.an-g3{stroke:var(--data4)}.an-g4{stroke:var(--data5)}.an-g5{stroke:var(--accent-isi)}.an-g6{stroke:var(--line-ctl)}
+.an-t{fill:var(--data1);fill-opacity:.5;stroke:var(--card)}.an-t1{fill:var(--accent-isi);fill-opacity:1}
+.an-legenda{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;margin:8px 0 0;padding:0;font-size:var(--t-kecil);color:var(--ink2)}
+.an-legenda li{display:flex;align-items:center;gap:6px}
+.an-h0{--an-isi:0%}.an-h1{--an-isi:12%}.an-h2{--an-isi:22%}.an-h3{--an-isi:34%}.an-h4{--an-isi:48%}.an-h5{--an-isi:62%}
+.an-panas td.an-h{background:color-mix(in srgb,var(--data1) var(--an-isi),var(--card))}
+.an-kartu .jm-tabel th,.an-kartu .jm-tabel td{padding-inline:8px}
+.an-ringkas .jm-tabel{font-size:var(--t-kecil)}
+.an-ringkas .jm-tabel th{white-space:normal;vertical-align:bottom}
+.an-nama{font-weight:600;min-width:132px}
+.an-prov{fill:color-mix(in srgb,var(--data1) calc(var(--an-isi) + 25%),var(--card));stroke:var(--card);stroke-width:.6}
+.an-prov.an-h0{fill:var(--line)}
+.an-skala{display:flex;align-items:center;gap:8px;margin:6px 0 0;font-size:var(--t-kecil);color:var(--ink2)}
+.an-atas{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 16px;margin:10px 0 0;padding-left:20px;font-size:var(--t-kecil)}
+.an-atas li span{margin-right:8px}.an-atas b{white-space:nowrap;font-variant-numeric:tabular-nums}
+.an-no{display:inline-block;min-width:22px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.an-mini{display:block;width:100%;height:4px;margin-top:4px}
+.an-mini-b{fill:var(--data1)}
+.an-kaki{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;width:100%}
+.an-cara summary{display:inline-flex;align-items:center;gap:6px;min-height:var(--target);cursor:pointer;font-size:var(--t-kecil);font-weight:600;color:var(--accent)}
+.an-cara[open]{flex-basis:100%}
+.an-cara p{margin:4px 0 0;max-width:72ch;font-size:var(--t-kecil);color:var(--ink2)}
+.an-buka{margin-left:auto;white-space:nowrap}
+.an-terkait-hal{display:flex;flex-wrap:wrap;gap:6px;margin-left:auto}
+.an-taut{display:inline-flex;align-items:center;gap:6px;min-height:var(--target);padding:0 12px;border:1px solid var(--line);border-radius:var(--r-pil);font-size:var(--t-kecil);color:var(--ink)}
+.an-taut:hover{border-color:var(--accent);color:var(--accent)}

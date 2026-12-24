@@ -18,11 +18,12 @@ import { muatRekon, cakupanHtml } from "/inti/cakupan.js";
 import { pasangKeputusan } from "/proyek_keputusan.js";
 import { pasangTender } from "/proyek_tender.js";
 import { peristiwaPopupHtml } from "/peristiwa_komitmen.js";
+import { barisRinci } from "/inti/agregat_proyek.js";
 
 const $ = (id) => document.getElementById(id);
 const TAHUN = new Date().getFullYear();
 const TAHAP = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi"];
-const URUT_ST = [...TAHAP, "dibatalkan"];
+const URUT_ST = [...TAHAP, "ditunda", "dibatalkan"];
 const TIDAK = "tidak-diketahui";
 const TEK_WARNA = { surya: "--data4", bayu: "--data3", hidro: "--data5", "panas-bumi": "--warn", bioenergi: "--data2", "biomassa-sampah": "--data1", penyimpanan: "--ink2", nuklir: "--bad" };
 const BATAS = 15;
@@ -46,8 +47,8 @@ const isi = $("isi");
 
 let DATA, PROG;
 try {
-  const [p, g] = await Promise.all([ambil("/data/proyek.json"), ambil("/data/program.json")]);
-  DATA = p; PROG = g;
+  const [p, g, tp] = await Promise.all([ambil("/data/proyek.json"), ambil("/data/program.json"), ambil("/data/proyek_terpadu.json")]);
+  DATA = { dibangun_pada: tp.dibangun_pada, baris: barisRinci(tp, p) }; PROG = g;
 } catch (e) {
   isi.innerHTML = `<div class="jm-kartu">${galatHtml("jaringan")}</div>`;
   isi.querySelector("[data-aksi=ulang]").addEventListener("click", () => location.reload());
@@ -136,10 +137,11 @@ function kepalaSeksi() {
   kepalaTabel();
 }
 function kepalaTabel() {
+  const smb = sumberHtml(`${esc(t("pj.sumber", { tgl: tanggal(DATA.dibangun_pada, { gaya: "panjang" }), dok: dokSumber() }))}<br>${esc(t("pj.sumber.rinci"))}`);
   const mw = jumlahMW(tampil), telat = tampil.filter((r) => r.telat).length, cr = hitung(tampil, (r) => r.st);
   ex("exTahap", { ikon: "status", topik: t("pj.ex.tahap"), judulHtml: `${hl(num(cr.konstruksi || 0))} ${esc(t("pj.ex.tahap.j"))}`, subHtml: esc(t("pj.ex.tahap.s")), aksiHtml: aksiHtml() });
-  ex("exTelat", { ikon: "kalender", topik: t("pj.ex.telat"), judulHtml: `${hl(num(telat))} ${esc(t("pj.ex.telat.j"))}`, subHtml: esc(t("pj.telat.ket", { tahun: TAHUN })), aksiHtml: aksiHtml({ csv: true }) });
-  ex("exDaftar", { ikon: "tabel", topik: t("pj.ex.daftar"), judulHtml: `${hl(num(tampil.length))} ${esc(t("pj.ex.daftar.j"))}`, subHtml: `${esc(t("pj.ex.daftar.s", { mw: num(mw, 0) }))} ${estPil()}`, aksiHtml: aksiHtml({ csv: true }) });
+  ex("exTelat", { ikon: "kalender", topik: t("pj.ex.telat"), judulHtml: `${hl(num(telat))} ${esc(t("pj.ex.telat.j"))}`, subHtml: esc(t("pj.telat.ket", { tahun: TAHUN })), aksiHtml: aksiHtml({ csv: true }) + smb });
+  ex("exDaftar", { ikon: "tabel", topik: t("pj.ex.daftar"), judulHtml: `${hl(num(tampil.length))} ${esc(t("pj.ex.daftar.j"))}`, subHtml: `${esc(t("pj.ex.daftar.s", { mw: num(mw, 0) }))} ${estPil()}`, aksiHtml: aksiHtml({ csv: true }) + smb });
 }
 const dokSumber = () => [...new Set(SEMUA.flatMap((r) => (r.p.sumber || []).map((s) => String(s.jenis || s.dokumen).toUpperCase())))].slice(0, 4).join(", ");
 
@@ -148,7 +150,7 @@ const progNamaPendek = (id) => (ada("pj.pn." + id) ? t("pj.pn." + id) : progNama
 let REKON = null;
 muatRekon().then((r) => { REKON = r; if (r) { const el = document.getElementById("pjCakupan"); if (el) el.innerHTML = cakupanHtml(r, { id: "selisih" }); gambarHero(); if (location.hash === "#selisih") document.getElementById("selisih")?.scrollIntoView(); } });
 function gambarHero() {
-  const n = REKON?.angka_proyek?.terlacak ?? SEMUA.length, mw = jumlahMW(SEMUA), st = hitung(SEMUA, (r) => r.st);
+  const n = SEMUA.length, mw = jumlahMW(SEMUA), st = hitung(SEMUA, (r) => r.st);
   const [kv, ks] = mw >= 10000 ? [num(mw / 1000, 1), "GW"] : [num(mw, 0), "MW"];
   khUbin("pjAngka", [{ ikon: "proyek", nilai: num(n), label: t("pj.k.total") }, { ikon: "analisis", nilai: kv, satuan: ks, label: t("pj.k.kap_daftar", { n: num(SEMUA.length) }) }, { ikon: "status", nilai: num(st.konstruksi || 0), label: labSt("konstruksi") }, { ikon: "centang", nilai: num(st.beroperasi || 0), label: labSt("beroperasi") }, { ikon: "kalender", nilai: num(SEMUA.filter((r) => r.telat).length), label: t("pj.k.telat") }]);
   segarHero(); kepalaSeksi();
@@ -222,7 +224,7 @@ function gambarCorong() {
 }
 
 /* ---------- tabel (urut + paging) ---------- */
-const selNama = (r) => `<span class="jm-id"><b><a class="jm-pj-nm" href="/p/${esc(r.id)}">${esc(r.nama)}</a></b>${r.p.nama_perlu_tinjau ? `<span class="jm-pj-tinjau">${esc(t("pj.tinjau"))}</span>` : ""}</span>`;
+const selNama = (r) => `<span class="jm-id"><b>${r.p.profil ? `<a class="jm-pj-nm" href="/p/${esc(r.id)}">${esc(r.nama)}</a>` : `<span class="jm-pj-nm">${esc(r.nama)}</span>`}</b>${r.p.nama_perlu_tinjau ? `<span class="jm-pj-tinjau">${esc(t("pj.tinjau"))}</span>` : ""}</span>`;
 const progIds = (r) => (r.psn && !r.prog.includes("psn") ? [...r.prog, "psn"] : r.prog);
 const PROG_PIL = { ruptl: "RUPTL", "plts-100gw": "PLTS 100 GWp", wte: "WtE", psn: "PSN", jetp: "JETP", b50: "B50", e20: "E20" };
 const selProg = (r) => {
@@ -328,7 +330,7 @@ function rapikanPeta(peta) {
   }
 }
 /* pemilik 8 Nov 2026: status dan program masuk ke peta; titik bisa diwarnai menurut teknologi atau status */
-const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", dibatalkan: "--bad", [TIDAK]: "--ink2" };
+const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", ditunda: "--data4", dibatalkan: "--bad", [TIDAK]: "--ink2" };
 let WARNAI = "tek";
 const fiturSemua = () => {
   const w = {}; for (const k of TEKS) w[k] = warna(TEK_WARNA[k] || "--ink2");
@@ -527,7 +529,7 @@ $("pjPanel").addEventListener("click", (e) => {
 });
 
 /* ---------- program ---------- */
-const ST_BAR = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi", "dibatalkan", TIDAK];
+const ST_BAR = [...URUT_ST, TIDAK];
 const IMG = (f) => `/img/beranda/${f}.webp`;
 const IMG_PROG = { "plts-100gw": IMG("surya-cirata"), wte: IMG("sampah-psel"), b50: IMG("bioenergi-sawit"), e20: IMG("bioetanol-tebu"), ruptl: IMG("hidro-saguling"), psn: IMG("panas-bumi-sibayak"), jetp: IMG("bayu-sidrap") };
 const IMG_TEK = { surya: IMG("surya-cirata"), bayu: IMG("bayu-sidrap"), hidro: IMG("hidro-saguling"), "panas-bumi": IMG("panas-bumi-sibayak"), bioenergi: IMG("bioenergi-sawit"), "biomassa-sampah": IMG("biomassa-bantargebang"), nuklir: IMG("nuklir-siwabessy"), penyimpanan: IMG("penyimpanan-baterai") };
