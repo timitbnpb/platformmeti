@@ -71,8 +71,15 @@ export function tabel(akar, { kolom, baris, per = 10, satuan = "jm.pag.u.data", 
     }
   });
   gambar();
-  // CSV penuh (bukan hanya halaman terlihat)
-  akar.closest(".jm-ex")?.addEventListener("jm:csv", (e) => { e.detail.baris = [[tt("tabel.no"), ...kolom.map((c) => c.label)], ...susun().map((r, i) => [i + 1, ...kolom.map((c) => c.v(r) ?? "")])]; });
+  // CSV penuh (bukan hanya halaman terlihat). c.v bisa berupa kunci urut (status 0, jumlah penyebab 3), jadi kolom teks diambil dari yang tampil.
+  const nilaiEkspor = (c, r) => {
+    if (c.num || !c.f) return c.v(r) ?? "";
+    const w = document.createElement("template"); w.innerHTML = c.f(r);
+    for (const x of w.content.querySelectorAll("[aria-hidden=true]")) x.remove();
+    for (const x of w.content.querySelectorAll("small, br, p, li")) x.before(" ");
+    return w.content.textContent.replace(/\s+/g, " ").trim();
+  };
+  akar.closest(".jm-ex")?.addEventListener("jm:csv", (e) => { e.detail.baris = [[tt("tabel.no"), ...kolom.map((c) => c.label)], ...susun().map((r, i) => [i + 1, ...kolom.map((c) => nilaiEkspor(c, r))])]; });
   return { ulang: gambar };
 }
 

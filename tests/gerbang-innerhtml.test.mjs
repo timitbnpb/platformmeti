@@ -16,7 +16,8 @@ const AMAN_PANGGIL = /^(esc|t|angka|tanggal|ikon|Number|Math\.\w+|encodeURICompo
 function* berkasJs(d) {
   for (const e of fs.readdirSync(d, { withFileTypes: true })) {
     const p = path.join(d, e.name);
-    if (e.isDirectory()) { if (e.name !== 'vendor') yield* berkasJs(p); } else if (e.name.endsWith('.js')) yield p;
+    // xlsx.js menyusun XML (bukan HTML) dan meng-escape lewat x(); isinya diuji tests/xlsx.test.mjs.
+    if (e.isDirectory()) { if (e.name !== 'vendor') yield* berkasJs(p); } else if (e.name.endsWith('.js') && !p.endsWith(path.join('inti', 'xlsx.js'))) yield p;
   }
 }
 
@@ -32,7 +33,8 @@ export function pindai(src) {
       if (c === '/' && d === '/') { while (i < src.length && src[i] !== '\n') i++; continue; }
       if (c === '/' && d === '*') { i = src.indexOf('*/', i + 2) + 2; continue; }
       if (c === '"' || c === "'") { i++; while (src[i] !== c) i += src[i] === '\\' ? 2 : 1; i++; bersih += '""'; continue; }
-      if (c === '`') { i = templ(i); bersih += '""'; continue; }
+      // Template bersarang dicatat nomornya: aturan field teks menelusurinya; ratchet menganggapnya aman seperti "".
+      if (c === '`') { const r = templ(i); i = r.akhir; bersih += '"\x01' + r.no + '"'; continue; }
       if (c === '/' && /(^|[(,=:[!&|?{};<>+\-*%~^]|\breturn|\btypeof)$/.test(bersih.trimEnd())) { // literal regex
         i++; let kls = false;
         while (i < src.length && (kls || src[i] !== '/')) { if (src[i] === '\\') i++; else if (src[i] === '[') kls = true; else if (src[i] === ']') kls = false; i++; }
@@ -53,7 +55,7 @@ export function pindai(src) {
       quasi += src[i++];
     }
     hasil.push({ quasi, exprs, baris: baris(mulai) });
-    return i + 1;
+    return { akhir: i + 1, no: hasil.length - 1 };
   }
   kode(0, false);
   return hasil;
@@ -80,7 +82,7 @@ function balans(s, i) { let dp = 0; for (let k = i; k < s.length; k++) { if (s[k
 export function aman(e) {
   e = e.trim();
   while (e.startsWith('(') && balans(e, 0) === e.length - 1) e = e.slice(1, -1).trim();
-  if (e === '' || /^(""|[\d.]+|true|false|null|undefined)$/.test(e)) return true;
+  if (e === '' || /^(""|"\x01\d+"|[\d.]+|true|false|null|undefined)$/.test(e)) return true;
   const sam = pisah(e, '?');                       // cond ? a : b
   if (sam.length > 1) { const [a, ...b] = pisah(sam.slice(1).join('?'), ':'); return aman(a) && aman(b.join(':')); }
   for (const op of ['||', '??']) { const p = pisah(e, op); if (p.length > 1) return p.every(aman); }
@@ -150,4 +152,38 @@ test('ratchet innerHTML: tidak ada pelanggaran baru, daftar sisa hanya menyusut'
   assert.deepEqual(baru, [], 'sisipan ${} mentah BARU ke HTML: bungkus dengan esc(...)');
   const susut = Object.keys(sisa).filter((k) => (kunci[k] ?? 0) < sisa[k]);
   assert.deepEqual(susut, [], 'sudah dibersihkan: perbarui tests/fixture/innerhtml-sisa.json (INNERHTML_TULIS=1)');
+});
+
+// Aturan tanpa ratchet (24 Des 2026): field teks isian orang (x.nama, x.judul, ...) tidak boleh masuk template HTML tanpa esc(),
+// termasuk lewat template bersarang tanpa tag, ternary, ||, && dan +. Argumen pemanggilan tidak ditelusuri (pembantu meng-escape).
+const FIELD_TEKS = /^[\w$]+(\??\.[\w$]+|\[[\w$]+\])*\??\.(nama|judul|uraian|pesan|deskripsi|ringkas|ringkasan|keterangan|catatan|alasan|alamat|instansi|jabatan|surel|bio|penerbit)$/;
+const RE_HTML = /<[a-zA-Z/!]/;
+// Nilai dari konstanta di kode (bukan isian orang): GRUP di terhubung.js, SOSMED di sosmed.js.
+const DARI_KODE = new Set(['public/direktori/terhubung.js g.judul', 'public/inti/sosmed.js s.nama']);
+export function fieldMentah(src) {
+  const T = pindai(src), hasil = [];
+  const daun = (e, baris) => {
+    e = e.trim();
+    while (e.startsWith('(') && balans(e, 0) === e.length - 1) e = e.slice(1, -1).trim();
+    const tanya = pisah(e, '?');
+    if (tanya.length > 1) return pisah(tanya.slice(1).join('?'), ':').forEach((x) => daun(x, baris));
+    for (const op of ['||', '??', '+']) { const p = pisah(e, op); if (p.length > 1) return p.forEach((x) => daun(x, baris)); }
+    const dan = pisah(e, '&&'); if (dan.length > 1) return daun(dan[dan.length - 1], baris);
+    const sarang = /^"\x01(\d+)"$/.exec(e);
+    if (sarang) { const t = T[sarang[1]]; if (!RE_HTML.test(t.quasi)) t.exprs.forEach((x) => daun(x, t.baris)); return; }
+    if (FIELD_TEKS.test(e) && !/^[A-Z][A-Z0-9_]*\./.test(e)) hasil.push(`${baris} ${e}`);
+  };
+  for (const t of T) if (RE_HTML.test(t.quasi)) t.exprs.forEach((e) => daun(e, t.baris));
+  return hasil;
+}
+
+test('field teks: tidak ada yang masuk template HTML tanpa esc()', () => {
+  assert.deepEqual(fieldMentah('a.innerHTML = `<p>${d.nama}${x ? `${r.judul} (${n})` : ""}${d?.uraian || "-"}</p>`;').length, 3);
+  assert.deepEqual(fieldMentah('a.innerHTML = `<p>${esc(d.nama)}${pil(`${r.judul}`)}${x ? `${esc(r.judul)}` : ""}</p>`; const k = `${d.nama}`;'), []);
+  const temuan = [];
+  for (const p of berkasJs(path.join(R, 'public'))) for (const v of fieldMentah(fs.readFileSync(p, 'utf8'))) {
+    const [baris, e] = v.split(' '), rel = path.relative(R, p);
+    if (!DARI_KODE.has(`${rel} ${e}`)) temuan.push(`${rel}:${baris} ${e}`);
+  }
+  assert.deepEqual(temuan, [], 'bungkus dengan esc(...)');
 });

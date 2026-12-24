@@ -5,10 +5,6 @@
 .an-ik{display:inline-grid;place-items:center;width:var(--target);height:var(--target);border:1px solid var(--line);border-radius:var(--r-sm);background:var(--card);color:var(--ink2);cursor:pointer}
 .an-ik:hover{border-color:var(--accent);color:var(--accent)}
 .an-ik[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
-.an-menu{position:fixed;inset:auto;margin:0;padding:6px;min-width:220px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);box-shadow:var(--shadow)}
-.an-menu:popover-open{display:grid}
-.an-menu button{display:flex;align-items:center;gap:10px;min-height:var(--target);padding:0 12px;border:0;border-radius:var(--r-sm);background:none;color:var(--ink);font:inherit;text-align:left;cursor:pointer}
-.an-menu button:hover{background:var(--surface)}
 .an-angka{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin:0}
 .an-angka b{font-family:var(--display);font-size:var(--t-h2);color:var(--head);white-space:nowrap;font-variant-numeric:tabular-nums}
 .an-angka b small{font-size:var(--t-kecil);font-weight:600;color:var(--ink2)}

@@ -359,6 +359,6 @@ export async function pasangAngkaLain(akar = document) {
   const ada = await potretRekon;
   for (const k of kartu) {
     k.dataset.besaranSiap = "1";
-    if (ada.has(k.dataset.besaran)) k.insertAdjacentHTML("beforeend", `<a class="jm-angka-lain" href="/rekonsiliasi#${encodeURIComponent(k.dataset.besaran)}">${ikon("banding", 14)}<span>${esc(t("rkn.angka_lain"))}</span></a>`);
+    if (ada.has(k.dataset.besaran)) k.insertAdjacentHTML("beforeend", `<a class="jm-angka-lain" href="/data?tab=rekonsiliasi#${encodeURIComponent(k.dataset.besaran)}">${ikon("banding", 14)}<span>${esc(t("rkn.angka_lain"))}</span></a>`);
   }
 }
