@@ -34,7 +34,7 @@ export const SITUS = [
     { k: "tenaga", hal: [["/kerja", "akademi"]] },
   ] },
   { k: "data", ikon: "analisis", sub: [
-    { k: "temuan", hal: [["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/indeks", "medali"], ["/indeks-keyakinan", "survei"], ["/asean", "asean"], ["/banding", "banding"]] },
+    { k: "temuan", hal: [["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/indeks-keyakinan", "survei"], ["/asean", "asean"], ["/banding", "banding"]] },
     { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/lembar", "ringkasan"], ["/rekonsiliasi", "status"], ["/metode", "metode"]] },
     { k: "rujukan", hal: [["/pustaka", "buku"], ["/panduan", "kamus"], ["/topik", "wisuda"], ["/sejarah", "jejak"]] },
   ] },

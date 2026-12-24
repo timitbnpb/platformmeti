@@ -123,6 +123,7 @@ export function rencanaHit({ ua, cf, ip, bahasa, dest, referer, host, utm, jalur
 let cacahBot = 0;
 export async function catatHit(env, req, status, kini = Date.now()) {
   const url = new URL(req.url);
+  if (/prefetch/.test(req.headers.get("sec-purpose") || "")) return false;   // dimuat awal saat kursor mendekat (spekulasi.json), belum tentu dibuka
   if (status !== 200 || !halamanDihitung(req.method, url.pathname)) return false;   // 3xx/4xx/5xx (gerbang masuk, 404) tidak menulis D1
   const ua = req.headers.get("user-agent") || "", ip = req.headers.get("cf-connecting-ip") || "", cf = req.cf || {};
   const rentang = await hak.lalinRentang(env, kini, cidrKe);

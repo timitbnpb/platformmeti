@@ -5,11 +5,14 @@
 import { bukaPeramban, cariChrome } from "./_peramban.mjs";
 
 const arg = process.argv.slice(2), basis = (arg.find((a) => a.startsWith("--basis=")) || "--basis=http://localhost:8871").slice(8);
-const jalur = arg.filter((a) => a.startsWith("/")), { UKUR_SUREL: surel, UKUR_SANDI: sandi } = process.env;
-if (!cariChrome() || !jalur.length || !surel || !sandi) { console.error("butuh Chrome, UKUR_SUREL, UKUR_SANDI, dan minimal satu jalur"); process.exit(1); }
-const r = await fetch(basis + "/api/masuk", { method: "POST", headers: { "content-type": "application/json", origin: basis, "x-pb": "1" }, body: JSON.stringify({ surel, sandi }) });
-if (!r.ok) { console.error("gagal masuk", r.status); process.exit(1); }
-const kuki = r.headers.getSetCookie().map((c) => c.split(";")[0]);
+const jalur = arg.filter((a) => a.startsWith("/")), { UKUR_SUREL: surel, UKUR_SANDI: sandi, UKUR_KUKI } = process.env;
+if (!cariChrome() || !jalur.length || !(UKUR_KUKI || (surel && sandi))) { console.error("butuh Chrome, UKUR_SUREL dan UKUR_SANDI (atau UKUR_KUKI dari proses lain), dan minimal satu jalur"); process.exit(1); }
+let kuki = UKUR_KUKI ? [UKUR_KUKI] : null;
+if (!kuki) {
+  const r = await fetch(basis + "/api/masuk", { method: "POST", headers: { "content-type": "application/json", origin: basis, "x-pb": "1" }, body: JSON.stringify({ surel, sandi }) });
+  if (!r.ok) { console.error("gagal masuk", r.status); process.exit(1); }
+  kuki = r.headers.getSetCookie().map((c) => c.split(";")[0]);
+}
 const P = await bukaPeramban();
 const JEJAK = `window.__u={lcp:0,kepala:0};new PerformanceObserver(l=>{for(const e of l.getEntries())__u.lcp=e.startTime}).observe({type:"largest-contentful-paint",buffered:true});
 new MutationObserver((_,o)=>{if(document.querySelector("#kepala .jm-merek")){__u.kepala=performance.now();o.disconnect()}}).observe(document,{childList:true,subtree:true});`;

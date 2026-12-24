@@ -129,6 +129,7 @@ Dua puluh pertanyaan untuk pemilik sebelum mulai membangun. Kolom "Bawaan" dipak
 | E-18 | Bot WhatsApp dibangun. Hanya nomor terdaftar, mesin di Mac mini, nomor khusus dari pemilik. | - |
 | E-19 | Lima analisis dibangun: proyeksi bauran, kelayakan finansial, risiko proyek macet, kesiapan provinsi, dampak regulasi. Yang belum diuji berlabel hipotesis. | - |
 | E-20 | Rilis sekali di akhir. | - |
+| E-21 | Semua teknik percepatan Sistem Pabrik dibawa ke METI. `public/` tetap sumber tanpa framework dan bisa dijalankan langsung; saat terbit `scripts/mesin/bangun.mjs` menghasilkan `dist/` (modul digabung, nama bersidik, komentar dibuang, kamus per halaman, data beralamat versi). Batas ukuran di `tests/bangun.test.mjs` hanya boleh turun. | D4, ADR-03 |
 
 ## D. Perubahan sesudah rilis awal
 

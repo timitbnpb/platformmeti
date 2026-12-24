@@ -3,7 +3,7 @@
    Halaman memberi <header class="top" id="kepala"></header>, opsional <div id="pita"></div> dan <footer class="jm-kaki" id="kaki"></footer>. */
 import { SITUS, rumah, kodeHal } from "/inti/peta_situs.js";
 import { mulaiPwa, bersihkanPerangkat } from "/inti/pwa.js";
-import { t, angka, mulaiBahasa, gantiBahasa, bahasa } from "/i18n.js";
+import { t, angka, mulaiBahasa, gantiBahasa, bahasa, pilihBahasa } from "/i18n.js";
 import { api, esc, ikon, nanti } from "/inti/umum.js";
 import { subnavHtml } from "/inti/komponen.js";
 import { pasangRel } from "/inti/rel.js";
@@ -29,8 +29,17 @@ const benderaImg = (b) => `<img src="/img/bendera/${b === "zh" ? "cn" : b === "e
 
 const boleh = (hak, s) => hak === null || (hak === "masuk" && s.masuk) || (hak === "staf" && s.masuk && STAF.includes(s.peran)) || (hak === "admin" && s.masuk && ["admin", "super"].includes(s.peran));
 
+/* Salinan data akun untuk tab ini: halaman berikutnya langsung tampil, lalu dicocokkan dengan server; bila berbeda, halaman dimuat ulang.
+   Hanya tampilan yang memakainya: hak tetap diperiksa server di tiap permintaan. Dihapus saat keluar (bersihkanPerangkat) dan mati bersama tab. */
+const KUNCI_SAYA = "jm-saya", POKOK = ["masuk", "peran", "nama", "bahasa", "wajib_ganti", "perlu_totp"];
+const simpanSaya = (s) => { try { s?.masuk ? sessionStorage.setItem(KUNCI_SAYA, JSON.stringify(s)) : sessionStorage.removeItem(KUNCI_SAYA); } catch (e) {} };
 async function ambilSaya() {
-  try { return await api("/api/saya"); } catch (e) { return { masuk: false, galat: true }; }
+  const baru = api("/api/saya").then((s) => (simpanSaya(s), s), () => ({ masuk: false, galat: true }));
+  let lama = null;
+  try { lama = JSON.parse(sessionStorage.getItem(KUNCI_SAYA)); } catch (e) {}
+  if (!lama?.masuk || !document.getElementById("kepala")) return baru;
+  baru.then((s) => { if (!s.galat && POKOK.some((k) => s[k] !== lama[k])) location.reload(); });
+  return lama;
 }
 
 const temaEfektif = () => document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -63,7 +72,7 @@ function gambarKepala(el, saya) {
   el.innerHTML = `
     <a class="jm-lewati" href="#${esc(sasaranIsi(el))}" data-i18n="jm.lewati">${t("jm.lewati")}</a>
     <button type="button" class="iconbtn" id="burger" aria-expanded="false" aria-controls="menu" data-i18n-attr="aria-label:jm.menu;title:jm.menu" aria-label="${t("jm.menu")}" title="${t("jm.menu")}">${ikon("burger", 22)}</button>
-    <a class="jm-merek" href="/" aria-label="${t("jm.merek")}"><img src="/img/logo-meti-tanda.png" width="42" height="40" alt=""><span data-i18n="jm.merek">${t("jm.merek")}</span></a>
+    <a class="jm-merek" href="/" aria-label="${t("jm.merek")}"><img src="/img/logo-meti-tanda-96.webp" width="42" height="40" alt=""><span data-i18n="jm.merek">${t("jm.merek")}</span></a>
     <nav class="tabs" id="menu" data-i18n-attr="aria-label:jm.menu" aria-label="${t("jm.menu")}">${tab}</nav>
     <div class="jm-sisi">
       <button type="button" class="iconbtn jm-bulat jm-cari-kotak" id="cari" aria-haspopup="dialog" data-i18n-attr="aria-label:cari.tombol;title:cari.tombol" aria-label="${t("cari.tombol")}" title="${t("cari.tombol")}">${ikon("cari", 20)}<span class="jm-cari-kotak-t" data-i18n="cari.kotak">${t("cari.kotak")}</span><span class="jm-cari-kotak-k" aria-hidden="true"><kbd>${/mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent || "") ? "⌘" : "Ctrl"}</kbd><kbd>K</kbd></span></button>
@@ -136,7 +145,7 @@ function kakiHtml() {
   const kol = KOLOM.map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map((j) => { const k = "ps.h." + kodeHal(j); return `<li><a href="${j}">${ikon(rumah(j).ikon, 16)}<span data-i18n="${k}">${t(k)}</span></a></li>`; }).join("")}</ul></nav>`).join("");
   const kontak = KONTAK.map(([k, v, ik, u]) => `<li><span class="jm-kaki-ik">${SVG(ik, 16)}</span><span><small data-i18n="${k}">${t(k)}</small><a href="${u}"${u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${v}</a></span></li>`).join("");
   return `<div class="jm-kaki-isi jm-wadah">
-    <div class="jm-kaki-k1"><div class="jm-kaki-merek"><span class="jm-kaki-logo"><img src="/img/logo-meti-tanda.png" width="40" height="38" alt=""></span><div><strong>METI</strong><span data-i18n="jm.kaki_org_pendek">${t("jm.kaki_org_pendek")}</span></div></div>
+    <div class="jm-kaki-k1"><div class="jm-kaki-merek"><span class="jm-kaki-logo"><img src="/img/logo-meti-tanda-96.webp" width="40" height="38" alt=""></span><div><strong>METI</strong><span data-i18n="jm.kaki_org_pendek">${t("jm.kaki_org_pendek")}</span></div></div>
       <ul class="jm-kaki-stat" id="kakiStat"><li title="${t("jm.kaki.sumber_berdiri")}" data-i18n-attr="title:jm.kaki.sumber_berdiri"><i>${ikon("kalender", 18)}</i><b>1999</b><span data-i18n="jm.kaki.berdiri">${t("jm.kaki.berdiri")}</span></li></ul></div>
     ${kol}
   </div>
@@ -200,8 +209,9 @@ if (typeof window !== "undefined" && !window.__jmPageshow) {
   });
 }
 export async function mulaiHalaman() {
-  const saya = await ambilSaya();
-  await mulaiBahasa(saya.bahasa);
+  /* akun dan kamus diminta bersamaan; kamus kedua hanya bila bahasa akun berbeda dan belum ada pilihan di perangkat */
+  const [saya] = await Promise.all([ambilSaya(), mulaiBahasa()]);
+  if (pilihBahasa(saya.bahasa) !== bahasa()) await mulaiBahasa(saya.bahasa);
   const kepala = document.getElementById("kepala");
   /* halaman akun (masuk, aktivasi, ganti sandi) dan tamu: tanpa menu dan kaki, fokus ke formulir */
   const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/langganan/.test(location.pathname));

@@ -3,6 +3,8 @@
 //   node scripts/mesin/gabung_i18n.mjs berkas.json     isi: {"id":{"a.b":"..."},"en":{...},"zh":{...}}; zh boleh kosong
 //   node scripts/mesin/gabung_i18n.mjs --hapus awalan. hapus semua kunci berawalan itu di tiga bahasa
 import fs from "node:fs";
+import os from "node:os";
+import { createHash } from "node:crypto";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
@@ -24,7 +26,7 @@ export function periksa(b) {
 export function gabung(b, { dir = DIR, hapus = "" } = {}) {
   const salah = b ? periksa(b) : [];
   if (salah.length) throw new Error(salah.join("\n"));
-  const kunci = path.join(dir, ".kunci");
+  const kunci = path.join(os.tmpdir(), "gabung-i18n-" + createHash("sha1").update(path.resolve(dir)).digest("hex").slice(0, 12)); // di luar public/: berkas sesaat di sana menjatuhkan wrangler dev
   for (let i = 0; ; i++) {
     try { fs.mkdirSync(kunci); break; } catch (e) {
       if (e.code !== "EEXIST" || i > 200) throw e;

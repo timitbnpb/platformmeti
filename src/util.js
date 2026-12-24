@@ -27,6 +27,7 @@ export const KATALOG = {
   sumber_wajib: [422, "Fakta dan ikatan wajib bersumber."],
   kuota_penuh: [409, "Kuota acara sudah penuh."],
   pendaftaran_tutup: [409, "Pendaftaran acara ini tidak dibuka."],
+  totp_wajib: [403, "Aktifkan masuk dua langkah di halaman profil, lalu ulangi."],
   laju_terlampaui: [429, "Terlalu sering. Coba lagi nanti."],
   server: [500, "Terjadi kesalahan di server."],
   layanan: [503, "Layanan belum siap."],
@@ -195,6 +196,7 @@ export const HEADER_KEAMANAN = {
   "referrer-policy": "strict-origin-when-cross-origin",
   "permissions-policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
   "cross-origin-opener-policy": "same-origin",
+  "speculation-rules": '"/spekulasi.json"',
   "content-security-policy": "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data: blob: https://tiles.openfreemap.org https://i.ytimg.com; font-src 'self'; connect-src 'self' https://tiles.openfreemap.org; worker-src 'self' blob:; manifest-src 'self'; frame-src https://www.youtube-nocookie.com https://www.instagram.com https://www.linkedin.com; child-src blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'; object-src 'none'; upgrade-insecure-requests",
 };
 
