@@ -13,7 +13,7 @@ const lajuLewat = async (env, akun, n = 10) => (await hak.catatLaju(env, "koreks
 const URL_SNAP = (env) => (env.MIDTRANS_PRODUKSI === "1" ? "https://app.midtrans.com/snap/v1/transactions" : "https://app.sandbox.midtrans.com/snap/v1/transactions");
 
 // Tarif TAHUNAN per kode kategori dari public/data/keanggotaan.json (bersumber metiires.or.id/membership). Tanpa berkas atau tanpa angka: {} (tidak ada yang bisa dibayar).
-async function tarifTahunan(env, req) {
+export async function tarifTahunan(env, req) {
   try {
     const r = await env.ASSETS.fetch(new Request(new URL("/data/keanggotaan.json", req.url)));
     const d = r.ok ? await r.json() : null;

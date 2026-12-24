@@ -1,0 +1,7 @@
+/* Surat tagihan iuran: tersembunyi di layar, satu halaman per anggota saat dicetak. */
+#iiSurat{display:none}
+@media print{
+  body:has(#iiSurat)>*:not(#iiSurat){display:none}
+  #iiSurat{display:block}
+  #iiSurat article{break-after:page;line-height:1.6}
+}
