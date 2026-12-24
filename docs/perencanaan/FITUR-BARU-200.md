@@ -41,81 +41,81 @@ Satu alat = satu entri registri + satu rumus murni teruji. Tiap asumsi terlihat,
 | B24 | Target energi terbarukan daerah: tambahan MW per tahun | pemda |
 
 ### B2 Tabel, unduhan, dan berbagi (12)
-| ID | Fitur |
-| --- | --- |
-| B25 | Unduh CSV dan XLSX di setiap tabel, lengkap dengan sumber dan tanggal data |
-| B26 | Simpan tampilan tabel (saringan, urutan) dengan nama |
-| B27 | Pilih kolom yang tampil |
-| B28 | Tautan yang membawa saringan dan urutan |
-| B29 | Kutip data: APA, BibTeX, teks biasa |
-| B30 | Kartu bagikan per angka sebagai gambar |
-| B31 | Satu menu aksi per kartu, menggantikan deretan ikon |
-| B32 | Mode cetak A4 untuk semua halaman data |
-| B33 | Unduh grafik sebagai PNG dan SVG |
-| B34 | Papan pribadi: susun analisis pilihan sendiri |
-| B35 | Mode pameran layar penuh yang berganti otomatis |
-| B36 | Unduh paket data per provinsi |
+| ID | Fitur | Bukti |
+| --- | --- | --- |
+| B25 | Unduh CSV dan XLSX di setiap tabel, lengkap dengan sumber dan tanggal data | `public/inti/aksi_menu.js`, `tests/tabel_data.test.mjs` |
+| B26 | Simpan tampilan tabel (saringan, urutan) dengan nama | `public/inti/aksi_menu.js` |
+| B27 | Pilih kolom yang tampil | `public/inti/aksi_menu.js` |
+| B28 | Tautan yang membawa saringan dan urutan | `public/proyek.js`, `public/inti/aksi_menu.js` |
+| B29 | Kutip data: APA, BibTeX, teks biasa | `public/inti/tabel_data.js`, `tests/tabel_data.test.mjs` |
+| B30 | Kartu bagikan per angka sebagai gambar | `public/inti/aksi_ex.js` |
+| B31 | Satu menu aksi per kartu, menggantikan deretan ikon | `public/inti/aksi_menu.js`, `tests/seragam.test.mjs` |
+| B32 | Mode cetak A4 untuk semua halaman data | `public/inti/jm.css` |
+| B33 | Unduh grafik sebagai PNG dan SVG | `public/inti/aksi_menu.js` |
+| B34 | Papan pribadi: susun analisis pilihan sendiri | `public/inti/papan.js`, `tests/papan.test.mjs` |
+| B35 | Mode pameran layar penuh yang berganti otomatis | `public/inti/papan_pameran.js` |
+| B36 | Unduh paket data per provinsi | `public/inti/paket_provinsi.js` |
 
 ### B3 Pencarian (6)
-| ID | Fitur |
-| --- | --- |
-| B37 | Palet pencarian mencakup halaman, analisis, alat, dan angka kunci |
-| B38 | Sinonim energi: PLTS, surya, solar panel, fotovoltaik |
-| B39 | Jawaban langsung untuk pertanyaan angka di palet |
-| B40 | Riwayat pencarian di perangkat, bisa dihapus |
-| B41 | Saran saat hasil kosong dan pencatatan kebutuhan data |
-| B42 | Lompat cepat dengan papan ketik |
+| ID | Fitur | Bukti |
+| --- | --- | --- |
+| B37 | Palet pencarian mencakup halaman, analisis, alat, dan angka kunci | `public/inti/cari_global.js`, `tests/cari-b37.test.mjs` |
+| B38 | Sinonim energi: PLTS, surya, solar panel, fotovoltaik | `public/inti/cari_rumus.js`, `tests/cari-b37.test.mjs` |
+| B39 | Jawaban langsung untuk pertanyaan angka di palet | `public/inti/cari_jawab.js`, `tests/cari-b37.test.mjs` |
+| B40 | Riwayat pencarian di perangkat, bisa dihapus | `public/inti/cari_riwayat.js` |
+| B41 | Saran saat hasil kosong dan pencatatan kebutuhan data | `public/inti/cari_kosong.js` |
+| B42 | Lompat cepat dengan papan ketik | `public/inti/pintasan.js` |
 
 ### B4 Integrasi antardata (12)
-| ID | Fitur |
-| --- | --- |
-| B43 | Analisis provinsi tertanam di profil provinsi |
-| B44 | Analisis pengembang tertanam di profil organisasi |
-| B45 | Proyek serupa menurut teknologi, ukuran, dan wilayah |
-| B46 | Gardu, risiko, kawasan industri, dan potensi di profil proyek |
-| B47 | Garis waktu gabungan per entitas: berita, regulasi, tahap |
-| B48 | Pembanding dua sampai empat proyek |
-| B49 | Pembanding dua sampai empat organisasi |
-| B50 | Semua halaman yang memakai sebuah kumpulan data |
-| B51 | Perubahan antarpotret data: baris baru, berubah, hilang |
-| B52 | Riwayat angka kunci dan revisinya |
-| B53 | Kalender rilis data resmi |
-| B54 | Rapor kelengkapan per entitas dan ajakan melengkapi |
+| ID | Fitur | Bukti |
+| --- | --- | --- |
+| B43 | Analisis provinsi tertanam di profil provinsi | `public/inti/terpadu.js`, `tests/terpadu.test.mjs` |
+| B44 | Analisis pengembang tertanam di profil organisasi | `public/inti/terpadu.js`, `tests/terpadu.test.mjs` |
+| B45 | Proyek serupa menurut teknologi, ukuran, dan wilayah | `public/inti/terpadu.js`, `tests/terpadu.test.mjs` |
+| B46 | Gardu, risiko, kawasan industri, dan potensi di profil proyek | `public/inti/terpadu.js`, `tests/terpadu.test.mjs` |
+| B47 | Garis waktu gabungan per entitas: berita, regulasi, tahap | `public/inti/terpadu.js`, `tests/terpadu.test.mjs` |
+| B48 | Pembanding dua sampai empat proyek | `public/banding.js` |
+| B49 | Pembanding dua sampai empat organisasi | `public/banding.js` |
+| B50 | Semua halaman yang memakai sebuah kumpulan data | `public/inti/terpadu.js`, `tests/terpadu.test.mjs` |
+| B51 | Perubahan antarpotret data: baris baru, berubah, hilang | `scripts/pipa/beda_potret.mjs`, `tests/b51-b53.test.mjs` |
+| B52 | Riwayat angka kunci dan revisinya | `public/data_kesegaran.js`, `tests/b51-b53.test.mjs` |
+| B53 | Kalender rilis data resmi | `scripts/pipa/kalender_rilis.mjs`, `tests/b51-b53.test.mjs` |
+| B54 | Rapor kelengkapan per entitas dan ajakan melengkapi | `public/inti/terpadu.js`, `tests/terpadu.test.mjs` |
 
 ### B5 AI (10)
-| ID | Fitur |
-| --- | --- |
-| B55 | Tanya tentang halaman ini, dengan konteks halaman |
-| B56 | Alat data deterministik: angka dihitung kode, bukan model |
-| B57 | Pertanyaan lanjutan yang ingat konteks |
-| B58 | Rujukan yang bisa diklik di tiap jawaban |
-| B59 | Penjelasan grafik dalam satu paragraf dari datanya |
-| B60 | Ringkasan mingguan otomatis dari perubahan data |
-| B61 | Penjaga suntikan perintah dan penyamaran data pribadi |
-| B62 | Plafon dan catatan pemakaian AI |
-| B63 | Uji ketepatan 100 lebih pertanyaan |
-| B64 | Umpan balik jawaban sebagai bahan uji |
+| ID | Fitur | Bukti |
+| --- | --- | --- |
+| B55 | Tanya tentang halaman ini, dengan konteks halaman | `public/inti/tanya_hal.js`, `tests/tanya-halaman.test.mjs` |
+| B56 | Alat data deterministik: angka dihitung kode, bukan model | `src/tanya_alat.js`, `tests/tanya-uji60.test.mjs` |
+| B57 | Pertanyaan lanjutan yang ingat konteks | `src/tanya.js`, `tests/tanya-rute.test.mjs` |
+| B58 | Rujukan yang bisa diklik di tiap jawaban | `public/inti/tanya_kartu.js`, `tests/tanya.test.mjs` |
+| B59 | Penjelasan grafik dalam satu paragraf dari datanya | `public/inti/tanya_hal.js`, `tests/tanya-halaman.test.mjs` |
+| B60 | Ringkasan mingguan otomatis dari perubahan data | `public/saya_ringkas.js`, `tests/tanya-halaman.test.mjs` |
+| B61 | Penjaga suntikan perintah dan penyamaran data pribadi | `src/tanya.js`, `tests/tanya.test.mjs` |
+| B62 | Plafon dan catatan pemakaian AI | `src/ai_pintu.js` |
+| B63 | Uji ketepatan 100 lebih pertanyaan | `tests/tanya-uji60.test.mjs` |
+| B64 | Umpan balik jawaban sebagai bahan uji | `src/hak/ai.js`, `tests/tanya-nilai.test.mjs` |
 
 ### B6 Bot WhatsApp (6)
-| ID | Fitur |
-| --- | --- |
-| B65 | Tanya angka, proyek, dan regulasi lewat chat |
-| B66 | Pertanyaan bebas diteruskan ke Tanya data |
-| B67 | Ringkasan Senin pagi ke nomor yang berlangganan |
-| B68 | Pengingat agenda dan tenggat |
-| B69 | Hanya nomor terdaftar, dengan batas laju |
-| B70 | Mode coba tanpa WhatsApp |
+| ID | Fitur | Bukti |
+| --- | --- | --- |
+| B65 | Tanya angka, proyek, dan regulasi lewat chat | `src/wa.js`, `tests/wa-bot.test.mjs` |
+| B66 | Pertanyaan bebas diteruskan ke Tanya data | `src/wa.js`, `tests/wa-bot.test.mjs` |
+| B67 | Ringkasan Senin pagi ke nomor yang berlangganan | `scripts/wa/perintah.mjs`, `tests/wa-bot.test.mjs` |
+| B68 | Pengingat agenda dan tenggat | `src/wa.js`, `tests/wa-bot.test.mjs` |
+| B69 | Hanya nomor terdaftar, dengan batas laju | `scripts/wa/perintah.mjs`, `tests/wa-bot.test.mjs` |
+| B70 | Mode coba tanpa WhatsApp | `scripts/wa/coba.mjs` |
 
 ### B7 Keandalan dan pengelolaan (10)
-| ID | Fitur |
-| --- | --- |
-| B71 | Pelapor galat peramban tanpa data pribadi |
-| B72 | Pantauan kecepatan halaman nyata (LCP, INP, CLS) |
-| B73 | Catatan jalannya tugas terjadwal |
-| B74 | Papan kesehatan: data basi, galat, tugas gagal |
-| B75 | Tren pemakaian di dasbor admin |
-| B76 | Muat ulang otomatis saat berkas versi lama sudah tidak ada |
-| B77 | Masuk dua langkah untuk admin |
-| B78 | Langkah terbit ringkas dengan kamus per halaman |
-| B79 | Halaman dibuka lebih dulu saat kursor mendekat |
-| B80 | Gerbang keseragaman yang batasnya hanya turun |
+| ID | Fitur | Bukti |
+| --- | --- | --- |
+| B71 | Pelapor galat peramban tanpa data pribadi | `public/inti/pantau.js`, `tests/kesehatan.test.mjs` |
+| B72 | Pantauan kecepatan halaman nyata (LCP, INP, CLS) | `public/inti/pantau.js`, `tests/kesehatan.test.mjs` |
+| B73 | Catatan jalannya tugas terjadwal | `src/kesehatan.js`, `tests/kesehatan.test.mjs` |
+| B74 | Papan kesehatan: data basi, galat, tugas gagal | `public/admin_kesehatan.js` |
+| B75 | Tren pemakaian di dasbor admin | `public/inti/statistik.js` |
+| B76 | Muat ulang otomatis saat berkas versi lama sudah tidak ada | `public/inti/pantau.js` |
+| B77 | Masuk dua langkah untuk admin | `public/profil_totp.js` |
+| B78 | Langkah terbit ringkas dengan kamus per halaman | `scripts/mesin/bangun.mjs`, `tests/bangun.test.mjs` |
+| B79 | Halaman dibuka lebih dulu saat kursor mendekat | `public/spekulasi.json` |
+| B80 | Gerbang keseragaman yang batasnya hanya turun | `tests/seragam.test.mjs` |
