@@ -2,6 +2,7 @@
 import { HALAMAN_ADM, RE_ID, gerbangAdm, gerbangMasuk, kini, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
 import { JENIS_AJUAN, RE_ID_ORG, TABEL_ORG } from "./ikuti.js";
 import { orgBerhak } from "./org.js";
+import orangAlias from "../../public/data/orang_alias.json" with { type: "json" };
 import { privasiPenuh, uraiP } from "./profil.js";
 
 // Portal ---------------------------------------------------------------------------------------------------------------------------
@@ -96,21 +97,27 @@ export async function orgPutus(env, akun, tipe, id, aksi, catatan) {
 }
 
 /* ========================= Klaim orang (0037, K19b): profil akun jadi lapisan di atas data panen ========================= */
+// Orang ganda yang digabung: klaim lama masih menyimpan id lama. idBaru = id yang berlaku; idSetara = id itu beserta semua id lamanya.
+const idBaru = (id) => orangAlias.alias[id] || id;
+export const idSetara = (id) => JSON.stringify([idBaru(id), ...Object.keys(orangAlias.alias).filter((k) => orangAlias.alias[k] === idBaru(id))]);
+
 export async function orangSaya(env, akun) {
   gerbangMasuk(akun);
-  return tanpaTabel(async () => ({
-    klaim: (await env.DB.prepare("SELECT id, orang_id, bukti_url, status, catatan_admin, dibuat, diputus_pada FROM orang_klaim WHERE akun_id = ? ORDER BY id DESC LIMIT 1").bind(akun.id).first()) ?? null,
-  }));
+  return tanpaTabel(async () => {
+    const k = await env.DB.prepare("SELECT id, orang_id, bukti_url, status, catatan_admin, dibuat, diputus_pada FROM orang_klaim WHERE akun_id = ? ORDER BY id DESC LIMIT 1").bind(akun.id).first();
+    return { klaim: k ? { ...k, orang_id: idBaru(k.orang_id) } : null };
+  });
 }
 
 export async function orangKlaimBaru(env, akun, { orangId, bukti = null }) {
   gerbangMasuk(akun);
   if (!RE_ID_ORG.test(String(orangId))) throw salah("orang tidak sah");
+  const id = idBaru(orangId);
   return tanpaTabel(async () => {
     try {
       const [r] = await env.DB.batch([
-        env.DB.prepare("INSERT INTO orang_klaim (akun_id, orang_id, bukti_url) VALUES (?, ?, ?)").bind(akun.id, orangId, bukti),
-        jejakOrg(env, akun, "orang_klaim", "klaim orang " + orangId),
+        env.DB.prepare("INSERT INTO orang_klaim (akun_id, orang_id, bukti_url) VALUES (?, ?, ?)").bind(akun.id, id, bukti),
+        jejakOrg(env, akun, "orang_klaim", "klaim orang " + id),
       ]);
       return { id: r.meta.last_row_id };
     } catch (e) { throw terjemah(e); }
@@ -149,7 +156,7 @@ export async function orangRevisi(env, akun) {
       (m[x.jenis] ??= []).push(uraiP(x.isi, {}));
     }
     const baris = k.results.map((x) => {
-      const pv = privasiPenuh(x.privasi), o = { orang_id: x.orang_id, akun_id: x.akun_id, nama: x.nama };
+      const pv = privasiPenuh(x.privasi), o = { orang_id: idBaru(x.orang_id), akun_id: x.akun_id, nama: x.nama };
       const taruh = (kunci, v) => { if (v != null && v !== "" && !(Array.isArray(v) && !v.length) && !(typeof v === "object" && !Array.isArray(v) && !Object.keys(v).length)) o[kunci] = v; };
       if (x.diubah != null) taruh("diubah", x.diubah);
       if (pv.pekerjaan === "semua") for (const c of ["gelar", "jabatan", "instansi", "organisasi_id"]) taruh(c, x[c]);

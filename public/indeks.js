@@ -1,6 +1,5 @@
 /* /indeks: indeks kesiapan provinsi + kesehatan proyek (Hipotesis). Data statis /data/indeks.json dari scripts/pipa/indeks.mjs.
    Tab Provinsi/Proyek (tabel .jm-tabel, urut global dari komponen.js), peta koroplet, popup rincian, bagian Metode + unduh JSON. */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { exHtml, sumberHtml } from "/inti/komponen.js";
 import "/inti/tip_grafik.js";
@@ -289,10 +288,10 @@ function kerangka() {
 }
 function panel() { $("ixPanel").innerHTML = S.tab === "provinsi" ? tabelProvinsi() : tabelProyek(); }
 
-function pasang() {
+function pasangKlik() {
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-prov],[data-proy],button[data-tab],button[data-saring],#ixUnduh,:is(path,rect)[data-k]");
-    if (!b || e.target.closest("a")) return;
+    if (!b || e.target.closest("a") || b.closest("#tabHal")) return;
     if (b.id === "ixUnduh") return unduhMetode();
     if (b.dataset.prov) return popupProvinsi(b.dataset.prov);
     if (b.dataset.proy) return popupProyek(b.dataset.proy);
@@ -312,7 +311,8 @@ async function muat() {
   kerangka();
 }
 
-await mulaiHalaman();
-pasang();
-saatBahasa(() => S.d && kerangka());
-muat();
+export function pasang() {
+  pasangKlik();
+  saatBahasa(() => S.d && kerangka());
+  return muat();
+}

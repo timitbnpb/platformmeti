@@ -12,6 +12,7 @@ import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { penerbitHtml, penerbitDari } from "/penerbit.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
 import { lapisAnggota, anggotaDl, muat, label, urlAman, norm, namaRegulasi, kelasStatus, SINGKAT } from "/publik.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const HAL = 25;
 const S = { q: "", jenis: "", tahun: "", status: "", topik: "", tingkat: "", tampil: "daftar", hal: 1, uk: "", ua: 1 };
@@ -342,6 +343,7 @@ function gambarSemua() {
 
 async function main() {
   await mulaiHalaman();
+  ringkasPonsel({ buka: "#ex-reg", per: 5, daftar: ".jm-rg-baru-daftar,.jm-rg-ubah" });
   pasangProdukTerkait("produkReg", { halaman: "regulasi" });
   /* tiga tab: Daftar (isi halaman ini), Diskusi (konsultasi.js) dan Pustaka hukum (hukum_isi.js), dua terakhir dimuat malas */
   /* panel Kewenangan (F65-110) dibuat di sini supaya tabnya punya wadah; isinya dimuat malas */

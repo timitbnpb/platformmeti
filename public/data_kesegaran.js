@@ -1,6 +1,7 @@
 /* /data: bagian "Kesegaran data" (kesegaran_publik.json) dan "Riwayat perubahan" (riwayat_publik.json).
    Status selalu bertulisan + berikon (bukan hanya warna). Riwayat: 500 baris terbaru, paginasi bernomor, tiap baris menaut ke profil
    entitasnya bila jenisnya punya halaman profil. Nilai lama/baru hanya ditampilkan bila barisnya memang membawanya (jenis "ubah"). */
+import { segarkan } from "/inti/kesegaran.js";
 import { esc, ikon, debounce } from "/inti/umum.js";
 import { t, ada, tanggal, angka } from "/i18n.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml } from "/inti/komponen.js";
@@ -14,7 +15,8 @@ const statusHtml = (s) => { const [warna, ik] = STATUS[s] || STATUS.lambat; retu
 const MAKS_SUMBER = 4; // sisanya diringkas "+n lainnya" (daftar lengkap di title dan di CSV)
 const sumberSelHtml = (r) => (r.sumber?.length ? `<ul class="kdt-sum">${r.sumber.slice(0, MAKS_SUMBER).map((s) => `<li>${esc(s)}</li>`).join("")}${r.sumber.length > MAKS_SUMBER ? `<li class="kdt-sum-l" title="${esc(r.sumber.slice(MAKS_SUMBER).join(", "))}">${esc(t("kdt.seg.sumber_lain", { n: angka(r.sumber.length - MAKS_SUMBER) }))}</li>` : ""}</ul>` : stripHtml("kdt.seg.tanpa_sumber"));
 
-export function kesegaranBagian(el, K) {
+export function kesegaranBagian(el, potret) {
+  const K = segarkan(potret);
   const n = K.baris.length, r = K.ringkas || {};
   el.innerHTML = seksi({ id: "kesegaran", ik: "jam", topik: t("kdt.seg.t"), judul: t("kdt.seg.j", { n: angka(r.segar ?? 0), total: angka(n) }), turunan: false, csv: true,
     sub: t("kdt.seg.s", { lambat: angka(r.lambat ?? 0), gagal: angka(r.gagal ?? 0), tgl: tanggal(K.dibangun_pada) }),

@@ -1,6 +1,7 @@
 /* /peta: peta nasional terpadu. Satu peta MapLibre, lapisan dinyalakan dari panel geser (inti/panel_geser.js), dimuat malas saat dinyalakan.
    Indeks lapisan = /data/peta_lapisan.json; adapter, legenda, dan pop-up = peta_lapis.js. Keadaan (lapisan, saringan, tampilan) ada di URL.
    INP: klik lapisan menyalakan chrome seketika, muat data + gambar peta menyusul lewat nanti(). */
+import { agregat } from "/inti/agregat_proyek.js";
 import { t, ada } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml, debounce } from "/inti/umum.js";
@@ -256,10 +257,10 @@ function gambarPanel() {
 }
 function gambarKepala() {
   const tp = L.get("proyek_terpadu"), rows = tp && tp.semua ? tp.semua.filter((r) => (!S.tek || r.tek === S.tek) && (!S.st || r.status === S.st)) : null;
-  const nOn = [...S.on].filter((id) => L.get(id).status === "siap").length;
+  const nOn = [...S.on].filter((id) => L.get(id).status === "siap").length, ag = rows && agregat(rows);
   khUbin("pnAngka", [
-    { ikon: "proyek", nilai: rows ? N(rows.length) : "-", label: t("pn2.kh.proyek") },
-    { ikon: "petir", nilai: rows ? N(rows.reduce((s, r) => s + (r.mw || 0), 0) / 1000, 1) : "-", satuan: "GW", label: t("pn2.kh.mw") },
+    { ikon: "proyek", nilai: ag ? N(ag.jumlah) : "-", label: t("pn2.kh.proyek") },
+    { ikon: "petir", nilai: ag ? N(ag.mw / 1000, 1) : "-", satuan: "GW", label: t("pn2.kh.mw") },
     { ikon: "peta", nilai: N(nOn), satuan: t("pn2.kh.dari", { m: N(ADA().length) }), label: t("pn2.kh.lapisan") },
     { ikon: "wilayah", nilai: rows ? N(new Set(rows.map((r) => r.prov_kode).filter(Boolean)).size) : "-", satuan: t("pn2.kh.dari", { m: N(Object.keys(PROV).length) }), label: t("pn2.kh.provinsi") },
   ]);

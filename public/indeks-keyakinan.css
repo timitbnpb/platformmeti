@@ -1,6 +1,4 @@
 /* /indeks-keyakinan: hanya token tema.css. Kelas .ky-*. Tanpa kapital, tanpa garis bawah, tanpa lintasan progress. */
-.ky-halaman{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);padding-block:20px 64px;align-content:start}
-.ky-halaman>*{min-width:0}
 .ky-isi{display:grid;gap:32px;align-content:start}
 .ky-isi>.jm-ex{margin:0}
 .ky-bantu{display:flex;align-items:flex-start;gap:8px;margin:12px 0 0;font:400 var(--t-kecil)/var(--lh-isi) var(--font);color:var(--ink2)}

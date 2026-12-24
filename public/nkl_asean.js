@@ -32,7 +32,7 @@ export function mulai(el) {
   const N = B.nk.asean.negara;
   el.innerHTML = [
     ex({ id: "nkl-a-grafik", ikon: "asean", topik: t("nkl.a.ey.g"), judulHtml: esc(t("nkl.a.j.g")), subHtml: esc(t("nkl.a.s.g")), isiHtml: `<div id="nkl-a-l"></div><div id="nkl-a-g" class="ih-bagan"></div>${catatan("nkl.a.n.g")}`, kakiHtml: kakiSumber(N.map((n) => n.sumber_id)) }),
-    ex({ id: "nkl-a-negara", ikon: "tabel", topik: t("nkl.a.ey.tab"), judulHtml: esc(t("nkl.a.j.tab", { n: N.length })), subHtml: esc(t("nkl.a.s.tab")), isiHtml: `<div id="nkl-a-tab"></div><p class="jm-bantu"><a href="/asean">${esc(t("nkl.a.lihat"))}</a></p>`, kakiHtml: kakiSumber(N.flatMap(idSumber)) }),
+    ex({ id: "nkl-a-negara", ikon: "tabel", topik: t("nkl.a.ey.tab"), judulHtml: esc(t("nkl.a.j.tab", { n: N.length })), subHtml: esc(t("nkl.a.s.tab")), isiHtml: `<div id="nkl-a-tab"></div><p class="jm-bantu"><a href="/banding?tab=asean">${esc(t("nkl.a.lihat"))}</a></p>`, kakiHtml: kakiSumber(N.flatMap(idSumber)) }),
     ex({ id: "nkl-a-banding", ikon: "globe", topik: t("nkl.a.ey.ban"), judulHtml: esc(t("nkl.a.j.ban")), subHtml: esc(t("nkl.a.s.ban")), isiHtml: `<div id="nkl-a-ban"></div>${catatan("nkl.a.n.ban")}`, kakiHtml: kakiTopik(bab("banding")?.sumber) }),
     ex({ id: "nkl-a-celah", ikon: "tanya", topik: t("nkl.ey.celah"), judulHtml: esc(t("nkl.j.celah")), isiHtml: daftarCelah(B.nk.celah.filter((c) => /Malaysia/.test(c))) }),
   ].join("");

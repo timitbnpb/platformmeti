@@ -108,8 +108,8 @@ test("dasar-karbon: tanggal Excel serial diubah ke ISO, status registri dikenal"
   assert.ok(k.bursa.length >= 12 && k.bursa.every((b) => b.url));
 });
 
-test("nav: /topik di grup Insight dengan kunci nav.topik di id dan en", () => {
-  assert.match(readFileSync("public/inti/kepala.js", "utf8"), /href: "\/topik", kunci: "nav\.topik", ikon: "topik"/);
+test("nav: /topik di peta situs dengan kunci nav.topik di id dan en", () => {
+  assert.match(readFileSync("public/inti/peta_situs.js", "utf8"), /\["\/topik", "/);
   for (const l of ["id", "en"]) assert.ok(baca(`public/i18n/${l}.json`)["nav.topik"]);
 });
 

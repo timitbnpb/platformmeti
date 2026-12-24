@@ -299,6 +299,9 @@ document.addEventListener("jm:ikuti", () => nanti(segarkanIkuti));
 document.addEventListener("jm:bahasa", () => { if (S.ikut) gambar(); });
 
 await muat();
+/* Ringkasan tujuh hari (B60): di atas #isi, tidak ikut digambar ulang. */
+document.getElementById("isi").insertAdjacentHTML("beforebegin", '<div id="syMingguWadah" class="sy-isi"></div>');
+import("/saya_ringkas.js").then((m) => m.pasangRingkasSaya(document.getElementById("syMingguWadah"))).catch(() => {});
 /* Perkenalan (G45-206): kartu sendiri di bawah #isi, tidak ikut digambar ulang. */
 document.getElementById("isi").insertAdjacentHTML("afterend", '<div id="syPerkenalanWadah" class="sy-isi sy-pkn"></div>');
 import("/perkenalan.js").then((m) => m.pasangPerkenalanSaya(document.getElementById("syPerkenalanWadah")));

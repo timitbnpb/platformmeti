@@ -27,7 +27,7 @@
 .lb-teks:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
 @media (max-width:640px){.lb-bar .jm-medan{max-width:none}.lb-bar>.jm-tbl{width:100%;justify-content:center}}
 @media print{
-  .top,.jm-kaki,#pita,.lb-bar,.lb-kutip-bar,.jm-angka-lain,body>.jm-halaman>.jm-kh{display:none!important}
+  .top,.jm-kaki,#pita,.lb-bar,.lb-kutip-bar,.jm-angka-lain,#tabHal,#pnLembar>.jm-kh{display:none!important}
   .jm-halaman{padding:0}
   .jm-ex{box-shadow:none;break-inside:avoid}
   .lb-kisi{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}

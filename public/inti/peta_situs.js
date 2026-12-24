@@ -9,7 +9,7 @@ export const SITUS = [
     { k: "cari", hal: [["/cari", "cari", X], ["/tanya", "tanya", X], ["/baru", "bintang", X]] },
   ] },
   { k: "teknologi", ikon: "petir", sub: [
-    { k: "hub", hal: [["/teknologi", "jenis"], ["/pelacak", "tingkat"]] },
+    { k: "hub", hal: [["/teknologi", "jenis"]] },
     { k: "terbarukan", hal: [["/surya", "panel-surya"], ["/angin", "angin"], ["/hidro", "hidro"], ["/panas-bumi", "panas-bumi"], ["/bioenergi", "bioenergi"], ["/sampah-energi", "sampah-energi"]] },
     { k: "baru", hal: [["/hidrogen", "hidrogen"], ["/nuklir", "nuklir"], ["/baterai-ev", "baterai"], ["/gas", "gas"], ["/transisi-pltu", "pltu"]] },
   ] },
@@ -24,19 +24,19 @@ export const SITUS = [
     { k: "industri", hal: [["/industri", "industri"], ["/rantai-global", "rantai"]] },
   ] },
   { k: "kebijakan", ikon: "palu", sub: [
-    { k: "aturan", hal: [["/regulasi", "regulasi"], ["/kebijakan", "linimasa"], ["/izin-kontrak", "kunci"], ["/perizinan", "centang"]] },
+    { k: "aturan", hal: [["/regulasi", "regulasi"], ["/kebijakan", "linimasa"], ["/perizinan", "centang"]] },
     { k: "target", hal: [["/target", "bendera"], ["/program", "daftar2"]] },
     { k: "debat", hal: [["/isu", "silang"], ["/dpr-energi", "mikrofon"], ["/sikap", "teks"]] },
   ] },
   { k: "pelaku", ikon: "direktori", sub: [
     { k: "direktori", hal: [["/direktori", "orang"], ["/o", "gedung", X], ["/anggota", "orang", X]] },
-    { k: "petapelaku", hal: [["/sektor", "topik"], ["/kuadran", "presentasi"], ["/korporat", "gedung"], ["/jejaring", "sambung"]] },
+    { k: "petapelaku", hal: [["/sektor", "topik"], ["/korporat", "gedung"], ["/jejaring", "sambung"]] },
     { k: "tenaga", hal: [["/kerja", "akademi"]] },
   ] },
   { k: "data", ikon: "analisis", sub: [
-    { k: "temuan", hal: [["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/indeks-keyakinan", "survei"], ["/asean", "asean"], ["/banding", "banding"]] },
-    { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/lembar", "ringkasan"], ["/rekonsiliasi", "status"], ["/metode", "metode"]] },
-    { k: "rujukan", hal: [["/pustaka", "buku"], ["/panduan", "kamus"], ["/topik", "wisuda"], ["/sejarah", "jejak"]] },
+    { k: "temuan", hal: [["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"]] },
+    { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/metode", "metode"]] },
+    { k: "rujukan", hal: [["/pustaka", "buku"], ["/panduan", "kamus"], ["/alat", "tablet"], ["/topik", "wisuda"], ["/sejarah", "jejak"]] },
   ] },
   { k: "kabar", ikon: "berita", sub: [
     { k: "kabar", hal: [["/berita", "siaran"], ["/siaran-pers", "lonceng"], ["/siaran-pers-rinci", "siaran", X]] },

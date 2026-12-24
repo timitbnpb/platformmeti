@@ -135,10 +135,17 @@ function saringKartu() {
   for (const c of KARTU) { const el = $(c.id); const ok = (!S.g || c.grup === S.g) && (!q || (c.judul + " " + c.isi).toLocaleLowerCase().includes(q)); el.hidden = !ok; if (ok) n++; }
   $("metKosong").hidden = n > 0;
 }
+/* ponsel: satu bab saja yang tampil (CSS .met-aktif), daftar isi di atas memilihnya */
+function pilihBab(el) {
+  const atas = el?.closest("#semua-w > *"); if (!atas) return;
+  for (const c of $("semua-w").children) c.classList.toggle("met-aktif", c === atas);
+}
 function bukaHash() {
-  const h = decodeURIComponent(location.hash.slice(1)); if (!h) return;
+  const h = decodeURIComponent(location.hash.slice(1));
+  if (!h) return pilihBab($("cara-kerja"));
   const el = $(h) || (h.startsWith("peta-wilayah-") ? $("peta-wilayah") : h.startsWith("rapor-") ? $("rapor") : null);
   if (el?.tagName === "DETAILS") { el.hidden = false; el.open = true; }
+  pilihBab(el);
   el?.scrollIntoView();
 }
 

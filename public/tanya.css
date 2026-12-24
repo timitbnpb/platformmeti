@@ -1,0 +1,14 @@
+/* /tanya: susunan percakapan. Kartu jawaban ada di /inti/tanya.css. */
+.tny-alur{margin-bottom:12px}
+.tny-alur:empty{display:none}
+.tny-alur > *{min-width:0;scroll-margin-top:80px}
+.tny-saran:empty{display:none}
+.tny-saran{margin-bottom:12px}
+.tny-baru[hidden]{display:none}
+.tny-judul-contoh{margin:24px 0 8px;font:700 var(--t-body)/1.3 var(--font);color:var(--ink)}
+.tny-kelompok{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px 20px;align-items:start}
+.tny-kelompok section{display:grid;gap:8px;align-content:start}
+.tny-kelompok .tny-contoh{display:grid;margin:0}
+.tny-kelompok .tny-contoh button{width:100%;border-radius:var(--r-sm)}
+/* jm.css melebarkan .jm-cari dua kolom (bilah saring); di sini kotak dan tombol sebaris. */
+.tny-form .jm-cari{grid-column:auto;min-width:0}

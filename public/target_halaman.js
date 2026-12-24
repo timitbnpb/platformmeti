@@ -2,8 +2,10 @@
    Jangkar dalam tab (#target #sistem #karbon, #ringkasan ..., periode rapor #2026-10) tetap menunjuk tab pemiliknya lewat cocok(). */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 await mulaiHalaman();
+ringkasPonsel({ daftar: "#tgKisi" });
 tabHalaman("tabHal", { label: "tgh.tab", tab: [
   { k: "realisasi", ikon: "bendera", teks: "tgh.tab.realisasi", panel: "pnRealisasi", muat: () => import("/target.js") },
   { k: "transisi", ikon: "analisis", teks: "tgh.tab.transisi", panel: "pnTransisi", cocok: (h) => /^#(transisi|target|sistem|karbon)$/.test(h), muat: () => import("/transisi.js") },

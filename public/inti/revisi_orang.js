@@ -33,6 +33,6 @@ export async function terapkanRevisi(barisOrang) {
   const rev = await muatRevisi();
   if (!rev.length) return barisOrang;
   const per = new Map(rev.map((r) => [r.orang_id, r]));
-  for (const o of barisOrang) { const r = per.get(o.id); if (r) timpa(o, r); }
+  for (const o of barisOrang) { const r = per.get(o.id) || (o.id_lama || []).map((i) => per.get(i)).find(Boolean); if (r) timpa(o, r); } // id_lama: baris ganda yang digabung pipa
   return barisOrang;
 }

@@ -20,6 +20,7 @@ import "/inti/mata_sandi.js";
 import "/inti/galat_gambar.js";
 import "/inti/sejajar.js";
 import "/inti/istilah.js";
+import "/inti/pantau.js";
 
 export const PITA_DRAF = false; // pemilik 7 Nov 2026: pita draf tidak ditampilkan
 const STAF = ["pengurus", "kurator", "admin", "super"];

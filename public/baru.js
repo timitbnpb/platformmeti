@@ -5,7 +5,7 @@
 import { t, angka, tanggal, bahasaData } from "/i18n.js";
 import { api, esc, ikon, nanti, hantuHtml, galatHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
-import { exHtml } from "/inti/komponen.js";
+import { exHtml, pilihHtml } from "/inti/komponen.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { ingatBaru } from "/inti/baru_hitung.js";
 
@@ -13,6 +13,9 @@ const saya = await mulaiHalaman();
 const akar = document.getElementById("isi");
 const PER = 15, JENIS = ["semua", "fitur", "data", "dokumen"], IK = { fitur: "bintang", data: "tabel", dokumen: "pdf" };
 const S = { butir: [], jenis: "semua", hal: 1, galat: null };
+// B51: perubahan antarpotret (/data/perubahan_data.json, scripts/pipa/beda_potret.mjs)
+const U = { d: null, id: "", hal: 1 }, PER_U = 10, PIL_U = { baru: "jm-pil-ok", berubah: "jm-pil-warn", hilang: "jm-pil-bad" };
+const judulU = (k) => (k.judul?.[bahasaData() === "en" ? "en" : "id"] || k.berkas) + (k.id.includes(".") ? ` (${k.id.split(".")[1]})` : "");
 const hariWib = (det) => new Date(det * 1000 + 7 * 3600e3).toISOString().slice(0, 10);
 const dalamSitus = (u) => (typeof u === "string" && /^\/[^/\\]/.test(u) ? u : "");
 
@@ -39,6 +42,22 @@ function daftar() {
   el.innerHTML = [...hari].map(([h, isi]) => `<section class="br2-hari"><h3>${ikon("kalender", 18)}<span>${esc(tanggal(h, { gaya: "panjang" }))}</span></h3><ul class="br2-daftar">${isi.map((x) => butirHtml(x)).join("")}</ul></section>`).join("")
     + paginasiHtml({ hal: S.hal, total: a.length, per: PER, satuan: "br2.u" });
 }
+function ubahDaftar() {
+  const el = akar.querySelector("#br2UbahDaftar"), k = U.d?.kumpulan.find((x) => x.id === U.id);
+  if (!el || !k) return;
+  const hal = Math.min(U.hal, Math.max(1, Math.ceil(k.contoh.length / PER_U))), total = k.baru + k.berubah + k.hilang;
+  const barisHtml = () => k.contoh.slice((hal - 1) * PER_U, hal * PER_U).map((c) => `<tr><td data-label="${esc(t("br2.ubah.k.data"))}">${esc(c.nama)}</td><td data-label="${esc(t("br2.ubah.k.jenis"))}"><span class="jm-pil ${PIL_U[c.jenis] || ""}">${esc(t("br2.ubah." + c.jenis))}</span></td><td data-label="${esc(t("br2.ubah.k.kolom"))}">${c.kolom ? `<code>${esc(c.kolom.join(", "))}</code>` : "-"}</td></tr>`).join("");
+  el.innerHTML = `<p class="br2-catat">${["baru", "berubah", "hilang"].map((j) => `<span class="jm-pil ${PIL_U[j]}">${esc(t("br2.ubah." + j))} ${esc(angka(k[j]))}</span>`).join(" ")}</p>
+    <div class="jm-gulir"><table class="jm-tabel"><thead><tr><th scope="col">${esc(t("br2.ubah.k.data"))}</th><th scope="col">${esc(t("br2.ubah.k.jenis"))}</th><th scope="col">${esc(t("br2.ubah.k.kolom"))}</th></tr></thead><tbody>${barisHtml()}</tbody></table></div>
+    ${total > k.contoh.length ? `<p class="br2-catat">${esc(t("br2.ubah.contoh", { n: angka(k.contoh.length), total: angka(total) }))}</p>` : ""}${paginasiHtml({ hal, total: k.contoh.length, per: PER_U, satuan: "br2.ubah.u" })}`;
+}
+function ubah() {
+  const el = akar.querySelector("#br2Ubah"), d = U.d; if (!el || !d?.kumpulan?.length) return;
+  if (!d.kumpulan.some((k) => k.id === U.id)) U.id = d.kumpulan[0].id;
+  el.innerHTML = exHtml({ id: "br2u", ikon: "tabel", topik: t("br2.ubah.ey"), judulHtml: esc(t("br2.ubah.j", { n: angka(d.kumpulan.length) })), subHtml: esc(t("br2.ubah.sub", { tgl: tanggal(d.acuan.tanggal), kini: tanggal(d.dibangun_pada) })), tingkat: "h2",
+    isiHtml: `<div class="jm-saring">${pilihHtml({ id: "br2Kumpulan", ikon: "tabel", label: t("br2.ubah.saring"), opsi: d.kumpulan.map((k) => [k.id, `${judulU(k)} (${angka(k.baru + k.berubah + k.hilang)})`]), nilai: U.id })}</div><div id="br2UbahDaftar" aria-live="polite"></div>` });
+  ubahDaftar();
+}
 function rangka() {
   if (S.galat) { akar.innerHTML = galatHtml(S.galat); return; }
   const n = (j) => (j === "semua" ? S.butir.length : S.butir.filter((x) => x.jenis === j).length);
@@ -46,24 +65,29 @@ function rangka() {
   akar.innerHTML = exHtml({ id: "br2", ikon: "bintang", topik: t("br2.eyebrow"), judulHtml: esc(t("br2.j", { n: angka(S.butir.length) })), subHtml: esc(t("br2.sub")),
     aksiHtml: `<div class="br2-aksi"><button type="button" class="jm-tbl" data-tur-ulang>${ikon("kompas", 16)}<span>${esc(t("tur.ulang"))}</span></button>${adm ? `<a class="jm-tbl" href="/admin?tab=rilis">${ikon("ubah", 16)}<span>${esc(t("br2.kelola"))}</span></a>` : ""}</div>`,
     isiHtml: `<div class="br2-bar"><div class="sy-seg br2-seg" role="group" aria-label="${esc(t("br2.saring"))}">${JENIS.map((j) => `<button type="button" data-jenis="${esc(j)}" aria-pressed="${esc(j === S.jenis)}">${esc(t("br2.j." + j))} <b>${esc(angka(n(j)))}</b></button>`).join("")}</div></div>
-      <div id="br2Daftar" aria-live="polite"></div><p class="br2-catat">${ikon("info", 16)}<span>${esc(t("br2.catat"))}</span></p>` });
+      <div id="br2Daftar" aria-live="polite"></div><p class="br2-catat">${ikon("info", 16)}<span>${esc(t("br2.catat"))}</span></p>` }) + `<div id="br2Ubah"></div>`;
   daftar();
+  ubah();
 }
 
 akar.addEventListener("click", (e) => {
   const j = e.target.closest("[data-jenis]");
   if (j) { S.jenis = j.dataset.jenis; S.hal = 1; for (const b of j.parentElement.children) b.setAttribute("aria-pressed", String(b === j)); nanti(daftar); return; }
   const h = e.target.closest("[data-hal]");
+  if (h && !h.disabled && h.closest("#br2Ubah")) { U.hal = +h.dataset.hal; sorotHalaman(h, U.hal); nanti(ubahDaftar); return; }
   if (h && !h.disabled) { S.hal = +h.dataset.hal; sorotHalaman(h, S.hal); nanti(() => { daftar(); akar.querySelector("#br2")?.scrollIntoView({ block: "start" }); }); return; }
   if (e.target.closest("[data-tur-ulang]")) import("/inti/tur.js").then((m) => m.bukaTur({ ulang: true })).catch(() => {});
   else if (e.target.closest("[data-aksi=ulang]")) muat();
 });
 
+akar.addEventListener("change", (e) => { if (e.target.id === "br2Kumpulan") { U.id = e.target.value; U.hal = 1; nanti(ubahDaftar); } });
+
 let mentah = null;
 async function muat() {
   akar.innerHTML = hantuHtml(4);
   try {
-    const [c, d] = await Promise.all([api("/api/baru").catch((e) => { if (e.kode === "fitur_belum_aktif") return { baris: [] }; throw e; }), fetch("/data/apa_baru_data.json").then((r) => (r.ok ? r.json() : { butir: [] })).catch(() => ({ butir: [] }))]);
+    const [c, d, u] = await Promise.all([api("/api/baru").catch((e) => { if (e.kode === "fitur_belum_aktif") return { baris: [] }; throw e; }), fetch("/data/apa_baru_data.json").then((r) => (r.ok ? r.json() : { butir: [] })).catch(() => ({ butir: [] })), fetch("/data/perubahan_data.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
+    U.d = u;
     mentah = [c.baris || [], d.butir || []]; S.galat = null;
     S.butir = satukan(...mentah);
   } catch (e) { S.galat = e.kode || "umum"; }

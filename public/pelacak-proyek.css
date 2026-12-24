@@ -1,7 +1,7 @@
 /* /pelacak-proyek: peta titik berstatus, lapisan jaringan OSM, grafik selisih COD, tabel. Token tema.css saja. */
 .jm-pt2 #ptIsi{display:grid;gap:var(--gap);min-width:0}
 .jm-pt2 #ptIsi>*{min-width:0}
-.jm-st-ditunda{--sk:var(--data3)}
+.jm-st-ditunda{--sk:var(--data4)}
 .pt2-saring .jm-cari{grid-column:span 2}
 /* peta penuh selebar wadah; panel mengambang bisa digeser (panel_geser.js) */
 .pt2-peta{position:relative;height:max(560px,75vh);border-radius:0 0 var(--r-lg) var(--r-lg);background:var(--surface);overflow:clip}

@@ -77,7 +77,7 @@ function bagAsean() {
   const bar = batangHtml(ada.map((n) => ({ id: n.iso3, label: n.nama, labelHtml: bendera(n.iso3, n.nama), sorot: n.iso3 === "IDN", bagian: [{ nilai: n.karbon.nilai, kelas: n.iso3 === "IDN" ? "jm-an-id" : "jm-an-c2" }], teks: `${num(n.karbon.nilai, 0)} g/kWh (${n.karbon.tahun})` })), { label: tt("asean.bar"), satuan: "g" });
   $("s-asean").innerHTML = seksi({
     id: "asean", ik: "asean", topik: tt("asean.topik"), judul: tt("asean.judul", { r: idn, n: ada.length, v: num(ada[idn - 1].karbon.nilai, 0) }), sub: tt("asean.sub"), csv: true,
-    isi: `${narasi(tt("asean.narasi"))}<p class="inf-narasi"><a href="/asean">${esc(tt("asean.tautan"))}</a></p><h3 class="jm-bantu">${esc(tt("asean.bar"))}</h3>${bar}<div id="t-asean"></div>${butuhDaftar(d.butuh_unduhan, ["kebijakan_asean"])}${sumber([{ sumber: "Our World in Data energy-data (memuat Ember)", url: "https://github.com/owid/energy-data", tanggal: d.dibangun_pada, tahun: 2025 }])}`,
+    isi: `${narasi(tt("asean.narasi"))}<p class="inf-narasi"><a href="/banding?tab=asean">${esc(tt("asean.tautan"))}</a></p><h3 class="jm-bantu">${esc(tt("asean.bar"))}</h3>${bar}<div id="t-asean"></div>${butuhDaftar(d.butuh_unduhan, ["kebijakan_asean"])}${sumber([{ sumber: "Our World in Data energy-data (memuat Ember)", url: "https://github.com/owid/energy-data", tanggal: d.dibangun_pada, tahun: 2025 }])}`,
   });
   pasangBar($("s-asean"));
   tabel($("t-asean"), { baris: ada, per: 10, urut: { k: "karbon", arah: -1 }, label: tt("asean.topik"), kolom: [

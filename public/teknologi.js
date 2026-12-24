@@ -1,7 +1,6 @@
 /* /teknologi: hub. Satu kartu foto per teknologi menuju modul ujung ke ujung-nya (rumah tunggal; /teknologi/<kode>, /topik?id=<x> dan
    /pelacak?tek=<x> dialihkan 301 oleh src/alih_tek.js). Empat angka per kartu (proyek, MW tercatat, regulasi, beroperasi) dari proyek.json dan regulasi.json; gas dan PLTU dari data modulnya.
    INP: tanpa kontrol; kartu adalah tautan biasa. */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
@@ -18,7 +17,7 @@ const KARTU = [
   { kode: "biomassa-sampah", foto: "biomassa-bantargebang", reg: ["bioenergi"] }, { kode: "penyimpanan", foto: "penyimpanan-baterai", reg: ["penyimpanan"] }, { kode: "hidrogen", foto: "hidrogen-spbu", reg: ["hidrogen"] },
   { kode: "nuklir", foto: "nuklir-siwabessy", reg: ["nuklir"] }, { kode: "gas", ik: "gas" }, { kode: "pltu", foto: "transisi-berkeadilan", ik: "industri" },
 ];
-const LINTAS = [["/pelacak", "nav.pelacak", "tingkat"], ["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/kuadran", "nav.kuadran", "status"]];
+const LINTAS = [["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/sektor?tab=kuadran", "nav.kuadran", "status"]];
 let PRY, RG, PLTU, GAS;
 
 const jml = (a, f) => a.reduce((s, x) => s + (Number(f(x)) || 0), 0);
@@ -52,12 +51,13 @@ function gambar() {
   $("judul").textContent = t("tk.idx.judul");
   $("jawab").textContent = t("tk.idx.lead");
   const lintas = LINTAS.map(([h, k, i]) => `<a class="jm-tk-pilih-a" href="${h}">${ikon(i, 28)}<span>${esc(t(k))}</span></a>`).join("");
-  $("tkIsi").innerHTML = `<div class="jm-tk-idx">${KARTU.map(kartu).join("")}</div>` + exHtml({ id: "tk-lintas", ikon: "analisis", topik: t("tk.idx.ey"), judulHtml: esc(t("tk.lintas")), subHtml: esc(t("tk.lintas.sub")), aksiHtml: `<a class="jm-tbl" href="/lembar">${ikon("ringkasan", 16)}<span>${esc(t("bp.lembar"))}</span></a>`, isiHtml: `<div class="jm-tk-pilih">${lintas}</div>` });
+  $("tkIsi").innerHTML = `<div class="jm-tk-idx">${KARTU.map(kartu).join("")}</div>` + exHtml({ id: "tk-lintas", ikon: "analisis", topik: t("tk.idx.ey"), judulHtml: esc(t("tk.lintas")), subHtml: esc(t("tk.lintas.sub")), aksiHtml: `<a class="jm-tbl" href="/data?tab=lembar">${ikon("ringkasan", 16)}<span>${esc(t("bp.lembar"))}</span></a>`, isiHtml: `<div class="jm-tk-pilih">${lintas}</div>` });
 }
 
-await mulaiHalaman();
-$("ubin").hidden = true;
-$("tkFoto").hidden = true;
-[PRY, RG, PLTU, GAS] = await Promise.all(["proyek", "regulasi", "pltu", "gas"].map((n) => muat(n).catch(() => null)));
-gambar();
-saatBahasa(gambar);
+export async function pasang() {
+  $("ubin").hidden = true;
+  $("tkFoto").hidden = true;
+  [PRY, RG, PLTU, GAS] = await Promise.all(["proyek", "regulasi", "pltu", "gas"].map((n) => muat(n).catch(() => null)));
+  gambar();
+  saatBahasa(gambar);
+}

@@ -2,7 +2,6 @@
    Pilih dengan pencarian berlambang/berlogo; angka kunci berdampingan dengan pemenang tersorot; batang berkelompok dan radar interaktif;
    URL berbagi memuat pilihan (?m=prov&p=11,32 atau ?m=org&o=a,b); unduh CSV. Tanpa data = "-" bertooltip, tidak pernah 0 karangan.
    Hitungan murni ada di banding_hitung.js (diuji). Teks layar dari kamus (bd2.*). INP: segmen dan pilihan berubah seketika, render berat lewat nanti(). */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import "/inti/tip_grafik.js";
 import { t, angka, ada as adaKunci } from "/i18n.js";
@@ -219,7 +218,6 @@ async function gantiMode(mode) {
 }
 
 async function mulai() {
-  await mulaiHalaman();
   const dari = bacaUrl(location.search);
   S.mode = dari.mode; S.ids = dari.ids; S.komponen = dari.komponen || "";
   $("isi").innerHTML = hantuHtml(6);
@@ -228,7 +226,8 @@ async function mulai() {
     S.D.ringkas = ringkas;
     const sah = new Set(D.daftar.map((x) => x.id));
     S.ids = S.ids.filter((id) => sah.has(id) && lolosKomponen(D, { id }));
-    if (S.ids.length < MIN) S.ids = awal(D, S.mode);
+    /* datang dari tombol Bandingkan di profil: pilihan dipertahankan, sisanya dilengkapi */
+    if (S.ids.length < MIN) S.ids = [...new Set([...S.ids, ...awal(D, S.mode)])].slice(0, 3);
     if (S.mode !== "prov") muatMode("prov").catch(() => {}); /* untuk ubin kepala */
   } catch (e) { return tampilGalat($("isi"), mulai); }
   simpanUrl(); ubinKepala(); gambar();
@@ -252,5 +251,7 @@ async function mulai() {
 }
 function ubahBuka() { const w = $("bdHasil"); if (!w) return; const penuh = S.ids.length >= MAKS; w.hidden = !(S.buka && !penuh); w.innerHTML = S.buka && !penuh ? hasilHtml() : ""; $("bdCari")?.setAttribute("aria-expanded", String(S.buka && !penuh)); }
 
-saatBahasa(() => { if (S.D[S.mode]) { ubinKepala(); gambar(); } });
-mulai();
+export function pasang() {
+  saatBahasa(() => { if (S.D[S.mode]) { ubinKepala(); gambar(); } });
+  return mulai();
+}

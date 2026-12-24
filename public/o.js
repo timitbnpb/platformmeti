@@ -10,6 +10,7 @@ import { terapkanRevisi } from "/inti/revisi_orang.js";
 import { ringkasHtml, pasangRingkas } from "/o_ringkas.js";
 import { bagKeberlanjutan } from "/o_keberlanjutan.js";
 import { bagianOrg } from "/tertaut.js";
+import { garisWaktu, pasangWaktu, pasangRapor, tanamAnalisis } from "/inti/terpadu.js";
 import { gabungProyek, saringTerkait, bagProyek, bagBerita, bagPengurus, bagRelasi, bagRiset, navLoncat } from "/o_bagian.js";
 import { t, angka, esc, muat, norm, hlHtml, idJalur, barisProyek, seksi, tabelRegulasi, kartuProgram, petaTitik, galatHtml, pasangLogoCadangan, ringkasTgl } from "/profil.js";
 
@@ -82,10 +83,10 @@ async function mulai() {
   const dataBaru = await bagianOrg(id, { proyekAda: new Set(proyek.baris.map((p) => p.id)) }).catch(() => "");
   const terkait = await terkaitHtml("org", id, { kecuali: ["proyek", "berita", "regulasi", "orang", "program"] });
   akar.innerHTML = `<div class="oj">${ringkasHtml({ ...o, meti: anggotaMeti }, S, { tombolIkuti, tombolKoreksi })}</div>`
-    + `<div class="pf-bagian oj-bag">${pro.html}`
+    + `<div class="pf-bagian oj-bag">${pro.html}<div class="tp-wadah" id="tpAnalisis"></div>`
     + seksi({ id: "program", ik: "analisis", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(progT.n)), isiHtml: progT.html, csv: false, sumber: sumberRingkas })
     + seksi({ id: "regulasi", ik: "regulasi", topik: t("pf.ey.regulasi"), judulHtml: hlHtml("pf.j.regulasi", angka(regs.length)), isiHtml: tabelRegulasi(regs), csv: true, sumber: esc(t("pf.sumber_data", { tanggal: ringkasTgl(reg.dibangun_pada) })) })
-    + ris.html + kb.html + dataBaru + ber.html + pen.html + rl.html + terkait
+    + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + rl.html + terkait + '<div class="tp-wadah" id="tpRapor"></div>'
     + `</div>`;
   pasangRingkas(akar, o);
   pro.pasang(akar); ber.pasang(akar); pen.pasang(akar); kb.pasang(akar); rl.pasang(akar);
@@ -94,6 +95,20 @@ async function mulai() {
   import("/kiriman.js").then((m) => m.pasangLencana(document.getElementById("pfLencana"), { id, nama: o.nama })).catch(() => {});
   pasangIkuti(akar); muatPembaruan("organisasi", id, akar.querySelector(".pf-bagian"));
   pasangLogoCadangan(akar);
+  /* sambungan antarprofil (B44, B47, B54). Analisis pengembang hanya menerima teknologi: dipakai teknologi utama milik organisasi ini. */
+  const el = (x) => document.getElementById("tp" + x);
+  const milik = new Map();
+  for (const x of rows) if ((x.p.pihak?.pemilik || []).some((y) => y.organisasi_id === id)) milik.set(x.tek, (milik.get(x.tek) || 0) + (x.kap ?? 0));
+  const tek = [...milik].sort((a, b) => b[1] - a[1])[0]?.[0];
+  if (tek) tanamAnalisis(el("Analisis"), [["konsentrasi-pengembang", { tek }]]);
+  Promise.all([muat("kalender").catch(() => null), muat("proyek_peristiwa").catch(() => null)]).then(([kal, per]) => {
+    const nama = new Set([o.nama, o.singkatan].filter(Boolean).map(norm));
+    pasangWaktu(el("Waktu"), () => garisWaktu({ berita: beritas, regulasi: regs, agenda: (kal?.baris || []).filter((x) => x.mitra && nama.has(norm(x.mitra))),
+      tahap: (per?.baris || []).filter((x) => idProyek.has(x.proyek_id)).map((x) => ({ tgl: x.tanggal, judul: x.judul, url: x.sumber_url })) }));
+  });
+  pasangRapor(el("Rapor"), [
+    ["kategori", o.kategori?.label], ["situs", o.situs], ["logo", o.logo], ["provinsi", o.lokasi?.provinsi], ["kota", o.lokasi?.kota], ["ringkasan", o.profil?.ringkasan], ["pengurus", pengurus.length],
+  ].map(([k, v]) => ({ k, ada: !!v })), (k) => tombolKoreksi({ entitas: "organisasi", id, nama: o.nama, kolom: k }));
   petaTitik(document.getElementById("pfPeta"), tampilProyek, {});
   saringTerkait(akar, new Set(rel.map((r) => r.x?.id).filter(Boolean)));
   navLoncat(akar);

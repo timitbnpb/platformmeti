@@ -16,11 +16,14 @@
 <link rel="stylesheet" href="/analisis.css">
 <link rel="stylesheet" href="/grafik.css">
 <link rel="stylesheet" href="/teknologi.css">
+<link rel="stylesheet" href="/pelacak.css">
 <script src="/tema.js"></script>
 </head>
 <body data-halaman="teknologi">
 <header class="top" id="kepala"></header>
 <main class="jm-halaman jm-wadah jm-an" id="isi">
+<div id="tabHal"></div>
+<div id="pnUtama" class="jm-gab jm-an">
 <section class="jm-kh jm-tk-kh" aria-labelledby="judul">
   <figure class="jm-tk-foto" id="tkFoto" hidden></figure>
   <div class="jm-kh-teks">
@@ -31,8 +34,21 @@
   <div class="jm-kh-ubin" id="ubin" aria-live="polite"></div>
 </section>
 <div id="tkIsi"></div>
+</div>
+<div id="pnPelacak" class="jm-gab jm-an" hidden>
+<section class="jm-kh pl-kh" aria-labelledby="plJudul">
+  <div class="jm-kh-teks">
+    <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-linimasa"/></svg><span data-i18n="pl.eyebrow">Pelacak teknologi</span></p>
+    <h1 id="plJudul"></h1>
+    <p id="plJawab" class="jm-kh-lead"></p>
+  </div>
+  <div class="jm-kh-ubin" id="plUbin" aria-live="polite"></div>
+</section>
+<div class="jm-tab pl-seg" id="plSeg" role="tablist" aria-label="Teknologi" data-i18n-attr="aria-label:pl.seg"></div>
+<div id="plIsi"></div>
+</div>
 </main>
 <footer class="jm-kaki" id="kaki"></footer>
-<script type="module" src="/teknologi.js"></script>
+<script type="module" src="/teknologi_halaman.js"></script>
 </body>
 </html>

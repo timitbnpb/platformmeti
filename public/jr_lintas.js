@@ -15,7 +15,7 @@ function kartu(x) {
   return `<li class="jr-kartu jr-negara-${x.negara}">
     <div class="jr-kartu-kep"><span class="jr-bdr">${bendera(x.negara, 40)}</span><div><h3>${esc(L(x.nama))}</h3><p>${chipStatus(x.status)}<span class="rg3-neg">${bendera(x.negara, 16)}<span>${esc(namaNegara(x.negara))}</span></span>${x.tegangan_kv ? `<span class="rg3-lain">${esc(num(x.tegangan_kv))} kV</span>` : ""}${x.kapasitas_mw ? `<span class="rg3-lain">${esc(num(x.kapasitas_mw))} MW</span>` : ""}${pot}${x.tahun ? `<span class="rg3-lain">${esc(String(x.tahun))}</span>` : ""}</p></div></div>
     <p class="jr-kartu-t">${esc(L(x.ket))}</p><p class="jr-kartu-r">${esc(x.pihak.join(" - "))}${x.panjang_km ? ` <small>${esc(num(x.panjang_km))} km</small>` : ""}${x.teknologi ? ` <small>${esc(x.teknologi)}</small>` : ""}</p>
-    <p class="jr-kartu-b">${buktiSumber(x.bukti, x.sumber_id)}<a class="rg3-tautan" href="/jaringan?tab=peta&amp;ruas=${esc(x.id)}">${esc(t("jr.lihat_peta"))}</a><a class="rg3-tautan" href="/asean?negara=${x.negara === "my" ? "MYS" : "SGP"}">${esc(t("jr.l.profil"))}</a></p></li>`;
+    <p class="jr-kartu-b">${buktiSumber(x.bukti, x.sumber_id)}<a class="rg3-tautan" href="/jaringan?tab=peta&amp;ruas=${esc(x.id)}">${esc(t("jr.lihat_peta"))}</a><a class="rg3-tautan" href="/banding?tab=asean&negara=${x.negara === "my" ? "MYS" : "SGP"}">${esc(t("jr.l.profil"))}</a></p></li>`;
 }
 function daftar() {
   const l = LN().negara.filter((x) => !neg || x.negara === neg);

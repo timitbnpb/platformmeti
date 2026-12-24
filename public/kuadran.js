@@ -2,7 +2,6 @@
    Skor Hipotesis 0..5; tanpa sumber = null, tampil di jalur putus-putus "tanpa angka terbit", bukan nol.
    Teks antarmuka khusus halaman ini ada di /i18n/kuadran.json (fungsi k()); teks bersama lewat t().
    INP: klik chip/sumbu mengubah chrome (aria-pressed) seketika; plot dan tabel digambar ulang sesudahnya lewat nanti(). */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { t, bahasa, bahasaData, angka, tanggal, tanggalSah } from "/i18n.js";
 import { esc, nanti, ikon } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
@@ -48,14 +47,13 @@ const namaKuad = (q) => (S.pasang >= 0 ? k(`p.${S.pasang}.${q}`) : k(`c.${q}`, {
 
 /* ---------- kepala, alat ---------- */
 function kepala() {
-  document.title = k("title");
   $("kqEy").textContent = k("eyebrow");
   $("kqHip").textContent = k("hipotesis");
   $("kqHip").title = k("hipotesis.ket");
-  $("judul").textContent = k("h1");
+  $("kqJudul").textContent = k("h1");
   const mw = D.entitas.reduce((s, e) => s + (e.kapasitas_mw || 0), 0), pi = D.entitas.reduce((s, e) => s + (e.pipeline_mw || 0), 0);
   $("kqLead").textContent = k("lead", { n: angka(D.jumlah), mw: angka(Math.round(mw)) });
-  khUbin("ubin", [
+  khUbin("kqUbin", [
     { ikon: "gedung", nilai: angka(D.jumlah), label: k("ubin.pemain") },
     { ikon: "tek-listrik", nilai: angka(Math.round(mw)), satuan: "MW", label: k("ubin.mw") },
     { ikon: "linimasa", nilai: angka(Math.round(pi)), satuan: "MW", label: k("ubin.pipa") },
@@ -224,13 +222,13 @@ function buka(id) {
   if (!dlg.open) dlg.showModal();
   dlg.scrollTop = 0;
   pasangIkuti(dlg);
-  try { const u = new URL(location.href); u.searchParams.set("id", id); history.replaceState(null, "", u); } catch {}
+  try { const u = new URL(location.href); u.searchParams.set("pemain", id); history.replaceState(null, "", u); } catch {}
   redupkan();
 }
 function tutup() {
   S.id = null;
   const dlg = $("kqKartu"); if (dlg.open) dlg.close();
-  try { const u = new URL(location.href); u.searchParams.delete("id"); history.replaceState(null, "", u); } catch {}
+  try { const u = new URL(location.href); u.searchParams.delete("pemain"); history.replaceState(null, "", u); } catch {}
   redupkan();
 }
 function redupkan() {
@@ -313,8 +311,7 @@ new ResizeObserver(() => { const w = $("kqPlotBungkus").clientWidth; if (D && w 
 
 /* ---------- mulai ---------- */
 function semua() { kepala(); alat(); plot(); tabel(); metode(); }
-async function mulai() {
-  await mulaiHalaman();
+export async function pasang() {
   try {
     const [kam, data] = await Promise.all([fetch("/i18n/kuadran.json").then((r) => r.json()), fetch("/data/kuadran.json").then((r) => r.json())]);
     Object.assign(KAM, kam); D = data;
@@ -326,8 +323,7 @@ async function mulai() {
   [S.x, S.y] = D.pasangan[0];
   lebar = $("kqPlotBungkus").clientWidth;
   semua();
-  const id = new URL(location.href).searchParams.get("id");
+  const id = new URL(location.href).searchParams.get("pemain");
   if (id && BYID.has(id)) nanti(() => buka(id));
   document.addEventListener("jm:bahasa", () => { semua(); if (S.id) buka(S.id); });
 }
-mulai();

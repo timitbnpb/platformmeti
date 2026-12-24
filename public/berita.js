@@ -5,7 +5,7 @@ import { esc, nanti, debounce, hantuHtml, galatHtml, ikon, fotoBerita } from "/i
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml, sumberHtml, unduhRegHtml, bagikanHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { namaMedia, logoLokal } from "/inti/nama_media.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { volumeSvg, batangMendatar, jumlahJendela } from "/berita_grafik.js";
 import { muat, label, urlAman, norm, namaRegulasi } from "/publik.js";
 import { IKON_TEK as IKT, pilTek } from "/inti/ikon_tek.js";
@@ -13,8 +13,9 @@ import { LOGO_ORG } from "/inti/logo_org.js";
 import { petaHtml, pasangPeta, agregat } from "/berita_peta.js";
 import { gambarAnalisis } from "/berita_analisis.js";
 import { rekapHarian } from "/berita_kamus.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
-const LANJUT = 15; // kartu per halaman (3 baris x 5)
+const LANJUT = perLayar(15) < 15 ? 6 : 15; // kartu per halaman (3 baris x 5; ponsel 6)
 const HARI = 86400000;
 const S = { mode: "hari", tab: "berita", q: "", tek: "", media: "", periode: "", bahasa: "", org: "", n: 1 };
 let DIBANGUN = "", PRG = [], REG = [], B = null, V = null, FOTO = {}, ORG = new Map(), SEKARANG = Date.now();
@@ -237,6 +238,7 @@ async function mulai() {
 
 (async () => {
   await mulaiHalaman();
+  ringkasPonsel({ per: 5, daftar: ".brt-daftar,.brt-dua,.brt-an-sorot,.brt-an-grid" });
   document.getElementById("semua").innerHTML = exHtml({ id: "ex-semua", ikon: "berita", topik: t("brt.ex.semua.ey"), judulHtml: "", subHtml: esc(t("brt.ex.semua.sub")),
     isiHtml: `<div class="jm-tab" role="tablist" id="tab"></div><div class="jm-saring" id="saring"></div><div id="isi" role="tabpanel"></div>`, aksiHtml: " " });
   document.getElementById("isi").addEventListener("click", (e) => {

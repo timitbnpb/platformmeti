@@ -1,6 +1,5 @@
 /* /pelacak?tek=<id>: satu cetakan halaman untuk 14 teknologi (FITUR-200 N01-N16). Data = potret statis /data/*.json; bagian tanpa isi tidak dirender.
    Turunan (jumlah, rerata) berpil EST. INP: segmen teknologi dan tabel menyalakan chrome seketika, isi berat menyusul lewat nanti(). */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { t, ada, tanggal, bahasa } from "/i18n.js";
 import { navLokal, pasangLokal } from "/inti/paginasi.js";
 import { esc, nanti, ikon, hantuHtml, fotoBerita } from "/inti/umum.js";
@@ -55,9 +54,8 @@ function olah() {
 /* ---------- kepala ---------- */
 
 function gambarKepala(S) {
-  document.title = t("pl.title", { nama: nm() });
-  $("judul").textContent = nm();
-  $("jawab").textContent = t("pl.lead." + cfg.id);
+  $("plJudul").textContent = nm();
+  $("plJawab").textContent = t("pl.lead." + cfg.id);
   const kand = [
     S.atap && { ikon: "analisis", nilai: num(S.atap.total.jumlah_mw), satuan: "MW", label: t("pl.u.kuota"), href: "#pl-angka", turunan: false },
     S.ruptlMw && { ikon: "rantai", nilai: num(S.ruptlMw), satuan: "MW", label: t("pl.u.ruptl"), href: "#pl-angka", turunan: true },
@@ -67,7 +65,7 @@ function gambarKepala(S) {
     S.ber.length && { ikon: "berita", nilai: num(S.ber.length), satuan: "", label: t("pl.u.berita"), href: "#pl-berita", turunan: false },
   ].filter(Boolean);
   while (kand.length < 3) kand.push({ ikon: "linimasa", nilai: "2025-2060", satuan: "", label: t("pl.u.lini"), href: "#pl-lini", turunan: false }, { ikon: "gedung", nilai: cfg.ind ? t("pl.u.ya") : t("pl.u.belum"), satuan: "", label: t("pl.u.industri"), href: "#pl-industri", turunan: false });
-  $("ubin").innerHTML = ubinHtml(kand.slice(0, 3));
+  $("plUbin").innerHTML = ubinHtml(kand.slice(0, 3));
 }
 
 /* ---------- bagian ---------- */
@@ -277,25 +275,26 @@ function pilih(id) {
 
 /* ---------- mulai ---------- */
 
-await mulaiHalaman();
-isi = $("plIsi");
-cfg = tekById(new URLSearchParams(location.search).get("tek")) || tekById(TEK_AWAL);
-segmen();
-isi.innerHTML = hantuHtml(6);
-const ambil = (n) => muat(n).catch(() => null);
-const [proyek, ruptl, reg, org, ber, foto, wkp, atap, target, tren] = await Promise.all(["proyek", "ruptl", "regulasi", "organisasi", "berita", "berita_foto", "wkp", "plts_atap", "target", "kapasitas_tren"].map(ambil));
-if (!proyek || !target) { isi.replaceChildren(); tampilGalat(isi, () => location.reload()); } else {
-  D = { proyek: proyek.baris, proyek_tgl: proyek.dibangun_pada, ruptl, reg: reg?.baris || [], reg_tgl: reg?.dibangun_pada, org: org?.baris || [], org_tgl: org?.dibangun_pada, berita: ber?.baris || [], ber_tgl: ber?.dibangun_pada, foto, wkp, atap, target, tren: tren || { baris: [] } };
-  D.rup = ruptl || { baris: [], sumber: [], meta: {} }; D.ruptl = D.rup.baris;
-  gambarIsi();
-  pasangTabel(isi);
-  $("plSeg").addEventListener("click", (e) => { const b = e.target.closest("button[data-tek]"); if (!b || b.dataset.tek === cfg.id) return; if (MODUL_PELACAK[b.dataset.tek]) location.assign(MODUL_PELACAK[b.dataset.tek]); else pilih(b.dataset.tek); });
-  saatBahasa(() => { segmen(); gambarIsi(); });
-  isi.addEventListener("error", (e) => {
-    const im = e.target;
-    if (im.tagName !== "IMG") return;
-    if (im.dataset.lg) gantiMonogram(im);
-    else if (im.dataset.bf) im.replaceWith(Object.assign(document.createElement("span"), { className: "jm-tk-brt-k", innerHTML: ikon("berita", 32) }));
-  }, true);
-  pasangLokal(isi, () => isi.querySelectorAll(".pl-th"));
+export async function pasang() {
+  isi = $("plIsi");
+  cfg = tekById(new URLSearchParams(location.search).get("tek")) || tekById(TEK_AWAL);
+  segmen();
+  isi.innerHTML = hantuHtml(6);
+  const ambil = (n) => muat(n).catch(() => null);
+  const [proyek, ruptl, reg, org, ber, foto, wkp, atap, target, tren] = await Promise.all(["proyek", "ruptl", "regulasi", "organisasi", "berita", "berita_foto", "wkp", "plts_atap", "target", "kapasitas_tren"].map(ambil));
+  if (!proyek || !target) { isi.replaceChildren(); tampilGalat(isi, () => location.reload()); } else {
+    D = { proyek: proyek.baris, proyek_tgl: proyek.dibangun_pada, ruptl, reg: reg?.baris || [], reg_tgl: reg?.dibangun_pada, org: org?.baris || [], org_tgl: org?.dibangun_pada, berita: ber?.baris || [], ber_tgl: ber?.dibangun_pada, foto, wkp, atap, target, tren: tren || { baris: [] } };
+    D.rup = ruptl || { baris: [], sumber: [], meta: {} }; D.ruptl = D.rup.baris;
+    gambarIsi();
+    pasangTabel(isi);
+    $("plSeg").addEventListener("click", (e) => { const b = e.target.closest("button[data-tek]"); if (!b || b.dataset.tek === cfg.id) return; if (MODUL_PELACAK[b.dataset.tek]) location.assign(MODUL_PELACAK[b.dataset.tek]); else pilih(b.dataset.tek); });
+    saatBahasa(() => { segmen(); gambarIsi(); });
+    isi.addEventListener("error", (e) => {
+      const im = e.target;
+      if (im.tagName !== "IMG") return;
+      if (im.dataset.lg) gantiMonogram(im);
+      else if (im.dataset.bf) im.replaceWith(Object.assign(document.createElement("span"), { className: "jm-tk-brt-k", innerHTML: ikon("berita", 32) }));
+    }, true);
+    pasangLokal(isi, () => isi.querySelectorAll(".pl-th"));
+  }
 }

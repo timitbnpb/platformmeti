@@ -136,7 +136,7 @@ function modal(d) {
   const pejabat = d.pejabat.length
     ? `<ol class="tg-pj">${d.pejabat.map((p) => `<li><time datetime="${esc(p.tanggal)}">${esc(tanggal(p.tanggal))}</time>${amanUrl(p.url) ? `<a href="${esc(p.url)}" target="_blank" rel="noopener noreferrer">${esc(p.judul)}</a>` : esc(p.judul)}<small>${esc(p.media)}</small></li>`).join("")}</ol>`
     : `<p class="jm-bantu">${esc(t("tg2.m.pj_kosong"))}</p>`;
-  const lihat = [["/target#transisi", "nav.transisi", "tg2.lj.transisi", "tek-panas"], ["/target#strategi", "nav.strategi", "tg2.lj.strategi", "analisis"], ["/pelacak", "nav.pelacak", "tg2.lj.pelacak", "tingkat"]];
+  const lihat = [["/target#transisi", "nav.transisi", "tg2.lj.transisi", "tek-panas"], ["/target#strategi", "nav.strategi", "tg2.lj.strategi", "analisis"], ["/teknologi?tab=pelacak", "nav.pelacak", "tg2.lj.pelacak", "tingkat"]];
   return `<header class="tg-m-hd"><div class="tg-m-pil">${pilKat(d.kat)}${pilSt(d.status)}</div><button type="button" class="tg-tutup" data-tutup aria-label="${esc(t("tg2.m.tutup"))}">${ikon("silang", 20)}</button></header>
   <h2 id="tgMJ" class="tg-m-j">${esc(L(d.nama))}</h2>
   <div class="tg-fks tg-fks-m">${fakta(t("tg2.target") + " " + thn(d), nt(d.satuan, d.nilai) + (d.maks ? " - " + nt(d.satuan, d.maks) : ""))}${fakta(t("tg2.real") + " (" + tglTeks(d.terbaru?.tanggal) + ")", nt(d.satuan, d.terbaru?.v))}${fakta(t("tg2.capai_k"), d.capaianPersen == null ? "-" : num(d.capaianPersen, 1) + "%")}${fakta(t("tg2.m.rasio"), d.rasioLaju == null ? "-" : num(d.rasioLaju, 2) + "x")}</div>
@@ -178,7 +178,7 @@ function tampil() {
     { ikon: "peringatan", nilai: num(lag), label: t("tg2.u3") },
   ] });
   const cara = sumberHtml(`${esc(o.metode)}`, t("tg2.cara"));
-  const lj = [["/target#transisi", "nav.transisi", "tg2.lj.transisi", "tek-panas"], ["/target#strategi", "nav.strategi", "tg2.lj.strategi", "analisis"], ["/pelacak", "nav.pelacak", "tg2.lj.pelacak", "tingkat"], ["/target#rapor", "nav.rapor", "tg2.lj.rapor", "presentasi"], ["/indeks", "nav.indeks", "tg2.lj.indeks", "grafik"]];
+  const lj = [["/target#transisi", "nav.transisi", "tg2.lj.transisi", "tek-panas"], ["/target#strategi", "nav.strategi", "tg2.lj.strategi", "analisis"], ["/teknologi?tab=pelacak", "nav.pelacak", "tg2.lj.pelacak", "tingkat"], ["/target#rapor", "nav.rapor", "tg2.lj.rapor", "presentasi"], ["/indeks", "nav.indeks", "tg2.lj.indeks", "grafik"]];
   $("tgIsi").innerHTML =
     exHtml({ id: "tgTarget", ikon: "bendera", topik: t("tg2.ex.topik"), judulHtml: hlHtml("tg2.ex.judul", String(a.length)), subHtml: esc(t("tg2.ex.sub")), aksiHtml: aksiHtml({ csv: false }) + cara,
       isiHtml: `${seg()}<p id="tgHit" class="jm-hitung" role="status" aria-live="polite"></p><div id="tgKisi" class="tg-kisi"></div>` }) +

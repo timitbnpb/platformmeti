@@ -560,6 +560,10 @@ Dipakai 13 halaman energi (KEPUTUSAN E-10): surya, angin, hidro, panas bumi, bio
 - Grafik `/grafik.js` digambar selebar wadah, teks minimal 12px, label panjang di atas batang, `status` baris berwarna sama dengan pin peta.
 - Utang CSS dijaga `tests/seragam.json` dan `tests/seragam.test.mjs`: batas hanya boleh turun.
 
+### Tab halaman gabungan
+
+`tabHalaman` (`inti/tab_halaman.js`): tab aktif dibaca dari hash, lalu `?tab=`. Induk `<nama>_halaman.js` memuat modul tiap panel dengan `pasangSekali(jalur, idPanel)`; modul panel mengekspor `pasang(el)` dan tidak memanggil `mulaiHalaman()`. Panel memakai `.jm-gab` (`inti/kh.css`; `.jm-an` untuk jarak 24px). Tiap panel punya `h1` sendiri, hanya satu yang terlihat. Id di panel wajib unik se-halaman.
+
 ## 7. Kalimat antarmuka
 
 Sapaan "kamu". Label tetap berikut dipakai di semua halaman lewat `t(kunci)`; `{x}` adalah isian. Angka selalu lewat `angka()`: format Indonesia (`toLocaleString("id-ID")`, titik ribuan, koma desimal) di mode ID dan format Inggris di mode EN (KP D17). Tanggal `7 Nov 2026` dengan nama bulan sesuai bahasa, jam 24 jam. Tanpa titik tengah sebagai pemisah teks. Terjemahan EN yang belum ditinjau penutur ditandai di `en.json` (KP C-14).

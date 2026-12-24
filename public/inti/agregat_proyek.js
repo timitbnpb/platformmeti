@@ -1,0 +1,31 @@
+/* Satu-satunya agregat proyek (murni, tanpa DOM): dipakai ringkas.json, /proyek, /peta, dan angka kunci.
+   Sumber kanonik: /data/proyek_terpadu.json. Proyek terlacak = baris yang tidak "ragu" (dugaan kembar menunggu tinjauan).
+   Kapasitas = jumlah mw (MW dan MWp) semua status, termasuk rencana, ditunda, dan dibatalkan: bukan kapasitas terpasang. */
+export const kanonik = (terpadu) => (terpadu?.baris || []).filter((r) => !r.ragu);
+
+const tambah = (m, k, r) => { const x = (m[k] ||= { n: 0, mw: 0 }); x.n++; x.mw += r.mw || 0; };
+export function agregat(baris) {
+  const status = {}, tek = {};
+  for (const r of baris) { tambah(status, r.status || "tidak-diketahui", r); tambah(tek, r.tek || "tidak-diketahui", r); }
+  for (const x of [...Object.values(status), ...Object.values(tek)]) x.mw = Math.round(x.mw * 1000) / 1000;
+  return { jumlah: baris.length, mw: Math.round(baris.reduce((s, r) => s + (r.mw || 0), 0)), tanpa_mw: baris.filter((r) => r.mw == null).length, status, tek };
+}
+
+/** Baris terpadu dalam bentuk proyek.json untuk /proyek: rincian dari proyek.json, status dan kapasitas dari terpadu.
+ *  Baris RUPTL atau GEM tanpa padanan tetap tampil (tanpa halaman profil, `profil` false). */
+export function barisRinci(terpadu, proyek) {
+  const per = new Map((proyek?.baris || []).map((p) => [p.id, p]));
+  return kanonik(terpadu).map((r) => {
+    const p = per.get(r.id), s = r.status_sumber || {};
+    const kap = p?.kapasitas?.[0];
+    return {
+      id: r.id, nama: r.nama, teknologi: r.tek, ...p, profil: !!p,
+      lokasi: p?.lokasi || { provinsi: r.prov || "", lat: r.lat, lng: r.lng, presisi: r.presisi },
+      kapasitas: r.mw == null ? [] : [{ ...kap, nilai: r.mw, satuan: kap?.satuan || "MW" }],
+      status: [{ ...p?.status?.[0], nilai: r.status }],
+      cod_target: p?.cod_target?.length ? p.cod_target : r.cod_rencana ? [{ nilai: r.cod_rencana }] : [],
+      pihak: p?.pihak || (r.pemilik ? { pemilik: [{ nilai: r.pemilik.nama, organisasi_id: r.pemilik.org_id || undefined }] } : {}),
+      sumber: p?.sumber || (s.jenis ? [{ jenis: s.jenis, tanggal: s.tanggal, url: s.url }] : []),
+    };
+  });
+}

@@ -3,6 +3,12 @@
 import { t } from "/i18n.js";
 import { esc, ikon, nanti, galatHtml } from "/inti/umum.js";
 
+/** muat() untuk panel yang isinya modul bekas halaman sendiri: diimpor saat pertama dibuka, pasang(el, saya) sekali saja. */
+export const pasangSekali = (jalur, id, saya) => {
+  let janji;
+  return () => (janji ??= import(jalur).then((m) => m.pasang(document.getElementById(id), saya)));
+};
+
 /** tab: [{ k, hash?, ikon, teks (kunci i18n), panel (id elemen), muat: () => Promise, cocok?: (hash) => boolean }]. Mengembalikan { buka(k) }. */
 export function tabHalaman(wadah, { label, tab }) {
   const el = typeof wadah === "string" ? document.getElementById(wadah) : wadah;
@@ -13,10 +19,13 @@ export function tabHalaman(wadah, { label, tab }) {
   el.innerHTML = tab.map((d) => `<button type="button" role="tab" id="tab-${d.k}" data-tab="${d.k}" aria-selected="false" tabindex="-1">${ikon(d.ikon, 18)}<span data-i18n="${d.teks}">${esc(t(d.teks))}</span></button>`).join("");
   const dariHash = () => {
     const h = location.hash;
-    return tab.find((d) => (d.cocok ? d.cocok(h) : h === "#" + (d.hash || d.k))) || tab[0];
+    const q = new URLSearchParams(location.search).get("tab");
+    return tab.find((d) => (d.cocok ? d.cocok(h) : h === "#" + (d.hash || d.k))) || tab.find((d) => d.k === q) || tab[0];
   };
+  const judul = document.title;
   const buka = (k) => {
     const d = tab.find((x) => x.k === k) || tab[0];
+    document.title = d === tab[0] ? judul : `${t(d.teks)} | ${judul}`;
     for (const b of el.querySelectorAll("[role=tab]")) { const on = b.dataset.tab === d.k; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; } // chrome urgent
     for (const x of tab) { const p = document.getElementById(x.panel); if (p) p.hidden = x.panel !== d.panel; }
     return new Promise((selesai) => nanti(async () => {
@@ -28,7 +37,9 @@ export function tabHalaman(wadah, { label, tab }) {
   el.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tab]"); if (!b) return;
     const d = tab.find((x) => x.k === b.dataset.tab);
-    history.replaceState(null, "", location.pathname + location.search + (d.hash ? "#" + d.hash : d === tab[0] ? "" : "#" + d.k));
+    const q = new URLSearchParams(location.search);
+    if (tab.some((x) => x.k === q.get("tab"))) q.delete("tab");
+    history.replaceState(null, "", location.pathname + (q.size ? "?" + q : "") + (d.hash ? "#" + d.hash : d === tab[0] ? "" : "#" + d.k));
     buka(b.dataset.tab);
   });
   el.addEventListener("keydown", (e) => {

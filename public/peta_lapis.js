@@ -2,6 +2,7 @@
    Titik: baca() memberi rekaman {nama, tek, st, mw, pk, lat, lng, w, ...}; w = kunci warna (status atau teknologi).
    Koroplet: baca() memberi {peta: Map(kode provinsi -> {v, ...}), min, max, ramp, des, satuan}. Garis: baca() memberi fitur GeoJSON.
    Murni data + HTML; tidak menyentuh peta. Semua teks lewat kamus (pn2.*, pj.*). */
+import { kanonik } from "/inti/agregat_proyek.js";
 import { t, ada, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
@@ -69,7 +70,7 @@ const TITIK = {
       id: r.id, nama: r.nama, tek: r.tek, st: r.status, w: r.status, mw: r.mw, pk: r.prov_kode, prov: r.prov, lat: r.lat, lng: r.lng, perkiraan: r.presisi === "provinsi",
       pem: r.pemilik && r.pemilik.nama, pemId: r.pemilik && r.pemilik.org_id, pemLogo: r.pemilik && r.pemilik.logo, profil: r.profil, cod: [r.cod_rencana, r.cod_terbaru], telat: r.telat, url: r.status_sumber && r.status_sumber.url,
     }))),
-    semua: (d) => d.baris.filter((r) => !r.ragu),
+    semua: kanonik,
     popup: popupProyek, tip: tipProyek,
   },
   proyek: {

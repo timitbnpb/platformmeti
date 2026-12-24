@@ -16,11 +16,14 @@
 <link rel="stylesheet" href="/analisis.css">
 <link rel="stylesheet" href="/info.css">
 <link rel="stylesheet" href="/perizinan.css">
+<link rel="stylesheet" href="/izin-kontrak.css">
 <script src="/tema.js"></script>
 </head>
 <body>
 <header class="top" id="kepala"></header>
 <main class="jm-halaman jm-wadah jm-an">
+<div id="tabHal"></div>
+<div id="pnUtama" class="jm-gab jm-an">
 <section class="jm-kh" aria-labelledby="judul">
   <div class="jm-kh-teks">
     <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-lencana"/></svg><span data-i18n="pz2.kh.ey">Indeks perizinan</span></p>
@@ -31,8 +34,20 @@
 </section>
 <div id="isi" class="inf-isi"></div>
 <dialog class="pz-dlg" id="pzDlg" aria-labelledby="pzDlgJudul"></dialog>
+</div>
+<div id="pnIzin" class="jm-gab jm-an" hidden>
+<section class="jm-kh" aria-labelledby="izJudul">
+  <div class="jm-kh-teks">
+    <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-kunci"/></svg><span data-k="kh.ey">Izin dan kontrak</span></p>
+    <h1 id="izJudul" data-k="kh.judul">Izin dan kontrak listrik</h1>
+    <p id="izJawab" class="jm-kh-lead" data-k="kh.lead">Tanya jawab izin per jenis pembangkit, berapa lama proses dari AMDAL ke COD, dan arti klausul kontrak jual beli listrik, semuanya bersumber pasal.</p>
+  </div>
+  <div class="jm-kh-ubin" id="izUbin" aria-live="polite"></div>
+</section>
+<div id="izPanel" class="inf-isi"></div>
+</div>
 </main>
 <footer class="jm-kaki" id="kaki"></footer>
-<script type="module" src="/perizinan.js"></script>
+<script type="module" src="/perizinan_halaman.js"></script>
 </body>
 </html>

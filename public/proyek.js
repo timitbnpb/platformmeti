@@ -19,6 +19,7 @@ import { pasangKeputusan } from "/proyek_keputusan.js";
 import { pasangTender } from "/proyek_tender.js";
 import { peristiwaPopupHtml } from "/peristiwa_komitmen.js";
 import { barisRinci } from "/inti/agregat_proyek.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
 const $ = (id) => document.getElementById(id);
 const TAHUN = new Date().getFullYear();
@@ -26,7 +27,7 @@ const TAHAP = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi"];
 const URUT_ST = [...TAHAP, "ditunda", "dibatalkan"];
 const TIDAK = "tidak-diketahui";
 const TEK_WARNA = { surya: "--data4", bayu: "--data3", hidro: "--data5", "panas-bumi": "--warn", bioenergi: "--data2", "biomassa-sampah": "--data1", penyimpanan: "--ink2", nuklir: "--bad" };
-const BATAS = perLayar(15);
+const BATAS = perLayar(15) < 15 ? 6 : 15; // di ponsel satu baris jadi kartu tinggi
 const PIN = '<svg class="jm-ik" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>';
 
 const lab = (awal, k) => (ada(awal + k) ? t(awal + k) : k || "-");
@@ -42,6 +43,7 @@ const lambat = {};
 const lazy = (u) => (lambat[u] ??= ambil(u).catch((e) => { delete lambat[u]; throw e; }));
 
 await mulaiHalaman();
+ringkasPonsel({ buka: "#exDaftar .jm-ex", per: 5 });
 pasangTender();
 const isi = $("isi");
 

@@ -186,7 +186,8 @@ const NAMA_BIDANG = { organisasi: "Organisasi & antarlembaga", advokasi: "Advoka
 const TIDAK_ADA = () => new Response("Tidak ditemukan", { status: 404, headers: { "content-type": "text/plain; charset=utf-8" } });
 const LANGSUNG_404 = /^\/(direktori|admin)\.html$/;
 // Halaman yang digabung (Peluang+Kelayakan, Kalender+Event, Galeri+Video+Podcast): tautan lama dialihkan 301 ke tab barunya, query dipertahankan.
-const ALIH_GABUNG = { "/kelayakan": "/investasi#hitung", "/event": "/kalender#daftar", "/video": "/galeri#video", "/podcast": "/galeri#sosmed", "/tender": "/proyek#tender", "/psn": "/program#psn", "/hukum": "/regulasi#hukum", "/pelacak-proyek": "/proyek#terpadu", "/proyek-besar": "/proyek#besar", "/proyek-berhenti": "/proyek#henti", "/energi-baru": "/transisi-pltu?tab=enb", "/transisi": "/target#transisi", "/strategi": "/target#strategi", "/rapor": "/target#rapor", "/ringkasan": "/insight#ringkasan", "/rantai": "/rantai-global?tab=tkdn", "/akademi": "/panduan#akademi", "/istilah": "/panduan#istilah", "/peluang": "/investasi#peluang", "/model-keuangan": "/investasi#model", "/keuangan-hijau": "/investasi#pembiayaan", "/harga-komponen": "/investasi#harga-komponen", "/biaya-listrik": "/investasi#biaya", "/lokasi-hijau": "/cek-lokasi#kawasan-hijau" };
+// Tujuan ?tab= (bukan #) dipakai bila halaman lama punya jangkar sendiri (#lahan, #<besaran>): peramban membawanya ke alamat baru.
+const ALIH_GABUNG = { "/kelayakan": "/investasi#hitung", "/event": "/kalender#daftar", "/video": "/galeri#video", "/podcast": "/galeri#sosmed", "/tender": "/proyek#tender", "/psn": "/program#psn", "/hukum": "/regulasi#hukum", "/pelacak-proyek": "/proyek#terpadu", "/proyek-besar": "/proyek#besar", "/proyek-berhenti": "/proyek#henti", "/energi-baru": "/transisi-pltu?tab=enb", "/transisi": "/target#transisi", "/strategi": "/target#strategi", "/rapor": "/target#rapor", "/ringkasan": "/insight#ringkasan", "/rantai": "/rantai-global?tab=tkdn", "/akademi": "/panduan#akademi", "/istilah": "/panduan#istilah", "/peluang": "/investasi#peluang", "/model-keuangan": "/investasi#model", "/keuangan-hijau": "/investasi#pembiayaan", "/harga-komponen": "/investasi#harga-komponen", "/biaya-listrik": "/investasi#biaya", "/lokasi-hijau": "/cek-lokasi#kawasan-hijau", "/indeks-keyakinan": "/indeks?tab=keyakinan", "/asean": "/banding?tab=asean", "/lembar": "/data?tab=lembar", "/rekonsiliasi": "/data?tab=rekonsiliasi", "/izin-kontrak": "/perizinan?tab=izin", "/kuadran": "/sektor?tab=kuadran", "/pelacak": "/teknologi?tab=pelacak" };
 
 function halamanPrivat(res) {
   const r = new Response(res.body, res);
@@ -236,17 +237,18 @@ async function halaman(req, env, url, akun) {
     if (path === "/kalender.ics") return gagal("belum_masuk", 401, PRIVAT);
     return new Response(null, { status: 302, headers: { location: "/masuk?ke=" + encodeURIComponent(path + url.search), ...PRIVAT } });
   }
-  if (ALIH_GABUNG[path] && (req.method === "GET" || req.method === "HEAD")) {
-    const [dasar, hash] = ALIH_GABUNG[path].split("#"), [ke, qsBaru = ""] = dasar.split("?");
-    const q = new URLSearchParams(url.search); for (const [k, v] of new URLSearchParams(qsBaru)) q.set(k, v);
-    return new Response(null, { status: 301, headers: { location: ke + (q.size ? "?" + q : "") + (hash ? "#" + hash : "") } });
-  }
-  // /sektor?id=<id> (rincian satu sektor) dialihkan ke /direktori; /sektor tanpa id tetap peta sektor.
-  if (path === "/sektor" && url.searchParams.has("id") && (req.method === "GET" || req.method === "HEAD")) return new Response(null, { status: 301, headers: { location: "/direktori" } });
   if (req.method === "GET" || req.method === "HEAD") {
     const ke = tujuanAlihTek(url);
     if (ke) return new Response(null, { status: 301, headers: { location: ke } });
   }
+  if (ALIH_GABUNG[path] && (req.method === "GET" || req.method === "HEAD")) {
+    const [dasar, hash] = ALIH_GABUNG[path].split("#"), [ke, qsBaru = ""] = dasar.split("?");
+    const q = new URLSearchParams(url.search); for (const [k, v] of new URLSearchParams(qsBaru)) q.set(k, v);
+    if (path === "/kuadran" && q.has("id")) { q.set("pemain", q.get("id")); q.delete("id"); } // ?id= di /sektor berarti satu sektor
+    return new Response(null, { status: 301, headers: { location: ke + (q.size ? "?" + q : "") + (hash ? "#" + hash : "") } });
+  }
+  // /sektor?id=<id> (rincian satu sektor) dialihkan ke /direktori; /sektor tanpa id tetap peta sektor.
+  if (path === "/sektor" && url.searchParams.has("id") && (req.method === "GET" || req.method === "HEAD")) return new Response(null, { status: 301, headers: { location: "/direktori" } });
   for (const k of TERKUNCI) {
     if (!k.re.test(path)) continue;
     if (k.peran && !k.peran.includes(akun.peran)) return halamanPrivat(new Response("Dilarang", { status: 403, headers: { "content-type": "text/plain; charset=utf-8" } }));

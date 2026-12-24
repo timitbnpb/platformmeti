@@ -1,0 +1,9 @@
+/* /sektor: Peta sektor organisasi dan kuadran pemain. Modul tiap tab dimuat saat tabnya pertama dibuka; alamat lama dialihkan 301 ke ?tab= (src/worker.js). */
+import { mulaiHalaman } from "/inti/kepala.js";
+import { tabHalaman, pasangSekali } from "/inti/tab_halaman.js";
+
+await mulaiHalaman();
+tabHalaman("tabHal", { label: "gab.aria", tab: [
+  { k: "sektor", ikon: "topik", teks: "gab.sektor", panel: "pnUtama", muat: pasangSekali("/sektor.js", "pnUtama") },
+  { k: "kuadran", ikon: "presentasi", teks: "gab.kuadran", panel: "pnKuadran", muat: pasangSekali("/kuadran.js", "pnKuadran") },
+] });

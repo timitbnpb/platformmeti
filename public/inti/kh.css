@@ -49,3 +49,9 @@
 /* kepala halaman tidak boleh menempel subnav di atasnya (pemilik 8 Nov 2026 "kenapa atasnya nempel") */
 .jm-kh{margin-top:24px}
 @media (max-width:639px){.jm-kh{margin-top:16px}}
+/* panel tab halaman gabungan (*_halaman.js): jaraknya sama dengan anak langsung .jm-halaman */
+.jm-gab{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);align-content:start;min-width:0}
+.jm-gab.jm-an{gap:24px}
+.jm-gab[hidden]{display:none}
+.jm-gab>*{min-width:0}
+html body .jm-gab>.jm-kh,html body .jm-halaman>.jm-tab-rata{margin-block:0}

@@ -24,7 +24,7 @@
     <div class="jm-ig-atas" id="atas"></div>
     <div class="jm-ig-isi">
     <div id="sudah" hidden>
-      <div class="jm-form-judul"><h1 id="judul-sudah" data-i18n="masuk.sudah">Kamu sudah masuk.</h1></div>
+      <div class="jm-form-judul"><h1 id="judul-sudah" data-i18n="masuk.sudah">Anda sudah masuk.</h1></div>
       <a class="jm-tbl jm-tbl-utama" id="lanjut" href="/" data-i18n="masuk.lanjut">Lanjutkan</a>
     </div>
     <form id="form" class="jm-form" novalidate>
@@ -40,17 +40,17 @@
       <button type="button" class="jm-tautan jm-lupa-tbl" id="lupa" aria-expanded="false" aria-controls="lupa-isi" data-i18n="masuk.lupa">Lupa sandi?</button>
       <div class="jm-lupa" id="lupa-isi" hidden>
         <strong data-i18n="masuk.lupa_judul">Lupa sandi?</strong>
-        <p data-i18n="masuk.lupa_isi">Hubungi Admin Direktori METI untuk meminta tautan aktivasi baru. Setelah itu kamu bisa membuat sandi baru.</p>
+        <p data-i18n="masuk.lupa_isi">Hubungi Admin Direktori METI untuk meminta tautan aktivasi baru. Setelah itu Anda bisa membuat sandi baru.</p>
       </div>
     </form>
     <form id="form2" class="jm-form" novalidate hidden>
       <div class="jm-form-judul">
         <h1 id="judul2" data-i18n="totp.m.judul">Satu langkah lagi</h1>
-        <p data-i18n="totp.m.ket">Akunmu memakai masuk dua langkah. Buka aplikasi autentikator di ponselmu, lalu ketik kode untuk METI.</p>
+        <p data-i18n="totp.m.ket">Akun Anda memakai masuk dua langkah. Buka aplikasi autentikator di ponsel Anda, lalu ketik kode untuk METI.</p>
       </div>
       <div id="pesan2"></div>
       <div class="jm-medan" id="medan-kode"><label for="kode" data-i18n="totp.m.kode">Kode 6 angka</label><small class="jm-bantu" id="kode-bantu" data-i18n="totp.m.kode_bantu">Kode berganti tiap 30 detik. Ketik kode yang sedang tampil.</small><input class="jm-isian jm-kode" id="kode" name="kode" type="text" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]*" maxlength="7" autocapitalize="none" spellcheck="false" aria-describedby="kode-bantu" aria-invalid="false"></div>
-      <div class="jm-medan" id="medan-pulih" hidden><label for="pulih" data-i18n="totp.m.pulih">Kode pemulihan</label><small class="jm-bantu" id="pulih-bantu" data-i18n="totp.m.pulih_bantu">Ketik satu kode yang kamu simpan saat mengaktifkan, misalnya ABCDE-FGHIJ. Tiap kode hanya bisa dipakai sekali.</small><input class="jm-isian jm-kode jm-kode-pulih" id="pulih" name="pulih" type="text" autocomplete="off" maxlength="14" autocapitalize="characters" spellcheck="false" aria-describedby="pulih-bantu" aria-invalid="false"></div>
+      <div class="jm-medan" id="medan-pulih" hidden><label for="pulih" data-i18n="totp.m.pulih">Kode pemulihan</label><small class="jm-bantu" id="pulih-bantu" data-i18n="totp.m.pulih_bantu">Ketik satu kode yang Anda simpan saat mengaktifkan, misalnya ABCDE-FGHIJ. Tiap kode hanya bisa dipakai sekali.</small><input class="jm-isian jm-kode jm-kode-pulih" id="pulih" name="pulih" type="text" autocomplete="off" maxlength="14" autocapitalize="characters" spellcheck="false" aria-describedby="pulih-bantu" aria-invalid="false"></div>
       <button type="submit" class="jm-tbl jm-tbl-utama" id="kirim2"><span data-i18n="totp.m.lanjut">Lanjutkan</span></button>
       <button type="button" class="jm-tautan jm-lupa-tbl" id="cara" data-i18n="totp.m.ke_pulih">Pakai kode pemulihan</button>
       <button type="button" class="jm-tautan jm-lupa-tbl" id="ulang" data-i18n="totp.m.ulang">Kembali ke surel dan sandi</button>

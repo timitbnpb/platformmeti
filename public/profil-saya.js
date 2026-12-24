@@ -65,7 +65,7 @@ function gabungDir() {
 async function muatKlaim() {
   try { S.klaim = (await api("/api/portal/orang-saya")).klaim; } catch { S.klaim = undefined; }
   S.dir = null;
-  if (S.klaim?.status === "setuju") S.dir = (await orangData().catch(() => []))?.find((o) => o.id === S.klaim.orang_id) || null;
+  if (S.klaim?.status === "setuju") S.dir = (await orangData().catch(() => []))?.find((o) => o.id === S.klaim.orang_id || o.id_lama?.includes(S.klaim.orang_id)) || null; // klaim lama memakai id sebelum digabung
   if (S.p) gabungDir();
 }
 const dariDir = (g) => (S.dari.has(g) ? `<small class="pf-bantu prk-dari">${esc(t("prk.dari_dir"))}</small>` : "");
@@ -73,7 +73,7 @@ const pilKlaim = { baru: "jm-pil-warn", setuju: "jm-pil-ok", tolak: "jm-pil-bad"
 function kartuKlaim() {
   const k = S.klaim;
   if (k === undefined) return "";
-  const nama = (S.baris || []).find((o) => o.id === k?.orang_id)?.nama || k?.orang_id || "";
+  const nama = (S.baris || []).find((o) => o.id === k?.orang_id || o.id_lama?.includes(k?.orang_id))?.nama || k?.orang_id || "";
   const lembaga = `<a class="pf-taut prk-taut" href="/portal">${ikon("gedung", 16)}<span>${esc(t("prk.lembaga"))}</span></a>`;
   const status = k ? `<p class="prk-st"><span class="jm-pil ${pilKlaim[k.status] || ""}">${esc(t(k.status === "baru" ? "prk.s.baru" : "kor.s." + k.status))}</span></p>` : "";
   let isi;

@@ -4,19 +4,18 @@
    INP: pilihan dan nomor halaman berubah seketika; tabel dan rincian digambar lewat nanti(). */
 import { t, angka, tanggal, bahasaData } from "/i18n.js";
 import { esc, ikon, nanti, debounce, galatHtml } from "/inti/umum.js";
-import { mulaiHalaman } from "/inti/kepala.js";
 import { exHtml, cariHtml, pilihHtml } from "/inti/komponen.js";
 import { khUbin } from "/inti/kh.js";
 import { buktiHtml } from "/inti/bukti.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { AMBANG_SELARAS, AMBANG_KECIL } from "/inti/rekon_rumus.js";
 
-const saya = await mulaiHalaman();
-const akar = document.getElementById("isi");
+const akar = document.getElementById("rknIsi");
 const PER = 10, KELAS = ["besar", "kecil", "selaras", "satu_sumber", "beda_tahun", "tak_sebanding"];
 const PIL = { besar: "jm-pil-bad", kecil: "jm-pil-warn", selaras: "jm-pil-ok" };
-const KURATOR = ["kurator", "admin", "super"].includes(saya?.peran);
+let KURATOR = false; // diisi pasang() dari peran akun
 const S = { d: null, q: "", kelas: "", hal: 1, buka: "" };
+const R = { d: null, hal: 1 }; // B52: riwayat angka kunci (/data/riwayat_angka.json)
 
 const nama = (b) => b.nama?.[bahasaData()] || b.nama?.id || b.id;
 const nilaiHtml = (n, satuan) => `${esc(angka(n, { desimal: Number.isInteger(n) ? 0 : n < 10 ? 3 : 2 }))} <span class="rkn-sat">${esc(satuan)}</span>`;
@@ -79,6 +78,19 @@ function antreanHtml() {
     isiHtml: `<ul class="rkn-antrean">${a.map((x) => `<li><a href="#${encodeURIComponent(x.id)}">${esc(peta.has(x.id) ? nama(peta.get(x.id)) : x.id)}</a><span class="jm-pil jm-pil-warn">${esc(t("rkn.q." + (x.alasan === "melebihi" ? "melebihi" : "belum")))}</span></li>`).join("")}</ul>` });
 }
 
+function riwayatDaftar() {
+  const a = R.d.baris, hal = Math.min(R.hal, Math.max(1, Math.ceil(a.length / PER)));
+  if (!a.length) return `<div class="jm-kosong" role="status">${ikon("linimasa", 32)}<p>${esc(t("rkn.riw.kosong", { tgl: tanggal(R.d.sejak) }))}</p></div>`;
+  const lbl = (k) => esc(t("rkn.riw." + k));
+  const nilaiThHtml = (n, sat, th) => (n === null || n === undefined ? "-" : `<span class="rkn-angka">${nilaiHtml(n, sat)}</span><small>${esc(t("rkn.riw.tahun", { th: esc(String(th ?? "-")) }))}</small>`);
+  return `<div class="jm-gulir"><table class="jm-tabel" data-urut-terpasang="1"><thead><tr><th scope="col">${lbl("angka")}</th><th scope="col" class="jm-num">${lbl("lama")}</th><th scope="col" class="jm-num">${lbl("baru")}</th><th scope="col">${lbl("tanggal")}</th><th scope="col">${lbl("sumber")}</th></tr></thead><tbody>${a.slice((hal - 1) * PER, hal * PER).map((r) =>
+    `<tr><td data-l="${lbl("angka")}">${esc(nama(r))}</td><td class="jm-num" data-l="${lbl("lama")}">${nilaiThHtml(r.lama, r.satuan_lama, r.tahun_lama)}</td><td class="jm-num" data-l="${lbl("baru")}">${nilaiThHtml(r.baru, r.satuan, r.tahun_baru)}</td><td data-l="${lbl("tanggal")}">${esc(tanggal(r.tanggal))}</td><td data-l="${lbl("sumber")}">${aman(r.url) ? `<a href="${esc(aman(r.url))}" target="_blank" rel="noopener noreferrer">${esc(r.sumber)}</a>` : esc(r.sumber)}</td></tr>`).join("")}</tbody></table></div>${paginasiHtml({ hal, total: a.length, per: PER, satuan: "rkn.riw.u" })}`;
+}
+function riwayatHtml() {
+  if (!R.d?.baris) return "";
+  return exHtml({ id: "rknRiwayat", ikon: "linimasa", topik: t("rkn.riw.ey"), judulHtml: esc(t("rkn.riw.j")), subHtml: esc(t("rkn.riw.sub", { n: angka(R.d.jumlah_besaran), tgl: tanggal(R.d.sejak) })), tingkat: "h2", isiHtml: `<div id="rknRiwDaftar">${riwayatDaftar()}</div>` });
+}
+
 function gambar() {
   const d = S.d, r = d.ringkasan || {};
   khUbin("rknUbin", [{ ikon: "tabel", nilai: angka(d.besaran.length), label: t("rkn.u.total") }, { ikon: "centang", nilai: angka(r.selaras || 0), label: t("rkn.u.selaras") }, { ikon: "peringatan", nilai: angka(r.besar || 0), label: t("rkn.u.besar") }, { ikon: "info", nilai: angka(r.satu_sumber || 0), label: t("rkn.u.satu") }]);
@@ -86,7 +98,7 @@ function gambar() {
     <section class="jm-ex" aria-labelledby="rknDaftarJ"><header class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey">${ikon("banding", 14)}${esc(t("rkn.daftar.ey"))}</span><h2 class="jm-ex-j" id="rknDaftarJ">${esc(t("rkn.daftar.j"))}</h2><p class="jm-ex-sub">${esc(t("rkn.daftar.sub", { tgl: tanggal(d.dibangun_pada) }))}</p></div></header>
       <div class="jm-ex-bd"><div class="jm-saring rkn-saring" role="group" aria-label="${esc(t("rkn.saring"))}">${cariHtml({ id: "rknCari", label: t("rkn.cari"), placeholder: t("rkn.cari") })}${pilihHtml({ id: "rknKelas", ikon: "status", label: t("rkn.k.kelas"), opsi: [["", t("rkn.kelas.semua")], ...KELAS.map((k) => [k, t("rkn.kelas." + k)])], nilai: S.kelas })}</div>
       <div id="rknDaftar">${daftarHtml()}</div></div></section>
-    <div id="rknRinciW" aria-live="polite"></div>${antreanHtml()}${cakupanHtml()}
+    <div id="rknRinciW" aria-live="polite"></div>${antreanHtml()}${cakupanHtml()}${riwayatHtml()}
     <p class="rkn-batas rkn-kaki">${ikon("info", 16)}<span>${esc(t("rkn.batas"))}</span></p>`;
   rinci(false);
 }
@@ -101,6 +113,7 @@ const dariHash = () => { let h = ""; try { h = decodeURIComponent(location.hash.
 
 akar.addEventListener("click", (e) => {
   const hal = e.target.closest("[data-hal]");
+  if (hal && !hal.disabled && hal.closest("#rknRiwayat")) { R.hal = +hal.dataset.hal; sorotHalaman(hal, R.hal); nanti(() => { document.getElementById("rknRiwDaftar").innerHTML = riwayatDaftar(); }); return; }
   if (hal && !hal.disabled) { S.hal = +hal.dataset.hal; sorotHalaman(hal, S.hal); nanti(segarDaftar); return; }
   const a = e.target.closest("[data-aksi]"); if (!a) return;
   if (a.dataset.aksi === "ulang") muat();
@@ -114,7 +127,8 @@ document.addEventListener("jm:bahasa", () => { if (S.d) gambar(); });
 
 async function muat() {
   try {
-    const r = await fetch("/data/rekonsiliasi.json");
+    const [r, riw] = await Promise.all([fetch("/data/rekonsiliasi.json"), fetch("/data/riwayat_angka.json").then((x) => (x.ok ? x.json() : null)).catch(() => null)]);
+    R.d = riw;
     if (!r.ok) throw new Error(String(r.status));
     S.d = await r.json();
     if (!Array.isArray(S.d.besaran)) throw new Error("bentuk");
@@ -123,4 +137,7 @@ async function muat() {
   gambar();
   if (S.buka) rinci();
 }
-await muat();
+export async function pasang(_el, saya) {
+  KURATOR = ["kurator", "admin", "super"].includes(saya?.peran);
+  await muat();
+}

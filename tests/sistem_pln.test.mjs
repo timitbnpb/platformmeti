@@ -75,7 +75,7 @@ test("halaman: berkas ada, tanpa style= dan tanpa hex di CSS/JS, rute worker ter
   assert.ok(!/#[0-9a-fA-F]{3,8}\b/.test(teks("sistem.css") + teks("sistem_umum.js")));
   const w = readFileSync(new URL("../src/worker.js", import.meta.url), "utf8");
   assert.match(w, /\(sistem\|kawasan\)/);
-  const kepala = teks("inti/kepala.js");
-  for (const h of ["/sistem", "/kawasan"]) assert.ok(kepala.includes(`href: "${h}"`), h);
+  const situs = teks("inti/peta_situs.js");
+  for (const h of ["/sistem", "/kawasan"]) assert.ok(situs.includes(`["${h}", "`), h);
   assert.ok(teks("bidang.js").includes('A("/dpr-energi"'), "/dpr-energi di ruang Bidang");
 });
