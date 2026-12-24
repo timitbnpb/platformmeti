@@ -8,8 +8,8 @@ jm-grafik{display:block;min-width:0}
 .jm-gf-b,.jm-gf-abu{fill:var(--line-ctl);fill-opacity:.45}
 .jm-gf-sorot{fill:var(--accent-isi);fill-opacity:1}
 .jm-gf-ref{stroke:var(--ink2);stroke-width:1.2;stroke-dasharray:5 4;opacity:.8}
-.jm-gf-pil{fill:var(--brand)}
-.jm-gf-pilt{fill:var(--on-brand);font-weight:700}
+.jm-gf-pil{fill:var(--isi-data)}
+.jm-gf-pilt{fill:var(--on-accent);font-weight:700}
 .jm-gf-hub{stroke:var(--line-ctl);stroke-width:2;stroke-opacity:.55}
 .jm-gf-hub.jm-gf-sorot-g{stroke:var(--accent-isi);stroke-opacity:1;stroke-width:3}
 .jm-gf-da{fill:var(--card);stroke:var(--line-ctl);stroke-width:2}

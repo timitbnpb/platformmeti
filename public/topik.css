@@ -334,7 +334,7 @@ a.jm-tp-ent:hover,.jm-tp-ent a:hover{color:var(--accent)}
 .jm-tp-tg{fill:var(--warn);stroke:var(--card);stroke-width:2;cursor:help}
 .jm-tp-tg-g{stroke:var(--warn);stroke-width:1;stroke-dasharray:2 4;opacity:.55;pointer-events:none}
 .jm-tp-tangkap{cursor:crosshair}
-.jm-tp-kol-on{fill:var(--brand)}
+.jm-tp-kol-on{fill:var(--isi-data)}
 .jm-tp-tg-ket{display:flex;gap:8px;align-items:center;margin:0;font:400 var(--t-kecil)/1 var(--font);color:var(--ink2)}
 .jm-tp-tg-ket i{width:10px;height:10px;border-radius:50%;background:var(--warn)}
 .jm-tp-tip{gap:4px;min-width:150px}

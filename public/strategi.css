@@ -56,11 +56,11 @@ svg .jm-st-t1,svg .jm-st-t2,svg .jm-st-t3,svg .jm-st-t4,svg .jm-st-t5,svg .jm-st
 .jm-st-ps{display:none}
 .jm-st-rt{font-weight:700;color:var(--head);font-variant-numeric:tabular-nums;text-align:center;width:44px}
 .jm-st-sel{display:block;width:100%;min-height:34px;border:2px solid transparent;border-radius:6px;font:600 var(--t-kecil)/1 var(--font);font-variant-numeric:tabular-nums;cursor:pointer;color:var(--ink)}
-.jm-st-sel.s0{background:color-mix(in srgb,var(--brand) 8%,var(--card))}
-.jm-st-sel.s1{background:color-mix(in srgb,var(--brand) 24%,var(--card))}
-.jm-st-sel.s2{background:color-mix(in srgb,var(--brand) 42%,var(--card))}
-.jm-st-sel.s3{background:color-mix(in srgb,var(--brand) 66%,var(--card));color:var(--on-brand)}
-.jm-st-sel.s4{background:var(--brand);color:var(--on-brand)}
+.jm-st-sel.s0{background:color-mix(in srgb,var(--isi-data) 8%,var(--card))}
+.jm-st-sel.s1{background:color-mix(in srgb,var(--isi-data) 24%,var(--card))}
+.jm-st-sel.s2{background:color-mix(in srgb,var(--isi-data) 42%,var(--card))}
+.jm-st-sel.s3{background:color-mix(in srgb,var(--isi-data) 66%,var(--card));color:var(--on-accent)}
+.jm-st-sel.s4{background:var(--isi-data);color:var(--on-brand)}
 .jm-st-sel.k{background:var(--surface);color:var(--ink2);border-color:var(--line);border-style:dashed}
 .jm-st-sel:hover{border-color:var(--ink)}
 .jm-st-sel.pilih{border-color:var(--warn);box-shadow:0 0 0 2px var(--card),0 0 0 4px var(--warn)}

@@ -134,7 +134,7 @@ function panas(h, o) {
 
 function tabel(h, o) {
   const rows = h.baris.slice(0, o.ringkas ? 6 : 60), k = h.kolom, maks = Math.max(...h.baris.map((r) => r[k[0].k] || 0)) || 1;
-  const selHtml = (r) => k.map((c) => `<td class="jm-num">${esc(nf(r[c.k], c.d ?? 0))}</td>`).join("");
+  const selHtml = (r) => k.map((c) => `<td class="jm-num" data-label="${esc(L(c.judul))}">${esc(nf(r[c.k], c.d ?? 0))}</td>`).join("");
   return `<div class="jm-gulir" tabindex="0" role="region" aria-label="${esc(o.judul)}"><table class="jm-tabel an-tabel"><thead><tr><th scope="col">${esc(t("ra.nama"))}</th>${k.map((c) => `<th scope="col" class="jm-num">${esc(L(c.judul))}</th>`).join("")}</tr></thead><tbody>${rows.map((r, i) =>
     `<tr><td class="an-nama"><span class="an-no">${Number(i + 1)}</span>${esc(L(r.label))}<svg class="an-mini" viewBox="0 0 100 4" preserveAspectRatio="none" aria-hidden="true"><rect class="an-mini-b" width="${pxHtml(((r[k[0].k] || 0) / maks) * 100)}" height="4"/></svg></td>${selHtml(r)}</tr>`).join("")}</tbody></table></div>`;
 }

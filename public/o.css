@@ -163,7 +163,7 @@ a.oj-sp:hover{border-color:var(--accent)}
 .oj-fig figcaption{color:var(--head);font:700 var(--t-body)/1.3 var(--font)}
 .oj-fill{fill:var(--tk,var(--sk,var(--accent)));cursor:pointer}
 .oj-kolom{fill:var(--accent-isi);cursor:pointer}
-.oj-kolom-aktif{fill:var(--brand);stroke:var(--head);stroke-width:1.5}
+.oj-kolom-aktif{fill:var(--isi-data);stroke:var(--head);stroke-width:1.5}
 .oj-saring{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;color:var(--ink2);font:600 var(--t-kecil)/1.3 var(--font)}
 .oj-saring[hidden]{display:none}
 .oj-petabox{position:relative;min-width:0}

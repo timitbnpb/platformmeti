@@ -8,6 +8,7 @@
   --soft-biru:#E3F3FA; --soft-hijau:#E2F3EC; --akun-isi:#E4F3EE; --akun-krem:#FBF1DC; --akun-biru:#BFE3F4;
   --line:#D3E3DC; --line-cell:#DCE9E3; --line-ctl:#667C73;
   --ink:#0E1B17; --ink2:#46594F; --head:#0B3D31;
+  --isi-data:var(--brand); /* isi peta, batang, garis data; di tema gelap --brand menyatu dengan kartu */
   --brand:#0A5C47; --brand2:#12896B;
   --accent:#00705A; --accent-isi:#108569; --on-accent:#FFFFFF; /* putih di --accent-isi 4,58:1 (dulu #12896B 4,36:1); gelap: #020A08 di #12896B 4,59:1 (dulu #08201A 3,91:1). Rumus WCAG 2.x, dijaga tests/gerbang-kontras-aksen.test.mjs */
   --on-brand:#FFFFFF;   /* teks di atas pita hijau METI */
@@ -43,6 +44,7 @@
   --soft-biru:#153A4A; --soft-hijau:#123A2F; --akun-isi:#153A4A; --akun-krem:#3A2E1C; --akun-biru:#1E5E78;
   --line:#25403A; --line-cell:#25403A; --line-ctl:#7E9A8F;
   --ink:#E8F2EE; --ink2:#A7BDB4; --head:#FFFFFF;
+  --isi-data:var(--accent);
   --brand:#0B3D31; --brand2:#12896B;
   --accent:#4FD3AD; --accent-isi:#12896B; --on-accent:#020A08;
   --data1:#5BB8EC; --data2:#4FD3AD; --data3:#B3DB6E; --data4:#9FB8AE; --data5:#3E9BCB;
@@ -61,6 +63,7 @@
   --soft-biru:#153A4A; --soft-hijau:#123A2F; --akun-isi:#153A4A; --akun-krem:#3A2E1C; --akun-biru:#1E5E78;
   --line:#25403A; --line-cell:#25403A; --line-ctl:#7E9A8F;
   --ink:#E8F2EE; --ink2:#A7BDB4; --head:#FFFFFF;
+  --isi-data:var(--accent);
   --brand:#0B3D31; --brand2:#12896B;
   --accent:#4FD3AD; --accent-isi:#12896B; --on-accent:#020A08;
   --data1:#5BB8EC; --data2:#4FD3AD; --data3:#B3DB6E; --data4:#9FB8AE; --data5:#3E9BCB;

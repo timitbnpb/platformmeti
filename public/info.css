@@ -12,11 +12,11 @@
 .inf-peta svg{width:100%;height:auto;display:block}
 .inf-pv{stroke:var(--card);stroke-width:.6;cursor:pointer;transition:opacity .15s}
 .inf-pv:hover,.inf-pv:focus-visible,.inf-pv.on{stroke:var(--ink);stroke-width:1.4;outline:none}
-.inf-k0{fill:color-mix(in srgb,var(--brand) 10%,var(--card));background:color-mix(in srgb,var(--brand) 10%,var(--card))}
-.inf-k1{fill:color-mix(in srgb,var(--brand) 30%,var(--card));background:color-mix(in srgb,var(--brand) 30%,var(--card))}
-.inf-k2{fill:color-mix(in srgb,var(--brand) 50%,var(--card));background:color-mix(in srgb,var(--brand) 50%,var(--card))}
-.inf-k3{fill:color-mix(in srgb,var(--brand) 75%,var(--card));background:color-mix(in srgb,var(--brand) 75%,var(--card))}
-.inf-k4{fill:var(--brand);background:var(--brand)}
+.inf-k0{fill:color-mix(in srgb,var(--isi-data) 10%,var(--card));background:color-mix(in srgb,var(--isi-data) 10%,var(--card))}
+.inf-k1{fill:color-mix(in srgb,var(--isi-data) 30%,var(--card));background:color-mix(in srgb,var(--isi-data) 30%,var(--card))}
+.inf-k2{fill:color-mix(in srgb,var(--isi-data) 50%,var(--card));background:color-mix(in srgb,var(--isi-data) 50%,var(--card))}
+.inf-k3{fill:color-mix(in srgb,var(--isi-data) 75%,var(--card));background:color-mix(in srgb,var(--isi-data) 75%,var(--card))}
+.inf-k4{fill:var(--isi-data);background:var(--isi-data)}
 .inf-kx{fill:var(--surface);background:var(--surface)}
 .inf-lb{pointer-events:none}
 .inf-legenda{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;color:var(--ink2);font-size:var(--t-kecil)}
@@ -63,9 +63,9 @@
 .inf-lintasan span.on{background:var(--brand);color:var(--on-brand);border-color:var(--brand);font-weight:600}
 .inf-garis{width:100%;height:auto;display:block}
 .inf-garis .g{fill:none;stroke-width:2.4}
-.inf-garis .g1{stroke:var(--brand)}
+.inf-garis .g1{stroke:var(--isi-data)}
 .inf-garis .g2{stroke:var(--accent)}
-.inf-garis .t1{fill:var(--brand)}
+.inf-garis .t1{fill:var(--isi-data)}
 .inf-garis .t2{fill:var(--accent)}
 .inf-garis .gr{stroke:var(--line);stroke-width:1}
 .inf-garis text{fill:var(--ink2);font-size:var(--t-kecil)}

@@ -22,7 +22,7 @@ dialog.kd-dlg::backdrop{background:rgb(11 23 38/.55)}
 .kd-lg{display:flex;flex-wrap:wrap;gap:16px;margin:0 0 8px;color:var(--ink2);font-size:var(--t-kecil)}
 .kd-lg span{display:inline-flex;align-items:center;gap:6px}
 .kd-lg i{width:14px;height:4px;border-radius:2px}
-.kd-lg .a{background:var(--brand)}
+.kd-lg .a{background:var(--isi-data)}
 .kd-lg .b{background:var(--accent)}
 .kd-sorot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:12px;margin:0;padding:0;list-style:none}
 .kd-sorot li{display:grid;gap:6px;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}

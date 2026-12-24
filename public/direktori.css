@@ -1383,7 +1383,7 @@ a.ak-ptl:hover{background:oklch(100% 0 0 / .24)}
 .ak-dkepala .ak-mt-t>div{padding:0 16px!important}
 .ak-sheet .ak-dkepala{padding:22px 24px 16px;gap:10px}
 .ak-mp-a{background:var(--paper)!important;color:var(--accent)!important;text-decoration:none;font-weight:700}
-.ak-mp-a svg{stroke:var(--brand)}
+.ak-mp-a svg{stroke:var(--isi-data)}
 /* tabel wilayah di samping peta: lega, kepala terang berlabel */
 .ak-side-t{padding:4px 10px 10px}
 .ak-sdt{border-collapse:separate;border-spacing:0;font-size:var(--t-tombol)}
@@ -1434,7 +1434,7 @@ a.ak-ptl:hover{background:oklch(100% 0 0 / .24)}
 .ak-dk-pk .ak-mp{background:oklch(100% 0 0 / .16);color:var(--on-brand)}
 .ak-dk-pk .ak-mp svg{stroke:var(--on-brand)}
 .ak-dk-pk .ak-mp-a{background:var(--paper)!important;color:var(--accent)!important}
-.ak-dk-pk .ak-mp-a svg{stroke:var(--brand)}
+.ak-dk-pk .ak-mp-a svg{stroke:var(--isi-data)}
 @media (max-width:700px){.ak-pk-grid{grid-template-columns:56px minmax(0,1fr);padding-right:0;row-gap:10px}.ak-pk-foto .ak-foto,.ak-pk-foto .ak-sosok{width:56px;height:56px}.ak-pk-angka{grid-column:1/-1;justify-items:stretch}.ak-pk-angka .ak-metrik{grid-template-columns:repeat(3,1fr)}
 }
 .ak-pk-alasan{display:block;font-size:var(--t-label);color:var(--ink2);opacity:.85;margin-top:2px}
@@ -1647,7 +1647,7 @@ button.ak-afg-i{cursor:pointer}button.ak-afg-i:hover{background:var(--surface)}
 .ak-pkr > *{display:inline-flex!important;flex-direction:row!important;align-items:center;gap:4px;height:22px;min-height:0;padding:0 9px;border-radius:999px;font-size:var(--t-label);font-weight:600;line-height:1;white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis;box-sizing:border-box}
 .ak-pkr > * > svg,.ak-pkr > * > img{width:12px!important;height:12px!important;flex:none;display:block;position:static;margin:0;border-radius:3px;object-fit:contain}
 .ak-pkr .ak-mp{background:var(--surface);color:var(--ink2);border:0}
-.ak-x svg{stroke:var(--brand)!important;fill:none}
+.ak-x svg{stroke:var(--isi-data)!important;fill:none}
 
 .ak-legbawah{position:absolute;z-index:6;left:50%;bottom:28px;transform:translateX(-50%);display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:center;max-width:calc(100% - 24px);padding:8px 16px;background:color-mix(in srgb,var(--card) 95%,transparent);border:1px solid var(--line);border-radius:999px;box-shadow:0 6px 18px rgb(15 30 60 / .14);font-size:var(--t-kecil);color:var(--ink)}
 .ak-legbawah b{font-weight:700;margin-right:4px}
@@ -2002,7 +2002,7 @@ button.ak-afg-i{cursor:pointer}button.ak-afg-i:hover{background:var(--surface)}
 .ak-kjk{border-top:0!important;border-left:3px solid var(--w0,var(--line-ctl))}
 .ak-kjubin{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .ak-kjubin>div{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:8px;align-items:center;padding:8px 10px;border-radius:12px;background:var(--surface)}
-.ak-kjubin svg{grid-row:1/3;width:20px;height:20px;fill:none;stroke:var(--brand);stroke-width:1.8}
+.ak-kjubin svg{grid-row:1/3;width:20px;height:20px;fill:none;stroke:var(--isi-data);stroke-width:1.8}
 .ak-kjubin b{font-size:var(--t-h3);color:var(--ink)!important;line-height:var(--lh-judul)}.ak-kjubin span{font-size:var(--t-label);color:var(--ink2)}
 .ak-kjbelum{margin:6px 0 0;font-size:var(--t-kecil);color:var(--line-ctl)}
 .ak-kjm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -2087,7 +2087,7 @@ button.ak-afg-i{cursor:pointer}button.ak-afg-i:hover{background:var(--surface)}
 
 .ak-kj2-ik svg{width:20px;height:20px;fill:none;stroke:var(--on-brand);stroke-width:1.9}.ak-kj2-l span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.ak-kj2-l svg{width:14px;height:14px;flex:none;fill:none;stroke:currentColor}
 .ak-kj2-u>div{display:grid;grid-template-columns:auto 1fr;grid-template-rows:auto auto;column-gap:6px;align-items:center;padding:6px 10px;border-radius:10px;background:var(--surface)}
-.ak-kj2-u svg{grid-row:1/3;width:16px;height:16px;fill:none;stroke:var(--brand);stroke-width:1.9}
+.ak-kj2-u svg{grid-row:1/3;width:16px;height:16px;fill:none;stroke:var(--isi-data);stroke-width:1.9}
 .ak-kj2-u b{font-size:var(--t-body);line-height:var(--lh-judul);color:var(--ink)}
 
 /* G27 pusat studi dan aset riset bisa diklik */
@@ -2555,7 +2555,7 @@ img.ak-foto,.ak-pgr img,.ak-pk-foto img,.ak-pkbtn img.ak-foto,.ak-orang img.ak-f
 /* kartu orang: tinggi seragam, nama maksimal 2 baris tanpa patah kata */
 .ak-daftar:has(.ak-orang){grid-auto-rows:1fr}
 .ak-orang .ak-nama h3{hyphens:none;overflow-wrap:normal;word-break:normal;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-clamp:2;overflow:hidden;text-overflow:ellipsis}
-.ak-kontrol-h .ak-ikon{width:16px;height:16px;stroke:var(--brand)}
+.ak-kontrol-h .ak-ikon{width:16px;height:16px;stroke:var(--isi-data)}
 .ak-kontrol-h b{flex:1;min-width:0;font-size:var(--t-kecil);font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .ak-kontrol .ak-kchips button{display:grid;grid-template-columns:auto minmax(0,1fr);grid-template-areas:"i l" "i n";grid-template-rows:auto auto;align-content:center;align-items:center;column-gap:8px;row-gap:0;justify-items:start;min-width:0;min-height:48px;padding:0 8px;font:inherit;font-size:var(--t-kecil);font-weight:600;color:var(--ink);background:transparent;border:0;border-radius:10px;box-shadow:none;backdrop-filter:none;cursor:pointer;white-space:nowrap;text-align:left}
 .jm-geser-reset[hidden]{display:none}

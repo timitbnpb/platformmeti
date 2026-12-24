@@ -33,7 +33,7 @@
 .rp-bk .jm-pil{white-space:nowrap;grid-column:2;justify-self:start}
 /* grafik */
 .rp-grafik{width:100%;height:auto;max-height:260px}
-.rp-b{fill:var(--brand)}.rp-sumbu{stroke:var(--line);stroke-width:1}
+.rp-b{fill:var(--isi-data)}.rp-sumbu{stroke:var(--line);stroke-width:1}
 .rp-bv{font-family:var(--font);font-weight:700;fill:var(--ink)}.rp-bl{font-family:var(--font);fill:var(--ink2)}
 /* dua kolom kartu */
 .rp-dua{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:stretch}

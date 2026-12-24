@@ -201,7 +201,7 @@
 .ak-kontrol-i{display:grid;gap:10px;padding:10px 12px 12px}
 .ak-kontrol .ak-sr-w{position:relative}
 .ak-kontrol .ak-cari{display:block;position:relative}
-.ak-kontrol .ak-cari svg{position:absolute;left:14px;top:50%;width:18px;height:18px;margin-top:-9px;stroke:var(--brand);fill:none;stroke-width:2;stroke-linecap:round;pointer-events:none}
+.ak-kontrol .ak-cari svg{position:absolute;left:14px;top:50%;width:18px;height:18px;margin-top:-9px;stroke:var(--isi-data);fill:none;stroke-width:2;stroke-linecap:round;pointer-events:none}
 .ak-kontrol .ak-cari input{width:100%;box-sizing:border-box;min-height:42px;padding:0 14px 0 42px;font:inherit;font-size:var(--t-tombol);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:999px;box-shadow:none}
 .ak-kontrol .ak-cari input:focus-visible{outline:2px solid var(--brand2);outline-offset:1px}
 .ak-kontrol .ak-kchips{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:4px;margin:0;padding:4px;background:var(--surface);border:1px solid var(--line);border-radius:14px}
@@ -220,7 +220,7 @@
 .ak-kontrol .ak-kmenu button{display:flex;align-items:center;gap:8px;min-height:38px;padding:0 10px}
 .ak-kontrol .ak-kmenu button .ak-ikon{width:16px;height:16px;flex:none}
 .ak-kontrol .ak-kmenu button small{margin-left:auto;color:var(--ink2);font-size:var(--t-label)}
-.ak-kontrol .ak-kmenu button[aria-pressed="true"] .ak-ikon{stroke:var(--brand)}
+.ak-kontrol .ak-kmenu button[aria-pressed="true"] .ak-ikon{stroke:var(--isi-data)}
 .ak-kontrol .ak-saran{z-index:30}
 
 /* kepala panel provinsi: judul + ikon pegangan + lipat + reset dalam satu baris, seluruhnya bisa diseret */

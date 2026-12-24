@@ -233,8 +233,8 @@ function tabelPL() {
   $("inPLIsi").innerHTML = r.length ? `<div class="jm-tabel-bungkus"><table class="jm-tabel in3-tabel in3-tabel-pl" data-urut="tidak"><thead><tr><th>${esc(t("in3.th.pembangkit"))}</th><th>${esc(t("in3.th.pemilik"))}</th><th>${esc(t("in3.th.industri"))}</th><th>${esc(t("in3.th.status"))}</th><th>MW</th><th>${esc(t("in3.th.tahun"))}</th><th>${esc(t("in3.th.emisi2"))}</th></tr></thead><tbody>${isi}</tbody></table></div>${paginasiHtml({ hal, total: r.length, per: PER, satuan: "in3.u.pembangkit" })}` : `<div class="jm-kosong"><p>${esc(t("in3.kosong"))}</p></div>`;
 }
 function kerangkaTabel() {
-  const opsiInd = [["", t("in3.semua"), "tag"], ...Object.keys(WARNA_IND).filter((k) => PL.some((p) => warnaInd(p) === k)).map((k) => [k, t("in3.ind." + k), "pabrik"])];
-  const opsiSt = [["", t("in3.semua"), "status"], ...["operasi", "konstruksi", "rencana"].map((k) => [k, t("in3.st." + k), "status"])];
+  const opsiInd = [["", t("in3.th.industri"), "tag"], ...Object.keys(WARNA_IND).filter((k) => PL.some((p) => warnaInd(p) === k)).map((k) => [k, t("in3.ind." + k), "pabrik"])];
+  const opsiSt = [["", t("in3.th.status"), "status"], ...["operasi", "konstruksi", "rencana"].map((k) => [k, t("in3.st." + k), "status"])];
   const opsiUr = [["mw", t("in3.urut.mw"), "grafik"], ["emisi", t("in3.urut.emisi"), "grafik"], ["tahun", t("in3.urut.tahun"), "tahun"]];
   $("inCTabel").innerHTML = exHtml({ ikon: "tabel", topik: t("in3.tabel"), judulHtml: hlHtml("in3.tabel.j", N(PL.length), { w: N(M.emisi_tco2e_terukur / 1e6) }), subHtml: esc(t("in3.tabel.s")), aksiHtml: aksiHtml({ csv: true }) + sumberHtml(sumberLink(CP.sources || CP.sumber)),
     isiHtml: `<div class="in3-alat">${cariHtml({ id: "inCari", label: t("in3.cari"), placeholder: t("in3.cari") })}${pilihHtml({ id: "inFi", ikon: "tag", label: t("in3.th.industri"), opsi: opsiInd })}${pilihHtml({ id: "inFs", ikon: "status", label: t("in3.th.status"), opsi: opsiSt })}${pilihHtml({ id: "inUr", ikon: "grafik", label: t("in3.urut"), opsi: opsiUr })}</div><div id="inPLIsi"></div>` });
