@@ -20,7 +20,7 @@
 .an-t{fill:var(--data1);fill-opacity:.5;stroke:var(--card)}.an-t1{fill:var(--accent-isi);fill-opacity:1}
 .an-legenda{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;margin:8px 0 0;padding:0;font-size:var(--t-kecil);color:var(--ink2)}
 .an-legenda li{display:flex;align-items:center;gap:6px}
-.an-h0{--an-isi:0%}.an-h1{--an-isi:12%}.an-h2{--an-isi:22%}.an-h3{--an-isi:34%}.an-h4{--an-isi:48%}.an-h5{--an-isi:62%}
+.an-h0{--an-isi:0%}.an-h1{--an-isi:10%}.an-h2{--an-isi:19%}.an-h3{--an-isi:28%}.an-h4{--an-isi:38%}.an-h5{--an-isi:47%}
 .an-panas td.an-h{background:color-mix(in srgb,var(--data1) var(--an-isi),var(--card))}
 .an-kartu .jm-tabel th,.an-kartu .jm-tabel td{padding-inline:8px}
 .an-ringkas .jm-tabel{font-size:var(--t-kecil)}
