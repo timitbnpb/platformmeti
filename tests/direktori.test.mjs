@@ -169,3 +169,15 @@ test("lapis publik potret direktori dibaca dari berkas terbitan; tanpa R2 daftar
   const r = await rute["GET /api/direktori/potret/:benda"](new Request("https://uji.test/api/direktori/potret/organisasi"), env, {}, { akun: { id: 1, peran: "anggota" }, params: { benda: "organisasi" } });
   assert.deepEqual((await r.json()).baris.map((b) => b.id), ["o1"]);
 });
+
+test("potret per lapis: anggota dan METI Wilayah tidak menerima kolom pengurus; pengurus ke atas menerimanya; tamu dan peran asing ditolak", async () => {
+  const isi = { publik: { id: "o1", nama: "A" }, anggota: { id: "o1", catatan_anggota: "ya" }, pengurus: { id: "o1", rahasia_pengurus: "ya" } };
+  const env = { BERKAS: { get: async (k) => { const l = /^potret\/(\w+)\/orang\.json$/.exec(k)?.[1]; return isi[l] ? { json: async () => ({ baris: [isi[l]] }), text: async () => JSON.stringify({ baris: [isi[l]] }), body: JSON.stringify({ baris: [isi[l]] }) } : null; } } };
+  const minta = (peran) => rute["GET /api/direktori/potret/:benda"](new Request("https://uji.test/api/direktori/potret/orang"), env, {}, { akun: peran && { id: 1, peran }, params: { benda: "orang" } });
+  for (const [peran, boleh] of [["anggota", false], ["wilayah", false], ["pengurus", true], ["kurator", true], ["admin", true], ["super", true]]) {
+    const [b] = (await (await minta(peran)).json()).baris;
+    assert.equal(b.nama, "A", peran); assert.equal(b.catatan_anggota, "ya", peran);
+    assert.equal(b.rahasia_pengurus, boleh ? "ya" : undefined, peran);
+  }
+  for (const peran of [null, "publik", "peran-asing"]) await assert.rejects(async () => minta(peran), peran ?? "tamu");
+});
