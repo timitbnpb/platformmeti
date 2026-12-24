@@ -1,5 +1,6 @@
 /* Kartu analisis yang bisa ditanam di halaman mana pun:
-     import { kartuAnalisis } from "/inti/analisis_kartu.js";
+     import { kanonik } from "/inti/agregat_proyek.js";
+import { kartuAnalisis } from "/inti/analisis_kartu.js";
      kartuAnalisis("potensi-terpakai", el, { provinsi: "32", ringkas: true });
    Katalog /data/ruang_analisis.json, fungsi hitung murni /analisis/<grup>.js. Berkas data dimuat sekali per halaman.
    param: nilai pilihan analisis, plus ringkas (grafik dipotong + tautan buka penuh) dan onUbah(param). */
@@ -27,7 +28,9 @@ export const ikonGrup = (g) => ({ teknologi: "petir", wilayah: "peta", proyek: "
 
 export async function hitungAnalisis(a, param) {
   const [modul, ...isi] = await Promise.all([import(`/analisis/${a.modul || a.grup}.js`), ...a.sumber.map((f) => muat(`/data/${f}`))]);
-  return modul.hitung[a.id](Object.fromEntries(a.sumber.map((f, i) => [f, isi[i]])), { kini: new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), ...param }); // hari ini WIB
+  // dugaan kembar ("ragu") tidak ikut dihitung, sama dengan beranda, /proyek, dan /peta
+  const bersih = (f, d) => (f === "proyek_terpadu.json" ? { ...d, baris: kanonik(d) } : d);
+  return modul.hitung[a.id](Object.fromEntries(a.sumber.map((f, i) => [f, bersih(f, isi[i])])), { kini: new Date(Date.now() + 7 * 36e5).toISOString().slice(0, 10), ...param }); // hari ini WIB
 }
 
 export const PAPAN_KUNCI = "jm-papan-analisis";

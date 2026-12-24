@@ -32,7 +32,7 @@ export const ALAT_TEKNIS = [
       return [
         { k: "mw", nilai: 20, sat: "mw" }, { k: "v", nilai: 6, sat: "m_s", maks: KURVA.vOut },
         { k: "ukur", nilai: 50, sat: "m", min: 1 }, { k: "hub", nilai: ASUMSI.pltb.hub, sat: "m", min: 1, asal },
-        { k: "rugi", nilai: ASUMSI.pltb.rugi * 100, sat: "persen", maks: 99, asal },
+        { k: "rugi", lb: "rugi_angin", nilai: ASUMSI.pltb.rugi * 100, sat: "persen", maks: 99, asal },
       ];
     },
     hitung: (v) => {
@@ -47,7 +47,7 @@ export const ALAT_TEKNIS = [
       const A = D.alat_asumsi.asumsi, lhv = D["riset/biomassa"].faktor.lhv_gj_per_t, jenis = v.bahan ?? bahan(D)[0];
       const s = D["riset/biomassa"].sumber.find((x) => x.id === "iea-bioenergy-stichnothe");
       return [
-        { k: "mw", nilai: 300, sat: "mw" }, dari(A, "fk", "fk_pltu", "persen", { maks: 100 }), dari(A, "eff", "eff_pltu", "persen", { maks: 100 }),
+        { k: "mw", nilai: 300, sat: "mw" }, dari(A, "fk", "fk_pltu", "persen", { maks: 100 }), dari(A, "eff", "eff_pltu", "persen", { maks: 100, lb: "eff_pltu" }),
         { k: "persen", nilai: 5, sat: "persen", maks: 100 },
         { k: "bahan", nilai: bahan(D)[0], opsi: bahan(D).map((x) => ({ v: x, k: "bahan_" + x })) },
         { k: "lhv", nilai: lhv[jenis], sat: "gj_t", ikut: "bahan", asal: { sumber: s.judul, tahun: String(s.tahun), url: s.url, tingkat: "est" } },

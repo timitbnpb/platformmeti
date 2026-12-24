@@ -53,7 +53,7 @@ function gambarDaftar() {
 const opsiTeks = (o) => (o.k ? t("alat.o." + o.k) : o.teks);
 const gema = (m, n) => (/^rp/.test(m.sat || "") && n >= 1000 ? rupiah(n, { ringkas: n >= 1e6, desimal: n >= 1e6 ? 1 : 0 }) : "");
 
-const labelHtml = (m) => `<label for="${esc("m-" + m.k)}">${esc(t("alat.m." + m.k))}</label>`;
+const labelHtml = (m) => `<label for="${esc("m-" + m.k)}">${esc(t("alat.m." + (m.lb || m.k)))}</label>`;
 function medanHtml(m, v) {
   const id = "m-" + m.k, sat = teksSat(m.sat);
   if (m.opsi) return `<div class="jm-medan">${labelHtml(m)}<select class="jm-pilih" data-ikon="daftar2" id="${esc(id)}" name="${esc(m.k)}">${m.opsi.map((o) => `<option value="${esc(o.v)}"${o.v === v[m.k] ? esc(" selected") : ""}>${esc(opsiTeks(o))}</option>`).join("")}</select></div>`;
@@ -105,7 +105,7 @@ function gambarCara(v) {
 function caraHtml(bawaan = []) {
   const sumber = alat.sumber(D);
   return `<ol class="al-rumus">${[...Array(alat.rumus).keys()].map((i) => `<li>${esc(t(`alat.${alat.id}.r${i + 1}`))}</li>`).join("")}</ol>
-    ${bawaan.length ? `<h3>${esc(t("alat.bawaan"))}</h3><ul class="al-asal">${bawaan.map((m) => `<li><b>${esc(t("alat.m." + m.k))}</b>: ${esc(m.bulat ? String(m.nilai) : tulis(m.nilai, m.sat, Number.isInteger(m.nilai) ? 0 : 2))}. ${asalHtml(m.asal)}</li>`).join("")}</ul>` : ""}
+    ${bawaan.length ? `<h3>${esc(t("alat.bawaan"))}</h3><ul class="al-asal">${bawaan.map((m) => `<li><b>${esc(t("alat.m." + (m.lb || m.k)))}</b>: ${esc(m.bulat ? String(m.nilai) : tulis(m.nilai, m.sat, Number.isInteger(m.nilai) ? 0 : 2))}. ${asalHtml(m.asal)}</li>`).join("")}</ul>` : ""}
     ${sumber.length ? `<h3>${esc(t("alat.sumber"))}</h3><ul class="al-asal">${sumber.map((s) => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(judulSumber(s))}${s.tahun ? ", " + esc(s.tahun) : ""}</a></li>`).join("")}</ul>` : ""}`;
 }
 
@@ -117,9 +117,9 @@ function unduh() {
   const medan = alat.medan(D, v);
   const baris = [
     [t("alat." + alat.id + ".judul")], [location.origin + tautan(v)], [],
-    ...medan.map((m) => [t("alat.m." + m.k), m.opsi ? opsiTeks(m.opsi.find((o) => o.v === v[m.k])) : v[m.k], teksSat(m.sat)]), [],
+    ...medan.map((m) => [t("alat.m." + (m.lb || m.k)), m.opsi ? opsiTeks(m.opsi.find((o) => o.v === v[m.k])) : v[m.k], teksSat(m.sat)]), [],
     ...[r.utama, ...r.rinci].map(([k, n, sat]) => [k[0] === "=" ? k.slice(1) : t("alat.h." + k), n ?? t(k === "balik" ? "alat.tak_kembali" : "alat.kosong"), sat === "teks" ? "" : /^rp(_bulan|_tahun)?$/.test(sat) ? "Rp" : teksSat(sat)]), [],
-    ...[...medan.filter((m) => m.asal?.url).map((m) => [t("alat.m." + m.k), m.asal.sumber, m.asal.url]), ...alat.sumber(D).map((s) => [t("alat.sumber"), judulSumber(s), s.url])],
+    ...[...medan.filter((m) => m.asal?.url).map((m) => [t("alat.m." + (m.lb || m.k)), m.asal.sumber, m.asal.url]), ...alat.sumber(D).map((s) => [t("alat.sumber"), judulSumber(s), s.url])],
     [t("alat.hipotesis_hasil")],
   ];
   unduhCsv(baris);

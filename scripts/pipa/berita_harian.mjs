@@ -27,8 +27,8 @@ export function gabung(lama, baruMentah, kini) {
   for (const a of baruMentah.filter(bukanAntara).filter(relevan)) {
     if (ada.has(a.id) || !/^https:\/\//.test(a.url || '') || !a.judul || !a.terbit) continue;
     ada.add(a.id);
-    const w = wilayahDari(a.judul);
-    tambah.push({ id: a.id, judul: a.judul, url: a.url, media: a.media, terbit: a.terbit, bahasa: a.bahasa, ...(w.length ? { wilayah: w } : {}), sumber_panen: a.sumber_panen, tanggal_ambil: a.tanggal_ambil });
+    const w = wilayahDari(a.judul), kp = kepakaranDari(a.judul);
+    tambah.push({ id: a.id, judul: a.judul, url: a.url, media: a.media, terbit: a.terbit, bahasa: a.bahasa, ...(kp.length ? { kepakaran: kp } : {}), ...(w.length ? { wilayah: w } : {}), sumber_panen: a.sumber_panen, tanggal_ambil: a.tanggal_ambil });
   }
   const baris = [...lama.baris, ...tambah];
   if (baris.length < lama.baris.length) throw new Error('arsip menyusut, ditolak');

@@ -2,6 +2,10 @@ import { n, TEK, STATUS, nama, num, jumlah, persen, median, turun, kelompok, sil
 
 const sel = (m, baris, kolom) => baris.flatMap((b) => kolom.map((k) => ({ label: b[1], kolom: k[1], v: num(m.get(b[0])?.[k[0]]) })));
 
+/* Satu pemilik, banyak ejaan: PLN dan PLN (Persero) sama; Indonesia Power dan Pembangkitan Jawa Bali kini PLN Indonesia Power dan PLN Nusantara Power. */
+const NAMA_KINI = { "pln ip": "pln indonesia power", "indonesia power": "pln indonesia power", "pembangkitan jawa bali": "pln nusantara power" };
+export const kunciPemilik = (p) => { const k = p.nama.toLowerCase().replace(/\b(pt|tbk|persero|ltd|pte)\b\.?|[().,]/g, " ").replace(/\s+/g, " ").trim(); return NAMA_KINI[k] || k; };
+
 export const hitung = {
   "status-teknologi": (d, p = {}) => {
     const b = d["proyek_terpadu.json"].baris.filter((x) => !p.provinsi || x.prov_kode === p.provinsi);
@@ -19,7 +23,7 @@ export const hitung = {
   },
   "konsentrasi-pengembang": (d, p = {}) => {
     const b = d["proyek_terpadu.json"].baris.filter((x) => x.status !== "dibatalkan" && x.pemilik?.nama && x.mw > 0 && (!p.tek || x.tek === p.tek));
-    const semua = turun([...kelompok(b, (x) => x.pemilik.nama)].map(([label, r]) => ({ label, v: jumlah(r, (x) => x.mw) })));
+    const semua = turun([...kelompok(b, (x) => kunciPemilik(x.pemilik))].map(([, r]) => ({ label: r[0].pemilik.nama, v: jumlah(r, (x) => x.mw) })));
     return { baris: semua.slice(0, 15), ringkas: { nilai: persen(jumlah(semua.slice(0, 10), (x) => x.v), jumlah(semua, (x) => x.v)), nama: `${semua.length}` } };
   },
   "cod-ruptl": (d) => {

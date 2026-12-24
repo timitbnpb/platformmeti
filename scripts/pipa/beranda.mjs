@@ -104,9 +104,19 @@ export function bangun(d, hariIni) {
   };
 }
 
+/** E-02: potret publik hanya angka agregat. Baris rinci (berita, peluang, agenda, logo) ada di beranda_rinci.json, di balik login. */
+export const RINCI = ['minggu', 'peluang', 'agenda', 'logo'];
+export function pisah(b) {
+  const pilih = (ks) => ({ lapis: b.lapis, dibangun_pada: b.dibangun_pada, asal: Object.fromEntries(Object.entries(b.asal).filter(([k]) => ks(k))), ...Object.fromEntries(Object.entries(b).filter(([k]) => !['lapis', 'dibangun_pada', 'asal'].includes(k) && ks(k))) });
+  return { publik: pilih((k) => !RINCI.includes(k)), rinci: pilih((k) => RINCI.includes(k)) };
+}
+
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const teks = JSON.stringify(bangun(muat(), process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10))) + '\n';
-  if (Buffer.byteLength(teks) >= BATAS) throw new Error(`beranda.json ${Buffer.byteLength(teks)} byte, batas ${BATAS}`);
-  fs.writeFileSync(AKAR + 'public/data/beranda.json', teks);
-  console.log('beranda.json', Buffer.byteLength(teks), 'byte');
+  const { publik, rinci } = pisah(bangun(muat(), process.env.TANGGAL_BANGUN || new Date().toISOString().slice(0, 10)));
+  for (const [nama, isi] of [['beranda.json', publik], ['beranda_rinci.json', rinci]]) {
+    const teks = JSON.stringify(isi) + '\n';
+    if (Buffer.byteLength(teks) >= BATAS) throw new Error(`${nama} ${Buffer.byteLength(teks)} byte, batas ${BATAS}`);
+    fs.writeFileSync(AKAR + 'public/data/' + nama, teks);
+    console.log(nama, Buffer.byteLength(teks), 'byte');
+  }
 }

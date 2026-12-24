@@ -1,5 +1,5 @@
-/* Beranda (E-11): kondisi nasional, yang berubah minggu ini, peluang proyek. Tamu melihat ringkasan yang sama (E-02); rincian di balik tautan butuh masuk.
-   Data: angka_kunci.json (angka nasional), beranda.json (scripts/pipa/beranda.mjs), beranda_peta.json (jalur peta). Tidak ada angka nasional tertanam di sini. */
+/* Beranda (E-11): kondisi nasional, yang berubah minggu ini, peluang proyek. Tamu hanya melihat angka agregat (E-02); berita, peluang, dan agenda diambil sesudah masuk.
+   Data: angka_kunci.json (angka nasional), beranda.json dan beranda_rinci.json (scripts/pipa/beranda.mjs), beranda_peta.json (jalur peta). Tidak ada angka nasional tertanam di sini. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, ada, angka, tanggal, bahasa } from "/i18n.js";
 import { esc, ikon, nanti, hantuHtml, galatHtml } from "/inti/umum.js";
@@ -45,7 +45,7 @@ function gambarAngka() {
     if (!a) return "";
     const p = a.pembanding?.[0];
     return `<a class="bd-k" href="${ke}"><span class="bd-k-l">${ikon(ik, 18)}${esc(t("bd.k." + id))}</span><span class="bd-k-n"><b>${esc(fmt(a.nilai))}</b> ${esc(a.satuan === "%" ? "%" : ada("bd.u." + a.satuan) ? t("bd.u." + a.satuan) : a.satuan)}</span>
-      <span class="bd-sbr">${esc(t("bd.asal." + id))}, ${esc(a.tahun)}</span>${p ? `<span class="bd-sbr bd-sbr-p">${esc(t("bd.banding", { nama: p.nama, n: fmt(p.nilai) }))}</span>` : ""}${id === "kapasitas_proyek_konstruksi" && B.tahap?.konstruksi ? `<span class="bd-sbr">${esc(t("bd.k.bangun", { n: angka(B.tahap.konstruksi.n), b: angka(B.tahap.beroperasi?.n ?? 0) }))}</span>` : ""}${mini(a.seri)}</a>`;
+      <span class="bd-sbr">${esc(t("bd.asal." + id))}, ${esc(a.tahun)}</span>${p ? `<span class="bd-sbr bd-sbr-p">${esc(t(p.tahun && p.tahun !== a.tahun ? "bd.banding_th" : "bd.banding", { nama: p.nama, n: fmt(p.nilai), tahun: p.tahun }))}</span>` : ""}${id === "kapasitas_proyek_konstruksi" && B.tahap?.konstruksi ? `<span class="bd-sbr">${esc(t("bd.k.bangun", { n: angka(B.tahap.konstruksi.n), b: angka(B.tahap.beroperasi?.n ?? 0) }))}</span>` : ""}${mini(a.seri)}</a>`;
   }).join("");
 }
 function gambarPeta() {
@@ -116,7 +116,7 @@ function gambarPeluang() {
     isiHtml: `<ul class="bd-d">${p.map((x) => `<li><a class="bd-b" ${tautanHtml(x.tautan)}><span class="bd-ik">${ikon(IK_TEK[x.teknologi] || "tek-listrik", 20)}</span><span><strong>${esc(nama(x.nama))}</strong><small>${esc([x.teknologi && ada("beranda.tek." + x.teknologi) && t("beranda.tek." + x.teknologi), x.provinsi, x.tahap && (ada("bd.tahap." + x.tahap) ? t("bd.tahap." + x.tahap) : nama(x.tahap))].filter(Boolean).join(", "))}</small></span>${Number.isFinite(x.mw) ? `<span class="bd-mw">${esc(fmt(x.mw))} <small>MW</small></span>` : ""}</a></li>`).join("")}</ul>`,
     kakiHtml: lihatSemuaHtml("/lelang", t("bd.pel.semua")),
   });
-  const s = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi", "ditunda", "dibatalkan"].map((k) => [k, B.tahap?.[k]]).filter(([, v]) => v?.n);
+  const s = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi", "ditunda", "dibatalkan", "tidak-diketahui"].map((k) => [k, B.tahap?.[k]]).filter(([, v]) => v?.n);
   if (!s.length) { $("bdTahap").hidden = true; return; }
   const n = s.reduce((u, [, v]) => u + v.n, 0);
   $("bdTahap").innerHTML = exHtml({
@@ -154,7 +154,8 @@ function gambarTamu() {
 
 function gambar() {
   gambarTamu(); gambarBauran(); gambarAngka(); gambarTek(); gambarPeta(); gambarJelajah();
-  nanti(() => { gambarMinggu(); gambarAgenda(); gambarPeluang(); });
+  $("bdBaru").hidden = !B.minggu;   // tamu: potretnya tidak memuat baris rinci
+  nanti(() => { if (B.minggu) gambarMinggu(); gambarAgenda(); gambarPeluang(); });
 }
 async function main() {
   const data = Promise.all([muatAngka(), ambil("/data/beranda.json"), ambil("/data/beranda_peta.json")]);
@@ -162,7 +163,7 @@ async function main() {
   SAYA = await mulaiHalaman();
   $("bdPeta").innerHTML = `<div class="bd-hantu">${hantuHtml(5)}</div>`;
   const mulai = async () => {
-    try { [, B, P] = await data; } catch (e) { $("bdPeta").innerHTML = galatHtml("jaringan"); $("bdPeta").addEventListener("click", (x) => x.target.closest("[data-aksi=ulang]") && location.reload()); gambarTamu(); return; }
+    try { [, B, P] = await data; if (SAYA?.masuk) B = { ...B, ...await ambil("/data/beranda_rinci.json").catch(() => ({})), dibangun_pada: B.dibangun_pada }; } catch (e) { $("bdPeta").innerHTML = galatHtml("jaringan"); $("bdPeta").addEventListener("click", (x) => x.target.closest("[data-aksi=ulang]") && location.reload()); gambarTamu(); return; }
     gambar();
   };
   await mulai();

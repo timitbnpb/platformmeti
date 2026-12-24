@@ -11,7 +11,7 @@ import { jawabHalaman, konteksHalaman, maksudDari, rata, teksKonteks } from "./t
 import { rumah } from "../public/inti/peta_situs.js";
 
 export const MODEL_TANYA = "@cf/meta/llama-3.3-70b-instruct-fp8-fast", MODEL_EMBED = "@cf/baai/bge-m3";
-const MAKS_VEKTOR = 8, MAKS_KATA = 3, MAKS_TOTAL = 10, MIN_SKOR = 0.35, BATAS_JAM = 40, MAKS_KLAIM = 12, MAKS_PERNYATAAN = 500;
+const MAKS_VEKTOR = 8, MAKS_KATA = 3, MAKS_TOTAL = 10, MIN_SKOR = 0.35, BATAS_JAM = 40, BATAS_HARI = 150, MAKS_KLAIM = 12, MAKS_PERNYATAAN = 500;
 // Jenis indeks cari yang dipakai cadangan. Tanpa orang/pakar (lapis orang), tanpa istilah (beling besar).
 const JENIS_CARI = ["proyek", "org", "reg", "topik", "inovasi", "pendanaan", "program", "pustaka", "berita", "isu", "psn", "pltu", "sistem", "kawasan", "pemasok", "wilayah", "halaman"];
 
@@ -94,7 +94,7 @@ const SARAN_UMUM = ["Berapa bauran energi terbarukan?", "Proyek panas bumi di Ja
 export async function tanya(env, akun, pertanyaan, sebelumnya, halaman) {
   const q = bersih(pertanyaan);
   const sebelum = typeof sebelumnya === "string" ? sebelumnya.replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, 300) : "";
-  if ((await hak.catatLaju(env, "ringkasan-ai:ty" + akun.id, 3600)) > BATAS_JAM) throw new Galat("laju_terlampaui");
+  if ((await hak.catatLaju(env, "ringkasan-ai:ty" + akun.id, 3600)) > BATAS_JAM || (await hak.catatLaju(env, "ringkasan-ai:hr" + akun.id, 86400)) > BATAS_HARI) throw new Galat("laju_terlampaui");
   const data = await muatData(env);
   const konteks = konteksHalaman(halaman, data), hal = teksKonteks(konteks);
   const alat = jawabHalaman(data, q, sebelum, konteks);

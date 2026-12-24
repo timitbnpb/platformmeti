@@ -92,7 +92,7 @@ const SEMUA = DATA.baris.map((p) => {
     psn: /\(PSN nomor \d+\)/i.test(p.nama || ""), peng: pengembang(p),
     cod: cods.length ? Math.min(...cods) : null, ada: Number.isFinite(L.lat) && Number.isFinite(L.lng),
   };
-  r.telat = r.cod !== null && r.cod < TAHUN && r.st !== "beroperasi" ? TAHUN - r.cod : 0;
+  r.telat = Math.max(0, p.telat || 0);   // definisi satu: scripts/pipa/proyek_terpadu.mjs keterlambatan()
   r.cari = [r.nama, pemilik, r.prov, kab, ...(p.nama_lain || [])].join(" ").toLowerCase();
   return r;
 });

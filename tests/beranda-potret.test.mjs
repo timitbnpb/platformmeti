@@ -6,10 +6,11 @@ import { bangun, muat, BATAS } from '../scripts/pipa/beranda.mjs';
 import { agregat, kanonik } from '../public/inti/agregat_proyek.js';
 
 const teks = fs.readFileSync(new URL('../public/data/beranda.json', import.meta.url), 'utf8');
-const B = JSON.parse(teks);
+const teksRinci = fs.readFileSync(new URL('../public/data/beranda_rinci.json', import.meta.url), 'utf8');
+const P = JSON.parse(teks), R = JSON.parse(teksRinci), B = { ...R, ...P, asal: { ...R.asal, ...P.asal } };
 
 test('beranda.json: di bawah batas dan sama dengan hasil bangun', () => {
-  assert.ok(Buffer.byteLength(teks) < BATAS, String(Buffer.byteLength(teks)));
+  assert.ok(Buffer.byteLength(teks) < BATAS && Buffer.byteLength(teksRinci) < BATAS);
   const d = JSON.parse(JSON.stringify(bangun(muat())));
   // minggu dan cap tanggal ikut berita harian (digabung otomatis tanpa berkas ini), jadi tidak dibandingkan
   for (const k of ['angka', 'peluang', 'tahap', 'teknologi', 'provinsi', 'logo']) assert.deepEqual(B[k], d[k], k + ' basi: jalankan node scripts/pipa/beranda.mjs');
@@ -23,7 +24,7 @@ test('beranda.json: bentuk, batas jumlah, asal tiap bagian', () => {
   for (const x of B.minggu) assert.ok(x.jenis && x.judul && x.tanggal && x.tautan, x.judul);
   for (const x of B.peluang) assert.ok(x.nama && x.tahap && x.tautan && x.sumber.url, x.nama);
   for (const l of B.logo) assert.ok(fs.existsSync(new URL('../public' + l.logo, import.meta.url)), l.logo);
-  assert.doesNotMatch(teks, /[\u2014\u00b7]/);
+  assert.doesNotMatch(teks + teksRinci, /[\u2014\u00b7]/);
   const ag = agregat(kanonik(muat().proyek_terpadu));
   assert.deepEqual(B.tahap, ag.status);
   assert.equal(B.hitung.proyek, ag.jumlah);

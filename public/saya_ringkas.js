@@ -1,5 +1,5 @@
 /* /saya: kartu ringkasan perubahan data (B60), deterministik dan tanpa model. Sumber utama /data/perubahan_data.json (B51, beda
-   antarpotret); bila belum ada, /data/beranda.json ("minggu": tujuh hari sampai tanggal potret, bukan sampai hari ini). */
+   antarpotret); bila belum ada, /data/beranda_rinci.json ("minggu": tujuh hari sampai tanggal potret, bukan sampai hari ini). */
 import { t, tanggal, angka, bahasa } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
@@ -42,7 +42,7 @@ function potretHtml(r) {
 const muat = async (url) => { try { const x = await fetch(url); return x.ok ? await x.json() : null; } catch { return null; } };
 export async function pasangRingkasSaya(el) {
   const p = ringkasPotret(await muat("/data/perubahan_data.json"));
-  const r = p || ringkasMinggu(await muat("/data/beranda.json"));
+  const r = p || ringkasMinggu(await muat("/data/beranda_rinci.json"));
   if (!r) return;
   const gambar = () => { el.innerHTML = p ? potretHtml(p) : kartuHtml(r); };
   document.addEventListener("jm:bahasa", gambar);

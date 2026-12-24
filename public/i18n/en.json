@@ -22036,5 +22036,8 @@
  "rk.buka": "Show content",
  "rk.tutup": "Hide content",
  "cari.jawab.n_saja": "{n} projects",
- "kdt.alasan.potongan": "Slices of a full file already listed"
+ "kdt.alasan.potongan": "Slices of a full file already listed",
+ "alat.m.rugi_angin": "System losses",
+ "alat.m.eff_pltu": "Coal plant efficiency",
+ "bd.banding_th": "{nama} ({tahun}): {n}"
 }

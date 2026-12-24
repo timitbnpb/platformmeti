@@ -1,6 +1,7 @@
 /* /teknologi: hub. Satu kartu foto per teknologi menuju modul ujung ke ujung-nya (rumah tunggal; /teknologi/<kode>, /topik?id=<x> dan
    /pelacak?tek=<x> dialihkan 301 oleh src/alih_tek.js). Empat angka per kartu (proyek, MW tercatat, regulasi, beroperasi) dari proyek.json dan regulasi.json; gas dan PLTU dari data modulnya.
    INP: tanpa kontrol; kartu adalah tautan biasa. */
+import { barisRinci } from "/inti/agregat_proyek.js";
 import { t, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
@@ -32,7 +33,7 @@ function angkaKartu(k) {
     const b = GAS?.pembangkit?.proyek || [];
     return b.length ? [["proyek", angka(b.length), "tk.kt.proyek"], ["analisis", angka(Math.round(jml(b, (x) => x.mw))), "tk.kt.mw"], ["centang", angka(b.filter((x) => x.status === "beroperasi").length), "tk.kt.op"]] : [];
   }
-  const pj = (PRY?.baris || []).filter((p) => p.teknologi === k.kode), mw = jml(pj, (p) => p.kapasitas?.[0]?.nilai);
+  const pj = (PRY?.baris || []).filter((p) => p.teknologi === k.kode), mw = jml(pj, (p) => (/^MWp?$/.test(p.kapasitas?.[0]?.satuan) ? p.kapasitas[0].nilai : null));   // ton/hari bukan daya
   const reg = RG ? [["regulasi", angka(RG.baris.filter((r) => k.reg.some((x) => r.topik.includes(x))).length), "tk.kt.reg"]] : [];
   if (!PRY) return reg;
   /* tanpa proyek tercatat (mis. hidrogen): jangan tampilkan MW "-"; satu catatan menggantikannya */
@@ -58,6 +59,7 @@ export async function pasang() {
   $("ubin").hidden = true;
   $("tkFoto").hidden = true;
   [PRY, RG, PLTU, GAS] = await Promise.all(["proyek", "regulasi", "pltu", "gas"].map((n) => muat(n).catch(() => null)));
+  const terpadu = await muat("proyek_terpadu").catch(() => null); if (PRY && terpadu) PRY = { ...PRY, baris: barisRinci(terpadu, PRY) };   // daftar yang sama dengan /proyek
   gambar();
   saatBahasa(gambar);
 }

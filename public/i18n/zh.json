@@ -4378,5 +4378,8 @@
  "rk.buka": "展开内容",
  "rk.tutup": "收起内容",
  "cari.jawab.n_saja": "{n}个项目",
- "kdt.alasan.potongan": "已收录完整文件的切片"
+ "kdt.alasan.potongan": "已收录完整文件的切片",
+ "alat.m.rugi_angin": "系统损耗",
+ "alat.m.eff_pltu": "燃煤电厂效率",
+ "bd.banding_th": "{nama}（{tahun}）：{n}"
 }

@@ -28,6 +28,7 @@ export const rute = {
   "POST /api/pantau": async (req, env, ctx, p) => {
     perlu(p);
     if ((await hak.sistem.catatLaju(env, { aksi: "cari", kunci: "pantau:" + await ipHash(env, req) })) > 20) return gagal("laju_terlampaui");
+    if ((await hak.catatLaju(env, "ringkasan-ai:pt" + p.akun.id, 86400)) > 200) return gagal("laju_terlampaui"); // satu akun tidak bisa menghabiskan kuota catatan harian
     const b = await bacaBody(req, 2048);
     const halaman = rapikanJalur(b.halaman);
     if (b.j === "galat") {

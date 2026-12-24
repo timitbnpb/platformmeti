@@ -21,8 +21,8 @@ export function barisRinci(terpadu, proyek) {
     return {
       id: r.id, nama: r.nama, teknologi: r.tek, ...p, profil: !!p,
       lokasi: p?.lokasi || { provinsi: r.prov || "", lat: r.lat, lng: r.lng, presisi: r.presisi },
-      kapasitas: r.mw == null ? [] : [{ ...kap, nilai: r.mw, satuan: kap?.satuan || "MW" }],
-      status: [{ ...p?.status?.[0], nilai: r.status }],
+      kapasitas: r.mw == null ? [] : [{ ...kap, nilai: r.mw, satuan: /^MWp?$/.test(kap?.satuan) ? kap.satuan : "MW" }],
+      status: [{ ...p?.status?.[0], nilai: r.status }], telat: r.telat ?? null,
       cod_target: p?.cod_target?.length ? p.cod_target : r.cod_rencana ? [{ nilai: r.cod_rencana }] : [],
       pihak: p?.pihak || (r.pemilik ? { pemilik: [{ nilai: r.pemilik.nama, organisasi_id: r.pemilik.org_id || undefined }] } : {}),
       sumber: p?.sumber || (s.jenis ? [{ jenis: s.jenis, tanggal: s.tanggal, url: s.url }] : []),

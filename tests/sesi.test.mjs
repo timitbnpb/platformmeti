@@ -242,7 +242,9 @@ test("E-02 ringkasan publik: beranda dan tiga potretnya terbuka, tanpa orang, ko
   for (const j of ["/", "/beranda.js", "/beranda.css", "/data/beranda.json", "/data/angka_kunci.json", "/data/beranda_peta.json"]) assert.equal((await kirim(minta(j))).status, 200, j);
   const teks = readFileSync(new URL("../public/data/beranda.json", import.meta.url), "utf8"), b = JSON.parse(teks), orang = JSON.parse(readFileSync(new URL("../public/data/orang.json", import.meta.url), "utf8")).baris;
   assert.doesNotMatch(teks, /[\w.+-]+@[\w-]+\.\w+|\+62|"(surel|email|telepon|hp|kontak)"/i);
-  const { minggu, ...sisa } = b, isi = JSON.stringify(sisa);   // judul berita publik boleh menyebut tokoh; bagian lain tidak
+  const isi = JSON.stringify(b);
+  for (const k of ["minggu", "peluang", "agenda", "logo"]) assert.ok(!(k in b), k + " baris rinci, hanya di beranda_rinci.json");
+  assert.equal((await kirim(minta("/data/beranda_rinci.json"))).status, 302);
   assert.deepEqual(orang.filter((o) => o.nama?.split(" ").length > 1 && isi.includes(o.nama)).map((o) => o.nama), []);
   assert.ok(Buffer.byteLength(teks) < 40 * 1024);
 });
