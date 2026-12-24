@@ -30,7 +30,7 @@ test("sintaks: semua public/**/*.js selain vendor sah", () => {
 /* Fungsi bersama /inti yang dipanggil tanpa impor lolos pemeriksa sintaks tetapi mematikan halaman ("estPil is not defined").
    Berkas ditolak bila nama itu hanya pernah muncul sebagai panggilan: tidak diimpor, tidak dideklarasikan, tidak jadi parameter. */
 const EKSPOR = new Set(berkas.filter((f) => f.startsWith("inti/")).flatMap((f) => [...readFileSync(PUBLIK + f, "utf8").matchAll(/^export (?:async )?(?:function|const) (\w{4,})/gm)].map((m) => m[1])));
-const tanpaKomentar = (k) => k.replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|\s)\/\/.*$/gm, "$1");
+const tanpaKomentar = (k) => k.replace(/<!--[\s\S]*?-->/g, "").replace(/\/\*[\s\S]*?\*\//g, "").replace(/(^|\s)\/\/.*$/gm, "$1");
 function takDiimpor(kode) {
   const k = tanpaKomentar(kode), r = [];
   for (const n of new Set([...k.matchAll(/(?<![.\w$])(\w{4,})\(/g)].map((m) => m[1]))) {
