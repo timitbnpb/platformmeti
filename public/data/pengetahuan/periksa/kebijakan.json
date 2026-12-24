@@ -1,0 +1,312 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "daftar": [
+  {
+   "id": "menyusun-rued",
+   "judul": {
+    "id": "Menyusun atau memperbarui RUED",
+    "en": "Drafting or updating a provincial energy plan (RUED)",
+    "zh": "编制或更新省级能源总体规划（RUED）"
+   },
+   "ringkas": {
+    "id": "Langkah bagi pemerintah provinsi menyusun rencana umum energi daerah. Isi tanggal RUEN ditetapkan.",
+    "en": "Steps for a provincial government to draft its regional energy plan. Enter the date the national plan (RUEN) was set.",
+    "zh": "省政府编制地区能源总体规划的步骤。请填入国家规划（RUEN）确定日期。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal RUEN ditetapkan",
+     "en": "Date the RUEN was set",
+     "zh": "RUEN确定日期"
+    },
+    "arah": "maju"
+   },
+   "butir": [
+    {
+     "k": "tim",
+     "teks": {
+      "id": "Tugaskan perangkat daerah bidang energi memimpin dan libatkan pusat serta kabupaten dan kota.",
+      "en": "Assign the provincial energy agency to lead and involve central and district governments.",
+      "zh": "指定省级能源部门牵头，并让中央和县市政府参与。"
+     },
+     "ket": {
+      "id": "Pasal 15. Orang atau kelompok yang berpengetahuan juga dapat dilibatkan.",
+      "en": "Article 15. Knowledgeable individuals or groups may also take part.",
+      "zh": "第15条。具备相关知识的个人或团体也可参与。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "acu-ruen",
+     "teks": {
+      "id": "Susun rancangan dengan mengacu pada RUEN dan perubahan kondisi daerah.",
+      "en": "Draft with reference to the RUEN and changes in regional conditions.",
+      "zh": "以RUEN为依据并结合地区形势变化起草。"
+     },
+     "ket": {
+      "id": "Pasal 14: ekonomi, penduduk, keuangan daerah, teknologi, dan perubahan kebijakan.",
+      "en": "Article 14: economy, population, regional finance, technology and policy changes.",
+      "zh": "第14条：经济、人口、地方财政、技术和政策变化。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "isi",
+     "teks": {
+      "id": "Muat kondisi energi kini dan mendatang, visi, misi, tujuan, sasaran, kebijakan, dan strategi.",
+      "en": "Cover current and future energy conditions, vision, mission, goals, targets, policies and strategies.",
+      "zh": "写明能源现状与前景、愿景、使命、目标、指标、政策和战略。"
+     },
+     "ket": {
+      "id": "Pasal 15 dan 16. Ikuti sistematika pada lampiran Perpres.",
+      "en": "Articles 15 and 16. Follow the structure in the appendix.",
+      "zh": "第15、16条。遵循附件规定的体例。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "data",
+     "teks": {
+      "id": "Selaraskan rancangan dengan data penyediaan dan pemanfaatan energi daerah.",
+      "en": "Align the draft with regional energy supply and demand data.",
+      "zh": "使草案与地区能源供需数据保持一致。"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "konsultasi",
+     "teks": {
+      "id": "Koordinasikan dan konsultasikan rancangan dengan DEN dan kementerian terkait.",
+      "en": "Coordinate and consult on the draft with the National Energy Council and the ministry.",
+      "zh": "就草案与国家能源委员会及主管部门协调磋商。"
+     },
+     "ket": {
+      "id": "Pasal 17 dan 18. DEN menyelaraskan rancangan RUED dengan RUEN.",
+      "en": "Articles 17 and 18. The council aligns the draft with the RUEN.",
+      "zh": "第17、18条。能源委员会负责使RUED草案与RUEN衔接。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "target-ken",
+     "teks": {
+      "id": "Cocokkan target bauran daerah dengan PP 40/2025, bukan target lama.",
+      "en": "Check regional mix targets against GR 40/2025, not the old targets.",
+      "zh": "按第40/2025号政府条例核对地区结构目标，而非旧目标。"
+     },
+     "ket": {
+      "id": "Nasional: energi baru dan terbarukan 19 sampai 23 persen pada 2030 dan 70 sampai 72 persen pada 2060.",
+      "en": "National: new and renewable energy 19 to 23 percent in 2030 and 70 to 72 percent in 2060.",
+      "zh": "全国目标：新能源与可再生能源2030年占19%至23%，2060年占70%至72%。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "perda",
+     "teks": {
+      "id": "Tetapkan RUED dengan peraturan daerah provinsi.",
+      "en": "Enact the RUED as a provincial regulation.",
+      "zh": "以省级地方条例颁布RUED。"
+     },
+     "ket": {
+      "id": "Pasal 19: paling lambat 1 tahun setelah RUEN ditetapkan. Di sini dihitung 365 hari.",
+      "en": "Article 19: no later than 1 year after the RUEN is set, counted here as 365 days.",
+      "zh": "第19条：RUEN确定后1年内。此处按365天计。"
+     },
+     "hari": 365,
+     "dasar": "aturan"
+    },
+    {
+     "k": "evaluasi",
+     "teks": {
+      "id": "Evaluasi pelaksanaan RUED dan laporkan hasilnya kepada DEN dan kementerian.",
+      "en": "Evaluate RUED implementation and report to the council and ministry.",
+      "zh": "评估RUED实施情况，并向能源委员会和主管部门报告。"
+     },
+     "ket": {
+      "id": "Pasal 21. Perubahan mengikuti tata cara penyusunan.",
+      "en": "Article 21. Amendments follow the drafting procedure.",
+      "zh": "第21条。修订按编制程序进行。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Perpres 73/2023 tentang tata cara penyusunan RUEN dan RUED (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/270831",
+     "tanggal": "2023-11-08"
+    },
+    {
+     "nama": "Teks Perpres 73/2023 (pasal.id, bukan situs resmi)",
+     "url": "https://pasal.id/peraturan/perpres/perpres-no-73-tahun-2023",
+     "tanggal": "2023-11-08"
+    },
+    {
+     "nama": "PP 40/2025 tentang Kebijakan Energi Nasional (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/328789",
+     "tanggal": "2025-09-15"
+    }
+   ],
+   "catatan": {
+    "id": "Isi pasal dibaca dari salinan tidak resmi. Cocokkan dengan naskah di JDIH sebelum dipakai.",
+    "en": "Article content was read from an unofficial copy. Check it against the official text before use.",
+    "zh": "条款内容取自非官方文本，使用前请与官方法律文本核对。"
+   }
+  },
+  {
+   "id": "membaca-data-bauran",
+   "judul": {
+    "id": "Membaca data bauran energi dengan benar",
+    "en": "Reading energy mix figures correctly",
+    "zh": "正确解读能源结构数据"
+   },
+   "ringkas": {
+    "id": "Periksa tiap angka bauran sebelum Anda mengutip atau membandingkannya.",
+    "en": "Check each energy mix figure before you quote or compare it.",
+    "zh": "引用或比较能源结构数据前，请逐项核查。"
+   },
+   "acuan": null,
+   "butir": [
+    {
+     "k": "jenis",
+     "teks": {
+      "id": "Tentukan apakah angkanya bauran energi primer atau bauran listrik.",
+      "en": "Determine whether the figure is primary energy mix or electricity mix.",
+      "zh": "确认数据是一次能源结构还是电力结构。"
+     },
+     "ket": {
+      "id": "Energi primer mencakup seluruh pasokan, termasuk bahan bakar transportasi. Bauran listrik hanya pembangkitan.",
+      "en": "Primary energy covers all supply, including transport fuel. Electricity mix covers generation only.",
+      "zh": "一次能源涵盖全部供应（含交通燃料），电力结构仅指发电。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "periode",
+     "teks": {
+      "id": "Tulis periode dan sumber di setiap angka.",
+      "en": "State the period and source for every figure.",
+      "zh": "为每个数据注明时期和来源。"
+     },
+     "ket": {
+      "id": "Contoh: 15,75 persen pada 2025, 18,3 persen triwulan I 2026, 17,30 persen triwulan II 2026.",
+      "en": "Example: 15.75 percent in 2025, 18.3 percent in Q1 2026, 17.30 percent in Q2 2026.",
+      "zh": "例如：2025年15.75%，2026年第一季度18.3%，第二季度17.30%。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "sumber-asli",
+     "teks": {
+      "id": "Telusuri angka dari media ke sumber resmi sebelum dipakai.",
+      "en": "Trace media figures to an official source before using them.",
+      "zh": "使用媒体数据前，请追溯至官方来源。"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "cakupan-istilah",
+     "teks": {
+      "id": "Bedakan energi terbarukan saja dengan gabungan energi baru dan terbarukan.",
+      "en": "Distinguish renewable energy from the combined new and renewable category.",
+      "zh": "区分可再生能源与“新能源和可再生能源”合计口径。"
+     },
+     "ket": {
+      "id": "Target PP 40/2025 memakai gabungan energi baru dan terbarukan.",
+      "en": "GR 40/2025 targets use the combined category.",
+      "zh": "第40/2025号政府条例的目标采用合计口径。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "kapasitas",
+     "teks": {
+      "id": "Jangan samakan pangsa kapasitas (MW) dengan bauran energi.",
+      "en": "Do not equate capacity share (MW) with energy mix.",
+      "zh": "不要把装机容量占比（MW）等同于能源结构。"
+     },
+     "ket": {
+      "id": "Kapasitas terpasang hanya pembanding kasar terhadap target RUED.",
+      "en": "Installed capacity is only a rough comparison with RUED targets.",
+      "zh": "装机容量只能与RUED目标作粗略比较。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "rencana",
+     "teks": {
+      "id": "Bedakan capaian, target resmi, dan wacana.",
+      "en": "Separate actual results, official targets and floated ideas.",
+      "zh": "区分实际进展、官方目标和政策设想。"
+     },
+     "ket": {
+      "id": "Contoh: program PLTS 100 GWp belum masuk RUPTL, yang memuat tambahan 17,1 GW PLTS sampai 2034.",
+      "en": "Example: the 100 GWp solar program is not yet in the RUPTL, which adds 17.1 GW of solar to 2034.",
+      "zh": "例如：100 GWp光伏计划尚未纳入RUPTL，RUPTL至2034年新增光伏17.1 GW。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "selisih",
+     "teks": {
+      "id": "Tandai angka turunan hitungan Anda sendiri sebagai hitungan.",
+      "en": "Label figures you derived yourself as calculations.",
+      "zh": "将自行推算的数字标注为推算值。"
+     },
+     "ket": {
+      "id": "Contoh: sekitar 84 persen fosil pada 2025 adalah selisih dari bauran terbarukan 15,75 persen.",
+      "en": "Example: about 84 percent fossil in 2025 is the remainder after the 15.75 percent renewable share.",
+      "zh": "例如：2025年约84%化石能源是由15.75%可再生占比推算的差额。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM, capaian 2025",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+     "tanggal": "2026-01-09"
+    },
+    {
+     "nama": "PP 40/2025 tentang Kebijakan Energi Nasional (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/328789",
+     "tanggal": "2025-09-15"
+    },
+    {
+     "nama": "PLN, RUPTL 2025 sampai 2034",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
+     "tanggal": "2025-05-26"
+    },
+    {
+     "nama": "CNBC Indonesia, pernyataan Dirjen EBTKE",
+     "url": "https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04",
+     "tanggal": "2026-12-10"
+    },
+    {
+     "nama": "Diberitakan Kompas: bauran energi terbarukan 2026",
+     "url": "https://lestari.kompas.com/read/2026/09/07/082000986/kejar-target-plts-100-gw-esdm---bauran-ebt-semester-ii-2026-capai-17-3",
+     "tanggal": "2026-09-07"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

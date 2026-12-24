@@ -1,0 +1,424 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "daftar": [
+  {
+   "id": "plts-atap-pengajuan",
+   "judul": {
+    "id": "Mengajukan PLTS atap ke PLN",
+    "en": "Applying to PLN for rooftop solar",
+    "zh": "向PLN申请屋顶光伏"
+   },
+   "ringkas": {
+    "id": "Persiapan permohonan periode Januari atau Juli sampai jawaban PLN.",
+    "en": "Preparing a January or July application up to PLN’s answer.",
+    "zh": "从准备1月或7月的申请到收到PLN答复。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Batas akhir periode pengajuan",
+     "en": "Closing date of the application period",
+     "zh": "申请期截止日期"
+    },
+    "arah": "maju"
+   },
+   "butir": [
+    {
+     "k": "catat-pemakaian",
+     "teks": {
+      "id": "Kumpulkan tagihan PLN 12 bulan dan catat pemakaian siang Anda",
+      "en": "Gather 12 months of PLN bills and note your daytime use",
+      "zh": "收集12个月的PLN账单并记录白天用电"
+     },
+     "ket": {
+      "id": "Kelebihan listrik yang masuk jaringan tidak mengurangi tagihan.",
+      "en": "Surplus power sent to the grid does not reduce your bill.",
+      "zh": "送入电网的多余电量不能抵减电费。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "pilih-kapasitas",
+     "teks": {
+      "id": "Tentukan kapasitas inverter sesuai pemakaian siang",
+      "en": "Size the inverter to your daytime use",
+      "zh": "按白天用电量确定逆变器容量"
+     },
+     "ket": {
+      "id": "Kapasitas mengikuti kebutuhan dan kuota wilayah. Pastikan ke PLN cara mengisinya untuk periode ini.",
+      "en": "Capacity follows your needs and the area quota. Confirm with PLN how to enter it this period.",
+      "zh": "容量按需求和区域配额确定。请向PLN确认本期的填报方式。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "penyewa",
+     "teks": {
+      "id": "Bila menyewa, libatkan pemilik rumah dan tanyakan PLN siapa pemohonnya",
+      "en": "If renting, involve the owner and ask PLN who may apply",
+      "zh": "如为租房，请让房主参与并向PLN确认申请人"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "ajukan",
+     "teks": {
+      "id": "Ajukan permohonan pada Januari atau Juli lewat layanan PLN",
+      "en": "Apply in January or July through a PLN service channel",
+      "zh": "在1月或7月通过PLN服务渠道提交申请"
+     },
+     "ket": {
+      "id": "Misalnya lewat PLN Mobile.",
+      "en": "For example through PLN Mobile.",
+      "zh": "例如通过PLN Mobile。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "tunggu-pasang",
+     "teks": {
+      "id": "Tunda pemasangan sampai PLN menyetujui",
+      "en": "Do not install until PLN approves",
+      "zh": "在PLN批准前不要安装"
+     },
+     "ket": {
+      "id": "Sistem yang tersambung tanpa persetujuan harus diputus dan kena penalti.",
+      "en": "A system connected without approval must be disconnected and is penalised.",
+      "zh": "未经批准并网的系统须断开并受罚。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "jawaban-pln",
+     "teks": {
+      "id": "Periksa jawaban PLN atas permohonan Anda",
+      "en": "Check PLN’s answer to your application",
+      "zh": "查看PLN对申请的答复"
+     },
+     "ket": {
+      "id": "Paling lambat 30 hari kalender sesudah batas pengajuan. Tanpa jawaban dianggap disetujui.",
+      "en": "Due within 30 calendar days after the closing date. No answer counts as approval.",
+      "zh": "须在截止后30个日历日内答复。未答复视为批准。"
+     },
+     "hari": 30,
+     "dasar": "aturan"
+    },
+    {
+     "k": "daftar-tunggu",
+     "teks": {
+      "id": "Bila kuota habis, catat posisi daftar tunggu periode berikutnya",
+      "en": "If the quota is full, note your place on the next waiting list",
+      "zh": "如配额已满，记录下一期的候补情况"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/288519",
+     "tanggal": "2024-01-31"
+    }
+   ],
+   "catatan": {
+    "id": "Per Desember 2026 pemerintah membahas skema pendaftaran baru. Ikuti aturan yang berlaku saat Anda mengajukan.",
+    "en": "As of December 2026 the government is discussing a new application scheme. Follow the rules in force when you apply.",
+    "zh": "截至2026年12月，政府正在讨论新的申请办法。请按申请时现行规定办理。"
+   }
+  },
+  {
+   "id": "plts-atap-setelah-disetujui",
+   "judul": {
+    "id": "Sesudah PLN menyetujui",
+    "en": "After PLN approval",
+    "zh": "PLN批准之后"
+   },
+   "ringkas": {
+    "id": "Pemasangan, laik operasi, meter, dan serah terima.",
+    "en": "Installation, operating worthiness, meter and handover.",
+    "zh": "安装、运行合格、电表和交付。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal disetujui PLN",
+     "en": "Date of PLN approval",
+     "zh": "PLN批准日期"
+    },
+    "arah": "maju"
+   },
+   "butir": [
+    {
+     "k": "lapor-bangun",
+     "teks": {
+      "id": "Pastikan laporan ke Menteri atau gubernur dikirim sebelum pemasangan",
+      "en": "Make sure the report to the Minister or governor is filed before installation",
+      "zh": "确保安装前已向部长或省长提交报告"
+     },
+     "ket": {
+      "id": "Berlaku untuk kapasitas inverter sampai 500 kW.",
+      "en": "Applies to inverter capacity up to 500 kW.",
+      "zh": "适用于逆变器容量不超过500 kW的系统。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "pasang-badan-usaha",
+     "teks": {
+      "id": "Pakai badan usaha bersertifikat untuk memasang",
+      "en": "Use a certified business entity for installation",
+      "zh": "由持证企业进行安装"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "nomor-registrasi",
+     "teks": {
+      "id": "Urus nomor registrasi Menteri bila sistem cukup surat pernyataan",
+      "en": "Get the Minister’s registration number if a statement letter suffices",
+      "zh": "如仅需声明书，请办理部长注册号"
+     },
+     "ket": {
+      "id": "Batasnya 3 bulan sejak disetujui. Tanggal di sini sengaja lebih awal. Bila lewat, PLN membatalkan persetujuan.",
+      "en": "The limit is 3 months from approval. This date is set early. Miss it and PLN cancels approval.",
+      "zh": "期限为批准后3个月，此处日期有意提前。逾期PLN将撤销批准。"
+     },
+     "hari": 89,
+     "dasar": "saran"
+    },
+    {
+     "k": "slo",
+     "teks": {
+      "id": "Urus SLO bila sistem Anda tidak memenuhi syarat surat pernyataan",
+      "en": "Obtain an SLO if your system does not qualify for a statement letter",
+      "zh": "如系统不符合声明书条件，请办理SLO"
+     },
+     "ket": {
+      "id": "Batasnya 6 bulan sejak disetujui. Tanggal di sini sengaja lebih awal. Bila lewat, PLN membatalkan persetujuan.",
+      "en": "The limit is 6 months from approval. This date is set early. Miss it and PLN cancels approval.",
+      "zh": "期限为批准后6个月，此处日期有意提前。逾期PLN将撤销批准。"
+     },
+     "hari": 180,
+     "dasar": "saran"
+    },
+    {
+     "k": "serahkan-bukti",
+     "teks": {
+      "id": "Serahkan SLO atau nomor registrasi ke PLN dan catat tanggalnya",
+      "en": "Submit the SLO or registration number to PLN and note the date",
+      "zh": "向PLN提交SLO或注册号并记下日期"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "meter",
+     "teks": {
+      "id": "Tagih pemasangan advanced meter bila PLN terlambat",
+      "en": "Follow up if PLN is late installing the advanced meter",
+      "zh": "如PLN逾期安装智能电表，请催办"
+     },
+     "ket": {
+      "id": "Paling lambat 15 hari kerja sesudah PLN menerima SLO atau nomor registrasi. Biaya ditanggung PLN.",
+      "en": "Due within 15 working days after PLN receives the SLO or number. PLN bears the cost.",
+      "zh": "PLN收到SLO或注册号后15个工作日内安装，费用由PLN承担。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "pemantauan",
+     "teks": {
+      "id": "Minta akses aplikasi pemantauan produksi atas nama Anda",
+      "en": "Ask for monitoring app access in your name",
+      "zh": "要求以您的名义开通发电监控应用"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "simpan-dokumen",
+     "teks": {
+      "id": "Simpan perjanjian, persetujuan, laporan, dan SLO atau surat pernyataan",
+      "en": "Keep the agreement, approval, report and SLO or statement letter",
+      "zh": "保存协议、批准文件、报告及SLO或声明书"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/288519",
+     "tanggal": "2024-01-31"
+    }
+   ],
+   "catatan": {
+    "id": "Tanggal untuk nomor registrasi dan SLO adalah saran agar tidak melewati batas 3 dan 6 bulan dalam aturan.",
+    "en": "The dates for the registration number and SLO are suggestions so you stay within the 3 and 6 month limits in the rule.",
+    "zh": "注册号和SLO的日期为建议值，用于避免超过法规规定的3个月和6个月期限。"
+   }
+  },
+  {
+   "id": "pemasang-dan-pengaman",
+   "judul": {
+    "id": "Cek pemasang dan pengaman listrik",
+    "en": "Check the installer and electrical protection",
+    "zh": "核查安装商和电气保护"
+   },
+   "ringkas": {
+    "id": "Sebelum tanda tangan kontrak dan sebelum melunasi.",
+    "en": "Before signing and before final payment.",
+    "zh": "签约前和付尾款前。"
+   },
+   "acuan": null,
+   "butir": [
+    {
+     "k": "cek-badan-usaha",
+     "teks": {
+      "id": "Cari nama perusahaan di daftar badan usaha SI UJANG Gatrik",
+      "en": "Look up the company in the SI UJANG Gatrik business list",
+      "zh": "在SI UJANG Gatrik企业名录中查询该公司"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "cek-sertifikat",
+     "teks": {
+      "id": "Uji nomor sertifikat badan usaha di halaman Cek Validitas",
+      "en": "Verify the company certificate number on the validity check page",
+      "zh": "在有效性查询页面核验企业证书编号"
+     },
+     "ket": {
+      "id": "Pastikan masih aktif dan ruang lingkupnya sesuai.",
+      "en": "Make sure it is active and the scope matches.",
+      "zh": "确认证书有效且业务范围相符。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "tenaga-teknik",
+     "teks": {
+      "id": "Tanyakan tenaga teknik bersertifikat yang akan bekerja",
+      "en": "Ask which certified technicians will do the work",
+      "zh": "询问将施工的持证技术人员"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "pengaman",
+     "teks": {
+      "id": "Minta inverter beranti-islanding, surge arrester, proteksi arus lebih dan tanah DC",
+      "en": "Require anti-islanding, surge, overcurrent and DC earth-fault protection",
+      "zh": "要求逆变器具备防孤岛、防雷、过流和直流接地故障保护"
+     },
+     "ket": {
+      "id": "Juga pelindung tegangan dan frekuensi.",
+      "en": "Voltage and frequency protection too.",
+      "zh": "还应具备电压和频率保护。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "pembumian",
+     "teks": {
+      "id": "Minta pembumian dan sakelar sesuai SNI 0225:2020",
+      "en": "Require earthing and switches that follow SNI 0225:2020",
+      "zh": "要求接地和开关符合SNI 0225:2020"
+     },
+     "ket": {
+      "id": "Minta merek sakelar DC, MCB, dan SPD ditulis di penawaran.",
+      "en": "Ask for DC switch, MCB and SPD brands in the quotation.",
+      "zh": "要求报价单列明直流开关、MCB和SPD品牌。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "sni-modul",
+     "teks": {
+      "id": "Periksa tanda SNI dan nomor sertifikat produk modul",
+      "en": "Check the module’s SNI mark and product certificate number",
+      "zh": "检查组件的SNI标志和产品认证编号"
+     },
+     "ket": {
+      "id": "Wajib untuk modul silikon kristalin yang dijual di Indonesia.",
+      "en": "Mandatory for crystalline silicon modules sold in Indonesia.",
+      "zh": "在印尼销售的晶硅组件必须具备。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "atap",
+     "teks": {
+      "id": "Minta pemasang memeriksa kekuatan atap dan tulis garansi bocor",
+      "en": "Have the roof checked and put a leak warranty in the contract",
+      "zh": "让安装商检查屋顶承载，并在合同中写明防漏质保"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "cek-slo",
+     "teks": {
+      "id": "Cocokkan data SLO dan NIDI di SI UJANG sebelum melunasi",
+      "en": "Match SLO and NIDI data on SI UJANG before final payment",
+      "zh": "付尾款前在SI UJANG核对SLO和NIDI信息"
+     },
+     "ket": {
+      "id": "Bila data tidak muncul atau berbeda, tanyakan ke lembaga inspeksi atau Call Center ESDM 136.",
+      "en": "If data is missing or differs, ask the inspection body or ESDM Call Center 136.",
+      "zh": "如查无信息或不一致，请咨询检验机构或ESDM热线136。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/288519",
+     "tanggal": "2024-01-31"
+    },
+    {
+     "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Daftar Badan Usaha",
+     "url": "https://siujang.esdm.go.id/Dokumen/Daftar-Badan-Usaha?jenis_usaha=pembangunan_dan_pemasangan",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "Ditjen Ketenagalistrikan ESDM, SI UJANG Gatrik, Cek Validitas Sertifikat",
+     "url": "https://siujang.esdm.go.id/Cek-Validalitas-Sertifikat",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "Kementerian ESDM, Penerapan SNI Silikon Kristalin",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/penerapan-sni-silikon-kristalin-jaminan-kualitas-produk-plts",
+     "tanggal": "2021-09-06"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

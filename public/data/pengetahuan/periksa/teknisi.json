@@ -1,0 +1,454 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "daftar": [
+  {
+   "id": "perawatan-rutin",
+   "judul": {
+    "id": "Perawatan rutin PLTS dan baterai",
+    "en": "Routine PV and battery maintenance",
+    "zh": "光伏与电池例行维护"
+   },
+   "ringkas": {
+    "id": "Pemeriksaan harian, bulanan, dan tahunan.",
+    "en": "Daily, monthly and yearly checks.",
+    "zh": "每日、每月和每年的检查。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal mulai jadwal perawatan",
+     "en": "Maintenance schedule start date",
+     "zh": "维护计划开始日期"
+    },
+    "arah": "maju"
+   },
+   "butir": [
+    {
+     "k": "harian-alarm",
+     "teks": {
+      "id": "Harian: periksa alarm, komunikasi, gangguan inverter, dan produksi yang turun mendadak",
+      "en": "Daily: check alarms, communications, inverter faults and sudden output drops",
+      "zh": "每日：检查告警、通信、逆变器故障和发电骤降"
+     },
+     "ket": {
+      "id": "Tentukan penerima alarm dan batas waktu tanggap, lalu catat tindakannya.",
+      "en": "Name who receives alarms and how fast to respond, then record the action.",
+      "zh": "指定告警接收人和响应时限，并记录处理措施。"
+     },
+     "hari": 1,
+     "dasar": "saran"
+    },
+    {
+     "k": "harian-bms",
+     "teks": {
+      "id": "Harian: pantau pengisian, tegangan, suhu, dan kesehatan sel baterai lewat BMS",
+      "en": "Daily: watch charge, voltage, temperature and cell health through the BMS",
+      "zh": "每日：通过BMS监测充电、电压、温度和电芯健康"
+     },
+     "ket": {
+      "id": "Ikuti rentang aman pabrikan dan jangan mematikan proteksi BMS.",
+      "en": "Stay within the maker's safe range and never disable BMS protection.",
+      "zh": "保持在厂家安全范围内，不得关闭BMS保护。"
+     },
+     "hari": 1,
+     "dasar": "saran"
+    },
+    {
+     "k": "bulanan-pr",
+     "teks": {
+      "id": "Bulanan: hitung Performance Ratio dengan cara yang sama dan bandingkan dengan tahun lalu",
+      "en": "Monthly: calculate Performance Ratio the same way and compare with last year",
+      "zh": "每月：按同一方法计算性能比并与上年比较"
+     },
+     "ket": null,
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "bulanan-ruang",
+     "teks": {
+      "id": "Bulanan: periksa suhu, aliran udara, dan filter pendingin ruang baterai",
+      "en": "Monthly: check battery room temperature, airflow and cooling filters",
+      "zh": "每月：检查电池室温度、通风和冷却过滤网"
+     },
+     "ket": null,
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "bulanan-kotor",
+     "teks": {
+      "id": "Bulanan: bersihkan sensor radiasi dan cuci panel bila hasil tambahannya melebihi biaya",
+      "en": "Monthly: clean irradiance sensors and wash panels when the energy gain beats the cost",
+      "zh": "每月：清洁辐照传感器，当增发收益高于成本时清洗组件"
+     },
+     "ket": {
+      "id": "Jangan menginjak modul, pakai pelindung jatuh di atap, dan ikuti petunjuk pabrikan.",
+      "en": "Do not step on modules, use fall protection on roofs and follow the maker's instructions.",
+      "zh": "不要踩踏组件，屋顶作业做好防坠落，并遵循厂家说明。"
+     },
+     "hari": 30,
+     "dasar": "saran"
+    },
+    {
+     "k": "berkala-bayangan",
+     "teks": {
+      "id": "Beberapa bulan sekali: periksa bayangan dan pangkas tanaman, foto dari titik yang sama",
+      "en": "Every few months: check shading, trim plants and photograph from the same spot",
+      "zh": "每隔数月：检查遮挡、修剪植物并在同一位置拍照"
+     },
+     "ket": null,
+     "hari": 90,
+     "dasar": "saran"
+    },
+    {
+     "k": "tahunan-isolasi",
+     "teks": {
+      "id": "Tahunan: uji tahanan isolasi dan pembumian, lalu bandingkan dengan hasil komisioning",
+      "en": "Yearly: test insulation and earthing resistance and compare with commissioning results",
+      "zh": "每年：测试绝缘电阻和接地电阻，并与调试结果比较"
+     },
+     "ket": {
+      "id": "Oleh teknisi kompeten. Ulangi juga pengukuran pembumian setelah sambaran petir.",
+      "en": "By a competent technician. Also repeat the earthing test after a lightning strike.",
+      "zh": "由具备资质的技术员执行。雷击后也应复测接地。"
+     },
+     "hari": 365,
+     "dasar": "saran"
+    },
+    {
+     "k": "tahunan-komponen",
+     "teks": {
+      "id": "Tahunan: periksa kekencangan, karat, konektor DC, dan label tegangan",
+      "en": "Yearly: check fastening, corrosion, DC connectors and voltage labels",
+      "zh": "每年：检查紧固、锈蚀、直流连接器和电压标识"
+     },
+     "ket": {
+      "id": "Jangan mencabut konektor DC saat berarus. Konektor kedua sisi harus sejenis dan sepabrikan. Di pesisir periksa lebih sering.",
+      "en": "Never unplug DC connectors under load. Both sides must be the same type and maker. Check more often on the coast.",
+      "zh": "严禁带负载插拔直流连接器。两端须同型号同厂家。沿海地区应更频繁检查。"
+     },
+     "hari": 365,
+     "dasar": "saran"
+    },
+    {
+     "k": "tahunan-darurat",
+     "teks": {
+      "id": "Tahunan: uji tombol pemutus darurat dan latih tanggap darurat",
+      "en": "Yearly: test the emergency stop and run an emergency drill",
+      "zh": "每年：测试紧急停机按钮并开展应急演练"
+     },
+     "ket": null,
+     "hari": 365,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+     "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+     "tanggal": "2018-12"
+    },
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH ESDM)",
+     "url": "https://jdih.esdm.go.id/common/dokumen-external/Permen%20ESDM%20Nomor%202%20Tahun%202024.pdf",
+     "tanggal": "2024-01"
+    },
+    {
+     "nama": "IEA PVPS Task 13, Guidelines for O&M of PV Power Plants in Different Climates",
+     "url": "https://iea-pvps.org/wp-content/uploads/2022/11/IEA-PVPS-Report-T13-25-2022-OandM-Guidelines.pdf",
+     "tanggal": "2022"
+    },
+    {
+     "nama": "Stäubli, Avoid Cross-mating of PV Connectors (AltEnergyMag)",
+     "url": "https://altenergymag.com/article/2022/04/avoid-cross-mating-of-pv-connectors/37093",
+     "tanggal": "2022-04-21"
+    }
+   ],
+   "catatan": {
+    "id": "Frekuensi dan jarak hari adalah saran perkiraan, bukan kewajiban aturan. Tanggal yang muncul adalah jadwal pertama; ulangi sesuai frekuensinya dan ikuti pabrikan.",
+    "en": "Frequencies and day offsets are suggested estimates, not legal obligations. Dates shown are the first round; repeat at that frequency and follow the maker.",
+    "zh": "频率和天数为建议性估计，并非法定义务。所示日期为首次执行日，请按频率重复并遵循厂家要求。"
+   }
+  },
+  {
+   "id": "sesudah-badai",
+   "judul": {
+    "id": "Pemeriksaan sesudah badai, gempa, atau petir",
+    "en": "Checks after a storm, earthquake or lightning",
+    "zh": "风暴、地震或雷击后的检查"
+   },
+   "ringkas": {
+    "id": "Aman dulu, baru periksa dan nyalakan kembali.",
+    "en": "Make it safe first, then inspect and restart.",
+    "zh": "先确保安全，再检查和重新启动。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal badai, gempa, atau petir",
+     "en": "Date of the storm, earthquake or lightning",
+     "zh": "风暴、地震或雷击日期"
+    },
+    "arah": "maju"
+   },
+   "butir": [
+    {
+     "k": "anggap-bertegangan",
+     "teks": {
+      "id": "Anggap sistem masih bertegangan dan panggil teknisi kompeten",
+      "en": "Treat the system as live and call a competent technician",
+      "zh": "视系统为带电状态，联系具备资质的技术员"
+     },
+     "ket": {
+      "id": "Sisi PV tetap bertegangan selama terkena cahaya.",
+      "en": "The PV side stays live whenever light reaches it.",
+      "zh": "只要有光照，光伏侧就带电。"
+     },
+     "hari": 0,
+     "dasar": "saran"
+    },
+    {
+     "k": "loto",
+     "teks": {
+      "id": "Matikan sumber PV, baterai, dan AC, kunci sakelar, beri label, lalu uji tidak ada tegangan",
+      "en": "Switch off PV, battery and AC, lock and tag the switches, then test for zero voltage",
+      "zh": "断开光伏、电池和交流电源，上锁挂牌并验电"
+     },
+     "ket": {
+      "id": "Hanya oleh teknisi kompeten. Sisi modul dan kabel DC-nya tetap bertegangan selama terkena cahaya.",
+      "en": "Competent technicians only. The module side and its DC cables stay live whenever light reaches them.",
+      "zh": "仅限有资质的技术员操作。只要有光照，组件侧及其直流电缆仍带电。"
+     },
+     "hari": 0,
+     "dasar": "saran"
+    },
+    {
+     "k": "baterai-rusak",
+     "teks": {
+      "id": "Bila baterai panas, berasap, atau berdesis, menjauh dan panggil pemadam kebakaran",
+      "en": "If a battery is hot, smoking or hissing, move away and call the fire service",
+      "zh": "若电池发热、冒烟或嘶嘶作响，立即撤离并呼叫消防"
+     },
+     "ket": {
+      "id": "Jangan ditekan, ditusuk, atau diisi ulang.",
+      "en": "Do not press, puncture or recharge it.",
+      "zh": "不要挤压、刺穿或充电。"
+     },
+     "hari": 0,
+     "dasar": "saran"
+    },
+    {
+     "k": "periksa-fisik",
+     "teks": {
+      "id": "Periksa rangka, baut, kaca retak, kabel, dan atap sebelum menyalakan kembali",
+      "en": "Inspect frames, bolts, cracked glass, cables and roof before restarting",
+      "zh": "重启前检查支架、螺栓、玻璃裂纹、电缆和屋顶"
+     },
+     "ket": null,
+     "hari": 1,
+     "dasar": "saran"
+    },
+    {
+     "k": "uji-listrik",
+     "teks": {
+      "id": "Bila ada kerusakan, lakukan uji tahanan isolasi dan pembumian",
+      "en": "If anything is damaged, test insulation and earthing resistance",
+      "zh": "如有损坏，测试绝缘电阻和接地电阻"
+     },
+     "ket": null,
+     "hari": 1,
+     "dasar": "saran"
+    },
+    {
+     "k": "foto-klaim",
+     "teks": {
+      "id": "Foto semua kerusakan dan simpan catatannya untuk klaim asuransi atau garansi",
+      "en": "Photograph all damage and keep notes for insurance or warranty claims",
+      "zh": "拍摄所有损坏并保存记录，用于保险或质保索赔"
+     },
+     "ket": null,
+     "hari": 1,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "NREL, Best Practices for O&M of PV and Energy Storage Systems, edisi 3",
+     "url": "https://docs.nlr.gov/docs/fy19osti/73822.pdf",
+     "tanggal": "2018-12"
+    },
+    {
+     "nama": "US EPA, Used Lithium-Ion Batteries",
+     "url": "https://epa.gov/recycle/used-lithium-ion-batteries",
+     "tanggal": "2026"
+    }
+   ],
+   "catatan": {
+    "id": "Jarak hari adalah saran perkiraan waktu kerja, bukan tenggat aturan. Keselamatan dan kondisi lokasi didahulukan.",
+    "en": "Day offsets are suggested work estimates, not legal deadlines. Safety and site conditions come first.",
+    "zh": "天数为建议性的作业时间估计，并非法定期限。安全和现场状况优先。"
+   }
+  },
+  {
+   "id": "limbah-b3-baterai",
+   "judul": {
+    "id": "Limbah B3 dan batas waktu simpan",
+    "en": "Hazardous (B3) waste and storage limits",
+    "zh": "B3危险废物及贮存期限"
+   },
+   "ringkas": {
+    "id": "Baterai dan komponen bekas sampai diserahkan ke pihak berizin.",
+    "en": "Used batteries and parts until handed to a licensed party.",
+    "zh": "废电池和废部件直至移交持证单位。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal limbah B3 dihasilkan",
+     "en": "Date the B3 waste was generated",
+     "zh": "B3废物产生日期"
+    },
+    "arah": "maju"
+   },
+   "butir": [
+    {
+     "k": "catat-kode",
+     "teks": {
+      "id": "Catat jenis, kode limbah, sumber, jumlah, dan tanggal masuk di logbook",
+      "en": "Log the type, waste code, source, quantity and date received",
+      "zh": "在台账中记录种类、废物代码、来源、数量和入库日期"
+     },
+     "ket": {
+      "id": "PP 22/2021 Lampiran IX: aki dan baterai bekas berkode A102d, kategori bahaya 1.",
+      "en": "GR 22/2021 Annex IX: used accumulators and batteries are code A102d, hazard category 1.",
+      "zh": "第22/2021号政府条例附件九：废蓄电池和电池代码A102d，危险类别1。"
+     },
+     "hari": 0,
+     "dasar": "saran"
+    },
+    {
+     "k": "simpan-tps",
+     "teks": {
+      "id": "Simpan di tempat penyimpanan limbah B3 yang tertutup, kedap, berventilasi, dan berlabel",
+      "en": "Store it in an enclosed, sealed-floor, ventilated and labelled B3 store",
+      "zh": "存放于封闭、防渗、通风并设标识的B3贮存场所"
+     },
+     "ket": {
+      "id": "Syarat bangunan dan kemasan ada di Permen LHK 6/2021.",
+      "en": "Building and packaging requirements are in Permen LHK 6/2021.",
+      "zh": "场所和包装要求见第6/2021号环境林业部长条例。"
+     },
+     "hari": 0,
+     "dasar": "aturan"
+    },
+    {
+     "k": "batas-90",
+     "teks": {
+      "id": "Bila menghasilkan 50 kg per hari atau lebih, simpan paling lama 90 hari",
+      "en": "If you generate 50 kg a day or more, store for no more than 90 days",
+      "zh": "日产生量50公斤及以上的，贮存不超过90天"
+     },
+     "ket": {
+      "id": "Permen LHK 6/2021 Pasal 79 ayat 1. Pilih satu batas yang sesuai.",
+      "en": "Permen LHK 6/2021 Article 79(1). Apply only the limit that fits you.",
+      "zh": "第6/2021号条例第79条第1款。仅适用符合您情况的一项。"
+     },
+     "hari": 90,
+     "dasar": "aturan"
+    },
+    {
+     "k": "batas-180",
+     "teks": {
+      "id": "Kurang dari 50 kg per hari, kategori 1 (termasuk aki bekas): paling lama 180 hari",
+      "en": "Under 50 kg a day, category 1 (including used batteries): no more than 180 days",
+      "zh": "日产生量不足50公斤的1类废物（含废蓄电池）：不超过180天"
+     },
+     "ket": {
+      "id": "Permen LHK 6/2021 Pasal 79 ayat 1.",
+      "en": "Permen LHK 6/2021 Article 79(1).",
+      "zh": "第6/2021号条例第79条第1款。"
+     },
+     "hari": 180,
+     "dasar": "aturan"
+    },
+    {
+     "k": "batas-365",
+     "teks": {
+      "id": "Kurang dari 50 kg per hari, kategori 2: paling lama 365 hari",
+      "en": "Under 50 kg a day, category 2: no more than 365 days",
+      "zh": "日产生量不足50公斤的2类废物：不超过365天"
+     },
+     "ket": {
+      "id": "Pasal 79 ayat 1: termasuk dari sumber spesifik khusus, yang batasnya juga 365 hari.",
+      "en": "Article 79(1): category 2 from special specific sources is also limited to 365 days.",
+      "zh": "第79条第1款：特殊特定来源的2类废物同样限365天。"
+     },
+     "hari": 365,
+     "dasar": "aturan"
+    },
+    {
+     "k": "serahkan",
+     "teks": {
+      "id": "Sebelum batas simpan habis, serahkan ke pihak berizin atau kelola sesuai izin Anda",
+      "en": "Before the storage limit ends, hand over to a licensed party or manage it under your permit",
+      "zh": "贮存期限届满前，移交持证单位或按自身许可处置"
+     },
+     "ket": {
+      "id": "Bila lewat, limbah wajib dikelola sendiri sesuai izin, diserahkan ke pihak lain, atau diekspor (Pasal 79 ayat 2).",
+      "en": "If exceeded, the waste must be processed, handed to another party or exported (Article 79(2)).",
+      "zh": "超期的，须进行利用处置、移交他方或出口（第79条第2款）。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "festronik",
+     "teks": {
+      "id": "Konfirmasi data di Festronik dan simpan bukti serah terima",
+      "en": "Confirm the data in Festronik and keep the handover proof",
+      "zh": "在Festronik电子联单中确认数据并保存移交凭证"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "lapor",
+     "teks": {
+      "id": "Laporkan neraca limbah B3 secara elektronik paling sedikit sekali dalam 6 bulan",
+      "en": "Report the B3 waste balance electronically at least once every 6 months",
+      "zh": "至少每6个月以电子方式报告一次B3废物平衡"
+     },
+     "ket": {
+      "id": "SPEED 2.0 dijadwalkan meluncur 1 Januari 2027; SPEED 1.0 masih dipakai selama transisi.",
+      "en": "SPEED 2.0 is scheduled to launch on 1 January 2027; SPEED 1.0 remains during the transition.",
+      "zh": "SPEED 2.0计划于2027年1月1日上线；过渡期内仍可使用SPEED 1.0。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen LHK 6/2021 tentang Pengelolaan Limbah B3 (salinan Pemkab Pemalang)",
+     "url": "https://dinaspmptsp.pemalangkab.go.id/wp-content/uploads/PERMEN-LHK-6-2021.pdf",
+     "tanggal": "2021-04-01"
+    },
+    {
+     "nama": "PP 22/2021, Lampiran IX (salinan JDIH di Pemprov Banten)",
+     "url": "https://gistaru.bantenprov.go.id/assets/uploads/regulasi/PP%20Nomor%2022%20Tahun%202021.pdf",
+     "tanggal": "2021-02-02"
+    },
+    {
+     "nama": "Kementerian Lingkungan Hidup, SPEED 2.0 siap diluncurkan 2027",
+     "url": "https://kemenlh.go.id/news/detail/satu-platform-untuk-pelaporan-limbah-nasional-speed-20-siap-diluncurkan-2027",
+     "tanggal": "2026-12-11"
+    }
+   ],
+   "catatan": {
+    "id": "Batas simpan dihitung sejak limbah dihasilkan. Cocokkan kode dan kategori dengan tabel resmi, dan periksa izin serta aturan terbaru.",
+    "en": "Storage limits run from the day the waste is generated. Check code and category against the official table, and check permits and current rules.",
+    "zh": "贮存期限自废物产生之日起算。请对照官方表格核对代码和类别，并查核许可与最新规定。"
+   }
+  }
+ ]
+}

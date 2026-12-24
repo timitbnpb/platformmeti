@@ -1,0 +1,341 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "daftar": [
+  {
+   "id": "data-cbam",
+   "judul": {
+    "id": "Menyiapkan data CBAM untuk pembeli",
+    "en": "Preparing CBAM data for buyers",
+    "zh": "为买方准备CBAM数据"
+   },
+   "ringkas": {
+    "id": "Untuk eksportir dan pemasok bahan baku barang yang tercakup CBAM.",
+    "en": "For exporters and input suppliers of goods covered by CBAM.",
+    "zh": "适用于CBAM覆盖产品的出口商和原料供应商。"
+   },
+   "acuan": {
+    "label": {
+     "id": "Tanggal data harus diserahkan ke pembeli",
+     "en": "Date the data is due to the buyer",
+     "zh": "向买方提交数据的日期"
+    },
+    "arah": "mundur"
+   },
+   "butir": [
+    {
+     "k": "kode-cn",
+     "teks": {
+      "id": "Petakan kode CN produk ekspor yang tercakup CBAM",
+      "en": "Map the CN codes of your exports covered by CBAM",
+      "zh": "梳理受CBAM覆盖的出口产品CN编码"
+     },
+     "ket": {
+      "id": "Sektornya semen, besi dan baja, aluminium, pupuk, listrik, dan hidrogen.",
+      "en": "Sectors are cement, iron and steel, aluminium, fertiliser, electricity and hydrogen.",
+      "zh": "涉及水泥、钢铁、铝、化肥、电力和氢。"
+     },
+     "hari": 90,
+     "dasar": "saran"
+    },
+    {
+     "k": "format-data",
+     "teks": {
+      "id": "Sepakati format data dan tenggat dengan pembeli",
+      "en": "Agree the data format and deadline with your buyer",
+      "zh": "与买方商定数据格式和期限"
+     },
+     "ket": {
+      "id": "Deklarasi impor 2026 di Uni Eropa jatuh tempo 30 September 2027.",
+      "en": "EU declarations for 2026 imports are due 30 September 2027.",
+      "zh": "欧盟2026年进口申报截止日为2027年9月30日。"
+     },
+     "hari": 90,
+     "dasar": "saran"
+    },
+    {
+     "k": "titik-ukur",
+     "teks": {
+      "id": "Audit titik ukur energi dan produksi per proses",
+      "en": "Audit energy and production metering for each process",
+      "zh": "盘查各工序的能源与产量计量点"
+     },
+     "ket": null,
+     "hari": 75,
+     "dasar": "saran"
+    },
+    {
+     "k": "rencana-pantau",
+     "teks": {
+      "id": "Tulis rencana pemantauan: titik ukur, sumber data, penanggung jawab",
+      "en": "Write a monitoring plan: metering points, data sources, owners",
+      "zh": "编写监测计划：计量点、数据来源和负责人"
+     },
+     "ket": {
+      "id": "Ikuti metodologi Uni Eropa. Sertifikat ISO saja tidak cukup.",
+      "en": "Follow the EU method. An ISO certificate alone is not enough.",
+      "zh": "须采用欧盟方法，仅有ISO证书并不足够。"
+     },
+     "hari": 60,
+     "dasar": "saran"
+    },
+    {
+     "k": "pasang-meter",
+     "teks": {
+      "id": "Pasang meter pada proses beremisi terbesar",
+      "en": "Install meters on the highest-emitting processes",
+      "zh": "在排放最大的工序安装计量表"
+     },
+     "ket": null,
+     "hari": 60,
+     "dasar": "saran"
+    },
+    {
+     "k": "prekursor",
+     "teks": {
+      "id": "Siapkan emisi melekat per produk untuk pembeli hilir",
+      "en": "Prepare embedded emissions per product for downstream buyers",
+      "zh": "为下游买方准备各产品的隐含排放量"
+     },
+     "ket": {
+      "id": "Perlu juga bila Anda hanya memasok bahan baku.",
+      "en": "Needed even if you only supply inputs.",
+      "zh": "即使仅供应原料也需要。"
+     },
+     "hari": 45,
+     "dasar": "saran"
+    },
+    {
+     "k": "verifikator",
+     "teks": {
+      "id": "Pilih verifikator terakreditasi yang diakui untuk CBAM",
+      "en": "Choose an accredited verifier recognised for CBAM",
+      "zh": "选择CBAM认可的合格核查机构"
+     },
+     "ket": {
+      "id": "Tanpa verifikasi dipakai nilai baku yang umumnya lebih mahal.",
+      "en": "Without verification, default values apply and usually cost more.",
+      "zh": "未经核查将采用默认值，成本通常更高。"
+     },
+     "hari": 45,
+     "dasar": "saran"
+    },
+    {
+     "k": "banding-biaya",
+     "teks": {
+      "id": "Bandingkan biaya dengan data aktual dan dengan nilai baku",
+      "en": "Compare the cost using actual data and default values",
+      "zh": "分别按实际数据和默认值比较成本"
+     },
+     "ket": null,
+     "hari": 14,
+     "dasar": "saran"
+    },
+    {
+     "k": "listrik",
+     "teks": {
+      "id": "Catat pemakaian listrik per produk",
+      "en": "Record electricity use per product",
+      "zh": "记录各产品的用电量"
+     },
+     "ket": {
+      "id": "Pada 2026 emisi listrik yang dibeli dihitung untuk semen dan pupuk, belum untuk baja dan aluminium.",
+      "en": "In 2026 purchased power emissions count for cement and fertiliser, not yet steel or aluminium.",
+      "zh": "2026年外购电排放仅计入水泥和化肥，尚未计入钢铁和铝。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "inggris",
+     "teks": {
+      "id": "Bila mengekspor ke Inggris, periksa kode barang di panduan CBAM Inggris",
+      "en": "If exporting to the UK, check your goods codes against UK CBAM guidance",
+      "zh": "如出口英国，请对照英国CBAM指南核查商品编码"
+     },
+     "ket": {
+      "id": "CBAM Inggris berlaku mulai 1 Januari 2027.",
+      "en": "The UK CBAM applies from 1 January 2027.",
+      "zh": "英国CBAM自2027年1月1日起实施。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "European Commission, CBAM definitive regime",
+     "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/cbam-definitive-regime_en",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "European Commission, Access2Markets: start of the CBAM definitive period",
+     "url": "https://trade.ec.europa.eu/access-to-markets/en/news/start-definitive-period-cbam-eu",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "IISD, Menavigasi Mekanisme Penyesuaian Batas Karbon Uni Eropa (Indonesia)",
+     "url": "https://www.iisd.org/system/files/2026-09/navigating-eu-carbon-border-adjustment-mechanism-idn.pdf",
+     "tanggal": "2026-09"
+    },
+    {
+     "nama": "GOV.UK, CBAM policy summary",
+     "url": "https://www.gov.uk/government/publications/carbon-border-adjustment-mechanism-cbam-policy-summary/carbon-border-adjustment-mechanism-cbam-policy-summary",
+     "tanggal": "2026"
+    }
+   ],
+   "catatan": {
+    "id": "Jarak hari adalah saran rencana kerja sekitar 90 hari, bukan tenggat resmi. Sesuaikan dengan kesepakatan Anda dengan pembeli.",
+    "en": "The day offsets are a suggested work plan of about 90 days, not official deadlines. Adjust them to your agreement with the buyer.",
+    "zh": "天数为约90天工作计划的建议值，并非官方期限。请按与买方的约定调整。"
+   }
+  },
+  {
+   "id": "beli-sewa-ppa",
+   "judul": {
+    "id": "Memilih beli, sewa, atau PPA",
+    "en": "Choosing to buy, lease or sign a PPA",
+    "zh": "选择购买、租赁或PPA"
+   },
+   "ringkas": {
+    "id": "Langkah memilih skema PLTS atap untuk tempat usaha.",
+    "en": "Steps to choose a rooftop solar scheme for your business.",
+    "zh": "为经营场所选择屋顶光伏模式的步骤。"
+   },
+   "acuan": null,
+   "butir": [
+    {
+     "k": "profil-beban",
+     "teks": {
+      "id": "Kumpulkan data beban per jam dan tagihan PLN",
+      "en": "Collect hourly load data and PLN bills",
+      "zh": "收集逐时负荷数据和PLN账单"
+     },
+     "ket": {
+      "id": "PLTS hanya memasok siang hari dan kelebihannya tidak mengurangi tagihan.",
+      "en": "Solar only supplies by day and surplus does not reduce the bill.",
+      "zh": "光伏仅在白天供电，余电不能抵减电费。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "atap-gedung",
+     "teks": {
+      "id": "Periksa struktur atap dan minta izin tertulis pemilik gedung",
+      "en": "Check the roof structure and get the building owner’s written consent",
+      "zh": "检查屋顶结构并取得业主书面同意"
+     },
+     "ket": {
+      "id": "Untuk tempat sewaan, masa sewa sebaiknya lebih panjang daripada kontrak PLTS.",
+      "en": "For rented premises, the lease should outlast the solar contract.",
+      "zh": "租赁场所的租期宜长于光伏合同期。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "arus-kas-beli",
+     "teks": {
+      "id": "Hitung biaya beli termasuk perawatan, ganti inverter, dan asuransi",
+      "en": "Cost the purchase including upkeep, inverter replacement and insurance",
+      "zh": "核算购买成本，含运维、逆变器更换和保险"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "simulasi-sewa",
+     "teks": {
+      "id": "Minta simulasi sewa atau PPA per bulan dari tagihan Anda",
+      "en": "Ask for a monthly lease or PPA simulation based on your bills",
+      "zh": "要求按您的账单逐月测算租赁或PPA"
+     },
+     "ket": {
+      "id": "Termasuk bulan produksi rendah.",
+      "en": "Include low-production months.",
+      "zh": "应包括发电偏低的月份。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "npv",
+     "teks": {
+      "id": "Bandingkan nilai kini bersih (NPV) tiap skema dengan biaya modal Anda",
+      "en": "Compare each scheme’s net present value at your cost of capital",
+      "zh": "按您的资金成本比较各模式的净现值"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "kontrak",
+     "teks": {
+      "id": "Minta kontrak memuat cara harga dihitung, lama, dan nasib aset",
+      "en": "Require the contract to set pricing, term and what happens to the asset",
+      "zh": "要求合同写明计价方式、期限和资产归属"
+     },
+     "ket": {
+      "id": "Termasuk siapa menanggung izin, pemeliharaan, dan pembongkaran.",
+      "en": "Including who covers permits, upkeep and removal.",
+      "zh": "包括许可、运维和拆除由谁承担。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "dasar-hukum",
+     "teks": {
+      "id": "Minta penjelasan tertulis dasar hukum kontrak PPA",
+      "en": "Ask for a written legal basis for the PPA contract",
+      "zh": "要求书面说明PPA合同的法律依据"
+     },
+     "ket": {
+      "id": "Pasal 41 Permen ESDM 2/2024 melarang pelanggan memperjualbelikan listrik PLTS atapnya.",
+      "en": "Article 41 of MEMR Regulation 2/2024 bars customers from trading rooftop solar power.",
+      "zh": "能矿部2/2024号条例第41条禁止用户买卖屋顶光伏电量。"
+     },
+     "hari": null,
+     "dasar": "saran"
+    },
+    {
+     "k": "izin-kapasitas",
+     "teks": {
+      "id": "Cek izin menurut kapasitas inverter sebelum memasang",
+      "en": "Check the permit needed for your inverter capacity before installing",
+      "zh": "安装前按逆变器容量确认所需许可"
+     },
+     "ket": {
+      "id": "Di atas 500 kW wajib IUPTLS. Sampai 500 kW cukup satu kali laporan.",
+      "en": "Above 500 kW needs an IUPTLS licence. Up to 500 kW needs a one-off report.",
+      "zh": "超过500 kW须取得IUPTLS；不超过500 kW只需报告一次。"
+     },
+     "hari": null,
+     "dasar": "aturan"
+    },
+    {
+     "k": "asuransi",
+     "teks": {
+      "id": "Beri tahu penanggung Anda dan pastikan polis menyebut aset PLTS",
+      "en": "Tell your insurer and make sure the policy names the solar asset",
+      "zh": "告知保险公司，确保保单列明光伏资产"
+     },
+     "ket": null,
+     "hari": null,
+     "dasar": "saran"
+    }
+   ],
+   "sumber": [
+    {
+     "nama": "Permen ESDM 2/2024 tentang PLTS Atap (JDIH BPK)",
+     "url": "https://peraturan.bpk.go.id/Details/288519",
+     "tanggal": "2024-01-31"
+    }
+   ],
+   "catatan": null
+  }
+ ]
+}

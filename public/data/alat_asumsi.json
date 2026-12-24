@@ -58,6 +58,10 @@
   "operator_desa": {"nilai": 2000000, "satuan": "Rp/bulan", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "rawat_desa": {"nilai": 1000000, "satuan": "Rp/bulan", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "tunggakan": {"nilai": 10, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
-  "eff_pompa": {"nilai": 45, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"}
+  "eff_pompa": {"nilai": 45, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "porsi_utang": {"nilai": 70, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "tenor_utang": {"nilai": 10, "satuan": "tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "kwh_kk_hari": {"nilai": 1, "satuan": "kWh/KK/hari", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "rumah_malam": {"nilai": 70, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"}
  }
 }

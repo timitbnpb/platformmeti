@@ -5,6 +5,7 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, ikon, nanti, galatHtml, kosongHtml, hantuHtml } from "/inti/umum.js";
 import { cariHtml, exHtml, hitungHtml, pilihHtml } from "/inti/komponen.js";
 import { diagramHtml } from "/inti/diagram.js";
+import { periksaHtml, pasangPeriksa } from "/inti/daftar_periksa.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 
 const BUKU = [["rumah-tangga", "beranda"], ["usaha", "industri"], ["investor", "transaksi"], ["kebijakan", "palu"], ["talenta", "akademi"], ["teknisi", "tek-listrik"], ["desa", "desa"], ["pemasok", "rantai"]];
@@ -15,6 +16,7 @@ const L = (o) => (typeof o === "string" ? o : o?.[bahasa()] || o?.id || "");
 const aman = (u) => (/^(https:\/\/|\/(?!\/))/.test(u || "") ? u : "");
 const muat = (k) => { if (!SIMPAN.has(k)) SIMPAN.set(k, fetch(`/data/pengetahuan/${k}.json`).then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).catch((e) => { SIMPAN.delete(k); throw e; })); return SIMPAN.get(k); };
 const figur = (k) => muat("figur/" + k).catch(() => ({ analisis: [], poin: {}, diagram: [] })); // figur pelengkap: gagal dimuat tidak menghalangi poin
+const TAB = ["grafik", "periksa"]; // tab selain poin, sekaligus akhiran hash
 const FIG = {}; // buku -> peta poin ke analisis, untuk tanda di daftar
 const pasangKartu = (el) => import("/inti/analisis_kartu.js").then((m) => m.kartuAnalisis(el.dataset.an, el, { ringkas: true }));
 const PANTAU = new IntersectionObserver((a) => { for (const x of a) if (x.isIntersecting) { PANTAU.unobserve(x.target); pasangKartu(x.target); } }, { rootMargin: "500px 0px" });
@@ -54,7 +56,7 @@ async function buku() {
   const tabHtml = (k, ik) => `<button type="button" data-tab="${esc(k)}" aria-pressed="${S.tab === k ? "true" : "false"}">${ikon(ik, 18)}<span>${esc(t("pgt.tab." + k))}</span></button>`;
   w.innerHTML = `<h2 id="pgJ" tabindex="-1">${esc(L(d.nama))}</h2>
     <div class="pg-status"><svg class="jm-gx" viewBox="0 0 50 4" height="12" preserveAspectRatio="none" role="group" aria-label="${esc(t("pgt.status"))}">${batangHtml()}</svg><p class="pg-hitung">${ada.map((s) => `<span><i class="pg-kunci pg-st-${esc(s)}"></i><b>${angka(hit(s))}</b> ${esc(t("pgt.st." + s))}</span>`).join("")}</p></div>
-    <div class="jm-seg" role="group" aria-label="${esc(t("pgt.tampilan"))}">${tabHtml("poin", "daftar")}${tabHtml("grafik", "grafik")}</div><div id="pgTab" class="kb-isi"></div>`;
+    <div class="jm-seg" role="group" aria-label="${esc(t("pgt.tampilan"))}">${tabHtml("poin", "daftar")}${tabHtml("grafik", "grafik")}${tabHtml("periksa", "centang")}</div><div id="pgTab" class="kb-isi"></div>`;
   await tab();
 }
 async function tab() {
@@ -65,6 +67,13 @@ async function tab() {
     if (k !== kini || S.tab !== "grafik") return;
     w.innerHTML = f.analisis.length ? `<div class="pg-galeri">${f.diagram.map((g) => diagramHtml(g)).join("")}${f.analisis.map((id) => `<div class="pg-gr" data-an="${esc(id)}">${hantuHtml(3)}</div>`).join("")}</div>` : kosongHtml("pgt.grafik_kosong");
     for (const el of w.querySelectorAll("[data-an]")) PANTAU.observe(el);
+    return;
+  }
+  if (S.tab === "periksa") {
+    w.innerHTML = hantuHtml(4);
+    const f = await muat("periksa/" + k).catch(() => null);
+    if (k !== kini || S.tab !== "periksa") return;
+    w.innerHTML = f ? `<p class="pg-dg-kaki">${esc(t("pgt.dp.simpan"))}</p><div class="pg-galeri pg-satu">${f.daftar.map((x) => periksaHtml(x)).join("")}</div>` : galatHtml("umum");
     return;
   }
   w.innerHTML = `<div class="bo-saring">${cariHtml({ id: "pgQ", label: t("pgt.cari") })}${pilihHtml({ id: "pgT", ikon: "topik", label: t("pgt.tema"), nilai: S.tema, opsi: [["", t("pgt.semua_tema")], ...d.tema.map((x) => [x.k, L(x.nama)])] })}${pilihHtml({ id: "pgS", ikon: "centang", label: t("pgt.status"), nilai: S.st, opsi: [["", t("pgt.semua_status")], ...STATUS.map((s) => [s, t("pgt.st." + s)])] })}</div>
@@ -79,7 +88,7 @@ function gambar() {
 function dariHash() { const h = decodeURIComponent(location.hash.slice(1)), b = BUKU.find(([k]) => h === k || h.startsWith(k + "-")); return b ? { k: b[0], n: h.slice(b[0].length + 1) } : null; }
 async function bukaPoin(n) {
   if (!n) return;
-  if (n === "grafik") { if (S.tab !== n) { S.tab = n; await buku(); } return; }
+  if (TAB.includes(n)) { if (S.tab !== n) { S.tab = n; await buku(); } return; }
   const d = await muat(kini).catch(() => null), i = d ? saring(d, []).findIndex((b) => b.k === n) : -1;
   if (i < 0) return;
   if (Math.floor(i / PER) + 1 !== S.hal) { S.hal = Math.floor(i / PER) + 1; await daftar(); }
@@ -94,7 +103,7 @@ isi.addEventListener("click", async (e) => {
     if (v.dataset.tab === S.tab) return;
     S.tab = v.dataset.tab;
     for (const x of isi.querySelectorAll("[data-tab]")) x.setAttribute("aria-pressed", String(x === v));
-    history.replaceState(null, "", "#" + kini + (S.tab === "grafik" ? "-grafik" : ""));
+    history.replaceState(null, "", "#" + kini + (TAB.includes(S.tab) ? "-" + S.tab : ""));
     nanti(tab); return;
   }
   const h = e.target.closest("[data-hal]");
@@ -102,15 +111,16 @@ isi.addEventListener("click", async (e) => {
   const b = e.target.closest("[data-k]"); if (!b || b.dataset.k === kini) return;
   kini = b.dataset.k; S = { ...KOSONG(), tab: S.tab }; // tetap di Grafik saat berganti buku
   for (const x of isi.querySelectorAll("[data-k]")) x.setAttribute("aria-pressed", String(x === b));
-  history.replaceState(null, "", "#" + kini + (S.tab === "grafik" ? "-grafik" : ""));
+  history.replaceState(null, "", "#" + kini + (TAB.includes(S.tab) ? "-" + S.tab : ""));
   nanti(async () => { await buku(); if (matchMedia("(max-width:899px)").matches) document.getElementById("pgBuku").scrollIntoView({ block: "start" }); });
 });
 // toggle tidak menggelembung: ditangkap di fase capture; grafik poin baru dihitung saat poinnya dibuka
 isi.addEventListener("toggle", (e) => { const g = e.target.open && e.target.querySelector?.(".pg-gr:empty"); if (g) pasangKartu(g); }, true);
+pasangPeriksa(isi);
 let jeda = 0;
 isi.addEventListener("input", (e) => { if (e.target.id !== "pgQ") return; S.q = e.target.value.trim(); S.hal = 1; clearTimeout(jeda); jeda = setTimeout(() => nanti(daftar), 180); });
 isi.addEventListener("change", (e) => { if (e.target.id === "pgT") S.tema = e.target.value; else if (e.target.id === "pgS") S.st = e.target.value; else return; S.hal = 1; nanti(daftar); });
-addEventListener("hashchange", async () => { const h = dariHash(); if (!h) return; if (h.k !== kini || S.q || S.tema || S.st || (S.tab === "grafik" && h.n !== "grafik")) { kini = h.k; S = KOSONG(); await gambar(); } bukaPoin(h.n); });
+addEventListener("hashchange", async () => { const h = dariHash(); if (!h) return; if (h.k !== kini || S.q || S.tema || S.st || (TAB.includes(S.tab) && h.n !== S.tab)) { kini = h.k; S = KOSONG(); await gambar(); } bukaPoin(h.n); });
 document.addEventListener("jm:bahasa", () => nanti(gambar));
 
 await mulaiHalaman();

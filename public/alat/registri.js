@@ -10,9 +10,10 @@ import { ALAT_USAHA } from "./usaha.js";
 import { ALAT_PERIKSA } from "./periksa.js";
 import { ALAT_LANJUTAN } from "./lanjutan.js";
 import { ALAT_LANJUTAN2 } from "./lanjutan2.js";
+import { ALAT_LANJUTAN3 } from "./lanjutan3.js";
 
 export const KELOMPOK = ["warga", "desa", "investor", "industri", "umum"];
-export const ALAT = [...ALAT_SURYA, ...ALAT_INVESTOR, ...ALAT_UMUM, ...ALAT_TEKNIS, ...ALAT_USAHA, ...ALAT_PERIKSA, ...ALAT_LANJUTAN, ...ALAT_LANJUTAN2].sort((a, b) => a.id.localeCompare(b.id));
+export const ALAT = [...ALAT_SURYA, ...ALAT_INVESTOR, ...ALAT_UMUM, ...ALAT_TEKNIS, ...ALAT_USAHA, ...ALAT_PERIKSA, ...ALAT_LANJUTAN, ...ALAT_LANJUTAN2, ...ALAT_LANJUTAN3].sort((a, b) => a.id.localeCompare(b.id));
 
 /** Nilai efektif: isian pengguna/URL bila sah, selain itu bawaan. Angka kosong = null (bukan 0). */
 export function nilaiMedan(alat, D, isian = {}) {
