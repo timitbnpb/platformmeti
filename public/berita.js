@@ -238,7 +238,7 @@ async function mulai() {
 
 (async () => {
   await mulaiHalaman();
-  ringkasPonsel({ per: 5, daftar: ".brt-daftar,.brt-dua,.brt-an-sorot,.brt-an-grid" });
+  ringkasPonsel({ buka: "#ex-peta", per: 5, daftar: ".brt-daftar,.brt-dua,.brt-an-sorot,.brt-an-grid" });
   document.getElementById("semua").innerHTML = exHtml({ id: "ex-semua", ikon: "berita", topik: t("brt.ex.semua.ey"), judulHtml: "", subHtml: esc(t("brt.ex.semua.sub")),
     isiHtml: `<div class="jm-tab" role="tablist" id="tab"></div><div class="jm-saring" id="saring"></div><div id="isi" role="tabpanel"></div>`, aksiHtml: " " });
   document.getElementById("isi").addEventListener("click", (e) => {

@@ -3,7 +3,7 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { muatData } from "../src/tanya.js";
-import { jawabHalaman, konteksHalaman, teksKonteks } from "../src/tanya_alat.js";
+import { jawabAlat, jawabHalaman, konteksHalaman, teksKonteks } from "../src/tanya_alat.js";
 import { jelaskan, deret } from "../public/inti/analisis_jelas.js";
 
 const PUB = new URL("../public/", import.meta.url);
@@ -27,6 +27,8 @@ test("pertanyaan contoh tiap halaman dijawab alat data, tanpa model", () => {
   const x = data.proyek.find((p) => !p.ragu), p = konteksHalaman({ jalur: "/p/" + x.id }, data);
   for (const q of ["Apa status proyek ini?", "Berapa kapasitas proyek ini?"]) assert.ok(jawabHalaman(data, q, "", p).jawaban.startsWith(x.nama), q);
   assert.ok(jawabHalaman(data, "Berapa proyek terlacak?", "", p));
+  for (const q of ["Berapa bauran energi terbarukan tahun ini?", "Berapa proyek terlacak saat ini?"]) assert.notEqual(jawabHalaman(data, q, "", p)?.alat, "halaman_proyek", q);
+  for (const q of ["Berapa kapasitas surya nasional?", "Berapa rasio elektrifikasi Indonesia?"]) assert.deepEqual(jawabHalaman(data, q, "", wil), jawabAlat(data, q, ""), q);
   const r = data.regulasi[0], kr = konteksHalaman({ jalur: "/regulasi", saringan: { id: r.id } }, data);
   for (const q of ["Apakah regulasi ini masih berlaku?", "Apa status regulasi ini?"]) assert.match(jawabHalaman(data, q, "", kr).jawaban, new RegExp(String(r.tahun)), q);
 });

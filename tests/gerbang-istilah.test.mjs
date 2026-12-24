@@ -31,7 +31,8 @@ const html = fs.readdirSync(PUB).filter((f) => f.endsWith(".html")).map((f) => {
   return [f, [s.replace(/<[^>]*>/g, "\n"), ...atribut].join("\n")];
 });
 
-for (const [nama, daftar] of [["id.json", id], ["HTML", html]]) {
+const kuadran = Object.entries(JSON.parse(baca("i18n/kuadran.json")).id ?? {}); // kamus halaman yang berdiri sendiri
+for (const [nama, daftar] of [["id.json", id], ["kuadran.json", kuadran], ["HTML", html]]) {
   test(`${nama}: tanpa "EBT" di luar nama resmi`, () => {
     assert.deepEqual(daftar.filter(([, v]) => EBT.test(bersih(v))).map(([k]) => k), [], 'pakai "energi terbarukan" ("terbarukan" bila sempit)');
   });

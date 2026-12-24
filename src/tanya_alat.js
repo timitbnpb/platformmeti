@@ -258,7 +258,8 @@ const INI = /\b(ini|di sini)\b/;
 /** Alat data dengan konteks halaman: entitas yang dibuka, lalu provinsi/teknologi halaman, lalu pertanyaan apa adanya. */
 export function jawabHalaman(data, q, sebelum, k) {
   if (!k) return jawabAlat(data, q, sebelum);
-  const t = rata(q), ini = INI.test(t);
+  const t = rata(q), ini = INI.test(t.replace(/\b(tahun|saat|bulan|hari|minggu|pekan|periode|kali|sampai|hingga) ini\b/g, " ")); // "tahun ini" bukan menunjuk halaman
+  if (/\b(nasional|indonesia|seluruh)\b/.test(t)) return jawabAlat(data, q, sebelum); // diminta tegas: jangan disempitkan ke provinsi halaman
   if (ini && k.proyek && !/\b(provinsi|daerah|wilayah) ini\b/.test(t)) return susun("halaman_proyek", [butirProyek(k.proyek)], ["Berapa proyek terlacak?", "Berapa bauran energi terbarukan?"]);
   if (ini && k.regulasi) return susun("halaman_regulasi", [butirReg(k.regulasi)], SARAN_REG);
   if ((k.prov || k.tek) && !cariWilayah(t, data.wilayah || []).kena.length) {

@@ -23,7 +23,8 @@ export function jelaskan(bentuk, h, { L, fmt, satuan, bukti }) {
   if (!butir.length) return [["jls.kosong", {}]];
   const urut = butir.toSorted((x, y) => y[1] - x[1]), [atas, bawah] = [urut[0], urut.at(-1)];
   const ukur = bentuk === "sebar" ? L(h.sumbu.y) : bentuk === "tabel" ? L(h.kolom[0].judul) : bentuk === "garis" ? L(h.seri[0].nama) : bentuk === "dumbbell" ? `${L(h.kepB)} - ${L(h.kepA)}` : "";
-  const s = satuan === "%" ? "%" : ` ${satuan}`, n = (v) => (bentuk === "sebar" || bentuk === "tabel" ? fmt(v) : fmt(v) + s);
+  const poin = L({ id: "poin persen", en: "percentage points", zh: "个百分点" }); // selisih dua persentase
+  const s = bentuk === "dumbbell" && satuan === "%" ? ` ${poin}` : satuan === "%" ? "%" : ` ${satuan}`, n = (v) => (bentuk === "sebar" || bentuk === "tabel" ? fmt(v) : fmt(v) + s);
   const out = [];
   if (ukur) out.push(["jls.ukur", { ukur }]);
   if (butir.length === 1) out.push(["jls.satu", { nama: atas[0], nilai: n(atas[1]) }]);
