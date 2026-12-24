@@ -9,7 +9,7 @@
     "html_handling": "auto-trailing-slash",
     "not_found_handling": "404-page",
     // Array: semua jalur lewat Worker (situs di balik login) kecuali yang berawalan "!" (publik, regex PUBLIK src/worker.js), dilayani langsung oleh assets.
-    "run_worker_first": ["/*", "!/fonts/*", "!/inti/*", "!/i18n/*", "!/a/*"]
+    "run_worker_first": ["/*", "!/fonts/*", "!/inti/*", "!/i18n/*"]
   },
   // Langkah terbit: public/ -> dist/ (gabung modul, nama bersidik, kamus per halaman). Sumber tetap public/.
   "build": { "command": "node scripts/mesin/bangun.mjs", "watch_dir": ["public"] },

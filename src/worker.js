@@ -305,6 +305,8 @@ async function halaman(req, env, url, akun) {
   // /sistem/<id> dan /kawasan/<id>: cangkang statis, <title> diisi dari potret; id tak dikenal = 404.
   if ((m = path.match(/^\/(sistem|kawasan)\/([a-z0-9_.-]{1,80})$/)) && (req.method === "GET" || req.method === "HEAD")) return halamanSistemKawasan(req, env, url, m[1], m[2]);
   const aset = await env.ASSETS.fetch(req);
+  // /a/* disimpan peramban setahun (_headers); saat versi berganti, berkas yang belum atau sudah tidak ada jangan ikut tersimpan sebagai 404
+  if (path.startsWith("/a/") && !aset.ok && aset.status !== 304) { const h = new Headers(aset.headers); h.set("Cache-Control", "no-store"); return new Response(aset.body, { status: aset.status, headers: h }); }
   // Data beralamat versi (?v= dipasang hasil terbit) tidak pernah berubah isi: simpan 30 hari di peramban ini saja; keluar akun membersihkannya (clear-site-data di /api/keluar).
   if (aset.ok && /^\/(data|geo)\//.test(path) && /^[0-9a-f]{10}$/.test(url.searchParams.get("v") || "")) { const r = new Response(aset.body, aset); r.headers.set("cache-control", "private, max-age=2592000, immutable"); return r; }
   return aset;

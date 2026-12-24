@@ -89,7 +89,7 @@ export async function pasangTapak(el, id) {
     return bingkai(A, { id: "tapak", ikon: "peta", topik: t("tp.tapak.ey"), judulHtml: esc(t("tp.tapak.j")), sumber: t("tp.tapak.sumber", { tanggal: A.tanggal(d.dibangun_pada) }),
       isiHtml: "<ul class=\"tp-tapak\">" + [
         barisHtml("jaringan", "gardu", () => (x.g ? jauhHtml(x.g) : esc(kosong)), x.g ? [x.g[2] ? `${x.g[2]} kV` : "", "OpenStreetMap", kir].filter(Boolean).join(", ") : sebab),
-        barisHtml("industri", "kawasan", () => (x.k ? `<a href="/kawasan-industri">${jauhHtml(x.k)}</a>` : esc(kosong)), x.k ? ["HKI, kek.go.id", kir].filter(Boolean).join(", ") : sebab),
+        barisHtml("industri", "kawasan", () => (x.k ? `<a href="/kawasan/${encodeURIComponent(x.k[2])}">${jauhHtml(x.k)}</a>` : esc(kosong)), x.k ? ["HKI, kek.go.id", kir].filter(Boolean).join(", ") : sebab),
         barisHtml("peringatan", "risiko", () => (x.r ? `${esc(angka(x.r[0]))} / 100` : esc(kosong)), x.r ? `${t("tp.risiko." + x.r[1])}, ${t("tp.hipotesis")}` : ""),
         barisHtml("petir", "potensi", () => (x.p ? `${esc(angka(x.p[0]))} MW` : esc(kosong)), x.p ? t("tp.tapak.potensi_ket", { tahun: x.p[1] }) : ""),
       ].join("") + "</ul>" });

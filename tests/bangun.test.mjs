@@ -26,6 +26,18 @@ test("modul berstatus tunggal: i18n, kepala, dan umum hanya ada di satu keluaran
 });
 test("halaman luring tetap memakai berkas asli yang disimpan service worker", () => {
   assert.doesNotMatch(readFileSync(join(dir, "offline.html"), "utf8"), /\/a\//);
+  assert.doesNotMatch(readFileSync(join(dir, "offline.js"), "utf8"), /\/a\/|\bfrom\s*["']|\bimport\s*["'(]/);   // satu berkas utuh, tanpa pecahan
+});
+test("kamus halaman memuat kunci skrip klasik yang disisipkan (direktori.js)", () => {
+  const s = readFileSync(join(dir, "direktori.html"), "utf8"), peta = JSON.parse(s.match(/data-kamus="([^"]+)"/)[1].replaceAll("&quot;", '"')).id;
+  const ada = Object.assign({}, ...peta.map((u) => JSON.parse(readFileSync(join(dir, u), "utf8"))));
+  for (const k of ["dir.til.sistem_data", "jm.pag.u.pakar", "so.ey"]) assert.ok(k in ada, k);
+});
+test("tiap modul sumber ikut digabung: modul mentah membawa salinan i18n dan umum kedua", () => {
+  const masuk = new Set([...h.luaran.values()].flatMap((v) => Object.keys(v.inputs))), pub = new URL("../public/", import.meta.url);
+  const semua = readdirSync(pub, { recursive: true }).filter((f) => /\.js$/.test(f) && !/^(vendor|data)\//.test(f)).filter((f) => /^\s*(import|export)\s/m.test(readFileSync(new URL(f, pub), "utf8")));
+  const LUAR_HALAMAN = new Set(["offline.js", "inti/anon.js", "inti/rekon_rumus.js", "inti/samar.js"]) /* tiga terakhir hanya dipakai Worker dan pipeline */;
+  assert.deepEqual(semua.filter((f) => !masuk.has("public/" + f) && !LUAR_HALAMAN.has(f)), []);
 });
 test("batas ukuran per halaman (byte sebelum dikompres)", () => {
   for (const r of h.ringkas) {

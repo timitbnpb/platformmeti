@@ -84,7 +84,7 @@ export function macetData({ macet, proyek, terpadu, risiko }) {
     luar: { buruk: burukTerpadu.length, adaCod: burukTerpadu.filter((b) => b.cod_rencana).length },
     baris: macet.baris.map((b) => ({ id: b.id, nama: b.nama, tek: b.teknologi, prov: b.provinsi, status: b.status, skor: b.skor, kelas: b.kelas, komponen: b.komponen })),
     bobot: macet.meta.bobot,
-    sumber: [sumber("Peringatan proyek macet METI (skor dan komponennya)", "/proyek-macet", tanggalData(macet)), sumber("Pelacak proyek terpadu (status terbaru)", "/proyek", tanggalData(terpadu))],
+    sumber: [sumber("Peringatan proyek macet METI (skor dan komponennya)", "/proyek#peringatan", tanggalData(macet)), sumber("Pelacak proyek terpadu (status terbaru)", "/proyek", tanggalData(terpadu))],
   };
 }
 

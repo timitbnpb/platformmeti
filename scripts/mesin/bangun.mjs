@@ -61,21 +61,36 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   const html = htmlSemua.map((p) => ({ p, isi: readFileSync(p, "utf8") }));
   const pintuHtml = new Set(html.flatMap(({ isi }) => [...isi.matchAll(/<script type="module" src="([^"?]+)"/g)].map((m) => m[1])));
   const pintu = new Set(pintuHtml);
-  for (const [, s] of teksJs) for (const m of s.matchAll(/(import\(\s*)?["'`](\/[\w/-]+\.js)(\?[^"'`]*)?["'`]/g)) if (teksJs.has(m[2]) && (!m[1] || m[3])) pintu.add(m[2]);
-  for (const j of teksJs.keys()) if (j.startsWith("/direktori/")) pintu.add(j);   // import(`/direktori/${m}.js`)
+  for (const [, s] of teksJs) for (const m of s.matchAll(/(\bimport\s*\(?\s*|\bfrom\s*)?["'`](\/[\w/-]+\.js)(\?[^"'`]*)?["'`]/g)) if (teksJs.has(m[2]) && (!m[1] || m[3])) pintu.add(m[2]);
+  // import(`/direktori/${m}.js`): semua berkas yang cocok polanya
+  const berawalan = (s) => [...s.matchAll(/["'](\/[\w/-]+[_/-])["']\s*\+\s*[\w.]+\s*\+\s*["']\.js/g)].flatMap(([, w]) => [...teksJs.keys()].filter((j) => j.startsWith(w) && /^[\w-]+\.js$/.test(j.slice(w.length))));   // "/gsj_" + d.k + ".js"
+  const berpola = (s) => [...berawalan(s), ...[...s.matchAll(/import\(`(\/[^`?]*\$\{[^`?]*\.js)[^`]*`\)/g)].flatMap(([, pola]) => {
+    const re = new RegExp("^" + pola.split(/\$\{[^}]*\}/).map((x) => x.replace(/[.*+?^$()|[\]\\]/g, "\\$&")).join("[\\w-]+") + "$");
+    return [...teksJs.keys()].filter((j) => re.test(j));
+  })];
+  for (const s of teksJs.values()) for (const j of berpola(s)) pintu.add(j);
   for (const j of sisip.keys()) for (const m of teksJs.get(j).matchAll(/import\(\s*["'`](\/[\w/-]+\.js)["'`]/g)) if (teksJs.has(m[1])) pintu.add(m[1]);   // skrip klasik tidak ikut digabung, jadi impornya harus ada sendiri
   for (const x of [...LUAR, ...sisip.keys()]) pintu.delete(x);
   pintu.delete("/tema.js");
 
+  /* Pintu yang dibuka dari dalam halaman berkepala menyebut kepala situs lebih dulu. Kepala sudah pasti termuat di sana, jadi tidak ada unduhan tambahan;
+     gunanya esbuild melihat semua modul kepala selalu dipakai bersama lalu menyatukannya dalam satu pecahan, bukan puluhan pecahan kecil. */
+  const KEPALA = "/inti/kepala.js", telusur = (awal, pola, h = new Set()) => { const antre = [...awal]; while (antre.length) { const j = antre.pop(); if (h.has(j) || !teksJs.has(j)) continue; h.add(j); for (const m of teksJs.get(j).matchAll(pola)) antre.push(m[1]); } return h; };
+  const STATIS = /\b(?:from|import)\s*["'](\/[\w/-]+\.js)["']/g, SEBUT = /["'`](\/[\w/-]+\.js)(?:\?[^"'`]*)?["'`]/g;
+  const isiKepala = telusur([KEPALA], STATIS), tanpaKepala = telusur([...pintuHtml].filter((j) => !telusur([j], STATIS).has(KEPALA)), SEBUT);
+  const berkepala = new Set([...pintu].filter((j) => !pintuHtml.has(j) && !isiKepala.has(j) && !tanpaKepala.has(j)));
   const hasil = await build({
     entryPoints: [...pintu].map((j) => ({ in: join(sumber, j), out: j.slice(1, -3) })),
     outdir: tujuan, allowOverwrite: true, bundle: true, splitting: true, format: "esm", minify: true, metafile: true, write: true, legalComments: "none",
     target: ["chrome120", "safari17", "firefox121"], chunkNames: "a/[name]-[hash]", publicPath: "/", logLevel: "error", absWorkingDir: AKAR,
     plugins: [{ name: "akar-situs", setup(b) {
       b.onResolve({ filter: /^\// }, (a) => (a.kind === "entry-point" ? null : /\?/.test(a.path) || /^\/vendor\//.test(a.path) ? { path: a.path, external: true } : { path: join(sumber, a.path) }));
-      b.onLoad({ filter: /\.js$/ }, (a) => ({ contents: gantiSisip(gantiCss(teksJs.get(jalur(a.path)) ?? readFileSync(a.path, "utf8"))), loader: "js" }));
+      b.onLoad({ filter: /\.js$/ }, (a) => ({ contents: (berkepala.has(jalur(a.path)) ? `import "${KEPALA}";` : "") + gantiSisip(gantiCss(teksJs.get(jalur(a.path)) ?? readFileSync(a.path, "utf8"))), loader: "js" }));
     } }],
   });
+  // halaman luring: satu berkas utuh, sebab service worker tidak menyimpan pecahan /a/*
+  await build({ entryPoints: [join(sumber, "offline.js")], outfile: join(tujuan, "offline.js"), allowOverwrite: true, bundle: true, format: "esm", minify: true, legalComments: "none", target: ["chrome120", "safari17", "firefox121"], logLevel: "error", absWorkingDir: AKAR,
+    plugins: [{ name: "akar-situs", setup(b) { b.onResolve({ filter: /^\// }, (a) => (a.kind === "entry-point" ? null : { path: join(sumber, a.path) })); } }] });
   const keluar = hasil.metafile.outputs, akarRel = (o) => "/" + resolve(AKAR, o).slice(tujuan.length + 1);
   const luaran = new Map(Object.entries(keluar).map(([o, v]) => [akarRel(o), { ...v, imports: v.imports.filter((i) => !i.external).map((i) => ({ ...i, path: i.path.startsWith("/") ? i.path : akarRel(i.path) })) }]));
   const pintuKe = new Map([...luaran].filter(([, v]) => v.entryPoint).map(([o, v]) => ["/" + resolve(AKAR, v.entryPoint).slice(sumber.length + 1), o]));
@@ -95,12 +110,13 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   const semua = new Set(Object.keys(kamus.id)), awalan = new Map();
   for (const k of semua) { const a = k.split(".")[0]; if (!awalan.has(a)) awalan.set(a, []); awalan.get(a).push(k); }
   const kunciSumber = new Map([...teksJs].map(([j, s]) => [j, kunciDipakai(s, semua, awalan)]));
-  const lanjutan = (j) => [...(teksJs.get(j) || "").matchAll(/["'`](\/[\w/-]+\.js)(?:\?[^"'`]*)?["'`]/g)].map((m) => m[1]).filter((x) => pintu.has(x));
+  const lanjutan = (j) => [...berpola(teksJs.get(j) || ""), ...[...(teksJs.get(j) || "").matchAll(/["'`](\/[\w/-]+\.js)(?:\?[^"'`]*)?["'`]/g)].map((m) => m[1])].filter((x) => pintu.has(x) || sisip.has(x));
   const palet = join(sumber, "data/cari/halaman.json"), kunciPalet = existsSync(palet) ? [...readFileSync(palet, "utf8").matchAll(/"k":"([^"]+)"/g)].map((m) => m[1]).filter((k) => semua.has(k)) : [];   // label palet cari ada di data, bukan di kode
   const kunciHal = html.map(({ p, isi }) => {
     const k = new Set([...kunciDipakai(isi, semua, awalan), ...kunciPalet]), lihat = new Set(), antre = [...isi.matchAll(/<script type="module" src="([^"?]+)"/g)].map((m) => m[1]);
     while (antre.length) {   // modul halaman, impor dinamisnya, dan modul yang alamatnya disebut di dalamnya
       const j = antre.pop(); if (lihat.has(j)) continue; lihat.add(j);
+      if (sisip.has(j)) { for (const x of kunciSumber.get(j) || []) k.add(x); antre.push(...lanjutan(j)); }   // skrip klasik tidak ada di keluaran esbuild
       for (const o of jangkau(pintuKe.get(j), true)) for (const masukan of Object.keys(luaran.get(o).inputs)) { const s = "/" + resolve(AKAR, masukan).slice(sumber.length + 1); for (const x of kunciSumber.get(s) || []) k.add(x); antre.push(...lanjutan(s)); }
     }
     return [p, k];

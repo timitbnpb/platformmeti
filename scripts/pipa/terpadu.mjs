@@ -29,7 +29,7 @@ export function tapak(p, t, { gardu, cakupan, kawasan, risiko, potensi }) {
   const asal = { lat, lng };
   if (titik(asal) && presisi && presisi !== 'provinsi') {
     if (cakupan.some(([s, w, n, e]) => lat >= s && lat <= n && lng >= w && lng <= e)) { const g = terdekat(asal, gardu); if (g) o.g = [g.x.nama, bulat(g.d), g.x.teg_kv ?? null]; }
-    const k = terdekat(asal, kawasan); if (k) o.k = [k.x.nama, bulat(k.d)];
+    const k = terdekat(asal, kawasan); if (k) o.k = [k.x.nama, bulat(k.d), k.x.id];
   }
   const r = risiko.get(p.id); if (Number.isFinite(r?.skor)) o.r = [r.skor, r.kelas];
   const pt = potensi.get(t?.prov_kode)?.[POTENSI[p.teknologi]];

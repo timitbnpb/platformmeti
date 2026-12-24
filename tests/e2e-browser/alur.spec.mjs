@@ -19,9 +19,13 @@ async function masukApi(page, surel) {
 }
 const setuju = (page) => page.locator("#setuju").check();
 
-test("1. tamu ke / dialihkan ke /masuk?ke=%2F", async ({ page }) => {
-  await page.goto("/");
-  await expect(page).toHaveURL(/\/masuk\?ke=%2F$/);
+test("1. tamu: beranda ringkas terbuka (E-02), halaman isi dialihkan ke /masuk?ke=", async ({ page }) => {
+  const r = await page.goto("/");
+  expect(r.status()).toBe(200);
+  await expect(page).toHaveURL(/\/$/);
+  await expect(page.locator('a[href^="/masuk"]').first()).toBeVisible();
+  await page.goto("/proyek");
+  await expect(page).toHaveURL(/\/masuk\?ke=%2Fproyek$/);
   await expect(page.locator("#form")).toBeVisible();
 });
 
@@ -216,4 +220,17 @@ test("INP kasar: klik tab dan paginasi memberi respons terlihat < 200 ms", async
   console.log(`INP-kasar tab=${tab.toFixed(1)}ms paginasi=${hal.toFixed(1)}ms (batas 200)`);
   expect(tab).toBeLessThan(200);
   expect(hal).toBeLessThan(200);
+});
+
+test("jangkar di dalam tab gabungan tidak melempar ke tab pertama", async ({ page }) => {
+  await masukApi(page, SUPER);
+  await page.goto("/data");
+  await page.locator("#tab-rekonsiliasi").click();
+  await expect(page.locator("#tab-rekonsiliasi")).toHaveAttribute("aria-selected", "true");
+  const panel = page.locator("#pnRekon");
+  await expect.poll(() => panel.locator("[id]").count()).toBeGreaterThan(1);
+  const id = await panel.locator("[id]").last().getAttribute("id");
+  await page.evaluate((x) => { location.hash = x; }, id);
+  await page.waitForTimeout(300);
+  await expect(page.locator("#tab-rekonsiliasi")).toHaveAttribute("aria-selected", "true");
 });

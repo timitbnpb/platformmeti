@@ -57,7 +57,7 @@ test("dengan sesi: terpasang, cache hanya kerangka, offline, pembaruan tanpa ses
   // offline: navigasi gagal jatuh ke halaman offline
   await context.setOffline(true);
   await page.goto("/regulasi");
-  await expect(page.locator("#judul")).toHaveText("Kamu sedang offline");
+  await expect(page.locator("#judul")).toHaveText("Anda sedang offline");
   await expect(page.locator("#ofKta")).toBeHidden();
 
   // sambungan kembali: halaman offline memuat ulang sendiri ke tujuan semula

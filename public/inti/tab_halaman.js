@@ -9,6 +9,13 @@ export const pasangSekali = (jalur, id, saya) => {
   return () => (janji ??= import(jalur).then((m) => m.pasang(document.getElementById(id), saya)));
 };
 
+/** Hash menunjuk elemen di panel yang sedang tampil? Bila ya, tab tidak boleh berganti. */
+export const jangkarDalam = (el, tab, hash) => {
+  const d = tab.find((x) => x.k === el.querySelector('[aria-selected="true"]')?.dataset.tab), id = decodeURIComponent(hash.slice(1));
+  const sasaran = id && document.getElementById(id), panel = d && document.getElementById(d.panel);
+  return !!(sasaran && panel && panel !== sasaran && panel.contains(sasaran));
+};
+
 /** tab: [{ k, hash?, ikon, teks (kunci i18n), panel (id elemen), muat: () => Promise, cocok?: (hash) => boolean }]. Mengembalikan { buka(k) }. */
 export function tabHalaman(wadah, { label, tab }) {
   const el = typeof wadah === "string" ? document.getElementById(wadah) : wadah;
@@ -16,7 +23,7 @@ export function tabHalaman(wadah, { label, tab }) {
   el.setAttribute("role", "tablist");
   el.setAttribute("aria-label", t(label));
   el.setAttribute("data-i18n-attr", "aria-label:" + label);
-  el.innerHTML = tab.map((d) => `<button type="button" role="tab" id="tab-${d.k}" data-tab="${d.k}" aria-selected="false" tabindex="-1">${ikon(d.ikon, 18)}<span data-i18n="${d.teks}">${esc(t(d.teks))}</span></button>`).join("");
+  el.innerHTML = tab.map((d) => `<button type="button" role="tab" id="tab-${d.k}" data-tab="${d.k}" aria-controls="${esc(d.panel)}" aria-selected="false" tabindex="-1">${ikon(d.ikon, 18)}<span data-i18n="${d.teks}">${esc(t(d.teks))}</span></button>`).join("");
   const dariHash = () => {
     const h = location.hash;
     const q = new URLSearchParams(location.search).get("tab");
@@ -28,6 +35,7 @@ export function tabHalaman(wadah, { label, tab }) {
     document.title = d === tab[0] ? judul : `${t(d.teks)} | ${judul}`;
     for (const b of el.querySelectorAll("[role=tab]")) { const on = b.dataset.tab === d.k; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; } // chrome urgent
     for (const x of tab) { const p = document.getElementById(x.panel); if (p) p.hidden = x.panel !== d.panel; }
+    const pn = document.getElementById(d.panel); if (pn) { pn.setAttribute("role", "tabpanel"); pn.setAttribute("aria-labelledby", "tab-" + d.k); }
     return new Promise((selesai) => nanti(async () => {
       try { await d.muat(); } catch { const p = document.getElementById(d.panel); if (p && !p.firstElementChild) p.innerHTML = galatHtml("layanan"); }
       dispatchEvent(new Event("resize")); // peta yang dibuat saat panel tersembunyi menyesuaikan ukuran
@@ -48,7 +56,10 @@ export function tabHalaman(wadah, { label, tab }) {
     const b = el.querySelectorAll("[role=tab]")[(i + s + tab.length) % tab.length];
     b.focus(); b.click();
   });
-  addEventListener("hashchange", () => buka(dariHash().k));
+  addEventListener("hashchange", () => {
+    if (jangkarDalam(el, tab, location.hash)) return; // jangkar di dalam panel yang sedang terbuka: peramban yang menggulir
+    buka(dariHash().k);
+  });
   buka(dariHash().k);
   return { buka };
 }

@@ -88,6 +88,19 @@ export const KOREKSI_LOKASI = {
   gem_hydropower_L100000602128: { prov: 'Sulawesi Selatan', prov_kode: '73' },
   pj_0158: { lat: -2.6667 },
 };
+/** Profil dan peta /proyek memakai titik yang sama dengan daftar terpadu: titik yang ditolak atau dikoreksi disalin ke proyek.json,
+    titik sumbernya disimpan di lokasi.titik_asli supaya bangun ulang tetap membaca masukan yang sama. Mengembalikan jumlah baris berubah. */
+export function samakanTitik(baris, d) {
+  const per = new Map(d.baris.map((r) => [r.id, r])), ubah = new Set([...d.titik_ditolak.map((x) => x.id), ...TITIK_KEMBAR, ...Object.keys(KOREKSI_LOKASI)]);
+  let n = 0;
+  for (const p of baris) {
+    const r = ubah.has(p.id) && per.get(p.id), L = p.lokasi;
+    if (!r || !L || r.lat == null || (L.lat === r.lat && L.lng === r.lng)) continue;
+    L.titik_asli ??= { lat: L.lat, lng: L.lng, presisi: L.presisi };
+    Object.assign(L, { lat: r.lat, lng: r.lng, presisi: r.presisi }); n++;
+  }
+  return n;
+}
 /** Lebur b ke a: isian kosong diisi, status GEM atau berita menang atas status ensiklopedia. */
 function leburKembar(a, b) {
   if (['gem', 'berita'].includes(b.status_sumber.jenis) && !['gem', 'berita'].includes(a.status_sumber.jenis)) { a.status = b.status; a.status_sumber = b.status_sumber; }
@@ -117,7 +130,7 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
   for (const p of proyek.baris) {
     if (!p.teknologi || p.asal === 'worldbank') { tolak++; continue; }   // program pinjaman multilateral bukan proyek berkapasitas
     const s0 = (p.status || [])[0] || {}, sumber = (p.sumber || []).find((s) => s.id === s0.sumber_id) || (p.sumber || [])[0] || {};
-    const loc = p.lokasi || {}, pv = provDari(loc.provinsi);
+    const loc = { ...p.lokasi, ...p.lokasi?.titik_asli }, pv = provDari(loc.provinsi);
     const r = {
       id: p.id, profil: true, nama: p.nama, tek: p.teknologi, status: STATUS.includes(s0.nilai) ? s0.nilai : 'tidak-diketahui',
       status_sumber: { jenis: sumber.jenis || 'proyek', tanggal: sumber.tanggal || '', url: sumber.url || '' },
@@ -282,6 +295,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const tanggal = (process.argv.find((a) => a.startsWith('--tanggal=')) || '--tanggal=' + new Date().toISOString().slice(0, 10)).slice(10);
   const d = bangun({ proyek: J('public/data/proyek.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
   fs.writeFileSync('public/data/proyek_terpadu.json', JSON.stringify(d));
+  const P = J('public/data/proyek.json');
+  if (samakanTitik(P.baris, d)) fs.writeFileSync('public/data/proyek.json', JSON.stringify(P));
   // wilayah.json dibangun potret.mjs sebelum berkas ini: daftar dan jumlah proyek disamakan dengan agregat kanonik
   if (fs.existsSync('public/data/wilayah.json')) {
     const w = J('public/data/wilayah.json'), teks = fs.readFileSync('public/data/wilayah.json', 'utf8');

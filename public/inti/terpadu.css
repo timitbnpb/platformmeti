@@ -6,6 +6,7 @@
 .tp-kartu li{flex-direction:column}
 .tp-kartu li a{min-height:44px;display:flex;align-items:center}
 .tp-kartu small,.tp-tapak small,.tp-rapor small{display:block;color:var(--ink2)}
+.tp-tapak a,.tp-waktu a{display:inline-flex;align-items:center;min-height:44px}
 .tp-tapak b{display:block;overflow-wrap:anywhere}
 .tp-ik{color:var(--brand2)}
 .tp-alasan{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}

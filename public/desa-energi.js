@@ -97,7 +97,7 @@ function bagKoperasi() {
 function bagPembiayaan() {
   $("s-biaya").innerHTML = seksi({
     id: "pembiayaan", ik: "kartu", topik: tt("biaya.topik"), judul: tt("biaya.judul", { n: d.pembiayaan.length }), turunan: false, sub: tt("biaya.sub"), csv: true,
-    isi: `${narasi(tt("biaya.narasi"))}<div id="t-biaya"></div>${catatan(L(d.celah_pembiayaan))}${sumber([{ sumber: tt("sumber.pendanaan"), url: "/pendanaan", tanggal: d.dibangun_pada, tahun: 2026 }, { sumber: dok("uu25").nama, halaman: "Pasal 41", url: dok("uu25").url, tanggal: d.dibangun_pada }])}`,
+    isi: `${narasi(tt("biaya.narasi"))}<div id="t-biaya"></div>${catatan(L(d.celah_pembiayaan))}${sumber([{ sumber: tt("sumber.pendanaan"), url: "/investasi#pembiayaan", tanggal: d.dibangun_pada, tahun: 2026 }, { sumber: dok("uu25").nama, halaman: "Pasal 41", url: dok("uu25").url, tanggal: d.dibangun_pada }])}`,
   });
   tabel($("t-biaya"), { baris: d.pembiayaan, per: 8, urut: { k: "nama", arah: 1 }, label: tt("biaya.topik"), kolom: [
     { k: "nama", label: tt("tabel.skema"), v: (p) => p.nama, f: (p) => tautan(p.url, p.nama) },

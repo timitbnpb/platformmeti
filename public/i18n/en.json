@@ -22035,5 +22035,6 @@
  "pp.k.lisensi": "Licence",
  "rk.buka": "Show content",
  "rk.tutup": "Hide content",
- "cari.jawab.n_saja": "{n} projects"
+ "cari.jawab.n_saja": "{n} projects",
+ "kdt.alasan.potongan": "Slices of a full file already listed"
 }
