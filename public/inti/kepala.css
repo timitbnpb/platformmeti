@@ -45,6 +45,7 @@ dialog.jm-cari::backdrop{background:color-mix(in srgb,var(--ink) 45%,transparent
 .jm-cari-chips{display:grid;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));gap:8px;padding:2px 16px 12px;border-bottom:1px solid var(--line)}
 .jm-cari:not(.jm-cari-ada) .jm-cari-chips{display:none}
 .jm-cari-chip[hidden]{display:none}
+@media (max-width:639px){.jm-cari-chips{display:flex;overflow-x:auto;flex:none;scrollbar-width:thin}.jm-cari-chips .jm-cari-chip{flex:none;min-height:var(--target);white-space:nowrap}}
 .jm-cari-chip{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:34px;padding:0 12px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--surface);color:var(--ink2);font:600 var(--t-tombol)/1 var(--font);cursor:pointer;transition:background .12s,border-color .12s,color .12s}
 .jm-cari-chip:hover{border-color:var(--accent);color:var(--ink)}
 .jm-cari .jm-cari-chip .jm-ik{color:inherit}
@@ -77,6 +78,42 @@ dialog.jm-cari::backdrop{background:color-mix(in srgb,var(--ink) 45%,transparent
 .jm-cari-pintas a:hover{border-color:var(--accent);background:var(--soft-hijau)}.jm-cari-pintas .jm-ik{color:var(--accent);flex:none}
 .jm-cari-contoh{display:flex;flex-wrap:wrap;gap:8px;padding:0 10px}
 .jm-cari-contoh button{min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);color:var(--ink);font:500 var(--t-tombol)/1 var(--font);cursor:pointer}
+/* jawaban angka, riwayat, keadaan kosong, pintasan papan ketik */
+.jm-jawab{display:grid;gap:4px;margin:0 0 12px;padding:14px 16px;border:1px solid var(--accent);border-radius:var(--r-lg);background:var(--soft-biru);text-align:left}
+.jm-jawab[hidden]{display:none}
+.jm-jawab p{margin:0;overflow-wrap:anywhere}
+.jm-jawab-judul{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:700 var(--t-tombol)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.jm-jawab-judul .jm-ik{color:var(--accent)}
+.jm-jawab-nilai{font:800 var(--t-h2)/var(--lh-judul) var(--font);color:var(--ink)}
+.jm-jawab-ket,.jm-jawab-sumber{font:400 var(--t-tombol)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.jm-jawab-sumber a{display:inline;color:var(--accent)}
+.jm-jawab-buka{display:inline-flex;align-items:center;gap:6px;justify-self:start;min-height:var(--target);font:600 var(--t-tombol)/1 var(--font);color:var(--accent)}
+.jm-cari-riwayat{display:flex;align-items:center;gap:4px}
+.jm-cari-riwayat .jm-cari-lalu{flex:1;min-width:0;min-height:var(--target)}
+.jm-cari-riwayat .jm-cari-lalu span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.jm-cari-buang{flex:none;display:inline-flex;align-items:center;justify-content:center;width:var(--target);height:var(--target);border:0;border-radius:var(--r-sm);background:none;color:var(--ink2);cursor:pointer}
+.jm-cari-buang:hover{background:var(--soft-hijau);color:var(--ink)}
+.jm-cari-kosong{display:grid;gap:12px;padding-bottom:8px}
+.jm-cari-kosong .jm-cari-info{padding:24px 16px 4px}
+.jm-cari-lanjut{justify-content:center}
+.jm-cari-butuh{display:grid;gap:10px;padding:0 10px}
+.jm-cari-butuh[hidden]{display:none}
+.jm-cari-butuh label{display:grid;gap:6px;font:600 var(--t-tombol)/var(--lh-rapat) var(--font)}
+.jm-cari-butuh .jm-tbl{justify-self:start}
+.jm-cari-pintasan{display:none}
+.jm-cari-bawah{display:flex;flex:none;border-top:1px solid var(--line)}
+.jm-cari-bawah[hidden]{display:none}
+.jm-cari-bawah .jm-cari-penuh{flex:1;border-top:0}
+@media (hover:hover) and (pointer:fine){.jm-cari-pintasan{display:flex;align-items:center;gap:8px;min-height:var(--target);padding:0 16px;border:0;border-left:1px solid var(--line);background:none;color:var(--accent);font:600 var(--t-kecil)/1 var(--font);cursor:pointer}}
+dialog.jm-pintasan{width:min(440px,calc(100vw - 24px));max-height:calc(100dvh - 40px);overflow-y:auto;padding:16px 20px;border:1px solid var(--line);border-radius:var(--r-lg);background:var(--card);color:var(--ink);font-family:var(--font);box-shadow:var(--shadow-lg)}
+dialog.jm-pintasan::backdrop{background:color-mix(in srgb,var(--ink) 45%,transparent)}
+.jm-pintasan-atas{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.jm-pintasan h2{margin:0;font:700 var(--t-h2)/var(--lh-judul) var(--font)}
+.jm-pintasan dl{display:grid;gap:8px;margin:12px 0}
+.jm-pintasan dl div{display:flex;align-items:center;gap:12px}
+.jm-pintasan dt{display:flex;gap:4px;min-width:84px}.jm-pintasan dd{margin:0}
+.jm-pintasan kbd{display:inline-block;min-width:24px;padding:2px 7px;border:1px solid var(--line);border-radius:6px;background:var(--surface);text-align:center;font:600 var(--t-kecil)/1.5 var(--font)}
+.jm-pintasan-saklar{display:flex;align-items:center;gap:10px;min-height:var(--target);cursor:pointer}
 .jm-cari-saran{align-items:center;padding-block:8px 4px}.jm-cari-saran-l{font:700 var(--t-kecil)/1 var(--font);color:var(--ink2);margin-inline-end:4px}
 .jm-cari-contoh button:hover{border-color:var(--accent);color:var(--accent)}
 .jm-cari-kaki{display:flex;align-items:center;gap:16px;padding:10px 16px;border-top:1px solid var(--line);background:var(--surface);color:var(--ink2);font:500 var(--t-kecil)/1 var(--font)}

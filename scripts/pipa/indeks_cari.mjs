@@ -2,6 +2,8 @@
    Butir ringkas: j judul, s sub, u tautan, x teks cari tambahan (alias, singkatan, nomor), b tingkat bukti, e=1 tautan luar,
    l=1 logo organisasi, p kode lambang provinsi, t teknologi, st status, k kunci i18n (halaman). Normalisasi + peringkat ada di public/inti/cari_rumus.js.
    Pakai: node scripts/pipa/indeks_cari.mjs   (hukum: public/data/hukum/katalog.json dipakai bila ada) */
+import { SEMUA, kodeHal } from "../../public/inti/peta_situs.js";
+import { ALAT } from "../../public/alat/registri.js";
 import { rumahTek, rumahTopik } from "../../public/inti/rumah_tek.js";
 import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, unlinkSync } from "node:fs";
 import { join } from "node:path";
@@ -16,12 +18,13 @@ const b = (j, s, u, x, o = {}) => bersih({ j: String(j ?? "").trim(), s, u, x: A
 const tanggalPendek = (t) => String(t || "").slice(0, 10);
 
 // halaman situs: judul dari kamus (kunci disimpan, klien memakai t(k) agar mengikuti bahasa)
-const HALAMAN = [["/", "nav.beranda"], ["/insight", "nav.insight_ringkasan"], ["/rantai-global?tab=tkdn", "nav.rantai"], ["/rantai-global", "rg3.nav"], ["/lelang", "lel.nav"], ["/baterai-ev", "bev.nav"], ["/jaringan", "jr.nav"], ["/bioenergi", "bn.nav"], ["/surya", "sur.nav"], ["/hidrogen", "h2.nav"], ["/transisi-pltu", "tpl.nav"], ["/panas-bumi", "pbm.nav"], ["/gas", "gsj.nav"], ["/nuklir", "nkl.nav"], ["/sampah-energi", "swe.nav"], ["/angin", "ang.nav"], ["/hidro", "hdr.nav"], ["/asean", "nav.asean"], ["/jejaring", "nav.jejaring"], ["/metode", "nav.sub.metode"],
+const HALAMAN = [["/", "nav.beranda"], ["/insight", "nav.insight_ringkasan"], ["/rantai-global?tab=tkdn", "nav.rantai"], ["/rantai-global", "rg3.nav"], ["/lelang", "lel.nav"], ["/baterai-ev", "bev.nav"], ["/jaringan", "jr.nav"], ["/bioenergi", "bn.nav"], ["/surya", "sur.nav"], ["/hidrogen", "h2.nav"], ["/transisi-pltu", "tpl.nav"], ["/panas-bumi", "pbm.nav"], ["/gas", "gsj.nav"], ["/nuklir", "nkl.nav"], ["/sampah-energi", "swe.nav"], ["/angin", "ang.nav"], ["/hidro", "hdr.nav"], ["/banding?tab=asean", "nav.asean", "asean"], ["/jejaring", "nav.jejaring"], ["/metode", "nav.sub.metode"],
   ["/proyek", "nav.proyek"], ["/produk-meti", "n7.produk", "produk METI masukan roadmap siaran sikap profil"], ["/wilayah", "nav.wilayah"], ["/regulasi", "nav.regulasi"], ["/berita", "nav.berita"], ["/kalender", "nav.kalender"], ["/tentang", "nav.tentang"],
   ["/pustaka", "nav.pustaka"], ["/program", "nav.program"], ["/topik", "nav.topik"], ["/investasi#peluang", "nav.peluang", "peluang"], ["/investasi#model", "nav.model_keuangan", "model keuangan"], ["/investasi#harga-komponen", "hk2.nav", "harga komponen"], ["/cek-lokasi#kawasan-hijau", "lh2.nav", "lokasi hijau"], ["/indeks", "nav.indeks"], ["/target#strategi", "nav.strategi"],
-  ["/direktori", "nav.direktori"], ["/target#transisi", "nav.transisi"], ["/pelacak", "nav.pelacak"], ["/kuadran", "nav.kuadran"], ["/target#rapor", "nav.rapor"], ["/kerja", "nav.kerja"],
+  ["/direktori", "nav.direktori"], ["/target#transisi", "nav.transisi"], ["/teknologi?tab=pelacak", "nav.pelacak", "pelacak"], ["/sektor?tab=kuadran", "nav.kuadran", "kuadran"], ["/target#rapor", "nav.rapor"], ["/kerja", "nav.kerja"],
   ["/radar", "nav.radar"], ["/investasi", "iv.nav"], ["/investasi#biaya", "nav.biaya_listrik", "biaya listrik"], ["/investasi#pembiayaan", "nav.keuangan_hijau", "keuangan hijau"], ["/pasar-listrik-hijau", "nav.pasar_hijau"], ["/dokumen-data", "nav.dokumen_data"],
-  ["/investasi#hitung", "nav.kelayakan", "kelayakan"], ["/cari", "cari.judul"]];
+  ["/investasi#hitung", "nav.kelayakan", "kelayakan"], ["/cari", "cari.judul"],
+  ["/perizinan?tab=izin", "ps.h.izin-kontrak", "izin kontrak"], ["/indeks?tab=keyakinan", "ps.h.indeks-keyakinan", "indeks keyakinan"], ["/data?tab=lembar", "ps.h.lembar", "lembar fakta"], ["/data?tab=rekonsiliasi", "ps.h.rekonsiliasi", "rekonsiliasi"]];
 
 // halaman yang bukan tujuan pencarian: akun, detail berparameter, kerangka
 const TANPA_CARI = /^(index|404|masuk|aktivasi|ganti-sandi|daftar|admin|langganan|kta|kta_v|portal|profil-saya|diikuti|event_detail|video_detail|siaran-pers-rinci|o|p|cari)$/;
@@ -64,7 +67,7 @@ export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PU
       const jb = ui.bab?.[no]?.j?.id;
       if (jb) tambah("topik", b(jb, nm, url(no), [bb.tipe], { b: "kajian" }));
       for (const q of bb.butir || []) {
-        if (bb.tipe === "faq" && q.t?.id) tambah("topik", b(q.t.id, `${nm}, FAQ`, url(no), [q.j?.id], { b: "kajian" }));
+        if (bb.tipe === "faq" && q.t?.id) tambah("topik", b(q.t.id, `${nm}, FAQ`, url(no), [q.j?.id?.replace(/ ?\(ANTARA[^)]*\)/g, "")], { b: "kajian" }));
         else if (bb.tipe === "glosarium" && q.istilah?.id) tambah("topik", b(q.istilah.id, `${nm}, glosarium`, url(no), [q.arti?.id], { b: "kajian" }));
       }
     }
@@ -100,14 +103,27 @@ export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PU
   pasok(data("global/pemasok_wte"), "wte", (r) => ({ sub: (r.teknologi || []).join("/"), tab: "wte", x: r.komponen }));
 
   for (const [href, k, kata] of HALAMAN) tambah("halaman", b(id[k] || href, "", href, kata ?? href.slice(1), { k }));
-  // halaman/modul baru: pindai public/*.html, judul dari <title> (tanpa akhiran situs); yang sudah ada di daftar atas dilewati
   const ada = new Set(HALAMAN.map(([h]) => h));
+  // halaman dari peta situs (label sama dengan menu)
+  for (const h of SEMUA) {
+    const k = "ps.h." + kodeHal(h.jalur);
+    if (ada.has(h.jalur) || TANPA_CARI.test(h.jalur.slice(1) || "index") || !id[k]) continue;
+    ada.add(h.jalur); tambah("halaman", b(id[k], "", h.jalur, h.jalur.slice(1).replace(/-/g, " "), { k }));
+  }
+  // halaman/modul baru: pindai public/*.html, judul dari <title> (tanpa akhiran situs); yang sudah ada di daftar atas dilewati
   for (const f of readdirSync(PUB).filter((n) => n.endsWith(".html") && !n.startsWith("_"))) {
     const slug = f.replace(/\.html$/, ""), href = "/" + slug;
     if (ada.has(href) || TANPA_CARI.test(slug)) continue;
     const ttl = readFileSync(join(PUB, f), "utf8").match(/<title[^>]*>([^<]+)<\/title>/)?.[1]?.replace(/\s*\|\s*Direktori METI\s*$/, "").trim();
     if (ttl) tambah("halaman", b(ttl, "", href, slug.replace(/-/g, " ")));
   }
+
+  // analisis (Ruang analisis), alat hitung (/alat), dan angka kunci
+  for (const f of ["ruang_analisis", "ruang_analisis_daerah", "ruang_analisis_ekosistem", "ruang_analisis_investor"]) for (const a of baris(data(f)))
+    tambah("analisis", b(a.judul.id, a.tanya?.id, "/ruang-analisis?a=" + encodeURIComponent(a.id), [a.judul.en, a.tanya?.en, a.grup], { n: { en: a.judul.en, zh: a.judul.zh }, b: a.bukti }));
+  for (const a of ALAT) tambah("alat", b(id[`alat.${a.id}.judul`], id[`alat.${a.id}.ringkas`], "/alat?a=" + a.id, ["alat hitung kalkulator", a.id], { k: `alat.${a.id}.judul` }));
+  for (const a of data("angka_kunci")?.angka || []) if (a.nilai != null)
+    tambah("angka", b(a.nama.id, `${a.nilai.toLocaleString("id-ID")} ${a.satuan} (${a.tahun})`, a.dipakai_di?.[0] || "/insight", [a.nama.en, a.definisi?.id], { n: { en: a.nama.en, zh: a.nama.zh }, b: a.tingkat_bukti }));
 
   // istilah nasional (G5): nama, alias, arti
   for (const i of data("istilah")?.istilah || []) tambah("istilah", b(i.nama, i.arti?.id ? String(i.arti.id).slice(0, 90) : "", "/panduan#istilah-" + encodeURIComponent(i.id), [i.panjang, ...(i.alias || []), i.arti?.id, i.arti?.en], { b: i.resmi ? "resmi" : "" }));

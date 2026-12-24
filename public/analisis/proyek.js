@@ -5,6 +5,7 @@ const sel = (m, baris, kolom) => baris.flatMap((b) => kolom.map((k) => ({ label:
 export const hitung = {
   "status-teknologi": (d, p = {}) => {
     const b = d["proyek_terpadu.json"].baris.filter((x) => !p.provinsi || x.prov_kode === p.provinsi);
+    if (!b.some((x) => x.mw > 0)) return { baris: [], ringkas: { nilai: null } }; // tanpa data MW: belum ada data, bukan 0%
     const m = silang(b, (x) => x.tek, (x) => x.status, (x) => x.mw);
     const tek = [...m.keys()].toSorted((a, z) => jumlah(Object.values(m.get(z))) - jumlah(Object.values(m.get(a)))).map((k) => [k, nama(TEK, k)]);
     const st = ["rencana", "izin", "konstruksi", "beroperasi", "ditunda", "dibatalkan"].map((k) => [k, STATUS[k]]);

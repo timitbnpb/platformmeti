@@ -17,6 +17,9 @@ const titikHtml = (x, y, r, kelas, tip) => `<circle cx="${pxHtml(x)}" cy="${pxHt
 const garisHtml = (x1, y1, x2, y2, kelas) => `<line x1="${pxHtml(x1)}" y1="${pxHtml(y1)}" x2="${pxHtml(x2)}" y2="${pxHtml(y2)}" class="${esc(kelas)}"/>`;
 const svgHtml = (W, H, isiHtml, label) => `<svg class="jm-gf an-gf" viewBox="0 0 ${Number(W)} ${Number(H)}" width="${Number(W)}" height="${Number(H)}" role="img" aria-label="${esc(label)}">${isiHtml()}</svg>`;
 const legendaHtml = (seri) => `<ul class="an-legenda">${seri.map((s, i) => `<li><svg width="12" height="12" aria-hidden="true"><rect class="an-s${Number(i % 7)}" width="12" height="12" rx="3"/></svg>${esc(L(s.nama))}</li>`).join("")}</ul>`;
+/* Label sumbu X di tengah titiknya, tetapi tidak keluar dari tepi grafik. */
+const labelX = (cx, y, s, W) => { const w = (s.length * W1) / 2; return teksHtml(Math.max(w, Math.min(cx, W - w)), y, s, "jm-gf-t2", "middle"); };
+const selangLabel = (rows, slot) => Math.max(1, Math.ceil((Math.max(...rows.map((r) => L(r.label).length)) * W1 + 8) / slot));
 /* Skala "bulat" untuk sumbu. */
 const atap = (v) => { if (!(v > 0)) return 1; const p = 10 ** Math.floor(Math.log10(v)); return [1, 2, 2.5, 5, 10].find((k) => k * p >= v) * p; };
 const ringkasAngka = (v) => angka(v, { desimal: Math.abs(v) < 10 && v % 1 ? 1 : 0 });
@@ -46,7 +49,7 @@ function batang(h, o) {
 function kolom(h, o, tumpuk) {
   const rows = h.baris, seri = tumpuk ? h.seri : [{ k: "v", nama: o.satuan }], W = o.lebar, kiri = 48, atas = 8, tinggi = o.ringkas ? 180 : 280;
   const total = (r) => seri.reduce((a, x) => a + (r[x.k] || 0), 0), maks = atap(Math.max(...rows.map(total)));
-  const slot = (W - kiri) / rows.length, bw = Math.min(46, slot * 0.68), lompat = Math.max(1, Math.ceil((Math.max(...rows.map((r) => L(r.label).length)) * W1 + 8) / slot));
+  const slot = (W - kiri) / rows.length, bw = Math.min(46, slot * 0.68), lompat = selangLabel(rows, slot);
   let s = sumbuY(W, kiri, atas, tinggi, maks);
   rows.forEach((r, i) => {
     const cx = kiri + slot * i + slot / 2; let y = atas + tinggi;
@@ -55,7 +58,7 @@ function kolom(h, o, tumpuk) {
       const hh = (v / maks) * tinggi; y -= hh;
       s += kotakHtml(cx - bw / 2, y, bw, hh, tumpuk ? `an-s${k % 7}` : "an-b", `${L(r.label)}: ${tumpuk ? L(x.nama) + " " : ""}${nf(v, o.d)} ${o.satuan}`);
     });
-    if ((rows.length - 1 - i) % lompat === 0) s += teksHtml(cx, atas + tinggi + 18, L(r.label), "jm-gf-t2", "middle");
+    if ((rows.length - 1 - i) % lompat === 0) s += labelX(cx, atas + tinggi + 18, L(r.label), W);
   });
   return svgHtml(W, atas + tinggi + 26, () => s, o.judul) + (tumpuk ? legendaHtml(seri) : "");
 }
@@ -69,7 +72,8 @@ function garis(h, o) {
     s += `<path class="an-gar an-g${Number(k % 7)}" d="${rows.map((r, i) => `${i ? "L" : "M"}${pxHtml(x(i))} ${pxHtml(y(r[sr.k]))}`).join("")}"/>`;
     rows.forEach((r, i) => { s += titikHtml(x(i), y(r[sr.k]), 4, `an-s${k % 7}`, `${L(r.label)}: ${L(sr.nama)} ${nf(r[sr.k], o.d)} ${o.satuan}`); });
   });
-  rows.forEach((r, i) => { s += teksHtml(x(i), atas + tinggi + 18, L(r.label), "jm-gf-t2", "middle"); });
+  const lompat = selangLabel(rows, x(1) - x(0) || W);
+  rows.forEach((r, i) => { if ((rows.length - 1 - i) % lompat === 0) s += labelX(x(i), atas + tinggi + 18, L(r.label), W); });
   return svgHtml(W, atas + tinggi + 26, () => s, o.judul) + legendaHtml(h.seri);
 }
 

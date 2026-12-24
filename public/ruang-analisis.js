@@ -1,5 +1,5 @@
 /* /ruang-analisis: katalog analisis (mesin di inti/analisis_kartu.js, panduan di docs/perencanaan/RUANG-ANALISIS.md).
-   Alamat: ?q, grup, bentuk, urut, hal (daftar); ?lihat=papan; ?a=<id>&<pilihan> satu analisis penuh; ?banding=a,b dua analisis.
+   Alamat: ?q, grup, bentuk, urut, hal (daftar); ?lihat=papan (papan pribadi, inti/papan_layar.js); ?bagi=a,b tautan papan; ?a=<id>&<pilihan> satu analisis penuh; ?banding=a,b dua analisis.
    INP: pilihan berubah seketika, kartu digambar lewat nanti(). */
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon, nanti, debounce, galatHtml } from "/inti/umum.js";
@@ -9,6 +9,9 @@ import { khUbin } from "/inti/kh.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { kartuAnalisis, katalog, papan, ikonGrup } from "/inti/analisis_kartu.js";
 import { L } from "/inti/analisis_grafik.js";
+import * as P from "/inti/papan.js";
+import { papanSaya } from "/inti/papan_layar.js";
+import { pameran } from "/inti/papan_pameran.js";
 
 await mulaiHalaman();
 const PER = 12, akar = document.getElementById("isi");
@@ -16,7 +19,8 @@ const GRUP = ["teknologi", "wilayah", "proyek", "kebijakan", "pelaku", "data", "
 const BENTUK = ["batang", "kolom", "tumpuk", "garis", "sebar", "panas", "dumbbell", "tabel", "peta"];
 const URUT = ["grup", "judul", "bukti"];
 const BUKTI = { resmi: 0, turunan: 1, hipotesis: 2 };
-let K = [];
+let K = [], PS = null;
+const tayang = (ids, judul) => pameran(K, ids, judul);
 
 const url = () => new URLSearchParams(location.search);
 function ubah(ganti, dorong = false) {
@@ -29,8 +33,7 @@ const banding = () => (url().get("banding") || "").split(",").filter(ada).slice(
 
 function tersaring() {
   const p = url(), q = (p.get("q") || "").trim().toLowerCase(), g = p.get("grup"), b = p.get("bentuk"), u = p.get("urut") || "grup";
-  const milik = p.get("lihat") === "papan" ? new Set(papan()) : null;
-  const cocok = K.filter((a) => (!milik || milik.has(a.id)) && (!g || a.grup === g) && (!b || a.bentuk === b) && (!q || `${L(a.judul)} ${L(a.tanya)} ${L(a.inti)}`.toLowerCase().includes(q)));
+  const cocok = K.filter((a) => (!g || a.grup === g) && (!b || a.bentuk === b) && (!q || `${L(a.judul)} ${L(a.tanya)} ${L(a.inti)}`.toLowerCase().includes(q)));
   if (u === "judul") return cocok.toSorted((a, z) => L(a.judul).localeCompare(L(z.judul)));
   if (u === "bukti") return cocok.toSorted((a, z) => BUKTI[a.bukti] - BUKTI[z.bukti]);
   /* urut per grup: selang-seling supaya halaman pertama memperlihatkan semua grup */
@@ -44,20 +47,28 @@ const tabHtml = (nilai, aktif, ik, teks, n) => `<button type="button" class="ra-
 function daftar() {
   const p = url(), lihat = p.get("lihat") === "papan", g = p.get("grup") || "";
   akar.innerHTML = `<div class="ra-lihat" role="group" aria-label="${esc(t("ra.tampilan"))}"><button type="button" class="ra-chip" data-lihat="" aria-pressed="${lihat ? "false" : "true"}">${ikon("analisis", 16)}<span>${esc(t("ra.semua"))}</span></button><button type="button" class="ra-chip" data-lihat="papan" aria-pressed="${lihat ? "true" : "false"}">${ikon("bintang", 16)}<span>${esc(t("ra.papan"))}</span><small id="raN">${esc(angka(papan().length))}</small></button></div>
-    <div class="jm-saring" role="group" aria-label="${esc(t("ra.saring"))}">${cariHtml({ id: "raCari", label: t("ra.cari") })}${pilihHtml({ id: "raBentuk", ikon: "grafik", label: t("ra.bentuk"), opsi: [["", t("ra.bentuk_semua")], ...BENTUK.map((b) => [b, t("ra.b." + b)])], nilai: p.get("bentuk") || "" })}${pilihHtml({ id: "raUrut", ikon: "daftar", label: t("ra.urut"), opsi: URUT.map((u) => [u, t("ra.u." + u)]), nilai: p.get("urut") || "grup" })}</div>
+    ${lihat ? "" : `<div class="jm-saring" role="group" aria-label="${esc(t("ra.saring"))}">${cariHtml({ id: "raCari", label: t("ra.cari") })}${pilihHtml({ id: "raBentuk", ikon: "grafik", label: t("ra.bentuk"), opsi: [["", t("ra.bentuk_semua")], ...BENTUK.map((b) => [b, t("ra.b." + b)])], nilai: p.get("bentuk") || "" })}${pilihHtml({ id: "raUrut", ikon: "daftar", label: t("ra.urut"), opsi: URUT.map((u) => [u, t("ra.u." + u)]), nilai: p.get("urut") || "grup" })}</div>
     <div class="ra-grup" role="group" aria-label="${esc(t("ra.grup"))}">${tabHtml("", !g, "kalkulator", t("ra.grup_semua"), K.length)}${GRUP.map((x) => tabHtml(x, g === x, ikonGrup(x), t("ps.g." + x), K.filter((a) => a.grup === x).length)).join("")}</div>
+    <div class="ra-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="pameran">${ikon("presentasi", 16)}<span>${esc(t("ra.pameran"))}</span></button></div>`}
     <div id="raHasil"></div>`;
+  if (lihat) { PS = papanSaya(document.getElementById("raHasil"), K, { pameran: tayang }); return; }
   document.getElementById("raCari").value = p.get("q") || "";
   hasil();
+}
+
+/* tautan papan dari orang lain: hanya id; disimpan bila diminta */
+function terbagi(ids) {
+  akar.innerHTML = `<div class="ra-bilah">${kembaliHtml()}<button type="button" class="jm-tbl" data-aksi="simpan-bagi">${ikon("bintang", 16)}<span>${esc(t("ra.simpan_bagi"))}</span></button></div>
+    <h2 class="ra-h">${esc(t("ra.terbagi", { n: angka(ids.length) }))}</h2><div class="ra-kisi">${ids.map((id) => `<div class="ra-sel" data-id="${esc(id)}"></div>`).join("")}</div>`;
+  akar.querySelectorAll(".ra-sel").forEach((el) => kartuAnalisis(el.dataset.id, el, { ringkas: true }));
 }
 
 function hasil() {
   const w = document.getElementById("raHasil");
   if (!w) return;
   const a = tersaring(), hal = Math.min(Math.max(1, +url().get("hal") || 1), Math.max(1, Math.ceil(a.length / PER)));
-  const kosongPapan = url().get("lihat") === "papan" && !papan().length;
   if (!a.length) {
-    w.innerHTML = `<div class="jm-kosong" role="status">${ikon(kosongPapan ? "bintang" : "cari", 32)}<p>${esc(t(kosongPapan ? "ra.papan_kosong" : "ra.kosong"))}</p><button type="button" class="jm-tbl" data-aksi="reset">${esc(t(kosongPapan ? "ra.semua" : "jm.kosong.reset"))}</button></div>`;
+    w.innerHTML = `<div class="jm-kosong" role="status">${ikon("cari", 32)}<p>${esc(t("ra.kosong"))}</p><button type="button" class="jm-tbl" data-aksi="reset">${esc(t("jm.kosong.reset"))}</button></div>`;
     return;
   }
   const potong = a.slice((hal - 1) * PER, hal * PER);
@@ -90,8 +101,10 @@ function dua(ids) {
 
 function gambar() {
   const p = url(), a = ada(p.get("a")), b = banding();
+  const bagi = P.bacaBagi(p.get("bagi"), new Set(K.map((x) => x.id)));
   akar.classList.toggle("ra-fokus", !!a || b.length === 2);
-  if (b.length === 2) dua(b); else if (a) satu(a); else daftar();
+  PS?.lepas(); PS = null;
+  if (bagi.length) terbagi(bagi); else if (b.length === 2) dua(b); else if (a) satu(a); else daftar();
 }
 
 akar.addEventListener("click", (e) => {
@@ -100,10 +113,15 @@ akar.addEventListener("click", (e) => {
   const g = e.target.closest("[data-grup]");
   if (g) { akar.querySelectorAll("[data-grup]").forEach((x) => x.setAttribute("aria-pressed", String(x === g))); ubah({ grup: g.dataset.grup, hal: "" }); nanti(hasil); return; }
   const l = e.target.closest("[data-lihat]");
-  if (l) { akar.querySelectorAll("[data-lihat]").forEach((x) => x.setAttribute("aria-pressed", String(x === l))); ubah({ lihat: l.dataset.lihat, hal: "" }); nanti(hasil); return; }
+  if (l) { akar.querySelectorAll("[data-lihat]").forEach((x) => x.setAttribute("aria-pressed", String(x === l))); ubah({ lihat: l.dataset.lihat, hal: "" }); nanti(gambar); return; }
   const x = e.target.closest("[data-aksi]");
-  if (x?.dataset.aksi === "reset") { ubah({ q: "", grup: "", bentuk: "", lihat: "", hal: "" }); nanti(daftar); return; }
-  if (x?.dataset.aksi === "kembali") { ubah({ a: "", banding: "", provinsi: "", tek: "", jenis: "", diskonto: "" }, true); nanti(gambar); return; }
+  if (x?.dataset.aksi === "pameran") { const g2 = url().get("grup"); tayang(tersaring().map((a) => a.id), g2 ? t("ps.g." + g2) : t("ra.semua")); return; }
+  if (x?.dataset.aksi === "simpan-bagi") {
+    const k = P.muat(); P.tambah(k, P.bacaBagi(url().get("bagi"), new Set(K.map((a) => a.id))), t("ra.papan_ke", { n: angka(k.daftar.length + 1) })); P.simpan(k);
+    ubah({ bagi: "", lihat: "papan" }, true); nanti(gambar); return;
+  }
+  if (x?.dataset.aksi === "reset") { ubah({ q: "", grup: "", bentuk: "", lihat: "", hal: "" }); nanti(gambar); return; }
+  if (x?.dataset.aksi === "kembali") { ubah({ a: "", banding: "", bagi: "", provinsi: "", tek: "", jenis: "", diskonto: "" }, true); nanti(gambar); return; }
   /* tautan ke analisis lain tanpa muat ulang */
   const t2 = e.target.closest('a[href^="/ruang-analisis?"]');
   if (t2 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.button) { e.preventDefault(); history.pushState(null, "", t2.getAttribute("href")); nanti(() => { gambar(); scrollTo(0, 0); }); }
@@ -116,10 +134,10 @@ akar.addEventListener("change", (e) => {
   else if (id === "raBanding" && value) { ubah({ banding: `${url().get("a")},${value}`, a: "" }, true); nanti(gambar); }
   else if (id.startsWith("raSisi")) { const b = banding(); b[+id.at(-1)] = value; ubah({ banding: b.join(",") }); nanti(gambar); }
 });
-document.addEventListener("jm:papan", () => {
+document.addEventListener("jm:papan", (e) => {
   const n = document.getElementById("raN");
   if (n) n.textContent = angka(papan().length);
-  if (url().get("lihat") === "papan") nanti(hasil);
+  PS?.bintang(e.detail);
 });
 addEventListener("popstate", () => nanti(gambar));
 

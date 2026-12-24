@@ -1,18 +1,19 @@
 /* Pemuat indeks cari (G2): /data/cari/<jenis>.json dimuat malas per jenis (dibangun scripts/pipa/indeks_cari.mjs), dinormalkan sekali di sini.
    Dipakai palet (cari_global.js) dan halaman /cari (cari.js). Peringkat ada di cari_rumus.js. */
-import { t } from "/i18n.js";
+import { t, bahasa } from "/i18n.js";
 import { norm, jerami } from "/inti/cari_rumus.js";
 
 /* urutan tampil; kunci i18n literal agar terbaca gerbang-i18n: [jenis, kunci kamus, ikon sprite] */
 export const JENIS = [
-  ["proyek", "cari.g.proyek", "proyek"], ["org", "cari.g.org", "direktori"], ["orang", "cari.g.orang", "orang"], ["reg", "cari.g.reg", "regulasi"],
+  ["angka", "cari.g.angka", "grafik"],
+  ["proyek", "cari.g.proyek", "proyek"], ["analisis", "cari.g.analisis", "analisis"], ["alat", "cari.g.alat", "kalkulator"], ["org", "cari.g.org", "direktori"], ["orang", "cari.g.orang", "orang"], ["reg", "cari.g.reg", "regulasi"],
   ["hukum", "cari.g.hukum", "palu"], ["topik", "cari.g.topik", "topik"], ["pakar", "cari.g.pakar", "wisuda"], ["inovasi", "cari.g.inovasi", "petir"],
   ["pendanaan", "cari.g.pendanaan", "kartu"], ["istilah", "cari.g.istilah", "buku"], ["program", "cari.g.program", "kompas"], ["pustaka", "cari.g.pustaka", "buku"], ["berita", "cari.g.berita", "berita"],
   ["produk", "cari.g.produk", "lencana"], ["isu", "cari.g.isu", "peringatan"], ["psn", "cari.g.psn", "mahkota"], ["pltu", "cari.g.pltu", "industri"], ["sistem", "cari.g.sistem", "sistem-listrik"], ["kawasan", "cari.g.kawasan", "kawasan"], ["pemasok", "cari.g.pemasok", "pabrik"],
   ["wilayah", "cari.g.wilayah", "wilayah"], ["halaman", "cari.g.halaman", "tautan"],
 ];
 const sedia = new Map();   // jenis -> Promise<butir[]>
-const ratakan = (a) => a.map((e) => { const judul = e.k ? t(e.k) : e.j; return { g: e.g, judul, sub: e.s || "", href: e.u, j: norm(judul), h: jerami(judul, e.s, e.x), tek: e.t, st: e.st, logo: !!e.l, lambang: e.p, luar: !!e.e, bukti: e.b }; });
+const ratakan = (a) => a.map((e) => { const judul = e.k ? t(e.k) : e.n?.[bahasa()] || e.j; return { g: e.g, judul, sub: e.s || "", href: e.u, j: norm(judul), h: jerami(judul, e.s, e.x), tek: e.t, st: e.st, logo: !!e.l, lambang: e.p, luar: !!e.e, bukti: e.b }; });
 
 const ambil = (f) => fetch(`/data/cari/${f}`).then((r) => { if (!r.ok) throw new Error(f); return r.json(); });
 /** Muat satu jenis (cache). Gagal -> Promise ditolak dan cache dibuang agar bisa dicoba lagi. */

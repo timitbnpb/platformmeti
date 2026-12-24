@@ -7,7 +7,7 @@ import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon, nanti, debounce, galatHtml, hantuHtml } from "/inti/umum.js";
 import { exHtml, pilihHtml, sumberHtml } from "/inti/komponen.js";
 import { buktiHtml } from "/inti/bukti.js";
-import { unduhCsv, unduhPng, kabar } from "/inti/aksi_ex.js";
+import { aksiHtml as menuAksiHtml, kabar } from "/inti/aksi_ex.js";
 import { SEMUA, kodeHal } from "/inti/peta_situs.js";
 import { grafikHtml, tabelData, L } from "/inti/analisis_grafik.js";
 import { jelaskan } from "/inti/analisis_jelas.js";
@@ -61,12 +61,11 @@ function kakiHtml(a, h, ringkas, param, per) {
     ${ringkas ? `<a class="jm-tbl jm-tbl-kecil an-buka" href="${esc(tautanAnalisis(a, param))}">${esc(t("ra.buka"))}</a>` : `<nav class="an-terkait-hal" aria-label="${esc(t("ra.halaman"))}">${a.tautan.map((j) => tautanHtml(j)).join("")}</nav>`}</div>`;
 }
 
+/* bintang (papan) dan salin laporan milik analisis; unduh, gambar, kutip, bagikan, dan sajian memakai menu bersama */
 function aksiHtml(a) {
-  const ada = papan().includes(a.id), mid = `an-menu-${a.id}`;
-  const butirHtml = (k, ik, teks) => `<button type="button" data-an="${esc(k)}">${ikon(ik, 16)}<span>${esc(t(teks))}</span></button>`;
-  return `<button type="button" class="an-ik" data-an="papan" aria-pressed="${ada ? "true" : "false"}" title="${esc(t("ra.sematkan"))}" aria-label="${esc(t("ra.sematkan"))}">${ikon("bintang", 18)}</button>
-    <button type="button" class="an-ik an-bagi" popovertarget="${esc(mid)}" title="${esc(t("ra.bagikan"))}" aria-label="${esc(t("ra.bagikan"))}">${ikon("bagikan", 18)}</button>
-    <div class="an-menu" id="${esc(mid)}" popover>${butirHtml("csv", "csv", "ra.csv")}${butirHtml("png", "gambar", "ra.png")}${butirHtml("tautan", "tautan", "ra.salin_tautan")}${butirHtml("laporan", "salin", "ra.laporan")}</div>`;
+  const ada = papan().includes(a.id);
+  const tombolHtml = (k, ik, teks, atributHtml = () => "") => `<button type="button" class="an-ik" data-an="${esc(k)}"${atributHtml()} title="${esc(t(teks))}" aria-label="${esc(t(teks))}">${ikon(ik, 18)}</button>`;
+  return tombolHtml("papan", "bintang", "ra.sematkan", () => ` aria-pressed="${ada ? "true" : "false"}"`) + tombolHtml("laporan", "salin", "ra.laporan") + menuAksiHtml({ csv: true });
 }
 
 async function salinLaporan(a, h, url) {
@@ -107,7 +106,8 @@ export function kartuAnalisis(id, el, param = {}) {
         subHtml: `${esc(L(a.tanya))} ${buktiHtml(a.bukti, { tag: "span" })}`, aksiHtml: aksiHtml(a),
         isiHtml: `${kosong ? "" : ringkasHtml(a, h)}${a.pilihan ? `<div class="an-pilihan">${pilHtml()}</div>` : ""}<div class="an-grafik">${kosong ? `<div class="jm-kosong" role="status"><p>${esc(t("ra.belum"))}</p></div>` : ""}</div>${kosong ? "" : `<details class="an-cara an-jelas"><summary>${ikon("info", 16)}${esc(t("jls.tombol"))}</summary><p></p></details>`}`,
         kakiHtml: kakiHtml(a, h, ringkas, nilai, per) });
-      const ex = el.firstElementChild, wadah = ex.querySelector(".an-grafik"), menu = ex.querySelector(".an-menu");
+      const ex = el.firstElementChild, wadah = ex.querySelector(".an-grafik");
+      ex.dataset.tautan = tautanAnalisis(a, nilai); // menu bersama menyalin dan mengutip alamat analisis penuh, bukan halaman tempat kartu ditanam
       const lukis = async () => {
         lebar = wadah.clientWidth || 600;
         if (!kosong) wadah.innerHTML = await grafikHtml(a.bentuk, h, { lebar, judul: L(a.judul), d: a.desimal, satuan: L(a.satuanNilai || a.satuan), ringkas });
@@ -128,25 +128,14 @@ export function kartuAnalisis(id, el, param = {}) {
         onUbah?.({ ...nilai });
         nanti(() => gambar());
       });
-      /* posisi menu di bawah tombolnya (anchor positioning belum merata) */
-      menu.addEventListener("toggle", (e) => {
-        if (e.newState !== "open") return;
-        const r = ex.querySelector(".an-bagi").getBoundingClientRect();
-        menu.style.top = `${Math.min(r.bottom + 6, innerHeight - menu.offsetHeight - 8)}px`;
-        menu.style.left = `${Math.max(8, r.right - menu.offsetWidth)}px`;
-      });
       ex.addEventListener("click", async (e) => {
         const b = e.target.closest("[data-an]");
         if (!b) return;
         const aksi = b.dataset.an, url = location.origin + tautanAnalisis(a, nilai);
         if (aksi === "papan") { const ada = sematkan(a.id); b.setAttribute("aria-pressed", String(ada)); kabar(t(ada ? "ra.disematkan" : "ra.dilepas")); return; }
-        menu.hidePopover();
         try {
-          if (aksi === "csv") unduhCsv(ex);
-          else if (aksi === "png") await unduhPng(ex);
-          else if (aksi === "tautan") await navigator.clipboard.writeText(url);
-          else await salinLaporan(a, h, url);
-          kabar(t(aksi === "tautan" ? "ra.tautan_disalin" : aksi === "laporan" ? "ra.laporan_disalin" : "aksi.selesai"));
+          await salinLaporan(a, h, url);
+          kabar(t("ra.laporan_disalin"));
         } catch { kabar(t("ra.gagal")); }
       });
     } catch (e) {
