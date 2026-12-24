@@ -18,7 +18,7 @@ test("tiap rujukan skrip, gaya, preload, dan kamus di HTML ada berkasnya dan ber
     const s = readFileSync(join(dir, f), "utf8");
     const u = [...s.matchAll(/(?:src|href)="(\/[^"?#]+\.(?:js|css|json))"/g)].map((m) => m[1]).concat([...JSON.parse(s.match(/data-kamus="([^"]+)"/)[1].replaceAll("&quot;", '"')).id]);
     assert.ok(u.length > 5, f);
-    for (const x of u) { assert.ok(existsSync(join(dir, x)), `${f}: ${x}`); if (!/^\/(vendor|data)\/|^\/fungsi_direktori/.test(x)) assert.match(x, /^\/a\//, `${f}: ${x} tidak bersidik`); }
+    for (const x of u) { assert.ok(existsSync(join(dir, x)), `${f}: ${x}`); if (!/^\/(vendor|data)\//.test(x)) assert.match(x, /^\/a\//, `${f}: ${x} tidak bersidik`); }
   }
 });
 test("modul berstatus tunggal: i18n, kepala, dan umum hanya ada di satu keluaran", () => {

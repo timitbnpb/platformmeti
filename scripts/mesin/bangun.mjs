@@ -48,6 +48,14 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   })));
   const gantiCss = (s) => s.replace(/(\/[\w/-]+\.css)(\?v=\d+)?/g, (m, j) => petaCss.get(j) ?? m);
 
+  // skrip klasik yang disisipkan saat jalan (muat("/x.js") di direktori_awal.js): dirampingkan tanpa ganti nama global, bersidik
+  const sisip = new Map();
+  for (const p of jsSemua) for (const [, j] of readFileSync(p, "utf8").matchAll(/\bmuat\("(\/[\w/-]+\.js)"\)/g)) if (!sisip.has(j) && existsSync(join(sumber, j))) {
+    const { code } = await transform(gantiCss(readFileSync(join(sumber, j), "utf8")), { minifyWhitespace: true, minifySyntax: true, legalComments: "none" });
+    sisip.set(j, tulis("s_" + j.slice(1, -3).replaceAll("/", "_") + "-" + sidik(code) + ".js", code));
+  }
+  const gantiSisip = (s) => { for (const [j, u] of sisip) s = s.replaceAll(`"${j}"`, `"${u}"`); return s; };
+
   // pintu masuk: skrip di HTML, dan modul yang alamatnya baru diketahui saat jalan (import(MOD[k]))
   const teksJs = new Map(jsSemua.map((p) => [jalur(p), readFileSync(p, "utf8")]));
   const html = htmlSemua.map((p) => ({ p, isi: readFileSync(p, "utf8") }));
@@ -55,7 +63,8 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   const pintu = new Set(pintuHtml);
   for (const [, s] of teksJs) for (const m of s.matchAll(/(import\(\s*)?["'`](\/[\w/-]+\.js)(\?[^"'`]*)?["'`]/g)) if (teksJs.has(m[2]) && (!m[1] || m[3])) pintu.add(m[2]);
   for (const j of teksJs.keys()) if (j.startsWith("/direktori/")) pintu.add(j);   // import(`/direktori/${m}.js`)
-  for (const x of LUAR) pintu.delete(x);
+  for (const j of sisip.keys()) for (const m of teksJs.get(j).matchAll(/import\(\s*["'`](\/[\w/-]+\.js)["'`]/g)) if (teksJs.has(m[1])) pintu.add(m[1]);   // skrip klasik tidak ikut digabung, jadi impornya harus ada sendiri
+  for (const x of [...LUAR, ...sisip.keys()]) pintu.delete(x);
   pintu.delete("/tema.js");
 
   const hasil = await build({
@@ -64,7 +73,7 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
     target: ["chrome120", "safari17", "firefox121"], chunkNames: "a/[name]-[hash]", publicPath: "/", logLevel: "error", absWorkingDir: AKAR,
     plugins: [{ name: "akar-situs", setup(b) {
       b.onResolve({ filter: /^\// }, (a) => (a.kind === "entry-point" ? null : /\?/.test(a.path) || /^\/vendor\//.test(a.path) ? { path: a.path, external: true } : { path: join(sumber, a.path) }));
-      b.onLoad({ filter: /\.js$/ }, (a) => ({ contents: gantiCss(teksJs.get(jalur(a.path)) ?? readFileSync(a.path, "utf8")), loader: "js" }));
+      b.onLoad({ filter: /\.js$/ }, (a) => ({ contents: gantiSisip(gantiCss(teksJs.get(jalur(a.path)) ?? readFileSync(a.path, "utf8"))), loader: "js" }));
     } }],
   });
   const keluar = hasil.metafile.outputs, akarRel = (o) => "/" + resolve(AKAR, o).slice(tujuan.length + 1);
@@ -111,7 +120,7 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
     const awal = new Set(modul.flatMap((j) => [...jangkau(pintuKe.get(j), false)].slice(1)));
     const muat = [...awal].map((o) => `<link rel="modulepreload" href="${o}">`).join("") + (modul.length ? [kamusInti.id, kh.id].map((u) => `<link rel="preload" as="fetch" href="${u}" crossorigin>`).join("") : "");
     const peta = JSON.stringify(Object.fromEntries(BAHASA.map((b) => [b, [kamusInti[b], kh[b]]]))).replaceAll('"', "&quot;");
-    const jadi = gantiCss(isi).replace(/<link rel="modulepreload"[^>]*>\n?/g, "").replace(/(<script src=")([^"]+)"/g, (m, a, j) => (klasik.has(j) ? a + klasik.get(j) + '"' : m)).replace(/(<script type="module" src=")([^"?]+)"/g, (m, a, j) => (jsHtml.has(j) ? a + jsHtml.get(j) + '"' : m))
+    const jadi = gantiSisip(gantiCss(isi)).replace(/<link rel="modulepreload"[^>]*>\n?/g, "").replace(/(<script src=")([^"]+)"/g, (m, a, j) => (klasik.has(j) ? a + klasik.get(j) + '"' : m)).replace(/(<script type="module" src=")([^"?]+)"/g, (m, a, j) => (jsHtml.has(j) ? a + jsHtml.get(j) + '"' : m))
       .replace(/<html\b/, `<html data-v="${versi}" data-kamus="${peta}"`).replace("</head>", muat + "</head>").replace(/<!--(?!\[)[\s\S]*?-->/g, "");
     writeFileSync(join(tujuan, jalur(p)), jadi);
     ringkas.push({ hal: jalur(p), berkas: awal.size + modul.length, js: [...awal, ...modul.map((j) => pintuKe.get(j))].reduce((n, o) => n + statSync(join(tujuan, o)).size, 0), kamus: statSync(join(tujuan, kh.id)).size + statSync(join(tujuan, kamusInti.id)).size });

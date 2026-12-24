@@ -202,7 +202,7 @@ function lencanaAdmin(kepala, saya) {
 if (typeof window !== "undefined" && !window.__jmPageshow) {
   window.__jmPageshow = true;
   addEventListener("pageshow", (e) => {
-    if (!e.persisted || /^\/(masuk|aktivasi|ganti-sandi|daftar|berhenti|langganan|kta\/v\/)/.test(location.pathname)) return;
+    if (!e.persisted || /^\/$|^\/(masuk|aktivasi|ganti-sandi|daftar|berhenti|langganan|kta\/v\/)/.test(location.pathname)) return;
     fetch("/api/saya", { credentials: "same-origin", cache: "no-store" }).then((r) => r.json()).then((s) => {
       if (s && s.masuk === false) location.replace("/masuk?ke=" + encodeURIComponent(location.pathname + location.search));
     }).catch(() => {});
@@ -214,7 +214,7 @@ export async function mulaiHalaman() {
   if (pilihBahasa(saya.bahasa) !== bahasa()) await mulaiBahasa(saya.bahasa);
   const kepala = document.getElementById("kepala");
   /* halaman akun (masuk, aktivasi, ganti sandi) dan tamu: tanpa menu dan kaki, fokus ke formulir */
-  const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/langganan/.test(location.pathname));
+  const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/(langganan.*|index\.html)?$/.test(location.pathname));
   /* server memastikan tidak ada sesi (habis, dicabut, atau baru keluar): KTA offline dan cache akun sebelumnya tidak boleh tertinggal di perangkat ini */
   if (saya?.masuk === false && !saya?.galat) navigator.serviceWorker?.getRegistration().then((r) => r && bersihkanPerangkat()).catch(() => {});
   if (fokusAkun) {
@@ -222,7 +222,7 @@ export async function mulaiHalaman() {
     kepala?.remove(); document.getElementById("kaki")?.remove(); document.getElementById("pita")?.remove(); document.getElementById("subnav")?.remove();
     return saya;
   }
-  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); pasangCari(kepala); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); } }
+  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); saya.masuk ? pasangCari(kepala) : kepala.querySelector("#cari")?.remove(); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); } }
   pasangBukti();
   if (kepala && !document.getElementById("subnav")) {
     kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname));
@@ -242,7 +242,7 @@ export async function mulaiHalaman() {
   pasangGerak();
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
   pasangPilih();
-  catatHalaman();
+  if (saya.masuk) catatHalaman();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});
   return saya;
 }

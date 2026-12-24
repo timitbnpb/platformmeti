@@ -9,7 +9,7 @@ import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { volumeSvg, batangMendatar, jumlahJendela } from "/berita_grafik.js";
 import { muat, label, urlAman, norm, namaRegulasi } from "/publik.js";
 import { IKON_TEK as IKT, pilTek } from "/inti/ikon_tek.js";
-import { LOGO_ORG } from "/beranda_data.js";
+import { LOGO_ORG } from "/inti/logo_org.js";
 import { petaHtml, pasangPeta, agregat } from "/berita_peta.js";
 import { gambarAnalisis } from "/berita_analisis.js";
 import { rekapHarian } from "/berita_kamus.js";

@@ -1,0 +1,5 @@
+{
+ "catatan": "Angka yang belum ada di berkas data terstruktur. Tiap baris wajib bersumber URL; dibaca scripts/pipa/angka_kunci.mjs.",
+ "bauran_primer_esdm": { "nilai": 15.75, "tahun": 2025, "sumber": { "nama": "Kementerian ESDM, capaian bauran energi terbarukan 2025 (diberitakan Katadata)", "url": "https://katadata.co.id/berita/energi/695f76f7412bc/bauran-ebt-capai-15-75-pada-akhir-2025-plta-masih-yang-terbesar", "tanggal_periksa": "2026-11-08" }, "tingkat_bukti": "media" },
+ "jetp": { "nilai": 20, "tahun": 2022, "sumber": { "nama": "Sekretariat JETP Indonesia, CIPP (komitmen yang diumumkan di KTT G20 2022)", "url": "https://jetp-id.org/cipp", "tanggal_periksa": "2026-11-08" }, "tingkat_bukti": "resmi" }
+}
