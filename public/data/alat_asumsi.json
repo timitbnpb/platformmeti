@@ -1,5 +1,5 @@
 {
- "dibangun_pada": "2026-12-24",
+ "dibangun_pada": "2026-12-25",
  "asumsi": {
   "otonomi": {"nilai": 2, "satuan": "hari", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "dod": {"nilai": 80, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
@@ -37,6 +37,27 @@
   "premi_lindung": {"nilai": 4, "satuan": "%/tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "dscr": {"nilai": 1.3, "satuan": "kali", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
   "harga_rec": {"nilai": 35000, "satuan": "Rp/REC", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
-  "tumbuh_listrik": {"nilai": 5, "satuan": "%/tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"}
+  "tumbuh_listrik": {"nilai": 5, "satuan": "%/tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "harga_cbam": {"nilai": 82.32, "satuan": "EUR/tCO2e", "sumber": "Komisi Eropa, harga sertifikat CBAM triwulan III 2026", "tahun": "2026", "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en", "tingkat": "resmi"},
+  "kurs_eur": {"nilai": 19710, "satuan": "Rp/EUR", "sumber": "European Central Bank via Frankfurter, 24 Des 2026", "tahun": "2026", "url": "https://frankfurter.dev/", "tingkat": "resmi"},
+  "tenor_ppa": {"nilai": 20, "satuan": "tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "diskonto_riil": {"nilai": 5, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "umur_baterai": {"nilai": 10, "satuan": "tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "cadangan_inverter": {"nilai": 25, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "siklus_tahun": {"nilai": 300, "satuan": "siklus/tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "eff_pulang_pergi": {"nilai": 85, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "om_baterai": {"nilai": 2, "satuan": "% modal/tahun", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "laju_kotor": {"nilai": 0.2, "satuan": "%/hari", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "biaya_cuci": {"nilai": 20000, "satuan": "Rp/kWp", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "pr_baik": {"nilai": 80, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "pr_periksa": {"nilai": 70, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "voc_panel": {"nilai": 52, "satuan": "V", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "turun_voc": {"nilai": 0.25, "satuan": "%/derajat C", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "suhu_min": {"nilai": 15, "satuan": "derajat C", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "volt_maks": {"nilai": 1000, "satuan": "V", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "operator_desa": {"nilai": 2000000, "satuan": "Rp/bulan", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "rawat_desa": {"nilai": 1000000, "satuan": "Rp/bulan", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "tunggakan": {"nilai": 10, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"},
+  "eff_pompa": {"nilai": 45, "satuan": "%", "sumber": null, "tahun": "2026", "url": null, "tingkat": "hipotesis"}
  }
 }

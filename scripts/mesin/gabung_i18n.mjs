@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 // Gabungkan kunci teks ke public/i18n/{id,en,zh}.json. Aman dipakai beberapa pengerja sekaligus (kunci folder, tulis atomik).
 //   node scripts/mesin/gabung_i18n.mjs berkas.json     isi: {"id":{"a.b":"..."},"en":{...},"zh":{...}}; zh boleh kosong
+//   node scripts/mesin/gabung_i18n.mjs berkas.json --ganti   izinkan mengubah teks kunci yang sudah ada
 //   node scripts/mesin/gabung_i18n.mjs --hapus awalan. hapus semua kunci berawalan itu di tiga bahasa
 import fs from "node:fs";
 import os from "node:os";
@@ -23,7 +24,7 @@ export function periksa(b) {
   return salah;
 }
 
-export function gabung(b, { dir = DIR, hapus = "" } = {}) {
+export function gabung(b, { dir = DIR, hapus = "", ganti = true } = {}) {
   const salah = b ? periksa(b) : [];
   if (salah.length) throw new Error(salah.join("\n"));
   const kunci = path.join(os.tmpdir(), "gabung-i18n-" + createHash("sha1").update(path.resolve(dir)).digest("hex").slice(0, 12)); // di luar public/: berkas sesaat di sana menjatuhkan wrangler dev
@@ -34,6 +35,10 @@ export function gabung(b, { dir = DIR, hapus = "" } = {}) {
     }
   }
   try {
+    if (!ganti && b?.id) { // kunci yang sudah dipakai halaman lain pernah tertimpa diam-diam (25 Des 2026)
+      const d = JSON.parse(fs.readFileSync(path.join(dir, "id.json"), "utf8")), bentrok = Object.keys(b.id).filter((k) => k in d && d[k] !== b.id[k]);
+      if (bentrok.length) throw new Error("sudah ada dengan teks lain: " + bentrok.join(", ") + "\nganti awalan kuncinya, atau tambah --ganti bila memang memperbarui teks itu");
+    }
     for (const bh of ["id", "en", "zh"]) {
       const f = path.join(dir, bh + ".json"), d = JSON.parse(fs.readFileSync(f, "utf8"));
       if (hapus) for (const k of Object.keys(d)) if (k.startsWith(hapus)) delete d[k];
@@ -47,6 +52,6 @@ export function gabung(b, { dir = DIR, hapus = "" } = {}) {
 if (import.meta.url === pathToFileURL(process.argv[1] || "").href) {
   const [a, b] = process.argv.slice(2);
   if (a === "--hapus" && b?.endsWith(".")) gabung(null, { hapus: b });
-  else if (a && a !== "--hapus") gabung(JSON.parse(fs.readFileSync(a, "utf8")));
+  else if (a && a !== "--hapus") gabung(JSON.parse(fs.readFileSync(a, "utf8")), { ganti: b === "--ganti" });
   else { console.error("pakai: gabung_i18n.mjs berkas.json | --hapus awalan."); process.exit(1); }
 }
