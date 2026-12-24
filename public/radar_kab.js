@@ -5,7 +5,7 @@ import { t, angka } from "/i18n.js";
 import { esc, nanti, ikon, debounce, galatHtml } from "/inti/umum.js";
 import { exHtml, sumberHtml, pilihHtml, cariHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { ikonTek } from "/inti/ikon_tek.js";
 import { geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { geserPanel } from "/inti/panel_geser.js";
@@ -15,7 +15,7 @@ import { hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
-const PER = 15;
+const PER = perLayar(15);
 const lambang = (kode, u = 20) => `<img src="/img/provinsi/${esc(kode)}.png" width="${u}" height="${u}" alt="" loading="lazy" decoding="async">`;
 const labTek = (k) => t("pj.tek." + k);
 const hl = (x) => `<span class="jm-hl">${esc(x)}</span>`;

@@ -2,7 +2,7 @@
    import("/tek_ringkasan.js?k=<kode teknologi>"). Data = potret statis /data/*.json; tiap bagian tanpa isi untuk teknologi
    ini tidak dirender. Turunan (jumlah) berpil EST. INP: satu-satunya kontrol adalah tombol "tampilkan semua" proyek. */
 import { t, ada, tanggal } from "/i18n.js";
-import { navLokal, pasangLokal } from "/inti/paginasi.js";
+import { navLokal, pasangLokal, perLayar } from "/inti/paginasi.js";
 import { esc, ikon, hantuHtml, fotoBerita } from "/inti/umum.js";
 import { exHtml, terkaitHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { tautProvinsi, tautOrg } from "/inti/tautan.js";
@@ -31,7 +31,7 @@ const CFG = {
 const KODE = new URL(import.meta.url).searchParams.get("k") || "";
 const C = CFG[KODE];
 const TAHUN_RUPTL = Array.from({ length: 10 }, (_, i) => 2025 + i);
-const BATAS_PROYEK = 20;
+const BATAS_PROYEK = perLayar(20);
 let isi, PEL, RUPTL, PROY, RANTAI, TKDN, REG, ORG, BER, FOTO, WKP, ATAP;
 const urut = (a, z) => String(z).localeCompare(String(a));
 
@@ -241,7 +241,7 @@ function sTelusur() {
     ["energi-baru", "/transisi-pltu?tab=enb", "tk.tl.baru"],
     ["linimasa", "/sejarah", "tk.tl.sejarah"],
   ].filter(Boolean);
-  return exHtml({ id: "tk-telusur", ikon: "tautan", topik: t("tk.tl.ey"), judulHtml: esc(t("tk.tl.j", { nama: nm(KODE) })), aksiHtml: LEMBAR.includes(KODE) ? `<a class="jm-tbl" href="/lembar?j=${encodeURIComponent(KODE)}">${ikon("ringkasan", 16)}<span>${esc(t("bp.lembar"))}</span></a>` : "", isiHtml: `<ul class="jm-tk-telusur">${tautan.map(([ik, href, k]) => `<li>${ikon(ik, 18)}<a href="${esc(href)}">${esc(t(k))}</a></li>`).join("")}</ul>` });
+  return exHtml({ id: "tk-telusur", ikon: "tautan", topik: t("tk.tl.ey"), judulHtml: esc(t("tk.tl.j", { nama: nm(KODE) })), aksiHtml: LEMBAR.includes(KODE) ? `<a class="jm-tbl" href="/data?tab=lembar&j=${encodeURIComponent(KODE)}">${ikon("ringkasan", 16)}<span>${esc(t("bp.lembar"))}</span></a>` : "", isiHtml: `<ul class="jm-tk-telusur">${tautan.map(([ik, href, k]) => `<li>${ikon(ik, 18)}<a href="${esc(href)}">${esc(t(k))}</a></li>`).join("")}</ul>` });
 }
 
 function sCara(D) {

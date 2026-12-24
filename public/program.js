@@ -4,7 +4,7 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
 import { t, ada, angka, tanggal, bahasa, bahasaData } from "/i18n.js";
-import { navLokal, pasangLokal } from "/inti/paginasi.js";
+import { navLokal, pasangLokal, perLayar } from "/inti/paginasi.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { exHtml, sumberHtml, pilihHtml, cariHtml, hapusHtml, hitungHtml, unduhRegHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -24,7 +24,7 @@ const IK_KEL = { regulator: "regulasi", pelaksana: "proyek", pengembang: "rantai
 const IK_ISU = { regulasi: "regulasi", lahan: "peta", pendanaan: "kartu", teknis: "analisis", sosial: "orang", tarif: "tabel" };
 const BOBOT = { tinggi: 0, sedang: 1, rendah: 2 };
 const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", dibatalkan: "--bad", "tidak-diketahui": "--ink2" };
-const BATAS_PROYEK = 20;
+const BATAS_PROYEK = perLayar(20);
 const segmen = decodeURIComponent(location.pathname.split("/").filter(Boolean)[1] || "");
 const HARI_INI = new Date().toISOString().slice(0, 10);
 let D, PSN = null;

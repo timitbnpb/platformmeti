@@ -8,14 +8,14 @@ import { t, angka, tanggal, ada } from "/i18n.js";
 import { esc, ikon, hantuHtml } from "/inti/umum.js";
 import { cariHtml, pilihHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
-import { paginasiHtml } from "/inti/paginasi.js";
+import { paginasiHtml, perLayar } from "/inti/paginasi.js";
 import { namaBaku } from "/inti/nama_baku.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import { kodeProv, singkatProv } from "/inti/prov_singkat.js";
 import { muatData, tampilGalat, saatBahasa } from "/analisis.js";
 
 const $ = (id) => document.getElementById(id);
-const PER = 25;
+const PER = perLayar(25);
 const S = { idx: null, dok: null, tab: 0, hal: 1, uk: null, ua: 1, q: "", g: "", buka: new Set(), nol: false, band: false };
 const G = { cfg: null, hid: new Set(), geo: null };
 

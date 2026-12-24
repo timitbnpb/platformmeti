@@ -2,12 +2,12 @@
    INP: urut/halaman menyorot chrome seketika, badan tabel menyusul lewat nanti(). */
 import { t, ada, angka, tanggal } from "/i18n.js";
 import { esc, nanti, ikon } from "/inti/umum.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { tautOrg, tautProvinsi } from "/inti/tautan.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { estPil } from "/inti/bukti.js";
 
-export const BATAS = 15;
+export const BATAS = perLayar(15);
 export const num = (n, d) => angka(n, { desimal: d ?? (Number.isInteger(n) ? 0 : 1) });
 export const labTek = (k) => (ada("pj.tek." + k) ? t("pj.tek." + k) : k || "-");
 export const urlAman = (u) => (/^https?:\/\//i.test(u || "") ? u : "");

@@ -3,6 +3,9 @@
 import { t, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 
+/** Jumlah baris per halaman menurut layar: di ponsel satu baris tabel jadi satu kartu, jadi paling banyak 8. Dibaca sekali saat halaman dimuat. */
+export const perLayar = (n) => (typeof matchMedia === "function" && matchMedia("(max-width:767px)").matches ? Math.min(n, 8) : n);
+
 /** Daftar nomor + elipsis (null): 1 ... 4 5 [6] 7 8 ... 20 */
 export function nomorHalaman(hal, jumlah) {
   const s = new Set([1, jumlah, hal - 1, hal, hal + 1]);

@@ -88,18 +88,20 @@ th[aria-sort="ascending"] .jm-urut::after{opacity:1;clip-path:polygon(50% 0,100%
 th[aria-sort="descending"] .jm-urut::after{opacity:1;clip-path:polygon(0 0,100% 0,50% 100%)}
 .jm-urut:focus-visible{outline:2px solid var(--meti-lime);outline-offset:3px}
 @media (max-width:767px){
-  .jm-tabel--kartu,.jm-tabel:has(td[data-label]),.jm-tabel:has(td[data-l]){display:block}
+  .jm-tabel:is(.jm-tabel--kartu,:has(td[data-label]),:has(td[data-l])){display:block;width:100%!important;min-width:0!important}
   .jm-gulir:has(.jm-tabel--kartu),.jm-gulir:has(td[data-label]),.jm-gulir:has(td[data-l]){border:0}
   .jm-tabel--kartu thead,.jm-tabel:has(td[data-label]) thead,.jm-tabel:has(td[data-l]) thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   .jm-tabel--kartu tbody,.jm-tabel--kartu tr,.jm-tabel--kartu td,.jm-tabel:has(td[data-label]) tbody,.jm-tabel:has(td[data-label]) tr,.jm-tabel:has(td[data-label]) td,.jm-tabel:has(td[data-l]) tbody,.jm-tabel:has(td[data-l]) tr,.jm-tabel:has(td[data-l]) td{display:block}
-  .jm-tabel--kartu tr,.jm-tabel:has(td[data-label]) tr,.jm-tabel:has(td[data-l]) tr{margin-bottom:10px;border:1px solid var(--line-cell);border-radius:var(--r-sm);overflow:hidden;background:var(--card)}
-  .jm-tabel--kartu td,.jm-tabel:has(td[data-label]) td,.jm-tabel:has(td[data-l]) td{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:2px 8px;width:auto;white-space:normal;justify-items:start;border-bottom:0;border-top:1px solid var(--line-cell);background:transparent!important;text-align:left}
-  .jm-tabel--kartu td:first-child,.jm-tabel:has(td[data-label]) td:first-child,.jm-tabel:has(td[data-l]) td:first-child{border-top:0}
-  .jm-tabel--kartu td::before,.jm-tabel:has(td[data-label]) td::before{content:attr(data-label);font:600 var(--t-kecil)/var(--lh-isi) var(--display);color:var(--ink2)}
-  .jm-tabel:has(td[data-l]) td::before{content:attr(data-l);font:600 var(--t-kecil)/var(--lh-isi) var(--display);color:var(--ink2)}
-  /* label selalu di kolom kiri dan boleh patah; isi (termasuk pil) tetap di kolom kanan selebar sisa */
-  .jm-tabel--kartu td::before,.jm-tabel:has(td[data-label]) td::before,.jm-tabel:has(td[data-l]) td::before{grid-column:1;grid-row:1/span 6;white-space:normal}
-  .jm-tabel--kartu td>*,.jm-tabel:has(td[data-label]) td>*,.jm-tabel:has(td[data-l]) td>*{grid-column:2;justify-self:start;width:fit-content!important;min-width:0;max-width:100%;white-space:normal}
+  /* kartu ringkas: sel pertama jadi judul selebar kartu, sisanya dua kolom dengan label di atas nilai (tinggi baris turun sekitar separuh) */
+  .jm-tabel:is(.jm-tabel--kartu,:has(td[data-label]),:has(td[data-l])) tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:10px;border:1px solid var(--line-cell);border-radius:var(--r-sm);overflow:hidden;background:var(--card)}
+  .jm-tabel:is(.jm-tabel--kartu,:has(td[data-label]),:has(td[data-l])) td{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:2px;width:auto;min-width:0;padding:7px 10px;white-space:normal;overflow-wrap:anywhere;border-bottom:0;border-top:1px solid var(--line-cell);background:transparent!important;text-align:left}
+  .jm-tabel:is(.jm-tabel--kartu,:has(td[data-label]),:has(td[data-l])) td:first-child{grid-column:1/-1;border-top:0;font-weight:600}
+  .jm-tabel:is(.jm-tabel--kartu,:has(td[data-label]),:has(td[data-l])) td:is(:empty,[colspan]){grid-column:1/-1}
+  .jm-tabel:is(.jm-tabel--kartu,:has(td[data-label]),:has(td[data-l])) td:empty{display:none}
+  .jm-tabel td[data-label]:not(:first-child)::before{content:attr(data-label)}
+  .jm-tabel td[data-l]:not(:first-child)::before{content:attr(data-l)}
+  .jm-tabel:is(.jm-tabel--kartu,:has(td[data-label]),:has(td[data-l])) td::before{font:600 var(--t-label)/1.3 var(--display);color:var(--ink2);white-space:normal}
+  .jm-tabel:is(.jm-tabel--kartu,:has(td[data-label]),:has(td[data-l])) td>*{width:fit-content!important;min-width:0;max-width:100%;white-space:normal}
 }
 
 /* ---- baris filter ---- */
@@ -875,6 +877,12 @@ li.jm-gf-on{stroke:none;outline:2px solid var(--fokus);outline-offset:2px;border
 html body .jm-kh{gap:20px;margin-block:16px 20px;padding:20px 24px;background:var(--soft-hijau);border-color:transparent}
 html body .jm-kh::before{content:none}
 html body .jm-halaman>.jm-kh,html body .jm-halaman>.jm-kh+.jm-tab{margin-block:0} /* jarak dari gap wadah, bukan margin ganda */
+/* panel tab halaman gabungan (*_halaman.js): jaraknya sama dengan anak langsung .jm-halaman */
+.jm-gab{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--gap);align-content:start;min-width:0}
+.jm-gab.jm-an{gap:24px}
+.jm-gab[hidden]{display:none}
+.jm-gab>*{min-width:0}
+html body .jm-gab>.jm-kh,html body .jm-halaman>.jm-tab-rata{margin-block:0}
 html body .jm-kh:not(.rm-buka) h1{font-size:var(--t-h1)}
 html body .jm-kh:not(.rm-buka) .jm-kh-lead{font-size:var(--t-body)}
 html body .jm-kh .jm-kh-teks{gap:8px}

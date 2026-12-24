@@ -2,12 +2,11 @@
    Hitungan dari organisasi.json dan proyek.json. Sumbu teknologi: proyek tertaut dihitung menurut teknologi proyeknya sendiri, bukan kepakaran organisasi.
    Kolom investasi dihapus: proyek diatribusikan lewat kepakaran organisasi sehingga satu proyek biomassa Rp/USD tercatat ganda di Surya dan Panas bumi.
    Rute dibuat statis (query) agar src/worker.js tidak berubah. */
-import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, hantuHtml, ikon } from "/inti/umum.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
-import { paginasiHtml } from "/inti/paginasi.js";
+import { paginasiHtml, perLayar } from "/inti/paginasi.js";
 import { muat } from "/publik.js";
 import { tampilGalat, saatBahasa, pil, ubinHtml } from "/analisis.js";
 import { exHtml } from "/inti/komponen.js";
@@ -35,7 +34,7 @@ const ikonSektor = (id) => {
 };
 const NORM = (n) => String(n || "").toLowerCase().replace(/\([^)]*\)/g, " ").replace(/\b(pt|tbk|persero|cv)\b/g, " ").replace(/[^a-z0-9]+/g, " ").trim();
 let TOTMW = 0, ORG, PROY, SEK, ASOS, aplsiSet = new Set(), filter = new Set(), urutan = { k: "org", arah: -1 }, hal = 1, sumbu = "tek";
-const PER = 25;
+const PER = perLayar(25);
 
 function hitung() {
   const pr = new Map(PROY.baris.map((p) => [p.id, p]));
@@ -149,20 +148,21 @@ function halamanProgram(kode) {
 }
 function gambar() { const q = new URLSearchParams(location.search), id = q.get("id"); if (q.get("program")) halamanProgram(q.get("program")); else if (id) halamanSatu(id); else halamanSemua(); }
 
-await mulaiHalaman();
-$("skIsi").innerHTML = hantuHtml(5);
-try { [ORG, PROY] = await Promise.all([muat("organisasi"), muat("proyek")]); } catch { ORG = null; }
-ASOS = await muat("anggota_asosiasi").catch(() => null);
-if (!ORG || !PROY) tampilGalat($("skIsi"), () => location.reload()); else {
-  hitung(); gambar(); saatBahasa(gambar);
-  $("skIsi").addEventListener("error", (e) => { const im = e.target; if (im.tagName === "IMG") im.replaceWith(Object.assign(document.createElement("span"), { innerHTML: ikon("gedung", 20) }).firstChild); }, true);
-  $("skIsi").addEventListener("click", (e) => {
-    const b = e.target.closest("[data-sumbu],[data-urut],[data-hal],[data-filter]");
-    if (!b) { const tr = e.target.closest("tr[data-href]"); if (tr && !e.target.closest("a,button")) location.href = tr.dataset.href; return; }
-    if (b.dataset.filter) { filter.has(b.dataset.filter) ? filter.delete(b.dataset.filter) : filter.add(b.dataset.filter); hal = 1; }
-    if (b.dataset.sumbu) { sumbu = b.dataset.sumbu; urutan = { k: "org", arah: -1 }; }
-    else if (b.dataset.urut) { const k = b.dataset.urut; urutan = { k, arah: urutan.k === k ? -urutan.arah : k === "nm" || k === "kota" ? 1 : -1 }; hal = 1; }
-    else if (b.dataset.hal) hal = Number(b.dataset.hal);
-    gambar();
-  });
+export async function pasang() {
+  $("skIsi").innerHTML = hantuHtml(5);
+  try { [ORG, PROY] = await Promise.all([muat("organisasi"), muat("proyek")]); } catch { ORG = null; }
+  ASOS = await muat("anggota_asosiasi").catch(() => null);
+  if (!ORG || !PROY) tampilGalat($("skIsi"), () => location.reload()); else {
+    hitung(); gambar(); saatBahasa(gambar);
+    $("skIsi").addEventListener("error", (e) => { const im = e.target; if (im.tagName === "IMG") im.replaceWith(Object.assign(document.createElement("span"), { innerHTML: ikon("gedung", 20) }).firstChild); }, true);
+    $("skIsi").addEventListener("click", (e) => {
+      const b = e.target.closest("[data-sumbu],[data-urut],[data-hal],[data-filter]");
+      if (!b) { const tr = e.target.closest("tr[data-href]"); if (tr && !e.target.closest("a,button")) location.href = tr.dataset.href; return; }
+      if (b.dataset.filter) { filter.has(b.dataset.filter) ? filter.delete(b.dataset.filter) : filter.add(b.dataset.filter); hal = 1; }
+      if (b.dataset.sumbu) { sumbu = b.dataset.sumbu; urutan = { k: "org", arah: -1 }; }
+      else if (b.dataset.urut) { const k = b.dataset.urut; urutan = { k, arah: urutan.k === k ? -urutan.arah : k === "nm" || k === "kota" ? 1 : -1 }; hal = 1; }
+      else if (b.dataset.hal) hal = Number(b.dataset.hal);
+      gambar();
+    });
+  }
 }

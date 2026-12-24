@@ -5,7 +5,7 @@ import { t, angka, tanggal } from "/i18n.js";
 import "/inti/tip_grafik.js";
 import "/inti/galat_gambar.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml, debounce } from "/inti/umum.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { exHtml, pilihHtml, cariHtml, hapusHtml, sumberHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { buktiHtml } from "/inti/bukti.js";
@@ -19,7 +19,7 @@ import { SEKTOR, IKON_SEKTOR, STATUS, IKON_STATUS, DANA, IKON_DANA, NEGARA, sari
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
-const PER = 15, URL_AMAN = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
+const PER = perLayar(15), URL_AMAN = (u) => (/^https?:\/\//i.test(u || "") ? u : "");
 const WARNA_SEKTOR = { energi: "--tp-listrik", kawasan: "--tp-industri", teknologi: "--tp-hidrogen", program: "--tp-kebijakan" };
 const bukti = (k) => buktiHtml(k === "resmi" ? "resmi" : k === "media" ? "media" : "est");
 const ikonStatus = (s) => ikon(IKON_STATUS[s] || "tanya", 16);

@@ -4,13 +4,13 @@ import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon, nanti, debounce, hantuHtml } from "/inti/umum.js";
 import { exHtml, pilihHtml } from "/inti/komponen.js";
 import { logoOrg } from "/inti/logo_org.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import { muatSensus, TEK_PROYEK, NORM, domain } from "/inti/org_sensus.js";
 import { muat } from "/publik.js";
 import { terapkanRevisi } from "/inti/revisi_orang.js";
 
-const PER = 25;
+const PER = perLayar(25);
 const SARING = ["proyek", "aplsi", "situs", "anak"];
 const saringFn = { proyek: (r) => r.nProy > 0, aplsi: (r) => r.aplsi, situs: (r) => !!r.o.situs, anak: (r) => !r.anak };
 const dim = (alasanKunci) => `<span class="so-dim" title="${esc(t(alasanKunci))}">-</span>`;
