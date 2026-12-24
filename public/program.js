@@ -5,6 +5,7 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
 import { t, ada, angka, tanggal, bahasa, bahasaData } from "/i18n.js";
 import { navLokal, pasangLokal, perLayar } from "/inti/paginasi.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { exHtml, sumberHtml, pilihHtml, cariHtml, hapusHtml, hitungHtml, unduhRegHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -85,6 +86,7 @@ function gambarIndeks() {
     nanti(() => import("/psn.js").then(() => { if (location.hash.startsWith("#psn")) $("psn").scrollIntoView(); }).catch(() => { $("psnIsi").innerHTML = galatHtml("jaringan"); $("psnIsi").querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload()); }));
   } else $("psn").remove();
   const q = $("pgQ"), tp = $("pgT"), hapus = $("pgHapus"), hitung = $("pgHitung");
+  ringkasPonsel({ buka: 2, per: 6, daftar: "#pgGrid" });
   const isi = () => {
     const kata = norm(q.value.trim());
     const f = semua.filter((g) => (!tp.value || g.tahap === tp.value) && (!kata || norm(`${L(g.nama)} ${L(g.ringkasan)}`).includes(kata)));

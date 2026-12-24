@@ -2,6 +2,7 @@
    Data /data/kebijakan_info.json (scripts/pipa/kebijakan_info.mjs); teks /data/teks_kebijakan.json. Hanya informasi. */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, hantuHtml } from "/inti/umum.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisis.js";
 import { muatTeks, tt, L, num, tgl, tautan, url, seksi, catatan, narasi, sumber, butuhDaftar, tabel, labelPil, garisSvg, bendera, saatBahasa } from "/info_kerangka.js";
 
@@ -34,7 +35,7 @@ function bagPelacak() {
     { k: "tahap", label: tt("tabel.tahap"), tengah: true, v: (p) => tt("th." + p.tahap), f: (p) => tahapPil(p.tahap) },
     { k: "ket", label: tt("tabel.keterangan"), v: (p) => L(p.tahap_ket) },
     { k: "dasar", label: tt("tabel.dasar"), v: (p) => p.dasar.map((x) => x.nama).join(", "), f: (p) => p.dasar.slice(0, 3).map((x) => tautan(x.url, x.nama)).join("<br>") || "-" },
-    { k: "tonggak", label: tt("tabel.tonggak"), v: (p) => p.tonggak_terakhir?.tgl ?? null, f: (p) => (p.tonggak_terakhir ? tautan(p.tonggak_terakhir.url, p.tonggak_terakhir.tgl) : "-") },
+    { k: "tonggak", label: tt("tabel.tonggak"), v: (p) => p.tonggak_terakhir?.tgl ?? null, f: (p) => (p.tonggak_terakhir ? tautan(p.tonggak_terakhir.url, tgl(p.tonggak_terakhir.tgl)) : "-") },
   ] });
 }
 
@@ -143,6 +144,7 @@ async function gambar() {
 
 (async () => {
   await mulaiHalaman();
+  ringkasPonsel({ per: 5 });
   $("isi").innerHTML = hantuHtml(6);
   try { [d] = await Promise.all([muatData("kebijakan_info.json"), muatTeks("kebijakan")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   $("isi").replaceChildren();

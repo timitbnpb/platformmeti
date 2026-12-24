@@ -6,13 +6,13 @@ import { esc, nanti, debounce, ikon, galatHtml, hantuHtml } from "/inti/umum.js"
 import { khUbin } from "/inti/kh.js";
 import { exHtml, cariHtml, pilihHtml, hapusHtml, hitungHtml, sumberHtml, pasangUrutTabel } from "/inti/komponen.js";
 import { hlHtml, kabar } from "/inti/aksi_ex.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { BOBOT, KELAS_UKURAN, AMBANG } from "/inti/investasi_rumus.js";
 import { KOMP, N, pct, rpkwh, usd, hipPil, pilTek, pilTahap, pilTingkat, skorHtml, lokasiHtml, pemilikHtml } from "/investasi_umum.js";
 import { lembarHtml, cetakHtml, bandingHtml } from "/investasi_lembar.js";
 
 const $ = (id) => document.getElementById(id);
-const PER = 12, MAKS_BANDING = 3;
+const PER = perLayar(12), MAKS_BANDING = 3;
 const S = { q: "", tek: "", prov: "", ukuran: "", skor: "", uk: "skor", hal: 1, banding: [] };
 let D, CTX, isi;
 

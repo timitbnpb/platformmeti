@@ -26,7 +26,8 @@ const TEK_BERITA = new Set(['surya', 'bayu', 'hidro', 'panas-bumi', 'bioenergi',
 function minggu(d, hari) {
   const lewat = (x) => x.tanggal && x.tanggal <= hari;
   const baru = (l, n) => l.filter(lewat).sort((a, b) => b.tanggal.localeCompare(a.tanggal) || a.judul.localeCompare(b.judul)).slice(0, n);
-  const lihat = new Set(), sekali = (x) => (lihat.has(x.judul) ? false : lihat.add(x.judul));
+  // satu peristiwa, satu butir: judul yang diawali empat kata sama pada hari yang sama adalah liputan media lain
+  const lihat = new Set(), sekali = (x) => { const k = x.tanggal + x.judul.toLowerCase().split(/[^\p{L}\d]+/u).filter(Boolean).slice(0, 4).join(' '); return lihat.has(k) ? false : lihat.add(k); };
   const berita = d.berita.baris.filter((b) => b.kepakaran?.some((k) => TEK_BERITA.has(k)) && b.bahasa === 'id' && (b.wilayah?.length || b.organisasi_ids?.length || b.proyek_ids?.length) && /^https:\/\//.test(b.url || '')).map((b) => tanpaKosong({
     jenis: 'berita', judul: rapi(b.judul), sumber: b.media, tanggal: String(b.terbit || '').slice(0, 10), tautan: b.url, teknologi: b.kepakaran.find((k) => TEK_BERITA.has(k)), provinsi: b.wilayah?.[0]?.prov, foto: d.berita_foto[b.id] ? b.gambar : null, luar: true,
   })).filter(sekali);

@@ -47,10 +47,10 @@ export function bangun(seed, tanggal) {
       diperbarui: tanggal, tahun_dasar: ASUMSI.tahun_dasar, kapasitas_ebt_dasar_mw: bulat(dasar, 2), laju_historis_mw_per_tahun_2015_2024: laju, asumsi: ASUMSI,
       definisi: { kapasitas_ebt: 'hidro (PLTA/M/MH) + panas bumi + surya (termasuk atap) + bayu + bioenergi; PLTGB tidak dihitung. ESDM (Lakin DJK 2025) mencatat 14,44 GW untuk 2024 (definisi sedikit lebih luas), Statistik 2024 menjumlah 13,86 GW.', pembangkitan_ember: 'persen produksi listrik dari energi terbarukan (hidro, surya, bayu, bio, panas bumi; tanpa nuklir); bukan bauran energi primer KEN', energi_primer_ei: 'persen energi primer metode substitusi Energy Institute; tidak sama dengan bauran energi primer ESDM/KEN (yang memasukkan biofuel dan biomassa tradisional)', bauran_pln: 'bauran energi primer pembangkit PLN (Tabel 48), bukan nasional' },
       celah: [
-        'Realisasi bauran EBT energi primer nasional resmi ESDM/EBTKE per tahun (HEESI, capaian kinerja) tidak dipanen: ebtke.esdm.go.id tidak terjangkau dan esdm.go.id tidak punya rangkaian tahunan terbaca. Angka Ember/EI dan bauran PLN dipakai sebagai pengganti dengan definisi tercatat.',
+        'Realisasi bauran energi terbarukan (energi primer) nasional resmi ESDM/EBTKE per tahun (HEESI, capaian kinerja) tidak dipanen: ebtke.esdm.go.id tidak terjangkau dan esdm.go.id tidak punya rangkaian tahunan terbaca. Angka Ember/EI dan bauran PLN dipakai sebagai pengganti dengan definisi tercatat.',
         'Realisasi 2025 belum ada dari sumber terbaca; Lakin DJK 2025 hanya memuat target RUKN 15,9 persen untuk 2025.',
-        'Kapasitas EBT 2015-2019 dari Statistik 2020 (sebelum koreksi 2021); 2020-2024 dari Statistik 2024. PLTS Atap baru terpisah 2020+. Kapasitas 2025 belum ada.',
-        'Second NDC dan RUEN (Perpres 22/2017, target 45,2 GW EBT 2025) tidak dimasukkan: lampiran RUEN berupa gambar, dokumen Second NDC tidak terbaca. E-NDC 2022 dikutip lewat RUKN.',
+        'Kapasitas energi terbarukan 2015-2019 dari Statistik 2020 (sebelum koreksi 2021); 2020-2024 dari Statistik 2024. PLTS Atap baru terpisah 2020+. Kapasitas 2025 belum ada.',
+        'Second NDC dan RUEN (Perpres 22/2017, target 45,2 GW energi baru dan terbarukan 2025) tidak dimasukkan: lampiran RUEN berupa gambar, dokumen Second NDC tidak terbaca. E-NDC 2022 dikutip lewat RUKN.',
         'Kebutuhan investasi (Rp/USD) tidak dihitung: tidak ada biaya satuan bersumber di dokumen yang terbaca.',
         'Celah MW bertanda EST: bergantung faktor kapasitas tambahan (rendah/dasar/tinggi) dan kebutuhan listrik titik tengah KEN; hasil bukan ramalan.',
       ],

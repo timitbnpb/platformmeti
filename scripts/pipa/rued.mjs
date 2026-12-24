@@ -15,9 +15,9 @@ const T = [
   ['perda-b138377-13-2019', 24, 40, 2050, 'pasal', '24% (dua puluh empat persen) di tahun 2025 … 40% (empat puluh persen) di tahun 2050'],
   ['perda-b139262-10-2019', 30.51, 42.09, 2050, 'pasal', 'sampai dengan Tahun 2025 sebesar 30,51% … sampai dengan Tahun 2050 sebesar 42,09%'],
   ['perda-b139887-13-2019', 17.21, 30.97, 2050, 'pasal', 'ditargetkan mendekati sebesar 17,21% … tahun 2025 dan sebesar 30,97%'],
-  ['perda-b146550-6-2020', null, null, null, null, 'tak ada persentase bauran EBT; hanya pasokan EBT lokal (KTOE) di lampiran'],
+  ['perda-b146550-6-2020', null, null, null, null, 'tak ada persentase bauran energi baru dan terbarukan; hanya pasokan lokal (KTOE) di lampiran'],
   ['perda-b148301-9-2020', 23, 31, 2050, 'ruen', 'Pada tahun 2025 peran Energi baru terbarukan paling sedikit 23% … 2050 paling sedikit 31%'],
-  ['perda-b149415-7-2019', null, null, null, null, 'tak ada sasaran persentase EBT daerah di teks (hanya mengutip target nasional)'],
+  ['perda-b149415-7-2019', null, null, null, null, 'tak ada sasaran persentase energi baru dan terbarukan daerah di teks (hanya mengutip target nasional)'],
   ['perda-b168752-10-2019', 24, 39, 2050, 'pemodelan', 'pemodelan pasokan energi primer EBT … sebesar 24oh (0,62 MTOE) pada tahun 2025 dan 39o/o (8,30 MTOE) pada tahun 2050', true],
   ['perda-b168814-1-2020', null, null, null, null, 'tak ada angka persentase: PDF hanya batang tubuh'],
   ['perda-b171067-2-2021', 23, 31, 2050, 'ruen', 'pada tahun 2050 paling sedikit 31 % (tiga puluh satu persen)'],
@@ -55,7 +55,7 @@ export function bangun() {
     const w = wil.get(prov.kode);
     const k = w?.listrik?.kapasitas_jenis_mw;
     const ebtMw = k ? EBT.reduce((a, j) => a + (k[j] || 0), 0) : null;
-    const real = k ? { tahun: k.tahun, ebt_mw: ebtMw, total_mw: k.total, pangsa_kapasitas_persen: k.total ? +(100 * ebtMw / k.total).toFixed(1) : null, sumber_url: k.url, catatan: 'pangsa KAPASITAS terpasang EBT (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar' } : null;
+    const real = k ? { tahun: k.tahun, ebt_mw: ebtMw, total_mw: k.total, pangsa_kapasitas_persen: k.total ? +(100 * ebtMw / k.total).toFixed(1) : null, sumber_url: k.url, catatan: 'pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar' } : null;
     return {
       kode: prov.kode, provinsi: prov.nama, perda: `${r.nomor}/${r.tahun}`, judul: r.judul, perda_id: id,
       target: x25 == null ? null : { ebt_2025_persen: x25, ebt_akhir: { tahun: thAkhir, persen: xAkhir }, jenis, ...(tambah || {}) },

@@ -1,7 +1,7 @@
 /* Kerangka halaman informasi (paket pemda, kebijakan, desa energi, izin dan kontrak): kamus teks per halaman (/data/teks_<nama>.json,
    id+en), seksi exhibit, tabel urut berpaginasi bernomor, peta provinsi berlambang, kartu "butuh unduhan pemilik", sumber bertanggal.
    Hanya informasi: tidak ada kalkulator atau alat. Teks UI tinggal di kamus JSON, bukan di JS. */
-import { bahasa, angka, tanggal, bahasaData } from "/i18n.js";
+import { bahasa, angka, tanggal, namaBulan, bahasaData } from "/i18n.js";
 import { esc, ikon, nanti } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { exHtml } from "/inti/komponen.js";
@@ -22,7 +22,8 @@ export function tt(k, p) {
 }
 export const L = (o) => (o && typeof o === "object" ? o[bahasaData()] ?? o.id ?? "" : o ?? "");
 export const num = (v, d = 0) => angka(v, { desimal: d });
-export const tgl = (s) => tanggal(s);
+/* tanggal penuh, bulan ("2026-04"), atau tahun saja, menurut ketelitian sumbernya */
+export const tgl = (s) => (/^\d{4}-\d{2}$/.test(s) ? `${namaBulan(s + "-01")} ${s.slice(0, 4)}` : /^\d{4}$/.test(s) ? s : tanggal(s));
 export const url = (u) => (/^https:\/\//.test(u || "") ? u : null);
 export const tautan = (u, teks) => (url(u) ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(teks)}</a>` : esc(teks));
 export const labelPil = (k, jenis = "warn") => `<span class="jm-pil jm-pil-${jenis}">${esc(tt(k))}</span>`;

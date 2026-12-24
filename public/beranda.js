@@ -45,7 +45,7 @@ function gambarAngka() {
     if (!a) return "";
     const p = a.pembanding?.[0];
     return `<a class="bd-k" href="${ke}"><span class="bd-k-l">${ikon(ik, 18)}${esc(t("bd.k." + id))}</span><span class="bd-k-n"><b>${esc(fmt(a.nilai))}</b> ${esc(a.satuan === "%" ? "%" : ada("bd.u." + a.satuan) ? t("bd.u." + a.satuan) : a.satuan)}</span>
-      <span class="bd-sbr">${esc(t("bd.asal." + id))}, ${esc(a.tahun)}</span>${p ? `<span class="bd-sbr bd-sbr-p">${esc(t(p.tahun && p.tahun !== a.tahun ? "bd.banding_th" : "bd.banding", { nama: p.nama, n: fmt(p.nilai), tahun: p.tahun }))}</span>` : ""}${id === "kapasitas_proyek_konstruksi" && B.tahap?.konstruksi ? `<span class="bd-sbr">${esc(t("bd.k.bangun", { n: angka(B.tahap.konstruksi.n), b: angka(B.tahap.beroperasi?.n ?? 0) }))}</span>` : ""}${mini(a.seri)}</a>`;
+      <span class="bd-sbr">${esc(t("bd.asal." + id))}, ${esc(a.tahun)}</span>${p ? `<span class="bd-sbr bd-sbr-p">${esc(t(p.tahun && p.tahun !== a.tahun ? "bd.banding_th" : "bd.banding", { nama: p.nama, n: fmt(p.nilai) + (a.satuan === "%" ? "%" : ""), tahun: p.tahun }))}</span>` : ""}${id === "kapasitas_proyek_konstruksi" && B.tahap?.konstruksi ? `<span class="bd-sbr">${esc(t("bd.k.bangun", { n: angka(B.tahap.konstruksi.n), b: angka(B.tahap.beroperasi?.n ?? 0) }))}</span>` : ""}${mini(a.seri)}</a>`;
   }).join("");
 }
 function gambarPeta() {
@@ -154,7 +154,10 @@ function gambarTamu() {
 
 function gambar() {
   gambarTamu(); gambarBauran(); gambarAngka(); gambarTek(); gambarPeta(); gambarJelajah();
-  $("bdBaru").hidden = !B.minggu;   // tamu: potretnya tidak memuat baris rinci
+  if (!B.minggu) {   // tamu: potretnya tidak memuat baris rinci, jadi isi platform mengisi tempat peluang di samping tahap proyek
+    $("bdMinggu").hidden = true; $("bdPeluang").hidden = true; $("bdProyek").append($("bdAgenda"));
+    $("bdLead").dataset.i18n = "bd.lead_tamu"; $("bdLead").textContent = t("bd.lead_tamu");
+  }
   nanti(() => { if (B.minggu) gambarMinggu(); gambarAgenda(); gambarPeluang(); });
 }
 async function main() {

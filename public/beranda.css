@@ -38,7 +38,7 @@
 .bd-sp .bd-sp-i{fill:color-mix(in srgb,var(--accent) 12%,transparent);stroke:none}
 .bd-dua{display:grid;gap:24px;min-width:0}
 .bd-dua>*,.bd-dua>*>*{margin:0!important;min-width:0} /* mengalahkan jarak kartu beruntun jm.css: di kisi, jaraknya gap */
-.bd-dua>*{display:grid}
+.bd-dua>*{display:grid}.bd-dua[hidden],.bd-dua>[hidden]{display:none}
 .bd-dua .jm-ex{display:flex;flex-direction:column}
 .bd-dua .jm-ex>.jm-ex-bd{flex:1}
 /* peta */
