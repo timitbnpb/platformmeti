@@ -1,6 +1,7 @@
 /* Halaman /tentang (publik): hero berfoto warna asli, tentang METI dan Direktori, visi dan misi, roadmap (draf), struktur organisasi (kartu foto penuh wajah), FAQ, kontak.
    Teks dari kamus (tn.*); data statis /data/pengurus-meti.json, mitra-meti.json, tentang-kredit.json, ringkas.json, roadmap.json. */
 import "/inti/tautan_org.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { t, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
@@ -150,6 +151,7 @@ function kotakKontak() {
 }
 
 await mulaiHalaman();
+ringkasPonsel({ buka: 2, per: 4, daftar: ".tn-kisi" });
 const isi = document.getElementById("isi");
 try {
   const [p, m, k, r, rm, mw] = await Promise.all([muat("pengurus-meti"), muat("mitra-meti"), muat("tentang-kredit"), muat("ringkas"), muat("roadmap").catch(() => null), muat("meti-wilayah").catch(() => ({ provinsi: [], versi_angka: [] }))]);

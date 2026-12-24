@@ -1,6 +1,7 @@
 /* /sejarah: linimasa energi terbarukan Indonesia per dekade + grafik kapasitas terpasang (IRENA). Data /data/sejarah.json
    (scripts/pipa/sejarah_bangun.mjs), teks /data/teks_sejarah.json. Tiap peristiwa bertaut ke proyek, organisasi, regulasi, istilah, topik. */
 import { rumahTopik } from "/inti/rumah_tek.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
 import { tanggal } from "/i18n.js";
@@ -116,6 +117,7 @@ function pasang() {
 let resizeT = 0, lebar = innerWidth < 640;
 (async () => {
   await mulaiHalaman();
+  ringkasPonsel({ buka: 2, per: 2, daftar: "#sj-daftar" });
   $("isi").innerHTML = hantuHtml(6);
   try { [d] = await Promise.all([muatData("sejarah.json"), muatTeks("sejarah")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   $("isi").replaceChildren();

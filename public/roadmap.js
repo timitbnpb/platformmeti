@@ -2,6 +2,7 @@
    INP: filter kelas dan geser kuartal hanya mengubah satu atribut atau satu CSS variable; panel rincian membuka chrome-nya
    seketika, isi beratnya menyusul sesudah satu bingkai tercat (nanti()). Komentar dirender lewat esc(), tidak pernah HTML mentah. */
 import { mulaiHalaman } from "/inti/kepala.js";
+import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { t, ada, angka, tanggal, tanggalDariUnix, bahasa } from "/i18n.js";
 import { api, esc, nanti, ikon, hantuHtml } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
@@ -474,6 +475,7 @@ function pasang() {
 
 (async function mulai() {
   await mulaiHalaman();
+  ringkasPonsel({ buka: 2, per: 3, daftar: ".rm-pasti,.rm-bers-grid" });
   try {
     const r = await fetch("/data/roadmap.json", { credentials: "same-origin" });
     if (!r.ok) throw new Error("data");

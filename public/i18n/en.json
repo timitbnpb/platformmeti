@@ -512,7 +512,7 @@
  "reg.jenis.keppres": "Presidential Decree (Keppres)",
  "reg.jenis.inpres": "Presidential Instruction (Inpres)",
  "reg.jenis.permen": "Ministerial Regulation (Permen)",
- "reg.jenis.perda": "Regional Regulation (Perda)",
+ "reg.jenis.perda": "Regional rules (Perda, Pergub)",
  "reg.jenis.lainnya": "Other",
  "reg.status.berlaku": "In force",
  "reg.status.diubah": "Amended",

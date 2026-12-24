@@ -209,6 +209,19 @@ if (typeof window !== "undefined" && !window.__jmPageshow) {
     }).catch(() => {});
   });
 }
+/* Ponsel: halaman yang ternyata lebih dari sepuluh layar diringkas sendiri (ringkas_ponsel.js), selama pembaca masih di atas.
+   Halaman yang memanggil ringkasPonsel dengan pilihannya sendiri tidak terpengaruh. */
+function ringkasOtomatis() {
+  const utama = document.querySelector("main");
+  if (!utama || location.pathname === "/" || !matchMedia("(max-width:767px)").matches) return;
+  const o = new ResizeObserver(() => {
+    if (utama.scrollHeight < innerHeight * 10) return;
+    o.disconnect();
+    if (scrollY < innerHeight) import("/inti/ringkas_ponsel.js").then((m) => m.ringkasPonsel({ buka: 2, per: 8 })).catch(() => {});
+  });
+  o.observe(utama);
+}
+
 export async function mulaiHalaman() {
   /* akun dan kamus diminta bersamaan; kamus kedua hanya bila bahasa akun berbeda dan belum ada pilihan di perangkat */
   const [saya] = await Promise.all([ambilSaya(), mulaiBahasa()]);
@@ -244,6 +257,7 @@ export async function mulaiHalaman() {
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
   pasangPilih();
   if (saya.masuk) catatHalaman();
+  ringkasOtomatis();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});
   return saya;
 }

@@ -411,7 +411,7 @@ export async function pasang(saya) {
     try { [D] = await Promise.all([muat("kalender"), siapTautan("org")]); RILIS = await fetch("/data/kalender_rilis.json").then((r) => (r.ok ? r.json() : { baris: [] })).then((d) => d.baris, () => []); LIBUR = await muat("libur").then((l) => new Map(l.baris.sort((a, c) => (a.jenis === "libur_nasional" ? 1 : 0) - (c.jenis === "libur_nasional" ? 1 : 0)).map((b) => [b.tanggal, b])), () => new Map()); } catch (e) { isi.innerHTML = galatHtml("layanan"); return; }
     const deep = /^#acara-(.+)$/.exec(location.hash)?.[1], tuju = deep && D.baris.find((b) => b.id === deep);
     if (tuju) S.bulan = bulanDari(tuju.tanggal);
-    else if (!S.bulan) { const kini = KINI.slice(0, 7); S.bulan = D.baris.some((b) => bulanDari(b.tanggal) === kini) ? kini : bulanDari(D.baris.filter((b) => b.tanggal <= KINI).pop()?.tanggal || D.baris[D.baris.length - 1].tanggal); }
+    else if (!S.bulan) { const kini = KINI.slice(0, 7); S.bulan = D.baris.some((b) => bulanDari(b.tanggal) === kini) ? kini : bulanDari((D.baris.find((b) => b.tanggal >= KINI) || D.baris[D.baris.length - 1]).tanggal); }
     gambarKepala(); gambarIsi();
     if (tuju) bukaAcara(deep);
     if (!saya || saya.masuk !== false) { muatBukti(); pasangTautanKalender(); }

@@ -449,7 +449,7 @@ for (const id of ["pjLapis", "pjDrawer"]) { $(id).addEventListener("toggle", () 
 if (innerWidth >= 1000) { geserPanel($("pjLapis"), { kunci: "lapis" }); geserPanel($("pjDrawer"), { kunci: "drawer" }); }
 function bukaPeta() {
   muatMapLibre().then(() => {
-    peta = new maplibregl.Map({ container: "pjPeta", style: gaya(), bounds: [[94, -11.5], [141.5, 6.5]], fitBoundsOptions: { padding: padPanel() }, minZoom: 3, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
+    peta = new maplibregl.Map({ container: "pjPeta", style: gaya(), bounds: [[94, -11.5], [141.5, 6.5]], fitBoundsOptions: { padding: padPanel() }, minZoom: 2, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     peta.on("style.load", () => { rapikanPeta(peta); pasangLapisan(); pasangBatas(); petaSiap = true; });
     peta.addControl(new maplibregl.ScaleControl({ unit: "metric", maxWidth: 90 }), "bottom-left");
@@ -654,7 +654,7 @@ function miniPeta(r) {
     const geo = prov && kode ? await (geoProv ??= ambil("/geo/provinsi.json").catch(() => null)) : null;
     const fit = geo ? geo.features.find((f) => String(f.properties.kode) === String(kode)) : null;
     const z = { titik_persis: 11, kabupaten: 8 }[L.presisi] || 5;
-    petaMini = new maplibregl.Map({ container: el, style: gaya(), center: [L.lng, L.lat], zoom: z, minZoom: 3, maxZoom: 16, dragRotate: false, attributionControl: { compact: true } });
+    petaMini = new maplibregl.Map({ container: el, style: gaya(), center: [L.lng, L.lat], zoom: z, minZoom: 2, maxZoom: 16, dragRotate: false, attributionControl: { compact: true } });
     petaMini.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     if (fit) {
       const b = new maplibregl.LngLatBounds();
@@ -721,7 +721,7 @@ function miniProgram(g) {
   if (!pts.length) { el.textContent = t("pj.presisi.tak"); el.classList.add("jm-bantu"); return; }
   muatMapLibre().then(() => {
     if (!el.isConnected) return;
-    petaMini = new maplibregl.Map({ container: el, style: gaya(), center: [pts[0].p.lokasi.lng, pts[0].p.lokasi.lat], zoom: 6, minZoom: 3, maxZoom: 16, dragRotate: false, attributionControl: { compact: true } });
+    petaMini = new maplibregl.Map({ container: el, style: gaya(), center: [pts[0].p.lokasi.lng, pts[0].p.lokasi.lat], zoom: 6, minZoom: 2, maxZoom: 16, dragRotate: false, attributionControl: { compact: true } });
     const b = new maplibregl.LngLatBounds(); for (const r of pts) b.extend([r.p.lokasi.lng, r.p.lokasi.lat]);
     const pas = () => { petaMini.resize(); if (pts.length > 1) petaMini.fitBounds(b, { padding: 36, maxZoom: 9, duration: 0 }); else petaMini.jumpTo({ center: b.getCenter(), zoom: 9 }); };
     pas();

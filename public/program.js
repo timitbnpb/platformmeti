@@ -306,7 +306,7 @@ function bukaPeta(g) {
     if (!el.isConnected) return;
     const b = new maplibregl.LngLatBounds();
     for (const p of pts) b.extend([p.lng, p.lat]);
-    peta = new maplibregl.Map({ container: el, style: gaya(), bounds: b, fitBoundsOptions: { padding: { top: 100, bottom: 48, left: 40, right: 40 }, maxZoom: 9 }, minZoom: 3, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
+    peta = new maplibregl.Map({ container: el, style: gaya(), bounds: b, fitBoundsOptions: { padding: { top: 100, bottom: 48, left: 40, right: 40 }, maxZoom: 9 }, minZoom: 2, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     peta.on("style.load", () => {
       rapikan(peta);

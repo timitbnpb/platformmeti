@@ -83,7 +83,7 @@ export function kartu(H) {
       const f = g?.features.find((x) => String(x.properties.kode) === p.kode); if (!f) throw new Error("geo");
       const b = new maplibregl.LngLatBounds(), polis = f.geometry.type === "Polygon" ? [f.geometry.coordinates] : f.geometry.coordinates;
       for (const poli of polis) for (const [x, y] of poli[0]) b.extend([x, y]);
-      const peta = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron"), bounds: b, fitBoundsOptions: { padding: 32 }, minZoom: 3, maxZoom: 14, dragRotate: false, pitchWithRotate: false, scrollZoom: false, cooperativeGestures: true, attributionControl: { compact: true } });
+      const peta = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron"), bounds: b, fitBoundsOptions: { padding: 32 }, minZoom: 2, maxZoom: 14, dragRotate: false, pitchWithRotate: false, scrollZoom: false, cooperativeGestures: true, attributionControl: { compact: true } });
       const reset = () => peta.fitBounds(b, { padding: 32, duration: 400 });
       new ResizeObserver(() => peta.resize()).observe(el); // wadah baru berlebar penuh setelah tata letak selesai
       peta.on("load", () => { peta.resize(); peta.fitBounds(b, { padding: 40, duration: 0 }); });

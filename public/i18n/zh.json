@@ -4493,5 +4493,6 @@
  "mk.u.lcoe": "平准化度电成本",
  "mk.u.dscr": "最低偿债备付率",
  "alat.sbm": "桶油当量",
- "bd.lead_tamu": "国家官方数据与项目分布。登录后可逐项查看数据。"
+ "bd.lead_tamu": "国家官方数据与项目分布。登录后可逐项查看数据。",
+ "reg.jenis.perda": "地方法规（Perda、Pergub）"
 }

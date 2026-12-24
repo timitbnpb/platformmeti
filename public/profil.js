@@ -79,7 +79,7 @@ export function petaTitik(el, rows, { zoomSatu = 9, klik = true } = {}) {
   if (!el || !pts.length) return;
   muatMapLibre().then(() => {
     if (!el.isConnected) return;
-    const m = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron"), center: [pts[0].lng, pts[0].lat], zoom: 5, minZoom: 3, maxZoom: 14, dragRotate: false, attributionControl: { compact: true } });
+    const m = new maplibregl.Map({ container: el, style: "https://tiles.openfreemap.org/styles/" + (gelap() ? "dark" : "positron"), center: [pts[0].lng, pts[0].lat], zoom: 5, minZoom: 2, maxZoom: 14, dragRotate: false, attributionControl: { compact: true } });
     const b = new maplibregl.LngLatBounds(); pts.forEach((r) => b.extend([r.lng, r.lat]));
     const pas = () => { m.resize(); if (pts.length > 1) m.fitBounds(b, { padding: 48, maxZoom: 9, duration: 0 }); else m.jumpTo({ center: b.getCenter(), zoom: zoomSatu }); };
     pas();

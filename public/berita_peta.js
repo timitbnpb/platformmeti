@@ -115,7 +115,7 @@ export async function pasangPeta(rows, { onCari, baris } = {}) {
     for (const [id, [kunci, f]] of baru) if (!MARK.has(id)) { const m = new maplibregl.Marker({ element: donat(f) }).setLngLat(f.geometry.coordinates).addTo(peta); m.kunci = kunci; MARK.set(id, m); }
   };
   peta?.remove();
-  peta = new maplibregl.Map({ container: el, style: gaya(), bounds: BATAS_ID, fitBoundsOptions: { padding: padding() }, minZoom: 3, maxZoom: 10, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
+  peta = new maplibregl.Map({ container: el, style: gaya(), bounds: BATAS_ID, fitBoundsOptions: { padding: padding() }, minZoom: 2, maxZoom: 10, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
   peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
   peta.on("style.load", lapis);
   for (const ev of ["sourcedata", "moveend", "idle"]) peta.on(ev, donatBaru);
