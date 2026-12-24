@@ -68,13 +68,13 @@ export function panelKoreksi(panel) {
     else if (!S.baris.length) el.innerHTML = kosongHtml("kor.kosong_antrean");
     else {
       const baris = S.baris.map((r) => {
-        const rec = S.P[r.entitas]?.get(r.entitas_id), kini = r.nilai_sekarang ?? nilaiKolom(rec, r.kolom), u = aman(r.sumber_url);
+        const rec = S.P[r.entitas]?.get(r.entitas_id), kini = r.nilai_sekarang ?? r.nilai_tampil ?? nilaiKolom(rec, r.kolom), u = aman(r.sumber_url);
         const aksi = r.status && r.status !== "baru" ? pilSt(r.status) : `<div class="jm-sel-aksi"><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-utama" data-aksi="setuju" data-id="${esc(r.id)}">${ikon("centang", 16)}${esc(t("kor.setujui"))}</button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-aksi="tolak" data-id="${esc(r.id)}">${ikon("silang", 16)}${esc(t("kor.tolak"))}</button></div>`;
         return `<tr><td data-l="${esc(t("kor.c.entitas"))}">${entitasSel(r, S.P)}</td><td data-l="${esc(t("kor.c.kolom"))}">${esc(labelKolom(r.kolom))}</td>
           <td data-l="${esc(t("kor.c.banding"))}"><div class="jm-adm-banding"><span><small>${esc(t("kor.f.sekarang"))}</small>${esc(kini || t("kor.kosong"))}</span><span class="jm-adm-usul"><small>${esc(t("kor.f.usulan"))}</small>${esc(r.nilai_usulan)}</span></div></td>
-          <td data-l="${esc(t("kor.c.alasan"))}">${esc(r.alasan || "-")}</td>
-          <td data-l="${esc(t("kor.c.sumber"))}">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 40))}</a>` : "-"}</td>
-          <td class="jm-nowrap" data-l="${esc(t("kor.c.waktu"))}">${tgl(r.dibuat ?? r.waktu)}</td><td data-l="${esc(t("admin.k.aksi"))}">${aksi}</td></tr>`;
+          <td data-l="${esc(t("kor.c.alasan"))}">${esc(r.alasan || "-")}${r.pengusul ? `<small>${esc(t("kor.c.pengusul"))}: ${esc(r.pengusul)}</small>` : ""}</td>
+          <td data-l="${esc(t("kor.c.sumber"))}">${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(u.replace(/^https?:\/\/(www\.)?/, "").slice(0, 40))}</a>` : "-"}${r.dokumen_nama ? `<a class="jm-tbl jm-tbl-kecil" href="/api/koreksi/${encodeURIComponent(r.id)}/dokumen" target="_blank" rel="noopener">${ikon("tautan", 16)}${esc(t("kor.dok_buka"))}</a>` : ""}</td>
+          <td class="jm-nowrap" data-l="${esc(t("kor.c.waktu"))}">${tgl(r.dibuat_pada ?? r.dibuat ?? r.waktu)}</td><td data-l="${esc(t("admin.k.aksi"))}">${aksi}</td></tr>`;
       }).join("");
       el.innerHTML = `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${["kor.c.entitas", "kor.c.kolom", "kor.c.banding", "kor.c.alasan", "kor.c.sumber", "kor.c.waktu"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}<th scope="col" data-urut="tidak">${esc(t("admin.k.aksi"))}</th></tr></thead><tbody>${baris}</tbody></table></div>`;
     }
@@ -96,7 +96,7 @@ export function panelKoreksi(panel) {
     try {
       await api(`/api/admin/koreksi/${encodeURIComponent(S.pilih.id)}`, { metode: "POST", badan: { aksi: S.pilih.aksi, catatan: dlg.querySelector("#kCatatan").value.trim() } });
       dlg.close(); muat();
-    } catch (err) { tbl.disabled = false; dlg.querySelector("#kPesan").innerHTML = pesanHtml("galat", err.kode === "fitur_belum_aktif" ? t("adm.belum_aktif") : err.status === 409 ? t("kor.sudah_diputus") : galatTeks(err.kode || "umum")); }
+    } catch (err) { tbl.disabled = false; dlg.querySelector("#kPesan").innerHTML = pesanHtml("galat", err.kode === "fitur_belum_aktif" ? t("adm.belum_aktif") : err.status === 409 ? t("kor.sudah_diputus") : err.status === 403 ? t("kor.sendiri") : galatTeks(err.kode || "umum")); }
   }
 }
 

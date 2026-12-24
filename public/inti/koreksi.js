@@ -1,8 +1,8 @@
-/* Laporkan koreksi: tombol + modal form -> POST /api/koreksi. Dipakai /o/, /p/, regulasi, dan admin (Kesehatan data).
+/* Laporkan koreksi: tombol + modal form -> POST /api/koreksi (multipart: nilai benar, alasan, sumber https, dokumen). Dipakai /o/, /p/, regulasi, dan admin (Kesehatan data).
    Angka dataset (entitas "dataset"): id = nama berkas di katalog data ("air_energi.json"), kolom = kunci angka itu, dan nilai yang tampil
    di layar ikut dikirim sebagai nilai_tampil (wajib bagi server). Kolomnya tetap satu, jadi pemilih kolom diganti nama angkanya.
    Umpan balik tampil di dalam dialog (dialog modal menutupi toast). */
-import { t, ada } from "/i18n.js";
+import { t, ada, tanggal, tanggalDariUnix } from "/i18n.js";
 import { esc, ikon, api, galatTeks, pesanHtml } from "/inti/umum.js";
 
 const KOLOM = {
@@ -68,7 +68,8 @@ export async function bukaKoreksi({ entitas, id, nama, kolom, nilai }) {
     <div class="jm-medan"><span class="jm-bantu">${esc(t("kor.f.sekarang"))}</span><strong id="korNow">-</strong></div>
     <div class="jm-medan"><label for="korNilai">${esc(t("kor.f.usulan"))}</label><textarea class="jm-isian" id="korNilai" rows="2" maxlength="500" required></textarea></div>
     <div class="jm-medan"><label for="korAlasan">${esc(t("kor.f.alasan"))}</label><textarea class="jm-isian" id="korAlasan" rows="3" maxlength="1000" required></textarea></div>
-    <div class="jm-medan"><label for="korSumber">${esc(t("kor.f.sumber"))}</label><input class="jm-isian" id="korSumber" type="url" inputmode="url" autocomplete="off" maxlength="500" placeholder="https://"></div>
+    <div class="jm-medan"><label for="korSumber">${esc(t("kor.f.sumber"))}</label><input class="jm-isian" id="korSumber" type="url" inputmode="url" autocomplete="off" maxlength="500" placeholder="https://" required></div>
+    <div class="jm-medan"><label for="korDok">${esc(t("kor.f.dokumen"))}</label><input class="jm-isian" id="korDok" type="file" accept="application/pdf,image/png,image/jpeg,image/webp" aria-describedby="korDokBantu" required><span class="jm-bantu" id="korDokBantu">${esc(t("kor.f.dokumen_bantu"))}</span></div>
     <div id="korPesan"></div>
     <div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama" id="korKirim">${esc(t("kor.kirim"))}</button><button type="button" class="jm-tbl" data-aksi="batal">${esc(t("jm.batal"))}</button></div></form>`;
   if (!d.open) d.showModal();
@@ -79,23 +80,55 @@ export async function bukaKoreksi({ entitas, id, nama, kolom, nilai }) {
   if (d.open) sekarang();
 }
 
+// Foto digambar ulang lewat kanvas supaya EXIF dan lokasi GPS tidak ikut terkirim (server juga menolaknya).
+async function siapDokumen(file) {
+  if (!file.type.startsWith("image/")) return file;
+  const bmp = await createImageBitmap(file), skala = Math.min(1, 2000 / Math.max(bmp.width, bmp.height));
+  const c = Object.assign(document.createElement("canvas"), { width: Math.round(bmp.width * skala), height: Math.round(bmp.height * skala) });
+  c.getContext("2d").drawImage(bmp, 0, 0, c.width, c.height);
+  const blob = await new Promise((ok, gagal) => c.toBlob((b) => (b ? ok(b) : gagal(new Error("kanvas"))), "image/webp", 0.9));
+  return new File([blob], file.name.replace(/\.[^.]+$/, "") + (blob.type === "image/webp" ? ".webp" : ".png"), { type: blob.type });
+}
+
 async function kirim(e) {
   e.preventDefault();
   const f = e.target, $ = (i) => f.querySelector("#" + i);
-  const badan = { entitas: f.dataset.ent, entitas_id: f.dataset.eid, kolom: $("korKolom").value, nilai_usulan: $("korNilai").value.trim(), alasan: $("korAlasan").value.trim() };
+  const salah = (kunci, el) => { $("korPesan").innerHTML = pesanHtml("galat", t(kunci)); el?.focus(); };
+  const badan = { entitas: f.dataset.ent, entitas_id: f.dataset.eid, kolom: $("korKolom").value, nilai_usulan: $("korNilai").value.trim(), alasan: $("korAlasan").value.trim(), sumber_url: $("korSumber").value.trim() };
   if (badan.entitas === "dataset") badan.nilai_tampil = String(tetap?.nilai ?? "").trim().slice(0, 500);
-  const u = $("korSumber").value.trim();
-  if (u) { if (!/^https?:\/\//i.test(u)) { $("korPesan").innerHTML = pesanHtml("galat", t("kor.url_salah")); return; } badan.sumber_url = u; }
-  if (!badan.nilai_usulan || !badan.alasan) { $("korPesan").innerHTML = pesanHtml("galat", galatTeks("salah-masukan")); return; }
+  const dok = $("korDok").files[0];
+  if (!badan.nilai_usulan) return salah("kor.wajib", $("korNilai"));
+  if (!badan.alasan) return salah("kor.wajib", $("korAlasan"));
+  if (!/^https:\/\/\S{4,}$/i.test(badan.sumber_url)) return salah("kor.url_salah", $("korSumber"));
+  if (!dok) return salah("kor.dok_wajib", $("korDok"));
   const tbl = $("korKirim");
   tbl.disabled = true;
   try {
-    await api("/api/koreksi", { metode: "POST", badan });
-    f.innerHTML = `<h2 id="korJudul">${esc(t("kor.terima_kasih"))}</h2>${pesanHtml("ok", t("kor.terkirim"))}<div class="jm-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-aksi="batal">${esc(t("jm.tutup"))}</button></div>`;
+    const fd = new FormData();
+    for (const [k, v] of Object.entries(badan)) fd.set(k, v);
+    const berkas = await siapDokumen(dok).catch(() => null);
+    if (!berkas) { tbl.disabled = false; return salah("kor.dok_salah", $("korDok")); }
+    if (berkas.size > 5 * 1024 * 1024) { tbl.disabled = false; return salah("kor.dok_besar", $("korDok")); }
+    fd.set("dokumen", berkas, berkas.name);
+    const r = await fetch("/api/koreksi", { method: "POST", credentials: "same-origin", headers: { "x-pb": "1" }, body: fd });
+    if (!r.ok) throw Object.assign(new Error("kirim"), { status: r.status, kode: (await r.json().catch(() => ({}))).kode });
+    f.innerHTML = `<h2 id="korJudul">${esc(t("kor.terima_kasih"))}</h2>${pesanHtml("ok", t("kor.terkirim"))}<div class="jm-aksi"><a class="jm-tbl" href="/saya#syKoreksi">${esc(t("kor.saya.lihat"))}</a><button type="button" class="jm-tbl jm-tbl-utama" data-aksi="batal">${esc(t("jm.tutup"))}</button></div>`;
   } catch (err) {
     tbl.disabled = false;
-    $("korPesan").innerHTML = pesanHtml("galat", err.kode === "fitur_belum_aktif" ? t("adm.belum_aktif") : err.status === 429 ? t("kor.laju") : galatTeks(err.kode || "umum"));
+    $("korPesan").innerHTML = pesanHtml("galat", err.kode === "fitur_belum_aktif" ? t("adm.belum_aktif") : err.status === 429 ? t("kor.laju") : err.status === 415 ? t("kor.dok_salah") : err.status === 413 ? t("kor.dok_besar") : err.status === 422 ? t("kor.ditolak_isi") : galatTeks(err.kode || "umum"));
   }
+}
+
+/** Catatan "Dikoreksi" di profil dan regulasi: koreksi disetujui (kolom, nilai benar, sumber, tanggal). Kosong atau gagal = tidak tampil. */
+export async function catatanDikoreksi(entitas, id, wadah) {
+  if (!wadah) return;
+  let baris;
+  try { ({ baris } = await api(`/api/koreksi/terbit/${entitas}/${encodeURIComponent(id)}`)); } catch { return; }
+  if (!baris?.length) return;
+  const el = document.createElement("section");
+  el.className = "jm-koreksi-terbit";
+  el.innerHTML = `<h3>${ikon("centang", 16)} ${esc(t("kor.terbit.judul"))}</h3><ul>${baris.map((b) => `<li><b>${esc(labelKolom(b.kolom))}</b>: ${esc(b.nilai)} <small>${esc(tanggal(tanggalDariUnix(b.tanggal)))}</small>${/^https:\/\//.test(b.sumber_url || "") ? ` <a href="${esc(b.sumber_url)}" target="_blank" rel="noopener noreferrer">${esc(t("kor.c.sumber"))}</a>` : ""}</li>`).join("")}</ul>`;
+  wadah.append(el);
 }
 
 document.addEventListener("click", (e) => {

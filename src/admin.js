@@ -1,7 +1,10 @@
 // admin.js: koreksi publik + putusan, statistik agregat, konten beranda, jejak admin (migrasi 0010). Semua D1 lewat hak.js.
 import * as hak from "./hak.js";
 import { petaHalaman } from "./lalin.js";
-import { bacaBiner, bacaBody, bacaPotret, cacheTepi, gagal, ipHash, json, perlu, PRIVAT, sha } from "./util.js";
+import { acak, bacaBiner, bacaBody, bacaPotret, cacheTepi, formTerbatas, gagal, ipHash, json, perlu, PRIVAT, sha } from "./util.js";
+import { adaMetadata, disposisi } from "./agenda.js";
+import { denganLampiran, namaAman, sniff } from "./pesan.js";
+import { adaDataPribadi, bukti, hanyaKunci } from "./portal.js";
 
 const ADM = ["admin", "super"];
 const KURASI = ["kurator", "admin", "super"]; // koreksi: sel MATRIKS T
@@ -9,6 +12,21 @@ const NONAKTIF = () => json({ galat: "Fitur belum aktif.", kode: "fitur_belum_ak
 const str = (v, min, max) => typeof v === "string" && v.trim().length >= min && v.trim().length <= max;
 const ENTITAS = ["organisasi", "proyek", "regulasi", "orang", "dataset"]; // dataset (0056): entitas_id = nama berkas potret di katalog_data.json
 const TERLARANG = /nik|alamat|lahir|agama|kawin|biometrik|sandi|garam/i; // KPV §1 butir 3: data terlarang tak diterima
+export const MAKS_DOKUMEN = 5 * 1024 * 1024;
+const TIPE_DOKUMEN = { "application/pdf": "pdf", "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp" };
+const KUNCI_KOREKSI = ["entitas", "entitas_id", "kolom", "nilai_usulan", "alasan", "sumber_url", "nilai_tampil"];
+// Kolom yang wajar memuat deret angka panjang tidak disaring sebagai data pribadi, tetapi bentuknya diperiksa ketat (bukan jalan nomor telepon).
+const ANGKA = "(0|[1-9]\\d{0,2}([.,]\\d{3}){1,3}|[1-9]\\d{0,6})([.,]\\d{1,3})?";
+const RE_KAPASITAS = new RegExp(`^${ANGKA} ?(k|M|G|T)?(W|Wp|We|Wth|Wh)$|^${ANGKA} ?(ton|ton sampah|kl|liter)(/(hari|tahun))?$`, "i");
+const RE_BESARAN = /^-?(0|[1-9]\d{0,2}([.,]\d{3}){1,4})([.,]\d{1,6})?$/; // angka dataset berpemisah ribuan
+const tautanSah = (v) => { try { return !/(^|\.)(wa\.me|whatsapp\.com|t\.me)$/.test(new URL(bukti(v, true)).hostname); } catch { return false; } };
+const koordinatSah = (v) => {
+  const m = v.match(/^(-?\d{1,2}(?:\.\d{1,10})?) *, *(-?\d{1,3}(?:\.\d{1,10})?)$/);
+  return !!m && Math.abs(m[1]) <= 90 && Math.abs(m[2]) <= 180;
+};
+const PERIKSA_KOLOM = { koordinat: koordinatSah, situs: tautanSah, logo: tautanSah, url_pdf: tautanSah, url_sumber: tautanSah, kapasitas: (v) => RE_KAPASITAS.test(v) };
+// Satu saringan nilai usulan untuk semua jalur (multipart dan JSON).
+const nilaiSah = (ds, kolom, v) => (!ds && Object.hasOwn(PERIKSA_KOLOM, kolom) ? PERIKSA_KOLOM[kolom](v) : (ds && RE_BESARAN.test(v)) || !adaDataPribadi(v));
 const RE_ID = /^[A-Za-z0-9_.:-]{1,80}$/, RE_KOLOM = /^[a-z0-9_]{1,60}$/, RE_BERKAS = /^[a-z0-9_-]+(\/[a-z0-9_.-]+)*\.json$/;
 
 // Kata cari: huruf kecil, spasi dirapatkan, maks 60; dibuang bila mirip surel/telepon (>= 8 digit) atau < 2 huruf.
@@ -27,21 +45,63 @@ export function normalisasiHalaman(v) {
 }
 
 export const rute = {
-  // Publik. Batas 5/jam per koneksi (hash harian, tak disimpan di tabel usulan).
-  "POST /api/koreksi": async (req, env) => {
-    const b = await bacaBody(req, 8192);
-    const sumber = b.sumber_url == null || b.sumber_url === "" ? null : b.sumber_url;
+  // Akun masuk, 5/jam. Multipart: nilai benar, alasan, sumber https, dan dokumen bukti. JSON hanya untuk catatan "kebutuhan_data" (hasil cari kosong).
+  "POST /api/koreksi": async (req, env, ctx, p) => {
+    const akun = perlu(p);
+    const multi = /^multipart\/form-data/i.test(req.headers.get("content-type") || "");
+    let b, berkas = null;
+    if (multi) {
+      if ((await hak.catatLaju(env, "koreksi:kxu" + akun.id, 3600)) > 20) return gagal("laju_terlampaui"); // sebelum badan sampai 5 MB dibaca; batas kiriman sah tetap 5 di bawah
+      const fd = await formTerbatas(req, MAKS_DOKUMEN + 65536);
+      berkas = fd.get("dokumen"); fd.delete("dokumen");
+      b = Object.fromEntries([...fd].map(([k, v]) => [k, typeof v === "string" ? v.replace(/\r\n/g, "\n") : v]));
+    } else b = await bacaBody(req, 8192);
+    hanyaKunci(b, KUNCI_KOREKSI);
     const ds = b.entitas === "dataset";
+    if (!multi && !(ds && b.kolom === "kebutuhan_data")) return gagal("masukan_salah", 422);
     // dataset: nama berkas berjalur (cari/berita.json) dan nilai yang tampil di layar (wajib); entitas lain tidak menerima nilai_tampil.
     if (ds ? !(typeof b.entitas_id === "string" && b.entitas_id.length <= 80 && RE_BERKAS.test(b.entitas_id) && str(b.nilai_tampil, 1, 500)) : b.nilai_tampil !== undefined) return gagal("masukan_salah", 422);
     if (!ENTITAS.includes(b.entitas) || !(ds || RE_ID.test(String(b.entitas_id ?? ""))) || !RE_KOLOM.test(String(b.kolom ?? "")) || TERLARANG.test(b.kolom)
-      || !str(b.nilai_usulan, 1, 2000) || !str(b.alasan, 1, 1000)
-      || (sumber !== null && !(typeof sumber === "string" && /^https:\/\/[^\s]{4,}$/.test(sumber) && sumber.length <= 600))) return gagal("masukan_salah", 422);
-    if ((await hak.sistem.catatLaju(env, "koreksi:" + await ipHash(env, req), 3600)) > 5) return gagal("laju_terlampaui");
+      || !str(b.nilai_usulan, 1, 2000) || !str(b.alasan, 1, 1000)) return gagal("masukan_salah", 422);
+    if (adaDataPribadi(b.alasan) || !nilaiSah(ds, b.kolom, b.nilai_usulan.trim())) return gagal("masukan_salah", 422);
+    let dok = null, sumber = null;
+    if (multi) {
+      sumber = bukti(b.sumber_url, true);
+      if (!berkas || typeof berkas === "string" || !berkas.size) return gagal("masukan_salah", 422);
+      if (berkas.size > MAKS_DOKUMEN) return gagal("terlalu_besar");
+      const data = new Uint8Array(await berkas.arrayBuffer()), tipe = sniff(data);
+      if (!TIPE_DOKUMEN[tipe]) return gagal("masukan_salah", 415);
+      if (tipe !== "application/pdf" && adaMetadata(data, TIPE_DOKUMEN[tipe])) return gagal("masukan_salah", 422); // EXIF/GPS tidak boleh tersimpan
+      dok = { data, tipe, nama: namaAman(berkas.name) };
+    }
+    if ((await hak.catatLaju(env, "koreksi:kx" + akun.id, 3600)) > 5) return gagal("laju_terlampaui");
     if (ds && !((await bacaPotret(env, req, "katalog_data"))?.berkas ?? []).some((x) => x?.berkas === b.entitas_id)) return gagal("tidak_ditemukan"); // sesudah laju: katalog ~450 KB
-    const r = await hak.koreksiBaru(env, { entitas: b.entitas, entitas_id: b.entitas_id, kolom: b.kolom, nilai_usulan: b.nilai_usulan.trim(), alasan: b.alasan.trim(), sumber_url: sumber,
-      nilai_tampil: ds ? b.nilai_tampil.trim() : null });
+    const kunci = "koreksi/" + acak(16);
+    const r = await denganLampiran(env, dok, kunci, (meta) => hak.koreksiBaru(env, akun, { entitas: b.entitas, entitas_id: b.entitas_id, kolom: b.kolom, nilai_usulan: b.nilai_usulan.trim(), alasan: b.alasan.trim(), sumber_url: sumber,
+      nilai_tampil: ds ? b.nilai_tampil.trim() : null }, meta && { ...meta, kunci }));
     return r ? json({ id: r.id }, 201, PRIVAT) : NONAKTIF();
+  },
+
+  "GET /api/koreksi/saya": async (req, env, ctx, p) => {
+    const r = await hak.koreksiDaftar.saya(env, perlu(p));
+    return r ? json({ baris: r }, 200, PRIVAT) : NONAKTIF();
+  },
+
+  // Dokumen bukti: hanya pengusul dan peninjau; selain itu 404.
+  "GET /api/koreksi/:id/dokumen": async (req, env, ctx, p) => {
+    const akun = perlu(p);
+    if (!/^\d{1,12}$/.test(p.params.id)) return gagal("tidak_ditemukan");
+    const d = await hak.koreksiDaftar.dokumen(env, akun, p.params.id);
+    const o = d && env.BERKAS ? await env.BERKAS.get(d.kunci) : null;
+    if (!o) return gagal("tidak_ditemukan");
+    return new Response(o.body, { status: 200, headers: { ...PRIVAT, "content-type": d.tipe, "content-disposition": d.tipe.startsWith("image/") ? "inline" : disposisi(d.nama), "content-security-policy": "default-src 'none'; sandbox", "x-content-type-options": "nosniff" } });
+  },
+
+  "GET /api/koreksi/terbit/:entitas/:id": async (req, env, ctx, p) => {
+    const akun = perlu(p), { entitas, id } = p.params;
+    if (!ENTITAS.includes(entitas) || entitas === "dataset" || !RE_ID.test(id)) return gagal("tidak_ditemukan");
+    const r = await hak.koreksiDaftar.terbit(env, akun, entitas, id);
+    return r ? json({ baris: r }, 200, PRIVAT) : NONAKTIF();
   },
 
   "GET /api/admin/koreksi": async (req, env, ctx, p) => {
@@ -59,6 +119,7 @@ export const rute = {
     if (!/^\d{1,12}$/.test(p.params.id)) return gagal("tidak_ditemukan");
     const r = await hak.koreksiPutus(env, akun, p.params.id, b.aksi, b.catatan ? String(b.catatan).trim() : null);
     if (!r) return NONAKTIF();
+    if (r.sendiri) return gagal("dilarang"); // usulan sendiri diputus orang lain
     return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("konflik"); // tak ada / sudah diputus
   },
 
@@ -119,7 +180,7 @@ export const rute = {
   "GET /api/admin/ringkas": async (req, env, ctx, p) => { const akun = perlu(p, ADM), u = new URL(req.url).searchParams; return json(await hak.ringkasAdmin(env, akun, Date.now(), { dari: u.get("dari") ?? undefined, sampai: u.get("sampai") ?? undefined }), 200, PRIVAT); },
 
   // Kotak masuk kurasi terpadu (0034): butir D1 yang menunggu + penugasan. Butir statis dibaca klien dari JSON publik.
-  "GET /api/admin/kotak": async (req, env, ctx, p) => json(await hak.kotakAdmin(env, perlu(p, ADM)), 200, PRIVAT),
+  "GET /api/admin/kotak": async (req, env, ctx, p) => json(await (new URL(req.url).searchParams.get("hitung") === "1" ? hak.kotakHitung : hak.kotakAdmin)(env, perlu(p, ADM)), 200, PRIVAT),
   "PUT /api/admin/kotak/tugas": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM), b = await bacaBody(req, 1024);
     if (typeof b.jenis !== "string" || typeof b.butir !== "string") return gagal("masukan_salah", 422);

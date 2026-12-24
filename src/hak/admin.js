@@ -1,18 +1,22 @@
 // src/hak/admin.js: fungsi domain admin di balik pintu D1 hak.js. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
 import { PROV } from "../../public/inti/prov_singkat.js";
-import { HALAMAN_ADM, KURASI_HAK, gerbangAdm, hitungSatu, jejakAdm, kini, mk, salah, tanpaTabel, terjemah } from "./inti.js";
+import { HALAMAN_ADM, KURASI_HAK, gerbangAdm, gerbangMasuk, hitungSatu, jejakAdm, kini, mk, salah, tanpaTabel, terjemah } from "./inti.js";
 import { USULAN_UTAS } from "./konsultasi.js";
 import { HARI_MS, lalin24, tglLalin } from "./lalin.js";
 
-// Publik; nilai sudah divalidasi rute. Batas laju dipanggil rute lewat sistem.catatLaju.
-export async function koreksiBaru(env, d) {
+// Nilai sudah divalidasi rute; batas laju dipanggil rute. dok = { kunci, nama, tipe, ukuran } (0060), null hanya untuk catatan kebutuhan data.
+export async function koreksiBaru(env, akun, d, dok = null) {
+  gerbangMasuk(akun);
   return tanpaTabel(async () => {
     try {
-      const ins = env.DB.prepare("INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan, sumber_url) VALUES (?, ?, ?, ?, ?, ?)")
-        .bind(d.entitas, d.entitas_id, d.kolom, d.nilai_usulan, d.alasan, d.sumber_url ?? null);
-      if (!d.nilai_tampil) return { id: (await ins.run()).meta.last_row_id };
-      // dataset (0056): nilai yang tampil di layar ikut, satu batch (last_insert_rowid dari INSERT sebelumnya pada koneksi yang sama).
-      const [r] = await env.DB.batch([ins, env.DB.prepare("INSERT INTO koreksi_dataset (koreksi_id, nilai_tampil) VALUES (last_insert_rowid(), ?)").bind(String(d.nilai_tampil).slice(0, 500))]);
+      const st = [env.DB.prepare("INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan, sumber_url) VALUES (?, ?, ?, ?, ?, ?)")
+        .bind(d.entitas, d.entitas_id, d.kolom, d.nilai_usulan, d.alasan, d.sumber_url ?? null)];
+      // last_insert_rowid() tetap id usulan sepanjang batch: pendamping memakai id itu sebagai rowid-nya sendiri.
+      if (dok) st.push(env.DB.prepare("INSERT INTO koreksi_bukti (koreksi_id, akun_id, kunci, nama, tipe, ukuran) VALUES (last_insert_rowid(), ?, ?, ?, ?, ?)").bind(akun.id, dok.kunci, dok.nama, dok.tipe, dok.ukuran));
+      if (d.nilai_tampil) st.push(env.DB.prepare("INSERT INTO koreksi_dataset (koreksi_id, nilai_tampil) VALUES (last_insert_rowid(), ?)").bind(String(d.nilai_tampil).slice(0, 500)));
+      st.push(env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) VALUES (?, ?, 'kirim', ?, CAST(last_insert_rowid() AS TEXT), ?)")
+        .bind(akun.id, akun.peran, dok ? "koreksi_bukti" : "koreksi_dataset", JSON.stringify({ ringkas: "usulan koreksi" })));
+      const [r] = await env.DB.batch(st);
       return { id: r.meta.last_row_id };
     } catch (e) { throw terjemah(e); }
   });
@@ -22,7 +26,8 @@ export async function koreksiDaftar(env, akun, status, hal = 1) {
   const h = Math.min(Math.max(Number(hal) || 1, 1), 10000);
   return tanpaTabel(async () => {
     const [b, t] = await env.DB.batch([
-      env.DB.prepare("SELECT id, entitas, entitas_id, kolom, nilai_usulan, alasan, sumber_url, status, catatan_admin, dibuat_pada, diputus_pada, diputus_oleh FROM koreksi_usul WHERE status = ? ORDER BY id DESC LIMIT ? OFFSET ?")
+      env.DB.prepare(`SELECT k.id, k.entitas, k.entitas_id, k.kolom, k.nilai_usulan, k.alasan, k.sumber_url, k.status, k.catatan_admin, k.dibuat_pada, k.diputus_pada, k.diputus_oleh,
+        b.nama AS dokumen_nama, a.nama AS pengusul FROM koreksi_usul k LEFT JOIN koreksi_bukti b ON b.koreksi_id = k.id LEFT JOIN akun a ON a.id = b.akun_id WHERE k.status = ? ORDER BY k.id DESC LIMIT ? OFFSET ?`)
         .bind(status, HALAMAN_ADM, (h - 1) * HALAMAN_ADM),
       env.DB.prepare("SELECT COUNT(*) AS n FROM koreksi_usul WHERE status = ?").bind(status),
     ]);
@@ -38,15 +43,30 @@ export async function koreksiPutus(env, akun, id, aksi, catatan) {
   if (!["setuju", "tolak"].includes(aksi)) throw salah("aksi tidak dikenal");
   if (!/^\d{1,12}$/.test(String(id))) throw salah("id tidak sah");
   return tanpaTabel(async () => {
+    // tidak memutus usulan sendiri; diperiksa lagi di UPDATE supaya tidak ada celah di antara keduanya
+    if (await env.DB.prepare("SELECT 1 AS x FROM koreksi_bukti WHERE koreksi_id = ? AND akun_id = ?").bind(Number(id), akun.id).first()) return { ubah: 0, sendiri: true };
     const [u] = await env.DB.batch([
-      env.DB.prepare("UPDATE koreksi_usul SET status = ?, catatan_admin = ?, diputus_pada = ?, diputus_oleh = ? WHERE id = ? AND status = 'baru'")
-        .bind(aksi, catatan ?? null, kini(), akun.id, Number(id)),
+      env.DB.prepare("UPDATE koreksi_usul SET status = ?, catatan_admin = ?, diputus_pada = ?, diputus_oleh = ? WHERE id = ? AND status = 'baru' AND NOT EXISTS (SELECT 1 FROM koreksi_bukti b WHERE b.koreksi_id = koreksi_usul.id AND b.akun_id = ?)")
+        .bind(aksi, catatan ?? null, kini(), akun.id, Number(id), akun.id),
       env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'tinjau', 'koreksi_usul', ?, ? WHERE changes() > 0")
         .bind(akun.id, akun.peran, String(id), JSON.stringify({ ringkas: "koreksi " + aksi })),
     ]);
     return { ubah: u.meta.changes };
   });
 }
+// Tiga bacaan koreksi menumpang pada koreksiDaftar: daftar ekspor admin di hak.js disebut satu per satu, jadi tidak ada ekspor baru.
+Object.assign(koreksiDaftar, {
+  saya: (env, akun) => (gerbangMasuk(akun), tanpaTabel(async () => (await env.DB.prepare(`SELECT k.id, k.entitas, k.entitas_id, k.kolom, k.nilai_usulan, k.sumber_url, k.status, k.catatan_admin, k.dibuat_pada, k.diputus_pada, b.nama AS dokumen_nama
+    FROM koreksi_bukti b JOIN koreksi_usul k ON k.id = b.koreksi_id WHERE b.akun_id = ? ORDER BY b.koreksi_id DESC LIMIT 100`).bind(akun.id).all()).results)),
+  // undefined = tidak ada atau bukan haknya (rute membalas 404 seragam): hanya pengusul dan peninjau.
+  dokumen: (env, akun, id) => (gerbangMasuk(akun), tanpaTabel(async () => {
+    const r = await env.DB.prepare("SELECT akun_id, kunci, nama, tipe FROM koreksi_bukti WHERE koreksi_id = ?").bind(Number(id)).first();
+    return r && (r.akun_id === akun.id || KURASI_HAK.includes(akun.peran)) ? r : undefined;
+  })),
+  // hanya yang disetujui dan berbukti; tanpa pengusul
+  terbit: (env, akun, entitas, id) => (gerbangMasuk(akun), tanpaTabel(async () => (await env.DB.prepare(`SELECT k.kolom, k.nilai_usulan AS nilai, k.sumber_url, k.diputus_pada AS tanggal FROM koreksi_usul k JOIN koreksi_bukti b ON b.koreksi_id = k.id
+    WHERE k.entitas = ? AND k.entitas_id = ? AND k.status = 'setuju' ORDER BY k.diputus_pada DESC, k.id DESC LIMIT 20`).bind(entitas, id).all()).results)),
+});
 
 export const BATAS_KATA_BARU = 500, MIN_UNIK_CARI = 3;
 // unik = 1 bila koneksi ini baru bagi kunci hari ini (diputuskan pemanggil lewat laju). Kata cari baru dibatasi per hari.
