@@ -1,112 +1,64 @@
 /* /admin: tab Anggota METI. Data pribadi: dimuat dari /api/admin/anggota-meti (hanya pengurus ke atas), disaring dan diurut di peramban.
-   INP: chrome (nilai filter, tombol) berubah seketika; yang dirender hanya satu halaman (50 baris) lewat nanti(). Kontak tersamar sampai "tampilkan". */
-import { t, ada, angka } from "/i18n.js";
-import { esc, api, nanti, debounce, hantuHtml, kosongHtml, galatHtml, galatTeks, ikon } from "/inti/umum.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
-import { cariHtml, pilihHtml } from "/inti/komponen.js";
+   Cari, chip saringan, urut, halaman (50 baris), pilih banyak, dan CSV diurus tabel bersama (admin_tabel.js). */
+import { t, ada } from "/i18n.js";
+import { esc, api, nanti, hantuHtml, galatHtml, galatTeks, ikon } from "/inti/umum.js";
+import { pasangTabel } from "/admin_tabel.js";
 import { namaBaku } from "/inti/nama_baku.js";
 import { formHtml, bacaForm, tampilGalat } from "/admin_anggota_form.js";
 
-const BARIS = 50;
 const TAHUN = ["2022", "2023", "2024", "2025"];
 const JENIS = ["individu", "utama", "perusahaan", "organisasi", "koperasi", "baru-registrasi"];
 const ORG = ["utama", "perusahaan", "organisasi", "koperasi"];
-const IKON_SUB = { "": "daftar", individu: "orang", utama: "perisai", perusahaan: "direktori", organisasi: "rantai", koperasi: "wilayah", "baru-registrasi": "tambah" };
 const aman = (u) => (/^https?:\/\//i.test(u) ? u : "");
 const awal = (n) => String(n || "").replace(/^(pt|cv|ud)\.?\s+/i, "").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
 const STATUS = ["aktif", "tidak-ditemukan", "nonaktif"];
-const URUT = ["no_anggota", "nama", "jenis", "status"];
 
 // nilai iuran di data: "1", "Sudah", "FREE", nomor seri tanggal bayar; kosong, "0", atau nomor telepon nyasar = belum
 const bayar = (r, th) => { const v = r.iuran && r.iuran[th]; return v != null && v !== "" && v !== 0 && v !== "0" && !/\s\d/.test(String(v)); };
 const label = (awalan, v) => (ada(awalan + v) ? t(awalan + v) : v || "");
-const cmp = (a, b) => String(a || "").localeCompare(String(b || ""), undefined, { numeric: true, sensitivity: "base" });
-const csvSel = (v) => { let s = String(v ?? ""); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
 
 export function panelAnggota(panel, { boleh, kabari }) {
-  const S = { semua: null, cari: "", jenis: "", status: "", iuran: "", urut: "no_anggota", arah: 1, hal: 1, buka: new Set(), konfirm: null, saring: [], ctl: null, tampilNo: true };
+  const S = { semua: null, konfirm: null, ctl: null, tampilNo: true };
+  let tabel = null;
   const $ = (id) => panel.querySelector("#" + id);
 
   panel.innerHTML = `<div id="mHost"></div>`;
   const host = panel.firstElementChild;
-  host.addEventListener("input", (e) => { if (e.target.id === "mCari") { S.cari = e.target.value.trim().toLowerCase(); cariTunda(); } });
-  host.addEventListener("change", (e) => {
-    const k = { mStatus: "status", mIuran: "iuran" }[e.target.id];
-    if (k) { S[k] = e.target.value; S.hal = 1; nanti(isiTabel); }
-  });
   host.addEventListener("click", klik);
   host.addEventListener("submit", (e) => { if (e.target.id === "mFormIsi") { e.preventDefault(); simpan(e.target); } });
-  const cariTunda = debounce(() => { S.hal = 1; isiTabel(); });
   muat();
 
   async function muat() {
     if (S.ctl) S.ctl.abort();
     S.ctl = new AbortController();
-    host.innerHTML = hantuHtml(5);
+    if (!tabel) host.innerHTML = hantuHtml(5);
     try {
       const d = await api("/api/admin/anggota-meti", { signal: S.ctl.signal });
       S.semua = Array.isArray(d) ? d : d.baris || [];
       S.penyunting = !Array.isArray(d) && d.penyunting === true;
-      S.semua.forEach((r, i) => { r._i = i; { const b = namaBaku(r.nama); r.nama = b.nama.replace(/\b(PT|CV|UD)\.(?=\s)/gi, (m, k) => k.toUpperCase()); r._awalan = b.jenis; if (r.nama_lama) r.nama_lama = namaBaku(r.nama_lama).nama; } r._k = [r.nama, r.nama_lama, r.instansi, r.surel].join(" ").toLowerCase(); });
+      S.semua.forEach((r, i) => { r._i = i; { const b = namaBaku(r.nama); r.nama = b.nama.replace(/\b(PT|CV|UD)\.(?=\s)/gi, (m, k) => k.toUpperCase()); r._awalan = b.jenis; if (r.nama_lama) r.nama_lama = namaBaku(r.nama_lama).nama; } });
       S.tampilNo = S.semua.some((r) => r.no_anggota);
     } catch (e) {
       if (e.name === "AbortError") return;
+      tabel = null;
       host.innerHTML = galatHtml(e.kode || "umum");
       return;
     }
-    nanti(rangka);
-  }
-
-  /* ringkasan: Total, Aktif, iuran per tahun (ubin angka sama lebar), lalu sebaran jenis (pil bertitik warna + angka); tiap ubin menyaring */
-  function ringkas() {
-    const sem = S.semua, a = S.jenis ? sem.filter((r) => r.jenis === S.jenis) : sem, aktif = a.filter((r) => r.status === "aktif").length;
-    const jum = JENIS.map((j) => [j, sem.filter((r) => r.jenis === j).length]).filter(([, c]) => c);
-    const kartu = (k, c, v, aksi, tip = "") => `<button type="button" class="jm-adm-s" data-m="f" data-k="${aksi}" data-v="${v}" aria-pressed="false"${tip ? ` title="${esc(tip)}"` : ""}><strong>${esc(angka(c))}</strong><small>${esc(k)}</small></button>`;
-    return kartu(t("adm.anggota.total"), a.length, "", "reset") + kartu(t("adm.anggota.aktif"), aktif, "aktif", "status")
-      + TAHUN.map((th) => kartu(t("adm.anggota.iuran_th", { th }), a.filter((r) => bayar(r, th)).length, th, "iuran", t("adm.anggota.iuran_strip"))).join("")
-      + `<div class="jm-adm-jenis" role="group" aria-label="${esc(t("adm.anggota.sebaran"))}">${jum.map(([j, c], i) => `<button type="button" class="jm-adm-jp" data-m="f" data-k="jenis" data-v="${j}" aria-pressed="false"><i class="jm-adm-dt${i % 5}"></i><span>${esc(label("adm.anggota.jenis.", j))}</span><b>${esc(angka(c))}</b></button>`).join("")}</div>`;
-  }
-
-  function tandaStrip() {
-    host.querySelectorAll('.jm-adm-strip [data-m="f"]').forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.k !== "reset" && S[b.dataset.k] === b.dataset.v)));
-  }
-
-  function tabsHtml() {
-    const hit = (j) => (j ? S.semua.filter((r) => r.jenis === j).length : S.semua.length);
-    return `<div class="jm-tab jm-adm-jt" role="tablist" aria-label="${esc(t("adm.anggota.f.jenis"))}">${["", ...JENIS].filter((j) => !j || hit(j)).map((j) => `<button type="button" role="tab" data-m="sub" data-v="${j}" aria-selected="${S.jenis === j}">${ikon(IKON_SUB[j], 18)}<span>${esc(j ? label("adm.anggota.jenis.", j) : t("adm.anggota.sub.semua"))}</span><b class="jm-adm-n">${esc(angka(hit(j)))}</b></button>`).join("")}</div>`;
-  }
-
-  function isiStrip() {
-    const st = $("mStrip");
-    if (!st) return;
-    st.innerHTML = ringkas();
-    tandaStrip();
+    nanti(() => (tabel ? tabel.perbarui(S.semua) : rangka()));
   }
 
   function rangka() {
     host.innerHTML = `
-      ${tabsHtml()}
-      <div class="jm-adm-strip" id="mStrip"></div>
-      <div class="jm-saring jm-adm-saring">
-        ${cariHtml({ id: "mCari", label: t("adm.anggota.cari") })}
-        ${pilihHtml({ id: "mStatus", ikon: "status", label: t("adm.anggota.f.status"), opsi: [["", t("adm.anggota.semua_status")], ...STATUS.map((v) => [v, label("adm.anggota.status.", v)])], nilai: S.status })}
-        ${pilihHtml({ id: "mIuran", ikon: "tahun", label: t("adm.anggota.f.iuran"), opsi: [["", t("adm.anggota.semua_iuran")], ...TAHUN.map((th) => [th, t("adm.anggota.iuran_th", { th })])], nilai: S.iuran })}
-        ${S.penyunting ? `<button type="button" class="jm-tbl jm-tbl-utama" data-m="baru">${ikon("tambah", 18)}${esc(t("adm.anggota.form.tambah"))}</button>` : ""}
-        ${boleh ? `<button type="button" class="jm-tbl" data-m="csv">${ikon("csv", 18)}${esc(t("adm.anggota.csv"))}</button>` : ""}
-      </div>
+      ${S.penyunting ? `<div class="jm-bar jm-adm-bar1"><button type="button" class="jm-tbl jm-tbl-utama" data-m="baru">${ikon("tambah", 18)}${esc(t("adm.anggota.form.tambah"))}</button></div>` : ""}
       <div id="mDaftar" aria-live="polite"></div>
-      <div class="jm-hal" id="mHal"></div>
       <dialog class="jm-lembar" id="mLembar" aria-labelledby="mLembarJudul"></dialog>
       <dialog class="jm-modal" id="mForm" aria-labelledby="mFormJudul"></dialog>`;
-    isiStrip();
-    isiTabel();
-  }
-
-  function saring() {
-    const { cari, jenis, status, iuran } = S;
-    const s = S.semua.filter((r) => (!cari || r._k.includes(cari)) && (!jenis || r.jenis === jenis) && (!status || r.status === status) && (!iuran || bayar(r, iuran)));
-    s.sort((a, b) => S.arah * cmp(a[S.urut], b[S.urut]) || a._i - b._i);
-    S.saring = s;
+    const kolCsv = ["no_anggota", "jenis", "status", "tahun_daftar", "nama", "nama_lama", "pic", "jabatan", "instansi", "telepon", "seluler", "hotline", "surel"];
+    tabel = pasangTabel($("mDaftar"), {
+      baris: S.semua, per: 50, cari: true, url: true, kolom, idBaris: (r) => r._i, kelas: "jm-adm-tabel", satuan: "jm.pag.u.anggota", kosong: "jm.kosong.cocok", awal: { k: "no_anggota", arah: 1 },
+      csv: boleh ? { nama: "anggota-meti", kepala: [...kolCsv, ...TAHUN.map((th) => "iuran_" + th)], baris: (r) => [...kolCsv.map((k) => r[k]), ...TAHUN.map((th) => (bayar(r, th) ? 1 : 0))] } : false,
+      aksi: boleh ? [{ k: "csv", label: t("tbl.csv_terpilih"), ikon: "csv", jalankan: (isi, unduh) => unduh(isi) }] : null,
+    });
   }
 
   const identitas = (r) => {
@@ -122,59 +74,45 @@ export function panelAnggota(panel, { boleh, kabari }) {
   };
   const centang = (r, th) => (bayar(r, th) ? `${ikon("centang", 16)}<span class="sr">${esc(t("adm.anggota.lunas"))}</span>` : `<span aria-hidden="true">-</span><span class="sr">${esc(t("adm.anggota.belum"))}</span>`);
 
-  function isiTabel() {
-    const daftar = $("mDaftar");
-    if (!daftar) return;
-    saring();
-    const n = S.saring.length, maks = Math.max(1, Math.ceil(n / BARIS));
-    S.hal = Math.min(S.hal, maks);
-    const hitung = $("mHitung");
-    if (hitung) hitung.textContent = t("adm.anggota.n", { n: angka(n) });
-    if (!n) daftar.innerHTML = kosongHtml("jm.kosong.cocok", { data: "reset", kunci: "jm.kosong.reset" });
-    else {
-      const org = ORG.includes(S.jenis), semuaJ = !S.jenis;
-      /* satu baris: item pertama berikon, sisanya di balik tombol +n */
-      const garisKontak = (isi) => {
-        const [p1, ...sisa] = isi;
-        return `<span class="jm-adm-kt"><span class="jm-adm-k1">${ikon(p1[1], 16)}${p1[0]}</span>${sisa.map((x) => `<span class="jm-adm-k1 jm-adm-k2" hidden>${ikon(x[1], 16)}${x[0]}</span>`).join("")}${sisa.length ? `<button type="button" class="jm-adm-lebih" data-m="lebih" aria-expanded="false" title="${esc(t("adm.anggota.k.lainnya", { n: sisa.length }))}">+${sisa.length}</button>` : ""}</span>`;
-      };
-      const kontakTd = (r) => {
-        /* pemilik 7 Nov 2026: kontak tampil penuh (layar hanya untuk pengurus ke atas). Surel = mailto, nomor = tel, hotline berpil label. */
-        const pecah = (v) => String(v || "").split(/[;,/]+/).map((x) => x.trim()).filter(Boolean);
-        const baris = [
-          ...pecah(r.surel).filter((x) => x.includes("@")).map((x) => [`<a href="mailto:${esc(x)}">${esc(x)}</a>`, "surel"]),
-          ...[...pecah(r.seluler), ...pecah(r.telepon)].map((x) => [`<a href="tel:${esc(x.replace(/[^\d+]/g, ""))}">${esc(x)}</a>`, "ponsel"]),
-          ...pecah(r.hotline).map((x) => [`<a href="tel:${esc(x.replace(/[^\d+]/g, ""))}" title="${esc(t("adm.anggota.k.hotline"))}">${esc(x)}</a>`, "ponsel"]),
-        ];
-        return baris.length ? garisKontak(baris) : `<span class="jm-adm-mati" title="${esc(t("adm.anggota.kontak_kosong"))}">-</span>`;
-      };
-      const statusTd = (r) => `<span class="jm-pil ${r.status === "aktif" ? "jm-pil-ok" : r.status === "nonaktif" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(label("adm.anggota.status.", r.status))}</span>`;
-      const situsTd = (r) => (r.situs || []).map(aman).filter(Boolean).slice(0, 2).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t("adm.anggota.k.situs"))}" title="${esc(u)}">${ikon("tautan", 18)}</a>`).join("") || "-";
-      const aksiTd = (r) => (S.konfirm === r._i
-        ? `<span class="jm-adm-konfirm" role="alert">${esc(t("adm.anggota.hapus_tanya", { nama: r.nama }))}<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-m="hapus-ya" data-i="${r._i}">${esc(t("adm.anggota.hapus_ya"))}</button><button type="button" class="jm-tbl jm-tbl-kecil" data-m="hapus-batal">${esc(t("jm.batal"))}</button></span>`
-        : `<span class="jm-adm-acts"><button type="button" class="jm-tbl jm-tbl-kecil" data-m="ubah" data-i="${r._i}" aria-label="${esc(t("adm.anggota.ubah_aksi", { nama: r.nama }))}">${ikon("ubah", 16)}</button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-m="hapus" data-i="${r._i}" aria-label="${esc(t("adm.anggota.hapus_aksi", { nama: r.nama }))}">${ikon("tutup", 16)}</button></span>`);
-      const iuranTd = (r) => { const ya = TAHUN.filter((th) => bayar(r, th)); return ya.length ? `<span class="jm-adm-thn">${ya.map((th) => `<span class="jm-adm-ok" title="${esc(t("adm.anggota.iuran_th", { th }))}">${ikon("centang", 14)}${th.slice(2)}</span>`).join("")}</span>` : `<span class="jm-adm-mati">${esc(t("adm.anggota.belum"))}</span>`; };
-      const K = (kunci, td, o = {}) => ({ kunci, td, ...o });
-      const kol = [
-        ...(S.tampilNo && !org ? [K("adm.anggota.k.no", (r) => (r.no_anggota ? esc(r.no_anggota) : `<span class="jm-adm-mati" title="${esc(t("adm.anggota.no_kosong"))}">-</span>`), { k: "no_anggota", kls: "jm-nowrap jm-adm-c-no" })] : []),
-        K("adm.anggota.k.nama", org ? orgTd : identitas, { k: "nama", kls: "jm-adm-nama jm-adm-c-nama" }),
-        ...(org ? [K("adm.anggota.k.pic", (r) => esc(r.pic || "-"))] : []),
-        ...(semuaJ ? [K("adm.anggota.f.jenis", (r) => pilJenis(r.jenis, r._awalan), { k: "jenis", kls: "jm-adm-c-jenis" })] : []),
-        K("adm.anggota.k.kontak", kontakTd, { kls: "jm-adm-kontak jm-adm-c-kontak" }),
-        ...(org ? [K("adm.anggota.k.situs", situsTd, { kls: "jm-adm-cek" })] : []),
-        K("adm.anggota.f.iuran", iuranTd, { kls: "jm-adm-c-iuran" }),
-        K("adm.anggota.f.status", statusTd, { k: "status", kls: "jm-adm-c-status" }),
-        ...(S.penyunting ? [K("adm.anggota.k.aksi", aksiTd, { kls: "jm-adm-c-aksi" })] : []),
-      ];
-      const kepala = kol.map((c) => (c.k
-        ? `<th scope="col"${c.kls ? ` class="${c.kls.split(" ").pop()}"` : ""} aria-sort="${S.urut === c.k ? (S.arah > 0 ? "ascending" : "descending") : "none"}"><button type="button" class="jm-adm-urut" data-m="urut" data-k="${c.k}">${esc(t(c.kunci))}</button></th>`
-        
-        : `<th scope="col"${c.kls ? ` class="${c.kls.split(" ").pop()}"` : ""}>${esc(t(c.kunci))}</th>`)).join("");
-      const baris = S.saring.slice((S.hal - 1) * BARIS, S.hal * BARIS).map((r) =>
-        `<tr data-i="${r._i}">${kol.map((c) => `<td${c.kls ? ` class="${c.kls}"` : ""} data-l="${esc(t(c.kunci))}">${c.td(r)}</td>`).join("")}</tr>`).join("");
-      daftar.innerHTML = `<div class="jm-gulir"><table class="jm-tabel jm-adm-tabel"><thead><tr>${kepala}</tr></thead><tbody>${baris}</tbody></table></div>`;
-    }
-    $("mHal").innerHTML = paginasiHtml({ hal: S.hal, total: n, per: BARIS, satuan: "jm.pag.u.anggota" });
+  /* satu baris: item pertama berikon, sisanya di balik tombol +n */
+  const garisKontak = (isi) => {
+    const [p1, ...sisa] = isi;
+    return `<span class="jm-adm-kt"><span class="jm-adm-k1">${ikon(p1[1], 16)}${p1[0]}</span>${sisa.map((x) => `<span class="jm-adm-k1 jm-adm-k2" hidden>${ikon(x[1], 16)}${x[0]}</span>`).join("")}${sisa.length ? `<button type="button" class="jm-adm-lebih" data-m="lebih" aria-expanded="false" title="${esc(t("adm.anggota.k.lainnya", { n: sisa.length }))}">+${sisa.length}</button>` : ""}</span>`;
+  };
+  const pecah = (v) => String(v || "").split(/[;,/]+/).map((x) => x.trim()).filter(Boolean);
+  const kontakTd = (r) => {
+    /* pemilik 7 Nov 2026: kontak tampil penuh (layar hanya untuk pengurus ke atas). Surel = mailto, nomor = tel, hotline berpil label. */
+    const baris = [
+      ...pecah(r.surel).filter((x) => x.includes("@")).map((x) => [`<a href="mailto:${esc(x)}">${esc(x)}</a>`, "surel"]),
+      ...[...pecah(r.seluler), ...pecah(r.telepon)].map((x) => [`<a href="tel:${esc(x.replace(/[^\d+]/g, ""))}">${esc(x)}</a>`, "ponsel"]),
+      ...pecah(r.hotline).map((x) => [`<a href="tel:${esc(x.replace(/[^\d+]/g, ""))}" title="${esc(t("adm.anggota.k.hotline"))}">${esc(x)}</a>`, "ponsel"]),
+    ];
+    return baris.length ? garisKontak(baris) : `<span class="jm-adm-mati" title="${esc(t("adm.anggota.kontak_kosong"))}">-</span>`;
+  };
+  const statusTd = (r) => `<span class="jm-pil ${r.status === "aktif" ? "jm-pil-ok" : r.status === "nonaktif" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(label("adm.anggota.status.", r.status))}</span>`;
+  const situsTd = (r) => (r.situs || []).map(aman).filter(Boolean).slice(0, 2).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t("adm.anggota.k.situs"))}" title="${esc(u)}">${ikon("tautan", 18)}</a>`).join("") || "-";
+  const aksiTd = (r) => (S.konfirm === r._i
+    ? `<span class="jm-adm-konfirm" role="alert">${esc(t("adm.anggota.hapus_tanya", { nama: r.nama }))}<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-m="hapus-ya" data-i="${r._i}">${esc(t("adm.anggota.hapus_ya"))}</button><button type="button" class="jm-tbl jm-tbl-kecil" data-m="hapus-batal">${esc(t("jm.batal"))}</button></span>`
+    : `<span class="jm-adm-acts"><button type="button" class="jm-tbl jm-tbl-kecil" data-m="ubah" data-i="${r._i}" aria-label="${esc(t("adm.anggota.ubah_aksi", { nama: r.nama }))}">${ikon("ubah", 16)}</button><button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-m="hapus" data-i="${r._i}" aria-label="${esc(t("adm.anggota.hapus_aksi", { nama: r.nama }))}">${ikon("tutup", 16)}</button></span>`);
+  const tahunBayar = (r) => TAHUN.filter((th) => bayar(r, th));
+  const iuranTd = (r) => { const ya = tahunBayar(r); return ya.length ? `<span class="jm-adm-thn">${ya.map((th) => `<span class="jm-adm-ok" title="${esc(t("adm.anggota.iuran_th", { th }))}">${ikon("centang", 14)}${th.slice(2)}</span>`).join("")}</span>` : `<span class="jm-adm-mati">${esc(t("adm.anggota.belum"))}</span>`; };
+
+  /* susunan kolom mengikuti saringan jenis (satu jenis lembaga = kolom PIC dan situs); kolom tersembunyi tetap bisa disaring */
+  function kolom(st) {
+    const j = st.pil.filter(([k]) => k === "jenis").map(([, v]) => v);
+    const org = j.length === 1 && ORG.includes(j[0]), semuaJ = j.length !== 1;
+    const K = (k, kunci, tampil, o = {}) => ({ k, judul: t(kunci), tampil, ...o });
+    return [
+      K("no_anggota", "adm.anggota.k.no", (r) => (r.no_anggota ? esc(r.no_anggota) : `<span class="jm-adm-mati" title="${esc(t("adm.anggota.no_kosong"))}">-</span>`), { kls: "jm-nowrap jm-adm-c-no", sembunyi: !S.tampilNo || org }),
+      K("nama", "adm.anggota.k.nama", org ? orgTd : identitas, { kls: "jm-adm-nama jm-adm-c-nama", teks: (r) => [r.nama, r.nama_lama, r.instansi, r.jabatan].filter(Boolean).join(" ") }),
+      ...(org ? [K("pic", "adm.anggota.k.pic", (r) => esc(r.pic || "-"))] : []),
+      K("jenis", "adm.anggota.f.jenis", (r) => pilJenis(r.jenis, r._awalan), { kls: "jm-adm-c-jenis", saring: true, label: (v) => label("adm.anggota.jenis.", v), sembunyi: !semuaJ }),
+      K("kontak", "adm.anggota.k.kontak", kontakTd, { kls: "jm-adm-kontak jm-adm-c-kontak", urut: false, teks: (r) => [r.surel, r.seluler, r.telepon, r.hotline].filter(Boolean).join(" ") }),
+      ...(org ? [K("situs", "adm.anggota.k.situs", situsTd, { kls: "jm-adm-cek", urut: false, teks: (r) => (r.situs || []).join(" ") })] : []),
+      K("iuran", "adm.anggota.f.iuran", iuranTd, { kls: "jm-adm-c-iuran", saring: true, faset: tahunBayar, nilai: (r) => tahunBayar(r).length, label: (th) => t("adm.anggota.iuran_th", { th }) }),
+      K("status", "adm.anggota.f.status", statusTd, { kls: "jm-adm-c-status", saring: true, label: (v) => label("adm.anggota.status.", v) }),
+      ...(S.penyunting ? [K("aksi", "adm.anggota.k.aksi", aksiTd, { kls: "jm-adm-c-aksi", urut: false, cari: false, csv: false, nilai: () => null })] : []),
+    ];
   }
 
   /* lembar profil: kontak tampil penuh (pengurus sudah sah membukanya) */
@@ -187,58 +125,27 @@ export function panelAnggota(panel, { boleh, kabari }) {
       <h3>${esc(t("adm.anggota.riwayat"))}</h3><ul class="jm-adm-riwayat">${TAHUN.map((th) => `<li class="${bayar(r, th) ? "jm-adm-ok" : ""}"><span>${th}</span>${centang(r, th)}</li>`).join("")}</ul>${dir}`;
   }
 
-  function csv() {
-    const kol = ["no_anggota", "jenis", "status", "tahun_daftar", "nama", "nama_lama", "pic", "jabatan", "instansi", "telepon", "seluler", "hotline", "surel"];
-    const baris = [[...kol, ...TAHUN.map((th) => "iuran_" + th)].map(csvSel).join(",")]
-      .concat(S.saring.map((r) => [...kol.map((k) => r[k]), ...TAHUN.map((th) => (bayar(r, th) ? 1 : 0))].map(csvSel).join(",")));
-    const a = document.createElement("a");
-    a.href = URL.createObjectURL(new Blob(["﻿" + baris.join("\r\n")], { type: "text/csv;charset=utf-8" }));
-    a.download = "anggota-meti" + (S.jenis ? "-" + S.jenis : "") + ".csv";
-    a.click();
-    setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-  }
-
   function klik(e) {
     const d = e.target;
     if (d.id === "mLembar" || d.id === "mForm") { d.close(); return; }
     const b = d.closest("button");
     if (!b) {
-      const tr = d.closest("tr[data-i]");
-      if (tr && !d.closest("a")) bukaProfil(Number(tr.dataset.i));
+      const tr = d.closest("tr[data-id]");
+      if (tr && !d.closest("a,label,input")) bukaProfil(Number(tr.dataset.id));
       return;
     }
-    if (b.dataset.hal) { S.hal = +b.dataset.hal; sorotHalaman(b, S.hal); nanti(isiTabel); return; }
     if (b.dataset.aksi === "ulang") { muat(); return; }
-    if (b.dataset.aksi === "reset") { S.cari = S.jenis = S.status = S.iuran = ""; S.hal = 1; rangka(); return; }
     switch (b.dataset.m) {
-      case "f": { // klik strip: pilih atau lepas filter; chrome (select, aria-pressed) sinkron, tabel ditunda
-        const k = b.dataset.k;
-        if (k === "reset") S.jenis = S.status = S.iuran = ""; else S[k] = S[k] === b.dataset.v ? "" : b.dataset.v;
-        S.hal = 1;
-        for (const [id, kk] of [["mStatus", "status"], ["mIuran", "iuran"]]) $(id).value = S[kk];
-        ubahSub(); break;
-      }
-      case "sub": S.jenis = b.dataset.v; S.hal = 1; ubahSub(); break;
       case "lebih": { const w = b.parentNode; w.querySelectorAll("[hidden]").forEach((x) => { x.hidden = false; }); w.classList.add("jm-adm-kt-buka"); b.remove(); break; }
       case "profil": bukaProfil(Number(b.dataset.i)); break;
       case "tutup": $("mLembar").close(); break;
-      case "tampil": { const i = Number(b.dataset.i); S.buka.has(i) ? S.buka.delete(i) : S.buka.add(i); nanti(isiTabel); break; }
-      case "urut": { const k = b.dataset.k; S.arah = S.urut === k ? -S.arah : 1; S.urut = URUT.includes(k) ? k : "no_anggota"; S.hal = 1; nanti(isiTabel); break; }
-      case "csv": if (boleh) csv(); break;
       case "baru": bukaForm(null); break;
       case "ubah": bukaForm(S.semua[Number(b.dataset.i)]); break;
       case "form-tutup": $("mForm").close(); break;
-      case "hapus": S.konfirm = Number(b.dataset.i); nanti(isiTabel); break;
-      case "hapus-batal": S.konfirm = null; nanti(isiTabel); break;
+      case "hapus": S.konfirm = Number(b.dataset.i); nanti(() => tabel.muatUlang()); break;
+      case "hapus-batal": S.konfirm = null; nanti(() => tabel.muatUlang()); break;
       case "hapus-ya": hapus(S.semua[Number(b.dataset.i)]); break;
     }
-  }
-
-  /* chrome (tab, pil strip) seketika; strip dan tabel berat ditunda */
-  function ubahSub() {
-    host.querySelectorAll('.jm-adm-jt [role="tab"]').forEach((x) => x.setAttribute("aria-selected", String(x.dataset.v === S.jenis)));
-    tandaStrip();
-    nanti(() => { isiStrip(); isiTabel(); });
   }
 
   /* tambah/ubah/hapus: server menghakimi; layar memuat ulang daftar lalu mengabari */
@@ -268,7 +175,7 @@ export function panelAnggota(panel, { boleh, kabari }) {
   }
   async function hapus(r) {
     S.konfirm = null;
-    try { await api("/api/admin/anggota-meti/" + encodeURIComponent(r.id), { metode: "DELETE" }); } catch (e) { kabari("galat", galatTeks(e.kode || "umum")); nanti(isiTabel); return; }
+    try { await api("/api/admin/anggota-meti/" + encodeURIComponent(r.id), { metode: "DELETE" }); } catch (e) { kabari("galat", galatTeks(e.kode || "umum")); tabel.muatUlang(); return; }
     kabari("ok", t("adm.anggota.hapus_ok"));
     muat();
   }

@@ -31,7 +31,7 @@ test("hak: tamu 401, anggota/pengurus/kurator 403 di tiga rute kotak", async () 
 test("kotak: kosong, lalu butir nyata dari semua tabel antrean dengan hitungan tepat", async () => {
   const nol = await panggil("/api/admin/kotak", "GET", "admin");
   assert.equal(nol.status, 200);
-  assert.deepEqual(nol.hitung, { koreksi: 0, portal: 0, surel: 0, pendaftaran: 0, lowongan: 0 });
+  assert.deepEqual(nol.hitung, { koreksi: 0, portal: 0, surel: 0, gantisurel: 0, pendaftaran: 0, lowongan: 0 });
   await E.DB.prepare("INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan) VALUES ('organisasi', 'meti', 'situs', 'https://a.id', 'pindah')").run();
   await E.DB.prepare("INSERT INTO koreksi_usul (entitas, entitas_id, kolom, nilai_usulan, alasan, status, diputus_pada, diputus_oleh) VALUES ('proyek', 'x1', 'nama', 'B', 'a', 'tolak', 1, ?)").bind(id.admin).run();
   await E.DB.prepare("INSERT INTO org_klaim (akun_id, organisasi_id) VALUES (?, 'meti')").bind(id.anggota).run();
@@ -39,7 +39,7 @@ test("kotak: kosong, lalu butir nyata dari semua tabel antrean dengan hitungan t
   await E.DB.prepare("INSERT INTO pendaftaran (token_hash, jenis, nama, surel, hp, setuju_pdp) VALUES (?, 'individu', 'Calon Satu', 'c1@uji.test', '0811111111', 1)").bind("9".repeat(64)).run();
   await E.DB.prepare("INSERT INTO lowongan (akun_id, organisasi_id, organisasi_nama, judul, teknologi, jenjang, tautan) VALUES (?, 'meti', 'METI', 'Teknisi surya', 'surya', 'pemula', 'https://k.example/1')").bind(id.anggota).run();
   const r = await panggil("/api/admin/kotak", "GET", "super");
-  assert.deepEqual(r.hitung, { koreksi: 1, portal: 1, surel: 1, pendaftaran: 1, lowongan: 1 }, "koreksi yang sudah diputus tidak ikut");
+  assert.deepEqual(r.hitung, { koreksi: 1, portal: 1, surel: 1, gantisurel: 0, pendaftaran: 1, lowongan: 1 }, "koreksi yang sudah diputus tidak ikut");
   assert.equal(r.butir.length, 5); assert.equal(r.saya, id.super);
   const k = r.butir.find((b) => b.jenis === "koreksi");
   assert.equal(k.ref, "organisasi:meti"); assert.equal(k.judul, "situs"); assert.ok(k.dibuat > 0);

@@ -28,8 +28,10 @@
       "DELETE /api/riwayat/:id": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/roadmap/komentar/:id": "tests/roadmap.test.mjs",
       "GET /api/admin/akun": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/akun/:id/riwayat-masuk": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/anggota-meti": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/forum/laporan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/ganti-surel": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/iuran": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/jejak": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/keamanan/gagal": "tests/e2e/rute-peran.test.mjs",
@@ -75,6 +77,7 @@
       "GET /api/agenda/sumber-resmi": "tests/e2e/rute-peran.test.mjs",
       "GET /api/akademi/nilai": "tests/e2e/rute-peran.test.mjs",
       "GET /api/akademi/sertifikat/:token": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/akun/ganti-surel": "tests/e2e/rute-peran.test.mjs",
       "GET /api/baru": "tests/e2e/rute-peran.test.mjs",
       "GET /api/beranda/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/berita-meti": "tests/e2e/rute-peran.test.mjs",
@@ -156,6 +159,7 @@
       "GET /api/otorisasi": "tests/naskah.test.mjs",
       "GET /api/otorisasi/:sumber/:ref": "tests/naskah.test.mjs",
       "GET /api/pembaruan/:jenis/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/pemberitahuan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/perkenalan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/perkenalan/masuk": "tests/e2e/rute-peran.test.mjs",
       "GET /api/perkenalan/pilihan": "tests/e2e/rute-peran.test.mjs",
@@ -212,11 +216,14 @@
       "PATCH /api/riwayat/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun/:id/aktivasi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/akun/:id/matikan-dua-langkah": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/akun/:id/sandi-sementara": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/anggota-meti": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/buletin/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/buletin/rakit": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/cek-fakta/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/forum/sembunyi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/ganti-surel/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/iuran/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kerja/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kiriman/:jenis/:id": "tests/e2e/rute-peran.test.mjs",
@@ -237,6 +244,7 @@
       "POST /api/admin/sikap/:ref/:aksi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/sosmed-linkedin": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/sosmed-linkedin-hapus": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/surel-usul": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/surel/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/wilayah-akun": "tests/e2e/rute-peran.test.mjs",
       "POST /api/agenda/:ref/dokumen": "tests/e2e/rute-peran.test.mjs",
@@ -244,6 +252,7 @@
       "POST /api/agenda/kegiatan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/akademi/kuis": "tests/e2e/rute-peran.test.mjs",
       "POST /api/aktivasi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/akun/ganti-surel": "tests/e2e/rute-peran.test.mjs",
       "POST /api/baru/lihat": "tests/e2e/rute-peran.test.mjs",
       "POST /api/berita-meti": "tests/e2e/rute-peran.test.mjs",
       "POST /api/cek-fakta": "tests/e2e/rute-peran.test.mjs",
@@ -339,6 +348,7 @@
       "POST /api/survei-tahunan": "tests/e2e/sisa-audit.test.mjs",
       "POST /api/tanya": "tests/e2e/rute-peran.test.mjs",
       "POST /api/tur/:tur/selesai": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/admin/akun/:id/surel": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/konten-beranda": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/kotak/tugas": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/kuis/:rekaman": "tests/e2e/rute-peran.test.mjs",
@@ -715,6 +725,19 @@
           "wilayah"
         ]
       },
+      "GET /api/admin/akun/:id/riwayat-masuk": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/anggota-meti": {
         "benar": [
           "admin",
@@ -729,6 +752,19 @@
         ]
       },
       "GET /api/admin/forum/laporan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/ganti-surel": {
         "benar": [
           "admin",
           "super"
@@ -1324,6 +1360,19 @@
           "super"
         ],
         "salah": []
+      },
+      "GET /api/akun/ganti-surel": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
       },
       "GET /api/baru": {
         "benar": [
@@ -2374,6 +2423,19 @@
           "tamu"
         ]
       },
+      "GET /api/pemberitahuan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/perkenalan": {
         "benar": [
           "anggota",
@@ -3100,6 +3162,32 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/akun/:id/matikan-dua-langkah": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/akun/:id/sandi-sementara": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/anggota-meti": {
         "benar": [
           "admin",
@@ -3153,6 +3241,19 @@
         ]
       },
       "POST /api/admin/forum/sembunyi": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/ganti-surel/:id": {
         "benar": [
           "admin",
           "super"
@@ -3425,6 +3526,19 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/surel-usul": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/surel/:id": {
         "benar": [
           "admin",
@@ -3514,6 +3628,19 @@
           "super"
         ],
         "salah": []
+      },
+      "POST /api/akun/ganti-surel": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
       },
       "POST /api/baru/lihat": {
         "benar": [
@@ -4740,6 +4867,19 @@
           "tamu"
         ]
       },
+      "PUT /api/admin/akun/:id/surel": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "PUT /api/admin/konten-beranda": {
         "benar": [
           "admin",
@@ -4995,7 +5135,7 @@
       "POST /api/masuk": "Alur masuk (API_PUBLIK).",
       "POST /api/masuk/totp": "Langkah kedua masuk (API_PUBLIK): sesi belum ada; bukti = tiket 5 menit dari sandi atau Google + kode TOTP atau pemulihan, laju per IP dan per akun."
     },
-    "jumlah_minimal": 358,
+    "jumlah_minimal": 368,
     "belum_batas": 2
   }
 }

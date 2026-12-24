@@ -240,3 +240,6 @@ body header.top{gap:12px;padding-inline:var(--tepi)}
 @media (min-width:1200px) and (max-width:1759px){.jm-merek span{display:none}}
 /* tautan #seksi tidak tertutup kepala tetap */
 .jm-ex[id],div:has(>.jm-ex[id]:first-child){scroll-margin-top:calc(var(--top) + 12px)}
+/* HP sempit: lonceng menambah satu tombol, jadi jarak sisi dirapatkan; logo mengalah bila titik "baru" ikut tampil; di bawah 360 keduanya */
+@media (max-width:420px){.jm-sisi{gap:2px}header.top:has(#baruTbl:not([hidden])) .jm-merek{display:none}}
+@media (max-width:359px){header.top:has(#lonceng) .jm-merek,header.top:has(#lonceng) #baruTbl{display:none}}

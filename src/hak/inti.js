@@ -4,6 +4,11 @@ export { Galat };
 export const mk = (kode, status, alasan) => Object.assign(new Galat(kode, status), { alasan }); // alasan = untuk uji/log, bukan klien
 export const tolak = (pesan) => mk("dilarang", 403, pesan);
 export const salah = (pesan) => mk("masukan_salah", 422, pesan);
+// Siapa boleh mengubah kredensial atau status akun lain: tak pernah diri sendiri; admin hanya akun di bawah admin; admin/super lain hanya oleh super.
+export function jagaSasaran(akun, s) {
+  if (s.id === akun?.id) throw tolak("tidak pada akun sendiri");
+  if (akun?.peran !== "super" && (akun?.peran !== "admin" || s.peran === "admin" || s.peran === "super")) throw tolak("akun admin dan super hanya oleh super");
+}
 
 /* Isi jejak (murni): kolom rahasia tak pernah masuk dari/ke; entitas orang hanya nama kolom (DT 3.2). Diekspor ulang oleh jejak.js. */
 const RAHASIA_JEJAK = ["garam", "sandi", "iterasi", "aktivasi_hash", "aktivasi_sampai", "id_hash", "pengaju_kontak", "kunci_r2", "foto_r2", "token_hash", "surel_hash"];
@@ -97,7 +102,7 @@ export const MATRIKS = {
   tur_selesai:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // G45-1403 (fitur 94): tur selesai atau dilewati; milik sendiri
   sikap_meti:      ["-", "B sah", "T putus", "B sah", "B sah", "T", "T"], // 1 Des 2026 (G45-703, fitur 85): sikap resmi METI; AN, KR, WL hanya yang naskahnya disahkan (kueri menggabung status naskah); AD memasukkan; PG menyetujui dan mencabut (dijaga gerbangAdm + trigger dua kunci 0047)
   forum:           ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 15 Nov 2026 (F65-210): forum per bidang; akun masuk membaca yang tidak disembunyikan, menulis utas, balasan, laporan; sembunyi hanya admin, super (dijaga gerbangAdm)
-  akun_totp:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 29): masuk dua langkah TOTP opt-in; milik sendiri semua peran (rahasia terenkripsi, kode pemulihan hash); admin tidak membaca atau mereset TOTP akun lain
+  akun_totp:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 29): masuk dua langkah TOTP opt-in; milik sendiri semua peran (rahasia terenkripsi, kode pemulihan hash); admin tidak membaca rahasia; mematikan TOTP akun lain hanya lewat rute admin beralasan (jagaSasaran)
   survei_tahunan:  ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 69): survei anggota tahunan; satu jawaban per akun per tahun, hanya miliknya; tidak ada peran yang membaca jawaban orang lain
   survei_agregat:  ["-", "-", "B", "-", "-", "B", "B"], // 2 Des 2026 (sisa audit 69): agregat survei tahunan (hasil fungsi), sel di bawah 5 ditekan (src/anon.js); pengurus, admin, super
 };
@@ -425,7 +430,14 @@ export async function tulis(env, akun, tabel, aksi, data = {}, id = null, server
   // 2. aturan akun yang SQL tak bisa jaga: Admin tak menaikkan ke super, tak menyentuh super, tak ubah peran sendiri (KPV 4)
   if (tabel === "akun" && p === "admin") {
     if (data.peran === "super") throw tolak("Admin tidak boleh menetapkan peran super");
+    if (data.peran === "admin" && lama?.peran !== "admin") throw tolak("peran admin hanya ditetapkan super");
     if (lama && lama.id === akun.id && data.peran !== undefined && data.peran !== lama.peran) throw tolak("Admin tidak boleh mengubah perannya sendiri");
+  }
+
+  if (tabel === "akun" && lama && (p === "admin" || p === "super")) {
+    if (server.aktivasi_hash !== undefined || (data.status !== undefined && data.status !== lama.status)) jagaSasaran(pelaku, lama);
+    // menurunkan admin lain lalu mengubah kredensialnya = jalan memutar
+    if (p === "admin" && lama.id !== akun.id && lama.peran === "admin" && ((data.peran !== undefined && data.peran !== lama.peran) || data.cakupan_prov !== undefined)) throw tolak("akun admin dan super hanya oleh super");
   }
 
   // 3. daftar putih kolom
@@ -465,7 +477,7 @@ export async function tulis(env, akun, tabel, aksi, data = {}, id = null, server
   if (aksi === "ubah" && tabel === "naskah") kolom.penyunting = akun?.id ?? null; // dua kunci: penyunting terakhir juga tak boleh mengesahkan
   if (aksi === "ubah" && ["berita_meti", "pustaka_unggah"].includes(tabel)) stmtAkhir.push(env.DB.prepare(`UPDATE konten_otorisasi SET penyunting = ? WHERE sumber = ? AND ref = (SELECT ref FROM ${tabel} WHERE id = ?)`).bind(akun?.id ?? null, tabel, Number(id)));
   if (aksi === "ubah" && ["entitas", "riwayat", "agenda_bukti", "agenda_kegiatan", "berita_meti", "pustaka_unggah", "naskah", "event_atur", "event_daftar"].includes(tabel)) kolom.diubah = kini();
-  if (tabel === "akun" && aksi === "ubah" && data.status === "nonaktif") stmtAkhir.push(env.DB.prepare("DELETE FROM sesi WHERE akun_id = ?").bind(Number(id)));
+  if (tabel === "akun" && aksi === "ubah" && data.status === "nonaktif") stmtAkhir.push(env.DB.prepare("DELETE FROM sesi WHERE akun_id = ?").bind(Number(id)), env.DB.prepare("UPDATE akun SET aktivasi_hash = NULL, aktivasi_sampai = NULL WHERE id = ?").bind(Number(id)));
 
   // 5. pernyataan utama
   const nama = Object.keys(kolom);

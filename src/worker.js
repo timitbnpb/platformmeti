@@ -371,6 +371,7 @@ export default {
   },
   async scheduled(ev, env, ctx) {
     ctx?.waitUntil?.(hak.sistem.sapu(env).catch((e) => console.error("sapu", e?.message)));
+    ctx?.waitUntil?.(hak.sapuGagalMasuk(env));
     ctx?.waitUntil?.(perbaruiRentang(env).catch((e) => console.error("rentang-ip", e?.message)));
     ctx?.waitUntil?.(catatStatusRegulasi(env).then((h) => console.log("regulasi-status", JSON.stringify(h))).catch((e) => console.error("regulasi-status", e?.message)));
     ctx?.waitUntil?.(perbaruiSosmed(env).then((h) => console.log("sosmed", JSON.stringify(h))).catch((e) => console.error("sosmed", e?.message)));

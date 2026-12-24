@@ -21,6 +21,10 @@ export {
   anggotaLog, anggotaCatat
 } from "./hak/anggota.js";
 export {
+  URUT_AKUN, akunDaftarAdmin, akunSasaran, akunSasaranKelola, akunSandiSementara, sandiSementaraLewat, akunGantiSurel, gantiSurelSaya, gantiSurelAjukan,
+  gantiSurelAntrean, gantiSurelPutus, akunMatikanTotp, gagalMasukCatat, sapuGagalMasuk, riwayatMasuk, saranNamaSurel, surelUsul, pemberitahuan
+} from "./hak/akun.js";
+export {
   koreksiBaru, koreksiDaftar, koreksiPutus, BATAS_KATA_BARU, MIN_UNIK_CARI, statistikHit, statistikAdmin, kontenBaca,
   kontenSimpan, jejakDaftar, ringkasAdmin
 } from "./hak/admin.js";

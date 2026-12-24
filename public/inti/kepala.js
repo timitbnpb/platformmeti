@@ -32,7 +32,7 @@ const TAB = [
   { kunci: "n7.tentang", ikon: "perisai", hak: null, grup: [
     { href: "/tentang", kunci: "n7.profil", ikon: "info" }, { href: "/roadmap", kunci: "n7.roadmap", ikon: "kompas" }, { href: "/produk-meti", kunci: "n7.produk", ikon: "lencana" }, { href: "/meti-wilayah", kunci: "nav.meti_wilayah", ikon: "lokasi" }, { href: "/kalender", kunci: "n7.agenda", ikon: "kalender" }, { href: "/galeri", kunci: "nav.foto", ikon: "gambar" }, { href: "/siaran-pers", kunci: "n7.meti_berita", ikon: "mikrofon" }, { href: "/sikap", kunci: "crk.nav_sikap", ikon: "kutip" }] },
   { kunci: "n7.ebt", ikon: "insight", hak: null, grup: [
-    { href: "/insight", kunci: "n7.gambaran", ikon: "kajian" }, { href: "/teknologi", kunci: "n7.teknologi", ikon: "tek-bio" }, { href: "/sistem", kunci: "sp2.nav", ikon: "sistem-listrik" }, { href: "/jaringan", kunci: "jr.nav", ikon: "menara" }, { href: "/target", kunci: "n7.target", ikon: "bendera" }, { href: "/program", kunci: "n7.program_psn", ikon: "bintang" }, { href: "/industri", kunci: "in3.nav", ikon: "industri" }, { href: "/lelang", kunci: "lel.nav", ikon: "lelang" }, { href: "/investasi", kunci: "iv.nav", ikon: "medali" }] },
+    { href: "/insight", kunci: "n7.gambaran", ikon: "kajian" }, { href: "/teknologi", kunci: "n7.teknologi", ikon: "tek-bio" }, { href: "/sistem", kunci: "sp2.nav", ikon: "sistem-listrik" }, { href: "/jaringan", kunci: "jr.nav", ikon: "menara" }, { href: "/target", kunci: "n7.target", ikon: "bendera" }, { href: "/program", kunci: "n7.program_psn", ikon: "bintang" }, { href: "/industri", kunci: "in3.nav", ikon: "industri" }, { href: "/lelang", kunci: "lel.nav", ikon: "lelang" }, { href: "/investasi", kunci: "iv.nav", ikon: "medali" }, { href: "/hitung", kunci: "hit.nav", ikon: "kalkulator" }] },
   { kunci: "n7.bidang", ikon: "direktori", hak: null, grup: [
     { href: "/bidang/organisasi", kunci: "bid.n.organisasi", ikon: "gedung" }, { href: "/bidang/advokasi", kunci: "bid.n.advokasi", ikon: "parlemen" }, { href: "/bidang/sdm", kunci: "bid.n.sdm", ikon: "akademi" }, { href: "/bidang/pendanaan", kunci: "bid.n.pendanaan", ikon: "kartu" }, { href: "/bidang/umkm", kunci: "bid.n.umkm", ikon: "tag" }, { href: "/bidang/esg", kunci: "bid.n.esg", ikon: "karbon" }, { href: "/bidang/komunikasi", kunci: "bid.n.komunikasi", ikon: "presentasi" }, { href: "/bidang/internasional", kunci: "bid.n.internasional", ikon: "asean" }, { href: "/bidang/data", kunci: "bid.n.data", ikon: "tabel" }] },
   { kunci: "n7.wilayah", ikon: "wilayah", hak: null, grup: [
@@ -91,6 +91,7 @@ function gambarKepala(el, saya) {
       <div class="jm-bhs-menu" id="bahasaMenu" role="group" hidden>${PILIHAN_BAHASA.map(([k, n]) => `<button type="button" data-b="${k}" aria-pressed="${b === k}">${benderaImg(k)}<span>${n}</span></button>`).join("")}</div></div>
       <button type="button" class="iconbtn jm-bulat" id="tema" data-i18n-attr="aria-label:jm.tema;title:jm.tema" aria-label="${t("jm.tema")}" title="${t("jm.tema")}">${ikon("tema", 20)}</button>
       ${saya.masuk ? `<a class="iconbtn jm-bulat jm-baru-tbl" id="baruTbl" href="/baru" hidden>${ikon("bintang", 20)}<span class="jm-am-lencana" id="baruN"></span></a>` : ""}
+      ${saya.masuk ? `<button type="button" class="iconbtn jm-bulat jm-baru-tbl" id="lonceng" aria-haspopup="dialog" aria-expanded="false" data-i18n-attr="aria-label:lc.judul;title:lc.judul" aria-label="${t("lc.judul")}" title="${t("lc.judul")}">${ikon("lonceng", 20)}<span class="jm-am-lencana" id="lcN" hidden></span></button>` : ""}
       ${akun}
     </div>`;
 }
@@ -150,7 +151,7 @@ const KOLOM = [
 const KONTAK = [
   ["jm.kaki.kantor", "Taman Sari Parama Lt. 10, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340", IK.pin, "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Taman Sari Parama, Jl. K.H. Wahid Hasyim No. 84-86, Kebon Sirih, Menteng, Jakarta Pusat 10340")],
   ["jm.kaki.surel", "meti.ires@gmail.com", IK.surel, "mailto:meti.ires@gmail.com"],
-  ["jm.kaki.situs", "www.meti.or.id", IK.web, "https://www.meti.or.id"],
+  ["jm.kaki.situs", "metiires.or.id", IK.web, "https://metiires.or.id"],
 ];
 function kakiHtml() {
   const kol = KOLOM.map(([jd, ls]) => `<nav class="jm-kaki-kol" aria-labelledby="${jd.replace(/\./g, "-")}"><h2 id="${jd.replace(/\./g, "-")}" data-i18n="${jd}">${t(jd)}</h2><ul>${ls.map(([k, u, kunci]) => `<li><a href="${u}"${u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${IK_KAKI[k] ? ikon(IK_KAKI[k], 16) : ""}<span data-i18n="${k}">${t(k)}</span>${kunci ? `<span class="jm-kaki-kunci" title="${t("jm.kaki.perlu_masuk")}" data-i18n-attr="title:jm.kaki.perlu_masuk">${SVG(IK.kunci, 13)}<span class="sr" data-i18n="jm.kaki.perlu_masuk">${t("jm.kaki.perlu_masuk")}</span></span>` : ""}</a></li>`).join("")}</ul></nav>`).join("");
@@ -198,6 +199,12 @@ function titikBaru(kepala) {
   };
   document.addEventListener("jm:baru", (e) => tanda(e.detail));
   if (location.pathname !== "/baru") jumlahBaru().then(tanda).catch(() => {});
+}
+
+/* panel dan angka lonceng dimuat sesudah halaman siap: muat pertama hanya menanggung tombolnya */
+function lonceng(kepala, saya) {
+  const muat = () => nanti(() => import("/inti/lonceng.js").then((m) => m.pasangLonceng(kepala, saya)).catch(() => {}));
+  if (document.readyState === "complete") muat(); else addEventListener("load", muat, { once: true });
 }
 
 /* lencana pesan belum dibaca di ikon Admin (navbar); diperbarui oleh tab Pesan lewat peristiwa "pesan-belum" */
@@ -250,7 +257,7 @@ export async function mulaiHalaman() {
     kepala?.remove(); document.getElementById("kaki")?.remove(); document.getElementById("pita")?.remove(); document.getElementById("subnav")?.remove();
     return saya;
   }
-  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); pasangCari(kepala); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); } }
+  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); pasangCari(kepala, saya); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); lonceng(kepala, saya); } }
   pasangBukti();
   if (kepala && diBagianInsight(location.pathname) && !document.getElementById("subnav")) { kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname, location.hash)); addEventListener("hashchange", () => { const s = document.getElementById("subnav"); if (s) s.outerHTML = subnavHtml(location.pathname, location.hash); }); }
   const pita = document.getElementById("pita");

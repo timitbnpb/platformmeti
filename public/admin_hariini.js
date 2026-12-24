@@ -14,11 +14,12 @@ const KARTU = [
   ["pesan_masuk", "surel", "pesan"], ["konsultasi_baru", "palu", "konsultasi"], ["langganan_baru", "berita", "langganan"],
   ["pengunjung", "analisis", "statistik"], ["portal_masuk", "centang", "portal"],
 ];
-/* Perlu tindakan: [kunci antrean, ikon, tab, nada] */
-const TINDAK = [
-  ["pendaftar", "orang", "persetujuan", "bad"], ["bukti", "kartu", "persetujuan", "bad"], ["koreksi", "ubah", "koreksi", "warn"], ["portal", "centang", "portal", "warn"],
-  ["pesan", "surel", "pesan", "info"], ["konsultasi", "palu", "konsultasi", "info"],
-];
+/* Perlu tindakan, dari GET /api/pemberitahuan: jenis -> [ikon, nada, kunci i18n, saringan yang dipasang di tab tujuan]. */
+const TINDAK = {
+  pendaftaran: ["orang", "bad", "pendaftar"], bukti: ["kartu", "bad", "bukti"], gantisurel: ["surel", "warn", "gantisurel"],
+  koreksi: ["ubah", "warn", "koreksi", "f=status%3Abaru"], surel: ["surel", "warn", "surel", "f=status%3Adiajukan"],
+  portal: ["centang", "warn", "portal"], perkenalan: ["sambung", "info", "perkenalan"], pesan: ["surel", "info", "pesan"],
+};
 const PULAU = ["sumatera", "jawa", "kalimantan", "sulawesi", "bali", "maluku", "papua"];
 
 /* ---------- tanggal (YYYY-MM-DD, zona WIB; hitung di UTC agar tak bergeser) ---------- */
@@ -53,7 +54,7 @@ const baca = () => { try { return JSON.parse(localStorage.getItem(KUNCI_SIMPAN) 
 const simpan = (o) => { try { localStorage.setItem(KUNCI_SIMPAN, JSON.stringify(o)); } catch { /* penyimpanan dilarang: abaikan */ } };
 
 /* ---------- HTML kecil ---------- */
-const taut = (ke) => `href="/admin?tab=${ke}" data-ke="${ke}"`;
+const taut = (ke, saring) => `href="/admin?tab=${ke}${saring ? `&${saring}` : ""}" data-ke="${ke}"`;
 const kosongKunci = (v) => v === undefined || v === null;
 function pilDelta(n, banding) {
   if (kosongKunci(banding)) return `<span class="jm-pil">${esc(t("adm.rs.tanpa_banding"))}</span>`;
@@ -109,11 +110,11 @@ export function panelHariIni(panel, { tabAda }) {
     isi.setAttribute("aria-busy", "true");
     nanti(() => {
       if (no !== urutan || !isi.isConnected) return;
-      Promise.all([api("/api/admin/ringkas?" + new URLSearchParams({ dari: a, sampai: b })).catch((e) => ({ galat: e.kode || "umum" })), data("kesegaran").catch(() => null)])
-        .then(([r, kes]) => nanti(() => {
+      Promise.all([api("/api/admin/ringkas?" + new URLSearchParams({ dari: a, sampai: b })).catch((e) => ({ galat: e.kode || "umum" })), data("kesegaran").catch(() => null), api("/api/pemberitahuan").catch(() => null)])
+        .then(([r, kes, pb]) => nanti(() => {
           if (no !== urutan || !isi.isConnected) return;
           isi.removeAttribute("aria-busy");
-          isi.innerHTML = r.galat ? keadaan(r.galat) : gambar(r, kes, [a, b]);
+          isi.innerHTML = r.galat ? keadaan(r.galat) : gambar(r, kes, pb, [a, b]);
         }));
     });
   }
@@ -138,7 +139,7 @@ export function panelHariIni(panel, { tabAda }) {
     terapkan();
   });
 
-  function gambar(r, kes, [a, b]) {
+  function gambar(r, kes, pb, [a, b]) {
     const P = r.periode || {}, A = P.angka || {}, q = r.antrean || {};
     const bd = [P.banding_dari || tambahHari(a, -selisih(a, b)), P.banding_sampai || tambahHari(a, -1)];
     const labPer = labelRentang([a, b]), labBd = labelRentang(bd);
@@ -148,10 +149,14 @@ export function panelHariIni(panel, { tabAda }) {
         <div class="jm-rs-dua">${sel(t("adm.rs.periode"), labPer, n, kosongKunci(n) ? "" : pilDelta(n, v.banding), true)}${sel(t("adm.rs.pembanding"), labBd, kosongKunci(n) ? null : v.banding, "")}</div></section>`;
     }).join("");
     const basi = kes ? (kes.ringkas?.basi || 0) : 0;
-    const tindak = [...TINDAK.filter(([, , ke]) => tabAda(ke)).map(([k, ik, ke, nada]) => [q[k] || 0, ik, ke, nada, t("adm.rs.t." + k), t("adm.rs.t." + k + ".s")]),
-      ...(basi && tabAda("kesegaran") ? [[basi, "jam", "kesegaran", "bad", t("adm.rs.t.basi"), t("adm.rs.t.basi.s")]] : [])].filter((x) => x[0] > 0);
+    const tugas = (pb?.butir || []).flatMap((x) => {
+      const def = TINDAK[x.jenis], ke = /^\/admin\?tab=(\w+)$/.exec(x.tautan || "")?.[1];
+      return def && ke && tabAda(ke) ? [[x.jumlah, def[0], ke, def[1], t("adm.rs.t." + def[2]), t("adm.rs.t." + def[2] + ".s"), def[3]]] : [];
+    });
+    const tindak = [...tugas, [tabAda("konsultasi") ? q.konsultasi || 0 : 0, "palu", "konsultasi", "info", t("adm.rs.t.konsultasi"), t("adm.rs.t.konsultasi.s")],
+      [tabAda("kesegaran") ? basi : 0, "jam", "kesegaran", "bad", t("adm.rs.t.basi"), t("adm.rs.t.basi.s")]].filter((x) => x[0] > 0);
     const totalTindak = tindak.reduce((z, x) => z + x[0], 0);
-    const pTindak = tindak.length ? `<aside class="jm-rs-tindak" aria-labelledby="rsTj"><h2 id="rsTj">${ikon("lonceng", 20)}${esc(t("adm.rs.tindak"))}<span class="jm-pil jm-pil-bad">${esc(angka(totalTindak))}</span></h2><ul>${tindak.map(([n, ik, ke, nada, j, sub]) => `<li><a ${taut(ke)}><b class="jm-rs-ang jm-rs-${nada}">${esc(angka(n))}</b><span class="jm-rs-tt"><strong>${esc(j)}</strong><small>${esc(sub)}</small></span>${ikon("panah-kanan", 16)}</a></li>`).join("")}</ul></aside>` : "";
+    const pTindak = tindak.length ? `<aside class="jm-rs-tindak" aria-labelledby="rsTj"><h2 id="rsTj">${ikon("lonceng", 20)}${esc(t("adm.rs.tindak"))}<span class="jm-pil jm-pil-bad">${esc(angka(totalTindak))}</span></h2><ul>${tindak.map(([n, ik, ke, nada, j, sub, saring]) => `<li><a ${taut(ke, saring)}><b class="jm-rs-ang jm-rs-${nada}">${esc(angka(n))}</b><span class="jm-rs-tt"><strong>${esc(j)}</strong><small>${esc(sub)}</small></span>${ikon("panah-kanan", 16)}</a></li>`).join("")}</ul></aside>` : "";
     const sat = (kes && kes.ringkas) || {};
     ubinKepala(panel, [{ ikon: "lonceng", nilai: totalTindak, label: t("adm.hi.k.menunggu") }, { ikon: "orang", nilai: kosongKunci(A.pengunjung) ? "-" : A.pengunjung.n, label: t("adm.rs.k.pengunjung") }, { ikon: "centang", nilai: sat.basi || 0, label: t("adm.hi.k.data") }]);
     return `<div class="jm-rs-grid${tindak.length ? "" : " jm-rs-satu"}"><section class="jm-rs-utama" aria-labelledby="rsUj"><h2 id="rsUj" class="jm-rs-h">${ikon("ringkasan", 20)}${esc(t("adm.rs.utama"))}</h2><div class="jm-rs-kartu">${kartu}</div></section>${pTindak}</div>${papan(r.papan_wilayah)}`;

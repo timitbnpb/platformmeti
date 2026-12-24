@@ -1,0 +1,20 @@
+/* Panel lonceng: di bawah kepala sisi kanan; di HP lembar bawah. Dimuat saat panel pertama dibuka. */
+dialog.jm-lc{width:min(380px,calc(100vw - 24px));max-height:min(560px,calc(100dvh - var(--top) - 24px));margin:calc(var(--top) + 4px) 12px auto auto;padding:0;border:1px solid var(--line);border-radius:16px;background:var(--card);color:var(--ink);font-family:var(--font);box-shadow:var(--shadow-lg);overflow:hidden}
+dialog.jm-lc[open]{display:flex;flex-direction:column}
+dialog.jm-lc::backdrop{background:color-mix(in srgb,var(--ink) 20%,transparent)}
+.jm-lc-wadah{display:flex;flex-direction:column;min-height:0}
+.jm-lc header{display:flex;align-items:center;gap:8px;padding:8px 8px 8px 16px;border-bottom:1px solid var(--line)}
+.jm-lc h2{flex:1;margin:0;font:700 var(--t-h3)/1.3 var(--font);color:var(--head)}
+.jm-lc-semua{display:inline-flex;white-space:nowrap;align-items:center;gap:6px;min-height:var(--target);padding:0 8px;border:0;border-radius:var(--r-sm);background:none;color:var(--accent);font:600 var(--t-kecil)/1 var(--font);cursor:pointer}
+.jm-lc-semua[hidden]{display:none}
+.jm-lc-isi{overflow-y:auto;overscroll-behavior:contain;padding:6px 8px calc(8px + env(safe-area-inset-bottom))}
+.jm-lc ul{margin:0;padding:0;list-style:none}
+.jm-lc li{display:flex;align-items:center;gap:4px}
+.jm-lc li>a,.jm-lc li>div{flex:1;min-width:0;display:flex;align-items:center;gap:12px;min-height:52px;padding:6px 8px;border-radius:12px;color:var(--ink);text-decoration:none}
+.jm-lc li>a:hover{background:var(--soft-hijau)}
+.jm-lc li .jm-ik{flex:none;color:var(--accent)}
+.jm-lc-teks{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px;overflow-wrap:anywhere}
+.jm-lc-teks b{font:600 var(--t-body)/var(--lh-rapat) var(--font)}
+.jm-lc-teks small{font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.jm-lc-n{flex:none;padding:2px 8px;border-radius:var(--r-pil);background:var(--soft-hijau);color:var(--accent);font:700 var(--t-kecil)/1.3 var(--font)}
+@media (max-width:600px){dialog.jm-lc{width:100%;max-width:100%;max-height:80dvh;margin:auto 0 0;border-width:1px 0 0;border-radius:20px 20px 0 0}}

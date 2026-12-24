@@ -32,7 +32,9 @@ async function masuk(req, env) {
   let ok = false;
   if (akun && akun.status === "aktif" && akun.sandi) ok = await cocokSandi(b.sandi, akun.sandi, akun.garam, akun.iterasi);
   else await hashPalsu(b.sandi);                      // waktu sama untuk surel tak dikenal / belum aktif
+  if (ok && akun.wajib_ganti && (await hak.sandiSementaraLewat(env, akun.id))) ok = false; // sandi sementara berlaku 72 jam
   if (!ok) {
+    await hak.gagalMasukCatat(env, surel, ip);
     // Jejak gagal paling banyak sekali per menit per IP; tanpa id akun supaya tidak membocorkan keberadaannya.
     if ((await laju(env, "masuk-log", ip, 60)) === 1) await hak.jejakTulis(env, { aksi: "masuk-gagal", tabel: "sesi", ipHash: ip, ringkas: samarSurel(surel) });
     return gagal("masuk_gagal");
@@ -85,7 +87,8 @@ async function aktivasi(req, env) {
 async function gantiSandi(req, env, ctx, p) {
   const akun = perlu(p);
   const b = await bacaBody(req);
-  if (!teks(b.lama, 1, 128) || !sandiSah(b.baru, akun.surel)) throw new Galat("masukan_salah");
+  // baru = lama ditolak: kalau tidak, sandi sementara (diketahui admin) menjadi sandi tetap tanpa batas 72 jam.
+  if (!teks(b.lama, 1, 128) || !sandiSah(b.baru, akun.surel) || b.baru === b.lama) throw new Galat("masukan_salah", 422);
   if ((await laju(env, "ganti-sandi", String(akun.id), JAM)) > AKTIVASI_BATAS) return gagal("laju_terlampaui", 429, { "retry-after": String(JAM) });
   const a = await hak.cariAkunUntukMasuk(env, akun.surel);
   if (!a || !(await cocokSandi(b.lama, a.sandi, a.garam, a.iterasi))) return gagal("masuk_gagal");

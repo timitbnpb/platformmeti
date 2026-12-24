@@ -10,6 +10,7 @@ const KOTAK = {
     "UNION ALL SELECT 'a' || id, jenis, 'organisasi:' || organisasi_id, 'ajuan', dibuat, status FROM org_ajuan WHERE status = 'baru' " +
     "UNION ALL SELECT 'w' || id, jenis, 'wilayah:' || kode_prov, 'wilayah', dibuat, status FROM wilayah_ajuan WHERE status = 'baru'",
   surel: "SELECT CAST(id AS TEXT) AS id, nama_lokal AS judul, NULL AS ref, organisasi AS sub, dibuat, status FROM surel_minta WHERE status IN ('diajukan','disetujui')",
+  gantisurel: "SELECT CAST(g.id AS TEXT) AS id, a.nama AS judul, NULL AS ref, g.surel_baru AS sub, g.dibuat, g.status FROM ganti_surel g JOIN akun a ON a.id = g.akun_id WHERE g.status = 'baru'",
   pendaftaran: "SELECT CAST(id AS TEXT) AS id, nama AS judul, NULL AS ref, jenis AS sub, dibuat, status FROM pendaftaran WHERE status = 'menunggu'",
   lowongan: "SELECT CAST(id AS TEXT) AS id, judul, 'organisasi:' || organisasi_id AS ref, organisasi_nama AS sub, dibuat, status FROM lowongan WHERE status = 'menunggu'",
 };
@@ -19,11 +20,12 @@ const RE_BUTIR = /^[A-Za-z0-9_.:\/-]{1,120}$/;
 
 export async function kotakAdmin(env, akun) {
   gerbangAdm(akun);
-  const per = await Promise.all(Object.entries(KOTAK).map(async ([jenis, sql]) => {
+  const per = await Promise.all(Object.entries(KOTAK).map(async ([jenis, dasar]) => {
+    const sql = jenis === "gantisurel" && akun.peran !== "super" ? dasar + " AND a.peran <> 'super'" : dasar; // pengajuan super hanya untuk super
     const [b, c] = (await tanpaTabel(() => env.DB.batch([
       env.DB.prepare(`SELECT * FROM (${sql}) ORDER BY dibuat ASC LIMIT ${KOTAK_BATAS}`),
       env.DB.prepare(`SELECT COUNT(*) AS n FROM (${sql})`),
-    ]))) ?? [{ results: [] }, { results: [{ n: 0 }] }];
+    ]), true)) ?? [{ results: [] }, { results: [{ n: 0 }] }];
     return { jenis, baris: b.results.map((r) => ({ ...r, jenis })), n: c.results[0].n };
   }));
   const tugas = (await tanpaTabel(async () => (await env.DB.prepare("SELECT t.jenis, t.butir, t.akun_id, a.nama FROM kotak_tugas t JOIN akun a ON a.id = t.akun_id").all()).results)) ?? [];
