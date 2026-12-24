@@ -44,7 +44,7 @@ test("gerbang peran di rute admin: PB 401, AN/KR/WL/PG 403", async () => {
 test("buat akun: tautan sekali tampil, hash disimpan, 72 jam, jejak 'tambah' tanpa rahasia", async () => {
   const r = await panggil("POST /api/admin/akun", A.admin, { badan: { surel: "Baru@Uji.test", nama: "Baru", peran: "kurator" } });
   assert.equal(r.status, 201);
-  const token = new URL(r.tautan_aktivasi).searchParams.get("token");
+  const token = new URL(r.tautan_aktivasi).hash.slice(3);
   const row = await satu("SELECT status, aktivasi_hash, aktivasi_sampai, surel FROM akun WHERE id = ?", r.id);
   assert.equal(row.surel, "baru@uji.test"); assert.equal(row.status, "menunggu");
   assert.equal(row.aktivasi_hash, await sha(token)); assert.notEqual(row.aktivasi_hash, token);
@@ -110,9 +110,9 @@ test("aktivasi ulang: tautan baru menggantikan, hash lama tak berlaku", async ()
   const r1 = await panggil("POST /api/admin/akun/:id/aktivasi", A.admin, { id: A.wilayah.id });
   const r2 = await panggil("POST /api/admin/akun/:id/aktivasi", A.admin, { id: A.wilayah.id });
   assert.equal(r2.status, 200);
-  const h1 = await sha(new URL(r1.tautan_aktivasi).searchParams.get("token"));
+  const h1 = await sha(new URL(r1.tautan_aktivasi).hash.slice(3));
   assert.equal(await hak.periksaTautanAktivasi(E, h1), null);
-  assert.ok(await hak.periksaTautanAktivasi(E, await sha(new URL(r2.tautan_aktivasi).searchParams.get("token"))));
+  assert.ok(await hak.periksaTautanAktivasi(E, await sha(new URL(r2.tautan_aktivasi).hash.slice(3))));
 });
 
 test("daftar akun: tanpa kolom rahasia, Admin tak melihat super, filter, paginasi", async () => {

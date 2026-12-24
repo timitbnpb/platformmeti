@@ -152,3 +152,5 @@ export {
 export {
   SURVEI_TAHUNAN, tahunSurvei, periksaSurveiTahunan, surveiSaya, surveiJawab, surveiAgregat
 } from "./hak/survei.js";
+export { aiCatat, aiNilaiCatat } from "./hak/ai.js";
+export { pantauGalat, pantauCepat, tugasCatat, pantauAdmin } from "./hak/kesehatan.js";

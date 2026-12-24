@@ -131,12 +131,13 @@ test("plafon harian dan laju per admin ditegakkan SEBELUM AI dipanggil", async (
 
 test("penjaga statis: AI hanya dipanggil dari berkas yang dikenal, dan di ringkasan selalu sesudah laju dan plafon; tidak ada panggilan jaringan keluar", () => {
   const src = (f) => readFileSync(new URL("../src/" + f, import.meta.url), "utf8");
-  const pemanggil = readdirSync(new URL("../src/", import.meta.url), { recursive: true }).filter((f) => f.endsWith(".js") && /\bAI\??\.run\b/.test(src(f))).sort();
-  assert.deepEqual(pemanggil, ["direktori.js", "hukum.js", "tanya.js"], "berkas baru yang memanggil AI wajib ditinjau dan didaftarkan di sini beserta batas lajunya");
+  const pemanggil = readdirSync(new URL("../src/", import.meta.url), { recursive: true }).filter((f) => f.endsWith(".js") && /\bAI\??\.run\b|\baiJalan\(/.test(src(f))).sort();
+  assert.deepEqual(pemanggil, ["ai_pintu.js", "direktori.js", "hukum.js", "tanya.js"], "berkas baru yang memanggil AI wajib ditinjau dan didaftarkan di sini beserta batas lajunya");
+  assert.deepEqual(pemanggil.filter((f) => /env\.AI\.run\(/.test(src(f))), ["ai_pintu.js"], "env.AI.run hanya lewat ai_pintu");
   const f = src("hukum.js"), buat = f.slice(f.indexOf("export async function ringkasanBuat"), f.indexOf("export const rute"));
-  const iAi = buat.indexOf("env.AI.run("), iLaju = buat.indexOf("lajuHukum("), iPlafon = buat.indexOf("PLAFON_HARIAN");
+  const iAi = buat.indexOf("aiJalan("), iLaju = buat.indexOf("lajuHukum("), iPlafon = buat.indexOf("PLAFON_HARIAN");
   assert.ok(iLaju > 0 && iPlafon > iLaju && iAi > iPlafon, "urutan: laju admin, plafon harian, baru AI");
-  assert.equal((buat.match(/env\.AI\.run\(/g) || []).length, 1);
+  assert.equal((buat.match(/aiJalan\(/g) || []).length, 1);
   assert.match(f, /"POST \/api\/hukum\/ringkasan": async \(req, env, ctx, p\) => \{\s*const akun = perlu\(p, ADM\)/);
   assert.equal(KELUAR.length, 0);
 });

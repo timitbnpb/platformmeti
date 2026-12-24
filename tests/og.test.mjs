@@ -44,6 +44,13 @@ test("tak bocor: kartu orang tanpa foto, tanpa sumber_url/ringkasan/id internal"
   assert.ok(!s.includes(orang.id) && !s.includes(String(orang.sumber_url)));
 });
 
+test("jenis orang tanpa login: kartu umum, sama untuk id ada maupun tidak", async () => {
+  const s = await (await tamu(`/og/orang/${orang.id}.svg`)).text(), umum = await (await tamu("/og/beranda/utama.svg")).text();
+  assert.equal(s, umum);
+  assert.equal(await (await tamu("/og/orang/tidak-ada.svg")).text(), umum);
+  assert.ok(!s.includes(orang.nama));
+});
+
 test("id aneh/tak dikenal/jenis salah/POST = 404 atau tolak, tanpa injeksi", async () => {
   for (const p of ["/og/organisasi/tidak-ada.svg", "/og/organisasi/a%3Cb.svg", "/og/rahasia/x.svg", "/og/provinsi/99.svg", "/og/proyek/x.png", "/og/proyek/../x.svg"]) assert.equal((await tamu(p)).status, 404, p);
   assert.equal((await worker.fetch(new Request("https://uji.example/og/beranda/utama.svg", { method: "POST" }), { ASSETS, DB: DB_SESI_PALSU })).status, 404);

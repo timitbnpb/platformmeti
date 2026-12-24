@@ -61,6 +61,35 @@ export function periksaForm(b) {
 }
 
 // Berkas dari FormData { token, berkas }; ukuran dan tipe DICEK dari byte.
+// Surel sudah terdaftar: tak ada baris D1, tetapi tokennya harus berperilaku persis seperti token asli (lacak, foto, bukti,
+// bayar online), kalau tidak keberadaan akun bisa ditebak. Catatan bayangan di R2 privat menampung isiannya; berkas unggahan dibuang.
+const kunciBayangan = (th) => `daftar/bayangan/${th}.json`;
+async function bayangan(env, th) {
+  const o = await env.BERKAS?.get(kunciBayangan(th));
+  return o ? { d: await new Response(o.body).json(), etag: o.etag } : null;
+}
+const simpanBayangan = (env, th, d, etag) => env.BERKAS?.put(kunciBayangan(th), JSON.stringify(d), { httpMetadata: { contentType: "application/json" }, ...(etag && { onlyIf: { etagMatches: etag } }) });
+// Ubah bayangan seatomik baris D1: tulis hanya bila etag belum berubah, kalah balapan = baca ulang (put mengembalikan null).
+// null = bukan bayangan, false = syarat tidak terpenuhi, true = tersimpan. Laju per token (maks 8) membatasi jumlah penulis serentak.
+async function ubahBayangan(env, th, ubah) {
+  for (let i = 0; i < 10; i++) {
+    const b = await bayangan(env, th);
+    if (!b) return null;
+    if (!ubah(b.d)) return false;
+    if ((await simpanBayangan(env, th, b.d, b.etag)) !== null) return true;
+  }
+  return false;
+}
+async function lacak(env, th) {
+  const r = await hak.pendaftaranLacak(env, th);
+  if (r) return r;
+  const d = (await bayangan(env, th))?.d;
+  if (!d) return null;
+  const at = await hak.pengaturanDaftarBaca(env);
+  return { pendaftaran: { jenis: d.jenis, status: "menunggu", nama: d.nama, bayar: d.bukti.length ? "menunggu" : "belum", iuran: d.iuran, dibuat: d.dibuat, catatan: null },
+    bukti: d.bukti.toReversed(), rekening: { bank: at.rekening_bank, nomor: at.rekening_nomor, nama: at.rekening_nama, catatan: at.rekening_catatan } };
+}
+
 async function bacaUnggah(req, maks) {
   const cl = req.headers.get("content-length");
   if (!/^\d{1,10}$/.test(cl ?? "")) throw new hak.Galat("masukan_salah", 411);   // tanpa Content-Length (chunked) ditolak sebelum diurai
@@ -90,13 +119,15 @@ export const rute = {
     const v = periksaForm(b);
     if (!v.ok) return gagal("masukan_salah", 422);
     if (await laju(env, req, "daftar", 5)) return gagal("laju_terlampaui");
-    const token = acak(32);
+    const token = acak(32), th = await sha(token), iuran = (await tarifBawaan(env, req))[v.d.jenis] ?? null;
     try {
-      await hak.pendaftaranBaru(env, v.d, await sha(token), await ipHash(env, req).catch(() => null), (await tarifBawaan(env, req))[v.d.jenis] ?? null);
+      await hak.pendaftaranBaru(env, v.d, th, await ipHash(env, req).catch(() => null), iuran);
     } catch (e) {
-      // Surel sudah terdaftar: balasan seragam 201 dengan token palsu (tidak membocorkan keberadaan akun; tidak ada baris tersimpan).
-      if (e?.kode === "konflik") return json({ token }, 201, PRIVAT);
-      throw e;
+      // Surel sudah terdaftar: balasan seragam 201 dan token yang melacak "menunggu" (tidak membocorkan keberadaan akun).
+      if (e?.kode !== "konflik") throw e;
+      const at = (await hak.pengaturanDaftarBaca(env))["iuran_" + v.d.jenis];
+      await simpanBayangan(env, th, { jenis: v.d.jenis, nama: v.d.nama, surel: v.d.surel, iuran: /^\d+$/.test(at) ? Number(at) : Number.isInteger(iuran) ? iuran : null,
+        dibuat: Math.floor(Date.now() / 1000), foto: false, bukti: [] });
     }
     return json({ token }, 201, PRIVAT);
   },
@@ -110,6 +141,8 @@ export const rute = {
     if (!t || t[0] === "application/pdf") return gagal("masukan_salah", 422);
     const th = await sha(token);
     if (await lajuToken(env, "dfoto", 6, th)) return gagal("laju_terlampaui");
+    const bay = await ubahBayangan(env, th, (d) => !d.foto && (d.foto = true));
+    if (bay !== null) return bay ? json({ ok: true }, 201, PRIVAT) : gagal("tidak_ditemukan");
     const kunci = `daftar/foto/${acak(16)}.${t[1]}`;
     await env.BERKAS.put(kunci, badan, { httpMetadata: { contentType: t[0] } });
     if (!(await hak.pendaftaranFotoSet(env, th, kunci))) { await env.BERKAS.delete(kunci).catch(() => {}); return gagal("tidak_ditemukan"); }
@@ -122,10 +155,11 @@ export const rute = {
     if (typeof b.token !== "string" || !RE_TOKEN.test(b.token)) return gagal("tidak_ditemukan");
     const th = await sha(b.token);
     if (await laju(env, req, "dlacak", 60, th)) return gagal("laju_terlampaui");
-    const r = await hak.pendaftaranLacak(env, th);
+    const r = await lacak(env, th);
     if (!r) return gagal("tidak_ditemukan");
-    const { _id, ...isi } = r;
-    return json({ ...isi, online: !!env.MIDTRANS_SERVER_KEY && r.pendaftaran.iuran > 0, bukti_maks: 3 }, 200, PRIVAT);
+    const { _id, bukti, ...isi } = r;
+    // id bukti tidak keluar: autoincrement global pada baris asli beda dari catatan bayangan, sehingga surel terdaftar bisa ditebak.
+    return json({ ...isi, bukti: bukti.map(({ id, ...b }) => b), online: !!env.MIDTRANS_SERVER_KEY && r.pendaftaran.iuran > 0, bukti_maks: 3 }, 200, PRIVAT);
   },
 
   // Bukti transfer: JPEG/PNG/WEBP/PDF <= 5 MB (dicek dari byte), R2 privat, maks 3 menunggu, laju per IP dan per token.
@@ -137,8 +171,9 @@ export const rute = {
     if (!t) return gagal("masukan_salah", 422);
     const th = await sha(token);
     if (await lajuToken(env, "dbukti", 8, th)) return gagal("laju_terlampaui");
-    const ada = await hak.pendaftaranLacak(env, th);
-    if (!ada) return gagal("tidak_ditemukan");
+    const bay = await ubahBayangan(env, th, (d) => d.bukti.length < 3 && d.bukti.push({ id: d.bukti.length + 1, status: "menunggu", catatan: null, tipe: t[0], dibuat: Math.floor(Date.now() / 1000) }));
+    if (bay !== null) return bay ? json({ ok: true }, 201, PRIVAT) : gagal("konflik");
+    if (!(await hak.pendaftaranLacak(env, th))) return gagal("tidak_ditemukan");
     const kunci = `daftar/bukti/${acak(16)}.${t[1]}`;
     await env.BERKAS.put(kunci, badan, { httpMetadata: { contentType: t[0] } });
     let ok = false;
@@ -154,7 +189,8 @@ export const rute = {
     const th = await sha(b.token);
     if (await laju(env, req, "donline", 10, th)) return gagal("laju_terlampaui");
     const order = "JM-" + acak(10);
-    const p = await hak.onlineBuat(env, th, order);
+    const bay = (await bayangan(env, th))?.d;
+    const p = bay ? (bay.iuran > 0 ? { nama: bay.nama, surel: bay.surel, gross: bay.iuran } : null) : await hak.onlineBuat(env, th, order);
     if (!p) return gagal("tidak_ditemukan");
     const r = await fetch(URL_SNAP(env), {
       method: "POST",
@@ -203,7 +239,7 @@ export const rute = {
     const token = acak(32), sampai = Math.floor(Date.now() / 1000) + BERLAKU;
     const r = await hak.pendaftaranPutus(env, akun, p.params.id, "setuju", { catatan, aktivasiHash: await sha(token), aktivasiSampai: sampai });
     if (!r.ubah) return gagal("konflik");
-    return json({ tautan_aktivasi: `${new URL(req.url).origin}/aktivasi?token=${token}`, berlaku_sampai: sampai }, 200, PRIVAT);
+    return json({ tautan_aktivasi: `${new URL(req.url).origin}/aktivasi#t=${token}`, berlaku_sampai: sampai }, 200, PRIVAT);
   },
   "POST /api/admin/pendaftaran/:id/tolak": async (req, env, ctx, p) => {
     const akun = perlu(p, STAF);

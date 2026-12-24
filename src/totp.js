@@ -66,6 +66,12 @@ async function buka(env, akunId, s) {
   } catch { return null; }
 }
 
+/** Admin/super tanpa TOTP aktif. TOTP_LONGGAR="1" mematikan paksaan; tanpa TOTP_RAHASIA tak bisa diaktifkan, jadi tidak dipaksa. */
+export async function perluTotp(env, akun) {
+  if (!["admin", "super"].includes(akun.peran) || env.TOTP_LONGGAR === "1" || !totpTersedia(env)) return false;
+  return !(await hak.totpAktif(env, akun.id));
+}
+
 const lajuKode = async (env, akunId) => (await hak.catatLaju(env, `masuk-surel:totp${akunId}`, JENDELA_KODE)) > BATAS_KODE;
 const terlalu = () => gagal("laju_terlampaui", 429, { "retry-after": String(JENDELA_KODE) });
 const cookieSesi = (token) => `sesi=${token}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=${UMUR_SESI}`;

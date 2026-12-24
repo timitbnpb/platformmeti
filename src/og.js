@@ -35,11 +35,6 @@ export const PEMBANGUN = {
     const k = (x.kapasitas || [])[0];
     return { judul: namaProyek(x), sub: x.lokasi?.provinsi, angka: [["bolt", k && Number.isFinite(k.nilai) ? `${angka(k.nilai)} ${k.satuan || "MW"}` : "-", "Kapasitas"], ["tag", TEK[x.teknologi] || "-", "Teknologi"], ["doc", (x.sumber || []).length, "Sumber"]], tanggal: j.dibangun_pada };
   },
-  async orang(env, url, id) { // nama + jabatan + organisasi saja, tanpa foto
-    const x = await cari(env, url, "orang", id), j = await data(env, url, "orang.json");
-    if (!x) return null;
-    return { judul: x.nama, sub: [x.jabatan_terkini, x.organisasi_terkini].filter(Boolean).join(", "), angka: [["tag", (x.jabatan || []).length, "Jabatan"], ["rantai", x.kelompok?.label || "-", "Kelompok"], ["doc", 1, "Sumber"]], tanggal: x.tanggal || j.dibangun_pada, logo: x.organisasi_id ? `/img/logo/org/${x.organisasi_id}.png` : null };
-  },
   async provinsi(env, url, id) {
     if (!/^\d{2}$/.test(id)) return null;
     const x = await data(env, url, `wilayah/${id}.json`);
@@ -125,9 +120,12 @@ export async function halamanOg(req, env, url) {
   const tidak = () => new Response("Tidak ditemukan", { status: 404, headers: { ...HEADER_KEAMANAN, "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } });
   const m = url.pathname.match(RE_RUTE);
   if (!m || (req.method !== "GET" && req.method !== "HEAD") || !RE_ID.test(m[2])) return tidak();
-  const [, jenis, id, ext] = m;
+  let [, jenis, id, ext] = m;
+  // Jenis orang (nama, jabatan) tidak untuk akses tanpa login: kartu umum, apa pun id-nya (ada atau tidak).
+  let jalur = url.pathname;
+  if (jenis === "orang") { jenis = "beranda"; id = "utama"; jalur = `/og/beranda/utama.${ext}`; }
   if (ext === "png") { // pra-render statis; tak ada = 404
-    const r = await env.ASSETS.fetch(new Request(new URL(url.pathname, url)));
+    const r = await env.ASSETS.fetch(new Request(new URL(jalur, url)));
     if (!r.ok || !/^image\/png/.test(r.headers.get("content-type") || "image/png")) return tidak();
     return new Response(req.method === "HEAD" ? null : r.body, { headers: { ...HEADER_KEAMANAN, "content-type": "image/png", "cache-control": CC } });
   }

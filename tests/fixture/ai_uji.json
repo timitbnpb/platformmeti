@@ -1,0 +1,397 @@
+{
+"lapis": "publik",
+"keterangan": "Set uji lapisan alat data Tanya (tanpa AI). Kunci menunjuk datum di berkas data, bukan menyalin angka.",
+"soal": [
+{
+"q": "Berapa bauran energi terbarukan?",
+"ak": "bauran_energi_primer"
+},
+{
+"q": "Berapa persen bauran EBT sekarang?",
+"ak": "bauran_energi_primer"
+},
+{
+"q": "Berapa porsi listrik dari energi terbarukan?",
+"ak": "pangsa_listrik_terbarukan"
+},
+{
+"q": "Berapa kapasitas terpasang energi terbarukan Indonesia?",
+"ak": "kapasitas_terbarukan"
+},
+{
+"q": "Berapa total kapasitas pembangkit terpasang?",
+"ak": "kapasitas_pembangkit_total"
+},
+{
+"q": "Berapa kapasitas surya terpasang?",
+"ak": "kapasitas_surya"
+},
+{
+"q": "Kapasitas PLTA Indonesia berapa MW?",
+"ak": "kapasitas_hidro"
+},
+{
+"q": "Berapa kapasitas panas bumi nasional?",
+"ak": "kapasitas_panas_bumi"
+},
+{
+"q": "Berapa kapasitas PLTB terpasang?",
+"ak": "kapasitas_bayu"
+},
+{
+"q": "Berapa kapasitas bioenergi?",
+"ak": "kapasitas_bioenergi"
+},
+{
+"q": "Berapa target bauran KEN 2030?",
+"ak": "target_ken_2030"
+},
+{
+"q": "Berapa target RUPTL 2034?",
+"ak": "target_ruptl_2034"
+},
+{
+"q": "Berapa rasio elektrifikasi Indonesia?",
+"ak": "rasio_elektrifikasi"
+},
+{
+"q": "Berapa emisi pembangkit listrik?",
+"ak": "emisi_listrik"
+},
+{
+"q": "Berapa komitmen pendanaan JETP?",
+"ak": "dana_jetp"
+},
+{
+"q": "Berapa proyek terlacak?",
+"ak": "proyek_terlacak"
+},
+{
+"q": "Berapa rasio elektrifikasi NTT?",
+"lf": [
+"53",
+"rasio_elektrifikasi"
+]
+},
+{
+"q": "Rasio elektrifikasi di Sulawesi Selatan",
+"lf": [
+"73",
+"rasio_elektrifikasi"
+]
+},
+{
+"q": "Berapa penduduk Jawa Barat?",
+"lf": [
+"32",
+"penduduk"
+]
+},
+{
+"q": "Berapa kapasitas energi terbarukan di Riau?",
+"lf": [
+"14",
+"ebt_terpasang"
+]
+},
+{
+"q": "Kapasitas surya di Bali",
+"lf": [
+"51",
+"ebt_surya"
+]
+},
+{
+"q": "Berapa kapasitas PLTA di Aceh?",
+"lf": [
+"11",
+"ebt_hidro"
+]
+},
+{
+"q": "Berapa kapasitas bayu Sulawesi Selatan?",
+"lf": [
+"73",
+"ebt_bayu"
+]
+},
+{
+"q": "Desa berlistrik di Sulawesi Barat",
+"lf": [
+"76",
+"desa_berlistrik"
+]
+},
+{
+"q": "Berapa kapasitas EBT Jatim?",
+"lf": [
+"35",
+"ebt_terpasang"
+]
+},
+{
+"q": "Elektrifikasi DKI Jakarta berapa persen?",
+"lf": [
+"31",
+"rasio_elektrifikasi"
+]
+},
+{
+"q": "Berapa potensi panas bumi Aceh?",
+"wl": [
+"11",
+"potensi_panas_bumi"
+]
+},
+{
+"q": "Bandingkan rasio elektrifikasi NTT dan Bali",
+"banding": [
+"53",
+"51",
+"rasio_elektrifikasi"
+]
+},
+{
+"q": "Lebih tinggi mana kapasitas terbarukan Riau atau Jawa Barat?",
+"banding": [
+"14",
+"32",
+"ebt_terpasang"
+]
+},
+{
+"q": "Sulawesi Selatan vs Jawa Timur kapasitas EBT",
+"banding": [
+"73",
+"35",
+"ebt_terpasang"
+]
+},
+{
+"q": "Perbandingan penduduk Aceh dan Riau",
+"banding": [
+"11",
+"14",
+"penduduk"
+]
+},
+{
+"q": "Proyek surya di Jawa Barat",
+"pr": {
+"prov": "32",
+"tek": "surya"
+}
+},
+{
+"q": "Ada proyek panas bumi apa di Sulawesi Utara?",
+"pr": {
+"prov": "71",
+"tek": "panas-bumi"
+}
+},
+{
+"q": "Daftar proyek PLTA di Sulawesi Selatan",
+"pr": {
+"prov": "73",
+"tek": "hidro"
+}
+},
+{
+"q": "Proyek bayu di Sulawesi Selatan",
+"pr": {
+"prov": "73",
+"tek": "bayu"
+}
+},
+{
+"q": "Berapa proyek di Sulawesi Selatan?",
+"pr": {
+"prov": "73"
+}
+},
+{
+"q": "Proyek panas bumi yang sedang konstruksi",
+"pr": {
+"tek": "panas-bumi",
+"status": "konstruksi"
+}
+},
+{
+"q": "Proyek surya yang sudah beroperasi di Riau",
+"pr": {
+"prov": "14",
+"tek": "surya",
+"status": "beroperasi"
+}
+},
+{
+"q": "Proyek energi di Jawa Barat yang direncanakan",
+"pr": {
+"prov": "32",
+"status": "rencana"
+}
+},
+{
+"q": "PLTB apa saja di Jawa Barat?",
+"pr": {
+"prov": "32",
+"tek": "bayu"
+}
+},
+{
+"q": "Apakah Perpres 112 Tahun 2022 masih berlaku?",
+"reg": [
+"perpres-112-2022",
+"berlaku"
+]
+},
+{
+"q": "Status PP 79 tahun 2014",
+"reg": [
+"pp-79-2014",
+"dicabut"
+]
+},
+{
+"q": "Permen ESDM 26/2021 masih berlaku?",
+"reg": [
+"permen-esdm-26-2021",
+"dicabut"
+]
+},
+{
+"q": "UU 30 Tahun 2009 statusnya apa?",
+"reg": [
+"uu-30-2009",
+"diubah"
+]
+},
+{
+"q": "PP nomor 40 tahun 2025",
+"reg": [
+"pp-40-2025",
+"berlaku"
+]
+},
+{
+"q": "Regulasi apa yang mengatur PLTS atap?",
+"reg": [
+"permen-esdm-2-2024",
+"berlaku"
+]
+},
+{
+"q": "Peraturan PLTS atap yang dicabut",
+"reg": [
+"permen-esdm-26-2021",
+"dicabut"
+]
+},
+{
+"q": "Berapa regulasi berlaku tercatat?",
+"ak": "regulasi_berlaku"
+},
+{
+"q": "Berapa kapasitas PLTU Suralaya?",
+"diam": true
+},
+{
+"q": "Siapa presiden pertama Mars?",
+"diam": true
+},
+{
+"q": "Apa isu harga batubara untuk pembangkit PLN?",
+"diam": true
+},
+{
+"q": "Berapa kapasitas surya pada tahun 2015?",
+"diam": true
+},
+{
+"q": "Siapa pemasok modul surya terbesar di dunia?",
+"diam": true
+},
+{
+"q": "Bagaimana cara mendaftar anggota METI?",
+"diam": true
+},
+{
+"q": "Berapa harga listrik PLTS atap di Bali?",
+"diam": true
+},
+{
+"q": "Berapa kapasitas surya di Malaysia?",
+"diam": true
+},
+{
+"q": "Berapa investasi panas bumi di Jawa Barat?",
+"diam": true
+},
+{
+"q": "Kenapa rasio elektrifikasi NTT paling rendah?",
+"diam": true
+},
+{
+"q": "Berapa potensi surya Aceh tahun 2030?",
+"diam": true
+},
+{
+"q": "Apa itu PLTS terapung Cirata?",
+"diam": true
+},
+{"q": "Berapa proyek di Jawa?", "pr": {"pulau": "jawa"}},
+{"q": "Berapa proyek di Pulau Sumatera?", "pr": {"pulau": "sumatera"}},
+{"q": "Proyek surya di Kalimantan", "pr": {"pulau": "kalimantan", "tek": "surya"}},
+{"q": "Proyek PLTA di Sulawesi", "pr": {"pulau": "sulawesi", "tek": "hidro"}},
+{"q": "Proyek panas bumi di pulau Jawa", "pr": {"pulau": "jawa", "tek": "panas-bumi"}},
+{"q": "Daftar proyek di Papua", "pr": {"pulau": "papua"}},
+{"q": "Proyek di provinsi Papua", "pr": {"prov": "91"}},
+{"q": "Proyek di Nusa Tenggara", "pr": {"pulau": "nusatenggara"}},
+{"q": "Proyek energi di Maluku", "pr": {"pulau": "maluku"}},
+{"q": "Proyek di pulau Bali", "pr": {"prov": "51"}},
+{"q": "Proyek surya di Bali", "pr": {"prov": "51", "tek": "surya"}},
+{"q": "Proyek di Jawa dan Bali", "pr": {"prov": ["31", "32", "33", "34", "35", "36", "51"]}},
+{"q": "Proyek di Sumatera Utara", "pr": {"prov": "12"}},
+{"q": "Proyek surya di Sumatra yang sudah beroperasi", "pr": {"pulau": "sumatera", "tek": "surya", "status": "beroperasi"}},
+{"q": "Proyek hidro yang ditunda", "pr": {"tek": "hidro", "status": "ditunda"}},
+{"q": "Proyek surya yang dibatalkan", "pr": {"tek": "surya", "status": "dibatalkan"}},
+{"q": "Proyek PLTB di Sulawesi yang direncanakan", "pr": {"pulau": "sulawesi", "tek": "bayu", "status": "rencana"}},
+{"q": "Proyek yang sedang konstruksi di Kalimantan", "pr": {"pulau": "kalimantan", "status": "konstruksi"}},
+{"q": "Proyek surya dan bayu di NTT", "pr": {"prov": "53", "tek": ["surya", "bayu"]}},
+{"q": "Proyek hidro dan panas bumi di Sumatera Utara", "pr": {"prov": "12", "tek": ["hidro", "panas-bumi"]}},
+{"q": "Proyek biomassa di Riau", "pr": {"prov": "14", "tek": ["bioenergi", "biomassa-sampah"]}},
+{"q": "Proyek surya konstruksi dan rencana di Jawa Barat", "pr": {"prov": "32", "tek": "surya", "status": ["konstruksi", "rencana"]}},
+{"q": "Proyek nuklir di Bali", "pr": {"prov": "51", "tek": "nuklir"}},
+{"q": "Berapa persen proyek surya di Jawa Barat?", "diam": true},
+{"q": "Berapa porsi surya di Riau?", "diam": true},
+{"q": "Berapa persentase kapasitas energi terbarukan di Aceh?", "diam": true},
+{"q": "Berapa persen kapasitas surya terpasang?", "diam": true},
+{"q": "Bauran energi terbarukan di Jawa Barat", "diam": true},
+{"q": "Berapa porsi proyek hidro di Sumatera?", "diam": true},
+{"q": "Proyek surya di Jawa Barat tahun 2015", "diam": true},
+{"q": "Berapa rasio elektrifikasi NTT tahun 1990?", "diam": true},
+{"q": "Berapa target RUPTL 2050?", "diam": true},
+{"q": "Proyek di Jawa pada 2010", "diam": true},
+{"q": "Berapa proyek terlacak tahun lalu?", "diam": true},
+{"q": "Regulasi PP 40 tahun 2031", "diam": true},
+{"q": "Proyek surya Atlantis", "diam": true},
+{"q": "Berapa proyek di Malaysia?", "diam": true},
+{"q": "Proyek bayu Wakanda di Jawa", "diam": true},
+{"q": "Berapa rasio elektrifikasi Atlantis?", "diam": true},
+{"q": "Proyek di Indonesia timur", "diam": true},
+{"q": "Proyek surya di atas 100 MW", "diam": true},
+{"q": "Proyek di luar Jawa", "diam": true},
+{"q": "Proyek yang belum beroperasi di Riau", "diam": true},
+{"q": "Berapa desa belum berlistrik di NTT?", "diam": true},
+{"q": "Berapa kapasitas surya di Sumatera?", "diam": true},
+{"q": "Lebih banyak mana proyek di Jawa atau Sumatera?", "diam": true},
+{"q": "bagaimana dengan bayu?", "sebelum": ["Proyek surya di Jawa Barat", "kalau di Riau?"], "pr": {"prov": "14", "tek": "bayu"}},
+{"q": "yang sedang konstruksi?", "sebelum": ["Proyek panas bumi di Jawa Barat", "kalau di Sumatera?"], "pr": {"pulau": "sumatera", "tek": "panas-bumi", "status": "konstruksi"}},
+{"q": "kalau di Sulawesi?", "sebelum": ["Proyek surya yang beroperasi di Riau"], "pr": {"pulau": "sulawesi", "tek": "surya", "status": "beroperasi"}},
+{"q": "kalau yang direncanakan?", "sebelum": ["Proyek surya yang sudah beroperasi di Jawa", "untuk bayu?"], "pr": {"pulau": "jawa", "tek": "bayu", "status": "rencana"}},
+{"q": "kalau di Bali?", "sebelum": ["Berapa rasio elektrifikasi NTT?", "kalau di Riau?"], "lf": ["51", "rasio_elektrifikasi"]},
+{"q": "bagaimana dengan surya?", "sebelum": ["Berapa kapasitas PLTA di Aceh?", "kalau di Bali?"], "lf": ["51", "ebt_surya"]},
+{"q": "kalau tahun 2015?", "sebelum": ["Proyek surya di Jawa Barat", "kalau di Riau?"], "diam": true},
+{"q": "kalau di Atlantis?", "sebelum": ["Proyek surya di Jawa Barat"], "diam": true}
+]
+}

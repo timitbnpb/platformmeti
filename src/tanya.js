@@ -1,10 +1,14 @@
 // tanya.js: "Tanya data". Pertanyaan bahasa alami tentang seluruh wiki -> jawaban yang tiap klaimnya bersitasi ke potongan sumber, atau "tidak ditemukan".
 // Alur: Vectorize (embedding bge-m3) + pencarian kata kunci indeks cari (cadangan) -> model menjawab HANYA dari potongan -> pemeriksa mesin
 // (tanya_spek.js) membuang klaim yang kutipannya tak cocok atau angkanya tak ada di potongan. Tanpa AI/Vectorize: kata kunci saja, tanpa galat.
+// Pertanyaan angka dijawab lebih dulu oleh alat data (tanya_alat.js) tanpa model; semua panggilan model lewat ai_pintu.js.
 import * as hak from "./hak.js";
-import { bacaBody, Galat, json, perlu, PRIVAT } from "./util.js";
+import { bacaBody, Galat, json, perlu, PRIVAT, sha } from "./util.js";
 import { kataKunci, verifikasiJawaban } from "./tanya_spek.js";
 import { norm, jerami, skor } from "../public/inti/cari_rumus.js";
+import { aiJalan, uraiJson } from "./ai_pintu.js";
+import { jawabHalaman, konteksHalaman, maksudDari, rata, teksKonteks } from "./tanya_alat.js";
+import { rumah } from "../public/inti/peta_situs.js";
 
 export const MODEL_TANYA = "@cf/meta/llama-3.3-70b-instruct-fp8-fast", MODEL_EMBED = "@cf/baai/bge-m3";
 const MAKS_VEKTOR = 8, MAKS_KATA = 3, MAKS_TOTAL = 10, MIN_SKOR = 0.35, BATAS_JAM = 40, MAKS_KLAIM = 12, MAKS_PERNYATAAN = 500;
@@ -23,22 +27,15 @@ const netral = (s) => String(s ?? "").replace(/\[\s*POTONGAN/gi, "(POTONGAN").re
 const tautan = (u) => (typeof u === "string" && /^(\/(?![/\\])[^\s]*|https:\/\/[^\s]+)$/.test(u) ? u : "");
 const potongan = (m, teks) => ({ jenis: String(m.jenis ?? "").slice(0, 40), judul: netral(m.judul).slice(0, 200), teks: netral(teks).slice(0, 700), url: tautan(m.url), sumber: /^https:\/\//.test(m.sumber ?? "") ? m.sumber : "", tanggal: String(m.tanggal ?? "").slice(0, 10) });
 
-function uraiJson(r) {
-  const x = r?.response ?? r; if (x && typeof x === "object") return x;
-  if (typeof x !== "string") return null;
-  const a = x.indexOf("{"), b = x.lastIndexOf("}"); if (a < 0 || b < a) return null;
-  try { return JSON.parse(x.slice(a, b + 1)); } catch { return null; }
-}
-
 // Vektor disaring selevel pencarian kata kunci: hanya jenis lapis data umum (SUMBER di scripts/pipa/tanya_indeks.mjs) dan bukan jalur lapis anggota/orang/pakar.
 export const JENIS_VEKTOR = new Set(["Organisasi", "Proyek", "Regulasi", "Isu", "PSN", "PLTU", "Program", "Kawasan", "Sistem PLN", "Pustaka", "Istilah", "Pasar listrik hijau", "Pemasok global", "Data riset"]);
 const LAPIS_ANGGOTA = /^\/(orang|pakar|anggota|profil|akun|admin|pesan|konsultasi|kontak)(\/|\?|#|$)/i;
 export const vektorBoleh = (m) => JENIS_VEKTOR.has(m?.jenis) && typeof m.teks === "string" && !LAPIS_ANGGOTA.test(String(m.url ?? ""));
 
 async function cariVektor(env, q) {
-  if (typeof env.AI?.run !== "function" || typeof env.VECTORIZE?.query !== "function") return [];
+  if (typeof env.VECTORIZE?.query !== "function") return [];
   try {
-    const v = (await env.AI.run(MODEL_EMBED, { text: [q] }))?.data?.[0];
+    const v = (await aiJalan(env, { fitur: "tanya-embed", model: MODEL_EMBED, masukan: { text: [q] }, tanya: q }))?.data?.[0];
     if (!Array.isArray(v)) return [];
     const r = await env.VECTORIZE.query(v, { topK: MAKS_VEKTOR, returnMetadata: "all" });
     return (r?.matches || []).filter((m) => m.score >= MIN_SKOR && vektorBoleh(m.metadata)).map((m) => potongan(m.metadata, m.metadata.teks));
@@ -73,31 +70,79 @@ export async function cariKata(env, q, n = MAKS_KATA) {
 
 const bersih = (p) => { const s = typeof p === "string" ? p.replace(/[\u0000-\u001f\u007f]/g, " ").replace(/\s+/g, " ").trim() : ""; if (s.length < 5 || s.length > 300) throw new Galat("masukan_salah"); return s; };
 
-export async function tanya(env, akun, pertanyaan) {
+// Data terstruktur untuk alat (tanya_alat.js), dimuat sekali per isolate lewat ASSETS; galat tidak di-cache.
+const DATA = new WeakMap();
+const BERKAS = { angka: ["angka_kunci", "angka"], lembar: ["lembar_fakta", "lembar"], wilayah: ["wilayah", "baris"], proyek: ["proyek_terpadu", "baris"], regulasi: ["regulasi", "baris"] };
+export async function muatData(env) {
+  const aset = env.ASSETS; if (typeof aset?.fetch !== "function") return { sidik: "" };
+  if (!DATA.has(aset)) {
+    const tanggal = [];
+    const p = Promise.all(Object.entries(BERKAS).map(async ([k, [f, kunci]]) => {
+      try { const r = await aset.fetch(new Request(`https://aset.internal/data/${f}.json`)); const d = r.ok ? await r.json() : null; tanggal.push(f + d?.dibangun_pada); return [k, Array.isArray(d?.[kunci]) ? d[kunci] : []]; } catch { return [k, []]; }
+    })).then((a) => ({ ...Object.fromEntries(a), sidik: tanggal.sort().join() }));
+    DATA.set(aset, p); p.then((d) => { if (!d.angka.length) DATA.delete(aset); });
+  }
+  return DATA.get(aset);
+}
+
+// Cache API per pertanyaan ternormalisasi + sidik data (tanggal bangun berkas + versi terpasang). Hanya jawaban model.
+const UMUR_CACHE = 21600;
+const kunciCache = async (env, data, q, sebelum, hal) => new Request("https://aset.internal/tanya-cache/" + await sha(JSON.stringify([rata(q), rata(sebelum), hal, data.sidik, env.CF_VERSION_METADATA?.id || ""])));
+
+const SARAN_UMUM = ["Berapa bauran energi terbarukan?", "Proyek panas bumi di Jawa Barat", "Regulasi PLTS atap yang berlaku"];
+
+export async function tanya(env, akun, pertanyaan, sebelumnya, halaman) {
   const q = bersih(pertanyaan);
+  const sebelum = typeof sebelumnya === "string" ? sebelumnya.replace(/[\u0000-\u001f\u007f]/g, " ").trim().slice(0, 300) : "";
   if ((await hak.catatLaju(env, "ringkasan-ai:ty" + akun.id, 3600)) > BATAS_JAM) throw new Galat("laju_terlampaui");
-  const [vek, kat] = await Promise.all([cariVektor(env, q), cariKata(env, q)]);
+  const data = await muatData(env);
+  const konteks = konteksHalaman(halaman, data), hal = teksKonteks(konteks);
+  const alat = jawabHalaman(data, q, sebelum, konteks);
+  if (alat) return { pertanyaan: q, status: "jawab", ...alat, dibuang: 0, mode: "data", model: null };
+  const maksud = maksudDari(sebelum, q, data.wilayah || []);
+  const cache = globalThis.caches?.default, kunci = cache && await kunciCache(env, data, q, sebelum, hal);
+  const simpanan = cache && await cache.match(kunci);
+  if (simpanan) return { ...(await simpanan.json()), pertanyaan: q, dari_cache: true };
+  const cari = [q, sebelum, hal].filter(Boolean).join(" ").slice(0, 300);
+  const [vek, kat] = await Promise.all([cariVektor(env, q), cariKata(env, q).then((a) => (a.length || cari === q ? a : cariKata(env, cari)))]);
   const lihat = new Set(), semua = [];
   for (const x of [...vek, ...kat]) { const k = x.url + "|" + x.judul; if (!lihat.has(k) && semua.length < MAKS_TOTAL) { lihat.add(k); semua.push({ ...x, n: semua.length + 1 }); } }
-  const dasar = { pertanyaan: q, status: semua.length ? "potongan" : "kosong", jawaban: null, klaim: [], potongan: semua, dibuang: 0, mode: vek.length ? "vektor" : "kata", model: null };
-  if (!semua.length || typeof env.AI?.run !== "function") return dasar;
-  let out;
-  try {
-    out = uraiJson(await env.AI.run(MODEL_TANYA, { max_tokens: 900, temperature: 0.1, response_format: { type: "json_schema", json_schema: SKEMA },
-      messages: [{ role: "system", content: SISTEM }, { role: "user", content: `PERTANYAAN: ${netral(q)}\n\n` + semua.map((x) => `[POTONGAN ${x.n}] ${x.jenis}: ${x.judul}\n${x.teks}`).join("\n\n") }] }));
-  } catch (e) { console.error("tanya AI", e?.message); return dasar; }
-  if (!Array.isArray(out?.klaim)) return dasar;
-  // Keluaran model tak dipercaya: bentuk dipaksa, jumlah dan panjang dibatasi sebelum pemeriksa mesin.
-  out.klaim = out.klaim.slice(0, MAKS_KLAIM).filter((k) => typeof k?.pernyataan === "string" && k.pernyataan.length <= MAKS_PERNYATAAN
-    && Number.isInteger(k.kutipan?.segmen) && typeof k.kutipan.teks === "string" && k.kutipan.teks.length <= 700);   // keluaran model tak berbentuk: potongan saja, bukan "tidak ditemukan"
-  const { sah, dibuang } = verifikasiJawaban(out.klaim, new Map(semua.map((x) => [x.n, x.teks])));
-  if (!sah.length) return dibuang ? { ...dasar, dibuang, model: MODEL_TANYA } : { ...dasar, status: "kosong", potongan: [], model: MODEL_TANYA };   // klaim kosong dari model = tidak ditemukan
-  return { ...dasar, status: "jawab", jawaban: sah.map((k) => k.pernyataan).join(" "), klaim: sah, dibuang, model: MODEL_TANYA };
+  const dasar = { pertanyaan: q, maksud, status: semua.length ? "potongan" : "kosong", jawaban: null, klaim: [], potongan: semua, dibuang: 0, mode: vek.length ? "vektor" : "kata", model: null, saran: SARAN_UMUM };
+  if (!semua.length) return dasar;
+  const hasil = await aiJalan(env, { fitur: "tanya", model: MODEL_TANYA, tanya: q,
+    masukan: { max_tokens: 900, temperature: 0.1, response_format: { type: "json_schema", json_schema: SKEMA },
+      messages: [{ role: "system", content: SISTEM }, { role: "user", content: (hal ? `HALAMAN YANG DIBUKA: ${netral(hal)}\n` : "") + (sebelum ? `PERTANYAAN SEBELUMNYA: ${netral(sebelum)}\n` : "") + `PERTANYAAN: ${netral(q)}\n\n` + semua.map((x) => `[POTONGAN ${x.n}] ${x.jenis}: ${x.judul}\n${x.teks}`).join("\n\n") }] },
+    periksa: (mentah) => {
+      const out = uraiJson(mentah);
+      if (!Array.isArray(out?.klaim)) return {};
+      // Keluaran model tak dipercaya: bentuk dipaksa, jumlah dan panjang dibatasi sebelum pemeriksa mesin.
+      const rapi = out.klaim.slice(0, MAKS_KLAIM).filter((k) => typeof k?.pernyataan === "string" && k.pernyataan.length <= MAKS_PERNYATAAN
+        && Number.isInteger(k.kutipan?.segmen) && typeof k.kutipan.teks === "string" && k.kutipan.teks.length <= 700);   // keluaran model tak berbentuk: potongan saja, bukan "tidak ditemukan"
+      const v = verifikasiJawaban(rapi, new Map(semua.map((x) => [x.n, x.teks])));
+      return { nilai: v, sah: v.sah.length, dibuang: v.dibuang };
+    } });
+  if (!hasil) return dasar;   // AI tak tersedia, plafon, galat, atau keluaran tak berbentuk: potongan saja
+  const { sah, dibuang } = hasil;
+  const jawab = sah.length ? { ...dasar, status: "jawab", jawaban: sah.map((k) => k.pernyataan).join(" "), klaim: sah, dibuang, model: MODEL_TANYA }
+    : dibuang ? { ...dasar, dibuang, model: MODEL_TANYA } : { ...dasar, status: "kosong", potongan: [], model: MODEL_TANYA };   // klaim kosong dari model = tidak ditemukan
+  if (cache) await cache.put(kunci, new Response(JSON.stringify(jawab), { headers: { "content-type": "application/json", "cache-control": "max-age=" + UMUR_CACHE } }));
+  return jawab;
+}
+
+const ALASAN = ["salah", "tak_relevan", "kurang", "usang", "sulit"];
+/** Jempol naik/turun (B64). Pertanyaan hanya dipakai untuk sidik lalu dibuang; akun hanya untuk batas laju. */
+export async function nilai(env, akun, b) {
+  const q = bersih(b.pertanyaan);
+  if (typeof b.naik !== "boolean" || (!b.naik && !ALASAN.includes(b.alasan))) throw new Galat("masukan_salah");
+  if ((await hak.catatLaju(env, "ringkasan-ai:tn" + akun.id, 3600)) > BATAS_JAM) throw new Galat("laju_terlampaui");
+  return { tersimpan: await hak.aiNilaiCatat(env, { sidik: (await sha(q.toLowerCase())).slice(0, 16), naik: b.naik, alasan: b.naik ? null : b.alasan,
+    mode: ["data", "vektor", "kata"].includes(b.mode) ? b.mode : null, alat: /^[a-z_]{1,30}$/.test(b.alat) ? b.alat : null, jalur: rumah(String(b.jalur ?? ""))?.jalur ?? null }) };
 }
 
 export const rute = {
+  "POST /api/tanya/nilai": async (req, env, ctx, p) => json(await nilai(env, perlu(p), await bacaBody(req, 2400)), 200, PRIVAT),
   "POST /api/tanya": async (req, env, ctx, p) => {
-    const akun = perlu(p), b = await bacaBody(req, 1200);
-    return json(await tanya(env, akun, b.pertanyaan), 200, PRIVAT);
+    const akun = perlu(p), b = await bacaBody(req, 2400);
+    return json(await tanya(env, akun, b.pertanyaan, b.sebelum, b.halaman), 200, PRIVAT);
   },
 };
