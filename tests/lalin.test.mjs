@@ -127,6 +127,25 @@ test("admin: /api/admin/lalin hanya admin; komposisi 24 jam, sejak awal, sedang 
   assert.equal((await worker.fetch(minta("/api/admin/lalin?r=ngawur", { cookie: admin, origin: null }), E, CTX)).status, 422);
 });
 
+test("tampilan 24 jam ikut dihitung; r=kini hanya untuk admin dan hanya memuat pembaca sekarang", async () => {
+  const d = await (await worker.fetch(minta("/api/admin/lalin?r=24j", { cookie: admin, origin: null }), E, CTX)).json();
+  assert.equal(d.total24.tampilan, 3, "3 halaman dibuka oleh 2 orang");
+  assert.equal(d.orang_hari_ini, 2);
+  const k = await worker.fetch(minta("/api/admin/lalin?r=kini", { cookie: admin, origin: null }), E, CTX);
+  assert.deepEqual(await k.json(), { online: 2, buka: [["/masuk", 2]] });
+  assert.equal((await worker.fetch(minta("/api/admin/lalin?r=kini", { origin: null }), E, CTX)).status, 401);
+});
+
+test("perayap disampel 1 dari N dan dicatat berbobot N, supaya sebanding dengan orang", async () => {
+  const nilai = async () => [await n("jenis", "ai_crawl"), await n("perayap", "ai_crawl|ClaudeBot|tak terverifikasi"), await n("jalur_bot", "/masuk")];
+  const awal = await nilai();
+  for (let i = 0; i < 20; i++) {
+    await worker.fetch(minta("/masuk", { ip: "203.0.113.9", origin: null, header: { "user-agent": "ClaudeBot/1.0" } }), { ...E, SAMPEL_BOT: "10" }, CTX);
+    await Promise.all(tunggu.splice(0));
+  }
+  assert.deepEqual((await nilai()).map((x, i) => x - awal[i]), [20, 20, 20]);
+});
+
 test("ambang kardinalitas: rujukan liar dibatasi 80 kunci per hari, hitung jenis tetap tepat", async () => {
   const h = { "accept-language": "id", "sec-fetch-dest": "document" };
   for (let i = 0; i < 90; i++) await ambil("/masuk", CHROME, { ip: "198.51.100." + (i % 250), header: { ...h, referer: `https://situs${i}.example/` } });

@@ -71,7 +71,7 @@ export {
   wilayahTerbit, wilayahBerkas
 } from "./hak/wilayah.js";
 export {
-  lalinGaram, lalinRentang, lalinSimpanRentang, lalinRentangUsang, lalinTulis, lalinAdmin, lalinTakTerpakai
+  lalinGaram, lalinRentang, lalinSimpanRentang, lalinRentangUsang, lalinTulis, lalinAdmin, lalinKini, lalinTakTerpakai
 } from "./hak/lalin.js";
 export {
   JENIS_DAFTAR, KUNCI_ATUR_DAFTAR, pengaturanDaftarBaca, pengaturanDaftarAdmin, pengaturanDaftarSimpan,

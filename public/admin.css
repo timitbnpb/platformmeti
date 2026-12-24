@@ -195,7 +195,7 @@ li.jm-ber-kosong{justify-content:center;color:var(--ink2);border-style:dashed}
 @media (min-width:1100px){.sta-tiga{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .jm-adm-dua{margin-bottom:14px}.jm-adm-dua .jm-adm-kartu+.jm-adm-kartu{margin-top:0}
 .sta-cara{display:grid;gap:8px;margin:0;padding-left:18px;color:var(--ink);line-height:var(--lh-isi)}
-.sta-lama{margin-top:20px}
+.sta-lama{margin-top:20px}#sLalin>.jm-adm-sub{margin:20px 0 10px}
 .sta-lama .jm-adm-sub{margin-top:0}
 
 /* tab Persetujuan anggota (8 Nov 2026) */
