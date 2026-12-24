@@ -11,7 +11,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
 const AKAR = join(dirname(fileURLToPath(import.meta.url)), "../..");
-const NEGARA = join(AKAR, ".wrangler/e2e-browser"); // .wrangler/ sudah di .gitignore
+const NEGARA = process.env.E2E_NEGARA || join(AKAR, ".wrangler/e2e-browser"); // E2E_NEGARA: folder D1 sendiri bila dua uji jalan bersamaan. .wrangler/ sudah di .gitignore
 const sh = (args) => spawnSync("npx", args, { cwd: AKAR, encoding: "utf8" });
 const wajib = (r, apa) => {
   if (r.status !== 0) { console.error(`SETUP GAGAL (${apa}), bukan asersi uji:\n${r.stdout ?? ""}${r.stderr ?? ""}`); process.exit(2); }
