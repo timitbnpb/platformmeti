@@ -47,7 +47,7 @@ export function panelBeritaMeti(el) {
     S.ref = ""; S.foto = null;
     host.innerHTML = `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("berita", 20)}<h3>${esc(t("adm.bm.judul_kartu"))}</h3>${hitungHtml({ id: "bmHitung", teks: "" })}<button type="button" class="jm-tbl jm-tbl-utama jm-tbl-kecil jm-ag-tambah" data-m="tambah">${ikon("tambah", 16)}${esc(t("adm.bm.tambah"))}</button></header>
       <div class="jm-adm-isi"><div class="jm-saring jm-ag-bar">${cariHtml({ id: "bmCari", label: t("adm.bm.cari") })}
-        ${pilihHtml({ id: "bmJenisF", ikon: "jenis", label: t("adm.bm.f.jenis"), opsi: [["", t("adm.bm.semua_jenis")], ...JENIS.map((j) => [j, t("sp.jenis." + j)])], nilai: S.jenis })}</div>
+        ${pilihHtml({ id: "bmJenisF", ikon: "jenis", label: t("adm.bm.f.jenis"), opsi: [["", t("adm.bm.f.jenis")], ...JENIS.map((j) => [j, t("sp.jenis." + j)])], nilai: S.jenis })}</div>
       <div id="bmDaftar" aria-live="polite"></div></div></section>`;
     $("bmCari").value = S.cari;
     isiTabel();

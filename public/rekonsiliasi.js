@@ -96,7 +96,7 @@ function gambar() {
   khUbin("rknUbin", [{ ikon: "tabel", nilai: angka(d.besaran.length), label: t("rkn.u.total") }, { ikon: "centang", nilai: angka(r.selaras || 0), label: t("rkn.u.selaras") }, { ikon: "peringatan", nilai: angka(r.besar || 0), label: t("rkn.u.besar") }, { ikon: "info", nilai: angka(r.satu_sumber || 0), label: t("rkn.u.satu") }]);
   akar.innerHTML = `${caraHtml()}
     <section class="jm-ex" aria-labelledby="rknDaftarJ"><header class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey">${ikon("banding", 14)}${esc(t("rkn.daftar.ey"))}</span><h2 class="jm-ex-j" id="rknDaftarJ">${esc(t("rkn.daftar.j"))}</h2><p class="jm-ex-sub">${esc(t("rkn.daftar.sub", { tgl: tanggal(d.dibangun_pada) }))}</p></div></header>
-      <div class="jm-ex-bd"><div class="jm-saring rkn-saring" role="group" aria-label="${esc(t("rkn.saring"))}">${cariHtml({ id: "rknCari", label: t("rkn.cari"), placeholder: t("rkn.cari") })}${pilihHtml({ id: "rknKelas", ikon: "status", label: t("rkn.k.kelas"), opsi: [["", t("rkn.kelas.semua")], ...KELAS.map((k) => [k, t("rkn.kelas." + k)])], nilai: S.kelas })}</div>
+      <div class="jm-ex-bd"><div class="jm-saring rkn-saring" role="group" aria-label="${esc(t("rkn.saring"))}">${cariHtml({ id: "rknCari", label: t("rkn.cari"), placeholder: t("rkn.cari") })}${pilihHtml({ id: "rknKelas", ikon: "status", label: t("rkn.k.kelas"), opsi: [["", t("rkn.k.kelas")], ...KELAS.map((k) => [k, t("rkn.kelas." + k)])], nilai: S.kelas })}</div>
       <div id="rknDaftar">${daftarHtml()}</div></div></section>
     <div id="rknRinciW" aria-live="polite"></div>${antreanHtml()}${cakupanHtml()}${riwayatHtml()}
     <p class="rkn-batas rkn-kaki">${ikon("info", 16)}<span>${esc(t("rkn.batas"))}</span></p>`;

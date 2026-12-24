@@ -104,9 +104,9 @@ function kerangka() {
   const cTek = hit((r) => r.tek), cSt = hit((r) => r.status), cPv = hit((r) => r.prov_kode);
   const saring = `<div class="jm-saring pt2-saring" id="ptSaring" role="group" aria-label="${esc(t("pt2.saring"))}">
     ${cariHtml({ id: "ptQ", label: t("pt2.cari"), placeholder: t("pt2.cari.ph") })}
-    ${pilihHtml({ id: "ptTek", ikon: "jenis", label: t("pj.f.tek"), opsi: [["", t("pt2.semua.tek")], ...tekAda.map((k) => [k, labTek(k), "tek:" + k, cTek[k]])], nilai: S.tek })}
-    ${pilihHtml({ id: "ptSt", ikon: "status", label: t("pj.f.status"), opsi: [["", t("pt2.semua.st")], ...ST.filter((k) => cSt[k]).map((k) => [k, t("pj.st." + k), k === "ditunda" ? "jam" : "st:" + k, cSt[k]])], nilai: S.status })}
-    ${pilihHtml({ id: "ptPv", ikon: "lokasi", label: t("pt2.f.prov"), opsi: [["", t("pt2.semua.prov")], ...[...provAda].sort((a, b) => a[1].localeCompare(b[1], "id")).map(([k, n]) => [k, n, "prov:" + k, cPv[k]])], nilai: S.prov })}
+    ${pilihHtml({ id: "ptTek", ikon: "jenis", label: t("pj.f.tek"), opsi: [["", t("pj.f.tek")], ...tekAda.map((k) => [k, labTek(k), "tek:" + k, cTek[k]])], nilai: S.tek })}
+    ${pilihHtml({ id: "ptSt", ikon: "status", label: t("pj.f.status"), opsi: [["", t("pj.f.status")], ...ST.filter((k) => cSt[k]).map((k) => [k, t("pj.st." + k), k === "ditunda" ? "jam" : "st:" + k, cSt[k]])], nilai: S.status })}
+    ${pilihHtml({ id: "ptPv", ikon: "lokasi", label: t("pt2.f.prov"), opsi: [["", t("pt2.f.prov")], ...[...provAda].sort((a, b) => a[1].localeCompare(b[1], "id")).map(([k, n]) => [k, n, "prov:" + k, cPv[k]])], nilai: S.prov })}
     ${hapusHtml({ id: "ptHapus", label: t("pt2.f.hapus") })}</div>`;
   const peta_ = `<div class="pt2-peta">
     <div id="ptPeta" class="pt2-kanvas" role="application" aria-label="${esc(t("pt2.peta.label"))}"></div>

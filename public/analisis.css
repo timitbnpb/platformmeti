@@ -220,7 +220,7 @@
 .jm-kh-lbl{display:flex;align-items:center;gap:6px;margin:0;font:400 var(--t-tombol)/var(--lh-rapat) var(--font);color:var(--ink2);min-width:0}
 .jm-kh-lbl span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .jm-kh-lbl .jm-pil{flex:none}
-@media (min-width:1000px){.jm-kh{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding:36px 40px;min-height:230px}}
+@media (min-width:1000px){.jm-kh{grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;padding:36px 40px}}
 @media (max-width:639px){.jm-kh{padding:20px 16px}.jm-kh-ubin{gap:8px}.jm-kh-ub{padding:12px 10px;gap:6px}.jm-kh-ub .jm-kpi-ik{width:28px;height:28px}.jm-kh-angka b{font-size:var(--t-h2)}.jm-kh-angka span{font-size:var(--t-kecil)}.jm-kh-lbl{flex-wrap:wrap}.jm-kh-lbl span:first-child{white-space:normal}}
 
 /* deretan pilihan: ujung ke ujung, lebar sama */

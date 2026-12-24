@@ -57,7 +57,7 @@ function kisiIsi() {
 }
 function kisiHtml() {
   const d = dalamSeg(), seri = [...new Set(d.map((v) => v.seri))], tahun = [...new Set(d.map((v) => v.tanggal.slice(0, 4)))].sort().reverse(), topik = TOPIK.map(([k, , ik]) => [k, t("ev.topik." + k), ik]).filter(([k]) => d.some((v) => v.topik.includes(k)));
-  const saringHtml = `<div class="jm-saring ev-saring">${pilihHtml({ id: "vSeri", ikon: "daftar2", label: t("vid.f.seri"), opsi: [["", t("vid.f.semua_seri")], ...seri.map((s) => [s, t("vid.seri." + s)])], nilai: S.seri })}${pilihHtml({ id: "vTahun", ikon: "tahun", label: t("ev.f.tahun"), opsi: [["", t("ev.f.semua_tahun")], ...tahun.map((y) => [y, y])], nilai: S.tahun })}${pilihHtml({ id: "vTopik", ikon: "topik", label: t("vid.f.topik"), opsi: [["", t("vid.f.semua_topik")], ...topik], nilai: S.topik })}</div>`;
+  const saringHtml = `<div class="jm-saring ev-saring">${pilihHtml({ id: "vSeri", ikon: "daftar2", label: t("vid.f.seri"), opsi: [["", t("vid.f.seri")], ...seri.map((s) => [s, t("vid.seri." + s)])], nilai: S.seri })}${pilihHtml({ id: "vTahun", ikon: "tahun", label: t("ev.f.tahun"), opsi: [["", t("ev.f.tahun")], ...tahun.map((y) => [y, y])], nilai: S.tahun })}${pilihHtml({ id: "vTopik", ikon: "topik", label: t("vid.f.topik"), opsi: [["", t("vid.f.topik")], ...topik], nilai: S.topik })}</div>`;
   return exHtml({ id: "vid-kisi", ikon: "daftar2", topik: t("vid.kisi.ey"), judulHtml: hlHtml("vid.kisi.j", angka(d.length)), subHtml: esc(t("vid.kisi.sub")), aksiHtml: saringHtml, isiHtml: `<div id="vidIsi">${kisiIsi()}</div>` });
 }
 function gambar() {

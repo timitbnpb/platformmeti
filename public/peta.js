@@ -274,8 +274,8 @@ function kerangka() {
   const cTek = {}, cSt = {}; for (const r of rows) { cTek[r.tek] = (cTek[r.tek] || 0) + 1; cSt[r.status] = (cSt[r.status] || 0) + 1; }
   const saring = `<div class="jm-saring pn-saring" id="pnSaring" role="group" aria-label="${esc(t("pn2.saring"))}">
     <div class="pn-cari">${cariHtml({ id: "pnQ", label: t("pn2.cari"), placeholder: t("pn2.cari.ph") })}<ul class="pn-hasil" id="pnHasil" role="listbox" aria-label="${esc(t("pn2.cari"))}" hidden></ul></div>
-    ${pilihHtml({ id: "pnTek", ikon: "jenis", label: t("pj.f.tek"), opsi: [["", t("pt2.semua.tek")], ...TEK.filter((k) => cTek[k]).map((k) => [k, labTek(k), IKON_ADA.has(k) && k !== "batubara" ? "tek:" + k : "", cTek[k]])], nilai: S.tek })}
-    ${pilihHtml({ id: "pnSt", ikon: "status", label: t("pj.f.status"), opsi: [["", t("pt2.semua.st")], ...ST.filter((k) => cSt[k]).map((k) => [k, t("pj.st." + k), k === "ditunda" ? "jam" : "st:" + k, cSt[k]])], nilai: S.st })}
+    ${pilihHtml({ id: "pnTek", ikon: "jenis", label: t("pj.f.tek"), opsi: [["", t("pj.f.tek")], ...TEK.filter((k) => cTek[k]).map((k) => [k, labTek(k), IKON_ADA.has(k) && k !== "batubara" ? "tek:" + k : "", cTek[k]])], nilai: S.tek })}
+    ${pilihHtml({ id: "pnSt", ikon: "status", label: t("pj.f.status"), opsi: [["", t("pj.f.status")], ...ST.filter((k) => cSt[k]).map((k) => [k, t("pj.st." + k), k === "ditunda" ? "jam" : "st:" + k, cSt[k]])], nilai: S.st })}
     ${hapusHtml({ id: "pnHapus", label: t("pt2.f.hapus") })}</div>`;
   const bagi = `<button type="button" class="jm-aksi-b" id="pnBagi" aria-label="${esc(t("pn2.bagi"))}" title="${esc(t("pn2.bagi"))}">${ikon("bagikan", 24)}</button>`;
   const sumber = sumberHtml(`${[...new Set(IDX.lapisan.map((d) => "pn2.a." + (d.id === "gardu" ? "transmisi" : d.id)).filter(ada))].map((k) => esc(t(k))).join("<br>")}<br>${esc(t("pn2.a.dasar"))}`);

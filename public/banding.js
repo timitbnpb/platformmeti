@@ -109,7 +109,7 @@ function pilihHtml() {
   const slot = (n) => Array.from({ length: n }, () => `<li class="bd-pilih-kosong"><button type="button" data-fokus-cari>${ikon("tambah", 18)}<span>${esc(t("bd2.slot"))}</span></button></li>`).join("");
   const seg = MODE.map((m) => `<button type="button" role="tab" data-mode="${m}" aria-selected="${S.mode === m}">${ikon(IK_MODE[m], 16)}<span>${esc(t("bd2.mode." + m))}</span></button>`).join("");
   const isi = `<div class="jm-tab jm-tab-rata bd-seg" role="tablist" aria-label="${esc(t("bd2.mode"))}">${seg}</div>
-    ${S.mode === "org" ? `<div class="bd-komp">${pilihSaring({ id: "bdKomponen", ikon: "centang", label: t("bd2.komponen"), opsi: [["", t("bd2.komponen_semua")], ...KOMPONEN.map((k) => [k, t("rt2.kat." + k), "", S.D.org?.perKomponen?.[k]?.size ?? ""])], nilai: S.komponen })}</div>` : ""}
+    ${S.mode === "org" ? `<div class="bd-komp">${pilihSaring({ id: "bdKomponen", ikon: "centang", label: t("bd2.komponen"), opsi: [["", t("bd2.komponen")], ...KOMPONEN.map((k) => [k, t("rt2.kat." + k), "", S.D.org?.perKomponen?.[k]?.size ?? ""])], nilai: S.komponen })}</div>` : ""}
     <div class="bd-cari-w"><label class="jm-cari bd-cari">${ikon("cari2", 18)}<span class="sr">${esc(t("bd2.cari"))}</span><input id="bdCari" type="search" autocomplete="off" role="combobox" aria-expanded="${S.buka && !penuh}" aria-controls="bdHasil" value="${esc(S.q)}" placeholder="${esc(t(penuh ? "bd2.penuh" : "bd2.cari_" + S.mode))}"${penuh ? " disabled" : ""}></label>
       <div id="bdHasil" class="bd-hasil-w" ${S.buka && !penuh ? "" : "hidden"}>${S.buka && !penuh ? hasilHtml() : ""}</div></div>
     <ul class="bd-pilih" data-n="${Math.max(MIN, ent.length)}">${ent.map((e, i) => kartuPilih(e, i, ring(e))).join("")}${slot(kosong)}</ul>

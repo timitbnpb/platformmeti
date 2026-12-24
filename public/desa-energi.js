@@ -169,8 +169,8 @@ function kerangkaKasus() {
   const nJ = K.baris.reduce((m, r) => (m[r.jenis] = (m[r.jenis] || 0) + 1, m), {}), nS = K.baris.reduce((m, r) => (m[r.status] = (m[r.status] || 0) + 1, m), {});
   const saring = `<div class="jm-saring pt2-saring" role="group" aria-label="${esc(t("de2.saring"))}">
     ${cariHtml({ id: "deQ", label: t("de2.cari"), placeholder: t("de2.cari.ph") })}
-    ${pilihHtml({ id: "deJn", ikon: "jenis", label: t("de2.f.jenis"), opsi: [["", t("de2.semua.jenis")], ...K.meta.jenis.filter((k) => nJ[k]).map((k) => [k, t("de2.jn." + k), { "plts-komunal": "tek:surya", pltmh: "tek:hidro", biogas: "tek:bioenergi" }[k], nJ[k]])], nilai: DS.jenis })}
-    ${pilihHtml({ id: "deSt", ikon: "status", label: t("de2.f.status"), opsi: [["", t("de2.semua.status")], ...K.meta.status.filter((k) => nS[k]).map((k) => [k, t("de2.st." + k), { hidup: "centang", rusak: "peringatan", mati: "silang" }[k], nS[k]])], nilai: DS.status })}
+    ${pilihHtml({ id: "deJn", ikon: "jenis", label: t("de2.f.jenis"), opsi: [["", t("de2.f.jenis")], ...K.meta.jenis.filter((k) => nJ[k]).map((k) => [k, t("de2.jn." + k), { "plts-komunal": "tek:surya", pltmh: "tek:hidro", biogas: "tek:bioenergi" }[k], nJ[k]])], nilai: DS.jenis })}
+    ${pilihHtml({ id: "deSt", ikon: "status", label: t("de2.f.status"), opsi: [["", t("de2.f.status")], ...K.meta.status.filter((k) => nS[k]).map((k) => [k, t("de2.st." + k), { hidup: "centang", rusak: "peringatan", mati: "silang" }[k], nS[k]])], nilai: DS.status })}
     ${hapusHtml({ id: "deHapus", label: t("de2.f.hapus") })}</div>`;
   const peta_ = `<div class="pt2-peta">
     <div id="dePeta" class="pt2-kanvas" role="application" aria-label="${esc(t("de2.peta.label"))}"></div>

@@ -19,8 +19,8 @@ export function panelPersetujuan(panel, { boleh = false } = {}) {
   const bayarPil = (r) => `<span class="jm-pil ${PIL_BAYAR[r.bayar]}">${esc(t("pd.bayar." + r.bayar))}</span>${r.status === "disetujui" && r.tanpa_lunas ? ` <span class="jm-pil jm-pil-warn">${esc(t("pd.tanpa_lunas"))}</span>` : ""}`;
   panel.innerHTML = `${kepalaTab("daftar", "pd.ey", "pd.j", "pd.d")}
     <div class="jm-tab pd-seg" role="tablist" aria-label="${esc(t("pd.status"))}">${STATUS.map((s) => `<button type="button" role="tab" data-s="${s}" aria-selected="${s === S.status}" tabindex="${s === S.status ? 0 : -1}">${esc(t("pd.st." + s))} <span class="pd-n" data-n="${s}"></span></button>`).join("")}</div>
-    <div class="jm-bar jm-adm-bar1">${pilihHtml({ id: "pdJenis", ikon: "jenis", label: t("pd.jenis"), opsi: [["", t("pd.semua_jenis")], ...JENIS.map((j) => [j, t("dft.jenis." + j)])] })}
-      ${pilihHtml({ id: "pdProv", ikon: "wilayah", label: t("pd.prov"), opsi: [["", t("pd.semua_prov"), "wilayah"], ...Object.entries(PROV).map(([k, v]) => [k, v[0], "wilayah"])] })}</div>
+    <div class="jm-bar jm-adm-bar1">${pilihHtml({ id: "pdJenis", ikon: "jenis", label: t("pd.jenis"), opsi: [["", t("pd.jenis")], ...JENIS.map((j) => [j, t("dft.jenis." + j)])] })}
+      ${pilihHtml({ id: "pdProv", ikon: "wilayah", label: t("pd.prov"), opsi: [["", t("pd.prov"), "wilayah"], ...Object.entries(PROV).map(([k, v]) => [k, v[0], "wilayah"])] })}</div>
     <div id="pdIsi" aria-live="polite"></div>
     ${boleh ? `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("kartu", 20)}<h3>${esc(t("pd.atur"))}</h3></header><div class="jm-adm-isi" id="pdAtur">${hantuHtml(2)}</div></section>` : ""}
     <dialog class="jm-dlg pd-dlg" id="pdDlg" aria-labelledby="pdDlgJudul"></dialog>`;

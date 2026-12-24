@@ -55,3 +55,10 @@
 .jm-gab[hidden]{display:none}
 .jm-gab>*{min-width:0}
 html body .jm-gab>.jm-kh,html body .jm-halaman>.jm-tab-rata{margin-block:0}
+/* kepala bagian di bawah kepala halaman: ringkasan datar, bukan kotak hijau kedua */
+html body .jm-kh-satu~[id^="pn"]>.jm-kh{margin-block:4px 16px;padding:0;border:0;background:none;overflow:visible}
+html body .jm-kh-satu~[id^="pn"]>.jm-kh .jm-kh-ey{display:none}
+html body main>.jm-kh-satu~[id^="pn"]{margin-top:0}
+/* jarak dari tab ke isi cukup satu gap wadah */
+html body main>:is(.jm-md-tab,.rg3-tab){margin-bottom:0}
+html body main>:is(.jm-md-tab,.rg3-tab)~:is(div,section){margin-top:0}

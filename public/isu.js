@@ -42,8 +42,8 @@ function saringHtml(p) {
   const tm = hitung(D.baris, "tema"), st = hitung(D.baris, "status");
   return `<div class="jm-saring pt2-saring" role="group" aria-label="${esc(t("isu.saring"))}" data-pre="${p}">
     ${cariHtml({ id: p + "Q", label: t("isu.cari"), placeholder: t("isu.cari.ph") })}
-    ${pilihHtml({ id: p + "Tema", ikon: "jenis", label: t("isu.f.tema"), opsi: [["", t("isu.semua.tema")], ...Object.keys(TEMA).filter((k) => tm[k]).map((k) => [k, t("isu.tema." + k), TEMA[k], tm[k]])], nilai: S.tema })}
-    ${pilihHtml({ id: p + "St", ikon: "status", label: t("isu.f.status"), opsi: [["", t("isu.semua.status")], ...STATUS.filter((k) => st[k]).map((k) => [k, t("isu.st." + k), k === "aktif" ? "petir" : k === "mereda" ? "jam" : "centang", st[k]])], nilai: S.status })}
+    ${pilihHtml({ id: p + "Tema", ikon: "jenis", label: t("isu.f.tema"), opsi: [["", t("isu.f.tema")], ...Object.keys(TEMA).filter((k) => tm[k]).map((k) => [k, t("isu.tema." + k), TEMA[k], tm[k]])], nilai: S.tema })}
+    ${pilihHtml({ id: p + "St", ikon: "status", label: t("isu.f.status"), opsi: [["", t("isu.f.status")], ...STATUS.filter((k) => st[k]).map((k) => [k, t("isu.st." + k), k === "aktif" ? "petir" : k === "mereda" ? "jam" : "centang", st[k]])], nilai: S.status })}
     ${hapusHtml({ id: p + "Hapus", label: t("isu.f.hapus") })}</div>`;
 }
 function pasangSaring(p) {

@@ -89,7 +89,7 @@ export function panelAnggota(panel, { boleh, kabari }) {
       <div class="jm-adm-strip" id="mStrip"></div>
       <div class="jm-saring jm-adm-saring">
         ${cariHtml({ id: "mCari", label: t("adm.anggota.cari") })}
-        ${pilihHtml({ id: "mStatus", ikon: "status", label: t("adm.anggota.f.status"), opsi: [["", t("adm.anggota.semua_status")], ...STATUS.map((v) => [v, label("adm.anggota.status.", v)])], nilai: S.status })}
+        ${pilihHtml({ id: "mStatus", ikon: "status", label: t("adm.anggota.f.status"), opsi: [["", t("adm.anggota.f.status")], ...STATUS.map((v) => [v, label("adm.anggota.status.", v)])], nilai: S.status })}
         ${pilihHtml({ id: "mIuran", ikon: "tahun", label: t("adm.anggota.f.iuran"), opsi: [["", t("adm.anggota.semua_iuran")], ...TAHUN.map((th) => [th, t("adm.anggota.iuran_th", { th })])], nilai: S.iuran })}
         ${S.penyunting ? `<button type="button" class="jm-tbl jm-tbl-utama" data-m="baru">${ikon("tambah", 18)}${esc(t("adm.anggota.form.tambah"))}</button>` : ""}
         ${boleh ? `<button type="button" class="jm-tbl" data-m="csv">${ikon("csv", 18)}${esc(t("adm.anggota.csv"))}</button>` : ""}

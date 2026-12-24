@@ -119,7 +119,7 @@ function laluIsi() {
 }
 function laluHtml() {
   const { L, tahun } = baruLalu();
-  const saring = `<div class="jm-saring ev-saring">${pilihHtml({ id: "fTahun", ikon: "tahun", label: t("ev.f.tahun"), opsi: [["", t("ev.f.semua_tahun")], ...tahun.map((y) => [y, y])], nilai: S.tahun })}${pilihHtml({ id: "fJenis", ikon: "jenis", label: t("ev.f.jenis"), opsi: [["", t("kal.semua")], ...JENIS_ACARA.map((j) => [j, label("kal.jenis.", j), IKON_JENIS[j]])], nilai: S.jenis })}</div>`;
+  const saring = `<div class="jm-saring ev-saring">${pilihHtml({ id: "fTahun", ikon: "tahun", label: t("ev.f.tahun"), opsi: [["", t("ev.f.tahun")], ...tahun.map((y) => [y, y])], nilai: S.tahun })}${pilihHtml({ id: "fJenis", ikon: "jenis", label: t("ev.f.jenis"), opsi: [["", t("kal.semua")], ...JENIS_ACARA.map((j) => [j, label("kal.jenis.", j), IKON_JENIS[j]])], nilai: S.jenis })}</div>`;
   return exHtml({ id: "ev-lalu", ikon: "jejak", topik: t("ev.lalu.ey"), judulHtml: hlHtml("ev.lalu.j", angka(L.length)), subHtml: esc(t("ev.lalu.sub")), aksiHtml: saring, isiHtml: `<div id="evLaluIsi">${laluIsi()}</div>` });
 }
 

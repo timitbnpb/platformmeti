@@ -111,9 +111,9 @@ function kerangka() {
   const stAda = Object.keys(cS).sort((a, b) => cS[b] - cS[a]);
   const saring = `<div class="jm-saring pt2-saring" role="group" aria-label="${esc(t("ae2.saring"))}">
     ${cariHtml({ id: "aeQ", label: t("ae2.cari"), placeholder: t("ae2.cari.ph") })}
-    ${pilihHtml({ id: "aeJenis", ikon: "jenis", label: t("ae2.f.jenis"), opsi: [["", t("ae2.semua.jenis")], ...["PLTA", "PLTM", "PLTMH"].filter((k) => cJ[k]).map((k) => [k, k, IKJ[k], cJ[k]])], nilai: S.jenis })}
-    ${pilihHtml({ id: "aeStatus", ikon: "status", label: t("ae2.f.status"), opsi: [["", t("ae2.semua.status")], ...stAda.map((k) => [k, t("pj.st." + k), "st:" + k, cS[k]])], nilai: S.status })}
-    ${pilihHtml({ id: "aeKl", ikon: "peringatan", label: t("ae2.f.kelas"), opsi: [["", t("ae2.semua.kelas")], ...KELAS.filter((k) => cK[k]).map((k) => [k, t("ae2.kelas." + k), "peringatan", cK[k]])], nilai: S.kelas })}
+    ${pilihHtml({ id: "aeJenis", ikon: "jenis", label: t("ae2.f.jenis"), opsi: [["", t("ae2.f.jenis")], ...["PLTA", "PLTM", "PLTMH"].filter((k) => cJ[k]).map((k) => [k, k, IKJ[k], cJ[k]])], nilai: S.jenis })}
+    ${pilihHtml({ id: "aeStatus", ikon: "status", label: t("ae2.f.status"), opsi: [["", t("ae2.f.status")], ...stAda.map((k) => [k, t("pj.st." + k), "st:" + k, cS[k]])], nilai: S.status })}
+    ${pilihHtml({ id: "aeKl", ikon: "peringatan", label: t("ae2.f.kelas"), opsi: [["", t("ae2.f.kelas")], ...KELAS.filter((k) => cK[k]).map((k) => [k, t("ae2.kelas." + k), "peringatan", cK[k]])], nilai: S.kelas })}
     ${hapusHtml({ id: "aeHapus", label: t("ae2.f.hapus") })}</div>`;
   const bukaAwal = innerWidth >= 1280 ? " open" : ""; // layar sempit: panel mulai terlipat agar peta tidak tertutup
   const peta_ = `<div class="pt2-peta">

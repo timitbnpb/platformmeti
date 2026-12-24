@@ -95,7 +95,7 @@ async function buka(tab) {
 
 function bar(dengan = true) {
   if (!dengan) return "";
-  return `<div class="ot-bar">${cariHtml({ id: "otCari", label: t("ot.cari") })}${pilihHtml({ id: "otJenis", ikon: "jenis", label: t("ot.f.jenis"), opsi: [["", t("ot.semua")], ...JENIS.map((j) => [j, t("ot.j." + j)])], nilai: S.jenis })}</div>`;
+  return `<div class="ot-bar">${cariHtml({ id: "otCari", label: t("ot.cari") })}${pilihHtml({ id: "otJenis", ikon: "jenis", label: t("ot.f.jenis"), opsi: [["", t("ot.f.jenis")], ...JENIS.map((j) => [j, t("ot.j." + j)])], nilai: S.jenis })}</div>`;
 }
 const saring = (daftar) => daftar.filter((b) => (!S.jenis || b.jenis === S.jenis) && (!S.cari || `${b.judul} ${b.ringkasan || ""}`.toLowerCase().includes(S.cari)));
 

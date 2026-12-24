@@ -87,8 +87,8 @@ function kerangka() {
   const cTek = SEMUA.reduce((m, r) => (m[r.tek] = (m[r.tek] || 0) + 1, m), {}), cKl = SEMUA.reduce((m, r) => (m[r.kelas] = (m[r.kelas] || 0) + 1, m), {});
   const saring = `<div class="jm-saring pt2-saring" role="group" aria-label="${esc(t("rs3.saring"))}">
     ${cariHtml({ id: "rsQ", label: t("rs3.cari"), placeholder: t("rs3.cari.ph") })}
-    ${pilihHtml({ id: "rsTek", ikon: "jenis", label: t("rs3.f.tek"), opsi: [["", t("rs3.semua.tek")], ...tekAda.map((k) => [k, labTek(k), "tek:" + k, cTek[k]])], nilai: S.tek })}
-    ${pilihHtml({ id: "rsKl", ikon: "status", label: t("rs3.f.kelas"), opsi: [["", t("rs3.semua.kelas")], ...KELAS.filter((k) => cKl[k]).map((k) => [k, t("rs3.kelas." + k), "peringatan", cKl[k]])], nilai: S.kelas })}
+    ${pilihHtml({ id: "rsTek", ikon: "jenis", label: t("rs3.f.tek"), opsi: [["", t("rs3.f.tek")], ...tekAda.map((k) => [k, labTek(k), "tek:" + k, cTek[k]])], nilai: S.tek })}
+    ${pilihHtml({ id: "rsKl", ikon: "status", label: t("rs3.f.kelas"), opsi: [["", t("rs3.f.kelas")], ...KELAS.filter((k) => cKl[k]).map((k) => [k, t("rs3.kelas." + k), "peringatan", cKl[k]])], nilai: S.kelas })}
     ${hapusHtml({ id: "rsHapus", label: t("rs3.f.hapus") })}</div>`;
   const peta_ = `<div class="pt2-peta">
     <div id="rsPeta" class="pt2-kanvas" role="application" aria-label="${esc(t("rs3.peta.label"))}"></div>

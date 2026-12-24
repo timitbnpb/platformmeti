@@ -54,7 +54,7 @@ export async function pasangLinimasa(host) {
   const saring = () => semua.filter((b) => (!st.j || jenisDari(b) === st.j) && (!st.p || b.provinsi === st.p));
   host.innerHTML = exHtml({ id: "peristiwa", ikon: "linimasa", topik: t("pe.ey"), judulHtml: esc(t("pe.judul", { n: angka(semua.length) })), subHtml: esc(t("pe.sub", { dari: tanggal(d.meta.dari), sampai: tanggal(d.meta.sampai) })),
     aksiHtml: `<span class="jm-pil jm-pil-warn" title="${esc(t("pe.tinjau_tip"))}">${esc(t("pe.tinjau"))}</span>${aksiHtml({ csv: true, png: false, pdf: false, bagi: false })}`,
-    isiHtml: `<div class="pe-alat">${pilihHtml({ id: "peJenis", ikon: "jenis", label: t("pe.jenis_lbl"), opsi: [["", t("pe.semua_jenis")], ...["peresmian", "ppa", "lelang", "lain"].map((k) => [k, t("pe.jenis." + k), null, hitungJ(k)])] })}${pilihHtml({ id: "peProv", ikon: "wilayah", label: t("pe.prov"), opsi: [["", t("pe.semua_prov")], ...provs.map((p) => [p, p])] })}<span class="jm-hitung" id="peHitung" role="status"></span></div><div id="peIsi"></div>`,
+    isiHtml: `<div class="pe-alat">${pilihHtml({ id: "peJenis", ikon: "jenis", label: t("pe.jenis_lbl"), opsi: [["", t("pe.jenis_lbl")], ...["peresmian", "ppa", "lelang", "lain"].map((k) => [k, t("pe.jenis." + k), null, hitungJ(k)])] })}${pilihHtml({ id: "peProv", ikon: "wilayah", label: t("pe.prov"), opsi: [["", t("pe.prov")], ...provs.map((p) => [p, p])] })}<span class="jm-hitung" id="peHitung" role="status"></span></div><div id="peIsi"></div>`,
     kakiHtml: esc(t("pe.catatan", { n: angka(d.meta.artikel_diperiksa), tgl: tanggal(d.dibangun_pada) })) });
   const gambar = () => {
     const b = saring(), maks = Math.max(1, Math.ceil(b.length / PER)); st.hal = Math.min(st.hal, maks);

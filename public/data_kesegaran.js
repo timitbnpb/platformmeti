@@ -55,7 +55,7 @@ export function riwayatBagian(el, K) {
   const ds = [...hitung("dataset")].sort((a, z) => z[1] - a[1]), jn = [...hitung("jenis")];
   el.innerHTML = seksi({ id: "riwayat", ik: "linimasa", topik: t("kdt.rw.t"), judul: t("kdt.rw.j", { n: angka(K.baris.length) }), turunan: false, csv: true,
     sub: t("kdt.rw.s", { total: angka(K.jumlah_total_30_hari ?? K.baris.length), awal: tanggal(K.awal), tgl: tanggal(K.dibangun_pada) }),
-    isi: `<div class="jm-saring kdt-sar">${cariHtml({ id: "kdtRwQ", label: t("kdt.rw.cari"), placeholder: t("kdt.rw.cari.ph") })}${pilihHtml({ id: "kdtRwDs", ikon: "tabel", label: t("kdt.rw.k.dataset"), opsi: [["", t("kdt.rw.semua_ds")], ...ds.map(([d, n]) => [d, dsTeks(d), "", n])] })}${pilihHtml({ id: "kdtRwJ", ikon: "linimasa", label: t("kdt.rw.k.jenis"), opsi: [["", t("kdt.rw.semua_j")], ...jn.map(([j, n]) => [j, t("rw.j." + (JENIS[j] ? j : "ubah")), "", n])] })}${hitungHtml({ id: "kdtRwN", teks: "" })}${hapusHtml({ id: "kdtRwHapus", label: t("kdt.hapus") })}</div><div id="kdtRw"></div>${catatan(t("kdt.rw.c"))}` });
+    isi: `<div class="jm-saring kdt-sar">${cariHtml({ id: "kdtRwQ", label: t("kdt.rw.cari"), placeholder: t("kdt.rw.cari.ph") })}${pilihHtml({ id: "kdtRwDs", ikon: "tabel", label: t("kdt.rw.k.dataset"), opsi: [["", t("kdt.rw.k.dataset")], ...ds.map(([d, n]) => [d, dsTeks(d), "", n])] })}${pilihHtml({ id: "kdtRwJ", ikon: "linimasa", label: t("kdt.rw.k.jenis"), opsi: [["", t("kdt.rw.k.jenis")], ...jn.map(([j, n]) => [j, t("rw.j." + (JENIS[j] ? j : "ubah")), "", n])] })}${hitungHtml({ id: "kdtRwN", teks: "" })}${hapusHtml({ id: "kdtRwHapus", label: t("kdt.hapus") })}</div><div id="kdtRw"></div>${catatan(t("kdt.rw.c"))}` });
   const ex = $("riwayat");
   let csvFn = null;
   const isi = () => {

@@ -40,7 +40,7 @@ export async function panelMetiWilayah(el) {
     host.innerHTML = `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("daftar", 20)}<h3>${esc(t("adm.mw.ajuan"))}</h3><span class="jm-hitung">${esc(String(D.ajuan.length))}</span></header><div class="jm-adm-isi">${ajuan}</div></section>
       <section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("wilayah", 20)}<h3>${esc(t("adm.mw.wilayah"))}</h3>${hitungHtml({ id: "mwHitung", teks: "" })}</header>
         <div class="jm-adm-isi"><div class="jm-saring jm-ag-bar">${cariHtml({ id: "mwCari", label: t("adm.mw.cari") })}
-          ${pilihHtml({ id: "mwSt", ikon: "status", label: t("adm.mw.f.saring"), opsi: [["", t("adm.mw.semua_status")], ...STATUS.map((v) => [v, t("mw.st." + v)])], nilai: saringSt })}</div>
+          ${pilihHtml({ id: "mwSt", ikon: "status", label: t("adm.mw.f.saring"), opsi: [["", t("adm.mw.f.saring")], ...STATUS.map((v) => [v, t("mw.st." + v)])], nilai: saringSt })}</div>
         <div id="mwTabel"></div></div></section>`;
     host.querySelector("#mwCari").value = cari;
     isiWil();

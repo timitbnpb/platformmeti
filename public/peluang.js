@@ -293,7 +293,7 @@ function tabel() {
 }
 function saringTabelHtml() {
   return pilihHtml({ id: "ttek", ikon: "jenis", label: t("pj.f.tek"), opsi: [["", t("pj.f.tek")], ...TEK.map((k) => [k, labTek(k), "tek:" + k])], nilai: S.tek === "semua" ? "" : S.tek })
-    + pilihHtml({ id: "tprov", ikon: "peta", label: t("pj.f.provinsi"), opsi: [["", t("pel.semua_prov")], ...PEL.baris.map((b) => [b.kode, b.nama, "prov:" + b.kode])], nilai: ST.prov });
+    + pilihHtml({ id: "tprov", ikon: "peta", label: t("pj.f.provinsi"), opsi: [["", t("pj.f.provinsi")], ...PEL.baris.map((b) => [b.kode, b.nama, "prov:" + b.kode])], nilai: ST.prov });
 }
 $("pelIsi").addEventListener("click", (e) => {
   const u = e.target.closest("#exTabel .jm-urut");
@@ -314,8 +314,8 @@ function saring() {
   const tekAdaList = TEK.filter((k) => TERBUKA.some((p) => p.tek === k));
   const cods = [...new Set(TERBUKA.map((p) => p.cod).filter(Boolean))].sort();
   $("pelSaring").innerHTML = pilihHtml({ id: "ftek", ikon: "jenis", label: t("pj.f.tek"), opsi: [["", t("pj.f.tek")], ...tekAdaList.map((k) => [k, labTek(k), "tek:" + k])], nilai: S.tek === "semua" ? "" : S.tek })
-    + pilihHtml({ id: "fprov", ikon: "peta", label: t("pj.f.provinsi"), opsi: [["", t("pel.semua_prov")], ...PEL.baris.map((b) => [b.kode, b.nama, "prov:" + b.kode])], nilai: S.prov })
-    + pilihHtml({ id: "fcod", ikon: "tahun", label: t("pj.c.cod"), opsi: [["", t("pel.semua_cod")], ...cods.map((c) => [String(c), String(c)])], nilai: S.cod })
+    + pilihHtml({ id: "fprov", ikon: "peta", label: t("pj.f.provinsi"), opsi: [["", t("pj.f.provinsi")], ...PEL.baris.map((b) => [b.kode, b.nama, "prov:" + b.kode])], nilai: S.prov })
+    + pilihHtml({ id: "fcod", ikon: "tahun", label: t("pj.c.cod"), opsi: [["", t("pj.c.cod")], ...cods.map((c) => [String(c), String(c)])], nilai: S.cod })
     + `<span class="jm-hitung" id="pelHitungP" role="status" aria-live="polite"></span>`;
 }
 $("pelIsi").addEventListener("change", (e) => {
