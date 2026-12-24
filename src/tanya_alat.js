@@ -76,7 +76,8 @@ export function alatRegulasi(regulasi = [], q) {
     const hit = regulasi.filter((r) => r.jenis === JENIS_REG[m[1]] && String(r.nomor) === m[2] && String(r.tahun) === m[3] && (!esdm || r.jenis !== "permen" || /esdm/.test(r.id)));
     return hit.length ? susun("status_regulasi", hit.slice(0, 3).map(butirReg), SARAN_REG) : null;
   }
-  if (!/\b(regulasi|peraturan|aturan)\b/.test(t)) return null;
+  // pengingkaran ("belum berlaku", "selain PLTS") tidak bisa dijawab dari pencocokan kata: jangan dijawab terbalik
+  if (!/\b(regulasi|peraturan|aturan)\b/.test(t) || TAK_PAHAM.test(t)) return null;
   const kata = t.split(" ").filter((w) => !ISI.has(w) && !/^(regulasi|peraturan|aturan|mengatur|atur|berlaku|dicabut|diubah|berkaitan|terkait)$/.test(w) && w.length > 2);
   if (!kata.length) return null;
   const status = /\bdicabut\b/.test(t) ? "dicabut" : /\bberlaku\b/.test(t) ? "berlaku" : "";

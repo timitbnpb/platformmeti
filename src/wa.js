@@ -45,6 +45,7 @@ export function jawabPerintah(data, teks, { dasar = "", kini = Date.now() } = {}
   // null dari alat = tidak paham (bukan nol), diteruskan ke Tanya data. Pengingkaran tidak boleh dijawab terbalik.
   if (p === "proyek" && a) { const r = !TAK_PAHAM.test(rata(a)) && alatProyek(data, "proyek " + a); return r ? dariAlat("Proyek", r, dasar) : null; }
   if (p === "provinsi" && a) {
+    if (TAK_PAHAM.test(rata(a))) return null;
     const { kena } = cariProvinsi(a, data.wilayah || []), r = kena.length === 1 && alatProvinsi(data, kena[0].nama);
     return r ? dariAlat("Provinsi " + kena[0].nama, r, dasar) : "Provinsi tidak dikenali. Contoh: provinsi Jawa Barat.";
   }
