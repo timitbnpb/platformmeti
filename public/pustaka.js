@@ -5,7 +5,7 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import { t, ada, angka, tanggal, tanggalSah } from "/i18n.js";
 import { esc, api, nanti, debounce, kosongHtml, galatHtml, ikon, pesanHtml } from "/inti/umum.js";
-import { cariHtml, pilihHtml, hapusHtml, hitungHtml, terkaitHtml } from "/inti/komponen.js";
+import { cariHtml, pilihHtml, hapusHtml, hitungHtml, terkaitHtml, exHtml } from "/inti/komponen.js";
 import { kabar, aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { logoUrl, PROV } from "/penerbit.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
@@ -342,6 +342,44 @@ async function kirimUnduh() {
   }
 }
 
+/* ------------------------------------------- dokumen dari pengguna ------------------------------------------- */
+const SD = { q: "", jenis: "", topik: "", hal: 1 };
+const SD_JENIS = ["laporan", "data", "peta", "regulasi", "kajian", "presentasi", "lainnya"];
+const SD_TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah", "penyimpanan", "hidrogen", "nuklir"];
+async function muatSetoran() {
+  const el = document.getElementById("sdDaftar"), minta = new URLSearchParams(SD).toString();
+  let d;
+  try { d = await api("/api/setoran?" + minta); } catch (e) {
+    if (e.kode === "fitur_belum_aktif") document.getElementById("dari-pengguna").remove(); // migrasi belum diterapkan: Pustaka tetap bersih
+    else el.innerHTML = galatHtml(e.kode || "umum");
+    return;
+  }
+  if (minta !== new URLSearchParams(SD).toString()) return; // balasan lama
+  if (!d.total) { el.innerHTML = kosongHtml("sd.pu.kosong"); return; }
+  el.innerHTML = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><thead><tr>${["sd.c.judul", "sd.c.penerbit", "sd.c.tahun", "sd.c.aksi"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${d.baris.map((r) => `<tr>
+    <td data-l="${esc(t("sd.c.judul"))}"><span class="jm-ringkas-sel"><b>${esc(r.judul)}</b><small>${esc(t("sd.jns." + r.jenis))}, ${esc(t("pj.tek." + r.topik))}${r.penyetor ? ", " + esc(t("sd.pu.oleh", { nama: r.penyetor })) : ""}${r.berbagi === "meti" ? ", " + esc(t("sd.pu.meti")) : ""}</small><small>${esc(r.uraian)}</small></span></td>
+    <td data-l="${esc(t("sd.c.penerbit"))}">${esc(r.penerbit)}</td><td data-l="${esc(t("sd.c.tahun"))}">${Number(r.tahun)}</td>
+    <td data-l="${esc(t("sd.c.aksi"))}"><a class="jm-tbl jm-tbl-kecil" href="/api/setoran/${Number(r.id)}/berkas" download>${ikon("unduh", 14)}<span>${esc(t("sd.unduh"))}</span></a></td></tr>`).join("")}</tbody></table></div>
+    ${paginasiHtml({ hal: SD.hal, total: d.total, per: d.per, satuan: "jm.pag.u.dokumen" })}`;
+}
+function pasangSetoran() {
+  document.getElementById("puAksi").insertAdjacentHTML("beforeend", `<a class="jm-tbl" href="/setor-dokumen">${ikon("unggah", 16)}<span>${esc(t("sd.eyebrow"))}</span></a>`);
+  const isiHtml = `<div class="jm-bar">${cariHtml({ id: "sdQ", label: t("pu.cari") })}${pilihHtml({ id: "sdJenis", ikon: "jenis", label: t("pu.semua.jenis"), opsi: [["", t("pu.semua.jenis")], ...SD_JENIS.map((k) => [k, t("sd.jns." + k)])] })}${pilihHtml({ id: "sdTopik", ikon: "topik", label: t("pu.semua.topik"), opsi: [["", t("pu.semua.topik")], ...SD_TEK.map((k) => [k, t("pj.tek." + k)])] })}</div><div id="sdDaftar" aria-live="polite"></div>`;
+  const lagi = document.getElementById("lagi");
+  (lagi.closest(".jm-ex") || lagi).insertAdjacentHTML("afterend", exHtml({ id: "dari-pengguna", ikon: "unggah", judulHtml: esc(t("sd.pu.j")), isiHtml }));
+  const bagian = document.getElementById("dari-pengguna");
+  const ulang = () => { SD.hal = 1; nanti(muatSetoran); };
+  const tunda = debounce(ulang, 250);
+  bagian.addEventListener("input", (e) => { if (e.target.id === "sdQ") { SD.q = e.target.value; tunda(); } });
+  bagian.addEventListener("change", (e) => { const k = { sdJenis: "jenis", sdTopik: "topik" }[e.target.id]; if (k) { SD[k] = e.target.value; ulang(); } });
+  bagian.addEventListener("click", (e) => {
+    if (e.target.closest("[data-aksi=ulang]")) return void muatSetoran();
+    const b = e.target.closest("[data-hal]"); if (!b || b.disabled) return;
+    SD.hal = Number(b.dataset.hal); sorotHalaman(b, SD.hal); nanti(muatSetoran);
+  });
+  muatSetoran();
+}
+
 /* --------------------------------------------------- penangan --------------------------------------------------- */
 function pasang() {
   const saring_ = document.getElementById("saring"), isi = document.getElementById("isi"), detail = document.getElementById("detail"), konfirm = document.getElementById("konfirm");
@@ -390,5 +428,6 @@ function pasang() {
   document.getElementById("puAksi").innerHTML = aksiHtml();
   ubin(); gambarSaring(); gambarKisi(); pasang();
   nanti(pasangResmi);
+  nanti(pasangSetoran);
   if (S.id && D.byId.has(S.id)) bukaDetail(S.id);
 })();

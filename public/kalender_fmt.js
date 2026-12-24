@@ -39,7 +39,7 @@ const TEMA = [[/hidro|plta|bendungan/i, "hidro-saguling"], [/surya|plts|solar/i,
 /** Gambar kepala: poster lokal, lalu foto tema beranda menurut teknologi di teks, selain itu "" (gradien brand). */
 export function gambarAcara(b) {
   const p = b.poster?.file;
-  if (typeof p === "string" && p.startsWith("/img/acara/")) return p;
+  if (typeof p === "string" && /^\/(img\/acara|api\/event-usul)\//.test(p)) return p;
   const teks = [b.judul, b.deskripsi, ...(b.kata_kunci || [])].join(" ");
   const m = TEMA.find(([re]) => re.test(teks));
   return m ? `/img/beranda/${m[1]}.webp` : "";

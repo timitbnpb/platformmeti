@@ -15,14 +15,22 @@ async function masuk(peran) {
   sesi[peran] = "sesi=" + token;
 }
 const panggil = async (jalur, metode, peran, badan, opsi = {}) => {
-  const res = await worker.fetch(minta(jalur, { metode, badan, cookie: peran ? sesi[peran] : undefined, ...opsi }), E, { waitUntil() {} });
+  const res = await worker.fetch(jalur === "/api/koreksi" ? berbukti(badan, sesi[peran], opsi.ip) : minta(jalur, { metode, badan, cookie: peran ? sesi[peran] : undefined, ...opsi }), E, { waitUntil() {} });
   const t = await res.text();
   return { status: res.status, ...(t ? JSON.parse(t) : {}) };
+};
+// Sejak 0060 usulan koreksi dikirim multipart beserta dokumen bukti.
+const BERKAS = { put: async () => {}, get: async () => null, delete: async () => {} };
+const berbukti = (badan, cookie, ip) => {
+  const f = new FormData();
+  for (const [k, v] of Object.entries(badan)) f.set(k, v);
+  f.set("dokumen", new File(["%PDF-1.4 uji"], "bukti.pdf"));
+  return new Request("https://uji.test/api/koreksi", { method: "POST", headers: { cookie, origin: "https://uji.test", "x-pb": "1", "cf-connecting-ip": ip }, body: f });
 };
 const K = { entitas: "organisasi", entitas_id: "meti", kolom: "situs", nilai_usulan: "https://baru.id", alasan: "situs pindah", sumber_url: "https://baru.id/info" };
 
 before(async () => {
-  ({ env: E, tutup } = await buatEnv());
+  ({ env: E, tutup } = await buatEnv({ tambahan: { BERKAS } }));
   for (const p of ["anggota", "pengurus", "kurator", "admin"]) await masuk(p);
 });
 after(async () => { await tutup?.(); });
@@ -91,7 +99,7 @@ test("konten beranda: publik kosong, PUT admin + jejak, validasi", async () => {
 });
 
 test("toleransi tabel hilang: 503 fitur_belum_aktif, konten publik tetap 200", async () => {
-  const { env: E2, tutup: t2 } = await buatEnv();
+  const { env: E2, tutup: t2 } = await buatEnv({ tambahan: { BERKAS } });
   const E0 = E;
   try {
     for (const t of ["koreksi_usul", "statistik_harian", "konten_beranda"]) await E2.DB.prepare("DROP TABLE " + t).run();

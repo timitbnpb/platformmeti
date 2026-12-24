@@ -62,7 +62,7 @@ export function kolomSvg({ kategori, seri, satuan, el, ref, label }) {
 const GR = new Map(); let gidN = 0;
 /** Garis. seri: [{id, kelas, label, titik:[{x, y, tip}]}]. Opsi: skalaLog (sumbu log, tick pangkat 10), anot: [x] (tandai titik seri pertama dengan "x: nilai"),
     ringkas(x, y) -> teks kecil di tooltip (hanya satu seri), xTick. Tanpa label ujung (legenda yang menamai); crosshair + tooltip semua seri diurutkan nilai. */
-export function garisSvg({ seri, satuan, el, label, xTick, skalaLog = false, anot = [], ringkas }) {
+export function garisSvg({ seri, satuan, el, label, xTick, skalaLog = false, anot = [], ringkas, xTeks = String }) {
   const W = lebar(el), H = W < 500 ? 270 : 320, L = 52, R = 16, T = 18, B = 28;
   const semua = seri.flatMap((s) => s.titik), x0 = Math.min(...semua.map((p) => p.x)), x1 = Math.max(...semua.map((p) => p.x));
   const ys = semua.map((p) => p.y), lo = Math.floor(Math.log10(Math.min(...ys.filter((v) => v > 0)))), hi = Math.ceil(Math.log10(Math.max(...ys)));
@@ -71,7 +71,7 @@ export function garisSvg({ seri, satuan, el, label, xTick, skalaLog = false, ano
   const y = (v) => T + (1 - (skalaLog ? (Math.log10(Math.max(v, 10 ** lo)) - lo) / Math.max(1, hi - lo) : v / atas)) * (H - T - B);
   const dc = skalaLog ? 0 : dec(sk.tick[1]);
   const grid = sk.tick.map((v) => `<line class="ih-grid" x1="${L}" x2="${W - R}" y1="${y(v).toFixed(1)}" y2="${y(v).toFixed(1)}"/><text class="ih-lbl" x="${L - 6}" y="${(y(v) + 4).toFixed(1)}" text-anchor="end">${esc(n1(v, skalaLog && v < 1 ? 1 : dc))}</text>`).join("");
-  const sb = (xTick || [x0, Math.round((x0 + x1) / 2), x1]).map((a) => `<text class="ih-lbl" x="${x(a).toFixed(1)}" y="${H - 8}" text-anchor="middle">${a}</text>`).join("");
+  const sb = (xTick || [x0, Math.round((x0 + x1) / 2), x1]).map((a) => `<text class="ih-lbl" x="${x(a).toFixed(1)}" y="${H - 8}" text-anchor="middle">${esc(xTeks(a))}</text>`).join("");
   const mati = new Set([...(el?.closest?.(".jm-ex")?.querySelectorAll(".ih-leg-b[aria-pressed=false]") ?? [])].map((b) => b.dataset.s));
   const g = seri.map((s) => {
     const pts = s.titik.map((p) => `${x(p.x).toFixed(1)},${y(p.y).toFixed(1)}`).join(" ");
@@ -80,7 +80,7 @@ export function garisSvg({ seri, satuan, el, label, xTick, skalaLog = false, ano
   }).join("");
   const an = anot.filter((a) => W >= 500 || a === anot[0]).map((a) => { const p = seri[0].titik.find((q) => q.x === a); if (!p) return ""; const px = x(p.x), py = y(p.y), fin = px > W * 0.7, bawah = fin && py + 20 < H - B - 6; return `<g class="ih-g ${seri[0].kelas}"><circle class="ih-an" cx="${px.toFixed(1)}" cy="${py.toFixed(1)}" r="6"/></g><text class="ih-lbl ih-lbl-an" x="${(fin ? px - 8 : px + 9).toFixed(1)}" y="${(bawah ? py + 20 : py - 10).toFixed(1)}" text-anchor="${fin ? "end" : "start"}">${esc(`${a}: ${n1(p.y, p.y < 10 ? 2 : 0)}`)}</text>`; }).join("");
   const id = ++gidN;
-  GR.set(String(id), { W, H, X: x, Y: y, xs: [...new Set(semua.map((p) => p.x))].sort((a, b) => a - b), seri: seri.map((s) => ({ ...s, pts: s.titik.toSorted((a, b) => a.x - b.x) })), satuan, ringkas, T, B });
+  GR.set(String(id), { W, H, X: x, Y: y, xs: [...new Set(semua.map((p) => p.x))].sort((a, b) => a - b), seri: seri.map((s) => ({ ...s, pts: s.titik.toSorted((a, b) => a.x - b.x) })), satuan, ringkas, xTeks, T, B });
   if (GR.size > 40) GR.delete(GR.keys().next().value);
   return `<svg class="ih-svg ih-garis" data-gid="${id}" viewBox="0 0 ${W} ${H}" role="group" tabindex="0" aria-label="${esc(label || satuan)}" focusable="false"><text class="ih-lbl" x="${L}" y="9">${esc(satuan)}</text>${grid}${sb}${g}${an}<line class="ih-xh" hidden x1="0" x2="0" y1="${T}" y2="${H - B}"/><g class="ih-hov"></g></svg>`;
 }
@@ -98,7 +98,7 @@ function garisTampil(svg, idx, cx, cy, sy) {
   for (const e of svg.querySelectorAll(".ih-g[data-s]")) e.classList.toggle("ih-g-on", e.dataset.s === dekat.s.id);
   const dv = (b) => { if (!b.p) return ""; const p = ((b.v - b.p.y) / b.p.y) * 100; return `<small class="ih-ub-k ${p > 0.5 ? "ih-naik" : p < -0.5 ? "ih-turun" : ""}">${esc(`${p > 0 ? "+" : ""}${n1(p, 0)}%`)}</small>`; };
   const ring = g.seri.length === 1 && g.ringkas ? `<small class="ih-ring">${esc(g.ringkas(xv, baris[0].v, baris[0].p))}</small>` : "";
-  isiTip(`<b>${esc(String(xv))}</b>${baris.map((b) => `<span class="ih-tr${b === dekat ? " ih-tr-on" : ""}"><em><i class="ih-sw ${b.s.kelas}"></i>${esc(b.s.label)}</em><strong>${esc(n1(b.v, b.v < 10 ? 2 : 1))} ${esc(g.satuan)}${dv(b)}</strong></span>`).join("")}${ring}`);
+  isiTip(`<b>${esc(g.xTeks(xv))}</b>${baris.map((b) => `<span class="ih-tr${b === dekat ? " ih-tr-on" : ""}"><em><i class="ih-sw ${b.s.kelas}"></i>${esc(b.s.label)}</em><strong>${esc(n1(b.v, b.v < 10 ? 2 : 1))} ${esc(g.satuan)}${dv(b)}</strong></span>`).join("")}${ring}`);
   svg.dataset.k = idx; taruh(cx, cy);
 }
 function garisGerak(svg, ev) {

@@ -1,6 +1,6 @@
 /* Pembantu bersama modul Event, Foto, Video, Podcast: data acara, tanggal, poster, tag topik, bagikan, kalender, QR. Teks selalu dari kamus (t). */
 import { t, tanggal } from "/i18n.js";
-import { esc, ikon } from "/inti/umum.js";
+import { api, esc, ikon } from "/inti/umum.js";
 import { muat, label, urlAman } from "/publik.js";
 
 export const BUKAN_ACARA = new Set(["regulasi", "tenggat"]);
@@ -29,12 +29,12 @@ export const judulBersih = (b) => (b.slug === "indoebtke-conex-2026" ? "The 12th
 const normal = (b) => {
   const teks = typeof b.mitra === "string" ? b.mitra : "";
   const pen = Array.isArray(b.penyelenggara) && b.penyelenggara.length ? b.penyelenggara : teks.split(/,\s*/).filter(Boolean);
-  return { ...b, akhir: akhirDari(b), judulTampil: judulBersih(b), daftarPen: pen, daftarMitra: Array.isArray(b.mitra) ? b.mitra.filter((n) => !pen.includes(n)) : [] };
+  return { ...b, akhir: b.akhir || akhirDari(b), judulTampil: judulBersih(b), daftarPen: pen, daftarMitra: Array.isArray(b.mitra) ? b.mitra.filter((n) => !pen.includes(n)) : [] };
 };
 let cache = null;
-/** Semua acara (bukan regulasi/tenggat) berurut tanggal naik, dengan `akhir`. */
+/** Semua acara (bukan regulasi/tenggat) berurut tanggal naik, dengan `akhir`, digabung event buatan anggota yang boleh dilihat akun ini (belum aktif = kalender saja). */
 export function muatAcara() {
-  return (cache ||= muat("kalender").then((d) => d.baris.filter((b) => !BUKAN_ACARA.has(b.jenis) && b.slug).map((b) => normal(b)).sort((a, c) => a.tanggal.localeCompare(c.tanggal)))).catch((e) => { cache = null; throw e; });
+  return (cache ||= Promise.all([muat("kalender"), api("/api/event-usul/tayang").catch(() => ({ baris: [] }))]).then(([d, u]) => [...d.baris, ...u.baris].filter((b) => !BUKAN_ACARA.has(b.jenis) && b.slug).map((b) => normal(b)).sort((a, c) => a.tanggal.localeCompare(c.tanggal)))).catch((e) => { cache = null; throw e; });
 }
 export const mendatang = (rows, kini = hariIni()) => rows.filter((b) => b.akhir >= kini);
 export const lalu = (rows, kini = hariIni()) => rows.filter((b) => b.akhir < kini).reverse();

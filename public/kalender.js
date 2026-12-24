@@ -215,14 +215,15 @@ async function bukaBukti(ref, fokus) {
 }
 /** Diam bila 401/403/galat: publik tidak melihat apa pun yang baru (DS prinsip 5). Kegiatan sumber "admin" digabung sebagai acara METI. */
 async function muatBukti() {
-  let d = null;
-  try { d = await api("/api/agenda"); } catch (e) { BUKTI = new Map(); }
+  let d = null, usul = [];
+  await Promise.all([api("/api/agenda").then((x) => { d = x; }, () => { BUKTI = new Map(); }), api("/api/event-usul/tayang").then((x) => { usul = x.baris; }, () => {})]);
   const butir = (Array.isArray(d) ? d : (d && (d.daftar || d.kegiatan || d.items)) || []).map((x) => ({ ...x, ref: x.ref || x.kegiatan_ref }));
   const lama = (d && Array.isArray(d.bukti) ? d.bukti : []).map((x) => ({ ...x, ref: x.kegiatan_ref }));
   BUKTI = new Map([...lama, ...butir].map((x) => [x.ref, { ref: x.ref, ada_notulensi: !!x.ada_notulensi, jumlah_foto: x.foto_n ?? x.jumlah_foto ?? 0, dok_n: x.dok_n ?? 0 }]));
   const ada = new Set(D.baris.map((b) => b.id));
   const tambah = butir.filter((x) => (x.sumber === "admin" || /^k-/.test(x.ref)) && x.tanggal && !ada.has(x.ref))
-    .map((x) => ({ id: x.ref, judul: x.judul, tanggal: x.tanggal, tanggal_selesai: x.tanggal_selesai || "", jenis: x.jenis || "lainnya", lokasi: x.tempat || "", penyelenggara: ["METI"], sumber: { label: "admin" } }));
+    .map((x) => ({ id: x.ref, judul: x.judul, tanggal: x.tanggal, tanggal_selesai: x.tanggal_selesai || "", jenis: x.jenis || "lainnya", lokasi: x.tempat || "", penyelenggara: ["METI"], sumber: { label: "admin" } }))
+    .concat(usul.filter((x) => !ada.has(x.id)).map((x) => ({ ...x, tanggal_selesai: x.akhir, daftar_url: `${location.origin}/event/${x.slug}` })));
   if (tambah.length) {
     D = { ...D, baris: [...D.baris, ...tambah].sort((a, c) => a.tanggal.localeCompare(c.tanggal)) };
     for (const x of tambah) if (!JENIS.includes(x.jenis)) { JENIS.push(x.jenis); IKON_JENIS[x.jenis] = IKON_ADMIN[x.jenis] || "kalender"; }

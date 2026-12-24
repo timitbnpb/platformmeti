@@ -189,7 +189,7 @@ test("laporkan angka dataset: badan POST /api/koreksi memuat entitas dataset, be
   await page.context().addCookies(kue("anggota"));
   let badan = null;
   // server-nya diuji tests/e2e/sisa-audit.test.mjs (D1 nyata); di sini yang ditagih bentuk badan dari layar, tanpa menghabiskan laju koreksi 5 per jam
-  await page.route("**/api/koreksi", async (r) => { badan = r.request().postDataJSON(); await r.fulfill({ status: 201, contentType: "application/json", body: '{"id":1}' }); });
+  await page.route("**/api/koreksi", async (r) => { badan = Object.fromEntries([...r.request().postDataBuffer().toString().matchAll(/name="([a-z_]+)"\r\n\r\n([^\r]*)/g)].map((m) => [m[1], m[2]])); await r.fulfill({ status: 201, contentType: "application/json", body: '{"id":1}' }); });
   await page.goto("/air-energi");
   const pil = page.locator('.jm-bukti[data-ke="dataset"]').first();
   await pil.evaluate((el) => el.scrollIntoView({ block: "center", behavior: "instant" }));   // gulir halus yang masih berjalan menutup tooltip (pendengar scroll)
@@ -199,6 +199,8 @@ test("laporkan angka dataset: badan POST /api/koreksi memuat entitas dataset, be
   await expect(page.locator("#korNow")).toHaveText(tampil);
   await page.locator("#korNilai").fill("0,5");
   await page.locator("#korAlasan").fill("Uji bentuk badan koreksi dataset.");
+  await page.locator("#korSumber").fill("https://contoh.example/angka");
+  await page.locator("#korDok").setInputFiles({ name: "bukti.pdf", mimeType: "application/pdf", buffer: Buffer.from("%PDF-1.4 uji") });
   await tangkap(page, "koreksi-angka-dataset");
   await page.locator("#korKirim").click();
   await expect.poll(() => badan).toMatchObject({ entitas: "dataset", entitas_id: "air_energi.json", kolom: "delta_cf_poin", nilai_tampil: tampil, nilai_usulan: "0,5" });

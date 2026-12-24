@@ -43,6 +43,21 @@ import { rute as ruteStatistikAnggota } from "./statistik_anggota.js";
 import { rute as ruteMacet } from "./macet.js";
 import { rute as ruteSikap } from "./sikap.js";
 import { rute as ruteKlub } from "./klub.js";
+import { rute as ruteSetoran } from "./setoran.js";
+import { rute as ruteHalamanLembaga } from "./halaman_lembaga.js";
+import { rute as ruteSurat } from "./surat.js";
+import { rute as ruteDiskusi } from "./diskusi.js";
+import { rute as rutePengumuman } from "./pengumuman.js";
+import { rute as ruteSuara } from "./suara.js";
+import { rute as ruteRuangKerja } from "./ruang_kerja.js";
+import { rute as ruteSaran } from "./saran.js";
+import { rute as ruteTrafik } from "./trafik.js";
+import { rute as rutePokja } from "./pokja.js";
+import { rute as ruteKas } from "./kas.js";
+import { rute as ruteAcaraMateri } from "./acara_materi.js";
+import { rute as ruteDirektoriAnggota } from "./direktori_anggota.js";
+import { rute as ruteEventUsul } from "./event_usul.js";
+import { rute as ruteIuranIngat } from "./iuran_ingat.js";
 import { rute as ruteBeranda } from "./beranda_saya.js";
 import { rute as ruteRilis } from "./rilis.js";
 import { icsLengkap } from "./kalender_ics.js";
@@ -80,7 +95,7 @@ const rutePemilik = {
 };
 
 // Tabel rute dikompilasi sekali: { metode, bagian[], fn }.
-const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteWa, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteBeranda, ...ruteRilis, ...ruteSurelKeluar, ...ruteDaftar, ...rutePantau, ...rutePemilik }).map(([k, fn]) => {
+const DAFTAR = Object.entries({ ...ruteSesi, ...ruteGoogle, ...ruteTotp, ...ruteAkun, ...ruteAgenda, ...ruteRiwayat, ...ruteKontenMeti, ...ruteNaskah, ...ruteSosmed, ...ruteEvent, ...ruteDirektori, ...ruteFoto, ...ruteAdmin, ...ruteLangganan, ...ruteKelayakan, ...rutePustaka, ...ruteKta, ...ruteMetiWilayah, ...rutePesan, ...ruteProfilAkun, ...ruteIkuti, ...rutePortal, ...ruteWilayahKelola, ...ruteKonsultasi, ...ruteRoadmap, ...ruteKerja, ...ruteSurel, ...ruteHukum, ...ruteTanya, ...ruteWa, ...ruteKeyakinan, ...ruteSurvei, ...ruteAkademi, ...ruteKiriman, ...ruteJejaring, ...ruteIuran, ...ruteOrgPengguna, ...rutePerkenalan, ...ruteStatistikAnggota, ...ruteMacet, ...ruteSikap, ...ruteKlub, ...ruteSetoran, ...ruteHalamanLembaga, ...ruteSurat, ...ruteDiskusi, ...rutePengumuman, ...ruteSuara, ...ruteRuangKerja, ...ruteSaran, ...ruteTrafik, ...rutePokja, ...ruteKas, ...ruteAcaraMateri, ...ruteDirektoriAnggota, ...ruteEventUsul, ...ruteIuranIngat, ...ruteBeranda, ...ruteRilis, ...ruteSurelKeluar, ...ruteDaftar, ...rutePantau, ...rutePemilik }).map(([k, fn]) => {
   const [metode, jalur] = k.split(" ");
   return { metode, bagian: jalur.split("/").slice(1), fn };
 });
@@ -132,7 +147,7 @@ const API_PUBLIK = new Set(["/api/masuk", "/api/masuk/totp", "/api/masuk/google"
   // Pendaftaran anggota mandiri (8 Nov 2026): tamu boleh mendaftar, melacak lewat token (di badan), dan mengunggah bukti iuran.
   "/api/daftar", "/api/daftar/foto", "/api/daftar/lacak", "/api/daftar/bukti", "/api/daftar/bayar-online", "/api/daftar/midtrans/notifikasi",
   // Bot WhatsApp: tanpa sesi, dijaga secret WA_RAHASIA dan batas laju di src/wa.js.
-  "/api/wa/tanya"]);
+  "/api/wa/tanya", "/api/wa/pengumuman"]);
 
 // Verifikasi KTA publik (token HMAC di jalur; salah = 404 seragam): satu-satunya rute data terbuka selain alur masuk.
 const API_KTA_PUBLIK = /^\/api\/(kta\/verifikasi|event\/sertifikat|akademi\/sertifikat)\/[^/]+$/; // + verifikasi sertifikat acara dan akademi: token rusak tetap 404 seragam (bukan 401), jadi segmen terakhir tidak dipersempit di sini; rute bertuan tetap ditagih perlu().
@@ -352,7 +367,7 @@ async function api(req, env, ctx, url) {
     metodeLain = true;
   }
   if (!ada) return metodeLain ? gagal("metode") : gagal("tidak_ditemukan");
-  if (TULIS.has(req.method) && !(url.pathname === "/api/statistik" ? asalSama(req, url) : url.pathname === "/api/daftar/midtrans/notifikasi" || csrfSah(req, url))) return gagal("dilarang");
+  if (TULIS.has(req.method) && !(["/api/statistik", "/api/trafik"].includes(url.pathname) ? asalSama(req, url) : url.pathname === "/api/daftar/midtrans/notifikasi" || csrfSah(req, url))) return gagal("dilarang");
   const { sesi, akun } = await muatSesi(req, env);
   if (!akun && !API_PUBLIK.has(url.pathname) && !API_KTA_PUBLIK.test(url.pathname)) return gagal("belum_masuk", 401, PRIVAT);
   if (akun?.wajib_ganti && !BOLEH_WAJIB_GANTI.has(url.pathname)) return gagal("dilarang");

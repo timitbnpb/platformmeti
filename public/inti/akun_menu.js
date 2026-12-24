@@ -26,6 +26,10 @@ export function akunMenuHtml(saya) {
       <a role="menuitem" href="/diikuti" id="am-diikuti">${ikon("lonceng", 20)}<span data-i18n="am.diikuti">${esc(t("am.diikuti"))}</span></a>
       ${taut("/portal", ikon("direktori", 20), "am.portal")}
       ${taut("/otorisasi", ikon("lencana", 20), "am.otorisasi", staf ? "am-kerja" : "")}
+      <a role="menuitem" href="/kotak-masuk" id="am-surat">${ikon("surel", 20)}<span data-i18n="am.surat">${esc(t("am.surat"))}</span><span class="jm-am-lencana" id="amSurat" hidden></span></a>
+      <a role="menuitem" href="/buat-event" id="am-event">${ikon("tiket", 20)}<span data-i18n="am.event">${esc(t("am.event"))}</span><span class="jm-am-lencana" id="amEvent" hidden></span></a>
+      ${taut("/ruang-kerja", ikon("koper", 20), "am.ruang")}
+      ${taut("/setor-dokumen", ikon("unggah", 20), "am.setor")}
       ${butir("pesan", IK_PESAN, "am.pesan", '<span class="jm-am-lencana" id="amBelum" hidden></span>')}
       ${taut("/langganan", ikon("surel", 20), "am.langganan")}
       ${butir("surel", ikon("lencana", 20), "am.surel")}
@@ -85,6 +89,14 @@ export function pasangAkunMenu(kepala, saya) {
       const n = d.belum || 0, l = menu.querySelector("#amBelum");
       l.textContent = n > 99 ? "99+" : String(n); l.hidden = !n;
     }).catch((e) => { if (e.status === 503 || e.status === 404) menu.querySelector("#am-pesan").hidden = true; });
+    api("/api/surat/belum").then((d) => {
+      const n = (d.belum || 0) + (d.permintaan || 0), l = menu.querySelector("#amSurat");
+      l.textContent = n > 99 ? "99+" : String(n); l.hidden = !n;
+    }).catch((e) => { if (e.status === 503 || e.status === 404) menu.querySelector("#am-surat").hidden = true; });
+    api("/api/event-usul/undangan?hitung=1").then((d) => {
+      const n = d.belum || 0, l = menu.querySelector("#amEvent");
+      l.textContent = n > 99 ? "99+" : String(n); l.hidden = !n;
+    }).catch((e) => { if (e.status === 503 || e.status === 404) menu.querySelector("#am-event").hidden = true; });
     api("/api/ikuti").then((d) => {
       const n = d.baru || 0, l = menu.querySelector("#amIkuti");
       l.textContent = n > 99 ? "99+" : String(n); l.hidden = !n;

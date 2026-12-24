@@ -1,5 +1,3 @@
-/* /akademisi memakai token desain METI (inti/tema.css: --paper, --card, --surface, --ink, --ink2, --line, --brand, --brand2, --f2, --display)
-   dan kepala situs bersama (inti/kepala.css + inti/gaya.css). Halaman menggulir biasa: <main> fixed dari gaya.css tidak dipakai. */
 [hidden]{display:none!important}
 html,body{height:auto}
 body{padding-top:var(--top);overflow-x:hidden}

@@ -12,6 +12,9 @@ const PER = 25, HARI = 86400;
 const JENIS = [
   ["koreksi", "ubah", "d1", "/admin?tab=koreksi"], ["portal", "centang", "d1", "/admin?tab=portal"], ["surel", "surel", "d1", "/admin?tab=surel"],
   ["pendaftaran", "orang", "d1", "/admin?tab=persetujuan"], ["lowongan", "kartu", "d1", "/kerja"],
+  ["setoran", "unggah", "d1", "/admin?tab=setoran"], ["halaman", "gedung", "d1", "/admin?tab=halaman"], ["surat", "surel", "d1", "/admin?tab=surat"],
+  ["diskusi", "diskusi", "d1", "/admin?tab=diskusi"], ["suara", "survei", "d1", "/admin?tab=suara"], ["saran", "kutip", "d1", "/admin?tab=saran"], ["eventusul", "tiket", "d1", "/admin?tab=eventusul"],
+  ["bayar_acara", "kartu", "d1", "/admin?tab=event"], ["pokja", "sambung", "d1", "/admin?tab=pokja"], ["sertifikat", "medali", "d1", "/admin?tab=sertifikat"],
   ["logo", "gambar", "data"], ["belum", "peringatan", "data"], ["pemasok", "perisai", "data"], ["psn", "tabel", "data"],
   ["kawasan", "direktori", "data"], ["dedup", "salin", "data"], ["tautan", "tautan", "data"],
 ];

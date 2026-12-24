@@ -886,17 +886,16 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
   const sumberUnik = x => { const m = new Map(); [...dlist(x.sumber).map(s => s?.url), x.web, x.pimpinan?.sumber_url, x.izin?.sumber_url, x.mitra_meti?.sumber_url, x.sdm?.sumber_url, ...dlist(x.kapasitas).map(k => k?.sumber_url), ...dlist(x.potensi_bantuan).map(k => k?.sumber_url), ...dlist(x.sensor).map(k => k?.sumber_url)].forEach(u => { u = urlOk(u); if (u) m.set(u, hostDari2(u)); }); return [...m]; };
   const sumberList = sumberRapi;
   const sumberHtmlLama = x => sumberRapi(sumberUnik(x).map(a => a[0]));
-  /* SUNTING (staf saja): usulan koreksi ke POST /api/koreksi {entitas, jenis, usulan, sumber_url}; tidak mengubah data, masuk antrean kurator */
+  /* SUNTING (staf saja): membuka dialog koreksi bersama (inti/koreksi.js): nilai benar, alasan, sumber, dan dokumen */
   const stafSunting = () => ["pengurus", "kurator", "admin", "super"].includes(globalThis.JM?.saya?.peran);
   const eidDari = key => { const [j, ...r] = String(key).split(":"), id = r.join(":"), x = j === "P" ? tkArr.find(q => q.pakar_id === id) : j === "T" ? tkArr.find(q => q.id === id) : j === "L" ? lbMap.get(id) : null; return Number.isInteger(x?.eid) ? x.eid : null; };
-  const koreksiBtn = (jenis, id) => { const e = stafSunting() && eidDari({pakar: "P:", tokoh: "T:", lembaga: "L:"}[jenis] + id); return e ? `<button type="button" class="ak-ib" data-kor="${e}" title="${esc(t("dir.koreksi.sunting"))}" aria-label="${esc(t("dir.koreksi.sunting"))}">${ikon('<path d="M4 21v-4L17 4l4 4L8 21z"/>', "currentColor")}</button>` : ""; };
+  /* rekaman yang dapat dikoreksi: orang dari daftar tokoh dan organisasi dari potret (bukan entri METI Wilayah atau pakar riset) */
+  const rekamKoreksi = (jenis, id) => jenis === "lembaga" ? lbMap.get(id)?._org && lbMap.get(id) : jenis === "tokoh" ? tkArr.find(q => q.id === id) : null;
+  const koreksiBtn = (jenis, id) => stafSunting() && rekamKoreksi(jenis, id) ? `<button type="button" class="ak-ib" data-kor="${esc(jenis + ":" + id)}" title="${esc(t("dir.koreksi.sunting"))}" aria-label="${esc(t("dir.koreksi.sunting"))}">${ikon('<path d="M4 21v-4L17 4l4 4L8 21z"/>', "currentColor")}</button>` : "";
   const formKor = () => "";
   const apiJ = (u, metode, badan) => fetch(u, {method: metode || "GET", credentials: "same-origin", headers: {"x-pb": "1", ...(badan ? {"content-type": "application/json"} : {})}, body: badan ? JSON.stringify(badan) : undefined});
-  document.addEventListener("click", e => { const b = e.target.closest("[data-kor]"); if (!b) return; const w = b.closest(".ak-dkepala")?.querySelector(".ak-korw"); if (!w) return;
-    if (w.firstElementChild) { w.textContent = ""; return; }
-    w.innerHTML = `<form class="ak-kor" data-korf="${esc(b.dataset.kor)}"><label>${esc(t("dir.koreksi.jenis"))}<select data-ikon="jenis" name="jenis"><option value="ubah">${esc(t("dir.koreksi.ubah"))}</option><option value="tambah">${esc(t("dir.koreksi.tambah"))}</option></select></label><label>${esc(t("dir.koreksi.usulan"))}<textarea name="usulan" required maxlength="1000" rows="3"></textarea></label><label>${esc(t("dir.koreksi.sumber"))}<input name="sumber_url" type="url" required placeholder="https://"></label><button type="submit" class="ak-tbl">${esc(t("dir.koreksi.kirim"))}</button><span role="status"></span></form>`; w.querySelector("textarea").focus(); });
-  document.addEventListener("submit", async e => { const f = e.target.closest("[data-korf]"); if (!f) return; e.preventDefault(); const st2 = f.querySelector("[role=status]"), v = Object.fromEntries(new FormData(f)); st2.textContent = t("dir.memuat"); f.querySelector("button").disabled = true;
-    try { const r = await apiJ("/api/koreksi", "POST", {entitas: +f.dataset.korf, jenis: v.jenis, usulan: v.usulan, sumber_url: v.sumber_url}); st2.textContent = r.ok ? t("dir.koreksi.terkirim") : t("dir.galat"); if (r.ok) f.reset(); } catch (er) { st2.textContent = t("dir.galat"); } f.querySelector("button").disabled = false; });
+  document.addEventListener("click", e => { const b = e.target.closest("[data-kor]"); if (!b) return; const [jenis, ...r] = b.dataset.kor.split(":"), id = r.join(":");
+    import("/inti/koreksi.js").then(m => m.bukaKoreksi({entitas: jenis === "lembaga" ? "organisasi" : "orang", id, nama: rekamKoreksi(jenis, id)?.nama || id})); });
   const kirimKoreksi = () => {};
   /* rakitan profil dipakai dua wadah: lembar bawah (daftar) dan panel kanan (peta) */
   /* PENGURUS METI (lapis anggota): foto pengurus dari R2 potret/anggota/foto, nama dan jabatan dari catatan orang; hak cipta di tautan sumber */

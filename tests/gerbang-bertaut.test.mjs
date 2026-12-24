@@ -24,6 +24,7 @@ const POLA = /esc\([A-Za-z_.?]*(pemilik|instansi_penerbit|penerbit|provinsi|prov
 const SAPU = ["p.js", "o.js", "profil.js", "teknologi.js", "proyek.js", "regulasi.js", "pustaka.js", "kalender.js", "wilayah_profil.js"];
 // Sisa nama polos yang sengaja dibiarkan: kartu/butir yang dirinya sudah <a>/<button> (tautan bersarang dilarang) atau label bukan entitas.
 const KECUALI = new Map([
+  ["pustaka.js:esc(r.penerbit)", "penerbit ketikan penyetor dokumen, bukan entitas yang punya halaman"],
   ["proyek.js:esc(r.prov || \"-\")", "kartu proyek berupa tombol/tautan; tautan bersarang dilarang"],["profil.js:esc(prov)", "cadangan provHtml untuk nama provinsi tak dikenal (tak punya halaman)"]]);
 for (const f of SAPU) {
   test(`tanpa nama pemilik/penerbit/provinsi polos: ${f}`, () => {

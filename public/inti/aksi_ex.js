@@ -202,7 +202,9 @@ if (typeof document !== "undefined" && !window.__jmAksi) {
 }
 
 /* Kepala halaman: tombol Presentasikan + Unduh PPT untuk SEMUA exhibit halaman (dipasang sekali setelah exhibit muncul). */
-if (typeof document !== "undefined" && !window.__jmPresKh) {
+// Halaman kerja dan formulir bukan bahan paparan: tanpa tombol presentasi.
+const TANPA_SAJIAN = new Set(["pemungutan-suara", "saran", "ruang-kerja", "kotak-masuk", "setor-dokumen", "kelola-halaman", "pokja", "direktori-anggota", "buat-event", "admin"]);
+if (typeof document !== "undefined" && !window.__jmPresKh && !TANPA_SAJIAN.has(document.body?.dataset.halaman)) {
   window.__jmPresKh = true;
   let n = 0;
   const pasang = () => {

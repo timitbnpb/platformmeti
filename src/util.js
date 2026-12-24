@@ -26,6 +26,7 @@ export const KATALOG = {
   berkas_belum_ada: [404, "Berkas belum tersedia."],
   sumber_wajib: [422, "Fakta dan ikatan wajib bersumber."],
   kuota_penuh: [409, "Kuota acara sudah penuh."],
+  jatah_penuh: [409, "Ruang dokumen kelompok kerja ini sudah penuh."],
   pendaftaran_tutup: [409, "Pendaftaran acara ini tidak dibuka."],
   totp_wajib: [403, "Aktifkan masuk dua langkah di halaman profil, lalu ulangi."],
   laju_terlampaui: [429, "Terlalu sering. Coba lagi nanti."],

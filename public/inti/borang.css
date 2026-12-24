@@ -1,0 +1,63 @@
+/* Formulir dan dialog bersama (borang.js) serta daftar kartu ringkas untuk ruang kerja, pemungutan suara, saran, pengumuman. */
+dialog.jm-dlg.bo-dlg{width:min(720px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;padding:24px}
+.bo-dlg::backdrop{overflow:hidden;overscroll-behavior:contain}
+.bo-dlg .jm-form,.bo-form{display:grid;gap:16px;min-width:0}
+.bo-dlg h2{margin:0;font:700 var(--t-h2)/var(--lh-judul) var(--display);color:var(--head)}
+.bo-dlg textarea.jm-isian,.bo-form textarea.jm-isian{padding:10px 12px;min-height:110px;resize:vertical}
+.bo-ops{color:var(--ink2);font-weight:400}
+.bo-cek{min-height:var(--target);align-items:center;cursor:pointer}
+.bo-cek input,.bo-pilih input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--accent)}
+.bo-status:empty{display:none}
+.bo-batang{display:block;width:100%;height:8px;fill:var(--isi-data)}
+.bo-daftar{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.bo-butir{display:grid;gap:10px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);overflow-wrap:anywhere}
+.bo-butir :is(h3,p){margin:0}
+.bo-butir h3{font:600 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head)}
+.bo-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;color:var(--ink2);font-size:var(--t-kecil)}
+.bo-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.bo-angka{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0}
+.bo-angka>div{display:grid;gap:4px;padding:14px 16px;border-radius:var(--r-sm);background:var(--surface)}
+.bo-angka dt{color:var(--ink2);font-size:var(--t-kecil)}
+.bo-angka dd{margin:0;font:700 var(--t-h2)/var(--lh-rapat) var(--font);color:var(--head);font-variant-numeric:tabular-nums}
+.bo-saring{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:16px}
+.bo-saring .jm-pil-pilih{flex:1 1 180px}
+.bo-tanggapan{padding:12px 14px;border-radius:var(--r-sm);background:var(--surface);white-space:pre-line}
+.bo-isi{white-space:pre-line}
+/* kertas suara */
+.bo-pilih{display:grid;gap:10px;margin:0;padding:0;border:0;min-width:0}
+.bo-pilih legend{margin-bottom:10px;padding:0;font:600 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head)}
+.bo-pilih label{display:flex;align-items:flex-start;gap:12px;min-height:var(--target);padding:14px 16px;border:1px solid var(--line-ctl);border-radius:var(--r);cursor:pointer}
+.bo-pilih label:has(:checked){border-color:var(--accent);background:var(--soft-hijau)}
+.bo-pilih label span{display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.bo-pilih small{color:var(--ink2);font-size:var(--t-kecil);white-space:pre-line}
+.bo-kode{display:block;padding:14px 16px;border-radius:var(--r-sm);background:var(--surface);color:var(--head);font:600 var(--t-h3)/var(--lh-rapat) ui-monospace,monospace;overflow-wrap:anywhere;user-select:all}
+.bo-hasil{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.bo-hasil li{display:grid;gap:6px}
+.bo-hasil p{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;margin:0}
+/* linimasa */
+.bo-lini{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.bo-lini li{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:6px 16px;align-items:center}
+.bo-lini b{display:block;font-weight:600;overflow-wrap:anywhere}
+.bo-lini small{color:var(--ink2);font-size:var(--t-kecil)}
+.bo-lini-sumbu{display:flex;justify-content:space-between;margin-left:276px;color:var(--ink2);font-size:var(--t-kecil)}
+.bo-lini .bo-lewat{fill:var(--bad)}
+.bo-kolom{display:grid;grid-template-columns:minmax(0,1fr) 150px auto auto;gap:8px;align-items:center}
+@media (max-width:639px){
+  .bo-lini li{grid-template-columns:minmax(0,1fr)}.bo-lini-sumbu{margin-left:0}
+  .bo-kolom{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+}
+/* spanduk pengumuman di bawah menu */
+.pn-spanduk{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:start;width:min(1240px,calc(100% - 32px));margin:16px auto 0;padding:14px 16px;border:1px solid var(--line);border-left:4px solid var(--info);border-radius:var(--r);background:var(--card);color:var(--ink)}
+.pn-spanduk[data-tingkat=penting]{border-left-color:var(--warn)}
+.pn-spanduk[data-tingkat=mendesak]{border-left-color:var(--bad)}
+.pn-spanduk>div{display:grid;gap:4px;min-width:0;overflow-wrap:anywhere}
+.pn-spanduk p{margin:0;white-space:pre-line}
+.pn-spanduk>.jm-ik{margin-top:2px;color:var(--accent)}
+@media (max-width:639px){.pn-spanduk{grid-template-columns:auto minmax(0,1fr)}.pn-spanduk>.jm-tbl{grid-column:1/-1}}
+@media print{.pn-spanduk{display:none}}
+.bo-titik{display:grid;gap:8px;margin:0;padding-left:20px}
+.bo-penuh{grid-column:1/-1;margin:0}
+.bo-susun{display:grid;gap:20px;min-width:0}
+.bo-susun>*{min-width:0}
+@media (min-width:900px){.jm-kisi:has(>.bo-penuh){grid-template-columns:repeat(2,minmax(0,1fr))}}
+.evu-poster{display:block;max-width:100%;max-height:320px;border-radius:var(--r-sm);object-fit:contain}
