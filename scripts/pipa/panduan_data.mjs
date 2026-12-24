@@ -11,7 +11,7 @@ export const PENAFIAN = T(
   "This guide is a general summary to help you ask the right questions. It is not legal, tax or financial advice; rules and procedures change. Always check the official text and confirm with PLN, the provincial energy office or a professional adviser before deciding.");
 
 export const PANDUAN = [
-  { id: "plts-rumah", ikon: "laptop", audiens: T("Rumah tangga", "Households"),
+  { id: "plts-rumah", ikon: "beranda", audiens: T("Rumah tangga", "Households"),
     judul: T("Memasang PLTS atap di rumah", "Installing rooftop solar at home"),
     ringkas: T("Dari menghitung kebutuhan sampai pengajuan ke PLN, dengan aturan terbaru: tanpa ekspor-impor dan dengan kuota.", "From sizing to applying with PLN, under the newest rules: no export-import and with quotas."),
     durasi: T("Perkiraan: beberapa minggu sampai beberapa bulan, tergantung kuota dan antrean PLN setempat", "Estimate: a few weeks to a few months, depending on quota and local PLN queue"),
@@ -69,7 +69,7 @@ export const PANDUAN = [
     faq: [{ q: T("Siapa yang merawat setelah selesai?", "Who maintains it afterwards?"), a: T("Pelajaran dari kasus desa: sistem yang tidak punya petugas dan dana perawatan paling sering mati. Tulis penanggung jawab dalam kontrak.", "Lesson from village cases: systems with no caretaker or upkeep budget die most often. Write the owner into the contract.") }],
     sumber: [] },
 
-  { id: "plts-ibadah", ikon: "denah", audiens: T("Pesantren dan rumah ibadah", "Islamic boarding schools and places of worship"),
+  { id: "plts-ibadah", ikon: "gedung", audiens: T("Pesantren dan rumah ibadah", "Islamic boarding schools and places of worship"),
     judul: T("PLTS atap untuk pesantren dan rumah ibadah", "Rooftop solar for pesantren and places of worship"),
     ringkas: T("Atap luas dan pemakaian yang teratur; pendanaan sering dari dana sosial dan CSR, dengan pengelola yang jelas.", "Large roofs and regular use; funding often from social funds and CSR, with a clear manager."),
     durasi: T("Perkiraan: 3 sampai 9 bulan", "Estimate: 3 to 9 months"),
@@ -86,7 +86,7 @@ export const PANDUAN = [
     faq: [{ q: T("Apakah boleh memakai dana sosial?", "May social funds be used?"), a: T("Itu kebijakan pengelola dana dan pemuka agama setempat; tanyakan sebelum menyusun anggaran.", "That is for the fund managers and local religious leaders to decide; ask before drawing up a budget.") }],
     sumber: [] },
 
-  { id: "izin-ipp", ikon: "kunci", audiens: T("Pengembang pembangkit (IPP)", "Power developers (IPP)"),
+  { id: "izin-ipp", ikon: "koper", audiens: T("Pengembang pembangkit (IPP)", "Power developers (IPP)"),
     judul: T("Mengurus izin pembangkit EBT untuk dijual ke PLN (IPP)", "Permitting a renewable plant to sell to PLN (IPP)"),
     ringkas: T("Urutan umum dari lokasi, izin berusaha, lingkungan, sampai kontrak jual beli dan SLO. Rujuk halaman Izin dan kontrak serta Perizinan.", "The usual order from site to business permit, environment, power purchase agreement and SLO. See the Permits and contracts and Permitting pages."),
     durasi: T("Lama proses AMDAL ke COD dibaca dari data proyek di halaman Izin dan kontrak", "AMDAL-to-COD lead time is read from project data on the Permits and contracts page"),

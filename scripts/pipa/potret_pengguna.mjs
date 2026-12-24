@@ -88,7 +88,7 @@ export function bandingProvinsi(W = J('wilayah.json'), P = J('peluang.json'), A 
   const sumber = [
     { id: 'heesi2025', judul: 'Handbook of Energy and Economic Statistics of Indonesia 2025, Tabel 6.4.9', url: 'https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
     { id: 'statlistrik2024', judul: 'Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM (Tabel 7, 9, 22)', url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
-    { id: 'kepmen-bpp', judul: 'Kepmen ESDM 169.K/HK.02/MEM.M/2021 (BPP pembangkitan 2020), transkripsi di peluang.json', url: 'https://jdih.esdm.go.id/', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
+    { id: 'kepmen-bpp', judul: 'Kepmen ESDM 169.K/HK.02/MEM.M/2021 (BPP pembangkitan 2020), transkripsi di data peluang METI', url: 'https://jdih.esdm.go.id/', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
     { id: 'perpres112', judul: 'Perpres 112/2022 Lampiran II (faktor lokasi F)', url: 'https://peraturan.bpk.go.id/Details/225308', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
   ];
   return { lapis: 'publik', dibangun_pada: W.dibangun_pada, jumlah: baris.length, sumber, baris };

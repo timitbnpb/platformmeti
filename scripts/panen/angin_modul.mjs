@@ -30,7 +30,7 @@ export const SUMBER_BARU = [
   S('kenertec', 'Mengenal Kenertec Power System, produsen menara angin dari Indonesia yang mendunia (Ciwandan, Cilegon; ekspor lima benua; TKDN bahan sekitar 30-40 persen; pemasok menara Sidrap)', 'Warta Ekonomi', 'https://wartaekonomi.co.id/read564569/mengenal-kenertec-power-system-produsen-menara-angin-dari-indonesia-yang-mendunia', 2025),
   S('tkdn-esdm11', 'Aturan TKDN infrastruktur ketenagalistrikan: Permen ESDM 11/2024 dan Permenperin 34/2024 (PLTB hanya disebut dalam daftar EBT; tanpa ambang angka per komponen)', 'Industry.co.id', 'https://www.industry.co.id/read/135224/sah-begini-penjelasan-permenperin-no-34-tahun-2024-dan-permen-esdm-no-11-tahun-2024-terkait-aturan-tkdn-dalam-pembangunan-infrastruktur-ketenagalistrikan-plts', 2024),
   S('tl-tarif', 'PLN menangkan tarif listrik PLTB terendah sepanjang sejarah (Tanah Laut; angka 5,5 sen US$/kWh dibaca dari ringkasan pencarian, bukan dari teks penuh)', 'Warta Ekonomi', 'https://wartaekonomi.co.id/read459973/pln-menangkan-tarif-listrik-pltb-terendah-sepanjang-sejarah', 2022),
-  S('comtrade-angin', 'UN Comtrade, impor Indonesia HS 850231 (pembangkit listrik tenaga angin), lewat dagang_komponen.json', 'United Nations Statistics Division (UN Comtrade)', '/data/dagang_komponen.json', 2026, 'resmi'),
+  S('comtrade-angin', 'UN Comtrade, impor Indonesia HS 850231 (pembangkit listrik tenaga angin), lewat data dagang komponen', 'United Nations Statistics Division (UN Comtrade)', '/data/dagang_komponen.json', 2026, 'resmi'),
 ];
 
 function sumberGabung() {
@@ -179,13 +179,13 @@ export function bangun() {
     ],
     pemain,
     celah: [
-      'Persentase TKDN minimum per komponen PLTB (bilah, menara, nacelle) tidak ditemukan di sumber yang boleh dibaca; tkdn_produk.json tidak memuat produk turbin angin.',
+      'Persentase TKDN minimum per komponen PLTB (bilah, menara, nacelle) tidak ditemukan di sumber yang boleh dibaca; data TKDN produk tidak memuat produk turbin angin.',
       'Pelabuhan bongkar bilah Sidrap tidak disebut sumber; hanya jalur Tolo lewat Pelabuhan Soekarno-Hatta Makassar dan catatan modifikasi pelabuhan yang tidak dinamai.',
       'Kapasitas produksi tahunan pabrik menara Kenertec tidak disebut sumber.',
       'Pabrik bilah, nacelle, dan perakitan turbin di Indonesia tidak ditemukan.',
       'Pemenang paket lelang PLTB Sulawesi Bagian Selatan 2025 (60 MW dan 70 MW) belum ditemukan; portal pengadaan PLN berCAPTCHA tidak dibaca.',
       'Status terbaru PLTB Tanah Laut (terminasi atau financial close) belum terverifikasi; sumber yang dibaca berhenti di bayang-bayang terminasi Juli 2025.',
-      'Capex PLTB Indonesia tidak ada di biaya_bangun.json; LCOE dihitung dari capex global IRENA 2024 dan Sidrap (USD 2 juta/MW, EST), asumsi biaya modal dan opex berlabel Hipotesis.',
+      'Capex PLTB Indonesia tidak ada di katalog biaya bangun METI; LCOE dihitung dari capex global IRENA 2024 dan Sidrap (USD 2 juta/MW, EST), asumsi biaya modal dan opex berlabel Hipotesis.',
       'Tidak ada regulasi khusus lepas pantai, proyek lepas pantai, atau tarif patokan lepas pantai yang tercatat; potensi lepas pantai berbeda jauh (94,2 GW versus 277 GW).',
       'Potensi angin per kabupaten/kota dari Global Wind Atlas adalah satu titik pusat wilayah (rata-rata jendela 5x5 piksel), bukan statistik zonal; bukan studi kelayakan.',
       'Proyek terpadu memuat Tolo dua kali (pj_0005 Jeneponto, status tidak diketahui, dan Tolo GEM, beroperasi); modul tidak menjumlahkan keduanya.',

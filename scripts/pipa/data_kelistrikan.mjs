@@ -9,7 +9,7 @@ const baca = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const URL_STAT = 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf';
 export const SUMBER = [
   { id: 'stat-ketenagalistrikan-2024', judul: 'Statistik Ketenagalistrikan Tahun 2024 (Tabel 7, 22, 37, 38, 42)', penerbit: 'Direktorat Jenderal Ketenagalistrikan, Kementerian ESDM', tahun: 2024, url: URL_STAT },
-  { id: 'wilayah-json', judul: 'Penduduk dan PDRB provinsi (public/data/wilayah.json; Wikipedia id mengutip BPS)', penerbit: 'METI Network (via Wikipedia, sumber asli BPS)', tahun: 2025, url: '/data/wilayah.json' },
+  { id: 'wilayah-json', judul: 'Penduduk dan PDRB provinsi (data wilayah METI; Wikipedia id mengutip BPS)', penerbit: 'METI Network (via Wikipedia, sumber asli BPS)', tahun: 2025, url: '/data/wilayah.json' },
 ];
 export function bangun(seed, wilayah, tanggal) {
   const wp = new Map(); for (const g of seed.wilayah_pln) for (const p of g.provinsi) if (g.id !== 'batam') wp.set(p, g);

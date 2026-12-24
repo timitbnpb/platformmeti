@@ -5,7 +5,7 @@
 
 /* ---- tab ujung ke ujung, terpilih = pil hijau tua ---- */
 .rg3-tab{margin:0 0 20px}
-.rg3-tab .jm-tab{display:grid!important;grid-auto-flow:column;grid-template-columns:none!important;grid-auto-columns:minmax(0,1fr);gap:4px;padding:4px;margin-bottom:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r-pil);overflow:visible}
+html body .rg3-tab .jm-tab{display:grid!important;grid-auto-flow:column!important;grid-template-columns:none!important;grid-auto-columns:auto!important;gap:4px;padding:4px;margin-bottom:0;background:var(--card);border:1px solid var(--line);border-radius:var(--r-pil);overflow:visible}
 .rg3-tab .jm-tab>button{justify-content:center;border:0;border-radius:var(--r-pil);margin:0;padding-inline:8px;min-width:0}
 .rg3-tab .jm-tab>button[aria-selected="true"]{background:var(--brand);color:var(--on-brand)}
 .rg3-tab .jm-tab>button[aria-selected="true"]:hover{background:var(--brand)}
@@ -222,4 +222,6 @@
 /* label tab panjang membungkus di dalam tombolnya, tidak menabrak ikon tab sebelah (pemilik 9 Nov 2026) */
 @media (min-width:900px){.rg3-tab .jm-tab>button{min-height:48px;height:auto;gap:6px}.rg3-tab .jm-tab>button .jm-ik{flex:none}.rg3-tab .jm-tab>button span{min-width:0;white-space:normal;overflow-wrap:normal;text-align:left;line-height:1.15}}
 /* tab lebih dari 8: dua baris dengan lebar cukup, bukan satu baris sempit */
-@media (min-width:900px){.rg3-tab .jm-tab:has(>button:nth-child(9)){grid-auto-flow:row!important;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))!important;border-radius:var(--r-lg)}}
+@media (min-width:900px) and (max-width:1299px){.rg3-tab .jm-tab:has(>button:nth-child(9)){grid-auto-flow:row!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;border-radius:var(--r-lg)}}
+.rg3-lain{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px}
+.rg3-lain a{font-weight:600}

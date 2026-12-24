@@ -20,7 +20,7 @@
  "sumber": [
   {
    "id": "gem-coal",
-   "judul": "Global Coal Plant Tracker (unit berkolom captive), via data/strategis/pltu.json",
+   "judul": "Global Coal Plant Tracker (unit berkolom captive), via data PLTU METI",
    "penerbit": "Global Energy Monitor",
    "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/",
    "lisensi": "CC BY 4.0",
@@ -44,7 +44,7 @@
   },
   {
    "id": "kor",
-   "judul": "PPA korporat (public/data/korporat.json), pengumuman ASX Nickel Industries 9 Okt 2023",
+   "judul": "PPA korporat (data komitmen korporat), pengumuman ASX Nickel Industries 9 Okt 2023",
    "penerbit": "Nickel Industries Limited",
    "url": "https://announcements.asx.com.au/asxpdf/20231009/pdf/05vtqtfg19hgfc.pdf",
    "tingkat_bukti": "kata-pihak"

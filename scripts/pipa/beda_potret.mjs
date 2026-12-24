@@ -42,10 +42,10 @@ export function bangun(pasangan, tanggal, acuan, judul = {}) {
     const l = kumpulan(lama), k = kumpulan(kini);
     for (const kunci of new Set([...l.keys(), ...k.keys()])) {
       const b = beda(l.get(kunci) || [], k.get(kunci) || []);
-      if (b && !/^(titik_ditolak|dikeluarkan)$/.test(kunci || '')) K.push({ id: berkas.replace(/\.json$/, '') + (kunci && kunci !== 'baris' ? '.' + kunci : ''), berkas, judul: judul[berkas] ?? null, ...b });
+      if (b && !/^(titik_ditolak|dikeluarkan)$|(^|\.)(sumber|celah)$/.test(kunci || '')) K.push({ id: berkas.replace(/\.json$/, '') + (kunci && kunci !== 'baris' ? '.' + kunci : ''), berkas, judul: judul[berkas] ?? null, ...b });
     }
   }
-  K.sort((a, b) => b.baru + b.berubah + b.hilang - (a.baru + a.berubah + a.hilang) || a.id.localeCompare(b.id));
+  K.sort((a, b) => b.baru - a.baru || b.berubah + b.hilang - (a.berubah + a.hilang) || a.id.localeCompare(b.id)); // baris baru lebih berarti bagi pembaca daripada hitung ulang
   const out = { lapis: 'publik', dibangun_pada: tanggal, acuan, jumlah: K.length, kumpulan: K };
   for (let n = CONTOH; n > 0 && Buffer.byteLength(JSON.stringify(out)) >= BATAS; n -= 5) for (const x of K) x.contoh = x.contoh.slice(0, n - 5);
   return out;

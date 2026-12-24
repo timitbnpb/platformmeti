@@ -876,8 +876,8 @@
   "celah": [
    "desa_energi = [] : daftar desa program Desa Energi Berdikari (ESDM/Pertamina) dan Desa Mandiri Energi TIDAK dipanen. ebtke.esdm.go.id adalah SPA tanpa API terdokumentasi, geoportal ESDM melarang robots, dan Pertamina menerbitkan daftar lewat siaran pers tersebar; belum ada sumber tabular terbuka yang ditemukan.",
    "IDM per desa (indeks-desa.csv, ~75 ribu baris) ada di Portal Satu Data tetapi tidak diambil: yang dibutuhkan halaman provinsi cukup rekap. Skor komponen (IKS/IKE/IKL) per desa belum.",
-   "DKI Jakarta tidak ada di rekap (tidak punya desa, hanya kelurahan): 37 dari 38 provinsi wilayah.json.",
-   "Tidak ada variabel energi/listrik per desa di rekap; kaitan ke energi lewat desa_listrik.json (panen C)."
+   "DKI Jakarta tidak ada di rekap (tidak punya desa, hanya kelurahan): 37 dari 38 provinsi data wilayah METI.",
+   "Tidak ada variabel energi/listrik per desa di rekap; kaitan ke energi lewat data desa berlistrik (panen C)."
   ]
  }
 }

@@ -16,7 +16,7 @@ const VONIS = { salah: ["bad", "silang"], sebagian: ["warn", "info"], kedaluwars
 let d = null, biaya = null, izin = null, desa = null, tren = null, sel = "";
 
 const rp = (juta) => rupiah(juta * 1e6, { ringkas: true, desimal: juta >= 1000 || (juta < 100 && !Number.isInteger(juta)) ? 1 : 0 });
-const rentang = (a, b) => (Math.round(a * 10) === Math.round(b * 10) ? rp(a) : `${rp(a)} - ${rp(b)}`);
+const rentang = (a, b) => (Math.round(a * 10) === Math.round(b * 10) ? rp(a) : `${rp(a)} ${tt("sampai")} ${rp(b)}`);
 const buktiPil = (b) => (b === "hipotesis" ? hipPil() : estPil());
 const skalaBy = (id) => biaya.skala.find((x) => x.id === id);
 
@@ -31,7 +31,7 @@ const kotakChip = (jenis, arr, kunci) => (arr.length ? `<div class="pd-blok"><h4
 function biayaHtml(g) {
   if (!g.skala) return `<p>${esc(tt("biaya.tidak"))}</p>`;
   const s = skalaBy(g.skala.id), c = s?.capex_rp_juta_kw; if (!c) return `<p>${esc(tt("biaya.tidak"))}</p>`;
-  const kw = g.skala.kw, perKw = `${rentang(c.rendah, c.tinggi)} / kW`;
+  const kw = g.skala.kw, perKw = `${rentang(c.rendah, c.tinggi)} per kW`;
   let isi = g.skala.per_kw ? `<p><b>${esc(perKw)}</b> ${buktiPil(c.tingkat_bukti)}</p>`
     : `<p><b>${esc(rentang(c.rendah * kw, c.tinggi * kw))}</b> ${buktiPil(c.tingkat_bukti)}</p><p class="jm-bantu">${esc(tt("biaya.contoh", { kw: num(kw), per: perKw }))}</p>`;
   const tb = g.skala.tambah;
@@ -41,7 +41,7 @@ function biayaHtml(g) {
   }
   const ox = s.opex;
   if (ox?.persen_capex_per_tahun) isi += `<p class="jm-bantu">${esc(tt("biaya.opex", { a: num(ox.persen_capex_per_tahun.nilai), b: num(ox.ganti_inverter_persen_capex?.nilai ?? 0) }))}</p>`;
-  return isi + `<p class="jm-bantu">${esc(tt("biaya.sumber", { id: g.skala.id }))}</p>`;
+  return isi + `<p class="jm-bantu">${esc(tt("biaya.sumber"))}</p>`;
 }
 function durasiHtml(g) {
   let x = `<p>${esc(L(g.durasi))}</p>`;

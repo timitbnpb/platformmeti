@@ -154,7 +154,7 @@ export function bangun() {
     pemain,
     celah: [
       'Luas WKP (hektare) tidak tersedia: Geoportal ESDM melarang semua robot dan situs EBTKE tidak punya daftar WKP yang dapat dipanen; kolom luas ditampilkan kosong sampai ada sumber yang boleh dibaca.',
-      'Daftar WKP nasional lengkap (SK penetapan, pemegang izin) belum tersedia; basis memuat 19 WKP/PSPE kurasi (wkp.json), bukan seluruhnya.',
+      'Daftar WKP nasional lengkap (SK penetapan, pemegang izin) belum tersedia; basis memuat 19 WKP/PSPE kurasi (data wilayah kerja panas bumi), bukan seluruhnya.',
       'Pemenang lelang 2025 (3 WKP dan 7 PSPE) belum ditemukan; pemegang dibiarkan kosong.',
       'Koordinat proyek berpresisi provinsi atau titik GEM; sebaran peta bukan batas WKP.',
       'Pemasok turbin per unit hanya Toshiba yang tertaut siaran; Fuji, Mitsubishi, Ansaldo, dan Ormat terdaftar sebagai pemasok panas bumi di basis tetapi unit yang dipasoknya belum terverifikasi.',

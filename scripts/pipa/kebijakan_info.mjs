@@ -49,7 +49,7 @@ export function bangun(d) {
     asean, target, target_sumber: sumberT, realisasi: d.target.realisasi, celah: d.target.celah, kapasitas_ebt: d.target.kapasitas_ebt, jetp,
     butuh_unduhan: {
       prolegnas: { sumber: 'Daftar Prolegnas DPR RI dan situs Badan Keahlian DPR', url: 'https://www.dpr.go.id/', alasan: 'robots.txt DPR melarang perayap; status resmi Prolegnas perlu dicek dan diunduh pemilik.' },
-      kebijakan_asean: { sumber: 'Kementerian energi dan regulator tiap negara ASEAN', url: null, alasan: 'Tarif lelang dan target EBT per negara belum dipanen (kolom null di asean_energi.json); perlu dokumen tiap negara.' },
+      kebijakan_asean: { sumber: 'Kementerian energi dan regulator tiap negara ASEAN', url: null, alasan: 'Tarif lelang dan target EBT per negara belum dipanen (kolom null di data energi ASEAN); perlu dokumen tiap negara.' },
       masukan_lain: { sumber: 'Arsip internal METI', url: null, alasan: 'Hanya masukan yang sudah tampil di data publik yang dimuat; dokumen internal tidak dimuat.' },
     },
   };

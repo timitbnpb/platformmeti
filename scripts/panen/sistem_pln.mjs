@@ -98,7 +98,7 @@ export function rakit() {
       { id: 'statistik', judul: 'Statistik Ketenagalistrikan Tahun 2024 (kapasitas semua pengusaha dan produksi PLN per provinsi, dijumlah per sistem)', penerbit: 'Ditjen Ketenagalistrikan ESDM', tahun: 2024, url: st.url, tingkat_bukti: 'resmi' },
       { id: 'ruptl', judul: 'RUPTL PT PLN (Persero) 2025-2034, Bab V neraca daya skenario RE Base dan lampiran proyek EBT', penerbit: 'PT PLN (Persero); Kementerian ESDM', tahun: 2025, url: kea.sumber[0].url, tingkat_bukti: 'resmi' },
       { id: 'bpp', judul: 'Kepmen ESDM BPP penyediaan tenaga listrik PLN per sistem (nilai terakhir 2020 yang terbaca) dan BPP nasional proyeksi RUPTL Rp 1.829/kWh (2025)', penerbit: 'Kementerian ESDM; PT PLN (Persero)', tahun: 2025, url: 'https://gatrik.esdm.go.id/assets/uploads/download_index/files/daa0b-faq-ruptl-pln-2025-2034.pdf', tingkat_bukti: 'resmi' },
-      { id: 'proyek', judul: 'Daftar proyek METI (GEM, RUPTL, Wikipedia), data/proyek.json', penerbit: 'METI; Global Energy Monitor', tahun: 2026, url: '/data/proyek.json', tingkat_bukti: 'kajian' },
+      { id: 'proyek', judul: 'Daftar proyek METI (GEM, RUPTL, Wikipedia), data proyek METI', penerbit: 'METI; Global Energy Monitor', tahun: 2026, url: '/data/proyek.json', tingkat_bukti: 'kajian' },
     ],
     bpp_nasional_2025: { rp_kwh: 1829, proyeksi_2034_rp_kwh: 1775, sumber_id: 'bpp', tingkat_bukti: 'resmi' },
     interkoneksi: INTERKONEKSI,
@@ -107,7 +107,7 @@ export function rakit() {
       jumlah: baris.length, diperbarui: TANGGAL,
       celah: [
         'Susut jaringan hanya terbit nasional (transmisi + distribusi), bukan per sistem: susut_persen per sistem null.',
-        'BPP per sistem versi Kepmen terbaru tidak terbit sebagai berkas terbuka yang ditemukan; nilai terakhir yang terbaca tahun 2020 (biaya_listrik.json). BPP nasional RUPTL 2025 Rp 1.829/kWh dari FAQ RUPTL.',
+        'BPP per sistem versi Kepmen terbaru tidak terbit sebagai berkas terbuka yang ditemukan; nilai terakhir yang terbaca tahun 2020 (data biaya listrik METI). BPP nasional RUPTL 2025 Rp 1.829/kWh dari FAQ RUPTL.',
         'Beban puncak dan reserve margin per sistem hanya dari neraca daya RUPTL 2025-2034 (proyeksi, bukan realisasi); Sumbagut dan Sumbagselteng memakai satu tabel Sumatera-Bangka, jadi beban per bagian tidak dipecah.',
         'Nusa Tenggara, Maluku, dan Papua adalah himpunan sistem terpisah (isolated): beban dijumlah, reserve margin diambil nilai terendah subsistem per tahun. Proyek RUPTL yang tabelnya tanpa provinsi (termasuk seluruh Papua) tidak terhitung pada baris RUPTL.',
         'Kapasitas terpasang mencakup semua pengusaha (PLN dan non-PLN, termasuk captive) tahun 2024 dari Statistik ESDM; produksi hanya milik PLN termasuk sewa dan beli IPP.',

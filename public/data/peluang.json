@@ -32,14 +32,14 @@
   },
   {
    "id": "kepmen-bpp",
-   "judul": "Kepmen ESDM Besaran BPP Pembangkitan PT PLN (Persero): 1404 K/20/MEM/2017 (BPP 2016), 1772 K/20/MEM/2018 (BPP 2017), 55 K/20/MEM/2019 (BPP 2018), 169.K/HK.02/MEM.M/2021 (BPP 2020); transkripsi di data/peluang/bpp.json",
+   "judul": "Kepmen ESDM Besaran BPP Pembangkitan PT PLN (Persero): 1404 K/20/MEM/2017 (BPP 2016), 1772 K/20/MEM/2018 (BPP 2017), 55 K/20/MEM/2019 (BPP 2018), 169.K/HK.02/MEM.M/2021 (BPP 2020); transkripsi di data BPP METI",
    "penerbit": "Kementerian ESDM",
    "tahun": 2021,
    "url": "https://jdih.esdm.go.id/"
   },
   {
    "id": "proyek-meti",
-   "judul": "Direktori proyek EBT METI (public/data/proyek.json; sumber per proyek di berkasnya)",
+   "judul": "Direktori proyek EBT METI (data proyek METI; sumber per proyek di berkasnya)",
    "penerbit": "Jaringan METI",
    "tahun": 2026,
    "url": "https://platformmeti.timitbnpb.workers.dev/data/proyek.json"

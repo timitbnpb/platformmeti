@@ -69,8 +69,7 @@ async function mulai() {
   $("isi").innerHTML = hantuHtml(3);
   await muatSemua();
   kepala();
-  $("jawab").insertAdjacentHTML("afterend", `<p class="jm-bantu"><a href="/bioenergi?tab=pelet">${esc(t("rg3.lihat_bio"))}</a> <a href="/surya">${esc(t("sur.dari_rantai"))}</a> <a href="/angin">${esc(t("ang.dari_rantai"))}</a></p>`);
-  $("jawab").insertAdjacentHTML("afterend", `<p class="jm-bantu"><a href="/hidrogen">${esc(t("rg3.lihat_h2"))}</a></p>`);
+  $("jawab").insertAdjacentHTML("afterend", `<p class="jm-bantu rg3-lain"><span>${esc(t("rg3.lain"))}</span><a href="/surya">${esc(t("an.tek.surya"))}</a><a href="/angin">${esc(t("an.tek.bayu"))}</a><a href="/bioenergi?tab=pelet">${esc(t("an.tek.bioenergi"))}</a><a href="/hidrogen">${esc(t("an.tek.hidrogen"))}</a><a href="/baterai-ev">${esc(t("an.tek.penyimpanan"))}</a></p>`);
   bangunTab();
   const semuaKosong = TAB.length && Object.entries(D).every(([k, v]) => k === "orgAda" || v == null);
   if (semuaKosong) { $("isi").innerHTML = kosongTab("rg3.kosong_semua"); return; }

@@ -6,7 +6,7 @@
  "sumber": [
   {
    "id": "kap",
-   "judul": "IRENA, kapasitas terpasang dan pembangkitan Indonesia (diolah repo: public/data/kapasitas_tren.json)",
+   "judul": "IRENA, kapasitas terpasang dan pembangkitan Indonesia (data tren kapasitas METI)",
    "penerbit": "IRENA",
    "url": "https://www.irena.org/Data",
    "tahun": 2026,
@@ -15,7 +15,7 @@
   },
   {
    "id": "ruptl",
-   "judul": "RUPTL PT PLN (Persero) 2025-2034, lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025 (diolah repo: public/data/ruptl.json)",
+   "judul": "RUPTL PT PLN (Persero) 2025-2034, lampiran Kepmen ESDM 188.K/TL.03/MEM.L/2025 (data RUPTL METI)",
    "penerbit": "PLN, ESDM",
    "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf",
    "tahun": 2025,
@@ -998,8 +998,8 @@
  "ruptl": {
   "sumber_id": "ruptl",
   "catatan": {
-   "id": "Angka RUPTL dibaca dari ruptl.json (skenario RE Base); jadwal proyek besar sering bergeser.",
-   "en": "RUPTL figures are read from ruptl.json (RE Base scenario); schedules of large projects often slip."
+   "id": "Angka RUPTL dibaca dari data RUPTL METI (skenario RE Base); jadwal proyek besar sering bergeser.",
+   "en": "RUPTL figures are read from METI RUPTL data (RE Base scenario); schedules of large projects often slip."
   }
  },
  "biaya": {
@@ -1175,7 +1175,7 @@
   ]
  },
  "celah": [
-  "Potensi per DAS (MW per daerah aliran sungai) tidak ditemukan dalam sumber terbuka; yang tersedia: potensi per provinsi (topik hidro) dan 44 sub-DAS tempat PLTA berdiri beserta skor kerentanan air (air_energi.json), bukan potensi yang belum dibangun.",
+  "Potensi per DAS (MW per daerah aliran sungai) tidak ditemukan dalam sumber terbuka; yang tersedia: potensi per provinsi (topik hidro) dan 44 sub-DAS tempat PLTA berdiri beserta skor kerentanan air (data air dan energi), bukan potensi yang belum dibangun.",
   "Daftar lengkap bendungan PUPR yang dapat diberi PLTA beserta kapasitas per bendungan tidak ditemukan; yang ada hanya angka agregat (925 MW di 73 bendungan, 250,51 MW di 35 bendungan RUPTL) dan 10 bendungan prioritas KPBU tanpa MW, kecuali Leuwikeris 7,4 MW.",
   "Pemasok turbin dan generator per unit belum terverifikasi: Voith, Andritz, GE Vernova, Toshiba, Harbin, Dongfang, Litostroj, Gilkes, dan Cink terdaftar sebagai pemasok hidro di basis, tetapi pesanan unit untuk proyek Indonesia belum ditemukan; paket elektromekanis Upper Cisokan belum ditemukan.",
   "Jadwal COD Upper Cisokan berbeda antar sumber (2027, 2028, 2030) dan tidak ada pernyataan PLN bertanggal yang membenarkan satu tahun.",

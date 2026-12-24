@@ -449,7 +449,7 @@
   },
   {
    "id": "iati-pendanaan",
-   "judul": "Aktivitas pendanaan internasional terkait hidrogen di Indonesia (IATI via d-portal; public/data/pendanaan_internasional.json)",
+   "judul": "Aktivitas pendanaan internasional terkait hidrogen di Indonesia (IATI via d-portal; data pendanaan internasional)",
    "penerbit": "IATI, d-portal",
    "url": "https://d-portal.org/",
    "tahun": 2026,
@@ -1940,8 +1940,8 @@
  ],
  "celah": [
   {
-   "id": "Harga elektroliser (USD per kW) dan LCOH untuk lokasi Indonesia belum ada sumber resmi Indonesia; rentang di sini dari IEA (global) dan DPR (Indonesia). biaya_bangun.json masih mengosongkan sel hidrogen.",
-   "en": "No Indonesian official source for electrolyser prices (USD/kW) or site-specific LCOH; ranges here come from the IEA (global) and DPR (Indonesia). biaya_bangun.json still leaves the hydrogen cell empty."
+   "id": "Harga elektroliser (USD per kW) dan LCOH untuk lokasi Indonesia belum ada sumber resmi Indonesia; rentang di sini dari IEA (global) dan DPR (Indonesia). katalog biaya bangun METI masih mengosongkan sel hidrogen.",
+   "en": "No Indonesian official source for electrolyser prices (USD/kW) or site-specific LCOH; ranges here come from the IEA (global) and DPR (Indonesia). the METI build cost catalogue still leaves the hydrogen cell empty."
   },
   {
    "id": "Kapasitas amonia per pabrik Pupuk Kujang dan Petrokimia Gresik tidak ditemukan; angka kelompok (7 juta ton) dan pabrik lain dari tahun sumber berbeda.",
