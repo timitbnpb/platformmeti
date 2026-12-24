@@ -100,16 +100,30 @@ export async function waTanya(env, { teks, dari }, dasar) {
   return teksTanya(await tanya(env, { id: "wa" + dari.slice(0, 16) }, teks), dasar);
 }
 
+/** Pesan pengumuman untuk WhatsApp. Murni. */
+export const teksPengumuman = (x, dasar) => rangkai((x.tingkat === "info" ? "Pengumuman METI: " : x.tingkat === "penting" ? "Pengumuman penting METI: " : "Pengumuman mendesak METI: ") + x.judul, [x.isi.length > 600 ? x.isi.slice(0, 597) + "..." : x.isi], penuh(dasar, x.tautan));
+
+/** Pintu bot: tiap percobaan dihitung per koneksi SEBELUM secret dibandingkan, yang benar dikembalikan. Lewat batas, secret tidak diperiksa sama sekali. */
+async function pintuBot(req, env) {
+  if (!env.WA_RAHASIA?.trim()) throw new Galat("layanan");
+  const kunci = "ringkasan-ai:wa-gagal-" + (await ipHash(env, req).catch(() => "tanpa-ip"));
+  if ((await hak.catatLaju(env, kunci, 3600)) > BATAS_GAGAL) throw new Galat("laju_terlampaui");
+  if (!samaTetap(req.headers.get("authorization") || "", "Bearer " + env.WA_RAHASIA)) throw new Galat("belum_masuk");
+  await hak.kurangiLaju(env, kunci, 3600);
+}
+
 export const rute = {
   "POST /api/wa/tanya": async (req, env) => {
-    if (!env.WA_RAHASIA?.trim()) throw new Galat("layanan");
-    // Rute terbuka tanpa sesi: tiap percobaan dihitung per koneksi SEBELUM secret dibandingkan, yang benar dikembalikan.
-    // Lewat batas, secret tidak diperiksa sama sekali. Permintaan sah juga dibatasi per nomor di waTanya.
-    const kunci = "ringkasan-ai:wa-gagal-" + (await ipHash(env, req).catch(() => "tanpa-ip"));
-    if ((await hak.catatLaju(env, kunci, 3600)) > BATAS_GAGAL) throw new Galat("laju_terlampaui");
-    if (!samaTetap(req.headers.get("authorization") || "", "Bearer " + env.WA_RAHASIA)) throw new Galat("belum_masuk");
-    await hak.kurangiLaju(env, kunci, 3600);
+    await pintuBot(req, env);
     const b = await bacaBody(req, 2000);
     return json({ balasan: await waTanya(env, b, new URL(req.url).origin) }, 200, PRIVAT);
+  },
+  // { sejak: id terakhir yang sudah dikirim mesin }. Hanya pengumuman bertanda WhatsApp yang sedang berlaku.
+  "POST /api/wa/pengumuman": async (req, env) => {
+    await pintuBot(req, env);
+    const b = await bacaBody(req, 200);
+    if (!Number.isInteger(b.sejak) || b.sejak < 0) throw new Galat("masukan_salah", 422);
+    const dasar = new URL(req.url).origin, r = (await hak.pengumumanWa(env, b.sejak)) ?? [];
+    return json({ baris: r.map((x) => ({ id: x.id, teks: teksPengumuman(x, dasar) })) }, 200, PRIVAT);
   },
 };

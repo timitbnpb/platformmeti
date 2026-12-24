@@ -18,24 +18,29 @@ export const sidikNomor = (n, garam) => createHash("sha256").update(`${garam}|${
 
 export function klienWorker({ url, rahasia, fetch = globalThis.fetch }) {
   const asal = new URL(url).origin;
-  return async (teks, dari) => {
-    const r = await fetch(asal + "/api/wa/tanya", { method: "POST", signal: AbortSignal.timeout(30000),
-      headers: { authorization: "Bearer " + rahasia, "content-type": "application/json", origin: asal, "x-pb": "1" }, body: JSON.stringify({ teks, dari }) });
+  const minta = (jalur, badan) => fetch(asal + jalur, { method: "POST", signal: AbortSignal.timeout(30000),
+    headers: { authorization: "Bearer " + rahasia, "content-type": "application/json", origin: asal, "x-pb": "1" }, body: JSON.stringify(badan) });
+  const tanya = async (teks, dari) => {
+    const r = await minta("/api/wa/tanya", { teks, dari });
     if (r.status === 429) throw Object.assign(new Error("worker 429"), { laju: true });   // galat, supaya ringkasan Senin tidak mengirim teks ini ke pelanggan
     if (!r.ok) throw new Error("worker " + r.status);
     return (await r.json()).balasan;
   };
+  tanya.pengumuman = async (sejak) => { const r = await minta("/api/wa/pengumuman", { sejak }); if (!r.ok) throw new Error("worker " + r.status); return (await r.json()).baris; };
+  return tanya;
 }
 
 /** tanya(teks, sidik) -> balasan. jawab() mengembalikan null untuk nomor tak terdaftar (diam). */
 export function buatBot({ tanya, rumah = RUMAH, garam = "meti", log = () => {} }) {
-  const berkas = { nomor: join(rumah, "nomor.json"), langganan: join(rumah, "langganan.json") };
+  const berkas = { nomor: join(rumah, "nomor.json"), langganan: join(rumah, "langganan.json"), bisu: join(rumah, "tanpa-pengumuman.json"), umum: join(rumah, "pengumuman.json") };
   async function jawab(nomor, teks) {
     const n = normalWa(nomor), t = String(teks ?? "").trim();
     if (!t || !daftarNomor(berkas.nomor).has(n)) return null;   // dibaca tiap pesan: menambah nomor tidak perlu mulai ulang
     const lg = daftarNomor(berkas.langganan);
     if (/^\/?langganan( ringkasan)?$/i.test(t)) { tulis(berkas.langganan, [...lg.add(n)]); return "Langganan aktif: ringkasan pekan tiap Senin pagi, serta pengingat agenda dan tenggat bila ada. Ketik berhenti langganan untuk menghentikan."; }
     if (/^\/?(berhenti( langganan( ringkasan)?)?|stop)$/i.test(t)) { lg.delete(n); tulis(berkas.langganan, [...lg]); return "Langganan ringkasan dihentikan."; }
+    if (/^\/?berhenti pengumuman$/i.test(t)) { tulis(berkas.bisu, [...daftarNomor(berkas.bisu).add(n)]); return "Pengumuman tidak lagi dikirim ke nomor ini. Ketik terima pengumuman untuk menyalakannya kembali."; }
+    if (/^\/?terima pengumuman$/i.test(t)) { const b = daftarNomor(berkas.bisu); b.delete(n); tulis(berkas.bisu, [...b]); return "Pengumuman kembali dikirim ke nomor ini."; }
     if (t.length > 300) return "Pertanyaan terlalu panjang, maksimal 300 huruf.";
     try { return await tanya(t, sidikNomor(n, garam)); }
     catch (e) { log("tanya gagal", e?.message); return e?.laju ? "Terlalu banyak pertanyaan dalam satu jam. Coba lagi nanti." : "Server data belum bisa dihubungi. Coba lagi beberapa saat lagi."; }
@@ -54,5 +59,16 @@ export function buatBot({ tanya, rumah = RUMAH, garam = "meti", log = () => {} }
   }
   const kirimRingkasan = (kirim, kini = Date.now()) => siarkan(kirim, kini, "ringkasan pekan", "ringkasan", 1);   // Senin
   const kirimPengingat = (kirim, kini = Date.now()) => siarkan(kirim, kini, "pengingat hari ini", "pengingat");   // tiap hari, B68
-  return { jawab, kirimRingkasan, kirimPengingat };
+  /** Pengumuman pengelola: ke semua nomor terdaftar kecuali yang menolak. Ditandai per pengumuman sebelum dikirim supaya tidak pernah berulang. */
+  async function kirimPengumuman(kirim) {
+    let sejak = baca(berkas.umum, {}).id || 0, jumlah = 0;
+    for (const x of await tanya.pengumuman(sejak)) {
+      if (!(x.id > sejak)) continue;
+      sejak = x.id; tulis(berkas.umum, { id: sejak });
+      const bisu = daftarNomor(berkas.bisu);
+      for (const n of daftarNomor(berkas.nomor)) if (!bisu.has(n)) { try { await kirim(n, x.teks + "\n\nKetik berhenti pengumuman bila tidak ingin menerimanya."); jumlah++; } catch (e) { log("pengumuman gagal ke satu nomor", e?.message); } }
+    }
+    return jumlah;
+  }
+  return { jawab, kirimRingkasan, kirimPengingat, kirimPengumuman };
 }

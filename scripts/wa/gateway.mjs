@@ -45,5 +45,6 @@ setInterval(() => {
   if (!tersambung) return;
   const kirim = async (n, teks) => { await jeda(); await sock.sendMessage(n + "@s.whatsapp.net", { text: teks }); };
   bot.kirimRingkasan(kirim).catch((e) => log("ringkasan gagal", e.message));
+  bot.kirimPengumuman(kirim).catch((e) => log("pengumuman gagal", e.message));
   bot.kirimPengingat(kirim).catch((e) => log("pengingat gagal", e.message));
 }, 15 * 60 * 1000);
