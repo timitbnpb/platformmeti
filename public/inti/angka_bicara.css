@@ -7,8 +7,8 @@
 .abc-kartu{display:grid;gap:8px;align-content:start;min-width:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
 .abc-jenis{justify-self:start;padding:2px 10px;border-radius:var(--r-pil);background:var(--surface);color:var(--ink2);font:600 var(--t-kecil)/var(--lh-rapat) var(--font)}
 .abc-titik{display:flex;flex-wrap:wrap;gap:4px;max-width:calc(10*var(--tk) + 9*4px)}
-.abc-titik i{display:block;width:var(--tk);height:var(--tk);border-radius:50%;background:var(--line-ctl)}
-.abc-titik i.on{background:var(--accent)}
+.abc-titik i{display:block;width:var(--tk);height:var(--tk);border-radius:50%;border:2px solid var(--line-ctl)}
+.abc-titik i.on{border-color:var(--accent);background:var(--accent)}
 .abc-titik-besar{--tk:18px}.abc-titik-sedang{--tk:14px}.abc-titik-kecil{--tk:8px;gap:3px;max-width:calc(10*var(--tk) + 9*3px)}
 .abc-kalimat{margin:0;font:400 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--head);text-wrap:pretty}
 .abc-kalimat b{font-weight:700;color:var(--accent)}

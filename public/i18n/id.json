@@ -24273,12 +24273,6 @@
  "tk.kt.rinci": "proyek di daftar rinci",
  "ivh.tab.jalur": "Jalur masuk",
  "cer.nav": "Cerita data",
- "bc.grup": "Tampilan baca",
- "bc.kontras": "Kontras tinggi",
- "bc.huruf": "Ukuran huruf",
- "bc.h0": "Huruf biasa",
- "bc.h1": "Huruf besar",
- "bc.h2": "Huruf sangat besar",
  "ap.daftar_rinci": "di daftar rinci",
  "ap.satuan_proyek": "proyek",
  "ap.status.j": "{tek} terbanyak: {n} proyek, {k} konstruksi dan {o} beroperasi",
@@ -27122,5 +27116,6 @@
  "inp.g.judul": "Tahap inovasi per bidang",
  "inp.g.ket": "{n} inovasi dari {p} perusahaan yang dipilih METI. Jumlahnya tidak mewakili seluruh industri.",
  "inp.dalam": "Buka inovasi buatan Indonesia",
- "ps.h.gangguan": "Gangguan layanan"
+ "ps.h.gangguan": "Gangguan layanan",
+ "reg.tampil.grup": "Bentuk tampilan"
 }

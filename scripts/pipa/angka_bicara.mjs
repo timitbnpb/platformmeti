@@ -34,6 +34,23 @@ function bobot(baris, nilai, cocok) {
 }
 const persen = (n, d) => Math.round((n / d) * 100);
 
+const TEK_ZH = { 'biomass and waste': '生物质和垃圾', 'energy storage': '储能', solar: '太阳能', wind: '风能', hydro: '水电', geothermal: '地热', bioenergy: '生物能源', nuclear: '核能' };
+/** Kalimat Inggris -> Mandarin. Kunci pola: provinsi <P>, teknologi <T>, angka #; di pola zh "#2" berarti angka kedua, "#" berikutnya berurutan. */
+export function zhKan(en, pola, provinsi) {
+  if (!en) return en;
+  const rp = new RegExp(`\\b(?:${Object.keys(provinsi).sort((a, b) => b.length - a.length).join('|')})\\b`, 'g');
+  const rt = new RegExp(`\\b(?:${Object.keys(TEK_ZH).join('|')})\\b`, 'gi');
+  const hasil = [];
+  for (const kal of en.split(/(?<=\.)\s+(?=[A-Z0-9])/)) {
+    const P = [], T = [], N = [];
+    const kunci = kal.replace(rp, (m) => (P.push(provinsi[m]), '<P>')).replace(rt, (m) => (T.push(TEK_ZH[m.toLowerCase()]), '<T>')).replace(/\d+(?:[.,]\d+)*/g, (m) => (N.push(m), '#'));
+    if (!Object.hasOwn(pola, kunci)) return null;
+    let i = 0, j = 0, n = 0;
+    hasil.push(pola[kunci].replace(/<P>/g, () => P[i++]).replace(/<T>/g, () => T[j++] ?? T[0]).replace(/#/g, () => N[n++]));
+  }
+  return hasil.join('');
+}
+
 export function bangun(tanggal) {
   const baca = (f) => {
     const d = JSON.parse(fs.readFileSync(path.join(AKAR, 'public/data', f + '.json'), 'utf8'));
@@ -990,6 +1007,9 @@ export function bangun(tanggal) {
     ['Penyebut: sumber dana di halaman belajar dari Uruguay. Kesiapan adalah penilaian penyusun, bukan pernyataan pemberi dana.', 'Denominator: funding sources on the learning from Uruguay page. Readiness is the authors\' judgement, not a statement by the funders.']);
 
   butir.sort((a, b) => a.id.localeCompare(b.id, 'en'));
+  // Mandarin: per kalimat, dari pola kalimat Inggris (data/angka_bicara_zh.json). Pola yang belum ada = tanpa zh, layar memakai en.
+  const { pola, provinsi } = JSON.parse(fs.readFileSync(path.join(AKAR, 'data/angka_bicara_zh.json'), 'utf8'));
+  for (const b of butir) for (const k of ['kalimat', 'arti', 'metode']) { const z = zhKan(b[k].en, pola, provinsi); if (z !== null) b[k].zh = z; }
   return { lapis: 'publik', dibangun_pada: tanggal, butir, rasio };
 }
 

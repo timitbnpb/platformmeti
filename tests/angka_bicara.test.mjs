@@ -28,6 +28,14 @@ test('tiap butir: pecahan sah, id unik, penanda {p}, halaman di peta situs, teks
     for (const a of b.asal) assert.ok(fs.existsSync(new URL(`../public/data/${a}`, import.meta.url)), a);
   }
 });
+test('Mandarin: tiap butir punya zh; pecahan {p} dan angka sama dengan en', () => {
+  const angkaSaja = (t) => (t.match(/\d+(?:[.,]\d+)*/g) ?? []).sort();
+  for (const b of d.butir) for (const k of ['kalimat', 'arti', 'metode']) {
+    assert.ok(typeof b[k].zh === 'string' && (b[k].zh || !b[k].en), `${b.id}: ${k} tanpa zh (tambah pola di data/angka_bicara_zh.json)`);
+    assert.deepEqual(angkaSaja(b[k].zh), angkaSaja(b[k].en), `${b.id}: ${k}`);
+    assert.equal(b[k].zh.split('{p}').length, b[k].en.split('{p}').length, b.id);
+  }
+});
 test('tiap provinsi punya 3 sampai 6 butir', () => {
   for (const p of baca('peluang').baris) {
     const n = d.butir.filter((b) => b.prov === p.kode).length;

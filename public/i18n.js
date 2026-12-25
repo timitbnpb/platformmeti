@@ -161,6 +161,14 @@ export async function mulaiBahasa(akunBahasa) {
   return b;
 }
 
+/** Tombol bahasa di layar: ganti, lalu muat ulang supaya bagian yang dirender sekali (subnav, remah, kartu) tidak tertinggal di bahasa lama.
+    Bila ada isian yang belum disimpan, halaman tidak dimuat ulang. */
+export async function pindahBahasa(b, o) {
+  await gantiBahasa(b, o);
+  const kotor = [...document.querySelectorAll("main :is(input,textarea):not([type=search],[type=hidden],[type=checkbox],[type=radio])")].some((x) => x.value !== x.defaultValue);
+  if (!kotor) location.reload();
+}
+
 /** Ganti bahasa dari tombol ID/ZH/EN: simpan, rapikan ?lang=, terapkan, kabari halaman. */
 export async function gantiBahasa(b, { masuk = false } = {}) {
   if (!BAHASA.includes(b)) return;
@@ -177,6 +185,6 @@ export async function gantiBahasa(b, { masuk = false } = {}) {
   document.dispatchEvent(new CustomEvent("jm:bahasa", { detail: b }));
   // ponytail: akun.bahasa di D1 ber-CHECK ('id','en') dan tanpa migrasi; zh hanya di localStorage. Naikkan lewat migrasi bila zh perlu ikut akun.
   if (masuk && b !== "zh") {
-    fetch("/api/saya", { method: "PATCH", credentials: "same-origin", headers: { "x-pb": "1", "content-type": "application/json" }, body: JSON.stringify({ bahasa: b }) }).catch(() => {});
+    fetch("/api/saya", { method: "PATCH", credentials: "same-origin", headers: { "x-pb": "1", "content-type": "application/json" }, body: JSON.stringify({ bahasa: b }), keepalive: true }).catch(() => {});
   }
 }
