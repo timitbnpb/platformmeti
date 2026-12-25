@@ -874,5 +874,9 @@
  "topik/dasar-transisi-berkeadilan.json": {
   "id": "Dasar transisi berkeadilan",
   "en": "Basics of just transition"
+ },
+ "inovasi_depan.json": {
+  "id": "Inovasi ke depan untuk energi terbarukan",
+  "en": "Innovation ahead for renewables"
  }
 }

@@ -1,0 +1,51 @@
+/* Inovasi ke depan (/teknologi). Warna kelompok = --data1..6; panel rincian memakai .ar-panel dari arah.css. */
+.iv-k-0 { --w: var(--data1); } .iv-k-1 { --w: var(--data2); } .iv-k-2 { --w: var(--data3); }
+.iv-k-3 { --w: var(--data4); } .iv-k-4 { --w: var(--data5); } .iv-k-5 { --w: var(--data6); }
+.iv-ubin, .iv-legenda, .iv-biaya { list-style: none; margin: 0; padding: 0; }
+.iv-ubin { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+.iv-ubin li { border: 1px solid var(--line); border-radius: var(--r); padding: 12px 14px; display: grid; gap: 4px; align-content: start; }
+.iv-ubin b { font-size: var(--t-angka); line-height: 1; color: var(--head); }
+.iv-sorot { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 12px; margin-top: 16px; }
+.iv-sorot article { border: 1px solid var(--line); border-radius: var(--r); padding: 14px; display: flex; flex-direction: column; gap: 10px; min-width: 0; overflow-wrap: anywhere; }
+.iv-sorot h3, .iv-sorot p { margin: 0; }
+.iv-sorot .iv-aksi { margin-top: auto; }
+.iv-bantu, .iv-beban { border-inline-start: 4px solid var(--ok); padding-inline-start: 10px; }
+.iv-beban { border-color: var(--warn); }
+.iv-bantu h4, .iv-beban h4 { margin: 0 0 4px; }
+.iv-bantu ul, .iv-beban ul { margin: 0; padding-inline-start: 18px; display: grid; gap: 8px; }
+.iv-aksi { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.iv-legenda { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 12px; }
+.iv-legenda li, .iv-b { display: flex; align-items: center; gap: 8px; }
+.iv-legenda li::before, .iv-b::before { content: ""; flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--w); }
+.iv-b { font: inherit; color: var(--ink); background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; min-height: 36px; cursor: pointer; text-align: start; overflow-wrap: anywhere; }
+.iv-b:hover, .iv-b:focus-visible { border-color: var(--w); background: var(--surface); }
+.iv-peta { display: grid; grid-template-columns: max-content repeat(3, minmax(0, 1fr)); grid-template-rows: repeat(6, auto); column-gap: 8px; }
+.iv-kol { display: grid; grid-row: span 6; grid-template-rows: subgrid; }
+.iv-kol h3 { margin: 0; padding: 6px 0; font-size: var(--t-body); text-align: center; border-bottom: 2px solid var(--line); }
+.iv-sel, .iv-sumbu > span + span { border-bottom: 1px solid var(--line); padding: 8px 0; min-height: 52px; }
+.iv-sel { display: flex; flex-wrap: wrap; gap: 6px; align-content: center; justify-content: center; }
+.iv-sumbu > span { align-self: stretch; display: flex; align-items: center; padding-inline-end: 8px; font-weight: 600; white-space: nowrap; }
+.iv-skor { display: none; }
+.iv-waktu { display: grid; gap: 6px; }
+.iv-baris { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr) 9em; gap: 10px; align-items: center; }
+.iv-th { display: flex; justify-content: space-between; font-size: var(--t-kecil); color: var(--ink2); }
+.iv-trek { display: block; position: relative; height: 12px; border-radius: 6px; background: var(--surface); box-shadow: inset 0 0 0 1px var(--line); }
+.iv-trek i { position: absolute; inset-block: 0; left: 0; border-radius: 6px; background: var(--w); }
+.iv-rentang { font-size: var(--t-kecil); color: var(--ink2); }
+.iv-biaya { display: grid; gap: 12px; }
+.iv-panel { width: min(680px, calc(100vw - 24px)); }
+.iv-panel .ar-isi ul { padding-inline-start: 18px; }
+.iv-panel .ar-isi .iv-biaya { padding: 0; }
+.iv-panel h4 { padding-top: 8px; border-top: 1px solid var(--line); }
+.iv-panel .iv-bantu h4, .iv-panel .iv-beban h4 { border: 0; padding: 0; }
+@media (max-width: 760px) {
+  .iv-peta { display: flex; flex-direction: column; gap: 16px; }
+  .iv-kol { display: flex; flex-direction: column; }
+  .iv-kol.iv-sumbu, .iv-sel.iv-nol { display: none; }
+  .iv-t-pasar { order: 1; } .iv-t-awal_pasar { order: 2; } .iv-t-uji { order: 3; }
+  .iv-kol h3 { text-align: start; }
+  .iv-sel { flex-flow: column nowrap; align-items: stretch; }
+  .iv-skor { display: block; font-size: var(--t-kecil); font-weight: 600; color: var(--ink2); }
+  .iv-baris { grid-template-columns: minmax(0, 1fr); gap: 4px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
+  .iv-kepala { display: none; }
+}
