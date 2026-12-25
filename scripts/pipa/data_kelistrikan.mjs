@@ -4,6 +4,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { pasang, bacaPelengkap } from './pelengkap.mjs';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const baca = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const URL_STAT = 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf';
@@ -26,12 +27,15 @@ export function bangun(seed, wilayah, tanggal) {
       penjualan_pln_gwh: penjualan, pelanggan_pln: tunggal ? g.pelanggan : null,
       penduduk, penduduk_tahun: w?.identitas?.penduduk_tahun ?? null, pdrb_triliun_rp: w?.identitas?.pdrb?.triliun ?? null, pdrb_tahun: w?.identitas?.pdrb?.tahun ?? null,
       kapasitas_terpasang_mw: w?.listrik?.kapasitas_jenis_mw?.total ?? null, kapasitas_tahun: w?.listrik?.kapasitas_jenis_mw?.tahun ?? null,
-      konsumsi_per_kapita_kwh_est: penjualan && penduduk ? Math.round((penjualan * 1e6) / penduduk) : null,
+      konsumsi_per_kapita_kwh_est: null,
       sumber: { rasio_elektrifikasi: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: seed.halaman.rasio }, penjualan_pelanggan: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: seed.halaman.penjualan + '; ' + seed.halaman.pelanggan }, penduduk_pdrb: { sumber_id: 'wilayah-json', tahun: 2025 }, kapasitas: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: 'Tabel 22 hlm 22' } },
       penerangan_bps: w?.penerangan ? { pln: w.penerangan.pln, non_pln: w.penerangan.non_pln, tanpa: w.penerangan.tanpa, tahun: w.penerangan.tahun, url: w.penerangan.url } : null,
       tingkat_bukti: 'resmi',
     };
   });
+  // Penjualan provinsi di wilayah PLN gabungan datang dari pelengkap (BPS), jadi konsumsi dihitung sesudahnya.
+  for (const x of bacaPelengkap('kelistrikan.json')) pasang({ baris: baris.map((b) => Object.assign(b, { id: b.kode })) }, x);
+  for (const b of baris) { delete b.id; if (b.penjualan_pln_gwh && b.penduduk) b.konsumsi_per_kapita_kwh_est = Math.round((b.penjualan_pln_gwh * 1e6) / b.penduduk); }
   return {
     meta: {
       diperbarui: tanggal, tahun_data: seed.tahun, jumlah: baris.length,
@@ -39,8 +43,8 @@ export function bangun(seed, wilayah, tanggal) {
       wilayah_pln: seed.wilayah_pln,
       rumus: { konsumsi_per_kapita_kwh_est: 'penjualan_pln_gwh x 1.000.000 / penduduk (EST; penjualan PLN 2024, penduduk 2025; tanpa listrik non-PLN)' },
       celah: [
-        'Penjualan (GWh) dan pelanggan hanya terbit per wilayah PLN (Tabel 37 dan 42), sebagian gabungan beberapa provinsi; provinsi di wilayah gabungan bernilai null dan merujuk wilayah PLN-nya. Jumlah pelanggan dan penjualan tahun 2024 saja.',
-        'Konsumsi per kapita resmi hanya nasional (1.411 kWh, 2024); angka provinsi di sini EST dari penjualan PLN per penduduk, hanya untuk wilayah PLN satu provinsi, dan lebih rendah dari konsumsi sebenarnya (tanpa non-PLN).',
+        'Buku ESDM (Tabel 37 dan 42) menerbitkan penjualan dan pelanggan per wilayah PLN, sebagian gabungan beberapa provinsi; angka per provinsi di wilayah gabungan diambil dari tabel BPS. Kalimantan Timur, Kalimantan Utara, Maluku, Maluku Utara, Papua, dan pemekarannya belum punya angka penjualan sendiri. Tahun 2024 saja.',
+        'Konsumsi per kapita resmi hanya nasional (1.411 kWh, 2024); angka provinsi di sini EST dari penjualan PLN per penduduk, hanya untuk provinsi yang angka penjualannya terbit sendiri, dan lebih rendah dari konsumsi sebenarnya (tanpa non-PLN).',
         'Penduduk dan PDRB 2025 dari tabel BPS; penduduk adalah jumlah enam kolom generasi pada tabel BPS 2025.',
         'Rasio elektrifikasi PLN Batam termasuk Kepulauan Riau; Kepulauan Riau digabung dengan Riau pada wilayah PLN.',
       ],

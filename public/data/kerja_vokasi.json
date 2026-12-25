@@ -110,6 +110,39 @@
    "tanggal_periksa": "2026-12-25",
    "lulusan_per_tahun": null,
    "tingkat_bukti": "resmi"
+  },
+  {
+   "nama": "S1 Renewable Energy Engineering",
+   "kampus": "Universitas Prasetiya Mulya",
+   "jenis": "perguruan-tinggi",
+   "provinsi": "36",
+   "sumber_url": "https://www.prasetiyamulya.ac.id/en/undergraduate-programs/s1-renewable-energy-engineering/",
+   "catatan": "Kampus BSD",
+   "tanggal_periksa": "2026-12-25",
+   "lulusan_per_tahun": null,
+   "tingkat_bukti": "resmi"
+  },
+  {
+   "nama": "S1 Teknik Sistem Energi",
+   "kampus": "Institut Teknologi PLN",
+   "jenis": "perguruan-tinggi",
+   "provinsi": "31",
+   "sumber_url": "https://infopmb.itpln.ac.id/s1-teknik-sistem-energi/",
+   "catatan": "Ketenagalistrikan dan energi terbarukan",
+   "tanggal_periksa": "2026-12-25",
+   "lulusan_per_tahun": null,
+   "tingkat_bukti": "resmi"
+  },
+  {
+   "nama": "Magister Teknik Energi Terbarukan",
+   "kampus": "Universitas Malikussaleh",
+   "jenis": "perguruan-tinggi",
+   "provinsi": "11",
+   "sumber_url": "https://news.unimal.ac.id/index/cetakberita/98",
+   "catatan": "",
+   "tanggal_periksa": "2026-12-25",
+   "lulusan_per_tahun": null,
+   "tingkat_bukti": "resmi"
   }
  ],
  "lsp": [
@@ -142,7 +175,7 @@
   {
    "nama": "Balai Pelatihan Vokasi dan Produktivitas (BPVP) Lombok Timur",
    "jenis": "LSP Pihak Kedua",
-   "provinsi": "",
+   "provinsi": "52",
    "skema_ebt": [
     "Operator Pengoperasian Dan Pemeliharaan Pembangkit Listrik Tenaga Mikro Hidro",
     "TEKNISI PEMBANGKIT LISTRIK TENAGA SURYA (PLTS)"
@@ -155,7 +188,7 @@
   {
    "nama": "BBPPMPV Bidang Mesin dan Teknik Industri",
    "jenis": "LSP Pihak Kedua",
-   "provinsi": "",
+   "provinsi": "32",
    "skema_ebt": [
     "SKEMA SERTIFIKASI OKUPASI  PELAKSANA KELISTRIKAN PEMASANGAN DAN PEMBANGUNAN PEMBANGKIT LISTRIK TENAGA SURYA (PLTS)",
     "SKEMA SERTIFIKASI OKUPASI  PELAKSANA PEMASANGAN DAN PEMBANGUNAN TURBIN, GENERATOR, DAN TRANSMISI MEKANIK PEMBANGKIT LISTRIK TENAGA MIKRO HIDRO (PLTMH)",
@@ -169,7 +202,7 @@
   {
    "nama": "BBPVP Serang",
    "jenis": "LSP Pihak Kedua",
-   "provinsi": "",
+   "provinsi": "36",
    "skema_ebt": [
     "PEMASANGAN PEMBANGKIT LISTRIK TENAGA SURYA OFF GRID",
     "Skema Sertifikasi Klaster Pemasangan Pembangkit Listrik Tenaga Surya On Grid"
@@ -195,7 +228,7 @@
   {
    "nama": "EBTKE Indonesia",
    "jenis": "LSP Pihak Ketiga",
-   "provinsi": "",
+   "provinsi": "32",
    "skema_ebt": [
     "Ahli Geofisika Panas Bumi",
     "Ahli Geokimia Panas Bumi",
@@ -294,7 +327,7 @@
   {
    "nama": "Energi Terbarukan",
    "jenis": "LSP Pihak Ketiga",
-   "provinsi": "",
+   "provinsi": "32",
    "skema_ebt": [
     "Drafter Perencanaan Pembangkit Listrik Tenaga Mikro Hidro (PLTMH)",
     "Engineer Elektrik Perencanaan Pembangkit Listrik Tenaga Mikro Hidro (PLTMH)",
@@ -410,7 +443,7 @@
   {
    "nama": "LSP PAMA",
    "jenis": "LSP Pihak Kedua",
-   "provinsi": "",
+   "provinsi": "31",
    "skema_ebt": [
     "Skema Sertifikasi Okupasi Manajer Energi"
    ],
@@ -422,7 +455,7 @@
   {
    "nama": "LSP POLITEKNIK ATI PADANG",
    "jenis": "LSP Pihak Kesatu",
-   "provinsi": "",
+   "provinsi": "13",
    "skema_ebt": [
     "Pengawasan Unit Produksi Biogas dari Limbah Biomassa"
    ],
@@ -459,7 +492,7 @@
   {
    "nama": "Politeknik Negeri Jember",
    "jenis": "LSP Pihak Kesatu",
-   "provinsi": "",
+   "provinsi": "35",
    "skema_ebt": [
     "Supervisor Pembangunan dan Pemasangan Pembangkit Listrik Tenaga Surya (PLTS)"
    ],
@@ -471,7 +504,7 @@
   {
    "nama": "Politeknik Negeri Ujung Pandang",
    "jenis": "LSP Pihak Kesatu",
-   "provinsi": "",
+   "provinsi": "73",
    "skema_ebt": [
     "Inspektur Madya Pemeriksaan dan Pengujian Pembangkit Listrik Tenaga Mikro Hidro (PLTMH)",
     "Inspektur Madya Pemeriksaan dan Pengujian Pembangkit Listrik Tenaga Surya (PLTS)",
@@ -499,7 +532,7 @@
   {
    "nama": "Universitas Mataram",
    "jenis": "LSP Pihak Kesatu",
-   "provinsi": "",
+   "provinsi": "52",
    "skema_ebt": [
     "ENGINEER PERENCANAAN PEMBANGKIT LISTRIK TENAGA SURYA (PLTS)  ON-GRID"
    ],
@@ -509,7 +542,56 @@
    "tingkat_bukti": "resmi"
   }
  ],
- "smk": [],
+ "smk": [
+  {
+   "sekolah": "SMK Negeri 2 Sukorejo",
+   "provinsi": "35",
+   "nama": "Teknik Energi Surya, Hidro, dan Angin",
+   "sumber_url": "https://smknegeri2sukorejo.sch.id/?page_id=306",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "resmi"
+  },
+  {
+   "sekolah": "SMK Negeri 1 Wonosari (Malang)",
+   "provinsi": "35",
+   "nama": "Teknik Energi Surya, Hidro, dan Angin",
+   "sumber_url": "https://smknegeri1wonosari.sch.id/courses/tesha/",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "resmi"
+  },
+  {
+   "sekolah": "SMK Negeri 5 Bojonegoro",
+   "provinsi": "35",
+   "nama": "Teknik Energi Terbarukan",
+   "sumber_url": "https://smkn5bojonegoro.sch.id/teknik-energi-terbarukan/",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "resmi"
+  },
+  {
+   "sekolah": "SMK Negeri 3 Mataram",
+   "provinsi": "52",
+   "nama": "Teknik Energi Terbarukan",
+   "sumber_url": "https://www.smkn3mataram.sch.id/detail/ukk-teknik-energi-terbarukan-menguji-3-kompetensi",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "resmi"
+  },
+  {
+   "sekolah": "SMK Negeri 2 Ende",
+   "provinsi": "53",
+   "nama": "Teknik Energi Surya, Hidro, dan Angin",
+   "sumber_url": "https://smkn2-ende.sch.id/kompetensi-keahlian/",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "resmi"
+  },
+  {
+   "sekolah": "SMK Negeri 2 Banjarbaru",
+   "provinsi": "63",
+   "nama": "Teknik Energi Terbarukan",
+   "sumber_url": "https://smkn2banjarbaru.sch.id/skendabjb/jurusan/detail?id=4",
+   "tanggal_periksa": "2026-12-25",
+   "tingkat_bukti": "resmi"
+  }
+ ],
  "sumber": [
   {
    "id": "esdm-d4",
@@ -525,11 +607,10 @@
   }
  ],
  "meta": {
-  "catatan": "Titik pasokan = prodi tercatat + LSP aktif bersekema EBT per provinsi. Bukan jumlah lulusan; jumlah lulusan tidak diterbitkan di sumber yang dipakai . Daftar prodi adalah kurasi, bukan sensus lengkap.",
+  "catatan": "Titik pasokan = prodi tercatat + SMK tercatat + LSP aktif bersekema EBT per provinsi. Bukan jumlah lulusan; jumlah lulusan tidak diterbitkan di sumber yang dipakai . Daftar prodi adalah kurasi, bukan sensus lengkap.",
   "celah": [
    "Data PDDikti belum tersedia sebagai data terbuka. Daftar prodi lengkap dan jumlah lulusan menunggu data terbuka resmi atau izin tertulis.",
-   "SMK program keahlian energi terbarukan: Dapodik dan referensi Kemdikbud tidak terjangkau/tanpa sumber publik terstruktur; belum ada baris.",
-   "10 LSP tanpa provinsi terbaca dari alamat badan."
+   "Daftar SMK berasal dari halaman sekolah yang ditemukan, bukan seluruh Dapodik."
   ]
  }
 }

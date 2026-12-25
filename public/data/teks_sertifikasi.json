@@ -32,6 +32,7 @@
   "sumber": "Sumber",
   "kosong": "Belum ada data",
   "lsp": "Daftar LSP untuk sertifikat kompetensi kerja energi terbarukan",
+  "f.lsp": "LSP berlisensi BNSP",
   "f.dokumen": "Dokumen persyaratan"
  },
  "en": {
@@ -67,6 +68,7 @@
   "sumber": "Source",
   "kosong": "No data yet",
   "lsp": "Certification bodies for renewable energy job competencies",
+  "f.lsp": "BNSP-licensed certification bodies",
   "f.dokumen": "Required documents"
  }
 }

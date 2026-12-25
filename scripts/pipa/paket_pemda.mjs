@@ -34,6 +34,14 @@ export function skor(komponen) {
 }
 export const tingkat = (s) => (s == null ? null : s >= AMBANG.siap ? 'siap' : s >= AMBANG.berkembang ? 'berkembang' : 'awal');
 
+// Dinas energi provinsi yang belum ada di direktori organisasi; alamat situs resmi yang terbuka saat diperiksa.
+const DINAS = Object.entries({
+  '12': ['Dinas Perindustrian, Perdagangan, Energi dan Sumber Daya Mineral Provinsi Sumatera Utara', 'Medan', 'https://disperindagesdm.sumutprov.go.id/'],
+  '31': ['Dinas Tenaga Kerja, Transmigrasi dan Energi Provinsi DKI Jakarta', 'Jakarta', 'https://dtkte.jakarta.go.id/'],
+  '34': ['Dinas Pekerjaan Umum, Perumahan dan Energi Sumber Daya Mineral DI Yogyakarta', 'Yogyakarta', 'https://dpupesdm.jogjaprov.go.id/'],
+  '52': ['Dinas Energi dan Sumber Daya Mineral Provinsi Nusa Tenggara Barat', 'Mataram', 'https://desdm.ntbprov.go.id/'],
+}).map(([k, [nama, kota, situs]]) => [k, { nama, kota, situs, diperiksa: '2026-12-25' }]);
+
 const kodeInstansi = (nama) => kodeProv(String(nama || '').replace(/^Pemerintah Provinsi\s+/i, '').replace(/Daerah Khusus Ibukota Jakarta/i, 'DKI Jakarta').replace(/^Daerah Istimewa Yogyakarta$/i, 'DI Yogyakarta').replace(/^Bangka Belitung$/i, 'Kepulauan Bangka Belitung'));
 const bulatDua = (x) => (x == null ? null : Math.round(x * 100) / 100);
 
@@ -69,6 +77,7 @@ export function bangun(d) {
     if (!k || !/^https?:/.test(o.situs || '')) continue;
     tambah(kn, k, (a) => { (a.daftar ||= []).push({ nama: o.nama, kota: o.lokasi?.kota || null, situs: o.situs, diperiksa: o.diperiksa || o.sumber?.[0]?.tanggal || null }); });
   }
+  for (const [k, x] of DINAS) if (!kn.has(k)) kn.set(k, { daftar: [x] });
   const baris = prov.map((p) => {
     const r = rued.get(p.kode), rr = rawRued.get(p.kode), l = lis.get(p.kode), dl = desa.get(p.kode), im = idm.get(p.kode), s = sur.get(p.kode), pj = pr.get(p.kode) || {}, a = am.get(p.kode) || {}, pe = pd.get(p.kode) || {};
     const w = d.emisi[p.kode];
