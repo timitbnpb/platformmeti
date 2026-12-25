@@ -1622,27 +1622,27 @@
       ],
       [
        "2029",
-       532.3
+       535.6
       ],
       [
        "2030",
-       532.3
+       535.6
       ],
       [
        "2031",
-       532.3
+       535.6
       ],
       [
        "2032",
-       532.3
+       535.6
       ],
       [
        "2033",
-       532.3
+       535.6
       ],
       [
        "2034",
-       532.3
+       535.6
       ]
      ]
     }
@@ -2103,8 +2103,8 @@
      "provinsi": "Nusa Tenggara Timur",
      "kode": "53",
      "u": "/wilayah?prov=53",
-     "proyek": 0,
-     "mw": 0,
+     "proyek": 1,
+     "mw": 3,
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 10188,
@@ -3516,6 +3516,20 @@
      "id_organisasi": null,
      "uo": null,
      "bukti": "kajian"
+    },
+    {
+     "nama": "PLTB+BESS Maubesi",
+     "id": "pj_0319",
+     "u": "/p/pj_0319",
+     "prov": "Nusa Tenggara Timur",
+     "kode": "53",
+     "mw": 3.3,
+     "status": "rencana",
+     "cod": 2029,
+     "pemilik": "-",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
     }
    ],
    "catatan": {
@@ -5619,8 +5633,8 @@
       "en": "METI calculation 2030 (EST)"
      },
      "target": {
-      "id": "Sekitar 532 MW bila proyek RUPTL 2025-2034 yang ber-COD sampai 2030 terealisasi",
-      "en": "About 532 MW if RUPTL 2025-2034 projects reaching COD by 2030 are delivered"
+      "id": "Sekitar 536 MW bila proyek RUPTL 2025-2034 yang ber-COD sampai 2030 terealisasi",
+      "en": "About 536 MW if RUPTL 2025-2034 projects reaching COD by 2030 are delivered"
      },
      "realisasi": {
       "id": "Belum terealisasi; 152,3 MW terpasang 2024",
@@ -5633,8 +5647,8 @@
       "en": "METI calculation 2045 (EST)"
      },
      "target": {
-      "id": "Sekitar 31.403 MW (interpolasi lurus 2034 ke 2060); tidak ada target resmi 2045",
-      "en": "About 31,403 MW (straight-line interpolation 2034 to 2060); no official 2045 target"
+      "id": "Sekitar 31.405 MW (interpolasi lurus 2034 ke 2060); tidak ada target resmi 2045",
+      "en": "About 31,405 MW (straight-line interpolation 2034 to 2060); no official 2045 target"
      },
      "realisasi": {
       "id": "Tidak berlaku",
