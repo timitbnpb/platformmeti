@@ -8,7 +8,7 @@
  "ubin": {
   "mw_baru": 0,
   "proyek_cod": 0,
-  "regulasi": 14,
+  "regulasi": 15,
   "berita": 328
  },
  "alasan": {},
@@ -19,7 +19,7 @@
    0
   ],
   "regulasi": [
-   14,
+   15,
    36
   ],
   "tender": [
@@ -33,6 +33,12 @@
  },
  "kapasitas_baru": [],
  "regulasi": [
+  {
+   "id": "permen-esdm-13-2026",
+   "judul": "Tata Cara Perdagangan Karbon Sektor Energi",
+   "tanggal": "2026-11-27",
+   "jenis": "permen"
+  },
   {
    "id": "perda-b353668-18-2026",
    "judul": "Sinergi Pemanfaatan Energi Terbarukan Berbasis Potensi Lokal dan Partisipasi Masyarakat",
@@ -74,12 +80,6 @@
    "judul": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
    "tanggal": "2026-06-08",
    "jenis": "permen"
-  },
-  {
-   "id": "perpres-26-2026",
-   "judul": "Pengadaan Minyak Bumi, Bahan Bakar Minyak, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional",
-   "tanggal": "2026-04-30",
-   "jenis": "perpres"
   }
  ],
  "berita": [

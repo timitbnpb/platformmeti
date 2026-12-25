@@ -390,6 +390,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const P = J('public/data/proyek.json'), koreksi = bacaKoreksi();
   terapkanProyek(P.baris, koreksi);
   const d = bangun({ proyek: P, koreksi, alias: J('data/pemilik_alias.json'), pelengkap: bacaPelengkap('proyek_terpadu.json'), ruptl: J('public/data/ruptl.json'), gem: J('public/data/gem_pembangkit.json'), peristiwa: J('public/data/proyek_peristiwa.json'), organisasi: J('public/data/organisasi.json'), pusat: pusatProvinsi(J('public/geo/provinsi.json')), batas: batasProvinsi(J('public/geo/provinsi.json')), sebelum: fs.existsSync('public/data/proyek_terpadu.json') ? J('public/data/proyek_terpadu.json') : null }, tanggal);
+  for (const p of bacaPelengkap('proyek_terpadu.json')) pasang(d, p); // nama pemilik bersumber menang atas nama baku; pembangun hilir membaca hasil yang sudah terisi
   fs.writeFileSync('public/data/proyek_terpadu.json', JSON.stringify(d));
   samakanTitik(P.baris, d, koreksi);
   for (const p of P.baris) { const n = namaIndonesia(p.nama, p.teknologi); if (n !== p.nama) { p.nama_sumber = p.nama; p.nama_asal ??= p.nama; p.nama = n; } }

@@ -17,7 +17,7 @@ test('celah: kapasitas null tidak jadi nol; kelebihan kapasitas = impor 0', () =
 });
 test('kebutuhan modul = MW surya RUPTL; skenario 100 GWp menambah tepat PLTS100', () => {
   const a = kebutuhanTahunan(rantai, false).modul, b = kebutuhanTahunan(rantai, true).modul;
-  assert.equal(a[2025], 276.6);
+  assert.equal(a[2025], 280.4); // Namlea 5 dan Morotai 10 MW ternyata PLTS+BESS, dan Waingapu 11,2 MW bukan surya 2025 (data/ruptl_koreksi.json)
   for (const th of TAHUN) assert.ok(Math.abs(b[th] - a[th] - (PLTS100[th] || 0)) < 0.2, String(th));
 });
 test('kapasitas modul domestik tidak memuat pabrik berorientasi ekspor', () => {

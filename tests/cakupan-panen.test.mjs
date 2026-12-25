@@ -12,7 +12,7 @@ import { buatBot } from '../scripts/panen/_bot.mjs';
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const baca = (f) => JSON.parse(fs.readFileSync(path.join(ROOT, f), 'utf-8'));
 // Jumlah entri "belum". HANYA BOLEH TURUN: setiap kali satu dibereskan, kecilkan angka ini.
-const BATAS_BELUM = 79;
+const BATAS_BELUM = 68;
 const CARA = ['panen', 'turunan', 'kurasi', 'tetap'];
 const OTOMATIS = ['harian', 'mingguan', 'bulanan', 'kuartalan'];
 

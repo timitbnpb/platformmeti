@@ -23,8 +23,10 @@ const muat = (url) => {
 };
 /* Satu berkas per paket. Daftarnya dibaca dari indeks (scripts/pipa/indeks_analisis.mjs), jadi paket baru cukup menambah berkasnya. */
 const indeks = () => muat("/data/indeks_grafik.json");
-/** Daftar ringan semua analisis (judul, tanya, inti dalam bahasa aktif; grup, tema, bentuk, bukti, sumber). Katalog penuh tidak ikut. */
-export const daftarAnalisis = () => muat(`/data/analisis_indeks_${bahasa()}.json`);
+/** Daftar ringan semua analisis (judul dalam bahasa aktif; grup, tema, bentuk, bukti, sumber). Katalog penuh tidak ikut. */
+export const daftarAnalisis = async () => { const d = await muat(`/data/analisis_indeks_${bahasa()}.json`); return { ...d, baris: d.baris.map((a) => ({ ...a, sumber: a.sumber.map((i) => d.berkas[i]) })) }; };
+/** Tanya dan inti tiap analisis untuk pencarian; dimuat saat orang mulai mencari. */
+export const teksAnalisis = async () => (await muat(`/data/analisis_teks_${bahasa()}.json`)).teks;
 export const katalog = async () => (await daftarAnalisis()).baris;
 /** Entri penuh satu analisis: hanya katalog paketnya yang dimuat. */
 export async function analisisPenuh(id) {
