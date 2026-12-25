@@ -3,7 +3,7 @@
  "periode": "2026-T1",
  "mulai": "2026-01-01",
  "akhir": "2026-03-31",
- "dibekukan": "2026-11-07",
+ "dibekukan": "2026-12-25",
  "berjalan": false,
  "sebelumnya": "2025-T4",
  "ambang": {
@@ -142,7 +142,7 @@
   {
    "kode": "pengadaan",
    "angka": {
-    "nilai": 2,
+    "nilai": 3,
     "satuan": "tahap",
     "label": "2026-T1",
     "sumber": {
@@ -156,12 +156,18 @@
    "banding": {
     "sebelum": 2,
     "label_sebelum": "2025-T4",
-    "sekarang": 2,
+    "sekarang": 3,
     "label_sekarang": "2026-T1"
    },
    "seri": null,
-   "jumlah_peristiwa": 2,
+   "jumlah_peristiwa": 3,
    "peristiwa": [
+    {
+     "tanggal": "2026-01-19",
+     "judul": "PLTS Tobelo 10 MW dengan baterai 8,4 MWh: PJBL 20 tahun diteken; nilai proyek sekitar US$25 juta dan target operasi komersial triwulan I 2027.",
+     "url": "https://investasi.kontan.co.id/news/kencana-energi-lestari-keen-teken-kontrak-dengan-pln-untuk-proyek-plts-tobelo",
+     "sumber": "Kontan"
+    },
     {
      "tanggal": "2026-01-08",
      "judul": "Lelang WKP panas bumi Telaga Ranu: Pemenang ditetapkan lewat Kepmen ESDM 8.K/EK.04/MEM.E/2026.",

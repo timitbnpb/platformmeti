@@ -14,7 +14,7 @@ Jam (UTC): harian 17.30; mingguan Senin 18.00; bulanan tanggal 3 02.00; kuartala
 
 ## Cakupan (jumlah berkas di public/data)
 
-- belum: 678, kurasi: 962, turunan: 215, tetap: 39, panen: 6 
+- belum: 125, kurasi: 962, turunan: 771, tetap: 39, panen: 6
 
 Sebelum pekerjaan ini 870 berkas berstatus belum.
 
@@ -96,9 +96,12 @@ Diuji di salinan bersih (tanpa data-panen, tanpa jaringan).
 | data_target | hasil bangun menimpa catatan yang disunting di `target.json` (seed belum diselaraskan) |
 | foto_orang_gabung | menimpa jalur foto yang sudah dipilih |
 | dataset_pendanaan, data_pemerintah | tanpa mentah, baris hilang; sekarang menolak menulis (exit 1) |
-| indeks, pemangku, penyedia_teknologi, potret_kalender, program_analisis, proyek_peristiwa, sistem_pln, target_realisasi, data_pengembang, orang_gabung | angka keluaran berubah: berkas terbit tertinggal dari masukan. Tinjau selisihnya sekali, komit, lalu jadwalkan |
+| proyek_peristiwa | pencocokan judul keliru: berita pabrik baterai di Karawang tercatat sebagai PLTS Karawang beroperasi. Perbaiki pencocoknya dulu |
+| data_pengembang | pemilik di `proyek_terpadu` menimpa pengembang yang lebih tepat (PLTA Batang Toru), beberapa baris RUPTL hilang karena id berpindah |
+| potret_kalender | id acara diberi menurut urutan, jadi bergeser tiap ada peraturan baru; catatan yang disunting ikut hilang |
+| penyedia_teknologi | berhenti dengan galat (`surel` dari nilai kosong) |
 | riwayat, riwayat_angka | potret riwayat (`data/riwayat*`) tidak ikut tersimpan di PR bot, perubahan akan tercatat ulang tiap putaran |
-| data_energi | tanpa `ruptl.jsonl` tidak menulis apa pun |
+| data_energi | tanpa `ruptl.jsonl` tidak menulis apa pun; koreksi baris RUPTL ada di `data/ruptl_koreksi.json`, dipasang dengan `data_energi.mjs ruptl-koreksi` |
 | dagang_komponen | `bangun` hanya merakit mentah lama; perlu langkah `ambil` |
 | air_energi | butuh `POSKO_DIR` |
 | desa_listrik, statistik_pln, emisi_provinsi, keandalan_ruptl, transisi | butuh PDF atau teks di luar repo |

@@ -174,7 +174,7 @@ function petaPemakai(semua) {
   return set;
 }
 
-const LAPIS_LAYAR = /^(cari\/|riwayat\/|ruang_analisis|analisis_indeks|informasi\/|beranda(_peta|_rinci)?\.json|blok_kosong|berita_foto|indeks_grafik|istilah_hover|istilah_isi|organisasi_nama|organisasi_ringkas|ringkas\.json|kesegaran|konsistensi|media_tier|perubahan_data|peta_lapisan|plts_atap_hitung|proyek_rekon|rilis_platform|riwayat_publik|sosmed_pilihan|sumber_katalog|terpadu\.json|video_kanal|galeri\.json|pengetahuan\/(figur|periksa)\/|kembaran\/(objek|lapis|ringkas)|topik\/ui|hukum\/katalog|(rapor|topik|resmi|kabkota)\/indeks)/;
+const LAPIS_LAYAR = /^(cari\/|riwayat\/|ruang_analisis|analisis_indeks|analisis_teks|informasi\/|beranda(_peta|_rinci)?\.json|blok_kosong|berita_foto|indeks_grafik|istilah_hover|istilah_isi|organisasi_nama|organisasi_ringkas|ringkas\.json|kesegaran|konsistensi|media_tier|perubahan_data|peta_lapisan|plts_atap_hitung|proyek_rekon|rilis_platform|riwayat_publik|sosmed_pilihan|sumber_katalog|terpadu\.json|video_kanal|galeri\.json|pengetahuan\/(figur|periksa)\/|kembaran\/(objek|lapis|ringkas)|topik\/ui|hukum\/katalog|(rapor|topik|resmi|kabkota)\/indeks)/;
 
 export function bangun() {
   const semuaAbs = jalanBerkas(DATA).filter((p) => path.relative(DATA, p) !== DIRI);

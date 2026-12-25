@@ -3,7 +3,7 @@
  "periode": "2026-T4",
  "mulai": "2026-10-01",
  "akhir": "2026-12-31",
- "dibekukan": "2026-11-07",
+ "dibekukan": "2026-12-25",
  "berjalan": true,
  "sebelumnya": "2026-T3",
  "ambang": {
@@ -128,8 +128,27 @@
    "alasan": "triwulan_berjalan",
    "banding": null,
    "seri": null,
-   "jumlah_peristiwa": 0,
-   "peristiwa": []
+   "jumlah_peristiwa": 3,
+   "peristiwa": [
+    {
+     "tanggal": "2026-12-21",
+     "judul": "Lelang WKP panas bumi Danau Ranau: Dilelang ulang; pendaftaran dibuka 21 Desember 2026.",
+     "url": "https://rmol.id/read/2026/12/22/732665/mangkrak-sejak-2011-proyek-panas-bumi-danau-ranau-kembali-dilelang",
+     "sumber": "RMOL"
+    },
+    {
+     "tanggal": "2026-12-06",
+     "judul": "PLTB Sulawesi Bagian Selatan, dua paket 60 MW dan 70 MW: Perjanjian jual beli listrik dua proyek diteken; tanggal mengikuti pemberitaan.",
+     "url": "https://rmol.id/read/2026/12/06/730873/pln-teken-ppa-dua-proyek-pltb-berkapasitas-130-mw-di-sulsel",
+     "sumber": "RMOL"
+    },
+    {
+     "tanggal": "2026-12",
+     "judul": "GIGA ONE: PLTS Mentari Nusantara I (22 lokasi, 1.225 MW): Target selesai paling lambat akhir 2026.",
+     "url": "https://industri.kontan.co.id/news/pln-luncurkan-giga-one-plts-122-gw-catat-jadwal-tender-dan-target-proyeknya",
+     "sumber": "Kontan"
+    }
+   ]
   },
   {
    "kode": "regulasi",
@@ -138,8 +157,15 @@
    "alasan": "triwulan_berjalan",
    "banding": null,
    "seri": null,
-   "jumlah_peristiwa": 0,
-   "peristiwa": []
+   "jumlah_peristiwa": 1,
+   "peristiwa": [
+    {
+     "tanggal": "2026-11-27",
+     "judul": "Tata Cara Perdagangan Karbon Sektor Energi",
+     "url": "https://peraturan.go.id/id/permen-esdm-no-13-tahun-2026",
+     "sumber": "Kementerian Energi dan Sumber Daya Mineral"
+    }
+   ]
   },
   {
    "kode": "pendanaan",

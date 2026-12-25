@@ -7,7 +7,7 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { cariHtml, pilihHtml } from "/inti/komponen.js";
 import { khUbin } from "/inti/kh.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
-import { kartuAnalisis, daftarAnalisis, papan, ikonGrup } from "/inti/analisis_kartu.js";
+import { kartuAnalisis, daftarAnalisis, teksAnalisis, papan, ikonGrup } from "/inti/analisis_kartu.js";
 import { L } from "/inti/analisis_grafik.js";
 import { TEMA } from "/analisis/alat.js";
 import * as P from "/inti/papan.js";
@@ -21,7 +21,7 @@ const BELAKANG = (g) => (g === "data" || g === "meti" ? 1 : 0); // urutan bawaan
 const BENTUK = ["batang", "kolom", "tumpuk", "garis", "sebar", "panas", "dumbbell", "tabel", "peta"];
 const URUT = ["grup", "judul", "bukti"];
 const BUKTI = { resmi: 0, turunan: 1, kajian: 2, hipotesis: 3 };
-let K = [], PS = null;
+let K = [], PS = null, TEKS = null;
 const tayang = (ids, judul) => pameran(K, ids, judul);
 
 const url = () => new URLSearchParams(location.search);
@@ -35,7 +35,7 @@ const banding = () => (url().get("banding") || "").split(",").filter(ada).slice(
 
 function tersaring() {
   const p = url(), q = (p.get("q") || "").trim().toLowerCase(), g = p.get("grup"), tm = p.get("tema"), b = p.get("bentuk"), u = p.get("urut") || "grup";
-  const cocok = K.filter((a) => (!g || a.grup === g) && (!tm || a.tema === tm) && (!b || a.bentuk === b) && (!q || `${L(a.judul)} ${L(a.tanya)} ${L(a.inti)} ${a.tema ? t("ra.tm." + a.tema) : ""}`.toLowerCase().includes(q)));
+  const cocok = K.filter((a) => (!g || a.grup === g) && (!tm || a.tema === tm) && (!b || a.bentuk === b) && (!q || `${L(a.judul)} ${TEKS?.[a.id] || ""} ${a.tema ? t("ra.tm." + a.tema) : ""}`.toLowerCase().includes(q)));
   if (u === "judul") return cocok.toSorted((a, z) => L(a.judul).localeCompare(L(z.judul)));
   if (u === "bukti") return cocok.toSorted((a, z) => BUKTI[a.bukti] - BUKTI[z.bukti]);
   /* urut per grup: selang-seling supaya halaman pertama memperlihatkan semua grup */
@@ -56,6 +56,10 @@ const temaHtml = () => {
   return pilihHtml({ id: "raTema", ikon: "jenis", label: t("ra.tema"), opsi: [["", t("ra.tema")], ...TEMA.filter((x) => n.has(x)).map((x) => [x, t("ra.tm." + x), undefined, n.get(x).length])], nilai: url().get("tema") || "" });
 };
 
+/* tanya dan inti menyusul saat kolom cari disentuh atau alamat membawa ?q; sebelum tiba, pencarian memakai judul dan tema */
+let muatTeks = null;
+const siapkanTeks = () => { muatTeks ||= teksAnalisis().then((x) => { TEKS = x; if (url().get("q")) hasil(); }).catch(() => { muatTeks = null; }); };
+
 function daftar() {
   const p = url(), lihat = p.get("lihat") === "papan", g = p.get("grup") || "";
   akar.innerHTML = `<div class="ra-lihat" role="group" aria-label="${esc(t("ra.tampilan"))}"><button type="button" class="ra-chip" data-lihat="" aria-pressed="${lihat ? "false" : "true"}">${ikon("analisis", 16)}<span>${esc(t("ra.semua"))}</span></button><button type="button" class="ra-chip" data-lihat="papan" aria-pressed="${lihat ? "true" : "false"}">${ikon("bintang", 16)}<span>${esc(t("ra.papan"))}</span><small id="raN">${esc(angka(papan().length))}</small></button></div>
@@ -66,6 +70,7 @@ function daftar() {
     <div id="raHasil"></div>`;
   if (lihat) { PS = papanSaya(document.getElementById("raHasil"), K, { pameran: tayang }); return; }
   document.getElementById("raCari").value = p.get("q") || "";
+  if (p.get("q")) siapkanTeks();
   hasil();
 }
 
@@ -139,6 +144,7 @@ akar.addEventListener("click", (e) => {
   const t2 = e.target.closest('a[href^="/ruang-analisis?"]');
   if (t2 && !e.metaKey && !e.ctrlKey && !e.shiftKey && !e.button) { e.preventDefault(); history.pushState(null, "", t2.getAttribute("href")); nanti(() => { gambar(); scrollTo(0, 0); }); }
 });
+akar.addEventListener("focusin", (e) => { if (e.target.id === "raCari") siapkanTeks(); });
 akar.addEventListener("input", debounce((e) => { if (e.target.id === "raCari") { ubah({ q: e.target.value.trim(), hal: "" }); hasil(); } }, 150));
 akar.addEventListener("change", (e) => {
   const { id, value } = e.target;
@@ -163,7 +169,7 @@ function ubin() {
 let dibangun = "";
 async function muatDaftar() {
   const d = await daftarAnalisis();
-  K = d.baris; dibangun = d.dibangun_pada;
+  K = d.baris; dibangun = d.dibangun_pada; TEKS = muatTeks = null;
   ubin();
   gambar();
 }

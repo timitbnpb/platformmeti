@@ -35,8 +35,24 @@ const urut = (o) => Object.fromEntries(Object.entries(o).sort(([a], [b]) => a.lo
 
 // nama potongan tabel PDF yang tidak bisa dirapikan otomatis (dicocokkan ke halaman RUPTL)
 const koreksiNama = new Map(Object.entries(JSON.parse(fs.readFileSync(path.join(path.dirname(fileURLToPath(import.meta.url)), '../../data/proyek_koreksi.json'), 'utf8')).nama_ruptl));
+const koreksiRuptl = () => baca('data/ruptl_koreksi.json');
+/** Koreksi per baris yang sudah dicocokkan dengan gambar halaman RUPTL (data/ruptl_koreksi.json); aman dijalankan berulang. null = kosongkan. */
+export function terapkanRuptl(baris, { hapus, baris: isi } = koreksiRuptl()) {
+  return baris.filter((b) => !hapus[b.id]).map((b) => {
+    const o = { ...b, ...isi[b.id]?.isi };
+    if (!o.nama_perlu_tinjau) delete o.nama_perlu_tinjau;
+    return o;
+  }).sort((a, b) => a.tabel_ruptl.localeCompare(b.tabel_ruptl, 'en', { numeric: true }) || a.nama.localeCompare(b.nama));
+}
+export function ringkasRuptl(baris) {
+  const mw = (f) => { const o = {}; for (const b of baris) { const k = f(b); o[k] = +(((o[k]) || 0) + b.kapasitas_mw).toFixed(3); } return urut(o); };
+  return { per_teknologi: jumlahKunci(baris, (b) => b.teknologi), per_status: jumlahKunci(baris, (b) => b.status), mw_per_teknologi: mw((b) => b.teknologi), mw_per_status: mw((b) => b.status), mw_per_regional: mw((b) => b.regional) };
+}
+const RUPTL_KET = 'Hanya pembangkit EBT bernama pada tabel rincian per provinsi (Lampiran A, B, C). Tahun COD = skenario RE Base, kecuali baris bertanda hanya skenario ARED. PLTS+BESS dihitung sebagai surya karena kapasitasnya MW PLTS. Pengembang = status menurut RUPTL (PLN/SH-PLN/IPP), bukan nama perusahaan.';
+const RUPTL_CEK = 'Nama, kapasitas, tahun, dan status tiap baris dicocokkan dengan gambar halaman RUPTL pada 25 Desember 2026.';
+
 export function bangunRuptl(seedJsonl, proyek, seed, koreksi = []) {
-  const baris = []; let hal = null; let tanggal = null;
+  let baris = []; let hal = null; let tanggal = null;
   const gabung = new Map(koreksi.filter((k) => k.medan === 'gabung_ke').map((k) => [k.id, k.nilai]));
   const lines = seedJsonl.trim().split('\n').map((l) => JSON.parse(l));
   const peta = new Map(); // (nama normal | provinsi) -> id proyek
@@ -62,26 +78,25 @@ export function bangunRuptl(seedJsonl, proyek, seed, koreksi = []) {
   }
   const dedup = new Map(); for (const b of baris) { const n = (dedup.get(b.id) || 0) + 1; dedup.set(b.id, n); if (n > 1) b.id += '_' + n; }
   for (const k of koreksi) { const b = k.medan === 'mw' && baris.find((x) => x.id === k.id); if (b) Object.assign(b, { kapasitas_mw: k.nilai, kapasitas_catatan: k.catatan || null }); }
-  baris.sort((a, b) => a.tabel_ruptl.localeCompare(b.tabel_ruptl, 'en', { numeric: true }) || a.nama.localeCompare(b.nama));
-  const mw = (f) => { const o = {}; for (const b of baris) { const k = f(b); o[k] = +(((o[k]) || 0) + b.kapasitas_mw).toFixed(3); } return urut(o); };
+  baris = terapkanRuptl(baris);
   const sumber = [SUMBER['ruptl-2025']];
   return {
     meta: {
       diperbarui: tanggal, tahun_dokumen: 2025, periode: '2025-2034', jumlah: baris.length,
       tautan_proyek: baris.filter((b) => b.proyek_id).length,
-      keterangan: 'Hanya pembangkit EBT bernama pada tabel rincian per provinsi (Lampiran A, B, C). Tahun COD = skenario RE Base. Pengembang = status menurut RUPTL (PLN/SH-PLN/IPP), bukan nama perusahaan.',
+      keterangan: RUPTL_KET,
       celah: [
         'Tabel berupa gambar tidak diurai (tanpa OCR).',
         'Baris kuota/tersebar (mis. PLTS kuota, dedieselisasi) dilewati; bukan proyek bernama.',
         'Provinsi null untuk tabel gabungan Papua (C9, C10): provinsi per baris tidak pasti.',
         'Kapasitas baris bergabung = jumlah tahap/unit bernama sama dalam satu provinsi; COD per tahap tidak dipisah.',
         'Status null berarti kolom status tidak terbaca di PDF (dicatat tidak-diketahui).',
-        'Sebagian nama terpotong oleh tata letak PDF; belum dicocokkan manual.',
+        RUPTL_CEK,
         'Pembangkit non-EBT (PLTU/PLTG/PLTGU) tidak dimasukkan.',
       ],
     },
     sumber,
-    ringkasan: { per_teknologi: jumlahKunci(baris, (b) => b.teknologi), per_status: jumlahKunci(baris, (b) => b.status), mw_per_teknologi: mw((b) => b.teknologi), mw_per_status: mw((b) => b.status), mw_per_regional: mw((b) => b.regional) },
+    ringkasan: ringkasRuptl(baris),
     baris,
   };
 }
@@ -158,6 +173,11 @@ export function bangunWkp(seed, bt, proyekIds, orgIds, titik = new Map()) {
 function main() {
   const a = process.argv[2] || 'semua'; const seed = baca('data/energi/seed.json'); const proyek = baca('public/data/proyek.json').baris;
   const bt = petaBerita(seed);
+  if (a === 'ruptl-koreksi') { // pasang koreksi ke berkas terbit tanpa seed lokal
+    const d = baca('public/data/ruptl.json'); d.baris = terapkanRuptl(d.baris);
+    d.meta = { ...d.meta, jumlah: d.baris.length, tautan_proyek: d.baris.filter((b) => b.proyek_id).length, keterangan: RUPTL_KET, celah: d.meta.celah.map((c) => (/^Sebagian nama terpotong/.test(c) ? RUPTL_CEK : c)) };
+    d.ringkasan = ringkasRuptl(d.baris); tulis('public/data/ruptl.json', d); console.log('ruptl', d.baris.length); return;
+  }
   if (a === 'semua' || a === 'ruptl') {
     const p = path.join(ROOT, 'data-panen/proyek/seed/ruptl.jsonl');
     if (!fs.existsSync(p)) { console.error('ruptl.jsonl tidak ada: jalankan panen_proyek.mjs --ruptl-teks=...'); process.exit(a === 'ruptl' ? 1 : 0); }

@@ -68,10 +68,10 @@
  },
  "analisis": {
   "dasar": "ruptl-2025",
-  "proyek": 212,
-  "mw": 8681,
+  "proyek": 230,
+  "mw": 8924,
   "dikeluarkan": {
-   "penyimpanan_mw": 6080,
+   "penyimpanan_mw": 5733,
    "nuklir_mw": 250,
    "tanpa_cod": 0,
    "tanpa_cod_mw": 0
@@ -129,36 +129,36 @@
      "om": 38
     },
     "2027": {
-     "konstruksi": 328,
+     "konstruksi": 413,
      "om": 38
     },
     "2028": {
-     "konstruksi": 160,
+     "konstruksi": 165,
      "om": 84
     },
     "2029": {
-     "konstruksi": 80,
-     "om": 99
+     "konstruksi": 0,
+     "om": 115
     },
     "2030": {
      "konstruksi": 0,
-     "om": 114
+     "om": 115
     },
     "2031": {
      "konstruksi": 0,
-     "om": 114
+     "om": 115
     },
     "2032": {
      "konstruksi": 0,
-     "om": 114
+     "om": 115
     },
     "2033": {
      "konstruksi": 0,
-     "om": 114
+     "om": 115
     },
     "2034": {
      "konstruksi": 0,
-     "om": 114
+     "om": 115
     }
    },
    "bioenergi": {
@@ -209,82 +209,82 @@
      "om": 70
     },
     "2026": {
-     "konstruksi": 2179,
+     "konstruksi": 2196,
      "om": 108
     },
     "2027": {
-     "konstruksi": 1467,
+     "konstruksi": 1484,
      "om": 196
     },
     "2028": {
      "konstruksi": 1506,
-     "om": 364
+     "om": 366
     },
     "2029": {
      "konstruksi": 2889,
-     "om": 368
+     "om": 370
     },
     "2030": {
      "konstruksi": 2586,
-     "om": 541
+     "om": 543
     },
     "2031": {
      "konstruksi": 3613,
-     "om": 708
+     "om": 710
     },
     "2032": {
      "konstruksi": 2447,
-     "om": 845
+     "om": 847
     },
     "2033": {
      "konstruksi": 0,
-     "om": 1133
+     "om": 1135
     },
     "2034": {
      "konstruksi": 0,
-     "om": 1133
+     "om": 1135
     }
    },
    "surya": {
     "2025": {
-     "konstruksi": 1090,
-     "om": 188
+     "konstruksi": 1526,
+     "om": 194
     },
     "2026": {
-     "konstruksi": 5632,
-     "om": 246
+     "konstruksi": 4761,
+     "om": 276
     },
     "2027": {
-     "konstruksi": 4259,
-     "om": 550
+     "konstruksi": 4646,
+     "om": 533
     },
     "2028": {
-     "konstruksi": 4288,
-     "om": 779
+     "konstruksi": 8258,
+     "om": 783
     },
     "2029": {
-     "konstruksi": 2729,
-     "om": 1010
+     "konstruksi": 4448,
+     "om": 1228
     },
     "2030": {
-     "konstruksi": 6,
-     "om": 1157
+     "konstruksi": 595,
+     "om": 1467
     },
     "2031": {
-     "konstruksi": 2522,
-     "om": 1157
+     "konstruksi": 2851,
+     "om": 1499
     },
     "2032": {
-     "konstruksi": 10272,
-     "om": 1293
+     "konstruksi": 6652,
+     "om": 1653
     },
     "2033": {
      "konstruksi": 136,
-     "om": 1846
+     "om": 2011
     },
     "2034": {
      "konstruksi": 0,
-     "om": 1853
+     "om": 2018
     }
    },
    "biomassa-sampah": {
@@ -337,40 +337,40 @@
      "om": 32
     },
     "2026": {
-     "konstruksi": 192,
+     "konstruksi": 179,
      "om": 53
     },
     "2027": {
-     "konstruksi": 289,
-     "om": 70
+     "konstruksi": 272,
+     "om": 69
     },
     "2028": {
      "konstruksi": 167,
-     "om": 89
+     "om": 87
     },
     "2029": {
      "konstruksi": 0,
-     "om": 98
+     "om": 96
     },
     "2030": {
      "konstruksi": 0,
-     "om": 98
+     "om": 96
     },
     "2031": {
      "konstruksi": 17,
-     "om": 98
+     "om": 96
     },
     "2032": {
-     "konstruksi": 7843,
-     "om": 98
+     "konstruksi": 3943,
+     "om": 96
     },
     "2033": {
      "konstruksi": 0,
-     "om": 521
+     "om": 309
     },
     "2034": {
      "konstruksi": 0,
-     "om": 521
+     "om": 309
     }
    },
    "12": {
@@ -929,7 +929,7 @@
      "om": 21
     },
     "2027": {
-     "konstruksi": 294,
+     "konstruksi": 374,
      "om": 94
     },
     "2028": {
@@ -937,8 +937,8 @@
      "om": 157
     },
     "2029": {
-     "konstruksi": 267,
-     "om": 172
+     "konstruksi": 187,
+     "om": 187
     },
     "2030": {
      "konstruksi": 187,
@@ -1021,70 +1021,70 @@
      "om": 20
     },
     "2029": {
-     "konstruksi": 0,
+     "konstruksi": 85,
      "om": 20
     },
     "2030": {
      "konstruksi": 0,
-     "om": 20
+     "om": 25
     },
     "2031": {
      "konstruksi": 0,
-     "om": 20
+     "om": 25
     },
     "2032": {
-     "konstruksi": 0,
-     "om": 20
+     "konstruksi": 85,
+     "om": 25
     },
     "2033": {
      "konstruksi": 0,
-     "om": 20
+     "om": 30
     },
     "2034": {
      "konstruksi": 0,
-     "om": 20
+     "om": 30
     }
    },
    "53": {
     "2025": {
-     "konstruksi": 200,
-     "om": 12
+     "konstruksi": 454,
+     "om": 9
     },
     "2026": {
      "konstruksi": 62,
-     "om": 23
+     "om": 33
     },
     "2027": {
-     "konstruksi": 113,
-     "om": 23
+     "konstruksi": 146,
+     "om": 33
     },
     "2028": {
-     "konstruksi": 154,
-     "om": 43
+     "konstruksi": 159,
+     "om": 54
     },
     "2029": {
      "konstruksi": 170,
-     "om": 56
+     "om": 68
     },
     "2030": {
-     "konstruksi": 136,
-     "om": 68
+     "konstruksi": 331,
+     "om": 80
     },
     "2031": {
      "konstruksi": 119,
-     "om": 76
+     "om": 99
     },
     "2032": {
-     "konstruksi": 51,
-     "om": 84
+     "konstruksi": 246,
+     "om": 107
     },
     "2033": {
      "konstruksi": 0,
-     "om": 90
+     "om": 123
     },
     "2034": {
      "konstruksi": 0,
-     "om": 90
+     "om": 123
     }
    },
    "61": {
@@ -1101,32 +1101,32 @@
      "om": 141
     },
     "2028": {
-     "konstruksi": 1056,
+     "konstruksi": 1576,
      "om": 176
     },
     "2029": {
-     "konstruksi": 0,
-     "om": 241
+     "konstruksi": 1560,
+     "om": 269
     },
     "2030": {
      "konstruksi": 0,
-     "om": 241
+     "om": 353
     },
     "2031": {
      "konstruksi": 0,
-     "om": 241
+     "om": 353
     },
     "2032": {
      "konstruksi": 0,
-     "om": 241
+     "om": 353
     },
     "2033": {
      "konstruksi": 0,
-     "om": 241
+     "om": 353
     },
     "2034": {
      "konstruksi": 0,
-     "om": 241
+     "om": 353
     }
    },
    "62": {
@@ -1261,40 +1261,40 @@
      "om": 1
     },
     "2026": {
-     "konstruksi": 1325,
+     "konstruksi": 25,
      "om": 2
     },
     "2027": {
      "konstruksi": 0,
-     "om": 77
+     "om": 7
     },
     "2028": {
-     "konstruksi": 0,
-     "om": 77
+     "konstruksi": 3120,
+     "om": 7
     },
     "2029": {
      "konstruksi": 77,
-     "om": 77
+     "om": 175
     },
     "2030": {
      "konstruksi": 0,
-     "om": 81
+     "om": 179
     },
     "2031": {
      "konstruksi": 0,
-     "om": 81
+     "om": 179
     },
     "2032": {
      "konstruksi": 77,
-     "om": 81
+     "om": 179
     },
     "2033": {
      "konstruksi": 0,
-     "om": 85
+     "om": 183
     },
     "2034": {
      "konstruksi": 0,
-     "om": 85
+     "om": 183
     }
    },
    "71": {
@@ -1387,40 +1387,40 @@
      "om": 123
     },
     "2026": {
-     "konstruksi": 518,
+     "konstruksi": 540,
      "om": 123
     },
     "2027": {
-     "konstruksi": 518,
-     "om": 123
+     "konstruksi": 540,
+     "om": 124
     },
     "2028": {
-     "konstruksi": 461,
-     "om": 151
+     "konstruksi": 483,
+     "om": 153
     },
     "2029": {
-     "konstruksi": 461,
-     "om": 151
+     "konstruksi": 483,
+     "om": 154
     },
     "2030": {
-     "konstruksi": 0,
-     "om": 175
+     "konstruksi": 22,
+     "om": 180
     },
     "2031": {
-     "konstruksi": 740,
-     "om": 175
+     "konstruksi": 762,
+     "om": 181
     },
     "2032": {
      "konstruksi": 740,
-     "om": 175
+     "om": 182
     },
     "2033": {
      "konstruksi": 0,
-     "om": 215
+     "om": 222
     },
     "2034": {
      "konstruksi": 0,
-     "om": 215
+     "om": 222
     }
    },
    "74": {
@@ -1433,36 +1433,36 @@
      "om": 20
     },
     "2027": {
-     "konstruksi": 81,
+     "konstruksi": 389,
      "om": 59
     },
     "2028": {
-     "konstruksi": 0,
-     "om": 63
+     "konstruksi": 308,
+     "om": 80
     },
     "2029": {
      "konstruksi": 0,
-     "om": 63
+     "om": 96
     },
     "2030": {
-     "konstruksi": 78,
-     "om": 63
+     "konstruksi": 385,
+     "om": 96
     },
     "2031": {
-     "konstruksi": 78,
-     "om": 63
+     "konstruksi": 385,
+     "om": 113
     },
     "2032": {
      "konstruksi": 0,
-     "om": 67
+     "om": 134
     },
     "2033": {
      "konstruksi": 0,
-     "om": 67
+     "om": 134
     },
     "2034": {
      "konstruksi": 0,
-     "om": 67
+     "om": 134
     }
    },
    "75": {
@@ -1551,86 +1551,86 @@
    },
    "81": {
     "2025": {
-     "konstruksi": 0,
-     "om": 0
+     "konstruksi": 52,
+     "om": 4
     },
     "2026": {
-     "konstruksi": 0,
-     "om": 0
+     "konstruksi": 65,
+     "om": 6
     },
     "2027": {
      "konstruksi": 289,
-     "om": 0
+     "om": 10
     },
     "2028": {
      "konstruksi": 403,
-     "om": 0
+     "om": 10
     },
     "2029": {
-     "konstruksi": 182,
-     "om": 65
+     "konstruksi": 234,
+     "om": 75
     },
     "2030": {
      "konstruksi": 268,
-     "om": 111
+     "om": 124
     },
     "2031": {
      "konstruksi": 200,
-     "om": 119
+     "om": 132
     },
     "2032": {
      "konstruksi": 0,
-     "om": 130
+     "om": 142
     },
     "2033": {
      "konstruksi": 0,
-     "om": 130
+     "om": 142
     },
     "2034": {
      "konstruksi": 0,
-     "om": 130
+     "om": 142
     }
    },
    "82": {
     "2025": {
-     "konstruksi": 0,
-     "om": 0
+     "konstruksi": 130,
+     "om": 7
     },
     "2026": {
-     "konstruksi": 0,
-     "om": 0
+     "konstruksi": 178,
+     "om": 14
     },
     "2027": {
      "konstruksi": 206,
-     "om": 0
+     "om": 24
     },
     "2028": {
      "konstruksi": 104,
-     "om": 11
+     "om": 35
     },
     "2029": {
      "konstruksi": 104,
-     "om": 11
+     "om": 35
     },
     "2030": {
      "konstruksi": 35,
-     "om": 30
+     "om": 54
     },
     "2031": {
      "konstruksi": 35,
-     "om": 30
+     "om": 54
     },
     "2032": {
      "konstruksi": 0,
-     "om": 38
+     "om": 61
     },
     "2033": {
      "konstruksi": 0,
-     "om": 38
+     "om": 61
     },
     "2034": {
      "konstruksi": 0,
-     "om": 38
+     "om": 61
     }
    },
    "tanpa": {
@@ -1639,40 +1639,40 @@
      "om": 0
     },
     "2026": {
-     "konstruksi": 98,
+     "konstruksi": 293,
      "om": 1
     },
     "2027": {
-     "konstruksi": 470,
-     "om": 62
+     "konstruksi": 534,
+     "om": 72
     },
     "2028": {
      "konstruksi": 263,
-     "om": 75
+     "om": 89
     },
     "2029": {
      "konstruksi": 107,
-     "om": 187
+     "om": 201
     },
     "2030": {
-     "konstruksi": 79,
-     "om": 189
+     "konstruksi": 144,
+     "om": 203
     },
     "2031": {
      "konstruksi": 19,
-     "om": 204
+     "om": 221
     },
     "2032": {
      "konstruksi": 10,
-     "om": 209
+     "om": 227
     },
     "2033": {
      "konstruksi": 0,
-     "om": 215
+     "om": 233
     },
     "2034": {
      "konstruksi": 0,
-     "om": 215
+     "om": 233
     }
    }
   }

@@ -2124,7 +2124,7 @@
      "kode": "11",
      "u": "/wilayah?prov=11",
      "proyek": 1,
-     "mw": 5,
+     "mw": 10,
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 1031,
@@ -3824,7 +3824,7 @@
      "bukti": "resmi"
     },
     {
-     "nama": "PLTP III Gunung Salak 8",
+     "nama": "PLTP Gunung Salak 8",
      "id": "pj_0236",
      "u": "/p/pj_0236",
      "prov": "Jawa Barat",
@@ -4020,7 +4020,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTP I Gunung Salak 7",
+     "nama": "PLTP Gunung Salak 7",
      "id": "pj_0235",
      "u": "/p/pj_0235",
      "prov": "Jawa Barat",
@@ -4412,6 +4412,20 @@
      "bukti": "media"
     },
     {
+     "nama": "PLTP Jaboi (FTP2)",
+     "id": "pj_0221",
+     "u": "/p/pj_0221",
+     "prov": "Aceh",
+     "kode": "11",
+     "mw": 10,
+     "status": "rencana",
+     "cod": 2028,
+     "pemilik": "IPP",
+     "id_organisasi": null,
+     "uo": null,
+     "bukti": "resmi"
+    },
+    {
      "nama": "PLTP Cibuni (FTP2)",
      "id": "pj_0234",
      "u": "/p/pj_0234",
@@ -4508,20 +4522,6 @@
      "id_organisasi": "pm_f63b1x0858a",
      "uo": "/o/pm_f63b1x0858a",
      "bukti": "kajian"
-    },
-    {
-     "nama": "PLTP Jaboi (FTP2)",
-     "id": "pj_0221",
-     "u": "/p/pj_0221",
-     "prov": "Aceh",
-     "kode": "11",
-     "mw": 5,
-     "status": "rencana",
-     "cod": 2033,
-     "pemilik": "IPP",
-     "id_organisasi": null,
-     "uo": null,
-     "bukti": "resmi"
     },
     {
      "nama": "PLTP Gunung Sirung",
@@ -6603,12 +6603,12 @@
      "en": "Official company targets: PGE targets self-operated capacity of 1 GW by 2028 and 1.8 GW by 2034 (PGE press release). National projections for 2030, 2045 and 2060 from RUEN and RUPTL 2025-2034 have not yet been extracted by METI into this chapter."
     },
     {
-     "id": "Proyeksi panas bumi 2030 (EST): kapasitas 2024 sebesar 2.639 MW ditambah proyek RUPTL 2025-2034 yang ber-COD sampai 2030 menjadi sekitar 4.529 MW. Ini jadwal rencana, bukan realisasi; sejarah proyek bergeser (bab “Proyek gagal, mangkrak, atau mundur”).",
-     "en": "panas bumi projection for 2030 (EST): 2024 capacity of 2,639 MW plus RUPTL 2025-2034 projects reaching COD by 2030 gives about 4,529 MW. This is a planned schedule, not delivery; projects have historically slipped (the chapter “Failed, stalled, or delayed projects”)."
+     "id": "Proyeksi panas bumi 2030 (EST): kapasitas 2024 sebesar 2.639 MW ditambah proyek RUPTL 2025-2034 yang ber-COD sampai 2030 menjadi sekitar 4.539 MW. Ini jadwal rencana, bukan realisasi; sejarah proyek bergeser (bab “Proyek gagal, mangkrak, atau mundur”).",
+     "en": "panas bumi projection for 2030 (EST): 2024 capacity of 2,639 MW plus RUPTL 2025-2034 projects reaching COD by 2030 gives about 4,539 MW. This is a planned schedule, not delivery; projects have historically slipped (the chapter “Failed, stalled, or delayed projects”)."
     },
     {
-     "id": "Proyeksi 2045 (EST, interpolasi lurus antara sekitar 5.472 MW pada 2034 menurut RUPTL dan 22.700 MW pada 2060 menurut RUKN): sekitar 12.761 MW. Tidak ada dokumen resmi yang memberi angka 2045 per teknologi, jadi ini pembacaan METI, bukan target.",
-     "en": "Projection for 2045 (EST, straight-line interpolation between about 5,472 MW in 2034 per RUPTL and 22,700 MW in 2060 per RUKN): about 12,761 MW. No official document gives a 2045 figure per technology, so this is a METI reading, not a target."
+     "id": "Proyeksi 2045 (EST, interpolasi lurus antara sekitar 5.477 MW pada 2034 menurut RUPTL dan 22.700 MW pada 2060 menurut RUKN): sekitar 12.764 MW. Tidak ada dokumen resmi yang memberi angka 2045 per teknologi, jadi ini pembacaan METI, bukan target.",
+     "en": "Projection for 2045 (EST, straight-line interpolation between about 5,477 MW in 2034 per RUPTL and 22,700 MW in 2060 per RUKN): about 12,764 MW. No official document gives a 2045 figure per technology, so this is a METI reading, not a target."
     },
     {
      "id": "Proyeksi 2060: RUKN (Kepmen ESDM 85.K/2025, hlm 134) memperkirakan panas bumi sebesar 22.700 MW dalam daya mampu neto total sekitar 443 GW pada skenario sasaran nol emisi bersih 2060.",

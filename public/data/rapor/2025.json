@@ -1,7 +1,7 @@
 {
  "jenis": "tahunan",
  "periode": "2025",
- "dibekukan": "2026-11-07",
+ "dibekukan": "2026-12-25",
  "cakupan": {
   "berita_sejak": "2026-07"
  },
@@ -23,7 +23,7 @@
    14
   ],
   "tender": [
-   12,
+   11,
    2
   ],
   "mw_baru": [
@@ -127,13 +127,6 @@
    "tahap": "pengumuman",
    "tanggal": "2025-04-14",
    "mw": 500
-  },
-  {
-   "id": "lel_tobelo_2025",
-   "judul": "PLTS Tobelo 10 MW dengan baterai 8,4 MWh",
-   "tahap": "pemenang",
-   "tanggal": "2025-12-05",
-   "mw": 10
   },
   {
    "id": "lel_tdw_pspe_bandar_baru_sepa",

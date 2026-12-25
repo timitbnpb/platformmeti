@@ -79,7 +79,7 @@
    "organisasi": 0,
    "eko": {
     "org": 3,
-    "lsp": 0
+    "lsp": 1
    }
   },
   {
@@ -155,7 +155,7 @@
    "organisasi": 27,
    "eko": {
     "org": 199,
-    "lsp": 1
+    "lsp": 2
    }
   },
   {
@@ -164,8 +164,8 @@
    "individu": 58,
    "organisasi": 1,
    "eko": {
-    "org": 56,
-    "lsp": 10
+    "org": 57,
+    "lsp": 13
    }
   },
   {
@@ -195,7 +195,7 @@
    "organisasi": 1,
    "eko": {
     "org": 22,
-    "lsp": 2
+    "lsp": 3
    }
   },
   {
@@ -205,7 +205,7 @@
    "organisasi": 1,
    "eko": {
     "org": 37,
-    "lsp": 0
+    "lsp": 1
    }
   },
   {
@@ -225,7 +225,7 @@
    "organisasi": 0,
    "eko": {
     "org": 1,
-    "lsp": 0
+    "lsp": 2
    }
   },
   {
@@ -311,7 +311,7 @@
    "organisasi": 0,
    "eko": {
     "org": 1,
-    "lsp": 0
+    "lsp": 1
    }
   },
   {

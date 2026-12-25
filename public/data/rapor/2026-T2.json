@@ -3,7 +3,7 @@
  "periode": "2026-T2",
  "mulai": "2026-04-01",
  "akhir": "2026-06-30",
- "dibekukan": "2026-11-07",
+ "dibekukan": "2026-12-25",
  "berjalan": false,
  "sebelumnya": "2026-T1",
  "ambang": {
@@ -160,7 +160,7 @@
    "arah": "tetap",
    "alasan": null,
    "banding": {
-    "sebelum": 2,
+    "sebelum": 3,
     "label_sebelum": "2026-T1",
     "sekarang": 2,
     "label_sekarang": "2026-T2"
