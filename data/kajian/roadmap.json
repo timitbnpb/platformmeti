@@ -1,0 +1,187 @@
+{
+ "asal": {
+  "id": "Roadmap METI 2027 sampai 2028, bahan pengurus 25 Desember 2026",
+  "en": "METI roadmap 2027 to 2028, board material of 25 December 2026"
+ },
+ "program": [
+  {
+   "no": 1,
+   "nama": {
+    "id": "PLTS 100 GWp dan energi terbarukan terdesentralisasi",
+    "en": "100 GWp solar and decentralised renewables"
+   },
+   "meti": {
+    "2027": [
+     {
+      "id": "Peta kesiapan desa dan koperasi bersama Kementerian Koperasi",
+      "en": "Village and cooperative readiness map with the Ministry of Cooperatives"
+     },
+     {
+      "id": "Dokumen PLTS desa dan energi terbarukan terdesentralisasi",
+      "en": "Village solar and decentralised renewables document"
+     }
+    ],
+    "2028": [
+     {
+      "id": "Percontohan bersama anggota",
+      "en": "Pilots with members"
+     }
+    ]
+   }
+  },
+  {
+   "no": 2,
+   "nama": {
+    "id": "Bioenergi: B50 dan bioetanol E10 menuju E20",
+    "en": "Bioenergy: B50 and bioethanol E10 towards E20"
+   },
+   "meti": {
+    "2027": [
+     {
+      "id": "Peta pasokan etanol dan keberlanjutan bahan baku",
+      "en": "Ethanol supply and feedstock sustainability map"
+     },
+     {
+      "id": "Peta ketersediaan lahan",
+      "en": "Land availability map"
+     },
+     {
+      "id": "Usulan masuk RUU Energi Baru dan Energi Terbarukan",
+      "en": "Proposal for the New and Renewable Energy Bill"
+     }
+    ],
+    "2028": [
+     {
+      "id": "Mempertemukan produsen dan industri",
+      "en": "Matching producers and industry"
+     },
+     {
+      "id": "Kajian bioenergi generasi kedua",
+      "en": "Second-generation bioenergy study"
+     }
+    ]
+   }
+  },
+  {
+   "no": 3,
+   "nama": {
+    "id": "Green refinery, HVO, dan SAF",
+    "en": "Green refinery, HVO, and SAF"
+   },
+   "meti": {
+    "2027": [
+     {
+      "id": "Forum industri SAF bersama anggota",
+      "en": "SAF industry forum with members"
+     },
+     {
+      "id": "Kerja sama sertifikasi keberlanjutan",
+      "en": "Sustainability certification partnership"
+     }
+    ],
+    "2028": [
+     {
+      "id": "Lanjutan forum dan sertifikasi",
+      "en": "Continued forum and certification"
+     }
+    ]
+   }
+  },
+  {
+   "no": 4,
+   "nama": {
+    "id": "Pengolahan sampah menjadi energi (PSEL)",
+    "en": "Waste to energy"
+   },
+   "meti": {
+    "2027": [
+     {
+      "id": "Direktori proyek PSEL",
+      "en": "Waste-to-energy project directory"
+     },
+     {
+      "id": "Panduan keterlibatan bagi industri",
+      "en": "Participation guide for industry"
+     }
+    ],
+    "2028": [
+     {
+      "id": "Evaluasi proyek pertama yang beroperasi",
+      "en": "Evaluation of the first operating project"
+     }
+    ]
+   }
+  },
+  {
+   "no": 5,
+   "nama": {
+    "id": "Infrastruktur ketenagalistrikan",
+    "en": "Power infrastructure"
+   },
+   "meti": {
+    "2027": [
+     {
+      "id": "Peta antrean proyek yang menunggu jaringan",
+      "en": "Map of projects waiting for grid access"
+     },
+     {
+      "id": "Usulan koneksi hijau dan baterai untuk revisi RUPTL",
+      "en": "Green connection and battery proposal for the RUPTL revision"
+     }
+    ],
+    "2028": [
+     {
+      "id": "Mengawal aturan pemakaian jaringan bersama di RUU Energi Baru dan Energi Terbarukan",
+      "en": "Following shared grid use rules in the New and Renewable Energy Bill"
+     }
+    ]
+   }
+  },
+  {
+   "no": 6,
+   "nama": {
+    "id": "Energi baru: PLTN dan hidrogen",
+    "en": "New energy: nuclear and hydrogen"
+   },
+   "meti": {
+    "2027": [
+     {
+      "id": "Usulan pasal energi baru di RUU Energi Baru dan Energi Terbarukan",
+      "en": "Proposed new-energy articles for the New and Renewable Energy Bill"
+     },
+     {
+      "id": "Kolaborasi dengan HIMNI",
+      "en": "Collaboration with HIMNI"
+     }
+    ],
+    "2028": [
+     {
+      "id": "Kajian SMR, torium, dan hidrogen bersama kampus",
+      "en": "SMR, thorium, and hydrogen study with universities"
+     }
+    ]
+   }
+  },
+  {
+   "no": 7,
+   "nama": {
+    "id": "Pembiayaan transisi: JETP dan Danantara",
+    "en": "Transition finance: JETP and Danantara"
+   },
+   "meti": {
+    "2027": [
+     {
+      "id": "Daftar proyek layak investasi",
+      "en": "List of investable projects"
+     }
+    ],
+    "2028": [
+     {
+      "id": "Forum pendanaan energi terbarukan bersama Dewan Pengawas",
+      "en": "Renewable energy funding forum with the Supervisory Board"
+     }
+    ]
+   }
+  }
+ ]
+}

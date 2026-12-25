@@ -1,0 +1,237 @@
+{
+ "berkas": "pendana_profil.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pn_asian-development-bank",
+   "isi": {
+    "tahap": [
+     "konstruksi"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://www.adb.org/id/news/adb-supports-indonesia-green-energy-transition-geothermal-expansion-project"
+   }
+  },
+  {
+   "id": "ps_badanpengeloladanalingkunganhidup",
+   "isi": {
+    "tahap": [
+     "konstruksi"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://esdm.go.id/id/media-center/arsip-berita/luncurkan-hibah-sef-kementerian-esdm-harap-plts-atap-makin-terjangkau-dan-diminati-masyarakat"
+   }
+  },
+  {
+   "id": "pn_department-for-science-innovation-and-te",
+   "isi": {
+    "instrumen": [
+     "hibah"
+    ],
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://penelitian.ugm.ac.id/wp-content/uploads/sites/295/2024/02/British-Council_ISPF_Research-Collaborations-Grant_Indonesia-QA-Session-20-Feb-2024_PDF-version-final.pdf",
+    "wilayah": "https://penelitian.ugm.ac.id/wp-content/uploads/sites/295/2024/02/British-Council_ISPF_Research-Collaborations-Grant_Indonesia-QA-Session-20-Feb-2024_PDF-version-final.pdf"
+   }
+  },
+  {
+   "id": "pn_federal-ministry-for-economic-cooperatio",
+   "isi": {
+    "tahap": [
+     "konstruksi"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://www.bmz.de/en/issues/climate-change-and-development/projektbeispiel-indonesien-35524"
+   }
+  },
+  {
+   "id": "pn_global-environment-facility",
+   "isi": {
+    "tahap": [
+     "rencana"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://documents1.worldbank.org/curated/en/099062824170538461/text/P155047-a5b02277-6bed-4f67-9b88-62ee6e4d125e.txt"
+   }
+  },
+  {
+   "id": "pn_green-climate-fund",
+   "isi": {
+    "tahap": [
+     "rencana"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://www.greenclimate.fund/project/fp083"
+   }
+  },
+  {
+   "id": "ps_japaninternationalcooperationagency",
+   "isi": {
+    "tahap": [
+     "konstruksi"
+    ],
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://www.jica.go.jp/indonesian/overseas/indonesia/information/press/2024/1561033_55962.html",
+    "wilayah": "https://www.jica.go.jp/indonesian/overseas/indonesia/information/press/2024/1561033_55962.html"
+   }
+  },
+  {
+   "id": "pn_jetp-indonesia-ipg-dan-gfanz",
+   "isi": {
+    "tahap": [
+     "rencana",
+     "konstruksi"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://jetp-id.org/portfolio-sub/index"
+   }
+  },
+  {
+   "id": "ps_kfwdevelopmentbank",
+   "isi": {
+    "tahap": [
+     "konstruksi"
+    ],
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://www.bmz.de/en/issues/climate-change-and-development/projektbeispiel-indonesien-35524",
+    "wilayah": "https://www.kfw.de/About-KfW/Newsroom/Latest-News/Pressemitteilungen-Details_739648.html"
+   }
+  },
+  {
+   "id": "pn_ministry-of-foreign-affairs-of-the-nethe",
+   "isi": {
+    "tahap": [
+     "konstruksi"
+    ],
+    "instrumen": [
+     "hibah"
+    ],
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://english.iob-evaluatie.nl/site/binaries/site-content/collections/documents/2012/05/01/impact-evaluation-energy-and-development-cooperation-in-indonesia/impact-evaluation-of-netherlands-supported-programmes-in-the-area-of-energy-and-development-cooperation-in-indonesia.pdf",
+    "instrumen": "https://english.iob-evaluatie.nl/site/binaries/site-content/collections/documents/2012/05/01/impact-evaluation-energy-and-development-cooperation-in-indonesia/impact-evaluation-of-netherlands-supported-programmes-in-the-area-of-energy-and-development-cooperation-in-indonesia.pdf",
+    "wilayah": "https://snv.org/project/indonesian-domestic-biogas-programme-biru"
+   }
+  },
+  {
+   "id": "pn_ministry-of-foreign-affairs-denmark",
+   "isi": {
+    "instrumen": [
+     "hibah"
+    ],
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "instrumen": "https://um.dk/media/jg1gsvap/danish-energy-partnership-programme-w-china-indonesia-mexico-south-africa-and-vietnam.pdf",
+    "wilayah": "https://um.dk/media/jg1gsvap/danish-energy-partnership-programme-w-china-indonesia-mexico-south-africa-and-vietnam.pdf"
+   }
+  },
+  {
+   "id": "pn_netherlands-enterprise-agency",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://netherlandsandyou.nl/web/indonesia/themes/climate-energy"
+   }
+  },
+  {
+   "id": "pn_new-zealand-ministry-of-foreign-affairs-",
+   "isi": {
+    "tahap": [
+     "rencana"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://www.mfat.govt.nz/assets/Aid-Prog-docs/Evaluations/2022/Evaluation-of-the-Support-Acceleration-of-Geothermal-Development-in-Indonesia-Activity-Geo-INZ.pdf"
+   }
+  },
+  {
+   "id": "pn_norad-norwegian-agency-for-development-c",
+   "isi": {
+    "tahap": [
+     "rencana"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://norad.no/contentassets/aae3053e50654235a26e81c2a250dba8/norad-private-sector-grant-scheme-targeting-renewable-energy-a-results-assessment"
+   }
+  },
+  {
+   "id": "pn_private-infrastructure-development-group",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://pidg.org/pidg-invests-aud-50m-equivalent-in-a-new-climate-focused-fund-in-indonesia/"
+   }
+  },
+  {
+   "id": "pn_sweden",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://www.swedfund.se/en/about-swedfund/news/swedfund-makes-first-renewable-energy-investment-in-indonesia-through-xurya"
+   }
+  },
+  {
+   "id": "pn_trade-and-development-agency",
+   "isi": {
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "wilayah": "https://ustda.gov/?p=27411"
+   }
+  },
+  {
+   "id": "pn_uk-foreign-commonwealth-development-offi",
+   "isi": {
+    "tahap": [
+     "rencana"
+    ],
+    "instrumen": [
+     "hibah"
+    ],
+    "wilayah": [
+     "nasional"
+    ]
+   },
+   "sumber": {
+    "tahap": "https://www.gov.uk/international-development-funding/mentari-2-uk-indonesia-low-carbon-energy-partnership-call-for-proposals",
+    "instrumen": "https://www.gov.uk/international-development-funding/mentari-2-uk-indonesia-low-carbon-energy-partnership-call-for-proposals",
+    "wilayah": "https://www.gov.uk/international-development-funding/mentari-2-uk-indonesia-low-carbon-energy-partnership-call-for-proposals"
+   }
+  }
+ ]
+}

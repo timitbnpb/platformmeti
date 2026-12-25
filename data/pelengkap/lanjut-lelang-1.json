@@ -1,0 +1,148 @@
+{
+ "berkas": "lelang.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "lel_bali_barat_2019",
+   "isi": {
+    "peserta_jumlah": 60,
+    "peserta": [
+     {
+      "nama": "PT Medco Power Indonesia",
+      "org_id": "p_27ae5a4203",
+      "negara": "id",
+      "peran": "konsorsium pemenang"
+     },
+     {
+      "nama": "Solar Philippines",
+      "org_id": null,
+      "negara": "ph",
+      "peran": "konsorsium pemenang"
+     }
+    ],
+    "pemenang": [
+     {
+      "nama": "PT Medco Power Indonesia",
+      "org_id": "p_27ae5a4203",
+      "negara": "id"
+     },
+     {
+      "nama": "Solar Philippines",
+      "org_id": null,
+      "negara": "ph"
+     }
+    ]
+   },
+   "sumber": {
+    "peserta_jumlah": "https://insight.kontan.co.id/news/plts-di-bali-diserbu-peminat",
+    "peserta": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln",
+    "pemenang": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln"
+   }
+  },
+  {
+   "id": "lel_bali_timur_2019",
+   "isi": {
+    "peserta_jumlah": 60,
+    "peserta": [
+     {
+      "nama": "PT Medco Power Indonesia",
+      "org_id": "p_27ae5a4203",
+      "negara": "id",
+      "peran": "konsorsium pemenang"
+     },
+     {
+      "nama": "Solar Philippines",
+      "org_id": null,
+      "negara": "ph",
+      "peran": "konsorsium pemenang"
+     }
+    ],
+    "pemenang": [
+     {
+      "nama": "PT Medco Power Indonesia",
+      "org_id": "p_27ae5a4203",
+      "negara": "id"
+     },
+     {
+      "nama": "Solar Philippines",
+      "org_id": null,
+      "negara": "ph"
+     }
+    ]
+   },
+   "sumber": {
+    "peserta_jumlah": "https://insight.kontan.co.id/news/plts-di-bali-diserbu-peminat",
+    "peserta": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln",
+    "pemenang": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln"
+   }
+  },
+  {
+   "id": "lel_hijaunesia_adb300",
+   "isi": {
+    "peserta": [
+     {
+      "nama": "GCL (Golden Concord Limited)",
+      "org_id": null,
+      "negara": "cn",
+      "peran": "mitra"
+     },
+     {
+      "nama": "Vena Energy",
+      "org_id": "p_ef20787d46",
+      "negara": "sg",
+      "peran": "mitra"
+     },
+     {
+      "nama": "Masdar",
+      "org_id": "p_45c7d8a27f",
+      "negara": "ae",
+      "peran": "mitra"
+     },
+     {
+      "nama": "ACWA Power",
+      "org_id": "p_0e6d34a26d",
+      "negara": "sa",
+      "peran": "mitra"
+     }
+    ]
+   },
+   "sumber": {
+    "peserta": "https://www.cnbcindonesia.com/news/20251104152449-4-682209/pln-gandeng-adb-garap-3-plts-berkapasitas-300-mw"
+   }
+  },
+  {
+   "id": "lel_tdw_wkp_danau_ranau",
+   "isi": {
+    "investasi_usd_juta": 214
+   },
+   "sumber": {
+    "investasi_usd_juta": "https://industri.kontan.co.id/news/kementerian-esdm-buka-lelang-wkp-danau-ranau-tawarkan-pengembangan-panas-bumi-40-mwe"
+   }
+  },
+  {
+   "id": "lel_tdw_pspe_cubudak_panti",
+   "isi": {
+    "peserta": [
+     {
+      "nama": "PT Pertamina Geothermal Energy Tbk",
+      "org_id": "p_dda1e51dae",
+      "negara": "id",
+      "peran": "peringkat pertama"
+     }
+    ],
+    "pemenang": [
+     {
+      "nama": "PT Pertamina Geothermal Energy Tbk",
+      "org_id": "p_dda1e51dae",
+      "negara": "id",
+      "catatan": "calon pelaksana PSPE, nilai 87,01"
+     }
+    ]
+   },
+   "sumber": {
+    "peserta": "https://bcasekuritas.co.id/latest-news/news/pge-siap-dorong-pengembangan-panas-bumi-nasional",
+    "pemenang": "https://bcasekuritas.co.id/latest-news/news/pge-siap-dorong-pengembangan-panas-bumi-nasional"
+   }
+  }
+ ]
+}

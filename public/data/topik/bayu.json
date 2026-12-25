@@ -5111,7 +5111,7 @@
      "nama": "Energy Transition Program",
      "id": "pi_CA_3_P006167001",
      "pemberi": "Foreign Affairs, Trade and Development Canada (DFATD)",
-     "jenis": "proyek",
+     "jenis": "pinjaman lunak",
      "status": "berjalan",
      "nilai_usd": 163590942,
      "iso2": "ID",
@@ -5121,8 +5121,8 @@
      "nama": "Eastern Indonesia Renewable Energy Project (Phase 1)",
      "id": "pi_XM_DAC_46004_51209_001_LN3606",
      "pemberi": "Asian Development Bank",
-     "jenis": "proyek",
-     "status": "-",
+     "jenis": "pinjaman",
+     "status": "berjalan",
      "nilai_usd": 56350000,
      "iso2": "ID",
      "url": "https://d-portal.org/ctrack.html#view=act&aid=XM-DAC-46004-51209-001-LN3606"
@@ -5361,8 +5361,8 @@
     {
      "p": "Eastern Indonesia Renewable Energy Project (Phase 1)",
      "o": {
-      "id": "Asian Development Bank",
-      "en": "Asian Development Bank"
+      "id": "Asian Development Bank, status berjalan",
+      "en": "Asian Development Bank, status berjalan"
      },
      "n": {
       "id": "USD 56 juta (USD komitmen aktivitas (konversi oleh d-portal))",

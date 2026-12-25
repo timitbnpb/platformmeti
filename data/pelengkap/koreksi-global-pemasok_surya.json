@@ -21,6 +21,18 @@
     "situs",
     "logo"
    ]
+  },
+  {
+   "id": "en_f25121cd4f",
+   "isi": {
+    "tahun_berdiri": 2006
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.gcltech.com/about.html"
+   },
+   "ganti": [
+    "tahun_berdiri"
+   ]
   }
  ]
 }

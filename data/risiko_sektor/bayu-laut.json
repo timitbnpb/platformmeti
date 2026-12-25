@@ -1,0 +1,1463 @@
+{
+ "sektor": [
+  {
+   "kode": "bayu",
+   "nama": {
+    "id": "Tenaga angin",
+    "en": "Wind power"
+   },
+   "risiko": [
+    {
+     "id": "bayu-lahan",
+     "nama": {
+      "id": "Hak atas lahan tapak tidak beres",
+      "en": "Site land rights remain unresolved"
+     },
+     "jenis": "izin-lahan",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Satu kasus besar di Indonesia berakhir dengan pemutusan proyek, sehingga dampaknya maksimal.",
+      "en": "One major Indonesian case ended in termination, so impact is maximal."
+     },
+     "bukti": {
+      "id": "Proyek Samas 50 MW diakhiri PLN setelah masalah lahan tidak selesai.",
+      "en": "PLN terminated the 50 MW Samas project after a land problem was not resolved."
+     },
+     "contoh_indonesia": {
+      "id": "PLTB Samas di Bantul: lahan milik Sri Sultan, tambahan waktu diminta dua tahun, lalu diputus.",
+      "en": "Samas wind farm in Bantul: land owned by the Sultan, a two year extension was requested, then it was terminated."
+     },
+     "mitigasi": {
+      "id": "Pastikan hak pakai lahan tertulis sebelum tanda tangan perjanjian jual beli listrik.",
+      "en": "Secure written land use rights before signing the power purchase agreement."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bayu-laut-9"
+     ]
+    },
+    {
+     "id": "bayu-tarif",
+     "nama": {
+      "id": "Tarif beli listrik tidak menutup biaya",
+      "en": "Purchase tariff does not cover costs"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "PLN pembeli utama dan harga murah disebut sebagai tantangan utama oleh pemerintah sendiri.",
+      "en": "PLN is the main buyer and the government itself names a cheaper price as the main challenge."
+     },
+     "bukti": {
+      "id": "Pejabat ESDM meminta tahap kedua berharga di bawah biaya pokok produksi.",
+      "en": "An energy ministry official asked for second phase prices below the generation cost benchmark."
+     },
+     "contoh_indonesia": {
+      "id": "Samas juga dilaporkan batal karena tarif rendah; tarif Sidrap US$0,11 per kWh berbanding biaya pokok Sulsel US$0,07.",
+      "en": "Samas was also reported cancelled over a low tariff; Sidrap's tariff was US$0.11 per kWh against a South Sulawesi cost of US$0.07."
+     },
+     "mitigasi": {
+      "id": "Sepakati tarif dan indeksasi sebelum studi mahal; ikuti lelang dengan batas harga yang jelas.",
+      "en": "Agree tariff and indexation before costly studies; join auctions with a clear price ceiling."
+     },
+     "penanggung": {
+      "id": "Pemerintah dan PLN",
+      "en": "Government and PLN"
+     },
+     "sumber": [
+      "bayu-laut-9",
+      "bayu-laut-10",
+      "bayu-laut-14"
+     ]
+    },
+    {
+     "id": "bayu-angin",
+     "nama": {
+      "id": "Produksi di bawah perkiraan pra konstruksi",
+      "en": "Output falls short of the pre construction estimate"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Bias ini tampak pada ratusan tahun data pembangkit, tetapi besarnya sedang.",
+      "en": "The bias shows across hundreds of plant years of data, but its size is moderate."
+     },
+     "bukti": {
+      "id": "Kajian 707 tahun data menemukan produksi nyata 6,6 sampai 7,4 persen di bawah nilai tengah perkiraan.",
+      "en": "A study of 707 plant years found realised output 6.6 to 7.4 percent below the median estimate."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Ukur angin di tapak minimal setahun penuh dan pakai perkiraan konservatif untuk pinjaman.",
+      "en": "Measure wind on site for at least a full year and use conservative estimates for debt sizing."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemberi pinjaman",
+      "en": "Developer and lenders"
+     },
+     "sumber": [
+      "bayu-laut-5"
+     ]
+    },
+    {
+     "id": "bayu-jaringan",
+     "nama": {
+      "id": "Antrean dan kesiapan sambungan jaringan",
+      "en": "Grid connection queue and readiness"
+     },
+     "jenis": "konstruksi",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Di Amerika Serikat sebagian besar permohonan sambungan tidak sampai beroperasi.",
+      "en": "In the United States most connection requests never reach operation."
+     },
+     "bukti": {
+      "id": "Hanya 20 persen permohonan proyek angin 2000 sampai 2019 yang beroperasi pada akhir 2024.",
+      "en": "Only 20 percent of wind requests from 2000 to 2019 were operating by the end of 2024."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Lakukan studi jaringan sejak awal dan cocokkan jadwal dengan RUPTL.",
+      "en": "Run grid studies early and align the schedule with the national power plan."
+     },
+     "penanggung": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "sumber": [
+      "bayu-laut-1"
+     ]
+    },
+    {
+     "id": "bayu-variabel",
+     "nama": {
+      "id": "Keluaran berubah ubah menekan operasi sistem",
+      "en": "Variable output strains system operation"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Sudah diakui sebagai tantangan di PLTB Tolo, tetapi bisa dikelola.",
+      "en": "Already acknowledged as a challenge at Tolo, but manageable."
+     },
+     "bukti": {
+      "id": "ESDM menyebut prakiraan cuaca dibutuhkan PLN untuk menjaga pasokan dan cadangan.",
+      "en": "The ministry said PLN needs weather forecasting to balance supply and reserves."
+     },
+     "contoh_indonesia": {
+      "id": "PLTB Tolo 72 MW di Jeneponto; proyek Tanah Laut direncanakan dengan baterai 10 MWh.",
+      "en": "Tolo 72 MW in Jeneponto; the Tanah Laut project is planned with a 10 MWh battery."
+     },
+     "mitigasi": {
+      "id": "Pasang prakiraan produksi harian dan baterai pada sistem yang kecil.",
+      "en": "Set up daily output forecasting and batteries on small grids."
+     },
+     "penanggung": {
+      "id": "PLN dan pengembang",
+      "en": "PLN and developer"
+     },
+     "sumber": [
+      "bayu-laut-14",
+      "bayu-laut-12"
+     ]
+    },
+    {
+     "id": "bayu-jadwal",
+     "nama": {
+      "id": "Jadwal operasi mundur bertahun tahun",
+      "en": "Commercial operation slips by years"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Dua dari tiga proyek yang pada 2018 disebut akan menyusul Sidrap I belum beroperasi.",
+      "en": "Two of the three projects described in 2018 as following Sidrap I are still not operating."
+     },
+     "bukti": {
+      "id": "Pada 2018 ESDM menyebut Sidrap II, Jeneponto, dan Tanah Laut akan menyusul; hanya Jeneponto (Tolo) yang tercatat beroperasi.",
+      "en": "In 2018 the energy ministry said Sidrap II, Jeneponto and Tanah Laut would follow; only Jeneponto (Tolo) is recorded as operating."
+     },
+     "contoh_indonesia": {
+      "id": "Tanah Laut 70 MW baru meneken perjanjian jual beli listrik pada Mei 2023 dan masih berstatus izin di data platform.",
+      "en": "Tanah Laut 70 MW signed its power purchase agreement only in May 2023 and is still at permit stage in platform data."
+     },
+     "mitigasi": {
+      "id": "Tetapkan tenggat pendanaan dengan syarat perpanjangan yang jelas.",
+      "en": "Set financial close deadlines with clear extension terms."
+     },
+     "penanggung": {
+      "id": "Pengembang dan PLN",
+      "en": "Developer and PLN"
+     },
+     "sumber": [
+      "bayu-laut-11",
+      "bayu-laut-12",
+      "bayu-laut-4",
+      "bayu-laut-30"
+     ]
+    },
+    {
+     "id": "bayu-biaya",
+     "nama": {
+      "id": "Suku bunga dan harga pasok naik setelah harga dikunci",
+      "en": "Interest rates and supply prices rise after the price is fixed"
+     },
+     "jenis": "biaya",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Jarang di darat, tetapi pada proyek lepas pantai besar bisa menghentikan proyek.",
+      "en": "Rare onshore, but it can stop a large offshore project."
+     },
+     "bukti": {
+      "id": "Pada 2025 Orsted menghentikan Hornsea 4 2,4 GW dalam bentuk saat itu karena biaya pasok, suku bunga, dan risiko jadwal.",
+      "en": "In 2025 Orsted discontinued the 2.4 GW Hornsea 4 in its then form over supply chain costs, interest rates and schedule risk."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Kunci kontrak pasok dan pembiayaan berdekatan dengan penetapan tarif.",
+      "en": "Lock supply and financing contracts close to when the tariff is set."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bayu-laut-16"
+     ]
+    },
+    {
+     "id": "bayu-warga",
+     "nama": {
+      "id": "Penolakan warga dan proses perizinan",
+      "en": "Local objection and permitting decisions"
+     },
+     "jenis": "lingkungan-sosial",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Di Inggris Raya banyak permohonan ditolak; bukti penolakan di Indonesia belum ditemukan.",
+      "en": "Many applications are refused in Great Britain; no Indonesian evidence of refusal was found."
+     },
+     "bukti": {
+      "id": "Dari 1.324 permohonan angin darat dengan putusan akhir 1990 sampai 2017, 568 ditolak atau bandingnya gagal.",
+      "en": "Of 1,324 onshore wind applications with a final decision from 1990 to 2017, 568 were refused or lost appeal."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Libatkan warga sejak pemilihan tapak, atur jarak kebisingan, dan bagikan manfaat lokal.",
+      "en": "Engage residents from site selection, set noise setbacks and share local benefits."
+     },
+     "penanggung": {
+      "id": "Pengembang dan pemerintah daerah",
+      "en": "Developer and local government"
+     },
+     "sumber": [
+      "bayu-laut-2"
+     ]
+    },
+    {
+     "id": "bayu-gugatan",
+     "nama": {
+      "id": "Gugatan atas dokumen lingkungan",
+      "en": "Litigation over environmental review"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 2,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Angkanya berasal dari sistem hukum Amerika Serikat, sehingga peluang di Indonesia dinilai rendah.",
+      "en": "The figure comes from the US legal system, so likelihood in Indonesia is rated low."
+     },
+     "bukti": {
+      "id": "Di Amerika Serikat, 8 dari 16 proyek angin di atas 20 MW yang menyelesaikan kajian dampak lingkungan penuh (EIS) pada 2009 sampai 2023 digugat. RFF menemukan lama pengembangan proyek yang digugat serupa dengan yang tidak.",
+      "en": "In the United States, 8 of 16 wind projects above 20 MW that completed a full environmental impact statement from 2009 to 2023 faced court challenges. RFF found development timelines similar with and without challenges."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Susun kajian dampak yang lengkap dan terbuka, terutama untuk burung dan kelelawar.",
+      "en": "Prepare a complete and open impact assessment, especially on birds and bats."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bayu-laut-6"
+     ]
+    },
+    {
+     "id": "bayu-komponen",
+     "nama": {
+      "id": "Kerusakan komponen besar, misalnya bilah",
+      "en": "Major component failure such as a blade"
+     },
+     "jenis": "teknologi",
+     "tahap": "operasi",
+     "peluang": 2,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Jarang, tetapi satu kejadian bisa menghentikan seluruh ladang angin.",
+      "en": "Rare, but one event can halt a whole wind farm."
+     },
+     "bukti": {
+      "id": "Bilah patah di Vineyard Wind pada Juli 2024 membuat otoritas menghentikan produksi semua turbin.",
+      "en": "A blade failure at Vineyard Wind in July 2024 led regulators to suspend power from all turbines."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Inspeksi bilah berkala, jaminan pabrikan, dan asuransi gangguan usaha.",
+      "en": "Regular blade inspection, manufacturer warranty and business interruption insurance."
+     },
+     "penanggung": {
+      "id": "Operator dan pabrikan",
+      "en": "Operator and manufacturer"
+     },
+     "sumber": [
+      "bayu-laut-17"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "bayu-as-jumlah",
+     "ukuran": {
+      "id": "Permohonan sambungan proyek angin yang akhirnya beroperasi (jumlah proyek)",
+      "en": "Wind connection requests that reached operation (by number)"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 20,
+     "tahun": "2000-2019, status akhir 2024",
+     "batas": {
+      "id": "Amerika Serikat saja; permohonan sambungan bukan proyek matang; yang masih aktif belum final.",
+      "en": "United States only; a request is not a mature project; active ones are not final."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "bayu-laut-1"
+     ]
+    },
+    {
+     "id": "bayu-as-mw",
+     "ukuran": {
+      "id": "Kapasitas angin dalam antrean yang akhirnya beroperasi",
+      "en": "Queued wind capacity that reached operation"
+     },
+     "wilayah": "negara lain",
+     "n": null,
+     "dari": null,
+     "persen": 15,
+     "tahun": "2000-2019, status akhir 2024",
+     "batas": {
+      "id": "Sama seperti di atas, dihitung per megawatt.",
+      "en": "As above, counted per megawatt."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "bayu-laut-1"
+     ]
+    },
+    {
+     "id": "bayu-gb",
+     "ukuran": {
+      "id": "Permohonan angin darat dengan putusan akhir yang mendapat izin",
+      "en": "Onshore wind applications with a final decision that won consent"
+     },
+     "wilayah": "negara lain",
+     "n": 756,
+     "dari": 1324,
+     "persen": 57.1,
+     "tahun": "1990-2017",
+     "batas": {
+      "id": "Inggris Raya; 435 permohonan lain masih menunggu, ditarik, atau ditinggalkan dan tidak dihitung; persentase dihitung dari tabel makalah.",
+      "en": "Great Britain; 435 other applications were pending, withdrawn or abandoned and are excluded; percentage derived from the paper's table."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "bayu-laut-2"
+     ]
+    },
+    {
+     "id": "bayu-id",
+     "ukuran": {
+      "id": "Entri proyek angin di data platform yang berstatus beroperasi",
+      "en": "Wind entries in platform data marked operating"
+     },
+     "wilayah": "Indonesia",
+     "n": 3,
+     "dari": 45,
+     "persen": 6.7,
+     "tahun": "2026",
+     "batas": {
+      "id": "Entri bisa ganda atau berupa rencana awal, sehingga ini bukan peluang keberhasilan per proyek. Status Kluet 10 MW hanya dari GEM dan perlu diverifikasi.",
+      "en": "Entries may be duplicated or very early plans, so this is not a per project success probability. The 10 MW Kluet status comes only from GEM and needs checking."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "bayu-laut-4"
+     ]
+    }
+   ],
+   "biaya_waktu": [
+    {
+     "ukuran": {
+      "id": "Rata rata pembengkakan biaya proyek angin",
+      "en": "Average wind project cost overrun"
+     },
+     "nilai": 13,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "wilayah": "dunia",
+     "tahun": "2023",
+     "sumber": [
+      "bayu-laut-7"
+     ]
+    },
+    {
+     "ukuran": {
+      "id": "Selisih produksi nyata terhadap perkiraan pra konstruksi pada 94 pembangkit angin di enam negara, sebagian besar Amerika Serikat (nilai batas bawah bias)",
+      "en": "Shortfall of realised output against the pre construction estimate at 94 wind plants in six countries, mostly the United States (lower bound)"
+     },
+     "nilai": 6.6,
+     "satuan": {
+      "id": "persen (sampai 7,4)",
+      "en": "percent (up to 7.4)"
+     },
+     "wilayah": "negara lain",
+     "tahun": "2026",
+     "sumber": [
+      "bayu-laut-5"
+     ]
+    }
+   ],
+   "gagal": [
+    {
+     "nama": {
+      "id": "PLTB Samas 50 MW",
+      "en": "Samas 50 MW wind farm"
+     },
+     "tempat": {
+      "id": "Bantul, DI Yogyakarta",
+      "en": "Bantul, Yogyakarta"
+     },
+     "tahun": 2017,
+     "sebab": {
+      "id": "Masalah lahan menurut PLN; tarif rendah menurut pejabat daerah yang dikutip media.",
+      "en": "Land problem according to PLN; low tariff according to a provincial official quoted in the press."
+     },
+     "pelajaran": {
+      "id": "Selesaikan lahan dan tarif sebelum menetapkan tenggat pendanaan.",
+      "en": "Settle land and tariff before fixing financing deadlines."
+     },
+     "sumber": [
+      "bayu-laut-9",
+      "bayu-laut-10"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTB Tanah Laut 70 MW (tertunda, belum batal)",
+      "en": "Tanah Laut 70 MW wind farm (delayed, not cancelled)"
+     },
+     "tempat": {
+      "id": "Kalimantan Selatan",
+      "en": "South Kalimantan"
+     },
+     "tahun": 2023,
+     "sebab": {
+      "id": "Pada 2018 ditargetkan beroperasi 2021 oleh konsorsium pengembang lain; perjanjian jual beli listrik dengan konsorsium saat ini baru diteken 2023. Penyebab resmi tidak ditemukan.",
+      "en": "In 2018 a different developer consortium targeted operation in 2021; the current consortium signed the purchase agreement only in 2023. No official cause was found."
+     },
+     "pelajaran": {
+      "id": "Pengumuman rencana belum berarti proyek siap dibiayai.",
+      "en": "An announced plan is not yet a financeable project."
+     },
+     "sumber": [
+      "bayu-laut-11",
+      "bayu-laut-12",
+      "bayu-laut-4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Hornsea 4, angin lepas pantai 2,4 GW",
+      "en": "Hornsea 4 offshore wind, 2.4 GW"
+     },
+     "tempat": {
+      "id": "Inggris",
+      "en": "United Kingdom"
+     },
+     "tahun": 2025,
+     "sebab": {
+      "id": "Biaya pasok dan suku bunga naik, risiko jadwal bertambah.",
+      "en": "Supply costs and interest rates rose and schedule risk grew."
+     },
+     "pelajaran": {
+      "id": "Harga kontrak yang dikunci terlalu dini bisa tidak lagi layak.",
+      "en": "A contract price fixed too early can stop being viable."
+     },
+     "sumber": [
+      "bayu-laut-16"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Vineyard Wind, bilah turbin patah (produksi dihentikan sementara)",
+      "en": "Vineyard Wind blade failure (temporary shutdown)"
+     },
+     "tempat": {
+      "id": "Massachusetts, Amerika Serikat",
+      "en": "Massachusetts, United States"
+     },
+     "tahun": 2024,
+     "sebab": {
+      "id": "Kegagalan bilah pada 13 Juli 2024.",
+      "en": "Blade failure on 13 July 2024."
+     },
+     "pelajaran": {
+      "id": "Satu cacat komponen bisa menghentikan seluruh pembangkit.",
+      "en": "One component defect can halt the whole plant."
+     },
+     "sumber": [
+      "bayu-laut-17"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "PLTB Sidrap I 75 MW",
+      "en": "Sidrap I 75 MW"
+     },
+     "tempat": {
+      "id": "Sidrap, Sulawesi Selatan",
+      "en": "Sidrap, South Sulawesi"
+     },
+     "tahun": 2018,
+     "kunci": {
+      "id": "Dibangun sekitar 2,5 tahun dengan investasi US$150 juta oleh pengembang swasta dengan kontrak PLN.",
+      "en": "Built in about 2.5 years with US$150 million from a private developer under a PLN contract."
+     },
+     "sumber": [
+      "bayu-laut-13",
+      "bayu-laut-9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTB Tolo 72 MW",
+      "en": "Tolo 72 MW"
+     },
+     "tempat": {
+      "id": "Jeneponto, Sulawesi Selatan",
+      "en": "Jeneponto, South Sulawesi"
+     },
+     "tahun": 2019,
+     "kunci": {
+      "id": "Mulai komersial Mei 2019 sebagai bagian program 35.000 MW, dengan komponen dalam negeri sekitar 40 persen.",
+      "en": "Commercial since May 2019 under the 35,000 MW programme, with about 40 percent local content."
+     },
+     "sumber": [
+      "bayu-laut-14"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Di Amerika Serikat, hanya 1 dari 5 permohonan sambungan proyek angin yang diajukan 2000 sampai 2019 sudah beroperasi pada akhir 2024.",
+      "en": "In the United States only 1 in 5 wind connection requests filed from 2000 to 2019 was operating by the end of 2024."
+     },
+     "n": 1,
+     "dari": 5,
+     "sumber": [
+      "bayu-laut-1"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di Inggris Raya, sekitar 4 dari 10 permohonan angin darat yang diputus pada 1990 sampai 2017 tidak mendapat izin.",
+      "en": "In Great Britain about 4 in 10 onshore wind applications decided from 1990 to 2017 did not get consent."
+     },
+     "n": 4,
+     "dari": 10,
+     "sumber": [
+      "bayu-laut-2"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di data platform 2026, hanya 3 dari 45 entri proyek angin Indonesia yang berstatus beroperasi.",
+      "en": "In 2026 platform data only 3 of 45 Indonesian wind entries are marked operating."
+     },
+     "n": 3,
+     "dari": 45,
+     "sumber": [
+      "bayu-laut-4"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di Amerika Serikat, 1 dari 2 proyek angin yang menyelesaikan kajian dampak lingkungan penuh pada 2009 sampai 2023 digugat ke pengadilan (8 dari 16).",
+      "en": "In the United States 1 in 2 wind projects that completed a full environmental impact statement from 2009 to 2023 faced a lawsuit (8 of 16)."
+     },
+     "n": 8,
+     "dari": 16,
+     "sumber": [
+      "bayu-laut-6"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di Inggris Raya, hampir 2 dari 3 permohonan proyek energi terbarukan pada 2018 sampai 2023 ditinggalkan, ditolak, ditarik, atau kedaluwarsa di tahap perencanaan.",
+      "en": "In Great Britain nearly 2 in 3 renewable energy planning applications from 2018 to 2023 were abandoned, refused, withdrawn or expired."
+     },
+     "n": 2,
+     "dari": 3,
+     "sumber": [
+      "bayu-laut-3"
+     ]
+    }
+   ]
+  },
+  {
+   "kode": "energi-laut",
+   "nama": {
+    "id": "Energi laut (ombak, arus, panas laut)",
+    "en": "Ocean energy (waves, currents, ocean heat)"
+   },
+   "risiko": [
+    {
+     "id": "laut-teknologi",
+     "nama": {
+      "id": "Perangkat gagal atau ditarik lebih awal",
+      "en": "Devices fail or are withdrawn early"
+     },
+     "jenis": "teknologi",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Hampir sepertiga penempatan turbin arus gagal atau ditarik, dan kegagalan di laut mahal.",
+      "en": "Nearly a third of tidal turbine deployments failed or were withdrawn, and failure at sea is costly."
+     },
+     "bukti": {
+      "id": "Dari 58 penempatan 2003 sampai 2020, 18 persen gagal dan 14 persen ditarik; penyebab terbanyak bilah.",
+      "en": "Of 58 deployments from 2003 to 2020, 18 percent failed and 14 percent were withdrawn; blades were the top cause."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Pakai perangkat yang sudah teruji di laut, mulai dari satu unit, dan minta jaminan kinerja.",
+      "en": "Use sea proven devices, start with one unit and require performance guarantees."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bayu-laut-18"
+     ]
+    },
+    {
+     "id": "laut-pendanaan",
+     "nama": {
+      "id": "Pemasok teknologi kehabisan dana",
+      "en": "The technology supplier runs out of money"
+     },
+     "jenis": "pendanaan",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Tiga pengembang ombak di Skotlandia dan Australia masuk administrasi atau pengawasan kurator (receivership) pada 2014 sampai 2015.",
+      "en": "Three wave developers in Scotland and Australia entered administration or receivership in 2014 and 2015."
+     },
+     "bukti": {
+      "id": "Pelamis masuk administrasi 2014, pengujian Aquamarine berakhir 2015 saat perusahaan masuk administrasi, Oceanlinx masuk receivership 2014.",
+      "en": "Pelamis entered administration in 2014, Aquamarine's testing ended in 2015 when it entered administration, Oceanlinx went into receivership in 2014."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Periksa kekuatan modal pemasok, amankan hak pakai desain, dan siapkan pemasok pengganti.",
+      "en": "Check the supplier's capital, secure design usage rights and line up a replacement."
+     },
+     "penanggung": {
+      "id": "Pengembang dan penyandang dana",
+      "en": "Developer and funders"
+     },
+     "sumber": [
+      "bayu-laut-22",
+      "bayu-laut-23",
+      "bayu-laut-24"
+     ]
+    },
+    {
+     "id": "laut-pembeli",
+     "nama": {
+      "id": "Kontrak pembelian listrik tidak kunjung terbit",
+      "en": "The power purchase contract does not materialise"
+     },
+     "jenis": "pembeli-tarif",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Rencana arus laut Tidal Bridge di Flores sudah bertahun tahun menunggu persetujuan PLN.",
+      "en": "The Tidal Bridge tidal plan in Flores has waited years for PLN approval."
+     },
+     "bukti": {
+      "id": "Pada 2022 persiapan investasi Tidal Bridge masih menunggu persetujuan PLN sebagai pembeli.",
+      "en": "In 2022 Tidal Bridge's investment still awaited approval from PLN as buyer."
+     },
+     "contoh_indonesia": {
+      "id": "Larantuka, Flores Timur: nota kesepahaman dengan PLN sejak 2018, belum ada pembangkit.",
+      "en": "Larantuka, East Flores: a memorandum with PLN since 2018, no plant yet."
+     },
+     "mitigasi": {
+      "id": "Tetapkan mekanisme harga khusus proyek percontohan sebelum meminta investasi.",
+      "en": "Set a pilot specific pricing mechanism before asking for investment."
+     },
+     "penanggung": {
+      "id": "Pemerintah dan PLN",
+      "en": "Government and PLN"
+     },
+     "sumber": [
+      "bayu-laut-28",
+      "bayu-laut-31"
+     ]
+    },
+    {
+     "id": "laut-rencana",
+     "nama": {
+      "id": "Proyek keluar masuk rencana kelistrikan",
+      "en": "Projects drop in and out of the national power plan"
+     },
+     "jenis": "aturan",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Satu proyek pernah dikeluarkan dari rencana, lalu energi laut dimuat lagi pada 2025.",
+      "en": "One project was dropped from the plan, then ocean energy was listed again in 2025."
+     },
+     "bukti": {
+      "id": "Menurut Tidal Bridge, proyek Larantuka tidak dimasukkan lagi dalam RUPTL 2021; RUPTL 2025 sampai 2034 memuat 40 MW energi laut.",
+      "en": "According to Tidal Bridge, the Larantuka project was left out of the 2021 plan; the 2025 to 2034 plan lists 40 MW of ocean energy."
+     },
+     "contoh_indonesia": {
+      "id": "Target 20 MW di NTB dan 20 MW di NTT mulai 2028.",
+      "en": "Targets of 20 MW in West and 20 MW in East Nusa Tenggara from 2028."
+     },
+     "mitigasi": {
+      "id": "Tautkan studi ke lokasi dan tahun di RUPTL serta pantau tiap revisi.",
+      "en": "Tie studies to plan locations and years and watch each revision."
+     },
+     "penanggung": {
+      "id": "Kementerian ESDM",
+      "en": "Energy ministry"
+     },
+     "sumber": [
+      "bayu-laut-28",
+      "bayu-laut-27"
+     ]
+    },
+    {
+     "id": "laut-data",
+     "nama": {
+      "id": "Data arus, gelombang, dan suhu laut di tapak belum cukup",
+      "en": "Site data on currents, waves and sea temperature are insufficient"
+     },
+     "jenis": "sumber-daya",
+     "tahap": "persiapan",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Potensi nasional besar, tetapi angka tapak perlu survei sendiri; kajian menunjukkan lokasi arus sangat cepat lebih sering gagal.",
+      "en": "National potential is large, but each site needs its own survey; research shows very fast current sites fail more often."
+     },
+     "bukti": {
+      "id": "Perangkat di lokasi berarus tinggi lebih sering gagal dan bilah rusak karena beban diremehkan.",
+      "en": "Devices in high velocity sites failed more often and blades broke because loads were underestimated."
+     },
+     "contoh_indonesia": {
+      "id": "Selat Madura pernah dipakai uji purwarupa tetapi potensinya dinilai tidak memadai; Larantuka disurvei lepas pantai pada 2022.",
+      "en": "Madura Strait hosted a prototype test but its resource was judged inadequate; Larantuka had an offshore survey in 2022."
+     },
+     "mitigasi": {
+      "id": "Ukur arus dan gelombang setahun penuh termasuk musim ekstrem sebelum memilih alat.",
+      "en": "Measure currents and waves for a full year including extremes before choosing a device."
+     },
+     "penanggung": {
+      "id": "Pengembang",
+      "en": "Developer"
+     },
+     "sumber": [
+      "bayu-laut-18",
+      "bayu-laut-30",
+      "bayu-laut-29"
+     ]
+    },
+    {
+     "id": "laut-pasang",
+     "nama": {
+      "id": "Kecelakaan saat penarikan dan pemasangan",
+      "en": "Accidents during towing and installation"
+     },
+     "jenis": "konstruksi",
+     "tahap": "bangun",
+     "peluang": 3,
+     "dampak": 5,
+     "alasan_nilai": {
+      "id": "Dua proyek percontohan gagal saat penarikan atau pemasangan, sebelum beroperasi.",
+      "en": "Two demonstration projects failed during towing or installation, before operating."
+     },
+     "bukti": {
+      "id": "greenWAVE miring saat ditarik lalu tenggelam; pipa air dingin 1.000 m di India jatuh saat konstruksi.",
+      "en": "greenWAVE listed during towing and sank; India's 1,000 m cold water pipe was dropped during construction."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Rencanakan jendela cuaca, latihan pemasangan, dan asuransi pengangkutan laut.",
+      "en": "Plan weather windows, installation rehearsal and marine transit insurance."
+     },
+     "penanggung": {
+      "id": "Kontraktor dan penanggung asuransi",
+      "en": "Contractor and insurer"
+     },
+     "sumber": [
+      "bayu-laut-24",
+      "bayu-laut-26"
+     ]
+    },
+    {
+     "id": "laut-skala",
+     "nama": {
+      "id": "Panas laut belum terbukti pada skala komersial",
+      "en": "Ocean thermal is unproven at commercial scale"
+     },
+     "jenis": "biaya",
+     "tahap": "persiapan",
+     "peluang": 4,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Unit yang pernah berjalan masih kecil, sehingga biaya skala besar tidak pasti.",
+      "en": "Units that have run are small, so large scale cost is uncertain."
+     },
+     "bukti": {
+      "id": "Kajian OES menyebut belum ada unit peraga 2,5 MW ke atas; pembangkit tersambung jaringan di Hawaii hanya 105 kW.",
+      "en": "The OES paper notes there is no demonstration unit of 2.5 MW or more; the grid connected Hawaii plant is 105 kW."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Mulai dari unit peraga dengan hibah dan hasil samping seperti air tawar.",
+      "en": "Start with a grant funded demonstrator with by products such as fresh water."
+     },
+     "penanggung": {
+      "id": "Pemerintah dan lembaga riset",
+      "en": "Government and research institutes"
+     },
+     "sumber": [
+      "bayu-laut-25"
+     ]
+    },
+    {
+     "id": "laut-operasi",
+     "nama": {
+      "id": "Perawatan bawah laut sulit dan hasil di bawah rencana",
+      "en": "Subsea maintenance is hard and yield misses plan"
+     },
+     "jenis": "operasi",
+     "tahap": "operasi",
+     "peluang": 4,
+     "dampak": 3,
+     "alasan_nilai": {
+      "id": "Keandalan bermasalah bahkan pada proyek yang berhasil.",
+      "en": "Reliability was a problem even at the successful project."
+     },
+     "bukti": {
+      "id": "14 persen penempatan menghasilkan kurang dari rencana; MeyGen mengakui keandalan bermasalah di awal.",
+      "en": "14 percent of deployments generated less than planned; MeyGen acknowledged early reliability problems."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Rancang turbin mudah diangkat, simpan suku cadang, dan siapkan kapal sewa.",
+      "en": "Design retrievable turbines, stock spares and arrange vessels."
+     },
+     "penanggung": {
+      "id": "Operator",
+      "en": "Operator"
+     },
+     "sumber": [
+      "bayu-laut-18",
+      "bayu-laut-20",
+      "bayu-laut-21"
+     ]
+    },
+    {
+     "id": "laut-badai",
+     "nama": {
+      "id": "Kerusakan oleh gelombang besar dan arus ekstrem",
+      "en": "Damage from heavy seas and extreme flows"
+     },
+     "jenis": "cuaca-bencana",
+     "tahap": "operasi",
+     "peluang": 3,
+     "dampak": 4,
+     "alasan_nilai": {
+      "id": "Perangkat ombak justru ditempatkan di perairan berenergi tinggi.",
+      "en": "Wave devices sit in high energy water by design."
+     },
+     "bukti": {
+      "id": "Oceanlinx MK3 lepas dari tambatan dan tenggelam di Port Kembla pada 2010.",
+      "en": "Oceanlinx MK3 broke its moorings and sank at Port Kembla in 2010."
+     },
+     "contoh_indonesia": null,
+     "mitigasi": {
+      "id": "Rancang tambatan untuk kejadian ekstrem dan sediakan prosedur penarikan.",
+      "en": "Design moorings for extreme events and keep a retrieval procedure."
+     },
+     "penanggung": {
+      "id": "Pengembang dan penanggung asuransi",
+      "en": "Developer and insurer"
+     },
+     "sumber": [
+      "bayu-laut-24"
+     ]
+    }
+   ],
+   "keberhasilan": [
+    {
+     "id": "laut-arus-baik",
+     "ukuran": {
+      "id": "Penempatan turbin arus laut yang berkinerja baik",
+      "en": "Tidal stream deployments that performed well"
+     },
+     "wilayah": "dunia",
+     "n": null,
+     "dari": null,
+     "persen": 54,
+     "tahun": "2003-2020",
+     "batas": {
+      "id": "Sebagian besar unit kecil dan percontohan; berkinerja baik tidak berarti untung secara komersial.",
+      "en": "Mostly small demonstration units; performing well does not mean commercially profitable."
+     },
+     "bukti": "kajian",
+     "sumber": [
+      "bayu-laut-18"
+     ]
+    },
+    {
+     "id": "laut-eropa-air",
+     "ukuran": {
+      "id": "Kapasitas turbin arus laut yang dipasang di Eropa sejak 2010 dan masih berada di air pada 2021 (MW)",
+      "en": "Tidal stream capacity installed in Europe since 2010 that was still in the water in 2021 (MW)"
+     },
+     "wilayah": "negara lain",
+     "n": 11.5,
+     "dari": 30.2,
+     "persen": 38.1,
+     "tahun": "2010-2021",
+     "batas": {
+      "id": "Eropa saja; n dan dari dalam megawatt. Unit yang sudah diangkat tidak berarti gagal, banyak yang hanya uji sementara. Angka asosiasi industri, dibaca lewat media.",
+      "en": "Europe only; n and dari are megawatts. Removed units did not necessarily fail, many were temporary tests. Industry association figure read through the press."
+     },
+     "bukti": "media",
+     "sumber": [
+      "bayu-laut-20"
+     ]
+    },
+    {
+     "id": "laut-id",
+     "ukuran": {
+      "id": "Potensi energi laut Indonesia yang sudah dimanfaatkan",
+      "en": "Share of Indonesia's ocean energy potential in use"
+     },
+     "wilayah": "Indonesia",
+     "n": 0,
+     "dari": 63,
+     "persen": 0,
+     "tahun": "2025",
+     "batas": {
+      "id": "n dan dari dalam gigawatt, bukan jumlah proyek. Potensi 63 GW adalah angka kementerian.",
+      "en": "n and dari are gigawatts, not project counts. The 63 GW potential is a ministry figure."
+     },
+     "bukti": "media",
+     "sumber": [
+      "bayu-laut-27"
+     ]
+    }
+   ],
+   "biaya_waktu": [],
+   "gagal": [
+    {
+     "nama": {
+      "id": "Arus laut Tidal Bridge di Larantuka (tertunda)",
+      "en": "Tidal Bridge tidal power in Larantuka (stalled)"
+     },
+     "tempat": {
+      "id": "Flores Timur, NTT",
+      "en": "East Flores, East Nusa Tenggara"
+     },
+     "tahun": 2021,
+     "sebab": {
+      "id": "Menunggu persetujuan PLN, sempat terhambat pandemi, dan keluar dari RUPTL 2021.",
+      "en": "Awaited PLN approval, was delayed by the pandemic and dropped from the 2021 plan."
+     },
+     "pelajaran": {
+      "id": "Minat investor saja tidak cukup tanpa pembeli dan tempat di rencana kelistrikan.",
+      "en": "Investor interest is not enough without a buyer and a place in the power plan."
+     },
+     "sumber": [
+      "bayu-laut-28",
+      "bayu-laut-31"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pelamis, pengubah energi ombak",
+      "en": "Pelamis wave energy converter"
+     },
+     "tempat": {
+      "id": "Skotlandia",
+      "en": "Scotland"
+     },
+     "tahun": 2014,
+     "sebab": {
+      "id": "Perusahaan masuk administrasi setelah menguji tiga perangkat, termasuk mesin 750 kW.",
+      "en": "The company entered administration after testing three devices, including a 750 kW machine."
+     },
+     "pelajaran": {
+      "id": "Uji teknis yang berjalan belum menjamin kelangsungan usaha; simpan pengetahuannya.",
+      "en": "Working sea trials do not guarantee a viable business; preserve the knowledge."
+     },
+     "sumber": [
+      "bayu-laut-22"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Aquamarine Power, perangkat Oyster",
+      "en": "Aquamarine Power, Oyster device"
+     },
+     "tempat": {
+      "id": "Orkney, Skotlandia",
+      "en": "Orkney, Scotland"
+     },
+     "tahun": 2015,
+     "sebab": {
+      "id": "Program uji berakhir saat perusahaan masuk administrasi dan berhenti berdagang.",
+      "en": "Testing ended when the company entered administration and ceased trading."
+     },
+     "pelajaran": {
+      "id": "Dana publik untuk prototipe perlu jalur lanjutan ke pasar.",
+      "en": "Public prototype funding needs a path on to market."
+     },
+     "sumber": [
+      "bayu-laut-23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Oceanlinx greenWAVE",
+      "en": "Oceanlinx greenWAVE"
+     },
+     "tempat": {
+      "id": "Australia Selatan",
+      "en": "South Australia"
+     },
+     "tahun": 2014,
+     "sebab": {
+      "id": "Unit rusak saat ditarik, tenggelam di perairan dangkal, lalu perusahaan masuk penerimaan.",
+      "en": "The unit was damaged in tow, sank in shallow water and the company went into receivership."
+     },
+     "pelajaran": {
+      "id": "Wajibkan jaminan pembongkaran dan asuransi pengangkutan.",
+      "en": "Require a decommissioning bond and transit insurance."
+     },
+     "sumber": [
+      "bayu-laut-24"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Peraga OTEC terapung 1 MW",
+      "en": "1 MW floating OTEC demonstrator"
+     },
+     "tempat": {
+      "id": "Lepas pantai tenggara India",
+      "en": "Off the southeast coast of India"
+     },
+     "tahun": 2002,
+     "sebab": {
+      "id": "Pipa air dingin 1.000 m jatuh ke laut saat konstruksi.",
+      "en": "The 1,000 m cold water pipe was lost during construction."
+     },
+     "pelajaran": {
+      "id": "Pipa air dingin adalah bagian paling kritis; latih pemasangannya.",
+      "en": "The cold water pipe is the most critical part; rehearse its installation."
+     },
+     "sumber": [
+      "bayu-laut-26"
+     ]
+    }
+   ],
+   "berhasil": [
+    {
+     "nama": {
+      "id": "MeyGen, susunan turbin arus 6 MW",
+      "en": "MeyGen 6 MW tidal array"
+     },
+     "tempat": {
+      "id": "Pentland Firth, Skotlandia",
+      "en": "Pentland Firth, Scotland"
+     },
+     "tahun": 2018,
+     "kunci": {
+      "id": "Lokasi berarus sangat kuat dan turbin yang bisa diangkat untuk dirawat; sudah melewati 50 GWh pada 2023 meski keandalan sempat bermasalah di awal.",
+      "en": "A very strong current site and retrievable turbines; it passed 50 GWh in 2023 despite early reliability problems."
+     },
+     "sumber": [
+      "bayu-laut-21",
+      "bayu-laut-20"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pembangkit panas laut Makai 105 kW",
+      "en": "Makai 105 kW ocean thermal plant"
+     },
+     "tempat": {
+      "id": "Kona, Hawaii",
+      "en": "Kona, Hawaii"
+     },
+     "tahun": 2015,
+     "kunci": {
+      "id": "Skala peraga kecil yang tersambung jaringan.",
+      "en": "A small grid connected demonstration scale."
+     },
+     "sumber": [
+      "bayu-laut-25"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Peraga OTEC Kumejima 100 kW",
+      "en": "Kumejima 100 kW OTEC demonstrator"
+     },
+     "tempat": {
+      "id": "Okinawa, Jepang",
+      "en": "Okinawa, Japan"
+     },
+     "tahun": 2013,
+     "kunci": {
+      "id": "Didukung pemerintah prefektur dan universitas, masih beroperasi saat kajian disusun.",
+      "en": "Backed by the prefectural government and a university, still operating when the paper was written."
+     },
+     "sumber": [
+      "bayu-laut-25"
+     ]
+    }
+   ],
+   "trivia": [
+    {
+     "kalimat": {
+      "id": "Di dunia, sekitar 1 dari 2 penempatan turbin arus laut pada 2003 sampai 2020 berkinerja baik (54 persen dari 58 penempatan).",
+      "en": "Worldwide about 1 in 2 tidal stream deployments from 2003 to 2020 performed well (54 percent of 58)."
+     },
+     "n": 1,
+     "dari": 2,
+     "sumber": [
+      "bayu-laut-18"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di dunia, hampir 1 dari 5 penempatan turbin arus laut pada 2003 sampai 2020 berakhir gagal.",
+      "en": "Worldwide nearly 1 in 5 tidal stream deployments from 2003 to 2020 ended in failure."
+     },
+     "n": 1,
+     "dari": 5,
+     "sumber": [
+      "bayu-laut-18"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di dunia, sekitar 1 dari 7 penempatan turbin arus laut pada 2003 sampai 2020 ditarik lebih awal dari laut.",
+      "en": "Worldwide about 1 in 7 tidal stream deployments from 2003 to 2020 was withdrawn early."
+     },
+     "n": 1,
+     "dari": 7,
+     "sumber": [
+      "bayu-laut-18"
+     ]
+    },
+    {
+     "kalimat": {
+      "id": "Di Indonesia, dari potensi energi laut 63 GW, yang dimanfaatkan masih 0 GW (keterangan ESDM, 2025).",
+      "en": "Of Indonesia's 63 GW ocean energy potential, 0 GW was in use (ministry statement, 2025)."
+     },
+     "n": 0,
+     "dari": 63,
+     "sumber": [
+      "bayu-laut-27"
+     ]
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Tidak ditemukan rasio keberhasilan per proyek untuk angin maupun energi laut di Indonesia; angka platform hanya hitungan status entri.",
+   "en": "No per project success rate was found for wind or ocean energy in Indonesia; platform figures are only status counts."
+  },
+  {
+   "id": "Pembengkakan biaya angin 13 persen hanya dibaca lewat salinan artikel Inside Climate News di forum; buku aslinya tidak dibuka.",
+   "en": "The 13 percent wind overrun was read only through a forum copy of an Inside Climate News article; the original book was not opened."
+  },
+  {
+   "id": "Tidak ada angka rata rata keterlambatan atau pembengkakan biaya untuk energi laut.",
+   "en": "No average delay or cost overrun figure was found for ocean energy."
+  },
+  {
+   "id": "Tidak ada statistik keberhasilan khusus energi ombak; bukti ombak berupa kasus perusahaan.",
+   "en": "No wave specific success statistics; wave evidence is company cases."
+  },
+  {
+   "id": "Tidak ditemukan sumber terbuka tentang penolakan warga atas PLTB di Indonesia (laman Mongabay menolak diakses).",
+   "en": "No opened source on community objection to Indonesian wind farms (Mongabay refused access)."
+  },
+  {
+   "id": "Status proyek arus laut 40 MW dan Larantuka pada akhir 2026 tidak pasti; data platform belum punya entri energi laut.",
+   "en": "End 2026 status of the 40 MW tidal pilots and Larantuka is uncertain; platform data has no ocean energy entries."
+  },
+  {
+   "id": "Risiko izin ruang laut untuk energi laut tidak dimuat karena tidak ada sumber yang berhasil dibuka (laman resmi menolak diakses).",
+   "en": "The marine space permit risk for ocean energy was left out because no source could be opened (official pages refused access)."
+  },
+  {
+   "id": "Angka tambahan waktu 4,2 tahun akibat gugatan (POWER Magazine) dibuang karena tidak ada di laporan RFF yang dirujuknya.",
+   "en": "The 4.2 year litigation delay figure (POWER Magazine) was removed because it is not in the RFF report it cites."
+  }
+ ],
+ "sumber": {
+  "bayu-laut-1": {
+   "judul": "Queued Up: 2025 Edition",
+   "penerbit": "Lawrence Berkeley National Laboratory",
+   "tahun": 2025,
+   "tanggal": "2025-12",
+   "url": "https://emp.lbl.gov/sites/default/files/2025-12/Queued%20Up%202025%20Edition%20-%2012.15.2025.pdf"
+  },
+  "bayu-laut-2": {
+   "judul": "The role of community acceptance in planning outcomes for onshore wind and solar farms: An energy justice analysis / Roddis et al., Applied Energy 226",
+   "penerbit": "Tethys (PNNL), salinan makalah",
+   "tahun": 2018,
+   "tanggal": null,
+   "url": "https://tethys.pnnl.gov/sites/default/files/publications/Roddis_et_al_2018.pdf"
+  },
+  "bayu-laut-3": {
+   "judul": "Two-thirds of green energy projects in Great Britain fail to clear planning stage",
+   "penerbit": "The Guardian via Yahoo Finance",
+   "tahun": 2024,
+   "tanggal": "2024-06-24",
+   "url": "https://uk.finance.yahoo.com/news/two-thirds-green-energy-projects-103426307.html"
+  },
+  "bayu-laut-4": {
+   "judul": "Data proyek terpadu platform METI",
+   "penerbit": "Platform METI",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://direktori.metiires.or.id/data/proyek_terpadu.json"
+  },
+  "bayu-laut-5": {
+   "judul": "Biases in preconstruction estimates of wind plant annual energy production (Wind Energ. Sci. 11)",
+   "penerbit": "Hammond dan Simley, EAWE",
+   "tahun": 2026,
+   "tanggal": "2026-04-17",
+   "url": "https://wes.copernicus.org/articles/11/1251/2026/wes-11-1251-2026.pdf"
+  },
+  "bayu-laut-6": {
+   "judul": "Taking Green Energy Projects to Court: NEPA Review and Court Challenges to Renewable Energy (Report 25-15)",
+   "penerbit": "Resources for the Future",
+   "tahun": 2025,
+   "tanggal": "2025-10",
+   "url": "https://media.rff.org/documents/Updated_Report_25-15.pdf"
+  },
+  "bayu-laut-7": {
+   "judul": "How big energy projects get done (salinan artikel 2 Februari 2023, data Flyvbjerg)",
+   "penerbit": "Inside Climate News, disalin di Motley Fool Community",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://discussion.fool.com/t/how-big-energy-projects-get-done-cost-and-schedule/90723"
+  },
+  "bayu-laut-9": {
+   "judul": "Listrik tenaga angin akan beroperasi akhir tahun ini",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2017,
+   "tanggal": "2017-08-31",
+   "url": "https://www.cnnindonesia.com/ekonomi/20170831231936-85-238793/listrik-tenaga-angin-akan-beroperasi-akhir-tahun-ini/"
+  },
+  "bayu-laut-10": {
+   "judul": "Yogyakarta wind power project cancelled",
+   "penerbit": "Petromindo (mengutip Kompas)",
+   "tahun": 2017,
+   "tanggal": "2017-09-05",
+   "url": "https://www.petromindo.com/news/article/yogyakarta-wind-power-project-cancelled"
+  },
+  "bayu-laut-11": {
+   "judul": "Selain Sidrap, berikut pembangkit listrik tenaga angin yang ditargetkan segera beroperasi",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2018,
+   "tanggal": "2018-02-01",
+   "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/selain-sidrap-berikut-pembangkit-listrik-tenaga-angin-yang-ditargetkan-segera-beroperasi-1"
+  },
+  "bayu-laut-12": {
+   "judul": "PLN, Total Eren, Adaro Power to develop Tanah Laut wind farm",
+   "penerbit": "Katadata D-Insights",
+   "tahun": 2023,
+   "tanggal": "2023-05-08",
+   "url": "https://dinsights.katadata.co.id/read/2023/05/08/pln-total-eren-adaro-power-to-develop-tanah-laut-wind-farm"
+  },
+  "bayu-laut-13": {
+   "judul": "PLTB Sidrap: proyek energi untuk masyarakat, pemerintah dan investor",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2019,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/pltb-sidrap-proyek-energi-untuk-masyarakat-pemerintah-dan-investor"
+  },
+  "bayu-laut-14": {
+   "judul": "PLTB Tolo sukses beroperasi komersial, tahap II siap dikembangkan",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2019,
+   "tanggal": "2019-09-06",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pltb-tolo-sukses-beroperasi-komersial-tahap-ii-siap-dikembangkan"
+  },
+  "bayu-laut-16": {
+   "judul": "Orsted discontinues its 2.4 GW Hornsea 4 offshore wind project in the UK",
+   "penerbit": "Enerdata",
+   "tahun": 2025,
+   "tanggal": "2025-05-09",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/orsted-discontinues-its-24-gw-hornsea-4-offshore-wind-project-uk.html"
+  },
+  "bayu-laut-17": {
+   "judul": "BSEE statement on Vineyard Wind",
+   "penerbit": "Bureau of Safety and Environmental Enforcement (AS)",
+   "tahun": 2024,
+   "tanggal": "2024-07",
+   "url": "https://www.bsee.gov/newsroom/latest-news/statements-and-releases/press-releases/bsee-statement-on-vineyard-wind"
+  },
+  "bayu-laut-18": {
+   "judul": "A review of component and system reliability in tidal turbine deployments (abstrak)",
+   "penerbit": "Walker dan Thies, Renewable and Sustainable Energy Reviews, via IDEAS",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://ideas.repec.org/a/eee/rensus/v151y2021ics1364032121007759.html"
+  },
+  "bayu-laut-20": {
+   "judul": "After years of costly failures, is tidal energy finally catching on?",
+   "penerbit": "Canary Media",
+   "tahun": 2023,
+   "tanggal": "2023-02-21",
+   "url": "https://www.canarymedia.com/articles/ocean-energy/after-years-of-costly-failures-is-tidal-energy-finally-catching-on"
+  },
+  "bayu-laut-21": {
+   "judul": "Offshore operations at MeyGen's tidal array",
+   "penerbit": "European Marine Energy Centre",
+   "tahun": 2026,
+   "tanggal": "2026-01-28",
+   "url": "https://www.emec.org.uk/?p=20966"
+  },
+  "bayu-laut-22": {
+   "judul": "Pelamis Wave Power",
+   "penerbit": "European Marine Energy Centre",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.emec.org.uk/about-us/wave-clients/pelamis-wave-power/"
+  },
+  "bayu-laut-23": {
+   "judul": "Aquamarine Power",
+   "penerbit": "European Marine Energy Centre",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.emec.org.uk/about-us/wave-clients/aquamarine-power"
+  },
+  "bayu-laut-24": {
+   "judul": "Oceanlinx",
+   "penerbit": "Wikipedia",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://en.wikipedia.org/wiki/Oceanlinx"
+  },
+  "bayu-laut-25": {
+   "judul": "White paper on ocean thermal energy conversion",
+   "penerbit": "IEA Ocean Energy Systems",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/oes-white-paper-on-otec.pdf"
+  },
+  "bayu-laut-26": {
+   "judul": "Islands tap energy from oceans' thermal layers",
+   "penerbit": "IEEE Spectrum",
+   "tahun": 2026,
+   "tanggal": "2026-09-10",
+   "url": "https://spectrum.ieee.org/ocean-thermal-energy-conversion"
+  },
+  "bayu-laut-27": {
+   "judul": "RUPTL terbaru sorot energi laut, proyek perdana 40 MW siap beroperasi 2028",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2025,
+   "tanggal": "2025-06",
+   "url": "https://wartaekonomi.co.id/read569837/ruptl-terbaru-sorot-energi-laut-proyek-perdana-40-mw-siap-beroperasi-2028"
+  },
+  "bayu-laut-28": {
+   "judul": "Tidal Bridge makin serius investasi pembangkit arus laut di Flores",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2022,
+   "tanggal": "2022-07-07",
+   "url": "https://listrikindonesia.com/detail/9836/tidal-bridge-makin-serius-investasi-pembangkit-arus-laut-di-flores"
+  },
+  "bayu-laut-29": {
+   "judul": "Larantuka 10MW project (PRIMRE Projects Database)",
+   "penerbit": "OpenEI",
+   "tahun": 2022,
+   "tanggal": null,
+   "url": "https://openei.org/wiki/PRIMRE/Databases/Projects_Database/Projects/Larantuka_10MW_project"
+  },
+  "bayu-laut-30": {
+   "judul": "Kapan panen listrik dari laut?",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-08-24",
+   "url": "https://rri.co.id/sudut-pandang/2675722/kapan-panen-listrik-dari-laut"
+  },
+  "bayu-laut-31": {
+   "judul": "RI ajak Belanda bangun proyek energi surya hingga gelombang laut",
+   "penerbit": "Katadata",
+   "tahun": 2023,
+   "tanggal": "2023-10-09",
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6523d2c5527a4/ri-ajak-belanda-bangun-proyek-energi-surya-hingga-gelombang-laut"
+  }
+ }
+}

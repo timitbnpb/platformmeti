@@ -1,0 +1,379 @@
+{
+ "berkas": "global/pemasok_surya.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_0c1bf31853",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Kitchener",
+     "negara_iso2": "CA"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Canadian_Solar"
+   }
+  },
+  {
+   "id": "en_09f51f2672",
+   "isi": {
+    "tahun_berdiri": 2013,
+    "kantor_pusat": {
+     "kota": "Fremont",
+     "negara_iso2": "US"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Nextpower",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Nextpower"
+   }
+  },
+  {
+   "id": "en_1537eaf78d",
+   "isi": {
+    "tahun_berdiri": 2020,
+    "kantor_pusat": {
+     "kota": "Singapore",
+     "negara_iso2": "SG"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Maxeon_Solar_Technologies",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Maxeon_Solar_Technologies"
+   }
+  },
+  {
+   "id": "en_d62cfd2865",
+   "isi": {
+    "tahun_berdiri": 2008,
+    "kantor_pusat": {
+     "kota": "Wuhu",
+     "negara_iso2": "CN"
+    },
+    "pabrik_indonesia": [
+     {
+      "kutipan": "On October 20, 2026, the ignition ceremony for the second solar glass furnace of Xinyi Solar’s Indonesia project was successfully held in the Java Integrated Industrial and Port Estate (“JIIPE”), Indonesia.",
+      "sumber_url": "https://www.xinyisolar.com/en/NewsCenter/info.aspx?itemid=955&parent",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "kantor_indonesia": [
+     {
+      "pabrikan": "PT Xinyi Solar Indonesia",
+      "lokasi": "Kabupaten Gresik",
+      "provinsi": "Jawa Timur",
+      "kategori": "kaca",
+      "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=xinyi",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "resmi"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Xinyi_Solar",
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Xinyi_Solar",
+    "pabrik_indonesia": "https://www.xinyisolar.com/en/NewsCenter/info.aspx?itemid=955&parent",
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=xinyi"
+   }
+  },
+  {
+   "id": "en_2684d348da",
+   "isi": {
+    "kantor_indonesia": [
+     {
+      "pabrikan": "PT Trina Mas Agra Indonesia",
+      "lokasi": "Kabupaten Kendal",
+      "provinsi": "Jawa Tengah",
+      "kategori": "modul",
+      "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=trina",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "resmi"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=trina"
+   }
+  },
+  {
+   "id": "en_7808eea1c7",
+   "isi": {
+    "kantor_indonesia": [
+     {
+      "pabrikan": "PT Sharp Electronics Indonesia",
+      "lokasi": "Kabupaten Karawang",
+      "provinsi": "Jawa Barat",
+      "kategori": "elektronika",
+      "sumber_url": "https://tkdn.kemenperin.go.id/sertifikat?q=sharp",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "resmi"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_indonesia": "https://tkdn.kemenperin.go.id/sertifikat?q=sharp"
+   }
+  },
+  {
+   "id": "en_e1421af365",
+   "isi": {
+    "tahun_berdiri": 2020,
+    "kantor_indonesia": [
+     {
+      "pabrikan": "PT HLI Green Power",
+      "lokasi": "Karawang",
+      "provinsi": "Jawa Barat",
+      "kategori": "baterai",
+      "sumber_url": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ],
+    "mitra_indonesia": [
+     {
+      "kutipan": "Pabrik sel baterai PT HLI Green Power di Karawang dibangun oleh konsorsium Hyundai dan LG.",
+      "badan_usaha": [
+       "PT HLI Green Power"
+      ],
+      "peran": "usaha patungan sel baterai bersama Hyundai",
+      "sumber_url": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+      "sumber_judul": "Meski LG Mundur dari Proyek RI, Pabrik Hyundai Tetap Produksi Baterai EV",
+      "sumber_penerbit": "Katadata",
+      "tanggal_terbit": "2025-04-24",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/LG_Energy_Solution",
+    "kantor_indonesia": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev",
+    "mitra_indonesia": "https://katadata.co.id/amp/berita/industri/6809f21c905c0/meski-lg-mundur-dari-proyek-ri-pabrik-hyundai-tetap-produksi-baterai-ev"
+   }
+  },
+  {
+   "id": "en_f0ad6b60d7",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Noida",
+     "negara_iso2": "IN"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://en.wikipedia.org/wiki/Tata_Power_Solar"
+   }
+  },
+  {
+   "id": "en_fb240f76aa",
+   "isi": {
+    "tahun_berdiri": 2018,
+    "kantor_pusat": {
+     "kota": "Quzhou",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.das-solar.com/site/about",
+    "kantor_pusat": "https://www.das-solar.com/site/contactus"
+   }
+  },
+  {
+   "id": "en_41f0bcddf8",
+   "isi": {
+    "tahun_berdiri": 2007,
+    "kantor_pusat": {
+     "kota": "Nanjing",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.phonosolar.com/?Company-Introduction/",
+    "kantor_pusat": "https://www.phonosolar.com/?Contact-Us/"
+   }
+  },
+  {
+   "id": "en_9e0a280ba6",
+   "isi": {
+    "tahun_berdiri": 2010,
+    "kantor_pusat": {
+     "kota": "Alcobendas",
+     "negara_iso2": "ES"
+    }
+   },
+   "sumber": {
+    "tahun_berdiri": "https://pvhardware.com/en/about-us/our-story/",
+    "kantor_pusat": "https://pvhardware.com/en/legal-note/"
+   }
+  },
+  {
+   "id": "en_be1d6882fd",
+   "isi": {
+    "tahun_berdiri": 2004
+   },
+   "sumber": {
+    "tahun_berdiri": "https://soltec.com/"
+   }
+  },
+  {
+   "id": "en_499906219d",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Deventer",
+     "negara_iso2": "NL"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.esdec.com/contact/"
+   }
+  },
+  {
+   "id": "en_c116cdd8b2",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Shenzhen",
+     "negara_iso2": "CN"
+    }
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.sofarsolar.com/contact.html"
+   }
+  },
+  {
+   "id": "en_7669e47acc",
+   "isi": {
+    "situs": "https://www.hscpoly.com/"
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Hemlock_Semiconductor"
+   }
+  },
+  {
+   "id": "en_f25121cd4f",
+   "isi": {
+    "kantor_pusat": {
+     "kota": "Hong Kong",
+     "negara_iso2": "CN"
+    },
+    "situs": "https://www.gcltech.com/",
+    "kapasitas": [
+     {
+      "kutipan": "Produksi polisilikon granular 269.200 ton pada 2024, naik 32 persen (situs GCL Technology).",
+      "segmen": [
+       "polisilikon"
+      ],
+      "nilai": 269200,
+      "satuan": "ton",
+      "jenis": "produksi",
+      "periode": "2024",
+      "cakupan": "polisilikon granular",
+      "sumber_url": "https://www.gcltech.com/about.html",
+      "sumber_judul": "企业概况 (profil perusahaan)",
+      "sumber_penerbit": "GCL Technology (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pusat": "https://www.gcltech.com/about.html",
+    "situs": "https://www.gcltech.com/about.html",
+    "kapasitas": "https://www.gcltech.com/about.html"
+   }
+  },
+  {
+   "id": "en_14b02c6a5a",
+   "isi": {
+    "tahun_berdiri": 2019,
+    "situs": "https://www.gstarsolar.com/",
+    "kapasitas": [
+     {
+      "kutipan": "Kapasitas sel 3 GW di Filipina menurut situs Gstar.",
+      "segmen": [
+       "sel"
+      ],
+      "nilai": 3,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diperiksa Desember 2026",
+      "cakupan": "Filipina",
+      "sumber_url": "https://www.gstarsolar.com/AboutUs.html",
+      "sumber_judul": "About Us",
+      "sumber_penerbit": "G-Star Pte.Ltd. (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     },
+     {
+      "kutipan": "Kapasitas modul 2 GW di Filipina menurut situs Gstar.",
+      "segmen": [
+       "modul"
+      ],
+      "nilai": 2,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "diperiksa Desember 2026",
+      "cakupan": "Filipina",
+      "sumber_url": "https://www.gstarsolar.com/AboutUs.html",
+      "sumber_judul": "About Us",
+      "sumber_penerbit": "G-Star Pte.Ltd. (situs resmi)",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.gstarsolar.com/",
+    "situs": "https://www.gstarsolar.com/",
+    "kapasitas": "https://www.gstarsolar.com/AboutUs.html"
+   }
+  },
+  {
+   "id": "en_edb412a2f5",
+   "isi": {
+    "kapasitas": [
+     {
+      "kutipan": "Kapasitas terpasang modul 10,3 GW per 31 Maret 2026 menurut Wikipedia.",
+      "segmen": [
+       "modul"
+      ],
+      "nilai": 10.3,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "31 Maret 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://en.wikipedia.org/wiki/Emmvee_Group",
+      "sumber_judul": "Emmvee Group",
+      "sumber_penerbit": "Wikipedia",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "asal": "pengayaan"
+     },
+     {
+      "kutipan": "Kapasitas terpasang sel 2,94 GW per 31 Maret 2026 menurut Wikipedia.",
+      "segmen": [
+       "sel"
+      ],
+      "nilai": 2.94,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "31 Maret 2026",
+      "cakupan": "total perusahaan",
+      "sumber_url": "https://en.wikipedia.org/wiki/Emmvee_Group",
+      "sumber_judul": "Emmvee Group",
+      "sumber_penerbit": "Wikipedia",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas": "https://en.wikipedia.org/wiki/Emmvee_Group"
+   }
+  }
+ ]
+}

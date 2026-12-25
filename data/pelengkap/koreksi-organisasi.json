@@ -333,6 +333,111 @@
    "sumber": {
     "buang": "https://aesi.or.id/anggota/"
    }
+  },
+  {
+   "id": "en_346f788186",
+   "isi": {
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "situs-resmi",
+      "url": "https://www.jacobs.com/",
+      "keterangan": "beranda resmi",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25"
+     },
+     {
+      "id": "tambah-2",
+      "jenis": "registri-proyek",
+      "url": "https://en.wikipedia.org/wiki/Jacobs_Solutions",
+      "keterangan": "Wikipedia (CC BY-SA)",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://en.wikipedia.org/wiki/Jacobs_Solutions"
+   },
+   "ganti": [
+    "sumber"
+   ]
+  },
+  {
+   "id": "en_7bdbd04e39",
+   "isi": {
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "situs-resmi",
+      "url": "https://www.equis.com/about-us-2/",
+      "keterangan": "situs itu kini milik Equis Development, hasil restrukturisasi 2019",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://www.equis.com/about-us-2/",
+    "situs": "https://www.equis.com/about-us-2/"
+   },
+   "ganti": [
+    "sumber"
+   ],
+   "hapus": [
+    "situs"
+   ]
+  },
+  {
+   "id": "en_9699f6cf4b",
+   "isi": {
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "registri-proyek",
+      "url": "https://fr.wikipedia.org/wiki/Total_Eren",
+      "keterangan": "Wikipedia bahasa Prancis (CC BY-SA)",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "sumber": "https://fr.wikipedia.org/wiki/Total_Eren",
+    "situs": "https://total-eren.com/",
+    "logo": "https://total-eren.com/"
+   },
+   "ganti": [
+    "sumber"
+   ],
+   "hapus": [
+    "situs",
+    "logo"
+   ]
+  },
+  {
+   "id": "en_c47cc7c2a2",
+   "isi": {
+    "situs": "https://retc-ca.com/",
+    "sumber": [
+     {
+      "id": "tambah-1",
+      "jenis": "situs-resmi",
+      "url": "https://retc-ca.com/",
+      "keterangan": "beranda resmi",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal_periksa": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "situs": "https://retc-ca.com/",
+    "sumber": "https://retc-ca.com/"
+   },
+   "ganti": [
+    "situs",
+    "sumber"
+   ]
   }
  ]
 }

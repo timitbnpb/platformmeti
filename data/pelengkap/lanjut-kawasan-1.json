@@ -1,0 +1,493 @@
+{
+ "berkas": "kawasan_industri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kek_arun-lhokseumawe",
+   "isi": {
+    "tenant": [
+     "PT Pupuk Iskandar Muda (pabrik pupuk NPK)"
+    ],
+    "status_ops": {
+     "id": "Diresmikan beroperasi oleh Presiden pada 14 Desember 2018.",
+     "en": "Officially opened for operation by the President on 14 December 2018."
+    },
+    "rencana_ebt": {
+     "id": "Empat BUMN meneken perjanjian penyertaan modal (Februari 2023) untuk mengarahkan KEK menjadi kawasan energi hijau. Kapasitas energi terbarukan tidak disebut sumber.",
+     "en": "Four state firms signed an equity agreement (February 2023) to turn the zone into a green energy area. No renewable capacity stated by the source."
+    }
+   },
+   "sumber": {
+    "tenant": "https://katadata.co.id/berita/nasional/63e5f831bbe99/jokowi-targetkan-kek-arun-lhokseumawe-jadi-kawasan-industri-hijau",
+    "status_ops": "https://kek.go.id/investment/distribution/kek-arun-lhokseumawe",
+    "rencana_ebt": "https://www.idxchannel.com/economics/empat-bumn-bersinergi-optimalkan-energi-hijau-di-kek-arun"
+   }
+  },
+  {
+   "id": "kek_gresik",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi; smelter baru PT Freeport Indonesia kembali mendapat pasokan konsentrat pada Agustus 2026 dan masuk tahap peningkatan produksi.",
+     "en": "Operating; PT Freeport Indonesia's new smelter resumed concentrate feed in August 2026 and is ramping up."
+    },
+    "kabupaten_kota": "Kabupaten Gresik"
+   },
+   "sumber": {
+    "status_ops": "https://industri.kontan.co.id/news/freeport-kembali-operasikan-smelter-gresik-produksi-tembaga-digenjot",
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/kek-gresik"
+   }
+  },
+  {
+   "id": "kek_maloy-batuta",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Kutai Timur"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/kek-maloy-batuta"
+   }
+  },
+  {
+   "id": "kek_sei-mangkei",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi sejak 27 Januari 2015 (JETRO, April 2026).",
+     "en": "Operating since 27 January 2015 (JETRO, April 2026)."
+    },
+    "kabupaten_kota": "Kabupaten Simalungun"
+   },
+   "sumber": {
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/03_01-1.pdf",
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/kek-sei-mangkei"
+   }
+  },
+  {
+   "id": "kek_tanjung-sauh",
+   "isi": {
+    "listrik_kini": {
+     "id": "Pembangkit kawasan belum beroperasi; PLTU tahap pertama 300 MW sedang dibangun (Juli 2026).",
+     "en": "The zone's power plant is not yet operating; a 300 MW first-stage coal plant was under construction (July 2026)."
+    },
+    "status_ops": {
+     "id": "Dalam pembangunan (Juli 2026).",
+     "en": "Under construction (July 2026)."
+    },
+    "kabupaten_kota": "Kota Batam"
+   },
+   "sumber": {
+    "listrik_kini": "https://bcasekuritas.co.id/latest-news/news/bp-batam-dukung-pengembangan-kek-tanjung-sauh",
+    "status_ops": "https://bcasekuritas.co.id/latest-news/news/bp-batam-dukung-pengembangan-kek-tanjung-sauh",
+    "kabupaten_kota": "https://kek.go.id/investment/distribution/tanjung-sauh"
+   }
+  },
+  {
+   "id": "ki_batutachemical_dir",
+   "isi": {
+    "tenant": [
+     "PT Bumi Etam Chemical (gasifikasi batu bara menjadi metanol, dalam pembangunan)"
+    ],
+    "status_ops": {
+     "id": "Dalam pengembangan; proyek gasifikasi batu bara menjadi metanol diresmikan pembangunannya pada 2026.",
+     "en": "Under development; construction of the coal-to-methanol project was launched in 2026."
+    },
+    "kegiatan": [
+     "Gasifikasi batu bara",
+     "Industri metanol",
+     "Industri kimia"
+    ],
+    "pengelola": "PT Batuta Chemical Industrial Park",
+    "luas_ha": 952.9,
+    "kabupaten_kota": "Kabupaten Kutai Timur"
+   },
+   "sumber": {
+    "tenant": "https://esdm.go.id/id/media-center/arsip-berita/buka-jalan-hilirisasi-di-kutai-timur-wamen-esdm-resmikan-proyek-gasifikasi-batubara",
+    "status_ops": "https://esdm.go.id/id/media-center/arsip-berita/buka-jalan-hilirisasi-di-kutai-timur-wamen-esdm-resmikan-proyek-gasifikasi-batubara",
+    "kegiatan": "https://investasi.kontan.co.id/news/bumi-resources-bumi-butuh-rp-35-triliun-kembangkan-kawasan-batuta",
+    "pengelola": "https://investasi.kontan.co.id/news/bumi-resources-bumi-butuh-rp-35-triliun-kembangkan-kawasan-batuta",
+    "luas_ha": "https://investasi.kontan.co.id/news/bumi-resources-bumi-butuh-rp-35-triliun-kembangkan-kawasan-batuta",
+    "kabupaten_kota": "https://esdm.go.id/id/media-center/arsip-berita/buka-jalan-hilirisasi-di-kutai-timur-wamen-esdm-resmikan-proyek-gasifikasi-batubara"
+   }
+  },
+  {
+   "id": "ki_candi_ptindope",
+   "isi": {
+    "tenant": [
+     "PT Arindo Garmentama (garmen)",
+     "PT Volta Indonesia (kendaraan listrik dan penukaran baterai)"
+    ],
+    "kabupaten_kota": "Kota Semarang"
+   },
+   "sumber": {
+    "tenant": "https://directorsdirectory.com/?p=761",
+    "kabupaten_kota": "https://directorsdirectory.com/?p=761"
+   }
+  },
+  {
+   "id": "ki_eastjakarta_pteastja",
+   "isi": {
+    "tenant": [
+     "PT Indonesia Epson Industry",
+     "PT Musashi Auto Parts Indonesia",
+     "PT Omron Manufacturing of Indonesia",
+     "PT Gunze Indonesia"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak April 1990; okupansi 100% (JETRO, April 2026).",
+     "en": "Operating since April 1990; 100% occupied (JETRO, April 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_01-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_01-1.pdf"
+   }
+  },
+  {
+   "id": "ki_griyaidola_dir",
+   "isi": {
+    "pengelola": "PT Griya Tirta Asri",
+    "luas_ha": 100
+   },
+   "sumber": {
+    "pengelola": "https://kfmap.asia/industrial/griya-idola-industrial-park-12231",
+    "luas_ha": "https://kfmap.asia/industrial/griya-idola-industrial-park-12231"
+   }
+  },
+  {
+   "id": "ki_isentralamongan_dir",
+   "isi": {
+    "tenant": [
+     "Japfa Hub (pabrik pakan akuakultur, pakan unggas, dan kantong plastik; dalam pembangunan)"
+    ],
+    "status_ops": {
+     "id": "Beroperasi sejak 2025 dengan okupansi sekitar 20% (JETRO, April 2026).",
+     "en": "Operating since 2025, about 20% occupied (JETRO, April 2026)."
+    },
+    "kebutuhan_ket": {
+     "id": "Rencana pasokan 26,5 MVA dari kogenerasi turbin gas dan mesin gas, ditargetkan semester II 2026; sambungan PLN dalam pengerjaan.",
+     "en": "Planned 26.5 MVA supply from gas turbine and gas engine cogeneration, targeted for H2 2026; PLN connection works under way."
+    },
+    "rencana_ebt": {
+     "id": "Utilitas tahap 2 dan seterusnya disebut mencakup energi terbarukan; kapasitas tidak disebut sumber.",
+     "en": "Phase 2 and later utility plans are said to include renewable energy; no capacity stated."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_08-3.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_08-1.pdf",
+    "kebutuhan_ket": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_08-3.pdf",
+    "rencana_ebt": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_08-3.pdf"
+   }
+  },
+  {
+   "id": "ki_jorongborneointegratedci_dir",
+   "isi": {
+    "tenant": [
+     "Delta Steel (smelter bijih besi)"
+    ],
+    "listrik_kini": {
+     "id": "Didukung jaringan listrik daerah dari PLTU Asam-Asam 460 MW (keterangan pengelola, sekitar 2018).",
+     "en": "Supported by the regional grid fed by the 460 MW Asam-Asam coal plant (operator statement, about 2018)."
+    },
+    "status_ops": {
+     "id": "Dikembangkan bertahap; sekitar 300 ha sedang dikembangkan (keterangan sekitar 2018).",
+     "en": "Developed in phases; about 300 ha under development (statement from about 2018)."
+    },
+    "kegiatan": [
+     "Kawasan industri",
+     "Pelabuhan laut",
+     "Area komersial",
+     "Residensial"
+    ]
+   },
+   "sumber": {
+    "tenant": "https://www.industry.co.id/read/46062/jorong-borneo-integrated-city-proyek-strategis-nasional-di-pusat-indonesia",
+    "listrik_kini": "https://www.industry.co.id/read/46062/jorong-borneo-integrated-city-proyek-strategis-nasional-di-pusat-indonesia",
+    "status_ops": "https://www.industry.co.id/read/46062/jorong-borneo-integrated-city-proyek-strategis-nasional-di-pusat-indonesia",
+    "kegiatan": "https://www.industry.co.id/read/46062/jorong-borneo-integrated-city-proyek-strategis-nasional-di-pusat-indonesia"
+   }
+  },
+  {
+   "id": "ki_kendal_dir",
+   "isi": {
+    "tenant": [
+     "PT Indonesia BTR New Energy Material (anoda baterai)",
+     "PT LBM Energi Baru Indonesia (katoda LFP)",
+     "PT Sunra Asia Pasific Hi-Tech (kendaraan listrik roda dua)",
+     "PT Trina Mas Agra Indonesia (sel dan modul surya)"
+    ],
+    "listrik_kini": {
+     "id": "PLN lewat PT United Power, pengelola kelistrikan kawasan: perubahan daya ke tegangan tinggi 150 kV 40.000 kVA (MoU 2022).",
+     "en": "PLN through PT United Power, the estate's power operator: upgrade to a 150 kV high-voltage 40,000 kVA connection (2022 MoU)."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak November 2016; 139 perusahaan, fase 1 terisi 90% (JETRO, April 2026).",
+     "en": "Operating since November 2016; 139 companies, phase 1 90% occupied (JETRO, April 2026)."
+    },
+    "kebutuhan_ket": {
+     "id": "Daya terkontrak 36 MVA untuk 78 tenant (PLN, 2022); pasokan disiapkan sampai 40.000 kVA.",
+     "en": "36 MVA contracted for 78 tenants (PLN, 2022); supply prepared up to 40,000 kVA."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.industry.co.id/read/140527/kek-kendal-besutan-jababeka-kija-dorong-indonesia-jadi-pemain-utama-kendaraan-listrik-dan-industri-renewable-energy-di-kancah-global",
+    "listrik_kini": "https://wartaekonomi.co.id/read448710/pln-pasok-listrik-ke-kawasan-industri-kendal-hingga-40-ribu-kva",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_03-1.pdf",
+    "kebutuhan_ket": "https://wartaekonomi.co.id/read448710/pln-pasok-listrik-ke-kawasan-industri-kendal-hingga-40-ribu-kva"
+   }
+  },
+  {
+   "id": "ki_krakatau_ptkrakatausaranapr",
+   "isi": {
+    "tenant": [
+     "PT Timah Industri"
+    ],
+    "listrik_kini": {
+     "id": "Listrik kawasan dikelola PT Krakatau Chandra Energi.",
+     "en": "Estate power is managed by PT Krakatau Chandra Energi."
+    },
+    "status_ops": {
+     "id": "Beroperasi; sekitar 94% dari 630 ha yang dikelola sudah terjual (Juni 2023).",
+     "en": "Operating; about 94% of the 630 ha managed had been sold (June 2023)."
+    },
+    "kegiatan": [
+     "Industri terkait baja",
+     "Industri petrokimia",
+     "Pergudangan"
+    ],
+    "kabupaten_kota": "Kota Cilegon",
+    "rencana_ebt": {
+     "id": "PLTS 4,7 MWp milik PT Krakatau Chandra Energi beroperasi komersial 17 November 2025 untuk kebutuhan kawasan.",
+     "en": "A 4.7 MWp solar plant owned by PT Krakatau Chandra Energi began commercial operation on 17 November 2025 to supply the estate."
+    }
+   },
+   "sumber": {
+    "tenant": "https://katadata.co.id/amp/ekonomi-hijau/investasi-hijau/68f03264e778f/gunakan-plts-atap-pt-timah-industri-hemat-biaya-listrik-10/",
+    "listrik_kini": "https://katadata.co.id/amp/ekonomi-hijau/investasi-hijau/68f03264e778f/gunakan-plts-atap-pt-timah-industri-hemat-biaya-listrik-10/",
+    "status_ops": "https://www.cnbcindonesia.com/entrepreneur/20230613185819-25-445640/kawasan-industri-ini-diburu-investor",
+    "kegiatan": "https://www.cnbcindonesia.com/entrepreneur/20230613185819-25-445640/kawasan-industri-ini-diburu-investor",
+    "kabupaten_kota": "https://hki-industrialestate.com/hki-member/",
+    "rencana_ebt": "https://katadata.co.id/amp/finansial/bursa/6923fc23c1b93/strategi-cdia-usai-resmi-operasikan-plts-4-5-mwp-di-cilegon/"
+   }
+  },
+  {
+   "id": "ki_makassar_ptperser",
+   "isi": {
+    "tenant": [
+     "Indofood",
+     "Plastindo",
+     "PT Wahyu Pradana Binamulia (hasil laut)",
+     "CV Buana Laut Nusantara (hasil laut)"
+    ],
+    "tenant_jumlah": 256,
+    "kegiatan": [
+     "Pengolahan hasil laut",
+     "Gudang pendingin",
+     "Pakan ternak",
+     "Pengolahan hasil pertanian"
+    ],
+    "kabupaten_kota": "Kota Makassar"
+   },
+   "sumber": {
+    "tenant": "https://directorsdirectory.com/?p=642",
+    "tenant_jumlah": "https://www.industry.co.id/read/46065/destinasi-investasi-di-kawasan-timur-indonesia",
+    "kegiatan": "https://directorsdirectory.com/?p=642",
+    "kabupaten_kota": "https://hki-industrialestate.com/hki-member/"
+   }
+  },
+  {
+   "id": "ki_moderncikande_ptmodern",
+   "isi": {
+    "status_ops": {
+     "id": "Beroperasi sejak 1991; 350 perusahaan, okupansi 50% (JETRO, April 2026).",
+     "en": "Operating since 1991; 350 companies, 50% occupied (JETRO, April 2026)."
+    }
+   },
+   "sumber": {
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_09-1.pdf"
+   }
+  },
+  {
+   "id": "ki_ngoroindustrialpersada_dir",
+   "isi": {
+    "tenant": [
+     "Toyota Astra Motor",
+     "Yakult Indonesia Persada",
+     "Uni-Charm Indonesia"
+    ],
+    "status_ops": {
+     "id": "Beroperasi; tahap pertama dikembangkan sejak Januari 1991 dan tahap kedua sejak Agustus 2010.",
+     "en": "Operating; phase one developed from January 1991 and phase two from August 2010."
+    },
+    "kegiatan": [
+     "Makanan dan minuman",
+     "Komponen otomotif",
+     "Kantong kertas dan plastik",
+     "Keramik",
+     "Produk kimia",
+     "Produk kayu"
+    ]
+   },
+   "sumber": {
+    "tenant": "https://directorsdirectory.com/?p=575",
+    "status_ops": "https://directorsdirectory.com/?p=575",
+    "kegiatan": "https://directorsdirectory.com/?p=575"
+   }
+  },
+  {
+   "id": "ki_pertiwilestari_ptpertiw",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://hki-industrialestate.com/hki-member/"
+   }
+  },
+  {
+   "id": "ki_rungkut_dir",
+   "isi": {
+    "tenant_jumlah": 350,
+    "listrik_kini": {
+     "id": "Listrik dari PLN, sambungan 23 sampai 41,5 kVA (JETRO, April 2026).",
+     "en": "PLN supply, 23 to 41.5 kVA connections (JETRO, April 2026)."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak 1974 (Surabaya) dan 1985 (Sidoarjo); okupansi 100% (JETRO, April 2026).",
+     "en": "Operating since 1974 (Surabaya) and 1985 (Sidoarjo); 100% occupied (JETRO, April 2026)."
+    }
+   },
+   "sumber": {
+    "tenant_jumlah": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_05-1.pdf",
+    "listrik_kini": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_05-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/02_05-1.pdf"
+   }
+  },
+  {
+   "id": "ki_sinarprimeraindustrialka_ptsejati",
+   "isi": {
+    "listrik_kini": {
+     "id": "Listrik dari PLN.",
+     "en": "Power from PLN."
+    },
+    "rencana_ebt": {
+     "id": "Pengelola menawarkan tenaga surya sebagai bagian utilitas kawasan; kapasitas tidak disebut sumber.",
+     "en": "The estate advertises solar power among its utilities; no capacity stated."
+    },
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "listrik_kini": "https://www.cushmanwakefield.com/en/indonesia/properties/for-sale/industrial/jawa-barat/karawang/ciampel-karawang-timur/sinar-primera-industrial-karawang-ecocity-spike-s",
+    "rencana_ebt": "https://www.cushmanwakefield.com/en/indonesia/properties/for-sale/industrial/jawa-barat/karawang/ciampel-karawang-timur/sinar-primera-industrial-karawang-ecocity-spike-s",
+    "kabupaten_kota": "https://hki-industrialestate.com/hki-member/"
+   }
+  },
+  {
+   "id": "ki_suryaciptacityofindustry_ptsuryac",
+   "isi": {
+    "listrik_kini": {
+     "id": "Pasokan PLN dengan kontrak langsung (JETRO, April 2026).",
+     "en": "PLN supply under direct contract (JETRO, April 2026)."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak 1995; 175 perusahaan, okupansi 95% (JETRO, April 2026).",
+     "en": "Operating since 1995; 175 companies, 95% occupied (JETRO, April 2026)."
+    },
+    "kegiatan": [
+     "Otomotif dan komponen",
+     "Barang konsumsi",
+     "Elektronik",
+     "Bahan bangunan",
+     "Baja dan logam",
+     "Pergudangan dan logistik"
+    ],
+    "kabupaten_kota": "Kabupaten Karawang",
+    "rencana_ebt": {
+     "id": "Kerja sama dengan PT Xurya Daya Indonesia (April 2021) untuk PLTS atap bagi tenant, diawali proyek percontohan.",
+     "en": "Cooperation with PT Xurya Daya Indonesia (April 2021) on rooftop solar for tenants, starting with a pilot."
+    }
+   },
+   "sumber": {
+    "listrik_kini": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_05-1.pdf",
+    "status_ops": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_05-1.pdf",
+    "kegiatan": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_05-2.pdf",
+    "kabupaten_kota": "https://www.jetro.go.jp/ext_images/world/asia/idn/sez/pdf/2026/01_05-1.pdf",
+    "rencana_ebt": "https://swa.co.id/swa/trends/suryacipta-gandeng-xurya-dukung-pemanfaatan-ebt-di-kawasan-industri"
+   }
+  },
+  {
+   "id": "ki_tanjungenim_dir",
+   "isi": {
+    "tenant": [
+     "Pabrik DME dari batu bara (MIND ID, PT Bukit Asam, Pertamina; groundbreaking April 2026)"
+    ],
+    "listrik_kini": {
+     "id": "Kebutuhan energi pabrik DME didukung PLTU Sumsel 8 berkapasitas 2 x 660 MW.",
+     "en": "The DME plant's energy needs are backed by the 2 x 660 MW Sumsel 8 coal plant."
+    },
+    "status_ops": {
+     "id": "Dalam pengembangan; pabrik DME memulai pembangunan pada 29 April 2026.",
+     "en": "Under development; construction of the DME plant began on 29 April 2026."
+    },
+    "kegiatan": [
+     "Hilirisasi batu bara",
+     "Dimetil eter (DME)"
+    ],
+    "luas_ha": 585,
+    "kabupaten_kota": "Kabupaten Muara Enim"
+   },
+   "sumber": {
+    "tenant": "https://www.cnbcindonesia.com/news/20260429135237-4-730932/tekan-impor-lpg-ptba-bakal-pasok-dme-14-juta-ton-per-tahun",
+    "listrik_kini": "https://www.cnbcindonesia.com/news/20260429135237-4-730932/tekan-impor-lpg-ptba-bakal-pasok-dme-14-juta-ton-per-tahun",
+    "status_ops": "https://www.cnbcindonesia.com/news/20260429135237-4-730932/tekan-impor-lpg-ptba-bakal-pasok-dme-14-juta-ton-per-tahun",
+    "kegiatan": "https://www.cnbcindonesia.com/news/20260429135237-4-730932/tekan-impor-lpg-ptba-bakal-pasok-dme-14-juta-ton-per-tahun",
+    "luas_ha": "https://www.cnbcindonesia.com/news/20260429135237-4-730932/tekan-impor-lpg-ptba-bakal-pasok-dme-14-juta-ton-per-tahun",
+    "kabupaten_kota": "https://www.cnbcindonesia.com/news/20260429135237-4-730932/tekan-impor-lpg-ptba-bakal-pasok-dme-14-juta-ton-per-tahun"
+   }
+  },
+  {
+   "id": "ki_terpaduwilmar_ptmultim",
+   "isi": {
+    "tenant": [
+     "Pabrik grup Wilmar (minyak goreng, beras, margarin, biodiesel, tepung, kemasan)"
+    ],
+    "status_ops": {
+     "id": "Beroperasi; 200 dari 800 ha sudah dikembangkan Wilmar (2022).",
+     "en": "Operating; Wilmar had developed 200 of 800 ha (2022)."
+    },
+    "kegiatan": [
+     "Minyak goreng dan margarin",
+     "Beras",
+     "Biodiesel",
+     "Tepung",
+     "Kemasan",
+     "Dermaga"
+    ],
+    "kabupaten_kota": "Kabupaten Serang"
+   },
+   "sumber": {
+    "tenant": "https://finance.detik.com/berita-ekonomi-bisnis/d-6375512/pabrik-wilmar-di-serang-serap-tenaga-kerja-lokal-hingga-80",
+    "status_ops": "https://finance.detik.com/berita-ekonomi-bisnis/d-6375512/pabrik-wilmar-di-serang-serap-tenaga-kerja-lokal-hingga-80",
+    "kegiatan": "https://finance.detik.com/berita-ekonomi-bisnis/d-6375512/pabrik-wilmar-di-serang-serap-tenaga-kerja-lokal-hingga-80",
+    "kabupaten_kota": "https://finance.detik.com/berita-ekonomi-bisnis/d-6375512/pabrik-wilmar-di-serang-serap-tenaga-kerja-lokal-hingga-80"
+   }
+  },
+  {
+   "id": "ki_wirarajagreenrenewableen_dir",
+   "isi": {
+    "tenant": [
+     "PT Quantum Luminous Indonesia (semikonduktor, rencana)",
+     "PT Terra Mineral Nusantara (rencana)",
+     "Tynergy Group: PT Energy Tech Indonesia dan PT Essence Global Indonesia (rencana)"
+    ],
+    "luas_ha": 3589,
+    "rencana_ebt": {
+     "id": "Dari 3.589 ha, 2.600 ha dialokasikan untuk ladang surya dan produsen energi hijau (rencana, Maret 2024).",
+     "en": "Of 3,589 ha, 2,600 ha are allocated to solar farms and green energy producers (plan, March 2024)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://jawapos.com/energi/2512020376/industri-semikonduktor-as-jerman-siap-dibangun-di-batam-awal-2026",
+    "luas_ha": "https://dinsights.katadata.co.id/read/2024/03/22/indonesian-government-goes-all-in-on-industrial-parks-in-batam",
+    "rencana_ebt": "https://dinsights.katadata.co.id/read/2024/03/22/indonesian-government-goes-all-in-on-industrial-parks-in-batam"
+   }
+  }
+ ]
+}

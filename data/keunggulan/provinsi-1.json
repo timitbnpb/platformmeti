@@ -1,0 +1,2230 @@
+{
+ "provinsi": [
+  {
+   "kode": "11",
+   "nama": "Aceh",
+   "ringkas": {
+    "id": "Kekuatan utama Aceh adalah potensi air 5.062 MW dan minihidro serta mikrohidro 1.538 MW (RUEN, data 2015), ditambah panas bumi 1.031 MW (2025). Hambatan utamanya, kapasitas terbarukan terpasang baru sekitar 64 MW pada 2025 dan proyek besar masih tertahan di tahap lahan, konstruksi, atau studi.",
+    "en": "Aceh's main strength is 5,062 MW of hydro and 1,538 MW of mini and micro hydro potential (RUEN, 2015 data), plus 1,031 MW of geothermal (2025). The main constraint is that only about 64 MW of renewable capacity was installed in 2025 and large projects are still at land, construction or study stage."
+   },
+   "unggulan": [
+    "hidro",
+    "panas-bumi",
+    "penyimpanan-karbon",
+    "sawit"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Potensi PLTA 5.062 MW serta minihidro dan mikrohidro 1.538 MW, sementara terpasang hanya 37,85 MW pada 2025. PLTA Peusangan 88 MW di Aceh Tengah dijadwalkan operasi komersial akhir 2024 dan Mei 2025 untuk dua unitnya.",
+      "en": "Hydro potential is 5,062 MW and mini and micro hydro 1,538 MW, against 37.85 MW installed in 2025. The 88 MW Peusangan plant in Aceh Tengah was scheduled for commercial operation of its two units in late 2024 and May 2025."
+     },
+     "kabkota": [
+      "1106"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a8"
+     ],
+     "catatan": {
+      "id": "Status operasi komersial Peusangan setelah jadwal itu tidak ditemukan.",
+      "en": "No confirmation of Peusangan commercial operation after that schedule was found."
+     }
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 1.031 MW, belum ada pembangkit. WKP Seulawah Agam di Aceh Besar dikerjakan perusahaan patungan PGE dan PT PEMA dengan sasaran sampai 190 MW; pengeboran dua sumur awal ditargetkan hingga April 2026.",
+      "en": "Resources and reserves total 1,031 MW with no plant yet. The Seulawah Agam working area in Aceh Besar is developed by a PGE and PEMA joint venture aiming for up to 190 MW; two initial wells were targeted by April 2026."
+     },
+     "kabkota": [
+      "1108",
+      "1172"
+     ],
+     "sumber": [
+      "a1",
+      "a6",
+      "a7"
+     ],
+     "catatan": {
+      "id": "Data platform juga mencatat rencana PLTP Jaboi 5 MW di Sabang. Realisasi pengeboran Seulawah belum ditemukan.",
+      "en": "Platform data also lists a planned 5 MW Jaboi plant in Sabang. No report that Seulawah drilling happened was found."
+     }
+    },
+    {
+     "sumber_daya": "penyimpanan-karbon",
+     "isi": {
+      "id": "Lapangan gas Arun di Lhokseumawe yang sudah menipis disebut PT PEMA mampu menyimpan sekitar 1 miliar ton CO2 dan dekat Selat Malaka. Tahapnya masih studi dan usulan, belum ada injeksi.",
+      "en": "PEMA says the depleted Arun gas field in Lhokseumawe could store about 1 billion tonnes of CO2 and sits close to the Malacca Strait. It is still at study and proposal stage, with no injection."
+     },
+     "kabkota": [
+      "1174",
+      "1111"
+     ],
+     "sumber": [
+      "a9"
+     ],
+     "catatan": {
+      "id": "Angka kapasitas berasal dari pihak pengusul, belum ditemukan verifikasi independen.",
+      "en": "The capacity figure comes from the proponent; no independent verification was found."
+     }
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi minyak sawit 1,15 juta ton dari 565 ribu hektare pada 2025 (angka sementara). Kebun rakyat terbesar pada 2024 ada di Nagan Raya (100 ribu ton), Aceh Singkil (81 ribu ton), dan Aceh Utara (66 ribu ton).",
+      "en": "Crude palm oil output was 1.15 million tonnes from 565,000 hectares in 2025 (preliminary). The largest smallholder output in 2024 was in Nagan Raya (100,000 t), Aceh Singkil (81,000 t) and Aceh Utara (66,000 t)."
+     },
+     "kabkota": [
+      "1115",
+      "1102",
+      "1111"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Kapasitas terbarukan terpasang sekitar 64 MW pada 2025: air 37,85 MW, bioenergi 25,1 MW, surya 1,46 MW, panas bumi nol.",
+      "en": "Installed renewables were about 64 MW in 2025: hydro 37.85 MW, bioenergy 25.1 MW, solar 1.46 MW and no geothermal."
+     },
+     "sumber": [
+      "a1"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Biaya pokok pembangkitan 2020 di sistem Aceh Rp1.350 per kWh, di atas rata-rata nasional Rp1.028, dan jauh lebih tinggi di pulau kecil: Weh Rp1.996 dan Simeulue Rp2.149.",
+      "en": "The 2020 generation cost in the Aceh system was Rp1,350 per kWh against a national average of Rp1,028, and far higher on small islands: Rp1,996 on Weh and Rp2,149 on Simeulue."
+     },
+     "sumber": [
+      "a4"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pemadaman massal 22 Mei 2026 memadamkan sebagian besar Sumatra; PLN menyebut gangguan transmisi akibat cuaca, sedangkan IESR menilai akar masalahnya cadangan jalur, cadangan daya, dan proteksi yang lemah.",
+      "en": "The 22 May 2026 blackout cut power across most of Sumatra; PLN cited a weather-related transmission fault, while IESR argues the root causes are weak line redundancy, reserves and protection."
+     },
+     "sumber": [
+      "a25",
+      "a26"
+     ],
+     "catatan": {
+      "id": "Sumber berbeda soal titik awal gangguan: Katadata menyebut ruas 275 kV Lubuk Linggau-Lahat, pemberitaan lain menyebut jalur New Aur Duri.",
+      "en": "Sources differ on where the fault began: Katadata names the 275 kV Lubuk Linggau-Lahat line, other reports name the New Aur Duri line."
+     }
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Panas bumi Seulawah",
+      "en": "Seulawah geothermal"
+     },
+     "skala": {
+      "id": "sasaran sampai 190 MW",
+      "en": "target of up to 190 MW"
+     },
+     "kabkota": [
+      "1108"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Aceh dan Sumatra",
+      "en": "PLN, the Aceh and Sumatra grid"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a6",
+      "a7"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Surya dan baterai pengganti diesel di Sinabang dan Sabang",
+      "en": "Solar and batteries replacing diesel in Sinabang and Sabang"
+     },
+     "skala": {
+      "id": "RUPTL mencantumkan PLTS dan baterai Sinabang 2 MW (2028) dan PLTS Sabang 0,3 MW (2027)",
+      "en": "the RUPTL lists 2 MW of solar and battery at Sinabang (2028) and 0.3 MW of solar at Sabang (2027)"
+     },
+     "kabkota": [
+      "1101",
+      "1172"
+     ],
+     "pemakai": {
+      "id": "PLN dan pelanggan Simeulue serta Weh",
+      "en": "PLN and customers on Simeulue and Weh"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a5",
+      "a4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pusat penyimpanan karbon Arun",
+      "en": "Arun carbon storage hub"
+     },
+     "skala": {
+      "id": "sekitar 1 miliar ton CO2 menurut pengusul",
+      "en": "about 1 billion tonnes of CO2 according to the proponent"
+     },
+     "kabkota": [
+      "1174",
+      "1111"
+     ],
+     "pemakai": {
+      "id": "penghasil emisi dalam negeri serta Singapura dan Malaysia",
+      "en": "domestic emitters and those in Singapore and Malaysia"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "a9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Amonia hibrida di Pupuk Iskandar Muda",
+      "en": "Hybrid ammonia at Pupuk Iskandar Muda"
+     },
+     "skala": {
+      "id": "mulai 2030 menurut rencana perusahaan induk",
+      "en": "from 2030 under the parent company plan"
+     },
+     "kabkota": [
+      "1111",
+      "1174"
+     ],
+     "pemakai": {
+      "id": "industri pupuk dan pasar amonia rendah karbon",
+      "en": "the fertiliser industry and low-carbon ammonia buyers"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "a43"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang air dan panas bumi menuntaskan pembebasan lahan dan kesepakatan warga sebelum memesan pekerjaan utama.",
+     "en": "Hydro and geothermal developers should settle land and community agreements before ordering main works."
+    },
+    {
+     "id": "Pabrik sawit memasang penangkap biogas limbah cair untuk listrik sendiri dan desa sekitar.",
+     "en": "Palm mills should capture biogas from effluent for their own power and nearby villages."
+    },
+    {
+     "id": "Penawar surya dan baterai menyasar pulau berbiaya diesel tinggi.",
+     "en": "Solar and battery bidders should target the islands with costly diesel."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "PLN dan ESDM melelang paket surya dan baterai Sumatra dengan porsi jelas untuk Simeulue dan Weh.",
+     "en": "PLN and ESDM should tender the Sumatra solar and battery package with a clear share for Simeulue and Weh."
+    },
+    {
+     "id": "Mempercepat transmisi 275 dan 500 kV serta cadangan jalur ke ujung utara Sumatra.",
+     "en": "Speed up 275 and 500 kV transmission and line redundancy to northern Sumatra."
+    },
+    {
+     "id": "Menetapkan kepastian izin penyimpanan karbon Arun dan verifikasi kapasitasnya.",
+     "en": "Give the Arun storage licence certainty and verify its capacity."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Memperbarui rencana umum energi daerah dengan daftar lokasi air dan panas bumi yang sudah diperiksa tata ruangnya.",
+     "en": "Update the regional energy plan with hydro and geothermal sites checked against spatial plans."
+    },
+    {
+     "id": "Menjaga hutan daerah tangkapan air dan memulihkan lereng setelah banjir November 2025.",
+     "en": "Protect catchment forests and restore slopes after the November 2025 floods."
+    },
+    {
+     "id": "Mendampingi pengadaan lahan Seulawah secara terbuka.",
+     "en": "Facilitate Seulawah land acquisition openly."
+    }
+   ]
+  },
+  {
+   "kode": "12",
+   "nama": "Sumatera Utara",
+   "ringkas": {
+    "id": "Kekuatan utama Sumatera Utara adalah 2.109 MW air dan panas bumi yang sudah beroperasi (air 1.398 MW, panas bumi 711 MW pada 2025) dan 5,19 juta ton minyak sawit. Hambatan utamanya adalah jaringan yang rapuh, dengan tambahan 406 MW kebutuhan smelter aluminium yang berebut pasokan air yang sama.",
+    "en": "North Sumatra's main strength is 2,109 MW of hydro and geothermal already running (1,398 MW hydro and 711 MW geothermal in 2025) and 5.19 million tonnes of palm oil. The main constraint is a fragile grid, with an extra 406 MW of aluminium smelter demand competing for the same hydro supply."
+   },
+   "unggulan": [
+    "hidro",
+    "panas-bumi",
+    "sawit",
+    "industri"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Potensi PLTA 3.808 MW serta minihidro dan mikrohidro 1.204 MW; terpasang 1.398 MW pada 2025. PLTA Batang Toru 510 MW di Tapanuli Selatan masih uji coba dan ditargetkan operasi komersial 1 Januari 2027.",
+      "en": "Hydro potential is 3,808 MW plus 1,204 MW of mini and micro hydro; 1,398 MW was installed in 2025. The 510 MW Batang Toru plant in Tapanuli Selatan is in testing with commercial operation targeted for 1 January 2027."
+     },
+     "kabkota": [
+      "1203",
+      "1208"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a10",
+      "a11"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 1.866 MW, terpasang 711 MW pada 2025, antara lain Sarulla 418 MW dan Sorik Marapi 279 MW (kapasitas turbin).",
+      "en": "Resources and reserves are 1,866 MW with 711 MW installed in 2025, including Sarulla at 418 MW and Sorik Marapi at 279 MW (turbine capacity)."
+     },
+     "kabkota": [
+      "1205",
+      "1202",
+      "1211"
+     ],
+     "sumber": [
+      "a1",
+      "a5"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi 5,19 juta ton minyak sawit dari 2,02 juta hektare pada 2025 (angka sementara). Kebun rakyat terbesar pada 2024 ada di Asahan (364 ribu ton), Labuhanbatu Utara (304 ribu ton), dan Langkat (172 ribu ton).",
+      "en": "Output was 5.19 million tonnes of palm oil from 2.02 million hectares in 2025 (preliminary). The largest smallholder output in 2024 was in Asahan (364,000 t), Labuhanbatu Utara (304,000 t) and Langkat (172,000 t)."
+     },
+     "kabkota": [
+      "1208",
+      "1223",
+      "1213"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "sumber_daya": "industri",
+     "isi": {
+      "id": "Smelter aluminium Kuala Tanjung berkapasitas 275 ribu ton akan naik ke 520 ribu ton. Kebutuhan akhirnya 915 MW, sedangkan PLTA milik Inalum memasok 520 MW sehingga kurang 406 MW.",
+      "en": "The 275,000 t Kuala Tanjung aluminium smelter is to reach 520,000 t. Final demand is 915 MW while Inalum's own hydro supplies 520 MW, leaving a 406 MW gap."
+     },
+     "kabkota": [
+      "1219"
+     ],
+     "sumber": [
+      "a47",
+      "a12",
+      "a13"
+     ]
+    },
+    {
+     "sumber_daya": "bioenergi",
+     "isi": {
+      "id": "Potensi 2.912 MW (data 2015) dan terpasang 398 MW pada 2025, tertinggi ketiga setelah Riau dan Sumatera Selatan di antara tujuh provinsi barat Sumatra.",
+      "en": "Potential is 2,912 MW (2015 data) with 398 MW installed in 2025, third after Riau and South Sumatra among the seven western Sumatra provinces."
+     },
+     "kabkota": [
+      "1208",
+      "1223"
+     ],
+     "sumber": [
+      "a1",
+      "a2"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Banjir dan longsor November 2025 merobohkan lima menara transmisi; pembangunan ulang jalur Batang Toru masih tahap perancangan pada pertengahan 2026.",
+      "en": "The November 2025 floods and landslides toppled five transmission towers; rebuilding the Batang Toru route was still in design in mid-2026."
+     },
+     "sumber": [
+      "a11"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Warga sekitar PLTP Sorik Marapi pernah terpapar gas; pada Februari 2024 lebih dari seratus orang menjadi korban saat pembukaan sumur.",
+      "en": "Residents near the Sorik Marapi geothermal plant have been exposed to gas; in February 2024 more than one hundred people were affected during a well opening."
+     },
+     "sumber": [
+      "a14"
+     ],
+     "catatan": {
+      "id": "Sumber gas pada kejadian itu belum dipastikan saat diberitakan dan perusahaan membantah kebocoran.",
+      "en": "The gas source was not confirmed when reported and the company denied a leak."
+     }
+    },
+    {
+     "isi": {
+      "id": "Jika PLTA Asahan 1 dan 3 (masing-masing 180 MW) dialihkan ke smelter, sistem Sumatera Utara berpotensi defisit sebelum transmisi 500 kV dari selatan tersambung.",
+      "en": "If Asahan 1 and 3 (180 MW each) are redirected to the smelter, the North Sumatra system could fall short before the 500 kV line from the south is complete."
+     },
+     "sumber": [
+      "a13"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pemadaman massal 22 Mei 2026 memadamkan sebagian besar Sumatra; PLN menyebut gangguan transmisi akibat cuaca, sedangkan IESR menilai akar masalahnya cadangan jalur, cadangan daya, dan proteksi yang lemah.",
+      "en": "The 22 May 2026 blackout cut power across most of Sumatra; PLN cited a weather-related transmission fault, while IESR argues the root causes are weak line redundancy, reserves and protection."
+     },
+     "sumber": [
+      "a25",
+      "a26"
+     ],
+     "catatan": {
+      "id": "Sumber berbeda soal titik awal gangguan: Katadata menyebut ruas 275 kV Lubuk Linggau-Lahat, pemberitaan lain menyebut jalur New Aur Duri.",
+      "en": "Sources differ on where the fault began: Katadata names the 275 kV Lubuk Linggau-Lahat line, other reports name the New Aur Duri line."
+     }
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Listrik air untuk aluminium rendah karbon",
+      "en": "Hydro power for low-carbon aluminium"
+     },
+     "skala": {
+      "id": "360 MW dari Asahan 1 dan 3, sasaran 2029",
+      "en": "360 MW from Asahan 1 and 3, targeted for 2029"
+     },
+     "kabkota": [
+      "1208",
+      "1219"
+     ],
+     "pemakai": {
+      "id": "Inalum di Kuala Tanjung",
+      "en": "Inalum at Kuala Tanjung"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a13",
+      "a12"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Operasi penuh Batang Toru",
+      "en": "Batang Toru full operation"
+     },
+     "skala": {
+      "id": "510 MW",
+      "en": "510 MW"
+     },
+     "kabkota": [
+      "1203"
+     ],
+     "pemakai": {
+      "id": "sistem Sumatra",
+      "en": "the Sumatra grid"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a10",
+      "a11"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS dan baterai Nias",
+      "en": "Solar and batteries on Nias"
+     },
+     "skala": {
+      "id": "RUPTL mencantumkan 20 MW dan 6 MW PLTS",
+      "en": "the RUPTL lists 20 MW and 6 MW solar projects"
+     },
+     "kabkota": [
+      "1201",
+      "1278"
+     ],
+     "pemakai": {
+      "id": "pelanggan Nias yang biaya pokoknya Rp2.806 per kWh (2020)",
+      "en": "Nias customers, where generation cost was Rp2,806 per kWh (2020)"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a5",
+      "a4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biogas dan bahan bakar dari limbah sawit",
+      "en": "Biogas and fuel from palm residues"
+     },
+     "skala": {
+      "id": "limbah dari 5,19 juta ton minyak sawit per tahun",
+      "en": "residues from 5.19 million tonnes of palm oil a year"
+     },
+     "kabkota": [
+      "1208",
+      "1223"
+     ],
+     "pemakai": {
+      "id": "pabrik sawit, PLN, dan kawasan industri",
+      "en": "palm mills, PLN and industrial estates"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a3"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Smelter dan kawasan industri mendanai pembangkit terbarukan baru, bukan hanya memindahkan pasokan air yang sudah ada.",
+     "en": "Smelters and industrial estates should finance new renewable capacity, not only shift existing hydro supply."
+    },
+    {
+     "id": "Operator panas bumi membuka data pemantauan gas kepada warga dan menyiapkan jalur evakuasi teruji.",
+     "en": "Geothermal operators should publish gas monitoring to residents and keep tested evacuation routes."
+    },
+    {
+     "id": "Pabrik sawit menjual listrik biogas berlebih ke PLN atau pengguna sekitar.",
+     "en": "Palm mills should sell surplus biogas power to PLN or nearby users."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Menuntaskan transmisi 500 kV Sumatra bagian selatan ke utara sebelum mengalihkan PLTA ke smelter.",
+     "en": "Complete the 500 kV south to north Sumatra line before redirecting hydro to the smelter."
+    },
+    {
+     "id": "Audit keselamatan panas bumi Sorik Marapi dengan hasil diumumkan.",
+     "en": "Audit Sorik Marapi geothermal safety and publish the results."
+    },
+    {
+     "id": "Membangun ulang menara yang roboh dengan desain tahan banjir dan longsor.",
+     "en": "Rebuild the fallen towers to flood and landslide resistant designs."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Menjaga hutan tangkapan air Batang Toru dan Asahan dalam tata ruang.",
+     "en": "Protect the Batang Toru and Asahan catchments in spatial plans."
+    },
+    {
+     "id": "Menyusun rencana darurat gas bersama operator di Mandailing Natal.",
+     "en": "Prepare a gas emergency plan with the operator in Mandailing Natal."
+    },
+    {
+     "id": "Mendata limbah sawit rakyat per kabupaten sebagai bahan baku energi.",
+     "en": "Map smallholder palm residues by regency as energy feedstock."
+    }
+   ]
+  },
+  {
+   "kode": "13",
+   "nama": "Sumatera Barat",
+   "ringkas": {
+    "id": "Kekuatan utama Sumatera Barat adalah panas bumi 1.648 MW (2025) dan potensi minihidro serta mikrohidro 1.353 MW, dengan 324 MW air sudah beroperasi. Hambatan utamanya adalah penolakan warga atas proyek di danau dan panas bumi yang baru terpakai 89 MW.",
+    "en": "West Sumatra's main strength is 1,648 MW of geothermal (2025) and 1,353 MW of mini and micro hydro potential, with 324 MW of hydro already running. The main constraint is community opposition to lake projects and geothermal use of only 89 MW."
+   },
+   "unggulan": [
+    "panas-bumi",
+    "hidro",
+    "surya",
+    "sawit"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 1.648 MW, terpasang 89 MW. PLTP Muara Laboh di Solok Selatan menambah unit 2 berkapasitas 80 MW dengan jadwal Oktober 2027, dan unit 3 sekitar 60 MW ada dalam rencana PLN.",
+      "en": "Resources and reserves are 1,648 MW with 89 MW installed. Muara Laboh in Solok Selatan is adding an 80 MW unit 2 due October 2027, and a unit 3 of about 60 MW is in PLN's plan."
+     },
+     "kabkota": [
+      "1310",
+      "1309"
+     ],
+     "sumber": [
+      "a1",
+      "a15",
+      "a5"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Minihidro dan mikrohidro 1.353 MW; PLTA tercatat 3.607 MW gabungan dengan Riau. Terpasang 324 MW pada 2025, antara lain Singkarak 175 MW dan Maninjau 68 MW.",
+      "en": "Mini and micro hydro potential is 1,353 MW; large hydro is only reported as 3,607 MW combined with Riau. Installed hydro was 324 MW in 2025, including Singkarak 175 MW and Maninjau 68 MW."
+     },
+     "kabkota": [
+      "1303",
+      "1305",
+      "1307"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a5"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 5.898 MW, terpasang 3,38 MW. Rencana terbesar: PLTS terapung Singkarak 50 MWac, serta PLTS Ombilin milik Bukit Asam yang dicatat Global Energy Monitor 200 MW berstatus rencana.",
+      "en": "Potential is 5,898 MW with 3.38 MW installed. The largest plans are the 50 MWac Singkarak floating solar and Bukit Asam's Ombilin solar plant, listed by Global Energy Monitor as 200 MW in planning."
+     },
+     "kabkota": [
+      "1305",
+      "1373"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a16",
+      "a48"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi 1,46 juta ton minyak sawit dari 555 ribu hektare pada 2025 (angka sementara). Pasaman Barat menghasilkan 374 ribu ton dari kebun rakyat pada 2024, lebih dari separuh total kebun rakyat provinsi.",
+      "en": "Output was 1.46 million tonnes of palm oil from 555,000 hectares in 2025 (preliminary). Pasaman Barat produced 374,000 t from smallholdings in 2024, more than half the provincial smallholder total."
+     },
+     "kabkota": [
+      "1312",
+      "1311"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Perwakilan anak nagari Batipuh Selatan dan DPRD Tanah Datar menolak PLTS terapung Singkarak (Januari 2025).",
+      "en": "Community representatives from Batipuh Selatan and the Tanah Datar regional parliament opposed the Singkarak floating solar plant (January 2025)."
+     },
+     "sumber": [
+      "a17",
+      "a16"
+     ],
+     "catatan": {
+      "id": "Target operasi 2027 diumumkan sebelum penolakan; status terbaru tidak ditemukan.",
+      "en": "The 2027 operation target was announced before the rejection; no newer status was found."
+     }
+    },
+    {
+     "isi": {
+      "id": "Tiga pembangkit bambu di Mentawai berkapasitas total 700 kW hanya beroperasi sekitar enam bulan untuk 1.233 keluarga lalu terbengkalai.",
+      "en": "Three bamboo biomass plants in Mentawai, 700 kW in total, ran for only about six months for 1,233 households before being abandoned."
+     },
+     "sumber": [
+      "a18"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Biaya pokok pembangkitan Mentawai Rp2.320 per kWh (2020), lebih dari dua kali sistem Sumatera Barat Rp996.",
+      "en": "Generation cost in Mentawai was Rp2,320 per kWh (2020), more than twice the Rp996 of the West Sumatra system."
+     },
+     "sumber": [
+      "a4"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pemadaman massal 22 Mei 2026 memadamkan sebagian besar Sumatra; PLN menyebut gangguan transmisi akibat cuaca, sedangkan IESR menilai akar masalahnya cadangan jalur, cadangan daya, dan proteksi yang lemah.",
+      "en": "The 22 May 2026 blackout cut power across most of Sumatra; PLN cited a weather-related transmission fault, while IESR argues the root causes are weak line redundancy, reserves and protection."
+     },
+     "sumber": [
+      "a25",
+      "a26"
+     ],
+     "catatan": {
+      "id": "Sumber berbeda soal titik awal gangguan: Katadata menyebut ruas 275 kV Lubuk Linggau-Lahat, pemberitaan lain menyebut jalur New Aur Duri.",
+      "en": "Sources differ on where the fault began: Katadata names the 275 kV Lubuk Linggau-Lahat line, other reports name the New Aur Duri line."
+     }
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Muara Laboh unit 2",
+      "en": "Muara Laboh unit 2"
+     },
+     "skala": {
+      "id": "80 MW, jadwal Oktober 2027",
+      "en": "80 MW, due October 2027"
+     },
+     "kabkota": [
+      "1310"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Sumatra",
+      "en": "PLN, the Sumatra grid"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a15"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS di lahan bekas tambang Ombilin",
+      "en": "Solar on former Ombilin mine land"
+     },
+     "skala": {
+      "id": "200 MW, berstatus rencana menurut Global Energy Monitor",
+      "en": "200 MW, in planning according to Global Energy Monitor"
+     },
+     "kabkota": [
+      "1373"
+     ],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a48",
+      "a30"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Panas bumi Cubadak-Panti",
+      "en": "Cubadak-Panti geothermal"
+     },
+     "skala": {
+      "id": "40 MW, dilelang pada 2025 sebagai penugasan survei pendahuluan dan eksplorasi",
+      "en": "40 MW, tendered in 2025 as a preliminary survey and exploration assignment"
+     },
+     "kabkota": [
+      "1309"
+     ],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "a44"
+     ],
+     "catatan": {
+      "id": "Angka 40 MW dari data platform; pemberitaan lain menyebut potensi 77 MWe.",
+      "en": "The 40 MW figure is from platform data; other reporting cites 77 MWe potential."
+     }
+    },
+    {
+     "nama": {
+      "id": "Surya dan baterai Mentawai",
+      "en": "Solar and batteries in Mentawai"
+     },
+     "skala": {
+      "id": "skala desa, kapasitas belum ditetapkan",
+      "en": "village scale, capacity not yet set"
+     },
+     "kabkota": [
+      "1301"
+     ],
+     "pemakai": {
+      "id": "rumah tangga dan usaha perikanan Mentawai",
+      "en": "Mentawai households and fisheries businesses"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a38",
+      "a4",
+      "a18"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang surya di danau menawarkan bagi manfaat dan batas luasan yang disepakati nagari, atau memilih lahan bekas tambang.",
+     "en": "Lake solar developers should offer benefit sharing and an area limit agreed with villages, or choose mine land."
+    },
+    {
+     "id": "Pengembang panas bumi mempercepat unit lanjutan di Muara Laboh dengan infrastruktur yang sudah ada.",
+     "en": "Geothermal developers should accelerate further Muara Laboh units using existing infrastructure."
+    },
+    {
+     "id": "Proyek biomassa desa mengikat pasokan bahan baku dan pendanaan perawatan sebelum membangun.",
+     "en": "Village biomass projects should lock in feedstock and maintenance funding before building."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Mengganti diesel Mentawai dengan surya dan baterai lewat program surya nasional.",
+     "en": "Replace Mentawai diesel with solar and batteries through the national solar programme."
+    },
+    {
+     "id": "Mensyaratkan persetujuan warga dan kajian dampak perikanan untuk surya terapung.",
+     "en": "Require community consent and fisheries impact studies for floating solar."
+    },
+    {
+     "id": "Menyelesaikan penguatan transmisi Sumatra agar tambahan panas bumi dapat tersalur.",
+     "en": "Complete Sumatra grid reinforcement so added geothermal can be delivered."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Memfasilitasi musyawarah nagari sejak penetapan lokasi.",
+     "en": "Hold village deliberation from the site selection stage."
+    },
+    {
+     "id": "Menerbitkan rencana umum energi daerah; perdanya belum tercatat di platform.",
+     "en": "Issue the regional energy plan; no such regulation is recorded on the platform."
+    },
+    {
+     "id": "Mengaudit aset pembangkit desa yang mangkrak dan menetapkan pengelolanya.",
+     "en": "Audit abandoned village plants and assign operators."
+    }
+   ]
+  },
+  {
+   "kode": "14",
+   "nama": "Riau",
+   "ringkas": {
+    "id": "Kekuatan utama Riau adalah 9,47 juta ton minyak sawit (2025, sekitar seperlima nasional) dan 896 MW bioenergi terpasang, tertinggi di antara tujuh provinsi ini. Hambatan utamanya adalah sawit di kawasan hutan dan gambut yang sedang ditertibkan, serta pembangkit batu bara milik industri.",
+    "en": "Riau's main strength is 9.47 million tonnes of palm oil (2025, about a fifth of the national total) and 896 MW of installed bioenergy, the highest among these seven provinces. The main constraint is palm on forest and peat land under enforcement, plus coal plants owned by industry."
+   },
+   "unggulan": [
+    "sawit",
+    "bioenergi",
+    "kelapa",
+    "surya"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi 9,47 juta ton minyak sawit dari 3,49 juta hektare pada 2025 (angka sementara). Kebun rakyat terbesar pada 2024 ada di Kampar (826 ribu ton), Rokan Hulu (810 ribu ton), dan Indragiri Hulu (690 ribu ton).",
+      "en": "Output was 9.47 million tonnes of palm oil from 3.49 million hectares in 2025 (preliminary). The largest smallholder output in 2024 was in Kampar (826,000 t), Rokan Hulu (810,000 t) and Indragiri Hulu (690,000 t)."
+     },
+     "kabkota": [
+      "1406",
+      "1407",
+      "1402"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "sumber_daya": "bioenergi",
+     "isi": {
+      "id": "Potensi 4.195 MW (data 2015) dan terpasang 896 MW pada 2025. Data Climate TRACE mencatat pembangkit biomassa industri pulp 535 MW.",
+      "en": "Potential is 4,195 MW (2015 data) with 896 MW installed in 2025. Climate TRACE data lists a 535 MW biomass plant in the pulp industry."
+     },
+     "kabkota": [
+      "1404",
+      "1405"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a40"
+     ]
+    },
+    {
+     "sumber_daya": "kelapa",
+     "isi": {
+      "id": "Produksi kelapa 397 ribu ton dari 445 ribu hektare pada 2025, terbesar di Sumatra. Indragiri Hilir sendiri menghasilkan 262 ribu ton dari kebun rakyat pada 2024.",
+      "en": "Coconut output was 397,000 tonnes from 445,000 hectares in 2025, the largest in Sumatra. Indragiri Hilir alone produced 262,000 t from smallholdings in 2024."
+     },
+     "kabkota": [
+      "1403",
+      "1404",
+      "1410"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 753 MW (data 2015), terpasang 46,71 MW. PLTS Zona Rokan 25,7 MWp di Rumbai, Duri, dan Dumai menghasilkan sekitar 76 GWh per tahun dan ditargetkan menjadi 55,7 MWp.",
+      "en": "Potential is 753 MW (2015 data) with 46.71 MW installed. The 25.7 MWp Rokan solar at Rumbai, Duri and Dumai yields about 76 GWh a year and is targeted to reach 55.7 MWp."
+     },
+     "kabkota": [
+      "1471",
+      "1408",
+      "1473"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a19"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Satgas Penertiban Kawasan Hutan merelokasi keluarga dari kebun sawit di Taman Nasional Tesso Nilo (tahap pertama 450 keluarga, 1.292 hektare, Desember 2026).",
+      "en": "The forest enforcement task force is relocating families from palm plots inside Tesso Nilo National Park (first stage 450 families, 1,292 hectares, December 2026)."
+     },
+     "sumber": [
+      "a22"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pada November 2026 izin usaha pemanfaatan hutan RAPP (sekitar 338.536 hektare di Pelalawan) dicabut, antara lain karena kebakaran gambut berulang dan kebun sawit di dalam areal.",
+      "en": "In November 2026 the forest utilisation licence of RAPP (about 338,536 hectares in Pelalawan) was revoked over repeated peat fires and palm planted inside the area, among other findings."
+     },
+     "sumber": [
+      "a23"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Industri besar memakai listrik batu bara sendiri, antara lain 790 MW di pabrik pulp Perawang, Siak.",
+      "en": "Large industry relies on its own coal power, including 790 MW at the Perawang pulp mill in Siak."
+     },
+     "sumber": [
+      "a40"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Biaya pokok pembangkitan 2020 Rp1.374 per kWh, di atas rata-rata nasional Rp1.028.",
+      "en": "The 2020 generation cost was Rp1,374 per kWh, above the national average of Rp1,028."
+     },
+     "sumber": [
+      "a4"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Reaktivasi pabrik biodiesel Rengat",
+      "en": "Rengat biodiesel plant restart"
+     },
+     "skala": {
+      "id": "600 ribu ton per tahun, biaya di bawah Rp300 miliar",
+      "en": "600,000 t a year, under Rp300 billion"
+     },
+     "kabkota": [
+      "1402"
+     ],
+     "pemakai": {
+      "id": "program biodiesel B50",
+      "en": "the B50 biodiesel programme"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a20",
+      "a21"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Perluasan surya di wilayah kerja Rokan",
+      "en": "Solar expansion in the Rokan block"
+     },
+     "skala": {
+      "id": "dari 25,7 ke 55,7 MWp",
+      "en": "from 25.7 to 55.7 MWp"
+     },
+     "kabkota": [
+      "1408",
+      "1473",
+      "1471"
+     ],
+     "pemakai": {
+      "id": "operasi migas Pertamina Hulu Rokan",
+      "en": "Pertamina Hulu Rokan oil operations"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a19"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biogas limbah cair dan bahan bakar residu sawit",
+      "en": "Effluent biogas and palm residue fuel"
+     },
+     "skala": {
+      "id": "bahan baku dari 9,47 juta ton minyak sawit per tahun",
+      "en": "feedstock from 9.47 million t of palm oil a year"
+     },
+     "kabkota": [
+      "1406",
+      "1407",
+      "1402"
+     ],
+     "pemakai": {
+      "id": "pabrik sawit, PLN, dan industri pengganti batu bara",
+      "en": "palm mills, PLN and industry replacing coal"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a3",
+      "a40"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Energi dari tempurung dan sabut kelapa",
+      "en": "Energy from coconut shell and husk"
+     },
+     "skala": {
+      "id": "residu dari 397 ribu ton produksi kelapa",
+      "en": "residues from 397,000 t of coconut output"
+     },
+     "kabkota": [
+      "1403"
+     ],
+     "pemakai": {
+      "id": "pengolah kelapa dan sistem listrik setempat",
+      "en": "coconut processors and local power systems"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Ekspor listrik surya ke Singapura",
+      "en": "Solar power export to Singapore"
+     },
+     "skala": {
+      "id": "komitmen nasional minimal 3,4 GW pada 2035; proyek yang diumumkan berada di Kepulauan Riau, belum ada di daratan Riau yang ditemukan",
+      "en": "national commitment of at least 3.4 GW by 2035; announced projects are in the Riau Islands, none found on mainland Riau"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "pembeli di Singapura",
+      "en": "buyers in Singapore"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "a36"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pabrik sawit memastikan asal tandan buah sah dan tertelusur sebelum berinvestasi energi.",
+     "en": "Palm mills should secure legal, traceable fruit supply before investing in energy."
+    },
+    {
+     "id": "Industri pulp dan kertas menyusun jadwal pengurangan batu bara dengan biomassa berkelanjutan dan surya.",
+     "en": "Pulp and paper firms should schedule coal reduction using sustainable biomass and solar."
+    },
+    {
+     "id": "Pelaku hilir membangun pengolahan minyak jelantah, limbah sawit, dan kelapa menjadi bahan bakar.",
+     "en": "Downstream firms should build processing of used oil, palm waste and coconut into fuels."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Menyelesaikan status kebun rakyat di kawasan hutan secara adil agar pasokan bahan baku pasti.",
+     "en": "Resolve smallholder plots in forest areas fairly so feedstock supply is certain."
+    },
+    {
+     "id": "Mendorong peremajaan sawit rakyat daripada pembukaan lahan baru untuk memenuhi B50.",
+     "en": "Meet B50 through smallholder replanting rather than new clearing."
+    },
+    {
+     "id": "Memberi harga beli listrik biogas yang membuat pabrik mau menyambung ke jaringan.",
+     "en": "Set a biogas tariff that makes mills connect to the grid."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Memetakan pabrik sawit yang dekat jaringan sebagai lokasi biogas.",
+     "en": "Map palm mills near the grid as biogas sites."
+    },
+    {
+     "id": "Mengawasi gambut dan kebakaran lahan sebagai syarat rantai pasok.",
+     "en": "Police peat and land fires as a supply chain condition."
+    },
+    {
+     "id": "Membantu petani kelapa Indragiri Hilir membentuk koperasi pengumpul residu.",
+     "en": "Help Indragiri Hilir coconut farmers form residue collection cooperatives."
+    }
+   ]
+  },
+  {
+   "kode": "15",
+   "nama": "Jambi",
+   "ringkas": {
+    "id": "Kekuatan utama Jambi adalah 496 MW air terpasang pada 2025 dari PLTA Kerinci Merangin dan lainnya, serta 2,11 juta ton minyak sawit. Hambatan utamanya adalah panas bumi 779 MW yang belum menghasilkan listrik dan jaringan Sumatra yang rapuh, seperti terlihat pada pemadaman massal Mei 2026.",
+    "en": "Jambi's main strength is 496 MW of installed hydro in 2025, from Kerinci Merangin and others, plus 2.11 million tonnes of palm oil. The main constraint is 779 MW of geothermal not yet producing power and a fragile Sumatra grid, as the May 2026 blackout showed."
+   },
+   "unggulan": [
+    "hidro",
+    "sawit",
+    "panas-bumi",
+    "kelapa"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Minihidro dan mikrohidro 447 MW; PLTA tercatat 3.102 MW gabungan empat provinsi selatan. Terpasang 496 MW pada 2025. Data proyek mencatat PLTA Kerinci Merangin 350 MW beroperasi dan PLTA Bendungan Merangin 107 MW masih tahap izin.",
+      "en": "Mini and micro hydro potential is 447 MW; large hydro is only reported as 3,102 MW for four southern provinces combined. Installed hydro was 496 MW in 2025. Project data list the 350 MW Kerinci Merangin plant as operating and the 107 MW Merangin dam plant at permit stage."
+     },
+     "kabkota": [
+      "1501",
+      "1502"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a5"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi 2,11 juta ton minyak sawit dari 1,19 juta hektare pada 2025 (angka sementara). Kebun rakyat terbesar pada 2024 ada di Batanghari (329 ribu ton), Muaro Jambi (248 ribu ton), dan Merangin (207 ribu ton).",
+      "en": "Output was 2.11 million tonnes of palm oil from 1.19 million hectares in 2025 (preliminary). The largest smallholder output in 2024 was in Batanghari (329,000 t), Muaro Jambi (248,000 t) and Merangin (207,000 t)."
+     },
+     "kabkota": [
+      "1504",
+      "1505",
+      "1502"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 779 MW tanpa pembangkit beroperasi. PGE mengembangkan 55 MW di Sungai Penuh, Kerinci, dalam tahap pengeboran dan uji produksi (Agustus 2026).",
+      "en": "Resources and reserves are 779 MW with no operating plant. PGE is developing 55 MW at Sungai Penuh, Kerinci, at drilling and production test stage (August 2026)."
+     },
+     "kabkota": [
+      "1501",
+      "1572"
+     ],
+     "sumber": [
+      "a1",
+      "a24"
+     ]
+    },
+    {
+     "sumber_daya": "kelapa",
+     "isi": {
+      "id": "Produksi kelapa 115 ribu ton pada 2025, hampir seluruhnya dari Tanjung Jabung Timur (57 ribu ton pada 2024) dan Tanjung Jabung Barat (55 ribu ton).",
+      "en": "Coconut output was 115,000 tonnes in 2025, almost all from Tanjung Jabung Timur (57,000 t in 2024) and Tanjung Jabung Barat (55,000 t)."
+     },
+     "kabkota": [
+      "1506",
+      "1507"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 8.847 MW (data 2015), ketiga terbesar di antara tujuh provinsi ini, tetapi terpasang hanya 1,87 MW.",
+      "en": "Potential is 8,847 MW (2015 data), third largest among these seven provinces, yet only 1.87 MW is installed."
+     },
+     "kabkota": [
+      "1505",
+      "1507"
+     ],
+     "sumber": [
+      "a1",
+      "a2"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Pemadaman massal 22 Mei 2026 memadamkan sebagian besar Sumatra; PLN menyebut gangguan transmisi akibat cuaca, sedangkan IESR menilai akar masalahnya cadangan jalur, cadangan daya, dan proteksi yang lemah.",
+      "en": "The 22 May 2026 blackout cut power across most of Sumatra; PLN cited a weather-related transmission fault, while IESR argues the root causes are weak line redundancy, reserves and protection."
+     },
+     "sumber": [
+      "a25",
+      "a26"
+     ],
+     "catatan": {
+      "id": "Sumber berbeda soal titik awal gangguan: Katadata menyebut ruas 275 kV Lubuk Linggau-Lahat, pemberitaan lain menyebut jalur New Aur Duri.",
+      "en": "Sources differ on where the fault began: Katadata names the 275 kV Lubuk Linggau-Lahat line, other reports name the New Aur Duri line."
+     }
+    },
+    {
+     "isi": {
+      "id": "Bioenergi baru terpasang 125 MW dari potensi 1.840 MW, sementara pabrik pulp di Tanjung Jabung Barat memakai 211 MW listrik batu bara sendiri.",
+      "en": "Only 125 MW of bioenergy is installed against 1,840 MW potential, while a pulp mill in Tanjung Jabung Barat runs 211 MW of its own coal power."
+     },
+     "sumber": [
+      "a1",
+      "a2",
+      "a40"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Panas bumi Sungai Penuh 55 MW masih pada tahap pengeboran dan uji produksi (Agustus 2026); tanggal operasinya tidak disebut.",
+      "en": "The 55 MW Sungai Penuh geothermal project was still drilling and production testing (August 2026); no operating date was given."
+     },
+     "sumber": [
+      "a24"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTP Sungai Penuh",
+      "en": "Sungai Penuh geothermal"
+     },
+     "skala": {
+      "id": "55 MW",
+      "en": "55 MW"
+     },
+     "kabkota": [
+      "1501",
+      "1572"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Sumatra",
+      "en": "PLN, the Sumatra grid"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a24"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bendungan Merangin",
+      "en": "Merangin dam hydro"
+     },
+     "skala": {
+      "id": "107 MW",
+      "en": "107 MW"
+     },
+     "kabkota": [
+      "1502"
+     ],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a5"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biogas limbah sawit",
+      "en": "Palm effluent biogas"
+     },
+     "skala": {
+      "id": "bahan baku dari 2,11 juta ton minyak sawit per tahun",
+      "en": "feedstock from 2.11 million t of palm oil a year"
+     },
+     "kabkota": [
+      "1504",
+      "1505"
+     ],
+     "pemakai": {
+      "id": "pabrik sawit dan desa sekitar",
+      "en": "palm mills and nearby villages"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pengurangan batu bara industri pulp",
+      "en": "Cutting coal use in the pulp industry"
+     },
+     "skala": {
+      "id": "211 MW pembangkit batu bara milik sendiri",
+      "en": "211 MW of captive coal capacity"
+     },
+     "kabkota": [
+      "1507"
+     ],
+     "pemakai": {
+      "id": "pabrik pulp dan kertas",
+      "en": "the pulp and paper mill"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a40"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang air menyepakati aliran minimum dan jadwal pelepasan air dengan petani hilir.",
+     "en": "Hydro developers should agree minimum flow and release schedules with downstream farmers."
+    },
+    {
+     "id": "Pabrik sawit dan pulp mengubah residu menjadi listrik pengganti batu bara.",
+     "en": "Palm and pulp mills should turn residues into power that replaces coal."
+    },
+    {
+     "id": "Penawar surya menyasar pelanggan industri di pesisir timur.",
+     "en": "Solar bidders should target industrial customers on the east coast."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Menambah cadangan jalur transmisi ke Kerinci dan Sungai Penuh.",
+     "en": "Add backup transmission to Kerinci and Sungai Penuh."
+    },
+    {
+     "id": "Mengawal jadwal Sungai Penuh dan mengumumkan hasil uji sumur.",
+     "en": "Track the Sungai Penuh schedule and publish well test results."
+    },
+    {
+     "id": "Membuat tarif biogas dan biomassa yang layak bagi pabrik kecil.",
+     "en": "Set biogas and biomass tariffs viable for small mills."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Memantau debit Batang Merangin dan muka air Danau Kerinci bersama operator PLTA.",
+     "en": "Monitor the Batang Merangin flow and Lake Kerinci water level with the hydropower operator."
+    },
+    {
+     "id": "Menjaga hutan hulu Kerinci sebagai sumber air pembangkit.",
+     "en": "Protect upstream Kerinci forests that feed the plants."
+    },
+    {
+     "id": "Memetakan residu kelapa dan sawit per kecamatan di pesisir.",
+     "en": "Map coconut and palm residues by district along the coast."
+    }
+   ]
+  },
+  {
+   "kode": "16",
+   "nama": "Sumatera Selatan",
+   "ringkas": {
+    "id": "Kekuatan utama Sumatera Selatan adalah potensi surya 17.233 MW (data 2015), bioenergi terpasang 838 MW, dan panas bumi terpasang 213 MW (2025). Hambatan utamanya adalah ekonomi daerah yang terikat batu bara, termasuk proyek DME 7 juta ton batu bara per tahun.",
+    "en": "South Sumatra's main strength is 17,233 MW of solar potential (2015 data), 838 MW of installed bioenergy and 213 MW of installed geothermal (2025). The main constraint is a coal-bound regional economy, including a DME project using 7 million tonnes of coal a year."
+   },
+   "unggulan": [
+    "panas-bumi",
+    "sawit",
+    "bioenergi",
+    "surya"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 1.450 MW, terpasang 213 MW. Lumut Balai unit 2 (55 MW) beroperasi 2025; unit 3 (55 MW) mulai dibor Juli 2026 dengan target 2030.",
+      "en": "Resources and reserves are 1,450 MW with 213 MW installed. Lumut Balai unit 2 (55 MW) began operating in 2025; unit 3 (55 MW) started drilling in July 2026 and targets 2030."
+     },
+     "kabkota": [
+      "1603"
+     ],
+     "sumber": [
+      "a1",
+      "a27",
+      "a28"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi 3,97 juta ton minyak sawit dari 1,41 juta hektare pada 2025 (angka sementara). Kebun rakyat terbesar pada 2024 ada di Musi Banyuasin (633 ribu ton), Ogan Komering Ilir (251 ribu ton), dan Musi Rawas (240 ribu ton).",
+      "en": "Output was 3.97 million tonnes of palm oil from 1.41 million hectares in 2025 (preliminary). The largest smallholder output in 2024 was in Musi Banyuasin (633,000 t), Ogan Komering Ilir (251,000 t) and Musi Rawas (240,000 t)."
+     },
+     "kabkota": [
+      "1606",
+      "1602",
+      "1605"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "sumber_daya": "bioenergi",
+     "isi": {
+      "id": "Potensi 2.133 MW (data 2015), terpasang 838 MW pada 2025. Pembangkit sampah Palembang berfisik 96 persen pada Oktober 2026 dengan target operasi komersial 8 Desember 2026; realisasinya belum ditemukan.",
+      "en": "Potential is 2,133 MW (2015 data) with 838 MW installed in 2025. The Palembang waste-to-power plant was 96 percent built in October 2026, targeting commercial operation on 8 December 2026; whether it started was not found."
+     },
+     "kabkota": [
+      "1602",
+      "1606",
+      "1671"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a50"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 17.233 MW, terpasang 13,57 MW. Data proyek mencatat rencana PLTS Tanjung Enim 200 MW, dan PTBA menjajaki PLTS di lahan pascatambangnya bersama Pertamina NRE.",
+      "en": "Potential is 17,233 MW with 13.57 MW installed. Project data list a planned 200 MW Tanjung Enim solar plant, and PTBA is exploring solar on its post-mining land with Pertamina NRE."
+     },
+     "kabkota": [
+      "1603"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a49",
+      "a30"
+     ]
+    },
+    {
+     "sumber_daya": "penyimpanan-karbon",
+     "isi": {
+      "id": "Revisi rencana pengembangan Blok Sakakemang di Musi Banyuasin yang disetujui awal 2024 mencakup fasilitas penangkapan dan penyimpanan karbon; pelaksanaannya belum ada kabar sejak blok beralih ke MedcoEnergi pada 2025.",
+      "en": "The revised development plan for the Sakakemang block in Musi Banyuasin, approved in early 2024, includes carbon capture and storage; no progress has been reported since MedcoEnergi took over the block in 2025."
+     },
+     "kabkota": [
+      "1606"
+     ],
+     "sumber": [
+      "a31"
+     ],
+     "catatan": {
+      "id": "Kapasitas khusus provinsi tidak dipakai karena angka yang beredar saling bertentangan.",
+      "en": "No provincial capacity figure is used because published estimates conflict."
+     }
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Proyek DME di Tanjung Enim yang dimulai April 2026 akan memakai sekitar 7 juta ton batu bara per tahun untuk 1,4 juta ton DME, sehingga menambah ketergantungan pada batu bara.",
+      "en": "The Tanjung Enim DME project started in April 2026 will use about 7 million tonnes of coal a year for 1.4 million tonnes of DME, deepening coal dependence."
+     },
+     "sumber": [
+      "a29"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Gangguan transmisi di Sumatra bagian selatan memicu pemadaman massal 22 Mei 2026; provinsi ini simpul utama penyaluran ke utara.",
+      "en": "A transmission fault in southern Sumatra triggered the 22 May 2026 blackout; the province is a key node for northbound power."
+     },
+     "sumber": [
+      "a25",
+      "a26"
+     ],
+     "catatan": {
+      "id": "Sumber berbeda soal titik awal gangguan: Katadata menyebut ruas 275 kV Lubuk Linggau-Lahat, pemberitaan lain menyebut jalur New Aur Duri.",
+      "en": "Sources differ on where the fault began: Katadata names the 275 kV Lubuk Linggau-Lahat line, other reports name the New Aur Duri line."
+     }
+    },
+    {
+     "isi": {
+      "id": "Surya terpasang 13,57 MW, jauh di bawah 0,1 persen potensinya.",
+      "en": "Installed solar is 13.57 MW, under 0.1 percent of potential."
+     },
+     "sumber": [
+      "a1",
+      "a2"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS lahan bekas tambang Tanjung Enim",
+      "en": "Solar on Tanjung Enim mine land"
+     },
+     "skala": {
+      "id": "rencana 200 MW menurut Global Energy Monitor",
+      "en": "200 MW planned according to Global Energy Monitor"
+     },
+     "kabkota": [
+      "1603"
+     ],
+     "pemakai": {
+      "id": "PLN dan operasi tambang serta kawasan industri Bukit Asam",
+      "en": "PLN, mining operations and the Bukit Asam industrial estate"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a49",
+      "a30"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Lumut Balai unit 3 dan 4",
+      "en": "Lumut Balai units 3 and 4"
+     },
+     "skala": {
+      "id": "masing-masing 55 MW",
+      "en": "55 MW each"
+     },
+     "kabkota": [
+      "1603"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Sumatra",
+      "en": "PLN, the Sumatra grid"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a27",
+      "a24"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Transmisi 500 kV ke utara",
+      "en": "500 kV line northward"
+     },
+     "skala": {
+      "id": "jalur Lahat sampai Medan yang semula dijadwalkan 2019",
+      "en": "the Lahat to Medan route originally due in 2019"
+     },
+     "kabkota": [
+      "1604"
+     ],
+     "pemakai": {
+      "id": "pelanggan Sumatra bagian utara, termasuk smelter",
+      "en": "customers in northern Sumatra, including smelters"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a25",
+      "a13"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biogas dan biomassa sawit",
+      "en": "Palm biogas and biomass"
+     },
+     "skala": {
+      "id": "bahan baku dari 3,97 juta ton minyak sawit per tahun",
+      "en": "feedstock from 3.97 million t of palm oil a year"
+     },
+     "kabkota": [
+      "1606",
+      "1602"
+     ],
+     "pemakai": {
+      "id": "pabrik sawit dan PLN",
+      "en": "palm mills and PLN"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a3"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Perusahaan tambang memakai lahan pascatambang dan sambungan listriknya untuk surya dan baterai.",
+     "en": "Miners should use post-mining land and grid connections for solar and batteries."
+    },
+    {
+     "id": "Pabrik sawit menangkap metana limbah cair dan memasok listrik ke sekitar.",
+     "en": "Palm mills should capture effluent methane and supply nearby users."
+    },
+    {
+     "id": "Operator migas menyiapkan studi penyimpanan karbon yang datanya dapat diperiksa.",
+     "en": "Oil and gas operators should prepare a carbon storage study with checkable data."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Menyelesaikan transmisi 500 kV dan proteksi jaringan.",
+     "en": "Complete the 500 kV line and grid protection."
+    },
+    {
+     "id": "Menghitung terbuka biaya, subsidi, dan emisi DME sebelum perluasan.",
+     "en": "Publish the cost, subsidy and emissions of DME before any expansion."
+    },
+    {
+     "id": "Memberi kepastian wilayah izin penyimpanan karbon.",
+     "en": "Give certainty on carbon storage licence areas."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Menyusun rencana peralihan tenaga kerja batu bara di Muara Enim dan Lahat.",
+     "en": "Draw up a coal workforce transition plan for Muara Enim and Lahat."
+    },
+    {
+     "id": "Menerbitkan rencana umum energi daerah; perdanya belum tercatat di platform.",
+     "en": "Issue the regional energy plan; no such regulation is recorded on the platform."
+    },
+    {
+     "id": "Menyediakan peta lahan pascatambang dan lahan kritis untuk surya.",
+     "en": "Publish maps of post-mining and degraded land for solar."
+    }
+   ]
+  },
+  {
+   "kode": "17",
+   "nama": "Bengkulu",
+   "ringkas": {
+    "id": "Kekuatan utama Bengkulu adalah 323 MW air terpasang dan 838 MW sumber daya panas bumi (2025), ditambah potensi angin 1.513 MW (data 2015), tertinggi di antara tujuh provinsi ini. Hambatan utamanya, belum satu pun pembangkit panas bumi dan angin beroperasi.",
+    "en": "Bengkulu's main strength is 323 MW of installed hydro and 838 MW of geothermal resources (2025), plus 1,513 MW of wind potential (2015 data), the highest among these seven provinces. The main constraint is that no geothermal or wind plant is operating yet."
+   },
+   "unggulan": [
+    "panas-bumi",
+    "hidro",
+    "sawit",
+    "bayu"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 838 MW. PLTP Hululais 2 x 55 MW di Lebong ditargetkan 2028, Kepahiang 2 x 55 MW ditargetkan 2030, dan Bukit Daun di Rejang Lebong serta Lebong masih eksplorasi.",
+      "en": "Resources and reserves are 838 MW. Hululais 2 x 55 MW in Lebong targets 2028, Kepahiang 2 x 55 MW targets 2030, and Bukit Daun in Rejang Lebong and Lebong is still under exploration."
+     },
+     "kabkota": [
+      "1707",
+      "1708",
+      "1702"
+     ],
+     "sumber": [
+      "a1",
+      "a24",
+      "a32",
+      "a34"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Minihidro dan mikrohidro 108 MW; PLTA tercatat gabungan empat provinsi selatan 3.102 MW. Terpasang 323 MW pada 2025, antara lain PLTA Musi 210 MW.",
+      "en": "Mini and micro hydro potential is 108 MW; large hydro is only reported as 3,102 MW for four southern provinces combined. Installed hydro was 323 MW in 2025, including the 210 MW Musi plant."
+     },
+     "kabkota": [
+      "1702",
+      "1708",
+      "1703"
+     ],
+     "sumber": [
+      "a1",
+      "a2",
+      "a5"
+     ]
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi 1,31 juta ton minyak sawit dari 426 ribu hektare pada 2025 (angka sementara). Mukomuko (427 ribu ton) dan Bengkulu Utara (253 ribu ton) memimpin kebun rakyat pada 2024.",
+      "en": "Output was 1.31 million tonnes of palm oil from 426,000 hectares in 2025 (preliminary). Mukomuko (427,000 t) and Bengkulu Utara (253,000 t) led smallholder output in 2024."
+     },
+     "kabkota": [
+      "1706",
+      "1703",
+      "1705"
+     ],
+     "sumber": [
+      "a3"
+     ]
+    },
+    {
+     "sumber_daya": "bayu",
+     "isi": {
+      "id": "Potensi angin 1.513 MW dari data 2015 dan belum ada turbin. Kajian di Pulau Enggano mengutip rata-rata angin 5,63 meter per detik.",
+      "en": "Wind potential is 1,513 MW from 2015 data with no turbine installed. A study of Enggano Island cites an average wind speed of 5.63 metres per second."
+     },
+     "kabkota": [
+      "1703",
+      "1704"
+     ],
+     "sumber": [
+      "a2",
+      "a1",
+      "a35"
+     ],
+     "catatan": {
+      "id": "Angka Enggano adalah kutipan sekunder dalam kajian, bukan pengukuran tiang angin.",
+      "en": "The Enggano figure is a secondary citation in a study, not a met mast measurement."
+     }
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Pengembangan Hululais oleh PLN sempat menunggu persetujuan Danantara (Oktober 2025), menunda tahap konstruksi.",
+      "en": "PLN's development of Hululais was waiting on Danantara approval (October 2025), delaying construction."
+     },
+     "sumber": [
+      "a33"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pulau Enggano bergantung pada PLTD 730 kW; kajian menyebut listrik tidak menyala penuh sepanjang hari.",
+      "en": "Enggano Island depends on a 730 kW diesel plant; the study reports supply is not available around the clock."
+     },
+     "sumber": [
+      "a35"
+     ],
+     "catatan": {
+      "id": "Data kajian lama, kondisi 2026 tidak ditemukan.",
+      "en": "The study data are old; 2026 conditions were not found."
+     }
+    },
+    {
+     "isi": {
+      "id": "Bioenergi baru terpasang 18 MW dari potensi 645 MW, dan PLTU batu bara 200 MW menjadi pembangkit besar di provinsi.",
+      "en": "Only 18 MW of bioenergy is installed against 645 MW potential, while a 200 MW coal plant is a major generator in the province."
+     },
+     "sumber": [
+      "a1",
+      "a2",
+      "a45"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTP Hululais",
+      "en": "Hululais geothermal"
+     },
+     "skala": {
+      "id": "110 MW, target 2028",
+      "en": "110 MW, targeted 2028"
+     },
+     "kabkota": [
+      "1707"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Sumatra",
+      "en": "PLN, the Sumatra grid"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a32",
+      "a33"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTP Kepahiang",
+      "en": "Kepahiang geothermal"
+     },
+     "skala": {
+      "id": "110 MW, target 2030",
+      "en": "110 MW, targeted 2030"
+     },
+     "kabkota": [
+      "1708"
+     ],
+     "pemakai": {
+      "id": "PLN",
+      "en": "PLN"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "a32"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Sistem surya, baterai, dan diesel Enggano",
+      "en": "Solar, battery and diesel system for Enggano"
+     },
+     "skala": {
+      "id": "sekitar 1,5 MWp menurut simulasi akademik",
+      "en": "about 1.5 MWp according to an academic simulation"
+     },
+     "kabkota": [
+      "1703"
+     ],
+     "pemakai": {
+      "id": "warga dan usaha Enggano",
+      "en": "Enggano households and businesses"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a46",
+      "a35"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pengukuran angin pesisir",
+      "en": "Coastal wind measurement"
+     },
+     "skala": {
+      "id": "kampanye tiang ukur sebelum proyek; potensi 1.513 MW",
+      "en": "a met mast campaign before any project; 1,513 MW potential"
+     },
+     "kabkota": [
+      "1704",
+      "1703"
+     ],
+     "pemakai": {
+      "id": "PLN dan pengembang",
+      "en": "PLN and developers"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "a2"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biogas limbah sawit Mukomuko",
+      "en": "Mukomuko palm biogas"
+     },
+     "skala": {
+      "id": "bahan baku dari 427 ribu ton minyak sawit kebun rakyat",
+      "en": "feedstock linked to 427,000 t of smallholder palm oil"
+     },
+     "kabkota": [
+      "1706"
+     ],
+     "pemakai": {
+      "id": "pabrik sawit dan jaringan setempat",
+      "en": "palm mills and the local grid"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "a3"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang angin memasang tiang ukur setahun penuh sebelum menawar proyek.",
+     "en": "Wind developers should run a full year of met mast measurement before bidding."
+    },
+    {
+     "id": "Pengembang panas bumi membuka jadwal pengeboran dan pembebasan lahan kepada warga Lebong dan Kepahiang.",
+     "en": "Geothermal developers should share drilling and land schedules with Lebong and Kepahiang residents."
+    },
+    {
+     "id": "Pabrik sawit di Mukomuko menyiapkan unit biogas bersama.",
+     "en": "Mukomuko palm mills should set up shared biogas units."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Menuntaskan persetujuan investasi Hululais agar konstruksi dimulai.",
+     "en": "Clear investment approval for Hululais so construction can start."
+    },
+    {
+     "id": "Mendanai hibrida surya dan baterai Enggano dalam program surya nasional.",
+     "en": "Fund an Enggano solar and battery hybrid under the national solar programme."
+    },
+    {
+     "id": "Memasukkan pengukuran angin Bengkulu ke program survei resmi.",
+     "en": "Include Bengkulu wind measurement in an official survey programme."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Menyelaraskan tata ruang dan akses jalan untuk wilayah panas bumi.",
+     "en": "Align spatial plans and road access for geothermal areas."
+    },
+    {
+     "id": "Menjaga daerah tangkapan air PLTA Musi.",
+     "en": "Protect the Musi hydro catchment."
+    },
+    {
+     "id": "Menghimpun data listrik Enggano terbaru sebagai dasar usulan.",
+     "en": "Collect current Enggano electricity data to back a proposal."
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Produksi sawit dan kelapa per kabupaten hanya tersedia untuk perkebunan rakyat 2024; kebun besar negara dan swasta per kabupaten tidak ada di publikasi yang dibaca.",
+   "en": "Palm and coconut output by regency is available only for 2024 smallholdings; state and private estates by regency are not in the publication read."
+  },
+  {
+   "id": "Potensi surya, angin, air, dan bioenergi per provinsi masih angka RUEN berdata 2015; PLTA Sumatera Barat dan Riau serta empat provinsi selatan hanya tersedia gabungan.",
+   "en": "Solar, wind, hydro and bioenergy potential by province are still 2015 RUEN figures; large hydro is only grouped for West Sumatra with Riau and for the four southern provinces."
+  },
+  {
+   "id": "Kapasitas pembangkit dari limbah sawit per provinsi dan daftar pabrik sawit dekat jaringan tidak ditemukan.",
+   "en": "Palm residue power capacity by province and a list of mills near the grid were not found."
+  },
+  {
+   "id": "Status operasi komersial PLTA Peusangan (Aceh), realisasi pengeboran Seulawah, dan status terbaru PLTS terapung Singkarak tidak ditemukan.",
+   "en": "Commercial status of Peusangan, actual Seulawah drilling and the current status of Singkarak floating solar were not found."
+  },
+  {
+   "id": "Alokasi program surya 100 GWp untuk ketujuh provinsi tidak ditemukan pada sumber yang dibaca.",
+   "en": "No 100 GWp solar allocation for these seven provinces was found in the sources read."
+  },
+  {
+   "id": "Kapasitas penyimpanan karbon per provinsi yang terverifikasi tidak tersedia.",
+   "en": "No verified carbon storage capacity by province is available."
+  },
+  {
+   "id": "Kapasitas pabrik biodiesel di Dumai dan pelabuhan lain di Riau tidak ditemukan pada sumber yang dibaca.",
+   "en": "Biodiesel plant capacity at Dumai and other Riau ports was not found in the sources read."
+  },
+  {
+   "id": "Potensi tebu, singkong, jagung, timah, dan mineral lain tidak dianalisis karena tidak menjadi unggulan energi atau datanya belum dibaca.",
+   "en": "Sugarcane, cassava, maize, tin and other minerals were not analysed because they are not leading energy resources here or their data were not read."
+  },
+  {
+   "id": "Laman Mongabay, Bisnis, dan beberapa situs lain menolak akses otomatis sehingga tidak dipakai.",
+   "en": "Mongabay, Bisnis and some other sites refused automated access and were not used."
+  },
+  {
+   "id": "Lokasi kabupaten PLTP Lumut Balai (Muara Enim) dan smelter Kuala Tanjung (Batu Bara) mengikuti pengetahuan umum geografi, tidak disebut di laman yang dibaca.",
+   "en": "The regency of Lumut Balai (Muara Enim) and the Kuala Tanjung smelter (Batu Bara) follow general geographic knowledge and are not stated in the pages read."
+  }
+ ],
+ "sumber": {
+  "a47": {
+   "judul": "Inalum butuh tambahan listrik untuk smelter, PLN bakal revisi RUPTL",
+   "penerbit": "kumparan",
+   "tahun": 2025,
+   "tanggal": "2025-11-20",
+   "url": "https://kumparan.com/kumparanbisnis/inalum-butuh-tambahan-listrik-untuk-smelter-pln-bakal-revisi-ruptl-26HRqGjF69u"
+  },
+  "a1": {
+   "judul": "Handbook of Energy and Economic Statistics of Indonesia 2025, Tabel 6.4.9 dan 6.5.1",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf",
+   "catatan": "Kapasitas Sarulla dan Sorik Marapi memakai kapasitas turbin Tabel 6.5.2; GEM di platform mencatat 330 MW dan 200 MW."
+  },
+  "a2": {
+   "judul": "Rencana Umum Energi Nasional (Perpres 22/2017), Lampiran I, potensi data 2015",
+   "penerbit": "Pemerintah RI",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/68772",
+   "catatan": "Angka potensi dicocokkan dengan data platform (RUEN Tabel 37 sampai 46); tautan adalah laman peraturan, angka ada di Lampiran I."
+  },
+  "a3": {
+   "judul": "Statistik Perkebunan Jilid 1 2024-2026 (2024 angka tetap, 2025 angka sementara)",
+   "penerbit": "Direktorat Jenderal Perkebunan, Kementerian Pertanian",
+   "tahun": 2025,
+   "tanggal": "2025-12",
+   "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/188677b751488164c4be643ff0b0717d.pdf"
+  },
+  "a4": {
+   "judul": "Besaran BPP Pembangkitan PLN 2020, Kepmen ESDM 169.K/HK.02/MEM.M/2021",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://jdih.esdm.go.id/",
+   "catatan": "Angka BPP dicocokkan dengan data platform; tautan adalah laman depan JDIH ESDM."
+  },
+  "a5": {
+   "judul": "RUPTL PT PLN (Persero) 2025-2034 dan direktori proyek platform",
+   "penerbit": "PT PLN (Persero)",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "a6": {
+   "judul": "PLTP Seulawah tahap pengadaan lahan",
+   "penerbit": "Waspada Aceh",
+   "tahun": 2025,
+   "tanggal": "2025-06-26",
+   "url": "https://waspadaaceh.com/pltp-seulawah-tahap-pengadaan-lahan-pemkab-aceh-besar-dorong-kolaborasi-pema-dan-pge/"
+  },
+  "a7": {
+   "judul": "PGE bakal mulai pengeboran sumur panas bumi Seulawah",
+   "penerbit": "Pemerintah Aceh",
+   "tahun": 2025,
+   "tanggal": "2025-10-30",
+   "url": "https://humas.acehprov.go.id/pge-bakal-mulai-pengeboran-sumur-panas-bumi-seulawah-aceh/"
+  },
+  "a8": {
+   "judul": "Kementerian ESDM targetkan PLTA pertama di Aceh beroperasi akhir 2024",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/kementerian-esdm-targetkan-plta-pertama-di-aceh-beroperasi-akhir-tahun-2024"
+  },
+  "a9": {
+   "judul": "Lapangan gas di Aceh dinilai tepat untuk proyek penangkap dan penyimpanan karbon",
+   "penerbit": "Kompas",
+   "tahun": 2025,
+   "tanggal": "2025-01-31",
+   "url": "https://lestari.kompas.com/read/2025/01/31/090000086/lapangan-gas-di-aceh-dinilai-tepat-untuk-proyek-penangkap-dan-penyimpanan"
+  },
+  "a10": {
+   "judul": "PLTA Batang Toru ditargetkan COD 1 Januari 2027",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-11-13",
+   "url": "https://investortrust.id/business/122472/plta-batang-toru-ditargetkan-cod-1-januari-2027-pasok-listrik-510-mw-ke-sumatra"
+  },
+  "a11": {
+   "judul": "Antisipasi krisis listrik Sumatera, operasional PLTA Batang Toru dipercepat",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-07-30",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/antisipasi-krisis-listrik-sumatera-operasional-plta-batang-toru-dipercepat"
+  },
+  "a12": {
+   "judul": "PLN siap dukung kebutuhan listrik Inalum",
+   "penerbit": "Investortrust",
+   "tahun": 2025,
+   "tanggal": "2025-11-20",
+   "url": "https://investortrust.id/business/86093/pln-siap-dukung-kebutuhan-listrik-inalum-untuk-smelter-mempawah-dan-kuala-tanjung"
+  },
+  "a13": {
+   "judul": "Inalum kejar aluminium hijau, incar listrik Asahan 1 dan 3 di 2029",
+   "penerbit": "Koran Jakarta",
+   "tahun": 2026,
+   "tanggal": "2026-10-27",
+   "url": "https://koran-jakarta.com/2026-10-27/inalum-kejar-aluminium-hijau-incar-listrik-asahan-1-3-di-2029"
+  },
+  "a14": {
+   "judul": "Ratusan warga keracunan, ESDM investigasi kebocoran gas PLTP SMGP",
+   "penerbit": "Katadata",
+   "tahun": 2024,
+   "tanggal": "2024-02-23",
+   "url": "https://katadata.co.id/amp/berita/energi/65d882a706f19/ratusan-warga-keracunan-esdm-investigasi-kebocoran-gas-pltp-smgp"
+  },
+  "a15": {
+   "judul": "Supreme Energy building second geothermal plant in West Sumatra",
+   "penerbit": "Supreme Energy",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://www.supreme-energy.com/id/publication_/supreme-energy-building-second-geothermal-plant-in-west-sumatra-the-80-mw-unit-is-scheduled-to-start-operating-in-october-2027"
+  },
+  "a16": {
+   "judul": "Ditarget beroperasi 2027, PLTS terapung Danau Singkarak",
+   "penerbit": "Kompas",
+   "tahun": 2025,
+   "tanggal": "2025-01-21",
+   "url": "https://lestari.kompas.com/read/2025/01/21/070000786/ditarget-beroperasi-2027-plts-terapung-danau-singkarak-terbesar-di-sumatera"
+  },
+  "a17": {
+   "judul": "DPRD Tanah Datar resmi tolak proyek PLTS Singkarak",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-02-01",
+   "url": "https://listrikindonesia.com/detail/15548/heboh-dprd-tanah-datar-resmi-tolak-proyek-plts-singkarak"
+  },
+  "a18": {
+   "judul": "Pembangkit listrik biomassa di Sumbar mangkrak",
+   "penerbit": "detikFinance",
+   "tahun": 2024,
+   "tanggal": "2024-02-10",
+   "url": "https://finance.detik.com/foto-bisnis/d-7185783/aduh-sayang-banget-pembangkit-listrik-biomassa-di-sumbar-mangkrak"
+  },
+  "a19": {
+   "judul": "Terbesar di Pertamina, PLTS Zona Rokan",
+   "penerbit": "Kompas",
+   "tahun": 2025,
+   "tanggal": "2025-10-20",
+   "url": "https://lestari.kompas.com/read/2025/10/20/133835786/terbesar-di-pertamina-plts-zona-rokan-dorong-efisiensi-dan-pengurangan-emisi"
+  },
+  "a20": {
+   "judul": "Agrinas Palma reaktivasi pabrik biodiesel di Riau",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-07-06",
+   "url": "https://katadata.co.id/berita/energi/6a4b77f2ebdad/agrinas-palma-reaktivasi-pabrik-biodiesel-di-riau-biayanya-disebut-murah"
+  },
+  "a21": {
+   "judul": "Pemerintah masih butuh 4 pabrik biodiesel lagi untuk dukung B50",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-07-13",
+   "url": "https://katadata.co.id/berita/energi/6a54a30a6807f/pemerintah-masih-butuh-4-pabrik-biodiesel-lagi-untuk-dukung-b50"
+  },
+  "a22": {
+   "judul": "Relokasi warga Tesso Nilo, 450 keluarga dapat lahan 1.292 ha",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://www.cnbcindonesia.com/news/20261222164646-4-796433/relokasi-warga-tesso-nilo-450-keluarga-dapat-lahan-1292-ha"
+  },
+  "a23": {
+   "judul": "Satgas PKH kuasai ratusan ribu hektare hutan di Riau",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-11-21",
+   "url": "https://www.metrotvnews.com/read/N6GCXna5-satgas-pkh-kuasai-ratusan-ribu-hektare-hutan-di-riau"
+  },
+  "a24": {
+   "judul": "Bos PGE beberkan sederet proyek geothermal",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-08-20",
+   "url": "https://www.cnbcindonesia.com/news/20260820133457-4-760921/bos-pge-beberkan-sederet-proyek-geothermal-demi-kejar-target-1-gw"
+  },
+  "a25": {
+   "judul": "Satu dekade, tiga blackout",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-05-25",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6a13d43ba0d15/satu-dekade-tiga-blackout-rapuhnya-jaringan-listrik-raksasa-disorot"
+  },
+  "a26": {
+   "judul": "Blackout massal di Sumatera, IESR desak investigasi akar masalah",
+   "penerbit": "Kompas",
+   "tahun": 2026,
+   "tanggal": "2026-05-25",
+   "url": "https://lestari.kompas.com/read/2026/05/25/090806886/blackout-massal-di-sumatera-iesr-desak-investigasi-akar-masalahnya"
+  },
+  "a27": {
+   "judul": "PLTP Lumut Balai 3 mulai operasi 2030",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-11-11",
+   "url": "https://finance.detik.com/energi/d-8748399/pltp-lumut-balai-3-mulai-operasi-2030"
+  },
+  "a28": {
+   "judul": "Lumut Balai Unit 2 geothermal power plant now fully operational",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2025,
+   "tanggal": "2025-07-02",
+   "url": "https://www.thinkgeoenergy.com/lumut-balai-unit-2-geothermal-power-plant-in-indonesia-now-fully-operational/"
+  },
+  "a29": {
+   "judul": "Tekan impor LPG, PTBA bakal pasok DME 1,4 juta ton per tahun",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-04-29",
+   "url": "https://www.cnbcindonesia.com/news/20260429135237-4-730932/tekan-impor-lpg-ptba-bakal-pasok-dme-14-juta-ton-per-tahun"
+  },
+  "a30": {
+   "judul": "PTBA dan PNRE jajaki kerja sama PLTS di lahan pascatambang",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-07-03",
+   "url": "https://finance.detik.com/energi/d-8557694/ptba-pnre-jajaki-kerja-sama-pengembangan-plts-di-lahan-pascatambang"
+  },
+  "a31": {
+   "judul": "Babak baru Blok Sakakemang di tangan MedcoEnergi",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-05-21",
+   "url": "https://katadata.co.id/finansial/bursa/6a0e9e3ee66f1/babak-baru-blok-sakakemang-di-tangan-medcoenergi-medc"
+  },
+  "a32": {
+   "judul": "Dua PLTP baru di Bengkulu",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-10-13",
+   "url": "https://listrikindonesia.com/detail/18175/dua-pltp-baru-di-bengkulu-siap-jadi-penggerak-ekonomi-daerah"
+  },
+  "a33": {
+   "judul": "Pengembangan PLTP Hululais, PLN masih tunggu lampu hijau Danantara",
+   "penerbit": "Kontan",
+   "tahun": 2025,
+   "tanggal": "2025-10-15",
+   "url": "https://industri.kontan.co.id/news/pengembangan-pltp-huluhais-esdm-pln-masih-tunggu-lampu-hijau-dari-danantara"
+  },
+  "a34": {
+   "judul": "PGE serahkan dokumen teknis PLTP Bukit Daun ke PLN",
+   "penerbit": "IndoTelko",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.indotelko.com/read/1772857049/pge-serahkan-dokumen-teknis-pltp-bukit-daun-ke-pln"
+  },
+  "a35": {
+   "judul": "Makalah perencanaan pembangkit energi terbarukan Pulau Enggano",
+   "penerbit": "Jurnal Nasional Teknik Elektro dan Teknologi Informasi, UGM",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://jurnal.ugm.ac.id/v3/JNTETI/article/download/3849/1662"
+  },
+  "a36": {
+   "judul": "Power exports to Singapore hinge on regulatory clarity",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2026,
+   "tanggal": "2026-09-26",
+   "url": "https://www.thejakartapost.com/business/2026/09/27/power-exports-to-singapore-hinge-on-regulatory-clarity"
+  },
+  "a38": {
+   "judul": "PLN gandeng Kopdes operasikan PLTS",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-11-26",
+   "url": "https://katadata.co.id/berita/energi/6b079e365da7d/pln-gandeng-kopdes-operasikan-plts-komisi-rp-2-ribu-per-transaksi-token"
+  },
+  "a40": {
+   "judul": "Daftar pembangkit captive (Global Coal Plant Tracker dan Climate TRACE 2024, data platform)",
+   "penerbit": "Global Energy Monitor dan Climate TRACE",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+  },
+  "a43": {
+   "judul": "Pupuk Indonesia dorong produksi amonia hingga 12 juta ton pada 2045",
+   "penerbit": "Fortune Indonesia",
+   "tahun": 2024,
+   "tanggal": "2024-11-14",
+   "url": "https://www.fortuneidn.com/business/pupuk-indonesia-dorong-produksi-amonia-hingga-12-juta-ton-pada-2045-00-my5jv-lmpmqv"
+  },
+  "a44": {
+   "judul": "Bahlil Lelang 10 Wilayah Panas Bumi RI Tahun 2025, Ini Daftarnya",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-09-17",
+   "url": "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya",
+   "catatan": "RUPTL 2025-2034 mencantumkan potensi PLTP Cubadak 20 MW; angka 40 MW dari daftar lelang ESDM."
+  },
+  "a45": {
+   "judul": "Climate TRACE v6, aset pembangkit 2024 (PLTU Bengkulu)",
+   "penerbit": "Climate TRACE",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://api.climatetrace.org/v6/assets?sectors=power&countries=IDN&limit=100&offset=0&year=2024"
+  },
+  "a46": {
+   "judul": "Perencanaan sistem hibrida PLTS, baterai, dan PLTD Pulau Enggano (tesis, dibaca dari ringkasan)",
+   "penerbit": "IT PLN",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://repository.itpln.ac.id/id/eprint/5210"
+  },
+  "a48": {
+   "judul": "PLTS Ombilin, Global Solar Power Tracker 2026-02 (data platform)",
+   "penerbit": "Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.gem.wiki/Ombilin_solar_farm"
+  },
+  "a49": {
+   "judul": "PLTS Tanjung Enim, Global Solar Power Tracker 2026-02 (data platform)",
+   "penerbit": "Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.gem.wiki/Tanjung_Enim_solar_farm"
+  },
+  "a50": {
+   "judul": "PSEL Palembang hampir rampung, 1.000 ton sampah diolah per hari",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-05",
+   "url": "https://www.cnnindonesia.com/ekonomi/20261105184809-97-1423822/psel-palembang-hampir-rampung-1000-ton-sampah-diolah-per-hari"
+  }
+ }
+}

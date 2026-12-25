@@ -826,9 +826,30 @@
    ],
    "situs": "https://masdar.ae/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "PLTS terapung Cirata berkapasitas 145 MWac (192 MWp), dikembangkan di Indonesia bersama mitra PLN.",
+     "sumber_url": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "PLTS terapung Cirata 145 MWac di Jawa Barat, garapan Masdar bersama PLN Nusantara Power, diresmikan pada November 2023. Ini proyek pertama Masdar di Indonesia.",
+     "sumber_url": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Masdar dan PLN Nusantara Power menandatangani nota kesepahaman untuk tahap II Cirata dengan tambahan kapasitas sampai 500 MW.",
+     "sumber_url": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [
     "pj_0334"
    ],
@@ -889,7 +910,14 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "tahun_berdiri": 2006,
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Masdar",
+    "kehadiran_indonesia": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-",
+    "portofolio": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-",
+    "minat_komitmen": "https://masdar.ae/en/news/newsroom/president-of-indonesia-inaugurates-"
+   }
   },
   {
    "id": "en_d9897300a3",
@@ -1319,7 +1347,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "tahun_berdiri": 1998,
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Sembcorp"
+   }
   },
   {
    "id": "en_e966348c26",
@@ -1337,9 +1369,30 @@
    ],
    "situs": "https://gentari.com/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Kapasitas energi terbarukan dan penyimpanan global 9,2 GW (terpasang dan dalam konstruksi).",
+     "sumber_url": "https://www.gentari.com/businesses/renewable-energy",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Lewat Vanda RE, usaha patungan dengan Gurīn Energy, Gentari ikut mengembangkan proyek surya dan baterai di Kepulauan Riau.",
+     "sumber_url": "https://www.blackridgeresearch.com/news-releases/vanda-indonesia-solar-pv-project-longi-gentari",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Gentari menyatakan ambisi memasang 30 sampai 40 GW energi terbarukan.",
+     "sumber_url": "https://www.gentari.com/about/overview",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -1376,7 +1429,12 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.blackridgeresearch.com/news-releases/vanda-indonesia-solar-pv-project-longi-gentari",
+    "portofolio": "https://www.gentari.com/businesses/renewable-energy",
+    "minat_komitmen": "https://www.gentari.com/about/overview"
+   }
   },
   {
    "id": "en_6802e366e5",
@@ -1494,7 +1552,7 @@
     "bayu",
     "hidro"
    ],
-   "situs": "https://total-eren.com/",
+   "situs": null,
    "halaman_indonesia": null,
    "portofolio": [],
    "kehadiran_indonesia": [],
@@ -1502,27 +1560,22 @@
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
-   "logo": "/img/logo/org/en_9699f6cf4b.png",
-   "fakta": [
-    {
-     "medan": "deskripsi_situs",
-     "nilai": "ALEXISTOGEL menyediakan rahasia sukses akses situs togel online resmi dengan informasi Data terbaru Toto dari Macau Langkah Efisien. Update Data Toto setiap hari, tampilan responsif, dan informasi transaksi dapat diakses hanya dengan 1 kali klik.",
-     "sumber_url": "https://total-eren.com/",
-     "tanggal_periksa": "2026-11-08",
-     "tingkat_bukti": "situs-sendiri"
-    }
-   ],
+   "logo": null,
+   "fakta": [],
    "sumber": [
     {
-     "url": "https://total-eren.com/",
-     "tingkat_bukti": "situs-sendiri",
-     "tanggal_periksa": "2026-11-08",
-     "keterangan": "beranda resmi"
+     "url": "https://fr.wikipedia.org/wiki/Total_Eren",
+     "tingkat_bukti": "via-pihak-ketiga",
+     "tanggal_periksa": "2026-12-25",
+     "keterangan": "Wikipedia bahasa Prancis (CC BY-SA)"
     }
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "sumber": "https://fr.wikipedia.org/wiki/Total_Eren"
+   }
   },
   {
    "id": "en_2c8a694f89",
@@ -1644,7 +1697,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "minat_komitmen": [],
+   "minat_komitmen": [
+    {
+     "teks": "Marubeni, lewat Supreme Energy Rantau Dedap bersama Supreme Energy dan GDF Suez, meneken perjanjian jual beli listrik 30 tahun dengan PLN untuk PLTP Rantau Dedap di Sumatera Selatan.",
+     "sumber_url": "https://www.thinkgeoenergy.com/marubeni-supreme-energy-and-gdf-venture-enters-ppa-in-indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [
     "gem_geothermal_L100000700146"
    ],
@@ -1729,7 +1789,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "minat_komitmen": "https://www.thinkgeoenergy.com/marubeni-supreme-energy-and-gdf-venture-enters-ppa-in-indonesia/"
+   }
   },
   {
    "id": "en_ab98cb9f04",
@@ -1747,9 +1810,23 @@
    "situs": "https://www.sumitomocorp.com/",
    "tahun_berdiri": 1952,
    "halaman_indonesia": "https://www.sumitomocorp.com/id/asia-oceania/",
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "PLTP Muara Laboh 85 MW, dengan tambahan 83 MW melalui perjanjian pinjaman Januari 2025.",
+     "sumber_url": "https://www.sumitomocorp.com/en/asia-oceania/business/scao/13",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "minat_komitmen": [
+    {
+     "teks": "Perluasan Muara Laboh ditargetkan beroperasi komersial pada 2027.",
+     "sumber_url": "https://www.sumitomocorp.com/en/easia/news/release/2025/group/18900",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [
     "pj_0043"
    ],
@@ -1812,7 +1889,11 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "portofolio": "https://www.sumitomocorp.com/en/asia-oceania/business/scao/13",
+    "minat_komitmen": "https://www.sumitomocorp.com/en/easia/news/release/2025/group/18900"
+   }
   },
   {
    "id": "en_bfe3751b62",
@@ -1913,8 +1994,22 @@
    "situs": "https://www.kepco.co.jp/",
    "tahun_berdiri": 1951,
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
+   "portofolio": [
+    {
+     "teks": "PLTA Rajamandala, PLTA aliran sungai 47 MW di Sungai Citarum.",
+     "sumber_url": "https://www.miga.org/project/rajamandala-hydropower-project-1",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Kansai memegang 49% saham Rajamandala Electric Power, pengembang PLTA Rajamandala di Jawa Barat.",
+     "sumber_url": "https://www.miga.org/project/rajamandala-hydropower-project-1",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [
     "pj_0094"
@@ -1994,7 +2089,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.miga.org/project/rajamandala-hydropower-project-1",
+    "portofolio": "https://www.miga.org/project/rajamandala-hydropower-project-1"
+   }
   },
   {
    "id": "en_2f059ace29",
@@ -2026,7 +2125,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "JERA punya anak usaha di Indonesia yang mulai beroperasi pada Agustus, menurut berita tentang kesepakatannya dengan Pertamina.",
+     "sumber_url": "https://lngprime.com/asia/jera-pertamina-ink-lng-pact/100403/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
@@ -2082,7 +2188,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://lngprime.com/asia/jera-pertamina-ink-lng-pact/100403/"
+   }
   },
   {
    "id": "en_573189b250",
@@ -2113,8 +2222,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Ormat mengakuisisi 49% saham proyek panas bumi Ijen dari anak usaha Medco Power, setelah bermitra dalam PLTP Sarulla.",
+     "sumber_url": "https://www.thinkgeoenergy.com/ormat-technologies-acquires-49-stake-in-ijen-geothermal-project-indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Dalam kemitraan Ijen, Ormat memegang hak preferensi untuk memasok peralatan proyek.",
+     "sumber_url": "https://www.thinkgeoenergy.com/ormat-technologies-acquires-49-stake-in-ijen-geothermal-project-indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -2169,7 +2292,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.thinkgeoenergy.com/ormat-technologies-acquires-49-stake-in-ijen-geothermal-project-indonesia/",
+    "minat_komitmen": "https://www.thinkgeoenergy.com/ormat-technologies-acquires-49-stake-in-ijen-geothermal-project-indonesia/"
+   }
   },
   {
    "id": "en_bf570fbb89",
@@ -2201,8 +2328,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Lewat Sunseap, yang menjadi bagian EDP Renewables, perusahaan ini masuk ke Kepulauan Riau untuk proyek surya dan penyimpanan energi.",
+     "sumber_url": "https://www.enerdata.net/publications/daily-energy-news/sunseap-edpr-will-develop-31-gw-solar-plus-storage-projects-indonesia.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Sunseap (EDPR) meneken nota kesepahaman dengan Pemerintah Provinsi Kepulauan Riau untuk proyek surya 3,1 GW beserta penyimpanan energi di lahan 3.000 hektare.",
+     "sumber_url": "https://www.enerdata.net/publications/daily-energy-news/sunseap-edpr-will-develop-31-gw-solar-plus-storage-projects-indonesia.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -2250,7 +2391,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.enerdata.net/publications/daily-energy-news/sunseap-edpr-will-develop-31-gw-solar-plus-storage-projects-indonesia.html",
+    "minat_komitmen": "https://www.enerdata.net/publications/daily-energy-news/sunseap-edpr-will-develop-31-gw-solar-plus-storage-projects-indonesia.html"
+   }
   },
   {
    "id": "en_2dc533408a",
@@ -2267,9 +2412,30 @@
    ],
    "situs": "https://www.venaenergy.com/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "PLTS Hijaunesia Pasuruan 129 MWp dengan baterai, patungan dengan PLN Indonesia Power, mencapai penutupan pembiayaan pada Desember 2026.",
+     "sumber_url": "https://venagroup.com/vena-group-advances-indonesias-green-energy-transition-with-129-mwp-solar-project/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Vena Energy mengoperasikan proyek surya di Indonesia, termasuk PLTS Minut di Sulawesi Utara.",
+     "sumber_url": "https://venagroup.com/vena-group-advances-indonesias-green-energy-transition-with-129-mwp-solar-project/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Desember 2026: dua perjanjian jual beli listrik dengan PLN untuk PLTB Tolo 2 dan Tolo 3, total 130 MW angin dan baterai 43 MWh.",
+     "sumber_url": "https://venagroup.com/vena-energy-and-pln-sign-power-purchase-agreements-for-landmark-wind-and-battery-energy-storage-projects-in-indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [
     "gem_wind_L100000901004"
    ],
@@ -2350,7 +2516,12 @@
      "keterangan": "Wikidata (CC0)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://venagroup.com/vena-group-advances-indonesias-green-energy-transition-with-129-mwp-solar-project/",
+    "portofolio": "https://venagroup.com/vena-group-advances-indonesias-green-energy-transition-with-129-mwp-solar-project/",
+    "minat_komitmen": "https://venagroup.com/vena-energy-and-pln-sign-power-purchase-agreements-for-landmark-wind-and-battery-energy-storage-projects-in-indonesia/"
+   }
   },
   {
    "id": "en_f102476ae6",
@@ -2367,7 +2538,14 @@
    ],
    "situs": "https://www.renew.com/",
    "halaman_indonesia": null,
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "Perusahaan energi terbarukan berkantor pusat di Gurgaon, India, dengan lebih dari 150 proyek di sepuluh negara bagian India.",
+     "sumber_url": "https://en.wikipedia.org/wiki/ReNew_Energy_Global",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "kehadiran_indonesia": [],
    "minat_komitmen": [],
    "proyek_id": [],
@@ -2391,7 +2569,12 @@
      "keterangan": "Wikidata (CC0)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "tahun_berdiri": 2011,
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/ReNew_Energy_Global",
+    "portofolio": "https://en.wikipedia.org/wiki/ReNew_Energy_Global"
+   }
   },
   {
    "id": "en_bdcd104fb8",
@@ -2483,9 +2666,30 @@
    ],
    "situs": "https://www.suncable.energy/",
    "halaman_indonesia": "https://www.suncable.energy/news/sun-cables-strong-partnership-with-indonesia-continues-to-grow-with-collaboration-to-realise-green-industry-opportunities-for-indonesia",
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "SunCable mengembangkan kawasan energi skala besar di Barkly, Australia Utara, untuk memasok listrik terbarukan yang andal.",
+     "sumber_url": "https://www.suncable.energy/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "SunCable memiliki presiden direktur untuk Indonesia dan meneken nota kesepahaman dengan Kementerian ESDM pada November 2022.",
+     "sumber_url": "https://sg.finance.yahoo.com/news/sun-cable-signs-mou-indonesias-200531679.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "SunCable menandatangani nota kesepahaman dengan Kementerian ESDM dan Kadin untuk pengembangan energi terbarukan dan industri hijau di Indonesia.",
+     "sumber_url": "https://www.suncable.energy/news/sun-cables-strong-partnership-with-indonesia-continues-to-grow-with-collaboration-to-realise-green-industry-opportunities-for-indonesia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -2516,7 +2720,12 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://sg.finance.yahoo.com/news/sun-cable-signs-mou-indonesias-200531679.html",
+    "portofolio": "https://www.suncable.energy/",
+    "minat_komitmen": "https://www.suncable.energy/news/sun-cables-strong-partnership-with-indonesia-continues-to-grow-with-collaboration-to-realise-green-industry-opportunities-for-indonesia"
+   }
   },
   {
    "id": "en_7bdbd04e39",
@@ -2531,7 +2740,7 @@
     "surya",
     "bayu"
    ],
-   "situs": "https://www.equis.com/",
+   "situs": null,
    "halaman_indonesia": null,
    "portofolio": [],
    "kehadiran_indonesia": [],
@@ -2543,15 +2752,18 @@
    "fakta": [],
    "sumber": [
     {
-     "url": "https://www.equis.com/",
+     "url": "https://www.equis.com/about-us-2/",
      "tingkat_bukti": "situs-sendiri",
-     "tanggal_periksa": "2026-11-08",
-     "keterangan": "beranda resmi"
+     "tanggal_periksa": "2026-12-25",
+     "keterangan": "situs itu kini milik Equis Development, hasil restrukturisasi 2019"
     }
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "sumber": "https://www.equis.com/about-us-2/"
+   }
   },
   {
    "id": "en_8744244dd9",
@@ -2568,9 +2780,30 @@
    "situs": "https://pge.pertamina.com/",
    "tahun_berdiri": 2006,
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Mengoperasikan sendiri pembangkit panas bumi berkapasitas 727 MW di Indonesia.",
+     "sumber_url": "https://pge.pertamina.com/en/press-release/pge-and-medco-power-collaborate-to-develop-495-mw-in-5-geothermal-projects",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Perusahaan panas bumi Indonesia dengan kapasitas terpasang 727 MW yang dioperasikan sendiri.",
+     "sumber_url": "https://pge.pertamina.com/en/press-release/pge-and-medco-power-collaborate-to-develop-495-mw-in-5-geothermal-projects",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "PGE menargetkan kapasitas terpasang 1 GW pada 2028 lewat optimalisasi wilayah kerja, proyek baru, dan eksplorasi.",
+     "sumber_url": "https://pge.pertamina.com/en/press-release/pge-and-medco-power-collaborate-to-develop-495-mw-in-5-geothermal-projects",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [
     "pj_0224",
     "pj_0227",
@@ -2857,7 +3090,12 @@
      "keterangan": "Wikidata (CC0)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://pge.pertamina.com/en/press-release/pge-and-medco-power-collaborate-to-develop-495-mw-in-5-geothermal-projects",
+    "portofolio": "https://pge.pertamina.com/en/press-release/pge-and-medco-power-collaborate-to-develop-495-mw-in-5-geothermal-projects",
+    "minat_komitmen": "https://pge.pertamina.com/en/press-release/pge-and-medco-power-collaborate-to-develop-495-mw-in-5-geothermal-projects"
+   }
   },
   {
    "id": "en_32f918aa4c",
@@ -3025,9 +3263,30 @@
    ],
    "situs": "https://www.medcopower.co.id/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Pada 2025 mencatat kapasitas terpasang IPP 1.011 MW dan penjualan listrik 4.371 GWh dari gas, panas bumi, surya, dan sumber terbarukan lain.",
+     "sumber_url": "https://www.medcopower.co.id/about-us",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Anak usaha MedcoEnergi yang membangkitkan dan menjual listrik di berbagai wilayah Indonesia.",
+     "sumber_url": "https://www.medcopower.co.id/about-us",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Perusahaan menyatakan sedang mengupayakan tambahan proyek PLTS dan angin di Indonesia.",
+     "sumber_url": "https://www.medcopower.co.id/about-us",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [
     "pj_0246",
     "gem_solar_L100000800820",
@@ -3146,7 +3405,14 @@
      "keterangan": "Wikidata (CC0)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "tahun_berdiri": 2004,
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.medcoenergi.com/en/our-businesses/power/",
+    "kehadiran_indonesia": "https://www.medcopower.co.id/about-us",
+    "portofolio": "https://www.medcopower.co.id/about-us",
+    "minat_komitmen": "https://www.medcopower.co.id/about-us"
+   }
   },
   {
    "id": "en_babe1b2206",
@@ -3173,7 +3439,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "PowerChina mengumumkan selesainya PLTS terapung Cirata di Jawa Barat.",
+     "sumber_url": "https://www.power-technology.com/news/powerchina-cirata-floating-pv-project/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
@@ -3222,7 +3495,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.power-technology.com/news/powerchina-cirata-floating-pv-project/"
+   }
   },
   {
    "id": "en_c484a8106f",
@@ -3255,8 +3531,28 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "China Energy memiliki sejumlah anak usaha yang beroperasi di Indonesia.",
+     "sumber_url": "https://www.petromindo.com/news/article/china-energy-signs-cooperation-agreement-with-plne",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "China Energy Engineering Group meneken kerja sama dengan PLN Engineering untuk studi fleksibilitas dan stabilitas jaringan listrik.",
+     "sumber_url": "https://www.petromindo.com/news/article/china-energy-signs-cooperation-agreement-with-plne",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    },
+    {
+     "teks": "CEEC menandatangani kontrak EPC untuk proyek energi terbarukan dan amonia hijau di Pulau Batam.",
+     "sumber_url": "https://petromindo.com/news/article/ceec-signs-deal-for-batam-island-s-green-hydrogen-ammonia-project",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -3304,7 +3600,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.petromindo.com/news/article/china-energy-signs-cooperation-agreement-with-plne",
+    "minat_komitmen": "https://www.petromindo.com/news/article/china-energy-signs-cooperation-agreement-with-plne"
+   }
   },
   {
    "id": "en_6f9f390362",
@@ -3378,7 +3678,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Unit perkeretaapian L&T mendapat kontrak pekerjaan MRT Jakarta Fase 2A lewat Sojitz Corporation.",
+     "sumber_url": "https://southeastasiainfra.com/lt-unit-secures-contract-to-construct-jakarta-mrt-phase-2-section/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
@@ -3434,7 +3741,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://southeastasiainfra.com/lt-unit-secures-contract-to-construct-jakarta-mrt-phase-2-section/"
+   }
   },
   {
    "id": "en_fd9cbcff6c",
@@ -3460,7 +3770,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Hyundai Engineering & Construction pernah menggarap PLTP Sarulla di Indonesia bersama mitra Jepang.",
+     "sumber_url": "https://view.asiae.co.kr/en/article/2026051408531057959",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [
     "gem_hydropower_L100000602139"
@@ -3546,7 +3863,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://view.asiae.co.kr/en/article/2026051408531057959"
+   }
   },
   {
    "id": "en_5a450ee8b4",
@@ -3578,8 +3898,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Samsung C&T bekerja sama dengan Sinar Mas Land dalam pengembangan kota pintar di Indonesia.",
+     "sumber_url": "https://www.asiae.co.kr/en/article/2023100608433765711",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Nota kesepahaman dengan Sinar Mas Land mencakup teknologi rumah pintar, infrastruktur TI, dan penerapan energi terbarukan di kota baru.",
+     "sumber_url": "https://www.asiae.co.kr/en/article/2023100608433765711",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -3634,7 +3968,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.asiae.co.kr/en/article/2023100608433765711",
+    "minat_komitmen": "https://www.asiae.co.kr/en/article/2023100608433765711"
+   }
   },
   {
    "id": "en_20bf5c0bea",
@@ -3668,7 +4006,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "minat_komitmen": [],
+   "minat_komitmen": [
+    {
+     "teks": "Toyo menandatangani perjanjian pemegang saham dengan Pupuk Indonesia dan ITOCHU untuk usaha patungan amonia hijau.",
+     "sumber_url": "https://www.chemengonline.com/toyo-itochu-and-pihc-form-joint-venture-for-green-ammonia-production-in-indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -3723,7 +4068,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "minat_komitmen": "https://www.chemengonline.com/toyo-itochu-and-pihc-form-joint-venture-for-green-ammonia-production-in-indonesia/"
+   }
   },
   {
    "id": "en_7b279c313b",
@@ -3755,8 +4103,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "JGC memiliki anak usaha di Indonesia dan mengerjakan proyek di negara ini, antara lain pabrik pengolahan gas.",
+     "sumber_url": "https://www.jgc.com/en/news/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "JGC Holdings bersama JERA dan PLN mengumumkan studi bersama penangkapan dan penyimpanan karbon di pembangkit listrik termal.",
+     "sumber_url": "https://www.jgc.com/en/news/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -3811,7 +4173,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.jgc.com/en/news/",
+    "minat_komitmen": "https://www.jgc.com/en/news/"
+   }
   },
   {
    "id": "en_145197e470",
@@ -3904,7 +4270,14 @@
    "situs": "https://www.tuvsud.com/",
    "tahun_berdiri": 1866,
    "halaman_indonesia": null,
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "TÜV SÜD menjalankan pengujian, inspeksi, dan sertifikasi, dengan lebih dari 1.000 lokasi di Jerman, Eropa, Amerika, dan Asia per Juni 2022.",
+     "sumber_url": "https://en.wikipedia.org/wiki/T%C3%9CV_S%C3%9CD",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "kehadiran_indonesia": [],
    "minat_komitmen": [],
    "proyek_id": [],
@@ -3948,7 +4321,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "portofolio": "https://en.wikipedia.org/wiki/T%C3%9CV_S%C3%9CD"
+   }
   },
   {
    "id": "en_1828e53367",
@@ -4054,8 +4430,22 @@
    "situs": "https://www.tuev-nord.de/",
    "tahun_berdiri": 1869,
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
+   "portofolio": [
+    {
+     "teks": "TÜV NORD Indonesia terakreditasi ISO/IEC 17020:2012 sebagai lembaga inspeksi dan melayani sertifikasi, antara lain ISPO.",
+     "sumber_url": "https://www.tuv-nord.com/id/en/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Hadir di Indonesia sebagai TÜV NORD Indonesia.",
+     "sumber_url": "https://www.tuv-nord.com/id/en/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
@@ -4111,7 +4501,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.tuv-nord.com/id/en/",
+    "portofolio": "https://www.tuv-nord.com/id/en/"
+   }
   },
   {
    "id": "en_8f25170bad",
@@ -4138,8 +4532,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "DNV memiliki tim di Jakarta dan bekerja sama dengan PLN Enjiniring sejak 2024.",
+     "sumber_url": "https://www.dnv.com/news/2026/dnv-and-pln-enjiniring-expand-engineering-collaboration-to-support-indonesias-power-system-modernization/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "DNV dan PLN Enjiniring menandatangani nota kesepahaman baru berjangka dua tahun untuk modernisasi sistem tenaga listrik Indonesia.",
+     "sumber_url": "https://www.dnv.com/news/2026/dnv-and-pln-enjiniring-expand-engineering-collaboration-to-support-indonesias-power-system-modernization/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -4194,7 +4602,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.dnv.com/news/2026/dnv-and-pln-enjiniring-expand-engineering-collaboration-to-support-indonesias-power-system-modernization/",
+    "minat_komitmen": "https://www.dnv.com/news/2026/dnv-and-pln-enjiniring-expand-engineering-collaboration-to-support-indonesias-power-system-modernization/"
+   }
   },
   {
    "id": "en_74834x0600",
@@ -4211,8 +4623,22 @@
    ],
    "situs": "https://www.ul.com/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
+   "portofolio": [
+    {
+     "teks": "Perusahaan ilmu keselamatan terapan dengan lebih dari 140 kantor dan laboratorium di seluruh dunia.",
+     "sumber_url": "https://www.ul.com/about",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "UL Solutions memiliki laboratorium di Tanjung Priok, Jakarta Utara.",
+     "sumber_url": "https://www.ul.com/about/locations",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
@@ -4255,7 +4681,13 @@
      "keterangan": "Wikidata (CC0)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "tahun_berdiri": 1894,
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/UL_(safety_organization)",
+    "kehadiran_indonesia": "https://www.ul.com/about/locations",
+    "portofolio": "https://www.ul.com/about"
+   }
   },
   {
    "id": "en_b6d541b985",
@@ -4287,8 +4719,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "PT Bureau Veritas Indonesia bertemu Kementerian ESDM untuk kerja sama energi terbarukan.",
+     "sumber_url": "https://south-east-asia.bureauveritas.com/newsroom/bv-indonesia-visited-indonesias-ministry-energy-and-mineral-resources-renewable-energy",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "PT Bureau Veritas Indonesia menandatangani nota kesepahaman dengan PT PLN Enjiniring.",
+     "sumber_url": "https://south-east-asia.bureauveritas.com/newsroom/bureau-veritas-indonesia-bvi-have-signed-memorandum-understanding-pt-pln-enjiniring",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -4336,7 +4782,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://south-east-asia.bureauveritas.com/newsroom/bv-indonesia-visited-indonesias-ministry-energy-and-mineral-resources-renewable-energy",
+    "minat_komitmen": "https://south-east-asia.bureauveritas.com/newsroom/bureau-veritas-indonesia-bvi-have-signed-memorandum-understanding-pt-pln-enjiniring"
+   }
   },
   {
    "id": "en_7c871da63b",
@@ -4362,7 +4812,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "PT SGS Indonesia beroperasi sejak 1985, berkantor pusat di Jakarta Selatan, dengan lebih dari 400 tenaga profesional.",
+     "sumber_url": "https://www.sgs.com/en-id/our-company/about-sgs/sgs-in-indonesia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "minat_komitmen": [
     {
      "teks": "The company also joined RE100, a global group of companies convened by The Climate Group and Carbon Disclosure Project that aims to generate their energy fully from renewable sources. == Notes == == References == == External links == Official website",
@@ -4412,7 +4869,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.sgs.com/en-id/our-company/about-sgs/sgs-in-indonesia"
+   }
   },
   {
    "id": "en_1ea1f9d661",
@@ -4430,8 +4890,22 @@
    "situs": "https://www.intertek.com/",
    "tahun_berdiri": 1885,
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
+   "portofolio": [
+    {
+     "teks": "Layanan penjaminan mutu untuk industri di Indonesia dan kawasan.",
+     "sumber_url": "https://www.intertek.com/indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Intertek Indonesia (PT Intertek Utama Services) beroperasi sejak 1993.",
+     "sumber_url": "https://www.intertek.com/indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
@@ -4480,7 +4954,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.intertek.com/indonesia/",
+    "portofolio": "https://www.intertek.com/indonesia/"
+   }
   },
   {
    "id": "en_c47cc7c2a2",
@@ -4495,35 +4973,41 @@
     "surya",
     "baterai"
    ],
-   "situs": "https://retc.com/",
+   "situs": "https://retc-ca.com/",
    "halaman_indonesia": null,
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "Laboratorium di Amerika Serikat yang menguji dan mengevaluasi kinerja produk energi terbarukan, termasuk modul surya.",
+     "sumber_url": "https://retc-ca.com/about/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "kehadiran_indonesia": [],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
    "logo": null,
-   "fakta": [
-    {
-     "medan": "deskripsi_situs",
-     "nilai": "Real Estate Training Center",
-     "sumber_url": "https://retc.com/",
-     "tanggal_periksa": "2026-11-08",
-     "tingkat_bukti": "situs-sendiri"
-    }
-   ],
+   "fakta": [],
    "sumber": [
     {
-     "url": "https://retc.com/",
+     "url": "https://retc-ca.com/",
      "tingkat_bukti": "situs-sendiri",
-     "tanggal_periksa": "2026-11-08",
+     "tanggal_periksa": "2026-12-25",
      "keterangan": "beranda resmi"
     }
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "situs": "https://retc-ca.com/",
+    "sumber": "https://retc-ca.com/",
+    "tahun_berdiri": "https://retc-ca.com/about/",
+    "portofolio": "https://retc-ca.com/about/"
+   },
+   "tahun_berdiri": 2009
   },
   {
    "id": "en_f21ffdcc23",
@@ -4541,9 +5025,30 @@
    ],
    "situs": "https://tractebel-engie.com/",
    "halaman_indonesia": "https://tractebel-engie.com/en/",
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Di Indonesia beroperasi lewat divisi Data Centres, RED Engineering, untuk infrastruktur digital rendah karbon.",
+     "sumber_url": "https://tractebel-engie.com/en/locations/indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Tractebel hadir di Indonesia lewat PT Tractebel Engineering Indonesia di Jakarta.",
+     "sumber_url": "https://tractebel-engie.com/en/locations/indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Siap menghadirkan seluruh layanannya di Indonesia, termasuk sistem energi berkelanjutan.",
+     "sumber_url": "https://tractebel-engie.com/en/locations/indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -4574,7 +5079,12 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://tractebel-engie.com/en/locations/indonesia/",
+    "portofolio": "https://tractebel-engie.com/en/locations/indonesia/",
+    "minat_komitmen": "https://tractebel-engie.com/en/locations/indonesia/"
+   }
   },
   {
    "id": "en_00164ba50a",
@@ -4607,8 +5117,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Mott MacDonald aktif di Indonesia sejak 1969 di bidang air, energi, transportasi, pertambangan, dan pengembangan kota.",
+     "sumber_url": "https://www.consultancy.asia/news/959/mott-macdonald-supports-south-sumatra-geothermal-development",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Menjadi penasihat teknis dalam studi untuk ADB tentang pensiun dini PLTU dan penggantinya dari energi terbarukan, termasuk di Indonesia.",
+     "sumber_url": "https://www.mottmac.com/en/projects/clean-energy-future-for-southeast-asia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -4663,7 +5187,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.consultancy.asia/news/959/mott-macdonald-supports-south-sumatra-geothermal-development",
+    "minat_komitmen": "https://www.mottmac.com/en/projects/clean-energy-future-for-southeast-asia/"
+   }
   },
   {
    "id": "en_d4e7430f15",
@@ -4680,7 +5208,14 @@
    ],
    "situs": "https://www.ricardo.com/",
    "halaman_indonesia": null,
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "Rekayasa dan inovasi teknologi penggerak serta sistem energi selama lebih dari 100 tahun.",
+     "sumber_url": "https://www.ricardo.com/about-us",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "kehadiran_indonesia": [],
    "minat_komitmen": [],
    "proyek_id": [],
@@ -4719,7 +5254,12 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "tahun_berdiri": 1915,
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.ricardo.com/about-us",
+    "portofolio": "https://www.ricardo.com/about-us"
+   }
   },
   {
    "id": "en_da023ea393",
@@ -4745,7 +5285,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "WSP memiliki kantor di Kuningan, Jakarta.",
+     "sumber_url": "https://www.wsp.com/en-ca/contact-us/offices/indonesia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
@@ -4801,7 +5348,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.wsp.com/en-ca/contact-us/offices/indonesia"
+   }
   },
   {
    "id": "en_dbad6d8054",
@@ -4833,8 +5383,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Arup hadir di Indonesia sejak 1970-an dengan lebih dari 100 tenaga ahli.",
+     "sumber_url": "https://www.arup.com/contact-us/indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Pekerjaan Arup di Indonesia mencakup pengembangan ladang angin lepas pantai.",
+     "sumber_url": "https://www.arup.com/contact-us/indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -4889,7 +5453,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.arup.com/contact-us/indonesia/",
+    "minat_komitmen": "https://www.arup.com/contact-us/indonesia/"
+   }
   },
   {
    "id": "en_949f198d47",
@@ -4907,7 +5475,14 @@
    "situs": "https://www.fichtner.de/",
    "tahun_berdiri": 1922,
    "halaman_indonesia": null,
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "Perusahaan rekayasa dan konsultan independen asal Jerman dengan pengalaman lebih dari 100 tahun di bidang energi, air, lingkungan, dan infrastruktur.",
+     "sumber_url": "https://www.fichtner.de/en/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "kehadiran_indonesia": [],
    "minat_komitmen": [],
    "proyek_id": [],
@@ -4951,7 +5526,10 @@
      "keterangan": "Wikidata (CC0)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "portofolio": "https://www.fichtner.de/en/"
+   }
   },
   {
    "id": "en_346f788186",
@@ -4977,13 +5555,6 @@
    "logo": null,
    "fakta": [
     {
-     "medan": "deskripsi_wikidata",
-     "nilai": "family name",
-     "sumber_url": "https://www.wikidata.org/wiki/Q1158566",
-     "tanggal_periksa": "2026-11-08",
-     "tingkat_bukti": "via-pihak-ketiga"
-    },
-    {
      "medan": "deskripsi_situs",
      "nilai": "We are a global professional services company delivering engineering, design, consulting and infrastructure solutions that solve complex challenges and create lasting impact. Discover Jacobs.",
      "sumber_url": "https://www.jacobs.com/",
@@ -4995,25 +5566,25 @@
     {
      "url": "https://www.jacobs.com/",
      "tingkat_bukti": "situs-sendiri",
-     "tanggal_periksa": "2026-11-08",
+     "tanggal_periksa": "2026-12-25",
      "keterangan": "beranda resmi"
     },
     {
-     "url": "https://www.wikidata.org/wiki/Q1158566",
+     "url": "https://en.wikipedia.org/wiki/Jacobs_Solutions",
      "tingkat_bukti": "via-pihak-ketiga",
-     "tanggal_periksa": "2026-11-08",
-     "keterangan": "Wikidata (CC0)"
-    },
-    {
-     "url": "https://en.wikipedia.org/wiki/Jacobs_(surname)",
-     "tingkat_bukti": "via-pihak-ketiga",
-     "tanggal_periksa": "2026-11-08",
+     "tanggal_periksa": "2026-12-25",
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "fakta": "https://en.wikipedia.org/wiki/Jacobs_Solutions",
+    "sumber": "https://en.wikipedia.org/wiki/Jacobs_Solutions",
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Jacobs_Solutions"
+   },
+   "tahun_berdiri": 1947
   },
   {
    "id": "en_ed768b9819",
@@ -5045,8 +5616,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "AECOM melayani pembangunan infrastruktur di Indonesia sejak 1972, mencakup lingkungan, transportasi, konstruksi, energi, dan air.",
+     "sumber_url": "https://www.aecom.com/indonesia/wp-content/uploads/2018/05/20180410_Indonesia_leaflet-e1526376409469.pdf",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Menangani rancangan awal serta penyiapan kontrak EPC untuk proyek panas bumi Rantau Dedap milik Supreme Energy.",
+     "sumber_url": "https://www.aecom.com/indonesia/wp-content/uploads/2018/05/20180410_Indonesia_leaflet-e1526376409469.pdf",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -5094,7 +5679,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.aecom.com/indonesia/wp-content/uploads/2018/05/20180410_Indonesia_leaflet-e1526376409469.pdf",
+    "minat_komitmen": "https://www.aecom.com/indonesia/wp-content/uploads/2018/05/20180410_Indonesia_leaflet-e1526376409469.pdf"
+   }
   },
   {
    "id": "en_c8668edbb7",
@@ -5194,8 +5783,22 @@
    "situs": "https://www.aoshearman.com/",
    "tahun_berdiri": 1930,
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
+   "portofolio": [
+    {
+     "teks": "Menasihati ADB dan DBS Indonesia dalam pembiayaan USD 15 juta kepada TBS Energi Utama untuk usaha sepeda motor listrik dan tukar baterai.",
+     "sumber_url": "https://www.legal500.com/rankings/ranking/c-indonesia/projects-and-energy/34099-ginting-reksodiputro-in-association-with-ao-shearman",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Hadir di Indonesia lewat kantor hukum Ginting & Reksodiputro yang berasosiasi dengan A&O Shearman.",
+     "sumber_url": "https://www.legal500.com/rankings/ranking/c-indonesia/projects-and-energy/34099-ginting-reksodiputro-in-association-with-ao-shearman",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "minat_komitmen": [],
    "proyek_id": [],
    "ikatan_proyek": [],
@@ -5246,7 +5849,11 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.legal500.com/rankings/ranking/c-indonesia/projects-and-energy/34099-ginting-reksodiputro-in-association-with-ao-shearman",
+    "portofolio": "https://www.legal500.com/rankings/ranking/c-indonesia/projects-and-energy/34099-ginting-reksodiputro-in-association-with-ao-shearman"
+   }
   },
   {
    "id": "en_c01ab2a7d0",
@@ -5262,9 +5869,30 @@
    ],
    "situs": "https://www.ahp.id/",
    "halaman_indonesia": "https://www.ahp.id/assegaf-hamzah-partners-and-kim-chang-sign-memorandum-of-understanding-to-strengthen-indonesia-korea-cooperation/",
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Penasihat hukum Indonesia bagi pemberi pinjaman pembiayaan PLTS 129 MWp di Pasuruan, sekitar US$80 juta.",
+     "sumber_url": "https://www.ahp.id/ahp-advises-lenders-on-the-first-financial-close-under-plns-stapled-financing-initiative-for-a-129-mwp-solar-power-project-in-east-java/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Firma hukum Indonesia berkantor di Jakarta dan Surabaya.",
+     "sumber_url": "https://www.ahp.id/the-firm/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Menandatangani nota kesepahaman dengan Kim & Chang pada September 2026 untuk urusan investasi Korea di Indonesia.",
+     "sumber_url": "https://www.ahp.id/assegaf-hamzah-partners-and-kim-chang-sign-memorandum-of-understanding-to-strengthen-indonesia-korea-cooperation/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -5295,7 +5923,12 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.ahp.id/the-firm/",
+    "portofolio": "https://www.ahp.id/ahp-advises-lenders-on-the-first-financial-close-under-plns-stapled-financing-initiative-for-a-129-mwp-solar-power-project-in-east-java/",
+    "minat_komitmen": "https://www.ahp.id/assegaf-hamzah-partners-and-kim-chang-sign-memorandum-of-understanding-to-strengthen-indonesia-korea-cooperation/"
+   }
   },
   {
    "id": "en_03251d5001",
@@ -5487,7 +6120,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "minat_komitmen": [],
+   "minat_komitmen": [
+    {
+     "teks": "Kontrak pertama dalam program penjaminan bersama (Cooperative Underwriting Program) MIGA diterbitkan untuk proyek listrik di Indonesia.",
+     "sumber_url": "https://www.miga.org/history",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -5542,7 +6182,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "minat_komitmen": "https://www.miga.org/history"
+   }
   },
   {
    "id": "en_af29e64d67",
@@ -5579,7 +6222,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "minat_komitmen": [],
+   "minat_komitmen": [
+    {
+     "teks": "JBIC memperbarui nota kesepahaman dengan PLN pada 30 Januari untuk mendukung RUPTL 2025-2034.",
+     "sumber_url": "https://www.jbic.go.jp/en/information/press/press-2025/press_00153.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -5627,7 +6277,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "minat_komitmen": "https://www.jbic.go.jp/en/information/press/press-2025/press_00153.html"
+   }
   },
   {
    "id": "en_dc86f41739",
@@ -5642,7 +6295,14 @@
    "situs": "https://www.nexi.go.jp/",
    "tahun_berdiri": 2001,
    "halaman_indonesia": null,
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "Lembaga Jepang yang menyediakan asuransi perdagangan dan investasi.",
+     "sumber_url": "https://www.nexi.go.jp/en/corporate/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "kehadiran_indonesia": [],
    "minat_komitmen": [],
    "proyek_id": [],
@@ -5699,7 +6359,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "portofolio": "https://www.nexi.go.jp/en/corporate/"
+   }
   },
   {
    "id": "en_365c6a2bd7",
@@ -5713,9 +6376,30 @@
    "topik": [],
    "situs": "https://www.sinosure.com.cn/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Perusahaan asuransi milik negara Tiongkok untuk mendukung perdagangan luar negeri dan kerja sama ekonomi.",
+     "sumber_url": "https://www.sinosure.com.cn/en/Sinosure/Profile/index.shtml",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Sinosure menandatangani nota kesepahaman dengan PLN untuk pendanaan hijau transisi energi.",
+     "sumber_url": "https://wartaekonomi.co.id/read517885/pln-gandeng-lembaga-penjamin-investasi-china-untuk-perkuat-pendanaan-hijau",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Pimpinan Sinosure menyatakan Indonesia negara prioritas dalam alokasi sekitar US$150 miliar pembiayaan energi bersih di 15 negara.",
+     "sumber_url": "https://wartaekonomi.co.id/read517885/pln-gandeng-lembaga-penjamin-investasi-china-untuk-perkuat-pendanaan-hijau",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -5731,7 +6415,14 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "tahun_berdiri": 2001,
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.sinosure.com.cn/en/Sinosure/Profile/index.shtml",
+    "kehadiran_indonesia": "https://wartaekonomi.co.id/read517885/pln-gandeng-lembaga-penjamin-investasi-china-untuk-perkuat-pendanaan-hijau",
+    "portofolio": "https://www.sinosure.com.cn/en/Sinosure/Profile/index.shtml",
+    "minat_komitmen": "https://wartaekonomi.co.id/read517885/pln-gandeng-lembaga-penjamin-investasi-china-untuk-perkuat-pendanaan-hijau"
+   }
   },
   {
    "id": "en_e052307be5",
@@ -5760,8 +6451,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "China Eximbank dan PLN meneken kredit pembeli sekitar USD 330,8 juta pada 2008 untuk perluasan PLTU Paiton 660 MW.",
+     "sumber_url": "https://china.aiddata.org/projects/38604",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "China Exim Bank meneken perjanjian kerangka dengan Indonesia Investment Authority untuk kerja sama di infrastruktur, energi terbarukan, dan telekomunikasi.",
+     "sumber_url": "https://www.thejakartapost.com/business/2023/09/12/ina-china-exim-bank-to-joint-finance-ri-strategic-projects",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -5803,7 +6508,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://china.aiddata.org/projects/38604",
+    "minat_komitmen": "https://www.thejakartapost.com/business/2023/09/12/ina-china-exim-bank-to-joint-finance-ri-strategic-projects"
+   }
   },
   {
    "id": "en_1f931667a9",
@@ -5935,7 +6644,14 @@
    "topik": [],
    "situs": "https://eifo.dk/",
    "halaman_indonesia": null,
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "Dana negara Denmark yang menyediakan pembiayaan bagi perusahaan dan eksportir Denmark, gabungan EKF, Vækstfonden, dan Dana Investasi Hijau.",
+     "sumber_url": "https://da.wikipedia.org/wiki/Danmarks_Eksport-_og_Investeringsfond",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "kehadiran_indonesia": [],
    "minat_komitmen": [],
    "proyek_id": [],
@@ -5961,7 +6677,12 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "tahun_berdiri": 2023,
+   "sumber_isian": {
+    "tahun_berdiri": "https://da.wikipedia.org/wiki/Danmarks_Eksport-_og_Investeringsfond",
+    "portofolio": "https://da.wikipedia.org/wiki/Danmarks_Eksport-_og_Investeringsfond"
+   }
   },
   {
    "id": "en_b66c86b2ed",
@@ -6073,9 +6794,30 @@
    "topik": [],
    "situs": "https://www.exim.gov/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Lembaga kredit ekspor resmi pemerintah federal Amerika Serikat.",
+     "sumber_url": "https://en.wikipedia.org/wiki/Export%E2%80%93Import_Bank_of_the_United_States",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Ketua EXIM bertemu pemerintah Indonesia di Jakarta dan menyepakati dukungan untuk nota kesepahaman pembiayaan.",
+     "sumber_url": "https://www.exim.gov/news/export-import-bank-united-states-and-republic-indonesia-agree-sign-750-million-memorandum",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "EXIM dan Indonesia sepakat menjajaki peluang pembiayaan hingga US$750 juta, termasuk energi.",
+     "sumber_url": "https://www.exim.gov/news/export-import-bank-united-states-and-republic-indonesia-agree-sign-750-million-memorandum",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -6091,7 +6833,14 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "tahun_berdiri": 1934,
+   "sumber_isian": {
+    "tahun_berdiri": "https://en.wikipedia.org/wiki/Export%E2%80%93Import_Bank_of_the_United_States",
+    "kehadiran_indonesia": "https://www.exim.gov/news/export-import-bank-united-states-and-republic-indonesia-agree-sign-750-million-memorandum",
+    "portofolio": "https://en.wikipedia.org/wiki/Export%E2%80%93Import_Bank_of_the_United_States",
+    "minat_komitmen": "https://www.exim.gov/news/export-import-bank-united-states-and-republic-indonesia-agree-sign-750-million-memorandum"
+   }
   },
   {
    "id": "en_95675c74ca",
@@ -6105,9 +6854,30 @@
    "topik": [],
    "situs": "https://www.dfc.gov/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Membiayai PT Medco Cahaya Geothermal untuk PLTP Ijen tahap I berkapasitas 31 MW neto di Jawa Timur.",
+     "sumber_url": "https://www.dfc.gov/media/press-releases/united-states-announces-new-126-million-commitment-ambitious-indonesian",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Pimpinan DFC berkunjung ke Jakarta dan mengumumkan komitmen pembiayaan untuk proyek panas bumi Ijen.",
+     "sumber_url": "https://www.dfc.gov/media/press-releases/dceo-reaffirms-dfcs-enduring-commitment-advancing-key-strategic-partnerships",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "DFC mengumumkan komitmen sampai USD 126 juta untuk PT Medco Cahaya Geothermal.",
+     "sumber_url": "https://www.dfc.gov/media/press-releases/united-states-announces-new-126-million-commitment-ambitious-indonesian",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -6131,7 +6901,14 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "tahun_berdiri": 2019,
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.dfc.gov/who-we-are",
+    "kehadiran_indonesia": "https://www.dfc.gov/media/press-releases/dceo-reaffirms-dfcs-enduring-commitment-advancing-key-strategic-partnerships",
+    "portofolio": "https://www.dfc.gov/media/press-releases/united-states-announces-new-126-million-commitment-ambitious-indonesian",
+    "minat_komitmen": "https://www.dfc.gov/media/press-releases/united-states-announces-new-126-million-commitment-ambitious-indonesian"
+   }
   },
   {
    "id": "en_2196546c15",
@@ -6231,9 +7008,30 @@
    "situs": "https://www.swissre.com/",
    "tahun_berdiri": 1863,
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Menawarkan asuransi untuk aset energi terbarukan sepanjang siklus hidupnya.",
+     "sumber_url": "https://corporatesolutions.swissre.com/insurance-solutions/renewable-energy-insurance.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Swiss Re bekerja sama dengan Asuransi Jasindo, anggota Indonesia Financial Group, untuk manajemen risiko BUMN.",
+     "sumber_url": "https://www.swissre.com/our-business/public-sector-solutions/strategic-partnerships/ifg-jasindo-swiss-re-partnership.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Nota kesepahaman diteken di Jakarta pada 15 Mei 2024 untuk memperkuat manajemen risiko BUMN.",
+     "sumber_url": "https://www.swissre.com/our-business/public-sector-solutions/strategic-partnerships/ifg-jasindo-swiss-re-partnership.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -6275,7 +7073,12 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.swissre.com/our-business/public-sector-solutions/strategic-partnerships/ifg-jasindo-swiss-re-partnership.html",
+    "portofolio": "https://corporatesolutions.swissre.com/insurance-solutions/renewable-energy-insurance.html",
+    "minat_komitmen": "https://www.swissre.com/our-business/public-sector-solutions/strategic-partnerships/ifg-jasindo-swiss-re-partnership.html"
+   }
   },
   {
    "id": "en_2dcd4caea8",
@@ -6507,7 +7310,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Google Cloud memiliki wilayah pusat data asia-southeast2 di Jakarta.",
+     "sumber_url": "https://docs.cloud.google.com/compute/docs/regions-zones",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "minat_komitmen": [
     {
      "teks": "As part of him joining, Schmidt agreed to buy $1 million of Google preferred stocks as a way to show his commitment and to provide funds Google needed. === Initial public offering === On August 19, 2004, Google became a public company via an initial public offering.",
@@ -6576,7 +7386,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://docs.cloud.google.com/compute/docs/regions-zones"
+   }
   },
   {
    "id": "en_42b52d4d35",
@@ -6788,9 +7601,30 @@
    ],
    "situs": "https://dci-indonesia.com/",
    "halaman_indonesia": "https://portalservice.dci-indonesia.com/",
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Pusat data hyperscale dan colocation, termasuk E2 Surabaya berkapasitas 9 MW.",
+     "sumber_url": "https://dci-indonesia.com/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "DCI Indonesia mengoperasikan pusat data di Indonesia sejak 2013.",
+     "sumber_url": "https://dci-indonesia.com/about-us",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Berkomitmen menuju netral iklim dengan menawarkan sertifikat energi terbarukan atau listrik biomassa kepada pelanggan.",
+     "sumber_url": "https://dci-indonesia.com/news/dci-indonesia-embark-in-a-sustainability-journey-the-first-data-center-in-indonesia-to-offer-biomass-electricity",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -6839,7 +7673,14 @@
      "keterangan": "Wikidata (CC0)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "tahun_berdiri": 2011,
+   "sumber_isian": {
+    "tahun_berdiri": "https://dci-indonesia.com/about-us",
+    "kehadiran_indonesia": "https://dci-indonesia.com/about-us",
+    "portofolio": "https://dci-indonesia.com/",
+    "minat_komitmen": "https://dci-indonesia.com/news/dci-indonesia-embark-in-a-sustainability-journey-the-first-data-center-in-indonesia-to-offer-biomass-electricity"
+   }
   },
   {
    "id": "en_05f5439f98",
@@ -6870,7 +7711,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Nvidia bekerja sama dengan Indosat Ooredoo Hutchison, GoTo, dan mitra lain meluncurkan model bahasa Sahabat-AI di Indonesia.",
+     "sumber_url": "https://blogs.nvidia.com/blog/indonesia-tech-leaders-sovereign-ai/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "minat_komitmen": [
     {
      "teks": "Furthermore, Nvidia's acquisition of SchedMD and the release of new open-source AI models highlight its broader commitment to open-source software and the AI ecosystem.[1] Instead, Nvidia provides its own binary GeForce graphics drivers for X.Org and an open-source library that interfaces with the Linux, FreeBSD or Solaris kernels and the proprietary graphics software.",
@@ -6933,7 +7781,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://blogs.nvidia.com/blog/indonesia-tech-leaders-sovereign-ai/"
+   }
   },
   {
    "id": "en_98df522cd8",
@@ -6949,9 +7800,30 @@
    ],
    "situs": "https://bdxworld.com/",
    "halaman_indonesia": "https://www.bdxworld.com/bdx-data-centers-secures-indonesias-largest-data-center-power-commitment-at-1-2-gw-strengthening-strategic-partnership-with-pln-across-national-ai-infrastructure-platform/",
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Di Indonesia mencakup kampus CGK3A di Jakarta Selatan (15 MW beban TI) dan taman pusat data CGK4 500 MW di Jatiluhur.",
+     "sumber_url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/18659-bdx-indonesia-secures-power-from-pln-for-data-centres.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "BDx Indonesia adalah usaha patungan BDx, Indosat Ooredoo Hutchison, dan Lintasarta.",
+     "sumber_url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/18659-bdx-indonesia-secures-power-from-pln-for-data-centres.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "BDx Indonesia menandatangani perjanjian pembelian listrik 30 MVA dengan PLN.",
+     "sumber_url": "https://developingtelecoms.com/telecom-technology/data-centres-networks/18659-bdx-indonesia-secures-power-from-pln-for-data-centres.html",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -6982,7 +7854,12 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://developingtelecoms.com/telecom-technology/data-centres-networks/18659-bdx-indonesia-secures-power-from-pln-for-data-centres.html",
+    "portofolio": "https://developingtelecoms.com/telecom-technology/data-centres-networks/18659-bdx-indonesia-secures-power-from-pln-for-data-centres.html",
+    "minat_komitmen": "https://developingtelecoms.com/telecom-technology/data-centres-networks/18659-bdx-indonesia-secures-power-from-pln-for-data-centres.html"
+   }
   },
   {
    "id": "en_de55e4dc64",
@@ -6998,9 +7875,30 @@
    ],
    "situs": "https://www.princetondg.com/",
    "halaman_indonesia": null,
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Pengembang dan operator pusat data skala hyperscale di Asia Pasifik.",
+     "sumber_url": "https://www.princetondg.com/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Memiliki kampus pusat data di Cibitung dan Cikarang (Bekasi) serta lokasi di Bandung, Bintaro, Pekanbaru, dan Surabaya.",
+     "sumber_url": "https://www.princetondg.com/locations/indonesia/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Mengakuisisi lahan berdaya 240 MW untuk kampus JC4 di Jakarta Raya sehingga portofolio di Indonesia menjadi 400 MW.",
+     "sumber_url": "https://www.princetondg.com/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -7024,7 +7922,12 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://www.princetondg.com/locations/indonesia/",
+    "portofolio": "https://www.princetondg.com/",
+    "minat_komitmen": "https://www.princetondg.com/"
+   }
   },
   {
    "id": "en_5f0becbac3",
@@ -7038,9 +7941,23 @@
    "topik": [],
    "situs": "https://www.there100.org/",
    "halaman_indonesia": null,
-   "portofolio": [],
+   "portofolio": [
+    {
+     "teks": "Inisiatif korporasi global berisi ratusan perusahaan besar yang berkomitmen pada 100% listrik terbarukan.",
+     "sumber_url": "https://www.theclimategroup.org/re100/about-us",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "minat_komitmen": [
+    {
+     "teks": "Mendukung korporasi membeli 100% listrik terbarukan, dengan misi jaringan listrik nol karbon pada 2040.",
+     "sumber_url": "https://www.theclimategroup.org/re100/about-us",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -7064,7 +7981,13 @@
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "tahun_berdiri": 2014,
+   "sumber_isian": {
+    "tahun_berdiri": "https://www.theclimategroup.org/re100/about-us",
+    "portofolio": "https://www.theclimategroup.org/re100/about-us",
+    "minat_komitmen": "https://www.theclimategroup.org/re100/about-us"
+   }
   },
   {
    "id": "en_affc395481",
@@ -7189,8 +8112,22 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "PT Nestle Indonesia memiliki pabrik di Karawang (Jawa Barat), Bandaraya (Jawa Tengah), dan Kejayan (Jawa Timur).",
+     "sumber_url": "https://lestari.kompas.com/read/2025/04/18/170000786/nestle-manfaatkan-limbah-sekam-padi-untuk-bahan-bakar-di-3-pabrik",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Nestle Indonesia memakai boiler biomassa berbahan sekam padi di tiga pabriknya, dimulai di Karawang pada 2022.",
+     "sumber_url": "https://lestari.kompas.com/read/2025/04/18/170000786/nestle-manfaatkan-limbah-sekam-padi-untuk-bahan-bakar-di-3-pabrik",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
@@ -7232,7 +8169,11 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://lestari.kompas.com/read/2025/04/18/170000786/nestle-manfaatkan-limbah-sekam-padi-untuk-bahan-bakar-di-3-pabrik",
+    "minat_komitmen": "https://lestari.kompas.com/read/2025/04/18/170000786/nestle-manfaatkan-limbah-sekam-padi-untuk-bahan-bakar-di-3-pabrik"
+   }
   },
   {
    "id": "en_d0be2dc421",
@@ -7263,7 +8204,14 @@
      "tingkat_bukti": "via-pihak-ketiga"
     }
    ],
-   "kehadiran_indonesia": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Apple Developer Academy di BINUS, Tangerang, melatih pengembang aplikasi di Indonesia.",
+     "sumber_url": "https://developeracademy.apps.binus.ac.id/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "minat_komitmen": [
     {
      "teks": "In August 1997, Jobs secured a $150 million investment from Microsoft and a commitment to continue developing software for the Mac platform, an agreement widely viewed as beneficial to both companies following Microsoft's antitrust settlement with the U.S.",
@@ -7332,7 +8280,10 @@
      "keterangan": "Wikipedia (CC BY-SA)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://developeracademy.apps.binus.ac.id/"
+   }
   },
   {
    "id": "en_af671a8f3f",
@@ -7462,9 +8413,30 @@
    ],
    "situs": "https://vale.com/",
    "halaman_indonesia": "https://vale.com/en/indonesia",
-   "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "portofolio": [
+    {
+     "teks": "Memakai tiga PLTA: Larona 165 MW, Balambano 110 MW, dan Karebbe 90 MW.",
+     "sumber_url": "https://id.wikipedia.org/wiki/Vale_Indonesia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Perusahaan tambang dan pengolahan nikel di Blok Sorowako, Luwu Timur, Sulawesi Selatan.",
+     "sumber_url": "https://id.wikipedia.org/wiki/Vale_Indonesia",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Manajemen menyatakan memakai listrik PLTA untuk menekan emisi karbon smelter nikelnya di Sorowako.",
+     "sumber_url": "https://www.cnbcindonesia.com/market/20250620134304-17-642584/perusahaan-tambang-ri-ini-sukses-produksi-nikel-dari-energi-bersih",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "via-pihak-ketiga"
+    }
+   ],
    "proyek_id": [
     "gem_hydropower_L100000602103",
     "gem_hydropower_L100000602124"
@@ -7570,7 +8542,12 @@
      "keterangan": "Wikidata (CC0)"
     }
    ],
-   "catatan": []
+   "catatan": [],
+   "sumber_isian": {
+    "kehadiran_indonesia": "https://id.wikipedia.org/wiki/Vale_Indonesia",
+    "portofolio": "https://id.wikipedia.org/wiki/Vale_Indonesia",
+    "minat_komitmen": "https://www.cnbcindonesia.com/market/20250620134304-17-642584/perusahaan-tambang-ri-ini-sukses-produksi-nikel-dari-energi-bersih"
+   }
   },
   {
    "id": "en_bd9d01584c",
@@ -7587,20 +8564,27 @@
    "situs": "https://www.haritanickel.com/",
    "halaman_indonesia": null,
    "portofolio": [],
-   "kehadiran_indonesia": [],
-   "minat_komitmen": [],
+   "kehadiran_indonesia": [
+    {
+     "teks": "Perusahaan tambang dan pengolahan nikel terpadu dari Indonesia, bagian dari Harita Group.",
+     "sumber_url": "https://tbpnickel.com/en/about-us",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
+   "minat_komitmen": [
+    {
+     "teks": "Berkomitmen bekerja sama dengan pemerintah untuk mencapai nol emisi karbon pada 2060 atau lebih cepat.",
+     "sumber_url": "https://tbpnickel.com/",
+     "tanggal_periksa": "2026-12-25",
+     "tingkat_bukti": "situs-sendiri"
+    }
+   ],
    "proyek_id": [],
    "ikatan_proyek": [],
    "proyek_indonesia": [],
    "logo": null,
    "fakta": [
-    {
-     "medan": "deskripsi_wikidata",
-     "nilai": "ship built in 1983",
-     "sumber_url": "https://www.wikidata.org/wiki/Q122795358",
-     "tanggal_periksa": "2026-11-08",
-     "tingkat_bukti": "via-pihak-ketiga"
-    },
     {
      "medan": "deskripsi_situs",
      "nilai": "Pulau Obi memiliki sumber daya alam nikel yang besar di Indonesia, selain di wilayah Sulawesi. Trimegah Bangun Persada (TBP) mendapat mandat untuk melaksanakan...",
@@ -7613,19 +8597,27 @@
     {
      "url": "https://www.haritanickel.com/",
      "tingkat_bukti": "situs-sendiri",
-     "tanggal_periksa": "2026-11-08",
+     "tanggal_periksa": "2026-12-25",
      "keterangan": "beranda resmi"
     },
     {
-     "url": "https://www.wikidata.org/wiki/Q122795358",
-     "tingkat_bukti": "via-pihak-ketiga",
-     "tanggal_periksa": "2026-11-08",
-     "keterangan": "Wikidata (CC0)"
+     "url": "https://tbpnickel.com/en/about-us",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal_periksa": "2026-12-25",
+     "keterangan": "laman tentang perusahaan"
     }
    ],
    "catatan": [
     "negara belum terverifikasi di Wikidata"
-   ]
+   ],
+   "sumber_isian": {
+    "fakta": "https://tbpnickel.com/en/about-us",
+    "sumber": "https://tbpnickel.com/en/about-us",
+    "tahun_berdiri": "https://tbpnickel.com/en/about-us",
+    "kehadiran_indonesia": "https://tbpnickel.com/en/about-us",
+    "minat_komitmen": "https://tbpnickel.com/"
+   },
+   "tahun_berdiri": 2004
   }
  ]
 }

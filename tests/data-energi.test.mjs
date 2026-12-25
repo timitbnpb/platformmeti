@@ -47,6 +47,6 @@ test("wkp.json: sumber per baris, bukti media punya url+tanggal, tautan valid", 
     if (b.tingkat_bukti === "media") for (const s of b.sumber_ids.filter((x) => x.startsWith("berita-"))) { assert.match(ber.get(s).tanggal, /^\d{4}-\d\d-\d\d$/); assert.match(ber.get(s).url, /^https:\/\//); }
     if (b.organisasi_id) assert.ok(orgIds.has(b.organisasi_id), b.id);
     for (const p of b.proyek_ids) assert.ok(proyekIds.has(p), b.id);
-    assert.ok(b.terpasang_mw == null || b.terpasang_sumber_id); assert.equal(b.lat, null);
+    assert.ok(b.terpasang_mw == null || b.terpasang_sumber_id || b.sumber_isian?.terpasang_mw); assert.equal(b.lat, null);
   }
 });

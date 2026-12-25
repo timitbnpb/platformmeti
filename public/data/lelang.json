@@ -325,7 +325,14 @@
     }
    ],
    "peserta_jumlah": null,
-   "peserta": [],
+   "peserta": [
+    {
+     "nama": "PT Pertamina Geothermal Energy Tbk",
+     "org_id": "p_dda1e51dae",
+     "negara": "id",
+     "peran": "peringkat pertama"
+    }
+   ],
    "pemenang": [
     {
      "nama": "PT Pertamina Geothermal Energy Tbk",
@@ -340,7 +347,10 @@
    "sumber_id": "s-petro-cubadak",
    "tingkat_bukti": "media",
    "catatan": "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi.",
-   "tanggal": "2026-01"
+   "tanggal": "2026-01",
+   "sumber_isian": {
+    "peserta": "https://bcasekuritas.co.id/latest-news/news/pge-siap-dorong-pengembangan-panas-bumi-nasional"
+   }
   },
   {
    "id": "lel_tdw_wkp_danau_ranau",
@@ -390,14 +400,17 @@
    "peserta": [],
    "pemenang": [],
    "harga": null,
-   "investasi_usd_juta": null,
+   "investasi_usd_juta": 214,
    "proyek_id": [],
    "program_id": [],
    "regulasi_id": [],
    "sumber_id": "s-rmol-ranau",
    "tingkat_bukti": "media",
    "catatan": "Cadangan sekitar 42,6 MWe menurut RMOL.",
-   "tanggal": "2026-12-21"
+   "tanggal": "2026-12-21",
+   "sumber_isian": {
+    "investasi_usd_juta": "https://industri.kontan.co.id/news/kementerian-esdm-buka-lelang-wkp-danau-ranau-tawarkan-pengembangan-panas-bumi-40-mwe"
+   }
   },
   {
    "id": "lel_cirata_2019",
@@ -527,9 +540,33 @@
      "sumber_id": "s-kontan-bali"
     }
    ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
+   "peserta_jumlah": 60,
+   "peserta": [
+    {
+     "nama": "PT Medco Power Indonesia",
+     "org_id": "p_27ae5a4203",
+     "negara": "id",
+     "peran": "konsorsium pemenang"
+    },
+    {
+     "nama": "Solar Philippines",
+     "org_id": null,
+     "negara": "ph",
+     "peran": "konsorsium pemenang"
+    }
+   ],
+   "pemenang": [
+    {
+     "nama": "PT Medco Power Indonesia",
+     "org_id": "p_27ae5a4203",
+     "negara": "id"
+    },
+    {
+     "nama": "Solar Philippines",
+     "org_id": null,
+     "negara": "ph"
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": 22.23,
    "proyek_id": [
@@ -540,7 +577,12 @@
    "sumber_id": "s-kontan-bali",
    "tingkat_bukti": "media",
    "catatan": "Skema 2017-2020 menurut IESR: pemilihan langsung berbasis kuota PLN dengan prakualifikasi DPT (Bali 2 x 25 MWp). Harga tawar tidak diumumkan.",
-   "tanggal": "2019"
+   "tanggal": "2019",
+   "sumber_isian": {
+    "peserta_jumlah": "https://insight.kontan.co.id/news/plts-di-bali-diserbu-peminat",
+    "peserta": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln",
+    "pemenang": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln"
+   }
   },
   {
    "id": "lel_bali_timur_2019",
@@ -571,9 +613,33 @@
      "sumber_id": "s-kontan-bali"
     }
    ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
+   "peserta_jumlah": 60,
+   "peserta": [
+    {
+     "nama": "PT Medco Power Indonesia",
+     "org_id": "p_27ae5a4203",
+     "negara": "id",
+     "peran": "konsorsium pemenang"
+    },
+    {
+     "nama": "Solar Philippines",
+     "org_id": null,
+     "negara": "ph",
+     "peran": "konsorsium pemenang"
+    }
+   ],
+   "pemenang": [
+    {
+     "nama": "PT Medco Power Indonesia",
+     "org_id": "p_27ae5a4203",
+     "negara": "id"
+    },
+    {
+     "nama": "Solar Philippines",
+     "org_id": null,
+     "negara": "ph"
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": 21.3,
    "proyek_id": [],
@@ -582,7 +648,12 @@
    "sumber_id": "s-kontan-bali",
    "tingkat_bukti": "media",
    "catatan": "Nilai proyek sekitar US$21,3 juta menurut Kontan; bukan harga jual listrik.",
-   "tanggal": "2019"
+   "tanggal": "2019",
+   "sumber_isian": {
+    "peserta_jumlah": "https://insight.kontan.co.id/news/plts-di-bali-diserbu-peminat",
+    "peserta": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln",
+    "pemenang": "https://philstar.com/business/2022/03/28/2170275/solar-philippines-medco-supply-solar-power-indonesias-pln"
+   }
   },
   {
    "id": "lel_hijaunesia_2023",
@@ -721,7 +792,32 @@
     }
    ],
    "peserta_jumlah": 4,
-   "peserta": [],
+   "peserta": [
+    {
+     "nama": "GCL (Golden Concord Limited)",
+     "org_id": null,
+     "negara": "cn",
+     "peran": "mitra"
+    },
+    {
+     "nama": "Vena Energy",
+     "org_id": "p_ef20787d46",
+     "negara": "sg",
+     "peran": "mitra"
+    },
+    {
+     "nama": "Masdar",
+     "org_id": "p_45c7d8a27f",
+     "negara": "ae",
+     "peran": "mitra"
+    },
+    {
+     "nama": "ACWA Power",
+     "org_id": "p_0e6d34a26d",
+     "negara": "sa",
+     "peran": "mitra"
+    }
+   ],
    "pemenang": [
     {
      "nama": "GCL (China)",
@@ -755,7 +851,10 @@
    "sumber_id": "s-cnbc-adb300",
    "tingkat_bukti": "media",
    "catatan": "Sumber menyebut keempat mitra 'akan bergabung'; belum ada PPA yang disebut. Nama proyek dan lokasi tidak ditulis.",
-   "tanggal": "2025-11-04"
+   "tanggal": "2025-11-04",
+   "sumber_isian": {
+    "peserta": "https://www.cnbcindonesia.com/news/20251104152449-4-682209/pln-gandeng-adb-garap-3-plts-berkapasitas-300-mw"
+   }
   },
   {
    "id": "lel_jatigede_2025",

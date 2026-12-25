@@ -1,0 +1,2427 @@
+{
+ "teknologi": [
+  {
+   "id": "jaringan-mikro-hibrida",
+   "nama": {
+    "id": "Jaringan mikro hibrida dengan kendali otomatis",
+    "en": "Hybrid microgrid with automatic control"
+   },
+   "golongan": "jaringan",
+   "masalah": {
+    "id": "Banyak pulau dan desa masih bergantung pada diesel yang mahal. Menurut data PLN 2026 yang dikutip IESR, pembangkitan diesel di sistem yang belum tersambung jaringan utama menelan sekitar Rp58 triliun per tahun.",
+    "en": "Many islands and villages still depend on costly diesel. According to 2026 PLN data cited by IESR, diesel generation in systems not connected to the main grid costs about Rp58 trillion per year."
+   },
+   "cara_kerja": [
+    {
+     "id": "Panel surya memasok beban siang hari dan mengisi baterai.",
+     "en": "Solar panels serve daytime load and charge the battery."
+    },
+    {
+     "id": "Pengendali membaca beban, produksi, dan isi baterai.",
+     "en": "The controller reads load, output and battery charge."
+    },
+    {
+     "id": "Baterai menahan naik turun daya dan memasok malam hari.",
+     "en": "The battery absorbs fluctuations and supplies the evening."
+    },
+    {
+     "id": "Diesel dinyalakan hanya saat surya dan baterai tidak cukup.",
+     "en": "Diesel starts only when solar and battery fall short."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Panel surya",
+     "en": "Solar panels"
+    },
+    {
+     "id": "Baterai",
+     "en": "Battery"
+    },
+    {
+     "id": "Genset diesel",
+     "en": "Diesel generator"
+    },
+    {
+     "id": "Inverter",
+     "en": "Inverter"
+    },
+    {
+     "id": "Pengendali jaringan mikro",
+     "en": "Microgrid controller"
+    },
+    {
+     "id": "Jaringan distribusi desa",
+     "en": "Village distribution lines"
+    }
+   ],
+   "trl": 9,
+   "trl_dasar": {
+    "id": "Sudah dioperasikan PLN di Nusa Penida.",
+    "en": "Already operated by PLN on Nusa Penida."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Potensi penghematan jika diesel di sistem terpisah diganti surya dan baterai. Ini perkiraan IESR, bukan hasil terukur.",
+      "en": "Potential saving from replacing isolated-system diesel with solar and battery. An IESR estimate, not a measured result."
+     },
+     "nilai": 14,
+     "satuan": {
+      "id": "triliun rupiah per tahun",
+      "en": "trillion rupiah per year"
+     },
+     "jenis_bukti": "simulasi",
+     "sumber": [
+      "ta1"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Simulasi Pulo Panjang: pada konfigurasi surya dan baterai terbesar, dengan genset hanya sebagai cadangan, biaya bahan bakar turun.",
+      "en": "Pulo Panjang simulation: in the largest solar and battery configuration, with diesel only as backup, fuel cost falls."
+     },
+     "nilai": 84,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "jenis_bukti": "simulasi",
+     "sumber": [
+      "ta2"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Nusa Penida: PLTS Suana 3,5 MWp dan baterai diatur otomatis bersama pembangkit lain.",
+      "en": "Nusa Penida: the 3.5 MWp Suana solar plant and battery are dispatched automatically with other units."
+     },
+     "nilai": 3.5,
+     "satuan": {
+      "id": "MWp",
+      "en": "MWp"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta3"
+     ]
+    }
+   ],
+   "biaya": {
+    "nilai": null,
+    "min": 2800,
+    "maks": 3300,
+    "satuan": {
+     "id": "rupiah per kWh, biaya listrik surya dengan baterai 3 jam (perkiraan IESR)",
+     "en": "rupiah per kWh, levelised cost of solar with 3-hour battery (IESR estimate)"
+    },
+    "sumber": [
+     "ta1"
+    ]
+   },
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Pulau kecil dan sistem terpisah di luar Jawa",
+      "en": "Small islands and isolated systems outside Java"
+     },
+     "alasan": {
+      "id": "Harga pasokan diesel tinggi dan jaringan utama tidak tersambung.",
+      "en": "Delivered diesel is expensive and there is no main grid link."
+     }
+    },
+    {
+     "wilayah": {
+      "id": "Nusa Penida, Bali",
+      "en": "Nusa Penida, Bali"
+     },
+     "alasan": {
+      "id": "Sudah ada operasi nyata dan beban terus naik.",
+      "en": "A live system exists and demand keeps rising."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Data beban per jam, lahan untuk panel, operator terlatih, dan dana penggantian baterai.",
+    "en": "Hourly load data, land for panels, trained operators and a battery replacement fund."
+   },
+   "risiko": {
+    "id": "Beban tumbuh melebihi rancangan lalu baterai rusak, seperti satu lokasi di Maluku dengan 16 dari 120 baterai rusak.",
+    "en": "Load outgrows the design and damages the battery, as at one Maluku site where 16 of 120 batteries failed."
+   },
+   "siapa_bisa_memulai": {
+    "id": "PLN, pemda kepulauan, dan pengembang listrik swasta.",
+    "en": "PLN, island local governments and private power developers."
+   },
+   "langkah_awal": [
+    {
+     "id": "Ukur beban per jam di lokasi selama beberapa minggu.",
+     "en": "Log hourly load on site for several weeks."
+    },
+    {
+     "id": "Hitung konsumsi solar dan biaya listrik saat ini.",
+     "en": "Establish current diesel use and cost of power."
+    },
+    {
+     "id": "Rancang ukuran surya dan baterai dengan proyeksi pertumbuhan beban.",
+     "en": "Size solar and battery with load growth included."
+    },
+    {
+     "id": "Tetapkan pengelola, tarif, dan dana ganti baterai sebelum membangun.",
+     "en": "Fix the operator, tariff and battery fund before building."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 3,
+   "alasan_kesiapan": {
+    "id": "Sudah beroperasi di beberapa lokasi, tetapi belum merata.",
+    "en": "Operating at some sites, not yet widespread."
+   },
+   "halaman": "/desa-energi",
+   "sumber": [
+    "ta1",
+    "ta2",
+    "ta3",
+    "ta4",
+    "ta5",
+    "ta24"
+   ]
+  },
+  {
+   "id": "hibrida-surya-angin-kendali-cerdas",
+   "nama": {
+    "id": "Pembangkit hibrida surya dan angin dengan kendali cerdas",
+    "en": "Solar and wind hybrid with smart control"
+   },
+   "golongan": "jaringan",
+   "masalah": {
+    "id": "Pesisir dan pulau kecil butuh listrik siang dan malam, sedangkan satu sumber saja tidak selalu tersedia.",
+    "en": "Coasts and small islands need power day and night, and a single source is not always available."
+   },
+   "cara_kerja": [
+    {
+     "id": "Panel surya dan turbin angin kecil menghasilkan listrik secara terpisah.",
+     "en": "Solar panels and small wind turbines generate separately."
+    },
+    {
+     "id": "Pengendali membaca radiasi, kecepatan angin, beban, dan isi baterai.",
+     "en": "The controller reads irradiance, wind speed, load and battery charge."
+    },
+    {
+     "id": "Aturan logika samar (fuzzy) memilih pengisian baterai, pelepasan, atau genset.",
+     "en": "Fuzzy rules choose charging, discharging or the generator."
+    },
+    {
+     "id": "Kelebihan daya angin dibuang atau dibatasi agar baterai dan inverter aman.",
+     "en": "Excess wind power is curtailed or dumped to protect battery and inverter."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Panel surya",
+     "en": "Solar panels"
+    },
+    {
+     "id": "Turbin angin kecil",
+     "en": "Small wind turbines"
+    },
+    {
+     "id": "Baterai",
+     "en": "Battery"
+    },
+    {
+     "id": "Pengendali pengisian dan inverter",
+     "en": "Charge controllers and inverter"
+    },
+    {
+     "id": "Pengelola energi",
+     "en": "Energy management system"
+    },
+    {
+     "id": "Sensor angin dan radiasi",
+     "en": "Wind and irradiance sensors"
+    }
+   ],
+   "trl": 4,
+   "trl_dasar": {
+    "id": "Perangkat hibridanya sudah terpasang di lapangan di Indonesia, tetapi kendali cerdas yang menjadi inti inovasi ini baru diuji lewat simulasi.",
+    "en": "The hybrid hardware is installed in the field in Indonesia, but the smart control that defines this innovation has only been tested in simulation."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Pulau Pagerungan Kecil (surya 8,25 kWp dan angin 1 kW), dua hari data Maret 2026: bagian angin dari total energi, dihitung dari angka makalah. Ini bukan hasil kendali cerdas.",
+      "en": "Pagerungan Kecil Island (8.25 kWp solar and 1 kW wind), two days of data in March 2026: wind share of total energy, computed from the paper. This is not a smart control result."
+     },
+     "nilai": 5,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta6"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pengelola energi berbasis logika samar menjaga sistem stabil dalam simulasi 40 kW surya dan 30 kW angin. Belum diuji pada alat nyata.",
+      "en": "A fuzzy energy manager kept a 40 kW solar and 30 kW wind system stable in simulation. Not tested on hardware."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "simulasi",
+     "sumber": [
+      "ta7"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Pulau Pagerungan Kecil, Sumenep",
+      "en": "Pagerungan Kecil Island, Sumenep"
+     },
+     "alasan": {
+      "id": "Ada sistem tanpa jaringan yang sudah diukur.",
+      "en": "A measured off-grid system exists."
+     }
+    },
+    {
+     "wilayah": {
+      "id": "Pesisir selatan Yogyakarta",
+      "en": "South coast of Yogyakarta"
+     },
+     "alasan": {
+      "id": "Ada PLTH Pantai Baru, dengan angin kencang hanya pada bulan tertentu.",
+      "en": "The Pantai Baru hybrid exists, with strong wind only in some months."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Ukur angin di titik turbin paling tidak satu tahun sebelum menentukan ukuran turbin.",
+    "en": "Measure wind at the turbine site for at least a year before sizing turbines."
+   },
+   "risiko": {
+    "id": "Di PLTH Pantai Baru (laporan 2017) garam merusak bilah dan rumah generator, baterai dan inverter bermasalah, dan hanya sekitar dua pertiga kincir berputar.",
+    "en": "At Pantai Baru (2017 report) salt damaged blades and housings, battery and inverter failed, and only about two thirds of turbines turned."
+   },
+   "siapa_bisa_memulai": {
+    "id": "Perguruan tinggi, pemda pesisir, dan BUMDes dengan pendamping teknis.",
+    "en": "Universities, coastal local governments and village enterprises with technical support."
+   },
+   "langkah_awal": [
+    {
+     "id": "Pasang pengukur angin dan radiasi di lokasi.",
+     "en": "Install wind and irradiance loggers on site."
+    },
+    {
+     "id": "Audit PLTH yang sudah ada dan catat penyebab kerusakannya.",
+     "en": "Audit existing hybrids and record failure causes."
+    },
+    {
+     "id": "Uji pengendali pada alat nyata skala kecil di samping pengendali biasa.",
+     "en": "Bench-test the controller on real hardware beside a conventional one."
+    },
+    {
+     "id": "Siapkan suku cadang tahan garam dan teknisi setempat.",
+     "en": "Arrange salt-resistant spares and local technicians."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 2,
+   "alasan_kesiapan": {
+    "id": "Perangkatnya ada, tetapi bukti kinerja jangka panjang dan kendali cerdas di lapangan belum ditemukan.",
+    "en": "The hardware exists, but no long-term or field evidence for smart control was found."
+   },
+   "halaman": "/angin",
+   "sumber": [
+    "ta6",
+    "ta7",
+    "ta8"
+   ]
+  },
+  {
+   "id": "inverter-pembentuk-jaringan",
+   "nama": {
+    "id": "Inverter pembentuk jaringan",
+    "en": "Grid-forming inverter"
+   },
+   "golongan": "jaringan",
+   "masalah": {
+    "id": "Saat surya dan baterai menggantikan generator berputar, frekuensi sistem pulau lebih mudah goyah.",
+    "en": "As solar and batteries replace spinning generators, island grid frequency becomes easier to disturb."
+   },
+   "cara_kerja": [
+    {
+     "id": "Inverter biasa mengikuti tegangan jaringan yang sudah ada.",
+     "en": "A conventional inverter follows the existing grid voltage."
+    },
+    {
+     "id": "Inverter pembentuk jaringan menetapkan sendiri tegangan dan frekuensi.",
+     "en": "A grid-forming inverter sets voltage and frequency itself."
+    },
+    {
+     "id": "Saat pembangkit besar lepas, baterai langsung menambah atau menahan daya.",
+     "en": "When a large unit trips, the battery responds at once."
+    },
+    {
+     "id": "Operator menguji setelan lewat model sebelum mengubahnya di lapangan.",
+     "en": "The operator tests settings on a model before field changes."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Baterai",
+     "en": "Battery"
+    },
+    {
+     "id": "Inverter dengan kendali pembentuk jaringan",
+     "en": "Inverter with grid-forming control"
+    },
+    {
+     "id": "Model simulasi transien",
+     "en": "Transient simulation model"
+    },
+    {
+     "id": "Alat ukur cepat di gardu",
+     "en": "Fast substation measurement"
+    }
+   ],
+   "trl": 8,
+   "trl_dasar": {
+    "id": "Sudah dipakai di sistem listrik Pulau Kauai, Amerika Serikat. Di Indonesia yang ditemukan baru simulasi.",
+    "en": "In use on the Kauai island grid in the United States. In Indonesia only simulation was found."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Kauai: setelah kendali pembentuk jaringan dipasang, gangguan pembangkit berikutnya tidak memicu osilasi.",
+      "en": "Kauai: after grid-forming control was added, a later generator trip did not cause oscillation."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta10"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Sebelumnya, gangguan November 2021 memicu osilasi 18 sampai 20 Hz. Perbaikannya diuji dengan simulasi.",
+      "en": "Earlier, a November 2021 trip caused 18 to 20 Hz oscillations. Fixes were tested in simulation."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "simulasi",
+     "sumber": [
+      "ta9"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Simulasi UGM: inersia tiruan dari inverter memperbaiki kestabilan frekuensi dan tegangan pada jaringan uji IEEE 13 bus.",
+      "en": "UGM simulation: inverter virtual inertia improved frequency and voltage stability on the IEEE 13-bus test feeder."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "simulasi",
+     "sumber": [
+      "ta11"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Sistem pulau dengan porsi surya tinggi",
+      "en": "Island systems with a high solar share"
+     },
+     "alasan": {
+      "id": "Sedikit generator berputar sehingga frekuensi rentan.",
+      "en": "Few spinning generators leave frequency exposed."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Model sistem yang tervalidasi, data gangguan, dan aturan jaringan yang mensyaratkan fungsi ini.",
+    "en": "A validated system model, disturbance data and a grid code that requires the function."
+   },
+   "risiko": {
+    "id": "Setelan antarpabrik yang tidak selaras dapat menimbulkan osilasi.",
+    "en": "Mismatched vendor settings can cause oscillations."
+   },
+   "siapa_bisa_memulai": {
+    "id": "PLN bersama lembaga riset dan pemasok inverter.",
+    "en": "PLN with research bodies and inverter suppliers."
+   },
+   "langkah_awal": [
+    {
+     "id": "Pilih satu sistem pulau dengan rencana baterai.",
+     "en": "Pick one island system with a planned battery."
+    },
+    {
+     "id": "Susun model transiennya dan uji skenario pembangkit lepas.",
+     "en": "Build its transient model and test unit trips."
+    },
+    {
+     "id": "Masukkan kemampuan pembentuk jaringan ke spesifikasi pengadaan.",
+     "en": "Write grid-forming capability into procurement specs."
+    },
+    {
+     "id": "Lakukan uji lapangan bertahap dengan rekaman gangguan.",
+     "en": "Run staged field tests with disturbance recording."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 1,
+   "alasan_kesiapan": {
+    "id": "Hanya simulasi dan kajian yang ditemukan di Indonesia.",
+    "en": "Only simulations and studies were found for Indonesia."
+   },
+   "halaman": "/jaringan",
+   "sumber": [
+    "ta9",
+    "ta10",
+    "ta11"
+   ]
+  },
+  {
+   "id": "pembangkit-virtual",
+   "nama": {
+    "id": "Pembangkit listrik virtual",
+    "en": "Virtual power plant"
+   },
+   "golongan": "jaringan",
+   "masalah": {
+    "id": "PLTS atap dan baterai kecil tersebar dan tidak bisa diatur oleh pusat pengatur beban satu per satu.",
+    "en": "Scattered rooftop solar and small batteries cannot be dispatched one by one."
+   },
+   "cara_kerja": [
+    {
+     "id": "Aset kecil di banyak lokasi disambungkan ke satu pusat kendali.",
+     "en": "Small assets at many sites connect to one control centre."
+    },
+    {
+     "id": "Pusat kendali memperkirakan daya yang tersedia.",
+     "en": "The centre estimates available capacity."
+    },
+    {
+     "id": "Operator sistem meminta tambah atau kurang daya.",
+     "en": "The system operator requests more or less power."
+    },
+    {
+     "id": "Pusat kendali membagi perintah dan mengukur hasilnya.",
+     "en": "The centre splits the order and verifies delivery."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "PLTS atap",
+     "en": "Rooftop solar"
+    },
+    {
+     "id": "Baterai",
+     "en": "Batteries"
+    },
+    {
+     "id": "Pengendali di lokasi",
+     "en": "Site controllers"
+    },
+    {
+     "id": "Pusat kendali",
+     "en": "Central management system"
+    },
+    {
+     "id": "Sambungan data",
+     "en": "Data links"
+    },
+    {
+     "id": "Meter cerdas",
+     "en": "Smart meters"
+    }
+   ],
+   "trl": 8,
+   "trl_dasar": {
+    "id": "Diuji pada pasar listrik Australia dengan pelanggan nyata. Di Indonesia baru uji skala kecil dan proyek awal di Bali.",
+    "en": "Trialled in the Australian market with real customers. Indonesia has a small-scale test and an early Bali project."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Uji coba AEMO Australia: kapasitas terdaftar gabungan.",
+      "en": "AEMO trial in Australia: total registered capacity."
+     },
+     "nilai": 31,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta12"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pelanggan yang ikut dalam uji coba AEMO, sekitar.",
+      "en": "Customers signed up to the AEMO trial, approximately."
+     },
+     "nilai": 7150,
+     "satuan": {
+      "id": "pelanggan",
+      "en": "customers"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta12"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Riset PLN dan BRIN menguji waktu tanggap, laju penyesuaian, dan ketepatan pada skala kecil.",
+      "en": "PLN and BRIN researchers tested response time, ramp rate and accuracy at small scale."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "purwarupa",
+     "sumber": [
+      "ta14"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Klungkung, Bali",
+      "en": "Klungkung, Bali"
+     },
+     "alasan": {
+      "id": "PLN Icon Plus meletakkan batu pertama proyek PLTS atap dan baterai di Pasar Galiran pada Oktober 2025. Laporan bahwa proyek sudah beroperasi belum ditemukan.",
+      "en": "PLN Icon Plus broke ground on a rooftop solar and battery project at Galiran Market in October 2025. No report that it is operating was found."
+     }
+    },
+    {
+     "wilayah": {
+      "id": "Kawasan industri dan komersial Jawa dan Bali",
+      "en": "Industrial and commercial areas of Java and Bali"
+     },
+     "alasan": {
+      "id": "Banyak atap dan beban yang bisa diatur.",
+      "en": "Many roofs and controllable loads."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Aturan yang mengizinkan imbalan bagi pemilik aset, standar komunikasi, dan keamanan siber.",
+    "en": "Rules that allow paying asset owners, communication standards and cyber security."
+   },
+   "risiko": {
+    "id": "Sambungan putus, serangan siber, dan pendapatan pemilik aset tidak jelas karena belum ada pasar jasa tambahan terbuka.",
+    "en": "Lost links, cyber attack and unclear owner revenue without an open ancillary services market."
+   },
+   "siapa_bisa_memulai": {
+    "id": "PLN, PLN Icon Plus, pengelola kawasan, dan BRIN.",
+    "en": "PLN, PLN Icon Plus, estate operators and BRIN."
+   },
+   "langkah_awal": [
+    {
+     "id": "Inventarisasi PLTS atap dan baterai di satu penyulang.",
+     "en": "Inventory rooftop solar and batteries on one feeder."
+    },
+    {
+     "id": "Terbitkan hasil terukur proyek Klungkung.",
+     "en": "Publish measured results from the Klungkung project."
+    },
+    {
+     "id": "Uji perintah kurang dan tambah daya dengan beberapa pelanggan.",
+     "en": "Test up and down dispatch with a few customers."
+    },
+    {
+     "id": "Susun skema imbalan untuk peserta.",
+     "en": "Design a participant payment scheme."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 2,
+   "alasan_kesiapan": {
+    "id": "Ada uji skala kecil dan proyek yang baru dimulai, tanpa hasil operasi terbit.",
+    "en": "There is a small test and a new project, with no published operating results."
+   },
+   "halaman": "/jaringan",
+   "sumber": [
+    "ta12",
+    "ta13",
+    "ta14",
+    "ta15"
+   ]
+  },
+  {
+   "id": "pengelolaan-energi-gedung",
+   "nama": {
+    "id": "Sistem pengelolaan energi gedung",
+    "en": "Building energy management system"
+   },
+   "golongan": "digital",
+   "masalah": {
+    "id": "Gedung boros dari pendingin udara dan peralatan yang menyala tanpa dipantau, padahal pengguna besar wajib mengelola energi.",
+    "en": "Buildings waste energy through unmonitored cooling and equipment, while large users must manage energy."
+   },
+   "cara_kerja": [
+    {
+     "id": "Meter dan sensor merekam pemakaian per zona.",
+     "en": "Meters and sensors record use by zone."
+    },
+    {
+     "id": "Perangkat lunak membandingkan pemakaian dengan pola wajar.",
+     "en": "Software compares use with expected patterns."
+    },
+    {
+     "id": "Sistem menandai kebocoran atau jadwal yang salah.",
+     "en": "The system flags faults and bad schedules."
+    },
+    {
+     "id": "Teknisi memperbaiki jadwal dan setelan lalu mengukur hasilnya.",
+     "en": "Technicians fix schedules and setpoints, then verify."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Meter listrik per beban",
+     "en": "Sub-meters"
+    },
+    {
+     "id": "Sensor suhu dan hunian",
+     "en": "Temperature and occupancy sensors"
+    },
+    {
+     "id": "Pengendali pendingin udara",
+     "en": "Cooling controls"
+    },
+    {
+     "id": "Perangkat lunak analisis",
+     "en": "Analytics software"
+    },
+    {
+     "id": "Manajer energi",
+     "en": "Energy manager"
+    }
+   ],
+   "trl": 9,
+   "trl_dasar": {
+    "id": "Produk komersial dengan data ratusan gedung di Amerika Serikat.",
+    "en": "Commercial products with data from many US buildings."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Median hemat energi gedung dengan sistem informasi energi, tahun kedua, di Amerika Serikat. Penyebabnya tidak bisa dipisahkan sepenuhnya dari perbaikan lain.",
+      "en": "Median whole-building saving with energy information systems, second year, United States. Not fully separable from other changes."
+     },
+     "nilai": 4,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta16"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Median hemat dengan perangkat deteksi gangguan, sumber yang sama.",
+      "en": "Median saving with fault detection tools, same source."
+     },
+     "nilai": 9,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta16"
+     ]
+    }
+   ],
+   "biaya": {
+    "nilai": null,
+    "min": 0.01,
+    "maks": 0.05,
+    "satuan": {
+     "id": "dolar AS per kaki persegi, pasang perangkat lunak di Amerika Serikat, belum termasuk tenaga kerja",
+     "en": "US dollars per square foot, software installation in the US, excluding labour"
+    },
+    "sumber": [
+     "ta16"
+    ]
+   },
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Kota besar: gedung kantor, mal, hotel, rumah sakit",
+      "en": "Large cities: offices, malls, hotels, hospitals"
+     },
+     "alasan": {
+      "id": "PP 33/2023 mewajibkan manajemen energi bagi gedung dengan pemakaian minimal 500 TOE per tahun.",
+      "en": "Regulation 33/2023 requires energy management for buildings using at least 500 TOE a year."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Meter per beban, manajer energi, dan anggaran untuk menindaklanjuti temuan.",
+    "en": "Sub-meters, an energy manager and budget to act on findings."
+   },
+   "risiko": {
+    "id": "Data terkumpul tetapi tidak ditindaklanjuti, sehingga tidak ada penghematan.",
+    "en": "Data piles up without action, so nothing is saved."
+   },
+   "siapa_bisa_memulai": {
+    "id": "Pengelola gedung, pemerintah daerah untuk gedung sendiri, dan perusahaan jasa energi.",
+    "en": "Building managers, local governments for their own buildings and energy service companies."
+   },
+   "langkah_awal": [
+    {
+     "id": "Audit energi dan tetapkan garis dasar setahun.",
+     "en": "Audit and set a one-year baseline."
+    },
+    {
+     "id": "Pasang meter pada pendingin udara dan beban utama.",
+     "en": "Meter cooling and main loads."
+    },
+    {
+     "id": "Jalankan perbaikan jadwal tanpa biaya lebih dulu.",
+     "en": "Apply no-cost schedule fixes first."
+    },
+    {
+     "id": "Laporkan hemat terukur setiap tahun.",
+     "en": "Report measured savings yearly."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 3,
+   "alasan_kesiapan": {
+    "id": "Kewajiban manajemen energi sudah ada dan 79 gedung melapor untuk 2023. Data khusus hemat dari sistem ini di Indonesia tidak ditemukan.",
+    "en": "The mandate exists and 79 buildings reported for 2023. No Indonesian savings data for these systems was found."
+   },
+   "halaman": "/penerapan",
+   "sumber": [
+    "ta16",
+    "ta17"
+   ]
+  },
+  {
+   "id": "prakiraan-surya-angin",
+   "nama": {
+    "id": "Prakiraan produksi surya dan angin",
+    "en": "Solar and wind forecasting"
+   },
+   "golongan": "digital",
+   "masalah": {
+    "id": "Awan dan angin mengubah produksi dengan cepat, sehingga pengatur sistem harus menyiapkan cadangan lebih besar.",
+    "en": "Clouds and wind change output quickly, forcing operators to hold more reserve."
+   },
+   "cara_kerja": [
+    {
+     "id": "Model cuaca numerik memberi perkiraan untuk esok hari.",
+     "en": "Numerical weather models give the day-ahead view."
+    },
+    {
+     "id": "Citra satelit memperbarui perkiraan pada hari yang sama.",
+     "en": "Satellite images update it within the day."
+    },
+    {
+     "id": "Kamera langit melihat awan beberapa menit ke depan.",
+     "en": "Sky cameras see clouds minutes ahead."
+    },
+    {
+     "id": "Model belajar dari produksi nyata pembangkit.",
+     "en": "The model learns from measured plant output."
+    },
+    {
+     "id": "Operator mengatur cadangan berdasarkan perkiraan.",
+     "en": "Operators set reserves from the forecast."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Data cuaca numerik",
+     "en": "Numerical weather data"
+    },
+    {
+     "id": "Citra satelit",
+     "en": "Satellite imagery"
+    },
+    {
+     "id": "Kamera langit",
+     "en": "Sky camera"
+    },
+    {
+     "id": "Stasiun cuaca",
+     "en": "Weather station"
+    },
+    {
+     "id": "Perangkat lunak prakiraan",
+     "en": "Forecasting software"
+    }
+   ],
+   "trl": 8,
+   "trl_dasar": {
+    "id": "Sistem prakiraan diresmikan di PLTS terapung Cirata pada Agustus 2026 sebagai proyek percontohan.",
+    "en": "A forecasting system was inaugurated at the Cirata floating solar plant in August 2026 as a pilot."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Prakiraan sehari ke depan untuk PLTS baru hanya dengan data latih satu pekan. Galat nRMSE, diuji dengan data PLTS 271 kWp di Amerika Serikat, bukan Indonesia.",
+      "en": "Day-ahead forecast for a new plant trained on one week. nRMSE tested on 271 kWp US plant data, not Indonesia."
+     },
+     "nilai": 13.4,
+     "satuan": {
+      "id": "persen nRMSE",
+      "en": "percent nRMSE"
+     },
+     "jenis_bukti": "simulasi",
+     "sumber": [
+      "ta19"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Cirata memakai prakiraan dalam operasi harian. Angka ketepatan belum diterbitkan.",
+      "en": "Cirata uses forecasts in daily operations. No accuracy figures published."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "klaim",
+     "sumber": [
+      "ta18"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Sistem Jawa dan Bali, termasuk Cirata",
+      "en": "Java and Bali system, including Cirata"
+     },
+     "alasan": {
+      "id": "PLTS besar sudah beroperasi dan akan bertambah.",
+      "en": "Large solar plants operate and more are planned."
+     }
+    },
+    {
+     "wilayah": {
+      "id": "Sulawesi Selatan",
+      "en": "South Sulawesi"
+     },
+     "alasan": {
+      "id": "Sistem dengan PLTB besar membutuhkan prakiraan angin.",
+      "en": "A system with large wind farms needs wind forecasts."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Data produksi dan cuaca yang rapi serta prosedur operator yang memakai hasilnya.",
+    "en": "Clean output and weather data and operating procedures that use the result."
+   },
+   "risiko": {
+    "id": "Prakiraan meleset saat cuaca cepat berubah, atau tidak dipakai dalam keputusan harian.",
+    "en": "Forecasts miss fast weather changes or are ignored in daily decisions."
+   },
+   "siapa_bisa_memulai": {
+    "id": "PLN, PLN Nusantara Power, BMKG, dan pengembang PLTS dan PLTB.",
+    "en": "PLN, PLN Nusantara Power, BMKG and solar and wind developers."
+   },
+   "langkah_awal": [
+    {
+     "id": "Kumpulkan data produksi per 5 sampai 15 menit.",
+     "en": "Collect output data at 5 to 15 minute steps."
+    },
+    {
+     "id": "Bandingkan model dengan tebakan sederhana sebagai pembanding.",
+     "en": "Benchmark models against a simple persistence forecast."
+    },
+    {
+     "id": "Terbitkan galat bulanan.",
+     "en": "Publish monthly error."
+    },
+    {
+     "id": "Masukkan prakiraan ke jadwal pembangkit.",
+     "en": "Feed forecasts into unit scheduling."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 3,
+   "alasan_kesiapan": {
+    "id": "Sudah ada percontohan di Cirata.",
+    "en": "A pilot exists at Cirata."
+   },
+   "halaman": "/jaringan",
+   "sumber": [
+    "ta18",
+    "ta19"
+   ]
+  },
+  {
+   "id": "inspeksi-drone-termografi",
+   "nama": {
+    "id": "Pemeliharaan prediktif PLTS dengan drone dan citra panas",
+    "en": "Predictive solar maintenance with drones and thermal imaging"
+   },
+   "golongan": "digital",
+   "masalah": {
+    "id": "Modul rusak mengurangi produksi dan sulit ditemukan satu per satu di lapangan luas. PLTS 2 MWp di Gorontalo mencatat 507 modul rusak sepanjang 2025.",
+    "en": "Damaged modules cut output and are hard to find across large sites. A 2 MWp plant in Gorontalo recorded 507 damaged modules in 2025."
+   },
+   "cara_kerja": [
+    {
+     "id": "Drone terbang terjadwal saat matahari cukup kuat.",
+     "en": "A drone flies on schedule in strong sun."
+    },
+    {
+     "id": "Kamera panas merekam titik yang lebih panas.",
+     "en": "A thermal camera records hotter spots."
+    },
+    {
+     "id": "Perangkat lunak menandai posisi modul bermasalah.",
+     "en": "Software marks faulty module positions."
+    },
+    {
+     "id": "Teknisi memeriksa dari darat kejadian yang penting.",
+     "en": "Technicians check significant cases on the ground."
+    },
+    {
+     "id": "Perbaikan diverifikasi dengan data inverter.",
+     "en": "Repairs are verified against inverter data."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Drone",
+     "en": "Drone"
+    },
+    {
+     "id": "Kamera panas",
+     "en": "Thermal camera"
+    },
+    {
+     "id": "Perangkat lunak analisis citra",
+     "en": "Image analysis software"
+    },
+    {
+     "id": "Data inverter",
+     "en": "Inverter data"
+    },
+    {
+     "id": "Pilot bersertifikat",
+     "en": "Certified pilot"
+    }
+   ],
+   "trl": 9,
+   "trl_dasar": {
+    "id": "Metode baku dengan spesifikasi teknis IEC TS 62446-3.",
+    "en": "An established method covered by IEC TS 62446-3."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Pengukuran modul oleh Universitas Teknik Denmark: daya hilang pada modul dengan dioda pintas korsleting, 33 sampai 66 persen. Ini ukuran dampak kerusakan yang dicari, bukan hasil drone.",
+      "en": "Module measurements by the Technical University of Denmark: power lost in modules with shorted bypass diodes, 33 to 66 percent. This measures the fault being searched for, not a drone result."
+     },
+     "nilai": 33,
+     "satuan": {
+      "id": "persen (batas bawah, sampai 66)",
+      "en": "percent (lower bound, up to 66)"
+     },
+     "jenis_bukti": "purwarupa",
+     "sumber": [
+      "ta20"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pemeriksaan dua tahap, udara lalu darat, diterapkan pada PLTS 100 kW dan memperbaiki diagnosis.",
+      "en": "Two-stage aerial then ground inspection on a 100 kW plant improved diagnosis."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta21"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pertamina NRE menyatakan sudah memeriksa PLTS di Riau dengan drone berkamera panas dan AI, selesai Desember 2024. Angka manfaat tidak diterbitkan.",
+      "en": "Pertamina NRE says it inspected solar plants in Riau using thermal drones and AI, completed in December 2024. No benefit figures were published."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "klaim",
+     "sumber": [
+      "ta38"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "PLTS darat dan terapung berskala besar",
+      "en": "Large ground-mounted and floating solar"
+     },
+     "alasan": {
+      "id": "Jumlah modul banyak sehingga pemeriksaan manual lama.",
+      "en": "Module counts make manual checks slow."
+     }
+    },
+    {
+     "wilayah": {
+      "id": "Sumalata, Gorontalo",
+      "en": "Sumalata, Gorontalo"
+     },
+     "alasan": {
+      "id": "Sudah tercatat banyak modul hangus dan pecah.",
+      "en": "Many burnt and cracked modules are on record."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Izin terbang, cuaca cerah, dan anggaran mengganti modul yang ditemukan rusak.",
+    "en": "Flight permit, clear weather and budget to replace faulty modules."
+   },
+   "risiko": {
+    "id": "Pantulan dan bayangan dibaca sebagai kerusakan; resolusi udara bisa melewatkan titik kecil.",
+    "en": "Reflections and shade read as faults; aerial resolution can miss small spots."
+   },
+   "siapa_bisa_memulai": {
+    "id": "Pemilik PLTS, penyedia jasa drone, dan politeknik.",
+    "en": "Plant owners, drone service firms and polytechnics."
+   },
+   "langkah_awal": [
+    {
+     "id": "Susun peta nomor modul.",
+     "en": "Map module numbering."
+    },
+    {
+     "id": "Terbang pertama sebagai garis dasar.",
+     "en": "Fly a baseline survey."
+    },
+    {
+     "id": "Cocokkan temuan dengan daya per inverter.",
+     "en": "Match findings with inverter output."
+    },
+    {
+     "id": "Jadwalkan inspeksi ulang dan klaim garansi.",
+     "en": "Schedule repeats and warranty claims."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 3,
+   "alasan_kesiapan": {
+    "id": "Pertamina NRE sudah memakainya di Riau, tetapi pemakaian luas dan data manfaat terukur di Indonesia tidak ditemukan.",
+    "en": "Pertamina NRE has used it in Riau, but wide use and measured benefit data in Indonesia were not found."
+   },
+   "halaman": "/surya",
+   "sumber": [
+    "ta20",
+    "ta21",
+    "ta22",
+    "ta38"
+   ]
+  },
+  {
+   "id": "pemantauan-iot-plts-desa",
+   "nama": {
+    "id": "Pemantauan jarak jauh PLTS desa",
+    "en": "Remote monitoring of village solar"
+   },
+   "golongan": "digital",
+   "masalah": {
+    "id": "PLTS desa sering rusak tanpa diketahui pusat, lalu berhenti bertahun-tahun.",
+    "en": "Village solar often fails unnoticed and then stays down for years."
+   },
+   "cara_kerja": [
+    {
+     "id": "Sensor membaca tegangan, arus, dan isi baterai.",
+     "en": "Sensors read voltage, current and battery charge."
+    },
+    {
+     "id": "Data dikirim lewat jaringan seluler, radio, atau satelit.",
+     "en": "Data goes out over cellular, radio or satellite."
+    },
+    {
+     "id": "Server membunyikan peringatan saat nilai menyimpang.",
+     "en": "The server raises alarms on abnormal values."
+    },
+    {
+     "id": "Operator desa dan teknisi menindaklanjuti dengan batas waktu.",
+     "en": "Village operators and technicians act within a deadline."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Sensor",
+     "en": "Sensors"
+    },
+    {
+     "id": "Perekam data",
+     "en": "Data logger"
+    },
+    {
+     "id": "Modem atau radio",
+     "en": "Modem or radio"
+    },
+    {
+     "id": "Dasbor",
+     "en": "Dashboard"
+    },
+    {
+     "id": "Operator desa",
+     "en": "Village operator"
+    }
+   ],
+   "trl": 9,
+   "trl_dasar": {
+    "id": "Sudah terpasang pada proyek percontohan di Indonesia.",
+    "en": "Installed on a demonstration project in Indonesia."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Proyek Mata Redi, Sumba Tengah: sistem 60 dan 35 kWp dengan meter cerdas dan pemantauan jarak jauh, dirancang mempercepat diagnosis.",
+      "en": "Mata Redi, Central Sumba: 60 and 35 kWp systems with smart meters and remote monitoring, designed to speed diagnosis."
+     },
+     "nilai": 95,
+     "satuan": {
+      "id": "kWp terpasang",
+      "en": "kWp installed"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta23"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Sumba Tengah",
+      "en": "Central Sumba"
+     },
+     "alasan": {
+      "id": "Sudah ada contoh terpasang.",
+      "en": "An installed example exists."
+     }
+    },
+    {
+     "wilayah": {
+      "id": "Maluku dan Maluku Utara",
+      "en": "Maluku and North Maluku"
+     },
+     "alasan": {
+      "id": "Studi lapangan menemukan baterai rusak dan sistem terbengkalai.",
+      "en": "A field study found damaged batteries and abandoned systems."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Teknisi yang dibayar untuk datang, suku cadang, dan jalur data yang murah.",
+    "en": "Paid technicians, spares and an affordable data link."
+   },
+   "risiko": {
+    "id": "Peringatan diterima tetapi tidak ada yang memperbaiki; sinyal lemah memutus data.",
+    "en": "Alarms arrive with nobody to repair; weak signal breaks the data."
+   },
+   "siapa_bisa_memulai": {
+    "id": "Kementerian ESDM, pemda, BUMDes, dan pemasang PLTS.",
+    "en": "The energy ministry, local governments, village enterprises and installers."
+   },
+   "langkah_awal": [
+    {
+     "id": "Data ulang PLTS desa yang mati dan penyebabnya.",
+     "en": "Survey dead village systems and causes."
+    },
+    {
+     "id": "Wajibkan pemantauan dan masa pemeliharaan dalam kontrak.",
+     "en": "Require monitoring and maintenance periods in contracts."
+    },
+    {
+     "id": "Pilih jalur data sesuai sinyal setempat.",
+     "en": "Choose the data link for local signal."
+    },
+    {
+     "id": "Tetapkan siapa datang dan dalam berapa hari.",
+     "en": "Name who responds and within how many days."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 3,
+   "alasan_kesiapan": {
+    "id": "Teknologinya sudah dipakai, tetapi belum menjadi syarat umum.",
+    "en": "Used in places, not a general requirement."
+   },
+   "halaman": "/desa-energi",
+   "sumber": [
+    "ta23",
+    "ta24"
+   ]
+  },
+  {
+   "id": "meter-cerdas",
+   "nama": {
+    "id": "Meter cerdas",
+    "en": "Smart meter (advanced metering)"
+   },
+   "golongan": "digital",
+   "masalah": {
+    "id": "Pencatatan manual lambat dan data pemakaian tidak cukup rinci untuk mengatur beban dan PLTS atap.",
+    "en": "Manual reading is slow and data too coarse to manage load and rooftop solar."
+   },
+   "cara_kerja": [
+    {
+     "id": "Meter merekam pemakaian berkala.",
+     "en": "The meter records use at intervals."
+    },
+    {
+     "id": "Data dikirim otomatis ke pusat.",
+     "en": "Data is sent automatically."
+    },
+    {
+     "id": "Pelanggan melihat pemakaian dan tagihan berjalan.",
+     "en": "Customers see use and running bill."
+    },
+    {
+     "id": "PLN mendeteksi gangguan dan menyusun profil beban.",
+     "en": "PLN detects faults and builds load profiles."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Meter digital",
+     "en": "Digital meter"
+    },
+    {
+     "id": "Jaringan komunikasi",
+     "en": "Communication network"
+    },
+    {
+     "id": "Pusat data meter",
+     "en": "Meter data system"
+    },
+    {
+     "id": "Aplikasi pelanggan",
+     "en": "Customer app"
+    }
+   ],
+   "trl": 9,
+   "trl_dasar": {
+    "id": "Sudah dipasang PLN sejak 2023.",
+    "en": "Deployed by PLN since 2023."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Pelanggan PLN yang memakai meter cerdas, sekitar, per pertengahan 2026, menurut seorang pengamat yang dikutip media.",
+      "en": "PLN customers with smart meters, approximately, as of mid 2026, according to an analyst quoted in the media."
+     },
+     "nilai": 1.2,
+     "satuan": {
+      "id": "juta pelanggan",
+      "en": "million customers"
+     },
+     "jenis_bukti": "klaim",
+     "sumber": [
+      "ta25"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Wilayah perkotaan dengan PLTS atap",
+      "en": "Urban areas with rooftop solar"
+     },
+     "alasan": {
+      "id": "Data rinci membantu mengatur penyulang.",
+      "en": "Interval data helps manage feeders."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Jaringan data, perlindungan data pelanggan, dan sosialisasi.",
+    "en": "Data network, customer data protection and outreach."
+   },
+   "risiko": {
+    "id": "Kekhawatiran pelanggan soal tagihan dan privasi.",
+    "en": "Customer concern over bills and privacy."
+   },
+   "siapa_bisa_memulai": {
+    "id": "PLN; produsen meter dalam negeri sebagai pemasok.",
+    "en": "PLN, with domestic meter makers as suppliers."
+   },
+   "langkah_awal": [
+    {
+     "id": "Terbitkan jumlah terpasang per wilayah.",
+     "en": "Publish installations by region."
+    },
+    {
+     "id": "Pakai data untuk satu penyulang berpenetrasi PLTS atap.",
+     "en": "Use the data on one rooftop-heavy feeder."
+    },
+    {
+     "id": "Uji tarif berbasis waktu secara sukarela.",
+     "en": "Trial voluntary time-of-use tariffs."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 3,
+   "alasan_kesiapan": {
+    "id": "Terpasang pada sebagian kecil pelanggan; peta jalan jaringan cerdas PLN berlanjut sampai 2033.",
+    "en": "Installed for a small share of customers; PLN's smart grid roadmap runs to 2033."
+   },
+   "halaman": "/jaringan",
+   "sumber": [
+    "ta25",
+    "ta26"
+   ]
+  },
+  {
+   "id": "pengisian-dua-arah",
+   "nama": {
+    "id": "Pengisian dua arah kendaraan ke jaringan",
+    "en": "Vehicle-to-grid charging"
+   },
+   "golongan": "transportasi",
+   "masalah": {
+    "id": "Pertumbuhan kendaraan listrik bisa menambah beban puncak, padahal baterainya dapat menyimpan surya siang hari.",
+    "en": "EV growth can raise peak demand, yet their batteries could store daytime solar."
+   },
+   "cara_kerja": [
+    {
+     "id": "Kendaraan diisi saat listrik berlebih.",
+     "en": "The vehicle charges when power is plentiful."
+    },
+    {
+     "id": "Pengguna menetapkan sisa baterai minimum.",
+     "en": "The user sets a minimum charge."
+    },
+    {
+     "id": "Pengisi dua arah mengirim daya kembali saat puncak.",
+     "en": "The bidirectional charger returns power at peak."
+    },
+    {
+     "id": "Meter menghitung energi untuk imbalan.",
+     "en": "Metering records energy for payment."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Kendaraan yang mendukung dua arah",
+     "en": "Bidirectional-capable vehicle"
+    },
+    {
+     "id": "Pengisi dua arah",
+     "en": "Bidirectional charger"
+    },
+    {
+     "id": "Perangkat lunak jadwal",
+     "en": "Scheduling software"
+    },
+    {
+     "id": "Meter",
+     "en": "Meter"
+    }
+   ],
+   "trl": 7,
+   "trl_dasar": {
+    "id": "Sudah diuji lapangan di Inggris. Di Indonesia baru kajian dan fasilitas riset.",
+    "en": "Field trialled in the UK. Indonesia has studies and a research facility."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Uji lapangan V2VNY, Inggris: pengisi terpasang di 14 organisasi.",
+      "en": "V2VNY UK trial: chargers deployed across 14 organisations."
+     },
+     "nilai": 35,
+     "satuan": {
+      "id": "pengisi",
+      "en": "chargers"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta28"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Model Indonesia sampai 2050: dengan pengisian dua arah, kebutuhan baterai penyimpanan turun sampai sebesar ini dibanding skenario tanpa kendaraan listrik.",
+      "en": "Indonesia model to 2050: with two-way charging, the need for storage batteries falls by up to this much compared with a scenario without electric vehicles."
+     },
+     "nilai": 84,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "jenis_bukti": "simulasi",
+     "sumber": [
+      "ta27"
+     ]
+    }
+   ],
+   "biaya": {
+    "nilai": null,
+    "min": 4200,
+    "maks": 4500,
+    "satuan": {
+     "id": "poundsterling, perkiraan harga eceran pengisi dua soket (2.500) ditambah kotak dua arah (1.700 sampai 2.000) dari pembuat",
+     "en": "pounds, maker's expected retail price of twin-socket charger (2,500) plus bidirectional box (1,700 to 2,000)"
+    },
+    "sumber": [
+     "ta28"
+    ]
+   },
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Depo armada, kampus, dan kantor di Jawa dan Bali",
+      "en": "Fleet depots, campuses and offices in Java and Bali"
+     },
+     "alasan": {
+      "id": "Kendaraan parkir lama dengan jadwal pasti.",
+      "en": "Vehicles park long with known schedules."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Kendaraan dan pengisi yang cocok, aturan ekspor daya, dan imbalan bagi pemilik.",
+    "en": "Compatible vehicles and chargers, export rules and owner payment."
+   },
+   "risiko": {
+    "id": "Tiap pabrikan menafsirkan standar ISO 15118 berbeda dan hanya sebagian model kendaraan mendukung dua arah.",
+    "en": "Manufacturers interpret ISO 15118 differently and only some vehicle models support two-way charging."
+   },
+   "siapa_bisa_memulai": {
+    "id": "BRIN, PLN, dan pengelola armada bus atau kendaraan dinas.",
+    "en": "BRIN, PLN and bus or official fleet operators."
+   },
+   "langkah_awal": [
+    {
+     "id": "Selesaikan fasilitas riset BRIN dan KITECH lalu terbitkan hasilnya.",
+     "en": "Finish the BRIN and KITECH facility and publish results."
+    },
+    {
+     "id": "Mulai dari daya kendaraan ke gedung tanpa ekspor.",
+     "en": "Start with vehicle-to-building without export."
+    },
+    {
+     "id": "Uji beberapa merek kendaraan.",
+     "en": "Test several vehicle makes."
+    },
+    {
+     "id": "Susun aturan ekspor dan tarif.",
+     "en": "Draft export rules and tariffs."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 2,
+   "alasan_kesiapan": {
+    "id": "BRIN merencanakan fasilitas riset dengan enam pengisi dua arah; uji coba PLN tidak ditemukan.",
+    "en": "BRIN plans a research facility with six bidirectional chargers; no PLN pilot was found."
+   },
+   "halaman": "/baterai-ev",
+   "sumber": [
+    "ta27",
+    "ta28",
+    "ta29"
+   ]
+  },
+  {
+   "id": "tukar-baterai",
+   "nama": {
+    "id": "Tukar baterai sepeda motor listrik",
+    "en": "Electric motorcycle battery swapping"
+   },
+   "golongan": "transportasi",
+   "masalah": {
+    "id": "Pengemudi motor tidak bisa menunggu lama mengisi daya, terutama ojek daring.",
+    "en": "Riders, especially ride-hailing drivers, cannot wait long to charge."
+   },
+   "cara_kerja": [
+    {
+     "id": "Pengendara datang ke stasiun.",
+     "en": "The rider arrives at a station."
+    },
+    {
+     "id": "Baterai kosong dimasukkan ke lemari.",
+     "en": "The empty battery goes into the cabinet."
+    },
+    {
+     "id": "Baterai penuh diambil dan dibayar.",
+     "en": "A full one is taken and paid for."
+    },
+    {
+     "id": "Lemari mengisi ulang dan memantau tiap baterai.",
+     "en": "The cabinet recharges and monitors each pack."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Baterai lepas",
+     "en": "Removable battery"
+    },
+    {
+     "id": "Lemari tukar",
+     "en": "Swap cabinet"
+    },
+    {
+     "id": "Aplikasi",
+     "en": "App"
+    },
+    {
+     "id": "Pemantau baterai",
+     "en": "Battery monitoring"
+    },
+    {
+     "id": "Sambungan listrik",
+     "en": "Grid connection"
+    }
+   ],
+   "trl": 9,
+   "trl_dasar": {
+    "id": "Sudah komersial di Indonesia.",
+    "en": "Commercial in Indonesia."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Stasiun penukaran baterai umum di Indonesia per November 2026.",
+      "en": "Public battery swap stations in Indonesia as of November 2026."
+     },
+     "nilai": 2690,
+     "satuan": {
+      "id": "unit",
+      "en": "units"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta30"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Jabodetabek dan kota besar",
+      "en": "Greater Jakarta and large cities"
+     },
+     "alasan": {
+      "id": "Kepadatan pengguna membuat stasiun terpakai.",
+      "en": "User density keeps stations busy."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Permen ESDM 1/2023 mengatur baterai 48, 60, atau 72 volt berkapasitas minimal 20 Ah dan nomor identitas stasiun.",
+    "en": "Regulation 1/2023 sets 48, 60 or 72 volt packs of at least 20 Ah and station identity numbers."
+   },
+   "risiko": {
+    "id": "Baterai antarmerek tidak saling cocok dan stasiun sepi tidak balik modal.",
+    "en": "Packs are not interchangeable across brands and idle stations lose money."
+   },
+   "siapa_bisa_memulai": {
+    "id": "Operator penukaran, Pertamina, PLN, dan produsen motor.",
+    "en": "Swap operators, Pertamina, PLN and motorcycle makers."
+   },
+   "langkah_awal": [
+    {
+     "id": "Pilih rute pengemudi dengan pemakaian tinggi.",
+     "en": "Pick high-use rider corridors."
+    },
+    {
+     "id": "Daftarkan stasiun sesuai Permen ESDM 1/2023.",
+     "en": "Register stations under Regulation 1/2023."
+    },
+    {
+     "id": "Ukur jumlah tukar harian per stasiun.",
+     "en": "Track daily swaps per station."
+    },
+    {
+     "id": "Coba pasok siang hari dari PLTS atap.",
+     "en": "Trial daytime rooftop solar supply."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 3,
+   "alasan_kesiapan": {
+    "id": "Jaringan sudah ribuan, keseragaman baterai belum ada.",
+    "en": "Thousands of stations, no common pack."
+   },
+   "halaman": "/baterai-ev",
+   "sumber": [
+    "ta30",
+    "ta31"
+   ]
+  },
+  {
+   "id": "baterai-bekas-kendaraan",
+   "nama": {
+    "id": "Baterai bekas kendaraan listrik untuk penyimpanan",
+    "en": "Second-life EV batteries for storage"
+   },
+   "golongan": "penyimpanan",
+   "masalah": {
+    "id": "Baterai pensiun akan menumpuk, sementara penyimpanan untuk desa surya masih mahal.",
+    "en": "Retired packs will accumulate while storage for solar villages stays costly."
+   },
+   "cara_kerja": [
+    {
+     "id": "Baterai bekas dikumpulkan dan diperiksa sisa kesehatannya.",
+     "en": "Used packs are collected and health tested."
+    },
+    {
+     "id": "Paket yang layak dikelompokkan.",
+     "en": "Suitable packs are graded."
+    },
+    {
+     "id": "Sistem pengelola mengatur sel yang tidak seragam.",
+     "en": "A management system handles uneven cells."
+    },
+    {
+     "id": "Dipasang sebagai penyimpan surya dengan proteksi kebakaran.",
+     "en": "Installed as solar storage with fire protection."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Paket baterai bekas",
+     "en": "Used packs"
+    },
+    {
+     "id": "Alat uji kesehatan",
+     "en": "Health tester"
+    },
+    {
+     "id": "Pengelola baterai",
+     "en": "Battery management system"
+    },
+    {
+     "id": "Inverter",
+     "en": "Inverter"
+    },
+    {
+     "id": "Proteksi kebakaran",
+     "en": "Fire protection"
+    }
+   ],
+   "trl": 7,
+   "trl_dasar": {
+    "id": "Sudah diuji lapangan di Australia. Uji di Indonesia tidak ditemukan.",
+    "en": "Field trialled in Australia. No Indonesian trial was found."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Uji Relectrify, Australia: sistem baterai bekas yang didemonstrasikan.",
+      "en": "Relectrify trial, Australia: size of the second-life system demonstrated."
+     },
+     "nilai": 120,
+     "satuan": {
+      "id": "kWh",
+      "en": "kWh"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta32"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Menurut model sebagian pelanggan awal Relectrify, biaya per kWh sepanjang umur baterai bekas mendekati atau sedikit di atas baterai baru, dalam selisih 5 sampai 10 persen.",
+      "en": "In some of Relectrify's early customer models, lifetime cost per kWh of second-life batteries came within 5 to 10 percent of new batteries, near parity or slightly higher."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "simulasi",
+     "sumber": [
+      "ta32"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Desa surya dan bengkel baterai di Jawa",
+      "en": "Solar villages and battery workshops in Java"
+     },
+     "alasan": {
+      "id": "Pasokan motor listrik bekas akan muncul lebih dulu di Jawa.",
+      "en": "Used e-motorcycle packs will likely appear first in Java."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Riwayat baterai, standar uji, garansi, dan aturan pengumpulan.",
+    "en": "Battery history, test standards, warranty and collection rules."
+   },
+   "risiko": {
+    "id": "Harga paket baterai kendaraan listrik baru turun di bawah 100 dolar AS per kWh pada 2025, pasokan bekas tidak menentu, dan risiko kebakaran bila tidak diuji.",
+    "en": "New EV battery pack prices fell below US$100 per kWh in 2025, used supply is uncertain, and fire risk exists without testing."
+   },
+   "siapa_bisa_memulai": {
+    "id": "Produsen kendaraan, operator tukar baterai, BRIN, dan perguruan tinggi.",
+    "en": "Vehicle makers, swap operators, BRIN and universities."
+   },
+   "langkah_awal": [
+    {
+     "id": "Kumpulkan data kesehatan baterai pensiun dari armada.",
+     "en": "Collect health data on retired fleet packs."
+    },
+    {
+     "id": "Tetapkan uji dan batas layak pakai.",
+     "en": "Set test methods and acceptance limits."
+    },
+    {
+     "id": "Bangun satu unit percontohan di lokasi berawak.",
+     "en": "Build one pilot at a staffed site."
+    },
+    {
+     "id": "Bandingkan biaya dan gangguan dengan baterai baru.",
+     "en": "Compare cost and faults with new batteries."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 1,
+   "alasan_kesiapan": {
+    "id": "Baru diusulkan; proyek percontohan Indonesia tidak ditemukan.",
+    "en": "Only proposed; no Indonesian pilot was found."
+   },
+   "halaman": "/baterai-ev",
+   "sumber": [
+    "ta32",
+    "ta33"
+   ]
+  },
+  {
+   "id": "perdagangan-listrik-antarpelanggan",
+   "nama": {
+    "id": "Perdagangan listrik antarpelanggan",
+    "en": "Peer-to-peer electricity trading"
+   },
+   "golongan": "pasar",
+   "masalah": {
+    "id": "Bagi pemasang baru, kelebihan listrik PLTS atap tidak lagi mengurangi tagihan, dan tetangga tidak bisa membelinya.",
+    "en": "For new installers, surplus rooftop solar no longer reduces the bill, and neighbours cannot buy it."
+   },
+   "cara_kerja": [
+    {
+     "id": "Meter cerdas mencatat surplus dan kebutuhan.",
+     "en": "Smart meters record surplus and demand."
+    },
+    {
+     "id": "Peserta menetapkan harga atau memakai harga otomatis.",
+     "en": "Participants set prices or use automatic pricing."
+    },
+    {
+     "id": "Pasar lokal mencocokkan penjual dan pembeli.",
+     "en": "A local market matches sellers and buyers."
+    },
+    {
+     "id": "Tagihan dihitung dengan biaya jaringan.",
+     "en": "Bills include a network charge."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "PLTS atap",
+     "en": "Rooftop solar"
+    },
+    {
+     "id": "Meter cerdas",
+     "en": "Smart meters"
+    },
+    {
+     "id": "Platform transaksi",
+     "en": "Trading platform"
+    },
+    {
+     "id": "Jaringan distribusi",
+     "en": "Distribution network"
+    }
+   ],
+   "trl": 7,
+   "trl_dasar": {
+    "id": "Diuji lapangan setahun di Swiss. Di Indonesia ada uji kecil di Gumelar, Banyumas, dengan 10 rumah tangga selama dua bulan pada 2023 sampai 2024.",
+    "en": "Field tested for a year in Switzerland. In Indonesia there was a small trial in Gumelar, Banyumas, with 10 households over two months in 2023 to 2024."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Walenstadt, Swiss, 37 rumah tangga: bagian kebutuhan yang dipenuhi listrik surya yang dihasilkan di lingkungan itu, sekitar dua kali sebelumnya.",
+      "en": "Walenstadt, Switzerland, 37 households: share of demand met by solar power produced in the neighbourhood, about twice as much as before."
+     },
+     "nilai": 33,
+     "satuan": {
+      "id": "persen",
+      "en": "percent"
+     },
+     "jenis_bukti": "lapangan",
+     "sumber": [
+      "ta34"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Gumelar, Banyumas: model transaksi diuji dua putaran dengan 10 rumah tangga, lalu dinilai lewat kuesioner persepsi. Hemat biaya atau energi tidak dilaporkan sebagai hasil terukur.",
+      "en": "Gumelar, Banyumas: the trading model was trialled in two rounds with 10 households, then assessed with a perception survey. No measured cost or energy saving was reported."
+     },
+     "nilai": 10,
+     "satuan": {
+      "id": "rumah tangga",
+      "en": "households"
+     },
+     "jenis_bukti": "purwarupa",
+     "sumber": [
+      "ta35"
+     ]
+    }
+   ],
+   "biaya": null,
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Kawasan dengan wilayah usaha listrik sendiri",
+      "en": "Private power business areas"
+     },
+     "alasan": {
+      "id": "Satu pengelola jaringan sehingga uji lebih mudah diatur.",
+      "en": "One network operator makes a trial easier to arrange."
+     }
+    },
+    {
+     "wilayah": {
+      "id": "Gumelar, Banyumas",
+      "en": "Gumelar, Banyumas"
+     },
+     "alasan": {
+      "id": "Sudah pernah diuji kecil dan dikaji persepsi pemangku kepentingannya.",
+      "en": "It has already had a small trial and a stakeholder perception study."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Izin khusus atau ruang uji regulasi; kami tidak menemukan aturan yang mengizinkan transaksi ini.",
+    "en": "A special permit or regulatory sandbox; no rule allowing such trade was found."
+   },
+   "risiko": {
+    "id": "Perangkat rusak, peserta tidak mau membayar lebih, dan sistem transaksinya sendiri memakai listrik.",
+    "en": "Hardware failures, unwillingness to pay more and the platform's own power use."
+   },
+   "siapa_bisa_memulai": {
+    "id": "Pemegang wilayah usaha listrik, PLN, Kementerian ESDM, dan peneliti.",
+    "en": "Private area licence holders, PLN, the energy ministry and researchers."
+   },
+   "langkah_awal": [
+    {
+     "id": "Minta pendapat hukum tentang bentuk uji yang sah.",
+     "en": "Get legal advice on a lawful trial form."
+    },
+    {
+     "id": "Simulasikan transaksi dengan data meter tanpa uang.",
+     "en": "Simulate trades on meter data without money."
+    },
+    {
+     "id": "Uji di satu kawasan tertutup.",
+     "en": "Trial in one closed estate."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 2,
+   "alasan_kesiapan": {
+    "id": "Baru uji kecil oleh peneliti, sedangkan aturan PLTS atap 2024 menghapus perhitungan ekspor dan aturan transaksi antarpelanggan tidak ditemukan.",
+    "en": "Only a small research trial exists, while the 2024 rooftop solar rule removed export credit and no rule for trading between customers was found."
+   },
+   "halaman": "/surya",
+   "sumber": [
+    "ta34",
+    "ta35",
+    "ta36"
+   ]
+  },
+  {
+   "id": "listrik-prabayar-jaringan-mikro",
+   "nama": {
+    "id": "Listrik prabayar pada jaringan mikro",
+    "en": "Prepaid electricity on mini grids"
+   },
+   "golongan": "pasar",
+   "masalah": {
+    "id": "Iuran desa sering tidak tertagih, sehingga tidak ada uang untuk perawatan dan ganti baterai.",
+    "en": "Village fees often go uncollected, leaving no money for upkeep and batteries."
+   },
+   "cara_kerja": [
+    {
+     "id": "Rumah membeli token di agen atau kios.",
+     "en": "Households buy tokens from an agent or kiosk."
+    },
+    {
+     "id": "Meter membuka daya sesuai saldo dan batas.",
+     "en": "The meter releases power within balance and limit."
+    },
+    {
+     "id": "Data pemakaian masuk ke pengelola.",
+     "en": "Use data reaches the operator."
+    },
+    {
+     "id": "Uang disisihkan untuk perawatan dan ganti baterai.",
+     "en": "Money is set aside for upkeep and battery replacement."
+    }
+   ],
+   "komponen": [
+    {
+     "id": "Meter prabayar atau cerdas",
+     "en": "Prepaid or smart meter"
+    },
+    {
+     "id": "Pembatas daya",
+     "en": "Load limiter"
+    },
+    {
+     "id": "Kios token",
+     "en": "Token kiosk"
+    },
+    {
+     "id": "Pengelola desa",
+     "en": "Village operator"
+    },
+    {
+     "id": "Jaringan mikro",
+     "en": "Mini grid"
+    }
+   ],
+   "trl": 9,
+   "trl_dasar": {
+    "id": "Lazim pada jaringan mikro di banyak negara dan sudah dicoba di Sumba.",
+    "en": "Common on mini grids worldwide and tried on Sumba."
+   },
+   "manfaat": [
+    {
+     "isi": {
+      "id": "Proyek Mata Redi, Sumba Tengah: meter cerdas dirancang membatasi beban agar umur baterai lebih panjang. Ini tujuan rancangan, belum hasil terukur.",
+      "en": "Mata Redi project, Central Sumba: smart meters are designed to limit load to extend battery life. This is a design aim, not a measured result."
+     },
+     "nilai": null,
+     "satuan": null,
+     "jenis_bukti": "klaim",
+     "sumber": [
+      "ta23"
+     ]
+    }
+   ],
+   "biaya": {
+    "nilai": 40,
+    "min": null,
+    "maks": null,
+    "satuan": {
+     "id": "dolar AS per pelanggan, meter cerdas saja, acuan 2020",
+     "en": "US dollars per customer, smart meter only, 2020 benchmark"
+    },
+    "sumber": [
+     "ta5"
+    ]
+   },
+   "cocok_di": [
+    {
+     "wilayah": {
+      "id": "Sumba",
+      "en": "Sumba"
+     },
+     "alasan": {
+      "id": "Ada pengalaman baik dan buruk untuk dipelajari.",
+      "en": "Both good and bad experience to learn from."
+     }
+    },
+    {
+     "wilayah": {
+      "id": "Desa tanpa jaringan PLN di Indonesia timur",
+      "en": "Off-grid villages in eastern Indonesia"
+     },
+     "alasan": {
+      "id": "Jaringan mikro menjadi pasokan utama.",
+      "en": "Mini grids are the main supply."
+     }
+    }
+   ],
+   "syarat": {
+    "id": "Tarif yang disepakati warga, lembaga pengelola, dan cara isi token tanpa sinyal.",
+    "en": "A tariff agreed by residents, a managing body and top-up that works without signal."
+   },
+   "risiko": {
+    "id": "Di Prai Witu, Sumba, baterai bocor dan pemasoknya tutup, sistem menurun, lalu berhenti setelah dana bantuan habis pada Januari 2021. Pengelolanya menyebut butuh sekitar 100.000 dolar AS per tahun untuk operasi dan hampir 560.000 dolar AS untuk ganti baterai.",
+    "en": "In Prai Witu, Sumba, batteries leaked and their supplier shut down, the system degraded and stopped after donor funds ran out in January 2021. Its operator said it needed about US$100,000 a year to run and nearly US$560,000 to replace batteries."
+   },
+   "siapa_bisa_memulai": {
+    "id": "BUMDes, koperasi, pengembang jaringan mikro, dan pemda.",
+    "en": "Village enterprises, cooperatives, mini grid developers and local governments."
+   },
+   "langkah_awal": [
+    {
+     "id": "Survei kemampuan dan kemauan bayar.",
+     "en": "Survey ability and willingness to pay."
+    },
+    {
+     "id": "Hitung tarif yang menutup perawatan dan baterai.",
+     "en": "Set a tariff covering upkeep and batteries."
+    },
+    {
+     "id": "Pasang meter yang jalan tanpa internet.",
+     "en": "Install meters that work offline."
+    },
+    {
+     "id": "Buka catatan iuran kepada warga.",
+     "en": "Keep fee records open to residents."
+    },
+    {
+     "id": "Pastikan sumber dana untuk selisih tarif.",
+     "en": "Secure funding for any tariff gap."
+    }
+   ],
+   "lama_bulan": null,
+   "kesiapan_indonesia": 3,
+   "alasan_kesiapan": {
+    "id": "Sudah diterapkan di beberapa desa, keberlanjutannya belum terbukti luas.",
+    "en": "Used in some villages, sustainability not widely proven."
+   },
+   "halaman": "/desa-energi",
+   "sumber": [
+    "ta5",
+    "ta23",
+    "ta37"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Lama penerapan (lama_bulan) dikosongkan untuk semua teknologi karena tidak ada sumber yang dibuka menyebutnya.",
+   "en": "Implementation duration is null for all entries because no opened source states it."
+  },
+  {
+   "id": "TRL dan skor kesiapan Indonesia adalah penilaian peneliti dari bukti yang dibaca. Skala kesiapan: 0 belum ada, 1 kajian atau usulan, 2 purwarupa atau percontohan awal, 3 terpasang terbatas atau komersial belum merata, 4 diterapkan luas.",
+   "en": "TRL and readiness scores are the researcher's judgement. Scale: 0 none, 1 study or proposal, 2 prototype or early pilot, 3 limited or uneven deployment, 4 widespread."
+  },
+  {
+   "id": "Biaya dalam rupiah untuk inverter pembentuk jaringan, pembangkit virtual, prakiraan, drone, pemantauan, meter cerdas PLN, tukar baterai, dan baterai bekas tidak ditemukan.",
+   "en": "No rupiah costs were found for grid-forming inverters, virtual power plants, forecasting, drones, monitoring, PLN smart meters, swapping or second-life batteries."
+  },
+  {
+   "id": "Kapasitas baterai Nusa Penida berbeda antar sumber: 1,8 MWh (Listrik Indonesia, 2025) dan 3 MWh (Hitachi Energy, 2022). Hemat solar terukur dalam liter tidak ditemukan.",
+   "en": "Nusa Penida battery capacity differs between sources: 1.8 MWh (2025) and 3 MWh (2022). No measured fuel saving in litres was found."
+  },
+  {
+   "id": "Tidak ditemukan uji lapangan di Indonesia untuk kendali cerdas pada hibrida surya dan angin; data Pagerungan Kecil hanya dua hari.",
+   "en": "No Indonesian field test of smart control on a solar-wind hybrid was found; the Pagerungan Kecil data covers two days."
+  },
+  {
+   "id": "Kondisi PLTH Pantai Baru sesudah 2017 tidak ditemukan.",
+   "en": "The state of the Pantai Baru hybrid after 2017 was not found."
+  },
+  {
+   "id": "Laporan akhir AEMO VPP hanya dibaca ringkasannya di ARENA.",
+   "en": "Only the ARENA summary of the final AEMO VPP report was read."
+  },
+  {
+   "id": "Teks Permen ESDM 2/2024 gagal diurai; isinya diambil dari siaran pers ESDM.",
+   "en": "The Regulation 2/2024 text could not be parsed; the ministry press release was used."
+  },
+  {
+   "id": "Jumlah 1,2 juta pelanggan meter cerdas berasal dari kutipan media atas pandangan pengamat, bukan laporan resmi PLN, dan bisa saja angka lama.",
+   "en": "The 1.2 million smart meter figure comes from a media commentary, not an official PLN report, and may be dated."
+  },
+  {
+   "id": "Respons beban, pengisian terjadwal, dan penilaian kapasitas saluran dinamis belum diteliti.",
+   "en": "Demand response, managed charging and dynamic line rating were not researched."
+  },
+  {
+   "id": "Laman pv magazine, EEPower, NREL, Cenex, CPI, CleanTechnica, GSMA, dan VOI menolak atau gagal dibuka, sehingga angkanya tidak dipakai. Ini termasuk hasil pendapatan uji V2G Sciurus.",
+   "en": "pv magazine, EEPower, NREL, Cenex, CPI, CleanTechnica, GSMA and VOI pages refused or failed to load, so their figures were not used. This includes Sciurus V2G trial revenue results."
+  }
+ ],
+ "sumber": {
+  "ta1": {
+   "judul": "Implementasi PLTS-Baterai Berpotensi Pangkas Biaya Listrik Diesel Rp 14 Triliun",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-11-19",
+   "url": "https://katadata.co.id/amp/berita/energi/6afefeb78f5f3/implementasi-plts-baterai-berpotensi-pangkas-biaya-listrik-diesel-rp-14-triliun"
+  },
+  "ta2": {
+   "judul": "Kajian Dedieselisasi Pulo Panjang: dampak ekonomi, teknik, dan lingkungan",
+   "penerbit": "Transmisi, Universitas Diponegoro, 28(2)",
+   "tahun": 2026,
+   "tanggal": "2026-04",
+   "url": "https://ejournal.undip.ac.id/index.php/transmisi/article/download/79456/pdf"
+  },
+  "ta3": {
+   "judul": "PLN Aktifkan Smart Microgrid di Nusa Penida",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-11-14",
+   "url": "https://listrikindonesia.com/detail/18427/pln-aktifkan-smart-microgrid-di-nusa-penida"
+  },
+  "ta4": {
+   "judul": "Hitachi Energy's microgrid powers Nusa Penida Island and G20 Summit in Bali",
+   "penerbit": "Hitachi Energy",
+   "tahun": 2022,
+   "tanggal": "2022-12-01",
+   "url": "https://www.hitachienergy.com/uk-ie/en/news-and-events/features/2022/12/hitachi-energy-s-microgrid-powers-nusa-penida-island-and-g20-summit-in-bali"
+  },
+  "ta5": {
+   "judul": "Mini Grids for Half a Billion People: Market Outlook and Handbook for Decision Makers",
+   "penerbit": "ESMAP, World Bank",
+   "tahun": 2022,
+   "tanggal": null,
+   "url": "https://openknowledge.worldbank.org/bitstreams/dc000258-8524-594f-a2ee-e1ee7a256f6b/download"
+  },
+  "ta6": {
+   "judul": "Analisis Kinerja Sistem Hybrid PLTS dan PLTB Horizontal Off-Grid di Pulau Pagerungan Kecil",
+   "penerbit": "Prosiding Semnas Teknik Mesin, Politeknik Negeri Jakarta",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://repository.pnj.ac.id/43417/3/Jurnal%20Seminar%20Nasional%20Analisis%20Kinerja%20Sistem%20Hybrid%20PLTS%20dan%20PLTB%20Horizontal%20Off%20-%20Grid%20di%20Daerah%20Pulau%20Pagerungan%20Kecil.pdf"
+  },
+  "ta7": {
+   "judul": "A Hybrid Energy Management System for Reliable and Sustainable Microgrid Performance",
+   "penerbit": "Engineering, Technology and Applied Science Research 15(4)",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://etasr.com/index.php/ETASR/article/download/11985/5269/57553"
+  },
+  "ta8": {
+   "judul": "Tamasya Energi Hibrida di Daerah Istimewa",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2017,
+   "tanggal": "2017-09-28",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/tamasya-energi-hibrida-di-daerah-istimewa"
+  },
+  "ta9": {
+   "judul": "Analysis of November 21, 2021, Kaua'i Island Power System 18-20 Hz Oscillations",
+   "penerbit": "arXiv 2301.05781, NREL",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://arxiv.org/pdf/2301.05781"
+  },
+  "ta10": {
+   "judul": "Xiaonan Lu helps stabilize Hawaii power grid in DOE-funded study",
+   "penerbit": "Purdue Polytechnic",
+   "tahun": null,
+   "tanggal": null,
+   "url": "https://polytechnic.purdue.edu/newsroom/xiaonan-lu-helps-stabilize-hawaii-power-grid-doe-funded-study"
+  },
+  "ta11": {
+   "judul": "Virtual Inertia Control Topology Addressing Indonesia's Low-Inertia Renewable Grid Resilience Challenge",
+   "penerbit": "JNTETI, Universitas Gadjah Mada, 14(4)",
+   "tahun": 2025,
+   "tanggal": "2025-11",
+   "url": "https://journal.ugm.ac.id/v3/JNTETI/article/download/25234/6470"
+  },
+  "ta12": {
+   "judul": "AEMO NEM Virtual Power Plant Demonstrations Knowledge Sharing Report 4 (laman ringkasan)",
+   "penerbit": "ARENA",
+   "tahun": 2021,
+   "tanggal": "2021-09-15",
+   "url": "https://arena.gov.au/knowledge-bank/aemo-nem-virtual-power-plant-demonstrations-knowledge-sharing-report-4"
+  },
+  "ta13": {
+   "judul": "AEMO Virtual Power Plant Demonstrations, Knowledge Sharing Report 3",
+   "penerbit": "AEMO",
+   "tahun": 2021,
+   "tanggal": "2021-02",
+   "url": "https://www.aemo.com.au/-/media/files/initiatives/der/2021/vpp-demonstrations-knowledge-sharing-report-3.pdf"
+  },
+  "ta14": {
+   "judul": "Design and Experimental Validation of a Cluster-Based Virtual Power Plant with Centralized Management System in Compliance with IEC Standard",
+   "penerbit": "Energies 18(19), 5300 (abstrak di IDEAS)",
+   "tahun": 2025,
+   "tanggal": "2025-10",
+   "url": "https://ideas.repec.org/a/gam/jeners/v18y2025i19p5300-d1766351.html"
+  },
+  "ta15": {
+   "judul": "PLN Icon Plus Groundbreaking VPP Pertama di Bali",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2025,
+   "tanggal": "2025-10-17",
+   "url": "https://wartaekonomi.co.id/read586666/percepat-transisi-energi-pln-icon-plus-groundbreaking-vpp-pertama-di-bali"
+  },
+  "ta16": {
+   "judul": "Synthesis of Year Three Outcomes in the Smart Energy Analytics Campaign",
+   "penerbit": "Lawrence Berkeley National Laboratory",
+   "tahun": 2019,
+   "tanggal": "2019-11-01",
+   "url": "https://buildings.lbl.gov/sites/default/files/Smart%20Energy%20Analytics%20Campaign%20Year%203%20Report_LBNL_11.1.19.pdf"
+  },
+  "ta17": {
+   "judul": "Implementasi Manajemen Energi Tahun 2023 Mampu Hemat 10,42 Juta SBM",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2024,
+   "tanggal": "2024-02-09",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/implementasi-manajemen-energi-tahun-2023-mampu-hemat-1042-juta-sbm-"
+  },
+  "ta18": {
+   "judul": "From Forecasting to Capability: Cirata Strengthens Indonesia's Renewable Energy Integration",
+   "penerbit": "GIZ",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://www.giz.de/en/regions/asia/indonesia/news/forecasting-capability-cirata-strengthens-indonesias-renewable-energy-integration"
+  },
+  "ta19": {
+   "judul": "Day-ahead solar forecasting for a new PV plant: hybrid regression and physical model chain",
+   "penerbit": "IJECBE 3(1), Universitas Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-05-30",
+   "url": "https://ijecbe.ui.ac.id/go/article/download/108/59/1180"
+  },
+  "ta20": {
+   "judul": "Frame Conditions for Thermography Inspections of Photovoltaic Plants",
+   "penerbit": "Technical University of Denmark, IEA PVPS Task 13",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://iea-pvps.org/wp-content/uploads/2025/08/07_S.-Spataru_Framing-Drone-IRT-Conditions.pdf"
+  },
+  "ta21": {
+   "judul": "Strategy Based on Two Stages for IR Thermographic Inspections of Photovoltaic Plants",
+   "penerbit": "Applied Sciences 12(13), 6331",
+   "tahun": 2022,
+   "tanggal": "2022-06-22",
+   "url": "https://www.mdpi.com/2076-3417/12/13/6331/html"
+  },
+  "ta22": {
+   "judul": "Kerusakan modul surya dan kinerja PLTS 2 MWp Sumalata Gorontalo",
+   "penerbit": "Journal of Renewable Energy Engineering 4(1), Universitas Negeri Gorontalo",
+   "tahun": 2026,
+   "tanggal": "2026-04",
+   "url": "https://jurnalvokasi.ung.ac.id/ijree/index.php/ijree/article/download/82/53/636"
+  },
+  "ta23": {
+   "judul": "The application of smart meters and demand side management for centralised solar PV in Indonesia",
+   "penerbit": "Program MENTARI, Asia Clean Energy Forum",
+   "tahun": 2023,
+   "tanggal": "2023-06-14",
+   "url": "https://asiacleanenergyforum.adb.org/wp-content/uploads/2023/06/Dedy-Haning-1.pdf"
+  },
+  "ta24": {
+   "judul": "Remote Microgrids for Energy Access in Indonesia, Part II: PV Microgrids and a Technology Outlook",
+   "penerbit": "Energies 14, 6901",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://ris.utwente.nl/ws/files/285888230/Simatupang2021remote.pdf"
+  },
+  "ta25": {
+   "judul": "Smart Meter PLN Memberikan Manfaat Nyata bagi Pelanggan",
+   "penerbit": "RMOL",
+   "tahun": 2026,
+   "tanggal": "2026-07-08",
+   "url": "https://rmol.id/bisnis/read/2026/07/08/713713/smart-meter-pln-memberikan-manfaat-nyata-bagi-pelanggan"
+  },
+  "ta26": {
+   "judul": "PLN Targetkan Smart Grid Selesai Bertahap hingga 2033",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-05-28",
+   "url": "https://listrikindonesia.com/detail/20187/pln-targetkan-smart-grid-selesai-bertahap-hingga-2033-ini-peta-jalannya"
+  },
+  "ta27": {
+   "judul": "Integration of Electric Vehicles and Renewable Energy in Indonesia's Electrical Grid",
+   "penerbit": "Energies 17(9), 2037",
+   "tahun": 2024,
+   "tanggal": "2024-04-25",
+   "url": "https://mdpi.com/1996-1073/17/9/2037"
+  },
+  "ta28": {
+   "judul": "V2VNY Phase 2 Final Report, V2X Innovation programme",
+   "penerbit": "Hangar19, terbit di GOV.UK",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://assets.publishing.service.gov.uk/media/6afada1a15dc36f4e8c5c090/V2VNY-phase-2-final-report.pdf"
+  },
+  "ta29": {
+   "judul": "BRIN Integrasikan PLTS dan Kendaraan Listrik dengan Baterai",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-25",
+   "url": "https://listrikindonesia.com/detail/21890/brin-siap-integrasikan-plts-dan-kendaraan-listrik-ini-inovasinya"
+  },
+  "ta30": {
+   "judul": "5.677 SPKLU Sudah Beroperasi di Indonesia",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-16",
+   "url": "https://cnnindonesia.com/otomotif/20261215121810-603-1439013/5677-spklu-sudah-beroperasi-di-indonesia"
+  },
+  "ta31": {
+   "judul": "Peraturan Menteri ESDM Nomor 1 Tahun 2023 (Berita Negara 2023 Nomor 64)",
+   "penerbit": "Kementerian ESDM, peraturan.go.id",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://peraturan.go.id/files/bn64-2023.pdf"
+  },
+  "ta32": {
+   "judul": "Relectrify Second-Life Battery Trial Final Report",
+   "penerbit": "Relectrify untuk ARENA",
+   "tahun": 2025,
+   "tanggal": "2025-03",
+   "url": "https://arena.gov.au/assets/2025/05/Relectrify-Second-life-battery-trial-Final-knowledge-sharing-report.pdf"
+  },
+  "ta33": {
+   "judul": "Second-Life Batteries Can Play a Vital Role in the Clean Energy Transition",
+   "penerbit": "World Resources Institute",
+   "tahun": 2026,
+   "tanggal": "2026-06-16",
+   "url": "https://www.wri.org/insights/second-life-ev-batteries-clean-energy-access"
+  },
+  "ta34": {
+   "judul": "Quartierstrom: field test of Switzerland's first local electricity market successfully completed",
+   "penerbit": "Presseportal (siaran pers proyek)",
+   "tahun": 2020,
+   "tanggal": "2020-02-06",
+   "url": "https://www.presseportal.de/en/pm/141121/4513625"
+  },
+  "ta35": {
+   "judul": "Stakeholders' Perceptions of the Peer-to-Peer Energy Trading Model Using Blockchain Technology in Indonesia",
+   "penerbit": "Energies 17(19), 4956",
+   "tahun": 2024,
+   "tanggal": "2024-10-03",
+   "url": "https://mdpi.com/1996-1073/17/19/4956"
+  },
+  "ta36": {
+   "judul": "Revisi Permen ESDM PLTS Atap, Skema Jual Beli Listrik Dihapuskan",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2024,
+   "tanggal": "2024-02-24",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/revisi-permen-esdm-plts-atap-skema-jual-beli-listrik-dihapuskan-"
+  },
+  "ta37": {
+   "judul": "A Solar Microgrid Brought Power to a Remote Village, Then Darkness",
+   "penerbit": "Bloomberg, dimuat Energy Connects",
+   "tahun": 2022,
+   "tanggal": "2022-03-24",
+   "url": "https://energyconnects.com/news/renewables/2022/march/a-solar-microgrid-brought-power-to-a-remote-village-then-darkness"
+  },
+  "ta38": {
+   "judul": "Pelopor, Pertamina NRE Pakai AI dan Drone untuk Keandalan PLTS",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-04-26",
+   "url": "https://listrikindonesia.com/detail/16413/pelopor-pertamina-nre-pakai-ai-dan-drone-untuk-keandalan-plts"
+  }
+ }
+}

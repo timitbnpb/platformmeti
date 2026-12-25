@@ -1,0 +1,222 @@
+{
+ "berkas": "inovasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "in_buggy_hybrid_undip",
+   "isi": {
+    "lokasi": "Semarang, Jawa Tengah",
+    "klaim": "Berkapasitas hingga 8 penumpang dengan panel surya membantu suplai daya (menurut UNDIP)."
+   },
+   "sumber": {
+    "lokasi": "https://undip.ac.id/post/50326/buggy-car-hybrid-sekolah-vokasi-undip-inovasi-ramah-lingkungan-berbasis-energi-surya.html",
+    "klaim": "https://undip.ac.id/post/50326/buggy-car-hybrid-sekolah-vokasi-undip-inovasi-ramah-lingkungan-berbasis-energi-surya.html"
+   }
+  },
+  {
+   "id": "in_charging_surya_gebang_putih",
+   "isi": {
+    "klaim": "Panel surya hingga 1100 watt dengan baterai 24 V 100 Ah, tahan 2,4 jam pada pemakaian penuh (menurut PENS).",
+    "mitra": [
+     "Kelurahan Gebang Putih"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://www.pens.ac.id/2025/11/12/manfaatkan-fungsi-tenaga-surya-pens-kembangkan-inovasi-charging-station-bagi-kelurahan-gebang-putih/",
+    "mitra": "https://www.pens.ac.id/2025/11/12/manfaatkan-fungsi-tenaga-surya-pens-kembangkan-inovasi-charging-station-bagi-kelurahan-gebang-putih/"
+   }
+  },
+  {
+   "id": "in_hidram_wanadipa",
+   "isi": {
+    "klaim": "Mengangkat air sawah tanpa motor listrik (menurut UNDIP)."
+   },
+   "sumber": {
+    "klaim": "https://undip.ac.id/post/60077/pompa-hidram-inovasi-sekolah-vokasi-undip-hadirkan-solusi-irigasi-hemat-energi-bagi-petani-pesanggem.html"
+   }
+  },
+  {
+   "id": "in_mobil_listrik_vokasi_undip",
+   "isi": {
+    "lokasi": "Semarang, Jawa Tengah",
+    "klaim": "Tim pengembang meraih dua medali emas di Jakarta International Science Fair 2025 (menurut UNDIP)."
+   },
+   "sumber": {
+    "lokasi": "https://undip.ac.id/post/44623/kembangkan-mobil-listrik-mahasiswa-vokasi-undip-raih-dua-gold-medal-di-kompetisi-internasional.html",
+    "klaim": "https://undip.ac.id/post/44623/kembangkan-mobil-listrik-mahasiswa-vokasi-undip-raih-dua-gold-medal-di-kompetisi-internasional.html"
+   }
+  },
+  {
+   "id": "in_pengairan_surya_pacitan",
+   "isi": {
+    "klaim": "Memompa air sumur bor ke sekitar 20 petak sawah tanpa listrik berbayar (menurut ITS)."
+   },
+   "sumber": {
+    "klaim": "https://www.its.ac.id/epics-in-ieee-2026-hadirkan-sistem-pengairan-berbasis-panel-surya-dan-iot-untuk-petani-pacitan/"
+   }
+  },
+  {
+   "id": "in_pengering_surya_hibrida_temanggung",
+   "isi": {
+    "klaim": "Berkapasitas 20 rak dengan pemanas cadangan berbahan bakar LPG untuk cuaca mendung atau hujan (menurut UNDIP).",
+    "mitra": [
+     "Kelompok tani Desa Wonosari, Temanggung"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://undip.ac.id/language/en/post/60034/supporting-food-security-undip-provides-temanggung-farmers-with-portable-hybrid-solar-cabinet-dryer.html",
+    "mitra": "https://undip.ac.id/language/en/post/60034/supporting-food-security-undip-provides-temanggung-farmers-with-portable-hybrid-solar-cabinet-dryer.html"
+   }
+  },
+  {
+   "id": "in_pju_plts_cukir",
+   "isi": {
+    "klaim": "Menyediakan penerangan malam di kawasan masjid tanpa sepenuhnya bergantung pada listrik konvensional (menurut PENS).",
+    "mitra": [
+     "Pemerintah Desa Cukir"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://www.pens.ac.id/2026/10/30/manfaatkan-energi-matahari-pens-hadirkan-penerangan-jalan-berbasis-plts-di-masjid-at-taqwa-desa-cukir/",
+    "mitra": "https://www.pens.ac.id/2026/10/30/manfaatkan-energi-matahari-pens-hadirkan-penerangan-jalan-berbasis-plts-di-masjid-at-taqwa-desa-cukir/"
+   }
+  },
+  {
+   "id": "in_plts_hybrid_lele_jombang",
+   "isi": {
+    "klaim": "Berpotensi menghemat biaya listrik sekitar 30 sampai 40 persen (menurut PENS).",
+    "mitra": [
+     "Kelompok Barokah Lele"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://www.pens.ac.id/2026/10/31/plts-hybrid-pens-bantu-pembudidaya-lele-di-jombang-tekan-biaya-operasional-dan-jaga-sirkulasi-air-kolam/",
+    "mitra": "https://www.pens.ac.id/2026/10/31/plts-hybrid-pens-bantu-pembudidaya-lele-di-jombang-tekan-biaya-operasional-dan-jaga-sirkulasi-air-kolam/"
+   }
+  },
+  {
+   "id": "in_sweeper_ev_undip",
+   "isi": {
+    "lokasi": "Semarang, Jawa Tengah",
+    "klaim": "Diperkirakan beroperasi hingga 3 jam sekali pengisian dengan kecepatan sekitar 20 km per jam (menurut UNDIP)."
+   },
+   "sumber": {
+    "lokasi": "https://undip.ac.id/post/59884/auto-draft-2sweeper-ev-undip-kendaraan-penyapu-jalan-listrik.html",
+    "klaim": "https://undip.ac.id/post/59884/auto-draft-2sweeper-ev-undip-kendaraan-penyapu-jalan-listrik.html"
+   }
+  },
+  {
+   "id": "in_tkdn_001",
+   "isi": {
+    "klaim": "Memproduksi modul baterai lithium, sistem penyimpanan energi, dan sistem manajemen baterai sejak 2018 (menurut PT Indo Energi Elektrik)."
+   },
+   "sumber": {
+    "klaim": "https://birubatt.id/"
+   }
+  },
+  {
+   "id": "in_tkdn_021",
+   "isi": {
+    "klaim": "Mengklaim sebagai integrator sistem tenaga surya dan manufaktur baterai lithium nomor 1 di Indonesia (menurut PT Surya Semesta Cemerlang)."
+   },
+   "sumber": {
+    "klaim": "https://suryasemestacemerlang.com/"
+   }
+  },
+  {
+   "id": "in_tkdn_028",
+   "isi": {
+    "klaim": "Merek Prolink berdiri sejak 1991 dan hadir di 18 pasar (menurut Prolink)."
+   },
+   "sumber": {
+    "klaim": "https://prolink2u.com/pages/about-us"
+   }
+  },
+  {
+   "id": "in_tkdn_030",
+   "isi": {
+    "klaim": "Produk lampu surya Soleilight disebut bersertifikat SNI dan memiliki nilai TKDN (menurut LED Soleilight)."
+   },
+   "sumber": {
+    "klaim": "https://www.soleilight.com/"
+   }
+  },
+  {
+   "id": "in_tkdn_038",
+   "isi": {
+    "klaim": "Unit energi terbarukan perusahaan menyediakan PLTS atap dan power station portabel (menurut PT Aspros Binareka)."
+   },
+   "sumber": {
+    "klaim": "https://asprosbinareka.com/"
+   }
+  },
+  {
+   "id": "in_tkdn_049",
+   "isi": {
+    "klaim": "Produk dudukan panel surya dipakai di sektor rumah tangga, komersial, dan industri (menurut PT Pylar Surya Indonesia)."
+   },
+   "sumber": {
+    "klaim": "https://pylarsurya.com/about.html"
+   }
+  },
+  {
+   "id": "in_tkdn_046",
+   "isi": {
+    "klaim": "Merek DMEGC Solar disebut konsisten masuk pemasok modul Tier 1 BloombergNEF (menurut DMEGC Solar)."
+   },
+   "sumber": {
+    "klaim": "https://www.dmegcsolar.com/about/index.html"
+   }
+  },
+  {
+   "id": "in_tkdn_056",
+   "isi": {
+    "klaim": "Panel surya SANKELUX diproduksi di pabrik seluas 3 hektare bersama lampu LED (menurut PT Sankeindo)."
+   },
+   "sumber": {
+    "klaim": "https://sankeindo.co.id/about_us.php"
+   }
+  },
+  {
+   "id": "in_tkdn_061",
+   "isi": {
+    "klaim": "Kapasitas pabrik 500 MW per tahun dengan ekspor ke Amerika Serikat dan Eropa (menurut Solar Karya Indonesia).",
+    "mitra": [
+     "Pemerintah Provinsi Bali",
+     "PLN Bali"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://solarkarya.co.id/wp-content/uploads/2026/12/New-Company-Profile-301126_.pdf",
+    "mitra": "https://solarkarya.co.id/wp-content/uploads/2026/12/New-Company-Profile-301126_.pdf"
+   }
+  },
+  {
+   "id": "in_tkdn_076",
+   "isi": {
+    "klaim": "PLTS terapung Cirata 145 MWac (192 MWp) disebut proyek surya terapung komersial skala besar pertama di Indonesia (menurut PMSE).",
+    "mitra": [
+     "PLN Nusantara Renewables",
+     "Masdar"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://pmse.solar/",
+    "mitra": "https://pmse.co.id/about"
+   }
+  },
+  {
+   "id": "in_tkdn_082",
+   "isi": {
+    "klaim": "Memasok sistem pompa pemadam kebakaran berstandar UL/FM dan NFPA 20 (menurut PT Baskara Prima Sarana).",
+    "mitra": [
+     "Fairbanks Nijhuis"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://www.baskara.co.id/",
+    "mitra": "https://www.baskara.co.id/"
+   }
+  }
+ ]
+}

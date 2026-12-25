@@ -1,0 +1,24 @@
+{
+ "berkas": "desa_energi_mandiri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "de-sialang-pungguk",
+   "isi": {
+    "kapasitas_kw": 15
+   },
+   "sumber": {
+    "kapasitas_kw": "https://cdnc.heyzine.com/files/uploaded/62af2ff0304b65170823b02b8afd499e568d6bb9.pdf"
+   }
+  },
+  {
+   "id": "de-juhu",
+   "isi": {
+    "kabupaten": "Hulu Sungai Tengah"
+   },
+   "sumber": {
+    "kabupaten": "https://banjarbaruklik.com/berkah-energi-terbarukan-transformasi-desa-tertinggal-menjadi-kawasan-berkembang/"
+   }
+  }
+ ]
+}

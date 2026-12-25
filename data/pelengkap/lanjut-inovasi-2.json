@@ -1,0 +1,188 @@
+{
+ "berkas": "inovasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "in_bioavtur_jelantah_undip",
+   "isi": {
+    "klaim": "Proses ozonolisis nano bubble menaikkan laju konversi dengan selektivitas tinggi dan sedikit polusi (menurut UNDIP).",
+    "mitra": [
+     "PPSDM Migas Cepu"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://undip.ac.id/language/en/post/36530/innovative-young-vocational-school-undip-lecturer-owner-of-11-granted-patents-develops-airplane-fuel-from-used-cooking-oil.html",
+    "mitra": "https://undip.ac.id/language/en/post/36530/innovative-young-vocational-school-undip-lecturer-owner-of-11-granted-patents-develops-airplane-fuel-from-used-cooking-oil.html"
+   }
+  },
+  {
+   "id": "in_biogas_its",
+   "isi": {
+    "klaim": "Menghasilkan biogas dengan kandungan metana 80 sampai 90 persen (menurut ITS).",
+    "status": "uji lapangan",
+    "lokasi": "Malang, Jawa Timur"
+   },
+   "sumber": {
+    "klaim": "https://www.its.ac.id/kembangkan-alat-pemurnian-biogas-dosen-its-berhasil-raih-paten/",
+    "status": "https://www.its.ac.id/kembangkan-alat-pemurnian-biogas-dosen-its-berhasil-raih-paten/",
+    "lokasi": "https://www.its.ac.id/kembangkan-alat-pemurnian-biogas-dosen-its-berhasil-raih-paten/"
+   }
+  },
+  {
+   "id": "in_bus_listrik_vktr",
+   "isi": {
+    "klaim": "Armada kendaraan listrik VKTR telah menghemat lebih dari 8,4 juta liter bahan bakar minyak (menurut VKTR).",
+    "status": "dikomersialkan"
+   },
+   "sumber": {
+    "klaim": "https://vktr.id/",
+    "status": "https://investortrust.id/market/52764/bus-listrik-ckd-pertama-dari-vktr-dan-karoseri-laksana-untuk-transjakarta-resmi-beroperasi"
+   }
+  },
+  {
+   "id": "in_charging_surya_mangrove_wonorejo",
+   "isi": {
+    "klaim": "Baterai 100 Ah 12 V dengan daya maksimum 450 watt, pada kondisi tertentu bisa dipakai hingga malam (menurut PENS).",
+    "mitra": [
+     "Pengelola Taman Ekowisata Mangrove Wonorejo"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://www.pens.ac.id/2026/10/24/dukung-operasional-kapal-wisata-mangrove-wonorejo-prodi-sarjana-terapan-teknik-mekatronika-pens-hadirkan-charging-station-tenaga-surya/",
+    "mitra": "https://www.pens.ac.id/2026/10/24/dukung-operasional-kapal-wisata-mangrove-wonorejo-prodi-sarjana-terapan-teknik-mekatronika-pens-hadirkan-charging-station-tenaga-surya/"
+   }
+  },
+  {
+   "id": "in_cold_storage_pcm_undip",
+   "isi": {
+    "klaim": "Mampu mengurangi konsumsi energi hingga 25 persen (menurut UNDIP).",
+    "mitra": [
+     "PT Dewa Salju Nusantara"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://undip.ac.id/post/51921/undip-kembangkan-cold-storage-hemat-energi-berbasis-pcm-dukung-ketersediaan-pangan-berkelanjutan.html",
+    "mitra": "https://undip.ac.id/post/51921/undip-kembangkan-cold-storage-hemat-energi-berbasis-pcm-dukung-ketersediaan-pangan-berkelanjutan.html"
+   }
+  },
+  {
+   "id": "in_dipofuel_gen3",
+   "isi": {
+    "klaim": "Mengolah 200 kilogram plastik sekali produksi dalam waktu sekitar 4 sampai 8 jam (menurut UNDIP).",
+    "status": "purwarupa",
+    "lokasi": "Semarang, Jawa Tengah"
+   },
+   "sumber": {
+    "klaim": "https://undip.ac.id/post/59863/mesin-pirolisis-dipofuel-gen-3-undip-ubah-sampah-plastik-jadi-bahan-bakar.html",
+    "status": "https://undip.ac.id/post/59863/mesin-pirolisis-dipofuel-gen-3-undip-ubah-sampah-plastik-jadi-bahan-bakar.html",
+    "lokasi": "https://undip.ac.id/post/59863/mesin-pirolisis-dipofuel-gen-3-undip-ubah-sampah-plastik-jadi-bahan-bakar.html"
+   }
+  },
+  {
+   "id": "in_irigasi_pintar_sre_undip",
+   "isi": {
+    "lokasi": "Semarang, Jawa Tengah",
+    "klaim": "Mengairi otomatis menurut kelembapan tanah sehingga petani memakai air lebih efisien (menurut UNDIP).",
+    "mitra": [
+     "Desabumi",
+     "Kelompok Tani Teger 02"
+    ]
+   },
+   "sumber": {
+    "lokasi": "https://undip.ac.id/post/58280/sre-undip-kembangkan-smart-irrigation-bertenaga-surya-bantu-petani-mangunsari-untuk-hemat-air-dan-energi.html",
+    "klaim": "https://undip.ac.id/post/58280/sre-undip-kembangkan-smart-irrigation-bertenaga-surya-bantu-petani-mangunsari-untuk-hemat-air-dan-energi.html",
+    "mitra": "https://undip.ac.id/post/58280/sre-undip-kembangkan-smart-irrigation-bertenaga-surya-bantu-petani-mangunsari-untuk-hemat-air-dan-energi.html"
+   }
+  },
+  {
+   "id": "in_pats_banyubiru",
+   "isi": {
+    "klaim": "Membantu menghemat biaya operasional petani tanpa emisi gas buang (menurut UNDIP).",
+    "mitra": [
+     "Perangkat Desa Banyubiru"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://undip.ac.id/post/58470/pompa-air-tenaga-surya-pats-bantuan-undip-atasi-keterbatasan-irigasi-petani-desa-banyubiru.html",
+    "mitra": "https://undip.ac.id/post/58470/pompa-air-tenaga-surya-pats-bantuan-undip-atasi-keterbatasan-irigasi-petani-desa-banyubiru.html"
+   }
+  },
+  {
+   "id": "in_pengering_rumput_laut_brebes",
+   "isi": {
+    "klaim": "Berkapasitas 2.000 kilogram dan mengurangi ketergantungan pengeringan pada cuaca (menurut UNDIP).",
+    "mitra": [
+     "Universitas Wahid Hasyim",
+     "PT Mutiara Global Industry",
+     "Direktorat Jenderal Penguatan Daya Saing Produk Kelautan dan Perikanan KKP"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://undip.ac.id/post/59212/peneliti-undip-terapkan-teknologi-pengering-rumput-laut-surya-biomassa-tingkatkan-nilai-tambah-produk-budidaya-kelautan-di-pesisir-brebes.html",
+    "mitra": "https://undip.ac.id/post/59212/peneliti-undip-terapkan-teknologi-pengering-rumput-laut-surya-biomassa-tingkatkan-nilai-tambah-produk-budidaya-kelautan-di-pesisir-brebes.html"
+   }
+  },
+  {
+   "id": "in_penyimpanan_surya_pju_sajen",
+   "isi": {
+    "klaim": "Lampu jalan menyala otomatis pada malam hari tanpa bergantung pada listrik PLN (menurut PENS).",
+    "mitra": [
+     "Pemerintah Desa Sajen"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://www.pens.ac.id/2026/08/07/tingkatkan-akses-penerangan-pens-implementasikan-sistem-penyimpanan-energi-di-desa-sajen/",
+    "mitra": "https://www.pens.ac.id/2026/08/07/tingkatkan-akses-penerangan-pens-implementasikan-sistem-penyimpanan-energi-di-desa-sajen/"
+   }
+  },
+  {
+   "id": "in_pju_surya_pacet",
+   "isi": {
+    "klaim": "Beroperasi mandiri tanpa jaringan listrik konvensional sehingga hemat biaya operasional (menurut PENS).",
+    "mitra": [
+     "Pemerintah Desa Sajen"
+    ]
+   },
+   "sumber": {
+    "klaim": "https://www.pens.ac.id/2026/08/07/dukung-energi-bersih-pens-terapkan-pju-panel-surya-di-kawasan-peternakan-kecamatan-pacet/",
+    "mitra": "https://www.pens.ac.id/2026/08/07/dukung-energi-bersih-pens-terapkan-pju-panel-surya-di-kawasan-peternakan-kecamatan-pacet/"
+   }
+  },
+  {
+   "id": "in_tkdn_039",
+   "isi": {
+    "klaim": "Sudah lebih dari 3 MWp PLTS dipasang memakai modul Solar Quest sejak 2019 (menurut Deltamas Solusindo)."
+   },
+   "sumber": {
+    "klaim": "https://deltamas-solusindo.com/partner-clients/"
+   }
+  },
+  {
+   "id": "in_tkdn_044",
+   "isi": {
+    "klaim": "Modul surya JPV berkandungan lokal di atas 54,48 persen dan pernah dijual ke Eropa dan Oseania (menurut Jembo Energindo)."
+   },
+   "sumber": {
+    "klaim": "https://www.jembo-energindo.com/about-us/"
+   }
+  },
+  {
+   "id": "in_tkdn_073",
+   "isi": {
+    "klaim": "Efisiensi modul hingga 23,4 persen, dengan kapasitas produksi pabrik Batam 600 MW per tahun (menurut Apollo Solar Indonesia)."
+   },
+   "sumber": {
+    "klaim": "https://apollosolarindonesia.com/"
+   }
+  },
+  {
+   "id": "in_tkdn_077",
+   "isi": {
+    "klaim": "Komponen pelampung PLTS terapung berkandungan lokal hingga 55 persen dari pabrik berkapasitas 1 GWp (menurut Utomodeck Group)."
+   },
+   "sumber": {
+    "klaim": "https://utomodeck.co.id/utomodeck-group-resmikan-pabrik-solarpanel-terapung-2025"
+   }
+  }
+ ]
+}

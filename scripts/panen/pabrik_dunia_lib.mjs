@@ -1,6 +1,7 @@
 // public/data/global/pabrik_dunia.json (offline). Tiap pabrik: perusahaan (org_id bila ada di pemasok_surya.json), negara iso2, kota,
 // koordinat pusat kota (bukan titik pabrik), kapasitas dengan satuan, status, tahun, sumber + tingkat bukti. Tanpa angka yang tak bersumber.
 export const TANGGAL = '2026-11-08';
+import { pasang, bacaPelengkap } from '../pipa/pelengkap.mjs';
 const S = (id, judul, penerbit, tahun, url) => ({ id, judul, penerbit, tahun, url, lisensi: 'Berita/ringkasan publik, fakta dikutip dengan atribusi', tingkat_bukti: 'media' });
 export const SUMBER = [
   S('s-bernreuter', 'pv magazine: China dominates global polysilicon capacity, says Bernreuter Research (25 Nov 2025)', 'pv magazine (kutip Bernreuter Research)', 2025, 'https://www.pv-magazine.com/2025/11/25/china-dominates-global-polysilicon-capacity-says-bernreuter-research'),
@@ -65,5 +66,7 @@ export const RINGKASAN_ASEAN = {
   ],
 };
 export function bangun() {
-  return { lapis: 'publik', dibangun_pada: TANGGAL, sumber: SUMBER, ringkasan_asean: RINGKASAN_ASEAN, baris: PABRIK, meta: { diperbarui: TANGGAL, jumlah: PABRIK.length, celah: CELAH } };
+  const baris = structuredClone(PABRIK);
+  for (const p of bacaPelengkap('global/pabrik_dunia.json')) pasang({ baris }, p);
+  return { lapis: 'publik', dibangun_pada: TANGGAL, sumber: SUMBER, ringkasan_asean: RINGKASAN_ASEAN, baris, meta: { diperbarui: TANGGAL, jumlah: PABRIK.length, celah: CELAH } };
 }

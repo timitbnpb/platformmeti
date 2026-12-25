@@ -1,0 +1,141 @@
+{
+ "berkas": "transaksi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "danamart-asmat-2026",
+   "isi": {
+    "mw": 0.4466
+   },
+   "sumber": {
+    "mw": "https://keuangan.kontan.co.id/news/danamart-bidik-pendanaan-rp-10-miliar-untuk-proyek-plts-di-asmat"
+   }
+  },
+  {
+   "id": "kh-pt-arkora-hydro-tbk-2023",
+   "isi": {
+    "nilai": {
+     "jumlah": 339.89,
+     "mu": "IDR",
+     "usd_juta": 18.44,
+     "idr_miliar": 339.89,
+     "batas": null,
+     "est_usd": true,
+     "est_idr": false,
+     "est": true
+    }
+   },
+   "sumber": {
+    "nilai": "https://investortrust.id/market/31152/dukung-proyek-energi-terbarukan-bni-sekuritas-raih-penghargaan-internasional"
+   }
+  },
+  {
+   "id": "isdn-funda-2025",
+   "isi": {
+    "nilai": {
+     "jumlah": 25.5,
+     "mu": "IDR",
+     "usd_juta": 1.38,
+     "idr_miliar": 25.5,
+     "batas": null,
+     "est_usd": true,
+     "est_idr": false,
+     "est": true
+    }
+   },
+   "sumber": {
+    "nilai": "https://www.energyglobal.com/other-renewables/25082025/isdn-acquires-51-stake-in-pt-funda/"
+   }
+  },
+  {
+   "id": "pertamina-citicore-2025",
+   "isi": {
+    "mw": 287
+   },
+   "sumber": {
+    "mw": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2701288-pertamina-buys-into-philippine-renewables-firm"
+   }
+  },
+  {
+   "id": "masdar-pln-jatigede-2025",
+   "isi": {
+    "mw": 100
+   },
+   "sumber": {
+    "mw": "https://arabnews.com/node/2596552/amp"
+   }
+  },
+  {
+   "id": "bren-ipo-2023",
+   "isi": {
+    "mw": 885
+   },
+   "sumber": {
+    "mw": "https://english.kontan.co.id/news/barito-renewables-bren-sets-ipo-price-at-idr-670-idr-780"
+   }
+  },
+  {
+   "id": "pge-ksorka-2023",
+   "isi": {
+    "mw": 240
+   },
+   "sumber": {
+    "mw": "https://www.thejakartapost.com/business/2023/09/09/pertamina-geothermal-in-talks-to-buy-ks-orka-unit-for-up-to-1-billion-sources-say"
+   }
+  },
+  {
+   "id": "pgeo-ipo-2023",
+   "isi": {
+    "mw": 672
+   },
+   "sumber": {
+    "mw": "https://www.enerdata.net/publications/daily-energy-news/indonesias-pge-raises-us595m-through-ipo-double-its-geothermal-capacity.html"
+   }
+  },
+  {
+   "id": "pge-obligasi-hijau-2023",
+   "isi": {
+    "mw": 672
+   },
+   "sumber": {
+    "mw": "https://www.enerdata.net/publications/daily-energy-news/indonesias-pge-raises-us595m-through-ipo-double-its-geothermal-capacity.html"
+   }
+  },
+  {
+   "id": "star-green-era-2022",
+   "isi": {
+    "mw": 875
+   },
+   "sumber": {
+    "mw": "https://powerline.net.in/2022/03/11/green-era-acquires-stake-in-star-energy/"
+   }
+  },
+  {
+   "id": "star-bcpg-2017",
+   "isi": {
+    "mw": 875
+   },
+   "sumber": {
+    "mw": "https://powerline.net.in/2022/03/11/green-era-acquires-stake-in-star-energy/"
+   }
+  },
+  {
+   "id": "star-obligasi-hijau-2020",
+   "isi": {
+    "mw": 647.8
+   },
+   "sumber": {
+    "mw": "https://www.thinkgeoenergy.com/star-energy-geothermal-salak-darajat-successfully-raise-1-1bn-green-bond-funding/"
+   }
+  },
+  {
+   "id": "darajat-egco-2017",
+   "isi": {
+    "mw": 216
+   },
+   "sumber": {
+    "mw": "https://www.thinkgeoenergy.com/egco-star-energy-acquires-additional-interest-in-darajat-geothermal-project-indonesia/"
+   }
+  }
+ ]
+}

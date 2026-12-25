@@ -6,8 +6,8 @@
   "berita_sejak": "2026-07"
  },
  "ubin": {
-  "mw_baru": 197.1,
-  "proyek_cod": 10,
+  "mw_baru": 223.9,
+  "proyek_cod": 11,
   "regulasi": 19,
   "berita": 0
  },
@@ -27,15 +27,15 @@
    0
   ],
   "mw_baru": [
-   197.1,
+   223.9,
    421.4
   ]
  },
  "kapasitas_baru": [
   {
    "teknologi": "surya",
-   "mw": 197.1,
-   "proyek": 10
+   "mw": 223.9,
+   "proyek": 11
   }
  ],
  "regulasi": [

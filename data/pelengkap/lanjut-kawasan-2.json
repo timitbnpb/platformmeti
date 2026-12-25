@@ -1,0 +1,359 @@
+{
+ "berkas": "kawasan_industri.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "kek_batam-aero-technic",
+   "isi": {
+    "tenant": [
+     "Batam Aero Engine (pemeliharaan mesin pesawat)"
+    ],
+    "status_ops": {
+     "id": "Beroperasi; fasilitas perawatan mesin pesawat Batam Aero Engine diresmikan 19 Agustus 2026.",
+     "en": "Operating; the Batam Aero Engine engine maintenance facility was inaugurated on 19 August 2026."
+    },
+    "kabupaten_kota": "Kota Batam"
+   },
+   "sumber": {
+    "tenant": "https://infopublik.id/kategori/nusantara/984836/batam-aero-engine-diresmikan-amsakar-dorong-penguatan-ekosistem-industri-penerbangan",
+    "status_ops": "https://infopublik.id/kategori/nusantara/984836/batam-aero-engine-diresmikan-amsakar-dorong-penguatan-ekosistem-industri-penerbangan",
+    "kabupaten_kota": "https://kek.go.id/id/investment/distribution/kek-batam-aero-technic"
+   }
+  },
+  {
+   "id": "kek_industropolis-batang",
+   "isi": {
+    "tenant_jumlah": 100,
+    "kabupaten_kota": "Kabupaten Batang"
+   },
+   "sumber": {
+    "tenant_jumlah": "https://www.idxchannel.com/economics/kek-industropolis-batang-serap-investasi-rp796-triliun-sepanjang-2026/all",
+    "kabupaten_kota": "https://kek.go.id/id/investment/distribution/industropolis-batang"
+   }
+  },
+  {
+   "id": "kek_mandalika",
+   "isi": {
+    "tenant_jumlah": 27,
+    "status_ops": {
+     "id": "Beroperasi; 27 pelaku usaha menjalankan kegiatan hingga Desember 2025.",
+     "en": "Operating; 27 businesses were active as of December 2025."
+    },
+    "kabupaten_kota": "Kabupaten Lombok Tengah",
+    "rencana_ebt": {
+     "id": "Rencana 2016: ITDC dan Pertamina membentuk perusahaan patungan untuk PLTS sampai 50 MW pada 2019. Pelaksanaannya tidak terkonfirmasi.",
+     "en": "2016 plan: ITDC and Pertamina to form a joint venture for up to 50 MW of solar by 2019. Implementation not confirmed."
+    }
+   },
+   "sumber": {
+    "tenant_jumlah": "https://ekonomi.republika.co.id/berita/tfjplj472/iklim-investasi-positif-the-mandalika-percepat-pengembangan-kawasan-dan-pariwisata",
+    "status_ops": "https://ekonomi.republika.co.id/berita/tfjplj472/iklim-investasi-positif-the-mandalika-percepat-pengembangan-kawasan-dan-pariwisata",
+    "kabupaten_kota": "https://kek.go.id/id/media/press/rekor-157-ribu-penonton-motogp-2026-perkuat-daya-tarik-investasi-kek-mandalika",
+    "rencana_ebt": "https://www.viva.co.id/arsip/760644-dua-bumn-bangun-pembangkit-tenaga-surya-di-ntb"
+   }
+  },
+  {
+   "id": "kek_setangga",
+   "isi": {
+    "tenant": [
+     "PT Anugerah Barokah Energi Baru (prekursor baterai)"
+    ],
+    "status_ops": {
+     "id": "Beroperasi; PT ABEB mengekspor perdana 30 ton prekursor ternary pada 25 November 2026.",
+     "en": "Operating; PT ABEB made its first export of 30 tonnes of ternary precursor on 25 November 2026."
+    },
+    "kabupaten_kota": "Kabupaten Tanah Bumbu",
+    "listrik_kini": {
+     "id": "Jaringan PLN (UID Kalimantan Selatan dan Kalimantan Tengah).",
+     "en": "PLN grid (South and Central Kalimantan distribution unit)."
+    },
+    "kebutuhan_ket": {
+     "id": "PLN menyiapkan daya 30.000 kVA untuk pabrik PT ABEB; kebutuhan total kawasan tidak terbit.",
+     "en": "PLN has set aside 30,000 kVA for the PT ABEB plant; total zone demand is not published."
+    }
+   },
+   "sumber": {
+    "tenant": "https://kek.go.id/id/media/press/perkuat-rantai-pasok-baterai-global-pt-abeb-ekspor-perdana-prekursor-ternary-senilai-rp8-2-miliar-dari-kek-setangga-diiringi-peresmian-kantor-bea-cukai-terintegrasi",
+    "status_ops": "https://kek.go.id/id/media/press/perkuat-rantai-pasok-baterai-global-pt-abeb-ekspor-perdana-prekursor-ternary-senilai-rp8-2-miliar-dari-kek-setangga-diiringi-peresmian-kantor-bea-cukai-terintegrasi",
+    "kabupaten_kota": "https://kek.go.id/id/media/press/perkuat-rantai-pasok-baterai-global-pt-abeb-ekspor-perdana-prekursor-ternary-senilai-rp8-2-miliar-dari-kek-setangga-diiringi-peresmian-kantor-bea-cukai-terintegrasi",
+    "listrik_kini": "https://bcasekuritas.co.id/latest-news/news/pln-kalselteng-siap-suplai-listrik-andal-industri-strategis-nasional",
+    "kebutuhan_ket": "https://bcasekuritas.co.id/latest-news/news/pln-kalselteng-siap-suplai-listrik-andal-industri-strategis-nasional"
+   }
+  },
+  {
+   "id": "ki_aceh_dir",
+   "isi": {
+    "tenant": [
+     "PT Alpine Green"
+    ],
+    "listrik_kini": {
+     "id": "Jaringan energi di dalam kawasan terhubung dengan PLN (keterangan sekitar 2021).",
+     "en": "The in-estate power network is connected to PLN (as reported around 2021)."
+    },
+    "status_ops": {
+     "id": "Belum berkembang menurut Menteri Perindustrian (Desember 2026).",
+     "en": "Not yet developed, according to the Industry Minister (December 2026)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.industry.co.id/read/97570/tanam-duit-pt-alpine-green-jadi-investor-pertama-di-ki-ladong",
+    "listrik_kini": "https://www.industry.co.id/read/97570/tanam-duit-pt-alpine-green-jadi-investor-pertama-di-ki-ladong",
+    "status_ops": "https://industri.kontan.co.id/news/menperin-buka-peluang-kawasan-industri-aceh-jadi-proyek-strategis-nasional"
+   }
+  },
+  {
+   "id": "ki_bekasiinternationalindus_pthyunda",
+   "isi": {
+    "listrik_kini": {
+     "id": "Dilayani Cikarang Listrindo; Hyundai Inti Development termasuk wilayah usahanya.",
+     "en": "Served by Cikarang Listrindo; Hyundai Inti Development is within its business area."
+    },
+    "kabupaten_kota": "Kabupaten Bekasi"
+   },
+   "sumber": {
+    "listrik_kini": "https://www.listrindo.com/en/service/",
+    "kabupaten_kota": "https://en.wikipedia.org/wiki/Cikarang"
+   }
+  },
+  {
+   "id": "ki_cibinongcenter_ptcibino",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Bogor"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://kfmap.asia/industrial/cibinong-center-industrial-estate-ccie-10208"
+   }
+  },
+  {
+   "id": "ki_horizon_dir",
+   "isi": {
+    "tenant": [
+     "IDN Solar Tech PT (sel surya)",
+     "Giken Precision Indonesia PT",
+     "Palindo Marine PT"
+    ],
+    "tenant_jumlah": 14,
+    "listrik_kini": {
+     "id": "PLN Batam.",
+     "en": "PLN Batam."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak 2017; 14 perusahaan penyewa (profil BP Batam 2022).",
+     "en": "Operating since 2017; 14 tenant companies (BP Batam profile 2022)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "tenant_jumlah": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "listrik_kini": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "status_ops": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_kabil_dir",
+   "isi": {
+    "tenant": [
+     "SMOE Indonesia PT",
+     "Tenaris (Hydril) Indonesia PT",
+     "Bredero Shaw Indonesia PT"
+    ],
+    "tenant_jumlah": 48,
+    "listrik_kini": {
+     "id": "Pembangkit 30 MW milik PLN di kawasan, tersambung ke jaringan PLN Pulau Batam (profil BP Batam 2022).",
+     "en": "A 30 MW PLN power plant in the estate, connected to the Batam island grid (BP Batam profile 2022)."
+    },
+    "status_ops": {
+     "id": "Beroperasi sejak 1990 (KIE) dan 2002 (KCN); 48 perusahaan penyewa (profil BP Batam 2022).",
+     "en": "Operating since 1990 (KIE) and 2002 (KCN); 48 tenant companies (BP Batam profile 2022)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "tenant_jumlah": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "listrik_kini": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "status_ops": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_taiwaninternationalpark_dir",
+   "isi": {
+    "tenant": [
+     "PT Toyoshima Indonesia",
+     "PT Servotech Indonesia",
+     "PT UTD Creation Packaging Solutions"
+    ],
+    "tenant_jumlah": 27,
+    "listrik_kini": {
+     "id": "Jaringan PLN.",
+     "en": "PLN grid."
+    },
+    "status_ops": {
+     "id": "Beroperasi; 27 perusahaan tercatat sebagai penyewa (profil BP Batam 2022).",
+     "en": "Operating; 27 tenant companies listed (BP Batam profile 2022)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "tenant_jumlah": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "listrik_kini": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "status_ops": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_tunas_dir",
+   "isi": {
+    "tenant": [
+     "PT Raajratna Wire",
+     "PT Asia Cocoa Indonesia",
+     "PT Ghim Li Indonesia"
+    ],
+    "tenant_jumlah": 49,
+    "listrik_kini": {
+     "id": "Pasokan daya 12 MW (profil BP Batam 2022).",
+     "en": "12 MW power supply (BP Batam profile 2022)."
+    },
+    "status_ops": {
+     "id": "Beroperasi; 49 perusahaan penyewa (profil BP Batam 2022).",
+     "en": "Operating; 49 tenant companies (BP Batam profile 2022)."
+    }
+   },
+   "sumber": {
+    "tenant": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "tenant_jumlah": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "listrik_kini": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf",
+    "status_ops": "https://bpbatam.go.id/wp-content/uploads/2022/07/E-BOOK-Batam-industrial-estate-2022.pdf"
+   }
+  },
+  {
+   "id": "ki_jababekacikarang_ptjababe",
+   "isi": {
+    "tenant": [
+     "Unilever",
+     "Astemo"
+    ],
+    "tenant_jumlah": 2000,
+    "status_ops": {
+     "id": "Beroperasi; lebih dari 2.000 perusahaan di Kota Jababeka.",
+     "en": "Operating; more than 2,000 companies in Kota Jababeka."
+    },
+    "kabupaten_kota": "Kabupaten Bekasi"
+   },
+   "sumber": {
+    "tenant": "https://www.industry.co.id/read/156244/jababeka-kija-dan-pertamina-lanjutkan-kolaborasi-net-zero-industrial-estate",
+    "tenant_jumlah": "https://www.jababeka.com/kota-jababeka",
+    "status_ops": "https://www.jababeka.com/kota-jababeka",
+    "kabupaten_kota": "https://en.wikipedia.org/wiki/Cikarang"
+   }
+  },
+  {
+   "id": "ki_kertajatiinternationalma_ptdwipap",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Majalengka"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://www.kiem.co.id"
+   }
+  },
+  {
+   "id": "ki_kualatanjung_dir",
+   "isi": {
+    "luas_ha": 3400,
+    "status_ops": {
+     "id": "Dikembangkan bertahap; lahan yang sudah dibebaskan 57 hektare.",
+     "en": "Being developed in phases; 57 hectares of land acquired so far."
+    }
+   },
+   "sumber": {
+    "luas_ha": "https://kikt.co.id/masterplan/",
+    "status_ops": "https://investortrust.id/business/1405/pelindo-mulai-bangun-kawasan-industri-terintegrasi-pelabuhan-kuala-tanjung"
+   }
+  },
+  {
+   "id": "ki_megatama_ptmegata",
+   "isi": {
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://hki-industrialestate.com/member/pt-megatama-putra-sejahtera/"
+   }
+  },
+  {
+   "id": "ki_podomoro_ptbuanam",
+   "isi": {
+    "listrik_kini": {
+     "id": "Pasokan listrik PLN.",
+     "en": "PLN power supply."
+    },
+    "tenant": [
+     "Glico Wings",
+     "PT Karawang Distribusindo Raya (WINGS Group)"
+    ],
+    "kabupaten_kota": "Kabupaten Karawang"
+   },
+   "sumber": {
+    "listrik_kini": "https://www.agungpodomoro.com/group/en/project/podomoro-industrial-park",
+    "tenant": "https://directorsdirectory.com/?p=558",
+    "kabupaten_kota": "https://www.agungpodomoro.com/group/en/project/podomoro-industrial-park"
+   }
+  },
+  {
+   "id": "ki_sadai_dir",
+   "isi": {
+    "tenant": [
+     "PT Sentosa Jaya Purnama (pembangkit biomassa 12,5 MW)",
+     "Pengelolaan sampah Dinas Lingkungan Hidup dan Kehutanan Bangka Belitung"
+    ],
+    "tenant_jumlah": 11,
+    "status_ops": {
+     "id": "2 dari 11 penyewa sudah beroperasi; 9 lainnya dalam proses.",
+     "en": "2 of 11 tenants are operating; the other 9 are in progress."
+    },
+    "rencana_ebt": {
+     "id": "Pembangkit biomassa 12,5 MW milik PT Sentosa Jaya Purnama beroperasi di kawasan.",
+     "en": "A 12.5 MW biomass power plant owned by PT Sentosa Jaya Purnama operates in the estate."
+    }
+   },
+   "sumber": {
+    "tenant": "https://indonesiabusinesspost.com/674/business-and-investment/sadai-industrial-estate-offers-opportunity-to-develop-3086ha-of-land",
+    "tenant_jumlah": "https://indonesiabusinesspost.com/674/business-and-investment/sadai-industrial-estate-offers-opportunity-to-develop-3086ha-of-land",
+    "status_ops": "https://indonesiabusinesspost.com/674/business-and-investment/sadai-industrial-estate-offers-opportunity-to-develop-3086ha-of-land",
+    "rencana_ebt": "https://indonesiabusinesspost.com/674/business-and-investment/sadai-industrial-estate-offers-opportunity-to-develop-3086ha-of-land"
+   }
+  },
+  {
+   "id": "ki_tenayan_dir",
+   "isi": {
+    "kabupaten_kota": "Kota Pekanbaru"
+   },
+   "sumber": {
+    "kabupaten_kota": "https://news.detik.com/berita/d-8272967/pembangunan-jalan-70-tenayan-raya-dan-jembatan-siak-v-dibahas-pemerintah"
+   }
+  },
+  {
+   "id": "ki_wirarajaindonesia_dir",
+   "isi": {
+    "tenant": [
+     "PT Atelier Solar Indonesia (modul surya)"
+    ],
+    "status_ops": {
+     "id": "Beroperasi di Kabil; pembukaan resmi enam perusahaan pada 5 Juni 2023.",
+     "en": "Operating in Kabil; six companies were formally opened on 5 June 2023."
+    },
+    "listrik_kini": {
+     "id": "Jaringan listrik tegangan tinggi.",
+     "en": "High-voltage power network."
+    },
+    "rencana_ebt": {
+     "id": "Rencana PLTS di kawasan, berstatus Proyek Strategis Nasional (2023); kapasitas tidak disebut.",
+     "en": "Planned solar plant in the estate with National Strategic Project status (2023); capacity not stated."
+    }
+   },
+   "sumber": {
+    "tenant": "https://www.iipcnewyork.org/post/batam-s-economic-breakthrough-with-major-investments-in-wiraraja-industrial-park-sparks-a-new-green",
+    "status_ops": "https://www.ekon.go.id/publikasi/detail/5174/menko-airlangga-resmikan-wiraraja-industrial-park-dorong-pertumbuhan-ekonomi-dan-kukuhkan-peran-rantai-pasok-global",
+    "listrik_kini": "https://www.cekindo.com/id/blog/kawasan-industri-batam",
+    "rencana_ebt": "https://www.ekon.go.id/publikasi/detail/5174/menko-airlangga-resmikan-wiraraja-industrial-park-dorong-pertumbuhan-ekonomi-dan-kukuhkan-peran-rantai-pasok-global"
+   }
+  }
+ ]
+}

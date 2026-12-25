@@ -1,0 +1,2541 @@
+{
+ "mengapa": [
+  {
+   "alasan": {
+    "id": "Mengurangi impor solar dan menahan devisa di dalam negeri.",
+    "en": "It cuts diesel imports and keeps foreign exchange at home."
+   },
+   "bukti": {
+    "id": "ESDM memperkirakan penghematan devisa Rp170 triliun pada B50, naik dari Rp133,3 triliun pada B40 (9 Juli 2026).",
+    "en": "The energy ministry estimates Rp170 trillion of foreign exchange saved under B50, up from Rp133.3 trillion under B40 (9 July 2026)."
+   },
+   "bila_tidak": {
+    "id": "Impor solar kembali dan anggaran lebih peka terhadap harga minyak.",
+    "en": "Diesel imports return and the budget is more exposed to oil prices."
+   },
+   "sumber": [
+    "c1"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Menambah nilai minyak sawit di dalam negeri dan menopang lapangan kerja.",
+    "en": "It adds value to palm oil at home and supports jobs."
+   },
+   "bukti": {
+    "id": "Nilai tambah Rp23,49 triliun dan sekitar 2,1 juta tenaga kerja sepanjang rantai menurut ESDM; angka kerja mencakup kebun yang sudah ada, bukan seluruhnya pekerjaan baru.",
+    "en": "Added value of Rp23.49 trillion and about 2.1 million workers along the chain per the energy ministry; the job figure includes existing plantations and is not all new work."
+   },
+   "bila_tidak": {
+    "id": "Penyerapan domestik turun dan industri hilir yang sudah dibangun menganggur.",
+    "en": "Domestic offtake falls and built downstream capacity sits idle."
+   },
+   "sumber": [
+    "c1"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Menurunkan emisi pembakaran di sektor transportasi dan industri.",
+    "en": "It lowers combustion emissions in transport and industry."
+   },
+   "bukti": {
+    "id": "ESDM menaksir 44,46 juta ton CO2 pada B50 (B40: 39,66). Angka ini belum menghitung perubahan penggunaan lahan tidak langsung.",
+    "en": "The energy ministry estimates 44.46 million tonnes of CO2 under B50 (B40: 39.66). This excludes indirect land-use change."
+   },
+   "bila_tidak": {
+    "id": "Emisi solar pengganti bertambah, dan ikrar bahan bakar berkelanjutan sulit ditunjukkan.",
+    "en": "Replacement diesel emissions rise and the sustainable fuels pledge is harder to show."
+   },
+   "sumber": [
+    "c1",
+    "c2"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Sejalan dengan Ikrar Belem 4X yang ikut ditandatangani Indonesia dan dibahas lagi di COP31.",
+    "en": "It matches the Belem 4X pledge, which Indonesia joined and which was taken up again at COP31."
+   },
+   "bukti": {
+    "id": "Ikrar sukarela: melipatgandakan pemakaian bahan bakar berkelanjutan sedikitnya empat kali pada 2035 dari 2024; 32 negara mendukung per akhir September 2026. COP31 sendiri berakhir tanpa kesepakatan payung.",
+    "en": "Voluntary pledge: at least quadruple sustainable fuel use by 2035 from 2024; 32 countries endorsed by late September 2026. COP31 itself ended without an overarching deal."
+   },
+   "bila_tidak": {
+    "id": "Peluang pendanaan dan pengakuan standar internasional terlewat.",
+    "en": "Finance and standard-recognition openings are missed."
+   },
+   "sumber": [
+    "c3",
+    "c2",
+    "c4",
+    "c5"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Kapasitas dan kebijakan sudah berjalan, sehingga perlu kepastian agar investasi pabrik baru masuk.",
+    "en": "Policy and capacity are running, so certainty is needed to draw new plant investment."
+   },
+   "bukti": {
+    "id": "Alokasi awal 2027 sekitar 16,8 juta kl, di bawah kebutuhan B50 penuh sekitar 20 juta kl; kapasitas terpasang sekitar 22 juta kl.",
+    "en": "The initial 2027 allocation is about 16.8 million kl, below full B50 need of about 20 million kl; installed capacity is about 22 million kl."
+   },
+   "bila_tidak": {
+    "id": "Selisih pasokan menetap dan kadar 50 persen tidak tercapai merata.",
+    "en": "The supply gap persists and the 50 percent blend is not met everywhere."
+   },
+   "sumber": [
+    "c6",
+    "c7",
+    "c8"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Sanggahan terkuat: B50 mengalihkan minyak sawit dari ekspor dan pangan, membebani dana sawit, dan bila kebun meluas dapat menaikkan emisi.",
+    "en": "Strongest objection: B50 diverts palm oil from exports and food, strains the palm fund, and can raise emissions if plantations expand."
+   },
+   "bukti": {
+    "id": "GAPKI memperkirakan produksi 2027 turun 3,11 persen dan ekspor berkurang 4 juta ton; LPEM UI menaksir insentif Rp12,7 sampai 47,2 triliun tergantung harga minyak; faktor lahan tidak langsung tanaman minyak menurut Uni Eropa 55 gCO2e per MJ, lebih besar dari penghematan langsung bawaan.",
+    "en": "GAPKI expects 2027 output down 3.11 percent and exports down 4 million tonnes; LPEM UI puts incentive need at Rp12.7 to 47.2 trillion depending on oil prices; the EU indirect land-use factor for oil crops is 55 gCO2e per MJ, larger than the default direct saving."
+   },
+   "bila_tidak": {
+    "id": "Bila sanggahan ini diabaikan, dana menipis, harga minyak goreng tertekan, dan pasar ekspor mempersoalkan keberlanjutan.",
+    "en": "If ignored, the fund thins, cooking oil prices come under pressure and export markets dispute sustainability."
+   },
+   "sumber": [
+    "c9",
+    "c10",
+    "c11",
+    "c12"
+   ],
+   "sanggahan": true
+  }
+ ],
+ "integrasi": [
+  {
+   "sistem": {
+    "id": "Kewajiban B50 (Kepmen ESDM 257.K/2026)",
+    "en": "B50 obligation (Energy Ministry Decree 257.K/2026)"
+   },
+   "keadaan": {
+    "id": "Berlaku sejak 1 Juli 2026 dengan sanksi administratif bagi badan usaha yang tidak mencampur.",
+    "en": "In force since 1 July 2026 with administrative sanctions for non-blending firms."
+   },
+   "cara_sambung": {
+    "id": "Pantau kadar terukur per titik serah dan buka laporan triwulanan.",
+    "en": "Monitor measured blend per delivery point and publish quarterly."
+   },
+   "syarat": {
+    "id": "Data uji kadar dari badan usaha.",
+    "en": "Blend test data from fuel firms."
+   },
+   "kesiapan": 4,
+   "sumber": [
+    "c13",
+    "c1"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Penahapan bahan bakar nabati (Kepmen ESDM 113.K/2026)",
+    "en": "Biofuel phase-in schedule (Decree 113.K/2026)"
+   },
+   "keadaan": {
+    "id": "Menjadwalkan solar nonsubsidi B50 pada 2028, sementara Kepmen 257.K dan pernyataan pemerintah memberlakukan B50 lebih awal.",
+    "en": "Schedules B50 for non-subsidised diesel in 2028, while Decree 257.K and government statements apply B50 earlier."
+   },
+   "cara_sambung": {
+    "id": "Selaraskan lampiran penahapan dengan keputusan terbaru.",
+    "en": "Align the schedule with the newer decree."
+   },
+   "syarat": {
+    "id": "Perubahan keputusan menteri.",
+    "en": "A ministerial amendment."
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c14",
+    "c13",
+    "c7"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Dana sawit BPDP",
+    "en": "BPDP palm oil fund"
+   },
+   "keadaan": {
+    "id": "Membiayai selisih harga; pemerintah menyebut penyangga lebih dari Rp40 triliun untuk kelanjutan 2027.",
+    "en": "Pays the price gap; the government cites a buffer above Rp40 trillion for 2027."
+   },
+   "cara_sambung": {
+    "id": "Proyeksi dana tiap triwulan dengan pemicu penyesuaian kadar atau pungutan.",
+    "en": "Quarterly fund projections with triggers to adjust blend or levy."
+   },
+   "syarat": {
+    "id": "Kesepakatan komite pengarah atas pemicu.",
+    "en": "Steering committee agreement on triggers."
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c7",
+    "c10"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Infrastruktur campur dan distribusi Pertamina",
+    "en": "Pertamina blending and distribution infrastructure"
+   },
+   "keadaan": {
+    "id": "Disiapkan untuk B50; Pertamina meminta tarif pengadaan FAME diseragamkan.",
+    "en": "Prepared for B50; Pertamina asks for a uniform FAME procurement fee."
+   },
+   "cara_sambung": {
+    "id": "Sambungkan jadwal alokasi pabrik dengan titik serah dan tarif angkut.",
+    "en": "Link plant allocations to delivery points and transport fees."
+   },
+   "syarat": {
+    "id": "Keputusan tarif pengadaan.",
+    "en": "A procurement fee decision."
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "c15",
+    "c16"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Sertifikasi ISPO dan peremajaan sawit rakyat",
+    "en": "ISPO certification and smallholder replanting"
+   },
+   "keadaan": {
+    "id": "ISPO wajib bagi pekebun pada 2029; realisasi peremajaan 2026 masih rendah.",
+    "en": "ISPO is mandatory for smallholders from 2029; 2026 replanting delivery is still low."
+   },
+   "cara_sambung": {
+    "id": "Jadikan produktivitas dan ketertelusuran syarat penambahan kadar berikutnya.",
+    "en": "Make yield and traceability a condition for further blend increases."
+   },
+   "syarat": {
+    "id": "Data kebun rakyat dan legalitas lahan.",
+    "en": "Smallholder data and land legality."
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c17",
+    "c18",
+    "c19"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Pabrik FAME milik Agrinas di Riau",
+    "en": "Agrinas FAME plant in Riau"
+   },
+   "keadaan": {
+    "id": "Kapasitas terpasang 600.000 ton per tahun; Pertamina NRE dan Agrinas menandatangani kesepakatan awal untuk kajian operasi dan revitalisasi.",
+    "en": "Installed capacity 600,000 tonnes a year; Pertamina NRE and Agrinas signed a heads of agreement to study operation and revitalisation."
+   },
+   "cara_sambung": {
+    "id": "Masukkan sebagai tambahan pasokan alokasi setelah kajian bersama selesai.",
+    "en": "Add it to allocations once the joint study is done."
+   },
+   "syarat": {
+    "id": "Kajian teknis, pasokan bahan baku, dan keputusan investasi.",
+    "en": "Technical study, feedstock and investment decision."
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "c20",
+    "c21"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Pemanfaatan limbah cair pabrik sawit (penangkapan metana)",
+    "en": "Palm mill effluent methane capture"
+   },
+   "keadaan": {
+    "id": "Pemanfaatan diperkirakan baru sekitar 15 persen; belum ditemukan aturan wajib per 25 Desember 2026.",
+    "en": "Use is estimated at only about 15 percent; no mandatory rule found as of 25 December 2026."
+   },
+   "cara_sambung": {
+    "id": "Utamakan minyak dari pabrik yang menangkap metana dalam alokasi atau insentif.",
+    "en": "Give allocation or incentive preference to oil from mills that capture methane."
+   },
+   "syarat": {
+    "id": "Aturan verifikasi emisi.",
+    "en": "An emissions verification rule."
+   },
+   "kesiapan": 1,
+   "sumber": [
+    "c22",
+    "c23"
+   ]
+  }
+ ],
+ "jejaring": {
+  "simpul": [
+   {
+    "id": "presiden",
+    "nama": "Presiden Republik Indonesia",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Memberi arahan kadar, termasuk B70 pada 2028",
+     "en": "Sets blend direction, including B70 by 2028"
+    },
+    "org_id": null
+   },
+   {
+    "id": "esdm",
+    "nama": "Kementerian Energi dan Sumber Daya Mineral",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Menetapkan kadar, alokasi, dan harga indeks",
+     "en": "Sets blend, allocation and index price"
+    },
+    "org_id": "l_7278e0528a"
+   },
+   {
+    "id": "ekon",
+    "nama": "Kementerian Koordinator Bidang Perekonomian",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Mengoordinasikan dana sawit dan peremajaan",
+     "en": "Coordinates the palm fund and replanting"
+    },
+    "org_id": null
+   },
+   {
+    "id": "kemenkeu",
+    "nama": "Kementerian Keuangan",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Induk pengelola dana perkebunan",
+     "en": "Parent of the plantation fund agency"
+    },
+    "org_id": "l_7b43a2574c"
+   },
+   {
+    "id": "kementan",
+    "nama": "Kementerian Pertanian",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Membina pekebun, peremajaan, dan ISPO",
+     "en": "Oversees smallholders, replanting and ISPO"
+    },
+    "org_id": "l_7c9f6d4654"
+   },
+   {
+    "id": "kemendag",
+    "nama": "Kementerian Perdagangan",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Menetapkan harga referensi dan bea keluar minyak sawit",
+     "en": "Sets palm oil reference price and export duty"
+    },
+    "org_id": null
+   },
+   {
+    "id": "bpdp",
+    "nama": "Badan Pengelola Dana Perkebunan",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Membiayai selisih harga, peremajaan, dan riset",
+     "en": "Funds the price gap, replanting and research"
+    },
+    "org_id": "l_060c77568c"
+   },
+   {
+    "id": "pertamina",
+    "nama": "PT Pertamina (Persero)",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Induk usaha pencampur dan penyalur",
+     "en": "Parent of blending and distribution firms"
+    },
+    "org_id": "p_b1c52ad7b0"
+   },
+   {
+    "id": "patra",
+    "nama": "Pertamina Patra Niaga",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Membeli FAME, mencampur, menyalurkan",
+     "en": "Buys FAME, blends and distributes"
+    },
+    "org_id": "p_476a6bf2fb"
+   },
+   {
+    "id": "pnre",
+    "nama": "Pertamina New and Renewable Energy",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Mengkaji pabrik FAME",
+     "en": "Studies FAME plants"
+    },
+    "org_id": "p_10e0dde689"
+   },
+   {
+    "id": "agrinas",
+    "nama": "PT Agrinas Palma Nusantara",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Mengelola kebun dan aset pabrik FAME",
+     "en": "Holds plantations and a FAME plant asset"
+    },
+    "org_id": null
+   },
+   {
+    "id": "aprobi",
+    "nama": "Asosiasi Produsen Biofuel Indonesia (APROBI)",
+    "jenis": "asosiasi",
+    "peran": {
+     "id": "Mewakili produsen FAME",
+     "en": "Represents FAME producers"
+    },
+    "org_id": "en_a12d603d3d"
+   },
+   {
+    "id": "wilmar",
+    "nama": "PT Wilmar Nabati Indonesia",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Produsen biodiesel berkapasitas besar",
+     "en": "Large biodiesel producer"
+    },
+    "org_id": "p_6f8075d555"
+   },
+   {
+    "id": "musimmas",
+    "nama": "Musim Mas",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Produsen biodiesel",
+     "en": "Biodiesel producer"
+    },
+    "org_id": "en_47d4add3f5"
+   },
+   {
+    "id": "gapki",
+    "nama": "Gabungan Pengusaha Kelapa Sawit Indonesia (GAPKI)",
+    "jenis": "asosiasi",
+    "peran": {
+     "id": "Mewakili pemasok minyak sawit",
+     "en": "Represents palm oil suppliers"
+    },
+    "org_id": null
+   },
+   {
+    "id": "pekebun",
+    "nama": "Pekebun sawit rakyat",
+    "jenis": "masyarakat",
+    "peran": {
+     "id": "Pemasok buah sawit dan peserta peremajaan",
+     "en": "Fruit suppliers and replanting participants"
+    },
+    "org_id": null
+   },
+   {
+    "id": "gaikindo",
+    "nama": "Gabungan Industri Kendaraan Bermotor Indonesia (Gaikindo)",
+    "jenis": "asosiasi",
+    "peran": {
+     "id": "Ikut uji jalan dan kesiapan kendaraan",
+     "en": "Joins road tests and vehicle readiness"
+    },
+    "org_id": "en_4e09b94b48"
+   },
+   {
+    "id": "fuso",
+    "nama": "Mitsubishi Fuso",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Menguji dampak B50 pada kendaraan niaga",
+     "en": "Tests B50 effects on commercial vehicles"
+    },
+    "org_id": null
+   },
+   {
+    "id": "lpem",
+    "nama": "LPEM FEB Universitas Indonesia",
+    "jenis": "riset",
+    "peran": {
+     "id": "Menghitung beban insentif",
+     "en": "Estimates the incentive burden"
+    },
+    "org_id": null
+   },
+   {
+    "id": "brin",
+    "nama": "Badan Riset dan Inovasi Nasional",
+    "jenis": "riset",
+    "peran": {
+     "id": "Riset bioenergi dan limbah sawit",
+     "en": "Bioenergy and palm residue research"
+    },
+    "org_id": "l_973f60de15"
+   },
+   {
+    "id": "paspi",
+    "nama": "Palm Oil Agribusiness Strategic Policy Institute (PASPI)",
+    "jenis": "riset",
+    "peran": {
+     "id": "Mengusulkan kebijakan biogas limbah sawit",
+     "en": "Proposes palm effluent biogas policy"
+    },
+    "org_id": null
+   },
+   {
+    "id": "meti",
+    "nama": "Masyarakat Energi Terbarukan Indonesia (METI)",
+    "jenis": "asosiasi",
+    "peran": {
+     "id": "Menyuarakan usulan industri dan dasar hukum harga",
+     "en": "Voices industry proposals and pricing law"
+    },
+    "org_id": "l_41bf1f0b41"
+   },
+   {
+    "id": "ue",
+    "nama": "Uni Eropa",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Aturan keberlanjutan bahan bakar nabati pasar ekspor",
+     "en": "Biofuel sustainability rules in an export market"
+    },
+    "org_id": null
+   }
+  ],
+  "tautan": [
+   {
+    "dari": "presiden",
+    "ke": "esdm",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Arahan menuju B70 pada 2028 (dilaporkan media)",
+     "en": "Direction towards B70 by 2028 (media report)"
+    },
+    "sumber": [
+     "c24"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "patra",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Kewajiban campur B50 dengan sanksi",
+     "en": "B50 blending duty with sanctions"
+    },
+    "sumber": [
+     "c13"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "aprobi",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Alokasi volume biodiesel tahunan",
+     "en": "Annual biodiesel volume allocation"
+    },
+    "sumber": [
+     "c25",
+     "c6"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "wilmar",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Menetapkan alokasi bagi produsen biodiesel; perusahaan ini tercatat sebagai produsen berkapasitas besar",
+     "en": "Sets allocations for biodiesel producers; this firm is listed as a large-capacity producer"
+    },
+    "sumber": [
+     "c26",
+     "c25"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "musimmas",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Menetapkan alokasi bagi produsen biodiesel; perusahaan ini tercatat sebagai produsen berkapasitas besar",
+     "en": "Sets allocations for biodiesel producers; this firm is listed as a large-capacity producer"
+    },
+    "sumber": [
+     "c26",
+     "c25"
+    ]
+   },
+   {
+    "dari": "aprobi",
+    "ke": "patra",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Produsen memasok FAME untuk dicampur",
+     "en": "Producers supply FAME for blending"
+    },
+    "sumber": [
+     "c16"
+    ]
+   },
+   {
+    "dari": "pertamina",
+    "ke": "patra",
+    "jenis": "memiliki",
+    "ket": {
+     "id": "Anak usaha penyaluran",
+     "en": "Distribution subsidiary"
+    },
+    "sumber": [
+     "c15"
+    ]
+   },
+   {
+    "dari": "pertamina",
+    "ke": "pnre",
+    "jenis": "memiliki",
+    "ket": {
+     "id": "Anak usaha energi terbarukan",
+     "en": "Renewable energy subsidiary"
+    },
+    "sumber": [
+     "c20"
+    ]
+   },
+   {
+    "dari": "pnre",
+    "ke": "agrinas",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Kesepakatan awal kajian pabrik FAME Riau",
+     "en": "Heads of agreement to study a Riau FAME plant"
+    },
+    "sumber": [
+     "c20"
+    ]
+   },
+   {
+    "dari": "kemenkeu",
+    "ke": "bpdp",
+    "jenis": "memiliki",
+    "ket": {
+     "id": "BPDP berada di bawah Kementerian Keuangan",
+     "en": "BPDP sits under the finance ministry"
+    },
+    "sumber": [
+     "c27"
+    ]
+   },
+   {
+    "dari": "bpdp",
+    "ke": "aprobi",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "B50 dalam kerangka pembiayaan BPDP",
+     "en": "B50 sits within BPDP funding"
+    },
+    "sumber": [
+     "c13",
+     "c10"
+    ]
+   },
+   {
+    "dari": "bpdp",
+    "ke": "pekebun",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Peremajaan sawit rakyat",
+     "en": "Smallholder replanting"
+    },
+    "sumber": [
+     "c19"
+    ]
+   },
+   {
+    "dari": "ekon",
+    "ke": "bpdp",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Koordinasi penyangga dana 2027",
+     "en": "Coordinates the 2027 fund buffer"
+    },
+    "sumber": [
+     "c7",
+     "c28"
+    ]
+   },
+   {
+    "dari": "ekon",
+    "ke": "pekebun",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Percepatan peremajaan",
+     "en": "Replanting acceleration"
+    },
+    "sumber": [
+     "c28"
+    ]
+   },
+   {
+    "dari": "kementan",
+    "ke": "pekebun",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Program peremajaan dan kewajiban ISPO",
+     "en": "Replanting programme and ISPO duty"
+    },
+    "sumber": [
+     "c18",
+     "c17"
+    ]
+   },
+   {
+    "dari": "kemendag",
+    "ke": "gapki",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Harga referensi dan bea keluar",
+     "en": "Reference price and export duty"
+    },
+    "sumber": [
+     "c29"
+    ]
+   },
+   {
+    "dari": "gapki",
+    "ke": "aprobi",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Minyak sawit untuk konsumsi domestik biodiesel",
+     "en": "Palm oil for domestic biodiesel use"
+    },
+    "sumber": [
+     "c9"
+    ]
+   },
+   {
+    "dari": "gaikindo",
+    "ke": "esdm",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Terlibat dalam uji jalan B50",
+     "en": "Took part in the B50 road test"
+    },
+    "sumber": [
+     "c30"
+    ]
+   },
+   {
+    "dari": "fuso",
+    "ke": "esdm",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Agen merek ikut pengujian B50 yang dilakukan pemerintah",
+     "en": "The brand distributor took part in the government B50 tests"
+    },
+    "sumber": [
+     "c31"
+    ]
+   },
+   {
+    "dari": "lpem",
+    "ke": "bpdp",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Simulasi kebutuhan insentif",
+     "en": "Incentive need simulation"
+    },
+    "sumber": [
+     "c10"
+    ]
+   },
+   {
+    "dari": "brin",
+    "ke": "paspi",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Usulan bersama pemanfaatan limbah cair sawit",
+     "en": "Joint proposals on palm effluent use"
+    },
+    "sumber": [
+     "c22"
+    ]
+   },
+   {
+    "dari": "meti",
+    "ke": "agrinas",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Usulan kolaborasi bahan bakar nabati (belum disepakati)",
+     "en": "Proposed biofuel collaboration (not agreed)"
+    },
+    "sumber": [
+     "c32"
+    ]
+   },
+   {
+    "dari": "ue",
+    "ke": "gapki",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Kriteria keberlanjutan untuk bahan bakar asal sawit",
+     "en": "Sustainability criteria for palm-based fuel"
+    },
+    "sumber": [
+     "c23",
+     "c11"
+    ]
+   },
+   {
+    "dari": "kemendag",
+    "ke": "bpdp",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Harga referensi minyak sawit menjadi dasar tarif pungutan ekspor badan pengelola dana",
+     "en": "The palm oil reference price is the basis of the fund's export levy"
+    },
+    "sumber": [
+     "c29"
+    ]
+   },
+   {
+    "dari": "kemenkeu",
+    "ke": "gapki",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Tarif bea keluar dan pungutan ekspor minyak sawit diatur lewat peraturan menteri keuangan",
+     "en": "Palm oil export duty and levy rates are set by finance ministry regulation"
+    },
+    "sumber": [
+     "c29"
+    ]
+   }
+  ]
+ },
+ "keuangan": {
+  "unit": {
+   "id": "Satu pabrik biodiesel (FAME) 300.000 kl per tahun dengan utilisasi 85 persen",
+   "en": "One 300,000 kl a year biodiesel (FAME) plant at 85 percent use"
+  },
+  "satuan_produksi": {
+   "id": "kl FAME",
+   "en": "kl FAME"
+  },
+  "param": {
+   "capex_usd": {
+    "nilai": 28000000,
+    "min": 18000000,
+    "maks": 60000000,
+    "satuan": {
+     "id": "US$",
+     "en": "US$"
+    },
+    "bukti": "media",
+    "dasar": {
+     "id": "ESDM (November 2024): 7 sampai 9 pabrik atau perluasan sekitar US$360 juta untuk selisih 3,9 juta kl, setara sekitar US$92 per kl kapasitas tahunan; dikali 300.000 kl. Rentang adalah asumsi.",
+     "en": "Energy ministry (November 2024): 7 to 9 new or expanded plants at about US$360 million for a 3.9 million kl gap, about US$92 per kl of annual capacity; times 300,000 kl. The range is assumed."
+    },
+    "sumber": [
+     "c33"
+    ]
+   },
+   "opex_usd_tahun": {
+    "nilai": 12800000,
+    "min": 9000000,
+    "maks": 18900000,
+    "satuan": {
+     "id": "US$ per tahun",
+     "en": "US$ a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Sekitar US$50 per kl (metanol, katalis, utilitas, tenaga kerja, perawatan), di bawah komponen konversi harga indeks sekitar US$74 per kl (US$85 per ton).",
+     "en": "About US$50 per kl (methanol, catalyst, utilities, labour, upkeep), below the index price conversion allowance of about US$74 per kl (US$85 per tonne)."
+    },
+    "sumber": [
+     "c34"
+    ]
+   },
+   "bahan_baku_usd_tahun": {
+    "nilai": 178100000,
+    "min": 166000000,
+    "maks": 233000000,
+    "satuan": {
+     "id": "US$ per tahun",
+     "en": "US$ a year"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "255.000 kl kali 0,87 ton minyak sawit per kl (rumus harga indeks) kali US$803 per ton (Rp14.597 per kg, kurs Rp18.171). Rentang harga adalah asumsi, sekitar US$750 sampai US$1.050 per ton.",
+     "en": "255,000 kl times 0.87 t of palm oil per kl (index price formula) times US$803 per tonne (Rp14,597 per kg at Rp18,171). The range is an assumption of about US$750 to 1,050 per tonne."
+    },
+    "sumber": [
+     "c34"
+    ]
+   },
+   "produksi_tahun": {
+    "nilai": 255000,
+    "min": 230000,
+    "maks": 276000,
+    "satuan": {
+     "id": "kl per tahun",
+     "en": "kl a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Kapasitas 300.000 kl pada utilisasi 85 persen; APROBI menyebut produksi biasanya sekitar 80 persen kapasitas.",
+     "en": "300,000 kl capacity at 85 percent use; APROBI says output is usually about 80 percent of capacity."
+    },
+    "sumber": [
+     "c8"
+    ]
+   },
+   "harga_jual_usd": {
+    "nilai": 773,
+    "min": 696,
+    "maks": 850,
+    "satuan": {
+     "id": "US$ per kl",
+     "en": "US$ per kl"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Harga indeks biodiesel Desember 2026 Rp14.043 per liter pada kurs Rp18.171, belum termasuk ongkos angkut. Rentang plus minus 10 persen.",
+     "en": "December 2026 biodiesel index price Rp14,043 per litre at Rp18,171, excluding transport. Range plus or minus 10 percent."
+    },
+    "sumber": [
+     "c34"
+    ]
+   },
+   "pendapatan_lain_usd_tahun": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 3000000,
+    "satuan": {
+     "id": "US$ per tahun",
+     "en": "US$ a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Penjualan gliserol tidak dihitung karena tidak ada sumber harga yang dibuka.",
+     "en": "Glycerol sales are left out because no price source was opened."
+    },
+    "sumber": []
+   },
+   "penurunan_produksi": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.01,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pabrik kimia dirawat rutin; tidak ada degradasi yang dimodelkan.",
+     "en": "A maintained process plant; no degradation modelled."
+    },
+    "sumber": []
+   },
+   "kenaikan_harga": {
+    "nilai": 0,
+    "min": -0.02,
+    "maks": 0.03,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Harga dan biaya dipegang pada tingkat Desember 2026.",
+     "en": "Price and cost held at December 2026 levels."
+    },
+    "sumber": []
+   },
+   "kenaikan_opex": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0.03,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Selaras dengan harga jual yang dipegang tetap.",
+     "en": "Consistent with the flat sales price."
+    },
+    "sumber": []
+   },
+   "umur_tahun": {
+    "nilai": 20,
+    "min": 15,
+    "maks": 25,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Umur lazim pabrik proses.",
+     "en": "Usual life of a process plant."
+    },
+    "sumber": []
+   },
+   "bangun_tahun": {
+    "nilai": 2,
+    "min": 1,
+    "maks": 3,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pabrik baru; perluasan atau reaktivasi bisa lebih cepat.",
+     "en": "A new plant; expansion or restart can be faster."
+    },
+    "sumber": [
+     "c21"
+    ]
+   },
+   "porsi_utang": {
+    "nilai": 0.6,
+    "min": 0.5,
+    "maks": 0.7,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Struktur pendanaan lazim; tidak ada data proyek.",
+     "en": "A common structure; no project data."
+    },
+    "sumber": []
+   },
+   "bunga_utang": {
+    "nilai": 0.09,
+    "min": 0.075,
+    "maks": 0.11,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pinjaman setara dolar untuk korporasi Indonesia.",
+     "en": "Dollar-equivalent corporate lending in Indonesia."
+    },
+    "sumber": []
+   },
+   "tenor_tahun": {
+    "nilai": 8,
+    "min": 6,
+    "maks": 10,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Termasuk masa tenggang.",
+     "en": "Includes the grace period."
+    },
+    "sumber": []
+   },
+   "tenggang_tahun": {
+    "nilai": 2,
+    "min": 1,
+    "maks": 2,
+    "satuan": {
+     "id": "tahun operasi",
+     "en": "operating years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tahun operasi awal hanya bunga.",
+     "en": "Interest only in the first operating years."
+    },
+    "sumber": []
+   },
+   "pajak": {
+    "nilai": 0.22,
+    "min": 0.19,
+    "maks": 0.22,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tarif umum pajak penghasilan badan; laman resmi tidak berhasil dibuka saat kajian ini.",
+     "en": "General corporate income tax rate; the official page could not be opened for this study."
+    },
+    "sumber": []
+   },
+   "penyusutan_tahun": {
+    "nilai": 8,
+    "min": 8,
+    "maks": 16,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Garis lurus untuk mesin.",
+     "en": "Straight line for machinery."
+    },
+    "sumber": []
+   },
+   "imbal_ekuitas": {
+    "nilai": 0.14,
+    "min": 0.12,
+    "maks": 0.18,
+    "satuan": {
+     "id": "pecahan per tahun",
+     "en": "fraction a year"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Imbal hasil yang diminta pemilik modal.",
+     "en": "Return required by equity holders."
+    },
+    "sumber": []
+   }
+  },
+  "pos_capex": [
+   {
+    "nama": {
+     "id": "Pra-olah minyak dan reaktor transesterifikasi",
+     "en": "Oil pretreatment and transesterification reactors"
+    },
+    "porsi": 0.45
+   },
+   {
+    "nama": {
+     "id": "Tangki, dermaga, dan logistik",
+     "en": "Tanks, jetty and logistics"
+    },
+    "porsi": 0.2
+   },
+   {
+    "nama": {
+     "id": "Utilitas dan pengolahan limbah",
+     "en": "Utilities and waste treatment"
+    },
+    "porsi": 0.15
+   },
+   {
+    "nama": {
+     "id": "Rekayasa, izin, dan lahan",
+     "en": "Engineering, permits and land"
+    },
+    "porsi": 0.12
+   },
+   {
+    "nama": {
+     "id": "Cadangan",
+     "en": "Contingency"
+    },
+    "porsi": 0.08
+   }
+  ],
+  "pos_opex": [
+   {
+    "nama": {
+     "id": "Metanol",
+     "en": "Methanol"
+    },
+    "porsi": 0.55
+   },
+   {
+    "nama": {
+     "id": "Katalis dan bahan kimia",
+     "en": "Catalyst and chemicals"
+    },
+    "porsi": 0.15
+   },
+   {
+    "nama": {
+     "id": "Uap, listrik, dan air",
+     "en": "Steam, power and water"
+    },
+    "porsi": 0.15
+   },
+   {
+    "nama": {
+     "id": "Tenaga kerja",
+     "en": "Labour"
+    },
+    "porsi": 0.06
+   },
+   {
+    "nama": {
+     "id": "Perawatan, asuransi, umum",
+     "en": "Upkeep, insurance, overhead"
+    },
+    "porsi": 0.09
+   }
+  ],
+  "catatan": {
+   "id": "Marginnya sangat tipis. Pada asumsi tengah NPV sekitar US$15 juta (WACC 9,8 persen), IRR proyek 17 persen, IRR ekuitas 26 persen, balik modal 6 tahun, DSCR minimum 1,5, biaya sekitar US$762 per kl lawan harga US$773. Harga jual turun 10 persen, minyak sawit naik 10 persen, atau rendemen memakai 1.100 liter per ton (angka ESDM) membuat NPV negatif (sekitar minus US$133, 118, dan 41 juta). Dengan capex batas atas NPV sekitar minus US$13 juta. Harga indeks dibayar sebagian lewat dana sawit, jadi kelayakan bergantung pada kelanjutan dana itu. SROI dasar 0,89 (rentang 0,11 sampai 1,44): pada harga solar US$0,80 manfaat bersih bagi masyarakat belum menutup biayanya.",
+   "en": "The margin is very thin. Central case NPV is about US$15 million (9.8 percent WACC), project IRR 17 percent, equity IRR 26 percent, payback 6 years, minimum DSCR 1.5, unit cost about US$762 per kl against a US$773 price. A 10 percent lower price, 10 percent dearer palm oil, or a yield of 1,100 litres per tonne (ministry figure) turns NPV negative (about minus US$133, 118 and 41 million). At the top capex NPV is about minus US$13 million. Part of the index price is paid by the palm fund, so viability depends on that fund. Base SROI is 0.89 (range 0.11 to 1.44): at US$0.80 diesel, net social benefit does not yet cover cost."
+  }
+ },
+ "sroi": {
+  "unit": {
+   "id": "Satu pabrik biodiesel (FAME) 300.000 kl per tahun dengan utilisasi 85 persen",
+   "en": "One 300,000 kl a year biodiesel (FAME) plant at 85 percent use"
+  },
+  "tahun_analisis": 10,
+  "diskonto_sosial": 0.09,
+  "investasi_usd": 1253130855,
+  "hasil": [
+   {
+    "id": "solar",
+    "penerima": {
+     "id": "Perekonomian nasional",
+     "en": "National economy"
+    },
+    "hasil": {
+     "id": "Solar fosil yang tidak perlu diimpor atau diolah (liter setara energi)",
+     "en": "Fossil diesel not imported or refined (energy-equivalent litres)"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 235875000,
+    "satuan": {
+     "id": "liter setara solar",
+     "en": "diesel-equivalent litres"
+    },
+    "nilai_satuan_usd": 0.8,
+    "min_usd": 0.55,
+    "maks_usd": 1.04,
+    "cara_nilai": "biaya-terhindar",
+    "dasar": {
+     "id": "255 juta liter FAME kali 0,925 (kandungan energi B100 sekitar 93 persen solar) dikali harga solar. Tengah US$0,80 adalah asumsi di antara harga acuan solar dalam simulasi LPEM UI (US$710 sampai US$850 per ton pada Brent US$80 sampai US$100, sekitar US$0,60 sampai US$0,72 per liter) dan swap gasoil Singapura Desember 2026 per 2 November 2026 (US$165,45 per barel, US$1,04 per liter, dipakai sebagai batas atas). Bawah US$0,55 mendekati skenario Brent US$70. Tanpa potongan karena seluruh biaya bahan baku dan operasi sudah dihitung sebagai masukan.",
+     "en": "255 million litres of FAME times 0.925 (B100 holds about 93 percent of diesel energy) times a diesel price. The US$0.80 midpoint is an assumption between the diesel reference price in the LPEM UI simulation (US$710 to 850 per tonne at Brent US$80 to 100, about US$0.60 to 0.72 per litre) and the December 2026 Singapore gasoil swap on 2 November 2026 (US$165.45 per barrel, US$1.04 per litre, used as the upper bound). The US$0.55 lower bound is near the Brent US$70 case. No deduction because all feedstock and operating costs are already counted as inputs."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 10,
+    "bukti": "asumsi",
+    "sumber": [
+     "c35",
+     "c36",
+     "c10"
+    ]
+   },
+   {
+    "id": "emisi_langsung",
+    "penerima": {
+     "id": "Masyarakat dunia",
+     "en": "Global society"
+    },
+    "hasil": {
+     "id": "Emisi daur hidup langsung yang dihindari",
+     "en": "Direct life-cycle emissions avoided"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 158200,
+    "satuan": {
+     "id": "ton CO2e",
+     "en": "tonnes CO2e"
+    },
+    "nilai_satuan_usd": 45,
+    "min_usd": 3.4,
+    "maks_usd": 230,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "8,4 miliar MJ kali pembanding fosil 94 g per MJ kali penghematan bawaan 20 persen (sawit tanpa penangkapan metana; 45 persen bila ditangkap). Harga karbon sosial US$45 (ADB US$36,30 harga 2016 naik 2 persen per tahun); bawah harga karbon dalam negeri sekitar US$3,4 (asumsi, tanpa sumber yang dibuka); atas estimasi EPA.",
+     "en": "8.4 billion MJ times the 94 g per MJ fossil comparator times the 20 percent default saving (palm without methane capture; 45 percent with it). Social carbon price US$45 (ADB US$36.30 in 2016 prices rising 2 percent a year); bottom is a domestic carbon price near US$3.4 (an assumption, no source opened); top is the EPA estimate."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 10,
+    "bukti": "kajian",
+    "sumber": [
+     "c23",
+     "c37",
+     "c38"
+    ]
+   },
+   {
+    "id": "lahan_tak_langsung",
+    "penerima": {
+     "id": "Masyarakat dunia",
+     "en": "Global society"
+    },
+    "hasil": {
+     "id": "Emisi dari perubahan penggunaan lahan tidak langsung (dampak negatif)",
+     "en": "Indirect land-use change emissions (negative impact)"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 463000,
+    "satuan": {
+     "id": "ton CO2e",
+     "en": "tonnes CO2e"
+    },
+    "nilai_satuan_usd": -45,
+    "min_usd": -230,
+    "maks_usd": -3.4,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "55 gCO2e per MJ untuk tanaman minyak (estimasi Uni Eropa, rentang 33 sampai 66) kali 8,4 miliar MJ. Belum ada kajian khusus Indonesia.",
+     "en": "55 gCO2e per MJ for oil crops (EU estimate, range 33 to 66) times 8.4 billion MJ. No Indonesia-specific study."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 10,
+    "bukti": "kajian",
+    "sumber": [
+     "c11"
+    ]
+   },
+   {
+    "id": "kerja_operasi",
+    "penerima": {
+     "id": "Pekerja pabrik dan keluarganya",
+     "en": "Plant workers and families"
+    },
+    "hasil": {
+     "id": "Pendapatan bersih tambahan dari pekerjaan operasi",
+     "en": "Net extra income from operating jobs"
+    },
+    "jenis": "sosial",
+    "jumlah_tahun": 150,
+    "satuan": {
+     "id": "pekerja",
+     "en": "workers"
+    },
+    "nilai_satuan_usd": 1333,
+    "min_usd": 800,
+    "maks_usd": 2700,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "Upah minimum Riau 2026 Rp3.780.495 kali 13 bulan, sekitar US$2.670, dikali 0,5 karena pekerja punya pilihan lain (contoh faktor upah bayangan ADB). Jumlah 150 pekerja adalah asumsi.",
+     "en": "Riau 2026 minimum wage Rp3,780,495 times 13 months, about US$2,670, times 0.5 because workers have other options (ADB example shadow wage factor). The 150 workers are assumed."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0.2,
+    "susut": 0,
+    "durasi_tahun": 10,
+    "bukti": "asumsi",
+    "sumber": [
+     "c39",
+     "c37"
+    ]
+   },
+   {
+    "id": "kerja_bangun",
+    "penerima": {
+     "id": "Pekerja konstruksi setempat",
+     "en": "Local construction workers"
+    },
+    "hasil": {
+     "id": "Pendapatan bersih tambahan selama pembangunan",
+     "en": "Net extra income during construction"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 400,
+    "satuan": {
+     "id": "pekerja",
+     "en": "workers"
+    },
+    "nilai_satuan_usd": 1333,
+    "min_usd": 800,
+    "maks_usd": 2700,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "400 pekerja selama 2 tahun adalah asumsi; nilai per orang sama dengan baris operasi.",
+     "en": "400 workers for 2 years is an assumption; value per person as for operating jobs."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0.3,
+    "susut": 0,
+    "durasi_tahun": 2,
+    "bukti": "asumsi",
+    "sumber": [
+     "c39",
+     "c37"
+    ]
+   },
+   {
+    "id": "perawatan_mesin",
+    "penerima": {
+     "id": "Pemilik kendaraan dan alat diesel",
+     "en": "Owners of diesel vehicles and equipment"
+    },
+    "hasil": {
+     "id": "Biaya tambahan saringan dan perawatan (dampak negatif)",
+     "en": "Extra filter and upkeep cost (negative impact)"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 255000000,
+    "satuan": {
+     "id": "liter FAME",
+     "en": "litres of FAME"
+    },
+    "nilai_satuan_usd": -0.002,
+    "min_usd": -0.01,
+    "maks_usd": 0,
+    "cara_nilai": "harga-pasar",
+    "dasar": {
+     "id": "Sekitar 0,2 sen dolar per liter FAME, asumsi; produsen kendaraan menganjurkan perawatan saringan lebih sering pada B50 tanpa menerbitkan angka biaya.",
+     "en": "About 0.2 US cents per litre of FAME, assumed; a vehicle maker advises more frequent filter care on B50 without publishing a cost."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 10,
+    "bukti": "asumsi",
+    "sumber": [
+     "c31",
+     "c40"
+    ]
+   }
+  ],
+  "tidak_dinilai": [
+   {
+    "id": "Kesehatan dari perubahan polusi udara: tidak ada data emisi partikel dan NOx B50 di Indonesia.",
+    "en": "Health effects of air pollution changes: no Indonesian particulate and NOx data for B50."
+   },
+   {
+    "id": "Nilai keamanan energi dan devisa di atas harga solar: sulit diuangkan tanpa hitung ganda.",
+    "en": "Energy security and foreign exchange value beyond the diesel price: hard to price without double counting."
+   },
+   {
+    "id": "Kenaikan harga buah sawit bagi pekebun: transfer harga, bukan manfaat baru.",
+    "en": "Higher fruit prices for smallholders: a price transfer, not a new benefit."
+   },
+   {
+    "id": "Tekanan pada harga minyak goreng dan hilangnya ekspor: efek harga pasar yang belum ada modelnya.",
+    "en": "Cooking oil price pressure and lost exports: market price effects without a model."
+   },
+   {
+    "id": "Keanekaragaman hayati, air, dan sengketa lahan akibat perluasan kebun.",
+    "en": "Biodiversity, water and land conflict from plantation expansion."
+   },
+   {
+    "id": "Dana BPDP dan pajak: transfer di dalam perekonomian.",
+    "en": "BPDP payments and taxes: transfers within the economy."
+   }
+  ]
+ },
+ "riset": [
+  {
+   "topik": {
+    "id": "Perubahan penggunaan lahan tidak langsung sawit Indonesia",
+    "en": "Indirect land-use change of Indonesian palm"
+   },
+   "pertanyaan": {
+    "id": "Berapa faktor emisinya bila tambahan permintaan B50 dipenuhi dari produktivitas, bukan lahan baru?",
+    "en": "What is the factor if extra B50 demand is met by yield rather than new land?"
+   },
+   "mengapa": {
+    "id": "Faktor inilah yang membalik hasil iklim dan SROI.",
+    "en": "This factor flips the climate and SROI result."
+   },
+   "tkt_kini": 3,
+   "tkt_sasaran": 5,
+   "pelaksana": {
+    "id": "BRIN, IPB, KLH",
+    "en": "BRIN, IPB, environment ministry"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Faktor nasional yang ditinjau sejawat",
+    "en": "A peer-reviewed national factor"
+   },
+   "sumber": [
+    "c11"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Kinerja B50 pada armada tua, alat berat, kapal, dan genset",
+    "en": "B50 performance in older fleets, heavy equipment, ships and gensets"
+   },
+   "pertanyaan": {
+    "id": "Berapa biaya perawatan tambahan per liter dan pada kondisi apa gangguan muncul?",
+    "en": "What is the extra upkeep cost per litre and when do faults appear?"
+   },
+   "mengapa": {
+    "id": "Keluhan pengguna masih muncul dan biayanya belum diukur.",
+    "en": "User complaints persist and the cost is unmeasured."
+   },
+   "tkt_kini": 6,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "Lemigas, produsen kendaraan, universitas",
+    "en": "Lemigas, vehicle makers, universities"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Data lapangan dan pedoman perawatan",
+    "en": "Field data and a maintenance guide"
+   },
+   "sumber": [
+    "c40",
+    "c31"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Katalis dan biokatalis biodiesel yang dapat dipakai ulang",
+    "en": "Reusable biodiesel catalysts and biocatalysts"
+   },
+   "pertanyaan": {
+    "id": "Dapatkah biaya konversi dan limbah turun?",
+    "en": "Can conversion cost and waste fall?"
+   },
+   "mengapa": {
+    "id": "Menjadi topik prioritas hibah BPDP 2026.",
+    "en": "A 2026 BPDP priority research topic."
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 6,
+   "pelaksana": {
+    "id": "ITB, BRIN, produsen",
+    "en": "ITB, BRIN, producers"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Uji pilot katalis",
+    "en": "Pilot catalyst trial"
+   },
+   "sumber": [
+    "c27"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Biogas limbah cair pabrik sawit dan sertifikat intensitas karbon",
+    "en": "Palm effluent biogas and carbon intensity certificates"
+   },
+   "pertanyaan": {
+    "id": "Berapa emisi turun dan berapa biayanya per pabrik?",
+    "en": "How much do emissions fall and at what cost per mill?"
+   },
+   "mengapa": {
+    "id": "Penghematan bawaan naik dari 20 ke 45 persen bila metana ditangkap.",
+    "en": "The default saving rises from 20 to 45 percent with methane capture."
+   },
+   "tkt_kini": 7,
+   "tkt_sasaran": 9,
+   "pelaksana": {
+    "id": "BRIN, PASPI, pabrik sawit",
+    "en": "BRIN, PASPI, palm mills"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Protokol pengukuran dan data 30 pabrik",
+    "en": "Measurement protocol and data from 30 mills"
+   },
+   "sumber": [
+    "c23",
+    "c22"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Metanol dalam negeri dan dari sumber terbarukan",
+    "en": "Domestic and renewable methanol"
+   },
+   "pertanyaan": {
+    "id": "Rute mana yang paling cepat mengurangi ketergantungan impor metanol?",
+    "en": "Which route cuts methanol import reliance fastest?"
+   },
+   "mengapa": {
+    "id": "Kebutuhan metanol naik bersama kadar campuran.",
+    "en": "Methanol demand rises with the blend."
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 6,
+   "pelaksana": {
+    "id": "Pupuk dan petrokimia, BRIN, ITB",
+    "en": "Fertiliser and petrochemical firms, BRIN, ITB"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Studi kelayakan dua rute",
+    "en": "Feasibility of two routes"
+   },
+   "sumber": [
+    "c41",
+    "c42"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Model dana, harga, dan pemicu kadar",
+    "en": "Fund, price and blend trigger model"
+   },
+   "pertanyaan": {
+    "id": "Pada harga minyak dan produksi berapa kadar 50 persen tetap terbiayai?",
+    "en": "At what oil price and output does a 50 percent blend stay funded?"
+   },
+   "mengapa": {
+    "id": "Insentif dapat naik hampir empat kali saat harga minyak turun.",
+    "en": "The incentive can nearly quadruple when oil falls."
+   },
+   "tkt_kini": 5,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "LPEM UI, BPDP, Kemenkeu",
+    "en": "LPEM UI, BPDP, finance ministry"
+   },
+   "lama_bulan": 9,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Model terbuka dan pemicu yang disepakati",
+    "en": "Open model and agreed triggers"
+   },
+   "sumber": [
+    "c10",
+    "c27"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Campuran di atas B50 dan diesel hidrokarbon nabati",
+    "en": "Blends above B50 and hydrotreated diesel"
+   },
+   "pertanyaan": {
+    "id": "Bahan bakar dan standar apa yang sanggup untuk B60 sampai B70?",
+    "en": "What fuel and standard can carry B60 to B70?"
+   },
+   "mengapa": {
+    "id": "Arahan B70 pada 2028 memerlukan bukti teknis lebih dulu.",
+    "en": "The B70 by 2028 direction needs technical evidence first."
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "Lemigas, ITB, Pertamina",
+    "en": "Lemigas, ITB, Pertamina"
+   },
+   "lama_bulan": 24,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Spesifikasi dan hasil uji jalan",
+    "en": "Specification and road test results"
+   },
+   "sumber": [
+    "c24",
+    "c43"
+   ]
+  }
+ ],
+ "kerja_sama": [
+  {
+   "bentuk": {
+    "id": "Kesepakatan operasi aset",
+    "en": "Asset operating agreement"
+   },
+   "pihak": {
+    "id": "Pertamina NRE dan Agrinas Palma",
+    "en": "Pertamina NRE and Agrinas Palma"
+   },
+   "isi": {
+    "id": "Kajian lalu operasi pabrik FAME Riau.",
+    "en": "Study then operate the Riau FAME plant."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Agrinas menghidupkan aset; Pertamina mendapat pasokan.",
+    "en": "Agrinas revives an asset; Pertamina gains supply."
+   },
+   "prasyarat": {
+    "id": "Kajian bersama dan pasokan minyak sawit.",
+    "en": "Joint study and palm oil supply."
+   },
+   "langkah_pertama": {
+    "id": "Selesaikan kajian kondisi aset.",
+    "en": "Finish the asset condition study."
+   },
+   "contoh": {
+    "id": "Kesepakatan awal yang sudah diteken.",
+    "en": "The signed heads of agreement."
+   },
+   "sumber": [
+    "c20",
+    "c21"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kontrak pasokan bertingkat",
+    "en": "Tiered supply contracts"
+   },
+   "pihak": {
+    "id": "Produsen FAME dan Pertamina Patra Niaga",
+    "en": "FAME producers and Pertamina Patra Niaga"
+   },
+   "isi": {
+    "id": "Alokasi mengikuti kesiapan pabrik, dengan tarif pengadaan seragam.",
+    "en": "Allocation follows plant readiness with a uniform procurement fee."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Kepastian serapan bagi produsen, kepastian pasokan bagi penyalur.",
+    "en": "Offtake certainty for producers, supply certainty for distributors."
+   },
+   "prasyarat": {
+    "id": "Keputusan tarif dan jadwal tambahan alokasi.",
+    "en": "Fee decision and allocation top-up schedule."
+   },
+   "langkah_pertama": {
+    "id": "Sepakati rumus tarif angkut.",
+    "en": "Agree a transport fee formula."
+   },
+   "contoh": {
+    "id": "Permintaan Pertamina agar tarif diseragamkan.",
+    "en": "Pertamina's request for a uniform fee."
+   },
+   "sumber": [
+    "c16",
+    "c6"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kemitraan peremajaan dan ketertelusuran",
+    "en": "Replanting and traceability partnership"
+   },
+   "pihak": {
+    "id": "BPDP, Kementerian Pertanian, pabrik sawit, koperasi pekebun",
+    "en": "BPDP, agriculture ministry, mills, smallholder cooperatives"
+   },
+   "isi": {
+    "id": "Peremajaan, data kebun, dan ISPO dengan pembelian terjamin.",
+    "en": "Replanting, plot data and ISPO with assured offtake."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Pekebun naik hasil; pabrik mendapat bahan baku terlacak.",
+    "en": "Smallholders gain yield; mills get traceable supply."
+   },
+   "prasyarat": {
+    "id": "Legalitas lahan.",
+    "en": "Land legality."
+   },
+   "langkah_pertama": {
+    "id": "Pilih satu kabupaten percontohan.",
+    "en": "Pick one pilot district."
+   },
+   "contoh": {
+    "id": "Program peremajaan sawit rakyat.",
+    "en": "The smallholder replanting programme."
+   },
+   "sumber": [
+    "c19",
+    "c17",
+    "c28"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Konsorsium riset keberlanjutan",
+    "en": "Sustainability research consortium"
+   },
+   "pihak": {
+    "id": "BRIN, perguruan tinggi, GAPKI, APROBI, METI",
+    "en": "BRIN, universities, GAPKI, APROBI, METI"
+   },
+   "isi": {
+    "id": "Faktor lahan, metana limbah, dan data lapangan B50.",
+    "en": "Land factor, effluent methane and B50 field data."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Industri mendapat bukti untuk pasar; peneliti mendapat data dan dana.",
+    "en": "Industry gets market evidence; researchers get data and funds."
+   },
+   "prasyarat": {
+    "id": "Kesepakatan berbagi data.",
+    "en": "A data-sharing agreement."
+   },
+   "langkah_pertama": {
+    "id": "Ajukan proposal ke hibah BPDP berikutnya.",
+    "en": "Submit to the next BPDP grant round."
+   },
+   "contoh": {
+    "id": "Hibah Riset BPDP.",
+    "en": "BPDP research grant."
+   },
+   "sumber": [
+    "c27",
+    "c22"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kerja sama internasional bahan bakar berkelanjutan",
+    "en": "International sustainable fuels cooperation"
+   },
+   "pihak": {
+    "id": "ESDM dengan negara pendukung Ikrar Belem 4X",
+    "en": "Energy ministry with Belem 4X supporters"
+   },
+   "isi": {
+    "id": "Pengakuan cara hitung emisi dan pembiayaan bersama.",
+    "en": "Recognition of emissions accounting and co-finance."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Akses pasar bagi Indonesia; pasokan dan data bagi mitra.",
+    "en": "Market access for Indonesia; supply and data for partners."
+   },
+   "prasyarat": {
+    "id": "Data daur hidup yang dapat diperiksa.",
+    "en": "Verifiable life-cycle data."
+   },
+   "langkah_pertama": {
+    "id": "Sampaikan peta jalan bahan bakar berkelanjutan.",
+    "en": "Table a sustainable fuels roadmap."
+   },
+   "contoh": {
+    "id": "Ikrar Belem 4X.",
+    "en": "Belem 4X pledge."
+   },
+   "sumber": [
+    "c3",
+    "c2",
+    "c4"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Forum uji kendaraan bersama",
+    "en": "Joint vehicle testing forum"
+   },
+   "pihak": {
+    "id": "ESDM, Gaikindo, produsen kendaraan, asosiasi pengguna",
+    "en": "Energy ministry, Gaikindo, vehicle makers, user groups"
+   },
+   "isi": {
+    "id": "Uji berkelanjutan dan pedoman perawatan.",
+    "en": "Ongoing testing and maintenance guidance."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Keluhan tertangani; dasar teknis untuk kadar berikutnya.",
+    "en": "Complaints handled; technical basis for the next blend."
+   },
+   "prasyarat": {
+    "id": "Saluran pengaduan yang terdata.",
+    "en": "A logged complaint channel."
+   },
+   "langkah_pertama": {
+    "id": "Buka pelaporan gangguan per wilayah.",
+    "en": "Open fault reporting by region."
+   },
+   "contoh": {
+    "id": "Uji jalan B50.",
+    "en": "The B50 road test."
+   },
+   "sumber": [
+    "c30",
+    "c40"
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "peluang": {
+    "id": "Menutup selisih volume B50",
+    "en": "Close the B50 volume gap"
+   },
+   "ukuran": {
+    "id": "Sekitar 3,2 juta kl pada 2027",
+    "en": "About 3.2 million kl in 2027"
+   },
+   "kapan": {
+    "id": "2027",
+    "en": "2027"
+   },
+   "syarat": {
+    "id": "Pabrik tambahan beroperasi dan minyak sawit tersedia",
+    "en": "Added plants running and palm oil available"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "c6",
+    "c7",
+    "c44"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Reaktivasi pabrik menganggur",
+    "en": "Restart idle plants"
+   },
+   "ukuran": {
+    "id": "Contoh: 600.000 ton per tahun di Riau",
+    "en": "Example: 600,000 tonnes a year in Riau"
+   },
+   "kapan": {
+    "id": "Akhir 2027 (target yang diberitakan)",
+    "en": "End 2027 (reported target)"
+   },
+   "syarat": {
+    "id": "Kajian kondisi dan pasokan",
+    "en": "Condition and supply study"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "c21",
+    "c20"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Biogas limbah cair dan listrik pabrik sawit",
+    "en": "Effluent biogas and mill power"
+   },
+   "ukuran": {
+    "id": "Sekitar 3,6 miliar meter kubik biogas per tahun (perkiraan PASPI)",
+    "en": "About 3.6 billion cubic metres of biogas a year (PASPI estimate)"
+   },
+   "kapan": {
+    "id": "2027 sampai 2030",
+    "en": "2027 to 2030"
+   },
+   "syarat": {
+    "id": "Aturan insentif dan pembeli listrik atau gas",
+    "en": "Incentive rules and a power or gas buyer"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c22"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Metanol dalam negeri",
+    "en": "Domestic methanol"
+   },
+   "ukuran": {
+    "id": "Mengganti impor yang naik bersama B50",
+    "en": "Replaces imports that rise with B50"
+   },
+   "kapan": {
+    "id": "Mulai 2027 menurut rencana yang diberitakan",
+    "en": "From 2027 per reported plans"
+   },
+   "syarat": {
+    "id": "Pasokan gas dan keputusan investasi",
+    "en": "Gas supply and investment decision"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "c41",
+    "c42"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Kadar B60 sampai B70",
+    "en": "B60 to B70 blends"
+   },
+   "ukuran": {
+    "id": "Arahan B70 pada 2028",
+    "en": "Direction of B70 by 2028"
+   },
+   "kapan": {
+    "id": "2028 atau sesudahnya",
+    "en": "2028 or later"
+   },
+   "syarat": {
+    "id": "Bukti uji, pasokan, dan dana",
+    "en": "Test evidence, supply and funds"
+   },
+   "tingkat": "jauh",
+   "sumber": [
+    "c24",
+    "c43"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Bahan bakar penerbangan dan diesel terhidrogenasi",
+    "en": "Aviation fuel and hydrotreated diesel"
+   },
+   "ukuran": {
+    "id": "Campuran bioavtur mulai bertahap 1 persen; diesel biohidrokarbon 5 sampai 10 persen menurut jadwal",
+    "en": "Phased 1 percent bio-jet; 5 to 10 percent hydrotreated diesel per schedule"
+   },
+   "kapan": {
+    "id": "2027 sampai 2030",
+    "en": "2027 to 2030"
+   },
+   "syarat": {
+    "id": "Kilang hijau dan bahan baku limbah",
+    "en": "Green refineries and waste feedstock"
+   },
+   "tingkat": "jauh",
+   "sumber": [
+    "c14"
+   ]
+  }
+ ],
+ "keputusan": [
+  {
+   "keputusan": {
+    "id": "Terbitkan jadwal tambahan alokasi 2027 yang dikaitkan dengan pabrik siap",
+    "en": "Publish a 2027 allocation top-up schedule tied to ready plants"
+   },
+   "siapa": {
+    "id": "Menteri ESDM",
+    "en": "Energy minister"
+   },
+   "paling_lambat": {
+    "id": "Triwulan I 2027 (usulan)",
+    "en": "Q1 2027 (proposed)"
+   },
+   "bila_tertunda": {
+    "id": "Selisih sekitar 3 juta kl menetap sepanjang tahun",
+    "en": "The roughly 3 million kl gap lasts all year"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Sahkan pemicu penyesuaian kadar, pungutan, dan penyangga dana",
+    "en": "Adopt triggers for blend, levy and fund buffer"
+   },
+   "siapa": {
+    "id": "Komite Pengarah BPDP, Kemenkeu, Kemenko Perekonomian",
+    "en": "BPDP steering committee, finance and economy ministries"
+   },
+   "paling_lambat": {
+    "id": "Triwulan I 2027 (usulan)",
+    "en": "Q1 2027 (proposed)"
+   },
+   "bila_tertunda": {
+    "id": "Kekurangan dana baru terlihat saat harga minyak turun",
+    "en": "A shortfall only shows once oil falls"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Selaraskan Kepmen penahapan dengan Kepmen B50 dan pernyataan terbaru",
+    "en": "Align the phase-in decree with the B50 decree and newer statements"
+   },
+   "siapa": {
+    "id": "Menteri ESDM",
+    "en": "Energy minister"
+   },
+   "paling_lambat": {
+    "id": "Pertengahan 2027 (usulan)",
+    "en": "Mid 2027 (proposed)"
+   },
+   "bila_tertunda": {
+    "id": "Investor membaca dua jadwal yang berbeda",
+    "en": "Investors read two different schedules"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Tetapkan syarat keberlanjutan sebelum kadar di atas B50",
+    "en": "Set sustainability conditions before blends above B50"
+   },
+   "siapa": {
+    "id": "Presiden, ESDM, Kementan, KLH",
+    "en": "President, energy, agriculture and environment ministries"
+   },
+   "paling_lambat": {
+    "id": "Sebelum keputusan B60 atau B70",
+    "en": "Before any B60 or B70 decision"
+   },
+   "bila_tertunda": {
+    "id": "Kebun meluas dan klaim iklim melemah",
+    "en": "Plantations expand and climate claims weaken"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Putuskan masuknya dasar hukum harga bahan bakar nabati dalam RUU energi baru dan energi terbarukan",
+    "en": "Decide whether biofuel pricing law enters the new and renewable energy bill"
+   },
+   "siapa": {
+    "id": "DPR Komisi XII dan pemerintah, dengan masukan METI",
+    "en": "Parliament Commission XII and government, with METI input"
+   },
+   "paling_lambat": {
+    "id": "2027 (usulan)",
+    "en": "2027 (proposed)"
+   },
+   "bila_tertunda": {
+    "id": "Harga dan insentif tetap bergantung pada keputusan menteri",
+    "en": "Pricing and incentives stay dependent on ministerial decrees"
+   }
+  }
+ ],
+ "indikator": [
+  {
+   "nama": {
+    "id": "Penyaluran biodiesel",
+    "en": "Biodiesel delivered"
+   },
+   "satuan": {
+    "id": "juta kl per tahun",
+    "en": "million kl a year"
+   },
+   "dasar": 15.4,
+   "sasaran": 20,
+   "tahun_sasaran": 2027,
+   "sumber_data": {
+    "id": "ESDM; dasar 1 Januari sampai 9 Desember 2026",
+    "en": "Energy ministry; baseline 1 January to 9 December 2026"
+   }
+  },
+  {
+   "nama": {
+    "id": "Kapasitas FAME terpasang",
+    "en": "Installed FAME capacity"
+   },
+   "satuan": {
+    "id": "juta kl per tahun",
+    "en": "million kl a year"
+   },
+   "dasar": 22,
+   "sasaran": 23.5,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "APROBI dan ESDM",
+    "en": "APROBI and energy ministry"
+   }
+  },
+  {
+   "nama": {
+    "id": "Kadar terukur di titik serah",
+    "en": "Measured blend at delivery points"
+   },
+   "satuan": {
+    "id": "persen volume",
+    "en": "percent by volume"
+   },
+   "dasar": null,
+   "sasaran": 50,
+   "tahun_sasaran": 2027,
+   "sumber_data": {
+    "id": "Uji mutu ESDM",
+    "en": "Energy ministry quality tests"
+   }
+  },
+  {
+   "nama": {
+    "id": "Pemanfaatan limbah cair pabrik sawit",
+    "en": "Palm mill effluent use"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent"
+   },
+   "dasar": 15,
+   "sasaran": 30,
+   "tahun_sasaran": 2030,
+   "sumber_data": {
+    "id": "PASPI, BRIN; sasaran adalah usulan",
+    "en": "PASPI, BRIN; target is a proposal"
+   }
+  },
+  {
+   "nama": {
+    "id": "Penyangga dana sawit",
+    "en": "Palm fund buffer"
+   },
+   "satuan": {
+    "id": "Rp triliun",
+    "en": "Rp trillion"
+   },
+   "dasar": 40,
+   "sasaran": 40,
+   "tahun_sasaran": 2027,
+   "sumber_data": {
+    "id": "BPDP; sasaran menjaga tingkat yang disebut",
+    "en": "BPDP; target holds the cited level"
+   }
+  },
+  {
+   "nama": {
+    "id": "Pekebun bersertifikat ISPO",
+    "en": "ISPO certified smallholders"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent"
+   },
+   "dasar": null,
+   "sasaran": 100,
+   "tahun_sasaran": 2029,
+   "sumber_data": {
+    "id": "Kementerian Pertanian",
+    "en": "Agriculture ministry"
+   }
+  }
+ ],
+ "celah": [
+  {
+   "id": "Tidak ada rincian resmi biaya modal dan operasi pabrik FAME; porsi pos dan opex adalah asumsi.",
+   "en": "No official FAME plant cost breakdown; cost shares and opex are assumptions."
+  },
+  {
+   "id": "Jumlah pekerja per pabrik tidak bersumber.",
+   "en": "Jobs per plant are unsourced."
+  },
+  {
+   "id": "Belum ada faktor perubahan lahan tidak langsung dan tingkat diskonto sosial resmi untuk Indonesia.",
+   "en": "No Indonesian indirect land-use factor or official social discount rate."
+  },
+  {
+   "id": "Teks Kepmen 257.K dan 113.K serta arahan B70 tidak dibuka dari naskah resmi, hanya dari pemberitaan.",
+   "en": "Decrees 257.K and 113.K and the B70 direction were read from media, not official texts."
+  },
+  {
+   "id": "Laman UNFCCC tentang hasil COP31 tidak terbaca; gagalnya kesepakatan payung berdasar UN News (22 November 2026).",
+   "en": "The UNFCCC page on the COP31 outcome could not be read; the lack of an overarching deal is based on UN News (22 November 2026)."
+  },
+  {
+   "id": "USDA Biofuels Annual 2026 menolak akses dan tidak dipakai.",
+   "en": "The USDA Biofuels Annual 2026 refused access and was not used."
+  },
+  {
+   "id": "Kesiapan integrasi (0 sampai 4) dan tenggat keputusan adalah penilaian kajian ini.",
+   "en": "Readiness scores and decision deadlines are this study's judgement."
+  },
+  {
+   "id": "Angka penyangga dana sawit tidak searah: Menko Perekonomian menyebut lebih dari Rp40 triliun (23 Desember 2026), sedangkan proyeksi sisa anggaran badan pengelola dana akhir 2026 pada Agustus 2026 sebesar Rp18,45 triliun. Kajian memakai pernyataan terbaru.",
+   "en": "The palm fund buffer figures diverge: the coordinating minister cited over Rp40 trillion (23 December 2026), while the August 2026 projection of the fund's end-2026 balance was Rp18.45 trillion. This study uses the latest statement."
+  }
+ ],
+ "sumber": {
+  "c1": {
+   "judul": "Luncurkan Mandatori B50 (siaran pers 039.Pers/04/SJI/2026)",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-07-09",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/luncurkan-mandatori-b50-esdm-tegaskan-kesiapan-indonesia-perkuat-kedaulatan-energi"
+  },
+  "c2": {
+   "judul": "Policy is key for Cop 30 sustainable fuels pledge",
+   "penerbit": "Argus Media",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2769232-policy-is-key-for-cop-30-sustainable-fuels-pledge"
+  },
+  "c3": {
+   "judul": "COP30 Belem Sustainable Fuels Pledge",
+   "penerbit": "IEA",
+   "tahun": 2026,
+   "tanggal": "2026-09-30",
+   "url": "https://www.iea.org/reports/cop30-belem-sustainable-fuels-pledge"
+  },
+  "c4": {
+   "judul": "COP31 renews its focus on sustainable fuels",
+   "penerbit": "Eunews",
+   "tahun": 2026,
+   "tanggal": "2026-11-23",
+   "url": "https://www.eunews.it/en/2026/11/23/cop31-renews-its-focus-on-sustainable-fuels-progress-one-year-after-the-initiative-launched-by-italy-brazil-japan-and-india/"
+  },
+  "c5": {
+   "judul": "COP31 ends without climate pact as UN chief warns there is no ambiguity in the science",
+   "penerbit": "UN News",
+   "tahun": 2026,
+   "tanggal": "2026-11-22",
+   "url": "https://news.un.org/en/story/2026/11/1168855"
+  },
+  "c6": {
+   "judul": "Indonesia to increase biodiesel allocation in 2027",
+   "penerbit": "UkrAgroConsult",
+   "tahun": 2026,
+   "tanggal": "2026-12-14",
+   "url": "https://ukragroconsult.com/en/news/indonesia-to-increase-biodiesel-allocation-in-2027/"
+  },
+  "c7": {
+   "judul": "Pemerintah pastikan program B50 berlanjut pada 2027",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://nasional.kontan.co.id/news/pemerintah-pastikan-progam-b50-berlanjut-pada-2027-siapkan-dana-hingga-rp-40-triliun"
+  },
+  "c8": {
+   "judul": "Menuju B50, produksi biodiesel nasional masih kurang 2 juta kl",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-03-13",
+   "url": "https://money.kompas.com/read/2026/03/13/080000426/menuju-b50-produksi-biodiesel-nasional-masih-kurang-2-juta-kl"
+  },
+  "c9": {
+   "judul": "GAPKI proyeksikan produksi sawit 2027 turun 2 juta ton",
+   "penerbit": "GAPKI",
+   "tahun": 2026,
+   "tanggal": "2026-12-08",
+   "url": "https://gapki.id/news/2026/12/08/gapki-proyeksikan-produksi-sawit-2027-turun-2-juta-ton/"
+  },
+  "c10": {
+   "judul": "LPEM UI: insentif B50 bisa membengkak saat harga minyak turun",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-11-12",
+   "url": "https://katadata.co.id/berita/energi/6af5879dc6967/lpem-ui-insentif-biodiesel-b50-bisa-membengkak-saat-harga-minyak-turun"
+  },
+  "c11": {
+   "judul": "Directive (EU) 2015/1513, Annex: estimated indirect land-use change emissions",
+   "penerbit": "legislation.gov.uk",
+   "tahun": 2015,
+   "tanggal": null,
+   "url": "https://www.legislation.gov.uk/eudr/2015/1513/annex/II"
+  },
+  "c12": {
+   "judul": "Pemerintah kaji ulang B50, ekspor sawit dan beban subsidi jadi taruhan",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-11-13",
+   "url": "https://katadata.co.id/berita/energi/6af672fb051a7/pemerintah-kaji-ulang-b50-ekspor-sawit-dan-beban-subsidi-jadi-taruhan"
+  },
+  "c13": {
+   "judul": "Bahlil resmi terbitkan Kepmen soal B50 (Kepmen ESDM 257.K/EK.01/MEM.E/2026)",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-06-30",
+   "url": "https://industri.kontan.co.id/news/bahlil-resmi-terbitkan-kepmen-soal-b50-yang-berlaku-1-juli-begini-poin-pentingnya"
+  },
+  "c14": {
+   "judul": "Penahapan BBN (Kepmen ESDM 113.K/EK.05/MEM.E/2026)",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-04-13",
+   "url": "https://otomotif.kompas.com/read/2026/04/13/151219015/bahlil-resmi-terbitkan-aturan-bioetanol-biodiesel-ini-timelinenya"
+  },
+  "c15": {
+   "judul": "Pertamina siapkan infrastruktur blending hingga distribusi B50",
+   "penerbit": "Liputan6",
+   "tahun": 2026,
+   "tanggal": "2026-08-28",
+   "url": "https://www.liputan6.com/bisnis/read/8279776/b50-jadi-senjata-kurangi-impor-solar-pertamina-siapkan-infrastruktur-blending-hingga-distribusi"
+  },
+  "c16": {
+   "judul": "Pertamina minta tarif pengadaan FAME diseragamkan",
+   "penerbit": "Republika",
+   "tahun": 2026,
+   "tanggal": "2026-09-08",
+   "url": "https://ekonomi.republika.co.id/berita/tl1ify370/pertamina-minta-tarif-pengadaan-fame-diseragamkan"
+  },
+  "c17": {
+   "judul": "ISPO wajib bagi pekebun pada 2029 (Perpres 16/2025)",
+   "penerbit": "Palm Oil Magazine",
+   "tahun": 2025,
+   "tanggal": "2025-07-12",
+   "url": "https://www.palmoilmagazine.com/ispo/2025/07/12/ispo-mandatory-for-smallholders-by-2029-government-rolls-out-incentives"
+  },
+  "c18": {
+   "judul": "Realisasi PSR 2026 baru sekitar 18,13 persen",
+   "penerbit": "Sawit Indonesia (mengutip Kementan)",
+   "tahun": 2026,
+   "tanggal": "2026-05-20",
+   "url": "https://sawitindonesia.com/realisasi-program-psr-2026-baru-sekitar-1813-persen/"
+  },
+  "c19": {
+   "judul": "Peremajaan sawit rakyat jangkau 196.846 pekebun",
+   "penerbit": "Kontan (mengutip BPDP)",
+   "tahun": 2026,
+   "tanggal": "2026-10-30",
+   "url": "https://nasional.kontan.co.id/news/peremajaan-sawit-rakyat-jangkau-196846-pekebun-bpdp-kucurkan-dana-rp-1248-triliun"
+  },
+  "c20": {
+   "judul": "Pertamina NRE explores biodiesel facility with Agrinas",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-11-03",
+   "url": "https://rri.co.id/en/business/2867499/pertamina-nre-bidik-pabrik-biodiesel"
+  },
+  "c21": {
+   "judul": "Agrinas Palma reaktivasi pabrik biodiesel di Riau",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://katadata.co.id/berita/energi/6a4b77f2ebdad/agrinas-palma-reaktivasi-pabrik-biodiesel-di-riau-biayanya-disebut-murah"
+  },
+  "c22": {
+   "judul": "Indonesia has potential to use POME as clean energy source",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-08-18",
+   "url": "https://rri.co.id/en/technology/2661068/indonesia-has-potential-to-use-pome-as-clean-energy-source"
+  },
+  "c23": {
+   "judul": "Directive (EU) 2018/2001, Annex V (salinan terkonsolidasi)",
+   "penerbit": "Uni Eropa, disalin SEAI",
+   "tahun": 2022,
+   "tanggal": "2022-06-07",
+   "url": "https://seai.ie/sites/default/files/publications/RED-II-directive-ANNEX-V-RULES-FOR-CALCULATING-THE-GREENHOUSE-GAS-IMPACT-OF-BIOFUELS-BIOLIQUIDS-AND-THEIR-FOSSIL-FUEL-COMPARATORS.pdf"
+  },
+  "c24": {
+   "judul": "Indonesia plans to introduce mandatory B70 biodiesel blending by 2028",
+   "penerbit": "UkrAgroConsult",
+   "tahun": 2026,
+   "tanggal": "2026-12-19",
+   "url": "https://ukragroconsult.com/en/news/indonesia-plans-to-introduce-mandatory-b70-biodiesel-blending-by-2028/"
+  },
+  "c25": {
+   "judul": "Pemerintah tetapkan alokasi biodiesel 2026 sebesar 15,65 juta kl",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-12-22",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pemerintah-tetapkan-alokasi-biodiesel-tahun-2026-sebesar-1565-juta-kl"
+  },
+  "c26": {
+   "judul": "Siapa menguasai bisnis B50: 26 produsen biodiesel (mengutip data APROBI)",
+   "penerbit": "Zona Satu News",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.zonasatunews.com/siapa-menguasai-bisnis-b50-26-produsen-biodiesel-kuota-negara-dan-aliran-insentif-dana-sawit/"
+  },
+  "c27": {
+   "judul": "Call for Proposal Grant Riset BPDP 2026 (PENG-1/BPDP/2026)",
+   "penerbit": "BPDP, disalin LPPM Undip",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://lppm.undip.ac.id/wp-content/uploads/Pengumuman_Call_for_Proposal_Grant_Riset_BPDP_2026_260511_072958.pdf"
+  },
+  "c28": {
+   "judul": "Tingkatkan produktivitas industri sawit nasional, akselerasi PSR",
+   "penerbit": "Kementerian Koordinator Bidang Perekonomian",
+   "tahun": 2026,
+   "tanggal": "2026-08-21",
+   "url": "https://www.ekon.go.id/publikasi/detail/7060/tingkatkan-produktivitas-industri-sawit-nasional-menko-airlangga-tegaskan-akselerasi-psr-sebagai-strategi-transformasi-kebun-rakyat"
+  },
+  "c29": {
+   "judul": "Harga referensi dan pungutan ekspor CPO Desember 2026",
+   "penerbit": "Sawit Indonesia (mengutip Kemendag)",
+   "tahun": 2026,
+   "tanggal": "2026-12-01",
+   "url": "https://sawitindonesia.com/harga-referensi-cpo-desember-2026-turun-ke-usd951-18-per-mt-kemendag-tetapkan-bea-keluar-usd124-per-mt-dan-pungutan-ekspor-usd118-897-per-mt"
+  },
+  "c30": {
+   "judul": "Uji jalan B50 sektor otomotif tunjukkan hasil aman",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/uji-jalan-b50-sektor-otomotif-tunjukkan-hasil-aman"
+  },
+  "c31": {
+   "judul": "Mitsubishi Fuso ungkap hasil tes B50",
+   "penerbit": "JawaPos",
+   "tahun": 2026,
+   "tanggal": "2026-12-11",
+   "url": "https://www.jawapos.com/energi/2612110388/mitsubishi-fuso-ungkap-hasil-tes-b50-siapkan-cara-agar-konsumen-aman-dan-nyaman"
+  },
+  "c32": {
+   "judul": "E50 butuh 200 pabrik bioetanol (usulan METI)",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-11-29",
+   "url": "https://wartaekonomi.co.id/read651179/e50-butuh-200-pabrik-bioetanol-investasi-tembus-rp107-triliun"
+  },
+  "c33": {
+   "judul": "ESDM sebut perlu sembilan pabrik biodiesel tambahan untuk produksi B50",
+   "penerbit": "Republika",
+   "tahun": 2024,
+   "tanggal": "2024-11-07",
+   "url": "https://ekonomi.republika.co.id/berita/smkmq6370/esdm-sebut-perlu-sembilan-pabrik-biodiesel-tambahan-untuk-produksi-b50"
+  },
+  "c34": {
+   "judul": "HIP biodiesel Desember 2026 Rp14.043 per liter",
+   "penerbit": "Sawit Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-03",
+   "url": "https://sawitindonesia.com/kementerian-esdm-tetapkan-hip-biodiesel-desember-2026-turun-rp269-menjadi-rp14-043-per-liter-berlaku-efektif-mulai-1-desember"
+  },
+  "c35": {
+   "judul": "Fuel Properties Comparison",
+   "penerbit": "US DOE AFDC",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://afdc.energy.gov/fuels/properties"
+  },
+  "c36": {
+   "judul": "Argus Asia-Pacific Products, edisi 26-210",
+   "penerbit": "Argus Media",
+   "tahun": 2026,
+   "tanggal": "2026-11-02",
+   "url": "https://view.argusmedia.com/rs/584-BUW-606/images/Argus%20Asia-Pacific%20Products%20(2026-11-02).pdf"
+  },
+  "c37": {
+   "judul": "Guidelines for the Economic Analysis of Projects",
+   "penerbit": "Asian Development Bank",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://www.adb.org/sites/default/files/institutional-document/32256/economic-analysis-projects.pdf"
+  },
+  "c38": {
+   "judul": "Report on the Social Cost of Greenhouse Gases",
+   "penerbit": "US EPA",
+   "tahun": 2023,
+   "tanggal": null,
+   "url": "https://www.epa.gov/system/files/documents/2023-12/epa_scghg_2023_report_final.pdf"
+  },
+  "c39": {
+   "judul": "Pemprov Riau tetapkan UMP 2026 sebesar Rp3.780.495,85",
+   "penerbit": "JawaPos",
+   "tahun": 2025,
+   "tanggal": "2025-12-24",
+   "url": "https://www.jawapos.com/berita-daerah/2512240205/pemprov-riau-tetapkan-ump-2026-sebesar-rp-378049585"
+  },
+  "c40": {
+   "judul": "ESDM klaim B50 aman, keluhan pengguna masih disorot",
+   "penerbit": "Koran Jakarta",
+   "tahun": 2026,
+   "tanggal": "2026-09-09",
+   "url": "https://koran-jakarta.com/2026-09-09/esdm-klaim-b50-aman-setelah-uji-1000-jam-keluhan-pengguna-masih-jadi-sorotan"
+  },
+  "c41": {
+   "judul": "Potensi impor metanol meningkat dengan B50",
+   "penerbit": "Kontan",
+   "tahun": 2025,
+   "tanggal": "2025-11-13",
+   "url": "https://industri.kontan.co.id/news/potensi-impor-metanol-indonesia-bakal-meningkat-dengan-hadirnya-b50"
+  },
+  "c42": {
+   "judul": "RI bakal punya industri metanol 2027 di Bojonegoro",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-03-14",
+   "url": "https://www.cnbcindonesia.com/news/20250314153805-4-618733/ri-bakal-punya-industri-metanol-tahun-2027-di-bojonegoro"
+  },
+  "c43": {
+   "judul": "Ambisi Prabowo kebut biodiesel B70",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-12-01",
+   "url": "https://finance.detik.com/energi/d-8777217/ambisi-prabowo-kebut-biodiesel-b70"
+  },
+  "c44": {
+   "judul": "Produksi biodiesel Indonesia diproyeksikan 23 juta kl pada 2027",
+   "penerbit": "Sawit Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-20",
+   "url": "https://sawitindonesia.com/produksi-biodiesel-indonesia-diproyeksikan-23-juta-kl-pada-2027"
+  }
+ }
+}

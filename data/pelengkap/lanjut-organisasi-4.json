@@ -1,0 +1,245 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_0430061f85",
+   "isi": {
+    "tahun_berdiri": 1990
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.listrindo.com/uploads//investor/Fact_Sheet_2025.pdf"
+   }
+  },
+  {
+   "id": "en_338e1a0bef",
+   "isi": {
+    "tahun_berdiri": 1991
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Sutrakabel_Intimandiri_en_9291306.html"
+   }
+  },
+  {
+   "id": "en_485379cee4",
+   "isi": {
+    "lokasi": {
+     "kota": "Luxembourg (Luksemburg)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://opencorporates.com/companies/lu/B166278"
+   }
+  },
+  {
+   "id": "en_6c77ca5d7b",
+   "isi": {
+    "lokasi": {
+     "kota": "Labuan (Malaysia)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://cdn.shopify.com/s/files/1/2153/6027/files/Non-technical_summary_English_Final_Draft.pdf"
+   }
+  },
+  {
+   "id": "en_7ac3f73318",
+   "isi": {
+    "deskripsi": "Produsen baja nirkarat terpadu asal Tiongkok yang berkantor di kawasan industri Xiangshui, Kota Yancheng, Provinsi Jiangsu.",
+    "tahun_berdiri": 2010,
+    "lokasi": {
+     "kota": "Yancheng (Tiongkok)"
+    }
+   },
+   "sumber": {
+    "deskripsi": "https://news.metal.com/newscontent/101536262-smm-nickel-journey-to-jiangsu---the-sixth-station-jiangsu-delong-nickel-co-ltd",
+    "tahun_berdiri": "https://news.metal.com/newscontent/101536262-smm-nickel-journey-to-jiangsu---the-sixth-station-jiangsu-delong-nickel-co-ltd",
+    "lokasi": "https://news.metal.com/newscontent/101536262-smm-nickel-journey-to-jiangsu---the-sixth-station-jiangsu-delong-nickel-co-ltd"
+   }
+  },
+  {
+   "id": "en_a0c8d38387",
+   "isi": {
+    "lokasi": {
+     "kota": "London (Inggris)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.aoshearman.com/en/legal-notices"
+   }
+  },
+  {
+   "id": "en_a96c8b5e73",
+   "isi": {
+    "tahun_berdiri": 2015
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.thyssenkrupp-nucera.com/company/"
+   }
+  },
+  {
+   "id": "en_b4e8346115",
+   "isi": {
+    "tahun_berdiri": 2000
+   },
+   "sumber": {
+    "tahun_berdiri": "https://itm-power.com/about-us"
+   }
+  },
+  {
+   "id": "en_c7c1d80082",
+   "isi": {
+    "lokasi": {
+     "kota": "Columbus (Amerika Serikat)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.accelerazero.com/contact"
+   }
+  },
+  {
+   "id": "en_d6e5a3c083",
+   "isi": {
+    "lokasi": {
+     "kota": "Paris La Défense (Prancis)"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://www.suez.com/en/news/press-releases/suez-announces-relocation-headquarters-altiplano-modern-low-carbon-building-la-defense-paris"
+   }
+  },
+  {
+   "id": "en_eb7f03d22e",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://rspo.org/uploads/default/pnc/PT_RSI_RSPO_Public_Announcement_Bahasa.pdf"
+   }
+  },
+  {
+   "id": "in_26d40387ce",
+   "isi": {
+    "situs": "https://www.bgechina.cn/"
+   },
+   "sumber": {
+    "situs": "https://www.bgechina.cn/investor/index/16.html"
+   }
+  },
+  {
+   "id": "in_a402f0b258",
+   "isi": {
+    "situs": "https://www.myclimate.org/"
+   },
+   "sumber": {
+    "situs": "https://en.wikipedia.org/wiki/Myclimate"
+   }
+  },
+  {
+   "id": "in_e4268c317b",
+   "isi": {
+    "situs": "https://www.impsa.com/"
+   },
+   "sumber": {
+    "situs": "https://es.wikipedia.org/wiki/IMPSA"
+   }
+  },
+  {
+   "id": "kp_3bc8a40160",
+   "isi": {
+    "deskripsi": "Koperasi di Aceh Besar yang membangun dan mengelola pembangkit listrik tenaga mikrohidro 50 kW secara swadaya, penerima Penghargaan Energi 2013."
+   },
+   "sumber": {
+    "deskripsi": "https://migas.esdm.go.id/post/Menteri-ESDM-Anugerahkan-Penghargaan-Energi-ke-3-Tahun-2013"
+   }
+  },
+  {
+   "id": "l_3acae54910",
+   "isi": {
+    "tahun_berdiri": 1960
+   },
+   "sumber": {
+    "tahun_berdiri": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html"
+   }
+  },
+  {
+   "id": "l_737430a09d",
+   "isi": {
+    "tahun_berdiri": 2001
+   },
+   "sumber": {
+    "tahun_berdiri": "https://esdm.kaltimprov.go.id/sejarah-dinas-2"
+   }
+  },
+  {
+   "id": "p_43361f6762",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    }
+   },
+   "sumber": {
+    "lokasi": "https://aesi.or.id/anggota/pt-ace-energy-service/"
+   }
+  },
+  {
+   "id": "p_5909a63fb6",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://sesna.id/"
+   },
+   "sumber": {
+    "lokasi": "https://sesna.id/",
+    "situs": "https://aesi.or.id/anggota/pt-sumber-energi-surya-nusantara-sesna/"
+   }
+  },
+  {
+   "id": "p_6e68d013ec",
+   "isi": {
+    "tahun_berdiri": 1994
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.emis.com/php/company-profile/ID/Pt_Sukajadi_Sawit_Mekar_en_9304007.html"
+   }
+  },
+  {
+   "id": "p_7feef44518",
+   "isi": {
+    "lokasi": {
+     "kota": "Jakarta Selatan",
+     "provinsi": "DKI Jakarta"
+    },
+    "situs": "https://etramaenergi.com/"
+   },
+   "sumber": {
+    "lokasi": "https://aesi.or.id/anggota/pt-etrama-nusa-energi/",
+    "situs": "https://aesi.or.id/anggota/pt-etrama-nusa-energi/"
+   }
+  },
+  {
+   "id": "p_de8c288239",
+   "isi": {
+    "situs": "https://www.tianneng.com/"
+   },
+   "sumber": {
+    "situs": "https://aesi.or.id/anggota/pt-tianneng-power-indonesia/"
+   }
+  },
+  {
+   "id": "p_ef20787d46",
+   "isi": {
+    "tahun_berdiri": 2012
+   },
+   "sumber": {
+    "tahun_berdiri": "https://www.cbinsights.com/company/vena-energy"
+   }
+  }
+ ]
+}

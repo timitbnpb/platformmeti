@@ -1,0 +1,2136 @@
+{
+ "teknologi": [
+  {
+   "id": "owc",
+   "nama": {
+    "id": "Kolom air berosilasi (OWC)",
+    "en": "Oscillating water column (OWC)"
+   },
+   "jenis": "kolom-air-berosilasi",
+   "cara_kerja": {
+    "id": "1. Ombak masuk ke ruang beton atau baja yang terbuka di bawah air. 2. Muka air di dalam ruang naik turun. 3. Udara di atasnya terdorong dan terisap lewat lubang. 4. Turbin udara (misalnya turbin Wells) berputar searah. 5. Generator menghasilkan listrik.",
+    "en": "1. Waves enter a chamber open below the waterline. 2. The water inside rises and falls. 3. Air above is pushed and drawn through an opening. 4. An air turbine (such as a Wells turbine) spins one way. 5. A generator produces power."
+   },
+   "letak": "pemecah-gelombang",
+   "trl": 9,
+   "kapasitas_kw": [
+    30,
+    500
+   ],
+   "faktor_kapasitas": [
+    0.09,
+    0.11
+   ],
+   "kelebihan": {
+    "id": "Turbin dan generator tidak terendam, bisa menyatu dengan pemecah gelombang, dan paling lama terbukti tersambung jaringan (Mutriku sejak 2011).",
+    "en": "Turbine and generator stay out of the water, it can be built into breakwaters, and it has the longest grid record (Mutriku since 2011)."
+   },
+   "kekurangan": {
+    "id": "Keluaran nyata bisa rendah: Mutriku mengekspor 3,43 GWh sejak 2011, setara faktor kapasitas sekitar 9 persen (hitungan kami sampai akhir 2025). Struktur beton di pantai mahal dan bisa runtuh bila tidak dirawat (Pico 2018). Kajian terbit 2018 menghitung faktor kapasitas 11 persen untuk 2014 sampai 2016.",
+    "en": "Real output can be low: Mutriku exported 3.43 GWh since 2011, about a 9 percent capacity factor (our calculation to end 2025). Shore concrete is costly and can collapse without upkeep (Pico 2018). A study published in 2018 calculated an 11 percent capacity factor for 2014 to 2016."
+   },
+   "cocok_indonesia": {
+    "id": "Paling masuk akal ditumpangkan pada pemecah gelombang baru atau tanggul laut di pantai selatan Jawa, barat Sumatra, dan pulau kecil. Prototipe Baron 2004 memakai cara ini.",
+    "en": "Most sensible when added to new breakwaters or sea walls on south Java, west Sumatra and small islands. The 2004 Baron prototype used this type."
+   },
+   "sumber_ids": [
+    "tp-oes2025",
+    "tp-mutriku",
+    "tp-pico",
+    "tp-brinbook",
+    "tp-owcblog",
+    "tp-mutrikuw"
+   ],
+   "tingkat_bukti": "kajian"
+  },
+  {
+   "id": "pelampung",
+   "nama": {
+    "id": "Pelampung titik lepas pantai",
+    "en": "Offshore point absorber"
+   },
+   "jenis": "pelampung-titik",
+   "cara_kerja": {
+    "id": "1. Pelampung mengapung di permukaan. 2. Ombak mengangkat dan menurunkannya. 3. Gerak terhadap jangkar atau dasar laut menekan sistem hidraulik atau generator linier. 4. Kabel bawah laut membawa listrik ke darat.",
+    "en": "1. A buoy floats on the surface. 2. Waves lift and drop it. 3. Motion against a mooring or the seabed drives hydraulics or a linear generator. 4. A subsea cable brings power ashore."
+   },
+   "letak": "lepas-pantai",
+   "trl": 7,
+   "kapasitas_kw": [
+    30,
+    300
+   ],
+   "faktor_kapasitas": null,
+   "kelebihan": {
+    "id": "Modul kecil, bisa dirakit jadi ladang. CorPower C4 bertahan dalam gelombang tunggal tertinggi 20,45 meter pada Desember 2026 (klaim perusahaan).",
+    "en": "Small modules that can be arrayed. CorPower C4 survived a 20.45 m maximum wave in December 2026 (company claim)."
+   },
+   "kekurangan": {
+    "id": "Perlu jangkar, kabel, dan kapal perawatan. Ladang Sotenäs Swedia tidak jadi diperluas dari sekitar 1 MW.",
+    "en": "Needs moorings, cables and service vessels. The Swedish Sotenäs farm was never expanded beyond about 1 MW."
+   },
+   "cocok_indonesia": {
+    "id": "Cocok untuk perairan ber-alun panjang di selatan Jawa dan barat Sumatra bila ada pelabuhan dan jaringan dekat; belum ada uji ukuran penuh yang ditemukan di Indonesia.",
+    "en": "Suits swell-exposed south Java and west Sumatra where a port and grid are near; no full-scale Indonesian trial was found."
+   },
+   "sumber_ids": [
+    "tp-corpstorm",
+    "tp-corpproj",
+    "tp-sotenas",
+    "tp-brinbook",
+    "tp-corpc4"
+   ],
+   "tingkat_bukti": "asumsi"
+  },
+  {
+   "id": "pelampung-pemecah",
+   "nama": {
+    "id": "Pelampung berlengan di dinding pemecah gelombang",
+    "en": "Floaters on breakwater walls"
+   },
+   "jenis": "pelampung-titik",
+   "cara_kerja": {
+    "id": "1. Pelampung berlengan dipasang pada dinding dermaga atau pemecah gelombang. 2. Ombak menggerakkan lengan naik turun. 3. Silinder hidraulik menekan cairan. 4. Motor hidraulik dan generator di darat menghasilkan listrik.",
+    "en": "1. Hinged floaters are fixed to a pier or breakwater wall. 2. Waves move the arms up and down. 3. Hydraulic cylinders pressurise fluid. 4. An onshore hydraulic motor and generator produce power."
+   },
+   "letak": "pemecah-gelombang",
+   "trl": 7,
+   "kapasitas_kw": [
+    100,
+    1000
+   ],
+   "faktor_kapasitas": null,
+   "kelebihan": {
+    "id": "Mesin utama di darat sehingga mudah dirawat; unit Jaffa dilaporkan tanpa henti sejak awal 2025 (klaim perusahaan).",
+    "en": "Main machinery is onshore and easy to service; the Jaffa unit reported no downtime since early 2025 (company claim)."
+   },
+   "kekurangan": {
+    "id": "Data produksi berasal dari perusahaan; proyek 1 MW di Porto belum terpasang.",
+    "en": "Output data come from the company; the 1 MW Porto project is not yet installed."
+   },
+   "cocok_indonesia": {
+    "id": "Cocok untuk pelabuhan perikanan dan dermaga dengan ombak sedang; perlu cek pasang surut dan badai setempat.",
+    "en": "Fits fishing harbours and piers with moderate waves; local tides and storms need checking."
+   },
+   "sumber_ids": [
+    "tp-ewpjaffa",
+    "tp-ewph1",
+    "tp-oes2025"
+   ],
+   "tingkat_bukti": "asumsi"
+  },
+  {
+   "id": "atenuator",
+   "nama": {
+    "id": "Atenuator (ular laut)",
+    "en": "Attenuator"
+   },
+   "jenis": "atenuator",
+   "cara_kerja": {
+    "id": "1. Deretan silinder apung dipasang searah datangnya ombak. 2. Ombak membuat sambungan antar silinder menekuk. 3. Gerak sambungan memompa cairan hidraulik. 4. Generator di dalam badan menghasilkan listrik yang dikirim lewat kabel.",
+    "en": "1. Linked floating cylinders lie head-on to the waves. 2. Waves bend the joints. 3. Joint motion pumps hydraulic fluid. 4. Onboard generators send power through a cable."
+   },
+   "letak": "lepas-pantai",
+   "trl": 7,
+   "kapasitas_kw": [
+    750,
+    750
+   ],
+   "faktor_kapasitas": null,
+   "kelebihan": {
+    "id": "Pelamis menjadi mesin gelombang lepas pantai pertama yang memasok jaringan (2004).",
+    "en": "Pelamis was the first offshore wave machine to feed a grid (2004)."
+   },
+   "kekurangan": {
+    "id": "Ladang Aguçadoura hanya berjalan sekitar dua bulan pada 2008 dan perusahaannya masuk administrasi pada 2014.",
+    "en": "The Aguçadoura farm ran only about two months in 2008 and the company entered administration in 2014."
+   },
+   "cocok_indonesia": {
+    "id": "Tidak disarankan sebagai langkah awal: badan besar, perawatan lepas pantai, dan tidak ada pengembang aktif yang ditemukan untuk ukuran ini.",
+    "en": "Not a first step: large hulls, offshore servicing and no active developer of this size was found."
+   },
+   "sumber_ids": [
+    "tp-pelamis",
+    "tp-aguc"
+   ],
+   "tingkat_bukti": "asumsi"
+  },
+  {
+   "id": "limpasan",
+   "nama": {
+    "id": "Terminator limpasan",
+    "en": "Overtopping terminator"
+   },
+   "jenis": "terminator-limpasan",
+   "cara_kerja": {
+    "id": "1. Ombak naik melewati lereng ramp. 2. Air tertampung di bak yang lebih tinggi dari muka laut. 3. Air turun kembali melalui turbin air bertekanan rendah. 4. Generator menghasilkan listrik.",
+    "en": "1. Waves run up a ramp. 2. Water is held in a reservoir above sea level. 3. It drains back through a low-head turbine. 4. A generator produces power."
+   },
+   "letak": "dekat-pantai",
+   "trl": 5,
+   "kapasitas_kw": [
+    20,
+    20
+   ],
+   "faktor_kapasitas": null,
+   "kelebihan": {
+    "id": "Memakai turbin air yang sudah dikenal; prototipe Wave Dragon skala 1:4,5 pernah tersambung jaringan di Denmark sejak 2003.",
+    "en": "Uses familiar water turbines; a 1:4.5 Wave Dragon prototype was grid-connected in Denmark from 2003."
+   },
+   "kekurangan": {
+    "id": "Prototipe berdaya 20 kW dibongkar pada 2011 dan unit ukuran penuh tidak pernah dibangun.",
+    "en": "The 20 kW prototype was scrapped in 2011 and a full-size unit was never built."
+   },
+   "cocok_indonesia": {
+    "id": "Secara prinsip bisa digabung dengan tanggul laut, tetapi tinggi ombak Indonesia yang umumnya sedang membuat tinggi jatuh air kecil (asumsi).",
+    "en": "Could in principle be combined with sea walls, but moderate Indonesian waves would give a small head (assumption)."
+   },
+   "sumber_ids": [
+    "tp-wdragon",
+    "tp-brinwec"
+   ],
+   "tingkat_bukti": "asumsi"
+  },
+  {
+   "id": "sirip",
+   "nama": {
+    "id": "Sirip berosilasi (flap)",
+    "en": "Oscillating wave surge flap"
+   },
+   "jenis": "sirip-berosilasi",
+   "cara_kerja": {
+    "id": "1. Daun sirip apung berengsel di dasar perairan dangkal. 2. Dorongan ombak mengayunnya maju mundur. 3. Piston memompa air bertekanan ke darat. 4. Turbin air di darat memutar generator.",
+    "en": "1. A buoyant flap is hinged near the seabed in shallow water. 2. Wave surge swings it. 3. Pistons pump pressurised water ashore. 4. An onshore hydro turbine drives a generator."
+   },
+   "letak": "dekat-pantai",
+   "trl": 7,
+   "kapasitas_kw": [
+    315,
+    800
+   ],
+   "faktor_kapasitas": null,
+   "kelebihan": {
+    "id": "Turbin dan generator berada di darat; Oyster tersambung jaringan di Orkney sejak 2009.",
+    "en": "Turbine and generator sit onshore; Oyster was grid-connected in Orkney from 2009."
+   },
+   "kekurangan": {
+    "id": "Program uji berakhir 2015 karena perusahaan tidak mendapat investor.",
+    "en": "The test programme ended in 2015 when the company found no investors."
+   },
+   "cocok_indonesia": {
+    "id": "Butuh dasar keras pada kedalaman sekitar 10 sampai 12 meter; perlu survei karang dan dasar laut sebelum dipertimbangkan.",
+    "en": "Needs firm seabed at about 10 to 12 m depth; reef and seabed surveys come first."
+   },
+   "sumber_ids": [
+    "tp-oyster"
+   ],
+   "tingkat_bukti": "asumsi"
+  },
+  {
+   "id": "massa-bandul",
+   "nama": {
+    "id": "Massa berputar atau bandul di dalam lambung",
+    "en": "Internal rotating mass or pendulum"
+   },
+   "jenis": "lain",
+   "cara_kerja": {
+    "id": "1. Lambung atau ponton tertutup diguncang ombak. 2. Massa eksentrik atau bandul di dalamnya berayun atau berputar. 3. Gir searah meneruskan putaran. 4. Generator di dalam lambung menghasilkan listrik.",
+    "en": "1. A sealed hull or pontoon is rocked by waves. 2. An eccentric mass or pendulum inside swings or rotates. 3. One-way gears pass on the rotation. 4. An onboard generator produces power."
+   },
+   "letak": "dekat-pantai",
+   "trl": 5,
+   "kapasitas_kw": [
+    500,
+    1000
+   ],
+   "faktor_kapasitas": null,
+   "kelebihan": {
+    "id": "Bagian bergerak tidak menyentuh air laut. Ini cara yang dipakai penemu Indonesia Zamrisyaf.",
+    "en": "Moving parts do not touch seawater. Indonesian inventor Zamrisyaf used this approach."
+   },
+   "kekurangan": {
+    "id": "Dua unit ukuran penuh Wello berakhir dengan masalah, satu tenggelam pada 2019, dan perusahaannya bangkrut pada 2023.",
+    "en": "Both full-size Wello units ran into trouble, one sank in 2019, and the company went bankrupt in 2023."
+   },
+   "cocok_indonesia": {
+    "id": "Bengkel kapal lokal bisa membuat ponton, tetapi daya terukur versi Indonesia belum ditemukan.",
+    "en": "Local shipyards could build the pontoon, but no measured output of the Indonesian version was found."
+   },
+   "sumber_ids": [
+    "tp-wellowiki",
+    "tp-penguinsink",
+    "tp-validnews"
+   ],
+   "tingkat_bukti": "asumsi"
+  }
+ ],
+ "dunia": [
+  {
+   "id": "mutriku",
+   "nama": "Mutriku Breakwater Wave Plant",
+   "negara": {
+    "id": "Spanyol",
+    "en": "Spain"
+   },
+   "iso2": "ES",
+   "lat": 43.312,
+   "lng": -2.378,
+   "teknologi": "owc",
+   "mw": 0.296,
+   "tahun_mulai": 2011,
+   "tahun_berhenti": null,
+   "status": "beroperasi",
+   "pelajaran": {
+    "id": "16 ruang udara dengan turbin 18,5 kW di dalam pemecah gelombang; ekspor kumulatif 3,43 GWh sampai 2025. Kini juga jadi tempat uji turbin baru.",
+    "en": "16 chambers with 18.5 kW turbines inside a breakwater; 3.43 GWh cumulative export to 2025. It now also tests new turbines."
+   },
+   "sumber_ids": [
+    "tp-mutriku",
+    "tp-oes2025",
+    "tp-mutrikuw"
+   ]
+  },
+  {
+   "id": "pico",
+   "nama": "Pico OWC, Azores",
+   "negara": {
+    "id": "Portugal",
+    "en": "Portugal"
+   },
+   "iso2": "PT",
+   "lat": 38.5571,
+   "lng": -28.4459,
+   "teknologi": "owc",
+   "mw": 0.4,
+   "tahun_mulai": 1999,
+   "tahun_berhenti": 2018,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Banjir ruang mesin, turbin rusak, desain penyangga kurang tepat, dan dana perbaikan tipis. Sebagian struktur runtuh April 2018. Anggarkan perawatan struktur sejak awal.",
+    "en": "Flooding, turbine faults, poor support design and thin repair funds. Part of the structure collapsed in April 2018. Budget structural upkeep from the start."
+   },
+   "sumber_ids": [
+    "tp-pico"
+   ]
+  },
+  {
+   "id": "limpet",
+   "nama": "Islay LIMPET",
+   "negara": {
+    "id": "Britania Raya",
+    "en": "United Kingdom"
+   },
+   "iso2": "GB",
+   "lat": 55.69,
+   "lng": -6.522,
+   "teknologi": "owc",
+   "mw": 0.25,
+   "tahun_mulai": 2000,
+   "tahun_berhenti": 2011,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Daya terpasang diturunkan dari 500 ke 250 kW; alasannya tidak dijelaskan pada laman yang dibaca. Sebaiknya ukuran mesin dicocokkan dengan ombak di lokasi (saran kami).",
+    "en": "Rated power was cut from 500 to 250 kW; the page we read gives no reason. Match machine size to the waves at the site (our suggestion)."
+   },
+   "sumber_ids": [
+    "tp-limpet"
+   ]
+  },
+  {
+   "id": "vizhinjam",
+   "nama": "Vizhinjam OWC",
+   "negara": {
+    "id": "India",
+    "en": "India"
+   },
+   "iso2": "IN",
+   "lat": 8.379,
+   "lng": 76.991,
+   "teknologi": "owc",
+   "mw": 0.15,
+   "tahun_mulai": 1991,
+   "tahun_berhenti": 2011,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Keluaran sangat musiman; dipakai menguji berbagai turbin. Tahun berhenti berbeda antar sumber (setelah 1997 atau 2011).",
+    "en": "Output was strongly seasonal; used to test turbines. Sources differ on the end date (after 1997 or 2011)."
+   },
+   "sumber_ids": [
+    "tp-vizh",
+    "tp-indiawave"
+   ]
+  },
+  {
+   "id": "port-kembla",
+   "nama": "Oceanlinx Port Kembla",
+   "negara": {
+    "id": "Australia",
+    "en": "Australia"
+   },
+   "iso2": "AU",
+   "lat": -34.476,
+   "lng": 150.9,
+   "teknologi": "owc",
+   "mw": null,
+   "tahun_mulai": 2005,
+   "tahun_berhenti": 2010,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Prototipe pertama memasok jaringan sejak Oktober 2005 dan dibongkar 2009. Prototipe apung 2,5 MW tahun 2010 lepas dari tambatan lalu tenggelam; perusahaan masuk kurator 2014.",
+    "en": "The first prototype fed the grid from October 2005 and was decommissioned in 2009. A 2.5 MW floating prototype broke from its moorings in 2010 and sank; the company entered receivership in 2014."
+   },
+   "sumber_ids": [
+    "tp-oceanlinx"
+   ]
+  },
+  {
+   "id": "pelamis-agucadoura",
+   "nama": "Pelamis, Aguçadoura Wave Farm",
+   "negara": {
+    "id": "Portugal",
+    "en": "Portugal"
+   },
+   "iso2": "PT",
+   "lat": 41.4325,
+   "lng": -8.8425,
+   "teknologi": "atenuator",
+   "mw": 2.25,
+   "tahun_mulai": 2008,
+   "tahun_berhenti": 2008,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Ditarik dua bulan setelah diresmikan karena gangguan teknis pada bantalan, lalu tidak dipasang lagi saat pemilik proyek kesulitan keuangan.",
+    "en": "Towed in two months after opening over a bearing fault, then never redeployed as the project owner ran into financial trouble."
+   },
+   "sumber_ids": [
+    "tp-aguc",
+    "tp-pelamis"
+   ]
+  },
+  {
+   "id": "oyster",
+   "nama": "Aquamarine Oyster, EMEC",
+   "negara": {
+    "id": "Britania Raya",
+    "en": "United Kingdom"
+   },
+   "iso2": "GB",
+   "lat": 58.972,
+   "lng": -3.35,
+   "teknologi": "sirip",
+   "mw": 0.315,
+   "tahun_mulai": 2009,
+   "tahun_berhenti": 2015,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Mesin tersambung jaringan, tetapi perusahaan berhenti berdagang karena tidak ada investor lanjutan.",
+    "en": "Grid-connected, but the company ceased trading for lack of follow-on investors."
+   },
+   "sumber_ids": [
+    "tp-oyster"
+   ]
+  },
+  {
+   "id": "penguin",
+   "nama": "Wello Penguin, EMEC",
+   "negara": {
+    "id": "Britania Raya",
+    "en": "United Kingdom"
+   },
+   "iso2": "GB",
+   "lat": 58.969,
+   "lng": -3.363,
+   "teknologi": "massa-bandul",
+   "mw": null,
+   "tahun_mulai": 2012,
+   "tahun_berhenti": 2019,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Bertahan dua tahun menerus pada penempatan terakhir lalu tenggelam (Maret 2019); Wello bangkrut 2023. Daya pengenal berbeda antar sumber, 0,5 sampai 1 MW.",
+    "en": "Lasted two continuous years in its last deployment, then sank (March 2019); Wello went bankrupt in 2023. Rated power differs by source, 0.5 to 1 MW."
+   },
+   "sumber_ids": [
+    "tp-wellowiki",
+    "tp-penguinsink"
+   ]
+  },
+  {
+   "id": "wavedragon",
+   "nama": "Wave Dragon, Nissum Bredning",
+   "negara": {
+    "id": "Denmark",
+    "en": "Denmark"
+   },
+   "iso2": "DK",
+   "lat": 56.6,
+   "lng": 8.3,
+   "teknologi": "limpasan",
+   "mw": 0.02,
+   "tahun_mulai": 2003,
+   "tahun_berhenti": 2010,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Tambat putus saat badai 2005 dan uji 2010 terhenti karena es hanyut; rencana skala penuh tidak terwujud.",
+    "en": "Moorings broke in a 2005 storm and 2010 testing was stopped by drifting ice; the full-scale plan never happened."
+   },
+   "sumber_ids": [
+    "tp-wdragon"
+   ]
+  },
+  {
+   "id": "sotenas",
+   "nama": "Sotenäs (Seabased dan Fortum)",
+   "negara": {
+    "id": "Swedia",
+    "en": "Sweden"
+   },
+   "iso2": "SE",
+   "lat": 58.37,
+   "lng": 11.25,
+   "teknologi": "pelampung",
+   "mw": 1.0,
+   "tahun_mulai": 2015,
+   "tahun_berhenti": 2016,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Empat unit pertama tersambung Desember 2015, lalu total 36 unit (hampir 1 MW) dari rencana 10 MW. Tidak beroperasi 2016 sampai 2020; perluasan dibatalkan 2017.",
+    "en": "The first four units were connected in December 2015, later 36 units (nearly 1 MW) of a planned 10 MW. Not operating from 2016 to 2020; expansion cancelled in 2017."
+   },
+   "sumber_ids": [
+    "tp-sotenas"
+   ]
+  },
+  {
+   "id": "albany",
+   "nama": "Carnegie CETO Albany",
+   "negara": {
+    "id": "Australia",
+    "en": "Australia"
+   },
+   "iso2": "AU",
+   "lat": -35.03,
+   "lng": 117.88,
+   "teknologi": "pelampung",
+   "mw": null,
+   "tahun_mulai": 2017,
+   "tahun_berhenti": 2019,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Kontrak pemerintah Australia Barat diakhiri sebelum ladang dibangun karena keuangan pengembang. Periksa kekuatan keuangan mitra sebelum memberi dana publik.",
+    "en": "The Western Australia contract ended before the farm was built because of developer finances. Check partner finances before public funding."
+   },
+   "sumber_ids": [
+    "tp-carnegie"
+   ]
+  },
+  {
+   "id": "king-island",
+   "nama": "Wave Swell UniWave200, King Island",
+   "negara": {
+    "id": "Australia",
+    "en": "Australia"
+   },
+   "iso2": "AU",
+   "lat": -40.05,
+   "lng": 144.05,
+   "teknologi": "owc",
+   "mw": 0.2,
+   "tahun_mulai": 2021,
+   "tahun_berhenti": 2023,
+   "status": "berhenti",
+   "pelajaran": {
+    "id": "Demonstrasi terencana: memasok jaringan sejak Juni 2021, melampaui umur proyek 12 bulan, lalu diangkat Maret 2023. Ini uji yang selesai, bukan kegagalan.",
+    "en": "A planned demonstration: fed the grid from June 2021, exceeded its 12 month life and was removed in March 2023. A completed trial, not a failure."
+   },
+   "sumber_ids": [
+    "tp-wse",
+    "tp-arena"
+   ]
+  },
+  {
+   "id": "corpower-c4",
+   "nama": "CorPower C4, Aguçadoura",
+   "negara": {
+    "id": "Portugal",
+    "en": "Portugal"
+   },
+   "iso2": "PT",
+   "lat": 41.43,
+   "lng": -8.86,
+   "teknologi": "pelampung",
+   "mw": 0.3,
+   "tahun_mulai": 2023,
+   "tahun_berhenti": null,
+   "status": "uji-coba",
+   "pelajaran": {
+    "id": "Diturunkan Agustus 2023, sudah mengekspor listrik ke jaringan, dan bertahan badai. Daya pengenal 300 kW; 600 kW adalah puncak yang pernah dicapai, bukan daya rata-rata. Ladang VianaWave 10 MW masih rencana.",
+    "en": "Deployed in August 2023, it has exported power to the grid and survived storms. Rated 300 kW; 600 kW is the demonstrated peak, not average output. The 10 MW VianaWave farm is still a plan."
+   },
+   "sumber_ids": [
+    "tp-corpproj",
+    "tp-corpstorm",
+    "tp-oes2025",
+    "tp-corpc4",
+    "tp-corpbt"
+   ]
+  },
+  {
+   "id": "ewp-jaffa",
+   "nama": "Eco Wave Power, Pelabuhan Jaffa",
+   "negara": {
+    "id": "Israel",
+    "en": "Israel"
+   },
+   "iso2": "IL",
+   "lat": 32.054,
+   "lng": 34.749,
+   "teknologi": "pelampung-pemecah",
+   "mw": 0.1,
+   "tahun_mulai": 2023,
+   "tahun_berhenti": null,
+   "status": "beroperasi",
+   "pelajaran": {
+    "id": "Stasiun 100 kW tersambung jaringan sejak Agustus 2023 dengan kontrak jual beli listrik; menumpang struktur pelabuhan yang ada.",
+    "en": "A 100 kW station, grid-connected since August 2023 under a power purchase agreement, mounted on the existing port structure."
+   },
+   "sumber_ids": [
+    "tp-ewpjaffa",
+    "tp-ewph1",
+    "tp-ewpteth"
+   ]
+  },
+  {
+   "id": "ewp-porto",
+   "nama": "Eco Wave Power, Porto",
+   "negara": {
+    "id": "Portugal",
+    "en": "Portugal"
+   },
+   "iso2": "PT",
+   "lat": 41.15,
+   "lng": -8.68,
+   "teknologi": "pelampung-pemecah",
+   "mw": 1.0,
+   "tahun_mulai": null,
+   "tahun_berhenti": null,
+   "status": "rencana",
+   "pelajaran": {
+    "id": "Tahap pertama 1 MW dari konsesi 20 MW; masih menunggu pekerjaan pemecah gelombang.",
+    "en": "First 1 MW phase of a 20 MW concession; still waiting on breakwater works."
+   },
+   "sumber_ids": [
+    "tp-oes2025",
+    "tp-ewph1"
+   ]
+  },
+  {
+   "id": "yongsoo",
+   "nama": "Yongsoo OWC, KRISO-WETS Jeju",
+   "negara": {
+    "id": "Korea Selatan",
+    "en": "South Korea"
+   },
+   "iso2": "KR",
+   "lat": 33.33,
+   "lng": 126.16,
+   "teknologi": "owc",
+   "mw": 0.5,
+   "tahun_mulai": 2016,
+   "tahun_berhenti": null,
+   "status": "uji-coba",
+   "pelajaran": {
+    "id": "Satu struktur dipakai berlapis: pembangkit, gardu untuk tempat uji lain, dan sejak akhir 2024 produksi hidrogen percobaan.",
+    "en": "One structure serves several uses: generator, substation for other test berths, and since late 2024 trial hydrogen production."
+   },
+   "sumber_ids": [
+    "tp-yongsoo",
+    "tp-oes2025"
+   ]
+  },
+  {
+   "id": "mookri",
+   "nama": "OWC Mook-ri, Pulau Chuja",
+   "negara": {
+    "id": "Korea Selatan",
+    "en": "South Korea"
+   },
+   "iso2": "KR",
+   "lat": 33.95,
+   "lng": 126.32,
+   "teknologi": "owc",
+   "mw": 0.03,
+   "tahun_mulai": null,
+   "tahun_berhenti": null,
+   "status": "uji-coba",
+   "pelajaran": {
+    "id": "Ruang OWC pracetak dipasang di lereng pemecah gelombang setelah tetrapod diangkat, lalu masuk jaringan mikro dengan baterai. Contoh terdekat untuk pelabuhan pulau kecil.",
+    "en": "Precast OWC chamber placed on a breakwater slope after removing tetrapods, feeding a microgrid with storage. The closest model for small island ports."
+   },
+   "sumber_ids": [
+    "tp-oes2025"
+   ]
+  },
+  {
+   "id": "emec",
+   "nama": "European Marine Energy Centre, Orkney (pusat uji)",
+   "negara": {
+    "id": "Britania Raya",
+    "en": "United Kingdom"
+   },
+   "iso2": "GB",
+   "lat": 58.969,
+   "lng": -3.363,
+   "teknologi": "pusat-uji",
+   "mw": null,
+   "tahun_mulai": 2004,
+   "tahun_berhenti": null,
+   "status": "beroperasi",
+   "pelajaran": {
+    "id": "Tempat uji berizin dan tersambung jaringan; Pelamis, Oyster, dan Penguin diuji di sini. Tahun mulai di sini berarti uji gelombang pertama yang kami temukan.",
+    "en": "Pre-consented grid-connected test berths; Pelamis, Oyster and Penguin were tested here. Start year means the first wave test we found."
+   },
+   "sumber_ids": [
+    "tp-emec",
+    "tp-pelamis"
+   ]
+  },
+  {
+   "id": "pacwave",
+   "nama": "PacWave South, Oregon (pusat uji)",
+   "negara": {
+    "id": "Amerika Serikat",
+    "en": "United States"
+   },
+   "iso2": "US",
+   "lat": 44.6,
+   "lng": -124.2,
+   "teknologi": "pusat-uji",
+   "mw": null,
+   "tahun_mulai": 2026,
+   "tahun_berhenti": null,
+   "status": "uji-coba",
+   "pelajaran": {
+    "id": "Lokasi uji dibuka Agustus 2026 setelah perizinan panjang, tetapi belum ada perangkat gelombang karena pendanaan pengembang tertunda.",
+    "en": "Opened in August 2026 after long permitting, but no wave devices yet because developer funding is delayed."
+   },
+   "sumber_ids": [
+    "tp-pacwave"
+   ]
+  }
+ ],
+ "indonesia": [
+  {
+   "id": "baron-2004",
+   "nama": {
+    "id": "OWC Baron dinding tegak",
+    "en": "Baron vertical-wall OWC"
+   },
+   "lokasi": {
+    "id": "Pantai Parang Racuk, Baron, Gunungkidul",
+    "en": "Parang Racuk beach, Baron, Gunungkidul"
+   },
+   "prov": "34",
+   "lat": -8.13,
+   "lng": 110.55,
+   "jenis": "gelombang",
+   "kapasitas_kw": null,
+   "tahun": 2004,
+   "pelaku": [
+    "BPPT"
+   ],
+   "org_id": [
+    "l_973f60de15"
+   ],
+   "status": "berhenti",
+   "hasil": {
+    "id": "Ruang 3 x 3 m; efisiensi uji operasional dilaporkan 11 persen. Riset berakhir 2006 karena perubahan kebijakan atau prioritas.",
+    "en": "3 x 3 m chamber; operational test efficiency reported as 11 percent. The research ended in 2006 due to changed policy or priorities."
+   },
+   "sumber_ids": [
+    "tp-owcblog",
+    "tp-brinbook",
+    "tp-validnews"
+   ]
+  },
+  {
+   "id": "baron-2006",
+   "nama": {
+    "id": "OWC Baron tipe Limpet",
+    "en": "Baron Limpet-type OWC"
+   },
+   "lokasi": {
+    "id": "Pantai Parang Racuk, Baron, Gunungkidul",
+    "en": "Parang Racuk beach, Baron, Gunungkidul"
+   },
+   "prov": "34",
+   "lat": -8.13,
+   "lng": 110.55,
+   "jenis": "gelombang",
+   "kapasitas_kw": null,
+   "tahun": 2006,
+   "pelaku": [
+    "BPPT"
+   ],
+   "org_id": [
+    "l_973f60de15"
+   ],
+   "status": "berhenti",
+   "hasil": {
+    "id": "Unit kedua di samping prototipe 2004. Daya terukur tidak ditemukan; seorang peneliti menyebut kedua prototipe 1 kW per meter.",
+    "en": "A second unit beside the 2004 one. No measured power found; a researcher cites 1 kW per metre for both."
+   },
+   "sumber_ids": [
+    "tp-owcblog",
+    "tp-brinbook",
+    "tp-validnews"
+   ]
+  },
+  {
+   "id": "bandul-padang",
+   "nama": {
+    "id": "PLTGL sistem bandulan (PLTGL-SB)",
+    "en": "Pendulum wave generator (PLTGL-SB)"
+   },
+   "lokasi": {
+    "id": "Pantai di Kota Padang (Ujuang Batu, Muara Penjalinan)",
+    "en": "Padang city coast (Ujuang Batu, Muara Penjalinan)"
+   },
+   "prov": "13",
+   "lat": -0.9,
+   "lng": 100.33,
+   "jenis": "gelombang",
+   "kapasitas_kw": null,
+   "tahun": 2002,
+   "pelaku": [
+    "Zamrisyaf"
+   ],
+   "org_id": [],
+   "status": "uji-coba",
+   "hasil": {
+    "id": "Tongkang minimal 12 m dengan empat bandul; percobaan sejak 2002. Daya terukur tidak ditemukan; penemu mengklaim sedikitnya 20 kW per tongkang. Hitungan penemu: balik modal sekitar 12 tahun.",
+    "en": "A barge of at least 12 m with four pendulums, tried since 2002. No measured power found. Inventor estimates a 12 year payback. The inventor claims at least 20 kW per barge (not independently measured)."
+   },
+   "sumber_ids": [
+    "tp-validnews"
+   ]
+  },
+  {
+   "id": "its-yonohape",
+   "nama": {
+    "id": "Prototipe 1 watt untuk detektor tsunami",
+    "en": "1 W prototype for a tsunami detector"
+   },
+   "lokasi": {
+    "id": "Institut Teknologi Sepuluh Nopember, Surabaya (tesis)",
+    "en": "ITS Surabaya (thesis)"
+   },
+   "prov": "35",
+   "lat": -7.28,
+   "lng": 112.79,
+   "jenis": "gelombang",
+   "kapasitas_kw": 0.001,
+   "tahun": 2016,
+   "pelaku": [
+    "ITS"
+   ],
+   "org_id": [
+    "l_e85c3f1dde"
+   ],
+   "status": "uji-coba",
+   "hasil": {
+    "id": "Prototipe mahasiswa; daya maksimum tercatat 3,7 W.",
+    "en": "Student prototype; maximum recorded power 3.7 W."
+   },
+   "sumber_ids": [
+    "tp-its1w"
+   ]
+  },
+  {
+   "id": "brin-pln-pelabuhanratu",
+   "nama": {
+    "id": "Riset bersama gelombang Pelabuhan Ratu",
+    "en": "Joint wave research at Pelabuhan Ratu"
+   },
+   "lokasi": {
+    "id": "Pelabuhan Ratu, Sukabumi",
+    "en": "Pelabuhan Ratu, Sukabumi"
+   },
+   "prov": "32",
+   "lat": -6.99,
+   "lng": 106.54,
+   "jenis": "gelombang",
+   "kapasitas_kw": null,
+   "tahun": 2024,
+   "pelaku": [
+    "BRIN",
+    "PLN Indonesia Power"
+   ],
+   "org_id": [
+    "l_973f60de15",
+    "p_5a2e7d0c63"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "Kerja sama riset menuju prototipe; hasil uji belum ditemukan.",
+    "en": "Research cooperation toward a prototype; no test result found."
+   },
+   "sumber_ids": [
+    "tp-brinpln"
+   ]
+  },
+  {
+   "id": "brin-wec-bali-pangandaran",
+   "nama": {
+    "id": "Uji lapangan prototipe WEC BRIN",
+    "en": "BRIN WEC prototype field trials"
+   },
+   "lokasi": {
+    "id": "Bali dan Pangandaran (titik yang dipetakan: Pangandaran)",
+    "en": "Bali and Pangandaran (mapped point: Pangandaran)"
+   },
+   "prov": "32",
+   "lat": -7.7,
+   "lng": 108.65,
+   "jenis": "gelombang",
+   "kapasitas_kw": null,
+   "tahun": 2026,
+   "pelaku": [
+    "BRIN"
+   ],
+   "org_id": [
+    "l_973f60de15"
+   ],
+   "status": "uji-coba",
+   "hasil": {
+    "id": "Peneliti menyatakan hasil masih perlu penyempurnaan; daya dan tahun uji tidak disebut (tahun di sini tahun paparan).",
+    "en": "The researcher says results still need work; power and test year not given (year shown is the talk year)."
+   },
+   "sumber_ids": [
+    "tp-brinwec"
+   ]
+  },
+  {
+   "id": "brin-owc-multichamber",
+   "nama": {
+    "id": "Desain OWC multi ruang",
+    "en": "Multi-chamber OWC design"
+   },
+   "lokasi": {
+    "id": "Laboratorium BRIN (lokasi tidak disebut)",
+    "en": "BRIN laboratory (site not stated)"
+   },
+   "prov": null,
+   "lat": null,
+   "lng": null,
+   "jenis": "gelombang",
+   "kapasitas_kw": null,
+   "tahun": 2026,
+   "pelaku": [
+    "BRIN"
+   ],
+   "org_id": [
+    "l_973f60de15"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "Riset desain (eksperimen dan simulasi) dengan efisiensi sistem yang dilaporkan 86 persen; bukan hasil pembangkit di laut.",
+    "en": "Design research (experiment and simulation) reporting 86 percent system efficiency; not a sea power result."
+   },
+   "sumber_ids": [
+    "tp-brinowc"
+   ]
+  },
+  {
+   "id": "itk-brin-wells",
+   "nama": {
+    "id": "Turbin Wells untuk OWC",
+    "en": "Wells turbine for OWC"
+   },
+   "lokasi": {
+    "id": "Institut Teknologi Kalimantan, Balikpapan",
+    "en": "Institut Teknologi Kalimantan, Balikpapan"
+   },
+   "prov": "64",
+   "lat": -1.15,
+   "lng": 116.86,
+   "jenis": "gelombang",
+   "kapasitas_kw": null,
+   "tahun": 2026,
+   "pelaku": [
+    "ITK",
+    "BRIN"
+   ],
+   "org_id": [
+    "l_973f60de15"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "Pengembangan turbin pada tahap riset.",
+    "en": "Turbine development at research stage."
+   },
+   "sumber_ids": [
+    "tp-itkbrin"
+   ]
+  },
+  {
+   "id": "wello-bali",
+   "nama": {
+    "id": "Ladang Wello Penguin 10 MW",
+    "en": "10 MW Wello Penguin park"
+   },
+   "lokasi": {
+    "id": "Dekat Nusa Penida, Bali",
+    "en": "Near Nusa Penida, Bali"
+   },
+   "prov": "51",
+   "lat": -8.73,
+   "lng": 115.53,
+   "jenis": "gelombang",
+   "kapasitas_kw": 10000,
+   "tahun": 2018,
+   "pelaku": [
+    "Wello",
+    "Gapura Energi Utama"
+   ],
+   "org_id": [],
+   "status": "rencana",
+   "hasil": {
+    "id": "Pesanan diumumkan Januari 2018; pengiriman sesudah perizinan yang diperkirakan selesai triwulan keempat 2018. Tidak ditemukan bukti terbangun; Wello bangkrut 2023, jadi rencana ini praktis tidak berlanjut (penilaian kami).",
+    "en": "Order announced in January 2018; delivery was to follow permitting, expected to finish in the fourth quarter of 2018. No evidence it was built; Wello went bankrupt in 2023, so the plan has in practice lapsed (our assessment)."
+   },
+   "sumber_ids": [
+    "tp-wello",
+    "tp-wellowiki"
+   ]
+  },
+  {
+   "id": "waves4power-pln",
+   "nama": {
+    "id": "MoU ladang gelombang WaveEL",
+    "en": "WaveEL wave park MoU"
+   },
+   "lokasi": {
+    "id": "Lokasi belum disebut",
+    "en": "Site not stated"
+   },
+   "prov": null,
+   "lat": null,
+   "lng": null,
+   "jenis": "gelombang",
+   "kapasitas_kw": null,
+   "tahun": 2022,
+   "pelaku": [
+    "PLN Indonesia Power",
+    "Waves4Power"
+   ],
+   "org_id": [
+    "p_5a2e7d0c63"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "MoU Desember 2022 dengan perkiraan kontrak pertama 2023; kontrak tidak ditemukan.",
+    "en": "MoU in December 2022 with a first contract expected in 2023; no contract found."
+   },
+   "sumber_ids": [
+    "tp-w4p",
+    "tp-brinbook"
+   ]
+  },
+  {
+   "id": "kobold-lombok",
+   "nama": {
+    "id": "Turbin arus Kobold (hibah Italia)",
+    "en": "Kobold tidal turbine (Italian grant)"
+   },
+   "lokasi": {
+    "id": "Lombok; blog menyebut Tanjung Menangis, Lombok Timur (titik perkiraan), ESDM menyebut survei Selat Lombok dan Selat Alas",
+    "en": "Lombok; a blog names Tanjung Menangis, East Lombok (approximate point), while the ministry reports surveys in the Lombok and Alas straits"
+   },
+   "prov": "52",
+   "lat": -8.5,
+   "lng": 116.68,
+   "jenis": "arus",
+   "kapasitas_kw": 300,
+   "tahun": 2005,
+   "pelaku": [
+    "Kementerian Riset dan Teknologi",
+    "Ponte di Archimede"
+   ],
+   "org_id": [],
+   "status": "berhenti",
+   "hasil": {
+    "id": "Menurut buku BRIN proyek gagal dan ditinggalkan karena tidak ada dokumen rencana yang jelas, kekurangan dana, dan salah paham antar pihak. Tahun di sini awal survei arus oleh PPPGL; blog menyebut pembangunan mulai 2008.",
+    "en": "Per the BRIN book the project failed and was abandoned: no clear project document, lack of funds and misunderstandings. The year shown is the start of the current surveys; a blog says construction began in 2008."
+   },
+   "sumber_ids": [
+    "tp-brinbook",
+    "tp-esdmroad",
+    "tp-owcblog"
+   ]
+  },
+  {
+   "id": "tfiles-nusapenida",
+   "nama": {
+    "id": "Turbin Gorlov T-Files ITB dan PPPGL",
+    "en": "T-Files ITB and PPPGL Gorlov turbine"
+   },
+   "lokasi": {
+    "id": "Selat Nusa Penida (didahului Pantai Mutiara, Jakarta, 2008)",
+    "en": "Nusa Penida Strait (after Pantai Mutiara, Jakarta, 2008)"
+   },
+   "prov": "51",
+   "lat": -8.7,
+   "lng": 115.48,
+   "jenis": "arus",
+   "kapasitas_kw": 5,
+   "tahun": 2009,
+   "pelaku": [
+    "T-Files ITB",
+    "PPPGL",
+    "PT Dirgantara Indonesia"
+   ],
+   "org_id": [
+    "l_7278e0528a"
+   ],
+   "status": "uji-coba",
+   "hasil": {
+    "id": "5 kW di Nusa Penida awal 2009 dan 10 kVA akhir 2009 (klaim tim); rencana lebih dari 80 kW pada 2012 sampai 2014 tidak ditemukan terwujud.",
+    "en": "5 kW at Nusa Penida in early 2009 and 10 kVA by late 2009 (team claim); the planned 80 kW plus stage for 2012 to 2014 was not found realised."
+   },
+   "sumber_ids": [
+    "tp-itbtfiles",
+    "tp-esdmroad"
+   ]
+  },
+  {
+   "id": "bppt-larantuka",
+   "nama": {
+    "id": "Prototipe turbin arus BPPT",
+    "en": "BPPT tidal turbine prototype"
+   },
+   "lokasi": {
+    "id": "Selat Flores, Larantuka",
+    "en": "Flores Strait, Larantuka"
+   },
+   "prov": "53",
+   "lat": -8.31,
+   "lng": 123.0,
+   "jenis": "arus",
+   "kapasitas_kw": 2,
+   "tahun": 2010,
+   "pelaku": [
+    "BPPT"
+   ],
+   "org_id": [
+    "l_973f60de15"
+   ],
+   "status": "berhenti",
+   "hasil": {
+    "id": "Uji 2 kW di Selat Flores menghasilkan 900 sampai 2000 W. Uji generasi 10 kW terhenti karena lengan dan sambungan poros patah atau lepas. Uji poros ganda di Suramadu 2017, lalu riset dihentikan karena prioritas dana.",
+    "en": "The 2 kW trial in the Flores Strait produced 900 to 2,000 W. Trials of the 10 kW generation stopped after arm and shaft joints broke or came loose. A twin-rotor test at Suramadu followed in 2017, then research stopped over funding priorities."
+   },
+   "sumber_ids": [
+    "tp-brinwave",
+    "tp-brinbook"
+   ]
+  },
+  {
+   "id": "tidalbridge-larantuka",
+   "nama": {
+    "id": "Jembatan arus Larantuka (Tidal Bridge)",
+    "en": "Larantuka tidal bridge"
+   },
+   "lokasi": {
+    "id": "Selat Larantuka, Flores Timur",
+    "en": "Larantuka Strait, East Flores"
+   },
+   "prov": "53",
+   "lat": -8.31,
+   "lng": 123.0,
+   "jenis": "arus",
+   "kapasitas_kw": 30000,
+   "tahun": 2018,
+   "pelaku": [
+    "Tidal Bridge",
+    "PLN"
+   ],
+   "org_id": [
+    "su_ed074ff5"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "Tahap studi kelayakan; buku BRIN menyebut sekitar 30 MW dan 80 GWh per tahun. Belum terbangun.",
+    "en": "Feasibility stage; the BRIN book cites about 30 MW and 80 GWh a year. Not built."
+   },
+   "sumber_ids": [
+    "tp-brinbook"
+   ]
+  },
+  {
+   "id": "nova-its-larantuka",
+   "nama": {
+    "id": "Studi turbin arus 100 kW Nova dan ITS",
+    "en": "Nova and ITS 100 kW turbine study"
+   },
+   "lokasi": {
+    "id": "Selat Larantuka",
+    "en": "Larantuka Strait"
+   },
+   "prov": "53",
+   "lat": -8.31,
+   "lng": 123.0,
+   "jenis": "arus",
+   "kapasitas_kw": 100,
+   "tahun": null,
+   "pelaku": [
+    "Nova Innovation",
+    "ITS"
+   ],
+   "org_id": [
+    "l_e85c3f1dde"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "Rencana studi kelayakan turbin 100 kW yang dapat diperluas ke 7 MW.",
+    "en": "Planned feasibility study for a 100 kW turbine expandable to 7 MW."
+   },
+   "sumber_ids": [
+    "tp-brinbook"
+   ]
+  },
+  {
+   "id": "hydrowing-ntt",
+   "nama": {
+    "id": "PLTAL HydroWing 10 MW",
+    "en": "HydroWing 10 MW tidal plant"
+   },
+   "lokasi": {
+    "id": "Nusa Tenggara Timur (selat belum disebut)",
+    "en": "East Nusa Tenggara (strait not stated)"
+   },
+   "prov": "53",
+   "lat": null,
+   "lng": null,
+   "jenis": "arus",
+   "kapasitas_kw": 10000,
+   "tahun": 2024,
+   "pelaku": [
+    "HydroWing",
+    "PLN"
+   ],
+   "org_id": [
+    "su_ed074ff5"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "Perjanjian mengikat untuk merencanakan; belum ditemukan kontrak jual beli, pendanaan final, atau konstruksi.",
+    "en": "Binding agreement to plan; no PPA, financial close or construction found."
+   },
+   "sumber_ids": [
+    "tp-hydrowing"
+   ]
+  },
+  {
+   "id": "nusapenida-prefs",
+   "nama": {
+    "id": "Pra-studi kelayakan PLTAL Nusa Penida",
+    "en": "Nusa Penida tidal pre-feasibility"
+   },
+   "lokasi": {
+    "id": "Nusa Penida, Klungkung",
+    "en": "Nusa Penida, Klungkung"
+   },
+   "prov": "51",
+   "lat": -8.73,
+   "lng": 115.53,
+   "jenis": "arus",
+   "kapasitas_kw": 10000,
+   "tahun": 2026,
+   "pelaku": [
+    "ITB",
+    "University of Maryland",
+    "Pemprov Bali",
+    "KKP"
+   ],
+   "org_id": [],
+   "status": "rencana",
+   "hasil": {
+    "id": "Kapasitas awal realistis 5 sampai 10 MW karena batas jaringan pulau; target pasang 2028 (peneliti) atau operasi 2029 (KKP).",
+    "en": "Realistic first capacity 5 to 10 MW due to the island grid limit; installation targeted 2028 (researcher) or operation 2029 (ministry)."
+   },
+   "sumber_ids": [
+    "tp-balipost",
+    "tp-kkp"
+   ]
+  },
+  {
+   "id": "pln-floater",
+   "nama": {
+    "id": "Turbin arus berbasis pelampung PLN",
+    "en": "PLN floating tidal turbine"
+   },
+   "lokasi": {
+    "id": "Rencana uji sekitar Selat Lombok",
+    "en": "Planned test near Lombok Strait"
+   },
+   "prov": "52",
+   "lat": -8.6,
+   "lng": 116.0,
+   "jenis": "arus",
+   "kapasitas_kw": 200,
+   "tahun": 2026,
+   "pelaku": [
+    "PLN Puslitbang",
+    "ITS",
+    "PT PAL Indonesia",
+    "BRIN"
+   ],
+   "org_id": [
+    "su_ed074ff5",
+    "l_e85c3f1dde",
+    "l_973f60de15"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "Generator 200 kW dikembangkan; uji di laut ditargetkan dalam dua tahun.",
+    "en": "A 200 kW generator is under development; sea testing targeted within two years."
+   },
+   "sumber_ids": [
+    "tp-plnfloat"
+   ]
+  },
+  {
+   "id": "otec-bali",
+   "nama": {
+    "id": "Rencana pilot OTEC 5 MW Bali Utara",
+    "en": "North Bali 5 MW OTEC pilot plan"
+   },
+   "lokasi": {
+    "id": "Perairan Bali Utara, Buleleng",
+    "en": "North Bali waters, Buleleng"
+   },
+   "prov": "51",
+   "lat": -8.05,
+   "lng": 115.1,
+   "jenis": "otec",
+   "kapasitas_kw": 5000,
+   "tahun": 2019,
+   "pelaku": [
+    "P3GL ESDM",
+    "Saga University"
+   ],
+   "org_id": [
+    "l_7278e0528a"
+   ],
+   "status": "rencana",
+   "hasil": {
+    "id": "Diumumkan Juli 2019; tidak ditemukan pembangunan sesudahnya.",
+    "en": "Announced in July 2019; no construction found afterwards."
+   },
+   "sumber_ids": [
+    "tp-otec19"
+   ]
+  }
+ ],
+ "pemasok": [
+  {
+   "nama": "CorPower Ocean",
+   "negara": "SE",
+   "produk": {
+    "id": "Pelampung titik gelombang C4 dan C5",
+    "en": "C4 and C5 wave point absorbers"
+   },
+   "tahap": {
+    "id": "Demonstrasi ukuran penuh menuju sertifikasi",
+    "en": "Full-scale demonstration toward certification"
+   },
+   "url": "https://corpowerocean.com",
+   "sumber_ids": [
+    "tp-corpproj",
+    "tp-oes2025"
+   ]
+  },
+  {
+   "nama": "Eco Wave Power",
+   "negara": "SE",
+   "produk": {
+    "id": "Pelampung di dinding pelabuhan (berasal dari Israel)",
+    "en": "Floaters on harbour walls (founded in Israel)"
+   },
+   "tahap": {
+    "id": "Pilot beroperasi, 1 MW direncanakan",
+    "en": "Operating pilot, 1 MW planned"
+   },
+   "url": "https://www.ecowavepower.com",
+   "sumber_ids": [
+    "tp-ewph1",
+    "tp-oes2025"
+   ]
+  },
+  {
+   "nama": "Wave Swell Energy",
+   "negara": "AU",
+   "produk": {
+    "id": "OWC aliran satu arah",
+    "en": "Unidirectional-flow OWC"
+   },
+   "tahap": {
+    "id": "Demonstrasi 200 kW selesai",
+    "en": "200 kW demonstration completed"
+   },
+   "url": "https://www.waveswell.com",
+   "sumber_ids": [
+    "tp-arena",
+    "tp-wse"
+   ]
+  },
+  {
+   "nama": "OceanEnergy",
+   "negara": "IE",
+   "produk": {
+    "id": "Pembangkit gelombang apung OE35 1 MW",
+    "en": "1 MW OE35 floating wave converter"
+   },
+   "tahap": {
+    "id": "Dibangun, penempatan dijadwalkan 2026",
+    "en": "Being built, deployment scheduled 2026"
+   },
+   "url": null,
+   "sumber_ids": [
+    "tp-oes2025"
+   ]
+  },
+  {
+   "nama": "Carnegie Clean Energy",
+   "negara": "AU",
+   "produk": {
+    "id": "Pelampung terendam CETO",
+    "en": "CETO submerged buoy"
+   },
+   "tahap": {
+    "id": "Persiapan uji di BiMEP",
+    "en": "Preparing BiMEP trial"
+   },
+   "url": null,
+   "sumber_ids": [
+    "tp-oes2025",
+    "tp-carnegie"
+   ]
+  },
+  {
+   "nama": "IDOM",
+   "negara": "ES",
+   "produk": {
+    "id": "MARMOK-A-5 dan turbin udara OWC",
+    "en": "MARMOK-A-5 and OWC air turbines"
+   },
+   "tahap": {
+    "id": "Turbin diuji di Mutriku 2025; MARMOK-A-5 menunggu pemasangan di BiMEP",
+    "en": "Turbine tested at Mutriku in 2025; MARMOK-A-5 awaiting installation at BiMEP"
+   },
+   "url": null,
+   "sumber_ids": [
+    "tp-oes2025"
+   ]
+  },
+  {
+   "nama": "Waves4Power",
+   "negara": "SE",
+   "produk": {
+    "id": "WaveEL, pelampung gelombang",
+    "en": "WaveEL wave buoy"
+   },
+   "tahap": {
+    "id": "MoU di Indonesia",
+    "en": "MoU in Indonesia"
+   },
+   "url": null,
+   "sumber_ids": [
+    "tp-w4p"
+   ]
+  },
+  {
+   "nama": "HydroWing (Inyanga)",
+   "negara": "GB",
+   "produk": {
+    "id": "Turbin arus laut (bukan gelombang)",
+    "en": "Tidal stream turbines (not wave)"
+   },
+   "tahap": {
+    "id": "Perjanjian perencanaan dengan PLN",
+    "en": "Planning agreement with PLN"
+   },
+   "url": null,
+   "sumber_ids": [
+    "tp-hydrowing"
+   ]
+  },
+  {
+   "nama": "Nova Innovation",
+   "negara": "GB",
+   "produk": {
+    "id": "Turbin arus laut (bukan gelombang)",
+    "en": "Tidal stream turbines (not wave)"
+   },
+   "tahap": {
+    "id": "Studi di Larantuka",
+    "en": "Larantuka study"
+   },
+   "url": null,
+   "sumber_ids": [
+    "tp-brinbook"
+   ]
+  }
+ ],
+ "linimasa": [
+  {
+   "tahun": 1991,
+   "teks": {
+    "id": "Pembangkit OWC 150 kW Vizhinjam, India, berjalan.",
+    "en": "150 kW Vizhinjam OWC starts in India."
+   },
+   "sumber_ids": [
+    "tp-vizh",
+    "tp-indiawave"
+   ]
+  },
+  {
+   "tahun": 2000,
+   "teks": {
+    "id": "LIMPET di Islay tersambung jaringan Inggris.",
+    "en": "LIMPET on Islay connects to the UK grid."
+   },
+   "sumber_ids": [
+    "tp-limpet"
+   ]
+  },
+  {
+   "tahun": 2004,
+   "teks": {
+    "id": "BPPT membangun prototipe OWC di Baron; Pelamis memasok jaringan dari lepas pantai Orkney.",
+    "en": "BPPT builds an OWC prototype at Baron; Pelamis feeds the grid off Orkney."
+   },
+   "sumber_ids": [
+    "tp-owcblog",
+    "tp-pelamis"
+   ]
+  },
+  {
+   "tahun": 2008,
+   "teks": {
+    "id": "Ladang Pelamis Aguçadoura dibuka lalu berhenti dua bulan kemudian.",
+    "en": "Aguçadoura Pelamis farm opens and stops two months later."
+   },
+   "sumber_ids": [
+    "tp-aguc"
+   ]
+  },
+  {
+   "tahun": 2009,
+   "teks": {
+    "id": "T-Files ITB menguji turbin arus di Nusa Penida.",
+    "en": "T-Files ITB tests a tidal turbine at Nusa Penida."
+   },
+   "sumber_ids": [
+    "tp-itbtfiles",
+    "tp-esdmroad"
+   ]
+  },
+  {
+   "tahun": 2010,
+   "teks": {
+    "id": "BPPT menguji turbin arus di Larantuka.",
+    "en": "BPPT tests a tidal turbine at Larantuka."
+   },
+   "sumber_ids": [
+    "tp-brinwave",
+    "tp-brinbook"
+   ]
+  },
+  {
+   "tahun": 2011,
+   "teks": {
+    "id": "Mutriku di Spanyol mulai beroperasi.",
+    "en": "Mutriku in Spain starts operating."
+   },
+   "sumber_ids": [
+    "tp-mutriku"
+   ]
+  },
+  {
+   "tahun": 2015,
+   "teks": {
+    "id": "Sotenäs tersambung jaringan; Aquamarine Power berhenti berdagang.",
+    "en": "Sotenäs connects; Aquamarine Power ceases trading."
+   },
+   "sumber_ids": [
+    "tp-sotenas",
+    "tp-oyster"
+   ]
+  },
+  {
+   "tahun": 2018,
+   "teks": {
+    "id": "Wello mengumumkan pesanan ladang 10 MW untuk Nusa Penida.",
+    "en": "Wello announces an order for a 10 MW park at Nusa Penida."
+   },
+   "sumber_ids": [
+    "tp-wello"
+   ]
+  },
+  {
+   "tahun": 2018,
+   "teks": {
+    "id": "OWC Pico runtuh sebagian.",
+    "en": "Pico OWC partly collapses."
+   },
+   "sumber_ids": [
+    "tp-pico"
+   ]
+  },
+  {
+   "tahun": 2019,
+   "teks": {
+    "id": "Penguin tenggelam di Orkney; Indonesia mengumumkan rencana OTEC 5 MW.",
+    "en": "Penguin sinks in Orkney; Indonesia announces a 5 MW OTEC plan."
+   },
+   "sumber_ids": [
+    "tp-penguinsink",
+    "tp-otec19"
+   ]
+  },
+  {
+   "tahun": 2021,
+   "teks": {
+    "id": "UniWave200 memasok jaringan King Island.",
+    "en": "UniWave200 feeds the King Island grid."
+   },
+   "sumber_ids": [
+    "tp-wse"
+   ]
+  },
+  {
+   "tahun": 2022,
+   "teks": {
+    "id": "PLN Indonesia Power menandatangani MoU gelombang dengan Waves4Power.",
+    "en": "PLN Indonesia Power signs a wave MoU with Waves4Power."
+   },
+   "sumber_ids": [
+    "tp-w4p"
+   ]
+  },
+  {
+   "tahun": 2024,
+   "teks": {
+    "id": "BRIN dan PLN Indonesia Power memulai riset gelombang; HydroWing dan PLN menyepakati rencana 10 MW arus laut.",
+    "en": "BRIN and PLN Indonesia Power start wave research; HydroWing and PLN agree a 10 MW tidal plan."
+   },
+   "sumber_ids": [
+    "tp-brinpln",
+    "tp-hydrowing"
+   ]
+  },
+  {
+   "tahun": 2025,
+   "teks": {
+    "id": "Di Jeju, Korea Selatan, produksi hidrogen hijau dari pembangkit gelombang diuji di laut.",
+    "en": "Off Jeju, South Korea, green hydrogen production from a wave plant is demonstrated at sea."
+   },
+   "sumber_ids": [
+    "tp-oes2025"
+   ]
+  },
+  {
+   "tahun": 2026,
+   "teks": {
+    "id": "PacWave dibuka tanpa perangkat; CorPower C4 melewati Badai Diane; pra-studi arus Nusa Penida dimulai.",
+    "en": "PacWave opens without devices; CorPower C4 rides out Storm Diane; Nusa Penida tidal pre-study starts."
+   },
+   "sumber_ids": [
+    "tp-pacwave",
+    "tp-corpstorm",
+    "tp-balipost"
+   ]
+  }
+ ],
+ "beda_dengan_platform": [
+  {
+   "id": "Isi lama menyatakan kegagalan energi laut luar negeri belum ditinjau. Berkas ini menambah daftar proyek gelombang yang berhenti (Pico, Pelamis, Oyster, Penguin, Sotenäs, Albany, Port Kembla).",
+   "en": "The old content says foreign ocean energy failures were not reviewed. This file adds stopped wave projects (Pico, Pelamis, Oyster, Penguin, Sotenäs, Albany, Port Kembla)."
+  },
+  {
+   "id": "Isi lama (bab linimasa dan kasus) hanya mencatat Larantuka Tidal Bridge. Ada uji arus lebih awal di Indonesia: T-Files 2009, BPPT 2010, dan Kobold yang ditinggalkan.",
+   "en": "The old content only records the Larantuka tidal bridge. Indonesia had earlier tidal trials: T-Files 2009, BPPT 2010 and the abandoned Kobold."
+  },
+  {
+   "id": "Buku BRIN menyebut Larantuka sekitar 30 MW dan 80 GWh per tahun; isi lama memakai 20 MW (2018) dan 20 sampai 30 MW.",
+   "en": "The BRIN book cites about 30 MW and 80 GWh a year for Larantuka; old content uses 20 MW (2018) and 20 to 30 MW."
+  },
+  {
+   "id": "Buku BRIN memakai potensi teknis OTEC 43 GW dan arus sekitar 4.800 MW di empat perairan; isi lama memakai potensi praktis OTEC 41 GW dan arus 20,01 GW. Definisi dan cakupannya berbeda.",
+   "en": "The BRIN book uses 43 GW technical OTEC and about 4,800 MW tidal in four waters; old content uses 41 GW practical OTEC and 20.01 GW tidal. Definitions and coverage differ."
+  },
+  {
+   "id": "Isi lama menargetkan PLTAL 40 MW (NTT dan NTB) pada 2028. Berita 2026 menambah jalur terpisah: Nusa Penida 5 sampai 10 MW dengan operasi 2029 menurut KKP. Hubungan keduanya belum dijelaskan sumber.",
+   "en": "Old content targets a 40 MW NTT and NTB tidal project in 2028. 2026 news adds a separate Nusa Penida track of 5 to 10 MW, operating 2029 per the ministry. Sources do not link them."
+  },
+  {
+   "id": "Potensi gelombang praktis 1,99 GW pada isi lama sejalan dengan 1.992,5 MW (EBTKE 2016) yang dikutip Validnews; angka per meter 10 sampai 40 kW adalah daya sumber, bukan kapasitas pembangkit.",
+   "en": "The old 1.99 GW practical wave figure matches 1,992.5 MW (EBTKE 2016) cited by Validnews; 10 to 40 kW per metre is resource power, not plant capacity."
+  }
+ ],
+ "celah": [
+  {
+   "id": "Daya terukur prototipe Baron (2004 dan 2006) dan PLTGL bandulan tidak ditemukan dari sumber resmi; angka efisiensi 11 persen berasal dari blog.",
+   "en": "No official measured power for the Baron prototypes or the pendulum device; the 11 percent efficiency comes from a blog."
+  },
+  {
+   "id": "Tidak ditemukan uji pembangkit gelombang di Parangtritis, dan tidak ditemukan proyek beda kadar garam di Indonesia.",
+   "en": "No wave plant trial at Parangtritis and no salinity-gradient project in Indonesia were found."
+  },
+  {
+   "id": "Studi PJB dan UGM 2022 untuk Yamdena (LCOE 38,10 sen USD per kWh pada 1 MW, 16,25 sen di atas 11 MW) hanya terbaca lewat buku BRIN; laporan aslinya tidak dibuka. LCOE gelombang dunia 0,30 sampai 0,55 USD per kWh (IRENA 2020) juga dikutip dari buku itu.",
+   "en": "The 2022 PJB and UGM Yamdena study (LCOE US 38.10 cents per kWh at 1 MW, 16.25 cents above 11 MW) was read only via the BRIN book. The world wave LCOE of 0.30 to 0.55 USD per kWh (IRENA 2020) is cited from the same book."
+  },
+  {
+   "id": "Faktor kapasitas per jenis teknologi tidak ditemukan. Buku BRIN mengutip 25 sampai 40 persen untuk gelombang secara umum; batas bawah 9 persen pada OWC adalah hitungan dari ekspor Mutriku.",
+   "en": "No capacity factor by device type was found. The BRIN book cites 25 to 40 percent for wave in general; the 9 percent OWC lower bound is our Mutriku calculation."
+  },
+  {
+   "id": "TRL selain OWC (9, dikutip buku BRIN) adalah asumsi kami dari capaian uji laut, rentang wajar plus minus 1. Kapasitas_kw adalah rentang unit yang tercatat, bukan batas teknologi.",
+   "en": "TRL other than OWC (9, cited in the BRIN book) is our assumption from sea trial records, range plus or minus 1. Capacity ranges are recorded unit sizes, not technology limits."
+  },
+  {
+   "id": "Sebagian koordinat adalah perkiraan (asumsi) dari nama tempat, ketelitian sekitar 5 sampai 30 km; gunakan untuk peta skala negara saja.",
+   "en": "Some coordinates are approximations from place names, accurate to roughly 5 to 30 km; use only for country-scale maps."
+  },
+  {
+   "id": "Status terbaru Waves4Power, Wello Bali, HydroWing setelah 2024, dan OTEC Bali Utara setelah 2019 tidak ditemukan.",
+   "en": "Latest status of Waves4Power, Wello Bali, HydroWing after 2024 and the North Bali OTEC plan after 2019 was not found."
+  },
+  {
+   "id": "Id organisasi belum ada di platform untuk BPPT (dipetakan ke BRIN), PPPGL (dipetakan ke ESDM), T-Files, Wello, HydroWing, dan PT PAL Indonesia; ITB hanya ada sebagai Pusat Studi Energi.",
+   "en": "The platform has no organisation id for BPPT (mapped to BRIN), PPPGL (mapped to the energy ministry), T-Files, Wello, HydroWing or PT PAL Indonesia; ITB exists only as its Centre for Energy Studies."
+  },
+  {
+   "id": "Nankun (Tiongkok, platform apung skala MW dengan efisiensi laporan di atas 26 persen) tidak dimasukkan ke daftar dunia karena jenis perangkat dan koordinatnya tidak pasti.",
+   "en": "Nankun (China, MW-scale floating platform with reported efficiency above 26 percent) is left out of the world list because its device type and location are unclear."
+  }
+ ],
+ "sumber": [
+  {
+   "id": "tp-oes2025",
+   "judul": "IEA-OES Annual Report 2025",
+   "penerbit": "IEA Ocean Energy Systems",
+   "url": "https://tethys.pnnl.gov/sites/default/files/publications/oes-annual-report-2025.pdf",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-brinbook",
+   "judul": "Ocean Renewable Energy, bab dalam buku Renewable Energy: Policy and Strategy",
+   "penerbit": "Penerbit BRIN",
+   "url": "https://penerbit.brin.go.id/press/catalog/download/900/798/19076?inline=1",
+   "tahun": 2023,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-brinwave",
+   "judul": "Kajian Pemanfaatan Energi Arus Laut di Indonesia (Jurnal Wave)",
+   "penerbit": "BRIN (BPPT)",
+   "url": "https://ejournal.brin.go.id/jurnalwave/article/download/1858/1112",
+   "tahun": 2017,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-esdmroad",
+   "judul": "Road Map Penelitian dan Pengembangan Energi Arus Laut",
+   "penerbit": "PPPGL, Kementerian ESDM",
+   "url": "https://www.esdm.go.id/id/media-center/news-archives/road-map-penelitian-dan-pengembangan-energi-arus-laut",
+   "tahun": null,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-otec19",
+   "judul": "Gandeng Jepang, PLT OTEC 5 MW Segera Dikembangkan di Bali Utara",
+   "penerbit": "Kementerian ESDM",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/gandeng-jepang-plt-otec-5-mw-segera-dikembangkan-di-bali-utara",
+   "tahun": 2019,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-itbtfiles",
+   "judul": "Turbin Arus Laut Antarkan Mahasiswa dan Alumni ITB Raih Juara I",
+   "penerbit": "Institut Teknologi Bandung",
+   "url": "https://itb.ac.id/berita/turbin-arus-laut-antarkan-mahasiswa-dan-alumni-itb-raih-juara-i-mandiri-young-technopreneur-award/3475",
+   "tahun": 2012,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-owcblog",
+   "judul": "Pembangkit Listrik Tenaga Gelombang Laut (rangkuman prototipe BPPT di Baron)",
+   "penerbit": "Blog pribadi rekanfurqon",
+   "url": "https://rekanfurqon.blogspot.com/2013/05/pembangkit-listrik-tenaga-gelombang-laut.html",
+   "tahun": 2013,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-validnews",
+   "judul": "Energi Ramah yang Tak Murah",
+   "penerbit": "Validnews",
+   "url": "https://validnews.id/ekonomi/Energi-Ramah-yang-Tak-Murah-jsH",
+   "tahun": 2018,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-its1w",
+   "judul": "Prototipe generator listrik tenaga gelombang 1 watt untuk detektor tsunami (tesis)",
+   "penerbit": "Repositori ITS",
+   "url": "https://repository.its.ac.id/72164/",
+   "tahun": 2016,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-wello",
+   "judul": "Wello to Deliver 10 MW Wave Energy Park in Bali",
+   "penerbit": "Renewable Energy Magazine",
+   "url": "https://www.renewableenergymagazine.com/ocean_energy/wello-to-deliver-10-mw-wave-energy-20180115",
+   "tahun": 2018,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-wellowiki",
+   "judul": "Wello Penguin",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wello_Penguin",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-penguinsink",
+   "judul": "Penguin device goes under",
+   "penerbit": "The Orcadian",
+   "url": "https://orcadian.co.uk/penguin-device-goes-under/",
+   "tahun": 2019,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-w4p",
+   "judul": "PLN Indonesia Power, Waves4Power sign MoU to develop WaveEL wave power parks",
+   "penerbit": "Waves4Power (Cision)",
+   "url": "https://news.cision.com/waves4power/r/pln-indonesia-power--waves4power-sign-memorandum-of-understanding-to-develop-waveel--wave-power-park,c3688100",
+   "tahun": 2022,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-brinpln",
+   "judul": "BRIN Gandeng PLN Indonesia Power JPR Kembangkan PLT Gelombang Laut",
+   "penerbit": "Medcom",
+   "url": "https://www.medcom.id/pendidikan/riset-penelitian/Dkq0lD6b-brin-gandeng-pln-indonesia-power-jpr-kembangkan-plt-gelombang-laut",
+   "tahun": 2024,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-brinwec",
+   "judul": "BRIN Uji Coba Pemanfaatan Gelombang Laut jadi Energi",
+   "penerbit": "Quarta.id",
+   "url": "https://quarta.id/tak-berkategori/brin-uji-coba-pemanfaatan-gelombang-laut-jadi-energi/",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-brinowc",
+   "judul": "BRIN Garap Desain Pembangkit Listrik Tenaga Gelombang Laut",
+   "penerbit": "RRI",
+   "url": "https://rri.co.id/iptek/2543239/brin-garap-desain-pembangkit-listrik-tenaga-gelombang-laut",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-itkbrin",
+   "judul": "ITK and BRIN Researchers Develop Wells Turbine Technology",
+   "penerbit": "Institut Teknologi Kalimantan",
+   "url": "https://itk.ac.id/en/berita/peneliti-itk-dan-brin-kembangkan-teknologi-wells-turbine-untuk-energi-gelombang-laut-indonesia",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-hydrowing",
+   "judul": "HydroWing and PLN partner to launch Indonesia first tidal power plant",
+   "penerbit": "POWER Magazine",
+   "url": "https://www.powermag.com/hydrowing-and-pln-partner-to-launch-indonesias-first-tidal-power-plant",
+   "tahun": 2024,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-balipost",
+   "judul": "Pre-FS PLTAL Nusa Penida Dimulai",
+   "penerbit": "Bali Post",
+   "url": "https://www.balipost.com/news/2026/06/30/562567/Bali-Dijadikan-Percontohan-Proyek-Energi...html",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-kkp",
+   "judul": "KKP Dukung Pengembangan PLTAL di Nusa Penida",
+   "penerbit": "Technology Indonesia",
+   "url": "https://technologyindonesia.id/energi/kkp-dukung-pengembangan-pembangkit-listrik-tenaga-arus-laut-di-nusa-penida/",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-plnfloat",
+   "judul": "PLN Puslitbang Siapkan Terobosan Energi Laut",
+   "penerbit": "Konstruksi Media",
+   "url": "https://konstruksimedia.com/pln-puslitbang-siapkan-terobosan-energi-laut-mahasiswa-diajak-terlibat/",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-mutriku",
+   "judul": "Mutriku Wave Power Plant",
+   "penerbit": "Tethys (PNNL)",
+   "url": "https://tethys.pnnl.gov/project-sites/mutriku-wave-power-plant",
+   "tahun": 2025,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-mutrikuw",
+   "judul": "Mutriku Breakwater Wave Plant",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Mutriku_Breakwater_Wave_Plant",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-pico",
+   "judul": "Pico Power Plant",
+   "penerbit": "Tethys (PNNL)",
+   "url": "https://tethys.pnnl.gov/project-sites/pico-power-plant",
+   "tahun": 2020,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-limpet",
+   "judul": "Islay LIMPET",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Islay_LIMPET",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-vizh",
+   "judul": "Vizhinjam Wave Energy Plant",
+   "penerbit": "PRIMRE OpenEI",
+   "url": "https://openei.org/wiki/PRIMRE/Databases/Projects_Database/Projects/Vizhinjam_Wave_Energy_Plant",
+   "tahun": 2025,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-indiawave",
+   "judul": "Wave power in India",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wave_power_in_India",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-oceanlinx",
+   "judul": "Oceanlinx",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oceanlinx",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-pelamis",
+   "judul": "Pelamis Wave Energy Converter",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Pelamis_Wave_Energy_Converter",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-aguc",
+   "judul": "Aguçadoura Wave Farm",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Agu%C3%A7adoura_Wave_Farm",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-oyster",
+   "judul": "Oyster wave energy converter",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Oyster_wave_energy_converter",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-wdragon",
+   "judul": "Wave Dragon",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Wave_Dragon",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-sotenas",
+   "judul": "Sotenäs Wave Power Station",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Sotenäs_Wave_Power_Station",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-carnegie",
+   "judul": "Analysis of decision to scrap WA wave energy project",
+   "penerbit": "ABC News",
+   "url": "https://www.abc.net.au/news/2019-03-13/analysis-of-decision-to-scrap-wa-wave-energy-project/10893908",
+   "tahun": 2019,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-wse",
+   "judul": "Wave Swell Energy King Island Project",
+   "penerbit": "Tethys (PNNL)",
+   "url": "https://tethys.pnnl.gov/project-sites/wave-swell-energy-king-island-project",
+   "tahun": 2022,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-arena",
+   "judul": "UniWave200 King Island Project",
+   "penerbit": "ARENA",
+   "url": "https://arena.gov.au/projects/uniwave200-king-island-project-wave-swell/",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-corpstorm",
+   "judul": "CorPower C4 perform in record-breaking waves",
+   "penerbit": "Energy Global",
+   "url": "https://www.energyglobal.com/other-renewables/22122026/corpower-c4-perform-in-record-breaking-waves/",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-corpproj",
+   "judul": "Projects",
+   "penerbit": "CorPower Ocean",
+   "url": "https://corpowerocean.com/projects/",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-ewpjaffa",
+   "judul": "Eco Wave Power Reports Continued Strong Wave Energy Production at Jaffa Port",
+   "penerbit": "ECO Magazine",
+   "url": "https://ecomagazine.com/news/industry/eco-wave-power-reports-continued-strong-wave-energy-production-at-jaffa-port/",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-ewph1",
+   "judul": "Eco Wave Power Reports H1 2026 Results",
+   "penerbit": "Eco Wave Power (Finviz)",
+   "url": "https://finviz.com/news/380548/eco-wave-power-reports-h1-2026-results-highlighting-strong-financial-and-operational-progress",
+   "tahun": 2026,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-emec",
+   "judul": "European Marine Energy Centre",
+   "penerbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/European_Marine_Energy_Centre",
+   "tahun": null,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-pacwave",
+   "judul": "Oregon State University's wave energy testing facility is ready to begin operations",
+   "penerbit": "OPB",
+   "url": "https://www.opb.org/article/2026/08/31/oregon-state-university-wave-energy-testing-facility-ready-to-begin-operations/",
+   "tahun": 2026,
+   "tingkat_bukti": "media",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-yongsoo",
+   "judul": "Yongsoo OWC (perangkat) dan KRISO-WETS",
+   "penerbit": "PRIMRE OpenEI",
+   "url": "https://openei.org/wiki/PRIMRE/Databases/Projects_Database/Devices/Yongsoo_OWC",
+   "tahun": null,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-corpc4",
+   "judul": "CorPower Ocean C4 WEC",
+   "penerbit": "PRIMRE OpenEI",
+   "url": "https://en.openei.org/wiki/PRIMRE/Databases/Projects_Database/Devices/CorPower_Ocean_C4_WEC",
+   "tahun": null,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-corpbt",
+   "judul": "CorPower Ocean announces wave energy breakthrough",
+   "penerbit": "CorPower Ocean",
+   "url": "https://corpowerocean.com/corpower-ocean-announces-wave-energy-breakthrough/",
+   "tahun": null,
+   "tingkat_bukti": "kata-pihak",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "id": "tp-ewpteth",
+   "judul": "Eco Wave Power wave energy power station, Jaffa",
+   "penerbit": "Tethys (PNNL)",
+   "url": "https://tethys.pnnl.gov/project-sites/eco-wave-power-wave-energy-power-station-jaffa",
+   "tahun": null,
+   "tingkat_bukti": "kajian",
+   "tanggal_periksa": "2026-12-25"
+  }
+ ]
+}

@@ -37,7 +37,7 @@ test("kelistrikan.json: 38 provinsi, sumber per angka, wilayah PLN jumlah cocok 
     assert.ok(b.rasio_elektrifikasi_persen >= 90 && b.rasio_elektrifikasi_persen <= 100, b.provinsi);
     assert.ok(b.rumah_tangga_berlistrik_jumlah > 0 && b.penduduk > 0 && b.pdrb_triliun_rp > 0, b.provinsi);
     for (const s of Object.values(b.sumber)) assert.ok(ids.has(s.sumber_id) && s.tahun, b.provinsi);
-    if (b.penjualan_pln_gwh != null) assert.equal(b.wilayah_pln_gabungan, false, b.provinsi);
+    if (b.penjualan_pln_gwh != null) assert.ok(!b.wilayah_pln_gabungan || /bps\.go\.id/.test(b.sumber_isian?.penjualan_pln_gwh || ''), b.provinsi); // wilayah gabungan: hanya angka BPS per provinsi
     if (b.konsumsi_per_kapita_kwh_est != null) assert.ok(Math.abs(b.konsumsi_per_kapita_kwh_est - (b.penjualan_pln_gwh * 1e6) / b.penduduk) < 1);
   }
   const g = d.meta.wilayah_pln;

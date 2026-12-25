@@ -472,7 +472,7 @@
    "kabupaten": "Batanghari",
    "provinsi": "Jambi",
    "kode_prov": "15",
-   "kapasitas_kw": null,
+   "kapasitas_kw": 15,
    "tahun_bangun": 2016,
    "status": "mati",
    "tahun_henti": 2018,
@@ -492,7 +492,10 @@
     "tanggal": "2023-02-21",
     "url": "https://mongabay.co.id/2023/02/21/berdaulat-energi-surya-dari-dusun-talang-aro/"
    },
-   "tingkat_bukti": "berita"
+   "tingkat_bukti": "berita",
+   "sumber_isian": {
+    "kapasitas_kw": "https://cdnc.heyzine.com/files/uploaded/62af2ff0304b65170823b02b8afd499e568d6bb9.pdf"
+   }
   },
   {
    "id": "de-parang",
@@ -588,7 +591,7 @@
    "id": "de-juhu",
    "nama": "Juhu (Meratus)",
    "jenis": "pltmh",
-   "kabupaten": null,
+   "kabupaten": "Hulu Sungai Tengah",
    "provinsi": "Kalimantan Selatan",
    "kode_prov": "63",
    "kapasitas_kw": 4,
@@ -612,7 +615,10 @@
     "tanggal": "2026-02-26",
     "url": "https://mongabay.co.id/2026/02/26/ketika-upaya-warga-meratus-mandiri-energi-minim-dukungan-pemerintah/"
    },
-   "tingkat_bukti": "berita"
+   "tingkat_bukti": "berita",
+   "sumber_isian": {
+    "kabupaten": "https://banjarbaruklik.com/berkah-energi-terbarukan-transformasi-desa-tertinggal-menjadi-kawasan-berkembang/"
+   }
   },
   {
    "id": "de-loklahung",

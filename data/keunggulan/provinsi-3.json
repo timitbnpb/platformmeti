@@ -1,0 +1,1775 @@
+{
+ "provinsi": [
+  {
+   "kode": "35",
+   "nama": "Jawa Timur",
+   "ringkas": {
+    "id": "Surya adalah kekuatan utama: potensi 10.335 MW (data 2015) dengan baru 177 MW terpasang pada 2025, dan empat proyek PLTS tahap awal nasional berada di sini. Hambatan utamanya ruang di jaringan dan kuota PLTS atap, dengan antrean industri nasional 218 MW hingga Juli 2026.",
+    "en": "Solar is the main strength: 10,335 MW of potential (2015 data) with only 177 MW installed in 2025, and four of the first national solar projects are here. The main constraint is grid room and rooftop solar quota, with a national industrial queue of 218 MW as of July 2026."
+   },
+   "unggulan": [
+    "surya",
+    "industri",
+    "panas-bumi",
+    "tebu"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 10.335 MW dan terpasang 177 MW (2025). PLTS terapung Karangkates 133 MWp di Malang menargetkan operasi akhir Januari 2027. Banyuwangi 130 MWp, Pasuruan 132 MWp, dan klaster Madura 605 MWp di Sumenep masuk daftar tahap awal PLTS 100 GWp.",
+      "en": "Potential is 10,335 MW against 177 MW installed (2025). The 133 MWp Karangkates floating plant in Malang targets operation by late January 2027. Banyuwangi (130 MWp), Pasuruan (132 MWp) and the 605 MWp Madura cluster in Sumenep are on the first list of the 100 GWp solar programme."
+     },
+     "kabkota": [
+      "3507",
+      "3510",
+      "3514",
+      "3529"
+     ],
+     "sumber": [
+      "pc1",
+      "pc2",
+      "pc8",
+      "pc9",
+      "pc10"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 1.299 MW. Unit 1 PLTP Ijen sekitar 35 MW beroperasi sejak Februari 2025, pembangkit panas bumi pertama di Jawa Timur. RUPTL 2025-2034 mencatat Ijen 110 MW dan Telaga Ngebel 165 MW, termasuk unit Ijen pertama yang sudah beroperasi.",
+      "en": "Resources plus reserves are 1,299 MW. Ijen unit 1, about 35 MW, has run since February 2025 as East Java's first geothermal plant. RUPTL 2025-2034 lists 110 MW at Ijen and 165 MW at Telaga Ngebel, including the first Ijen unit already running."
+     },
+     "kabkota": [
+      "3511",
+      "3510"
+     ],
+     "sumber": [
+      "pc2",
+      "pc4",
+      "pc12"
+     ],
+     "catatan": {
+      "id": "Tabel kapasitas HEESI 2025 mencatat 34 MW, sedangkan modul panas bumi platform masih menulis terpasang 0.",
+      "en": "The HEESI 2025 capacity table records 34 MW, while the platform geothermal module still shows 0 installed."
+     }
+    },
+    {
+     "sumber_daya": "tebu",
+     "isi": {
+      "id": "Molase dan pabrik etanol terkonsentrasi di provinsi ini. Pertamina dan SGN merencanakan pabrik bioetanol 30.000 kiloliter per tahun di PG Glenmore, Banyuwangi, mulai dibangun 2026. Jawa Timur masuk wilayah awal campuran E5, yang pada Juni 2026 masih menunggu aturan alokasi.",
+      "en": "Molasses and ethanol plants are concentrated here. Pertamina and SGN plan a 30,000 kilolitre per year ethanol plant at the Glenmore sugar mill in Banyuwangi, with construction from 2026. East Java is in the first E5 area, still awaiting the allocation decree as of June 2026."
+     },
+     "kabkota": [
+      "3510",
+      "3516"
+     ],
+     "sumber": [
+      "pc13",
+      "pc14",
+      "pc39"
+     ],
+     "catatan": {
+      "id": "Bloomberg Technoz merinci Kepmen 113/2026 sebagai 5 persen pada 2026 dan 2027 lalu 10 persen pada 2028; Katadata (Juni 2026) mengutip pejabat yang menargetkan 10 persen pada 2027.",
+      "en": "Bloomberg Technoz reads Decree 113/2026 as 5 percent in 2026 and 2027 and 10 percent from 2028; Katadata (June 2026) quotes an official targeting 10 percent in 2027."
+     }
+    },
+    {
+     "sumber_daya": "tembaga",
+     "isi": {
+      "id": "Smelter tembaga Freeport Manyar di Gresik (1,7 juta ton konsentrat per tahun) beroperasi lagi sejak Agustus 2026, dengan proyeksi 57.000 ton katoda sampai akhir 2026. Ini beban listrik industri besar, bukan sumber energi.",
+      "en": "Freeport's Manyar copper smelter in Gresik (1.7 million tonnes of concentrate a year) resumed in August 2026, with 57,000 tonnes of cathode projected by end 2026. It is a large industrial power load, not an energy source."
+     },
+     "kabkota": [
+      "3525"
+     ],
+     "sumber": [
+      "pc11"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Potensi surya 10.335 MW baru terpakai sekitar 1,7 persen. Pemasangan atap bergantung kuota dan penilaian jaringan per lokasi, dan skema pendaftaran sepanjang tahun masih menunggu Perpres PLTS 100 GWp.",
+      "en": "Only about 1.7 percent of the 10,335 MW solar potential is used. Rooftop installation depends on quota and location-by-location grid review, and year-round registration still awaits the presidential regulation on the 100 GWp programme."
+     },
+     "sumber": [
+      "pc1",
+      "pc2",
+      "pc15"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Etanol untuk bahan bakar masih kurang secara nasional, sehingga campuran E5 belum berjalan wajib pada pertengahan 2026.",
+      "en": "Fuel ethanol is still short nationally, so the E5 blend was not yet mandatory in mid 2026."
+     },
+     "sumber": [
+      "pc14"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Angin tercatat 7.907 MW (data 2015) tanpa kapasitas terpasang dan belum ada angka pengukuran baru per lokasi yang ditemukan.",
+      "en": "Wind is recorded at 7,907 MW (2015 data) with nothing installed, and no newer site measurement was found."
+     },
+     "sumber": [
+      "pc1",
+      "pc2"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan baterai Madura",
+      "en": "Madura solar with storage"
+     },
+     "skala": {
+      "id": "605 MWp di Sumenep, berstatus siap tender pada Agustus 2026",
+      "en": "605 MWp in Sumenep, ready for tender as of August 2026"
+     },
+     "kabkota": [
+      "3529"
+     ],
+     "pemakai": {
+      "id": "PLN, untuk menggantikan pembangkit berbahan bakar minyak di Madura",
+      "en": "PLN, to replace oil-fired generation on Madura"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc9",
+      "pc38"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS atap kawasan industri",
+      "en": "Rooftop solar in industrial estates"
+     },
+     "skala": {
+      "id": "Antrean industri nasional 218 MW; porsi Jawa Timur tidak diketahui",
+      "en": "National industrial queue of 218 MW; East Java share unknown"
+     },
+     "kabkota": [
+      "3525",
+      "3514",
+      "3515",
+      "3578"
+     ],
+     "pemakai": {
+      "id": "Pabrik di Gresik, Surabaya, Sidoarjo, dan Pasuruan",
+      "en": "Factories in Gresik, Surabaya, Sidoarjo and Pasuruan"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc15"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pompa hidro Grindulu",
+      "en": "Grindulu pumped storage"
+     },
+     "skala": {
+      "id": "1.000 MW dalam RUPTL, target 2033",
+      "en": "1,000 MW in RUPTL, targeted for 2033"
+     },
+     "kabkota": [
+      "3501"
+     ],
+     "pemakai": {
+      "id": "Sistem Jawa-Bali, untuk menampung listrik surya",
+      "en": "The Java-Bali system, to absorb solar power"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pc4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Bioetanol Glenmore dan perluasan molase",
+      "en": "Glenmore ethanol and molasses expansion"
+     },
+     "skala": {
+      "id": "30.000 kiloliter per tahun direncanakan",
+      "en": "30,000 kilolitres a year planned"
+     },
+     "kabkota": [
+      "3510"
+     ],
+     "pemakai": {
+      "id": "Pertamina sebagai pencampur bensin",
+      "en": "Pertamina as gasoline blender"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pc13",
+      "pc14"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengelola kawasan industri Gresik dan Pasuruan menawarkan PLTS atap bersama serta studi baterai kepada penyewa.",
+     "en": "Estate operators in Gresik and Pasuruan should offer pooled rooftop solar and battery studies to tenants."
+    },
+    {
+     "id": "Pabrik gula dan produsen etanol mengikat kontrak molase jangka panjang dengan petani sebelum menambah kapasitas.",
+     "en": "Sugar mills and ethanol producers should sign long-term molasses contracts with farmers before adding capacity."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Terbitkan aturan PLTS 100 GWp dengan kriteria jaringan dan batas waktu jawaban permohonan atap.",
+     "en": "Issue the 100 GWp regulation with clear grid criteria and a deadline for answering rooftop applications."
+    },
+    {
+     "id": "Tetapkan alokasi dan harga etanol E5 supaya investor pabrik punya pembeli pasti.",
+     "en": "Set E5 ethanol allocation and pricing so plant investors have a firm buyer."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Siapkan data lahan dan kepastian ruang di Sumenep, Banyuwangi, dan Pasuruan sebelum tender.",
+     "en": "Prepare land data and spatial certainty in Sumenep, Banyuwangi and Pasuruan before tenders."
+    },
+    {
+     "id": "Libatkan petani dan warga sekitar waduk dan lahan proyek sejak perencanaan.",
+     "en": "Involve farmers and residents around reservoirs and project land from the planning stage."
+    }
+   ]
+  },
+  {
+   "kode": "36",
+   "nama": "Banten",
+   "ringkas": {
+    "id": "Kekuatan utamanya pasar listrik industri Cilegon dan Serang, dengan PLTU milik industri antara lain 300 MW dan 200 MW di Cilegon. Hambatan utamanya ketergantungan pada batu bara dan panas bumi 518 MW yang belum menghasilkan listrik karena proyek Rawa Dano ditolak warga.",
+    "en": "The main strength is the industrial power market in Cilegon and Serang, with industry-owned coal plants including 300 MW and 200 MW units in Cilegon. The main obstacle is coal dependence, with 518 MW of geothermal producing nothing as the Rawa Dano project faces local opposition."
+   },
+   "unggulan": [
+    "industri",
+    "surya",
+    "penyimpanan-karbon",
+    "panas-bumi"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "industri",
+     "isi": {
+      "id": "Cilegon memiliki baja dan petrokimia dengan pembangkit batu bara sendiri: Asahimas 300 MW, Krakatau Posco 200 MW, dan Indorama 40 MW. Di Suralaya, warga sekitar PLTU mengeluhkan debu dan air.",
+      "en": "Cilegon hosts steel and petrochemicals with their own coal plants: Asahimas 300 MW, Krakatau Posco 200 MW and Indorama 40 MW. Around Suralaya, residents complain of dust and water impacts."
+     },
+     "kabkota": [
+      "3672"
+     ],
+     "sumber": [
+      "pc7",
+      "pc19"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 2.461 MW (data 2015) dan terpasang 92 MW pada 2025. Di Kawasan Industri Krakatau, PLTS milik CDI Group mencapai 11 MWp setelah tambahan 4,7 MWp pada November 2025.",
+      "en": "Potential is 2,461 MW (2015 data) with 92 MW installed in 2025. In Krakatau Industrial Estate, CDI Group solar reached 11 MWp after a 4.7 MWp addition in November 2025."
+     },
+     "kabkota": [
+      "3672"
+     ],
+     "sumber": [
+      "pc1",
+      "pc2",
+      "pc16"
+     ]
+    },
+    {
+     "sumber_daya": "penyimpanan-karbon",
+     "isi": {
+      "id": "Pertamina Hulu Energi merencanakan pusat penyimpanan karbon Sunda Asri di lepas pantai barat Jawa: kapasitas hingga 3 gigaton, injeksi awal 2,5 juta ton per tahun ditargetkan 2030. ExxonMobil tidak melanjutkan keterlibatan dan mitra baru sedang dicari (Januari 2026).",
+      "en": "Pertamina Hulu Energi plans the Sunda Asri storage hub offshore western Java: up to 3 gigatonnes, with initial injection of 2.5 million tonnes a year targeted for 2030. ExxonMobil stepped back and a new partner was being sought (January 2026)."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pc17"
+     ],
+     "catatan": {
+      "id": "Lokasinya di laut dan sumber menyebut Jawa Barat; dikaitkan dengan Banten karena dekat penghasil emisi Cilegon, bukan karena batas administrasi.",
+      "en": "The site is offshore and the source says West Java; it is linked to Banten for proximity to Cilegon emitters, not by administrative boundary."
+     }
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 518 MW, terpasang 0. Di wilayah kerja Kaldera Danau Banten, rencana Rawa Dano 110 MW di Serang dan Pandeglang ditolak warga Padarincang karena kekhawatiran atas air.",
+      "en": "Resources plus reserves are 518 MW with none installed. In the Kaldera Danau Banten working area, the 110 MW Rawa Dano plan in Serang and Pandeglang is opposed by Padarincang residents over water concerns."
+     },
+     "kabkota": [
+      "3604",
+      "3601"
+     ],
+     "sumber": [
+      "pc2",
+      "pc4",
+      "pc18"
+     ]
+    },
+    {
+     "sumber_daya": "bayu",
+     "isi": {
+      "id": "Potensi 1.753 MW (data 2015). RUPTL memuat PLTB Banten dua tahap masing-masing 100 MW dengan target 2028 dan 2029.",
+      "en": "Potential is 1,753 MW (2015 data). RUPTL lists two 100 MW stages of a Banten wind farm targeted for 2028 and 2029."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pc1",
+      "pc4"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Industri besar bertumpu pada batu bara milik sendiri, sementara PLTS di provinsi ini baru 92 MW.",
+      "en": "Large industry relies on its own coal plants, while provincial solar is only 92 MW."
+     },
+     "sumber": [
+      "pc2",
+      "pc7"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Panas bumi Rawa Dano tertahan bertahun-tahun oleh penolakan warga.",
+      "en": "Rawa Dano geothermal has been held back for years by local opposition."
+     },
+     "sumber": [
+      "pc18"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Pusat penyimpanan karbon belum punya mitra pengganti dan belum ada keputusan investasi yang ditemukan.",
+      "en": "The carbon storage hub has no replacement partner and no investment decision was found."
+     },
+     "sumber": [
+      "pc17"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS untuk industri Cilegon dan Serang",
+      "en": "Solar for Cilegon and Serang industry"
+     },
+     "skala": {
+      "id": "Dari 11 MWp di Krakatau; potensi provinsi 2.461 MW",
+      "en": "Building on 11 MWp at Krakatau; provincial potential 2,461 MW"
+     },
+     "kabkota": [
+      "3672",
+      "3604"
+     ],
+     "pemakai": {
+      "id": "Pabrik baja, kimia, dan manufaktur",
+      "en": "Steel, chemical and manufacturing plants"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc1",
+      "pc16"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTB Banten",
+      "en": "Banten wind farm"
+     },
+     "skala": {
+      "id": "200 MW dalam dua tahap, target 2028 dan 2029",
+      "en": "200 MW in two stages, targeted 2028 and 2029"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "PLN, sistem Jawa-Bali",
+      "en": "PLN, Java-Bali system"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pc4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pusat penyimpanan karbon Sunda Asri",
+      "en": "Sunda Asri carbon storage hub"
+     },
+     "skala": {
+      "id": "2,5 juta ton per tahun pada tahap awal",
+      "en": "2.5 million tonnes a year initially"
+     },
+     "kabkota": [],
+     "pemakai": {
+      "id": "Industri dalam negeri dan penghasil emisi dari Singapura",
+      "en": "Domestic industry and Singapore emitters"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pc17"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Panas bumi Rawa Dano dengan persetujuan warga",
+      "en": "Rawa Dano geothermal with community consent"
+     },
+     "skala": {
+      "id": "110 MW",
+      "en": "110 MW"
+     },
+     "kabkota": [
+      "3604",
+      "3601"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Jawa-Bali",
+      "en": "PLN, Java-Bali system"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pc4",
+      "pc18"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Perusahaan di Cilegon menghimpun kebutuhan listrik bersih dalam satu pengadaan agar proyek surya dan angin punya pembeli.",
+     "en": "Cilegon firms should pool clean power demand into one procurement so solar and wind projects have a buyer."
+    },
+    {
+     "id": "Pemilik pembangkit batu bara sendiri menyusun jadwal pencampuran biomassa atau penggantian bertahap dengan angka emisi yang dibuka.",
+     "en": "Owners of captive coal plants should publish emissions and a phased co-firing or replacement schedule."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Perjelas aturan pasokan listrik terbarukan dari pengembang ke industri lewat jaringan PLN.",
+     "en": "Clarify rules for renewable power supply from developers to industry over the PLN grid."
+    },
+    {
+     "id": "Kaitkan izin Rawa Dano dengan kajian air yang independen dan persetujuan warga.",
+     "en": "Tie Rawa Dano permits to an independent water study and community consent."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Buka forum data air dan dampak panas bumi bersama warga Padarincang sebelum ada kegiatan lapangan baru.",
+     "en": "Open a shared water and geothermal impact forum with Padarincang residents before new field work."
+    },
+    {
+     "id": "Pantau dan umumkan kualitas udara serta air di sekitar PLTU Suralaya.",
+     "en": "Monitor and publish air and water quality around the Suralaya coal plant."
+    }
+   ]
+  },
+  {
+   "kode": "51",
+   "nama": "Bali",
+   "ringkas": {
+    "id": "Surya dan pasar hijau pariwisata adalah kekuatan utama: PLN memaparkan rencana 1.400 MWp PLTS dan 3.000 MWh baterai untuk Bali, dengan 300 MWp di Gilimanuk, padahal baru 42 MW terpasang pada 2025. Hambatan utamanya pasokan yang rapuh, dengan beban puncak 1.280 sampai 1.300 MW dan sekitar 60 persen pembangkit penopang memakai bahan bakar minyak menurut PLN Bali.",
+    "en": "Solar and a green tourism market are the main strength: PLN has outlined 1,400 MWp of solar and 3,000 MWh of batteries for Bali, including 300 MWp at Gilimanuk, against only 42 MW installed in 2025. The main obstacle is fragile supply, with a 1,280 to 1,300 MW peak and about 60 percent of supporting generation on oil according to PLN Bali."
+   },
+   "unggulan": [
+    "surya",
+    "pasar-listrik",
+    "laut"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "PVOUT 1.627 kWh per kWp per tahun di Denpasar. Potensi 1.254 MW menurut data 2015, terpasang 42 MW. PLN memaparkan rencana 1.400 MWp PLTS dengan 3.000 MWh baterai untuk Bali (Juli 2026); PLTS Gilimanuk 300 MWp memulai peletakan batu pertama 25 Agustus 2026.",
+      "en": "PV output at Denpasar is 1,627 kWh per kWp a year. Potential was 1,254 MW in 2015 data, with 42 MW installed. PLN outlined 1,400 MWp of solar with 3,000 MWh of batteries for Bali (July 2026); the 300 MWp Gilimanuk plant broke ground on 25 August 2026."
+     },
+     "kabkota": [
+      "5101"
+     ],
+     "sumber": [
+      "pc1",
+      "pc2",
+      "pc3",
+      "pc8",
+      "pc23",
+      "pc38"
+     ],
+     "catatan": {
+      "id": "Rencana 1.400 MWp sudah melampaui angka potensi data 2015 sebesar 1.254 MW, sehingga angka lama tidak layak dipakai sebagai batas.",
+      "en": "The 1,400 MWp plan already exceeds the 2015 potential figure of 1,254 MW, so the old figure should not be used as a ceiling."
+     }
+    },
+    {
+     "sumber_daya": "pasar-listrik",
+     "isi": {
+      "id": "Sistem Bali punya sekitar 1.477 MW pembangkit ditambah 270 sampai 340 MW lewat kabel laut dari Jawa. Beban tumbuh sekitar 8 persen per tahun.",
+      "en": "The Bali system has about 1,477 MW of generation plus 270 to 340 MW over the submarine cable from Java. Demand grows about 8 percent a year."
+     },
+     "kabkota": [
+      "5171",
+      "5103"
+     ],
+     "sumber": [
+      "pc20"
+     ]
+    },
+    {
+     "sumber_daya": "laut",
+     "isi": {
+      "id": "Potensi praktis 320 MW, teknis 1.280 MW (data 2015), belum ada kapasitas terpasang.",
+      "en": "Practical potential is 320 MW and technical 1,280 MW (2015 data), with nothing installed."
+     },
+     "kabkota": [
+      "5105"
+     ],
+     "sumber": [
+      "pc1",
+      "pc2"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 335 MW, terpasang 0. RUPTL memuat PLTP Bedugul 175 MW bertahap: 5 MW pada 2028, 60 MW pada 2030, dan 110 MW pada 2033.",
+      "en": "Resources plus reserves are 335 MW with none installed. RUPTL lists 175 MW at Bedugul in stages: 5 MW in 2028, 60 MW in 2030 and 110 MW in 2033."
+     },
+     "kabkota": [
+      "5102"
+     ],
+     "sumber": [
+      "pc2",
+      "pc4"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Sekitar 60 persen pembangkit penopang masih berbahan bakar minyak dan sisanya sebagian bergantung pada kabel dari Jawa.",
+      "en": "About 60 percent of supporting generation still burns oil, and part of the rest depends on the cable from Java."
+     },
+     "sumber": [
+      "pc20",
+      "pc5"
+     ],
+     "catatan": {
+      "id": "Angka 60 persen adalah pernyataan PLN Bali (Juli 2026). Statistik 2024 menunjukkan PLTU batu bara sekitar 54 persen produksi listrik PLN di Bali.",
+      "en": "The 60 percent figure is a PLN Bali statement (July 2026). 2024 statistics show coal steam plants at about 54 percent of PLN generation in Bali."
+     }
+    },
+    {
+     "isi": {
+      "id": "PLTS atap tertahan kuota: gubernur menyatakan jatah awal dibatasi dan negosiasi dengan PLN alot.",
+      "en": "Rooftop solar has been held back by quota: the governor says the initial allocation was capped and talks with PLN were difficult."
+     },
+     "sumber": [
+      "pc21"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Rencana pembangkit gas 1.550 MW berjalan bersamaan dengan target energi bersih, berisiko mengunci pemakaian fosil.",
+      "en": "A 1,550 MW gas plan runs alongside clean energy targets, with a risk of locking in fossil use."
+     },
+     "sumber": [
+      "pc21"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan baterai Gilimanuk",
+      "en": "Gilimanuk solar with storage"
+     },
+     "skala": {
+      "id": "300 MWp, bagian dari rencana 1.400 MWp untuk Bali",
+      "en": "300 MWp, part of a 1,400 MWp plan for Bali"
+     },
+     "kabkota": [
+      "5101"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Bali",
+      "en": "PLN, Bali system"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc8",
+      "pc9",
+      "pc23",
+      "pc38"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS atap di lima kawasan rendah emisi",
+      "en": "Rooftop solar in five low emission zones"
+     },
+     "skala": {
+      "id": "Nusa Dua, Kuta, Ubud, Sanur, dan Nusa Penida",
+      "en": "Nusa Dua, Kuta, Ubud, Sanur and Nusa Penida"
+     },
+     "kabkota": [
+      "5103",
+      "5104",
+      "5171",
+      "5105"
+     ],
+     "pemakai": {
+      "id": "Hotel, vila, restoran, kantor, dan rumah tangga",
+      "en": "Hotels, villas, restaurants, offices and households"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc22"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pengganti diesel di Nusa Penida",
+      "en": "Diesel replacement on Nusa Penida"
+     },
+     "skala": {
+      "id": "Sistem tiga nusa dengan BPP 1.936 rupiah per kWh (2020)",
+      "en": "Three island system with a generation cost of Rp1,936 per kWh (2020)"
+     },
+     "kabkota": [
+      "5105"
+     ],
+     "pemakai": {
+      "id": "Warga dan usaha wisata Nusa Penida, Lembongan, dan Ceningan",
+      "en": "Residents and tourism firms on Nusa Penida, Lembongan and Ceningan"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pc6"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Proyek percontohan arus laut",
+      "en": "Tidal current pilot"
+     },
+     "skala": {
+      "id": "Skala percontohan; potensi praktis 320 MW",
+      "en": "Pilot scale; practical potential 320 MW"
+     },
+     "kabkota": [
+      "5105"
+     ],
+     "pemakai": {
+      "id": "PLN sistem tiga nusa",
+      "en": "PLN three island system"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pc1"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Hotel dan mal memasang PLTS atap dengan baterai untuk cadangan saat gangguan pasokan.",
+     "en": "Hotels and malls should install rooftop solar with batteries as backup during supply faults."
+    },
+    {
+     "id": "Pemasok dan pemasang lokal menawarkan skema sewa PLTS bagi usaha kecil pariwisata.",
+     "en": "Local installers should offer solar leasing to small tourism businesses."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Longgarkan kuota atap Bali sesuai kemampuan jaringan yang diumumkan terbuka.",
+     "en": "Loosen Bali's rooftop quota in line with openly published grid capacity."
+    },
+    {
+     "id": "Bangun baterai dan penguatan jaringan bersamaan dengan 1.400 MWp, bukan sesudahnya.",
+     "en": "Build storage and grid upgrades alongside the 1,400 MWp, not after it."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Jadikan PLTS atap syarat izin bangunan komersial baru dengan standar pemasangan dan pengawasan.",
+     "en": "Make rooftop solar a permit condition for new commercial buildings, with installation standards and inspection."
+    },
+    {
+     "id": "Siapkan lahan negara yang tidak produktif untuk PLTS tanpa mengambil sawah dan ruang adat.",
+     "en": "Offer idle state land for solar without taking rice fields or customary land."
+    }
+   ]
+  },
+  {
+   "kode": "52",
+   "nama": "Nusa Tenggara Barat",
+   "ringkas": {
+    "id": "Surya adalah kekuatan utama: potensi 9.931 MW (data 2015), dan IESR menghitung 8,64 GW di Sumbawa saja, dengan terpasang 51 MW pada 2025. Hambatan utamanya 23 persen produksi listrik PLN dari diesel (2024) dan sumber terbesar ada di Sumbawa sementara beban terbesar di Lombok.",
+    "en": "Solar is the main strength: 9,931 MW of potential (2015 data), with IESR putting 8.64 GW on Sumbawa alone, against 51 MW installed in 2025. The main obstacle is that 23 percent of PLN generation was diesel in 2024, and the largest resource is on Sumbawa while the largest load is on Lombok."
+   },
+   "unggulan": [
+    "surya",
+    "tembaga",
+    "laut",
+    "bayu"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Terpasang 51 MW (2025). IESR menghitung potensi Sumbawa 8,64 GW dari total 10,21 GW energi terbarukan pulau itu. Di Batu Hijau, Amman mengoperasikan PLTS 26,8 MWp sejak 2022.",
+      "en": "Installed solar is 51 MW (2025). IESR puts Sumbawa solar at 8.64 GW of the island's 10.21 GW renewable potential. At Batu Hijau, Amman has run a 26.8 MWp solar plant since 2022."
+     },
+     "kabkota": [
+      "5204",
+      "5207"
+     ],
+     "sumber": [
+      "pc2",
+      "pc24",
+      "pc27"
+     ]
+    },
+    {
+     "sumber_daya": "tembaga",
+     "isi": {
+      "id": "Smelter Amman di Sumbawa Barat dirancang mengolah 900.000 ton konsentrat menjadi 220.000 ton katoda per tahun; menurut perusahaan operasinya penuh sejak sekitar Juni 2026, dengan penghentian sementara direncanakan sekitar akhir 2026 atau awal 2027. Listriknya dipenuhi sendiri, termasuk PLTU Batu Hijau 124 MW.",
+      "en": "Amman's smelter in West Sumbawa is designed to turn 900,000 tonnes of concentrate into 220,000 tonnes of cathode a year; the company says it has run at full capacity since about June 2026, with a shutdown planned around the end of 2026 or early 2027. It supplies its own power, including the 124 MW Batu Hijau coal plant."
+     },
+     "kabkota": [
+      "5207"
+     ],
+     "sumber": [
+      "pc7",
+      "pc26",
+      "pc27"
+     ]
+    },
+    {
+     "sumber_daya": "pasar-listrik",
+     "isi": {
+      "id": "Lombok punya daya mampu 436 MW terhadap beban puncak 324 MW pada Oktober 2026 menurut PLN. Perkiraan beban puncak RUPTL naik dari 345 MW pada 2025 menjadi 552 MW pada 2034.",
+      "en": "PLN reported 436 MW of available capacity against a 324 MW peak on Lombok in October 2026. RUPTL projects peak demand rising from 345 MW in 2025 to 552 MW in 2034."
+     },
+     "kabkota": [
+      "5202",
+      "5271"
+     ],
+     "sumber": [
+      "pc4",
+      "pc25"
+     ],
+     "catatan": {
+      "id": "Beban puncak saat acara (324 MW) berbeda metode dengan proyeksi beban puncak neto RUPTL (345 MW).",
+      "en": "The event-day peak (324 MW) is measured differently from the RUPTL net peak projection (345 MW)."
+     }
+    },
+    {
+     "sumber_daya": "laut",
+     "isi": {
+      "id": "Potensi praktis 8.644 MW dan teknis 34.577 MW (data 2015), terbesar di antara provinsi Nusa Tenggara dan Bali; belum ada pembangkit.",
+      "en": "Practical potential is 8,644 MW and technical 34,577 MW (2015 data), the largest among Bali and Nusa Tenggara provinces; nothing is built."
+     },
+     "kabkota": [
+      "5208",
+      "5203"
+     ],
+     "sumber": [
+      "pc1",
+      "pc2"
+     ]
+    },
+    {
+     "sumber_daya": "bayu",
+     "isi": {
+      "id": "Potensi 2.605 MW (data 2015), terpasang 0.",
+      "en": "Potential is 2,605 MW (2015 data) with none installed."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pc1",
+      "pc2"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Diesel menyumbang 22,6 persen produksi listrik PLN pada 2024 dan biaya pokok sistem 1.716 rupiah per kWh di Lombok dan 1.841 di Bima dan Sumbawa (2020).",
+      "en": "Diesel supplied 22.6 percent of PLN generation in 2024, with generation cost of Rp1,716 per kWh on Lombok and Rp1,841 in Bima and Sumbawa (2020)."
+     },
+     "sumber": [
+      "pc5",
+      "pc6"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Walhi NTB menyoroti satu perusahaan tambang memakai listrik jauh melampaui ratusan pulau kecil yang masih gelap.",
+      "en": "Walhi NTB points out that one mining company uses far more power than hundreds of small islands that still lack it."
+     },
+     "sumber": [
+      "pc27"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Potensi besar di Sumbawa jauh dari pusat beban di Lombok.",
+      "en": "The large Sumbawa resource is far from the Lombok load centre."
+     },
+     "sumber": [
+      "pc24"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan baterai pengganti diesel",
+      "en": "Solar and batteries replacing diesel"
+     },
+     "skala": {
+      "id": "334 MW PLTS dan baterai dalam RUPTL sampai 2034, bagian dari 614 MW untuk NTB dan NTT",
+      "en": "334 MW of solar and batteries in RUPTL to 2034, part of 614 MW for NTB and NTT"
+     },
+     "kabkota": [
+      "5204",
+      "5206",
+      "5205"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Sumbawa, Bima, dan pulau kecil",
+      "en": "PLN systems on Sumbawa, Bima and small islands"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc28",
+      "pc4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik terbarukan untuk smelter dan tambang",
+      "en": "Renewable power for smelter and mine"
+     },
+     "skala": {
+      "id": "Di atas PLTS 26,8 MWp yang sudah ada",
+      "en": "Beyond the existing 26.8 MWp solar plant"
+     },
+     "kabkota": [
+      "5207"
+     ],
+     "pemakai": {
+      "id": "Amman Mineral",
+      "en": "Amman Mineral"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pc27"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Energi bersih kawasan Mandalika",
+      "en": "Clean power for Mandalika"
+     },
+     "skala": {
+      "id": "Beban kawasan wisata; kapasitas belum ditetapkan",
+      "en": "Resort load; capacity not yet set"
+     },
+     "kabkota": [
+      "5202"
+     ],
+     "pemakai": {
+      "id": "Kawasan Ekonomi Khusus Mandalika dan hotel",
+      "en": "Mandalika Special Economic Zone and hotels"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pc25"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Sumbawa sebagai pulau 100 persen terbarukan",
+      "en": "Sumbawa as a fully renewable island"
+     },
+     "skala": {
+      "id": "Potensi surya 8,64 GW",
+      "en": "8.64 GW solar potential"
+     },
+     "kabkota": [
+      "5204",
+      "5205",
+      "5206"
+     ],
+     "pemakai": {
+      "id": "Warga, industri Sumbawa, dan Lombok bila ada interkoneksi",
+      "en": "Sumbawa residents and industry, and Lombok if interconnected"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pc24"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Perusahaan tambang membuka rencana penggantian listrik batu bara dan gas beserta porsi surya per tahun.",
+     "en": "Mining firms should publish plans to replace coal and gas power, with annual solar shares."
+    },
+    {
+     "id": "Pengembang menawarkan paket PLTS dan baterai untuk pulau kecil dengan operator lokal.",
+     "en": "Developers should offer solar and battery packages for small islands with local operators."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Lelang penggantian diesel per gugus pulau dengan syarat pemeliharaan jangka panjang.",
+     "en": "Tender diesel replacement by island cluster with long-term maintenance requirements."
+    },
+    {
+     "id": "Kaji interkoneksi Sumbawa ke Lombok berdasarkan data beban dan biaya terbuka.",
+     "en": "Study a Sumbawa to Lombok link using open load and cost data."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Selesaikan peta jalan emisi nol bersih 2050 dengan target tahunan dan daftar proyek.",
+     "en": "Finish the 2050 net zero roadmap with annual targets and a project list."
+    },
+    {
+     "id": "Latih teknisi lokal lewat SMK dan balai latihan untuk merawat PLTS.",
+     "en": "Train local technicians through vocational schools to maintain solar plants."
+    }
+   ]
+  },
+  {
+   "kode": "53",
+   "nama": "Nusa Tenggara Timur",
+   "ringkas": {
+    "id": "Matahari dan angin adalah kekuatan utama: PVOUT 1.688 kWh per kWp di Kupang, potensi surya 7.272 MW dan angin 10.188 MW (data 2015), dengan surya baru 25 MW. Hambatan utamanya 31 persen produksi listrik PLN dari diesel (2024) dan konflik panas bumi di Flores.",
+    "en": "Sun and wind are the main strength: 1,688 kWh per kWp PV output at Kupang, 7,272 MW solar and 10,188 MW wind potential (2015 data), with just 25 MW of solar built. The main obstacle is that 31 percent of PLN generation was diesel in 2024, plus geothermal conflict on Flores."
+   },
+   "unggulan": [
+    "surya",
+    "bayu",
+    "panas-bumi"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "PVOUT 1.688 kWh per kWp per tahun di Kupang. Potensi 7.272 MW, terpasang 25 MW (2025). PLN menyiapkan sekitar 614 MW PLTS dan baterai untuk NTB dan NTT sampai 2034 guna menggantikan diesel.",
+      "en": "PV output at Kupang is 1,688 kWh per kWp a year. Potential is 7,272 MW with 25 MW installed (2025). PLN plans about 614 MW of solar and batteries across NTB and NTT to 2034 to replace diesel."
+     },
+     "kabkota": [
+      "5303",
+      "5302",
+      "5371"
+     ],
+     "sumber": [
+      "pc1",
+      "pc2",
+      "pc3",
+      "pc28"
+     ]
+    },
+    {
+     "sumber_daya": "bayu",
+     "isi": {
+      "id": "Potensi 10.188 MW (data 2015), terbesar di antara enam provinsi yang dibahas di berkas ini, tanpa kapasitas terpasang. RUPTL memuat PLTB dengan baterai 50 MW di NTT sampai 2032; tidak ditemukan proyek yang sudah punya kontrak.",
+      "en": "Potential is 10,188 MW (2015 data), the largest of the six provinces in this file, with nothing installed. RUPTL lists 50 MW of wind with batteries in NTT up to 2032; no contracted project was found."
+     },
+     "kabkota": [
+      "5302",
+      "5304"
+     ],
+     "sumber": [
+      "pc1",
+      "pc2",
+      "pc4"
+     ]
+    },
+    {
+     "sumber_daya": "panas-bumi",
+     "isi": {
+      "id": "Sumber daya dan cadangan 1.195 MW, terpasang 24 MW. RUPTL memuat tambahan 177 MW sampai 2033, termasuk Sokoria, Mataloko, Ulumbu, dan Atadei. Warga di Mataloko dan Poco Leok melaporkan dampak pada lahan dan air.",
+      "en": "Resources plus reserves are 1,195 MW with 24 MW installed. RUPTL lists a further 177 MW up to 2033 including Sokoria, Mataloko, Ulumbu and Atadei. Residents at Mataloko and Poco Leok report effects on land and water."
+     },
+     "kabkota": [
+      "5313",
+      "5312",
+      "5311",
+      "5308"
+     ],
+     "sumber": [
+      "pc2",
+      "pc4",
+      "pc29"
+     ]
+    },
+    {
+     "sumber_daya": "laut",
+     "isi": {
+      "id": "Potensi praktis 333 MW dan teknis 1.334 MW (data 2015), belum ada pembangkit. RUPTL memuat pembangkit arus laut 20 MW pada 2028.",
+      "en": "Practical potential is 333 MW and technical 1,334 MW (2015 data), with nothing built. RUPTL lists 20 MW of tidal current power for 2028."
+     },
+     "kabkota": [
+      "5309"
+     ],
+     "sumber": [
+      "pc1",
+      "pc4"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Diesel menyumbang 31 persen produksi listrik PLN pada 2024 dan biaya pokok Timor 2.068 rupiah per kWh (2020), sekitar dua kali rata-rata nasional 1.028 rupiah.",
+      "en": "Diesel supplied 31 percent of PLN generation in 2024 and Timor's generation cost was Rp2,068 per kWh (2020), about twice the national average of Rp1,028."
+     },
+     "sumber": [
+      "pc5",
+      "pc6"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Panas bumi Flores menghadapi penolakan warga yang didampingi Gereja Katolik, dengan riwayat semburan uap tak terkendali di Mataloko.",
+      "en": "Flores geothermal faces opposition from residents supported by the Catholic Church, with a history of an uncontrolled steam blowout at Mataloko."
+     },
+     "sumber": [
+      "pc29"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Sistem pulau terpisah dan rawan bencana: gempa Agustus 2026 merusak PLTS dan baterai di Pulau Palue.",
+      "en": "Island grids are isolated and hazard prone: the August 2026 earthquake damaged solar and batteries on Palue island."
+     },
+     "sumber": [
+      "pc30"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan baterai pengganti diesel",
+      "en": "Solar and batteries replacing diesel"
+     },
+     "skala": {
+      "id": "280 MW PLTS dan baterai dalam RUPTL sampai 2033, bagian dari 614 MW untuk NTB dan NTT",
+      "en": "280 MW of solar and batteries in RUPTL to 2033, part of 614 MW for NTB and NTT"
+     },
+     "kabkota": [
+      "5303",
+      "5302",
+      "5310"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Timor, Sumba, dan Flores",
+      "en": "PLN systems on Timor, Sumba and Flores"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc28",
+      "pc4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pengukuran angin untuk lelang di Sumba dan Timor",
+      "en": "Wind measurement for tenders on Sumba and Timor"
+     },
+     "skala": {
+      "id": "Potensi 10.188 MW; ukuran proyek ditentukan beban pulau",
+      "en": "10,188 MW potential; project size set by island load"
+     },
+     "kabkota": [
+      "5302",
+      "5304"
+     ],
+     "pemakai": {
+      "id": "PLN dan industri pengolahan setempat",
+      "en": "PLN and local processing industry"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pc1"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik untuk rantai dingin perikanan dan pompa air",
+      "en": "Power for fish cold chains and water pumping"
+     },
+     "skala": {
+      "id": "Skala desa dan pelabuhan kecil",
+      "en": "Village and small port scale"
+     },
+     "kabkota": [
+      "5309",
+      "5308",
+      "5314"
+     ],
+     "pemakai": {
+      "id": "Nelayan, koperasi, dan petani",
+      "en": "Fishers, cooperatives and farmers"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Panas bumi Flores hanya dengan persetujuan warga",
+      "en": "Flores geothermal only with community consent"
+     },
+     "skala": {
+      "id": "177 MW dalam RUPTL",
+      "en": "177 MW in RUPTL"
+     },
+     "kabkota": [
+      "5311",
+      "5313",
+      "5312"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Flores",
+      "en": "PLN Flores system"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pc4",
+      "pc29"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pengembang PLTS menyertakan baterai tahan gempa, suku cadang, dan operator desa dalam kontrak.",
+     "en": "Solar developers should include quake-tolerant batteries, spares and village operators in contracts."
+    },
+    {
+     "id": "Investor angin membiayai pengukuran angin setahun penuh sebelum menawarkan kapasitas.",
+     "en": "Wind investors should fund a full year of measurement before proposing capacity."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Dahulukan NTT untuk penggantian diesel dengan penjaminan bagi proyek kecil yang digabung.",
+     "en": "Put NTT first for diesel replacement, with guarantees for bundled small projects."
+    },
+    {
+     "id": "Tinjau ulang lokasi panas bumi yang bermasalah dengan audit independen atas tanah dan air.",
+     "en": "Review contested geothermal sites with an independent audit of land and water."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Buka dialog dan data pemantauan lingkungan di Mataloko, Ulumbu, dan Sokoria.",
+     "en": "Open dialogue and environmental monitoring data at Mataloko, Ulumbu and Sokoria."
+    },
+    {
+     "id": "Siapkan rencana pemulihan listrik pascagempa untuk pulau kecil.",
+     "en": "Prepare post-earthquake power recovery plans for small islands."
+    }
+   ]
+  },
+  {
+   "kode": "61",
+   "nama": "Kalimantan Barat",
+   "ringkas": {
+    "id": "Bauksit dan sawit adalah kekuatan utama: menurut CREA provinsi ini memegang 460 juta dari 552 juta ton cadangan bauksit nasional dan produksi CPO 4,94 juta ton (2025, sementara). Hambatan utamanya listrik: impor dari Sarawak masih diperlukan, pemadaman terjadi Juli 2026, dan rencana smelter bertumpu pada PLTU 1,25 GW.",
+    "en": "Bauxite and palm oil are the main strength: CREA puts 460 of the 552 million tonnes of national bauxite reserves here, and CPO output was 4.94 million tonnes (2025, provisional). The main obstacle is power: imports from Sarawak are still needed, blackouts hit in July 2026, and smelter plans rest on a 1.25 GW coal plant."
+   },
+   "unggulan": [
+    "bauksit",
+    "sawit",
+    "hidro",
+    "surya"
+   ],
+   "analisis": [
+    {
+     "sumber_daya": "bauksit",
+     "isi": {
+      "id": "Cadangan 460 juta ton atau sekitar 83 persen nasional. Kapasitas kilang alumina 5,05 juta ton per tahun menurut CREA, dengan 9,7 juta ton lagi dibangun. Di Mempawah, alumina 1 juta ton per tahun dan smelter aluminium 600.000 ton dibangun sejak Februari 2026.",
+      "en": "Reserves are 460 million tonnes, about 83 percent of the national total. CREA puts alumina refining at 5.05 million tonnes a year, with 9.7 million more under construction. In Mempawah, a 1 million tonne alumina stage and a 600,000 tonne aluminium smelter started construction in February 2026."
+     },
+     "kabkota": [
+      "6104",
+      "6105",
+      "6106",
+      "6103"
+     ],
+     "sumber": [
+      "pc31",
+      "pc32"
+     ],
+     "catatan": {
+      "id": "Nilai investasi Mempawah berbeda antar sumber; detikFinance menulis Rp104,55 triliun.",
+      "en": "Reported Mempawah investment differs between sources; detikFinance states Rp104.55 trillion."
+     }
+    },
+    {
+     "sumber_daya": "sawit",
+     "isi": {
+      "id": "Produksi CPO 4,94 juta ton (2025, angka sementara; 4,96 juta ton pada 2024). Taksiran platform dari data BPS 2023: residu padat dan limbah cair setara daya panas sekitar 2.888 MW, bukan daya listrik. Bioenergi terpasang 156 MW (2025).",
+      "en": "CPO output was 4.94 million tonnes (2025, provisional; 4.96 million in 2024). A platform estimate from 2023 BPS data puts solid and liquid residues at about 2,888 MW thermal equivalent, not electrical capacity. Installed bioenergy is 156 MW (2025)."
+     },
+     "kabkota": [
+      "6105",
+      "6106",
+      "6107"
+     ],
+     "sumber": [
+      "pc2",
+      "pc35",
+      "pc36"
+     ]
+    },
+    {
+     "sumber_daya": "hidro",
+     "isi": {
+      "id": "Potensi 4.737 MW ditambah mikrohidro 124 MW (data 2015), terpasang hanya 7 MW. Kuota PLTA 250 MW disebut dalam rencana pengganti impor listrik.",
+      "en": "Potential is 4,737 MW plus 124 MW of micro hydro (2015 data), with only 7 MW installed. A 250 MW hydro quota appears in the plan to replace imports."
+     },
+     "kabkota": [
+      "6108",
+      "6110"
+     ],
+     "sumber": [
+      "pc1",
+      "pc2",
+      "pc34"
+     ]
+    },
+    {
+     "sumber_daya": "surya",
+     "isi": {
+      "id": "Potensi 20.113 MW (data 2015), terpasang 7 MW. RUPTL memuat PLTS dengan baterai, termasuk Kalbar-1 120 MWp dan Kalbar-2 240 MWp (80 pada 2029 dan 160 pada 2030).",
+      "en": "Potential is 20,113 MW (2015 data) with 7 MW installed. RUPTL lists solar with batteries, including Kalbar-1 at 120 MWp and Kalbar-2 at 240 MWp (80 in 2029 and 160 in 2030)."
+     },
+     "kabkota": [],
+     "sumber": [
+      "pc1",
+      "pc2",
+      "pc4"
+     ]
+    },
+    {
+     "sumber_daya": "pasar-listrik",
+     "isi": {
+      "id": "Beban puncak diperkirakan naik dari 599 MW pada 2025 menjadi 906 MW pada 2034. Impor dari Sarawak tetap diperlukan sampai pembangkit dan transmisi baru beroperasi.",
+      "en": "Peak demand is projected to rise from 599 MW in 2025 to 906 MW in 2034. Imports from Sarawak remain necessary until new plants and lines operate."
+     },
+     "kabkota": [
+      "6171"
+     ],
+     "sumber": [
+      "pc4",
+      "pc34"
+     ]
+    }
+   ],
+   "masalah": [
+    {
+     "isi": {
+      "id": "Kebocoran boiler satu unit PLTU besar memicu pembatasan listrik pada Juli 2026, dan impor dari Sarawak masih menopang sistem.",
+      "en": "A boiler leak at one large coal unit forced load restrictions in July 2026, and imports from Sarawak still support the system."
+     },
+     "sumber": [
+      "pc33",
+      "pc34"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Smelter aluminium Mempawah direncanakan memakai PLTU sendiri 1,25 GW, lebih besar dari beban puncak provinsi sekarang.",
+      "en": "The Mempawah aluminium smelter is planned around a 1.25 GW captive coal plant, larger than the province's current peak demand."
+     },
+     "sumber": [
+      "pc4",
+      "pc31"
+     ]
+    },
+    {
+     "isi": {
+      "id": "Diesel masih 14,6 persen produksi listrik PLN pada 2024 dan biaya pokok sistem 1.539 rupiah per kWh (2020).",
+      "en": "Diesel was still 14.6 percent of PLN generation in 2024, with a generation cost of Rp1,539 per kWh (2020)."
+     },
+     "sumber": [
+      "pc5",
+      "pc6"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "PLTS dan baterai Kalbar",
+      "en": "Kalbar solar with batteries"
+     },
+     "skala": {
+      "id": "Kalbar-1 120 MWp dan Kalbar-2 240 MWp, ditambah PLTS Kalbar Khatulistiwa 50 MW",
+      "en": "Kalbar-1 120 MWp and Kalbar-2 240 MWp, plus 50 MW Kalbar Khatulistiwa solar"
+     },
+     "kabkota": [
+      "6171"
+     ],
+     "pemakai": {
+      "id": "PLN, sistem Khatulistiwa",
+      "en": "PLN Khatulistiwa system"
+     },
+     "waktu": "dekat",
+     "sumber": [
+      "pc4"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biogas limbah cair dan biomassa sawit",
+      "en": "Palm effluent biogas and residue biomass"
+     },
+     "skala": {
+      "id": "Taksiran daya panas 2.888 MW; kapasitas listrik belum dihitung",
+      "en": "Estimated 2,888 MW thermal; electric capacity not calculated"
+     },
+     "kabkota": [
+      "6105",
+      "6106",
+      "6107"
+     ],
+     "pemakai": {
+      "id": "Pabrik sawit, PLN, dan desa sekitar",
+      "en": "Palm mills, PLN and nearby villages"
+     },
+     "waktu": "menengah",
+     "sumber": [
+      "pc35"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTA untuk industri aluminium",
+      "en": "Hydro for the aluminium industry"
+     },
+     "skala": {
+      "id": "Potensi 4.737 MW",
+      "en": "4,737 MW potential"
+     },
+     "kabkota": [
+      "6108",
+      "6110",
+      "6105"
+     ],
+     "pemakai": {
+      "id": "Smelter dan kilang di Mempawah serta PLN",
+      "en": "Mempawah smelter and refinery, and PLN"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pc1",
+      "pc31"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kajian tapak nuklir Bengkayang",
+      "en": "Bengkayang nuclear site study"
+     },
+     "skala": {
+      "id": "Rosatom menawarkan reaktor kecil sekitar 100 MW atau besar hingga 1.200 MW; belum ada keputusan",
+      "en": "Rosatom offered small reactors of about 100 MW or large ones up to 1,200 MW; no decision"
+     },
+     "kabkota": [
+      "6102"
+     ],
+     "pemakai": {
+      "id": "PLN dan industri pengolahan mineral",
+      "en": "PLN and mineral processors"
+     },
+     "waktu": "jauh",
+     "sumber": [
+      "pc4",
+      "pc37",
+      "pc40"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Perusahaan sawit memasang penangkap biogas di pabrik dan menawarkan kelebihan listriknya.",
+     "en": "Palm companies should add biogas capture at mills and offer surplus power."
+    },
+    {
+     "id": "Pemilik smelter dan kilang mengontrak PLTA, surya, atau biomassa sebelum mengunci PLTU baru.",
+     "en": "Smelter and refinery owners should contract hydro, solar or biomass before locking in new coal plants."
+    }
+   ],
+   "pemerintah_pusat": [
+    {
+     "id": "Syaratkan rencana listrik rendah emisi pada izin dan pendanaan smelter Mempawah.",
+     "en": "Require a low emission power plan in Mempawah smelter permits and financing."
+    },
+    {
+     "id": "Percepat transmisi dan studi kelayakan PLTA agar ketergantungan pada satu unit besar dan impor berkurang.",
+     "en": "Speed up transmission and hydro feasibility work to cut reliance on one large unit and on imports."
+    }
+   ],
+   "pemda": [
+    {
+     "id": "Petakan lokasi residu sawit, loading ramp, dan pabrik agar pasokan biomassa bisa ditelusuri.",
+     "en": "Map palm residues, loading ramps and mills so biomass supply is traceable."
+    },
+    {
+     "id": "Libatkan warga Mempawah dan Bengkayang sejak awal dalam kajian smelter, PLTU, dan nuklir.",
+     "en": "Involve Mempawah and Bengkayang residents early in smelter, coal and nuclear studies."
+    }
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Potensi surya, angin, hidro, bioenergi, dan laut per provinsi masih data RUEN 2015; tidak ditemukan pembaruan resmi per provinsi.",
+   "en": "Provincial solar, wind, hydro, bioenergy and ocean potential are still 2015 data; no official provincial update was found."
+  },
+  {
+   "id": "Potensi hidro Bali, NTB, dan NTT hanya tersedia sebagai total kelompok 624 MW; hidro dan laut beberapa provinsi tidak tercantum (null, bukan nol).",
+   "en": "Hydro potential for Bali, NTB and NTT is only given as a 624 MW group total; hydro and ocean are missing for some provinces (null, not zero)."
+  },
+  {
+   "id": "Kapasitas PLTS atap terpasang dan antrean per provinsi tidak ditemukan.",
+   "en": "Installed rooftop solar and queue by province were not found."
+  },
+  {
+   "id": "Revisi RUPTL yang memuat PLTS 100 GWp belum dibaca; rencana per provinsi memakai RUPTL 2025-2034 asli.",
+   "en": "The RUPTL revision adding 100 GWp solar was not read; provincial plans use the original 2025-2034 RUPTL."
+  },
+  {
+   "id": "Status Ijen unit 2 dan keputusan investasi Grindulu pada 2026 tidak terkonfirmasi.",
+   "en": "The 2026 status of Ijen unit 2 and any Grindulu investment decision are unconfirmed."
+  },
+  {
+   "id": "Tidak ditemukan realisasi campuran E5 sesudah Juni 2026 maupun produksi etanol per provinsi.",
+   "en": "No E5 rollout data after June 2026 and no ethanol output by province were found."
+  },
+  {
+   "id": "Perkara hukum panas bumi Flores 2026 tidak dimuat karena laman sumbernya menolak diakses.",
+   "en": "The 2026 court cases on Flores geothermal are omitted because the source pages refused access."
+  },
+  {
+   "id": "Proyek angin NTT yang sudah berkontrak, ekspor listrik dari NTT, serta status Rawa Dano dan PLTB Banten pada 2026 tidak ditemukan.",
+   "en": "No contracted NTT wind project, no NTT power export plan, and no 2026 status for Rawa Dano or Banten wind were found."
+  },
+  {
+   "id": "Kapasitas biogas sawit yang sudah menjual listrik di Kalbar dan daya listrik dari residu tidak diketahui.",
+   "en": "Palm biogas capacity already selling power in Kalbar and the electric capacity from residues are unknown."
+  },
+  {
+   "id": "Impor listrik Sarawak khusus Kalbar tidak punya angka tahun terbaru; sekitar 200 MW yang disebut 2025 adalah total impor Kalimantan.",
+   "en": "No recent figure for Sarawak imports into West Kalimantan alone; the roughly 200 MW cited in 2025 covers Kalimantan as a whole."
+  },
+  {
+   "id": "Usulan PLTB Lombok 99 MW dan status PLTB Banten dalam data Global Energy Monitor tidak dimuat: koordinat Lombok di data platform jatuh di Maluku dan laman GEM menolak diakses.",
+   "en": "The Global Energy Monitor entries for a 99 MW Lombok wind farm and the Banten wind status are omitted: the Lombok coordinates in platform data fall in Maluku and the GEM pages refused access."
+  }
+ ],
+ "sumber": {
+  "pc1": {
+   "judul": "Rencana Umum Energi Nasional, tabel potensi per provinsi (data 2015)",
+   "penerbit": "Pemerintah RI",
+   "tahun": 2017,
+   "tanggal": null,
+   "url": "https://peraturan.bpk.go.id/Details/68772"
+  },
+  "pc2": {
+   "judul": "Handbook of Energy and Economic Statistics of Indonesia 2025",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf"
+  },
+  "pc3": {
+   "judul": "Global Solar Atlas, data jangka panjang di titik ibu kota provinsi",
+   "penerbit": "World Bank Group dan Solargis",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://globalsolaratlas.info/map"
+  },
+  "pc4": {
+   "judul": "RUPTL PT PLN 2025-2034",
+   "penerbit": "PT PLN (Persero), disahkan Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-05-26",
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+  },
+  "pc5": {
+   "judul": "Statistik Ketenagalistrikan 2024",
+   "penerbit": "Ditjen Ketenagalistrikan ESDM",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf"
+  },
+  "pc6": {
+   "judul": "Kepmen ESDM 169.K/HK.02/MEM.M/2021 tentang BPP pembangkitan 2020",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://jdih.esdm.go.id/"
+  },
+  "pc7": {
+   "judul": "Global Coal Plant Tracker, unit untuk pemakaian sendiri",
+   "penerbit": "Global Energy Monitor",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://globalenergymonitor.org/projects/global-coal-plant-tracker/"
+  },
+  "pc8": {
+   "judul": "Peluncuran PLTS 100 GWp diawali 14 PLTS berkapasitas 5,3 GWp",
+   "penerbit": "Sekretariat Negara",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://setneg.go.id/baca/index/presiden_prabowo_luncurkan_plts_100_gwp_diawali_14_plts_berkapasitas_53_gwp"
+  },
+  "pc9": {
+   "judul": "Daftar 14 proyek PLTS tahap awal beserta kapasitas",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://industri.kontan.co.id/news/pemerintah-resmi-mulai-program-plts-100-gwp-14-proyek-pertama-bidik-53-gwp"
+  },
+  "pc10": {
+   "judul": "PLTS terapung Karangkates ditargetkan beroperasi akhir Januari 2027",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-09",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6b18b49020ad0/plts-terapung-karangkates-ditargetkan-beroperasi-akhir-januari-2027"
+  },
+  "pc11": {
+   "judul": "Smelter Manyar Freeport beroperasi kembali",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-09-15",
+   "url": "https://katadata.co.id/berita/energi/6aa9133500524/smelter-manyar-freeport-mulai-beroperasi-kembali-usai-longsor-di-grasberg"
+  },
+  "pc12": {
+   "judul": "Indonesia 35 MW Ijen geothermal power plant starts commercial operations",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2025,
+   "tanggal": "2025-02-10",
+   "url": "https://www.thinkgeoenergy.com/indonesias-35-mw-ijen-geothermal-power-plant-starts-commercial-operations/"
+  },
+  "pc13": {
+   "judul": "Pertamina dan SGN bangun pabrik bioetanol di Banyuwangi",
+   "penerbit": "BCA Sekuritas (mengutip IQPlus)",
+   "tahun": 2026,
+   "tanggal": "2026-02-08",
+   "url": "https://bcasekuritas.co.id/latest-news/news/pertamina-dan-sgn-bangun-pabrik-bioetanol-di-banyuwangi"
+  },
+  "pc14": {
+   "judul": "Mandatori bensin E5, pemasok bioetanol dan kekurangan pasokan",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-06-23",
+   "url": "https://katadata.co.id/ekonomi-hijau/investasi-hijau/6a3a271754135/mandatori-bensin-e5-segera-jalan-ini-pemasok-bioetanol-dan-gap-pasokannya"
+  },
+  "pc15": {
+   "judul": "Antrean PLTS atap industri 218 MW dan skema pendaftaran baru",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-12-15",
+   "url": "https://industri.kontan.co.id/news/antrean-plts-atap-industri-218-mw-skema-pendaftaran-baru-dinilai-jadi-angin-segar"
+  },
+  "pc16": {
+   "judul": "CDIA resmi operasikan PLTS 4,7 MWp di Cilegon",
+   "penerbit": "Katadata",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://katadata.co.id/amp/finansial/bursa/6923fc23c1b93/strategi-cdia-usai-resmi-operasikan-plts-4-5-mwp-di-cilegon/"
+  },
+  "pc17": {
+   "judul": "Pertamina seeks new partner for Sunda Asri CCS project",
+   "penerbit": "Petromindo",
+   "tahun": 2026,
+   "tanggal": "2026-01-22",
+   "url": "https://www.petromindo.com/news/article/pertamina-seeks-new-partner-for-sunda-asri-ccs-project"
+  },
+  "pc18": {
+   "judul": "Penolakan proyek geothermal di Padarincang (opini)",
+   "penerbit": "Kompas Lestari",
+   "tahun": 2024,
+   "tanggal": "2024-10-14",
+   "url": "https://lestari.kompas.com/read/2024/10/14/160439486/penolakan-proyek-geothermal-di-padarincang-dilema-energi-terbarukan?page=all"
+  },
+  "pc19": {
+   "judul": "Laporan tentang PLTU Suralaya dan rencana pensiun dini",
+   "penerbit": "detikX",
+   "tahun": 2026,
+   "tanggal": "2026-08-11",
+   "url": "https://news.detik.com/spotlight/d-8614013/kabar-kabur-suntik-mati-pltu"
+  },
+  "pc20": {
+   "judul": "Bali butuh listrik andal, PLN perkuat kelistrikan",
+   "penerbit": "RRI",
+   "tahun": 2026,
+   "tanggal": "2026-07-31",
+   "url": "https://rri.co.id/denpasar/regional/2615000/bali-butuh-listrik-andal-pln-komitmen-perkuat-kelistrikan-bali"
+  },
+  "pc21": {
+   "judul": "Gubernur Bali minta PLN tak batasi PLTS atap",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-07-14",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6a55d26c01477/bali-targetkan-mandiri-energi-bersih-gubernur-minta-pln-tak-batasi-plts-atap"
+  },
+  "pc22": {
+   "judul": "Hotel hingga restoran di lima kawasan Bali wajib pakai PLTS",
+   "penerbit": "detikBali",
+   "tahun": 2026,
+   "tanggal": "2026-08-06",
+   "url": "https://www.detik.com/bali/berita/d-8606813/koster-wajibkan-hotel-hingga-restoran-di-5-kawasan-pakai-plts"
+  },
+  "pc23": {
+   "judul": "Dari Gilimanuk hingga Pulau Rengit, program PLTS 100 GWp",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/dari-gilimanuk-hingga-pulau-rengit-program-plts-100-gwp-dorong-kemandirian-energi-nasional"
+  },
+  "pc24": {
+   "judul": "Potensi energi surya Pulau Sumbawa 8,64 GW menurut IESR",
+   "penerbit": "Jawa Pos",
+   "tahun": 2026,
+   "tanggal": "2026-06-08",
+   "url": "https://www.jawapos.com/energi/2606080262/target-plts-100-gw-iesr-pulau-sumbawa-punya-potensi-energi-surya-864-gw"
+  },
+  "pc25": {
+   "judul": "Pasokan listrik Lombok saat MotoGP Mandalika 2026",
+   "penerbit": "Metro TV News",
+   "tahun": 2026,
+   "tanggal": "2026-10-10",
+   "url": "https://www.metrotvnews.com/read/kqYC01BG-pln-pastikan-pasokan-listrik-andal-selama-sprint-race-motogp"
+  },
+  "pc26": {
+   "judul": "Perawatan terencana smelter tembaga Amman di Sumbawa Barat",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-07-14",
+   "url": "https://wartaekonomi.co.id/read622499/amman-siapkan-perawatan-terencana-untuk-optimalkan-kinerja-smelter-tembaga-di-ntb"
+  },
+  "pc27": {
+   "judul": "Amman bangun listrik mandiri, Walhi soroti ketimpangan energi NTB",
+   "penerbit": "Dunia Energi",
+   "tahun": 2026,
+   "tanggal": "2026-11-30",
+   "url": "https://www.dunia-energi.com/amman-mineral-serap-sepertiga-listrik-ntb-ratusan-pulau-kecil-masih-gelap/"
+  },
+  "pc28": {
+   "judul": "PLN UIP Nusra siapkan 614 MW PLTS dan baterai pengganti PLTD",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-17",
+   "url": "https://listrikindonesia.com/detail/21821/gantikan-pltd-pln-uip-nusra-siap-bangun-614-mw-plts"
+  },
+  "pc29": {
+   "judul": "Panas bumi Nusa Tenggara Timur dan krisis informasi",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://katadata.co.id/analisisdata/6a291134008ff/panas-bumi-nusa-tenggara-timur-ketika-janji-energi-bersih-terbentur-krisis-informasi"
+  },
+  "pc30": {
+   "judul": "PLN pulihkan listrik Flores pascagempa",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-08-17",
+   "url": "https://cnbcindonesia.com/news/20260817151938-4-760042/pulihkan-listrik-pln-kirim-tim-recovery-ke-flores-ntt"
+  },
+  "pc31": {
+   "judul": "Hilirisasi aluminium Indonesia: mengulang jejak nikel menuju lonjakan PLTU captive",
+   "penerbit": "CREA",
+   "tahun": 2026,
+   "tanggal": "2026-07-02",
+   "url": "https://energyandcleanair.org/wp/wp-content/uploads/2026/07/ID-Hilirisasi-aluminium-Indonesia_-Mengulang-jejak-nikel-menuju-lonjakan-PLTU-captive.pdf"
+  },
+  "pc32": {
+   "judul": "Smelter aluminium dan alumina Mempawah mulai dibangun",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-02-06",
+   "url": "https://finance.detik.com/energi/d-8344597/smelter-rp-104-triliun-di-mempawah-mulai-dibangun"
+  },
+  "pc33": {
+   "judul": "PLN: kebocoran boiler PLTU penyebab pemadaman di Kalbar",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-07-09",
+   "url": "https://katadata.co.id/berita/energi/6a4f205374111/pln-sebut-kebocoran-boiler-pltu-jadi-penyebab-pemadaman-listrik-di-kalbar"
+  },
+  "pc34": {
+   "judul": "Indonesia perpanjang impor listrik dari Malaysia",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2025,
+   "tanggal": "2025-10-17",
+   "url": "https://www.bloombergtechnoz.com/detail-news/87486/indonesia-perpanjang-impor-listrik-dari-malaysia-kuota-200-mw/2"
+  },
+  "pc35": {
+   "judul": "Statistik Kelapa Sawit Indonesia 2023 (dasar taksiran residu di platform)",
+   "penerbit": "Badan Pusat Statistik",
+   "tahun": 2024,
+   "tanggal": "2024-11-29",
+   "url": "https://www.bps.go.id/id/publication/2024/11/29/d5dcb42ab730df1be4339c34/statistik-kelapa-sawit-indonesia-2023"
+  },
+  "pc36": {
+   "judul": "Produksi CPO 2025, angka sementara Kementerian Pertanian",
+   "penerbit": "Akurat",
+   "tahun": 2026,
+   "tanggal": "2026-03-01",
+   "url": "https://akurat.co/riil/837126/mentan-amran-produksi-cpo-2025-tembus-46-55-juta-ton"
+  },
+  "pc37": {
+   "judul": "Rosatom tawarkan dua opsi reaktor nuklir di Kalimantan Barat",
+   "penerbit": "Republika",
+   "tahun": 2026,
+   "tanggal": "2026-02-27",
+   "url": "https://ekonomi.republika.co.id/berita/tb43kk490/rosatom-tawarkan-dua-opsi-reaktor-nuklir-di-kalimantan-barat"
+  },
+  "pc38": {
+   "judul": "Strategi PLN membangun 100 GW PLTS",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-07-03",
+   "url": "https://www.cnbcindonesia.com/news/20260703161602-4-747904/bos-pln-beberkan-strategi-bangun-100-gw-plts"
+  },
+  "pc39": {
+   "judul": "Tahapan mandatori bioetanol menurut Kepmen ESDM 113.K/EK.05/MEM.E/2026",
+   "penerbit": "Bloomberg Technoz",
+   "tahun": 2026,
+   "tanggal": "2026-09-09",
+   "url": "https://www.bloombergtechnoz.com/detail-news/120994/mandatori-bioetanol-jawa-bertahap-2026-bali-lampung-menyusul/2"
+  },
+  "pc40": {
+   "judul": "Kaji tsunami, BRIN dan BMKG uji kelayakan lokasi PLTN Pantai Gosong, Kalimantan",
+   "penerbit": "Kompas.com (Lestari)",
+   "tahun": 2025,
+   "tanggal": "2025-04-15",
+   "url": "https://lestari.kompas.com/read/2025/04/15/110000186/kaji-tsunami-brin-bmkg-uji-kelayakan-lokasi-pltn-pantai-gosong-kalimantan?page=all"
+  }
+ }
+}

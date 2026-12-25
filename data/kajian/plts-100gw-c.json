@@ -1,0 +1,2718 @@
+{
+ "mengapa": [
+  {
+   "alasan": {
+    "id": "Solar diesel adalah listrik paling mahal yang masih dipakai, dan surya dengan baterai lebih murah.",
+    "en": "Diesel power is the costliest electricity still in use, and solar with batteries is cheaper."
+   },
+   "bukti": {
+    "id": "IEEFA (April 2026): surya plus baterai USD0,08 sampai 0,20 per kWh, diesel USD0,29 sampai 0,65. Pemerintah memperkirakan penghematan sampai 6 juta kiloliter solar per tahun.",
+    "en": "IEEFA (April 2026): solar plus storage costs USD0.08 to 0.20 per kWh, diesel USD0.29 to 0.65. The government estimates savings of up to 6 million kilolitres of diesel a year."
+   },
+   "bila_tidak": {
+    "id": "Subsidi dan impor solar terus membebani anggaran dan pasokan pulau kecil tetap rentan harga minyak.",
+    "en": "Diesel subsidies and imports keep weighing on the budget and small islands stay exposed to oil prices."
+   },
+   "sumber": [
+    "ieefa_diesel",
+    "esdm_launch"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Masih ada desa tanpa listrik dan desa yang hanya menyala beberapa jam.",
+    "en": "Some villages still have no power and others only a few hours a day."
+   },
+   "bukti": {
+    "id": "Menteri ESDM menyebut sekitar 11.000 desa belum berlistrik (16 Oktober 2026). Di Pulau Sembur genset sebelumnya hanya menyala 3 sampai 4 jam per malam.",
+    "en": "The energy minister cited about 11,000 villages without power (16 October 2026). On Sembur Island gensets previously ran only 3 to 4 hours a night."
+   },
+   "bila_tidak": {
+    "id": "Sekolah, layanan kesehatan, dan usaha desa tetap tertahan.",
+    "en": "Schools, health services and village businesses stay held back."
+   },
+   "sumber": [
+    "detik_desa",
+    "kd_sembur_okt"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Jarak antara kapasitas terpasang dan target sangat lebar, sehingga 2027 sampai 2028 menentukan.",
+    "en": "The gap between installed capacity and the target is very wide, so 2027 to 2028 is decisive."
+   },
+   "bukti": {
+    "id": "Kapasitas surya baru 1,5 GW pada akhir 2025, sedangkan target 100 GWp dalam tiga tahun. Tahap awal 14 proyek sekitar 5,2 GWp.",
+    "en": "Installed solar was 1.5 GW at end-2025 against a 100 GWp target in three years. The first 14 projects total about 5.2 GWp."
+   },
+   "bila_tidak": {
+    "id": "Target lewat, investor pabrik dan pembiaya menunggu, dan komitmen yang dipamerkan di COP31 kehilangan bobot.",
+    "en": "The target slips, manufacturers and lenders wait, and the pledge showcased at COP31 loses weight."
+   },
+   "sumber": [
+    "ember_gov",
+    "iesr_q1",
+    "setkab",
+    "ann_cop"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Program ini peluang industri dan lapangan kerja.",
+    "en": "The program is an industry and jobs opportunity."
+   },
+   "bukti": {
+    "id": "Pemerintah memperkirakan investasi US$73 miliar (Rp1.140 triliun) dan 5,52 juta pekerjaan kumulatif. IESR memakai angka jauh lebih rendah, sekitar 118 ribu pekerjaan hijau baru.",
+    "en": "The government estimates US$73 billion (Rp1,140 trillion) of investment and 5.52 million cumulative jobs. IESR's figure is far lower, about 118 thousand new green jobs."
+   },
+   "bila_tidak": {
+    "id": "Modul, baterai, dan jasa rekayasa dipasok dari luar tanpa membangun kemampuan di dalam negeri.",
+    "en": "Modules, batteries and engineering are imported without building domestic capability."
+   },
+   "sumber": [
+    "kd_launch",
+    "esdm_launch",
+    "betahita"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Listrik siang dan malam membuka kegiatan produktif di desa pesisir dan pulau.",
+    "en": "Day and night power opens productive activity in coastal and island villages."
+   },
+   "bukti": {
+    "id": "Pulau Sembur: PLTS 1 MWp, baterai 1 MWh, gudang dingin dan pabrik es. Pulau Rengit: nyala naik dari 12 menjadi 24 jam dan biaya pokok turun 26 persen.",
+    "en": "Sembur Island: 1 MWp solar, 1 MWh battery, cold storage and an ice plant. Rengit Island: supply rose from 12 to 24 hours and the cost of supply fell 26 percent."
+   },
+   "bila_tidak": {
+    "id": "Nilai tambah hasil laut dan pertanian tetap hilang di desa.",
+    "en": "Value from fisheries and farm produce keeps being lost in villages."
+   },
+   "sumber": [
+    "kd_sembur_mei",
+    "esdm_launch"
+   ]
+  },
+  {
+   "alasan": {
+    "id": "Keberatan terkuat: pembangkit desa yang seragam dan tanpa pengelola mudah mangkrak.",
+    "en": "Strongest objection: uniform village plants without a capable operator are easily abandoned."
+   },
+   "bukti": {
+    "id": "Dari 500 PLTS komunal 2011 sampai 2015, sedikitnya 10 persen sudah rusak pada 2015. Baru sekitar 1 persen dari 80.000 koperasi desa beroperasi. IESR memperingatkan pendekatan seragam berisiko.",
+    "en": "Of 500 community solar systems built 2011 to 2015, at least 10 percent had broken down by 2015. Only about 1 percent of the 80,000 village cooperatives operate. IESR warns a uniform approach is risky."
+   },
+   "bila_tidak": {
+    "id": "Sanggahan ini benar bila dipaksakan. Jawabannya studi kelayakan per desa, dana pemeliharaan, operator terlatih, dan pembangunan bertahap; tanpa itu program sebaiknya ditahan.",
+    "en": "The objection holds if the design is forced. The answer is per-village feasibility, a maintenance fund, trained operators and phasing; without them the rollout should be held back."
+   },
+   "sumber": [
+    "gcb",
+    "iesr_model"
+   ],
+   "sanggahan": true
+  }
+ ],
+ "integrasi": [
+  {
+   "sistem": {
+    "id": "Rencana usaha penyediaan tenaga listrik (RUPTL) PLN",
+    "en": "PLN electricity supply plan (RUPTL)"
+   },
+   "keadaan": {
+    "id": "ESDM menyatakan 100 GW masuk revisi (3 Agustus 2026); revisi belum ditemukan terbit per 25 Desember 2026.",
+    "en": "The energy ministry says the 100 GW is in the revision (3 August 2026); no issued revision was found as of 25 December 2026."
+   },
+   "cara_sambung": {
+    "id": "Daftar lokasi, kapasitas PLTS, baterai, dan penguatan jaringan per sistem dimasukkan ke revisi.",
+    "en": "Put sites, solar, storage and grid reinforcement per system into the revision."
+   },
+   "syarat": {
+    "id": "Pengesahan menteri dan kajian daya tampung tiap sistem.",
+    "en": "Ministerial approval and a hosting-capacity study for each system."
+   },
+   "kesiapan": 1,
+   "sumber": [
+    "cnbc_ruptl",
+    "cnbc_perpres"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Perpres PLTS 100 GWp (rancangan)",
+    "en": "Draft presidential regulation on 100 GWp solar"
+   },
+   "keadaan": {
+    "id": "Rancangan diteken Menteri ESDM 10 Desember 2026, tetapi belum terbit; pada 22 Desember ESDM menyebut penyusunannya masih berjalan.",
+    "en": "The energy minister signed the draft on 10 December 2026 but it is not issued; on 22 December the ministry said drafting continued."
+   },
+   "cara_sambung": {
+    "id": "Menjadi payung pengadaan, lahan, peran koperasi, dan skema pembelian.",
+    "en": "Serve as the basis for procurement, land, cooperative roles and offtake."
+   },
+   "syarat": {
+    "id": "Terbit dengan skema harga dan pembagian risiko yang jelas.",
+    "en": "Issuance with a clear price scheme and risk allocation."
+   },
+   "kesiapan": 1,
+   "sumber": [
+    "kd_teken",
+    "cnbc_perpres"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Perpres 112/2022 dan harga patokan PLTS",
+    "en": "Perpres 112/2022 and solar ceiling tariffs"
+   },
+   "keadaan": {
+    "id": "Berlaku; revisi sedang diharmonisasi. PLTS sampai 1 MW paling tinggi 11,47 sen USD per kWh dikali faktor lokasi untuk tahun 1 sampai 10, lalu 6,88; baterai tambahan paling tinggi 60 persen.",
+    "en": "In force; a revision is being harmonised. Solar up to 1 MW is capped at US cents 11.47 per kWh times a location factor for years 1 to 10, then 6.88; storage adds at most 60 percent."
+   },
+   "cara_sambung": {
+    "id": "Harga PLTS desa diturunkan dari patokan ini, lalu ditambah komponen ketersediaan baterai.",
+    "en": "Derive village tariffs from these caps, then add an availability payment for storage."
+   },
+   "syarat": {
+    "id": "Revisi mengakui biaya sistem kecil terpencil.",
+    "en": "The revision recognises the cost of small remote systems."
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "perpres112",
+    "cnbc_perpres"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Koperasi Desa Merah Putih",
+    "en": "Merah Putih village cooperatives"
+   },
+   "keadaan": {
+    "id": "PLN menyiapkan skema 100 kW per desa dengan koperasi sebagai operator dan PLN pembeli; rancangan lain menyebut jaringan mini sekitar 1 MW per desa. Baru sekitar 1 persen koperasi beroperasi.",
+    "en": "PLN is preparing a 100 kW per village scheme with the cooperative as operator and PLN as buyer; another design cites mini-grids of about 1 MW per village. Only about 1 percent of cooperatives operate."
+   },
+   "cara_sambung": {
+    "id": "Koperasi mengelola lahan, penagihan, dan perawatan ringan; operator teknis dipegang mitra berpengalaman.",
+    "en": "Cooperatives handle land, billing and light maintenance; an experienced partner runs the technical side."
+   },
+   "syarat": {
+    "id": "Penilaian kesiapan koperasi dan kontrak pemeliharaan.",
+    "en": "A readiness assessment and a maintenance contract."
+   },
+   "kesiapan": 1,
+   "sumber": [
+    "cnbc_pln",
+    "rap",
+    "gcb"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Dedieselisasi PLTD PLN",
+    "en": "PLN diesel replacement"
+   },
+   "keadaan": {
+    "id": "PLTD tersebar di 741 lokasi; tahap awal 13 GW diprioritaskan menggantikan diesel.",
+    "en": "Diesel plants sit at 741 sites; an initial 13 GW is prioritised to replace diesel."
+   },
+   "cara_sambung": {
+    "id": "Mulai dari PLTD dengan biaya tertinggi; diesel tetap sebagai cadangan pada masa peralihan.",
+    "en": "Start with the costliest diesel sites; keep diesel as backup during transition."
+   },
+   "syarat": {
+    "id": "Data beban per jam dan konsumsi bahan bakar tiap lokasi dibuka.",
+    "en": "Open hourly load and fuel data per site."
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "cnbc_pln",
+    "ieefa_diesel"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Program listrik desa dan elektrifikasi pulau",
+    "en": "Village and island electrification programs"
+   },
+   "keadaan": {
+    "id": "Peluncuran 25 Agustus 2026 mencakup proyek pulau seperti Sembur (0,92 MWp) dan Rengit (0,078 MWp).",
+    "en": "The 25 August 2026 launch included island projects such as Sembur (0.92 MWp) and Rengit (0.078 MWp)."
+   },
+   "cara_sambung": {
+    "id": "Desa tanpa listrik dilayani paket PLTS plus baterai dalam program listrik desa.",
+    "en": "Serve unpowered villages with solar plus storage packages within the village electrification program."
+   },
+   "syarat": {
+    "id": "Anggaran perawatan dan suku cadang, bukan hanya pembangunan.",
+    "en": "Budget for maintenance and spares, not only construction."
+   },
+   "kesiapan": 3,
+   "sumber": [
+    "esdm_launch"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Pinjaman lembaga pembangunan dan JETP ke PLN",
+    "en": "Development bank and JETP lending to PLN"
+   },
+   "keadaan": {
+    "id": "Komitmen US$2,94 miliar dari enam pemberi pinjaman diamankan PLN di COP31, sekitar US$1,1 miliar lewat JETP; komitmen belum berarti cair. ADB menyetujui US$470 juta (November 2025).",
+    "en": "PLN secured US$2.94 billion of commitments from six lenders at COP31, about US$1.1 billion via JETP; commitments are not disbursements. ADB approved US$470 million (November 2025)."
+   },
+   "cara_sambung": {
+    "id": "Jaringan, baterai, dan paket PLTS didanai lewat jendela pinjaman berbasis hasil.",
+    "en": "Fund grid, storage and solar packages through results-based lending."
+   },
+   "syarat": {
+    "id": "Daftar proyek siap danai dan kesiapan pengadaan.",
+    "en": "A bankable project list and procurement readiness."
+   },
+   "kesiapan": 2,
+   "sumber": [
+    "dealroom",
+    "adb_loan",
+    "afd"
+   ]
+  },
+  {
+   "sistem": {
+    "id": "Penyediaan lahan lewat Badan Bank Tanah",
+    "en": "Land through the Land Bank Agency"
+   },
+   "keadaan": {
+    "id": "Nota kesepahaman PLN dan Badan Bank Tanah ditandatangani 23 Desember 2026; lokasi belum diumumkan.",
+    "en": "PLN and the Land Bank Agency signed an MoU on 23 December 2026; no sites announced."
+   },
+   "cara_sambung": {
+    "id": "Peta lahan bank tanah ditumpangkan dengan gardu dan beban.",
+    "en": "Overlay land bank parcels with substations and load."
+   },
+   "syarat": {
+    "id": "Status tanah bersih dan tidak bersengketa.",
+    "en": "Clear, undisputed land status."
+   },
+   "kesiapan": 1,
+   "sumber": [
+    "kd_bank"
+   ]
+  }
+ ],
+ "jejaring": {
+  "simpul": [
+   {
+    "id": "presiden",
+    "nama": "Presiden Republik Indonesia",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Meluncurkan program dan mengesahkan Perpres",
+     "en": "Launched the program and signs the regulation"
+    },
+    "org_id": null
+   },
+   {
+    "id": "esdm",
+    "nama": "Kementerian Energi dan Sumber Daya Mineral",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Regulator, perumus Perpres dan harga",
+     "en": "Regulator, drafts the regulation and tariffs"
+    },
+    "org_id": "l_7278e0528a"
+   },
+   {
+    "id": "kemenkop",
+    "nama": "Kementerian Koperasi",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Pembina koperasi desa",
+     "en": "Supervises village cooperatives"
+    },
+    "org_id": null
+   },
+   {
+    "id": "kemdikti",
+    "nama": "Kementerian Pendidikan Tinggi, Sains, dan Teknologi",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Mengerahkan keahlian kampus",
+     "en": "Mobilises university expertise"
+    },
+    "org_id": null
+   },
+   {
+    "id": "banktanah",
+    "nama": "Badan Bank Tanah",
+    "jenis": "pemerintah",
+    "peran": {
+     "id": "Identifikasi lahan",
+     "en": "Identifies land"
+    },
+    "org_id": null
+   },
+   {
+    "id": "pln",
+    "nama": "PT PLN (Persero)",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pembeli listrik dan pelaksana",
+     "en": "Offtaker and implementer"
+    },
+    "org_id": "su_ed074ff5"
+   },
+   {
+    "id": "plnnp",
+    "nama": "PT PLN Nusantara Power",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pengembang PLTS terapung",
+     "en": "Floating solar developer"
+    },
+    "org_id": "p_ff7a390a42"
+   },
+   {
+    "id": "pnre",
+    "nama": "PT Pertamina New & Renewable Energy",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Pembangun proyek koperasi Sembur",
+     "en": "Built the Sembur cooperative plant"
+    },
+    "org_id": "p_10e0dde689"
+   },
+   {
+    "id": "danantara",
+    "nama": "Badan Pengelola Investasi Daya Anagata Nusantara",
+    "jenis": "bumn",
+    "peran": {
+     "id": "Penghimpun investor",
+     "en": "Gathers investors"
+    },
+    "org_id": "l_43f00f6a72"
+   },
+   {
+    "id": "kdmp",
+    "nama": "Koperasi Desa/Kelurahan Merah Putih",
+    "jenis": "masyarakat",
+    "peran": {
+     "id": "Rencana operator PLTS desa",
+     "en": "Planned village plant operator"
+    },
+    "org_id": null
+   },
+   {
+    "id": "sembur",
+    "nama": "Warga Pulau Sembur, Batam",
+    "jenis": "masyarakat",
+    "peran": {
+     "id": "Pengguna listrik proyek percontohan",
+     "en": "Users of the pilot plant"
+    },
+    "org_id": null
+   },
+   {
+    "id": "masdar",
+    "nama": "Masdar",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Mitra PLTS terapung Cirata",
+     "en": "Cirata floating solar partner"
+    },
+    "org_id": "p_45c7d8a27f"
+   },
+   {
+    "id": "tsingshan",
+    "nama": "Tsingshan",
+    "jenis": "swasta",
+    "peran": {
+     "id": "Calon investor, masih penjajakan",
+     "en": "Prospective investor, still exploratory"
+    },
+    "org_id": "in_abdca05a83"
+   },
+   {
+    "id": "meti",
+    "nama": "Masyarakat Energi Terbarukan Indonesia",
+    "jenis": "asosiasi",
+    "peran": {
+     "id": "Advokasi dan temu pelaku",
+     "en": "Advocacy and convening"
+    },
+    "org_id": "l_41bf1f0b41"
+   },
+   {
+    "id": "iesr",
+    "nama": "Institute for Essential Services Reform",
+    "jenis": "riset",
+    "peran": {
+     "id": "Kajian model desa dan kebutuhan investasi",
+     "en": "Studies village models and investment needs"
+    },
+    "org_id": null
+   },
+   {
+    "id": "ieefa",
+    "nama": "Institute for Energy Economics and Financial Analysis",
+    "jenis": "riset",
+    "peran": {
+     "id": "Kajian keuangan dan dedieselisasi",
+     "en": "Finance and diesel replacement analysis"
+    },
+    "org_id": null
+   },
+   {
+    "id": "ember",
+    "nama": "Ember",
+    "jenis": "riset",
+    "peran": {
+     "id": "Kajian tata kelola dan baterai",
+     "en": "Governance and storage analysis"
+    },
+    "org_id": "in_b85adbd893"
+   },
+   {
+    "id": "rap",
+    "nama": "Regulatory Assistance Project",
+    "jenis": "riset",
+    "peran": {
+     "id": "Kajian regulasi",
+     "en": "Regulatory analysis"
+    },
+    "org_id": null
+   },
+   {
+    "id": "brin",
+    "nama": "Badan Riset dan Inovasi Nasional",
+    "jenis": "riset",
+    "peran": {
+     "id": "Riset microgrid dan baterai",
+     "en": "Microgrid and storage research"
+    },
+    "org_id": "l_973f60de15"
+   },
+   {
+    "id": "kitech",
+    "nama": "Korea Institute of Industrial Technology",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Mitra riset PLTS dan baterai",
+     "en": "Solar and storage research partner"
+    },
+    "org_id": null
+   },
+   {
+    "id": "adb",
+    "nama": "Asian Development Bank",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman berbasis hasil",
+     "en": "Results-based lending"
+    },
+    "org_id": "in_9a375db244"
+   },
+   {
+    "id": "worldbank",
+    "nama": "World Bank",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pembiayaan hijau PLN",
+     "en": "Green finance to PLN"
+    },
+    "org_id": "in_0d1892cd4f"
+   },
+   {
+    "id": "afd",
+    "nama": "Agence Française de Développement",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pinjaman berbasis hasil",
+     "en": "Results-based lending"
+    },
+    "org_id": null
+   },
+   {
+    "id": "kfw",
+    "nama": "KfW",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pembiayaan hijau PLN",
+     "en": "Green finance to PLN"
+    },
+    "org_id": null
+   },
+   {
+    "id": "jica",
+    "nama": "Japan International Cooperation Agency",
+    "jenis": "pendana",
+    "peran": {
+     "id": "Pembiayaan hijau PLN",
+     "en": "Green finance to PLN"
+    },
+    "org_id": "in_eb327fef3a"
+   },
+   {
+    "id": "jetp",
+    "nama": "Just Energy Transition Partnership Indonesia",
+    "jenis": "internasional",
+    "peran": {
+     "id": "Saluran sebagian pembiayaan",
+     "en": "Channel for part of the finance"
+    },
+    "org_id": "l_c455b2f724"
+   }
+  ],
+  "tautan": [
+   {
+    "dari": "presiden",
+    "ke": "esdm",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Menteri ESDM melapor saat peluncuran",
+     "en": "Energy minister reported at launch"
+    },
+    "sumber": [
+     "setkab"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "pln",
+    "jenis": "mengatur",
+    "ket": {
+     "id": "Revisi RUPTL memuat 100 GW",
+     "en": "RUPTL revision carries the 100 GW"
+    },
+    "sumber": [
+     "cnbc_ruptl"
+    ]
+   },
+   {
+    "dari": "pln",
+    "ke": "kdmp",
+    "jenis": "membeli",
+    "ket": {
+     "id": "Rencana: PLN membeli, koperasi mengoperasikan 100 kW per desa",
+     "en": "Plan: PLN buys, cooperative operates 100 kW per village"
+    },
+    "sumber": [
+     "cnbc_pln"
+    ]
+   },
+   {
+    "dari": "pln",
+    "ke": "kdmp",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Koperasi menjadi agen pembayaran listrik",
+     "en": "Cooperatives act as electricity payment agents"
+    },
+    "sumber": [
+     "cnbc_pln"
+    ]
+   },
+   {
+    "dari": "pln",
+    "ke": "banktanah",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "MoU lahan 23 Desember 2026",
+     "en": "Land MoU of 23 December 2026"
+    },
+    "sumber": [
+     "kd_bank"
+    ]
+   },
+   {
+    "dari": "kemenkop",
+    "ke": "kdmp",
+    "jenis": "mengawasi",
+    "ket": {
+     "id": "Deputi pengembangan usaha memantau proyek",
+     "en": "Deputy monitors the project"
+    },
+    "sumber": [
+     "it_sembur"
+    ]
+   },
+   {
+    "dari": "kemenkop",
+    "ke": "pnre",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Kolaborasi proyek Sembur",
+     "en": "Sembur collaboration"
+    },
+    "sumber": [
+     "it_sembur"
+    ]
+   },
+   {
+    "dari": "pnre",
+    "ke": "sembur",
+    "jenis": "membangun",
+    "ket": {
+     "id": "PLTS 1 MWp dengan baterai 1 MWh",
+     "en": "1 MWp solar with 1 MWh battery"
+    },
+    "sumber": [
+     "it_sembur",
+     "kd_sembur_okt"
+    ]
+   },
+   {
+    "dari": "kdmp",
+    "ke": "sembur",
+    "jenis": "memasok",
+    "ket": {
+     "id": "Listrik lewat koperasi untuk gudang dingin dan warga",
+     "en": "Cooperative power for cold storage and residents"
+    },
+    "sumber": [
+     "it_sembur",
+     "kd_sembur_mei"
+    ]
+   },
+   {
+    "dari": "danantara",
+    "ke": "kemdikti",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Kampus dilibatkan untuk percepatan",
+     "en": "Universities engaged to speed delivery"
+    },
+    "sumber": [
+     "cnn_dan"
+    ]
+   },
+   {
+    "dari": "danantara",
+    "ke": "pln",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Perhitungan bersama potensi 17 GW",
+     "en": "Joint estimate of 17 GW"
+    },
+    "sumber": [
+     "cnn_dan"
+    ]
+   },
+   {
+    "dari": "esdm",
+    "ke": "danantara",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Perhitungan bersama potensi 17 GW",
+     "en": "Joint estimate of 17 GW"
+    },
+    "sumber": [
+     "cnn_dan"
+    ]
+   },
+   {
+    "dari": "tsingshan",
+    "ke": "danantara",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Penjajakan keikutsertaan (8 Oktober 2026)",
+     "en": "Exploratory participation (8 October 2026)"
+    },
+    "sumber": [
+     "we_tsing"
+    ]
+   },
+   {
+    "dari": "plnnp",
+    "ke": "masdar",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Kajian perluasan Cirata sampai 500 MWac",
+     "en": "Study to expand Cirata up to 500 MWac"
+    },
+    "sumber": [
+     "kd_cirata"
+    ]
+   },
+   {
+    "dari": "pln",
+    "ke": "plnnp",
+    "jenis": "memiliki",
+    "ket": {
+     "id": "PLN Nusantara Power adalah subholding pembangkitan PLN",
+     "en": "PLN Nusantara Power is PLN's generation subholding"
+    },
+    "sumber": [
+     "pln_sub"
+    ]
+   },
+   {
+    "dari": "meti",
+    "ke": "esdm",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "METI menyelenggarakan IndoEBTKE ConEx 2026 bersama Kementerian ESDM",
+     "en": "METI co-organised IndoEBTKE ConEx 2026 with the energy ministry"
+    },
+    "sumber": [
+     "conex_meti",
+     "esdm_conex"
+    ]
+   },
+   {
+    "dari": "iesr",
+    "ke": "kdmp",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Tiga model pengelolaan PLTS desa",
+     "en": "Three village operating models"
+    },
+    "sumber": [
+     "iesr_model"
+    ]
+   },
+   {
+    "dari": "iesr",
+    "ke": "esdm",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Kajian kebutuhan investasi program",
+     "en": "Program investment study"
+    },
+    "sumber": [
+     "betahita"
+    ]
+   },
+   {
+    "dari": "ieefa",
+    "ke": "pln",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Dedieselisasi dan pembiayaan",
+     "en": "Diesel replacement and finance"
+    },
+    "sumber": [
+     "ieefa_diesel",
+     "ieefa_fin"
+    ]
+   },
+   {
+    "dari": "ember",
+    "ke": "esdm",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Usulan reformasi tata kelola",
+     "en": "Governance reform proposals"
+    },
+    "sumber": [
+     "ember_gov"
+    ]
+   },
+   {
+    "dari": "rap",
+    "ke": "esdm",
+    "jenis": "meneliti",
+    "ket": {
+     "id": "Opsi kebijakan untuk 100 GW",
+     "en": "Policy options for the 100 GW"
+    },
+    "sumber": [
+     "rap"
+    ]
+   },
+   {
+    "dari": "brin",
+    "ke": "pln",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Microgrid PLTS dengan penyimpanan",
+     "en": "Solar microgrid with storage"
+    },
+    "sumber": [
+     "brin_pln"
+    ]
+   },
+   {
+    "dari": "brin",
+    "ke": "kitech",
+    "jenis": "bermitra",
+    "ket": {
+     "id": "Sistem PLTS, baterai, dan pengisian kendaraan",
+     "en": "Solar, battery and charging system"
+    },
+    "sumber": [
+     "brin_kitech"
+    ]
+   },
+   {
+    "dari": "adb",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "US$470 juta (2025) dan komitmen 2026",
+     "en": "US$470 million (2025) and 2026 commitments"
+    },
+    "sumber": [
+     "adb_loan",
+     "dealroom"
+    ]
+   },
+   {
+    "dari": "worldbank",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Komitmen pembiayaan hijau",
+     "en": "Green finance commitment"
+    },
+    "sumber": [
+     "dealroom"
+    ]
+   },
+   {
+    "dari": "afd",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "EUR260,2 juta (15 Juli 2026)",
+     "en": "EUR260.2 million (15 July 2026)"
+    },
+    "sumber": [
+     "afd"
+    ]
+   },
+   {
+    "dari": "kfw",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Komitmen pembiayaan hijau",
+     "en": "Green finance commitment"
+    },
+    "sumber": [
+     "dealroom"
+    ]
+   },
+   {
+    "dari": "jica",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Komitmen pembiayaan hijau",
+     "en": "Green finance commitment"
+    },
+    "sumber": [
+     "dealroom"
+    ]
+   },
+   {
+    "dari": "jetp",
+    "ke": "pln",
+    "jenis": "mendanai",
+    "ket": {
+     "id": "Sekitar US$1,1 miliar dari komitmen disalurkan lewat JETP",
+     "en": "About US$1.1 billion of commitments routed via JETP"
+    },
+    "sumber": [
+     "dealroom"
+    ]
+   }
+  ]
+ },
+ "keuangan": {
+  "unit": {
+   "id": "Satu PLTS desa pulau 1 MWp dengan baterai 4 MWh yang menggantikan diesel",
+   "en": "One island village 1 MWp solar plant with a 4 MWh battery replacing diesel"
+  },
+  "satuan_produksi": {
+   "id": "MWh",
+   "en": "MWh"
+  },
+  "param": {
+   "capex_usd": {
+    "nilai": 1600000,
+    "min": 1100000,
+    "maks": 2300000,
+    "satuan": {
+     "id": "USD",
+     "en": "USD"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Modul 1 MWp sekitar US$0,9 juta ditambah baterai 4 MWh US$0,7 juta (sekitar US$175 per kWh, di atas US$125 skala utilitas Ember karena desa terpencil). Pembanding: Sembur 1 MWp, 1 MWh, gudang dingin, dan pabrik es Rp23 miliar; rata-rata program US$73 miliar per 100 GWp.",
+     "en": "About US$0.9 million for 1 MWp plus US$0.7 million for a 4 MWh battery (about US$175 per kWh, above Ember's US$125 utility figure because villages are remote). Comparators: Sembur with 1 MWp, 1 MWh, cold storage and ice plant at Rp23 billion; program average US$73 billion per 100 GWp."
+    },
+    "sumber": [
+     "ember_bess",
+     "kd_sembur_mei",
+     "kd_launch"
+    ]
+   },
+   "opex_usd_tahun": {
+    "nilai": 30000,
+    "min": 20000,
+    "maks": 50000,
+    "satuan": {
+     "id": "USD",
+     "en": "USD"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Sekitar 2 persen capex; Sembur memperkirakan Rp400 juta per tahun termasuk usaha pendinginan.",
+     "en": "About 2 percent of capex; Sembur budgets Rp400 million a year including the cooling business."
+    },
+    "sumber": [
+     "kd_sembur_mei"
+    ]
+   },
+   "bahan_baku_usd_tahun": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0,
+    "satuan": {
+     "id": "USD",
+     "en": "USD"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Surya tanpa bahan bakar; diesel cadangan tidak dihitung.",
+     "en": "Solar has no fuel; backup diesel is not included."
+    },
+    "sumber": []
+   },
+   "produksi_tahun": {
+    "nilai": 1150,
+    "min": 800,
+    "maks": 1400,
+    "satuan": {
+     "id": "MWh terjual",
+     "en": "MWh sold"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Sekitar 1.350 kWh per kWp (median provinsi di data platform 1.430) dikurangi rugi baterai dan permintaan desa yang belum penuh.",
+     "en": "About 1,350 kWh per kWp (platform provincial median 1,430) less battery losses and incomplete village demand."
+    },
+    "sumber": []
+   },
+   "harga_jual_usd": {
+    "nilai": 170,
+    "min": 99,
+    "maks": 230,
+    "satuan": {
+     "id": "USD per MWh",
+     "en": "USD per MWh"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Turunan harga patokan tertinggi Perpres 112/2022 untuk PLTS sampai 1 MW: 11,47 sen USD dikali faktor lokasi 1,25 (pulau kecil Nusa Tenggara) pada tahun 1 sampai 10, lalu 6,88 sen, dirata-rata dan ditambah baterai 60 persen, sekitar US$170 per MWh. Batas atas bila harga periode pertama berlaku sepanjang umur (sekitar US$230); batas bawah mengandaikan kontrak jauh di bawah patokan. Harga kontrak sebenarnya belum ada.",
+     "en": "Derived from the Perpres 112/2022 ceiling for solar up to 1 MW: US cents 11.47 times a 1.25 location factor (small islands in Nusa Tenggara) in years 1 to 10, then 6.88, averaged and raised by 60 percent for storage, about US$170 per MWh. High case assumes the first-period price holds for the whole life (about US$230); low case assumes a contract well below the ceiling. No contracted price exists yet."
+    },
+    "sumber": [
+     "perpres112"
+    ]
+   },
+   "pendapatan_lain_usd_tahun": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0,
+    "satuan": {
+     "id": "USD",
+     "en": "USD"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Pendapatan karbon dan usaha pendinginan tidak dimasukkan.",
+     "en": "Carbon and cooling revenue are excluded."
+    },
+    "sumber": []
+   },
+   "penurunan_produksi": {
+    "nilai": 0.007,
+    "min": 0.005,
+    "maks": 0.015,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Degradasi modul dan baterai per tahun.",
+     "en": "Annual module and battery degradation."
+    },
+    "sumber": []
+   },
+   "kenaikan_harga": {
+    "nilai": 0,
+    "min": 0,
+    "maks": 0,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "Harga patokan Perpres tanpa eskalasi.",
+     "en": "Perpres caps carry no escalation."
+    },
+    "sumber": [
+     "perpres112"
+    ]
+   },
+   "kenaikan_opex": {
+    "nilai": 0.03,
+    "min": 0.02,
+    "maks": 0.05,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Inflasi biaya operasi.",
+     "en": "Operating cost inflation."
+    },
+    "sumber": []
+   },
+   "umur_tahun": {
+    "nilai": 20,
+    "min": 15,
+    "maks": 25,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Umur rancang baterai LFP 20 tahun.",
+     "en": "20-year design life of LFP batteries."
+    },
+    "sumber": [
+     "ember_bess"
+    ]
+   },
+   "bangun_tahun": {
+    "nilai": 1,
+    "min": 1,
+    "maks": 2,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Termasuk pengadaan dan angkutan ke desa.",
+     "en": "Includes procurement and transport to the village."
+    },
+    "sumber": []
+   },
+   "porsi_utang": {
+    "nilai": 0.7,
+    "min": 0.6,
+    "maks": 0.8,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Struktur proyek energi yang lazim; IEEFA memperkirakan utang 70 sampai 80 persen di tingkat program.",
+     "en": "Typical project structure; IEEFA's program estimate implies 70 to 80 percent debt."
+    },
+    "sumber": [
+     "ieefa_fin"
+    ]
+   },
+   "bunga_utang": {
+    "nilai": 0.09,
+    "min": 0.06,
+    "maks": 0.11,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "IEEFA memakai 6 sampai 8 persen; proyek desa kecil diberi premi.",
+     "en": "IEEFA uses 6 to 8 percent; a premium is added for small village projects."
+    },
+    "sumber": [
+     "ieefa_fin"
+    ]
+   },
+   "tenor_tahun": {
+    "nilai": 10,
+    "min": 7,
+    "maks": 15,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "kajian",
+    "dasar": {
+     "id": "Periode utang 10 tahun menurut IEEFA.",
+     "en": "10-year debt period per IEEFA."
+    },
+    "sumber": [
+     "ieefa_fin"
+    ]
+   },
+   "tenggang_tahun": {
+    "nilai": 1,
+    "min": 0,
+    "maks": 2,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Tenggang selama awal operasi.",
+     "en": "Grace during early operation."
+    },
+    "sumber": []
+   },
+   "pajak": {
+    "nilai": 0.22,
+    "min": 0.19,
+    "maks": 0.22,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "resmi",
+    "dasar": {
+     "id": "PPh badan 22 persen.",
+     "en": "Corporate income tax of 22 percent."
+    },
+    "sumber": [
+     "pph"
+    ]
+   },
+   "penyusutan_tahun": {
+    "nilai": 16,
+    "min": 8,
+    "maks": 20,
+    "satuan": {
+     "id": "tahun",
+     "en": "years"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Garis lurus kelompok aset jangka panjang.",
+     "en": "Straight line, long-lived asset class."
+    },
+    "sumber": []
+   },
+   "imbal_ekuitas": {
+    "nilai": 0.13,
+    "min": 0.11,
+    "maks": 0.16,
+    "satuan": {
+     "id": "pecahan",
+     "en": "fraction"
+    },
+    "bukti": "asumsi",
+    "dasar": {
+     "id": "Imbal hasil yang diminta investor swasta dalam USD untuk proyek terpencil.",
+     "en": "Private USD return required for remote projects."
+    },
+    "sumber": []
+   }
+  },
+  "pos_capex": [
+   {
+    "nama": {
+     "id": "Baterai, konverter, dan sistem kendali",
+     "en": "Battery, converters and controls"
+    },
+    "porsi": 0.44
+   },
+   {
+    "nama": {
+     "id": "Modul dan inverter surya",
+     "en": "Solar modules and inverters"
+    },
+    "porsi": 0.22
+   },
+   {
+    "nama": {
+     "id": "Struktur, kabel, dan jaringan desa",
+     "en": "Structures, cabling and village grid"
+    },
+    "porsi": 0.17
+   },
+   {
+    "nama": {
+     "id": "Rekayasa, pemasangan, dan angkutan",
+     "en": "Engineering, installation and transport"
+    },
+    "porsi": 0.12
+   },
+   {
+    "nama": {
+     "id": "Lahan, izin, studi, dan cadangan",
+     "en": "Land, permits, studies and contingency"
+    },
+    "porsi": 0.05
+   }
+  ],
+  "pos_opex": [
+   {
+    "nama": {
+     "id": "Operator dan teknisi setempat",
+     "en": "Local operators and technicians"
+    },
+    "porsi": 0.35
+   },
+   {
+    "nama": {
+     "id": "Suku cadang dan cadangan penggantian",
+     "en": "Spares and replacement reserve"
+    },
+    "porsi": 0.35
+   },
+   {
+    "nama": {
+     "id": "Asuransi",
+     "en": "Insurance"
+    },
+    "porsi": 0.15
+   },
+   {
+    "nama": {
+     "id": "Pemantauan jarak jauh dan administrasi koperasi",
+     "en": "Remote monitoring and cooperative administration"
+    },
+    "porsi": 0.15
+   }
+  ],
+  "catatan": {
+   "id": "Porsi biaya adalah asumsi analis. Pada angka dasar proyek rugi bagi investor: NPV ekuitas sekitar minus US$0,39 juta pada imbal hasil 13 persen, IRR ekuitas sekitar 4 persen, IRR proyek sekitar 5,5 persen. Baru impas bila capex sekitar US$1,1 juta atau harga mendekati US$230 per MWh. Artinya perlu pinjaman murah, hibah modal, atau pembayaran ketersediaan baterai. SROI konservatif (diskonto 9 persen) juga di bawah satu, sekitar 0,5: manfaat bersih setelah deadweight dan atribusi belum menutup biaya pada 700 MWh diesel tergantikan dan biaya diesel batas bawah. Naik bila pemakaian lebih tinggi dan lokasi berdiesel lebih mahal.",
+   "en": "Cost shares are analyst assumptions. At base values the project loses money for investors: equity NPV about minus US$0.39 million at a 13 percent hurdle, equity IRR about 4 percent, project IRR about 5.5 percent. It breaks even only if capex is near US$1.1 million or the price near US$230 per MWh. It therefore needs cheap debt, capital grants or a storage availability payment. The conservative SROI (9 percent discount) is also below one, about 0.5: net benefits after deadweight and attribution do not cover cost at 700 MWh of displaced diesel and a low diesel cost. It rises with higher use and costlier diesel sites."
+  }
+ },
+ "sroi": {
+  "unit": {
+   "id": "Satu PLTS desa pulau 1 MWp dengan baterai 4 MWh yang menggantikan diesel",
+   "en": "One island village 1 MWp solar plant with a 4 MWh battery replacing diesel"
+  },
+  "tahun_analisis": 20,
+  "diskonto_sosial": 0.09,
+  "investasi_usd": 1939000,
+  "hasil": [
+   {
+    "id": "diesel",
+    "penerima": {
+     "id": "PLN, negara, dan warga yang membeli solar",
+     "en": "PLN, the state and residents buying diesel"
+    },
+    "hasil": {
+     "id": "Listrik diesel yang tidak perlu dibangkitkan",
+     "en": "Diesel generation avoided"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 700,
+    "satuan": {
+     "id": "MWh",
+     "en": "MWh"
+    },
+    "nilai_satuan_usd": 290,
+    "min_usd": 240,
+    "maks_usd": 450,
+    "cara_nilai": "biaya-terhindar",
+    "dasar": {
+     "id": "Batas bawah biaya diesel IEEFA US$0,29 per kWh; RAP menyebut lebih dari US$0,24. Subsidi tidak ditambahkan lagi.",
+     "en": "IEEFA's low diesel cost of US$0.29 per kWh; RAP cites over US$0.24. Subsidy is not added again."
+    },
+    "tanpa_program": 0.25,
+    "kontribusi": 0.8,
+    "tergeser": 0.05,
+    "susut": 0.03,
+    "durasi_tahun": 20,
+    "bukti": "kajian",
+    "sumber": [
+     "ieefa_diesel",
+     "rap"
+    ]
+   },
+   {
+    "id": "layanan-baru",
+    "penerima": {
+     "id": "Rumah tangga dan usaha desa",
+     "en": "Households and village businesses"
+    },
+    "hasil": {
+     "id": "Pemakaian listrik tambahan di jam yang dulu padam",
+     "en": "Additional use in previously dark hours"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 300,
+    "satuan": {
+     "id": "MWh",
+     "en": "MWh"
+    },
+    "nilai_satuan_usd": 78,
+    "min_usd": 33,
+    "maks_usd": 200,
+    "cara_nilai": "kesediaan-membayar",
+    "dasar": {
+     "id": "Dinilai setara tarif rumah tangga PLN nonsubsidi Rp1.445 per kWh (sekitar US$78 per MWh); batas bawah tarif bersubsidi Rp605 per kWh. Jauh di bawah biaya diesel, sehingga penghematan diesel tidak terhitung dua kali.",
+     "en": "Valued at the unsubsidised PLN household tariff of Rp1,445 per kWh (about US$78 per MWh); the low case is the subsidised Rp605 per kWh. Far below diesel cost, so diesel savings are not double counted."
+    },
+    "tanpa_program": 0.3,
+    "kontribusi": 0.8,
+    "tergeser": 0,
+    "susut": 0.02,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": [
+     "tarif_pln"
+    ]
+   },
+   {
+    "id": "non-pasar",
+    "penerima": {
+     "id": "200 keluarga",
+     "en": "200 households"
+    },
+    "hasil": {
+     "id": "Akses informasi, hiburan, dan air bersih",
+     "en": "Access to information, entertainment and clean water"
+    },
+    "jenis": "sosial",
+    "jumlah_tahun": 200,
+    "satuan": {
+     "id": "keluarga",
+     "en": "households"
+    },
+    "nilai_satuan_usd": 66,
+    "min_usd": 30,
+    "maks_usd": 80,
+    "cara_nilai": "kesediaan-membayar",
+    "dasar": {
+     "id": "Survei 105 rumah tangga di Sumba: kesediaan membayar sekitar Rp100.900 per keluarga per bulan untuk tiga manfaat di luar harga pasar (air bersih, informasi, hiburan). Diakui setengah karena sebagian tumpang tindih dengan nilai pemakaian listrik. Jumlah keluarga mengikuti Pulau Sembur.",
+     "en": "Survey of 105 Sumba households: willingness to pay about Rp100,900 per household per month for three non-market benefits (clean water, information, entertainment). Half is claimed because it partly overlaps with the value of electricity use. Household count follows Sembur."
+    },
+    "tanpa_program": 0.3,
+    "kontribusi": 0.5,
+    "tergeser": 0,
+    "susut": 0.05,
+    "durasi_tahun": 10,
+    "bukti": "kajian",
+    "sumber": [
+     "sumba",
+     "kd_sembur_okt"
+    ]
+   },
+   {
+    "id": "karbon",
+    "penerima": {
+     "id": "Masyarakat dunia",
+     "en": "Global society"
+    },
+    "hasil": {
+     "id": "Emisi CO2 diesel yang terhindar",
+     "en": "Avoided diesel CO2"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 268,
+    "satuan": {
+     "id": "ton CO2",
+     "en": "tonnes CO2"
+    },
+    "nilai_satuan_usd": 50,
+    "min_usd": 40,
+    "maks_usd": 100,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "700 MWh x 0,283 liter per kWh x 2,70 kg CO2 per liter minyak solar fosil, lalu separuh karena pembangkit diesel kini memakai B50. Emisi daur hidup biodiesel tidak dihitung. Harga bayangan US$50 per ton (batas bawah 2030).",
+     "en": "700 MWh x 0.283 litres per kWh x 2.70 kg CO2 per litre of fossil diesel, then halved because diesel plants now burn B50. Biodiesel life-cycle emissions are not counted. Shadow price of US$50 per tonne (low end for 2030)."
+    },
+    "tanpa_program": 0.25,
+    "kontribusi": 0.8,
+    "tergeser": 0.05,
+    "susut": 0.03,
+    "durasi_tahun": 20,
+    "bukti": "kajian",
+    "sumber": [
+     "sfc",
+     "epa",
+     "ieefa_diesel",
+     "hlccp"
+    ]
+   },
+   {
+    "id": "kerja-lokal",
+    "penerima": {
+     "id": "Operator dan teknisi desa",
+     "en": "Village operators and technicians"
+    },
+    "hasil": {
+     "id": "Tambahan penghasilan bersih dari pekerjaan terlatih",
+     "en": "Net income gain from trained jobs"
+    },
+    "jenis": "ekonomi",
+    "jumlah_tahun": 4,
+    "satuan": {
+     "id": "orang",
+     "en": "people"
+    },
+    "nilai_satuan_usd": 1200,
+    "min_usd": 500,
+    "maks_usd": 2000,
+    "cara_nilai": "pendapatan-naik",
+    "dasar": {
+     "id": "Selisih di atas penghasilan bila tidak bekerja di PLTS.",
+     "en": "Only the gain above what they would earn otherwise."
+    },
+    "tanpa_program": 0.2,
+    "kontribusi": 0.9,
+    "tergeser": 0.3,
+    "susut": 0.05,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "emisi-rantai",
+    "penerima": {
+     "id": "Masyarakat dunia",
+     "en": "Global society"
+    },
+    "hasil": {
+     "id": "Emisi pembuatan modul dan baterai",
+     "en": "Emissions from making modules and batteries"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 71,
+    "satuan": {
+     "id": "ton CO2",
+     "en": "tonnes CO2"
+    },
+    "nilai_satuan_usd": -50,
+    "min_usd": -100,
+    "maks_usd": -40,
+    "cara_nilai": "biaya-sosial-karbon",
+    "dasar": {
+     "id": "Modul: median IPCC 48 g per kWh; baterai: asumsi 80 kg per kWh dibagi 20 tahun.",
+     "en": "Modules: IPCC median 48 g per kWh; battery: assumed 80 kg per kWh spread over 20 years."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "kajian",
+    "sumber": [
+     "ar5",
+     "hlccp"
+    ]
+   },
+   {
+    "id": "lahan",
+    "penerima": {
+     "id": "Petani atau pemilik lahan desa",
+     "en": "Village farmers or landholders"
+    },
+    "hasil": {
+     "id": "Manfaat lahan yang hilang",
+     "en": "Lost use of land"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 1.2,
+    "satuan": {
+     "id": "hektare",
+     "en": "hectares"
+    },
+    "nilai_satuan_usd": -1500,
+    "min_usd": -3000,
+    "maks_usd": -500,
+    "cara_nilai": "biaya-pengganti",
+    "dasar": {
+     "id": "Sekitar 1,2 ha per MWp dinilai dengan hasil pertanian yang dikorbankan.",
+     "en": "About 1.2 ha per MWp valued at forgone farm output."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": []
+   },
+   {
+    "id": "limbah",
+    "penerima": {
+     "id": "Desa dan lingkungan pesisir",
+     "en": "Village and coastal environment"
+    },
+    "hasil": {
+     "id": "Biaya penanganan baterai dan modul bekas",
+     "en": "Cost of handling spent batteries and modules"
+    },
+    "jenis": "lingkungan",
+    "jumlah_tahun": 1,
+    "satuan": {
+     "id": "paket per tahun",
+     "en": "package per year"
+    },
+    "nilai_satuan_usd": -4500,
+    "min_usd": -10000,
+    "maks_usd": -2000,
+    "cara_nilai": "biaya-pengganti",
+    "dasar": {
+     "id": "Asumsi sekitar US$90 ribu pada akhir umur, disebar per tahun.",
+     "en": "Assumed about US$90 thousand at end of life, spread annually."
+    },
+    "tanpa_program": 0,
+    "kontribusi": 1,
+    "tergeser": 0,
+    "susut": 0,
+    "durasi_tahun": 20,
+    "bukti": "asumsi",
+    "sumber": []
+   }
+  ],
+  "tidak_dinilai": [
+   {
+    "id": "Kesehatan dari berkurangnya asap dan bising genset: belum ada nilai per kWh Indonesia yang dibaca.",
+    "en": "Health gains from less genset smoke and noise: no Indonesian per-kWh value was read."
+   },
+   {
+    "id": "Tambahan pendapatan nelayan dan petani dari gudang dingin, es, atau pompa: memerlukan investasi di luar unit ini dan data hasil belum ada.",
+    "en": "Extra fisher and farmer income from cold storage, ice or pumps: needs investment outside this unit and outcome data are absent."
+   },
+   {
+    "id": "Waktu belajar anak, keamanan, dan layanan kesehatan malam: tidak dipisahkan dari kesediaan membayar.",
+    "en": "Study time, safety and night health services: not separated from willingness to pay."
+   },
+   {
+    "id": "Hilangnya penghasilan pemasok solar dan pemilik genset: sebagian sudah dipotong lewat faktor tergeser.",
+    "en": "Lost income of diesel suppliers and genset owners: partly covered by the displacement factor."
+   },
+   {
+    "id": "Ketahanan pasokan terhadap gejolak harga minyak.",
+    "en": "Supply security against oil price shocks."
+   }
+  ]
+ },
+ "riset": [
+  {
+   "topik": {
+    "id": "Profil beban dan ukuran optimal PLTS desa",
+    "en": "Village load profiles and right-sizing"
+   },
+   "pertanyaan": {
+    "id": "Berapa kWp dan kWh yang benar per tipe desa?",
+    "en": "What kWp and kWh fit each village type?"
+   },
+   "mengapa": {
+    "id": "Rencana yang beredar menyebut 100 kW sampai 1 MW per desa, dan ukuran seragam berisiko mubazir.",
+    "en": "Published plans range from 100 kW to 1 MW per village and uniform sizing risks waste."
+   },
+   "tkt_kini": 7,
+   "tkt_sasaran": 9,
+   "pelaksana": {
+    "id": "PLN, perguruan tinggi, IESR",
+    "en": "PLN, universities, IESR"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Kalkulator ukuran dan data beban 100 desa",
+    "en": "Sizing tool and load data for 100 villages"
+   },
+   "sumber": [
+    "cnbc_pln",
+    "rap",
+    "iesr_model"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Kendali microgrid PLTS, baterai, dan diesel",
+    "en": "Solar, battery and diesel microgrid control"
+   },
+   "pertanyaan": {
+    "id": "Bagaimana menekan diesel tanpa mengorbankan keandalan?",
+    "en": "How to cut diesel without losing reliability?"
+   },
+   "mengapa": {
+    "id": "Dedieselisasi adalah tahap pertama program.",
+    "en": "Diesel replacement is the first phase."
+   },
+   "tkt_kini": 6,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "BRIN bersama PLN",
+    "en": "BRIN with PLN"
+   },
+   "lama_bulan": 18,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Pengendali buatan lokal yang teruji di dua pulau",
+    "en": "Locally built controller tested on two islands"
+   },
+   "sumber": [
+    "brin_pln"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Ketahanan baterai di iklim tropis pesisir",
+    "en": "Battery durability in coastal tropics"
+   },
+   "pertanyaan": {
+    "id": "Berapa degradasi nyata dan kapan perlu diganti?",
+    "en": "What is real degradation and when to replace?"
+   },
+   "mengapa": {
+    "id": "Umur baterai menentukan kelayakan.",
+    "en": "Battery life drives viability."
+   },
+   "tkt_kini": 6,
+   "tkt_sasaran": 8,
+   "pelaksana": {
+    "id": "BRIN, ITB, ITS",
+    "en": "BRIN, ITB, ITS"
+   },
+   "lama_bulan": 24,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Data degradasi dan standar garansi",
+    "en": "Degradation data and warranty standard"
+   },
+   "sumber": [
+    "ember_bess"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Model kelembagaan koperasi yang bertahan",
+    "en": "Cooperative operating models that last"
+   },
+   "pertanyaan": {
+    "id": "Model pengelolaan mana yang tetap beroperasi setelah tiga tahun?",
+    "en": "Which model is still running after three years?"
+   },
+   "mengapa": {
+    "id": "PLTS komunal lama banyak rusak karena kepemilikan dan dana rawat tidak jelas.",
+    "en": "Earlier systems failed on unclear ownership and maintenance funding."
+   },
+   "tkt_kini": 4,
+   "tkt_sasaran": 7,
+   "pelaksana": {
+    "id": "Kementerian Koperasi, perguruan tinggi, METI",
+    "en": "Cooperative ministry, universities, METI"
+   },
+   "lama_bulan": 24,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Standar kontrak operasi dan dana pemeliharaan",
+    "en": "Standard operating contract and maintenance fund"
+   },
+   "sumber": [
+    "gcb",
+    "iesr_model"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Harga baterai dan lelang gabungan",
+    "en": "Storage tariffs and hybrid auctions"
+   },
+   "pertanyaan": {
+    "id": "Apakah lelang terbalik lebih murah daripada tambahan baterai 60 persen?",
+    "en": "Do reverse auctions beat the 60 percent storage adder?"
+   },
+   "mengapa": {
+    "id": "Harga ditetapkan administratif dengan penunjukan langsung.",
+    "en": "Price is set administratively with direct selection."
+   },
+   "tkt_kini": 3,
+   "tkt_sasaran": 6,
+   "pelaksana": {
+    "id": "ESDM, PLN, lembaga kajian",
+    "en": "ESDM, PLN, think tanks"
+   },
+   "lama_bulan": 9,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Rancangan lelang PLTS plus baterai",
+    "en": "Solar plus storage auction design"
+   },
+   "sumber": [
+    "ember_gov",
+    "perpres112"
+   ]
+  },
+  {
+   "topik": {
+    "id": "Daur ulang modul dan baterai",
+    "en": "Module and battery recycling"
+   },
+   "pertanyaan": {
+    "id": "Siapa menanggung limbah dan dengan teknologi apa?",
+    "en": "Who carries the waste and with what technology?"
+   },
+   "mengapa": {
+    "id": "Skala 100 GWp menciptakan arus limbah besar; riset Indonesia untuk program ini belum ditemukan.",
+    "en": "100 GWp creates a large waste stream; no Indonesian research tied to the program was found."
+   },
+   "tkt_kini": 3,
+   "tkt_sasaran": 6,
+   "pelaksana": {
+    "id": "BRIN, industri modul dan baterai",
+    "en": "BRIN, module and battery makers"
+   },
+   "lama_bulan": 24,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Skema tanggung jawab produsen dan proyek percontohan",
+    "en": "Producer responsibility scheme and pilot"
+   },
+   "sumber": []
+  },
+  {
+   "topik": {
+    "id": "Pemakaian produktif listrik desa",
+    "en": "Productive use of village power"
+   },
+   "pertanyaan": {
+    "id": "Usaha apa yang menambah pendapatan dan menyerap listrik siang?",
+    "en": "Which businesses raise income and absorb daytime power?"
+   },
+   "mengapa": {
+    "id": "Permintaan menentukan pendapatan proyek dan manfaat sosial.",
+    "en": "Demand drives both revenue and social value."
+   },
+   "tkt_kini": 7,
+   "tkt_sasaran": 9,
+   "pelaksana": {
+    "id": "Pertamina NRE, Kementerian Koperasi, BRIN",
+    "en": "Pertamina NRE, cooperative ministry, BRIN"
+   },
+   "lama_bulan": 12,
+   "biaya_usd": null,
+   "hasil": {
+    "id": "Data pendapatan sebelum dan sesudah di Sembur dan desa lain",
+    "en": "Before and after income data at Sembur and others"
+   },
+   "sumber": [
+    "kd_sembur_mei"
+   ]
+  }
+ ],
+ "kerja_sama": [
+  {
+   "bentuk": {
+    "id": "Peta kesiapan desa bersama",
+    "en": "Joint village readiness map"
+   },
+   "pihak": {
+    "id": "METI, Kementerian Koperasi, PLN",
+    "en": "METI, cooperative ministry, PLN"
+   },
+   "isi": {
+    "id": "Menilai beban, lahan, jaringan, dan kesiapan koperasi.",
+    "en": "Assess load, land, grid and cooperative readiness."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Pemerintah mendapat daftar lokasi layak; anggota METI mendapat pipa proyek.",
+    "en": "Government gets viable sites; METI members get a pipeline."
+   },
+   "prasyarat": {
+    "id": "Akses data PLTD dan desa.",
+    "en": "Access to diesel and village data."
+   },
+   "langkah_pertama": {
+    "id": "Sepakati 10 indikator kesiapan dan uji di satu provinsi.",
+    "en": "Agree 10 readiness indicators and test in one province."
+   },
+   "contoh": {
+    "id": "Proyek Sembur",
+    "en": "Sembur project"
+   },
+   "sumber": [
+    "li_meti",
+    "it_sembur"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Operasi bersama koperasi dan pengembang",
+    "en": "Cooperative and developer joint operation"
+   },
+   "pihak": {
+    "id": "Koperasi desa, pengembang anggota METI, PLN",
+    "en": "Village cooperatives, METI developers, PLN"
+   },
+   "isi": {
+    "id": "Pengembang membangun dan merawat 10 tahun sambil melatih koperasi.",
+    "en": "Developer builds and maintains for 10 years while training the cooperative."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Koperasi mendapat kemampuan dan bagi hasil; pengembang mendapat lahan dan penerimaan warga.",
+    "en": "Cooperative gains skills and revenue share; developer gains land and acceptance."
+   },
+   "prasyarat": {
+    "id": "Kontrak pembelian dengan PLN.",
+    "en": "PLN offtake contract."
+   },
+   "langkah_pertama": {
+    "id": "Susun kontrak baku tiga pihak.",
+    "en": "Draft a standard three-party contract."
+   },
+   "contoh": {
+    "id": "Skema PLN 100 kW per desa",
+    "en": "PLN 100 kW village scheme"
+   },
+   "sumber": [
+    "cnbc_pln",
+    "iesr_model"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Pembiayaan campuran",
+    "en": "Blended finance"
+   },
+   "pihak": {
+    "id": "ADB, World Bank, AFD, KfW, JICA, PT SMI, Danantara",
+    "en": "ADB, World Bank, AFD, KfW, JICA, PT SMI, Danantara"
+   },
+   "isi": {
+    "id": "Pinjaman panjang dan jaminan untuk paket desa yang digabung.",
+    "en": "Long loans and guarantees for bundled village packages."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Pemberi dana mendapat hasil terukur; proyek mendapat bunga lebih rendah.",
+    "en": "Lenders get measurable results; projects get cheaper debt."
+   },
+   "prasyarat": {
+    "id": "Paket minimal puluhan desa dengan standar seragam.",
+    "en": "Bundles of dozens of villages with common standards."
+   },
+   "langkah_pertama": {
+    "id": "Ajukan satu paket dedieselisasi kepulauan.",
+    "en": "Submit one island diesel replacement bundle."
+   },
+   "contoh": {
+    "id": "Pinjaman berbasis hasil ADB dan AFD ke PLN",
+    "en": "ADB and AFD results-based loans to PLN"
+   },
+   "sumber": [
+    "adb_loan",
+    "afd",
+    "ieefa_fin"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kemitraan kampus dan vokasi",
+    "en": "University and vocational partnership"
+   },
+   "pihak": {
+    "id": "Kemendiktisaintek, Danantara, perguruan tinggi, METI",
+    "en": "Higher education ministry, Danantara, universities, METI"
+   },
+   "isi": {
+    "id": "Studi kelayakan desa dan pelatihan operator.",
+    "en": "Village feasibility studies and operator training."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Kampus mendapat data riset; program mendapat tenaga terlatih.",
+    "en": "Universities get research data; the program gets skilled people."
+   },
+   "prasyarat": {
+    "id": "Standar kompetensi operator.",
+    "en": "Operator competency standard."
+   },
+   "langkah_pertama": {
+    "id": "Buka angkatan pertama di provinsi tahap awal.",
+    "en": "Open a first cohort in a phase-one province."
+   },
+   "contoh": {
+    "id": "Danantara menggandeng kampus (April 2026)",
+    "en": "Danantara engaging universities (April 2026)"
+   },
+   "sumber": [
+    "cnn_dan"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Industri modul dan baterai dengan alih teknologi",
+    "en": "Module and battery manufacturing with technology transfer"
+   },
+   "pihak": {
+    "id": "Produsen teknologi, investor seperti Tsingshan, pemasok dalam negeri",
+    "en": "Technology makers, investors such as Tsingshan, domestic suppliers"
+   },
+   "isi": {
+    "id": "Pabrik dan jasa purna jual di dalam negeri.",
+    "en": "Domestic plants and after-sales service."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Investor mendapat permintaan pasti; Indonesia mendapat kemampuan.",
+    "en": "Investors get demand; Indonesia gets capability."
+   },
+   "prasyarat": {
+    "id": "Jadwal pengadaan yang terbaca beberapa tahun.",
+    "en": "A visible multi-year procurement schedule."
+   },
+   "langkah_pertama": {
+    "id": "Terbitkan jadwal tender dan syarat alih teknologi.",
+    "en": "Publish tender calendar and transfer terms."
+   },
+   "contoh": {
+    "id": "Penjajakan Tsingshan dengan Danantara",
+    "en": "Tsingshan talks with Danantara"
+   },
+   "sumber": [
+    "we_tsing",
+    "li_meti"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Perluasan PLTS terapung usaha patungan",
+    "en": "Floating solar joint ventures"
+   },
+   "pihak": {
+    "id": "PLN Nusantara Power, Masdar, pengelola waduk",
+    "en": "PLN Nusantara Power, Masdar, reservoir managers"
+   },
+   "isi": {
+    "id": "Menambah kapasitas di waduk dengan jaringan yang sudah ada.",
+    "en": "Add capacity on reservoirs with existing grid links."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Modal dan pengalaman asing ditukar akses lokasi.",
+    "en": "Foreign capital and experience for site access."
+   },
+   "prasyarat": {
+    "id": "Kepastian hukum pemakaian waduk.",
+    "en": "Legal certainty on reservoir use."
+   },
+   "langkah_pertama": {
+    "id": "Selesaikan kajian perluasan Cirata.",
+    "en": "Finish the Cirata expansion study."
+   },
+   "contoh": {
+    "id": "PLTS Terapung Cirata",
+    "en": "Cirata floating solar"
+   },
+   "sumber": [
+    "kd_cirata"
+   ]
+  },
+  {
+   "bentuk": {
+    "id": "Kerja sama regional penggantian diesel pulau",
+    "en": "Regional island diesel replacement partnership"
+   },
+   "pihak": {
+    "id": "Asosiasi surya Indonesia, Filipina, Vietnam",
+    "en": "Solar associations of Indonesia, the Philippines and Vietnam"
+   },
+   "isi": {
+    "id": "Berbagi desain standar, pengadaan, dan pelatihan.",
+    "en": "Share standard designs, procurement and training."
+   },
+   "manfaat_timbal_balik": {
+    "id": "Skala pengadaan lebih besar dan pelajaran lintas negara.",
+    "en": "Larger procurement and cross-country lessons."
+   },
+   "prasyarat": {
+    "id": "Anggota asosiasi aktif.",
+    "en": "Active association members."
+   },
+   "langkah_pertama": {
+    "id": "Ikut kemitraan yang diumumkan di sela COP31.",
+    "en": "Join the partnership announced on the COP31 sidelines."
+   },
+   "contoh": {
+    "id": "Kemitraan anggota APVIA (November 2026)",
+    "en": "APVIA member partnership (November 2026)"
+   },
+   "sumber": [
+    "et_cop"
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "peluang": {
+    "id": "Dedieselisasi pulau dan sistem terisolasi",
+    "en": "Diesel replacement on islands and isolated systems"
+   },
+   "ukuran": {
+    "id": "13 GW tahap prioritas; PLTD di 741 lokasi",
+    "en": "13 GW priority phase; diesel at 741 sites"
+   },
+   "kapan": {
+    "id": "2027 sampai 2028",
+    "en": "2027 to 2028"
+   },
+   "syarat": {
+    "id": "Harga yang menutup biaya sistem kecil",
+    "en": "Tariffs covering small-system costs"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "ieefa_diesel",
+    "cnbc_pln"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "PLTS terapung di waduk",
+    "en": "Floating solar on reservoirs"
+   },
+   "ukuran": {
+    "id": "Jatiluhur 1.688, Cirata 1.250, Jatigede 636 MWp disiapkan tender",
+    "en": "Jatiluhur 1,688, Cirata 1,250, Jatigede 636 MWp being readied for tender"
+   },
+   "kapan": {
+    "id": "2027 sampai 2029",
+    "en": "2027 to 2029"
+   },
+   "syarat": {
+    "id": "Izin pemakaian waduk dan daya tampung jaringan",
+    "en": "Reservoir permits and grid capacity"
+   },
+   "tingkat": "dekat",
+   "sumber": [
+    "kd_launch"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "PLTS atap",
+    "en": "Rooftop solar"
+   },
+   "ukuran": {
+    "id": "PLN menandatangani deklarasi global rumah bersurya; ukuran pasar Indonesia tidak ditemukan",
+    "en": "PLN signed the global rooftop declaration; Indonesian market size not found"
+   },
+   "kapan": {
+    "id": "2027 sampai 2030",
+    "en": "2027 to 2030"
+   },
+   "syarat": {
+    "id": "Aturan ekspor kelebihan daya dan kuota yang longgar",
+    "en": "Surplus export credit and easier quotas"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "et_cop",
+    "ember_gov"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Rantai dingin, pompa, dan usaha desa",
+    "en": "Cold chains, pumping and village enterprise"
+   },
+   "ukuran": {
+    "id": "IESR: Rp112,4 triliun terhadap PDRB selama lima tahun",
+    "en": "IESR: Rp112.4 trillion of regional GDP over five years"
+   },
+   "kapan": {
+    "id": "2027 sampai 2030",
+    "en": "2027 to 2030"
+   },
+   "syarat": {
+    "id": "Pendampingan usaha dan akses pasar",
+    "en": "Business support and market access"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "betahita"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Industri baterai dan modul dalam negeri",
+    "en": "Domestic battery and module industry"
+   },
+   "ukuran": {
+    "id": "Program US$71 sampai 73 miliar; pekerjaan industri klaim pemerintah 3,5 juta",
+    "en": "A US$71 to 73 billion program; government claims 3.5 million industry jobs"
+   },
+   "kapan": {
+    "id": "2028 sampai 2032",
+    "en": "2028 to 2032"
+   },
+   "syarat": {
+    "id": "Permintaan berkelanjutan dan alih teknologi",
+    "en": "Sustained demand and technology transfer"
+   },
+   "tingkat": "menengah",
+   "sumber": [
+    "esdm_launch",
+    "gcb"
+   ]
+  },
+  {
+   "peluang": {
+    "id": "Listrik bersih untuk industri dan ekspor",
+    "en": "Clean power for industry and export"
+   },
+   "ukuran": {
+    "id": "Rencana ekspor sampai 3,4 GW ke Singapura pada 2035",
+    "en": "Up to 3.4 GW export to Singapore planned by 2035"
+   },
+   "kapan": {
+    "id": "Setelah 2028",
+    "en": "After 2028"
+   },
+   "syarat": {
+    "id": "Aturan pemakaian jaringan bersama dan pemenuhan kebutuhan dalam negeri dulu",
+    "en": "Grid access rules and domestic needs first"
+   },
+   "tingkat": "jauh",
+   "sumber": [
+    "gcb"
+   ]
+  }
+ ],
+ "keputusan": [
+  {
+   "keputusan": {
+    "id": "Terbitkan Perpres PLTS 100 GWp dengan pembagian risiko dan peran koperasi",
+    "en": "Issue the 100 GWp regulation with risk allocation and cooperative roles"
+   },
+   "siapa": {
+    "id": "Presiden, ESDM",
+    "en": "President, ESDM"
+   },
+   "paling_lambat": {
+    "id": "Triwulan I 2027 (usulan)",
+    "en": "Q1 2027 (proposed)"
+   },
+   "bila_tertunda": {
+    "id": "Pengadaan dan pembiayaan menunggu",
+    "en": "Procurement and finance stall"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Sahkan revisi RUPTL berisi lokasi, baterai, dan jaringan",
+    "en": "Approve the RUPTL revision with sites, storage and grid"
+   },
+   "siapa": {
+    "id": "ESDM, PLN",
+    "en": "ESDM, PLN"
+   },
+   "paling_lambat": {
+    "id": "Semester I 2027 (usulan)",
+    "en": "First half 2027 (proposed)"
+   },
+   "bila_tertunda": {
+    "id": "Proyek tidak punya dasar pembelian",
+    "en": "Projects lack an offtake basis"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Tetapkan skema harga PLTS desa plus baterai",
+    "en": "Set the village solar plus storage price scheme"
+   },
+   "siapa": {
+    "id": "ESDM, Kementerian Keuangan, PLN",
+    "en": "ESDM, finance ministry, PLN"
+   },
+   "paling_lambat": {
+    "id": "Semester I 2027 (usulan)",
+    "en": "First half 2027 (proposed)"
+   },
+   "bila_tertunda": {
+    "id": "Proyek kecil tetap tidak layak seperti hitungan di atas",
+    "en": "Small projects stay unviable as modelled"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Wajibkan studi kelayakan per desa dan dana pemeliharaan",
+    "en": "Require per-village feasibility and a maintenance fund"
+   },
+   "siapa": {
+    "id": "ESDM, Kementerian Koperasi",
+    "en": "ESDM, cooperative ministry"
+   },
+   "paling_lambat": {
+    "id": "Sebelum tender desa pertama",
+    "en": "Before the first village tender"
+   },
+   "bila_tertunda": {
+    "id": "Risiko pembangkit mangkrak berulang",
+    "en": "Abandoned plants recur"
+   }
+  },
+  {
+   "keputusan": {
+    "id": "Buka paket pendanaan murah untuk dedieselisasi",
+    "en": "Open a concessional package for diesel replacement"
+   },
+   "siapa": {
+    "id": "Kementerian Keuangan, PT SMI, Danantara, mitra JETP",
+    "en": "Finance ministry, PT SMI, Danantara, JETP partners"
+   },
+   "paling_lambat": {
+    "id": "Akhir 2027 (usulan)",
+    "en": "End 2027 (proposed)"
+   },
+   "bila_tertunda": {
+    "id": "Komitmen tidak cair menjadi proyek",
+    "en": "Commitments do not become projects"
+   }
+  }
+ ],
+ "indikator": [
+  {
+   "nama": {
+    "id": "Kapasitas surya terpasang",
+    "en": "Installed solar capacity"
+   },
+   "satuan": {
+    "id": "GWp",
+    "en": "GWp"
+   },
+   "dasar": 1.59,
+   "sasaran": 100,
+   "tahun_sasaran": 2029,
+   "sumber_data": {
+    "id": "ESDM; dasar kuartal I 2026 dari IESR (sumber iesr_q1)",
+    "en": "ESDM; Q1 2026 baseline from IESR (source iesr_q1)"
+   }
+  },
+  {
+   "nama": {
+    "id": "Kapasitas PLTS tahap awal yang beroperasi",
+    "en": "Phase-one capacity in operation"
+   },
+   "satuan": {
+    "id": "GWp",
+    "en": "GWp"
+   },
+   "dasar": null,
+   "sasaran": 5.2,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "PLN dan ESDM; sasaran tahun usulan analis",
+    "en": "PLN and ESDM; target year is an analyst proposal"
+   }
+  },
+  {
+   "nama": {
+    "id": "Konsumsi solar pembangkit yang dihemat",
+    "en": "Diesel saved in power"
+   },
+   "satuan": {
+    "id": "juta kiloliter per tahun",
+    "en": "million kilolitres a year"
+   },
+   "dasar": null,
+   "sasaran": 6,
+   "tahun_sasaran": 2029,
+   "sumber_data": {
+    "id": "ESDM dan PLN",
+    "en": "ESDM and PLN"
+   }
+  },
+  {
+   "nama": {
+    "id": "PLTS desa yang masih beroperasi setelah 3 tahun",
+    "en": "Village plants still running after 3 years"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent"
+   },
+   "dasar": null,
+   "sasaran": 95,
+   "tahun_sasaran": 2030,
+   "sumber_data": {
+    "id": "Pemantauan jarak jauh; sasaran usulan",
+    "en": "Remote monitoring; proposed target"
+   }
+  },
+  {
+   "nama": {
+    "id": "Desa belum berlistrik",
+    "en": "Villages without power"
+   },
+   "satuan": {
+    "id": "desa",
+    "en": "villages"
+   },
+   "dasar": 11000,
+   "sasaran": 0,
+   "tahun_sasaran": 2030,
+   "sumber_data": {
+    "id": "ESDM (pernyataan menteri, Oktober 2026)",
+    "en": "ESDM (minister statement, October 2026)"
+   }
+  },
+  {
+   "nama": {
+    "id": "Jam nyala listrik di desa pulau sasaran",
+    "en": "Supply hours in target island villages"
+   },
+   "satuan": {
+    "id": "jam per hari",
+    "en": "hours per day"
+   },
+   "dasar": 12,
+   "sasaran": 24,
+   "tahun_sasaran": 2028,
+   "sumber_data": {
+    "id": "PLN; dasar contoh Pulau Rengit",
+    "en": "PLN; baseline from Rengit Island"
+   }
+  }
+ ],
+ "celah": [
+  {
+   "id": "Dasar kapasitas surya berbeda: 1,59 GWp pada kuartal I 2026 (IESR) dan 1,5 GW akhir 2025 (Ember).",
+   "en": "Installed solar baselines differ: 1.59 GWp in Q1 2026 (IESR) and 1.5 GW at end-2025 (Ember)."
+  },
+  {
+   "id": "Perpres PLTS 100 GWp dan revisi RUPTL belum ditemukan terbit per 25 Desember 2026.",
+   "en": "The 100 GWp regulation and RUPTL revision were not found issued as of 25 December 2026."
+  },
+  {
+   "id": "Hasil COP31 tidak dibaca dari dokumen UNFCCC; dipakai ringkasan WRI dan media. Sasaran roadmap 'rencana nasional berjadwal dan kemajuan terukur 2028' tidak terbukti dan tidak dipakai. Janji 35x35 bersifat sukarela dan keikutsertaan Indonesia tidak ditemukan.",
+   "en": "COP31 outcomes were not read from UNFCCC documents; WRI and press summaries were used. The roadmap line on a dated national plan with 2028 progress is unproven and unused. 35x35 is voluntary and Indonesia's participation was not found."
+  },
+  {
+   "id": "Angka saling bertentangan: baterai program 320 GWh (RAP) atau 68,5 GWh sampai 2029 (Ember); ukuran per desa 100 kW atau 1 MW; investasi US$51 sampai 78 miliar (IESR) lawan US$73 miliar (ESDM).",
+   "en": "Conflicting figures: program storage of 320 GWh (RAP) or 68.5 GWh by 2029 (Ember); 100 kW or 1 MW per village; investment of US$51 to 78 billion (IESR) versus US$73 billion (ESDM)."
+  },
+  {
+   "id": "Belum ada biaya resmi per unit desa, harga kontrak PLTS desa, data hasil operasi Sembur, atau kebutuhan capex jaringan.",
+   "en": "No official per-village cost, contracted village tariff, Sembur operating results or grid capex."
+  },
+  {
+   "id": "Faktor lokasi Perpres 112 per wilayah tidak terbaca utuh dari salinan pindaian; faktor 1,1 adalah asumsi.",
+   "en": "Perpres 112 location factors could not be read cleanly from the scan; 1.1 is an assumption."
+  },
+  {
+   "id": "Laman IESR, IEEFA, dan beberapa media menolak diunduh; angkanya diambil dari ringkasan media. Tarif PPh dibaca dari laman DDTC karena laman resmi pajak tidak dapat dibaca. Ringkasan COP31 UNFCCC juga menolak diunduh.",
+   "en": "IESR, IEEFA and some media pages refused access; their figures come from press summaries. The corporate tax rate was read from DDTC because the official tax page could not be read. The UNFCCC COP31 summary also refused access."
+  },
+  {
+   "id": "Produksi, biaya baterai desa, porsi biaya, lahan, limbah, dan kerja lokal adalah asumsi; biaya dan lama riset tidak punya dasar sumber (lama adalah perkiraan analis).",
+   "en": "Output, village battery cost, cost shares, land, waste and local jobs are assumptions; research durations are analyst estimates and costs are unsourced."
+  },
+  {
+   "id": "Jumlah desa belum berlistrik tidak seragam: menteri menyebut sekitar 11.000 (Oktober 2026), sedangkan peta jalan menyebut program listrik desa untuk 5.758 desa.",
+   "en": "Unpowered village counts differ: the minister cited about 11,000 (October 2026) while the roadmap cites a village electrification program for 5,758 villages."
+  }
+ ],
+ "sumber": {
+  "iesr_q1": {
+   "judul": "IESR catat realisasi PLTS baru 1,59 GWp (Indonesia Solar Energy Outlook 2027)",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-11-18",
+   "url": "https://industri.kontan.co.id/news/iesr-catat-realisasi-plts-di-ri-baru-159-gwp-dari-target-plts-100-gwp-pada-2029"
+  },
+  "kd_teken": {
+   "judul": "Bahlil teken rancangan Perpres PLTS 100 GWp",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://katadata.co.id/berita/energi/6b1a6aae4de02/bahlil-teken-rancangan-perpres-plts-100-gwp-implementasi-dikebut"
+  },
+  "perpres112": {
+   "judul": "Perpres 112/2022 percepatan energi terbarukan untuk penyediaan tenaga listrik",
+   "penerbit": "JDIH BPK",
+   "tahun": 2022,
+   "tanggal": "2022-09-13",
+   "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf"
+  },
+  "esdm_launch": {
+   "judul": "Dari Gilimanuk hingga Pulau Rengit, Program PLTS 100 GWp",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/dari-gilimanuk-hingga-pulau-rengit-program-plts-100-gwp-dorong-kemandirian-energi-nasional"
+  },
+  "setkab": {
+   "judul": "Presiden Prabowo luncurkan Program PLTS 100 GWp",
+   "penerbit": "Sekretariat Kabinet",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://setkab.go.id/presiden-prabowo-luncurkan-program-plts-100-gwp-targetkan-pembangunan-dalam-tiga-tahun/"
+  },
+  "kd_launch": {
+   "judul": "Prabowo resmikan proyek PLTS 100 GWp, investasi Rp1.140 triliun",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-08-25",
+   "url": "https://katadata.co.id/berita/energi/6a8d5c382a4fe/prabowo-resmikan-proyek-plts-100-gwp-investasi-rp-1140-triliun"
+  },
+  "cnbc_perpres": {
+   "judul": "Kantor Bahlil ngebut tuntaskan aturan PLTS 100 GW sampai nuklir",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://www.cnbcindonesia.com/news/20261222185213-4-796492/kantor-bahlil-ngebut-tuntaskan-aturan-plts-100-gw-sampai-nuklir"
+  },
+  "cnbc_ruptl": {
+   "judul": "ESDM tegaskan proyek 100 GW PLTS masuk dalam revisi RUPTL",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-08-03",
+   "url": "https://www.cnbcindonesia.com/news/20260803180116-4-756209/esdm-tegaskan-proyek-100-gw-plts-masuk-dalam-revisi-ruptl"
+  },
+  "cnbc_pln": {
+   "judul": "PLN bakal kerja sama dengan Kopdes Merah Putih",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-26",
+   "url": "https://www.cnbcindonesia.com/news/20261126124613-4-788685/ada-proyek-100-gw-plts-pln-bakal-kerjasama-dengan-kopdes-merah-putih"
+  },
+  "kd_bank": {
+   "judul": "PLN gandeng Bank Tanah siapkan lahan PLTS 100 GWp",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-12-24",
+   "url": "https://katadata.co.id/berita/energi/6b2cd144093f5/pln-gandeng-bank-tanah-siapkan-lahan-untuk-proyek-listrik-dan-plts-100-gwp"
+  },
+  "ember_gov": {
+   "judul": "Governance reforms can accelerate the deployment of Indonesia's 100 GWp solar target",
+   "penerbit": "Ember",
+   "tahun": 2026,
+   "tanggal": "2026-11",
+   "url": "https://ember-energy.org/app/uploads/2026/11/EN-Governance-reforms-can-accelerate-the-deployment-of-Indonesias-100-GWp-solar-target.pdf"
+  },
+  "ember_bess": {
+   "judul": "How cheap is battery storage?",
+   "penerbit": "Ember",
+   "tahun": 2025,
+   "tanggal": "2025-12-11",
+   "url": "https://ember-energy.org/latest-insights/how-cheap-is-battery-storage/"
+  },
+  "ieefa_diesel": {
+   "judul": "IEEFA: advancing Indonesia's 100 GW solar program through de-dieselization",
+   "penerbit": "Petromindo (ringkasan IEEFA)",
+   "tahun": 2026,
+   "tanggal": "2026-04-02",
+   "url": "https://www.petromindo.com/news/article/ieefa-advancing-indonesia-s-100gw-solar-program-through-de-dieselization-for-energy-security"
+  },
+  "ieefa_fin": {
+   "judul": "Indonesia explores domestic financing reforms to support 100 GWp solar program",
+   "penerbit": "Southeast Asia Infrastructure (ringkasan IEEFA)",
+   "tahun": 2026,
+   "tanggal": "2026-12-16",
+   "url": "https://southeastasiainfra.com/indonesia-explores-domestic-financing-reforms-to-support-100-gwp-solar-program/"
+  },
+  "rap": {
+   "judul": "Meeting Indonesia's 100 GW solar PV goal",
+   "penerbit": "Regulatory Assistance Project",
+   "tahun": 2026,
+   "tanggal": "2026-01-27",
+   "url": "https://www.raponline.org/wp-content/uploads/2026/01/rap-ahlfeldt-hernandez-ichsan-indonesia-100gw-solar-goal-2026-jan-27.pdf"
+  },
+  "betahita": {
+   "judul": "Proyek PLTS 100 GW butuh strategi multijalur",
+   "penerbit": "Betahita",
+   "tahun": 2026,
+   "tanggal": "2026-08-10",
+   "url": "https://www.betahita.id/berita/12248/proyek-plts-100-gw-butuh-strategi-multijalur"
+  },
+  "iesr_model": {
+   "judul": "IESR ungkap tiga model pengelolaan PLTS untuk desa",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-05-31",
+   "url": "https://investortrust.id/business/104842/iesr-ungkap-tiga-model-pengelolaan-plts-untuk-desa-indonesia"
+  },
+  "gcb": {
+   "judul": "Indonesia wants to bring solar to its villages. Can it keep the lights on?",
+   "penerbit": "Green Central Banking",
+   "tahun": 2026,
+   "tanggal": "2026-11-12",
+   "url": "https://greencentralbanking.com/2026/11/12/indonesia-wants-to-bring-solar-to-its-villages-can-it-keep-the-lights-on/"
+  },
+  "kd_sembur_mei": {
+   "judul": "Mimpi besar energi surya di bawah Koperasi Desa Merah Putih",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-05-11",
+   "url": "https://katadata.co.id/indepth/telaah/6a01d20c3d3a2/mimpi-besar-energi-surya-di-bawah-koperasi-desa-merah-putih"
+  },
+  "kd_sembur_okt": {
+   "judul": "Warga dan nelayan Pulau Sembur rasakan manfaat PLTS",
+   "penerbit": "Katadata",
+   "tahun": 2026,
+   "tanggal": "2026-10-07",
+   "url": "https://katadata.co.id/ekonomi-hijau/energi-baru/6ac5cf2a04556/warga-nelayan-pulau-sembur-rasakan-manfaat-program-plts-100-gwp"
+  },
+  "it_sembur": {
+   "judul": "Pertamina dan Kemenkop percepat PLTS Koperasi Desa Merah Putih di Batam",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": "2026-06-21",
+   "url": "https://investortrust.id/business/107048/pertamina-dan-kemenkop-percepat-plts-koperasi-desa-merah-putih-di-batam-progres-80"
+  },
+  "li_meti": {
+   "judul": "METI dukung PLTS 100 GWp, investasi capai Rp1.440 triliun",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-09-02",
+   "url": "https://listrikindonesia.com/detail/21072/meti-gaspol-dukung-100-gw-plts-potensi-investasi-capai-1440-triliun"
+  },
+  "esdm_conex": {
+   "judul": "Buka IndoEBTKE ConEx 2026",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-09-02",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/buka-indoebtke-conex-2026-pemerintah-perkuat-ekosistem-energi-bersih-untuk-kemandirian-energi-nasional"
+  },
+  "et_cop": {
+   "judul": "Indonesia joins global rooftop solar push promoted at COP31",
+   "penerbit": "Energy Tracker Asia",
+   "tahun": 2026,
+   "tanggal": "2026-11-16",
+   "url": "https://energytracker.asia/indonesia-joins-global-rooftop-solar-push-promoted-at-cop31/"
+  },
+  "ann_cop": {
+   "judul": "Indonesia hides behind growth argument as world reneges on climate pledges",
+   "penerbit": "Asia News Network",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://asianews.network/indonesia-hides-behind-growth-argument-as-world-reneges-on-climate-pledges/"
+  },
+  "detik_desa": {
+   "judul": "Bahlil ungkap 11.000 desa di RI masih gelap",
+   "penerbit": "detikFinance",
+   "tahun": 2026,
+   "tanggal": "2026-10-16",
+   "url": "https://finance.detik.com/energi/d-8709361/bahlil-ungkap-11-000-desa-di-ri-masih-gelap"
+  },
+  "dealroom": {
+   "judul": "PLN lands US$2.94B in green financing",
+   "penerbit": "Dealroom",
+   "tahun": 2026,
+   "tanggal": "2026-12-11",
+   "url": "https://dealroom.co/news/181068-pln-lands-2-94b-in-green-financing-for-indonesia-s-energy-transition/"
+  },
+  "afd": {
+   "judul": "AFD and PT PLN strengthen their cooperation",
+   "penerbit": "AFD",
+   "tahun": 2026,
+   "tanggal": "2026-07-15",
+   "url": "https://www.afd.fr/en/press-releases/afd-and-pt-pln-strengthen-their-cooperation-acceleration-indonesias-clean-energy"
+  },
+  "adb_loan": {
+   "judul": "ADB approves US$470 million loan to PLN",
+   "penerbit": "SolarQuarter",
+   "tahun": 2025,
+   "tanggal": "2025-11-22",
+   "url": "https://solarquarter.com/2025/11/22/adb-approves-470-million-loan-to-indonesias-pln-to-boost-solar-wind-and-grid-strengthening-under-clean-energy-transition-program-phase-1/"
+  },
+  "hlccp": {
+   "judul": "Leading economists: a strong carbon price needed",
+   "penerbit": "University of Cape Town (rilis High-Level Commission on Carbon Prices)",
+   "tahun": 2017,
+   "tanggal": "2017-05-29",
+   "url": "https://news.uct.ac.za/article/-2017-05-29-leading-economists-a-strong-carbon-price-needed-to-drive-large-scale-climate-action"
+  },
+  "epa": {
+   "judul": "GHG emission factors hub",
+   "penerbit": "US EPA",
+   "tahun": 2025,
+   "tanggal": "2025-01",
+   "url": "https://www.epa.gov/system/files/documents/2025-01/ghg-emission-factors-hub-2025.pdf"
+  },
+  "sfc": {
+   "judul": "Studi konsumsi bahan bakar spesifik PLTD Karang Asam",
+   "penerbit": "Universitas Mulawarman",
+   "tahun": 2024,
+   "tanggal": "2024",
+   "url": "https://e-journals.unmul.ac.id/index.php/TE/article/download/23084/8104"
+  },
+  "ar5": {
+   "judul": "IPCC AR5 WG3 Annex III: technology-specific cost and performance parameters",
+   "penerbit": "IPCC",
+   "tahun": 2014,
+   "tanggal": "2014",
+   "url": "https://www.ipcc.ch/site/assets/uploads/2018/02/ipcc_wg3_ar5_annex-iii.pdf"
+  },
+  "sumba": {
+   "judul": "The value of off-grid renewable electricity's non-market benefits in rural Sumba",
+   "penerbit": "Energies (MDPI) 19(1):142",
+   "tahun": 2026,
+   "tanggal": "2026",
+   "url": "https://www.mdpi.com/1996-1073/19/1/142"
+  },
+  "pph": {
+   "judul": "UU HPP diundangkan, ketentuan baru PPh berlaku di tahun pajak 2022",
+   "penerbit": "DDTCNews",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://news.ddtc.co.id/uu-hpp-diundangkan-ketentuan-baru-pph-berlaku-di-tahun-pajak-2022-34240"
+  },
+  "cnn_dan": {
+   "judul": "Danantara gandeng kampus garap proyek PLTS 100 GW",
+   "penerbit": "CNN Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-04-23",
+   "url": "https://www.cnnindonesia.com/ekonomi/20260422113856-92-1350716/kejar-17-gw-di-2026-danantara-gandeng-kampus-garap-proyek-plts-100-gw"
+  },
+  "we_tsing": {
+   "judul": "Rosan ungkap Tsingshan siap ikut program PLTS 100 GW",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2026,
+   "tanggal": "2026-10-08",
+   "url": "https://wartaekonomi.co.id/read639597/rosan-ungkap-tsingshan-siap-ikut-program-plts-100-gw-danantara"
+  },
+  "brin_kitech": {
+   "judul": "BRIN integrasikan PLTS dan kendaraan listrik dengan baterai",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-11-25",
+   "url": "https://listrikindonesia.com/detail/21890/brin-siap-integrasikan-plts-dan-kendaraan-listrik-ini-inovasinya"
+  },
+  "brin_pln": {
+   "judul": "BRIN ciptakan sel surya pemanen cahaya, perkuat target PLTS 100 GW",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-08-18",
+   "url": "https://listrikindonesia.com/detail/20949/brin-ciptakan-sel-surya-pemanen-cahaya-perkuat-target-plts-100-gw"
+  },
+  "kd_cirata": {
+   "judul": "PLN dan Masdar kaji peningkatan kapasitas PLTS Cirata",
+   "penerbit": "Katadata",
+   "tahun": 2024,
+   "tanggal": "2024-05-29",
+   "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6656fc4bec7de/pln-dan-masdar-kaji-peningkatan-kapasitas-plts-cirata-hingga-500-mwac"
+  },
+  "tarif_pln": {
+   "judul": "Tarif listrik PLN November 2026",
+   "penerbit": "Kompas.com",
+   "tahun": 2026,
+   "tanggal": "2026-11-02",
+   "url": "https://money.kompas.com/read/2026/11/02/083952426/tarif-listrik-pln-november-2026-cek-daftar-lengkap-semua-golongan"
+  },
+  "pln_sub": {
+   "judul": "PLN tetapkan direksi dua subholding pembangkitan",
+   "penerbit": "detikFinance",
+   "tahun": 2022,
+   "tanggal": "2022-09-22",
+   "url": "https://finance.detik.com/energi/d-6307052/sah-pln-tetapkan-direksi-2-subholding-ini-daftarnya"
+  },
+  "conex_meti": {
+   "judul": "IndoEBTKE ConEx 2026 kembali digelar",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://investortrust.id/business/114693/indoebtke-conex-2026-kembali-digelar-proyek-ebtke-didorong-masuk-tahap-eksekusi"
+  }
+ }
+}

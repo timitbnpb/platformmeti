@@ -70,6 +70,27 @@ export function tautkan(baris, organisasi, kolomNama, kolomId) {
   return n;
 }
 
+/** Langkah sesudah isian terpasang, per berkas; mengembalikan jumlah yang berubah. */
+export const RAPIKAN = {
+  // kawasan yang tenant, listrik, atau rencananya sudah bersumber tidak lagi disebut belum diriset
+  "kawasan_industri.json": (d) => {
+    let n = 0;
+    for (const r of d.baris) if (!r.diriset && ["tenant", "listrik_kini", "rencana_ebt", "status_ops"].some((k) => r.sumber_isian?.[k])) {
+      const baru = [...new Set(Object.values(r.sumber_isian))].filter((u) => !r.sumber.some((s) => s.url === u));
+      r.sumber.push(...baru.map((url) => ({ judul: new URL(url).hostname.replace(/^www\./, ""), url, tingkat: "media", tingkat_bukti: "media", tanggal: "2026-12-25" })));
+      r.diriset = true; n++;
+    }
+    d.meta.jumlah_diriset = d.baris.filter((r) => r.diriset).length;
+    return n;
+  },
+  // kalimat otomatis "Tercatat di direktori ini ..." tidak perlu diunduh lagi bila deskripsi bersumber sudah ada
+  "organisasi.json": (d) => {
+    let n = 0;
+    for (const o of d.baris) if (o.deskripsi && /direktori ini/.test(o.profil?.ringkasan || "")) { delete o.profil.ringkasan; n++; }
+    return n;
+  },
+};
+
 /** Tulis balik dengan lekukan yang sama seperti aslinya supaya selisih git kecil. */
 function tulis(jalur, asli, data) {
   const spasi = /^[\[{]\n(\s+)/.exec(asli)?.[1]?.length || 0;
@@ -86,6 +107,7 @@ function utama(cek) {
     const jalur = path.join(AKAR, "public/data", berkas), asli = fs.readFileSync(jalur, "utf8"), data = JSON.parse(asli);
     let n = 0;
     for (const [f, p] of daftar) { const h = pasang(data, p); n += h.terpasang + buangBaris(data, p); if (h.hilang.length) console.warn(`${f}: ${h.hilang.length} id tidak ada di ${berkas}`); }
+    if (RAPIKAN[berkas]) n += RAPIKAN[berkas](data);
     if (n && !cek) tulis(jalur, asli, data);
     console.log(`${berkas}: ${n} kolom ${cek ? "siap dipasang" : "terpasang"}`);
   }

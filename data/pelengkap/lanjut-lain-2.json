@@ -1,0 +1,538 @@
+{
+ "berkas": "global/pemasok_lain.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_26327x1969",
+   "isi": {
+    "produk": [
+     "angin",
+     "turbin angin darat",
+     "turbin angin lepas pantai"
+    ],
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "Goldwind mencantumkan alamat kantor di Thu Duc, Ho Chi Minh City, Vietnam.",
+      "sumber_url": "https://www.goldwind.com/en/about/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "produk": "https://en.wikipedia.org/wiki/Goldwind",
+    "kantor_pabrik_asean": "https://www.goldwind.com/en/about/"
+   }
+  },
+  {
+   "id": "en_f3564efcaf",
+   "isi": {
+    "produk": [
+     "angin",
+     "generator",
+     "turbin uap"
+    ]
+   },
+   "sumber": {
+    "produk": "https://en.wikipedia.org/wiki/Dongfang_Electric"
+   }
+  },
+  {
+   "id": "en_c64d3fcde2",
+   "isi": {
+    "produk": [
+     "switchgear"
+    ],
+    "proyek_indonesia": [
+     {
+      "proyek_id": "pj_0241",
+      "nama": "PLTP Wayang Windu",
+      "peran": "modernisasi sistem kendali (DCS) unit 1 dan 2",
+      "sumber": "Listrik Indonesia",
+      "sumber_url": "https://listrikindonesia.com/detail/18766/star-energi-gandeng-abb-dukung-transisi-energi-melalui-modernisasi-pltp-wayang-windu",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "produk": "https://en.wikipedia.org/wiki/ABB",
+    "proyek_indonesia": "https://listrikindonesia.com/detail/18766/star-energi-gandeng-abb-dukung-transisi-energi-melalui-modernisasi-pltp-wayang-windu"
+   }
+  },
+  {
+   "id": "en_f265c59e51",
+   "isi": {
+    "produk": [
+     "switchgear",
+     "transformator"
+    ],
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "XD Electric memiliki usaha patungan di Indonesia untuk memproduksi transformator daya 500 kV.",
+      "sumber_url": "https://en.wikipedia.org/wiki/XD_Electric_Company",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "produk": "https://en.wikipedia.org/wiki/XD_Electric_Company",
+    "kantor_pabrik_asean": "https://en.wikipedia.org/wiki/XD_Electric_Company"
+   }
+  },
+  {
+   "id": "en_8d3a3df921",
+   "isi": {
+    "produk": [
+     "boiler",
+     "hidrogen"
+    ]
+   },
+   "sumber": {
+    "produk": "https://en.wikipedia.org/wiki/Thermax"
+   }
+  },
+  {
+   "id": "en_26808caa67",
+   "isi": {
+    "produk": [
+     "bantalan"
+    ]
+   },
+   "sumber": {
+    "produk": "https://en.wikipedia.org/wiki/SKF"
+   }
+  },
+  {
+   "id": "en_9013c0f215",
+   "isi": {
+    "proyek_indonesia": [
+     {
+      "proyek_id": "pj_0006",
+      "nama": "PLTB Sidrap",
+      "peran": "pemasok turbin (saat itu Gamesa)",
+      "sumber": "Windtech International",
+      "sumber_url": "https://windtech-international.com/projects-and-contracts/gamesa-to-supply-the-turbines-for-indonesias-first-wind-farm",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "proyek_indonesia": "https://windtech-international.com/projects-and-contracts/gamesa-to-supply-the-turbines-for-indonesias-first-wind-farm"
+   }
+  },
+  {
+   "id": "en_a811f09966",
+   "isi": {
+    "produk": [
+     "panas bumi",
+     "turbin uap"
+    ],
+    "proyek_indonesia": [
+     {
+      "proyek_id": "pj_0265",
+      "nama": "PLTP Muara Laboh",
+      "peran": "pemasok turbin uap, generator, dan rekayasa",
+      "sumber": "Fuji Electric",
+      "sumber_url": "https://www.fujielectric.com/about/example/detail/solution_geothermal_power_muaralaboh.html",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "proyek_id": "pj_0266",
+      "nama": "PLTP Muara Laboh unit 2",
+      "peran": "pemasok turbin uap dan generator",
+      "sumber": "Fuji Electric",
+      "sumber_url": "https://www.fujielectric.com/about/news/detail/1204866_5357.html",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "proyek_id": "pj_0260",
+      "nama": "PLTP Lahendong unit 5 dan 6",
+      "peran": "pemasok turbin uap dan generator",
+      "sumber": "Fuji Electric Corp. of America",
+      "sumber_url": "https://americas.fujielectric.com/?p=886",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "Fuji Electric memproduksi semikonduktor daya di pabriknya di Malaysia.",
+      "sumber_url": "https://www.fujielectric.com/about/stories/detail/PJ_story_malaysia_semiconductor.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "produk": "https://www.fujielectric.com/about/news/detail/1204866_5357.html",
+    "proyek_indonesia": "https://www.fujielectric.com/about/example/detail/solution_geothermal_power_muaralaboh.html",
+    "kantor_pabrik_asean": "https://www.fujielectric.com/about/stories/detail/PJ_story_malaysia_semiconductor.html"
+   }
+  },
+  {
+   "id": "en_35453c105a",
+   "isi": {
+    "mitra_lokal": [
+     {
+      "kutipan": "Ormat mengakuisisi 49 persen perusahaan proyek PLTP Ijen dari Medco Power, mitranya di PLTP Sarulla.",
+      "badan_usaha": [
+       "Medco Power"
+      ],
+      "peran": "mitra pemegang saham proyek PLTP Ijen dan Sarulla",
+      "sejak": "2019",
+      "sumber_url": "https://www.energyglobal.com/other-renewables/15072019/ormat-technologies-acquires-49-of-ijen-geothermal-project-in-indonesia/",
+      "sumber_judul": "Ormat Technologies Acquires 49% of Ijen Geothermal Project in Indonesia",
+      "sumber_penerbit": "Energy Global",
+      "tanggal_terbit": "2019-07-15",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga",
+      "asal": "pengayaan"
+     }
+    ],
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "PT Ormat Geothermal Indonesia, dikendalikan Ormat Technologies, ditetapkan sebagai pemenang lelang WKP Telaga Ranu.",
+      "sumber_url": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "via-pihak-ketiga"
+     }
+    ]
+   },
+   "sumber": {
+    "mitra_lokal": "https://www.energyglobal.com/other-renewables/15072019/ormat-technologies-acquires-49-of-ijen-geothermal-project-in-indonesia/",
+    "kantor_pabrik_asean": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera"
+   }
+  },
+  {
+   "id": "en_a46cb9a990",
+   "isi": {
+    "mitra_lokal": [
+     {
+      "kutipan": "Exergy dan PLN Indonesia Power menandatangani perjanjian studi bersama pemanfaatan panas buang di pembangkit.",
+      "badan_usaha": [
+       "PT PLN Indonesia Power"
+      ],
+      "peran": "mitra studi pemanfaatan panas buang di pembangkit",
+      "sejak": "2024",
+      "sumber_url": "https://exergyint.com/exergy-and-pln-indonesia-power-sign-an-agreement-to-jointly-conduct-a-development-study-on-waste-heat-utilization-at-power-plants-across-indonesia/",
+      "sumber_judul": "Exergy and PLN Indonesia Power sign an agreement",
+      "sumber_penerbit": "Exergy",
+      "tanggal_terbit": "2024-08-30",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "mitra_lokal": "https://exergyint.com/exergy-and-pln-indonesia-power-sign-an-agreement-to-jointly-conduct-a-development-study-on-waste-heat-utilization-at-power-plants-across-indonesia/"
+   }
+  },
+  {
+   "id": "en_ab0a9744bd",
+   "isi": {
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "SLB merayakan 50 tahun beroperasi di Vietnam.",
+      "sumber_url": "https://www.slb.com/resource-library/article/2024/slb-celebrates-50-years-in-vietnam",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pabrik_asean": "https://www.slb.com/resource-library/article/2024/slb-celebrates-50-years-in-vietnam"
+   }
+  },
+  {
+   "id": "en_f471cbc18d",
+   "isi": {
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "KS Orka beroperasi di Indonesia lewat PT Sorik Marapi Geothermal Power dan PT Sokoria Geothermal Indonesia.",
+      "sumber_url": "https://ksorka-sorikmarapi.com/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pabrik_asean": "https://ksorka-sorikmarapi.com/"
+   }
+  },
+  {
+   "id": "en_a3c5388685",
+   "isi": {
+    "proyek_indonesia": [
+     {
+      "proyek_id": "pj_0194",
+      "nama": "PLTA Asahan III",
+      "peran": "pemasok peralatan elektromekanik (dua unit turbin Francis dan generator 87 MW)",
+      "sumber": "Voith",
+      "sumber_url": "https://www.voith.com/corp-en/news-room/press-releases/2020-12-15-vh-asahan-3-hydropower-plant-in-indonesia.html",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "Voith Hydro Indonesia dipimpin manajer negara tersendiri.",
+      "sumber_url": "https://www.voith.com/corp-en/industry-solutions/hydropower/indonesia.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "proyek_indonesia": "https://www.voith.com/corp-en/news-room/press-releases/2020-12-15-vh-asahan-3-hydropower-plant-in-indonesia.html",
+    "kantor_pabrik_asean": "https://www.voith.com/corp-en/industry-solutions/hydropower/indonesia.html"
+   }
+  },
+  {
+   "id": "en_b4e8346115",
+   "isi": {
+    "kapasitas_produksi": [
+     {
+      "kutipan": "Gigafactory ITM Power di Bessemer Park, Sheffield, dirancang berkapasitas 1 GW per tahun.",
+      "nilai": 1,
+      "satuan": "GW/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "saat serah terima gedung",
+      "cakupan": "pabrik Bessemer Park, Sheffield",
+      "sumber_url": "https://itm-power.com/news/manufacturing-commences-at-the-itm-power-gigafactory",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_produksi": "https://itm-power.com/news/manufacturing-commences-at-the-itm-power-gigafactory"
+   }
+  },
+  {
+   "id": "en_e52b2c7f68",
+   "isi": {
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "Hitachi Energy berkantor pusat negara di Jakarta dengan tujuh lokasi di Indonesia, termasuk pabrik GIS tegangan tinggi di Tangerang.",
+      "sumber_url": "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/indonesia",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "kutipan": "Hitachi Energy meresmikan pabrik transformator di Bac Ninh, Vietnam, pada November 2023.",
+      "sumber_url": "https://www.hitachienergy.com/news-and-events/press-releases/2023/11/hitachi-energy-inaugurates-cutting-edge-transformers-factory-in-vietnam",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pabrik_asean": "https://www.hitachienergy.com/company/company-profile/country-and-regional-information/indonesia"
+   }
+  },
+  {
+   "id": "en_f7449221ca",
+   "isi": {
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "Valmet memiliki pusat layanan di Cikarang, Bekasi.",
+      "sumber_url": "https://www.valmet.com/service/service-centers/indonesia/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pabrik_asean": "https://www.valmet.com/service/service-centers/indonesia/"
+   }
+  },
+  {
+   "id": "en_8ff249911c",
+   "isi": {
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "ZF memiliki pabrik di Rayong, Thailand.",
+      "sumber_url": "https://www.zf.com/site/locations/en/asia_pacific/thailand/thailand.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "kutipan": "ZF memiliki pabrik di Malaysia, antara lain di Rawang.",
+      "sumber_url": "https://www.zf.com/site/locations/en/asia_pacific/malaysia/malaysia.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "kutipan": "ZF memiliki kantor dan pabrik di Hai Phong, Vietnam.",
+      "sumber_url": "https://www.zf.com/site/locations/en/asia_pacific/vietnam/vietnam.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "kutipan": "ZF memiliki kantor perwakilan di Indonesia.",
+      "sumber_url": "https://www.zf.com/site/locations/en/asia_pacific/indonesia/indonesia.html",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pabrik_asean": "https://www.zf.com/site/locations/en/asia_pacific/thailand/thailand.html"
+   }
+  },
+  {
+   "id": "en_ba20856fbc",
+   "isi": {
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "Anak usaha Vallourec, PT Citra Tubindo di Batam, menyediakan manufaktur, penguliran, inspeksi, dan penyimpanan pipa.",
+      "sumber_url": "https://www.vallourec.com/news/supporting-indonesias-geothermal-ambitions/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "kutipan": "Anak usaha Vallourec di Singapura mengoperasikan pabrik penguliran pipa.",
+      "sumber_url": "https://www.vallourec.com/news/our-singapore-plant-received-an-award-from-bhge/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "proyek_indonesia": [
+     {
+      "proyek_id": null,
+      "nama": "PLTP Dieng unit 2 dan Patuha unit 2",
+      "peran": "pemasok pipa selubung sumur (8.000 ton) untuk Geo Dipa Energi",
+      "sumber": "Vallourec",
+      "sumber_url": "https://www.vallourec.com/news/octg-products-for-geothermal-project-in-indonesia/",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pabrik_asean": "https://www.vallourec.com/news/supporting-indonesias-geothermal-ambitions/",
+    "proyek_indonesia": "https://www.vallourec.com/news/octg-products-for-geothermal-project-in-indonesia/"
+   }
+  },
+  {
+   "id": "en_5b0d62e314",
+   "isi": {
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "Burckhardt Compression membentuk anak usaha di Thailand.",
+      "sumber_url": "https://www.burckhardtcompression.com/about/news-stories-and-whitepapers/article/burckhardt-compression-strengthens-its-presence-in-thailand/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "kutipan": "Burckhardt Compression mencantumkan Burckhardt Compression Singapore Pte Ltd sebagai lokasinya.",
+      "sumber_url": "https://www.burckhardtcompression.com/about/contact-us/your-local-contact/location/burckhardt-compression-singapore-pte-ltd-singapore/",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "mitra_lokal": [
+     {
+      "kutipan": "Burckhardt Compression mencantumkan PT Industrial Plant & Services Indonesia di Bekasi sebagai kontak lokalnya.",
+      "badan_usaha": [
+       "PT Industrial Plant & Services Indonesia"
+      ],
+      "peran": "kontak lokal di Indonesia",
+      "sejak": null,
+      "sumber_url": "https://www.burckhardtcompression.com/about/contact-us/your-local-contact/location/pt-industrial-plant-services-indonesia-bekasi/",
+      "sumber_judul": "PT Industrial Plant & Services Indonesia",
+      "sumber_penerbit": "Burckhardt Compression",
+      "tanggal_terbit": null,
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "kantor_pabrik_asean": "https://www.burckhardtcompression.com/about/news-stories-and-whitepapers/article/burckhardt-compression-strengthens-its-presence-in-thailand/",
+    "mitra_lokal": "https://www.burckhardtcompression.com/about/contact-us/your-local-contact/location/pt-industrial-plant-services-indonesia-bekasi/"
+   }
+  },
+  {
+   "id": "en_5be2e42beb",
+   "isi": {
+    "mitra_lokal": [
+     {
+      "kutipan": "INNIO dan PT MPower Daya Energia menyepakati pasokan daya 80 MW untuk stabilisasi jaringan di Indonesia.",
+      "badan_usaha": [
+       "PT MPower Daya Energia"
+      ],
+      "peran": "mitra penyediaan mesin gas Jenbacher",
+      "sejak": "2025",
+      "sumber_url": "https://www.innio.com/en/news-media/press-releases/innio-and-pt-mpower-daya-energia-supply-80-mw-for-grid-stabilization-in-indonesia/",
+      "sumber_judul": "INNIO and PT MPower Daya Energia supply 80 MW for grid stabilization in Indonesia",
+      "sumber_penerbit": "INNIO",
+      "tanggal_terbit": "2025-10-14",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri",
+      "asal": "pengayaan"
+     }
+    ]
+   },
+   "sumber": {
+    "mitra_lokal": "https://www.innio.com/en/news-media/press-releases/innio-and-pt-mpower-daya-energia-supply-80-mw-for-grid-stabilization-in-indonesia/"
+   }
+  },
+  {
+   "id": "en_52536dd20c",
+   "isi": {
+    "proyek_indonesia": [
+     {
+      "proyek_id": null,
+      "nama": "Pusat energi pusat belanja Summarecon Serpong",
+      "peran": "pemasok mesin gas",
+      "sumber": "MWM",
+      "sumber_url": "https://www.mwm.net/en/news/news-releases/indonesian-summarecon-group-deploys-mwm-tcg-2020-v20-gas-engines-for-optimum-operation-of-shopping-mall-in-serpong/",
+      "tingkat_bukti": "situs-sendiri"
+     },
+     {
+      "proyek_id": null,
+      "nama": "Pembangkit mesin gas kawasan industri Panbil, Batam",
+      "peran": "pemasok mesin gas (total 28 MWel)",
+      "sumber": "MWM",
+      "sumber_url": "https://www.mwm.net/en/news/news-releases/mwm-tcg-2032-gas-engine-delivers-top-performance-in-power-plant-at-indonesian-industrial-site-panbil/",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "proyek_indonesia": "https://www.mwm.net/en/news/news-releases/indonesian-summarecon-group-deploys-mwm-tcg-2020-v20-gas-engines-for-optimum-operation-of-shopping-mall-in-serpong/"
+   }
+  },
+  {
+   "id": "en_50674f19eb",
+   "isi": {
+    "kapasitas_produksi": [
+     {
+      "kutipan": "Kilang produk terbarukan Neste di Finlandia, Belanda, Singapura, dan usaha bersama di California berkapasitas sekitar 5,5 juta ton per tahun.",
+      "nilai": 5.5,
+      "satuan": "juta ton/tahun",
+      "jenis": "kapasitas-produksi",
+      "periode": "saat diperiksa",
+      "cakupan": "total perusahaan termasuk usaha bersama",
+      "sumber_url": "https://www.neste.com/about-neste/how-we-operate/production",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ],
+    "kantor_pabrik_asean": [
+     {
+      "kutipan": "Kilang Neste di Singapura berkapasitas total 2,6 juta ton produk terbarukan per tahun.",
+      "sumber_url": "https://www.neste.com/about-neste/how-we-operate/production/singapore-refinery",
+      "tanggal_periksa": "2026-12-25",
+      "tingkat_bukti": "situs-sendiri"
+     }
+    ]
+   },
+   "sumber": {
+    "kapasitas_produksi": "https://www.neste.com/about-neste/how-we-operate/production",
+    "kantor_pabrik_asean": "https://www.neste.com/about-neste/how-we-operate/production/singapore-refinery"
+   }
+  }
+ ]
+}

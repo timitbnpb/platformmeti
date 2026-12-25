@@ -1,0 +1,2883 @@
+{
+ "sumber_daya": [
+  {
+   "id": "panas_bumi",
+   "kelompok": "energi",
+   "nama": {
+    "id": "Panas bumi",
+    "en": "Geothermal"
+   },
+   "ringkas": {
+    "id": "2.742 MW terpasang atau sekitar 16% dari 17.173 MW dunia, hanya di bawah Amerika Serikat, sementara potensinya 23.742 MW baru terpakai sekitar 12%.",
+    "en": "2,742 MW installed, about 16% of the world's 17,173 MW and second only to the United States, while only about 12% of the 23,742 MW resource is used."
+   },
+   "ukuran": [
+    {
+     "jenis": "sumber-daya",
+     "nilai": 23742,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "e3"
+     ],
+     "catatan": {
+      "id": "ESDM menyebut angka sumber daya; laman lain menulis 23.765,5 MW (e4).",
+      "en": "ESDM calls this resource; another report gives 23,765.5 MW (e4)."
+     }
+    },
+    {
+     "jenis": "terpasang",
+     "nilai": 2742,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "pangsa_dunia_persen": 16.0,
+     "peringkat_dunia": 2,
+     "tahun": 2025,
+     "sumber": [
+      "e2"
+     ],
+     "catatan": {
+      "id": "ESDM mencatat 2.744 MW (e3, e18). IRENA mencatat 2.743,76 MW dan menempatkan Indonesia pertama karena angka Amerika Serikat di IRENA 2.695,5 MW (pangsa 17,6%, e1).",
+      "en": "ESDM records 2,744 MW (e3, e18). IRENA records 2,743.76 MW and ranks Indonesia first because its US figure is 2,695.5 MW (17.6% share, e1)."
+     }
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 16763,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2024,
+     "sumber": [
+      "e40"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "terpasang",
+    "satuan": {
+     "id": "MW",
+     "en": "MW"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 3953
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 2742
+     },
+     {
+      "iso2": "PH",
+      "nama": {
+       "id": "Filipina",
+       "en": "Philippines"
+      },
+      "nilai": 2034
+     },
+     {
+      "iso2": "TR",
+      "nama": {
+       "id": "Turki",
+       "en": "Türkiye"
+      },
+      "nilai": 1797
+     },
+     {
+      "iso2": "NZ",
+      "nama": {
+       "id": "Selandia Baru",
+       "en": "New Zealand"
+      },
+      "nilai": 1259
+     },
+     {
+      "iso2": "KE",
+      "nama": {
+       "id": "Kenya",
+       "en": "Kenya"
+      },
+      "nilai": 980
+     },
+     {
+      "iso2": "MX",
+      "nama": {
+       "id": "Meksiko",
+       "en": "Mexico"
+      },
+      "nilai": 976
+     },
+     {
+      "iso2": "IT",
+      "nama": {
+       "id": "Italia",
+       "en": "Italy"
+      },
+      "nilai": 916
+     },
+     {
+      "iso2": "IS",
+      "nama": {
+       "id": "Islandia",
+       "en": "Iceland"
+      },
+      "nilai": 808
+     },
+     {
+      "iso2": "JP",
+      "nama": {
+       "id": "Jepang",
+       "en": "Japan"
+      },
+      "nilai": 607
+     }
+    ],
+    "sumber": [
+     "e2"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia memiliki 65 persen panas bumi dunia",
+      "en": "Indonesia holds 65 percent of the world's geothermal"
+     },
+     "nilai": "tidak-terbukti",
+     "penjelasan": {
+      "id": "Tidak ditemukan sumber yang menyebut 65 persen. Untuk kapasitas terpasang angka itu keliru (sekitar 16%). Untuk potensi, angka pemerintah sekitar 40% dan total dunia berbeda-beda menurut metode.",
+      "en": "No source states 65 percent. For installed capacity it is wrong (about 16%). For potential, the government's figure is about 40% and world totals differ by method."
+     },
+     "sumber": [
+      "e2",
+      "e4"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Indonesia memiliki 40 persen panas bumi dunia",
+      "en": "Indonesia holds 40 percent of the world's geothermal"
+     },
+     "nilai": "tidak-terbukti",
+     "penjelasan": {
+      "id": "Angka 40% sering diulang pemerintah, tetapi tidak ada total dunia dengan definisi sama. Estimasi potensi listrik dunia yang dikutip World Energy Council berkisar 35 sampai 210 GW, sehingga 23,7 GW bisa berarti sekitar 11% sampai 68%. Selisih itu terlalu lebar untuk membenarkan satu angka.",
+      "en": "The 40% figure is often repeated by the government, but no world total uses the same definition. World electricity potential estimates cited by the World Energy Council range from 35 to 210 GW, so 23.7 GW could be roughly 11% to 68%, too wide to support a single number."
+     },
+     "sumber": [
+      "e4",
+      "e5"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Indonesia produsen listrik panas bumi nomor dua dunia",
+      "en": "Indonesia is the world's number two geothermal power producer"
+     },
+     "nilai": "benar",
+     "penjelasan": {
+      "id": "Benar menurut ThinkGeoEnergy dan ESDM untuk kapasitas. Menurut IRENA 2025, Indonesia justru nomor satu karena cara menghitung kapasitas Amerika Serikat berbeda.",
+      "en": "True by capacity per ThinkGeoEnergy and ESDM. IRENA 2025 even ranks Indonesia first because US capacity is counted differently."
+     },
+     "sumber": [
+      "e2",
+      "e3",
+      "e1"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Sumber daya 23,7 GW, menurut Menteri ESDM terbesar di dunia",
+     "en": "23.7 GW resource, the largest in the world according to the energy minister"
+    },
+    {
+     "id": "Pasokan stabil sepanjang hari, cocok menggantikan beban dasar fosil",
+     "en": "Steady round-the-clock supply suited to replacing fossil baseload"
+    },
+    {
+     "id": "Penambahan kapasitas terbesar di dunia pada 2025 (Ijen 1, Lumut Balai 2, unit biner Salak)",
+     "en": "Largest capacity additions worldwide in 2025 (Ijen 1, Lumut Balai 2, Salak binary unit)"
+    },
+    {
+     "id": "Operator dalam negeri berpengalaman: PGE mengelola wilayah kerja sejak puluhan tahun dan menargetkan 1 GW kelolaan sendiri pada 2028",
+     "en": "Experienced domestic operator: PGE has run fields for decades and targets 1 GW own-operated by 2028"
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Risiko pengeboran awal",
+      "en": "Early drilling risk"
+     },
+     "isi": {
+      "id": "Sumber panas baru pasti setelah dibor. Pemerintah menanggung sebagian lewat pengeboran pemerintah dan dana mitigasi risiko.",
+      "en": "The resource is only confirmed by drilling. The government carries part of this through government drilling and risk mitigation funds."
+     },
+     "besar": null,
+     "sumber": [
+      "e19",
+      "e20"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Harga beli listrik",
+      "en": "Power purchase price"
+     },
+     "isi": {
+      "id": "Harga patokan tertinggi Perpres 112/2022 dinilai pengembang tertinggal dari biaya pembiayaan; pemerintah menyiapkan batas atas dan bawah.",
+      "en": "Developers say the Perpres 112/2022 ceiling price lags financing costs; the government is preparing a floor and ceiling."
+     },
+     "besar": null,
+     "sumber": [
+      "e21"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Penolakan warga",
+      "en": "Local opposition"
+     },
+     "isi": {
+      "id": "Proyek di Flores, Jawa, dan Sumatra tertahan oleh keberatan soal lahan, air, dan persetujuan warga adat.",
+      "en": "Projects in Flores, Java and Sumatra are stalled by objections over land, water and indigenous consent."
+     },
+     "besar": null,
+     "sumber": [
+      "e22"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Keselamatan gas",
+      "en": "Gas safety"
+     },
+     "isi": {
+      "id": "Kebocoran gas beracun di Sorik Marapi menelan korban jiwa.",
+      "en": "Toxic gas leaks at Sorik Marapi have cost lives."
+     },
+     "besar": {
+      "id": "5 warga meninggal pada Januari 2021",
+      "en": "5 residents died in January 2021"
+     },
+     "sumber": [
+      "e23"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pemanfaatan rendah",
+      "en": "Low utilisation"
+     },
+     "isi": {
+      "id": "Sebagian besar potensi belum menjadi pembangkit.",
+      "en": "Most of the potential is not yet built."
+     },
+     "besar": {
+      "id": "Sekitar 88% sumber daya belum menjadi pembangkit",
+      "en": "About 88% of the resource is not yet generating power"
+     },
+     "sumber": [
+      "e3"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Survei dan eksplorasi",
+      "en": "Survey and exploration"
+     },
+     "posisi_indonesia": {
+      "id": "Ada pengeboran pemerintah, tetapi hasil sumur dan data wilayah belum lengkap terbuka.",
+      "en": "Government drilling exists but well results and area data are not fully public."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e19"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pengeboran dan konstruksi lapangan",
+      "en": "Field drilling and construction"
+     },
+     "posisi_indonesia": {
+      "id": "Kemampuan operator dalam negeri ada, pendanaan sebagian lewat lembaga multilateral.",
+      "en": "Domestic operators are capable; part of the finance is multilateral."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "e25",
+      "e20"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Turbin dan peralatan utama",
+      "en": "Turbines and main equipment"
+     },
+     "posisi_indonesia": {
+      "id": "Pemasok turbin yang tercatat, misalnya untuk PLTP skala kecil Dieng, adalah pabrikan asing.",
+      "en": "Recorded turbine suppliers, for example for the small Dieng plant, are foreign manufacturers."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e42"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Operasi pembangkit",
+      "en": "Plant operation"
+     },
+     "posisi_indonesia": {
+      "id": "Kapasitas nomor dua dunia; menopang bauran energi terbarukan.",
+      "en": "Second largest capacity in the world; a pillar of the renewable mix."
+     },
+     "kekuatan": 4,
+     "sumber": [
+      "e2",
+      "e18"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pemanfaatan panas langsung",
+      "en": "Direct heat use"
+     },
+     "posisi_indonesia": {
+      "id": "Masih kecil, sekitar 2,3 MWt menurut kajian yang dikutip platform; potensi untuk pengeringan hasil kebun dan pariwisata.",
+      "en": "Still small, about 2.3 MWt per a study cited by the platform; potential for crop drying and tourism."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e24"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Lelang wilayah kerja baru",
+      "en": "New work area auctions"
+     },
+     "isi": {
+      "id": "ESDM memindahkan lelang ke platform Genesis dan memangkas tahapan perizinan.",
+      "en": "ESDM moved auctions to the Genesis platform and cut licensing steps."
+     },
+     "ukuran": {
+      "id": "Sisa sumber daya sekitar 21 GW",
+      "en": "About 21 GW of remaining resource"
+     },
+     "sumber": [
+      "e3"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Unit biner di lapangan lama",
+      "en": "Binary units on existing fields"
+     },
+     "isi": {
+      "id": "Menambah listrik dari panas buangan tanpa membuka lapangan baru, seperti di Salak.",
+      "en": "Adds power from waste heat without opening new fields, as at Salak."
+     },
+     "ukuran": {
+      "id": "Salah satu penambahan 2025",
+      "en": "One of the 2025 additions"
+     },
+     "sumber": [
+      "e2"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Ekspansi operator milik negara",
+      "en": "State operator expansion"
+     },
+     "isi": {
+      "id": "PGE mengejar kapasitas kelolaan sendiri lebih besar. Tahun capaian 1,8 GW diberitakan berbeda, 2033 atau 2034.",
+      "en": "PGE is pursuing more own-operated capacity. Reports differ on the year for 1.8 GW, 2033 or 2034."
+     },
+     "ukuran": {
+      "id": "1 GW pada 2028, 1,8 GW pada 2034",
+      "en": "1 GW by 2028, 1.8 GW by 2034"
+     },
+     "sumber": [
+      "e25"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Bentuk konsorsium untuk berbagi risiko sumur eksplorasi dan memakai dana mitigasi risiko",
+     "en": "Form consortia to share exploration well risk and use risk mitigation funds"
+    },
+    {
+     "id": "Pasang unit biner di lapangan yang sudah beroperasi",
+     "en": "Add binary units at operating fields"
+    },
+    {
+     "id": "Jalankan persetujuan warga yang terdokumentasi sebelum pengeboran dan buka data pemantauan gas",
+     "en": "Run documented community consent before drilling and publish gas monitoring data"
+    },
+    {
+     "id": "Tawarkan panas sisa ke usaha pengering hasil kebun di sekitar tapak",
+     "en": "Offer residual heat to crop drying businesses near sites"
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Terbitkan harga beli yang menutup risiko eksplorasi",
+     "en": "Set a purchase price that covers exploration risk"
+    },
+    {
+     "id": "Perluas pengeboran pemerintah sebelum lelang dan buka hasil sumurnya",
+     "en": "Expand pre-auction government drilling and publish well results"
+    },
+    {
+     "id": "Atur standar keselamatan gas dengan sanksi yang diumumkan",
+     "en": "Enforce gas safety standards with published sanctions"
+    },
+    {
+     "id": "Wajibkan bagi hasil dan perlindungan sumber air bagi desa sekitar",
+     "en": "Require benefit sharing and water source protection for nearby villages"
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Pembukaan lahan di kawasan hutan, penggunaan air, emisi gas hidrogen sulfida, dan gempa mikro dari injeksi perlu dipantau; insiden Sorik Marapi menunjukkan risikonya nyata.",
+    "en": "Forest clearing, water use, hydrogen sulphide release and induced microseismicity need monitoring; the Sorik Marapi incidents show the risk is real."
+   }
+  },
+  {
+   "id": "surya",
+   "kelompok": "energi",
+   "nama": {
+    "id": "Surya",
+    "en": "Solar"
+   },
+   "ringkas": {
+    "id": "Potensi teknis resmi 3.294 GW, terbesar di antara semua sumber energi terbarukan Indonesia, tetapi yang terpasang baru 1,49 GW, peringkat 58 dunia.",
+    "en": "Official technical potential of 3,294 GW, the largest of all Indonesian renewables, yet only 1.49 GW is installed, ranked 58th in the world."
+   },
+   "ukuran": [
+    {
+     "jenis": "potensi",
+     "nilai": 3294,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "e6",
+      "e17"
+     ],
+     "catatan": {
+      "id": "Angka resmi potensi, bukan cadangan. IESR memperkirakan hingga 7,7 TW (e7).",
+      "en": "Official potential, not a reserve. IESR estimates up to 7.7 TW (e7)."
+     }
+    },
+    {
+     "jenis": "terpasang",
+     "nilai": 1494,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "pangsa_dunia_persen": 0.06,
+     "peringkat_dunia": 58,
+     "tahun": 2025,
+     "sumber": [
+      "e18",
+      "e1"
+     ],
+     "catatan": {
+      "id": "IRENA 1.493,97 MW dari total dunia 2.388 GW.",
+      "en": "IRENA 1,493.97 MW of a 2,388 GW world total."
+     }
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 1351,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2024,
+     "sumber": [
+      "e40"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "terpasang",
+    "satuan": {
+     "id": "MW",
+     "en": "MW"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 1200359
+     },
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 209467
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 135159
+     },
+     {
+      "iso2": "DE",
+      "nama": {
+       "id": "Jerman",
+       "en": "Germany"
+      },
+      "nilai": 107192
+     },
+     {
+      "iso2": "JP",
+      "nama": {
+       "id": "Jepang",
+       "en": "Japan"
+      },
+      "nilai": 92211
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 64690
+     },
+     {
+      "iso2": "ES",
+      "nama": {
+       "id": "Spanyol",
+       "en": "Spain"
+      },
+      "nilai": 44903
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 42440
+     },
+     {
+      "iso2": "IT",
+      "nama": {
+       "id": "Italia",
+       "en": "Italy"
+      },
+      "nilai": 41183
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 1494
+     }
+    ],
+    "sumber": [
+     "e1"
+    ],
+    "catatan": {
+     "id": "Indonesia berada di peringkat 58; sembilan baris pertama adalah sembilan teratas dunia.",
+     "en": "Indonesia ranks 58th; the first nine rows are the world's top nine."
+    }
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Potensi surya Indonesia 3.294 GW",
+      "en": "Indonesia's solar potential is 3,294 GW"
+     },
+     "nilai": "sebagian",
+     "penjelasan": {
+      "id": "Benar sebagai angka resmi ESDM, tetapi itu potensi teknis, bukan cadangan atau kapasitas yang layak secara ekonomi. Kajian IESR memberi angka hingga 7,7 TW, jadi hasilnya sangat bergantung pada asumsi lahan dan teknologi.",
+      "en": "It is the official ESDM figure, but it is technical potential, not a reserve or economically viable capacity. IESR gives up to 7.7 TW, so results depend heavily on land and technology assumptions."
+     },
+     "sumber": [
+      "e6",
+      "e7"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Matahari tersedia di semua provinsi sepanjang tahun",
+     "en": "Sunshine is available in every province all year"
+    },
+    {
+     "id": "Cepat dibangun dan bisa menjangkau pulau kecil yang memakai diesel",
+     "en": "Quick to build and able to reach small diesel-powered islands"
+    },
+    {
+     "id": "Bendungan menyediakan ruang PLTS terapung hingga 13,9 GW",
+     "en": "Reservoirs offer up to 13.9 GW of floating solar"
+    },
+    {
+     "id": "Dekat Singapura, yang ingin mengimpor listrik bersih",
+     "en": "Close to Singapore, which wants to import clean power"
+    },
+    {
+     "id": "Industri sel dan modul sudah tumbuh di dalam negeri",
+     "en": "A domestic cell and module industry is emerging"
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Harga patokan dan pengadaan",
+      "en": "Ceiling tariffs and procurement"
+     },
+     "isi": {
+      "id": "Harga patokan tidak mengikuti turunnya biaya surya, pengadaan lambat, dan lahan sulit.",
+      "en": "Ceiling tariffs do not track falling solar costs, procurement is slow and land is hard to secure."
+     },
+     "besar": {
+      "id": "Hanya 1,5 GW terpasang lebih dari satu dekade setelah tarif surya pertama",
+      "en": "Only 1.5 GW installed more than a decade after the first solar tariff"
+     },
+     "sumber": [
+      "e8"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pembelian PLN kecil",
+      "en": "Little PLN procurement"
+     },
+     "isi": {
+      "id": "Sebagian besar kapasitas surya datang dari permintaan industri.",
+      "en": "Most solar capacity comes from industrial demand."
+     },
+     "besar": {
+      "id": "PLN 0,5 GW, sepertiga dari total",
+      "en": "PLN 0.5 GW, a third of the total"
+     },
+     "sumber": [
+      "e8"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kuota PLTS atap",
+      "en": "Rooftop quota"
+     },
+     "isi": {
+      "id": "Permintaan industri antre dan sejak 2024 kelebihan listrik atap tidak dibayar.",
+      "en": "Industrial demand is queued and rooftop exports have earned nothing since 2024."
+     },
+     "besar": {
+      "id": "218 MW antre dari 518 MW permintaan industri (Juli 2026)",
+      "en": "218 MW queued out of 518 MW industrial demand (July 2026)"
+     },
+     "sumber": [
+      "e30",
+      "e8"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Jaringan dan penyimpanan",
+      "en": "Grid and storage"
+     },
+     "isi": {
+      "id": "Perluasan jaringan dan aturan baterai tertinggal dari skala rencana 100 GWp.",
+      "en": "Grid expansion and storage rules lag the scale of the 100 GWp plan."
+     },
+     "besar": null,
+     "sumber": [
+      "e8",
+      "e35"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Izin ekspor pendek",
+      "en": "Short export permits"
+     },
+     "isi": {
+      "id": "Izin ekspor praktiknya lima tahun dan bisa dicabut, sementara pembiayaan butuh kepastian lebih panjang.",
+      "en": "Export permits are in practice five years and revocable, while lenders need longer certainty."
+     },
+     "besar": {
+      "id": "Izin 5 tahun; hukum membolehkan sampai 30 tahun",
+      "en": "5-year permits; the law allows up to 30 years"
+     },
+     "sumber": [
+      "e9"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Bahan baku silika",
+      "en": "Silica feedstock"
+     },
+     "posisi_indonesia": {
+      "id": "Cadangan pasir silika dilaporkan besar, tetapi pemurnian kelas surya belum terbukti.",
+      "en": "Large silica sand reserves are reported, but solar-grade refining is not yet demonstrated."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e29"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Ingot dan wafer",
+      "en": "Ingot and wafer"
+     },
+     "posisi_indonesia": {
+      "id": "Pabrik 3 GW di Batang sedang dibangun dengan rencana produksi 2026.",
+      "en": "A 3 GW plant in Batang is under construction with output planned for 2026."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e27"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Sel surya",
+      "en": "Solar cells"
+     },
+     "posisi_indonesia": {
+      "id": "Pabrik sel 2 GW beroperasi di Batang.",
+      "en": "A 2 GW cell plant operates in Batang."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e26"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Modul surya",
+      "en": "Solar modules"
+     },
+     "posisi_indonesia": {
+      "id": "Sekitar 10,9 GWp dari 34 pabrik menurut pelaku industri.",
+      "en": "About 10.9 GWp across 34 factories according to the industry."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "e28"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pembangunan PLTS dan pemakaian",
+      "en": "Deployment and use"
+     },
+     "posisi_indonesia": {
+      "id": "Baru 1,49 GW terpasang.",
+      "en": "Only 1.49 GW installed."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e18",
+      "e8"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Program PLTS 100 GWp",
+      "en": "100 GWp solar programme"
+     },
+     "isi": {
+      "id": "Diluncurkan Agustus 2026 dengan target 2029, mencakup PLTS dan baterai.",
+      "en": "Launched August 2026 with a 2029 target, covering solar and batteries."
+     },
+     "ukuran": {
+      "id": "100 GWp; RUPTL 2025-2034 baru memuat 17,1 GW surya",
+      "en": "100 GWp; the 2025-2034 RUPTL includes only 17.1 GW of solar"
+     },
+     "sumber": [
+      "e8",
+      "e38"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik surya ke Singapura",
+      "en": "Solar power to Singapore"
+     },
+     "isi": {
+      "id": "Kawasan ekspor di Riau dengan surya dan baterai; kedua pemerintah kini menargetkan sambungan paling sedikit 3,4 GW pada 2035.",
+      "en": "An export hub in Riau with solar and batteries; both governments now target at least a 3.4 GW link by 2035."
+     },
+     "ukuran": {
+      "id": "Sekitar 17 GW surya untuk sambungan 3,4 GW",
+      "en": "About 17 GW of solar for a 3.4 GW link"
+     },
+     "sumber": [
+      "e9"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kontrak listrik surya virtual untuk perusahaan",
+      "en": "Virtual solar contracts for companies"
+     },
+     "isi": {
+      "id": "Perusahaan bisa membiayai pembangkit tanpa mengubah siapa yang menjual listrik.",
+      "en": "Companies could fund new plants without changing who sells power."
+     },
+     "ukuran": {
+      "id": "Potensi tambahan hingga 12 GW",
+      "en": "Up to 12 GW of potential additions"
+     },
+     "sumber": [
+      "e8"
+     ]
+    },
+    {
+     "nama": {
+      "id": "PLTS terapung di waduk",
+      "en": "Floating solar on reservoirs"
+     },
+     "isi": {
+      "id": "Memakai permukaan bendungan milik pemerintah dan jaringan PLTA yang ada.",
+      "en": "Uses public reservoirs and existing hydro grid connections."
+     },
+     "ukuran": {
+      "id": "Hingga 13,9 GW",
+      "en": "Up to 13.9 GW"
+     },
+     "sumber": [
+      "e33"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Ajukan proyek PLTS plus baterai untuk mengganti diesel di pulau terisolasi",
+     "en": "Bid solar plus battery projects to replace diesel on isolated islands"
+    },
+    {
+     "id": "Investasi di ingot, wafer, dan sel dengan kontrak pembeli jangka panjang",
+     "en": "Invest in ingot, wafer and cell capacity with long-term offtake"
+    },
+    {
+     "id": "Kawasan industri memasang PLTS atap dan penyimpanan sendiri",
+     "en": "Industrial estates to install rooftop solar and storage"
+    },
+    {
+     "id": "Libatkan desa sejak awal untuk lahan proyek ekspor dengan sewa, bukan hanya beli putus",
+     "en": "Engage villages early on export project land, leasing rather than only buying"
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Ganti harga patokan dengan lelang terbalik",
+     "en": "Replace ceiling tariffs with reverse auctions"
+    },
+    {
+     "id": "Siapkan lahan dan sambungan jaringan sebelum lelang",
+     "en": "Pre-clear land and grid connections before tenders"
+    },
+    {
+     "id": "Masukkan 100 GWp ke RUPTL dan dasar hukumnya",
+     "en": "Write the 100 GWp target into the RUPTL and regulation"
+    },
+    {
+     "id": "Beri izin ekspor listrik 20 sampai 30 tahun dengan kriteria evaluasi terbuka",
+     "en": "Grant 20 to 30 year export licences with published review criteria"
+    },
+    {
+     "id": "Kembalikan insentif untuk kelebihan listrik atap",
+     "en": "Restore credit for rooftop exports"
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Lahan luas berisiko menggusur pertanian dan ruang hidup, terutama pulau kecil di Kepulauan Riau; limbah modul dan baterai perlu aturan daur ulang.",
+    "en": "Large land use can displace farming and livelihoods, especially on small islands in Riau; module and battery waste need recycling rules."
+   }
+  },
+  {
+   "id": "hidro",
+   "kelompok": "energi",
+   "nama": {
+    "id": "Hidro",
+    "en": "Hydropower"
+   },
+   "ringkas": {
+    "id": "Potensi 95 GW dengan baru 7,6 GW terpasang, sementara RUPTL 2025-2034 menambah 11,7 GW air sebagai penopang fleksibilitas jaringan.",
+    "en": "95 GW of potential with only 7.6 GW installed, while the 2025-2034 RUPTL adds 11.7 GW of hydro as grid flexibility."
+   },
+   "ukuran": [
+    {
+     "jenis": "potensi",
+     "nilai": 95,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "e17"
+     ]
+    },
+    {
+     "jenis": "terpasang",
+     "nilai": 7587,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "pangsa_dunia_persen": 0.61,
+     "peringkat_dunia": 25,
+     "tahun": 2025,
+     "sumber": [
+      "e18",
+      "e1",
+      "e10"
+     ],
+     "catatan": {
+      "id": "Peringkat dan pangsa memakai IRENA hidro terbarukan (total 1.236 GW, tanpa pompa). IHA menghitung 1.469 GW termasuk pompa (e10).",
+      "en": "Rank and share use IRENA renewable hydro (1,236 GW total, excluding pumped). IHA counts 1,469 GW including pumped (e10)."
+     }
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 27290,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2024,
+     "sumber": [
+      "e40"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "terpasang",
+    "satuan": {
+     "id": "MW",
+     "en": "MW"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 382080
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 110269
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 84126
+     },
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 71377
+     },
+     {
+      "iso2": "RU",
+      "nama": {
+       "id": "Rusia",
+       "en": "Russia"
+      },
+      "nilai": 51534
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 49102
+     },
+     {
+      "iso2": "NO",
+      "nama": {
+       "id": "Norwegia",
+       "en": "Norway"
+      },
+      "nilai": 33190
+     },
+     {
+      "iso2": "TR",
+      "nama": {
+       "id": "Turki",
+       "en": "Türkiye"
+      },
+      "nilai": 32294
+     },
+     {
+      "iso2": "VN",
+      "nama": {
+       "id": "Vietnam",
+       "en": "Viet Nam"
+      },
+      "nilai": 24683
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 7587
+     }
+    ],
+    "sumber": [
+     "e1"
+    ],
+    "catatan": {
+     "id": "Hidro terbarukan tanpa penyimpanan pompa. Indonesia peringkat 25.",
+     "en": "Renewable hydro excluding pumped storage. Indonesia ranks 25th."
+    }
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Potensi air Indonesia 95 GW dan sebagian besar belum dipakai",
+      "en": "Indonesia has 95 GW of hydro potential, mostly unused"
+     },
+     "nilai": "benar",
+     "penjelasan": {
+      "id": "Sesuai angka ESDM; yang terpakai sekitar 8%. Ini potensi, sehingga tidak semua lokasi layak secara sosial dan lingkungan.",
+      "en": "Matches the ESDM figure; about 8% is used. It is potential, so not every site is socially and environmentally viable."
+     },
+     "sumber": [
+      "e17",
+      "e18"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Curah hujan tinggi dan sungai besar di Kalimantan, Sumatra, Sulawesi, dan Papua",
+     "en": "High rainfall and large rivers in Kalimantan, Sumatra, Sulawesi and Papua"
+    },
+    {
+     "id": "Waduk bisa mengimbangi naik turunnya surya",
+     "en": "Reservoirs can balance variable solar"
+    },
+    {
+     "id": "Listrik besar dan stabil untuk industri hijau",
+     "en": "Large, firm power for green industry"
+    },
+    {
+     "id": "Bendungan yang sudah ada dapat ditambah turbin atau PLTS terapung",
+     "en": "Existing dams can take turbines or floating solar"
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Lokasi jauh dari beban",
+      "en": "Sites far from demand"
+     },
+     "isi": {
+      "id": "Potensi besar ada di daerah dengan jaringan lemah, sehingga butuh transmisi antarpulau.",
+      "en": "Large potential sits where grids are weak, requiring inter-island transmission."
+     },
+     "besar": {
+      "id": "RUPTL menambah 69,5 GW dan menuntut transmisi seiring",
+      "en": "RUPTL adds 69.5 GW and needs matching transmission"
+     },
+     "sumber": [
+      "e35"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Habitat dan warga terdampak",
+      "en": "Habitat and communities"
+     },
+     "isi": {
+      "id": "Batang Toru berada di satu-satunya habitat orangutan Tapanuli.",
+      "en": "Batang Toru sits in the only habitat of the Tapanuli orangutan."
+     },
+     "besar": null,
+     "sumber": [
+      "e32"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Genangan luas",
+      "en": "Large reservoirs"
+     },
+     "isi": {
+      "id": "PLTA Mentarang dapat menggenangi taman nasional dan memindahkan warga adat.",
+      "en": "The Mentarang dam may flood national park land and relocate indigenous people."
+     },
+     "besar": {
+      "id": "Genangan sekitar 22.604 hektare",
+      "en": "Reservoir of about 22,604 hectares"
+     },
+     "sumber": [
+      "e31"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Proyek besar lambat",
+      "en": "Slow mega-projects"
+     },
+     "isi": {
+      "id": "Proyek besar bergantung pada pembiayaan dan izin yang panjang.",
+      "en": "Big projects depend on lengthy finance and permitting."
+     },
+     "besar": null,
+     "sumber": [
+      "e31",
+      "e34"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Studi lokasi",
+      "en": "Site studies"
+     },
+     "posisi_indonesia": {
+      "id": "Studi bendungan menemukan banyak lokasi, belum semua dikoordinasikan dengan PLN.",
+      "en": "Dam studies find many sites, not all coordinated with PLN."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e41"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pembiayaan",
+      "en": "Finance"
+     },
+     "posisi_indonesia": {
+      "id": "Bank Dunia dan lembaga lain membiayai PLTA dan pompa.",
+      "en": "World Bank and other lenders finance hydro and pumped storage."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e34"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Operasi dan fleksibilitas",
+      "en": "Operation and flexibility"
+     },
+     "posisi_indonesia": {
+      "id": "Tenaga air sumber terbarukan terbesar saat ini; penyimpanan pompa masih dibangun.",
+      "en": "Hydro is today's largest renewable source; pumped storage is still being built."
+     },
+     "kekuatan": 3,
+     "sumber": [
+      "e18",
+      "e10"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pemakaian industri",
+      "en": "Industrial use"
+     },
+     "posisi_indonesia": {
+      "id": "Bisa memasok smelter dan industri di Kalimantan dan Sulawesi, memerlukan pembeli besar.",
+      "en": "Could supply smelters and industry in Kalimantan and Sulawesi, needing large buyers."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e35"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Penyimpanan pompa Cisokan dan lanjutannya",
+      "en": "Cisokan pumped storage and follow-ons"
+     },
+     "isi": {
+      "id": "Menyimpan kelebihan listrik untuk beban puncak Jawa.",
+      "en": "Stores surplus power for Java's peaks."
+     },
+     "ukuran": {
+      "id": "Pinjaman US$380 juta untuk 1 GW",
+      "en": "US$380 million loan for 1 GW"
+     },
+     "sumber": [
+      "e34"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Tambahan PLTA dalam RUPTL",
+      "en": "RUPTL hydro additions"
+     },
+     "isi": {
+      "id": "Pengadaan terjadwal 2025-2034.",
+      "en": "Scheduled procurement for 2025-2034."
+     },
+     "ukuran": {
+      "id": "11,7 GW",
+      "en": "11.7 GW"
+     },
+     "sumber": [
+      "e38"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Turbin di bendungan yang ada",
+      "en": "Turbines on existing dams"
+     },
+     "isi": {
+      "id": "Memanfaatkan bendungan irigasi tanpa genangan baru; studi awal Oktober 2024 itu belum dikoordinasikan dengan PLN.",
+      "en": "Uses irrigation dams with no new reservoir; the October 2024 preliminary study had not been coordinated with PLN."
+     },
+     "ukuran": {
+      "id": "Studi awal 925 MW pada 73 bendungan",
+      "en": "Early study: 925 MW at 73 dams"
+     },
+     "sumber": [
+      "e41"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Tawar proyek mini dan mikrohidro serta turbin pada bendungan yang ada",
+     "en": "Bid for mini hydro and turbines on existing dams"
+    },
+    {
+     "id": "Siapkan kajian sosial dan keanekaragaman hayati yang terbuka sebelum konstruksi",
+     "en": "Publish social and biodiversity studies before construction"
+    },
+    {
+     "id": "Teken kontrak pasok jangka panjang dengan kawasan industri",
+     "en": "Sign long-term supply contracts with industrial estates"
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Bangun transmisi ke pusat beban dan antarpulau",
+     "en": "Build transmission to load centres and between islands"
+    },
+    {
+     "id": "Tetapkan kawasan terlarang untuk bendungan di habitat kritis",
+     "en": "Define no-go areas for dams in critical habitat"
+    },
+    {
+     "id": "Bayar jasa fleksibilitas dan penyimpanan pompa",
+     "en": "Pay for flexibility and pumped storage services"
+    },
+    {
+     "id": "Rehabilitasi daerah tangkapan air",
+     "en": "Restore catchments"
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Genangan menenggelamkan hutan dan lahan, memutus aliran sungai, dan memindahkan warga; banjir dan longsor juga mengancam tapak di Sumatra.",
+    "en": "Reservoirs drown forest and farmland, break river flows and displace people; floods and landslides also threaten sites in Sumatra."
+   }
+  },
+  {
+   "id": "bayu",
+   "kelompok": "energi",
+   "nama": {
+    "id": "Bayu",
+    "en": "Wind"
+   },
+   "ringkas": {
+    "id": "Potensi 155 GW, tetapi terpasang hanya 152 MW sejak 2019, peringkat 72 dunia, padahal RUPTL menargetkan 7,2 GW sampai 2034.",
+    "en": "155 GW of potential but only 152 MW installed, unchanged since 2019 and ranked 72nd, while the RUPTL targets 7.2 GW by 2034."
+   },
+   "ukuran": [
+    {
+     "jenis": "potensi",
+     "nilai": 155,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2026,
+     "sumber": [
+      "e17"
+     ]
+    },
+    {
+     "jenis": "terpasang",
+     "nilai": 152.3,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "pangsa_dunia_persen": 0.01,
+     "peringkat_dunia": 72,
+     "tahun": 2025,
+     "sumber": [
+      "e1"
+     ],
+     "catatan": {
+      "id": "Darat dan lepas pantai digabung; total dunia 1.291 GW.",
+      "en": "Onshore and offshore combined; world total 1,291 GW."
+     }
+    },
+    {
+     "jenis": "produksi",
+     "nilai": 7.7,
+     "satuan": {
+      "id": "GWh",
+      "en": "GWh"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2024,
+     "sumber": [
+      "e40"
+     ],
+     "catatan": {
+      "id": "Angka IRENA terlihat sangat kecil untuk 152 MW; perlu dicek dengan data PLN.",
+      "en": "The IRENA figure looks very low for 152 MW and should be checked against PLN data."
+     }
+    }
+   ],
+   "negara": {
+    "jenis": "terpasang",
+    "satuan": {
+     "id": "MW",
+     "en": "MW"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 640626
+     },
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 158373
+     },
+     {
+      "iso2": "DE",
+      "nama": {
+       "id": "Jerman",
+       "en": "Germany"
+      },
+      "nilai": 77873
+     },
+     {
+      "iso2": "IN",
+      "nama": {
+       "id": "India",
+       "en": "India"
+      },
+      "nilai": 54511
+     },
+     {
+      "iso2": "BR",
+      "nama": {
+       "id": "Brasil",
+       "en": "Brazil"
+      },
+      "nilai": 34866
+     },
+     {
+      "iso2": "ES",
+      "nama": {
+       "id": "Spanyol",
+       "en": "Spain"
+      },
+      "nilai": 33301
+     },
+     {
+      "iso2": "GB",
+      "nama": {
+       "id": "Inggris Raya",
+       "en": "United Kingdom"
+      },
+      "nilai": 33088
+     },
+     {
+      "iso2": "FR",
+      "nama": {
+       "id": "Prancis",
+       "en": "France"
+      },
+      "nilai": 25655
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 18153
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 152
+     }
+    ],
+    "sumber": [
+     "e1"
+    ]
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia tidak punya potensi angin yang berarti",
+      "en": "Indonesia has no meaningful wind potential"
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Angka resmi 155 GW. Sidrap dan Jeneponto sudah beroperasi. Potensi terkonsentrasi di lokasi tertentu dan anginnya lebih lemah daripada di negara lintang tinggi.",
+      "en": "The official figure is 155 GW. Sidrap and Jeneponto already operate. Potential is concentrated in specific sites with weaker winds than higher latitudes."
+     },
+     "sumber": [
+      "e17",
+      "e37"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Lokasi bagus di Sulawesi Selatan sudah terbukti beroperasi",
+     "en": "Good sites in South Sulawesi already operate"
+    },
+    {
+     "id": "Potensi lepas pantai sekitar 94 GW, lebih besar daripada darat sekitar 61 GW",
+     "en": "Offshore potential of about 94 GW exceeds the roughly 61 GW onshore"
+    },
+    {
+     "id": "Menara turbin sudah dibuat di dalam negeri",
+     "en": "Turbine towers are already made at home"
+    },
+    {
+     "id": "Saling melengkapi dengan surya pada sore dan malam",
+     "en": "Complements solar in evenings and at night"
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Jurang target dan realisasi",
+      "en": "Target versus delivery"
+     },
+     "isi": {
+      "id": "Tidak ada tambahan kapasitas sejak 2019.",
+      "en": "No new capacity since 2019."
+     },
+     "besar": {
+      "id": "152 MW lawan target 7,2 GW",
+      "en": "152 MW versus a 7.2 GW target"
+     },
+     "sumber": [
+      "e1",
+      "e38"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Komponen impor",
+      "en": "Imported components"
+     },
+     "isi": {
+      "id": "Belum ada pabrik bilah, nacelle, atau generator.",
+      "en": "No blade, nacelle or generator plants."
+     },
+     "besar": null,
+     "sumber": [
+      "e36"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Logistik bilah panjang",
+      "en": "Long blade logistics"
+     },
+     "isi": {
+      "id": "Pelabuhan harus dimodifikasi dan jalan ke tapak sulit.",
+      "en": "Ports need modification and site roads are hard."
+     },
+     "besar": {
+      "id": "Satu bilah sekitar 10 jam ke tapak Sidrap",
+      "en": "About 10 hours per blade to the Sidrap site"
+     },
+     "sumber": [
+      "e37"
+     ]
+    },
+    {
+     "nama": {
+      "id": "TKDN terlalu dini",
+      "en": "Early local content rules"
+     },
+     "isi": {
+      "id": "Pengembang dalam kajian khawatir syarat kandungan lokal seperti 20 sampai 30% tidak cocok dengan kondisi sektor angin, karena sebagian besar komponen hanya dibuat pemasok terbatas.",
+      "en": "Developers in the study worry that local content rules such as 20 to 30% do not suit the wind sector, since most components come from a limited set of makers."
+     },
+     "besar": null,
+     "sumber": [
+      "e36"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Pengukuran angin dan studi",
+      "en": "Wind measurement and studies"
+     },
+     "posisi_indonesia": {
+      "id": "Data pengukuran jangka panjang per tapak masih terbatas; tender mensyaratkan minimal setahun.",
+      "en": "Long-term site data are limited; tenders require at least a year."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e37"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Menara",
+      "en": "Towers"
+     },
+     "posisi_indonesia": {
+      "id": "Satu pabrikan dalam negeri, sebagian untuk ekspor.",
+      "en": "One domestic maker, partly exporting."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e39"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Bilah, nacelle, generator",
+      "en": "Blades, nacelles, generators"
+     },
+     "posisi_indonesia": {
+      "id": "Masih diimpor.",
+      "en": "Still imported."
+     },
+     "kekuatan": 0,
+     "sumber": [
+      "e36"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Konstruksi dan operasi",
+      "en": "Construction and operation"
+     },
+     "posisi_indonesia": {
+      "id": "Dua ladang angin utama sudah berjalan.",
+      "en": "Two main wind farms operate."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e1",
+      "e37"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Tambahan PLTB dalam RUPTL",
+      "en": "RUPTL wind additions"
+     },
+     "isi": {
+      "id": "Pengadaan terjadwal sampai 2034.",
+      "en": "Scheduled procurement to 2034."
+     },
+     "ukuran": {
+      "id": "7,2 GW",
+      "en": "7.2 GW"
+     },
+     "sumber": [
+      "e38"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Kampanye pengukuran angin",
+      "en": "Wind measurement campaigns"
+     },
+     "isi": {
+      "id": "Data tapak yang bankable membuka lelang yang lebih murah.",
+      "en": "Bankable site data enable cheaper auctions."
+     },
+     "ukuran": {
+      "id": "Minimal setahun per tapak",
+      "en": "At least a year per site"
+     },
+     "sumber": [
+      "e37"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Pasok menara dan baja",
+      "en": "Supply towers and steel"
+     },
+     "isi": {
+      "id": "Mengembangkan rantai pasok lokal yang sudah ada.",
+      "en": "Grows an existing local supply chain."
+     },
+     "ukuran": {
+      "id": "Menara mengandung sekitar 30 sampai 40% bahan lokal (klaim pemberitaan)",
+      "en": "Towers about 30 to 40% local content (media claim)"
+     },
+     "sumber": [
+      "e39"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Pasang menara ukur angin di tapak prioritas",
+     "en": "Install met masts at priority sites"
+    },
+    {
+     "id": "Bermitra untuk perakitan nacelle setelah ada rangkaian proyek",
+     "en": "Partner on nacelle assembly once a project pipeline exists"
+    },
+    {
+     "id": "Gabungkan PLTB dengan PLTS dan baterai",
+     "en": "Combine wind with solar and batteries"
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Buka lelang berjadwal dengan data tapak",
+     "en": "Run scheduled auctions with site data"
+    },
+    {
+     "id": "Beri TKDN bertahap mengikuti volume proyek",
+     "en": "Phase local content with project volume"
+    },
+    {
+     "id": "Siapkan pelabuhan dan jalan untuk komponen besar",
+     "en": "Upgrade ports and roads for large components"
+    },
+    {
+     "id": "Susun aturan ruang laut untuk angin lepas pantai",
+     "en": "Set marine spatial rules for offshore wind"
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Kebisingan, bayangan bilah, tabrakan burung dan kelelawar, serta penggunaan lahan warga perlu dikaji; kapasitas 50 MW ke atas wajib AMDAL.",
+    "en": "Noise, shadow flicker, bird and bat strikes and community land use need study; projects of 50 MW and above require an environmental impact assessment."
+   }
+  },
+  {
+   "id": "laut",
+   "kelompok": "energi",
+   "nama": {
+    "id": "Energi laut",
+    "en": "Ocean energy"
+   },
+   "ringkas": {
+    "id": "Potensi resmi 63 GW dari sumber laut seperti panas laut, arus, dan pasang surut, belum ada pembangkit komersial, sementara seluruh dunia baru memasang 490 MW.",
+    "en": "An official 63 GW potential from ocean sources such as thermal, current and tidal energy, with no commercial plant yet, while the whole world has installed only 490 MW."
+   },
+   "ukuran": [
+    {
+     "jenis": "potensi",
+     "nilai": 63,
+     "satuan": {
+      "id": "GW",
+      "en": "GW"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2023,
+     "sumber": [
+      "e11"
+     ]
+    },
+    {
+     "jenis": "terpasang",
+     "nilai": null,
+     "satuan": {
+      "id": "MW",
+      "en": "MW"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2025,
+     "sumber": [
+      "e1"
+     ],
+     "catatan": {
+      "id": "IRENA tidak mencantumkan Indonesia.",
+      "en": "IRENA lists no entry for Indonesia."
+     }
+    }
+   ],
+   "negara": {
+    "jenis": "terpasang",
+    "satuan": {
+     "id": "MW",
+     "en": "MW"
+    },
+    "tahun": 2025,
+    "baris": [
+     {
+      "iso2": "KR",
+      "nama": {
+       "id": "Korea Selatan",
+       "en": "South Korea"
+      },
+      "nilai": 254.6
+     },
+     {
+      "iso2": "FR",
+      "nama": {
+       "id": "Prancis",
+       "en": "France"
+      },
+      "nilai": 209.9
+     },
+     {
+      "iso2": "GB",
+      "nama": {
+       "id": "Inggris Raya",
+       "en": "United Kingdom"
+      },
+      "nilai": 9.8
+     },
+     {
+      "iso2": "ES",
+      "nama": {
+       "id": "Spanyol",
+       "en": "Spain"
+      },
+      "nilai": 4.8
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 4.75
+     },
+     {
+      "iso2": "NL",
+      "nama": {
+       "id": "Belanda",
+       "en": "Netherlands"
+      },
+      "nilai": 2.05
+     },
+     {
+      "iso2": "ST",
+      "nama": {
+       "id": "Sao Tome dan Principe",
+       "en": "Sao Tome and Principe"
+      },
+      "nilai": 1.5
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 1.2
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": null
+     }
+    ],
+    "sumber": [
+     "e1"
+    ],
+    "catatan": {
+     "id": "Indonesia tidak tercantum, ditulis kosong dan bukan nol.",
+     "en": "Indonesia is not listed, so it is blank, not zero."
+    }
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia bisa segera memakai 63 GW energi laut",
+      "en": "Indonesia can soon use 63 GW of ocean energy"
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "63 GW adalah potensi. Proyek pertama yang diumumkan hanya 40 MW dengan target 2028, dan teknologinya di dunia masih kecil.",
+      "en": "63 GW is potential. The first announced project is only 40 MW targeting 2028, and the technology is still small worldwide."
+     },
+     "sumber": [
+      "e11",
+      "e12",
+      "e1"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Selat sempit berarus kuat di Nusa Tenggara",
+     "en": "Narrow, fast-current straits in Nusa Tenggara"
+    },
+    {
+     "id": "Laut tropis dalam cocok untuk konversi panas laut",
+     "en": "Deep tropical seas suit ocean thermal conversion"
+    },
+    {
+     "id": "Banyak pulau kecil yang masih memakai diesel",
+     "en": "Many small islands still rely on diesel"
+    },
+    {
+     "id": "Arus pasang surut dapat diramalkan",
+     "en": "Tidal currents are predictable"
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Teknologi belum komersial",
+      "en": "Technology not commercial"
+     },
+     "isi": {
+      "id": "Kapasitas dunia sangat kecil sehingga biaya dan risiko tinggi.",
+      "en": "World capacity is tiny, so costs and risks are high."
+     },
+     "besar": {
+      "id": "490 MW di seluruh dunia",
+      "en": "490 MW worldwide"
+     },
+     "sumber": [
+      "e1"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Biaya tinggi",
+      "en": "High cost"
+     },
+     "isi": {
+      "id": "Proyek arus pertama butuh investasi besar per MW.",
+      "en": "The first current project needs large investment per MW."
+     },
+     "besar": {
+      "id": "Sekitar US$220 juta untuk 40 MW",
+      "en": "About US$220 million for 40 MW"
+     },
+     "sumber": [
+      "e12"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Data lokasi terbatas",
+      "en": "Limited site data"
+     },
+     "isi": {
+      "id": "Potensi per selat belum diukur seragam.",
+      "en": "Strait-by-strait potential is not measured consistently."
+     },
+     "besar": null,
+     "sumber": [
+      "e11"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Jaringan penyalur",
+      "en": "Transmission"
+     },
+     "isi": {
+      "id": "PLN menyatakan pembangkit baru harus berjalan seiring transmisi; tanpa jaringan memadai listrik tidak tersalurkan ke pusat permintaan.",
+      "en": "PLN says new generation must advance with transmission; without an adequate grid the power cannot reach demand centres."
+     },
+     "besar": null,
+     "sumber": [
+      "e35"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Pemetaan sumber",
+      "en": "Resource mapping"
+     },
+     "posisi_indonesia": {
+      "id": "Potensi nasional sudah dihitung, detail tapak belum lengkap.",
+      "en": "National potential estimated; site detail incomplete."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e11"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Turbin dan struktur apung",
+      "en": "Turbines and floating structures"
+     },
+     "posisi_indonesia": {
+      "id": "Masih tahap rancangan.",
+      "en": "Still at design stage."
+     },
+     "kekuatan": 0,
+     "sumber": [
+      "e12"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Proyek percontohan",
+      "en": "Pilot projects"
+     },
+     "posisi_indonesia": {
+      "id": "PLTAL Selat Gonzalu, Larantuka, direncanakan 40 MW.",
+      "en": "A 40 MW current plant is planned in Gonzalu Strait, Larantuka."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e12"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Operasi",
+      "en": "Operation"
+     },
+     "posisi_indonesia": {
+      "id": "Belum ada.",
+      "en": "None yet."
+     },
+     "kekuatan": 0,
+     "sumber": [
+      "e1"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Proyek arus laut Larantuka",
+      "en": "Larantuka tidal current project"
+     },
+     "isi": {
+      "id": "Uji kelayakan skala komersial pertama.",
+      "en": "First commercial-scale demonstration."
+     },
+     "ukuran": {
+      "id": "40 MW, target 2028",
+      "en": "40 MW, target 2028"
+     },
+     "sumber": [
+      "e12"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Konversi energi panas laut",
+      "en": "Ocean thermal energy conversion"
+     },
+     "isi": {
+      "id": "Membangkitkan listrik dari beda suhu air laut dalam dan permukaan.",
+      "en": "Generates power from the temperature difference between deep and surface seawater."
+     },
+     "ukuran": {
+      "id": "Skala riset, belum ada angka investasi",
+      "en": "Research scale, no investment figure"
+     },
+     "sumber": [
+      "e11"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Listrik untuk wilayah terpencil",
+      "en": "Power for remote areas"
+     },
+     "isi": {
+      "id": "ESDM melihat energi laut dapat membantu pemerataan di wilayah yang jauh dari pulau besar.",
+      "en": "The energy ministry sees ocean energy helping regions far from the main islands."
+     },
+     "ukuran": {
+      "id": "Belum dihitung",
+      "en": "Not yet quantified"
+     },
+     "sumber": [
+      "e11"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Jadi mitra teknologi pada proyek percontohan",
+     "en": "Join pilots as technology partners"
+    },
+    {
+     "id": "Kembangkan struktur apung dengan galangan lokal",
+     "en": "Develop floating structures with local shipyards"
+    },
+    {
+     "id": "Ukur arus setahun penuh sebelum investasi",
+     "en": "Measure currents for a full year before investing"
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Danai pengukuran tapak dan percontohan",
+     "en": "Fund site measurement and pilots"
+    },
+    {
+     "id": "Sediakan tarif percontohan khusus",
+     "en": "Offer a dedicated pilot tariff"
+    },
+    {
+     "id": "Tetapkan tata ruang laut untuk turbin",
+     "en": "Designate marine space for turbines"
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Turbin arus dapat mengganggu jalur migrasi satwa laut, perikanan, dan pelayaran.",
+    "en": "Current turbines can disrupt marine migration routes, fisheries and shipping."
+   }
+  },
+  {
+   "id": "penyimpanan_karbon",
+   "kelompok": "energi",
+   "nama": {
+    "id": "Penyimpanan karbon",
+    "en": "Carbon storage"
+   },
+   "ringkas": {
+    "id": "Perkiraan ruang simpan 572 miliar ton karbon dioksida di akuifer asin, tetapi belum ada satu pun fasilitas CCS yang beroperasi; dua sedang dibangun.",
+    "en": "An estimated 572 billion tonnes of carbon dioxide storage in saline aquifers, yet no CCS facility operates; two are under construction."
+   },
+   "ukuran": [
+    {
+     "jenis": "sumber-daya",
+     "nilai": 572,
+     "satuan": {
+      "id": "miliar ton CO2, akuifer asin",
+      "en": "billion t CO2, saline aquifer"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2024,
+     "sumber": [
+      "e13"
+     ],
+     "catatan": {
+      "id": "Penilaian tingkat tinggi per cekungan migas, belum terbukti lewat pengeboran. Ditjen Migas menulis 573 miliar ton (e16).",
+      "en": "High-level basin assessment, not proven by drilling. The oil and gas directorate writes 573 billion (e16)."
+     }
+    },
+    {
+     "jenis": "sumber-daya",
+     "nilai": 4.85,
+     "satuan": {
+      "id": "miliar ton CO2, reservoir migas terkuras",
+      "en": "billion t CO2, depleted reservoirs"
+     },
+     "pangsa_dunia_persen": null,
+     "peringkat_dunia": null,
+     "tahun": 2024,
+     "sumber": [
+      "e13"
+     ]
+    }
+   ],
+   "negara": {
+    "jenis": "fasilitas CCS komersial yang beroperasi",
+    "satuan": {
+     "id": "fasilitas",
+     "en": "facilities"
+    },
+    "tahun": 2026,
+    "baris": [
+     {
+      "iso2": "US",
+      "nama": {
+       "id": "Amerika Serikat",
+       "en": "United States"
+      },
+      "nilai": 50
+     },
+     {
+      "iso2": "CN",
+      "nama": {
+       "id": "Tiongkok",
+       "en": "China"
+      },
+      "nilai": 27
+     },
+     {
+      "iso2": "CA",
+      "nama": {
+       "id": "Kanada",
+       "en": "Canada"
+      },
+      "nilai": 12
+     },
+     {
+      "iso2": "NO",
+      "nama": {
+       "id": "Norwegia",
+       "en": "Norway"
+      },
+      "nilai": 5
+     },
+     {
+      "iso2": "IS",
+      "nama": {
+       "id": "Islandia",
+       "en": "Iceland"
+      },
+      "nilai": 4
+     },
+     {
+      "iso2": "AU",
+      "nama": {
+       "id": "Australia",
+       "en": "Australia"
+      },
+      "nilai": 2
+     },
+     {
+      "iso2": "IT",
+      "nama": {
+       "id": "Italia",
+       "en": "Italy"
+      },
+      "nilai": 2
+     },
+     {
+      "iso2": "OM",
+      "nama": {
+       "id": "Oman",
+       "en": "Oman"
+      },
+      "nilai": 2
+     },
+     {
+      "iso2": "DK",
+      "nama": {
+       "id": "Denmark",
+       "en": "Denmark"
+      },
+      "nilai": 2
+     },
+     {
+      "iso2": "ID",
+      "nama": {
+       "id": "Indonesia",
+       "en": "Indonesia"
+      },
+      "nilai": 0
+     }
+    ],
+    "sumber": [
+     "e14"
+    ],
+    "catatan": {
+     "id": "Dihitung dari daftar fasilitas laporan (total 113). Indonesia nol pada daftar beroperasi.",
+     "en": "Counted from the report's facility list (113 total). Indonesia has none in the operating list."
+    }
+   },
+   "klaim": [
+    {
+     "klaim": {
+      "id": "Indonesia sudah menjadi pusat penyimpanan karbon kawasan",
+      "en": "Indonesia is already the region's carbon storage hub"
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Belum ada fasilitas beroperasi. Tangguh dan Abadi masih dibangun, dan hub baru didorong pemerintah.",
+      "en": "No facility operates. Tangguh and Abadi are under construction and hubs are only being promoted."
+     },
+     "sumber": [
+      "e14",
+      "e16"
+     ]
+    },
+    {
+     "klaim": {
+      "id": "Ruang simpan 572 miliar ton siap dipakai",
+      "en": "572 billion tonnes of storage is ready to use"
+     },
+     "nilai": "keliru",
+     "penjelasan": {
+      "id": "Itu perkiraan sumber daya awal; perlu seismik, pemodelan, dan pengeboran.",
+      "en": "It is an early resource estimate that needs seismic, modelling and drilling."
+     },
+     "sumber": [
+      "e13"
+     ]
+    }
+   ],
+   "unggul": [
+    {
+     "id": "Cekungan sedimen terbesar di Asia Tenggara",
+     "en": "The largest sedimentary basins in Southeast Asia"
+    },
+    {
+     "id": "Pengalaman industri migas pada reservoir bawah tanah",
+     "en": "Oil and gas experience with subsurface reservoirs"
+    },
+    {
+     "id": "Aturan memberi 30% kapasitas untuk karbon dari luar negeri",
+     "en": "Rules allow 30% of capacity for foreign carbon"
+    },
+    {
+     "id": "Dekat penghasil emisi besar di Asia Timur dan Australia",
+     "en": "Close to large emitters in East Asia and Australia"
+    }
+   ],
+   "masalah": [
+    {
+     "nama": {
+      "id": "Belum ada operasi",
+      "en": "Nothing operating"
+     },
+     "isi": {
+      "id": "Semua proyek masih pembangunan atau kajian.",
+      "en": "All projects are in construction or study."
+     },
+     "besar": {
+      "id": "15 proyek potensial dengan target 2026 sampai 2030",
+      "en": "15 potential projects targeting 2026 to 2030"
+     },
+     "sumber": [
+      "e16",
+      "e14"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Data bawah tanah belum cukup",
+      "en": "Insufficient subsurface data"
+     },
+     "isi": {
+      "id": "Angka nasional perlu diverifikasi per lapisan.",
+      "en": "National figures need verification layer by layer."
+     },
+     "besar": null,
+     "sumber": [
+      "e13"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Keekonomian",
+      "en": "Economics"
+     },
+     "isi": {
+      "id": "Butuh harga karbon dan pembeli jasa simpan agar layak.",
+      "en": "Needs a carbon price and storage customers to be viable."
+     },
+     "besar": null,
+     "sumber": [
+      "e14"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Ketergantungan migas",
+      "en": "Tied to oil and gas"
+     },
+     "isi": {
+      "id": "Proyek saat ini melekat pada pengolahan gas, bukan pengurangan emisi pembangkit batu bara.",
+      "en": "Current projects are attached to gas processing, not coal power."
+     },
+     "besar": null,
+     "sumber": [
+      "e14"
+     ]
+    }
+   ],
+   "rantai_nilai": [
+    {
+     "tahap": {
+      "id": "Pemetaan cekungan",
+      "en": "Basin mapping"
+     },
+     "posisi_indonesia": {
+      "id": "Sudah ada angka nasional 20 cekungan.",
+      "en": "National figures for 20 basins exist."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e16"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Penangkapan",
+      "en": "Capture"
+     },
+     "posisi_indonesia": {
+      "id": "Terbatas pada gas alam, belum pada industri lain.",
+      "en": "Limited to natural gas, not other industry."
+     },
+     "kekuatan": 1,
+     "sumber": [
+      "e14"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Pengangkutan dan injeksi",
+      "en": "Transport and injection"
+     },
+     "posisi_indonesia": {
+      "id": "Kemampuan migas dapat dialihkan.",
+      "en": "Oil and gas skills can transfer."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e15"
+     ]
+    },
+    {
+     "tahap": {
+      "id": "Aturan dan pasar karbon",
+      "en": "Rules and carbon market"
+     },
+     "posisi_indonesia": {
+      "id": "Aturan penyimpanan dan nilai ekonomi karbon (Perpres 110/2025) sudah terbit.",
+      "en": "Storage rules and carbon value regulation (Presidential Regulation 110/2025) are in place."
+     },
+     "kekuatan": 2,
+     "sumber": [
+      "e14",
+      "e15"
+     ]
+    }
+   ],
+   "peluang": [
+    {
+     "nama": {
+      "id": "Tangguh dan Abadi",
+      "en": "Tangguh and Abadi"
+     },
+     "isi": {
+      "id": "CCS pada pengolahan gas.",
+      "en": "CCS on gas processing."
+     },
+     "ukuran": {
+      "id": "3 juta ton per tahun (2028) dan 2,8 juta ton per tahun (2030)",
+      "en": "3 Mtpa (2028) and 2.8 Mtpa (2030)"
+     },
+     "sumber": [
+      "e14"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Hub Sunda Asri dan Bintuni",
+      "en": "Sunda Asri and Bintuni hubs"
+     },
+     "isi": {
+      "id": "Dua cekungan didorong menjadi pusat simpan kawasan.",
+      "en": "Two basins promoted as regional storage hubs."
+     },
+     "ukuran": {
+      "id": "Kapasitas per hub tidak dirinci di sumber",
+      "en": "Per-hub capacity not stated"
+     },
+     "sumber": [
+      "e16"
+     ]
+    },
+    {
+     "nama": {
+      "id": "Simpan karbon lintas negara",
+      "en": "Cross-border storage"
+     },
+     "isi": {
+      "id": "Jasa simpan untuk penghasil emisi luar negeri.",
+      "en": "Storage services for foreign emitters."
+     },
+     "ukuran": {
+      "id": "Hingga 30% kapasitas",
+      "en": "Up to 30% of capacity"
+     },
+     "sumber": [
+      "e15"
+     ]
+    }
+   ],
+   "swasta": [
+    {
+     "id": "Rintis studi seismik dan sumur uji pada cekungan prioritas",
+     "en": "Run seismic and test wells in priority basins"
+    },
+    {
+     "id": "Teken kontrak simpan dengan industri semen, pupuk, dan baja",
+     "en": "Sign storage contracts with cement, fertiliser and steel makers"
+    },
+    {
+     "id": "Publikasikan rencana pemantauan kebocoran",
+     "en": "Publish leakage monitoring plans"
+    }
+   ],
+   "pemerintah": [
+    {
+     "id": "Terbitkan atlas penyimpanan dengan tingkat keyakinan",
+     "en": "Publish a storage atlas with confidence levels"
+    },
+    {
+     "id": "Tetapkan tanggung jawab jangka panjang dan jaminan penutupan",
+     "en": "Set long-term liability and closure guarantees"
+    },
+    {
+     "id": "Pastikan CCS tidak menunda pengurangan batu bara",
+     "en": "Ensure CCS does not delay coal reduction"
+    },
+    {
+     "id": "Sepakati perjanjian karbon lintas negara",
+     "en": "Conclude cross-border carbon agreements"
+    }
+   ],
+   "risiko_lingkungan": {
+    "id": "Kebocoran, gempa terpicu injeksi, dan pencemaran air tanah perlu pemantauan jangka panjang; CCS tidak menghapus emisi tambang dan pembakaran bahan bakar.",
+    "en": "Leakage, induced seismicity and groundwater contamination need long-term monitoring; CCS does not remove emissions from extraction and fuel combustion."
+   }
+  }
+ ],
+ "celah": [
+  {
+   "id": "Total dunia sumber daya panas bumi konvensional dengan definisi sama dengan angka ESDM tidak ditemukan; pangsa potensi dunia tidak dihitung.",
+   "en": "No world total for conventional geothermal resource on ESDM's definition was found; no world potential share was computed."
+  },
+  {
+   "id": "Sumber klaim 65 persen panas bumi tidak ditemukan.",
+   "en": "No origin for the 65 percent geothermal claim was found."
+  },
+  {
+   "id": "Peringkat dan pangsa dunia potensi surya, hidro, bayu, dan laut tidak ditemukan dengan metode yang setara antarnegara.",
+   "en": "No like-for-like country ranking of solar, hydro, wind or ocean potential was found."
+  },
+  {
+   "id": "Perbandingan sumber daya penyimpanan karbon antarnegara tidak diisi karena laman OGCI menolak akses; yang dibandingkan fasilitas CCS beroperasi.",
+   "en": "Country comparison of carbon storage resource is not filled because the OGCI page refused access; operating CCS facilities are compared instead."
+  },
+  {
+   "id": "Laman pv magazine untuk pabrik surya menolak akses; angka pabrik memakai data platform yang sudah bersumber (TaiyangNews, pv magazine, Bisnis.com).",
+   "en": "The pv magazine pages refused access; factory figures use the platform's sourced data."
+  },
+  {
+   "id": "Potensi nasional 3.687 GW dan rinciannya bersumber media yang mengutip Dirjen EBTKE, bukan dokumen resmi.",
+   "en": "The 3,687 GW national potential and its breakdown come from media quoting the director general, not an official document."
+  },
+  {
+   "id": "Potensi energi laut per jenis (arus, gelombang, panas laut) tidak diverifikasi dari laman yang terbuka.",
+   "en": "The breakdown of ocean potential by type was not verified from an open page."
+  },
+  {
+   "id": "Angka pembangkitan bayu IRENA 2024 (7,7 GWh) tampak tidak wajar terhadap 152 MW.",
+   "en": "IRENA's 2024 wind generation figure (7.7 GWh) looks implausible against 152 MW."
+  },
+  {
+   "id": "Sumber daya manusia, rasio TKDN per proyek, dan biaya listrik per teknologi per daerah belum diisi.",
+   "en": "Workforce, project-level local content and regional cost by technology are not filled."
+  },
+  {
+   "id": "Laman Mongabay (penolakan panas bumi, PLTA Mentarang), TaiyangNews, pv magazine, dan Bisnis.com menolak akses saat diperiksa ulang; faktanya bersandar pada catatan bersumber di data platform, tidak dicocokkan ulang ke laman asal.",
+   "en": "Mongabay (geothermal objections, Mentarang dam), TaiyangNews, pv magazine and Bisnis.com pages refused access on re-check; those facts rest on the platform's sourced records and were not re-matched to the original pages."
+  },
+  {
+   "id": "Kemampuan pabrik turbin hidro dalam negeri tidak ditemukan di sumber publik.",
+   "en": "Domestic hydro turbine manufacturing capability was not found in public sources."
+  }
+ ],
+ "sumber": {
+  "e1": {
+   "judul": "IRENASTAT, Electricity statistics by Country/area, rilis 2026 H2 (kapasitas terpasang 2025 per teknologi)",
+   "penerbit": "IRENA",
+   "tahun": 2026,
+   "tanggal": "2026-09-28",
+   "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/Country_ELECSTAT_2026_H2_PX.px/"
+  },
+  "e2": {
+   "judul": "Global Top 10 Geothermal Power Countries at Year-End 2025",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://www.thinkgeoenergy.com/global-top-10-geothermal-power-countries-at-year-end-2025/"
+  },
+  "e3": {
+   "judul": "Indonesia Siap Jadi Negara Produsen Listrik Panas Bumi Terbesar Dunia",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-09-17",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/indonesia-siap-jadi-negara-produsen-listrik-panas-bumi-terbesar-dunia"
+  },
+  "e4": {
+   "judul": "Indonesia Miliki Potensi Melimpah Sekitar 40 Persen Panas Bumi Dunia",
+   "penerbit": "Koran Jakarta",
+   "tahun": 2025,
+   "tanggal": "2025-07-03",
+   "url": "https://koran-jakarta.com/2025-07-03/indonesia-miliki-potensi-melimpah-sekitar-40-persen-panas-bumi-dunia-kementerian-esdm-godok-revisi-pp-tentang-pengembangannya"
+  },
+  "e5": {
+   "judul": "World Energy Resources 2013: Geothermal",
+   "penerbit": "World Energy Council",
+   "tahun": 2013,
+   "tanggal": null,
+   "url": "https://www.worldenergy.org/assets/images/imported/2013/10/WER_2013_9_Geothermal.pdf"
+  },
+  "e6": {
+   "judul": "ESDM Optimalkan Potensi Energi Surya 3.294 GW demi Perluasan Akses Listrik Nasional",
+   "penerbit": "Koran Jakarta",
+   "tahun": 2026,
+   "tanggal": "2026-07-09",
+   "url": "https://koran-jakarta.com/2026-07-09/esdm-optimalkan-potensi-energi-surya-3294-gw-demi-perluasan-akses-listrik-nasional/amp"
+  },
+  "e7": {
+   "judul": "Indonesia eyes faster solar rollout as potential reaches 7.7 TW, think tank says",
+   "penerbit": "Petromindo, mengutip IESR",
+   "tahun": 2026,
+   "tanggal": "2026-03-26",
+   "url": "https://www.petromindo.com/news/article/indonesia-eyes-faster-solar-rollout-as-potential-reaches-7-7-tw-think-tank-says"
+  },
+  "e8": {
+   "judul": "Governance reforms can accelerate the deployment of Indonesia's 100 GWp solar target",
+   "penerbit": "Ember",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://ember-energy.org/app/uploads/2026/11/EN-Governance-reforms-can-accelerate-the-deployment-of-Indonesias-100-GWp-solar-target.pdf"
+  },
+  "e9": {
+   "judul": "Investor certainty and community support are key to Indonesia-Singapore power trade",
+   "penerbit": "Ember",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://ember-energy.org/app/uploads/2026/11/Investor-certainty-and-community-support-are-key-to-Indonesia-Singapore-power-trade.pdf"
+  },
+  "e10": {
+   "judul": "2026 World Hydropower Outlook",
+   "penerbit": "International Hydropower Association",
+   "tahun": 2026,
+   "tanggal": null,
+   "url": "https://indd.adobe.com/view/publication/21b06c58-a5c8-48de-b710-99dd5650b33e/pd6w/publication-web-resources/pdf/IHA2026_WHO_report_02.pdf"
+  },
+  "e11": {
+   "judul": "Potensi Energi Laut Indonesia Melimpah Ruah, Capai 63 GW",
+   "penerbit": "Kompas.com, mengutip Sekretaris Jenderal ESDM",
+   "tahun": 2023,
+   "tanggal": "2023-12-05",
+   "url": "https://lestari.kompas.com/read/2023/12/05/080000886/potensi-energi-laut-indonesia-melimpah-ruah-capai-63-gw"
+  },
+  "e12": {
+   "judul": "RI to start operating first ocean power plant in 2028",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2025,
+   "tanggal": "2025-06-16",
+   "url": "https://www.thejakartapost.com/business/2025/06/16/ri-to-start-operating-first-ocean-power-plant-in-2028.html"
+  },
+  "e13": {
+   "judul": "Cara Perhitungan Potensi Penyimpanan Karbon (CCS) Nasional",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2024,
+   "tanggal": "2024-02-25",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/cara-perhitungan-potensi-penyimpanan-karbon-ccs-nasional"
+  },
+  "e14": {
+   "judul": "Global Status of CCS 2026 (daftar fasilitas, posisi 31 Juli 2026)",
+   "penerbit": "Global CCS Institute",
+   "tahun": 2026,
+   "tanggal": "2026-10",
+   "url": "https://www.globalccsinstitute.com/wp-content/uploads/2026/10/Global-Status-of-CCS-2026-report-Global-CCS-Institute.pdf"
+  },
+  "e15": {
+   "judul": "Kapasitas Penyimpanan Karbon di Indonesia, 30% Karbon Luar Negeri",
+   "penerbit": "Ditjen Migas, Kementerian ESDM",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://www.migas.esdm.go.id/post/Kapasitas-Penyimpanan-Karbon-di-Indonesia-30-Karbon-Luar-Negeri"
+  },
+  "e16": {
+   "judul": "Pemerintah Targetkan 15 Proyek CCS/CCUS Onstream Tahun 2030",
+   "penerbit": "Ditjen Migas, Kementerian ESDM",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://migas.esdm.go.id/post/Pemerintah-Targetkan-15-Proyek-CCS-CCUS-Onstream-Tahun-2030"
+  },
+  "e17": {
+   "judul": "Energi hijau di RI berlimpah tapi baru dimanfaatkan 0,4% (paparan Dirjen EBTKE, potensi 3.687 GW)",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12-10",
+   "url": "https://www.cnbcindonesia.com/news/20261210170905-4-793015/energi-hijau-di-ri-berlimpah-tapi-baru-dimanfaatkan-04"
+  },
+  "e18": {
+   "judul": "Laporan Kinerja Ditjen EBTKE Tahun 2025",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-ebtke-tahun-2025.pdf"
+  },
+  "e19": {
+   "judul": "Government drilling panas bumi diapresiasi",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2021,
+   "tanggal": null,
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/government-drilling-panas-bumi-diapresiasi"
+  },
+  "e20": {
+   "judul": "Dokumen proyek Geothermal Resource Risk Mitigation (P155047)",
+   "penerbit": "Bank Dunia",
+   "tahun": 2016,
+   "tanggal": null,
+   "url": "https://ewsdata.rightsindevelopment.org/files/documents/47/WB-P155047.pdf"
+  },
+  "e21": {
+   "judul": "Harga patokan energi terbarukan akan diberi batas atas dan bawah",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-02-05",
+   "url": "https://www.cnbcindonesia.com/news/20260205161013-4-708547/siap-siap-pemerintah-mau-tetapkan-batas-atas-bawah-tarif-listrik-ebt"
+  },
+  "e22": {
+   "judul": "Indonesian geothermal projects stall amid indigenous concerns over justice",
+   "penerbit": "Mongabay",
+   "tahun": 2026,
+   "tanggal": "2026-04",
+   "url": "https://news.mongabay.com/short-article/2026/04/indonesian-geothermal-projects-stall-amid-indigenous-concerns-over-justice/"
+  },
+  "e23": {
+   "judul": "Five Dead, 24 Receiving Intensive Treatment after Gas Well Burst on Indonesia's Sumatera Island",
+   "penerbit": "Kompas.com",
+   "tahun": 2021,
+   "tanggal": "2021-01-26",
+   "url": "https://go.kompas.com/read/2021/01/26/161149774/five-dead-24-receiving-intensive-treatment-after-gas-well-burst-on-indonesias"
+  },
+  "e24": {
+   "judul": "Buletin Sumber Daya Geologi 19(3): pemanfaatan langsung manifestasi panas bumi Dieng",
+   "penerbit": "Badan Geologi",
+   "tahun": 2024,
+   "tanggal": null,
+   "url": "https://buletinsdg.geologi.esdm.go.id/index.php/bsdg/article/download/BSDG_VOL_19_NO_3_2024_5/349"
+  },
+  "e25": {
+   "judul": "100 Tahun Panas Bumi, PGE (PGEO) Bidik Kapasitas 1,8 GW pada 2034",
+   "penerbit": "InvestorTrust",
+   "tahun": 2026,
+   "tanggal": "2026-07-15",
+   "url": "https://investortrust.id/business/109577/100-tahun-panas-bumi-pge-pgeo-bidik-kapasitas-1-8-gw-pada-2034"
+  },
+  "e26": {
+   "judul": "SEG Solar menjalankan pabrik sel surya 2 GW di Batang",
+   "penerbit": "TaiyangNews",
+   "tahun": 2025,
+   "tanggal": "2025-05-13",
+   "url": "https://taiyangnews.info/markets/seg-solar-2-gw-indonesia-solar-cell-manufacturing-facility"
+  },
+  "e27": {
+   "judul": "SEG Solar mulai membangun pabrik ingot-wafer 3 GW",
+   "penerbit": "pv magazine",
+   "tahun": 2025,
+   "tanggal": "2025-12-16",
+   "url": "https://www.pv-magazine.com/2025/12/16/seg-solar-starts-building-3-gw-solar-ingot-wafer-factory-in-indonesia/"
+  },
+  "e28": {
+   "judul": "Kesiapan industri panel surya menangkap peluang PLTS 100 GW",
+   "penerbit": "Bisnis.com",
+   "tahun": 2026,
+   "tanggal": "2026-05-14",
+   "url": "https://ekonomi.bisnis.com/read/20260514/257/1973607/kesiapan-industri-panel-surya-ri-menangkap-peluang-proyek-plts-100-gw"
+  },
+  "e29": {
+   "judul": "Luncurkan peta jalan hilirisasi silika, cadangan 7,8 miliar ton",
+   "penerbit": "DDTCNews",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://news.ddtc.co.id/berita/nasional/1815891/luncurkan-roadmap-hilirisasi-silika-ri-punya-cadangan-78-miliar-ton"
+  },
+  "e30": {
+   "judul": "Antrean PLTS atap industri 218 MW",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "tanggal": "2026-12-15",
+   "url": "https://industri.kontan.co.id/news/antrean-plts-atap-industri-218-mw-skema-pendaftaran-baru-dinilai-jadi-angin-segar"
+  },
+  "e31": {
+   "judul": "Risiko lingkungan, sosial, dan bencana bayangi PLTA Mentarang",
+   "penerbit": "Mongabay Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-06-10",
+   "url": "https://mongabay.co.id/2026/06/10/ketika-risiko-lingkungan-sosial-dan-bencana-bayangi-proyek-plta-mentarang/"
+  },
+  "e32": {
+   "judul": "Batang Toru hydropower plant fast-tracked to stabilize Sumatra's fragile grid",
+   "penerbit": "The Jakarta Post",
+   "tahun": 2026,
+   "tanggal": "2026-07-31",
+   "url": "https://www.thejakartapost.com/business/2026/07/31/batang-toru-hydropower-plant-fast-tracked-to-stabilize-sumatras-fragile-grid"
+  },
+  "e33": {
+   "judul": "PLTS terapung di bendungan hingga 13,9 GW",
+   "penerbit": "CNBC Indonesia",
+   "tahun": 2025,
+   "tanggal": "2025-06-16",
+   "url": "https://www.cnbcindonesia.com/news/20250616162924-4-641436/ri-punya-potensi-plts-terapung-di-bendungan-hingga-139-gw"
+  },
+  "e34": {
+   "judul": "Bank Dunia meminjamkan US$380 juta untuk pumped storage 1 GW",
+   "penerbit": "Enerdata",
+   "tahun": 2022,
+   "tanggal": "2022-03-17",
+   "url": "https://www.enerdata.net/publications/daily-energy-news/indonesia-lends-us380m-pt-pln-1-gw-hydro-pumped-storage-project.html"
+  },
+  "e35": {
+   "judul": "PLN Percepat Pembangunan Transmisi Antarpulau",
+   "penerbit": "Listrik Indonesia",
+   "tahun": 2026,
+   "tanggal": "2026-12",
+   "url": "https://listrikindonesia.com/detail/22010/pln-percepat-pembangunan-transmisi-antarpulau"
+  },
+  "e36": {
+   "judul": "Wind Energy Development in Indonesia: Investment Plan, Final Report v2.0",
+   "penerbit": "Energy Transition Partnership",
+   "tahun": 2024,
+   "tanggal": "2024-09-23",
+   "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2024/09/20240906-Final-Report-Wind-Energy-Development-in-Indonesia-Investment-Plan-v2.0.pdf"
+  },
+  "e37": {
+   "judul": "Roadmap Onshore Wind Energy Development in Indonesia v5.0",
+   "penerbit": "Energy Transition Partnership",
+   "tahun": 2023,
+   "tanggal": "2023-12-13",
+   "url": "https://www.energytransitionpartnership.org/wp-content/uploads/2024/09/20240919-Roadmap-Onshore-Wind-Energy-v5.0-EN.pdf"
+  },
+  "e38": {
+   "judul": "Menteri ESDM Umumkan RUPTL PLN 2025-2034 (siaran pers 046.Pers/04/SJI/2025)",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2025,
+   "tanggal": "2025-05-26",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/menteri-esdm-umumkan-ruptl-pln-2025-2034-serap-lebih-dari-17-juta-tenaga-kerja-baru"
+  },
+  "e39": {
+   "judul": "Kenertec Power System, produsen menara angin dari Indonesia",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2025,
+   "tanggal": null,
+   "url": "https://wartaekonomi.co.id/read564569/mengenal-kenertec-power-system-produsen-menara-angin-dari-indonesia-yang-mendunia"
+  },
+  "e40": {
+   "judul": "Data IRENASTAT pembangkitan Indonesia 2024 (diolah platform)",
+   "penerbit": "IRENA",
+   "tahun": 2026,
+   "tanggal": "2026-11-08",
+   "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/IRENASTAT__Power%20Capacity%20and%20Generation/"
+  },
+  "e41": {
+   "judul": "PUPR sebut 247 bendungan berpotensi hasilkan listrik hijau sebesar 1.470 MW",
+   "penerbit": "InvestorTrust",
+   "tahun": 2024,
+   "tanggal": "2024-10-05",
+   "url": "https://investortrust.id/business/43130/pupr-sebut-247-bendungan-berpotensi-hasilkan-listrik-hijau-sebesar-1470-mw"
+  },
+  "e42": {
+   "judul": "Toshiba wins contract for Dieng small-scale geothermal plant in Indonesia",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2019,
+   "tanggal": "2019-10-15",
+   "url": "https://www.thinkgeoenergy.com/toshiba-wins-contract-for-dieng-small-scale-geothermal-plant-in-indonesia/"
+  }
+ }
+}

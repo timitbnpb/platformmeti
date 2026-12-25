@@ -1,0 +1,497 @@
+{
+ "berkas": "pendanaan.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pd_aiib_development-of-pumped-storage-hydropower-in-java-bali-system-the-proje",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://www.aiib.org/en/projects/details/2022/approved/Indonesia-Development-of-Pumped-Storage-Hydropower-in-Java-Bali-System.html",
+    "prov": "https://search.worldbank.org/api/v2/projects?format=json&id=P112158&fl=*"
+   }
+  },
+  {
+   "id": "pd_gs_1268",
+   "isi": {
+    "prov": [
+     "Riau"
+    ]
+   },
+   "sumber": {
+    "prov": "https://finance.detik.com/energi/d-3177515/pln-dan-perusahaan-sawit-kerja-sama-salurkan-listrik-dari-pembangkit-biogas"
+   }
+  },
+  {
+   "id": "pd_gs_315",
+   "isi": {
+    "prov": [
+     "Lampung"
+    ]
+   },
+   "sumber": {
+    "prov": "https://www.thinkgeoenergy.com/pertamina-completes-110-mw-development-of-unit-34-of-ulubelu-geothermal-plant/"
+   }
+  },
+  {
+   "id": "pd_jetp_35",
+   "isi": {
+    "pelaksana": [
+     "PLN Indonesia Power",
+     "ACWA Power"
+    ],
+    "tahun": 2025
+   },
+   "sumber": {
+    "pelaksana": "https://www.sc.com/en/press-release/press-release-2/",
+    "tahun": "https://www.deginvest.de/Newsroom/News/News-Details_847553-2.html"
+   }
+  },
+  {
+   "id": "pd_wb_P003826",
+   "isi": {
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "prov": "https://en.wikipedia.org/wiki/Cirata_Dam"
+   }
+  },
+  {
+   "id": "pd_wb_P003979",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)",
+     "Ministry of Cooperatives and Small Enterprises Development"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://search.worldbank.org/api/v2/projects?format=json&fl=*&id=P003979"
+   }
+  },
+  {
+   "id": "pd_wb_P063913",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)",
+     "PT Perusahaan Gas Negara"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://search.worldbank.org/api/v2/projects?format=json&fl=*&id=P063913"
+   }
+  },
+  {
+   "id": "pd_wb_P501217",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "prov": [
+     "Aceh",
+     "Sumatera Utara",
+     "Sumatera Barat",
+     "Riau",
+     "Kepulauan Riau",
+     "Kepulauan Bangka Belitung",
+     "Jambi",
+     "Bengkulu",
+     "Sumatera Selatan",
+     "Lampung",
+     "Kalimantan Barat",
+     "Kalimantan Tengah",
+     "Kalimantan Selatan",
+     "Kalimantan Timur",
+     "Kalimantan Utara"
+    ],
+    "tahun": 2025
+   },
+   "sumber": {
+    "pelaksana": "http://documents.worldbank.org/curated/en/099071124040035779/text/P501217143cec80d1b41616bddb3a3a6b0.txt",
+    "prov": "http://documents.worldbank.org/curated/en/099071124040035779/text/P501217143cec80d1b41616bddb3a3a6b0.txt",
+    "tahun": "https://www.worldbank.org/en/news/press-release/2025/06/16/-world-bank-approves-investments-to-boost-indonesia-s-economic-growth-and-access-to-clean-energy"
+   }
+  },
+  {
+   "id": "pi_CA_3_P006167001",
+   "isi": {
+    "pelaksana": [
+     "World Bank"
+    ],
+    "jenis": "pinjaman lunak"
+   },
+   "sumber": {
+    "pelaksana": "https://w05.international.gc.ca/projectbrowser-banqueprojets/project-projet/details/P006167001",
+    "jenis": "https://w05.international.gc.ca/projectbrowser-banqueprojets/project-projet/details/P006167001"
+   }
+  },
+  {
+   "id": "pi_DE_1_201521111",
+   "isi": {
+    "pelaksana": [
+     "Directorate General for New and Renewables Energy and Energy Conservation"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://www.transparenzportal.bund.de/api/v1/activities/DE-1-201521111",
+    "jenis": "https://www.transparenzportal.bund.de/api/v1/activities/DE-1-201521111"
+   }
+  },
+  {
+   "id": "pi_DE_1_201921139",
+   "isi": {
+    "pelaksana": [
+     "Directorate General for New and Renewable Energy (EBTKE)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://www.transparenzportal.bund.de/api/v1/activities/DE-1-201921139",
+    "jenis": "https://www.transparenzportal.bund.de/api/v1/activities/DE-1-201921139"
+   }
+  },
+  {
+   "id": "pi_DE_1_202268480",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://www.transparenzportal.bund.de/api/v1/activities/DE-1-202268480",
+    "jenis": "https://www.transparenzportal.bund.de/api/v1/activities/DE-1-202268480"
+   }
+  },
+  {
+   "id": "pi_GB_1_204867_413",
+   "isi": {
+    "pelaksana": [
+     "Innovate UK"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://iati.fcdo.gov.uk/iati_files/solr/FCDO-set-15.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_1_400399_408",
+   "isi": {
+    "pelaksana": [
+     "NIRAS Group UK Ltd"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://iati.fcdo.gov.uk/iati_files/solr/FCDO-set-20.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_26_ISPF_UKRI_3Z7RWMZ_MQ2BLFY_FZV8HEZ",
+   "isi": {
+    "pelaksana": [
+     "University of Sussex"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://science-and-innovation-network.s3.eu-west-2.amazonaws.com/DSIT+UK+Research+And+Innovation+International+Science+Partnerships+Fund+Activity+File.xml",
+    "jenis": "https://science-and-innovation-network.s3.eu-west-2.amazonaws.com/DSIT+UK+Research+And+Innovation+International+Science+Partnerships+Fund+Activity+File.xml"
+   }
+  },
+  {
+   "id": "pi_GB_GOV_3_PPF_IDJ_000047",
+   "isi": {
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "jenis": "http://iati.fcdo.gov.uk/iati_files/converted_files/prosperity-fund-oda-data.xml"
+   }
+  },
+  {
+   "id": "pi_KR_GOV_120_1480000_2026_005",
+   "isi": {
+    "jenis": "hibah",
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "jenis": "https://www.odakorea.go.kr/opm/iati_act_KR-GOV-120.xml",
+    "prov": "https://www.odakorea.go.kr/opm/iati_act_KR-GOV-120.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF22ID1O",
+   "isi": {
+    "pelaksana": [
+     "Institute for Essential Services Reform (IESR)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF24ID3I",
+   "isi": {
+    "pelaksana": [
+     "Netherlands Enterprise Agency (RVO)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_CERF25ID4O",
+   "isi": {
+    "pelaksana": [
+     "PT Pala Island Ventures"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NL_KVK_27378529_ENDEVS2002",
+   "isi": {
+    "pelaksana": [
+     "Stichting Hivos"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://projects.rvo.nl/opendata/iati.xml",
+    "jenis": "https://projects.rvo.nl/opendata/iati.xml"
+   }
+  },
+  {
+   "id": "pi_NZ_1_ACT_0102586",
+   "isi": {
+    "pelaksana": [
+     "Plan to Profit Limited (P2P Energy Services)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://devdata.mfat.govt.nz/assets/Aid/IATI/IATI-Activity-XML-Files/IATI-ASEAN.xml",
+    "jenis": "https://devdata.mfat.govt.nz/assets/Aid/IATI/IATI-Activity-XML-Files/IATI-ASEAN.xml"
+   }
+  },
+  {
+   "id": "pi_SE_0_SE_6_14365_14365A0106",
+   "isi": {
+    "pelaksana": [
+     "NIR (Näringslivets Internationella Råd)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://iati.openaid.se/xml/IATI_SE_BISI_File_104.xml",
+    "jenis": "https://iati.openaid.se/xml/IATI_SE_BISI_File_104.xml"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_72049723N00001",
+   "isi": {
+    "pelaksana": [
+     "Development Alternatives, Inc."
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://s3.amazonaws.com/files.explorer.devtechlab.com/iati-activities-Indonesia.xml",
+    "jenis": "https://s3.amazonaws.com/files.explorer.devtechlab.com/iati-activities-Indonesia.xml"
+   }
+  },
+  {
+   "id": "pi_US_GOV_1_AID_OAA_A_17_00010",
+   "isi": {
+    "pelaksana": [
+     "United States Energy Association"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://usea.org/node/180"
+   }
+  },
+  {
+   "id": "pi_US_GOV_12_128650",
+   "isi": {
+    "pelaksana": [
+     "Government of Indonesia"
+    ],
+    "jenis": "hibah",
+    "prov": [
+     "Jawa Timur"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml",
+    "jenis": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml",
+    "prov": "https://iati-reporting.s3.amazonaws.com/trade_and_development_agency/xml/iati-activities-Indonesia.xml"
+   }
+  },
+  {
+   "id": "pi_XI_BRIDGE_6385676864_9115",
+   "isi": {
+    "pelaksana": [
+     "PT Sarana Multi Infrastruktur (Persero)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "https://d2mxkr7359ifh6.cloudfront.net/GEF/ID.xml",
+    "jenis": "https://d2mxkr7359ifh6.cloudfront.net/GEF/ID.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41114_OUTPUT_01000743",
+   "isi": {
+    "pelaksana": [
+     "UNDP"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "http://open.undp.org/download/iati_xml/Indonesia_projects.xml",
+    "jenis": "http://open.undp.org/download/iati_xml/Indonesia_projects.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP156",
+   "isi": {
+    "pelaksana": [
+     "Asian Development Bank"
+    ],
+    "jenis": "blended"
+   },
+   "sumber": {
+    "pelaksana": "https://www.greenclimate.fund/project/fp156",
+    "jenis": "https://www.greenclimate.fund/project/fp156"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP296",
+   "isi": {
+    "pelaksana": [
+     "Navis Capital Partners Pte. Ltd."
+    ],
+    "status": "disetujui"
+   },
+   "sumber": {
+    "pelaksana": "https://www.greenclimate.fund/project/fp296",
+    "status": "https://www.greenclimate.fund/project/fp296"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_42916_014_LN3089",
+   "isi": {
+    "pelaksana": [
+     "Sarulla Operations Limited"
+    ],
+    "jenis": "pinjaman",
+    "prov": [
+     "Sumatera Utara"
+    ],
+    "status": "berjalan"
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "jenis": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml",
+    "status": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_49043_003_LN4256",
+   "isi": {
+    "pelaksana": [
+     "Kementerian Energi dan Sumber Daya Mineral"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_51209_001_LN3606",
+   "isi": {
+    "pelaksana": [
+     "PT Energi Bayu Jeneponto"
+    ],
+    "jenis": "pinjaman",
+    "prov": [
+     "Sulawesi Selatan"
+    ],
+    "status": "berjalan"
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "jenis": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml",
+    "status": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_52282_003_LN4673",
+   "isi": {
+    "pelaksana": [
+     "PT Geo Dipa Energi (Persero)"
+    ],
+    "prov": [
+     "Jawa Barat"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "prov": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_46004_57229_001_TA10264",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "hibah"
+   },
+   "sumber": {
+    "pelaksana": "http://www.adb.org/iati/iati-activities-id.xml",
+    "jenis": "http://www.adb.org/iati/iati-activities-id.xml"
+   }
+  },
+  {
+   "id": "pi_XM_DAC_701_8_201942390",
+   "isi": {
+    "pelaksana": [
+     "PT PLN (Persero)"
+    ],
+    "jenis": "pinjaman lunak",
+    "prov": [
+     "Bengkulu"
+    ]
+   },
+   "sumber": {
+    "pelaksana": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/jica-activities.xml",
+    "jenis": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/jica-activities.xml",
+    "prov": "https://iatipublisher-prod.s3.amazonaws.com/xml/mergedActivityXml/jica-activities.xml"
+   }
+  }
+ ]
+}
