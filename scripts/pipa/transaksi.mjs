@@ -36,7 +36,7 @@ export function bangun({ seed = SEED, proyek = [], berita, organisasi, kurs, har
 
 if (process.argv[1] && import.meta.url === new URL('file://' + process.argv[1]).href) {
   const pd = baca('../../public/data/pendanaan.json');
-  const out = bangun({ proyek: baca('../../public/data/proyek.json').baris, berita: baca('../../public/data/berita.json').baris, organisasi: baca('../../public/data/organisasi.json').baris, kurs: pd.kurs.usd_idr, hariIni: new Date().toISOString().slice(0, 10) });
+  const out = bangun({ proyek: [...baca('../../public/data/proyek.json').baris, ...baca('../../public/data/proyek_terpadu.json').baris], berita: baca('../../public/data/berita.json').baris, organisasi: baca('../../public/data/organisasi.json').baris, kurs: pd.kurs.usd_idr, hariIni: new Date().toISOString().slice(0, 10) });
   fs.writeFileSync(new URL('../../public/data/transaksi.json', import.meta.url), JSON.stringify(out) + '\n');
   console.log('transaksi:', out.jumlah);
 }

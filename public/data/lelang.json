@@ -66,6 +66,14 @@
   },
   {
    "tanggal_ambil": "2026-11-08",
+   "id": "s-kontan-tobelo-pjbl",
+   "judul": "Kencana Energi Lestari (KEEN) teken kontrak dengan PLN untuk proyek PLTS Tobelo",
+   "penerbit": "Kontan",
+   "url": "https://investasi.kontan.co.id/news/kencana-energi-lestari-keen-teken-kontrak-dengan-pln-untuk-proyek-plts-tobelo",
+   "terbit": "2026-01-20"
+  },
+  {
+   "tanggal_ambil": "2026-11-08",
    "id": "s-warta-tobelo",
    "judul": "KEEN menang tender PLTS Tobelo 10 MW dari PLN",
    "penerbit": "Warta Ekonomi",
@@ -1068,7 +1076,7 @@
     ]
    },
    "skema": "tidak_dinyatakan",
-   "tahap": "pemenang",
+   "tahap": "ppa",
    "tahun": 2025,
    "riwayat": [
     {
@@ -1077,6 +1085,13 @@
      "presisi": "hari",
      "catatan": "KEEN ditetapkan pemenang tender IPP; PPA dengan PLN akan menjadi yang pertama bagi KEEN untuk PLTS; konstruksi mulai kuartal II 2026, sekitar 18 bulan.",
      "sumber_id": "s-warta-tobelo"
+    },
+    {
+     "tahap": "ppa",
+     "tanggal": "2026-01-19",
+     "presisi": "hari",
+     "catatan": "PJBL 20 tahun diteken; nilai proyek sekitar US$25 juta dan target operasi komersial triwulan I 2027.",
+     "sumber_id": "s-kontan-tobelo-pjbl"
     }
    ],
    "peserta_jumlah": null,
@@ -1089,7 +1104,7 @@
     }
    ],
    "harga": null,
-   "investasi_usd_juta": null,
+   "investasi_usd_juta": 25,
    "proyek_id": [
     "pj_0309"
    ],
@@ -1097,8 +1112,8 @@
    "regulasi_id": [],
    "sumber_id": "s-warta-tobelo",
    "tingkat_bukti": "media",
-   "catatan": "Sumber hanya menulis 'tender IPP'; skema pemilihan tidak dinyatakan. Harga PPA dan tanggal PPA tidak disebut. Proyek ini adalah BESS Tobelo 10 MW.",
-   "tanggal": "2025-12-05"
+   "catatan": "Sumber hanya menulis 'tender IPP'; skema pemilihan tidak dinyatakan. Harga PPA tidak diumumkan. Proyek ini adalah BESS Tobelo 10 MW.",
+   "tanggal": "2026-01-19"
   },
   {
    "id": "lel_giga_mentari1",

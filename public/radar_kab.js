@@ -1,4 +1,4 @@
-/* Tab Radar kabupaten: peta koroplet PROVINSI (rata-rata skor kabupatennya; geometri kabupaten belum ada di repo), panel geser, tabel 514 kabupaten/kota berurut.
+/* Tab Radar kabupaten: peta TITIK kabupaten/kota di atas garis provinsi (geometri kabupaten belum ada di repo), panel geser, tabel 514 kabupaten/kota berurut.
    Skor dihitung scripts/pipa/radar_kabupaten.mjs lewat radar_rumus.js; layar menghitung ulang per teknologi dari norma yang sama. HIPOTESIS terbuka.
    INP: segmen teknologi seketika (aria-pressed); peta, tabel menyusul lewat nanti(). */
 import { muatTeks, tt } from "/info_kerangka.js";
@@ -8,10 +8,10 @@ import { exHtml, sumberHtml, pilihHtml, cariHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { ikonTek } from "/inti/ikon_tek.js";
-import { geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
+import { BATAS_ID, geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { batang } from "/grafik.js";
-import { TEK, BOBOT_SEMUA, BOBOT_TEK, skorTek, komponen, skor as hitungSkor, tingkatSkor } from "/radar_rumus.js";
+import { TEK, BOBOT_SEMUA, BOBOT_TEK, skorTek, komponen, skor as hitungSkor, tingkatSkor, gabungTitik, buktiKomponen } from "/radar_rumus.js";
 import { hipPil } from "/inti/bukti.js";
 
 const $ = (id) => document.getElementById(id);
@@ -39,7 +39,7 @@ function agregat() {
 }
 let AGR = new Map(), BATAS = [];
 function kuantil() {
-  const v = [...AGR.values()].map((a) => a.rata).sort((x, y) => x - y);
+  const v = D.baris.map(skorBaris).filter((x) => x !== null).sort((x, y) => x - y);
   BATAS = v.length ? [0, 1, 2, 3, 4, 5].map((i) => v[Math.round((i * (v.length - 1)) / 5)]) : [];
 }
 const kelas = (x) => { let k = 0; for (let i = 1; i < 5; i++) if (x >= BATAS[i]) k = i; return k; };
@@ -75,9 +75,17 @@ function judul() {
 function peta() {
   const W = 1000, H = 379, jalur = jalurPerProvinsi(GEO, W, H);
   $("rdKanvas").innerHTML = `<svg class="rd2-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("rd2.peta.label"))}" focusable="false">${jalur.map((j) => {
-    const a = AGR.get(String(j.kode)), k = a ? kelas(a.rata) : -1;
-    return `<path d="${j.d}" class="rd2-prov rd2-f${k < 0 ? "x" : k}${S.prov === String(j.kode) ? " rd2-on" : ""}" data-kode="${esc(j.kode)}" tabindex="0" role="button" aria-label="${esc((P(String(j.kode))?.nama || "") + (a ? ": " + N(a.rata, 1) : ""))}"/>`;
-  }).join("")}</svg>`;
+    const a = AGR.get(String(j.kode));
+    return `<path d="${j.d}" class="rd2-prov rd2-fx${S.prov === String(j.kode) ? " rd2-on" : ""}" data-kode="${esc(j.kode)}" tabindex="0" role="button" aria-label="${esc((P(String(j.kode))?.nama || "") + (a ? ": " + N(a.rata, 1) : ""))}"/>`;
+  }).join("")}${titik(W, H)}</svg>`;
+}
+function titik(W, H) {
+  const [[x0, y0], [x1, y1]] = BATAS_ID;
+  return D.baris.filter((b) => b.titik).map((b) => {
+    const v = skorBaris(b);
+    const cx = (((b.titik[1] - x0) / (x1 - x0)) * W).toFixed(1), cy = (((y1 - b.titik[0]) / (y1 - y0)) * H).toFixed(1);
+    return `<circle cx="${esc(cx)}" cy="${esc(cy)}" r="3.2" class="rd2-titik rd2-f${esc(v === null ? "x" : kelas(v))}" data-kab="${esc(b.kode)}"><title>${esc(b.nama + (v === null ? "" : ": " + N(v, 1)))}</title></circle>`;
+  }).join("");
 }
 function legenda() {
   const nama = ["jm-pel-k0", "jm-pel-k1", "jm-pel-k2", "jm-pel-k3", "jm-pel-k4"];
@@ -151,20 +159,21 @@ function tabel() {
 }
 
 /* ---------- rincian satu kabupaten (dialog) ---------- */
-const NILAI_FMT = { pvout: (v) => `${N(v)} kWh/kWp`, celah: (v) => `${N(v)} MW`, sumber: (v) => `${N(v)} MW`, bpp: (v) => `Rp${N(v)}/kWh`, harga: (v) => `F ${N(v, 2)}`, akses: (v) => `${N(v, 1)}%`, pasar: (v) => `${N(v)} MW`, amdal: (v) => N(v), perda: (v) => N(v) };
+const NILAI_FMT = { angin: (v) => `${N(v, 1)} m/s`, pvout: (v) => `${N(v)} kWh/kWp`, celah: (v) => `${N(v)} MW`, bpp: (v) => `Rp${N(v)}/kWh`, harga: (v) => `F ${N(v, 2)}`, akses: (v) => `${N(v, 1)}%`, pasar: (v) => `${N(v)} MW`, amdal: (v) => N(v), perda: (v) => N(v) };
 function rincian(kode) {
   const b = D.baris.find((x) => x.kode === kode); if (!b) return;
   const p = P(b.prov), pn = p.norma, kn = b.kab_norma || null, tek = S.tek, bobot = tek === "semua" ? BOBOT_SEMUA : BOBOT_TEK;
   const komp = komponen(tek, pn, kn), hasil = hitungSkor(komp, bobot);
-  const mentah = { pvout: b.pvout ?? p.mentah.pvout, celah: p.mentah.celah.semua, sumber: p.mentah.celah[tek], bpp: p.mentah.bpp, harga: p.mentah.harga, akses: p.mentah.akses, pasar: b.kab?.proyek_mw ?? null, amdal: b.kab?.amdal_n ?? null, perda: b.kab?.perda_n ?? null };
+  const bukti = buktiKomponen(tek, p.mentah, b);
+  const nilai = (id) => bukti[id].v.map(([f, x]) => (id === "sumber" && f === "celah" ? `${t("rd2.c.celah")} ${NILAI_FMT[f](x)}` : NILAI_FMT[f](x))).join(", ") || "-";
   const ids = Object.keys(bobot), ada = ids.filter((id) => hasil.bobot[id] !== undefined), tanpa = ids.filter((id) => hasil.bobot[id] === undefined);
   const rows = ada.map((id) => ({ label: t("rd2.k." + id), v: Math.max(0.05, komp[id] * hasil.bobot[id] * 100), teks: `${N(komp[id] * hasil.bobot[id] * 100, 1)} ${t("rd2.poin")}` }));
-  const tkt = (id) => (["pasar", "amdal", "perda"].includes(id) ? "kab" : "prov");
+  const tkt = (id) => (bukti[id].kab ? "kab" : "prov");
   const dlg = $("rdDlg");
   dlg.innerHTML = `<header class="rd2-dlg-h"><div><span class="rd2-dlg-ey">${lambang(b.prov, 20)}${esc(p.nama)}</span><h2>${esc(b.nama)}</h2></div><button type="button" class="jm-tbl jm-tbl-kecil" data-tutup>${ikon("silang", 16)}<span>${esc(t("rd2.tutup"))}</span></button></header>
     <p class="jm-pel-utama"><span>${esc(tek === "semua" ? t("rd2.skor") : t("rd2.skor_tek", { tek: labTek(tek) }))}</span><b>${esc(hasil.skor === null ? "-" : N(hasil.skor, 1))}</b>${tingkatPil(hasil.skor)}${hipPil()}</p>
     <h3>${esc(t("rd2.kontribusi"))}</h3>${rows.length ? batang(rows, { label: t("rd2.kontribusi") }) : ""}
-    <ul class="rd2-komp">${ada.map((id) => `<li><span class="jm-pil jm-pil-${tkt(id) === "kab" ? "ok" : "est"}">${esc(t("rd2.tingkat." + tkt(id)))}</span><b>${esc(t("rd2.k." + id))}</b><span>${esc(mentah[id] === null || mentah[id] === undefined ? "-" : NILAI_FMT[id](mentah[id]))}</span><small>${esc(t("rd2.bobot", { w: N(hasil.bobot[id] * 100, 0) }))}</small></li>`).join("")}</ul>
+    <ul class="rd2-komp">${ada.map((id) => `<li><span class="jm-pil jm-pil-${tkt(id) === "kab" ? "ok" : "est"}">${esc(t("rd2.tingkat." + tkt(id)))}</span><b>${esc(t("rd2.k." + id))}</b><span>${esc(nilai(id))}</span><small>${esc(t("rd2.bobot", { w: N(hasil.bobot[id] * 100, 0) }))}</small></li>`).join("")}</ul>
     ${tanpa.length ? `<p class="jm-bantu">${ikon("peringatan", 14)} ${esc(t("rd2.dikeluarkan", { daftar: tanpa.map((id) => t("rd2.k." + id)).join(", ") }))}</p>` : ""}
     <p class="jm-bantu">${esc(tt(b.kab ? "wil.radar.dasar_pk" : "wil.radar.dasar_p"))}</p>
     <p><a class="jm-tbl" href="/wilayah?kab=${encodeURIComponent(b.kode)}">${ikon("tautan", 16)}<span>${esc(t("rd2.profil", { nama: b.nama }))}</span></a></p>`;
@@ -226,10 +235,10 @@ function pasang() {
   document.addEventListener("jm:bahasa", () => nanti(() => { semua(); }));
 }
 export async function mulai(data) {
-  await muatTeks("wilayah");
-  isi = $("rdKabIsi"); D = data;
+  const [, T] = await Promise.all([muatTeks("wilayah"), fetch("/data/radar_titik.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
+  isi = $("rdKabIsi"); D = T ? gabungTitik(data, T) : data;
   GEO = await geoProvinsi();
-  if (!GEO) { isi.innerHTML = galatHtml("layanan"); return; }
+  if (!GEO || !T) { isi.innerHTML = galatHtml("layanan"); return; }
   if (!terpasang) { terpasang = true; pasang(); }
   semua();
 }

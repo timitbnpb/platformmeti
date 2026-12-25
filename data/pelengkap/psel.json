@@ -14,11 +14,19 @@
       "satuan": "IDR",
       "catatan": "perkiraan sekitar Rp3 triliun"
      }
+    ],
+    "harga_ppa": [
+     {
+      "nilai": 0.2,
+      "satuan": "USD/kWh",
+      "catatan": "PJBL PSEL Denpasar Raya diteken 8 Juli 2026"
+     }
     ]
    },
    "sumber": {
     "kapasitas_mw": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
-    "nilai_investasi": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027"
+    "nilai_investasi": "https://industri.kontan.co.id/news/investasi-tiga-proyek-psel-capai-rp-9-triliun-target-beroperasi-pada-akhir-2027",
+    "harga_ppa": "https://listrikindonesia.com/detail/20588/tarif-listrik-psel-sepakat-us20-per-kwh-zulhas-ungkap-negosiasi-alot"
    }
   },
   {

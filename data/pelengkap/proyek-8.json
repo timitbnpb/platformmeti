@@ -1,0 +1,21 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0309",
+   "isi": {
+    "cod_terbaru": 2027,
+    "cod_jenis": "perkiraan"
+   },
+   "ganti": [
+    "cod_terbaru",
+    "cod_jenis"
+   ],
+   "sumber": {
+    "cod_terbaru": "https://investasi.kontan.co.id/news/kencana-energi-lestari-keen-teken-kontrak-dengan-pln-untuk-proyek-plts-tobelo",
+    "cod_jenis": "https://investasi.kontan.co.id/news/kencana-energi-lestari-keen-teken-kontrak-dengan-pln-untuk-proyek-plts-tobelo"
+   }
+  }
+ ]
+}

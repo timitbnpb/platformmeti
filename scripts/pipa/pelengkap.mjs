@@ -5,6 +5,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { pasangJarak } from "./kawasan_jarak.mjs";
 
 const AKAR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 const kosong = (v) => v === null || v === undefined || v === "" || (Array.isArray(v) && !v.length) || (typeof v === "object" && v !== null && !Object.keys(v).length);
@@ -81,7 +82,7 @@ export const RAPIKAN = {
       r.diriset = true; n++;
     }
     d.meta.jumlah_diriset = d.baris.filter((r) => r.diriset).length;
-    return n;
+    return n + pasangJarak(d);
   },
   // kalimat otomatis "Tercatat di direktori ini ..." tidak perlu diunduh lagi bila deskripsi bersumber sudah ada
   "organisasi.json": (d) => {

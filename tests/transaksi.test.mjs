@@ -5,7 +5,7 @@ import fs from 'node:fs';
 import { bangun } from '../scripts/pipa/transaksi.mjs';
 
 const baca = (p) => JSON.parse(fs.readFileSync(new URL(p, import.meta.url), 'utf8'));
-const D = baca('../public/data/transaksi.json'), ORG = new Set(baca('../public/data/organisasi.json').baris.map((o) => o.id)), PJ = new Set(baca('../public/data/proyek.json').baris.map((p) => p.id));
+const D = baca('../public/data/transaksi.json'), ORG = new Set(baca('../public/data/organisasi.json').baris.map((o) => o.id)), PJ = new Set(['proyek', 'proyek_terpadu'].flatMap((n) => baca(`../public/data/${n}.json`).baris.map((p) => p.id))); // terpadu: daftar proyek tunggal (E-37), memuat baris GEM tanpa profil /p/
 const JENIS = new Set(['ma', 'ipo', 'obligasi', 'pembiayaan', 'pma', 'jv']), STATUS = new Set(['selesai', 'diumumkan', 'batal']), BUKTI = new Set(['resmi', 'media', 'kata-pihak', 'via-pihak-ketiga']);
 const SEMUA_I18N = ['id', 'en'].map((l) => baca(`../public/i18n/${l}.json`));
 

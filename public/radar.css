@@ -12,10 +12,11 @@
 .rd2-peta .jm-pel-kuantil li{flex:none}
 .rd2-peta .jm-pel-kuantil li>span:first-of-type{flex:none}
 .rd2-svg{width:100%;height:100%}
-.rd2-prov{stroke:var(--card);stroke-width:.8;stroke-linejoin:round;cursor:pointer;transition:fill-opacity .15s}
+.rd2-prov{stroke:color-mix(in srgb,var(--ink2) 70%,var(--card));stroke-width:1;vector-effect:non-scaling-stroke;stroke-linejoin:round;cursor:pointer;transition:fill-opacity .15s}
 .rd2-prov:hover{stroke:var(--head);stroke-width:1.6}
 .rd2-prov:focus-visible{outline:none;stroke:var(--fokus);stroke-width:2.4}
 .rd2-prov.rd2-on{stroke:var(--sorot);stroke-width:3}
+.rd2-titik{stroke:var(--head);stroke-width:.5;cursor:pointer}
 .rd2-f0{fill:color-mix(in srgb,var(--accent-isi) 20%,var(--card))}.rd2-f1{fill:color-mix(in srgb,var(--accent-isi) 38%,var(--card))}.rd2-f2{fill:color-mix(in srgb,var(--accent-isi) 56%,var(--card))}.rd2-f3{fill:color-mix(in srgb,var(--accent-isi) 74%,var(--card))}.rd2-f4{fill:color-mix(in srgb,var(--accent-isi) 92%,var(--card))}.rd2-fx{fill:color-mix(in srgb,var(--accent-isi) 5%,var(--card))}
 .rd2-top button{grid-template-columns:24px minmax(0,1fr) auto}
 .rd2-sk{display:inline-flex;align-items:center;gap:6px}
@@ -75,6 +76,7 @@ dialog.rd2-dlg[open]{display:grid}
 }
 @media (max-width:599px){
   #rdPeta .jm-pel-seg{padding:10px 16px}
+  .rd2-titik{r:7px}
   .rd2-komp li{grid-template-columns:minmax(0,1fr) auto}
   .rd2-komp li .jm-pil{grid-column:1/-1;justify-self:start}
 }

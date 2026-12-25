@@ -1,8 +1,8 @@
 #!/usr/bin/env node
 // public/data/radar_kabupaten.json: skor peluang investasi EBT per kabupaten/kota (514), HIPOTESIS terbuka.
 //   node scripts/pipa/radar_kabupaten.mjs ambil   (jaringan; daftar kab/kota Kemendagri) -> data/radar/kabkota.csv
-//   node scripts/pipa/radar_kabupaten.mjs bangun  (offline) -> public/data/radar_kabupaten.json
-// Jujur soal data: geometri dan koordinat kabupaten TIDAK ada di repo, jadi komponen sumber daya, BPP, harga patokan, dan akses desa
+//   node scripts/pipa/radar_kabupaten.mjs bangun  (offline) -> public/data/radar_kabupaten.json + radar_titik.json
+// Jujur soal data: geometri kabupaten TIDAK ada di repo (hanya titik pusat dari atlas); komponen celah potensi, BPP, harga patokan, dan akses desa
 // berskala PROVINSI (diwarisi); hanya pipeline proyek, dokumen AMDAL, dan Perda yang berskala kabupaten (paket_pemda.json) dan hanya bila namanya cocok.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -10,7 +10,7 @@ import { ambil } from './_panen_sopan.mjs';
 import { TEK, BOBOT_SEMUA, BOBOT_TEK, minmaks, skorTek } from '../../public/radar_rumus.js';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
-const TGL = '2026-11-08';
+const TGL = '2026-12-25';
 const SUMBER_DAFTAR = 'https://raw.githubusercontent.com/edwardsamuel/Wilayah-Administratif-Indonesia/master/csv/regencies.csv';
 const J = (f) => JSON.parse(fs.readFileSync(AKAR + f, 'utf8'));
 const DK = (k) => k.replace('-', '_');
@@ -86,39 +86,48 @@ export function bangun() {
   const normaKab = new Map(kb.map(([kode, a], i) => [kode, { mentah: a, norma: { pasar: nPasar[i], amdal: nAmdal[i], perda: nPerda[i] } }]));
 
   /* PVOUT per kabupaten (titik pusat, Global Solar Atlas), sama dengan atlas; norma min-maks antar kabupaten */
-  const atlKab = new Map(J('public/data/global/potensi_atlas.json').baris.map((b) => [b.kode, b.surya?.pvout_kwh_per_kwp_tahun ?? null]));
+  const atlKab = new Map(J('public/data/global/potensi_atlas.json').baris.map((b) => [b.kode, b]));
+  const pvKab = (k) => atlKab.get(k.kode)?.surya?.pvout_kwh_per_kwp_tahun ?? null, anginKab = (k) => atlKab.get(k.kode)?.angin?.kecepatan_100m_ms ?? null;
   const dipakai = kab.filter((k) => provinsi[k.prov]);
-  const nPv = minmaks(dipakai.map((k) => atlKab.get(k.kode) ?? null));
+  const nPv = minmaks(dipakai.map(pvKab)), nAngin = minmaks(dipakai.map(anginKab));
+  const titik = (k) => { const t = atlKab.get(k.kode)?.titik; return t ? [Math.round(t.lat * 100) / 100, Math.round(t.lng * 100) / 100] : null; };
   const baris = dipakai.map((k, i) => {
     const nk = normaKab.get(k.kode), pn = provinsi[k.prov].norma;
-    const kn = { ...(nk?.norma ?? {}), ...(nPv[i] === null ? {} : { pvout: nPv[i] }) };
+    const kn = { ...(nk?.norma ?? {}), ...(nPv[i] === null ? {} : { pvout: nPv[i] }), ...(nAngin[i] === null ? {} : { angin: nAngin[i] }) };
     const semua = skorTek('semua', pn, kn).skor;
     const st = Object.fromEntries(TEK.map((t) => [t, skorTek(t, pn, kn).skor]));
-    return { kode: k.kode, nama: k.nama, jenis: k.jenis, prov: k.prov, dasar: nk ? 'provinsi+kabupaten' : 'provinsi', skor: semua, skor_tek: st, pvout: atlKab.get(k.kode) ?? null, kab_norma: kn, ...(nk ? { kab: nk.mentah } : {}) };
+    return { kode: k.kode, nama: k.nama, jenis: k.jenis, prov: k.prov, dasar: nk ? 'provinsi+kabupaten' : 'provinsi', skor: semua, skor_tek: st, pvout: pvKab(k), angin: anginKab(k), titik: titik(k), kab_norma: kn, ...(nk ? { kab: nk.mentah } : {}) };
   });
   return {
     lapis: 'publik', dibangun_pada: TGL, jumlah: baris.length, tingkat_bukti: 'hipotesis',
-    metode: { rumus: 'Skor 0-100 = jumlah (bobot x norma 0-1) komponen yang ADA; komponen tanpa data dikeluarkan dan bobot dihitung ulang; minimal 5 komponen (semua teknologi) atau 4 (satu teknologi). Norma = min-maks antar 38 provinsi, kecuali PVOUT antar kabupaten/kota (celah, pasar, AMDAL, Perda memakai log(1+x)).', bobot_semua: BOBOT_SEMUA, bobot_tek: BOBOT_TEK, min_komponen: { semua: 5, tek: 4 } },
+    metode: { rumus: 'Skor 0-100 = jumlah (bobot x norma 0-1) komponen yang ADA; komponen tanpa data dikeluarkan dan bobot dihitung ulang; minimal 5 komponen (semua teknologi) atau 4 (satu teknologi). Norma = min-maks antar 38 provinsi, kecuali PVOUT dan angin antar kabupaten/kota (celah, pasar, AMDAL, Perda memakai log(1+x)).', bobot_semua: BOBOT_SEMUA, bobot_tek: BOBOT_TEK, min_komponen: { semua: 5, tek: 4 } },
     sumber: [
       { id: 'daftar', judul: 'Daftar kabupaten/kota Kemendagri (Wilayah-Administratif-Indonesia, regencies.csv), 514 baris; provinsi Papua dipetakan ke 6 provinsi berlaku dari nama', url: SUMBER_DAFTAR, lisensi: 'MIT', tanggal: TGL },
       { id: 'peluang', judul: 'data peluang METI: potensi RUEN 2015, terpasang HEESI 2025, BPP Kepmen ESDM 2020, faktor lokasi Perpres 112/2022', url: '/investasi#peluang', tanggal: '2026-11-07' },
       { id: 'atlas', judul: 'Global Solar Atlas 2.0 (PVOUT), satu titik per provinsi', url: 'https://globalsolaratlas.info/', tanggal: '2026-11-08' },
       { id: 'atlas-kab', judul: 'Global Solar Atlas 2.0 (PVOUT), satu titik pusat per kabupaten/kota', url: 'https://globalsolaratlas.info/', tanggal: '2026-11-08' },
+      { id: 'angin-kab', judul: 'Global Wind Atlas (kecepatan angin 100 m), jendela sekitar 1,4 km di titik pusat kabupaten/kota', url: 'https://globalwindatlas.info/', tanggal: '2026-11-08' },
       { id: 'akses', judul: 'Statistik Ketenagalistrikan 2024 (desa non-PLN dan belum berlistrik) dan IDM Kemendes', url: '/data/desa_akses.json', tanggal: '2026-11-08' },
       { id: 'paket', judul: 'paket pemda METI: MW proyek, dokumen AMDAL, dan Perda yang menyebut kabupaten/kota (hasil pembacaan teks, dicocokkan lewat nama)', url: '/data/paket_pemda.json', tanggal: '2026-11-07' },
     ],
     celah: [
-      'Peta koroplet per kabupaten tidak tersedia: batas wilayah dan koordinat kabupaten belum tersedia. Peta menampilkan provinsi (rata-rata skor kabupatennya) dan tabel menampilkan 514 kabupaten/kota.',
-      'Kecepatan angin dan jaringan/gardu per kabupaten tidak masuk skor: tidak ada raster angin dan tidak ada titik gardu yang bisa dipetakan ke kabupaten tanpa poligon.',
-      'Celah potensi, BPP, harga patokan, dan akses desa bernilai sama untuk semua kabupaten dalam satu provinsi (diwarisi). PVOUT dihitung per titik pusat kabupaten/kota; pasar, AMDAL, dan Perda hanya untuk kabupaten yang namanya cocok di paket pemda METI.',
+      'Batas wilayah kabupaten belum tersedia: peta menampilkan satu titik pusat per kabupaten/kota, bukan luas wilayahnya.',
+      'Jaringan dan gardu per kabupaten tidak masuk skor. Angin dan PVOUT dibaca di titik pusat, bukan rata-rata luas, jadi lokasi berangin di pegunungan atau pantai bisa terlewat.',
+      'Celah potensi, BPP, harga patokan, dan akses desa bernilai sama untuk semua kabupaten dalam satu provinsi (diwarisi). PVOUT dan angin (hanya untuk skor bayu) dihitung per titik pusat kabupaten/kota; pasar, AMDAL, dan Perda hanya untuk kabupaten yang namanya cocok di paket pemda METI.',
       'Potensi RUEN bertahun 2015; BPP terbaru yang ada di berkas adalah BPP 2020.',
     ],
     provinsi, baris,
   };
 }
+/* Yang hanya dipakai tab Radar (titik, angin) dipisah: radar_kabupaten.json juga dimuat /cek-lokasi, /surya, /potensi (E-44). */
+export function pisah(d) {
+  const titik = {};
+  const baris = d.baris.map(({ titik: t, angin, kab_norma: { angin: na, ...kn }, ...b }) => { titik[b.kode] = [t?.[0] ?? null, t?.[1] ?? null, angin, na ?? null]; return { ...b, kab_norma: kn }; });
+  return { utama: { ...d, baris }, titik: { lapis: d.lapis, dibangun_pada: d.dibangun_pada, sumber: d.sumber.filter((x) => ['atlas-kab', 'angin-kab'].includes(x.id)), kolom: ['lintang', 'bujur', 'angin_100m_ms', 'angin_norma'], titik } };
+}
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const [, , cmd] = process.argv;
   if (cmd === 'ambil') await ambilSemua();
-  else if (cmd === 'bangun') { const d = bangun(); fs.writeFileSync(AKAR + 'public/data/radar_kabupaten.json', JSON.stringify(d) + '\n'); console.log(d.jumlah, 'kabupaten/kota;', d.baris.filter((b) => b.dasar !== 'provinsi').length, 'dengan bukti tingkat kabupaten'); }
+  else if (cmd === 'bangun') { const d = bangun(), p = pisah(d); for (const [n, x] of [['radar_kabupaten', p.utama], ['radar_titik', p.titik]]) fs.writeFileSync(AKAR + 'public/data/' + n + '.json', JSON.stringify(x) + '\n'); console.log(d.jumlah, 'kabupaten/kota;', d.baris.filter((b) => b.dasar !== 'provinsi').length, 'dengan bukti tingkat kabupaten'); }
   else console.log('pakai: ambil | bangun');
 }
