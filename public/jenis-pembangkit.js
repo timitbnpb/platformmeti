@@ -20,12 +20,24 @@ const sumberDari = (j) => [...j.angka.flatMap((a) => a.sumber), ...(j.nyata?.sum
 /* ---------- semua jenis ---------- */
 const kartuHtml = (j) => `<li><a class="jm-petak alat-butir" href="#${esc(j.id)}">${gambarHtml(j.id, "alat-butir-gbr", "", true)}<h3>${esc(tx(j.nama))}</h3><p>${esc(tx(j.ringkas))}</p>${pilHtml(j)}</a></li>`;
 const bandingHtml = (f) => `<details><summary>${esc(t("jp.banding"))}</summary><div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><thead><tr>${["jp.k.jenis", "jp.k.pemakaian", "jp.k.cocok", "jp.k.unggul", "jp.k.kurang", "jp.k.angka"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${f.jenis.map((j) => `<tr><th scope="row"><a href="#${esc(j.id)}">${esc(tx(j.nama))}</a></th><td>${pilHtml(j)}</td><td>${esc(tx(j.cocok))}</td><td>${esc(tx(j.unggul[0]))}</td><td>${esc(tx(j.kurang[0]))}</td><td>${j.angka.length ? `${esc(tx(j.angka[0].label))}: ${esc(tx(j.angka[0].nilai))}${sbHtml(j.angka[0].sumber)}` : esc(t("jp.belum"))}</td></tr>`).join("")}</tbody></table></div></details>`;
-const keluargaHtml = (f) => `<section class="jp-keluarga" id="k-${esc(f.id)}" aria-labelledby="h-${esc(f.id)}"><h2 id="h-${esc(f.id)}" tabindex="-1">${esc(tx(f.nama))}</h2><p>${esc(tx(f.lead))}</p><ul class="alat-galeri">${f.jenis.map((j) => kartuHtml(j)).join("")}</ul>${bandingHtml(f)}</section>`;
+// surya dan angin: pembanding dari data jenis energi menggantikan tabel lama (jenisnya sama, isinya lebih lengkap)
+const ENERGI = { surya: "surya", angin: "bayu" }, ENERGI_LAIN = ["hidro", "panas-bumi", "bioenergi", "sampah", "laut", "hidrogen", "penyimpanan", "hibrida"];
+const energiHtml = (id, label) => `<details data-energi="${esc(id)}"><summary>${esc(t(label))}</summary><div></div></details>`;
+const lainHtml = () => `<section class="jp-keluarga" id="k-lain" aria-labelledby="h-lain"><h2 id="h-lain" tabindex="-1">${esc(t("jp.lain_energi"))}</h2><p>${esc(t("jp.lain_lead"))}</p>${ENERGI_LAIN.map((e) => energiHtml(e, "jp.e." + e)).join("")}</section>`;
+async function bukaEnergi(d) {
+  const kotak = d.lastElementChild;
+  if (!d.open || (kotak.childElementCount && !kotak.dataset.galat)) return;
+  delete kotak.dataset.galat;
+  kotak.innerHTML = hantuHtml(3);
+  try { await (await import("/jp_banding.js")).pasang(kotak, d.dataset.energi); }
+  catch (e) { console.error(e); kotak.dataset.galat = "1"; kotak.innerHTML = galatHtml("umum"); }
+}
+const keluargaHtml = (f) => `<section class="jp-keluarga" id="k-${esc(f.id)}" aria-labelledby="h-${esc(f.id)}"><h2 id="h-${esc(f.id)}" tabindex="-1">${esc(tx(f.nama))}</h2><p>${esc(tx(f.lead))}</p><ul class="alat-galeri">${f.jenis.map((j) => kartuHtml(j)).join("")}</ul>${ENERGI[f.id] ? energiHtml(ENERGI[f.id], "jp.banding") : bandingHtml(f)}</section>`;
 const DIAM = matchMedia("(prefers-reduced-motion: reduce)");
 function semua() {
   judul.textContent = t("jp.judul"); lead.textContent = t("jp.lead"); document.title = t("jp.title");
-  const loncatHtml = `<div class="jp-loncat" role="group" aria-label="${esc(t("jp.keluarga"))}">${data.keluarga.map((f) => `<button type="button" class="jm-tbl" data-loncat="${esc(f.id)}">${ikon(f.ikon, 18)}<span>${esc(tx(f.nama))}</span></button>`).join("")}</div>`;
-  const semuaHtml = loncatHtml + data.keluarga.map((f) => keluargaHtml(f)).join("") + popHtml(data.keluarga.flatMap((f) => f.jenis.flatMap((j) => j.angka[0]?.sumber ?? [])));
+  const loncatHtml = `<div class="jp-loncat" role="group" aria-label="${esc(t("jp.keluarga"))}">${data.keluarga.map((f) => `<button type="button" class="jm-tbl" data-loncat="${esc(f.id)}">${ikon(f.ikon, 18)}<span>${esc(tx(f.nama))}</span></button>`).join("")}<button type="button" class="jm-tbl" data-loncat="lain">${ikon("petir", 18)}<span>${esc(t("jp.lain_energi"))}</span></button></div>`;
+  const semuaHtml = loncatHtml + data.keluarga.map((f) => keluargaHtml(f)).join("") + lainHtml() + popHtml(data.keluarga.flatMap((f) => f.jenis.flatMap((j) => j.angka[0]?.sumber ?? [])));
   isi.innerHTML = semuaHtml;
 }
 
@@ -119,6 +131,7 @@ isi.addEventListener("click", (e) => {
   else if (b.dataset.aksi === "aliran") { const nyala = b.getAttribute("aria-pressed") !== "true"; b.setAttribute("aria-pressed", String(nyala)); adegan?.aliran(nyala); }
   else if (b.dataset.cahaya) { adegan?.cahaya(b.dataset.cahaya); for (const x of isi.querySelectorAll("[data-cahaya]")) x.setAttribute("aria-pressed", String(x === b)); }
 });
+isi.addEventListener("toggle", (e) => { if (e.target.dataset?.energi) bukaEnergi(e.target); }, true);
 isi.addEventListener("input", (e) => { if (e.target.id === "urai") uraiKe(+e.target.value); });
 addEventListener("hashchange", () => { if (data) nanti(() => { gambar(); if (kini) document.getElementById("kepala").scrollIntoView(); }); });
 
