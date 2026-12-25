@@ -1,0 +1,38 @@
+/* /kenapa: kenapa energi terbarukan. Memakai .kb- dan .pg- dari kebutuhan.css. */
+.kn-tab button svg{margin-right:8px}
+.kn-jawab{max-width:75ch;margin:0;font-size:var(--t-h3);line-height:var(--lh-isi);color:var(--head)}
+.kn-seksi{display:grid;gap:14px;min-width:0;margin-top:16px}
+.kn-seksi>*{margin:0;min-width:0}
+.kn-lead{max-width:75ch;color:var(--ink2)}
+.kn-kisi{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));align-items:start}
+.kn-butir{display:grid;gap:10px;padding:18px 20px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);scroll-margin-top:150px;min-width:0}
+.kn-butir>*{margin:0}
+.kn-butir h3,.kn-ps h3{margin:0;color:var(--head)}
+.kn-sumber>summary{min-height:var(--target);display:flex;align-items:center;width:fit-content;color:var(--ink2);font-size:var(--t-kecil);cursor:pointer}
+.kn-sumber>summary:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.kn-linimasa{display:grid;margin:0;padding:0;list-style:none}
+.kn-ps{display:grid;gap:4px 20px;padding:18px 0;border-top:1px solid var(--line)}
+.kn-ps p{margin:6px 0 0;max-width:75ch}
+.kn-ps .kn-ps-w{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;margin:0}
+.kn-ps-w b{color:var(--head);font-size:var(--t-h3);font-variant-numeric:tabular-nums}
+.kn-kenapa{padding-left:12px;border-left:3px solid var(--accent)}
+.kn-dl{display:grid;gap:10px}
+.kn-dl dt{color:var(--ink2);font-size:var(--t-kecil);font-weight:700}
+.kn-dl dd{margin:2px 0 0}
+.kn-alas.kn-alas{fill:var(--surface)}
+.kn-ebt.kn-ebt{fill:var(--data1)}
+.kn-lawan.kn-lawan{fill:var(--line-ctl)}
+.kn-geseran{display:grid;gap:14px 24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-bottom:16px}
+.kn-geser{display:grid;gap:4px}
+.kn-geser span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 8px;font-size:var(--t-kecil);font-weight:700}
+.kn-geser output{color:var(--accent);font-variant-numeric:tabular-nums}
+.kn-geser input{width:100%;min-height:var(--target);accent-color:var(--accent)}
+.kn-besar{margin:0 0 12px;color:var(--head);font-weight:700}
+.kn-besar b{font-size:var(--t-h2,1.5rem)}
+.kn-adu th small{display:block;margin-top:2px;color:var(--ink2);font-weight:400;font-size:var(--t-kecil)}
+.kn-juara{color:var(--ok);font-weight:700}
+.kn-jl-atas{display:flex;justify-content:space-between;align-items:center;color:var(--accent)}
+.kn-rantai{display:grid;gap:18px;padding:0;list-style:none}
+.kn-rantai li{position:relative;padding:8px 12px;border-radius:var(--r-sm);background:var(--soft-hijau);color:var(--head);font-size:var(--t-kecil)}
+.kn-rantai li:not(:last-child)::after{content:"";position:absolute;left:18px;bottom:-12px;width:8px;height:8px;border-right:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(45deg)}
+@media (min-width:900px){.kn-ps{grid-template-columns:190px minmax(0,1fr)}.kn-ps .kn-ps-w{align-content:start;flex-direction:column;align-items:flex-start}}

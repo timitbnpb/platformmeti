@@ -44,3 +44,7 @@ jobs:
       - run: npx wrangler deploy
       - name: Uji asap live
         run: npm run uji:live
+      # Uji asap gagal = versi sebelumnya dipasang kembali (sama dengan npm run dorong)
+      - name: Mundur bila rusak
+        if: ${{ failure() }}
+        run: npx wrangler rollback -y -m "Uji asap gagal pada $GITHUB_SHA"

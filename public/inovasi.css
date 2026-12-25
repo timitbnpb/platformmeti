@@ -1,0 +1,25 @@
+/* /inovasi */
+.inp-grafik{margin:0 0 20px;padding:20px}
+.inp-grafik h2,.inp-grafik p{margin:0 0 6px}
+.inp-grafik svg{display:block;width:100%;min-width:520px;height:auto}
+.inp-grafik text{fill:var(--ink);font:600 13px var(--font)}
+.inp-b-riset{fill:var(--data3)}.inp-b-uji{fill:var(--data2)}.inp-b-dijual{fill:var(--data1)}
+.inp-k-riset{background:var(--data3)}.inp-k-uji{background:var(--data2)}.inp-k-dijual{background:var(--data1)}
+.inp-legenda{display:flex;flex-wrap:wrap;gap:6px 16px;list-style:none;margin:8px 0;padding:0;font-size:var(--t-kecil)}
+.inp-legenda li{display:flex;align-items:center;gap:6px}
+.inp-legenda i{width:12px;height:12px;border-radius:3px}
+.inp-alat{display:grid;gap:12px;margin:0 0 20px}
+.inp-loncat{display:flex;flex-wrap:wrap;gap:8px}
+.inp-bidang{margin:0 0 36px;scroll-margin-top:calc(var(--top) + 16px)}
+.inp-bidang h2{margin:0 0 6px;color:var(--head)}
+.inp-bidang>p{max-width:75ch;margin:0 0 14px;color:var(--ink2)}
+.inp-petak{display:grid;gap:16px;align-items:start;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.inp-kartu{padding:20px;overflow-wrap:anywhere}
+.inp-kartu :is(h3,h4,p){margin:0 0 6px}
+.inp-kartu h3{font-size:var(--t-h3);color:var(--head)}
+.inp-kartu h4{font-size:var(--t-body);color:var(--head)}
+.inp-kartu header p,.inp-tahap{color:var(--ink2);font-size:var(--t-kecil)}
+.inp-daftar{list-style:none;margin:12px 0 0;padding:0}
+.inp-daftar li,.inp-ri{padding:12px 0;border-top:1px solid var(--line)}
+.inp-angka b{font-size:var(--t-h2);color:var(--head)}
+.inp-sumber{font-size:var(--t-kecil)}

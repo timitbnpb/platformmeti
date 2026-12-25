@@ -1,0 +1,174 @@
+{
+ "_catatan": "Butir selera BP-00 (docs/buku-pegangan). uji: nomor butir ke [berkas, potongan teks bukti]. mata: belum bisa diperiksa mesin, berikut alasannya. Butir yang menulis Gerbang di kalimatnya tidak dicatat di sini.",
+ "uji": {
+  "32": [
+   "tests/umur-data.test.mjs",
+   "umurHari: dari hari ini (WIB)"
+  ],
+  "38": [
+   "tests/lembar.test.mjs",
+   "tanda EST konsisten"
+  ],
+  "39": [
+   "tests/lembar.test.mjs",
+   "tidak ada angka tanpa sumber, tanggal, dan tingkat bukti"
+  ],
+  "44": [
+   "tests/gerbang-layar-statis.test.mjs",
+   "tiap var(--x) di CSS layar baru terdefinisi"
+  ],
+  "74": [
+   "tests/direktori_uang.test.mjs",
+   "data-label"
+  ],
+  "76": [
+   "tests/admin-tabel.test.mjs",
+   "urut: naik, turun, lepas; kosong selalu di bawah"
+  ],
+  "93": [
+   "tests/grafik_sebar.test.mjs",
+   "satu provinsi tanpa data disebut"
+  ],
+  "95": [
+   "tests/pengetahuan-figur.test.mjs",
+   "terhitung dari data asli"
+  ],
+  "99": [
+   "tests/peta.test.mjs",
+   "tiap lapisan dan kelompok punya label, deskripsi, ikon di kamus id dan en"
+  ],
+  "100": [
+   "tests/peta.test.mjs",
+   "peta.js memakai panel geser dan tanpa teks tertanam"
+  ],
+  "103": [
+   "tests/proyek_terpadu.test.mjs",
+   "titik proyek tidak jatuh jauh di luar provinsinya"
+  ],
+  "109": [
+   "tests/kredit-foto.test.mjs",
+   "tiap baris punya sumber https dan lisensi"
+  ],
+  "111": [
+   "tests/agenda.test.mjs",
+   "unggah bermetadata (EXIF/XMP/APP13, per format) DITOLAK 422"
+  ],
+  "113": [
+   "tests/muat-malas.test.mjs",
+   "<img> di direktori berdimensi dan didekode asinkron"
+  ],
+  "123": [
+   "tests/i18n-zh.test.mjs",
+   "data dwibahasa modul topik lewat bahasaData()"
+  ],
+  "134": [
+   "tests/muat-malas.test.mjs",
+   "muatan awal: inti tidak membengkak lagi"
+  ],
+  "139": [
+   "tests/sesi.test.mjs",
+   "tanpa jejak tumpukan"
+  ],
+  "142": [
+   "tests/perbaikan-bug.test.mjs",
+   "badan chunked tanpa Content-Length ditolak"
+  ],
+  "146": [
+   "tests/halaman-lembaga.test.mjs",
+   "admin tidak bisa menyetujui kirimannya sendiri"
+  ],
+  "151": [
+   "tests/direktori.test.mjs",
+   "kontak hanya pengurus ke atas"
+  ],
+  "153": [
+   "tests/tanya.test.mjs",
+   "nama daftar-tolak dibuang"
+  ],
+  "154": [
+   "tests/remah.test.mjs",
+   "halaman rincian ikut halaman daftarnya"
+  ],
+  "160": [
+   "tests/akun.test.mjs",
+   "peran admin hanya ditetapkan super"
+  ],
+  "162": [
+   "tests/xlsx.test.mjs",
+   "angka tetap angka, teks tidak jadi rumus"
+  ]
+ },
+ "mata": {
+  "4": "Kesan gelap atau hitam dinilai mata di layar, mesin hanya memeriksa pasangan token",
+  "7": "Peran token di aturan CSS baru ditinjau orang; kontras hanya menilai pasangan yang terpasang",
+  "9": "Belum ada uji yang membaca apakah tiap tanda status punya teks pendamping",
+  "10": "Pemetaan makna warna ke keadaan adalah keputusan isi yang dilihat orang",
+  "11": "Pemakaian token tp di tempat yang benar butuh mata; mesin tidak tahu apa itu sektor",
+  "13": "Kalimat klaim dan tanda kemitraan baru ditinjau orang sebelum tayang",
+  "21": "Penempatan perataan paragraf perlu dilihat di layar per halaman",
+  "22": "Pemotongan sel bergantung isi data nyata, dilihat di layar 1280 px",
+  "23": "Mutu kalimat judul tidak bisa dinilai mesin",
+  "24": "Jumlah baris judul bergantung lebar layar, dilihat di 1440 dan 390",
+  "25": "Kalimat yang mengulang judul atau mubazir hanya terlihat orang",
+  "33": "Kehadiran satuan pada tiap angka perlu dibaca di layar",
+  "37": "Larangan menjumlah antar jenis angka dibaca per kalimat dan per grafik",
+  "41": "Status sudah diuji atau belum adalah penilaian orang, tidak tercatat per skor",
+  "42": "Kesebandingan periode per layar harus dibaca orang",
+  "43": "Elemen yang dempet hanya terlihat saat layar dibuka",
+  "45": "Ruang kosong menganga dinilai mata di lebar laptop dan HP",
+  "49": "Kontrol lepas hanya terlihat saat dirender",
+  "50": "Luber lebar diperiksa dengan skrip cek_mobile.mjs yang dijalankan tangan, belum di uji",
+  "52": "Belum ada uji yang menghitung jumlah tab per halaman",
+  "53": "Tinggi dialog dan label ganda dilihat di layar",
+  "55": "Pembagian baris bergantung jumlah opsi dan lebar layar",
+  "56": "Rupa tanda terpilih dinilai mata; atributnya tersebar di banyak layar",
+  "57": "Belum ada uji yang menekan tombol panah pada tablist",
+  "64": "Belum ada uji yang menolak bingkai tombol atau tombol ikon tanpa aria-label",
+  "65": "Makna dan keunikan ikon aksi di baris dilihat per layar",
+  "66": "Ukuran sentuh diperiksa skrip cek_mobile.mjs yang dijalankan tangan",
+  "70": "Isi kalimat konfirmasi ditulis orang per aksi",
+  "71": "Belum ada gerbang yang menolak tabel tanpa jm-tabel; layar warisan punya kelas sendiri",
+  "72": "Gradien, garis aksen, dan perataan kepala tabel dilihat di layar; kapital sudah dijaga butir tipografi",
+  "73": "Perataan per kolom dinyatakan di markup tiap layar",
+  "75": "Rupa zebra dan hover sudah di jm.css dan dinilai mata",
+  "80": "Susunan kolom ditentukan isi tiap tabel",
+  "81": "Lebar tabel bergantung data nyata dan diukur di layar",
+  "82": "Keadaan kosong tiap tabel diperiksa dengan data kosong",
+  "83": "Penulisan sel kosong tersebar di tiap layar",
+  "84": "Belum ada uji yang menyapu tiap penyebutan regulasi untuk ikon unduh",
+  "85": "Keadaan lipat awal hanya terlihat saat dirender",
+  "86": "Memilih grafik atau tabel adalah keputusan penyajian",
+  "87": "Belum ada uji yang menolak halaman menggambar grafiknya sendiri",
+  "88": "Belum ada uji yang menolak bentuk radar atau sumbu ganda",
+  "96": "Keberadaan tabel padanan belum diperiksa mesin di semua grafik",
+  "97": "Mutu judul grafik dibaca orang",
+  "98": "Komposisi peta dan panel dinilai di layar",
+  "101": "Belum ada uji yang menolak batas peta dipasang dari modul lain",
+  "102": "Peta harus dibuka untuk melihat dasar dan zoom",
+  "104": "Kelengkapan lambang di tiap tempat dilihat mata",
+  "105": "Keberadaan teks atribusi di peta belum diuji untuk semua lapisan",
+  "106": "Gaya garis ikon baru ditinjau mata",
+  "107": "Asal logo dicatat orang saat menambah berkas",
+  "114": "Belum ada uji yang menolak teks sumber panjang di layar",
+  "124": "Daftar singkatan yang wajib berarti belum ditegakkan; istilah hanya dipasang pada yang terdaftar",
+  "125": "Sinonim yang menunjuk hal sama hanya tampak saat dibaca",
+  "130": "Uji gerak hanya memeriksa angka yang dianimasikan, bukan prefers-reduced-motion",
+  "131": "INP diukur di peramban; agent inp-reviewer memeriksa handler saat tinjau",
+  "135": "tests/e2e-browser/anggaran.spec.mjs butuh peramban, tidak jalan di npm run uji",
+  "137": "Belum ada uji yang menolak formulir buatan sendiri di luar borang.js",
+  "138": "Label dan placeholder dilihat di layar",
+  "140": "Posisi pesan galat relatif tombol dilihat mata",
+  "141": "Tidak ada daftar aksi yang wajib memberi tanda",
+  "144": "Belum ada uji yang menolak isian berkas tanpa unggahHtml",
+  "147": "Ketiga keadaan diperiksa dengan data kosong dan gagal muat",
+  "148": "Jenis tampilan rincian ditentukan per modul",
+  "149": "Keterhubungan penuh baru terlihat saat profil dibuka; uji hanya menolak tautan mati",
+  "150": "Baris ringkas dilihat per daftar",
+  "152": "Kenetralan penulisan dinilai redaksi",
+  "155": "Perbedaan antar sumber hanya diketahui saat riset",
+  "156": "Bentuk navigasi admin dilihat di layar",
+  "161": "Kesetaraan layar wilayah dengan pusat dinilai orang",
+  "164": "Uji hanya menjaga bentuk sitasi, bukan kehadiran tombol unduh di tiap seksi",
+  "167": "Pemakaian navigator.share baru ditinjau saat review"
+ }
+}

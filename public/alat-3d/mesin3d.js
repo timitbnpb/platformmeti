@@ -1,26 +1,16 @@
 /* Mesin adegan bersama halaman /alat-3d: render, cahaya, putar, sorot, urai, buang. Model tidak menyentuh render atau cahaya.
-   Render hanya saat ada perubahan, dan ditunda selama kanvas atau tab tidak terlihat. Dimuat baru saat "Putar 3D" ditekan. */
+   Render hanya saat ada perubahan, dihaluskan bertahap saat diam (nyata.js), dan ditunda selama kanvas atau tab tidak terlihat. Dimuat baru saat "Putar 3D" ditekan. */
 import * as THREE from "/vendor/three/three.module.min.js";
 import { OrbitControls } from "/vendor/three/addons/controls/OrbitControls.js";
 import { buatBahan } from "/alat-3d/bahan.js";
+import { lingkungan, hidupkan, siapkan, lantaiStudio, bertahap } from "/alat-3d/nyata.js";
 
 const ARAH = { depan: [0, 0.18, 1], samping: [1, 0.18, 0], miring: [0.75, 0.55, 0.85], belakang: [-0.6, 0.35, -0.9], atas: [0.05, 1.6, 0.9] };
 export const SUDUT = Object.keys(ARAH);
 export const CAHAYA = ["siang", "senja"];
 
-/* lingkungan pantul buatan sendiri: ruang gelap dengan tiga bidang lampu, tanpa berkas HDR */
-function lingkungan(renderer) {
-  const ruang = new THREE.Scene();
-  ruang.background = new THREE.Color(0x6d7780);
-  const lampu = (warna, x, y, z, l, t) => {
-    const m = new THREE.Mesh(new THREE.PlaneGeometry(l, t), new THREE.MeshBasicMaterial({ color: warna, side: THREE.DoubleSide }));
-    m.position.set(x, y, z); m.lookAt(0, 0, 0); ruang.add(m);
-  };
-  lampu(0xffffff, 0, 5, 1, 6, 6); lampu(0xbfd8ff, -5, 2, 2, 4, 5); lampu(0xffe6c4, 4, 1, -4, 5, 3); lampu(0x2a2e2c, 0, -3, 0, 14, 14);
-  const p = new THREE.PMREMGenerator(renderer), rt = p.fromScene(ruang, 0.04);
-  p.dispose(); ruang.traverse((o) => { o.geometry?.dispose(); o.material?.dispose(); });
-  return rt;
-}
+const CONTOH = 128, MULAI_TAMPIL = 10; // banyaknya contoh yang dirata-rata saat diam, dan kapan rata-ratanya mulai ditampilkan
+siapkan(THREE);
 
 export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } = {}) {
   buat ??= (await import(`/alat-3d/model/${idModel}.js`)).buat; // denah membawa perakitnya sendiri
@@ -33,20 +23,21 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
   kanvas.tabIndex = 0;
   kanvas.setAttribute("role", "img");
 
-  const adegan = new THREE.Scene(), env = lingkungan(renderer);
+  const adegan = new THREE.Scene(), env = lingkungan(THREE, renderer);
   adegan.environment = env.texture;
-  const isi = new THREE.HemisphereLight(0xdfeaf5, 0x4a453c, 0.7), surya = new THREE.DirectionalLight(0xffffff, 2.2);
-  surya.castShadow = true; surya.shadow.mapSize.set(1024, 1024); surya.shadow.bias = -0.0004; surya.shadow.normalBias = 0.01;
-  adegan.add(isi, surya);
+  const isi = new THREE.HemisphereLight(0xdfeaf5, 0x4a453c, 0.7), surya = new THREE.DirectionalLight(0xffffff, 2.2), langit = new THREE.DirectionalLight(0xffffff, 0);
+  for (const [l, px] of [[surya, 2048], [langit, 1024]]) { l.castShadow = true; l.shadow.mapSize.set(px, px); l.shadow.bias = -0.0006; adegan.add(l, l.target); } // urutan penting: nyata.js mengenali langit sebagai lampu ke-2
+  langit.shadow.autoUpdate = false; langit.shadow.needsUpdate = true;
+  adegan.add(isi);
 
   const bahan = buatBahan(THREE);
   const { akar, bagian, urai, gerak, rapat = 0.92, miring = ARAH.miring } = buat(THREE, bahan);
   adegan.add(akar);
   const kotak = new THREE.Box3().setFromObject(akar), ukur = kotak.getSize(new THREE.Vector3()), R = ukur.length() / 2;
-  const lantai = new THREE.Mesh(new THREE.CircleGeometry(R * 3, 48).rotateX(-Math.PI / 2), new THREE.ShadowMaterial({ opacity: 0.28 }));
-  lantai.receiveShadow = true; adegan.add(lantai);
-  Object.assign(surya.shadow.camera, { left: -R * 2, right: R * 2, top: R * 2, bottom: -R * 2, near: 0.1, far: R * 8 });
-  surya.shadow.camera.updateProjectionMatrix();
+  const u = { skala: { value: 1 / R }, sekitar: { value: 1 } }, pakai = new Set();
+  akar.traverse((o) => { if (o.isMesh) for (const m of [].concat(o.material)) if (!pakai.has(m)) { pakai.add(m); hidupkan(m, u); } });
+  const lantai = lantaiStudio(THREE, R, u);
+  adegan.add(lantai);
 
   const kamera = new THREE.PerspectiveCamera(32, 1, 0.05, Math.max(100, R * 30));
   wadah.append(kanvas);
@@ -54,15 +45,19 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
   kendali.enablePan = false; kendali.maxPolarAngle = Math.PI * 0.55;
   kendali.minDistance = R * 0.8; kendali.maxDistance = R * 14;
 
-  let antre = 0, terlihat = true, mati = false, alir = false;
+  const halus = bertahap(THREE, renderer, adegan, kamera, { surya, langit, u });
+  let antre = 0, terlihat = true, mati = false, alir = false, diam = false;
+  const jadwal = () => { if (!antre && !mati) antre = requestAnimationFrame(gambar); };
   const gambar = () => {
     antre = 0;
     if (mati || !terlihat || document.hidden) return; // pengamat di bawah memanggil minta() lagi saat tampak
     if (alir) gerak(performance.now() / 1000);
-    renderer.render(adegan, kamera);
-    if (alir) minta(); // ponytail: bayangan ikut dirender tiap bingkai; matikan shadowMap.autoUpdate bila HP lambat
+    if (alir || !diam || !halus) { renderer.render(adegan, kamera); diam = true; halus?.ulang(); if (alir || halus) jadwal(); return; }
+    halus.langkah();
+    if (halus.n >= MULAI_TAMPIL) halus.tampil();
+    if (halus.n < CONTOH) jadwal();
   };
-  const minta = () => { if (!antre && !mati) antre = requestAnimationFrame(gambar); };
+  const minta = () => { diam = false; jadwal(); };
   kendali.addEventListener("change", minta);
 
   // bingkai: pas-kan kotak bagian pada keadaan urai sekarang
@@ -71,6 +66,10 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
     const k = new THREE.Box3().setFromObject(akar), c = k.getCenter(new THREE.Vector3()), r = k.getSize(new THREE.Vector3()).length() / 2;
     const setengah = Math.tan(THREE.MathUtils.degToRad(kamera.fov / 2)) * Math.min(1, kamera.aspect);
     const jarak = (r * rapat) / Math.sin(Math.atan(setengah));
+    for (const l of [surya, langit]) { // bayangan dipas-kan ke bola yang memuat model
+      l.position.sub(l.target.position); l.target.position.copy(c); l.position.setLength(r * 4).add(c); l.target.updateMatrixWorld();
+      Object.assign(l.shadow.camera, { left: -r * 1.05, right: r * 1.05, top: r * 1.05, bottom: -r * 1.05, near: r * 0.5, far: r * 12 }); l.shadow.camera.updateProjectionMatrix(); l.shadow.normalBias = r * 0.0025;
+    }
     kendali.target.copy(c);
     kamera.position.set(...(arah === "miring" ? miring : ARAH[arah])).normalize().multiplyScalar(jarak).add(c);
     kendali.update(); minta();
@@ -78,10 +77,11 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
   const sudut = (n) => { arah = n in ARAH ? n : "miring"; bingkai(); };
   const cahaya = (n) => {
     const senja = n === "senja";
-    surya.color.setHex(senja ? 0xffa45c : 0xffffff); surya.intensity = senja ? 3 : 2.2;
-    surya.position.set(senja ? -1 : 0.55, senja ? 0.4 : 1.3, senja ? 0.6 : 0.8).multiplyScalar(R * 2.5);
-    isi.intensity = senja ? 0.6 : 0.8; adegan.environmentIntensity = senja ? 0.75 : 0.9;
-    renderer.toneMappingExposure = senja ? 1.1 : 1.05;
+    surya.color.setHex(senja ? 0xffa45c : 0xfff3e0); surya.intensity = senja ? 3.8 : 3.7;
+    surya.position.set(senja ? -1 : 0.55, senja ? 0.45 : 1.15, senja ? 0.6 : 0.8).setLength(R * 4).add(surya.target.position);
+    langit.userData = senja ? { warna: [0x6d7fb8, 0xf0b48c], kuat: 1.3 } : { warna: [0xbcd6f5, 0xfff6e8], kuat: 2.1 };
+    isi.intensity = senja ? 0.45 : 0.6; adegan.environmentIntensity = senja ? 0.45 : 0.62;
+    renderer.toneMappingExposure = senja ? 0.95 : 0.9;
     minta();
   };
 
@@ -96,7 +96,7 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
   const hantu = new THREE.MeshStandardMaterial({ color: 0x9aa7a2, transparent: true, opacity: 0.09, depthWrite: false });
   const terang = new Map();
   const pendar = (m) => {
-    if (!terang.has(m)) { const s = m.clone(); s.emissive.setHex(0x7a3fd0); s.emissiveIntensity = m.transparent ? 0.9 : 0.35; if (m.transparent) s.opacity = 0.85; terang.set(m, s); }
+    if (!terang.has(m)) { const s = hidupkan(m.clone(), u); s.emissive.setHex(0x7a3fd0); s.emissiveIntensity = m.transparent ? 0.9 : 0.35; if (m.transparent) s.opacity = 0.85; terang.set(m, s); }
     return terang.get(m);
   };
   for (const o of Object.values(bagian)) o.traverse((x) => { if (x.isMesh) x.userData.asli = x.material; });
@@ -151,7 +151,7 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
     ubah.disconnect(); lihat.disconnect(); document.removeEventListener("visibilitychange", tampak); kendali.dispose();
     adegan.traverse((o) => { o.geometry?.dispose(); o.material?.map?.dispose(); o.material?.dispose(); o.isInstancedMesh && o.dispose(); });
     for (const m of [...Object.values(bahan).filter((x) => x.isMaterial), ...terang.values(), hantu, lantai.material]) m.dispose();
-    surya.shadow.map?.dispose(); env.dispose(); renderer.dispose(); kanvas.remove();
+    surya.shadow.map?.dispose(); langit.shadow.map?.dispose(); halus?.buang(); env.dispose(); renderer.dispose(); kanvas.remove();
   }
 
   cahaya("siang");
@@ -160,6 +160,9 @@ export async function pasangAdegan(wadah, idModel, { onPilih, onHilang, buat } =
     aliran: (nyala) => { alir = !!nyala && !!gerak; minta(); },
     /** dipakai uji dan pembuat gambar: gambar sekarang juga, kembalikan angka render */
     ukur() { renderer.render(adegan, kamera); return { segitiga: renderer.info.render.triangles, panggilan: renderer.info.render.calls, tekstur: renderer.info.memory.textures, geometri: renderer.info.memory.geometries }; },
-    potret(tipe = "image/webp", mutu = 0.82) { renderer.render(adegan, kamera); return kanvas.toDataURL(tipe, mutu); },
+    potret(tipe = "image/webp", mutu = 0.82, contoh = 192) {
+      if (halus) { halus.ulang(); for (let i = 0; i < contoh; i++) halus.langkah(); halus.tampil(); } else renderer.render(adegan, kamera);
+      return kanvas.toDataURL(tipe, mutu);
+    },
   };
 }

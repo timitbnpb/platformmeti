@@ -35,7 +35,16 @@ export class GalatApi extends Error {
 }
 const KODE_STATUS = { 401: "belum-masuk", 403: "dilarang", 404: "tidak-ada", 405: "metode", 409: "konflik", 413: "terlalu-besar", 422: "salah-masukan", 429: "terlalu-sering", 502: "layanan", 503: "fitur_belum_aktif" };
 
-export async function api(jalur, { metode = "GET", badan, signal } = {}) {
+/* Baca (GET) yang gagal karena gangguan sesaat dicoba sekali lagi sesudah 1,2 detik. Tulis tidak pernah diulang sendiri: bisa tercatat dua kali. */
+export async function api(jalur, opsi = {}) {
+  try { return await sekali(jalur, opsi); } catch (e) {
+    const sesaat = e instanceof GalatApi && ((e.kode === "jaringan" && navigator.onLine) || [502, 504].includes(e.status) || (e.status === 503 && e.kode !== "fitur_belum_aktif"));
+    if (!sesaat || (opsi.metode ?? "GET") !== "GET") throw e;
+    await new Promise((r) => setTimeout(r, 1200));
+    return sekali(jalur, opsi);
+  }
+}
+async function sekali(jalur, { metode = "GET", badan, signal } = {}) {
   const opsi = { method: metode, credentials: "same-origin", headers: { "x-pb": "1" }, signal };
   if (badan !== undefined) { opsi.headers["content-type"] = "application/json"; opsi.body = JSON.stringify(badan); }
   let r;

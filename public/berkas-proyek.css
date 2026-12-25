@@ -1,0 +1,13 @@
+/* /berkas-proyek. Memakai .kb-, .pg-, .pr- (kebutuhan.css) dan .kn- (kenapa.css). */
+.bp-kepala{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px}
+.bp-kepala h2{margin:0;color:var(--head)}
+.bp-daftar{display:grid;gap:10px;margin:0;padding:0;list-style:none}
+.bp-daftar li{padding-left:12px;border-left:3px solid var(--line);overflow-wrap:anywhere}
+.bp-daftar small{display:block;color:var(--ink2)}
+.bp-tahap{display:grid;gap:16px;margin:0;padding:0;list-style:none;counter-reset:t}
+.bp-tahap li{position:relative;padding-left:52px;counter-increment:t}
+.bp-tahap li::before{content:counter(t);position:absolute;left:0;top:0;display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--soft-hijau);color:var(--accent);font-weight:700}
+.bp-tahap h3{margin:4px 0;color:var(--head)}
+.bp-tahap p{margin:4px 0 0;max-width:75ch}
+.bp-isian{width:110px}
+@media print{.jm-hal-bp .kb-pilih,.jm-hal-bp .kn-tab,.jm-hal-bp [data-cetak],.jm-hal-bp .kb-lanjut{display:none}.jm-hal-bp .kb-tata,.jm-hal-bp .kn-kisi,.jm-hal-bp .pg-galeri{display:block}.jm-hal-bp .kn-butir{margin:0 0 12px;break-inside:avoid}.jm-hal-bp .kn-seksi{break-before:auto}}

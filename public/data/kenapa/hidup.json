@@ -1,0 +1,1217 @@
+{
+ "ringkas": {
+  "id": "Energi terbarukan menaikkan kualitas hidup lewat udara yang lebih bersih, asap dapur yang berkurang, dan listrik setempat untuk puskesmas, air, pendingin, serta usaha. Buktinya tidak sama kuat. Uji acak menunjukkan listrik saja sering berdampak kecil pada nilai sekolah atau pendapatan. Selain itu, sistem yang tidak dirawat cepat mati.",
+  "en": "Renewable energy improves lives through cleaner air, less kitchen smoke and local power for clinics, water, cooling and businesses. The evidence varies in strength. Randomized trials show power alone often has small effects on school scores or income. Also, unmaintained systems soon fail.",
+  "zh": "可再生能源通过更清洁的空气、更少的厨房烟雾，以及供诊所、用水、制冷和经营的本地电力改善生活。证据强弱不一。随机试验显示，单靠电力对学业成绩或收入的影响往往很小。此外，无人维护的系统很快停摆。"
+ },
+ "jalur": [
+  {
+   "k": "udara-bersih",
+   "ikon": "globe",
+   "judul": {
+    "id": "Udara bersih",
+    "en": "Cleaner air",
+    "zh": "清洁空气"
+   },
+   "rantai": [
+    {
+     "id": "Listrik dari surya, air, angin, panas bumi",
+     "en": "Power from solar, water, wind, geothermal",
+     "zh": "电力来自太阳能、水能、风能、地热"
+    },
+    {
+     "id": "Batubara, minyak, gas yang dibakar berkurang",
+     "en": "Less coal, oil and gas is burned",
+     "zh": "燃烧的煤、油、气减少"
+    },
+    {
+     "id": "Partikel halus di udara turun",
+     "en": "Fine particles in the air fall",
+     "zh": "空气中细颗粒物下降"
+    },
+    {
+     "id": "Lebih sedikit sakit jantung, paru, dan kematian dini",
+     "en": "Less heart and lung disease and early death",
+     "zh": "心肺疾病和过早死亡减少"
+    }
+   ],
+   "bukti": {
+    "id": "Studi model di BMJ memperkirakan 5,13 juta kematian per tahun di dunia terkait polusi udara luar ruang dari bahan bakar fosil (data 2019). CREA dan IESR memperkirakan emisi PLTU batubara menyebabkan sekitar 10.500 kematian di Indonesia pada 2022 (rentang 6.500 sampai 16.400). Keduanya hasil pemodelan.",
+    "en": "A modelling study in the BMJ estimates 5.13 million deaths a year worldwide linked to outdoor air pollution from fossil fuels (2019 data). CREA and IESR estimate that coal power emissions caused about 10,500 deaths in Indonesia in 2022 (range 6,500 to 16,400). Both are model results.",
+    "zh": "BMJ上的一项模型研究估计，全球每年有513万例死亡与化石燃料造成的室外空气污染有关（2019年数据）。CREA与IESR估计，2022年印尼燃煤电厂排放导致约1.05万人死亡（区间6500至1.64万）。两者都是模型结果。"
+   },
+   "kuat": "sedang",
+   "syarat": {
+    "id": "Manfaat muncul bila pembangkit fosil benar-benar dikurangi. Kalau PLTU tetap berjalan sama banyak dan energi terbarukan hanya menambah pasokan, udara di sekitarnya tidak berubah. Asap kendaraan, industri, dan kebakaran lahan perlu langkah lain.",
+    "en": "The benefit appears only if fossil generation is actually reduced. If coal plants run as much as before and renewables only add supply, nearby air does not change. Vehicle, industrial and land fire smoke need other measures.",
+    "zh": "只有化石发电真正减少时才有收益。如果燃煤电厂照常运行、可再生能源只是增加供应，周边空气不会改变。车辆、工业和土地火灾的烟雾需要其他措施。"
+   },
+   "ukur": {
+    "id": "Rata-rata PM2.5 tahunan di stasiun dekat pembangkit, produksi listrik PLTU per bulan, dan kunjungan ISPA di puskesmas sekitar.",
+    "en": "Annual mean PM2.5 at stations near plants, monthly coal power output, and respiratory infection visits at nearby clinics.",
+    "zh": "电厂附近监测站的PM2.5年均值、燃煤电厂月发电量，以及周边诊所的呼吸道感染就诊数。"
+   },
+   "sumber": [
+    {
+     "nama": "Lelieveld dkk., BMJ",
+     "url": "https://researchonline.lshtm.ac.uk/id/eprint/4671605",
+     "tanggal": "2023"
+    },
+    {
+     "nama": "CREA dan IESR, manfaat kesehatan penghentian PLTU",
+     "url": "https://energyandcleanair.org/publication/health-benefits-of-just-energy-transition-and-coal-phase-out-in-indonesia/",
+     "tanggal": "2023-07-18"
+    }
+   ]
+  },
+  {
+   "k": "memasak-bersih",
+   "ikon": "bioenergi",
+   "judul": {
+    "id": "Memasak tanpa asap",
+    "en": "Smoke-free cooking",
+    "zh": "无烟烹饪"
+   },
+   "rantai": [
+    {
+     "id": "Biogas, listrik, atau bahan bakar bersih di dapur",
+     "en": "Biogas, electricity or clean fuel in the kitchen",
+     "zh": "厨房使用沼气、电或清洁燃料"
+    },
+    {
+     "id": "Kayu bakar dan arang dipakai lebih sedikit",
+     "en": "Less wood and charcoal is burned",
+     "zh": "柴火和木炭用量减少"
+    },
+    {
+     "id": "Asap di dalam rumah turun",
+     "en": "Smoke inside the home falls",
+     "zh": "室内烟雾减少"
+    },
+    {
+     "id": "Risiko penyakit paru dan jantung berkurang",
+     "en": "Lower risk of lung and heart disease",
+     "zh": "肺病和心脏病风险降低"
+    }
+   ],
+   "bukti": {
+    "id": "WHO: polusi udara rumah tangga terkait 2,9 juta kematian pada 2021, termasuk lebih dari 309.000 anak di bawah 5 tahun. Di Indonesia, program peralihan minyak tanah ke LPG (bahan bakar fosil) dikaitkan dengan turunnya kematian bayi. Tetapi uji acak HAPIN di India, Guatemala, Peru, dan Rwanda: kompor LPG menurunkan paparan asap, tanpa bukti mencegah pneumonia berat atau stunting pada bayi.",
+    "en": "WHO: household air pollution was linked to 2.9 million deaths in 2021, including over 309,000 children under 5. In Indonesia, the switch from kerosene to LPG (a fossil fuel) was associated with lower infant mortality. But the HAPIN randomized trial in India, Guatemala, Peru and Rwanda found LPG stoves cut smoke exposure with no evidence of preventing severe pneumonia or stunting in infants.",
+    "zh": "世卫组织：2021年家庭空气污染与290万例死亡有关，其中5岁以下儿童超过30.9万。印尼从煤油改用液化石油气（化石燃料）与婴儿死亡率下降相关。但在印度、危地马拉、秘鲁和卢旺达开展的HAPIN随机试验发现，液化气炉减少了烟雾暴露，却没有证据表明能预防婴儿重症肺炎或发育迟缓。"
+   },
+   "kuat": "sedang",
+   "syarat": {
+    "id": "Tidak berhasil bila tungku kayu tetap dipakai berdampingan, pasokan biogas kurang karena ternak sedikit atau digester rusak, atau asap tetangga dan lingkungan masih tinggi.",
+    "en": "It fails when wood stoves stay in use alongside, biogas runs short because there are few animals or the digester breaks, or smoke from neighbours and surroundings stays high.",
+    "zh": "如果柴灶继续并用、因牲畜少或沼气池损坏而供气不足，或邻居和周边烟雾仍然很重，就难以见效。"
+   },
+   "ukur": {
+    "id": "Bahan bakar utama memasak per rumah, jam tungku kayu menyala, PM2.5 di dapur sebelum dan sesudah.",
+    "en": "Main cooking fuel per household, hours the wood stove burns, kitchen PM2.5 before and after.",
+    "zh": "每户主要炊事燃料、柴灶使用小时数、改造前后厨房PM2.5。"
+   },
+   "sumber": [
+    {
+     "nama": "WHO, lembar fakta polusi udara rumah tangga",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health",
+     "tanggal": "2025-12-16"
+    },
+    {
+     "nama": "Emory University, hasil uji acak HAPIN",
+     "url": "https://sph.emory.edu/news/hapin-findings-infant-pneumonia-stunting",
+     "tanggal": "2024-01-23"
+    },
+    {
+     "nama": "Imelda, kertas kerja UC3M, program minyak tanah ke LPG",
+     "url": "https://econpapers.repec.org/RePEc:cte:werepe:27982",
+     "tanggal": "2019-01-14"
+    }
+   ]
+  },
+  {
+   "k": "kesehatan-anak",
+   "ikon": "orang",
+   "judul": {
+    "id": "Napas anak di rumah berpelita",
+    "en": "Children's breathing in lamp-lit homes",
+    "zh": "点灯家庭中儿童的呼吸"
+   },
+   "rantai": [
+    {
+     "id": "Rumah mendapat listrik",
+     "en": "The home gets electricity",
+     "zh": "家庭通电"
+    },
+    {
+     "id": "Pelita minyak tanah ditinggalkan",
+     "en": "Kerosene lamps are dropped",
+     "zh": "不再使用煤油灯"
+    },
+    {
+     "id": "Asap dalam rumah malam hari turun",
+     "en": "Night-time indoor smoke falls",
+     "zh": "夜间室内烟雾下降"
+    },
+    {
+     "id": "Infeksi pernapasan pada anak berkurang",
+     "en": "Fewer respiratory infections in children",
+     "zh": "儿童呼吸道感染减少"
+    }
+   ],
+   "bukti": {
+    "id": "Di El Salvador utara, rumah yang secara acak didorong menyambung listrik punya PM2.5 malam hari rata-rata 67% lebih rendah dua tahun kemudian, dan infeksi pernapasan akut pada anak di bawah 6 tahun di rumah tersambung turun 65%. Sambungannya ke jaringan listrik, bukan khusus energi terbarukan.",
+    "en": "In northern El Salvador, households randomly encouraged to connect had 67% lower overnight PM2.5 two years later, and acute respiratory infections among children under 6 in connected homes fell 65%. These were grid connections, not specifically renewable.",
+    "zh": "在萨尔瓦多北部，随机受到接电鼓励的家庭两年后夜间PM2.5平均低67%，接电家庭6岁以下儿童急性呼吸道感染下降65%。接入的是电网，并非专指可再生能源。"
+   },
+   "kuat": "sedang",
+   "syarat": {
+    "id": "Hanya berlaku di rumah yang tadinya memakai pelita. Di desa yang sudah memakai senter atau lampu baterai, manfaat asapnya kecil. Asap tungku kayu tidak hilang karena lampu.",
+    "en": "It applies only to homes that used wick lamps. Where torches or battery lamps are already common, the smoke benefit is small. A lamp does not remove wood stove smoke.",
+    "zh": "仅适用于原先使用油灯的家庭。已普遍使用手电或电池灯的地区，减烟收益很小。电灯消除不了柴灶的烟。"
+   },
+   "ukur": {
+    "id": "Liter minyak tanah per bulan, jumlah pelita yang masih dipakai, kasus ISPA balita di posyandu atau puskesmas.",
+    "en": "Litres of kerosene per month, wick lamps still in use, under-five respiratory cases at health posts.",
+    "zh": "每月煤油升数、仍在使用的油灯数量、卫生站五岁以下儿童呼吸道病例。"
+   },
+   "sumber": [
+    {
+     "nama": "Barron dan Torero, listrik rumah tangga dan polusi dalam rumah di El Salvador",
+     "url": "https://econpapers.repec.org/RePEc:pra:mprapa:61424",
+     "tanggal": "2015-01"
+    },
+    {
+     "nama": "WHO, lembar fakta polusi udara rumah tangga",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/household-air-pollution-and-health",
+     "tanggal": "2025-12-16"
+    }
+   ]
+  },
+  {
+   "k": "puskesmas-vaksin",
+   "ikon": "gedung",
+   "judul": {
+    "id": "Puskesmas, persalinan, dan vaksin",
+    "en": "Clinics, childbirth and vaccines",
+    "zh": "诊所、分娩与疫苗"
+   },
+   "rantai": [
+    {
+     "id": "PLTS dan baterai di fasilitas kesehatan",
+     "en": "Solar and batteries at health facilities",
+     "zh": "卫生机构安装光伏和储能"
+    },
+    {
+     "id": "Lampu, alat medis, dan kulkas vaksin menyala",
+     "en": "Lights, devices and vaccine fridges stay on",
+     "zh": "照明、医疗设备和疫苗冰箱持续运行"
+    },
+    {
+     "id": "Tindakan malam lebih cepat, vaksin tetap dingin",
+     "en": "Night care is faster and vaccines stay cold",
+     "zh": "夜间处置更快，疫苗保持低温"
+    },
+    {
+     "id": "Layanan ibu dan anak lebih baik",
+     "en": "Better care for mothers and children",
+     "zh": "母婴服务改善"
+    }
+   ],
+   "bukti": {
+    "id": "Uji acak bertahap di 30 fasilitas bersalin pedesaan Uganda (1.118 persalinan): paket surya menaikkan skor mutu layanan persalinan 4 poin persen dan memotong penundaan 10 menit. Kematian ibu atau bayi tidak diukur. Untuk vaksin, ada kulkas surya tanpa baterai yang diakui WHO sejak 2010 dan sempat diuji lapangan di Indonesia.",
+    "en": "A stepped-wedge randomized trial in 30 rural Ugandan maternity facilities (1,118 births): solar kits raised the quality of care score by 4 percentage points and cut delays by 10 minutes. Maternal or infant deaths were not measured. For vaccines, battery-free solar fridges have been WHO prequalified since 2010 and were field tested in Indonesia.",
+    "zh": "乌干达30家农村产科机构的阶梯式随机试验（1118例分娩）：太阳能套件使分娩护理质量得分提高4个百分点，延误减少10分钟。未测量孕产妇或婴儿死亡。疫苗方面，无电池太阳能冰箱2010年起获世卫组织预认证，并曾在印尼做过实地测试。"
+   },
+   "kuat": "kuat",
+   "syarat": {
+    "id": "Mutu layanan tetap rendah bila tenaga, obat, dan pelatihan kurang. Di uji Uganda, setahun sesudahnya 90% fasilitas masih punya lampu menyala tetapi hanya 60% yang seluruh komponennya berfungsi.",
+    "en": "Quality stays low without staff, drugs and training. In the Uganda trial, a year later 90% of facilities still had working lights but only 60% had every component working.",
+    "zh": "缺少人员、药品和培训时，服务质量仍然偏低。乌干达试验一年后，90%的机构灯仍亮，但只有60%的全部部件运转正常。"
+   },
+   "ukur": {
+    "id": "Jam listrik padam per bulan di puskesmas, suhu kulkas vaksin di luar rentang aman, persalinan malam dengan penerangan cukup.",
+    "en": "Outage hours per month at the clinic, vaccine fridge readings outside the safe range, night births with adequate light.",
+    "zh": "诊所每月停电小时数、疫苗冰箱超出安全范围的记录、照明充足的夜间分娩数。"
+   },
+   "sumber": [
+    {
+     "nama": "Rokicki dkk., Global Health: Science and Practice, uji acak bertahap di Uganda",
+     "url": "https://ghspjournal.org/index.php/ghsp/article/view/647",
+     "tanggal": "2021-12-31"
+    },
+    {
+     "nama": "WHO, lembar fakta listrik di fasilitas kesehatan",
+     "url": "https://www.who.int/news-room/fact-sheets/detail/electricity-in-health-care-facilities",
+     "tanggal": "2026-10-15"
+    },
+    {
+     "nama": "UNICEF, kulkas vaksin tenaga surya",
+     "url": "https://www.unicef.org/innovation/stories/using-sun-keep-vaccines-cool",
+     "tanggal": "2015-11-19"
+    }
+   ]
+  },
+  {
+   "k": "belajar-malam",
+   "ikon": "buku",
+   "judul": {
+    "id": "Belajar malam",
+    "en": "Studying after dark",
+    "zh": "夜间学习"
+   },
+   "rantai": [
+    {
+     "id": "Lampu surya atau listrik di rumah",
+     "en": "Solar lamp or electricity at home",
+     "zh": "家里有太阳能灯或电"
+    },
+    {
+     "id": "Cahaya lebih terang dan aman",
+     "en": "Brighter and safer light",
+     "zh": "光线更亮更安全"
+    },
+    {
+     "id": "Waktu belajar bisa bertambah",
+     "en": "Study time may rise",
+     "zh": "学习时间可能增加"
+    },
+    {
+     "id": "Nilai dan kelulusan belum tentu naik",
+     "en": "Scores and graduation do not necessarily rise",
+     "zh": "成绩和毕业率未必提高"
+    }
+   ],
+   "bukti": {
+    "id": "Uji acak di Uganda: anak berlampu surya melaporkan belajar sekitar 30 menit lebih lama per hari, tetapi nilai ujian turun 0,25 simpangan baku (diduga lampu sering kurang terisi). Uji acak di Zambia: lentera surya tidak menaikkan nilai ujian nasional dan tidak mengubah kebiasaan belajar. Di Rwanda ada tanda manfaat rumah tangga, terutama penghematan belanja energi.",
+    "en": "A randomized trial in Uganda: children with solar lamps reported about 30 more minutes of study a day, yet test scores fell 0.25 standard deviations (possibly poorly charged lamps). A trial in Zambia: solar lanterns did not raise national exam scores or change study habits. In Rwanda household benefits showed up mainly as lower energy spending.",
+    "zh": "乌干达随机试验：用太阳能灯的儿童自报每天多学约30分钟，考试成绩却下降0.25个标准差（可能与灯经常充电不足有关）。赞比亚试验：太阳能灯笼没有提高全国考试成绩，也没有改变学习习惯。卢旺达的家庭收益主要体现在能源支出减少。"
+   },
+   "kuat": "kuat",
+   "syarat": {
+    "id": "Lampu saja tidak cukup bila hambatan utamanya guru, buku, biaya, jarak sekolah, atau anak harus bekerja. Zambia sudah memakai senter, jadi tambahan terangnya sedikit berarti.",
+    "en": "Light alone is not enough when the barriers are teachers, books, fees, distance or child work. In Zambia torches were already common, so extra light meant little.",
+    "zh": "当主要障碍是师资、书本、费用、路程或童工时，只有灯是不够的。赞比亚本已普遍用手电，额外照明作用有限。"
+   },
+   "ukur": {
+    "id": "Jam belajar dalam catatan harian, kehadiran sekolah, nilai ujian dibanding desa pembanding.",
+    "en": "Study hours from diaries, school attendance, exam scores against a comparison village.",
+    "zh": "日记记录的学习时长、出勤率、与对照村相比的考试成绩。"
+   },
+   "sumber": [
+    {
+     "nama": "Furukawa, Journal of Development Studies, lampu surya di Uganda",
+     "url": "https://econpapers.repec.org/RePEc:taf:jdevst:v:50:y:2014:i:2:p:319-341",
+     "tanggal": "2014"
+    },
+    {
+     "nama": "Stanford FSI, uji acak lentera surya di Zambia",
+     "url": "https://fsi.stanford.edu/publication/assessing-opportunities-solar-lanterns-improve-educational-outcomes-rural-grid-regions",
+     "tanggal": "2018-09-18"
+    },
+    {
+     "nama": "Grimm dkk., World Bank Economic Review, paket surya di Rwanda",
+     "url": "https://econpapers.repec.org/RePEc:oup:wbecrv:v:31:y:2017:i:3:p:631-649.",
+     "tanggal": "2017"
+    }
+   ]
+  },
+  {
+   "k": "waktu-perempuan",
+   "ikon": "jam",
+   "judul": {
+    "id": "Waktu perempuan dan keluarga",
+    "en": "Time for women and families",
+    "zh": "女性和家庭的时间"
+   },
+   "rantai": [
+    {
+     "id": "Biogas atau listrik menggantikan sebagian kerja rumah",
+     "en": "Biogas or power replaces some household work",
+     "zh": "沼气或电替代部分家务"
+    },
+    {
+     "id": "Waktu mencari kayu dan memasak berkurang",
+     "en": "Less time gathering wood and cooking",
+     "zh": "拾柴和做饭时间减少"
+    },
+    {
+     "id": "Ada waktu untuk kerja berbayar, usaha, istirahat",
+     "en": "Time for paid work, business, rest",
+     "zh": "腾出时间做有偿工作、经营和休息"
+    }
+   ],
+   "bukti": {
+    "id": "Di peternak sapi perah Jawa Timur, pengguna baru digester biogas menghemat sekitar 4 jam per minggu mencari kayu (turun sekitar 85%) dan belanja energi turun sekitar 45% (pembandingan dengan data panel, tidak diundi). Di pedesaan Afrika Selatan, listrik menaikkan lapangan kerja perempuan dalam lima tahun; studi yang sama mengisyaratkan upah perempuan turun.",
+    "en": "Among East Java dairy farmers, new biogas users spent about 4 fewer hours a week gathering wood (about 85% less) and energy spending fell about 45% (panel comparison, not randomized). In rural South Africa, electrification raised female employment within five years; the same study suggests women's wages fell.",
+    "zh": "在东爪哇奶农中，新装沼气池的用户每周拾柴时间减少约4小时（约减85%），能源支出减少约45%（面板数据对比，非随机）。在南非农村，通电在五年内提高了女性就业；同一研究显示女性工资可能下降。"
+   },
+   "kuat": "sedang",
+   "syarat": {
+    "id": "Biogas butuh kotoran ternak, air, dan perawatan. Tanpa subsidi, Bedi dkk. menghitung balik modal 11 sampai 14 tahun dari penghematan energi saja. Waktu luang tidak otomatis menjadi penghasilan bila lowongan dan pasar tidak ada.",
+    "en": "Biogas needs manure, water and upkeep. Without subsidy, Bedi et al. put payback at 11 to 14 years from energy savings alone. Free time does not become income without jobs or markets.",
+    "zh": "沼气需要粪便、水和维护。Bedi等人估算，没有补贴时仅靠节能收回投资需11至14年。没有岗位和市场，空余时间不会自动变成收入。"
+   },
+   "ukur": {
+    "id": "Jam per minggu mencari kayu dan memasak menurut anggota keluarga, belanja energi per bulan, jumlah perempuan yang bekerja berbayar.",
+    "en": "Weekly hours of wood gathering and cooking by family member, monthly energy spending, women in paid work.",
+    "zh": "按家庭成员记录的每周拾柴和做饭小时、每月能源支出、从事有偿工作的女性人数。"
+   },
+   "sumber": [
+    {
+     "nama": "Bedi dkk., Energy Economics 68, biogas rumah tangga di Jawa Timur",
+     "url": "https://repub.eur.nl/pub/104217/Bedi-EE-68-Oct-2017-The-impact.pdf",
+     "tanggal": "2017-09-27"
+    },
+    {
+     "nama": "Dinkelman, American Economic Review, listrik desa Afrika Selatan",
+     "url": "https://econpapers.repec.org/RePEc:aea:aecrev:v:101:y:2011:i:7:p:3078-3108",
+     "tanggal": "2011"
+    }
+   ]
+  },
+  {
+   "k": "penghasilan-usaha",
+   "ikon": "industri",
+   "judul": {
+    "id": "Penghasilan dan usaha",
+    "en": "Income and business",
+    "zh": "收入与经营"
+   },
+   "rantai": [
+    {
+     "id": "Listrik andal masuk desa atau kawasan",
+     "en": "Reliable power reaches village or district",
+     "zh": "可靠电力进入村庄或地区"
+    },
+    {
+     "id": "Mesin, pendingin, dan jam kerja bertambah",
+     "en": "More machines, cooling and working hours",
+     "zh": "机器、制冷和工时增加"
+    },
+    {
+     "id": "Usaha baru tumbuh bila ada pasar",
+     "en": "New firms grow where there is a market",
+     "zh": "有市场时新企业成长"
+    },
+    {
+     "id": "Pendapatan naik, tidak di semua tempat",
+     "en": "Income rises, though not everywhere",
+     "zh": "收入增加，但并非各地如此"
+    }
+   ],
+   "bukti": {
+    "id": "Di Indonesia, perluasan jaringan menambah jumlah pabrik, pekerja, dan produksi manufaktur. Di India, program listrik desa memperluas sambungan tetapi dampak ekonomi 3 sampai 5 tahun kemudian kecil, terutama di desa kecil. Uji acak di Kenya tidak menemukan dampak berarti jangka menengah pada ekonomi rumah tangga.",
+    "en": "In Indonesia, grid expansion increased the number of manufacturing firms, workers and output. In India, village electrification expanded connections but showed little economic effect after 3 to 5 years, especially in small villages. A randomized trial in Kenya found no meaningful medium-run effects.",
+    "zh": "在印度尼西亚，电网扩张增加了制造业企业、工人和产出。在印度，农村电气化扩大了接入，但3至5年后经济影响有限，小村庄尤其如此。肯尼亚的随机试验未发现有意义的中期影响。"
+   },
+   "kuat": "sedang",
+   "syarat": {
+    "id": "Kecil hasilnya bila daya hanya cukup untuk lampu, listrik sering padam, desa jauh dari pasar, atau warga tidak punya modal membeli alat.",
+    "en": "Gains are small when power only covers lights, outages are frequent, the village is far from markets or people lack capital for equipment.",
+    "zh": "当电力只够照明、经常停电、村庄远离市场或居民缺少购置设备的资金时，收益很小。"
+   },
+   "ukur": {
+    "id": "Jumlah usaha yang memakai alat listrik, kWh per usaha per bulan, omzet sebelum dan sesudah dengan desa pembanding.",
+    "en": "Firms using electric equipment, kWh per firm per month, turnover before and after against a comparison village.",
+    "zh": "使用电动设备的经营户数、每户每月用电量、与对照村相比的前后营业额。"
+   },
+   "sumber": [
+    {
+     "nama": "Kassem, tesis LSE, jaringan listrik dan industri di Jawa",
+     "url": "https://researchonline.lse.ac.uk/id/eprint/134743",
+     "tanggal": "2018"
+    },
+    {
+     "nama": "Burlig dan Preonas, Energy Institute at Haas, listrik desa India",
+     "url": "https://haas.berkeley.edu/energy-institute/research/abstracts/wp-268/",
+     "tanggal": "2021"
+    },
+    {
+     "nama": "EPIC Universitas Chicago, Lee, Miguel, Wolfram, uji acak jaringan listrik di Kenya",
+     "url": "https://epic.uchicago.edu/research/experimental-evidence-on-the-economics-of-rural-electrification/",
+     "tanggal": "2020-04"
+    }
+   ]
+  },
+  {
+   "k": "air-bersih",
+   "ikon": "air-energi",
+   "judul": {
+    "id": "Air bersih",
+    "en": "Clean water",
+    "zh": "清洁用水"
+   },
+   "rantai": [
+    {
+     "id": "Panel surya menggerakkan pompa",
+     "en": "Solar panels drive a pump",
+     "zh": "太阳能板驱动水泵"
+    },
+    {
+     "id": "Air naik ke bak dekat rumah",
+     "en": "Water reaches a tank near homes",
+     "zh": "水送到住家附近的水池"
+    },
+    {
+     "id": "Waktu mengangkut dan biaya air turun",
+     "en": "Less hauling time and water cost",
+     "zh": "挑水时间和水费减少"
+    }
+   ],
+   "bukti": {
+    "id": "Di Giriharjo, Gunungkidul, pompa surya melayani sekitar 160 keluarga. Warga yang tadinya memikul air sekitar 2 km atau membeli tangki membayar Rp7.500 per meter kubik, kira-kira sepertiga biaya air sebelumnya. Ini satu kasus yang dilaporkan media, tanpa desa pembanding.",
+    "en": "In Giriharjo, Gunungkidul, a solar pump served about 160 families. People who had carried water some 2 km or bought tankers pay Rp7,500 per cubic metre, roughly a third of their earlier water cost. This is one media-reported case with no comparison village.",
+    "zh": "在日惹Gunungkidul的Giriharjo，太阳能水泵服务约160户。原先挑水约2公里或购买水车的居民现在每立方米付7500印尼盾，约为过去水费的三分之一。这是媒体报道的单一案例，没有对照村。"
+   },
+   "kuat": "lemah",
+   "syarat": {
+    "id": "Gagal bila sumber air kering saat kemarau, debit pompa terlalu kecil, air tidak diuji mutunya, atau tidak ada iuran dan teknisi untuk perbaikan.",
+    "en": "It fails if the source dries in the dry season, pump output is too small, water quality is untested, or there are no fees and technicians for repairs.",
+    "zh": "如果水源旱季干涸、水泵流量太小、水质未检测，或没有水费和技术员维修，就会失败。"
+   },
+   "ukur": {
+    "id": "Liter per orang per hari, menit mengambil air, hasil uji air, hari pompa mati per tahun.",
+    "en": "Litres per person per day, minutes to fetch water, water test results, pump downtime days per year.",
+    "zh": "人均每日用水升数、取水分钟数、水质检测结果、每年停泵天数。"
+   },
+   "sumber": [
+    {
+     "nama": "Mongabay, pompa air surya di Giriharjo, Gunungkidul",
+     "url": "https://mongabay.co.id/2016/11/27/warga-desa-ini-pompa-air-pakai-energi-surya/amp/",
+     "tanggal": "2016-11-27"
+    }
+   ]
+  },
+  {
+   "k": "es-ikan",
+   "ikon": "kapal",
+   "judul": {
+    "id": "Es ikan dan pangan",
+    "en": "Ice for fish and food",
+    "zh": "鱼品用冰与食物保鲜"
+   },
+   "rantai": [
+    {
+     "id": "Surya menjalankan mesin es atau pendingin",
+     "en": "Solar runs an ice maker or cold store",
+     "zh": "太阳能驱动制冰机或冷库"
+    },
+    {
+     "id": "Es tersedia dekat tempat pendaratan",
+     "en": "Ice is available near the landing site",
+     "zh": "上岸点附近有冰"
+    },
+    {
+     "id": "Ikan busuk berkurang",
+     "en": "Less fish spoils",
+     "zh": "腐坏的鱼减少"
+    },
+    {
+     "id": "Harga jual dan penghasilan nelayan terjaga",
+     "en": "Fishers keep price and income",
+     "zh": "渔民保住价格和收入"
+    }
+   ],
+   "bukti": {
+    "id": "GIZ dan ESDM menguji mesin es surya di dekat Kupang dan Pulau Seram. Unit di Kawa, Seram Barat, dirancang menghasilkan 1 ton es per hari dengan penyimpanan 5 ton, sedangkan pemasok es andal terdekat ada di Masohi yang jauh. Kenaikan pendapatan nelayan disebut sebagai tujuan; angkanya belum diterbitkan di lembar fakta itu.",
+    "en": "GIZ and the energy ministry tested solar ice makers near Kupang and on Seram. The Kawa unit in West Seram is designed for 1 tonne of ice a day with 5 tonnes of storage, while the nearest reliable cold chain is in distant Masohi. Higher fisher income is stated as the aim; the factsheet publishes no figure.",
+    "zh": "GIZ与印尼能源部在古邦附近和塞兰岛测试太阳能制冰机。西塞兰Kawa村的机组设计日产冰1吨、储冰5吨，而最近的可靠冷链在较远的Masohi。资料称目标是提高渔民收入，但未公布数字。"
+   },
+   "kuat": "lemah",
+   "syarat": {
+    "id": "Tidak jalan bila hasil tangkapan musiman tidak cukup membayar perawatan, produksi turun saat mendung lama, atau tidak ada pengelola dan pembeli.",
+    "en": "It stalls when seasonal catch cannot pay upkeep, output drops in long cloudy spells, or there is no operator and no buyer.",
+    "zh": "如果季节性渔获不足以支付维护费、长时间阴天产量下降，或没有运营者和买家，就难以持续。"
+   },
+   "ukur": {
+    "id": "Kilogram es terjual per hari, persen ikan rusak, harga jual di tingkat nelayan, hari mesin berhenti.",
+    "en": "Kilograms of ice sold per day, share of fish spoiled, price received by fishers, days stopped.",
+    "zh": "每日售冰公斤数、鱼品腐损比例、渔民售价、停机天数。"
+   },
+   "sumber": [
+    {
+     "nama": "GIZ dan ESDM, lembar fakta mesin es surya",
+     "url": "https://www.giz.de/sites/default/files/media/els-document/2026-04/factsheet-solar-ice-maker-kawa-ind.pdf",
+     "tanggal": "2024"
+    }
+   ]
+  },
+  {
+   "k": "internet-layanan",
+   "ikon": "ponsel",
+   "judul": {
+    "id": "Internet dan layanan publik",
+    "en": "Internet and public services",
+    "zh": "互联网与公共服务"
+   },
+   "rantai": [
+    {
+     "id": "Menara seluler memakai panel surya dan baterai",
+     "en": "Mobile towers run on solar and batteries",
+     "zh": "基站使用太阳能和电池"
+    },
+    {
+     "id": "Sinyal sampai ke desa tanpa jaringan listrik",
+     "en": "Signal reaches villages off the grid",
+     "zh": "信号覆盖无电网村庄"
+    },
+    {
+     "id": "Warga bisa berkomunikasi dan mengakses layanan",
+     "en": "People can communicate and reach services",
+     "zh": "居民可以通信并获得服务"
+    }
+   ],
+   "bukti": {
+    "id": "Di Desa Jember, Distrik Towe, Papua, yang hanya dapat dicapai dengan helikopter atau berjalan kaki, menara 4G menyala sejak April 2022 memakai panel surya dan tujuh baterai dengan cadangan 2 sampai 3 hari. Laporan ini membuktikan sinyal ada; dampaknya pada sekolah, kesehatan, atau penghasilan belum diukur.",
+    "en": "In Jember village, Towe district, Papua, reachable only by helicopter or on foot, a 4G tower has run since April 2022 on solar panels and seven batteries with 2 to 3 days of reserve. The report shows signal exists; effects on schooling, health or income were not measured.",
+    "zh": "巴布亚Towe区的Jember村只能乘直升机或步行抵达，4G基站自2022年4月起靠太阳能板和七组电池运行，备电2至3天。报道只证明有了信号，对教育、健康或收入的影响尚未测量。"
+   },
+   "kuat": "lemah",
+   "syarat": {
+    "id": "Sinyal tidak berguna bila warga tidak punya ponsel atau cara mengisinya, paket data mahal, atau menara mati karena baterai tidak diganti.",
+    "en": "Signal is of little use without phones or a way to charge them, if data is costly, or if the tower dies because batteries are not replaced.",
+    "zh": "如果居民没有手机或无法充电、流量费昂贵，或电池不更换导致基站停运，信号就用处不大。"
+   },
+   "ukur": {
+    "id": "Persen hari menara hidup, jumlah pengguna aktif, layanan daring yang benar-benar dipakai puskesmas dan sekolah.",
+    "en": "Share of days the tower is up, active users, online services clinics and schools actually use.",
+    "zh": "基站正常运行天数比例、活跃用户数、诊所和学校实际使用的在线服务。"
+   },
+   "sumber": [
+    {
+     "nama": "detikInet, BTS bertenaga surya di Towe, Papua",
+     "url": "https://inet.detik.com/telecommunication/d-6044743/tes-video-call-pedalaman-papua-jakarta-pakai-sinyal-4g-lancar-jaya",
+     "tanggal": "2022-04-21"
+    }
+   ]
+  },
+  {
+   "k": "tahan-bencana",
+   "ikon": "baterai",
+   "judul": {
+    "id": "Listrik saat bencana",
+    "en": "Power during disasters",
+    "zh": "灾时用电"
+   },
+   "rantai": [
+    {
+     "id": "Panel dan baterai yang bisa dipindah",
+     "en": "Movable panels and batteries",
+     "zh": "可移动的光伏和电池"
+    },
+    {
+     "id": "Posko tetap punya listrik saat jaringan rusak",
+     "en": "Shelters keep power when the grid is down",
+     "zh": "电网损坏时安置点仍有电"
+    },
+    {
+     "id": "Dapur umum, pendingin, dan penerangan jalan terus",
+     "en": "Kitchens, freezers and lights keep working",
+     "zh": "公共厨房、冷柜和照明持续运行"
+    }
+   ],
+   "bukti": {
+    "id": "Sesudah gempa Cianjur 2022, Kementerian Sosial memasang 15 panel surya di 5 posko pengungsian saat jaringan listrik masih rusak, untuk dapur umum, pendingin makanan, dan kegiatan malam. Di posko dataran tinggi Cariu yang hampir tiap hari hujan, hasilnya belum optimal.",
+    "en": "After the 2022 Cianjur earthquake, the Social Affairs Ministry installed 15 solar panels at 5 evacuation posts while the grid was still damaged, for community kitchens, a freezer and evening activities. At the rainy highland post in Cariu output was weak.",
+    "zh": "2022年展玉地震后，电网尚未修复时，社会部在5个安置点安装了15块太阳能板，供公共厨房、冷柜和夜间活动使用。在几乎天天下雨的高地Cariu安置点，发电效果不理想。"
+   },
+   "kuat": "lemah",
+   "syarat": {
+    "id": "Perlu perangkat siap sebelum bencana, orang yang bisa memasang dengan aman, dan cadangan lain saat hujan. Panel atap yang tersambung jaringan tanpa baterai ikut mati saat jaringan padam.",
+    "en": "Kits must be ready beforehand, installed safely by trained people, with another backup for rainy days. Grid-tied rooftop panels without batteries shut down with the grid.",
+    "zh": "设备需在灾前备好，由受过培训的人员安全安装，雨天还需其他备用电源。无电池的并网屋顶光伏会随电网一起停电。"
+   },
+   "ukur": {
+    "id": "Jam dari bencana sampai posko punya listrik, jam menyala per hari, fasilitas yang punya cadangan teruji.",
+    "en": "Hours from disaster to powered shelter, hours of supply per day, facilities with tested backup.",
+    "zh": "从灾害发生到安置点通电的小时数、每日供电时长、备用电源经过测试的设施数。"
+   },
+   "sumber": [
+    {
+     "nama": "Suara Surabaya, panel surya untuk pengungsi Cianjur",
+     "url": "https://www.suarasurabaya.net/kelanakota/2022/kemensos-siapkan-panel-surya-pasok-listrik-bagi-pengungsi-di-cianjur/",
+     "tanggal": "2022-12-07"
+    }
+   ]
+  },
+  {
+   "k": "rasa-aman",
+   "ikon": "perisai",
+   "judul": {
+    "id": "Jalan terang dan rasa aman",
+    "en": "Lit streets and safety",
+    "zh": "路灯与安全感"
+   },
+   "rantai": [
+    {
+     "id": "Lampu jalan tenaga surya dipasang",
+     "en": "Solar street lights are installed",
+     "zh": "安装太阳能路灯"
+    },
+    {
+     "id": "Jalan dan ruang bersama terang di malam hari",
+     "en": "Streets and shared space are lit at night",
+     "zh": "夜间道路和公共空间明亮"
+    },
+    {
+     "id": "Warga lebih berani beraktivitas",
+     "en": "People are more willing to go out",
+     "zh": "居民更愿意外出活动"
+    },
+    {
+     "id": "Kejahatan luar ruang bisa turun",
+     "en": "Outdoor crime may fall",
+     "zh": "户外犯罪可能减少"
+    }
+   ],
+   "bukti": {
+    "id": "Uji acak di perumahan publik New York (39 kompleks diberi menara lampu tambahan, 38 pembanding): laporan tindak pidana indeks, kejahatan berat, dan penyerangan di luar ruang pada malam hari turun; pelanggaran ringan tidak berubah nyata. Uji itu tidak menguji lampu surya. Di Cianjur, ESDM menyerahkan 500 PJU surya; dampak keamanannya tidak diukur.",
+    "en": "A randomized trial in New York public housing (39 developments got extra light towers, 38 did not): night-time outdoor index crime, felony and assault complaints fell; misdemeanours showed no clear change. It did not test solar lights. In Cianjur 500 solar street lights were handed over; safety effects were not measured.",
+    "zh": "纽约公共住房的随机试验（39个小区增设灯塔，38个作对照）：夜间户外严重犯罪、重罪和袭击类报案减少，轻罪无明显变化。该试验并未检验太阳能灯。展玉移交了500盏太阳能路灯，安全效果未测量。"
+   },
+   "kuat": "sedang",
+   "syarat": {
+    "id": "Lampu mati karena baterai habis atau dicuri menghapus manfaatnya. Hasil kota Amerika belum tentu sama di desa Indonesia.",
+    "en": "Dead or stolen batteries erase the benefit. A US city result may not carry over to Indonesian villages.",
+    "zh": "电池耗尽或被盗会使收益消失。美国城市的结果未必适用于印尼农村。"
+   },
+   "ukur": {
+    "id": "Lampu yang menyala pukul 03.00, laporan kejahatan malam, survei rasa aman perempuan.",
+    "en": "Lamps still lit at 3 a.m., night-time crime reports, surveys of how safe women feel.",
+    "zh": "凌晨3点仍亮的路灯数、夜间犯罪报案、女性安全感调查。"
+   },
+   "sumber": [
+    {
+     "nama": "CrimeSolutions, Departemen Kehakiman AS, uji acak lampu jalan New York",
+     "url": "https://crimesolutions.ojp.gov/ratedprograms/630",
+     "tanggal": "2018-12-17"
+    },
+    {
+     "nama": "ESDM, 500 PJU tenaga surya di Cianjur",
+     "url": "https://esdm.go.id/id/media-center/arsip-berita/500-pju-ts-hadir-di-cianjur-ekonomi-desa-tambah-makmur",
+     "tanggal": "2022-07-06"
+    }
+   ]
+  }
+ ],
+ "deret": [
+  {
+   "k": "akses-listrik",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Akses listrik Indonesia naik dari 86% ke hampir 100%",
+    "en": "Indonesia's electricity access rose from 86% to nearly 100%",
+    "zh": "印尼通电率从86%升至接近100%"
+   },
+   "satuan": {
+    "id": "persen penduduk",
+    "en": "percent of population",
+    "zh": "人口百分比"
+   },
+   "x": [
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020",
+    "2024"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     },
+     "y": [
+      86.3,
+      84.8,
+      94.2,
+      97.5,
+      97,
+      99.9
+     ]
+    },
+    {
+     "nama": {
+      "id": "Dunia",
+      "en": "World",
+      "zh": "全球"
+     },
+     "y": [
+      78.2,
+      80.7,
+      83.5,
+      86.9,
+      90.4,
+      91.9
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Sambungan sudah hampir merata; yang tersisa soal keandalan, daya, dan pelosok.",
+    "en": "Connections are nearly universal; what remains is reliability, capacity and remote areas.",
+    "zh": "接入已近普及，剩下的是可靠性、容量和偏远地区问题。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank, akses listrik (EG.ELC.ACCS.ZS)",
+     "url": "https://api.worldbank.org/v2/country/IDN;WLD/indicator/EG.ELC.ACCS.ZS?format=json&per_page=100&date=2000:2024",
+     "tanggal": "2026-12-16"
+    }
+   ]
+  },
+  {
+   "k": "memasak-bersih-akses",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Akses memasak bersih Indonesia naik dari 6% ke 90%",
+    "en": "Indonesia's clean cooking access rose from 6% to 90%",
+    "zh": "印尼清洁炊事普及率从6%升至90%"
+   },
+   "satuan": {
+    "id": "persen penduduk",
+    "en": "percent of population",
+    "zh": "人口百分比"
+   },
+   "x": [
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020",
+    "2024"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Indonesia",
+      "en": "Indonesia",
+      "zh": "印度尼西亚"
+     },
+     "y": [
+      6,
+      13,
+      42,
+      69,
+      84,
+      90
+     ]
+    },
+    {
+     "nama": {
+      "id": "Dunia",
+      "en": "World",
+      "zh": "全球"
+     },
+     "y": [
+      47.8,
+      52.1,
+      56.7,
+      63.9,
+      71.3,
+      75.4
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Lompatan 2005 sampai 2015 bertepatan dengan peralihan minyak tanah ke LPG, bahan bakar fosil; sekitar 1 dari 10 penduduk belum punya akses bersih.",
+    "en": "The 2005 to 2015 jump coincides with the switch from kerosene to LPG, a fossil fuel; about 1 in 10 people still lack clean access.",
+    "zh": "2005至2015年的跃升正值煤油改液化气（化石燃料）时期，仍有约十分之一人口没有清洁炊事条件。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank, akses memasak bersih (EG.CFT.ACCS.ZS)",
+     "url": "https://api.worldbank.org/v2/country/IDN;WLD/indicator/EG.CFT.ACCS.ZS?format=json&per_page=100&date=2000:2024",
+     "tanggal": "2026-12-16"
+    },
+    {
+     "nama": "Imelda, kertas kerja UC3M, program minyak tanah ke LPG",
+     "url": "https://econpapers.repec.org/RePEc:cte:werepe:27982",
+     "tanggal": "2019-01-14"
+    }
+   ]
+  },
+  {
+   "k": "ipm-listrik",
+   "bentuk": "batang",
+   "judul": {
+    "id": "IPM tinggi beriring dengan pemakaian listrik tinggi, 2023",
+    "en": "Higher development index goes with higher electricity use, 2023",
+    "zh": "人类发展指数高的国家用电也多（2023年）"
+   },
+   "satuan": {
+    "id": "IPM (0 sampai 1)",
+    "en": "HDI (0 to 1)",
+    "zh": "人类发展指数（0至1）"
+   },
+   "x": [
+    {
+     "id": "Niger 62 kWh",
+     "en": "Niger 62 kWh",
+     "zh": "尼日尔 62 kWh"
+    },
+    {
+     "id": "Nigeria 144 kWh",
+     "en": "Nigeria 144 kWh",
+     "zh": "尼日利亚 144 kWh"
+    },
+    {
+     "id": "Indonesia 1.481 kWh",
+     "en": "Indonesia 1,481 kWh",
+     "zh": "印尼 1481 kWh"
+    },
+    {
+     "id": "Vietnam 2.550 kWh",
+     "en": "Vietnam 2,550 kWh",
+     "zh": "越南 2550 kWh"
+    },
+    {
+     "id": "Malaysia 5.316 kWh",
+     "en": "Malaysia 5,316 kWh",
+     "zh": "马来西亚 5316 kWh"
+    },
+    {
+     "id": "Jepang 7.672 kWh",
+     "en": "Japan 7,672 kWh",
+     "zh": "日本 7672 kWh"
+    },
+    {
+     "id": "AS 12.711 kWh",
+     "en": "US 12,711 kWh",
+     "zh": "美国 12711 kWh"
+    },
+    {
+     "id": "Norwegia 23.520 kWh",
+     "en": "Norway 23,520 kWh",
+     "zh": "挪威 23520 kWh"
+    }
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "IPM",
+      "en": "HDI",
+      "zh": "人类发展指数"
+     },
+     "y": [
+      0.458,
+      0.562,
+      0.75,
+      0.761,
+      0.814,
+      0.928,
+      0.937,
+      0.971
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Ini korelasi delapan negara terpilih, bukan bukti sebab-akibat; di atas sekitar 7.000 kWh per orang IPM hanya bertambah sedikit.",
+    "en": "A correlation across eight chosen countries, not proof of cause; above about 7,000 kWh per person the index adds little.",
+    "zh": "这是八个选定国家的相关性，不能证明因果；人均超过约7000千瓦时后指数增加很少。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Indeks Pembangunan Manusia (UNDP)",
+     "url": "https://ourworldindata.org/grapher/human-development-index",
+     "tanggal": "2025"
+    },
+    {
+     "nama": "World Bank, pemakaian listrik per orang (EG.USE.ELEC.KH.PC)",
+     "url": "https://api.worldbank.org/v2/country/NER;NGA;IDN;VNM;MYS;JPN;USA;NOR/indicator/EG.USE.ELEC.KH.PC?format=json&per_page=200&date=2023",
+     "tanggal": "2023"
+    }
+   ]
+  },
+  {
+   "k": "mati-polusi-udara",
+   "bentuk": "batang",
+   "judul": {
+    "id": "Kematian akibat polusi udara per 100.000 orang, 2019",
+    "en": "Deaths from air pollution per 100,000 people, 2019",
+    "zh": "每10万人空气污染死亡数（2019年）"
+   },
+   "satuan": {
+    "id": "per 100.000 (disesuaikan umur)",
+    "en": "per 100,000 (age-standardized)",
+    "zh": "每10万人（年龄标准化）"
+   },
+   "x": [
+    {
+     "id": "Jepang",
+     "en": "Japan",
+     "zh": "日本"
+    },
+    {
+     "id": "Thailand",
+     "en": "Thailand",
+     "zh": "泰国"
+    },
+    {
+     "id": "Malaysia",
+     "en": "Malaysia",
+     "zh": "马来西亚"
+    },
+    {
+     "id": "Indonesia",
+     "en": "Indonesia",
+     "zh": "印尼"
+    },
+    {
+     "id": "Vietnam",
+     "en": "Viet Nam",
+     "zh": "越南"
+    },
+    {
+     "id": "Dunia",
+     "en": "World",
+     "zh": "全球"
+    },
+    {
+     "id": "India",
+     "en": "India",
+     "zh": "印度"
+    },
+    {
+     "id": "Filipina",
+     "en": "Philippines",
+     "zh": "菲律宾"
+    }
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Rumah dan luar ruang",
+      "en": "Household and ambient",
+      "zh": "室内与室外"
+     },
+     "y": [
+      11.8,
+      46.5,
+      76.5,
+      96.1,
+      102.8,
+      104.3,
+      139.3,
+      202.8
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Indonesia sekitar delapan kali Jepang; angka ini mencakup asap dapur dan udara luar, dari semua sumber.",
+    "en": "Indonesia is about eight times Japan; the figure covers kitchen smoke and outdoor air from all sources.",
+    "zh": "印尼约为日本的八倍；该数字包括厨房烟雾和室外空气中各类来源。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank, kematian akibat polusi udara (SH.STA.AIRP.P5, data WHO)",
+     "url": "https://api.worldbank.org/v2/country/IDN;WLD;IND;VNM;MYS;JPN;THA;PHL/indicator/SH.STA.AIRP.P5?format=json&mrnev=1",
+     "tanggal": "2019"
+    }
+   ]
+  }
+ ],
+ "cerita": [
+  {
+   "k": "pompa-surya-giriharjo",
+   "judul": {
+    "id": "Pompa surya di perbukitan Gunungkidul",
+    "en": "Solar pumping in the Gunungkidul hills",
+    "zh": "日惹山区的太阳能提水"
+   },
+   "isi": {
+    "id": "Dukuh Banyumeneng, Desa Giriharjo, berada di perbukitan tanpa sumur. Warga memikul air sekitar 2 km atau membeli tangki Rp120.000 yang habis dalam sekitar 20 hari. Pompa tenaga surya lalu melayani sekitar 160 keluarga dengan tarif Rp7.500 per meter kubik; keluarga yang memakai 5 meter kubik membayar sekitar Rp37.500 sebulan. Laporan yang sama mencatat proyek air surya sering gagal di tempat lain, dan di sini hasilnya bergantung pada kerja sama warga dan perangkat desa.",
+    "en": "Banyumeneng hamlet in Giriharjo village sits on hills with no wells. Residents carried water about 2 km or bought a Rp120,000 tanker that lasted around 20 days. A solar pump then served about 160 families at Rp7,500 per cubic metre; a family using 5 cubic metres pays about Rp37,500 a month. The same report notes such projects often fail elsewhere, and here success depended on residents and village officials working together.",
+    "zh": "Giriharjo村的Banyumeneng自然村位于没有水井的丘陵。村民挑水约2公里，或花12万印尼盾买一车水，约用20天。后来太阳能水泵服务约160户，每立方米7500印尼盾，用5立方米的家庭每月约付3.75万盾。同一报道指出，此类项目在别处常常失败，这里的成功依靠村民与村干部合作。"
+   },
+   "sumber": [
+    {
+     "nama": "Mongabay, pompa air surya di Giriharjo, Gunungkidul",
+     "url": "https://mongabay.co.id/2016/11/27/warga-desa-ini-pompa-air-pakai-energi-surya/amp/",
+     "tanggal": "2016-11-27"
+    }
+   ],
+   "href": "/desa-energi"
+  },
+  {
+   "k": "plts-desa-terpencil",
+   "judul": {
+    "id": "PLTS desa terpencil, operatornya hampir separuh perempuan",
+    "en": "Remote village solar, nearly half the operators women",
+    "zh": "偏远村庄光伏，运维员近半为女性"
+   },
+   "isi": {
+    "id": "PBB melaporkan pada Juni 2026 bahwa UNDP membantu memasang 1,1 MW jaringan mikro surya di 22 desa terpencil Indonesia. Listriknya melayani lebih dari 3.400 rumah tangga dan fasilitas umum, biaya energi turun sampai 40%, dan emisi diperkirakan berkurang sekitar 1.800 ton per tahun. Operator setempat, hampir separuhnya perempuan, dilatih mengelola dan merawat sistem. Laporan itu tidak mengukur dampak pada sekolah atau kesehatan.",
+    "en": "The UN reported in June 2026 that UNDP helped install 1.1 MW of solar mini-grids in 22 remote Indonesian villages. They serve more than 3,400 households and public facilities, cut energy costs by up to 40% and avoid an estimated 1,800 tonnes of emissions a year. Local operators, nearly half of them women, were trained to run and maintain them. The report does not measure effects on schooling or health.",
+    "zh": "联合国2026年6月报道，开发计划署协助在印尼22个偏远村庄安装了1.1兆瓦太阳能微电网，为3400多户家庭和公共设施供电，能源成本最多降低40%，预计每年减排约1800吨。当地运维员近一半是女性，受训管理和维护系统。报道未测量对教育或健康的影响。"
+   },
+   "sumber": [
+    {
+     "nama": "UN News, PLTS desa dukungan UNDP",
+     "url": "https://news.un.org/en/story/2026/06/1167784",
+     "tanggal": "2026-06-22"
+    }
+   ],
+   "href": "/desa-energi"
+  },
+  {
+   "k": "pulau-panjang-batam",
+   "judul": {
+    "id": "Pulau Panjang: dari listrik malam ke 24 jam",
+    "en": "Pulau Panjang: from evening power to 24 hours",
+    "zh": "Pulau Panjang：从仅晚间供电到全天供电"
+   },
+   "isi": {
+    "id": "Sebelum PLTS, sekitar 192 rumah di Pulau Panjang, Batam, hanya mendapat listrik genset pukul 18.00 sampai 22.00. Sejak PLTS PLN beroperasi, listrik menyala 24 jam sehingga kulkas, kipas, dan mesin cuci bisa dipakai. Iurannya sekitar Rp20.000 per minggu, dibanding sekitar Rp7.000 per hari untuk genset, dan empat warga dikontrak merawat panel. Panel perlu dibersihkan kira-kira tiap tiga bulan.",
+    "en": "Before the solar plant, about 192 homes on Pulau Panjang, Batam, had generator power only from 6 to 10 p.m. With PLN's solar system power runs 24 hours, so fridges, fans and washing machines work. Households pay about Rp20,000 a week, against about Rp7,000 a day for the generator, and four residents are contracted to maintain the panels, which need cleaning about every three months.",
+    "zh": "光伏投运前，巴淡Pulau Panjang约192户只有18时至22时由柴油发电机供电。PLN光伏系统运行后全天供电，可使用冰箱、风扇和洗衣机。每户每周约付2万印尼盾，而过去发电机每天约7000盾；四名村民受聘维护，面板约每三个月清洁一次。"
+   },
+   "sumber": [
+    {
+     "nama": "Mongabay, PLTS pulau kecil di Batam",
+     "url": "https://mongabay.co.id/2024/11/14/kemandirian-energi-pulau-pulau-kecil-di-batam-berkat-listrik-surya-24-jam/amp/",
+     "tanggal": "2024-11-14"
+    }
+   ],
+   "href": "/akses-energi"
+  },
+  {
+   "k": "mikrohidro-cinta-mekar",
+   "judul": {
+    "id": "Cinta Mekar: hasil listrik kembali ke desa",
+    "en": "Cinta Mekar: power revenue returns to the village",
+    "zh": "Cinta Mekar：售电收入回到村里"
+   },
+   "isi": {
+    "id": "PLTMH 120 kW di Cinta Mekar, Subang, diresmikan 2004 dan dikelola bersama koperasi warga. Listriknya dijual ke PLN; pada 2009 pendapatannya sekitar Rp25 juta sebulan dengan laba bersih sekitar Rp10 juta. Bagian desa dipakai untuk pendidikan, beasiswa, kesehatan, dan prasarana, serta sambungan gratis atau potongan bagi rumah yang tidak mampu. Angkanya dari 2009; kondisi sekarang perlu dicek.",
+    "en": "The 120 kW micro-hydro plant at Cinta Mekar, Subang, opened in 2004 and is run with a residents' cooperative. Power is sold to PLN; by 2009 revenue was about Rp25 million a month with about Rp10 million net. The village share funds education, scholarships, health and infrastructure, plus free or discounted connections for poorer homes. These are 2009 figures; current status needs checking.",
+    "zh": "苏邦Cinta Mekar的120千瓦微水电站2004年启用，由村民合作社参与管理。电力售给PLN，2009年月收入约2500万印尼盾，净利约1000万盾。村方份额用于教育、奖学金、卫生和基础设施，并为困难家庭提供免费或优惠接电。数据为2009年，现状需核实。"
+   },
+   "sumber": [
+    {
+     "nama": "WWF Indonesia, PLTMH Cinta Mekar",
+     "url": "https://wwf.id/en/blog/cinta-mekar-adopts-community-based-microhydro-power-plant-management-system",
+     "tanggal": "2009-07-29"
+    }
+   ],
+   "href": "/desa-energi"
+  }
+ ],
+ "batas": [
+  {
+   "k": "listrik-saja-tidak-cukup",
+   "judul": {
+    "id": "Listrik saja tidak cukup",
+    "en": "Electricity alone is not enough",
+    "zh": "仅有电力是不够的"
+   },
+   "isi": {
+    "id": "Penelitian acak dan kuasi-acak menemukan dampak yang kecil di sejumlah tempat: di Kenya tidak ada dampak berarti pada jangka menengah, di India dampak ekonomi desa kecil hampir tidak ada setelah 3 sampai 5 tahun. Manfaat lebih mungkin muncul bila listrik disertai alat produktif, pembiayaan, pasar, sekolah, dan layanan kesehatan.",
+    "en": "Randomized and quasi-experimental studies found small effects in several places: in Kenya no meaningful medium-run effect, in India little economic effect in small villages after 3 to 5 years. Benefits are more likely when power comes with productive equipment, finance, markets, schools and health services.",
+    "zh": "随机和准实验研究在一些地方发现影响很小：肯尼亚中期无明显影响，印度小村庄3至5年后经济效果甚微。当电力配合生产设备、融资、市场、学校和卫生服务时，收益更可能出现。"
+   },
+   "sumber": [
+    {
+     "nama": "EPIC Universitas Chicago, Lee, Miguel, Wolfram, uji acak jaringan listrik di Kenya",
+     "url": "https://epic.uchicago.edu/research/experimental-evidence-on-the-economics-of-rural-electrification/",
+     "tanggal": "2020-04"
+    },
+    {
+     "nama": "Burlig dan Preonas, Energy Institute at Haas, listrik desa India",
+     "url": "https://haas.berkeley.edu/energy-institute/research/abstracts/wp-268/",
+     "tanggal": "2021"
+    }
+   ],
+   "href": "/akses-energi"
+  },
+  {
+   "k": "sistem-bisa-mati",
+   "judul": {
+    "id": "Sistem yang tidak dirawat mati",
+    "en": "Unmaintained systems die",
+    "zh": "无人维护的系统会停摆"
+   },
+   "isi": {
+    "id": "Di Desa Parang, Karimunjawa, PLTS 75 kWp bantuan pemerintah hampir seluruhnya tidak berfungsi karena baterai rusak sejak 2019 dan desa kembali ke genset. Di Kepulauan Sembilan, Sinjai, PLTS 100 kWp berhenti sejak 2018; perbaikannya ratusan juta rupiah dan tanggung jawabnya tidak jelas. Iuran, teknisi setempat, dan dana ganti baterai harus ada sejak awal. Pekerjaan bertegangan dilakukan orang bersertifikat.",
+    "en": "In Parang village, Karimunjawa, a government-donated 75 kWp solar plant was almost entirely out of service from battery damage dating to 2019, and the village fell back on diesel. In the Sembilan Islands, Sinjai, a 100 kWp plant stopped in 2018; repairs run to hundreds of millions of rupiah and responsibility is unclear. Fees, local technicians and battery replacement funds must be in place from the start. Live electrical work is for certified people.",
+    "zh": "Karimunjawa的Parang村，政府捐建的75千瓦峰值光伏因2019年起电池损坏几乎全部停用，村子重新依靠柴油机。Sinjai的九岛群岛，100千瓦峰值电站自2018年停运，维修费达数亿印尼盾，责任不清。收费、本地技术员和电池更换资金须从一开始落实。带电作业须由持证人员进行。"
+   },
+   "sumber": [
+    {
+     "nama": "detikJateng, PLTS Desa Parang, Karimunjawa",
+     "url": "https://www.detik.com/jateng/berita/d-5979817/miris-hampir-semua-plts-di-parang-karimunjawa-rusak-sejak-2019",
+     "tanggal": "2022-03-12"
+    },
+    {
+     "nama": "Mongabay, PLTS rusak di Kepulauan Sembilan, Sinjai",
+     "url": "https://mongabay.co.id/2020/10/16/rusak-dan-mangkraknya-pembangkit-surya-di-kepulauan-sembilan-sinjai-dimana-masalahnya/amp/",
+     "tanggal": "2020-10-16"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "bukti-belum-merata",
+   "judul": {
+    "id": "Banyak bukti belum khusus energi terbarukan",
+    "en": "Much evidence is not specific to renewables",
+    "zh": "许多证据并非专指可再生能源"
+   },
+   "isi": {
+    "id": "Sebagian besar penelitian kuat menguji akses listrik atau bahan bakar bersih, apa pun sumbernya. Lompatan memasak bersih Indonesia banyak datang dari LPG. Energi terbarukan memberi manfaat itu bila ia yang paling terjangkau dan andal di tempat tersebut; kelebihannya yang khas ada pada udara, biaya bahan bakar, dan pasokan setempat.",
+    "en": "Most of the stronger studies test access to electricity or clean fuel whatever the source. Much of Indonesia's clean cooking jump came from LPG. Renewable energy delivers those benefits where it is the most affordable and reliable option; its distinct advantages are air quality, fuel cost and local supply.",
+    "zh": "较扎实的研究大多检验用电或清洁燃料的可及性，不论来源。印尼清洁炊事的跃升很大程度来自液化气。当可再生能源在当地最实惠可靠时，它能带来这些收益；其独特优势在于空气质量、燃料成本和本地供应。"
+   },
+   "sumber": [
+    {
+     "nama": "EPIC Universitas Chicago, Lee, Miguel, Wolfram, uji acak jaringan listrik di Kenya",
+     "url": "https://epic.uchicago.edu/research/experimental-evidence-on-the-economics-of-rural-electrification/",
+     "tanggal": "2020-04"
+    },
+    {
+     "nama": "Imelda, kertas kerja UC3M, program minyak tanah ke LPG",
+     "url": "https://econpapers.repec.org/RePEc:cte:werepe:27982",
+     "tanggal": "2019-01-14"
+    }
+   ],
+   "href": null
+  },
+  {
+   "k": "efek-samping",
+   "judul": {
+    "id": "Ada biaya dan efek samping",
+    "en": "There are costs and side effects",
+    "zh": "也有代价和副作用"
+   },
+   "isi": {
+    "id": "Baterai bekas dan panel rusak perlu dikumpulkan dan diolah. Biogas butuh pasokan kotoran dan balik modalnya lama tanpa subsidi. Lentera murah yang jarang penuh bisa memberi cahaya buruk. PLTA juga bisa berdampak: di Kerinci, Jambi, warga pada 2026 melaporkan sawah kekurangan air sejak uji turbin. Penyebabnya masih diperdebatkan karena hujan juga rendah.",
+    "en": "Used batteries and broken panels need collection and treatment. Biogas needs a steady manure supply and pays back slowly without subsidy. Cheap, poorly charged lanterns can give bad light. Hydropower can also do harm: in Kerinci, Jambi, residents in 2026 reported dry rice fields after turbine tests. The cause is disputed, as rainfall was also low.",
+    "zh": "废旧电池和损坏面板需回收处理。沼气需要稳定的粪便来源，无补贴时回本很慢。经常充不满的廉价灯笼照明很差。水电也可能带来损害：占碑葛林芝的居民2026年反映，水轮机试运行后稻田缺水。原因仍有争议，因为当时降雨也偏少。"
+   },
+   "sumber": [
+    {
+     "nama": "Bedi dkk., Energy Economics 68, biogas rumah tangga di Jawa Timur",
+     "url": "https://repub.eur.nl/pub/104217/Bedi-EE-68-Oct-2017-The-impact.pdf",
+     "tanggal": "2017-09-27"
+    },
+    {
+     "nama": "Furukawa, Journal of Development Studies, lampu surya di Uganda",
+     "url": "https://econpapers.repec.org/RePEc:taf:jdevst:v:50:y:2014:i:2:p:319-341",
+     "tanggal": "2014"
+    },
+    {
+     "nama": "Mongabay, PLTS rusak di Kepulauan Sembilan, Sinjai",
+     "url": "https://mongabay.co.id/2020/10/16/rusak-dan-mangkraknya-pembangkit-surya-di-kepulauan-sembilan-sinjai-dimana-masalahnya/amp/",
+     "tanggal": "2020-10-16"
+    },
+    {
+     "nama": "Mongabay, PLTA dan surutnya Danau Kerinci",
+     "url": "https://mongabay.co.id/2026/04/10/waswas-krisis-air-plta-picu-surutnya-danau-kerinci/amp/",
+     "tanggal": "2026-04-10"
+    }
+   ],
+   "href": null
+  }
+ ]
+}
