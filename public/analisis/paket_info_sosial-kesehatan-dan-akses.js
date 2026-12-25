@@ -120,7 +120,7 @@ export const hitung = {
   },
   "rk25-korban": (d) => {
     const b0 = d["informasi/rek-25-insiden.json"].baris;
-    const L = (r) => { const t = r.tanggal.slice(0, 4); return r.jenis_fasilitas === "jaringan" ? n(`Jaringan distribusi, Pesisir Barat (${t})`, `Distribution grid, Pesisir Barat (${t})`, `配电网，Pesisir Barat（${t}）`) : r.sumber_id === "antara23" ? n(`${r.fasilitas} (${t}, angka awal)`, `${r.fasilitas} (${t}, early count)`, `${r.fasilitas}（${t}，初步数字）`) : `${r.fasilitas} (${r.tanggal})`; };
+    const L = (r) => { const t = r.tanggal.slice(0, 4); return r.jenis_fasilitas === "jaringan" ? n(`Jaringan distribusi, Pesisir Barat (${t})`, `Distribution grid, Pesisir Barat (${t})`, `配电网，Pesisir Barat（${t}）`) : `${r.fasilitas} (${r.tanggal})`; };
     const x = b0.filter((r) => r.meninggal_pekerja !== null || r.meninggal_warga !== null);
     const b = turun(x.map((r) => ({ label: L(r), mati: (r.meninggal_pekerja ?? 0) + (r.meninggal_warga ?? 0), luka: r.terdampak_lain })), (r) => r.mati);
     return { baris: b, kolom: [{ k: "mati", judul: n("Meninggal", "Deaths", "死亡") }, { k: "luka", judul: n("Luka/dirawat", "Injured or hospitalised", "受伤或就医") }], ringkas: { nilai: b[0].mati, nama: b[0].label } };
@@ -151,7 +151,7 @@ export const hitung = {
   "rk33-dana": (d) => {
     const b0 = d["informasi/rek-33-hibah-luar-jaringan.json"].baris;
     const P = { Baik: n("baik", "good", "良好"), Cukup: n("cukup", "fair", "一般"), Buruk: n("buruk", "poor", "差") };
-    const b = turun(b0.map((r) => ({ label: n(`${r.hibah} (${P[r.prospek_2022].id})`, `${r.hibah} (${P[r.prospek_2022].en})`, `${r.hibah}（${P[r.prospek_2022].zh}）`), v: r.dana_et_usd })));
+    const b = turun(b0.map((r) => ({ label: n(`${r.hibah} (prospek ${P[r.prospek_2022].id})`, `${r.hibah} (rated ${P[r.prospek_2022].en})`, `${r.hibah}（前景${P[r.prospek_2022].zh}）`), v: r.dana_et_usd })));
     return { baris: b, kolom: [{ k: "v", judul: n("Dana cair, USD", "Disbursed, USD", "拨付美元") }], ringkas: { nilai: jumlah(b0.filter((r) => r.prospek_2022 === "Buruk"), (r) => r.dana_et_usd) } };
   },
 };

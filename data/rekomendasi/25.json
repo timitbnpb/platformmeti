@@ -2,7 +2,7 @@
  "no": 25,
  "nama": "insiden",
  "periode": "2021 sampai 2026",
- "catatan": "Daftar kurasi, tidak lengkap. Tanpa nama korban. Angka ITSS adalah angka awal.",
+ "catatan": "Daftar kurasi, tidak lengkap. Tanpa nama korban. Angka ITSS menurut pengelola kawasan per 2 Januari 2024.",
  "sumber": [
   {
    "id": "esdm21",
@@ -51,6 +51,13 @@
    "nama": "ANTARA: ledakan tungku smelter ITSS, kawasan IMIP",
    "url": "https://www.antaranews.com/berita/3887430/pengamat-tekankan-penerapan-standar-k3-soal-ledakan-smelter-morowali",
    "lisensi": "Hak cipta ANTARA; kutip fakta",
+   "tanggal_ambil": "2026-12-25"
+  },
+  {
+   "id": "bt24",
+   "nama": "Bloomberg Technoz: korban meninggal smelter ITSS menjadi 21 orang, keterangan IMIP (2 Jan 2024)",
+   "url": "https://www.bloombergtechnoz.com/detail-news/25434/bertambah-2-korban-meninggal-smelter-itss-jadi-21-orang",
+   "lisensi": "Hak cipta media; kutip fakta",
    "tanggal_ambil": "2026-12-25"
   },
   {
@@ -131,13 +138,13 @@
    "terdampak_lain": null
   },
   {
-   "sumber_id": "antara23",
+   "sumber_id": "bt24",
    "tanggal": "2023-12-24",
    "fasilitas": "Smelter PT ITSS, kawasan IMIP",
    "jenis_fasilitas": "smelter nikel",
-   "meninggal_pekerja": 13,
+   "meninggal_pekerja": 21,
    "meninggal_warga": null,
-   "terdampak_lain": 39
+   "terdampak_lain": null
   },
   {
    "sumber_id": "mong24",

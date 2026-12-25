@@ -120,7 +120,7 @@
   {
    "tahun": 2023,
    "jenis_baris": "keluaran",
-   "keluaran": "PLTMH",
+   "keluaran": "PLTMH",   "keterangan_kode": "tahun_jamak",
    "target": 1,
    "realisasi": 0,
    "satuan_keluaran": "unit",
@@ -129,7 +129,7 @@
   {
    "tahun": 2023,
    "jenis_baris": "keluaran",
-   "keluaran": "APDAL",
+   "keluaran": "APDAL",   "keterangan_kode": "belum_distribusi",
    "target": 8296,
    "realisasi": 0,
    "satuan_keluaran": "unit",

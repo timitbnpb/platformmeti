@@ -159,6 +159,7 @@ const pos = (d, periode, nama) => d[R9].baris.find((r) => r[0] === periode && (n
 const LEMBAR = { "Capital Cost": n("Biaya modal", "Capital cost", "投资成本"), "Fixed Cost": n("Biaya tetap", "Fixed cost", "固定成本"), "Variable Cost": n("Biaya variabel", "Variable cost", "可变成本"), "Operational Life": n("Umur operasi", "Operating life", "运行寿命"), "Capacity Factor": n("Faktor kapasitas", "Capacity factor", "容量因子"), "Demand Profile": n("Profil permintaan", "Demand profile", "需求曲线"), Demand: n("Permintaan", "Demand", "需求"), "Residual Capacity": n("Kapasitas tersisa", "Residual capacity", "存量装机"), "Electricity Production": n("Produksi listrik", "Electricity production", "发电量"), "Input Activity&Efficiency Ratio": n("Rasio masukan, efisiensi", "Input and efficiency ratios", "投入与效率系数"), "RE Potential": n("Potensi terbarukan", "Renewable potential", "可再生潜力"), "RE Realisation": n("Realisasi terbarukan", "Renewable realisation", "可再生利用现状") };
 const judulSistem = (s) => s.toLowerCase().replace(/(^|[\s-])\p{L}/gu, (c) => c.toUpperCase()).replace("Ntb", "NTB").replace("Ntt", "NTT");
 
+const SISTEM = { Jamali: n("Jamali", "Java-Madura-Bali", "爪哇、马都拉、巴厘"), Sumatera: n("Sumatera", "Sumatra", "苏门答腊"), "Sistem Kalimantan": n("Sistem Kalimantan", "Kalimantan system", "加里曼丹系统"), Sulbagut: n("Sulbagut", "North Sulawesi", "苏拉威西北部"), Sulbagsel: n("Sulbagsel", "South Sulawesi", "苏拉威西南部") };
 Object.assign(hitung, {
   "rk1-pembangkit": (d) => {
     const r = baris1(d, "pembangkit"), keluar = r.listrik, masuk = [[BBM.batubara, r.batubara], [BBM.gas, r.gas_bumi + r.lng], [BBM.air, r.plta], [BBM.terbarukanLain, r.ebt_lain], [BBM.bbm, r.bbm], [BBM.panas, r.panas_bumi], [BBM.angin, r.surya + r.angin]];
@@ -205,11 +206,11 @@ Object.assign(hitung, {
   "rk4-kapasitas-2060": (d) => {
     const baris = [["hidro", n("Air", "Hydro", "水电")], ["panas_bumi", n("Panas bumi", "Geothermal", "地热")], ["bioenergi", n("Bioenergi", "Bioenergy", "生物质")]].map(([k, label]) => ({ label, a: cari(d, "RUKN / Permen ESDM 10/2025", k, "kapasitas_terpasang", 2060), b: cari(d, "IEA Announced Pledges (net zero 2060)", k, "kapasitas_terpasang", 2060) }));
     const u = baris.at(-1);
-    return { baris, kepA: n("RUKN 2025", "RUKN 2025", "RUKN 2025"), kepB: n("IEA 2022", "IEA 2022", "IEA 2022"), ringkas: { nilai: Math.round((u.b - u.a) * 10) / 10, nama: u.label } };
+    return { baris, kepA: n("Permen ESDM 10/2025", "MEMR Reg. 10/2025", "能矿部2025年第10号条例"), kepB: n("IEA 2022", "IEA 2022", "IEA 2022"), ringkas: { nilai: Math.round((u.b - u.a) * 10) / 10, nama: u.label } };
   },
   "rk5-dataset": (d) => {
-    const baris = d[R5].lembar.map(([nama, jml, tek, awal, akhir]) => ({ label: LEMBAR[nama] ?? nama, baris: jml, teknologi: tek, awal, akhir }));
-    const kolom = [["baris", n("Jumlah baris", "Rows", "行数")], ["teknologi", n("Teknologi/pos", "Technologies or items", "技术或项目数")], ["awal", n("Tahun awal", "First year", "起始年")], ["akhir", n("Tahun akhir", "Last year", "结束年")]].map(([k, judul]) => ({ k, judul, d: 0 }));
+    const baris = d[R5].lembar.map(([nama, jml, tek, awal, akhir]) => ({ label: awal ? Object.fromEntries(Object.entries(LEMBAR[nama]).map(([b, s]) => [b, `${s}, ${awal}-${akhir}`])) : LEMBAR[nama], baris: jml, teknologi: tek }));
+    const kolom = [["baris", n("Jumlah baris", "Rows", "行数")], ["teknologi", n("Teknologi/pos", "Technologies or items", "技术或项目数")]].map(([k, judul]) => ({ k, judul, d: 0 }));
     return { baris: turun(baris, (r) => r.baris), kolom, ringkas: { nilai: jumlah(baris, (r) => r.baris) } };
   },
   "rk6-beban-minimum": (d) => {
@@ -224,13 +225,12 @@ Object.assign(hitung, {
     const v = (sistem, ukuran, skenario) => d[R6].baris.find((r) => r.sistem === sistem && r.ukuran === ukuran && r.skenario === skenario)?.nilai ?? null;
     const J = "Jawa-Bali + Sumatera", R = "RUPTL (Base) 2025", S = "SolarPlus 2025";
     const baris = [
-      [n("Kapasitas PLTS, GW", "Solar capacity, GW", "光伏装机 GW"), v(J, "kapasitas", R), v(J, "kapasitas", S)],
       [n("Pangsa surya di listrik, %", "Solar share of power, %", "光伏电量占比 %"), v(J, "pangsa_listrik", R), v(J, "pangsa_listrik", S)],
       [n("Kurtailmen surya Sumatera, %", "Sumatra solar curtailment, %", "苏门答腊弃光率 %"), null, v("Sumatera", "kurtailmen", S)],
       [n("Hemat biaya operasi, %", "Operating cost saving, %", "运行成本节省 %"), null, v(J, "penghematan_biaya_operasi", "SolarPlus lawan Base")],
       [n("Penurunan emisi CO2, %", "CO2 emission cut, %", "CO2减排 %"), null, v(J, "penurunan_emisi_co2", "SolarPlus lawan Base")],
     ].map(([label, rencana, plus]) => ({ label, plus, rencana }));
-    const kolom = [["plus", n("SolarPlus", "SolarPlus", "SolarPlus")], ["rencana", n("RUPTL (dasar)", "RUPTL base", "RUPTL基准")]].map(([k, judul]) => ({ k, judul, d: 1 }));
+    const kolom = [["plus", n("SolarPlus", "SolarPlus", "SolarPlus")], ["rencana", n("RUPTL (dasar)", "RUPTL base", "RUPTL基准")]].map(([k, judul]) => ({ k, judul, d: 1, mini: false }));
     return { baris, kolom, ringkas: { nilai: baris[0].plus } };
   },
   "rk9-pos": (d) => {
@@ -252,7 +252,7 @@ Object.assign(hitung, {
     return { baris: b, ringkas: { nilai: median(b.map((r) => r.v)) } };
   },
   "rk48-cadangan": (d) => {
-    const b = d[R48].baris.filter((r) => r.variabel === "cadangan daya 2034").map((r) => ({ label: r.sistem, a: r.pembanding, b: r.nilai }));
+    const b = d[R48].baris.filter((r) => r.variabel === "cadangan daya 2034").map((r) => ({ label: SISTEM[r.sistem], a: r.pembanding, b: r.nilai }));
     const u = turun(b, (r) => r.a - r.b)[0];
     return { baris: b, kepA: n("Menurut rencana", "As planned", "按规划"), kepB: n("Memperhitungkan panas", "With heat", "计入高温"), ringkas: { nilai: Math.round((u.a - u.b) * 10) / 10, nama: u.label } };
   },

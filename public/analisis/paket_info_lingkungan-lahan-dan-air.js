@@ -124,6 +124,7 @@ export const hitung = {
 
 /* Paparan bahaya fisik pada pembangkit dan jaringan (rekomendasi 46). Data: scripts/pipa/informasi/rek_sistem.mjs. */
 const R46 = "informasi/rek-46-bahaya.json";
+const SISTEM = { Jamali: n("Jamali", "Java-Madura-Bali", "爪哇、马都拉、巴厘"), Sumatera: n("Sumatera", "Sumatra", "苏门答腊"), "Sistem Kalimantan": n("Sistem Kalimantan", "Kalimantan system", "加里曼丹系统"), Sulbagut: n("Sulbagut", "North Sulawesi", "苏拉威西北部"), Sulbagsel: n("Sulbagsel", "South Sulawesi", "苏拉威西南部") };
 const prov46 = (p) => Object.values(PROV).find((v) => v.toUpperCase() === p) ?? p;
 const tabel46 = (d, kunci, judul, urut) => {
   const kolom = kunci.map((k, i) => ({ k, judul: judul[i], d: 2 }));
@@ -143,7 +144,7 @@ Object.assign(hitung, {
   },
   "rk46-cadangan": (d) => {
     const kolom = [["dasar", n("Cadangan rencana, %", "Planned reserve, %", "规划备用率 %")], ["guncangan", n("Terkena guncangan, %", "With shocks, %", "计入冲击 %")], ["gabungan", n("Gabungan, %", "Combined, %", "叠加情景 %")], ["hilang", n("Hilang karena guncangan, MW", "Lost to shocks, MW", "冲击损失 MW")]].map(([k, judul]) => ({ k, judul, d: k === "hilang" ? 0 : 1 }));
-    const baris = d[R46].sistem.map((r) => ({ label: r.sistem, dasar: r.cadangan_dasar_pct, guncangan: r.cadangan_guncangan_pct, gabungan: r.cadangan_gabungan_pct, hilang: r.kehilangan_guncangan_mw }));
+    const baris = d[R46].sistem.map((r) => ({ label: SISTEM[r.sistem], dasar: r.cadangan_dasar_pct, guncangan: r.cadangan_guncangan_pct, gabungan: r.cadangan_gabungan_pct, hilang: r.kehilangan_guncangan_mw }));
     const u = turun(baris, (r) => r.dasar - r.gabungan)[0];
     return { baris, kolom, ringkas: { nilai: Math.round((u.dasar - u.gabungan) * 10) / 10, nama: u.label } };
   },

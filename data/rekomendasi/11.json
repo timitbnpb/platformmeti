@@ -6,7 +6,7 @@
    "nama": "JCM, data proyek (CSV resmi)",
    "url": "https://www.jcm.go.jp/jc/wp-content/uploads/sites/3/JCM_Projects_data.csv",
    "tingkat_bukti": "resmi",
-   "lisensi": "syarat pakai situs JCM belum diperiksa; muat fakta dan tautan",
+   "lisensi": "syarat pakai situs JCM belum diperiksa; kutip fakta dan tautan",
    "tanggal_ambil": "2026-12-25"
   },
   {
@@ -384,46 +384,62 @@
   {
    "jenis": "otorisasi",
    "teks": {
-    "id": "Perlu otorisasi dan corresponding adjustment: perdagangan emisi yang terhubung internasional, offset Artikel 6.2 dan 6.4, dan offset sukarela untuk kewajiban internasional lain",
-    "en": "Authorisation and corresponding adjustment required: internationally linked emissions trading, Article 6.2 and 6.4 offsets, and voluntary offsets used for other international obligations",
-    "zh": "需要授权并作相应调整：与国际挂钩的排放交易、第6.2条和第6.4条抵消信用，以及用于其他国际义务的自愿抵消"
+    "id": "Perlu otorisasi: unit untuk perdagangan atau kewajiban internasional",
+    "en": "Authorisation needed: units for international trading or obligations",
+    "zh": "需授权：用于国际交易或国际义务的单位"
    },
    "tanggal": "2026-07-02",
-   "pasal_teks": "Pasal 8 ayat (5) huruf a",
-   "sumber_id": "p10"
+   "sumber_id": "p10",
+   "pasal": {
+    "id": "Pasal 8 ayat (5) huruf a",
+    "en": "art. 8(5)(a)",
+    "zh": "第8条第5款a项"
+   }
   },
   {
    "jenis": "otorisasi",
    "teks": {
-    "id": "Tidak perlu otorisasi: offset yang tidak dipakai untuk NDC atau kewajiban internasional lain, termasuk pasar sukarela",
-    "en": "No authorisation needed: offsets not used towards an NDC or other international obligations, including voluntary trades",
-    "zh": "无需授权：不用于国家自主贡献或其他国际义务的抵消信用，包括自愿市场交易"
+    "id": "Tanpa otorisasi: offset di luar NDC dan kewajiban internasional",
+    "en": "No authorisation: offsets outside an NDC or international obligations",
+    "zh": "无需授权：不用于国家自主贡献或国际义务的抵消信用"
    },
    "tanggal": "2026-07-02",
-   "pasal_teks": "Pasal 8 ayat (5) huruf b",
-   "sumber_id": "p10"
+   "sumber_id": "p10",
+   "pasal": {
+    "id": "Pasal 8 ayat (5) huruf b",
+    "en": "art. 8(5)(b)",
+    "zh": "第8条第5款b项"
+   }
   },
   {
    "jenis": "otorisasi",
    "teks": {
-    "id": "Alur: rekomendasi Menteri Terkait, permohonan, rekomendasi otorisasi lewat registri SRUK, otorisasi Menteri Lingkungan Hidup paling lama 15 hari kerja, lalu corresponding adjustment dicatat",
-    "en": "Steps: sector ministry endorsement, request, authorisation recommendation through the SRUK registry, Environment Minister authorisation within 15 working days, corresponding adjustment recorded",
-    "zh": "流程：主管部长背书、提出申请、经SRUK登记系统建议授权、环境部长在15个工作日内授权、记录相应调整"
+    "id": "Otorisasi oleh Menteri Lingkungan Hidup lewat registri SRUK",
+    "en": "Authorisation by the Environment Minister through the SRUK registry",
+    "zh": "环境部长经SRUK登记系统授权"
    },
    "tanggal": "2026-07-02",
-   "pasal_teks": "Pasal 17",
-   "sumber_id": "p10"
+   "sumber_id": "p10",
+   "pasal": {
+    "id": "Pasal 17",
+    "en": "art. 17",
+    "zh": "第17条"
+   }
   },
   {
    "jenis": "otorisasi",
    "teks": {
-    "id": "Permohonan bisa diajukan sebelum atau sesudah unit diterbitkan",
-    "en": "A request can be filed before or after units are issued",
-    "zh": "可在单位签发前或签发后提出申请"
+    "id": "Permohonan sebelum atau sesudah unit diterbitkan",
+    "en": "Request before or after units are issued",
+    "zh": "单位签发前后均可申请"
    },
    "tanggal": "2026-07-02",
-   "pasal_teks": "Pasal 18",
-   "sumber_id": "p10"
+   "sumber_id": "p10",
+   "pasal": {
+    "id": "Pasal 18",
+    "en": "art. 18",
+    "zh": "第18条"
+   }
   }
  ]
 }

@@ -328,7 +328,7 @@ hitung["rk38-aturan-pemasok"] = (d) => {
     [19, n("Harga patokan tertinggi: harga batu bara x koefisien x koreksi nilai kalor", "Ceiling price: coal price x coefficient x calorific correction", "最高限价：煤价乘系数乘热值修正")],
     [24, n("Kemitraan bersama BUMDes, BUMD, UMKM, koperasi masuk kriteria penghargaan", "Partnering with village or regional enterprises, small firms or cooperatives counts toward an award", "与村企、地方国企、小微企业或合作社合作可计入表彰条件")],
   ].map(([pasal, label]) => ({ label, pasal }));
-  return { baris, kolom: [{ k: "pasal", judul: n("Pasal", "Article", "条款") }], ringkas: { nilai: k } };
+  return { baris, kolom: [{ k: "pasal", judul: n("Pasal", "Article", "条款"), mini: false }], ringkas: { nilai: k } };
 };
 const rk49 = (d, jenis) => d["informasi/rek-49-potensi.json"].baris.filter((r) => r.jenis === jenis);
 const RK49_KODE = Object.fromEntries(Object.entries(PROV).map(([k, v]) => [v, k]));
@@ -343,7 +343,13 @@ hitung["rk49-angin-lahan-terbuka"] = (d) => {
   const baris = turun(a.filter((r) => NAMA[r.wilayah]).map((r) => ({ label: NAMA[r.wilayah], a: r.semua_lahan_twh, b: r.hanya_lahan_terbuka_twh })), (r) => r.a);
   return { baris, kepA: n("Semua lahan", "All land", "全部土地"), kepB: n("Hanya lahan terbuka", "Open land only", "仅空地"), ringkas: { nilai: a.find((r) => r.wilayah === "Indonesia").hanya_lahan_terbuka_twh } };
 };
+const RK49_SKENARIO = [
+  n("Tanpa hutan alam, lindung", "No natural forest or protected areas", "排除天然林与保护区"),
+  n("Juga tanpa kebun kayu, tani", "Also no plantations or farmland", "再排除人工林与农地"),
+  n("Skenario 2, tanpa permukiman", "Scenario 2 without settlements", "情景2再排除居住区"),
+  n("Skenario 2, tanpa semak kering", "Scenario 2 without dry shrub", "情景2再排除干灌丛"),
+];
 hitung["rk49-surya-pengecualian"] = (d) => {
-  const baris = rk49(d, "surya_nasional_iesr").map((r) => ({ label: n(`Skenario ${r.skenario}`, `Scenario ${r.skenario}`, `情景${r.skenario}`), v: r.gwp }));
+  const baris = rk49(d, "surya_nasional_iesr").map((r) => ({ label: RK49_SKENARIO[r.skenario - 1], v: r.gwp }));
   return { baris, ringkas: { nilai: Math.min(...baris.map((r) => r.v)) } };
 };

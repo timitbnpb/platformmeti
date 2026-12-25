@@ -180,7 +180,7 @@ export const hitung = {
   },
   "rk10-keluaran": (d) => {
     const a = RK(d, "10-ebtke").filter((x) => x.jenis_baris && x.target != null && x.realisasi != null);
-    const baris = turun(a.map((x) => { const [id, en, zh] = KELUARAN[x.keluaran]; return { label: n(`${id} ${x.tahun}`, `${en} ${x.tahun}`, `${x.tahun}年${zh}`), capai: bulat((x.realisasi / x.target) * 100), target: x.target, real: x.realisasi }; }), (r) => r.capai);
+    const baris = turun(a.map((x) => { const [id, en, zh] = KELUARAN[x.keluaran], ket = KET_KELUARAN[x.keterangan_kode] ?? n("", "", ""); return { label: n(`${id} ${x.tahun}${ket.id}`, `${en} ${x.tahun}${ket.en}`, `${x.tahun}年${zh}${ket.zh}`), capai: bulat((x.realisasi / x.target) * 100), target: x.target, real: x.realisasi }; }), (r) => r.capai);
     return { baris, kolom: [{ k: "capai", judul: n("Capaian (%)", "Delivered (%)", "完成率(%)"), d: 1 }, { k: "target", judul: n("Target", "Target", "目标") }, { k: "real", judul: n("Realisasi", "Delivered", "完成量") }], ringkas: { nilai: a.filter((x) => x.realisasi >= x.target).length, nama: String(a.length) } };
   },
   "rk12-apbn": (d) => {
@@ -197,16 +197,12 @@ export const hitung = {
   "rk13-pinjaman": (d) => {
     const a = RK(d, "13-pinjaman"), angka = (s) => { const m = /[\d,.]+/.exec(String(s ?? "")); return m ? +m[0].replace(",", ".") : null; };
     const baris = turun(a.map((x) => ({ label: PINJAMAN[x.proyek.replace(/ dan /, " + ") + "|" + x.pemberi_pinjaman.split(",")[0]], nilai: x.nilai_usd_juta, bunga: angka(x.bunga), tenor: angka(x.tenor_tahun), tenggang: x.tenggang_tahun ?? null })), (r) => r.nilai);
-    return { baris, kolom: [{ k: "nilai", judul: n("Nilai (juta USD)", "Size (USD m)", "金额(百万美元)"), d: 1 }, { k: "bunga", judul: n("Bunga (%)", "Interest (%)", "利率(%)"), d: 1 }, { k: "tenor", judul: n("Tenor (tahun)", "Tenor (years)", "期限(年)"), d: 1 }, { k: "tenggang", judul: n("Masa tenggang (tahun)", "Grace (years)", "宽限期(年)"), d: 1 }], ringkas: { nilai: baris.filter((r) => r.bunga != null).length, nama: String(baris.length) } };
+    return { baris, kolom: [{ k: "nilai", judul: n("Nilai (juta USD)", "Size (USD m)", "金额(百万美元)"), d: 1 }, { k: "bunga", judul: n("Bunga (%)", "Interest (%)", "利率(%)"), d: 1 }, { k: "tenor", judul: n("Tenor (tahun)", "Tenor (years)", "期限(年)"), d: 1 }, { k: "tenggang", judul: n("Masa tenggang (tahun)", "Grace (years)", "宽限期(年)"), d: 1 }], ringkas: { nilai: baris.length } };
   },
   "rk15-harga": (d) => {
     const a = RK(d, "15-ppa");
     const baris = turun(a.map((x) => { const [id, en, zh] = STATUS_HARGA[x.proyek]; return { label: n(`${x.proyek}: ${id}`, `${PPA_EN[x.proyek]}: ${en}`, `${PPA_ZH[x.proyek]}：${zh}`), harga: x.harga_sen_usd_kwh, patokan: x.patokan_p112_thn1_10_sen ?? null, selisih: x.selisih_sen ?? null, mw: x.kapasitas_mw ?? null }; }), (r) => r.harga);
-    return { baris, kolom: [{ k: "harga", judul: n("Harga (sen USD/kWh)", "Price (US cents/kWh)", "价格(美分/千瓦时)"), d: 2 }, { k: "patokan", judul: n("Patokan Perpres 112", "Regulation ceiling", "法规基准价"), d: 2 }, { k: "selisih", judul: n("Selisih", "Gap", "差额"), d: 2 }, { k: "mw", judul: n("Kapasitas (MW)", "Capacity (MW)", "装机(MW)") }], ringkas: { nilai: a.filter((x) => x.status_harga === "PPA disepakati").length, nama: String(a.length) } };
-  },
-  "rk22-peta": (d) => {
-    const a = RK(d, "22-apbd");
-    return { baris: turun(a.map((x) => ({ kode: x.kode, label: x.provinsi, v: x.anggaran_ebt_2025_miliar }))), ringkas: { nilai: bulat(jumlah(a, (r) => r.anggaran_ebt_2025_miliar), 2) } };
+    return { baris, kolom: [{ k: "harga", judul: n("Harga (sen USD/kWh)", "Price (US cents/kWh)", "价格(美分/千瓦时)"), d: 2 }, { k: "patokan", judul: n("Patokan Perpres 112", "Regulation ceiling", "法规基准价"), d: 2 }, { k: "selisih", judul: n("Selisih", "Gap", "差额"), d: 2 }, { k: "mw", judul: n("Kapasitas (MW)", "Capacity (MW)", "装机(MW)") }], ringkas: { nilai: a.find((x) => x.status_harga === "PPA disepakati").harga_sen_usd_kwh } };
   },
   "rk22-rued": (d) => {
     const a = RK(d, "22-apbd").filter((x) => x.anggaran_ebt_2025_miliar < 1);
@@ -229,6 +225,7 @@ const RK = (d, f) => d[`informasi/rek-${f}.json`].baris;
 const NEGARA = { Indonesia: "Indonesia", "Viet Nam": "Viet Nam", Filipina: n("Filipina", "Philippines", "菲律宾"), Malaysia: "Malaysia", Thailand: "Thailand", India: "India", Brasil: n("Brasil", "Brazil", "巴西"), "Afrika Selatan": n("Afrika Selatan", "South Africa", "南非"), "Negara maju": n("Negara maju", "Advanced economies", "发达经济体") };
 const TEKW = { "PLTS skala utilitas": n("PLTS skala utilitas", "Utility-scale solar", "公用事业级光伏"), "Baterai (BESS)": n("Baterai", "Battery storage", "电池储能"), "Gas (pembanding)": n("Gas (pembanding)", "Gas (comparison)", "燃气(对照)"), "Bayu lepas pantai": n("Bayu lepas pantai", "Offshore wind", "海上风电") };
 const KELUARAN = { PLTMH: ["PLTMH", "Micro-hydro", "微水电"], APDAL: ["APDAL", "APDAL units", "APDAL设备"], "PJU tenaga surya": ["PJU tenaga surya", "Solar street lights", "太阳能路灯"], PLTS: ["PLTS", "Solar plants", "光伏电站"], "revitalisasi PLTS/PLTMH": ["Revitalisasi PLTS, PLTMH", "Solar and micro-hydro rehabilitation", "光伏与微水电修复"], "PJU tenaga surya paket 1": ["PJU tenaga surya paket 1", "Solar street lights package 1", "太阳能路灯第一标段"], "PJU tenaga surya paket 2": ["PJU tenaga surya paket 2", "Solar street lights package 2", "太阳能路灯第二标段"], "APDAL dipasang": ["APDAL dipasang", "APDAL units installed", "APDAL安装"], "revitalisasi pembangkit": ["Revitalisasi pembangkit", "Plant rehabilitation", "电站修复"] };
+const KET_KELUARAN = { tahun_jamak: n(" (progres 50%, tahun jamak)", " (50% progress, multi-year)", "（进度50%，跨年合同）"), belum_distribusi: n(" (diproduksi 100%, distribusi tertunda)", " (100% produced, not yet distributed)", "（已生产100%，尚未分发）") };
 const JENIS_ANGKA = { realisasi: n("realisasi", "actual", "实际"), outlook: n("perkiraan", "outlook", "预计"), "RAPBN (rencana)": n("rencana", "plan", "计划") };
 const PINJAMAN = {
   "PLTP Rantau Dedap|ADB": n("Rantau Dedap (panas bumi), ADB, mitra, 2018", "Rantau Dedap (geothermal), ADB and partners, 2018", "Rantau Dedap地热，亚行等，2018年"),

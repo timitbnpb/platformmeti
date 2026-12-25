@@ -145,8 +145,8 @@ hitung["rk11-jcm-proyek"] = (d) => {
 hitung["rk11-pintu-pembeli"] = (d, p) => {
   const umur = (t) => (+p.kini.slice(0, 4) - +t.slice(0, 4)) * 12 + +p.kini.slice(5, 7) - +t.slice(5, 7);
   const mra = rk11(d, "mra"), baris = [
-    ...rk11(d, "otorisasi").map((r) => ({ label: n(`${r.teks.id} (${r.pasal_teks})`, `${r.teks.en} (${r.pasal_teks.replace("Pasal", "article")})`, `${r.teks.zh}（${r.pasal_teks.replace("Pasal", "条款")}）`), b: umur(r.tanggal) })),
+    ...rk11(d, "otorisasi").map((r) => ({ label: n(`${r.teks.id} (${r.pasal.id})`, `${r.teks.en} (${r.pasal.en})`, `${r.teks.zh}（${r.pasal.zh}）`), b: umur(r.tanggal) })),
     ...mra.map((r) => ({ label: n(`Pengakuan setara diumumkan: ${r.standar}`, `Mutual recognition announced: ${r.standar}`, `已宣布互认：${r.standar}`), b: umur(r.tanggal) })),
   ];
-  return hasil(baris, mra.length, null, { kolom: [{ k: "b", judul: n("Umur, bulan", "Age, months", "距今月数") }] });
+  return hasil(baris, mra.length, null, { kolom: [{ k: "b", judul: n("Umur, bulan", "Age, months", "距今月数"), mini: false }] });
 };

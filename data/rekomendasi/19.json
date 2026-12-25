@@ -79,11 +79,11 @@
   {
    "jenis": "kabar",
    "tanggal": "2026-07-06",
-   "gw": 3.4,
+   "gw": null,
    "label": {
-    "id": "Ekspor ke Singapura: Danantara, Keppel, Sembcorp bekerja sama dan harga dinegosiasikan; tahap awal disebut 0,6 sampai 1,2 GW",
-    "en": "Export to Singapore: Danantara, Keppel and Sembcorp cooperate, price under negotiation; first phase cited as 0.6 to 1.2 GW",
-    "zh": "对新加坡出口：Danantara、Keppel与Sembcorp合作，电价谈判中；首期据称0.6至1.2吉瓦"
+    "id": "Ekspor ke Singapura: Danantara, Keppel, Sembcorp bekerja sama dan harga dinegosiasikan; tahap awal disebut 0,6 sampai 1,2 GW; total 3,4 GW disebut sebagai kemungkinan",
+    "en": "Export to Singapore: Danantara, Keppel and Sembcorp cooperate, price under negotiation; first phase cited as 0.6 to 1.2 GW; a 3.4 GW total was cited as a possibility",
+    "zh": "对新加坡出口：Danantara、Keppel与Sembcorp合作，电价谈判中；首期据称0.6至1.2吉瓦；总量3.4吉瓦仅称有可能"
    },
    "sumber_id": "detik"
   },

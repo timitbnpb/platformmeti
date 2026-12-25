@@ -82,11 +82,6 @@ export const hitung = {
 
 /* Kartu rekomendasi 42 dan 44 (data dari scripts/pipa/informasi/rek_teknologi.mjs). */
 const rk42 = (d, jenis) => d["informasi/rek-42-permintaan.json"].baris.filter((r) => r.jenis === jenis);
-hitung["rk42-pendinginan"] = (d) => {
-  const a = rk42(d, "listrik_pendinginan"), v = (butir, t) => a.find((r) => r.butir.endsWith(butir) && r.tahun === t).nilai;
-  const baris = [2030, 2040].flatMap((t) => [{ label: n(`${t}, tanpa tindakan`, `${t}, business as usual`, `${t}年基准情景`), v: v("BAU", t) }, { label: n(`${t}, intervensi`, `${t}, intervention`, `${t}年干预情景`), v: v("intervensi", t) }]);
-  return { baris, ringkas: { nilai: v("BAU", 2040) - v("intervensi", 2040) } };
-};
 hitung["rk42-mobil-listrik"] = (d) => {
   const a = rk42(d, "kendaraan_listrik"), v = (butir, t) => a.find((r) => r.butir === butir && r.tahun === t)?.nilai ?? null;
   const baris = [...new Set(a.map((r) => r.tahun))].toSorted().map((t) => ({ label: String(t), mobil: v("proyeksi mobil listrik", t), spklu: v("kebutuhan SPKLU", t) }));

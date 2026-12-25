@@ -12,10 +12,10 @@ keluar(1, "neraca", "2015-2025", "Neraca energi HEESI 2025 dalam ribu BOE; baris
   pasokan: baris.filter((r) => r[0] === "pasokan_primer").map((r) => [r[1], r[3], r[4]]),
   porsiListrik: baris.filter((r) => r[0] === "porsi_listrik").map((r) => [r[1], r[4]]),
 }));
-keluar(2, "faktor-emisi", "Data 2019", "Faktor emisi resmi per sistem (tCO2/MWh); kosong berarti tidak tersedia. Kolom terakhir adalah turunan RUPTL 2025 dari repo, bukan faktor resmi.", (baris) => ({
+keluar(2, "faktor-emisi", "Data 2019", "Faktor emisi resmi per sistem (tCO2/MWh); kosong berarti tidak tersedia. Kolom terakhir adalah hitungan platform dari RUPTL 2025, bukan faktor resmi.", (baris) => ({
   kolom: ["sistem", "provinsi", "pembangkit", "om", "bm", "cmExAnte", "cmExPost", "turunanRuptl"], sistem: baris,
 }));
-keluar(4, "skenario", "Target 2030-2060", "Angka skenario per dokumen; angka resmi diambil dari data situs yang sudah dikurasi, naskah aslinya tidak dibuka ulang.", (baris) => ({ baris }), "Peraturan dan publikasi pemerintah; IEA CC BY 4.0; hanya angka dengan atribusi");
+keluar(4, "skenario", "Target 2030-2060", "Angka skenario per dokumen. PP 40/2025 dan Permen ESDM 10/2025 dicocokkan dengan naskahnya; RUKN, RUPTL, dan JETP diambil dari data situs tanpa membuka ulang naskah.", (baris) => ({ baris }), "Peraturan dan publikasi pemerintah; IEA CC BY 4.0; hanya angka dengan atribusi");
 keluar(5, "dataset", "2015-2050", "Ringkasan isi berkas dataset; baris [lembar, jumlah baris, jumlah teknologi, tahun awal, tahun akhir].", (baris) => ({ lembar: baris }));
 keluar(6, "fleksibilitas", "Model 2025, dibuat 2022", "Asumsi literatur untuk keluwesan pembangkit dan hasil model IEA untuk Jawa-Bali dan Sumatera.", (baris) => ({ baris }));
 keluar(9, "keuangan-pln", "2023-2025", "Angka laporan keuangan audit dalam Rp triliun; baris [periode, pos, nilai]. Hanya angka ringkas dengan atribusi.", (baris) => ({ baris }));

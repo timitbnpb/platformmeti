@@ -175,7 +175,7 @@ export const hitung = {
 const rk16 = (d) => d["informasi/rek-16-putusan.json"].baris;
 hitung["rk16-putusan"] = (d, p) => {
   const b = rk16(d).map((r) => ({ label: r.label, u: +p.kini.slice(0, 4) - r.tahun })).toSorted((x, y) => x.u - y.u);
-  return { baris: b, kolom: [{ k: "u", judul: n("Umur, tahun", "Age, years", "距今年数") }], ringkas: { nilai: b.length } };
+  return { baris: b, kolom: [{ k: "u", judul: n("Umur, tahun", "Age, years", "距今年数"), mini: false }], ringkas: { nilai: b.length } };
 };
 hitung["rk16-pokok-perkara"] = (d) => {
   const m = new Map();
@@ -194,8 +194,9 @@ hitung["rk18-tanggal-tahap"] = (d) => {
   return { baris, ringkas: { nilai: a.filter((r) => r.ppa).length, nama: `${a.length}` } };
 };
 hitung["rk20-temuan-audit"] = (d) => {
-  const b = turun(d["informasi/rek-20-audit.json"].baris.map((r) => ({ label: r.label, m: r.nilai_idr / 1e9 })), (r) => r.m);
-  return { baris: b, kolom: [{ k: "m", judul: n("Nilai, Rp miliar", "Value, Rp billion", "金额（十亿印尼盾）"), d: 1 }], ringkas: { nilai: b.length } };
+  // urut tahun temuan, bukan nilai: jenis nilainya berbeda dan tidak boleh diperingkat
+  const b = d["informasi/rek-20-audit.json"].baris.toSorted((x, y) => (x.tahun_temuan ?? 9999) - (y.tahun_temuan ?? 9999)).map((r) => ({ label: r.label, m: r.nilai_idr / 1e9 }));
+  return { baris: b, kolom: [{ k: "m", judul: n("Nilai, Rp miliar", "Value, Rp billion", "金额（十亿印尼盾）"), d: 1, mini: false }], ringkas: { nilai: b.length } };
 };
 hitung["rk21-lama-tahap"] = (d) => {
   const a = d["informasi/rek-21-lama.json"].baris, hari = d["izin_kontrak.json"].batas_waktu.map((r) => r.hari);
