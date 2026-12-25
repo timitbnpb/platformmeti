@@ -48,7 +48,7 @@ Berkas lama `buku-pegangan-utama.html`, `sistem-desain.html`, dan `sistem-rencan
 | Kebutuhan dan alur | `PRD.md`, `ALUR.md`, `ARSITEKTUR-INFORMASI.md`, `KLASIFIKASI-INFORMASI.md`, `GLOSARIUM.md` |
 | Rancangan teknis | `DESAIN-TEKNIS.md`, `ALGORITMA.md`, `SKEMA-POTRET.md`, `INFRASTRUKTUR.md`, `OPERASIONAL.md`, `KEAMANAN-PRIVASI.md`, `RENCANA-UJI.md` |
 | Tampilan dan tulisan | `DESIGN-SYSTEM.md` (warna mengikuti `public/inti/tema.css`, E-08), `GAYA-TULIS.md`, `RUANG-ANALISIS.md`, `MEDIA-TULISAN.md` |
-| Fitur | `TIKET.md`, `FITUR-200.md`, `FITUR-BARU-200.md`, `FITUR-STRATEGIS.md`, `ADAPTASI-GEF.md`, `TIRU-1001STARTUP.md`, `PETA-300-POIN.md`, `ALAT-HITUNG.md`, `ALAT-3D.md`, `ANALISIS-LIMA.md`, `KEMBARAN-JARINGAN.md`, `BOT-WA.md`, `TANYA-AI.md`, `NEWSLETTER.md` |
+| Fitur | `TIKET.md`, `FITUR-200.md`, `FITUR-BARU-200.md`, `FITUR-STRATEGIS.md`, `ADAPTASI-GEF.md`, `TIRU-1001STARTUP.md`, `PETA-300-POIN.md`, `PETA-500-POIN.md`, `ALAT-HITUNG.md`, `ALAT-3D.md`, `ANALISIS-LIMA.md`, `KEMBARAN-JARINGAN.md`, `BOT-WA.md`, `TANYA-AI.md`, `NEWSLETTER.md` |
 | Isi dan data | `DATA-BARU.md`, `TOPIK-MENDALAM.md`, `TOPIK-SKEMA.md`, `ULASAN-ISI.md` |
 | Paket per gelombang | `penyempurnaan-nov/` (K21 sampai K26), `gelombang-4/`, `fitur-65/`, `riset/` (R1 sampai R26, tidak semua nomor ada) |
 
@@ -75,7 +75,7 @@ Ukuran sistem cepat basi, jadi dihitung saat dibutuhkan: halaman `ls public/*.ht
 
 ## Keputusan pemilik
 
-Sumber semua baris: `docs/perencanaan/KEPUTUSAN-METI.md`. K = diputus pemilik, D = diputus perancang (boleh dibatalkan pemilik), E = keputusan pemilik bagian E. Tanggal E-23 ke atas yang bertulis 25 Des diambil dari riwayat commit; judul bagian E di dokumen asal berbunyi 24 Des. Kolom Penjaga "tanpa gerbang" berarti belum ada uji atau berkas yang menahannya.
+Sumber semua baris: `docs/perencanaan/KEPUTUSAN-METI.md`. K = diputus pemilik, D = diputus perancang (boleh dibatalkan pemilik), E = keputusan pemilik bagian E. Tanggal E-23 ke atas yang bertulis 25 Des diambil dari riwayat commit; judul bagian E di dokumen asal berbunyi 24 Des. Tulisan "tanpa gerbang" berarti belum ada uji atau berkas yang menahannya.
 
 ### Diputus
 
@@ -85,15 +85,18 @@ Sumber semua baris: `docs/perencanaan/KEPUTUSAN-METI.md`. K = diputus pemilik, D
 | --- | --- | --- |
 | K1 | 7 Nov | Meniru Direktori Jaringan Kebencanaan untuk ekosistem energi terbarukan. Penjaga: `src/direktori.js`, `tests/direktori.test.mjs`. |
 | K2 | 7 Nov | Backbone dan kode direktori diambil (porting), lalu disesuaikan dengan Grand Design METI. Penjaga: peta porting `riset/R1-DIREKTORI-ASAL.md` bagian 9; tanpa gerbang. |
+| E-01 | 24 Des | Pengguna utama tiga dan setara: investor dan pengembang, pemerintah dan pemda, anggota METI. Tanpa gerbang. |
+| E-03 | 24 Des | Platform ini platform resmi METI (menjawab C-01). Tanpa gerbang. |
+| E-04 | 24 Des | Menggantikan metiires.or.id: tentang, berita, agenda, dan keanggotaan berumah di sini; pemindahan domain oleh pemilik (menjawab C-03). Tanpa gerbang. |
 | K5 | 7 Nov | Paket perencanaan lengkap ditulis sebelum membangun. Penjaga: `docs/perencanaan/`, aturan berhenti di `AGENTS.md`. |
 | K6 | 7 Nov | Semua informasi dan data dikumpulkan dulu, termasuk situs METI dan riset cara membangun platform jaringan. Penjaga: `docs/perencanaan/riset/`. |
 | K12 | 7 Nov | Repo neraca-papua dijadikan rujukan. Penjaga: `riset/R7-NERACA-PAPUA.md`, `riset/R12-PRAKTIK-NERACA-PAPUA.md`. |
 | K13 | 7 Nov | Artifact Grand Design dan Design System dibuat, lalu semua rencana masuk GitHub. Tanpa gerbang. |
-| K14 | 7 Nov | Pemilik menerima 20 pertanyaan sebelum mulai; jawabannya dilacak di bagian C. |
-| D3 | 7 Nov | Porting: berkas generik disalin, berkas domain disesuaikan, yang khusus kebencanaan dibuang; kelas `.ak-*` dipertahankan di tahap port. |
-| D16 | 7 Nov | Fase F0 porting dan login, F1 sensus dan direktori, F2 rantai pasok dan cerita data, F3 klaim profil dan API terbuka. Urutan nyata sudah melewati F0 sampai F2 (`CHANGELOG.md`). |
-| E-12 | 24 Des | Pekerjaan 24 Des dikerjakan Opus 5.6 dalam satu sesi (sudah terjadi; kebijakan model harian ada di `AGENTS.md`). |
-| E-13 | 24 Des | Dua ratus fitur baru di luar `FITUR-200.md`, daftarnya `FITUR-BARU-200.md`. |
+| K14 | 7 Nov | Pemilik menerima 20 pertanyaan sebelum mulai; jawabannya dilacak di bagian C. Tanpa gerbang. |
+| D3 | 7 Nov | Porting: berkas generik disalin, berkas domain disesuaikan, yang khusus kebencanaan dibuang; kelas `.ak-*` dipertahankan di tahap port. Tanpa gerbang. |
+| D16 | 7 Nov | Fase F0 porting dan login, F1 sensus dan direktori, F2 rantai pasok dan cerita data, F3 klaim profil dan API terbuka. Urutan nyata sudah melewati F0 sampai F2 (`CHANGELOG.md`). Tanpa gerbang. |
+| E-12 | 24 Des | Pekerjaan 24 Des dikerjakan Opus 5.6 dalam satu sesi (sudah terjadi; kebijakan model harian ada di `AGENTS.md`). Tanpa gerbang. |
+| E-13 | 24 Des | Dua ratus fitur baru di luar `FITUR-200.md`, daftarnya `FITUR-BARU-200.md`. Tanpa gerbang. |
 | E-14 | 24 Des | Dibangun sebanyak mungkin, semua memakai data yang sama dan saling terhubung. Penjaga: `tests/gerbang-bertaut.test.mjs`. |
 | E-20 | 24 Des | Rilis sekali di akhir. Tanpa gerbang. |
 
@@ -103,14 +106,14 @@ Sumber semua baris: `docs/perencanaan/KEPUTUSAN-METI.md`. K = diputus pemilik, D
 | --- | --- | --- |
 | K9 | 7 Nov | Ada admin pembuat akun, pembatasan baris, dan login. Penjaga: `src/hak.js`, `src/sesi.js`, `tests/hak.test.mjs`, `tests/sesi.test.mjs`. |
 | K19 (bagian b sampai d) | 7 Nov | Profil sendiri, kelompok orang (Profesional, Praktisi, Akademisi, Think Tank dan Peneliti, Tokoh Publik, Aktivis dan Tokoh Daerah), dan kategori organisasi baru termasuk Koperasi. Penjaga: `migrations/0007_program.sql`, `tests/migrasi-0007.test.mjs`. |
-| K19 (bagian a) | 7 Nov | DIGANTIKAN oleh D20. Semula pendaftaran mandiri ditunda dan akun dibuat admin. |
+| K19 (bagian a) | 7 Nov | DIGANTIKAN oleh D20. Semula pendaftaran mandiri ditunda dan akun dibuat admin. Tanpa gerbang. |
 | D7 | 7 Nov | RLS ditiru di Worker lewat satu penjaga `src/hak.js`; tiap sel matriks punya uji peran salah ditolak; potret dibuat per lapis. Penjaga: `tests/hak.test.mjs`, `tests/hak-objek.test.mjs`, `tests/gerbang-d1.test.mjs`. |
 | D8 | 7 Nov | Sandi PBKDF2-SHA256, sesi cookie `HttpOnly; Secure; SameSite=Lax`, tautan aktivasi sekali pakai. Penjaga: `src/sandi.js`, `tests/sandi.test.mjs`. Bagian "akun hanya dibuat admin" DIGANTIKAN oleh D20. |
-| D9 | 7 Nov | Empat lapis akses (publik, anggota, pengurus, admin dan super); data pribadi tidak pernah di lapis publik atau repo. Sebutan tombol dummy di dalamnya DIGANTIKAN oleh K15; lapisan diperluas E-30. |
-| D14 | 7 Nov | Satu daftar tolak privat: orang atau lembaga terkait kasus korupsi, yang sudah meninggal, dan yang minta keluar tidak tampil. Penjaga: `scripts/pipa/potret.mjs`, `tests/hak.test.mjs`. |
+| D9 | 7 Nov | Empat lapis akses (publik, anggota, pengurus, admin dan super); data pribadi tidak pernah di lapis publik atau repo. Sebutan tombol dummy di dalamnya DIGANTIKAN oleh K15; lapisan diperluas E-30. Tanpa gerbang. |
+| D14 | 7 Nov | Satu daftar tolak privat: orang atau lembaga terkait kasus korupsi, yang sudah meninggal, dan yang minta keluar tidak tampil. Penjaga: `scripts/pipa/katalog_data.mjs` (`daftarTolak`), `scripts/pipa/tanya_indeks.mjs`, `scripts/pipa/rekam_jejak.mjs`; tabel `daftar_tolak` di `src/hak/inti.js`. Lihat Perlu dicek. |
 | D19 | 7 Nov | Seluruh situs wajib login; tamu hanya alur masuk dan aset pendukung; `robots.txt` Disallow. DIUBAH E-02 (ringkasan agregat terbuka). Penjaga: `src/worker.js`, `tests/sesi.test.mjs`. |
 | D20 | 8 Nov | Pendaftaran mandiri dengan persetujuan admin: `/daftar` publik, tautan lacak bertoken, iuran dan rekening pengaturan admin di D1, Midtrans opsional di balik secret. Menggantikan K19(a) dan C-09. Penjaga: `src/daftar.js`, `migrations/0021_*`, `tests/daftar.test.mjs`. |
-| D22 | 11 Nov | Non-anggota adalah akun gratis bertier `tamu`; tier di tabel `akun_tier`. Status: belum terpasang (lihat Perlu dicek). |
+| D22 | 11 Nov | Non-anggota adalah akun gratis bertier `tamu`; tier di tabel `akun_tier`. Status: belum terpasang (lihat Perlu dicek). Tanpa gerbang. |
 | D24 | 11 Nov | Daftar rute API tanpa sesi dicatat lengkap (masuk Google, verifikasi KTA, langganan, daftar, statistik); rute baru tanpa sesi wajib masuk daftar. Penjaga: `tests/gerbang-cakupan-rute.test.mjs`, `tests/e2e/cakupan.json`. |
 | D26 | 25 Des | Akun admin hanya dibuat atau diangkat oleh super. Penjaga: `src/hak/inti.js`, `tests/akun.test.mjs`. |
 | E-02 | 24 Des | Ringkasan dibuka tanpa login, hanya angka agregat bersumber, tanpa nama orang, kontak, atau baris rinci. Penjaga: `scripts/pipa/beranda.mjs`, `public/beranda.js`, `tests/sesi.test.mjs`, `tests/beranda-potret.test.mjs`. |
@@ -120,12 +123,12 @@ Sumber semua baris: `docs/perencanaan/KEPUTUSAN-METI.md`. K = diputus pemilik, D
 
 | Keputusan | Tanggal | Bunyinya |
 | --- | --- | --- |
-| K11 | 7 Nov | Data perusahaan PLTS dan sejenisnya boleh diambil dari 1001startup.id (dibatasi D15). |
+| K11 | 7 Nov | Data perusahaan PLTS dan sejenisnya boleh diambil dari 1001startup.id (dibatasi D15). Tanpa gerbang. |
 | K16 | 7 Nov | Taksonomi kepakaran dua sumbu: bidang (maksimal 3, satu utama, wajib bersumber, tidak ditebak dari nama lembaga) dan jalur karier; penanda `pernah-birokrasi`. Penjaga: `scripts/pipa/pakar.mjs`, `src/direktori.js`, `tests/direktori.test.mjs`. |
 | K21 | 11 Nov | Bot panen harian, mingguan, bulanan, kuartalan di GitHub Actions dan pemantau di cron Worker; hasil lewat cabang `data-bot` dan PR; aturan panen sopan tetap (tanpa Antara, tanpa medsos, berhenti di 403 atau 429). Penjaga: `.github/workflows/panen-*.yml`, `scripts/pipa/bot_pr.mjs`, `scripts/pipa/buang_antara.mjs`. |
 | K22 | 11 Nov | Peraturan energi terbarukan disimpan sebagai teks di repo lengkap dengan status dan relasi, terhubung ke proyek, organisasi, wilayah. Penjaga: `src/hukum.js`, `migrations/0029_*`, `tests/hukum.test.mjs`. |
 | D5 | 7 Nov | Model `entitas`, `fakta`, `ikatan`; tiap fakta dan ikatan wajib `sumber_url`, `tanggal_periksa`, `tingkat_bukti`. Penjaga: `migrations/0003_*`, pipeline di `scripts/pipa/`. |
-| D6 | 7 Nov | Tiap halaman: jawaban singkat, angka kunci, tabel atau grafik, cara menghitung, cara mengutip, label `EST`, skor keyakinan. Sebagian diubah E-35 (bentuk grafik) dan E-38 (catatan internal tidak tampil). |
+| D6 | 7 Nov | Tiap halaman: jawaban singkat, angka kunci, tabel atau grafik, cara menghitung, cara mengutip, label `EST`, skor keyakinan. Sebagian diubah E-35 (bentuk grafik) dan E-38 (catatan internal tidak tampil). Tanpa gerbang. |
 | D15 | 7 Nov | Dari 1001startup.id hanya fakta dan tautan sumber primer dengan atribusi; panen otomatis terbatas, UA jujur, jeda minimal 2 detik, data mentah tidak masuk repo. Penjaga: `riset/R13-PANEN-1001.md`, `.gitignore`. |
 | D23 | 11 Nov | Bot data berhak minimum: token hanya menulis `data-bot` dan membuka PR; rute bot hanya baca dengan `BOT_RAHASIA`. Penjaga: `scripts/pipa/bot_pr.mjs`. |
 | D25 | 11 Nov | PR bot khusus berita digabung otomatis bila uji lulus dan diff hanya berkas berita; di belakang sakelar `BOT_AKTIF`. Penjaga: `scripts/pipa/berita_harian.mjs`, `tests/t-bot-rangkai.test.mjs`. |
@@ -147,20 +150,20 @@ Sumber semua baris: `docs/perencanaan/KEPUTUSAN-METI.md`. K = diputus pemilik, D
 | K7 | 7 Nov | Cara penyampaian informasi meniru 1001startup.id (sensus, rantai pasok, investor, cerita data, kuadran, profil bersumber); gaya tetap METI. Penjaga: `TIRU-1001STARTUP.md`. |
 | K8 | 7 Nov | Dwibahasa dengan tombol ganti. Penjaga: `tests/gerbang-i18n.test.mjs`. |
 | K10 | 7 Nov | Peta meniru peta Direktori Jaringan Kebencanaan. Penjaga: `tests/peta.test.mjs`. |
-| D1 | 7 Nov | Nama kerja Jaringan METI; `/` sensus, `/direktori` direktori; kode tiket `JM-*`. |
+| D1 | 7 Nov | Nama kerja Jaringan METI; `/` sensus, `/direktori` direktori; kode tiket `JM-*`. Penjaga: `public/inti/peta_situs.js`; tanpa gerbang nama. |
 | D10 | 7 Nov | Kamus `id.json` dan `en.json`, pilihan di `localStorage` dan `?lang=`; isi tanpa versi Inggris tampil Indonesia berpil "ID". Penjaga: `public/i18n.js`, `tests/gerbang-i18n.test.mjs`. |
-| D11 | 7 Nov | DIGANTIKAN. Palet Midnight Energy diganti hijau (E-08); Poppins diganti Inter (8 Nov, riwayat commit). Yang tersisa: kepala situs bersama dan kontras lolos AA. |
-| D12 | 7 Nov | Peta MapLibre dengan panel samping, lapisan, legenda, terbang ke provinsi, penanda logo bundar. |
+| D11 | 7 Nov | DIGANTIKAN. Palet Midnight Energy diganti hijau (E-08); Poppins diganti Inter (8 Nov, riwayat commit). Yang tersisa: kepala situs bersama dan kontras lolos AA. Tanpa gerbang. |
+| D12 | 7 Nov | Peta MapLibre dengan panel samping, lapisan, legenda, terbang ke provinsi, penanda logo bundar. Penjaga: `public/inti/panel_geser.js`, `tests/gerbang-panel-geser.test.mjs`. |
 | D13 | 7 Nov | "Kita = METI": METI Pusat, Wilayah, Institute, Energi Muda tidak diberi bintang mitra; lencana anggota hanya dari Sekretariat. Tanpa gerbang. |
 | D17 | 7 Nov | Angka berformat sesuai bahasa lewat satu formatter; tanpa titik tengah sebagai pemisah. Penjaga: `public/i18n.js`. |
 | D21 | 11 Nov | Konflik gaya mengikuti ATURAN-PEMILIK bagian bentrok dan kode: kepala tabel tengah bergradien tanpa kapital penuh, label kiri, angka kanan; bagian opsional gagal disembunyikan, kartu utama gagal menampilkan galat dengan Coba lagi. Penjaga: `tests/gerbang-tanpa-kapital.test.mjs`. |
 | D-KJ | 24 Nov | `/jaringan` mendapat Kembaran Jaringan dari data publik, angka tahunan bersumber, tanpa tanya-jawab. Penjaga: `KEMBARAN-JARINGAN.md`, `tests/gerbang-data-kembaran.test.mjs`, `tests/gerbang-potret-kembaran.test.mjs`. |
-| D-KJ2 | 25 Nov | `/jaringan` berupa aplikasi peta layar penuh dengan satu panel kiri. |
+| D-KJ2 | 25 Nov | `/jaringan` berupa aplikasi peta layar penuh dengan satu panel kiri. Tanpa gerbang. |
 | E-05 | 24 Des | Menu MECE sepuluh kelompok dari satu registri. Menggantikan menu 8 Nov. Penjaga: `public/inti/peta_situs.js`, `tests/gerbang-peta-situs.test.mjs`. |
 | E-06 | 24 Des | Halaman tumpang tindih digabung, alamat lama 301. Penjaga: `tests/rute-gabung.test.mjs`. |
 | E-07 | 24 Des | Istilah layar "energi terbarukan"; EBET hanya di teks hukum. Penjaga: `tests/gerbang-istilah.test.mjs`. |
-| E-08 | 24 Des | Warna hijau seperti situs; `tema.css` menang, `DESIGN-SYSTEM.md` mengikuti. Menggantikan C-05. |
-| E-09 | 24 Des | Patokan tampilan ditentukan pengerja. |
+| E-08 | 24 Des | Warna hijau seperti situs; `tema.css` menang, `DESIGN-SYSTEM.md` mengikuti. Menggantikan C-05. Penjaga: `public/inti/tema.css`, `tests/gerbang-kontras-token.test.mjs`. |
+| E-09 | 24 Des | Patokan tampilan ditentukan pengerja. Tanpa gerbang. |
 | E-10 | 24 Des | Tiga belas halaman energi memakai satu kerangka modul. Penjaga: `public/inti/modul.js`. |
 | E-11 | 24 Des | Beranda menjawab berurutan: kondisi nasional, yang berubah minggu ini, peluang proyek. Penjaga: `public/beranda.js`. |
 | E-33 | 25 Des | Tiap buku pengetahuan punya tab grafik dan diagram; angka grafik dari berkas data; berasumsi berlabel hipotesis. Penjaga: `tests/pengetahuan-figur.test.mjs`. |
@@ -175,12 +178,12 @@ Sumber semua baris: `docs/perencanaan/KEPUTUSAN-METI.md`. K = diputus pemilik, D
 | Keputusan | Tanggal | Bunyinya |
 | --- | --- | --- |
 | K15 | 7 Nov | TIDAK ada tombol isi data dummy di platform ini. Mengalahkan D18 dan aturan global dummy. Data contoh hanya fixture uji dan seed lokal atau pratinjau. Penjaga: `tests/hak.test.mjs`, `tests/migrasi.test.mjs`, `scripts/mesin/seed_lokal.mjs`. |
-| D18 | 7 Nov | DIGANTIKAN oleh K15 (semula tombol dummy di tiap halaman). |
+| D18 | 7 Nov | DIGANTIKAN oleh K15 (semula tombol dummy di tiap halaman). Tanpa gerbang. |
 | K17 | 7 Nov | Arah prioritas: pelacak proyek per daerah dan Rapor Transisi Energi kuartalan; data saling terhubung; peta rantai pasok PLTS 100 GW; regulasi ke proyek; profil proyek dwibahasa. Penjaga: `public/proyek.js`, `tests/proyek.test.mjs`, `tests/rapor_triwulan.test.mjs`. |
-| K18 | 7 Nov | Fitur JM-Q01 sampai Q14 dipilih (potensi vs realisasi, kesiapan investasi, pelacak tarif, pengadaan, linimasa regulasi, narasumber, rotasi jabatan, ikuti, kalender, kerja hijau, kalkulator manfaat, dana iklim, isu sosial, ASEAN). Yang tidak dipilih tidak dibuat tanpa permintaan. Butir "tanya data AI tidak dipilih" DIGANTIKAN E-17. |
+| K18 | 7 Nov | Fitur JM-Q01 sampai Q14 dipilih (potensi vs realisasi, kesiapan investasi, pelacak tarif, pengadaan, linimasa regulasi, narasumber, rotasi jabatan, ikuti, kalender, kerja hijau, kalkulator manfaat, dana iklim, isu sosial, ASEAN). Yang tidak dipilih tidak dibuat tanpa permintaan. Butir "tanya data AI tidak dipilih" DIGANTIKAN E-17. Tanpa gerbang. |
 | K20 | 7 Nov | Agenda METI bisa diberi notulensi (maks 30.000 karakter) dan foto (maks 40, maks 5 MB, EXIF dibuang), dilihat semua yang login, foto privat di R2. Penjaga: `migrations/0010_agenda_bukti.sql`, `src/agenda.js`, `tests/agenda.test.mjs`. |
 | K23 | 11 Nov | METI Wilayah mengelola data kegiatan provinsinya (peran `wilayah`). Penjaga: `src/meti_wilayah.js`, `src/wilayah_kelola.js`, `tests/meti-wilayah.test.mjs`. |
-| K24 | 11 Nov | Pembeda nyata anggota dan non-anggota, tier individu, mahasiswa, perusahaan; isi terkunci mengikuti C-23. Status: lihat Perlu dicek. |
+| K24 | 11 Nov | Pembeda nyata anggota dan non-anggota, tier individu, mahasiswa, perusahaan; isi terkunci mengikuti C-23. Status: lihat Perlu dicek. Tanpa gerbang. |
 | K25 | 11 Nov | Dua belas program METI 2027 sampai 2031 disediakan alatnya; peluncuran yang mengikat organisasi menunggu Pengurus Harian. Tanpa gerbang tunggal. |
 | K26 | 11 Nov | Daftar penyempurnaan disetujui (bug, buang Antara, satu daftar proyek, uji integrasi, bot, teks regulasi, pembeda anggota). Penjaga: `penyempurnaan-nov/TIKET.md`. |
 | K27 | 24 Des | Fitur Garuda-Eagle Forum yang relevan energi dibawa. Batas lama tetap: tanpa unduhan data terbuka publik dan kartu OG, wajib login, angka bersumber. Penjaga: `ADAPTASI-GEF.md`. |
@@ -203,13 +206,13 @@ Sumber semua baris: `docs/perencanaan/KEPUTUSAN-METI.md`. K = diputus pemilik, D
 | --- | --- | --- |
 | K3 | 7 Nov | Berjalan di Cloudflare. Penjaga: `wrangler.jsonc`. |
 | D2 | 7 Nov | Satu Worker dengan static assets, D1 untuk data tulis, R2 untuk berkas besar dan potret; layar membaca JSON. Penjaga: `wrangler.jsonc`, `src/worker.js`. |
-| D4 | 7 Nov | Tanpa build step dan framework; pustaka luar hanya CDN ber-SRI. Bagian "tanpa build step" DIGANTIKAN E-21; tanpa framework tetap. |
+| D4 | 7 Nov | Tanpa build step dan framework; pustaka luar hanya CDN ber-SRI. Bagian "tanpa build step" DIGANTIKAN E-21; tanpa framework tetap. Tanpa gerbang. |
 | E-21 | 24 Des | Teknik percepatan Sistem Pabrik dibawa: `public/` tetap sumber, saat terbit `bangun.mjs` menghasilkan `dist/`; batas ukuran hanya boleh turun. Penjaga: `scripts/mesin/bangun.mjs`, `tests/bangun.test.mjs`. |
 | E-44 | 25 Des | Nama lembaga dari berkas kecil, istilah dan data sub-tab dimuat saat dibuka, foto paling lebar 1.200 piksel, anggaran muat awal hanya turun. Penjaga: `scripts/pipa/potong_data.mjs`, `tests/potong-data.test.mjs`, `tests/e2e-browser/anggaran.spec.mjs`. |
 
 ### Belum diputus
 
-Butir bagian C yang belum dijawab keputusan bagian E. C-01, C-03, C-05, C-22 sudah dijawab (E-03, E-04, E-08, E-17). C-09 dijawab D20.
+Butir bagian C yang belum dijawab keputusan bagian E. C-01, C-03, C-05, C-22 sudah dijawab (E-03, E-04, E-08, E-17). C-09 dijawab D20; C-19 (port direktori dulu) sudah terlaksana.
 
 | Hal | Bawaan sementara | Dampaknya |
 | --- | --- | --- |
@@ -241,13 +244,16 @@ Butir bagian C yang belum dijawab keputusan bagian E. C-01, C-03, C-05, C-22 sud
 
 Hal yang ditemukan saat menyusun buku ini. Belum diputus dan tidak diubah.
 
-1. D22 dan K24: rancangan `0042_akun_tier.sql` ada di `penyempurnaan-nov/DESAIN-TEKNIS.md`, tetapi tidak ditemukan tabel `akun_tier` di `migrations/`. Nomor 0042 dipakai untuk hal lain. Pembeda tier anggota dianggap belum terpasang sampai dibuktikan.
-2. C-27: `src/worker.js` (`PUBLIK`, `API_KTA_PUBLIK`) membuka verifikasi sertifikat acara dan akademi tanpa login, sedangkan bawaan C-27 menyebut tidak dibuka.
-3. `public/inti/tema.css` menyebut gerbang `gerbang-token-meti` dan `gerbang-tema-kembar`. Kedua nama berkas itu tidak ada di `tests/`; periksa apakah berganti nama.
-4. `CHANGELOG.md` memberi versi 1.0.0 tanggal 26 Desember 2026, sehari setelah tanggal berlaku buku ini.
-5. Selesai 25 Des 2026: `AGENTS.md` bagian 3.3 mengikuti `docs/ATURAN-PEMILIK.md` butir X4 (hanya `main`).
-6. `wrangler.jsonc` memakai `run_worker_first` berupa daftar dengan pengecualian aset (`/fonts/*`, `/inti/*`, `/i18n/*`), sedangkan teks D19 menyebut `true`.
-7. E-25 meminta panitia, simulasi, dan pasal AD/ART sebelum pemungutan suara dipakai memilih pengurus; status ketiganya tidak ada di repo.
+1. D22 dan K24: rancangan migrasi `0042_akun_tier.sql` ada di `penyempurnaan-nov/DESAIN-TEKNIS.md`, tetapi tidak ditemukan tabel `akun_tier` di `migrations/`. Nomor 0042 dipakai `0042_minat_fakta.sql`. Pembeda tier anggota dianggap belum terpasang sampai dibuktikan.
+2. C-27: `src/worker.js` (`PUBLIK`, `API_KTA_PUBLIK`) membuka verifikasi sertifikat acara dan akademi tanpa login, sedangkan bawaan C-27 menyebut tidak dibuka. Kedua rute tercatat di `tests/e2e/cakupan.json` bagian `publik`, tetapi tidak di teks D24; begitu juga `/api/masuk/totp` dan `/api/wa/*`.
+3. K27 dan `ADAPTASI-GEF.md` menyebut tanpa kartu OG, tetapi `src/og.js` melayani `/og/` dan `src/sematan.js` melayani `/sematan/` tanpa login (angka ringkas publik), sementara K18 tidak memilih widget sematan.
+4. `/tentang` bertanda `publik: 1` di `public/inti/peta_situs.js`, tetapi tidak cocok dengan regex `PUBLIK` di `src/worker.js`, sehingga tamu dialihkan ke `/masuk`.
+5. D14 menyebut `data/daftar-tolak.json` privat di R2 dan berlaku di mana pun. Yang ada di kode: daftar lokal `data-panen/orang/daftar-tolak-calon.jsonl` untuk beberapa pipa; `scripts/pipa/potret.mjs` tidak menyaringnya.
+6. D23 menyebut rute bot hanya-baca bersecret `BOT_RAHASIA`; nama itu tidak ada di `src/`, `scripts/`, maupun `.github/`.
+7. `public/inti/tema.css` menyebut gerbang `gerbang-token-meti`, `gerbang-tema-kembar`, dan `gerbang-kontras-aksen`. Ketiga nama itu tidak ada di `tests/`; periksa apakah berganti nama.
+8. `CHANGELOG.md` memberi versi 1.0.0 tanggal 26 Desember 2026, sehari setelah tanggal berlaku buku ini.
+9. `wrangler.jsonc` memakai `run_worker_first` berupa daftar dengan pengecualian aset (`/fonts/*`, `/inti/*`, `/i18n/*`), sedangkan teks D19 menyebut `true`.
+10. E-25 meminta panitia, simulasi, dan pasal AD/ART sebelum pemungutan suara dipakai memilih pengurus; status ketiganya tidak ada di repo.
 
 ## Prinsip kerja
 
@@ -312,7 +318,7 @@ Lima syarat otomasi: (1) mesin tidak menimpa isian orang; (2) hasil otomasi lewa
 
 ## Selera tampilan
 
-Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar menjaganya; yang tidak, tercatat di `tests/buku-peta.json` (uji sebagian di bagian `uji`, belum bisa diperiksa mesin di bagian `mata`). Sumber pokok: `docs/ATURAN-PEMILIK.md`, `docs/perencanaan/KEPUTUSAN-METI.md` (E menang), `DESIGN-SYSTEM.md`, `GAYA-TULIS.md`, dan kode. Urutan bila bertentangan: kata pemilik terbaru, KEPUTUSAN-METI, kode, dokumen lain.
+Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar menjaganya; yang tidak, tercatat di `tests/buku-peta.json` (uji sebagian di bagian `uji`, belum bisa diperiksa mesin di bagian `mata`). Sumber pokok: `docs/ATURAN-PEMILIK.md`, `docs/perencanaan/KEPUTUSAN-METI.md` (E menang), `docs/perencanaan/DESIGN-SYSTEM.md` (selanjutnya `DESIGN-SYSTEM.md`), `docs/perencanaan/GAYA-TULIS.md`, dan kode. Urutan bila bertentangan: kata pemilik terbaru, KEPUTUSAN-METI, kode, dokumen lain.
 
 ### Warna dan merek
 
@@ -320,15 +326,15 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 2. Hex warna hanya di `tema.css`; CSS lain memakai `var(--...)`, supaya palet dan dua tema diganti di satu tempat. `direktori.css` warisan dikecualikan dari gerbang layar dan dijaga utang SR-006. Warna literal `rgb()`, `hsl()`, dan nama warna di luar `tema.css` hanya boleh berkurang (utang SR-005 di `tests/seragam.json`). Gerbang: `tests/gerbang-layar-statis.test.mjs`, `tests/seragam.test.mjs`.
 3. Tema gelap punya dua blok (`@media` dan `[data-theme="dark"]`) yang isinya sama persis, dan tiap token warna gelap punya pasangan terang. Gerbang: `tests/seragam.test.mjs`.
 4. Tema gelap adalah hijau gelap yang turun satu tingkat, bukan hitam; kepala situs tetap lebih gelap daripada kartu (`DESIGN-SYSTEM.md` aturan token 4).
-5. Setiap pasangan teks dan latar memenuhi WCAG AA 4,5:1 di terang dan gelap; status dan batas kontrol 3:1. Gerbang: `tests/gerbang-kontras-token.test.mjs`.
+5. Setiap pasangan teks dan latar memenuhi WCAG AA 4,5:1 di terang dan gelap; status dan batas kontrol 3:1 (`DESIGN-SYSTEM.md` 2.1). Uji hanya memeriksa ambang teks 4,5:1, bukan 3:1. Gerbang: `tests/gerbang-kontras-token.test.mjs`.
 6. Teks di atas isian aksen memakai `--on-accent` di atas `--accent-isi` dengan rasio paling rendah 4,5:1. Gerbang: `tests/gerbang-aksesibilitas-dasar.test.mjs`, `tests/gerbang-kontras-token.test.mjs`.
-7. `--accent` untuk teks dan tautan, `--accent-isi` untuk isian; keduanya tidak ditukar. Cyan dan lime tidak dipakai sebagai teks di latar terang (1,92:1 dan 1,62:1).
+7. `--accent` untuk teks dan tautan, `--accent-isi` untuk isian; keduanya tidak ditukar. Cyan dan lime tidak dipakai sebagai teks di latar terang (1,92:1 dan 1,62:1, `DESIGN-SYSTEM.md` 2.1).
 8. Isi grafik dan peta memakai `--isi-data`, bukan `--brand`, karena di tema gelap `--brand` menyatu dengan kartu. Gerbang: `tests/warna-isi-data.test.mjs`.
 9. Warna hanya penguat: status selalu bertulisan atau berikon bernama, tidak hanya warna (`DESIGN-SYSTEM.md` 2.1).
 10. Arti warna status baku: merah belum atau gagal, biru terkirim atau aktif, hijau selesai, kuning menunggu atau telat; legenda memakai label Indonesia (`ATURAN-PEMILIK.md` G11). `--bad` dipakai jarang, hanya untuk galat dan aksi merusak.
 11. Tidak ada warna per sektor di kartu dan tabel; sektor dibedakan ikon dan label. Warna topik `--tp-*` dipakai pada tanda teknologi dan seri grafik (pemilik 8 Nov 2026, komentar di `tema.css`).
 12. Tidak ada KAPITAL penuh yang sampai ke mata: CSS tanpa `uppercase` dan `small-caps`, nama di data publik berhuruf biasa (`ATURAN-PEMILIK.md` L3). Gerbang: `tests/gerbang-tanpa-kapital.test.mjs`.
-13. Situs tidak menyebut METI netral dan tidak memberi bintang mitra strategis pada METI, METI Wilayah, METI Institute, atau METI Energi Muda (keputusan D13).
+13. Situs tidak menyebut METI netral (`DESIGN-SYSTEM.md` 9) dan tidak memberi bintang mitra strategis pada METI, METI Wilayah, METI Institute, atau METI Energi Muda (keputusan D13).
 
 ### Huruf dan tulisan
 
@@ -336,7 +342,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 15. Ukuran huruf hanya dari skala token `--t-*`; tidak ada `px`, `rem`, atau `em` lepas di CSS layar. Gerbang: `tests/gerbang-tipografi.test.mjs`.
 16. Tebal huruf hanya 400, 600, atau 700. Gerbang: `tests/gerbang-tipografi.test.mjs`.
 17. Angka memakai angka tabular (`font-variant-numeric: tabular-nums`) supaya kolom dan kartu sejajar; tanpa huruf monospace atau kode. Gerbang: `tests/gerbang-tipografi.test.mjs`.
-18. Tanpa em dash, en dash, titik tengah sebagai pemisah, dan emoji di berkas tampilan dan kamus; pakai titik, koma, titik dua, atau baris baru (`ATURAN-PEMILIK.md` L1 dan L2). Gerbang hanya menangkap em dash dan titik tengah; en dash dan emoji baru ditangkap `scripts/mesin/periksa_tulisan.mjs`. Gerbang: `tests/gerbang-layar-statis.test.mjs`.
+18. Tanpa em dash, en dash, titik tengah sebagai pemisah, dan emoji di berkas tampilan dan kamus; pakai titik, koma, titik dua, atau baris baru (`ATURAN-PEMILIK.md` L1 dan L2). Uji layar menolak em dash dan titik tengah; en dash dan emoji di kamus id, en, dan `data/teks_*.json` ikut utang gaya tulis yang hanya boleh turun (kamus zh tidak dipindai). Gerbang: `tests/gerbang-layar-statis.test.mjs`, `tests/gerbang-tulisan.test.mjs`.
 19. Tanda panah sebagai teks (U+2192 dan turunannya) tidak ada di JS dan kamus; panah digambar sebagai ikon. Gerbang: `tests/gerbang-tanpa-panah.test.mjs`.
 20. Tautan tidak bergaris bawah dalam keadaan diam; garis bawah hanya pada `:hover` atau `aria-sort`. Gerbang: `tests/gerbang-tanpa-garis-bawah.test.mjs`.
 21. Paragraf isi rata kiri-kanan (`text-align:justify; hyphens:auto`); judul, sel tabel, dan keterangan rata kiri (`ATURAN-PEMILIK.md` L7).
@@ -368,7 +374,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 ### Tata letak dan ruang
 
 43. Tidak ada elemen dempet: kartu tidak menempel atau menimpa tepi kepala halaman, ada jarak antar baris, isi tidak menempel tepi wadah (`ATURAN-PEMILIK.md` T1).
-44. Jarak antar kartu memakai `--gap` (12 px); gutter halaman `--gut` 16, 24, 32 px; lebar maksimum `--maks` 1600 px.
+44. Jarak antar kartu memakai `--gap` (12 px); gutter halaman `--gut` 16, 24, 32 px; lebar maksimum `--maks` 1600 px. `ATURAN-PEMILIK.md` T2 menulis 16 sampai 24 px; kode dan `DESIGN-SYSTEM.md` 2 yang dipakai.
 45. Kartu satu baris sama tinggi; tidak ada ruang kosong di kanan atau kolom kosong. Kolom tak berisi membuat tata letak jadi satu kolom (`ATURAN-PEMILIK.md` T3, T6, T12).
 46. Kepala halaman berbentuk sama: `h1` berada di dalam `.jm-kh` dengan eyebrow berikon. Gerbang: `tests/gerbang-kepala-halaman.test.mjs`.
 47. Sisi kanan kepala halaman tidak kosong: berisi ubin angka, gambar, atau kartu fakta (pemilik 8 Nov 2026). Gerbang: `tests/gerbang-kepala-halaman.test.mjs`.
@@ -377,13 +383,13 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 50. Di 1440, 1280, dan 375 sampai 390 px tidak ada gulir ke samping halaman; yang meluap jadi kolom sendiri (`ATURAN-PEMILIK.md` T24, T25).
 51. Halaman memakai kepala situs bersama dan menu dari satu registri; tidak ada halaman berpalet atau berkepala sendiri. Gerbang: `tests/gerbang-layar-statis.test.mjs`, `tests/gerbang-peta-situs.test.mjs`.
 52. Sebuah halaman paling banyak enam tab; bagian pendamping dilipat, daftar panjang berpaginasi (keputusan E-41).
-53. Kartu rincian, lembar, dan dialog mengikuti tinggi isinya; tanpa label bagian yang mengulang judul (`ATURAN-PEMILIK.md` T20).
+53. Kartu rincian, lembar, dan dialog mengikuti tinggi isinya; tanpa label bagian yang mengulang judul (`ATURAN-PEMILIK.md` T20). Kaki pop-up dengan lebih dari satu tombol: sebaris, sama lebar, ujung ke ujung (T23).
 
 ### Kontrol dan navigasi
 
-54. Deretan tab, segmen, dan pilihan selalu ujung ke ujung, lebar sama, rata tengah; berlaku juga di dalam kartu (`ATURAN-PEMILIK.md` K1, aturan nomor satu). Gerbang: `tests/gerbang-ujung.test.mjs`.
+54. Deretan tab, segmen, dan pilihan selalu ujung ke ujung, lebar sama, rata tengah; berlaku juga di dalam kartu (`ATURAN-PEMILIK.md` K1, aturan nomor satu); tiap tombol di deretan berikon (K5, belum dijaga uji). Gerbang: `tests/gerbang-ujung.test.mjs`.
 55. Pilihan lebih dari tiga dibagi beberapa baris yang tetap rata penuh, tinggi minimal 44 px, teks tidak terpotong (`ATURAN-PEMILIK.md` K2).
-56. Yang terpilih ditandai jelas dengan warna merek dan `aria-selected` atau `aria-current`, bukan cincin atau warna pudar (`ATURAN-PEMILIK.md` K3; di kode `.jm-tab` memakai garis aksen dan latar `--soft-hijau`).
+56. Yang terpilih ditandai jelas dengan warna merek dan `aria-selected` atau `aria-current`, bukan cincin atau warna pudar (`ATURAN-PEMILIK.md` K3 meminta pil `--brand` bertulisan putih; menu kepala begitu, `.jm-tab` memakai garis dan teks aksen, subnav menambah latar `--soft-hijau`).
 57. Deretan `role="tablist"` bisa dipindah dengan panah, Home, End, dari satu pendengar bersama di `public/inti/umum.js`.
 58. Tiap item menu punya ikon berbeda yang ada di sprite dan label tiga bahasa (pemilik 8 Nov 2026). Gerbang: `tests/gerbang-peta-situs.test.mjs`, `tests/gerbang-ikon-nav.test.mjs`.
 59. Tiap halaman punya tepat satu rumah di `public/inti/peta_situs.js`; menu, subnav, remah roti, dan pencarian membacanya (keputusan E-05). Gerbang: `tests/gerbang-peta-situs.test.mjs`, `tests/remah.test.mjs`.
@@ -392,7 +398,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 62. Semua halaman bertaut: nama pemilik, penerbit, dan provinsi dicetak sebagai tautan lewat `public/inti/tautan.js`, rincian memasang panel Terkait (pemilik 8 Nov 2026). Gerbang: `tests/gerbang-bertaut.test.mjs`.
 63. Tiap `<select>` berikon lewat `data-ikon` (pemilih bercari di `public/inti/pilih.js`); select asli harus menyatakan `data-asli`. Gerbang: `tests/gerbang-pilih.test.mjs`.
 64. Tombol ikon polos tanpa garis, kotak, atau latar; tiap tombol ikon punya `aria-label` dan `title` (`ATURAN-PEMILIK.md` K6 dan bentrok X5).
-65. Aksi berupa ikon bertooltip, bukan tombol bertulisan; dua aksi berbeda tidak memakai ikon sama (`ATURAN-PEMILIK.md` K7 dan G, bawaan Sistem Pabrik butir 101).
+65. Aksi berupa ikon bertooltip, bukan tombol bertulisan; dua aksi berbeda tidak memakai ikon sama (`ATURAN-PEMILIK.md` K7; dibawa dari Sistem Pabrik butir 101).
 66. Sasaran sentuh paling kecil 44 px; area klik diperluas tanpa kotak terlihat (`--target`).
 67. Daftar panjang memakai paginasi bernomor dari `paginasiHtml`; tidak ada tombol halaman buatan sendiri. Gerbang: `tests/gerbang-paginasi.test.mjs`.
 68. Tidak ada tombol "Tampilkan lagi", "lebih banyak", atau "lebih sedikit" (pemilik). Gerbang: `tests/gerbang-paginasi.test.mjs`.
@@ -403,7 +409,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 
 71. Semua tabel data memakai satu kelas `.jm-tabel` dari `public/inti/jm.css` di dalam `.jm-gulir` (`ATURAN-PEMILIK.md` B1).
 72. Kepala tabel satu gradien merek, rata tengah, garis aksen di bawah, tanpa kapital penuh (keputusan D21).
-73. Kolom label rata kiri, angka rata kanan `tabular-nums` (keputusan D21; bentrok X2 di `ATURAN-PEMILIK.md`).
+73. Kolom label rata kiri, angka rata kanan `tabular-nums`, baris total sejajar kolom angkanya (keputusan D21; bentrok X2 dan butir B15 di `ATURAN-PEMILIK.md`).
 74. Tabel di HP berubah jadi kartu: tiap sel membawa `data-label` (atau `data-l`) sebagai nama kolomnya.
 75. Zebra halus, hover lembut, garis bawah tipis; warna zebra dari token `--surface` (`ATURAN-PEMILIK.md` B3).
 76. Semua kolom bisa diurutkan lewat kepala kolom ber-`aria-sort`; tabel berhalaman mengurutkan seluruh data sebelum dipotong (`ATURAN-PEMILIK.md` B4).
@@ -422,7 +428,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 86. Data disajikan sebagai grafik sungguhan (batang atau kolom dengan nilai), bukan baris teks berjarak lebar (`ATURAN-PEMILIK.md` G1). Angka ditulis di grafik, termasuk nilai kecil (G3).
 87. Satu mesin grafik untuk seluruh situs (`public/grafik.js`, `public/inti/analisis_grafik.js`, `public/inti/analisis_konsultan.js`); grafik dipilih menurut pesan (keputusan E-35).
 88. Donat banyak irisan, sumbu ganda, dan radar tidak dipakai (keputusan E-35).
-89. Grafik bertooltip saat hover, sentuh, dan fokus papan ketik; pembanding rata-rata kelompok muncul di tooltip (`public/inti/tip_grafik.js`). Gerbang: `tests/gerbang-grafik-tooltip.test.mjs`, `tests/grafik_sebar.test.mjs`.
+89. Grafik bertooltip saat hover, sentuh, dan fokus papan ketik; pembanding rata-rata kelompok muncul di tooltip (`public/inti/tip_grafik.js`). Kursor `help` tidak dipakai (`ATURAN-PEMILIK.md` I9). Gerbang: `tests/gerbang-grafik-tooltip.test.mjs`, `tests/grafik_sebar.test.mjs`.
 90. Grafik digambar ulang menurut lebar wadah dengan teks minimal 12 px. Gerbang: `tests/grafik_lebar.test.mjs`.
 91. Teks nilai batang tidak keluar dari bidang gambar. Gerbang: `tests/grafik-batang.test.mjs`.
 92. Tidak ada batang progres bertumpuk di atas lintasan abu-abu; pakai pil berlabel titik warna atau grafik batang sungguhan (`ATURAN-PEMILIK.md` G4). Gerbang: `tests/gerbang-tanpa-progress.test.mjs`.
@@ -463,7 +469,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 118. Tidak ada teks Indonesia tertanam di JS layar baru; semua lewat `t(kunci)` atau `data-i18n`, dan teks HTML awal sama dengan kamus ID. Gerbang: `tests/gerbang-i18n.test.mjs`.
 119. Di layar ditulis "energi terbarukan"; "EBT" hanya dalam nama resmi, EBET hanya di teks hukum (keputusan E-07). Gerbang: `tests/gerbang-istilah.test.mjs`.
 120. Sapaan "Anda" (gerbang berjalan; `DESIGN-SYSTEM.md` 7 masih menulis "kamu", kode yang menang). Gerbang: `tests/gerbang-istilah.test.mjs`.
-121. Bahasa lugas tanpa kontras retoris, kata sanjung, ajakan iklan, pengantar kosong, sumber kabur, dan sisa obrolan (`GAYA-TULIS.md`). Gerbang: `tests/gerbang-tulisan.test.mjs`.
+121. Bahasa lugas tanpa kontras retoris, kata sanjung, ajakan iklan, pengantar kosong, sumber kabur, dan sisa obrolan (`GAYA-TULIS.md`). Pola yang bisa dibaca mesin ditahan sebagai utang di teks id dan en (batas 36, hanya boleh turun). Gerbang: `tests/gerbang-tulisan.test.mjs`.
 122. Catatan kerja internal (cara memanen, nama berkas, "potret", "korpus") tidak tampil ke pembaca (keputusan E-38). Gerbang: `tests/gerbang-teks-internal.test.mjs`, `tests/tanpa-nama-berkas.test.mjs`.
 123. Isi data yang belum punya terjemahan memakai versi Indonesia lewat `bahasaData()`, bukan `bahasa()` (keputusan D10).
 124. Singkatan dan istilah teknis punya arti yang bisa dibuka (`public/inti/istilah.js`) supaya pembaca umum paham (dibawa dari Sistem Pabrik butir 110).
@@ -495,7 +501,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 144. Unggah di layar lewat `unggahHtml()` dengan batas ukuran dan jenis yang tertulis di bantuan isian.
 145. Koreksi data wajib memuat nilai yang benar, sumber, dan dokumen; tayang sesudah disetujui admin dan bukan oleh pengusulnya (keputusan E-22). Gerbang: `tests/koreksi-bukti.test.mjs`.
 146. Kiriman tidak disetujui oleh pengirimnya sendiri di event, halaman lembaga, dan alur organisasi.
-147. Keadaan memuat pakai kerangka `hantuHtml()`, kosong pakai `kosongHtml()` dengan satu aksi, galat pakai `galatHtml()` dengan tombol Coba lagi (keputusan D21).
+147. Keadaan memuat pakai kerangka `hantuHtml()`, kosong pakai `kosongHtml()` dengan satu aksi, galat pakai `galatHtml()` dengan tombol Coba lagi (keputusan D21). Keadaan luring juga dirancang (`ATURAN-PEMILIK.md` T26).
 
 ### Halaman profil dan rincian
 
@@ -520,7 +526,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 ### Ekspor dan bagikan
 
 162. Ekspor Excel memakai `public/inti/xlsx.js`: angka tetap angka, teks tidak menjadi rumus, tanpa pustaka dari luar.
-163. CSV ber-BOM, pemisah titik koma, desimal koma, rumus dinetralkan. Gerbang: `tests/tabel_data.test.mjs`.
+163. CSV publik ber-BOM, pemisah titik koma, desimal koma, rumus dinetralkan (`public/inti/tabel_data.js`). CSV tabel admin ber-BOM tetapi berpemisah koma (`public/admin_tabel_rumus.js`). Gerbang: `tests/tabel_data.test.mjs`.
 164. Tiap seksi bisa diunduh PNG, PDF (cetak), atau CSV lewat `aksiHtml()`, dan sitasinya membawa sumber serta tanggal.
 165. Lembar poster mencetak sumber dan tanggal tiap angka dan muat di kanvas. Gerbang: `tests/poster.test.mjs`.
 166. Bagikan dan sematan publik memberi atribusi dan tautan balik; halaman lain tetap menolak dibingkai. Gerbang: `tests/sematan.test.mjs`.
@@ -538,7 +544,7 @@ Selera umum pabrik hanya dibawa bila tidak bentrok. Baris di bawah TIDAK berlaku
 | Jarak antar kartu | 10 px | `--gap` 12 px | `tema.css`, `DESIGN-SYSTEM.md` 2 |
 | Huruf | Inter isi dan Plus Jakarta Sans judul | Inter untuk judul dan isi | `tema.css` |
 | Ikon | Tidak pernah dibungkus lingkaran berlatar | Ikon penegas boleh berlingkaran lembut; tombol ikon tetap polos | `DESIGN-SYSTEM.md` 8 |
-| Tombol Salin | Dilarang, tautan dibuka atau dikirim WA | Ada salin tautan dan salin kutipan untuk sitasi | `public/inti/komponen.js` |
+| Tombol Salin | Dilarang, tautan dibuka atau dikirim WA | Ada salin tautan dan salin kutipan untuk sitasi | `public/inti/komponen.js`, `public/inti/aksi_ex.js` |
 | Ringkasan di atas layar | Tanpa ubin angka paling atas | Kepala halaman membawa ubin angka, gambar, atau fakta | `tests/gerbang-kepala-halaman.test.mjs` |
 | Chip "Semua" | Strip status tanpa tombol Semua | Chip saringan punya "Semua" | `DESIGN-SYSTEM.md` 6.7 |
 | Isian angka | Titik ribuan tampil saat diketik, tanpa `type="number"` | Isian angka `type="number"` di `borang.js` | `public/inti/borang.js`; ubah bila pemilik meminta |
@@ -560,24 +566,24 @@ Halaman baru dirakit dari komponen di `public/inti/`. Fitur, layar, atau tabel y
 | Halaman gabungan | `tabHalaman()` dan `pasangSekali()` dari `inti/tab_halaman.js` | tab tanpa hash |
 | Kepala halaman | `.jm-kh` dengan `khUbin()`, `khSisi()`, `khFaktaHtml()` dari `inti/kh.js` | `h1` telanjang |
 | Kartu bagian | `exHtml()` dari `inti/komponen.js` | `div` atau `h2` sendiri |
-| Bilah cari dan saring | `cariHtml`, `pilihHtml`, `hapusHtml`, `hitungHtml` | select atau input gaya sendiri |
+| Bilah cari dan saring | `cariHtml`, `pilihHtml`, `hapusHtml`, `hitungHtml` dari `inti/komponen.js` | select atau input gaya sendiri |
 | Tab dalam halaman | `.jm-tab` dengan `role="tablist"`, `tabTautan()` | deretan rata kiri |
 | Tabel publik | `table.jm-tabel` di `.jm-gulir`, tiap `td` ber-`data-label` | tabel polos |
-| Tabel admin | `pasangTabel()` dari `admin_tabel.js` | cari, saring, dan CSV sendiri |
-| Paginasi | `paginasiHtml`, `navLokal`, `pasangLokal`, `perLayar`, `sorotHalaman` | tombol halaman atau "Tampilkan lagi" |
+| Tabel admin | `pasangTabel()` dari `public/admin_tabel.js` | cari, saring, dan CSV sendiri |
+| Paginasi | `paginasiHtml`, `navLokal`, `pasangLokal`, `perLayar`, `sorotHalaman` dari `inti/paginasi.js` | tombol halaman atau "Tampilkan lagi" |
 | Angka, tanggal, rupiah | `angka()`, `tanggal()` dari `i18n.js`; `rupiah()` dari `inti/umum.js` | `toFixed` untuk tampilan, `toLocaleString` |
 | Teks | `t(kunci)` di `public/i18n/*.json`, `data-i18n` | teks Indonesia di JS |
 | Isian ke HTML | `esc()` | `${}` mentah (dijaga `tests/gerbang-innerhtml.test.mjs`) |
-| Ikon | `ikon(nama)` dari sprite, `ikonTek`, `pilTek`, `pilStatus` | emoji, pustaka ikon baru |
+| Ikon | `ikon(nama)` dari sprite, `ikonTek` dan `pilTek` (`inti/ikon_tek.js`), pil status `.jm-pil` | emoji, pustaka ikon baru |
 | Tautan entitas | `tautProyek`, `tautOrg`, `tautOrang`, `tautRegulasi`, `tautProvinsi` dari `inti/tautan.js` | nama polos |
 | Sambungan | `terkaitHtml(jenis, id)` | daftar terkait buatan tangan |
-| Sumber dan bukti | `sumberHtml()`, `buktiHtml()`, `estPil()`, `hipPil()` | teks sumber panjang |
-| Keadaan | `hantuHtml`, `kosongHtml`, `galatHtml`, `pesanHtml` | spinner penuh layar, pesan mentah |
+| Sumber dan bukti | `sumberHtml()` (`inti/komponen.js`); `buktiHtml()`, `estPil()`, `hipPil()` (`inti/bukti.js`) | teks sumber panjang |
+| Keadaan | `hantuHtml`, `kosongHtml`, `galatHtml`, `pesanHtml` dari `inti/umum.js` | spinner penuh layar, pesan mentah |
 | Panggil server | `api()` dari `inti/umum.js` | `fetch` tanpa header `x-pb` untuk tulis |
 | Grafik | `grafik.js` (`kolom`, `batang`, `dumbbell`, `garis`, `treemap`, `sebar`, `gantt`) atau `grafikHtml()` | pustaka grafik baru |
-| Peta | `muatMapLibre()`, `inti/peta_indonesia.js`, `geserPanel()` | peta atau panel baku sendiri |
-| Formulir | `jendelaBorang()`, `medanHtml()`, `unggahHtml()` | dialog buatan sendiri |
-| Aksi seksi | `aksiHtml()`, `bagikanHtml()`, `unduhRegHtml()` | `navigator.share` sendiri |
+| Peta | `muatMapLibre()` (`inti/maplibre.js`), `inti/peta_indonesia.js`, `geserPanel()` (`inti/panel_geser.js`) | peta atau panel baku sendiri |
+| Formulir | `jendelaBorang()`, `medanHtml()` (`inti/borang.js`); `unggahHtml()` (`inti/unggah.js`) | dialog buatan sendiri |
+| Aksi seksi | `aksiHtml()` (`inti/aksi_ex.js`); `bagikanHtml()`, `unduhRegHtml()` (`inti/komponen.js`) | `navigator.share` sendiri |
 | Unduh Excel | `buatXlsx()` dari `inti/xlsx.js` | pustaka dari luar |
 | Klik berat | chrome dulu, isi lewat `nanti()`, ketik lewat `debounce()` | render sinkron di handler |
 
@@ -605,7 +611,7 @@ Dipakai untuk semua tabel data. Butir selera bab Tabel adalah rincian penegakann
 - Paginasi `paginasiHtml`; di ponsel paling banyak 8 baris per halaman (`perLayar`).
 - Kosong: kepala kolom tetap, satu baris keterangan dan satu aksi.
 - Di HP tiap baris jadi kartu dengan nama kolom dari `data-label`.
-- Ekspor CSV ber-BOM dan `;`, rumus dinetralkan; Excel dari `buatXlsx` dengan lembar Sumber bila diberi.
+- Ekspor CSV ber-BOM, rumus dinetralkan: tabel publik berpemisah `;`, tabel admin berpemisah koma. Excel dari `buatXlsx`; ekspor seksi menambah lembar Sumber (`public/inti/aksi_menu.js`).
 - Sel tanpa angka kredibel berisi tanda hubung, bukan nol; sel turunan membawa EST.
 
 ## Pola data dan angka
@@ -621,10 +627,14 @@ Dipakai untuk semua tabel data. Butir selera bab Tabel adalah rincian penegakann
 - Data contoh fiktif hanya fixture uji dan seed lokal, tidak pernah lewat tombol (K15).
 - Status berpindah dan putusan tercatat di `jejak`; jejak tidak bisa diubah (`tests/hak.test.mjs`).
 - Repo publik: tanpa rahasia, data pribadi, atau `account_id`; data pribadi hanya di lapis yang berhak.
-- Waktu memakai WIB; tanggal disimpan `YYYY-MM-DD`, waktu detik unix (`public/i18n.js`).
+- Waktu memakai WIB; tanggal disimpan `YYYY-MM-DD`, waktu detik unix (`public/inti/borang.js`, tampil lewat `public/i18n.js`).
 
 ### Perlu dicek
 
+- Gaya tulis: `tests/gerbang-tulisan.test.mjs` masih membawa utang 36 pelanggaran; kamus zh tidak dipindai.
+- `ATURAN-PEMILIK.md` K3 (pilihan terpilih berupa pil `--brand`) belum diikuti `.jm-tab`.
+- Kontras 3:1 untuk status dan batas kontrol belum diuji mesin.
+- CSV tabel admin berpemisah koma, CSV publik titik koma; belum diputus mana yang diseragamkan.
 - Komentar `public/inti/tema.css` menyebut `tests/gerbang-kontras-aksen.test.mjs` yang tidak ada; yang menjaga adalah `tests/gerbang-aksesibilitas-dasar.test.mjs`.
 - `DESIGN-SYSTEM.md` masih menyebut Poppins, sapaan "kamu", pita draf, dan beberapa gerbang (`gerbang-token-meti`, `gerbang-kontras`, `direktori-seg`) yang tidak ada dengan nama itu. Kode yang menang.
 - Apakah daftar tolak (D14) disaring di semua lapis tampilan, belum ada uji selain Tanya AI.

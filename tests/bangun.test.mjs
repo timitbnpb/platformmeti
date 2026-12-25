@@ -69,6 +69,6 @@ test("kunciDipakai: kunci utuh, awalan yang disambung, dan kode kerangka modul",
 
 test("halaman yang menanam kartu Ruang Analisis terdaftar di HAL_ANALISIS, supaya teks paketnya ikut", () => {
   const pub = new URL("../public/", import.meta.url), KE = { "o.js": "/o", "p.js": "/p", "data.js": "/data", "pengetahuan.js": "/pengetahuan", "ruang-analisis.js": "/ruang-analisis", "wilayah_profil.js": "/wilayah" };
-  const pakai = readdirSync(pub).filter((f) => f.endsWith(".js") && /tanamAnalisis|\/inti\/analisis_kartu\.js|["']\/analisis\/(?!alat\.js)/.test(readFileSync(new URL(f, pub), "utf8")));
+  const pakai = readdirSync(pub).filter((f) => f.endsWith(".js") && /tanamAnalisis|\/inti\/analisis_kartu\.js|["']\/analisis\/(?!alat\.js|kartu\.css)/.test(readFileSync(new URL(f, pub), "utf8")));
   for (const f of pakai) assert.ok(HAL_ANALISIS.has(KE[f]), f);
 });

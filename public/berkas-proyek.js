@@ -33,24 +33,26 @@ async function hitung(id, isian) {
   const D = buatD(data, berkas), { m } = nilaiAwal(alat, D, isian), b = bahasaData();
   return { alat, m, data, berkas, h: jalankan(alat, m, D), tt: (k) => teks[b]?.[k] ?? umum[b]?.[k] ?? teks.id[k] ?? umum.id[k] ?? k };
 }
+/** Kaki grafik hasil hitungan: asumsi alat Hitung yang dipakai, beserta sumber dan tanggalnya. */
+const kakiHitungHtml = (sumber) => sumberHtml(sumber.filter((s) => /^https:/.test(s.url)).map((s) => ({ url: s.url, nama: s.judul, tanggal: String(s.tahun) })));
 const nilaiTeks = (v, s, tt) => (v == null || !Number.isFinite(v) ? "-" : s === "Rp" ? rupiah(v, { ringkas: true }) : `${angka(v, { desimal: Math.abs(v) >= 100 || Number.isInteger(v) ? 0 : Math.abs(v) >= 10 ? 1 : 2 })}${s === "%" ? "%" : " " + (tt("satuan." + s) === "satuan." + s ? s : tt("satuan." + s))}`);
 const petakHtml = (a) => `<dl class="pr-kpi">${a.map(([l, v]) => `<div><dt>${esc(l)}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`;
 const keAlat = (id, isian) => `/hitung#${id}?${keAlamat(isian)}`;
 
 async function biayaHtml(b) {
-  const { h, tt } = await hitung(b.alat, b.isian);
+  const { h, tt, berkas } = await hitung(b.alat, b.isian);
   if (h.tolak.length) return seksiHtml("biaya", kosongTeksHtml());
   const u = h.ukuran ?? {}, ukur = [["irr", u.irr == null ? null : u.irr * 100, "%"], ["npv", u.npv, "Rp"], ["balik", u.balik, "tahun"], ["lcoe", u.lcoe, "Rp/kWh"], ["dscr", u.dscr, "x"]].filter(([, v]) => v != null);
   const utama = h.utama.map((x) => [tt("hasil." + x.id), nilaiTeks(x.nilai, x.satuan, tt)]), nama = new Set(utama.map(([l]) => l));
   const barisBiaya = (j) => (h[j] ? h[j].baris.filter((x) => x.nilai).map((x) => ({ label: tt("biaya." + x.id), v: Math.abs(x.nilai), teks: rupiah(x.nilai, { ringkas: true }) })).toSorted((x, y) => y.v - x.v) : []);
-  const grafikHtml = (j) => { const a = barisBiaya(j); return a.length ? exHtml({ id: "bp-" + j, ikon: "kalkulator", tingkat: "h3", judulHtml: esc(tt("kotak." + j)), subHtml: esc(rupiah(h[j].total, { ringkas: true })), isiHtml: `<div class="kb-badan">` + batang(a, { label: tt("kotak." + j) }) + "</div>" }) : ""; };
+  const grafikHtml = (j) => { const a = barisBiaya(j); return a.length ? exHtml({ id: "bp-" + j, ikon: "kalkulator", tingkat: "h3", judulHtml: esc(tt("kotak." + j)), subHtml: esc(rupiah(h[j].total, { ringkas: true })), isiHtml: `<div class="kb-badan">` + batang(a, { label: tt("kotak." + j) }) + "</div>", kakiHtml: kakiHitungHtml(berkas.sumber) + esc(tanggal(berkas.dibangun_pada)) }) : ""; };
   return seksiHtml("biaya", petakHtml([...utama, ...ukur.map(([k, v, s]) => [tt("ukuran." + k), nilaiTeks(v, s, tt)]).filter(([l]) => !nama.has(l))]) + `<div class="pg-galeri">${grafikHtml("capex")}${grafikHtml("opex")}</div><p class="jm-bantu">${esc(t("bp.biaya_ket"))}</p><p class="kb-lanjut"><a class="jm-tbl jm-tbl-utama" href="${esc(keAlat(b.alat, b.isian))}"><span>${esc(t("bp.ubah_biaya"))}</span></a></p>`);
 }
 async function sroiHtml(b) {
   const { alat, m, data, berkas, h, tt } = await hitung("sroi", b.sroi);
   if (h.tolak.length) return seksiHtml("sroi", kosongTeksHtml());
   const k = kepekaan(alat, m, data, berkas).skenario, rasio = (x) => x?.utama?.[0]?.nilai, r = [k.buruk, k.tengah, k.baik].map(rasio), teksnya = (v) => (v == null ? "-" : angka(v, { desimal: 2 }));
-  const barHtml = (id) => { const g = h.grafik.find((x) => x.id === id); return exHtml({ id: "bp-sroi-" + id, ikon: "grafik", tingkat: "h3", judulHtml: esc(tt("grafik." + id)), isiHtml: `<div class="kb-badan">` + batang(g.x.map((l, i) => ({ label: tt(l), v: g.seri[0].y[i], teks: rupiah(g.seri[0].y[i], { ringkas: true }) })).filter((x) => x.v > 0).toSorted((x, y) => y.v - x.v), { label: tt("grafik." + id) }) + "</div>" }); };
+  const barHtml = (id) => { const g = h.grafik.find((x) => x.id === id); return exHtml({ id: "bp-sroi-" + id, ikon: "grafik", tingkat: "h3", judulHtml: esc(tt("grafik." + id)), isiHtml: `<div class="kb-badan">` + batang(g.x.map((l, i) => ({ label: tt(l), v: g.seri[0].y[i], teks: rupiah(g.seri[0].y[i], { ringkas: true }) })).filter((x) => x.v > 0).toSorted((x, y) => y.v - x.v), { label: tt("grafik." + id) }) + "</div>", kakiHtml: kakiHitungHtml(berkas.sumber) + esc(tanggal(berkas.dibangun_pada)) }); };
   const baris = h.rancangan.map((x) => [esc(tt("rancang." + x.id)), esc(nilaiTeks(x.jumlah, x.satuan, tt)), esc(rupiah(x.nilai)), esc(tt(x.ket))]);
   return seksiHtml("sroi", petakHtml([["bp.rendah", r[0]], ["bp.tengah", r[1]], ["bp.tinggi", r[2]]].map(([l, v]) => [t(l), teksnya(v)])) + `<p>${esc(t("bp.sroi_arti", { n: teksnya(r[1]) }))}</p><div class="pg-galeri">${barHtml("dampak")}${barHtml("pihak")}</div>${tabelHtml(["bp.k.dampak", "bp.k.jumlah", "bp.k.harga", "bp.k.cara"], baris)}<p class="jm-bantu">${esc(L(b.sroi_ket))}</p><p class="kb-lanjut"><a class="jm-tbl jm-tbl-utama" href="${esc(keAlat("sroi", b.sroi))}"><span>${esc(t("bp.ubah_sroi"))}</span></a><a class="jm-tbl" href="#${DAMPAK}"><span>${esc(t("bp.dampak"))}</span></a></p>`);
 }
