@@ -1,9 +1,10 @@
-/* Kartu rekomendasi 38, 42, 43, 44, 47, 49, 50: data/rekomendasi/<no>.json -> public/data/informasi/rek-<no>-*.json. Deterministik, tanpa jaringan.
+/* Kartu rekomendasi 7, 38, 42, 43, 44, 47, 49, 50: data/rekomendasi/<no>.json -> public/data/informasi/rek-<no>-*.json. Deterministik, tanpa jaringan.
    Pakai: node scripts/pipa/informasi/rek_teknologi.mjs */
 import fs from "node:fs";
 
 const R = new URL("../../../", import.meta.url);
 const SPEK = {
+  7: ["profil-jam", "NASA POWER (CERES SYN1deg dan MERRA-2) lewat AWS Open Data; Atma (2025), Zenodo 14918964", "CC BY 4.0", "surya dan angin 2021-2025; beban 2022", "Rata-rata setahun per jam setempat, satu titik per sistem dan bukan rata-rata wilayah. Beban hanya tersedia untuk Jawa, Madura, dan Bali; jamnya dianggap WIB."],
   38: ["biomassa", "Katadata, Ecobiz Asia, JawaPos (mengutip PLN EPI); Permen ESDM 12/2023; Trend Asia", "Peraturan bebas hak cipta; media dan lembaga hanya angka dengan atribusi", "2023-2027", "Angka pasokan nasional dari media. Volume per PLTU dan harga rupiah tidak dimuat."],
   42: ["permintaan", "PLN, RUPTL 2025-2034; ESDM, UNESCAP, UNEP, I-NCAP (2024)", "Dokumen resmi pemerintah; I-NCAP hanya angka dengan atribusi", "2025-2040", "Proyeksi. Sumber berbeda memakai asumsi berbeda dan tidak dijumlahkan."],
   43: ["limbah-surya", "PLN, RUPTL 2025-2034 (proyek surya bernama); IRENA dan IEA-PVPS (2016)", "Dokumen resmi pemerintah; IRENA dan IEA-PVPS pakai ulang dengan atribusi", "2025-2034", "Masukan model: MW per provinsi dan tahun COD pertama, dijumlahkan dari proyek bernama."],
