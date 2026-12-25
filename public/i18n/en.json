@@ -12684,7 +12684,7 @@
  "cl.celah.2": "Substation and line data come from OpenStreetMap (volunteer, unofficial) and cover only some areas: Java, Bali, and parts of Sumatra and Kalimantan. Elsewhere the grid component is dropped.",
  "cl.celah.3": "Land status uses simplified polygons (KLHK 2017, GFW concessions 2021, mangrove 2016). These are estimates, not legal boundaries. The customary land map is incomplete, so a clear result does not mean the land is claim-free.",
  "cl.celah.4": "Hazard is read from one InaRISK image layer at about 4 km resolution. It is a relative indication, not a risk assessment.",
- "cl.celah.5": "The regency is detected from simplified 2020 BPS boundaries. Near the coast or a border the result can be empty or wrong, so check the selection.",
+ "cl.celah.5": "The regency is detected from simplified 2020 BPS boundaries (geoBoundaries, CC BY 3.0 IGO). Near the coast or a border the result can be empty or wrong, so check the selection.",
  "cl.galat.data": "Some data files could not be loaded. Reload the page.",
  "cl.kab.pilih": "Regency or city",
  "cl.kab.tanpa": "Not selected",

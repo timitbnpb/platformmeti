@@ -12684,7 +12684,7 @@
  "cl.celah.2": "Data gardu dan saluran berasal dari OpenStreetMap (sukarelawan, tidak resmi) dan baru mencakup sebagian wilayah: Jawa, Bali, serta sebagian Sumatra dan Kalimantan. Di luar itu komponen jaringan dikeluarkan.",
  "cl.celah.3": "Status lahan memakai poligon yang disederhanakan (KLHK 2017, konsesi GFW 2021, mangrove 2016). Ini perkiraan, bukan batas hukum. Peta wilayah adat belum lengkap, jadi hasil bersih tidak berarti lahan bebas klaim.",
  "cl.celah.4": "Bahaya diambil dari satu lapisan gambar InaRISK beresolusi sekitar 4 km. Ini indikasi relatif, bukan kajian risiko.",
- "cl.celah.5": "Kabupaten dikenali dari batas BPS tahun 2020 yang disederhanakan. Di dekat pantai atau perbatasan hasilnya bisa kosong atau meleset, jadi periksa lagi pilihannya.",
+ "cl.celah.5": "Kabupaten dikenali dari batas BPS tahun 2020 (geoBoundaries, CC BY 3.0 IGO) yang disederhanakan. Di dekat pantai atau perbatasan hasilnya bisa kosong atau meleset, jadi periksa lagi pilihannya.",
  "cl.galat.data": "Sebagian berkas data tidak dapat dimuat. Muat ulang halaman.",
  "cl.kab.pilih": "Kabupaten atau kota",
  "cl.kab.tanpa": "Tidak dipilih",

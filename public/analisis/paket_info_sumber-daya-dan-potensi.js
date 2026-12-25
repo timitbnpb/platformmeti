@@ -353,3 +353,25 @@ hitung["rk49-surya-pengecualian"] = (d) => {
   const baris = rk49(d, "surya_nasional_iesr").map((r) => ({ label: RK49_SKENARIO[r.skenario - 1], v: r.gwp }));
   return { baris, ringkas: { nilai: Math.min(...baris.map((r) => r.v)) } };
 };
+const rk7 = (d, jenis, sistem = "jawa-bali") => d["informasi/rek-7-profil-jam.json"].baris.find((r) => r.jenis === jenis && r.sistem === sistem).jam;
+const RK7_JAM = Array.from({ length: 24 }, (_, h) => String(h).padStart(2, "0"));
+hitung["rk7-beban-surya-angin"] = (d) => {
+  const bagian = (a) => { const m = Math.max(...a); return a.map((x) => persen(x, m)); };
+  const beban = bagian(rk7(d, "beban")), surya = bagian(rk7(d, "surya")), angin = bagian(rk7(d, "angin"));
+  return { baris: RK7_JAM.map((label, h) => ({ label, beban: beban[h], surya: surya[h], angin: angin[h] })),
+    seri: [{ k: "beban", nama: n("Beban listrik", "Electricity demand", "用电负荷") }, { k: "surya", nama: n("Sinar matahari", "Sunlight", "日照") }, { k: "angin", nama: n("Kecepatan angin", "Wind speed", "风速") }],
+    ringkas: { nilai: RK7_JAM.filter((_, h) => beban[h] >= 95 && surya[h] < 5).length } };
+};
+/* daya surya (GW) = radiasi / 1.000 W/m2 x kapasitas GWp x rasio kinerja 0,8 */
+hitung["rk7-beban-sisa"] = (d) => {
+  const beban = rk7(d, "beban"), surya = rk7(d, "surya"), sisa = (gwp) => beban.map((b, h) => b1(b / 1000 - surya[h] / 1000 * gwp * 0.8));
+  const a = sisa(0), b = sisa(10), c = sisa(25);
+  return { baris: RK7_JAM.map((label, h) => ({ label, a: a[h], b: b[h], c: c[h] })),
+    seri: [{ k: "a", nama: n("Tanpa tambahan surya", "No added solar", "不新增光伏") }, { k: "b", nama: n("Surya 10 GWp", "10 GWp solar", "光伏10吉瓦峰值") }, { k: "c", nama: n("Surya 25 GWp", "25 GWp solar", "光伏25吉瓦峰值") }],
+    ringkas: { nilai: b1(Math.max(...c.slice(12)) - Math.min(...c.slice(6, 18))) } };
+};
+const RK7_SISTEM = { "jawa-bali": n("Jawa-Bali", "Java-Bali", "爪哇-巴厘"), sumatera: n("Sumatera", "Sumatra", "苏门答腊"), kalbar: n("Kalimantan Barat", "West Kalimantan", "西加里曼丹"), kalseltengtim: n("Kalimantan Selatan", "South Kalimantan", "南加里曼丹"), sulsel: n("Sulawesi Selatan", "South Sulawesi", "南苏拉威西"), ntt: n("Timor", "Timor", "帝汶"), papua: n("Jayapura", "Jayapura", "查亚普拉") };
+hitung["rk7-angin-siang-malam"] = (d) => {
+  const baris = turun(Object.entries(RK7_SISTEM).map(([k, label]) => { const j = rk7(d, "angin", k); return { label, a: rata(j.slice(6, 18)), b: rata([...j.slice(0, 6), ...j.slice(18)]) }; }), (r) => r.b);
+  return { baris, kepA: n("Siang, 06.00-18.00", "Day, 06:00-18:00", "白天6时至18时"), kepB: n("Malam, 18.00-06.00", "Night, 18:00-06:00", "夜间18时至6时"), ringkas: { nilai: baris.filter((r) => r.b > r.a * 1.05).length } };
+};

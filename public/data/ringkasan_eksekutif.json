@@ -1,6 +1,6 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-12-25",
+ "dibangun_pada": "2026-11-07",
  "angka": [
   {
    "kode": "kapasitas",
@@ -68,12 +68,12 @@
   {
    "kode": "regulasi",
    "ikon": "regulasi",
-   "nilai": 17,
+   "nilai": 23,
    "satuan": "aturan",
    "tahun": 2026,
    "tingkat": "resmi",
    "tambahan": {
-    "bulan_ini": 1
+    "bulan_ini": 0
    },
    "sumber": {
     "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 492 aturan tercatat (BPK JDIH dan sumber resmi lain)",
