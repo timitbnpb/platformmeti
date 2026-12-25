@@ -9,7 +9,7 @@ const sumberHtml = (s) => (s ? '<span class="jm-md-sumber">' + luar(s.url, `${s.
 const lipatHtml = (kunci, isi) => "<details><summary>" + esc(t(kunci)) + "</summary>" + isi + "</details>";
 const daftarHtml = (a) => `<ul>${a.map((x) => `<li>${esc(tx(x))}</li>`).join("")}</ul>`;
 const label = (k, v) => (ada(k + v) ? t(k + v) : v);
-const barisHtml = (kol, kepala, sel) => `<tr><th scope="row">${kepala}</th>${sel.map((isi, i) => `<td data-label="${esc(t(kol[i + 1]))}">${isi}</td>`).join("")}</tr>`;
+const barisHtml = (kol, kepala, sel) => `<tr><th scope="row">${esc(kepala)}</th>${sel.map((selHtml, i) => `<td data-label="${esc(t(kol[i + 1]))}">${selHtml()}</td>`).join("")}</tr>`;
 const tabelHtml = (kol, baris) => `<div class="jm-gulir" tabindex="0" role="region" aria-label="${esc(kol.map((k) => t(k)).join(", "))}"><table class="jm-tabel" data-urut="tidak"><thead><tr>${kol.map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${baris.join("")}</tbody></table></div>`;
 const rp = (x) => `Rp${angka(x.rp_kwh)}/kWh (EST)`;
 
@@ -23,8 +23,8 @@ export async function mulai(el) {
   const [jawab, ...sisa] = tx(d.jawaban.teks).split(/(?<=\.) /);
   const dayaTeks = (x) => (x.daya_mwe?.nilai == null ? t("jp.belum") : angka(x.daya_mwe.nilai, { desimal: x.daya_mwe.nilai % 1 ? 1 : 0 }) + " MWe");
   const kolR = ["nkl.m.rancangan", "nkl.c.status", "nkl.m.daya", "nkl.c.uraian"], kolC = ["nkl.m.pengguna", "nkl.m.nilai", "nkl.m.alasan"];
-  const rancangan = d.rancangan.map((x) => barisHtml(kolR, `${esc(x.nama)} (${esc(x.iso2)})`, [esc(label("nkl.m.st.", x.status)), esc(dayaTeks(x)), `${esc(tx(x.keterangan))} ${sumberHtml(x.sumber)}`]));
-  const cocok = d.kecocokan.map((x) => barisHtml(kolC, esc(tx(x.pengguna)), [esc(label("nkl.m.c.", x.nilai)), esc(tx(x.alasan))]));
+  const rancangan = d.rancangan.map((x) => barisHtml(kolR, `${x.nama} (${x.iso2})`, [() => esc(label("nkl.m.st.", x.status)), () => esc(dayaTeks(x)), () => `${esc(tx(x.keterangan))} ${sumberHtml(x.sumber)}`]));
+  const cocok = d.kecocokan.map((x) => barisHtml(kolC, tx(x.pengguna), [() => esc(label("nkl.m.c.", x.nilai)), () => esc(tx(x.alasan))]));
   const gambarHtml = () => grafik;
   const isi = `<p>${esc(sisa.join(" "))}</p><p class="jm-bantu">${esc(t("nkl.m.analisis", { tgl: tanggal(d.diperbarui) }))} ${esc(tx(d.golongan_energi))}</p>
 <figure><figcaption>${esc(tx(B.judul))} (EST)</figcaption>${gambarHtml()}</figure><p>${esc(tx(d.ringkasan_biaya))}</p><p class="jm-bantu">${Object.values(B.masukan.sumber).map((s) => sumberHtml(s)).join(" ")}</p>

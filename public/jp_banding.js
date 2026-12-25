@@ -44,17 +44,17 @@ export async function pasang(el, id) {
     return `${u ? `<a href="${esc(u)}">${esc(tx(j.nama))}</a>` : esc(tx(j.nama))}<p>${esc(tx(j.arti))}</p><p class="jm-bantu">${esc(tx(d.golongan[j.golongan].nama))}${j.matang ? `. ${esc(t("jp.m." + j.matang))}` : ""}${j.terbarukan === false ? `. ${esc(t("jp.b.bukan_ebt"))}` : ""}${j.catatan ? `. ${esc(tx(j.catatan))}` : ""}</p>`;
   };
   const K = ["jp.k.jenis", "jp.k.cocok", "jp.b.butuh", "jp.k.unggul", "jp.k.kurang", "jp.b.contoh", "jp.k.angka"];
-  const isiSel = (j) => [esc(tx(j.cocok_untuk) || t("jp.b.belum_uraian")), daftarHtml(j.bagian_utama), daftarHtml(j.kelebihan), daftarHtml(j.batas), contohHtml(j), angkaHtml(j)];
-  const barisHtml = (j) => `<tr><th scope="row">${namaHtml(j)}</th>${isiSel(j).map((isi) => `<td>${isi}</td>`).join("")}</tr>`;
+  const SEL = [(j) => esc(tx(j.cocok_untuk) || t("jp.b.belum_uraian")), (j) => daftarHtml(j.bagian_utama), (j) => daftarHtml(j.kelebihan), (j) => daftarHtml(j.batas), contohHtml, angkaHtml];
+  const barisHtml = (j) => `<tr><th scope="row">${namaHtml(j)}</th>${SEL.map((selHtml) => `<td>${selHtml(j)}</td>`).join("")}</tr>`;
   // ponsel: tujuh kolom jadi satu lipatan per jenis, bukan tabel yang sangat tinggi
-  const lipatHtml = (j) => `<details><summary>${esc(tx(j.nama))}</summary>${namaHtml(j)}${isiSel(j).map((isi, i) => `<p><b>${esc(t(K[i + 1]))}</b></p>${isi}`).join("")}</details>`;
+  const lipatHtml = (j) => `<details><summary>${esc(tx(j.nama))}</summary>${namaHtml(j)}${SEL.map((selHtml, i) => `<p><b>${esc(t(K[i + 1]))}</b></p>${selHtml(j)}`).join("")}</details>`;
   const tabelHtml = () => `<div class="jm-gulir" tabindex="0" role="region" aria-label="${esc(tx(d.nama))}"><table class="jm-tabel" data-urut="tidak"><thead><tr>${K.map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${d.jenis.map((j) => barisHtml(j)).join("")}</tbody></table></div>`;
-  const daftarJenisHtml = matchMedia("(max-width:640px)").matches ? d.jenis.map((j) => lipatHtml(j)).join("") : tabelHtml();
+  const daftarJenisHtml = () => matchMedia("(max-width:640px)").matches ? d.jenis.map((j) => lipatHtml(j)).join("") : tabelHtml();
   const g = d.biaya, judul = g.baris.length ? t("jp.b.grafik", { unit: g.satuan }) : "";
   const grafik = g.baris.length ? await grafikHtml("rentang", { baris: g.baris, ...(g.baris.some((b) => b.t != null) ? { tengahNama: t("jp.b.tengah") } : {}) }, { lebar: el.clientWidth || 640, d: 0, satuan: g.satuan, judul }) : "";
   if (!el.isConnected) return;
   const sumberGrafik = [...new Set(g.baris.flatMap((b) => b.sumber))];
   const gambarHtml = () => grafik;
-  const html = `<p><b>${esc(tx(d.jawab))}</b></p>${d.catatan ? `<p>${esc(tx(d.catatan))}</p>` : ""}${grafik ? `<figure><figcaption>${esc(judul)}</figcaption>${gambarHtml()}</figure><p class="jm-bantu">${esc(t("jp.b.sumber"))}: ${sumberGrafik.map((s) => tautHtml(s)).join("; ")}. ${esc([...new Set(g.baris.map((b) => b.tahun))].join(", "))}</p>` : `<p>${esc(t("jp.b.grafik_belum"))}</p>`}${daftarJenisHtml}<p class="jm-bantu">${esc(tx(d.cara))} ${esc(t("jp.b.diperiksa", { tgl: tanggal(d.diperiksa) }))}</p>${Object.entries(d.sumber).map(([s, x]) => `<div class="alat-pop" popover id="${esc(sid(s))}">${tautHtml(s)}<small>${esc(t("alat3d.diakses", { tgl: tanggal(x.diperiksa) }))}</small></div>`).join("")}`;
+  const html = `<p><b>${esc(tx(d.jawab))}</b></p>${d.catatan ? `<p>${esc(tx(d.catatan))}</p>` : ""}${grafik ? `<figure><figcaption>${esc(judul)}</figcaption>${gambarHtml()}</figure><p class="jm-bantu">${esc(t("jp.b.sumber"))}: ${sumberGrafik.map((s) => tautHtml(s)).join("; ")}. ${esc([...new Set(g.baris.map((b) => b.tahun))].join(", "))}</p>` : `<p>${esc(t("jp.b.grafik_belum"))}</p>`}${daftarJenisHtml()}<p class="jm-bantu">${esc(tx(d.cara))} ${esc(t("jp.b.diperiksa", { tgl: tanggal(d.diperiksa) }))}</p>${Object.entries(d.sumber).map(([s, x]) => `<div class="alat-pop" popover id="${esc(sid(s))}">${tautHtml(s)}<small>${esc(t("alat3d.diakses", { tgl: tanggal(x.diperiksa) }))}</small></div>`).join("")}`;
   el.innerHTML = html;
 }

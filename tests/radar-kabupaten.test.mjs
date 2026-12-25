@@ -2,14 +2,15 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { bangun, daftarKabkota } from '../scripts/pipa/radar_kabupaten.mjs';
-import { skorTek, komponen, skor, minmaks, BOBOT_SEMUA, BOBOT_TEK, TEK, MIN_SEMUA } from '../public/radar_rumus.js';
+import { bangun, daftarKabkota, pisah } from '../scripts/pipa/radar_kabupaten.mjs';
+import { skorTek, komponen, skor, minmaks, gabungTitik, buktiKomponen, BOBOT_SEMUA, BOBOT_TEK, TEK, MIN_SEMUA } from '../public/radar_rumus.js';
 
-const D = JSON.parse(fs.readFileSync(new URL('../public/data/radar_kabupaten.json', import.meta.url), 'utf8'));
+const baca = (n) => JSON.parse(fs.readFileSync(new URL(`../public/data/${n}.json`, import.meta.url), 'utf8'));
+const UTAMA = baca('radar_kabupaten'), TITIK = baca('radar_titik'), D = gabungTitik(UTAMA, TITIK);
 const ID = JSON.parse(fs.readFileSync(new URL('../public/i18n/id.json', import.meta.url), 'utf8'));
 const EN = JSON.parse(fs.readFileSync(new URL('../public/i18n/en.json', import.meta.url), 'utf8'));
 
-test('berkas sama dengan hasil bangun() (tak ada suntingan tangan)', () => assert.deepEqual(JSON.parse(JSON.stringify(bangun())), D));
+test('berkas sama dengan hasil bangun() (tak ada suntingan tangan)', () => { const p = JSON.parse(JSON.stringify(pisah(bangun()))); assert.deepEqual(p.utama, UTAMA); assert.deepEqual(p.titik, TITIK); });
 test('514 kabupaten/kota unik, tiap provinsi dikenal peluang.json (38 provinsi)', () => {
   assert.equal(D.baris.length, 514);
   assert.equal(new Set(D.baris.map((b) => b.kode)).size, 514);
@@ -72,4 +73,24 @@ test('kunci i18n dinamis radar ada semua', () => {
   for (const k of ['rendah', 'dasar', 'tinggi']) ada('rd2.d.sk.' + k);
   for (const k of ['pangsa', 'liter', 'bpp', 'pvout']) ada('rd2.d.b.' + k);
   ada('nav.radar');
+});
+
+test('angin per titik masuk skor bayu saja, tiap baris punya titik di dalam Indonesia', () => {
+  const pn = { pvout: 0.2, bpp: 0.5, harga: 0.5, akses: 0.5, celah: { semua: 0.5, bayu: 0.4, surya: 0.6, hidro: 0.5 } };
+  assert.equal(komponen('bayu', pn, { angin: 1 }).sumber, 0.7);
+  assert.equal(komponen('bayu', pn, {}).sumber, 0.4);
+  assert.equal(komponen('surya', pn, { angin: 1 }).sumber, 0.4);
+  assert.equal(komponen('hidro', pn, { angin: 1 }).sumber, 0.5);
+  assert.equal(komponen('bayu', { celah: {} }, {}).sumber, null); // tanpa angin dan celah: ditolak, bukan nol
+  const sah = (b) => Array.isArray(b.titik) && b.titik[0] >= -11.5 && b.titik[0] <= 6.5 && b.titik[1] >= 94 && b.titik[1] <= 141.5;
+  assert.ok(D.baris.every((b) => sah(b) && Number.isFinite(b.angin) && Number.isFinite(b.kab_norma.angin)));
+  assert.ok(!sah({ titik: [120, -3] }) && !sah({ titik: null }));
+});
+test('rincian: komponen berpoin tidak pernah tanpa nilai (bayu: angin m/s tampil, bertingkat kabupaten)', () => {
+  const kosong = (tek, b, bk = buktiKomponen(tek, D.provinsi[b.prov].mentah, b)) => Object.keys(skor(komponen(tek, D.provinsi[b.prov].norma, b.kab_norma), tek === 'semua' ? BOBOT_SEMUA : BOBOT_TEK).bobot).filter((id) => !bk[id].v.length);
+  for (const b of D.baris) for (const tek of ['semua', ...TEK]) assert.deepEqual(kosong(tek, b), [], `${b.nama} ${tek}`);
+  const b = D.baris.find((x) => x.nama === 'Kabupaten Lanny Jaya'), s = buktiKomponen('bayu', D.provinsi[b.prov].mentah, b).sumber;
+  assert.equal(s.v[0][0], 'angin'); assert.ok(s.kab);
+  assert.deepEqual(kosong('bayu', b, buktiKomponen('bayu', D.provinsi[b.prov].mentah, { ...b, angin: null, pvout: null })).includes('sumber'), D.provinsi[b.prov].mentah.celah.bayu === null); // tanpa angin, nilai yang dibuang tertangkap
+  assert.ok(!UTAMA.baris.some((x) => 'titik' in x || 'angin' in x || 'angin' in x.kab_norma), 'titik dan angin hanya di radar_titik.json');
 });

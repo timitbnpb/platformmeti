@@ -46,7 +46,7 @@ const pihakHtml = (p) => {
   const n = `<span class="tr3-pn">${logoSel(p)}${bendera(p.negara, 16)}<span>${esc(p.nama)}</span></span>`;
   return p.org_id ? `<a class="tr3-pt" href="/o/${esc(p.org_id)}">${n}</a>` : n;
 };
-const proyekHtml = (r) => r.proyek_id.length ? r.proyek_id.map((id, i) => `<a class="ih-tautan tr3-pj" href="/p/${esc(id)}">${esc(r.proyek_nama?.[i] || t("tr3.proyek"))}</a>`).join(" ") : "";
+const proyekHtml = (r) => r.proyek_id.length ? r.proyek_id.map((id, i) => { const n = r.proyek_nama?.[i] || t("tr3.proyek"); return /^pj_/.test(id) ? `<a class="ih-tautan tr3-pj" href="/p/${esc(id)}">${esc(n)}</a>` : `<span class="tr3-pj">${esc(n)}</span>`; }).join(" ") : "";
 document.addEventListener("error", (e) => { const i = e.target; if (i?.tagName === "IMG" && i.classList.contains("tr3-lg")) i.remove(); }, true);
 
 /* ---------- agregasi ---------- */

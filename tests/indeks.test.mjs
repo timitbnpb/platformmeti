@@ -85,3 +85,16 @@ test('public/data/indeks.json ada dan 38 provinsi', { skip: !fs.existsSync(new U
   const j = JSON.parse(fs.readFileSync(new URL('../public/data/indeks.json', import.meta.url), 'utf8'));
   assert.equal(j.provinsi.length, 38);
 });
+
+test('kabar proyek ikut dari peristiwa, pendanaan, lelang, transaksi; tanggal masa depan dan id lain ditolak', () => {
+  const p = (id) => ({ id, nama: id, status: [{ nilai: 'rencana' }], sumber: [], pihak: {}, lokasi: {} });
+  const hasil = indeksProyek({
+    proyek: { baris: ['a', 'b', 'c', 'd', 'e'].map(p) }, berita: { baris: [] },
+    peristiwa_ebt: { baris: [{ proyek_id: 'a', tanggal: '2026-11-03' }] },
+    pendanaan: { pendanaan: [{ proyek_id: 'b', tahun: 2024 }] },
+    lelang: { putaran: [{ proyek_id: 'c', riwayat: [{ tanggal: '2026-09' }] }] },
+    transaksi: { baris: [{ proyek_id: ['d'], tanggal: '2026-10-12' }, { proyek_id: ['e'], tanggal: '2028-01-01' }] },
+  }, '2026-12-25');
+  const k = Object.fromEntries(hasil.map((x) => [x.id, x.kabar_terakhir]));
+  assert.deepEqual(k, { a: '2026-11-03', b: '2024-01-01', c: '2026-09', d: '2026-10-12', e: null });
+});

@@ -81,13 +81,17 @@ export const MIN_DATA_TIPIS = 75; // kelengkapan di bawah ini = "data perlu dipe
 const hari = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 const rata = (s, bobot) => { let w = 0, j = 0; for (const [k, b] of Object.entries(bobot)) if (s[k] !== null) { w += b; j += b * s[k]; } return w ? bulat(j / w, 0) : null; };
 
-export function indeksProyek({ proyek, berita }, tanggal) {
+export function indeksProyek({ proyek, berita, peristiwa_ebt, pendanaan, lelang, transaksi }, tanggal) {
   const tahun = +tanggal.slice(0, 4);
   const kabar = new Map(); // id proyek -> tanggal berita terakhir
-  const catat = (id, tg) => { tg = String(tg || '').slice(0, 10); if (tg && tg > (kabar.get(id) || '')) kabar.set(id, tg); };
+  const catat = (id, tg) => { tg = String(tg || '').slice(0, 10); if (tg && tg <= tanggal && tg > (kabar.get(id) || '')) kabar.set(id, tg); };
   const bid = new Map(berita.baris.map((b) => [b.id, b]));
   for (const b of berita.baris) for (const id of b.proyek_ids || []) catat(id, b.terbit);
   for (const p of proyek.baris) for (const id of p.berita_ids || []) if (bid.has(id)) catat(p.id, bid.get(id).terbit);
+  // kabar juga datang dari catatan bertanggal lain yang menunjuk proyek; tanggal hanya tahun dibaca 1 Januari (umur tidak pernah dimudakan)
+  for (const x of [...(peristiwa_ebt?.baris || []), ...(transaksi?.baris || [])]) for (const id of [x.proyek_id].flat()) if (id) catat(id, x.tanggal);
+  for (const x of pendanaan?.pendanaan || []) for (const id of [x.proyek_id].flat()) if (id) catat(id, x.tanggal || (x.tahun ? `${x.tahun}-01-01` : ''));
+  for (const x of lelang?.putaran || []) for (const id of [x.proyek_id].flat()) if (id) for (const r of x.riwayat || []) catat(id, r.tanggal);
   return proyek.baris.map((p) => {
     const st = p.status?.[0]?.nilai ?? 'tidak-diketahui', aktif = !['beroperasi', 'dibatalkan'].includes(st);
     const cods = (p.cod_target || []).map((x) => x.nilai).filter(Number.isFinite), cod = cods.length ? Math.min(...cods) : null;
@@ -123,8 +127,8 @@ export function bangun(masukan, tanggal) {
       ringkas: 'Skor 0-100 dari komponen yang dinormalisasi lalu dibobot. Komponen tanpa data dikeluarkan dari penyebut (bobot tersisa dinormalisasi ulang) dan ditandai; tidak pernah diisi nol diam-diam.',
       min_lengkap: MIN_LENGKAP, batas_kabar_hari: BATAS_KABAR,
       provinsi: { rumus: 'Skor = jumlah (bobot x nilai ternormalisasi) / jumlah bobot atas komponen yang ada. Persentil: (jumlah nilai lebih kecil + setengah jumlah seri lain) / (n - 1) x 100. Min-max: (x - min) / (maks - min) x 100.', komponen: KOMPONEN.map((k) => ({ id: k.id, bobot: k.bobot, normalisasi: k.mode, deskripsi: k.deskripsi, sumber: k.sumber })) },
-      proyek: { rumus: 'Dua dimensi terpisah. (a) Kesehatan = jumlah(bobot x sinyal) / jumlah(bobot sinyal yang ada), hanya dari sinyal nyata: jadwal (100 - 40 x tahun lewat COD rencana tanpa beroperasi, min 0; 0 bila dibatalkan) dan status (0 bila tertunda, berhenti, mangkrak, atau dibatalkan). Label "bermasalah" hanya bila lewat COD tanpa realisasi atau berhenti. (b) Kelengkapan data = kabar (100 bila kabar terakhir <= 180 hari, 0 bila >= 730 hari atau tanpa kabar; hanya proyek aktif) dan field (pemilik, kapasitas, lokasi, sumber). Skor kelengkapan di bawah 75 = "data perlu diperbarui": label netral, bukan masalah.', bobot: BOBOT_PROYEK, bobot_kelengkapan: BOBOT_LENGKAP, min_data_tipis: MIN_DATA_TIPIS, sumber: ['Daftar proyek platform', 'Kumpulan berita platform'] },
-      keterbatasan: ['Potensi RUEN bertahun data 2015; terpasang HEESI 2025 (beda tahun).', 'Bobot adalah pilihan penyusun (hipotesis), belum divalidasi terhadap hasil nyata.', 'Berita tidak lengkap: proyek tanpa kabar tercatat belum tentu mati, karena itu hanya memengaruhi kelengkapan data, tidak pernah label bermasalah.', 'Persentil mengukur urutan, bukan selisih besar.'],
+      proyek: { rumus: 'Dua dimensi terpisah. (a) Kesehatan = jumlah(bobot x sinyal) / jumlah(bobot sinyal yang ada), hanya dari sinyal nyata: jadwal (100 - 40 x tahun lewat COD rencana tanpa beroperasi, min 0; 0 bila dibatalkan) dan status (0 bila tertunda, berhenti, mangkrak, atau dibatalkan). Label "bermasalah" hanya bila lewat COD tanpa realisasi atau berhenti. (b) Kelengkapan data = kabar (100 bila kabar terakhir <= 180 hari, 0 bila >= 730 hari atau tanpa kabar; hanya proyek aktif) dan field (pemilik, kapasitas, lokasi, sumber). Skor kelengkapan di bawah 75 = "data perlu diperbarui": label netral, bukan masalah.', bobot: BOBOT_PROYEK, bobot_kelengkapan: BOBOT_LENGKAP, min_data_tipis: MIN_DATA_TIPIS, sumber: ['Daftar proyek platform', 'Kumpulan berita platform', 'Siaran ESDM, pendanaan, lelang, dan transaksi yang menunjuk proyek'] },
+      keterbatasan: ['Potensi RUEN bertahun data 2015; terpasang HEESI 2025 (beda tahun).', 'Bobot adalah pilihan penyusun (hipotesis), belum divalidasi terhadap hasil nyata.', 'Kabar tidak lengkap: proyek tanpa kabar tercatat belum tentu mati, karena itu hanya memengaruhi kelengkapan data, tidak pernah label bermasalah.', 'Persentil mengukur urutan, bukan selisih besar.'],
     },
     provinsi: prov, proyek: proy,
   };
@@ -132,7 +136,7 @@ export function bangun(masukan, tanggal) {
 
 const baca = (n) => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data', n + '.json'), 'utf8'));
 if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const masukan = Object.fromEntries(['peluang', 'kelistrikan', 'ruptl', 'wilayah', 'proyek', 'berita', 'plts_atap', 'wkp'].map((n) => [n, baca(n)]));
+  const masukan = Object.fromEntries(['peluang', 'kelistrikan', 'ruptl', 'wilayah', 'proyek', 'berita', 'plts_atap', 'wkp', 'peristiwa_ebt', 'pendanaan', 'lelang', 'transaksi'].map((n) => [n, baca(n)]));
   const terpadu = baca('proyek_terpadu'); // daftar yang sama dengan /proyek
   masukan.proyek = { dibangun_pada: terpadu.dibangun_pada, baris: barisRinci(terpadu, masukan.proyek) };
   const tanggal = process.argv[2] || masukan.proyek.dibangun_pada;

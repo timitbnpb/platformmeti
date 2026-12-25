@@ -1,6 +1,13 @@
 {
  "catatan": "Peta cakupan panen: tiap berkas di public/data tepat satu entri (berkas = jalur atau pola; * satu ruas, ** bebas). cara: panen|turunan|kurasi|tetap. jadwal pada kurasi = putaran pantau sumber (scripts/panen/pantau_sumber.mjs), skrip = pembangunnya bila ada (bukan pemanen). belum = panen/turunan yang belum berjalan otomatis; jumlahnya dikunci tests/cakupan-panen.test.mjs.",
  "entri": [
+  {"berkas":"radar_titik.json","cara":"turunan","skrip":"scripts/pipa/radar_kabupaten.mjs","sumber":[],"jadwal":"mingguan","basi_hari":180,"catatan":"titik kejadian, potongan radar_kabupaten"},
+  {"berkas":"karbon_bursa.json","cara":"kurasi","skrip":"scripts/pipa/karbon_pusat_data.mjs","sumber":[],"jadwal":"mingguan","basi_hari":90,"catatan":"dirakit dari riset di data/karbon"},
+  {"berkas":"karbon_pajak.json","cara":"kurasi","skrip":"scripts/pipa/karbon_pusat_data.mjs","sumber":[],"jadwal":"mingguan","basi_hari":90,"catatan":"dirakit dari riset di data/karbon"},
+  {"berkas":"pusat_data.json","cara":"kurasi","skrip":"scripts/pipa/karbon_pusat_data.mjs","sumber":[],"jadwal":"mingguan","basi_hari":180,"catatan":"dirakit dari riset di data/pusat_data"},
+  {"berkas":"wtp.json","cara":"kurasi","skrip":"scripts/pipa/karbon_pusat_data.mjs","sumber":[],"jadwal":"mingguan","basi_hari":365,"catatan":"survei kesediaan membayar, dirakit dari data/pusat_data"},
+  {"berkas":"jenis_energi/**","cara":"kurasi","skrip":"scripts/pipa/jenis_energi.mjs","sumber":[],"jadwal":"mingguan","basi_hari":365,"catatan":"dirakit dari data/energi/jenis_energi.json"},
+  {"berkas":"reaktor_mikro.json","cara":"kurasi","skrip":"scripts/pipa/jenis_energi.mjs","sumber":[],"jadwal":"mingguan","basi_hari":180,"catatan":"dirakit dari data/energi/reaktor_mikro.json"},
   {"berkas":"lembar_energi.json","cara":"kurasi","skrip":null,"sumber":[],"jadwal":"mingguan","basi_hari":180,"catatan":"riset bersumber per energi, disunting tangan"},
   {"berkas":"potensi_belum.json","cara":"kurasi","skrip":null,"sumber":[],"jadwal":"mingguan","basi_hari":180,"catatan":"riset bersumber potensi yang belum digarap"},
   {"berkas":"panduan_proyek/**","cara":"kurasi","skrip":"scripts/pipa/panduan_proyek.mjs","sumber":[],"jadwal":"mingguan","basi_hari":180,"catatan":"dirakit dari riset di data/panduan_proyek"},

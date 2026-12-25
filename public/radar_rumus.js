@@ -14,15 +14,35 @@ export function minmaks(nilai) {
   return nilai.map((x) => (!Number.isFinite(x) ? null : hi === lo ? 0.5 : (x - lo) / (hi - lo)));
 }
 
-/** pn = norma provinsi {pvout, bpp, harga, akses, celah:{semua, surya, ...}}; kn = norma kabupaten {pvout, pasar, amdal, perda} atau null. PVOUT kabupaten menggantikan PVOUT provinsi bila ada. Hasil: {id: 0..1 | null}. */
+/** pn = norma provinsi {pvout, bpp, harga, akses, celah:{semua, surya, ...}}; kn = norma kabupaten {pvout, angin, pasar, amdal, perda} atau null. PVOUT kabupaten menggantikan PVOUT provinsi bila ada; sumber surya memakai PVOUT, sumber bayu memakai angin, masing-masing dirata-rata dengan celah potensi. Hasil: {id: 0..1 | null}. */
 export function komponen(tek, pn, kn) {
   const k = kn || {};
   const pv = k.pvout ?? pn.pvout ?? null;
   const dasar = { bpp: pn.bpp ?? null, harga: pn.harga ?? null, akses: pn.akses ?? null, pasar: k.pasar ?? null, amdal: k.amdal ?? null, perda: k.perda ?? null };
   if (tek === "semua") return { pvout: pv, celah: pn.celah?.semua ?? null, ...dasar };
   const c = pn.celah?.[tek] ?? null;
-  const sumber = tek === "surya" ? ([pv, c].filter((x) => x !== null).reduce((a, b, _, r) => a + b / r.length, 0) || (pv == null && c == null ? null : 0)) : c;
+  const alam = tek === "surya" ? pv : tek === "bayu" ? (k.angin ?? null) : null;
+  const ada = [alam, c].filter((x) => x !== null);
+  const sumber = ada.length ? ada.reduce((a, b) => a + b, 0) / ada.length : null;
   return { sumber, ...dasar };
+}
+
+/** Pasang radar_titik.json (hanya tab Radar) ke baris radar_kabupaten.json. */
+export function gabungTitik(d, T) {
+  return { ...d, baris: d.baris.map((b) => { const [lt, bj, angin, na] = T.titik[b.kode] || []; return { ...b, titik: lt == null ? null : [lt, bj], angin: angin ?? null, kab_norma: na == null ? b.kab_norma : { ...b.kab_norma, angin: na } }; }) };
+}
+/** Nilai mentah di balik tiap komponen, untuk rincian: {id: {kab: bool, v: [[format, nilai]]}}. pm = mentah provinsi. Komponen berskor selalu punya isi. */
+export function buktiKomponen(tek, pm, b) {
+  const isi = (fmt, x) => (x === null || x === undefined ? [] : [[fmt, x]]);
+  const pv = b.pvout ?? pm.pvout, alam = tek === "surya" ? isi("pvout", pv) : tek === "bayu" ? isi("angin", b.angin) : [];
+  const prov = (id) => ({ kab: false, v: isi(id, pm[id]) }), kab = (id, x) => ({ kab: true, v: isi(id, x) });
+  return {
+    pvout: { kab: b.pvout != null, v: isi("pvout", pv) },
+    celah: { kab: false, v: isi("celah", pm.celah?.semua) },
+    sumber: { kab: alam.length > 0 && (tek !== "surya" || b.pvout != null), v: [...alam, ...isi("celah", pm.celah?.[tek])] },
+    bpp: prov("bpp"), harga: prov("harga"), akses: prov("akses"),
+    pasar: kab("pasar", b.kab?.proyek_mw), amdal: kab("amdal", b.kab?.amdal_n), perda: kab("perda", b.kab?.perda_n),
+  };
 }
 
 /** Skor 0..100: komponen tanpa data dikeluarkan dan bobot dihitung ulang (pola indeks kesiapan). Kurang dari min komponen: null. */
