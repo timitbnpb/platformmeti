@@ -4057,8 +4057,8 @@
      "en": "How to read stage durations: month ranges labelled Hypothesis are METI judgement from project patterns and not yet validated per project; the Data label means a limit written in regulation (for example 90 or 180 calendar days to PPA under Presidential Reg. 112/2022); EST means a calculation from METI data. Some stages run in parallel so the total is not the sum of all stages."
     },
     {
-     "id": "Rujukan data: berkas PSEL METI memuat 23 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok. Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",
-     "en": "Data references: the METI PSEL file holds 23 PSEL sites with their developers and the global WTE technology supplier file holds 29 suppliers. Tariffs in the PSEL file are regulatory provisions, not project PPA prices; project tipping fees are empty until sourced."
+     "id": "Rujukan data: berkas PSEL METI memuat 22 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok. Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",
+     "en": "Data references: the METI PSEL file holds 22 PSEL sites with their developers and the global WTE technology supplier file holds 29 suppliers. Tariffs in the PSEL file are regulatory provisions, not project PPA prices; project tipping fees are empty until sourced."
     }
    ],
    "skala": [
@@ -4908,8 +4908,8 @@
      "en": "Two groups are covered separately: revenue models (where project money comes from) and financing models (where capital comes from). The 1-to-5 scores in the matrix are METI Hypothesis for quick comparison, not statistical measures."
     },
     {
-     "id": "Rujukan data: berkas PSEL METI memuat 23 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok. Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",
-     "en": "Data references: the METI PSEL file holds 23 PSEL sites with their developers and the global WTE technology supplier file holds 29 suppliers. Tariffs in the PSEL file are regulatory provisions, not project PPA prices; project tipping fees are empty until sourced."
+     "id": "Rujukan data: berkas PSEL METI memuat 22 lokasi PSEL beserta pengembangnya dan berkas pemasok teknologi WTE global memuat 29 pemasok. Tarif di berkas PSEL adalah ketentuan regulasi, bukan harga PPA proyek; tipping fee proyek kosong sampai ada sumber.",
+     "en": "Data references: the METI PSEL file holds 22 PSEL sites with their developers and the global WTE technology supplier file holds 29 suppliers. Tariffs in the PSEL file are regulatory provisions, not project PPA prices; project tipping fees are empty until sourced."
     }
    ],
    "models": [
