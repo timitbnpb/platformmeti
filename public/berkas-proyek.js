@@ -108,7 +108,7 @@ async function berkas() {
   if (k === DAMPAK) { try { const dalamHtml = await dampakHtml(); if (k === kini) w.innerHTML = dalamHtml; } catch (e) { console.error(e); w.innerHTML = galatHtml("umum"); } return; }
   const b = DAFTAR.find((x) => x.id === k);
   w.innerHTML = `<div class="bp-kepala"><h2 id="bpJ" tabindex="-1">${esc(L(b.nama))}</h2><button type="button" class="jm-tbl" data-cetak>${ikon("pdf", 18)}<span>${esc(t("bp.cetak"))}</span></button></div><p class="kn-jawab">${esc(L(b.ringkas))}</p>
-<div class="jm-seg kn-tab" role="group" aria-label="${esc(t("bp.bagian"))}">${TAB.map(([x, ik]) => `<button type="button" data-tab="${esc(x)}" aria-pressed="${x === tabKini ? "true" : "false"}">${ikon(ik, 18)}<span>${esc(t("bp.t." + x))}</span></button>`).join("")}</div><div id="bpTab" class="kb-isi"></div>`;
+<div class="jm-seg kn-pilah" role="group" aria-label="${esc(t("bp.bagian"))}">${TAB.map(([x, ik]) => `<button type="button" data-tab="${esc(x)}" aria-pressed="${x === tabKini ? "true" : "false"}">${ikon(ik, 18)}<span>${esc(t("bp.t." + x))}</span></button>`).join("")}</div><div id="bpTab" class="kb-isi"></div>`;
   await tab();
 }
 function gambar() {

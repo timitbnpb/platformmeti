@@ -9,7 +9,7 @@
 export { Galat } from "./hak/inti.js";
 export {
   susunJejak, PERAN, MATRIKS, AKSI, selMatriks, lapisBoleh, KLAUSA, peranEfektif, boleh, jenisData, baca, tulis,
-  namaAkun, cariAkunUntukMasuk, cariAkunGoogle, catatSesi, bacaSesi, akunAktif, icsVersi, icsCabut, hapusSesi,
+  namaAkun, cariAkunUntukMasuk, cariAkunGoogle, catatSesi, bacaSesi, bacaSesiTahan, akunAktif, icsVersi, icsCabut, hapusSesi,
   catatLaju, bacaLaju, kurangiLaju, periksaTautanAktivasi, pakaiTautanAktivasi, ubahSandi, jejakTulis, sapu,
   rehashSandi, ping, sistem, KUOTA_PERKENALAN_AKTIF, KUOTA_PERKENALAN_BULAN, MASA_PERKENALAN, SIMPAN_PERKENALAN,
   perkenalanSapu, orgUndanganSapu

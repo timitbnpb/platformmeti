@@ -70,7 +70,7 @@ import { halamanProfil } from "./profil.js";
 import { halamanSiaran } from "./siaran.js";
 import { halamanOg, sisipOg } from "./og.js";
 import { halamanSematan } from "./sematan.js";
-import { AKUN_BACA, galatSementara, halamanGangguan, jagaSah, kukiJaga, lewatPutus, navigasi, TERTUTUP_DARURAT } from "./tahan.js";
+import { AKUN_BACA, galatSementara, halamanGangguan, jagaSah, kukiJaga, navigasi, TERTUTUP_DARURAT } from "./tahan.js";
 import { bacaCookie, bacaPotret, gagal, gantiJudul, halamanHtml, json, NAMA_TEKNOLOGI, peringatSalt, PRIVAT, sha } from "./util.js";
 
 const rutePemilik = {
@@ -178,7 +178,7 @@ export async function muatSesi(req, env) {
   if (!token || !RE_TOKEN.test(token)) return { sesi: null, akun: null };
   const idHash = await sha(token);
   try {
-    const s = await lewatPutus(env.DB, () => hak.bacaSesi(env, idHash));
+    const s = await hak.bacaSesiTahan(env, idHash);
     if (!s || s.status !== "aktif" || s.sampai <= Date.now() / 1000) return { sesi: null, akun: null };
     return { sesi: { idHash, sampai: s.sampai }, akun: {
       id: s.akun_id ?? s.id, peran: s.peran, nama: s.nama, bahasa: s.bahasa, cakupan_prov: s.cakupan_prov ?? null,

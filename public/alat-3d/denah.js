@@ -1,15 +1,17 @@
 /* /alat-3d/denah/<id>: denah hidup satu pembangkit. Dipanggil alat.js; three.js, mesin, dan model diambil saat "Putar 3D". */
-import { t, bahasaData } from "/i18n.js";
+import { t, bahasa, bahasaData } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 
 const tx = (o) => o?.[bahasaData()] ?? o?.id ?? "";
-const JENIS = { listrik: "#8b4dff", panas: "#e0402f", air: "#2f7fe0", uap: "#dce6ea", gas: "#e8b510" }; // sama dengan WARNA di denah3d.js
+const JENIS = { listrik: "#8b4dff", panas: "#e0402f", air: "#2f7fe0", uap: "#dce6ea", gas: "#e8b510", bahan: "#9a5b22" }; // sama dengan WARNA di denah3d.js
+const JEDA = 4500; // ms per langkah saat diputar otomatis
+const tz = (o) => o?.[bahasa()] ?? tx(o); // langkah dan ubah punya cabang zh sendiri
 const titikHtml = (jenis) => `<svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true" focusable="false"><circle cx="7" cy="7" r="6" fill="${esc(JENIS[jenis])}" stroke="currentColor"/></svg>`;
 
-let adegan = null;
+let adegan = null, jam = 0;
 
 export function halamanDenah(isi, denah, alat) {
-  adegan?.buang(); adegan = null;
+  adegan?.buang(); adegan = null; clearInterval(jam);
   const nama = tx(denah.nama);
   const judul = document.getElementById("judul"), lead = document.getElementById("lead");
   judul.removeAttribute("data-i18n"); lead.removeAttribute("data-i18n");
@@ -29,6 +31,9 @@ export function halamanDenah(isi, denah, alat) {
 <figure><div class="alat-layar" id="layar"><img class="alat-diam" src="/alat-3d/gambar/denah/${esc(denah.id)}.webp" width="640" height="480" alt="${esc(t("alat3d.gambar_alt", { nama }))}" decoding="async"></div><figcaption>${esc(t("alat3d.d.sederhana"))}</figcaption></figure>
 <ul class="alat-legenda">${jenis.map((j) => `<li>${titikHtml(j)}<span>${esc(t("alat3d.d.jenis." + j))}</span></li>`).join("")}</ul>
 <p class="alat-status" id="status" role="status"></p>
+<p class="alat-petunjuk"><b>${esc(t("alat3d.d.ubah"))}:</b> ${esc(tz(denah.ubah))}</p>
+<div class="alat-aksi" role="group" aria-label="${esc(t("alat3d.d.langkah.judul"))}">${tombolHtml("maju", "-1", "alat3d.d.langkah.sebelum")}${tombolHtml("maju", "1", "alat3d.d.langkah.berikut")}${diam ? "" : tombolHtml("otomatis", "ya", "alat3d.d.langkah.otomatis", false)}</div>
+<div class="jm-petak alat-info" id="langkah-kini" aria-live="polite" hidden></div>
 <button type="button" class="jm-tbl jm-tbl-utama" data-main="ya">${ikon("putar", 18)}<span>${esc(t("alat3d.putar"))}</span></button>
 <div class="alat-kontrol" id="kontrol" hidden>
 <div class="alat-aksi" role="group" aria-label="${esc(t("alat3d.sudut"))}">${["miring", "atas", "depan", "samping"].map((s) => tombolHtml("pandang", s, "alat3d.sudut." + s)).join("")}</div>
@@ -38,6 +43,7 @@ ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.ger
 </div></section>
 <div class="alat-samping">
 <div class="jm-petak alat-info" id="kartu" aria-live="polite"><p>${esc(t("alat3d.d.pilih"))}</p></div>
+<section aria-labelledby="h-langkah"><h2 id="h-langkah">${esc(t("alat3d.d.langkah.judul"))}</h2><ol class="alat-cara">${denah.langkah.map((l, i) => `<li><button type="button" data-langkah="${i}" aria-pressed="false">${esc(tz(l.teks))}</button></li>`).join("")}</ol></section>
 <section aria-labelledby="h-simpul"><h2 id="h-simpul">${esc(t("alat3d.d.daftar"))}</h2><ol class="alat-simpul">${denah.simpul.map((x) => `<li><button type="button" data-d="${esc(x.k)}" aria-pressed="false">${esc(namaSimpul(x))}</button></li>`).join("")}</ol></section>
 <section aria-labelledby="h-alur"><h2 id="h-alur">${esc(t("alat3d.d.alur"))}</h2><ul class="alat-alur">${denah.alur.map((a) => `<li>${titikHtml(a.jenis)}<span><b>${esc(tx(a.label))}</b> ${esc(t("alat3d.d.dari_ke", { dari: ujung(a.dari), ke: ujung(a.ke) }))}</span></li>`).join("")}</ul></section>
 </div></div>`;
@@ -47,8 +53,23 @@ ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.ger
   const $ = (s) => akar.querySelector(s);
   let terpilih = null;
 
-  const pilih = (k) => {
-    terpilih = k === terpilih ? null : k;
+  let langkah = -1;
+  const otomatis = (nyala) => {
+    clearInterval(jam);
+    $("[data-otomatis]")?.setAttribute("aria-pressed", String(nyala));
+    if (nyala) jam = setInterval(() => (akar.isConnected ? keLangkah((langkah + 1) % denah.langkah.length) : clearInterval(jam)), JEDA);
+  };
+  const tandaiLangkah = (i) => {
+    langkah = i;
+    for (const b of akar.querySelectorAll("[data-langkah]")) b.setAttribute("aria-pressed", String(+b.dataset.langkah === i));
+    const l = denah.langkah[i], kiniHtml = l ? `<p><b>${esc(t("alat3d.d.langkah.ke", { n: i + 1, total: denah.langkah.length }))}</b></p><p>${esc(tz(l.teks))}</p>` : "";
+    $("#langkah-kini").hidden = !l;
+    $("#langkah-kini").innerHTML = kiniHtml;
+  };
+  const keLangkah = (i) => { tandaiLangkah(i); tampil(denah.langkah[i].sorot); };
+  const pilih = (k) => { otomatis(false); tandaiLangkah(-1); tampil(k === terpilih ? null : k); if (terpilih) $("#kartu").scrollIntoView({ block: "nearest" }); };
+  const tampil = (k) => {
+    terpilih = k;
     for (const b of akar.querySelectorAll("[data-d]")) b.setAttribute("aria-pressed", String(b.dataset.d === terpilih));
     adegan?.sorot(terpilih);
     const x = simpul.get(terpilih);
@@ -56,7 +77,6 @@ ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.ger
       ? `<h2>${esc(namaSimpul(x))}</h2><p>${esc(tx(x.ket))}</p><p>${x.alat ? `<a href="/alat-3d/${esc(x.alat)}">${esc(t("alat3d.d.buka", { nama: tx(perAlat.get(x.alat).nama) }))}</a>` : `<span class="alat-kosong">${esc(t("alat3d.d.tanpa"))}</span>`}</p>`
       : `<p>${esc(t("alat3d.d.pilih"))}</p>`;
     $("#kartu").innerHTML = kartuHtml;
-    if (terpilih) $("#kartu").scrollIntoView({ block: "nearest" });
   };
 
   async function putar(tombol) {
@@ -84,8 +104,11 @@ ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.ger
   akar.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;
-    const { main, d, pandang, terang, aliran } = b.dataset;
+    const { main, d, pandang, terang, aliran, maju, otomatis: auto } = b.dataset, n = denah.langkah.length;
     if (main) putar(b);
+    else if (b.dataset.langkah) { otomatis(false); keLangkah(+b.dataset.langkah); }
+    else if (maju) { otomatis(false); keLangkah(langkah < 0 ? (maju === "1" ? 0 : n - 1) : (langkah + +maju + n) % n); }
+    else if (auto) { const nyala = b.getAttribute("aria-pressed") !== "true"; if (nyala) keLangkah((langkah + 1) % n); otomatis(nyala); }
     else if (d) pilih(d);
     else if (pandang) adegan?.sudut(pandang);
     else if (terang) { adegan?.cahaya(terang); for (const x of akar.querySelectorAll("[data-terang]")) x.setAttribute("aria-pressed", String(x === b)); }

@@ -243,7 +243,7 @@ Hal yang ditemukan saat menyusun buku ini. Belum diputus dan tidak diubah.
 2. C-27: `src/worker.js` (`PUBLIK`, `API_KTA_PUBLIK`) membuka verifikasi sertifikat acara dan akademi tanpa login, sedangkan bawaan C-27 menyebut tidak dibuka.
 3. `public/inti/tema.css` menyebut gerbang `gerbang-token-meti` dan `gerbang-tema-kembar`. Kedua nama berkas itu tidak ada di `tests/`; periksa apakah berganti nama.
 4. `CHANGELOG.md` memberi versi 1.0.0 tanggal 26 Desember 2026, sehari setelah tanggal berlaku buku ini.
-5. `AGENTS.md` bagian 3.3 masih menyuruh agen penulis memakai worktree, sedangkan `docs/ATURAN-PEMILIK.md` butir X4 memutuskan hanya `main`.
+5. Selesai 25 Des 2026: `AGENTS.md` bagian 3.3 mengikuti `docs/ATURAN-PEMILIK.md` butir X4 (hanya `main`).
 6. `wrangler.jsonc` memakai `run_worker_first` berupa daftar dengan pengecualian aset (`/fonts/*`, `/inti/*`, `/i18n/*`), sedangkan teks D19 menyebut `true`.
 7. E-25 meminta panitia, simulasi, dan pasal AD/ART sebelum pemungutan suara dipakai memilih pengurus; status ketiganya tidak ada di repo.
 
@@ -461,7 +461,7 @@ Butir bernomor menerus. Tiap butir ditutup gerbangnya bila ada uji yang benar me
 118. Tidak ada teks Indonesia tertanam di JS layar baru; semua lewat `t(kunci)` atau `data-i18n`, dan teks HTML awal sama dengan kamus ID. Gerbang: `tests/gerbang-i18n.test.mjs`.
 119. Di layar ditulis "energi terbarukan"; "EBT" hanya dalam nama resmi, EBET hanya di teks hukum (keputusan E-07). Gerbang: `tests/gerbang-istilah.test.mjs`.
 120. Sapaan "Anda" (gerbang berjalan; `DESIGN-SYSTEM.md` 7 masih menulis "kamu", kode yang menang). Gerbang: `tests/gerbang-istilah.test.mjs`.
-121. Bahasa lugas tanpa kontras retoris, kata sanjung, ajakan iklan, pengantar kosong, sumber kabur, dan sisa obrolan (`GAYA-TULIS.md`).
+121. Bahasa lugas tanpa kontras retoris, kata sanjung, ajakan iklan, pengantar kosong, sumber kabur, dan sisa obrolan (`GAYA-TULIS.md`). Gerbang: `tests/gerbang-tulisan.test.mjs`.
 122. Catatan kerja internal (cara memanen, nama berkas, "potret", "korpus") tidak tampil ke pembaca (keputusan E-38). Gerbang: `tests/gerbang-teks-internal.test.mjs`, `tests/tanpa-nama-berkas.test.mjs`.
 123. Isi data yang belum punya terjemahan memakai versi Indonesia lewat `bahasaData()`, bukan `bahasa()` (keputusan D10).
 124. Singkatan dan istilah teknis punya arti yang bisa dibuka (`public/inti/istilah.js`) supaya pembaca umum paham (dibawa dari Sistem Pabrik butir 110).

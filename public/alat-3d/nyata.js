@@ -20,9 +20,9 @@ export function lingkungan(THREE, renderer) {
 }
 
 const DERAU = `
-float acak(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float acakGl(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
 float derau(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
-return mix(mix(mix(acak(i),acak(i+vec3(1,0,0)),f.x),mix(acak(i+vec3(0,1,0)),acak(i+vec3(1,1,0)),f.x),f.y),mix(mix(acak(i+vec3(0,0,1)),acak(i+vec3(1,0,1)),f.x),mix(acak(i+vec3(0,1,1)),acak(i+vec3(1,1,1)),f.x),f.y),f.z);}
+return mix(mix(mix(acakGl(i),acakGl(i+vec3(1,0,0)),f.x),mix(acakGl(i+vec3(0,1,0)),acakGl(i+vec3(1,1,0)),f.x),f.y),mix(mix(acakGl(i+vec3(0,0,1)),acakGl(i+vec3(1,0,1)),f.x),mix(acakGl(i+vec3(0,1,1)),acakGl(i+vec3(1,1,1)),f.x),f.y),f.z);}
 float awan(vec3 p){return derau(p)*.5+derau(p*2.03+7.1)*.3+derau(p*4.1+3.7)*.2;}`;
 /* tinggi(p) = relief halus; dipakai untuk membelokkan normal */
 const RELIEF = {

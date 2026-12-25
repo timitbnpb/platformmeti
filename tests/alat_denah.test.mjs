@@ -12,11 +12,16 @@ const denah = baca("data/alat_denah.json").baris;
 const alat = new Set(baca("data/alat.json").baris.map((a) => a.id));
 const dwibahasa = (o, ket) => assert.ok(o?.id && o?.en, `${ket}: teks id dan en wajib`);
 
-test("tujuh denah sesuai brief, teks antarmuka tiap jenis aliran ada di id dan en", () => {
-  assert.deepEqual(denah.map((d) => d.id), ["plts-bess", "pltb", "pltp", "plta", "biogas", "plts-desa", "pusat-data"]);
-  for (const lang of ["id", "en"]) for (const j of Object.keys(WARNA)) assert.ok(baca(`i18n/${lang}.json`)["alat3d.d.jenis." + j], `${lang} ${j}`);
+test("empat belas denah sesuai brief, teks antarmuka tiap jenis aliran ada di id dan en", () => {
+  assert.deepEqual(denah.map((d) => d.id), ["plts-bess", "pltb", "pltp", "plta", "biogas", "plts-desa", "pusat-data", "plts-atap", "plts-terapung", "pltmh", "pltbm", "psel", "hidrogen", "arus-laut"]);
+  for (const lang of ["id", "en", "zh"]) for (const j of Object.keys(WARNA)) assert.ok(baca(`i18n/${lang}.json`)["alat3d.d.jenis." + j], `${lang} ${j}`);
   const hex = readFileSync(PUB + "alat-3d/denah.js", "utf8");
   for (const [j, w] of Object.entries(WARNA)) assert.ok(hex.includes(`${j}: "#${w.toString(16).padStart(6, "0")}"`), `legenda ${j} sama dengan warna adegan`);
+});
+
+test("denah dengan sorot tak dikenal ditolak", () => {
+  const d = { id: "uji", simpul: [{ k: "a", bentuk: "meter", pos: [0, 0] }], alur: [], langkah: [{ sorot: "tidak-ada" }] };
+  assert.throws(() => susun(THREE, buatBahan(THREE), d, {}), /sorot tak dikenal: tidak-ada/);
 });
 
 for (const d of denah) {
@@ -24,6 +29,10 @@ for (const d of denah) {
     dwibahasa(d.nama, "nama"); dwibahasa(d.ringkas, "ringkas");
     const kunci = d.simpul.map((x) => x.k);
     assert.equal(new Set(kunci).size, kunci.length);
+    const tiga = (o, ket) => assert.ok(o?.id && o?.en && o?.zh, `${ket}: teks id, en, zh wajib`);
+    tiga(d.ubah, "ubah");
+    assert.ok(d.langkah?.length >= 4 && d.langkah.length <= 6, `langkah ${d.langkah?.length}`);
+    for (const l of d.langkah) { tiga(l.teks, "langkah"); assert.ok(kunci.includes(l.sorot), `sorot ${l.sorot}`); }
     const model = {};
     for (const x of d.simpul) {
       dwibahasa(x.ket, x.k);

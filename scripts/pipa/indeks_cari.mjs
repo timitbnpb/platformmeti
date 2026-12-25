@@ -122,6 +122,10 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
 
   for (const a of baris(data("alat"))) tambah("halaman", b(a.nama.id, "Alat dalam 3D", "/alat-3d/" + a.id, [a.nama.en, a.ringkas.id]));
   for (const d of baris(data("alat_denah"))) tambah("halaman", b(d.nama.id, "Denah hidup 3D", "/alat-3d/denah/" + d.id, [d.nama.en, d.ringkas.id]));
+  for (const k of data("jenis_pembangkit")?.keluarga || []) for (const j of k.jenis) tambah("halaman", b(j.nama.id, "Jenis pembangkit 3D", "/jenis-pembangkit#" + j.id, [j.nama.en, j.ringkas.id]));
+  for (const d of baris(data("berkas_proyek/indeks"))) tambah("halaman", b(d.nama.id, "Berkas proyek", "/berkas-proyek#" + d.id, [d.nama.en, d.ringkas.id], { n: { en: d.nama.en, zh: d.nama.zh } }));
+  for (const k of data("inovasi_perusahaan")?.kelompok || []) for (const p of k.perusahaan) for (const i of p.inovasi) tambah("halaman", b(i.judul.id, p.nama, "/inovasi#p-" + p.id, [i.judul.en, p.nama, k.nama.id]));
+  for (const [f, l] of [["iklim", "butir"], ["biaya", "banding"], ["unggul", "unggul"], ["unggul", "batas"], ["hidup", "jalur"]]) for (const x of data("kenapa/" + f)?.[l] || []) { const j = x.judul ?? x.energi; if (j) tambah("halaman", b(j.id, "Kenapa energi terbarukan", `/kenapa#${f}${x.k ? "-" + x.k : ""}`, [j.en], { n: { en: j.en, zh: j.zh } })); }
 
   for (const [href, k, kata] of HALAMAN) tambah("halaman", b(id[k] || href, "", href, kata ?? href.slice(1), { k }));
   const ada = new Set(HALAMAN.map(([h]) => h));

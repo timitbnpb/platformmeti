@@ -58,7 +58,7 @@ async function gambarLokasi() {
 const geserHtml = (id, min, maks, langkah, teksnya) => `<label class="kn-geser" for="${esc(id)}"><span>${esc(t("kn.l." + id))} <output id="${esc(id)}-o">${esc(teksnya)}</output></span><input type="range" id="${esc(id)}" data-p="${esc(id)}" min="${Number(min)}" max="${Number(maks)}" step="${Number(langkah)}" value="${Number(P[id])}"></label>`;
 const teksGeser = (k) => (k === "capex" ? `USD ${angka(P.capex)}/kWp` : `${angka(P[k])}%`);
 const biayaHtml = (d) => {
-  const lokasiHtml = `<div class="jm-kartu kn-lokasi"><div class="kn-geseran">${geserHtml("capex", 500, 1600, 50, teksGeser("capex"))}${geserHtml("bunga", 3, 15, 1, teksGeser("bunga"))}${geserHtml("simpan", 0, 80, 10, teksGeser("simpan"))}</div><div id="knLokasi" aria-live="polite">${hantuHtml(5)}</div><p class="jm-bantu">${esc(t("kn.l.catatan"))} <a href="${esc("/hitung#plts-darat")}">${esc(t("kn.l.rinci"))}</a></p></div>`;
+  const lokasiHtml = `<div class="jm-petak kn-lokasi"><div class="kn-geseran">${geserHtml("capex", 500, 1600, 50, teksGeser("capex"))}${geserHtml("bunga", 3, 15, 1, teksGeser("bunga"))}${geserHtml("simpan", 0, 80, 10, teksGeser("simpan"))}</div><div id="knLokasi" aria-live="polite">${hantuHtml(5)}</div><p class="jm-bantu">${esc(t("kn.l.catatan"))} <a href="${esc("/hitung#plts-darat")}">${esc(t("kn.l.rinci"))}</a></p></div>`;
   const kartuHtml = `<div class="kn-kisi">${d.banding.map((x) => bandingHtml(x)).join("")}</div>`;
   return seksiHtml("murah", kartuHtml) + seksiHtml("lokasi", lokasiHtml, "kn.l.lead") + butirSeksiHtml("kapan", d.kapan) + grafikSeksiHtml(d.deret) + butirSeksiHtml("sebab", d.sebab) + butirSeksiHtml("sistem", d.sistem);
 };
@@ -92,7 +92,7 @@ async function bagian() {
   if (k === "biaya") gambarLokasi();
 }
 function gambar() {
-  isi.innerHTML = `<div class="jm-seg kn-tab" role="group" aria-label="${esc(t("kn.bagian"))}">${BAGIAN.map(([k, ik]) => `<button type="button" data-k="${esc(k)}" aria-pressed="${k === kini ? "true" : "false"}">${ikon(ik, 18)}<span>${esc(t("kn.b." + k))}</span></button>`).join("")}</div><div id="knIsi" class="kb-isi"></div>`;
+  isi.innerHTML = `<div class="jm-seg kn-pilah" role="group" aria-label="${esc(t("kn.bagian"))}">${BAGIAN.map(([k, ik]) => `<button type="button" data-k="${esc(k)}" aria-pressed="${k === kini ? "true" : "false"}">${ikon(ik, 18)}<span>${esc(t("kn.b." + k))}</span></button>`).join("")}</div><div id="knIsi" class="kb-isi"></div>`;
   return bagian();
 }
 const dariHash = () => { const h = decodeURIComponent(location.hash.slice(1)); return BAGIAN.find(([k]) => h === k || h.startsWith(k + "-"))?.[0]; };

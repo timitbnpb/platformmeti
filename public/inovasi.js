@@ -16,7 +16,7 @@ const sumberHtml = (s) => `<a class="inp-sumber" href="${esc(s.url)}" target="_b
 const angkaHtml = (a) => (a ? `<p class="inp-angka"><b>${esc(nilai(a))}</b> <span>${esc(tx(a.label))}</span></p>` : "");
 const inovasiHtml = (x) => `<li><h4>${esc(tx(x.judul))}</h4><p class="inp-tahap"><span class="jm-pil${PIL[x.tahap]}">${esc(t("inp.t." + x.tahap))}</span> <span>${esc(x.tahun)}</span></p>${angkaHtml(x.angka)}<p>${esc(tx(x.isi))}</p>${sumberHtml(x.sumber)}</li>`;
 const diIndonesiaHtml = (i) => (i ? `<div class="inp-ri"><h4>${esc(t("inp.ri"))}</h4><p>${esc(tx(i.isi))}</p>${sumberHtml(i.sumber)}</div>` : "");
-const kartuHtml = (p) => `<article class="jm-petak inp-kartu" id="p-${esc(p.id)}"><header><h3><a href="${esc(p.situs)}" target="_blank" rel="noopener noreferrer">${esc(p.nama)}</a></h3><p>${esc(negara(p.negara))}</p></header><p>${esc(tx(p.ringkas))}</p><ul class="inp-daftar">${cocok(p).map((x) => inovasiHtml(x)).join("")}</ul>${diIndonesiaHtml(p.indonesia)}</article>`;
+const kartuHtml = (p) => `<article class="jm-petak inp-pelaku" id="p-${esc(p.id)}"><header><h3><a href="${esc(p.situs)}" target="_blank" rel="noopener noreferrer">${esc(p.nama)}</a></h3><p>${esc(negara(p.negara))}</p></header><p>${esc(tx(p.ringkas))}</p><ul class="inp-daftar">${cocok(p).map((x) => inovasiHtml(x)).join("")}</ul>${diIndonesiaHtml(p.indonesia)}</article>`;
 /* satu batang per bidang, dibagi menurut tahap: terlihat bidang mana yang sudah dijual dan mana yang masih riset */
 function grafikHtml() {
   const baris = data.kelompok.map((k) => { const semua = k.perusahaan.flatMap((p) => p.inovasi); return { k, n: TAHAP.map((s) => semua.filter((x) => x.tahap === s).length), jumlah: semua.length }; });
@@ -43,7 +43,7 @@ async function muat() {
   try {
     const r = await fetch("/data/inovasi_perusahaan.json", { credentials: "same-origin" });
     if (!r.ok) throw new Error("inovasi_perusahaan " + r.status);
-    data = await r.json(); nanti(gambar);
+    data = await r.json(); nanti(() => { gambar(); if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView(); });
   } catch (e) { console.error(e); isi.innerHTML = galatHtml("umum"); }
 }
 await mulaiHalaman();

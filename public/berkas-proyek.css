@@ -10,4 +10,4 @@
 .bp-tahap h3{margin:4px 0;color:var(--head)}
 .bp-tahap p{margin:4px 0 0;max-width:75ch}
 .bp-isian{width:110px}
-@media print{.jm-hal-bp .kb-pilih,.jm-hal-bp .kn-tab,.jm-hal-bp [data-cetak],.jm-hal-bp .kb-lanjut{display:none}.jm-hal-bp .kb-tata,.jm-hal-bp .kn-kisi,.jm-hal-bp .pg-galeri{display:block}.jm-hal-bp .kn-butir{margin:0 0 12px;break-inside:avoid}.jm-hal-bp .kn-seksi{break-before:auto}}
+@media print{.jm-hal-bp .kb-pilih,.jm-hal-bp .kn-pilah,.jm-hal-bp [data-cetak],.jm-hal-bp .kb-lanjut{display:none}.jm-hal-bp .kb-tata,.jm-hal-bp .kn-kisi,.jm-hal-bp .pg-galeri{display:block}.jm-hal-bp .kn-butir{margin:0 0 12px;break-inside:avoid}.jm-hal-bp .kn-seksi{break-before:auto}}
