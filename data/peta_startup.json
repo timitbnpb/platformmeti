@@ -1,0 +1,2927 @@
+{
+ "keterangan": "Masukan scripts/pipa/peta_startup.mjs: daftar startup hasil riset 25 Des 2026 (diperiksa ulang), kembar yang digabung di peta, dan yang tidak dimuat beserta alasannya. Kriteria: konglomerasi = anak usaha atau patungan grup usaha atau perusahaan terbuka sejak dibentuk (rintisan mandiri yang kemudian diakuisisi tetap dimuat). induk_luar = situs resmi atau sumber mencantumkan entitas induk/badan hukum di luar negeri (mis. Pte Ltd Singapura) di samping usaha di Indonesia.",
+ "diperiksa": "2026-12-25",
+ "startup": [
+  {
+   "nama": "Xurya",
+   "badan_hukum": "PT Xurya Daya Indonesia",
+   "org_id": "p_236f2f34ab",
+   "situs": "https://xurya.com",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "pengembang",
+    "om",
+    "pembiayaan"
+   ],
+   "kerja": {
+    "id": "Mengembangkan PLTS atap tanpa investasi awal untuk bangunan komersial dan industri.",
+    "en": "Develops zero-upfront-cost rooftop solar for commercial and industrial buildings."
+   },
+   "tahun_berdiri": 2018,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [
+    "51"
+   ],
+   "pendanaan": [
+    {
+     "tahun": 2021,
+     "tahap": "Seri A",
+     "nilai_usd": 21500000,
+     "pemodal": [],
+     "url": "https://www.thejakartapost.com/business/2022/01/12/solar-start-up-xurya-bags-21-5m-in-series-a-funding"
+    },
+    {
+     "tahun": 2022,
+     "tahap": "Seri A (total diperbesar)",
+     "nilai_usd": 33000000,
+     "pemodal": [],
+     "url": "https://www.thejakartapost.com/business/2022/10/24/series-a-funding-for-indonesias-solar-start-up-xurya-upped-to-us33-million"
+    },
+    {
+     "tahun": 2024,
+     "tahap": "putaran lanjutan",
+     "nilai_usd": 55000000,
+     "pemodal": [
+      "Norfund",
+      "Swedfund",
+      "British International Investment"
+     ],
+     "url": "https://thestar.com.my/business/business-news/2024/07/04/solar-startup-xurya-gets-us55mil-for-global-push"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://xurya.com"
+    },
+    {
+     "nama": "Listrik Indonesia: ekspansi ke Bali",
+     "url": "https://listrikindonesia.com/detail/10798/ekspansi-ke-bali-xurya-bidik-lebih-banyak-industri-luar-pulau-jawa"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.thejakartapost.com/business/2022/01/12/solar-start-up-xurya-bags-21-5m-in-series-a-funding"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.thejakartapost.com/business/2022/10/24/series-a-funding-for-indonesias-solar-start-up-xurya-upped-to-us33-million"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://thestar.com.my/business/business-news/2024/07/04/solar-startup-xurya-gets-us55mil-for-global-push"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "SUN Energy",
+   "badan_hukum": "PT Surya Utama Nuansa",
+   "org_id": "su_1ffaaeb0",
+   "situs": "https://sunenergy.id",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "pengembang",
+    "epc",
+    "om",
+    "pembiayaan"
+   ],
+   "kerja": {
+    "id": "Mengembangkan dan membiayai PLTS untuk pelanggan komersial dan industri di Indonesia dan Asia Pasifik.",
+    "en": "Develops and finances solar for commercial and industrial clients in Indonesia and Asia-Pacific."
+   },
+   "tahun_berdiri": 2016,
+   "kota": "Jakarta Pusat",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2021,
+     "tahap": "Seri A",
+     "nilai_usd": 25000000,
+     "pemodal": [
+      "TBS Energi Utama (PT Toba Bara Energi)",
+      "PT Delta Dunia Makmur"
+     ],
+     "url": "https://www.pv-magazine-australia.com/2021/11/22/funding-round-fuels-sun-energys-asia-pacific-plans/"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://sunenergy.id/cfind/source/images/sunenergy_logo_homepage.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://sunenergy.id"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.pv-magazine-australia.com/2021/11/22/funding-round-fuels-sun-energys-asia-pacific-plans/"
+    }
+   ],
+   "diperiksa": "2026-12-25",
+   "induk_luar": true
+  },
+  {
+   "nama": "SESNA",
+   "badan_hukum": "PT Sumber Energi Surya Nusantara",
+   "org_id": "p_5909a63fb6",
+   "situs": "https://sesna.id",
+   "sektor": [
+    "surya",
+    "penyimpanan"
+   ],
+   "tahap_rantai": [
+    "pengembang",
+    "epc"
+   ],
+   "kerja": {
+    "id": "Mengembangkan PLTS dan menyediakan jasa rancang bangun (EPC), termasuk proyek surya dengan baterai.",
+    "en": "Develops solar plants and provides EPC, including solar-plus-battery projects."
+   },
+   "tahun_berdiri": 2013,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [
+    "72",
+    "64"
+   ],
+   "pendanaan": [
+    {
+     "tahun": 2026,
+     "tahap": "investasi strategis (hingga)",
+     "nilai_usd": 20000000,
+     "pemodal": [
+      "Sriwijaya Capital"
+     ],
+     "url": "https://solarquarter.com/2026/01/27/sriwijaya-capital-backs-sesna-with-usd-20-million-to-expand-solar-power-in-indonesia"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://sesna.id/_next/image?url=%2Fimages%2Flogo_sesna.png&w=640&q=75",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://sesna.id"
+    },
+    {
+     "nama": "Katadata: jejak SESNA",
+     "url": "https://katadata.co.id/amp/ekonomi-hijau/energi-baru/69804bb4ab44a/jejak-sesna-perusahaan-surya-yang-disuntik-sriwijaya-capital-arsjad-rasjid/"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://solarquarter.com/2026/01/27/sriwijaya-capital-backs-sesna-with-usd-20-million-to-expand-solar-power-in-indonesia"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Suryanesia",
+   "org_id": "p_9d83a082d9",
+   "situs": "https://suryanesia.com/en",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "pengembang",
+    "pembiayaan",
+    "om"
+   ],
+   "kerja": {
+    "id": "Menyediakan PLTS sebagai layanan tanpa investasi awal untuk gedung komersial dan industri.",
+    "en": "Offers solar-as-a-service with no upfront cost to commercial and industrial sites."
+   },
+   "tahun_berdiri": 2021,
+   "kota": "Jakarta Pusat",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2022,
+     "tahap": "seed",
+     "nilai_usd": 2000000,
+     "pemodal": [
+      "Intudo Ventures"
+     ],
+     "url": "https://www.eco-business.com/press-releases/suryanesia-raises-2-million-to-drive-commercial-industrial-adoption-of-solar-power-in-indonesia"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://suryanesia.com/assets/images/logo-green.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://suryanesia.com/en"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.eco-business.com/press-releases/suryanesia-raises-2-million-to-drive-commercial-industrial-adoption-of-solar-power-in-indonesia"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "SolarKita",
+   "badan_hukum": "PT Solar Kita Teknologi",
+   "org_id": "su_e4428409",
+   "situs": "https://www.solarkita.com",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "penjualan",
+    "om"
+   ],
+   "kerja": {
+    "id": "Memasang PLTS atap untuk rumah dan usaha.",
+    "en": "Installs rooftop solar for homes and businesses."
+   },
+   "tahun_berdiri": null,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2023,
+     "tahap": "lanjutan",
+     "nilai_usd": null,
+     "pemodal": [
+      "New Energy Nexus (Indonesia 1 Fund)",
+      "Schneider Electric Energy Access Asia"
+     ],
+     "url": "https://www.newenergynexus.com/news/indonesian-climate-tech-startups-secure-us31-million-in-additional-funding-despite-sector-wide-funding-drought/"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://www.solarkita.com/_next/static/media/logo_solarkita_white.0mg2_c3z0gzis.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.solarkita.com"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.newenergynexus.com/news/indonesian-climate-tech-startups-secure-us31-million-in-additional-funding-despite-sector-wide-funding-drought/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "LEIN Power",
+   "badan_hukum": "PT Lembaga Energi Indonesia",
+   "org_id": "p_9e2c1b705c",
+   "situs": "https://www.leinpower.com",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "om"
+   ],
+   "kerja": {
+    "id": "Kontraktor EPC PLTS atap untuk pabrik, gedung, dan rumah.",
+    "en": "Rooftop solar EPC contractor for factories, buildings and homes."
+   },
+   "tahun_berdiri": 2016,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [
+    "13",
+    "31",
+    "64"
+   ],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://www.leinpower.com/assets/img/lein-logo-1x.12639bf8ed.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.leinpower.com"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "ATW Solar",
+   "org_id": "p_6347e2ad8b",
+   "situs": "https://atwsolar.com/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Menjual dan memasang PLTS untuk rumah, usaha, dan industri.",
+    "en": "Sells and installs solar for homes, businesses and industry."
+   },
+   "tahun_berdiri": 2017,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://atwsolar.com/wp-content/uploads/2026/05/LOGO-ATW-SOLAR.webp",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://atwsolar.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Hijau",
+   "badan_hukum": "PT Investasi Hijau Selaras",
+   "situs": null,
+   "sektor": [
+    "surya",
+    "efisiensi"
+   ],
+   "tahap_rantai": [
+    "pengembang",
+    "pembiayaan",
+    "om"
+   ],
+   "kerja": {
+    "id": "Membiayai dan mengoperasikan PLTS dan sistem pendingin sebagai layanan untuk pelanggan komersial dan industri.",
+    "en": "Finances and operates solar and cooling as a service for commercial and industrial clients."
+   },
+   "tahun_berdiri": 2017,
+   "kota": "Jakarta",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2024,
+     "tahap": "investasi ekuitas",
+     "nilai_usd": null,
+     "pemodal": [
+      "Clime Capital (SEACEF II)"
+     ],
+     "url": "https://www.seacef.org/post/clime-capital-invests-in-indonesia-distributed-solar-developer-hijau"
+    },
+    {
+     "tahun": 2026,
+     "tahap": "tahap awal",
+     "nilai_usd": 10000000,
+     "pemodal": [],
+     "url": "https://nextbillion.net/news/hijau-raises-10-million-to-scale-distributed-solar-projects-across-indonesia/"
+    }
+   ],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "SEACEF: investasi Clime Capital",
+     "url": "https://www.seacef.org/post/clime-capital-invests-in-indonesia-distributed-solar-developer-hijau"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://nextbillion.net/news/hijau-raises-10-million-to-scale-distributed-solar-projects-across-indonesia/"
+    }
+   ],
+   "diperiksa": "2026-12-25",
+   "org_id": "p_2b3245fb7a"
+  },
+  {
+   "nama": "Warung Energi (BLUE)",
+   "badan_hukum": "PT Bina Lintas Usaha Ekonomi",
+   "situs": "https://www.warungenergi.com",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "penjualan",
+    "om"
+   ],
+   "kerja": {
+    "id": "Menjual komponen PLTS secara daring dan memasang sistem surya, termasuk pompa air surya.",
+    "en": "Sells solar components online and installs solar systems, including solar water pumps."
+   },
+   "tahun_berdiri": 2017,
+   "kota": "Surabaya",
+   "prov_kode": "35",
+   "wilayah_kerja": [
+    "53"
+   ],
+   "pendanaan": [
+    {
+     "tahun": 2020,
+     "tahap": "Indonesia 1 Fund dan hibah",
+     "nilai_usd": null,
+     "pemodal": [
+      "New Energy Nexus"
+     ],
+     "url": "https://www.newenergynexus.com/wp-content/uploads/2024/06/NEX_Impact_Report_Indonesia.pdf"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.warungenergi.com"
+    },
+    {
+     "nama": "NEX Indonesia Impact Report",
+     "url": "https://www.newenergynexus.com/wp-content/uploads/2024/06/NEX_Impact_Report_Indonesia.pdf"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "BTI Energy",
+   "org_id": "su_37d9308c",
+   "situs": "https://www.btienergy.id",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "penjualan",
+    "om"
+   ],
+   "kerja": {
+    "id": "Memasang PLTS untuk rumah, vila, dan bisnis di Bali dan Lombok.",
+    "en": "Installs solar for homes, villas and businesses in Bali and Lombok."
+   },
+   "tahun_berdiri": 2020,
+   "kota": "Denpasar",
+   "prov_kode": "51",
+   "wilayah_kerja": [
+    "51",
+    "52",
+    "36",
+    "35"
+   ],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://www.btienergy.id/wp-content/uploads/2021/08/Logo-Bti-1024x180.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.btienergy.id"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Neira Energy",
+   "badan_hukum": "PT Neira Bumi Energi",
+   "org_id": "p_bf350e845a",
+   "situs": "https://neiraenergy.com/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "epc",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "EPC PLTS dan penerangan jalan surya dengan bengkel fabrikasi sendiri.",
+    "en": "Solar and solar street-light EPC with its own fabrication workshop."
+   },
+   "tahun_berdiri": 2023,
+   "kota": "Karawang",
+   "prov_kode": "32",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://neiraenergy.com/neira/assets/brand/neira-symbol.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://neiraenergy.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Hexa Multi Energi",
+   "badan_hukum": "PT Hexa Multi Energi",
+   "org_id": "p_8e8a5c07cc",
+   "situs": "https://hexamultienergi.com/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc"
+   ],
+   "kerja": {
+    "id": "Konsultasi dan pemasangan PLTS di Surabaya.",
+    "en": "Solar consulting and installation in Surabaya."
+   },
+   "tahun_berdiri": 2022,
+   "kota": "Surabaya",
+   "prov_kode": "35",
+   "wilayah_kerja": [
+    "35"
+   ],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://hexamultienergi.com/wp-content/uploads/2022/09/cropped-Picsart_22-09-30_11-01-38-827-32x32.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://hexamultienergi.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Apollo Solar Indonesia",
+   "badan_hukum": "PT Apollo Solar Indonesia",
+   "org_id": "p_5e8052392f",
+   "situs": "https://apollosolarindonesia.com/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "alat"
+   ],
+   "kerja": {
+    "id": "Pabrik modul surya di Batam untuk pasar ekspor dan domestik.",
+    "en": "Solar module factory in Batam serving export and domestic markets."
+   },
+   "tahun_berdiri": 2022,
+   "kota": "Batam",
+   "prov_kode": "21",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://apollosolarindonesia.com/assets/img/logo.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://apollosolarindonesia.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Solar Karya Indonesia",
+   "badan_hukum": "PT Solar Karya Indonesia",
+   "org_id": "p_039392b6d9",
+   "situs": "https://solarkarya.co.id/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Membuat modul surya di Bogor.",
+    "en": "Manufactures solar PV modules in Bogor."
+   },
+   "tahun_berdiri": 2022,
+   "kota": "Bogor",
+   "prov_kode": "32",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://solarkarya.co.id/wp-content/uploads/2026/11/SKI-LOGO2.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://solarkarya.co.id/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "IDN Solar Tech",
+   "badan_hukum": "PT IDN Solar Tech",
+   "org_id": "p_f05b131e81",
+   "situs": "https://www.idnsolar.co.id/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "alat"
+   ],
+   "kerja": {
+    "id": "Pabrik produk surya di Batam.",
+    "en": "Solar product manufacturer in Batam."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Batam",
+   "prov_kode": "21",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://www.idnsolar.co.id/wp-content/uploads/2022/06/Favicon.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.idnsolar.co.id/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Helio Synar Energi",
+   "org_id": "p_79eb048bbd",
+   "situs": "https://heliosynar.com/",
+   "sektor": [
+    "surya",
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Memasang PLTS dan stasiun pengisian kendaraan listrik.",
+    "en": "Installs solar PV and EV charging stations."
+   },
+   "tahun_berdiri": 2020,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://heliosynar.com/wp-content/uploads/2026/04/spklu-public-ev-electric-vehicle-charging-station-contractor-solar-panel-infrastructurepanel-surya-jakarta-indonesia-helio-synar-energi-helio-logo-full.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://heliosynar.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Quint Solar Indonesia",
+   "badan_hukum": "PT Quint Solar Indonesia",
+   "org_id": "p_c1d3fd4562",
+   "situs": "https://quintsolar.co.id/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "om"
+   ],
+   "kerja": {
+    "id": "Memasang PLTS atap pabrik, terutama untuk perusahaan Jepang di Indonesia.",
+    "en": "Installs factory rooftop solar, mainly for Japanese firms in Indonesia."
+   },
+   "tahun_berdiri": 2018,
+   "kota": "Bogor",
+   "prov_kode": "32",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://quintsolar.co.id/assets/img/logo/logo1.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://quintsolar.co.id/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Solarion",
+   "badan_hukum": "PT Solarion Energi Alam",
+   "org_id": "p_c6ffabef89",
+   "situs": "https://solarion.id/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc"
+   ],
+   "kerja": {
+    "id": "Memasang sistem panel surya untuk rumah dan gedung komersial.",
+    "en": "Installs solar systems for homes and commercial buildings."
+   },
+   "tahun_berdiri": 2020,
+   "kota": "Jakarta Barat",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://solarion.id/wp-content/uploads/2024/03/home-solar-panel-system-commercial-residential-power-energy-jakarta-indonesia-solarion-solarion-logo-img-1.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://solarion.id/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "ATAPSURYA",
+   "badan_hukum": "PT Atap Surya Nusantara",
+   "org_id": "p_d87b6e389c",
+   "situs": "https://atapsurya.id/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "om"
+   ],
+   "kerja": {
+    "id": "EPC serta operasi dan pemeliharaan PLTS atap.",
+    "en": "Rooftop solar EPC and operations and maintenance."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://atapsurya.id/favicon.png?v=2",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://atapsurya.id/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "TML Energy",
+   "badan_hukum": "PT Tritama Mitra Lestari",
+   "org_id": "p_ab4c81173f",
+   "situs": "https://www.tmlenergy.co.id/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Menyediakan dan memasang sistem tenaga surya dari Bandung.",
+    "en": "Supplies and installs solar power systems from Bandung."
+   },
+   "tahun_berdiri": 2011,
+   "kota": "Bandung",
+   "prov_kode": "32",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://www.tmlenergy.co.id/wp-content/uploads/2023/09/logo-tmlenergy-all-white-transparan-no-pad-logo_150_tagline.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.tmlenergy.co.id/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Wedosolar Indonesia",
+   "badan_hukum": "PT Wedosolar Indonesia",
+   "org_id": "p_6671d875f7",
+   "situs": "https://www.wedosolarindonesia.com/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Penyedia produk dan sistem tenaga surya.",
+    "en": "Supplier of solar power products and systems."
+   },
+   "tahun_berdiri": 2013,
+   "kota": "Tangerang Selatan",
+   "prov_kode": "36",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "http://wedosolarindonesia.com/wp-content/uploads/2016/02/logo-WDS.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.wedosolarindonesia.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Synkrona",
+   "badan_hukum": "PT Synkrona Enjiniring Nusantara",
+   "org_id": "p_f444338d29",
+   "situs": "https://www.synkrona.co.id/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc"
+   ],
+   "kerja": {
+    "id": "Rekayasa dan solusi energi terbarukan.",
+    "en": "Engineering and renewable energy solutions."
+   },
+   "tahun_berdiri": 2018,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://www.synkrona.co.id/wp-content/uploads/2022/04/Logo-Synkrona-New-02-small.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.synkrona.co.id/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Atonergi",
+   "badan_hukum": "PT Reja Aton Energi",
+   "org_id": "p_ab60f87fe1",
+   "situs": "https://atonergi.com/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "penjualan",
+    "epc"
+   ],
+   "kerja": {
+    "id": "Distributor produk surya, terutama pompa air tenaga surya dan PLTS.",
+    "en": "Distributor of solar products, mainly solar water pumps and PV systems."
+   },
+   "tahun_berdiri": 2016,
+   "kota": "Sidoarjo",
+   "prov_kode": "35",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://atonergi.com/wp-content/uploads/2026/07/logo-atonergi-512-x-512-px-360x360.avif",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://atonergi.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Surya Semesta Cemerlang",
+   "badan_hukum": "PT Surya Semesta Cemerlang",
+   "org_id": "tk_6d4297ef",
+   "situs": "https://suryasemestacemerlang.com/",
+   "sektor": [
+    "surya",
+    "penyimpanan"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "epc"
+   ],
+   "kerja": {
+    "id": "Integrator PLTS dan pembuat baterai litium.",
+    "en": "Solar system integrator and lithium battery maker."
+   },
+   "tahun_berdiri": 2014,
+   "kota": "Tangerang",
+   "prov_kode": "36",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://suryasemestacemerlang.com/wp-content/uploads/2023/06/logo.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://suryasemestacemerlang.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Khaira Energy",
+   "badan_hukum": "PT Khaira Energi Inovasi",
+   "situs": "https://khairaenergy.com/",
+   "sektor": [
+    "surya",
+    "penyimpanan"
+   ],
+   "tahap_rantai": [
+    "penjualan",
+    "epc",
+    "pembiayaan"
+   ],
+   "kerja": {
+    "id": "Menjual panel surya dan baterai rumah dengan opsi cicilan.",
+    "en": "Sells solar panels and home batteries with instalment plans."
+   },
+   "tahun_berdiri": 2018,
+   "kota": "Bandung",
+   "prov_kode": "32",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://khairaenergy.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Arysun",
+   "badan_hukum": "PT Arysun Tech Indonesia",
+   "situs": "https://www.arysun.com/",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "penjualan",
+    "epc",
+    "pembiayaan"
+   ],
+   "kerja": {
+    "id": "Menawarkan paket panel surya terjangkau untuk rumah tangga di Jabodetabek.",
+    "en": "Sells affordable home solar packages in Greater Jakarta."
+   },
+   "tahun_berdiri": null,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [
+    "31"
+   ],
+   "pendanaan": [
+    {
+     "tahun": 2025,
+     "tahap": "pre-seed",
+     "nilai_usd": 575000,
+     "pemodal": [
+      "Wavemaker Impact",
+      "First Move Fund"
+     ],
+     "url": "https://swa.co.id/read/459431/arysun-menjaring-investasi-rp95-miliar-bakal-genjot-bisnis-tenaga-surya-di-indonesia"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.arysun.com/"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://swa.co.id/read/459431/arysun-menjaring-investasi-rp95-miliar-bakal-genjot-bisnis-tenaga-surya-di-indonesia"
+    }
+   ],
+   "diperiksa": "2026-12-25",
+   "induk_luar": true
+  },
+  {
+   "nama": "Prodigy Green Energy",
+   "org_id": "p_e34b8bd717",
+   "situs": "https://prodigy-green-energy.com",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc"
+   ],
+   "kerja": {
+    "id": "Perusahaan teknologi hijau berbasis di Jakarta (rincian layanan tak terbaca di situs).",
+    "en": "Jakarta-based green technology company (service details not readable on its site)."
+   },
+   "tahun_berdiri": null,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": "https://prodigy-green-energy.com/favicon.ico",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://prodigy-green-energy.com"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Arkora Hydro",
+   "badan_hukum": "PT Arkora Hydro Tbk",
+   "org_id": "ix_arko",
+   "situs": "https://arkora-hydro.com",
+   "sektor": [
+    "hidro"
+   ],
+   "tahap_rantai": [
+    "pengembang",
+    "om"
+   ],
+   "kerja": {
+    "id": "Mengembangkan dan mengoperasikan pembangkit hidro skala kecil.",
+    "en": "Develops and operates small hydropower plants."
+   },
+   "tahun_berdiri": 2010,
+   "kota": "Jakarta",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://cdn.prod.website-files.com/6806ee964a904799d0b1334b/6811a81c6028e25981199b8d_Logo%20AH%20basic.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://arkora-hydro.com"
+    },
+    {
+     "nama": "United Tractors: penyertaan minoritas di Arkora (2022)",
+     "url": "https://www.unitedtractors.com/en/united-tractors-placed-investment-in-pt-arkora-hydro-tbk/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Energi Timur Nusa Power",
+   "situs": null,
+   "sektor": [
+    "hidro"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Mengoptimalkan pembangkit mikrohidro di desa terpencil.",
+    "en": "Optimizes micro-hydro plants in remote villages."
+   },
+   "tahun_berdiri": null,
+   "kota": "Sumbawa",
+   "prov_kode": "52",
+   "wilayah_kerja": [
+    "52"
+   ],
+   "pendanaan": [
+    {
+     "tahun": 2025,
+     "tahap": "hibah KINETIK NEX",
+     "nilai_usd": null,
+     "pemodal": [
+      "KINETIK NEX"
+     ],
+     "url": "https://www.newenergynexus.com/news/kinetik-nex-selects-five-indonesian-climate-and-clean-energy-startups-for-funding/"
+    }
+   ],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.newenergynexus.com/news/kinetik-nex-selects-five-indonesian-climate-and-clean-energy-startups-for-funding/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "NUSACUBE (Alana Green Electric)",
+   "badan_hukum": "PT Alana Green Electric",
+   "situs": null,
+   "sektor": [
+    "surya",
+    "angin"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Membuat es balok dan air bersih memakai tenaga surya dan angin.",
+    "en": "Produces ice blocks and clean water using solar and wind power."
+   },
+   "tahun_berdiri": null,
+   "kota": null,
+   "prov_kode": null,
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2025,
+     "tahap": "hibah KINETIK NEX",
+     "nilai_usd": null,
+     "pemodal": [
+      "KINETIK NEX"
+     ],
+     "url": "https://www.newenergynexus.com/news/kinetik-nex-selects-five-indonesian-climate-and-clean-energy-startups-for-funding/"
+    }
+   ],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.newenergynexus.com/news/kinetik-nex-selects-five-indonesian-climate-and-clean-energy-startups-for-funding/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Sumba Sustainable Solutions",
+   "badan_hukum": "Sumba Solusi Alam",
+   "situs": "https://sumbasustainablesolutions.com",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "penjualan",
+    "om"
+   ],
+   "kerja": {
+    "id": "Menyediakan unit surya terjangkau PowerWells dari limbah elektronik lewat jaringan agen desa di Sumba.",
+    "en": "Delivers affordable PowerWells solar units made from e-waste through village agents in Sumba."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Sumba Timur",
+   "prov_kode": "53",
+   "wilayah_kerja": [
+    "53"
+   ],
+   "pendanaan": [
+    {
+     "tahun": 2025,
+     "tahap": "hibah KINETIK NEX",
+     "nilai_usd": null,
+     "pemodal": [
+      "KINETIK NEX"
+     ],
+     "url": "https://www.newenergynexus.com/news/kinetik-nex-selects-five-indonesian-climate-and-clean-energy-startups-for-funding/"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://sumbasustainablesolutions.com/wp-content/uploads/2024/09/logo3s-250.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://sumbasustainablesolutions.com"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.newenergynexus.com/news/kinetik-nex-selects-five-indonesian-climate-and-clean-energy-startups-for-funding/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Kuan Timor Teknologi (Kuantek)",
+   "situs": null,
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "penjualan",
+    "om"
+   ],
+   "kerja": {
+    "id": "Memasok air bersih desa di NTT dengan desalinasi bertenaga surya.",
+    "en": "Supplies village clean water in East Nusa Tenggara using solar-powered desalination."
+   },
+   "tahun_berdiri": null,
+   "kota": "Kupang",
+   "prov_kode": "53",
+   "wilayah_kerja": [
+    "53"
+   ],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "New Energy Nexus: Kuantek",
+     "url": "https://www.newenergynexus.com/blog/rooted-in-reality-kuanteks-community-driven-climate-solutions"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Olat Maras Power",
+   "situs": null,
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "om"
+   ],
+   "kerja": {
+    "id": "Kotak penyimpan ikan dingin bertenaga hibrida surya untuk nelayan Sumbawa.",
+    "en": "Solar-hybrid fish cold-storage boxes for Sumbawa fishers."
+   },
+   "tahun_berdiri": null,
+   "kota": "Sumbawa",
+   "prov_kode": "52",
+   "wilayah_kerja": [
+    "52"
+   ],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "NEX Indonesia Impact Report",
+     "url": "https://www.newenergynexus.com/wp-content/uploads/2024/06/NEX_Impact_Report_Indonesia.pdf"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Sylendra Power",
+   "situs": null,
+   "sektor": [
+    "surya",
+    "penyimpanan"
+   ],
+   "tahap_rantai": [
+    "alat"
+   ],
+   "kerja": {
+    "id": "Mengembangkan penyimpan energi surya modular (Energy Harvester).",
+    "en": "Develops a modular solar energy storage unit (Energy Harvester)."
+   },
+   "tahun_berdiri": 2019,
+   "kota": null,
+   "prov_kode": null,
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "KrASIA",
+     "url": "https://kr-asia.com/will-clean-energy-startups-help-indonesia-hit-its-target-for-renewable-energy"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "RESCO Sumba Terang",
+   "badan_hukum": "PT Renewable Energy Service Company Sumba Terang",
+   "situs": null,
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "om"
+   ],
+   "kerja": {
+    "id": "Jasa pemasangan, operasi, dan pemeliharaan energi terbarukan di Sumba.",
+    "en": "Installation and O&M services for renewables in Sumba."
+   },
+   "tahun_berdiri": null,
+   "kota": "Sumba",
+   "prov_kode": "53",
+   "wilayah_kerja": [
+    "53"
+   ],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Kontan: peserta NEX 2020",
+     "url": "https://industri.kontan.co.id/news/ini-6-startup-ebt-yang-masuk-program-inkubasi-dan-akserasi-new-energy-nexus?page=all"
+    },
+    {
+     "nama": "Paparan Hivos di ADB ACEF",
+     "url": "https://asiacleanenergyforum.adb.org/wp-content/uploads/2017/06/4_Dedy-Haning_School-Renewable-Energy-Application-to-Improve-Education-in-Sumba-.pptDdx.pdf"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Enertec Mitra Solusi",
+   "situs": null,
+   "sektor": [
+    "efisiensi",
+    "surya"
+   ],
+   "tahap_rantai": [
+    "epc",
+    "om"
+   ],
+   "kerja": {
+    "id": "Solusi efisiensi energi dan energi terbarukan untuk perusahaan besar.",
+    "en": "Energy-efficiency and renewable solutions for large companies."
+   },
+   "tahun_berdiri": null,
+   "kota": null,
+   "prov_kode": null,
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Mongabay",
+     "url": "https://mongabay.co.id/2023/11/30/mada-ayu-habsari-energi-terbarukan-jalan-akses-listrik-bagi-semua/"
+    },
+    {
+     "nama": "Kontan: peserta NEX 2020",
+     "url": "https://industri.kontan.co.id/news/ini-6-startup-ebt-yang-masuk-program-inkubasi-dan-akserasi-new-energy-nexus?page=all"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Powerbrain",
+   "badan_hukum": "PT Powerbrain Automasi Energi",
+   "org_id": "p_14ecd62780",
+   "situs": "https://powerbrain.id/",
+   "sektor": [
+    "efisiensi",
+    "data"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "om"
+   ],
+   "kerja": {
+    "id": "Perangkat IoT dan perangkat lunak manajemen energi.",
+    "en": "IoT hardware and software for energy management."
+   },
+   "tahun_berdiri": null,
+   "kota": "Jakarta Timur",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": null,
+     "tahap": "pre-seed",
+     "nilai_usd": null,
+     "pemodal": [
+      "Achmad Zaky Foundation"
+     ],
+     "url": "https://www.dunia-energi.com/tag/powerbrain/"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://powerbrain.id/images/new/logo-powerbrain-white.svg",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://powerbrain.id/"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.dunia-energi.com/tag/powerbrain/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Ailesh",
+   "badan_hukum": "PT Cipta Inovasi Berkelanjutan",
+   "situs": "https://ailesh.id",
+   "sektor": [
+    "efisiensi",
+    "data"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Mengukur energi dan dampak lingkungan operasi usaha lewat konsultasi dan platform Ailesh+.",
+    "en": "Measures energy and environmental impact of operations through consulting and the Ailesh+ platform."
+   },
+   "tahun_berdiri": 2018,
+   "kota": "Yogyakarta",
+   "prov_kode": "34",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://ailesh.id/icon.svg?icon.27fobbc1jyteh.svg",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://ailesh.id"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Powerchain",
+   "situs": null,
+   "sektor": [
+    "efisiensi",
+    "data"
+   ],
+   "tahap_rantai": [
+    "alat"
+   ],
+   "kerja": {
+    "id": "Perangkat IoT untuk penerangan jalan LED pintar (Konde).",
+    "en": "IoT for smart LED street lighting (Konde)."
+   },
+   "tahun_berdiri": null,
+   "kota": null,
+   "prov_kode": null,
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2022,
+     "tahap": "hibah Smart Energy",
+     "nilai_usd": null,
+     "pemodal": [
+      "New Energy Nexus"
+     ],
+     "url": "https://www.newenergynexus.com/news/new-energy-nexus-announces-funding-for-4-early-stage-clean-energy-startups-in-indonesia/"
+    }
+   ],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.newenergynexus.com/news/new-energy-nexus-announces-funding-for-4-early-stage-clean-energy-startups-in-indonesia/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Noovoleum",
+   "badan_hukum": "PT PMA Noovoleum Indonesia Investama",
+   "situs": "https://www.noovoleum.com",
+   "sektor": [
+    "bioenergi"
+   ],
+   "tahap_rantai": [
+    "bahan",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Mengumpulkan minyak jelantah lewat mesin UCollect untuk bahan baku biofuel.",
+    "en": "Collects used cooking oil through UCollect machines as biofuel feedstock."
+   },
+   "tahun_berdiri": 2023,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2025,
+     "tahap": "pendanaan",
+     "nilai_usd": 3000000,
+     "pemodal": [
+      "Rigel Capital"
+     ],
+     "url": "https://changemakr.asia/?p=295964"
+    },
+    {
+     "tahun": 2025,
+     "tahap": "investasi strategis",
+     "nilai_usd": 1000000,
+     "pemodal": [
+      "Alfamart"
+     ],
+     "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2709165-indonesia-s-alfamart-invests-1mn-in-uco-firm-noovoleum"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://www.noovoleum.com/wp-content/uploads/2025/12/ucollect-logo.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.noovoleum.com"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://changemakr.asia/?p=295964"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2709165-indonesia-s-alfamart-invests-1mn-in-uco-firm-noovoleum"
+    }
+   ],
+   "diperiksa": "2026-12-25",
+   "induk_luar": true
+  },
+  {
+   "nama": "Bantubumi",
+   "org_id": "su_e15e7d2e",
+   "situs": "https://bantubumi.com",
+   "sektor": [
+    "bioenergi"
+   ],
+   "tahap_rantai": [
+    "bahan",
+    "akhir_pakai"
+   ],
+   "kerja": {
+    "id": "Mengumpulkan minyak jelantah usaha kuliner dengan sistem terlacak untuk biofuel.",
+    "en": "Collects traceable used cooking oil from food businesses for biofuel."
+   },
+   "tahun_berdiri": null,
+   "kota": "Bekasi",
+   "prov_kode": "32",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://bantubumi.com"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Comestoarra",
+   "badan_hukum": "PT Comestoarra Bentarra Noesantarra",
+   "situs": "https://comestoarra.com/",
+   "sektor": [
+    "bioenergi",
+    "sampah"
+   ],
+   "tahap_rantai": [
+    "bahan",
+    "alat"
+   ],
+   "kerja": {
+    "id": "Mengolah sampah organik dan residu biomassa menjadi bahan bakar padat terbarukan.",
+    "en": "Turns organic waste and biomass residues into solid renewable fuel."
+   },
+   "tahun_berdiri": null,
+   "kota": "Bandung",
+   "prov_kode": "32",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://comestoarra.com/themes/comestoarra/assets/images/logo-cbn-2020.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://comestoarra.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Bionersia",
+   "badan_hukum": "Bio Energi Indonesia",
+   "situs": null,
+   "sektor": [
+    "bioenergi"
+   ],
+   "tahap_rantai": [
+    "alat"
+   ],
+   "kerja": {
+    "id": "Startup biogas rintisan alumni ITS.",
+    "en": "Biogas startup founded by ITS alumni."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Surabaya",
+   "prov_kode": "35",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "ITS News",
+     "url": "https://www.its.ac.id/news/bionersia-startup-biogas-atasi-emisi-karbon-gagasan-alumni-its/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Jangjo",
+   "badan_hukum": "PT Jangjo Teknologi Indonesia",
+   "org_id": "su_b631824c",
+   "situs": "https://jangjo.com",
+   "sektor": [
+    "sampah"
+   ],
+   "tahap_rantai": [
+    "bahan",
+    "om",
+    "akhir_pakai"
+   ],
+   "kerja": {
+    "id": "Pengelolaan sampah terpadu yang mengolah residu menjadi RDF dan SRF.",
+    "en": "Integrated waste management converting residue into RDF and SRF."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Jakarta Barat",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://jangjo.com/wp-content/uploads/2021/11/cropped-Logo-Jangjo_logogram-1-150x150.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://jangjo.com"
+    },
+    {
+     "nama": "CB Insights: tahun berdiri",
+     "url": "https://www.cbinsights.com/company/jangjo"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Asiana Technologies",
+   "situs": null,
+   "sektor": [
+    "sampah",
+    "bioenergi"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "bahan"
+   ],
+   "kerja": {
+    "id": "Teknologi pengolah sampah menjadi RDF untuk industri.",
+    "en": "Waste-to-RDF technology for industry."
+   },
+   "tahun_berdiri": null,
+   "kota": null,
+   "prov_kode": null,
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "RRI",
+     "url": "https://rri.co.id/en/technology/2644649/asiana-technologies-unveils-waste-to-fuel-innovation-for-industry"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "SWAP Energi (Smoot)",
+   "org_id": "su_f3feab09",
+   "situs": "https://www.swap.id",
+   "sektor": [
+    "kendaraan_listrik",
+    "penyimpanan"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "om",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Jaringan tukar baterai sepeda motor listrik dan merek motor Smoot.",
+    "en": "Battery-swap network for electric motorcycles and the Smoot motorcycle brand."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2023,
+     "tahap": "pre-Seri A",
+     "nilai_usd": 7200000,
+     "pemodal": [
+      "Ondine Capital"
+     ],
+     "url": "https://nextbillion.net/news/indonesian-ev-battery-startup-swap-energy-raises-7-2-million"
+    },
+    {
+     "tahun": 2023,
+     "tahap": "Seri A",
+     "nilai_usd": 22000000,
+     "pemodal": [
+      "Qiming Venture Partners",
+      "GGV Capital",
+      "Ondine Capital"
+     ],
+     "url": "https://www.newenergynexus.com/news/indonesian-climate-tech-startups-secure-us31-million-in-additional-funding-despite-sector-wide-funding-drought/"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://static.wixstatic.com/media/dc3d7c_65d1de293e8d4400baf5aa37c8c5478d~mv2.png/v1/fill/w_126,h_43,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20swap.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.swap.id"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://nextbillion.net/news/indonesian-ev-battery-startup-swap-energy-raises-7-2-million"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.newenergynexus.com/news/indonesian-climate-tech-startups-secure-us31-million-in-additional-funding-despite-sector-wide-funding-drought/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "MAKA Motors",
+   "badan_hukum": "PT Kendaraan Listrik Nusantara",
+   "situs": "https://maka-motors.com",
+   "sektor": [
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Merancang dan menjual sepeda motor listrik.",
+    "en": "Designs and sells electric motorcycles."
+   },
+   "tahun_berdiri": 2021,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2023,
+     "tahap": "seed",
+     "nilai_usd": 37600000,
+     "pemodal": [
+      "AC Ventures",
+      "East Ventures",
+      "SV Investment"
+     ],
+     "url": "https://techcrunch.com/2023/07/19/with-37m-seed-round-maka-motors-begins-ev-pilot-on-indonesias-streets"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://maka-motors.com/favicon/favicon_new.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://maka-motors.com"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://techcrunch.com/2023/07/19/with-37m-seed-round-maka-motors-begins-ev-pilot-on-indonesias-streets"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Charged",
+   "org_id": "su_7fc9cb39",
+   "situs": "https://charged.co.id",
+   "sektor": [
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Membuat dan menjual sepeda motor listrik dengan pabrik di Cikupa.",
+    "en": "Makes and sells electric motorcycles from a plant in Cikupa."
+   },
+   "tahun_berdiri": 2022,
+   "kota": "Tangerang",
+   "prov_kode": "36",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2022,
+     "tahap": "pendanaan awal",
+     "nilai_usd": 4500000,
+     "pemodal": [
+      "DeClout Ventures"
+     ],
+     "url": "https://www.aap.com.au/aapreleases/cision20220831ae58224/"
+    },
+    {
+     "tahun": 2023,
+     "tahap": "pendanaan",
+     "nilai_usd": 40000000,
+     "pemodal": [
+      "Geo Energy"
+     ],
+     "url": "https://www.gridoto.com/read/223880021/brand-motor-listrik-charged-dapat-suntikan-dana-rp-608-miliar"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://charged.co.id/favicon.ico",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://charged.co.id"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.aap.com.au/aapreleases/cision20220831ae58224/"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.gridoto.com/read/223880021/brand-motor-listrik-charged-dapat-suntikan-dana-rp-608-miliar"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Blitz Electric Mobility",
+   "org_id": "su_b5ff083b",
+   "situs": "https://rideblitz.com",
+   "sektor": [
+    "kendaraan_listrik",
+    "data"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Logistik dan pengiriman memakai armada motor listrik.",
+    "en": "Delivery logistics on an electric motorcycle fleet."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2024,
+     "tahap": "perpanjangan seed",
+     "nilai_usd": 1600000,
+     "pemodal": [
+      "ADB Ventures",
+      "Iterative VC",
+      "FiveFortyAlpha",
+      "Third Derivative",
+      "BonBillo Fund",
+      "Bansea",
+      "Satvik Investments"
+     ],
+     "url": "https://www.prnewswire.com/apac/news-releases/blitz-raises-additional-1-6-million-in-oversubscribed-seed-extension-funding-to-accelerate-ai-and-ev-logistics-expansion-across-indonesia-302092593.html"
+    },
+    {
+     "tahun": 2025,
+     "tahap": "pre-Seri A",
+     "nilai_usd": null,
+     "pemodal": [
+      "Vynn Capital"
+     ],
+     "url": "https://www.prnewswire.com/apac/news-releases/blitz-electric-mobility-indonesias-leading-ev-logistic-enabler-secures-pre-series-a-investment-led-by-vynn-capital-302537188.html"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://rideblitz.com/_assets/v11/0ff661dcf9bbd006704059b006fd3e1c4d7c53f5.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://rideblitz.com"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.prnewswire.com/apac/news-releases/blitz-electric-mobility-indonesias-leading-ev-logistic-enabler-secures-pre-series-a-investment-led-by-vynn-capital-302537188.html"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.prnewswire.com/apac/news-releases/blitz-raises-additional-1-6-million-in-oversubscribed-seed-extension-funding-to-accelerate-ai-and-ev-logistics-expansion-across-indonesia-302092593.html"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Dash Electric",
+   "badan_hukum": "PT Dash Elektrik Indonesia",
+   "org_id": "su_aa8fe712",
+   "situs": "https://www.dashelectric.co",
+   "sektor": [
+    "kendaraan_listrik",
+    "data"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Armada EV dan perangkat lunak operasi untuk pengiriman dan tenaga lapangan.",
+    "en": "EV fleet and operations software for delivery and field workforces."
+   },
+   "tahun_berdiri": 2023,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2024,
+     "tahap": "seed",
+     "nilai_usd": null,
+     "pemodal": [
+      "The Radical Fund",
+      "Bali Investment Club",
+      "Schneider Electric Energy Access Asia",
+      "Aksara Ventures",
+      "Antler"
+     ],
+     "url": "https://www.industry.co.id/read/138341/seeaa-berinvestasi-di-dash-electric-untuk-mendukung-armada-ev-terbesar-di-indonesia"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://www.dashelectric.co/dash-logo.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.dashelectric.co"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.industry.co.id/read/138341/seeaa-berinvestasi-di-dash-electric-untuk-mendukung-armada-ev-terbesar-di-indonesia"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Voltron",
+   "badan_hukum": "PT Exelly Elektrik Indonesia",
+   "situs": "https://voltron.id",
+   "sektor": [
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "om",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Jaringan stasiun pengisian kendaraan listrik umum.",
+    "en": "Public EV charging network."
+   },
+   "tahun_berdiri": null,
+   "kota": "Jakarta Pusat",
+   "prov_kode": "31",
+   "wilayah_kerja": [
+    "31",
+    "32",
+    "35",
+    "12",
+    "64"
+   ],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://voltron.id/favicon.ico",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://voltron.id"
+    },
+    {
+     "nama": "Suara.com",
+     "url": "https://www.suara.com/otomotif/2024/02/17/093340/solusi-canggih-untuk-isi-ulang-baterai-listrik-kolaborasi-mercedes-benz-dan-voltron"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Starvo",
+   "badan_hukum": "PT Starvo Global Energi",
+   "org_id": "su_e10f75a0",
+   "situs": "https://starvo.com/id",
+   "sektor": [
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "epc",
+    "om"
+   ],
+   "kerja": {
+    "id": "Menyediakan pengisi daya EV, membangun SPKLU, dan platform armada.",
+    "en": "Supplies EV chargers, builds charging stations and runs a fleet platform."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Jakarta Utara",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://starvo.com/brand/logo-starvo-dark.svg",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://starvo.com/id"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "NOA Bike",
+   "badan_hukum": "PT Noa Kreasi Nusantara",
+   "situs": "https://noabike.id",
+   "sektor": [
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Sewa sepeda dan skuter listrik di Bali dan Labuan Bajo.",
+    "en": "Electric bike and scooter rental in Bali and Labuan Bajo."
+   },
+   "tahun_berdiri": null,
+   "kota": null,
+   "prov_kode": null,
+   "wilayah_kerja": [
+    "51",
+    "53"
+   ],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://noabike.id/new_logo_full.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://noabike.id"
+    },
+    {
+     "nama": "NEX Indonesia Impact Report",
+     "url": "https://www.newenergynexus.com/wp-content/uploads/2024/06/NEX_Impact_Report_Indonesia.pdf"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Difabike",
+   "situs": "https://difabike.com",
+   "sektor": [
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Layanan motor listrik roda tiga untuk penyandang disabilitas.",
+    "en": "Electric three-wheeler ride service for people with disabilities."
+   },
+   "tahun_berdiri": null,
+   "kota": "Yogyakarta",
+   "prov_kode": "34",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2025,
+     "tahap": "hibah KINETIK NEX",
+     "nilai_usd": null,
+     "pemodal": [
+      "KINETIK NEX"
+     ],
+     "url": "https://www.newenergynexus.com/news/kinetik-nex-selects-five-indonesian-climate-and-clean-energy-startups-for-funding/"
+    }
+   ],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://difabike.com"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.newenergynexus.com/news/kinetik-nex-selects-five-indonesian-climate-and-clean-energy-startups-for-funding/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Azura Indonesia",
+   "situs": "https://azuraindonesia.id",
+   "sektor": [
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Mesin perahu listrik untuk nelayan pesisir.",
+    "en": "Electric boat engines for coastal fishers."
+   },
+   "tahun_berdiri": null,
+   "kota": null,
+   "prov_kode": null,
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://azuraindonesia.id"
+    },
+    {
+     "nama": "New Energy Nexus",
+     "url": "https://www.newenergynexus.com/blog/10-women-led-startups-powering-indonesias-clean-energy-transition/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Dyvolt",
+   "situs": "https://dyvolt.com/",
+   "sektor": [
+    "kendaraan_listrik"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Bengkel servis, peningkatan baterai, dan konversi motor ke listrik.",
+    "en": "Workshop for EV service, battery upgrades and motorcycle conversion."
+   },
+   "tahun_berdiri": 2020,
+   "kota": "Bekasi",
+   "prov_kode": "32",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://dyvolt.com/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Jejakin",
+   "org_id": "su_3722ed3b",
+   "situs": "https://www.jejakin.com/en",
+   "sektor": [
+    "karbon",
+    "data"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Platform penghitungan emisi, penggantian karbon, dan pemantauan reforestasi.",
+    "en": "Platform for emissions accounting, offsets and reforestation monitoring."
+   },
+   "tahun_berdiri": 2018,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2024,
+     "tahap": "seed",
+     "nilai_usd": 2700000,
+     "pemodal": [
+      "East Ventures",
+      "Indogen Capital",
+      "Bhinneka Power",
+      "SMDV"
+     ],
+     "url": "https://www.jejakin.com/en/blog/jejakin-secured-new-funding-of-us-2-7-million"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://cdn.prod.website-files.com/6316f54ef95959ae488c5127/63242eff076c9a3d942714b1_Jejakin%20Logo.svg",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.jejakin.com/en"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.jejakin.com/en/blog/jejakin-secured-new-funding-of-us-2-7-million"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Fairatmos",
+   "org_id": "su_bb2c64b6",
+   "situs": "https://www.fairatmos.com",
+   "sektor": [
+    "karbon",
+    "data"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Platform teknologi untuk menilai dan mengembangkan proyek karbon.",
+    "en": "Technology platform to assess and develop carbon projects."
+   },
+   "tahun_berdiri": 2022,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2022,
+     "tahap": "seed",
+     "nilai_usd": 4500000,
+     "pemodal": [
+      "Go-Ventures",
+      "Kreasi Terbarukan (TBS)"
+     ],
+     "url": "https://www.vertexventures.sg/news/carbon-technology-platform-fairatmos-raises-us-4-5-million-in-seed-round/"
+    }
+   ],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.fairatmos.com"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://www.vertexventures.sg/news/carbon-technology-platform-fairatmos-raises-us-4-5-million-in-seed-round/"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "CarbonEthics",
+   "org_id": "su_3ef44b44",
+   "situs": "https://www.carbonethics.co",
+   "sektor": [
+    "karbon"
+   ],
+   "tahap_rantai": [
+    "pengembang",
+    "om"
+   ],
+   "kerja": {
+    "id": "Mengembangkan proyek karbon berbasis alam, termasuk karbon biru.",
+    "en": "Develops nature-based carbon projects, including blue carbon."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2024,
+     "tahap": "seed",
+     "nilai_usd": 2100000,
+     "pemodal": [
+      "Intudo Ventures"
+     ],
+     "url": "https://lestari.kompas.com/read/2024/09/21/053655486/carbonethics-raup-rp-318-miliar-kembangkan-karbon-biru"
+    }
+   ],
+   "status": "aktif",
+   "logo_url": "https://ews.sgp1.cdn.digitaloceanspaces.com/website/logo/carbonethicshorizontalwhite.webp",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.carbonethics.co"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://lestari.kompas.com/read/2024/09/21/053655486/carbonethics-raup-rp-318-miliar-kembangkan-karbon-biru"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "TruCarbon",
+   "org_id": "su_5792666b",
+   "situs": "https://www.trucarbon.co",
+   "sektor": [
+    "karbon",
+    "data"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Konsultasi iklim, proyek karbon, dan perangkat lunak karbon.",
+    "en": "Climate advisory, carbon projects and carbon software."
+   },
+   "tahun_berdiri": 2022,
+   "kota": "Jakarta Pusat",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://www.trucarbon.co/wp-content/uploads/2026/03/Logo-hijau.svg",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.trucarbon.co"
+    }
+   ],
+   "diperiksa": "2026-12-25",
+   "induk_luar": true
+  },
+  {
+   "nama": "GreenTeams",
+   "badan_hukum": "PT Trusur Unggul Teknusa",
+   "org_id": "su_16c91071",
+   "situs": "https://greenteams.co",
+   "sektor": [
+    "karbon",
+    "data"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "om"
+   ],
+   "kerja": {
+    "id": "Perangkat pemantauan emisi dan kualitas udara secara langsung.",
+    "en": "Real-time emissions and air-quality monitoring devices."
+   },
+   "tahun_berdiri": null,
+   "kota": "Jakarta Timur",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [
+    {
+     "tahun": 2025,
+     "tahap": "Seri A",
+     "nilai_usd": null,
+     "pemodal": [
+      "Oriza Greenwillow Technology Fund"
+     ],
+     "url": "https://vietnamnews.vn/media-outreach/1720735/greenteams-secures-series-a-led-by-oriza-greenwillow-technology-fund.html"
+    }
+   ],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://greenteams.co"
+    },
+    {
+     "nama": "Pengumuman pendanaan",
+     "url": "https://vietnamnews.vn/media-outreach/1720735/greenteams-secures-series-a-led-by-oriza-greenwillow-technology-fund.html"
+    }
+   ],
+   "diperiksa": "2026-12-25",
+   "induk_luar": true
+  },
+  {
+   "nama": "Bumiterra",
+   "badan_hukum": "PT Bumi Terra Gaia",
+   "org_id": "su_79dc2857",
+   "situs": "https://bumi-terra.com",
+   "sektor": [
+    "karbon"
+   ],
+   "tahap_rantai": [
+    "pengembang"
+   ],
+   "kerja": {
+    "id": "Restorasi hutan jangka panjang dengan bukti pemantauan.",
+    "en": "Long-term forest restoration with monitored evidence."
+   },
+   "tahun_berdiri": 2022,
+   "kota": "Jakarta Pusat",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://www.bumi-terra.com/brand/mark.svg",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://bumi-terra.com"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "CarbonX",
+   "org_id": "su_a3230f7b",
+   "situs": "https://www.carbonxco.com",
+   "sektor": [
+    "karbon"
+   ],
+   "tahap_rantai": [
+    "pengembang",
+    "pembiayaan"
+   ],
+   "kerja": {
+    "id": "Menjalankan proyek karbon dari penjajakan sampai pendanaan dan pengembangan.",
+    "en": "Runs carbon projects from scoping through financing and development."
+   },
+   "tahun_berdiri": null,
+   "kota": "Jakarta Selatan",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.carbonxco.com"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Satuplatform",
+   "org_id": "su_fcd84267",
+   "situs": "https://satuplatform.com",
+   "sektor": [
+    "data",
+    "karbon"
+   ],
+   "tahap_rantai": [
+    "om"
+   ],
+   "kerja": {
+    "id": "Perangkat lunak keberlanjutan dan karbon (halaman tidak terbaca tanpa JavaScript).",
+    "en": "Sustainability and carbon software (site not readable without JavaScript)."
+   },
+   "tahun_berdiri": null,
+   "kota": "Jakarta Pusat",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "tak jelas",
+   "logo_url": null,
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://satuplatform.com"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Kaltim Energy",
+   "badan_hukum": "CV Kaltim Energy",
+   "situs": "https://kaltimenergy.id",
+   "sektor": [
+    "surya"
+   ],
+   "tahap_rantai": [
+    "penjualan",
+    "epc",
+    "om"
+   ],
+   "kerja": {
+    "id": "Menjual komponen PLTS serta memasang dan merawat sistem surya dari Samarinda.",
+    "en": "Sells solar components and installs and maintains solar systems from Samarinda."
+   },
+   "tahun_berdiri": 2018,
+   "kota": "Samarinda",
+   "prov_kode": "64",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://kaltimenergy.id/wp-content/uploads/2022/01/Logo-Kaltim-Energy-TEXT.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://kaltimenergy.id"
+    }
+   ],
+   "diperiksa": "2026-12-25"
+  },
+  {
+   "nama": "Oyika",
+   "badan_hukum": null,
+   "org_id": null,
+   "situs": "https://www.oyika.com",
+   "sektor": [
+    "kendaraan_listrik",
+    "penyimpanan"
+   ],
+   "tahap_rantai": [
+    "om",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Jaringan tukar baterai sepeda motor listrik dengan sistem langganan.",
+    "en": "Battery-swap network for electric motorcycles on a subscription model."
+   },
+   "tahun_berdiri": 2018,
+   "kota": null,
+   "prov_kode": null,
+   "wilayah_kerja": [
+    "31"
+   ],
+   "pendanaan": [],
+   "status": "aktif",
+   "logo_url": "https://www.oyika.com/wp-content/uploads/2022/03/Oyika-Logo-Colour.png",
+   "sumber": [
+    {
+     "nama": "Situs resmi",
+     "url": "https://www.oyika.com/"
+    },
+    {
+     "nama": "Wikipedia: Oyika (jumlah stasiun per negara)",
+     "url": "https://en.wikipedia.org/wiki/Oyika"
+    }
+   ],
+   "diperiksa": "2026-12-25",
+   "induk_luar": true
+  },
+  {
+   "nama": "ION Mobility",
+   "badan_hukum": null,
+   "org_id": null,
+   "situs": null,
+   "sektor": [
+    "kendaraan_listrik",
+    "penyimpanan"
+   ],
+   "tahap_rantai": [
+    "alat",
+    "penjualan"
+   ],
+   "kerja": {
+    "id": "Merancang dan menjual sepeda motor listrik, pasar pertamanya Indonesia.",
+    "en": "Designs and sells electric motorcycles, with Indonesia as its first market."
+   },
+   "tahun_berdiri": 2019,
+   "kota": "Jakarta",
+   "prov_kode": "31",
+   "wilayah_kerja": [],
+   "pendanaan": [],
+   "status": "diambil_alih",
+   "logo_url": null,
+   "induk": "Aset, kekayaan intelektual, dan tim diambil alih TVS Motor (diberitakan April 2025)",
+   "sumber": [
+    {
+     "nama": "Profil perusahaan",
+     "url": "https://ionmobility.substack.com/about"
+    },
+    {
+     "nama": "Vulcan Post: ION Mobility",
+     "url": "https://vulcanpost.com/773238/ion-mobility-electric-motorbike-ev-plans-singapore"
+    },
+    {
+     "nama": "Autocar Pro: pengambilalihan TVS",
+     "url": "https://www.autocarpro.in/news/tvs-motor-expands-ev-presence-in-southeast-asia-with-ion-mobility-integration-125748"
+    }
+   ],
+   "diperiksa": "2026-12-25",
+   "induk_luar": true
+  }
+ ],
+ "kembar": [
+  {
+   "dipertahankan": "p_236f2f34ab",
+   "digabung": [
+    "su_6936d259"
+   ],
+   "nama": "Xurya",
+   "alasan": "situs sama; p_ dirujuk kuadran, korporat, penyedia_teknologi, topik surya. Pindahkan isi kaya (nama_lain, sumber, relasi) dari su_ sebelum digabung."
+  },
+  {
+   "dipertahankan": "su_1ffaaeb0",
+   "digabung": [
+    "p_343e7bc555"
+   ],
+   "nama": "SUN Energy",
+   "alasan": "situs sama sunenergy.id; su_ punya logo, 6 sumber, dirujuk berita"
+  },
+  {
+   "dipertahankan": "in_da1b59b2ea",
+   "digabung": [
+    "p_6aa90e3b2d",
+    "en_d260771935"
+   ],
+   "nama": "Seraphim",
+   "alasan": "situs sama seraphim-energy.com"
+  },
+  {
+   "dipertahankan": "en_2684d348da",
+   "digabung": [
+    "p_d7ba891819"
+   ],
+   "nama": "Trina Solar",
+   "alasan": "situs sama"
+  },
+  {
+   "dipertahankan": "l_d3dadc789e",
+   "digabung": [
+    "en_a12d603d3d"
+   ],
+   "nama": "APROBI",
+   "alasan": "asosiasi yang sama"
+  },
+  {
+   "dipertahankan": "in_69e0337f94",
+   "digabung": [
+    "en_a8c9cd2ca3"
+   ],
+   "nama": "Kosher Climate",
+   "alasan": "situs sama"
+  },
+  {
+   "dipertahankan": "in_f3b7246f11",
+   "digabung": [
+    "p_7583f2d0af"
+   ],
+   "nama": "Ampotech",
+   "alasan": "situs sama"
+  },
+  {
+   "dipertahankan": "in_d74dc14459",
+   "digabung": [
+    "en_fd9cbcff6c"
+   ],
+   "nama": "Hyundai E&C",
+   "alasan": "situs sama hdec.kr"
+  },
+  {
+   "dipertahankan": "in_c699a709bf",
+   "digabung": [
+    "en_35453c105a"
+   ],
+   "nama": "Ormat",
+   "alasan": "situs sama"
+  }
+ ],
+ "gugur": [
+  {
+   "nama": "Electrum",
+   "alasan": "patungan GoTo dan TBS Energi Utama (konglomerasi)"
+  },
+  {
+   "nama": "ALVA (Ilectra Motor Group)",
+   "alasan": "bagian Indika Energy (konglomerasi)"
+  },
+  {
+   "nama": "Gesits",
+   "alasan": "terkait BUMN"
+  },
+  {
+   "nama": "Polytron",
+   "alasan": "bagian konglomerasi"
+  },
+  {
+   "nama": "Masdar Mitra Solar Radiance",
+   "alasan": "patungan Masdar dan Mitrabara Adiperdana"
+  },
+  {
+   "nama": "Cahaya Anagata Energy",
+   "alasan": "patungan Chevron dan Pertamina Geothermal Energy"
+  },
+  {
+   "nama": "Bumiraya Energi Hijau",
+   "alasan": "anak usaha Xolare RCR Energy"
+  },
+  {
+   "nama": "Ineco Solar Solutions",
+   "alasan": "anak usaha Yinson Renewables; tahun berdiri tak terbukti"
+  },
+  {
+   "nama": "Synergy Efficiency Solutions",
+   "alasan": "berdiri 2008, sebelum 2010"
+  },
+  {
+   "nama": "Inutec Surya Indonesia",
+   "alasan": "berdiri 1995"
+  },
+  {
+   "nama": "Surya Utama Putra",
+   "alasan": "berdiri 2009"
+  },
+  {
+   "nama": "Sedayu Solar (Selaras Daya Utama)",
+   "alasan": "proyek surya sejak 2009"
+  },
+  {
+   "nama": "Vena Energy",
+   "alasan": "produsen listrik regional besar, bukan rintisan Indonesia"
+  },
+  {
+   "nama": "SOMA Group",
+   "alasan": "portofolio campur termasuk PLTU; usaha inti bukan hanya energi terbarukan"
+  },
+  {
+   "nama": "Shine Green Energy",
+   "alasan": "situs menyebut kantor pusat di Orlando, AS"
+  },
+  {
+   "nama": "Aslan Renewables",
+   "alasan": "basis Indonesia tidak disebut di situsnya"
+  },
+  {
+   "nama": "Qarbotech",
+   "alasan": "Malaysia, produk pertanian"
+  },
+  {
+   "nama": "Sistema.bio",
+   "alasan": "perusahaan asing"
+  },
+  {
+   "nama": "Rekosistem",
+   "alasan": "daur ulang sampah; tak ada bukti keluaran energi atau bahan bakar di halaman yang dibuka"
+  },
+  {
+   "nama": "Waste4Change",
+   "alasan": "pengelolaan sampah; tak ada bukti keluaran energi di halaman yang dibuka"
+  },
+  {
+   "nama": "Plasticpay",
+   "alasan": "daur ulang plastik"
+  },
+  {
+   "nama": "Sirsak",
+   "alasan": "pelacakan daur ulang kemasan"
+  },
+  {
+   "nama": "Kepul",
+   "alasan": "jual beli sampah"
+  },
+  {
+   "nama": "Duitin",
+   "alasan": "pengumpulan sampah daur ulang"
+  },
+  {
+   "nama": "Alner",
+   "alasan": "kemasan guna ulang"
+  },
+  {
+   "nama": "Mari Isi Ulang",
+   "alasan": "isi ulang air minum"
+  },
+  {
+   "nama": "WaterHub",
+   "alasan": "isi ulang air minum"
+  },
+  {
+   "nama": "Surplus Indonesia",
+   "alasan": "penyelamatan makanan"
+  },
+  {
+   "nama": "Rebricks",
+   "alasan": "bahan bangunan dari plastik"
+  },
+  {
+   "nama": "Greenhope",
+   "alasan": "bioplastik"
+  },
+  {
+   "nama": "Avani Eco",
+   "alasan": "kemasan ramah lingkungan"
+  },
+  {
+   "nama": "Magalarva",
+   "alasan": "pakan dari maggot, bukan energi"
+  },
+  {
+   "nama": "Magi Farm",
+   "alasan": "kompos dan maggot, bukan energi"
+  },
+  {
+   "nama": "Sampangan",
+   "alasan": "karbon aktif, biochar, pupuk; bukan produsen energi"
+  },
+  {
+   "nama": "Banyu",
+   "alasan": "rumput laut"
+  },
+  {
+   "nama": "Koltiva",
+   "alasan": "ketertelusuran pertanian"
+  },
+  {
+   "nama": "Rimba Makmur Utama",
+   "alasan": "berdiri 2007"
+  },
+  {
+   "nama": "Banoo",
+   "alasan": "alat budidaya perikanan, bukan usaha inti energi"
+  },
+  {
+   "nama": "Crustea",
+   "alasan": "alat budidaya udang; peran energi surya tak terbukti"
+  },
+  {
+   "nama": "Nocola IoT",
+   "alasan": "IoT industri umum"
+  },
+  {
+   "nama": "Famindo Inovasi Teknologi",
+   "alasan": "drone dan pertahanan; surya hanya sebagian kecil"
+  },
+  {
+   "nama": "Symphos Electric",
+   "alasan": "peralatan listrik umum"
+  },
+  {
+   "nama": "Gridtech Indonesia",
+   "alasan": "distribusi peralatan listrik umum"
+  },
+  {
+   "nama": "Syntek Otomasi",
+   "alasan": "otomasi industri"
+  },
+  {
+   "nama": "Tirta Surya Cipta",
+   "alasan": "otomasi industri"
+  },
+  {
+   "nama": "Envmission",
+   "alasan": "susut pangan"
+  },
+  {
+   "nama": "GO EV",
+   "alasan": "gagasan tahap awal, situs tidak ada"
+  },
+  {
+   "nama": "360E.io",
+   "alasan": "aplikasi investasi hijau, situs mati"
+  },
+  {
+   "nama": "Berkela",
+   "alasan": "peserta hackathon, situs tidak aktif"
+  },
+  {
+   "nama": "Gawirea",
+   "alasan": "akademi pelatihan, bukan perusahaan"
+  },
+  {
+   "nama": "Lentera Bumi Nusantara",
+   "alasan": "lembaga riset"
+  },
+  {
+   "nama": "IBEKA / Rumah Energi / Get Plastic / SolarChapter / Kopernik",
+   "alasan": "yayasan atau organisasi nirlaba"
+  },
+  {
+   "nama": "Ecoxyztem",
+   "alasan": "pembangun usaha, bukan perusahaan energi"
+  },
+  {
+   "nama": "Chakra Giri Energi Indonesia",
+   "alasan": "hanya nama di daftar peserta NEX 2020; kegiatan tak bisa dipastikan"
+  },
+  {
+   "nama": "Swadesi Surya Persada",
+   "alasan": "idem"
+  },
+  {
+   "nama": "Energi Persada",
+   "alasan": "idem"
+  },
+  {
+   "nama": "Forbetric",
+   "alasan": "hanya nama di daftar inkubasi 2019"
+  },
+  {
+   "nama": "Pendulum",
+   "alasan": "energi ombak, di luar sektor daftar; status tak jelas"
+  },
+  {
+   "nama": "Elders Garage / Percik Daya Nusantara",
+   "alasan": "bengkel konversi; tahun berdiri dan kegiatan tak diverifikasi"
+  },
+  {
+   "nama": "Selis (PT Juara Bike)",
+   "alasan": "tahun berdiri tak terbukti"
+  },
+  {
+   "nama": "Satuwatt, SuryaKita (Bumica), Rumah Surya, PT Solar Mart Energi, Pylar Surya",
+   "alasan": "tahun berdiri tak terbukti dari situs; calon untuk diperiksa ulang"
+  },
+  {
+   "nama": "SMSolar, Alam Energy, Juragan Atap Surya, Nusa Solar, Muchun Solar",
+   "alasan": "idem"
+  },
+  {
+   "nama": "Indonesia Solar Global, Santinilestari, Green Vision Solar, Protel, ZEF, Utomo Erpo",
+   "alasan": "pemasok dari daftar repo; tahun berdiri tak terbukti"
+  },
+  {
+   "nama": "Ace Energy, Etrama Nusa, Solar Jaya, Cahaya Power, Integral Energy, Energihub, Energy Lima Pilar, Solarnusantara, Majesty Enerbion, Kusuma Energi Mentari, Vibrasi Energi",
+   "alasan": "anggota asosiasi tanpa situs atau tahun berdiri yang bisa diperiksa"
+  },
+  {
+   "nama": "Kayan Hydro Energy",
+   "alasan": "pengembang proyek besar; tahun berdiri tak terbukti"
+  },
+  {
+   "nama": "Eco Prima, Energi Unggul Persada, Wilmar Bioenergi",
+   "alasan": "produsen biodiesel industri besar, bukan rintisan"
+  },
+  {
+   "nama": "Enercyle",
+   "alasan": "tim mahasiswa tanpa badan usaha"
+  },
+  {
+   "nama": "Volta",
+   "alasan": "anak usaha NFC Indonesia (NFCX, grup M Cash) sejak berdiri; yang diberitakan diambil Gentari (Des 2023) motor dan sistem tukar baterai"
+  }
+ ]
+}

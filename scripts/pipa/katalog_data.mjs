@@ -27,7 +27,7 @@ export const TEMA = [
   { id: 'kebijakan', ikon: 'palu', berkas: daftar(`regulasi kebijakan_info kebijakan_proses izin_kontrak perizinan_provinsi amdal insentif insentif_fiskal taksonomi_ojk tarif_harga target target_realisasi
     rued rued_capaian ruptl ruptl_pengembang program program_analisis jetp_cipp komitmen_iklim isu dpr_energi kewenangan konsultasi
     keberlanjutan teks_izin teks_kebijakan teks_pemda sertifikasi teks_sertifikasi`) },
-  { id: 'pelaku', ikon: 'direktori', berkas: daftar(`peta_pemain orang organisasi pakar_riset anggota_asosiasi keanggotaan korporat rantai_org penyedia_teknologi pemangku logo_pemilik logo_kampus
+  { id: 'pelaku', ikon: 'direktori', berkas: daftar(`peta_pemain peta_startup orang organisasi pakar_riset anggota_asosiasi keanggotaan korporat rantai_org penyedia_teknologi pemangku logo_pemilik logo_kampus
     orang_alias foto_orang foto_pakar forum_dunia kuadran kerja kerja_karier kerja_vokasi prodi_pelatihan pusat_studi riset_kampus`) },
   { id: 'data', ikon: 'analisis', berkas: daftar(`basis_angka cerita angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover kapasitas_tren
     kesegaran kesegaran_publik istilah_isi organisasi_nama konsistensi lembar_fakta rekonsiliasi ringkas ringkasan_eksekutif riwayat_publik sumber_katalog sistem_data

@@ -62,7 +62,8 @@ export async function dataUrl(jalur) {
 function cssTeks() {
   let s = "";
   for (const sh of document.styleSheets) { try { for (const r of sh.cssRules) s += r.cssText + "\n"; } catch (e) { /* lembar luar */ } }
-  return s.replace(/:root/g, ".jm-snap").replace(/]]>/g, "");
+  // gambar diam dipotret di detik nol: animasi masuk (gk-pudar, dll.) membuat grafik dan peta kosong
+  return s.replace(/:root/g, ".jm-snap").replace(/]]>/g, "") + ".jm-snap *{animation:none!important;transition:none!important}";
 }
 /** Gambar seksi: { blob, canvas, w, h }. isi: tanpa kepala/kaki seksi (judul dipasang pemanggil). tema "light" memaksa terang (PPT). */
 export async function renderPng(ex, { isi = false, lebar = 1080, tema = "", maksTinggi = 0 } = {}) {
