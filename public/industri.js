@@ -5,7 +5,7 @@
 import { t, angka, bahasa, tanggal } from "/i18n.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
-import { tabHalaman } from "/inti/tab_halaman.js";
+import { tabHalaman, pasangSekali } from "/inti/tab_halaman.js";
 import { khUbin } from "/inti/kh.js";
 import { muatMapLibre } from "/inti/maplibre.js";
 import { rapikanPeta, pasangBatas } from "/inti/peta_indonesia.js";
@@ -477,6 +477,7 @@ const tab = tabHalaman("tabHal", {
   tab: [
     { k: "captive", ikon: "petir", teks: "in3.tab.captive", panel: "panelCaptive", muat: async () => { if (!isiC.dataset.siap) { isiC.dataset.siap = "1"; mulaiC(); } } },
     { k: "hilirisasi", ikon: "rantai", teks: "in3.tab.hilir", panel: "panelHilir", muat: async () => { if (!isiH.dataset.siap) { isiH.dataset.siap = "1"; hilirKerangka(); pasangH(); } } },
+    { k: "pusat-data", ikon: "gedung", teks: "rs.pd.tab", panel: "panelPusatData", muat: pasangSekali("/industri_pusat_data.js", "panelPusatData") },
   ],
 });
 void tab;

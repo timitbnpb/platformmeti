@@ -1,0 +1,2099 @@
+{
+ "dibangun_pada": "2026-12-25",
+ "rujukan_repo": [
+  "public/data/karbon_pasar.json",
+  "public/data/karbon.json",
+  "public/data/integritas_karbon.json",
+  "public/data/topik/karbon.json"
+ ],
+ "bursa": {
+  "aturan": [
+   {
+    "nama": "Perpres 110/2025",
+    "berlaku_sejak": "2025-10-10",
+    "isi": {
+     "id": "Payung nilai ekonomi karbon, mencabut Perpres 98/2021. Perdagangan karbon wajib tercatat di SRUK; lewat bursa bersifat pilihan.",
+     "en": "Umbrella rule on carbon economic value, repealing PR 98/2021. Carbon trades must be recorded in the SRUK registry; using the exchange is optional."
+    },
+    "sumber": {
+     "judul": "Perpres 110/2025",
+     "penerbit": "JDIH BPK",
+     "tahun": 2025,
+     "url": "https://peraturan.bpk.go.id/Details/334733",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "nama": "POJK 14/2023 jo. POJK 10/2026",
+    "berlaku_sejak": "2026-07-06",
+    "isi": {
+     "id": "Mengatur bursa karbon: unit yang boleh diperdagangkan, penyelenggara, sanksi, dan pelindungan konsumen. Unit di bursa harus tercatat di SRUK.",
+     "en": "Governs the carbon exchange: eligible units, operator, sanctions and consumer protection. Units on the exchange must be recorded in SRUK."
+    },
+    "sumber": {
+     "judul": "POJK 10/2026 (perubahan POJK 14/2023)",
+     "penerbit": "JDIH BPK",
+     "tahun": 2026,
+     "url": "https://peraturan.bpk.go.id/Details/352355",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "nama": "Permen LH/BPLH 10/2026",
+    "berlaku_sejak": "2026-07-06",
+    "isi": {
+     "id": "Sistem Registri Unit Karbon (SRUK) mencatat penerbitan, transaksi, dan pemakaian unit, menggantikan peran SRN PPI untuk unit karbon.",
+     "en": "The Carbon Unit Registry (SRUK) records issuance, transfer and use of units, taking over that role from SRN PPI."
+    },
+    "sumber": {
+     "judul": "Permen LH/BPLH 10/2026 tentang Sistem Registri Unit Karbon",
+     "penerbit": "JDIH BPK",
+     "tahun": 2026,
+     "url": "https://peraturan.bpk.go.id/Details/353184",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "nama": "Permenhut 6/2026",
+    "berlaku_sejak": "2026-04-13",
+    "isi": {
+     "id": "Perdagangan karbon offset sektor kehutanan, mencabut Permen LHK 7/2023.",
+     "en": "Forestry offset trading, repealing MoEF Reg. 7/2023."
+    },
+    "sumber": {
+     "judul": "Permenhut 6/2026 tentang perdagangan karbon offset sektor kehutanan",
+     "penerbit": "JDIH BPK",
+     "tahun": 2026,
+     "url": "https://peraturan.bpk.go.id/Details/350948",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "nama": "Permen ESDM 13/2026",
+    "berlaku_sejak": "2026-12-02",
+    "isi": {
+     "id": "Perdagangan emisi dan offset sektor energi. Unit pembangkit fosil minimal 5 MW dan 15.000 tCO2e per tahun, ikut bertahap menurut lampiran; periode pertama 2027 sampai 2030. Kekurangan unit dikenai pajak karbon atau denda yang tidak boleh masuk BPP maupun APBN, dan kuota tahun berikutnya dikurangi.",
+     "en": "Energy-sector emissions trading and offsets. Fossil units of at least 5 MW and 15,000 tCO2e a year, phased in under the annex; first period 2027 to 2030. A shortfall draws a carbon tax or penalty that may not be passed into the cost of supply or the state budget, and next year's quota is cut."
+    },
+    "sumber": {
+     "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+     "diperiksa": "2026-12-25"
+    },
+    "catatan": {
+     "id": "Diperiksa pada salinan teks tidak resmi dan media. Kementerian menyebutnya hasil evaluasi atas Permen ESDM 16/2022; pasal pencabutan belum terbaca.",
+     "en": "Checked against an unofficial copy and media. The ministry calls it the outcome of a review of MEMR Reg. 16/2022; a repeal clause has not been read."
+    },
+    "sumber_tambahan": {
+     "judul": "Permen ESDM 13/2026 (salinan teks, tanda tangan belum diverifikasi situs)",
+     "penerbit": "Pasal.id",
+     "tahun": 2026,
+     "url": "https://pasal.id/peraturan/permen/permen-esdm-13-2026",
+     "diperiksa": "2026-12-25"
+    }
+   }
+  ],
+  "idxcarbon_tahunan": [
+   {
+    "tahun": 2023,
+    "cakupan": {
+     "id": "26 September sampai 28 Desember 2023",
+     "en": "26 September to 28 December 2023"
+    },
+    "volume_tco2e": {
+     "nilai": 494254,
+     "satuan": "tCO2e",
+     "tahun": 2023,
+     "sumber": {
+      "judul": "Transaksi Bursa Karbon Masih Sepi",
+      "penerbit": "Kontan (data OJK per 28 Desember 2023)",
+      "tahun": 2023,
+      "url": "https://insight.kontan.co.id/news/transaksi-bursa-karbon-masih-sepi",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "nilai_rp": {
+     "nilai": 30910000000,
+     "satuan": "Rp",
+     "tahun": 2023,
+     "sumber": {
+      "judul": "Transaksi Bursa Karbon Masih Sepi",
+      "penerbit": "Kontan (data OJK per 28 Desember 2023)",
+      "tahun": 2023,
+      "url": "https://insight.kontan.co.id/news/transaksi-bursa-karbon-masih-sepi",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "harga_rata_rp": {
+     "nilai": 62539,
+     "satuan": "Rp/tCO2e",
+     "tahun": 2023,
+     "sumber": {
+      "judul": "Transaksi Bursa Karbon Masih Sepi",
+      "penerbit": "Kontan (data OJK per 28 Desember 2023)",
+      "tahun": 2023,
+      "url": "https://insight.kontan.co.id/news/transaksi-bursa-karbon-masih-sepi",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "nilai / volume",
+     "masukan": {
+      "nilai": 30910000000,
+      "volume": 494254
+     }
+    },
+    "pengguna_jasa_kumulatif": {
+     "nilai": 46,
+     "satuan": {
+      "id": "perusahaan",
+      "en": "companies"
+     },
+     "tahun": 2023,
+     "sumber": {
+      "judul": "Transaksi Bursa Karbon Masih Sepi",
+      "penerbit": "Kontan (data OJK per 28 Desember 2023)",
+      "tahun": 2023,
+      "url": "https://insight.kontan.co.id/news/transaksi-bursa-karbon-masih-sepi",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "frekuensi": {
+     "nilai": null,
+     "alasan": {
+      "id": "Angka setahun penuh tidak ditemukan dari sumber terbuka.",
+      "en": "No open source gives the full-year figure."
+     }
+    },
+    "penjual": {
+     "nilai": 2,
+     "satuan": {
+      "id": "pihak",
+      "en": "parties"
+     },
+     "tahun": 2023,
+     "sumber": {
+      "judul": "Transaksi Bursa Karbon Masih Sepi",
+      "penerbit": "Kontan (data OJK per 28 Desember 2023)",
+      "tahun": 2023,
+      "url": "https://insight.kontan.co.id/news/transaksi-bursa-karbon-masih-sepi",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "pembeli": {
+     "nilai": 27,
+     "satuan": {
+      "id": "pihak",
+      "en": "parties"
+     },
+     "tahun": 2023,
+     "sumber": {
+      "judul": "Transaksi Bursa Karbon Masih Sepi",
+      "penerbit": "Kontan (data OJK per 28 Desember 2023)",
+      "tahun": 2023,
+      "url": "https://insight.kontan.co.id/news/transaksi-bursa-karbon-masih-sepi",
+      "diperiksa": "2026-12-25"
+     }
+    }
+   },
+   {
+    "tahun": 2024,
+    "cakupan": {
+     "id": "Kalender 2024",
+     "en": "Calendar 2024"
+    },
+    "volume_tco2e": {
+     "nilai": 413764,
+     "satuan": "tCO2e",
+     "tahun": 2024,
+     "sumber": {
+      "judul": "Hingga Akhir Desember 2024, Nilai Bursa Karbon Capai Rp50,64 Miliar",
+      "penerbit": "Jurnas (keterangan OJK)",
+      "tahun": 2025,
+      "url": "https://www.jurnas.com/artikel/167122/Hingga-Akhir-Desember-2024-Nilai-Bursa-Karbon-Capai-Rp5064-Miliar/",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "kumulatif akhir 2024 - kumulatif akhir 2023",
+     "masukan": {
+      "kumulatif_2024": {
+       "volume": 908018,
+       "nilai": 50640000000
+      },
+      "kumulatif_2023": {
+       "volume": 494254,
+       "nilai": 30910000000
+      },
+      "sumber_2023": {
+       "judul": "Transaksi Bursa Karbon Masih Sepi",
+       "penerbit": "Kontan (data OJK per 28 Desember 2023)",
+       "tahun": 2023,
+       "url": "https://insight.kontan.co.id/news/transaksi-bursa-karbon-masih-sepi",
+       "diperiksa": "2026-12-25"
+      }
+     }
+    },
+    "nilai_rp": {
+     "nilai": 19730000000,
+     "satuan": "Rp",
+     "tahun": 2024,
+     "sumber": {
+      "judul": "Hingga Akhir Desember 2024, Nilai Bursa Karbon Capai Rp50,64 Miliar",
+      "penerbit": "Jurnas (keterangan OJK)",
+      "tahun": 2025,
+      "url": "https://www.jurnas.com/artikel/167122/Hingga-Akhir-Desember-2024-Nilai-Bursa-Karbon-Capai-Rp5064-Miliar/",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "kumulatif akhir 2024 - kumulatif akhir 2023",
+     "masukan": {
+      "kumulatif_2024": {
+       "volume": 908018,
+       "nilai": 50640000000
+      },
+      "kumulatif_2023": {
+       "volume": 494254,
+       "nilai": 30910000000
+      },
+      "sumber_2023": {
+       "judul": "Transaksi Bursa Karbon Masih Sepi",
+       "penerbit": "Kontan (data OJK per 28 Desember 2023)",
+       "tahun": 2023,
+       "url": "https://insight.kontan.co.id/news/transaksi-bursa-karbon-masih-sepi",
+       "diperiksa": "2026-12-25"
+      }
+     }
+    },
+    "harga_rata_rp": {
+     "nilai": 47684,
+     "satuan": "Rp/tCO2e",
+     "tahun": 2024,
+     "sumber": {
+      "judul": "Hingga Akhir Desember 2024, Nilai Bursa Karbon Capai Rp50,64 Miliar",
+      "penerbit": "Jurnas (keterangan OJK)",
+      "tahun": 2025,
+      "url": "https://www.jurnas.com/artikel/167122/Hingga-Akhir-Desember-2024-Nilai-Bursa-Karbon-Capai-Rp5064-Miliar/",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "nilai / volume",
+     "masukan": {
+      "nilai": 19730000000,
+      "volume": 413764
+     }
+    },
+    "pengguna_jasa_kumulatif": {
+     "nilai": 100,
+     "satuan": {
+      "id": "perusahaan",
+      "en": "companies"
+     },
+     "tahun": 2024,
+     "sumber": {
+      "judul": "Hingga Akhir Desember 2024, Nilai Bursa Karbon Capai Rp50,64 Miliar",
+      "penerbit": "Jurnas (keterangan OJK)",
+      "tahun": 2025,
+      "url": "https://www.jurnas.com/artikel/167122/Hingga-Akhir-Desember-2024-Nilai-Bursa-Karbon-Capai-Rp5064-Miliar/",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "frekuensi": {
+     "nilai": null,
+     "alasan": {
+      "id": "Angka setahun penuh tidak ditemukan dari sumber terbuka.",
+      "en": "No open source gives the full-year figure."
+     }
+    },
+    "penjual": {
+     "nilai": null,
+     "alasan": {
+      "id": "Rincian penjual tidak terbit tahunan.",
+      "en": "Seller breakdown is not published yearly."
+     }
+    },
+    "pembeli": {
+     "nilai": null,
+     "alasan": {
+      "id": "Rincian pembeli tidak terbit tahunan.",
+      "en": "Buyer breakdown is not published yearly."
+     }
+    }
+   },
+   {
+    "tahun": 2025,
+    "cakupan": {
+     "id": "Kalender 2025",
+     "en": "Calendar 2025"
+    },
+    "volume_tco2e": {
+     "nilai": 903915,
+     "satuan": "tCO2e",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "nilai_rp": {
+     "nilai": 36365999176,
+     "satuan": "Rp",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "harga_rata_rp": {
+     "nilai": 40232,
+     "satuan": "Rp/tCO2e",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "nilai / volume",
+     "masukan": {
+      "nilai": 36365999176,
+      "volume": 903915
+     }
+    },
+    "pengguna_jasa_kumulatif": {
+     "nilai": 150,
+     "satuan": {
+      "id": "perusahaan",
+      "en": "companies"
+     },
+     "tahun": 2025,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "frekuensi": {
+     "nilai": 213,
+     "satuan": {
+      "id": "transaksi",
+      "en": "trades"
+     },
+     "tahun": 2025,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "penjual": {
+     "nilai": null,
+     "alasan": {
+      "id": "Rincian penjual tidak terbit tahunan.",
+      "en": "Seller breakdown is not published yearly."
+     }
+    },
+    "pembeli": {
+     "nilai": null,
+     "alasan": {
+      "id": "Rincian pembeli tidak terbit tahunan.",
+      "en": "Buyer breakdown is not published yearly."
+     }
+    }
+   },
+   {
+    "tahun": 2026,
+    "cakupan": {
+     "id": "Januari sampai Oktober 2026",
+     "en": "January to October 2026"
+    },
+    "volume_tco2e": {
+     "nilai": 169404,
+     "satuan": "tCO2e",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "nilai_rp": {
+     "nilai": 7199996600,
+     "satuan": "Rp",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "harga_rata_rp": {
+     "nilai": 42502,
+     "satuan": "Rp/tCO2e",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "nilai / volume",
+     "masukan": {
+      "nilai": 7199996600,
+      "volume": 169404
+     }
+    },
+    "pengguna_jasa_kumulatif": {
+     "nilai": 160,
+     "satuan": {
+      "id": "perusahaan",
+      "en": "companies"
+     },
+     "tahun": 2026,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "frekuensi": {
+     "nilai": 120,
+     "satuan": {
+      "id": "transaksi",
+      "en": "trades"
+     },
+     "tahun": 2026,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "penjual": {
+     "nilai": null,
+     "alasan": {
+      "id": "Rincian penjual tidak terbit tahunan.",
+      "en": "Seller breakdown is not published yearly."
+     }
+    },
+    "pembeli": {
+     "nilai": null,
+     "alasan": {
+      "id": "Rincian pembeli tidak terbit tahunan.",
+      "en": "Buyer breakdown is not published yearly."
+     }
+    }
+   }
+  ],
+  "kumulatif_terbaru": {
+   "sampai": "2026-11-30",
+   "volume_tco2e": {
+    "nilai": 1980000,
+    "satuan": "tCO2e",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "Siaran Pers RDK Bulanan November 2026",
+     "penerbit": "OJK",
+     "tahun": 2026,
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-November-2026.aspx",
+     "diperiksa": "2026-12-25"
+    },
+    "catatan": {
+     "id": "Dibulatkan di sumber.",
+     "en": "Rounded in the source."
+    }
+   },
+   "nilai_rp": {
+    "nilai": 94300000000,
+    "satuan": "Rp",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "Siaran Pers RDK Bulanan November 2026",
+     "penerbit": "OJK",
+     "tahun": 2026,
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-November-2026.aspx",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   "pengguna_jasa": {
+    "nilai": 167,
+    "satuan": {
+     "id": "perusahaan",
+     "en": "companies"
+    },
+    "tahun": 2026,
+    "sumber": {
+     "judul": "Siaran Pers RDK Bulanan November 2026",
+     "penerbit": "OJK",
+     "tahun": 2026,
+     "url": "https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/RDKB-November-2026.aspx",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   "proyek_tercatat": {
+    "nilai": 10,
+    "satuan": "proyek",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "Transaksi bursa karbon baru Rp94,3 miliar, BEI soroti minimnya likuiditas",
+     "penerbit": "Kontan",
+     "tahun": 2026,
+     "url": "https://investasi.kontan.co.id/news/transaksi-bursa-karbon-baru-rp-943-miliar-bei-soroti-minimnya-likuiditas",
+     "diperiksa": "2026-12-25"
+    }
+   }
+  },
+  "unit": {
+   "tersedia": {
+    "nilai": 3140413,
+    "satuan": "tCO2e",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+     "penerbit": "Bursa Efek Indonesia",
+     "tahun": 2026,
+     "url": "https://idxcarbon.co.id/id/data-monthly",
+     "diperiksa": "2026-12-25"
+    },
+    "periode": "2026-10"
+   },
+   "dipensiunkan_bulan_itu": {
+    "nilai": 0,
+    "satuan": "tCO2e",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+     "penerbit": "Bursa Efek Indonesia",
+     "tahun": 2026,
+     "url": "https://idxcarbon.co.id/id/data-monthly",
+     "diperiksa": "2026-12-25"
+    },
+    "periode": "2026-10"
+   },
+   "dipensiunkan_2026_jan_okt": {
+    "nilai": 335085,
+    "satuan": "tCO2e",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+     "penerbit": "Bursa Efek Indonesia",
+     "tahun": 2026,
+     "url": "https://idxcarbon.co.id/id/data-monthly",
+     "diperiksa": "2026-12-25"
+    },
+    "tanda": "EST",
+    "rumus": "jumlah unit dipensiunkan bulanan Januari sampai Oktober 2026",
+    "masukan": {
+     "rujukan": "public/data/karbon_pasar.json#idxcarbon.bulanan"
+    }
+   }
+  },
+  "data_bulanan": {
+   "rujukan": "public/data/karbon_pasar.json#idxcarbon.bulanan (2025-08 sampai 2026-10)"
+  },
+  "hambatan": [
+   {
+    "id": "likuiditas",
+    "judul": {
+     "id": "Transaksi jarang",
+     "en": "Trading is thin"
+    },
+    "isi": {
+     "id": "Menurut BEI, transaksi tidak rutin dan kebanyakan lewat negosiasi, sehingga harga acuan sulit terbentuk.",
+     "en": "According to the exchange operator, trades are irregular and mostly negotiated, so a reference price is hard to form."
+    },
+    "sumber": {
+     "judul": "Transaksi bursa karbon baru Rp94,3 miliar, BEI soroti minimnya likuiditas",
+     "penerbit": "Kontan",
+     "tahun": 2026,
+     "url": "https://investasi.kontan.co.id/news/transaksi-bursa-karbon-baru-rp-943-miliar-bei-soroti-minimnya-likuiditas",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "id": "batas",
+    "judul": {
+     "id": "Batas emisi longgar",
+     "en": "Loose caps"
+    },
+    "isi": {
+     "id": "Saat perdagangan dimulai pada 2023, IESR menilai batas atas emisi PLTU masih relatif tinggi. Permen ESDM 13/2026 menetapkan batas baru tiap tahun mulai 2027; angkanya belum terbit.",
+     "en": "When trading began in 2023, IESR judged the coal-plant caps still relatively high. MEMR Reg. 13/2026 sets new caps each year from 2027; the values are not yet published."
+    },
+    "sumber": {
+     "judul": "Implementasi Perdagangan Karbon Perlu Diikuti Pengetatan Batas Atas Emisi",
+     "penerbit": "Listrik Indonesia",
+     "tahun": 2023,
+     "url": "https://listrikindonesia.com/detail/10687/implementasi-perdagangan-karbon-perlu-diikuti-pengetatan-batas-atas-emisi",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "id": "permintaan",
+    "judul": {
+     "id": "Permintaan sukarela kecil",
+     "en": "Little voluntary demand"
+    },
+    "isi": {
+     "id": "Pada Oktober 2026 tersedia 3,14 juta tCO2e, sedangkan yang dipensiunkan Januari sampai Oktober 2026 sekitar 0,34 juta tCO2e. Di luar pembangkit, pembelian belum diwajibkan.",
+     "en": "3.14 million tCO2e were available in October 2026, while about 0.34 million tCO2e were retired from January to October 2026. Outside power generation, nobody is obliged to buy."
+    },
+    "sumber": {
+     "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+     "penerbit": "Bursa Efek Indonesia",
+     "tahun": 2026,
+     "url": "https://idxcarbon.co.id/id/data-monthly",
+     "diperiksa": "2026-12-25"
+    },
+    "tanda": "analisis"
+   },
+   {
+    "id": "mrv",
+    "judul": {
+     "id": "Ukur, lapor, periksa",
+     "en": "Measurement and verification"
+    },
+    "isi": {
+     "id": "Mulai 2027 laporan verifikasi PLTU wajib masuk paling lambat 25 Maret; bila terlambat, emisi ditetapkan 1,6 kali perkiraan operasi setahun.",
+     "en": "From 2027 verification reports are due by 25 March; if missed, emissions are set at 1.6 times the full-year operating estimate."
+    },
+    "sumber": {
+     "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "id": "pengakuan",
+    "judul": {
+     "id": "Pengakuan di luar negeri",
+     "en": "International recognition"
+    },
+    "isi": {
+     "id": "Transfer ke luar negeri butuh otorisasi Menteri LH dan penyesuaian terkait (corresponding adjustment). Tanpa keduanya unit sulit dipakai untuk klaim Pasal 6.",
+     "en": "International transfers need authorisation from the environment minister and a corresponding adjustment. Without both, units are hard to use for Article 6 claims."
+    },
+    "sumber": {
+     "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+     "diperiksa": "2026-12-25"
+    },
+    "tanda": "analisis"
+   }
+  ],
+  "pembanding": [
+   {
+    "negara": {
+     "id": "Uni Eropa",
+     "en": "EU"
+    },
+    "instrumen": {
+     "id": "ETS sejak 2005",
+     "en": "ETS since 2005"
+    },
+    "harga": {
+     "nilai": 82.32,
+     "satuan": "EUR/tCO2e",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "Price of CBAM certificates",
+      "penerbit": "European Commission",
+      "tahun": 2026,
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "diperiksa": "2026-12-25"
+     },
+     "catatan": {
+      "id": "Rata-rata tertimbang lelang EUA triwulan III 2026, dipakai sebagai harga sertifikat CBAM.",
+      "en": "Weighted average of EUA auctions, Q3 2026, used as the CBAM certificate price."
+     }
+    },
+    "pelajaran": {
+     "id": "Jatah gratis dikurangi bertahap dan diganti CBAM sampai 2034.",
+     "en": "Free allocation is phased out and replaced by CBAM by 2034."
+    }
+   },
+   {
+    "negara": {
+     "id": "Korea",
+     "en": "Korea"
+    },
+    "instrumen": {
+     "id": "K-ETS, fase 4 2026 sampai 2030",
+     "en": "K-ETS, phase 4 2026 to 2030"
+    },
+    "harga": {
+     "nilai": 26450,
+     "satuan": "KRW/tCO2e",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "Carbon Emission Permits Surge 2.5 Times in Six Months",
+      "penerbit": "Asiae",
+      "tahun": 2026,
+      "url": "https://view.asiae.co.kr/en/article/2026061122461262993",
+      "diperiksa": "2026-12-25"
+     },
+     "catatan": {
+      "id": "Harga lelang, 10 Juni 2026.",
+      "en": "Auction price, 10 June 2026."
+     }
+    },
+    "pelajaran": {
+     "id": "Porsi lelang pembangkit naik dari 15% (2026) ke 50% (2030).",
+     "en": "Power-sector auction share rises from 15% (2026) to 50% (2030)."
+    },
+    "sumber_pelajaran": {
+     "judul": "National Emissions Allowance Allocation Plan, Phase 4 (2026-2030)",
+     "penerbit": "IEA Policies",
+     "tahun": 2025,
+     "url": "https://www.iea.org/policies/30869-national-emissions-allowance-allocation-plan-phase-4-2026-2030",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "negara": {
+     "id": "Tiongkok",
+     "en": "China"
+    },
+    "instrumen": {
+     "id": "ETS nasional; baja, semen, dan aluminium masuk pada 2025",
+     "en": "National ETS; steel, cement and aluminium added in 2025"
+    },
+    "harga": {
+     "nilai": 62.3,
+     "satuan": "CNY/tCO2e",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "China's national carbon market maintains stable operation in 2025",
+      "penerbit": "Pemerintah Provinsi Henan (laporan MEE)",
+      "tahun": 2026,
+      "url": "https://english.henan.gov.cn/2026/03-05/3331271.html",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "nilai transaksi / volume",
+     "masukan": {
+      "nilai_cny": 14630000000.0,
+      "volume_t": 235000000.0
+     }
+    },
+    "volume": {
+     "nilai": 235000000,
+     "satuan": "tCO2e",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "China's national carbon market maintains stable operation in 2025",
+      "penerbit": "Pemerintah Provinsi Henan (laporan MEE)",
+      "tahun": 2026,
+      "url": "https://english.henan.gov.cn/2026/03-05/3331271.html",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "pelajaran": {
+     "id": "Mulai dari pembangkit dengan batas berbasis intensitas, industri menyusul.",
+     "en": "Started with power under intensity-based caps; industry followed."
+    }
+   },
+   {
+    "negara": {
+     "id": "Singapura",
+     "en": "Singapore"
+    },
+    "instrumen": {
+     "id": "Pajak karbon sejak 2019",
+     "en": "Carbon tax since 2019"
+    },
+    "harga": {
+     "nilai": 45,
+     "satuan": "SGD/tCO2e",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "Carbon tax and International Carbon Credits",
+      "penerbit": "NEA Singapura",
+      "tahun": 2026,
+      "url": "https://www.nea.gov.sg/service-and-information/climate-change/carbon-tax/carbon-tax-rates-international-carbon-credits-icc",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "pelajaran": {
+     "id": "Tarif diumumkan bertahun-tahun ke depan: S$25 (2024-2025), S$45 (2026-2027), sasaran S$50 sampai S$80 pada 2030. Ambang 25.000 tCO2e; kredit internasional paling banyak 5% emisi kena pajak.",
+     "en": "Rates are announced years ahead: S$25 (2024-2025), S$45 (2026-2027), aiming for S$50 to S$80 by 2030. Threshold 25,000 tCO2e; international credits capped at 5% of taxable emissions."
+    },
+    "sumber_pelajaran": {
+     "judul": "Carbon Tax",
+     "penerbit": "NCCS Singapura",
+     "tahun": 2026,
+     "url": "https://www.nccs.gov.sg/singapores-climate-action/mitigation-efforts/carbontax/",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "negara": {
+     "id": "Jepang",
+     "en": "Japan"
+    },
+    "instrumen": {
+     "id": "GX-ETS wajib sejak 1 April 2026, untuk penghasil di atas 100.000 tCO2 per tahun",
+     "en": "GX-ETS mandatory since 1 April 2026 for emitters above 100,000 tCO2 a year"
+    },
+    "harga": {
+     "nilai": {
+      "bawah": 1700,
+      "atas": 4300
+     },
+     "satuan": {
+      "id": "JPY/tCO2 (batas harga tahun fiskal 2027)",
+      "en": "JPY/tCO2 (price limits for fiscal 2027)"
+     },
+     "tahun": 2027,
+     "sumber": {
+      "judul": "Japan transitions its GX-ETS mandatory phase",
+      "penerbit": "ICAP",
+      "tahun": 2026,
+      "url": "https://icapcarbonaction.com/en/news/japan-transitions-its-gx-ets-mandatory-phase",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "pelajaran": {
+     "id": "Tiga tahun fase sukarela lebih dulu, lalu wajib dengan lantai dan plafon harga.",
+     "en": "Three voluntary years first, then a mandatory phase with a price floor and ceiling."
+    },
+    "sumber_pelajaran": {
+     "judul": "Japan transitions its GX-ETS mandatory phase",
+     "penerbit": "ICAP",
+     "tahun": 2026,
+     "url": "https://icapcarbonaction.com/en/news/japan-transitions-its-gx-ets-mandatory-phase",
+     "diperiksa": "2026-12-25"
+    }
+   }
+  ],
+  "rantai": [
+   {
+    "urut": 1,
+    "tahap": {
+     "id": "Proyek",
+     "en": "Project"
+    },
+    "pelaku": {
+     "id": "Pengembang atau pemilik instalasi",
+     "en": "Developer or facility owner"
+    },
+    "lama": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada ketentuan lama yang terbuka.",
+      "en": "No published time limit found."
+     }
+    },
+    "biaya": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada tarif terbuka yang bisa dikutip.",
+      "en": "No citable open price."
+     }
+    },
+    "risiko": {
+     "id": "Aksi yang sudah wajib atau sudah dijadwalkan RUPTL bisa gagal uji additionality.",
+     "en": "Actions already required or already scheduled in the RUPTL may fail the additionality test."
+    }
+   },
+   {
+    "urut": 2,
+    "tahap": {
+     "id": "Metodologi dan dokumen rancangan (DRAM atau DPP)",
+     "en": "Methodology and design document (DRAM or DPP)"
+    },
+    "pelaku": {
+     "id": "Pengembang; Kementerian ESDM untuk sektor energi",
+     "en": "Developer; MEMR for the energy sector"
+    },
+    "lama": {
+     "nilai": 20,
+     "satuan": {
+      "id": "hari kerja",
+      "en": "working days"
+     },
+     "tahun": 2026,
+     "sumber": {
+      "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+      "penerbit": "CNBC Indonesia",
+      "tahun": 2026,
+      "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+      "diperiksa": "2026-12-25"
+     },
+     "cakupan": {
+      "id": "Penelaahan dokumen; perbaikan paling lama 14 hari kerja",
+      "en": "Document review; up to 14 working days for fixes"
+     }
+    },
+    "biaya": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada tarif terbuka yang bisa dikutip.",
+      "en": "No citable open price."
+     }
+    },
+    "risiko": {
+     "id": "Metodologi untuk jenis aksi itu belum ada.",
+     "en": "No methodology yet for that type of action."
+    },
+    "sumber": {
+     "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "urut": 3,
+    "tahap": {
+     "id": "Validasi",
+     "en": "Validation"
+    },
+    "pelaku": {
+     "id": "Lembaga validasi dan verifikasi terakreditasi KAN atau lembaga internasional",
+     "en": "Validation body accredited by KAN or an international body"
+    },
+    "lama": {
+     "nilai": 40,
+     "satuan": {
+      "id": "hari kerja",
+      "en": "working days"
+     },
+     "tahun": 2026,
+     "sumber": {
+      "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+      "penerbit": "CNBC Indonesia",
+      "tahun": 2026,
+      "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+      "diperiksa": "2026-12-25"
+     },
+     "cakupan": {
+      "id": "Paling lama",
+      "en": "Maximum"
+     }
+    },
+    "biaya": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada tarif terbuka yang bisa dikutip.",
+      "en": "No citable open price."
+     }
+    },
+    "risiko": {
+     "id": "Dokumen ditolak atau harus disusun ulang.",
+     "en": "The document is rejected or must be redone."
+    },
+    "sumber": {
+     "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "urut": 4,
+    "tahap": {
+     "id": "Pemantauan dan verifikasi",
+     "en": "Monitoring and verification"
+    },
+    "pelaku": {
+     "id": "Pengembang dan lembaga verifikasi",
+     "en": "Developer and verification body"
+    },
+    "lama": {
+     "nilai": 80,
+     "satuan": {
+      "id": "hari kerja",
+      "en": "working days"
+     },
+     "tahun": 2026,
+     "sumber": {
+      "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+      "penerbit": "CNBC Indonesia",
+      "tahun": 2026,
+      "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+      "diperiksa": "2026-12-25"
+     },
+     "cakupan": {
+      "id": "Verifikasi paling lama",
+      "en": "Verification, maximum"
+     }
+    },
+    "biaya": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada tarif terbuka yang bisa dikutip.",
+      "en": "No citable open price."
+     }
+    },
+    "risiko": {
+     "id": "Data produksi tidak lengkap membuat unit yang diakui lebih kecil dari rencana.",
+     "en": "Gaps in output data reduce the units recognised."
+    },
+    "sumber": {
+     "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "urut": 5,
+    "tahap": {
+     "id": "Penerbitan unit dan pencatatan SRUK",
+     "en": "Unit issuance and SRUK record"
+    },
+    "pelaku": {
+     "id": "Menteri Lingkungan Hidup atas rekomendasi sektor",
+     "en": "Environment minister on the sector's recommendation"
+    },
+    "lama": {
+     "nilai": null,
+     "alasan": {
+      "id": "Lama penerbitan di SRUK tidak disebut sumber yang dibaca.",
+      "en": "The sources read give no SRUK issuance time."
+     }
+    },
+    "biaya": {
+     "nilai": null,
+     "alasan": {
+      "id": "Offset sektor energi dikenai PNBP; tarifnya belum terbaca.",
+      "en": "Energy offsets carry a non-tax state levy; the rate was not found."
+     }
+    },
+    "risiko": {
+     "id": "Penghitungan ganda dengan registri sukarela.",
+     "en": "Double counting with voluntary registries."
+    },
+    "sumber": {
+     "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "urut": 6,
+    "tahap": {
+     "id": "Jual beli",
+     "en": "Trading"
+    },
+    "pelaku": {
+     "id": "Penjual, pembeli, IDXCarbon atau perdagangan langsung",
+     "en": "Seller, buyer, IDXCarbon or direct trade"
+    },
+    "lama": {
+     "nilai": null,
+     "alasan": {
+      "id": "Bergantung pada ada tidaknya pembeli.",
+      "en": "Depends on finding a buyer."
+     }
+    },
+    "biaya": {
+     "nilai": {
+      "negosiasi": 0.11,
+      "lelang_dan_reguler": 0.22
+     },
+     "satuan": {
+      "id": "% nilai transaksi",
+      "en": "% of trade value"
+     },
+     "tahun": 2023,
+     "sumber": {
+      "judul": "Mulai Diperdagangkan, Segini Biaya Transaksi di Bursa Karbon (IDXCarbon)",
+      "penerbit": "IDX Channel",
+      "tahun": 2023,
+      "url": "https://www.idxchannel.com/market-news/mulai-diperdagangkan-segini-biaya-transaksi-di-bursa-karbon-idxcarbon/all",
+      "diperiksa": "2026-12-25"
+     },
+     "catatan": {
+      "id": "Tarif awal tanpa potongan perkenalan; lelang berlaku juga untuk pasar non-reguler. Tarif 2026 belum diperiksa.",
+      "en": "Launch rates before the introductory discount; the auction rate also covers the non-regular market. 2026 rates not checked."
+     }
+    },
+    "risiko": {
+     "id": "Unit tidak laku atau harga jatuh saat transaksi besar.",
+     "en": "Units stay unsold, or the price drops on large trades."
+    }
+   },
+   {
+    "urut": 7,
+    "tahap": {
+     "id": "Pemensiunan",
+     "en": "Retirement"
+    },
+    "pelaku": {
+     "id": "Pemilik unit",
+     "en": "Unit holder"
+    },
+    "lama": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada ketentuan lama yang terbuka.",
+      "en": "No published time limit found."
+     }
+    },
+    "biaya": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada tarif terbuka yang bisa dikutip.",
+      "en": "No citable open price."
+     }
+    },
+    "risiko": {
+     "id": "Unit terlalu tua untuk penaatan: tahun mitigasi SPE paling lama tiga tahun, non-SPE paling lama satu tahun sebelum tahun penaatan.",
+     "en": "Units too old for compliance: the mitigation year may be at most three years before the compliance year for SPE units, one year for non-SPE."
+    },
+    "sumber": {
+     "judul": "Permen ESDM 13/2026 (salinan teks, tanda tangan belum diverifikasi situs)",
+     "penerbit": "Pasal.id",
+     "tahun": 2026,
+     "url": "https://pasal.id/peraturan/permen/permen-esdm-13-2026",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "urut": 8,
+    "tahap": {
+     "id": "Klaim",
+     "en": "Claim"
+    },
+    "pelaku": {
+     "id": "Pembeli unit",
+     "en": "Buyer"
+    },
+    "lama": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada ketentuan lama yang terbuka.",
+      "en": "No published time limit found."
+     }
+    },
+    "biaya": {
+     "nilai": null,
+     "alasan": {
+      "id": "Tidak ada tarif terbuka yang bisa dikutip.",
+      "en": "No citable open price."
+     }
+    },
+    "risiko": {
+     "id": "Klaim netral karbon tanpa pemensiunan atau tanpa penyesuaian terkait bisa dianggap greenwashing.",
+     "en": "A carbon-neutral claim without retirement or a corresponding adjustment can be seen as greenwashing."
+    }
+   }
+  ]
+ },
+ "pajak": {
+  "dasar_hukum": {
+   "isi": {
+    "id": "UU 7/2021 Pasal 13. Tarif paling rendah Rp30 per kg CO2e dan mengikuti harga pasar karbon bila lebih tinggi; rincian diatur PMK.",
+    "en": "Law 7/2021 Article 13. The rate is at least Rp30 per kg CO2e and follows the carbon market price when higher; details by finance ministry regulation."
+   },
+   "sumber": {
+    "judul": "UU 7/2021 tentang Harmonisasi Peraturan Perpajakan, Pasal 13",
+    "penerbit": "JDIH BPK",
+    "tahun": 2021,
+    "url": "https://peraturan.bpk.go.id/Details/185162",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  "status": {
+   "per": "2026-09-30",
+   "isi": {
+    "id": "Belum berlaku dan belum ada jadwal baru. Kemenkeu menyebutnya ditunda. Jadwal awal 1 April 2022. Permen ESDM 13/2026 menyebut pajak karbon sebagai konsekuensi kekurangan unit mulai tahun penaatan 2027.",
+    "en": "Not in force and no new date. The finance ministry calls it a delay. The original date was 1 April 2022. MEMR Reg. 13/2026 names a carbon tax as a consequence of unit shortfalls from compliance year 2027."
+   },
+   "sumber": {
+    "judul": "Pajak Karbon Ditunda, Pemerintah Pertimbangkan Dampak Harga Energi",
+    "penerbit": "PajakOnline",
+    "tahun": 2026,
+    "url": "https://www.pajakonline.com/pajak-karbon-ditunda-pemerintah-pertimbangkan-dampak-harga-energi/",
+    "diperiksa": "2026-12-25"
+   },
+   "sumber_tambahan": {
+    "judul": "Bahlil Rilis Aturan Baru Perdagangan Karbon Sektor Energi (Permen ESDM 13/2026)",
+    "penerbit": "CNBC Indonesia",
+    "tahun": 2026,
+    "url": "https://www.cnbcindonesia.com/news/20261223161932-4-796859/bahlil-rilis-aturan-baru-perdagangan-karbon-sektor-energi-ini-isinya",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  "tarif": {
+   "nilai": 30,
+   "satuan": "Rp/kg CO2e",
+   "tahun": 2021,
+   "sumber": {
+    "judul": "UU 7/2021 tentang Harmonisasi Peraturan Perpajakan, Pasal 13",
+    "penerbit": "JDIH BPK",
+    "tahun": 2021,
+    "url": "https://peraturan.bpk.go.id/Details/185162",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  "cakupan": {
+   "isi": {
+    "id": "Rancangan awal hanya PLTU batu bara dengan skema batas dan pajak.",
+    "en": "The initial design covers only coal plants, under cap-and-tax."
+   },
+   "sumber": {
+    "judul": "Pajak Karbon Ditunda, Pemerintah Pertimbangkan Dampak Harga Energi",
+    "penerbit": "PajakOnline",
+    "tahun": 2026,
+    "url": "https://www.pajakonline.com/pajak-karbon-ditunda-pemerintah-pertimbangkan-dampak-harga-energi/",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  "proyeksi_penerimaan": {
+   "nilai": 200000000000,
+   "satuan": {
+    "id": "Rp pada tahun pertama",
+    "en": "Rp in the first year"
+   },
+   "tahun": 2024,
+   "sumber": {
+    "judul": "World Bank Sebut Potensi Pajak Karbon di Indonesia Hanya Rp200 Miliar",
+    "penerbit": "DDTCNews",
+    "tahun": 2024,
+    "url": "https://news.ddtc.co.id/berita/nasional/1804468/world-bank-sebut-potensi-pajak-karbon-di-indonesia-hanya-rp200-miliar",
+    "diperiksa": "2026-12-25"
+   },
+   "tingkat": "via-pihak-ketiga",
+   "catatan": {
+    "id": "Perkiraan Bank Dunia untuk tahun pertama (PLTU, tarif minimum) yang dikutip media; laporan aslinya tidak dibaca.",
+    "en": "World Bank estimate for the first year (coal plants, minimum rate) as quoted by media; the report itself was not read."
+   }
+  },
+  "simulasi": {
+   "fungsi": "simulasi_pajak.mjs#hitungPajak",
+   "masukan_dasar": {
+    "emisi_pltu_tco2e": {
+     "nilai": 196268930,
+     "satuan": "tCO2e",
+     "tahun": 2024,
+     "sumber": {
+      "judul": "Climate TRACE v6: aset pembangkit Indonesia 2024, dirangkum di data/karbon_pasar.json",
+      "penerbit": "Climate TRACE",
+      "tahun": 2024,
+      "url": "https://api.climatetrace.org/v6/assets",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST"
+    },
+    "produksi_pltu_mwh": {
+     "nilai": 206195084,
+     "satuan": "MWh",
+     "tahun": 2024,
+     "sumber": {
+      "judul": "Climate TRACE v6: aset pembangkit Indonesia 2024, dirangkum di data/karbon_pasar.json",
+      "penerbit": "Climate TRACE",
+      "tahun": 2024,
+      "url": "https://api.climatetrace.org/v6/assets",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST"
+    },
+    "faktor_emisi": {
+     "nilai": 0.952,
+     "satuan": "tCO2e/MWh",
+     "tahun": 2024,
+     "sumber": {
+      "judul": "Climate TRACE v6: aset pembangkit Indonesia 2024, dirangkum di data/karbon_pasar.json",
+      "penerbit": "Climate TRACE",
+      "tahun": 2024,
+      "url": "https://api.climatetrace.org/v6/assets",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "emisi / produksi",
+     "masukan": {
+      "emisi": 196268930,
+      "produksi": 206195084
+     }
+    },
+    "penjualan_pln": {
+     "nilai": 317690000,
+     "satuan": "MWh",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "Konsumsi Listrik RI di 2025 Tumbuh 3,75%",
+      "penerbit": "CNBC Indonesia (data PLN)",
+      "tahun": 2026,
+      "url": "https://www.cnbcindonesia.com/news/20260201105811-4-707073/konsumsi-listrik-ri-di-2025-tumbuh-375",
+      "diperiksa": "2026-12-25"
+     }
+    }
+   },
+   "asumsi": {
+    "id": "Biaya disebar rata ke penjualan PLN 2025. Emisi Climate TRACE 2024 adalah perkiraan model dan mencakup pembangkit milik industri, sehingga kenaikan per kWh PLN cenderung terlalu tinggi. Reaksi permintaan dan urutan dispatch tidak dihitung.",
+    "en": "Cost is spread evenly over PLN 2025 sales. Climate TRACE 2024 emissions are model estimates and include industry-owned plants, so the per-kWh rise for PLN tends to be overstated. Demand response and dispatch order are not modelled."
+   },
+   "skenario": [
+    {
+     "id": "batas5",
+     "nama": {
+      "id": "Batas dan pajak: 5% emisi di atas batas",
+      "en": "Cap-and-tax: 5% of emissions above the cap"
+     },
+     "tanda": "EST",
+     "masukan": {
+      "tarifRpPerKg": 30,
+      "faktorTPerMwh": 0.952,
+      "listrikKenaMwh": 206195084,
+      "porsiKena": 0.05,
+      "batasGratisTPerMwh": 0,
+      "porsiDiteruskan": 1,
+      "penjualanMwh": 317690000
+     },
+     "hasil": {
+      "penerimaan_miliar_rp": 294,
+      "kenaikan_rp_per_kwh": 0.93
+     }
+    },
+    {
+     "id": "batas_intensitas",
+     "nama": {
+      "id": "Bebas sampai 0,9 tCO2e/MWh",
+      "en": "Free up to 0.9 tCO2e/MWh"
+     },
+     "tanda": "EST",
+     "masukan": {
+      "tarifRpPerKg": 30,
+      "faktorTPerMwh": 0.952,
+      "listrikKenaMwh": 206195084,
+      "porsiKena": 1,
+      "batasGratisTPerMwh": 0.9,
+      "porsiDiteruskan": 1,
+      "penjualanMwh": 317690000
+     },
+     "hasil": {
+      "penerimaan_miliar_rp": 322,
+      "kenaikan_rp_per_kwh": 1.01
+     }
+    },
+    {
+     "id": "penuh",
+     "nama": {
+      "id": "Semua emisi PLTU dikenai",
+      "en": "All coal emissions taxed"
+     },
+     "tanda": "EST",
+     "masukan": {
+      "tarifRpPerKg": 30,
+      "faktorTPerMwh": 0.952,
+      "listrikKenaMwh": 206195084,
+      "porsiKena": 1,
+      "batasGratisTPerMwh": 0,
+      "porsiDiteruskan": 1,
+      "penjualanMwh": 317690000
+     },
+     "hasil": {
+      "penerimaan_miliar_rp": 5889,
+      "kenaikan_rp_per_kwh": 18.54
+     }
+    },
+    {
+     "id": "penuh_ditahan",
+     "nama": {
+      "id": "Semua dikenai, tarif listrik ditahan",
+      "en": "All taxed, retail tariff held"
+     },
+     "tanda": "EST",
+     "masukan": {
+      "tarifRpPerKg": 30,
+      "faktorTPerMwh": 0.952,
+      "listrikKenaMwh": 206195084,
+      "porsiKena": 1,
+      "batasGratisTPerMwh": 0,
+      "porsiDiteruskan": 0,
+      "penjualanMwh": 317690000
+     },
+     "hasil": {
+      "penerimaan_miliar_rp": 5889,
+      "kenaikan_rp_per_kwh": 0.0
+     }
+    },
+    {
+     "id": "tarif_100",
+     "nama": {
+      "id": "Semua dikenai, Rp100 per kg",
+      "en": "All taxed, Rp100 per kg"
+     },
+     "tanda": "EST",
+     "masukan": {
+      "tarifRpPerKg": 100,
+      "faktorTPerMwh": 0.952,
+      "listrikKenaMwh": 206195084,
+      "porsiKena": 1,
+      "batasGratisTPerMwh": 0,
+      "porsiDiteruskan": 1,
+      "penjualanMwh": 317690000
+     },
+     "hasil": {
+      "penerimaan_miliar_rp": 19630,
+      "kenaikan_rp_per_kwh": 61.79
+     }
+    }
+   ],
+   "golongan": [
+    {
+     "id": "R-1 450 VA",
+     "tarifRpPerKwh": 415,
+     "kwhBulan": 80,
+     "porsiDiteruskan": 0,
+     "subsidi": true,
+     "sumber_tarif": {
+      "judul": "Daftar Lengkap Tarif Listrik PLN Akhir Oktober 2026 per kWh",
+      "penerbit": "Metro TV News",
+      "tahun": 2026,
+      "url": "https://www.metrotvnews.com/read/NA0CzpEz-daftar-lengkap-tarif-listrik-pln-akhir-oktober-2026-per-kwh",
+      "diperiksa": "2026-12-25"
+     },
+     "kwhBulan_tingkat": "hipotesis"
+    },
+    {
+     "id": "R-1 900 VA subsidi",
+     "tarifRpPerKwh": 605,
+     "kwhBulan": 100,
+     "porsiDiteruskan": 0,
+     "subsidi": true,
+     "sumber_tarif": {
+      "judul": "Daftar Lengkap Tarif Listrik PLN Akhir Oktober 2026 per kWh",
+      "penerbit": "Metro TV News",
+      "tahun": 2026,
+      "url": "https://www.metrotvnews.com/read/NA0CzpEz-daftar-lengkap-tarif-listrik-pln-akhir-oktober-2026-per-kwh",
+      "diperiksa": "2026-12-25"
+     },
+     "kwhBulan_tingkat": "hipotesis",
+     "label": {
+      "id": "R-1 900 VA subsidi",
+      "en": "R-1 900 VA subsidised"
+     }
+    },
+    {
+     "id": "R-1 900 VA",
+     "tarifRpPerKwh": 1352,
+     "kwhBulan": 120,
+     "porsiDiteruskan": 1,
+     "subsidi": false,
+     "sumber_tarif": {
+      "judul": "Daftar Lengkap Tarif Listrik PLN Akhir Oktober 2026 per kWh",
+      "penerbit": "Metro TV News",
+      "tahun": 2026,
+      "url": "https://www.metrotvnews.com/read/NA0CzpEz-daftar-lengkap-tarif-listrik-pln-akhir-oktober-2026-per-kwh",
+      "diperiksa": "2026-12-25"
+     },
+     "kwhBulan_tingkat": "hipotesis"
+    },
+    {
+     "id": "R-1 1.300-2.200 VA",
+     "tarifRpPerKwh": 1444.7,
+     "kwhBulan": 200,
+     "porsiDiteruskan": 1,
+     "subsidi": false,
+     "sumber_tarif": {
+      "judul": "Daftar Lengkap Tarif Listrik PLN Akhir Oktober 2026 per kWh",
+      "penerbit": "Metro TV News",
+      "tahun": 2026,
+      "url": "https://www.metrotvnews.com/read/NA0CzpEz-daftar-lengkap-tarif-listrik-pln-akhir-oktober-2026-per-kwh",
+      "diperiksa": "2026-12-25"
+     },
+     "kwhBulan_tingkat": "hipotesis"
+    },
+    {
+     "id": "R-2/R-3",
+     "tarifRpPerKwh": 1699.53,
+     "kwhBulan": 500,
+     "porsiDiteruskan": 1,
+     "subsidi": false,
+     "sumber_tarif": {
+      "judul": "Daftar Lengkap Tarif Listrik PLN Akhir Oktober 2026 per kWh",
+      "penerbit": "Metro TV News",
+      "tahun": 2026,
+      "url": "https://www.metrotvnews.com/read/NA0CzpEz-daftar-lengkap-tarif-listrik-pln-akhir-oktober-2026-per-kwh",
+      "diperiksa": "2026-12-25"
+     },
+     "kwhBulan_tingkat": "hipotesis"
+    },
+    {
+     "id": "B-2",
+     "tarifRpPerKwh": 1444.7,
+     "kwhBulan": 3000,
+     "porsiDiteruskan": 1,
+     "subsidi": false,
+     "sumber_tarif": {
+      "judul": "Daftar Lengkap Tarif Listrik PLN Akhir Oktober 2026 per kWh",
+      "penerbit": "Metro TV News",
+      "tahun": 2026,
+      "url": "https://www.metrotvnews.com/read/NA0CzpEz-daftar-lengkap-tarif-listrik-pln-akhir-oktober-2026-per-kwh",
+      "diperiksa": "2026-12-25"
+     },
+     "kwhBulan_tingkat": "hipotesis"
+    },
+    {
+     "id": "I-3",
+     "tarifRpPerKwh": 1114.74,
+     "kwhBulan": 150000,
+     "porsiDiteruskan": 1,
+     "subsidi": false,
+     "sumber_tarif": {
+      "judul": "Daftar Lengkap Tarif Listrik PLN Akhir Oktober 2026 per kWh",
+      "penerbit": "Metro TV News",
+      "tahun": 2026,
+      "url": "https://www.metrotvnews.com/read/NA0CzpEz-daftar-lengkap-tarif-listrik-pln-akhir-oktober-2026-per-kwh",
+      "diperiksa": "2026-12-25"
+     },
+     "kwhBulan_tingkat": "hipotesis"
+    },
+    {
+     "id": "I-4",
+     "tarifRpPerKwh": 996.74,
+     "kwhBulan": 10000000,
+     "porsiDiteruskan": 1,
+     "subsidi": false,
+     "sumber_tarif": {
+      "judul": "Daftar Lengkap Tarif Listrik PLN Akhir Oktober 2026 per kWh",
+      "penerbit": "Metro TV News",
+      "tahun": 2026,
+      "url": "https://www.metrotvnews.com/read/NA0CzpEz-daftar-lengkap-tarif-listrik-pln-akhir-oktober-2026-per-kwh",
+      "diperiksa": "2026-12-25"
+     },
+     "kwhBulan_tingkat": "hipotesis"
+    }
+   ],
+   "catatan_golongan": {
+    "id": "kWh per bulan adalah contoh pemakaian karangan untuk ilustrasi; pengguna mengisi sendiri. Golongan subsidi diasumsikan ditahan, sehingga biayanya pindah ke subsidi atau kompensasi. Tarif berlaku triwulan IV 2026. Golongan nonsubsidi diasumsikan menanggung penuh; bila penyesuaian tarif ditahan, biayanya menjadi kompensasi.",
+    "en": "Monthly kWh values are made-up examples for illustration; users enter their own. Subsidised classes are assumed frozen, so the cost moves to subsidy or compensation. Tariffs apply to Q4 2026. Non-subsidised classes are assumed to bear the full cost; if tariff adjustment is frozen, it becomes compensation instead."
+   }
+  },
+  "pelajaran": [
+   {
+    "negara": {
+     "id": "Australia",
+     "en": "Australia"
+    },
+    "isi": {
+     "id": "Harga karbon berlaku Juli 2012, dicabut 17 Juli 2014 oleh pemerintah baru walau sebagian penerimaan dipakai memotong pajak penghasilan. Pelajaran: dukungan politik lintas pemilu ikut menentukan umur kebijakan.",
+     "en": "The carbon price started in July 2012 and was repealed on 17 July 2014 by a new government, even though part of the revenue funded income tax cuts. Lesson: support that survives elections shapes how long the policy lasts."
+    },
+    "sumber": {
+     "judul": "Carbon pricing in Australia",
+     "penerbit": "Wikipedia (merujuk parlemen Australia)",
+     "tahun": 2026,
+     "url": "https://en.wikipedia.org/wiki/Carbon_pricing_in_Australia",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "negara": {
+     "id": "British Columbia",
+     "en": "British Columbia"
+    },
+    "isi": {
+     "id": "Mulai 2008 dengan penerimaan dikembalikan lewat potongan pajak dan transfer; sebuah studi (data 2007 sampai 2013) menemukan lapangan kerja total naik kecil, tetapi turun di industri paling padat karbon. Pajak konsumen dihapus 1 April 2025.",
+     "en": "Began in 2008 with revenue returned through tax cuts and transfers; one study (2007 to 2013 data) found a small rise in total employment but falls in the most carbon-intensive industries. The consumer tax was removed on 1 April 2025."
+    },
+    "sumber": {
+     "judul": "Jobs and climate policy: Evidence from British Columbia's revenue-neutral carbon tax",
+     "penerbit": "ScienceDirect (JEEM)",
+     "tahun": 2017,
+     "url": "https://www.sciencedirect.com/science/article/abs/pii/S0095069617301870",
+     "diperiksa": "2026-12-25"
+    },
+    "sumber_tambahan": {
+     "judul": "Carbon tax elimination",
+     "penerbit": "Province of British Columbia",
+     "tahun": 2025,
+     "url": "https://www2.gov.bc.ca/gov/content/taxes/sales-taxes/motor-fuel-carbon-tax/carbon-tax-elimination",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "negara": {
+     "id": "Afrika Selatan",
+     "en": "South Africa"
+    },
+    "isi": {
+     "id": "Mulai dengan bebas pajak dasar yang besar, lalu dipersempit; tarif 2026 R308 per tCO2e menuju R462 pada 2030.",
+     "en": "Started with a large tax-free allowance, then narrowed it; the 2026 rate is R308 per tCO2e, heading to R462 in 2030."
+    },
+    "sumber": {
+     "judul": "South Africa increases VAT registration thresholds, carbon taxes",
+     "penerbit": "KPMG",
+     "tahun": 2026,
+     "url": "https://kpmg.com/us/en/taxnewsflash/news/2026/02/south-africa-increases-vat-registration-thresholds-carbon-taxes.html",
+     "diperiksa": "2026-12-25"
+    },
+    "sumber_tambahan": {
+     "judul": "Phase two of the carbon tax (discussion paper)",
+     "penerbit": "National Treasury / SARS Afrika Selatan",
+     "tahun": 2024,
+     "url": "https://www.sars.gov.za/wp-content/uploads/Legal/DiscPapers/Legal-LPrep-DP-2024-03-Phase-two-of-the-carbon-tax.pdf",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "negara": {
+     "id": "Singapura",
+     "en": "Singapore"
+    },
+    "isi": {
+     "id": "Tarif rendah dulu (S$5, 2019 sampai 2023) lalu naik menurut jadwal yang diumumkan.",
+     "en": "A low rate first (S$5, 2019 to 2023), then rises on a published schedule."
+    },
+    "sumber": {
+     "judul": "Carbon tax and International Carbon Credits",
+     "penerbit": "NEA Singapura",
+     "tahun": 2026,
+     "url": "https://www.nea.gov.sg/service-and-information/climate-change/carbon-tax/carbon-tax-rates-international-carbon-credits-icc",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   {
+    "negara": {
+     "id": "Prancis, Swedia",
+     "en": "France, Sweden"
+    },
+    "nilai": null,
+    "alasan": {
+     "id": "Sumber resmi tidak terbaca pada pemeriksaan ini, jadi tidak diringkas.",
+     "en": "No official source could be read in this check, so no summary is given."
+    }
+   }
+  ],
+  "urutan_penerapan": [
+   {
+    "urut": 1,
+    "tahun": "2027",
+    "langkah": {
+     "id": "Verifikasi emisi per unit pembangkit dan terbitkan angka batas sebelum 1 Maret.",
+     "en": "Verify emissions per unit and publish caps before 1 March."
+    },
+    "tanda": "analisis"
+   },
+   {
+    "urut": 2,
+    "tahun": "2027",
+    "langkah": {
+     "id": "Terbitkan PMK: subjek, cara hitung selisih, saat terutang, dan jadwal tarif sampai 2030.",
+     "en": "Issue the finance regulation: taxpayer, shortfall method, due date and rate schedule to 2030."
+    },
+    "tanda": "analisis"
+   },
+   {
+    "urut": 3,
+    "tahun": "2028",
+    "langkah": {
+     "id": "Pungut hanya atas kekurangan unit PLTU, tarif minimum Rp30 atau harga bursa bila lebih tinggi.",
+     "en": "Levy only on coal units' shortfall, at Rp30 or the exchange price if higher."
+    },
+    "tanda": "analisis"
+   },
+   {
+    "urut": 4,
+    "tahun": "2029",
+    "langkah": {
+     "id": "Pastikan PLTU industri (captive) di atas ambang ikut masuk bertahap, lalu siapkan cakupan emisi proses industri yang terkena CBAM.",
+     "en": "Ensure captive coal plants above the threshold are phased in, then prepare coverage of process emissions in CBAM-exposed industry."
+    },
+    "tanda": "analisis"
+   },
+   {
+    "urut": 5,
+    "tahun": "2030",
+    "langkah": {
+     "id": "Naikkan tarif dan persempit batas menurut jadwal yang sudah diumumkan.",
+     "en": "Raise the rate and tighten caps on the announced schedule."
+    },
+    "tanda": "analisis"
+   }
+  ],
+  "pemakaian_penerimaan": [
+   {
+    "id": "transfer",
+    "judul": {
+     "id": "Bantuan tunai untuk rumah tangga desil 1 sampai 4",
+     "en": "Cash transfers to households in deciles 1 to 4"
+    },
+    "untung": {
+     "id": "Melindungi daya beli; opsi ini sudah disebut Kemenkeu.",
+     "en": "Protects purchasing power; the finance ministry has mentioned it."
+    },
+    "rugi": {
+     "id": "Butuh data penerima yang akurat.",
+     "en": "Needs accurate recipient data."
+    },
+    "tanda": "analisis"
+   },
+   {
+    "id": "jaringan",
+    "judul": {
+     "id": "Jaringan, penyimpanan, dan pembangkit terbarukan",
+     "en": "Grid, storage and renewables"
+    },
+    "untung": {
+     "id": "Menurunkan emisi berikutnya.",
+     "en": "Cuts later emissions."
+    },
+    "rugi": {
+     "id": "Manfaat baru terasa setelah beberapa tahun; penerimaan kecil pada tahap awal.",
+     "en": "Benefits take years; early revenue is small."
+    },
+    "tanda": "analisis"
+   },
+   {
+    "id": "transisi",
+    "judul": {
+     "id": "Pekerja dan daerah penghasil batu bara",
+     "en": "Coal workers and regions"
+    },
+    "untung": {
+     "id": "Mengurangi penolakan di daerah terdampak.",
+     "en": "Reduces opposition in affected regions."
+    },
+    "rugi": {
+     "id": "Sulit diukur hasilnya.",
+     "en": "Results are hard to measure."
+    },
+    "tanda": "analisis"
+   },
+   {
+    "id": "pajak",
+    "judul": {
+     "id": "Potongan pajak lain",
+     "en": "Cuts to other taxes"
+    },
+    "untung": {
+     "id": "Beban total tidak naik.",
+     "en": "Overall tax burden stays flat."
+    },
+    "rugi": {
+     "id": "Manfaat tidak terlihat oleh publik.",
+     "en": "The public rarely sees the benefit."
+    },
+    "tanda": "analisis"
+   },
+   {
+    "id": "apbn",
+    "judul": {
+     "id": "Masuk APBN umum",
+     "en": "General budget"
+    },
+    "untung": {
+     "id": "Paling sederhana.",
+     "en": "Simplest."
+    },
+    "rugi": {
+     "id": "Mudah dipersepsi sebagai pungutan tambahan saja.",
+     "en": "Easily seen as just another levy."
+    },
+    "tanda": "analisis"
+   }
+  ]
+ },
+ "kaitan": {
+  "bursa_dan_pajak": {
+   "isi": {
+    "id": "UU HPP mengikat tarif pajak ke harga pasar karbon dengan lantai Rp30 per kg. Harga rata-rata IDXCarbon 2026 (Januari sampai Oktober) sekitar Rp42.500 per ton, di atas lantai Rp30.000 per ton. Harga itu berasal dari unit SPE-GRK yang tipis transaksinya; apakah ia menjadi acuan tarif belum diatur.",
+    "en": "The HPP Law ties the tax rate to the carbon market price with a floor of Rp30 per kg. The average IDXCarbon price in 2026 (January to October) was about Rp42,500 per tonne, above the Rp30,000 floor. It comes from thinly traded SPE-GRK units; whether it becomes the reference is not yet regulated."
+   },
+   "sumber": {
+    "judul": "UU 7/2021 tentang Harmonisasi Peraturan Perpajakan, Pasal 13",
+    "penerbit": "JDIH BPK",
+    "tahun": 2021,
+    "url": "https://peraturan.bpk.go.id/Details/185162",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  "harga_idr_per_t": [
+   {
+    "nama": {
+     "id": "Pajak karbon minimum",
+     "en": "Minimum carbon tax"
+    },
+    "nilai": {
+     "nilai": 30000,
+     "satuan": "Rp/tCO2e",
+     "tahun": 2021,
+     "sumber": {
+      "judul": "UU 7/2021 tentang Harmonisasi Peraturan Perpajakan, Pasal 13",
+      "penerbit": "JDIH BPK",
+      "tahun": 2021,
+      "url": "https://peraturan.bpk.go.id/Details/185162",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "30 Rp/kg x 1000",
+     "masukan": {
+      "tarif": 30
+     }
+    }
+   },
+   {
+    "nama": {
+     "id": "IDXCarbon Jan-Okt 2026",
+     "en": "IDXCarbon Jan-Oct 2026"
+    },
+    "nilai": {
+     "nilai": 42502,
+     "satuan": "Rp/tCO2e",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "IDXCarbon Monthly Report (Carbon Market Trading Summary)",
+      "penerbit": "Bursa Efek Indonesia",
+      "tahun": 2026,
+      "url": "https://idxcarbon.co.id/id/data-monthly",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "nilai / volume",
+     "masukan": {
+      "nilai": 7199996600,
+      "volume": 169404
+     }
+    }
+   },
+   {
+    "nama": {
+     "id": "CBAM triwulan III 2026",
+     "en": "CBAM Q3 2026"
+    },
+    "nilai": {
+     "nilai": 1622499,
+     "satuan": "Rp/tCO2e",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "Price of CBAM certificates",
+      "penerbit": "European Commission",
+      "tahun": 2026,
+      "url": "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+      "diperiksa": "2026-12-25"
+     },
+     "tanda": "EST",
+     "rumus": "harga EUR x kurs",
+     "masukan": {
+      "eur": 82.32,
+      "kurs": 19709.66,
+      "sumber_kurs": {
+       "judul": "Kurs acuan ECB 24 Desember 2026",
+       "penerbit": "Frankfurter (data Bank Sentral Eropa)",
+       "tahun": 2026,
+       "url": "https://api.frankfurter.dev/v1/2026-12-24?base=EUR",
+       "diperiksa": "2026-12-25"
+      }
+     }
+    }
+   }
+  ],
+  "cbam": {
+   "aturan": {
+    "id": "Fase berbayar sejak 1 Januari 2026 untuk semen, besi baja, aluminium, pupuk, listrik, dan hidrogen. Sertifikat dijual mulai Februari 2027. Harga karbon yang sudah dibayar di negara asal boleh dikurangkan (Pasal 9).",
+    "en": "Paying phase from 1 January 2026 for cement, iron and steel, aluminium, fertilisers, electricity and hydrogen. Certificates go on sale from February 2027. A carbon price actually paid in the country of origin can be deducted (Article 9)."
+   },
+   "sumber": {
+    "judul": "CBAM Indonesia: Steel, Aluminium and Carbon Market Status (Eurostat Comext; IR 2025/2621 dan 2026/1740)",
+    "penerbit": "cbamguide.com",
+    "tahun": 2026,
+    "url": "https://cbamguide.com/countries/indonesia/",
+    "diperiksa": "2026-12-25"
+   },
+   "ekspor_indonesia": {
+    "besi_baja_t": {
+     "nilai": 3160000,
+     "satuan": "ton",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "CBAM Indonesia: Steel, Aluminium and Carbon Market Status (Eurostat Comext; IR 2025/2621 dan 2026/1740)",
+      "penerbit": "cbamguide.com",
+      "tahun": 2026,
+      "url": "https://cbamguide.com/countries/indonesia/",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "besi_baja_eur": {
+     "nilai": 2280000000,
+     "satuan": "EUR",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "CBAM Indonesia: Steel, Aluminium and Carbon Market Status (Eurostat Comext; IR 2025/2621 dan 2026/1740)",
+      "penerbit": "cbamguide.com",
+      "tahun": 2026,
+      "url": "https://cbamguide.com/countries/indonesia/",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "aluminium_t": {
+     "nilai": 47000,
+     "satuan": "ton",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "CBAM Indonesia: Steel, Aluminium and Carbon Market Status (Eurostat Comext; IR 2025/2621 dan 2026/1740)",
+      "penerbit": "cbamguide.com",
+      "tahun": 2026,
+      "url": "https://cbamguide.com/countries/indonesia/",
+      "diperiksa": "2026-12-25"
+     }
+    },
+    "aluminium_eur": {
+     "nilai": 135500000,
+     "satuan": "EUR",
+     "tahun": 2025,
+     "sumber": {
+      "judul": "CBAM Indonesia: Steel, Aluminium and Carbon Market Status (Eurostat Comext; IR 2025/2621 dan 2026/1740)",
+      "penerbit": "cbamguide.com",
+      "tahun": 2026,
+      "url": "https://cbamguide.com/countries/indonesia/",
+      "diperiksa": "2026-12-25"
+     }
+    }
+   },
+   "nilai_bawaan": {
+    "baja_setengah_jadi": {
+     "nilai": 8.23,
+     "satuan": "tCO2e/ton",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "CBAM Indonesia: Steel, Aluminium and Carbon Market Status (Eurostat Comext; IR 2025/2621 dan 2026/1740)",
+      "penerbit": "cbamguide.com",
+      "tahun": 2026,
+      "url": "https://cbamguide.com/countries/indonesia/",
+      "diperiksa": "2026-12-25"
+     },
+     "catatan": {
+      "id": "Sebelum tambahan 10% (2026), 20% (2027), 30% (2028 dan seterusnya).",
+      "en": "Before mark-ups of 10% (2026), 20% (2027), 30% (2028 onward)."
+     }
+    },
+    "aluminium": {
+     "nilai": 1.7,
+     "satuan": "tCO2e/ton",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "CBAM Indonesia: Steel, Aluminium and Carbon Market Status (Eurostat Comext; IR 2025/2621 dan 2026/1740)",
+      "penerbit": "cbamguide.com",
+      "tahun": 2026,
+      "url": "https://cbamguide.com/countries/indonesia/",
+      "diperiksa": "2026-12-25"
+     }
+    }
+   },
+   "potongan_pajak_indonesia": {
+    "isi": {
+     "id": "Baja dan aluminium di luar pasar karbon wajib Indonesia, jadi belum ada yang bisa dikurangkan.",
+     "en": "Steel and aluminium sit outside Indonesia's mandatory carbon market, so there is nothing to deduct yet."
+    },
+    "sumber": {
+     "judul": "CBAM Indonesia: Steel, Aluminium and Carbon Market Status (Eurostat Comext; IR 2025/2621 dan 2026/1740)",
+     "penerbit": "cbamguide.com",
+     "tahun": 2026,
+     "url": "https://cbamguide.com/countries/indonesia/",
+     "diperiksa": "2026-12-25"
+    }
+   },
+   "contoh_selisih": {
+    "nilai": 247000,
+    "satuan": {
+     "id": "Rp/ton baja",
+     "en": "Rp/tonne of steel"
+    },
+    "tahun": 2026,
+    "sumber": {
+     "judul": "UU 7/2021 tentang Harmonisasi Peraturan Perpajakan, Pasal 13",
+     "penerbit": "JDIH BPK",
+     "tahun": 2021,
+     "url": "https://peraturan.bpk.go.id/Details/185162",
+     "diperiksa": "2026-12-25"
+    },
+    "tanda": "EST",
+    "rumus": "nilai bawaan x tarif pajak minimum: potongan bila emisi sama dengan nilai bawaan dan seluruhnya dikenai pajak tanpa jatah gratis (dibulatkan ke ribuan)",
+    "masukan": {
+     "tco2e_per_ton": 8.23,
+     "tarif_rp_per_ton": 30000
+    },
+    "catatan": {
+     "id": "Harga sertifikat CBAM sekitar 54 kali tarif minimum ini. Bila potongan hanya sebesar tarif minimum, sebagian besar pungutan tetap dibayar di EU.",
+     "en": "The CBAM certificate price is about 54 times this minimum. If the deduction only equals the minimum rate, most of the levy is still paid in the EU."
+    }
+   }
+  }
+ },
+ "usulan": [
+  {
+   "urut": 1,
+   "tanda": "analisis",
+   "usul": {
+    "id": "Terbitkan angka batas emisi per kategori pembangkit beserta data emisi terverifikasi, agar pembeli dan penjual bisa memperkirakan kekurangan unit.",
+    "en": "Publish caps per plant category with verified emissions so buyers and sellers can estimate shortfalls."
+   }
+  },
+  {
+   "urut": 2,
+   "tanda": "analisis",
+   "usul": {
+    "id": "Umumkan jadwal tarif pajak karbon sampai 2030 dan lantai harga yang sama di bursa.",
+    "en": "Announce the carbon tax schedule to 2030 and a matching price floor on the exchange."
+   }
+  },
+  {
+   "urut": 3,
+   "tanda": "analisis",
+   "usul": {
+    "id": "Pakai ruang lelang kuota di bursa karbon (Permen ESDM 13/2026 membolehkannya untuk menambah pasokan) secara berkala agar harga terbentuk.",
+    "en": "Use the quota auction the exchange is allowed to host (MEMR Reg. 13/2026 permits it to add supply) on a regular schedule to form a price."
+   }
+  },
+  {
+   "urut": 4,
+   "tanda": "analisis",
+   "usul": {
+    "id": "Siapkan perluasan ke baja dan aluminium ekspor agar pungutan bisa dikurangkan di CBAM.",
+    "en": "Prepare coverage of exported steel and aluminium so payments can be deducted under CBAM."
+   }
+  },
+  {
+   "urut": 5,
+   "tanda": "analisis",
+   "usul": {
+    "id": "Terbitkan per tahun jumlah pembeli, penjual, unit dipensiunkan, dan sektor pembelinya.",
+    "en": "Publish yearly counts of buyers, sellers, retired units and buyer sectors."
+   }
+  },
+  {
+   "urut": 6,
+   "tanda": "analisis",
+   "usul": {
+    "id": "Tetapkan pemakaian penerimaan sebelum pungutan pertama, termasuk bantuan untuk rumah tangga rentan.",
+    "en": "Decide revenue use before the first levy, including support for vulnerable households."
+   }
+  }
+ ]
+}

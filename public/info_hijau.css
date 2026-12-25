@@ -105,3 +105,4 @@
 .ih-ub{width:max-content;max-width:none;justify-self:start}
 .ih-ub svg{flex:none;width:12px;height:12px}
 @media (min-width:720px){.jm-tabel td .ih-ub{justify-self:center}}
+.jm-batang i.ih-ebt{background:var(--accent)}

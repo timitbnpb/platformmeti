@@ -286,13 +286,11 @@ function panelPasar() {
   const pil = pilAn("an.est");
   el.innerHTML = exHtml({ id: "ex-pasar", ikon: "kartu", topik: t("kb2.ps.ey"), judulHtml: hlHtml("kb2.ps.j", `Rp ${angka(ak.harga_rata)}`, { bulan: BLN(ak.periode) }), subHtml: esc(t("kb2.ps.sub")), aksiHtml: aksiHtml({ csv: false }) + sumberHtml(sumber),
     isiHtml: `<div class="jm-tab" role="tablist" id="kbPsTab" aria-label="${esc(t("kb2.gr.seri"))}">${[["harga", "tag"], ["volume", "grafik"], ["nilai", "transaksi"]].map(([k, ik]) => `<button type="button" role="tab" data-ps="${k}" aria-selected="${S.pasar === k}">${ikon(ik, 18)}<span>${esc(t("kb2.ps." + k))}</span></button>`).join("")}</div><div id="kbPs" class="kb-gr"></div><p class="kb-ref-ket" id="kbPsRef"><span class="kb-ref-sw"></span>${esc(t("kb2.ps.ref"))}: Rp ${esc(angka(pj.tarif_minimum_rp_per_ton))} per ton</p>` })
-    + `<div id="kbUnit"></div><div class="kb-kol2"><div class="kb-kol">`
+    + `<div id="kbUnit"></div><div id="kbBursa"></div><div class="kb-kol2"><div class="kb-kol">`
     + exHtml({ id: "ex-ptbae", ikon: "perisai", topik: t("kb2.pt.ey"), judulHtml: hlHtml("kb2.pt.j", angka(pt.kategori.length)), subHtml: esc(t("kb2.pt.sub")), aksiHtml: sumberHtml(sumber),
       isiHtml: `<p class="kb-est">${pil}<span>${esc(t("kb2.est.ket"))}</span></p><ol class="kb-fase">${pt.fase.map((f, i) => `<li><b>${esc(t("kb2.pt.fase"))} ${i + 1}</b><span>${esc(t("kb2.pt.f" + (i + 1)))}</span></li>`).join("")}</ol>${bd(barPt, { label: t("kb2.pt.label") })}` })
     + exHtml({ id: "ex-grid", ikon: "petir", topik: t("kb2.fe.ey"), judulHtml: hlHtml("kb2.fe.j", angka(gTop.intensitas_t_per_mwh, { desimal: 2 }), { nama: gTop.nama }), subHtml: esc(t("kb2.fe.sub") + " " + t("kb2.fe.top", { k: angka(8), n: angka(grid.length) })), aksiHtml: sumberHtml(sumber), isiHtml: `<p class="kb-est">${pil}<span>${esc(t("kb2.est.ket"))}</span></p>` + bd(barGrid, { label: t("kb2.fe.label") }) })
     + `</div><div class="kb-kol">`
-    + exHtml({ id: "ex-pajak", ikon: "tag", topik: t("kb2.pj.ey"), judulHtml: hlHtml("kb2.pj.j", `Rp ${angka(pj.tarif_minimum_rp_per_kg)}`), subHtml: esc(t("kb2.pj.sub")), aksiHtml: sumberHtml(sumber),
-      isiHtml: `<div class="kb-pajak"><div class="kb-pajak-n"><b>Rp ${esc(angka(pj.tarif_minimum_rp_per_ton))}</b><span>${esc(t("kb2.pj.rp_ton", { n: angka(pj.tarif_minimum_rp_per_ton) }))}</span></div><p><span class="jm-pil jm-pil-warn">${esc(t("kb2.pj.status"))}: ${esc(t("kb2.pj.belum"))}</span></p><p>${esc(t("kb2.pj.vs", { x: angka(ak.harga_rata / pj.tarif_minimum_rp_per_ton, { desimal: 1 }) }))}</p>${batangHtml([{ id: "idx", label: t("kb2.pj.b.idx"), bagian: [{ nilai: ak.harga_rata, kelas: "kb-b-gr" }], teks: `Rp ${angka(ak.harga_rata)}` }, { id: "pj", label: t("kb2.pj.b.pajak"), bagian: [{ nilai: pj.tarif_minimum_rp_per_ton, kelas: "kb-b-pt" }], teks: `Rp ${angka(pj.tarif_minimum_rp_per_ton)}` }], { label: t("kb2.pj.b.label") })}<p class="jm-bantu">${esc(pj.dasar)}</p></div>` })
     + exHtml({ id: "ex-ebt", ikon: "tek-surya", topik: t("kb2.eb.ey"), judulHtml: hlHtml("kb2.eb.j", angka(eb.proyek)), subHtml: esc(t("kb2.eb.sub")), aksiHtml: sumberHtml(sumber),
       isiHtml: `<dl class="kb-fakta"><div><dt>${esc(t("kb2.eb.proyek"))}</dt><dd>${esc(angka(eb.proyek))}</dd></div><div><dt>${esc(t("kb2.eb.terbit"))}</dt><dd>${esc(ringkas(eb.diterbitkan))} <small>tCO2e</small></dd></div><div><dt>${esc(t("kb2.eb.pensiun"))}</dt><dd>${esc(ringkas(eb.dipensiunkan))} <small>tCO2e</small></dd></div></dl><div class="kb-wb">${ikon("peringatan", 18)}<div><b>${esc(t("kb2.wb.j"))}</b><p>${esc(t("kb2.wb.isi"))}</p></div></div>` })
     + `</div>`;
@@ -300,6 +298,7 @@ function panelPasar() {
   document.getElementById("kbPsTab").addEventListener("click", (e) => { const x = e.target.closest("[data-ps]"); if (!x) return; S.pasar = x.dataset.ps; for (const y of e.currentTarget.children) y.setAttribute("aria-selected", String(y === x)); nanti(gambarPasar); });
   gambarPasar();
   gambarUnit();
+  import("/karbon_bursa.js").then((m) => m.pasang(document.getElementById("kbBursa")));
 }
 
 /* ---------- daya saing EBT lawan PLTU (EST, rumus terbuka) ---------- */
@@ -319,9 +318,12 @@ function hitungSaing() {
   document.getElementById("ex-saing").querySelector(".jm-ex-j").innerHTML = hlHtml("kb2.ds.j", angka(D.harga), { tambah: angka(tambah(bara.fe), { desimal: 1 }) });
 }
 function panelSaing() {
+  const host = document.getElementById("panelSaing");
+  host.innerHTML = `<div id="kbPajak"></div><div id="kbSaingIsi"></div>`;
+  import("/karbon_pajak.js").then((m) => m.pasang(document.getElementById("kbPajak")));
   const ak = akhirHarga(), pj = P.pajak_karbon.tarif_minimum_rp_per_ton; D.harga = Math.round(ak.harga_rata / 5000) * 5000;
   const acuan = [["pajak", pj, "tag"], ["idx", D.harga, "kartu"], ["nol", 0, "silang"]];
-  document.getElementById("panelSaing").innerHTML = exHtml({ id: "ex-saing", ikon: "kalkulator", topik: t("kb2.ds.ey"), judulHtml: "", subHtml: esc(t("kb2.ds.sub")), aksiHtml: aksiHtml({ csv: false }) + sumberHtml(esc(t("kb2.sumber.pasar", { tanggal: tanggal(P.dibangun_pada) }))),
+  document.getElementById("kbSaingIsi").innerHTML = exHtml({ id: "ex-saing", ikon: "kalkulator", topik: t("kb2.ds.ey"), judulHtml: "", subHtml: esc(t("kb2.ds.sub")), aksiHtml: aksiHtml({ csv: false }) + sumberHtml(esc(t("kb2.sumber.pasar", { tanggal: tanggal(P.dibangun_pada) }))),
     isiHtml: `<p class="kb-est">${pilAn("an.est")}<span>${esc(t("kb2.est.ket"))}</span></p><div class="kb-ds"><div class="kb-ds-in">
       <label class="kb-rng"><span>${esc(t("kb2.ds.harga"))}</span><output id="kbHargaV"></output><input id="kbHarga" type="range" min="0" max="1000000" step="5000" value="${D.harga}"></label>
       <label class="kb-rng"><span>${esc(t("kb2.ds.selisih"))}</span><output id="kbSelisihV"></output><input id="kbSelisih" type="range" min="0" max="1000" step="10" value="${D.selisih}"></label>
