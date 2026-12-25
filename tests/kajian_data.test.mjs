@@ -39,3 +39,13 @@ test('pemeriksa potensi menolak sumber hilang, url buruk, dan pangsa di atas 100
   const d = { x: [{ sumber: ['tak-ada'], pangsa_dunia_persen: 120 }], sumber: { a: { judul: 'J', url: 'ftp://x' } } };
   assert.equal(U.periksa('uji', d).length, 3);
 });
+
+test('teks tampil tidak menyebut kunci sumber mentah (e3, b30) atau nama kolom', () => {
+  const salah = [];
+  const jalan = (o, r, f) => { if (Array.isArray(o)) o.forEach((x) => jalan(x, r, f)); else if (o && typeof o === 'object') for (const [k, v] of Object.entries(o)) { if (k === 'sumber') continue; if ((k === 'id' || k === 'en') && typeof v === 'string' && / /.test(v)) { if (r?.test(v) || /\b[a-z]+_[a-z_]+\b/.test(v)) salah.push(`${f}: ${v.slice(0, 120)}`); } else jalan(v, r, f); } };
+  for (const m of ['potensi', 'uruguay', 'kajian_program', 'penerapan']) for (const n of fs.readdirSync(new URL('../public/data/' + m, import.meta.url))) {
+    const d = baca(`${m}/${n}`), k = Object.keys(d.sumber ?? {}).map((x) => x.split('.').at(-1)).filter((x) => /^[a-z]+\d+$/.test(x));
+    jalan(d, k.length ? new RegExp(`(?<![\\w.])(${[...new Set(k)].join('|')})(?!\\w)`) : null, `${m}/${n}`);
+  }
+  assert.deepEqual(salah, []);
+});

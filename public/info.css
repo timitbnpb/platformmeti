@@ -17,7 +17,9 @@
 .inf-k2{fill:color-mix(in srgb,var(--isi-data) 50%,var(--card));background:color-mix(in srgb,var(--isi-data) 50%,var(--card))}
 .inf-k3{fill:color-mix(in srgb,var(--isi-data) 75%,var(--card));background:color-mix(in srgb,var(--isi-data) 75%,var(--card))}
 .inf-k4{fill:var(--isi-data);background:var(--isi-data)}
-.inf-kx{fill:var(--surface);background:var(--surface)}
+.inf-kx{fill:url(#infArsir);background:repeating-linear-gradient(45deg,var(--card) 0 3px,var(--ink2) 3px 4px)}
+.inf-arsir rect{fill:var(--card)}
+.inf-arsir path{stroke:var(--ink2);stroke-width:.8;opacity:.55}
 .inf-lb{pointer-events:none}
 .inf-legenda{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;color:var(--ink2);font-size:var(--t-kecil)}
 .inf-lg{display:inline-flex;align-items:center;gap:6px}

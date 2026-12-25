@@ -24,3 +24,11 @@ test('SROI: potongan berurutan, dampak negatif mengurangi, jenjang berakhir di n
   const s = sroi({ tahun_analisis: 5, diskonto_sosial: 0, investasi_usd: 10, hasil: [h, { ...h, nilai_satuan_usd: -2, min_usd: -4, maks_usd: -1 }] });
   dekat(s.baris[0].bersih, 20); dekat(s.baris[0].pv, 30); dekat(s.nilai, 24); dekat(s.rasio, 2.4); dekat(s.rasio_bawah, 0.3); dekat(s.rasio_atas, 5.7); dekat(s.jenjang.at(-1).v, 24); dekat(s.jenjang[0].v, 160); dekat(s.jenjang[3].v, 32);
 });
+
+test('masa hitung sangat panjang dijepit ke 100 tahun, bukan membekukan layar', () => {
+  const p = { capex_usd: 1e6, porsi_utang: 0.7, bunga_utang: 0.09, tenor_tahun: 10, tenggang_tahun: 1, imbal_ekuitas: 0.12, produksi_tahun: 1000, harga_jual_usd: 400, pendapatan_lain_usd_tahun: 0, penurunan_produksi: 0, kenaikan_harga: 0, opex_usd_tahun: 0, bahan_baku_usd_tahun: 0, kenaikan_opex: 0, pajak: 0.22, umur_tahun: 1e9, bangun_tahun: 1e9, penyusutan_tahun: 10 };
+  assert.equal(kelayakan(p).tahun.length, 200);
+  const h = { jumlah_tahun: 1, nilai_satuan_usd: 1, tanpa_program: 0, tergeser: 0, kontribusi: 1, susut: 0, durasi_tahun: 1e9 };
+  const s = (t) => sroi({ investasi_usd: 1, tahun_analisis: t, diskonto_sosial: 0, hasil: [h] }).rasio;
+  assert.equal(s(1e9), 100);
+});

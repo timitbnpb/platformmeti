@@ -20,6 +20,10 @@ test('sampel kecil, nol, dan penuh ditulis apa adanya; masukan keliru ditolak', 
   assert.equal(pecahan(5, 3), null);
   assert.equal(pecahan(1, 0), null);
 });
+test('penyebut tidak pernah melebihi jumlah aslinya (dulu "44 dari 50 provinsi" dari 34)', () => {
+  for (let N = 10; N <= 120; N++) for (let n = 1; n < N; n++) { const q = pecahan(n, N); assert.ok(q.b <= N || q.a === 1, `${n}/${N} jadi ${q.a}/${q.b}`); }
+  assert.deepEqual([pecahan(13, 15).a, pecahan(13, 15).b], [13, 15]);
+});
 test('proporsi sangat kecil tidak dibulatkan jadi nol atau jauh meleset', () => {
   const p = pecahan(1, 1000);
   assert.deepEqual([p.a, p.b], [1, 1000]);

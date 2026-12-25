@@ -1,6 +1,8 @@
 /* Jalan listrik terbarukan Indonesia per sistem pulau. Murni; uji: tests/jalan_terbarukan.test.mjs.
    Neraca satu hari rata-rata, 24 jam: hidro, panas bumi, bioenergi, dan bayu dibangun lebih dulu sampai batas wajarnya; surya dan baterai menutup sisanya.
    ponytail: satu hari rata-rata tanpa musim, awan berhari-hari, atau aliran antarpulau. Naikkan ke simulasi 8.760 jam bila data per jam tersedia. */
+/** Belanja jaringan sebagai bagian dari belanja pembangkit dan baterai (asumsi, tertulis di layar). */
+export const PORSI_JARINGAN = 0.2;
 export const TETAP = ['panas_bumi', 'bioenergi', 'hidro', 'bayu'];
 export const SUMBER = [...TETAP, 'surya'];
 const jumlah = (a) => a.reduce((s, x) => s + x, 0);
@@ -99,7 +101,7 @@ export function jalan(d, o) {
     }
     const baterai = semua((x) => x.baterai_gwh);
     dana.baterai = ((baterai - dulu((x) => x.baterai_gwh)) * biaya('baterai', y)) / 1000;
-    dana.jaringan = jumlah(Object.values(dana)) * (o.porsi_jaringan ?? 0.2);
+    dana.jaringan = jumlah(Object.values(dana)) * (o.porsi_jaringan ?? PORSI_JARINGAN);
     const twh = semua((x) => x.twh);
     const fosil = semua((x) => x.fosil_twh);
     baris.push({ tahun: y, twh, porsi: 1 - fosil / twh, gw, isi, baterai_gwh: baterai, dana, dana_total: jumlah(Object.values(dana)), kerja_bangun: bangun, kerja_operasi: operasi, fosil_twh: fosil, emisi_mt: fosil * (o.faktor_fosil ?? 0.95) });
@@ -124,8 +126,8 @@ export function hemat(j, d, { bahan_bakar_usd_mwh, faktor_fosil = 0.95 }) {
     const operasi = jumlah(SUMBER.map((k) => ((b.gw[k] - a.gw[k]) * tek[k].capex.nilai * (tek[k].opex_persen ?? 0)) / 1000));
     return { tahun: b.tahun, diganti_twh: diganti, bahan_bakar: (diganti * bahan_bakar_usd_mwh) / 1000, operasi, bersih: (diganti * bahan_bakar_usd_mwh) / 1000 - operasi, emisi_mt: diganti * faktor_fosil };
   });
-  const t = (k) => jumlah(baris.map((b) => b[k]));
-  return { baris, bahan_bakar: t('bahan_bakar'), operasi: t('operasi'), bersih: t('bersih'), emisi_mt: t('emisi_mt'), diganti_twh: t('diganti_twh') };
+  const total = (k) => jumlah(baris.map((b) => b[k]));
+  return { baris, bahan_bakar: total('bahan_bakar'), operasi: total('operasi'), bersih: total('bersih'), emisi_mt: total('emisi_mt'), diganti_twh: total('diganti_twh') };
 }
 
 /** Bagian energi akhir yang bisa diganti listrik terbarukan. sektor: [{ id, energi, listrik, bisa_listrik (0..1 dari energi non-listrik), hemat (energi listrik per energi bahan bakar) }]. */

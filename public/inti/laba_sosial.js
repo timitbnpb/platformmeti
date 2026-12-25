@@ -16,8 +16,12 @@ export function balikModal(arus) {
 }
 const cicilan = (pokok, r, n) => (r > 0 ? (pokok * r) / (1 - (1 + r) ** -n) : pokok / n);
 
+/** Batas atas masa hitung; isian lebih besar dijepit supaya hitungan tidak pernah membekukan layar. */
+export const MAKS_TAHUN = 100;
+const masa = (v) => Math.min(MAKS_TAHUN, Math.max(0, Math.round(v) || 0));
+
 export function kelayakan(p) {
-  const N = Math.round(p.umur_tahun), B = Math.max(1, Math.round(p.bangun_tahun)), utang = p.capex_usd * p.porsi_utang, bayar = Math.max(1, Math.round(p.tenor_tahun - p.tenggang_tahun)), pmt = utang ? cicilan(utang, p.bunga_utang, bayar) : 0;
+  const N = masa(p.umur_tahun), B = Math.max(1, masa(p.bangun_tahun)), utang = p.capex_usd * p.porsi_utang, bayar = Math.max(1, Math.round(p.tenor_tahun - p.tenggang_tahun)), pmt = utang ? cicilan(utang, p.bunga_utang, bayar) : 0;
   const tahun = [], proyek = [], ekuitas = [], rinci = [], dscr = [];
   let sisa = utang;
   for (let t = 0; t < B; t++) { tahun.push(t); proyek.push(-p.capex_usd / B); ekuitas.push(-(p.capex_usd - utang) / B); rinci.push({ pendapatan: 0, biaya: 0, pajak: 0, utang: 0 }); }
@@ -36,7 +40,7 @@ export function kelayakan(p) {
 
 /** Satu hasil SROI: nilai kini bersih setelah tanpa_program, tergeser, kontribusi, dan susut tahunan. */
 export function nilaiHasil(h, { diskonto, tahun }, nilai = h.nilai_satuan_usd) {
-  const kotor = h.jumlah_tahun * nilai, bersih = kotor * (1 - h.tanpa_program) * (1 - h.tergeser) * h.kontribusi, n = Math.min(tahun, h.durasi_tahun);
+  const kotor = h.jumlah_tahun * nilai, bersih = kotor * (1 - h.tanpa_program) * (1 - h.tergeser) * h.kontribusi, n = Math.min(MAKS_TAHUN, tahun, h.durasi_tahun);
   let pv = 0, pvKotor = 0;
   for (let t = 1; t <= n; t++) { const d = (1 + diskonto) ** t; pvKotor += kotor / d; pv += (bersih * (1 - h.susut) ** (t - 1)) / d; }
   return { kotor, bersih, pv, pvKotor };

@@ -1,0 +1,17 @@
+/* /kalkulator-dampak: bilah contoh dan mata uang, formulir isian, baris hasil SROI. Dasar di kajian-program.css. */
+#kdpBilah{align-items:end}
+#kdpBilah>label{flex:1 1 260px;max-width:460px}
+.kdp-aksi{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.kdp-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px}
+.kdp-grup{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:10px 14px;align-content:start;min-width:0;margin:0;padding:14px 16px 16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.kdp-form .kdp-grup{grid-template-columns:minmax(0,1fr)}
+.kdp-grup legend{display:flex;align-items:center;gap:8px;padding:0 6px;font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+.kdp-grup legend svg{color:var(--accent)}
+.kdp-medan label{font-size:var(--t-kecil)}
+.kdp-isian{display:flex;align-items:center;gap:8px}
+.kdp-isian small{flex:none;min-width:28px;color:var(--ink2);font-size:var(--t-kecil)}
+.kdp-medan .jm-isian{min-width:0;font-size:var(--t-masukan);font-variant-numeric:tabular-nums}
+.kdp-baris-deret{display:grid;gap:12px;margin-top:12px}
+.kdp-baris legend{width:100%;justify-content:space-between;flex-wrap:wrap}
+.kdp-baris legend output{margin-left:auto;color:var(--ink2);font-size:var(--t-kecil);font-weight:400}
+.kdp-atur{grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr))}

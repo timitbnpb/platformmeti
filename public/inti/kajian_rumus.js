@@ -99,7 +99,7 @@ function pembiayaan(p) {
   const tahun = rentang(p), j = pada(tahun, p.tahun_target), nyata = tahun.map((_, i) => p.realisasi_usd_miliar_tahun * (1 + p.pertumbuhan_realisasi) ** i + (i ? p.dana_publik_tambahan_usd_miliar_tahun * (1 + p.daya_ungkit) : 0)), butuh = tahun.map(() => p.kebutuhan_usd_miliar_tahun);
   const s = (a) => jumlah(a.slice(1, j + 1)), lcoe = (b) => (p.capex_plts_usd_kw * anuitas(b, p.umur_proyek_tahun) + p.operasi_usd_kw_tahun) / p.produksi_kwh_per_kwp, k = nyata.findIndex((v) => v >= p.kebutuhan_usd_miliar_tahun);
   const kurang = s(butuh.map((v, i) => Math.max(0, v - nyata[i])));
-  return { tahun, utama: 'kurang', seri: { butuh, nyata },
+  return { tahun, utama: 'kurang', seri: { butuh, nyata: nyata.map((v, i) => Math.min(v, butuh[i])) }, // deret berhenti di kebutuhan: dana di atasnya tidak berarti
     hasil: { nyata: nyata[j], kurang, capai: k < 0 ? null : tahun[k], publik_perlu: kurang / Math.max(1, p.tahun_target - p.tahun_awal) / (1 + p.daya_ungkit), jetp_terserap: p.jetp_disetujui_usd_miliar / p.jetp_komitmen_usd_miliar, listrik_indonesia: lcoe(p.biaya_modal_indonesia), listrik_pembanding: lcoe(p.biaya_modal_pembanding), selisih_modal: lcoe(p.biaya_modal_indonesia) / lcoe(p.biaya_modal_pembanding) - 1, ruang_harga: p.harga_patokan_usd_kwh - lcoe(p.biaya_modal_indonesia) } };
 }
 

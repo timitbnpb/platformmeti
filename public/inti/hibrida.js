@@ -94,8 +94,9 @@ export function simulasi(p, c, cerdas) {
     o.deret.push({ beban: beban[i], surya: c.surya[i] * p.surya_kw, angin: c.angin[i] * p.angin_kw, diesel, isi: pakai ? isi / pakai : 0 });
   }
   const total = jumlah(beban);
+  const terlayani = total - o.padam; // porsi terbarukan hanya dari listrik yang benar-benar sampai; tanpa listrik terlayani tidak ada porsinya
   const kali = 365 / c.hari;
-  return { ...o, beban_kwh: total, porsi_terbarukan: 1 - o.diesel_kwh / total, porsi_terbuang: o.terbuang / Math.max(1e-9, jumlah(sumber)), porsi_padam: o.padam / total, liter_tahun: o.liter * kali, beban_tahun: total * kali };
+  return { ...o, beban_kwh: total, porsi_terbarukan: terlayani > 1e-6 * total ? Math.max(0, 1 - o.diesel_kwh / terlayani) : null, porsi_terbuang: o.terbuang / Math.max(1e-9, jumlah(sumber)), porsi_padam: o.padam / total, liter_tahun: o.liter * kali, beban_tahun: total * kali };
 }
 
 /** Biaya listrik per kWh (US$) dari modal tahunan, operasi, dan solar. */

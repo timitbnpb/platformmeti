@@ -9,6 +9,7 @@ export function pecahan(n, N) {
   const dasar = { n, N, persen: p * 100 };
   if (N < MIN_SAMPEL || n === 0 || n === N) return { ...dasar, a: n, b: N, persis: true };
   for (const b of PENYEBUT) {
+    if (b > N) break; // "44 dari 50 provinsi" padahal datanya 34: penyebut tidak boleh melebihi jumlah aslinya
     const a = Math.round(p * b);
     if (a === 0 || a === b) continue;
     const beda = Math.abs(a / b - p);

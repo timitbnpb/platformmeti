@@ -948,6 +948,47 @@ export function bangun(tanggal) {
     ['Provinsi lainnya bisa menjadi prioritas penjajakan keanggotaan.', 'The remaining provinces can be priorities for membership outreach.'],
     TEPAT(['semua provinsi', 'all provinces']));
 
+  // ---------- potensi, energi laut, belajar dari Uruguay ----------
+  const sd = baca('potensi/dunia').sumber_daya;
+  const anggapan = sd.flatMap((x) => x.klaim);
+  B('potensi-klaim-keliru', ['/potensi', '/pengetahuan'], 'sektor', ['potensi/dunia'], hitung(anggapan, (k) => k.nilai, (v) => v === "keliru"),
+    ['{p} anggapan umum tentang kekayaan energi dan mineral Indonesia yang diperiksa ternyata keliru.', '{p} common beliefs about Indonesia\'s energy and mineral wealth turned out to be wrong when checked.'],
+    ['Periksa ukuran dan tahunnya sebelum mengutip peringkat dunia, karena cadangan, produksi, dan kapasitas sering tertukar.', 'Check the measure and year before quoting a world rank, because reserves, output and capacity are often mixed up.'],
+    TEPAT(['anggapan yang dipilih penyusun lalu dicocokkan dengan sumber terbuka; bukan sampel acak', 'beliefs picked by the authors and checked against open sources; not a random sample']));
+  B('potensi-tiga-besar', ['/potensi', '/rantai-global'], 'sektor', ['potensi/dunia'], [sd.filter((x) => x.ukuran.some((u) => u.peringkat_dunia >= 1 && u.peringkat_dunia <= 3)).length, sd.length],
+    ['Indonesia masuk tiga besar dunia pada {p} sumber daya yang dibahas.', 'Indonesia ranks in the world top three for {p} resources covered.'],
+    ['Peringkat tinggi di bahan mentah belum berarti kuat di pabrik dan teknologinya.', 'A high rank in raw resources does not mean strength in manufacturing and technology.'],
+    TEPAT(['sumber daya di halaman potensi; peringkat bisa berupa cadangan, produksi, atau kapasitas terpasang', 'resources on the potential page; the rank may refer to reserves, output or installed capacity']));
+  const kini = (x) => x.nilai && Object.values(x.nilai);
+  const bijih = baca('potensi/lapisan').lapisan.find((x) => x.id === 'nikel_cadangan');
+  B('potensi-nikel-provinsi', ['/potensi', '/industri'], 'daerah', ['potensi/lapisan'], [kini(bijih).filter((v) => v != null).length, kini(bijih).length],
+    ['Hanya {p} provinsi yang punya cadangan nikel tercatat.', 'Only {p} provinces have recorded nickel reserves.'],
+    ['Manfaat dan dampak tambang nikel terpusat di sedikit daerah, sehingga pembagian hasil dan pemulihan lahan perlu perhatian khusus.', 'Benefits and harm from nickel mining fall on few regions, so revenue sharing and land restoration need close attention.'],
+    TEPAT(['semua provinsi; yang kosong tidak punya angka di neraca, belum tentu tidak punya bijih', 'all provinces; blanks have no figure in the balance sheet, not necessarily no ore']));
+  const laut = baca('energi_laut');
+  B('laut-dunia-berhenti', ['/energi-laut', '/risiko'], 'proyek', ['energi_laut'], hitung(laut.dunia, (x) => x.status, (v) => v === 'berhenti'),
+    ['{p} proyek energi laut dunia yang dibahas sudah berhenti.', '{p} ocean energy projects covered worldwide have stopped.'],
+    ['Alat di laut sering kalah oleh kerusakan dan habisnya dana, jadi proyek percontohan perlu dana perawatan sejak awal.', 'Devices at sea often lose to damage and to money running out, so pilots need maintenance funding from the start.'],
+    TEPAT(['proyek yang dipilih penyusun sebagai pelajaran; sebagian memang uji coba berjangka waktu', 'projects picked by the authors as lessons; some were time-limited trials by design']));
+  B('laut-indonesia-rencana', ['/energi-laut'], 'proyek', ['energi_laut'], hitung(laut.indonesia, (x) => x.status, (v) => v === 'rencana'),
+    ['{p} kegiatan energi laut di Indonesia yang tercatat masih berupa rencana, dan belum satu pun beroperasi komersial.', '{p} recorded ocean energy activities in Indonesia are still plans, and none operates commercially.'],
+    ['Pengumuman kerja sama belum sama dengan pembangkit; tanyakan kontrak listrik dan dananya.', 'A cooperation announcement is not a power plant; ask about the power contract and the funding.'],
+    TEPAT(['kegiatan energi ombak, arus, dan panas laut yang ditemukan di sumber terbuka', 'wave, current and ocean thermal activities found in open sources']));
+  const lok = laut.gelombang.lokasi;
+  B('laut-ombak-kuat', ['/energi-laut', '/cek-lokasi'], 'daerah', ['energi_laut'], hitung(lok, (x) => x.kw_per_m, (v) => v >= 15),
+    ['{p} titik pantai yang dihitung punya daya ombak sedikitnya 15 kW per meter.', '{p} coastal points modelled have at least 15 kW of wave power per metre.'],
+    ['Titik kuat umumnya menghadap Samudra Hindia; pengukuran di lapangan tetap wajib sebelum memilih tapak.', 'Strong points mostly face the Indian Ocean; field measurement is still essential before choosing a site.'],
+    ['Penyebut: titik yang dipilih penyusun. Nilainya hitungan model cuaca 2021-2025 pada kisi sekitar 50 km, bukan pengukuran pelampung.', 'Denominator: points picked by the authors. Values come from 2021-2025 weather model data on a grid of about 50 km, not buoy measurements.']);
+  const dk = baca('uruguay/dana-kerja');
+  B('uruguay-keahlian-tanpa-data', ['/jalan-uruguay', '/kerja'], 'pelaku', ['uruguay/dana-kerja'], [dk.keahlian.filter((x) => /^Belum ditemukan data jumlah/.test(x.tersedia_kini.id)).length, dk.keahlian.length],
+    ['Jumlah tenaga ahli yang tersedia sekarang belum ditemukan untuk {p} keahlian yang dibutuhkan transisi.', 'No current headcount was found for {p} skills the transition needs.'],
+    ['Tanpa data jumlah orang, target pelatihan hanya tebakan; pendataan keahlian perlu didahulukan.', 'Without headcounts, training targets are guesses; a skills survey should come first.'],
+    TEPAT(['keahlian yang dibahas di halaman belajar dari Uruguay', 'skills covered on the learning from Uruguay page']));
+  B('uruguay-dana-siap', ['/jalan-uruguay', '/investasi'], 'sektor', ['uruguay/dana-kerja'], hitung(dk.dana, (x) => x.kesiapan, (v) => v >= 3),
+    ['{p} sumber dana yang dibahas dinilai cukup siap dipakai (skor 3 dari 4).', '{p} funding sources covered are rated fairly ready to use (score 3 of 4).'],
+    ['Mulailah dari sumber yang siap sambil membenahi syarat pada sumber lainnya.', 'Start with the ready sources while fixing the conditions on the others.'],
+    ['Penyebut: sumber dana di halaman belajar dari Uruguay. Kesiapan adalah penilaian penyusun, bukan pernyataan pemberi dana.', 'Denominator: funding sources on the learning from Uruguay page. Readiness is the authors\' judgement, not a statement by the funders.']);
+
   butir.sort((a, b) => a.id.localeCompare(b.id, 'en'));
   return { lapis: 'publik', dibangun_pada: tanggal, butir, rasio };
 }

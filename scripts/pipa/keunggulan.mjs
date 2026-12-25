@@ -44,7 +44,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     fs.mkdirSync(TUJUAN, { recursive: true });
     const tulis = (n, o) => fs.writeFileSync(path.join(TUJUAN, n + '.json'), JSON.stringify(o) + '\n');
     tulis('dunia', gabung(DUNIA, 'sumber_daya')); if (isi.banding) tulis('banding', { ...kepala, ...isi.banding }); tulis('provinsi', prov);
-    tulis('lapisan', { ...kepala, lapisan: [...lapisanEnergi(baca(path.join(AKAR, 'public/data/peluang.json'))), ...(isi['tabel-provinsi']?.lapisan ?? [])], celah: isi['tabel-provinsi']?.celah ?? [], sumber: isi['tabel-provinsi']?.sumber ?? {} });
+    tulis('lapisan', { ...kepala, lapisan: [...lapisanEnergi(baca(path.join(AKAR, 'public/data/peluang.json'))), ...(isi['tabel-provinsi']?.lapisan ?? [])], cekungan: isi['tabel-provinsi']?.cekungan ?? [], celah: isi['tabel-provinsi']?.celah ?? [], sumber: isi['tabel-provinsi']?.sumber ?? {} });
     console.log(prov.provinsi.length, 'provinsi');
   }
 }

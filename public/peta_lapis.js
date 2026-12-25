@@ -3,11 +3,11 @@
    Koroplet: baca() memberi {peta: Map(kode provinsi -> {v, ...}), min, max, ramp, des, satuan}. Garis: baca() memberi fitur GeoJSON.
    Murni data + HTML; tidak menyentuh peta. Semua teks lewat kamus (pn2.*, pj.*). */
 import { kanonik } from "/inti/agregat_proyek.js";
-import { t, ada, angka } from "/i18n.js";
+import { t, ada, angka, bahasaData } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
-import { PROV, kodeProv } from "/inti/prov_singkat.js";
+import { PROV, kodeProv, praPemekaran } from "/inti/prov_singkat.js";
 
 export const N = (n, d = 0) => angka(n, { desimal: d });
 export const ST = ["beroperasi", "konstruksi", "izin", "rencana", "ditunda", "dibatalkan", "tidak-diketahui"];
@@ -236,6 +236,13 @@ const KORO = {
     },
     popup: popupKoro("pn2.l.keandalan", (x) => baris("pn2.sistem", esc(x.s.nama)) + baris("pn2.rm_akhir", `${esc(N(x.s.rm_persen[x.s.rm_persen.length - 1], 1))}%`) + baris("pn2.beban", `${esc(N(x.s.beban_puncak_neto_mw[0]))} MW`) + baris("pn2.ebt_dmn", `${esc(N(x.s.ebt_dmn_mw[0]))} MW`) + baris("pn2.simpan", x.s.penyimpanan_ruptl_mw != null && `${esc(N(x.s.penyimpanan_ruptl_mw))} MW`) + baris("pn2.tahun", x.s.tahun_awal)),
   },
+  /* Potensi Indonesia (E-49): satu lapisan, sumber dayanya dipilih di legenda. Provinsi tanpa angka tidak masuk peta nilai, jadi tampil "belum ada data", bukan nol. */
+  potensi: {
+    baca: (d) => potensiKoro(d, ""),
+    pilih: (k, id) => potensiKoro(k.d, id),
+    popup: (kode, k) => { const x = k.peta.get(kode); return kartu({ logo: lambang(kode), judul: esc(namaProv(kode) || kode), sub: esc([k.nama, k.tahun].filter(Boolean).join(", ")),
+      rows: baris("pn2.nilai", x ? `<b>${esc(fmtV(k, x.v))}</b>${praPemekaran(kode, k.tahun) ? ` <small>${esc(t("ptn.pra"))}</small>` : ""}` : `<span class="jm-bantu">${esc(t("ptn.tanpa"))}</span>`), links: taut("/potensi?prov=" + kode + "#peta", "ptn.t.potensi", "mahkota") + linkProv(kode) }); },
+  },
   generik_koroplet: {
     baca: (d, L) => {
       const a = Array.isArray(d) ? d : d.baris || d.provinsi || [];
@@ -246,6 +253,11 @@ const KORO = {
     popup: popupKoro("pn2.l.generik", () => ""),
   },
 };
+const namaLapis = (l) => (l.nama ? l.nama[bahasaData()] ?? l.nama.id : ada("ptn.sd." + l.id) ? t("ptn.sd." + l.id) : l.id);
+function potensiKoro(d, id) {
+  const l = d.lapisan.find((x) => x.id === id && Object.values(x.nilai || {}).some((v) => v != null)) || d.lapisan[0], isi = Object.entries(l?.nilai || {}).filter(([k, v]) => PROV[k] && v != null);
+  return koro(new Map(isi.map(([k, v]) => [k, { v }])), "hijau", isi.some(([, v]) => v % 1) ? 1 : 0, l?.satuan ? l.satuan[bahasaData()] ?? l.satuan.id : "", { d, sd: l?.id, nama: l ? namaLapis(l) : "", tahun: l?.tahun, pilihan: d.lapisan.filter((x) => Object.values(x.nilai || {}).some((v) => v != null)).map((x) => [x.id, namaLapis(x)]) }); /* lapisan tanpa angka provinsi bukan pilihan */
+}
 export const kosongKoro = (k) => !k.peta.size;
 
 export const ADAPTER = { titik: TITIK, garis: GARIS, poligon: POLIGON, koroplet: KORO };

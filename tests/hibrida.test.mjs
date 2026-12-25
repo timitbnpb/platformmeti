@@ -49,3 +49,9 @@ test('biaya listrik tanpa modal sama dengan biaya solar per kWh', () => {
   const q = { ...p, surya_kw: 0, angin_kw: 0, baterai_kwh: 0, porsi_kosong: 0 };
   dekat(biayaListrik(q, simulasi(q, cuaca({}), false), { surya: 1, angin: 1, baterai: 1, umur: 20, bunga: 0.08, solar_liter: 1 }).per_kwh, 0.28);
 });
+test('porsi terbarukan tidak pernah negatif, dan kosong bila tidak ada listrik yang terlayani', () => {
+  const mati = { ...p, surya_kw: 0, angin_kw: 0, baterai_kwh: 0, diesel_kw: 0 };
+  assert.equal(simulasi(mati, cuaca({}), false).porsi_terbarukan, null);
+  const isi = simulasi({ ...p, surya_kw: 0, angin_kw: 0, baterai_kwh: 2000, diesel_kw: 300, beban_harian_kwh: 3000 }, cuaca({}), true).porsi_terbarukan;
+  assert.ok(isi >= 0 && isi <= 1, String(isi));
+});
