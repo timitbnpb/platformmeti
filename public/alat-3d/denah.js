@@ -39,6 +39,7 @@ export function halamanDenah(isi, denah, alat) {
 <div class="alat-aksi" role="group" aria-label="${esc(t("alat3d.sudut"))}">${["miring", "atas", "depan", "samping"].map((s) => tombolHtml("pandang", s, "alat3d.sudut." + s)).join("")}</div>
 <div class="alat-aksi" role="group" aria-label="${esc(t("alat3d.cahaya"))}">${["siang", "senja"].map((s, i) => tombolHtml("terang", s, "alat3d.cahaya." + s, i === 0)).join("")}</div>
 ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.gerak", true)}</div>`}
+<label class="alat-urai"><span>${esc(t("alat3d.urai"))}</span><input type="range" id="urai" min="0" max="1" step="0.01" value="0"></label>
 <p class="alat-petunjuk">${esc(t("alat3d.petunjuk"))}</p>
 </div></section>
 <div class="alat-samping">
@@ -101,6 +102,7 @@ ${diam ? "" : `<div class="alat-aksi">${tombolHtml("aliran", "ya", "alat3d.d.ger
     } catch (e) { console.error(e); gagal(); }
   }
 
+  akar.addEventListener("input", (e) => { if (e.target.id === "urai") { e.stopPropagation(); adegan?.urai(+e.target.value); } });
   akar.addEventListener("click", (e) => {
     const b = e.target.closest("button");
     if (!b) return;

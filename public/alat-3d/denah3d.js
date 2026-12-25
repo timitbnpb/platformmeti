@@ -1,6 +1,7 @@
 /* Adegan denah hidup dari public/data/alat_denah.json: model alat dipakai ulang (mesh digabung per bahan per simpul),
    bentuk sederhana untuk yang belum punya model, dan pipa aliran dengan butir bergerak. Murni (bisa diuji di Node);
    dipasang lewat mesin3d.js. Skala skematik, bukan tata letak teknik. */
+import { uraiOtomatis } from "./urai.js";
 export const WARNA = { listrik: 0x8b4dff, panas: 0xe0402f, air: 0x2f7fe0, uap: 0xdce6ea, gas: 0xe8b510, bahan: 0x9a5b22 };
 
 /* bahan tambahan khusus denah, disimpan di objek bahan supaya ikut dibuang mesin3d */
@@ -200,6 +201,7 @@ export function susun(THREE, b, d, model, teks = (o) => o.id, { labelAlur = true
   const akar = new THREE.Group(), bagian = {};
   const posisi = { ...d.titik }; // [x, z, tinggi aliran]
 
+  const pecahan = []; // per simpul: { g, x } untuk urai
   d.simpul.forEach((x, i) => {
     const per = new Map(); // satu panggilan gambar per bahan per simpul
     const masuk = (geo, m) => (per.get(m) ?? per.set(m, []).get(m)).push(geo);
@@ -216,7 +218,9 @@ export function susun(THREE, b, d, model, teks = (o) => o.id, { labelAlur = true
       });
     } else for (const [geo, m] of bentuk(THREE, b, x.bentuk)) masuk(geo.scale(sk, sk, sk), m);
     const g = new THREE.Group();
-    for (const [m, daftar] of per) g.add(b.gabung(daftar, m));
+    const utuh = new THREE.Group();
+    for (const [m, daftar] of per) utuh.add(b.gabung(daftar, m));
+    g.add(utuh); pecahan.push({ g, x, utuh });
     const atas = new THREE.Box3().setFromObject(g).max.y;
     const nomor = label(THREE, String(i + 1), 0x0a5c47, 0.9);
     if (nomor) { const [nx, ny] = x.nomor ?? [0, atas + 0.7]; nomor.position.set(nx, ny, 0); g.add(nomor); }
@@ -271,5 +275,29 @@ export function susun(THREE, b, d, model, teks = (o) => o.id, { labelAlur = true
     }
   };
   gerak(0);
-  return { akar, bagian, urai: {}, gerak, rapat: 0.73, miring: [0.28, 0.8, 1] };
+  /* urai: tiap alat dibangun ulang per komponen, baru saat pertama diminta. Alat tanpa model dipisah per bahan (atap, dinding, tangki). */
+  const pecah = () => {
+    const semua = pecahan.filter(({ x }) => x.alat).map(({ g, x, utuh }) => {
+      const asli = model[x.alat](THREE, b), sk = x.skala ?? 1, [nx, nz, dx, dz] = x.n ?? [1, 1, 0, 0], urai = new THREE.Group(), kop = [];
+      asli.akar.updateMatrixWorld(true);
+      for (const [k, o] of Object.entries(asli.bagian)) {
+        const per = new Map(), h = new THREE.Group();
+        o.traverse((q) => {
+          if (!q.isMesh) return;
+          for (let u = 0; u < nx; u++) for (let v = 0; v < nz; v++) (per.get(q.material) ?? per.set(q.material, []).get(q.material)).push(q.geometry.clone().applyMatrix4(q.matrixWorld).scale(sk, sk, sk).translate((u - (nx - 1) / 2) * dx, 0, (v - (nz - 1) / 2) * dz));
+          q.geometry.dispose();
+        });
+        for (const [m, daftar] of per) h.add(b.gabung(daftar, m));
+        urai.add(h); kop.push([h, (asli.urai[k] ?? [0, 0, 0]).map((n) => n * sk)]);
+      }
+      g.add(urai);
+      return { utuh, urai, kop };
+    });
+    for (const { x, utuh } of pecahan) if (!x.alat) {
+      const { geser } = uraiOtomatis(THREE, Object.fromEntries(utuh.children.map((o, i) => { o.geometry.computeBoundingBox(); return [i, o.geometry.boundingBox.clone()]; })));
+      semua.push({ kop: utuh.children.map((o, i) => [o, geser[i] ?? [0, 0, 0]]) });
+    }
+    return (t) => { for (const s of semua) { if (s.utuh) { s.utuh.visible = !t; s.urai.visible = !!t; } for (const [h, v] of s.kop) h.position.set(...v).multiplyScalar(t); } };
+  };
+  return { akar, bagian, urai: {}, pecah, gerak, rapat: 0.73, miring: [0.28, 0.8, 1] };
 }

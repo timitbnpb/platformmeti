@@ -43,7 +43,7 @@ function satu() {
 <div class="alat-aksi" role="group" aria-label="${esc(t("alat3d.sudut"))}">${["miring", "depan", "samping", "belakang"].map((s) => tombolHtml(s, "alat3d.sudut.", "sudut")).join("")}</div>
 <div class="alat-aksi" role="group" aria-label="${esc(t("alat3d.cahaya"))}">${["siang", "senja"].map((s) => tombolHtml(s, "alat3d.cahaya.", "cahaya")).join("")}</div>
 ${f.id === "surya" || DIAM.matches ? "" : `<div class="alat-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="aliran" aria-pressed="true">${esc(t("alat3d.d.gerak"))}</button></div>`}
-${f.id === "surya" ? `<label class="alat-urai"><span>${esc(t("alat3d.urai"))}</span><input type="range" id="urai" min="0" max="1" step="0.01" value="0"></label>` : ""}
+<label class="alat-urai"><span>${esc(t("alat3d.urai"))}</span><input type="range" id="urai" min="0" max="1" step="0.01" value="0"></label>
 <p class="alat-petunjuk">${esc(t("alat3d.petunjuk"))}</p></div></section>`;
   const caraHtml = `<ol class="alat-cara">${j.langkah.map((l) => `<li><button type="button" data-sorot="${esc(l.sorot.join(" "))}" aria-pressed="false">${esc(tx(l.teks))}</button></li>`).join("")}</ol>`;
   const bagianHtml = `<ul class="jp-bagian">${j.bagian.map((b) => `<li><button type="button" data-sorot="${esc(b.k)}" aria-pressed="false">${esc(tx(b.nama))}</button></li>`).join("")}</ul>`;
