@@ -1,0 +1,18 @@
+{
+ "berkas": "jetp_cipp.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "jetp_35",
+   "isi": {
+    "pengembang": "PLN IP and ACWA Power"
+   },
+   "sumber": {
+    "pengembang": "https://jetp-id.org/portfolio-sub/project/saguling-floating-solar-pv-power-plant"
+   },
+   "ganti": [
+    "pengembang"
+   ]
+  }
+ ]
+}

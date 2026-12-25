@@ -25,7 +25,7 @@ export const PARAMETER = {
 export const ZONA = [
   { id: 'imip', nama: 'IMIP Morowali (Bahodopi)', kawasan_id: 'ki_morowali_dir', prov: 'Sulawesi Tengah', kode: '72', lat: -2.86, lng: 122.17, r: 40 },
   { id: 'morut', nama: 'Morowali Utara (GNI, IHIP)', kawasan_id: null, prov: 'Sulawesi Tengah', kode: '72', lat: -2.1, lng: 121.55, r: 50 },
-  { id: 'konawe', nama: 'Konawe Morosi (VDNI, OSS)', kawasan_id: 'ki_indonesiakonawe_dir', prov: 'Sulawesi Tenggara', kode: '74', lat: -3.86, lng: 122.45, r: 30 },
+  { id: 'konawe', nama: 'Konawe Morosi (VDNI, OSS)', kawasan_id: null, prov: 'Sulawesi Tenggara', kode: '74', lat: -3.86, lng: 122.45, r: 30 },
   { id: 'pomalaa', nama: 'Kolaka Pomalaa', kawasan_id: 'ki_indonesiapomalaaindustry_dir', prov: 'Sulawesi Tenggara', kode: '74', lat: -4.18, lng: 121.59, r: 25 },
   { id: 'iwip', nama: 'IWIP Weda Bay', kawasan_id: 'ki_indonesiawedabay_dir', prov: 'Maluku Utara', kode: '82', lat: 0.48, lng: 128.0, r: 30 },
   { id: 'obi', nama: 'Pulau Obi', kawasan_id: 'ki_pulauobi_dir', prov: 'Maluku Utara', kode: '82', lat: -1.55, lng: 127.42, r: 25 },

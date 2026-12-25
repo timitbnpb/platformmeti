@@ -1,0 +1,67 @@
+{
+ "berkas": "pendanaan_internasional.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pw_P180992",
+   "isi": {
+    "status": "berjalan-menurut-tanggal",
+    "tahun": 2025,
+    "tanggal_mulai": "2025-09-24",
+    "tanggal_selesai": "2032-04-29"
+   },
+   "sumber": {
+    "status": "https://search.worldbank.org/api/v3/projects?format=json&id=P180992&fl=*",
+    "tahun": "https://search.worldbank.org/api/v3/projects?format=json&id=P180992&fl=*",
+    "tanggal_mulai": "https://search.worldbank.org/api/v3/projects?format=json&id=P180992&fl=*",
+    "tanggal_selesai": "https://search.worldbank.org/api/v3/projects?format=json&id=P180992&fl=*"
+   },
+   "ganti": [
+    "status",
+    "tahun",
+    "tanggal_mulai",
+    "tanggal_selesai"
+   ]
+  },
+  {
+   "id": "pi_US_GOV_1_AID_OAA_TO_14_00006",
+   "isi": {
+    "nama": "Sector Reform and Utility Commercialization (SRUC), task order Deloitte Consulting di bawah Clean Energy IQC",
+    "tahun": 2014,
+    "tanggal_mulai": "2014-04-30"
+   },
+   "sumber": {
+    "nama": "https://www.usaspending.gov/award/CONT_AWD_AIDOAATO1400006_7200_AIDOAAI1300018_7200",
+    "tahun": "https://www.usaspending.gov/award/CONT_AWD_AIDOAATO1400006_7200_AIDOAAI1300018_7200",
+    "tanggal_mulai": "https://www.usaspending.gov/award/CONT_AWD_AIDOAATO1400006_7200_AIDOAAI1300018_7200"
+   },
+   "ganti": [
+    "nama",
+    "tahun",
+    "tanggal_mulai"
+   ]
+  },
+  {
+   "id": "pi_XM_DAC_701_8_202004819",
+   "isi": {
+    "tahun": 2023,
+    "tanggal_mulai": "2023-03-31"
+   },
+   "sumber": {
+    "tahun": "https://www.jica.go.jp/english/information/press/2023/20230406_10e.html",
+    "tanggal_mulai": "https://www.jica.go.jp/english/information/press/2023/20230406_10e.html"
+   },
+   "ganti": [
+    "tahun",
+    "tanggal_mulai"
+   ]
+  },
+  {
+   "id": "pi_XM_DAC_41317_FP190",
+   "buang": "Dana untuk air, sanitasi, dan laut di banyak negara, bukan energi terbarukan Indonesia.",
+   "sumber": {
+    "buang": "https://www.greenclimate.fund/project/FP190"
+   }
+  }
+ ]
+}

@@ -6,8 +6,8 @@
   "berita_sejak": "2026-07"
  },
  "ubin": {
-  "mw_baru": 312.1,
-  "proyek_cod": 12,
+  "mw_baru": 333.1,
+  "proyek_cod": 13,
   "regulasi": 34,
   "berita": 0
  },
@@ -27,11 +27,16 @@
    0
   ],
   "mw_baru": [
-   312.1,
+   333.1,
    198.5
   ]
  },
  "kapasitas_baru": [
+  {
+   "teknologi": "surya",
+   "mw": 92.5,
+   "proyek": 9
+  },
   {
    "teknologi": "panas-bumi",
    "mw": 85,
@@ -46,11 +51,6 @@
    "teknologi": "bayu",
    "mw": 72,
    "proyek": 1
-  },
-  {
-   "teknologi": "surya",
-   "mw": 71.5,
-   "proyek": 8
   }
  ],
  "regulasi": [
@@ -109,10 +109,10 @@
   "pengembang": {
    "jumlah_pengembang": 58,
    "atas": 10,
-   "porsi_atas_persen": 79.6,
-   "mw_bernama": 30590,
+   "porsi_atas_persen": 79.1,
+   "mw_bernama": 30697,
    "mw_semua": null,
-   "proyek_bernama": 138,
+   "proyek_bernama": 139,
    "proyek_ber_mw": 440,
    "baris": [
     {
@@ -120,14 +120,14 @@
      "nama": "PT Kayan Hydro Energy",
      "mw": 10375,
      "proyek": 6,
-     "porsi_persen": 33.9
+     "porsi_persen": 33.8
     },
     {
      "peringkat": 2,
      "nama": "PT PLN (Persero)",
-     "mw": 5200,
+     "mw": 5120,
      "proyek": 42,
-     "porsi_persen": 17
+     "porsi_persen": 16.7
     },
     {
      "peringkat": 3,
@@ -162,7 +162,7 @@
      "nama": "PT PLN Nusantara Power PT",
      "mw": 964,
      "proyek": 7,
-     "porsi_persen": 3.2
+     "porsi_persen": 3.1
     },
     {
      "peringkat": 8,
@@ -194,38 +194,38 @@
     },
     {
      "peringkat": 12,
+     "nama": "Star Energy Geothermal (Salak-Darajat) B.V.",
+     "mw": 365,
+     "proyek": 2,
+     "porsi_persen": 1.2
+    },
+    {
+     "peringkat": 13,
      "nama": "PT Kerinci Merangin Hydro",
      "mw": 350,
      "proyek": 1,
      "porsi_persen": 1.1
     },
     {
-     "peringkat": 13,
+     "peringkat": 14,
      "nama": "Sarulla Operations Ltd",
      "mw": 330,
      "proyek": 1,
      "porsi_persen": 1.1
     },
     {
-     "peringkat": 14,
+     "peringkat": 15,
      "nama": "PT Vale Indonesia Tbk",
      "mw": 305,
      "proyek": 2,
      "porsi_persen": 1
-    },
-    {
-     "peringkat": 15,
-     "nama": "PT. Poso Energi (IPP)",
-     "mw": 260,
-     "proyek": 1,
-     "porsi_persen": 0.8
     }
    ]
   },
   "pendana": {
    "jumlah_pendana": 33,
    "satu_saja": 3,
-   "jumlah_aktivitas": 235,
+   "jumlah_aktivitas": 234,
    "baris": [
     {
      "peringkat": 1,
@@ -248,8 +248,8 @@
     {
      "peringkat": 4,
      "nama": "Green Climate Fund",
-     "proyek": 12,
-     "nilai_usd": 10867477630
+     "proyek": 11,
+     "nilai_usd": 10015477630
     },
     {
      "peringkat": 5,

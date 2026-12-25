@@ -790,13 +790,8 @@
    "segmen_belum_terbukti": [],
    "tahun_berdiri": null,
    "kantor_pusat": null,
-   "situs": "https://www.bovietsolar.com/",
-   "logo": {
-    "url": "/img/logo/org/en_7ae7ce1fa9.png",
-    "sumber_url": "https://inoxsolar.us/wp-content/uploads/cropped-Inox-Solar-Americas-Icon_with-Clear-Background-180x180.png",
-    "tanggal_periksa": "2026-11-08",
-    "tingkat_bukti": "situs-sendiri"
-   },
+   "situs": null,
+   "logo": null,
    "kapasitas": [
     {
      "kutipan": "Siaran pers perusahaan: kapasitas tahunan sel dan modul 3,0 GW per Januari 2024; fasilitas di Vietnam dan Amerika Serikat (tidak dirinci per lokasi atau per segmen).",
@@ -7858,14 +7853,7 @@
     }
    ],
    "status_tier1": [],
-   "pabrik_indonesia": [
-    {
-     "kutipan": "In 2017 Sharp acquired a majority (56.7%) shareholding in Skytec UMC, which included the UMC Poland factory. === Factories === Poland : Sharp Manufacturing Poland Sp. z o.o., in Toruń, Poland (Europe) Indonesia : Sharp also has a refrigerator manufacturing facility in Karawang, Indonesia, established 2014.",
-     "sumber_url": "https://en.wikipedia.org/wiki/Sharp_Corporation",
-     "tanggal_periksa": "2026-11-08",
-     "tingkat_bukti": "via-pihak-ketiga"
-    }
-   ],
+   "pabrik_indonesia": [],
    "pabrik_asean": [
     {
      "kutipan": "Vestel will sell Sharp-branded white goods (except air conditioners), such as refrigerators and microwave ovens manufactured by Sharp in Thailand and China.",

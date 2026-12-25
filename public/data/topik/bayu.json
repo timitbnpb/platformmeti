@@ -3342,7 +3342,7 @@
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 597,
-     "status": "konstruksi",
+     "status": "rencana",
      "cod": null,
      "pemilik": "-",
      "id_organisasi": null,
@@ -3414,7 +3414,7 @@
      "mw": 100,
      "status": "rencana",
      "cod": 2029,
-     "pemilik": "IPP",
+     "pemilik": "PLN",
      "id_organisasi": null,
      "uo": null,
      "bukti": "resmi"

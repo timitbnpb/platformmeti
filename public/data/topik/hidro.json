@@ -876,8 +876,8 @@
       "en": "How many hydro projects are in the METI database?"
      },
      "j": {
-      "id": "182 proyek dengan total 23257 MW (rencana, konstruksi, dan beroperasi); 41 berstatus beroperasi.",
-      "en": "182 projects totalling 23257 MW (planned, under construction and operating); 41 are operating."
+      "id": "182 proyek dengan total 23265 MW (rencana, konstruksi, dan beroperasi); 41 berstatus beroperasi.",
+      "en": "182 projects totalling 23265 MW (planned, under construction and operating); 41 are operating."
      },
      "bab": 10
     },
@@ -1933,8 +1933,8 @@
      "kode": "32",
      "u": "/wilayah?prov=32",
      "proyek": 18,
-     "mw": 2883,
-     "operasi_mw": 1936,
+     "mw": 2891,
+     "operasi_mw": 1943,
      "terpasang_mw": 2285,
      "potensi_mw": 2861,
      "potensi2_mw": 647
@@ -2379,6 +2379,18 @@
      "mw": 0
     },
     {
+     "nama": "Perum Jasa Tirta II",
+     "id": "pm_2bf70x9366e",
+     "u": "/o/pm_2bf70x9366e",
+     "singkatan": "-",
+     "kategori": "BUMN",
+     "peran": "pengembang",
+     "relevansi": "teknologi",
+     "negara": "ID",
+     "proyek": 2,
+     "mw": 374
+    },
+    {
      "nama": "China Gezhouba Group",
      "id": "in_3b887e9870",
      "u": "/o/in_3b887e9870",
@@ -2413,18 +2425,6 @@
      "negara": "ID",
      "proyek": 1,
      "mw": 120
-    },
-    {
-     "nama": "PT Jasa Tirta II",
-     "id": "pm_2bf70x9366e",
-     "u": "/o/pm_2bf70x9366e",
-     "singkatan": "-",
-     "kategori": "BUMN",
-     "peran": "pengembang",
-     "relevansi": "teknologi",
-     "negara": "ID",
-     "proyek": 1,
-     "mw": 186
     },
     {
      "nama": "PT Binsar Natorang Energi",
@@ -2760,7 +2760,7 @@
      "relevansi": "pemilik proyek",
      "negara": "ID",
      "proyek": 93,
-     "mw": 2981
+     "mw": 2801
     },
     {
      "nama": "IGIS Asset Management",
@@ -3155,7 +3155,7 @@
      "kode": "65",
      "mw": 1375,
      "status": "konstruksi",
-     "cod": null,
+     "cod": 2030,
      "pemilik": "PT Kayan Hydro Energy",
      "id_organisasi": "p_cab3e74cce",
      "uo": "/o/p_cab3e74cce",
@@ -3443,6 +3443,20 @@
     },
     {
      "nama": "PLTA Jatiluhur",
+     "id": "pj_0081",
+     "u": "/p/pj_0081",
+     "prov": "Jawa Barat",
+     "kode": "32",
+     "mw": 187.5,
+     "status": "beroperasi",
+     "cod": null,
+     "pemilik": "Perum Jasa Tirta II",
+     "id_organisasi": "pm_2bf70x9366e",
+     "uo": "/o/pm_2bf70x9366e",
+     "bukti": "media"
+    },
+    {
+     "nama": "PLTA Jatiluhur",
      "id": "pj_0082",
      "u": "/p/pj_0082",
      "prov": "Jawa Barat",
@@ -3493,20 +3507,6 @@
      "status": "tidak tercatat",
      "cod": null,
      "pemilik": "PT. PLN",
-     "id_organisasi": "su_ed074ff5",
-     "uo": "/o/su_ed074ff5",
-     "bukti": "media"
-    },
-    {
-     "nama": "PLTA Jatiluhur",
-     "id": "pj_0081",
-     "u": "/p/pj_0081",
-     "prov": "Jawa Barat",
-     "kode": "32",
-     "mw": 180,
-     "status": "beroperasi",
-     "cod": null,
-     "pemilik": "PT PLN (Persero)",
      "id_organisasi": "su_ed074ff5",
      "uo": "/o/su_ed074ff5",
      "bukti": "media"

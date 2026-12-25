@@ -2229,7 +2229,7 @@
      "u": "/wilayah?prov=71",
      "proyek": 3,
      "mw": 43,
-     "operasi_mw": 22,
+     "operasi_mw": 43,
      "terpasang_mw": 23,
      "potensi_mw": 2113,
      "pvout": 1474,
@@ -2751,7 +2751,7 @@
      "mw": 0
     },
     {
-     "nama": "Nusantara Embesi Baru Energi",
+     "nama": "PT Nusantara Tembesi Baru Energi",
      "id": "pm_98da7xe7dc6",
      "u": "/o/pm_98da7xe7dc6",
      "singkatan": "-",
@@ -3588,7 +3588,7 @@
      "mw": 36,
      "status": "konstruksi",
      "cod": null,
-     "pemilik": "Nusantara Embesi Baru Energi",
+     "pemilik": "PT Nusantara Tembesi Baru Energi",
      "id_organisasi": "pm_98da7xe7dc6",
      "uo": "/o/pm_98da7xe7dc6",
      "bukti": "kajian"
@@ -3650,13 +3650,13 @@
      "bukti": "resmi"
     },
     {
-     "nama": "PLTS Silungkang",
+     "nama": "PLTS Likupang",
      "id": "pj_0387",
      "u": "/p/pj_0387",
      "prov": "Sulawesi Utara",
      "kode": "71",
      "mw": 21,
-     "status": "tidak tercatat",
+     "status": "beroperasi",
      "cod": null,
      "pemilik": "-",
      "id_organisasi": null,
@@ -4452,8 +4452,8 @@
      "en": "Indonesian module factory capacity of 24,863 MWp equals 3.5 percent of 2024 global shipments of 703 GW (EST; factory capacity is not shipments)."
     },
     {
-     "id": "Pendanaan: 12 skema dan proyek pendanaan bertag surya atau terhubung ke proyek surya di basis METI, dengan nilai tercatat USD 21.088 juta (nilai sebagian butir tidak diumumkan).",
-     "en": "Financing: 12 funding schemes and projects tagged solar or linked to solar projects in the METI base, with recorded value of USD 21,088 million (some items have undisclosed values)."
+     "id": "Pendanaan: 12 skema dan proyek pendanaan bertag surya atau terhubung ke proyek surya di basis METI, dengan nilai tercatat USD 21.093 juta (nilai sebagian butir tidak diumumkan).",
+     "en": "Financing: 12 funding schemes and projects tagged solar or linked to solar projects in the METI base, with recorded value of USD 21,093 million (some items have undisclosed values)."
     }
    ]
   },
@@ -5389,7 +5389,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=inverter&page=6"
     },
     {
-     "nama": "Soleilight (modul surya)",
+     "nama": "Soleilight (lampu tenaga surya)",
      "id": "in_tkdn_030",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5479,7 +5479,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "PLP (modul surya)",
+     "nama": "PLP (penyangga modul surya)",
      "id": "in_tkdn_047",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5489,7 +5489,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "pylar (modul surya)",
+     "nama": "pylar (rangka panel surya)",
      "id": "in_tkdn_049",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5509,7 +5509,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "Sankelux (modul surya)",
+     "nama": "Sankelux (penyangga panel surya atap)",
      "id": "in_tkdn_056",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5519,7 +5519,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "G Force Bell dan eSUN (modul surya)",
+     "nama": "G Force Bell dan eSUN (lampu tenaga surya)",
      "id": "in_tkdn_060",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5559,7 +5559,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=modul%20surya"
     },
     {
-     "nama": "Sungrow (modul surya)",
+     "nama": "Sungrow (pelampung panel surya)",
      "id": "in_tkdn_064",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -5619,7 +5619,7 @@
      "url": "https://tkdn.kemenperin.go.id/sertifikat?q=pembangkit%20listrik%20tenaga"
     },
     {
-     "nama": "UTOMO ERPO Floater (modul surya)",
+     "nama": "UTOMO ERPO Floater (pelampung panel surya)",
      "id": "in_tkdn_077",
      "jenis": "produk",
      "status": "dikomersialkan",
@@ -6481,6 +6481,16 @@
      "url": "https://jetp-id.org/portfolio-sub/index"
     },
     {
+     "nama": "Proyek Hijaunesia Staple Financing - Gajahmungkur 100 MW Floating Solar PV Project",
+     "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
+     "pemberi": "Asian Infrastructure Investment Bank",
+     "jenis": "proyek",
+     "status": "disetujui",
+     "nilai_usd": 26000000,
+     "iso2": "ID",
+     "url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html"
+    },
+    {
      "nama": "Proyek Hijaunesia Staple Financing - Banyuwangi 100 MW Solar PV Project",
      "id": "pd_aiib_proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project",
      "pemberi": "Asian Infrastructure Investment Bank",
@@ -6489,16 +6499,6 @@
      "nilai_usd": 21000000,
      "iso2": "ID",
      "url": "https://www.aiib.org/en/projects/details/2025/proposed/indonesia-proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project.html"
-    },
-    {
-     "nama": "Proyek Hijaunesia Staple Financing - Gajahmungkur 100 MW Floating Solar PV Project",
-     "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
-     "pemberi": "Asian Infrastructure Investment Bank",
-     "jenis": "proyek",
-     "status": "persiapan",
-     "nilai_usd": 21000000,
-     "iso2": "ID",
-     "url": "https://www.aiib.org/en/projects/details/2025/proposed/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html"
     },
     {
      "nama": "Proyek Hijaunesia Staple Financing - Pasuruan 100 MW Solar PV Project",
@@ -6716,6 +6716,20 @@
      "iso2": "ID"
     },
     {
+     "p": "Proyek Hijaunesia Staple Financing - Gajahmungkur 100 MW Floating Solar PV Project",
+     "o": {
+      "id": "Asian Infrastructure Investment Bank, status disetujui",
+      "en": "Asian Infrastructure Investment Bank, status disetujui"
+     },
+     "n": {
+      "id": "USD 26 juta (USD26 juta menurut AIIB (disetujui 16 November 2026, nonsovereign))",
+      "en": "USD 26 million (USD26 juta menurut AIIB (disetujui 16 November 2026, nonsovereign))"
+     },
+     "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
+     "url": "https://www.aiib.org/en/projects/details/2026/approved/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
+     "iso2": "ID"
+    },
+    {
      "p": "Proyek Hijaunesia Staple Financing - Banyuwangi 100 MW Solar PV Project",
      "o": {
       "id": "Asian Infrastructure Investment Bank, status persiapan",
@@ -6727,20 +6741,6 @@
      },
      "id": "pd_aiib_proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project",
      "url": "https://www.aiib.org/en/projects/details/2025/proposed/indonesia-proyek-hijaunesia-staple-financing-banyuwangi-100-mw-solar-pv-project.html",
-     "iso2": "ID"
-    },
-    {
-     "p": "Proyek Hijaunesia Staple Financing - Gajahmungkur 100 MW Floating Solar PV Project",
-     "o": {
-      "id": "Asian Infrastructure Investment Bank, status persiapan",
-      "en": "Asian Infrastructure Investment Bank, status persiapan"
-     },
-     "n": {
-      "id": "USD 21 juta (USD21 million menurut AIIB (diusulkan))",
-      "en": "USD 21 million (USD21 million menurut AIIB (diusulkan))"
-     },
-     "id": "pd_aiib_proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-",
-     "url": "https://www.aiib.org/en/projects/details/2025/proposed/indonesia-proyek-hijaunesia-staple-financing-gajahmungkur-100-mw-floating-solar-pv-project.html",
      "iso2": "ID"
     },
     {

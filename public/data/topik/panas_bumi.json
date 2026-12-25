@@ -2142,14 +2142,14 @@
      "operasi_mw": 85,
      "terpasang_mw": 89,
      "potensi_mw": 1648,
-     "nama": "Cubudak-Panti",
+     "nama": "Cubadak Panti",
      "jenis": "PSPE",
-     "pemegang": "-",
-     "status": "dilelang 2025 (PSPE)",
+     "pemegang": "PT Pertamina Geothermal Energy Tbk",
+     "status": "PSPE ditugaskan kepada PT Pertamina Geothermal Energy Tbk (SK Menteri ESDM 176.K/EK.04/MEM.E/2026)",
      "rencana_mw": 40,
      "bukti": "media",
      "url_sumber": "https://www.cnbcindonesia.com/news/20250917184934-4-667921/bahlil-lelang-10-wilayah-panas-bumi-ri-tahun-2025-ini-daftarnya",
-     "wkp": "Cubudak-Panti"
+     "wkp": "Cubadak Panti"
     },
     {
      "provinsi": "Riau",
@@ -2206,9 +2206,9 @@
      "provinsi": "Lampung",
      "kode": "18",
      "u": "/wilayah?prov=18",
-     "proyek": 5,
-     "mw": 433,
-     "operasi_mw": 118,
+     "proyek": 4,
+     "mw": 425,
+     "operasi_mw": 110,
      "terpasang_mw": 229,
      "potensi_mw": 1732,
      "nama": "Ulubelu",
@@ -2259,7 +2259,7 @@
      "u": "/wilayah?prov=32",
      "proyek": 17,
      "mw": 1570,
-     "operasi_mw": 1117,
+     "operasi_mw": 1132,
      "terpasang_mw": 1231,
      "potensi_mw": 4420,
      "nama": "Kamojang",
@@ -2355,9 +2355,9 @@
      "provinsi": "Nusa Tenggara Timur",
      "kode": "53",
      "u": "/wilayah?prov=53",
-     "proyek": 8,
-     "mw": 113,
-     "operasi_mw": 6,
+     "proyek": 9,
+     "mw": 121,
+     "operasi_mw": 14,
      "terpasang_mw": 24,
      "potensi_mw": 1195,
      "nama": "Ulumbu",
@@ -2538,14 +2538,14 @@
      "operasi_mw": 0,
      "terpasang_mw": 0,
      "potensi_mw": 706,
-     "nama": "Telaga Ranau",
+     "nama": "Telaga Ranu",
      "jenis": "WKP",
      "pemegang": "PT Ormat Geothermal Indonesia",
      "status": "pemenang ditetapkan 8 Januari 2026 (Kepmen 8.K/EK.04/MEM.E/2026)",
      "rencana_mw": 40,
      "bukti": "media",
      "url_sumber": "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera",
-     "wkp": "Telaga Ranau"
+     "wkp": "Telaga Ranu"
     },
     {
      "provinsi": "Papua",
@@ -2727,8 +2727,8 @@
      "peran": "pengembang, IPP",
      "relevansi": "teknologi",
      "negara": "ID",
-     "proyek": 5,
-     "mw": 206
+     "proyek": 6,
+     "mw": 798
     },
     {
      "nama": "PT Geo Dipa Energi (Persero)",
@@ -2935,7 +2935,7 @@
      "mw": 0
     },
     {
-     "nama": "PT Dizamatara Powerindo",
+     "nama": "PT Dizamatra Powerindo",
      "id": "pm_06e29x94a26",
      "u": "/o/pm_06e29x94a26",
      "singkatan": "-",
@@ -3544,9 +3544,9 @@
      "mw": 227,
      "status": "beroperasi",
      "cod": null,
-     "pemilik": "PT. Pertamina and Magma Nusantara Ltd. (IPP)",
-     "id_organisasi": null,
-     "uo": null,
+     "pemilik": "Star Energy Geothermal (Wayang Windu) Ltd.",
+     "id_organisasi": "p_7a803f3b71",
+     "uo": "/o/p_7a803f3b71",
      "bukti": "media"
     },
     {
@@ -3586,9 +3586,9 @@
      "mw": 200,
      "status": "beroperasi",
      "cod": null,
-     "pemilik": "PT. Pertamina, Chevron Geothermal Indonesia, Ltd (IPP)",
-     "id_organisasi": null,
-     "uo": null,
+     "pemilik": "Star Energy Geothermal (Salak-Darajat) B.V.",
+     "id_organisasi": "p_7a803f3b71",
+     "uo": "/o/p_7a803f3b71",
      "bukti": "media"
     },
     {
@@ -3642,9 +3642,9 @@
      "mw": 165,
      "status": "beroperasi",
      "cod": null,
-     "pemilik": "Chevron Geothermal Salak Ltd and Dayabumi Salak Pratama Ltd (IPP)",
-     "id_organisasi": null,
-     "uo": null,
+     "pemilik": "Star Energy Geothermal (Salak-Darajat) B.V.",
+     "id_organisasi": "p_7a803f3b71",
+     "uo": "/o/p_7a803f3b71",
      "bukti": "media"
     },
     {
@@ -4376,13 +4376,13 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTP Small Scale Binary",
+     "nama": "PLTP Salak Binary",
      "id": "pj_0237",
      "u": "/p/pj_0237",
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 15,
-     "status": "konstruksi",
+     "status": "beroperasi",
      "cod": 2025,
      "pemilik": "IPP",
      "id_organisasi": null,
@@ -4398,7 +4398,7 @@
      "mw": 11.3,
      "status": "beroperasi",
      "cod": null,
-     "pemilik": "PT. Dizamatara Powerindo (IPP)",
+     "pemilik": "PT Dizamatra Powerindo",
      "id_organisasi": "pm_06e29x94a26",
      "uo": "/o/pm_06e29x94a26",
      "bukti": "media"
@@ -4474,11 +4474,11 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTP Ulumbo",
+     "nama": "PLTP Ulumbu",
      "id": "gem_geothermal_L100000700215",
      "u": "/p/gem_geothermal_L100000700215",
-     "prov": "Lampung",
-     "kode": "18",
+     "prov": "Nusa Tenggara Timur",
+     "kode": "53",
      "mw": 8,
      "status": "beroperasi",
      "cod": null,
@@ -4502,7 +4502,7 @@
      "bukti": "kajian"
     },
     {
-     "nama": "PLTP Jaboi (FTP2) Sinabang",
+     "nama": "PLTP Jaboi (FTP2)",
      "id": "pj_0221",
      "u": "/p/pj_0221",
      "prov": "Aceh",

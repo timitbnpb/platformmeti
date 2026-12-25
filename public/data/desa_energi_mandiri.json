@@ -54,7 +54,7 @@
    "kapasitas_kw": null,
    "tahun_bangun": 2018,
    "status": "rusak",
-   "tahun_henti": 2020,
+   "tahun_henti": 2022,
    "penyebab": [
     "komponen",
     "beban",
@@ -73,7 +73,10 @@
     "tanggal": "2023-08-13",
     "url": "https://mongabay.co.id/2023/08/13/tidak-hanya-terpasang-plts-di-halmahera-selatan-perlu-dirawat-agar-tidak-rusak/"
    },
-   "tingkat_bukti": "berita"
+   "tingkat_bukti": "berita",
+   "sumber_isian": {
+    "tahun_henti": "https://kabarpulau.co.id/2023/08/14/nasib-miris-plts-di-halmahera-selatan/"
+   }
   },
   {
    "id": "de-siko",

@@ -1,0 +1,26 @@
+{
+ "berkas": "global/pemasok_surya.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_7808eea1c7",
+   "sumber": {
+    "pabrik_indonesia": "https://en.wikipedia.org/wiki/Sharp_Corporation"
+   },
+   "hapus": [
+    "pabrik_indonesia"
+   ]
+  },
+  {
+   "id": "en_7ae7ce1fa9",
+   "sumber": {
+    "situs": "https://inoxsolar.us/company/inoxsolar",
+    "logo": "https://inoxsolar.us/company/inoxsolar"
+   },
+   "hapus": [
+    "situs",
+    "logo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "berkas": "proyek_terpadu.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pj_0229",
+   "isi": {
+    "pemilik": {
+     "nama": "Star Energy Geothermal (Salak-Darajat) B.V.",
+     "org_id": "p_7a803f3b71",
+     "logo": "/img/logo/org/p_7a803f3b71.png",
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.liputan6.com/bisnis/read/5169833/barito-pacific-tambah-kepemilikan-3-aset-geothermal"
+   },
+   "ganti": [
+    "pemilik"
+   ]
+  },
+  {
+   "id": "pj_0231",
+   "isi": {
+    "pemilik": {
+     "nama": "Star Energy Geothermal (Salak-Darajat) B.V.",
+     "org_id": "p_7a803f3b71",
+     "logo": "/img/logo/org/p_7a803f3b71.png",
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.liputan6.com/bisnis/read/5169833/barito-pacific-tambah-kepemilikan-3-aset-geothermal"
+   },
+   "ganti": [
+    "pemilik"
+   ]
+  },
+  {
+   "id": "pj_0241",
+   "isi": {
+    "pemilik": {
+     "nama": "Star Energy Geothermal (Wayang Windu) Ltd.",
+     "org_id": "p_7a803f3b71",
+     "logo": "/img/logo/org/p_7a803f3b71.png",
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://www.liputan6.com/bisnis/read/5169833/barito-pacific-tambah-kepemilikan-3-aset-geothermal"
+   },
+   "ganti": [
+    "pemilik"
+   ]
+  },
+  {
+   "id": "pj_0273",
+   "isi": {
+    "pemilik": {
+     "nama": "PT Dizamatra Powerindo",
+     "org_id": "pm_06e29x94a26",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://db.thinkgeoenergy.com/plants/3188"
+   },
+   "ganti": [
+    "pemilik"
+   ]
+  },
+  {
+   "id": "pj_0081",
+   "isi": {
+    "pemilik": {
+     "nama": "Perum Jasa Tirta II",
+     "org_id": "pm_2bf70x9366e",
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://ekonomi.republika.co.id/berita/tnelud490/pjt-ii-siapkan-pengembangan-plts-terapung-di-2-waduk-ini-daftarnya"
+   },
+   "ganti": [
+    "pemilik"
+   ]
+  },
+  {
+   "id": "pj_0387",
+   "isi": {
+    "pemilik": {
+     "nama": "Vena Energy",
+     "org_id": null,
+     "logo": null,
+     "lainnya": 0
+    }
+   },
+   "sumber": {
+    "pemilik": "https://esdm.go.id/en/media-center/news-archives/menengok-ladang-panel-surya-terbesar-di-indonesia"
+   },
+   "ganti": [
+    "pemilik"
+   ]
+  },
+  {
+   "id": "gem_hydropower_L100000602132",
+   "sumber": {
+    "cod_terbaru": "https://www.dunia-energi.com/kayan-hydropower-akan-kebut-proyek-plta-mentarang-pertengahan-2025/",
+    "cod_jenis": "https://www.dunia-energi.com/kayan-hydropower-akan-kebut-proyek-plta-mentarang-pertengahan-2025/"
+   },
+   "hapus": [
+    "cod_terbaru",
+    "cod_jenis"
+   ]
+  },
+  {
+   "id": "gem-geothermal-L100000700200",
+   "sumber": {
+    "cod_terbaru": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=697",
+    "cod_jenis": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=697"
+   },
+   "hapus": [
+    "cod_terbaru",
+    "cod_jenis"
+   ]
+  },
+  {
+   "id": "gem-hydropower-L100000602143",
+   "sumber": {
+    "cod_terbaru": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=266",
+    "cod_jenis": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=266"
+   },
+   "hapus": [
+    "cod_terbaru",
+    "cod_jenis"
+   ]
+  },
+  {
+   "id": "pj_0003",
+   "isi": {
+    "pemilik_jenis": "pln"
+   },
+   "sumber": {
+    "pemilik_jenis": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf#page=831"
+   },
+   "ganti": [
+    "pemilik_jenis"
+   ]
+  }
+ ]
+}

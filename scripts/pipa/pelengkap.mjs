@@ -23,7 +23,9 @@ export function pasang(data, pelengkap) {
   let terpasang = 0;
   for (const b of pelengkap.baris) {
     const r = peta.get(b.id);
-    if (!r) { hilang.push(b.id); continue; }
+    if (!r) { if (!b.buang) hilang.push(b.id); continue; }
+    // "hapus": kolom yang isinya terbukti keliru dan belum ada penggantinya; bukti ada di sumber
+    for (const k of b.hapus || []) if (URL_SAH.test(b.sumber?.[k] || "") && !kosong(r[k])) { r[k] = Array.isArray(r[k]) ? [] : null; terpasang++; }
     for (const [k, v] of Object.entries(b.isi || {})) {
       if (kosong(v) || !URL_SAH.test(b.sumber?.[k] || "")) continue;
       if (!kosong(r[k]) && !(b.ganti || []).includes(k)) continue;
@@ -31,16 +33,48 @@ export function pasang(data, pelengkap) {
       r[k] = v;
       if (k === "ringkasan") delete r.ringkasan_otomatis;   // ringkasan bersumber tidak dibangun ulang oleh orang_bersih.mjs
       if (k === "pemrakarsa" && r.pemrakarsa_dirahasiakan) r.pemrakarsa_dirahasiakan = false;
-      r.sumber_isian = { ...r.sumber_isian, [k]: b.sumber[k] };
+      if (!pelengkap.tanpa_jejak && !k.endsWith("_id")) r.sumber_isian = { ...r.sumber_isian, [k]: b.sumber[k] };   // tanpa_jejak: barisnya sudah membawa tautan sumber (DOI)
       terpasang++;
     }
   }
   return { terpasang, hilang };
 }
 
+/** "buang": baris yang terbukti bukan data di cakupan berkas ini; wajib bersumber. Mengembalikan jumlah baris yang keluar. */
+export function buangBaris(akar, pelengkap) {
+  const ids = new Set(pelengkap.baris.filter((b) => b.buang && URL_SAH.test(b.sumber?.buang || "")).map((b) => b.id));
+  let n = 0;
+  // barisnya sendiri dan rujukan ke barisnya
+  const jalan = (x) => { for (const v of Object.values(x)) { if (Array.isArray(v)) for (let i = v.length - 1; i >= 0; i--) if (ids.has(v[i]?.id) || ids.has(v[i]?.organisasi_id) && Object.keys(v[i]).length <= 2 || ids.has(v[i])) { v.splice(i, 1); n++; } if (v && typeof v === "object") jalan(v); } };
+  if (ids.size) { jalan({ akar }); const [k, larik] = Object.entries(akar).find(([k, v]) => ["baris", "inovasi", "pendanaan"].includes(k) && Array.isArray(v)) || []; if (n && k) akar.jumlah = larik.length; }
+  return n;
+}
+
 /** Semua berkas pelengkap untuk satu berkas data; dipakai pembangun yang menulis ulang berkasnya (proyek_terpadu.mjs). */
 export const bacaPelengkap = (berkas) => fs.readdirSync(path.join(AKAR, "data/pelengkap")).filter((x) => x.endsWith(".json")).sort()
   .map((f) => JSON.parse(fs.readFileSync(path.join(AKAR, "data/pelengkap", f), "utf8"))).filter((p) => p.berkas === berkas);
+
+const intiNama = (s) => String(s).replace(/\(.*?\)/g, "").toLowerCase().replace(/[^a-z0-9]+/g, " ").split(" ")
+  .filter((k) => k && !/^(pt|tbk|persero|ltd|co|inc|limited|corporation|corp)$/.test(k)).join(" ");
+const TAUT = [["pendanaan_internasional.json", "baris", "pemberi", "pemberi_org_id"], ["global/pembiayaan_luar.json", "baris", "pemberi", "pemberi_org_id"],
+  ["global/pembiayaan_luar.json", "baris", "penerima", "penerima_org_id"], ["karbon_registri.json", "baris", "pengembang", "organisasi_id"],
+  ["kawasan_industri.json", "baris", "pengelola", "pengelola_org_id"], ["korporat.json", "perusahaan", "nama", "organisasi_id"],
+  ["wkp.json", "baris", "pemegang", "organisasi_id"]];
+
+/** Sambungkan baris ke profil lembaga bila namanya sama persis (tanpa bentuk badan usaha) dan hanya satu lembaga yang cocok. */
+export function tautkan(baris, organisasi, kolomNama, kolomId) {
+  const peta = new Map();
+  for (const o of organisasi) for (const x of [o.nama, ...(o.nama_lain || [])]) { const k = intiNama(x); if (k.length > 5) peta.set(k, peta.has(k) && peta.get(k) !== o.id ? null : o.id); }
+  let n = 0;
+  for (const r of baris) if (kosong(r[kolomId]) && typeof r[kolomNama] === "string") { const id = peta.get(intiNama(r[kolomNama])); if (id) { r[kolomId] = id; n++; } }
+  return n;
+}
+
+/** Tulis balik dengan lekukan yang sama seperti aslinya supaya selisih git kecil. */
+function tulis(jalur, asli, data) {
+  const spasi = /^[\[{]\n(\s+)/.exec(asli)?.[1]?.length || 0;
+  fs.writeFileSync(jalur, JSON.stringify(data, null, spasi) + (asli.endsWith("\n") ? "\n" : ""));
+}
 
 function utama(cek) {
   const dir = path.join(AKAR, "data/pelengkap"), per = new Map();
@@ -51,10 +85,15 @@ function utama(cek) {
   for (const [berkas, daftar] of per) {
     const jalur = path.join(AKAR, "public/data", berkas), asli = fs.readFileSync(jalur, "utf8"), data = JSON.parse(asli);
     let n = 0;
-    for (const [f, p] of daftar) { const h = pasang(data, p); n += h.terpasang; if (h.hilang.length) console.warn(`${f}: ${h.hilang.length} id tidak ada di ${berkas}`); }
-    const spasi = /^[\[{]\n(\s+)/.exec(asli)?.[1]?.length || 0;
-    if (n && !cek) fs.writeFileSync(jalur, JSON.stringify(data, null, spasi) + (asli.endsWith("\n") ? "\n" : ""));
+    for (const [f, p] of daftar) { const h = pasang(data, p); n += h.terpasang + buangBaris(data, p); if (h.hilang.length) console.warn(`${f}: ${h.hilang.length} id tidak ada di ${berkas}`); }
+    if (n && !cek) tulis(jalur, asli, data);
     console.log(`${berkas}: ${n} kolom ${cek ? "siap dipasang" : "terpasang"}`);
+  }
+  const org = JSON.parse(fs.readFileSync(path.join(AKAR, "public/data/organisasi.json"), "utf8")).baris;
+  for (const [berkas, larik, nama, id] of TAUT) {
+    const jalur = path.join(AKAR, "public/data", berkas), asli = fs.readFileSync(jalur, "utf8"), data = JSON.parse(asli), n = tautkan(data[larik], org, nama, id);
+    if (n && !cek) tulis(jalur, asli, data);
+    if (n) console.log(`${berkas}: ${n} ${id} ${cek ? "siap disambung" : "tersambung"}`);
   }
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) utama(process.argv.includes("--cek"));

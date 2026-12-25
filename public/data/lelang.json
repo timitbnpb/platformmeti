@@ -210,6 +210,22 @@
   },
   {
    "tanggal_ambil": "2026-12-25",
+   "id": "s-petro-cubadak",
+   "judul": "PGE wins Cubadak Panti geothermal PSPE mandate in West Sumatra",
+   "penerbit": "Petromindo",
+   "url": "https://www.petromindo.com/news/article/pge-wins-cubadak-panti-geothermal-pspe-mandate-in-west-sumatra",
+   "terbit": null
+  },
+  {
+   "tanggal_ambil": "2026-12-25",
+   "id": "s-rmol-sulsel",
+   "judul": "PLN teken PPA dua proyek PLTB berkapasitas 130 MW di Sulsel",
+   "penerbit": "RMOL",
+   "url": "https://rmol.id/read/2026/12/06/730873/pln-teken-ppa-dua-proyek-pltb-berkapasitas-130-mw-di-sulsel",
+   "terbit": "2026-12-06"
+  },
+  {
+   "tanggal_ambil": "2026-12-25",
    "id": "s-rmol-ranau",
    "judul": "Mangkrak sejak 2011, proyek panas bumi Danau Ranau kembali dilelang",
    "penerbit": "RMOL",
@@ -220,7 +236,7 @@
  "putaran": [
   {
    "id": "lel_tdw_wkp_telaga_ranau",
-   "nama": "Lelang WKP panas bumi Telaga Ranau (Telaga Ranu)",
+   "nama": "Lelang WKP panas bumi Telaga Ranu",
    "kategori": "pemerintah",
    "penyelenggara": {
     "nama": "Kementerian ESDM",
@@ -271,6 +287,60 @@
    "tingkat_bukti": "media",
    "catatan": "CNBC menulis 40 MW; Kontan menulis potensi setara sekitar 85 MW.",
    "tanggal": "2026-01-08"
+  },
+  {
+   "id": "lel_tdw_pspe_cubudak_panti",
+   "nama": "Lelang PSPE panas bumi Cubadak Panti",
+   "kategori": "pemerintah",
+   "penyelenggara": {
+    "nama": "Kementerian ESDM",
+    "org_id": null
+   },
+   "teknologi": "panas-bumi",
+   "kapasitas_mw": 40,
+   "kapasitas_satuan": "MW",
+   "lokasi": {
+    "teks": "Sumatera Barat",
+    "kode_bps": [
+     "13"
+    ]
+   },
+   "skema": "lelang_pemerintah",
+   "tahap": "pemenang",
+   "tahun": 2025,
+   "riwayat": [
+    {
+     "tahap": "pengumuman",
+     "tanggal": "2025-09-17",
+     "presisi": "hari",
+     "catatan": "Masuk daftar lelang panas bumi 2025.",
+     "sumber_id": "s-cnbc-lelang-2025"
+    },
+    {
+     "tahap": "pemenang",
+     "tanggal": "2026-01",
+     "presisi": "bulan",
+     "catatan": "PT Pertamina Geothermal Energy Tbk diumumkan sebagai calon pelaksana PSPE.",
+     "sumber_id": "s-petro-cubadak"
+    }
+   ],
+   "peserta_jumlah": null,
+   "peserta": [],
+   "pemenang": [
+    {
+     "nama": "PT Pertamina Geothermal Energy Tbk",
+     "org_id": "p_dda1e51dae"
+    }
+   ],
+   "harga": null,
+   "investasi_usd_juta": null,
+   "proyek_id": [],
+   "program_id": [],
+   "regulasi_id": [],
+   "sumber_id": "s-petro-cubadak",
+   "tingkat_bukti": "media",
+   "catatan": "PSPE adalah penugasan survei pendahuluan dan eksplorasi, belum izin panas bumi.",
+   "tanggal": "2026-01"
   },
   {
    "id": "lel_tdw_wkp_danau_ranau",
@@ -589,8 +659,12 @@
    "kapasitas_mw": 500,
    "kapasitas_satuan": "MW",
    "lokasi": {
-    "teks": "Lima lokasi (tidak disebut)",
-    "kode_bps": []
+    "teks": "Banyuwangi, Pasuruan, Gajah Mungkur, Kedung Ombo, dan Jatigede",
+    "kode_bps": [
+     "32",
+     "33",
+     "35"
+    ]
    },
    "skema": "kerja_sama_anak_usaha",
    "tahap": "penawaran",
@@ -616,7 +690,7 @@
    "regulasi_id": [],
    "sumber_id": "s-dunia-hijaunesia",
    "tingkat_bukti": "media",
-   "catatan": "Hasil akhir paket ini tidak ditemukan pada sumber terbuka yang dibaca.",
+   "catatan": "Lima lokasi masing-masing 100 MW, tiga di antaranya terapung. Hasil akhir paket ini tidak ditemukan pada sumber terbuka yang dibaca.",
    "tanggal": "2024-04-06"
   },
   {
@@ -1268,7 +1342,7 @@
   },
   {
    "id": "lel_pltb_sulbagsel_2025",
-   "nama": "PLTB Sulawesi Bagian Selatan, dua paket 60 MW dan 70 MW (rencana)",
+   "nama": "PLTB Sulawesi Bagian Selatan, dua paket 60 MW dan 70 MW",
    "kategori": "pln",
    "penyelenggara": {
     "nama": "PLN",
@@ -1278,13 +1352,13 @@
    "kapasitas_mw": 130,
    "kapasitas_satuan": "MW",
    "lokasi": {
-    "teks": "Sulawesi Selatan",
+    "teks": "Jeneponto, Sulawesi Selatan",
     "kode_bps": [
      "73"
     ]
    },
    "skema": "tidak_dinyatakan",
-   "tahap": "rencana",
+   "tahap": "ppa",
    "tahun": 2025,
    "riwayat": [
     {
@@ -1293,11 +1367,27 @@
      "presisi": "hari",
      "catatan": "Bisnis.com: PLN akan segera melelang dua PLTB (60 MW dan 70 MW), dekat PLTB Sidrap I dan II milik BREN.",
      "sumber_id": "s-bisnis-bren"
+    },
+    {
+     "tahap": "ppa",
+     "tanggal": "2026-12-06",
+     "presisi": "hari",
+     "catatan": "Perjanjian jual beli listrik dua proyek diteken; tanggal mengikuti pemberitaan.",
+     "sumber_id": "s-rmol-sulsel"
     }
    ],
    "peserta_jumlah": null,
    "peserta": [],
-   "pemenang": [],
+   "pemenang": [
+    {
+     "nama": "PT Nusantara Bayu Jeneponto (Vena Energy dan PLN Nusantara Renewables), 70 MW",
+     "org_id": null
+    },
+    {
+     "nama": "PT Indonesia Bayu Jeneponto (Vena Energy dan PLN Indonesia Power Renewables), 60 MW",
+     "org_id": null
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": null,
    "proyek_id": [],
@@ -1313,10 +1403,10 @@
      "mw": 70
     }
    ],
-   "sumber_id": "s-bisnis-bren",
+   "sumber_id": "s-rmol-sulsel",
    "tingkat_bukti": "media",
-   "catatan": "Halaman sumber tidak dapat dibaca langsung; fakta diambil dari ringkasan hasil pencarian. Peluncuran tender resmi tidak terkonfirmasi.",
-   "tanggal": "2025-02-21"
+   "catatan": "Dua proyek di Jeneponto dikembangkan bersama Vena Energy. Proses lelang resmi tidak terkonfirmasi.",
+   "tanggal": "2026-12-06"
   },
   {
    "id": "lel_plts7_pemerintah_2026",
@@ -1455,48 +1545,6 @@
     "teks": "Jawa Barat",
     "kode_bps": [
      "32"
-    ]
-   },
-   "skema": "lelang_pemerintah",
-   "tahap": "pengumuman",
-   "tahun": 2025,
-   "riwayat": [
-    {
-     "tahap": "pengumuman",
-     "tanggal": "2025-09-17",
-     "presisi": "hari",
-     "catatan": "Lelang wilayah panas bumi oleh Kementerian ESDM; pemenang belum ditemukan.",
-     "sumber_id": "s-cnbc-lelang-2025"
-    }
-   ],
-   "peserta_jumlah": null,
-   "peserta": [],
-   "pemenang": [],
-   "harga": null,
-   "investasi_usd_juta": null,
-   "proyek_id": [],
-   "program_id": [],
-   "regulasi_id": [],
-   "sumber_id": "s-cnbc-lelang-2025",
-   "tingkat_bukti": "media",
-   "catatan": "Berasal dari data lelang WKP/PSPE 2025.",
-   "tanggal": "2025-09-17"
-  },
-  {
-   "id": "lel_tdw_pspe_cubudak_panti",
-   "nama": "Lelang PSPE panas bumi Cubudak-Panti",
-   "kategori": "pemerintah",
-   "penyelenggara": {
-    "nama": "Kementerian ESDM",
-    "org_id": null
-   },
-   "teknologi": "panas-bumi",
-   "kapasitas_mw": 40,
-   "kapasitas_satuan": "MW",
-   "lokasi": {
-    "teks": "Sumatera Barat",
-    "kode_bps": [
-     "13"
     ]
    },
    "skema": "lelang_pemerintah",

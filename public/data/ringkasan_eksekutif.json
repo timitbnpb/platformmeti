@@ -34,12 +34,12 @@
   {
    "kode": "investasi",
    "ikon": "kartu",
-   "nilai": 30.2,
+   "nilai": 30,
    "satuan": "USD miliar",
    "tahun": 2026,
    "tingkat": "campuran",
    "sumber": {
-    "judul": "Pendanaan tercatat di Direktori METI (349 skema, nilai per pemberi)",
+    "judul": "Pendanaan tercatat di Direktori METI (347 skema, nilai per pemberi)",
     "penerbit": "Direktori METI",
     "url": "/pendanaan",
     "tingkat_bukti": "campuran"
@@ -54,7 +54,7 @@
    "tingkat": "campuran",
    "tambahan": {
     "terlambat": 39,
-    "dasar": 238
+    "dasar": 239
    },
    "sumber": {
     "judul": "Proyek terlacak (548); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
@@ -188,7 +188,7 @@
    "ikon": "peringatan",
    "angka": {
     "lambat": 39,
-    "dari": 238,
+    "dari": 239,
     "persen": 16,
     "tahun": 2026
    }

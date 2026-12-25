@@ -493,7 +493,6 @@
    "wkp25_cisurupan_kertasari",
    "wkp25_tuang",
    "pj_0259",
-   "gem_geothermal_L100001063273",
    "pj_0237",
    "pj_0273",
    "pj_0252",
@@ -1251,9 +1250,12 @@
     "IPP"
    ],
    "proyek_ids": [
+    "pj_0241",
+    "pj_0229",
+    "pj_0231",
     "pj_0239",
     "pj_0240",
-    "gem_geothermal_L100001063273"
+    "pj_0237"
    ],
    "wkp_ids": [],
    "fakta": [
