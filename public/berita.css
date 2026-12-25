@@ -305,6 +305,7 @@ button.brt-an-k:focus-visible,.brt-an-dlg button:focus-visible{outline:2px solid
 #bagian #ex-sorotan>.jm-ex-hd,#bagian #ex-surya>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/surya-cirata.webp)}
 #bagian #ex-panas>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/panas-bumi-sibayak-800.webp)}
 #bagian #ex-bio>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/bioenergi-sawit-800.webp)}
+@media (max-width:639px){#bagian #ex-bio>.jm-ex-hd{background-image:linear-gradient(90deg,rgb(7 22 33/.88),rgb(7 22 33/.6) 55%,rgb(7 22 33/.78)),url(/img/beranda/bioenergi-sawit-480.webp)}}
 .brt-semua{display:inline-flex;align-items:center;gap:8px;min-height:36px;padding:0 10px 0 16px}
 .brt-semua .jm-ik{flex:none}
 .brt-semua-n{display:inline-block;padding:2px 8px;border-radius:var(--r-pil);background:var(--soft-hijau);color:var(--accent);font:600 var(--t-kecil)/1.3 var(--font);font-variant-numeric:tabular-nums}
