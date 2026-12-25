@@ -1,7 +1,7 @@
 // Papan RUED dibanding realisasi per provinsi -> public/data/rued_capaian.json.
 // Pakai: node scripts/pipa/rued_capaian.mjs [--tanggal=YYYY-MM-DD]
 // Metode (terbuka, ditulis juga di keluaran.metode): target = bauran energi primer EBT 2025 menurut Perda RUED (public/data/rued.json);
-// realisasi = pangsa kapasitas terpasang energi terbarukan (PLTA, PLTB, PLT bio, PLTP, PLTS) dari Statistik Ketenagalistrikan 2024. Dua ukuran berbeda
+// realisasi = pangsa kapasitas terpasang energi terbarukan (PLTA, PLTB, PLT bio, PLTP, PLTS) dari Statistik Ketenagalistrikan 2025. Dua ukuran berbeda
 // (bauran energi vs kapasitas), jadi rasio hanya pendekatan dan SELALU berlabel Hipotesis. Target jenis pemodelan/ruen juga ditandai perlu tinjau.
 // Status: tercapai bila rasio >= 1; di jalur bila >= 0,75; tertinggal bila < 0,75. Tanpa target = tanpa status (bukan nol).
 import fs from 'node:fs';
@@ -25,14 +25,14 @@ export function bangun(rued) {
       rasio_persen: rasio == null ? null : bulat(rasio * 100, 0),
       status: statusDari(rasio),
       hipotesis: true, perlu_tinjau: ['pemodelan', 'ruen'].includes(b.target?.jenis) || null,
-      alasan_kosong: t25 == null ? (b.kutipan || 'Perda tidak memuat angka persentase target') : real == null ? 'Statistik 2024 tidak memuat provinsi ini' : null,
+      alasan_kosong: t25 == null ? (b.kutipan || 'Perda tidak memuat angka persentase target') : real == null ? 'Statistik 2025 tidak memuat provinsi ini' : null,
       sumber_url: b.sumber_url, url_pdf: b.url_pdf, realisasi_sumber_url: b.realisasi?.sumber_url ?? null, tanggal_periksa: b.tanggal_periksa,
     };
   });
   const dgn = baris.filter((b) => b.status);
   return {
     lapis: 'publik', dibangun_pada: TANGGAL,
-    metode: 'Target: bauran energi baru dan terbarukan (energi primer) 2025 menurut Perda RUED. Realisasi: pangsa kapasitas terpasang energi terbarukan 2024 (Statistik Ketenagalistrikan). Rasio = realisasi dibagi target; ukuran berbeda, maka Hipotesis. Label di atas angka target bila rasio 1 atau lebih, mendekati bila 0,75 atau lebih, di bawah bila kurang; bukan penilaian target bauran tercapai.',
+    metode: 'Target: bauran energi baru dan terbarukan (energi primer) 2025 menurut Perda RUED. Realisasi: pangsa kapasitas terpasang energi terbarukan 2025 (Statistik Ketenagalistrikan). Rasio = realisasi dibagi target; ukuran berbeda, maka Hipotesis. Label di atas angka target bila rasio 1 atau lebih, mendekati bila 0,75 atau lebih, di bawah bila kurang; bukan penilaian target bauran tercapai.',
     ambang_jalur: AMBANG_JALUR, jumlah: baris.length, dengan_status: dgn.length,
     ringkas: { tercapai: dgn.filter((b) => b.status === 'tercapai').length, 'di-jalur': dgn.filter((b) => b.status === 'di-jalur').length, tertinggal: dgn.filter((b) => b.status === 'tertinggal').length },
     baris,

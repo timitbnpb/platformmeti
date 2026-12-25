@@ -16,6 +16,9 @@ const m = (kunci, tahun, nilai, satuan, sumber, hal, catatan = "") => ({ kunci, 
 
 const MED = "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf";
 const TBS = "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf";
+const PGE25 = "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf";
+const TBS25 = "https://assets.thisistbs.com/01042025_TBS_ESGReport_Compressed.pdf"; // isinya laporan 2025 walau nama berkasnya 01042025
+const MED25 = "https://www.medcoenergi.com/uploads/sreports/2025/Assurance_SR2025_ENG.pdf";
 const BARU = { tanggal: "2026-12-25" }; // dibaca 25 Des 2026
 const SEG = "EST. jumlah segmen migas dan listrik (hitungan sendiri)";
 
@@ -25,8 +28,10 @@ export const BENIH = {
       { tahun: 2020, jenis: "keberlanjutan", url: PGE20 },
       { tahun: 2021, jenis: "keberlanjutan", url: PGE21 },
       { tahun: 2022, jenis: "indeks", url: "https://www.pge.pertamina.com/en/report", judul: "Halaman laporan PGE (2022-2025 berupa tautan Google Drive)" },
+      { tahun: 2025, jenis: "keberlanjutan", url: PGE25, ...BARU },
     ].map((x) => ({ bukti: "resmi", tanggal: TGL, ...x })),
     metrik: [
+      ...[[2022, 119143.41, 2752.19], [2023, 89567.05, 1854.82, "halaman 119 laporan yang sama menulis 89.159,78"], [2024, 92222.91, 2294.86], [2025, 89909.24, 2889.72]].flatMap(([th, a, b, c]) => [m("emisi_s1", th, a, "tCO2e", PGE25, 115, c), m("emisi_s2", th, b, "tCO2e", PGE25, 116)]).map((x) => ({ ...x, ...BARU })),
       m("emisi_s1", 2020, 109701.16, "tCO2e", PGE21, 67, "pembanding di laporan 2021"), m("emisi_s1", 2021, 106968.27, "tCO2e", PGE21, 67),
       m("emisi_s2", 2020, 3266.67, "tCO2e", PGE21, 67), m("emisi_s2", 2021, 2860.92, "tCO2e", PGE21, 67),
       m("emisi_s3", 2020, 87713.23, "tCO2e", PGE21, 67, "hanya penjualan uap; rantai pasok belum dihitung"), m("emisi_s3", 2021, 77490.57, "tCO2e", PGE21, 67, "hanya penjualan uap; rantai pasok belum dihitung"),
@@ -82,16 +87,18 @@ export const BENIH = {
     penjaminan: [], pasar: [],
   },
   p_9de27fd5b9: { // PT Medco Energi Internasional Tbk. Angka 2024 dari tabel GRI di lampiran pernyataan penjaminan.
-    laporan: R([{ tahun: 2024, jenis: "indeks", url: "https://www.medcoenergi.com/en/our-sustainability/sustainability-disclosures/sustainability-report/", judul: "Halaman laporan keberlanjutan Medco" }, { tahun: 2024, jenis: "penjaminan", url: MED, judul: "Pernyataan penjaminan laporan keberlanjutan 2024" }]),
+    laporan: R([{ tahun: 2024, jenis: "indeks", url: "https://www.medcoenergi.com/en/our-sustainability/sustainability-disclosures/sustainability-report/", judul: "Halaman laporan keberlanjutan Medco" }, { tahun: 2024, jenis: "penjaminan", url: MED, judul: "Pernyataan penjaminan laporan keberlanjutan 2024" }, { tahun: 2025, jenis: "penjaminan", url: MED25, judul: "Pernyataan penjaminan laporan keberlanjutan 2025", ...BARU }]),
     metrik: [
+      m("emisi_s1", 2025, 5239934.99, "tCO2e", MED25, 23, SEG), m("emisi_s2", 2025, 96433.05, "tCO2e", MED25, 25, SEG + ", berbasis lokasi"),
       m("emisi_s1", 2024, 5117829.86, "tCO2e", MED, 24, SEG), m("emisi_s2", 2024, 74310.35, "tCO2e", MED, 26, SEG + ", berbasis lokasi"),
       m("emisi_s3", 2024, 25207283.02, "tCO2e", MED, 27, SEG),
       m("intensitas", 2024, 0.5, "tCO2e/MWh", MED, 29, "cakupan 1, pembangkit listrik saja"),
     ].map((x) => ({ ...x, ...BARU })), pasar: [],
   },
-  ix_toba: { // PT TBS Energi Utama Tbk. Emisi per sektor di laporan tidak sama dengan totalnya, jadi belum dimasukkan.
-    laporan: R([{ tahun: 2022, jenis: "keberlanjutan", url: TBS }]),
+  ix_toba: { // PT TBS Energi Utama Tbk. Emisi hanya 2025: total 2022-2024 di laporannya tidak sama dengan jumlah rinciannya.
+    laporan: R([{ tahun: 2022, jenis: "keberlanjutan", url: TBS }, { tahun: 2025, jenis: "keberlanjutan", url: TBS25, ...BARU }]),
     metrik: [
+      m("emisi_s1", 2025, 629088, "tCO2e", TBS25, 19, "PLTU dilepas Maret dan Mei 2025"), m("emisi_s2", 2025, 17582, "tCO2e", TBS25, 19),
       m("tenaga_kerja", 2020, 690, "orang", TBS, 126), m("tenaga_kerja", 2021, 644, "orang", TBS, 126), m("tenaga_kerja", 2022, 678, "orang", TBS, 126),
       m("fatalitas", 2022, 1, "kasus", TBS, 136),
     ].map((x) => ({ ...x, ...BARU })), pasar: [],

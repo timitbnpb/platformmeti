@@ -117,6 +117,7 @@
   {"berkas":"integritas_karbon.json","cara":"turunan","skrip":"scripts/pipa/integritas_karbon.mjs","sumber":[],"jadwal":"mingguan","basi_hari":90,"catatan":""},
   {"berkas":"investasi.json","cara":"turunan","skrip":"scripts/pipa/investasi.mjs","sumber":[],"jadwal":"mingguan","basi_hari":45,"catatan":""},
   {"berkas":"istilah_hover.json","cara":"turunan","skrip":"scripts/pipa/istilah.mjs","sumber":[],"jadwal":"bulanan","basi_hari":90,"catatan":""},
+  {"berkas":"nama_zh.json","cara":"kurasi","skrip":null,"sumber":[],"jadwal":"mingguan","basi_hari":90,"catatan":"Peta terjemahan Mandarin untuk nama dan judul dari berkas data. Judul berita dan regulasi baru belum masuk otomatis: tampil dalam bahasa asli sampai ditambahkan."},
   {"berkas":"istilah_isi.json","cara":"turunan","skrip":"scripts/pipa/istilah.mjs","sumber":[],"jadwal":"bulanan","basi_hari":90,"catatan":""},
   {"berkas":"istilah.json","cara":"turunan","skrip":"scripts/pipa/istilah.mjs","sumber":[],"jadwal":"bulanan","basi_hari":90,"catatan":""},
   {"berkas":"istilah/*","cara":"turunan","skrip":"scripts/pipa/istilah.mjs","sumber":[],"jadwal":"bulanan","basi_hari":90,"catatan":""},

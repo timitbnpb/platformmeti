@@ -1,15 +1,16 @@
 {
- "sumber": "Statistik Ketenagalistrikan Tahun 2024, Ditjen Ketenagalistrikan ESDM (Tabel 22 hlm 22, 35 hlm 43, 37 hlm 45, 42 hlm 52)",
+ "sumber": "Statistik Ketenagalistrikan, Ditjen Ketenagalistrikan ESDM: edisi 2025 untuk kapasitas terpasang (Tabel 16 hlm 34); edisi 2024 untuk produksi, penjualan, pelanggan, dan kapasitas 2024 (Tabel 22 hlm 22, 35 hlm 43, 37 hlm 45, 42 hlm 52)",
  "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
  "tanggal_ambil": "2026-11-07",
  "tingkat_bukti": "situs-sendiri",
  "lisensi": "publikasi pemerintah terbuka; hanya angka, atribusi ESDM",
  "tahun": 2024,
  "satuan": {
-  "kapasitas_terpasang_mw": "MW (semua pengusaha: PLN + non-PLN)",
+  "kapasitas_terpasang_mw": "MW 2025 (semua pengusaha: PLN + non-PLN)",
   "produksi_pln_gwh": "GWh (produksi PLN termasuk sewa dan beli IPP, termasuk PLN Batam)",
   "penjualan_gwh": "GWh",
-  "pelanggan": "jumlah"
+  "pelanggan": "jumlah",
+  "kapasitas_2024_mw": "MW 2024 (semua pengusaha); penyebut faktor kapasitas karena produksi tahun 2024"
  },
  "wilayah_pln": [
   {
@@ -240,7 +241,7 @@
   "catatan": "Penjualan dan pelanggan hanya tersedia per wilayah PLN (gabungan beberapa provinsi), maka disajikan per wilayah PLN, bukan per provinsi. Pelanggan PLN Batam tidak terbit terpisah.",
   "celah": [
    "Beban puncak per sistem/provinsi dan BPP per sistem: tidak ada di buku ESDM 2024; web.pln.co.id (Statistik PLN) tidak dapat diakses , dan RUPTL belum diolah untuk angka ini.",
-   "Hanya tahun 2024. Buku 2020-2023 tersedia di gatrik (daftar di download-index) tetapi belum diurai."
+   "Produksi, penjualan, dan pelanggan hanya tahun 2024; kapasitas terpasang tahun 2025 dan 2024. Buku 2020-2023 tersedia di gatrik (daftar di download-index) tetapi belum diurai."
   ]
  },
  "baris": [
@@ -248,17 +249,17 @@
    "kode": "11",
    "provinsi": "Aceh",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 692,
-    "PLTG/GU/MG/MGU": 448,
-    "PLTD": 230,
-    "PLTA/M": 38,
+    "PLTU/MT": 648,
+    "PLTG/GU/MG/MGU": 455,
+    "PLTD": 219,
+    "PLTA/M": 37,
     "PLTB": 0,
-    "PLT Bio": 17,
+    "PLT Bio": 25,
     "PLTP": 0,
     "PLTS": 1,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 1427
+    "total": 1386
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -288,23 +289,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 692,
+    "PLTG/GU/MG/MGU": 448,
+    "PLTD": 230,
+    "PLTA/M": 38,
+    "PLTB": 0,
+    "PLT Bio": 17,
+    "PLTP": 0,
+    "PLTS": 1,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 1427
    }
   },
   {
    "kode": "12",
    "provinsi": "Sumatera Utara",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 1330,
-    "PLTG/GU/MG/MGU": 1147,
-    "PLTD": 176,
+    "PLTU/MT": 1349,
+    "PLTG/GU/MG/MGU": 1071,
+    "PLTD": 190,
     "PLTA/M": 1399,
     "PLTB": 0,
-    "PLT Bio": 331,
+    "PLT Bio": 398,
     "PLTP": 711,
-    "PLTS": 6,
+    "PLTS": 17,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 5099
+    "total": 5135
    },
    "produksi_pln_gwh": {
     "PLTA": 2530.75,
@@ -334,6 +349,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 1330,
+    "PLTG/GU/MG/MGU": 1147,
+    "PLTD": 176,
+    "PLTA/M": 1399,
+    "PLTB": 0,
+    "PLT Bio": 331,
+    "PLTP": 711,
+    "PLTS": 6,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 5099
    }
   },
   {
@@ -341,16 +370,16 @@
    "provinsi": "Sumatera Barat",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 433,
-    "PLTG/GU/MG/MGU": 43,
-    "PLTD": 22,
+    "PLTG/GU/MG/MGU": 65,
+    "PLTD": 20,
     "PLTA/M": 324,
     "PLTB": 0,
-    "PLT Bio": 71,
+    "PLT Bio": 83,
     "PLTP": 89,
-    "PLTS": 2,
+    "PLTS": 3,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 983
+    "total": 1017
    },
    "produksi_pln_gwh": {
     "PLTA": 1302.69,
@@ -380,23 +409,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 433,
+    "PLTG/GU/MG/MGU": 43,
+    "PLTD": 22,
+    "PLTA/M": 324,
+    "PLTB": 0,
+    "PLT Bio": 71,
+    "PLTP": 89,
+    "PLTS": 2,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 983
    }
   },
   {
    "kode": "14",
    "provinsi": "Riau",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 1292,
-    "PLTG/GU/MG/MGU": 1035,
-    "PLTD": 173,
+    "PLTU/MT": 1505,
+    "PLTG/GU/MG/MGU": 803,
+    "PLTD": 196,
     "PLTA/M": 114,
     "PLTB": 0,
-    "PLT Bio": 786,
+    "PLT Bio": 895,
     "PLTP": 0,
-    "PLTS": 31,
+    "PLTS": 47,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 3431
+    "total": 3560
    },
    "produksi_pln_gwh": {
     "PLTA": 753.63,
@@ -426,6 +469,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 1292,
+    "PLTG/GU/MG/MGU": 1035,
+    "PLTD": 173,
+    "PLTA/M": 114,
+    "PLTB": 0,
+    "PLT Bio": 786,
+    "PLTP": 0,
+    "PLTS": 31,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 3431
    }
   },
   {
@@ -433,16 +490,16 @@
    "provinsi": "Jambi",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 318,
-    "PLTG/GU/MG/MGU": 282,
-    "PLTD": 44,
-    "PLTA/M": 1,
+    "PLTG/GU/MG/MGU": 217,
+    "PLTD": 19,
+    "PLTA/M": 496,
     "PLTB": 0,
-    "PLT Bio": 74,
+    "PLT Bio": 125,
     "PLTP": 0,
-    "PLTS": 1,
+    "PLTS": 2,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 720
+    "total": 1178
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -472,23 +529,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 318,
+    "PLTG/GU/MG/MGU": 282,
+    "PLTD": 44,
+    "PLTA/M": 1,
+    "PLTB": 0,
+    "PLT Bio": 74,
+    "PLTP": 0,
+    "PLTS": 1,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 720
    }
   },
   {
    "kode": "16",
    "provinsi": "Sumatera Selatan",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 2293,
-    "PLTG/GU/MG/MGU": 823,
-    "PLTD": 48,
+    "PLTU/MT": 3256,
+    "PLTG/GU/MG/MGU": 855,
+    "PLTD": 47,
     "PLTA/M": 21,
     "PLTB": 0,
-    "PLT Bio": 813,
-    "PLTP": 158,
-    "PLTS": 6,
+    "PLT Bio": 838,
+    "PLTP": 213,
+    "PLTS": 14,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 4163
+    "total": 5245
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -518,6 +589,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 2293,
+    "PLTG/GU/MG/MGU": 823,
+    "PLTD": 48,
+    "PLTA/M": 21,
+    "PLTB": 0,
+    "PLT Bio": 813,
+    "PLTP": 158,
+    "PLTS": 6,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 4163
    }
   },
   {
@@ -526,15 +611,15 @@
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 200,
     "PLTG/GU/MG/MGU": 0,
-    "PLTD": 49,
-    "PLTA/M": 308,
+    "PLTD": 21,
+    "PLTA/M": 323,
     "PLTB": 0,
-    "PLT Bio": 10,
+    "PLT Bio": 18,
     "PLTP": 0,
     "PLTS": 0,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 567
+    "total": 563
    },
    "produksi_pln_gwh": {
     "PLTA": 930.98,
@@ -564,6 +649,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 200,
+    "PLTG/GU/MG/MGU": 0,
+    "PLTD": 49,
+    "PLTA/M": 308,
+    "PLTB": 0,
+    "PLT Bio": 10,
+    "PLTP": 0,
+    "PLTS": 0,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 567
    }
   },
   {
@@ -571,16 +670,16 @@
    "provinsi": "Lampung",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 467,
-    "PLTG/GU/MG/MGU": 173,
-    "PLTD": 98,
-    "PLTA/M": 206,
+    "PLTG/GU/MG/MGU": 43,
+    "PLTD": 90,
+    "PLTA/M": 209,
     "PLTB": 0,
-    "PLT Bio": 61,
+    "PLT Bio": 70,
     "PLTP": 229,
-    "PLTS": 5,
+    "PLTS": 8,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 1239
+    "total": 1115
    },
    "produksi_pln_gwh": {
     "PLTA": 648.59,
@@ -610,6 +709,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 467,
+    "PLTG/GU/MG/MGU": 173,
+    "PLTD": 98,
+    "PLTA/M": 206,
+    "PLTB": 0,
+    "PLT Bio": 61,
+    "PLTP": 229,
+    "PLTS": 5,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 1239
    }
   },
   {
@@ -617,16 +730,16 @@
    "provinsi": "Kepulauan Bangka Belitung",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 120,
-    "PLTG/GU/MG/MGU": 100,
-    "PLTD": 145,
+    "PLTG/GU/MG/MGU": 125,
+    "PLTD": 140,
     "PLTA/M": 0,
     "PLTB": 0,
-    "PLT Bio": 122,
+    "PLT Bio": 131,
     "PLTP": 0,
     "PLTS": 3,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 490
+    "total": 519
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -656,23 +769,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 120,
+    "PLTG/GU/MG/MGU": 100,
+    "PLTD": 145,
+    "PLTA/M": 0,
+    "PLTB": 0,
+    "PLT Bio": 122,
+    "PLTP": 0,
+    "PLTS": 3,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 490
    }
   },
   {
    "kode": "21",
    "provinsi": "Kepulauan Riau",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 324,
-    "PLTG/GU/MG/MGU": 665,
-    "PLTD": 329,
+    "PLTU/MT": 294,
+    "PLTG/GU/MG/MGU": 701,
+    "PLTD": 397,
     "PLTA/M": 0,
     "PLTB": 0,
-    "PLT Bio": 1,
+    "PLT Bio": 2,
     "PLTP": 0,
-    "PLTS": 16,
+    "PLTS": 28,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 1335
+    "total": 1422
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -699,23 +826,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 324,
+    "PLTG/GU/MG/MGU": 665,
+    "PLTD": 329,
+    "PLTA/M": 0,
+    "PLTB": 0,
+    "PLT Bio": 1,
+    "PLTP": 0,
+    "PLTS": 16,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 1335
+   }
   },
   {
    "kode": "31",
    "provinsi": "DKI Jakarta",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 0,
-    "PLTG/GU/MG/MGU": 5014,
-    "PLTD": 382,
+    "PLTU/MT": 400,
+    "PLTG/GU/MG/MGU": 4614,
+    "PLTD": 504,
     "PLTA/M": 0,
     "PLTB": 0,
     "PLT Bio": 0,
     "PLTP": 0,
-    "PLTS": 41,
+    "PLTS": 65,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 5437
+    "total": 5584
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -745,23 +886,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 0,
+    "PLTG/GU/MG/MGU": 5014,
+    "PLTD": 382,
+    "PLTA/M": 0,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 41,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 5437
    }
   },
   {
    "kode": "32",
    "provinsi": "Jawa Barat",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 4186,
-    "PLTG/GU/MG/MGU": 5856,
-    "PLTD": 226,
-    "PLTA/M": 2285,
+    "PLTU/MT": 4103,
+    "PLTG/GU/MG/MGU": 5871,
+    "PLTD": 432,
+    "PLTA/M": 2299,
     "PLTB": 0,
     "PLT Bio": 14,
-    "PLTP": 1231,
-    "PLTS": 350,
+    "PLTP": 1261,
+    "PLTS": 631,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 14147
+    "total": 14610
    },
    "produksi_pln_gwh": {
     "PLTA": 4462.36,
@@ -791,23 +946,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 4186,
+    "PLTG/GU/MG/MGU": 5856,
+    "PLTD": 226,
+    "PLTA/M": 2285,
+    "PLTB": 0,
+    "PLT Bio": 14,
+    "PLTP": 1231,
+    "PLTS": 350,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 14147
    }
   },
   {
    "kode": "33",
    "provinsi": "Jawa Tengah",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 10222,
-    "PLTG/GU/MG/MGU": 2135,
-    "PLTD": 70,
-    "PLTA/M": 372,
+    "PLTU/MT": 10422,
+    "PLTG/GU/MG/MGU": 1935,
+    "PLTD": 97,
+    "PLTA/M": 373,
     "PLTB": 0,
-    "PLT Bio": 34,
+    "PLT Bio": 33,
     "PLTP": 73,
-    "PLTS": 48,
+    "PLTS": 109,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 12954
+    "total": 13041
    },
    "produksi_pln_gwh": {
     "PLTA": 636.42,
@@ -837,6 +1006,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 10222,
+    "PLTG/GU/MG/MGU": 2135,
+    "PLTD": 70,
+    "PLTA/M": 372,
+    "PLTB": 0,
+    "PLT Bio": 34,
+    "PLTP": 73,
+    "PLTS": 48,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 12954
    }
   },
   {
@@ -845,15 +1028,15 @@
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 0,
     "PLTG/GU/MG/MGU": 0,
-    "PLTD": 7,
+    "PLTD": 8,
     "PLTA/M": 1,
     "PLTB": 0,
     "PLT Bio": 4,
     "PLTP": 0,
-    "PLTS": 3,
+    "PLTS": 4,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 14
+    "total": 17
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -883,23 +1066,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 0,
+    "PLTG/GU/MG/MGU": 0,
+    "PLTD": 7,
+    "PLTA/M": 1,
+    "PLTB": 0,
+    "PLT Bio": 4,
+    "PLTP": 0,
+    "PLTS": 3,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 14
    }
   },
   {
    "kode": "35",
    "provinsi": "Jawa Timur",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 6304,
-    "PLTG/GU/MG/MGU": 3661,
-    "PLTD": 163,
-    "PLTA/M": 307,
+    "PLTU/MT": 6966,
+    "PLTG/GU/MG/MGU": 3061,
+    "PLTD": 209,
+    "PLTA/M": 308,
     "PLTB": 0,
-    "PLT Bio": 163,
-    "PLTP": 0,
-    "PLTS": 70,
+    "PLT Bio": 195,
+    "PLTP": 34,
+    "PLTS": 177,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 10668
+    "total": 10949
    },
    "produksi_pln_gwh": {
     "PLTA": 745.44,
@@ -929,23 +1126,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 6304,
+    "PLTG/GU/MG/MGU": 3661,
+    "PLTD": 163,
+    "PLTA/M": 307,
+    "PLTB": 0,
+    "PLT Bio": 163,
+    "PLTP": 0,
+    "PLTS": 70,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 10668
    }
   },
   {
    "kode": "36",
    "provinsi": "Banten",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 9012,
-    "PLTG/GU/MG/MGU": 880,
-    "PLTD": 130,
+    "PLTU/MT": 11436,
+    "PLTG/GU/MG/MGU": 952,
+    "PLTD": 166,
     "PLTA/M": 16,
     "PLTB": 0,
     "PLT Bio": 0,
     "PLTP": 0,
-    "PLTS": 39,
+    "PLTS": 92,
     "PLTGB": 200,
     "PLT Lain": 18,
-    "total": 10294
+    "total": 12879
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -975,6 +1186,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 9012,
+    "PLTG/GU/MG/MGU": 880,
+    "PLTD": 130,
+    "PLTA/M": 16,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 39,
+    "PLTGB": 200,
+    "PLT Lain": 18,
+    "total": 10294
    }
   },
   {
@@ -982,16 +1207,16 @@
    "provinsi": "Bali",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 380,
-    "PLTG/GU/MG/MGU": 558,
-    "PLTD": 305,
+    "PLTG/GU/MG/MGU": 785,
+    "PLTD": 128,
     "PLTA/M": 3,
     "PLTB": 1,
     "PLT Bio": 0,
     "PLTP": 0,
-    "PLTS": 14,
+    "PLTS": 42,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 1262
+    "total": 1337
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1021,6 +1246,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 380,
+    "PLTG/GU/MG/MGU": 558,
+    "PLTD": 305,
+    "PLTA/M": 3,
+    "PLTB": 1,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 14,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 1262
    }
   },
   {
@@ -1028,16 +1267,16 @@
    "provinsi": "Nusa Tenggara Barat",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 418,
-    "PLTG/GU/MG/MGU": 741,
-    "PLTD": 214,
-    "PLTA/M": 19,
+    "PLTG/GU/MG/MGU": 689,
+    "PLTD": 346,
+    "PLTA/M": 18,
     "PLTB": 0,
     "PLT Bio": 0,
     "PLTP": 0,
-    "PLTS": 50,
+    "PLTS": 51,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 1442
+    "total": 1522
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1067,23 +1306,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 418,
+    "PLTG/GU/MG/MGU": 741,
+    "PLTD": 214,
+    "PLTA/M": 19,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 50,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 1442
    }
   },
   {
    "kode": "53",
    "provinsi": "Nusa Tenggara Timur",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 203,
+    "PLTU/MT": 173,
     "PLTG/GU/MG/MGU": 119,
-    "PLTD": 262,
-    "PLTA/M": 10,
+    "PLTD": 223,
+    "PLTA/M": 12,
     "PLTB": 0,
     "PLT Bio": 0,
     "PLTP": 24,
-    "PLTS": 23,
+    "PLTS": 25,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 641
+    "total": 576
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1113,23 +1366,37 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 203,
+    "PLTG/GU/MG/MGU": 119,
+    "PLTD": 262,
+    "PLTA/M": 10,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 24,
+    "PLTS": 23,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 641
    }
   },
   {
    "kode": "61",
    "provinsi": "Kalimantan Barat",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 392,
-    "PLTG/GU/MG/MGU": 134,
-    "PLTD": 301,
+    "PLTU/MT": 417,
+    "PLTG/GU/MG/MGU": 34,
+    "PLTD": 323,
     "PLTA/M": 6,
     "PLTB": 0,
-    "PLT Bio": 82,
+    "PLT Bio": 156,
     "PLTP": 0,
-    "PLTS": 6,
+    "PLTS": 7,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 921
+    "total": 945
    },
    "produksi_pln_gwh": {
     "PLTA": 932.35,
@@ -1156,23 +1423,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 392,
+    "PLTG/GU/MG/MGU": 134,
+    "PLTD": 301,
+    "PLTA/M": 6,
+    "PLTB": 0,
+    "PLT Bio": 82,
+    "PLTP": 0,
+    "PLTS": 6,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 921
+   }
   },
   {
    "kode": "62",
    "provinsi": "Kalimantan Tengah",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 389,
-    "PLTG/GU/MG/MGU": 311,
-    "PLTD": 169,
+    "PLTG/GU/MG/MGU": 156,
+    "PLTD": 119,
     "PLTA/M": 1,
     "PLTB": 0,
-    "PLT Bio": 407,
+    "PLT Bio": 441,
     "PLTP": 0,
-    "PLTS": 1,
+    "PLTS": 3,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 1278
+    "total": 1109
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1199,23 +1480,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 389,
+    "PLTG/GU/MG/MGU": 311,
+    "PLTD": 169,
+    "PLTA/M": 1,
+    "PLTB": 0,
+    "PLT Bio": 407,
+    "PLTP": 0,
+    "PLTS": 1,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 1278
+   }
   },
   {
    "kode": "63",
    "provinsi": "Kalimantan Selatan",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 823,
-    "PLTG/GU/MG/MGU": 22,
-    "PLTD": 126,
+    "PLTG/GU/MG/MGU": 24,
+    "PLTD": 151,
     "PLTA/M": 30,
     "PLTB": 0,
-    "PLT Bio": 18,
+    "PLT Bio": 31,
     "PLTP": 0,
-    "PLTS": 16,
+    "PLTS": 21,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 1036
+    "total": 1080
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1242,23 +1537,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 823,
+    "PLTG/GU/MG/MGU": 22,
+    "PLTD": 126,
+    "PLTA/M": 30,
+    "PLTB": 0,
+    "PLT Bio": 18,
+    "PLTP": 0,
+    "PLTS": 16,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 1036
+   }
   },
   {
    "kode": "64",
    "provinsi": "Kalimantan Timur",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 968,
-    "PLTG/GU/MG/MGU": 472,
-    "PLTD": 268,
+    "PLTU/MT": 1032,
+    "PLTG/GU/MG/MGU": 519,
+    "PLTD": 294,
     "PLTA/M": 0,
     "PLTB": 0,
-    "PLT Bio": 60,
+    "PLT Bio": 119,
     "PLTP": 0,
-    "PLTS": 84,
+    "PLTS": 80,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 1853
+    "total": 2044
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1285,23 +1594,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 968,
+    "PLTG/GU/MG/MGU": 472,
+    "PLTD": 268,
+    "PLTA/M": 0,
+    "PLTB": 0,
+    "PLT Bio": 60,
+    "PLTP": 0,
+    "PLTS": 84,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 1853
+   }
   },
   {
    "kode": "65",
    "provinsi": "Kalimantan Utara",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 22,
-    "PLTG/GU/MG/MGU": 97,
-    "PLTD": 166,
+    "PLTU/MT": 315,
+    "PLTG/GU/MG/MGU": 12,
+    "PLTD": 143,
     "PLTA/M": 2,
     "PLTB": 0,
-    "PLT Bio": 0,
+    "PLT Bio": 7,
     "PLTP": 0,
-    "PLTS": 3,
+    "PLTS": 4,
     "PLTGB": 30,
     "PLT Lain": 0,
-    "total": 321
+    "total": 514
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1328,23 +1651,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 22,
+    "PLTG/GU/MG/MGU": 97,
+    "PLTD": 166,
+    "PLTA/M": 2,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 3,
+    "PLTGB": 30,
+    "PLT Lain": 0,
+    "total": 321
+   }
   },
   {
    "kode": "71",
    "provinsi": "Sulawesi Utara",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 373,
+    "PLTU/MT": 336,
     "PLTG/GU/MG/MGU": 0,
-    "PLTD": 140,
-    "PLTA/M": 63,
+    "PLTD": 97,
+    "PLTA/M": 64,
     "PLTB": 0,
     "PLT Bio": 0,
     "PLTP": 124,
     "PLTS": 23,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 723
+    "total": 643
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1371,23 +1708,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 373,
+    "PLTG/GU/MG/MGU": 0,
+    "PLTD": 140,
+    "PLTA/M": 63,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 124,
+    "PLTS": 23,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 723
+   }
   },
   {
    "kode": "72",
    "provinsi": "Sulawesi Tengah",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 5845,
+    "PLTU/MT": 5885,
     "PLTG/GU/MG/MGU": 113,
-    "PLTD": 258,
+    "PLTD": 246,
     "PLTA/M": 645,
     "PLTB": 0,
-    "PLT Bio": 3,
+    "PLT Bio": 17,
     "PLTP": 0,
     "PLTS": 1,
     "PLTGB": 220,
     "PLT Lain": 0,
-    "total": 7085
+    "total": 7127
    },
    "produksi_pln_gwh": {
     "PLTA": 1802.49,
@@ -1414,23 +1765,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 5845,
+    "PLTG/GU/MG/MGU": 113,
+    "PLTD": 258,
+    "PLTA/M": 645,
+    "PLTB": 0,
+    "PLT Bio": 3,
+    "PLTP": 0,
+    "PLTS": 1,
+    "PLTGB": 220,
+    "PLT Lain": 0,
+    "total": 7085
+   }
   },
   {
    "kode": "73",
    "provinsi": "Sulawesi Selatan",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 1040,
-    "PLTG/GU/MG/MGU": 454,
-    "PLTD": 156,
+    "PLTU/MT": 990,
+    "PLTG/GU/MG/MGU": 433,
+    "PLTD": 225,
     "PLTA/M": 830,
     "PLTB": 151,
-    "PLT Bio": 17,
+    "PLT Bio": 19,
     "PLTP": 0,
-    "PLTS": 11,
+    "PLTS": 15,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 2659
+    "total": 2662
    },
    "produksi_pln_gwh": {
     "PLTA": 1498.26,
@@ -1457,23 +1822,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 1040,
+    "PLTG/GU/MG/MGU": 454,
+    "PLTD": 156,
+    "PLTA/M": 830,
+    "PLTB": 151,
+    "PLT Bio": 17,
+    "PLTP": 0,
+    "PLTS": 11,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 2659
+   }
   },
   {
    "kode": "74",
    "provinsi": "Sulawesi Tenggara",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 108,
-    "PLTG/GU/MG/MGU": 98,
-    "PLTD": 177,
+    "PLTU/MT": 198,
+    "PLTG/GU/MG/MGU": 123,
+    "PLTD": 205,
     "PLTA/M": 6,
     "PLTB": 0,
     "PLT Bio": 0,
     "PLTP": 0,
-    "PLTS": 3,
+    "PLTS": 4,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 391
+    "total": 535
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1500,23 +1879,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 108,
+    "PLTG/GU/MG/MGU": 98,
+    "PLTD": 177,
+    "PLTA/M": 6,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 3,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 391
+   }
   },
   {
    "kode": "75",
    "provinsi": "Gorontalo",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 176,
-    "PLTG/GU/MG/MGU": 100,
+    "PLTG/GU/MG/MGU": 75,
     "PLTD": 25,
-    "PLTA/M": 7,
+    "PLTA/M": 17,
     "PLTB": 0,
-    "PLT Bio": 1,
+    "PLT Bio": 2,
     "PLTP": 0,
     "PLTS": 13,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 321
+    "total": 308
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1543,23 +1936,37 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 176,
+    "PLTG/GU/MG/MGU": 100,
+    "PLTD": 25,
+    "PLTA/M": 7,
+    "PLTB": 0,
+    "PLT Bio": 1,
+    "PLTP": 0,
+    "PLTS": 13,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 321
+   }
   },
   {
    "kode": "76",
    "provinsi": "Sulawesi Barat",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 0,
+    "PLTU/MT": 50,
     "PLTG/GU/MG/MGU": 0,
     "PLTD": 2,
     "PLTA/M": 8,
     "PLTB": 0,
-    "PLT Bio": 4,
+    "PLT Bio": 20,
     "PLTP": 0,
     "PLTS": 1,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 16
+    "total": 82
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1586,15 +1993,29 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 0,
+    "PLTG/GU/MG/MGU": 0,
+    "PLTD": 2,
+    "PLTA/M": 8,
+    "PLTB": 0,
+    "PLT Bio": 4,
+    "PLTP": 0,
+    "PLTS": 1,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 16
+   }
   },
   {
    "kode": "81",
    "provinsi": "Maluku",
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 0,
-    "PLTG/GU/MG/MGU": 157,
-    "PLTD": 249,
+    "PLTG/GU/MG/MGU": 147,
+    "PLTD": 206,
     "PLTA/M": 0,
     "PLTB": 0,
     "PLT Bio": 0,
@@ -1602,7 +2023,7 @@
     "PLTS": 3,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 409
+    "total": 356
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1632,15 +2053,29 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 0,
+    "PLTG/GU/MG/MGU": 157,
+    "PLTD": 249,
+    "PLTA/M": 0,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 3,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 409
    }
   },
   {
    "kode": "82",
    "provinsi": "Maluku Utara",
    "kapasitas_terpasang_mw": {
-    "PLTU/MT": 5504,
-    "PLTG/GU/MG/MGU": 69,
-    "PLTD": 165,
+    "PLTU/MT": 6537,
+    "PLTG/GU/MG/MGU": 198,
+    "PLTD": 152,
     "PLTA/M": 0,
     "PLTB": 0,
     "PLT Bio": 0,
@@ -1648,7 +2083,7 @@
     "PLTS": 6,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 5744
+    "total": 6892
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1678,6 +2113,20 @@
    "tingkat_bukti": "situs-sendiri",
    "sumber_isian": {
     "beban_puncak_mw": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf"
+   },
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 5504,
+    "PLTG/GU/MG/MGU": 69,
+    "PLTD": 165,
+    "PLTA/M": 0,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 6,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 5744
    }
   },
   {
@@ -1686,15 +2135,15 @@
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 24,
     "PLTG/GU/MG/MGU": 260,
-    "PLTD": 106,
+    "PLTD": 91,
     "PLTA/M": 23,
     "PLTB": 0,
-    "PLT Bio": 0,
+    "PLT Bio": 4,
     "PLTP": 0,
-    "PLTS": 10,
+    "PLTS": 11,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 424
+    "total": 413
    },
    "produksi_pln_gwh": {
     "PLTA": 41.72,
@@ -1721,7 +2170,21 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 24,
+    "PLTG/GU/MG/MGU": 260,
+    "PLTD": 106,
+    "PLTA/M": 23,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 10,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 424
+   }
   },
   {
    "kode": "92",
@@ -1729,15 +2192,15 @@
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 68,
     "PLTG/GU/MG/MGU": 24,
-    "PLTD": 71,
+    "PLTD": 102,
     "PLTA/M": 4,
     "PLTB": 0,
     "PLT Bio": 1,
     "PLTP": 0,
-    "PLTS": 13,
+    "PLTS": 12,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 180
+    "total": 211
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1764,7 +2227,21 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 68,
+    "PLTG/GU/MG/MGU": 24,
+    "PLTD": 71,
+    "PLTA/M": 4,
+    "PLTB": 0,
+    "PLT Bio": 1,
+    "PLTP": 0,
+    "PLTS": 13,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 180
+   }
   },
   {
    "kode": "93",
@@ -1772,15 +2249,15 @@
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 0,
     "PLTG/GU/MG/MGU": 45,
-    "PLTD": 31,
+    "PLTD": 18,
     "PLTA/M": 0,
     "PLTB": 0,
     "PLT Bio": 4,
     "PLTP": 0,
-    "PLTS": 2,
+    "PLTS": 5,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 81
+    "total": 71
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1807,7 +2284,21 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 0,
+    "PLTG/GU/MG/MGU": 45,
+    "PLTD": 31,
+    "PLTA/M": 0,
+    "PLTB": 0,
+    "PLT Bio": 4,
+    "PLTP": 0,
+    "PLTS": 2,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 81
+   }
   },
   {
    "kode": "94",
@@ -1815,15 +2306,15 @@
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 414,
     "PLTG/GU/MG/MGU": 43,
-    "PLTD": 260,
+    "PLTD": 226,
     "PLTA/M": 0,
     "PLTB": 0,
     "PLT Bio": 0,
     "PLTP": 0,
-    "PLTS": 1,
+    "PLTS": 2,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 718
+    "total": 685
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1850,7 +2341,21 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 414,
+    "PLTG/GU/MG/MGU": 43,
+    "PLTD": 260,
+    "PLTA/M": 0,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 1,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 718
+   }
   },
   {
    "kode": "95",
@@ -1858,15 +2363,15 @@
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 0,
     "PLTG/GU/MG/MGU": 0,
-    "PLTD": 13,
+    "PLTD": 14,
     "PLTA/M": 5,
     "PLTB": 0,
     "PLT Bio": 0,
     "PLTP": 0,
-    "PLTS": 0,
+    "PLTS": 1,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 18
+    "total": 19
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1893,7 +2398,21 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 0,
+    "PLTG/GU/MG/MGU": 0,
+    "PLTD": 13,
+    "PLTA/M": 5,
+    "PLTB": 0,
+    "PLT Bio": 0,
+    "PLTP": 0,
+    "PLTS": 0,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 18
+   }
   },
   {
    "kode": "96",
@@ -1901,15 +2420,15 @@
    "kapasitas_terpasang_mw": {
     "PLTU/MT": 0,
     "PLTG/GU/MG/MGU": 86,
-    "PLTD": 63,
+    "PLTD": 53,
     "PLTA/M": 4,
     "PLTB": 0,
     "PLT Bio": 3,
     "PLTP": 0,
-    "PLTS": 1,
+    "PLTS": 2,
     "PLTGB": 0,
     "PLT Lain": 0,
-    "total": 156
+    "total": 148
    },
    "produksi_pln_gwh": {
     "PLTA": 0,
@@ -1936,7 +2455,23 @@
    "bpp_rp_per_kwh": null,
    "sumber_url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
    "tanggal_periksa": "2026-11-07",
-   "tingkat_bukti": "situs-sendiri"
+   "tingkat_bukti": "situs-sendiri",
+   "kapasitas_tahun": 2025,
+   "kapasitas_2024_mw": {
+    "PLTU/MT": 0,
+    "PLTG/GU/MG/MGU": 86,
+    "PLTD": 63,
+    "PLTA/M": 4,
+    "PLTB": 0,
+    "PLT Bio": 3,
+    "PLTP": 0,
+    "PLTS": 1,
+    "PLTGB": 0,
+    "PLT Lain": 0,
+    "total": 156
+   }
   }
- ]
+ ],
+ "url_kapasitas": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/2026/download/dokumen/7VS0EaZOxl_02122026022802.pdf",
+ "tanggal_ambil_kapasitas": "2026-12-25"
 }

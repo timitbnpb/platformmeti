@@ -17,7 +17,7 @@ export const SUMBER_DALAM = {
   d_proyek: S('Basis proyek METI (RUPTL 2025-2034, WRI GPPD, ESDM, berita; tiap proyek membawa sumbernya sendiri)', 'METI dan sumber primer per proyek', `${ASAL}/direktori`, '2026-11-07', 'via-pihak-ketiga'),
   d_org: S('Basis organisasi METI (tiap organisasi membawa sumbernya sendiri)', 'METI', `${ASAL}/direktori`, '2026-11-08', 'via-pihak-ketiga'),
   d_reg: S('Basis regulasi METI (naskah BPK JDIH)', 'BPK JDIH, METI', 'https://peraturan.bpk.go.id/', '2026-11-07', 'resmi'),
-  d_stat: S('Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi', 'Ditjen Ketenagalistrikan ESDM', 'https://gatrik.esdm.go.id/', '2026-11-07', 'resmi'),
+  d_stat: S('Statistik Ketenagalistrikan 2025: kapasitas terpasang per provinsi', 'Ditjen Ketenagalistrikan ESDM', 'https://gatrik.esdm.go.id/', '2026-11-07', 'resmi'),
   d_pot: S('Potensi per provinsi: RUEN (Perpres 22/2017) dan HEESI 2025', 'DEN, Kementerian ESDM', 'https://peraturan.bpk.go.id/Details/68772', '2026-11-07', 'resmi'),
   d_pend: S('Basis pendanaan METI (skema dan proyek pendana, tiap butir membawa tautan sumbernya)', 'METI, ADB, World Bank, AIIB, JICA dan lain-lain', `${ASAL}/direktori`, '2026-11-08', 'via-pihak-ketiga'),
   d_owid: S('Our World in Data energy-data (Ember Yearly Electricity Data)', 'Ember via Our World in Data', 'https://github.com/owid/energy-data', '2026-11-08', 'via-pihak-ketiga', 'CC BY 4.0'),
@@ -82,7 +82,7 @@ export function bab8(id, lama) {
     { k: 'proyek', l: T('Proyek tercatat', 'Recorded projects'), num: true, d: 0 },
     { k: 'mw', l: T('Kapasitas proyek (MW)', 'Project capacity (MW)'), num: true, d: 0 },
     { k: 'operasi_mw', l: T('Beroperasi (MW)', 'Operating (MW)'), num: true, d: 0 },
-    { k: 'terpasang_mw', l: T(`Terpasang ${K.pln} 2024 (MW)`, `Installed ${K.pln} 2024 (MW)`), num: true, d: 0 },
+    { k: 'terpasang_mw', l: T(`Terpasang ${K.pln} 2025 (MW)`, `Installed ${K.pln} 2025 (MW)`), num: true, d: 0 },
     { k: 'potensi_mw', l: T(`Potensi ${K.nama} (MW)`, `${K.nama} potential (MW)`), num: true, d: 0 },
     ...(K.pot2 ? [{ k: 'potensi2_mw', l: T('Potensi mikrohidro (MW)', 'Micro-hydro potential (MW)'), num: true, d: 0 }] : []),
   ];
@@ -92,7 +92,7 @@ export function bab8(id, lama) {
   for (const r of baris) for (const c of lamaKol) if (!(c.k in r)) r[c.k] = c.num ? null : '-';
   if (id === 'panas-bumi') kol.push({ k: 'wkp', l: T('WKP yang dilelang 2025', 'WKP tendered in 2025') });
   return { tipe: 'tabel', per: 10, judul: T(`Sebaran ${K.nama} di 38 provinsi`, `${K.nama} across 38 provinces`), sumber: [...new Set(['d_proyek', 'd_stat', 'd_pot', ...(lama?.sumber || [])])], kolom: kol, baris,
-    catatan: T('Proyek dan MW dari basis proyek METI (status apa pun, bukan hanya beroperasi); terpasang dari Statistik Ketenagalistrikan 2024 (semua pengusaha); potensi dari RUEN 2015 atau HEESI 2025 (sumbernya tertera di basis peluang). Sel kosong berarti tidak ada angka terbuka.', 'Projects and MW come from the METI project base (any status, not only operating); installed from the 2024 Electricity Statistics (all operators); potential from RUEN 2015 or HEESI 2025 (source recorded in the opportunity base). An empty cell means no open figure.') };
+    catatan: T('Proyek dan MW dari basis proyek METI (status apa pun, bukan hanya beroperasi); terpasang dari Statistik Ketenagalistrikan 2025 (semua pengusaha); potensi dari RUEN 2015 atau HEESI 2025 (sumbernya tertera di basis peluang). Sel kosong berarti tidak ada angka terbuka.', 'Projects and MW come from the METI project base (any status, not only operating); installed from the 2025 Electricity Statistics (all operators); potential from RUEN 2015 or HEESI 2025 (source recorded in the opportunity base). An empty cell means no open figure.') };
 }
 
 /* ---------- bab 9: pemain (organisasi ber-id) ---------- */

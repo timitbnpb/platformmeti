@@ -5,7 +5,7 @@ import { readFileSync } from "node:fs";
 const baca = (p) => readFileSync(new URL("../public/" + p, import.meta.url), "utf8"), data = (f) => JSON.parse(baca(`data/${f}.json`)).baris ?? JSON.parse(baca(`data/${f}.json`));
 
 test("kapasitas batu bara = PLTU/MT + PLTGB dan bioenergi = PLT Bio saja, per sistem dan nasional", () => {
-  const st = data("statistik_pln"), jumlah = (rows, ...k) => rows.reduce((a, r) => a + k.reduce((s, x) => s + (r.kapasitas_terpasang_mw[x] || 0), 0), 0);
+  const st = data("statistik_pln"), jumlah = (rows, ...k) => rows.reduce((a, r) => a + k.reduce((s, x) => s + (r.kapasitas_2024_mw[x] || 0), 0), 0);
   assert.ok(jumlah(st, "PLTGB") > 0);
   for (const s of data("sistem_pln")) {
     const rows = st.filter((r) => s.provinsi.some((p) => p.kode === r.kode));

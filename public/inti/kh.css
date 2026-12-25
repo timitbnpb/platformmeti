@@ -62,3 +62,8 @@ html body main>.jm-kh-satu~[id^="pn"]{margin-top:0}
 /* jarak dari tab ke isi cukup satu gap wadah */
 html body main>:is(.jm-md-tab,.rg3-tab){margin-bottom:0}
 html body main>:is(.jm-md-tab,.rg3-tab)~:is(div,section){margin-top:0}
+/* Pengalih dua atau tiga tampilan yang kecil, dipakai di samping saringan. Tombol di dalamnya memakai aria-pressed. */
+.jm-alih{display:inline-flex;flex:none;gap:2px;padding:2px;border:1px solid var(--line-ctl);border-radius:var(--r-pil);background:var(--card)}
+.jm-alih button{display:inline-flex;align-items:center;gap:6px;min-height:40px;padding:0 14px;border:0;border-radius:var(--r-pil);background:none;color:var(--ink2);font:600 var(--t-tombol)/1 var(--font);white-space:nowrap;cursor:pointer}
+.jm-alih button:hover{background:var(--surface);color:var(--ink)}
+.jm-alih button[aria-pressed=true]{background:var(--brand);color:var(--on-brand)}

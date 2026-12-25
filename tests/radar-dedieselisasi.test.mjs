@@ -29,7 +29,7 @@ test('hemat(): skenario biaya naik, hemat bersih turun; pangsa naik, hemat BBM n
 test('data PLTD sama dengan Statistik Ketenagalistrikan 2024 (tak mengarang)', () => {
   for (const b of D.baris) {
     const s = ST.baris.find((x) => x.kode === b.kode);
-    assert.equal(b.pltd_mw, s.kapasitas_terpasang_mw.PLTD); assert.equal(b.pltd_gwh, s.produksi_pln_gwh.PLTD);
+    assert.equal(b.pltd_mw, s.kapasitas_2024_mw.PLTD); assert.equal(b.pltd_gwh, s.produksi_pln_gwh.PLTD);
   }
   assert.equal(D.jumlah, 38);
 });

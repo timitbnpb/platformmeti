@@ -4,7 +4,9 @@
 //   node scripts/pipa/potret_wilayah.mjs            bangun
 //   node scripts/pipa/potret_wilayah.mjs --selftest
 //   node scripts/pipa/potret_wilayah.mjs emisi      hanya emisi pembangkit per provinsi (tanpa data-panen)
+//   node scripts/pipa/potret_wilayah.mjs kapasitas  hanya kapasitas terpasang per jenis (data/strategis/kelistrikan_2025.json) di wilayah.json
 //   node scripts/pipa/potret_wilayah.mjs bps        hanya penduduk, PDRB, penerangan BPS dari data/wilayah_bps.json
+import { petaKapasitas } from './statistik_pln.mjs';
 import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
@@ -90,6 +92,18 @@ export function terapkanBps(baris, bps) {
   });
 }
 const BPS = () => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/wilayah_bps.json'), 'utf8'));
+
+/** Kapasitas terpasang per jenis edisi terbaru menggantikan hasil panen (Statistik 2024); idempoten. */
+export function terapkanKapasitas(baris, benih = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/strategis/kelistrikan_2025.json'), 'utf8'))) {
+  const per = new Map(benih.baris.map((r) => [r.kode, r.kapasitas_mw]));
+  return baris.map((b) => {
+    const k = per.get(b.kode);
+    if (!k) return b;
+    const p = petaKapasitas(k);
+    const jenis = { pltu: p['PLTU/MT'], pltg: p['PLTG/GU/MG/MGU'], pltd: p.PLTD, plta: p['PLTA/M'], pltb: p.PLTB, plt_bio: p['PLT Bio'], pltp: p.PLTP, plts: p.PLTS, pltgb: p.PLTGB, plt_lain: p['PLT Lain'], total: p.total };
+    return { ...b, listrik: { ...b.listrik, kapasitas_jenis_mw: { ...jenis, tahun: benih.tahun, sumber: `Statistik Ketenagalistrikan ${benih.tahun}, Ditjen Ketenagalistrikan ESDM`, halaman: benih.halaman.kapasitas_mw, url: benih.url, tanggal: benih.tanggal_ambil, tingkat_bukti: 'resmi' } } };
+  });
+}
 
 export function bangunWilayah() {
   const ruedPub = fs.existsSync(path.join(ROOT, 'public/data/rued.json')) ? pub('rued.json').baris : [];
@@ -267,6 +281,10 @@ if (langsung && process.argv.includes('--selftest')) {
     d.emisi = emisi.get(d.kode) || null;
     fs.writeFileSync(path.join(dir, f), JSON.stringify(d) + '\n');
   }
+} else if (langsung && process.argv.includes('kapasitas')) {
+  const teks = fs.readFileSync(path.join(ROOT, 'public/data/wilayah.json'), 'utf8'), w = JSON.parse(teks);
+  w.baris = terapkanKapasitas(w.baris);
+  fs.writeFileSync(path.join(ROOT, 'public/data/wilayah.json'), JSON.stringify(w, null, /^\{\s*\n/.test(teks) ? 1 : 0) + (teks.endsWith('\n') ? '\n' : ''));
 } else if (langsung && process.argv.includes('bps')) {
   // Hanya identitas dan penerangan di wilayah.json, format berkas dipertahankan.
   const teks = fs.readFileSync(path.join(ROOT, 'public/data/wilayah.json'), 'utf8'), w = JSON.parse(teks);

@@ -639,7 +639,7 @@
     "kode": "16",
     "provinsi": "Sumatera Selatan",
     "potensi_mw": 1450,
-    "terpasang_mw": 158
+    "terpasang_mw": 213
    },
    {
     "kode": "17",
@@ -675,7 +675,7 @@
     "kode": "32",
     "provinsi": "Jawa Barat",
     "potensi_mw": 4420,
-    "terpasang_mw": 1231
+    "terpasang_mw": 1261
    },
    {
     "kode": "33",
@@ -693,7 +693,7 @@
     "kode": "35",
     "provinsi": "Jawa Timur",
     "potensi_mw": 1299,
-    "terpasang_mw": 0
+    "terpasang_mw": 34
    },
    {
     "kode": "36",
@@ -1252,6 +1252,7 @@
     "pj_0241",
     "pj_0231",
     "pj_0239",
+    "pj_0235",
     "pj_0240",
     "pj_0237"
    ],

@@ -361,8 +361,8 @@ function tKapasitas() {
   const S = [["Coal", "tr.src.batubara", true], ["Gas", "tr.src.gas"], ["Hydro", "tr.src.hidro"], ["Wind", "tr.src.bayu"], ["Solar", "tr.src.surya"]];
   const seri = S.map(([k, l, so]) => { const m = fk(k); return { nama: t(l), v: th.map((y) => m[y] ?? null), sorot: !!so }; });
   const bu = seri[0].v.filter((x) => x != null);
-  const p = D.stat.baris.filter((r) => r.kapasitas_terpasang_mw.PLTP > 0 || r.kapasitas_terpasang_mw["PLTA/M"] >= 20).map((r) => {
-    const kp = r.kapasitas_terpasang_mw, pr = r.produksi_pln_gwh, hy = pr.PLTA + pr.PLTM + pr.PLTMH;
+  const p = D.stat.baris.filter((r) => r.kapasitas_2024_mw.PLTP > 0 || r.kapasitas_2024_mw["PLTA/M"] >= 20).map((r) => {
+    const kp = r.kapasitas_2024_mw, pr = r.produksi_pln_gwh, hy = pr.PLTA + pr.PLTM + pr.PLTMH;
     const cf = (v) => (v != null && v > 0 && v <= 100 ? v : null);
     return { kode: r.kode, nama: r.provinsi, ptp: kp.PLTP, ptpG: pr.PLTP, ptpF: cf(H.faktorKapasitasProv(pr.PLTP, kp.PLTP)), hy: kp["PLTA/M"], hyG: hy, hyF: cf(H.faktorKapasitasProv(hy, kp["PLTA/M"])) };
   });

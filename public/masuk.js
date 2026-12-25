@@ -166,6 +166,7 @@ if (halaman === "masuk") {
       location.assign(d && d.wajib_ganti ? "/ganti-sandi?ke=" + encodeURIComponent(ke) : ke);
     });
   });
+  kirim.disabled = false; // terkunci di HTML sampai penangan submit terpasang: tanpa itu peramban mengirim formulir sendiri
 
   /* ---------- langkah kedua (TOTP, opt-in): tiket dari /api/masuk, atau dari fragmen #totp= sesudah Google ----------
      Satu isian (bukan enam kotak) dengan autocomplete="one-time-code" dan inputmode="numeric"; petunjuk di ATAS isian.
@@ -233,7 +234,7 @@ if (halaman === "masuk") {
   const hash = new URLSearchParams(location.hash.slice(1));
   const token = hash.get("t") || hash.get("token") || params.get("token") || "";
   try { const u = new URL(location.href); u.searchParams.delete("token"); u.hash = ""; history.replaceState(null, "", u); } catch (e) {}
-  if (!token) { form.querySelector("button").disabled = true; tampilPesan("galat", t("aktivasi.tanpa_token")); }
+  if (!token) tampilPesan("galat", t("aktivasi.tanpa_token"));
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const baru = $("baru").value;
@@ -245,6 +246,7 @@ if (halaman === "masuk") {
       $("selesai").hidden = false;
     });
   });
+  kirim.disabled = !token;
 } else if (halaman === "ganti-sandi") {
   if (!saya.masuk) location.replace("/masuk?ke=" + encodeURIComponent("/ganti-sandi"));
   else form.hidden = false;
@@ -261,4 +263,5 @@ if (halaman === "masuk") {
       $("selesai").hidden = false;
     });
   });
+  kirim.disabled = false;
 }

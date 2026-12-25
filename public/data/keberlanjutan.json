@@ -27,9 +27,97 @@
      "jenis": "indeks",
      "url": "https://www.pge.pertamina.com/en/report",
      "judul": "Halaman laporan PGE (2022-2025 berupa tautan Google Drive)"
+    },
+    {
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "tahun": 2025,
+     "jenis": "keberlanjutan",
+     "url": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf"
     }
    ],
    "metrik": [
+    {
+     "kunci": "emisi_s1",
+     "tahun": 2022,
+     "nilai": 119143.41,
+     "satuan": "tCO2e",
+     "sumber": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf",
+     "hal": 115,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "emisi_s2",
+     "tahun": 2022,
+     "nilai": 2752.19,
+     "satuan": "tCO2e",
+     "sumber": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf",
+     "hal": 116,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "emisi_s1",
+     "tahun": 2023,
+     "nilai": 89567.05,
+     "satuan": "tCO2e",
+     "sumber": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf",
+     "hal": 115,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "catatan": "halaman 119 laporan yang sama menulis 89.159,78"
+    },
+    {
+     "kunci": "emisi_s2",
+     "tahun": 2023,
+     "nilai": 1854.82,
+     "satuan": "tCO2e",
+     "sumber": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf",
+     "hal": 116,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "emisi_s1",
+     "tahun": 2024,
+     "nilai": 92222.91,
+     "satuan": "tCO2e",
+     "sumber": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf",
+     "hal": 115,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "emisi_s2",
+     "tahun": 2024,
+     "nilai": 2294.86,
+     "satuan": "tCO2e",
+     "sumber": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf",
+     "hal": 116,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "emisi_s1",
+     "tahun": 2025,
+     "nilai": 89909.24,
+     "satuan": "tCO2e",
+     "sumber": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf",
+     "hal": 115,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "kunci": "emisi_s2",
+     "tahun": 2025,
+     "nilai": 2889.72,
+     "satuan": "tCO2e",
+     "sumber": "https://files.pertaminapge.com/file-media/2026/10/laporan-keberlanjutan-2025.pdf",
+     "hal": 116,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
     {
      "kunci": "emisi_s1",
      "tahun": 2020,
@@ -689,9 +777,39 @@
      "jenis": "penjaminan",
      "url": "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf",
      "judul": "Pernyataan penjaminan laporan keberlanjutan 2024"
+    },
+    {
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "tahun": 2025,
+     "jenis": "penjaminan",
+     "url": "https://www.medcoenergi.com/uploads/sreports/2025/Assurance_SR2025_ENG.pdf",
+     "judul": "Pernyataan penjaminan laporan keberlanjutan 2025"
     }
    ],
    "metrik": [
+    {
+     "kunci": "emisi_s1",
+     "tahun": 2025,
+     "nilai": 5239934.99,
+     "satuan": "tCO2e",
+     "sumber": "https://www.medcoenergi.com/uploads/sreports/2025/Assurance_SR2025_ENG.pdf",
+     "hal": 23,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "catatan": "EST. jumlah segmen migas dan listrik (hitungan sendiri)"
+    },
+    {
+     "kunci": "emisi_s2",
+     "tahun": 2025,
+     "nilai": 96433.05,
+     "satuan": "tCO2e",
+     "sumber": "https://www.medcoenergi.com/uploads/sreports/2025/Assurance_SR2025_ENG.pdf",
+     "hal": 25,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "catatan": "EST. jumlah segmen migas dan listrik (hitungan sendiri), berbasis lokasi"
+    },
     {
      "kunci": "emisi_s1",
      "tahun": 2024,
@@ -747,9 +865,37 @@
      "tahun": 2022,
      "jenis": "keberlanjutan",
      "url": "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf"
+    },
+    {
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "tahun": 2025,
+     "jenis": "keberlanjutan",
+     "url": "https://assets.thisistbs.com/01042025_TBS_ESGReport_Compressed.pdf"
     }
    ],
    "metrik": [
+    {
+     "kunci": "emisi_s1",
+     "tahun": 2025,
+     "nilai": 629088,
+     "satuan": "tCO2e",
+     "sumber": "https://assets.thisistbs.com/01042025_TBS_ESGReport_Compressed.pdf",
+     "hal": 19,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25",
+     "catatan": "PLTU dilepas Maret dan Mei 2025"
+    },
+    {
+     "kunci": "emisi_s2",
+     "tahun": 2025,
+     "nilai": 17582,
+     "satuan": "tCO2e",
+     "sumber": "https://assets.thisistbs.com/01042025_TBS_ESGReport_Compressed.pdf",
+     "hal": 19,
+     "bukti": "resmi",
+     "tanggal": "2026-12-25"
+    },
     {
      "kunci": "tenaga_kerja",
      "tahun": 2020,

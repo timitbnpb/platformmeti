@@ -24,7 +24,7 @@ Sumber tunggal: blok `:root` di `public/inti/tema.css`. Hex hanya boleh ada di b
 
 | Token | Terang | Gelap | Dipakai untuk |
 | --- | --- | --- | --- |
-| `--meti-navy` | `#0A5C47` | sama | Hijau tua logo; dasar mode kontras tinggi |
+| `--meti-navy` | `#0A5C47` | sama | Hijau tua logo; dasar gelap |
 | `--meti-petrol` | `#1E7FA8` | sama | Biru petrol logo; gradien kaki |
 | `--meti-teal` | `#12896B` | sama | Teal logo. Bukan warna teks |
 | `--meti-cyan` | `#4AA9E0` | sama | Biru langit logo; isian dan gradien |
@@ -59,8 +59,8 @@ Sumber tunggal: blok `:root` di `public/inti/tema.css`. Hex hanya boleh ada di b
 | `--ink2` | `#46594F` | `#A7BDB4` | Teks bantu |
 | `--head` | `#0B3D31` | `#FFFFFF` | Judul dan angka besar |
 | `--ic` | `var(--ink2)` | sama | Warna ikon netral |
-| `--hitam` | `black` | sama | Hitam mutlak: kontras tinggi dan cetak |
-| `--putih` | `white` | sama | Putih mutlak: kontras tinggi dan cetak |
+| `--hitam` | `black` | sama | Hitam mutlak: cetak |
+| `--putih` | `white` | sama | Putih mutlak: cetak |
 | `--fokus` | `#1E7FA8` | `#5BB8EC` | Cincin `:focus-visible` |
 
 ### 1.3 Keadaan
@@ -178,7 +178,7 @@ Keluarga: `--display` (judul) dan `--font` (isi) sama-sama Inter yang dihosting 
 | `--lh-isi` | 1.5 | Paragraf |
 | `--ls-label` | .08em | Jarak huruf label (tur, ontologi, ringkasan) |
 
-Aturan: CSS lain tidak menulis `font-size` literal (`tests/gerbang-tipografi.test.mjs`); tanpa `text-transform:uppercase` atau small-caps (`tests/gerbang-tanpa-kapital.test.mjs`). Ukuran huruf besar diatur `public/inti/baca.css`, dipilih lewat tombol di kaki (`bacaHtml`, `pasangBaca` di `/inti/baca.js`, kunci `jm-huruf`). Mode kontras tinggi (`data-kontras="tinggi"`, kunci `jm-kontras`) menimpa token warna di berkas yang sama.
+Aturan: CSS lain tidak menulis `font-size` literal (`tests/gerbang-tipografi.test.mjs`); tanpa `text-transform:uppercase` atau small-caps (`tests/gerbang-tanpa-kapital.test.mjs`). Pilihan kontras tinggi dan ukuran huruf di kaki dihapus (pemilik 25 Des 2026); pembesaran memakai zum peramban.
 
 ### 1.9 Token per elemen
 
@@ -727,7 +727,7 @@ Katalog berupa paket `/data/ruang_analisis*.json` dengan indeks `/data/indeks_gr
 
 ## 6. Kelas utama `jm-*` (ringkas)
 
-CSS bersama: `jm.css` (komponen), `gaya.css` (dasar, tombol, isian, kartu, keadaan, kaki), `kepala.css`, `kh.css`, `baca.css`, `modul.css`, `lonceng.css`, `borang.css`, `istilah.css`.
+CSS bersama: `jm.css` (komponen), `gaya.css` (dasar, tombol, isian, kartu, keadaan, kaki), `kepala.css`, `kh.css`, `modul.css`, `lonceng.css`, `borang.css`, `istilah.css`.
 
 | Kelas | Arti |
 | --- | --- |

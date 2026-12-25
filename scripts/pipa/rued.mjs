@@ -57,7 +57,7 @@ export function bangun() {
     const w = wil.get(prov.kode);
     const k = w?.listrik?.kapasitas_jenis_mw;
     const ebtMw = k ? EBT.reduce((a, j) => a + (k[j] || 0), 0) : null;
-    const real = k ? { tahun: k.tahun, ebt_mw: ebtMw, total_mw: k.total, pangsa_kapasitas_persen: k.total ? +(100 * ebtMw / k.total).toFixed(1) : null, sumber_url: k.url, catatan: 'pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan 2024; bukan bauran energi primer, jadi hanya pembanding kasar' } : null;
+    const real = k ? { tahun: k.tahun, ebt_mw: ebtMw, total_mw: k.total, pangsa_kapasitas_persen: k.total ? +(100 * ebtMw / k.total).toFixed(1) : null, sumber_url: k.url, catatan: 'pangsa kapasitas terpasang energi terbarukan (PLTA+PLTB+PLT bio+PLTP+PLTS) dari Statistik Ketenagalistrikan ' + k.tahun + '; bukan bauran energi primer, jadi hanya pembanding kasar' } : null;
     return {
       kode: prov.kode, provinsi: prov.nama, perda: `${r.nomor}/${r.tahun}`, judul: r.judul, perda_id: id,
       target: x25 == null ? null : { ebt_2025_persen: x25, ebt_akhir: { tahun: thAkhir, persen: xAkhir }, jenis, ...(tambah || {}) },

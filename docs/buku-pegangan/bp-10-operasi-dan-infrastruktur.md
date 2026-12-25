@@ -1121,6 +1121,7 @@ Variabel yang hanya dibaca skrip terminal (bukan Worker): `SEED_SANDI`, `WORKER_
 | `bangun.mjs` | `public/` menjadi `dist/` (bagian 8) |
 | `seed_lokal.mjs` | data contoh fiktif ke D1 lokal atau pratinjau; menolak produksi |
 | `buat_super.mjs` | akun super pertama lewat tautan aktivasi 72 jam; `--ulang` untuk tautan baru |
+| `cadangkan_d1.mjs` | ekspor D1 per tabel, coba pulihkan di memori, tulis hanya bila cocok |
 | `pulih_d1.mjs` | latihan pulih cadangan R2 ke pratinjau saja |
 | `uji_asap_live.mjs` | uji asap produksi, laporan di `data-panen/uji-asap/` |
 | `periksa_tautan.mjs` | periksa tautan sumber luar |
@@ -1158,7 +1159,7 @@ Semua waktu cron UTC. Variabel sakelar dipasang di Settings repo; selama bukan `
 | --- | --- | --- | --- | --- |
 | `uji.yml` | tiap push dan pull request | tidak ada | `npm ci`, `npm run uji`, lalu job `browser`: Playwright Chromium, `npm run uji:browser` | tidak ada |
 | `rilis.yml` | push ke `main` | `RILIS_AKTIF` | uji, lalu `wrangler deploy`, lalu `npm run uji:live`, gagal = `wrangler rollback`; tidak menjalankan migrasi | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` |
-| `cadangan-d1.yml` | manual, dan tiap `panen-harian` selesai di `main` | `CADANGAN_AKTIF` | ekspor D1, gzip, unggah ke `jaringan-meti-cadangan` kunci `d1/jaringan-meti-<waktu>.sql.gz`, hapus berkas lokal; tanpa artefak karena repo publik | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` |
+| `cadangan-d1.yml` | manual, dan tiap `panen-harian` selesai di `main` | `CADANGAN_AKTIF` | ekspor D1 per tabel, coba pulihkan, gzip, unggah ke `jaringan-meti-cadangan` kunci `d1/jaringan-meti-<waktu>.sql.gz`, hapus berkas lokal; tanpa artefak karena repo publik | `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID` |
 | `pantau.yml` | manual, dan tiap `panen-harian` selesai | tidak ada | `/masuk` 200, `/api/status` 200, `/` 302 (basi, lihat Perlu dicek); gagal = surel GitHub | tidak ada |
 | `panen-harian.yml` | `30 17 * * *` dan manual | `BOT_AKTIF` | berita, IDXCarbon, pengadaan; berita lolos uji digabung otomatis (D25) | `BPS_KUNCI`, `EIA_KUNCI`, `EMBER_KUNCI`, `COMTRADE_KUNCI`, `OPENALEX_KEY`, `GITHUB_TOKEN` |
 | `panen-mingguan.yml` | `0 18 * * 1` dan manual | `BOT_AKTIF` | JDIH, BPK, Amdalnet, siaran pers, OpenAlex, Crossref, DOAJ, Wikidata, DPR, HBA; PR | sama |
@@ -1236,7 +1237,7 @@ Penerbit saat ini Workers Builds: tiap push ke `main` tayang tanpa menunggu uji 
 Urutan bila rilis memuat migrasi (OPERASIONAL bagian d):
 
 1. `npx wrangler d1 migrations list jaringan-meti --remote`.
-2. Ambil cadangan (Run workflow `cadangan-d1`, atau `wrangler d1 export` ke berkas di luar repo lalu hapus).
+2. Ambil cadangan (Run workflow `cadangan-d1`, atau `node scripts/mesin/cadangkan_d1.mjs --keluar=<berkas .sql di luar repo>` lalu hapus).
 3. `npx wrangler d1 migrations apply jaringan-meti --remote`.
 4. Baru dorong kode.
 
@@ -1374,7 +1375,6 @@ Sesudah insiden: tulis kronologi singkat (gejala, sebab akar, perbaikan) dan tam
 
 - `pantau.yml` mengharapkan `/` menjawab 302 untuk tamu, padahal sejak beranda publik (E-02) `src/worker.js` menjawab 200 (diuji dengan memanggil Worker tanpa sesi, 25 Des 2026). Selama belum dibetulkan, workflow itu gagal tiap jalan dan peringatannya tidak berarti.
 - Apakah variabel `RILIS_AKTIF`, `CADANGAN_AKTIF`, `BOT_AKTIF` sudah dipasang di GitHub, apakah lifecycle R2 sudah ada, dan apakah cadangan pernah berhasil dipulihkan. Tidak bisa dibuktikan dari repo.
-- `OPERASIONAL.md` bagian (b) menyebut jadwal harian cadangan belum dipasang; `cadangan-d1.yml` sekarang terpicu tiap `panen-harian` selesai.
 - D23 menyebut secret `BOT_RAHASIA` untuk rute bot; tidak ada rujukan `env.BOT_RAHASIA` di `src/`.
 - Komentar `src/foto_berita.js`, `src/kelayakan.js`, dan logo di `src/direktori.js` menyebut rute publik, tetapi router menagih sesi untuk ketiganya.
 - `CHANGELOG.md` memberi tanggal 26 Desember 2026 untuk 1.0.0, sehari sesudah tanggal buku ini.

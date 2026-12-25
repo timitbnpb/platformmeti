@@ -780,7 +780,7 @@ export function bangun(elemen, ctx, tgl, celahMasukan = []) {
     const anggota = [...provKeSis].filter(([, v]) => v.sis === s.id).map(([k, v]) => [k, v.f, v.dasar]).sort((a, b) => cmp(a[0], b[0])); // provinsi ditetapkan: > 50% MW PLN tertempel; bila tanpa mayoritas MW, > 50% gardu provinsi itu
     if (!anggota.length || !(s.mw_pln > 0)) return tak('Tak ada provinsi yang mayoritas (> 50%) MW PLN-nya tertempel ke sistem ini, atau tak ada MW PLN');
     const prod = {}; for (const [k] of anggota) for (const [t, v] of Object.entries(baruProd.get(k).produksi_pln_gwh)) if (t !== 'total') prod[t] = (prod[t] || 0) + v;
-    const bo = bauran(prod), cap = anggota.reduce((t, [k]) => t + (baruProd.get(k).kapasitas_terpasang_mw.total || 0), 0), fk = cap ? bo.total / (cap * 8.76) : Infinity;
+    const bo = bauran(prod), cap = anggota.reduce((t, [k]) => t + (baruProd.get(k).kapasitas_2024_mw.total || 0), 0), fk = cap ? bo.total / (cap * 8.76) : Infinity;
     if (!(fk <= 1)) return tak(`Faktor kapasitas ${R(fk, 2)} > 1 (produksi ${bo.total} GWh vs kapasitas terpasang provinsi anggota ${cap} MW): alokasi tak masuk akal`);
     const wr = WIL_RUPTL(terbesarProv(s)), pembanding_ruptl = TP.pembanding_emisi.filter((e) => e.wilayah === wr && e.faktor_t_co2_mwh).map((e) => ({ id: e.id, skenario: e.skenario, faktor_t_co2_mwh: e.faktor_t_co2_mwh, src: e.src, ket: 'Proyeksi RUPTL 2025-2034 per wilayah RUPTL (' + wr + '); bukan realisasi 2024' }));
     return { ...dasar, ...bo, provinsi: anggota.map(([k]) => k), dasar_penetapan: Object.fromEntries(anggota.map(([k, f, d]) => [k, d + ' ' + Math.round(f * 100) + '%'])), mw_pln: s.mw_pln, kapasitas_statistik_mw: R(cap), faktor_kapasitas: R(fk, 2), pembanding_ruptl };

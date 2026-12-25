@@ -938,7 +938,7 @@
    "bukti": "resmi"
   },
   "d_stat": {
-   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi",
+   "judul": "Statistik Ketenagalistrikan 2025: kapasitas terpasang per provinsi",
    "penerbit": "Ditjen Ketenagalistrikan ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -2095,8 +2095,8 @@
     {
      "k": "terpasang_mw",
      "l": {
-      "id": "Terpasang PLTP 2024 (MW)",
-      "en": "Installed PLTP 2024 (MW)"
+      "id": "Terpasang PLTP 2025 (MW)",
+      "en": "Installed PLTP 2025 (MW)"
      },
      "num": true,
      "d": 0
@@ -2188,7 +2188,7 @@
      "proyek": 6,
      "mw": 410,
      "operasi_mw": 146,
-     "terpasang_mw": 158,
+     "terpasang_mw": 213,
      "potensi_mw": 1450,
      "wkp": "-"
     },
@@ -2268,7 +2268,7 @@
      "proyek": 17,
      "mw": 1570,
      "operasi_mw": 1132,
-     "terpasang_mw": 1231,
+     "terpasang_mw": 1261,
      "potensi_mw": 4420,
      "nama": "Kamojang",
      "jenis": "WKP",
@@ -2315,7 +2315,7 @@
      "proyek": 3,
      "mw": 240,
      "operasi_mw": 35,
-     "terpasang_mw": 0,
+     "terpasang_mw": 34,
      "potensi_mw": 1299,
      "nama": "Songgoriti",
      "jenis": "WKP",
@@ -2623,8 +2623,8 @@
     }
    ],
    "catatan": {
-    "id": "Proyek dan MW dari basis proyek METI (status apa pun, bukan hanya beroperasi); terpasang dari Statistik Ketenagalistrikan 2024 (semua pengusaha); potensi dari RUEN 2015 atau HEESI 2025 (sumbernya tertera di basis peluang). Sel kosong berarti tidak ada angka terbuka.",
-    "en": "Projects and MW come from the METI project base (any status, not only operating); installed from the 2024 Electricity Statistics (all operators); potential from RUEN 2015 or HEESI 2025 (source recorded in the opportunity base). An empty cell means no open figure."
+    "id": "Proyek dan MW dari basis proyek METI (status apa pun, bukan hanya beroperasi); terpasang dari Statistik Ketenagalistrikan 2025 (semua pengusaha); potensi dari RUEN 2015 atau HEESI 2025 (sumbernya tertera di basis peluang). Sel kosong berarti tidak ada angka terbuka.",
+    "en": "Projects and MW come from the METI project base (any status, not only operating); installed from the 2025 Electricity Statistics (all operators); potential from RUEN 2015 or HEESI 2025 (source recorded in the opportunity base). An empty cell means no open figure."
    }
   },
   "9": {
@@ -4026,7 +4026,7 @@
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 40,
-     "status": "rencana",
+     "status": "konstruksi",
      "cod": 2026,
      "pemilik": "Electricity Generating PCL",
      "id_organisasi": "in_9d25098c0a",
@@ -4152,7 +4152,7 @@
      "prov": "Jawa Barat",
      "kode": "32",
      "mw": 30,
-     "status": "rencana",
+     "status": "konstruksi",
      "cod": 2027,
      "pemilik": "SH-PLN",
      "id_organisasi": null,

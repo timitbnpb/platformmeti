@@ -63,7 +63,7 @@ function gambarSaring() {
   document.getElementById("q").value = S.q;
   document.getElementById("hapus").dataset.aksi = "reset";
   document.getElementById("hapus").hidden = !adaFilter();
-  document.getElementById("tampil").innerHTML = ["daftar", "linimasa"].map((v) => `<button type="button" role="tab" data-tampil="${v}" aria-selected="${S.tampil === v}">${ikon(v === "daftar" ? "daftar2" : "linimasa", 18)}<span>${esc(t("reg.tampil." + v))}</span></button>`).join("");
+  document.getElementById("tampil").innerHTML = ["daftar", "linimasa"].map((v) => `<button type="button" data-tampil="${v}" aria-pressed="${S.tampil === v}">${ikon(v === "daftar" ? "daftar2" : "linimasa", 18)}<span>${esc(t("reg.tampil." + v))}</span></button>`).join("");
 }
 
 const pilRegHtml = (r) => `<span class="jm-pil ${kelasStatus(r.status)}">${esc(label("reg.status.", r.status))}</span>`;
@@ -459,7 +459,7 @@ async function main() {
     { k: "kewenangan", ikon: "bendera", teks: "kw.tab", panel: "panelKewenangan", muat: () => import("/regulasi_kewenangan.js") },
   ] });
   document.getElementById("daftar-reg").innerHTML = exHtml({ id: "ex-reg", ikon: "regulasi", topik: t("reg.ex.ey.daftar"), judulHtml: "", subHtml: " ", aksiHtml: " ",
-    isiHtml: `<div class="jm-saring" id="saring"></div><div class="jm-alat"><div class="jm-tab" role="tablist" id="tampil"></div><p class="jm-hitung sr" id="hitung" role="status"></p></div><div id="isi"></div><div class="jm-hal" id="hal"></div>` });
+    isiHtml: `<div class="rg-alat"><div class="jm-saring" id="saring"></div><div class="jm-alih" role="group" aria-label="${esc(t("reg.tampil.grup"))}" id="tampil"></div></div><p class="jm-hitung sr" id="hitung" role="status"></p><div id="isi"></div><div class="jm-hal" id="hal"></div>` });
   const exr = document.getElementById("ex-reg"); exr.dataset.relLabel = t("reg.rel.daftar"); exr.dataset.relIkon = "daftar2";
   const idAwal = bacaUrl();
   const mulai = async () => { if (await muatData()) { gambarSemua(); if (idAwal && D.byId.has(idAwal)) bukaProfil(idAwal); } };
@@ -479,7 +479,7 @@ async function main() {
   document.getElementById("tampil").addEventListener("click", (e) => {
     const b = e.target.closest("[data-tampil]"); if (!b) return;
     S.tampil = b.dataset.tampil; S.hal = 1;
-    for (const x of document.querySelectorAll("#tampil button")) x.setAttribute("aria-selected", String(x === b)); // chrome urgent
+    for (const x of document.querySelectorAll("#tampil button")) x.setAttribute("aria-pressed", String(x === b)); // chrome urgent
     tunda();
   });
   document.getElementById("grafik-reg").addEventListener("click", klikGrafik);

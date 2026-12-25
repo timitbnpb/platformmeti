@@ -57,9 +57,9 @@ export function rakit() {
   const baris = SISTEM.map((s) => {
     const rows = st.baris.filter((b) => s.prov.includes(b.kode));
     const kapasitas = {}, produksi = {};
-    for (const [g, ks] of Object.entries(KAP)) kapasitas[g] = Math.round(rows.reduce((a, r) => a + jum(r.kapasitas_terpasang_mw, ks), 0));
+    for (const [g, ks] of Object.entries(KAP)) kapasitas[g] = Math.round(rows.reduce((a, r) => a + jum(r.kapasitas_2024_mw, ks), 0));
     for (const [g, ks] of Object.entries(PROD)) produksi[g] = Math.round(rows.reduce((a, r) => a + jum(r.produksi_pln_gwh, ks), 0));
-    const kapTot = rows.reduce((a, r) => a + (r.kapasitas_terpasang_mw.total || 0), 0), prodTot = rows.reduce((a, r) => a + (r.produksi_pln_gwh.total || 0), 0);
+    const kapTot = rows.reduce((a, r) => a + (r.kapasitas_2024_mw.total || 0), 0), prodTot = rows.reduce((a, r) => a + (r.produksi_pln_gwh.total || 0), 0);
     const ebtMw = EBT.reduce((a, g) => a + kapasitas[g], 0), ebtGwh = EBT.reduce((a, g) => a + produksi[g], 0);
     const sub = s.sub.map((id) => kea.sistem.find((x) => x.id === id)).filter(Boolean);
     const acuan = s.rm ? kea.sistem.find((x) => x.id === s.rm) : null;

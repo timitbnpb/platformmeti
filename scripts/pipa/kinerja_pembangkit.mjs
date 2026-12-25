@@ -13,7 +13,7 @@ export const SUMBER = [
   { id: 's-ruptl-kap', judul: 'RUPTL PLN 2025-2034, Tabel 4.19 Realisasi Kapasitas Terpasang Pembangkit Indonesia (MW), kolom 2024 sampai Oktober (milik sendiri + sewa + IPP/excess power; tanpa Batam, tanpa pembangkit proyek)', penerbit: 'PT PLN (Persero); disahkan Kementerian ESDM', tahun: 2025, url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf', tingkat_bukti: 'resmi' },
   { id: 's-ruptl-energi', judul: 'RUPTL PLN 2025-2034, Tabel 5.128 Komposisi Produksi Energi Listrik Berdasarkan Jenis Bahan Bakar Indonesia (GWh), Skenario RE Base, tahun 2025 (hlm V-234)', penerbit: 'PT PLN (Persero); disahkan Kementerian ESDM', tahun: 2025, url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/b967d-ruptl-pln-2025-2034-pub-.pdf', tingkat_bukti: 'resmi' },
 ];
-// id teknologi -> kolom produksi (statistik_pln.produksi_pln_gwh), kolom kapasitas ESDM, kapasitas RUPTL 2024 (MW), energi rencana RUPTL 2025 (GWh).
+// id teknologi -> kolom produksi (statistik_pln.produksi_pln_gwh), kolom kapasitas ESDM 2024 (kapasitas_2024_mw, setahun dengan produksi), kapasitas RUPTL 2024 (MW), energi rencana RUPTL 2025 (GWh).
 // Kapasitas RUPTL = penjumlahan kolom Milik Sendiri + Sewa + Excess/IPP pada Tabel 4.19 (2024).
 export const TEK = [
   { id: 'pltu', grup: 'fosil', prod: ['PLTU'], kap: ['PLTU/MT', 'PLTGB'], ruptl_mw: [19441.9, 105, 18892.9, 1585], rencana_gwh: 241418, rencana_pakai: true, rencana_ket: 'RUPTL batubara 2025' },
@@ -42,14 +42,14 @@ export function bangun() {
   const nas = [];
   for (const T of TEK) {
     const produksi = Math.round(S.baris.reduce((s, b) => s + jum(b.produksi_pln_gwh, T.prod), 0) * 100) / 100;
-    const kapEsdm = S.baris.reduce((s, b) => s + jum(b.kapasitas_terpasang_mw, [T.kap].flat()), 0);
+    const kapEsdm = S.baris.reduce((s, b) => s + jum(b.kapasitas_2024_mw, [T.kap].flat()), 0);
     const kapRuptl = Math.round(T.ruptl_mw.reduce((a, b) => a + b, 0) * 10) / 10;
     nas.push({ id: T.id, grup: T.grup, produksi_gwh: produksi, kapasitas_ruptl_mw: kapRuptl, kapasitas_esdm_mw: kapEsdm, fk_aktual: fk(produksi, kapRuptl), fk_batas_bawah: fk(produksi, kapEsdm),
       rencana_gwh_2025: T.rencana_gwh, fk_rencana: T.rencana_pakai ? fk(T.rencana_gwh, kapRuptl) : null, alasan_rencana_kosong: T.rencana_pakai ? null : T.alasan,
       sumber_ids: ['s-esdm', 's-ruptl-kap', 's-ruptl-energi'], tingkat_bukti: 'resmi', tanggal: TGL });
   }
   const wilayah = S.baris.map((b) => ({ kode: b.kode, provinsi: b.provinsi, tek: Object.fromEntries(TEK.map((T) => {
-    const kap = jum(b.kapasitas_terpasang_mw, [T.kap].flat()), p = Math.round(jum(b.produksi_pln_gwh, T.prod) * 100) / 100;
+    const kap = jum(b.kapasitas_2024_mw, [T.kap].flat()), p = Math.round(jum(b.produksi_pln_gwh, T.prod) * 100) / 100;
     const f = fk(p, kap), ganjil = f != null && f > 100; // produksi melebihi kapasitas (mis. listrik impor Sarawak tercatat sebagai PLTA Kalbar): bukan faktor kapasitas
     return [T.id, { kap_mw: kap, prod_gwh: p, fk: ganjil ? null : f, ...(ganjil ? { anomali: true } : {}) }];
   })), sumber_ids: ['s-esdm'], tingkat_bukti: 'resmi', tanggal: TGL }));

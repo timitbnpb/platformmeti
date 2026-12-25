@@ -31,7 +31,7 @@ export function bangun() {
   }
   const sistemTerisolasi = [];
   const baris = ST.baris.map((b) => {
-    const pltdMw = b.kapasitas_terpasang_mw?.PLTD ?? null, pltdGwh = b.produksi_pln_gwh?.PLTD ?? null, tot = b.produksi_pln_gwh?.total ?? null;
+    const pltdMw = b.kapasitas_2024_mw?.PLTD ?? null, pltdGwh = b.produksi_pln_gwh?.PLTD ?? null, tot = b.produksi_pln_gwh?.total ?? null;
     const sis = (bpp.get(b.kode)?.sistem || []).filter((x) => x.tingkat === 'sub' || x.tingkat === 'generik');
     for (const x of sis.filter((y) => y.tingkat === 'sub')) sistemTerisolasi.push({ kode: b.kode, provinsi: b.provinsi, nama: x.nama, bpp_rp_kwh: x.rp_kwh, sen_usd: x.sen_usd });
     const pr = dedies.get(b.kode) || [];
