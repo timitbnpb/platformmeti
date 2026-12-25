@@ -63,14 +63,14 @@ function rangka() {
   tbPerusahaan(); tbPpa();
 }
 
-const namaSel = (p) => `<span class="ih-tn kr-nm">${mono(p.nama, p.logo)}<span><b>${esc(p.nama)}</b>${p.kelompok === "beroperasi" ? `<small>${bendera(p.negara)}${esc(t("kr2.asing"))}</small>` : `<small>${bendera("ID")}${esc(t("kr2.kantor"))}</small>`}${p.id === "k_app" || p.id === "k_app-sinar-mas" ? `<small>${esc(t("kr2.app"))}</small>` : ""}</span></span>`;
+const namaSel = (p) => `<span class="ih-tn kr-nm">${mono(p.nama, p.logo)}<span><b>${p.organisasi_id ? `<a class="ih-tautan" href="/o/${esc(p.organisasi_id)}">${esc(p.nama)}</a>` : esc(p.nama)}</b>${p.kelompok === "beroperasi" ? `<small>${bendera(p.negara)}${esc(t("kr2.asing"))}</small>` : `<small>${bendera("ID")}${esc(t("kr2.kantor"))}</small>`}${p.id === "k_app" || p.id === "k_app-sinar-mas" ? `<small>${esc(t("kr2.app"))}</small>` : ""}</span></span>`;
 function tbPerusahaan() {
   const baris = d.perusahaan.filter((p) => stat === "semua" || p.sbti?.status === stat);
   const th = (v) => (v ? ` <small class="kr-th">${v}</small>` : "");
   tabel($("tb-p"), { satuan: "kr2.u.perusahaan", per: 10, urutAwal: 0, menurun: false, kolom: [
     { label: t("kr2.c.nama"), v: (p) => p.nama, f: namaSel },
     { label: t("kr2.c.sektor"), v: (p) => sek(p.sektor_grup), f: (p) => esc(sek(p.sektor_grup)) || kosong },
-    { label: t("kr2.c.sbti"), v: (p) => stRank(p.sbti?.status), f: (p) => (p.sbti?.status ? pilSt(p.sbti.status) + th(p.sbti.tahun_sasaran) : kosong) },
+    { label: t("kr2.c.sbti"), v: (p) => stRank(p.sbti?.status), f: (p) => (p.sbti?.status ? pilSt(p.sbti.status) + th(p.sbti.tahun_sasaran) + (p.sbti.klasifikasi ? ` <small class="kr-th">${esc(p.sbti.klasifikasi)}</small>` : "") : kosong) },
     { label: t("kr2.c.nz"), v: (p) => stRank(p.sbti?.net_zero), f: (p) => (p.sbti?.net_zero ? pilSt(p.sbti.net_zero) + th(p.sbti.tahun_net_zero) : kosong) },
     { label: t("kr2.c.re"), v: (p) => p.re100?.tahun_target ?? 9999, num: true, f: (p) => (p.re100 ? pilRe(p.re100) : kosong) },
   ], baris });

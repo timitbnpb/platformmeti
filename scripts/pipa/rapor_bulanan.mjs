@@ -98,9 +98,12 @@ export function periodeAda(D) {
   return { bulanan: [...bulan].sort().reverse(), tahunan: [...tahun].sort().reverse() };
 }
 
+/** Putaran lelang dalam bentuk baris rapor bulanan. */
+export const barisTender = (l) => l.putaran.map((p) => ({ id: p.id, judul: p.nama, tahap: p.tahap, tanggal: p.tanggal, rencana_mw: p.kapasitas_mw }));
+
 export function dataTriwulan() {
   return { target: baca('target.json'), capaian: baca('target_realisasi.json'), ember: baca('ember_bulanan.json'), peristiwa: baca('peristiwa_ebt.json'), proyek: baca('proyek_peristiwa.json'),
-    lelang: baca('lelang.json'), tender: baca('tender.json'), regulasi: baca('regulasi.json'), dana: baca('pendanaan_internasional.json') };
+    lelang: baca('lelang.json'), regulasi: baca('regulasi.json'), dana: baca('pendanaan_internasional.json') };
 }
 
 function tulisTriwulan(dir) {
@@ -117,7 +120,7 @@ if (process.argv[1] === new URL(import.meta.url).pathname) {
     console.log('rapor:', triwulanan.length, 'triwulanan');
   } else {
     // berita yang tidak bertopik energi (tanpa topik, atau hanya industri umum) tidak ikut rapor
-    const D = { proyek: baca('proyek.json').baris, berita: baca('berita.json').baris.filter((b) => b.kepakaran?.some((k) => k !== 'industri')), regulasi: baca('regulasi.json').baris, tender: baca('tender.json').baris, pendanaan: baca('pendanaan_internasional.json').baris };
+    const D = { proyek: baca('proyek.json').baris, berita: baca('berita.json').baris.filter((b) => b.kepakaran?.some((k) => k !== 'industri')), regulasi: baca('regulasi.json').baris, tender: barisTender(baca('lelang.json')), pendanaan: baca('pendanaan_internasional.json').baris };
     const { bulanan, tahunan } = periodeAda(D);
     for (const p of bulanan) tulis(path.join(dir, p + '.json'), rapor('bulanan', p, D));
     for (const p of tahunan) tulis(path.join(dir, p + '.json'), rapor('tahunan', p, D));

@@ -536,8 +536,8 @@ export function bangun(tanggal) {
   B('lelang-peserta', ['/lelang'], 'pasar', ['lelang'], [lel.filter((b) => isi(b.peserta_jumlah)).length, lel.length],
     ['Hanya {p} putaran lelang yang menyebut jumlah pesertanya.', 'Only {p} procurement rounds disclose how many bidders took part.'],
     ['Tingkat persaingan sulit dinilai dari luar.', 'How competitive the rounds were is hard to judge from outside.'], METLEL);
-  const tdr = baca('tender').baris;
-  B('tender-selesai', ['/lelang', '/panas-bumi'], 'pasar', ['tender'], hitung(tdr, (b) => b.tahap, (v) => v === 'lelang'),
+  const tdr = baca('lelang').putaran.filter((p) => p.kategori === 'pemerintah' && p.teknologi === 'panas-bumi');
+  B('tender-selesai', ['/lelang', '/panas-bumi'], 'pasar', ['lelang'], hitung(tdr, (b) => b.tahap, (v) => ['pengumuman', 'prakualifikasi', 'penawaran'].includes(v)),
     ['{p} lelang panas bumi yang dipantau belum mengumumkan hasil.', '{p} tracked geothermal tenders have not announced a result.'],
     ['Peluang masuk masih terbuka untuk pantauan, tetapi jadwalnya perlu dicek ke kementerian.', 'These remain worth watching, though schedules should be confirmed with the ministry.'],
     TEPAT(['daftar tender panas bumi yang dikumpulkan', 'the collected geothermal tender list']), { tek: 'panas-bumi' });

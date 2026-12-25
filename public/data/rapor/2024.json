@@ -23,8 +23,8 @@
    29
   ],
   "tender": [
-   0,
-   0
+   2,
+   3
   ],
   "mw_baru": [
    164.3,
@@ -94,7 +94,22 @@
   }
  ],
  "berita": [],
- "tender": [],
+ "tender": [
+  {
+   "id": "lel_hijaunesia_500",
+   "judul": "Hijaunesia: paket PLTS 500 MW (lima lokasi)",
+   "tahap": "penawaran",
+   "tanggal": "2024-04-06",
+   "mw": 500
+  },
+  {
+   "id": "lel_hidro_sulawesi_2024",
+   "judul": "PLTA Sulawesi 200 MW (rencana tender PLN)",
+   "tahap": "rencana",
+   "tanggal": "2024-06-15",
+   "mw": 200
+  }
+ ],
  "bagian": {
   "pengembang": {
    "jumlah_pengembang": 58,

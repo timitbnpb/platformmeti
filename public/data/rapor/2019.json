@@ -23,7 +23,7 @@
    17
   ],
   "tender": [
-   0,
+   2,
    0
   ],
   "mw_baru": [
@@ -104,7 +104,22 @@
   }
  ],
  "berita": [],
- "tender": [],
+ "tender": [
+  {
+   "id": "lel_bali_barat_2019",
+   "judul": "PLTS Bali Barat",
+   "tahap": "pemenang",
+   "tanggal": "2019",
+   "mw": 25
+  },
+  {
+   "id": "lel_bali_timur_2019",
+   "judul": "PLTS Bali Timur",
+   "tahap": "pemenang",
+   "tanggal": "2019",
+   "mw": 25
+  }
+ ],
  "bagian": {
   "pengembang": {
    "jumlah_pengembang": 58,

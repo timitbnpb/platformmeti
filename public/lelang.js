@@ -10,7 +10,7 @@ import { D, muat, baris, num, tanpaKabar } from "/lelang_umum.js";
 const $ = (id) => document.getElementById(id);
 const MOD = { putaran: "/lelang_putaran.js", pemenang: "/lelang_pemenang.js", harga: "/lelang_harga.js", linimasa: "/lelang_linimasa.js", dunia: "/lelang_dunia.js" };
 const IKON = { putaran: "daftar2", pemenang: "piala", harga: "tag", linimasa: "linimasa", dunia: "globe" };
-const siap = new Set();
+const siap = new Map(); // tab -> janji muat; panggilan kedua menunggu yang pertama
 let nav = null;
 
 function kepala() {
@@ -24,13 +24,11 @@ function kepala() {
     { ikon: "tag", nilai: `${num(berharga)}/${num(B.length)}`, label: t("lel.u4"), href: "#harga" },
   ]);
 }
-const muatTab = (k) => async () => {
-  if (siap.has(k)) return;
-  siap.add(k);
+const muatTab = (k) => () => siap.get(k) ?? siap.set(k, (async () => {
   const p = $("pn-" + k);
   p.innerHTML = hantuHtml(3);
   try { p.replaceChildren(); await (await import(MOD[k])).mulai(p); } catch (e) { console.error(e); siap.delete(k); throw e; }
-};
+})()).get(k);
 
 async function mulai() {
   await mulaiHalaman();
@@ -42,8 +40,10 @@ async function mulai() {
   kepala();
   nav = tabHalaman("lelTab", { label: "lel.tab", tab: Object.keys(MOD).map((k) => ({ k, ikon: IKON[k], teks: "lel.tab." + k, panel: "pn-" + k, muat: muatTab(k) })) });
   addEventListener("lel:buka", async (e) => {
-    await nav.buka("putaran"); history.replaceState(null, "", location.pathname);
+    await nav.buka("putaran");
     (await import(MOD.putaran)).bukaRinci(e.detail);
   });
+  const putaran = new URLSearchParams(location.search).get("putaran");
+  if (putaran) dispatchEvent(new CustomEvent("lel:buka", { detail: putaran }));
 }
 mulai();

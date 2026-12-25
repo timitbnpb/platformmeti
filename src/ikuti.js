@@ -72,13 +72,13 @@ export async function ringkasanMingguan(env, akun, kini = Date.now()) {
       }
     }
   }
-  // Tender yang diikuti: butir bila tanggal peristiwa atau tanggal sumbernya jatuh dalam 7 hari. Data tender tidak punya kolom tenggat, jadi tidak ada pengingat "tenggat mendekat".
+  // Tender yang diikuti: butir bila peristiwa terakhir putaran lelangnya jatuh dalam 7 hari. Ref lama "tdw_x" sama dengan putaran "lel_tdw_x". Data lelang tidak punya kolom tenggat, jadi tidak ada pengingat "tenggat mendekat".
   const tdr = ikut("tender");
   if (tdr.size) {
     const tgl = sejakIso.slice(0, 10);
-    for (const x of await muatBaris(env, "tender")) {
-      const w = [x.tanggal, x.tanggal_sumber].filter((v) => typeof v === "string" && v >= tgl).sort().pop();
-      if (tdr.has(x.id) && w) item.push({ tipe: "tender", jenis: "tender", ref: x.id, judul: x.judul, tahap: x.tahap, waktu: Math.floor(Date.parse(w) / 1000) });
+    for (const x of (await bacaPotret(env, "https://aset.internal", "lelang"))?.putaran || []) {
+      const ref = [x.id, x.id.replace(/^lel_/, "")].find((r) => tdr.has(r));
+      if (ref && x.tanggal >= tgl) item.push({ tipe: "tender", jenis: "tender", ref, judul: x.nama, tahap: x.tahap, waktu: Math.floor(Date.parse(x.tanggal) / 1000) });
     }
   }
   // Peringatan proyek macet (fitur 71, G45-507): butir HANYA bagi pengikut proyek. Sumber: potret harian proyek_macet.json (pipa); butir bila `naik` (kelas naik terhadap potret

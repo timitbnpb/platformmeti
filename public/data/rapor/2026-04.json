@@ -10,7 +10,7 @@
   "proyek_cod": null,
   "regulasi": 2,
   "berita": 0,
-  "tender": 0
+  "tender": 1
  },
  "alasan": {
   "mw_baru": "COD proyek di data hanya per tahun, tidak per bulan; lihat rapor tahunan."
@@ -26,7 +26,7 @@
    1
   ],
   "tender": [
-   0,
+   1,
    0
   ],
   "mw_baru": null
@@ -47,7 +47,15 @@
   }
  ],
  "berita": [],
- "tender": [],
+ "tender": [
+  {
+   "id": "lel_giga_mentari1",
+   "judul": "GIGA ONE: PLTS Mentari Nusantara I (22 lokasi, 1.225 MW)",
+   "tahap": "penawaran",
+   "tanggal": "2026-04-30",
+   "mw": 1225
+  }
+ ],
  "bagian": {
   "pengembang": {
    "jumlah_pengembang": 58,

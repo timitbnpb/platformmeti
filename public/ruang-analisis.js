@@ -46,6 +46,10 @@ function tersaring() {
 /* ---------- daftar ---------- */
 const tabHtml = (nilai, aktif, ik, teks, n) => `<button type="button" class="ra-chip" data-grup="${esc(nilai)}" aria-pressed="${aktif ? "true" : "false"}">${ikon(ik, 16)}<span>${esc(teks)}</span><small>${esc(angka(n))}</small></button>`;
 
+/* lima analisis besar (/analisis-lima?a=<tab>) */
+const LIMA = [["proyeksi", "analisis"], ["finansial", "kalkulator"], ["macet", "peringatan"], ["siap", "medali"], ["dampak", "banding"]];
+const limaHtml = () => `<h2 class="ra-h">${esc(t("tl.lima.judul"))}</h2><div class="ra-lima">${LIMA.map(([k, i]) => `<a class="jm-petak" href="/analisis-lima?a=${encodeURIComponent(k)}">${ikon(i, 28)}<span>${esc(t("al." + k + ".tab"))}</span></a>`).join("")}</div>`;
+
 /* hanya tema yang sudah berisi kartu */
 const temaHtml = () => {
   const n = Map.groupBy(K, (a) => a.tema);
@@ -58,6 +62,7 @@ function daftar() {
     ${lihat ? "" : `<div class="jm-saring" role="group" aria-label="${esc(t("ra.saring"))}">${cariHtml({ id: "raCari", label: t("ra.cari") })}${temaHtml()}${pilihHtml({ id: "raBentuk", ikon: "grafik", label: t("ra.bentuk"), opsi: [["", t("ra.bentuk")], ...BENTUK.map((b) => [b, t("ra.b." + b)])], nilai: p.get("bentuk") || "" })}${pilihHtml({ id: "raUrut", ikon: "daftar", label: t("ra.urut"), opsi: URUT.map((u) => [u, t("ra.u." + u)]), nilai: p.get("urut") || "grup" })}</div>
     <div class="ra-grup" role="group" aria-label="${esc(t("ra.grup"))}">${tabHtml("", !g, "kalkulator", t("ra.grup_semua"), K.length)}${GRUP.map((x) => tabHtml(x, g === x, ikonGrup(x), t("ps.g." + x), K.filter((a) => a.grup === x).length)).join("")}</div>
     <div class="ra-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="pameran">${ikon("presentasi", 16)}<span>${esc(t("ra.pameran"))}</span></button></div>`}
+    ${lihat ? "" : limaHtml()}
     <div id="raHasil"></div>`;
   if (lihat) { PS = papanSaya(document.getElementById("raHasil"), K, { pameran: tayang }); return; }
   document.getElementById("raCari").value = p.get("q") || "";

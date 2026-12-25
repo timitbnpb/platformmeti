@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
-import { pasang, buangBaris } from "../scripts/pipa/pelengkap.mjs";
+import { pasang, buangBaris, jalurBerkas } from "../scripts/pipa/pelengkap.mjs";
 
 test("isian hanya mengisi yang kosong, menolak yang tanpa sumber, dan aman diulang", () => {
   const d = { baris: [{ id: "a", nama: "PT A", situs: "https://lama.id", kota: "" }] };
@@ -17,7 +17,7 @@ test("berkas data/pelengkap sah: sumber http, tanpa Antara, tanpa ponsel atau su
   const dir = new URL("../data/pelengkap/", import.meta.url);
   for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".json"))) {
     const teks = fs.readFileSync(new URL(f, dir), "utf8"), p = JSON.parse(teks);
-    assert.ok(fs.existsSync(new URL("../public/data/" + p.berkas, import.meta.url)), f);
+    assert.ok(fs.existsSync(jalurBerkas(p.berkas)), f);
     assert.doesNotMatch(teks, /antaranews\.com|@(gmail|yahoo|hotmail|outlook)\.|\+62\s?8\d|\b08\d{2}[ -]?\d{4}/i, f);
     for (const b of p.baris) for (const k of Object.keys(b.isi || {})) assert.match(String(b.sumber?.[k]), /^https?:\/\//, `${f} ${b.id} ${k}`);
   }

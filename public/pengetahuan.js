@@ -63,6 +63,7 @@ async function buku() {
   const batangHtml = () => ada.map((s) => { const n = hit(s), r = `<rect class="pg-st-${esc(s)}" x="${Number(x)}" width="${Number(n - total / 200)}" height="4"><title>${esc(t("pgt.st." + s))}: ${angka(n)}</title></rect>`; x += n; return r; }).join("");
   const tabHtml = (k, ik) => `<button type="button" data-tab="${esc(k)}" aria-pressed="${S.tab === k ? "true" : "false"}">${ikon(ik, 18)}<span>${esc(t("pgt.tab." + k))}</span></button>`;
   w.innerHTML = `<h2 id="pgJ" tabindex="-1">${esc(L(d.nama))}</h2>
+    <p class="kb-lanjut"><a class="jm-tbl jm-tbl-kecil" href="/kebutuhan#${esc(k)}">${ikon("tanya", 16)}<span>${esc(t("ps.h.kebutuhan"))}</span></a></p>
     <div class="pg-status"><svg class="jm-gx" viewBox="0 0 ${Number(total)} 4" height="12" preserveAspectRatio="none" role="group" aria-label="${esc(t("pgt.status"))}">${batangHtml()}</svg><p class="pg-hitung">${ada.map((s) => `<span><i class="pg-kunci pg-st-${esc(s)}"></i><b>${angka(hit(s))}</b> ${esc(t("pgt.st." + s))}</span>`).join("")}</p></div>
     <div class="jm-seg" role="group" aria-label="${esc(t("pgt.tampilan"))}">${tabHtml("poin", "daftar")}${tabHtml("grafik", "grafik")}${tabHtml("periksa", "centang")}</div><div id="pgTab" class="kb-isi"></div>`;
   await tab();

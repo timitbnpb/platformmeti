@@ -56,49 +56,81 @@
    "kode": "11",
    "nama": "Aceh",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 3,
+    "lsp": 1
+   }
   },
   {
    "kode": "12",
    "nama": "Sumatera Utara",
    "individu": 58,
-   "organisasi": 2
+   "organisasi": 2,
+   "eko": {
+    "org": 12,
+    "lsp": 0
+   }
   },
   {
    "kode": "13",
    "nama": "Sumatera Barat",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 3,
+    "lsp": 0
+   }
   },
   {
    "kode": "14",
    "nama": "Riau",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 5,
+    "lsp": 0
+   }
   },
   {
    "kode": "15",
    "nama": "Jambi",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "16",
    "nama": "Sumatera Selatan",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 1
+   }
   },
   {
    "kode": "17",
    "nama": "Bengkulu",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "18",
    "nama": "Lampung",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "19",
@@ -110,55 +142,91 @@
    "kode": "21",
    "nama": "Kepulauan Riau",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 11,
+    "lsp": 0
+   }
   },
   {
    "kode": "31",
    "nama": "DKI Jakarta",
    "individu": 473,
-   "organisasi": 27
+   "organisasi": 27,
+   "eko": {
+    "org": 199,
+    "lsp": 1
+   }
   },
   {
    "kode": "32",
    "nama": "Jawa Barat",
    "individu": 58,
-   "organisasi": 1
+   "organisasi": 1,
+   "eko": {
+    "org": 56,
+    "lsp": 10
+   }
   },
   {
    "kode": "33",
    "nama": "Jawa Tengah",
    "individu": 19,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 14,
+    "lsp": 0
+   }
   },
   {
    "kode": "34",
    "nama": "DI Yogyakarta",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 6,
+    "lsp": 2
+   }
   },
   {
    "kode": "35",
    "nama": "Jawa Timur",
    "individu": 86,
-   "organisasi": 1
+   "organisasi": 1,
+   "eko": {
+    "org": 22,
+    "lsp": 2
+   }
   },
   {
    "kode": "36",
    "nama": "Banten",
    "individu": 58,
-   "organisasi": 1
+   "organisasi": 1,
+   "eko": {
+    "org": 37,
+    "lsp": 0
+   }
   },
   {
    "kode": "51",
    "nama": "Bali",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 6,
+    "lsp": 0
+   }
   },
   {
    "kode": "52",
    "nama": "Nusa Tenggara Barat",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "53",
@@ -170,91 +238,151 @@
    "kode": "61",
    "nama": "Kalimantan Barat",
    "individu": 51,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 2,
+    "lsp": 0
+   }
   },
   {
    "kode": "62",
    "nama": "Kalimantan Tengah",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 2,
+    "lsp": 0
+   }
   },
   {
    "kode": "63",
    "nama": "Kalimantan Selatan",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "64",
    "nama": "Kalimantan Timur",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 2,
+    "lsp": 0
+   }
   },
   {
    "kode": "65",
    "nama": "Kalimantan Utara",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "71",
    "nama": "Sulawesi Utara",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 3,
+    "lsp": 0
+   }
   },
   {
    "kode": "72",
    "nama": "Sulawesi Tengah",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 3,
+    "lsp": 0
+   }
   },
   {
    "kode": "73",
    "nama": "Sulawesi Selatan",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "74",
    "nama": "Sulawesi Tenggara",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "75",
    "nama": "Gorontalo",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "76",
    "nama": "Sulawesi Barat",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "81",
    "nama": "Maluku",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "82",
    "nama": "Maluku Utara",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 0,
+    "lsp": 1
+   }
   },
   {
    "kode": "91",
    "nama": "Papua",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "92",
    "nama": "Papua Barat",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   },
   {
    "kode": "93",
@@ -278,7 +406,11 @@
    "kode": "96",
    "nama": "Papua Barat Daya",
    "individu": null,
-   "organisasi": 0
+   "organisasi": 0,
+   "eko": {
+    "org": 1,
+    "lsp": 0
+   }
   }
  ]
 }

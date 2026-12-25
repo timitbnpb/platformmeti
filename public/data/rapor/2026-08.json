@@ -10,7 +10,7 @@
   "proyek_cod": null,
   "regulasi": 1,
   "berita": 111,
-  "tender": 0
+  "tender": 6
  },
  "alasan": {
   "mw_baru": "COD proyek di data hanya per tahun, tidak per bulan; lihat rapor tahunan."
@@ -26,7 +26,7 @@
    4
   ],
   "tender": [
-   0,
+   6,
    0
   ],
   "mw_baru": null
@@ -84,7 +84,50 @@
    "url": "https://ekonomi.republika.co.id/berita/tkfkzb320/peluncuran-plts-100-gwp-disebut-momentum-percepat-transisi-energi-nasional"
   }
  ],
- "tender": [],
+ "tender": [
+  {
+   "id": "lel_giga_hidro_sumatra",
+   "judul": "GIGA ONE Hydro: tahap pertama Sumatera baseload 350 MW (dari 1.800 MW)",
+   "tahap": "pengumuman",
+   "tanggal": "2026-08",
+   "mw": 350
+  },
+  {
+   "id": "lel_giga_hidro_sulbase1",
+   "judul": "GIGA ONE Hydro: Sulawesi baseload tahap 1 (rencana)",
+   "tahap": "rencana",
+   "tanggal": "2026-08-05",
+   "mw": 1400
+  },
+  {
+   "id": "lel_giga_hidro_sulbase2",
+   "judul": "GIGA ONE Hydro: Sulawesi baseload tahap 2 (rencana)",
+   "tahap": "rencana",
+   "tanggal": "2026-08-05",
+   "mw": 1800
+  },
+  {
+   "id": "lel_giga_hidro_kalbase",
+   "judul": "GIGA ONE Hydro: Kalimantan baseload (rencana)",
+   "tahap": "rencana",
+   "tanggal": "2026-08-05",
+   "mw": 825
+  },
+  {
+   "id": "lel_giga_hidro_kalpeaker",
+   "judul": "GIGA ONE Hydro: Kalimantan peaker (rencana)",
+   "tahap": "rencana",
+   "tanggal": "2026-08-05",
+   "mw": 150
+  },
+  {
+   "id": "lel_plts7_pemerintah_2026",
+   "judul": "Tujuh PLTS pemerintah ditawarkan ke IPP (Purwakarta, Jatiluhur, Cirata, Jatigede, Madura, Gilimanuk, Buleleng)",
+   "tahap": "pengumuman",
+   "tanggal": "2026-08-26",
+   "mw": 4666
+  }
+ ],
  "bagian": {
   "pengembang": {
    "jumlah_pengembang": 58,

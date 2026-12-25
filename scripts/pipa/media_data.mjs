@@ -15,6 +15,13 @@ export function periksaGaleri(g, ada = () => true) {
   const baris = (g.baris || []).filter((f) => f.hak && /\bMETI\b/.test(f.hak) && !/antara/i.test(f.hak + f.file + (f.liputan || '')) && ada(f.file));
   return { ...g, jumlah: baris.length, baris: baris.sort((a, b) => b.tanggal.localeCompare(a.tanggal)) };
 }
+// Foto siaran dan liputan kegiatan METI ikut galeri; yang liputannya sudah ada di kurasi tidak digandakan.
+export function fotoSiaran(g, siaran) {
+  const ada = new Set((g.baris || []).map((f) => f.liputan).filter(Boolean));
+  const baru = (siaran?.baris || []).filter((s) => s.media === 'METI' && s.foto && !ada.has(s.url_sumber))
+    .map((s) => ({ id: s.id, file: s.foto, judul: rapikan(s.judul), tanggal: s.tanggal, event: null, liputan: s.url_sumber, hak: 'Foto berita METI; hak METI' }));
+  return { ...g, baris: [...(g.baris || []), ...baru] };
+}
 // Judul YouTube memuat tanda baca panjang (em dash, titik tengah): diganti ", " (aturan tanpa em dash).
 export const rapikan = (x) => String(x ?? '').replace(/\s*[\u2014\u2013\u00b7]\s*/g, ', ').replace(/\s+/g, ' ').trim();
 export function periksaVideo(v) {
@@ -37,7 +44,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (process.argv.includes('--selftest')) console.log('selftest ok'); else {
     for (const n of NAMA) {
       let d = JSON.parse(fs.readFileSync(path.join(ROOT, 'data', n + '.json'), 'utf8'));
-      if (n === 'galeri') d = periksaGaleri(d, (f) => fs.existsSync(path.join(ROOT, 'public', f)));
+      if (n === 'galeri') d = periksaGaleri(fotoSiaran(d, JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/siaran_pers.json'), 'utf8'))), (f) => fs.existsSync(path.join(ROOT, 'public', f)));
       if (n === 'video_kanal') d = periksaVideo(d);
       if (n === 'event_mitra') d = periksaMitra(d);
       fs.writeFileSync(path.join(ROOT, 'public/data', n + '.json'), JSON.stringify(d));

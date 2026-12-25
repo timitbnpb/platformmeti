@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// public/data/tender.json: radar tender dan pengadaan EBT.
+// data/tender/tender.json: masukan perakit lelang (scripts/panen/lelang.mjs); yang diterbitkan hanya public/data/lelang.json.
 //   node scripts/pipa/data_tender.mjs            bangun
 //   node scripts/pipa/data_tender.mjs --selftest
 // Sumber: (1) lelang WKP/PSPE 2025 dari public/data/wkp.json, (2) data/tender/seed.json (pengumuman PLN/ESDM yang dikurasi),
@@ -9,7 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import assert from 'node:assert/strict';
 import { fileURLToPath } from 'node:url';
-import { ROOT, TGL, baca, bacaAda, norm, saring, bungkus, tulis } from './dataset_lib.mjs';
+import { ROOT, TGL, baca, bacaAda, norm, saring, bungkus } from './dataset_lib.mjs';
 
 const TEK = [['plts', /\bplts\b|surya|solar|photovoltaic/i], ['pltb', /\bpltb\b|bayu|angin|wind/i], ['pltmh', /\bpltmh\b|\bpltm\b|mikro ?hidro|minihidro/i], ['pltp', /\bpltp\b|panas ?bumi|geothermal|\bwkp\b|\bpspe\b/i],
   ['pltbm', /\bpltbm\b|biomassa|biomass/i], ['pltsa', /\bpltsa\b|sampah|waste/i], ['baterai', /baterai|battery|\bbess\b/i], ['spklu', /\bspklu\b|pengisian.*kendaraan listrik|charging/i],
@@ -71,6 +71,7 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     const dir = path.join(ROOT, 'data-panen/tender');
     const ocds = fs.existsSync(dir) ? fs.readdirSync(dir).filter((f) => /^opentender.*\.json$/.test(f)).sort().flatMap((f) => { const j = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf8')); return Array.isArray(j) ? j : j.releases || []; }) : [];
     const h = bangun({ wkp: baca('public/data/wkp.json'), seed: bacaAda('data/tender/seed.json') || {}, ocds, organisasi: baca('public/data/organisasi.json').baris });
-    console.log('tender.json:', tulis('tender', h, ROOT), h.jumlah, 'baris; ditolak', h.meta.ditolak_tanpa_sumber);
+    fs.writeFileSync(path.join(ROOT, 'data/tender/tender.json'), JSON.stringify(h) + '\n');
+    console.log('tender.json:', h.jumlah, 'baris; ditolak', h.meta.ditolak_tanpa_sumber);
   }
 }

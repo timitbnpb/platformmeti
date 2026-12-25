@@ -1,12 +1,13 @@
 /* /pemda: paket informasi pemerintah daerah. Data statis /data/paket_pemda.json (dibangun scripts/pipa/paket_pemda.mjs), teks di /data/teks_pemda.json. */
 import { mulaiHalaman } from "/inti/kepala.js";
+import { t } from "/i18n.js";
 import { esc, hantuHtml } from "/inti/umum.js";
 import { pilihHtml } from "/inti/komponen.js";
 import { muatData, tampilGalat, batangHtml, pasangBar, ubinHtml } from "/analisis.js";
 import { muatTeks, tt, num, tgl, persen, tautan, url, seksi, catatan, narasi, sumber, butuhDaftar, tabel, petaHtml, pasangPeta, lambang, labelPil, saatBahasa } from "/info_kerangka.js";
 
 const $ = (id) => document.getElementById(id);
-let d = null, pilihKode = "11";
+let d = null, pilihKode = new URLSearchParams(location.search).get("prov") || "11";
 const nama = (k) => d.provinsi.find((p) => p.kode === k)?.nama ?? k;
 const median = (v) => { const a = v.filter((x) => x != null).sort((x, y) => x - y); return a.length ? (a.length % 2 ? a[(a.length - 1) / 2] : (a[a.length / 2 - 1] + a[a.length / 2]) / 2) : null; };
 const namaL = (p) => `<span class="inf-nama">${lambang(p.kode)}${esc(p.nama)}</span>`;
@@ -71,7 +72,7 @@ function lembarIsi(p) {
   baca.push(r?.status ? tt("lembar.b_rued", { perda: r.perda, t: num(r.target_2025, 1), r: persen(r.realisasi, 1), s: tt("st." + r.status) }) : tt(r ? "lembar.b_rued_kosong" : "lembar.b_norued"));
   baca.push(tt("lembar.b_pipa", { mw: num(p.proyek.mw), op: num(p.proyek.operasi_mw), n: num(p.proyek.n) }));
   baca.push(p.desa ? tt("lembar.b_desa", { n: num(p.desa.non_pln), j: num(p.desa.jumlah) }) : tt("lembar.b_nodesa"));
-  return `<div class="inf-lembar-kop">${lambang(p.kode, 44)}<div><h3>${esc(p.nama)}</h3><p class="jm-bantu">${esc(tt("lembar.periode", { periode: d.periode }))}</p></div>${tkPil(ind.tingkat)}</div>
+  return `<div class="inf-lembar-kop">${lambang(p.kode, 44)}<div><h3>${esc(p.nama)}</h3><p class="jm-bantu">${esc(tt("lembar.periode", { periode: d.periode }))}</p><p class="jm-bantu"><a class="ih-tautan" href="/wilayah/${esc(p.kode)}">${esc(t("ps.pemda_profil", { nama: p.nama }))}</a></p></div>${tkPil(ind.tingkat)}</div>
   <div class="inf-baris-kv">${kv(tt("lembar.skor"), `${num(ind.skor, 2)}${ind.peringkat ? ` (${num(ind.peringkat)}/${d.jumlah})` : ""}`)}${kv(tt("tabel.elektrifikasi"), persen(p.listrik?.rasio, 2))}${kv(tt("tabel.pipeline"), `${num(p.proyek.mw)} MW`)}${kv(tt("tabel.operasi"), `${num(p.proyek.operasi_mw)} MW`)}${kv(tt("tabel.desa_nonpln"), num(p.desa?.non_pln))}${kv(tt("lembar.emisi"), p.emisi ? `${num(p.emisi.tco2e / 1e6, 1)} Mt` : "-")}</div>
   <div><h4>${esc(tt("lembar.baca"))}</h4>${baca.map((b) => `<p>${esc(b)}</p>`).join("")}</div>
   <div><h4>${esc(tt("lembar.dasar"))}</h4><p>${esc(tt("lembar.dasar_isi"))} ${tautan("https://peraturan.bpk.go.id/Details/225308", "Perpres 112/2022")}</p></div>
@@ -189,6 +190,7 @@ async function gambar() {
   $("isi").innerHTML = hantuHtml(6);
   try {
     [d] = await Promise.all([muatData("paket_pemda.json"), muatTeks("pemda")]);
+    if (!d.provinsi.some((p) => p.kode === pilihKode)) pilihKode = "11";
   } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   $("isi").replaceChildren();
   await gambar();

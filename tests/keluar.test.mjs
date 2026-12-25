@@ -46,7 +46,7 @@ before(async () => {
   globalThis.fetch = async (...a) => { KELUAR.push(String(a[0]?.url ?? a[0])); throw new Error("uji: tidak boleh ada panggilan keluar"); };
   ({ env: E, tutup } = await buatEnv({ tambahan: { ASSETS: { fetch: async (req) => {
     const n = new URL(req.url).pathname.replace(/^\/data\//, "").replace(/\.json$/, "");
-    return ASET[n] ? new Response(JSON.stringify({ baris: ASET[n] }), { status: 200 }) : new Response("{}", { status: 404 });
+    return ASET[n] ? new Response(JSON.stringify({ [n === "lelang" ? "putaran" : "baris"]: ASET[n] }), { status: 200 }) : new Response("{}", { status: 404 });
   } } } }));
   await tambahAkun("admin", "admin"); await tambahAkun("pengurus", "pengurus");
   for (const k of ["a", "b", "c", "d", "e"]) await tambahAkun(k);
@@ -174,7 +174,7 @@ test("cron pengingat: hanya yang mencentang; yang berhenti langganan tidak masuk
   // c mencentang, tetapi surelnya berhenti langganan newsletter: dihormati
   await q("INSERT INTO langganan (surel, nama, status, token_berhenti) VALUES (?, 'Nama c', 'berhenti', ?)", "c@keluar.test", "c".repeat(64)).run();
   ASET.regulasi = [{ id: "reg-1", judul: "Permen ESDM tentang PLTS Atap", tanggal_ditetapkan: "2026-11-14" }];
-  ASET.tender = [{ id: "tdw_x", judul: "Lelang WKP Uji", tahap: "lelang", tanggal: "2026-11-15", tanggal_sumber: "2026-11-15" }];
+  ASET.lelang = [{ id: "lel_tdw_x", nama: "Lelang WKP Uji", tahap: "pengumuman", tanggal: "2026-11-15" }];
   const calon = await hak.sistem.pengingatCalon(E);
   assert.deepEqual(calon.map((x) => x.id), [AKUN.a], "b tidak mencentang, c berhenti langganan, d sudah berhenti mengikuti");
   assert.deepEqual([...calon[0].pilihan].sort(), ["regulasi|reg-1", "tender|tdw_x"]);

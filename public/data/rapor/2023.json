@@ -20,10 +20,10 @@
   ],
   "regulasi": [
    29,
-   19
+   20
   ],
   "tender": [
-   0,
+   3,
    0
   ],
   "mw_baru": [
@@ -89,7 +89,29 @@
   }
  ],
  "berita": [],
- "tender": [],
+ "tender": [
+  {
+   "id": "lel_cirata_2019",
+   "judul": "PLTS Terapung Cirata (PJB dan mitra IPP)",
+   "tahap": "cod",
+   "tanggal": "2023-11",
+   "mw": 145
+  },
+  {
+   "id": "lel_singkarak_2023",
+   "judul": "PLTS Terapung Singkarak (rencana lelang pemerintah)",
+   "tahap": "pengumuman",
+   "tanggal": "2023-11-09",
+   "mw": null
+  },
+  {
+   "id": "lel_saguling_2023",
+   "judul": "PLTS Terapung Saguling (rencana lelang pemerintah)",
+   "tahap": "pengumuman",
+   "tanggal": "2023-11-09",
+   "mw": null
+  }
+ ],
  "bagian": {
   "pengembang": {
    "jumlah_pengembang": 58,

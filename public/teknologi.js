@@ -18,7 +18,7 @@ const KARTU = [
   { kode: "surya", foto: "surya-cirata", reg: ["surya"] }, { kode: "bayu", foto: "bayu-sidrap", reg: ["angin"] }, { kode: "hidro", foto: "hidro-saguling", reg: ["hidro"] },
   { kode: "panas-bumi", foto: "panas-bumi-sibayak", reg: ["panas_bumi"] }, { kode: "bioenergi", foto: "bioenergi-sawit", reg: ["bioenergi"] },
   { kode: "biomassa-sampah", foto: "biomassa-bantargebang", reg: ["bioenergi"] }, { kode: "penyimpanan", foto: "penyimpanan-baterai", reg: ["penyimpanan"] }, { kode: "hidrogen", foto: "hidrogen-spbu", reg: ["hidrogen"] },
-  { kode: "nuklir", foto: "nuklir-siwabessy", reg: ["nuklir"] }, { kode: "gas", ik: "gas" }, { kode: "pltu", foto: "transisi-berkeadilan", ik: "industri" },
+  { kode: "nuklir", foto: "nuklir-siwabessy", reg: ["nuklir"] }, { kode: "laut", foto: "energi-laut", ik: "laut", href: "/energi-laut" }, { kode: "gas", ik: "gas" }, { kode: "pltu", foto: "transisi-berkeadilan", ik: "industri" },
 ];
 const LINTAS = [["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/sektor?tab=kuadran", "nav.kuadran", "status"], ["/sertifikasi", "sert.nav", "lencana"], ["/penerapan#inovasi", "int.tab", "labu"]];
 let PRY, RG, PLTU, GAS, AK;
@@ -30,6 +30,7 @@ const jml = (a, f) => a.reduce((s, x) => s + (Number(f(x)) || 0), 0);
 /* Empat angka per kartu, hanya dari data yang ada; sel tanpa data dihilangkan (tidak dikarang). Gas dan PLTU tak punya baris di proyek.json:
    memakai daftar modulnya sendiri (gas.json pembangkit.proyek, pltu.json), dengan label sendiri. */
 function angkaKartu(k) {
+  if (k.kode === "laut") return []; // belum ada di daftar proyek; angkanya ada di /energi-laut
   if (k.kode === "pltu") {
     const b = (PLTU?.baris || []).filter((x) => x.st === "operasi");
     return PLTU ? [["proyek", angka(PLTU.baris.length), "tk.kt.pltu"], ["analisis", angka(Math.round(jml(b, (x) => x.mw_operasi))), "tk.kt.mw_op"]] : [];
@@ -54,7 +55,7 @@ const sel = ([ik, v, kunci]) => v == null && ik === "proyek" ? `<span class="jm-
 function kartu(k) {
   const nama = t("tk.nama." + k.kode);
   const gambar = k.foto ? `<img src="/img/beranda/${esc(k.foto)}.webp" width="400" height="300" alt="" loading="lazy" decoding="async">` : `<span class="jm-tk-kt-ik">${ikonTek(k.ik)}</span>`;
-  return `<a class="jm-tk-kt" href="${esc(MODUL_TEK[k.kode])}" aria-label="${esc(t("tk.kt.buka", { nama }))}"><span class="jm-tk-kt-f">${gambar}<span class="jm-tk-kt-n"><i class="jm-tk-kt-ic">${ikonTek(k.ik || k.kode)}</i><b>${esc(nama)}</b></span></span><span class="jm-tk-kt-g">${angkaKartu(k).map(sel).join("")}</span></a>`;
+  return `<a class="jm-tk-kt" href="${esc(k.href || MODUL_TEK[k.kode])}" aria-label="${esc(t("tk.kt.buka", { nama }))}"><span class="jm-tk-kt-f">${gambar}<span class="jm-tk-kt-n"><i class="jm-tk-kt-ic">${ikonTek(k.ik || k.kode)}</i><b>${esc(nama)}</b></span></span><span class="jm-tk-kt-g">${angkaKartu(k).map(sel).join("")}</span></a>`;
 }
 function gambar() {
   document.title = t("tk.idx.judul") + " | " + t("jm.merek");

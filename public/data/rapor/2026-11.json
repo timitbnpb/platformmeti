@@ -8,7 +8,7 @@
  "ubin": {
   "mw_baru": null,
   "proyek_cod": null,
-  "regulasi": 0,
+  "regulasi": 1,
   "berita": 65,
   "tender": 0
  },
@@ -22,7 +22,7 @@
    22
   ],
   "regulasi": [
-   0,
+   1,
    0
   ],
   "tender": [
@@ -32,7 +32,14 @@
   "mw_baru": null
  },
  "kapasitas_baru": null,
- "regulasi": [],
+ "regulasi": [
+  {
+   "id": "permen-esdm-13-2026",
+   "judul": "Tata Cara Perdagangan Karbon Sektor Energi",
+   "tanggal": "2026-11-27",
+   "jenis": "permen"
+  }
+ ],
  "berita": [
   {
    "id": "06f8655cb0",

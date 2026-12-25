@@ -7,6 +7,7 @@ import { pasangPilih } from "/inti/pilih.js";
 import { kolomSvg, batangSvg, legendaHtml, tabel, tipHtml } from "/info_hijau.js";
 import { D, TAHAP, SKEMA, TEK, baris, num, kosong, tglTeks, kapTeks, pilTahap, pilSkema, pilKat, pilTeknologi, labelTek, orgDaftar, orgHtml, proyekTaut, programTaut, regTaut, sumberSel, cariSumber, luar, ikTahap, ikSkema, tanpaKabar } from "/lelang_umum.js";
 
+import { tombolIkuti, pasangIkuti } from "/inti/ikuti.js";
 import { kunciSaringan, rapikanSaringan, tambahSaringan } from "/lelang_hitung.js";
 
 const $ = (id) => document.getElementById(id);
@@ -128,7 +129,14 @@ export function bukaRinci(id) {
   el.innerHTML = `<div class="lel-rinci-hd"><div><p class="jm-ex-ey">${ikon("lelang", 14)}${esc(t("lel.rinci"))}</p><h3>${esc(p.nama)}</h3><div class="lel-pil-baris">${pilTahap(p.tahap)}${pilSkema(p.skema)}${pilTeknologi(p.teknologi)}${pilKat(p.kategori)}</div></div><button type="button" class="jm-tbl" data-tutup="1" aria-label="${esc(t("lel.tutup"))}">${ikon("silang", 18)}<span>${esc(t("lel.tutup"))}</span></button></div>`
     + `<dl class="lel-fakta">${fakta("lel.r.penyelenggara", orgHtml(p.penyelenggara))}${fakta("lel.r.lokasi", wil)}${fakta("lel.r.kap", p.kapasitas_mw != null ? esc(kapTeks(p)) : "")}${fakta("lel.r.harga", harga)}${fakta("lel.r.investasi", p.investasi_usd_juta != null ? esc(t("lel.usd_juta", { n: num(p.investasi_usd_juta, 1) })) : "")}${fakta("lel.r.peserta", pes)}${fakta("lel.r.pemenang", p.pemenang.length ? `<div class="lel-pml">${p.pemenang.map(orgHtml).join("")}</div>` : "")}${fakta("lel.r.paket", paket)}${fakta("lel.r.proyek", proyekTaut(p.proyek_id))}${fakta("lel.r.program", programTaut(p.program_id))}${fakta("lel.r.regulasi", regTaut(p.regulasi_id))}</dl>`
     + `<h4>${esc(t("lel.r.riwayat"))}</h4><ol class="lel-langkah">${langkah}</ol>${p.catatan ? `<p class="jm-bantu">${esc(p.catatan)}</p>` : ""}<p class="lel-sm">${sumberSel(p.sumber_id, p.tingkat_bukti)}</p>`;
+  el.querySelector(".lel-sm").insertAdjacentHTML("beforeend", tombolIkuti({ jenis: "tender", id: p.id.replace(/^lel_(?=td)/, ""), nama: p.nama }));
+  pasangIkuti(el);
   el.hidden = false;
+  history.replaceState(null, "", `?putaran=${encodeURIComponent(p.id)}${location.hash}`);
+  // ponsel: rincian ada di dalam kartu yang bisa terlipat (ringkas_ponsel.js, bisa datang sebelum atau sesudah ini)
+  const ex = el.closest(".jm-ex");
+  ex.dataset.terbuka = "";
+  if (ex.classList.contains("rk-lipat")) ex.querySelector(".rk-tbl")?.click();
   el.scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
   el.focus({ preventScroll: true });
 }
@@ -149,7 +157,7 @@ export async function mulai(panel) {
       else if ("kosongkan" in sv.dataset) pakaiSaring({});
       return;
     }
-    if (e.target.closest("[data-tutup]")) { $("pt-rinci").hidden = true; document.querySelector(`[data-buka="${CSS.escape(panel.dataset.terakhir || "")}"]`)?.focus(); }
+    if (e.target.closest("[data-tutup]")) { $("pt-rinci").hidden = true; history.replaceState(null, "", location.pathname + location.hash); document.querySelector(`[data-buka="${CSS.escape(panel.dataset.terakhir || "")}"]`)?.focus(); }
   });
   panel.addEventListener("click", (e) => { const b = e.target.closest("[data-buka]"); if (b) panel.dataset.terakhir = b.dataset.buka; }, true);
   panel.addEventListener("change", (e) => {

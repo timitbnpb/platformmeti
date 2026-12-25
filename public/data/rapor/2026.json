@@ -8,7 +8,7 @@
  "ubin": {
   "mw_baru": 0,
   "proyek_cod": 0,
-  "regulasi": 14,
+  "regulasi": 15,
   "berita": 328
  },
  "alasan": {},
@@ -19,12 +19,12 @@
    0
   ],
   "regulasi": [
-   14,
+   15,
    36
   ],
   "tender": [
-   1,
-   9
+   11,
+   12
   ],
   "mw_baru": [
    0,
@@ -33,6 +33,12 @@
  },
  "kapasitas_baru": [],
  "regulasi": [
+  {
+   "id": "permen-esdm-13-2026",
+   "judul": "Tata Cara Perdagangan Karbon Sektor Energi",
+   "tanggal": "2026-11-27",
+   "jenis": "permen"
+  },
   {
    "id": "perda-b353668-18-2026",
    "judul": "Sinergi Pemanfaatan Energi Terbarukan Berbasis Potensi Lokal dan Partisipasi Masyarakat",
@@ -74,12 +80,6 @@
    "judul": "Standar Kegiatan Usaha pada Penyelenggaraan Perizinan Berusaha Berbasis Risiko Sektor Energi dan Sumber Daya Mineral",
    "tanggal": "2026-06-08",
    "jenis": "permen"
-  },
-  {
-   "id": "perpres-26-2026",
-   "judul": "Pengadaan Minyak Bumi, Bahan Bakar Minyak, dan/atau Liquefied Petroleum Gas untuk Ketahanan Energi Nasional",
-   "tanggal": "2026-04-30",
-   "jenis": "perpres"
   }
  ],
  "berita": [
@@ -128,11 +128,81 @@
  ],
  "tender": [
   {
-   "id": "tdw_wkp_danau_ranau",
-   "judul": "Lelang WKP panas bumi Danau Ranau",
-   "tahap": "lelang",
-   "tanggal": "2026-12-22",
+   "id": "lel_tdw_wkp_telaga_ranau",
+   "judul": "Lelang WKP panas bumi Telaga Ranu",
+   "tahap": "pemenang",
+   "tanggal": "2026-01-08",
    "mw": 40
+  },
+  {
+   "id": "lel_tdw_pspe_cubudak_panti",
+   "judul": "Lelang PSPE panas bumi Cubadak Panti",
+   "tahap": "pemenang",
+   "tanggal": "2026-01",
+   "mw": 40
+  },
+  {
+   "id": "lel_tdw_wkp_danau_ranau",
+   "judul": "Lelang WKP panas bumi Danau Ranau",
+   "tahap": "pengumuman",
+   "tanggal": "2026-12-21",
+   "mw": 40
+  },
+  {
+   "id": "lel_giga_mentari1",
+   "judul": "GIGA ONE: PLTS Mentari Nusantara I (22 lokasi, 1.225 MW)",
+   "tahap": "penawaran",
+   "tanggal": "2026-04-30",
+   "mw": 1225
+  },
+  {
+   "id": "lel_giga_hidro_sumatra",
+   "judul": "GIGA ONE Hydro: tahap pertama Sumatera baseload 350 MW (dari 1.800 MW)",
+   "tahap": "pengumuman",
+   "tanggal": "2026-08",
+   "mw": 350
+  },
+  {
+   "id": "lel_giga_hidro_sulbase1",
+   "judul": "GIGA ONE Hydro: Sulawesi baseload tahap 1 (rencana)",
+   "tahap": "rencana",
+   "tanggal": "2026-08-05",
+   "mw": 1400
+  },
+  {
+   "id": "lel_giga_hidro_sulbase2",
+   "judul": "GIGA ONE Hydro: Sulawesi baseload tahap 2 (rencana)",
+   "tahap": "rencana",
+   "tanggal": "2026-08-05",
+   "mw": 1800
+  },
+  {
+   "id": "lel_giga_hidro_kalbase",
+   "judul": "GIGA ONE Hydro: Kalimantan baseload (rencana)",
+   "tahap": "rencana",
+   "tanggal": "2026-08-05",
+   "mw": 825
+  },
+  {
+   "id": "lel_giga_hidro_kalpeaker",
+   "judul": "GIGA ONE Hydro: Kalimantan peaker (rencana)",
+   "tahap": "rencana",
+   "tanggal": "2026-08-05",
+   "mw": 150
+  },
+  {
+   "id": "lel_pltb_sulbagsel_2025",
+   "judul": "PLTB Sulawesi Bagian Selatan, dua paket 60 MW dan 70 MW",
+   "tahap": "ppa",
+   "tanggal": "2026-12-06",
+   "mw": 130
+  },
+  {
+   "id": "lel_plts7_pemerintah_2026",
+   "judul": "Tujuh PLTS pemerintah ditawarkan ke IPP (Purwakarta, Jatiluhur, Cirata, Jatigede, Madura, Gilimanuk, Buleleng)",
+   "tahap": "pengumuman",
+   "tanggal": "2026-08-26",
+   "mw": 4666
   }
  ],
  "bagian": {

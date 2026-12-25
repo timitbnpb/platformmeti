@@ -11,7 +11,7 @@ import { muatSensus } from "/inti/org_sensus.js";
 import { terapkanRevisi } from "/inti/revisi_orang.js";
 import { ringkasHtml, pasangRingkas } from "/o_ringkas.js";
 import { bagKeberlanjutan } from "/o_keberlanjutan.js";
-import { bagianOrg } from "/tertaut.js";
+import { bagianOrg, pasangLain } from "/tertaut.js";
 import { garisWaktu, pasangWaktu, tanamAnalisis } from "/inti/terpadu.js";
 import { tertautOrg, medanP19, persenLengkap } from "/o_rapor.js";
 import { gabungProyek, saringTerkait, bagProyek, bagBerita, bagPengurus, bagLinimasa, bagRelasi, bagRiset, navLoncat } from "/o_bagian.js";
@@ -111,9 +111,10 @@ async function mulai() {
     + `<div class="pf-bagian oj-bag"><div class="hl-wadah" id="hlHalaman"></div>${pro.html}<div class="tp-wadah" id="tpAnalisis"></div>`
     + seksi({ id: "program", ik: "analisis", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(progT.n)), isiHtml: progT.html, csv: false, sumber: sumberRingkas })
     + seksi({ id: "regulasi", ik: "regulasi", topik: t("pf.ey.regulasi"), judulHtml: hlHtml("pf.j.regulasi", angka(regs.length)), isiHtml: tabelRegulasi(regs), csv: true, sumber: esc(t("pf.sumber_data", { tanggal: ringkasTgl(reg.dibangun_pada) })) })
-    + tercatatHtml(x, { tkdn, terpadu, adaProyek: idProyek }) + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + terkait + raporHtml(o, butir)
+    + tercatatHtml(x, { tkdn, terpadu, adaProyek: idProyek }) + ris.html + kb.html + dataBaru + '<div id="tlLain" class="jm-hantu"></div>' + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + terkait + raporHtml(o, butir)
     + `</div>`;
   pasangRingkas(akar, o);
+  pasangLain(akar.querySelector("#tlLain"), "bagianOrgLain", o);
   judulIkon(akar.querySelector(".oj-aksi"));
   pasangTombolSurat(akar.querySelector(".oj-aksi"), "org:" + id, "oj-tb"); // hubungi pengelola lembaga
   catatanDikoreksi("organisasi", id, akar.querySelector(".oj-kepala-kiri"));

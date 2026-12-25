@@ -7,7 +7,7 @@ const src = readFileSync("src/worker.js", "utf8");
 const peta = JSON.parse(src.match(/const ALIH_GABUNG = (\{[^}]*\});/)[1]);
 
 test("ALIH_GABUNG memetakan halaman lama ke tab baru", () => {
-  assert.deepEqual(peta, { "/kelayakan": "/investasi#hitung", "/event": "/kalender#daftar", "/video": "/galeri#video", "/podcast": "/galeri#sosmed", "/tender": "/proyek#tender", "/psn": "/program#psn", "/hukum": "/regulasi#hukum", "/pelacak-proyek": "/proyek#terpadu", "/proyek-besar": "/proyek#besar", "/proyek-berhenti": "/proyek#henti", "/energi-baru": "/transisi-pltu?tab=enb", "/transisi": "/target#transisi", "/strategi": "/target#strategi", "/rapor": "/target#rapor", "/ringkasan": "/insight#ringkasan", "/rantai": "/rantai-global?tab=tkdn", "/akademi": "/panduan#akademi", "/istilah": "/panduan#istilah", "/peluang": "/investasi#peluang", "/model-keuangan": "/investasi#model", "/keuangan-hijau": "/investasi#pembiayaan", "/harga-komponen": "/investasi#harga-komponen", "/biaya-listrik": "/investasi#biaya", "/lokasi-hijau": "/cek-lokasi#kawasan-hijau", "/indeks-keyakinan": "/indeks?tab=keyakinan", "/asean": "/banding?tab=asean", "/lembar": "/data?tab=lembar", "/rekonsiliasi": "/data?tab=rekonsiliasi", "/izin-kontrak": "/perizinan?tab=izin", "/kuadran": "/sektor?tab=kuadran", "/pelacak": "/teknologi?tab=pelacak" });
+  assert.deepEqual(peta, { "/kelayakan": "/investasi#hitung", "/event": "/kalender#daftar", "/video": "/galeri#video", "/podcast": "/galeri#sosmed", "/tender": "/lelang#putaran", "/data/tender.json": "/data/lelang.json", "/psn": "/program#psn", "/hukum": "/regulasi#hukum", "/pelacak-proyek": "/proyek#terpadu", "/proyek-besar": "/proyek#besar", "/proyek-berhenti": "/proyek#henti", "/energi-baru": "/transisi-pltu?tab=enb", "/transisi": "/target#transisi", "/strategi": "/target#strategi", "/rapor": "/target#rapor", "/ringkasan": "/insight#ringkasan", "/rantai": "/rantai-global?tab=tkdn", "/akademi": "/panduan#akademi", "/istilah": "/panduan#istilah", "/peluang": "/investasi#peluang", "/model-keuangan": "/investasi#model", "/keuangan-hijau": "/investasi#pembiayaan", "/harga-komponen": "/investasi#harga-komponen", "/biaya-listrik": "/investasi#biaya", "/lokasi-hijau": "/cek-lokasi#kawasan-hijau", "/indeks-keyakinan": "/indeks?tab=keyakinan", "/asean": "/banding?tab=asean", "/lembar": "/data?tab=lembar", "/rekonsiliasi": "/data?tab=rekonsiliasi", "/izin-kontrak": "/perizinan?tab=izin", "/kuadran": "/sektor?tab=kuadran", "/pelacak": "/teknologi?tab=pelacak" });
 });
 test("alihan berstatus 301 dan mempertahankan query", () => {
   assert.match(src, /status: 301, headers: \{ location: ke \+ \(q\.size \? "\?" \+ q : ""\) \+ \(hash \? "#" \+ hash : ""\) \}/);
@@ -69,4 +69,16 @@ test("tab gabungan baru terpasang di halaman induknya", () => {
   assert.match(readFileSync("public/panduan.js", "utf8"), /"akademi"[\s\S]*"istilah"/);
   assert.match(readFileSync("public/rantai-global.js", "utf8"), /k: "tkdn"/);
   assert.match(readFileSync("public/transisi-pltu.js", "utf8"), /k: "enb"/);
+});
+
+test("tab tender /proyek pindah ke /lelang; pencarian punya lima jenis baru dengan tautan ke butirnya", async () => {
+  assert.match(readFileSync("public/proyek_tender.js", "utf8"), /location\.hash === "#tender"\) return location\.replace\("\/lelang#putaran"\)/);
+  assert.match(readFileSync("public/lelang.js", "utf8"), /get\("putaran"\)/);
+  assert.match(readFileSync("public/transaksi.js", "utf8"), /get\("id"\)/);
+  const { bangunIndeks } = await import("../scripts/pipa/indeks_cari.mjs");
+  const ix = bangunIndeks(), jenis = readFileSync("public/inti/cari_indeks.js", "utf8");
+  for (const [g, pola] of [["acara", /^\/kalender#acara-./], ["siaran", /^\/siaran-pers\/./], ["transaksi", /^\/transaksi\?id=.+#tabel$/], ["lelang", /^\/lelang\?putaran=.+#putaran$/], ["sertifikasi", /^\/sertifikasi#s-./]]) {
+    assert.ok(ix[g]?.length && ix[g].every((e) => pola.test(e.u)), g);
+    assert.ok(jenis.includes(`["${g}",`), g);
+  }
 });

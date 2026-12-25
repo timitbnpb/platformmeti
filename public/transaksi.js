@@ -21,7 +21,7 @@ const PIHAK_NILAI = new Set(["pembeli", "pendana", "investor", "mitra"]);
 const PUSAT = { us: [-98, 39], jp: [138, 36], th: [101, 15], sg: [103.8, 1.35], ae: [54, 24], ph: [122, 12.5], cn: [104, 35], fr: [2, 46.5], gb: [-2, 54], sa: [45, 24] };
 const ID_PUSAT = [118, -2];
 const NAMA_NEGARA = (iso) => { try { return new Intl.DisplayNames([document.documentElement.lang || "id"], { type: "region" }).of(iso.toUpperCase()); } catch { return iso.toUpperCase(); } };
-let d = null, seriMode = "jenis", saring = { jenis: "", tek: "", tahun: "", negara: "" }, petaObj = null;
+let d = null, seriMode = "jenis", saring = { jenis: "", tek: "", tahun: "", negara: "", id: new URLSearchParams(location.search).get("id") || "" }, petaObj = null;
 
 const baris = () => d.baris;
 const bernilai = (r) => r.status === "selesai" && r.nilai && !r.nilai.batas;
@@ -127,7 +127,7 @@ function rangka() {
     ex({ id: "modal", ikon: "globe", topik: t("tr3.ey.modal"), judulHtml: hlHtml("tr3.t.modal", String(N.length), { top: top ? NAMA_NEGARA(top.iso) : "-" }), subHtml: esc(t("tr3.s.modal")),
       isiHtml: `<div id="peta" class="tr3-peta" role="img" aria-label="${esc(t("tr3.map.label"))}"></div><div id="g-negara" class="ih-bagan tr3-neg"></div>` }),
     ex({ id: "tabel", ikon: "tabel", topik: t("tr3.ey.tabel"), judulHtml: hlHtml("tr3.t.tabel", String(baris().length)), subHtml: esc(t("tr3.s.tabel")), csv: true,
-      isiHtml: `${opsiSaring()}<div id="tb" class="ih-tabel"></div><p class="jm-bantu ih-catatan">${esc(t("tr3.n.tabel"))}</p>` }),
+      isiHtml: `${opsiSaring()}<div id="tb" class="ih-tabel"></div>${saring.id ? `<p><a class="ih-tautan" href="/transaksi#tabel" data-semua>${esc(t("cari.chip.semua"))}</a></p>` : ""}<p class="jm-bantu ih-catatan">${esc(t("tr3.n.tabel"))}</p>` }),
   ].join("");
   pasangPilih();
   for (const [k, id] of [["jenis", "fJenis"], ["tek", "fTek"], ["tahun", "fTahun"], ["negara", "fNegara"]]) $(id).value = saring[k];
@@ -192,7 +192,7 @@ async function peta() {
 }
 
 /* ---------- tabel ---------- */
-const lolos = (r) => (!saring.jenis || r.jenis === saring.jenis) && (!saring.tek || tekKode(r) === saring.tek) && (!saring.tahun || String(r.tahun) === saring.tahun) && (!saring.negara || r.pihak.some((p) => p.negara === saring.negara));
+const lolos = (r) => (!saring.id || r.id === saring.id) && (!saring.jenis || r.jenis === saring.jenis) && (!saring.tek || tekKode(r) === saring.tek) && (!saring.tahun || String(r.tahun) === saring.tahun) && (!saring.negara || r.pihak.some((p) => p.negara === saring.negara));
 const dipilih = () => baris().filter(lolos);
 const nilaiSel = (r) => {
   if (!r.nilai) return kosong;
@@ -232,15 +232,17 @@ async function mulai() {
   try { d = await muatData("transaksi.json"); } catch (e) { tampilGalat($("isi"), mulai); return; }
   const gambar = () => { ubin(); rangka(); gTahun(); gLiga(); gNegara(); tb(); nanti(peta); };
   gambar();
+  if (saring.id) $("tabel").scrollIntoView();
   saatBahasa(gambar);
   $("isi").addEventListener("click", (e) => {
+    if (e.target.closest("[data-semua]")) { e.preventDefault(); saring.id = ""; history.replaceState(null, "", "/transaksi#tabel"); e.target.closest("p").remove(); return nanti(tb); }
     const b = e.target.closest("button[data-seri]"); if (!b || b.getAttribute("aria-selected") === "true") return;
     for (const x of b.parentElement.children) x.setAttribute("aria-selected", String(x === b));
     seriMode = b.dataset.seri; nanti(gTahun);
   });
   $("isi").addEventListener("change", (e) => {
     const m = { fJenis: "jenis", fTek: "tek", fTahun: "tahun", fNegara: "negara" }[e.target.id]; if (!m) return;
-    saring[m] = e.target.value; nanti(tb);
+    saring[m] = e.target.value; saring.id = ""; nanti(tb);
   });
   let w = innerWidth;
   addEventListener("resize", debounce(() => { if (Math.abs(innerWidth - w) > 20) { w = innerWidth; gTahun(); gLiga(); gNegara(); } }, 200));

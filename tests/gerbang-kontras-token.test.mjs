@@ -25,7 +25,6 @@ const BUKAN_TEKS = {
   'direktori.css|.ak-dkepala .ak-ib[aria-pressed="true"],.ak-dkepala .ak-ib.aktif': "tombol hanya ikon SVG",
   "metode.css|.met-lg": "kotak logo; huruf pengganti memakai warna kelas .met-mN",
   "proyek.css|.jm-pj-logo": "lencana ikon aria-hidden",
-  "proyek_tender.css|.td-lg": "kotak logo atau ikon pengganti",
   "topik.css|.jm-tp-tl-titik": "titik linimasa berisi ikon",
   "analisis.css|.jm-wp-uk-ik": "kotak ikon di samping label",
   "direktori.css|.ak-dikon": "ikon dokumen aria-hidden",

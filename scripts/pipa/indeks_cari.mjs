@@ -155,6 +155,13 @@ export function bangunIndeks({ data = baca, id = kamusId(), dirTopik = join(PUB,
   for (const a of data("angka_kunci")?.angka || []) if (a.nilai != null)
     tambah("angka", b(a.nama.id, `${a.nilai.toLocaleString("id-ID")} ${a.satuan} (${a.tahun})`, a.dipakai_di?.[0] || "/insight", [a.nama.en, a.definisi?.id], { n: { en: a.nama.en, zh: a.nama.zh }, b: a.tingkat_bukti }));
 
+  // acara, siaran pers, transaksi, lelang, sertifikasi: tiap butir menuju butirnya
+  for (const r of baris(data("kalender"))) tambah("acara", b(r.judul, [r.mitra, r.tanggal].filter(Boolean).join(", "), "/kalender#acara-" + encodeURIComponent(r.id), [r.jenis, ...(r.penyelenggara || [])]));
+  for (const r of baris(data("siaran_pers"))) tambah("siaran", b(r.judul, [r.kota, r.tanggal].filter(Boolean).join(", "), "/siaran-pers/" + encodeURIComponent(r.id), [r.penulis]));
+  for (const r of baris(data("transaksi"))) tambah("transaksi", b(r.aset, [...r.pihak.map((p) => p.nama), r.tahun].join(", "), "/transaksi?id=" + encodeURIComponent(r.id) + "#tabel", [r.jenis, r.teknologi, r.keterangan], { b: r.tingkat_bukti }));
+  for (const r of data("lelang")?.putaran || []) tambah("lelang", b(r.nama, [r.penyelenggara?.nama, r.tahun].filter(Boolean).join(", "), `/lelang?putaran=${encodeURIComponent(r.id)}#putaran`, ["lelang tender", r.lokasi?.teks, ...r.pemenang.map((p) => p.nama)], { b: r.tingkat_bukti }));
+  for (const r of data("sertifikasi")?.skema || []) tambah("sertifikasi", b(r.nama.id, "", "/sertifikasi#s-" + encodeURIComponent(r.id), [r.id, r.nama.en, r.prinsip?.id], { n: { en: r.nama.en } }));
+
   // istilah nasional (G5): nama, alias, arti
   for (const i of data("istilah")?.istilah || []) tambah("istilah", b(i.nama, i.arti?.id ? String(i.arti.id).slice(0, 90) : "", "/panduan#istilah-" + encodeURIComponent(i.id), [i.panjang, ...(i.alias || []), i.arti?.id, i.arti?.en], { b: i.resmi ? "resmi" : "" }));
   return out;

@@ -39,7 +39,7 @@ export function ringkasPonsel({ buka = 1, per = 6, daftar = "" } = {}) {
         setel(ex, terbuka);
       });
       kepala.append(b);
-      setel(ex, (typeof buka === "string" ? ex.matches(buka) : n < buka) || dibuka.has(kunci(ex)));
+      setel(ex, (typeof buka === "string" ? ex.matches(buka) : n < buka) || dibuka.has(kunci(ex)) || "terbuka" in ex.dataset);
     }
   }
 

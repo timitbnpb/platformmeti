@@ -10,6 +10,7 @@ export const JENIS = [
   ["hukum", "cari.g.hukum", "palu"], ["topik", "cari.g.topik", "topik"], ["pakar", "cari.g.pakar", "wisuda"], ["inovasi", "cari.g.inovasi", "petir"],
   ["pendanaan", "cari.g.pendanaan", "kartu"], ["istilah", "cari.g.istilah", "buku"], ["program", "cari.g.program", "kompas"], ["pustaka", "cari.g.pustaka", "buku"], ["berita", "cari.g.berita", "berita"],
   ["produk", "cari.g.produk", "lencana"], ["isu", "cari.g.isu", "peringatan"], ["psn", "cari.g.psn", "mahkota"], ["pltu", "cari.g.pltu", "industri"], ["sistem", "cari.g.sistem", "sistem-listrik"], ["kawasan", "cari.g.kawasan", "kawasan"], ["pemasok", "cari.g.pemasok", "pabrik"],
+  ["acara", "ps.h.kalender", "kalender"], ["siaran", "ps.h.siaran-pers", "lonceng"], ["transaksi", "ps.h.transaksi", "transaksi"], ["lelang", "ps.h.lelang", "lelang"], ["sertifikasi", "ps.h.sertifikasi", "berlian"],
   ["wilayah", "cari.g.wilayah", "wilayah"], ["halaman", "cari.g.halaman", "tautan"],
 ];
 const sedia = new Map();   // jenis -> Promise<butir[]>

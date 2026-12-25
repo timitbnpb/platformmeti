@@ -527,10 +527,6 @@
   "id": "Tarif dan harga listrik",
   "en": "Electricity tariffs and prices"
  },
- "tender.json": {
-  "id": "Tender energi",
-  "en": "Energy tenders"
- },
  "tkdn.json": {
   "id": "Tingkat komponen dalam negeri",
   "en": "Domestic content levels"

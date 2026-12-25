@@ -13,13 +13,14 @@ await mulaiHalaman();
 const akar = document.getElementById("isi");
 const IK = { proyek: "proyek", organisasi: "direktori", provinsi: "wilayah", regulasi: "regulasi", tender: "peluang" };
 const BERKAS = { proyek: "proyek", organisasi: "organisasi", regulasi: "regulasi" };
-const tautan = (jenis, ref) => jenis === "topik" ? rumahTopik(ref) : (jenis === "proyek" ? "/p/" : jenis === "organisasi" ? "/o/" : jenis === "provinsi" ? "/wilayah/" : jenis === "regulasi" ? "/regulasi?id=" : jenis === "topik" ? "/topik?id=" : "") + (jenis === "tender" ? "/proyek#tender" : encodeURIComponent(ref));
+const tautan = (jenis, ref) => jenis === "topik" ? rumahTopik(ref) : (jenis === "proyek" ? "/p/" : jenis === "organisasi" ? "/o/" : jenis === "provinsi" ? "/wilayah/" : jenis === "regulasi" ? "/regulasi?id=" : jenis === "topik" ? "/topik?id=" : "") + (jenis === "tender" ? "/lelang?putaran=" + encodeURIComponent(ref.startsWith("lel_") ? ref : "lel_" + ref) + "#putaran" : encodeURIComponent(ref));
 const muatData = (n) => fetch(`/data/${n}.json`).then((r) => r.json()).then((d) => new Map(d.baris.map((x) => [x.id, x]))).catch(() => new Map());
 
 let NAMA = {};
 async function siapkanNama(jenisAda) {
   NAMA = {};
   await Promise.all([...jenisAda].filter((j) => BERKAS[j]).map(async (j) => { NAMA[j] = await muatData(BERKAS[j]); }));
+  if (jenisAda.has("tender")) NAMA.tender = new Map(await fetch("/data/lelang.json").then((r) => r.json()).then((d) => d.putaran.flatMap((p) => [[p.id, p], [p.id.replace(/^lel_/, ""), p]])).catch(() => []));
   if (jenisAda.has("provinsi")) NAMA.provinsi = new Map(await namaProvinsi());
 }
 function nama(jenis, ref) {

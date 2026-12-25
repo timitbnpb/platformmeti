@@ -15,7 +15,7 @@ test("lelang.json lolos pemeriksa (sumber, tahap, rujukan proyek/org/regulasi/pr
   assert.ok(d.putaran.length >= 25 && d.jumlah === d.putaran.length);
 });
 test("lelang.json sama dengan hasil perakit dari seed", () => {
-  const b = bangun({ seed, tender: baca("tender.json"), regulasi: baca("regulasi.json"), proyek: baca("proyek.json"), program: baca("program.json"), tanggal: d.dibangun_pada });
+  const b = bangun({ seed, tender: baca("../../data/tender/tender.json"), regulasi: baca("regulasi.json"), proyek: baca("proyek.json"), program: baca("program.json"), tanggal: d.dibangun_pada });
   assert.deepEqual(JSON.parse(JSON.stringify(b)), d);
 });
 test("pemeriksa menolak baris tanpa sumber dan harga tanpa angka", () => {

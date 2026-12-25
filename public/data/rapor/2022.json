@@ -8,7 +8,7 @@
  "ubin": {
   "mw_baru": 223.9,
   "proyek_cod": 11,
-  "regulasi": 19,
+  "regulasi": 20,
   "berita": 0
  },
  "alasan": {},
@@ -19,7 +19,7 @@
    0
   ],
   "regulasi": [
-   19,
+   20,
    20
   ],
   "tender": [
@@ -52,6 +52,12 @@
    "jenis": "perppu"
   },
   {
+   "id": "permen-esdm-16-2022",
+   "judul": "Tata Cara Penyelenggaraan Nilai Ekonomi Karbon Subsektor Pembangkit Tenaga Listrik",
+   "tanggal": "2022-12-20",
+   "jenis": "permen"
+  },
+  {
    "id": "pp-52-2022",
    "judul": "Keselamatan dan Keamanan Pertambangan Bahan Galian Nuklir",
    "tanggal": "2022-12-12",
@@ -80,12 +86,6 @@
    "judul": "Pencabutan Peraturan Kepala Badan Informasi Geospasial Nomor 6 Tahun 2015 Tentang Norma, Standar, Prosedur, Dan Kriteria Pemetaan Biomassa Permukaan Skala 1: 250.000",
    "tanggal": "2022-10-19",
    "jenis": "lainnya"
-  },
-  {
-   "id": "inpres-7-2022",
-   "judul": "Penggunaan Kendaraan Bermotor Listrik Berbasis Baterai (Battery Electric Vehicle) Sebagai Kendaraan Dinas Operasional dan/atau Kendaraan Perorangan Dinas Instansi Pemerintah Pusat dan Pemerintahan Daerah",
-   "tanggal": "2022-09-13",
-   "jenis": "inpres"
   }
  ],
  "berita": [],
