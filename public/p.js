@@ -7,7 +7,8 @@ import { muatPembaruan } from "/inti/pembaruan.js";
 import { khUbinHtml, khFaktaHtml } from "/inti/kh.js";
 import { hantuHtml } from "/inti/umum.js";
 import { terkaitHtml, judulIkon } from "/inti/komponen.js";
-import { tautOrg } from "/inti/tautan.js";
+import { tautOrg, pakaiUtuh } from "/inti/tautan.js";
+pakaiUtuh(); // halaman ini memuat organisasi utuh
 import { t, angka, esc, ikon, muat, urlAman, label, hlHtml, pilTek, pilStatus, idJalur, provHtml, lambang, inisial, barisProyek, kapTeks, kepalaHtml, metaItem, statHtml, seksi, tabel, td, tabelBerita, tabelRegulasi, tabelSumber, kartuProgram, petaTitik, galatHtml, ringkasTgl, tglSel, TAHUN } from "/profil.js";
 
 import { pemangkuSeksi } from "/pemangku.js";

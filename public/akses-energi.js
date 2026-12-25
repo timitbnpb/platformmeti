@@ -10,7 +10,7 @@ import { tabModul } from "/inti/modul.js";
 import { muatTeks, tt, L, num, persen, seksi, catatan, narasi, sumber as sumberKerHtml, tabel, petaHtml, lambang, saatBahasa, garisSvg } from "/info_kerangka.js";
 
 const $ = (id) => document.getElementById(id);
-let d = null, hukum = null, efis = null;
+let d = null, efis = null;
 const nama = (k) => d.provinsi.find((p) => p.kode === k)?.nama ?? k;
 const namaL = (p) => `<span class="inf-nama">${lambang(p.kode)}${esc(p.nama)}</span>`;
 const pilNada = (nada, teks) => `<span class="akn-pil akn-p-${nada}"><i></i>${esc(teks)}</span>`;
@@ -151,7 +151,7 @@ async function bagEfisiensi() {
     { id: "a", label: t("akn.e.tn.auditor"), bagian: [{ nilai: tn.auditor_perempuan, kelas: "jm-an-c2" }, { nilai: tn.auditor - tn.auditor_perempuan, kelas: "jm-an-c1" }], teks: num(tn.auditor) },
   ], { label: t("akn.e.tn.b") });
   const legT = ketHtml([pilNada("ok", t("akn.e.tn.laki")), pilNada("info", t("akn.e.tn.p"))]);
-  const reg = (hukum?.dok ?? []).filter((r) => ["pp-33-2023", "permen-esdm-8-2025", "permen-esdm-14-2012"].includes(r.id));
+  const reg = d.aturan ?? [];
   const kartuReg = reg.map((r) => `<article class="akn-reg-k"><header><h3>${esc(`${r.singkatan} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)}</h3>${r.status === "dicabut" ? pilNada("bad", t("akn.e.reg.dicabut")) : pilNada("ok", t("akn.e.reg.berlaku"))}</header><p>${esc(r.judul)}</p>${unduhRegHtml({ url_pdf: r.pdf?.[0], url_sumber: r.url, judul: `${r.nomor}${r.tahun ? "/" + r.tahun : ""}` })}</article>`).join("");
   const kunciE = (efis?.kunci ?? []).slice(0, 3);
   const faktaE = kunciE.map((k) => ({ nilai: num(k.nilai, k.d ?? 0), label: `${L(k.label)} (${L(k.satuan)})` }));
@@ -214,7 +214,7 @@ async function isiSemua() {
   try {
     [d] = await Promise.all([muatData("akses_energi.json"), muatTeks("akses_energi")]);
   } catch (e) { tampilGalat($("ubin"), () => location.reload()); return; }
-  [hukum, efis] = await Promise.all([muatData("hukum/katalog.json").catch(() => null), muatData("topik/efisiensi.json").catch(() => null)]);
+  efis = await muatData("topik/efisiensi.json").catch(() => null);
   document.title = t("akn.judul_halaman");
   await isiSemua();
   saatBahasa(() => { selesai.clear(); document.title = t("akn.judul_halaman"); ubin(); bagBawah(); for (const id of Object.keys(BAGIAN)) if (!$(id).hidden) muat(id)(); else $(id).replaceChildren(); });

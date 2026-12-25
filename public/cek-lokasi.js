@@ -307,7 +307,7 @@ function pasangLapisan() {
   pasangBatas(peta, warna, il, "cl-halo");
 }
 function bukaPeta() {
-  muatMapLibre().then(() => {
+  muatMapLibre($("clKanvas")).then(() => {
     peta = new maplibregl.Map({ container: "clKanvas", style: gaya(), bounds: BATAS_ID, minZoom: 2, maxZoom: 14, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     peta.addControl(new maplibregl.AttributionControl({ compact: true }), "bottom-left");
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");

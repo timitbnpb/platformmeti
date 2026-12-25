@@ -242,7 +242,7 @@ const gayaK = () => "https://tiles.openfreemap.org/styles/" + (gelapK() ? "dark"
 const petaK = (rows) => { const p = DT.petaObj; if (p && DT.siap) { p.getSource("de")?.setData(titikK(rows)); p.setFilter("de-sel", ["==", ["get", "i"], DS.pilih]); } };
 function bukaPetaK() {
   const lo = K.baris.map((r) => r.lokasi.lng), la = K.baris.map((r) => r.lokasi.lat), BD = [[Math.min(...lo) - 1.5, Math.min(...la) - 1.5], [Math.max(...lo) + 1.5, Math.max(...la) + 1.5]];
-  muatMapLibre().then(() => {
+  muatMapLibre($("dePeta")).then(() => {
     const p = DT.petaObj = new maplibregl.Map({ container: "dePeta", style: gayaK(), bounds: BD, fitBoundsOptions: { padding: padK() }, minZoom: 2, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     p.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: t("de2.attr") }), "bottom-left");
     p.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");

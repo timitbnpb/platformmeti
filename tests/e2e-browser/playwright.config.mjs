@@ -23,6 +23,7 @@ export default defineConfig({
     { name: "laut", testMatch: "laut.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "anggaran", testMatch: "anggaran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "pwa", testMatch: "pwa.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "ukuran", testMatch: "ukuran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "totp", testMatch: "totp.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
   ],
 });

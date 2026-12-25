@@ -31,6 +31,9 @@ globalThis.fetch = async (u, o) => {
   const m = /\/i18n\/(\w+)\.json/.exec(String(u));
   return { ok: true, json: async () => ({ id, en, zh }[m[1]]) };
 };
+// kamus zh lengkap, jadi satu kunci dikosongkan di sini supaya cadangan ke en tetap teruji
+const kosong = Object.keys(en).find((k) => k in zh && en[k] !== zh[k] && en[k] !== id[k] && k !== Object.keys(zh)[0]);
+delete zh[kosong];
 const i18n = await import("../public/i18n.js");
 
 test("rantai cadangan zh -> en -> id, lang zh-Hans, sumbu data en", async () => {
@@ -39,7 +42,7 @@ test("rantai cadangan zh -> en -> id, lang zh-Hans, sumbu data en", async () => 
   assert.equal(i18n.bahasaData(), "en");
   const kZh = Object.keys(zh)[0];
   assert.equal(i18n.t(kZh), zh[kZh]);
-  const kEn = Object.keys(en).find((k) => !(k in zh));
+  const kEn = kosong;
   assert.equal(i18n.t(kEn), en[kEn]);
   assert.ok(i18n.ada(kEn));
   assert.equal(i18n.t("kunci.tak.ada.sama.sekali"), "kunci.tak.ada.sama.sekali");

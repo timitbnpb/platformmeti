@@ -24,4 +24,18 @@
 "tk.n":"Certificates",
 "tk.awal":"First expiry",
 "tk.sumber":"Validity dates from Industry Ministry TKDN certificates collected {t}; renewals after that date are not yet visible."
+},
+"zh":{
+"tk.ey":"证书有效期",
+"tk.j":"{n} 份 TKDN 证书将在 {tgl} 前到期，其中 {k} 份属于{kat}",
+"tk.j0":"{tgl} 前没有 TKDN 证书到期",
+"tk.s":"按类别统计各季度到期证书，{a} 至 {b}。已有 {l} 份证书失效。",
+"tk.satuan":"份证书",
+"tk.kuartal":"{y} 年第 {q} 季度",
+"tk.daftar":"证书在 6 个月内到期的制造商",
+"tk.pabrikan":"制造商",
+"tk.kat":"类别",
+"tk.n":"证书数",
+"tk.awal":"最早到期",
+"tk.sumber":"有效期取自 {t} 采集的工业部 TKDN 证书；此后的续期尚未反映。"
 }}

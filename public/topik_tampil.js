@@ -1,5 +1,6 @@
 /* /topik: penyaji bab bergaya baru (ringkasan eksekutif, jawaban cepat, glosarium, teks bersisi fakta, rumus + kalkulator mini, rantai nilai, kartu kasus).
    Tabel, peta, grafik, linimasa ada di topik_data.js. Teks antarmuka lewat t("tp.*") (kamus global); teks bab dari data lewat tok()/L(). */
+import { fotoAttrHtml } from "/inti/foto.js";
 import { t } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { pilihHtml, cariHtml } from "/inti/komponen.js";
@@ -71,7 +72,7 @@ export function teksSisi(b, id, ctx) {
   const badan = ps.map((p) => `<p class="jm-tp-p">${rapi(p)}</p>`).join("") + catatan(b.catatan);
   if (!fk.length && !ilus) return { html: badan, sumber: b.sumber };
   const tek = KAMUS_TEK[ctx.id] || "jaringan";
-  const gambar = ilus ? `<figure class="jm-tp-ilus${ctx.foto ? " jm-tp-ilus-foto" : ""}">${ctx.foto ? `<img src="${esc(ctx.foto)}" alt="" width="640" height="360" loading="lazy" decoding="async" data-galat="hapus">` : ""}<span class="jm-tp-ilus-ik">${ikonTek(tek)}</span><figcaption>${esc(L(S.ui.topik[ctx.id].nama))}</figcaption></figure>` : "";
+  const gambar = ilus ? `<figure class="jm-tp-ilus${ctx.foto ? " jm-tp-ilus-foto" : ""}">${ctx.foto ? `<img ${fotoAttrHtml(ctx.foto, "(min-width:900px) 320px, 100vw")} alt="" width="640" height="360" loading="lazy" decoding="async" data-galat="hapus">` : ""}<span class="jm-tp-ilus-ik">${ikonTek(tek)}</span><figcaption>${esc(L(S.ui.topik[ctx.id].nama))}</figcaption></figure>` : "";
   const ub = fk.map((f) => `<li class="jm-tp-fk"><span class="jm-tp-fk-ik">${ikon(ikonButir(f.teks), 18)}</span><b>${esc(f.nilai)}</b><span>${rapi(f.teks)}</span></li>`).join("");
   return { html: `<div class="jm-tp-sisi"><div class="jm-tp-sisi-t">${badan}</div><aside class="jm-tp-sisi-s">${gambar}${ub ? `<ul class="jm-tp-fk-l">${ub}</ul>` : ""}</aside></div>`, sumber: b.sumber };
 }

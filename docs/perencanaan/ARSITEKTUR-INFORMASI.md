@@ -329,7 +329,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Akun | Ruang anggota | `/pokja` | Kelompok kerja | tidak | tidak |
 | Akun | Ruang anggota | `/direktori-anggota` | Direktori anggota | tidak | tidak |
 | Akun | Ruang anggota | `/saran` | Saran dan masukan | tidak | tidak |
-| Akun | Ruang anggota | `/buat-event` | Event saya | tidak | tidak |
+| Akun | Ruang anggota | `/buat-event` | Acara saya | tidak | tidak |
 | Akun | Ruang anggota | `/kta` | Kartu anggota | tidak | tidak |
 | Akun | Verifikasi | `/kta_v` | Cek kartu anggota | tidak | ya |
 | Akun | Verifikasi | `/sertifikat_v` | Cek sertifikat | tidak | ya |

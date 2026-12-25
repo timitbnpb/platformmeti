@@ -159,7 +159,7 @@ ${arusHtml()}${(h.grafik || []).map((g, i) => exHtml({ id: "hit-g" + i, judulHtm
   let dataLangkah = null;
   const muatLangkah = async () => {
     const [izin, org, dana, prov, alur] = await Promise.all([
-      cadang(ambilJson("/data/izin_kontrak.json"), {}), cadang(ambilJson("/data/organisasi.json"), {}), cadang(ambilJson("/data/pendana_profil.json"), {}),
+      cadang(ambilJson("/data/izin_kontrak.json"), {}), cadang(ambilJson("/data/organisasi.json?ringkas"), {}), cadang(ambilJson("/data/pendana_profil.json"), {}),
       cadang(ambilJson("/data/perizinan_provinsi.json"), {}), import("/inti/izin_alur.js"),
     ]);
     dataLangkah = { izin, org, dana, prov, alur };

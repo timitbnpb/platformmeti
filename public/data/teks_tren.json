@@ -42,5 +42,27 @@
   "s.angin": "Wind",
   "s.surya": "Solar",
   "s.terbarukan": "Renewables"
+ },
+ "zh": {
+  "topik": "全球趋势",
+  "tahun": "年份",
+  "kap.topik": "产能",
+  "target.topik": "2030 年目标",
+  "pangsa.judul": "太阳能和风能占全球电力从 {b}% 升至 {a}%",
+  "pangsa.sub": "全球发电量占比，{awal} 至 {akhir}，百分比",
+  "kap.judul": "{akhir} 年全球太阳能装机达 {g} GW",
+  "kap.sub": "全球装机容量，{awal} 至 {akhir}，GW",
+  "target.judul": "{th} 年可再生能源 {t} TW，2030 年目标 {u} TW",
+  "target.sub": "全球可再生电力装机与 COP28 三倍目标",
+  "target.kini": "{th} 年末装机",
+  "target.2030": "2030 年目标",
+  "target.laju": "IRENA：实现目标需在 2026 至 2030 年平均每年新增 {butuh} GW；{th} 年新增 {kini} GW。",
+  "target.iea": "IEA 预测：2025 至 2030 年可再生能源新增约 {gw} GW，其中近 {surya}% 为光伏。到 2030 年太阳能和风能接近全球电力的 {vre}%，三倍目标预计无法实现。",
+  "s.batubara": "煤炭",
+  "s.gas": "天然气",
+  "s.hidro": "水电",
+  "s.angin": "风能",
+  "s.surya": "太阳能",
+  "s.terbarukan": "可再生能源"
  }
 }

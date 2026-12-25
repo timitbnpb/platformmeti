@@ -3,7 +3,7 @@
    fokus, inert, dan Escape diurus peramban. Escape atau Lewati = "lewati", langkah terakhir = "selesai" (POST /api/tur/:tur/selesai).
    "Ulangi tur" (bukaTur({ ulang: true }), peristiwa "jm:tur", atau ?tur=ulang) membuka lagi tanpa mengubah catatan.
    Gerak hanya opacity/transform dan hanya bila pengguna tidak meminta gerak dikurangi (inti/tur.css). */
-import { t, bahasaData } from "/i18n.js";
+import { t, bahasa, bahasaData } from "/i18n.js";
 import { api, esc, ikon, nanti } from "/inti/umum.js";
 
 const MAKS = 6;
@@ -11,11 +11,11 @@ const dalamSitus = (u) => (typeof u === "string" && /^\/[^/\\]/.test(u) ? u : ""
 let dlg = null, S = null;
 
 function gambar() {
-  const l = S.langkah[S.i], b = bahasaData(), akhir = S.i === S.langkah.length - 1, tautan = dalamSitus(l.tautan);
+  const l = S.langkah[S.i], z = bahasa(), b = bahasaData(), akhir = S.i === S.langkah.length - 1, tautan = dalamSitus(l.tautan);
   dlg.innerHTML = `<div class="tur-isi"><p class="tur-ke" id="turKe">${esc(t("tur.langkah", { a: S.i + 1, b: S.langkah.length }))}</p>
     <span class="tur-ik" aria-hidden="true">${ikon(l.ikon || "info", 28)}</span>
-    <h1 id="turJ" tabindex="-1">${esc(l.judul?.[b] ?? l.judul?.id ?? "")}</h1>
-    <p class="tur-teks">${esc(l.isi?.[b] ?? l.isi?.id ?? "")}</p>
+    <h1 id="turJ" tabindex="-1">${esc(l.judul?.[z] ?? l.judul?.[b] ?? l.judul?.id ?? "")}</h1>
+    <p class="tur-teks">${esc(l.isi?.[z] ?? l.isi?.[b] ?? l.isi?.id ?? "")}</p>
     ${tautan ? `<a class="tur-taut" href="${esc(tautan)}" data-tur="buka">${esc(t("tur.buka"))}</a>` : ""}
     <ol class="tur-titik" aria-hidden="true">${S.langkah.map((_, i) => `<li${i === S.i ? ' class="on"' : ""}></li>`).join("")}</ol>
     <div class="tur-aksi"><button type="button" class="jm-tbl" data-tur="lewati">${esc(t(S.ulang ? "jm.tutup" : "tur.lewati"))}</button><span class="tur-ruang"></span>

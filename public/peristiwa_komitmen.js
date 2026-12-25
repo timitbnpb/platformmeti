@@ -1,7 +1,7 @@
 /* Peristiwa EBT (/data/peristiwa_ebt.json, siaran pers ESDM) dan komitmen iklim perusahaan (/data/komitmen_iklim.json, SBTi + RE100).
    Dipakai: p.js (peristiwa per proyek), proyek.js (kartu popup), transisi.js (linimasa), o_ringkas.js (lencana), pasar_hijau.js (tabel komitmen).
    Semua baris peristiwa berstatus perlu tinjau (ekstraksi heuristik); kapasitas sengaja tidak ditampilkan (bisa berupa angka nasional, bukan kapasitas proyek). */
-import { t, tanggal, angka } from "/i18n.js";
+import { t, ada, tanggal, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { exHtml, pilihHtml } from "/inti/komponen.js";
@@ -72,7 +72,7 @@ const STATUS = { "Commitment to Set Targets": "berkomitmen", "Validated Targets"
 export const statusKm = (b) => (b.registri === "RE100" ? "anggota" : STATUS[b.status_jangka_pendek] || "lain");
 export const tahunKm = (b) => (b.registri === "RE100" ? b.tahun_target_100persen : b.tahun_sasaran_jangka_pendek ?? b.tahun_net_zero) ?? null;
 export const slugSek = (s) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g, "_").replace(/^_|_$/g, "").slice(0, 40);
-export const sektorKm = (s) => { const k = "km.sek." + slugSek(s); const v = t(k); return v === k ? s : v; };
+export const sektorKm = (s) => { const k = "km.sek." + slugSek(s); return ada(k) ? t(k) : s; };
 export const pilStatusKm = (b) => { const s = statusKm(b), kls = s === "tervalidasi" || s === "anggota" ? "jm-pil-ok" : s === "dicabut" ? "jm-pil-bad" : ""; return `<span class="jm-pil ${kls}">${esc(t("km.st." + s))}</span>`; };
 
 /* cocokkan nama komitmen ke organisasi (nama baku) -> id /o */

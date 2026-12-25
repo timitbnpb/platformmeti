@@ -14,7 +14,7 @@ const kata = (s) => new Set(s.toLowerCase().normalize("NFD").replace(/[^a-z0-9 ]
 
 async function organisasi(v) {
   try {
-    const d = await muat("organisasi"), judul = v.judul.toLowerCase();
+    const d = await muat("organisasi?ringkas"), judul = v.judul.toLowerCase();
     const sama = d.baris.filter((o) => (v.oid || []).includes(o.id) || (o.nama.length >= 8 && judul.includes(o.nama.toLowerCase())) || (o.singkatan && o.singkatan.length >= 3 && new RegExp(`\\b${o.singkatan.replace(/[^A-Za-z0-9]/g, "")}\\b`).test(v.judul)));
     return [...new Map(sama.map((o) => [o.id, o])).values()].slice(0, 6);
   } catch { return []; }

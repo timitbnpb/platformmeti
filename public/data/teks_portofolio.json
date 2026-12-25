@@ -13,4 +13,12 @@
  "porto.ringkas": "Who holds the project pipeline", "porto.j": "{nama} holds the largest pipeline: {mw} MW", "porto.ket": "Renewable MW per owner by status, from the integrated project tracker (RUPTL, Global Energy Monitor, news), data {tanggal}. Sorted by pipeline (construction, permitting, planned). An owner is recorded for {ada} of {semua} MW of pipeline; joint projects count for the lead owner only. These figures differ from the quadrant scores above, which use Global Energy Monitor.",
  "risiko.cakupan": "Coverage: {a} of {n} planned, permitting, or under construction projects have a risk class; {sisa} do not yet, mostly because their location is known only to province level.",
  "gagal": "Data failed to load.", "sumber": "Source"
+},
+"zh": {
+ "janji.ringkas": "RUPTL 的 COD 承诺与现实", "janji.j": "RUPTL 承诺到 {tahun} 年投产的 {total} MW 中，记录为已运营的有 {jalan} MW（{persen}%）", "janji.ket": "MW 按 RUPTL PLN 2025-2034 附件所列，按最早 COD 年份统计。状态来自综合项目追踪，数据日期 {tanggal}。“RUPTL 之后无消息”表示状态仍仅依据 RUPTL，并不表示项目延误。",
+ "kat.beroperasi": "运营中", "kat.konstruksi": "建设中", "kat.rencana": "规划或审批中", "kat.berhenti": "搁置或取消", "kat.tanpa_kabar": "RUPTL 之后无消息", "kat.tak_tertaut": "未关联到追踪清单", "kat.izin": "审批中",
+ "cod.ringkas": "按 COD 年份列名项目与 RUPTL 需求对比", "cod.j": "截至 {akhir} 年有日期的列名项目仅 {bernama} GW，而所需新增为 {perlu} GW", "cod.ket": "规划、审批或建设中的可再生能源项目累计 MW，按 COD 年份（综合项目追踪，数据日期 {tanggal}）；{awal} 栏还包含已过期的目标。最后一栏：{tanpa} GW 没有 COD 年份。未绘制：COD 在 {akhir} 年之后的 {sesudah} GW。该项目清单并非 RUPTL 完整清单。虚线（EST）：RUPTL 2025-2034 所需新增量按年平均分摊。", "cod.tanpa": "无 COD", "cod.ref": "RUPTL 累计需求（EST）", "cod.lain": "其他",
+ "porto.ringkas": "项目储备由谁持有", "porto.j": "{nama}持有最大的项目储备：{mw} MW", "porto.ket": "各业主按状态划分的可再生能源 MW，来自综合项目追踪（RUPTL、Global Energy Monitor、新闻），数据日期 {tanggal}。按储备量（建设、审批、规划）排序。储备 {semua} MW 中有 {ada} MW 记录了业主；联合项目仅计入牵头业主。这些数字与上方使用 Global Energy Monitor 的象限评分不同。",
+ "risiko.cakupan": "覆盖范围：{n} 个规划、审批或建设中项目中有 {a} 个已有风险等级；{sisa} 个尚无，主要因为其位置仅知到省级。",
+ "gagal": "数据加载失败。", "sumber": "来源"
 }}
