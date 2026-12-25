@@ -1,0 +1,1651 @@
+{
+ "diperbarui": "2026-12-25",
+ "lapisan": [
+  {
+   "id": "nikel_sumber_daya",
+   "nama": {
+    "id": "Sumber daya bijih nikel",
+    "en": "Nickel ore resources"
+   },
+   "kelompok": "mineral",
+   "satuan": {
+    "id": "ton bijih",
+    "en": "tonnes of ore"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Sumber daya (tereka, tertunjuk, terukur) belum tentu layak ditambang dan jangan dijumlah dengan cadangan.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Resources (inferred, indicated, measured) are not necessarily mineable; do not add them to reserves."
+   },
+   "nilai": {
+    "11": 8295040,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "21": null,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": null,
+    "62": 21730643,
+    "63": 70433000,
+    "64": 1202428,
+    "65": null,
+    "71": null,
+    "72": 3949195014,
+    "73": 439928817,
+    "74": 6713286196,
+    "75": null,
+    "76": null,
+    "81": 3140000,
+    "82": 5332338329,
+    "91": 358240000,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": 478295200
+   },
+   "nasional": 17376084667,
+   "sumber": [
+    "nr1"
+   ]
+  },
+  {
+   "id": "nikel_cadangan",
+   "nama": {
+    "id": "Cadangan bijih nikel",
+    "en": "Nickel ore reserves"
+   },
+   "kelompok": "mineral",
+   "satuan": {
+    "id": "ton bijih",
+    "en": "tonnes of ore"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Cadangan (terkira dan terbukti) adalah bagian yang dinilai layak ditambang. Logam terkandung ada di isian logam_ton.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Reserves (probable and proved) are the part judged mineable. Contained metal is in logam_ton."
+   },
+   "nilai": {
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "21": null,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": null,
+    "62": 9780719,
+    "63": 121655000,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": 1057600442,
+    "73": 354483860,
+    "74": 2001589700,
+    "75": null,
+    "76": null,
+    "81": 2370000,
+    "82": 1693893146,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": 68250000
+   },
+   "nasional": 5309622866,
+   "sumber": [
+    "nr1"
+   ],
+   "logam_ton": {
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "21": null,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": null,
+    "62": 117075,
+    "63": 651582,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": 11201108,
+    "73": 1948006,
+    "74": 20262421,
+    "75": null,
+    "76": null,
+    "81": 28537,
+    "82": 17495296,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": 768285
+   },
+   "logam_nasional": 52472310
+  },
+  {
+   "id": "bauksit_cadangan",
+   "nama": {
+    "id": "Cadangan bijih bauksit",
+    "en": "Bauxite ore reserves"
+   },
+   "kelompok": "mineral",
+   "satuan": {
+    "id": "ton bijih basah",
+    "en": "wet tonnes of ore"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Satuan tonase basah. Sumber daya ada di isian sumber_daya dan tidak dijumlah dengan cadangan.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Wet tonnage. Resources are in sumber_daya and are not added to reserves."
+   },
+   "nilai": {
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "21": 319351267,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": 2306408487,
+    "62": 144143968,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": null,
+    "73": null,
+    "74": null,
+    "75": null,
+    "76": null,
+    "81": null,
+    "82": null,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "nasional": 2769903722,
+   "sumber": [
+    "nr1"
+   ],
+   "sumber_daya": {
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": 3100000,
+    "21": 1363613130,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": 5517215887,
+    "62": 401820729,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": null,
+    "73": null,
+    "74": null,
+    "75": null,
+    "76": null,
+    "81": null,
+    "82": null,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "sumber_daya_nasional": 7285749746
+  },
+  {
+   "id": "tembaga_cadangan",
+   "nama": {
+    "id": "Cadangan bijih tembaga",
+    "en": "Copper ore reserves"
+   },
+   "kelompok": "mineral",
+   "satuan": {
+    "id": "ton bijih",
+    "en": "tonnes of ore"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Tonase bijih, bukan logam. Sumber daya bijih ada di isian sumber_daya.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Ore tonnage, not metal. Ore resources are in sumber_daya."
+   },
+   "nilai": {
+    "11": 53300000,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "21": null,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": 12459000,
+    "36": 960072,
+    "51": null,
+    "52": 2240000000,
+    "53": null,
+    "61": null,
+    "62": 27767000,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": null,
+    "73": 54465652,
+    "74": null,
+    "75": 105400000,
+    "76": 214714000,
+    "81": 8840000,
+    "82": 2340000,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": 1548845000,
+    "95": null,
+    "96": null
+   },
+   "nasional": 4269090724,
+   "sumber": [
+    "nr1"
+   ],
+   "sumber_daya": {
+    "11": 1023400000,
+    "12": 978000,
+    "13": 82282591,
+    "14": null,
+    "15": null,
+    "16": 1860000,
+    "17": 778000,
+    "18": null,
+    "19": null,
+    "21": null,
+    "31": null,
+    "32": 19991039,
+    "33": 86585000,
+    "34": null,
+    "35": 1794215015,
+    "36": 93848160,
+    "51": null,
+    "52": 6041750000,
+    "53": 1248000,
+    "61": 8731198,
+    "62": 2899283142,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": 8000000,
+    "73": 62649417,
+    "74": null,
+    "75": 586181000,
+    "76": 543334000,
+    "81": 97268000,
+    "82": 190638340,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": 3916876000,
+    "95": null,
+    "96": null
+   },
+   "sumber_daya_nasional": 17459896902
+  },
+  {
+   "id": "timah_cadangan",
+   "nama": {
+    "id": "Cadangan logam timah",
+    "en": "Tin metal reserves"
+   },
+   "kelompok": "mineral",
+   "satuan": {
+    "id": "ton logam Sn",
+    "en": "tonnes of Sn metal"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka dari Neraca Badan Geologi, data termutakhirkan Desember 2025. Kosong berarti provinsi tidak tercantum atau tidak punya angka di tabel, bukan bukti nol. Dipakai tonase logam karena bijih timah di neraca bersatuan meter kubik. Sumber daya logam ada di isian sumber_daya.",
+    "en": "From the Geological Agency balance, data updated December 2025. Blank means the province is not listed or has no figure in the table, not proof of zero. Metal tonnage is used because tin ore is reported in cubic metres. Metal resources are in sumber_daya."
+   },
+   "nilai": {
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": 1148460,
+    "21": 129441,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": null,
+    "62": null,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": null,
+    "73": null,
+    "74": null,
+    "75": null,
+    "76": null,
+    "81": null,
+    "82": null,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "nasional": 1277901,
+   "sumber": [
+    "nr1"
+   ],
+   "sumber_daya": {
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": 5626,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": 2407738,
+    "21": 242420,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": 20673,
+    "62": null,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": null,
+    "73": null,
+    "74": null,
+    "75": null,
+    "76": null,
+    "81": null,
+    "82": null,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "sumber_daya_nasional": 2676457
+  },
+  {
+   "id": "sawit_luas",
+   "nama": {
+    "id": "Luas areal kelapa sawit",
+    "en": "Oil palm area"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "hektare",
+    "en": "hectares"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka sementara 2025. Total per provinsi memuat luas yang masih akan dikonfirmasi antara laporan daerah dan penginderaan jauh. Tanda strip di tabel sumber ditulis kosong. ",
+    "en": "Preliminary 2025. Province totals include area still to be reconciled between regional reports and remote sensing. A dash in the source table is left blank. "
+   },
+   "nilai": {
+    "11": 565135,
+    "12": 2018727,
+    "13": 555076,
+    "14": 3494583,
+    "15": 1190813,
+    "16": 1407544,
+    "17": 426083,
+    "18": 256437,
+    "19": 280605,
+    "21": 6655,
+    "31": null,
+    "32": 13489,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": 18531,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": 1829533,
+    "62": 2037705,
+    "63": 516033,
+    "64": 1321692,
+    "65": 277605,
+    "71": null,
+    "72": 124631,
+    "73": 40683,
+    "74": 63370,
+    "75": 10390,
+    "76": 150934,
+    "81": 13799,
+    "82": 5647,
+    "91": 42547,
+    "92": 33134,
+    "93": 84574,
+    "94": 20002,
+    "95": null,
+    "96": 28027
+   },
+   "nasional": 16833985,
+   "sumber": [
+    "bn1"
+   ]
+  },
+  {
+   "id": "sawit_produksi",
+   "nama": {
+    "id": "Produksi minyak sawit mentah",
+    "en": "Crude palm oil production"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "ton CPO",
+    "en": "tonnes of CPO"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka sementara 2025. Wujud produksi minyak sawit mentah, bukan tandan buah segar. Bukan ukuran pasokan yang bebas untuk energi. Tanda strip di tabel sumber ditulis kosong. ",
+    "en": "Preliminary 2025. Output is crude palm oil, not fresh fruit bunches, and is not the volume free for energy use. A dash in the source table is left blank. "
+   },
+   "nilai": {
+    "11": 1153004,
+    "12": 5186849,
+    "13": 1460963,
+    "14": 9467531,
+    "15": 2106566,
+    "16": 3974021,
+    "17": 1314501,
+    "18": 390057,
+    "19": 804299,
+    "21": 25824,
+    "31": null,
+    "32": 52188,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": 37612,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": 4946645,
+    "62": 7591136,
+    "63": 1361475,
+    "64": 4292467,
+    "65": 689900,
+    "71": null,
+    "72": 376585,
+    "73": 135332,
+    "74": 79035,
+    "75": 22608,
+    "76": 379098,
+    "81": 26835,
+    "82": 20670,
+    "91": 156518,
+    "92": 42328,
+    "93": 374059,
+    "94": 47129,
+    "95": null,
+    "96": 39662
+   },
+   "nasional": 46554896,
+   "sumber": [
+    "bn1"
+   ]
+  },
+  {
+   "id": "tebu_luas",
+   "nama": {
+    "id": "Luas tanam tebu",
+    "en": "Sugarcane planted area"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "hektare",
+    "en": "hectares"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka sementara 2025, luas tanam. Tanda strip di tabel sumber ditulis kosong. ",
+    "en": "Preliminary 2025, planted area. A dash in the source table is left blank. "
+   },
+   "nilai": {
+    "11": null,
+    "12": 5710,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": 36890,
+    "17": null,
+    "18": 149908,
+    "19": null,
+    "21": null,
+    "31": null,
+    "32": 15958,
+    "33": 50191,
+    "34": 989,
+    "35": 252175,
+    "36": null,
+    "51": null,
+    "52": 3802,
+    "53": 3066,
+    "61": null,
+    "62": null,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": null,
+    "73": 9276,
+    "74": 5215,
+    "75": 10746,
+    "76": null,
+    "81": null,
+    "82": null,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "nasional": 543926,
+   "sumber": [
+    "bn1"
+   ]
+  },
+  {
+   "id": "tebu_produksi",
+   "nama": {
+    "id": "Produksi gula dari tebu",
+    "en": "Sugar output from cane"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "ton gula hablur",
+    "en": "tonnes of white sugar"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka sementara 2025. Yang dicatat gula hablur, bukan tonase batang tebu atau molase. Tanda strip di tabel sumber ditulis kosong. ",
+    "en": "Preliminary 2025. This is white sugar, not cane stalk or molasses tonnage. A dash in the source table is left blank. "
+   },
+   "nilai": {
+    "11": null,
+    "12": 12769,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": 159546,
+    "17": null,
+    "18": 799713,
+    "19": null,
+    "21": null,
+    "31": null,
+    "32": 62815,
+    "33": 217331,
+    "34": 3222,
+    "35": 1269587,
+    "36": null,
+    "51": null,
+    "52": 23340,
+    "53": 16893,
+    "61": null,
+    "62": null,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": null,
+    "73": 34086,
+    "74": 29069,
+    "75": 51389,
+    "76": null,
+    "81": null,
+    "82": null,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "nasional": 2679759,
+   "sumber": [
+    "bn1"
+   ]
+  },
+  {
+   "id": "kelapa_luas",
+   "nama": {
+    "id": "Luas areal kelapa",
+    "en": "Coconut area"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "hektare",
+    "en": "hectares"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka sementara 2025. Tanda strip di tabel sumber ditulis kosong. ",
+    "en": "Preliminary 2025. A dash in the source table is left blank. "
+   },
+   "nilai": {
+    "11": 100513,
+    "12": 110054,
+    "13": 83988,
+    "14": 444500,
+    "15": 114862,
+    "16": 68078,
+    "17": 8371,
+    "18": 91115,
+    "19": 5990,
+    "21": 32613,
+    "31": null,
+    "32": 143548,
+    "33": 194303,
+    "34": 37836,
+    "35": 204326,
+    "36": 74588,
+    "51": 69645,
+    "52": 57202,
+    "53": 118972,
+    "61": 91514,
+    "62": 37194,
+    "63": 35987,
+    "64": 18123,
+    "65": 1373,
+    "71": 270109,
+    "72": 218812,
+    "73": 91835,
+    "74": 63098,
+    "75": 72076,
+    "76": 42721,
+    "81": 114353,
+    "82": 204485,
+    "91": 16390,
+    "92": 5546,
+    "93": 6072,
+    "94": 3916,
+    "95": 99,
+    "96": 17842
+   },
+   "nasional": 3272048,
+   "sumber": [
+    "bn1"
+   ]
+  },
+  {
+   "id": "kelapa_produksi",
+   "nama": {
+    "id": "Produksi kelapa (setara kopra)",
+    "en": "Coconut output (copra equivalent)"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "ton kopra",
+    "en": "tonnes of copra"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka sementara 2025 dalam wujud kopra, bukan butir kelapa atau minyak. Tanda strip di tabel sumber ditulis kosong. ",
+    "en": "Preliminary 2025 in copra terms, not nuts or oil. A dash in the source table is left blank. "
+   },
+   "nilai": {
+    "11": 64089,
+    "12": 100698,
+    "13": 84669,
+    "14": 397194,
+    "15": 115345,
+    "16": 61716,
+    "17": 7248,
+    "18": 84080,
+    "19": 3493,
+    "21": 12164,
+    "31": null,
+    "32": 79806,
+    "33": 139431,
+    "34": 50050,
+    "35": 186285,
+    "36": 45833,
+    "51": 68342,
+    "52": 48434,
+    "53": 62595,
+    "61": 75992,
+    "62": 16990,
+    "63": 23949,
+    "64": 8908,
+    "65": 660,
+    "71": 270037,
+    "72": 193724,
+    "73": 67709,
+    "74": 42870,
+    "75": 66596,
+    "76": 35829,
+    "81": 107685,
+    "82": 212094,
+    "91": 9776,
+    "92": 2020,
+    "93": 4358,
+    "94": 1207,
+    "95": 24,
+    "96": 14360
+   },
+   "nasional": 2766260,
+   "sumber": [
+    "bn1"
+   ]
+  },
+  {
+   "id": "singkong_produksi",
+   "nama": {
+    "id": "Produksi ubi kayu (singkong)",
+    "en": "Cassava production"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "ton umbi basah",
+    "en": "tonnes of fresh roots"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Angka 2025 dari Kementerian Pertanian yang dikutip Databoks. Ubi basah, juga dipakai untuk pangan dan tapioka. Pembanding resmi 2024 ada di isian nilai_2024.",
+    "en": "2025 figures from the Agriculture Ministry as quoted by Databoks. Fresh tubers, also used for food and tapioca. Official 2024 comparison is in nilai_2024."
+   },
+   "nilai": {
+    "11": 29981,
+    "12": 1377459,
+    "13": 88293,
+    "14": 50325,
+    "15": 39211,
+    "16": 132926,
+    "17": 22847,
+    "18": 7523296,
+    "19": 37752,
+    "21": 15329,
+    "31": 0,
+    "32": 1124772,
+    "33": 2366613,
+    "34": 813872,
+    "35": 1394253,
+    "36": 43980,
+    "51": 37208,
+    "52": 31865,
+    "53": 388053,
+    "61": 92325,
+    "62": 27882,
+    "63": 29048,
+    "64": 48014,
+    "65": 42049,
+    "71": 25642,
+    "72": 20966,
+    "73": 366509,
+    "74": 95966,
+    "75": 2425,
+    "76": 22504,
+    "81": 54788,
+    "82": 35149,
+    "91": 3752,
+    "92": 1696,
+    "93": 5442,
+    "94": 7034,
+    "95": 3305,
+    "96": 4518
+   },
+   "nasional": 16407049,
+   "sumber": [
+    "db1",
+    "st1"
+   ],
+   "catatan": {
+    "id": "Nasional 2025 16.407.049 ton (jumlah 38 provinsi pada grafik sumber) lawan 16.706.443 ton pada 2024 (Statistik Pertanian 2025).",
+    "en": "National 2025 16,407,049 t (sum of the 38 provinces in the source chart) versus 16,706,443 t in 2024 (Statistik Pertanian 2025)."
+   },
+   "nilai_2024": {
+    "11": 32391,
+    "12": 1007999,
+    "13": 99620,
+    "14": 61728,
+    "15": 49041,
+    "16": 165246,
+    "17": 35041,
+    "18": 7906179,
+    "19": 55682,
+    "21": 15872,
+    "31": null,
+    "32": 1349393,
+    "33": 2183991,
+    "34": 730469,
+    "35": 1560752,
+    "36": 47127,
+    "51": 31320,
+    "52": 32854,
+    "53": 371995,
+    "61": 126166,
+    "62": 37262,
+    "63": 35961,
+    "64": 61322,
+    "65": 41424,
+    "71": 38221,
+    "72": 21100,
+    "73": 284249,
+    "74": 112451,
+    "75": 1516,
+    "76": 23207,
+    "81": 84650,
+    "82": 61925,
+    "91": 11034,
+    "92": 5907,
+    "93": 8387,
+    "94": 9426,
+    "95": 101,
+    "96": 5432
+   },
+   "nasional_2024": 16706443
+  },
+  {
+   "id": "jagung_produksi",
+   "nama": {
+    "id": "Produksi jagung pipilan",
+    "en": "Dry shelled maize production"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "ton, kadar air 28%",
+    "en": "tonnes at 28% moisture"
+   },
+   "tahun": 2024,
+   "arti": {
+    "id": "Angka 2024 pada kadar air 28 persen. Rilis BPS umumnya memakai kadar air 14 persen, jadi angkanya lebih kecil dan jangan dicampur. Bersaing dengan pakan dan pangan.",
+    "en": "2024 figures at 28% moisture. BPS releases usually use 14%, giving smaller numbers, so do not mix them. Competes with feed and food."
+   },
+   "nilai": {
+    "11": 70679,
+    "12": 1858500,
+    "13": 701135,
+    "14": 1541,
+    "15": 14245,
+    "16": 458570,
+    "17": 85055,
+    "18": 1498460,
+    "19": 0,
+    "21": 16,
+    "31": null,
+    "32": 763327,
+    "33": 3282384,
+    "34": 256176,
+    "35": 6216814,
+    "36": 17149,
+    "51": 52831,
+    "52": 1636497,
+    "53": 396417,
+    "61": 122312,
+    "62": 60383,
+    "63": 148039,
+    "64": 5350,
+    "65": 1432,
+    "71": 152549,
+    "72": 114708,
+    "73": 1530607,
+    "74": 107466,
+    "75": 846764,
+    "76": 40982,
+    "81": 10257,
+    "82": 6128,
+    "91": 5294,
+    "92": 5032,
+    "93": 2838,
+    "94": 6812,
+    "95": 334,
+    "96": 1608
+   },
+   "nasional": 20478691,
+   "sumber": [
+    "st1",
+    "kj1",
+    "bps4"
+   ],
+   "catatan": {
+    "id": "Produksi 2025 16,16 juta ton pada kadar air 14 persen, naik 6,74 persen dari 15,14 juta ton (BPS). Rincian 2025 hanya didapat untuk 15 provinsi sentra, jadi peta memakai 2024.",
+    "en": "2025 output was 16.16 Mt at 14% moisture, up 6.74% from 15.14 Mt (BPS). The 2025 breakdown was found for only 15 main provinces, so the map uses 2024."
+   }
+  },
+  {
+   "id": "padi_produksi",
+   "nama": {
+    "id": "Produksi padi (gabah kering giling)",
+    "en": "Rice paddy production (dry unhusked)"
+   },
+   "kelompok": "nabati",
+   "satuan": {
+    "id": "ton GKG",
+    "en": "tonnes of dry unhusked grain"
+   },
+   "tahun": 2025,
+   "arti": {
+    "id": "Gabah, bukan sekam. Sekam hanya sebagian dari gabah dan tidak dihitung di sini karena faktor rendemennya tidak diambil dari sumber.",
+    "en": "Paddy grain, not husk. Husk is only a fraction of it and is not derived here because no sourced conversion factor was taken."
+   },
+   "nilai": {
+    "11": 1615200,
+    "12": 2752655,
+    "13": 1382697,
+    "14": 232071,
+    "15": 367791,
+    "16": 3627022,
+    "17": 266567,
+    "18": 3252627,
+    "19": 64304,
+    "21": 688,
+    "31": 1487,
+    "32": 10226654,
+    "33": 9304063,
+    "34": 547510,
+    "35": 10438361,
+    "36": 1774017,
+    "51": 587866,
+    "52": 1708619,
+    "53": 968324,
+    "61": 757829,
+    "62": 333429,
+    "63": 1179338,
+    "64": 270867,
+    "65": 38038,
+    "71": 265112,
+    "72": 920086,
+    "73": 5466592,
+    "74": 680820,
+    "75": 281171,
+    "76": 386084,
+    "81": 103819,
+    "82": 22642,
+    "91": 1859,
+    "92": 13366,
+    "93": 362542,
+    "94": 3805,
+    "95": 346,
+    "96": 830
+   },
+   "nasional": 60210000,
+   "sumber": [
+    "bps1",
+    "bps3"
+   ],
+   "luas_panen_ha": {
+    "11": 283182,
+    "12": 535009,
+    "13": 284076,
+    "14": 59502,
+    "15": 80373,
+    "16": 636316,
+    "17": 51654,
+    "18": 596017,
+    "19": 16287,
+    "21": 216,
+    "31": 274,
+    "32": 1755300,
+    "33": 1674994,
+    "34": 107224,
+    "35": 1841346,
+    "36": 345421,
+    "51": 96444,
+    "52": 322896,
+    "53": 212090,
+    "61": 263551,
+    "62": 97151,
+    "63": 290332,
+    "64": 66518,
+    "65": 10210,
+    "71": 59912,
+    "72": 198290,
+    "73": 1041701,
+    "74": 151811,
+    "75": 53897,
+    "76": 74098,
+    "81": 24323,
+    "82": 6655,
+    "91": 432,
+    "92": 2663,
+    "93": 79434,
+    "94": 999,
+    "95": 79,
+    "96": 310
+   }
+  },
+  {
+   "id": "timbulan_sampah",
+   "nama": {
+    "id": "Timbulan sampah",
+    "en": "Waste generation"
+   },
+   "kelompok": "pasar",
+   "satuan": {
+    "id": "ton per hari",
+    "en": "tonnes per day"
+   },
+   "tahun": 2026,
+   "arti": {
+    "id": "Jumlah timbulan kabupaten dan kota dari dasbor KLH (pembaruan 2026, dibaca 25 Desember 2026). Sebagian berupa perkiraan, bukan timbangan. Bukan sampah yang tersedia untuk pembangkit.",
+    "en": "Sum of regency and city figures on the Environment Ministry dashboard (2026 update, read 25 December 2026). Partly estimates, not weighbridge data, and not the volume available to power plants."
+   },
+   "nilai": {
+    "11": 2467.0,
+    "12": 8281.1,
+    "13": 2817.6,
+    "14": 3817.6,
+    "15": 1893.4,
+    "16": 4399.8,
+    "17": 1006.9,
+    "18": 4667.1,
+    "19": 684.9,
+    "21": 1730.2,
+    "31": 8702.1,
+    "32": 25658.3,
+    "33": 17117.6,
+    "34": 1925.2,
+    "35": 18076.2,
+    "36": 8288.7,
+    "51": 3795.7,
+    "52": 2543.4,
+    "53": 2341.0,
+    "61": 2781.7,
+    "62": 1397.3,
+    "63": 2253.9,
+    "64": 2236.8,
+    "65": 358.1,
+    "71": 1431.9,
+    "72": 1598.4,
+    "73": 4943.4,
+    "74": 1393.8,
+    "75": 576.1,
+    "76": 727.4,
+    "81": 1007.3,
+    "82": 691.1,
+    "91": 469.0,
+    "92": 251.8,
+    "93": 244.1,
+    "94": 685.3,
+    "95": 586.8,
+    "96": 309.1
+   },
+   "nasional": 144157,
+   "sumber": [
+    "klh1"
+   ],
+   "catatan": {
+    "id": "Dijumlah dari 509 kabupaten dan kota yang punya angka.",
+    "en": "Summed from 509 regencies and cities with a figure."
+   }
+  },
+  {
+   "id": "listrik_konsumsi",
+   "nama": {
+    "id": "Listrik terjual PLN",
+    "en": "Electricity sold by PLN"
+   },
+   "kelompok": "pasar",
+   "satuan": {
+    "id": "GWh",
+    "en": "GWh"
+   },
+   "tahun": 2024,
+   "arti": {
+    "id": "Penjualan PLN termasuk PLN Batam (ditambahkan ke Kepulauan Riau). Tidak memuat pembangkit milik sendiri dan wilayah usaha non-PLN. Unit PLN tidak persis sama dengan batas provinsi. Kalimantan Timur dan Utara digabung di sumber sehingga kosong. Angka Papua dan Papua Barat mencakup provinsi pemekarannya.",
+    "en": "PLN sales including PLN Batam (added to Riau Islands). Excludes captive power and non-PLN supply areas. PLN unit areas do not match province borders exactly. East and North Kalimantan are merged in the source, so both are blank. Papua and West Papua include the newer provinces split from them."
+   },
+   "nilai": {
+    "11": 3696.14,
+    "12": 13234.26,
+    "13": 3955.88,
+    "14": 8815.68,
+    "15": 2522.44,
+    "16": 6513.57,
+    "17": 1230.11,
+    "18": 5991.85,
+    "19": 1593.5,
+    "21": 4664.31,
+    "31": 38198.38,
+    "32": 61637.47,
+    "33": 30391.43,
+    "34": 3891.18,
+    "35": 44311.84,
+    "36": 28396.46,
+    "51": 7301.36,
+    "52": 2853.13,
+    "53": 1454.14,
+    "61": 3559.87,
+    "62": 1978.76,
+    "63": 3972.16,
+    "64": null,
+    "65": null,
+    "71": 2164.19,
+    "72": 1804.62,
+    "73": 8732.55,
+    "74": 1614.48,
+    "75": 770.93,
+    "76": 570.49,
+    "81": 670.1,
+    "82": 1356.62,
+    "91": 1435.89,
+    "92": 720.64,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "nasional": 306219.42,
+   "sumber": [
+    "pl1",
+    "hs1"
+   ],
+   "catatan": {
+    "id": "Gabungan Kalimantan Timur dan Utara: 6.214,99 GWh. Penjualan nasional PLN 2025 317.692 GWh (Handbook ESDM 2025), rincian provinsinya tidak dipakai.",
+    "en": "East plus North Kalimantan: 6,214.99 GWh. PLN national sales in 2025 were 317,692 GWh (ESDM Handbook 2025); the province breakdown is not used."
+   }
+  },
+  {
+   "id": "listrik_industri",
+   "nama": {
+    "id": "Listrik PLN untuk industri",
+    "en": "PLN electricity sold to industry"
+   },
+   "kelompok": "pasar",
+   "satuan": {
+    "id": "GWh",
+    "en": "GWh"
+   },
+   "tahun": 2024,
+   "arti": {
+    "id": "Hanya pelanggan industri PLN, bukan seluruh kebutuhan industri. Smelter dengan pembangkit sendiri (banyak di Sulawesi Tengah, Sulawesi Tenggara, Maluku Utara) tidak terlihat di sini.",
+    "en": "PLN industrial customers only, not total industrial demand. Smelters with captive power (many in Central and Southeast Sulawesi and North Maluku) do not appear."
+   },
+   "nilai": {
+    "11": 343.37,
+    "12": 3282.86,
+    "13": 827.34,
+    "14": 3399.6,
+    "15": 197.72,
+    "16": 1102.78,
+    "17": 85.38,
+    "18": 1152.53,
+    "19": 349.91,
+    "21": 1192.25,
+    "31": 3915.9,
+    "32": 25576.57,
+    "33": 8812.11,
+    "34": 282.71,
+    "35": 17782.67,
+    "36": 16505.49,
+    "51": 227.35,
+    "52": 282.12,
+    "53": 42.5,
+    "61": 286.0,
+    "62": 191.64,
+    "63": 798.45,
+    "64": null,
+    "65": null,
+    "71": 415.37,
+    "72": 164.34,
+    "73": 2732.84,
+    "74": 235.89,
+    "75": 84.58,
+    "76": 49.31,
+    "81": 11.85,
+    "82": 544.72,
+    "91": 12.44,
+    "92": 14.05,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "nasional": 92195.69,
+   "sumber": [
+    "pl1"
+   ],
+   "catatan": {
+    "id": "Gabungan Kalimantan Timur dan Utara: 1.293,05 GWh.",
+    "en": "East plus North Kalimantan: 1,293.05 GWh."
+   }
+  },
+  {
+   "id": "simpan_karbon",
+   "nama": {
+    "id": "Potensi simpan karbon",
+    "en": "Carbon storage potential"
+   },
+   "kelompok": "karbon",
+   "satuan": {
+    "id": "giga ton CO2",
+    "en": "gigatonnes CO2"
+   },
+   "tahun": 2024,
+   "arti": {
+    "id": "Sumber hanya merinci per cekungan migas, yang tidak mengikuti batas provinsi. Semua provinsi dikosongkan; lihat daftar cekungan. Ini potensi tingkat awal, bukan kapasitas terbukti.",
+    "en": "The source reports by oil and gas basin, which do not follow province borders. All provinces are blank; see the basin list. This is a high level estimate, not proven capacity."
+   },
+   "nilai": {
+    "11": null,
+    "12": null,
+    "13": null,
+    "14": null,
+    "15": null,
+    "16": null,
+    "17": null,
+    "18": null,
+    "19": null,
+    "21": null,
+    "31": null,
+    "32": null,
+    "33": null,
+    "34": null,
+    "35": null,
+    "36": null,
+    "51": null,
+    "52": null,
+    "53": null,
+    "61": null,
+    "62": null,
+    "63": null,
+    "64": null,
+    "65": null,
+    "71": null,
+    "72": null,
+    "73": null,
+    "74": null,
+    "75": null,
+    "76": null,
+    "81": null,
+    "82": null,
+    "91": null,
+    "92": null,
+    "93": null,
+    "94": null,
+    "95": null,
+    "96": null
+   },
+   "nasional": 577.62,
+   "sumber": [
+    "es1",
+    "es2"
+   ],
+   "catatan": {
+    "id": "572,77 giga ton akuifer asin ditambah 4,85 giga ton reservoir migas terkuras, 20 cekungan (Februari 2024). Pada Agustus 2026 Ditjen Migas menyebut angka bulat 500 dan 4 giga ton tanpa rincian cekungan. Rystad Energy (dikutip di siaran pers 2024) memperkirakan 400 giga ton.",
+    "en": "572.77 Gt saline aquifer plus 4.85 Gt depleted reservoirs, 20 basins (February 2024). In August 2026 the oil and gas directorate cited rounded figures of 500 and 4 Gt with no basin breakdown. Rystad Energy (cited in the 2024 release) estimated 400 Gt."
+   }
+  }
+ ],
+ "cekungan": [
+  {
+   "nama": "North East Java",
+   "akuifer_asin_gt": 100.83,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Tarakan",
+   "akuifer_asin_gt": 91.92,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "North Sumatera",
+   "akuifer_asin_gt": 53.34,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Makassar Strait",
+   "akuifer_asin_gt": 50.7,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Central Sumatera",
+   "akuifer_asin_gt": 43.54,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Kutai",
+   "akuifer_asin_gt": 43.0,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Banggai",
+   "akuifer_asin_gt": 40.31,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "South Sumatera",
+   "akuifer_asin_gt": 39.69,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Kendeng",
+   "akuifer_asin_gt": 30.64,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "West Natuna",
+   "akuifer_asin_gt": 13.15,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Barito",
+   "akuifer_asin_gt": 12.05,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Seram",
+   "akuifer_asin_gt": 11.58,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Pasir",
+   "akuifer_asin_gt": 10.36,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Salawati",
+   "akuifer_asin_gt": 8.75,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "West Java",
+   "akuifer_asin_gt": 7.22,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Sunda Asri",
+   "akuifer_asin_gt": 6.52,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Sengkang",
+   "akuifer_asin_gt": 4.31,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Bintuni",
+   "akuifer_asin_gt": 2.13,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "North Serayu",
+   "akuifer_asin_gt": 1.55,
+   "sumber": [
+    "es1"
+   ]
+  },
+  {
+   "nama": "Bawean",
+   "akuifer_asin_gt": 1.16,
+   "sumber": [
+    "es1"
+   ]
+  }
+ ],
+ "celah": [
+  {
+   "id": "Kode provinsi mengikuti data platform (91 Papua, 92 Papua Barat, 93 Papua Selatan, 94 Papua Tengah, 95 Papua Pegunungan, 96 Papua Barat Daya). Penomoran BPS untuk provinsi Papua berbeda, jadi penggabungan data memakai nama provinsi.",
+   "en": "Province codes follow the platform (91 Papua, 92 West Papua, 93 South, 94 Central, 95 Highland, 96 Southwest Papua). BPS numbers the Papua provinces differently, so rows were matched by name."
+  },
+  {
+   "id": "Penyimpanan karbon per provinsi tidak tersedia; hanya 20 cekungan migas, dari 128 cekungan yang ada.",
+   "en": "No carbon storage figure by province; only 20 oil and gas basins out of 128 basins."
+  },
+  {
+   "id": "Kebutuhan listrik industri total per provinsi, termasuk pembangkit milik sendiri, tidak ditemukan. Lapisan industri hanya pelanggan PLN.",
+   "en": "Total industrial electricity demand by province including captive power was not found. The industry layer covers PLN customers only."
+  },
+  {
+   "id": "Listrik per provinsi 2025 belum dipakai: berkas Statistik PLN 2025 tidak selesai diunduh, sehingga dipakai 2024.",
+   "en": "2025 electricity by province not used: the PLN 2025 statistics file did not finish downloading, so 2024 is used."
+  },
+  {
+   "id": "Listrik terjual Kalimantan Timur, Kalimantan Utara, Papua Selatan, Papua Tengah, Papua Pegunungan, dan Papua Barat Daya tidak dirinci terpisah.",
+   "en": "Electricity sales for East Kalimantan, North Kalimantan and the four newer Papua provinces are not reported separately."
+  },
+  {
+   "id": "Produksi jagung 2025 untuk 38 provinsi tidak didapat (hanya 15 provinsi sentra); dipakai 2024.",
+   "en": "2025 maize output for all 38 provinces was not obtained (only 15 main provinces); 2024 is used."
+  },
+  {
+   "id": "Ubi kayu 2025 berasal dari kutipan pihak ketiga; tabel resmi Kementerian Pertanian 2025 tidak didapat.",
+   "en": "2025 cassava figures are a third party quotation; the official 2025 ministry table was not obtained."
+  },
+  {
+   "id": "Luas panen ubi kayu dan jagung per provinsi belum ada di peta.",
+   "en": "Cassava and maize harvested areas are not included as layers."
+  },
+  {
+   "id": "Tonase sekam padi, molase, tandan kosong, dan limbah sawit tidak diturunkan karena butuh faktor konversi; hanya produksi utamanya.",
+   "en": "Rice husk, molasses, empty fruit bunch and palm residue tonnages were not derived since they need conversion factors; only main crop output is given."
+  }
+ ],
+ "sumber": {
+  "nr1": {
+   "judul": "Neraca Sumber Daya dan Cadangan Mineral, Batubara dan Panas Bumi Indonesia Tahun 2026 (data Desember 2025), Tabel 5, 8, 15, 16",
+   "penerbit": "Badan Geologi, Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://geologi.esdm.go.id/storage/publikasi/AKijEZKYbBQAPFKd6COxlYRslcg1FPwVqTRsrUwv.pdf"
+  },
+  "bn1": {
+   "judul": "Statistik Perkebunan Jilid 1 2024-2026, Tabel 1.10, 3.6, 13.6 (angka sementara 2025)",
+   "penerbit": "Direktorat Jenderal Perkebunan, Kementerian Pertanian",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/188677b751488164c4be643ff0b0717d.pdf"
+  },
+  "st1": {
+   "judul": "Statistik Pertanian 2025, Tabel 2.1.4 dan 2.1.8 (data 2024)",
+   "penerbit": "Pusat Data dan Sistem Informasi Pertanian, Kementerian Pertanian",
+   "tahun": 2025,
+   "tanggal": "2026-12-25",
+   "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/7ac141132b916c67eeac812c81d140e3.pdf"
+  },
+  "db1": {
+   "judul": "Lampung, Provinsi Penghasil Ubi Kayu Terbesar di Indonesia pada 2025 (mengutip Kementerian Pertanian)",
+   "penerbit": "Databoks Katadata (pihak ketiga)",
+   "tahun": 2026,
+   "tanggal": "2026-12-22",
+   "url": "https://databoks.katadata.co.id/agroindustri/statistik/6b2a14de5a97c/lampung-provinsi-penghasil-ubi-kayu-terbesar-di-indonesia-pada-2025"
+  },
+  "bps1": {
+   "judul": "Luas Panen, Produktivitas, dan Produksi Padi Menurut Provinsi, 2025",
+   "penerbit": "Badan Pusat Statistik",
+   "tahun": 2026,
+   "tanggal": "2026-02-12",
+   "url": "https://www.bps.go.id/id/statistics-table/3/WmpaNk1YbGFjR0pOUjBKYWFIQlBSU3MwVHpOVWR6MDkjMw==/luas-panen--produktivitas--dan-produksi-padi-menurut-provinsi--2021.html?year=2025"
+  },
+  "kj1": {
+   "judul": "Analisis Kinerja Perdagangan Jagung 2026 (produksi 2025: 16,16 juta ton)",
+   "penerbit": "Pusat Data dan Sistem Informasi Pertanian, Kementerian Pertanian",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://satudata.pertanian.go.id/assets/docs/publikasi/e366ada71442563dc24b5929345fbc32.pdf"
+  },
+  "bps3": {
+   "judul": "Rilis luas panen dan produksi padi 2025: 60,21 juta ton GKG",
+   "penerbit": "Badan Pusat Statistik",
+   "tahun": 2026,
+   "tanggal": "2026-02-02",
+   "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2545/luas-panen-dan-produksi-padi.html"
+  },
+  "klh1": {
+   "judul": "Sistem Informasi Kinerja Pengelolaan Sampah, data kabupaten dan kota (pembaruan 2026)",
+   "penerbit": "Kementerian Lingkungan Hidup",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://sampahnasional.kemenlh.go.id/"
+  },
+  "pl1": {
+   "judul": "Statistik PLN 2024, Tabel 6 Energi Terjual per Kelompok Pelanggan",
+   "penerbit": "PT PLN (Persero)",
+   "tahun": 2025,
+   "tanggal": "2026-12-25",
+   "url": "https://www.pln.co.id/webapi/media/file/webkorp/asset/Statistik2024.pdf"
+  },
+  "es1": {
+   "judul": "Siaran pers 114.Pers/04/SJI/2024: 20 Cekungan Migas Indonesia Simpan Potensi Besar Penyimpanan Karbon",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2024,
+   "tanggal": "2024-02-21",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/20-cekungan-migas-indonesia-simpan-potensi-besar-penyimpanan-karbon-"
+  },
+  "bps4": {
+   "judul": "Rilis luas panen dan produksi jagung pipilan 2025: 16,16 juta ton kadar air 14 persen",
+   "penerbit": "BPS",
+   "tahun": 2026,
+   "tanggal": "2026-02-02",
+   "url": "https://www.bps.go.id/id/pressrelease/2026/02/02/2538/luas-panen-jagung-pipilan-pada-2025-sebesar-2-71-juta-hektare--mengalami-kenaikan-sebesar-0-16-juta-hektare-atau-6-35-persen.html"
+  },
+  "hs1": {
+   "judul": "Handbook of Energy and Economic Statistics of Indonesia 2025",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-12-25",
+   "url": "https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf"
+  },
+  "es2": {
+   "judul": "Punya Potensi Penyimpanan Karbon 500 Giga Ton, Pemerintah Matangkan Kerangka Regulasi dan Ekosistem CCS/CCUS Nasional",
+   "penerbit": "Ditjen Migas, Kementerian ESDM",
+   "tahun": 2026,
+   "tanggal": "2026-08-28",
+   "url": "https://migas.esdm.go.id/post/Punya-Potensi-Penyimpanan-Karbon-500-Giga-Ton-Pemerintah-Matangkan-Kerangka-Regulasi-dan-Ekosistem-CCS-CCUS-Nasional"
+  }
+ }
+}
