@@ -11,6 +11,7 @@ import { exHtml, bagikanHtml, sumberHtml, pilihHtml as pilihSaring } from "/inti
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { muatData, tampilGalat, saatBahasa } from "/analisis.js";
+import { muatTeks, tt } from "/info_kerangka.js";
 import { MIN, MAKS, MODE, KOMPONEN, METRIK_PROV, METRIK_ORG, METRIK_PRO, TEKS_PRO, KOMPONEN_PROV, SUMBU_ORG, metrikProvinsi, metrikOrganisasi, metrikProyek, pemenang, indeksPemimpin, bacaUrl, tulisUrl, norma } from "/banding_hitung.js";
 
 const $ = (id) => document.getElementById(id);
@@ -27,6 +28,7 @@ async function muatMode(mode) {
   if (S.D[mode]) return S.D[mode];
   const h = await Promise.all(MUAT[mode].map((n) => (PELENGKAP.has(n) ? muatData(n + ".json").catch(() => null) : muatData(n + ".json"))));
   const D = Object.fromEntries(MUAT[mode].map((n, i) => [n, h[i]]));
+  if (mode === "prov") await muatTeks("wilayah").catch(() => {});
   if (mode === "prov") {
     D.radar = D.radar_kabupaten; D.rued = D.rued_capaian; D.banding = D.banding_provinsi;
     D.daftar = D.wilayah.baris.map((b) => ({ id: b.kode, nama: b.nama, sub: b.identitas?.ibu_kota || "", terpasang: b.terpasang_mw?.nilai ?? 0 }));
@@ -63,8 +65,9 @@ function entitas() {
   return S.ids.map((id) => (S.mode === "prov" ? metrikProvinsi(id, D) : metrikOrganisasi(D.baris.find((o) => o.id === id), { proyek: D.proyek.baris, orang: D.orang.baris, berita: D.berita.baris, tkdn: D.tkdn_produk.baris, komponen: S.komponen }))).filter(Boolean);
 }
 const metrikMode = () => (S.mode === "prov" ? METRIK_PROV : S.mode === "pro" ? METRIK_PRO : METRIK_ORG);
-const labelM = (k) => t(PRE[S.mode] + k);
-const tipM = (k) => t(PRE_TIP[S.mode] + k);
+const teksM = (k) => metrikMode().find((m) => m.k === k)?.teks;
+const labelM = (k) => (teksM(k) ? tt(teksM(k)) : t(PRE[S.mode] + k));
+const tipM = (k) => (teksM(k) ? tt("wil.akses.beda") : t(PRE_TIP[S.mode] + k));
 
 /* organisasi yang lolos saringan komponen, dan hitungan produknya */
 const nKomponen = (D, id) => D.perKomponen?.[S.komponen]?.get(id) || 0;

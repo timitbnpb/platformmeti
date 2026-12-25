@@ -45,6 +45,32 @@ export function bangun(agenda, regulasi, tenggat, tanggalBangun) {
   return { lapis: 'publik', dibangun_pada: tanggalBangun, jumlah: tampil.length, baris: tampil };
 }
 
+/** Edisi forum dunia berikutnya (Indonesia, ASEAN, global) yang belum ada di kalender. Ganda = mulai berselisih paling banyak 3 hari
+    DAN singkatan muncul di judul, atau dua kata penting sama. Idempoten: baris 'fd_' lama dibuang dan dibuat ulang. */
+const KAWASAN_KALENDER = new Set(['indonesia', 'asean', 'global']);
+const UMUM_KATA = new Set(['the', 'and', 'conference', 'international', 'world', 'exhibition', 'expo', 'forum', 'annual', 'global', 'summit']);
+const kata = (s) => new Set(String(s).toLowerCase().split(/[^a-z0-9]+/).filter((k) => k.length > 2 && !UMUM_KATA.has(k)));
+export function samaAcara(f, k) {
+  if (Math.abs(Date.parse(f.edisi_berikut.mulai) - Date.parse(k.tanggal)) > 3 * 864e5) return false;
+  if (f.singkatan && new RegExp(`(^|[^a-z])${f.singkatan.toLowerCase().replace(/[^a-z0-9 ]/g, '.')}([^a-z]|$)`).test(k.judul.toLowerCase())) return true;
+  const judul = kata(k.judul);
+  return [...kata(f.nama)].filter((x) => judul.has(x)).length >= 2;
+}
+export function dariForum(kal, forum, hariIni) {
+  const asli = kal.baris.filter((b) => !b.id.startsWith('fd_'));
+  const baru = forum.filter((f) => KAWASAN_KALENDER.has(f.kawasan) && f.edisi_berikut?.mulai >= hariIni && /^https:\/\//.test(f.edisi_berikut.sumber_url || '') && !asli.some((k) => samaAcara(f, k)))
+    .map((f) => {
+      const e = f.edisi_berikut, judul = `${f.nama} ${e.mulai.slice(0, 4)}`;
+      const slug = judul.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 79).replace(/-$/, '');
+      return { id: 'fd_' + slug, tanggal: e.mulai, ...(e.selesai && e.selesai !== e.mulai ? { tanggal_selesai: e.selesai } : {}), judul, mitra: [].concat(f.penyelenggara || []).join(', '), jenis: 'konferensi',
+        sumber: [{ url: e.sumber_url, label: new URL(e.sumber_url).hostname.replace(/^www\./, ''), tanggal_periksa: f.tanggal_periksa }],
+        lokasi: { tempat: null, kota: e.kota || null, lat: null, lon: null }, penyelenggara: [].concat(f.penyelenggara || []), slug };
+    });
+  const baris = [...asli, ...baru].sort((a, b) => a.tanggal.localeCompare(b.tanggal));
+  return { ...kal, jumlah: baris.length, baris };
+}
+const forumDunia = () => JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/forum_dunia.json'), 'utf8')).baris;
+
 export function selftest() {
   assert.equal(judulPublik('IndoEBTKE ConEx ke-12, JIEXPO, 2-4 Sep: 944 delegasi, 21 MoU'), 'IndoEBTKE ConEx ke-12, JIEXPO, 2-4 Sep');
   assert.equal(judulPublik('Courtesy call: peran METI, 22 usulan RUU EBET, rencana kerja 90 hari'), 'Courtesy call: peran METI');
@@ -55,13 +81,18 @@ export function selftest() {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  if (process.argv.includes('--selftest')) { selftest(); console.log('selftest ok'); } else {
+  if (process.argv.includes('--selftest')) { selftest(); console.log('selftest ok'); } else if (process.argv.includes('--forum')) {
+    // pasang forum dunia ke berkas terbit tanpa arsip panen
+    const h = dariForum(JSON.parse(fs.readFileSync(KELUAR, 'utf8')), forumDunia(), new Date().toISOString().slice(0, 10));
+    fs.writeFileSync(KELUAR, JSON.stringify(h));
+    console.log(`kalender.json: ${h.jumlah} baris (${h.baris.filter((b) => b.id.startsWith('fd_')).length} dari forum dunia)`);
+  } else {
     selftest();
     const reg = JSON.parse(fs.readFileSync(REGULASI, 'utf8'));
     const hasil = bangun(baca(AGENDA), reg.baris, [...baca(TENGGAT), ...tenggatDari(fs.existsSync(KONSUL) ? JSON.parse(fs.readFileSync(KONSUL, 'utf8')) : { baris: [] }).map((t) => ({ tanggal: t.tanggal, judul: t.judul, mitra: t.mitra, url: t.sumber.url }))], process.env.TANGGAL_BANGUN || reg.dibangun_pada);
     const perkaya = path.join(ROOT, 'data/kalender_perkaya.json');
     const akhir = fs.existsSync(perkaya) ? gabung(hasil, JSON.parse(fs.readFileSync(perkaya, 'utf8'))) : hasil;
-    fs.writeFileSync(KELUAR, JSON.stringify(akhir));
+    fs.writeFileSync(KELUAR, JSON.stringify(dariForum(akhir, forumDunia(), process.env.TANGGAL_BANGUN || reg.dibangun_pada)));
     console.log(`kalender.json: ${akhir.jumlah} baris`);
   }
 }

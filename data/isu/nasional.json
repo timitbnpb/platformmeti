@@ -60,7 +60,7 @@
    "judul": "TKDN modul surya dan target PLTS 100 GW",
    "ringkas": "Syarat kandungan dalam negeri untuk PLTS dipandang pengembang menyulitkan pembiayaan, sehingga pemerintah memberi relaksasi bagi proyek yang beroperasi komersial sampai 30 Juni 2026. Di sisi lain pabrikan modul menyebut kapasitas terpasang sekitar 10,9 GWp dari 34 pabrik dan meminta perlindungan pasar saat program PLTS 100 GW dikejar.",
    "kata": ["tkdn", "modul surya", "panel surya", "100 gw"],
-   "regulasi": ["permen-kemenperin-24-2020"],
+   "regulasi": ["permen-kemenperin-39-2025"],
    "wilayah": [],
    "linimasa": [
     {"t": "2024-08-14", "p": "Pemerintah resmi merelaksasi TKDN PLTS dengan tenggat produksi modul sesuai TKDN akhir 2025 dan COD proyek paling lambat 30 Juni 2026.", "s": 0},
@@ -345,7 +345,7 @@
    "judul": "Pajak karbon dan bursa karbon",
    "ringkas": "Pajak karbon yang berulang kali ditunda belum terbit; pada Februari 2026 pejabat menyebutnya masih disusun. Bursa karbon IDXCarbon bergerak lesu (nilai transaksi Januari 2026 sekitar Rp4,7 miliar) dan aturannya disesuaikan lagi pada Juli 2026 (BEI dan POJK 10/2026).",
    "kata": ["pajak karbon", "bursa karbon", "idxcarbon", "nilai ekonomi karbon"],
-   "regulasi": ["perpres-98-2021", "perpres-110-2025", "permen-klhk-7-2023"],
+   "regulasi": ["perpres-110-2025", "permen-klhk-6-2026", "permen-esdm-13-2026"],
    "wilayah": [],
    "linimasa": [
     {"t": "2025-10-16", "p": "Dua tahun berjalan, pasar karbon Indonesia belum menunjukkan geliat.", "s": 0},
@@ -368,7 +368,7 @@
    "judul": "PSEL: tipping fee dihapus, subsidi pusat, Danantara",
    "ringkas": "Perpres 109/2025 menghapus tipping fee yang dulu ditanggung APBD dan menetapkan PLN membeli listrik sampah sekitar US$0,20 per kWh dengan subsidi dari pusat. Pengembangan dipimpin Danantara bersama enam pemda (nilai investasi sekitar US$5 miliar). PLN menyiapkan PPA 30 tahun; ada kekhawatiran harga listrik naik dan beban subsidi pusat.",
    "kata": ["psel", "sampah menjadi energi", "waste to energy", "pltsa", "tipping fee"],
-   "regulasi": ["perpres-109-2025", "perpres-35-2018"],
+   "regulasi": ["perpres-109-2025"],
    "wilayah": ["51", "31", "32", "36", "35", "33", "16", "73", "71", "12", "18"],
    "linimasa": [
     {"t": "2025-09-07", "p": "Pemerintah menjajaki obligasi patriot dan meniadakan tipping fee untuk PSEL.", "s": 0},

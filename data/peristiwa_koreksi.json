@@ -1,0 +1,44 @@
+{
+ "_catatan": "Koreksi tinjauan judul (25 Desember 2026) atas klasifikasi otomatis public/data/peristiwa_ebt.json; dibaca scripts/pipa/esdm_peristiwa.mjs. peristiwa null = bukan peristiwa proyek; proyek_id null = tidak merujuk satu proyek.",
+ "baris": {
+  "esdm_waduk-plta-batang-toru-mulai-digenangi-pasokan-listrik-sumatera-utara-": {
+   "proyek_id": "pj_0066",
+   "proyek_nama": "PLTA Batang Toru",
+   "kecocokan": "tinjauan-judul"
+  },
+  "esdm_antisipasi-krisis-listrik-sumatera-operasional-plta-batang-toru-diperc": {
+   "proyek_id": "pj_0066",
+   "proyek_nama": "PLTA Batang Toru",
+   "kecocokan": "tinjauan-judul"
+  },
+  "esdm_capai-financial-close-pltp-muara-laboh-unit-2-ditargetkan-selesai-2027": {
+   "peristiwa": null,
+   "proyek_id": "pj_0266",
+   "proyek_nama": "PLTP Muara Laboh unit 2",
+   "kecocokan": "tinjauan-judul"
+  },
+  "esdm_dari-gilimanuk-hingga-pulau-rengit-program-plts-100-gwp-dorong-kemandi": {
+   "peristiwa": "peresmian",
+   "proyek_id": null,
+   "proyek_nama": null,
+   "kecocokan": null
+  },
+  "esdm_panas-bumi-jadi-andalan-capaian-bauran-ebt-hingga-akhir-2024": {
+   "proyek_id": null,
+   "proyek_nama": null,
+   "kecocokan": null
+  },
+  "esdm_esdm-pengembangan-panas-bumi-gunung-ungaran-dilakukan-bertahap-dan-ber": {
+   "peristiwa": null
+  },
+  "esdm_perkuat-ketahanan-energi-nasional-ri-jepang-teken-kerja-sama-mineral-k": {
+   "peristiwa": null
+  },
+  "esdm_pemerintah-pastikan-gunung-lawu-tidak-masuk-wilayah-kerja-panas-bumi": {
+   "peristiwa": null
+  },
+  "esdm_percepat-pengembangan-pembangkit-ebt-kementerian-esdm-terbitkan-aturan": {
+   "peristiwa": null
+  }
+ }
+}

@@ -12,7 +12,7 @@ const BERKAS = {
   sy: "surya_modul.json", rantaiPlts: "rantai_plts.json", pemasok: "global/pemasok_surya.json", pabrik: "global/pabrik_dunia.json", neraca: "global/neraca_pasokan.json", produk: "global/produk.json",
   harga: "global/benchmark_harga.json", kebijakan: "global/kebijakan_dagang.json", simulasi: "global/simulasi_tkdn.json", atap: "plts_atap.json", atapHitung: "plts_atap_hitung.json",
   atlas: "potensi_atlas.json", terapung: "riset/plts_terapung.json", daur: "riset/daur_ulang.json", biaya: "biaya_bangun.json", program: "program_analisis.json", proyek: "proyek.json",
-  korporat: "korporat.json", topikSurya: "topik/surya.json", radar: "radar_kabupaten.json", org: "organisasi.json", regulasi: "regulasi.json", dagang: "dagang_komponen.json",
+  korporat: "korporat.json", topikSurya: "topik/surya.json", radar: "radar_kabupaten.json", org: "organisasi_ringkas.json", regulasi: "regulasi.json", dagang: "dagang_komponen.json",
 };
 const janji = {};
 /** Muat berkas bernama (kunci BERKAS) sekali; gagal atau bukan JSON = null. Mengisi X dan R.orgAda. */

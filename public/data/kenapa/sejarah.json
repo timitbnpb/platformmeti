@@ -1,0 +1,1082 @@
+{
+ "ringkas": {
+  "id": "Energi mengubah hidup manusia berkali-kali: batubara dan mesin uap, minyak, listrik, lalu sel surya. Guncangan minyak dan gas serta perjanjian iklim mendorong peralihan ke energi terbarukan, sementara harga surya jatuh. Indonesia punya air dan panas bumi sejak lama, tetapi listriknya pada 2024 masih sebagian besar dari batubara.",
+  "en": "Energy has reshaped human life again and again: coal and steam, oil, electricity, then the solar cell. Oil and gas shocks and climate treaties pushed the move to renewables while solar prices fell. Indonesia has long used hydro and geothermal, but in 2024 most of its power still came from coal.",
+  "zh": "能源一次次改变人类生活：煤与蒸汽机、石油、电力，再到太阳能电池。油气冲击和气候协定推动转向可再生能源，光伏价格大幅下降。印尼很早就利用水电和地热，但2024年电力仍主要来自煤炭。"
+ },
+ "peristiwa": [
+  {
+   "waktu": "1769",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Watt mematenkan mesin uap yang lebih hemat",
+    "en": "Watt patents a more efficient steam engine",
+    "zh": "瓦特为更省煤的蒸汽机申请专利"
+   },
+   "isi": {
+    "id": "James Watt memperoleh paten kondensor terpisah pada 1769. Bersama Matthew Boulton, mesinnya diproduksi sejak 1775, dan sumber untung utamanya adalah iuran lisensi yang dihitung dari bahan bakar yang dihemat pemakai.",
+    "en": "James Watt obtained his separate condenser patent in 1769. With Matthew Boulton his engines went into production from 1775, and their main profit was a licence fee based on the fuel that users saved.",
+    "zh": "瓦特于1769年获得分离式冷凝器专利。他与博尔顿合作，自1775年起生产发动机，主要利润来自按用户节省的燃料计算的专利使用费。"
+   },
+   "kenapa": {
+    "id": "Tenaga mesin dari batubara menjadi dasar industri, dan sejak itu energi dunia bergeser dari kayu ke bahan bakar fosil.",
+    "en": "Engine power from coal became the base of industry, and world energy began to shift from wood to fossil fuel.",
+    "zh": "燃煤机械动力成为工业基础，世界能源由此开始从木柴转向化石燃料。"
+   },
+   "sumber": [
+    {
+     "nama": "Wikipedia, Watt steam engine",
+     "url": "https://en.wikipedia.org/wiki/Watt_steam_engine",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "1859",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Sumur minyak Drake di Pennsylvania",
+    "en": "Drake's oil well in Pennsylvania",
+    "zh": "德雷克在宾夕法尼亚钻出油井"
+   },
+   "isi": {
+    "id": "Pada 1859 rig buatan Edwin Drake di dekat Titusville, Pennsylvania, mengebor sekitar 70 kaki (kira-kira 21 meter) dan menemukan minyak.",
+    "en": "In 1859 Edwin Drake's homemade rig near Titusville, Pennsylvania, drilled about 70 feet and came up coated with oil.",
+    "zh": "1859年，德雷克在宾夕法尼亚州泰特斯维尔附近用自制钻机钻至约70英尺（约21米），打出了石油。"
+   },
+   "kenapa": {
+    "id": "Minyak kemudian menjadi bahan bakar utama transportasi, dan pasokannya menjadi urusan keamanan negara.",
+    "en": "Oil later became the main transport fuel, and its supply became a matter of national security.",
+    "zh": "石油后来成为交通运输的主要燃料，其供应也成为国家安全问题。"
+   },
+   "sumber": [
+    {
+     "nama": "US EIA, Oil and petroleum products timeline",
+     "url": "https://www.eia.gov/kids/history-of-energy/timelines/oil-petroleum.php",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "1882-09-04",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Pembangkit listrik Pearl Street menyala di New York",
+    "en": "Pearl Street power station starts in New York",
+    "zh": "纽约珍珠街发电站投运"
+   },
+   "isi": {
+    "id": "Stasiun Pearl Street milik Edison mulai membangkitkan listrik pada 4 September 1882 untuk 400 lampu milik 82 pelanggan. Bahan bakarnya batubara.",
+    "en": "Edison's Pearl Street Station began generating on 4 September 1882, serving 400 lamps for 82 customers. It burned coal.",
+    "zh": "爱迪生的珍珠街电站于1882年9月4日开始发电，为82个用户的400盏灯供电，燃料为煤。"
+   },
+   "kenapa": {
+    "id": "Model listrik terpusat lahir di sini. Kini pertanyaannya adalah sumber apa yang mengisi jaringan itu.",
+    "en": "The central power station model started here. Today the question is which sources feed that grid.",
+    "zh": "集中供电模式由此开始。今天的问题是由什么能源向电网供电。"
+   },
+   "sumber": [
+    {
+     "nama": "Wikipedia, Pearl Street Station",
+     "url": "https://en.wikipedia.org/wiki/Pearl_Street_Station",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "1885",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "Minyak ditemukan di Sumatra",
+    "en": "Oil found in Sumatra",
+    "zh": "苏门答腊发现石油"
+   },
+   "isi": {
+    "id": "Sumur Telaga Tunggal I di Sumatra menghasilkan minyak pada 1885, sebelum perusahaan Royal Dutch berdiri pada 1890. Royal Dutch kemudian bergabung dengan Shell pada 1907.",
+    "en": "The Telaga Tunggal I well in Sumatra produced oil in 1885, before Royal Dutch was founded in 1890. Royal Dutch later merged with Shell in 1907.",
+    "zh": "苏门答腊的 Telaga Tunggal I 号井于1885年出油，早于1890年成立的荷兰皇家石油公司。该公司于1907年与壳牌合并。"
+   },
+   "kenapa": {
+    "id": "Indonesia menjadi produsen minyak sejak dini, sehingga ekonomi dan kebijakan energinya lama bertumpu pada minyak.",
+    "en": "Indonesia became an oil producer early, so its economy and energy policy long rested on oil.",
+    "zh": "印度尼西亚很早就成为产油国，经济和能源政策长期依赖石油。"
+   },
+   "sumber": [
+    {
+     "nama": "Ditjen Migas ESDM, Sejarah Penemuan Minyak di Dunia",
+     "url": "https://migas.esdm.go.id/post/Sejarah-Penemuan-Minyak-di-Dunia",
+     "tanggal": "2014-01-15"
+    }
+   ]
+  },
+  {
+   "waktu": "1923",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "PLTA Bengkok di Bandung, listrik dari Cikapundung",
+    "en": "Bengkok hydro plant in Bandung taps the Cikapundung River",
+    "zh": "万隆 Bengkok 水电站利用 Cikapundung 河发电"
+   },
+   "isi": {
+    "id": "Pemerintah kolonial membangun PLTA Bengkok di aliran Sungai Cikapundung pada 1923; sebagian sumber menyebut dibangun 1922 dan beroperasi 1923. Pembangkit itu masih menyala lebih dari seabad kemudian, tetapi sedimentasi dan limbah sapi dari hulu mengancam operasinya.",
+    "en": "The colonial government built the Bengkok hydro plant on the Cikapundung River in 1923; some sources say it was built in 1922 and started in 1923. It still runs more than a century later, but sediment and cattle waste from upstream threaten it.",
+    "zh": "殖民政府于1923年在 Cikapundung 河上建造 Bengkok 水电站；也有资料称其1922年建造、1923年投运。一个多世纪后它仍在运行，但上游泥沙和牛粪正威胁其运转。"
+   },
+   "kenapa": {
+    "id": "Tenaga air bisa bertahan sangat lama bila daerah tangkapan airnya dijaga.",
+    "en": "Hydropower can last a very long time if the catchment is looked after.",
+    "zh": "只要保护好集水区，水电可以运行很久。"
+   },
+   "sumber": [
+    {
+     "nama": "Mongabay Indonesia, Seabad listrik tenaga air Bengkok",
+     "url": "https://mongabay.co.id/2025/09/07/seabad-listrik-tenaga-air-bengkok-di-tengah-alih-fungsi-lahan/",
+     "tanggal": "2025-09-07"
+    }
+   ]
+  },
+  {
+   "waktu": "1954-04-25",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Bell Labs memperkenalkan sel surya silikon",
+    "en": "Bell Labs unveils the silicon solar cell",
+    "zh": "贝尔实验室发布硅太阳能电池"
+   },
+   "isi": {
+    "id": "Bell Labs mengumumkan sel surya silikon praktis pertama pada 25 April 1954 dengan efisiensi sekitar 6 persen. Sel awal mahal, sehingga pemakaian utamanya dalam beberapa tahun berikutnya adalah satelit.",
+    "en": "Bell Labs announced the first practical silicon solar cell on 25 April 1954, about 6 percent efficient. Early cells were expensive, so their main use within a few years was on satellites.",
+    "zh": "贝尔实验室于1954年4月25日发布首个实用硅太阳能电池，效率约6%。早期电池昂贵，数年内主要用于卫星。"
+   },
+   "kenapa": {
+    "id": "Inilah cikal panel surya. Jalan dari penemuan ke listrik murah memakan puluhan tahun.",
+    "en": "This was the start of the solar panel. The road from invention to cheap power took decades.",
+    "zh": "这是太阳能电池板的起点。从发明到廉价电力经历了几十年。"
+   },
+   "sumber": [
+    {
+     "nama": "APS News, Bell Labs demonstrates the first practical silicon solar cell",
+     "url": "https://aps.org/apsnews/2009/04/bell-labs-silicon-solar-cell",
+     "tanggal": "2009-04"
+    }
+   ]
+  },
+  {
+   "waktu": "1959-05-02",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "Perusahaan listrik dan gas Belanda dinasionalisasi",
+    "en": "Dutch electricity and gas firms nationalised",
+    "zh": "荷兰电力和燃气公司收归国有"
+   },
+   "isi": {
+    "id": "PP 18/1959, ditetapkan 2 Mei 1959, menentukan perusahaan listrik dan gas milik Belanda yang dikenai nasionalisasi.",
+    "en": "Government Regulation 18/1959, signed on 2 May 1959, set out which Dutch-owned electricity and gas companies were nationalised.",
+    "zh": "1959年5月2日颁布的第18号政府条例确定了被收归国有的荷兰电力和燃气企业。"
+   },
+   "kenapa": {
+    "id": "Sejak itu listrik menjadi urusan negara, sehingga arah pembangkit ditentukan terutama oleh kebijakan pemerintah.",
+    "en": "From then on electricity was a state matter, so government policy largely decides which power plants get built.",
+    "zh": "此后电力成为国家事务，建什么电厂主要由政府政策决定。"
+   },
+   "sumber": [
+    {
+     "nama": "BPK, PP 18/1959",
+     "url": "https://peraturan.bpk.go.id/Details/75739",
+     "tanggal": "1959-05-02"
+    }
+   ]
+  },
+  {
+   "waktu": "1962",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "Indonesia masuk OPEC",
+    "en": "Indonesia joins OPEC",
+    "zh": "印度尼西亚加入欧佩克"
+   },
+   "isi": {
+    "id": "OPEC dibentuk di Baghdad pada September 1960, dan Indonesia bergabung pada 1962. Keanggotaan itu dihentikan pada 2009, sempat aktif lagi pada 2016, lalu dibekukan setelah 11 bulan.",
+    "en": "OPEC was formed in Baghdad in September 1960 and Indonesia joined in 1962. Membership was suspended in 2009, resumed in 2016, then suspended again after 11 months.",
+    "zh": "欧佩克1960年9月成立于巴格达，印度尼西亚1962年加入。2009年暂停成员资格，2016年恢复，11个月后再次暂停。"
+   },
+   "kenapa": {
+    "id": "Keluarnya dari OPEC menandai perubahan Indonesia dari pengekspor menjadi negara yang membutuhkan impor minyak.",
+    "en": "Leaving OPEC reflected Indonesia's change from oil exporter to a country that needs imports.",
+    "zh": "退出欧佩克反映出印度尼西亚从石油出口国变为需要进口的国家。"
+   },
+   "sumber": [
+    {
+     "nama": "CNN, OPEC Fast Facts",
+     "url": "https://www.cnn.com/2013/07/30/world/opec-fast-facts",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "Our World in Data, Oil consumption by country (Energy Institute)",
+     "url": "https://ourworldindata.org/grapher/oil-consumption-by-country",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "1973",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Embargo minyak Arab dan krisis pertama",
+    "en": "Arab oil embargo and the first oil crisis",
+    "zh": "阿拉伯石油禁运与第一次石油危机"
+   },
+   "isi": {
+    "id": "Anggota Arab OPEC melarang ekspor ke Amerika Serikat dan beberapa negara lain serta memangkas produksi. Harga minyak naik dua kali lipat lalu empat kali lipat. Embargo dicabut Maret 1974.",
+    "en": "Arab OPEC members banned exports to the United States and several other countries and cut output. The price per barrel doubled, then quadrupled. The embargo was lifted in March 1974.",
+    "zh": "欧佩克阿拉伯成员国对美国等数国禁运并减产，油价先翻一番，随后涨至四倍。禁运于1974年3月解除。"
+   },
+   "kenapa": {
+    "id": "Keamanan pasokan masuk agenda negara. Amerika meluncurkan Project Independence dan mengusulkan Badan Energi Internasional (IEA).",
+    "en": "Supply security entered national agendas. The US launched Project Independence and proposed the International Energy Agency.",
+    "zh": "供应安全进入国家议程。美国推出能源独立计划，并提议设立国际能源署。"
+   },
+   "sumber": [
+    {
+     "nama": "US Office of the Historian, Oil Embargo, 1973 to 1974",
+     "url": "https://history.state.gov/milestones/1969-1976/oil-embargo",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "1983",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "PLTP Kamojang unit 1 diresmikan",
+    "en": "Kamojang geothermal unit 1 is inaugurated",
+    "zh": "Kamojang 地热电站一号机组启用"
+   },
+   "isi": {
+    "id": "Lapangan Kamojang, Jawa Barat, pertama kali menghasilkan listrik 0,25 MW pada 1978. Pada 1983 PLTP Kamojang unit 1 berkapasitas 30 MW diresmikan. Pada 2010 kapasitas lapangan itu sudah 200 MW.",
+    "en": "The Kamojang field in West Java first produced 0.25 MW of power in 1978. Unit 1, rated 30 MW, was inaugurated in 1983. By 2010 the field had 200 MW.",
+    "zh": "西爪哇 Kamojang 地热田1978年首次发电0.25兆瓦。1983年30兆瓦的一号机组启用。到2010年该地热田装机达200兆瓦。"
+   },
+   "kenapa": {
+    "id": "Panas bumi memberi listrik terbarukan yang bisa menyala siang dan malam, dan Indonesia sudah memakainya puluhan tahun.",
+    "en": "Geothermal gives renewable power day and night, and Indonesia has used it for decades.",
+    "zh": "地热能昼夜提供可再生电力，印度尼西亚已利用数十年。"
+   },
+   "sumber": [
+    {
+     "nama": "ESDM, Lapangan Kamojang, PLTP pertama di Indonesia",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/lapangan-kamojang-pltp-pertama-di-indonesia",
+     "tanggal": "2010-07-11"
+    }
+   ]
+  },
+  {
+   "waktu": "1992",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Konvensi perubahan iklim PBB (UNFCCC)",
+    "en": "UN climate convention (UNFCCC)",
+    "zh": "联合国气候变化框架公约"
+   },
+   "isi": {
+    "id": "Teks UNFCCC disepakati pada 9 Mei 1992, ditandatangani di KTT Bumi Rio de Janeiro, dan berlaku 21 Maret 1994. Negara maju diharapkan memimpin karena emisi historisnya lebih besar.",
+    "en": "The UNFCCC text was agreed on 9 May 1992, signed at the Rio Earth Summit and entered into force on 21 March 1994. Developed countries are expected to lead because of their larger historical emissions.",
+    "zh": "公约文本于1992年5月9日通过，在里约地球峰会签署，1994年3月21日生效。发达国家因历史排放更多而应发挥带头作用。"
+   },
+   "kenapa": {
+    "id": "Sejak itu emisi dari pembakaran energi menjadi urusan perjanjian antarnegara.",
+    "en": "From then on emissions from burning fuel were a subject of international agreement.",
+    "zh": "此后能源燃烧排放成为国际协定议题。"
+   },
+   "sumber": [
+    {
+     "nama": "Wikipedia, United Nations Framework Convention on Climate Change",
+     "url": "https://en.wikipedia.org/wiki/United_Nations_Framework_Convention_on_Climate_Change",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "1997-12-11",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Protokol Kyoto diadopsi",
+    "en": "Kyoto Protocol adopted",
+    "zh": "京都议定书通过"
+   },
+   "isi": {
+    "id": "Protokol Kyoto diadopsi di Jepang pada 11 Desember 1997 dan baru berlaku pada 16 Februari 2005. Periode komitmen pertamanya berakhir pada 2012.",
+    "en": "The Kyoto Protocol was adopted in Japan on 11 December 1997 and only entered into force on 16 February 2005. Its first commitment period ended in 2012.",
+    "zh": "京都议定书1997年12月11日在日本通过，2005年2月16日才生效，第一承诺期于2012年结束。"
+   },
+   "kenapa": {
+    "id": "Untuk pertama kali target pengurangan emisi mengikat secara hukum bagi negara maju.",
+    "en": "It set the first legally binding emission targets for developed countries.",
+    "zh": "它首次为发达国家设定了具有法律约束力的减排目标。"
+   },
+   "sumber": [
+    {
+     "nama": "Wikipedia, Kyoto Protocol",
+     "url": "https://en.wikipedia.org/wiki/Kyoto_Protocol",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "2005-09-10",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "Subsidi BBM dikurangi, bantuan tunai disalurkan",
+    "en": "Fuel subsidies cut and cash transfers paid",
+    "zh": "削减燃料补贴并发放现金补助"
+   },
+   "isi": {
+    "id": "Inpres 12/2005 memerintahkan bantuan langsung tunai kepada rumah tangga miskin sebagai kompensasi pengurangan subsidi BBM. Pada masa itu konsumsi minyak Indonesia sudah melampaui produksinya.",
+    "en": "Presidential Instruction 12/2005 ordered direct cash transfers to poor households to offset reduced fuel subsidies. By then Indonesia already consumed more oil than it produced.",
+    "zh": "2005年第12号总统指示要求向贫困家庭直接发放现金，以补偿燃料补贴削减。当时印尼石油消费量已超过产量。"
+   },
+   "kenapa": {
+    "id": "Harga minyak dunia langsung membebani anggaran negara importir, sehingga sumber energi dalam negeri jadi soal fiskal juga.",
+    "en": "World oil prices hit an importer's budget directly, so domestic energy sources became a fiscal matter too.",
+    "zh": "国际油价直接冲击进口国财政，本土能源因此也成为财政问题。"
+   },
+   "sumber": [
+    {
+     "nama": "JDIH ESDM, Inpres 12 Tahun 2005",
+     "url": "https://jdih.esdm.go.id/storage/document/Inpres_12_2005.pdf",
+     "tanggal": "2005-09-10"
+    },
+    {
+     "nama": "Our World in Data, Oil production by country (Energy Institute)",
+     "url": "https://ourworldindata.org/grapher/oil-production-by-country",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "Our World in Data, Oil consumption by country (Energy Institute)",
+     "url": "https://ourworldindata.org/grapher/oil-consumption-by-country",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "2007-11-28",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "Konversi minyak tanah ke LPG 3 kg",
+    "en": "Kerosene to 3 kg LPG conversion",
+    "zh": "煤油改3公斤液化石油气"
+   },
+   "isi": {
+    "id": "Perpres 104/2007 mengatur LPG 3 kg untuk rumah tangga dan usaha mikro. Pada 2004, 48 juta dari 52 juta rumah tangga masih bergantung pada minyak tanah. Studi ERIA menemukan program ini menaikkan partisipasi kerja perempuan.",
+    "en": "Presidential Regulation 104/2007 set up 3 kg LPG for households and micro businesses. In 2004, 48 of 52 million households relied on kerosene. An ERIA study found the programme raised women's labour force participation.",
+    "zh": "2007年第104号总统条例规定向家庭和微型企业供应3公斤装液化气。2004年5200万户中有4800万户依赖煤油。ERIA研究发现该计划提高了女性劳动参与率。"
+   },
+   "kenapa": {
+    "id": "Bahan bakar rumah tangga bisa berganti secara nasional dalam beberapa tahun, dengan dampak nyata pada pekerjaan perempuan. LPG tetap fosil.",
+    "en": "A national change of household fuel can happen within a few years, with real effects on women's work. LPG is still a fossil fuel.",
+    "zh": "全国家庭燃料可在数年内更换，并切实影响女性就业。但液化气仍是化石燃料。"
+   },
+   "sumber": [
+    {
+     "nama": "BPK, Perpres 104/2007",
+     "url": "https://peraturan.bpk.go.id/Details/42150/perpres-no-104-tahun-2007",
+     "tanggal": "2007-11-28"
+    },
+    {
+     "nama": "ERIA, Fuelling the Engines of Liberation with Cleaner Cooking Fuel",
+     "url": "https://www.eria.org/uploads/media/discussion-papers/Fuelling-the-Engines-of-Liberation-with-Cleaner-Cooking-Fuel.pdf",
+     "tanggal": "2021-02"
+    }
+   ]
+  },
+  {
+   "waktu": "2015-12-12",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Persetujuan Paris",
+    "en": "Paris Agreement",
+    "zh": "巴黎协定"
+   },
+   "isi": {
+    "id": "Persetujuan Paris disepakati pada 12 Desember 2015 dan berlaku 4 November 2016. Indonesia menandatanganinya pada 22 April 2016 dan mengesahkannya lewat UU 16/2016.",
+    "en": "The Paris Agreement was agreed on 12 December 2015 and entered into force on 4 November 2016. Indonesia signed on 22 April 2016 and ratified it through Law 16/2016.",
+    "zh": "巴黎协定于2015年12月12日通过，2016年11月4日生效。印尼于2016年4月22日签署，并以2016年第16号法律批准。"
+   },
+   "kenapa": {
+    "id": "Indonesia ikut terikat menyusun dan memperbarui target iklim nasional, termasuk dari sektor energi.",
+    "en": "Indonesia became bound to set and update national climate targets, including for energy.",
+    "zh": "印尼由此须制定并更新包括能源领域在内的国家气候目标。"
+   },
+   "sumber": [
+    {
+     "nama": "Wikipedia, Paris Agreement",
+     "url": "https://en.wikipedia.org/wiki/Paris_Agreement",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "BPK, UU 16/2016",
+     "url": "https://peraturan.bpk.go.id/Details/37573",
+     "tanggal": "2016-10-24"
+    },
+    {
+     "nama": "Penjelasan UU 16/2016 (peraturan.go.id)",
+     "url": "https://peraturan.go.id/files/uu16-2016pjl.pdf",
+     "tanggal": "2016-10-25"
+    }
+   ]
+  },
+  {
+   "waktu": "2018-07-02",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "PLTB Sidrap, kebun angin pertama",
+    "en": "Sidrap, the first wind farm",
+    "zh": "Sidrap 首个风电场"
+   },
+   "isi": {
+    "id": "Presiden meresmikan PLTB Sidrap 75 MW di Sidenreng Rappang, Sulawesi Selatan, pada 2 Juli 2018. ESDM menyebutnya pembangkit angin skala komersial pertama di Indonesia. Target saat itu: bauran energi terbarukan 23 persen pada 2025.",
+    "en": "The President inaugurated the 75 MW Sidrap wind farm in South Sulawesi on 2 July 2018. The energy ministry calls it Indonesia's first commercial scale wind plant. The target then was 23 percent renewables by 2025.",
+    "zh": "2018年7月2日总统为南苏拉威西75兆瓦的 Sidrap 风电场揭幕。能矿部称其为印尼首个商业规模风电项目。当时目标是2025年可再生能源占比23%。"
+   },
+   "kenapa": {
+    "id": "Angin terbukti bisa masuk jaringan Sulawesi, di samping air dan panas bumi.",
+    "en": "Wind showed it could join the Sulawesi grid alongside hydro and geothermal.",
+    "zh": "风电证明可以与水电、地热一起接入苏拉威西电网。"
+   },
+   "sumber": [
+    {
+     "nama": "ESDM, Resmikan kebun angin raksasa pertama di Indonesia",
+     "url": "https://www.esdm.go.id/id/media-center/arsip-berita/resmikan-kebun-angin-raksasa-pertama-di-indonesia-presiden-jokowi-seperti-di-eropa-tapi-di-sidrap-",
+     "tanggal": "2018-07-02"
+    }
+   ]
+  },
+  {
+   "waktu": "2022",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Krisis gas setelah invasi Rusia ke Ukraina",
+    "en": "Gas crisis after Russia invades Ukraine",
+    "zh": "俄乌冲突后的天然气危机"
+   },
+   "isi": {
+    "id": "Harga gas spot menyentuh rekor. IEA menghitung 90 persen tekanan naik biaya listrik dunia berasal dari mahalnya gas dan batubara, dan di wilayah paling terdampak porsi energi terbarukan yang lebih tinggi berkaitan dengan listrik lebih murah.",
+    "en": "Spot gas prices hit records. The IEA attributed 90 percent of the upward pressure on world electricity costs to expensive gas and coal, and in the hardest hit regions higher renewable shares went with lower power prices.",
+    "zh": "天然气现货价创纪录。IEA估计全球电价上涨压力的90%来自高价天然气和煤炭，在受冲击最重的地区，可再生能源占比越高电价越低。"
+   },
+   "kenapa": {
+    "id": "Energi terbarukan mulai dinilai sebagai alat ketahanan pasokan, selain untuk iklim.",
+    "en": "Renewables came to be valued for supply security as well as climate.",
+    "zh": "可再生能源开始被视为供应安全工具，而不仅是气候手段。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA, World Energy Outlook 2022, ringkasan eksekutif",
+     "url": "https://www.iea.org/reports/world-energy-outlook-2022/executive-summary",
+     "tanggal": "2022"
+    }
+   ]
+  },
+  {
+   "waktu": "2022-09-13",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "Perpres 112/2022 membatasi PLTU baru",
+    "en": "Regulation 112/2022 limits new coal plants",
+    "zh": "第112号总统条例限制新建煤电"
+   },
+   "isi": {
+    "id": "Perpres 112/2022 melarang pengembangan PLTU baru, dengan pengecualian: yang sudah tercantum dalam rencana PLN sebelumnya, atau terintegrasi dengan industri pengolah sumber daya alam atau masuk proyek strategis nasional, dengan syarat memangkas emisi 35 persen dalam 10 tahun (boleh lewat carbon offset) dan beroperasi paling lama sampai 2050.",
+    "en": "Presidential Regulation 112/2022 bans new coal plants, except those already in PLN's plan, or those tied to resource processing industry or in national strategic projects, if they cut emissions 35 percent within 10 years (carbon offsets count) and run no later than 2050.",
+    "zh": "2022年第112号总统条例禁止新建煤电，例外为此前已列入国家电力公司规划者，或与资源加工产业配套、或属于国家战略项目者，须承诺10年内减排35%（可用碳抵消），且最迟运行至2050年。"
+   },
+   "kenapa": {
+    "id": "Arah kebijakan mulai membatasi batubara, tetapi pengecualiannya cukup lebar untuk pembangkit industri.",
+    "en": "Policy started to restrict coal, but the exceptions leave wide room for industrial captive plants.",
+    "zh": "政策开始限制煤电，但例外条款为工业自备电厂留下很大空间。"
+   },
+   "sumber": [
+    {
+     "nama": "BPK, Perpres 112/2022",
+     "url": "https://peraturan.bpk.go.id/Details/225308",
+     "tanggal": "2022-09-13"
+    }
+   ]
+  },
+  {
+   "waktu": "2022-11-15",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "Kemitraan transisi energi JETP diumumkan",
+    "en": "Just Energy Transition Partnership announced",
+    "zh": "公正能源转型伙伴关系发布"
+   },
+   "isi": {
+    "id": "Di KTT G20 Bali, Indonesia dan mitra internasional mengumumkan JETP: rencana menggalang USD 20 miliar dalam tiga sampai lima tahun, separuhnya dari negara mitra, untuk mempercepat pengurangan listrik batubara.",
+    "en": "At the G20 summit in Bali, Indonesia and international partners announced the JETP: a plan to mobilise USD 20 billion over three to five years, half from partner countries, to speed the move off coal power.",
+    "zh": "在巴厘G20峰会上，印尼与国际伙伴宣布该伙伴关系：计划三至五年内筹集200亿美元，一半来自伙伴国，加速摆脱煤电。"
+   },
+   "kenapa": {
+    "id": "Peralihan Indonesia butuh modal besar. Angka yang diumumkan adalah komitmen untuk digalang, dan sebagian berbentuk pinjaman berbunga pasar.",
+    "en": "Indonesia's transition needs large capital. The announced figure is money to be mobilised, and part of it is market-rate loans.",
+    "zh": "印尼转型需要巨额资金。公布数额是拟筹集的承诺，其中部分为市场利率贷款。"
+   },
+   "sumber": [
+    {
+     "nama": "Perdana Menteri Kanada, Joint statement on the new Just Energy Transition Partnership",
+     "url": "https://www.pm.gc.ca/en/news/statements/2022/11/15/joint-statement-new-just-energy-transition-partnership",
+     "tanggal": "2022-11-15"
+    }
+   ]
+  },
+  {
+   "waktu": "2023-11-09",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "PLTS terapung Cirata beroperasi",
+    "en": "Cirata floating solar plant opens",
+    "zh": "Cirata 水上光伏电站启用"
+   },
+   "isi": {
+    "id": "Presiden meresmikan PLTS terapung Cirata 192 MWp di Purwakarta, Jawa Barat, di waduk yang sudah memiliki PLTA 1.000 MW. Proyek ini dikerjakan PLN bersama Masdar dari Uni Emirat Arab.",
+    "en": "The President inaugurated the 192 MWp Cirata floating solar plant in West Java, on a reservoir that already had a 1,000 MW hydro plant. PLN built it with Masdar of the UAE.",
+    "zh": "总统为西爪哇192兆瓦峰值的 Cirata 水上光伏电站揭幕，该水库原有1000兆瓦水电。项目由印尼国家电力公司与阿联酋 Masdar 合作。"
+   },
+   "kenapa": {
+    "id": "Surya skala besar bisa dipasang di atas waduk, memakai sambungan jaringan yang sudah ada tanpa membuka lahan baru yang luas.",
+    "en": "Large solar can sit on a reservoir near existing grid links without clearing large areas of land.",
+    "zh": "大型光伏可建在水库上，靠近现有电网，无需大面积占地。"
+   },
+   "sumber": [
+    {
+     "nama": "Sekretariat Kabinet, Resmikan PLTS Terapung Cirata",
+     "url": "https://setkab.go.id/resmikan-plts-terapung-cirata-presiden-terbesar-asia-tenggara-ketiga-dunia/",
+     "tanggal": "2023-11-09"
+    }
+   ]
+  },
+  {
+   "waktu": "2024",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Surya menjadi listrik baru yang sangat murah",
+    "en": "Solar becomes very cheap new power",
+    "zh": "光伏成为极廉价的新增电源"
+   },
+   "isi": {
+    "id": "IRENA mencatat biaya listrik rata-rata PLTS skala besar dunia USD 0,043 per kWh pada 2024, termurah kedua di antara pembangkit baru sesudah angin darat. Harga modul turun dari sekitar USD 2,5 per watt pada 2010 ke USD 0,12 pada 2025.",
+    "en": "IRENA put the global average cost of utility solar at USD 0.043 per kWh in 2024, second only to onshore wind among new power sources. Module prices fell from about USD 2.5 per watt in 2010 to USD 0.12 in 2025.",
+    "zh": "IRENA数据显示2024年全球大型光伏平均度电成本为0.043美元，在新增电源中仅次于陆上风电。组件价格从2010年约每瓦2.5美元降至2025年的0.12美元。"
+   },
+   "kenapa": {
+    "id": "Biaya surya di satu negara masih bisa jauh lebih tinggi dari rata-rata dunia karena bunga, lahan, dan jaringan.",
+    "en": "Solar in a given country can still cost far more than the world average because of interest rates, land and grids.",
+    "zh": "受利率、土地和电网影响，各国光伏成本仍可能远高于世界平均。"
+   },
+   "sumber": [
+    {
+     "nama": "pv magazine, Global average solar LCOE stood at $0.043/kWh in 2024, says IRENA",
+     "url": "https://www.pv-magazine.com/2025/07/23/global-average-solar-lcoe-stood-at-0-043-kwh-in-2024-says-irena/",
+     "tanggal": "2025-07-23"
+    },
+    {
+     "nama": "Our World in Data, Solar PV module prices",
+     "url": "https://ourworldindata.org/grapher/solar-pv-prices",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "waktu": "2025",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Listrik terbarukan menyalip batubara",
+    "en": "Renewable power overtakes coal",
+    "zh": "可再生电力超过煤电"
+   },
+   "isi": {
+    "id": "Menurut Ember, pada 2025 energi terbarukan memasok 33,8 persen listrik dunia, sedikit di atas batubara 33,0 persen. Surya memenuhi 75 persen kenaikan bersih permintaan listrik.",
+    "en": "According to Ember, renewables supplied 33.8 percent of world electricity in 2025, just above coal at 33.0 percent. Solar met 75 percent of the net rise in electricity demand.",
+    "zh": "据 Ember，2025年可再生能源供应全球电力的33.8%，略高于煤电的33.0%。光伏满足了净新增用电需求的75%。"
+   },
+   "kenapa": {
+    "id": "Perubahan sudah terlihat di listrik. Seluruh pemakaian energi, termasuk transportasi dan panas, masih didominasi fosil.",
+    "en": "The change is visible in electricity. Total energy use, including transport and heat, is still mostly fossil.",
+    "zh": "变化已体现在电力上，但包括交通和供热在内的总能源消费仍以化石燃料为主。"
+   },
+   "sumber": [
+    {
+     "nama": "Ember, Global Electricity Review 2026",
+     "url": "https://ember-energy.org/latest-insights/global-electricity-review-2026/",
+     "tanggal": "2026-04-21"
+    },
+    {
+     "nama": "Our World in Data, Global primary energy use by source (Energy Institute 2026; Smil 2017)",
+     "url": "https://ourworldindata.org/grapher/global-energy-substitution",
+     "tanggal": "2026-06-30"
+    }
+   ]
+  },
+  {
+   "waktu": "2026-03-11",
+   "tempat": "dunia",
+   "judul": {
+    "id": "Selat Hormuz terganggu, stok minyak darurat dilepas",
+    "en": "Hormuz disruption triggers emergency oil release",
+    "zh": "霍尔木兹受阻，释放应急石油储备"
+   },
+   "isi": {
+    "id": "Konflik Timur Tengah sejak 28 Februari 2026 menghambat Selat Hormuz, jalur sekitar 25 persen perdagangan minyak lewat laut. Pada 11 Maret, 32 anggota IEA sepakat melepas 400 juta barel, pelepasan terbesar dalam sejarah mereka.",
+    "en": "Conflict in the Middle East from 28 February 2026 impeded the Strait of Hormuz, route of about 25 percent of seaborne oil trade. On 11 March the 32 IEA members agreed to release 400 million barrels, their largest ever.",
+    "zh": "2026年2月28日起中东冲突阻碍了霍尔木兹海峡，全球约25%的海运石油经此。3月11日，IEA 32个成员国同意释放4亿桶储备，为历来最大规模。"
+   },
+   "kenapa": {
+    "id": "Ketergantungan pada bahan bakar impor tetap rentan, setengah abad sesudah 1973.",
+    "en": "Dependence on imported fuel is still a weak point half a century after 1973.",
+    "zh": "1973年半个世纪之后，依赖进口燃料仍是软肋。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA, pelepasan stok minyak darurat terbesar akibat konflik Timur Tengah",
+     "url": "https://www.iea.org/news/iea-member-countries-to-carry-out-largest-ever-oil-stock-release-amid-market-disruptions-from-middle-east-conflict",
+     "tanggal": "2026-03-11"
+    }
+   ]
+  },
+  {
+   "waktu": "2026-08-25",
+   "tempat": "indonesia",
+   "judul": {
+    "id": "Program PLTS 100 GWp diluncurkan",
+    "en": "100 GWp solar programme launched",
+    "zh": "100吉瓦峰值光伏计划启动"
+   },
+   "isi": {
+    "id": "Presiden meluncurkan program PLTS 100 GWp di Gilimanuk, Bali, diawali 14 PLTS di enam provinsi berkapasitas 5,3 GWp. Targetnya selesai dalam tiga tahun, dengan investasi sekitar USD 73 miliar menurut Menteri ESDM.",
+    "en": "The President launched a 100 GWp solar programme at Gilimanuk, Bali, starting with 14 plants in six provinces totalling 5.3 GWp. The target is three years, with about USD 73 billion of investment according to the energy minister.",
+    "zh": "总统在巴厘 Gilimanuk 启动100吉瓦峰值光伏计划，首批六省14个项目共5.3吉瓦峰值。目标三年完成，能矿部长称投资约730亿美元。"
+   },
+   "kenapa": {
+    "id": "Ini target, belum kapasitas terpasang. Hasilnya bergantung pada pendanaan, jaringan, baterai, dan pelaksanaan.",
+    "en": "This is a target, not installed capacity. Results depend on finance, grids, batteries and delivery.",
+    "zh": "这是目标而非已装机容量，成效取决于资金、电网、储能和落实。"
+   },
+   "sumber": [
+    {
+     "nama": "Sekretariat Negara, Presiden luncurkan PLTS 100 GWp",
+     "url": "https://setneg.go.id/baca/index/presiden_prabowo_luncurkan_plts_100_gwp_diawali_14_plts_berkapasitas_53_gwp",
+     "tanggal": "2026-08-25"
+    }
+   ]
+  }
+ ],
+ "deret": [
+  {
+   "k": "energi-dunia-sejak-1800",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Energi dunia sejak 1800: sumber baru bertambah di atas yang lama",
+    "en": "World energy since 1800: new sources stack on old ones",
+    "zh": "1800年以来世界能源：新能源叠加在旧能源之上"
+   },
+   "satuan": {
+    "id": "TWh (metode substitusi)",
+    "en": "TWh (substitution method)",
+    "zh": "太瓦时（替代法）"
+   },
+   "x": [
+    "1800",
+    "1850",
+    "1900",
+    "1950",
+    "1973",
+    "2000",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Biomassa tradisional",
+      "en": "Traditional biomass",
+      "zh": "传统生物质"
+     },
+     "y": [
+      5556,
+      7222,
+      6111,
+      7500,
+      9608,
+      12500,
+      11111
+     ]
+    },
+    {
+     "nama": {
+      "id": "Batubara",
+      "en": "Coal",
+      "zh": "煤炭"
+     },
+     "y": [
+      97,
+      569,
+      5728,
+      12603,
+      17684,
+      27453,
+      46120
+     ]
+    },
+    {
+     "nama": {
+      "id": "Minyak",
+      "en": "Oil",
+      "zh": "石油"
+     },
+     "y": [
+      0,
+      0,
+      181,
+      5444,
+      32726,
+      42987,
+      55826
+     ]
+    },
+    {
+     "nama": {
+      "id": "Gas",
+      "en": "Gas",
+      "zh": "天然气"
+     },
+     "y": [
+      0,
+      0,
+      64,
+      2092,
+      11378,
+      23994,
+      41860
+     ]
+    },
+    {
+     "nama": {
+      "id": "Air, nuklir, angin, surya, lain",
+      "en": "Hydro, nuclear, wind, solar, other",
+      "zh": "水、核、风、光及其他"
+     },
+     "y": [
+      0,
+      0,
+      17,
+      333,
+      2076,
+      11547,
+      22948
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Batubara, minyak, dan gas masih naik sampai 2025; biomassa tradisional dianggap tetap sejak 2015 karena tidak ada data baru.",
+    "en": "Coal, oil and gas were still rising in 2025; traditional biomass is held constant after 2015 for lack of new data.",
+    "zh": "到2025年煤、油、气仍在增长；传统生物质因缺乏新数据自2015年起按不变处理。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Global primary energy use by source (Energy Institute 2026; Smil 2017)",
+     "url": "https://ourworldindata.org/grapher/global-energy-substitution",
+     "tanggal": "2026-06-30"
+    }
+   ]
+  },
+  {
+   "k": "listrik-indonesia-sumber",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Listrik Indonesia 2000 sampai 2024: batubara tumbuh paling cepat",
+    "en": "Indonesia electricity 2000 to 2024: coal grew fastest",
+    "zh": "2000至2024年印尼电力：煤电增长最快"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "太瓦时"
+   },
+   "x": [
+    "2000",
+    "2005",
+    "2010",
+    "2015",
+    "2020",
+    "2024"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Batubara",
+      "en": "Coal",
+      "zh": "煤炭"
+     },
+     "y": [
+      34,
+      51.8,
+      68.5,
+      124.7,
+      180.9,
+      228.4
+     ]
+    },
+    {
+     "nama": {
+      "id": "Gas",
+      "en": "Gas",
+      "zh": "天然气"
+     },
+     "y": [
+      31.9,
+      21.7,
+      38.8,
+      54.1,
+      51.3,
+      68.8
+     ]
+    },
+    {
+     "nama": {
+      "id": "Minyak",
+      "en": "Oil",
+      "zh": "石油"
+     },
+     "y": [
+      12.5,
+      36.7,
+      35.6,
+      30.9,
+      6.8,
+      7.1
+     ]
+    },
+    {
+     "nama": {
+      "id": "Air",
+      "en": "Hydro",
+      "zh": "水电"
+     },
+     "y": [
+      10,
+      10.7,
+      17.5,
+      13.7,
+      24.3,
+      27.3
+     ]
+    },
+    {
+     "nama": {
+      "id": "Panas bumi, bioenergi, surya, angin",
+      "en": "Geothermal, bioenergy, solar, wind",
+      "zh": "地热、生物质、光、风"
+     },
+     "y": [
+      9.6,
+      11.9,
+      17.2,
+      19.8,
+      28.6,
+      39.9
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Pada 2024 batubara 228 dari sekitar 372 TWh; seluruh energi terbarukan sekitar 67 TWh.",
+    "en": "In 2024 coal gave 228 of about 372 TWh; all renewables together about 67 TWh.",
+    "zh": "2024年约372太瓦时中煤电占228，全部可再生能源约67。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Electricity production by source (Ember; Energy Institute)",
+     "url": "https://ourworldindata.org/grapher/electricity-prod-source-stacked",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "k": "minyak-indonesia-produksi-konsumsi",
+   "bentuk": "garis",
+   "judul": {
+    "id": "Minyak Indonesia: sejak sekitar 2003 konsumsi melampaui produksi",
+    "en": "Indonesia oil: consumption passed production around 2003",
+    "zh": "印尼石油：约2003年起消费超过产量"
+   },
+   "satuan": {
+    "id": "TWh",
+    "en": "TWh",
+    "zh": "太瓦时"
+   },
+   "x": [
+    "1965",
+    "1975",
+    "1985",
+    "1995",
+    "2000",
+    "2003",
+    "2005",
+    "2010",
+    "2015",
+    "2020",
+    "2025"
+   ],
+   "seri": [
+    {
+     "nama": {
+      "id": "Produksi",
+      "en": "Production",
+      "zh": "产量"
+     },
+     "y": [
+      285,
+      767,
+      772,
+      889,
+      835,
+      670,
+      625,
+      565,
+      472,
+      423,
+      348
+     ]
+    },
+    {
+     "nama": {
+      "id": "Konsumsi",
+      "en": "Consumption",
+      "zh": "消费量"
+     },
+     "y": [
+      73,
+      130,
+      269,
+      491,
+      638,
+      683,
+      720,
+      794,
+      822,
+      753,
+      910
+     ]
+    }
+   ],
+   "baca": {
+    "id": "Perhatikan dua garis yang bersilangan sekitar 2003, lalu jaraknya melebar.",
+    "en": "Watch the two lines cross around 2003 and then drift apart.",
+    "zh": "注意两条线在2003年前后交叉，之后差距扩大。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Oil production by country (Energy Institute)",
+     "url": "https://ourworldindata.org/grapher/oil-production-by-country",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "nama": "Our World in Data, Oil consumption by country (Energy Institute)",
+     "url": "https://ourworldindata.org/grapher/oil-consumption-by-country",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  }
+ ],
+ "pelajaran": [
+  {
+   "k": "peralihan-butuh-puluhan-tahun",
+   "judul": {
+    "id": "Peralihan energi berlangsung puluhan tahun",
+    "en": "Energy transitions take decades",
+    "zh": "能源转型需要数十年"
+   },
+   "isi": {
+    "id": "Sel surya diperkenalkan 1954, tetapi baru murah berpuluh tahun kemudian. Secara global sumber baru sejauh ini lebih banyak menambah pasokan daripada menggantikan: batubara, minyak, dan gas masih naik sampai 2025.",
+    "en": "The solar cell appeared in 1954 but became cheap only decades later. Globally new sources have so far mostly added supply rather than replaced old ones: coal, oil and gas were still rising in 2025.",
+    "zh": "太阳能电池1954年问世，几十年后才变得便宜。全球范围内，新能源至今主要是增加供应而非替代旧能源：到2025年煤、油、气仍在增长。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Global primary energy use by source (Energy Institute 2026; Smil 2017)",
+     "url": "https://ourworldindata.org/grapher/global-energy-substitution",
+     "tanggal": "2026-06-30"
+    },
+    {
+     "nama": "APS News, Bell Labs demonstrates the first practical silicon solar cell",
+     "url": "https://aps.org/apsnews/2009/04/bell-labs-silicon-solar-cell",
+     "tanggal": "2009-04"
+    }
+   ]
+  },
+  {
+   "k": "guncangan-mendorong-perubahan",
+   "judul": {
+    "id": "Guncangan pasokan mendorong perubahan, tidak selalu ke arah bersih",
+    "en": "Supply shocks force change, not always a clean one",
+    "zh": "供应冲击推动变化，但未必走向清洁"
+   },
+   "isi": {
+    "id": "Krisis 1973, 2022, dan 2026 menunjukkan risiko bergantung pada bahan bakar impor. Sumber dalam negeri seperti surya, air, angin, dan panas bumi mengurangi risiko itu. Namun IEA mencatat krisis 2022 juga sempat menaikkan pemakaian PLTU batubara yang sudah ada.",
+    "en": "The shocks of 1973, 2022 and 2026 show the risk of relying on imported fuel. Domestic sources such as solar, hydro, wind and geothermal reduce it. Yet the 2022 crisis also briefly raised the use of existing coal plants.",
+    "zh": "1973、2022和2026年的冲击显示了依赖进口燃料的风险。光、水、风、地热等本土能源可降低这一风险。但2022年危机也曾短期提高了现有煤电厂的利用率。"
+   },
+   "sumber": [
+    {
+     "nama": "IEA, World Energy Outlook 2022, ringkasan eksekutif",
+     "url": "https://www.iea.org/reports/world-energy-outlook-2022/executive-summary",
+     "tanggal": "2022"
+    },
+    {
+     "nama": "IEA, pelepasan stok minyak darurat terbesar akibat konflik Timur Tengah",
+     "url": "https://www.iea.org/news/iea-member-countries-to-carry-out-largest-ever-oil-stock-release-amid-market-disruptions-from-middle-east-conflict",
+     "tanggal": "2026-03-11"
+    }
+   ]
+  },
+  {
+   "k": "rumah-tangga-bisa-cepat-berubah",
+   "judul": {
+    "id": "Perubahan di dapur bisa cepat dan terasa langsung",
+    "en": "Change in the kitchen can be fast and felt at once",
+    "zh": "厨房里的改变可以很快见效"
+   },
+   "isi": {
+    "id": "Konversi minyak tanah ke LPG mengubah bahan bakar rumah tangga secara nasional dalam beberapa tahun, dan studi ERIA mengaitkannya dengan naiknya partisipasi kerja perempuan. LPG tetap bahan bakar fosil. Pelajarannya untuk energi bersih: ukur dampaknya pada waktu, kesehatan, dan penghasilan keluarga.",
+    "en": "The kerosene to LPG switch changed household fuel nationwide within years, and an ERIA study linked it to more women working. LPG is still fossil. The lesson for clean energy: measure effects on family time, health and income.",
+    "zh": "煤油改液化气在数年内改变了全国家庭的燃料，ERIA研究认为它提高了女性就业。液化气仍属化石燃料。对清洁能源的启示是：衡量它对家庭时间、健康和收入的影响。"
+   },
+   "sumber": [
+    {
+     "nama": "ERIA, Fuelling the Engines of Liberation with Cleaner Cooking Fuel",
+     "url": "https://www.eria.org/uploads/media/discussion-papers/Fuelling-the-Engines-of-Liberation-with-Cleaner-Cooking-Fuel.pdf",
+     "tanggal": "2021-02"
+    }
+   ]
+  },
+  {
+   "k": "indonesia-masih-batubara",
+   "judul": {
+    "id": "Indonesia punya modal lama, tetapi listriknya masih bertumpu batubara",
+    "en": "Indonesia has an early start but power still leans on coal",
+    "zh": "印尼起步早，但电力仍靠煤"
+   },
+   "isi": {
+    "id": "Indonesia memakai tenaga air sejak masa kolonial dan panas bumi sejak 1978. Namun pada 2024 batubara masih sekitar 61 persen listrik dan energi terbarukan sekitar 18 persen. Target dan aturan baru perlu dinilai dari kapasitas yang benar-benar terpasang.",
+    "en": "Indonesia has used hydro since colonial times and geothermal since 1978. Yet in 2024 coal still gave about 61 percent of power and renewables about 18 percent. New targets and rules should be judged by capacity actually installed.",
+    "zh": "印尼自殖民时期起利用水电，1978年起利用地热。但2024年煤电仍约占61%，可再生能源约18%。新目标和政策应以实际装机来衡量。"
+   },
+   "sumber": [
+    {
+     "nama": "Our World in Data, Electricity production by source (Ember; Energy Institute)",
+     "url": "https://ourworldindata.org/grapher/electricity-prod-source-stacked",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "href": "/sejarah"
+  }
+ ]
+}

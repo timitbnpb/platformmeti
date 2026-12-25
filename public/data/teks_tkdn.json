@@ -1,0 +1,27 @@
+{"id":{
+"tk.ey":"Masa berlaku sertifikat",
+"tk.j":"{n} sertifikat TKDN habis sebelum {tgl}, {k} di antaranya {kat}",
+"tk.j0":"Tidak ada sertifikat TKDN yang habis sebelum {tgl}",
+"tk.s":"Jumlah sertifikat yang habis per kuartal menurut kategori, {a} sampai {b}. {l} sertifikat sudah lewat masa berlakunya.",
+"tk.satuan":"sertifikat",
+"tk.kuartal":"K{q} {y}",
+"tk.daftar":"Pabrikan dengan sertifikat yang habis dalam 6 bulan",
+"tk.pabrikan":"Pabrikan",
+"tk.kat":"Kategori",
+"tk.n":"Sertifikat",
+"tk.awal":"Habis pertama",
+"tk.sumber":"Tanggal masa berlaku dari sertifikat TKDN Kemenperin yang dipanen {t}; perpanjangan sesudah tanggal itu belum terbaca."
+},"en":{
+"tk.ey":"Certificate validity",
+"tk.j":"{n} TKDN certificates expire before {tgl}, {k} of them for {kat}",
+"tk.j0":"No TKDN certificate expires before {tgl}",
+"tk.s":"Certificates expiring per quarter by category, {a} to {b}. {l} certificates have already lapsed.",
+"tk.satuan":"certificates",
+"tk.kuartal":"Q{q} {y}",
+"tk.daftar":"Manufacturers with certificates expiring within 6 months",
+"tk.pabrikan":"Manufacturer",
+"tk.kat":"Category",
+"tk.n":"Certificates",
+"tk.awal":"First expiry",
+"tk.sumber":"Validity dates from Industry Ministry TKDN certificates collected {t}; renewals after that date are not yet visible."
+}}

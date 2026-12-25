@@ -23,11 +23,11 @@ const json = async (u) => {
   return r.json();
 };
 
-/** Isi wadah (tersembunyi di HTML) dengan kartu; gagal apa pun = wadah tetap tersembunyi. */
-export async function pasangTahukah(wadah) {
+/** fmt = modul /i18n.js milik halaman (diserahkan supaya tidak diunduh lagi). Isi wadah (tersembunyi di HTML) dengan kartu; gagal apa pun = wadah tetap tersembunyi. */
+export async function pasangTahukah(wadah, fmt) {
   if (!wadah) return;
-  let data, kamus, fmt;
-  try { [data, kamus, fmt] = await Promise.all([json("/data/ringkasan_eksekutif.json"), json("/data/teks_tahukah.json"), import("/i18n.js")]); } catch (e) { return; }
+  let data, kamus;
+  try { [data, kamus] = await Promise.all([json("/data/ringkasan_eksekutif.json"), json("/data/teks_tahukah.json")]); } catch (e) { return; }
   const jumlah = susunFakta(data, kamus.id).length;
   if (!jumlah) return;
   let i = Math.floor(Math.random() * jumlah);

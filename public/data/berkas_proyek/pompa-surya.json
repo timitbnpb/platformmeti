@@ -1,0 +1,684 @@
+{
+ "id": "pompa-surya",
+ "nama": {
+  "id": "Pompa air surya untuk air bersih dan irigasi",
+  "en": "Solar water pumping for water and irrigation",
+  "zh": "光伏水泵供水与灌溉"
+ },
+ "ringkas": {
+  "id": "Panel surya menggerakkan pompa yang mengisi tandon desa atau mengairi lahan tanpa membeli solar. Debit sumber air, pengelola, dan biaya ganti pompa menentukan umur sistemnya.",
+  "en": "Solar panels run a pump that fills a village tank or waters fields without buying diesel. Source yield, the operator and pump replacement costs decide how long it lasts.",
+  "zh": "太阳能板驱动水泵,为村庄水箱供水或灌溉农田,无需购买柴油。水源出水量、管理者和换泵费用决定系统能用多久。"
+ },
+ "ikon": "air-energi",
+ "teknologi": [
+  "surya"
+ ],
+ "alat": "pompa-surya",
+ "isian": {
+  "prov": "53",
+  "pakai": "rumah",
+  "orang": 600,
+  "liter": 60,
+  "statis": 40,
+  "pipa": 600
+ },
+ "kata": [
+  "pompa air surya",
+  "solar water pumping",
+  "irigasi surya",
+  "air bersih",
+  "air tanah",
+  "pompanisasi",
+  "solar irrigation",
+  "pamsimas"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Akses air layak belum berarti air aman",
+    "en": "Improved water access is not yet safe water",
+    "zh": "有改良水源不等于饮水安全"
+   },
+   "isi": {
+    "id": "BPS mencatat akses air minum layak 93,71 persen rumah tangga pada 2026. Kementerian Kesehatan mencatat akses air minum aman 36,30 persen pada 2025, dan hanya 50,58 persen air minum memenuhi syarat E. coli. Proyek pompa perlu dinilai dari mutu air di keran, selain dari jumlah sambungan.",
+    "en": "BPS reports that 93.71 percent of households had improved drinking water in 2026. The Ministry of Health put safely managed drinking water at 36.30 percent in 2025, and only 50.58 percent of drinking water met the E. coli requirement. A pumping project should be judged on water quality at the tap as well as on connections.",
+    "zh": "印尼中央统计局数据显示,2026年93.71%的家庭有改良饮用水源。卫生部数据显示,2025年安全饮用水覆盖率为36.30%,仅50.58%的饮用水达到大肠杆菌要求。水泵项目除接户数量外,还应以龙头水质来评价。"
+   },
+   "sumber": [
+    {
+     "nama": "BPS, Statistik Perumahan 2026",
+     "url": "https://www.bps.go.id/id/news/2026/08/22/937/bps-rilis-perdana-statistik-perumahan-2026--akses-rumah-layak-huni-meningkat.html",
+     "tanggal": "2026-08-22"
+    },
+    {
+     "nama": "Kementerian Kesehatan, akses air minum aman",
+     "url": "https://www.kemkes.go.id/id/akses-air-minum-aman-ri-naik-ke-3630-persen-kemenkes-perketat-pengawasan-depot-isi-ulang",
+     "tanggal": "2026-11-30"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pompa solar membayar bahan bakar terus-menerus",
+    "en": "Diesel pumps keep paying for fuel",
+    "zh": "柴油泵要一直买油"
+   },
+   "isi": {
+    "id": "World Bank mencatat pompa diesel membutuhkan perawatan berkala yang mahal dan pembelian bahan bakar terus, sedangkan harga panel surya untuk pompa sudah turun sampai 80 persen dan panel bertahan sekitar 25 tahun dengan sedikit perawatan. Penghematan nyata baru muncul bila mesin lama benar-benar berhenti dipakai.",
+    "en": "The World Bank notes that diesel pumps need costly regular servicing and constant fuel purchases, while solar panel prices for pumping have fallen by up to 80 percent and panels last about 25 years with little maintenance. Real savings appear only if the old engine is actually retired.",
+    "zh": "世界银行指出,柴油泵需要费用高昂的定期维护并不断购买燃料,而用于抽水的太阳能板价格最多已下降80%,寿命约25年且维护很少。只有旧柴油机真正停用,节省才会实现。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank, Solar Pumping",
+     "url": "https://www.worldbank.org/en/topic/water/brief/solar-pumping",
+     "tanggal": "2022-06-23"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Biaya pompa nol bisa menguras air tanah",
+    "en": "Zero running cost can drain aquifers",
+    "zh": "运行近乎免费可能抽空地下水"
+   },
+   "isi": {
+    "id": "World Bank mengingatkan bahwa irigasi surya cenderung menaikkan pengambilan air tanah karena biaya memompa mendekati nol, dan menyarankan investasi pompa dipasangkan dengan pengukuran serta pembatasan penurunan air tanah. Itu sebabnya meter air dan pemantauan muka air masuk anggaran sejak awal.",
+    "en": "The World Bank warns that solar irrigation is likely to raise groundwater use because pumping costs are close to zero, and advises pairing pump investment with measures to track and limit depletion. That is why water meters and water level monitoring belong in the budget from the start.",
+    "zh": "世界银行提醒,由于抽水成本接近零,光伏灌溉很可能增加地下水开采,并建议水泵投资配套监测和限制地下水下降的措施。因此水表和水位监测应从一开始就列入预算。"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank Water Blog, risiko irigasi surya",
+     "url": "https://blogs.worldbank.org/en/water/navigating-opportunities-and-risks-solar-irrigation",
+     "tanggal": "2024-01-26"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Pompa celup DC atau AC langsung ke tandon",
+    "en": "Submersible pump straight to a tank",
+    "zh": "潜水泵直接向水箱供水"
+   },
+   "isi": {
+    "id": "Pompa bekerja saat ada matahari dan air disimpan di tandon sebagai cadangan. Tanpa baterai, jumlah komponen yang perlu diganti lebih sedikit.",
+    "en": "The pump runs while the sun shines and water is stored in a tank. Without batteries there are fewer parts to replace.",
+    "zh": "水泵在有日照时运行,水储存在水箱中。不用电池,需要更换的部件更少。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Air rumah tangga desa dengan sumur atau mata air",
+    "en": "Village household water from a well or spring",
+    "zh": "以水井或泉水为水源的农村生活用水"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank, Solar Pumping",
+     "url": "https://www.worldbank.org/en/topic/water/brief/solar-pumping",
+     "tanggal": "2022-06-23"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Irigasi surya dengan tandon atau saluran dan meter air",
+    "en": "Solar irrigation with storage and metering",
+    "zh": "配储水与计量的光伏灌溉"
+   },
+   "isi": {
+    "id": "Pompa mengisi bak atau saluran untuk giliran air antar petani. Kebutuhan air bergantung tanaman dan musim, jadi luas tanam ditentukan dari debit kering.",
+    "en": "The pump fills a pond or channel for water turns among farmers. Demand depends on crop and season, so the planted area follows dry season yield.",
+    "zh": "水泵向蓄水池或渠道供水,农户轮流用水。需水量取决于作物和季节,种植面积应按旱季出水量确定。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Kelompok tani di lahan tadah hujan yang punya sumber air",
+    "en": "Farmer groups on rainfed land with a water source",
+    "zh": "有水源的雨养农田农户小组"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank Water Blog, risiko irigasi surya",
+     "url": "https://blogs.worldbank.org/en/water/navigating-opportunities-and-risks-solar-irrigation",
+     "tanggal": "2024-01-26"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Telemetri debit dan muka air",
+    "en": "Flow and water level telemetry",
+    "zh": "流量与水位遥测"
+   },
+   "isi": {
+    "id": "Sensor di pengendali pompa mencatat jam kerja, debit, dan muka air. World Bank menyarankan pompa surya dilengkapi telemetri agar pemakaian air bisa dipantau.",
+    "en": "Sensors on the controller log hours, flow and water level. The World Bank advises fitting solar pumps with telemetry so water use can be monitored.",
+    "zh": "控制器上的传感器记录运行时间、流量和水位。世界银行建议光伏水泵配备遥测以监控用水。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Sumur yang dipakai bersama atau di daerah rawan kering",
+    "en": "Shared wells or drought prone areas",
+    "zh": "共用水井或易旱地区"
+   },
+   "sumber": [
+    {
+     "nama": "World Bank Water Blog, risiko irigasi surya",
+     "url": "https://blogs.worldbank.org/en/water/navigating-opportunities-and-risks-solar-irrigation",
+     "tanggal": "2024-01-26"
+    }
+   ]
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Berapa debit sumur yang aman pada akhir musim kemarau?",
+    "en": "What yield is safe at the end of the dry season?",
+    "zh": "旱季末期水井的安全出水量是多少?"
+   },
+   "isi": {
+    "id": "Ukuran pompa dan luas layanan bergantung pada angka ini. Lakukan uji pompa di puncak kemarau, lalu catat muka air harian selama dua musim dan bandingkan dengan sumur tetangga.",
+    "en": "Pump size and service area depend on it. Run a pumping test at the driest time, then log water level daily for two seasons and compare with neighbouring wells.",
+    "zh": "水泵规格和服务范围都取决于它。应在最旱时做抽水试验,随后连续两季每日记录水位,并与邻近水井比较。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Iuran berapa yang dibayar warga dan cukup untuk ganti pompa?",
+    "en": "What tariff will residents pay that also covers pump replacement?",
+    "zh": "村民愿付且能覆盖换泵费用的水费是多少?"
+   },
+   "isi": {
+    "id": "Tanpa dana ganti, sistem berhenti saat pompa atau pengendali rusak. Catat iuran, tunggakan, dan pengeluaran bulanan selama setahun, lalu bandingkan dengan jadwal penggantian.",
+    "en": "Without a replacement fund the system stops when the pump or controller fails. Record fees, arrears and monthly spending for a year and compare with the replacement schedule.",
+    "zh": "没有更换基金,水泵或控制器一坏系统就停。记录一年的水费、欠费和每月支出,并与更换计划对照。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apakah pompa surya menambah air yang diambil?",
+    "en": "Do solar pumps increase water abstraction?",
+    "zh": "光伏水泵是否增加取水量?"
+   },
+   "isi": {
+    "id": "Pasang meter sebelum dan sesudah penggantian pompa diesel dan bandingkan volume, luas tanam, serta muka air dengan lahan pembanding.",
+    "en": "Meter before and after replacing the diesel pump and compare volume, planted area and water level with a comparison site.",
+    "zh": "在替换柴油泵前后安装水表,与对照地块比较取水量、种植面积和水位。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Persetujuan penggunaan air tanah",
+    "en": "Groundwater use approval",
+    "zh": "地下水使用许可"
+   },
+   "isi": {
+    "id": "Permen ESDM 4/2026 mewajibkan persetujuan untuk pemakaian kebutuhan pokok sehari-hari secara berkelompok mulai 100 m3 per bulan per kelompok. Pertanian rakyat yang bukan kegiatan usaha tidak memerlukannya. Contoh di halaman ini memompa sekitar 36 m3 per hari, jadi perlu persetujuan bila sumbernya air tanah.",
+    "en": "Permen ESDM 4/2026 requires approval for group household use from 100 m3 per month per group. Smallholder farming that is not a business is exempt. The example here pumps about 36 m3 a day, so it needs approval if the source is groundwater.",
+    "zh": "能矿部2026年第4号部长令规定,团体生活用水达到每组每月100立方米起须取得许可。非经营性的小农耕作无需许可。本页示例每天抽水约36立方米,若水源为地下水则需办理许可。"
+   },
+   "href": "/perizinan",
+   "sumber": [
+    {
+     "nama": "Permen ESDM 4/2026 tentang penggunaan air tanah",
+     "url": "https://jdih.esdm.go.id/common/dokumen-external/2026pmesdm4.pdf",
+     "tanggal": "2026-01-13"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Program perbaikan jaringan irigasi",
+    "en": "Irrigation network programme",
+    "zh": "灌溉渠网修缮计划"
+   },
+   "isi": {
+    "id": "Inpres 2/2025 memerintahkan percepatan pembangunan, rehabilitasi, serta operasi dan pemeliharaan jaringan irigasi. Pompa surya sebaiknya disambung ke saluran dan jadwal tanam yang sudah ada.",
+    "en": "Inpres 2/2025 orders faster construction, rehabilitation, operation and maintenance of irrigation networks. Solar pumps should connect to existing channels and cropping calendars.",
+    "zh": "2025年第2号总统指示要求加快灌溉渠网的建设、修复和运行维护。光伏水泵应接入现有渠道和种植历。"
+   },
+   "href": "/program",
+   "sumber": [
+    {
+     "nama": "Inpres 2/2025 tentang jaringan irigasi",
+     "url": "https://peraturan.bpk.go.id/Details/313402/inpres-no-2-tahun-2025",
+     "tanggal": "2025-01-30"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Mutu air diuji bersama puskesmas",
+    "en": "Water quality testing with the health centre",
+    "zh": "与卫生中心一起检测水质"
+   },
+   "isi": {
+    "id": "Data Kementerian Kesehatan menunjukkan banyak air minum belum bebas E. coli, sehingga pompa perlu diikuti pelindung sumber, klorinasi atau penyaringan, dan uji berkala.",
+    "en": "Health Ministry data show much drinking water is not yet free of E. coli, so pumping needs source protection, chlorination or filtration and regular testing.",
+    "zh": "卫生部数据显示许多饮用水尚未达到无大肠杆菌,因此抽水须配合水源保护、加氯或过滤以及定期检测。"
+   },
+   "href": "/air-energi",
+   "sumber": [
+    {
+     "nama": "Kementerian Kesehatan, akses air minum aman",
+     "url": "https://www.kemkes.go.id/id/akses-air-minum-aman-ri-naik-ke-3630-persen-kemenkes-perketat-pengawasan-depot-isi-ulang",
+     "tanggal": "2026-11-30"
+    }
+   ]
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Rumah tangga pengguna",
+    "en": "Household users",
+    "zh": "用水家庭"
+   },
+   "bayar": {
+    "id": "Iuran air dan waktu gotong royong",
+    "en": "Water fees and volunteer time",
+    "zh": "水费和投工"
+   },
+   "dapat": {
+    "id": "Air lebih dekat dan lebih pasti",
+    "en": "Closer, more reliable water",
+    "zh": "取水更近更稳定"
+   },
+   "jaga": {
+    "id": "Tarif disepakati di musyawarah, dengan keringanan bagi rumah miskin",
+    "en": "Tariff agreed in a village meeting, with relief for poor households",
+    "zh": "水费经村民会议商定,贫困户减免"
+   }
+  },
+  {
+   "judul": {
+    "id": "Perempuan dan anak pengambil air",
+    "en": "Women and children who fetch water",
+    "zh": "负责取水的妇女儿童"
+   },
+   "bayar": {
+    "id": "Keran yang jauh tetap membebani mereka",
+    "en": "A distant tap still burdens them",
+    "zh": "取水点远仍由他们承担"
+   },
+   "dapat": {
+    "id": "Waktu untuk sekolah dan usaha",
+    "en": "Time for school and work",
+    "zh": "有时间上学和工作"
+   },
+   "jaga": {
+    "id": "Ikut menentukan letak keran dan duduk di pengurus",
+    "en": "Choose tap sites and sit on the committee",
+    "zh": "参与选定取水点并进入管理委员会"
+   }
+  },
+  {
+   "judul": {
+    "id": "Petani di hilir dan pemilik sumur tetangga",
+    "en": "Downstream farmers and neighbouring well owners",
+    "zh": "下游农户和邻近井主"
+   },
+   "bayar": {
+    "id": "Muka air bisa turun",
+    "en": "Water levels may fall",
+    "zh": "水位可能下降"
+   },
+   "dapat": {
+    "id": "Data air bersama",
+    "en": "Shared water data",
+    "zh": "共享水情数据"
+   },
+   "jaga": {
+    "id": "Batas volume pompa dan saluran aduan",
+    "en": "Pumping cap and a complaint channel",
+    "zh": "设定抽水上限和投诉渠道"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pengelola air desa",
+    "en": "Village water operator",
+    "zh": "村级供水管理者"
+   },
+   "bayar": {
+    "id": "Tanggung jawab perawatan dan penagihan",
+    "en": "Maintenance and billing duties",
+    "zh": "承担维护和收费"
+   },
+   "dapat": {
+    "id": "Upah dan keterampilan",
+    "en": "Pay and skills",
+    "zh": "报酬和技能"
+   },
+   "jaga": {
+    "id": "Upah tetap, buku kas terbuka, pelatihan ulang",
+    "en": "Fixed pay, open books, refresher training",
+    "zh": "固定报酬、公开账目、定期培训"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemerintah desa dan daerah",
+    "en": "Village and local government",
+    "zh": "村和地方政府"
+   },
+   "bayar": {
+    "id": "Modal dan pendampingan",
+    "en": "Capital and technical support",
+    "zh": "出资和技术扶持"
+   },
+   "dapat": {
+    "id": "Layanan dasar terpenuhi",
+    "en": "Basic service delivered",
+    "zh": "基本服务到位"
+   },
+   "jaga": {
+    "id": "Aset dan penanggung perbaikan tertulis sejak awal",
+    "en": "Ownership and repair duty written down from the start",
+    "zh": "事先书面明确资产归属和维修责任"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pedagang air dan pemilik pompa diesel",
+    "en": "Water vendors and diesel pump owners",
+    "zh": "水贩和柴油泵主"
+   },
+   "bayar": {
+    "id": "Kehilangan pendapatan",
+    "en": "Lost income",
+    "zh": "收入减少"
+   },
+   "dapat": {
+    "id": "Peluang menjadi teknisi atau distributor",
+    "en": "A chance to become technicians or distributors",
+    "zh": "可转为技工或配送员"
+   },
+   "jaga": {
+    "id": "Ditawari peran dalam pengelolaan",
+    "en": "Offered a role in operations",
+    "zh": "优先给予运营岗位"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Desa dan BUMDes sebagai pemilik layanan",
+    "en": "Village enterprise as service owner",
+    "zh": "由村办企业拥有服务"
+   },
+   "isi": {
+    "id": "Tarif, kas, dan cadangan ganti pompa dikelola satu badan dengan laporan terbuka.",
+    "en": "One body manages tariffs, cash and the pump replacement reserve with open reporting.",
+    "zh": "由一个机构公开管理水费、资金和换泵储备。"
+   },
+   "peran": {
+    "id": "Desa: lahan dan keputusan tarif. BUMDes: operasi dan penagihan.",
+    "en": "Village: land and tariff decisions. Enterprise: operation and billing.",
+    "zh": "村:土地和定价。村办企业:运营和收费。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Pemasok dengan kontrak layanan beberapa tahun",
+    "en": "Supplier on a multi year service contract",
+    "zh": "供应商签多年服务合同"
+   },
+   "isi": {
+    "id": "Pembayaran sebagian ditahan sampai volume air tercapai, dan suku cadang tersedia di kabupaten.",
+    "en": "Part of the payment is held until water volumes are met, with spare parts stocked in the district.",
+    "zh": "部分款项在供水量达标后支付,备件在县内常备。"
+   },
+   "peran": {
+    "id": "Pemasok: pasang, garansi, perbaikan oleh teknisi bersertifikat. Pengelola: pembersihan panel dan catatan harian.",
+    "en": "Supplier: install, warranty, repairs by certified technicians. Operator: panel cleaning and daily logs.",
+    "zh": "供应商:安装、质保、由持证技术员维修。管理者:清洁组件和日常记录。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Puskesmas dan kampus untuk uji air",
+    "en": "Health centre and university for water testing",
+    "zh": "卫生中心和高校做水质检测"
+   },
+   "isi": {
+    "id": "Uji E. coli berkala dan pencatatan muka air dipakai untuk memperbaiki rancangan.",
+    "en": "Regular E. coli tests and water level records feed design changes.",
+    "zh": "定期大肠杆菌检测和水位记录用于改进设计。"
+   },
+   "peran": {
+    "id": "Puskesmas: uji mutu. Kampus: analisis data air. Pengelola: sampel dan catatan.",
+    "en": "Health centre: testing. University: water data analysis. Operator: samples and logs.",
+    "zh": "卫生中心:检测。高校:水数据分析。管理者:采样和记录。"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian Kesehatan, akses air minum aman",
+     "url": "https://www.kemkes.go.id/id/akses-air-minum-aman-ri-naik-ke-3630-persen-kemenkes-perketat-pengawasan-depot-isi-ulang",
+     "tanggal": "2026-11-30"
+    }
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Ukur sumber dan kebutuhan",
+    "en": "Measure source and demand",
+    "zh": "测量水源和需求"
+   },
+   "isi": {
+    "id": "Uji pompa di musim kering, uji mutu air, hitung rumah tangga, dan sepakati pengelola.",
+    "en": "Dry season pumping test, water quality test, household count and an agreed operator.",
+    "zh": "旱季抽水试验、水质检测、户数统计并确定管理者。"
+   },
+   "syarat": {
+    "id": "Debit aman melebihi kebutuhan puncak dan izin air jelas",
+    "en": "Safe yield exceeds peak demand and the water permit path is clear",
+    "zh": "安全出水量超过峰值需求且用水许可明确"
+   }
+  },
+  {
+   "judul": {
+    "id": "Satu titik percontohan",
+    "en": "One pilot site",
+    "zh": "一个试点"
+   },
+   "isi": {
+    "id": "Pasang satu sistem dengan meter air dan jalankan setahun penuh.",
+    "en": "Install one system with a water meter and run a full year.",
+    "zh": "安装一套带水表的系统并运行满一年。"
+   },
+   "syarat": {
+    "id": "Air tersedia sepanjang tahun, iuran tertagih, muka air stabil",
+    "en": "Water all year, fees collected, stable water level",
+    "zh": "全年有水、水费收齐、水位稳定"
+   }
+  },
+  {
+   "judul": {
+    "id": "Perluas per kecamatan",
+    "en": "Scale up by subdistrict",
+    "zh": "按乡镇推广"
+   },
+   "isi": {
+    "id": "Beli bersama, satu tim teknisi, dan suku cadang standar untuk beberapa desa.",
+    "en": "Joint purchasing, one technician team and standard spares for several villages.",
+    "zh": "多村联合采购、共用技术团队、备件标准化。"
+   },
+   "syarat": {
+    "id": "Pengelola desa mampu membiayai operasi dan cadangan ganti",
+    "en": "Village operators can fund operation and replacement",
+    "zh": "村级管理者能负担运营和更换储备"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Sumber air turun atau kering",
+    "en": "Source declines or dries",
+    "zh": "水源下降或干涸"
+   },
+   "isi": {
+    "id": "Rancang dari debit kemarau, pasang pelindung pompa saat air habis, dan batasi volume.",
+    "en": "Design on dry season yield, fit dry run protection and cap volume.",
+    "zh": "按旱季出水量设计,安装缺水保护并限制抽水量。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pompa atau pengendali rusak tanpa suku cadang",
+    "en": "Pump or controller fails with no spares",
+    "zh": "水泵或控制器损坏且无备件"
+   },
+   "isi": {
+    "id": "Kontrak layanan, komponen umum di pasar, dan dana ganti dari iuran.",
+    "en": "Service contract, common components and a replacement fund from fees.",
+    "zh": "签服务合同,选用常见部件,用水费建立更换基金。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Panel atau kabel dicuri",
+    "en": "Panels or cables stolen",
+    "zh": "组件或电缆被盗"
+   },
+   "isi": {
+    "id": "Pasang di lahan yang dijaga, pakai baut pengaman, dan tunjuk penjaga.",
+    "en": "Place on watched land, use security bolts and name a caretaker.",
+    "zh": "安装在有人看护处,使用防盗螺栓并指定看护人。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kecelakaan saat pemasangan atau perbaikan",
+    "en": "Injury during installation or repair",
+    "zh": "安装或维修事故"
+   },
+   "isi": {
+    "id": "Pekerjaan listrik, bertekanan, di sumur, dan di ketinggian dikerjakan orang bersertifikat.",
+    "en": "Electrical, pressurised, well and height work is done by certified people.",
+    "zh": "电气、承压、井下和高处作业由持证人员完成。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Volume air terpompa",
+    "en": "Water pumped",
+    "zh": "抽水量"
+   },
+   "satuan": {
+    "id": "m3 per hari",
+    "en": "m3 per day",
+    "zh": "立方米/天"
+   },
+   "cara": {
+    "id": "Meter air dicatat harian, dirangkum bulanan",
+    "en": "Meter read daily, summed monthly",
+    "zh": "每日抄表,按月汇总"
+   }
+  },
+  {
+   "judul": {
+    "id": "Hari tanpa air",
+    "en": "Days without water",
+    "zh": "停水天数"
+   },
+   "satuan": {
+    "id": "hari per tahun",
+    "en": "days per year",
+    "zh": "天/年"
+   },
+   "cara": {
+    "id": "Buku gangguan diisi pengelola",
+    "en": "Operator fault log",
+    "zh": "管理者故障记录"
+   }
+  },
+  {
+   "judul": {
+    "id": "Muka air sumber",
+    "en": "Source water level",
+    "zh": "水源水位"
+   },
+   "satuan": {
+    "id": "meter",
+    "en": "metres",
+    "zh": "米"
+   },
+   "cara": {
+    "id": "Diukur tiap minggu pada jam yang sama",
+    "en": "Measured weekly at the same hour",
+    "zh": "每周同一时间测量"
+   }
+  },
+  {
+   "judul": {
+    "id": "Sampel bebas E. coli",
+    "en": "E. coli free samples",
+    "zh": "大肠杆菌合格样本"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "百分比"
+   },
+   "cara": {
+    "id": "Uji puskesmas tiap enam bulan",
+    "en": "Health centre test every six months",
+    "zh": "卫生中心每半年检测"
+   }
+  },
+  {
+   "judul": {
+    "id": "Iuran tertagih",
+    "en": "Fees collected",
+    "zh": "水费收缴率"
+   },
+   "satuan": {
+    "id": "persen tagihan",
+    "en": "percent of billed",
+    "zh": "占应收百分比"
+   },
+   "cara": {
+    "id": "Buku kas, bulanan",
+    "en": "Cash book, monthly",
+    "zh": "现金账,每月"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 150,
+  "bbm": 2390,
+  "usaha": 2,
+  "kerja": 1,
+  "waktu": 100,
+  "sakit": 10,
+  "emisi": 6.4,
+  "sampah": 0,
+  "lahan": 0,
+  "capex": 149400000,
+  "opex": 891000,
+  "ganti": 11880000,
+  "ganti_tahun": 8,
+  "umur": 20
+ },
+ "sroi_ket": {
+  "id": "Modal, biaya tahunan, solar yang dihemat, emisi, dan biaya ganti berasal dari alat hitung pompa surya dengan isian contoh: 600 orang di NTT, 60 liter per orang, angkat 40 m, pipa 600 m. Angka 150 rumah mengandaikan empat orang per rumah. Usaha, kerja, jam hemat, dan kasus sakit berkurang adalah contoh yang dibuat rendah dan harus diganti hasil survei. Solar yang dihemat hanya berlaku bila air sebelumnya dipompa mesin diesel.",
+  "en": "Capital, annual cost, diesel saved, emissions and replacement cost come from the solar pump calculator with example inputs: 600 people in East Nusa Tenggara, 60 litres each, 40 m lift, 600 m pipe. The 150 households assume four people per home. Businesses, jobs, hours saved and avoided illness are deliberately low examples to be replaced by survey results. Diesel savings apply only if water was pumped by diesel before.",
+  "zh": "投资、年费用、节省柴油、排放和更换费用来自光伏水泵计算器的示例输入:东努沙登加拉600人,每人60升,扬程40米,管长600米。150户按每户四人假设。企业、就业、节省时间和减少病例是刻意取低的示例,应以调查结果替换。仅当原先用柴油机抽水时,柴油节省才成立。"
+ }
+}

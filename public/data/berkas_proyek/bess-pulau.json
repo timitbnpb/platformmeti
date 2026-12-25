@@ -1,0 +1,749 @@
+{
+ "id": "bess-pulau",
+ "nama": {
+  "id": "Baterai pengganti jam genset di pulau kecil",
+  "en": "Batteries replacing diesel hours on small islands",
+  "zh": "小岛储能替代柴油机运行时段"
+ },
+ "ringkas": {
+  "id": "PLTS dan baterai menanggung beban malam sebuah pulau kecil; genset yang sudah ada tinggal jadi cadangan. Contoh hitungan untuk 400 rumah.",
+  "en": "Solar and batteries carry a small island's night load and the existing genset becomes backup. Worked example for 400 households.",
+  "zh": "光伏加电池承担小岛夜间负荷，现有柴油机转为备用。示例按400户计算。"
+ },
+ "ikon": "baterai",
+ "teknologi": [
+  "surya",
+  "penyimpanan"
+ ],
+ "alat": "desa-mandiri",
+ "isian": {
+  "prov": "53",
+  "rumah": 400,
+  "produktif": 200,
+  "jaringan_km": 0,
+  "baterai_jam": 12,
+  "dasar": "hemat"
+ },
+ "kata": [
+  "baterai",
+  "bess",
+  "pulau",
+  "dedieselisasi",
+  "pltd",
+  "microgrid",
+  "hybrid",
+  "island"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Listrik diesel di sistem terpencil mahal",
+    "en": "Diesel power on remote systems is costly",
+    "zh": "偏远系统的柴油发电成本高"
+   },
+   "isi": {
+    "id": "Menurut IESR yang mengutip data PLN 2026, PLTD di sistem terpencil memakan sekitar Rp58 triliun setahun untuk kira-kira 7,8 TWh. Harga solar di sebagian wilayah Rp11.000 sampai Rp30.000 per liter. IESR menaksir PLTS dengan baterai tiga jam berbiaya Rp2.800 sampai Rp3.300 per kWh.",
+    "en": "IESR, citing 2026 PLN data, puts diesel generation on remote systems at about Rp58 trillion a year for roughly 7.8 TWh. Diesel fuel costs Rp11,000 to Rp30,000 per litre in some areas. IESR estimates solar with three hours of storage at Rp2,800 to Rp3,300 per kWh.",
+    "zh": "IESR援引PLN 2026年数据称，偏远系统柴油发电每年约花费58万亿印尼盾，发电约7.8 TWh。部分地区柴油每升11,000至30,000盾。IESR估计配3小时储能的光伏成本为每kWh 2,800至3,300盾。"
+   },
+   "sumber": [
+    {
+     "nama": "Katadata: kajian IESR soal PLTS berbaterai pengganti diesel",
+     "url": "https://katadata.co.id/berita/energi/6afefeb78f5f3/implementasi-plts-baterai-berpotensi-pangkas-biaya-listrik-diesel-rp-14-triliun",
+     "tanggal": "2026-11-19"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pasokan di daerah 3T masih sering putus",
+    "en": "Supply in frontier regions still cuts out",
+    "zh": "偏远地区供电仍常中断"
+   },
+   "isi": {
+    "id": "IESR menyampaikan pada Juli 2026 bahwa pemadaman di daerah 3T masih umum, kadang beberapa kali sehari, dan bisa lebih lama saat cuaca mengganggu kiriman bahan bakar PLTD. Baterai memindahkan listrik siang ke malam sehingga jam genset berkurang.",
+    "en": "IESR said in July 2026 that outages remain common in frontier and outermost regions, sometimes several a day, and longer when weather disrupts diesel fuel deliveries. Batteries move daytime power into the night and cut genset hours.",
+    "zh": "IESR在2026年7月指出，偏远和外岛地区停电仍很常见，有时一天数次，天气影响柴油运输时停得更久。电池把白天的电移到夜间，减少柴油机运行时间。"
+   },
+   "sumber": [
+    {
+     "nama": "Republika: listrik di daerah 3T dan usulan IESR",
+     "url": "https://ekonomi.republika.co.id/berita/thybg0416/listrik-di-daerah-3t-masih-sering-padam-iesr-dorong-percepatan-plts",
+     "tanggal": "2026-07-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Penggantian PLTD sedang masuk agenda",
+    "en": "Diesel replacement is on the agenda",
+    "zh": "替换柴油电站已列入议程"
+   },
+   "isi": {
+    "id": "Pada April 2026 Presiden menyatakan ingin PLTD dihentikan, dan PLN menyebut program dedieselisasi berjalan 5 sampai 10 tahun dengan peta jalan tahunan. Proyek pulau yang datanya sudah siap, mulai dari beban per jam sampai lahan, lebih mudah masuk daftar.",
+    "en": "In April 2026 the President said he wants diesel plants ended, and PLN said the replacement programme will run 5 to 10 years with an annual roadmap. An island project with hourly load and land data ready is easier to list.",
+    "zh": "2026年4月总统表示希望停用柴油电站，PLN称替代计划将实施5至10年并制定年度路线图。已备好小时负荷和土地数据的海岛项目更容易列入。"
+   },
+   "sumber": [
+    {
+     "nama": "Bloomberg Technoz: rencana penggantian PLTD oleh PLN",
+     "url": "https://www.bloombergtechnoz.com/detail-news/105965/pln-bakal-ganti-2-396-pltd-dengan-plts-3-21-gwp-bess-9-03-gwh/2",
+     "tanggal": "2026-04"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "PLTS pulau bisa gagal bila beban salah taksir",
+    "en": "Island plants fail when load is misjudged",
+    "zh": "负荷估计失误会让海岛电站失效"
+   },
+   "isi": {
+    "id": "Di Pulau Palue, NTT, PLTS 760 kWp dengan baterai 1.680 kWh tanpa genset cadangan beroperasi sejak Desember 2021. Beban puncak malam naik lebih dari 600% dalam enam bulan dan sistem tidak pernah memasok 24 jam. Kajian 2026 mengusulkan baterai 2.800 kWh dan genset 190 kW.",
+    "en": "On Palue Island, East Nusa Tenggara, a 760 kWp solar plant with 1,680 kWh of batteries and no backup genset started in December 2021. Night peak load rose more than 600% within six months and it never supplied 24 hours. A 2026 study proposes 2,800 kWh of batteries and a 190 kW genset.",
+    "zh": "在东努沙登加拉省Palue岛，760 kWp光伏配1,680 kWh电池、无备用柴油机的电站于2021年12月投运。6个月内夜间峰值负荷增长超过600%，系统从未实现24小时供电。2026年的研究建议电池扩至2,800 kWh并配190 kW柴油机。"
+   },
+   "sumber": [
+    {
+     "nama": "Noor dan Dwiyantoro, Reliability-Based Optimization of a PV-Hybrid Microgrid, Palue (Atlantis Press)",
+     "url": "https://www.atlantis-press.com/article/126024482.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "PLTS, baterai litium besi fosfat, genset cadangan",
+    "en": "Solar, LFP batteries and backup genset",
+    "zh": "光伏、磷酸铁锂电池和备用柴油机"
+   },
+   "isi": {
+    "id": "Baterai menanggung malam, genset menyala saat mendung panjang atau ada gangguan. Genset yang sudah ada dipakai sebagai cadangan sehingga tidak perlu membeli genset baru; perbaikan dan pengendalinya tetap perlu dianggarkan.",
+    "en": "The battery carries the night; the genset runs in long cloudy spells or during faults. The existing genset stays on for backup so no new one has to be bought; its overhaul and controls still need a budget.",
+    "zh": "电池承担夜间负荷，连续阴天或故障时启动柴油机。现有柴油机用作备用，无需另购；其检修和控制系统仍需编入预算。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Pulau yang sudah punya PLTD dan jaringan desa.",
+    "en": "Islands that already have a diesel plant and village grid.",
+    "zh": "已有柴油电站和村级电网的海岛。"
+   },
+   "sumber": [
+    {
+     "nama": "Noor dan Dwiyantoro, Reliability-Based Optimization of a PV-Hybrid Microgrid, Palue (Atlantis Press)",
+     "url": "https://www.atlantis-press.com/article/126024482.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Kendali hibrida yang mengatur genset dan PLTS",
+    "en": "Hybrid controller for genset and solar",
+    "zh": "协调柴油机与光伏的混合控制器"
+   },
+   "isi": {
+    "id": "Pengendali menyalakan genset hanya saat baterai menipis dan menjaga beban genset tidak terlalu rendah. Kajian di Maluku mencatat konsumsi solar menjadi boros bila genset dibebani di bawah 40% kapasitasnya. Rancangan sinkronisasi PLTS dengan diesel diputuskan sejak tahap desain.",
+    "en": "The controller starts the genset only when the battery runs low and keeps it from running at very low load. A study in Maluku notes that diesel fuel use becomes inefficient when a genset is loaded below 40% of rating. Settle PV and diesel synchronisation at the design stage.",
+    "zh": "控制器仅在电池电量不足时启动柴油机，并避免其低负载运行。马鲁古的一项研究指出，柴油机负载低于额定容量40%时油耗效率变差。光伏与柴油机的并列方案应在设计阶段确定。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Sistem dengan lebih dari satu genset atau beban yang berubah cepat.",
+    "en": "Systems with several gensets or fast-changing load.",
+    "zh": "多台柴油机或负荷变化快的系统。"
+   },
+   "sumber": [
+    {
+     "nama": "Simatupang dkk., Remote Microgrids for Energy Access in Indonesia, Part II (Energies)",
+     "url": "https://ris.utwente.nl/ws/files/285888230/Simatupang2021remote.pdf",
+     "tanggal": "2021"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Baterai dalam kontainer berventilasi dan berpendingin",
+    "en": "Containerised, ventilated and cooled batteries",
+    "zh": "带通风和冷却的集装箱电池"
+   },
+   "isi": {
+    "id": "Panas dan lembap memperpendek umur baterai. Rambatan panas antarsel diuji dengan metode UL 9540A yang selaras dengan standar pemasangan NFPA 855.",
+    "en": "Heat and humidity shorten battery life. Thermal runaway spread is tested with UL 9540A, which the NFPA 855 installation standard draws on.",
+    "zh": "高温高湿会缩短电池寿命。热失控蔓延用UL 9540A方法测试，NFPA 855安装标准引用该方法。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Pesisir tropis dengan akses teknisi terbatas.",
+    "en": "Tropical coasts with limited technician access.",
+    "zh": "技术员难以到达的热带沿海。"
+   },
+   "sumber": [
+    {
+     "nama": "UL Solutions: UL 9540A dan NFPA 855",
+     "url": "https://www.ul.com/thecodeauthority/knowledge/understanding-ul-9540a-nfpa-855",
+     "tanggal": "2026"
+    },
+    {
+     "nama": "Simatupang dkk., Remote Microgrids for Energy Access in Indonesia, Part II (Energies)",
+     "url": "https://ris.utwente.nl/ws/files/285888230/Simatupang2021remote.pdf",
+     "tanggal": "2021"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Penambahan modul bertahap mengikuti beban",
+    "en": "Modular expansion that follows load",
+    "zh": "随负荷分期扩容"
+   },
+   "isi": {
+    "id": "Sediakan ruang, sambungan, dan inverter yang bisa ditambah. Pengukuran beban setahun pertama menentukan kapan baterai dan PLTS ditambah.",
+    "en": "Leave room, connections and inverter capacity to add. The first year of load readings sets when batteries and panels are added.",
+    "zh": "预留场地、接口和可扩展的逆变器。第一年的负荷记录决定何时增加电池和光伏。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Pulau dengan daftar tunggu sambungan atau usaha es dan olahan ikan yang akan tumbuh.",
+    "en": "Islands with a connection waiting list or growing ice and fish processing.",
+    "zh": "有接电等候名单或制冰、鱼类加工在增长的海岛。"
+   },
+   "sumber": [
+    {
+     "nama": "Noor dan Dwiyantoro, Reliability-Based Optimization of a PV-Hybrid Microgrid, Palue (Atlantis Press)",
+     "url": "https://www.atlantis-press.com/article/126024482.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Berapa besar lonjakan beban setelah listrik tersedia 24 jam?",
+    "en": "How much does load jump once power runs 24 hours?",
+    "zh": "24小时供电后负荷会增长多少？"
+   },
+   "isi": {
+    "id": "Palue menunjukkan salah taksir bisa mematikan sistem. Ukur beban per 15 menit di tiap penyulang selama 12 bulan, catat alat baru yang dibeli warga, lalu bandingkan dengan perkiraan awal.",
+    "en": "Palue shows a wrong estimate can sink the system. Meter each feeder every 15 minutes for 12 months, log new appliances and compare with the forecast.",
+    "zh": "Palue的例子说明估错可使系统失效。对每条馈线每15分钟计量、持续12个月，记录新增电器并与预测比较。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Seberapa cepat baterai menyusut di iklim pesisir?",
+    "en": "How fast do batteries fade in coastal climate?",
+    "zh": "沿海气候下电池衰减多快？"
+   },
+   "isi": {
+    "id": "Umur baterai menentukan tahun penggantian dan biaya seumur proyek. Uji kapasitas tiap enam bulan dan bandingkan dengan suhu ruang dan kedalaman pengosongan.",
+    "en": "Battery life sets the replacement year and lifetime cost. Test capacity every six months against room temperature and depth of discharge.",
+    "zh": "电池寿命决定更换年份和全周期成本。每6个月测容量，并与室温和放电深度对照。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Model operator dan suku cadang apa yang membuat waktu mati paling pendek?",
+    "en": "Which operator and spares model gives the shortest downtime?",
+    "zh": "哪种运维和备件模式停机最短？"
+   },
+   "isi": {
+    "id": "Teknisi jauh berarti perbaikan lama. Bandingkan beberapa pulau dengan stok suku cadang lokal, kontrak penyedia, dan operator terlatih, lalu catat jam mati per gangguan.",
+    "en": "Distant technicians mean slow repairs. Compare islands with local spares, vendor contracts and trained operators, logging downtime per fault.",
+    "zh": "技术员远则维修慢。比较本地备件、供应商合同和培训运维员等方式，记录每次故障停机时间。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Skema iuran apa yang menutup biaya ganti baterai?",
+    "en": "Which tariff covers battery replacement?",
+    "zh": "何种收费能覆盖电池更换？"
+   },
+   "isi": {
+    "id": "Baterai harus diganti dalam umur proyek. Simulasikan tarif, subsidi, dan dana cadangan, lalu uji kesanggupan bayar lewat survei rumah tangga.",
+    "en": "Batteries must be replaced within the project life. Model tariffs, subsidy and a reserve fund, and test ability to pay through household surveys.",
+    "zh": "项目期内必须更换电池。模拟电价、补贴和储备金，并通过入户调查检验支付能力。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Program dedieselisasi PLN",
+    "en": "PLN diesel replacement programme",
+    "zh": "PLN柴油替代计划"
+   },
+   "isi": {
+    "id": "PLN menyebut dedieselisasi berjalan 5 sampai 10 tahun. Usulan pulau perlu dicocokkan dengan daftar lokasi dan jadwal PLN agar tidak membangun sistem ganda.",
+    "en": "PLN says diesel replacement will run 5 to 10 years. Match each island proposal to PLN's site list and schedule to avoid building twice.",
+    "zh": "PLN称柴油替代将实施5至10年。海岛方案需对照PLN的地点清单和进度，避免重复建设。"
+   },
+   "sumber": [
+    {
+     "nama": "Bloomberg Technoz: rencana penggantian PLTD oleh PLN",
+     "url": "https://www.bloombergtechnoz.com/detail-news/105965/pln-bakal-ganti-2-396-pltd-dengan-plts-3-21-gwp-bess-9-03-gwh/2",
+     "tanggal": "2026-04"
+    }
+   ],
+   "href": "/proyek"
+  },
+  {
+   "judul": {
+    "id": "Laik operasi dan tenaga bersertifikat",
+    "en": "Operating certificate and certified staff",
+    "zh": "运行合格证与持证人员"
+   },
+   "isi": {
+    "id": "UU 30/2009 Pasal 44 mewajibkan sertifikat laik operasi bagi instalasi yang beroperasi dan sertifikat kompetensi bagi tenaga teknik. Pekerjaan bertegangan dan di atap hanya oleh orang bersertifikat.",
+    "en": "Article 44 of Law 30/2009 requires an operating worthiness certificate for every operating installation and competency certificates for technical staff. Live and rooftop work is for certified people only.",
+    "zh": "第30/2009号法律第44条要求运行中的电力设施持有运行合格证，技术人员持有能力证书。带电和高处作业只能由持证人员进行。"
+   },
+   "sumber": [
+    {
+     "nama": "UU 30/2009 tentang Ketenagalistrikan, Pasal 44 (JDIH Kemenkeu)",
+     "url": "https://jdih.kemenkeu.go.id/fullText/2009/30TAHUN2009UU.htm",
+     "tanggal": "2009"
+    }
+   ],
+   "href": "/sertifikasi"
+  },
+  {
+   "judul": {
+    "id": "Data akses energi desa",
+    "en": "Village energy access data",
+    "zh": "村级能源接入数据"
+   },
+   "isi": {
+    "id": "Jam nyala, jumlah sambungan, dan beban produktif desa menjadi dasar ukuran sistem dan pembanding sesudah beroperasi.",
+    "en": "Hours of supply, connections and productive load set the system size and give the baseline after commissioning.",
+    "zh": "供电小时、接户数和生产性负荷决定系统规模，也作为投运后的对照基线。"
+   },
+   "sumber": [],
+   "href": "/akses-energi"
+  },
+  {
+   "judul": {
+    "id": "Pengelola desa dan usaha produktif",
+    "en": "Village operator and productive use",
+    "zh": "村级运营者与生产用电"
+   },
+   "isi": {
+    "id": "Koperasi atau BUMDes bisa mengelola iuran, pembersihan panel, dan usaha es ikan yang menyerap listrik siang.",
+    "en": "A cooperative or village enterprise can collect fees, clean panels and run fish ice making that absorbs daytime power.",
+    "zh": "合作社或村企可收费、清洗组件，并经营制冰以消纳白天电力。"
+   },
+   "sumber": [],
+   "href": "/desa-energi"
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Rumah tangga",
+    "en": "Households",
+    "zh": "居民家庭"
+   },
+   "bayar": {
+    "id": "Iuran atau tarif, dan batas daya saat baterai menipis.",
+    "en": "Fees or tariff, and power limits when batteries run low.",
+    "zh": "电费，以及电量不足时的功率限制。"
+   },
+   "dapat": {
+    "id": "Listrik malam yang lebih jarang padam, tanpa bising genset.",
+    "en": "Night power with fewer outages and less genset noise.",
+    "zh": "夜间停电更少，柴油机噪声更小。"
+   },
+   "jaga": {
+    "id": "Tarif tidak melebihi yang berlaku sebelumnya; aturan pembatasan dibahas di rapat desa.",
+    "en": "No tariff above the previous one; load limits agreed in village meetings.",
+    "zh": "电价不高于原水平，限电规则经村民会议商定。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operator dan pekerja genset",
+    "en": "Genset operators",
+    "zh": "柴油机运维员"
+   },
+   "bayar": {
+    "id": "Jam kerja genset dan upah terkait bisa berkurang.",
+    "en": "Genset hours and related pay may fall.",
+    "zh": "柴油机工时和相关收入可能减少。"
+   },
+   "dapat": {
+    "id": "Pelatihan dan pekerjaan merawat PLTS serta baterai.",
+    "en": "Training and work maintaining solar and batteries.",
+    "zh": "培训以及光伏和电池维护工作。"
+   },
+   "jaga": {
+    "id": "Latih dan rekrut operator lama lebih dulu.",
+    "en": "Train and hire existing operators first.",
+    "zh": "优先培训和聘用原运维员。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemasok dan pengangkut solar",
+    "en": "Diesel suppliers and shippers",
+    "zh": "柴油供应与运输方"
+   },
+   "bayar": {
+    "id": "Volume kiriman dan pendapatan turun.",
+    "en": "Delivery volume and income fall.",
+    "zh": "运量和收入下降。"
+   },
+   "dapat": {
+    "id": "Peluang mengangkut suku cadang dan baterai.",
+    "en": "Chances to haul spares and batteries.",
+    "zh": "承运备件和电池的机会。"
+   },
+   "jaga": {
+    "id": "Umumkan jadwal peralihan jauh hari.",
+    "en": "Announce the transition schedule early.",
+    "zh": "提早公布过渡时间表。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Usaha kecil",
+    "en": "Small businesses",
+    "zh": "小微经营者"
+   },
+   "bayar": {
+    "id": "Pemakaian besar bisa dijadwalkan ke siang hari.",
+    "en": "Heavy use may be shifted to daytime.",
+    "zh": "大功率用电需安排在白天。"
+   },
+   "dapat": {
+    "id": "Listrik lebih andal untuk pendingin dan alat kerja.",
+    "en": "Steadier power for cold storage and tools.",
+    "zh": "冷藏和工具用电更稳定。"
+   },
+   "jaga": {
+    "id": "Tarif siang lebih murah dan jadwal yang disepakati.",
+    "en": "A cheaper daytime rate and agreed schedules.",
+    "zh": "白天优惠电价与约定的用电时段。"
+   }
+  },
+  {
+   "judul": {
+    "id": "PLN dan pemerintah",
+    "en": "PLN and government",
+    "zh": "PLN与政府"
+   },
+   "bayar": {
+    "id": "Modal, penggantian baterai, dan pengawasan.",
+    "en": "Capital, battery replacement and oversight.",
+    "zh": "投资、电池更换和监管。"
+   },
+   "dapat": {
+    "id": "Belanja solar dan subsidi operasi berkurang.",
+    "en": "Lower fuel spending and operating subsidy.",
+    "zh": "燃料支出和运营补贴减少。"
+   },
+   "jaga": {
+    "id": "Anggaran ganti baterai dicadangkan sejak tahun pertama.",
+    "en": "Reserve the replacement budget from year one.",
+    "zh": "第一年起计提更换资金。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemilik lahan dan warga sekitar",
+    "en": "Landowners and neighbours",
+    "zh": "土地所有者和周边居民"
+   },
+   "bayar": {
+    "id": "Lahan untuk panel dan risiko kebakaran baterai di dekat rumah.",
+    "en": "Land for panels and battery fire risk near homes.",
+    "zh": "组件占地，以及住宅附近的电池火灾风险。"
+   },
+   "dapat": {
+    "id": "Sewa atau kompensasi yang disepakati.",
+    "en": "Agreed rent or compensation.",
+    "zh": "约定的租金或补偿。"
+   },
+   "jaga": {
+    "id": "Perjanjian lahan tertulis, jarak aman, dan jalur aduan.",
+    "en": "Written land agreement, safe distance and a complaint channel.",
+    "zh": "书面土地协议、安全距离和投诉渠道。"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Kontrak sewa atau jasa listrik dengan PLN",
+    "en": "Lease or power service contract with PLN",
+    "zh": "与PLN的租赁或供电服务合同"
+   },
+   "isi": {
+    "id": "Penyedia membangun dan merawat, dibayar menurut ketersediaan dan kWh tersalur, sehingga kinerja jangka panjang ikut ditanggung.",
+    "en": "The provider builds and maintains, paid for availability and delivered kWh, so it shares long-term performance risk.",
+    "zh": "供应商负责建设和维护，按可用率和送出电量付费，共担长期性能风险。"
+   },
+   "peran": {
+    "id": "PLN: pembeli dan jaringan. Penyedia: rancang, bangun, rawat. Pemda: lahan dan izin.",
+    "en": "PLN: buyer and grid. Provider: design, build, maintain. Local government: land and permits.",
+    "zh": "PLN：购方与电网。供应商：设计、建设、运维。地方政府：土地与许可。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Kampus untuk ukur beban dan uji rancangan",
+    "en": "Universities for load metering and design tests",
+    "zh": "高校参与负荷测量与设计检验"
+   },
+   "isi": {
+    "id": "Kajian Palue ditulis peneliti PLN NTT bersama ITS. Pola serupa bisa dipakai untuk mengukur beban pulau sebelum ukuran sistem dikunci.",
+    "en": "The Palue study was written by PLN East Nusa Tenggara and ITS researchers. The same pairing can meter an island before sizing is fixed.",
+    "zh": "Palue研究由PLN东努沙登加拉分公司与ITS的研究者完成。可沿用这一合作，在确定规模前实测海岛负荷。"
+   },
+   "peran": {
+    "id": "Kampus: pengukuran dan simulasi. PLN: data gangguan. Desa: petugas pencatat.",
+    "en": "University: metering and simulation. PLN: outage data. Village: local recorders.",
+    "zh": "高校：测量与仿真。PLN：故障数据。村庄：记录员。"
+   },
+   "sumber": [
+    {
+     "nama": "Noor dan Dwiyantoro, Reliability-Based Optimization of a PV-Hybrid Microgrid, Palue (Atlantis Press)",
+     "url": "https://www.atlantis-press.com/article/126024482.pdf",
+     "tanggal": "2026"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pendanaan campuran hibah dan pinjaman",
+    "en": "Blended grant and loan finance",
+    "zh": "赠款与贷款混合融资"
+   },
+   "isi": {
+    "id": "Hibah menutup bagian jaringan dan cadangan baterai, pinjaman lunak menutup aset yang menghemat solar.",
+    "en": "Grants cover grid works and the battery reserve while soft loans cover assets that save fuel.",
+    "zh": "赠款覆盖电网工程和电池储备金，优惠贷款覆盖节省燃料的资产。"
+   },
+   "peran": {
+    "id": "Lembaga pembangunan: hibah. Bank: pinjaman. Pemda: penyertaan lahan.",
+    "en": "Development agency: grant. Bank: loan. Local government: land contribution.",
+    "zh": "发展机构：赠款。银行：贷款。地方政府：土地出资。"
+   },
+   "sumber": []
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Ukur dan rancang",
+    "en": "Measure and design",
+    "zh": "测量与设计"
+   },
+   "isi": {
+    "id": "Ukur beban, catat konsumsi solar genset, survei lahan dan warga.",
+    "en": "Meter load, record genset fuel use, survey land and residents.",
+    "zh": "测量负荷，记录柴油机油耗，勘察土地并走访居民。"
+   },
+   "syarat": {
+    "id": "Data beban minimal satu musim dan persetujuan lahan tertulis.",
+    "en": "At least one season of load data and written land consent.",
+    "zh": "至少一个季节的负荷数据和书面用地同意。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Satu pulau percontohan",
+    "en": "One pilot island",
+    "zh": "一个试点海岛"
+   },
+   "isi": {
+    "id": "Pasang PLTS dan baterai, genset lama tetap siaga, pantau dari jauh.",
+    "en": "Install solar and batteries, keep the old genset on standby, monitor remotely.",
+    "zh": "安装光伏和电池，旧柴油机待命，远程监测。"
+   },
+   "syarat": {
+    "id": "Setahun tanpa padam panjang dan penghematan solar tercatat.",
+    "en": "A year without long outages and recorded fuel savings.",
+    "zh": "一年无长时间停电且节油量有记录。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Gugus pulau",
+    "en": "Island cluster",
+    "zh": "海岛群推广"
+   },
+   "isi": {
+    "id": "Lelang beberapa pulau sekaligus dengan rancangan baku, stok suku cadang bersama, dan teknisi keliling.",
+    "en": "Tender several islands together with a standard design, shared spares and a roving technician team.",
+    "zh": "多岛打包招标，统一设计，共享备件和巡回技术员。"
+   },
+   "syarat": {
+    "id": "Biaya per pulau dan waktu perbaikan terbukti turun dibanding percontohan.",
+    "en": "Cost per island and repair time proven lower than the pilot.",
+    "zh": "单岛成本和维修时间经证实低于试点。"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Beban tumbuh melebihi rancangan",
+    "en": "Load outgrows the design",
+    "zh": "负荷超出设计"
+   },
+   "isi": {
+    "id": "Pertahankan genset cadangan, batasi daya per sambungan, dan sediakan ruang tambah modul.",
+    "en": "Keep a backup genset, cap power per connection and leave room for more modules.",
+    "zh": "保留备用柴油机，限制每户功率，预留扩容空间。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Inverter atau baterai rusak, teknisi jauh",
+    "en": "Inverter or battery failure, technician far away",
+    "zh": "逆变器或电池故障而技术员遥远"
+   },
+   "isi": {
+    "id": "Simpan suku cadang kritis di pulau, latih operator, dan cantumkan batas waktu perbaikan di kontrak.",
+    "en": "Keep critical spares on the island, train operators and put repair deadlines in the contract.",
+    "zh": "在岛上储备关键备件，培训运维员，合同写明修复时限。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Petir, garam, dan panas",
+    "en": "Lightning, salt and heat",
+    "zh": "雷击、盐雾和高温"
+   },
+   "isi": {
+    "id": "Pasang proteksi petir dan pentanahan yang diperiksa berkala, pakai penutup tahan korosi, dinginkan ruang baterai.",
+    "en": "Fit lightning protection and earthing with regular checks, use corrosion-resistant enclosures and cool the battery room.",
+    "zh": "安装防雷和接地并定期检查，使用耐腐蚀外壳，电池室降温。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kebakaran baterai",
+    "en": "Battery fire",
+    "zh": "电池起火"
+   },
+   "isi": {
+    "id": "Pilih produk yang lulus uji rambatan panas, beri jarak antar-unit dan ke rumah, dan latih warga soal larangan dan jalur lapor.",
+    "en": "Choose products tested for thermal runaway spread, space units away from each other and homes, and brief residents on rules and reporting.",
+    "zh": "选用通过热蔓延测试的产品，单元之间及与住宅保持距离，向居民说明禁令和报告途径。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Solar dihemat",
+    "en": "Diesel saved",
+    "zh": "节省柴油"
+   },
+   "satuan": {
+    "id": "liter/bulan",
+    "en": "litres/month",
+    "zh": "升/月"
+   },
+   "cara": {
+    "id": "Catat pengisian tangki dan jam genset tiap hari, rekap bulanan.",
+    "en": "Log fuel fills and genset hours daily, total monthly.",
+    "zh": "每日记录加油量和机组运行小时，按月汇总。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Jam padam",
+    "en": "Outage hours",
+    "zh": "停电小时"
+   },
+   "satuan": {
+    "id": "jam/bulan",
+    "en": "hours/month",
+    "zh": "小时/月"
+   },
+   "cara": {
+    "id": "Rekam otomatis di penyulang, dicocokkan dengan laporan warga.",
+    "en": "Automatic feeder logging checked against resident reports.",
+    "zh": "馈线自动记录并与居民反馈核对。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Porsi listrik surya",
+    "en": "Solar share",
+    "zh": "光伏电量占比"
+   },
+   "satuan": {
+    "id": "%",
+    "en": "%",
+    "zh": "%"
+   },
+   "cara": {
+    "id": "Meter keluaran inverter dan genset, dihitung bulanan.",
+    "en": "Meter inverter and genset output, computed monthly.",
+    "zh": "分别计量逆变器和机组出力，按月计算。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Kapasitas baterai tersisa",
+    "en": "Remaining battery capacity",
+    "zh": "电池剩余容量"
+   },
+   "satuan": {
+    "id": "% dari awal",
+    "en": "% of initial",
+    "zh": "占初始值%"
+   },
+   "cara": {
+    "id": "Uji pengosongan terkendali tiap enam bulan.",
+    "en": "Controlled discharge test every six months.",
+    "zh": "每6个月做一次受控放电测试。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Waktu perbaikan",
+    "en": "Repair time",
+    "zh": "修复时间"
+   },
+   "satuan": {
+    "id": "hari per gangguan",
+    "en": "days per fault",
+    "zh": "天/次"
+   },
+   "cara": {
+    "id": "Buku gangguan dari laporan sampai pulih, ditinjau tiap triwulan.",
+    "en": "Fault log from report to restoration, reviewed quarterly.",
+    "zh": "故障台账记录从报修到恢复的时间，每季度复核。"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 400,
+  "bbm": 183000,
+  "usaha": 4,
+  "kerja": 2,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 495,
+  "sampah": 0,
+  "lahan": 0,
+  "capex": 8437000000,
+  "opex": 607000000,
+  "ganti": 4537000000,
+  "ganti_tahun": 15,
+  "umur": 27
+ },
+ "sroi_ket": {
+  "id": "Contoh untuk satu pulau berisi 400 rumah di NTT. Modal, biaya tahunan, liter solar, dan emisi dari alat desa mandiri dibanding pasokan diesel saja. Ganti adalah baterai ditambah inverter, diulang tiap 15 tahun sebagai penyederhanaan. 4 usaha dan 2 orang kerja adalah angka contoh. Waktu dan sakit diisi nol karena belum ada bukti untuk lokasi ini. Kajian Palue menghitung ganti baterai tiap 4,5 tahun; bila pengosongan dalam dibiarkan, biaya ganti jauh lebih besar daripada contoh ini.",
+  "en": "Example for one island of 400 households in East Nusa Tenggara. Capital, annual cost, diesel litres and emissions come from the village self-sufficiency tool against diesel-only supply. Replacement is battery plus inverter, repeated every 15 years as a simplification. 4 businesses and 2 jobs are illustrative. Time and illness are zero because there is no evidence for this site. The Palue study costs battery replacement every 4.5 years; if deep discharge is allowed, replacement costs far more than in this example.",
+  "zh": "示例为东努沙登加拉一个400户海岛。投资、年费用、柴油升数和排放取自村级自给工具，与纯柴油供电对比。更换费用为电池加逆变器，简化为每15年一次。4家经营户和2个岗位为示例值。因缺乏当地证据，节省时间和疾病减少记为零。Palue研究按每4.5年更换电池计算；如果放任深度放电，更换费用将远高于本示例。"
+ }
+}

@@ -26,6 +26,8 @@ const RUSAK = new Set([]); // kosong: /regulasi dipulihkan (kepala.js tidak lagi
 const HANYA_SUPER = new Set(["/admin"]);
 
 // Galat konsol yang diizinkan (tiap entri beralasan; dicatat sebagai temuan di laporan).
+// Pencatat kunjungan dibatasi 120 (src/admin.js) dan 60 (src/trafik.js) per menit per IP; uji ini membuka ratusan halaman dari satu IP. Hanya jawaban 429 dari dua jalur itu yang dilewati.
+const lajuCatat = (m) => /\b429\b/.test(m.text()) && /\/api\/(statistik|trafik)$/.test(m.location().url);
 const IZIN = [
   /Content Security Policy|Content-Security-Policy|violat/i, // beacon/pelapor CSP
   /Failed to load resource.*(404|401|403)/i, // sumber opsional (tile peta, gambar, API kosong di seed); isi utama tetap ditegaskan lewat teks
@@ -44,7 +46,7 @@ for (const peran of ["anggota", "super"]) {
       await masuk(page, peran);
       const galat = [];
       page.on("pageerror", (e) => galat.push("pageerror: " + e.message));
-      page.on("console", (m) => { if (m.type() === "error" && !IZIN.some((r) => r.test(m.text()))) galat.push("console.error: " + m.text().slice(0, 200)); });
+      page.on("console", (m) => { if (m.type() === "error" && !lajuCatat(m) && !IZIN.some((r) => r.test(m.text()))) galat.push("console.error: " + m.text().slice(0, 200) + " " + m.location().url); });
       const res = await page.goto(jalur, { waitUntil: "load" });
       expect(res.status(), "status " + jalur).toBe(200);
       await page.waitForLoadState("networkidle").catch(() => {});

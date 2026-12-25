@@ -1,7 +1,7 @@
 /* /keuangan-hijau: investasi publik EBT vs fosil, obligasi dan sukuk hijau, JETP, skema hibah, pembanding ASEAN. Informasi saja. Data statis /data/keuangan_hijau.json. Tab Pendanaan tidak digandakan, hanya ditautkan. */
 import { buktiHtml } from "/inti/bukti.js";
 import { nanti, esc, hantuHtml, debounce, ikon } from "/inti/umum.js";
-import { t } from "/i18n.js";
+import { t, tanggal } from "/i18n.js";
 import { exHtml, unduhRegHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { muatData, tampilGalat, sumberLipat, ubinHtml, pil, num, saatBahasa, batangHtml, pasangBar, temuanHtml } from "/analisis.js";
@@ -10,6 +10,7 @@ import { periodeLuar, kuponBaris, SUMBER_LUAR } from "/inv_pemberi.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import { uangHtml } from "/inti/uang.js";
 import { logoUrl } from "/penerbit.js";
+import { muatTeks, tt, L } from "/info_kerangka.js";
 import { TANYA, kelompokkan, tahunLewat } from "/inti/insentif_cek.js";
 
 const $ = (id) => document.getElementById(id);
@@ -44,23 +45,23 @@ const orgHtml = (nama, { penuh = false, kecil = "" } = {}) => { const o = orgDar
 document.addEventListener("error", (e) => { const i = e.target; if (i?.tagName === "IMG" && i.classList.contains("kg-lg") && !i.src.endsWith("gedung.svg")) i.src = "/img/penerbit/gedung.svg"; }, true);
 
 /* ---------- pil berwarna berikon ---------- */
-const pilK = (kls, ik, label) => `<span class="jm-pil-tek kg-pil ${kls}">${ik}${esc(label)}</span>`;
+const pilKHtml = (kls, ik, label) => `<span class="jm-pil-tek kg-pil ${kls}">${ik}${esc(label)}</span>`;
 const IT = (k) => IKON_TEK[k];
 const TEK = { "Renewable hydropower": ["hidro", "kg-t-hidro"], "Solar photovoltaic": ["surya", "kg-t-surya"], "Solar thermal energy": ["surya", "kg-t-surya"], "Wind energy": ["bayu", "kg-t-bayu"], "Onshore wind energy": ["bayu", "kg-t-bayu"],
   "Marine energy": ["laut", "kg-t-laut"], "Geothermal energy": ["panas-bumi", "kg-t-panas"], "Solid biofuels": ["bioenergi", "kg-t-bio"], "Multiple renewables": ["jaringan", "kg-t-ebt"], Coal: ["karbon", "kg-t-coal"],
   "Natural gas": ["industri", "kg-t-fosil"], Oil: ["industri", "kg-t-fosil"], "Other fossil fuels": ["industri", "kg-t-fosil"], "Nuclear energy": ["nuklir", "kg-t-nuklir"], "Non-renewable waste": ["biomassa-sampah", "kg-t-sampah"] };
-const pilTekInv = (x) => { const [i, k] = TEK[x] || ["jaringan", "kg-t-lain"]; return pilK(k, IT(i), t("kg.tek." + slug(x))); };
+const pilTekInv = (x) => { const [i, k] = TEK[x] || ["jaringan", "kg-t-lain"]; return pilKHtml(k, IT(i), t("kg.tek." + slug(x))); };
 const KIK = { ebt: ["bioenergi", "kg-k-ebt"], fosil: ["karbon", "kg-k-fosil"], lain: ["jaringan", "kg-k-lain"] };
-const pilKel = (k) => pilK(KIK[k][1], IT(KIK[k][0]), t("kg.kel." + k));
+const pilKel = (k) => pilKHtml(KIK[k][1], IT(KIK[k][0]), t("kg.kel." + k));
 const BIK = { resmi: "centang", media: "berita", "kata-pihak": "info", "via-pihak-ketiga": "tautan" };
 const pilBukti = (b) => buktiHtml(b);
 const SKI = { hibah: "bintang", "pinjaman-lunak": "kartu", blended: "rantai", "insentif-fiskal": "kalkulator" };
-const pilSkema = (j) => pilK("kg-j-" + slug(j), ikon(SKI[slug(j)] || "tag", 14), t("kg.skj." + slug(j)));
-const pilJetp = (j) => pilK("kg-j-" + j, ikon(j === "program" ? "daftar" : "proyek", 14), t("kg.jenis." + j));
+const pilSkema = (j) => pilKHtml("kg-j-" + slug(j), ikon(SKI[slug(j)] || "tag", 14), t("kg.skj." + slug(j)));
+const pilJetp = (j) => pilKHtml("kg-j-" + j, ikon(j === "program" ? "daftar" : "proyek", 14), t("kg.jenis." + j));
 const jenisInstr = (x) => (/perpetual/i.test(x) ? "notes" : /sukuk/i.test(x) ? "sukuk" : /berkelanjutan/i.test(x) ? "lanjut" : "obl");
 const NIK = { sukuk: "pembiayaan", obl: "pembiayaan", lanjut: "efisiensi", notes: "karbon" };
-const pilInstr = (x) => { const j = jenisInstr(x); return pilK("kg-n-" + j, IT(NIK[j]), t("kg.jn." + j)); };
-const tekJetp = (k) => (k ? pilK(({ surya: "kg-t-surya", "panas-bumi": "kg-t-panas" }[k] || "kg-t-ebt"), IT(({ surya: "surya", "panas-bumi": "panas-bumi" }[k] || "jaringan")), t("ih.tek." + k)) : `<span class="kg-nol" title="${esc(t("kg.c.tek"))}: -">-</span>`);
+const pilInstr = (x) => { const j = jenisInstr(x); return pilKHtml("kg-n-" + j, IT(NIK[j]), t("kg.jn." + j)); };
+const tekJetp = (k) => (k ? pilKHtml(({ surya: "kg-t-surya", "panas-bumi": "kg-t-panas" }[k] || "kg-t-ebt"), IT(({ surya: "surya", "panas-bumi": "panas-bumi" }[k] || "jaringan")), t("ih.tek." + k)) : `<span class="kg-nol" title="${esc(t("kg.c.tek"))}: -">-</span>`);
 const tingkatE = (v) => (v >= 40 ? 1 : v >= 20 ? 2 : v >= 10 ? 3 : 4);
 const NAMA_PEN = { "PT Arkora Hydro Tbk": "Arkora Hydro" };
 
@@ -227,7 +228,7 @@ function tabelTabel() {
   ], baris: d.skema });
   tabel($("tb-tetangga"), { satuan: "ih.u.negara", per: 10, urutAwal: 1, kelasBaris: (r) => (r.iso3 === "IDN" ? "ih-baris-id" : ""), kolom: [
     { label: t("bl.c.negara"), v: (r) => t("ih.neg." + r.iso3), f: (r) => `<span class="kg-org">${bendera(ISO2[r.iso3], 24)}<span class="kg-nm">${esc(t("ih.neg." + r.iso3))}</span></span>` },
-    { label: t("kg.c.ebt"), num: true, v: (r) => r.ebt_persen, f: (r) => pilK("kg-e" + tingkatE(r.ebt_persen), "", n1(r.ebt_persen, 1)) },
+    { label: t("kg.c.ebt"), num: true, v: (r) => r.ebt_persen, f: (r) => pilKHtml("kg-e" + tingkatE(r.ebt_persen), "", n1(r.ebt_persen, 1)) },
     { label: `${t("kg.c.fosil")} ${t("an.est")}`, num: true, v: (r) => r.fosil_persen, f: (r) => n1(r.fosil_persen, 1) },
     { label: t("kg.c.karbon"), num: true, v: (r) => r.intensitas_gco2_kwh, f: (r) => (r.intensitas_gco2_kwh == null ? '<span class="kg-nol">-</span>' : num(r.intensitas_gco2_kwh, 0)) },
     { label: t("kg.c.tahun"), num: true, v: (r) => r.tahun, f: (r) => String(r.tahun) },
@@ -275,7 +276,7 @@ async function mulai() {
   $("kgIsi").innerHTML = hantuHtml(3);
   try { d = await muatData("keuangan_hijau.json"); } catch (e) { tampilGalat($("kgIsi"), mulai); return; }
   try { kurs = (await muatData("pendanaan.json")).kurs?.usd_idr || 0; } catch { kurs = 0; }
-  try { [dIf, dTk, dReg] = await Promise.all([muatData("insentif_fiskal.json"), muatData("taksonomi_ojk.json"), muatData("regulasi.json")]); } catch { dIf = dTk = null; }
+  try { [dIf, dTk, dReg] = await Promise.all([muatData("insentif_fiskal.json"), muatData("taksonomi_ojk.json"), muatData("regulasi.json"), muatTeks("aturan")]); } catch { dIf = dTk = null; }
   [dLuar, dOb] = await Promise.all(["global/pembiayaan_luar.json", "obligasi_hijau.json"].map((n) => muatData(n).catch(() => null)));
   const gambar = () => { ubin(); rangka(); if (dIf && dTk) rangka2(); jetpBaris(); bagan(); };
   gambar();
@@ -294,19 +295,26 @@ async function mulai() {
 }
 /* ---------- exhibit 7 dan 8: insentif fiskal EBT dan taksonomi hijau OJK sektor energi ---------- */
 const JIF = { "bea-masuk": ["industri", "kg2-j-bm"], "ppn-dtp": ["pembiayaan", "kg2-j-pd"], ppn: ["pembiayaan", "kg2-j-pn"], "ppnbm-dtp": ["elektrifikasi", "kg2-j-pb"], "tax-allowance": ["efisiensi", "kg2-j-ta"], "tax-holiday": ["transisi-adil", "kg2-j-th"] };
-const pilJif = (j) => pilK(JIF[j][1], IT(JIF[j][0]), t("kg2.j." + j));
+const pilJif = (j) => pilKHtml(JIF[j][1], IT(JIF[j][0]), t("kg2.j." + j));
 const srcDari = (dat, catatan) => sumberLipat(dat.sumber.map((x) => ({ sumber: x.penerbit, halaman: x.judul, url: x.url, tanggal: x.tanggal_akses })), catatan);
 const adaKls = (x) => !!x && !/^N\/A/i.test(x);
 const ambangH = (x) => { const m = /<\s*(\d+)\s*gCO2e\/kWh/.exec(x || ""); return m ? +m[1] : null; };
 const ambangT = (x) => { const m = /(\d+)\s*dan\s*<\s*(\d+)\s*gCO2e\/kWh/.exec(x || ""); return m ? [+m[1], +m[2]] : null; };
 
 const masihPakai = (r) => r.status_berlaku === "berlaku" && !tahunLewat(r);
+function rinciHtml(r) {
+  if (!r.besaran) return "";
+  const barisHtml = (k, v) => (v ? `<p class="kg2-un"><span>${esc(tt(k))}</span> ${esc(v)}</p>` : "");
+  const tautSumberHtml = () => /^https:\/\//.test(r.batas_sumber_url || "") ? ` <a href="${esc(r.batas_sumber_url)}" target="_blank" rel="noopener noreferrer">${esc(tt("atr.batas_sumber"))}</a>` : "";
+  return `<details><summary>${esc(tt("atr.rinci"))}</summary>${barisHtml("atr.besaran", L(r.besaran))}${barisHtml("atr.ambang", L(r.ambang))}${barisHtml("atr.durasi", L(r.durasi))}${barisHtml("atr.pasal", r.pasal)}${r.batas_catatan ? `<p class="kg2-un">${esc(L(r.batas_catatan))}${tautSumberHtml()}</p>` : ""}<p class="jm-bantu">${esc(tt("atr.dibaca", { tgl: tanggal(r.besaran_dibaca) }))}</p></details>`;
+}
 function kartuIf(r) {
   const reg = r.regulasi_id && dReg.baris.find((x) => x.id === r.regulasi_id), ber = masihPakai(r);
   const unduh = unduhRegHtml(reg || { judul: r.nomor_aturan, url_sumber: r.sumber_url });
-  return `<li class="kg2-kt${ber ? "" : " kg2-mati"}"><div class="kg2-pils">${pilJif(r.jenis_insentif)}${pilK(ber ? "kg2-s-ok" : "kg2-s-no", ikon(ber ? "centang" : "silang", 14), t(ber ? "kg2.berlaku" : "kg2.tidak"))}</div>
+  return `<li class="kg2-kt${ber ? "" : " kg2-mati"}"><div class="kg2-pils">${pilJif(r.jenis_insentif)}${pilKHtml(ber ? "kg2-s-ok" : "kg2-s-no", ikon(ber ? "centang" : "silang", 14), t(ber ? "kg2.berlaku" : "kg2.tidak"))}</div>
     <h3>${esc(r.instrumen)}</h3>
-    <p class="kg2-un"><span>${esc(t("kg2.untuk"))}</span> ${esc(r.teknologi.join(", "))}</p>
+    ${r.batas_usulan && r.batas_usulan < new Date().toISOString().slice(0, 10) ? `<p class="kg2-un">${pilKHtml("kg2-s-no", ikon("jam", 14), tt("atr.batas", { tgl: tanggal(r.batas_usulan) }))}</p>` : ""}
+    <p class="kg2-un"><span>${esc(t("kg2.untuk"))}</span> ${esc(r.teknologi.join(", "))}</p>${rinciHtml(r)}
     <div class="kg2-dasar"><div><small>${esc(t("kg2.dasar"))}</small><b>${esc(r.nomor_aturan)}</b><small>${esc(t("kg2.sejak", { tgl: r.tanggal_berlaku }))}</small></div>${unduh}</div>
     ${r.regulasi_id && reg ? `<a class="jm-tbl kg2-reg" href="/regulasi?id=${encodeURIComponent(r.regulasi_id)}">${ikon("regulasi", 16)}${esc(t("kg2.regulasi"))}</a>` : ""}</li>`;
 }
@@ -319,7 +327,7 @@ function icHasilHtml() {
     const reg = r.regulasi_id && dReg.baris.find((x) => x.id === r.regulasi_id);
     return reg ? `<a href="/regulasi?id=${encodeURIComponent(r.regulasi_id)}">${esc(r.nomor_aturan)}</a>` : /^https?:\/\//.test(r.sumber_url) ? `<a href="${esc(r.sumber_url)}" target="_blank" rel="noopener noreferrer">${esc(r.nomor_aturan)}</a>` : esc(r.nomor_aturan);
   };
-  const item = (x) => `<li><b>${esc(x.r.instrumen)}</b><small>${dasar(x.r)}</small><span>${esc(t("ic.al." + x.alasan, { k: x.cocok.map((k) => t("ic.k." + k)).join(", "), tek: x.r.teknologi.join(", ") }))}</span>${x.kelompok === "ya" ? `<span class="ic-blm">${esc(t("ic.belum", { judul: x.r.judul_resmi }))}${x.catatan.length ? " " + esc(t("ic.catatan", { c: x.catatan.join("; ") })) : ""}</span>` : ""}</li>`;
+  const item = (x) => `<li><b>${esc(x.r.instrumen)}</b><small>${dasar(x.r)}</small><span>${esc((x.alasan === "batas_lewat" ? tt : t)("ic.al." + x.alasan, { k: x.cocok.map((k) => t("ic.k." + k)).join(", "), tek: x.r.teknologi.join(", ") }))}</span>${x.kelompok === "ya" ? `<span class="ic-blm">${esc(t("ic.belum", { judul: x.r.judul_resmi }))}${x.catatan.length ? " " + esc(t("ic.catatan", { c: x.catatan.join("; ") })) : ""}</span>` : ""}</li>`;
   return Object.keys(IC_IK).map((k) => `<section class="ic-kol ic-${k}" aria-labelledby="ic-h-${k}"><h3 id="ic-h-${k}">${ikon(IC_IK[k], 18)}<span>${esc(t("ic.g." + k))}</span><b>${num(g[k].length)}</b></h3>${g[k].length ? `<ul>${g[k].map(item).join("")}</ul>` : `<p class="jm-bantu">${esc(t("ic.kosong"))}</p>`}</section>`).join("");
 }
 function icHtml() {
@@ -350,7 +358,7 @@ function rangka2() {
       isiHtml: `<ul class="kg2-kartu">${urut.map(kartuIf).join("")}</ul>${srcDari(dIf, t("kg2.cat.insentif"))}` }) +
     ex({ id: "taksonomi", ikon: "perisai", topik: t("kg2.ey.taks"), judulHtml: hlHtml("kg2.t.taks", String(TB.length), { h: hj }), subHtml: esc(t("kg2.s.taks")),
       isiHtml: `<div class="kg2-legenda"><div class="kg2-lg"><small>${esc(t("kg2.leg.hasil"))}</small><span class="kg2-lgp">${hasil}</span></div>${leg("kg2.leg.eo", kr.tujuan_lingkungan || [], "kg2-eo")}${leg("kg2.leg.ec", kr.kriteria_esensial || [], "kg2-ec")}<p class="jm-bantu">${esc(t("kg2.leg.versi"))}: ${esc(kr.versi || "")}</p></div><div id="tb-taks" class="ih-tabel kg-tb"></div>${srcDari(dTk, t("kg2.cat.taks"))}` }));
-  const kls = (x) => (adaKls(x) ? 1 : 0), pilH = (r) => (adaKls(r.klasifikasi_hijau_eo1) ? pilK("kg2-h", ikon("centang", 14), t("kg2.hijau")) : "-"), pilT = (r) => (adaKls(r.klasifikasi_transisi_eo1) ? pilK("kg2-t", ikon("peringatan", 14), t("kg2.transisi")) : "-");
+  const kls = (x) => (adaKls(x) ? 1 : 0), pilH = (r) => (adaKls(r.klasifikasi_hijau_eo1) ? pilKHtml("kg2-h", ikon("centang", 14), t("kg2.hijau")) : "-"), pilT = (r) => (adaKls(r.klasifikasi_transisi_eo1) ? pilKHtml("kg2-t", ikon("peringatan", 14), t("kg2.transisi")) : "-");
   tabel($("tb-taks"), { satuan: "kg2.u.aktivitas", per: 8, urutAwal: 0, menurun: false, kolom: [
     { label: t("kg2.c.aktivitas"), v: (r) => r.aktivitas, f: (r) => `<span class="kg2-akt" title="${esc(r.klasifikasi_hijau_eo1 || r.klasifikasi_transisi_eo1 || t("kg2.tdk_terbaca"))}"><b>${esc(r.aktivitas)}</b><small>KBLI ${esc(r.kbli_2017)}${r.kriteria_terbaca ? "" : " | " + esc(t("kg2.tdk_terbaca"))}</small></span>` },
     { label: t("kg2.c.hijau"), v: (r) => kls(r.klasifikasi_hijau_eo1), f: pilH },

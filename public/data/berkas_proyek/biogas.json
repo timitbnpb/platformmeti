@@ -1,0 +1,692 @@
+{
+ "id": "biogas",
+ "nama": {
+  "id": "Biogas limbah sawit dan ternak",
+  "en": "Biogas from palm effluent and livestock",
+  "zh": "棕榈废水与畜禽粪便沼气"
+ },
+ "ringkas": {
+  "id": "Limbah cair pabrik sawit atau kotoran ternak diurai dalam wadah tertutup, lalu gasnya dipakai untuk listrik atau memasak. Contoh di sini: pabrik sawit 45 ton tandan per jam dengan listrik dipakai sendiri.",
+  "en": "Palm mill effluent or manure is digested in a sealed vessel and the gas is used for power or cooking. The example here is a mill processing 45 tonnes of fruit bunches per hour and using its own power.",
+  "zh": "棕榈油厂废水或牲畜粪便在密闭设施中发酵，沼气用于发电或炊事。本例为每小时处理45吨鲜果串的油厂，电力自用。"
+ },
+ "ikon": "bioenergi",
+ "teknologi": [
+  "bioenergi"
+ ],
+ "alat": "biogas",
+ "isian": {
+  "prov": "14",
+  "bahan": "pome",
+  "pakai": "listrik",
+  "tbs_jam": 45
+ },
+ "kata": [
+  "biogas",
+  "pome",
+  "limbah cair sawit",
+  "pltbg",
+  "digester",
+  "methane capture",
+  "biodigester",
+  "kotoran sapi",
+  "biru"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Bahan bakunya sudah ada dan sebagian besar belum dipakai",
+    "en": "The feedstock exists and most of it is unused",
+    "zh": "原料现成而大多未利用"
+   },
+   "isi": {
+    "id": "Lembaga kajian PASPI memperkirakan limbah cair sawit sekitar 125 juta ton per tahun, cukup untuk kira-kira 3,6 miliar m3 biogas, dan baru sekitar 15% yang diolah menjadi biogas. Peneliti BRIN juga menilai peluangnya besar. Angka itu perkiraan, bukan hasil pendataan per pabrik.",
+    "en": "The PASPI institute puts palm oil mill effluent at about 125 million tonnes a year, enough for roughly 3.6 billion cubic metres of biogas, with only about 15% turned into biogas. A BRIN researcher also sees a large opening. These are estimates, not a mill by mill census.",
+    "zh": "PASPI研究所估计棕榈油废水每年约1.25亿吨，可产沼气约36亿立方米，目前仅约15%被制成沼气。BRIN研究人员也认为潜力很大。这些是估算值，并非逐厂普查。"
+   },
+   "sumber": [
+    {
+     "nama": "RRI: potensi biogas dari POME (keterangan BRIN dan PASPI)",
+     "url": "https://rri.co.id/en/technology/2661068/indonesia-has-potential-to-use-pome-as-clean-energy-source",
+     "tanggal": "2026-08-18"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Kolam terbuka melepas metana",
+    "en": "Open ponds release methane",
+    "zh": "敞口塘排放甲烷"
+   },
+   "isi": {
+    "id": "Metana dari kolam limbah adalah gas rumah kaca yang jauh lebih kuat daripada CO2. Satu perusahaan sawit di Kalimantan Tengah melaporkan emisi limbahnya turun tajam setelah memasang instalasi biogas 2 MW. Angka tonase yang diberitakan tidak kami pakai, karena jauh lebih besar daripada yang bisa dijelaskan oleh gas pembangkit sekecil itu menurut hitungan kasar kami.",
+    "en": "Methane from effluent ponds is a far stronger greenhouse gas than CO2. One palm company in Central Kalimantan reports that emissions from its effluent fell sharply after it installed a 2 MW biogas plant. We do not use the reported tonnage, because by our rough estimate it is far more than the gas of a plant that small can explain.",
+    "zh": "废水塘排出的甲烷是远强于二氧化碳的温室气体。中加里曼丹一家棕榈企业称，建成2兆瓦沼气装置后废水排放大幅下降。报道中的减排吨数本文不采用，因为按我们的粗略估算，它远超这样小的电厂用气量所能解释的范围。"
+   },
+   "sumber": [
+    {
+     "nama": "Kompas Lestari: biogas limbah cair sawit TAPG di Kalimantan Tengah",
+     "url": "https://lestari.kompas.com/read/2025/12/12/113500286/tekan-emisi-anak-usaha-tapg-olah-limbah-cair-sawit-jadi-listrik-dan-pupuk",
+     "tanggal": "2025-12-12"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Di rumah peternak, biogas menggantikan LPG",
+    "en": "On livestock farms biogas replaces LPG",
+    "zh": "养殖户用沼气替代液化气"
+   },
+   "isi": {
+    "id": "Kajian rumah tangga peternak sapi perah di Jawa Timur menemukan pemakaian LPG turun 6 sampai 7 kg per bulan pada pemilik digester. Waktu mencari kayu pada pengguna baru turun sekitar 4 jam per minggu. Kayu bakar masih dipakai sebagian rumah.",
+    "en": "A study of dairy farm households in East Java found that digester owners used 6 to 7 kg less LPG a month. New users spent about 4 hours less a week gathering wood. Some homes still burn firewood.",
+    "zh": "对东爪哇奶牛养殖户的研究发现，拥有沼气池的家庭每月少用6至7公斤液化气。新用户每周拾柴时间约减少4小时。部分家庭仍在烧柴。"
+   },
+   "sumber": [
+    {
+     "nama": "Bedi dkk., Energy Economics 68: dampak biogas rumah di Jawa Timur",
+     "url": "https://repub.eur.nl/pub/104217/Bedi-EE-68-Oct-2017-The-impact.pdf",
+     "tanggal": "2017-10"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Kolam tertutup membran",
+    "en": "Covered lagoon",
+    "zh": "覆膜厌氧塘"
+   },
+   "isi": {
+    "id": "Kolam limbah ditutup membran kedap gas. Cara ini dipakai untuk limbah yang hampir seluruhnya cair seperti limbah pabrik sawit. Penilaian kami, belum diuji dengan data biaya: perlu lahan lebih luas daripada tangki dan lumpurnya harus dikuras.",
+    "en": "The effluent pond is sealed with a gas tight membrane. It is used for mostly liquid waste such as palm mill effluent. Our own assessment, not tested against cost data: it needs more land than a tank and the sludge must be removed.",
+    "zh": "用气密膜覆盖废水塘，适用于棕榈油废水等以液体为主的原料。以下是本文判断，尚未用成本数据验证：占地大于罐式反应器，且需清淤。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Pabrik sawit dengan lahan kolam tersedia",
+    "en": "Palm mills with pond land available",
+    "zh": "有塘地的棕榈油厂"
+   },
+   "sumber": [
+    {
+     "nama": "Technology Data for the Indonesian Power Sector 2024",
+     "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf",
+     "tanggal": "2024-03"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Reaktor tangki berpengaduk",
+    "en": "Stirred tank digester",
+    "zh": "搅拌式厌氧反应器"
+   },
+   "isi": {
+    "id": "Limbah diurai dalam tangki berpengaduk; pengaduk menjaga bahan berpadatan lebih tinggi (12% ke atas) tetap tercampur. Dugaan kami, belum ada angkanya: biayanya lebih tinggi daripada kolam tertutup dan butuh pemantauan suhu, keasaman, dan beban umpan tiap hari.",
+    "en": "Waste is digested in tanks whose stirrers keep higher solids material (12% and above) mixed. Our assumption, with no figures yet: it costs more than a covered lagoon and needs daily checks of temperature, acidity and loading.",
+    "zh": "原料在带搅拌的罐内发酵，搅拌器使固含量较高（12%及以上）的物料保持混合。以下为本文推测，暂无数据：造价高于覆膜塘，且需每天监测温度、酸度和进料负荷。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Bahan berpadatan tinggi",
+    "en": "Feedstock with higher solids",
+    "zh": "固含量较高的原料"
+   },
+   "sumber": [
+    {
+     "nama": "Technology Data for the Indonesian Power Sector 2024",
+     "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf",
+     "tanggal": "2024-03"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Kubah tetap untuk peternak",
+    "en": "Fixed dome for farm households",
+    "zh": "农户固定拱顶沼气池"
+   },
+   "isi": {
+    "id": "Digester kecil dari bata atau serat kaca menerima kotoran beberapa ekor sapi dan mengalirkan gas ke kompor. Sampai 2021 program Biogas Rumah membangun 25.157 unit dari total 47.998 unit yang tercatat di Indonesia.",
+    "en": "A small brick or fibreglass digester takes manure from a few cattle and pipes gas to a stove. By 2021 the household biogas programme had built 25,157 of the 47,998 units recorded in Indonesia.",
+    "zh": "砖砌或玻璃钢小型沼气池接纳几头牛的粪便，沼气通往灶具。截至2021年，家用沼气项目建成25,157座，全国记录总数为47,998座。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Peternak dengan air cukup dan sapi dikandangkan",
+    "en": "Farmers with enough water and penned cattle",
+    "zh": "水源充足、圈养牛的农户"
+   },
+   "sumber": [
+    {
+     "nama": "Kementerian ESDM: satu dekade program Biogas Rumah",
+     "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/satu-dekade-program-biru-25157-biodigester-terbangun-1",
+     "tanggal": "2021-03-23"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pemurnian menjadi biometana",
+    "en": "Upgrading to biomethane",
+    "zh": "提纯为生物甲烷"
+   },
+   "isi": {
+    "id": "CO2 dan H2S dipisahkan sehingga gas bisa dipadatkan untuk kendaraan atau industri. Penilaian kami: layak bila ada pembeli dekat dengan kontrak panjang. Data jumlah pabrik yang sudah melakukannya di Indonesia belum kami temukan.",
+    "en": "CO2 and H2S are removed so the gas can be compressed for vehicles or industry. Our assessment: it pays where a nearby buyer signs a long contract. We found no count of Indonesian plants already doing it.",
+    "zh": "脱除二氧化碳和硫化氢后，沼气可压缩供车辆或工业使用。本文判断：有邻近买家并签长约时才划算。尚未找到印尼已实施工厂数量的数据。"
+   },
+   "matang": "demonstrasi",
+   "cocok": {
+    "id": "Pabrik dengan kelebihan gas dan pembeli dekat",
+    "en": "Mills with surplus gas and a close buyer",
+    "zh": "有富余沼气且附近有买家的工厂"
+   },
+   "sumber": [
+    {
+     "nama": "RRI: potensi biogas dari POME (keterangan BRIN dan PASPI)",
+     "url": "https://rri.co.id/en/technology/2661068/indonesia-has-potential-to-use-pome-as-clean-energy-source",
+     "tanggal": "2026-08-18"
+    }
+   ]
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Berapa metana yang benar-benar tertangkap per pabrik?",
+    "en": "How much methane does each mill actually capture?",
+    "zh": "各厂实际捕集多少甲烷？"
+   },
+   "isi": {
+    "id": "Hasil gas menentukan ukuran mesin dan pendapatan. Ukur debit limbah, COD masuk dan keluar, serta debit gas selama setahun penuh termasuk musim buah rendah, lalu cek kebocoran membran.",
+    "en": "Gas yield sets engine size and income. Meter effluent flow, COD in and out and gas flow for a full year including the low crop season, then check the cover for leaks.",
+    "zh": "产气量决定机组规模和收入。连续一年计量废水量、进出水COD和沼气量（含低产季），并检查膜的泄漏。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bagaimana limbah di bawah 500 kW bisa layak?",
+    "en": "How can effluent projects under 500 kW pay off?",
+    "zh": "500千瓦以下项目如何可行？"
+   },
+   "isi": {
+    "id": "Pabrik kecil menanggung biaya tetap yang relatif besar. Bandingkan pembangkit bersama beberapa pabrik, pemakaian panas langsung, dan digester seragam rakitan pabrik terhadap rancangan khusus.",
+    "en": "Small mills carry proportionally high fixed costs. Compare shared plants, direct heat use and standard factory built digesters against bespoke designs.",
+    "zh": "小型油厂固定成本占比高。应比较多厂共建、直接用热和标准化装置与定制设计。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Mengapa sebagian digester rumah berhenti dipakai?",
+    "en": "Why do some household digesters fall out of use?",
+    "zh": "部分户用沼气池为何停用？"
+   },
+   "isi": {
+    "id": "Studi di Yogyakarta menyimpulkan kurang dari setengah digester program beroperasi efektif, dengan faktor manusia paling menentukan. Uji pendampingan setahun dan iuran perawatan bersama pada kelompok pembanding.",
+    "en": "A Yogyakarta study found fewer than half of programme digesters working effectively, with human factors the main cause. Test a year of coaching and a shared maintenance fee against a comparison group.",
+    "zh": "日惹的研究发现项目沼气池有效运行者不足一半，主因是人为因素。可设对照组试验一年跟踪指导和合作维护费。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Penjualan listrik ke PLN mengikuti harga patokan",
+    "en": "Sales to PLN follow the ceiling price",
+    "zh": "向PLN售电按指导价"
+   },
+   "isi": {
+    "id": "Perpres 112/2022 mengatur pembelian listrik bioenergi oleh PLN dengan harga patokan tertinggi menurut kapasitas dan lokasi. Pabrik yang ingin menjual kelebihan listrik perlu titik sambung dan studi jaringan lebih dulu.",
+    "en": "Perpres 112/2022 governs PLN purchases of bioenergy power, with ceiling prices by capacity and location. A mill that wants to sell surplus needs a connection point and a grid study first.",
+    "zh": "第112/2022号总统条例规定PLN收购生物质能电力，按容量和地区设最高指导价。油厂若要出售余电，需先落实并网点和电网研究。"
+   },
+   "href": "/lelang",
+   "sumber": [
+    {
+     "nama": "JDIH BPK: Perpres 112/2022 percepatan energi terbarukan untuk listrik",
+     "url": "https://peraturan.bpk.go.id/Details/225308/perpres-no-112-tahun-2022",
+     "tanggal": "2022-09-13"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Klaim pengurangan metana di pasar karbon",
+    "en": "Claiming methane cuts in carbon markets",
+    "zh": "在碳市场申报甲烷减排"
+   },
+   "isi": {
+    "id": "Penangkapan metana bisa didaftarkan sebagai pengurangan emisi bila ada data awal, pengukuran, dan verifikasi. Siapkan alat ukur gas sejak hari pertama supaya datanya bisa dipakai.",
+    "en": "Methane capture can be registered as an emission reduction if there is a baseline, metering and verification. Fit gas meters from day one so the data can be used.",
+    "zh": "有基准数据、计量和核查时，甲烷捕集可登记为减排量。应从第一天安装气体流量计。"
+   },
+   "href": "/karbon",
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Menggantikan genset di pabrik dan kebun",
+    "en": "Replacing diesel sets at mills and estates",
+    "zh": "替代工厂与种植园柴油机"
+   },
+   "isi": {
+    "id": "Listrik biogas bisa memasok unit inti sawit, perumahan karyawan, atau kantor kebun. Contoh di Kalimantan Tengah memakai sekitar 1,6 MW dari kapasitas 2 MW, sebagian besar untuk pengolahan inti sawit.",
+    "en": "Biogas power can supply a kernel crushing plant, staff housing or estate offices. The Central Kalimantan example uses about 1.6 MW of its 2 MW, mostly for kernel crushing.",
+    "zh": "沼气电力可供棕榈仁加工厂、员工住房或办公区。中加里曼丹的实例在2兆瓦装机中使用约1.6兆瓦，多用于棕榈仁加工。"
+   },
+   "href": "/bioenergi",
+   "sumber": [
+    {
+     "nama": "Kompas Lestari: biogas limbah cair sawit TAPG di Kalimantan Tengah",
+     "url": "https://lestari.kompas.com/read/2025/12/12/113500286/tekan-emisi-anak-usaha-tapg-olah-limbah-cair-sawit-jadi-listrik-dan-pupuk",
+     "tanggal": "2025-12-12"
+    }
+   ]
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Pemilik pabrik sawit",
+    "en": "Mill owners",
+    "zh": "油厂业主"
+   },
+   "bayar": {
+    "id": "Modal awal, perawatan, dan risiko gas lebih rendah dari rancangan.",
+    "en": "Capital, upkeep and the risk of less gas than designed.",
+    "zh": "投资、维护及产气不足风险。"
+   },
+   "dapat": {
+    "id": "Listrik sendiri, emisi turun, limbah lebih terkendali.",
+    "en": "Own power, lower emissions, better effluent control.",
+    "zh": "自发电、减排、废水更可控。"
+   },
+   "jaga": {
+    "id": "Uji debit dan COD setahun sebelum menentukan ukuran.",
+    "en": "Measure flow and COD for a year before sizing.",
+    "zh": "定规模前实测一年流量和COD。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operator dan pekerja",
+    "en": "Operators and workers",
+    "zh": "操作员与工人"
+   },
+   "bayar": {
+    "id": "Risiko gas beracun, kebakaran, dan ruang terbatas.",
+    "en": "Toxic gas, fire and confined space hazards.",
+    "zh": "有毒气体、火灾和受限空间风险。"
+   },
+   "dapat": {
+    "id": "Pekerjaan terampil dan pelatihan.",
+    "en": "Skilled jobs and training.",
+    "zh": "技术岗位与培训。"
+   },
+   "jaga": {
+    "id": "Detektor gas, izin kerja, dan petugas bersertifikat untuk bejana dan listrik.",
+    "en": "Gas detectors, work permits and certified staff for vessels and electrics.",
+    "zh": "配气体检测仪、作业许可，压力和电气作业由持证人员完成。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Warga sekitar pabrik",
+    "en": "Neighbours of the mill",
+    "zh": "周边居民"
+   },
+   "bayar": {
+    "id": "Bau, kebisingan mesin, atau kebocoran bila dirawat buruk.",
+    "en": "Odour, engine noise or leaks if poorly maintained.",
+    "zh": "维护不善时的异味、噪声和泄漏。"
+   },
+   "dapat": {
+    "id": "Bau kolam berkurang dan air lebih terjaga.",
+    "en": "Less pond odour and better protected water.",
+    "zh": "塘臭减轻、水体更受保护。"
+   },
+   "jaga": {
+    "id": "Saluran aduan dan hasil uji air diumumkan berkala.",
+    "en": "A complaint channel and published water tests.",
+    "zh": "设投诉渠道并定期公布水质。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Peternak kecil",
+    "en": "Smallholder livestock farmers",
+    "zh": "小养殖户"
+   },
+   "bayar": {
+    "id": "Cicilan digester dan kerja harian mengisi kotoran.",
+    "en": "Instalments and daily feeding work.",
+    "zh": "分期付款和每日加料劳动。"
+   },
+   "dapat": {
+    "id": "Belanja LPG turun dan ampas untuk pupuk.",
+    "en": "Lower LPG spending and slurry fertiliser.",
+    "zh": "液化气支出减少，沼渣可作肥料。"
+   },
+   "jaga": {
+    "id": "Seleksi pengguna yang cukup ternak dan air, dengan tukang servis di desa.",
+    "en": "Select users with enough animals and water, with a local technician.",
+    "zh": "选择牲畜和水量充足的用户，并在村里配维修工。"
+   }
+  },
+  {
+   "judul": {
+    "id": "PLN dan pemerintah daerah",
+    "en": "PLN and local government",
+    "zh": "PLN与地方政府"
+   },
+   "bayar": {
+    "id": "Biaya sambungan, pengawasan, dan penyuluhan.",
+    "en": "Connection, inspection and extension costs.",
+    "zh": "并网、监管和推广成本。"
+   },
+   "dapat": {
+    "id": "Tambahan listrik setempat dan emisi daerah turun.",
+    "en": "Local supply and lower regional emissions.",
+    "zh": "本地电力增加、区域减排。"
+   },
+   "jaga": {
+    "id": "Aturan sambungan dan pengawasan baku mutu diterapkan sama untuk semua pabrik.",
+    "en": "Apply connection and effluent rules equally to all mills.",
+    "zh": "对所有油厂一视同仁地执行并网和排放规定。"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Bangun dan kelola oleh pengembang",
+    "en": "Developer build and operate",
+    "zh": "开发商建设运营"
+   },
+   "isi": {
+    "id": "Pengembang membiayai dan mengoperasikan instalasi, pabrik memasok limbah dan lahan, lalu listrik atau gas dibeli dengan harga yang disepakati. Cocok bila pabrik tidak ingin menambah utang.",
+    "en": "A developer finances and runs the plant, the mill supplies effluent and land, and buys the power or gas at an agreed price. It suits mills that do not want more debt.",
+    "zh": "开发商出资运营，油厂提供废水和土地，并按约定价购电或购气。适合不愿增加负债的油厂。"
+   },
+   "peran": {
+    "id": "Pengembang: modal dan operasi. Pabrik: pasokan, lahan, pembelian.",
+    "en": "Developer: capital and operation. Mill: feed, land, offtake.",
+    "zh": "开发商出资运营；油厂供料、供地、购能。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Koperasi susu dan peternak",
+    "en": "Dairy cooperative and farmers",
+    "zh": "奶业合作社与农户"
+   },
+   "isi": {
+    "id": "Koperasi memberi pinjaman tanpa bunga untuk digester, menagihnya lewat potongan pembayaran susu, dan menugaskan pengawas biogas. Program Biogas Rumah di Jawa Timur berjalan lewat koperasi susu seperti ini.",
+    "en": "The cooperative lends at zero interest for the digester, recovers it from milk payments and assigns a biogas supervisor. The household programme in East Java worked through dairy cooperatives like this.",
+    "zh": "合作社提供无息贷款建沼气池，从奶款中扣还，并指派沼气监督员。东爪哇的家用沼气项目即通过这类奶业合作社实施。"
+   },
+   "peran": {
+    "id": "Koperasi: kredit dan pendampingan. Peternak: kotoran dan perawatan. Program: subsidi awal.",
+    "en": "Cooperative: credit and support. Farmer: manure and care. Programme: initial subsidy.",
+    "zh": "合作社管信贷与跟踪，农户供粪并养护，项目给启动补贴。"
+   },
+   "sumber": [
+    {
+     "nama": "Bedi dkk., Energy Economics 68: dampak biogas rumah di Jawa Timur",
+     "url": "https://repub.eur.nl/pub/104217/Bedi-EE-68-Oct-2017-The-impact.pdf",
+     "tanggal": "2017-10"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Kemitraan kampus dan pabrik untuk data gas",
+    "en": "University and mill partnership for gas data",
+    "zh": "校企合作采集产气数据"
+   },
+   "isi": {
+    "id": "Kampus membantu mengukur hasil gas dan kebocoran, pabrik membuka data operasi. Hasilnya dipakai untuk pabrik berikutnya.",
+    "en": "A university helps measure yield and leaks and the mill opens its operating data for the next project.",
+    "zh": "高校协助测量产气与泄漏，油厂开放运行数据供后续项目参考。"
+   },
+   "peran": {
+    "id": "Kampus: ukur dan analisis. Pabrik: akses data.",
+    "en": "University: metering and analysis. Mill: data access.",
+    "zh": "高校负责测量分析，油厂开放数据。"
+   },
+   "sumber": []
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Ukur limbah",
+    "en": "Measure the effluent",
+    "zh": "实测废水"
+   },
+   "isi": {
+    "id": "Catat debit, COD, suhu, dan pola musim buah.",
+    "en": "Log flow, COD, temperature and seasonal pattern.",
+    "zh": "记录流量、COD、温度和季节变化。"
+   },
+   "syarat": {
+    "id": "Data 12 bulan lengkap.",
+    "en": "Twelve months of complete data.",
+    "zh": "取得完整12个月数据。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Rancang dan izin",
+    "en": "Design and permits",
+    "zh": "设计与许可"
+   },
+   "isi": {
+    "id": "Pilih jenis digester, pemakaian gas, pengolahan lumpur, dan penanganan H2S.",
+    "en": "Choose digester type, gas use, sludge handling and H2S treatment.",
+    "zh": "确定反应器类型、沼气用途、污泥和硫化氢处理。"
+   },
+   "syarat": {
+    "id": "Persetujuan lingkungan dan pembiayaan terkunci.",
+    "en": "Environmental approval and finance secured.",
+    "zh": "获得环评批准和融资。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bangun dan uji coba",
+    "en": "Build and commission",
+    "zh": "建设与调试"
+   },
+   "isi": {
+    "id": "Uji kekedapan membran, flare, dan pengaman sebelum mesin dibebani.",
+    "en": "Test cover tightness, flare and safety devices before loading the engine.",
+    "zh": "带载前测试膜气密性、火炬和安全装置。"
+   },
+   "syarat": {
+    "id": "Uji laik lulus oleh tenaga bersertifikat.",
+    "en": "Certified acceptance test passed.",
+    "zh": "通过持证人员验收。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operasi dan perluasan",
+    "en": "Operate and expand",
+    "zh": "运行与扩展"
+   },
+   "isi": {
+    "id": "Laporkan gas, listrik, dan air keluaran tiap bulan; tambah mesin bila gas berlebih.",
+    "en": "Report gas, power and discharge monthly; add engines if gas is surplus.",
+    "zh": "按月报告气量、电量和出水；有余气再增机组。"
+   },
+   "syarat": {
+    "id": "Produksi setahun mendekati rancangan.",
+    "en": "A year of output close to design.",
+    "zh": "一年产量接近设计值。"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Gas beracun dan ledakan",
+    "en": "Toxic gas and explosion",
+    "zh": "有毒气体与爆炸"
+   },
+   "isi": {
+    "id": "H2S pada kadar tinggi bisa membunuh cepat, dan hidung tidak lagi mendeteksi baunya. Pasang detektor, saring H2S, sediakan flare, dan batasi pekerjaan bejana serta ruang terbatas pada orang bersertifikat.",
+    "en": "At high levels H2S can kill quickly, and the nose no longer detects it. Fit detectors, scrub H2S, provide a flare and keep vessel and confined space work to certified people.",
+    "zh": "高浓度硫化氢可迅速致命，且嗅觉会失灵。应装检测仪、脱硫、设火炬，容器和受限空间作业只限持证人员。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Gas lebih sedikit dari rancangan",
+    "en": "Less gas than designed",
+    "zh": "产气低于设计"
+   },
+   "isi": {
+    "id": "Rancang dari data ukur, bukan angka buku, dan pakai skenario pasokan buah rendah dalam kelayakan.",
+    "en": "Design from measured data rather than handbook figures and include a low crop case.",
+    "zh": "按实测数据设计，可行性分析纳入低产情景。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Digester kecil terbengkalai",
+    "en": "Small digesters abandoned",
+    "zh": "小型沼气池闲置"
+   },
+   "isi": {
+    "id": "Pilih pengguna yang punya ternak dan air cukup, latih, dan sediakan servis dengan suku cadang di desa.",
+    "en": "Select users with enough animals and water, train them and keep service and parts in the village.",
+    "zh": "选择条件具备的用户并培训，村里备维修和配件。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Air keluaran masih mencemari",
+    "en": "Discharge still polluting",
+    "zh": "出水仍污染"
+   },
+   "isi": {
+    "id": "Digester bukan pengolahan akhir. Sediakan kolam lanjutan dan uji BOD serta COD sesuai izin.",
+    "en": "Digestion is not final treatment. Keep polishing ponds and test BOD and COD to the permit.",
+    "zh": "厌氧发酵并非最终处理，需保留后续塘并按许可检测BOD和COD。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Metana tertangkap",
+    "en": "Methane captured",
+    "zh": "捕集甲烷量"
+   },
+   "satuan": {
+    "id": "m3 per hari",
+    "en": "m3 per day",
+    "zh": "立方米/日"
+   },
+   "cara": {
+    "id": "Meter gas dan analisis kadar metana, dicatat harian.",
+    "en": "Gas meter and methane analyser, logged daily.",
+    "zh": "流量计和甲烷分析仪，逐日记录。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Listrik atau LPG yang digantikan",
+    "en": "Power or LPG displaced",
+    "zh": "替代电量或液化气"
+   },
+   "satuan": {
+    "id": "kWh atau kg per bulan",
+    "en": "kWh or kg per month",
+    "zh": "千瓦时或公斤/月"
+   },
+   "cara": {
+    "id": "kWh meter atau catatan pembelian, bulanan.",
+    "en": "Energy meter or purchase records, monthly.",
+    "zh": "电表或采购记录，每月统计。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Jam mesin beroperasi",
+    "en": "Engine operating hours",
+    "zh": "机组运行小时"
+   },
+   "satuan": {
+    "id": "jam per bulan",
+    "en": "hours per month",
+    "zh": "小时/月"
+   },
+   "cara": {
+    "id": "Catatan mesin dan alasan henti.",
+    "en": "Engine log and stoppage causes.",
+    "zh": "机组日志及停机原因。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Mutu air keluaran",
+    "en": "Discharge quality",
+    "zh": "出水水质"
+   },
+   "satuan": {
+    "id": "mg COD per liter",
+    "en": "mg COD per litre",
+    "zh": "毫克COD/升"
+   },
+   "cara": {
+    "id": "Uji laboratorium sesuai jadwal izin.",
+    "en": "Laboratory tests on the permit schedule.",
+    "zh": "按许可周期送检。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Unit yang masih dipakai",
+    "en": "Units still in use",
+    "zh": "仍在使用的沼气池"
+   },
+   "satuan": {
+    "id": "persen unit",
+    "en": "percent of units",
+    "zh": "座数百分比"
+   },
+   "cara": {
+    "id": "Kunjungan sampel tiap enam bulan untuk program peternak.",
+    "en": "Sample visits every six months for farm programmes.",
+    "zh": "农户项目每半年抽查一次。"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 0,
+  "bbm": 0,
+  "usaha": 0,
+  "kerja": 8,
+  "waktu": 0,
+  "sakit": 0,
+  "emisi": 7512,
+  "sampah": 0,
+  "lahan": 0,
+  "capex": 63605098649,
+  "opex": 2870796657,
+  "ganti": 0,
+  "ganti_tahun": 0,
+  "umur": 25
+ },
+ "sroi_ket": {
+  "id": "Semua contoh: pabrik sawit 45 ton tandan per jam di Riau. Biaya dan 7.512 tCO2 per tahun dari alat hitung biogas; emisi itu hanya listrik jaringan yang digantikan, metana kolam yang dicegah belum dihitung. Delapan pekerja adalah hipotesis. Penerima rumah, bahan bakar, usaha, dan sampah diisi nol karena belum ada datanya.",
+  "en": "All illustrative: a 45 t/h palm mill in Riau. Costs and 7,512 tCO2 a year come from the biogas calculator; that covers only displaced grid power, not the pond methane avoided. Eight workers is an assumption. Households, fuel, businesses and waste are zero for lack of data.",
+  "zh": "均为示例：廖内省每小时45吨的棕榈油厂。成本及每年7,512吨二氧化碳来自沼气计算工具，仅计替代的电网电量，未计避免的塘甲烷。8名工人为假设。受益户、燃料、企业和垃圾因缺数据记为零。"
+ }
+}

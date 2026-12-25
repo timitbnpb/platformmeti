@@ -46,6 +46,7 @@ Aturan layar: ringkasan hasil selalu terlihat di samping (di ponsel: di bawah la
 | 18 | hidrogen | Hidrogen hijau | elektroliser, jam pakai, harga listrik, air, LCOH, dibanding hidrogen gas bumi |
 | 19 | pendanaan | Banding skema pendanaan | tunai, pinjaman bank, pinjaman lunak, sewa, PPA, hibah, obligasi hijau untuk proyek yang sama |
 | 20 | karbon | Karbon dan sertifikat energi | faktor emisi grid, ton CO2 dihindari, nilai kredit karbon dan REC, biaya verifikasi, batas layak |
+| 21 | sroi | Nilai sosial proyek (SROI) | jumlah dampak, harga pengganti, potongan (tetap terjadi, pindah, andil pihak lain, memudar), nilai kini, rasio, siapa penerimanya |
 
 ## Kontrak kode
 
@@ -106,7 +107,7 @@ Bagikan tautan (isian di alamat, tanpa data pribadi), cetak atau PDF lewat gaya 
 
 ## Selesai berarti
 
-- 20 alat terbuka dan menghasilkan angka dari nilai awal tanpa isian pengguna.
+- 21 alat terbuka dan menghasilkan angka dari nilai awal tanpa isian pengguna.
 - Tiap rumus punya kasus acuan; pemeriksa lain menghitung ulang tanpa melihat kodenya.
 - Tidak ada `NaN`, `Infinity`, atau angka tanpa satuan untuk masukan acak di dalam rentang (uji 200 masukan per alat).
 - 375 px, tema gelap, dan bahasa Inggris rapi. Klik dan ketik tidak membekukan layar: hitung ulang lewat `nanti()` dan debounce.

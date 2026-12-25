@@ -48,6 +48,6 @@ test('data nyata: potret terbit sama dengan hasil bangun dari masukan di repo', 
   const j = (f) => JSON.parse(fs.readFileSync(new URL('../public/data/' + f, import.meta.url), 'utf8'));
   const terbit = j('proyek_macet.json');
   assert.ok(terbit.meta.jumlah > 0 && terbit.baris.length === terbit.meta.jumlah, 'penjaga hijau-kosong');
-  const ulang = bangun({ proyek: j('proyek.json'), peristiwa: j('proyek_peristiwa.json'), risiko: j('risiko_proyek.json'), sebelumnya: terbit });
+  const ulang = bangun({ proyek: j('proyek.json'), terpadu: j('proyek_terpadu.json'), peristiwa: j('proyek_peristiwa.json'), risiko: j('risiko_proyek.json'), sebelumnya: terbit });
   assert.deepEqual(ulang, terbit, 'potret basi: jalankan node scripts/pipa/proyek_macet.mjs');
 });

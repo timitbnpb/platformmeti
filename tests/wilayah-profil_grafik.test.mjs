@@ -69,11 +69,11 @@ test("kelas MW: hanya MW dan minimal 10 proyek setekno", () => {
   assert.equal(M.pasanganProyek(b, "tak-ada"), null);
 });
 
-test("komitmen proyek: 48 butir di 43 proyek, tanpa baris ganda dengan pembiayaan luar", () => {
+test("komitmen proyek: 47 butir di 42 proyek, tanpa baris ganda dengan pembiayaan luar", () => {
   const d = data("pendanaan").pendanaan, L = data("global/pembiayaan_luar"), by = new Map(L.baris.map((x) => [x.id, x]));
   const ids = [...new Set(d.filter((x) => x.proyek_id).map((x) => x.proyek_id))];
-  assert.equal(ids.length, 43);
-  assert.equal(jumlah(ids.map((i) => M.komitmenProyek(d, i, (L.per_proyek[i] || []).map((x) => by.get(x))).length)), 48);
+  assert.equal(ids.length, 42); // PLTU Suralaya (wb_P003835) dikeluarkan dari pendanaan
+  assert.equal(jumlah(ids.map((i) => M.komitmenProyek(d, i, (L.per_proyek[i] || []).map((x) => by.get(x))).length)), 47);
   assert.deepEqual(M.komitmenProyek(d, undefined), []);
   const c = { proyek_id: "p", pemberi: "ADB", tahun: 2020, nilai_usd: 5e6, url: "https://a" };
   assert.equal(M.komitmenProyek([c], "p", [{ pemberi: "adb", tahun: 2020, nilai_usd_juta: 5 }]).length, 0);
@@ -90,7 +90,7 @@ test("muat profil organisasi: semua berkas diminta sebelum await pertama", () =>
 
 test("tahun per orang ditulis rentang; lebar segmen 100% tidak pernah melebihi 100", () => {
   const k = data("kelistrikan").baris;
-  assert.equal(M.rentangTahun(k, "penduduk_tahun"), "2023-2026");
+  assert.equal(M.rentangTahun(k, "penduduk_tahun"), "2025");
   assert.equal(M.rentangTahun(k, "kapasitas_tahun"), "2024");
   assert.equal(M.rentangTahun([{ t: null }, { t: "2025" }], "t"), "-");
   const lebar = (a) => jumlah(a.map((v) => Number(M.lantai2(v).toFixed(2))));

@@ -1,4 +1,4 @@
-/* Hitungan dan saringan murni (tanpa DOM) untuk /rantai-global: skenario bea AS atas modul surya (GM-08) dan pabrik baru di Indonesia (GM-09).
+/* Hitungan dan saringan murni (tanpa DOM) untuk /rantai-global: skenario bea AS atas modul dan sel surya (GM-08) dan pabrik baru di Indonesia (GM-09).
    Uji: tests/rg3_skenario.test.mjs. Bea = nilai ekspor tahun terakhir x jumlah tarif; tanpa elastisitas, bukan prakiraan. */
 
 export const HS_MODUL = "854143";
@@ -30,10 +30,12 @@ export function tarifUntukId(baris = []) {
   return hasil;
 }
 
-/** Nilai ekspor ke AS tahun terakhir yang berangka (USD), atau null. */
+/** Nilai ekspor modul dan sel ke AS pada tahun modul terakhir yang berangka (USD), atau null. */
 export function nilaiEkspor(dampak) {
   const d = (dampak?.ekspor_surya_ke_as || []).filter((x) => Number.isFinite(x.usd_as) && x.usd_as > 0).sort((a, b) => a.tahun - b.tahun).at(-1);
-  return d ? { tahun: d.tahun, usd: d.usd_as } : null;
+  if (!d) return null;
+  const sel = (dampak.ekspor_sel_ke_as || []).find((x) => x.tahun === d.tahun && x.usd_as > 0)?.usd_as ?? null;
+  return { tahun: d.tahun, usd: d.usd_as + (sel ?? 0), modul: d.usd_as, sel };
 }
 
 /** Empat tumpukan tarif. Skenario yang komponennya tidak ada di data tidak dibuat; tanpa nilai ekspor = []. */

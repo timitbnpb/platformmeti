@@ -8,7 +8,7 @@ import { tipHtml, tabel, batangSvg, kolomSvg, legendaHtml } from "/info_hijau.js
 export { t, ada, tanggal, ex, bukti, luar, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, cariSumber, tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan, tipHtml, tabel, batangSvg, kolomSvg, legendaHtml };
 
 export const B = {};
-const BERKAS = { tp: "transisi_pltu.json", pltu: "pltu.json", cap: "captive_power.json", pasar: "pasar_listrik.json", enb: "energi_baru.json", isu: "isu.json", jetp: "jetp_cipp.json", biaya: "global/pembiayaan_luar.json", bio: "bioenergi.json", reg: "regulasi.json", tk: "riset/tenaga_kerja.json", ruptl: "ruptl.json", org: "organisasi.json" };
+const BERKAS = { tp: "transisi_pltu.json", pltu: "pltu.json", cap: "captive_power.json", pasar: "pasar_listrik.json", enb: "energi_baru.json", isu: "isu.json", jetp: "jetp_cipp.json", biaya: "global/pembiayaan_luar.json", bio: "bioenergi.json", reg: "regulasi.json", tk: "riset/tenaga_kerja.json", ruptl: "ruptl.json", org: "organisasi_ringkas.json" };
 export async function muat() {
   await Promise.all(Object.entries(BERKAS).map(async ([k, f]) => { try { const r = await fetch("/data/" + f, { credentials: "same-origin" }); B[k] = r.ok ? await r.json() : null; } catch { B[k] = null; } }));
   R.orgAda = new Set((B.org?.baris || []).map((b) => b.id));

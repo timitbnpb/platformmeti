@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync, readdirSync } from "node:fs";
 import { SISIP } from "../public/inti/analisis_halaman.js";
+import { JALUR_ANALISIS } from "../public/inti/analisis_jalur.js";
 import { susun, daftar, BAHASA } from "../scripts/pipa/indeks_analisis.mjs";
 
 const id = new Set(readdirSync("public/data").filter((f) => /^ruang_analisis.*\.json$/.test(f)).flatMap((f) => JSON.parse(readFileSync(`public/data/${f}`)).baris.map((b) => b.id)));
@@ -20,4 +21,8 @@ test("indeks grafik segar dan id tidak kembar antarkatalog", () => {
 });
 test("daftar ringan per bahasa segar (yang dimuat /ruang-analisis)", () => {
   for (const b of BAHASA) assert.deepEqual(JSON.parse(readFileSync(`public/data/analisis_indeks_${b}.json`)), JSON.parse(JSON.stringify(daftar(b))), "jalankan node scripts/pipa/indeks_analisis.mjs");
+});
+
+test("daftar jalur di kepala situs sama dengan kunci SISIP", () => {
+  assert.deepEqual([...JALUR_ANALISIS].sort(), Object.keys(SISIP).sort());
 });

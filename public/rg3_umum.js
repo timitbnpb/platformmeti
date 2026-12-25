@@ -16,7 +16,7 @@ const BERKAS = {
   pabrik: "global/pabrik_dunia.json", tren: "global/teknologi_tren.json", bahan: "global/bahan_baku.json", neraca: "global/neraca_pasokan.json",
   perjanjian: "global/perjanjian_dagang.json", radar: "global/radar_rantai.json", esg: "global/esg_rantai.json", purnajual: "global/purnajual.json",
   simulasi: "global/simulasi_tkdn.json", psel: "psel.json", tkdnProduk: "tkdn_produk.json", dagang: "dagang_komponen.json", rantai: "rantai_pasok.json",
-  hargaKomp: "harga_komponen.json", org: "organisasi.json",
+  hargaKomp: "harga_komponen.json", org: "organisasi_ringkas.json",
 };
 /** Muat semua berkas paralel; gagal/tidak ada/bukan JSON = null (tidak melempar). */
 export async function muatSemua() {

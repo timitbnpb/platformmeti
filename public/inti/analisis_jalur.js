@@ -1,0 +1,2 @@
+/* Jalur yang punya analisis di kaki halaman (kunci SISIP di analisis_halaman.js, dijaga tests/analisis-halaman.test.mjs); halaman lain tidak mengunduh modulnya. */
+export const JALUR_ANALISIS = new Set("/surya /angin /hidro /panas-bumi /teknologi /wilayah /peta /sistem /proyek /investasi /karbon /target /insight /pasar /bioenergi /hidrogen /baterai-ev /jaringan /keandalan /lelang /regulasi /kebijakan /transisi-pltu /banding /rantai-global /industri /kawasan /akses-energi /pasar-listrik-hijau /kerja /gas /pemda /desa-energi /kinerja /transaksi /sampah-energi".split(" "));

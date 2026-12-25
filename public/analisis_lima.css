@@ -53,3 +53,6 @@
 .al-isi .jm-tabel button.al-nama{padding:0;border:0;background:none;color:var(--head);font:600 inherit;text-align:left;cursor:pointer;min-height:32px}
 .al-isi .jm-tabel tr.al-aktif>td{background:var(--soft-hijau)}
 @media (max-width:900px){.al-dua{grid-template-columns:minmax(0,1fr)}.al-kanan>section{flex:none;height:340px}}
+.al-graf.al-tinggi{flex:none;height:340px}
+.al-graf circle.al-titik{opacity:.75}
+.al-graf .al-acuan{stroke:var(--head);stroke-width:1.5;stroke-dasharray:6 4}

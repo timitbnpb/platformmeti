@@ -22,12 +22,13 @@ import "/inti/galat_gambar.js";
 import "/inti/sejajar.js";
 import "/inti/istilah.js";
 import "/inti/pantau.js";
+import { JALUR_ANALISIS } from "/inti/analisis_jalur.js";
 
 export const PITA_DRAF = false; // pemilik 7 Nov 2026: pita draf tidak ditampilkan
 const STAF = ["pengurus", "kurator", "admin", "super"];
 
 const PILIHAN_BAHASA = [["id", "Bahasa Indonesia"], ["zh", "中文"], ["en", "English"]]; // urutan persis: Indonesia, Mandarin, Inggris
-const benderaImg = (b) => `<img src="/img/bendera/${b === "zh" ? "cn" : b === "en" ? "gb" : "id"}.svg" alt="" width="24" height="24">`;
+const benderaImg = (b) => `<img src="/img/bendera/${b === "zh" ? "cn" : b === "en" ? "gb" : "id"}.svg" alt="" width="24" height="24" loading="lazy">`;
 
 const boleh = (hak, s) => hak === null || (hak === "masuk" && s.masuk) || (hak === "staf" && s.masuk && STAF.includes(s.peran)) || (hak === "admin" && s.masuk && ["admin", "super"].includes(s.peran));
 
@@ -36,12 +37,21 @@ const boleh = (hak, s) => hak === null || (hak === "masuk" && s.masuk) || (hak =
 const KUNCI_SAYA = "jm-saya", POKOK = ["masuk", "peran", "nama", "bahasa", "wajib_ganti", "perlu_totp"];
 const simpanSaya = (s) => { try { s?.masuk ? sessionStorage.setItem(KUNCI_SAYA, JSON.stringify(s)) : sessionStorage.removeItem(KUNCI_SAYA); } catch (e) {} };
 async function ambilSaya() {
-  const baru = api("/api/saya").then((s) => (simpanSaya(s), s), () => ({ masuk: false, galat: true }));
+  const baru = api("/api/saya").then((s) => (s.baca_saja || simpanSaya(s), s), () => ({ masuk: false, galat: true }));
   let lama = null;
   try { lama = JSON.parse(sessionStorage.getItem(KUNCI_SAYA)); } catch (e) {}
   if (!lama?.masuk || !document.getElementById("kepala")) return baru;
-  baru.then((s) => { if (!s.galat && POKOK.some((k) => s[k] !== lama[k])) location.reload(); });
+  baru.then((s) => { if (s.baca_saja) pitaBaca(); if (!s.galat && !s.baca_saja && POKOK.some((k) => s[k] !== lama[k])) location.reload(); });
   return lama;
+}
+
+/* Basis data sedang terganggu: situs tetap terbaca, isian dan data akun belum bisa dipakai (src/tahan.js). */
+function pitaBaca() {
+  if (document.getElementById("pitaBaca")) return;
+  const p = document.createElement("div");
+  p.id = "pitaBaca"; p.className = "jm-pita jm-pita-baca"; p.setAttribute("role", "status");
+  p.innerHTML = `${ikon("info", 18)}<span data-i18n="jm.baca_saja">${t("jm.baca_saja")}</span>`;
+  document.body.append(p);
 }
 
 const temaEfektif = () => document.documentElement.dataset.theme || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
@@ -281,6 +291,7 @@ export async function mulaiHalaman() {
   /* akun dan kamus diminta bersamaan; kamus kedua hanya bila bahasa akun berbeda dan belum ada pilihan di perangkat */
   const [saya] = await Promise.all([ambilSaya(), mulaiBahasa()]);
   if (pilihBahasa(saya.bahasa) !== bahasa()) await mulaiBahasa(saya.bahasa);
+  if (saya.baca_saja) pitaBaca();
   const kepala = document.getElementById("kepala");
   /* halaman akun (masuk, aktivasi, ganti sandi) dan tamu: tanpa menu dan kaki, fokus ke formulir */
   const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/(langganan.*|index\.html)?$/.test(location.pathname));
@@ -313,7 +324,8 @@ export async function mulaiHalaman() {
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); import("/inti/pengumuman.js").then((m) => m.pasangPengumuman()).catch(() => {}); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
   pasangPilih();
   if (saya.masuk) { catatHalaman(); pantauSesi(); }
-  if (saya.masuk) import("/inti/analisis_halaman.js").then((m) => m.pasangAnalisisHalaman(location.pathname.replace(/\/$/, ""))).catch(() => {});
+  const jalurIni = location.pathname.replace(/\/$/, "");
+  if (saya.masuk && JALUR_ANALISIS.has(jalurIni)) import("/inti/analisis_halaman.js").then((m) => m.pasangAnalisisHalaman(jalurIni)).catch(() => {});
   if (saya.masuk) import("/inti/angka_bicara.js").then((m) => m.pasangAngkaBicara()).catch(() => {}); // angka bicara dan risiko sektor, dimuat malas di kaki halaman
   ringkasOtomatis();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});

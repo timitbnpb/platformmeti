@@ -1,6 +1,7 @@
 // Tab Riset di /direktori: public/data/{riset,pusat_studi,aset_riset,topik_riset}.json
 //   node scripts/pipa/riset.mjs ambil [--segar]   (jaringan: OpenAlex works + institutions; robots dicek, jeda >= 2 dtk, UA METI, tanpa kunci/login)
 //   node scripts/pipa/riset.mjs verifikasi        (jaringan: situs seed aset dicek memuat kata kunci; hasil di cache)
+//   node scripts/pipa/riset.mjs rapikan           (tanpa jaringan: buang kembar, karya per pakar, negara pendana pada berkas terbit)
 //   node scripts/pipa/riset.mjs bangun [tgl]      (tanpa jaringan: cache + riset_ebt.json + organisasi + prodi_pelatihan + program_analisis -> 4 berkas)
 // Lisensi: OpenAlex CC0 (atribusi di tiap berkas). Garuda: metadata saja (atribusi Kemdiktisaintek). Surel/telepon penulis TIDAK diambil.
 import { ASAL } from '../mesin/asal.mjs';
@@ -147,6 +148,35 @@ export function gabungKarya(daftar) {
   }
   return [...m.values()].sort((a, b) => (b.sitasi ?? -1) - (a.sitasi ?? -1) || (b.tahun || 0) - (a.tahun || 0) || a.id.localeCompare(b.id));
 }
+// Kembar lintas sumber (OpenAlex dan Garuda): sama DOI (dan awal judul, karena ada DOI yang salah tempel), atau judul + tahun + penulis sama.
+const kunciJudul = (j) => String(j).toLowerCase().replace(/[^a-z0-9]/g, '');
+const kunciPenulis = (a) => (a || []).map((n) => (String(n).toLowerCase().replace(/^([^,]*),(.*)$/, '$2 $1').match(/[a-z]+/g) || []).sort().join(' ')).sort().join('|');
+export function buangKembar(daftar) {
+  const lebur = (a, b) => {
+    a.sektor = [...new Set([...a.sektor, ...b.sektor])].sort();
+    a.wilayah = [...new Set([...(a.wilayah || []), ...(b.wilayah || [])].map((w) => w.prov))].sort().map((prov) => ({ prov }));
+    a.pakar = [...new Set([...(a.pakar || []), ...(b.pakar || [])])];
+    for (const f of ['doi', 'kampus', 'jurnal', 'oa']) if (!a[f] && b[f]) a[f] = b[f];
+  };
+  const satukan = (rows, kunci) => {
+    const m = new Map(), out = [];
+    for (const k of rows) {
+      const key = kunci(k), a = key && (m.get(key) || []).find((x) => !x.doi || !k.doi || x.doi.toLowerCase() === k.doi.toLowerCase());
+      if (a) { lebur(a, k); continue; }
+      const c = { ...k }; out.push(c); if (key) m.set(key, [...(m.get(key) || []), c]);
+    }
+    return out;
+  };
+  const perDoi = satukan(daftar, (k) => k.doi && k.doi.toLowerCase() + '|' + kunciJudul(k.judul).slice(0, 40));
+  return satukan(perDoi, (k) => k.tahun && k.penulis?.length && kunciJudul(k.judul) + '|' + k.tahun + '|' + kunciPenulis(k.penulis));
+}
+// Karya tiap pakar di daftar ini: nama penulis DAN kampus karya harus sama, supaya homonim kampus lain tidak ikut.
+export function lampirKarya(pakar, riset) {
+  return pakar.map(({ karya_daftar, n_daftar, ...p }) => {
+    const h = riset.filter((k) => k.kampus && norma(k.kampus) === norma(p.kampus) && k.penulis.some((n) => norma(n) === norma(p.nama)));
+    return h.length ? { ...p, n_daftar: h.length, karya_daftar: h.slice(0, 3).map((k) => ({ judul: k.judul, tahun: k.tahun, url: k.sumber_url })) } : p;
+  });
+}
 export function periksaKarya(k) {
   const g = [];
   if (!k.id || !k.judul) g.push('tanpa id/judul');
@@ -162,7 +192,7 @@ function bangunRiset(tanggal) {
     if (fs.existsSync(f)) for (const w of baca(f)) { const x = karyaDariOA(w, k, r); if (x) semua.push(x); }
   }
   for (const a of r.ebt.artikel_jurnal) { const x = karyaDariGaruda(a, r); if (x) semua.push(x); }
-  const baris = gabungKarya(semua).map((k) => ({ ...k, tanggal_periksa: tanggal, tingkat_bukti: 'via-pihak-ketiga' }));
+  const baris = buangKembar(gabungKarya(semua)).map((k) => ({ ...k, tanggal_periksa: tanggal, tingkat_bukti: 'via-pihak-ketiga' }));
   const salah = baris.flatMap(periksaKarya); if (salah.length) throw new Error('riset tidak sah: ' + salah.slice(0, 5).join('; '));
   return baris;
 }
@@ -262,15 +292,17 @@ async function ambilHibah(segar) {
     fs.writeFileSync(f, JSON.stringify(j.group_by || [])); console.log('hibah', k, (j.group_by || []).length);
   }
 }
-export function bangunHibah(grupPerSektor, tanggal) {
+export function bangunHibah(grupPerSektor, tanggal, negara = bacaNegara()) {
   const m = new Map();
   for (const [sek, grup] of Object.entries(grupPerSektor)) for (const g of grup) {
     if (!g.key || !g.key_display_name || g.key === 'unknown') continue;
     const id = idPendek(g.key), x = m.get(id) || m.set(id, { id: 'oa-' + id, nama: tanpaTanda(g.key_display_name), total: 0, per_sektor: {}, sumber_url: 'https://openalex.org/' + id, tanggal_periksa: tanggal, tingkat_bukti: 'via-pihak-ketiga' }).get(id);
     x.per_sektor[sek] = g.count; x.total += g.count;
   }
-  return [...m.values()].filter((x) => x.total >= 3).map((x) => ({ ...x, sektor: Object.entries(x.per_sektor).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 3).map(([r]) => r) })).sort((a, b) => b.total - a.total || a.nama.localeCompare(b.nama)).slice(0, 300);
+  return [...m.values()].filter((x) => x.total >= 3).map((x) => ({ ...x, sektor: Object.entries(x.per_sektor).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, 3).map(([r]) => r), ...(negara[x.id] ? { negara: negara[x.id] } : {}) })).sort((a, b) => b.total - a.total || a.nama.localeCompare(b.nama)).slice(0, 300);
 }
+// negara pendana: country_code OpenAlex funders (data/riset/negara_pendana.json; EU = Komisi Eropa, tanpa kode negara)
+const bacaNegara = () => baca(path.join(ROOT, 'data/riset/negara_pendana.json')).negara;
 export function dataset(seed, verif, tanggal) {
   return seed.filter((s) => verif[s.web]?.ok).map(({ kata, ...s }) => ({ ...s, diperiksa: verif[s.web].tanggal || tanggal, tingkat_bukti: 'situs-sendiri', sumber_url: s.web }));
 }
@@ -286,11 +318,23 @@ function bangun(tanggal) {
   const topik = bangunTopik(baca(PUB('program_analisis.json')), riset, tanggal);
   const tulis = (f, d) => fs.writeFileSync(PUB(f), JSON.stringify(d) + '\n');
   const grup = {}; for (const k of Object.keys(RUMPUN)) { const f = path.join(MENTAH, 'hibah', k + '.json'); if (fs.existsSync(f)) grup[k] = baca(f); }
-  tulis('pakar_riset.json', bangunPakar(r.kampus, riset, r.orang, r.kampusProv, tanggal)); tulis('hibah_riset.json', bangunHibah(grup, tanggal));
+  tulis('pakar_riset.json', lampirKarya(bangunPakar(r.kampus, riset, r.orang, r.kampusProv, tanggal), riset)); tulis('hibah_riset.json', bangunHibah(grup, tanggal));
   tulis('dataset_riset.json', dataset(baca(path.join(ROOT, 'data/riset/seed_dataset.json')), verif, tanggal));
   for (const k of riset) if (!k.pakar?.length) delete k.pakar;   // kolom kosong tidak diunduh peramban
   tulis('riset.json', riset); tulis('pusat_studi.json', pusat); tulis('aset_riset.json', aset); tulis('topik_riset.json', topik);
   console.log(JSON.stringify(meta('ringkas', 0)), { riset: riset.length, pusat: pusat.length, aset: aset.length, topik: topik.kejadian.length });
+}
+
+// Terapkan perbaikan yang sama ke berkas terbit tanpa mentahan (data-panen tidak selalu ada).
+function rapikan() {
+  const tulis = (f, d) => fs.writeFileSync(PUB(f), JSON.stringify(d) + '\n');
+  const riset = buangKembar(baca(PUB('riset.json'))), topik = baca(PUB('topik_riset.json')), negara = bacaNegara();
+  const baru = new Map(bangunTopik(baca(PUB('program_analisis.json')), riset, topik.diperbarui).kejadian.map((k) => [k.id, k.riset]));
+  for (const k of topik.kejadian) k.riset = baru.get(k.id) || k.riset;
+  tulis('riset.json', riset); tulis('topik_riset.json', topik);
+  tulis('pakar_riset.json', lampirKarya(baca(PUB('pakar_riset.json')), riset));
+  tulis('hibah_riset.json', baca(PUB('hibah_riset.json')).map((x) => (negara[x.id] ? { ...x, negara: negara[x.id] } : x)));
+  console.log('rapikan: riset', riset.length);
 }
 
 export { KAPITAL };
@@ -299,5 +343,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   if (cmd === 'ambil') { await ambilKarya(segar); await ambilLembaga(segar); await ambilHibah(segar); }
   else if (cmd === 'verifikasi') await verifikasi();
   else if (cmd === 'bangun') bangun(tgl || '2026-11-08');
+  else if (cmd === 'rapikan') rapikan();
   else console.log('pakai: ambil | verifikasi | bangun [tgl]');
 }

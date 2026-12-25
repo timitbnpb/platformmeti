@@ -36,8 +36,8 @@ export const SUMBER = [
   { f: "dataset_riset", jenis: "Data riset", url: () => "/direktori?tampil=riset" },
   { f: "hibah_riset", jenis: "Data riset", url: () => "/direktori?tampil=riset" },
   // hanya poin yang sudah cocok dengan sumbernya; yang belum terverifikasi tidak boleh jadi bahan jawaban
-  ...["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok"].map((k) => ({ f: "pengetahuan/" + k, jenis: "Pengetahuan", url: (r) => `/pengetahuan#${k}-${r.id}`,
-    rows: (d) => d.butir.filter((b) => b.periksa !== "belum").map((b) => ({ id: b.k, judul: b.judul.id, isi: b.isi.id })) })),
+  ...["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok", "kebijakan-lanjut", "talenta-lanjut", "teknisi-lanjut", "desa-lanjut", "pemasok-lanjut"].map((k) => ({ f: "pengetahuan/" + k, jenis: "Pengetahuan", url: (r) => `/pengetahuan#${k.replace("-lanjut", "")}-${r.id}`,
+    rows: (d) => d.butir.filter((b) => b.periksa !== "belum").map((b) => ({ id: b.k, judul: b.judul.id, isi: [b.isi, ...(b.langkah ?? [])].map((x) => x.id).join(" ") })) })),
 ];
 
 // Kunci yang tak pernah masuk teks: kontak, identitas orang, koordinat, tautan, bukan-isi.

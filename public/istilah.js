@@ -9,6 +9,7 @@ import { cariHtml } from "/inti/komponen.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { hoverAktif, aturHover } from "/inti/istilah.js";
 import { muatData, tampilGalat, saatBahasa } from "/analisis.js";
+import { muatTeks, tt } from "/info_kerangka.js";
 
 const PER = 24;
 const IK_KAT = { teknis: "petir", satuan: "kalkulator", aturan: "palu", uang: "kartu", lembaga: "gedung", rencana: "kompas", metode: "metode" };
@@ -47,7 +48,7 @@ function kartu(x) {
 <header><span class="jm-is-ik jm-is-k-${x.kat}" title="${esc(t("is2.kat." + x.kat))}">${ikon(IK_KAT[x.kat], 20)}</span>
 <div class="jm-is-nama"><h3><a href="#${esc(x.id)}" data-is-ke="${esc(x.id)}">${esc(x.nama)}</a></h3>${x.panjang ? `<p class="jm-is-pjg">${esc(x.panjang)}</p>` : ""}</div>
 ${x.resmi ? `<span class="jm-pil jm-pil-ok">${esc(t("is2.resmi"))}</span>` : `<span class="jm-pil jm-is-pk jm-is-k-${x.kat}">${esc(t("is2.kat." + x.kat))}</span>`}</header>
-<p class="jm-is-arti">${esc(L(x.arti))}</p>
+${bahasaData() === "en" && x.resmi && x.arti?.en === x.arti?.id ? `<p class="jm-bantu">${esc(tt("atr.istilah.id_saja"))}</p><p class="jm-is-arti" lang="id">${esc(x.arti.id)}</p>` : `<p class="jm-is-arti">${esc(L(x.arti))}</p>`}
 <div class="jm-is-sums">${sumber}</div>
 ${terkait ? `<div class="jm-is-terkait"><span>${esc(t("is2.terkait"))}</span>${terkait}</div>` : ""}</article>`;
 }
@@ -109,7 +110,7 @@ function lompat(id, ubahHash = true) {
 
 async function mulai() {
   $("isIsi").innerHTML = hantuHtml(4);
-  try { S.d = siapkan(await muatData("istilah/indeks.json")); } catch (e) { return tampilGalat($("isIsi"), mulai); }
+  try { const [d] = await Promise.all([muatData("istilah/indeks.json"), muatTeks("aturan")]); S.d = siapkan(d); } catch (e) { return tampilGalat($("isIsi"), mulai); }
   const h = S.d.sumber_hitung, nResmi = S.d.istilah.filter((x) => x.resmi).length;
   const ubin = () => khUbin("isUbin", [{ ikon: "kamus", nilai: angka(S.d.jumlah), label: t("is2.u.istilah") }, (nResmi ? { ikon: "palu", nilai: angka(nResmi), label: t("is2.u.resmi") } : { ikon: "daftar", nilai: angka(S.d.kat.length), label: t("is2.u.kat") }), { ikon: "buku", nilai: angka(S.d.n_topik), label: t("is2.u.topik") }, { ikon: "tag", nilai: angka(h.umum), label: t("is2.u.singkatan") }]);
   ubin();

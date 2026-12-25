@@ -9,17 +9,17 @@ export const SITUS = [
     { k: "cari", hal: [["/cari", "cari", X], ["/tanya", "tanya", X], ["/baru", "bintang", X]] },
   ] },
   { k: "teknologi", ikon: "petir", sub: [
-    { k: "hub", hal: [["/teknologi", "jenis"], ["/penerapan", "pabrik"]] },
+    { k: "hub", hal: [["/teknologi", "jenis"], ["/penerapan", "mobil"]] },
     { k: "terbarukan", hal: [["/surya", "panel-surya"], ["/angin", "angin"], ["/hidro", "hidro"], ["/panas-bumi", "panas-bumi"], ["/bioenergi", "bioenergi"], ["/sampah-energi", "sampah-energi"], ["/energi-laut", "kapal"]] },
     { k: "baru", hal: [["/hidrogen", "hidrogen"], ["/nuklir", "nuklir"], ["/baterai-ev", "baterai"], ["/gas", "gas"], ["/transisi-pltu", "pltu"]] },
   ] },
   { k: "wilayah", ikon: "peta", sub: [
-    { k: "peta", hal: [["/peta", "globe"], ["/wilayah", "wilayah"], ["/atlas", "status"], ["/cek-lokasi", "sasaran"], ["/radar", "kompas"], ["/kawasan", "kawasan"], ["/pemda", "parlemen"], ["/potensi", "mahkota"]] },
+    { k: "peta", hal: [["/peta", "globe"], ["/wilayah", "wilayah"], ["/atlas", "status"], ["/cek-lokasi", "sasaran"], ["/radar", "kompas"], ["/kawasan", "kawasan"], ["/pemda", "parlemen"], ["/potensi", "piala"]] },
     { k: "sistem", hal: [["/sistem", "sistem-listrik"], ["/jaringan", "menara"], ["/keandalan", "denah"], ["/kinerja", "grafik"]] },
     { k: "akses", hal: [["/akses-energi", "colokan"], ["/desa-energi", "desa"], ["/air-energi", "air-energi"], ["/risiko", "peringatan"]] },
   ] },
   { k: "proyek", ikon: "proyek", sub: [
-    { k: "proyek", hal: [["/proyek", "beliung"], ["/lelang", "lelang"], ["/p", "proyek", X]] },
+    { k: "proyek", hal: [["/proyek", "beliung"], ["/lelang", "lelang"], ["/berkas-proyek", "kartu"], ["/p", "proyek", X]] },
     { k: "investasi", hal: [["/investasi", "koper"], ["/transaksi", "transaksi"], ["/karbon", "karbon"], ["/pasar-listrik-hijau", "tag"]] },
     { k: "industri", hal: [["/industri", "industri"], ["/rantai-global", "rantai"]] },
   ] },
@@ -30,14 +30,14 @@ export const SITUS = [
   ] },
   { k: "pelaku", ikon: "direktori", sub: [
     { k: "direktori", hal: [["/direktori", "orang"], ["/o", "gedung", X], ["/anggota", "orang", X]] },
-    { k: "petapelaku", hal: [["/sektor", "topik"], ["/korporat", "gedung"], ["/jejaring", "sambung"]] },
+    { k: "petapelaku", hal: [["/sektor", "topik"], ["/korporat", "gedung"], ["/inovasi", "mahkota"], ["/jejaring", "sambung"]] },
     { k: "tenaga", hal: [["/kerja", "akademi"]] },
   ] },
   { k: "data", ikon: "analisis", sub: [
-    { k: "temuan", hal: [["/pasar", "tingkat"], ["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"], ["/cerita", "putar"], ["/kalkulator-dampak", "berlian"]] },
+    { k: "temuan", hal: [["/pasar", "tingkat"], ["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"], ["/cerita", "putar"], ["/kalkulator-dampak", "suka"]] },
     { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/metode", "metode"]] },
     { k: "rujukan", hal: [["/pustaka", "buku"], ["/topik", "wisuda"], ["/sejarah", "jejak"], ["/setor-dokumen", "unggah"]] },
-    { k: "belajar", hal: [["/pengetahuan", "ringkasan"], ["/kebutuhan", "tanya"], ["/panduan", "kamus"], ["/alat", "tablet"], ["/alat-3d", "laptop"], ["/hitung", "tambah"]] },
+    { k: "belajar", hal: [["/kenapa", "energi-baru"], ["/pengetahuan", "ringkasan"], ["/kebutuhan", "tanya"], ["/panduan", "kamus"], ["/alat", "tablet"], ["/alat-3d", "laptop"], ["/jenis-pembangkit", "pabrik"], ["/hitung", "tambah"]] },
   ] },
   { k: "kabar", ikon: "berita", sub: [
     { k: "kabar", hal: [["/berita", "siaran"], ["/siaran-pers", "lonceng"], ["/diskusi", "diskusi"], ["/siaran-pers-rinci", "siaran", X], ["/media", "kutip"], ["/media_baca", "kutip", X], ["/media_tulis", "ubah", X]] },
@@ -53,7 +53,7 @@ export const SITUS = [
     { k: "anggota", hal: [["/saya", "orang", X], ["/profil-saya", "orang", X], ["/diikuti", "lonceng", X], ["/kotak-masuk", "surel", X], ["/pemungutan-suara", "survei", X], ["/ruang-kerja", "koper", X], ["/pokja", "sambung", X], ["/direktori-anggota", "direktori", X], ["/saran", "kutip", X], ["/buat-event", "tiket", X], ["/kta", "kartu", X]] },
     { k: "verifikasi", hal: [["/kta_v", "qr", { menu: 0, publik: 1 }], ["/sertifikat_v", "qr", { menu: 0, publik: 1 }]] },
     { k: "internal", hal: [["/admin", "kunci", X], ["/otorisasi", "centang", X], ["/portal", "presentasi", X], ["/meti-wilayah-kelola", "ubah", X], ["/kelola-halaman", "ubah", X]] },
-    { k: "sistemhal", hal: [["/404", "tanya", { menu: 0, publik: 1 }], ["/offline", "info", X]] },
+    { k: "sistemhal", hal: [["/404", "tanya", { menu: 0, publik: 1 }], ["/offline", "info", X], ["/gangguan", "peringatan", X]] },
   ] },
 ];
 /** Kode kamus halaman: "/panas-bumi" menjadi "panas-bumi", "/" menjadi "beranda". */

@@ -96,7 +96,8 @@
   "Anggota AESI tercatat menurut nama merek; badan hukum, situs, dan lokasinya belum lengkap.",
   "Bidang layanan diambil dari uraian usaha masing-masing. Kolom kosong berarti belum tercatat, bukan tidak melayani.",
   "Kontak yang tampil hanya surel dan telepon kantor.",
-  "Proyek rujukan hanya dari proyek yang mencantumkan nama perusahaannya."
+  "Proyek rujukan hanya dari proyek yang mencantumkan nama perusahaannya.",
+  "Kapasitas jangan dijumlahkan: sel dan modul dipisah di kapasitas_komponen, dan kapasitas_status membedakan daftar pemerintah, beroperasi, dan belum dipastikan. Pembanding Kemenperin (Mei 2026): 34 pabrik modul surya, 10.944 MWp."
  ],
  "baris": [
   {
@@ -138,7 +139,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_08bcc89651",
@@ -220,7 +223,7 @@
     "tkdn_persen_terbaik": null,
     "apamsi": null
    },
-   "kapasitas_mwp_tahun": 5000,
+   "kapasitas_mwp_tahun": 2000,
    "sumber": [
     {
      "url": "https://www.pv-tech.org/seg-solar-commissions-2gw-cell-manufacturing-facility-indonesia/",
@@ -232,7 +235,9 @@
    "sumber_isian": {
     "situs": "https://www.segsolar.com/",
     "kontak_kantor": "https://www.segsolar.com/contact/globalization"
-   }
+   },
+   "kapasitas_komponen": "sel",
+   "kapasitas_status": "beroperasi"
   },
   {
    "id": "kand_2d95b50052",
@@ -279,7 +284,9 @@
    "sumber_isian": {
     "situs": "https://tmai.co.id/",
     "produk_merek": "https://tmai.co.id/products"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_2faa583af5",
@@ -323,7 +330,9 @@
    "tingkat_bukti": "media",
    "sumber_isian": {
     "situs": "https://puragroup.com/"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_3c3443a22e",
@@ -404,7 +413,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_41ce3c44dc",
@@ -445,7 +456,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_4930b19366",
@@ -497,7 +510,9 @@
     "situs": "https://adyawinsa.com/",
     "kontak_kantor": "https://adyawinsa.com/contact-us",
     "produk_merek": "https://adyawinsa.com/products/details/solar-panel"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_50d0ae043e",
@@ -593,7 +608,9 @@
     "situs": "https://www.elite-solar.com/",
     "kontak_kantor": "https://www.elite-solar.com/",
     "produk_merek": "https://www.elite-solar.com/"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_5200e98318",
@@ -758,7 +775,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_8f51f4a02a",
@@ -802,7 +821,9 @@
    "tingkat_bukti": "media",
    "sumber_isian": {
     "kapasitas_mwp_tahun": "https://iesr.or.id/wp-content/uploads/2025/07/Industri-Modul-Surya-Dalam-Negeri-dalam-Transisi-Energi-Nasional-Solehan-Direktorat-Jenderal-ILMATE-Kementerian-Perindustrian-RI.pdf"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_9243eafbe2",
@@ -846,7 +867,9 @@
    "tingkat_bukti": "media",
    "sumber_isian": {
     "kapasitas_mwp_tahun": "https://iesr.or.id/wp-content/uploads/2025/07/Industri-Modul-Surya-Dalam-Negeri-dalam-Transisi-Energi-Nasional-Solehan-Direktorat-Jenderal-ILMATE-Kementerian-Perindustrian-RI.pdf"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_956e29f89f",
@@ -898,7 +921,9 @@
     "situs": "https://www.segsolar.com/",
     "kontak_kantor": "https://www.segsolar.com/contact/globalization",
     "produk_merek": "https://www.segsolar.com/products"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_9b0730cbad",
@@ -942,7 +967,9 @@
    "tingkat_bukti": "media",
    "sumber_isian": {
     "situs": "https://azetsurya.id/"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_9db52fb978",
@@ -1164,7 +1191,9 @@
    "tingkat_bukti": "media",
    "sumber_isian": {
     "situs": "https://www.len.co.id/"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_c83059c8ed",
@@ -1205,7 +1234,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_c995ae5ab4",
@@ -1253,7 +1284,9 @@
    "sumber_isian": {
     "situs": "https://sky.co.id/",
     "produk_merek": "https://sky.co.id/product"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_c9c26d4299",
@@ -1294,7 +1327,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_d65b6ab5c1",
@@ -1388,7 +1423,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_e4bd3fb50b",
@@ -1477,7 +1514,9 @@
      "tanggal": "2026-11-03"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "sel",
+   "kapasitas_status": "belum-dipastikan"
   },
   {
    "id": "kand_eae172d3a0",
@@ -1518,7 +1557,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_eb662833bd",
@@ -1559,7 +1600,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_edf2b2c73d",
@@ -1611,7 +1654,9 @@
     "situs": "https://www.thornova-solar.com/",
     "kontak_kantor": "https://www.thornova-solar.com/",
     "produk_merek": "https://www.thornova-solar.com/products/"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_ee61398574",
@@ -1652,7 +1697,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_f6fe31412d",
@@ -1693,7 +1740,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_f91a5c7932",
@@ -1774,7 +1823,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_fde76386df",
@@ -1830,7 +1881,9 @@
     "situs": "https://celesta.asia/",
     "kontak_kantor": "https://celesta.asia/",
     "produk_merek": "https://celesta.asia/?product_cat=solar-panel"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "kand_fde814e86a",
@@ -1871,7 +1924,9 @@
      "catatan": "DJEBTKE ESDM, Daftar Pabrikan Modul Surya di Indonesia, hlm 12"
     }
    ],
-   "tingkat_bukti": "media"
+   "tingkat_bukti": "media",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_039392b6d9",
@@ -1937,7 +1992,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_0896a75287",
@@ -2291,7 +2348,9 @@
    "sumber_isian": {
     "kontak_kantor": "https://sundaya.com/",
     "produk_merek": "https://sundaya.com/"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_11d1578bf6",
@@ -2633,7 +2692,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_206b0b2baf",
@@ -2858,7 +2919,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_27ae5a4203",
@@ -3074,7 +3137,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_2b3245fb7a",
@@ -4089,7 +4154,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_5fc1234af4",
@@ -5569,7 +5636,9 @@
    "sumber_isian": {
     "situs": "https://deltamas-solusindo.com/",
     "kontak_kantor": "https://deltamas-solusindo.com/"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_9d83a082d9",
@@ -6641,7 +6710,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_bd4e2d9bd2",
@@ -7612,7 +7683,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_e0ca80d46a",
@@ -7906,7 +7979,9 @@
    "tanggal_periksa": "2026-11-07",
    "sumber_isian": {
     "produk_merek": "https://www.idnsolar.co.id/"
-   }
+   },
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_f0f659560c",
@@ -7962,7 +8037,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_f339701ed9",
@@ -8171,7 +8248,9 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "kapasitas_komponen": "modul",
+   "kapasitas_status": "daftar-djebtke"
   },
   {
    "id": "pt_p_fa5d521131",

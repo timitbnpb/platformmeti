@@ -20,7 +20,7 @@ const KOLOM = new Set(['celah', 'catatan', 'alasan', 'keterangan', 'metode', 'ba
 const CATATAN_KERJA = [
   /belum diverifikasi oleh|perlu ditinjau|\bTODO\b|unduhan pemilik|unduhan manual|diunduh pemilik|diambil pemilik|butuh pemilik|daftar pemilik/i,
   /(?<![\d.,])403(?!\d|[.,]\d)|\bHTTP \d{3}|CAPTCHA|\brobots\b|\bbot\b|\bUA\b|untuk kurator/i,
-  /\bskrip\b|\bscripts\/|\bpipa (data|panen)\b|\brepo\b|\b\w*panen(an)?\b|\bkorpus\b/i,
+  /\bskrip\b|\bscripts\/|\bpipa (data|panen)\b|\brepo\b|(?<!\b(?:hasil|musim|gagal|pasca|sisa|saat|sesudah|setelah|masa) )\b\w*panen(an)?\b(?! (?:padi|raya|sawit|jagung|hujan|air))|\bkorpus\b/i,
   /[\w-]+\.(json|jsonl|mjs|py|md)\b|public\/(data|geo)|data-panen|poskokarhutla|sistem.pabrik|pangantara|gemah.ripah|\bG45-|\bM\d\.\d\b|\bT0\b/i,
   /\bPEMILIK\b/,
   /pdftotext|WebFetch|perlu_tinjau|\bSPA\b|_\*\.json|due to timeout/i,

@@ -198,11 +198,13 @@ export async function hubungan(jenis, id) {
   return out;
 }
 
-/** Sumber tunggal graf jejaring: simpul (organisasi, pendana, proyek, provinsi, regulasi, orang) dan sisi dari graf yang sama dengan panel Terkait. */
-const SISI_JEJARING = new Set(["org:proyek", "proyek:provinsi", "proyek:regulasi", "org:regulasi", "org:orang", "org:provinsi"]);
+/** Sumber tunggal graf jejaring: simpul (organisasi, pendana, proyek, provinsi, regulasi, orang, teknologi) dan sisi dari graf yang sama dengan panel Terkait,
+    ditambah peneliti dan karyanya (data/jejaring_riset.json, scripts/pipa/jejaring_riset.mjs). */
+const SISI_JEJARING = new Set(["org:proyek", "proyek:provinsi", "proyek:regulasi", "org:regulasi", "org:orang", "org:provinsi", "org:teknologi", "proyek:teknologi"]);
+const namaTeknologi = (k) => (ada("pj.tek." + k) ? t("pj.tek." + k) : k);
 export async function grafJejaring() {
   graf ??= bangunGraf().catch(() => { graf = null; return null; });
-  const g = await graf;
+  const [g, R] = await Promise.all([graf, fetch("/data/jejaring_riset.json").then((r) => r.json()).catch(() => ({ pakar: [], riset: [] }))]); // tanpa berkas riset, graf lama tetap jalan
   if (!g) return { simpul: [], sisi: [] };
   const { D } = g;
   const pendana = (o) => ["keuangan", "donor"].includes(o.kategori?.kode) || (o.peran_rantai || []).includes("pembiaya");
@@ -213,6 +215,9 @@ export async function grafJejaring() {
   for (const r of D.regulasi) tambah("regulasi", "regulasi", r.id, r.judul, { info: [r.jenis, r.nomor, r.tahun].filter(Boolean).join(" ") });
   for (const o of D.orang) if (o.organisasi_id) tambah("orang", "orang", o.id, [o.gelar, o.nama].filter(Boolean).join(" "), { info: o.jabatan_terkini });
   for (const k of KODE_PROV) tambah("provinsi", "provinsi", k, namaProvinsiKode(k));
+  for (const k of TEKNOLOGI) tambah("teknologi", "teknologi", k, namaTeknologi(k));
+  for (const p of R.pakar) tambah("pakar", "pakar", p.id, p.nama, { info: p.kampus, url: p.url });
+  for (const r of R.riset) tambah("riset", "riset", r.id, r.judul, { info: String(r.tahun), url: r.url });
   const lihat = new Set(), sisi = [];
   for (const [a, m] of g.e) {
     for (const [b, v] of m) {
@@ -225,5 +230,8 @@ export async function grafJejaring() {
       lihat.add(u); sisi.push({ a: x, b: y, r: v.r });
     }
   }
+  const sambung = (a, b, r) => { if (simpul.has(a) && b && simpul.has(b)) sisi.push({ a, b, r }); };
+  for (const p of R.pakar) { for (const k of p.tek) sambung("pakar:" + p.id, "teknologi:" + k); sambung("pakar:" + p.id, "provinsi:" + p.prov); if (p.org) sambung("pakar:" + p.id, kunci.get("org:" + p.org)); }
+  for (const r of R.riset) { for (const k of r.tek) sambung("riset:" + r.id, "teknologi:" + k); for (const p of r.pakar) sambung("riset:" + r.id, "pakar:" + p); }
   return { simpul: [...simpul.values()], sisi };
 }

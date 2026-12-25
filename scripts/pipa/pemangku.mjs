@@ -42,7 +42,7 @@ export function pecahNama(s) {
 }
 
 export function bangun(D, tanggal) {
-  const { proyek, org, orang, regulasi, program, berita, terpadu, gem, rantai, tkdn, pendanaanInt, pendanaan, tautan, pakarRiset, wilayah } = D;
+  const { proyek, org, orang, regulasi, program, berita, terpadu, gem, rantai, tkdn, pendanaanInt, pendanaan, tautan, pakarRiset, wilayah, transaksi = [], ruptl = [], ruptlPeng = {} } = D;
   const orgById = new Map(org.map((o) => [o.id, o]));
   const amb = new Set(), orgNama = new Map();
   for (const o of org) for (const n of [o.nama, ...(o.nama_lain || []), o.singkatan]) { const k = norm(n); if (k.length < 3) continue; if (orgNama.has(k) && orgNama.get(k) !== o.id) amb.add(k); else orgNama.set(k, o.id); }
@@ -61,6 +61,10 @@ export function bangun(D, tanggal) {
   for (const x of pendanaanInt) if (x.proyek_id) { if (!piPer.has(x.proyek_id)) piPer.set(x.proyek_id, []); piPer.get(x.proyek_id).push(x); }
   const tautanPer = new Map();
   for (const [kunci, v] of Object.entries(tautan?.tautan || {})) { if (!tautanPer.has(v.proyek_id)) tautanPer.set(v.proyek_id, []); tautanPer.get(v.proyek_id).push({ kunci, ...v }); }
+  const transaksiPer = new Map();
+  for (const x of transaksi) if (x.status !== 'batal') for (const id of x.proyek_id || []) transaksiPer.set(id, [...(transaksiPer.get(id) || []), x]);
+  const ruptlPer = new Map(); // proyek id -> pengembang baris RUPTL yang tertaut
+  for (const r of ruptl) if (r.proyek_id && ruptlPeng[r.id]) ruptlPer.set(r.proyek_id, [...(ruptlPer.get(r.proyek_id) || []), ruptlPeng[r.id]]);
   const badanIso = new Map();
   for (const n of pendanaan?.negara || []) for (const b of n.badan || []) badanIso.set(norm(b.replace(/\(.*?\)/g, '')), n.iso2);
   const isoDariRef = (ref) => { const m = /^([A-Z]{2})-/.exec(ref || ''); return m && !['XM', 'XI', 'XK'].includes(m[1]) ? m[1] : null; };
@@ -154,6 +158,15 @@ export function bangun(D, tanggal) {
     for (const x of piPer.get(pid) || []) tambahPendana(x.pemberi, x.pemberi_org_id, isoDariRef(x.pemberi_ref) || badanIso.get(norm(String(x.pemberi).replace(/\(.*?\)/g, ''))) || null, 'resmi', sumber(x.sumber_url, 'IATI d-portal'), [usd(x.nilai_usd), x.tahun].filter(Boolean).join(', '));
     for (const x of tautanPer.get(pid) || []) tambahPendana(x.pemberi === 'World Bank' ? 'World Bank' : x.pemberi, null, null, 'kajian', sumber(x.sumber_url, x.pemberi), x.bukti ? 'dicocokkan menurut nama' : '');
     if (/^wb_/.test(pid)) tambahPendana('World Bank', null, null, 'resmi', sumber(sumberProyek?.url, 'World Bank'), usd(p.nilai_investasi?.[0]?.nilai));
+    /* 4b. pengembang dari baris RUPTL tertaut (dicocokkan lewat proyek atau GEM); pendana dan pengembang dari transaksi bersumber.
+       Pembeli dan penjual pada transaksi adalah jual beli saham atau aset, bukan peran proyek, jadi tidak dipakai. */
+    for (const x of ruptlPer.get(pid) || []) { const n = simpulOrg(x.org_id || orgDariNama(x.nama), x.nama); tambahSisi('pengembang', n.k, x.tingkat_bukti, sumber(x.sumber_url, x.sumber), 'pengembang menurut pencocokan baris RUPTL'); }
+    for (const x of transaksiPer.get(pid) || []) for (const q of x.pihak || []) {
+      if (q.generik) continue;
+      const s = sumber(x.sumber?.url, x.sumber?.penerbit);
+      if (q.peran === 'pendana') tambahPendana(q.nama, q.org_id, null, x.tingkat_bukti, s, x.tahun ? String(x.tahun) : '');
+      else if ((q.peran === 'penerima' && x.jenis === 'pembiayaan') || (q.peran === 'mitra' && x.jenis === 'jv')) { const n = simpulOrg(q.org_id || orgDariNama(q.nama), q.nama); tambahSisi('pengembang', n.k, x.tingkat_bukti, s, q.peran === 'mitra' ? 'mitra usaha patungan' : 'penerima pembiayaan proyek'); }
+    }
     /* 5. pembeli listrik: hanya dari RUPTL (IPP menjual ke PLN); bukan kontrak per proyek */
     const dariRuptl = (p.program_ids || []).includes('ruptl');
     const pemilikPln = sisi.some((e) => e.p === 'pemilik' && /^org:(su_ed074ff5|p_5a2e7d0c63|p_ff7a390a42|p_e0f3886341)$/.test(e.b));
@@ -232,7 +245,7 @@ export function bangun(D, tanggal) {
   for (const [id, h] of hasil) { ada[id] = h.jumlah; for (const r of new Set(h.sisi.map((e) => e.p))) perPeran[r]++; }
   const indeks = {
     lapis: 'publik', dibangun_pada: tanggal, jumlah_proyek: proyek.length, proyek_berpeta: hasil.size, per_peran: perPeran,
-    metode: 'Pemilik, pengembang, EPC, operator dan pendana dari daftar proyek, registri GEM, direktori organisasi, IATI d-portal serta tautan Bank Dunia/AIIB; pembeli hanya dari RUPTL; regulator dari regulasi tertaut proyek/program dan pemda lokasi. Pemasok (produsen teknologi sama di provinsi sama), pakar (kepakaran dan wilayah sama) dan aturan bertopik sama adalah KANDIDAT berstatus hipotesis, bukan pernyataan keterlibatan.',
+    metode: 'Pemilik, pengembang, EPC, operator dan pendana dari daftar proyek, registri GEM, direktori organisasi, IATI d-portal, tautan Bank Dunia/AIIB, pengembang baris RUPTL tertaut, dan transaksi bersumber; pembeli hanya dari RUPTL; regulator dari regulasi tertaut proyek/program dan pemda lokasi. Pemasok (produsen teknologi sama di provinsi sama), pakar (kepakaran dan wilayah sama) dan aturan bertopik sama adalah KANDIDAT berstatus hipotesis, bukan pernyataan keterlibatan.',
     tingkat: { resmi: 'sumber resmi', kajian: 'turunan data terkurasi atau registri', media: 'pemberitaan', hipotesis: 'kandidat, belum terbukti terlibat' },
     ada,
   };
@@ -242,6 +255,7 @@ export function bangun(D, tanggal) {
 const BACA = {
   proyek: 'public/data/proyek.json', org: 'public/data/organisasi.json', orang: 'public/data/orang.json', regulasi: 'public/data/regulasi.json', program: 'public/data/program.json', berita: 'public/data/berita.json',
   terpadu: 'public/data/proyek_terpadu.json', gem: 'public/data/gem_pembangkit.json', tkdn: 'public/data/tkdn_produk.json', pendanaanInt: 'public/data/pendanaan_internasional.json', wilayah: 'public/data/wilayah.json',
+  transaksi: 'public/data/transaksi.json', ruptl: 'public/data/ruptl.json', ruptlPeng: 'public/data/ruptl_pengembang.json',
 };
 export function muat() {
   const D = {};

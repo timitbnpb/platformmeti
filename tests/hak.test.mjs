@@ -427,7 +427,7 @@ test("kontrak sesi/sandi/laju/aktivasi untuk worker-inti", async () => {
   assert.equal(await hak.bacaSesi(E, idHash), null);
   assert.equal((await satu("SELECT aksi FROM jejak ORDER BY id DESC LIMIT 1")).aksi, "keluar");
   // sesi kedaluwarsa dan akun nonaktif = tidak ada
-  await hak.catatSesi(E, { idHash: HEX(64, "8"), akunId: a.id, sampai: Math.floor(Date.now() / 1000) + 1 });
+  await hak.catatSesi(E, { idHash: HEX(64, "8"), akunId: a.id, sampai: Math.floor(Date.now() / 1000) + 60 });
   assert.equal(await hak.bacaSesi(E, HEX(64, "8")).then((x) => x?.id), a.id);
   await q("UPDATE sesi SET sampai = unixepoch() - 10, dibuat = unixepoch() - 20 WHERE id_hash = ?", HEX(64, "8")).run();
   assert.equal(await hak.bacaSesi(E, HEX(64, "8")), null);

@@ -29,6 +29,7 @@ const ALAT = [
   { id: "hidrogen", ikon: "hidrogen", kelompok: "pakai", untuk: ["pabrik", "pengembang", "investor"], tujuan: ["emisi-turun", "jual-listrik"] },
   { id: "pendanaan", ikon: "kartu", kelompok: "uang", untuk: ["investor", "pengembang", "pemda", "pabrik", "usaha"], tujuan: ["jual-listrik", "tagihan-turun"] },
   { id: "karbon", ikon: "karbon", kelompok: "uang", untuk: ["pengembang", "investor", "pabrik", "pemda"], tujuan: ["emisi-turun"] },
+  { id: "sroi", ikon: "suka", kelompok: "uang", untuk: ["desa", "pemda", "investor", "pengembang", "usaha"], tujuan: ["tanpa-pln", "olah-limbah", "rencana-daerah", "emisi-turun"] },
 ];
 const SIAPA = ["rumah", "usaha", "pabrik", "desa", "pengembang", "pemda", "investor"];
 const TUJUAN = ["tagihan-turun", "tanpa-pln", "jual-listrik", "olah-limbah", "emisi-turun", "rencana-daerah"];

@@ -78,7 +78,9 @@ Penulis kode bukan pengulasnya. Verifier = subagent baru tanpa riwayat pekerjany
 
 ### 3.3 Isolasi pekerja
 
-Fan-out yang membaca aman di tree yang sama; yang menulis pakai `isolation: "worktree"`. Commit dengan path spesifik, jangan `git add -A`.
+Hanya `main` (pemilik, berulang; terakhir 25 Des 2026: "jangan ada branch, semua satukan ke main"). Agent penulis bekerja di checkout yang sama dengan berkas terpisah, satu pemilik per berkas. Bila worktree terpaksa dipakai karena sesi lain sedang menulis berkas yang sama, gabungkan ke `main` di hari yang sama lalu hapus worktree dan branch-nya. Commit dengan path spesifik, jangan `git add -A`.
+
+Pedoman kerja, selera, katalog halaman, dan operasi: `docs/buku-pegangan/bp-00-buku-pegangan-meti.md` (induk) sampai `bp-10`. Halaman, modul `src/`, atau skrip baru wajib masuk buku itu di commit yang sama; dijaga `tests/buku-pegangan.test.mjs`.
 
 ## 5. Alur desain dan review UI/UX (wajib untuk tiap layar)
 

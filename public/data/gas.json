@@ -266,6 +266,15 @@
    "tanggal_periksa": "2026-11-08"
   },
   {
+   "id": "esdm-kinerja-2025",
+   "judul": "Capaian positif tahun 2025 (Siaran Pers 002.Pers/04/SJI/2026, 9 Januari 2026; gas 5.600 BBTUD, domestik 3.908, ekspor 1.691)",
+   "penerbit": "Kementerian ESDM",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/capaian-positif-tahun-2025-negara-hadir-penuhi-kebutuhan-energi-masyarakat",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
    "id": "fortune-ekspor",
    "judul": "ESDM bakal pangkas kuota ekspor gas secara bertahap (pemanfaatan Januari-September 2025: 5.594 BBTUD; domestik 3.895; ekspor LNG 1.285,82; ekspor pipa 412,82; kelistrikan 740,17)",
    "penerbit": "Fortune Indonesia",
@@ -1098,6 +1107,19 @@
     }
    ],
    "total": 5594
+  },
+  "setahun": {
+   "tahun": 2025,
+   "total": 5600,
+   "domestik": 3908,
+   "ekspor": 1691,
+   "satuan": "BBTUD",
+   "sumber_id": "esdm-kinerja-2025",
+   "tingkat_bukti": "resmi",
+   "ket": {
+    "id": "Setahun penuh 2025: 5.600 BBTUD, domestik 3.908 (69%), ekspor 1.691 (31%), menurut Siaran Pers Kementerian ESDM 9 Januari 2026. Rincian ekspor LNG, ekspor pipa, dan kelistrikan setahun penuh tidak dimuat di sana, jadi grafik memakai Januari-September 2025.",
+    "en": "Full year 2025: 5,600 BBTUD, domestic 3,908 (69%), export 1,691 (31%), per the Ministry of Energy press release of 9 January 2026. It does not split LNG exports, pipeline exports or power for the full year, so the chart uses January-September 2025."
+   }
   },
   "sektor_domestik": {
    "periode": {

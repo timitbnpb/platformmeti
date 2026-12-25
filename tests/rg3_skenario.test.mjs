@@ -15,7 +15,8 @@ test("tarif atas Indonesia: AD, bea imbalan, S232, semuanya berstatus", () => {
 
 test("bea teoretis = nilai tahun terakhir x jumlah tarif", () => {
   const e = nilaiEkspor(kd.dampak);
-  assert.deepEqual(e, { tahun: 2024, usd: 553643520 });
+  assert.deepEqual(e, { tahun: 2025, usd: 2149451278, modul: 1257128291, sel: 892322987 }); // Comtrade 2025: modul 8541.43 + sel 8541.42
+  assert.equal(e.usd, e.modul + e.sel);
   const s = skenario(tarifUntukId(kd.baris), e);
   assert.deepEqual(s.map((x) => [x.id, x.pct]), [["s232", 15], ["cvd", 88.2], ["ad", 182.56], ["maks", 283.06]]);
   assert.equal(s[0].bea, e.usd * 0.15);

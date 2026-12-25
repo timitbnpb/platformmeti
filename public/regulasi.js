@@ -15,6 +15,9 @@ import { batangHtml, pasangBar, muatData as muatBerkas } from "/analisis.js";
 import { perdaProvinsi, sumbuCacah, topikStatus, topikTahun } from "/keb_pantau_hitung.js";
 import { lapisAnggota, anggotaDl, muat, label, urlAman, norm, namaRegulasi, kelasStatus, singkatRegulasi } from "/publik.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
+import { muatTeks, tt } from "/info_kerangka.js";
+import { posisiProgramHtml } from "/isu_umum.js";
+import { silsilah } from "/regulasi_silsilah.js";
 
 const HAL = 25;
 const S = { q: "", jenis: "", tahun: "", status: "", topik: "", tingkat: "", tampil: "daftar", hal: 1, uk: "", ua: 1 };
@@ -63,7 +66,7 @@ function gambarSaring() {
   document.getElementById("tampil").innerHTML = ["daftar", "linimasa"].map((v) => `<button type="button" role="tab" data-tampil="${v}" aria-selected="${S.tampil === v}">${ikon(v === "daftar" ? "daftar2" : "linimasa", 18)}<span>${esc(t("reg.tampil." + v))}</span></button>`).join("");
 }
 
-const pil = (r) => `<span class="jm-pil ${kelasStatus(r.status)}">${esc(label("reg.status.", r.status))}</span>`;
+const pilRegHtml = (r) => `<span class="jm-pil ${kelasStatus(r.status)}">${esc(label("reg.status.", r.status))}</span>`;
 const strip = () => `<span class="jm-strip" title="${esc(t("jm.belum"))}">-</span>`;
 function barisHtml(r, i) {
   const no = i + 1, top = no <= 3 && S.hal === 1;
@@ -71,7 +74,7 @@ function barisHtml(r, i) {
     <td class="jm-id-sel" data-label="${esc(t("reg.col.aturan"))}"><span class="jm-id"><span><button type="button" data-id="${esc(r.id)}"><b>${esc(namaRegulasi(r))}</b></button><small title="${esc(r.judul)}">${esc(r.judul)}</small></span></span></td>
     <td class="jm-tengah jm-reg-pen" data-label="${esc(t("reg.col.penerbit"))}">${r.instansi_penerbit ? penerbitHtml(r.instansi_penerbit) : strip()}</td>
     <td class="jm-num" data-label="${esc(t("reg.col.tanggal"))}">${r.tanggal_ditetapkan ? esc(tanggal(r.tanggal_ditetapkan)) : strip()}</td>
-    <td class="jm-tengah" data-label="${esc(t("reg.col.status"))}">${pil(r)}</td>
+    <td class="jm-tengah" data-label="${esc(t("reg.col.status"))}">${pilRegHtml(r)}</td>
     <td class="jm-tengah jm-reg-dok" data-label="${esc(t("reg.col.dok"))}">${dokHtml(r)}</td></tr>`;
 }
 
@@ -116,7 +119,7 @@ function itemHtml(r, tersembunyi) {
     <span class="jm-lm-jn jm-jn-${esc(r.jenis)}">${esc(singkatRegulasi(r))}</span><b class="jm-lm-no">${esc(r.tahun ? `${r.nomor}/${r.tahun}` : r.nomor)}</b>
     <span class="jm-lm-judul"><span class="jm-lm-j2" title="${esc(r.judul)}">${esc(r.judul)}</span>${rel ? `<span class="jm-tl-rel">${rel}</span>` : ""}</span>
     <span class="jm-lm-pen">${r.instansi_penerbit ? penerbitHtml(r.instansi_penerbit, 28) : "-"}</span>
-    <span class="jm-lm-ting">${esc(label("reg.tingkat.", tingkatDari(r)))}</span><span class="jm-lm-sts">${pil(r)}</span><span class="jm-lm-dok">${unduhRegHtml(r)}</span></li>`;
+    <span class="jm-lm-ting">${esc(label("reg.tingkat.", tingkatDari(r)))}</span><span class="jm-lm-sts">${pilRegHtml(r)}</span><span class="jm-lm-dok">${unduhRegHtml(r)}</span></li>`;
 }
 /* kolom bertumpuk Nasional (bawah) + Daerah (atas) per tahun. HTML, bukan SVG berskala:
    teks tetap ukuran token di layar lebar (pemilik 8 Nov 2026: "jelek banget", angka raksasa). */
@@ -234,20 +237,28 @@ function pkBahas(k) {
     const sekarang = LANGKAH.indexOf(e.tahap), s = e.sumber || {};
     const lgk = (e.langkah || LANGKAH).map((l, i) => `<li class="jm-rg-l${i < sekarang ? " jm-rg-l-lalu" : i === sekarang ? " jm-rg-l-kini" : ""}"${i === sekarang ? ' aria-current="step"' : ""}><span class="jm-rg-l-o">${ikon(i < sekarang ? "centang" : IK_LANGKAH[l] || "daftar", 18)}</span><span class="jm-rg-l-t">${esc(t("reg.pk.l." + l))}</span></li>`).join("");
     const src = urlAman(s.url) ? `<a class="jm-rg-chip" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 14)}${esc(s.label)}</a>` : `<span class="jm-rg-chip">${ikon("tautan", 14)}${esc(s.label)}</span>`;
-    return `<li class="jm-rg-bh"><div class="jm-rg-bh-a"><span class="jm-rg-ruu">${esc(t("reg.pk.ruu"))}</span><b>${esc(e.nama)}</b></div>
+    return `<li class="jm-rg-bh"><div class="jm-rg-bh-a"><span class="jm-rg-ruu">${esc(e.jenis === "perpres" ? tt("atr.rancangan.perpres") : t("reg.pk.ruu"))}</span><b>${esc(e.nama)}</b></div>
       <ol class="jm-rg-langkah" aria-label="${esc(t("reg.pk.tahap"))}">${lgk}</ol>
       <div class="jm-rg-meta">${src}<span class="jm-rg-chip">${ikon("kalender", 14)}${esc(tanggal(e.tanggal))}</span>${s.diverifikasi_ke_dpr === false ? `<span class="jm-rg-chip jm-rg-chip-warn">${ikon("peringatan", 14)}${esc(t("reg.ruu.belum"))}</span>` : ""}
-      <a class="jm-tbl jm-tbl-kecil jm-rg-ikut" href="#konsultasi">${ikon("palu", 16)}<span>${esc(t("reg.pk.ikut"))}</span></a></div></li>`;
+      ${e.jenis === "perpres" ? "" : `<a class="jm-tbl jm-tbl-kecil jm-rg-ikut" href="#konsultasi">${ikon("palu", 16)}<span>${esc(t("reg.pk.ikut"))}</span></a>`}</div></li>`;
   };
   return k.length ? pkEx("ex-bahas", "kajian", t("reg.pk.bahas"), t("reg.pk.bahas.sub"), `<ul class="jm-rg-bahas">${k.map(kartu).join("")}</ul>`) : "";
+}
+/* aturan dasar yang lebih tua dari "aturan baru" tetapi masih menentukan (pilihan tetap; yang sudah dicabut otomatis hilang) */
+const KUNCI_ATURAN = ["uu-30-2007", "uu-30-2009", "uu-21-2014", "perpres-112-2022", "permen-esdm-2-2024"];
+function pkKunci() {
+  const baris = KUNCI_ATURAN.map((id) => D.byId.get(id)).filter((r) => r && r.status !== "dicabut")
+    .map((r) => `<li class="jm-hub-b"><span class="jm-hub-isi"><button type="button" data-id="${esc(r.id)}">${esc(namaRegulasi(r))}</button><small class="jm-hub-jd">${esc(judulHuruf(r.judul))}</small></span>${pilRegHtml(r)}</li>`);
+  return baris.length ? pkEx("ex-kunci", "regulasi", tt("atr.kunci.judul"), tt("atr.kunci.sub"), `<ol class="jm-hub">${baris.join("")}</ol>`) : "";
 }
 async function gambarRuu() {
   const el = document.getElementById("ruu");
   let k = [];
   try { k = (await muat("kebijakan_proses")).baris; } catch (e) { /* bagian pembahasan diam bila berkas gagal */ }
-  el.innerHTML = pkBaru() + pkUbah() + pkBahas(k);
+  el.innerHTML = pkBaru() + pkUbah() + pkKunci() + pkBahas(k);
   const rel = { "ex-baru": ["reg.rel.baru", "tahun"], "ex-ubah": ["reg.pk.ubah", "ubah"], "ex-bahas": ["reg.pk.bahas", "kajian"] };
   for (const [id, [kunci, ik]] of Object.entries(rel)) { const s = document.getElementById(id); if (s) { s.dataset.relLabel = t(kunci); s.dataset.relIkon = ik; } }
+  const sk = document.getElementById("ex-kunci"); if (sk) { sk.dataset.relLabel = tt("atr.kunci.judul"); sk.dataset.relIkon = "regulasi"; }
 }
 
 /* ---------- pop-up pasangan: ringkasan kedua aturan + apa yang diubah/dicabut + unduh ---------- */
@@ -255,7 +266,7 @@ function kartuReg(x, judulKunci) {
   const unduh = urlAman(x.url_pdf) ? `<a class="jm-tbl jm-tbl-kecil" href="${esc(x.url_pdf)}" target="_blank" rel="noopener noreferrer" download>${ikon("pdf", 16)}<span>${esc(t("reg.unduh"))}</span></a>` : "";
   const naskah = urlAman(x.url_sumber) ? `<a class="jm-tbl jm-tbl-kecil" href="${esc(x.url_sumber)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 16)}<span>${esc(t("reg.naskah"))}</span></a>` : "";
   return `<article class="jm-rg-k"><p class="jm-rg-ey">${esc(t(judulKunci))}</p><div class="jm-rg-kep">${x.instansi_penerbit ? penerbitHtml(x.instansi_penerbit, 40) : ""}<div><b class="jm-rg-kode">${esc(namaRegulasi(x))}</b><small>${esc(tanggal(x.tanggal_ditetapkan) || String(x.tahun || ""))}</small></div></div>
-    <h3>${esc(x.judul)}</h3><p class="jm-baris-meta">${pil(x)}</p><p class="jm-rg-ring">${esc(x.ringkasan || "-")}</p><div class="jm-rg-aksi">${unduh}${naskah}<button type="button" class="jm-tbl jm-tbl-kecil" data-id="${esc(x.id)}">${esc(t("reg.pop.detail"))}</button></div></article>`;
+    <h3>${esc(x.judul)}</h3><p class="jm-baris-meta">${pilRegHtml(x)}</p><p class="jm-rg-ring">${esc(x.ringkasan || "-")}</p><div class="jm-rg-aksi">${unduh}${naskah}<button type="button" class="jm-tbl jm-tbl-kecil" data-id="${esc(x.id)}">${esc(t("reg.pop.detail"))}</button></div></article>`;
 }
 function pasangHtml(a, b, jenis) {
   return `<div class="jm-lembar-isi"><div class="jm-lembar-kepala"><div><p class="jm-baris-no">${esc(t("reg.pop.judul"))}</p><h2 id="pasang-j">${esc(t("reg.pop.ket." + jenis, { a: namaRegulasi(a), b: namaRegulasi(b) }))}</h2></div>
@@ -277,6 +288,16 @@ function terkait(r) {
   const program = D.program.filter((g) => (g.regulasi_ids || []).includes(r.id) || (r.program_ids || []).includes(g.id));
   return { proyek, program };
 }
+function silsilahHtml(r) {
+  const g = silsilah(r.id, D.byId);
+  if (!g.length) return "";
+  const nama = (ids) => ids.map((i) => namaRegulasi(D.byId.get(i))).join(", ");
+  const judul = tt("atr.sil.judul", { n: angka(g.length), a: g[0].r.tahun, b: g.at(-1).r.tahun, k: angka(g.filter((x) => x.r.status !== "dicabut").length) });
+  const butirHtml = ({ r: x, mengubah, mencabut }) => `<li class="hk-garis-b${x.id === r.id ? " hk-garis-ini" : ""}" data-j="${x.status === "dicabut" ? "mencabut" : x.status === "diubah" ? "mengubah" : "terbit"}"><span class="hk-garis-ik">${ikon(x.status === "dicabut" ? "blokir" : x.status === "diubah" ? "ubah" : "centang", 16)}</span><time>${esc(tanggal(x.tanggal_ditetapkan) || String(x.tahun || ""))}</time>
+    <span class="hk-garis-isi"><button type="button" data-id="${esc(x.id)}" title="${esc(x.judul)}">${esc(namaRegulasi(x))}</button>${x.id === r.id ? `<b>${esc(tt("atr.sil.ini"))}</b>` : ""}<small>${esc([mengubah.length ? tt("atr.sil.mengubah", { x: nama(mengubah) }) : "", mencabut.length ? tt("atr.sil.mencabut", { x: nama(mencabut) }) : ""].filter(Boolean).join("; "))}</small></span>${pilRegHtml(x)}</li>`;
+  return `<section><h3>${ikon("linimasa", 18)}${esc(tt("atr.sil.topik"))}</h3><p><b>${esc(judul)}</b></p><p class="jm-bantu">${esc(tt("atr.sil.sub"))}</p><ol class="hk-garis">${g.map((x) => butirHtml(x)).join("")}</ol></section>`;
+}
+const posisiTerkait = (id) => (D.posisi || []).filter((p) => p.posisi_meti?.length && (p.dasar_hukum || []).some((d) => d.reg_id === id)).map((p) => ({ nama: p.nama, posisi: p.posisi_meti }));
 function profilHtml(r) {
   const { proyek, program } = terkait(r);
   const lain = (n) => (n > 8 ? ` <small>${esc(t("reg.lainnya", { n: angka(n - 8) }))}</small>` : "");
@@ -293,13 +314,15 @@ function profilHtml(r) {
   return `<div class="jm-lembar-isi"><div class="jm-rgh">
     <div class="jm-rgh-pen">${pen ? penerbitHtml(pen, 48).replace(/<span class="jm-pen-pendek">.*?<\/span>/, "") : ""}</div>
     <div class="jm-rgh-isi"><p class="jm-baris-no">${esc(namaRegulasi(r))}</p><h2 id="lembar-j" title="${esc(r.judul)}">${esc(judul)}</h2>
-      <div class="jm-baris-meta">${pil(r)}<span class="jm-pil">${ikon("tingkat", 14)}${esc(label("reg.tingkat.", tingkatDari(r)))}</span>${r.tanggal_ditetapkan ? `<span class="jm-pil">${ikon("kalender", 14)}${esc(tanggal(r.tanggal_ditetapkan))}</span>` : ""}</div></div>
+      <div class="jm-baris-meta">${pilRegHtml(r)}<span class="jm-pil">${ikon("tingkat", 14)}${esc(label("reg.tingkat.", tingkatDari(r)))}</span>${r.tanggal_ditetapkan ? `<span class="jm-pil">${ikon("kalender", 14)}${esc(tanggal(r.tanggal_ditetapkan))}</span>` : ""}</div></div>
     <div class="jm-rgh-aksi">${tbl(r.url_pdf, "pdf", "reg.unduh", true)}${tbl(r.url_sumber, "tautan", "reg.naskah")}${bagikanHtml({ url: "/regulasi?id=" + r.id, judul: namaRegulasi(r) + ": " + judul })}${tombolKoreksi({ entitas: "regulasi", id: r.id, nama: namaRegulasi(r) })} ${tombolIkuti({ jenis: "regulasi", id: r.id, nama: namaRegulasi(r) })}
       <button type="button" class="iconbtn" data-aksi="tutup" aria-label="${esc(t("jm.tutup"))}">${ikon("tutup", 22)}</button></div></div>
     <div class="jm-rgb"><div class="jm-rgb-kiri">
       <section><h3>${ikon("daftar", 18)}${esc(t("reg.f.ringkasan"))} ${/^\S+ \d+\/\d+ mengatur /.test(r.ringkasan || "") ? `<span class="jm-pil jm-pil-est">${esc(t("reg.otomatis"))}</span>` : ""}</h3><p>${esc(r.ringkasan || "-")}</p></section>
       ${r.posisi_meti ? `<section class="jm-posisi"><h3>${ikon("insight", 18)}${esc(t("reg.f.posisi"))}</h3><p>${esc(r.posisi_meti)}</p></section>` : ""}
       ${hub.length ? `<section><h3>${ikon("linimasa", 18)}${esc(t("reg.hub"))}<b class="jm-hub-n">${hub.length}</b></h3><ol class="jm-hub">${hub.map(butirHub).join("")}</ol></section>` : ""}
+      ${silsilahHtml(r)}
+      ${posisiTerkait(r.id).length ? `<section class="jm-posisi"><h3>${ikon("insight", 18)}${esc(tt("atr.posisi.judul"))}</h3><p class="jm-bantu">${esc(tt("atr.posisi.sub"))}</p>${posisiProgramHtml(posisiTerkait(r.id))}</section>` : ""}
       ${proyek.length || program.length ? `<section><h3>${ikon("proyek", 18)}${esc(t("reg.terkait"))}</h3><ul class="jm-rantai">${program.map((g) => `<li><span class="jm-pil">${esc(t("reg.program"))}</span>${esc(g.nama)}</li>`).join("")}${proyek.slice(0, 8).map((p) => `<li><span class="jm-pil">${esc(t("reg.proyek"))}</span>${sat(p)}</li>`).join("")}</ul>${lain(proyek.length)}</section>` : ""}
       <p class="jm-rg-diambil">${ikon("kalender", 14)} ${esc(t("reg.diambil", { tanggal: tanggal(r.tanggal_ambil) }))}</p></div>
     <aside class="jm-rgb-kanan"><section class="jm-fakta"><h3>${ikon("info", 18)}${esc(t("reg.fakta"))}</h3><dl class="jm-dl">${dd("reg.f.jenis", esc(label("reg.jenis.", r.jenis)))}${dd("reg.f.penerbit", pen ? penerbitHtml(pen, 28) : `<span class="jm-redup" title="${esc(t("reg.penerbit.kosong"))}">-</span>`)}${dd("reg.f.ditetapkan", esc(tanggal(r.tanggal_ditetapkan) || "-"))}${r.tanggal_diundangkan ? dd("reg.f.diundangkan", esc(tanggal(r.tanggal_diundangkan))) : ""}${(r.topik || []).length ? dd("reg.f.topik", (r.topik || []).map((x) => `<span class="jm-pil">${ikon("topik", 14)}${esc(label("reg.topik.", x))}</span>`).join(" ")) : ""}</dl></section></aside></div></div>`;
@@ -307,6 +330,7 @@ function profilHtml(r) {
 function bukaProfil(id) {
   const r = D.byId.get(id), dlg = document.getElementById("lembar");
   if (!r) return;
+  if (!D.posisi) muat("program_analisis").then((d) => { D.posisi = d.baris; if (dlg.open && new URLSearchParams(location.search).get("id") === id) { dlg.innerHTML = profilHtml(r); pasangIkuti(dlg); catatanDikoreksi("regulasi", id, dlg.querySelector(".jm-rgb-kiri")); terkaitHtml("regulasi", id).then((h) => dlg.querySelector(".jm-rgb-kanan")?.insertAdjacentHTML("beforeend", h || "")); isiAnggota(id); } }, () => {});
   dlg.innerHTML = profilHtml(r);
   pasangIkuti(dlg);
   catatanDikoreksi("regulasi", id, dlg.querySelector(".jm-rgb-kiri"));
@@ -330,7 +354,7 @@ async function muatData() {
   const isi = document.getElementById("isi");
   isi.innerHTML = hantuHtml(6);
   try {
-    const [reg, proyek, program] = await Promise.all([muat("regulasi"), muat("proyek"), muat("program")]);
+    const [reg, proyek, program] = await Promise.all([muat("regulasi"), muat("proyek"), muat("program"), muatTeks("aturan")]);
     D = { baris: reg.baris, byId: new Map(reg.baris.map((r) => [r.id, r])), proyek: proyek.baris, program: program.baris, diambil: reg.baris.reduce((m, r) => (r.tanggal_ambil > m ? r.tanggal_ambil : m), reg.dibangun_pada || "") };
     for (const r of D.baris) r._cari = norm(`${r.judul} ${namaRegulasi(r)} ${r.jenis} ${r.nomor} tahun ${r.tahun}`);
     return true;

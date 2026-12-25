@@ -65,13 +65,14 @@ export function finansialData({ investasi, peluang, biayaListrik }) {
     const v = { mw: b.mw, capexUsdKw: m.capex_usd_kw, opexUsdKwThn: m.opex_usd_kw_thn, kurs: m.kurs, fk: m.fk, degr: b.tek === "surya" ? 0.5 : 0, umur: m.umur, tarif: m.tarif, tarif11: m.tarif11, diskonto: m.diskonto, ...PENDANAAN };
     const r = hitung(v);
     return { id: b.id, nama: b.nama, tek: b.tek, prov: b.prov, status: b.status, v, diisi: m.diisi ?? [], bpp: bpp.get(b.prov_kode)?.nilai_rp_kwh ?? null, bppTahun: bpp.get(b.prov_kode)?.tahun_bpp ?? null,
-      hasil: { irr: bulat(r.irrProyek, 4), irrEkuitas: bulat(r.irrEkuitas, 4), npv: bulat(r.npvProyek / 1e9, 1), dscr: bulat(r.dscrMin), lcoe: bulat(r.lcoe, 0) } };
+      hasil: { irr: bulat(r.irrProyek, 4), irrRentang: m.irr_rentang ?? null, irrEkuitas: bulat(r.irrEkuitas, 4), npv: bulat(r.npvProyek / 1e9, 1), dscr: bulat(r.dscrMin), lcoe: bulat(r.lcoe, 0) } };
   }).sort((a, b) => b.v.mw - a.v.mw || a.id.localeCompare(b.id));
   const idn = biayaListrik.lcoe.filter((x) => x.iso3 === "IDN").sort((a, b) => a.tahun - b.tahun);
   const banding = [...new Map(idn.map((x) => [x.teknologi, { teknologi: x.teknologi, tahun: x.tahun, sen: x.sen_usd_kwh }])).values()];
   return {
-    lapis: "publik", dibangun_pada: tanggalData(investasi), pendanaan: PENDANAAN, baris, banding, tanpaModel: investasi.baris.length - baris.length,
+    lapis: "publik", dibangun_pada: tanggalData(investasi), pendanaan: PENDANAAN, capex: investasi.metode.capex, baris, banding, tanpaModel: investasi.baris.length - baris.length,
     sumber: [sumber("Ruang investasi METI (asumsi biaya dan harga per proyek)", "/investasi", tanggalData(investasi)),
+      sumber("Technology Data for the Indonesian Power Sector 2024, ESDM dan DEA (biaya pasang)", "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf", "2024"),
       ...peluang.sumber.filter((s) => s.id === "perpres112" || s.id === "kepmen-bpp").map((s) => sumber(s.judul, s.url, String(s.tahun))),
       ...biayaListrik.sumber.slice(0, 1).map((s) => sumber(s.judul, s.url, String(s.tahun)))],
   };

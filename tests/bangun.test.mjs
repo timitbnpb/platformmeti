@@ -4,7 +4,7 @@ import assert from "node:assert/strict";
 import { mkdtempSync, rmSync, readFileSync, existsSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { bangun, kunciDipakai } from "../scripts/mesin/bangun.mjs";
+import { bangun, HAL_ANALISIS, kunciDipakai } from "../scripts/mesin/bangun.mjs";
 
 const BATAS = { jsKB: 600, kamusKB: 170, medianJsKB: 200, medianKamusKB: 50, cssKB: 420 };
 let dir, h;
@@ -65,4 +65,10 @@ test("kunciDipakai: kunci utuh, awalan yang disambung, dan kode kerangka modul",
   assert.deepEqual(k('const m = ["a.b"]'), ["a.b", "a.b.j"]);
   assert.deepEqual(k('halamanModul({ kode: "md" })'), ["md.tab", "md.tab.isu"]);
   assert.deepEqual(k('data-i18n-attr="aria-label:a.d;title:a.b"'), ["a.b", "a.b.j", "a.d"]);
+});
+
+test("halaman yang menanam kartu Ruang Analisis terdaftar di HAL_ANALISIS, supaya teks paketnya ikut", () => {
+  const pub = new URL("../public/", import.meta.url), KE = { "o.js": "/o", "p.js": "/p", "data.js": "/data", "pengetahuan.js": "/pengetahuan", "ruang-analisis.js": "/ruang-analisis", "wilayah_profil.js": "/wilayah" };
+  const pakai = readdirSync(pub).filter((f) => f.endsWith(".js") && /tanamAnalisis|\/inti\/analisis_kartu\.js|["']\/analisis\/(?!alat\.js|kartu\.css)/.test(readFileSync(new URL(f, pub), "utf8")));
+  for (const f of pakai) assert.ok(HAL_ANALISIS.has(KE[f]), f);
 });

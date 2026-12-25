@@ -1,7 +1,7 @@
 /* Tab Pemain dan kerja sama di /kajian-program: graf jejaring pemain satu program (saring jenis pemain dan jenis hubungan, pilih simpul
    untuk menyorot tetangganya dan membaca rinciannya), tabel padanannya, peran tiap pihak, bentuk kerja sama, dan peluang pengembangan.
    Tata letak pegas dihitung sekali (tanpa pustaka, benih tetap supaya gambar sama tiap kali). INP: sorot dan saringan hanya menukar kelas. */
-import { t, angka } from "/i18n.js";
+import { t, angka, tanggal } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
 import { L, rujukHtml } from "/kajian_program_alat.js";
@@ -51,7 +51,8 @@ export function pasang(el, { D }) {
     isiHtml: `<div class="jm-seg pnr-saring" id="kjjJenis" role="group" aria-label="${esc(t("kjp.saring_jenis"))}">${jenisAda.map((j) => chipHtml("jenis", j, t("kjp.jn." + j), G.simpul.filter((n) => n.jenis === j).length, IK_JENIS[j])).join("")}</div>
       <div class="jm-seg kjp-saring2" id="kjjHub" role="group" aria-label="${esc(t("kjp.saring_hub"))}">${hubAda.map((h) => chipHtml("hub", h, t("kjp.hub." + h), G.tautan.filter((e) => e.jenis === h).length)).join("")}</div>
       <div class="kjp-graf"><div class="kjp-kanvas" id="kjjKanvas"><svg class="jm-gx kjp-svg" viewBox="0 0 ${W} ${H}" role="group" aria-label="${esc(t("kjp.graf"))}">${G.tautan.map((x, i) => garisHtml(x, i)).join("")}${G.simpul.map((x, i) => simpulHtml(x, i)).join("")}</svg></div><aside class="kjp-panel" id="kjjPanel" aria-live="polite">${panelHtml(null)}</aside></div>
-      <details class="an-cara"><summary>${ikon("tabel", 16)}${esc(t("kjp.tabel_hubungan", { n: angka(G.tautan.length) }))}</summary>${tabelHtml()}</details>` })
+      <details class="an-cara"><summary>${ikon("tabel", 16)}${esc(t("kjp.tabel_hubungan", { n: angka(G.tautan.length) }))}</summary>${tabelHtml()}</details>`,
+      kakiHtml: `${srcHtml([...new Set(G.tautan.flatMap((e) => e.sumber ?? []))])} ${esc(tanggal(D.dibangun_pada))}` })
     + exHtml({ id: "kjp-peran", ikon: "orang", topik: t("kjp.ey.peran"), judulHtml: esc(t("kjp.j.peran", { n: angka(D.peran.length) })), subHtml: esc(t("kjp.s.peran")), isiHtml: `<div class="pnr-daftar kjp-tiga">${D.peran.map((x, i) => peranHtml(x, i)).join("")}</div>` })
     + exHtml({ id: "kjp-kerja", ikon: "rantai", topik: t("kjp.ey.kerja"), judulHtml: esc(t("kjp.j.kerja", { n: angka(D.kerja_sama.length) })), subHtml: esc(t("kjp.s.kerja")), isiHtml: `<div class="kjp-lipat-deret">${D.kerja_sama.map((x, i) => kerjaHtml(x, i)).join("")}</div>` })
     + exHtml({ id: "kjp-kembang", ikon: "sasaran", topik: t("kjp.ey.kembang"), judulHtml: esc(t("kjp.j.kembang", { n: angka(D.pengembangan.length) })), isiHtml: `<div class="kjp-kembang">${["dekat", "menengah", "jauh"].map((x, i) => tingkatHtml(x, i)).join("")}</div>` });

@@ -55,13 +55,18 @@ export function idModel(tek, mw, nama = "") {
   return null;
 }
 
-/** Model keuangan bawaan satu proyek: model bisnis IPP, harga patokan Perpres 112/2022 (tingkat menurut MW dan faktor lokasi), biaya dari biaya_bangun.json.
- *  proyek: { tek, mw, prov_kode, nama }; D: { peluang, atap, bangun, karbon }. Mengembalikan { id, skala, lok, ... } atau { galat: [...] }. */
+/* Biaya pasang khusus Indonesia: kunci data/hitung_asumsi.json (Technology Data for the Indonesian Power Sector 2024, ESDM dan DEA; juga dipakai /hitung).
+   Angka IRENA di biaya_bangun.json tinggal pembanding bernama (E-42). Bioenergi tidak punya model. */
+export const CAPEX_ID = { "surya-utilitas": "plts_darat_capex", "surya-terapung": "plts_terapung_capex", bayu: "pltb_capex", "panas-bumi": "pltp_capex", plta: "plta_capex", pltm: "pltm_capex" };
+
+/** Model keuangan bawaan satu proyek: model bisnis IPP, harga patokan Perpres 112/2022 (tingkat menurut MW dan faktor lokasi), biaya pasang dari D.asumsi (hitung_asumsi.json, CAPEX_ID), sisanya biaya_bangun.json.
+ *  irrRentang = IRR pada biaya pasang tinggi dan rendah (null tanpa D.asumsi). proyek: { tek, mw, prov_kode, nama }; D: { peluang, atap, bangun, karbon, asumsi }. Mengembalikan { id, skala, lok, ... } atau { galat: [...] }. */
 export function modelProyek(proyek, D) {
   const id = idModel(proyek.tek, proyek.mw, proyek.nama);
   if (!id) return { galat: ["tek"] };
   const tek = TEK.find((x) => x.id === id), skalaId = (SKALA[id] || [])[0] || "";
-  const baris = D.bangun?.skala?.find((r) => r.id === skalaId) || null;
+  const acuan = D.bangun?.skala?.find((r) => r.id === skalaId) || null, a = D.asumsi?.[CAPEX_ID[id]] ?? null;
+  const baris = a ? { ...acuan, capex_usd_kw: { rendah: a.rendah, tengah: a.nilai, tinggi: a.tinggi } } : acuan;
   const lok = indeksLokasi(proyek.prov_kode), F = D.peluang.harga_patokan.faktor_lokasi[lok].F;
   const pv = D.atap.provinsi.find((p) => p.kode === String(proyek.prov_kode))?.pvout_kwh_per_kwp_tahun ?? null;
   const k = { tek, skalaRow: baris && { ...baris, mw_contoh: proyek.mw }, peluang: D.peluang, atap: D.atap, bangun: D.bangun, karbon: D.karbon, prov: tek.surya ? pv : null, faktorLokasi: F, grid: "jawa-bali", tarifPln: null, bppSistem: null, acuanPilih: null };
@@ -80,7 +85,9 @@ export function modelProyek(proyek, D) {
   const r = keParam(v);
   if (r.kurang) return { id, skala: skalaId, lok, galat: r.kurang };
   const m = hitungModel(r.p), s = m.ringkas, kurs = r.p.kurs;
+  const irrPada = (c) => hitungModel({ ...r.p, capexUsdKw: c }).ringkas.irrProyek;
   return {
+    irrRentang: a ? [irrPada(a.tinggi), irrPada(a.rendah)] : null,
     id, skala: skalaId, lok, acuan: v.acuan, kurs, umur: r.p.umur, fk: v.fk, capexUsdKw: v.capexUsdKw, opexUsdKwThn: v.opexUsdKwThn, diskonto: v.diskonto,
     tarif: r.p.tarif, tarif11: r.p.tarifTahun2,
     capexRp: s.capex, capexUsd: s.capex / kurs, irr: s.irrProyek, npvRp: s.npvProyek, balik: s.balikProyek, lcoe: s.lcoe, energiGwh: s.energiTahun1 / 1e6,

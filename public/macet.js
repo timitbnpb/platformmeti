@@ -2,7 +2,7 @@
    (pipa proyek_macet.mjs, rumus inti/macet_rumus.js); layar tidak menghitung ulang. Putusan kurator dari /api/macet/tinjauan: abaikan dan selesai
    menyembunyikan baris, pantau menambah pil. Bobot dan ambang berstatus Hipotesis (KPV gelombang 4 §3): kata "diduga" dan label Hipotesis wajib tampil.
    INP: pilihan dan nomor halaman berubah seketika; tabel digambar lewat nanti() (admin_tabel.js). */
-import { t, angka, tanggal } from "/i18n.js";
+import { t, angka, tanggal, bahasaData } from "/i18n.js";
 import { api, esc, ikon, nanti, galatHtml, hantuHtml } from "/inti/umum.js";
 import { khUbinHtml } from "/inti/kh.js";
 import { buktiHtml } from "/inti/bukti.js";
@@ -14,6 +14,14 @@ const PIL = { normal: "jm-pil-ok", waspada: "jm-pil-warn", tinggi: "jm-pil-bad",
 let potret = null;
 /** Potret dimuat sekali; gagal = dibuang supaya bisa dicoba lagi. */
 export const muatMacet = () => (potret ??= fetch("/data/proyek_macet.json").then((r) => { if (!r.ok) throw new Error(String(r.status)); return r.json(); }).catch((e) => { potret = null; throw e; }));
+/** Hasil uji balik skor (analisis_macet.json + teks_macet.json), dimuat hanya saat tab dibuka; gagal = catatan tidak tampil. */
+const muatUji = () => Promise.all(["analisis_macet", "teks_macet"].map((n) => fetch(`/data/${n}.json`).then((r) => (r.ok ? r.json() : Promise.reject())))).then(([a, teks]) => ({ u: a.uji, teks })).catch(() => null);
+export function ujiHtml(uji, bahasa) {
+  const u = uji?.u, teks = u && (uji.teks[bahasa] || uji.teks.id), k = teks?.["uji." + u.vonis];
+  if (!k) return "";
+  const isi = { k: u.k, bisa: u.burukTernilai, kena: u.skor.kena, ditandai: u.skor.ditandai };
+  return `<p class="mc-asal mc-uji">${ikon("peringatan", 16)}<span>${esc(k.replace(/\{(\w+)\}/g, (_, n) => angka(isi[n] ?? 0)))} <a href="/analisis-lima?a=macet">${esc(teks["uji.rinci"])}</a></span></p>`;
+}
 export const skorTeks = (s) => angka(s, { desimal: 2 });
 /** Pil kelas bertulisan "Diduga macet: <kelas>" (bukan warna saja). normal = "Belum ada tanda macet". */
 export const pilKelasHtml = (kelas) => `<span class="jm-pil ${PIL[kelas] || "jm-pil-mati"}">${esc(kelas === "normal" ? t("mc.kelas.normal") : t("mc.diduga", { kelas: t("mc.kelas." + kelas) }))}</span>`;
@@ -50,7 +58,7 @@ export async function pasang(panel = document.getElementById("pnMacet")) {
     const wadah = panel.querySelector("#mcDaftar"); if (!wadah) return;
     const isi = document.createElement("div"); wadah.replaceChildren(isi);
     pasangTabel(isi, { baris: tampil(), per: 10, kosong: S.saring === "peringatan" ? "mc.kosong" : "mc.kosong_saring", satuan: "jm.pag.u.proyek", awal: { k: "skor", arah: -1 }, kolom: [
-      { k: "nama", judul: t("mc.k.proyek"), tampil: (r) => `<a class="mc-nama" href="/p/${encodeURIComponent(r.id)}">${esc(r.nama)}</a><span class="mc-meta">${r.teknologi ? pilTekHtml(r.teknologi) : ""}${r.provinsi ? `<span>${ikon("lokasi", 14)}${esc(r.provinsi)}</span>` : ""}</span>` },
+      { k: "nama", judul: t("mc.k.proyek"), tampil: (r) => `${r.profil === false ? `<b class="mc-nama">${esc(r.nama)}</b>` : `<a class="mc-nama" href="/p/${encodeURIComponent(r.id)}">${esc(r.nama)}</a>`}<span class="mc-meta">${r.teknologi ? pilTekHtml(r.teknologi) : ""}${r.provinsi ? `<span>${ikon("lokasi", 14)}${esc(r.provinsi)}</span>` : ""}</span>` },
       { k: "skor", judul: t("mc.k.skor"), num: true, tampil: (r) => `<b class="mc-skor">${esc(skorTeks(r.skor))}</b>` },
       { k: "kelas", judul: t("mc.k.kelas"), nilai: (r) => KELAS_MACET.indexOf(r.kelas), tampil: (r) => `<span class="mc-pil">${pilKelasHtml(r.kelas)}${S.putusan.get(r.id) === "pantau" ? `<span class="jm-pil jm-pil-mati">${esc(t("mc.dipantau"))}</span>` : ""}${r.naik ? `<span class="jm-pil jm-pil-warn">${esc(t("mc.naik"))}</span>` : ""}</span>` },
       { k: "komponen", judul: t("mc.k.komponen"), urut: false, tampil: (r) => komponenHtml(r.komponen) },
@@ -59,8 +67,8 @@ export async function pasang(panel = document.getElementById("pnMacet")) {
   }
   async function muat() {
     try {
-      const [d, tj] = await Promise.all([muatMacet(), api("/api/macet/tinjauan").catch(() => ({ baris: [] }))]);
-      S.d = d; S.putusan = new Map(tj.baris.map((x) => [x.proyek_id, x.putusan]));
+      const [d, tj, uji] = await Promise.all([muatMacet(), api("/api/macet/tinjauan").catch(() => ({ baris: [] })), muatUji()]);
+      S.d = d; S.uji = uji; S.putusan = new Map(tj.baris.map((x) => [x.proyek_id, x.putusan]));
     } catch { panel.innerHTML = galatHtml("layanan"); delete panel.dataset.siap; return; }
     nanti(gambar);
   }
@@ -71,6 +79,7 @@ export async function pasang(panel = document.getElementById("pnMacet")) {
         <p class="jm-kh-ey">${ikon("peringatan", 16)}<span>${esc(t("mc.eyebrow"))}</span></p><h2 id="mcJ">${esc(t("mc.judul"))}</h2>
         <p class="jm-kh-lead">${esc(t("mc.lead"))}</p></div>${khUbinHtml([{ ikon: "peringatan", nilai: angka(n("waspada")), label: t("mc.u.waspada") }, { ikon: "peringatan", nilai: angka(n("tinggi") + n("kritis")), label: t("mc.u.tinggi") }, { ikon: "tabel", nilai: angka(S.d.baris.length), label: t("mc.u.dinilai") }])}</section>
       <p class="mc-asal">${ikon("info", 16)}<span>${esc(t("mc.asal", { tgl: tanggal(S.d.dibangun_pada), dinilai: angka(S.d.baris.length), tak: angka(m.tak_dinilai ?? 0) }))} ${buktiHtml("hipotesis")}</span></p>
+      ${ujiHtml(S.uji, bahasaData())}
       ${caraHtml(m)}
       <section class="jm-ex" aria-labelledby="mcDaftarJ"><header class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey">${ikon("daftar", 14)}${esc(t("mc.daftar.ey"))}</span><h3 class="jm-ex-j" id="mcDaftarJ">${esc(t("mc.daftar.j"))}</h3><p class="jm-ex-sub">${esc(t("mc.daftar.sub"))}</p></div>
         <div class="jm-ex-aksi"><label class="sr" for="mcSaring">${esc(t("mc.saring"))}</label><select class="jm-pilih" id="mcSaring" data-ikon="status">${OPSI.map((k) => `<option value="${esc(k)}"${k === S.saring ? " selected" : ""}>${esc(t("mc.saring." + k))}</option>`).join("")}</select></div></header>
