@@ -605,7 +605,7 @@
    "bukti": "resmi"
   },
   "d_stat": {
-   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi",
+   "judul": "Statistik Ketenagalistrikan 2025: kapasitas terpasang per provinsi",
    "penerbit": "Ditjen Ketenagalistrikan ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -1717,8 +1717,8 @@
     {
      "k": "terpasang_mw",
      "l": {
-      "id": "Terpasang PLTB 2024 (MW)",
-      "en": "Installed PLTB 2024 (MW)"
+      "id": "Terpasang PLTB 2025 (MW)",
+      "en": "Installed PLTB 2025 (MW)"
      },
      "num": true,
      "d": 0
@@ -2457,8 +2457,8 @@
     }
    ],
    "catatan": {
-    "id": "Proyek dan MW dari basis proyek METI (status apa pun, bukan hanya beroperasi); terpasang dari Statistik Ketenagalistrikan 2024 (semua pengusaha); potensi dari RUEN 2015 atau HEESI 2025 (sumbernya tertera di basis peluang). Sel kosong berarti tidak ada angka terbuka.",
-    "en": "Projects and MW come from the METI project base (any status, not only operating); installed from the 2024 Electricity Statistics (all operators); potential from RUEN 2015 or HEESI 2025 (source recorded in the opportunity base). An empty cell means no open figure."
+    "id": "Proyek dan MW dari basis proyek METI (status apa pun, bukan hanya beroperasi); terpasang dari Statistik Ketenagalistrikan 2025 (semua pengusaha); potensi dari RUEN 2015 atau HEESI 2025 (sumbernya tertera di basis peluang). Sel kosong berarti tidak ada angka terbuka.",
+    "en": "Projects and MW come from the METI project base (any status, not only operating); installed from the 2025 Electricity Statistics (all operators); potential from RUEN 2015 or HEESI 2025 (source recorded in the opportunity base). An empty cell means no open figure."
    }
   },
   "9": {

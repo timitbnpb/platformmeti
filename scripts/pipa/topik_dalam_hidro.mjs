@@ -45,7 +45,7 @@ function isi(d, SUMBER, ambilSumber) {
   ]), ['ed']);
 
   ke(d, '4', 'teks', 'paragraf', P([
-    [`Terpasang ${fmt(k25.kapasitas_mw)} MW pada 2025 (IRENA), naik dari ${fmt(k24.kapasitas_mw)} MW pada 2024; Statistik Ketenagalistrikan 2024 mencatat ${fmt(stat)} MW PLTA/M semua pengusaha, selisih angka karena cakupan sumber berbeda.`, `Installed ${fmtE(k25.kapasitas_mw)} MW in 2025 (IRENA), up from ${fmtE(k24.kapasitas_mw)} MW in 2024; the 2024 Electricity Statistics records ${fmtE(stat)} MW of PLTA/M for all operators, the gap arising from differing source coverage.`],
+    [`Terpasang ${fmt(k25.kapasitas_mw)} MW pada 2025 (IRENA), naik dari ${fmt(k24.kapasitas_mw)} MW pada 2024; Statistik Ketenagalistrikan 2025 mencatat ${fmt(stat)} MW PLTA/M semua pengusaha, selisih angka karena cakupan sumber berbeda.`, `Installed ${fmtE(k25.kapasitas_mw)} MW in 2025 (IRENA), up from ${fmtE(k24.kapasitas_mw)} MW in 2024; the 2025 Electricity Statistics records ${fmtE(stat)} MW of PLTA/M for all operators, the gap arising from differing source coverage.`],
     ['Tiga skala berjalan berbeda: PLTA besar berwaduk (megaproyek, sering bergeser), PLTM aliran sungai (proyek IPP menengah) dan PLTMH komunitas (kecil, rawan mati tanpa pengelola). Kebijakan yang cocok untuk satu skala jarang cocok untuk yang lain.', 'Three scales behave differently: large reservoir hydro (megaprojects that often slip), run-of-river PLTM (mid-size IPP projects) and community PLTMH (small, prone to die without a manager). A policy fitting one scale seldom fits another.'],
   ]), ['kap', 'd_stat', 'ed']);
 

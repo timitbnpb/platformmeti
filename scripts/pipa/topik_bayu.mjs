@@ -74,11 +74,11 @@ export const SUMBER = {
 
 /* ---------- angka turunan dari berkas repo ---------- */
 const sul = stat0.baris.find((b) => b.provinsi === 'Sulawesi Selatan');
-const prodSul = sul.produksi_pln_gwh.PLTB, kapSul = sul.kapasitas_terpasang_mw.PLTB;
+const prodSul = sul.produksi_pln_gwh.PLTB, kapSul = sul.kapasitas_2024_mw.PLTB;
 const totProd = Object.entries(sul.produksi_pln_gwh).filter(([k]) => k !== 'total').reduce((a, [, v]) => a + (v || 0), 0);
 const fkSul = ID_ISO((prodSul / (kapSul * 8.76)) * 100);
 const pangsaProdSul = ID_ISO((prodSul / totProd) * 100);
-const pangsaKapSul = ID_ISO((kapSul / sul.kapasitas_terpasang_mw.total) * 100);
+const pangsaKapSul = ID_ISO((kapSul / sul.kapasitas_2024_mw.total) * 100);
 const bayuIrena = Object.fromEntries(kap0.baris.filter((b) => b.teknologi === 'bayu').map((b) => [b.tahun, b.kapasitas_mw]));
 const ember = baca('ember_bulanan.json').baris.filter((b) => b.sumber_listrik === 'Wind').reduce((a, b) => ({ ...a, [b.tahun]: b.generasi_twh }), {});
 const kap2024 = bayuIrena[2024];

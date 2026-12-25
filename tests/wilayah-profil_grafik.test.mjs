@@ -91,7 +91,7 @@ test("muat profil organisasi: semua berkas diminta sebelum await pertama", () =>
 test("tahun per orang ditulis rentang; lebar segmen 100% tidak pernah melebihi 100", () => {
   const k = data("kelistrikan").baris;
   assert.equal(M.rentangTahun(k, "penduduk_tahun"), "2025");
-  assert.equal(M.rentangTahun(k, "kapasitas_tahun"), "2024");
+  assert.equal(M.rentangTahun(k, "kapasitas_tahun"), "2025");
   assert.equal(M.rentangTahun([{ t: null }, { t: "2025" }], "t"), "-");
   const lebar = (a) => jumlah(a.map((v) => Number(M.lantai2(v).toFixed(2))));
   for (const x of M.bauranEbt(data("wilayah").baris).rows) assert.ok(lebar(x.bagian.map((b) => b.persen)) <= 100 + 1e-9, x.nama);

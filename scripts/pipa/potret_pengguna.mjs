@@ -68,12 +68,12 @@ export function bandingProvinsi(W = J('wilayah.json'), P = J('peluang.json'), A 
   const baris = W.baris.map((w) => {
     const p = pl.get(w.kode), a = ak.get(w.kode), kap = w.listrik?.kapasitas_jenis_mw, ebt = w.terpasang_mw?.nilai ?? null;
     const bpp = p?.bpp, nas = bpp?.nasional_rp_kwh ?? null;
-    // Pangsa: pembilang dan penyebut setahun dan sesumber (Tabel 22, sama dengan rued_capaian).
+    // Pangsa: pembilang dan penyebut setahun dan sesumber (Tabel 16 edisi 2025, sama dengan rued_capaian).
     const ebtSistem = kap ? ['plta', 'pltb', 'plt_bio', 'pltp', 'plts'].reduce((s, j) => s + (kap[j] || 0), 0) : null;
     return {
       kode: w.kode, nama: w.nama,
       ebt: { terpasang_mw: ebt, per_teknologi_mw: w.per_teknologi_mw ?? null, tahun: w.terpasang_mw?.tahun ?? null, sumber_id: 'heesi2025' },
-      sistem: { kapasitas_total_mw: kap?.total ?? null, ebt_mw: ebtSistem, tahun: kap?.tahun ?? null, pangsa_ebt_persen: kap?.total ? bulat((ebtSistem / kap.total) * 100) : null, sumber_id: 'statlistrik2024', tingkat_bukti: 'EST', catatan: 'Kapasitas energi terbarukan dibagi kapasitas semua jenis, keduanya Statistik Ketenagalistrikan 2024' },
+      sistem: { kapasitas_total_mw: kap?.total ?? null, ebt_mw: ebtSistem, tahun: kap?.tahun ?? null, pangsa_ebt_persen: kap?.total ? bulat((ebtSistem / kap.total) * 100) : null, sumber_id: 'statlistrik2025', tingkat_bukti: 'EST', catatan: 'Kapasitas energi terbarukan dibagi kapasitas semua jenis, keduanya Statistik Ketenagalistrikan 2025' },
       tarif: {
         bpp_rp_kwh: bpp?.nilai_rp_kwh ?? null, tahun_bpp: bpp?.tahun_bpp ?? null, kepmen: bpp?.kepmen ?? null, nasional_rp_kwh: nas,
         selisih_persen_vs_nasional: bpp?.nilai_rp_kwh != null && nas ? bulat(((bpp.nilai_rp_kwh - nas) / nas) * 100) : null,
@@ -91,6 +91,7 @@ export function bandingProvinsi(W = J('wilayah.json'), P = J('peluang.json'), A 
   const sumber = [
     { id: 'heesi2025', judul: 'Handbook of Energy and Economic Statistics of Indonesia 2025, Tabel 6.4.9', url: 'https://www.esdm.go.id/assets/media/content/content-handbook-of-energy-and-economic-statistics-of-indonesia-2025.pdf', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
     { id: 'statlistrik2024', judul: 'Statistik Ketenagalistrikan 2024, Ditjen Ketenagalistrikan ESDM (Tabel 7, 9, 22)', url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
+    { id: 'statlistrik2025', judul: 'Statistik Ketenagalistrikan 2025, Ditjen Ketenagalistrikan ESDM (Tabel 16)', url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/2026/download/dokumen/7VS0EaZOxl_02122026022802.pdf', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
     { id: 'bps-penerangan', judul: 'BPS Susenas, Persentase Rumah Tangga Menurut Provinsi dan Sumber Penerangan 2025', url: 'https://www.bps.go.id/id/statistics-table/2/NzgxIzI=/persentase-rumah-tangga-menurut-provinsi-dan-sumber--penerangan--persen-.html', tanggal: '2026-12-25', tingkat_bukti: 'resmi' },
     { id: 'kepmen-bpp', judul: 'Kepmen ESDM 169.K/HK.02/MEM.M/2021 (BPP pembangkitan 2020), transkripsi di data peluang METI', url: 'https://jdih.esdm.go.id/', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },
     { id: 'perpres112', judul: 'Perpres 112/2022 Lampiran II (faktor lokasi F)', url: 'https://peraturan.bpk.go.id/Details/225308', tanggal: W.dibangun_pada, tingkat_bukti: 'resmi' },

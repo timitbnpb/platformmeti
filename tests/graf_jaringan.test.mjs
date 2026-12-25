@@ -169,7 +169,7 @@ const bauranSis = (o) => o.energi.bauran.sistem[0];
 test('bauran sistem: faktor kapasitas > 1 atau MW 0 = tidak_dihitung beralasan; yang sehat dihitung', () => {
   const sehat = bauranSis(dunia());
   assert.ok(!sehat.tidak_dihitung && sehat.faktor_kapasitas > 0 && sehat.faktor_kapasitas <= 1, `fixture sehat: fk ${sehat.faktor_kapasitas}`);
-  const c = ctx(); c.statistik.baris.forEach((b) => { b.kapasitas_terpasang_mw.total = 1; });
+  const c = ctx(); c.statistik.baris.forEach((b) => { b.kapasitas_2024_mw.total = 1; });
   const fk = bauranSis(dunia(c));
   assert.equal(fk.tidak_dihitung, true, 'produksi 10500 GWh pada kapasitas 2 MW (fk > 1) harus ditolak');
   assert.match(fk.alasan, /Faktor kapasitas/);

@@ -13,7 +13,7 @@ export const elemen = () => [
   way(209, [106.0, -8.2], [106.1, -8.2], 1),
 ];
 const kotak = (w, e) => ({ type: 'Feature', properties: { kode: w[0] }, geometry: { type: 'Polygon', coordinates: [[[w[1], -8.5], [e, -8.5], [e, -6], [w[1], -6], [w[1], -8.5]]] } });
-const baris = (kode, nama, wil, total, kap) => ({ kode, provinsi: nama, wilayah_pln: [wil], produksi_pln_gwh: { total, PLTU: total * 0.8, PLTS: total * 0.2 }, kapasitas_terpasang_mw: { total: kap } });
+const baris = (kode, nama, wil, total, kap) => ({ kode, provinsi: nama, wilayah_pln: [wil], produksi_pln_gwh: { total, PLTU: total * 0.8, PLTS: total * 0.2 }, kapasitas_terpasang_mw: { total: kap }, kapasitas_2024_mw: { total: kap } });
 export const ctx = () => ({
   organisasi: { baris: [] },
   provinsi: { features: [kotak(['32', 106], 108), kotak(['33', 108], 110)] },

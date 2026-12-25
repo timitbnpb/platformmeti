@@ -38,7 +38,7 @@ test('statistik_pln: kapasitas dan produksi cocok total nasional sumber', () => 
   assert.equal(j.baris.length, 38);
   j.baris.forEach(b => { wajibSumber(b); assert.ok(b.kapasitas_terpasang_mw && b.produksi_pln_gwh, b.provinsi); });
   const kap = j.baris.reduce((a, b) => a + b.kapasitas_terpasang_mw.total, 0);
-  assert.ok(Math.abs(kap - 100649) <= 5, 'kapasitas nasional 100.649 MW, dapat ' + kap);
+  assert.ok(Math.abs(kap - 107499) <= 5, 'kapasitas nasional 107.499 MW (2025), dapat ' + kap);
   const prod = j.baris.reduce((a, b) => a + b.produksi_pln_gwh.total, 0);
   assert.ok(Math.abs(prod - 343891.75) < 1, 'produksi ' + prod);
   const jual = j.wilayah_pln.reduce((a, w) => a + w.penjualan_gwh, 0);

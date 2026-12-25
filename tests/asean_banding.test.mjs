@@ -52,7 +52,7 @@ test("deret: tahun kosong null bukan nol; negara tak dikenal diabaikan", () => {
 test("ruedBanding: hanya yang berangka dua-duanya; sama dengan rued_capaian.json", () => {
   const r = ruedBanding(baca("target_realisasi.json").rued), asli = baca("rued_capaian.json").baris;
   assert.equal(r.rows.length, asli.filter((x) => x.target_2025_persen != null && x.realisasi_persen != null).length);
-  assert.deepEqual([r.rows.length, r.total, r.tanpaTarget, r.capai], [26, 29, 3, 9]);
+  assert.deepEqual([r.rows.length, r.total, r.tanpaTarget, r.capai], [26, 29, 3, 10]);
   assert.equal(r.tanpaReal, 0);
   assert.equal(new Set(r.rows.map((x) => x.kode)).size, r.rows.length);
   for (const urut of [[null, 14], [14, null]]) assert.equal(ruedBanding(urut.map((target) => ({ kode: "65", target, realisasi: 1.6 }))).rows[0].target, 14);

@@ -33,7 +33,9 @@ export function bangun(D) {
   const kap24 = kap.find((x) => x.tahun === 2024); // baris Statistik Ketenagalistrikan terakhir: riwayat sekaligus penyebut yang sebanding
   const heesi = D.wilayah.baris.map((w) => w.terpasang_mw).filter(Boolean), sHeesi = heesi[0];
   const statPln = D.statistik_pln;
-  const totalMw = bulat(jumlah(statPln.baris.map((b) => b.kapasitas_terpasang_mw.total)), 0);
+  const totalMw = bulat(jumlah(statPln.baris.map((b) => b.kapasitas_terpasang_mw.total)), 0), thMw = statPln.baris[0].kapasitas_tahun;
+  // porsi EBT: pembilang kap24 (2024), maka penyebutnya juga 2024
+  const totalMw24 = bulat(jumlah(statPln.baris.map((b) => b.kapasitas_2024_mw.total)), 0);
   const target = (id) => tg.target.find((t) => t.id === id);
   const tgt = (id) => { const t = target(id); return { t, sumber: sumberTg(t.dokumen) }; };
   const barisAktif = kanonik(D.proyek_terpadu).filter(aktif), ag = agregat(barisAktif.filter(terbarukan)), tp = D.proyek_terpadu.dibangun_pada, th = Number(tp.slice(0, 4));
@@ -76,13 +78,13 @@ export function bangun(D) {
   tambah('kapasitas_pembangkit_total', 'kapasitas', T('Kapasitas pembangkit terpasang, semua jenis', 'Installed power capacity, all sources'),
     T('Jumlah 38 provinsi, PLN dan non-PLN, semua jenis pembangkit.', 'Sum of 38 provinces, PLN and non-PLN, all plant types.'),
     total25, 'MW', h.tahun, sH, 'resmi', {
-      pembanding: [banding('Statistik Ketenagalistrikan ESDM', totalMw, kap24.tahun, statPln.url, 'Riwayat; cakupan Statistik Ketenagalistrikan.'),
+      pembanding: [banding('Statistik Ketenagalistrikan ESDM', totalMw, thMw, statPln.url_kapasitas, 'Cakupan Statistik Ketenagalistrikan.'),
         banding('IRENA', irenaMw((b) => ['total_ebt', 'total_non_ebt'].includes(b.teknologi)), irenaTh, sIrena.url, 'Metode dan cakupan IRENA.')] });
   const pangsaIrena = akhir(D.kapasitas_tren.pangsa);
   tambah('pangsa_kapasitas_terbarukan', 'kapasitas', T('Porsi terbarukan dalam kapasitas pembangkit', 'Renewable share of installed capacity'),
     T('Kapasitas energi terbarukan dibagi kapasitas semua jenis, keduanya HEESI Kementerian ESDM.', 'Renewable capacity divided by total capacity, both from the Energy Ministry HEESI handbook.'),
     bulat(ebt25 / total25 * 100, 1), '%', h.tahun, sH, 'turunan', {
-      pembanding: [banding('Statistik Ketenagalistrikan ESDM', bulat(kap24.total_ebt_mw / totalMw * 100, 1), kap24.tahun, stat.url, 'Riwayat; cakupan Statistik Ketenagalistrikan.'),
+      pembanding: [banding('Statistik Ketenagalistrikan ESDM', bulat(kap24.total_ebt_mw / totalMw24 * 100, 1), kap24.tahun, stat.url, 'Riwayat; cakupan Statistik Ketenagalistrikan.'),
         banding('IRENA', pangsaIrena.nilai, pangsaIrena.tahun, sIrena.url, 'Metode dan cakupan IRENA.')] });
   for (const [id, kolom, tek, nama] of [['surya', 'surya_mw', 'surya', T('surya', 'solar')], ['hidro', 'hidro_mw', 'hidro', T('hidro', 'hydro')], ['panas_bumi', 'panas_bumi_mw', 'panas-bumi', T('panas bumi', 'geothermal')], ['bayu', 'bayu_mw', 'bayu', T('bayu', 'wind')], ['bioenergi', 'bioenergi_mw', 'bioenergi', T('bioenergi', 'bioenergy')]])
     tambah(`kapasitas_${id}`, 'kapasitas', T(`Kapasitas terpasang ${nama.id}`, `Installed ${nama.en} capacity`),

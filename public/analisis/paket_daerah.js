@@ -179,7 +179,7 @@ export const hitung = {
       const mw = jumlah(pr.get(r.kode) ?? [], (x) => x.mw);
       return { label: r.provinsi, a: persen(r.ebt_mw, r.total_mw), b: persen(r.ebt_mw + mw, r.total_mw + mw), target: r.target_akhir.persen };
     });
-    return { baris: turun(b, (x) => x.b - x.a), kepA: n("Porsi kapasitas 2024", "Capacity share 2024", "2024年装机占比"), kepB: n("Bila semua proyek jadi", "If all projects are built", "项目全部建成后"),
+    return { baris: turun(b, (x) => x.b - x.a), kepA: n("Porsi kapasitas 2025", "Capacity share 2025", "2025年装机占比"), kepB: n("Bila semua proyek jadi", "If all projects are built", "项目全部建成后"),
       ringkas: { nilai: b.filter((x) => x.b >= x.target).length, nama: `${b.length}` } };
   },
   "daerah-izin-operasi": (d) => {

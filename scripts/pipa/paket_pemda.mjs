@@ -131,7 +131,7 @@ export function bangun(d) {
       bobot: BOBOT, ambang: AMBANG, min_komponen: MIN_KOMPONEN,
     },
     sumber: [
-      { id: 'rued', judul: 'Perda RUED provinsi dan capaian pangsa kapasitas energi terbarukan', penerbit: 'peraturan.bpk.go.id; Statistik Ketenagalistrikan 2024 (ESDM)', tahun: 2024, url: 'https://peraturan.bpk.go.id/' },
+      { id: 'rued', judul: 'Perda RUED provinsi dan capaian pangsa kapasitas energi terbarukan', penerbit: 'peraturan.bpk.go.id; Statistik Ketenagalistrikan 2025 (ESDM)', tahun: 2025, url: 'https://peraturan.bpk.go.id/' },
       { id: 'gatrik', judul: 'Statistik Ketenagalistrikan Tahun 2024', penerbit: 'Ditjen Ketenagalistrikan, Kementerian ESDM', tahun: 2024, url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf' },
       { id: 'proyek', judul: 'Direktori proyek energi terbarukan METI (RUPTL 2025-2034, GEM, berita)', penerbit: 'METI', tahun: 2026, url: '/proyek' },
       { id: 'regulasi', judul: 'Direktori regulasi METI (peraturan.bpk.go.id)', penerbit: 'METI', tahun: 2026, url: '/regulasi' },

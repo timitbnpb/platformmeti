@@ -1,5 +1,5 @@
 // public/data/kelistrikan.json: 38 provinsi. Tanpa jaringan; tanggal dari masukan.
-// Masukan: data/strategis/kelistrikan_2024.json (Statistik Ketenagalistrikan 2024: Tabel 7, 37, 42, 38) + public/data/wilayah.json (penduduk, PDRB, kapasitas).
+// Masukan: data/strategis/kelistrikan_2024.json (Statistik Ketenagalistrikan 2024: Tabel 7, 37, 42, 38) + public/data/wilayah.json (penduduk, PDRB, kapasitas 2025).
 //   node scripts/pipa/data_kelistrikan.mjs <tgl>
 import { pasang, bacaPelengkap } from './pelengkap.mjs';
 import { pertahankanDiperbarui } from './transaksi.mjs';
@@ -11,6 +11,7 @@ const baca = (p) => JSON.parse(fs.readFileSync(path.join(ROOT, p), 'utf8'));
 const URL_STAT = 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf';
 export const SUMBER = [
   { id: 'stat-ketenagalistrikan-2024', judul: 'Statistik Ketenagalistrikan Tahun 2024 (Tabel 7, 22, 37, 38, 42)', penerbit: 'Direktorat Jenderal Ketenagalistrikan, Kementerian ESDM', tahun: 2024, url: URL_STAT },
+  { id: 'stat-ketenagalistrikan-2025', judul: 'Statistik Ketenagalistrikan Tahun 2025 (Tabel 16, kapasitas terpasang)', penerbit: 'Direktorat Jenderal Ketenagalistrikan, Kementerian ESDM', tahun: 2025, url: 'https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/2026/download/dokumen/7VS0EaZOxl_02122026022802.pdf' },
   { id: 'wilayah-json', judul: 'Penduduk dan PDRB provinsi 2025 (tabel BPS, dirangkum di data wilayah METI)', penerbit: 'Badan Pusat Statistik', tahun: 2025, url: '/data/wilayah.json' },
 ];
 export function bangun(seed, wilayah, tanggal) {
@@ -29,7 +30,7 @@ export function bangun(seed, wilayah, tanggal) {
       penduduk, penduduk_tahun: w?.identitas?.penduduk_tahun ?? null, pdrb_triliun_rp: w?.identitas?.pdrb?.triliun ?? null, pdrb_tahun: w?.identitas?.pdrb?.tahun ?? null,
       kapasitas_terpasang_mw: w?.listrik?.kapasitas_jenis_mw?.total ?? null, kapasitas_tahun: w?.listrik?.kapasitas_jenis_mw?.tahun ?? null,
       konsumsi_per_kapita_kwh_est: penjualan && penduduk ? Math.round((penjualan * 1e6) / penduduk) : null,
-      sumber: { rasio_elektrifikasi: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: seed.halaman.rasio }, penjualan_pelanggan: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: seed.halaman.penjualan + '; ' + seed.halaman.pelanggan }, penduduk_pdrb: { sumber_id: 'wilayah-json', tahun: 2025 }, kapasitas: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: 'Tabel 22 hlm 22' } },
+      sumber: { rasio_elektrifikasi: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: seed.halaman.rasio }, penjualan_pelanggan: { sumber_id: 'stat-ketenagalistrikan-2024', tahun: 2024, halaman: seed.halaman.penjualan + '; ' + seed.halaman.pelanggan }, penduduk_pdrb: { sumber_id: 'wilayah-json', tahun: 2025 }, kapasitas: { sumber_id: 'stat-ketenagalistrikan-2025', tahun: 2025, halaman: 'Tabel 16 hlm 34' } },
       penerangan_bps: w?.penerangan ? { pln: w.penerangan.pln, non_pln: w.penerangan.non_pln, tanpa: w.penerangan.tanpa, tahun: w.penerangan.tahun, url: w.penerangan.url } : null,
       tingkat_bukti: 'resmi',
     };

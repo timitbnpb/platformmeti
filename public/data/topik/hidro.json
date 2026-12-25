@@ -664,7 +664,7 @@
    "bukti": "resmi"
   },
   "d_stat": {
-   "judul": "Statistik Ketenagalistrikan 2024: kapasitas terpasang per provinsi",
+   "judul": "Statistik Ketenagalistrikan 2025: kapasitas terpasang per provinsi",
    "penerbit": "Ditjen Ketenagalistrikan ESDM",
    "url": "https://gatrik.esdm.go.id/",
    "tanggal": "2026-11-07",
@@ -1354,8 +1354,8 @@
      "en": "Costs are front-loaded (civil works, dam, resettlement) and risks are geological, hydrological and social. Success and failure are often decided long before turbines are installed."
     },
     {
-     "id": "Terpasang 7.587 MW pada 2025 (IRENA), naik dari 7.052 MW pada 2024; Statistik Ketenagalistrikan 2024 mencatat 7.058 MW PLTA/M semua pengusaha, selisih angka karena cakupan sumber berbeda.",
-     "en": "Installed 7,587 MW in 2025 (IRENA), up from 7,052 MW in 2024; the 2024 Electricity Statistics records 7,058 MW of PLTA/M for all operators, the gap arising from differing source coverage."
+     "id": "Terpasang 7.587 MW pada 2025 (IRENA), naik dari 7.052 MW pada 2024; Statistik Ketenagalistrikan 2025 mencatat 7.598 MW PLTA/M semua pengusaha, selisih angka karena cakupan sumber berbeda.",
+     "en": "Installed 7,587 MW in 2025 (IRENA), up from 7,052 MW in 2024; the 2025 Electricity Statistics records 7,598 MW of PLTA/M for all operators, the gap arising from differing source coverage."
     },
     {
      "id": "Tiga skala berjalan berbeda: PLTA besar berwaduk (megaproyek, sering bergeser), PLTM aliran sungai (proyek IPP menengah) dan PLTMH komunitas (kecil, rawan mati tanpa pengelola). Kebijakan yang cocok untuk satu skala jarang cocok untuk yang lain.",
@@ -1781,8 +1781,8 @@
     {
      "k": "terpasang_mw",
      "l": {
-      "id": "Terpasang PLTA/M 2024 (MW)",
-      "en": "Installed PLTA/M 2024 (MW)"
+      "id": "Terpasang PLTA/M 2025 (MW)",
+      "en": "Installed PLTA/M 2025 (MW)"
      },
      "num": true,
      "d": 0
@@ -1814,7 +1814,7 @@
      "proyek": 3,
      "mw": 253,
      "operasi_mw": 0,
-     "terpasang_mw": 38,
+     "terpasang_mw": 37,
      "potensi_mw": 5062,
      "potensi2_mw": 1538
     },
@@ -1858,7 +1858,7 @@
      "proyek": 3,
      "mw": 637,
      "operasi_mw": 350,
-     "terpasang_mw": 1,
+     "terpasang_mw": 496,
      "potensi_mw": null,
      "potensi2_mw": 447
     },
@@ -1880,7 +1880,7 @@
      "proyek": 6,
      "mw": 469,
      "operasi_mw": 215,
-     "terpasang_mw": 308,
+     "terpasang_mw": 323,
      "potensi_mw": null,
      "potensi2_mw": 108
     },
@@ -1891,7 +1891,7 @@
      "proyek": 4,
      "mw": 177,
      "operasi_mw": 147,
-     "terpasang_mw": 206,
+     "terpasang_mw": 209,
      "potensi_mw": null,
      "potensi2_mw": 352
     },
@@ -1935,7 +1935,7 @@
      "proyek": 18,
      "mw": 2891,
      "operasi_mw": 1943,
-     "terpasang_mw": 2285,
+     "terpasang_mw": 2299,
      "potensi_mw": 2861,
      "potensi2_mw": 647
     },
@@ -1946,7 +1946,7 @@
      "proyek": 9,
      "mw": 410,
      "operasi_mw": 181,
-     "terpasang_mw": 372,
+     "terpasang_mw": 373,
      "potensi_mw": 813,
      "potensi2_mw": 1044
     },
@@ -1968,7 +1968,7 @@
      "proyek": 10,
      "mw": 464,
      "operasi_mw": 250,
-     "terpasang_mw": 307,
+     "terpasang_mw": 308,
      "potensi_mw": 525,
      "potensi2_mw": 1142
     },
@@ -2001,7 +2001,7 @@
      "proyek": 3,
      "mw": 4,
      "operasi_mw": 0,
-     "terpasang_mw": 19,
+     "terpasang_mw": 18,
      "potensi_mw": null,
      "potensi2_mw": 31
     },
@@ -2012,7 +2012,7 @@
      "proyek": 3,
      "mw": 7,
      "operasi_mw": 0,
-     "terpasang_mw": 10,
+     "terpasang_mw": 12,
      "potensi_mw": null,
      "potensi2_mw": 95
     },
@@ -2078,7 +2078,7 @@
      "proyek": 3,
      "mw": 80,
      "operasi_mw": 36,
-     "terpasang_mw": 63,
+     "terpasang_mw": 64,
      "potensi_mw": null,
      "potensi2_mw": 111
     },
@@ -2122,7 +2122,7 @@
      "proyek": 2,
      "mw": 12,
      "operasi_mw": 0,
-     "terpasang_mw": 7,
+     "terpasang_mw": 17,
      "potensi_mw": null,
      "potensi2_mw": 117
     },
@@ -2227,8 +2227,8 @@
     }
    ],
    "catatan": {
-    "id": "Proyek dan MW dari basis proyek METI (status apa pun, bukan hanya beroperasi); terpasang dari Statistik Ketenagalistrikan 2024 (semua pengusaha); potensi dari RUEN 2015 atau HEESI 2025 (sumbernya tertera di basis peluang). Sel kosong berarti tidak ada angka terbuka.",
-    "en": "Projects and MW come from the METI project base (any status, not only operating); installed from the 2024 Electricity Statistics (all operators); potential from RUEN 2015 or HEESI 2025 (source recorded in the opportunity base). An empty cell means no open figure."
+    "id": "Proyek dan MW dari basis proyek METI (status apa pun, bukan hanya beroperasi); terpasang dari Statistik Ketenagalistrikan 2025 (semua pengusaha); potensi dari RUEN 2015 atau HEESI 2025 (sumbernya tertera di basis peluang). Sel kosong berarti tidak ada angka terbuka.",
+    "en": "Projects and MW come from the METI project base (any status, not only operating); installed from the 2025 Electricity Statistics (all operators); potential from RUEN 2015 or HEESI 2025 (source recorded in the opportunity base). An empty cell means no open figure."
    }
   },
   "9": {
