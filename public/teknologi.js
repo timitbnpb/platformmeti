@@ -1,6 +1,7 @@
 /* /teknologi: hub. Satu kartu foto per teknologi menuju modul ujung ke ujung-nya (rumah tunggal; /teknologi/<kode>, /topik?id=<x> dan
    /pelacak?tek=<x> dialihkan 301 oleh src/alih_tek.js). Empat angka per kartu (proyek, MW tercatat, regulasi, beroperasi) dari proyek.json dan regulasi.json; gas dan PLTU dari data modulnya.
    INP: tanpa kontrol; kartu adalah tautan biasa. */
+import { fotoAttrHtml } from "/inti/foto.js";
 import { mwProyek } from "/inti/mw.js";
 import { aktif, barisRinci } from "/inti/agregat_proyek.js";
 import { t, angka } from "/i18n.js";
@@ -53,7 +54,7 @@ const sel = ([ik, v, kunci]) => v == null && ik === "proyek" ? `<span class="jm-
   : `<span><i>${ikon(ik, 16)}</i><b>${v == null ? esc(t("tk.kt.belum")) : esc(v)}</b><small>${esc(t(kunci))}</small></span>`;
 function kartu(k) {
   const nama = t("tk.nama." + k.kode);
-  const gambar = k.foto ? `<img src="/img/beranda/${esc(k.foto)}.webp" width="400" height="300" alt="" loading="lazy" decoding="async">` : `<span class="jm-tk-kt-ik">${ikonTek(k.ik)}</span>`;
+  const gambar = k.foto ? `<img ${fotoAttrHtml(`/img/beranda/${k.foto}.webp`, "(min-width:1600px) 512px, (min-width:1024px) 33vw, (min-width:560px) 50vw, 100vw")} width="400" height="300" alt=""${KARTU.indexOf(k) < 3 ? "" : ' loading="lazy"'} decoding="async">` : `<span class="jm-tk-kt-ik">${ikonTek(k.ik)}</span>`;
   return `<a class="jm-tk-kt" href="${esc(MODUL_TEK[k.kode])}" aria-label="${esc(t("tk.kt.buka", { nama }))}"><span class="jm-tk-kt-f">${gambar}<span class="jm-tk-kt-n"><i class="jm-tk-kt-ic">${ikonTek(k.ik || k.kode)}</i><b>${esc(nama)}</b></span></span><span class="jm-tk-kt-g">${angkaKartu(k).map(sel).join("")}</span></a>`;
 }
 function gambar() {

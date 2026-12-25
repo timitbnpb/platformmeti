@@ -24,4 +24,18 @@
 "md.sebar_k":"Rp/kWh. Horizontal axis: regional generation BPP {t} (MEMR Decree 169.K/2021), vertical axis: project LCOE from assumptions (hypothesis). Dots under the dashed line are cheaper than the local PLN cost. Dot area follows MW.",
 "md.lcoe":"LCOE (Rp/kWh)",
 "md.bpp":"Regional BPP {t} (Rp/kWh)"
+},
+"zh":{
+"md.irr_rentang":"按装机造价划分的 IRR",
+"md.rentang":"{a} 至 {b}",
+"md.ket_rentang":"装机造价 {r} 至 {t} US$/kW：IRR {a} 至 {b}",
+"md.capex":"主要装机造价：{n} US$/kW（范围 {r} 至 {t}），Technology Data for the Indonesian Power Sector 2024，能矿部与 DEA，2023 年价值。",
+"md.banding":"对照：{x}。",
+"md.strip_j":"IRR 高于 {d}% 折现率：{x}",
+"md.bagian":"{tek}：{n} 个中的 {a} 个",
+"md.strip_k":"每个点代表一个项目，点面积随 MW 变化。色带：装机造价从高到低时的 IRR 中位数。项目 IRR 不含债务，单位为百分比，假设截至 {tgl}，属假设值。来源：METI 投资室；装机造价取自 2024 年能矿部技术目录。",
+"md.sebar_j":"{n} 个项目中有 {a} 个的 LCOE 低于区域 BPP：{x}",
+"md.sebar_k":"Rp/kWh。横轴：{t} 年区域发电 BPP（能矿部决定 169.K/2021），纵轴：按假设计算的项目 LCOE（假设值）。虚线下方的点低于当地 PLN 成本。点面积随 MW 变化。",
+"md.lcoe":"LCOE（Rp/kWh）",
+"md.bpp":"{t} 年区域 BPP（Rp/kWh）"
 }}

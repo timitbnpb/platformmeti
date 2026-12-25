@@ -19,7 +19,13 @@ const RUTE = { isu: (k) => "/isu#" + encodeURIComponent(k), proyek: (k) => "/p/"
 /* ---------- indeks malas ---------- */
 const data = {}; // jenis -> Promise<json>
 const idx = {}; // jenis -> { byId: Map(id -> rekam), byNama: Map(norm -> id) }
-const muatJson = (j) => (data[j] ??= fetch(`/data/${SUMBER[j]}.json`).then((r) => r.json()).catch(() => { delete data[j]; return { baris: [] }; }));
+/* Indeks nama cukup versi ringkas organisasi; graf hubungan membaca pengurus. Halaman yang sudah memuat organisasi utuh memanggil pakaiUtuh() supaya tidak mengunduh dua berkas. */
+let utuh = false;
+export const pakaiUtuh = () => { utuh = true; };
+const muatJson = (j, indeks) => {
+  const r = indeks && j === "org" && !utuh && !data.org, k = r ? "orgRingkas" : j;
+  return (data[k] ??= fetch(`/data/${SUMBER[j]}.json${r ? "?ringkas" : ""}`).then((x) => x.json()).catch(() => { delete data[k]; return { baris: [] }; }));
+};
 const KODE_REG = { uu: "UU", perppu: "Perppu", pp: "PP", perpres: "Perpres", keppres: "Keppres", inpres: "Inpres", permen: "Permen", perda: "Perda" };
 const rekam = {
   proyek: (b) => ({ id: b.id, nama: namaProyek(b), lain: [b.nama, ...(b.nama_lain || [])], tek: b.teknologi, prov: b.lokasi?.provinsi, mw: (b.kapasitas || []).find((c) => /^MWp?$/.test(c.satuan))?.nilai, st: b.status?.[0]?.nilai }),
@@ -34,7 +40,7 @@ const rekam = {
   isu: (b) => ({ id: b.id, nama: b.judul, lain: [], tgl: b.terbaru }),
 };
 export function siapTautan(...jenis) {
-  return Promise.all(jenis.filter((j) => SUMBER[j]).map((j) => idx[j] ? 0 : muatJson(j).then((d) => {
+  return Promise.all(jenis.filter((j) => SUMBER[j]).map((j) => idx[j] ? 0 : muatJson(j, true).then((d) => {
     if (idx[j]) return;
     const byId = new Map(), byNama = new Map(), amb = new Set();
     for (const b of d.baris || []) {

@@ -4,7 +4,7 @@
    INP: saringan menyalakan chrome seketika, peta, grafik, tabel menyusul lewat nanti(). */
 import { t, angka, bahasaData } from "/i18n.js";
 import { mulaiHalaman } from "/inti/kepala.js";
-import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
+import { esc, nanti, ikon, hantuHtml, galatHtml, saatDekat } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
 import { exHtml, sumberHtml, cariHtml, pilihHtml, hapusHtml, jenisPemilikHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
@@ -211,7 +211,7 @@ function tampilTip(r, pt) {
 }
 function bukaPeta() {
   const lo = SEMUA.map((r) => r.lng), la = SEMUA.map((r) => r.lat), BD = [[Math.min(...lo) - 1, Math.min(...la) - 1], [Math.max(...lo) + 1, Math.max(...la) + 1]];
-  muatMapLibre().then(() => {
+  muatMapLibre($("rsPeta")).then(() => {
     peta = new maplibregl.Map({ container: "rsPeta", style: gaya(), bounds: BD, fitBoundsOptions: { padding: padPeta() }, minZoom: 2, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     peta.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: t("rs3.attr") }), "bottom-left");
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
@@ -300,18 +300,13 @@ function pasangEvent() {
     if (k) { S.pilih = -1; gambarPanel(); petaData(terpilih()); }
   });
 }
-/* unduhan besar menunggu wadahnya didekati: peta, dan tabel yang tautan pemiliknya butuh organisasi.json (239 KB) */
-let tabelDekat = false;
-function saatTampak(el, fn) {
-  const amat = new IntersectionObserver((m) => { if (m.some((x) => x.isIntersecting)) { amat.disconnect(); fn(); } }, { rootMargin: "200px" });
-  amat.observe(el);
-}
+let tabelDekat = false; // tabel digambar saat didekati: tautan pemiliknya mengunduh daftar organisasi
 function mulai() {
   kerangka(); gambarKepala(); pasangEvent();
   if (innerWidth >= 1000) { geserPanel($("rsLapis"), { kunci: "lapis" }); geserPanel($("rsPanel"), { kunci: "panel" }); }
   gambarSemua(); pasangPanasKebijakan(isi);
-  saatTampak($("rsPeta"), bukaPeta);
-  saatTampak($("rs-tabel"), () => { tabelDekat = true; gambarTabel(terpilih()); });
+  saatDekat($("rsPeta"), bukaPeta, { jarak: 200, jeda: 0 });
+  saatDekat($("rs-tabel"), () => { tabelDekat = true; gambarTabel(terpilih()); }, { jarak: 200, jeda: 0 });
 }
 mulai();
 saatBahasa(() => { if (peta) { peta.remove(); peta = null; petaSiap = false; } mulai(); });

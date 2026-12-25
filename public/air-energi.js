@@ -239,7 +239,7 @@ function tipDas(p, pt) {
   letakTip(tip, pt);
 }
 function bukaPeta() {
-  muatMapLibre().then(() => {
+  muatMapLibre($("aePeta")).then(() => {
     peta = new maplibregl.Map({ container: "aePeta", style: gaya(), bounds: BATAS_DATA, fitBoundsOptions: { padding: padPeta() }, minZoom: 2, maxZoom: 11, dragRotate: false, pitchWithRotate: false, attributionControl: false });
     peta.addControl(new maplibregl.AttributionControl({ compact: true, customAttribution: t("ae2.attr") }), "bottom-left");
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");

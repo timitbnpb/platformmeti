@@ -35,3 +35,5 @@ Tujuh foto hub topik berikut diunduh 8 Nov 2026 dari thumbnail 1280 px Commons (
 | transisi-berkeadilan.webp | PLTU Suralaya, Banten | satari | CC BY 3.0 | https://commons.wikimedia.org/wiki/File:PLTU_Suralaya_-_panoramio.jpg |
 | pembiayaan-hijau.webp | Gedung Bursa Efek Indonesia (IDX), Jakarta | Bursa Efek Indonesia | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Gedung-bursa-efek-1_(1).jpg |
 | energi-laut.webp | Turbin arus pasang surut SeaGen (contoh, bukan di Indonesia) | MyName (Fundy) | Domain publik | https://commons.wikimedia.org/wiki/File:SeaGen_marine_current_turbine_HandW.jpg |
+
+Berkas berakhiran `-480.webp` dan `-800.webp` adalah salinan diperkecil dari foto bernama sama (pembuat, lisensi, dan sumber sama); dipakai lewat `inti/foto.js` untuk kartu.

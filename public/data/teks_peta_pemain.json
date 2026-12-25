@@ -38,5 +38,25 @@
   "pp.csv_proyek": "projects",
   "pp.cara": "Active projects only (postponed and cancelled excluded). Projects and MW in a cell are those with a recorded party, so they are below the technology total. Buyers come from RUPTL. Regulators are agencies and local governments. Equipment makers are counted from the directory by field and are not linked to projects. A company spelled two ways may count twice.",
   "pp.sumber": "Platform project list and per-project stakeholder links"
+ },
+ "zh": {
+  "pp.topik": "参与者地图",
+  "pp.judul": "{tek}记录的开发商最多：{n}",
+  "pp.sub": "按技术和角色划分的参与方。点击单元格查看名单。",
+  "pp.tek": "技术",
+  "pp.r.pengembang": "开发商和业主",
+  "pp.r.pembuat": "设备制造商",
+  "pp.r.pemodal": "出资方",
+  "pp.r.pembeli": "购买方",
+  "pp.r.regulator": "监管机构",
+  "pp.ukuran": "{p} 个项目，{mw} MW",
+  "pp.tanpa_proyek": "未关联项目",
+  "pp.kosong": "暂无数据",
+  "pp.n_proyek": "{n} 个项目",
+  "pp.ke_proyek": "查看该技术的项目",
+  "pp.tutup": "关闭",
+  "pp.csv_proyek": "项目",
+  "pp.cara": "仅含活跃项目（不含推迟和取消）。单元格中的项目数和 MW 仅为有参与方记录者，因此低于该技术总量。购买方取自 RUPTL。监管机构指政府部门和地方政府。设备制造商按名录中的领域计数，未与项目关联。拼写不同的同一公司可能被计两次。",
+  "pp.sumber": "平台项目清单及各项目的利益相关方链接"
  }
 }

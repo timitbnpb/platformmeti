@@ -4,7 +4,7 @@
    Malas: data dan gaya baru diminta saat kaki halaman mendekati layar, jadi isi di atasnya tidak bergeser.
    INP: nomor halaman disorot seketika, kartu digambar lewat nanti(). */
 import { t, angka, bahasaData } from "/i18n.js";
-import { esc, ikon, nanti } from "/inti/umum.js";
+import { esc, ikon, nanti, saatDekat } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
 import { SEKTOR_HAL } from "/inti/sektor_hal.js";
 
@@ -79,9 +79,6 @@ function gambar(el, butir) {
   document.addEventListener("jm:bahasa", () => nanti(tulis));
 }
 
-/** Jalankan fn saat el mendekati layar (sekali). */
-const saatDekat = (el, fn) => { const o = new IntersectionObserver((a) => { if (a.some((x) => x.isIntersecting)) { o.disconnect(); fn(); } }, { rootMargin: "600px 0px" }); o.observe(el); };
-
 /** Tautan #rsk: isi di atasnya masih tumbuh sesudah halaman terbuka, jadi sasaran dikejar sampai pembaca bergerak sendiri atau 12 detik berlalu. */
 function tahanSasaran(el) {
   const o = new ResizeObserver(() => el.scrollIntoView()), henti = new AbortController();
@@ -103,7 +100,7 @@ export function pasangAngkaBicara(jalurPenuh = location.pathname) {
     rs.id = "rsk"; rs.className = "rsk-wadah" + rapat;
     taruh(rs);
     const muat = () => Promise.all([import("/inti/risiko_sektor.js"), gayaAngka(), siapAngka()]).then(([m]) => m.pasangRisikoSektor(rs, SEKTOR_HAL[jalur] || "")).catch(() => rs.remove());
-    if (location.hash === "#rsk") { tahanSasaran(rs); muat(); } else saatDekat(rs, muat);
+    if (location.hash === "#rsk") { tahanSasaran(rs); muat(); } else saatDekat(rs, muat, jalur === "/jaringan" ? { jarak: -1 } : undefined); // /jaringan: peta selayar penuh, unduh hanya bila benar-benar digulir ke sana
   }
   /* yang diamati kaki halaman, bukan wadah kosong: wadah baru dibuat bila halaman ini memang punya butir.
      ponytail: halaman pendek yang kakinya sudah terlihat saat dimuat ikut memuat data setelah jeda ini; pecah angka_bicara.json per halaman bila itu terasa berat */

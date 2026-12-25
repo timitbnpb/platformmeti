@@ -473,7 +473,7 @@ function pasIndonesia() { if (peta && !Object.values(F).some(Boolean)) peta.fitB
 for (const id of ["pjLapis", "pjDrawer"]) { $(id).addEventListener("toggle", () => nanti(pasIndonesia)); $(id).addEventListener("jm:geser", () => nanti(pasIndonesia)); }
 if (innerWidth >= 1000) { geserPanel($("pjLapis"), { kunci: "lapis" }); geserPanel($("pjDrawer"), { kunci: "drawer" }); }
 function bukaPeta() {
-  muatMapLibre().then(() => {
+  muatMapLibre($("pjPeta")).then(() => {
     peta = new maplibregl.Map({ container: "pjPeta", style: gaya(), bounds: [[94, -11.5], [141.5, 6.5]], fitBoundsOptions: { padding: padPanel() }, minZoom: 2, maxZoom: 16, dragRotate: false, pitchWithRotate: false, attributionControl: { compact: true } });
     peta.addControl(new maplibregl.NavigationControl({ showCompass: false }), "bottom-right");
     peta.on("style.load", () => { rapikanPeta(peta); pasangLapisan(); pasangBatas(); petaSiap = true; });
@@ -776,7 +776,7 @@ async function isiTerkaitProgram(g) {
   const reg = $("pjReg"), ber = $("pjBer");
   if (!reg || !ber) return;
   try {
-    const [rg, br, og, bf] = await Promise.all([lazy("/data/regulasi.json"), lazy("/data/berita.json"), lazy("/data/organisasi.json"), lazy("/data/berita_foto.json").catch(() => ({}))]);
+    const [rg, br, og, bf] = await Promise.all([lazy("/data/regulasi.json"), lazy("/data/berita.json"), lazy("/data/organisasi.json?ringkas"), lazy("/data/berita_foto.json").catch(() => ({}))]);
     if (!reg.isConnected || dlg.dataset.id !== "program-" + g.id) return;
     const ids = new Set(g.regulasi_ids || []), pids = new Set(g.proyek_ids && g.proyek_ids.length ? g.proyek_ids : SEMUA.filter((r) => r.prog.includes(g.id)).map((r) => r.id));
     const regs = rg.baris.filter((x) => ids.has(x.id) || (x.program_ids || []).includes(g.id));

@@ -22,6 +22,10 @@ const HANYA = new Map([["/inti/risiko_sektor.js", new Set(["/risiko", ...Object.
 export const HAL_ANALISIS = new Set([...Object.keys(SISIP), "/ruang-analisis", "/data", "/pengetahuan", "/o", "/p"]);
 const hanya = (s) => HANYA.get(s) ?? (s.startsWith("/analisis/") && s !== "/analisis/alat.js" ? HAL_ANALISIS : null);
 const LUAR = new Set(["/sw.js", "/offline.js"]);      // halaman luring memakai berkas asli yang disimpan service worker
+/** Kolom berat organisasi yang tidak ikut /data/organisasi.ringkas.json (diminta halaman lewat ?ringkas, lihat public/tema.js). */
+export const KOLOM_BERAT = ["sumber", "sumber_isian", "profil", "pengurus", "deskripsi", "relasi", "teknis"];
+/** Sama untuk /data/regulasi.ringkas.json (dipilih per halaman oleh public/tema.js). */
+export const KOLOM_BERAT_REGULASI = ["ringkasan", "sumber_isian"];
 const sidik = (s) => createHash("sha256").update(s).digest("hex").slice(0, 10);
 const jelajah = (d, f, h = []) => { for (const x of readdirSync(d, { withFileTypes: true })) { const p = join(d, x.name); x.isDirectory() ? jelajah(p, f, h) : f.test(x.name) && h.push(p); } return h; };
 
@@ -44,6 +48,9 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   rmSync(tujuan, { recursive: true, force: true });
   cpSync(sumber, tujuan, { recursive: true, mode: constants.COPYFILE_FICLONE });
   mkdirSync(join(tujuan, "a"), { recursive: true });
+  // batas provinsi: 4 desimal (11 m) sudah lebih halus dari garis di layar; berkas sumber tetap utuh untuk pipa
+  const batas = join(tujuan, "geo/provinsi.json");
+  if (existsSync(batas)) writeFileSync(batas, JSON.stringify(JSON.parse(readFileSync(batas, "utf8"), (k, v) => (typeof v === "number" ? Math.round(v * 1e4) / 1e4 : v))));
   const tulis = (nama, isi) => { writeFileSync(join(tujuan, "a", nama), isi); return "/a/" + nama; };
 
   const jsSemua = jelajah(sumber, /\.js$/).filter((p) => !/^\/(vendor|data)\//.test(jalur(p)));
@@ -120,9 +127,11 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   for (const k of semua) { const a = k.split(".")[0]; if (!awalan.has(a)) awalan.set(a, []); awalan.get(a).push(k); }
   const kunciSumber = new Map([...teksJs].map(([j, s]) => [j, kunciDipakai(s, semua, awalan)]));
   const lanjutan = (j) => [...berpola(teksJs.get(j) || ""), ...[...(teksJs.get(j) || "").matchAll(/["'`](\/[\w/-]+\.js)(?:\?[^"'`]*)?["'`]/g)].map((m) => m[1])].filter((x) => pintu.has(x) || sisip.has(x));
-  const palet = join(sumber, "data/cari/halaman.json"), kunciPalet = existsSync(palet) ? [...readFileSync(palet, "utf8").matchAll(/"k":"([^"]+)"/g)].map((m) => m[1]).filter((k) => semua.has(k)) : [];   // label palet cari ada di data, bukan di kode
+  // label palet cari ada di data, bukan di kode; judul alat hanya dibutuhkan sejak awal di /cari
+  const kunciCari = (f) => { const p = join(sumber, `data/cari/${f}.json`); return existsSync(p) ? [...readFileSync(p, "utf8").matchAll(/"k":"([^"]+)"/g)].map((m) => m[1]).filter((k) => semua.has(k)) : []; };
+  const kunciPalet = kunciCari("halaman"), kunciAlat = kunciCari("alat");
   const kunciHal = html.map(({ p, isi }) => {
-    const k = new Set([...kunciDipakai(isi, semua, awalan), ...kunciPalet]), lihat = new Set(), antre = [...isi.matchAll(/<script type="module" src="([^"?]+)"/g)].map((m) => m[1]);
+    const k = new Set([...kunciDipakai(isi, semua, awalan), ...kunciPalet, ...(jalur(p) === "/cari.html" ? kunciAlat : [])]), lihat = new Set(), antre = [...isi.matchAll(/<script type="module" src="([^"?]+)"/g)].map((m) => m[1]);
     while (antre.length) {   // modul halaman, impor dinamisnya, dan modul yang alamatnya disebut di dalamnya
       const j = antre.pop(); if (lihat.has(j)) continue; lihat.add(j);
       if (sisip.has(j)) { for (const x of kunciSumber.get(j) || []) k.add(x); antre.push(...lanjutan(j)); }   // skrip klasik tidak ada di keluaran esbuild
@@ -136,8 +145,13 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   const kamusInti = berkas("inti", inti), kamusHal = new Map(kunciHal.map(([p, k]) => [p, berkas(jalur(p).slice(1, -5).replaceAll("/", "_"), [...k].filter((x) => !inti.has(x)))]));
 
   // versi data: satu sidik untuk /data dan /geo; berubah hanya bila datanya berubah
-  const hV = createHash("sha256"); for (const p of [...jelajah(join(sumber, "data"), /json$/), ...jelajah(join(sumber, "geo"), /json$/)].sort()) hV.update(jalur(p)).update(readFileSync(p));
+  const hV = createHash("sha256").update(KOLOM_BERAT.join() + KOLOM_BERAT_REGULASI.join()); for (const p of [...jelajah(join(sumber, "data"), /json$/), ...jelajah(join(sumber, "geo"), /json$/)].sort()) hV.update(jalur(p)).update(readFileSync(p));
   const versi = hV.digest("hex").slice(0, 10);
+
+  const org = JSON.parse(readFileSync(join(sumber, "data/organisasi.json"), "utf8"));
+  writeFileSync(join(tujuan, "data/organisasi.ringkas.json"), JSON.stringify({ ...org, baris: org.baris.map((o) => Object.fromEntries(Object.entries(o).filter(([k]) => !KOLOM_BERAT.includes(k)))) }));
+  const reg = JSON.parse(readFileSync(join(sumber, "data/regulasi.json"), "utf8"));
+  writeFileSync(join(tujuan, "data/regulasi.ringkas.json"), JSON.stringify({ ...reg, baris: reg.baris.map((r) => Object.fromEntries(Object.entries(r).filter(([k]) => !KOLOM_BERAT_REGULASI.includes(k)))) }));
 
   const ringkas = [];
   for (const { p, isi } of html) {

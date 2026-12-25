@@ -16,5 +16,14 @@
   "satuan.proyek": "projects",
   "satuan.aturan": "rules",
   "satuan.orang": "people"
+ },
+ "zh": {
+  "re.selisih_persen": "比 {tahun} 年变化 {n}%",
+  "re.selisih_poin": "比 {tahun} 年变化 {n} 个百分点",
+  "re.deret": "{a} 至 {z} 年年度序列，单一来源",
+  "satuan.USD miliar": "十亿美元",
+  "satuan.proyek": "个项目",
+  "satuan.aturan": "项法规",
+  "satuan.orang": "人"
  }
 }

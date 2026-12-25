@@ -34,7 +34,7 @@ const S = { p: {}, ikut: [], r: { item: [], baru: 0 }, kerja: [], kons: [], org:
   tab: { syIkuti: "organisasi", syUntuk: "pendanaan", syCocok: "pembiaya" }, koreksi: [], hal: { syKoreksi: 1, syBaru: 1, syIkuti: 1, syUntuk: 1, syCocok: 1 }, pabrikan: new Set(), aktif: { ikuti: true, ringkasan: true } };
 let ORG = new Map(), PROY = new Map(), REG = new Map(), KONS = new Map(), D = {};
 
-const muatJson = (n) => fetch(`/data/${n}.json`).then((r) => (r.ok ? r.json() : null)).catch(NOL);
+const muatJson = (n) => fetch(`/data/${n.replace(/(\?|$)/, ".json$1")}`).then((r) => (r.ok ? r.json() : null)).catch(NOL);
 const aman = (u) => (/^https?:\/\//i.test(u || "") ? esc(u) : "");
 const hl = (kunci, nilai, param = {}) => esc(t(kunci, { ...param, hl: "\u0001" })).replace("\u0001", `<span class="jm-hl">${esc(nilai)}</span>`);
 const kapital = (s) => { const v = String(s ?? ""); return v ? v[0].toUpperCase() + v.slice(1) : v; };
@@ -251,7 +251,7 @@ async function ambil(jalur) { try { return await api(jalur); } catch { return nu
 async function muat() {
   const [p, ik, rg, kj, ks, org, sk, kal, pj, wl, tp, reg, sr] = await Promise.all([
     ambil("/api/profil/saya"), ambil("/api/ikuti"), ambil("/api/ikuti/ringkasan"), ambil("/api/kerja"), ambil("/api/konsultasi"),
-    muatJson("organisasi"), muatJson("pendanaan"), muatJson("kalender"), muatJson("proyek"), muatJson("meti-wilayah"), muatJson("topik/indeks"), muatJson("regulasi"), ambil("/api/surel/saya")]);
+    muatJson("organisasi?ringkas"), muatJson("pendanaan"), muatJson("kalender"), muatJson("proyek"), muatJson("meti-wilayah"), muatJson("topik/indeks"), muatJson("regulasi"), ambil("/api/surel/saya")]);
   S.pabrikan = new Set(((await muatJson("tkdn_produk"))?.baris || []).map((x) => x.pabrikan_org_id).filter(Boolean)); // pabrikan bersertifikat TKDN = pemasok
   /* status keanggotaan: empat API yang sudah ada, paralel; gagal atau belum aktif = undefined (kartunya tidak tampil) */
   const [kt, iu, ak, ev] = await Promise.all([api("/api/kta/saya").then((d) => d.kta, () => undefined), ambil("/api/iuran"), ambil("/api/akademi/nilai"), ambil("/api/event")]);

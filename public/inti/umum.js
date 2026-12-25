@@ -15,6 +15,23 @@ export function nanti(fn) {
   setTimeout(jalan, 120);
 }
 
+/** Jalankan fn sekali saat el mendekati layar. Selagi isi di atasnya belum tergambar halaman masih pendek dan kakinya tampak "dekat",
+    jadi jaraknya diperiksa lagi sesudah jeda; bila sudah terdorong jauh, tunggu pembaca menggulir. */
+export function saatDekat(el, fn, { jarak = 600, jeda = 1200 } = {}) {
+  let h;
+  const o = new IntersectionObserver((a) => {
+    if (h || !a.some((x) => x.isIntersecting)) return;
+    h = setTimeout(() => {
+      h = 0;
+      if (!el.isConnected) return o.disconnect();
+      const r = el.getBoundingClientRect();
+      if (r.top > innerHeight + jarak || r.bottom < -jarak) return;
+      o.disconnect(); fn();
+    }, scrollY > 0 ? 0 : jeda);
+  }, { rootMargin: `${jarak}px 0px` });
+  o.observe(el);
+}
+
 /** Debounce ketik 120 ms (DS §6.0). */
 export function debounce(fn, ms = 120) {
   let h;
