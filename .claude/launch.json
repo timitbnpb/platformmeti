@@ -21,6 +21,18 @@
         "--local"
       ],
       "port": 8833
+    },
+    {
+      "name": "gef",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": ["wrangler", "dev", "-c", "../garuda-eagle-forum/wrangler.jsonc", "--persist-to", "../garuda-eagle-forum/.wrangler/dev", "--port", "8811"],
+      "port": 8811
+    },
+    {
+      "name": "te",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["-m", "http.server", "8844", "--bind", "127.0.0.1", "--directory", "../te-dashboard"],
+      "port": 8844
     }
   ]
 }
