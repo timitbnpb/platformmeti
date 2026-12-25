@@ -54,8 +54,10 @@ export async function bersihkanPerangkat() {
   const kerja = [];
   try { sessionStorage.clear(); } catch (e) {}
   if (globalThis.indexedDB) kerja.push(new Promise((ok) => { const r = indexedDB.deleteDatabase(NAMA_DB); r.onsuccess = r.onerror = r.onblocked = () => ok(); }));
-  if (globalThis.caches) kerja.push(caches.keys().then((k) => Promise.all(k.filter((n) => n.startsWith("jm-")).map((n) => caches.delete(n)))));
-  if (navigator.serviceWorker) kerja.push(navigator.serviceWorker.getRegistrations().then((r) => Promise.all(r.map((x) => x.unregister()))));
+  // service worker dilepas dulu, baru cache dihapus: unduhan yang masih jalan tidak mengisi cache lagi
+  const lepas = navigator.serviceWorker ? navigator.serviceWorker.getRegistrations().then((r) => Promise.all(r.map((x) => x.unregister()))) : Promise.resolve();
+  kerja.push(lepas);
+  if (globalThis.caches) kerja.push(lepas.catch(() => {}).then(() => caches.keys()).then((k) => Promise.all(k.filter((n) => n.startsWith("jm-")).map((n) => caches.delete(n)))));
   await Promise.race([Promise.allSettled(kerja), new Promise((ok) => setTimeout(ok, 1500))]);
 }
 
