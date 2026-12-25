@@ -97,7 +97,9 @@ test("POWER: bbox 422, pembulatan 0,5, cache, batas laju, hanya dua parameter", 
   assert.match(r.headers.get("cache-control"), /max-age=2592000/);
   await get("/api/kelayakan/power?lat=-6.4&lon=106.9", "192.0.2.50"); // sel sama setelah pembulatan: dari cache
   assert.equal(panggilan.length, 1);
-  let kode = 0;
-  for (let i = 0; i < 25; i++) kode = (await get(`/api/kelayakan/power?lat=${-10 + i * 0.5}&lon=100`, "192.0.2.51")).status;
+  // jendela laju per menit: pergantian menit di tengah hitungan mengulang jatah, jadi dua jatah penuh pasti cukup untuk melihat 429
+  let kode = 0, n = 0;
+  while (kode !== 429 && n < 50) { kode = (await get(`/api/kelayakan/power?lat=${-10 + (n % 25) * 0.5}&lon=${100 + Math.floor(n / 25)}`, "192.0.2.51")).status; n++; }
   assert.equal(kode, 429);
+  assert.ok(n > 5, `ditolak terlalu cepat: permintaan ke-${n}`);
 });
