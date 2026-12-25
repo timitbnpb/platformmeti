@@ -167,6 +167,12 @@ function dariUmum() {
   return UMUM.map(([s, nm, id, en, kat, terkait]) => ({ nama: s, panjang: nm !== s ? nm : "", id, en, kat, terkait, umum: true, sumber: { jenis: "umum", ref: "umum", href: "" } }));
 }
 
+/** Istilah proyek (studi kelayakan, pendanaan, EPC): `tahap` menandai istilah yang tampil di /panduan-proyek#istilah. */
+const proyek = () => JSON.parse(fs.readFileSync(path.join(ROOT, "data/panduan_proyek/istilah_proyek.json"), "utf8"));
+function dariProyek() {
+  return proyek().baru.map((x) => ({ nama: x.nama, panjang: x.alias?.find((a) => a.length > x.nama.length && a.includes(" ")) || "", id: bersih(x.arti.id), en: bersih(x.arti.en), kat: katTebak(x.nama, x.arti.id), terkait: x.terkait, tahap: x.tahap, sumber: { jenis: "proyek", ref: "proyek", href: "/panduan-proyek#istilah" } }));
+}
+
 export function gabung(masuk) {
   const kelompok = [], peta = new Map();
   for (const m of masuk) {
@@ -189,7 +195,8 @@ export function gabung(masuk) {
     const alias = [...new Set(g.item.flatMap((m) => m._al).map((a) => a.trim()))];
     const sumber = [], pernah = new Set();
     for (const m of g.item) { const k = JSON.stringify(m.sumber); if (!pernah.has(k)) { pernah.add(k); sumber.push(m.sumber); } }
-    return { id: slug(nama), nama, panjang, alias, arti: { id: utama.id, en: utama.en }, kat: resmi ? "aturan" : utama.kat, resmi: !!resmi, sumber, _t: g.item.flatMap((m) => m.terkait || []) };
+    const tahap = g.item.map((m) => m.tahap).find(Boolean);
+    return { id: slug(nama), nama, panjang, alias, arti: { id: utama.id, en: utama.en }, kat: resmi ? "aturan" : utama.kat, resmi: !!resmi, sumber, ...(tahap ? { tahap } : {}), _t: g.item.flatMap((m) => m.terkait || []) };
   });
   const pakai = new Set();
   for (const h of hasil) { let i = h.id || "x", n = 2; while (pakai.has(i)) i = `${h.id}-${n++}`; h.id = i; pakai.add(i); }
@@ -227,8 +234,9 @@ export function hover(daftar) {
 
 export function bangun() {
   const t = dariTopik(), h = dariHukum(), m = dariMetode(), u = dariUmum();
-  const semua = gabung([...h, ...u, ...m, ...t]);
-  const hitung = { topik: t.length, pasal: h.length, metode: m.length, umum: u.length };
+  const p = dariProyek(), semua = gabung([...h, ...u, ...m, ...t, ...p]);
+  for (const { id_lama, tahap } of proyek().sudah_ada) { const x = semua.find((o) => o.id === id_lama); if (!x) throw new Error("istilah_proyek: id_lama tidak ada: " + id_lama); x.tahap ??= tahap; }
+  const hitung = { topik: t.length, pasal: h.length, metode: m.length, umum: u.length, proyek: p.length };
   return { dibangun: new Date().toISOString().slice(0, 10), jumlah: semua.length, sumber_hitung: hitung, kat: KAT, istilah: semua };
 }
 

@@ -217,12 +217,14 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Beranda | Cari dan tanya | `/tanya` | Tanya AI | tidak | tidak |
 | Beranda | Cari dan tanya | `/baru` | Apa yang baru | tidak | tidak |
 | Teknologi | Semua teknologi | `/teknologi` | Ringkasan teknologi | ya | tidak |
+| Teknologi | Semua teknologi | `/penerapan` | Energi per sektor | ya | tidak |
 | Teknologi | Energi terbarukan | `/surya` | Surya | ya | tidak |
 | Teknologi | Energi terbarukan | `/angin` | Angin | ya | tidak |
 | Teknologi | Energi terbarukan | `/hidro` | Air | ya | tidak |
 | Teknologi | Energi terbarukan | `/panas-bumi` | Panas bumi | ya | tidak |
 | Teknologi | Energi terbarukan | `/bioenergi` | Bioenergi | ya | tidak |
 | Teknologi | Energi terbarukan | `/sampah-energi` | Sampah jadi energi | ya | tidak |
+| Teknologi | Energi terbarukan | `/energi-laut` | Energi ombak dan laut | ya | tidak |
 | Teknologi | Energi baru dan transisi | `/hidrogen` | Hidrogen | ya | tidak |
 | Teknologi | Energi baru dan transisi | `/nuklir` | Nuklir | ya | tidak |
 | Teknologi | Energi baru dan transisi | `/baterai-ev` | Baterai dan kendaraan listrik | ya | tidak |
@@ -235,6 +237,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Wilayah | Peta dan daerah | `/radar` | Radar potensi | ya | tidak |
 | Wilayah | Peta dan daerah | `/kawasan` | Kawasan industri | ya | tidak |
 | Wilayah | Peta dan daerah | `/pemda` | Pemerintah daerah | ya | tidak |
+| Wilayah | Peta dan daerah | `/potensi` | Potensi Indonesia | ya | tidak |
 | Wilayah | Sistem kelistrikan | `/sistem` | Sistem PLN | ya | tidak |
 | Wilayah | Sistem kelistrikan | `/jaringan` | Jaringan transmisi | ya | tidak |
 | Wilayah | Sistem kelistrikan | `/keandalan` | Keandalan | ya | tidak |
@@ -258,6 +261,8 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Kebijakan | Aturan dan izin | `/sertifikasi` | Sertifikasi | ya | tidak |
 | Kebijakan | Target dan program | `/target` | Target dan realisasi | ya | tidak |
 | Kebijakan | Target dan program | `/program` | Program nasional | ya | tidak |
+| Kebijakan | Target dan program | `/kajian-program` | Kajian program | ya | tidak |
+| Kebijakan | Target dan program | `/jalan-uruguay` | Belajar dari Uruguay | ya | tidak |
 | Kebijakan | Isu dan politik | `/isu` | Isu | ya | tidak |
 | Kebijakan | Isu dan politik | `/dpr-energi` | DPR dan energi | ya | tidak |
 | Kebijakan | Isu dan politik | `/sikap` | Sikap METI | ya | tidak |
@@ -275,6 +280,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Data | Temuan dan indeks | `/indeks` | Indeks terbuka | ya | tidak |
 | Data | Temuan dan indeks | `/banding` | Banding | ya | tidak |
 | Data | Temuan dan indeks | `/cerita` | Cerita data | ya | tidak |
+| Data | Temuan dan indeks | `/kalkulator-dampak` | Kalkulator dampak | ya | tidak |
 | Data | Data dan metode | `/data` | Katalog data | ya | tidak |
 | Data | Data dan metode | `/dokumen-data` | Dokumen data | ya | tidak |
 | Data | Data dan metode | `/metode` | Metode | ya | tidak |
@@ -285,6 +291,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Data | Belajar dan alat | `/pengetahuan` | Pusat pengetahuan | ya | tidak |
 | Data | Belajar dan alat | `/kebutuhan` | Jawaban per kebutuhan | ya | tidak |
 | Data | Belajar dan alat | `/panduan` | Panduan | ya | tidak |
+| Data | Belajar dan alat | `/panduan-proyek` | Panduan proyek | ya | tidak |
 | Data | Belajar dan alat | `/alat` | Kotak alat | ya | tidak |
 | Data | Belajar dan alat | `/alat-3d` | Alat 3D | ya | tidak |
 | Data | Belajar dan alat | `/hitung` | Alat hitung terpandu | ya | tidak |

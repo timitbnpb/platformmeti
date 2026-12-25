@@ -1,0 +1,1985 @@
+{
+ "diperiksa": "2026-12-25",
+ "catatan": [
+  {
+   "id": "Bukan nasihat hukum. Contoh angka karangan. Butir tanpa sumber adalah pemahaman umum (analisis).",
+   "en": "Not legal advice. Example figures are invented. Items without a source are general understanding (analysis)."
+  }
+ ],
+ "kunci_tahap": "id tahap bab 43 (pra, data, lahan, lingkungan, izin, pln, dana, epc, inter, uji, cod)",
+ "baru": [
+  {
+   "nama": "DSCR",
+   "alias": [
+    "Debt Service Coverage Ratio",
+    "rasio cakupan pembayaran utang"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Kas yang tersedia untuk membayar utang dibagi cicilan pokok dan bunga pada periode yang sama. Di bawah 1 berarti kas tahun itu tidak cukup.",
+    "en": "Cash available for debt service divided by principal and interest due in the period. Below 1 means that year cannot cover the debt."
+   },
+   "contoh": {
+    "id": "Contoh karangan: kas Rp130 miliar, cicilan Rp100 miliar, DSCR 1,3.",
+    "en": "Illustrative: cash Rp130 billion, debt service Rp100 billion, DSCR 1.3."
+   },
+   "terkait": [
+    "LLCR",
+    "CFADS",
+    "DSRA",
+    "p50-dan-p90"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   },
+   "rumus": "DSCR = CFADS / (pokok + bunga)"
+  },
+  {
+   "nama": "CFADS",
+   "alias": [
+    "Cash Flow Available for Debt Service",
+    "kas tersedia untuk pembayaran utang"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Kas operasi sesudah biaya operasi dan pajak yang bisa dipakai membayar utang.",
+    "en": "Operating cash after operating costs and tax that can be used to service debt."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pendapatan Rp200 miliar, biaya dan pajak Rp70 miliar, CFADS Rp130 miliar.",
+    "en": "Illustrative: revenue Rp200 billion, costs and tax Rp70 billion, CFADS Rp130 billion."
+   },
+   "terkait": [
+    "DSCR"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "LLCR",
+   "alias": [
+    "Loan Life Coverage Ratio"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Nilai kini CFADS selama sisa umur pinjaman dibagi sisa utang.",
+    "en": "Present value of CFADS over the remaining loan life divided by outstanding debt."
+   },
+   "contoh": {
+    "id": "Contoh karangan: nilai kini kas Rp900 miliar, sisa utang Rp600 miliar, LLCR 1,5.",
+    "en": "Illustrative: present value of cash Rp900 billion, debt Rp600 billion, LLCR 1.5."
+   },
+   "terkait": [
+    "DSCR",
+    "CFADS"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   },
+   "rumus": "LLCR = NPV(CFADS selama pinjaman) / sisa utang"
+  },
+  {
+   "nama": "DSRA",
+   "alias": [
+    "Debt Service Reserve Account",
+    "rekening cadangan pembayaran utang"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Rekening yang menyimpan cadangan cicilan untuk menutup kekurangan kas, lalu diisi lagi setelah terpakai.",
+    "en": "Reserve account holding debt service to cover a cash shortfall, then replenished."
+   },
+   "contoh": {
+    "id": "Contoh karangan: cadangan setara enam bulan cicilan.",
+    "en": "Illustrative: a reserve equal to six months of debt service."
+   },
+   "terkait": [
+    "DSCR",
+    "Rekening penampung"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Rasio utang dan ekuitas",
+   "alias": [
+    "gearing",
+    "DER",
+    "debt to equity ratio"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Pembagian sumber dana proyek antara pinjaman dan modal sendiri.",
+    "en": "Split of project funding between loans and owner capital."
+   },
+   "contoh": {
+    "id": "Contoh karangan: 70:30 untuk biaya Rp100 miliar berarti utang Rp70 miliar dan ekuitas Rp30 miliar.",
+    "en": "Illustrative: 70:30 on Rp100 billion means Rp70 billion debt and Rp30 billion equity."
+   },
+   "terkait": [
+    "Ekuitas",
+    "DSCR",
+    "biaya-modal-wacc"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Ekuitas",
+   "alias": [
+    "equity",
+    "modal sendiri"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Modal pemilik proyek; dibayar paling akhir sehingga menanggung risiko paling besar.",
+    "en": "Owner capital; paid last and therefore carries the most risk."
+   },
+   "contoh": {
+    "id": "Contoh karangan: sponsor menyetor Rp30 miliar dari biaya Rp100 miliar.",
+    "en": "Illustrative: sponsors put in Rp30 billion of a Rp100 billion cost."
+   },
+   "terkait": [
+    "irr",
+    "Sponsor"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "NPV",
+   "alias": [
+    "Net Present Value",
+    "nilai kini bersih"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Jumlah seluruh arus kas yang didiskonto ke nilai sekarang. Positif berarti imbal hasil melebihi tingkat diskonto.",
+    "en": "Sum of all cash flows discounted to today. Positive means the return exceeds the discount rate."
+   },
+   "contoh": {
+    "id": "Contoh karangan: NPV Rp25 miliar pada diskonto 9 persen.",
+    "en": "Illustrative: NPV Rp25 billion at a 9 percent discount rate."
+   },
+   "terkait": [
+    "irr",
+    "biaya-modal-wacc"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   },
+   "rumus": "NPV = jumlah arus kas(t) / (1 + r)^t"
+  },
+  {
+   "nama": "Masa balik modal",
+   "alias": [
+    "payback period",
+    "simple payback",
+    "discounted payback"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Lama sampai arus kas menutup investasi awal; versi terdiskonto memperhitungkan nilai waktu uang.",
+    "en": "Time until cash flow recovers the investment; the discounted version accounts for time value."
+   },
+   "contoh": {
+    "id": "Contoh karangan: investasi Rp80 miliar, kas Rp10 miliar per tahun, balik modal 8 tahun.",
+    "en": "Illustrative: Rp80 billion invested, Rp10 billion a year, 8-year payback."
+   },
+   "terkait": [
+    "NPV"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Analisis sensitivitas",
+   "alias": [
+    "sensitivity analysis"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Menghitung ulang hasil keuangan saat satu asumsi diubah, untuk melihat mana yang paling menentukan.",
+    "en": "Recomputing financial results while changing one assumption to see which matters most."
+   },
+   "contoh": {
+    "id": "Contoh karangan: tarif turun 10 persen membuat DSCR dari 1,35 menjadi 1,18.",
+    "en": "Illustrative: a 10 percent lower tariff moves DSCR from 1.35 to 1.18."
+   },
+   "terkait": [
+    "DSCR",
+    "irr"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Tenor",
+   "alias": [
+    "masa pinjaman"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Lama pinjaman sampai lunas.",
+    "en": "Time until a loan is fully repaid."
+   },
+   "contoh": {
+    "id": "Contoh karangan: tenor 12 tahun pada PPA 25 tahun.",
+    "en": "Illustrative: a 12-year tenor under a 25-year PPA."
+   },
+   "terkait": [
+    "DSCR",
+    "Grace period pinjaman"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Grace period pinjaman",
+   "alias": [
+    "masa tenggang pokok"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Masa sebelum cicilan pokok mulai dibayar, lazimnya selama konstruksi. Berbeda dari grace period deemed dispatch dalam PJBL.",
+    "en": "Period before principal repayment starts, usually during construction. Different from the deemed dispatch grace period in a PPA."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pokok mulai dicicil enam bulan setelah COD.",
+    "en": "Illustrative: principal repayment starts six months after COD."
+   },
+   "terkait": [
+    "Tenor",
+    "deemed-dispatch"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "Bunga selama konstruksi",
+   "alias": [
+    "IDC",
+    "interest during construction"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Bunga pinjaman yang timbul sebelum proyek berpendapatan; masuk biaya proyek.",
+    "en": "Loan interest accrued before the project earns revenue; part of project cost."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pencairan bertahap dua tahun menambah beberapa persen ke biaya.",
+    "en": "Illustrative: staged drawdown over two years adds several percent to cost."
+   },
+   "terkait": [
+    "capex",
+    "Tenor"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Cadangan biaya",
+   "alias": [
+    "contingency",
+    "kontinjensi biaya"
+   ],
+   "tahap": "data",
+   "arti": {
+    "id": "Anggaran tambahan untuk pekerjaan atau harga yang belum pasti saat estimasi dibuat.",
+    "en": "Extra budget for quantities or prices still uncertain at estimate time."
+   },
+   "contoh": {
+    "id": "Contoh karangan: 15 persen pada pekerjaan sipil Rp200 miliar adalah Rp30 miliar.",
+    "en": "Illustrative: 15 percent on Rp200 billion civil works is Rp30 billion."
+   },
+   "terkait": [
+    "capex"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "OPEX",
+   "alias": [
+    "biaya operasi dan pemeliharaan",
+    "operating expenditure"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Biaya tahunan menjalankan pembangkit: orang, pemeliharaan, suku cadang, asuransi, sewa, pungutan.",
+    "en": "Annual cost to run the plant: staff, maintenance, spares, insurance, leases, fees."
+   },
+   "contoh": {
+    "id": "Contoh karangan: OPEX 1,5 persen dari capex per tahun.",
+    "en": "Illustrative: OPEX of 1.5 percent of capex a year."
+   },
+   "terkait": [
+    "capex",
+    "lcoe"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Refinancing",
+   "alias": [
+    "pembiayaan ulang"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Peninjauan pembiayaan antara pengembang dan pemberi pinjaman; pengembang memberi tahu PLN.",
+    "en": "Review of financing between developer and lender; the developer informs PLN."
+   },
+   "contoh": {
+    "id": "Contoh karangan: sesudah dua tahun operasi, pinjaman diganti dengan bunga lebih rendah.",
+    "en": "Illustrative: after two years of operation the loan is replaced at a lower rate."
+   },
+   "terkait": [
+    "Tenor",
+    "DSCR"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 34"
+   }
+  },
+  {
+   "nama": "SPV",
+   "alias": [
+    "Special Purpose Vehicle",
+    "perusahaan proyek",
+    "project company"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Badan usaha yang dibentuk khusus untuk memiliki dan menjalankan satu proyek, sehingga utang dan risikonya terpisah dari induk.",
+    "en": "Company set up to own and run one project, keeping its debt and risk separate from the parents."
+   },
+   "contoh": {
+    "id": "Contoh karangan: dua sponsor mendirikan PT khusus untuk PLTS 50 MW.",
+    "en": "Illustrative: two sponsors form a dedicated company for a 50 MW solar plant."
+   },
+   "terkait": [
+    "Sponsor",
+    "pembiayaan-proyek"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Sponsor",
+   "alias": [
+    "pemegang saham proyek"
+   ],
+   "tahap": "pra",
+   "arti": {
+    "id": "Pemilik yang memprakarsai proyek dan menyetor ekuitas.",
+    "en": "Owner that originates the project and provides equity."
+   },
+   "contoh": {
+    "id": "Contoh karangan: sponsor membiayai studi kelayakan dari kas sendiri.",
+    "en": "Illustrative: the sponsor funds the feasibility study from its own cash."
+   },
+   "terkait": [
+    "SPV",
+    "Ekuitas"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Lender",
+   "alias": [
+    "pemberi pinjaman",
+    "kreditur proyek"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Bank atau lembaga pembiayaan yang meminjamkan dana proyek dan menetapkan syaratnya.",
+    "en": "Bank or finance institution lending to the project and setting its conditions."
+   },
+   "contoh": {
+    "id": "Contoh karangan: lender meminta P90 dan DSCR minimum.",
+    "en": "Illustrative: the lender asks for P90 and a minimum DSCR."
+   },
+   "terkait": [
+    "DSCR",
+    "Penasihat teknis pemberi pinjaman"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 34"
+   }
+  },
+  {
+   "nama": "Penasihat teknis pemberi pinjaman",
+   "alias": [
+    "lender technical advisor",
+    "LTA",
+    "independent engineer"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Konsultan independen yang memeriksa rancangan, produksi, kontrak, dan kemajuan untuk pemberi pinjaman.",
+    "en": "Independent consultant checking design, yield, contracts and progress for lenders."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pencairan termin menunggu sertifikat kemajuan darinya.",
+    "en": "Illustrative: a drawdown waits for its progress certificate."
+   },
+   "terkait": [
+    "Lender",
+    "Uji tuntas"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Uji tuntas",
+   "alias": [
+    "due diligence"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Pemeriksaan teknis, hukum, keuangan, dan lingkungan sebelum pihak luar menanam atau meminjamkan uang.",
+    "en": "Technical, legal, financial and environmental review before an outside party invests or lends."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pemeriksaan menemukan bidang lahan belum bersertifikat.",
+    "en": "Illustrative: the review finds an unregistered land parcel."
+   },
+   "terkait": [
+    "Lender"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Term sheet",
+   "alias": [
+    "lembar pokok ketentuan"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Ringkasan syarat utama pinjaman atau investasi sebelum perjanjian lengkap disusun.",
+    "en": "Summary of key loan or investment terms before full agreements are drafted."
+   },
+   "contoh": {
+    "id": "Contoh karangan: term sheet mencantumkan tenor, bunga, dan DSCR minimum.",
+    "en": "Illustrative: the term sheet lists tenor, rate and minimum DSCR."
+   },
+   "terkait": [
+    "Syarat pendahuluan",
+    "financial-close"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Syarat pendahuluan",
+   "alias": [
+    "conditions precedent",
+    "CP"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Hal yang harus dipenuhi sebelum perjanjian berlaku penuh atau dana boleh ditarik.",
+    "en": "Conditions to be met before an agreement takes full effect or funds can be drawn."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pencairan pertama mensyaratkan persetujuan lingkungan dan PJBL efektif.",
+    "en": "Illustrative: first drawdown requires environmental approval and an effective PPA."
+   },
+   "terkait": [
+    "financial-close"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Rekening penampung",
+   "alias": [
+    "escrow account"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Rekening yang dananya hanya keluar bila syarat yang disepakati terpenuhi.",
+    "en": "Account releasing funds only when agreed conditions are met."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pembayaran pembeli masuk rekening yang diawasi bank.",
+    "en": "Illustrative: offtaker payments go into a bank-controlled account."
+   },
+   "terkait": [
+    "DSRA"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Hak ambil alih pemberi pinjaman",
+   "alias": [
+    "step-in rights",
+    "direct agreement"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Hak pemberi pinjaman mengambil alih atau menunjuk pengganti bila perusahaan proyek gagal, sebelum kontrak diputus.",
+    "en": "Lender right to take over or appoint a substitute if the project company defaults, before contracts are terminated."
+   },
+   "contoh": {
+    "id": "Contoh karangan: bank diberi waktu memperbaiki wanprestasi sebelum PJBL diakhiri.",
+    "en": "Illustrative: the bank gets time to cure a default before PPA termination."
+   },
+   "terkait": [
+    "Lender",
+    "SPV"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "EPC",
+   "alias": [
+    "Engineering Procurement Construction",
+    "kontrak rancang bangun",
+    "turnkey"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Kontrak satu pintu untuk rancangan, pengadaan, dan konstruksi sampai serah terima, lazimnya harga tetap.",
+    "en": "Single contract for design, procurement and construction to handover, usually at a fixed price."
+   },
+   "contoh": {
+    "id": "Contoh karangan: kontraktor EPC menanggung selisih bila harga baja naik.",
+    "en": "Illustrative: the EPC contractor absorbs a steel price rise."
+   },
+   "terkait": [
+    "perusahaan-epc",
+    "Kontrak lump sum",
+    "Multikontrak"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Kontrak lump sum",
+   "alias": [
+    "fixed price lump sum",
+    "harga borongan tetap"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Harga tetap untuk ruang lingkup yang ditentukan; risiko kuantitas ada pada kontraktor.",
+    "en": "Fixed price for a defined scope; the contractor carries quantity risk."
+   },
+   "contoh": {
+    "id": "Contoh karangan: nilai kontrak tidak berubah walau kabel terpakai lebih banyak.",
+    "en": "Illustrative: the contract sum holds even if more cable is used."
+   },
+   "terkait": [
+    "EPC",
+    "Variation order"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Multikontrak",
+   "alias": [
+    "multi-contract",
+    "kontrak terpisah"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Pemilik membagi pekerjaan ke beberapa kontrak dan menanggung sendiri risiko antarmukanya.",
+    "en": "The owner splits work into several contracts and carries the interface risk."
+   },
+   "contoh": {
+    "id": "Contoh karangan: sipil, turbin, dan transmisi dikontrakkan terpisah.",
+    "en": "Illustrative: civil, turbine and line works are let separately."
+   },
+   "terkait": [
+    "EPC",
+    "Konsultan pemilik"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Konsultan pemilik",
+   "alias": [
+    "owner's engineer",
+    "OE"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Konsultan yang mewakili pemilik memeriksa rancangan, mutu, dan termin kontraktor.",
+    "en": "Consultant acting for the owner to check design, quality and contractor payments."
+   },
+   "contoh": {
+    "id": "Contoh karangan: ia menolak termin karena uji fondasi belum lulus.",
+    "en": "Illustrative: it rejects a payment because foundation tests have not passed."
+   },
+   "terkait": [
+    "EPC",
+    "Penasihat teknis pemberi pinjaman"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "BoP",
+   "alias": [
+    "Balance of Plant",
+    "peralatan penunjang"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Semua bagian pembangkit di luar peralatan pembangkit utama: fondasi, kabel, trafo, gardu, jalan, bangunan.",
+    "en": "All plant parts outside the main generating equipment: foundations, cables, transformers, substation, roads, buildings."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pada PLTB, turbin satu paket dan BoP paket lain.",
+    "en": "Illustrative: on a wind farm, turbines are one package and BoP another."
+   },
+   "terkait": [
+    "EPC",
+    "gardu-induk"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Jaminan pelaksanaan",
+   "alias": [
+    "performance bond",
+    "performance security"
+   ],
+   "tahap": "pln",
+   "arti": {
+    "id": "Jaminan bank yang bisa dicairkan bila pihak berkontrak ingkar; dalam PJBL energi terbarukan paling banyak 10 persen biaya proyek.",
+    "en": "Bank security callable on default; at most 10 percent of project cost under a renewable PPA."
+   },
+   "contoh": {
+    "id": "Contoh karangan: biaya Rp500 miliar, jaminan paling banyak Rp50 miliar.",
+    "en": "Illustrative: on Rp500 billion cost, security is at most Rp50 billion."
+   },
+   "terkait": [
+    "liquidated-damage",
+    "Jaminan penawaran"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 10"
+   }
+  },
+  {
+   "nama": "Jaminan penawaran",
+   "alias": [
+    "bid bond",
+    "bid security"
+   ],
+   "tahap": "pln",
+   "arti": {
+    "id": "Jaminan peserta tender yang hangus bila menarik penawaran atau menolak berkontrak.",
+    "en": "Bidder security forfeited if the bid is withdrawn or the award refused."
+   },
+   "contoh": {
+    "id": "Contoh karangan: jaminan dicairkan karena pemenang tidak menandatangani.",
+    "en": "Illustrative: security is called because the winner does not sign."
+   },
+   "terkait": [
+    "Jaminan pelaksanaan"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "Uang muka",
+   "alias": [
+    "down payment",
+    "advance payment"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Bagian harga kontrak yang dibayar di awal, biasanya dilindungi jaminan uang muka.",
+    "en": "Part of the contract price paid up front, usually backed by an advance payment guarantee."
+   },
+   "contoh": {
+    "id": "Contoh karangan: uang muka 15 persen untuk memesan turbin.",
+    "en": "Illustrative: a 15 percent advance to order turbines."
+   },
+   "terkait": [
+    "Retensi",
+    "EPC"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Retensi",
+   "alias": [
+    "retention",
+    "withholding"
+   ],
+   "tahap": "uji",
+   "arti": {
+    "id": "Bagian pembayaran yang ditahan sampai pekerjaan selesai dan diterima.",
+    "en": "Part of payment held back until the work is completed and accepted."
+   },
+   "contoh": {
+    "id": "Contoh karangan: 10 persen dibayar setelah serah terima.",
+    "en": "Illustrative: 10 percent paid after acceptance."
+   },
+   "terkait": [
+    "PAC",
+    "Masa garansi cacat"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Ganti rugi kinerja",
+   "alias": [
+    "performance liquidated damages",
+    "performance LD"
+   ],
+   "tahap": "uji",
+   "arti": {
+    "id": "Potongan yang dibayar kontraktor bila uji menunjukkan kinerja di bawah jaminan.",
+    "en": "Amount paid by the contractor when tests show performance below the guarantee."
+   },
+   "contoh": {
+    "id": "Contoh karangan: PR uji 2 poin di bawah jaminan memicu potongan.",
+    "en": "Illustrative: a test PR 2 points short triggers damages."
+   },
+   "terkait": [
+    "performance-ratio",
+    "liquidated-damage"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Variation order",
+   "alias": [
+    "perintah perubahan",
+    "change order"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Perintah tertulis mengubah ruang lingkup kontrak beserta akibat harga dan waktunya.",
+    "en": "Written instruction changing contract scope with its price and time effects."
+   },
+   "contoh": {
+    "id": "Contoh karangan: rute kabel dipindah dan harga disesuaikan.",
+    "en": "Illustrative: the cable route moves and the price is adjusted."
+   },
+   "terkait": [
+    "Kontrak lump sum",
+    "EOT"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "EOT",
+   "alias": [
+    "Extension of Time",
+    "perpanjangan waktu"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Penambahan tenggat kontraktor karena sebab yang bukan kesalahannya.",
+    "en": "Extra contract time for causes not the contractor's fault."
+   },
+   "contoh": {
+    "id": "Contoh karangan: banjir menghentikan pekerjaan dan tenggat mundur 30 hari.",
+    "en": "Illustrative: a flood stops work and the deadline moves 30 days."
+   },
+   "terkait": [
+    "keadaan-kahar",
+    "Jalur kritis"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "NTP",
+   "alias": [
+    "Notice to Proceed",
+    "perintah mulai kerja"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Surat yang memulai hitungan waktu kontrak konstruksi.",
+    "en": "Notice that starts the construction contract clock."
+   },
+   "contoh": {
+    "id": "Contoh karangan: NTP terbit sehari setelah financial close.",
+    "en": "Illustrative: NTP issued the day after financial close."
+   },
+   "terkait": [
+    "financial-close",
+    "EPC"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "Barang berwaktu pesan panjang",
+   "alias": [
+    "long-lead items"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Peralatan yang harus dipesan jauh hari karena waktu buatnya menentukan jadwal.",
+    "en": "Equipment ordered early because its manufacturing time drives the schedule."
+   },
+   "contoh": {
+    "id": "Contoh karangan: trafo dan turbin dipesan sebelum pekerjaan sipil selesai.",
+    "en": "Illustrative: transformers and turbines ordered before civil works finish."
+   },
+   "terkait": [
+    "Jalur kritis"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "Jalur kritis",
+   "alias": [
+    "critical path"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Rangkaian pekerjaan yang bila terlambat sehari memundurkan tanggal selesai sehari.",
+    "en": "Chain of tasks where a day of delay moves completion by a day."
+   },
+   "contoh": {
+    "id": "Contoh karangan: terowongan ada di jalur kritis PLTA.",
+    "en": "Illustrative: the tunnel is on a hydro project's critical path."
+   },
+   "terkait": [
+    "EOT",
+    "Kurva S"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "Kurva S",
+   "alias": [
+    "S-curve"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Grafik kemajuan kumulatif rencana lawan nyata sepanjang waktu.",
+    "en": "Chart of planned versus actual cumulative progress over time."
+   },
+   "contoh": {
+    "id": "Contoh karangan: realisasi 40 persen saat rencana 55 persen.",
+    "en": "Illustrative: actual 40 percent against a planned 55 percent."
+   },
+   "terkait": [
+    "Jalur kritis"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "FAT",
+   "alias": [
+    "Factory Acceptance Test",
+    "uji pabrik"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Uji alat di pabrik sebelum dikirim.",
+    "en": "Equipment test at the factory before shipping."
+   },
+   "contoh": {
+    "id": "Contoh karangan: inverter diuji disaksikan pemilik.",
+    "en": "Illustrative: inverters tested with the owner witnessing."
+   },
+   "terkait": [
+    "Uji komisioning"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "Penyelesaian mekanik",
+   "alias": [
+    "mechanical completion"
+   ],
+   "tahap": "uji",
+   "arti": {
+    "id": "Keadaan pemasangan selesai dan aman untuk mulai diberi tegangan dan diuji.",
+    "en": "Installation complete and safe to energise and test."
+   },
+   "contoh": {
+    "id": "Contoh karangan: dinyatakan sebelum komisioning dimulai.",
+    "en": "Illustrative: declared before commissioning starts."
+   },
+   "terkait": [
+    "PAC",
+    "slo"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "Uji komisioning",
+   "alias": [
+    "commissioning"
+   ],
+   "tahap": "uji",
+   "arti": {
+    "id": "Pengujian bertahap yang membuktikan instalasi bekerja sesuai rancangan sebelum dioperasikan komersial.",
+    "en": "Staged tests proving the installation works as designed before commercial operation."
+   },
+   "contoh": {
+    "id": "Contoh karangan: uji beban dan proteksi sebelum COD.",
+    "en": "Illustrative: load and protection tests before COD."
+   },
+   "terkait": [
+    "slo",
+    "cod"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 12"
+   }
+  },
+  {
+   "nama": "PAC",
+   "alias": [
+    "Provisional Acceptance Certificate",
+    "serah terima pertama"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Serah terima sementara setelah uji lulus; operasi berpindah ke pemilik dan masa garansi cacat mulai.",
+    "en": "Handover after tests pass; operation passes to the owner and the defects warranty starts."
+   },
+   "contoh": {
+    "id": "Contoh karangan: PAC terbit setelah uji PR awal lulus.",
+    "en": "Illustrative: PAC issued after the initial PR test."
+   },
+   "terkait": [
+    "FAC",
+    "Masa garansi cacat"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "FAC",
+   "alias": [
+    "Final Acceptance Certificate",
+    "serah terima akhir"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Serah terima akhir setelah masa garansi dan uji ulang lulus; jaminan kontraktor dikembalikan.",
+    "en": "Final handover after the warranty period and repeat tests; contractor security is returned."
+   },
+   "contoh": {
+    "id": "Contoh karangan: FAC ditandatangani dua tahun setelah PAC.",
+    "en": "Illustrative: FAC signed two years after PAC."
+   },
+   "terkait": [
+    "PAC",
+    "Jaminan pelaksanaan"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Masa garansi cacat",
+   "alias": [
+    "defects warranty period",
+    "defects liability period",
+    "masa pemeliharaan"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Masa setelah serah terima saat kontraktor wajib memperbaiki cacat atas biayanya.",
+    "en": "Period after handover when the contractor must fix defects at its cost."
+   },
+   "contoh": {
+    "id": "Contoh karangan: garansi dua tahun sejak PAC.",
+    "en": "Illustrative: a two-year warranty from PAC."
+   },
+   "terkait": [
+    "PAC",
+    "FAC"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Kontrak O&M",
+   "alias": [
+    "operation and maintenance contract",
+    "O&M"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Kontrak pengoperasian dan pemeliharaan pembangkit, lazimnya berjaminan waktu tanggap atau ketersediaan.",
+    "en": "Contract to operate and maintain the plant, usually with response time or availability guarantees."
+   },
+   "contoh": {
+    "id": "Contoh karangan: teknisi wajib tiba dalam 48 jam.",
+    "en": "Illustrative: technicians must attend within 48 hours."
+   },
+   "terkait": [
+    "Jaminan ketersediaan",
+    "OPEX"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Jaminan ketersediaan",
+   "alias": [
+    "availability guarantee"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Janji kontraktor O&M atau pemasok bahwa pembangkit siap beroperasi sekian persen waktu, dengan ganti rugi bila kurang.",
+    "en": "Promise by the O&M contractor or supplier that the plant is available a set share of time, with damages if not."
+   },
+   "contoh": {
+    "id": "Contoh karangan: jaminan 99 persen; realisasi 97 persen memicu ganti rugi.",
+    "en": "Illustrative: 99 percent guaranteed; 97 percent achieved triggers damages."
+   },
+   "terkait": [
+    "af",
+    "Kontrak O&M"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "BOO",
+   "alias": [
+    "Build Own Operate",
+    "bangun milik operasikan"
+   ],
+   "tahap": "pln",
+   "arti": {
+    "id": "Pengembang membangun, memiliki, dan mengoperasikan pembangkit; pola dasar PJBL energi terbarukan selain yang disepakati lain.",
+    "en": "Developer builds, owns and operates the plant; a default renewable PPA scheme unless otherwise agreed."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pembangkit tetap milik pengembang saat PJBL berakhir.",
+    "en": "Illustrative: the plant stays with the developer at PPA end."
+   },
+   "terkait": [
+    "BOOT",
+    "pjbl"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 6"
+   }
+  },
+  {
+   "nama": "BOOT",
+   "alias": [
+    "Build Own Operate Transfer",
+    "BOT",
+    "bangun guna serah"
+   ],
+   "tahap": "pln",
+   "arti": {
+    "id": "Pengembang membangun dan mengoperasikan selama masa kontrak lalu menyerahkan aset.",
+    "en": "Developer builds and operates for the term, then transfers the asset."
+   },
+   "contoh": {
+    "id": "Contoh karangan: aset diserahkan setelah 25 tahun.",
+    "en": "Illustrative: the asset transfers after 25 years."
+   },
+   "terkait": [
+    "BOO",
+    "pjbl"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "Deemed COD",
+   "alias": [
+    "dianggap beroperasi komersial"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Keadaan pembangkit dianggap sudah beroperasi komersial pada tanggal yang dipersyaratkan PJBL, sehingga pembayaran mulai dihitung bila keterlambatan disebabkan kondisi PLN.",
+    "en": "The plant is treated as commercially operating on the PPA date, so payment accrues where delay is caused by PLN."
+   },
+   "contoh": {
+    "id": "Contoh karangan: transmisi PLN terlambat padahal pembangkit siap.",
+    "en": "Illustrative: PLN's line is late while the plant is ready."
+   },
+   "terkait": [
+    "cod",
+    "deemed-commissioning"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 14"
+   }
+  },
+  {
+   "nama": "Perubahan hukum",
+   "alias": [
+    "change in law"
+   ],
+   "tahap": "pln",
+   "arti": {
+    "id": "Klausul yang membagi akibat bila aturan baru mengubah biaya atau hak proyek.",
+    "en": "Clause allocating the effect of new rules on project cost or rights."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pungutan baru dibahas untuk penyesuaian harga.",
+    "en": "Illustrative: a new levy opens a price adjustment."
+   },
+   "terkait": [
+    "pjbl"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Penalti ketersediaan atau energi kontrak",
+   "alias": [
+    "penalti AF",
+    "penalti CE",
+    "shortfall penalty"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Potongan tagihan bila energi yang disalurkan kurang dari yang diperjanjikan bukan karena pembatasan PLN; surya, angin, air aliran sungai, dan laut dihitung akumulatif per tahun.",
+    "en": "Bill deduction when delivered energy falls short of contract for reasons other than PLN curtailment; solar, wind, run-of-river and ocean plants are reconciled yearly."
+   },
+   "contoh": {
+    "id": "Contoh karangan: kontrak 100 GWh, tersalur 92 GWh, kekurangan 8 GWh dinilai di akhir tahun.",
+    "en": "Illustrative: 100 GWh contracted, 92 delivered, the 8 GWh gap is settled at year end."
+   },
+   "terkait": [
+    "af",
+    "ce",
+    "deemed-dispatch"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 22 sampai 24"
+   }
+  },
+  {
+   "nama": "Curtailment",
+   "alias": [
+    "pembatasan penyaluran"
+   ],
+   "tahap": "cod",
+   "arti": {
+    "id": "Pembatasan daya pembangkit oleh operator sistem. Di PJBL energi terbarukan menimbulkan hak deemed dispatch (kecuali akibat pelanggaran Grid Code), dibayar bila energi yang diserap kurang dari CE atau AF, sesudah masa tenggang dalam PJBL.",
+    "en": "System operator limiting plant output. A renewable PPA grants deemed dispatch (unless caused by a Grid Code breach), paid when energy taken is below CE or AF, subject to the PPA grace period."
+   },
+   "contoh": {
+    "id": "Contoh karangan: beban siang rendah dan PLTS diminta menurunkan daya.",
+    "en": "Illustrative: low midday load and the solar plant is told to reduce."
+   },
+   "terkait": [
+    "deemed-dispatch",
+    "grid-code"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 17 ayat (1) dan Pasal 18"
+   }
+  },
+  {
+   "nama": "Kelebihan tenaga listrik",
+   "alias": [
+    "excess power"
+   ],
+   "tahap": "pln",
+   "arti": {
+    "id": "Listrik sisa dari pembangkit untuk kepentingan sendiri yang dibeli PLN.",
+    "en": "Surplus power from a captive plant bought by PLN."
+   },
+   "contoh": {
+    "id": "Contoh karangan: pabrik sawit menjual sisa listrik biogas.",
+    "en": "Illustrative: a palm mill sells surplus biogas power."
+   },
+   "terkait": [
+    "iuptls"
+   ],
+   "sumber": {
+    "judul": "Pedoman Perjanjian Jual Beli Tenaga Listrik dari Pembangkit Tenaga Listrik yang Memanfaatkan Sumber Energi Terbarukan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2025,
+    "url": "https://peraturan.bpk.go.id/Details/317619",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-5-2025",
+    "status": "berlaku",
+    "pasal": "Pasal 4"
+   }
+  },
+  {
+   "nama": "Harga patokan tertinggi",
+   "alias": [
+    "ceiling price",
+    "HPT"
+   ],
+   "tahap": "pln",
+   "arti": {
+    "id": "Batas atas harga beli listrik energi terbarukan oleh PLN dalam Perpres 112/2022; harga kontrak bisa lebih rendah hasil penawaran atau negosiasi.",
+    "en": "Upper limit of PLN's renewable purchase price under PR 112/2022; the contract price can be lower after bidding or negotiation."
+   },
+   "contoh": {
+    "id": "Contoh karangan: penawar termurah di bawah patokan menang.",
+    "en": "Illustrative: the lowest bid under the ceiling wins."
+   },
+   "terkait": [
+    "dpt",
+    "penunjukan-langsung"
+   ],
+   "sumber": {
+    "judul": "Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik",
+    "penerbit": "Presiden RI",
+    "tahun": 2022,
+    "url": "https://peraturan.bpk.go.id/Details/225308",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "perpres-112-2022",
+    "status": "berlaku",
+    "pasal": "Pasal 16 ayat (1)"
+   }
+  },
+  {
+   "nama": "Pemilihan langsung",
+   "alias": [
+    "direct selection"
+   ],
+   "tahap": "pln",
+   "arti": {
+    "id": "Cara PLN membeli lewat persaingan harga terendah di bawah harga patokan, dari pemasukan dokumen sampai PJBL paling lama 180 hari kalender.",
+    "en": "PLN purchase by lowest-price competition under the ceiling, at most 180 calendar days from submission to PPA."
+   },
+   "contoh": {
+    "id": "Contoh karangan: beberapa pengembang memasukkan penawaran kuota PLTS.",
+    "en": "Illustrative: several developers bid for a solar quota."
+   },
+   "terkait": [
+    "penunjukan-langsung",
+    "kuota-kapasitas"
+   ],
+   "sumber": {
+    "judul": "Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik",
+    "penerbit": "Presiden RI",
+    "tahun": 2022,
+    "url": "https://peraturan.bpk.go.id/Details/225308",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "perpres-112-2022",
+    "status": "berlaku",
+    "pasal": "Pasal 16"
+   }
+  },
+  {
+   "nama": "Laporan hasil energi",
+   "alias": [
+    "energy yield assessment",
+    "studi hasil energi"
+   ],
+   "tahap": "data",
+   "arti": {
+    "id": "Taksiran produksi listrik tahunan dari data sumber daya, rancangan, dan rugi-rugi, disertai ketidakpastiannya.",
+    "en": "Estimate of annual output from resource data, design and losses, with its uncertainty."
+   },
+   "contoh": {
+    "id": "Contoh karangan: laporan menyebut P50 80 GWh dan P90 72 GWh.",
+    "en": "Illustrative: report states P50 80 GWh and P90 72 GWh."
+   },
+   "terkait": [
+    "p50-dan-p90",
+    "performance-ratio"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "P75 dan P99",
+   "alias": [
+    "P75",
+    "P99"
+   ],
+   "tahap": "data",
+   "arti": {
+    "id": "Produksi yang peluang terlampauinya 75 persen (atau 99 persen); makin tinggi angkanya makin konservatif.",
+    "en": "Output with a 75 percent (or 99 percent) probability of being exceeded; the higher the number the more conservative."
+   },
+   "contoh": {
+    "id": "Contoh karangan: P75 76 GWh di antara P50 80 GWh dan P90 72 GWh.",
+    "en": "Illustrative: P75 of 76 GWh sits between P50 80 and P90 72."
+   },
+   "terkait": [
+    "p50-dan-p90"
+   ],
+   "sumber": {
+    "judul": "Utility-Scale Solar Photovoltaic Power Plants: A Project Developer's Guide",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Menara ukur",
+   "alias": [
+    "met mast",
+    "meteorological mast"
+   ],
+   "tahap": "data",
+   "arti": {
+    "id": "Tiang berisi alat ukur angin atau cuaca di tapak pada beberapa ketinggian.",
+    "en": "Mast carrying wind or weather instruments at several heights on site."
+   },
+   "contoh": {
+    "id": "Contoh karangan: menara 100 m merekam angin selama setahun.",
+    "en": "Illustrative: a 100 m mast records wind for a year."
+   },
+   "terkait": [
+    "lidar",
+    "distribusi-weibull"
+   ],
+   "sumber": {
+    "judul": "Wind Resource Assessment (presentasi, Asia Clean Energy Forum)",
+    "penerbit": "ADB",
+    "tahun": 2017,
+    "url": "https://asiacleanenergyforum.adb.org/wp-content/uploads/2017/06/8_Wind-Resource-Assessment-A-Key-Step-in-Wind-Projects.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Debit andalan",
+   "alias": [
+    "firm flow",
+    "dependable flow",
+    "Q95"
+   ],
+   "tahap": "data",
+   "arti": {
+    "id": "Debit yang terlampaui pada persentase waktu tertentu, misalnya 95 persen; menggambarkan air saat kering.",
+    "en": "Flow exceeded for a given share of time, for example 95 percent; it describes dry-season water."
+   },
+   "contoh": {
+    "id": "Contoh karangan: Q95 2 meter kubik per detik.",
+    "en": "Illustrative: Q95 of 2 cubic metres per second."
+   },
+   "terkait": [
+    "kurva-durasi-aliran"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Sumur eksplorasi dan uji sumur",
+   "alias": [
+    "exploration well",
+    "well testing"
+   ],
+   "tahap": "data",
+   "arti": {
+    "id": "Pengeboran pertama dan pengujian alirannya untuk membuktikan ada uap atau air panas yang cukup.",
+    "en": "First wells and their flow tests to prove enough steam or hot water."
+   },
+   "contoh": {
+    "id": "Contoh karangan: dua dari tiga sumur menghasilkan.",
+    "en": "Illustrative: two of three wells produce."
+   },
+   "terkait": [
+    "risiko-eksplorasi",
+    "wkp"
+   ],
+   "sumber": {
+    "judul": "Geothermal Handbook (TR 002/12)",
+    "penerbit": "ESMAP, World Bank",
+    "tahun": 2012,
+    "url": "https://openknowledge.worldbank.org/entities/publication/6d199ead-3d36-5ad9-a027-5d863a2f5898",
+    "diperiksa": "2026-12-25"
+   }
+  },
+  {
+   "nama": "Bahan baku",
+   "alias": [
+    "feedstock",
+    "bahan bakar biomassa"
+   ],
+   "tahap": "data",
+   "arti": {
+    "id": "Biomassa, limbah, atau sampah yang diubah menjadi energi; volume dan mutunya menentukan produksi.",
+    "en": "Biomass, residue or waste converted to energy; its volume and quality set output."
+   },
+   "contoh": {
+    "id": "Contoh karangan: cangkang sawit 200 ton per hari.",
+    "en": "Illustrative: 200 tonnes a day of palm kernel shell."
+   },
+   "terkait": [
+    "tipping-fee"
+   ],
+   "sumber": {
+    "judul": "Percepatan Pengembangan Energi Terbarukan untuk Penyediaan Tenaga Listrik",
+    "penerbit": "Presiden RI",
+    "tahun": 2022,
+    "url": "https://peraturan.bpk.go.id/Details/225308",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "perpres-112-2022",
+    "status": "berlaku",
+    "pasal": "Pasal 19 ayat (1) huruf b"
+   }
+  },
+  {
+   "nama": "Diagram satu garis",
+   "alias": [
+    "single line diagram",
+    "SLD"
+   ],
+   "tahap": "data",
+   "arti": {
+    "id": "Gambar rangkaian listrik yang disederhanakan: pembangkit, trafo, pemutus, dan titik sambung.",
+    "en": "Simplified electrical drawing of generators, transformers, breakers and connection point."
+   },
+   "contoh": {
+    "id": "Contoh karangan: SLD dilampirkan pada kajian penyambungan.",
+    "en": "Illustrative: the SLD is attached to the grid study."
+   },
+   "terkait": [
+    "kajian-penyambungan-grid-study",
+    "interkoneksi"
+   ],
+   "sumber": {
+    "judul": "Permen ESDM No. 11 Tahun 2021 tentang Pelaksanaan Usaha Ketenagalistrikan",
+    "penerbit": "Kementerian ESDM",
+    "tahun": 2021,
+    "url": "https://peraturan.bpk.go.id/Details/175261",
+    "diperiksa": "2026-12-25",
+    "regulasi_id": "permen-esdm-11-2021",
+    "status": "berlaku",
+    "pasal": "Pasal 69"
+   }
+  },
+  {
+   "nama": "FEED",
+   "alias": [
+    "Front End Engineering Design",
+    "rancangan dasar"
+   ],
+   "tahap": "dana",
+   "arti": {
+    "id": "Rancangan dasar antara studi kelayakan dan rancangan rinci untuk mengunci ruang lingkup dan taksiran harga kontrak.",
+    "en": "Basic design between feasibility and detailed design that fixes scope and contract estimate."
+   },
+   "contoh": {
+    "id": "Contoh karangan: dokumen FEED menjadi lampiran tender EPC.",
+    "en": "Illustrative: FEED documents go into the EPC tender."
+   },
+   "terkait": [
+    "DED",
+    "EPC"
+   ],
+   "sumber": null,
+   "sumber_alasan": "Pemahaman umum industri; belum dicocokkan ke dokumen yang dibuka pada riset ini (analisis)."
+  },
+  {
+   "nama": "DED",
+   "alias": [
+    "Detail Engineering Design",
+    "rancangan rinci"
+   ],
+   "tahap": "epc",
+   "arti": {
+    "id": "Rancangan rinci berisi spesifikasi, gambar, dan jumlah tiap komponen untuk dibangun.",
+    "en": "Detailed design with specifications, drawings and quantities for construction."
+   },
+   "contoh": {
+    "id": "Contoh karangan: gambar fondasi disetujui sebelum dicor.",
+    "en": "Illustrative: foundation drawings approved before pouring."
+   },
+   "terkait": [
+    "FEED",
+    "EPC"
+   ],
+   "sumber": {
+    "judul": "Hydroelectric Power: A Guide for Developers and Investors",
+    "penerbit": "IFC",
+    "tahun": 2015,
+    "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+    "diperiksa": "2026-12-25"
+   }
+  }
+ ],
+ "sudah_ada": [
+  {
+   "id_lama": "pembiayaan-proyek",
+   "tahap": "dana"
+  },
+  {
+   "id_lama": "fid",
+   "tahap": "dana"
+  },
+  {
+   "id_lama": "keadaan-kahar",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "sumur-tambahan-make-up-well",
+   "tahap": "cod"
+  },
+  {
+   "id_lama": "risiko-eksplorasi",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "dpt",
+   "tahap": "pra"
+  },
+  {
+   "id_lama": "ruptl",
+   "tahap": "pra"
+  },
+  {
+   "id_lama": "wkp",
+   "tahap": "pra"
+  },
+  {
+   "id_lama": "ipb",
+   "tahap": "pra"
+  },
+  {
+   "id_lama": "p50-dan-p90",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "ghi",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "lidar",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "distribusi-weibull",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "kurva-durasi-aliran",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "faktor-kapasitas",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "kajian-penyambungan-grid-study",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "capex",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "degradasi",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "performance-ratio",
+   "tahap": "data"
+  },
+  {
+   "id_lama": "kkpr",
+   "tahap": "lahan"
+  },
+  {
+   "id_lama": "kesesuaian-pemanfaatan-ruang-laut-kkprl",
+   "tahap": "lahan"
+  },
+  {
+   "id_lama": "fpic",
+   "tahap": "lahan"
+  },
+  {
+   "id_lama": "amdal",
+   "tahap": "lingkungan"
+  },
+  {
+   "id_lama": "ukl-upl",
+   "tahap": "lingkungan"
+  },
+  {
+   "id_lama": "iuptlu",
+   "tahap": "izin"
+  },
+  {
+   "id_lama": "iuptls",
+   "tahap": "izin"
+  },
+  {
+   "id_lama": "tkdn",
+   "tahap": "izin"
+  },
+  {
+   "id_lama": "ppa",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "pjbl",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "take-or-pay",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "kontrak-ppa-take-or-pay",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "kuota-kapasitas",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "penunjukan-langsung",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "af",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "ce",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "deemed-dispatch",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "deemed-energy",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "bpp",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "tipping-fee",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "power-wheeling",
+   "tahap": "pln"
+  },
+  {
+   "id_lama": "financial-close",
+   "tahap": "dana"
+  },
+  {
+   "id_lama": "irr",
+   "tahap": "dana"
+  },
+  {
+   "id_lama": "biaya-modal-wacc",
+   "tahap": "dana"
+  },
+  {
+   "id_lama": "lcoe",
+   "tahap": "dana"
+  },
+  {
+   "id_lama": "perusahaan-epc",
+   "tahap": "epc"
+  },
+  {
+   "id_lama": "liquidated-damage",
+   "tahap": "epc"
+  },
+  {
+   "id_lama": "k3",
+   "tahap": "epc"
+  },
+  {
+   "id_lama": "interkoneksi",
+   "tahap": "inter"
+  },
+  {
+   "id_lama": "grid-code",
+   "tahap": "inter"
+  },
+  {
+   "id_lama": "gardu-induk",
+   "tahap": "inter"
+  },
+  {
+   "id_lama": "scada",
+   "tahap": "inter"
+  },
+  {
+   "id_lama": "slo",
+   "tahap": "uji"
+  },
+  {
+   "id_lama": "deemed-commissioning",
+   "tahap": "uji"
+  },
+  {
+   "id_lama": "cod",
+   "tahap": "cod"
+  },
+  {
+   "id_lama": "black-start",
+   "tahap": "cod"
+  },
+  {
+   "id_lama": "repowering",
+   "tahap": "cod"
+  },
+  {
+   "id_lama": "penghentian-operasi-decommissioning",
+   "tahap": "cod"
+  }
+ ]
+}

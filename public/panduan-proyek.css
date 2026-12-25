@@ -1,0 +1,36 @@
+.pp-chip { display: flex; flex-wrap: wrap; gap: .5rem; margin: 1rem 0; }
+.pp-chip button { border: 1px solid var(--line); background: var(--card); color: inherit; border-radius: 999px; padding: .4rem .9rem; font: inherit; cursor: pointer; min-height: 40px; }
+.pp-chip button[aria-pressed="true"] { border-color: currentColor; font-weight: 600; box-shadow: inset 0 0 0 1px currentColor; }
+.pp-kartu, .pp-butir { border: 1px solid var(--line); border-radius: 12px; padding: 1rem; background: var(--card); margin: 0 0 1rem; }
+.pp-jawab { font-size: var(--t-h3); margin: .25rem 0 .75rem; }
+.pp-kisi { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); margin: .75rem 0; }
+.pp-kisi > * { margin: 0; }
+.pp-besar { font-size: var(--t-h2); font-weight: 700; }
+.pp-besar small { font-size: var(--t-body); font-weight: 400; }
+.pp-kisi.pp-angka { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .5rem; }
+.pp-angka > .pp-butir { padding: .6rem; overflow-wrap: anywhere; }
+.pp-angka p { margin: .25rem 0 0; }
+@media (max-width: 700px) {
+  .pp-kisi.pp-angka { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #ppEnergi { flex-wrap: nowrap; overflow-x: auto; padding: 2px; }
+  #ppEnergi button { flex: none; }
+  body[data-halaman="panduan-proyek"] .jm-kh-lead { display: none; }
+}
+.pp-panel h2 { margin: 1.5rem 0 .5rem; }
+.pp-panel details > summary, .pp-kartu details > summary { cursor: pointer; padding: .35rem 0; }
+.pp-butir > summary { font-weight: 600; }
+.pp-butir dt { font-weight: 600; margin-top: .6rem; }
+.pp-butir dd { margin: 0; }
+.pp-gantt { list-style: none; padding: 0; margin: .5rem 0; }
+.pp-gantt li { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: .75rem; align-items: center; padding: .3rem 0; border-bottom: 1px solid var(--line); }
+.pp-gantt svg { width: 100%; height: 14px; display: block; }
+.pp-b-min { fill: currentColor; }
+.pp-b-maks { fill: currentColor; opacity: .3; }
+.pp-b-dasar { fill: currentColor; opacity: .06; }
+.pp-matriks th[scope="row"] { text-align: left; }
+.pp-matriks td { text-align: center; }
+.pp-matriks svg.pp-fk { width: 80px; height: 8px; display: block; margin: 0 auto; }
+.pp-cek { display: flex; gap: .6rem; align-items: flex-start; padding: .35rem 0; }
+.pp-cek input { margin-top: .25rem; width: 18px; height: 18px; flex: none; }
+.pp-titik { display: inline-block; width: 0; height: 0; border: 6px solid; border-radius: 50%; } /* border, bukan lebar: mode kartu .jm-tabel memaksa width fit-content */
+@media (max-width: 600px) { .pp-gantt li { grid-template-columns: 1fr; gap: .2rem; } }
