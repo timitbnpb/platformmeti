@@ -23,7 +23,8 @@ const tenang = (page) => page.waitForLoadState("networkidle").catch(() => {});
 const AWAL = [
   ["/masuk", false, 35, 997_000], // terukur 33 permintaan, 906.186 B
   ["/", true, 81, 439_000], // terukur 73 permintaan, 398.613 B
-  ["/direktori", true, 105, 1_691_000], // terukur 100 permintaan, 1.537.053 B
+  ["/direktori", true, 105, 1_205_000], // terukur 100 permintaan, 1.094.801 B (riset.json 419 KB baru diunduh saat tabnya dibuka)
+  ["/risiko", true, 101, 918_000], // terukur 92 permintaan, 833.937 B (organisasi.json menunggu tabel didekati)
 ];
 for (const [jalur, masuk, maksN, maksB] of AWAL) {
   test(`muatan awal ${jalur}`, async ({ page }) => {

@@ -28,7 +28,9 @@ Memeriksa tanpa mendorong: `npm run dorong -- periksa`. Bila Workers Builds mati
 
 ## (b) Cadangan dan latihan pulih
 
-Workflow `cadangan-d1` mengekspor D1 produksi (dipicu tangan lewat Run workflow; jadwal harian belum dipasang karena jatah cron workflow penuh, lihat komentar di berkasnya) ke R2 bucket `jaringan-meti-cadangan` (kunci `d1/jaringan-meti-<waktu>.sql.gz`). Tanpa artefak GitHub, tanpa cache: ekspor berisi data pribadi dan repo ini publik.
+Workflow `cadangan-d1` mengekspor D1 produksi (tiap `panen-harian` selesai di `main`, atau tangan lewat Run workflow) ke R2 bucket `jaringan-meti-cadangan` (kunci `d1/jaringan-meti-<waktu>.sql.gz`). Tanpa artefak GitHub, tanpa cache: ekspor berisi data pribadi dan repo ini publik.
+
+Ekspor dikerjakan `scripts/mesin/cadangkan_d1.mjs`, bukan `wrangler d1 export` polos: ekspor penuh ditolak karena ada tabel pencarian FTS5. Skrip mengekspor per tabel, menyusun ulang indeks pencarian, lalu memulihkan hasilnya ke SQLite di memori. Cadangan hanya diunggah bila jumlah baris tiap tabel cocok dengan produksi. Tabel FTS5 baru wajib didaftarkan di `ISI_ULANG`; tanpa itu cadangan gagal.
 
 Mengaktifkan:
 1. `npx wrangler r2 bucket create jaringan-meti-cadangan` (bucket privat, jangan sambungkan domain publik).
@@ -49,7 +51,7 @@ Kode salah tayang: `npx wrangler rollback` (versi sebelumnya), atau `npx wrangle
 
 Urutan wajib bila rilis memuat berkas baru di `migrations/`:
 1. `npx wrangler d1 migrations list jaringan-meti --remote` (lihat yang belum terterap).
-2. Ambil cadangan tangan: Actions, `cadangan-d1`, Run workflow (atau `npx wrangler d1 export jaringan-meti --remote --output=<berkas di luar repo>`; hapus sesudahnya).
+2. Ambil cadangan tangan: Actions, `cadangan-d1`, Run workflow (atau `node scripts/mesin/cadangkan_d1.mjs --keluar=<berkas .sql di luar repo>`; hapus sesudahnya).
 3. `npx wrangler d1 migrations apply jaringan-meti --remote`.
 4. Baru dorong kode ke `main`. Kode lama harus tetap jalan di skema baru (tambah kolom/tabel dulu, buang belakangan).
 

@@ -34,12 +34,12 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - name: Ekspor, kompres, unggah ke R2
+      - name: Ekspor, coba pulihkan, kompres, unggah ke R2
         run: |
           set -euo pipefail
           umask 077
           kunci="d1/jaringan-meti-$(date -u +%Y-%m-%dT%H%M%SZ).sql.gz"
-          npx wrangler d1 export jaringan-meti --remote --output="$RUNNER_TEMP/cadangan.sql" > /dev/null
+          node scripts/mesin/cadangkan_d1.mjs --keluar="$RUNNER_TEMP/cadangan.sql"
           gzip -f "$RUNNER_TEMP/cadangan.sql"
           npx wrangler r2 object put "jaringan-meti-cadangan/$kunci" --file="$RUNNER_TEMP/cadangan.sql.gz" --content-type=application/gzip --remote > /dev/null
           echo "Cadangan terunggah: $kunci"
