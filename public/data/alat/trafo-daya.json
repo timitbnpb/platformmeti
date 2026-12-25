@@ -1,0 +1,617 @@
+{
+ "id": "trafo-daya",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Trafo daya",
+  "en": "Power transformer"
+ },
+ "apa": {
+  "id": "Trafo besar di pembangkit dan gardu induk yang menaikkan atau menurunkan tegangan tinggi.",
+  "en": "A large transformer in power plants and grid substations that steps high voltage up or down."
+ },
+ "guna": {
+  "id": "Menaikkan tegangan keluaran PLTA, PLTP, atau PLTS besar ke jaringan transmisi, lalu menurunkannya lagi di gardu induk dekat pemakai.",
+  "en": "Steps the output of hydro, geothermal or large solar plants up to the transmission grid, and back down at substations near users."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Listrik masuk lewat bushing di satu sisi.",
+    "en": "Power enters through the bushings on one side."
+   },
+   "sorot": [
+    "bushing_tt"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Arus bolak-balik di kumparan membangkitkan medan magnet yang diarahkan inti besi.",
+    "en": "Alternating current in the winding creates a magnetic field guided by the iron core."
+   },
+   "sorot": [
+    "kumparan_tt",
+    "inti"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Medan itu menimbulkan tegangan di kumparan kedua sesuai perbandingan lilitannya.",
+    "en": "The field induces a voltage in the second winding in proportion to the turns ratio."
+   },
+   "sorot": [
+    "kumparan_tr",
+    "bushing_tr"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Pengubah sadapan menggeser jumlah lilitan untuk menjaga tegangan keluar.",
+    "en": "The tap changer shifts the number of turns to hold the output voltage."
+   },
+   "sorot": [
+    "pengubah_sadapan"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Minyak membawa panas ke radiator, dan kipas mempercepat pendinginan saat beban tinggi.",
+    "en": "Oil carries heat to the radiators and the fans add cooling at high load."
+   },
+   "sorot": [
+    "minyak",
+    "radiator",
+    "kipas"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Relai Buchholz mendeteksi gas dari gangguan di dalam tangki.",
+    "en": "The Buchholz relay detects gas from a fault inside the tank."
+   },
+   "sorot": [
+    "relai_buchholz"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "tangki",
+   "nama": {
+    "id": "Tangki",
+    "en": "Tank"
+   },
+   "ket": {
+    "id": "Wadah baja berpenguat untuk inti, kumparan, dan minyak.",
+    "en": "Stiffened steel tank holding core, windings and oil."
+   }
+  },
+  {
+   "kunci": "tutup",
+   "nama": {
+    "id": "Tutup tangki",
+    "en": "Tank cover"
+   },
+   "ket": {
+    "id": "Dibaut rapat dan menjadi dudukan bushing.",
+    "en": "Bolted down; carries the bushings."
+   }
+  },
+  {
+   "kunci": "inti",
+   "nama": {
+    "id": "Inti besi",
+    "en": "Iron core"
+   },
+   "ket": {
+    "id": "Lempeng baja tipis berkaki tiga.",
+    "en": "Thin steel sheets with three limbs."
+   }
+  },
+  {
+   "kunci": "kumparan_tr",
+   "nama": {
+    "id": "Kumparan tegangan lebih rendah",
+    "en": "Lower voltage winding"
+   },
+   "ket": {
+    "id": "Lilitan dalam di dekat inti.",
+    "en": "Inner winding next to the core."
+   }
+  },
+  {
+   "kunci": "kumparan_tt",
+   "nama": {
+    "id": "Kumparan tegangan tinggi",
+    "en": "High voltage winding"
+   },
+   "ket": {
+    "id": "Lilitan luar berlapis cakram.",
+    "en": "Outer disc winding."
+   }
+  },
+  {
+   "kunci": "minyak",
+   "nama": {
+    "id": "Minyak isolasi",
+    "en": "Insulating oil"
+   },
+   "ket": {
+    "id": "Mengisolasi dan mendinginkan.",
+    "en": "Insulates and cools."
+   }
+  },
+  {
+   "kunci": "bushing_tt",
+   "nama": {
+    "id": "Bushing tegangan tinggi",
+    "en": "High voltage bushings"
+   },
+   "ket": {
+    "id": "Isolator panjang yang membawa penghantar menembus tutup.",
+    "en": "Long insulators taking the conductors through the cover."
+   }
+  },
+  {
+   "kunci": "bushing_tr",
+   "nama": {
+    "id": "Bushing tegangan lebih rendah",
+    "en": "Lower voltage bushings"
+   },
+   "ket": {
+    "id": "Isolator lebih pendek di sisi tegangan rendah.",
+    "en": "Shorter insulators on the low voltage side."
+   }
+  },
+  {
+   "kunci": "radiator",
+   "nama": {
+    "id": "Radiator",
+    "en": "Radiators"
+   },
+   "ket": {
+    "id": "Sirip pelat tempat minyak melepas panas.",
+    "en": "Panel fins where the oil gives up heat."
+   }
+  },
+  {
+   "kunci": "kipas",
+   "nama": {
+    "id": "Kipas pendingin",
+    "en": "Cooling fans"
+   },
+   "ket": {
+    "id": "Meniup udara ke radiator.",
+    "en": "Blow air across the radiators."
+   }
+  },
+  {
+   "kunci": "konservator",
+   "nama": {
+    "id": "Konservator",
+    "en": "Conservator"
+   },
+   "ket": {
+    "id": "Tangki atas untuk minyak yang memuai.",
+    "en": "Upper tank taking the oil as it expands."
+   }
+  },
+  {
+   "kunci": "penunjuk_minyak",
+   "nama": {
+    "id": "Penunjuk tinggi minyak",
+    "en": "Oil level gauge"
+   },
+   "ket": {
+    "id": "Menunjukkan isi konservator.",
+    "en": "Shows the level in the conservator."
+   }
+  },
+  {
+   "kunci": "relai_buchholz",
+   "nama": {
+    "id": "Relai Buchholz",
+    "en": "Buchholz relay"
+   },
+   "ket": {
+    "id": "Di pipa antara tangki dan konservator.",
+    "en": "Sits in the pipe between tank and conservator."
+   }
+  },
+  {
+   "kunci": "pernapasan",
+   "nama": {
+    "id": "Tabung pernapasan",
+    "en": "Breather"
+   },
+   "ket": {
+    "id": "Silika gel pengering udara masuk.",
+    "en": "Silica gel drying the incoming air."
+   }
+  },
+  {
+   "kunci": "pengubah_sadapan",
+   "nama": {
+    "id": "Pengubah sadapan",
+    "en": "Tap changer"
+   },
+   "ket": {
+    "id": "Mengatur tegangan dengan memindah sadapan kumparan.",
+    "en": "Regulates voltage by moving winding taps."
+   }
+  },
+  {
+   "kunci": "lemari_kontrol",
+   "nama": {
+    "id": "Lemari kontrol",
+    "en": "Control cabinet"
+   },
+   "ket": {
+    "id": "Terminal kendali kipas, relai, dan sensor.",
+    "en": "Wiring for fans, relays and sensors."
+   }
+  },
+  {
+   "kunci": "rel_roda",
+   "nama": {
+    "id": "Roda dan rel",
+    "en": "Wheels and rails"
+   },
+   "ket": {
+    "id": "Untuk menggeser trafo saat pasang.",
+    "en": "For rolling the unit into place."
+   }
+  },
+  {
+   "kunci": "bak_penampung",
+   "nama": {
+    "id": "Bak penampung minyak",
+    "en": "Oil containment pit"
+   },
+   "ket": {
+    "id": "Menahan minyak bila tangki bocor.",
+    "en": "Holds the oil if the tank leaks."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Gardu induk (penurun atau antar tegangan)",
+    "en": "Grid substation"
+   },
+   "kelebihan": {
+    "id": "Menghubungkan dua tingkat tegangan jaringan.",
+    "en": "Links two grid voltage levels."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "UNINDO: sampai 300 kV, 300 MVA",
+    "en": "UNINDO: up to 300 kV, 300 MVA"
+   },
+   "sumber": [
+    "unindo_ge"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Trafo pembangkit (penaik)",
+    "en": "Generator step-up"
+   },
+   "kelebihan": {
+    "id": "Menaikkan tegangan generator ke tegangan transmisi.",
+    "en": "Raises generator voltage to transmission level."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "unindo_ge"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Autotrafo",
+    "en": "Autotransformer"
+   },
+   "kelebihan": {
+    "id": "Satu lilitan dipakai bersama kedua sisi.",
+    "en": "One winding is shared by both sides."
+   },
+   "kekurangan": {
+    "id": "Kedua sisi tidak terpisah secara listrik.",
+    "en": "The two sides are not electrically isolated."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "unindo_ge"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Trafo bergerak",
+    "en": "Mobile transformer"
+   },
+   "kelebihan": {
+    "id": "Bisa dipindahkan untuk keadaan darurat.",
+    "en": "Can be moved in for emergencies."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "unindo_ge"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Keluaran pembangkit ke jaringan transmisi",
+    "en": "Plant output to the transmission grid"
+   },
+   "jenis": {
+    "id": "Trafo pembangkit",
+    "en": "Generator step-up"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Menghubungkan dua tegangan transmisi yang berdekatan perbandingannya",
+    "en": "Linking two transmission voltages with a close ratio"
+   },
+   "jenis": {
+    "id": "Autotrafo",
+    "en": "Autotransformer"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "20 kV ke 400 V untuk pelanggan",
+    "en": "20 kV to 400 V for customers"
+   },
+   "jenis": {
+    "id": "Trafo distribusi",
+    "en": "Distribution transformer"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Turbin Francis dan generator",
+    "en": "Francis turbine and generator"
+   },
+   "id": "turbin-francis"
+  },
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Panel tegangan menengah",
+    "en": "Medium voltage switchgear"
+   },
+   "id": "panel-tegangan-menengah"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Pemutus daya dan menara transmisi",
+    "en": "Circuit breaker and transmission tower"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo distribusi",
+    "en": "Distribution transformer"
+   },
+   "id": "trafo-distribusi"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "PT UNINDO",
+   "negara": "ID",
+   "sumber": [
+    "unindo_li",
+    "unindo_ge"
+   ]
+  },
+  {
+   "nama": "PT Bambang Djaja (B&D Transformer)",
+   "negara": "ID",
+   "sumber": [
+    "bnd"
+   ]
+  },
+  {
+   "nama": "Hitachi Energy",
+   "negara": "CH",
+   "org_id": "en_e52b2c7f68",
+   "sumber": [
+    "hitachi"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Rentang pabrikan dalam negeri (B&D)",
+    "en": "Range of an Indonesian maker (B&D)"
+   },
+   "nilai": {
+    "id": "Sampai 275 kV dan 500 MVA (3 x 167 MVA)",
+    "en": "Up to 275 kV and 500 MVA (3 x 167 MVA)"
+   },
+   "sumber": [
+    "bnd"
+   ]
+  },
+  {
+   "label": {
+    "id": "Rentang pabrikan dalam negeri (UNINDO)",
+    "en": "Range of an Indonesian maker (UNINDO)"
+   },
+   "nilai": {
+    "id": "Sampai 250 MVA dan 275 kV",
+    "en": "Up to 250 MVA and 275 kV"
+   },
+   "sumber": [
+    "unindo_li"
+   ]
+  },
+  {
+   "label": {
+    "id": "Berat trafo 100 MVA ke atas",
+    "en": "Weight of units of 100 MVA and above"
+   },
+   "nilai": {
+    "id": "Sekitar 100 sampai 400 ton (data AS)",
+    "en": "About 100 to 400 US tons (US data)"
+   },
+   "sumber": [
+    "doe"
+   ]
+  },
+  {
+   "label": {
+    "id": "Waktu pesan sampai kirim",
+    "en": "Order to delivery time"
+   },
+   "nilai": {
+    "id": "5 sampai 16 bulan di AS pada 2010; bisa 18 sampai 24 bulan saat permintaan tinggi",
+    "en": "5 to 16 months in the US in 2010; 18 to 24 months when demand is high"
+   },
+   "sumber": [
+    "doe"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga 75 sampai 500 MVA",
+    "en": "Price, 75 to 500 MVA"
+   },
+   "nilai": {
+    "id": "US$2 juta sampai US$7,5 juta di pintu pabrik (AS, 2010); angkut dan pasang menambah 25 sampai 30%",
+    "en": "US$2 million to 7.5 million ex works (US, 2010); transport and installation add 25 to 30%"
+   },
+   "sumber": [
+    "doe"
+   ]
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 60076-1:2011",
+   "ket": {
+    "id": "Ketentuan umum trafo daya.",
+    "en": "General requirements for power transformers."
+   },
+   "sumber": [
+    "iec60076"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Usia rata-rata trafo terpasang di AS",
+    "en": "Average age of installed units in the US"
+   },
+   "nilai": {
+    "id": "38 sampai 40 tahun; umur pakai bergantung pada cara dipakai (2014)",
+    "en": "38 to 40 years; life depends on how the unit is used (2014)"
+   },
+   "sumber": [
+    "doe"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Trafo lama berisi askarel mengandung PCB 40 sampai 60% (buatan AS 1929 sampai 1978).",
+    "en": "Old askarel units hold 40 to 60% PCB (made in the US 1929 to 1978)."
+   },
+   "sumber": [
+    "epa"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "unindo_ge": {
+   "judul": {"id": "GE, 50 tahun UNINDO", "en": "GE, 50 years of UNINDO (in Indonesian)"},
+   "url": "https://www.ge.com/news/reports/50-tahun-unindo-dari-pabrik-hingga-produk-yang-mendunia",
+   "tanggal": "2019-08-30",
+   "diakses": "2026-12-25"
+  },
+  "unindo_li": {
+   "judul": {"id": "Listrik Indonesia, profil UNINDO", "en": "Listrik Indonesia, UNINDO company profile (in Indonesian)"},
+   "url": "https://listrikindonesia.com/index.php/detail/18699/unindo-penyedia-solusi-kelistrikan-terpadu",
+   "tanggal": "2025-12-16",
+   "diakses": "2026-12-25"
+  },
+  "bnd": {
+   "judul": "B&D Transformer, Power Transformer",
+   "url": "https://bambangdjaja.com/id/power-transformer/",
+   "diakses": "2026-12-25"
+  },
+  "hitachi": {
+   "judul": "Hitachi Energy, Power Transformers",
+   "url": "https://www.hitachienergy.com/us/en/products-and-solutions/transformers/power-transformers",
+   "diakses": "2026-12-25"
+  },
+  "doe": {
+   "judul": "US DOE, Large Power Transformers and the U.S. Electric Grid",
+   "url": "https://www.energy.gov/sites/prod/files/2014/04/f15/LPTStudyUpdate-040914.pdf",
+   "tanggal": "2014-04",
+   "diakses": "2026-12-25"
+  },
+  "iec60076": {
+   "judul": "IEC Webstore, IEC 60076-1:2011",
+   "url": "https://webstore.iec.ch/en/publication/588",
+   "diakses": "2026-12-25"
+  },
+  "epa": {
+   "judul": "US EPA, PCB Inspection Manual",
+   "url": "https://www.epa.gov/sites/default/files/2013-09/documents/pcbinspectmanual.pdf",
+   "diakses": "2026-12-25"
+  }
+ }
+}

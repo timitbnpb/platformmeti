@@ -232,7 +232,118 @@ test("pengajuan ganti surel milik super tidak tampak bagi admin di kotak dan lon
 test("nonaktif menghanguskan tautan aktivasi, juga sesudah diaktifkan lagi", async () => {
   await sesiBaru("admin");
   const t = await panggil(`/api/admin/akun/${id.pengurus}/aktivasi`, "POST", "admin", { alasan: "lupa sandi" });
-  const token = new URL(t.tautan_aktivasi).searchParams.get("token");
+  const token = new URLSearchParams(new URL(t.tautan_aktivasi).hash.slice(1)).get("t");
   for (const status of ["nonaktif", "aktif"]) assert.equal((await panggil(`/api/admin/akun/${id.pengurus}`, "PATCH", "admin", { status })).status, 200);
   assert.equal((await panggil("/api/aktivasi", "POST", null, { token, sandi: "sandi-dari-tautan-lama" })).status, 422);
+});
+
+// Balapan: `aksi` disisipkan tepat sesudah SELECT pertama yang cocok `pola` di permintaan yang sedang berjalan.
+async function sela(pola, aksi, kerja) {
+  const asli = E.DB;
+  let kena = false;
+  E.DB = {
+    batch: (x) => asli.batch(x),
+    prepare: (s) => {
+      const p = asli.prepare(s);
+      if (!pola.test(s)) return p;
+      return { bind: (...b) => { const x = p.bind(...b); return { first: async () => { const r = await x.first(); E.DB = asli; kena = true; await aksi(); return r; }, run: () => x.run(), all: () => x.all() }; } };
+    },
+  };
+  try { const r = await kerja(); assert.ok(kena, "sisipan tidak pernah jalan: " + pola); return r; } finally { E.DB = asli; }
+}
+const BACA_SANDI = /SELECT id, surel, nama, peran, cakupan_prov, bahasa, status, garam, sandi/;
+const reset = (k) => async () => assert.equal((await panggil(`/api/admin/akun/${id[k]}/sandi-sementara`, "POST", "admin", { alasan: "akun dibajak" })).status, 200);
+const nSesi = async (k) => (await satu("SELECT COUNT(*) AS n FROM sesi WHERE akun_id = ?", id[k])).n;
+async function korban(k) { await buat(k, "anggota"); await sesiBaru(k); await sesiBaru("admin"); }
+
+test("balapan: ganti sandi yang berjalan tidak menimpa sandi sementara atau melewati cabut sesi", async () => {
+  const BARU = "sandi-milik-penyerang";
+  await korban("bajak1");
+  let sementara;
+  const r = await sela(BACA_SANDI, async () => { sementara = (await panggil(`/api/admin/akun/${id.bajak1}/sandi-sementara`, "POST", "admin", { alasan: "akun dibajak" })).sandi; },
+    () => panggil("/api/ganti-sandi", "POST", "bajak1", { lama: SANDI, baru: BARU }));
+  assert.equal(r.status, 401);
+  assert.equal((await satu("SELECT wajib_ganti FROM akun WHERE id = ?", id.bajak1)).wajib_ganti, 1);
+  assert.ok(await satu("SELECT 1 AS x FROM akun_sandi_sementara WHERE akun_id = ?", id.bajak1));
+  assert.equal((await masuk("bajak1@uji.test", BARU)).status, 401);
+  assert.equal((await masuk("bajak1@uji.test", sementara)).status, 200);
+  await korban("bajak2");
+  const c = await sela(BACA_SANDI, async () => { await q("DELETE FROM sesi WHERE akun_id = ?", id.bajak2).run(); },
+    () => panggil("/api/ganti-sandi", "POST", "bajak2", { lama: SANDI, baru: BARU }));
+  assert.equal(c.status, 401, "sesi dicabut di tengah jalan");
+  assert.equal((await masuk("bajak2@uji.test", SANDI)).status, 200);
+});
+
+test("balapan: masuk yang berjalan tidak membuat sesi atau tiket sesudah reset, ganti surel, atau nonaktif", async () => {
+  const ubah = {
+    reset: reset,
+    surel: (k) => async () => assert.equal((await panggil(`/api/admin/akun/${id[k]}/surel`, "PUT", "admin", { surel: `${k}.baru@uji.test`, alasan: "akun dibajak" })).status, 200),
+    nonaktif: (k) => async () => assert.equal((await panggil(`/api/admin/akun/${id[k]}`, "PATCH", "admin", { status: "nonaktif" })).status, 200),
+  };
+  for (const totp of [false, true]) for (const [nama, aksi] of Object.entries(ubah)) {
+    const k = `masuk-${nama}-${totp ? 1 : 0}`;
+    await korban(k); await q("DELETE FROM sesi WHERE akun_id = ?", id[k]).run();
+    if (totp) await q("INSERT INTO akun_totp (akun_id, rahasia_enc, aktif, aktif_pada) VALUES (?, ?, 1, 1)", id[k], "r".repeat(60)).run();
+    const r = await sela(BACA_SANDI, aksi(k), () => masuk(`${k}@uji.test`, SANDI));
+    assert.equal(r.status, 401, k); assert.equal(r.tiket, undefined, k);
+    assert.equal(await nSesi(k), 0, k);
+    assert.equal((await satu("SELECT COUNT(*) AS n FROM masuk_tiket WHERE akun_id = ?", id[k])).n, 0, k);
+  }
+});
+
+test("balapan: rehash saat masuk tidak menghidupkan lagi sandi lama", async () => {
+  await korban("rehash");
+  const garam = "ab".repeat(16);
+  const kunci = await crypto.subtle.importKey("raw", new TextEncoder().encode(SANDI), "PBKDF2", false, ["deriveBits"]);
+  const bit = await crypto.subtle.deriveBits({ name: "PBKDF2", hash: "SHA-256", salt: Buffer.from(garam, "hex"), iterations: 100000 }, kunci, 256);
+  const h = await hashSandi("pemanasan-iterasi"); // bila runtime uji turun ke cadangan, tak ada rehash untuk diuji
+  await q("UPDATE akun SET sandi = ?, garam = ?, iterasi = ? WHERE id = ?", Buffer.from(bit).toString("hex"), garam, Math.min(100000, h.iterasi), id.rehash).run();
+  const r = await sela(BACA_SANDI, reset("rehash"), () => masuk("rehash@uji.test", SANDI));
+  assert.equal(r.status, 401);
+  assert.equal((await masuk("rehash@uji.test", SANDI)).status, 401);
+});
+
+test("reset, tautan aktivasi, dan nonaktif membatalkan pengajuan ganti surel; pengajuan yang berjalan ditolak", async () => {
+  const aju = (k, sandi = SANDI) => panggil("/api/akun/ganti-surel", "POST", k, { alasan: "pindah kantor", sandi, surel: `penyerang-${k}@uji.test` });
+  const status = async (k) => (await satu("SELECT status FROM ganti_surel WHERE akun_id = ? ORDER BY id DESC LIMIT 1", id[k]))?.status;
+  await korban("aju-reset");
+  assert.equal((await aju("aju-reset")).status, 201);
+  await reset("aju-reset")();
+  assert.equal(await status("aju-reset"), "batal");
+  await korban("aju-off");
+  assert.equal((await aju("aju-off")).status, 201);
+  assert.equal((await panggil(`/api/admin/akun/${id["aju-off"]}`, "PATCH", "admin", { status: "nonaktif" })).status, 200);
+  assert.equal(await status("aju-off"), "batal");
+  await korban("aju-tautan");
+  assert.equal((await aju("aju-tautan")).status, 201);
+  const t = await panggil(`/api/admin/akun/${id["aju-tautan"]}/aktivasi`, "POST", "admin", { alasan: "akun dibajak" });
+  assert.equal(await status("aju-tautan"), "batal");
+  // sesi pembajak masih hidup sampai tautan dipakai: pengajuan susulan ikut batal saat itu
+  assert.equal((await aju("aju-tautan")).status, 201);
+  const token = new URLSearchParams(new URL(t.tautan_aktivasi).hash.slice(1)).get("t");
+  assert.equal((await panggil("/api/aktivasi", "POST", null, { token, sandi: "sandi-pemilik-asli-baru" })).status, 200);
+  assert.equal(await status("aju-tautan"), "batal");
+  await korban("aju-balap");
+  assert.equal((await sela(BACA_SANDI, reset("aju-balap"), () => aju("aju-balap"))).status, 401);
+  assert.equal(await status("aju-balap"), undefined);
+});
+
+test("jejak: admin tidak membaca jejak pengajuan atau perubahan akun super; super membaca", async () => {
+  await sesiBaru("admin"); await sesiBaru("super2");
+  await q("UPDATE ganti_surel SET status = 'batal', diputus_pada = 1 WHERE status = 'baru'").run();
+  await q("DELETE FROM ganti_surel WHERE akun_id = ?", id.super).run();
+  await sesiBaru("super");
+  assert.equal((await panggil("/api/akun/ganti-surel", "POST", "super", { alasan: "pindah kantor", sandi: SANDI, surel: "rahasia2@uji.test" })).status, 201);
+  for (const s of [`baris=${id.super}`, "tabel=ganti_surel", "cari=ajukan"]) {
+    const a = await panggil("/api/admin/jejak?" + s, "GET", "admin");
+    assert.ok(!a.baris.some((x) => ["akun", "ganti_surel"].includes(x.tabel) && x.baris_id === String(id.super)), s);
+    assert.equal(a.total >= a.baris.length, true);
+  }
+  assert.ok((await panggil(`/api/admin/jejak?baris=${id.super}&tabel=ganti_surel`, "GET", "super2")).total >= 1);
+  assert.equal((await panggil(`/api/admin/jejak?baris=${id.super}&tabel=ganti_surel`, "GET", "admin")).total, 0);
+});
+
+test("/api/saya mengirim id akun (kunci lonceng tidak memakai nama)", async () => {
+  await sesiBaru("admin");
+  assert.equal((await panggil("/api/saya", "GET", "admin")).id, id.admin);
 });

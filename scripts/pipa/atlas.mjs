@@ -1,9 +1,10 @@
-// public/data/atlas.json (+ public/geo/kab/<prov>.json) untuk /atlas, dari data repo saja (tanpa jaringan).
+// public/data/atlas.json (+ public/data/atlas/<prov>.json) untuk /atlas, dari data repo saja (tanpa jaringan).
 //   node scripts/pipa/atlas.mjs [--batas <geoBoundaries-IDN-ADM2.geojson>]
-// Batas: berkas ADM2 geoBoundaries (CC BY 3.0 IGO) yang diunduh pemilik; disederhanakan dan dibelah per provinsi.
+// Batas: berkas ADM2 geoBoundaries (CC BY 3.0 IGO) beresolusi penuh yang diunduh pemilik ke luar repo; disederhanakan dan dibelah per provinsi.
 // Aturan inti: baris kabupaten hanya boleh memuat ukuran bertingkat "kab"; nilai provinsi tidak pernah diwariskan (periksa()).
 import fs from "node:fs";
 import path from "node:path";
+import { gzipSync } from "node:zlib";
 import { fileURLToPath } from "node:url";
 import { dalamGeometri } from "../../public/inti/geo_titik.js";
 
@@ -47,7 +48,7 @@ export function hitungProyek(proyek, prov, kab, batas = null) {
     const diProv = kab.filter((b) => b.prov === kp);
     let kode = [...new Set([x.lokasi.kabupaten_kota ?? []].flat().map((n) => cariKab(n.nilai ?? n, diProv)).filter(Boolean))];
     if (!kode.length && batas && x.lokasi.presisi === "titik_persis") {
-      const f = batas.find((g) => g.properties.kode.startsWith(kp) && dalamGeometri(x.lokasi.lng, x.lokasi.lat, g.geometry));
+      const f = batas.find((g) => g.properties.prov === kp && dalamGeometri(x.lokasi.lng, x.lokasi.lat, g.geometry));
       if (f) kode = [f.properties.kode];
     }
     if (!kode.length) tanpaKab++;
@@ -58,33 +59,52 @@ export function hitungProyek(proyek, prov, kab, batas = null) {
   return { P, K, berKab, tanpaKab };
 }
 
-const tipis = (cincin, eps) => {
+// Kisi per titik: titik bersama dua wilayah jatuh ke tempat yang sama, jadi garis bersama tidak bercelah
+// (sumber harus beresolusi penuh, yang garis bersamanya berbagi titik; versi simplified geoBoundaries tidak dijamin).
+const kisikan = (cincin, kisi) => {
   const out = [];
-  for (const [x, y] of cincin) {
-    const a = out.at(-1);
-    if (!a || Math.hypot(x - a[0], y - a[1]) >= eps) out.push([Math.round(x * 1000) / 1000, Math.round(y * 1000) / 1000]);
+  for (const titik of cincin) {
+    const [x, y] = titik.map((v) => +(Math.round(v / kisi) * kisi).toFixed(3)), a = out.at(-1);
+    if (!a || a[0] !== x || a[1] !== y) out.push([x, y]);
   }
   return out;
 };
-export function sederhanakan(g, eps = 0.01) {
-  const semua = (g.type === "Polygon" ? [g.coordinates] : g.coordinates).map((p) => tipis(p[0], eps));
+export function sederhanakan(g, kisi = 0.01) {
+  const semua = (g.type === "Polygon" ? [g.coordinates] : g.coordinates).map((p) => kisikan(p[0], kisi));
   const besar = semua.filter((c) => c.length > 3);
   return { type: "MultiPolygon", coordinates: (besar.length ? besar : semua.sort((a, z) => z.length - a.length).slice(0, 1)).map((c) => [c]) };
 }
 
-/** Fitur ADM2 -> fitur berkode BPS: nama sama (titik pusat memutus seri). Yang tak cocok dilaporkan, tidak ditebak. */
+export const ANGGARAN = 40 * 1024;
+/** Berkas batas satu provinsi: kisi terhalus yang masih muat dalam anggaran gzip. */
+export function berkasBatas(fitur, maks = ANGGARAN) {
+  for (const kisi of [0.001, 0.002, 0.003, 0.005, 0.008, 0.012, 0.02, 0.03, 0.05]) {
+    const teks = JSON.stringify({ type: "FeatureCollection", features: fitur.map((f) => ({ ...f, geometry: sederhanakan(f.geometry, kisi) })) });
+    if (gzipSync(teks).length <= maks) return { teks, kisi };
+  }
+  throw new Error("batas melebihi anggaran " + maks + " byte gzip: " + fitur[0]?.properties.kode);
+}
+
+/** Fitur ADM2 -> fitur berkode BPS: nama sama dulu, baru "Kota X" -> "X" atas fitur yang belum terpakai; titik pusat memutus seri.
+    Yang tak cocok (kab/kota maupun fitur) dilaporkan, tidak ditebak. */
 export function cocokBatas(geo, kab) {
-  const fitur = [], tak = [];
-  for (const b of kab) {
-    const sama = geo.features.filter((f) => kunci(f.properties.shapeName) === kunci(b.nama));
-    const calon = sama.length ? sama : geo.features.filter((f) => kunci(f.properties.shapeName) === kunci(b.nama.replace(/^Kota\s+/, "")));
+  const hasil = new Map(), dipakai = new Set();
+  for (const sebut of [(n) => n, (n) => n.replace(/^Kota\s+/, "")]) for (const b of kab) {
+    if (hasil.has(b.kode)) continue;
+    const calon = geo.features.filter((f) => !dipakai.has(f) && kunci(f.properties.shapeName) === kunci(sebut(b.nama)));
     const isi = calon.filter((f) => dalamGeometri(b.lng, b.lat, f.geometry));
     const f = isi.length === 1 ? isi[0] : calon.length === 1 ? calon[0] : null;
-    if (f) fitur.push({ type: "Feature", properties: { kode: b.kode }, geometry: f.geometry });
-    else tak.push(b.kode + " " + b.nama);
+    if (f) { dipakai.add(f); hasil.set(b.kode, { geometry: f.geometry, prov: b.prov }); }
   }
-  return { fitur, tak };
+  return {
+    fitur: [...hasil].sort(([a], [z]) => a.localeCompare(z)).map(([kode, { geometry, prov }]) => ({ type: "Feature", properties: { kode, prov }, geometry })),
+    tak: kab.filter((b) => !hasil.has(b.kode)).map((b) => b.kode + " " + b.nama),
+    sisa: geo.features.filter((f) => !dipakai.has(f)).map((f) => f.properties.shapeName),
+  };
 }
+
+// provinsi dari data, bukan awalan kode: 34 kab/kota di Papua masih berawalan provinsi induknya
+export const fiturProv = (batas, prov) => batas.fitur.filter((f) => f.properties.prov === prov);
 
 export function bangun(d, geo = null, batasTanggal = TITIK_DIAMBIL) {
   const titik = new Map(d.atlasKab.baris.map((b) => [b.kode, b]));
@@ -113,7 +133,7 @@ export function bangun(d, geo = null, batasTanggal = TITIK_DIAMBIL) {
     keluar: {
       lapis: "publik", dibangun_pada: d.tanggal, ukuran: UKURAN, prov, kab,
       sumber: { mw: esdm("terpasang_mw"), pb: esdm("potensi_panas_bumi"), pvout: ambil(s("global-solar-atlas")), ghi: ambil(s("global-solar-atlas")), angin: ambil(s("global-wind-atlas")), proyek: proyekSumber, mw_proyek: proyekSumber },
-      batas: batas ? [...new Set(batas.fitur.map((f) => f.properties.kode.slice(0, 2)))].sort() : [],
+      batas: batas ? [...new Set(batas.fitur.map((f) => f.properties.prov))].sort() : [],
       batas_tanggal: batasTanggal,
       proyek_tanpa_kabupaten: tanpaKab,
     },
@@ -142,10 +162,14 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { keluar, batas } = bangun({ ...masukan(), tanggal: new Date().toISOString().slice(0, 10) }, geo, geo ? fs.statSync(process.argv[i + 1]).mtime.toISOString().slice(0, 10) : undefined);
   periksa(keluar);
   if (batas) {
-    const dir = path.join(AKAR, "public/geo/kab");
+    const dir = path.join(AKAR, "public/data/atlas");
     fs.mkdirSync(dir, { recursive: true });
-    for (const p of keluar.batas) fs.writeFileSync(path.join(dir, p + ".json"), JSON.stringify({ type: "FeatureCollection", features: batas.fitur.filter((f) => f.properties.kode.startsWith(p)).map((f) => ({ ...f, geometry: sederhanakan(f.geometry) })) }));
-    console.log("batas:", batas.fitur.length, "kab/kota; tak cocok:", batas.tak.join(", ") || "-");
+    for (const p of keluar.batas) {
+      const { teks, kisi } = berkasBatas(fiturProv(batas, p));
+      fs.writeFileSync(path.join(dir, p + ".json"), teks);
+      console.log(`batas ${p}: kisi ${kisi} derajat, ${gzipSync(teks).length} byte gzip`);
+    }
+    console.log("batas:", batas.fitur.length, "kab/kota; kab/kota tanpa batas:", batas.tak.join(", ") || "-", "; fitur tak terpakai:", batas.sisa.join(", ") || "-");
   }
   fs.writeFileSync(path.join(AKAR, "public/data/atlas.json"), JSON.stringify(keluar) + "\n");
   console.log("atlas:", keluar.prov.length, "provinsi,", keluar.kab.length, "kab/kota; proyek tanpa kabupaten", keluar.proyek_tanpa_kabupaten, "; kab berproyek", keluar.kab.filter((b) => b.v.proyek).length);

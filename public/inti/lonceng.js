@@ -6,13 +6,14 @@ import { esc, api, ikon, nanti, galatHtml, kosongHtml, hantuHtml } from "/inti/u
 import { rapikanDibaca, belumDibaca, jumlahBelum, teksLencana } from "/inti/pesan_umum.js";
 
 const IKON = { koreksi: "ubah", pendaftaran: "orang", bukti: "kartu", portal: "centang", surel: "surel", gantisurel: "surel", pesan: "info", pesan_balasan: "info", perkenalan: "sambung", naskah: "daftar", ikuti: "lonceng" };
-const ikonJenis = (j) => IKON[j] || (j.startsWith("surel_") || j.startsWith("gantisurel_") ? "surel" : j.startsWith("ajuan_") ? "centang" : "info");
+const ikonJenis = (j) => IKON[j] || (j.startsWith("surel_") || j.startsWith("gantisurel_") ? "surel" : j.startsWith("ajuan_") ? "centang" : j.startsWith("tulisan") ? "daftar" : "info");
 const nama = (j) => (ada("lc.j." + j) ? t("lc.j." + j) : t("lc.j.lain"));
 
 export function pasangLonceng(kepala, saya) {
   const tombol = kepala.querySelector("#lonceng");
   if (!tombol) return;
-  const KUNCI = "jm-lonceng:" + (saya.id ?? saya.nama);
+  const KUNCI = "jm-lonceng:" + saya.id;
+  try { localStorage.removeItem("jm-lonceng:" + saya.nama); } catch { /* kunci lama memakai nama */ }
   const baca = () => { try { const a = JSON.parse(localStorage.getItem(KUNCI) || "[]"); return Array.isArray(a) ? a : []; } catch { return []; } };
   const simpan = (a) => { dibaca = a; try { localStorage.setItem(KUNCI, JSON.stringify(a)); } catch { /* penyimpanan dilarang: hanya di memori */ } };
   let butir = null, dibaca = baca(), galat = null, diambil = 0, dlg = null;

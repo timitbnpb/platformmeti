@@ -1,0 +1,538 @@
+{
+ "id": "turbin-angin",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Turbin angin",
+  "en": "Wind turbine"
+ },
+ "apa": {
+  "id": "Menara dengan tiga bilah yang diputar angin untuk menggerakkan generator.",
+  "en": "A tower with three blades that the wind turns to drive a generator."
+ },
+ "guna": {
+  "id": "Dipakai di PLTB darat dan lepas pantai. Listriknya dikumpulkan lewat kabel ke gardu.",
+  "en": "Used in onshore and offshore wind farms. Cables collect the power to a substation."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Angin mendorong bilah sehingga rotor berputar. Sudut bilah diatur untuk mengendalikan kecepatan.",
+    "en": "Wind lifts the blades and turns the rotor. Blade pitch is adjusted to control the speed."
+   },
+   "sorot": [
+    "bilah",
+    "hub"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Alat ukur angin memberi tahu kendali arah dan kuat angin, lalu nasel diputar menghadap angin.",
+    "en": "The wind sensors tell the controller where the wind comes from, and the nacelle turns to face it."
+   },
+   "sorot": [
+    "alat_ukur_angin",
+    "cincin_yaw"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Poros utama berputar pelan, sekitar 8 sampai 20 putaran per menit.",
+    "en": "The main shaft turns slowly, about 8 to 20 revolutions per minute."
+   },
+   "sorot": [
+    "poros_utama",
+    "bantalan"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Roda gigi menaikkan putaran supaya generator bisa berukuran lebih kecil.",
+    "en": "The gearbox raises the speed so the generator can be smaller."
+   },
+   "sorot": [
+    "roda_gigi"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Generator membuat listrik, konverter menyesuaikannya dengan jaringan, dan kabel turun lewat menara.",
+    "en": "The generator makes electricity, the converter matches it to the grid, and cables run down the tower."
+   },
+   "sorot": [
+    "generator",
+    "konverter",
+    "menara"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "fondasi",
+   "nama": {
+    "id": "Fondasi",
+    "en": "Foundation"
+   },
+   "ket": {
+    "id": "Pelat beton yang menahan guling.",
+    "en": "Concrete slab that resists overturning."
+   }
+  },
+  {
+   "kunci": "menara",
+   "nama": {
+    "id": "Menara",
+    "en": "Tower"
+   },
+   "ket": {
+    "id": "Tabung baja, biasanya dalam beberapa potongan. Di model ini dipendekkan.",
+    "en": "Steel tube, usually in sections. Shortened in this model."
+   }
+  },
+  {
+   "kunci": "pintu_menara",
+   "nama": {
+    "id": "Pintu menara",
+    "en": "Tower door"
+   },
+   "ket": {
+    "id": "Jalan teknisi ke tangga atau lift.",
+    "en": "Technicians' way to the ladder or lift."
+   }
+  },
+  {
+   "kunci": "cincin_yaw",
+   "nama": {
+    "id": "Cincin pemutar arah",
+    "en": "Yaw ring"
+   },
+   "ket": {
+    "id": "Memutar nasel menghadap angin.",
+    "en": "Turns the nacelle into the wind."
+   }
+  },
+  {
+   "kunci": "rangka_nasel",
+   "nama": {
+    "id": "Rangka nasel",
+    "en": "Bedplate"
+   },
+   "ket": {
+    "id": "Dudukan seluruh mesin di puncak menara.",
+    "en": "Frame that carries the machinery on top of the tower."
+   }
+  },
+  {
+   "kunci": "rumah_nasel",
+   "nama": {
+    "id": "Rumah nasel",
+    "en": "Nacelle cover"
+   },
+   "ket": {
+    "id": "Penutup dari cuaca. Di model ini diperbesar.",
+    "en": "Weather cover. Enlarged in this model."
+   }
+  },
+  {
+   "kunci": "alat_ukur_angin",
+   "nama": {
+    "id": "Alat ukur angin",
+    "en": "Wind sensors"
+   },
+   "ket": {
+    "id": "Anemometer dan penunjuk arah.",
+    "en": "Anemometer and wind vane."
+   }
+  },
+  {
+   "kunci": "poros_utama",
+   "nama": {
+    "id": "Poros utama",
+    "en": "Main shaft"
+   },
+   "ket": {
+    "id": "Meneruskan putaran rotor.",
+    "en": "Carries the rotor's rotation."
+   }
+  },
+  {
+   "kunci": "bantalan",
+   "nama": {
+    "id": "Bantalan utama",
+    "en": "Main bearing"
+   },
+   "ket": {
+    "id": "Menahan berat rotor.",
+    "en": "Takes the weight of the rotor."
+   }
+  },
+  {
+   "kunci": "roda_gigi",
+   "nama": {
+    "id": "Kotak roda gigi",
+    "en": "Gearbox"
+   },
+   "ket": {
+    "id": "Menaikkan kecepatan putar.",
+    "en": "Steps up the rotation speed."
+   }
+  },
+  {
+   "kunci": "rem",
+   "nama": {
+    "id": "Rem",
+    "en": "Brake"
+   },
+   "ket": {
+    "id": "Menahan poros saat dirawat.",
+    "en": "Holds the shaft during maintenance."
+   }
+  },
+  {
+   "kunci": "generator",
+   "nama": {
+    "id": "Generator",
+    "en": "Generator"
+   },
+   "ket": {
+    "id": "Mengubah putaran menjadi listrik.",
+    "en": "Turns rotation into electricity."
+   }
+  },
+  {
+   "kunci": "konverter",
+   "nama": {
+    "id": "Konverter dan kendali",
+    "en": "Converter and controller"
+   },
+   "ket": {
+    "id": "Menyesuaikan listrik dengan jaringan dan mengatur turbin.",
+    "en": "Matches the power to the grid and runs the turbine."
+   }
+  },
+  {
+   "kunci": "hub",
+   "nama": {
+    "id": "Pusat rotor",
+    "en": "Hub"
+   },
+   "ket": {
+    "id": "Tempat bilah dipasang dan sudutnya diputar.",
+    "en": "Holds the blades and turns their pitch."
+   }
+  },
+  {
+   "kunci": "bilah",
+   "nama": {
+    "id": "Bilah",
+    "en": "Blades"
+   },
+   "ket": {
+    "id": "Berpenampang seperti sayap pesawat.",
+    "en": "Shaped like an aircraft wing in cross section."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Dengan roda gigi",
+    "en": "Geared"
+   },
+   "kelebihan": {
+    "id": "Generator lebih kecil. Umum pada turbin darat.",
+    "en": "Smaller generator. Common on land."
+   },
+   "kekurangan": {
+    "id": "Roda gigi bagian yang perlu dirawat.",
+    "en": "The gearbox is one more part to maintain."
+   },
+   "angka": {
+    "id": "Poros rotor 8 sampai 20 putaran per menit",
+    "en": "Rotor shaft 8 to 20 rpm"
+   },
+   "sumber": [
+    "doe"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Penggerak langsung",
+    "en": "Direct drive"
+   },
+   "kelebihan": {
+    "id": "Tanpa roda gigi, bagian bergeraknya lebih sedikit.",
+    "en": "No gearbox, fewer moving parts."
+   },
+   "kekurangan": {
+    "id": "Generator berupa cincin magnet yang besar.",
+    "en": "Needs a large ring of magnets as the generator."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "doe",
+    "gw"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Lepas pantai",
+    "en": "Offshore"
+   },
+   "kelebihan": {
+    "id": "Unitnya bisa jauh lebih besar.",
+    "en": "Units can be far larger."
+   },
+   "kekurangan": {
+    "id": "Pemasangan dan perawatan harus lewat laut.",
+    "en": "Installation and service happen at sea."
+   },
+   "angka": {
+    "id": "Bilah Haliade-X 107 m",
+    "en": "Haliade-X blade 107 m"
+   },
+   "sumber": [
+    "doe"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Lahan darat dengan jalan untuk mengangkut bilah",
+    "en": "Land site with roads that can carry blades"
+   },
+   "jenis": {
+    "id": "Turbin darat",
+    "en": "Onshore turbine"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Lokasi sulit dirawat",
+    "en": "Site that is hard to service"
+   },
+   "jenis": {
+    "id": "Penggerak langsung layak dibandingkan",
+    "en": "Compare direct drive"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Laut dengan angin kuat",
+    "en": "Windy sea area"
+   },
+   "jenis": {
+    "id": "Turbin lepas pantai",
+    "en": "Offshore turbine"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Angin",
+    "en": "Wind"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo distribusi",
+    "en": "Distribution transformer"
+   },
+   "id": "trafo-distribusi"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Gardu induk",
+    "en": "Substation"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Siemens Gamesa",
+   "negara": "ES",
+   "org_id": "en_9013c0f215",
+   "sumber": [
+    "windtech"
+   ]
+  },
+  {
+   "nama": "Goldwind",
+   "negara": "CN",
+   "org_id": "en_26327x1969",
+   "sumber": [
+    "gw"
+   ]
+  },
+  {
+   "nama": "GE Vernova",
+   "negara": "US",
+   "org_id": "en_489bd14e4e",
+   "sumber": [
+    "doe"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Contoh di Indonesia, PLTB Sidrap",
+    "en": "Example in Indonesia, Sidrap wind farm"
+   },
+   "nilai": {
+    "id": "30 turbin, masing-masing 2,5 MW",
+    "en": "30 turbines of 2.5 MW each"
+   },
+   "sumber": [
+    "esdm"
+   ]
+  },
+  {
+   "label": {
+    "id": "Tinggi menara di Sidrap",
+    "en": "Tower height at Sidrap"
+   },
+   "nilai": {
+    "id": "80 m",
+    "en": "80 m"
+   },
+   "sumber": [
+    "esdm"
+   ]
+  },
+  {
+   "label": {
+    "id": "Panjang bilah di Sidrap",
+    "en": "Blade length at Sidrap"
+   },
+   "nilai": {
+    "id": "Sekitar 57 m",
+    "en": "About 57 m"
+   },
+   "sumber": [
+    "esdm"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Biaya terpasang PLTB darat, rata-rata dunia",
+    "en": "Installed cost of onshore wind, world average"
+   },
+   "nilai": {
+    "id": "US$1.041 per kW (proyek 2024), untuk seluruh pembangkit",
+    "en": "US$1,041 per kW (2024 projects), for the whole plant"
+   },
+   "sumber": [
+    "irena"
+   ]
+  },
+  {
+   "label": {
+    "id": "Harga satu unit turbin",
+    "en": "Price of one turbine"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 61400-1:2019",
+   "ket": {
+    "id": "Syarat desain turbin angin.",
+    "en": "Design requirements for wind turbines."
+   },
+   "sumber": [
+    "iec61400"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur ekonomi",
+    "en": "Economic life"
+   },
+   "nilai": {
+    "id": "25 tahun, asumsi hitungan biaya IRENA",
+    "en": "25 years, the assumption in IRENA's cost model"
+   },
+   "sumber": [
+    "irena"
+   ]
+  },
+  {
+   "label": {
+    "id": "Kecepatan angin mulai dan berhenti",
+    "en": "Cut-in and cut-out wind speed"
+   },
+   "nilai": {
+    "id": "Mulai sekitar 3 sampai 5 m/detik, berhenti di atas sekitar 25 sampai 29 m/detik",
+    "en": "Starts at about 3 to 5 m/s, shuts down above about 25 to 29 m/s"
+   },
+   "sumber": [
+    "doe"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "doe": {
+   "judul": "US Department of Energy, How a Wind Turbine Works",
+   "url": "https://www.energy.gov/eere/wind/how-wind-turbine-works-text-version",
+   "diakses": "2026-12-25"
+  },
+  "gw": {
+   "judul": {"id": "Goldwind Americas, teknologi penggerak langsung", "en": "Goldwind Americas, direct drive technology"},
+   "url": "https://www.goldwindamericas.com/pmdd",
+   "diakses": "2026-12-25"
+  },
+  "windtech": {
+   "judul": {"id": "Windtech International, Gamesa memasok turbin PLTB Sidrap", "en": "Windtech International, Gamesa to supply the turbines for the Sidrap wind farm"},
+   "url": "https://www.windtech-international.com/projects-and-contracts/gamesa-to-supply-the-turbines-for-indonesias-first-wind-farm",
+   "tanggal": "2017-02-10",
+   "diakses": "2026-12-25"
+  },
+  "esdm": {
+   "judul": {"id": "Kementerian ESDM, PLTB Sidrap segera beroperasi", "en": "Ministry of Energy and Mineral Resources, Sidrap wind farm about to start operating (in Indonesian)"},
+   "url": "https://www.esdm.go.id/id/berita-unit/direktorat-jenderal-ebtke/pltb-sidrap-segera-beroperasi",
+   "tanggal": "2017-11-04",
+   "diakses": "2026-12-25"
+  },
+  "irena": {
+   "judul": "IRENA, Renewable Power Generation Costs in 2024",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf",
+   "diakses": "2026-12-25"
+  },
+  "iec61400": {
+   "judul": "IEC Webstore, IEC 61400-1:2019",
+   "url": "https://webstore.iec.ch/en/publication/26423",
+   "tanggal": "2019-02-08",
+   "diakses": "2026-12-25"
+  }
+ }
+}

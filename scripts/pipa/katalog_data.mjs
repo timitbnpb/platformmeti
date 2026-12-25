@@ -15,7 +15,7 @@ const DIRI = 'katalog_data.json';
 const daftar = (s) => s.trim().split(/\s+/);
 export const TEMA = [
   { id: 'teknologi', ikon: 'petir', berkas: daftar(`angin baterai_ev bioenergi energi_baru gas hidro hidrogen nuklir panas_bumi pltu transisi_pltu sampah_energi surya_modul
-    plts_atap plts_atap_hitung harga_komponen biaya_listrik inovasi paten`) },
+    plts_atap plts_atap_hitung harga_komponen biaya_listrik inovasi paten alat alat_denah arah teks_arah tren_dunia teks_tren`) },
   { id: 'wilayah', ikon: 'peta', berkas: daftar(`wilayah asean asean_energi banding_provinsi emisi_provinsi kawasan kawasan_industri lokasi_hijau paket_pemda radar_kabupaten
     peta_lapisan potensi_atlas atlas dunia10 emisi_peringkat pasar_listrik sistem_pln statistik_pln kelistrikan keandalan jaringan_modul kinerja_pembangkit akses_energi air_energi desa_akses desa_energi
     desa_energi_mandiri desa_listrik dedieselisasi risiko_proyek klaim_lahan`) },
@@ -24,7 +24,7 @@ export const TEMA = [
     karbon_registri integritas_karbon pasar_hijau hilirisasi rantai_pasok rantai_plts dagang_komponen jalur_dagang tkdn tkdn_produk captive_power wkp`) },
   { id: 'kebijakan', ikon: 'palu', berkas: daftar(`regulasi kebijakan_info kebijakan_proses izin_kontrak perizinan_provinsi amdal insentif insentif_fiskal taksonomi_ojk tarif_harga
     target target_realisasi rued rued_capaian ruptl ruptl_pengembang program program_analisis jetp_cipp komitmen_iklim isu dpr_energi kewenangan konsultasi
-    keberlanjutan teks_izin teks_kebijakan teks_pemda`) },
+    keberlanjutan teks_izin teks_kebijakan teks_pemda sertifikasi teks_sertifikasi`) },
   { id: 'pelaku', ikon: 'direktori', berkas: daftar(`orang organisasi pakar_riset anggota_asosiasi keanggotaan korporat rantai_org penyedia_teknologi pemangku logo_pemilik logo_kampus
     orang_alias foto_orang foto_pakar forum_dunia org_nama kuadran kerja kerja_karier kerja_vokasi prodi_pelatihan pusat_studi riset_kampus`) },
   { id: 'data', ikon: 'analisis', berkas: daftar(`basis_angka cerita angka angka_kunci apa_baru_data blok_kosong dokumen_data ember_bulanan indeks istilah istilah_hover kapasitas_tren kesegaran kesegaran_publik
@@ -34,7 +34,7 @@ export const TEMA = [
     tentang-kredit event_mitra peristiwa_ebt`) },
   { id: 'meti', ikon: 'perisai', berkas: daftar(`akademi meti-wilayah mitra-meti pengurus-meti produk_meti roadmap`) },
 ];
-const FOLDER = { pengetahuan: 'data', kabkota: 'wilayah', wilayah: 'wilayah', geo: 'wilayah', kembaran: 'wilayah', global: 'proyek', pemangku: 'pelaku', topik: 'teknologi', riset: 'teknologi', hukum: 'kebijakan',
+const FOLDER = { pengetahuan: 'data', kabkota: 'wilayah', wilayah: 'wilayah', geo: 'wilayah', kembaran: 'wilayah', global: 'proyek', pemangku: 'pelaku', topik: 'teknologi', riset: 'teknologi', alat: 'teknologi', hukum: 'kebijakan',
   dokumen: 'kebijakan', hitung: 'data', cari: 'data', istilah: 'data', rapor: 'data', resmi: 'data', riwayat: 'data', pemerintah: 'data' };
 export function temaDari(rel) {
   const [kepala, ...ekor] = rel.split('/');

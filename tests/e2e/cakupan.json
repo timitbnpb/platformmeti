@@ -498,7 +498,19 @@
       "PUT /api/naskah/:ref/lampiran": "tests/naskah.test.mjs",
       "PUT /api/perkenalan/pilihan": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/profil/saya": "tests/e2e/rute-peran.test.mjs",
-      "PUT /api/profil/saya/riwayat/:rid": "tests/e2e/rute-peran.test.mjs"
+      "PUT /api/profil/saya/riwayat/:rid": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/redaksi/tulisan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/redaksi/tulisan/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan-saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan-saya/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan/:slug": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/redaksi/tulisan/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/tulisan-saya/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/redaksi/tulisan/:id/koreksi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/redaksi/tulisan/:id/putus": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/tulisan-saya": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/tulisan-saya/:id/kirim": "tests/e2e/rute-peran.test.mjs"
     },
     "dikecualikan": {},
     "belum": {
@@ -6943,6 +6955,162 @@
         ]
       },
       "PUT /api/profil/saya/riwayat/:rid": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/redaksi/tulisan": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
+      "GET /api/redaksi/tulisan/:id": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
+      "GET /api/tulisan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan-saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan-saya/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan/:slug": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "PATCH /api/redaksi/tulisan/:id": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/tulisan-saya/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/redaksi/tulisan/:id/koreksi": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah",
+          "admin"
+        ]
+      },
+      "POST /api/redaksi/tulisan/:id/putus": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
+      "POST /api/tulisan-saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/tulisan-saya/:id/kirim": {
         "benar": [
           "anggota",
           "pengurus",

@@ -22,8 +22,16 @@ export {
 } from "./hak/anggota.js";
 export {
   URUT_AKUN, akunDaftarAdmin, akunSasaran, akunSasaranKelola, akunSandiSementara, sandiSementaraLewat, akunGantiSurel, gantiSurelSaya, gantiSurelAjukan,
-  gantiSurelAntrean, gantiSurelPutus, akunMatikanTotp, gagalMasukCatat, sapuGagalMasuk, riwayatMasuk, saranNamaSurel, surelUsul, pemberitahuan
+  gantiSurelAntrean, gantiSurelPutus, akunMatikanTotp, gagalMasukCatat, sapuGagalMasuk, riwayatMasuk, saranNamaSurel, surelUsul
 } from "./hak/akun.js";
+// lonceng = kabar akun + kabar tulisan (media)
+import { pemberitahuan as kabarAkun } from "./hak/akun.js";
+import { tulisanKabar } from "./hak/tulisan.js";
+export async function pemberitahuan(env, akun, sejak, sekarang) {
+  const r = await kabarAkun(env, akun, sejak, sekarang);
+  const lain = await tulisanKabar(env, akun, r.sejak);
+  return { ...r, butir: [...r.butir, ...lain], jumlah: r.jumlah + lain.reduce((a, x) => a + x.jumlah, 0) };
+}
 export {
   koreksiBaru, koreksiDaftar, koreksiPutus, BATAS_KATA_BARU, MIN_UNIK_CARI, statistikHit, statistikAdmin, kontenBaca,
   kontenSimpan, jejakDaftar, ringkasAdmin
@@ -173,3 +181,6 @@ export * from "./hak/acara_materi.js";
 export * from "./hak/direktori_anggota.js";
 export * from "./hak/iuran_ingat.js";
 export * from "./hak/event_usul.js";
+export {
+  TULISAN_STAF, TULISAN_TERBIT, tulisanTerbit, tulisanBacaTerbit, tulisanSaya, tulisanAntrean, tulisanBuka, tulisanBuat, tulisanSimpan, tulisanKirim, tulisanPutus, tulisanKoreksi
+} from "./hak/tulisan.js";

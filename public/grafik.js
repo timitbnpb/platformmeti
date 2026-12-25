@@ -102,11 +102,14 @@ function gambar_dumbbell(W, rows, { kepA = "", kepB = "", d = 0, label = "" } = 
 /* Garis waktu: labels [str], seri [{nama, v:[angka|null], sorot?}]. Seri sorot hijau, lainnya abu; label langsung di ujung kanan, titik akhir ditebalkan. */
 export const garis = (...a) => bungkus((W) => gambar_garis(W, ...a));
 function gambar_garis(W, labels, seri, { area = false, d = 0, label = "", teksAkhir = true } = {}) {
-  const { M, fs } = ukuran(W), H = M ? 240 : 220, R = M ? 108 : 130, T = 14, B = H - 28, n = labels.length;
+  const { M, fs } = ukuran(W), H = M ? 240 : 220, T = 14, B = H - 28, n = labels.length;
+  // tepi kanan mengikuti teks ujung terpanjang supaya tidak terpotong
+  const namaUjung = (s) => potong(s.nama, M ? 12 : 16);
+  const R = Math.max(M ? 108 : 130, ...(teksAkhir ? seri.map((s) => (namaUjung(s).length + fmt(s.v.findLast((v) => v != null) ?? 0, d).length + 1) * fs * 0.62 + 12) : []));
   const mx = Math.max(1, ...seri.flatMap((s) => s.v.filter((x) => x != null))) * 1.1, L = kiri(mx, d, fs), X = (i) => L + (n > 1 ? (i / (n - 1)) * (W - L - R) : 0), Y = (v) => B - (v / mx) * (B - T);
   let g = [0, 1 / 3, 2 / 3, 1].map((f) => `<line class="jm-gf-grid" x1="${L}" x2="${W - R}" y1="${Y(mx * f).toFixed(1)}" y2="${Y(mx * f).toFixed(1)}"/><text class="jm-gf-t2" x="${L - 6}" y="${(Y(mx * f) + 4).toFixed(1)}" text-anchor="end" font-size="${fs - 1}">${esc(fmt(mx * f, d && mx < 10 ? 1 : 0))}</text>`).join("");
   const langkah = Math.max(1, Math.ceil(n / (M ? 5 : 8)));
-  g += labels.map((l, i) => (i % langkah === 0 || i === n - 1 ? `<text class="jm-gf-t2" x="${X(i).toFixed(1)}" y="${B + 16}" text-anchor="${i === n - 1 && n > 1 ? "end" : "middle"}" font-size="${fs}">${esc(l)}</text>` : "")).join("");
+  g += labels.map((l, i) => (i === n - 1 || (i % langkah === 0 && X(n - 1) - X(i) >= fs * 4) ? `<text class="jm-gf-t2" x="${X(i).toFixed(1)}" y="${B + 16}" text-anchor="${i === n - 1 && n > 1 ? "end" : "middle"}" font-size="${fs}">${esc(l)}</text>` : "")).join("");
   const adaS = seri.some((s) => s.sorot), ujung = [];
   seri.toSorted((a, b) => (adaS ? !!a.sorot - !!b.sorot : 0)).forEach((s, si, arr) => {
     const on = adaS ? !!s.sorot : si === arr.length - 1, p = s.v.map((v, i) => (v == null ? null : [X(i), Y(v), v, i])).filter(Boolean);
@@ -116,7 +119,7 @@ function gambar_garis(W, labels, seri, { area = false, d = 0, label = "", teksAk
     g += `<polyline class="${on ? "jm-gf-gar jm-gf-sorot-g" : "jm-gf-gar jm-gf-gar-abu"}" points="${pts}"/>`;
     if (p.length <= 16) g += p.map((q) => `<circle class="${on ? "jm-gf-tt" : "jm-gf-tt-abu"}" cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="2.6"><title>${esc(s.nama)}, ${esc(labels[q[3]])}: ${esc(fmt(q[2], d))}</title></circle>`).join("");
     g += `<circle class="${on ? "jm-gf-db" : "jm-gf-da"}" cx="${z[0].toFixed(1)}" cy="${z[1].toFixed(1)}" r="${on ? 5 : 4}"/>`;
-    ujung.push({ y: z[1], on, teks: potong(s.nama, M ? 12 : 16), v: fmt(z[2], d), x: z[0] });
+    ujung.push({ y: z[1], on, teks: namaUjung(s), v: fmt(z[2], d), x: z[0] });
   });
   if (teksAkhir) {
     ujung.sort((a, b) => a.y - b.y);

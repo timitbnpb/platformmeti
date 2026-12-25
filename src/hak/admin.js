@@ -127,6 +127,8 @@ export async function jejakDaftar(env, akun, { tabel, baris, orang, aksi, dari, 
     else { w.push("a.nama LIKE ? ESCAPE '\\'"); b.push(suka(orang)); }
   }
   if (aksi) { w.push("j.aksi = ?"); b.push(aksi); }
+  // sama dengan antrean dan lonceng: admin tidak membaca perubahan akun atau pengajuan surel milik super
+  if (akun.peran !== "super") w.push("NOT (j.tabel IN ('akun', 'ganti_surel') AND COALESCE(j.baris_id, '') IN (SELECT CAST(id AS TEXT) FROM akun WHERE peran = 'super'))");
   // tanggal WIB
   for (const [t, op, geser] of [[dari, ">=", 0], [sampai, "<", 1]]) {
     if (!t) continue;

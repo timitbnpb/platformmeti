@@ -74,6 +74,7 @@ export async function akunSandiSementara(env, akun, id, { hash, garam, iterasi }
         env.DB.prepare("INSERT INTO akun_sandi_sementara (akun_id, sampai) VALUES (?, ?) ON CONFLICT (akun_id) DO UPDATE SET sampai = excluded.sampai").bind(s.id, sampai),
         env.DB.prepare("DELETE FROM sesi WHERE akun_id = ?").bind(s.id),
         env.DB.prepare("DELETE FROM masuk_tiket WHERE akun_id = ?").bind(s.id),
+        batalPengajuan(env, akun, s.id),
         jejakAkun(env, akun, "ganti-sandi", s.id, "sandi sementara: " + alasan),
       ]);
     } catch (e) { throw terjemah(e); }
@@ -112,15 +113,17 @@ export async function gantiSurelSaya(env, akun) {
   return tanpaTabel(async () => (await env.DB.prepare("SELECT id, surel_baru, alasan, status, catatan, dibuat, diputus_pada FROM ganti_surel WHERE akun_id = ? ORDER BY id DESC LIMIT 10").bind(akun.id).all()).results);
 }
 // Surel yang sudah dipakai akun lain sengaja tidak diberitahukan di sini (tidak bisa dipakai menebak akun); ditolak saat disetujui.
-export async function gantiSurelAjukan(env, akun, surel, alasan) {
+export async function gantiSurelAjukan(env, akun, surel, alasan, sandiLama) {
   gerbangMasuk(akun);
   return tanpaTabel(async () => {
     try {
       const [r] = await env.DB.batch([
-        env.DB.prepare("INSERT INTO ganti_surel (akun_id, surel_baru, alasan) VALUES (?, ?, ?)").bind(akun.id, surel, alasan),
-        jejakAdm(env, akun, "kirim", "ganti_surel", akun.id, "ajukan ganti surel " + samarSurel(surel)),
+        // sandi yang baru diverifikasi rute: reset yang menyela menggugurkan pengajuan
+        env.DB.prepare("INSERT INTO ganti_surel (akun_id, surel_baru, alasan) SELECT id, ?, ? FROM akun WHERE id = ? AND sandi = ?").bind(surel, alasan, akun.id, sandiLama),
+        env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'kirim', 'ganti_surel', ?, ? WHERE changes() > 0")
+          .bind(akun.id, akun.peran, String(akun.id), JSON.stringify({ ringkas: "ajukan ganti surel " + samarSurel(surel) })),
       ]);
-      return { id: r.meta.last_row_id };
+      return r.meta.changes ? { id: r.meta.last_row_id } : null;
     } catch (e) { throw terjemah(e); } // indeks unik (satu aktif) dan trigger batas = konflik
   });
 }

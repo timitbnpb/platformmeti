@@ -12,6 +12,7 @@ const KOTAK = {
   surel: "SELECT CAST(id AS TEXT) AS id, nama_lokal AS judul, NULL AS ref, organisasi AS sub, dibuat, status FROM surel_minta WHERE status IN ('diajukan','disetujui')",
   gantisurel: "SELECT CAST(g.id AS TEXT) AS id, a.nama AS judul, NULL AS ref, g.surel_baru AS sub, g.dibuat, g.status FROM ganti_surel g JOIN akun a ON a.id = g.akun_id WHERE g.status = 'baru'",
   pendaftaran: "SELECT CAST(id AS TEXT) AS id, nama AS judul, NULL AS ref, jenis AS sub, dibuat, status FROM pendaftaran WHERE status = 'menunggu'",
+  tulisan: "SELECT CAST(id AS TEXT) AS id, judul, NULL AS ref, rubrik AS sub, diubah AS dibuat, status FROM tulisan WHERE status = 'dikirim'",
   lowongan: "SELECT CAST(id AS TEXT) AS id, judul, 'organisasi:' || organisasi_id AS ref, organisasi_nama AS sub, dibuat, status FROM lowongan WHERE status = 'menunggu'",
   setoran: "SELECT CAST(id AS TEXT) AS id, judul, NULL AS ref, penerbit AS sub, dibuat, status FROM setoran WHERE status = 'menunggu'",
   halaman: "SELECT CAST(id AS TEXT) AS id, ref AS judul, jenis || ':' || ref AS ref, jenis AS sub, COALESCE(dikirim_pada, diubah) AS dibuat, status FROM halaman_draf WHERE status = 'menunggu'",

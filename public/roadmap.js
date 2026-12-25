@@ -491,3 +491,6 @@ function pasang() {
   await muatRingkas();
   if (location.hash) sinkronHash();
 })();
+
+/* tugas tiap pihak (P8): modul terpisah, data baru diunduh saat mendekati layar */
+import("/arah.js").then((x) => x.saatDekat($("rmPeran"), x.pasangPeran, ["peran"])).catch((e) => console.error(e));

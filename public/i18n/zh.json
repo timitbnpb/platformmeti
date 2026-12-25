@@ -4308,7 +4308,7 @@
  "gab.keyakinan": "商业信心",
  "gab.banding": "省份、机构、项目",
  "gab.asean": "东盟国家",
-"gab.dunia10": "全球前十",
+ "gab.dunia10": "全球前十",
  "gab.katalog": "数据集",
  "gab.lembar": "事实清单",
  "gab.rekon": "数据核对",
@@ -6049,5 +6049,15 @@
  "lc.j.lain": "通知",
  "ps.h.atlas": "区域地图集",
  "ps.h.cerita": "数据故事",
- "ps.h.hitung": "分步计算工具"
+ "ps.h.hitung": "分步计算工具",
+ "sert.nav": "认证",
+ "sert.ey": "认证",
+ "sert.judul": "可再生能源认证",
+ "sert.judul_tab": "可再生能源认证 | METI 名录",
+ "sert.lead": "哪些需要认证、由谁颁发、费用多少、有效期多长。无法确认的标注为暂无数据。",
+ "ps.h.media": "文章",
+ "ps.h.media_baca": "阅读文章",
+ "ps.h.media_tulis": "撰写文章",
+ "ps.h.alat-3d": "3D 设备",
+ "ps.h.sertifikasi": "认证"
 }

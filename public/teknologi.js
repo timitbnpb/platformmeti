@@ -20,7 +20,7 @@ const KARTU = [
   { kode: "biomassa-sampah", foto: "biomassa-bantargebang", reg: ["bioenergi"] }, { kode: "penyimpanan", foto: "penyimpanan-baterai", reg: ["penyimpanan"] }, { kode: "hidrogen", foto: "hidrogen-spbu", reg: ["hidrogen"] },
   { kode: "nuklir", foto: "nuklir-siwabessy", reg: ["nuklir"] }, { kode: "gas", ik: "gas" }, { kode: "pltu", foto: "transisi-berkeadilan", ik: "industri" },
 ];
-const LINTAS = [["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/sektor?tab=kuadran", "nav.kuadran", "status"]];
+const LINTAS = [["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/sektor?tab=kuadran", "nav.kuadran", "status"], ["/sertifikasi", "sert.nav", "lencana"]];
 let PRY, RG, PLTU, GAS;
 
 const jml = (a, f) => a.reduce((s, x) => s + (Number(f(x)) || 0), 0);
@@ -66,4 +66,13 @@ export async function pasang() {
   saatBahasa(gambar);
   /* sesudah hub tampil; wadah di luar #tkIsi supaya tidak tertimpa saat bahasa berganti */
   pasangKematangan($("tkMatang")).catch((e) => console.error(e));
+  /* tren dunia (P10): modul dan data baru diunduh saat wadahnya mendekati layar */
+  const amat = new IntersectionObserver(([m]) => {
+    if (!m.isIntersecting) return;
+    amat.disconnect();
+    import("/tren_dunia.js").then((x) => x.pasangTrenDunia($("tkTren"))).catch((e) => console.error(e));
+  }, { rootMargin: "600px" });
+  amat.observe($("tkTren"));
+  /* potensi dan arah tiap energi (P6) */
+  import("/arah.js").then((x) => x.saatDekat($("tkArah"), x.pasangPotensi, ["potensi-arah"])).catch((e) => console.error(e));
 }

@@ -1,0 +1,520 @@
+{
+ "diperbarui": "2026-12-25",
+ "sumber": {
+  "slo": {
+   "judul": "Permen ESDM 12/2021 (klasifikasi, akreditasi, dan sertifikasi usaha jasa penunjang tenaga listrik)",
+   "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%2012%20Tahun%202021.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "skttk": {
+   "judul": "Permen ESDM 6/2021 (standardisasi kompetensi tenaga teknik ketenagalistrikan)",
+   "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No%206%20Tahun%202021%20tentang%20SKTTK_salinan-1.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "men": {
+   "judul": "Permen ESDM 8/2025 (manajemen energi)",
+   "url": "https://peraturan.bpk.go.id/Details/317641/permen-esdm-no-8-tahun-2025",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "tkdn": {
+   "judul": "Permenperin 35/2025 (sertifikasi TKDN dan BMP)",
+   "url": "https://peraturan.bpk.go.id/Details/333003/permenperin-no-35-tahun-2025",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "sni": {
+   "judul": "Permen ESDM 2/2021 (SNI wajib modul fotovoltaik silikon kristalin)",
+   "url": "https://jdih.esdm.go.id/storage/document/Permen%20ESDM%20No.%202%20Tahun%202021.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "turbin": {
+   "judul": "TUV Rheinland, wind turbine certification",
+   "url": "https://www.tuv.com/world/en/wind-turbine-certification.html",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "bgh": {
+   "judul": "Permen PUPR 21/2021 (penilaian kinerja bangunan gedung hijau)",
+   "url": "https://peraturan.bpk.go.id/Download/211361/Permen%20PUPR_21_2021.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "gbn": {
+   "judul": "GBC Indonesia, GREENSHIP New Building",
+   "url": "https://gbcindonesia.org/greens/new",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "gbe": {
+   "judul": "GBC Indonesia, GREENSHIP Existing Building",
+   "url": "https://gbcindonesia.org/greens/existing",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "edge": {
+   "judul": "IFC, brosur EDGE Indonesia (2021)",
+   "url": "https://edgebuildings.com/wp-content/uploads/2022/03/ifc0060-edge-brochure-indonesia-en-2021-11-10.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "siklus": {
+   "judul": "IAS, ringkasan ISO/IEC 17021-1:2015 bagian 9.1",
+   "url": "https://cdn-v2.iasonline.org/wp-content/uploads/2021/02/17021-1-2015-Section-9-1.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "sruk": {
+   "judul": "Permen LH/BPLH 10/2026 (Sistem Registri Unit Karbon)",
+   "url": "https://peraturan.bpk.go.id/Download/417062/Permen%20KLHBPH%20Nomor%2010%20Tahun%202026.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "gs": {
+   "judul": "Gold Standard Fee Schedule v3.1 (28 Juli 2025)",
+   "url": "https://globalgoals.goldstandard.org/standards/Gold-Standard-Fee-Schedule-v.3.1.pdf",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "rec": {
+   "judul": "VIVA, 25 Agustus 2021: layanan REC PLN dan tarifnya",
+   "url": "https://www.viva.co.id/bisnis/1398724-pln-makin-gecar-jualan-listrik-ebt-segini-tarifnya",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "rec_def": {
+   "judul": "Kontan: penjualan REC PLN sepanjang 2025",
+   "url": "https://industri.kontan.co.id/news/tumbuh-1965-yoy-pln-catat-penjualan-rec-643-twh-sepanjang-2025",
+   "tanggal_periksa": "2026-12-25"
+  },
+  "irec": {
+   "judul": "I-TRACK Foundation, I-REC(E) Fee Structure 2026 v2.4",
+   "url": "https://www.trackingstandard.org/wp-content/uploads/Fee-structure-2026_v2.4.pdf",
+   "tanggal_periksa": "2026-12-25"
+  }
+ },
+ "skema": [
+  {
+   "id": "skttk",
+   "jenis": "orang",
+   "nama": {
+    "id": "Sertifikat kompetensi tenaga teknik ketenagalistrikan",
+    "en": "Electrical technical personnel competency certificate"
+   },
+   "prinsip": {
+    "id": "Bukti bahwa tenaga teknik di usaha ketenagalistrikan kompeten menurut standar (SKTTK).",
+    "en": "Proof that technical staff in electricity businesses meet the competency standard (SKTTK).",
+    "s": "skttk"
+   },
+   "cara": {
+    "id": "Uji kompetensi di Lembaga Sertifikasi Kompetensi, lalu sertifikat diregistrasi pada Ditjen Ketenagalistrikan.",
+    "en": "Competency test at a certification body, then the certificate is registered with the Directorate General of Electricity.",
+    "s": "skttk"
+   },
+   "lembaga": {
+    "id": "Lembaga Sertifikasi Kompetensi Tenaga Teknik; untuk yang belum terakreditasi, sertifikat diterbitkan Dirjen atas nama Menteri.",
+    "en": "Accredited competency certification bodies; for unaccredited ones the Director General issues on behalf of the Minister.",
+    "s": "skttk"
+   },
+   "lama": {
+    "id": "Persetujuan atau penolakan penerbitan paling lambat 7 hari kerja setelah permohonan lengkap (jalur lembaga belum terakreditasi).",
+    "en": "Approval or rejection within 7 working days of a complete application (unaccredited body route).",
+    "s": "skttk"
+   },
+   "masa": {
+    "id": "3 tahun",
+    "en": "3 years",
+    "s": "skttk",
+    "th": 3
+   }
+  },
+  {
+   "id": "manajer-energi",
+   "jenis": "orang",
+   "nama": {
+    "id": "Manajer energi dan auditor energi",
+    "en": "Energy manager and energy auditor"
+   },
+   "prinsip": {
+    "id": "Manajemen energi wajib dijalankan penyedia energi mulai 6.000 TOE per tahun, industri dan transportasi mulai 4.000 TOE, dan bangunan gedung mulai 500 TOE. Manajer dan auditornya harus bersertifikat.",
+    "en": "Energy management is mandatory for energy providers from 6,000 TOE a year, industry and transport from 4,000 TOE, and buildings from 500 TOE. Managers and auditors must be certified.",
+    "s": "men"
+   },
+   "cara": {
+    "id": "Uji kompetensi di LSP berlisensi BNSP di bidang konservasi energi.",
+    "en": "Competency test at a BNSP-licensed certification body for energy conservation.",
+    "s": "men"
+   },
+   "lembaga": {
+    "id": "Lembaga Sertifikasi Profesi (LSP) berlisensi BNSP.",
+    "en": "Professional certification bodies (LSP) licensed by BNSP.",
+    "s": "men"
+   }
+  },
+  {
+   "id": "tkdn",
+   "jenis": "produk",
+   "nama": {
+    "id": "Sertifikat TKDN",
+    "en": "Local content (TKDN) certificate"
+   },
+   "prinsip": {
+    "id": "Mengukur porsi kandungan dalam negeri pada barang, jasa, atau gabungannya.",
+    "en": "Measures the domestic share of goods, services, or both.",
+    "s": "tkdn"
+   },
+   "kriteria": {
+    "id": "Nilai barang dihitung dari bahan langsung (bobot 75%), tenaga kerja langsung (10%), dan biaya tidak langsung pabrik (15%).",
+    "en": "Goods are scored on direct materials (weight 75%), direct labour (10%) and factory overhead (15%).",
+    "s": "tkdn"
+   },
+   "cara": {
+    "id": "Ajukan ke Lembaga Verifikasi Independen yang ditunjuk Menteri Perindustrian. Industri kecil boleh menghitung sendiri (self declare) lalu divalidasi Kemenperin.",
+    "en": "Apply to an independent verification body appointed by the industry minister. Small industries may self-declare and have it validated by the ministry.",
+    "s": "tkdn"
+   },
+   "lembaga": {
+    "id": "Lembaga Verifikasi Independen (LVI) dan Kementerian Perindustrian.",
+    "en": "Independent verification bodies (LVI) and the Ministry of Industry.",
+    "s": "tkdn"
+   },
+   "lama": {
+    "id": "Cek kelengkapan paling lama 2 hari kerja, penghitungan dan verifikasi paling lama 5 hari kerja sejak permohonan lengkap.",
+    "en": "Completeness check within 2 working days; calculation and verification within 5 working days of a complete application.",
+    "s": "tkdn"
+   },
+   "biaya": {
+    "id": "Ditanggung pelaku usaha; tarifnya tidak ditetapkan dalam peraturan ini. Tanya LVI.",
+    "en": "Paid by the company; the regulation sets no tariff. Ask the verification body.",
+    "s": "tkdn"
+   },
+   "masa": {
+    "id": "5 tahun",
+    "en": "5 years",
+    "s": "tkdn",
+    "th": 5
+   }
+  },
+  {
+   "id": "sni-modul",
+   "jenis": "produk",
+   "nama": {
+    "id": "SNI wajib modul surya silikon kristalin",
+    "en": "Mandatory SNI for crystalline silicon PV modules"
+   },
+   "prinsip": {
+    "id": "Modul surya silikon kristalin wajib memenuhi SNI sebelum diedarkan.",
+    "en": "Crystalline silicon PV modules must meet the national standard (SNI) before sale.",
+    "s": "sni"
+   },
+   "kriteria": {
+    "id": "SNI IEC 61215-1, 61215-1-1, dan 61215-2 (kualifikasi desain dan pengesahan jenis).",
+    "en": "SNI IEC 61215-1, 61215-1-1 and 61215-2 (design qualification and type approval).",
+    "s": "sni"
+   },
+   "cara": {
+    "id": "Uji sampel di laboratorium, lalu sertifikat kesesuaian dari Lembaga Sertifikasi Produk untuk memakai tanda SNI.",
+    "en": "Sample testing in a laboratory, then a conformity certificate from a product certification body to apply the SNI mark.",
+    "s": "sni"
+   },
+   "lembaga": {
+    "id": "LSPro dan laboratorium uji terakreditasi KAN, atau yang ditunjuk Dirjen.",
+    "en": "KAN-accredited product certification bodies and labs, or those appointed by the Director General.",
+    "s": "sni"
+   },
+   "masa": {
+    "id": "5 tahun",
+    "en": "5 years",
+    "s": "sni",
+    "th": 5
+   }
+  },
+  {
+   "id": "turbin-iec",
+   "jenis": "produk",
+   "nama": {
+    "id": "Sertifikasi tipe turbin angin (IEC 61400, IECRE)",
+    "en": "Wind turbine type certification (IEC 61400, IECRE)"
+   },
+   "prinsip": {
+    "id": "Sertifikasi tipe berlaku untuk satu seri turbin dengan desain dan pabrikasi yang sama.",
+    "en": "Type certification covers a series of turbines of common design and manufacture.",
+    "s": "turbin"
+   },
+   "kriteria": {
+    "id": "Desain, produksi, uji kesesuaian, serta rencana angkut, pasang, operasi, dan rawat.",
+    "en": "Design, production, conformity testing, and plans for transport, erection, operation and maintenance.",
+    "s": "turbin"
+   },
+   "lembaga": {
+    "id": "Lembaga sertifikasi yang diakui IECRE, contohnya TUV Rheinland.",
+    "en": "IECRE-recognised certification bodies, for example TUV Rheinland.",
+    "s": "turbin"
+   }
+  },
+  {
+   "id": "bgh",
+   "jenis": "bangunan",
+   "nama": {
+    "id": "Sertifikat Bangunan Gedung Hijau (BGH)",
+    "en": "Green Building Certificate (BGH)"
+   },
+   "prinsip": {
+    "id": "Penilaian kinerja bangunan gedung hijau oleh pemerintah daerah.",
+    "en": "A green building performance assessment run by local government.",
+    "s": "bgh"
+   },
+   "kriteria": {
+    "id": "Peringkat Pratama (45% sampai 65% poin), Madya (lebih dari 65% sampai 80%), Utama (lebih dari 80%).",
+    "en": "Pratama (45% to 65% of points), Madya (over 65% to 80%), Utama (over 80%).",
+    "s": "bgh"
+   },
+   "lembaga": {
+    "id": "Dinas teknis kabupaten atau kota.",
+    "en": "The technical agency of the regency or city.",
+    "s": "bgh"
+   },
+   "biaya": {
+    "id": "Penerbitan sertifikat lewat SIMBG tanpa biaya. Sertifikat edisi eksklusif dan plakat ditanggung pemohon. Biaya penyedia jasa penilai: belum ada data.",
+    "en": "Issuing the certificate through SIMBG is free. Exclusive-edition certificates and plaques are paid by the applicant. Fees for assessment service providers: no data yet.",
+    "s": "bgh"
+   },
+   "masa": {
+    "id": "5 tahun, mengikuti Sertifikat Laik Fungsi",
+    "en": "5 years, aligned with the building function certificate",
+    "s": "bgh",
+    "th": 5
+   }
+  },
+  {
+   "id": "greenship",
+   "jenis": "bangunan",
+   "nama": {
+    "id": "GREENSHIP (GBC Indonesia)",
+    "en": "GREENSHIP (GBC Indonesia)"
+   },
+   "prinsip": {
+    "id": "Sertifikasi gedung hijau sukarela dengan empat tingkat.",
+    "en": "Voluntary green building certification with four levels.",
+    "s": "gbn"
+   },
+   "kriteria": {
+    "id": "Indeks kinerja minimal: Certified 35%, Silver 46%, Gold 57%, Platinum 73%.",
+    "en": "Minimum performance index: Certified 35%, Silver 46%, Gold 57%, Platinum 73%.",
+    "s": "gbn"
+   },
+   "cara": {
+    "id": "Konsultasi dan tunjuk GREENSHIP Professional, daftar, kontrak, penilaian mandiri, verifikasi mitra sertifikasi, penilaian akhir. Cicilan 25%, 65%, 10%.",
+    "en": "Consult and appoint a GREENSHIP Professional, register, sign, self-assess, partner verification, final assessment. Paid 25%, 65%, 10%.",
+    "s": "gbn"
+   },
+   "lembaga": {
+    "id": "Green Building Council Indonesia dan mitra sertifikasinya.",
+    "en": "Green Building Council Indonesia and its certification partners.",
+    "s": "gbn"
+   },
+   "biaya": {
+    "id": "Daftar Rp5 juta, lalu sertifikasi Rp130 juta sampai Rp285 juta menurut luas lantai dan jenis gedung (hingga 150.000 m²). Jasa GREENSHIP Professional terpisah.",
+    "en": "Rp5 million registration, then Rp130 to 285 million by floor area and building type (up to 150,000 m²). Professional fees are separate.",
+    "s": "gbn"
+   }
+  },
+  {
+   "id": "edge",
+   "jenis": "bangunan",
+   "nama": {
+    "id": "EDGE (IFC)",
+    "en": "EDGE (IFC)"
+   },
+   "prinsip": {
+    "id": "Sertifikasi bangunan hemat sumber daya, dinilai lewat aplikasi EDGE.",
+    "en": "Resource-efficient building certification assessed through the EDGE app.",
+    "s": "edge"
+   },
+   "kriteria": {
+    "id": "Hemat minimal 20% energi, air, dan energi terkandung pada bahan.",
+    "en": "At least 20% savings in energy, water and embodied energy in materials.",
+    "s": "edge"
+   },
+   "cara": {
+    "id": "Dinilai pada tahap rancangan (awal) dan tahap selesai (akhir).",
+    "en": "Assessed at the preliminary (design) and final stages.",
+    "s": "edge"
+   },
+   "lembaga": {
+    "id": "Penyedia sertifikasi EDGE; di Indonesia antara lain GBC Indonesia.",
+    "en": "EDGE certification providers; in Indonesia including GBC Indonesia.",
+    "s": "edge"
+   },
+   "masa": {
+    "id": "Tingkat dasar tidak perlu diperpanjang",
+    "en": "The base level needs no renewal",
+    "s": "edge"
+   }
+  },
+  {
+   "id": "slo",
+   "jenis": "pembangkit",
+   "nama": {
+    "id": "Sertifikat Laik Operasi (SLO)",
+    "en": "Operation Worthiness Certificate (SLO)"
+   },
+   "prinsip": {
+    "id": "Bukti instalasi tenaga listrik laik dioperasikan.",
+    "en": "Proof that an electrical installation is fit to operate.",
+    "s": "slo"
+   },
+   "kriteria": {
+    "id": "Pembangkit, transmisi, distribusi, dan instalasi pemanfaatan diperiksa dan diuji. SLO gugur bila kapasitas atau instalasi berubah, direkondisi, atau direlokasi.",
+    "en": "Generation, transmission, distribution and consumer installations are inspected and tested. The SLO lapses on capacity or installation changes, reconditioning or relocation.",
+    "s": "slo"
+   },
+   "cara": {
+    "id": "Lembaga Inspeksi Teknik memeriksa dan menguji instalasi, lalu SLO diterbitkan.",
+    "en": "An inspection body examines and tests the installation, then the SLO is issued.",
+    "s": "slo"
+   },
+   "lembaga": {
+    "id": "Lembaga Inspeksi Teknik; yang belum terakreditasi mengajukan penerbitan lewat Ditjen Ketenagalistrikan.",
+    "en": "Inspection bodies; unaccredited ones apply for issuance through the Directorate General of Electricity.",
+    "s": "slo"
+   },
+   "masa": {
+    "id": "Pembangkit 5 tahun; transmisi, distribusi, serta pemanfaatan tegangan tinggi dan menengah 10 tahun",
+    "en": "Generation 5 years; transmission, distribution, and high or medium voltage consumers 10 years",
+    "s": "slo",
+    "th": 5
+   }
+  },
+  {
+   "id": "iso-50001",
+   "jenis": "organisasi",
+   "nama": {
+    "id": "ISO 50001 (sistem manajemen energi)",
+    "en": "ISO 50001 (energy management system)"
+   },
+   "prinsip": {
+    "id": "Standar sistem manajemen energi. Formulir pelaporan manajemen energi menanyakan apakah organisasi sudah bersertifikat ISO 50001.",
+    "en": "The energy management system standard. The mandatory reporting form asks whether the organisation holds ISO 50001 certification.",
+    "s": "men"
+   },
+   "lembaga": {
+    "id": "Lembaga sertifikasi sistem manajemen.",
+    "en": "Management system certification bodies.",
+    "s": "siklus"
+   },
+   "cara": {
+    "id": "Audit awal dua tahap, pengawasan tahun pertama dan kedua, lalu audit ulang di tahun ketiga.",
+    "en": "A two-stage initial audit, surveillance in years one and two, then recertification in year three.",
+    "s": "siklus"
+   },
+   "masa": {
+    "id": "Siklus 3 tahun (bisa berbeda bila skema sektor menentukan lain)",
+    "en": "3-year cycle (a sector scheme may set otherwise)",
+    "s": "siklus",
+    "th": 3
+   }
+  },
+  {
+   "id": "spe-grk",
+   "jenis": "karbon",
+   "nama": {
+    "id": "SPE-GRK (Sertifikat Pengurangan Emisi GRK)",
+    "en": "SPE-GRK (Indonesian emission reduction certificate)"
+   },
+   "prinsip": {
+    "id": "Bukti pengurangan emisi yang sudah diukur, dilaporkan, diverifikasi, dan tercatat di Sistem Registri Unit Karbon.",
+    "en": "Proof of emission reductions that were measured, reported, verified and recorded in the Carbon Unit Registry.",
+    "s": "sruk"
+   },
+   "cara": {
+    "id": "Daftar akun, isi data, sampaikan dokumen rancangan aksi mitigasi (DRAM atau DPP), validasi independen, lapor pelaksanaan, verifikasi independen, rekomendasi menteri terkait, lalu unit diterbitkan.",
+    "en": "Register, enter data, submit the mitigation design document, independent validation, report implementation, independent verification, sector ministry recommendation, then issuance.",
+    "s": "sruk"
+   },
+   "lembaga": {
+    "id": "Menteri Lingkungan Hidup lewat SRUK, dengan lembaga validasi dan verifikasi independen.",
+    "en": "The environment minister through the registry, with independent validation and verification bodies.",
+    "s": "sruk"
+   },
+   "lama": {
+    "id": "Pemberitahuan penerimaan pencatatan paling lama 60 hari sejak DRAM diterima. Lama validasi dan verifikasi tidak ditetapkan.",
+    "en": "Acceptance notice within 60 days of receiving the design document. No set time for validation and verification.",
+    "s": "sruk"
+   }
+  },
+  {
+   "id": "gold-standard",
+   "jenis": "karbon",
+   "nama": {
+    "id": "Gold Standard (kredit karbon)",
+    "en": "Gold Standard (carbon credits)"
+   },
+   "prinsip": {
+    "id": "Skema sukarela untuk proyek yang menerbitkan kredit karbon.",
+    "en": "A voluntary scheme for projects that issue carbon credits.",
+    "s": "gs"
+   },
+   "cara": {
+    "id": "Telaah awal (listing), telaah desain (registrasi), telaah kinerja, lalu penerbitan kredit.",
+    "en": "Preliminary review (listing), design review (registration), performance review, then credit issuance.",
+    "s": "gs"
+   },
+   "lembaga": {
+    "id": "Gold Standard; validator dan verifikator pihak ketiga menagih terpisah.",
+    "en": "Gold Standard; third-party validators and verifiers charge separately.",
+    "s": "gs"
+   },
+   "biaya": {
+    "id": "US$1.000 telaah awal, US$2.500 telaah desain, US$2.000 telaah kinerja, US$0,25 per kredit (skema tunai), dan US$1.000 akun per tahun.",
+    "en": "US$1,000 preliminary review, US$2,500 design review, US$2,000 performance review, US$0.25 per credit (cash option) and a US$1,000 yearly account.",
+    "s": "gs"
+   }
+  },
+  {
+   "id": "rec-pln",
+   "jenis": "karbon",
+   "nama": {
+    "id": "Renewable Energy Certificate (REC) PLN",
+    "en": "PLN Renewable Energy Certificate (REC)"
+   },
+   "prinsip": {
+    "id": "Sertifikat yang mewakili pemakaian listrik dari pembangkit energi baru dan terbarukan.",
+    "en": "A certificate representing the use of electricity from new and renewable energy plants.",
+    "s": "rec_def"
+   },
+   "cara": {
+    "id": "Berlangganan layanan REC yang ditawarkan PLN.",
+    "en": "Subscribe to the REC service offered by PLN.",
+    "s": "rec"
+   },
+   "lembaga": {
+    "id": "PT PLN (Persero).",
+    "en": "PT PLN (Persero).",
+    "s": "rec"
+   },
+   "biaya": {
+    "id": "Rp35.000 per MWh, angka yang disebut PLN pada Agustus 2021. Tanyakan tarif berlaku ke PLN.",
+    "en": "Rp35,000 per MWh, the figure PLN quoted in August 2021. Ask PLN for the current price.",
+    "s": "rec"
+   }
+  },
+  {
+   "id": "irec",
+   "jenis": "karbon",
+   "nama": {
+    "id": "I-REC(E) (I-TRACK)",
+    "en": "I-REC(E) (I-TRACK)"
+   },
+   "prinsip": {
+    "id": "Sertifikat atribut listrik terbarukan internasional, dihitung per MWh.",
+    "en": "International renewable electricity attribute certificate, counted per MWh.",
+    "s": "irec"
+   },
+   "cara": {
+    "id": "Pemilik pembangkit mendaftarkan fasilitas ke penerbit; pembeli membuka akun dan menebus (redeem) sertifikat.",
+    "en": "Generators register the facility with the issuer; buyers open an account and redeem certificates.",
+    "s": "irec"
+   },
+   "biaya": {
+    "id": "Akun peserta: €500 sekali dan €2.000 per tahun; penebusan €0,06 per MWh. Biaya penerbit berbeda per negara.",
+    "en": "Participant account: €500 once and €2,000 a year; redemption €0.06 per MWh. Issuer fees vary by country.",
+    "s": "irec"
+   },
+   "masa": {
+    "id": "Pendaftaran fasilitas 5 tahun",
+    "en": "Facility registration lasts 5 years",
+    "s": "irec"
+   }
+  }
+ ]
+}
