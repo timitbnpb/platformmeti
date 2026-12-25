@@ -1,4 +1,5 @@
-/* Rel navigasi seksi (pemilik 8 Nov 2026): dok bawah horizontal di tengah layar (kapsul kaca), butir ikon + label pendek,
+/* Rel navigasi seksi. Layar lebar bertetikus: daftar isi ramping di tepi kanan, melebar saat disorot atau difokus (pemilik 25 Des 2026, bilah bawah menutupi isi).
+   Ponsel, tablet, dan layar sempit: dok bawah horizontal di tengah layar (kapsul kaca), butir ikon + label pendek (pemilik 8 Nov 2026),
    muncul setelah melewati kepala halaman, menyembunyi saat gulir cepat ke bawah. Otomatis di semua halaman:
    mengambil section/article ber-id yang punya judul. Minimal 3 seksi. */
 import { esc, ikon } from "/inti/umum.js";
@@ -57,7 +58,7 @@ function bangun() {
   gl.addEventListener("scroll", meluber, { passive: true });
   let aktif;
   const tanda = (id) => {
-    gl.querySelectorAll("a").forEach((a) => { const on = a.dataset.rel === id; a.toggleAttribute("aria-current", on); if (on) aktif = a; });
+    gl.querySelectorAll("a").forEach((a) => { const on = a.dataset.rel === id; on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); if (on) aktif = a; });
     aktif?.scrollIntoView({ inline: "center", block: "nearest", behavior: "auto" });
     meluber();
   };

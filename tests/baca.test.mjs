@@ -1,9 +1,8 @@
-// GM-13: kontras tinggi dan ukuran huruf. atur() menolak nilai asing; tema.js (dijalankan sungguhan) memasang atribut sebelum cat.
+// tema.js (dijalankan sungguhan) memasang tema sebelum cat dan membersihkan setelan tampilan baca yang sudah dihapus; pemasangan pendengar di layar lain.
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import vm from "node:vm";
-import { UKURAN, atur, bacaHtml } from "../public/inti/baca.js";
 
 const baca = (f) => readFileSync(new URL("../public/" + f, import.meta.url), "utf8");
 const gudang = (awal = {}) => ({ m: new Map(Object.entries(awal)), getItem(k) { return this.m.get(k) ?? null; }, setItem(k, v) { this.m.set(k, v); }, removeItem(k) { this.m.delete(k); } });
@@ -13,42 +12,12 @@ function tema(localStorage) {
   return { d: { ...d.dataset }, sisip: sisip.join("") };
 }
 
-test("atur: tiga ukuran, nilai asing kembali ke bawaan, penyimpan menolak tidak melempar", () => {
-  const akar = { dataset: {} }, p = gudang();
-  assert.equal(UKURAN.length, 3);
-  atur(akar, "huruf", "sangat", p); atur(akar, "kontras", "tinggi", p);
-  assert.deepEqual(akar.dataset, { huruf: "sangat", kontras: "tinggi" });
-  assert.equal(atur(akar, "huruf", "raksasa", p), "");
-  atur(akar, "kontras", "", p);
-  assert.deepEqual(akar.dataset, {});
-  assert.equal(p.m.size, 0);
-  assert.equal(atur(akar, "huruf", "besar", { setItem() { throw new Error("x"); } }), "besar");
-});
-test("tema.js memasang atribut dan lembar gaya sebelum cat; nilai asing dan localStorage terblokir diabaikan", () => {
-  const a = tema(gudang({ "jm-kontras": "tinggi", "jm-huruf": "besar" }));
-  assert.deepEqual(a.d, { kontras: "tinggi", huruf: "besar" });
-  assert.match(a.sisip, /href="\/inti\/baca\.css" blocking="render"/);
-  assert.deepEqual(tema(gudang({ "jm-huruf": "<x>" })).d, {});
-  const c = tema({ getItem() { throw new Error("SecurityError"); } });
-  assert.deepEqual(c.d, {});
-  assert.equal(c.sisip + tema(gudang({ "jm-huruf": "<x>" })).sisip, "", "tanpa pilihan: lembar gaya tidak diunduh");
-});
-test("lembar baca.css hanya berisi aturan beratribut, dan dimuat sekali saat pilihan dinyalakan", () => {
-  const css = baca("inti/baca.css").replace(/\/\*[\s\S]*?\*\//g, "").replace(/@media[^{]*\{/g, "");
-  for (const [, pilih] of css.matchAll(/([^{}]+)\{[^{}]*\}/g)) for (const x of pilih.split(/,(?![^(]*\))/)) if (x.trim()) assert.match(x, /data-(kontras|huruf)|\.jm-baca/, x);
-  const sisip = [], akar = { dataset: {}, querySelector: () => sisip[0] || null, ownerDocument: { head: { insertAdjacentHTML: (_, h) => sisip.push(h) } } };
-  atur(akar, "huruf", "", gudang()); assert.equal(sisip.length, 0);
-  atur(akar, "huruf", "besar", gudang()); atur(akar, "kontras", "tinggi", gudang());
-  assert.equal(sisip.length, 1); assert.match(sisip[0], /href="\/inti\/baca\.css"/);
-});
-test("tombol kaki mencerminkan keadaan; CSS punya blok terang dan gelap untuk kontras", () => {
-  const h = bacaHtml((k) => k, { dataset: { huruf: "besar" } });
-  assert.equal([...h.matchAll(/aria-pressed="true"/g)].length, 1);
-  assert.match(h, /data-nilai="besar" aria-pressed="true"/);
-  assert.doesNotMatch(h, /data-i18n=""/); // kunci kosong membuat ganti bahasa menghapus label A, A+, A++
-  for (const x of ["A", "A+", "A++"]) assert.ok(h.includes(`<span>${x}</span>`), x);
-  const css = baca("inti/baca.css");
-  for (const s of ['html:root[data-kontras="tinggi"]{', ':not([data-theme="light"])', '[data-theme="dark"]', 'data-huruf="besar"', 'data-huruf="sangat"']) assert.ok(css.includes(s), s);
+test("tema.js membersihkan setelan kontras dan huruf lama, dan tidak gagal saat localStorage terblokir", () => {
+  const p = gudang({ "jm-kontras": "tinggi", "jm-huruf": "besar", "jm-tema": "dark" });
+  const a = tema(p);
+  assert.deepEqual(a.d, { theme: "dark" });
+  assert.deepEqual([...p.m.keys()], ["jm-tema"]);
+  assert.deepEqual(tema({ getItem() { throw new Error("SecurityError"); }, removeItem() { throw new Error("SecurityError"); } }).d, {});
 });
 
 /* Pemasangan pendengar dan gagal muat di layar lain. Modulnya mengimpor jalur mutlak (/inti/...), jadi dijalankan di vm

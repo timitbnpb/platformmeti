@@ -3,15 +3,15 @@
    pecahan dari /inti/pecahan.js. Halaman energi dan /risiko juga mendapat bagian "Risiko dan keberhasilan" (/inti/risiko_sektor.js).
    Malas: data dan gaya baru diminta saat kaki halaman mendekati layar, jadi isi di atasnya tidak bergeser.
    INP: nomor halaman disorot seketika, kartu digambar lewat nanti(). */
-import { t, angka, bahasaData } from "/i18n.js";
+import { t, angka, bahasa, bahasaData } from "/i18n.js";
 import { esc, ikon, nanti, saatDekat } from "/inti/umum.js";
 import { exHtml } from "/inti/komponen.js";
 import { SEKTOR_HAL } from "/inti/sektor_hal.js";
 
 const PER = 3; // paling banyak tiga kartu sekaligus
 
-/** Teks data {id, en}; bahasa Mandarin memakai cabang Inggris. */
-export const L = (o) => (o == null ? "" : typeof o === "object" ? o[bahasaData()] ?? o.id ?? "" : String(o));
+/** Teks data {id, en, zh?}; bahasa Mandarin memakai zh, cadangan en. */
+export const L = (o) => (o == null ? "" : typeof o === "object" ? o[bahasa()] ?? o[bahasaData()] ?? o.id ?? "" : String(o));
 let janji, css, alat, terpasang = false;
 let MIN_SAMPEL, pecahan, paginasiHtml, sorotHalaman; // dimuat bersama data, bukan saat halaman dibuka: muatan awal hanya bertambah satu berkas ini
 /** Rumus pecahan dan paginasi; wajib ditunggu sebelum kartuHtml dipakai. */

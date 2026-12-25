@@ -3,7 +3,7 @@
    Halaman memberi <header class="top" id="kepala"></header>, opsional <div id="pita"></div> dan <footer class="jm-kaki" id="kaki"></footer>. */
 import { SITUS, rumah, kodeHal } from "/inti/peta_situs.js";
 import { mulaiPwa, bersihkanPerangkat } from "/inti/pwa.js";
-import { t, angka, mulaiBahasa, gantiBahasa, bahasa, pilihBahasa } from "/i18n.js";
+import { t, angka, mulaiBahasa, pindahBahasa, bahasa, pilihBahasa } from "/i18n.js";
 import { api, esc, ikon, nanti, galatHtml } from "/inti/umum.js";
 import { subnavHtml, remahHtml } from "/inti/komponen.js";
 import { pasangRel } from "/inti/rel.js";
@@ -16,7 +16,6 @@ import { sosmedHtml } from "/inti/sosmed.js";
 import { teksLencana } from "/inti/pesan_umum.js";
 import { akunMenuHtml, pasangAkunMenu } from "/inti/akun_menu.js";
 import { jumlahBaru } from "/inti/baru_hitung.js";
-import { bacaHtml, pasangBaca } from "/inti/baca.js";
 import "/inti/mata_sandi.js";
 import "/inti/galat_gambar.js";
 import "/inti/sejajar.js";
@@ -122,7 +121,7 @@ function pasangPenangan(el, saya) {
       el.querySelector("#bahasa").innerHTML = benderaImg(baru);
       for (const x of el.querySelectorAll("#bahasaMenu button")) x.setAttribute("aria-pressed", String(x === tbl));
       el.querySelector("#bahasaMenu").hidden = true; el.querySelector("#bahasa").setAttribute("aria-expanded", "false");
-      nanti(() => gantiBahasa(baru, { masuk: saya.masuk }));
+      nanti(() => pindahBahasa(baru, { masuk: saya.masuk }));
     } else if (tbl.id === "tema") {
       const baru = temaEfektif() === "dark" ? "light" : "dark";
       document.documentElement.dataset.theme = baru;
@@ -166,7 +165,6 @@ function kakiHtml() {
     <nav class="jm-kaki-kol jm-kaki-hub" aria-labelledby="jm-kaki-hubungi"><h2 id="jm-kaki-hubungi" data-i18n="jm.kaki.hubungi">${t("jm.kaki.hubungi")}</h2><ul>${kontak}<li class="jm-kaki-lgli"><a class="jm-tbl jm-kaki-lg" href="/langganan">${SVG(IK.surel, 16)}<span data-i18n="jm.kaki.langganan">${t("jm.kaki.langganan")}</span></a><div class="jm-kaki-sos">${sosmedHtml()}</div></li></ul></nav>
   </div>
   <div class="jm-kaki-bawah jm-wadah"><p>&copy; 2026 METI</p><a href="/kredit-foto" data-i18n="jm.kaki.kredit_foto">${t("jm.kaki.kredit_foto")}</a><a href="${MI}/policy/membership" target="_blank" rel="noopener noreferrer" data-i18n="jm.kaki.kebijakan">${t("jm.kaki.kebijakan")}</a>
-    ${bacaHtml(t, document.documentElement)}
     <button type="button" class="jm-kaki-atas" id="kakiAtas" aria-label="${t("jm.kaki.atas")}" title="${t("jm.kaki.atas")}" data-i18n-attr="aria-label:jm.kaki.atas;title:jm.kaki.atas">${SVG(IK.atas, 16)}</button></div>`;
 }
 /* angka kaki: hanya yang bersumber; ringkas.json (lapis sesuai peran) bila sudah masuk; title = sumber dan tanggal bangun */
@@ -285,6 +283,20 @@ function jagaKerangka() {
   addEventListener("error", (e) => { if (e.filename?.startsWith(location.origin)) setTimeout(ganti, 600); });
   setTimeout(ganti, 20000);
 }
+/* Subnav menyembunyi di balik kepala saat digulir turun dan muncul lagi saat digulir naik (pemilik 25 Des 2026). Geser kecil diabaikan supaya tidak berkedip. */
+function subnavGulir() {
+  let y0 = scrollY, rf = 0;
+  addEventListener("scroll", () => {
+    rf ||= requestAnimationFrame(() => {
+      rf = 0;
+      const y = Math.max(0, Math.min(scrollY, document.documentElement.scrollHeight - innerHeight)); // pantulan di ujung halaman tidak membalik arah
+      if (y > 120 && Math.abs(y - y0) < 8) return;
+      document.documentElement.classList.toggle("jm-gulir-turun", y > 120 && y > y0);
+      y0 = y;
+    });
+  }, { passive: true });
+}
+
 export async function mulaiHalaman() {
   gulirKeHash();
   jagaKerangka();
@@ -292,6 +304,12 @@ export async function mulaiHalaman() {
   const [saya] = await Promise.all([ambilSaya(), mulaiBahasa()]);
   if (pilihBahasa(saya.bahasa) !== bahasa()) await mulaiBahasa(saya.bahasa);
   if (saya.baca_saja) pitaBaca();
+  /* mode Mandarin: nama dan judul dari berkas data ikut diterjemahkan; hanya sesudah masuk karena petanya di balik login */
+  if (saya.masuk) {
+    const zh = () => { if (bahasa() === "zh" || zhPernah) { zhPernah = true; import("/inti/nama_zh.js").then((m) => m.namaZh(bahasa() === "zh")).catch(() => {}); } };
+    let zhPernah = false;
+    zh(); document.addEventListener("jm:bahasa", zh);
+  }
   const kepala = document.getElementById("kepala");
   /* halaman akun (masuk, aktivasi, ganti sandi) dan tamu: tanpa menu dan kaki, fokus ke formulir */
   const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/(langganan.*|index\.html)?$/.test(location.pathname));
@@ -310,6 +328,7 @@ export async function mulaiHalaman() {
     /* halaman aktif terlihat walau deretnya lebih lebar dari layar */
     const s = document.querySelector("#subnav .jm-tab"), a = s?.querySelector("[aria-current]");
     if (a) s.scrollLeft = a.offsetLeft - (s.clientWidth - a.offsetWidth) / 2;
+    if (s) subnavGulir();
   }
   const pita = document.getElementById("pita");
   if (pita && PITA_DRAF) {
@@ -318,7 +337,7 @@ export async function mulaiHalaman() {
     pita.innerHTML = `${ikon("info", 18)}<span data-i18n="jm.pita">${t("jm.pita")}</span>`;
   }
   const kaki = document.getElementById("kaki");
-  if (kaki) { kaki.innerHTML = kakiHtml(); pasangBaca(kaki, nanti); kakiIsi(kaki, saya); }
+  if (kaki) { kaki.innerHTML = kakiHtml(); kakiIsi(kaki, saya); }
   pasangRel();
   pasangGerak();
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); import("/inti/pengumuman.js").then((m) => m.pasangPengumuman()).catch(() => {}); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk

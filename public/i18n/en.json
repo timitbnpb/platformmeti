@@ -24274,12 +24274,6 @@
  "tk.kt.rinci": "projects in the detailed list",
  "ivh.tab.jalur": "Entry path",
  "cer.nav": "Data stories",
- "bc.grup": "Reading display",
- "bc.kontras": "High contrast",
- "bc.huruf": "Text size",
- "bc.h0": "Normal text",
- "bc.h1": "Large text",
- "bc.h2": "Extra large text",
  "ap.daftar_rinci": "in the detailed list",
  "ap.satuan_proyek": "projects",
  "ap.status.j": "{tek} leads: {n} projects, {k} under construction and {o} operating",
@@ -27123,5 +27117,6 @@
  "inp.g.judul": "Innovation stage by field",
  "inp.g.ket": "{n} innovations from {p} companies chosen by METI. The counts do not represent the whole industry.",
  "inp.dalam": "Open innovations made in Indonesia",
- "ps.h.gangguan": "Service disruption"
+ "ps.h.gangguan": "Service disruption",
+ "reg.tampil.grup": "View as"
 }

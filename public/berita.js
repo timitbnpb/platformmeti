@@ -3,7 +3,7 @@ import { tabHalaman } from "/inti/tab_halaman.js";
 import { khUbin } from "/inti/kh.js";
 import { pasangBasi } from "/inti/umur.js";
 import { t, angka, tanggal } from "/i18n.js";
-import { esc, nanti, debounce, hantuHtml, galatHtml, ikon, fotoBerita } from "/inti/umum.js";
+import { esc, nanti, debounce, hantuHtml, galatHtml, ikon, fotoBerita, saatDekat } from "/inti/umum.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml, sumberHtml, unduhRegHtml, bagikanHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { namaMedia, logoLokal } from "/inti/nama_media.js";
@@ -80,7 +80,7 @@ function gambarPeta() {
   el.innerHTML = exHtml({ id: "ex-peta", ikon: "wilayah", topik: t("brt.ex.peta.ey"), tingkat: "h2", judulHtml: esc(t("brt.ex.peta.ey")),
     subHtml: `${esc(t("brt.ex.peta.sub", { p: angka(Math.round(A.berlokasi / B.length * 100)) }))} ${est}`, isiHtml: "",
     aksiHtml: aksiHtml({ csv: false }) + sumberHtml(`${esc(t("brt.sumber.peta"))} ${esc(tanggal(DIBANGUN))}.`) }) + petaHtml();
-  pasangPeta(B, { onCari: (nama) => cariKe(nama), baris: barisMini });
+  saatDekat(document.getElementById("brPeta"), () => pasangPeta(B, { onCari: (nama) => cariKe(nama), baris: barisMini }), { jarak: 60, jeda: 600 }); // peta 360 KB, di ponsel tepat di bawah layar pertama
 }
 let tabUtama;
 /** Penyaringan dari grafik atau kartu menampilkan daftarnya di tab Semua berita. */
