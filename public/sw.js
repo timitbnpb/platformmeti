@@ -39,7 +39,8 @@ self.addEventListener("fetch", (e) => {
   }
   if (!bolehSimpan(url)) return;
   e.respondWith(fetch(req).then((r) => {
-    if (layakSimpan(r)) { const salin = r.clone(); e.waitUntil(caches.open(CACHE).then((c) => c.put(url.pathname, salin))); }
+    // cache yang sudah dihapus saat keluar akun tidak dibuat lagi oleh unduhan yang masih jalan
+    if (layakSimpan(r)) { const salin = r.clone(); e.waitUntil(caches.has(CACHE).then((ada) => ada && caches.open(CACHE).then((c) => c.put(url.pathname, salin)))); }
     return r;
   }, () => caches.match(url.pathname).then((r) => r || Response.error())));
 });

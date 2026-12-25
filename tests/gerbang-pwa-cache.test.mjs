@@ -25,14 +25,14 @@ const PERMINTAAN = [
 ];
 
 /** Jalankan sumber service worker; kembalikan { simpan: [jalur], dijawab: [jalur] }. */
-export async function jalankan(sumber) {
+export async function jalankan(sumber, adaCache = true) {
   const simpan = [], dijawab = [], pendengar = {}, tunggu = [];
   const jalur = (x) => { const u = new URL(String(x?.url ?? x), ASAL); return u.pathname; };
   const cache = { put: async (r) => { simpan.push(jalur(r)); }, add: async (r) => { simpan.push(jalur(r)); }, addAll: async (l) => { for (const r of l) simpan.push(jalur(r)); }, match: async () => undefined, keys: async () => [] };
   const jawab = (x) => { const r = { ok: true, redirected: false, type: "basic", status: 200, ...(x?.jawaban || {}) }; r.clone = () => r; return r; };
   const self = { location: new URL(ASAL + "/sw.js"), addEventListener: (n, f) => { (pendengar[n] ??= []).push(f); }, skipWaiting() {}, clients: { claim: async () => {} } };
   const ctx = { self, location: self.location, URL, Promise, console, Error, Response: { error: () => ({ type: "error" }) },
-    caches: { open: async () => cache, keys: async () => [], delete: async () => true, match: async () => undefined }, fetch: async (x) => jawab(x) };
+    caches: { has: async () => adaCache, open: async () => cache, keys: async () => [], delete: async () => true, match: async () => undefined }, fetch: async (x) => jawab(x) };
   ctx.addEventListener = self.addEventListener;
   vm.runInNewContext(sumber, ctx);
   const tenang = async () => { for (let i = 0; i < 6; i++) { await Promise.allSettled(tunggu.splice(0)); await new Promise((ok) => setImmediate(ok)); } };
@@ -68,6 +68,11 @@ test("penjaga pemeriksa: sw.js benar-benar dijalankan (pasang dan simpan kerangk
   assert.ok(simpan.includes("/inti/umum.js") && simpan.includes("/i18n/id.json"), "kerangka yang lewat ikut tersimpan sebagai cadangan offline");
   assert.ok(dijawab.includes("/direktori"), "navigasi dijawab (jaringan dulu, lalu halaman offline)");
   assert.ok(!simpan.includes("/direktori") && !simpan.includes("/kta"), "navigasi tidak disimpan");
+});
+
+test("sesudah keluar akun: unduhan yang masih jalan tidak membuat cache lagi", async () => {
+  const { simpan } = await jalankan(SW, false);
+  assert.ok(!simpan.includes("/inti/umum.js") && !simpan.includes("/i18n/id.json"), simpan.join(" "));
 });
 
 test("fixture jahat merah: menyimpan /api/ dan halaman bertoken tertangkap", async () => {
