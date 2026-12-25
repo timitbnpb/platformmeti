@@ -1,0 +1,9 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  { "id": "en_8a4ce87da1", "isi": { "induk": "MIND ID" }, "sumber": { "induk": "https://www.wikidata.org/wiki/Q12472074" } },
+  { "id": "p_1848d9c52b", "isi": { "karyawan": { "nilai": 1851, "per": "2023-02-25" } }, "sumber": { "karyawan": "https://www.wikidata.org/wiki/Q12470706" } },
+  { "id": "p_ff7a390a42", "isi": { "karyawan": { "nilai": 5077, "per": "2024-12-31" } }, "sumber": { "karyawan": "https://www.wikidata.org/wiki/Q12504353" } }
+ ]
+}

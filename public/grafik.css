@@ -30,3 +30,9 @@ jm-grafik{display:block;min-width:0}
 .jm-gf-seg{gap:4px;margin-bottom:12px}
 .jm-gf-seg>button{display:flex;align-items:center;gap:8px;min-height:var(--target)}
 .jm-gf path.jm-gf-abu{fill-opacity:.65}
+/* panel rincian titik/batang (inti/panel_data.js) */
+.jm-gf [data-tip]{cursor:pointer}
+.jm-pd dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 14px;margin:12px 0}
+.jm-pd dt{color:var(--ink2)}
+.jm-pd dd{margin:0;overflow-wrap:anywhere}
+.jm-dlg.jm-pd{max-height:calc(100dvh - 32px);overflow:auto}

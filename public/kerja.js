@@ -347,6 +347,16 @@ function bagianGaji() {
   return exHtml({ id: "gaji", ikon: "grafik", topik: t("kj.tab.gaji"), judulHtml: esc(t("kj.t.gaji")), subHtml: esc(t("kj.s.gaji")), aksiHtml: aksiHtml({ csv: true }),
     isiHtml: tabelHtml(["kj.c.cakupan", "kj.c.upah", "kj.c.periode", "kj.c.terbit", "kj.c.sumber"], baris) + `<p class="jm-bantu kj-catatan">${ikon("info", 16)}<span>${esc(t("kj.n.gaji", { tgl: tanggal(K.diperbarui) }))}</span></p>` });
 }
+/* halaman karier resmi yang ditemukan saat pemeriksaan, dikelompokkan per teknologi (dilipat) */
+function bagianKarier() {
+  const d = D.halaman_karir || [];
+  if (!d.length) return "";
+  const kunci = (b) => (b === "plts" ? "surya" : TEK.includes(b) ? b : "lain");
+  const kel = [...TEK, "lain"].map((k) => [k, d.filter((x) => kunci(x.bidang) === k && httpsAman(x.url))]).filter(([, l]) => l.length);
+  const n = kel.reduce((a, [, l]) => a + l.length, 0);
+  return exHtml({ id: "karier", ikon: "gedung", topik: t("kj.karier.ey"), judulHtml: esc(t("kj.karier.j", { n: angka(n) })), subHtml: esc(t("kj.karier.s", { k: angka(D.halaman_karir_periksa.situs), tgl: tanggal(D.halaman_karir_periksa.tanggal) })),
+    isiHtml: kel.map(([k, l]) => `<details><summary>${esc(k === "lain" ? t("kj.karier.lain") : t("pj.tek." + k))} (${esc(angka(l.length))})</summary><ul class="kj-prodi-l">${l.map((x) => `<li class="kj-prodi">${ikon("tautan", 22)}<div><b>${esc(x.organisasi)}</b></div>${luarHtml(x.url, t("kj.buka_situs"))}</li>`).join("")}</ul></details>`).join("") });
+}
 function bagianCari() {
   return exHtml({ id: "cari-luar", ikon: "cari2", topik: t("kj.ey.cari"), judulHtml: esc(t("kj.t.caril")), subHtml: esc(t("kj.s.caril", { tgl: tanggal(K.cari_periksa) })),
     isiHtml: `<ul class="kj-prodi-l">${K.cari.map((c) => `<li class="kj-prodi">${ikon("tautan", 22)}<div><b>${esc(c.nama)}</b><span>${esc(L(c.ket))}</span></div>${luarHtml(c.url, t("kj.buka_situs"))}</li>`).join("")}</ul>` });
@@ -397,7 +407,7 @@ async function muat() {
   [geo, V] = await Promise.all([geoProvinsi(), ambil("kerja_vokasi").catch(() => null), muatAnggota(), muatSaya(), muatOrg]).then((x) => [x[0], x[1]]);
   ubin(semuaLowongan());
   grafikSiap = false;
-  isi.innerHTML = panelHtml("lowongan", [bagianLowongan(), bagianCari(), `<div id="kjPasangW" class="jm-hal-pf">${bagianPasang()}</div>`, saya_admin ? bagianAntre() : ""].join(""))
+  isi.innerHTML = panelHtml("lowongan", [bagianLowongan(), bagianKarier(), bagianCari(), `<div id="kjPasangW" class="jm-hal-pf">${bagianPasang()}</div>`, saya_admin ? bagianAntre() : ""].join(""))
     + panelHtml("magang", bagianMagang())
     + panelHtml("jalur", [bagianJalur(), bagianAnalisis(), bagianPeta(), V ? bagianVokasi() : "", bagianSertifikasi()].join(""))
     + panelHtml("program", bagianProgram()) + panelHtml("gaji", bagianGaji());

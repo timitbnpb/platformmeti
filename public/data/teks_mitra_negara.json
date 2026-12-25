@@ -1,0 +1,42 @@
+{
+"id": {
+"mt.topik": "Negara mitra energi",
+"mt.judul": "{a} mencatat komitmen pendanaan energi terbesar: US$ {v} juta",
+"mt.sub": "Komitmen aktivitas energi untuk Indonesia yang dilaporkan ke IATI, US$ juta, akumulasi tahun yang dilaporkan. Komitmen belum tentu dicairkan.",
+"mt.k.kerangka": "Kerangka kerja sama",
+"mt.k.dana": "Pendanaan",
+"mt.k.proyek": "Proyek terbarukan di Indonesia",
+"mt.k.firma": "Perusahaan dalam daftar",
+"mt.k.celah": "Celah",
+"mt.iati": "US$ {v} juta, {n} aktivitas, {a} sampai {b} (IATI)",
+"mt.cn": "Pinjaman dan investasi energi US$ {v} juta, {n} baris, {a} sampai {b}; {e} bertanda energi terbarukan",
+"mt.proyek": "{n} proyek, {mw} MW",
+"mt.firma": "{n} perusahaan",
+"mt.c.dana": "Belum ada data pendanaan energi di IATI.",
+"mt.c.ebt": "Pendanaan yang tercatat tidak menyentuh energi terbarukan.",
+"mt.c.proyek": "Belum ada proyek di daftar dengan pemilik utama yang dikenali dari negara ini.",
+"mt.c.firma": "Belum ada perusahaan dari negara ini di daftar.",
+"mt.c.tidak": "Tidak terlihat dari tiga ukuran di atas.",
+"mt.cara": "Proyek dicocokkan lewat nama pemilik utama (EST, daftar tidak lengkap) tanpa proyek ditunda atau dibatalkan. Celah adalah hitungan situs ini (EST), bukan penilaian resmi. Diperiksa {t}."
+},
+"en": {
+"mt.topik": "Energy partner countries",
+"mt.judul": "{a} reports the largest energy funding commitment: US$ {v} million",
+"mt.sub": "Energy activity commitments to Indonesia reported to IATI, US$ million, summed over reported years. A commitment is not necessarily disbursed.",
+"mt.k.kerangka": "Cooperation frameworks",
+"mt.k.dana": "Funding",
+"mt.k.proyek": "Renewable projects in Indonesia",
+"mt.k.firma": "Companies in our lists",
+"mt.k.celah": "Gaps",
+"mt.iati": "US$ {v} million, {n} activities, {a} to {b} (IATI)",
+"mt.cn": "Energy loans and investment US$ {v} million, {n} records, {a} to {b}; {e} tagged as renewable",
+"mt.proyek": "{n} projects, {mw} MW",
+"mt.firma": "{n} companies",
+"mt.c.dana": "No energy funding data in IATI yet.",
+"mt.c.ebt": "Recorded funding does not reach renewable energy.",
+"mt.c.proyek": "No listed project has a main owner identified with this country.",
+"mt.c.firma": "No company from this country in our lists yet.",
+"mt.c.tidak": "None visible from the three measures above.",
+"mt.cara": "Projects are matched by main owner name (EST, incomplete list), excluding postponed and cancelled projects. Gaps are this site's own count (EST), not an official assessment. Checked {t}."
+}
+}

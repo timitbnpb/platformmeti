@@ -73,7 +73,10 @@
 "p.simpan-us.kebijakan": "Amerika Serikat memberi kredit pajak investasi bagi teknologi penyimpanan yang beroperasi setelah 31 Desember 2024: dasar 6 persen, bertambah bila memenuhi syarat upah, magang, komponen domestik, atau wilayah.",
 "p.simpan-us.hasil": "Rekor 15 GW baterai terpasang pada 2025; pengembang merencanakan 24 GW pada 2026. Sumber EIA tidak mengaitkan angka ini dengan kredit pajak.",
 "p.simpan-us.tiru": "Insentif yang juga berlaku untuk baterai berdiri sendiri.",
-"p.simpan-us.syarat": "Perlu aturan yang mengizinkan baterai menjual jasa ke jaringan."
+"p.simpan-us.syarat": "Perlu aturan yang mengizinkan baterai menjual jasa ke jaringan.",
+"w.n.simpan": "Hanya PLTA pompa. Peringkat baterai per negara belum ada data: IRENA tidak memuatnya di tabel kapasitas ini.",
+"w.id_nol": "Indonesia: belum punya PLTA pompa beroperasi menurut IRENA (0 GW pada 2025).",
+"w.pompa": "PLTA pompa"
 },
 "en": {
 "tabel.no": "No",
@@ -149,7 +152,10 @@
 "p.simpan-us.kebijakan": "The US gives an investment tax credit to energy storage placed in service after 31 December 2024: a 6 percent base, higher when wage, apprenticeship, domestic content, or location conditions are met.",
 "p.simpan-us.hasil": "A record 15 GW of batteries was added in 2025; developers planned 24 GW for 2026. The EIA source does not attribute these figures to the tax credit.",
 "p.simpan-us.tiru": "An incentive that also covers standalone batteries.",
-"p.simpan-us.syarat": "It needs rules that let batteries sell services to the grid."
+"p.simpan-us.syarat": "It needs rules that let batteries sell services to the grid.",
+"w.n.simpan": "Pumped hydro only. There is no country ranking for batteries yet: IRENA does not include them in this capacity table.",
+"w.id_nol": "Indonesia: no operating pumped hydro according to IRENA (0 GW in 2025).",
+"w.pompa": "Pumped hydro"
 },
 "praktik": [
 {

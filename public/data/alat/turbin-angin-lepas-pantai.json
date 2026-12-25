@@ -1,0 +1,522 @@
+{
+ "id": "turbin-angin-lepas-pantai",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Turbin angin lepas pantai",
+  "en": "Offshore wind turbine"
+ },
+ "apa": {
+  "id": "Turbin angin yang dipasang di laut di atas fondasi tiang tunggal (monopile).",
+  "en": "A wind turbine installed at sea on a monopile foundation."
+ },
+ "guna": {
+  "id": "Dipakai di PLTB lepas pantai, tempat angin kencang dan lahan darat tidak terpakai.",
+  "en": "Used in offshore wind farms, with strong wind and no land take."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Angin memutar bilah dan hub.",
+    "en": "Wind turns the blades and hub."
+   },
+   "sorot": [
+    "bilah",
+    "hub"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Poros dan roda gigi menaikkan putaran untuk generator.",
+    "en": "The shaft and gearbox raise the speed for the generator."
+   },
+   "sorot": [
+    "poros_utama",
+    "roda_gigi",
+    "generator"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Nasel diputar menghadap angin oleh cincin yaw.",
+    "en": "The yaw ring turns the nacelle into the wind."
+   },
+   "sorot": [
+    "cincin_yaw",
+    "alat_ukur_angin"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Listrik turun lewat menara ke kabel dasar laut.",
+    "en": "Power runs down the tower to the subsea cable."
+   },
+   "sorot": [
+    "menara",
+    "kabel_laut"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Tiang pancang dan sambungan transisi meneruskan beban ke dasar laut.",
+    "en": "The monopile and transition piece carry the loads into the seabed."
+   },
+   "sorot": [
+    "tiang_pancang",
+    "sambungan_transisi",
+    "dasar_laut"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "menara",
+   "nama": {
+    "id": "Menara",
+    "en": "Tower"
+   },
+   "ket": {
+    "id": "Tabung baja.",
+    "en": "Steel tube."
+   }
+  },
+  {
+   "kunci": "cincin_yaw",
+   "nama": {
+    "id": "Cincin yaw",
+    "en": "Yaw ring"
+   },
+   "ket": {
+    "id": "Memutar nasel.",
+    "en": "Rotates the nacelle."
+   }
+  },
+  {
+   "kunci": "rangka_nasel",
+   "nama": {
+    "id": "Rangka nasel",
+    "en": "Bedplate"
+   },
+   "ket": {
+    "id": "Dudukan mesin.",
+    "en": "Carries the drivetrain."
+   }
+  },
+  {
+   "kunci": "rumah_nasel",
+   "nama": {
+    "id": "Rumah nasel",
+    "en": "Nacelle cover"
+   },
+   "ket": {
+    "id": "Pelindung dari air garam.",
+    "en": "Shields against salt water."
+   }
+  },
+  {
+   "kunci": "alat_ukur_angin",
+   "nama": {
+    "id": "Alat ukur angin",
+    "en": "Wind sensors"
+   },
+   "ket": {
+    "id": "Arah dan kecepatan angin.",
+    "en": "Wind direction and speed."
+   }
+  },
+  {
+   "kunci": "poros_utama",
+   "nama": {
+    "id": "Poros utama",
+    "en": "Main shaft"
+   },
+   "ket": {
+    "id": "Dari hub ke roda gigi.",
+    "en": "From hub to gearbox."
+   }
+  },
+  {
+   "kunci": "bantalan",
+   "nama": {
+    "id": "Bantalan",
+    "en": "Bearings"
+   },
+   "ket": {
+    "id": "Menahan poros yang berputar.",
+    "en": "Carry the rotating shaft."
+   }
+  },
+  {
+   "kunci": "roda_gigi",
+   "nama": {
+    "id": "Roda gigi",
+    "en": "Gearbox"
+   },
+   "ket": {
+    "id": "Menaikkan putaran; sebagian model tanpa ini.",
+    "en": "Raises speed; some designs omit it."
+   }
+  },
+  {
+   "kunci": "rem",
+   "nama": {
+    "id": "Rem",
+    "en": "Brake"
+   },
+   "ket": {
+    "id": "Menahan rotor saat perawatan.",
+    "en": "Holds the rotor during service."
+   }
+  },
+  {
+   "kunci": "generator",
+   "nama": {
+    "id": "Generator",
+    "en": "Generator"
+   },
+   "ket": {
+    "id": "Mengubah putaran poros menjadi listrik.",
+    "en": "Turns shaft rotation into electricity."
+   }
+  },
+  {
+   "kunci": "konverter",
+   "nama": {
+    "id": "Konverter",
+    "en": "Converter"
+   },
+   "ket": {
+    "id": "Menyesuaikan listrik ke jaringan.",
+    "en": "Conditions the power for the grid."
+   }
+  },
+  {
+   "kunci": "hub",
+   "nama": {
+    "id": "Hub",
+    "en": "Hub"
+   },
+   "ket": {
+    "id": "Pangkal bilah.",
+    "en": "Blade roots."
+   }
+  },
+  {
+   "kunci": "bilah",
+   "nama": {
+    "id": "Bilah",
+    "en": "Blades"
+   },
+   "ket": {
+    "id": "Tiga bilah komposit.",
+    "en": "Three composite blades."
+   }
+  },
+  {
+   "kunci": "dasar_laut",
+   "nama": {
+    "id": "Dasar laut",
+    "en": "Seabed"
+   },
+   "ket": {
+    "id": "Tanah tempat tiang tertanam.",
+    "en": "Soil that holds the pile."
+   }
+  },
+  {
+   "kunci": "pelindung_gerus",
+   "nama": {
+    "id": "Pelindung gerusan",
+    "en": "Scour protection"
+   },
+   "ket": {
+    "id": "Batu penahan arus di kaki tiang.",
+    "en": "Rocks against current erosion."
+   }
+  },
+  {
+   "kunci": "tiang_pancang",
+   "nama": {
+    "id": "Tiang tunggal",
+    "en": "Monopile"
+   },
+   "ket": {
+    "id": "Pipa baja yang dipancang ke dasar laut.",
+    "en": "Steel tube driven into the seabed."
+   }
+  },
+  {
+   "kunci": "sambungan_transisi",
+   "nama": {
+    "id": "Sambungan transisi",
+    "en": "Transition piece"
+   },
+   "ket": {
+    "id": "Penghubung tiang dan menara.",
+    "en": "Joins pile and tower."
+   }
+  },
+  {
+   "kunci": "anjungan",
+   "nama": {
+    "id": "Anjungan kerja",
+    "en": "Work platform"
+   },
+   "ket": {
+    "id": "Tempat teknisi.",
+    "en": "Deck for technicians."
+   }
+  },
+  {
+   "kunci": "tempat_sandar",
+   "nama": {
+    "id": "Tempat sandar dan tangga",
+    "en": "Boat landing and ladder"
+   },
+   "ket": {
+    "id": "Jalan naik dari kapal.",
+    "en": "Access from a boat."
+   }
+  },
+  {
+   "kunci": "kabel_laut",
+   "nama": {
+    "id": "Kabel laut",
+    "en": "Subsea cable"
+   },
+   "ket": {
+    "id": "Membawa listrik ke gardu.",
+    "en": "Takes power to the substation."
+   }
+  },
+  {
+   "kunci": "air_laut",
+   "nama": {
+    "id": "Air laut",
+    "en": "Sea water"
+   },
+   "ket": {
+    "id": "Permukaan dan kolom air.",
+    "en": "Water column."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Tiang tunggal",
+    "en": "Monopile"
+   },
+   "kelebihan": {
+    "id": "Rancangannya sederhana dan industrinya paling matang.",
+    "en": "Simple design with the most mature supply chain."
+   },
+   "kekurangan": {
+    "id": "Dibatasi kedalaman dan jenis tanah.",
+    "en": "Limited by depth and soil."
+   },
+   "angka": {
+    "id": "55,6% dari 68.258 MW yang beroperasi (akhir 2023)",
+    "en": "55.6% of 68,258 MW in operation (end of 2023)"
+   },
+   "sumber": [
+    "nrel_angin"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Jaket",
+    "en": "Jacket"
+   },
+   "kelebihan": {
+    "id": "Rangka baja untuk perairan lebih dalam.",
+    "en": "Lattice for deeper water."
+   },
+   "kekurangan": {
+    "id": "Fabrikasinya lebih rumit.",
+    "en": "More complex to fabricate."
+   },
+   "angka": {
+    "id": "13,4% dari yang beroperasi",
+    "en": "13.4% of operating capacity"
+   },
+   "sumber": [
+    "nrel_angin"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Dasar laut landai dengan tanah yang bisa dipancang",
+    "en": "Gentle seabed that can be piled"
+   },
+   "jenis": {
+    "id": "Tiang tunggal",
+    "en": "Monopile"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Lebih dalam atau tanah sulit",
+    "en": "Deeper water or difficult soil"
+   },
+   "jenis": {
+    "id": "Jaket atau terapung",
+    "en": "Jacket or floating"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Angin laut",
+    "en": "Sea wind"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Gardu dan kabel bawah laut",
+    "en": "Offshore substation and export cable"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Siemens Gamesa",
+   "negara": "ES",
+   "org_id": "en_9013c0f215",
+   "sumber": [
+    "nrel_angin"
+   ]
+  },
+  {
+   "nama": "Vestas",
+   "negara": "DK",
+   "org_id": "en_99265x2651",
+   "sumber": [
+    "nrel_angin"
+   ]
+  },
+  {
+   "nama": "Mingyang Smart Energy",
+   "negara": "CN",
+   "org_id": "en_e955bf0d90",
+   "sumber": [
+    "nrel_angin"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Rata-rata turbin terpasang 2023",
+    "en": "Average turbine installed in 2023"
+   },
+   "nilai": {
+    "id": "9,7 MW, rotor 183,4 m, tinggi hub 124 m",
+    "en": "9.7 MW, 183.4 m rotor, 124 m hub height"
+   },
+   "sumber": [
+    "nrel_angin"
+   ]
+  },
+  {
+   "label": {
+    "id": "Kedalaman air",
+    "en": "Water depth"
+   },
+   "nilai": {
+    "id": "Proyek fondasi tetap diperkirakan sampai 65 m",
+    "en": "Fixed bottom projects expected up to 65 m"
+   },
+   "sumber": [
+    "nrel_angin"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Belanja modal proyek (rata-rata 5 tahun, 2023)",
+    "en": "Project capital cost (5 year average, 2023)"
+   },
+   "nilai": {
+    "id": "Dunia US$3.400 per kW; Asia US$3.000; Eropa dan AS US$3.900",
+    "en": "Global US$3,400 per kW; Asia US$3,000; Europe and US US$3,900"
+   },
+   "sumber": [
+    "nrel_angin"
+   ]
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 61400-3-1:2019",
+   "ket": {
+    "id": "Persyaratan rancang turbin angin lepas pantai fondasi tetap.",
+    "en": "Design requirements for fixed offshore wind turbines."
+   },
+   "sumber": [
+    "iec61400"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "nrel_angin": {
+   "judul": "NREL, Offshore Wind Market Report: 2024 Edition",
+   "url": "https://www.osti.gov/servlets/purl/2434294",
+   "tanggal": "2024-08",
+   "diakses": "2026-12-25"
+  },
+  "iec61400": {
+   "judul": "IEC Webstore, IEC 61400-3-1:2019",
+   "url": "https://webstore.iec.ch/en/publication/29360",
+   "tanggal": "2019-04-05",
+   "diakses": "2026-12-25"
+  }
+ }
+}

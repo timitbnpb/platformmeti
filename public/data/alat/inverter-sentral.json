@@ -1,0 +1,424 @@
+{
+ "id": "inverter-sentral",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Inverter terpusat",
+  "en": "Central inverter"
+ },
+ "apa": {
+  "id": "Lemari luar ruang yang mengubah listrik searah dari satu blok PLTS besar menjadi listrik bolak-balik.",
+  "en": "An outdoor cabinet turning the direct current of a large solar block into alternating current."
+ },
+ "guna": {
+  "id": "Dipakai di PLTS skala utilitas sebelum trafo penaik.",
+  "en": "Used in utility scale solar plants ahead of the step-up transformer."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Kabel DC dari kotak penggabung masuk lewat sakelar dan sekering.",
+    "en": "DC cables from the combiner boxes enter through the switch and fuses."
+   },
+   "sorot": [
+    "sakelar_dc",
+    "sekering"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Kapasitor meratakan tegangan DC.",
+    "en": "Capacitors smooth the DC voltage."
+   },
+   "sorot": [
+    "kapasitor"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Modul sakelar daya memotong DC ribuan kali per detik menjadi gelombang tiga fasa.",
+    "en": "Power switches chop the DC thousands of times a second into a three phase wave."
+   },
+   "sorot": [
+    "modul_igbt",
+    "kontroler"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Filter menghaluskan gelombang, lalu pemutus AC menyambung ke trafo.",
+    "en": "The filter cleans the wave, then the AC breaker connects to the transformer."
+   },
+   "sorot": [
+    "filter",
+    "busbar",
+    "pemutus_ac"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Panas dibuang lewat sirip dan kipas.",
+    "en": "Heat leaves through the fins and fans."
+   },
+   "sorot": [
+    "pendingin",
+    "kipas"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "alas",
+   "nama": {
+    "id": "Alas dan rangka",
+    "en": "Base and skid"
+   },
+   "ket": {
+    "id": "Tumpuan beton dan profil baja.",
+    "en": "Concrete pad and steel rails."
+   }
+  },
+  {
+   "kunci": "lemari",
+   "nama": {
+    "id": "Lemari",
+    "en": "Cabinet"
+   },
+   "ket": {
+    "id": "Rumah baja luar ruang.",
+    "en": "Outdoor steel enclosure."
+   }
+  },
+  {
+   "kunci": "pintu",
+   "nama": {
+    "id": "Pintu",
+    "en": "Doors"
+   },
+   "ket": {
+    "id": "Dibuka untuk perawatan.",
+    "en": "Open for service."
+   }
+  },
+  {
+   "kunci": "sakelar_dc",
+   "nama": {
+    "id": "Sakelar DC",
+    "en": "DC load break switch"
+   },
+   "ket": {
+    "id": "Memutus masukan dari modul.",
+    "en": "Disconnects the array."
+   }
+  },
+  {
+   "kunci": "sekering",
+   "nama": {
+    "id": "Sekering DC",
+    "en": "DC fuses"
+   },
+   "ket": {
+    "id": "Pelindung tiap masukan.",
+    "en": "Protect each input."
+   }
+  },
+  {
+   "kunci": "kapasitor",
+   "nama": {
+    "id": "Kapasitor DC",
+    "en": "DC link capacitors"
+   },
+   "ket": {
+    "id": "Penyimpan energi sesaat.",
+    "en": "Short term energy store."
+   }
+  },
+  {
+   "kunci": "modul_igbt",
+   "nama": {
+    "id": "Modul sakelar daya",
+    "en": "Power switch modules"
+   },
+   "ket": {
+    "id": "Komponen inti pengubah.",
+    "en": "The core converting parts."
+   }
+  },
+  {
+   "kunci": "pendingin",
+   "nama": {
+    "id": "Sirip pendingin",
+    "en": "Heat sink"
+   },
+   "ket": {
+    "id": "Menyerap panas modul.",
+    "en": "Takes heat from the modules."
+   }
+  },
+  {
+   "kunci": "kipas",
+   "nama": {
+    "id": "Kipas",
+    "en": "Fans"
+   },
+   "ket": {
+    "id": "Mendorong udara keluar.",
+    "en": "Push the air out."
+   }
+  },
+  {
+   "kunci": "filter",
+   "nama": {
+    "id": "Filter keluaran",
+    "en": "Output filter"
+   },
+   "ket": {
+    "id": "Induktor dan kapasitor perata gelombang.",
+    "en": "Inductors and capacitors that shape the wave."
+   }
+  },
+  {
+   "kunci": "pemutus_ac",
+   "nama": {
+    "id": "Pemutus AC",
+    "en": "AC circuit breaker"
+   },
+   "ket": {
+    "id": "Melindungi sisi keluaran.",
+    "en": "Protects the output side."
+   }
+  },
+  {
+   "kunci": "kontroler",
+   "nama": {
+    "id": "Kartu kendali",
+    "en": "Control board"
+   },
+   "ket": {
+    "id": "Mencari titik daya maksimum dan berkomunikasi.",
+    "en": "Tracks maximum power and communicates."
+   }
+  },
+  {
+   "kunci": "busbar",
+   "nama": {
+    "id": "Busbar",
+    "en": "Busbars"
+   },
+   "ket": {
+    "id": "Batang penghantar arus besar.",
+    "en": "Heavy current conductors."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Terpusat",
+    "en": "Central"
+   },
+   "kelebihan": {
+    "id": "Sedikit unit untuk kapasitas besar.",
+    "en": "Few units for a large capacity."
+   },
+   "kekurangan": {
+    "id": "Satu gangguan menghentikan satu blok besar.",
+    "en": "One fault stops a large block."
+   },
+   "angka": {
+    "id": "SG1100UD: 1.100 kVA, efisiensi puncak 99%",
+    "en": "SG1100UD: 1,100 kVA, 99% peak efficiency"
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "PLTS utilitas di lahan rata dan seragam",
+    "en": "Utility plant on flat, uniform land"
+   },
+   "jenis": {
+    "id": "Terpusat",
+    "en": "Central"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Atap atau lahan dengan banyak bayangan",
+    "en": "Roof or land with shading"
+   },
+   "jenis": {
+    "id": "Inverter string",
+    "en": "String inverter"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Modul surya dan kotak penggabung",
+    "en": "Solar modules and combiner boxes"
+   },
+   "id": "modul-surya"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "id": "trafo-daya"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Sungrow",
+   "negara": "CN",
+   "org_id": "en_e7d96993c7",
+   "sumber": [
+    "sg1100"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Tegangan masuk maksimum",
+    "en": "Maximum input voltage"
+   },
+   "nilai": {
+    "id": "1.500 V DC",
+    "en": "1,500 V DC"
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  },
+  {
+   "label": {
+    "id": "Rentang MPPT",
+    "en": "MPPT range"
+   },
+   "nilai": {
+    "id": "895 sampai 1.500 V",
+    "en": "895 to 1,500 V"
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  },
+  {
+   "label": {
+    "id": "Efisiensi puncak dan Eropa",
+    "en": "Peak and European efficiency"
+   },
+   "nilai": {
+    "id": "99,0% dan 98,8%",
+    "en": "99.0% and 98.8%"
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  },
+  {
+   "label": {
+    "id": "Ukuran dan berat",
+    "en": "Size and weight"
+   },
+   "nilai": {
+    "id": "700 x 2.290 x 1.525 mm, 800 kg, IP65",
+    "en": "700 x 2,290 x 1,525 mm, 800 kg, IP65"
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga",
+    "en": "Price"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 62109",
+   "ket": {
+    "id": "Keselamatan pengubah daya untuk PLTS, seperti tercantum di lembar data.",
+    "en": "Safety of PV power converters, as listed on the datasheet."
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  },
+  {
+   "kode": "IEC 61727, IEC 62116",
+   "ket": {
+    "id": "Sambungan ke jaringan dan perlindungan anti terpisah, seperti tercantum di lembar data.",
+    "en": "Grid connection and anti-islanding, as listed on the datasheet."
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan",
+    "en": "Maintenance"
+   },
+   "nilai": {
+    "id": "Susunan modular memudahkan penggantian; pemantauan daring per zona membantu mencari gangguan.",
+    "en": "Modular layout eases replacement; online zone monitoring helps find faults."
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Sisi DC bertegangan sampai 1.500 V selama modul tersinari.",
+    "en": "The DC side carries up to 1,500 V while the modules are lit."
+   },
+   "sumber": [
+    "sg1100"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "sg1100": {
+   "judul": "Sungrow, SG1100UD datasheet V20",
+   "url": "https://info-support.sungrowpower.com/application/pdf/2025/06/16/DS_20250610_SG1100UD_Datasheet_V20_EN.pdf",
+   "tanggal": "2025-06-10",
+   "diakses": "2026-12-25"
+  }
+ }
+}

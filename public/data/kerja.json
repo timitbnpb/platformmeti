@@ -1758,5 +1758,1206 @@
   "tanggal": "2026-11-07",
   "ua": "METI-Network-research/0.1",
   "keterangan": "Hanya halaman karir resmi organisasi (JSON-LD JobPosting / HTML publik). Tanpa LinkedIn, Jobstreet, dan media sosial."
+ },
+ "halaman_karir": [
+  {
+   "organisasi_id": "in_dbbeb7c197",
+   "organisasi": "Aboitiz Equity Ventures",
+   "url": "https://www.aboitiz.com/careers",
+   "bidang": "hidro"
+  },
+  {
+   "organisasi_id": "in_034df13777",
+   "organisasi": "Aboitiz Power (SN Aboitiz Power)",
+   "url": "https://www.aboitizpower.com/careers/power-your-future-with-us",
+   "bidang": "hidro"
+  },
+  {
+   "organisasi_id": "en_c7c1d80082",
+   "organisasi": "Accelera",
+   "url": "https://www.accelerazero.com/careers",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_7f04db4544",
+   "organisasi": "Adani Solar",
+   "url": "https://www.adani.com/careers",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_ed768b9819",
+   "organisasi": "Aecom",
+   "url": "https://aecom.com/careers/welcoming-workplace/",
+   "bidang": "jaringan"
+  },
+  {
+   "organisasi_id": "en_621bfcce14",
+   "organisasi": "Aiko Solar",
+   "url": "https://www.aikosolar.com/au/careers/",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_a0c8d38387",
+   "organisasi": "Allen and Overy Shearman",
+   "url": "https://careers.aoshearman.com/en",
+   "bidang": "kebijakan"
+  },
+  {
+   "organisasi_id": "in_f3b7246f11",
+   "organisasi": "Ampotech",
+   "url": "https://www.ampotech.com/career-list/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_eb48793c13",
+   "organisasi": "Andritz",
+   "url": "https://www.andritz.com/careers-en",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_aff3374b59",
+   "organisasi": "Ansaldo Energia",
+   "url": "https://www.ansaldoenergia.com/discover-our-job-opportunities",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_d0be2dc421",
+   "organisasi": "Apple",
+   "url": "https://www.apple.com/careers/us/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_dbad6d8054",
+   "organisasi": "Arup",
+   "url": "https://www.arup.com/careers/",
+   "bidang": "jaringan"
+  },
+  {
+   "organisasi_id": "en_98df522cd8",
+   "organisasi": "BDx Data Centers",
+   "url": "https://www.bdxworld.com/careers",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "su_37d9308c",
+   "organisasi": "BTI Energy",
+   "url": "https://www.btienergy.id/karir/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_bbd16127e1",
+   "organisasi": "Babcock & Wilcox Vølund",
+   "url": "https://www.babcock.com/home/about/corporate/careers",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_631ec58416",
+   "organisasi": "Baker Hughes",
+   "url": "https://careers.bakerhughes.com/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "p_26bb8a81e4",
+   "organisasi": "Becis PT Symbior Cahaya Indonesia",
+   "url": "https://be-cis.com/current-job-openings/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_15d96a5828",
+   "organisasi": "Biogest",
+   "url": "https://www.biogest.at/career/our-values-jobs",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_5b0d62e314",
+   "organisasi": "Burckhardt Compression",
+   "url": "https://www.burckhardtcompression.com/about/careers/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_b6d541b985",
+   "organisasi": "Bureau Veritas",
+   "url": "https://group.bureauveritas.com/careers/leave-your-mark",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_e2471c9eea",
+   "organisasi": "CS Wind",
+   "url": "https://www.cswind.com/en/talent_recruitment/talent",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_5c6dfc8215",
+   "organisasi": "Cadeler",
+   "url": "https://www.cadeler.com/career",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_45e1e455cf",
+   "organisasi": "Calb",
+   "url": "https://en.calb-tech.com/Recruitment.html",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "l_17c427f563",
+   "organisasi": "Climate Policy Initiative Indonesia",
+   "url": "https://www.climatepolicyinitiative.org/about-cpi/careers/",
+   "bidang": "pembiayaan"
+  },
+  {
+   "organisasi_id": "en_8f25170bad",
+   "organisasi": "DNV",
+   "url": "https://jobs.dnv.com/",
+   "bidang": "bayu"
+  },
+  {
+   "organisasi_id": "en_af671a8f3f",
+   "organisasi": "Danone",
+   "url": "https://www.danone.com/careers.html",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_64eed2dd22",
+   "organisasi": "Delta Electronics",
+   "url": "https://www.deltaww.com/en-US/careers",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_95e2a23997",
+   "organisasi": "Doosan Lentjes",
+   "url": "https://www.doosanlentjes.com/en/career/values-benefits",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_9028b85a2f",
+   "organisasi": "Drax",
+   "url": "https://www.drax.com/careers/why-drax/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "in_9d25098c0a",
+   "organisasi": "Electricity Generating PCL (EGCO)",
+   "url": "https://www.egco.com/en/careers/life-at-egco",
+   "bidang": "panas-bumi"
+  },
+  {
+   "organisasi_id": "l_f2d9cc6c76",
+   "organisasi": "Ember Indonesia",
+   "url": "https://ember-energy.org/careers/",
+   "bidang": "riset-data"
+  },
+  {
+   "organisasi_id": "en_63cd53b829",
+   "organisasi": "Enphase Energy",
+   "url": "https://enphase.com/careers",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "in_4c35ebc90f",
+   "organisasi": "Equinor",
+   "url": "https://www.equinor.com/careers",
+   "bidang": "gas"
+  },
+  {
+   "organisasi_id": "en_a46cb9a990",
+   "organisasi": "Exergy",
+   "url": "https://exergyint.com/career/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_5473168b99",
+   "organisasi": "Export-Import Bank of the United States",
+   "url": "https://www.exim.gov/about/careers/job-opportunities",
+   "bidang": "pembiayaan"
+  },
+  {
+   "organisasi_id": "en_2adae77ad6",
+   "organisasi": "First Solar",
+   "url": "https://www.firstsolar.com/Careers",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_78cfd62fd8",
+   "organisasi": "Flat Glass Group",
+   "url": "https://www.flatgroup.com.cn/recruit",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_0bd63971c5",
+   "organisasi": "Fluence Energy",
+   "url": "https://fluenceenergy.com/energy-storage-careers/",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_489bd14e4e",
+   "organisasi": "GE Vernova",
+   "url": "https://careers.gevernova.com/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_6f822225e2",
+   "organisasi": "Gilkes",
+   "url": "https://www.gilkes.com/about-us/career-apprenticeships/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_26327x1969",
+   "organisasi": "Goldwind",
+   "url": "https://www.goldwind.com/cn/career/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_2f459b31a8",
+   "organisasi": "GoodWe",
+   "url": "https://en.goodwe.com/career",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_f34503235f",
+   "organisasi": "Great Power Energy",
+   "url": "https://www.greatpower.net/en/about-us/careers",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_9115ead072",
+   "organisasi": "Greenlane Renewables",
+   "url": "https://www.greenlanerenewables.com/about/careers/join-us/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "in_8ad0a593f5",
+   "organisasi": "Greenvolt",
+   "url": "https://greenvolt.com/people/job-opportunities/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_d41c4a1533",
+   "organisasi": "Halliburton",
+   "url": "https://careers.halliburton.com/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_727f78b7f5",
+   "organisasi": "Hangzhou First Applied Material",
+   "url": "https://www.firstpvm.com/zh/recruit?type=social",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_7669e47acc",
+   "organisasi": "Hemlock Semiconductor",
+   "url": "https://careers.hscpoly.com/?utm_source=careersite",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "p_8e8a5c07cc",
+   "organisasi": "Hexa Multi Energi",
+   "url": "https://hexamultienergi.com/career/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_dd47bc7aee",
+   "organisasi": "Hexagon Purus",
+   "url": "https://hexagonpurus.com/career",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_e52b2c7f68",
+   "organisasi": "Hitachi Energy",
+   "url": "https://www.hitachienergy.com/search?q=jobs",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_623de51d6c",
+   "organisasi": "Hithium Energy Storage Technology",
+   "url": "https://www.hithium.com/about/careers.html",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "in_fe3d8a30c8",
+   "organisasi": "Hokuriku Electrical Construction",
+   "url": "https://www.rikudenko.co.jp/recruit/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_367481c74e",
+   "organisasi": "Hounen Solar",
+   "url": "https://www.hounensolar.com/career",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_25e3aa9b9d",
+   "organisasi": "Huawei",
+   "url": "https://career.huawei.com/en",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_fd9cbcff6c",
+   "organisasi": "Hyundai Engineering and Construction",
+   "url": "https://www.hdec.kr/kr/career/talent01.aspx",
+   "bidang": "batubara"
+  },
+  {
+   "organisasi_id": "en_23191a1172",
+   "organisasi": "Hyundai Motor Manufacturing Indonesia",
+   "url": "https://www.hyundai.com/id/id/hyundai-story/career",
+   "bidang": "elektrifikasi"
+  },
+  {
+   "organisasi_id": "en_5be2e42beb",
+   "organisasi": "INNIO Jenbacher",
+   "url": "https://careers.innio.com/en/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_b4e8346115",
+   "organisasi": "ITM Power",
+   "url": "https://itm-power.com/careers",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "p_a9395eb2af",
+   "organisasi": "Iforte",
+   "url": "https://www.iforte.id/company/career",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "l_8654fb1ba5",
+   "organisasi": "Indonesian Center for Environmental Law",
+   "url": "https://icel.or.id/tentang-icel/karier",
+   "bidang": "kebijakan"
+  },
+  {
+   "organisasi_id": "in_ec6d8569f9",
+   "organisasi": "Inpex",
+   "url": "https://www.inpex.co.jp/recruit/",
+   "bidang": "panas-bumi"
+  },
+  {
+   "organisasi_id": "en_1ea1f9d661",
+   "organisasi": "Intertek",
+   "url": "https://www.intertek.com/careers/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "in_bad1f1473c",
+   "organisasi": "J-Power (Electric Power Development)",
+   "url": "https://www.jpower.co.jp/recruit/",
+   "bidang": "batubara"
+  },
+  {
+   "organisasi_id": "en_277f1a390c",
+   "organisasi": "JFE Engineering",
+   "url": "https://www.jfe-eng.co.jp/recruit/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_7b279c313b",
+   "organisasi": "JGC Holdings",
+   "url": "https://www.jgc.com/jp/recruit/",
+   "bidang": "hidrogen"
+  },
+  {
+   "organisasi_id": "en_346f788186",
+   "organisasi": "Jacobs",
+   "url": "https://careers.jacobs.com/en_US/careers",
+   "bidang": "hidro"
+  },
+  {
+   "organisasi_id": "en_2f059ace29",
+   "organisasi": "Jera",
+   "url": "https://www.jera.co.jp/employment/careers/",
+   "bidang": "hidrogen"
+  },
+  {
+   "organisasi_id": "en_3d0d3a25c2",
+   "organisasi": "Johnson Matthey",
+   "url": "https://matthey.com/careers",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_b1eb7bdf0a",
+   "organisasi": "Kanadevia Inova",
+   "url": "https://kanadevia-inova.com/careers",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "in_284d3c9557",
+   "organisasi": "Khazanah",
+   "url": "https://www.khazanah.com.my/for-malaysia-and-its-people/careers/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_a8c9cd2ca3",
+   "organisasi": "Kosher Climate India Pvt Ltd.",
+   "url": "https://kosherclimate.com/careers/",
+   "bidang": "karbon"
+  },
+  {
+   "organisasi_id": "en_7401544e6d",
+   "organisasi": "Krakatau Posco Energy PT",
+   "url": "https://www.krakatauposcoenergy.com/career-vacancies.php",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_e1421af365",
+   "organisasi": "LG Energy Solution",
+   "url": "https://www.lgensol.com/kr/career/career-talent",
+   "bidang": "elektrifikasi"
+  },
+  {
+   "organisasi_id": "en_edcadb340d",
+   "organisasi": "LM Wind Power",
+   "url": "https://www.lmwindpower.com/en/career/are-we-compatible",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_5812c37694",
+   "organisasi": "LONGi Green Energy Technology",
+   "url": "https://www.longi.com/au/career/",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_18505b4c85",
+   "organisasi": "Larsen and Toubro",
+   "url": "https://www.larsentoubro.com/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_859c8a6d48",
+   "organisasi": "Lazard",
+   "url": "https://www.lazard.com/careers/",
+   "bidang": "pembiayaan"
+  },
+  {
+   "organisasi_id": "en_8e17d19435",
+   "organisasi": "Litostroj Power",
+   "url": "https://www.litostrojpower.com/careers",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "p_978ca76d57",
+   "organisasi": "MIND ID (PT Mineral Industri Indonesia (Persero))",
+   "url": "https://mind.id/pages/karir",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_52536dd20c",
+   "organisasi": "MWM",
+   "url": "https://www.mwm.net/ueber-mwm/jobs-karriere/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_72f22943cd",
+   "organisasi": "Martin GmbH",
+   "url": "https://www.martin-ag.com/de/jobs.html",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "p_45c7d8a27f",
+   "organisasi": "Masdar",
+   "url": "https://masdar.ae/en/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_951796c62f",
+   "organisasi": "Medco",
+   "url": "https://www.medcoenergi.com/en/career/working-at-medcoenergi/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_64814a3b7f",
+   "organisasi": "Microsoft",
+   "url": "https://careers.microsoft.com/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_7bc9a7dec6",
+   "organisasi": "Mission Solar Energy",
+   "url": "https://www.missionsolar.com/careers/",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "in_c462bee334",
+   "organisasi": "Mitsubishi Heavy Industries",
+   "url": "https://www.mhi.com/recruit",
+   "bidang": "panas-bumi"
+  },
+  {
+   "organisasi_id": "en_145197e470",
+   "organisasi": "Mitsui E&S",
+   "url": "https://www.mes.co.jp/recruit/",
+   "bidang": "batubara"
+  },
+  {
+   "organisasi_id": "en_00164ba50a",
+   "organisasi": "Mott MacDonald",
+   "url": "https://www.mottmac.com/en/careers/locations/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_2196546c15",
+   "organisasi": "Munich Re",
+   "url": "https://careers.munichre.com/en/munichre",
+   "bidang": "pembiayaan"
+  },
+  {
+   "organisasi_id": "en_47d4add3f5",
+   "organisasi": "Musim Mas",
+   "url": "https://www.musimmas.com/karier/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_658261fe08",
+   "organisasi": "Nel",
+   "url": "https://nelhydrogen.com/careers/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_50674f19eb",
+   "organisasi": "Neste",
+   "url": "https://www.neste.com/about-neste/people-and-careers/work-with-us",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_dc86f41739",
+   "organisasi": "Nippon Export and Investment Insurance",
+   "url": "https://www.nexi.go.jp/corporate/job/",
+   "bidang": "pembiayaan"
+  },
+  {
+   "organisasi_id": "en_97fda94e39",
+   "organisasi": "Nordex",
+   "url": "https://www.nordex-online.com/en/career/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_bdc737b081",
+   "organisasi": "Novonesis",
+   "url": "https://www.novonesis.com/en/careers",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_0ed28ca920",
+   "organisasi": "OCI Holdings",
+   "url": "https://www.oci.co.kr/recruit/our-values",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_35453c105a",
+   "organisasi": "Ormat",
+   "url": "https://www.ormat.com/company/careers/main/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "p_1848d9c52b",
+   "organisasi": "PT Adhi Karya (Persero) Tbk",
+   "url": "https://karir.adhi.co.id/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_ef8aa692a9",
+   "organisasi": "PT Asahimas Chemical",
+   "url": "https://career.asc.co.id/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_9babc68051",
+   "organisasi": "PT Astra International Tbk",
+   "url": "https://career.astra.co.id/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_0df9b8a888",
+   "organisasi": "PT Asuransi Msig Indonesia",
+   "url": "https://www.msig.co.id/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_809be7f5ff",
+   "organisasi": "PT Banten West Java Tourism Development",
+   "url": "https://www.tanjunglesung.com/career-3/",
+   "bidang": "kawasan-industri"
+  },
+  {
+   "organisasi_id": "tk_0fe1c1fd",
+   "organisasi": "PT Cahaya Agro Teknik",
+   "url": "https://www.cahayaagro.com/career",
+   "bidang": "jaringan"
+  },
+  {
+   "organisasi_id": "en_c675f10bf2",
+   "organisasi": "PT Cemindo Gemilang Tbk",
+   "url": "https://www.cemindo.com/en/careers",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_0430061f85",
+   "organisasi": "PT Cikarang Listrindo Tbk",
+   "url": "https://www.listrindo.com/careers",
+   "bidang": "listrik"
+  },
+  {
+   "organisasi_id": "p_9cc79df071",
+   "organisasi": "PT Deltamas Solusindo",
+   "url": "https://deltamas-solusindo.com/career/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "tk_da2582fe",
+   "organisasi": "PT Dwida Jaya Tama",
+   "url": "https://dwidajayatama.com/career",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_1a272e3233",
+   "organisasi": "PT Energi Agro Nusantara",
+   "url": "https://enero.co.id/karir/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_cc83afac5e",
+   "organisasi": "PT Freeport Indonesia",
+   "url": "https://ptfi.co.id/id/karir",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_2a7fdc9ac6",
+   "organisasi": "PT Gotion Green Energy Solutions Indonesia",
+   "url": "https://www.gotion.com/careers/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_7796b6d355",
+   "organisasi": "PT Greenvolt Power Indonesia",
+   "url": "https://power.greenvolt.com/id/careers/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "pm_96562xbec1f",
+   "organisasi": "PT Hadji Kalla",
+   "url": "https://kalla.co.id/karir",
+   "bidang": "hidro"
+  },
+  {
+   "organisasi_id": "p_f05b131e81",
+   "organisasi": "PT IDN Solar Tech",
+   "url": "https://www.idnsolar.co.id/careers/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_bd4e2d9bd2",
+   "organisasi": "PT Indonesia Asahan Aluminium (Persero)",
+   "url": "https://www.inalum.id/id/karier",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_c9b8bffbec",
+   "organisasi": "PT Indonesia Battery Corporation",
+   "url": "https://www.indonesiabatterycorp.com/id/contact-us/career",
+   "bidang": "penyimpanan"
+  },
+  {
+   "organisasi_id": "p_15bc360dc3",
+   "organisasi": "PT Indonesia Infrastructure Finance",
+   "url": "https://iif.co.id/id/career",
+   "bidang": "pembiayaan"
+  },
+  {
+   "organisasi_id": "en_a7b76f883c",
+   "organisasi": "PT Indonesia Morowali Industrial Park",
+   "url": "https://imip.co.id/karir/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_2869285953",
+   "organisasi": "PT Ineco Solar Solutions",
+   "url": "https://inecosolar.com/careers/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "pm_2bf70x9366e",
+   "organisasi": "PT Jasa Tirta II",
+   "url": "https://www.jasatirta2.co.id/e-recruit",
+   "bidang": "hidro"
+  },
+  {
+   "organisasi_id": "en_e6bf020c42",
+   "organisasi": "PT Jembo Cable Company Tbk",
+   "url": "https://jembo.co.id/id/karir",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_c1bc33af16",
+   "organisasi": "PT KMI Wire and Cable Tbk",
+   "url": "https://www.kmicable.com/index.php/career",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_6fdced34f8",
+   "organisasi": "PT Kawasan Industri Kendal",
+   "url": "https://www.kendalindustrialpark.co.id/career/",
+   "bidang": "kawasan-industri"
+  },
+  {
+   "organisasi_id": "en_7082cf4e28",
+   "organisasi": "PT Lippo Cikarang Tbk",
+   "url": "https://www.lippo-cikarang.com/career",
+   "bidang": "kawasan-industri"
+  },
+  {
+   "organisasi_id": "en_bc7a3bb97c",
+   "organisasi": "PT Magnakabel Nusantara",
+   "url": "https://magnakabel.com/career/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_27ae5a4203",
+   "organisasi": "PT Medco Power Indonesia",
+   "url": "https://medcopower.co.id/career/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_206b0b2baf",
+   "organisasi": "PT Mekanika Elektrika Indocipta",
+   "url": "https://www.meitech.co.id/karir",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_9311e10fe9",
+   "organisasi": "PT Merdeka Battery Materials Tbk",
+   "url": "https://www.merdekabattery.com/id/career",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_bf350e845a",
+   "organisasi": "PT Neira Bumi Energi",
+   "url": "https://neiraenergy.com/karir",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_6a3903d60a",
+   "organisasi": "PT Perkebunan Nusantara III (Persero)",
+   "url": "https://holding-perkebunan.com/karir/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "p_b1c52ad7b0",
+   "organisasi": "PT Pertamina (Persero)",
+   "url": "https://recruitment.pertamina.com/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "p_dda1e51dae",
+   "organisasi": "PT Pertamina Geothermal Energy Tbk",
+   "url": "https://pge.pertamina.com/career",
+   "bidang": "panas-bumi"
+  },
+  {
+   "organisasi_id": "p_d7c8b1ffff",
+   "organisasi": "PT Pratiwi Putri Sulung",
+   "url": "https://www.pratiwi.com/career",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_8b675ac024",
+   "organisasi": "PT Prysmian Cables Indonesia",
+   "url": "https://www.prysmian.com/en/people-and-careers/why-prysmian/diversity-equity-and-inclusion",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_1fec9f73f0",
+   "organisasi": "PT Sankeindo",
+   "url": "https://www.sankeindo.co.id/karir.php",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_180361c530",
+   "organisasi": "PT Schneider Indonesia",
+   "url": "https://www.se.com/ww/en/about-us/careers/overview/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_9589eebc35",
+   "organisasi": "PT Siemens Indonesia",
+   "url": "https://www.siemens.com/en-us/company/jobs/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_7aaca4416c",
+   "organisasi": "PT Sumber Global Energy Tbk",
+   "url": "https://sumberglobalenergy.com/category/career",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "p_a6ae037cc5",
+   "organisasi": "PT Surya Energi Indotama",
+   "url": "https://suryaenergi.co.id/karir/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_eac19cc9b7",
+   "organisasi": "PT Surya Mitra Sentral Smsolar",
+   "url": "https://www.smsolarindo.com/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_343e7bc555",
+   "organisasi": "PT Surya Utama Nuansa Sun Energy",
+   "url": "https://sunenergy.id/career",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_e3c5384e9b",
+   "organisasi": "PT Suryacipta Swadaya",
+   "url": "https://career.suryacipta.com/jobs/Careers",
+   "bidang": "kawasan-industri"
+  },
+  {
+   "organisasi_id": "en_835bbfc83d",
+   "organisasi": "PT Toba Pulp Lestari Tbk",
+   "url": "https://www.tobapulp.com/careers/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_ab4c81173f",
+   "organisasi": "PT Tritama Mitra Lestari",
+   "url": "https://www.tmlenergy.co.id/tml/career",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_e6a5cc3fbe",
+   "organisasi": "PT Tunas Baru Lampung Tbk",
+   "url": "https://www.tunasbarulampung.com/career/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_cfd1e6172d",
+   "organisasi": "PT Voksel Electric Tbk",
+   "url": "https://www.voksel.co.id/id/pages/job-vacancies",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "p_cb78565ed3",
+   "organisasi": "PT Wahana Prima Sejati",
+   "url": "https://wahanaprimasejati.com/careers/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "p_a363064837",
+   "organisasi": "PT Wijaya Karya (Persero) Tbk",
+   "url": "https://www.wika.co.id/en/career/human-capital-overview",
+   "bidang": "hidro"
+  },
+  {
+   "organisasi_id": "p_236f2f34ab",
+   "organisasi": "PT Xurya Daya Indonesia",
+   "url": "https://xurya.com/karir",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_0b9249e6a5",
+   "organisasi": "PT. Supreme Energy Muara Laboh",
+   "url": "https://www.supreme-energy.com/en/careers",
+   "bidang": "karbon"
+  },
+  {
+   "organisasi_id": "in_12838779f4",
+   "organisasi": "PacificLight Power",
+   "url": "https://www.pacificlight.com.sg/careers/join-us",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_21b8116e01",
+   "organisasi": "Plug Power",
+   "url": "https://www.plugpower.com/company-investors/careers/",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_5455f1bbf9",
+   "organisasi": "Pupuk Indonesia",
+   "url": "https://karir.pupuk-indonesia.com/",
+   "bidang": "industri"
+  },
+  {
+   "organisasi_id": "en_98de632a79",
+   "organisasi": "REC Group",
+   "url": "https://www.recgroup.com/en/careers",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_489c16483e",
+   "organisasi": "Reworld",
+   "url": "https://www.reworldwaste.com/careers",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_d4e7430f15",
+   "organisasi": "Ricardo",
+   "url": "https://www.ricardo.com/careers",
+   "bidang": "penyimpanan"
+  },
+  {
+   "organisasi_id": "in_4096448e08",
+   "organisasi": "SEG Solar",
+   "url": "https://www.segsolar.com/contact/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_ab0a9744bd",
+   "organisasi": "SLB",
+   "url": "https://careers.slb.com/login",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_5a450ee8b4",
+   "organisasi": "Samsung C&T",
+   "url": "https://www.samsungcnt.com/about-us/careers.do",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_1025f6f5ce",
+   "organisasi": "Samsung SDI",
+   "url": "https://www.samsungsdi.co.kr/career/index.html",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_99afd43f1a",
+   "organisasi": "Sany Renewable Energy",
+   "url": "https://www.sanyre.com.cn/job",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "in_7906ed1464",
+   "organisasi": "Scatec",
+   "url": "https://www.scatec.com/en/career/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_a87d146e17",
+   "organisasi": "Siemens Energy",
+   "url": "https://www.siemens-energy.com/global/en/home/careers/working-with-us.html",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_9013c0f215",
+   "organisasi": "Siemens Gamesa",
+   "url": "https://www.siemensgamesa.com/global/en/home/careers/working-with-us.html",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "in_fe6aa1aba4",
+   "organisasi": "Solar Philippines",
+   "url": "https://www.solarphilippines.ph/careers/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "su_e4428409",
+   "organisasi": "SolarKita",
+   "url": "https://www.solarkita.com/career",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "p_2b9ed19302",
+   "organisasi": "Solarvest",
+   "url": "https://solarvest.com/careers/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "pm_f8479x13a71",
+   "organisasi": "Soma Power Indonesia",
+   "url": "https://www.soma-inc.com/careers/",
+   "bidang": "hidro"
+  },
+  {
+   "organisasi_id": "in_55021b70c7",
+   "organisasi": "South Pole",
+   "url": "https://careers.southpole.com/",
+   "bidang": "karbon"
+  },
+  {
+   "organisasi_id": "en_6f9f390362",
+   "organisasi": "Sterling and Wilson",
+   "url": "https://www.sterlingandwilson.com/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_d6e5a3c083",
+   "organisasi": "Suez",
+   "url": "https://www.suez.com/en/careers/environmental-jobs/human-science-portraits",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_f852bce1ed",
+   "organisasi": "Sumitomo SHI FW",
+   "url": "https://www.shi-fw.com/careers/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_e7d96993c7",
+   "organisasi": "Sungrow",
+   "url": "https://sungrowpower.com/en/about/career",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_297dd3c8ec",
+   "organisasi": "Sungrow Hydrogen",
+   "url": "https://en.sungrowpower.com/en/about/career",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_114bf82c5c",
+   "organisasi": "Swiss Re",
+   "url": "https://www.swissre.com/careers.html",
+   "bidang": "pembiayaan"
+  },
+  {
+   "organisasi_id": "en_78750x5260",
+   "organisasi": "TSH Resources Berhad",
+   "url": "https://www.tsh.com.my/contact/career/",
+   "bidang": "karbon"
+  },
+  {
+   "organisasi_id": "en_1828e53367",
+   "organisasi": "TUV Rheinland",
+   "url": "https://www.tuv.com/id-en/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_a015fe0b54",
+   "organisasi": "Takuma",
+   "url": "https://www.takuma.co.jp/recruit/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_2706f0355b",
+   "organisasi": "Tenaris",
+   "url": "https://www.tenaris.com/en/careers",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_a23a859808",
+   "organisasi": "Terrasmart",
+   "url": "https://www.terrasmart.com/about-terrasmart/company/careers/",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_8a7adde233",
+   "organisasi": "Toshiba Energy Systems & Solutions",
+   "url": "https://www.global.toshiba/jp/recruit/corporate.html",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_20bf5c0bea",
+   "organisasi": "Toyo Engineering",
+   "url": "https://recruit.toyo-eng.com/",
+   "bidang": "hidrogen"
+  },
+  {
+   "organisasi_id": "en_f21ffdcc23",
+   "organisasi": "Tractebel",
+   "url": "https://tractebel-engie.com/en/careers/",
+   "bidang": "hidro"
+  },
+  {
+   "organisasi_id": "en_e27160fee2",
+   "organisasi": "Turboden",
+   "url": "https://www.turboden.com/careers",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_74834x0600",
+   "organisasi": "UL Solutions",
+   "url": "https://www.ul.com/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_95675c74ca",
+   "organisasi": "US International Development Finance Corporation",
+   "url": "https://www.dfc.gov/who-we-are/careers",
+   "bidang": "pembiayaan"
+  },
+  {
+   "organisasi_id": "l_d5ae08392c",
+   "organisasi": "Universitas Diponegoro - Pusat Studi Energi dan Konversi",
+   "url": "https://kemahasiswaan.undip.ac.id/category/lowongan-kerja/",
+   "bidang": "riset-data"
+  },
+  {
+   "organisasi_id": "en_f7449221ca",
+   "organisasi": "Valmet",
+   "url": "https://www.valmet.com/careers/",
+   "bidang": "bioenergi"
+  },
+  {
+   "organisasi_id": "en_a3c5388685",
+   "organisasi": "Voith",
+   "url": "https://www.voith.com/corp-en/careers.html",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_da023ea393",
+   "organisasi": "WSP",
+   "url": "https://www.wsp.com/en-gl/careers",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_28ad81bf3e",
+   "organisasi": "Wacker Chemie",
+   "url": "https://www.wacker.com/cms/de-id/careers/overview.html",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_ba044ce3f7",
+   "organisasi": "Wartsila",
+   "url": "https://www.wartsila.com/careers",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_eb6541b467",
+   "organisasi": "Windey",
+   "url": "https://www.windeyenergy.com/career_develop.html",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "p_8841495321",
+   "organisasi": "Wpd",
+   "url": "https://www.wpd.de/jobs/",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "in_6a4065f8d3",
+   "organisasi": "Xinyi Glass Holdings",
+   "url": "https://www.xinyiglass.com/recruitment/list.aspx",
+   "bidang": "surya"
+  },
+  {
+   "organisasi_id": "en_d62cfd2865",
+   "organisasi": "Xinyi Solar Holdings",
+   "url": "https://www.xinyisolar.com/Careers/index.aspx",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_8ff249911c",
+   "organisasi": "ZF Friedrichshafen",
+   "url": "https://www.zf.com/mobile/en/careers/careers.html",
+   "bidang": "penyedia teknologi global"
+  },
+  {
+   "organisasi_id": "en_4724b6068e",
+   "organisasi": "Znshine PV-Tech",
+   "url": "https://www.znshinesolar.com/careers.html",
+   "bidang": "plts"
+  },
+  {
+   "organisasi_id": "en_f18429c874",
+   "organisasi": "atmosfair gGmbH",
+   "url": "https://www.atmosfair.de/en/jobs/",
+   "bidang": "karbon"
+  }
+ ],
+ "halaman_karir_periksa": {
+  "tanggal": "2026-12-25",
+  "situs": 561,
+  "gagal": 74
  }
 }

@@ -82,4 +82,7 @@ export async function pasang() {
   amat.observe($("tkTren"));
   /* potensi dan arah tiap energi (P6) */
   import("/arah.js").then((x) => x.saatDekat($("tkArah"), x.pasangPotensi, ["potensi-arah"])).catch((e) => console.error(e));
+  /* patokan dunia lawan Indonesia (P17); wadah dibuat di sini supaya teknologi.html tidak berubah */
+  $("tkArah").insertAdjacentHTML("afterend", '<div id="tkSota"></div>');
+  import("/arah.js").then((x) => x.saatDekat($("tkSota"), (w) => import("/sota_teknologi.js").then((y) => y.pasang(w)), ["sota"])).catch((e) => console.error(e));
 }

@@ -80,3 +80,10 @@ test('nama tanpa keterangan berbahasa Indonesia; anggota bukan hitungan negara k
   for (const o of d.organisasi) if (['RMI', 'Energy Sector Management Assistance Program', 'I-TRACK Foundation', 'Global Environment Facility'].includes(o.nama)) assert.equal(o.anggota, null, o.nama);
   assert.match(fs.readFileSync(new URL('../public/inti/jm.css', import.meta.url), 'utf8'), /th:where\(\[scope="row"\]\)\{color:var\(--ink\)/);
 });
+
+test("padanan: daftar yang terlalu luas tidak ditampilkan sebagai padanan", async () => {
+  const { padanan, PADAN_MAKS } = await import("../scripts/pipa/lanskap_dunia.mjs");
+  const org = (n) => Array.from({ length: n }, (_, i) => ({ id: "o" + i, nama: "O" + i, kategori: { kode: "swasta" }, peran_rantai: ["IPP"] }));
+  assert.equal(padanan("pembangkit", org(PADAN_MAKS)).n, PADAN_MAKS);
+  assert.deepEqual(padanan("pembangkit", org(PADAN_MAKS + 1)), { n: 0, contoh: [], luas: true });
+});

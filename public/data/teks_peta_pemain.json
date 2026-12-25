@@ -1,0 +1,42 @@
+{
+ "id": {
+  "pp.topik": "Peta pemain",
+  "pp.judul": "{tek} punya pengembang tercatat terbanyak: {n} pihak",
+  "pp.sub": "Jumlah pihak per teknologi dan peran. Klik sel untuk daftarnya.",
+  "pp.tek": "Teknologi",
+  "pp.r.pengembang": "Pengembang dan pemilik",
+  "pp.r.pembuat": "Pembuat alat",
+  "pp.r.pemodal": "Pemodal",
+  "pp.r.pembeli": "Pembeli",
+  "pp.r.regulator": "Regulator",
+  "pp.ukuran": "{p} proyek, {mw} MW",
+  "pp.tanpa_proyek": "tidak tertaut ke proyek",
+  "pp.kosong": "belum ada data",
+  "pp.n_proyek": "{n} proyek",
+  "pp.ke_proyek": "Lihat proyek teknologi ini",
+  "pp.tutup": "Tutup",
+  "pp.csv_proyek": "proyek",
+  "pp.cara": "Proyek aktif saja (tanpa ditunda dan dibatalkan). Proyek dan MW tiap sel adalah yang pihaknya sudah tercatat, sehingga lebih kecil dari total teknologinya. Pembeli dari RUPTL. Regulator berupa lembaga dan pemda lokasi. Pembuat alat dihitung dari direktori menurut bidang, tidak tertaut ke proyek. Satu perusahaan dengan dua ejaan bisa terhitung dua.",
+  "pp.sumber": "Daftar proyek platform dan tautan pemangku kepentingan per proyek"
+ },
+ "en": {
+  "pp.topik": "Player map",
+  "pp.judul": "{tek} has the most recorded developers: {n}",
+  "pp.sub": "Parties by technology and role. Click a cell for the list.",
+  "pp.tek": "Technology",
+  "pp.r.pengembang": "Developers and owners",
+  "pp.r.pembuat": "Equipment makers",
+  "pp.r.pemodal": "Financiers",
+  "pp.r.pembeli": "Buyers",
+  "pp.r.regulator": "Regulators",
+  "pp.ukuran": "{p} projects, {mw} MW",
+  "pp.tanpa_proyek": "not linked to projects",
+  "pp.kosong": "no data yet",
+  "pp.n_proyek": "{n} projects",
+  "pp.ke_proyek": "See projects for this technology",
+  "pp.tutup": "Close",
+  "pp.csv_proyek": "projects",
+  "pp.cara": "Active projects only (postponed and cancelled excluded). Projects and MW in a cell are those with a recorded party, so they are below the technology total. Buyers come from RUPTL. Regulators are agencies and local governments. Equipment makers are counted from the directory by field and are not linked to projects. A company spelled two ways may count twice.",
+  "pp.sumber": "Platform project list and per-project stakeholder links"
+ }
+}

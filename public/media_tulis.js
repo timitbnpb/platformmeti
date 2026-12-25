@@ -7,6 +7,7 @@ import { api, esc, ikon, nanti, debounce, hantuHtml, galatHtml, galatTeks, pesan
 import { PROV } from "/inti/prov_singkat.js";
 import { RUBRIK, RUBRIK_WAJIB_SUMBER, bersihIsi, isiHtml, dariNaskah, keNaskah, teksPolos, teksSah, menitBaca } from "/tulisan_isi.js";
 import { TOPIK, tgl } from "/media_umum.js";
+import { periksa } from "/inti/gaya_tulis.js";
 
 const saya = await mulaiHalaman();
 const el = document.getElementById("isi");
@@ -90,12 +91,22 @@ function form(f, catatan = []) {
       ${medanHtml("tKep", "med.kepentingan", () => `<textarea class="jm-isian" id="tKep" maxlength="600">${esc(f.kepentingan || "")}</textarea>`, "med.t.b_kep")}
       <label class="med-centang"><input type="checkbox" id="tAi"${f.bantuan_ai ? " checked" : ""}><span>${esc(t("med.t.f_ai"))}</span></label>
     </form>
+    <div id="tSaran" role="status"></div>
     <div id="tPesan" aria-live="polite"></div>
     ${!kunci && lokal(":bentrok") ? `<div class="med-kotak" id="tBentrok" role="alert"><p>${esc(t("med.t.bentrok"))}</p><p class="med-aksi"><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="pakai">${esc(t("med.t.bentrok_pakai"))}</button><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="lupakan">${esc(t("med.t.bentrok_buang"))}</button></p></div>` : ""}
     <div class="med-aksi">${kunci ? "" : `${redaksi ? "" : `<button type="button" class="jm-tbl jm-tbl-utama" data-aksi="kirim">${ikon("panah-kanan", 16)}${esc(t("med.t.kirim"))}</button>`}<button type="button" class="jm-tbl" data-aksi="simpan">${ikon("centang", 16)}${esc(t("med.t.simpan"))}</button>`}<button type="button" class="jm-tbl" data-aksi="pratinjau" aria-pressed="false">${ikon("cari", 16)}${esc(t("med.t.pratinjau"))}</button></div>
     <section class="med-artikel" id="tPratinjau" hidden></section></div>`;
   if (kunci) for (const x of $("tForm").querySelectorAll("input,textarea,select,button")) x.disabled = true;
+  else nanti(saran);
 }
+/* Saran gaya tulis: peringatan saja, tidak pernah menghalangi simpan atau kirim. */
+function saran() {
+  const p = $("tSaran");
+  if (!p) return;
+  const f = baca(), temu = periksa([f.judul, f.ringkasan, teksPolos(dariNaskah(f.naskah))].join("\n"), "id");
+  p.innerHTML = temu.length ? `<section class="med-kotak"><h2 class="jm-label">${esc(t("med.sr.judul"))}</h2><p class="med-bantu">${esc(t("med.sr.bantu"))}</p><ul>${temu.map((x) => `<li><b>${esc(x.kata)}</b>: ${esc(t("med.sr." + x.aturan.replace(/[^a-z]+/gi, "_")))}</li>`).join("")}</ul></section>` : "";
+}
+const saranNanti = debounce(saran, 800);
 function pratinjau() {
   const f = baca(), isi = dariNaskah(f.naskah), p = $("tPratinjau");
   p.innerHTML = bersihIsi(isi) ? `<h2>${esc(f.judul)}</h2><p class="med-ringkasan">${esc(f.ringkasan)}</p><p class="med-meta"><span>${esc(t("med.menit", { n: menitBaca(isi) }))}</span></p><div class="med-isi">${isiHtml(isi)}</div>` : pesanHtml("galat", t("med.k.isi"));
@@ -166,7 +177,7 @@ async function buka() {
   } catch (e) { el.innerHTML = galatHtml(e.status === 404 ? "tidak-ada" : e.kode || "umum"); }
 }
 
-el.addEventListener("input", (e) => { if (e.target.closest("#tForm")) berubah(); });
+el.addEventListener("input", (e) => { if (e.target.closest("#tForm")) { berubah(); saranNanti(); } });
 el.addEventListener("click", (e) => {
   const b = e.target.closest("[data-aksi]"), a = b?.dataset.aksi;
   if (!a) return;

@@ -10,7 +10,7 @@
   "masa.catatan": "SLO digambar untuk pembangkit; transmisi, distribusi, dan instalasi pemanfaatan tegangan tinggi serta menengah berlaku 10 tahun. Skema tanpa masa berlaku bersumber tidak digambar.",
   "tahun": "{n} tahun",
   "skema.topik": "Skema",
-  "skema.judul": "{n} skema: prinsip, kriteria, cara, lembaga, lama, biaya",
+  "skema.judul": "{n} skema: kriteria, dokumen, cara, lembaga, biaya, masa berlaku",
   "skema.sub": "Buka satu baris untuk rinciannya",
   "skema.catatan": "Diperiksa {tanggal}. Aturan dan tarif bisa berubah; buka sumbernya sebelum mengajukan.",
   "saring": "Jenis",
@@ -31,7 +31,8 @@
   "f.masa": "Masa berlaku",
   "sumber": "Sumber",
   "kosong": "Belum ada data",
-  "lsp": "Daftar LSP untuk sertifikat kompetensi kerja energi terbarukan"
+  "lsp": "Daftar LSP untuk sertifikat kompetensi kerja energi terbarukan",
+  "f.dokumen": "Dokumen persyaratan"
  },
  "en": {
   "judul_tab": "Renewable energy certification | METI Directory",
@@ -44,7 +45,7 @@
   "masa.catatan": "SLO is drawn for power plants; transmission, distribution and high or medium voltage installations last 10 years. Schemes without a sourced period are not drawn.",
   "tahun": "{n} years",
   "skema.topik": "Schemes",
-  "skema.judul": "{n} schemes: principle, criteria, steps, issuer, time, cost",
+  "skema.judul": "{n} schemes: criteria, documents, process, bodies, fees, validity",
   "skema.sub": "Open a row for details",
   "skema.catatan": "Checked {tanggal}. Rules and fees change; open the source before applying.",
   "saring": "Type",
@@ -65,6 +66,7 @@
   "f.masa": "Validity",
   "sumber": "Source",
   "kosong": "No data yet",
-  "lsp": "Certification bodies for renewable energy job competencies"
+  "lsp": "Certification bodies for renewable energy job competencies",
+  "f.dokumen": "Required documents"
  }
 }

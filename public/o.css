@@ -217,6 +217,7 @@ a.oj-or-n:hover{color:var(--accent)}
 .oj-loncat a:hover{background:var(--soft-hijau);color:var(--accent)}
 .oj-loncat a.on{background:var(--brand);color:var(--on-brand)}
 @media (max-width:639px){.oj-loncat a span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
+html.jm-ada-rel .oj-loncat{display:none}
 
 @media (max-width:639px){
   .oj-bag .jm-ex>.jm-ex-bd{padding:12px}

@@ -19,11 +19,11 @@ export async function pasang(el) {
   if (!TEK.some((x) => x[0] === k)) k = "surya";
 
   const isi = () => {
-    const w = el.querySelector("#w-isi"), t = D.tek.find((x) => x.k === k), nama = tt("w.t." + k);
+    const w = el.querySelector("#w-isi"), t = D.tek.find((x) => x.k === k), nama = tt(k === "simpan" ? "w.pompa" : "w.t." + k);
     const praktikHtml = () => P.praktik.filter((p) => p.tek === k).map((p) => `<article><h3>${esc(tt(`p.${p.k}.judul`))}</h3><p>${benderaHtml(p.negara)}</p><dl>${["kebijakan", "hasil", "proyeksi", "tiru", "syarat"].filter((f) => f !== "proyeksi" || P.id[`p.${p.k}.proyeksi`]).map((f) => `<dt>${esc(tt("w." + f))}</dt><dd>${esc(tt(`p.${p.k}.${f}`))}</dd>`).join("")}</dl><p class="jm-bantu">${p.sumber.map((s) => tautanHtml(s.sumber_url, s.judul)).join("; ")}. ${esc(tt("w.periksa", { t: tgl(p.diperiksa) }))}</p></article>`).join("");
     w.innerHTML = seksi({ id: "ex-dunia10", ik: "globe", topik: tt("w.topik"), turunan: false, csv: !!t, sub: tt("w.sub"),
       judul: t ? tt("w.judul", { tek: nama, a: negara(t.baris[0][1]), gw: gw(t.baris[0][3]) }) : tt("w.judul_simpan"),
-      isi: `${t ? `<div id="w-tabel"></div>${catatanHtml(tt("w.id", { r: t.id[0], a: gw(t.id[2]), b: gw(t.id[3]) }))}${catatanHtml(tt("w.n." + k))}${sumberHtml(D.sumber.map((s) => ({ sumber: s.judul, url: s.url, tanggal: s.tanggal })))}` : catatanHtml(tt("w.simpan_kosong"))}<h3>${esc(tt("w.praktik"))}</h3><div class="jl-praktik">${praktikHtml()}</div>${catatanHtml(tt("w.usulan"))}` });
+      isi: `${t ? `<div id="w-tabel"></div>${catatanHtml(t.id[3] ? tt("w.id", { r: t.id[0], a: gw(t.id[2]), b: gw(t.id[3]) }) : tt("w.id_nol"))}${catatanHtml(tt("w.n." + k))}${sumberHtml(D.sumber.map((s) => ({ sumber: s.judul, url: s.url, tanggal: s.tanggal })))}` : catatanHtml(tt("w.simpan_kosong"))}<h3>${esc(tt("w.praktik"))}</h3><div class="jl-praktik">${praktikHtml()}</div>${catatanHtml(tt("w.usulan"))}` });
     if (t) tabel(w.querySelector("#w-tabel"), {
       label: tt("w.topik"), per: 10, baris: t.baris,
       kolom: [
@@ -35,8 +35,9 @@ export async function pasang(el) {
     });
   };
   const gambar = () => {
-    el.innerHTML = `<div class="jm-tab" role="tablist" aria-label="${esc(tt("w.tek"))}">${TEK.map(([x, ik]) => `<button type="button" role="tab" data-tek="${esc(x)}" aria-selected="${esc(x === k)}">${ikon(ik, 18)}<span>${esc(tt("w.t." + x))}</span></button>`).join("")}</div><div id="w-isi"></div>`;
+    el.innerHTML = `<div class="jm-tab" role="tablist" aria-label="${esc(tt("w.tek"))}">${TEK.map(([x, ik]) => `<button type="button" role="tab" data-tek="${esc(x)}" aria-selected="${esc(x === k)}">${ikon(ik, 18)}<span>${esc(tt("w.t." + x))}</span></button>`).join("")}</div><div id="w-isi"></div><div id="w-mitra"></div>`;
     isi();
+    import("/mitra_negara.js").then((m) => m.pasangMitra(el.querySelector("#w-mitra")));
   };
   el.addEventListener("click", (e) => {
     const b = e.target.closest("[data-tek]"); if (!b) return;

@@ -27,6 +27,8 @@ Daftar lengkap berikut bisa/tidak bisa: **`.claude/ilmu-agent/KATALOG.md`** (gen
 
 `KEPUTUSAN-METI` > `GRAND-DESIGN` > `RISET` > `PRD` > `ALUR` > `ALGORITMA` > `DESIGN-SYSTEM` > `DESAIN-TEKNIS` > `KEAMANAN-PRIVASI` > `RENCANA-UJI` > `TIKET` (+ `GLOSARIUM`, `PENYELARASAN` lampiran). Dokumen di atas menang. **Aturan berhenti:** fitur, layar, tabel, atau rute yang tidak tertulis di paket tidak dibuat; dokumen bertentangan atau ada yang kurang = berhenti dan tanya pemilik. Pertanyaan terbuka (KEPUTUSAN bagian C) punya bawaan; kerja jalan dengan bawaan.
 
+**Teks yang dibaca pengguna** (kamus i18n, `public/data/teks_*.json`, `arah.json`, `sertifikasi.json`, `poin300.json`, `lanskap_dunia.json`): ikuti `docs/perencanaan/GAYA-TULIS.md`. Gerbang: `tests/gerbang-tulisan.test.mjs`.
+
 ### 1.3 Kebijakan model dan orkestrasi
 
 | Model | Peran | Isi |

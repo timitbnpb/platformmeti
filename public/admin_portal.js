@@ -3,7 +3,7 @@
 import { t, angka, tanggal, tanggalDariUnix } from "/i18n.js";
 import { esc, api, nanti, hantuHtml, kosongHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
-import { kepalaTab, ubinKepala, keadaan, aman, data } from "/admin_umum.js";
+import { kepalaTab, ubinKepala, keadaan, aman, data, yakin } from "/admin_umum.js";
 import { pasangTabel } from "/admin_tabel.js";
 import { KATEGORI_ORG } from "/inti/org_peran.js";
 import { namaProvinsi } from "/profil_tampil.js";
@@ -47,7 +47,7 @@ export function panelPortal(panel) {
     if (b?.dataset.hal) { S.hal = +b.dataset.hal; sorotHalaman(b, S.hal); muat(); } else if (a === "ulang") muat();
     else if (a === "setuju" || a === "tolak" || a === "cabut") tinjau(a, b.dataset.id);
     else if (a === "batal") dlg.close();
-    else if (a === "lepas") { try { await api(`/api/admin/wilayah-akun/${encodeURIComponent(b.dataset.id)}`, { metode: "DELETE" }); muatWil(); } catch (er) { $("pWilPesan").innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); } }
+    else if (a === "lepas" && yakin(b)) { try { await api(`/api/admin/wilayah-akun/${encodeURIComponent(b.dataset.id)}`, { metode: "DELETE" }); muatWil(); } catch (er) { $("pWilPesan").innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); } }
   });
   panel.addEventListener("submit", async (e) => {
     if (e.target.id !== "fWil") return;

@@ -61,6 +61,21 @@ document.addEventListener("pointerout", keluar); document.addEventListener("focu
 document.addEventListener("keydown", (ev) => { if (ev.key === "Escape" && kini) { sembunyi(kini); kini = null; } });
 addEventListener("scroll", () => { if (kini) { sembunyi(kini); kini = null; } }, { passive: true });
 
+/* Klik atau Enter membuka panel rincian (inti/panel_data.js, dimuat saat diklik). Elemen yang punya aksi sendiri dilewati:
+   tautan, tombol, penanda data-* milik halaman, atau penunjuk tangan pada SVG bebas. */
+const KONTROL = "a,button,summary,label,input,select,[role=button]", PENANDA = "[data-a],[data-buka],[data-iso],[data-k],[data-kl],[data-lp],[data-das],[data-id],[data-kode],.kq-titik";
+/* penanda data-* pada pembungkus seluruh grafik (mis. kartu muat malas di /insight) bukan aksi titik */
+const beraksi = (target, e) => { const p = target.closest(PENANDA); return !!target.closest(KONTROL) || (!!p && !p.contains(kelompok(e))); };
+function buka(ev) {
+  const e = ev.target.closest?.(SEL);
+  if (!e || ev.defaultPrevented || beraksi(ev.target, e) || (!e.matches(".jm-gf *") && getComputedStyle(e).cursor === "pointer")) return;
+  const c = banding(e);
+  sembunyi(kini); kini = null;
+  import("/inti/panel_data.js").then((m) => m.bukaPanel(e, c));
+}
+document.addEventListener("click", buka);
+document.addEventListener("keydown", (ev) => { if ((ev.key === "Enter" || ev.key === " ") && !ev.repeat && ev.target.matches?.(SEL)) { buka(ev); ev.preventDefault(); } });
+
 let tunda;
 new MutationObserver(() => { clearTimeout(tunda); tunda = setTimeout(() => siapkan(document), 150); }).observe(document.body, { childList: true, subtree: true });
 siapkan(document);

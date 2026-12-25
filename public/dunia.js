@@ -16,6 +16,8 @@ const ikonSumber = (r, u = r.sumber_url) => { const t = `${new URL(u).hostname.r
 const K = (k, v, x = {}) => ({ k, label: tt("dn.k." + k), v, ...x });
 const kNama = () => K("nama", (r) => r.nama, { f: namaSel });
 const kNegara = () => K("negara", (r) => (r.negara_iso2 ? negara(r.negara_iso2) : null));
+const padananSel = (r) => (r.padanan?.n ? `${r.padanan.contoh.map((o) => `<a href="/o/${encodeURIComponent(o.id)}">${esc(o.nama)}</a>`).join(", ")}${r.padanan.n > r.padanan.contoh.length ? ` +${esc(num(r.padanan.n - r.padanan.contoh.length))}` : ""} <span class="jm-pil jm-pil-warn">EST</span>` : r.padanan?.luas ? `<span class="jm-bantu">${esc(tt("dn.padanan_luas"))}</span>` : kosong());
+const kPadanan = () => K("padanan", (r) => r.padanan?.n || null, { f: padananSel });
 const kSumber = () => K("sumber", (r) => r.sumber_url, { f: (r) => ikonSumber(r), tengah: true });
 
 const SET = {
@@ -24,7 +26,7 @@ const SET = {
     kolom: [kNama(), kNegara(), K("segmen", (r) => tt("dn.seg." + r.segmen)), K("ukuran", (r) => tt("dn.uk." + r.ukuran)),
       K("nilai", (r) => r.nilai, { num: true, f: (r) => (r.nilai == null ? kosong() : r.satuan === "peringkat" ? esc(num(r.nilai)) : `${esc(num(r.nilai, String(r.nilai).split(".")[1]?.length || 0))} ${esc(satuan(r.satuan))}`) }),
       K("tahun", (r) => r.tahun, { tengah: true }),
-      K("peringkat", (r) => r.peringkat?.ke ?? null, { tengah: true, f: (r) => (r.peringkat ? `${r.peringkat.ke}/${r.peringkat.dari}` : "-") }), kSumber()],
+      K("peringkat", (r) => r.peringkat?.ke ?? null, { tengah: true, f: (r) => (r.peringkat ? `${r.peringkat.ke}/${r.peringkat.dari}` : "-") }), kPadanan(), kSumber()],
   }),
   startup: () => ({
     saring: [["negara_iso2", "dn.semua.negara", null, "peta"], ["bidang", "dn.semua.bidang", "dn.bidang.", "analisis"]],
@@ -35,7 +37,7 @@ const SET = {
   organisasi: () => ({
     saring: [["lingkup", "dn.semua.lingkup", "dn.lingkup.", "peta"], ["negara_iso2", "dn.semua.negara", null, "peta"], ["jenis", "dn.semua.jenis", "dn.jenis.", "jenis"], ["teknologi", "dn.semua.teknologi", "dn.tek.", "tek-listrik"]],
     kolom: [kNama(), kNegara(), K("lingkup", (r) => tt("dn.lingkup." + r.lingkup)), K("jenis", (r) => tt("dn.jenis." + r.jenis)),
-      K("teknologi", (r) => r.teknologi.map((x) => tt("dn.tek." + x)).join(", ")), K("berdiri", (r) => r.tahun_berdiri, { tengah: true }),
+      K("teknologi", (r) => r.teknologi.map((x) => tt("dn.tek." + x)).join(", ")), K("berdiri", (r) => r.tahun_berdiri, { tengah: true, f: (r) => (r.berdiri_sumber_url ? `<a href="${esc(r.berdiri_sumber_url)}" target="_blank" rel="noopener noreferrer">${esc(r.tahun_berdiri)}</a>` : esc(r.tahun_berdiri)) }),
       K("anggota", (r) => r.anggota?.n ?? null, { num: true, f: (r) => (r.anggota ? `${esc(num(r.anggota.n))} ${esc(satuan(r.anggota.satuan))}` : "-") }),
       K("indonesia", (r) => (r.indonesia_anggota ? tt("dn.ya") : null), { tengah: true, f: (r) => (r.indonesia_anggota ? `${esc(tt("dn.ya"))} ${ikonSumber(r, r.bukti_indonesia_url)}` : "-") }), kSumber()],
   }),
@@ -137,7 +139,11 @@ export async function profilDunia(el, id, tambah = false) {
     if (!tambah) document.title = cocok[0][1].nama;
     wadah.innerHTML = cocok.map(([j, r], i) => {
       const kolom = SET[j]().kolom.filter((c) => c.k !== "nama");
-      const isi = j === "perusahaan" ? [...kolom, K("jejak", () => null)] : kolom;
+      const tautSumber = (teks, u) => `${esc(teks)} ${ikonSumber(r, u)}`;
+      const isi = j === "perusahaan" ? [...kolom,
+        K("pemilik", () => (r.pemilik ? L(r.pemilik) : null), { f: () => tautSumber(L(r.pemilik), r.pemilik.sumber_url) }),
+        K("operasi", () => r.negara_operasi?.n ?? null, { f: () => tautSumber([tt(r.negara_operasi.lebih ? "dn.operasi_lebih" : "dn.operasi_n", { n: num(r.negara_operasi.n) }), r.negara_operasi.dasar && tt("dn.operasi_" + r.negara_operasi.dasar)].filter(Boolean).join(", "), r.negara_operasi.sumber_url) }),
+        K("jejak", () => null)] : kolom;
       return seksi({ id: `dunia-${j}-${i}`, ik: "analisis", topik: tt("dn.tab." + j), judul: r.nama, turunan: false, sub: tt("dn.periksa", { t: tgl(r.tanggal_periksa) }),
         isi: `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak"><tbody>${isi.map((c) => `<tr><th scope="row">${esc(c.label)}</th><td>${selHtml(c, r)}</td></tr>`).join("")}</tbody></table></div>` });
     }).join("") + `<p class="inf-cat">${situsHtml(cocok[0][1])}<a href="/banding?tab=asean#dunia">${esc(tt("dn.topik"))}</a>, <a href="/kalender#dunia">${esc(tt("dn.f.topik"))}</a>, <a href="/direktori?tampil=dunia">${esc(tt("dn.direktori"))}</a></p>`;
