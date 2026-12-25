@@ -210,12 +210,7 @@
   "scripts/pipa/penerapan.mjs": "dibangun dari data/penerapan yang disusun dan diperiksa tangan (E-47); dijalankan saat bahannya berubah",
   "scripts/pipa/seed_konsultasi.mjs": "benih konsultasi sekali jalan; kini dikurasi di D1",
   "scripts/pipa/statistik_esdm_2025.mjs": "statistik edisi 2025 sekali; edisi baru lewat resmi_heesi.py (S04)",
-  "scripts/pipa/topik_efisiensi.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
-  "scripts/pipa/topik_energi_laut.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/pipa/topik_karbon_dalam.mjs": "naskah topik ditulis tangan (header skrip)",
-  "scripts/pipa/topik_nuklir.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
-  "scripts/pipa/topik_pembiayaan_hijau.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
-  "scripts/pipa/topik_transisi_berkeadilan.mjs": "naskah topik ditulis tangan; hasil sudah di public/data",
   "scripts/pipa/unggah_direktori.mjs": "digantikan unggah_potret.mjs yang dijalankan koordinator",
   "scripts/pipa/wawasan.mjs": "data/uruguay, data/laut, dan spirulina hasil riset yang sudah diperiksa menjadi public/data; dijalankan saat bahannya berubah"
  }
