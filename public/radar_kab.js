@@ -1,4 +1,4 @@
-/* Tab Radar kabupaten: peta TITIK kabupaten/kota di atas garis provinsi (geometri kabupaten belum ada di repo), panel geser, tabel 514 kabupaten/kota berurut.
+/* Tab Radar kabupaten: peta kabupaten/kota (geo/kabupaten_jalur.json; kota yang terlalu kecil digambar titik) dengan garis provinsi, panel geser, tabel 514 kabupaten/kota berurut.
    Skor dihitung scripts/pipa/radar_kabupaten.mjs lewat radar_rumus.js; layar menghitung ulang per teknologi dari norma yang sama. HIPOTESIS terbuka.
    INP: segmen teknologi seketika (aria-pressed); peta, tabel menyusul lewat nanti(). */
 import { muatTeks, tt } from "/info_kerangka.js";
@@ -8,7 +8,7 @@ import { exHtml, sumberHtml, pilihHtml, cariHtml } from "/inti/komponen.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
 import { ikonTek } from "/inti/ikon_tek.js";
-import { BATAS_ID, geoProvinsi, jalurPerProvinsi } from "/inti/peta_indonesia.js";
+import { BATAS_ID } from "/inti/peta_indonesia.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { batang } from "/grafik.js";
 import { TEK, BOBOT_SEMUA, BOBOT_TEK, skorTek, komponen, skor as hitungSkor, tingkatSkor, gabungTitik, buktiKomponen } from "/radar_rumus.js";
@@ -73,27 +73,29 @@ function judul() {
 
 /* ---------- peta provinsi (SVG, offline) ---------- */
 function peta() {
-  const W = 1000, H = 379, jalur = jalurPerProvinsi(GEO, W, H);
-  $("rdKanvas").innerHTML = `<svg class="rd2-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("rd2.peta.label"))}" focusable="false">${jalur.map((j) => {
-    const a = AGR.get(String(j.kode));
-    return `<path d="${j.d}" class="rd2-prov rd2-fx${S.prov === String(j.kode) ? " rd2-on" : ""}" data-kode="${esc(j.kode)}" tabindex="0" role="button" aria-label="${esc((P(String(j.kode))?.nama || "") + (a ? ": " + N(a.rata, 1) : ""))}"/>`;
-  }).join("")}${titik(W, H)}</svg>`;
+  const { w: W, h: H } = GEO, nilai = new Map(D.baris.map((b) => [b.kode, skorBaris(b)])), kecil = new Set(GEO.kecil);
+  const kabHtml = () => Object.entries(GEO.jalur).filter(([k]) => !kecil.has(k)).map(([k, d]) => { const v = nilai.get(k) ?? null; return `<path d="${esc(d)}" class="rd2-kab rd2-f${esc(v === null ? "x" : kelas(v))}" data-kab="${esc(k)}"/>`; }).join("");
+  $("rdKanvas").innerHTML = `<svg class="rd2-svg" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t("rd2.peta.label"))}" focusable="false">${kabHtml()}${Object.entries(GEO.provinsi).map(([kode, d]) => {
+    const a = AGR.get(kode);
+    return `<path d="${esc(d)}" class="rd2-prov${S.prov === kode ? " rd2-on" : ""}" data-kode="${esc(kode)}" tabindex="0" role="button" aria-label="${esc((P(kode)?.nama || "") + (a ? ": " + N(a.rata, 1) : ""))}"/>`;
+  }).join("")}${titik(W, H, kecil)}</svg>`;
 }
-function titik(W, H) {
+function titik(W, H, kecil) {
   const [[x0, y0], [x1, y1]] = BATAS_ID;
-  return D.baris.filter((b) => b.titik).map((b) => {
+  return D.baris.filter((b) => b.titik && kecil.has(b.kode)).map((b) => {
     const v = skorBaris(b);
     const cx = (((b.titik[1] - x0) / (x1 - x0)) * W).toFixed(1), cy = (((y1 - b.titik[0]) / (y1 - y0)) * H).toFixed(1);
-    return `<circle cx="${esc(cx)}" cy="${esc(cy)}" r="3.2" class="rd2-titik rd2-f${esc(v === null ? "x" : kelas(v))}" data-kab="${esc(b.kode)}"><title>${esc(b.nama + (v === null ? "" : ": " + N(v, 1)))}</title></circle>`;
+    return `<circle cx="${esc(cx)}" cy="${esc(cy)}" r="3.2" class="rd2-titik rd2-f${esc(v === null ? "x" : kelas(v))}" data-kab="${esc(b.kode)}"/>`;
   }).join("");
 }
 function legenda() {
   const nama = ["jm-pel-k0", "jm-pel-k1", "jm-pel-k2", "jm-pel-k3", "jm-pel-k4"];
   $("rdLegenda").innerHTML = `<ul class="jm-pel-kuantil">${BATAS.length ? nama.map((k, i) => `<li><i class="${k}" aria-hidden="true"></i><span>${esc(t("pel.rentang", { a: N(BATAS[i], 1), b: N(BATAS[i + 1], 1) }))}</span></li>`).join("") : ""}<li><i class="jm-pel-nd" aria-hidden="true"></i><span>${esc(t("rd2.legenda.tanpa"))}</span>${sumberHtml(esc(t("rd2.legenda.cara")), t("pel.legenda.info"))}</li></ul>`;
 }
-function tip(kode, e) {
-  const a = AGR.get(kode), el = $("rdTip"), p = P(kode); if (!p) return;
-  el.innerHTML = `<header>${lambang(kode, 36)}<div><strong>${esc(p.nama)}</strong><small>${esc(t("rd2.tip.n", { n: a ? a.n : 0 }))}</small></div></header><p><span>${esc(t("rd2.tip.rata"))}</span><b>${esc(a ? N(a.rata, 1) : "-")}</b></p><small class="jm-pel-ajak">${esc(t("pel.tip.klik"))}</small>`;
+function tip(kab, e) {
+  const b = D.baris.find((x) => x.kode === kab), el = $("rdTip"); if (!b) return;
+  const kode = b.prov, a = AGR.get(kode), p = P(kode), v = skorBaris(b);
+  el.innerHTML = `<header>${lambang(kode, 36)}<div><strong>${esc(b.nama)}</strong><small>${esc(p.nama)}</small></div></header><p><span>${esc(t("rd2.legenda"))}</span><b>${esc(v === null ? "-" : N(v, 1))}</b></p><p><span>${esc(t("rd2.tip.rata"))}</span><b>${esc(a ? N(a.rata, 1) : "-")}</b></p><small class="jm-pel-ajak">${esc(t("pel.tip.klik"))}</small>`;
   el.hidden = false;
   const r = $("rdKanvas").getBoundingClientRect();
   el.style.left = Math.max(8, Math.min(r.width - el.offsetWidth - 8, e.clientX - r.left + 16)) + "px";
@@ -216,7 +218,7 @@ function pasang() {
     const pg = e.target.closest("#exRdTabel .jm-pag [data-hal]");
     if (pg && !pg.disabled) { S.hal = +pg.dataset.hal; sorotHalaman(pg, S.hal); nanti(tabel); }
   });
-  isi.addEventListener("pointermove", (e) => { const pv = e.target.closest?.("path[data-kode]"); if (pv) tip(pv.dataset.kode, e); else $("rdTip").hidden = true; });
+  isi.addEventListener("pointermove", (e) => { const kb = e.target.closest?.("[data-kab]"); if (kb && $("rdKanvas").contains(kb)) tip(kb.dataset.kab, e); else $("rdTip").hidden = true; });
   isi.addEventListener("pointerleave", () => { $("rdTip").hidden = true; });
   isi.addEventListener("keydown", (e) => { const pv = e.target.closest?.("path[data-kode]"); if (pv && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pilihProv(pv.dataset.kode); } });
   isi.addEventListener("change", (e) => {
@@ -235,9 +237,10 @@ function pasang() {
   document.addEventListener("jm:bahasa", () => nanti(() => { semua(); }));
 }
 export async function mulai(data) {
-  const [, T] = await Promise.all([muatTeks("wilayah"), fetch("/data/radar_titik.json").then((r) => (r.ok ? r.json() : null)).catch(() => null)]);
+  const ambil = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const [, T, G] = await Promise.all([muatTeks("wilayah"), ambil("/data/radar_titik.json"), ambil("/geo/kabupaten_jalur.json")]);
   isi = $("rdKabIsi"); D = T ? gabungTitik(data, T) : data;
-  GEO = await geoProvinsi();
+  GEO = G;
   if (!GEO || !T) { isi.innerHTML = galatHtml("layanan"); return; }
   if (!terpasang) { terpasang = true; pasang(); }
   semua();

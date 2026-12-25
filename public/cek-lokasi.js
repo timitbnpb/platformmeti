@@ -1,5 +1,5 @@
 /* /cek-lokasi: penyaring lokasi per titik. Klik peta atau isi koordinat; semua dihitung di peramban dari berkas statis
-   (geo/provinsi, geo/gardu, geo/transmisi, data/geo/*.geojson, img/risiko/bahaya_multi.png, potensi_atlas, lokasi_hijau, radar_kabupaten, proyek).
+   (geo/provinsi, geo/kab, geo/gardu, geo/transmisi, data/geo/*.geojson, img/risiko/bahaya_multi.png, potensi_atlas, lokasi_hijau, radar_kabupaten, proyek).
    Geometri: inti/geo_titik.js; skor: cek_lokasi_hitung.js (Hipotesis, rumus di /metode#cek-lokasi).
    INP: peta, kolom, dan penanda berubah seketika; hitung berat (titik-dalam-poligon, jarak ke 2.700 saluran) menyusul lewat nanti(). */
 import { muatTeks, tt } from "/info_kerangka.js";
@@ -62,6 +62,11 @@ const muatBahaya = () => muat("bahaya", () => new Promise((ok, gagal) => {
 /* ---------- hitung per aspek (murni terhadap data yang dimuat) ---------- */
 function provinsiDi(p) {
   return PROV.features.find((x) => dalamGeometri(p.lng, p.lat, x.geometry))?.properties.kode ?? null;
+}
+/* kabupaten dari batas BPS 2020 yang disederhanakan (geo/kab/<provinsi>.json); di tepi pantai atau perbatasan bisa kosong, pengguna memilih sendiri */
+async function kabupatenDi(p, kode) {
+  const g = await muat("kab:" + kode, () => ambil(`/geo/kab/${kode}.json`));
+  return g?.kab.find((k) => dalamGeometri(p.lng, p.lat, { type: "MultiPolygon", coordinates: k.poli }))?.kode ?? "";
 }
 async function jaringanDi(p) {
   const [g, s] = await Promise.all([muatGardu(), muatSaluran()]);
@@ -167,7 +172,7 @@ const PIL_BAHAYA = { rendah: "jm-pil-ok", sedang: "jm-pil-info", tinggi: "jm-pil
 
 function kartuWilayah(kode) {
   const kab = KABUPATEN.filter((k) => k.prov === kode);
-  const sel = pilihHtml({ id: "clKab", ikon: "wilayah", label: t("cl.kab.pilih"), opsi: [["", t("cl.kab.tanpa"), "wilayah"], ...kab.map((k) => [k.kode, k.nama, "wilayah"])] });
+  const sel = pilihHtml({ id: "clKab", ikon: "wilayah", nilai: S.kab, label: t("cl.kab.pilih"), opsi: [["", t("cl.kab.tanpa"), "wilayah"], ...kab.map((k) => [k.kode, k.nama, "wilayah"])] });
   return kartu("wilayah", "wilayah", t("cl.kom.wilayah"),
     `<div class="cl-wil">${lambang(kode, 40)}<div><strong>${esc(NAMA_PROV.get(kode))}</strong><small>${esc(t("cl.kode_bps", { kode }))}</small></div></div>
      <div class="cl-kab"><p class="cl-fl">${esc(t("cl.kab.pilih"))}</p>${sel}<div id="clKabHasil" class="cl-kab-hasil"></div></div>`,
@@ -273,8 +278,9 @@ async function hitung(jalan) {
   if (jalan !== S.jalan) return;
   if (!kode) { el.innerHTML = `<div class="cl-kosong">${ikon("peringatan", 28)}<p>${esc(t("cl.luar"))}</p></div>`; return; }
   el.innerHTML = [ex({ id: "clHasilDetail", ikon: "lokasi", topik: t("cl.ey.hasil"), judulHtml: hlHtml("cl.t.hasil", `${N(p.lat, 4)}, ${N(p.lng, 4)}`) + " " + est(), subHtml: esc(t("cl.s.hasil", { prov: NAMA_PROV.get(kode) })), isiHtml: `<div class="cl-grid" id="clGrid">${hantuHtml(3)}</div>` })].join("");
-  const [j, l, b, pj, ak] = await Promise.all([jaringanDi(p), lahanDi(p), bahayaDi(p), proyekDi(p), atlasKab()]);
+  const [j, l, b, pj, ak, kb] = await Promise.all([jaringanDi(p), lahanDi(p), bahayaDi(p), proyekDi(p), atlasKab(), kabupatenDi(p, kode)]);
   if (jalan !== S.jalan) return;
+  S.kab = kb;
   const lp = LH_PROV.get(kode), atlas = atlasTerdekat(ak, p, kode);
   const r = skorLokasi({ pvout: atlas?.pvout_kwh_per_kwp_tahun ?? null, jaringanKm: j.tercakup ? j.km : null, lahan: l.galat ? null : l.kelas, bahaya: b.galat ? null : b.indeks, bpp: lp?.bpp?.rp_kwh ?? null, bppSemua: BPP_SEMUA });
   $("clGrid").innerHTML = [kartuWilayah(kode), kartuSumber(kode, atlas), kartuJaringan(j), kartuLahan(l), kartuBahaya(b), kartuBpp(kode), kartuProyek(pj)].join("");
@@ -282,6 +288,7 @@ async function hitung(jalan) {
   $("clInter").addEventListener("input", hitungInter);
   pasangPilih();
   $("clKab")?.addEventListener("change", () => { S.kab = $("clKab").value; kabHasil(); });
+  kabHasil();
 }
 function kabHasil() {
   const el = $("clKabHasil"), k = KABUPATEN.find((x) => x.kode === S.kab);

@@ -2,7 +2,7 @@
 // public/data/radar_kabupaten.json: skor peluang investasi EBT per kabupaten/kota (514), HIPOTESIS terbuka.
 //   node scripts/pipa/radar_kabupaten.mjs ambil   (jaringan; daftar kab/kota Kemendagri) -> data/radar/kabkota.csv
 //   node scripts/pipa/radar_kabupaten.mjs bangun  (offline) -> public/data/radar_kabupaten.json + radar_titik.json
-// Jujur soal data: geometri kabupaten TIDAK ada di repo (hanya titik pusat dari atlas); komponen celah potensi, BPP, harga patokan, dan akses desa
+// Jujur soal data: batas kabupaten hanya untuk gambar peta (batas_kabupaten.mjs), nilai atlas tetap dibaca di titik pusat; komponen celah potensi, BPP, harga patokan, dan akses desa
 // berskala PROVINSI (diwarisi); hanya pipeline proyek, dokumen AMDAL, dan Perda yang berskala kabupaten (paket_pemda.json) dan hanya bila namanya cocok.
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -107,11 +107,12 @@ export function bangun() {
       { id: 'atlas', judul: 'Global Solar Atlas 2.0 (PVOUT), satu titik per provinsi', url: 'https://globalsolaratlas.info/', tanggal: '2026-11-08' },
       { id: 'atlas-kab', judul: 'Global Solar Atlas 2.0 (PVOUT), satu titik pusat per kabupaten/kota', url: 'https://globalsolaratlas.info/', tanggal: '2026-11-08' },
       { id: 'angin-kab', judul: 'Global Wind Atlas (kecepatan angin 100 m), jendela sekitar 1,4 km di titik pusat kabupaten/kota', url: 'https://globalwindatlas.info/', tanggal: '2026-11-08' },
+      { id: 'batas', judul: 'Batas kabupaten/kota: geoBoundaries gbOpen (BPS dan OCHA, 2020), disederhanakan', url: 'https://www.geoboundaries.org/api/current/gbOpen/IDN/ADM2/', lisensi: 'CC BY 3.0 IGO', tanggal: '2026-12-25' },
       { id: 'akses', judul: 'Statistik Ketenagalistrikan 2024 (desa non-PLN dan belum berlistrik) dan IDM Kemendes', url: '/data/desa_akses.json', tanggal: '2026-11-08' },
       { id: 'paket', judul: 'paket pemda METI: MW proyek, dokumen AMDAL, dan Perda yang menyebut kabupaten/kota (hasil pembacaan teks, dicocokkan lewat nama)', url: '/data/paket_pemda.json', tanggal: '2026-11-07' },
     ],
     celah: [
-      'Batas wilayah kabupaten belum tersedia: peta menampilkan satu titik pusat per kabupaten/kota, bukan luas wilayahnya.',
+      'Batas kabupaten dan kota pada peta memakai batas BPS tahun 2020 yang disederhanakan untuk layar, bukan batas hukum. Kota yang terlalu kecil digambar sebagai titik.',
       'Jaringan dan gardu per kabupaten tidak masuk skor. Angin dan PVOUT dibaca di titik pusat, bukan rata-rata luas, jadi lokasi berangin di pegunungan atau pantai bisa terlewat.',
       'Celah potensi, BPP, harga patokan, dan akses desa bernilai sama untuk semua kabupaten dalam satu provinsi (diwarisi). PVOUT dan angin (hanya untuk skor bayu) dihitung per titik pusat kabupaten/kota; pasar, AMDAL, dan Perda hanya untuk kabupaten yang namanya cocok di paket pemda METI.',
       'Potensi RUEN bertahun 2015; BPP terbaru yang ada di berkas adalah BPP 2020.',

@@ -175,6 +175,7 @@
   "scripts/panen/statistik_resmi.py": "kurasi angka Statistik PLN/ESDM/BPS dari PDF dan HTML hasil unduh manual di luar repo (pdftotext, OCR); manual untuk kembaran jaringan, keluaran data/kembaran/statistik.json",
   "scripts/panen/tarif_kurasi.py": "kurasi tarif tenaga listrik PLN per golongan Triwulan IV 2026 dari dokumen pindai PLN (dibaca dari gambar, di luar repo) ke data/kembaran/tarif.json; manual untuk kembaran jaringan",
   "scripts/pipa/alat_gambar.mjs": "membuat gambar diam /alat-3d lewat Chrome lokal, dijalankan tangan saat model berubah",
+  "scripts/pipa/batas_kabupaten.mjs": "batas kabupaten dari geoBoundaries (berkas unduhan di luar repo sebagai argumen); diulang hanya bila batasnya terbit ulang",
   "scripts/pipa/beranda_peta.mjs": "sekali bangun jalur peta dari geo/provinsi.json; diulang hanya bila geometri berubah",
   "scripts/pipa/buang_antara.mjs": "pembersihan sekali sumber Antara (K21); tidak dijalankan ulang",
   "scripts/pipa/emisi_provinsi.mjs": "sumber tidak terjangkau dan Climate Watch /api/ dilarang robots.txt (header skrip)",
