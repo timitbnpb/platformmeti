@@ -1,0 +1,5879 @@
+{
+ "diperiksa": "2026-12-25",
+ "catatan": [
+  "sumber berupa kunci ke daftar sumber.",
+  "lama null berarti belum ada data bersumber; kisaran hipotesis tetap ada di topik bab 43 (medan bab43 = indeks tahap, mulai 0).",
+  "bukti analisis: penilaian penyusun dari fakta pada sumber yang ditautkan.",
+  "Angka katalog ESDM adalah kolom 2023.",
+  "contoh.bab40 merujuk id butir bab 40 topik yang sama.",
+  "karakter.umur pada hidrogen memakai jam operasi tumpukan sel, bukan tahun."
+ ],
+ "sumber": {
+  "tdc": {
+   "nama": "Technology Data for the Indonesian Power Sector 2024 (ESDM, Danish Energy Agency, Ea)",
+   "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf"
+  },
+  "gh": {
+   "nama": "ESMAP, Geothermal Handbook (TR 002/12, 2012)",
+   "url": "https://openknowledge.worldbank.org/entities/publication/6d199ead-3d36-5ad9-a027-5d863a2f5898"
+  },
+  "wells": {
+   "nama": "IFC, Success of Geothermal Wells: A Global Study (2013)",
+   "url": "https://documents1.worldbank.org/curated/en/305681468168834775/pdf/782300WP0Succe00Box0377330B0PUBLIC0.pdf"
+  },
+  "gea": {
+   "nama": "Geothermal Energy Association, Firm and Flexible Power Services (2015)",
+   "url": "https://geothermal.org/sites/default/files/2021-02/Firm_and_Flexible_Power_Services_from_Geothermal.pdf"
+  },
+  "hy": {
+   "nama": "IFC, Hydroelectric Power: A Guide for Developers and Investors (2015)",
+   "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf"
+  },
+  "pv": {
+   "nama": "IFC, Utility-Scale Solar Photovoltaic Power Plants (2015)",
+   "url": "https://documents1.worldbank.org/curated/en/690161467992462412/pdf/99396-WP-Box393199B-PUBLIC-IFC-Solar-Report-Web-08-05.pdf"
+  },
+  "wra": {
+   "nama": "ADB Asia Clean Energy Forum, Wind Resource Assessment (presentasi, 2017)",
+   "url": "https://asiacleanenergyforum.adb.org/wp-content/uploads/2017/06/8_Wind-Resource-Assessment-A-Key-Step-in-Wind-Projects.pdf"
+  },
+  "iaea": {
+   "nama": "IAEA, Milestones in the Development of a National Infrastructure for Nuclear Power, NG-G-3.1 Rev.2 (2024)",
+   "url": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB2073_web.pdf"
+  },
+  "ocean": {
+   "nama": "IRENA, Innovation Outlook: Ocean Energy Technologies (2020)",
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/IRENA_Innovation_Outlook_Ocean_Energy_2020.pdf"
+  },
+  "h2": {
+   "nama": "IRENA, Green Hydrogen Cost Reduction (2020)",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2020/Dec/IRENA_Green_hydrogen_cost_2020.pdf"
+  },
+  "msw": {
+   "nama": "World Bank, Municipal Solid Waste Incineration: Technical Guidance Report (1999)",
+   "url": "https://www.eawag.ch/fileadmin/Domain1/Abteilungen/sandec/E-Learning/Moocs/Solid_Waste/W1/MSW_Incineration_Technical_Guidance_Report_1999.pdf"
+  }
+ },
+ "istilah": [
+  {
+   "istilah": {
+    "id": "Pra-studi kelayakan",
+    "en": "Pre-feasibility study"
+   },
+   "arti": {
+    "id": "Membandingkan beberapa opsi teknis, memberi taksiran kasar biaya dan manfaat, memetakan izin dan pasar. Hasilnya memutuskan apakah layak membayar studi penuh.",
+    "en": "Compares technical options, gives rough costs and benefits, maps permits and market. It decides whether a full study is worth paying for."
+   },
+   "sumber": [
+    "pv",
+    "hy"
+   ]
+  },
+  {
+   "istilah": {
+    "id": "Studi kelayakan",
+    "en": "Feasibility study"
+   },
+   "arti": {
+    "id": "Menilai satu opsi terpilih secara teknis dan keuangan dengan rancangan awal dan taksiran investasi yang cukup teliti untuk mencari dana.",
+    "en": "Evaluates the preferred option technically and financially, with a preliminary design and an investment estimate good enough to raise finance."
+   },
+   "sumber": [
+    "pv",
+    "hy"
+   ]
+  },
+  {
+   "istilah": {
+    "id": "Rancangan rinci (FEED dan DED)",
+    "en": "Detailed design (FEED and DED)"
+   },
+   "arti": {
+    "id": "Rancangan rinci (DED) memuat spesifikasi, jumlah, dan bahan tiap komponen untuk dibangun, lazimnya setelah kontrak EPC. FEED adalah rancangan dasar di antara studi kelayakan dan DED untuk mengunci ruang lingkup dan harga kontrak; penjelasan FEED ini pemahaman umum, bukan kutipan sumber.",
+    "en": "Detailed design (DED) sets specifications, quantities and materials of every component to be built, usually after the EPC contract. FEED is the basic design between feasibility and DED that fixes scope and contract price; this FEED note is general understanding, not a source quotation."
+   },
+   "sumber": [
+    "hy"
+   ]
+  }
+ ],
+ "energi": {
+  "surya": {
+   "tahap": [
+    {
+     "id": "pra",
+     "nama": {
+      "id": "Pemilihan lokasi dan pra-studi",
+      "en": "Site selection and pre-feasibility"
+     },
+     "kerja": {
+      "id": "Menyaring lokasi (iradiasi, lahan atau atap, jarak ke jaringan), membandingkan opsi teknis, dan memetakan izin.",
+      "en": "Screen sites (irradiation, land or roof, grid distance), compare technical options and map permits."
+     },
+     "hasil": {
+      "id": "Laporan pra-studi kelayakan.",
+      "en": "Pre-feasibility report."
+     },
+     "putus": {
+      "id": "Lanjut bila ada lokasi, titik sambung, dan pembeli yang masuk akal.",
+      "en": "Proceed if there is a plausible site, grid point and buyer."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Lokasi tumpang tindih kawasan hutan atau adat.",
+       "en": "Site overlaps forest or customary land."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Hitungan produksi energi tahunan dari data iradiasi, bayangan, debu, dan penurunan modul.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Annual energy yield from irradiation data, shading, soiling and module degradation."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Data iradiasi pendek membuat produksi meleset.",
+       "en": "Short irradiation records make yield estimates miss."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Dokumen dikembalikan atau warga keberatan.",
+       "en": "Document returned or community objections."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Pengadaan, perjanjian jual beli listrik, dan pendanaan",
+      "en": "Procurement, power purchase agreement and financing"
+     },
+     "kerja": {
+      "id": "Ikut pengadaan PLN, menyepakati tarif dan pembagian risiko, lalu memenuhi syarat cair pinjaman.",
+      "en": "Join PLN procurement, agree the tariff and risk allocation, then meet the loan conditions precedent."
+     },
+     "hasil": {
+      "id": "PJBL bertanda tangan dan penutupan keuangan.",
+      "en": "Signed PPA and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila tarif menutup biaya dan utang; bila tidak, ubah rancangan atau berhenti.",
+      "en": "Proceed if the tariff covers cost and debt; otherwise redesign or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tarif atau klausul risiko tidak dapat dibiayai bank.",
+       "en": "Tariff or risk clauses are not bankable."
+      }
+     ],
+     "izin": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, pengadaan alat, pekerjaan sipil, pemasangan, dan sambungan ke jaringan.",
+      "en": "Detailed design, equipment procurement, civil works, installation and grid connection."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": {
+      "min": 0.5,
+      "max": 1.5,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "PLTS darat skala utilitas; atap 0,1 sampai 0,5 tahun",
+       "en": "Utility-scale ground PV; rooftop 0.1 to 0.5 years"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Modul atau inverter di bawah spesifikasi.",
+       "en": "Modules or inverters below specification."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "peralatan": 85,
+      "pemasangan": 15,
+      "satuan": "persen dari investasi nominal",
+      "cakupan": {
+       "id": "PLTS darat utilitas; atap 80 dan 20",
+       "en": "Utility ground PV; rooftop 80 and 20"
+      },
+      "sumber": "tdc",
+      "bukti": "kajian"
+     }
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Uji komisioning, sertifikat laik operasi, operasi, dan pemeliharaan.",
+      "en": "Commissioning tests, operating worthiness certificate, operation and maintenance."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 25,
+      "max": 30,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Umur teknis modul; inverter sekitar 12,5 tahun",
+       "en": "Module technical life; inverter about 12.5 years"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Produksi turun karena debu, kerusakan inverter, atau tidak ada anggaran pemeliharaan.",
+       "en": "Output falls through soiling, inverter faults or no maintenance budget."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "bergantung_cuaca",
+    "faktor_kapasitas": {
+     "tipikal": 20.4,
+     "min": 17.4,
+     "max": 23.5,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "PLTS darat skala utilitas di Indonesia, 2023; atap 18,4 sampai 22,5",
+      "en": "Utility-scale ground PV in Indonesia, 2023; rooftop 18.4 to 22.5"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Hanya siang hari, puncak sekitar tengah hari; turun cepat saat awan lewat.",
+     "en": "Daytime only, peaking around noon; drops quickly under passing clouds."
+    },
+    "pola_musim": {
+     "id": "Produksi bulanan di Indonesia cukup stabil sepanjang tahun.",
+     "en": "Monthly output in Indonesia is fairly stable across the year."
+    },
+    "naik_turun": null,
+    "bantu_jaringan": {
+     "id": "Bisa diturunkan lewat inverter; katalog ESDM mencatat PV memberi fitur penstabil jaringan.",
+     "en": "Can be curtailed through inverters; the ESDM catalogue notes PV offers grid stabilisation features."
+    },
+    "umur": {
+     "tipikal": 27,
+     "min": 25,
+     "max": 30,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Utilitas dan atap",
+      "en": "Utility and rooftop"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": 0.5,
+     "min": 0.5,
+     "max": 1.5,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Utilitas",
+      "en": "Utility scale"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "Atap rumah sekitar 5 kW; pembangkit darat khas 50 MW.",
+     "en": "Household roof about 5 kW; typical ground plant 50 MW."
+    },
+    "lokasi": {
+     "id": "Lahan sekitar 0,9 hektare per MWp; bisa di atap atau terapung.",
+     "en": "About 0.9 hectare per MWp; can go on roofs or float."
+    },
+    "tanda": {
+     "id": "Murah dan cepat dibangun, tidak menghasilkan listrik pada malam hari.",
+     "en": "Quick to build, produces nothing at night."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "atap",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Modular, bisa dipasang dalam hitungan minggu di dekat beban.",
+      "en": "Modular, can be installed in weeks next to the load."
+     },
+     "batas": {
+      "id": "Terikat kuota dan aturan PLTS atap Permen ESDM 2/2024.",
+      "en": "Bound by quotas and rooftop rules in Ministerial Regulation 2/2024."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Mengurangi solar pada siang hari tanpa pasokan bahan bakar.",
+      "en": "Cuts diesel use in daytime with no fuel supply."
+     },
+     "batas": {
+      "id": "Perlu baterai atau pembangkit lain untuk malam dan awan, serta teknisi setempat.",
+      "en": "Needs batteries or other plants for night and clouds, plus local technicians."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "puncak",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Sejalan dengan beban siang.",
+      "en": "Matches daytime load."
+     },
+     "batas": {
+      "id": "Puncak malam hanya terlayani bila ada penyimpanan.",
+      "en": "An evening peak is only served with storage."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "beban_dasar",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Faktor kapasitas sekitar 20 persen dan nol pada malam hari.",
+      "en": "Capacity factor about 20 percent and zero at night."
+     },
+     "batas": {
+      "id": "Gabungan dengan baterai besar adalah rancangan sistem tersendiri.",
+      "en": "Pairing with large batteries is a separate system design."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "panas_industri",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "PLTS menghasilkan listrik, bukan panas proses.",
+      "en": "PV produces electricity, not process heat."
+     },
+     "batas": {
+      "id": "Panas surya termal tidak tercakup di lembar ini.",
+      "en": "Solar thermal heat is outside this sheet."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Hasil energi di bawah rencana",
+      "en": "Energy yield below plan"
+     },
+     "tahap": "fs",
+     "akibat": {
+      "id": "Arus kas tidak cukup membayar utang.",
+      "en": "Cash flow cannot service debt."
+     },
+     "cara_mengurangi": {
+      "id": "Data iradiasi lebih panjang, asumsi debu dan degradasi yang diperiksa penasihat independen.",
+      "en": "Longer irradiation data and soiling and degradation assumptions checked by an independent adviser."
+     }
+    },
+    {
+     "risiko": {
+      "id": "Modul gagal atau menurun cepat",
+      "en": "Module failure or fast degradation"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Produksi turun; modul sekitar separuh biaya sistem.",
+      "en": "Output falls; modules are about half of system cost."
+     },
+     "cara_mengurangi": {
+      "id": "Uji mutu, garansi kinerja, dan pemeriksaan pabrik.",
+      "en": "Quality testing, performance warranties and factory inspection."
+     },
+     "contoh": {
+      "teks": {
+       "id": "IFC: modul umumnya sekitar 50 persen biaya sistem.",
+       "en": "IFC: modules typically make up about 50 percent of system cost."
+      },
+      "sumber": "pv"
+     }
+    },
+    {
+     "risiko": {
+      "id": "Aset hibah mati setelah serah terima",
+      "en": "Grant-funded assets die after handover"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Desa kembali ke solar.",
+      "en": "Villages go back to diesel."
+     },
+     "cara_mengurangi": {
+      "id": "Tetapkan pengelola, tarif iuran, suku cadang, dan anggaran baterai sebelum dibangun.",
+      "en": "Set operator, user fees, spares and battery budget before building."
+     },
+     "contoh": {
+      "bab40": [
+       "plts-desa-esdm",
+       "kubu"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Perubahan tarif atau tenggat",
+      "en": "Tariff or deadline changes"
+     },
+     "tahap": "kontrak",
+     "akibat": {
+      "id": "Proyek batal atau pendapatan dipotong.",
+      "en": "Projects cancelled or revenue cut."
+     },
+     "cara_mengurangi": {
+      "id": "Kontrak jelas, kuota diumumkan, tanpa perubahan berlaku surut.",
+      "en": "Clear contracts, published quotas, no retroactive changes."
+     },
+     "contoh": {
+      "bab40": [
+       "vn-fit",
+       "es-retro",
+       "lelang-plts-pln"
+      ]
+     }
+    }
+   ]
+  },
+  "bayu": {
+   "tahap": [
+    {
+     "id": "pra",
+     "nama": {
+      "id": "Penyaringan lokasi dan pra-studi",
+      "en": "Site screening and pre-feasibility"
+     },
+     "kerja": {
+      "id": "Memakai peta angin untuk memilih kawasan, memeriksa jalan angkut, jaringan, dan tata ruang.",
+      "en": "Use wind maps to pick areas, check access roads, grid and zoning."
+     },
+     "hasil": {
+      "id": "Daftar lokasi dan rencana pengukuran.",
+      "en": "Site shortlist and measurement plan."
+     },
+     "putus": {
+      "id": "Lanjut ke pengukuran hanya bila angin menurut peta cukup.",
+      "en": "Measure only if mapped wind is adequate."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Peta angin terlalu optimis.",
+       "en": "Wind maps too optimistic."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "ukur",
+     "nama": {
+      "id": "Pengukuran angin di tapak",
+      "en": "On-site wind measurement"
+     },
+     "kerja": {
+      "id": "Memasang tiang ukur atau LiDAR setinggi mendekati poros turbin dan merekam terus-menerus.",
+      "en": "Install a met mast or LiDAR close to hub height and record continuously."
+     },
+     "hasil": {
+      "id": "Data angin, kajian sumber angin, taksiran produksi.",
+      "en": "Wind data, resource assessment, yield estimate."
+     },
+     "putus": {
+      "id": "Lanjut bila data minimal setahun menunjukkan produksi yang layak dibiayai.",
+      "en": "Proceed if at least one year of data shows bankable output."
+     },
+     "lama": {
+      "min": 1,
+      "max": 3,
+      "satuan": "tahun",
+      "bukti": "analisis",
+      "sumber": "wra",
+      "cakupan": {
+       "id": "Minimal satu tahun; batas atas mengikuti praktik menunggu data tambahan (analisis)",
+       "en": "At least one year; upper bound allows extra data (analysis)"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Satu tahun tidak mewakili variasi antartahun.",
+       "en": "One year does not capture year-to-year variation."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Tata letak turbin, kajian angkut bilah, burung, kelelawar, dan bising.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Turbine layout, blade transport, bird, bat and noise studies."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": null,
+     "risiko": [],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Dampak pada burung, kelelawar, dan kebisingan ditolak warga.",
+       "en": "Bird, bat and noise impacts draw objections."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Pengadaan, perjanjian jual beli listrik, dan pendanaan",
+      "en": "Procurement, power purchase agreement and financing"
+     },
+     "kerja": {
+      "id": "Ikut pengadaan PLN, menyepakati tarif dan pembagian risiko, lalu memenuhi syarat cair pinjaman.",
+      "en": "Join PLN procurement, agree the tariff and risk allocation, then meet the loan conditions precedent."
+     },
+     "hasil": {
+      "id": "PJBL bertanda tangan dan penutupan keuangan.",
+      "en": "Signed PPA and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila tarif menutup biaya dan utang; bila tidak, ubah rancangan atau berhenti.",
+      "en": "Proceed if the tariff covers cost and debt; otherwise redesign or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tarif atau klausul risiko tidak dapat dibiayai bank.",
+       "en": "Tariff or risk clauses are not bankable."
+      }
+     ],
+     "izin": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, pengadaan alat, pekerjaan sipil, pemasangan, dan sambungan ke jaringan.",
+      "en": "Detailed design, equipment procurement, civil works, installation and grid connection."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": {
+      "min": 1.5,
+      "max": 1.5,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Darat; lepas pantai 1,5 sampai 4 tahun",
+       "en": "Onshore; offshore 1.5 to 4 years"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Jalan angkut bilah dan saluran transmisi terlambat.",
+       "en": "Blade transport roads and transmission line run late."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "peralatan": 65,
+      "pemasangan": 35,
+      "satuan": "persen dari investasi nominal",
+      "cakupan": {
+       "id": "Darat; lepas pantai 45 dan 55",
+       "en": "Onshore; offshore 45 and 55"
+      },
+      "sumber": "tdc",
+      "bukti": "kajian"
+     }
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Uji komisioning, sertifikat laik operasi, operasi, dan pemeliharaan.",
+      "en": "Commissioning tests, operating worthiness certificate, operation and maintenance."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 25,
+      "max": 35,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Umur teknis",
+       "en": "Technical life"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Kerusakan gearbox atau bilah dan pembatasan produksi oleh operator jaringan.",
+       "en": "Gearbox or blade failures and curtailment by the grid operator."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "bergantung_cuaca",
+    "faktor_kapasitas": {
+     "tipikal": 27,
+     "min": 15,
+     "max": 35,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Darat, lokasi terbaik Indonesia (angin di atas 6 m/s), 2023; angka tipikal 27 sudah termasuk gangguan, rentang 15 sampai 35 angka teoretis; sebagian besar wilayah di bawah 20 persen",
+      "en": "Onshore, best Indonesian sites (wind above 6 m/s), 2023; the typical 27 includes outages, the 15 to 35 range is theoretical; most of the country is below 20 percent"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Mengikuti angin, bisa malam maupun siang, berubah dari jam ke jam.",
+     "en": "Follows the wind, day or night, changing hour to hour."
+    },
+    "pola_musim": {
+     "id": "belum ada data",
+     "en": "no data yet"
+    },
+    "naik_turun": null,
+    "bantu_jaringan": {
+     "id": "Saat angin cukup, turbin bisa menurunkan output, dan menaikkan bila sebelumnya sengaja ditahan; jenis konverter memberi daya reaktif dan respons inersia.",
+     "en": "With enough wind a turbine can regulate down, and up if held back; converter-based types supply reactive power and inertial response."
+    },
+    "umur": {
+     "tipikal": 27,
+     "min": 25,
+     "max": 35,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Darat",
+      "en": "Onshore"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": 1.5,
+     "min": 1.5,
+     "max": 1.5,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Darat, konstruksi saja",
+      "en": "Onshore, construction only"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "Turbin darat 3,5 MW; ladang khas 70 MW.",
+     "en": "3.5 MW onshore turbines; typical farm 70 MW."
+    },
+    "lokasi": {
+     "id": "Koridor berangin; lahan di antara turbin masih bisa dipakai.",
+     "en": "Windy corridors; land between turbines stays usable."
+    },
+    "tanda": {
+     "id": "Tidak bisa dijadwalkan, dan kelayakannya sangat ditentukan lokasi.",
+     "en": "Cannot be scheduled, and viability depends heavily on site."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Melengkapi surya karena bisa berproduksi malam.",
+      "en": "Complements solar by producing at night."
+     },
+     "batas": {
+      "id": "Lembar data ESDM untuk turbin angin yang diperiksa hanya turbin besar; angin pulau harus diukur sendiri dan pemeliharaan butuh teknisi.",
+      "en": "The ESDM wind data sheets checked cover large turbines only; island wind must be measured on site and maintenance needs technicians."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "beban_dasar",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Faktor kapasitas sekitar 27 persen di lokasi terbaik.",
+      "en": "Capacity factor about 27 percent at the best sites."
+     },
+     "batas": {
+      "id": "Gabungan lokasi berjauhan mengurangi, tidak menghilangkan, naik turunnya.",
+      "en": "Spreading sites reduces but does not remove variability."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "ikut_beban",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Hanya bisa mengatur turun, atau naik bila sebelumnya ditahan.",
+      "en": "Can only regulate down, or up if previously held back."
+     },
+     "batas": {
+      "id": "Menahan output berarti energi terbuang.",
+      "en": "Holding output back wastes energy."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "puncak",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Berguna bila angin lokal bertepatan dengan puncak.",
+      "en": "Useful where local wind coincides with the peak."
+     },
+     "batas": {
+      "id": "Harus dibuktikan dari data ukur per jam.",
+      "en": "Must be shown from hourly measurements."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "atap",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Angin di permukiman lemah dan bergolak.",
+      "en": "Wind in built areas is weak and turbulent."
+     },
+     "batas": {
+      "id": "Penilaian umum, belum diuji untuk tapak tertentu.",
+      "en": "General judgement, not tested for specific sites."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Sumber angin lebih rendah dari taksiran",
+      "en": "Wind resource below estimate"
+     },
+     "tahap": "ukur",
+     "akibat": {
+      "id": "Produksi dan pendapatan turun sepanjang umur proyek.",
+      "en": "Output and revenue fall for the whole project life."
+     },
+     "cara_mengurangi": {
+      "id": "Ukur di tapak minimal setahun dan korelasikan dengan data jangka panjang.",
+      "en": "Measure on site for at least a year and correlate with long-term data."
+     },
+     "contoh": {
+      "teks": {
+       "id": "Presentasi di forum ADB: pengukuran sedikitnya satu tahun, sering lebih lama; ladang angin besar 2 sampai 3 tahun.",
+       "en": "ADB forum presentation: at least one year of measurement, often longer; large wind farms 2 to 3 years."
+      },
+      "sumber": "wra"
+     }
+    },
+    {
+     "risiko": {
+      "id": "Jaringan terlambat",
+      "en": "Late transmission"
+     },
+     "tahap": "epc",
+     "akibat": {
+      "id": "Pembangkit selesai tetapi tidak bisa menyalurkan.",
+      "en": "Plant finished but cannot export."
+     },
+     "cara_mengurangi": {
+      "id": "Jadwal dan tanggung jawab transmisi ditulis di kontrak.",
+      "en": "Put transmission schedule and responsibility in the contract."
+     },
+     "contoh": {
+      "bab40": [
+       "turkana-jaringan"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Pembatasan produksi",
+      "en": "Curtailment"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Energi tidak terbayar.",
+      "en": "Energy goes unpaid."
+     },
+     "cara_mengurangi": {
+      "id": "Kajian jaringan, klausul kompensasi, penyimpanan atau transmisi tambahan.",
+      "en": "Grid studies, compensation clauses, storage or new lines."
+     },
+     "contoh": {
+      "bab40": [
+       "vietnam-kurtailmen",
+       "chile-kurtailmen"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Biaya naik sebelum konstruksi",
+      "en": "Cost escalation before construction"
+     },
+     "tahap": "kontrak",
+     "akibat": {
+      "id": "Proyek dibatalkan atau ditunda.",
+      "en": "Projects cancelled or delayed."
+     },
+     "cara_mengurangi": {
+      "id": "Indeksasi tarif dan penguncian harga pemasok.",
+      "en": "Tariff indexation and locked supplier prices."
+     },
+     "contoh": {
+      "bab40": [
+       "hornsea4",
+       "ocean-wind"
+      ]
+     }
+    }
+   ]
+  },
+  "hidro": {
+   "tahap": [
+    {
+     "id": "pra",
+     "nama": {
+      "id": "Identifikasi lokasi",
+      "en": "Site identification"
+     },
+     "kerja": {
+      "id": "Menyaring sungai dari peta dan data debit yang ada, membuat konsep teknis kasar.",
+      "en": "Screen rivers using maps and existing flow data, sketch a rough technical concept."
+     },
+     "hasil": {
+      "id": "Catatan konsep lokasi.",
+      "en": "Site concept note."
+     },
+     "putus": {
+      "id": "Lanjut bila debit dan tinggi jatuh menjanjikan.",
+      "en": "Proceed if flow and head look promising."
+     },
+     "lama": {
+      "min": 1,
+      "max": 12,
+      "satuan": "bulan",
+      "bukti": "kajian",
+      "sumber": "hy",
+      "cakupan": {
+       "id": "PLTA kecil 1 sampai 6 bulan; menengah dan besar 4 sampai 12 bulan",
+       "en": "Small 1 to 6 months; medium and large 4 to 12 months"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Konflik air dengan irigasi atau permukiman tidak terdeteksi.",
+       "en": "Water conflicts with irrigation or settlements go unnoticed."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "hidrologi",
+     "nama": {
+      "id": "Hidrologi, geologi, dan pra-studi kelayakan",
+      "en": "Hydrology, geology and pre-feasibility"
+     },
+     "kerja": {
+      "id": "Menyusun deret debit, menyelidiki batuan, membandingkan tata letak dan besar tampungan.",
+      "en": "Build the flow series, investigate rock, compare layouts and storage size."
+     },
+     "hasil": {
+      "id": "Laporan pra-studi kelayakan.",
+      "en": "Pre-feasibility report."
+     },
+     "putus": {
+      "id": "Lanjut bila debit kering dan geologi masih memberi proyek yang layak; data debit umumnya diminta sekurangnya 15 tahun.",
+      "en": "Proceed if dry-year flow and geology still give a viable project; at least 15 years of flow data are typically required."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Debit kemarau lebih rendah dari deret pendek; sedimen.",
+       "en": "Dry season flow below a short record; sediment."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Penyelidikan geologi rinci, debit banjir rancangan, keamanan bendungan.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Detailed geology, design flood, dam safety."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": {
+      "min": 2,
+      "max": 18,
+      "satuan": "bulan",
+      "bukti": "kajian",
+      "sumber": "hy",
+      "cakupan": {
+       "id": "PLTA kecil 2 sampai 6 bulan; menengah dan besar 9 sampai 18 bulan",
+       "en": "Small 2 to 6 months; medium and large 9 to 18 months"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Geologi terowongan dan pondasi salah diperkirakan.",
+       "en": "Tunnel and foundation geology misjudged."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1,
+     "biaya_porsi": {
+      "min": 1,
+      "max": 5,
+      "satuan": "persen dari total investasi",
+      "cakupan": {
+       "id": "Biaya studi kelayakan: 1 sampai 2 persen PLTA besar, sekitar 5 persen PLTA kecil",
+       "en": "Feasibility study cost: 1 to 2 percent for large, about 5 percent for small hydro"
+      },
+      "sumber": "hy",
+      "bukti": "kajian"
+     }
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Permukiman tergenang, aliran sungai hilir berubah, keberatan warga.",
+       "en": "Resettlement, altered downstream flow, community objections."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Pengadaan, perjanjian jual beli listrik, dan pendanaan",
+      "en": "Procurement, power purchase agreement and financing"
+     },
+     "kerja": {
+      "id": "Ikut pengadaan PLN, menyepakati tarif dan pembagian risiko, lalu memenuhi syarat cair pinjaman.",
+      "en": "Join PLN procurement, agree the tariff and risk allocation, then meet the loan conditions precedent."
+     },
+     "hasil": {
+      "id": "PJBL bertanda tangan dan penutupan keuangan.",
+      "en": "Signed PPA and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila tarif menutup biaya dan utang; bila tidak, ubah rancangan atau berhenti.",
+      "en": "Proceed if the tariff covers cost and debt; otherwise redesign or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tarif atau klausul risiko tidak dapat dibiayai bank.",
+       "en": "Tariff or risk clauses are not bankable."
+      }
+     ],
+     "izin": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Jalan akses, bendung atau bendungan, saluran atau terowongan, rumah pembangkit, turbin, dan transmisi.",
+      "en": "Access roads, weir or dam, waterway or tunnel, powerhouse, turbines and transmission."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": {
+      "min": 0.75,
+      "max": 4,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "hy",
+      "cakupan": {
+       "id": "PLTA kecil 9 sampai 18 bulan; menengah dan besar hingga 4 tahun; rancangan rinci PLTA besar lebih dari setahun",
+       "en": "Small 9 to 18 months; medium and large up to 4 years; detailed design for large plants over a year"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Geologi tak terduga dan banjir saat konstruksi membengkakkan biaya.",
+       "en": "Unexpected geology and floods during construction inflate cost."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "min": 47,
+      "max": 61,
+      "satuan": "persen dari biaya pembangkit",
+      "cakupan": {
+       "id": "Porsi pekerjaan sipil pada separuh tengah sampel PLTA",
+       "en": "Civil works share in the middle half of the hydro sample"
+      },
+      "sumber": "hy",
+      "bukti": "kajian"
+     }
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Pengisian waduk pertama (waduk besar bisa lebih dari dua tahun), uji basah, operasi, dan pemeliharaan.",
+      "en": "First reservoir filling (large reservoirs may take over two years), wet tests, operation and maintenance."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 40,
+      "max": 90,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Umur teknis",
+       "en": "Technical life"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Sedimentasi, tahun kering, dan keamanan bendungan.",
+       "en": "Sedimentation, dry years and dam safety."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "bisa_diatur_bila_ada_waduk",
+    "faktor_kapasitas": {
+     "tipikal": 51,
+     "min": 20,
+     "max": 95,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Indonesia, semua ukuran, termasuk gangguan, 2023",
+      "en": "Indonesia, all sizes, including outages, 2023"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Dengan waduk bisa mengikuti beban; aliran sungai (run-of-river) mengikuti debit.",
+     "en": "With a reservoir it follows load; run-of-river follows the flow."
+    },
+    "pola_musim": {
+     "id": "Turun pada musim kemarau dan tahun kering; waduk meredam sebagian.",
+     "en": "Falls in the dry season and dry years; reservoirs buffer part of it."
+    },
+    "naik_turun": {
+     "tipikal": 30,
+     "min": 10,
+     "max": 86,
+     "satuan": "persen kapasitas per menit",
+     "cakupan": {
+      "id": "PLTA besar; menengah 50 (30 sampai 100); mikro dianggap tidak bisa mengatur",
+      "en": "Large hydro; medium 50 (30 to 100); micro treated as not able to regulate"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "bantu_jaringan": {
+     "id": "Menjaga frekuensi dengan mengubah daya terus-menerus dan mengikuti beban curam.",
+     "en": "Holds frequency by continuous output changes and follows steep load swings."
+    },
+    "umur": {
+     "tipikal": 50,
+     "min": 40,
+     "max": 90,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Sipil bisa lebih lama bila dirawat",
+      "en": "Civil works can last longer if maintained"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": 4,
+     "min": 2,
+     "max": 6,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "PLTA besar; menengah dan kecil sekitar 3 tahun (2 sampai 6), mikro 2 tahun (1,5 sampai 3)",
+      "en": "Large hydro; medium and small about 3 years (2 to 6), micro 2 years (1.5 to 3)"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "Mikro sampai 1 MW; unit besar khas 60 MW, total 200 MW.",
+     "en": "Micro up to 1 MW; typical large unit 60 MW, 200 MW plant."
+    },
+    "lokasi": {
+     "id": "Terikat sungai dengan debit dan tinggi jatuh; sering jauh dari beban.",
+     "en": "Tied to rivers with flow and head; often far from load."
+    },
+    "tanda": {
+     "id": "Berumur panjang dan lentur bila punya waduk, dengan dampak lahan dan sosial yang bisa besar.",
+     "en": "Long-lived and flexible with storage, with potentially large land and social impacts."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "ikut_beban",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "PLTA berwaduk bisa mengubah daya cepat.",
+      "en": "Reservoir hydro changes output fast."
+     },
+     "batas": {
+      "id": "Jadwal irigasi, air minum, dan muka waduk membatasi.",
+      "en": "Irrigation, drinking water and reservoir levels constrain it."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "puncak",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Start cepat dan ramp 30 persen per menit.",
+      "en": "Fast start and 30 percent per minute ramping."
+     },
+     "batas": {
+      "id": "Perlu tampungan; run-of-river tidak bisa menyimpan air untuk puncak.",
+      "en": "Needs storage; run-of-river cannot hold water for the peak."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "beban_dasar",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Bisa bila debit andal sepanjang tahun.",
+      "en": "Possible where flow is reliable all year."
+     },
+     "batas": {
+      "id": "Tahun kering memangkas produksi.",
+      "en": "Dry years cut output."
+     },
+     "sumber": "hy",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Mikrohidro memberi listrik siang malam bila ada sungai tetap.",
+      "en": "Micro hydro runs day and night on a steady stream."
+     },
+     "batas": {
+      "id": "Mati tanpa pengelola dan saat debit habis.",
+      "en": "Fails without an operator and when the stream runs dry."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "cadangan",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Bisa beroperasi tanpa beban minimum dan naik cepat.",
+      "en": "No minimum load and quick ramp."
+     },
+     "batas": {
+      "id": "Cadangan hanya sebanyak air yang tersimpan.",
+      "en": "Reserve is limited by stored water."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Geologi dan konstruksi",
+      "en": "Geology and construction"
+     },
+     "tahap": "epc",
+     "akibat": {
+      "id": "Biaya membengkak dan jadwal mundur.",
+      "en": "Cost overruns and delays."
+     },
+     "cara_mengurangi": {
+      "id": "Pengeboran dan terowongan uji pada studi kelayakan, cadangan biaya, pembagian risiko geologi di kontrak.",
+      "en": "Boreholes and test adits at feasibility, contingency, geological risk allocation in contracts."
+     },
+     "contoh": {
+      "teks": {
+       "id": "IFC: cadangan biaya sering diremehkan.",
+       "en": "IFC: contingencies are often underestimated."
+      },
+      "sumber": "hy"
+     }
+    },
+    {
+     "risiko": {
+      "id": "Debit lebih kecil dari rancangan",
+      "en": "Flow below design"
+     },
+     "tahap": "hidrologi",
+     "akibat": {
+      "id": "Produksi kurang.",
+      "en": "Output shortfall."
+     },
+     "cara_mengurangi": {
+      "id": "Deret debit panjang dan skenario iklim.",
+      "en": "Long flow series and climate scenarios."
+     }
+    },
+    {
+     "risiko": {
+      "id": "Penolakan dan dampak sosial lingkungan",
+      "en": "Social and environmental opposition"
+     },
+     "tahap": "lingkungan",
+     "akibat": {
+      "id": "Proyek tertunda atau berhenti.",
+      "en": "Delay or halt."
+     },
+     "cara_mengurangi": {
+      "id": "Konsultasi sejak pra-studi, aliran lingkungan, kompensasi yang disepakati.",
+      "en": "Consult from pre-feasibility, keep environmental flows, agreed compensation."
+     },
+     "contoh": {
+      "bab40": [
+       "batangtoru",
+       "myitsone",
+       "kayan"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Mikrohidro tidak terawat",
+      "en": "Unmaintained micro hydro"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Desa kehilangan listrik.",
+      "en": "Village loses power."
+     },
+     "cara_mengurangi": {
+      "id": "Lembaga pengelola, iuran, dan pelatihan operator.",
+      "en": "Operating body, fees and operator training."
+     },
+     "contoh": {
+      "bab40": [
+       "pltmhmati"
+      ]
+     }
+    }
+   ]
+  },
+  "panas_bumi": {
+   "tahap": [
+    {
+     "id": "survei",
+     "nama": {
+      "id": "Survei pendahuluan",
+      "en": "Preliminary survey"
+     },
+     "kerja": {
+      "id": "Mengumpulkan data wilayah, pengintaian lapangan, izin awal, dan kajian pasar. Di Indonesia, hak eksplorasi datang lewat lelang wilayah kerja atau penugasan (UU 21/2014).",
+      "en": "Collect regional data, field reconnaissance, first permits and market review. In Indonesia, exploration rights come through a working area tender or an assignment (Law 21/2014)."
+     },
+     "hasil": {
+      "id": "Daftar prospek dan rencana eksplorasi.",
+      "en": "Prospect list and exploration plan."
+     },
+     "putus": {
+      "id": "Lanjut bila ada tanda sistem panas bumi dan jalur izin.",
+      "en": "Proceed if there are signs of a geothermal system and a permit path."
+     },
+     "lama": {
+      "min": 3,
+      "max": 12,
+      "satuan": "bulan",
+      "bukti": "kajian",
+      "sumber": "gh",
+      "cakupan": {
+       "id": "Beberapa bulan sampai satu tahun",
+       "en": "Several months to one year"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Prospek di kawasan konservasi atau ditolak warga.",
+       "en": "Prospect inside conservation land or opposed by residents."
+      }
+     ],
+     "izin": [
+      "uu-21-2014",
+      "pp-7-2017"
+     ],
+     "pihak": [
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      }
+     ],
+     "bab43": 0,
+     "biaya_porsi": {
+      "min": 0.7,
+      "max": 1.8,
+      "satuan": "persen dari total investasi",
+      "cakupan": {
+       "id": "Proyek contoh 50 MW; dihitung dari Tabel 1.6 (perkiraan rendah, tengah, tinggi), dolar 2012",
+       "en": "Illustrative 50 MW project; computed from Table 1.6 (low, medium, high), 2012 dollars"
+      },
+      "sumber": "gh",
+      "bukti": "turunan"
+     }
+    },
+    {
+     "id": "eksplorasi",
+     "nama": {
+      "id": "Eksplorasi geologi, geokimia, geofisika",
+      "en": "Geological, geochemical and geophysical exploration"
+     },
+     "kerja": {
+      "id": "Pemetaan batuan, contoh fluida, survei magnetotelurik, sumur landaian suhu atau lubang ramping.",
+      "en": "Rock mapping, fluid sampling, magnetotelluric surveys, temperature gradient or slim holes."
+     },
+     "hasil": {
+      "id": "Model konseptual reservoir, pra-studi kelayakan, titik bor.",
+      "en": "Conceptual reservoir model, pre-feasibility study, drill targets."
+     },
+     "putus": {
+      "id": "Bor hanya bila data permukaan memberi target yang jelas.",
+      "en": "Drill only if surface data give clear targets."
+     },
+     "lama": {
+      "min": null,
+      "max": 24,
+      "satuan": "bulan",
+      "bukti": "kajian",
+      "sumber": "gh",
+      "cakupan": {
+       "id": "Hingga dua tahun",
+       "en": "Up to two years"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Data permukaan menyesatkan lokasi sumur.",
+       "en": "Surface data mislead well siting."
+      }
+     ],
+     "izin": [
+      "uu-21-2014",
+      "uu-32-2009"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 1,
+     "biaya_porsi": {
+      "min": 1.4,
+      "max": 1.5,
+      "satuan": "persen dari total investasi",
+      "cakupan": {
+       "id": "Proyek contoh 50 MW; dihitung dari Tabel 1.6 (perkiraan rendah, tengah, tinggi), dolar 2012",
+       "en": "Illustrative 50 MW project; computed from Table 1.6 (low, medium, high), 2012 dollars"
+      },
+      "sumber": "gh",
+      "bukti": "turunan"
+     }
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tapak bor di kawasan hutan atau dekat permukiman ditolak.",
+       "en": "Drill pads in forest areas or near homes are refused."
+      }
+     ],
+     "izin": [
+      "uu-21-2014",
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "bor_eksplorasi",
+     "nama": {
+      "id": "Sumur eksplorasi dan uji sumur",
+      "en": "Exploration drilling and well testing"
+     },
+     "kerja": {
+      "id": "Membangun jalan dan tapak bor, mengebor 3 sampai 5 sumur, mengukur aliran, suhu, dan kimia, lalu simulasi reservoir awal.",
+      "en": "Build roads and pads, drill 3 to 5 wells, test flow, temperature and chemistry, run a first reservoir simulation."
+     },
+     "hasil": {
+      "id": "Data uji sumur dan taksiran cadangan.",
+      "en": "Well test data and resource estimate."
+     },
+     "putus": {
+      "id": "Titik putus utama: lanjut bila kapasitas terbukti cukup untuk ukuran pembangkit; bila tidak, kecilkan atau berhenti.",
+      "en": "The main decision gate: proceed if proven capacity supports the plant size; otherwise downsize or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Sumur kering atau cadangan di bawah perkiraan.",
+       "en": "Dry wells or resource below estimate."
+      },
+      {
+       "id": "Pelepasan gas H2S saat uji alir.",
+       "en": "H2S release during flow testing."
+      }
+     ],
+     "izin": [
+      "uu-21-2014",
+      "uu-32-2009"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 1,
+     "biaya_porsi": {
+      "min": 7.7,
+      "max": 11,
+      "satuan": "persen dari total investasi",
+      "cakupan": {
+       "id": "Proyek contoh 50 MW; dihitung dari Tabel 1.6 (perkiraan rendah, tengah, tinggi), dolar 2012",
+       "en": "Illustrative 50 MW project; computed from Table 1.6 (low, medium, high), 2012 dollars"
+      },
+      "sumber": "gh",
+      "bukti": "turunan"
+     }
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Ukuran pembangkit disesuaikan dengan cadangan terbukti; rencana sumur produksi dan injeksi.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Size the plant to the proven resource; plan production and injection wells."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Pembangkit terlalu besar membuat tekanan reservoir turun.",
+       "en": "Oversizing drops reservoir pressure."
+      }
+     ],
+     "izin": [
+      "uu-21-2014"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1,
+     "biaya_porsi": {
+      "min": 3.5,
+      "max": 3.6,
+      "satuan": "persen dari total investasi",
+      "cakupan": {
+       "id": "Proyek contoh 50 MW; dihitung dari Tabel 1.6 (perkiraan rendah, tengah, tinggi), dolar 2012",
+       "en": "Illustrative 50 MW project; computed from Table 1.6 (low, medium, high), 2012 dollars"
+      },
+      "sumber": "gh",
+      "bukti": "turunan"
+     }
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Pengadaan, perjanjian jual beli listrik, dan pendanaan",
+      "en": "Procurement, power purchase agreement and financing"
+     },
+     "kerja": {
+      "id": "Ikut pengadaan PLN, menyepakati tarif dan pembagian risiko, lalu memenuhi syarat cair pinjaman.",
+      "en": "Join PLN procurement, agree the tariff and risk allocation, then meet the loan conditions precedent."
+     },
+     "hasil": {
+      "id": "PJBL bertanda tangan dan penutupan keuangan.",
+      "en": "Signed PPA and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila tarif menutup biaya dan utang; bila tidak, ubah rancangan atau berhenti.",
+      "en": "Proceed if the tariff covers cost and debt; otherwise redesign or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tarif atau klausul risiko tidak dapat dibiayai bank.",
+       "en": "Tariff or risk clauses are not bankable."
+      },
+      {
+       "id": "Risiko sumber daya belum terbukti saat tarif dikunci.",
+       "en": "Resource risk still open when the tariff is fixed."
+      }
+     ],
+     "izin": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "sumur",
+     "nama": {
+      "id": "Sumur produksi dan injeksi, pipa uap",
+      "en": "Production and injection wells, steam gathering"
+     },
+     "kerja": {
+      "id": "Mengebor sumur pengembangan dan injeksi, memasang pipa uap dan air panas. Contoh 50 MW: 13 sumur produksi dan 7 injeksi; satu sumur 2.000 m sekitar 40 sampai 50 hari.",
+      "en": "Drill development and injection wells and lay the gathering system. 50 MW example: 13 production and 7 injection wells; a 2,000 m well takes about 40 to 50 days."
+     },
+     "hasil": {
+      "id": "Lapangan uap siap.",
+      "en": "Steam field ready."
+     },
+     "putus": {
+      "id": "Lanjut mengebor berdasarkan hasil sumur sebelumnya.",
+      "en": "Keep drilling according to earlier well results."
+     },
+     "lama": {
+      "min": null,
+      "max": 30,
+      "satuan": "bulan",
+      "bukti": "kajian",
+      "sumber": "gh",
+      "cakupan": {
+       "id": "Contoh 50 MW dengan satu rig; lebih cepat bila beberapa rig",
+       "en": "50 MW example with one rig; faster with several"
+      }
+     },
+     "risiko": [
+      {
+       "id": "10 sampai 30 persen sumur (rata-rata 20) kering atau terlalu lemah di lapangan yang sudah dikenal.",
+       "en": "10 to 30 percent of wells (20 on average) are dry or too weak even in known fields."
+      }
+     ],
+     "izin": [
+      "uu-21-2014",
+      "uu-32-2009"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "min": 38.7,
+      "max": 44.5,
+      "satuan": "persen dari total investasi",
+      "cakupan": {
+       "id": "Proyek contoh 50 MW, Tabel 1.6 (rendah, tengah, tinggi), dolar 2012; sumur produksi, pipa uap, gardu, dan sambungan",
+       "en": "Illustrative 50 MW project, Table 1.6 (low, medium, high), 2012 dollars; production drilling, steam gathering, substation and grid link"
+      },
+      "sumber": "gh",
+      "bukti": "turunan"
+     }
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, pengadaan alat, pekerjaan sipil, pemasangan, dan sambungan ke jaringan.",
+      "en": "Detailed design, equipment procurement, civil works, installation and grid connection."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": {
+      "min": 1.5,
+      "max": 3,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Pembangkit siklus uap saja",
+       "en": "Steam cycle plant only"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Pembangkit selesai sebelum uap cukup, atau sebaliknya.",
+       "en": "Plant ready before the steam is, or the reverse."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "min": 34.7,
+      "max": 45.8,
+      "satuan": "persen dari total investasi",
+      "cakupan": {
+       "id": "Proyek contoh 50 MW, Tabel 1.6 (rendah, tengah, tinggi), dolar 2012; pembangkit, pendingin, prasarana",
+       "en": "Illustrative 50 MW project, Table 1.6 (low, medium, high), 2012 dollars; power plant, cooling, infrastructure"
+      },
+      "sumber": "gh",
+      "bukti": "turunan"
+     }
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Uji komisioning, sertifikat laik operasi, operasi, dan pemeliharaan.",
+      "en": "Commissioning tests, operating worthiness certificate, operation and maintenance."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 20,
+      "max": 50,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Umur teknis",
+       "en": "Technical life"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Tekanan dan aliran sumur turun; kerak silika.",
+       "en": "Well pressure and flow decline; silica scaling."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    },
+    {
+     "id": "pengganti",
+     "nama": {
+      "id": "Sumur pengganti",
+      "en": "Make-up wells"
+     },
+     "kerja": {
+      "id": "Mengebor sumur tambahan dan membersihkan sumur lama agar pasokan uap bertahan.",
+      "en": "Drill extra wells and clean old ones to keep steam supply up."
+     },
+     "hasil": {
+      "id": "Catatan kinerja reservoir dan sumur baru.",
+      "en": "Reservoir performance records and new wells."
+     },
+     "putus": {
+      "id": "Bor bila uap turun di bawah kebutuhan turbin dan biayanya masih tertutup tarif.",
+      "en": "Drill when steam falls short and the tariff still covers the cost."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Anggaran sumur pengganti tidak disiapkan.",
+       "en": "No budget for make-up wells."
+      }
+     ],
+     "izin": [
+      "uu-21-2014"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      }
+     ],
+     "bab43": 10,
+     "biaya_porsi": {
+      "min": 110000,
+      "max": 145000,
+      "satuan": "USD per MW per tahun",
+      "cakupan": {
+       "id": "Biaya operasi tetap termasuk dua set sumur pengganti dan injeksi selama umur proyek",
+       "en": "Fixed O&M including two sets of make-up and reinjection wells over project life"
+      },
+      "sumber": "tdc",
+      "bukti": "kajian"
+     }
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "bisa_diatur_terbatas",
+    "faktor_kapasitas": {
+     "tipikal": 80,
+     "min": 70,
+     "max": 100,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Indonesia, sistem besar, termasuk gangguan, 2023",
+      "en": "Indonesia, large system, including outages, 2023"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Rata sepanjang hari.",
+     "en": "Flat through the day."
+    },
+    "pola_musim": {
+     "id": "Keluaran tidak bergantung musim atau cuaca harian.",
+     "en": "Output does not depend on season or daily weather."
+    },
+    "naik_turun": {
+     "tipikal": 3,
+     "min": 2,
+     "max": 5,
+     "satuan": "persen kapasitas per menit",
+     "cakupan": {
+      "id": "Pembangkit flash: 2 sampai 5 (GEA); katalog ESDM 3 (2023). Binari: 15 normal, 30 mode lentur (GEA)",
+      "en": "Flash plants: 2 to 5 (GEA); ESDM catalogue 3 (2023). Binary: 15 normal, 30 flexible mode (GEA)"
+     },
+     "sumber": [
+      "gea",
+      "tdc"
+     ],
+     "bukti": "kajian"
+    },
+    "bantu_jaringan": {
+     "id": "Generator sinkron; teknologinya bisa memberi layanan tambahan termasuk pengaturan frekuensi bila kontrak memintanya.",
+     "en": "Synchronous generator; can provide ancillary services including frequency regulation if the contract asks for it."
+    },
+    "umur": {
+     "tipikal": 30,
+     "min": 20,
+     "max": 50,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Dengan sumur pengganti",
+      "en": "With make-up wells"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": null,
+     "min": 5,
+     "max": 10,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Proyek penuh dari awal sampai operasi (ESMAP)",
+      "en": "Whole project from start to operation (ESMAP)"
+     },
+     "sumber": "gh",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "Unit khas 55 MW; binari kecil 10 MW.",
+     "en": "Typical 55 MW units; small binary 10 MW."
+    },
+    "lokasi": {
+     "id": "Hanya di lapangan panas bumi, sering jauh dari kota; lahan sekitar 3 hektare per MW.",
+     "en": "Only on geothermal fields, often far from cities; about 3 hectares per MW."
+    },
+    "tanda": {
+     "id": "Stabil sepanjang tahun, tetapi mahal di depan dan cadangannya baru pasti setelah dibor.",
+     "en": "Steady all year, but costly up front and the resource is only known after drilling."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "beban_dasar",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Biaya hampir seluruhnya di depan dan tanpa bahan bakar, jadi pengembalian butuh pembangkit berjalan terus; faktor kapasitas sekitar 80 persen.",
+      "en": "Cost is almost all up front with no fuel, so returns need continuous running; capacity factor about 80 percent."
+     },
+     "batas": {
+      "id": "Total panas bumi sebaiknya tidak melebihi beban minimum sistem; keluaran turun bila sumur melemah.",
+      "en": "Total geothermal should not exceed minimum system demand; output falls as wells weaken."
+     },
+     "sumber": [
+      "tdc",
+      "gh"
+     ],
+     "bukti": "kajian"
+    },
+    {
+     "peran": "ikut_beban",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Kini terbukti bisa diatur: binari cepat, flash dengan melangsir uap atau mencekik sumur.",
+      "en": "Flexibility has been demonstrated: binary plants are fast, flash plants can bypass steam or throttle wells."
+     },
+     "batas": {
+      "id": "Alasannya lebih banyak ekonomi daripada teknik: energi yang tidak dijual tidak menghemat bahan bakar; biaya pemeliharaan bisa naik pada pembangkit flash dan uap kering.",
+      "en": "The limit is more economic than technical: unsold energy saves no fuel, and maintenance costs can rise at flash and dry steam plants."
+     },
+     "sumber": [
+      "gea",
+      "tdc"
+     ],
+     "bukti": "kajian"
+    },
+    {
+     "peran": "puncak",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Investasi tinggi tidak balik bila hanya jalan beberapa jam.",
+      "en": "High capital cannot be recovered on a few hours a day."
+     },
+     "batas": {
+      "id": "Kecuali kontrak membayar kapasitas dan layanan jaringan.",
+      "en": "Unless a contract pays for capacity and grid services."
+     },
+     "sumber": "gea",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Unit binari kecil bisa menggantikan diesel di pulau yang punya sumber.",
+      "en": "Small binary units can replace diesel on islands with a resource."
+     },
+     "batas": {
+      "id": "Biaya per MW lebih tinggi (5,5 juta USD) dan pengeboran tetap berisiko.",
+      "en": "Higher cost per MW (USD 5.5 million) and drilling risk remains."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "panas_industri",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Fluida panas bisa dipakai langsung untuk pengeringan dan proses suhu rendah.",
+      "en": "Hot fluid can serve drying and low temperature processes directly."
+     },
+     "batas": {
+      "id": "Pengguna harus dekat sumur; data biaya belum ada di lembar ini.",
+      "en": "Users must sit near the wells; no cost data in this sheet."
+     },
+     "sumber": "gh",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Risiko sumber daya",
+      "en": "Resource risk"
+     },
+     "tahap": "bor_eksplorasi",
+     "akibat": {
+      "id": "Biaya bor hangus tanpa pembangkit.",
+      "en": "Drilling money lost with no plant."
+     },
+     "cara_mengurangi": {
+      "id": "Bor bertahap, lubang ramping, pembagian biaya eksplorasi dengan pemerintah, portofolio beberapa lapangan.",
+      "en": "Staged drilling, slim holes, government cost sharing, a portfolio of fields."
+     },
+     "contoh": {
+      "teks": {
+       "id": "IFC: rata-rata keberhasilan sumur 59 persen pada tahap eksplorasi, 74 persen pengembangan, 83 persen operasi.",
+       "en": "IFC: average well success 59 percent in exploration, 74 in development, 83 in operation."
+      },
+      "sumber": "wells"
+     }
+    },
+    {
+     "risiko": {
+      "id": "Biaya besar di depan",
+      "en": "Heavy upfront cost"
+     },
+     "tahap": "kontrak",
+     "akibat": {
+      "id": "Sulit dibiayai utang sebelum cadangan terbukti.",
+      "en": "Hard to debt-finance before the resource is proven."
+     },
+     "cara_mengurangi": {
+      "id": "Ekuitas atau dana risiko untuk eksplorasi, pinjaman setelah uji sumur.",
+      "en": "Equity or risk funds for exploration, debt after well tests."
+     }
+    },
+    {
+     "risiko": {
+      "id": "Penurunan sumur",
+      "en": "Well decline"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Produksi turun di bawah kontrak.",
+      "en": "Output falls below contract."
+     },
+     "cara_mengurangi": {
+      "id": "Injeksi ulang, ukuran pembangkit konservatif, anggaran sumur pengganti.",
+      "en": "Reinjection, conservative sizing, make-up well budget."
+     },
+     "contoh": {
+      "teks": {
+       "id": "Lapangan Mahanagdong, Filipina: PLTP 120 MW sempat turun ke 72 MW, terutama karena penyumbatan sumur, lalu dipulihkan di atas 100 MW.",
+       "en": "Mahanagdong field, Philippines: a 120 MW plant fell to 72 MW, mainly from clogging, then recovered above 100 MW."
+      },
+      "sumber": "gh"
+     }
+    },
+    {
+     "risiko": {
+      "id": "Gas beracun",
+      "en": "Toxic gas"
+     },
+     "tahap": "bor_eksplorasi",
+     "akibat": {
+      "id": "Korban pada pekerja atau warga.",
+      "en": "Worker or resident casualties."
+     },
+     "cara_mengurangi": {
+      "id": "Detektor, zona aman, sirene, prosedur uji alir.",
+      "en": "Detectors, buffer zone, sirens, flow test procedures."
+     },
+     "contoh": {
+      "bab40": [
+       "sorik-marapi",
+       "dieng-2022"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Penolakan warga",
+      "en": "Community opposition"
+     },
+     "tahap": "lingkungan",
+     "akibat": {
+      "id": "Eksplorasi tertunda atau batal.",
+      "en": "Exploration delayed or dropped."
+     },
+     "cara_mengurangi": {
+      "id": "Persetujuan sejak survei, data air dan gas dibuka.",
+      "en": "Seek consent from the survey stage, publish water and gas data."
+     },
+     "contoh": {
+      "bab40": [
+       "gunung-talang",
+       "ungaran"
+      ]
+     }
+    }
+   ]
+  },
+  "bioenergi": {
+   "tahap": [
+    {
+     "id": "pra",
+     "nama": {
+      "id": "Peta bahan baku dan pra-studi",
+      "en": "Feedstock mapping and pre-feasibility"
+     },
+     "kerja": {
+      "id": "Menghitung residu yang benar-benar tersedia di radius angkut, pemakaian pesaing, dan musimnya.",
+      "en": "Count residues actually available within haul distance, competing uses and seasonality."
+     },
+     "hasil": {
+      "id": "Laporan pra-studi.",
+      "en": "Pre-feasibility report."
+     },
+     "putus": {
+      "id": "Lanjut bila pasokan lebih besar dari kebutuhan dengan cadangan.",
+      "en": "Proceed if supply exceeds need with a margin."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Potensi di atas kertas sudah dipakai pihak lain.",
+       "en": "Paper potential is already used by others."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "pasok",
+     "nama": {
+      "id": "Kontrak pasokan bahan baku",
+      "en": "Feedstock supply contracts"
+     },
+     "kerja": {
+      "id": "Uji nilai kalor atau gas, kontrak jangka panjang dengan pemilik residu, rencana penyimpanan.",
+      "en": "Test calorific value or gas yield, sign long-term supply contracts, plan storage."
+     },
+     "hasil": {
+      "id": "Kontrak pasok dan hasil uji bahan.",
+      "en": "Supply contracts and test results."
+     },
+     "putus": {
+      "id": "Berhenti bila pemasok tidak mau terikat selama masa pinjaman.",
+      "en": "Stop if suppliers will not commit for the loan tenor."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Harga residu naik setelah pembangkit berdiri.",
+       "en": "Residue prices rise once the plant exists."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pabrik dan petani pemasok",
+       "en": "Supplying mills and farmers"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Pilihan boiler atau mesin biogas, emisi, abu, dan limbah cair.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Choice of boiler or biogas engine, emissions, ash and effluent."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": null,
+     "risiko": [],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Asap, bau, dan limbah cair diprotes; lahan tanaman energi berkonflik.",
+       "en": "Smoke, odour and effluent complaints; energy crop land conflicts."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Pengadaan, perjanjian jual beli listrik, dan pendanaan",
+      "en": "Procurement, power purchase agreement and financing"
+     },
+     "kerja": {
+      "id": "Ikut pengadaan PLN, menyepakati tarif dan pembagian risiko, lalu memenuhi syarat cair pinjaman.",
+      "en": "Join PLN procurement, agree the tariff and risk allocation, then meet the loan conditions precedent."
+     },
+     "hasil": {
+      "id": "PJBL bertanda tangan dan penutupan keuangan.",
+      "en": "Signed PPA and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila tarif menutup biaya dan utang; bila tidak, ubah rancangan atau berhenti.",
+      "en": "Proceed if the tariff covers cost and debt; otherwise redesign or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tarif atau klausul risiko tidak dapat dibiayai bank.",
+       "en": "Tariff or risk clauses are not bankable."
+      }
+     ],
+     "izin": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, pengadaan alat, pekerjaan sipil, pemasangan, dan sambungan ke jaringan.",
+      "en": "Detailed design, equipment procurement, civil works, installation and grid connection."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": {
+      "min": 1.5,
+      "max": 2.5,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "PLTBm 2 tahun (1,5 sampai 2,5); PLTBg 1,5 tahun",
+       "en": "Biomass plant 2 years (1.5 to 2.5); biogas 1.5 years"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Alat tidak cocok dengan bahan baku setempat (abu, kadar air).",
+       "en": "Equipment mismatched to local fuel (ash, moisture)."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "peralatan": 65,
+      "pemasangan": 35,
+      "satuan": "persen dari investasi nominal",
+      "cakupan": {
+       "id": "PLTBm dan PLTBg",
+       "en": "Biomass and biogas plants"
+      },
+      "sumber": "tdc",
+      "bukti": "kajian"
+     }
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Uji komisioning, sertifikat laik operasi, operasi, dan pemeliharaan.",
+      "en": "Commissioning tests, operating worthiness certificate, operation and maintenance."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 19,
+      "max": 31,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "PLTBm 25 (19 sampai 31); PLTBg 25",
+       "en": "Biomass 25 (19 to 31); biogas 25"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Pasokan musiman membuat pembangkit berhenti.",
+       "en": "Seasonal supply idles the plant."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "bisa_diatur",
+    "faktor_kapasitas": {
+     "tipikal": null,
+     "min": null,
+     "max": null,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Katalog ESDM tidak mengisi faktor kapasitas untuk bioenergi",
+      "en": "The ESDM catalogue leaves bioenergy capacity factor blank"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Bisa dijadwalkan selama ada bahan bakar atau gas tersimpan.",
+     "en": "Schedulable while fuel or stored gas is available."
+    },
+    "pola_musim": {
+     "id": "Mengikuti musim panen dan giling bahan baku.",
+     "en": "Follows harvest and milling seasons of the feedstock."
+    },
+    "naik_turun": {
+     "tipikal": 10,
+     "min": 10,
+     "max": 10,
+     "satuan": "persen kapasitas per menit",
+     "cakupan": {
+      "id": "PLTBm kecil, beban minimum 30 persen; PLTBg 20 (10 sampai 30), beban minimum 20",
+      "en": "Small biomass, 30 percent minimum load; biogas 20 (10 to 30), minimum 20"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "bantu_jaringan": {
+     "id": "Generator berputar yang dapat menahan beban dan menambah daya saat diminta.",
+     "en": "Rotating generators that hold load and raise output on request."
+    },
+    "umur": {
+     "tipikal": 25,
+     "min": 19,
+     "max": 31,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "PLTBm",
+      "en": "Biomass"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": 2,
+     "min": 1.5,
+     "max": 2.5,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "PLTBm; PLTBg 1,5",
+      "en": "Biomass; biogas 1.5"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "PLTBm khas 25 MW (1 sampai 50); PLTBg 1 MW.",
+     "en": "Typical biomass 25 MW (1 to 50); biogas 1 MW."
+    },
+    "lokasi": {
+     "id": "Dekat pabrik sawit, gula, penggilingan padi, atau peternakan.",
+     "en": "Near palm, sugar, rice mills or livestock farms."
+    },
+    "tanda": {
+     "id": "Bisa diatur, tetapi hanya sekuat rantai pasok bahan bakunya.",
+     "en": "Dispatchable, but only as strong as its fuel supply chain."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "beban_dasar",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Bisa jalan terus bila pasokan sepanjang tahun.",
+      "en": "Can run continuously with year-round supply."
+     },
+     "batas": {
+      "id": "Residu musiman memaksa penyimpanan atau bahan campuran.",
+      "en": "Seasonal residues force storage or fuel blending."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "ikut_beban",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Ramp 10 sampai 20 persen per menit.",
+      "en": "Ramps 10 to 20 percent per minute."
+     },
+     "batas": {
+      "id": "Tidak bisa di bawah beban minimum 20 sampai 30 persen.",
+      "en": "Cannot go below 20 to 30 percent minimum load."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "panas_industri",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Pabrik pengolah bisa memakai uap dan listrik dari residunya sendiri.",
+      "en": "Processing mills can use steam and power from their own residues."
+     },
+     "batas": {
+      "id": "Pembeli panas harus di lokasi.",
+      "en": "The heat user must be on site."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Biogas atau biomassa kecil bisa mengganti diesel.",
+      "en": "Small biogas or biomass can replace diesel."
+     },
+     "batas": {
+      "id": "Harus ada bahan baku setempat dan operator.",
+      "en": "Needs local feedstock and an operator."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "cadangan",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Bahan bakar bisa disimpan.",
+      "en": "Fuel can be stored."
+     },
+     "batas": {
+      "id": "Start dingin PLTBm sekitar 10 jam.",
+      "en": "Biomass cold start takes about 10 hours."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Pasokan bahan baku",
+      "en": "Feedstock supply"
+     },
+     "tahap": "pasok",
+     "akibat": {
+      "id": "Pembangkit berhenti atau membeli mahal.",
+      "en": "Plant idles or buys dear."
+     },
+     "cara_mengurangi": {
+      "id": "Kontrak jangka panjang, lebih dari satu jenis bahan, gudang.",
+      "en": "Long contracts, more than one fuel, storage."
+     },
+     "contoh": {
+      "bab40": [
+       "cofiring",
+       "brasil2010"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Lahan dan asal bahan",
+      "en": "Land and fuel origin"
+     },
+     "tahap": "lingkungan",
+     "akibat": {
+      "id": "Konflik lahan atau deforestasi.",
+      "en": "Land conflict or deforestation."
+     },
+     "cara_mengurangi": {
+      "id": "Utamakan residu, ketertelusuran, audit.",
+      "en": "Prefer residues, traceability, audits."
+     },
+     "contoh": {
+      "bab40": [
+       "hte",
+       "drax"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Potensi biogas tidak dibangun",
+      "en": "Biogas potential left unbuilt"
+     },
+     "tahap": "kontrak",
+     "akibat": {
+      "id": "Metana limbah sawit lepas.",
+      "en": "Palm effluent methane escapes."
+     },
+     "cara_mengurangi": {
+      "id": "Harga dan sambungan jaringan untuk pabrik yang jauh.",
+      "en": "Price and grid access for remote mills."
+     },
+     "contoh": {
+      "bab40": [
+       "pomegap"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Emisi dan abu",
+      "en": "Emissions and ash"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Protes warga dan sanksi.",
+      "en": "Complaints and sanctions."
+     },
+     "cara_mengurangi": {
+      "id": "Penyaring partikel, pemantauan, pemanfaatan abu.",
+      "en": "Particulate filters, monitoring, ash use."
+     }
+    }
+   ]
+  },
+  "sampah_energi": {
+   "tahap": [
+    {
+     "id": "pra",
+     "nama": {
+      "id": "Survei sampah dan pemilihan kota",
+      "en": "Waste survey and city selection"
+     },
+     "kerja": {
+      "id": "Menimbang dan memilah sampel lintas musim, mengukur nilai kalor, memeriksa sistem angkut dan peran pemulung.",
+      "en": "Weigh and sort samples across seasons, measure calorific value, check collection and the role of waste pickers."
+     },
+     "hasil": {
+      "id": "Laporan komposisi dan nilai kalor.",
+      "en": "Waste composition and calorific value report."
+     },
+     "putus": {
+      "id": "Untuk insinerasi: nilai kalor bawah minimal 6 MJ/kg di semua musim dan rata-rata tahunan 7 MJ/kg; bila kurang, pilih pemilahan, kompos, atau biogas.",
+      "en": "For incineration: lower calorific value at least 6 MJ/kg in every season and 7 MJ/kg annual average; otherwise choose sorting, composting or biogas."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Sampel satu musim menyesatkan.",
+       "en": "Single season samples mislead."
+      }
+     ],
+     "izin": [
+      "perpres-109-2025"
+     ],
+     "pihak": [
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "jaminan",
+     "nama": {
+      "id": "Jaminan pasokan dan kelembagaan",
+      "en": "Waste supply guarantee and institutions"
+     },
+     "kerja": {
+      "id": "Pemda mengikat tonase, angkutan, lahan, dan anggaran.",
+      "en": "The city commits tonnage, haulage, land and budget."
+     },
+     "hasil": {
+      "id": "Komitmen pemda dan dokumen lokasi.",
+      "en": "City commitment and site documents."
+     },
+     "putus": {
+      "id": "Berhenti bila tonase atau anggaran tidak bisa dijamin.",
+      "en": "Stop if tonnage or budget cannot be guaranteed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Sampah terkumpul di bawah jaminan.",
+       "en": "Collected waste below the guarantee."
+      }
+     ],
+     "izin": [
+      "perpres-109-2025"
+     ],
+     "pihak": [
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Pemerintah pusat",
+       "en": "Central government"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Teknologi, pengolahan gas buang, abu terbang, dan skema pembayaran.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Technology, flue gas cleaning, fly ash and payment scheme."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": null,
+     "risiko": [],
+     "izin": [
+      "perpres-109-2025"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Kekhawatiran dioksin dan abu.",
+       "en": "Concerns over dioxins and ash."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "pemilihan",
+     "nama": {
+      "id": "Pemilihan pengembang, kontrak, dan pendanaan",
+      "en": "Developer selection, contracts and financing"
+     },
+     "kerja": {
+      "id": "Memilih badan usaha, menyepakati pasokan sampah dan jual listrik, menutup pendanaan.",
+      "en": "Select the company, sign waste supply and power sale terms, reach financial close."
+     },
+     "hasil": {
+      "id": "Kontrak dan penutupan keuangan.",
+      "en": "Contracts and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila seluruh pendapatan menutup biaya operasi yang tinggi.",
+      "en": "Proceed if total revenue covers high operating cost."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Pendapatan listrik saja tidak menutup biaya.",
+       "en": "Power sales alone do not cover cost."
+      }
+     ],
+     "izin": [
+      "perpres-109-2025",
+      "perpres-112-2022"
+     ],
+     "pihak": [
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, pengadaan alat, pekerjaan sipil, pemasangan, dan sambungan ke jaringan.",
+      "en": "Detailed design, equipment procurement, civil works, installation and grid connection."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": {
+      "min": 2.5,
+      "max": 2.5,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Insinerator sekitar 22 MW",
+       "en": "Incinerator of about 22 MW"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Alat tidak sesuai sampah basah.",
+       "en": "Equipment not suited to wet waste."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "peralatan": 59,
+      "pemasangan": 41,
+      "satuan": "persen dari investasi nominal",
+      "cakupan": {
+       "id": "Insinerator sampah kota",
+       "en": "Municipal waste incinerator"
+      },
+      "sumber": "tdc",
+      "bukti": "kajian"
+     }
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Uji, operasi, pemantauan emisi terus-menerus, pengelolaan abu.",
+      "en": "Commissioning, operation, continuous emission monitoring, ash handling."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 25,
+      "max": 25,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Umur teknis",
+       "en": "Technical life"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Biaya pemeliharaan tinggi dan pembakaran tidak stabil.",
+       "en": "High maintenance cost and unstable combustion."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "bisa_diatur_terbatas",
+    "faktor_kapasitas": {
+     "tipikal": null,
+     "min": null,
+     "max": null,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Katalog ESDM tidak mengisi faktor kapasitas",
+      "en": "The ESDM catalogue leaves capacity factor blank"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Dijalankan terus karena sampah datang setiap hari.",
+     "en": "Run continuously because waste arrives every day."
+    },
+    "pola_musim": {
+     "id": "Nilai kalor turun saat musim hujan atau sampah basah.",
+     "en": "Calorific value drops with rain and wet waste."
+    },
+    "naik_turun": {
+     "tipikal": 10,
+     "min": 7.5,
+     "max": 12.5,
+     "satuan": "persen kapasitas per menit",
+     "cakupan": {
+      "id": "Insinerator, beban minimum 20 persen",
+      "en": "Incinerator, 20 percent minimum load"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "bantu_jaringan": {
+     "id": "Generator kecil berputar; fungsi utamanya mengolah sampah.",
+     "en": "Small rotating generator; its main job is waste treatment."
+    },
+    "umur": {
+     "tipikal": 25,
+     "min": 25,
+     "max": 25,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Insinerator",
+      "en": "Incinerator"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": 2.5,
+     "min": 2.5,
+     "max": 2.5,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Konstruksi",
+      "en": "Construction"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "Sekitar 22 MW, 27,7 ton sampah per jam.",
+     "en": "About 22 MW, 27.7 tonnes of waste per hour."
+    },
+    "lokasi": {
+     "id": "Kota besar dengan angkutan sampah yang sudah jalan.",
+     "en": "Large cities with working waste collection."
+    },
+    "tanda": {
+     "id": "Alat pengolah sampah yang menghasilkan listrik sebagai hasil sampingan, dengan biaya tinggi.",
+     "en": "A waste treatment plant with power as a by-product, at high cost."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "beban_dasar",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Sampah harus diolah setiap hari.",
+      "en": "Waste must be treated daily."
+     },
+     "batas": {
+      "id": "Kontribusi listrik kecil.",
+      "en": "Small power contribution."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "ikut_beban",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Mengurangi beban berarti sampah menumpuk.",
+      "en": "Turning down means waste piles up."
+     },
+     "batas": {
+      "id": "Teknisnya bisa ramp 10 persen per menit.",
+      "en": "Technically it can ramp 10 percent per minute."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "panas_industri",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Panas sisa bisa dijual.",
+      "en": "Waste heat can be sold."
+     },
+     "batas": {
+      "id": "Butuh pengguna panas di dekatnya.",
+      "en": "Needs a nearby heat user."
+     },
+     "sumber": "msw",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Volume sampah dan kemampuan operasi biasanya tidak cukup.",
+      "en": "Waste volume and operating capacity are usually too small."
+     },
+     "batas": {
+      "id": "Biogas skala kecil adalah pilihan terpisah.",
+      "en": "Small biogas is a separate option."
+     },
+     "sumber": "msw",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Sampah terlalu basah",
+      "en": "Waste too wet"
+     },
+     "tahap": "pra",
+     "akibat": {
+      "id": "Perlu bahan bakar tambahan atau pembangkit gagal.",
+      "en": "Needs support fuel or the plant fails."
+     },
+     "cara_mengurangi": {
+      "id": "Survei lintas musim dan pemilahan di hulu.",
+      "en": "Multi-season surveys and upstream sorting."
+     },
+     "contoh": {
+      "bab40": [
+       "timarpur"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Kontrak dan dana macet",
+      "en": "Stalled contracts and finance"
+     },
+     "tahap": "pemilihan",
+     "akibat": {
+      "id": "Proyek mangkrak atau batal.",
+      "en": "Projects stall or are cancelled."
+     },
+     "cara_mengurangi": {
+      "id": "Sumber pembayaran dan jaminan jelas sebelum lelang.",
+      "en": "Fix payment sources and guarantees before tendering."
+     },
+     "contoh": {
+      "bab40": [
+       "perpres35",
+       "sunter",
+       "gedebage",
+       "tangerang"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Operasi dan emisi",
+      "en": "Operation and emissions"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Penghentian dan protes.",
+      "en": "Shutdown and protests."
+     },
+     "cara_mengurangi": {
+      "id": "Operator berpengalaman, pemantauan emisi terbuka.",
+      "en": "Experienced operator, open emission monitoring."
+     },
+     "contoh": {
+      "bab40": [
+       "reppie"
+      ]
+     }
+    }
+   ]
+  },
+  "penyimpanan": {
+   "tahap": [
+    {
+     "id": "peran",
+     "nama": {
+      "id": "Kajian peran di sistem",
+      "en": "System role study"
+     },
+     "kerja": {
+      "id": "Menentukan layanan yang dibayar: geser energi, cadangan, frekuensi, tegangan; lalu ukuran daya dan jam.",
+      "en": "Decide which services are paid for: energy shifting, reserve, frequency, voltage; then size power and hours."
+     },
+     "hasil": {
+      "id": "Kajian aliran daya dan spesifikasi kebutuhan.",
+      "en": "Load flow study and requirement specification."
+     },
+     "putus": {
+      "id": "Lanjut bila ada pihak yang membayar layanannya.",
+      "en": "Proceed if someone pays for the services."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Manfaat besar tetapi tidak ada kontrak yang membayarnya.",
+       "en": "Real value but no contract pays for it."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Baterai: kimia sel, pendinginan, proteksi api. PLTA pompa: geologi dua waduk.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Batteries: cell chemistry, cooling, fire protection. Pumped hydro: geology of two reservoirs."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Degradasi baterai lebih cepat dari rencana.",
+       "en": "Battery degradation faster than planned."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Dokumen dikembalikan atau warga keberatan.",
+       "en": "Document returned or community objections."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Pengadaan, perjanjian jual beli listrik, dan pendanaan",
+      "en": "Procurement, power purchase agreement and financing"
+     },
+     "kerja": {
+      "id": "Ikut pengadaan PLN, menyepakati tarif dan pembagian risiko, lalu memenuhi syarat cair pinjaman.",
+      "en": "Join PLN procurement, agree the tariff and risk allocation, then meet the loan conditions precedent."
+     },
+     "hasil": {
+      "id": "PJBL bertanda tangan dan penutupan keuangan.",
+      "en": "Signed PPA and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila tarif menutup biaya dan utang; bila tidak, ubah rancangan atau berhenti.",
+      "en": "Proceed if the tariff covers cost and debt; otherwise redesign or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tarif atau klausul risiko tidak dapat dibiayai bank.",
+       "en": "Tariff or risk clauses are not bankable."
+      }
+     ],
+     "izin": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, pengadaan alat, pekerjaan sipil, pemasangan, dan sambungan ke jaringan.",
+      "en": "Detailed design, equipment procurement, civil works, installation and grid connection."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": {
+      "min": 0.2,
+      "max": 9,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Baterai Li-ion sekitar 0,2 tahun; PLTA pompa 6 tahun (3 sampai 9)",
+       "en": "Li-ion about 0.2 years; pumped hydro 6 years (3 to 9)"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Pemasangan baterai tanpa uji proteksi api; geologi waduk pompa.",
+       "en": "Batteries installed without fire protection testing; reservoir geology."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "min": 30,
+      "max": 70,
+      "satuan": "persen dari investasi nominal",
+      "cakupan": {
+       "id": "PLTA pompa: peralatan 30, pemasangan dan sipil 70",
+       "en": "Pumped hydro: equipment 30, installation and civil 70"
+      },
+      "sumber": "tdc",
+      "bukti": "kajian"
+     }
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Uji komisioning, sertifikat laik operasi, operasi, dan pemeliharaan.",
+      "en": "Commissioning tests, operating worthiness certificate, operation and maintenance."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 15,
+      "max": 90,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Li-ion 15 tahun atau 7.500 siklus; PLTA pompa 60 (50 sampai 90)",
+       "en": "Li-ion 15 years or 7,500 cycles; pumped hydro 60 (50 to 90)"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Kebakaran atau kapasitas menyusut.",
+       "en": "Fire or capacity fade."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "bisa_diatur",
+    "faktor_kapasitas": {
+     "tipikal": null,
+     "min": null,
+     "max": null,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Penyimpanan tidak membangkitkan; ukurannya efisiensi bolak-balik: Li-ion sekitar 90 persen (AC), PLTA pompa 80 persen",
+      "en": "Storage does not generate; the measure is round-trip efficiency: Li-ion about 90 percent (AC), pumped hydro 80 percent"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Mengisi saat listrik berlebih, melepas saat dibutuhkan; baterai acuan 4 jam.",
+     "en": "Charges on surplus, discharges when needed; reference battery holds 4 hours."
+    },
+    "pola_musim": {
+     "id": "PLTA pompa acuan menyimpan 10 jam; keduanya bukan penyimpanan antarmusim.",
+     "en": "Reference pumped hydro holds 10 hours; neither is seasonal storage."
+    },
+    "naik_turun": {
+     "tipikal": 50,
+     "min": 10,
+     "max": 100,
+     "satuan": "persen kapasitas per menit",
+     "cakupan": {
+      "id": "PLTA pompa; baterai merespons penuh dalam sekitar 50 milidetik",
+      "en": "Pumped hydro; batteries reach full response in about 50 milliseconds"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "bantu_jaringan": {
+     "id": "Pengaturan frekuensi, cadangan, tegangan, start tanpa jaringan, dan geser waktu.",
+     "en": "Frequency regulation, reserve, voltage support, black start and time shifting."
+    },
+    "umur": {
+     "tipikal": null,
+     "min": 15,
+     "max": 90,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Li-ion 15; PLTA pompa 60",
+      "en": "Li-ion 15; pumped hydro 60"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": null,
+     "min": 0.2,
+     "max": 9,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Li-ion 0,2; PLTA pompa 6",
+      "en": "Li-ion 0.2; pumped hydro 6"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "Baterai dari kilowatt sampai ratusan MWh; PLTA pompa khas 1.000 MW.",
+     "en": "Batteries from kilowatts to hundreds of MWh; typical pumped hydro 1,000 MW."
+    },
+    "lokasi": {
+     "id": "Baterai di gardu atau dekat beban; PLTA pompa butuh dua waduk beda tinggi.",
+     "en": "Batteries at substations or near load; pumped hydro needs two reservoirs at different heights."
+    },
+    "tanda": {
+     "id": "Menggeser listrik antarwaktu, tidak menambah energi, dan selalu ada rugi.",
+     "en": "Moves electricity in time, adds no energy and always loses some."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "puncak",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Melepas energi saat puncak.",
+      "en": "Discharges at the peak."
+     },
+     "batas": {
+      "id": "Terbatas jumlah jam simpan.",
+      "en": "Limited by storage hours."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "cadangan",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Respons milidetik (baterai) atau menit (pompa).",
+      "en": "Millisecond (battery) or minute (pumped) response."
+     },
+     "batas": {
+      "id": "Cadangan habis bersama isi simpanan.",
+      "en": "Reserve ends when the charge does."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "ikut_beban",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Bisa naik turun penuh dengan cepat.",
+      "en": "Full range, fast ramping."
+     },
+     "batas": {
+      "id": "Siklus sering memperpendek umur baterai.",
+      "en": "Frequent cycling shortens battery life."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Membuat surya bisa dipakai malam dan menstabilkan jaringan diesel.",
+      "en": "Lets solar serve the night and steadies diesel grids."
+     },
+     "batas": {
+      "id": "Butuh pendingin, teknisi, dan dana ganti baterai.",
+      "en": "Needs cooling, technicians and replacement funds."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "atap",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Baterai rumah menggeser produksi siang ke malam.",
+      "en": "Home batteries move daytime output to the evening."
+     },
+     "batas": {
+      "id": "Layak hanya bila selisih tarif atau keandalan membayarnya.",
+      "en": "Worthwhile only if tariff spread or reliability pays for it."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "beban_dasar",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Tidak membangkitkan listrik.",
+      "en": "It does not generate."
+     },
+     "batas": {
+      "id": "Ia pendamping pembangkit.",
+      "en": "It supports generators."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Kebakaran baterai (pelarian panas)",
+      "en": "Battery fire (thermal runaway)"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Kehilangan aset dan paparan asap.",
+      "en": "Asset loss and smoke exposure."
+     },
+     "cara_mengurangi": {
+      "id": "Kimia sel yang lebih stabil, jarak antar modul, pendinginan, deteksi, rencana pemadaman.",
+      "en": "Safer chemistry, module spacing, cooling, detection, fire plan."
+     },
+     "contoh": {
+      "bab40": [
+       "mosslanding",
+       "vbb",
+       "korea"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Tidak ada pendapatan untuk layanan",
+      "en": "No revenue for services"
+     },
+     "tahap": "peran",
+     "akibat": {
+      "id": "Proyek tidak dibiayai.",
+      "en": "Project goes unfinanced."
+     },
+     "cara_mengurangi": {
+      "id": "Kontrak kapasitas atau layanan tambahan.",
+      "en": "Capacity or ancillary service contracts."
+     }
+    },
+    {
+     "risiko": {
+      "id": "PLTA pompa lama dan mahal",
+      "en": "Slow and costly pumped hydro"
+     },
+     "tahap": "epc",
+     "akibat": {
+      "id": "Jadwal mundur bertahun-tahun.",
+      "en": "Years of delay."
+     },
+     "cara_mengurangi": {
+      "id": "Penyelidikan geologi dan pendanaan lembaga pembangunan.",
+      "en": "Geological investigation and development finance."
+     },
+     "contoh": {
+      "bab40": [
+       "cisokan"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Pemasok atau mitra mundur",
+      "en": "Supplier or partner exit"
+     },
+     "tahap": "kontrak",
+     "akibat": {
+      "id": "Rantai pasok putus.",
+      "en": "Supply chain breaks."
+     },
+     "cara_mengurangi": {
+      "id": "Lebih dari satu pemasok.",
+      "en": "More than one supplier."
+     },
+     "contoh": {
+      "bab40": [
+       "lgexit"
+      ]
+     }
+    }
+   ]
+  },
+  "hidrogen": {
+   "tahap": [
+    {
+     "id": "pra",
+     "nama": {
+      "id": "Cari pembeli dan pra-studi",
+      "en": "Find offtakers and pre-feasibility"
+     },
+     "kerja": {
+      "id": "Memastikan siapa membeli hidrogen atau turunannya, volume, harga, dan syarat hijau.",
+      "en": "Confirm who buys the hydrogen or derivatives, volume, price and green criteria."
+     },
+     "hasil": {
+      "id": "Surat minat pembeli dan pra-studi.",
+      "en": "Offtake letters and pre-feasibility."
+     },
+     "putus": {
+      "id": "Lanjut hanya bila ada pembeli yang mau membayar selisih harga.",
+      "en": "Proceed only if a buyer will pay the premium."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Pembeli tidak mau membayar premi.",
+       "en": "No buyer pays the premium."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pembeli industri",
+       "en": "Industrial buyers"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "pasok",
+     "nama": {
+      "id": "Pasokan listrik terbarukan dan air",
+      "en": "Renewable power and water supply"
+     },
+     "kerja": {
+      "id": "Merancang gabungan pembangkit atau kontrak listrik, menghitung jam operasi elektroliser dan sumber air.",
+      "en": "Design the generation mix or power contract, estimate electrolyser hours and water source."
+     },
+     "hasil": {
+      "id": "Kajian pasokan dan air.",
+      "en": "Power and water supply study."
+     },
+     "putus": {
+      "id": "Berhenti bila jam operasi terlalu rendah untuk menutup biaya elektroliser.",
+      "en": "Stop if running hours are too low to repay the electrolyser."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Listrik dari surya saja membuat elektroliser sering menganggur.",
+       "en": "Solar-only supply leaves the electrolyser idle."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Kompresi, penyimpanan, angkutan, dan keselamatan hidrogen.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Compression, storage, transport and hydrogen safety."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": null,
+     "risiko": [],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Dokumen dikembalikan atau warga keberatan.",
+       "en": "Document returned or community objections."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Kontrak pembelian, listrik, dan pendanaan",
+      "en": "Offtake, power contracts and financing"
+     },
+     "kerja": {
+      "id": "Mengikat pembeli jangka panjang, pasokan listrik, lalu penutupan keuangan.",
+      "en": "Sign long-term offtake and power supply, then financial close."
+     },
+     "hasil": {
+      "id": "Kontrak dan keputusan investasi akhir.",
+      "en": "Contracts and final investment decision."
+     },
+     "putus": {
+      "id": "Keputusan investasi hanya setelah pembeli terikat.",
+      "en": "Take the investment decision only after offtake is binding."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Kontrak tidak mengikat.",
+       "en": "Non-binding offtake."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-28-2025"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, pengadaan elektroliser, penyimpanan, dan instalasi keselamatan.",
+      "en": "Detailed design, electrolyser, storage and safety systems."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Sambungan listrik atau elektroliser terlambat.",
+       "en": "Grid link or electrolyser late."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Uji, operasi, penggantian tumpukan sel.",
+      "en": "Commissioning, operation, stack replacement."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tumpukan sel aus dan produksi di bawah rencana.",
+       "en": "Stack wear and output below plan."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "beban_yang_bisa_diatur",
+    "faktor_kapasitas": {
+     "tipikal": null,
+     "min": null,
+     "max": null,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Elektroliser memakai listrik; jam operasinya mengikuti pasokan",
+      "en": "An electrolyser consumes power; its hours follow the supply"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Mengikuti pasokan listrik dan jadwal pembeli.",
+     "en": "Follows power supply and buyer schedules."
+    },
+    "pola_musim": {
+     "id": "belum ada data",
+     "en": "no data yet"
+    },
+    "naik_turun": null,
+    "bantu_jaringan": {
+     "id": "Bisa menjadi beban lentur: rentang 15 sampai 100 persen (alkali), 5 sampai 120 persen (PEM); start dingin kurang dari 50 dan 20 menit.",
+     "en": "Can act as flexible load: range 15 to 100 percent (alkaline), 5 to 120 percent (PEM); cold start under 50 and 20 minutes."
+    },
+    "umur": {
+     "tipikal": null,
+     "min": 50000,
+     "max": 80000,
+     "satuan": "jam operasi tumpukan sel",
+     "cakupan": {
+      "id": "PEM 50.000 sampai 80.000; alkali 60.000 (2020)",
+      "en": "PEM 50,000 to 80,000; alkaline 60,000 (2020)"
+     },
+     "sumber": "h2",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": null,
+    "ukuran_umum": {
+     "id": "Tumpukan sel 1 MW (2020), digabung sesuai kebutuhan.",
+     "en": "1 MW stacks (2020), combined as needed."
+    },
+    "lokasi": {
+     "id": "Dekat pembeli industri, pelabuhan, listrik terbarukan, dan air.",
+     "en": "Near industrial buyers, ports, renewable power and water."
+    },
+    "tanda": {
+     "id": "Pembawa energi yang dibuat dari listrik: sistem memakai 50 sampai 83 kWh per kg.",
+     "en": "An energy carrier made from electricity: systems use 50 to 83 kWh per kg."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "panas_industri",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Berguna untuk bahan baku dan panas suhu tinggi yang sulit dilistrikkan.",
+      "en": "Useful as feedstock and for high temperature heat that is hard to electrify."
+     },
+     "batas": {
+      "id": "Lebih mahal daripada pemanasan listrik langsung bila itu memungkinkan.",
+      "en": "Costlier than direct electric heating where that works."
+     },
+     "sumber": "h2",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "ikut_beban",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Elektroliser bisa mengurangi atau menambah pemakaian.",
+      "en": "Electrolysers can cut or raise consumption."
+     },
+     "batas": {
+      "id": "Perlu jam operasi cukup agar balik modal.",
+      "en": "Needs enough running hours to pay back."
+     },
+     "sumber": "h2",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "cadangan",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Listrik ke hidrogen lalu kembali ke listrik kehilangan sebagian besar energi.",
+      "en": "Power to hydrogen and back loses most of the energy."
+     },
+     "batas": {
+      "id": "Baru masuk akal untuk simpanan sangat lama.",
+      "en": "Only sensible for very long storage."
+     },
+     "sumber": "h2",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "beban_dasar",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Bukan sumber energi primer.",
+      "en": "Not a primary energy source."
+     },
+     "batas": {
+      "id": "Ia mengonsumsi listrik.",
+      "en": "It consumes electricity."
+     },
+     "sumber": "h2",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Pasar belum ada",
+      "en": "No market yet"
+     },
+     "tahap": "pra",
+     "akibat": {
+      "id": "Proyek batal sebelum dibangun.",
+      "en": "Project dies before construction."
+     },
+     "cara_mengurangi": {
+      "id": "Mulai dari pemakai hidrogen yang ada, kontrak mengikat.",
+      "en": "Start with existing hydrogen users, binding contracts."
+     },
+     "contoh": {
+      "bab40": [
+       "pasarhijau",
+       "fortescue",
+       "bparea",
+       "townsville"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Ramp-up lambat",
+      "en": "Slow ramp-up"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Produksi jauh di bawah kapasitas.",
+      "en": "Output far below capacity."
+     },
+     "cara_mengurangi": {
+      "id": "Pilot bertahap, garansi pemasok, rancangan untuk pasokan naik turun.",
+      "en": "Staged pilots, supplier warranties, design for variable supply."
+     },
+     "contoh": {
+      "bab40": [
+       "kuqarampup"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Listrik tidak benar-benar hijau",
+      "en": "Power not truly renewable"
+     },
+     "tahap": "pasok",
+     "akibat": {
+      "id": "Emisi naik dan premi hilang.",
+      "en": "Emissions rise and the premium is lost."
+     },
+     "cara_mengurangi": {
+      "id": "Pembangkit baru khusus dan pencatatan asal listrik.",
+      "en": "Dedicated new generation and power origin tracking."
+     }
+    },
+    {
+     "risiko": {
+      "id": "Kebocoran dan kebakaran",
+      "en": "Leaks and fire"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Cedera dan kerusakan.",
+      "en": "Injury and damage."
+     },
+     "cara_mengurangi": {
+      "id": "Deteksi, ventilasi, jarak aman, standar.",
+      "en": "Detection, ventilation, separation, standards."
+     }
+    }
+   ]
+  },
+  "energi_laut": {
+   "tahap": [
+    {
+     "id": "pra",
+     "nama": {
+      "id": "Penyaringan selat dan pantai",
+      "en": "Screening straits and coasts"
+     },
+     "kerja": {
+      "id": "Menilai arus, pasang, atau gelombang dari model dan peta, alur kapal, dan wilayah nelayan.",
+      "en": "Assess currents, tides or waves from models and maps, shipping lanes and fishing grounds."
+     },
+     "hasil": {
+      "id": "Daftar lokasi.",
+      "en": "Site shortlist."
+     },
+     "putus": {
+      "id": "Lanjut bila arus atau gelombang menjanjikan dan ruang laut bisa dipakai.",
+      "en": "Proceed if the resource looks good and sea space is available."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Model kasar melebihkan sumber daya.",
+       "en": "Coarse models overstate the resource."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "ukur",
+     "nama": {
+      "id": "Pengukuran arus, gelombang, dan dasar laut",
+      "en": "Current, wave and seabed measurement"
+     },
+     "kerja": {
+      "id": "Memasang alat ukur di laut, memetakan batimetri dan geoteknik.",
+      "en": "Deploy instruments, map bathymetry and geotechnics."
+     },
+     "hasil": {
+      "id": "Data sumber daya dan taksiran produksi.",
+      "en": "Resource data and yield estimate."
+     },
+     "putus": {
+      "id": "Lanjut bila data lapangan membenarkan model.",
+      "en": "Proceed if field data confirm the model."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Alat rusak atau hilang di laut.",
+       "en": "Instruments damaged or lost at sea."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Lembaga riset",
+       "en": "Research institutes"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "pilot",
+     "nama": {
+      "id": "Uji perangkat skala kecil",
+      "en": "Small-scale device trial"
+     },
+     "kerja": {
+      "id": "Menguji satu perangkat terhadap korosi, biota, badai, dan akses pemeliharaan.",
+      "en": "Test one device against corrosion, fouling, storms and maintenance access."
+     },
+     "hasil": {
+      "id": "Laporan uji lapangan.",
+      "en": "Field trial report."
+     },
+     "putus": {
+      "id": "Skala komersial hanya bila ketersediaan dan biaya terbukti.",
+      "en": "Scale up only with proven availability and cost."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Perangkat gagal bertahan.",
+       "en": "Device does not survive."
+      }
+     ],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemasok teknologi",
+       "en": "Technology supplier"
+      }
+     ],
+     "bab43": 2
+    },
+    {
+     "id": "fs",
+     "nama": {
+      "id": "Studi kelayakan",
+      "en": "Feasibility study"
+     },
+     "kerja": {
+      "id": "Menilai opsi terpilih secara teknis dan keuangan, membuat rancangan awal, taksiran biaya, kajian jaringan dan dampak. Tambatan, kabel laut, dan kapal pemeliharaan.",
+      "en": "Technical and financial evaluation of the preferred option, preliminary design, cost estimate, grid and impact studies. Moorings, subsea cable and maintenance vessels."
+     },
+     "hasil": {
+      "id": "Laporan studi kelayakan yang dipakai untuk mencari dana.",
+      "en": "Feasibility study report used to raise finance."
+     },
+     "putus": {
+      "id": "Lanjut bila produksi, biaya, dan izin yang diperlukan mendukung pengembalian pinjaman.",
+      "en": "Proceed if output, cost and required permits support debt service."
+     },
+     "lama": null,
+     "risiko": [],
+     "izin": [],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Konsultan teknis",
+       "en": "Technical consultant"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Konflik dengan nelayan dan pelayaran.",
+       "en": "Conflict with fishers and shipping."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Pengadaan, perjanjian jual beli listrik, dan pendanaan",
+      "en": "Procurement, power purchase agreement and financing"
+     },
+     "kerja": {
+      "id": "Ikut pengadaan PLN, menyepakati tarif dan pembagian risiko, lalu memenuhi syarat cair pinjaman.",
+      "en": "Join PLN procurement, agree the tariff and risk allocation, then meet the loan conditions precedent."
+     },
+     "hasil": {
+      "id": "PJBL bertanda tangan dan penutupan keuangan.",
+      "en": "Signed PPA and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila tarif menutup biaya dan utang; bila tidak, ubah rancangan atau berhenti.",
+      "en": "Proceed if the tariff covers cost and debt; otherwise redesign or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tarif atau klausul risiko tidak dapat dibiayai bank.",
+       "en": "Tariff or risk clauses are not bankable."
+      }
+     ],
+     "izin": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "epc",
+     "nama": {
+      "id": "Rancangan rinci dan konstruksi",
+      "en": "Detailed design and construction"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, pengadaan alat, pekerjaan sipil, pemasangan, dan sambungan ke jaringan.",
+      "en": "Detailed design, equipment procurement, civil works, installation and grid connection."
+     },
+     "hasil": {
+      "id": "Gambar rancangan rinci, alat terpasang, sambungan jaringan.",
+      "en": "Detailed design drawings, installed equipment, grid connection."
+     },
+     "putus": {
+      "id": "Lanjut ke uji bila pekerjaan memenuhi spesifikasi.",
+      "en": "Move to testing once the works meet specifications."
+     },
+     "lama": {
+      "min": 3,
+      "max": 6,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Bendungan pasang surut; teknologi arus dan gelombang belum punya angka di katalog",
+       "en": "Tidal barrage; the catalogue gives no figure for stream or wave"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Jendela cuaca dan kapal khusus membuat biaya membengkak.",
+       "en": "Weather windows and special vessels inflate cost."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021",
+      "pp-28-2025",
+      "permen-esdm-11-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      }
+     ],
+     "bab43": 7
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Uji komisioning, sertifikat laik operasi, operasi, dan pemeliharaan.",
+      "en": "Commissioning tests, operating worthiness certificate, operation and maintenance."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 20,
+      "max": 120,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Bendungan pasang surut saja",
+       "en": "Tidal barrage only"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Korosi, biota menempel, badai.",
+       "en": "Corrosion, fouling, storms."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "terjadwal_alam",
+    "faktor_kapasitas": {
+     "tipikal": 33,
+     "min": 33,
+     "max": 40,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Arus pasang surut, 2023; bendungan pasang surut 35 (35 sampai 40); gelombang dan panas laut belum ada data",
+      "en": "Tidal stream, 2023; tidal barrage 35 (35 to 40); no data for wave and ocean thermal"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Pasang surut dan arusnya berulang dan bisa diramal; gelombang mengikuti angin.",
+     "en": "Tides and tidal currents repeat predictably; waves follow the wind."
+    },
+    "pola_musim": {
+     "id": "Siklus pasang purnama dan perbani berulang dua mingguan.",
+     "en": "Spring and neap tide cycle repeats fortnightly."
+    },
+    "naik_turun": {
+     "tipikal": 50,
+     "min": 30,
+     "max": 100,
+     "satuan": "persen kapasitas per menit",
+     "cakupan": {
+      "id": "Bendungan pasang surut, diasumsikan serupa PLTA",
+      "en": "Tidal barrage, assumed similar to hydro"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "bantu_jaringan": {
+     "id": "Keluaran arus pasang surut bisa diramal jauh hari sehingga memudahkan perencanaan.",
+     "en": "Tidal output can be forecast far ahead, which helps planning."
+    },
+    "umur": {
+     "tipikal": 25,
+     "min": 20,
+     "max": 30,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Arus pasang surut; bendungan 40 (30 sampai 120)",
+      "en": "Tidal stream; barrage 40 (30 to 120)"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": 3,
+     "min": 3,
+     "max": 6,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Arus pasang surut 3; bendungan 5 (4 sampai 6)",
+      "en": "Tidal stream 3; barrage 5 (4 to 6)"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "Turbin arus pasang surut sampai sekitar 1,5 MW sudah dipasang; bendungan puluhan sampai ratusan MW.",
+     "en": "Tidal stream turbines up to about 1.5 MW deployed; barrages tens to hundreds of MW."
+    },
+    "lokasi": {
+     "id": "Selat berarus kuat, teluk berpasang tinggi, pantai bergelombang.",
+     "en": "Fast straits, high-tide bays, wave-exposed coasts."
+    },
+    "tanda": {
+     "id": "Bisa diramal, tetapi sebagian besar teknologinya belum matang: turbin poros datar TRL 8, jenis lain 5 sampai 7.",
+     "en": "Predictable, but much of it is immature: horizontal-axis turbines TRL 8, other types 5 to 7."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Dekat beban pesisir dan bersaing dengan diesel.",
+      "en": "Close to coastal load and competing with diesel."
+     },
+     "batas": {
+      "id": "Masih tahap uji; perlu penyimpanan saat arus berhenti.",
+      "en": "Still being proven; needs storage at slack water."
+     },
+     "sumber": "ocean",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "beban_dasar",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Arus pasang surut berhenti beberapa kali sehari.",
+      "en": "Tidal currents go slack several times a day."
+     },
+     "batas": {
+      "id": "Panas laut (OTEC) stabil tetapi belum matang.",
+      "en": "Ocean thermal is steady but immature."
+     },
+     "sumber": "ocean",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "ikut_beban",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Jadwalnya ditentukan bulan, bukan beban.",
+      "en": "The moon sets the schedule, not the load."
+     },
+     "batas": {
+      "id": "Bendungan pasang surut bisa menahan air beberapa jam.",
+      "en": "Barrages can hold water for a few hours."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "cadangan",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Tidak selalu tersedia saat diminta.",
+      "en": "Not always available on demand."
+     },
+     "batas": {
+      "id": "Butuh sumber lain.",
+      "en": "Needs another source."
+     },
+     "sumber": "ocean",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Teknologi belum terbukti",
+      "en": "Unproven technology"
+     },
+     "tahap": "pilot",
+     "akibat": {
+      "id": "Kerusakan dan biaya tidak terduga.",
+      "en": "Failures and unforeseen cost."
+     },
+     "cara_mengurangi": {
+      "id": "Mulai dari pilot bertahap dengan data terbuka.",
+      "en": "Staged pilots with open data."
+     }
+    },
+    {
+     "risiko": {
+      "id": "Rencana tanpa kelanjutan",
+      "en": "Plans without follow-through"
+     },
+     "tahap": "kontrak",
+     "akibat": {
+      "id": "Waktu dan minat hilang.",
+      "en": "Time and interest lost."
+     },
+     "cara_mengurangi": {
+      "id": "Tahap, dana, dan pembeli ditetapkan sejak awal.",
+      "en": "Fix stages, funding and buyer early."
+     },
+     "contoh": {
+      "bab40": [
+       "larantuka"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Lingkungan laut ganas",
+      "en": "Harsh sea conditions"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Perbaikan mahal dan produksi hilang.",
+      "en": "Costly repairs and lost output."
+     },
+     "cara_mengurangi": {
+      "id": "Bahan tahan korosi, rancangan mudah diangkat.",
+      "en": "Corrosion-resistant materials, retrievable design."
+     }
+    },
+    {
+     "risiko": {
+      "id": "Konflik ruang laut",
+      "en": "Sea space conflict"
+     },
+     "tahap": "lingkungan",
+     "akibat": {
+      "id": "Izin tertahan.",
+      "en": "Permits stall."
+     },
+     "cara_mengurangi": {
+      "id": "Libatkan nelayan dan pengatur alur sejak penyaringan.",
+      "en": "Involve fishers and navigation authorities from screening."
+     }
+    }
+   ]
+  },
+  "nuklir": {
+   "tahap": [
+    {
+     "id": "fase1",
+     "nama": {
+      "id": "Fase 1 IAEA: pertimbangan sebelum keputusan",
+      "en": "IAEA phase 1: before the decision"
+     },
+     "kerja": {
+      "id": "Menilai kebutuhan, 19 isu prasarana, pendanaan, jaringan, limbah, dan penerimaan publik.",
+      "en": "Assess need, the 19 infrastructure issues, funding, grid, waste and public acceptance."
+     },
+     "hasil": {
+      "id": "Laporan lengkap dan keputusan negara (tonggak 1).",
+      "en": "Comprehensive report and national decision (milestone 1)."
+     },
+     "putus": {
+      "id": "Lanjut hanya dengan komitmen yang sadar atas kewajiban jangka sangat panjang.",
+      "en": "Proceed only with a knowing commitment to very long obligations."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Keputusan politik berubah.",
+       "en": "Political decisions reverse."
+      }
+     ],
+     "izin": [
+      "uu-10-1997"
+     ],
+     "pihak": [
+      {
+       "id": "BAPETEN",
+       "en": "BAPETEN (nuclear regulator)"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      },
+      {
+       "id": "BRIN",
+       "en": "BRIN (research agency)"
+      }
+     ],
+     "bab43": 0
+    },
+    {
+     "id": "fase2",
+     "nama": {
+      "id": "Fase 2 IAEA: persiapan kontrak dan konstruksi",
+      "en": "IAEA phase 2: preparing to contract and build"
+     },
+     "kerja": {
+      "id": "Membangun badan pengawas dan organisasi pemilik, studi tapak, hukum, SDM, lalu mengundang penawaran.",
+      "en": "Set up the regulator and owner organisation, site studies, law and staff, then invite bids."
+     },
+     "hasil": {
+      "id": "Izin tapak, dokumen penawaran (tonggak 2).",
+      "en": "Site permit and bid documents (milestone 2)."
+     },
+     "putus": {
+      "id": "Undang penawaran bila pengawas kompeten dan tapak lolos.",
+      "en": "Invite bids once the regulator is competent and the site passes."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tapak ditolak karena gempa atau bencana.",
+       "en": "Site rejected for seismic or disaster hazard."
+      }
+     ],
+     "izin": [
+      "uu-10-1997",
+      "pp-2-2014",
+      "pp-54-2012",
+      "pp-46-2009",
+      "pp-28-2025",
+      "uu-32-2009"
+     ],
+     "pihak": [
+      {
+       "id": "BAPETEN",
+       "en": "BAPETEN (nuclear regulator)"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      },
+      {
+       "id": "BRIN",
+       "en": "BRIN (research agency)"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 1
+    },
+    {
+     "id": "lingkungan",
+     "nama": {
+      "id": "Lahan, ruang, dan persetujuan lingkungan",
+      "en": "Land, spatial conformity and environmental approval"
+     },
+     "kerja": {
+      "id": "Mengurus hak atas lahan, kesesuaian ruang, konsultasi warga, dan AMDAL atau UKL-UPL.",
+      "en": "Secure land rights, spatial conformity, community consultation and EIA (AMDAL) or UKL-UPL."
+     },
+     "hasil": {
+      "id": "Dokumen kesesuaian ruang dan persetujuan lingkungan.",
+      "en": "Spatial conformity document and environmental approval."
+     },
+     "putus": {
+      "id": "Berhenti atau pindah tapak bila ruang tidak sesuai atau dampak tidak dapat dikelola.",
+      "en": "Stop or move the site if zoning does not fit or impacts cannot be managed."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Penolakan publik terhadap tapak.",
+       "en": "Public opposition to the site."
+      }
+     ],
+     "izin": [
+      "uu-32-2009",
+      "pp-28-2025",
+      "uu-6-2023"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Instansi lingkungan hidup",
+       "en": "Environment agency"
+      },
+      {
+       "id": "Pemerintah daerah",
+       "en": "Regional government"
+      },
+      {
+       "id": "Warga terdampak",
+       "en": "Affected communities"
+      }
+     ],
+     "bab43": 3
+    },
+    {
+     "id": "kontrak",
+     "nama": {
+      "id": "Pengadaan, perjanjian jual beli listrik, dan pendanaan",
+      "en": "Procurement, power purchase agreement and financing"
+     },
+     "kerja": {
+      "id": "Ikut pengadaan PLN, menyepakati tarif dan pembagian risiko, lalu memenuhi syarat cair pinjaman.",
+      "en": "Join PLN procurement, agree the tariff and risk allocation, then meet the loan conditions precedent."
+     },
+     "hasil": {
+      "id": "PJBL bertanda tangan dan penutupan keuangan.",
+      "en": "Signed PPA and financial close."
+     },
+     "putus": {
+      "id": "Lanjut bila tarif menutup biaya dan utang; bila tidak, ubah rancangan atau berhenti.",
+      "en": "Proceed if the tariff covers cost and debt; otherwise redesign or stop."
+     },
+     "lama": null,
+     "risiko": [
+      {
+       "id": "Tarif atau klausul risiko tidak dapat dibiayai bank.",
+       "en": "Tariff or risk clauses are not bankable."
+      },
+      {
+       "id": "Pendanaan puluhan tahun tidak tersedia.",
+       "en": "Multi-decade financing unavailable."
+      }
+     ],
+     "izin": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "pihak": [
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "Pemberi pinjaman",
+       "en": "Lenders"
+      }
+     ],
+     "bab43": 5
+    },
+    {
+     "id": "fase3",
+     "nama": {
+      "id": "Fase 3 IAEA: konstruksi PLTN pertama",
+      "en": "IAEA phase 3: building the first plant"
+     },
+     "kerja": {
+      "id": "Rancangan rinci, izin konstruksi, pembangunan, pelatihan operator, izin operasi.",
+      "en": "Detailed design, construction licence, build, operator training, operating licence."
+     },
+     "hasil": {
+      "id": "PLTN siap beroperasi (tonggak 3).",
+      "en": "Plant ready to operate (milestone 3)."
+     },
+     "putus": {
+      "id": "Muat bahan bakar hanya setelah izin operasi.",
+      "en": "Load fuel only after the operating licence."
+     },
+     "lama": {
+      "min": 4,
+      "max": 12,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "Konstruksi PWR besar 7,4 tahun (4 sampai 10); SMR 9 tahun (8 sampai 11)",
+       "en": "Large PWR 7.4 years (4 to 10); SMR 9 years (8 to 11)"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Jadwal mundur dan biaya membengkak.",
+       "en": "Schedule slips and costs overrun."
+      }
+     ],
+     "izin": [
+      "uu-10-1997",
+      "pp-2-2014",
+      "pp-54-2012",
+      "pp-46-2009",
+      "pp-28-2025"
+     ],
+     "pihak": [
+      {
+       "id": "Kontraktor EPC",
+       "en": "EPC contractor"
+      },
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "BAPETEN",
+       "en": "BAPETEN (nuclear regulator)"
+      }
+     ],
+     "bab43": 7,
+     "biaya_porsi": {
+      "peralatan": 33,
+      "pemasangan": 67,
+      "satuan": "persen dari investasi nominal",
+      "cakupan": {
+       "id": "PWR dan SMR",
+       "en": "PWR and SMR"
+      },
+      "sumber": "tdc",
+      "bukti": "kajian"
+     }
+    },
+    {
+     "id": "operasi",
+     "nama": {
+      "id": "Uji, operasi, dan akhir masa pakai",
+      "en": "Commissioning, operation and end of life"
+     },
+     "kerja": {
+      "id": "Operasi, inspeksi, penanganan bahan bakar bekas, lalu dekomisioning; komitmennya sekitar 100 tahun.",
+      "en": "Operation, inspection, spent fuel management, then decommissioning; the commitment spans about 100 years."
+     },
+     "hasil": {
+      "id": "Sertifikat laik operasi, laporan produksi, rencana bongkar atau pembaruan.",
+      "en": "Operating worthiness certificate, production reports, decommissioning or repowering plan."
+     },
+     "putus": {
+      "id": "Di akhir umur teknis: perbarui, perpanjang, atau bongkar.",
+      "en": "At the end of technical life: repower, extend or decommission."
+     },
+     "lama": {
+      "min": 30,
+      "max": 60,
+      "satuan": "tahun",
+      "bukti": "kajian",
+      "sumber": "tdc",
+      "cakupan": {
+       "id": "PWR 60; SMR 30",
+       "en": "PWR 60; SMR 30"
+      }
+     },
+     "risiko": [
+      {
+       "id": "Kecelakaan, limbah, dan bahan bakar bekas.",
+       "en": "Accidents, waste and spent fuel."
+      }
+     ],
+     "izin": [
+      "uu-30-2009",
+      "pp-25-2021"
+     ],
+     "pihak": [
+      {
+       "id": "Pengembang",
+       "en": "Developer"
+      },
+      {
+       "id": "PLN",
+       "en": "PLN"
+      },
+      {
+       "id": "Kementerian ESDM",
+       "en": "Ministry of Energy and Mineral Resources"
+      }
+     ],
+     "bab43": 10
+    }
+   ],
+   "karakter": {
+    "bisa_diatur": "bisa_diatur_terbatas",
+    "faktor_kapasitas": {
+     "tipikal": null,
+     "min": null,
+     "max": null,
+     "satuan": "persen",
+     "cakupan": {
+      "id": "Katalog ESDM tidak mengisi faktor kapasitas; gangguan paksa 2 persen dan terencana 9 persen (PWR)",
+      "en": "The ESDM catalogue leaves capacity factor blank; 2 percent forced and 9 percent planned outage (PWR)"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "pola_harian": {
+     "id": "Umumnya rata sepanjang hari.",
+     "en": "Usually flat through the day."
+    },
+    "pola_musim": {
+     "id": "Tidak bergantung musim; berhenti terjadwal untuk isi bahan bakar dan pemeliharaan.",
+     "en": "Season independent; scheduled stops for refuelling and maintenance."
+    },
+    "naik_turun": {
+     "tipikal": 4,
+     "min": 3,
+     "max": 5,
+     "satuan": "persen kapasitas per menit",
+     "cakupan": {
+      "id": "PWR, beban minimum 25 persen; SMR darat 1,2",
+      "en": "PWR, 25 percent minimum load; land SMR 1.2"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "bantu_jaringan": {
+     "id": "Generator sinkron besar; unit besar juga menuntut cadangan sistem sebesar unit itu.",
+     "en": "Large synchronous generator; a big unit also requires matching system reserve."
+    },
+    "umur": {
+     "tipikal": 60,
+     "min": 30,
+     "max": 60,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "PWR 60; SMR 30",
+      "en": "PWR 60; SMR 30"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "waktu_bangun": {
+     "tipikal": 7.4,
+     "min": 4,
+     "max": 10,
+     "satuan": "tahun",
+     "cakupan": {
+      "id": "Konstruksi PWR (SMR acuan 9, rentang 8 sampai 12); program dari nol 10 sampai 15 tahun (IAEA)",
+      "en": "PWR construction (reference SMR 9, range 8 to 12); a programme from scratch takes 10 to 15 years (IAEA)"
+     },
+     "sumber": "tdc",
+     "bukti": "kajian"
+    },
+    "ukuran_umum": {
+     "id": "PWR 1.000 MW per unit; SMR acuan 80 MW per unit.",
+     "en": "PWR 1,000 MW per unit; reference SMR 80 MW per unit."
+    },
+    "lokasi": {
+     "id": "Tapak stabil dari gempa, dekat air pendingin dan jaringan kuat.",
+     "en": "Seismically sound site with cooling water and a strong grid."
+    },
+    "tanda": {
+     "id": "Pasokan besar dan rata dengan modal, waktu, dan kewajiban kelembagaan paling berat.",
+     "en": "Large steady supply with the heaviest capital, time and institutional obligations."
+    }
+   },
+   "cocok": [
+    {
+     "peran": "beban_dasar",
+     "tingkat": "cocok",
+     "alasan": {
+      "id": "Biaya tetap tinggi sehingga paling ekonomis bila jalan penuh.",
+      "en": "High fixed cost makes full output most economic."
+     },
+     "batas": {
+      "id": "Jaringan harus cukup besar menampung satu unit 1.000 MW.",
+      "en": "The grid must be large enough for a 1,000 MW unit."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "ikut_beban",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Bisa diatur 25 sampai 100 persen dengan 4 persen per menit.",
+      "en": "Can follow load from 25 to 100 percent at 4 percent per minute."
+     },
+     "batas": {
+      "id": "Dibatasi stabilitas teras dan aturan; menurunkan daya menaikkan biaya per kWh.",
+      "en": "Limited by core stability and regulation; turning down raises cost per kWh."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "pulau_kecil",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Butuh pengawasan, keamanan, dan ahli yang sama beratnya walau kecil.",
+      "en": "Even a small unit needs heavy oversight, security and expertise."
+     },
+     "batas": {
+      "id": "SMR belum punya rekam biaya yang mapan.",
+      "en": "SMRs lack an established cost record."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "panas_industri",
+     "tingkat": "bersyarat",
+     "alasan": {
+      "id": "Bisa memasok panas untuk kawasan industri.",
+      "en": "Can supply heat to industrial estates."
+     },
+     "batas": {
+      "id": "Jarak aman dan izin tambahan.",
+      "en": "Exclusion distance and extra licensing."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    },
+    {
+     "peran": "puncak",
+     "tingkat": "kurang",
+     "alasan": {
+      "id": "Modal besar tidak balik bila jarang jalan.",
+      "en": "Capital cannot be recovered on rare running."
+     },
+     "batas": {
+      "id": "Teknisnya bisa mengikuti beban.",
+      "en": "Technically it can follow load."
+     },
+     "sumber": "tdc",
+     "bukti": "analisis"
+    }
+   ],
+   "risiko": [
+    {
+     "risiko": {
+      "id": "Biaya dan jadwal",
+      "en": "Cost and schedule"
+     },
+     "tahap": "fase3",
+     "akibat": {
+      "id": "Proyek dibatalkan atau tarif naik.",
+      "en": "Cancellation or higher tariffs."
+     },
+     "cara_mengurangi": {
+      "id": "Rancangan selesai sebelum konstruksi, kontrak jelas, pembeli terikat.",
+      "en": "Finish design before construction, clear contracts, committed buyers."
+     },
+     "contoh": {
+      "bab40": [
+       "nuscale-cfpp"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Tata kelola dan politik",
+      "en": "Governance and politics"
+     },
+     "tahap": "fase1",
+     "akibat": {
+      "id": "PLTN selesai tetapi tidak dioperasikan.",
+      "en": "A finished plant never runs."
+     },
+     "cara_mengurangi": {
+      "id": "Proses terbuka, pengawas mandiri, dukungan lintas pemerintahan.",
+      "en": "Open process, independent regulator, cross-government support."
+     },
+     "contoh": {
+      "bab40": [
+       "bataan"
+      ]
+     }
+    },
+    {
+     "risiko": {
+      "id": "Keselamatan dan tapak",
+      "en": "Safety and site"
+     },
+     "tahap": "fase2",
+     "akibat": {
+      "id": "Pelepasan radiasi.",
+      "en": "Radiation release."
+     },
+     "cara_mengurangi": {
+      "id": "Kajian bahaya gempa dan tsunami, pengawas kompeten, rencana darurat.",
+      "en": "Seismic and tsunami assessment, competent regulator, emergency plans."
+     }
+    },
+    {
+     "risiko": {
+      "id": "Limbah dan bahan bakar bekas",
+      "en": "Waste and spent fuel"
+     },
+     "tahap": "operasi",
+     "akibat": {
+      "id": "Beban lintas generasi.",
+      "en": "Burden across generations."
+     },
+     "cara_mengurangi": {
+      "id": "Kebijakan dan dana pengelolaan sebelum operasi.",
+      "en": "Policy and funding before operation."
+     }
+    }
+   ]
+  }
+ }
+}

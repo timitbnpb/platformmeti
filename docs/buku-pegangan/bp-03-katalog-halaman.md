@@ -28,11 +28,11 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 | Proyek | Proyek dan pengadaan, Investasi dan pasar, Industri dan pasokan | 10 | 9 |
 | Kebijakan | Aturan dan izin, Target dan program, Isu dan politik | 11 | 11 |
 | Pelaku | Direktori, Peta pelaku, Tenaga kerja | 8 | 6 |
-| Data | Temuan dan indeks, Data dan metode, Terbitan dan rujukan, Belajar dan alat | 23 | 23 |
+| Data | Temuan dan indeks, Data dan metode, Terbitan dan rujukan, Belajar dan alat | 24 | 24 |
 | Kabar | Kabar, Agenda, Dokumentasi | 12 | 6 |
 | METI | Profil dan arah, Kerja organisasi | 5 | 4 |
 | Akun | Masuk dan daftar, Ruang anggota, Verifikasi, Kerja internal, Halaman sistem | 26 | 0 |
-| Total |  | 129 | 90 |
+| Total |  | 130 | 91 |
 
 ## Menambah halaman
 
@@ -1001,6 +1001,17 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Terkait: `/alat`, `/perizinan`, `/sertifikat_v`
 - Berkas: `public/panduan.html`, `public/panduan.js`, `public/langkah300.js`, `public/akademi.js`, `public/istilah.js`
 - Uji: `tests/panduan.test.mjs`, `tests/poin300.test.mjs`, `tests/akademi.test.mjs`, `tests/centang.test.mjs`, `tests/istilah.test.mjs`
+
+### `/panduan-proyek` Panduan proyek energi terbarukan
+
+- Pertanyaan: Apa yang dikerjakan dari awal sampai operasi, siapa yang dibutuhkan, dan izin apa yang harus ada?
+- Isi dan tab: Pilih satu dari sepuluh energi, lalu enam tab: tahap dan risiko, cara membuat, studi kelayakan, FEPCOM dan tim, konsorsium, istilah
+- Data: `public/data/panduan_proyek/` (sumber `data/panduan_proyek/`, dibangun `scripts/pipa/panduan_proyek.mjs` sesudah `istilah.mjs`)
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
+- Aksi: pilih energi dan ukuran, centang daftar studi kelayakan, cari istilah
+- Terkait: `/panduan`, `/perizinan`, `/hitung`
+- Berkas: `public/panduan-proyek.html`, `public/panduan-proyek.js`, `public/panduan-proyek.css`, `public/inti/panduan_taut.js`
+- Uji: `tests/panduan_proyek.test.mjs`
 
 ### `/alat` Kotak alat
 

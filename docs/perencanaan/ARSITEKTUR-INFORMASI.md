@@ -294,6 +294,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Data | Belajar dan alat | `/pengetahuan` | Pusat pengetahuan | ya | tidak |
 | Data | Belajar dan alat | `/kebutuhan` | Jawaban per kebutuhan | ya | tidak |
 | Data | Belajar dan alat | `/panduan` | Panduan | ya | tidak |
+| Data | Belajar dan alat | `/panduan-proyek` | Panduan proyek | ya | tidak |
 | Data | Belajar dan alat | `/alat` | Kotak alat | ya | tidak |
 | Data | Belajar dan alat | `/alat-3d` | Alat 3D | ya | tidak |
 | Data | Belajar dan alat | `/jenis-pembangkit` | Jenis pembangkit 3D | ya | tidak |

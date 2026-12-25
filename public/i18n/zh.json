@@ -8977,5 +8977,6 @@
  "alat3d.d.langkah.sebelum": "上一步",
  "alat3d.d.langkah.berikut": "下一步",
  "alat3d.d.langkah.otomatis": "自动播放",
- "alat3d.d.langkah.ke": "第 {n} 步，共 {total} 步"
+ "alat3d.d.langkah.ke": "第 {n} 步，共 {total} 步",
+ "ps.h.panduan-proyek": "项目指南"
 }

@@ -97,6 +97,9 @@ function gambarKepala(el, saya) {
     </div>`;
 }
 
+// halaman energi, topik, sertifikasi, kerja, regulasi, dan hitung mendapat tautan ke /panduan-proyek
+const PANDUAN = /^\/(surya|angin|hidro|panas-bumi|bioenergi|sampah-energi|baterai-ev|hidrogen|energi-laut|nuklir|topik|sertifikasi|kerja|regulasi|perizinan|hitung)(\/|$)/;
+
 function pasangPenangan(el, saya) {
   const tutupGrup = () => el.querySelectorAll(".jm-grup-tbl[aria-expanded=true]").forEach((b) => { b.setAttribute("aria-expanded", "false"); document.getElementById(b.getAttribute("aria-controls")).hidden = true; });
   document.addEventListener("click", (e) => { if (!e.target.closest(".jm-grup")) tutupGrup(); });
@@ -326,6 +329,7 @@ export async function mulaiHalaman() {
   if (saya.masuk) { catatHalaman(); pantauSesi(); }
   const jalurIni = location.pathname.replace(/\/$/, "");
   if (saya.masuk && JALUR_ANALISIS.has(jalurIni)) import("/inti/analisis_halaman.js").then((m) => m.pasangAnalisisHalaman(jalurIni)).catch(() => {});
+  if (PANDUAN.test(jalurIni)) import("/inti/panduan_taut.js").then((m) => m.pasangPanduanTaut()).catch(() => {});
   if (saya.masuk) import("/inti/angka_bicara.js").then((m) => m.pasangAngkaBicara()).catch(() => {}); // angka bicara dan risiko sektor, dimuat malas di kaki halaman
   ringkasOtomatis();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});

@@ -13,7 +13,7 @@ import { muatTeks, tt } from "/info_kerangka.js";
 
 const PER = 24;
 const IK_KAT = { teknis: "petir", satuan: "kalkulator", aturan: "palu", uang: "kartu", lembaga: "gedung", rencana: "kompas", metode: "metode" };
-const IK_SUMBER = { topik: "topik", pasal: "palu", metode: "metode", umum: "info" };
+const IK_SUMBER = { topik: "topik", pasal: "palu", metode: "metode", umum: "info", proyek: "jam" };
 const S = { d: null, q: "", h: "", k: "", hal: 1, sorot: "", tiket: 0 };
 const $ = (id) => document.getElementById(id);
 const norm = (s) => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
@@ -36,7 +36,7 @@ const saring = () => {
   const q = norm(S.q.trim());
   return S.d.istilah.filter((x) => (!S.h || x._h === S.h) && (!S.k || x.kat === S.k) && (!q || x._q.includes(q)));
 };
-const labelSumber = (s) => s.jenis === "topik" ? t("is2.s.topik", { t: L(s.judul) }) : s.jenis === "pasal" ? t("is2.s.pasal", { r: s.judul || s.ref, p: s.pasal }) : s.jenis === "metode" ? t("is2.s.metode") : t("is2.s.umum");
+const labelSumber = (s) => s.jenis === "topik" ? t("is2.s.topik", { t: L(s.judul) }) : s.jenis === "pasal" ? t("is2.s.pasal", { r: s.judul || s.ref, p: s.pasal }) : s.jenis === "metode" ? t("is2.s.metode") : s.jenis === "proyek" ? t("is2.s.proyek") : t("is2.s.umum");
 
 function kartu(x) {
   const sumber = x.sumber.slice(0, 3).map((s) => {

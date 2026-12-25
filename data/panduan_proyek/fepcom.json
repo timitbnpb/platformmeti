@@ -1,0 +1,2054 @@
+{
+ "diperiksa": "2026-12-25",
+ "catatan": [
+  {
+   "id": "Contoh perusahaan diambil dari direktori situs berdasarkan peran tercatat; bukan rekomendasi dan bukan bukti perusahaan itu mengerjakan proyek tertentu.",
+   "en": "Example companies come from the site directory by recorded role; not an endorsement nor proof of work on a given project."
+  },
+  {
+   "id": "Bukan nasihat hukum.",
+   "en": "Not legal advice."
+  }
+ ],
+ "huruf": {
+  "F": {
+   "nama": {
+    "id": "Pembiayaan",
+    "en": "Financing"
+   },
+   "isi": {
+    "id": "Menyusun model keuangan, mencari ekuitas dan pinjaman, menutup pembiayaan.",
+    "en": "Build the financial model, raise equity and debt, reach financial close."
+   },
+   "hasil": {
+    "id": "Model keuangan, term sheet, perjanjian kredit, financial close.",
+    "en": "Financial model, term sheet, loan agreements, financial close."
+   },
+   "pihak": {
+    "id": "Sponsor, bank, lembaga pembiayaan pembangunan, penjamin, penasihat keuangan dan hukum.",
+    "en": "Sponsors, banks, development finance institutions, guarantors, financial and legal advisers."
+   }
+  },
+  "E": {
+   "nama": {
+    "id": "Rekayasa",
+    "en": "Engineering"
+   },
+   "isi": {
+    "id": "Survei, studi kelayakan, rancangan dasar dan rinci, studi sambungan jaringan.",
+    "en": "Surveys, feasibility study, basic and detailed design, grid connection study."
+   },
+   "hasil": {
+    "id": "Laporan studi kelayakan, gambar dan spesifikasi, studi interkoneksi.",
+    "en": "Feasibility report, drawings and specifications, interconnection study."
+   },
+   "pihak": {
+    "id": "Konsultan teknik, penasihat teknis pemberi pinjaman, tim rancang kontraktor.",
+    "en": "Engineering consultants, lender's technical adviser, contractor design team."
+   }
+  },
+  "P": {
+   "nama": {
+    "id": "Pengadaan",
+    "en": "Procurement"
+   },
+   "isi": {
+    "id": "Memilih pemasok, memesan peralatan, uji pabrik, pengiriman, impor, verifikasi TKDN.",
+    "en": "Select suppliers, order equipment, factory tests, shipping, import, local content verification."
+   },
+   "hasil": {
+    "id": "Kontrak pasok, garansi pabrik, laporan uji pabrik, sertifikat TKDN.",
+    "en": "Supply contracts, manufacturer warranties, factory test reports, local content certificates."
+   },
+   "pihak": {
+    "id": "Kontraktor EPC atau pengembang, pabrikan, lembaga verifikasi TKDN, perusahaan angkutan.",
+    "en": "EPC contractor or developer, manufacturers, local content verifier, logistics firms."
+   }
+  },
+  "C": {
+   "nama": {
+    "id": "Konstruksi",
+    "en": "Construction"
+   },
+   "isi": {
+    "id": "Pekerjaan sipil, pemasangan, sambungan jaringan, komisioning.",
+    "en": "Civil works, installation, grid connection, commissioning."
+   },
+   "hasil": {
+    "id": "Pembangkit terpasang, sertifikat laik operasi, berita acara COD.",
+    "en": "Installed plant, operation worthiness certificate, COD record."
+   },
+   "pihak": {
+    "id": "Kontraktor EPC, subkontraktor sipil dan listrik, pengawas pemilik, lembaga inspeksi teknik.",
+    "en": "EPC contractor, civil and electrical subcontractors, owner's engineer, inspection body."
+   }
+  },
+  "O": {
+   "nama": {
+    "id": "Operasi",
+    "en": "Operation"
+   },
+   "isi": {
+    "id": "Menjalankan pembangkit, mengikuti perintah pengatur beban, menagih energi.",
+    "en": "Run the plant, follow dispatch, invoice energy."
+   },
+   "hasil": {
+    "id": "Energi terjual, laporan produksi, tagihan.",
+    "en": "Energy sold, production reports, invoices."
+   },
+   "pihak": {
+    "id": "Pemilik proyek atau operator O&M, dengan pengatur beban PLN.",
+    "en": "Project owner or O&M operator, with the PLN dispatcher."
+   }
+  },
+  "M": {
+   "nama": {
+    "id": "Pemeliharaan",
+    "en": "Maintenance"
+   },
+   "isi": {
+    "id": "Perawatan berkala, perbaikan, suku cadang, penggantian besar.",
+    "en": "Scheduled maintenance, repairs, spares, major replacements."
+   },
+   "hasil": {
+    "id": "Jadwal dan catatan perawatan, ketersediaan sesuai kontrak.",
+    "en": "Maintenance schedule and logs, contracted availability."
+   },
+   "pihak": {
+    "id": "Tim sendiri, kontraktor O&M, pabrikan lewat kontrak layanan.",
+    "en": "In-house team, O&M contractor, manufacturer service agreements."
+   }
+  }
+ },
+ "kontrak": [
+  {
+   "id": "epc",
+   "nama": "EPC",
+   "arti": {
+    "id": "Satu kontraktor merancang, membeli, dan membangun dengan harga dan jadwal yang disepakati. Pendanaan diurus pemilik.",
+    "en": "One contractor designs, procures and builds for an agreed price and schedule. The owner arranges funding."
+   },
+   "sumber": []
+  },
+  {
+   "id": "epcf",
+   "nama": "EPC+F",
+   "arti": {
+    "id": "Kontraktor EPC juga membawa sumber pinjaman, sering dari negara asalnya. Utang tetap ditanggung pemilik; harga EPC dan syarat pinjaman perlu dibandingkan terpisah.",
+    "en": "The EPC contractor also brings a lender, often from its home country. The owner still carries the debt; compare EPC price and loan terms separately."
+   },
+   "sumber": []
+  },
+  {
+   "id": "fepcom",
+   "nama": "FEPCOM",
+   "arti": {
+    "id": "Istilah pasar untuk paket pembiayaan, rekayasa, pengadaan, konstruksi, operasi, dan pemeliharaan dalam satu pihak atau konsorsium. Isinya ditentukan kontrak, tidak didefinisikan peraturan yang diperiksa.",
+    "en": "Market term bundling financing, engineering, procurement, construction, operation and maintenance in one party or consortium. The contract defines it; no regulation checked here does."
+   },
+   "sumber": []
+  },
+  {
+   "id": "om",
+   "nama": "O&M",
+   "arti": {
+    "id": "Operator menjalankan dan merawat pembangkit dengan bayaran tetap, per kWh, atau campuran, dengan jaminan ketersediaan.",
+    "en": "An operator runs and maintains the plant for a fixed, per-kWh or mixed fee, with availability guarantees."
+   },
+   "sumber": []
+  },
+  {
+   "id": "boo",
+   "nama": "BOO",
+   "arti": {
+    "id": "Bangun, miliki, operasikan. Pola dasar PJBL energi terbarukan (Permen ESDM 5/2025 Pasal 6); pola lain boleh disepakati.",
+    "en": "Build, own, operate. Default PPA pattern for renewables (MEMR Reg. 5/2025 art. 6); other patterns may be agreed."
+   },
+   "sumber": [
+    "esdm5"
+   ]
+  },
+  {
+   "id": "boot",
+   "nama": "BOOT",
+   "arti": {
+    "id": "Bangun, miliki, operasikan, lalu serahkan pada akhir masa kontrak.",
+    "en": "Build, own, operate, then transfer at the end of the term."
+   },
+   "sumber": []
+  },
+  {
+   "id": "bot",
+   "nama": "BOT",
+   "arti": {
+    "id": "Bangun, operasikan, lalu serahkan; hak milik selama masa operasi diatur kontrak.",
+    "en": "Build, operate, transfer; ownership during operation is set by contract."
+   },
+   "sumber": []
+  },
+  {
+   "id": "kpbu",
+   "nama": "KPBU",
+   "arti": {
+    "id": "Kerja sama pemerintah dengan badan usaha untuk layanan infrastruktur, dengan pembayaran pengguna atau pembayaran ketersediaan, dan dapat dijamin PT PII. Dasar: Perpres 38/2015 (teks tidak dibuka; masih dirujuk sebagai dasar pada 2026).",
+    "en": "Public private partnership with user fees or availability payments, optionally guaranteed by IIGF. Basis: Perpres 38/2015 (text not opened; still cited as the basis in 2026)."
+   },
+   "sumber": []
+  },
+  {
+   "id": "sewa",
+   "nama": "Sewa / leasing",
+   "arti": {
+    "id": "Pelanggan membayar sewa atau per kWh atas peralatan milik penyedia, umum pada PLTS atap dan captive. Listrik untuk dijual ke pihak lain tunduk pada izin usaha ketenagalistrikan.",
+    "en": "The customer pays rent or per kWh for provider-owned equipment, common for rooftop and captive solar. Selling power to others requires an electricity business licence."
+   },
+   "sumber": []
+  }
+ ],
+ "pjbl": {
+  "sumber": [
+   "esdm5"
+  ],
+  "berlaku_untuk": {
+   "id": "PLTP, PLTA, PLTS, PLTB, PLTBm, PLTBg, energi laut, BBN. PSEL diatur Perpres 109/2025.",
+   "en": "Geothermal, hydro, solar, wind, biomass, biogas, ocean, biofuel. Waste-to-energy follows Perpres 109/2025."
+  },
+  "risiko_pln": {
+   "pasal": "9 ayat (1)",
+   "isi": [
+    {
+     "id": "Kebutuhan listrik atau beban",
+     "en": "Power demand"
+    },
+    {
+     "id": "Kesiapan transmisi dan distribusi",
+     "en": "Transmission and distribution readiness"
+    },
+    {
+     "id": "Volatilitas nilai tukar",
+     "en": "Exchange rate volatility"
+    }
+   ]
+  },
+  "risiko_pengembang": {
+   "pasal": "9 ayat (2)",
+   "isi": [
+    {
+     "id": "Pembebasan lahan",
+     "en": "Land acquisition"
+    },
+    {
+     "id": "Perizinan, termasuk lingkungan dan ruang",
+     "en": "Permits, including environmental and spatial"
+    },
+    {
+     "id": "Ketepatan jadwal",
+     "en": "Construction schedule"
+    },
+    {
+     "id": "Konvertibilitas mata uang",
+     "en": "Currency convertibility"
+    },
+    {
+     "id": "Performa pembangkit",
+     "en": "Plant performance"
+    },
+    {
+     "id": "Ketersediaan dan biaya bahan bakar (biomassa, biogas, BBN, panas bumi)",
+     "en": "Fuel availability and cost (biomass, biogas, biofuel, geothermal)"
+    }
+   ]
+  },
+  "jaminan": [
+   {
+    "nama": {
+     "id": "Jaminan pelaksanaan proyek",
+     "en": "Performance security"
+    },
+    "isi": {
+     "id": "Paling banyak 10% dari biaya proyek, dibagi paling banyak 3 dokumen, diserahkan saat tanggal efektif PJBL.",
+     "en": "At most 10% of project cost, in no more than 3 instruments, delivered at PPA effective date."
+    },
+    "pasal": "10"
+   },
+   {
+    "nama": {
+     "id": "Denda terlambat COD",
+     "en": "COD delay damages"
+    },
+    "isi": {
+     "id": "Dihitung per hari, paling banyak 180 hari kalender. PLN boleh mengakhiri PJBL bila denda mencapai batas.",
+     "en": "Per day, capped at 180 calendar days. PLN may terminate once the cap is reached."
+    },
+    "pasal": "14, 25"
+   },
+   {
+    "nama": {
+     "id": "Larangan alih saham sampai COD",
+     "en": "Share lock-up until COD"
+    },
+    "isi": {
+     "id": "Saham perusahaan proyek tidak boleh dialihkan sebelum COD, kecuali ke afiliasi yang dimiliki lebih dari 90% oleh sponsor atau lewat hak ambil alih pemberi pinjaman; pengalihan butuh persetujuan tertulis PLN.",
+     "en": "Project company shares may not be transferred before COD, except to an affiliate over 90% owned by the sponsor or via lender step-in; a transfer needs PLN's written consent."
+    },
+    "pasal": "26"
+   },
+   {
+    "nama": {
+     "id": "Listrik tidak diserap",
+     "en": "Curtailment"
+    },
+    "isi": {
+     "id": "Pembatasan oleh PLN karena pemeliharaan atau darurat dibayar sesuai masa tenggang PJBL.",
+     "en": "Curtailment by PLN for maintenance or emergencies is paid subject to the PPA grace period."
+    },
+    "pasal": "8, 17, 18"
+   }
+  ],
+  "jangka": {
+   "isi": {
+    "id": "Paling lama 30 tahun sejak COD, dapat diperpanjang.",
+    "en": "Up to 30 years from COD, extendable."
+   },
+   "pasal": "5"
+  },
+  "pembayaran": {
+   "isi": {
+    "id": "Rupiah dengan kurs JISDOR sehari sebelum bayar.",
+    "en": "Rupiah at the JISDOR rate of the previous day."
+   },
+   "pasal": "19"
+  }
+ },
+ "jaminan_epc": {
+  "status": "analisis",
+  "isi": {
+   "id": "Kontrak EPC lazim memuat jaminan uang muka, jaminan pelaksanaan, jaminan masa pemeliharaan, garansi kinerja dengan denda, dan asuransi konstruksi. Persentasenya dinegosiasikan.",
+   "en": "EPC contracts usually carry advance payment, performance and maintenance bonds, performance guarantees with damages, and construction insurance. Percentages are negotiated."
+  },
+  "persen": null,
+  "alasan": {
+   "id": "Tidak ada sumber terbuka untuk persentase jaminan EPC.",
+   "en": "No open source for EPC bond percentages."
+  }
+ },
+ "energi": {
+  "surya": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Modal hampir seluruhnya di depan; pinjaman bergantung pada PJBL dan data iradiasi.",
+      "en": "Upfront cost dominates; debt depends on the PPA and irradiance data."
+     },
+     "contoh": [
+      {
+       "id": "p_a235c21f23",
+       "nama": "PT Sarana Multi Infrastruktur (Persero)"
+      },
+      {
+       "id": "p_45c7d8a27f",
+       "nama": "Masdar"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "E": {
+     "isi": {
+      "id": "Studi iradiasi, tata letak modul, rasio DC/AC, struktur atau pelampung.",
+      "en": "Irradiance study, layout, DC/AC ratio, mounting or floats."
+     },
+     "contoh": [
+      {
+       "id": "en_00164ba50a",
+       "nama": "Mott MacDonald"
+      },
+      {
+       "id": "en_8f25170bad",
+       "nama": "DNV"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "P": {
+     "isi": {
+      "id": "Modul, inverter, struktur, kabel, trafo; SNI modul dan TKDN.",
+      "en": "Modules, inverters, structures, cables, transformers; SNI and local content."
+     },
+     "contoh": [
+      {
+       "id": "en_e7d96993c7",
+       "nama": "Sungrow"
+      },
+      {
+       "id": "p_e09699d02c",
+       "nama": "PT Wijaya Karya Industri & Energi"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "C": {
+     "isi": {
+      "id": "Perataan lahan atau jangkar terapung, pemasangan cepat dan berulang.",
+      "en": "Grading or floating anchors, fast repetitive installation."
+     },
+     "contoh": [
+      {
+       "id": "p_236f2f34ab",
+       "nama": "PT Xurya Daya Indonesia"
+      },
+      {
+       "id": "p_1848d9c52b",
+       "nama": "PT Adhi Karya (Persero) Tbk"
+      },
+      {
+       "id": "en_babe1b2206",
+       "nama": "PowerChina"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "O": {
+     "isi": {
+      "id": "Pantau jarak jauh, rasio kinerja.",
+      "en": "Remote monitoring, performance ratio."
+     },
+     "contoh": [
+      {
+       "id": "p_ff7a390a42",
+       "nama": "PT PLN Nusantara Power"
+      },
+      {
+       "id": "p_236f2f34ab",
+       "nama": "PT Xurya Daya Indonesia"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "M": {
+     "isi": {
+      "id": "Cuci modul, ganti inverter, potong vegetasi.",
+      "en": "Module cleaning, inverter replacement, vegetation control."
+     },
+     "contoh": [
+      {
+       "id": "p_236f2f34ab",
+       "nama": "PT Xurya Daya Indonesia"
+      }
+     ],
+     "contoh_alasan": null
+    }
+   },
+   "bentuk_kontrak": [
+    "boo",
+    "epc",
+    "sewa",
+    "om"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Lahan, serapan jaringan, mutu modul.",
+     "en": "Land, grid absorption, module quality."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "global": true,
+    "tahun": 2023,
+    "nilai": {
+     "balance_of_system_dan_lain_pct": 61,
+     "modul_dan_inverter_pct_EST": 39
+    },
+    "catatan": {
+     "id": "PLTS skala utilitas, rata-rata dunia. 39% adalah sisa hitungan sendiri (EST).",
+     "en": "Utility-scale PV, global average. The 39% is our own remainder (EST)."
+    },
+    "sumber": [
+     "rpgc"
+    ]
+   },
+   "urutan": [
+    {
+     "tahap": "pra",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [
+    "esdm5",
+    "p112"
+   ],
+   "keselamatan": {
+    "isi": {
+     "id": "Rangkaian DC tetap bertegangan selama terkena cahaya (busur api, sengatan); kerja di atap; risiko tenggelam pada PLTS terapung.",
+     "en": "DC strings stay live while illuminated (arc, shock); roof work; drowning risk on floating plants."
+    },
+    "status": "analisis"
+   }
+  },
+  "bayu": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Pemberi pinjaman meminta data angin terukur setidaknya satu tahun (analisis).",
+      "en": "Lenders ask for at least a year of measured wind data (analysis)."
+     },
+     "contoh": [
+      {
+       "id": "in_9a375db244",
+       "nama": "Asian Development Bank"
+      },
+      {
+       "id": "p_45c7d8a27f",
+       "nama": "Masdar"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "E": {
+     "isi": {
+      "id": "Pengukuran angin, tata letak turbin, jalur angkut, studi stabilitas jaringan.",
+      "en": "Wind measurement, turbine layout, transport route, grid stability study."
+     },
+     "contoh": [
+      {
+       "id": "en_8f25170bad",
+       "nama": "DNV"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "P": {
+     "isi": {
+      "id": "Turbin satu paket dari pabrikan bersertifikat IEC 61400; menara dan bilah butuh angkutan khusus.",
+      "en": "Turbines from an IEC 61400 certified maker; towers and blades need special transport."
+     },
+     "contoh": [
+      {
+       "id": "en_99265x2651",
+       "nama": "Vestas"
+      },
+      {
+       "id": "en_26327x1969",
+       "nama": "Goldwind"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "C": {
+     "isi": {
+      "id": "Jalan akses, fondasi, derek berat.",
+      "en": "Access roads, foundations, heavy cranes."
+     },
+     "contoh": [
+      {
+       "id": "en_babe1b2206",
+       "nama": "PowerChina"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "O": {
+     "isi": {
+      "id": "Operasi jarak jauh lewat SCADA.",
+      "en": "Remote SCADA operation."
+     },
+     "contoh": [
+      {
+       "id": "p_ef20787d46",
+       "nama": "Vena Energy"
+      },
+      {
+       "id": "in_0b9f1d6242",
+       "nama": "UPC Renewables"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "M": {
+     "isi": {
+      "id": "Kontrak layanan jangka panjang dengan pabrikan.",
+      "en": "Long-term service agreement with the maker."
+     },
+     "contoh": [
+      {
+       "id": "en_99265x2651",
+       "nama": "Vestas"
+      }
+     ],
+     "contoh_alasan": null
+    }
+   },
+   "bentuk_kontrak": [
+    "boo",
+    "epc",
+    "om"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Sumber angin, logistik, lahan.",
+     "en": "Wind resource, logistics, land."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "nilai": null,
+    "alasan": {
+     "id": "Porsi biaya per huruf FEPCOM tidak ditemukan pada sumber yang dibuka.",
+     "en": "No cost share per FEPCOM letter found in the sources opened."
+    }
+   },
+   "urutan": [
+    {
+     "tahap": "pra",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "ukur",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [
+    "esdm5",
+    "p112"
+   ],
+   "keselamatan": {
+    "isi": {
+     "id": "Kerja di ketinggian, angkat berat, cuaca dan petir, listrik tegangan tinggi.",
+     "en": "Work at height, heavy lifts, weather and lightning, high voltage."
+    },
+    "status": "analisis"
+   }
+  },
+  "hidro": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Tenor panjang dibutuhkan karena sipil besar dan masa bangun lama (analisis).",
+      "en": "Long tenor is needed for heavy civil works and long construction (analysis)."
+     },
+     "contoh": [
+      {
+       "id": "p_a235c21f23",
+       "nama": "PT Sarana Multi Infrastruktur (Persero)"
+      },
+      {
+       "id": "in_9a375db244",
+       "nama": "Asian Development Bank"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "E": {
+     "isi": {
+      "id": "Hidrologi, geologi, rancangan bendung, terowongan, rumah pembangkit.",
+      "en": "Hydrology, geology, weir, tunnel and powerhouse design."
+     },
+     "contoh": [
+      {
+       "id": "en_00164ba50a",
+       "nama": "Mott MacDonald"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "P": {
+     "isi": {
+      "id": "Turbin, generator, pintu air, pipa pesat.",
+      "en": "Turbines, generators, gates, penstocks."
+     },
+     "contoh": [
+      {
+       "id": "en_eb48793c13",
+       "nama": "Andritz"
+      },
+      {
+       "id": "en_a3c5388685",
+       "nama": "Voith"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "C": {
+     "isi": {
+      "id": "Porsi sipil besar; risiko geologi bawah tanah.",
+      "en": "Civil-heavy; underground geology risk."
+     },
+     "contoh": [
+      {
+       "id": "p_a363064837",
+       "nama": "PT Wijaya Karya (Persero) Tbk"
+      },
+      {
+       "id": "en_babe1b2206",
+       "nama": "PowerChina"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "O": {
+     "isi": {
+      "id": "Pengaturan air dan beban.",
+      "en": "Water and load management."
+     },
+     "contoh": [
+      {
+       "id": "pm_00b67x9e389",
+       "nama": "PT Poso Energy"
+      },
+      {
+       "id": "pm_96562xbec1f",
+       "nama": "PT Hadji Kalla"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "M": {
+     "isi": {
+      "id": "Sedimen, keausan turbin.",
+      "en": "Sediment and turbine wear."
+     },
+     "contoh": [
+      {
+       "id": "en_eb48793c13",
+       "nama": "Andritz"
+      }
+     ],
+     "contoh_alasan": null
+    }
+   },
+   "bentuk_kontrak": [
+    "boo",
+    "boot",
+    "kpbu",
+    "epc"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Geologi, debit, lahan, jadwal.",
+     "en": "Geology, flow, land, schedule."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "nilai": null,
+    "alasan": {
+     "id": "Porsi biaya per huruf FEPCOM tidak ditemukan pada sumber yang dibuka.",
+     "en": "No cost share per FEPCOM letter found in the sources opened."
+    }
+   },
+   "urutan": [
+    {
+     "tahap": "pra",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "hidrologi",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [
+    "esdm5",
+    "p112"
+   ],
+   "keselamatan": {
+    "isi": {
+     "id": "Pelepasan air tiba-tiba, tenggelam, ruang terbatas, runtuhan terowongan dan longsor.",
+     "en": "Sudden water releases, drowning, confined spaces, tunnel collapse and landslides."
+    },
+    "status": "analisis"
+   }
+  },
+  "panas_bumi": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Eksplorasi dibiayai ekuitas atau dana pemerintah; pinjaman masuk setelah cadangan terbukti.",
+      "en": "Exploration is funded with equity or public money; debt follows proven reserves."
+     },
+     "contoh": [
+      {
+       "id": "p_a235c21f23",
+       "nama": "PT Sarana Multi Infrastruktur (Persero)"
+      },
+      {
+       "id": "in_9a375db244",
+       "nama": "Asian Development Bank"
+      },
+      {
+       "id": "in_102d767a80",
+       "nama": "Sumitomo Mitsui Banking Corporation"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "E": {
+     "isi": {
+      "id": "Survei geosains, rancangan sumur, model reservoir, sistem uap.",
+      "en": "Geoscience survey, well design, reservoir model, steam system."
+     },
+     "contoh": [
+      {
+       "id": "en_00164ba50a",
+       "nama": "Mott MacDonald"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "P": {
+     "isi": {
+      "id": "Rig dan jasa bor, casing, turbin dan pemisah uap.",
+      "en": "Rig and drilling services, casing, turbines, separators."
+     },
+     "contoh": [
+      {
+       "id": "en_35453c105a",
+       "nama": "Ormat"
+      },
+      {
+       "id": "en_a811f09966",
+       "nama": "Fuji Electric"
+      },
+      {
+       "id": "en_8a7adde233",
+       "nama": "Toshiba Energy Systems & Solutions"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "C": {
+     "isi": {
+      "id": "Pengeboran sumur, jalur pipa uap, pembangkit.",
+      "en": "Well drilling, steam gathering, power plant."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "organisasi.json belum mencatat kontraktor EPC panas bumi; PT Rekayasa Industri (EPCC Muara Laboh) belum ada di direktori.",
+      "en": "organisasi.json records no geothermal EPC contractor; PT Rekayasa Industri (Muara Laboh EPCC) is not listed."
+     }
+    },
+    "O": {
+     "isi": {
+      "id": "Kelola reservoir dan reinjeksi.",
+      "en": "Reservoir management and reinjection."
+     },
+     "contoh": [
+      {
+       "id": "p_dda1e51dae",
+       "nama": "PT Pertamina Geothermal Energy Tbk"
+      },
+      {
+       "id": "p_c6c4e478c0",
+       "nama": "PT Supreme Energy"
+      },
+      {
+       "id": "p_7a803f3b71",
+       "nama": "PT Star Energy Geothermal"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "M": {
+     "isi": {
+      "id": "Sumur pengganti, kerak, korosi.",
+      "en": "Make-up wells, scaling, corrosion."
+     },
+     "contoh": [
+      {
+       "id": "p_dda1e51dae",
+       "nama": "PT Pertamina Geothermal Energy Tbk"
+      }
+     ],
+     "contoh_alasan": null
+    }
+   },
+   "bentuk_kontrak": [
+    "boo",
+    "boot",
+    "epc",
+    "om"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Sumber daya bawah tanah, biaya bor, waktu.",
+     "en": "Subsurface resource, drilling cost, time."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "tahun": 2023,
+    "nilai": {
+     "peralatan_pct": 60,
+     "pemasangan_pct": 40,
+     "rentang_peralatan_pct": [
+      40,
+      70
+     ],
+     "rentang_pemasangan_pct": [
+      30,
+      50
+     ]
+    },
+    "catatan": {
+     "id": "PLTP besar (flash atau uap kering), katalog teknologi Indonesia, data 2023 dalam USD 2022. Nilai investasi sudah termasuk eksplorasi dan konfirmasi.",
+     "en": "Large geothermal (flash or dry steam), Indonesian catalogue, 2023 data in 2022 USD. Investment cost includes exploration and confirmation."
+    },
+    "sumber": [
+     "tdc"
+    ]
+   },
+   "urutan": [
+    {
+     "tahap": "survei",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "eksplorasi",
+     "fepcom": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "bor_eksplorasi",
+     "fepcom": [
+      "E",
+      "C",
+      "F"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "sumur",
+     "fepcom": [
+      "C"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    },
+    {
+     "tahap": "pengganti",
+     "fepcom": [
+      "C",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [
+    "esdm5",
+    "p112"
+   ],
+   "keselamatan": {
+    "isi": {
+     "id": "Gas H2S (beracun, mengendap di tempat rendah), semburan liar saat mengebor, uap dan fluida panas, longsor.",
+     "en": "H2S gas (toxic, pools in low areas), well blowout while drilling, hot steam and brine, landslides."
+    },
+    "status": "analisis"
+   }
+  },
+  "bioenergi": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Pemberi pinjaman menilai kontrak pasok bahan bakar.",
+      "en": "Lenders assess the fuel supply contract."
+     },
+     "contoh": [
+      {
+       "id": "p_a235c21f23",
+       "nama": "PT Sarana Multi Infrastruktur (Persero)"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "E": {
+     "isi": {
+      "id": "Neraca bahan bakar, pilihan ketel atau digester, emisi.",
+      "en": "Fuel balance, boiler or digester choice, emissions."
+     },
+     "contoh": [
+      {
+       "id": "p_039ffe3689",
+       "nama": "PT Surveyor Indonesia (ID Survey)"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "P": {
+     "isi": {
+      "id": "Ketel, digester, mesin gas, penanganan bahan bakar.",
+      "en": "Boiler, digester, gas engine, fuel handling."
+     },
+     "contoh": [
+      {
+       "id": "en_f852bce1ed",
+       "nama": "Sumitomo SHI FW"
+      },
+      {
+       "id": "en_40ff04513d",
+       "nama": "EnviTec Biogas"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "C": {
+     "isi": {
+      "id": "Gudang bahan bakar, instalasi proses.",
+      "en": "Fuel storage, process plant."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "O": {
+     "isi": {
+      "id": "Pasokan harian menentukan produksi.",
+      "en": "Daily supply drives output."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "M": {
+     "isi": {
+      "id": "Pembersihan ketel, mesin, digester.",
+      "en": "Boiler, engine and digester upkeep."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    }
+   },
+   "bentuk_kontrak": [
+    "boo",
+    "epc",
+    "om"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Pasokan dan harga bahan bakar.",
+     "en": "Fuel supply and price."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "nilai": null,
+    "alasan": {
+     "id": "Porsi biaya per huruf FEPCOM tidak ditemukan pada sumber yang dibuka.",
+     "en": "No cost share per FEPCOM letter found in the sources opened."
+    }
+   },
+   "urutan": [
+    {
+     "tahap": "pra",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "pasok",
+     "fepcom": [
+      "E",
+      "P"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [
+    "esdm5",
+    "p112"
+   ],
+   "keselamatan": {
+    "isi": {
+     "id": "Metana mudah meledak; H2S dan CO2 di digester dan ruang terbatas; kebakaran debu bahan bakar; bejana bertekanan.",
+     "en": "Explosive methane; H2S and CO2 in digesters and confined spaces; fuel dust fires; pressure vessels."
+    },
+    "status": "analisis"
+   }
+  },
+  "sampah_energi": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Pendapatan dari listrik USD 0,20 per kWh (Perpres 109/2025 Pasal 19); investasi lewat Danantara dan mitra.",
+      "en": "Revenue from power at USD 0.20/kWh (Perpres 109/2025 art. 19); investment via Danantara and partners."
+     },
+     "contoh": [
+      {
+       "id": "l_43f00f6a72",
+       "nama": "Badan Pengelola Investasi Daya Anagata Nusantara"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "E": {
+     "isi": {
+      "id": "Karakter dan kalor sampah, teknologi tungku, gas buang.",
+      "en": "Waste composition and calorific value, furnace technology, flue gas."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "P": {
+     "isi": {
+      "id": "Tungku, ketel, turbin, pengendali emisi.",
+      "en": "Grate, boiler, turbine, emission controls."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "C": {
+     "isi": {
+      "id": "Lahan pinjam pakai dari pemda; konstruksi oleh badan usaha pengembang.",
+      "en": "Land lent by local government; construction by the developer."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "O": {
+     "isi": {
+      "id": "Pengolahan 30 tahun dengan pasokan sampah dari pemda.",
+      "en": "30 years of treatment with waste delivered by local government."
+     },
+     "contoh": [
+      {
+       "id": "p_0ed65b38b8",
+       "nama": "PT Daya Energi Bersih Nusantara (Denera)"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "M": {
+     "isi": {
+      "id": "Perawatan tungku dan alat emisi, penanganan abu.",
+      "en": "Grate and emission system upkeep, ash handling."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    }
+   },
+   "bentuk_kontrak": [
+    "boo",
+    "epc",
+    "om"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Volume dan mutu sampah, penerimaan warga, emisi.",
+     "en": "Waste volume and quality, community acceptance, emissions."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "nilai": null,
+    "alasan": {
+     "id": "Porsi biaya per huruf FEPCOM tidak ditemukan pada sumber yang dibuka.",
+     "en": "No cost share per FEPCOM letter found in the sources opened."
+    }
+   },
+   "urutan": [
+    {
+     "tahap": "pra",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "jaminan",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "pemilihan",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [
+    "p109"
+   ],
+   "keselamatan": {
+    "isi": {
+     "id": "Metana dari timbunan, kebakaran bunker sampah, gas buang beracun, abu, bejana bertekanan.",
+     "en": "Methane from waste, waste bunker fires, toxic flue gas, ash, pressure vessels."
+    },
+    "status": "analisis"
+   }
+  },
+  "penyimpanan": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Pendapatan bergantung pada jasa yang dikontrakkan; sering digabung dengan PLTS atau PLTB.",
+      "en": "Revenue depends on contracted services; often bundled with solar or wind."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "E": {
+     "isi": {
+      "id": "Ukuran daya dan energi, proteksi kebakaran, kendali.",
+      "en": "Power and energy sizing, fire protection, controls."
+     },
+     "contoh": [
+      {
+       "id": "en_8f25170bad",
+       "nama": "DNV"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "P": {
+     "isi": {
+      "id": "Sel, PCS, sistem kendali; garansi degradasi.",
+      "en": "Cells, PCS, control system; degradation warranty."
+     },
+     "contoh": [
+      {
+       "id": "en_623de51d6c",
+       "nama": "Hithium Energy Storage Technology"
+      },
+      {
+       "id": "en_e7d96993c7",
+       "nama": "Sungrow"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "C": {
+     "isi": {
+      "id": "Kontainer modular atau bendungan untuk PLTA pompa.",
+      "en": "Modular containers, or reservoirs for pumped storage."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "O": {
+     "isi": {
+      "id": "Jadwal isi dan lepas sesuai dispatch.",
+      "en": "Charge and discharge per dispatch."
+     },
+     "contoh": [
+      {
+       "id": "p_ff7a390a42",
+       "nama": "PT PLN Nusantara Power"
+      },
+      {
+       "id": "p_5a2e7d0c63",
+       "nama": "PT PLN Indonesia Power"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "M": {
+     "isi": {
+      "id": "Penambahan kapasitas saat baterai menurun.",
+      "en": "Capacity augmentation as cells degrade."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    }
+   },
+   "bentuk_kontrak": [
+    "boo",
+    "epc",
+    "om"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Degradasi, keselamatan kebakaran, aturan tarif jasa.",
+     "en": "Degradation, fire safety, service tariff rules."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "nilai": null,
+    "alasan": {
+     "id": "Porsi biaya per huruf FEPCOM tidak ditemukan pada sumber yang dibuka.",
+     "en": "No cost share per FEPCOM letter found in the sources opened."
+    }
+   },
+   "urutan": [
+    {
+     "tahap": "peran",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [],
+   "keselamatan": {
+    "isi": {
+     "id": "Tegangan DC tinggi; baterai bisa mengalami panas tak terkendali, mengeluarkan gas beracun, dan menyala kembali.",
+     "en": "High DC voltage; batteries can enter thermal runaway, emit toxic gas and reignite."
+    },
+    "status": "analisis"
+   }
+  },
+  "hidrogen": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Perlu kontrak pembeli hidrogen atau turunannya sebelum pinjaman (analisis).",
+      "en": "A hydrogen offtake is needed before debt (analysis)."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "E": {
+     "isi": {
+      "id": "Neraca listrik dan air, rancangan elektrolisis, keselamatan gas.",
+      "en": "Power and water balance, electrolysis design, gas safety."
+     },
+     "contoh": [
+      {
+       "id": "en_8f25170bad",
+       "nama": "DNV"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "P": {
+     "isi": {
+      "id": "Elektroliser, kompresor, tangki.",
+      "en": "Electrolysers, compressors, tanks."
+     },
+     "contoh": [
+      {
+       "id": "en_297dd3c8ec",
+       "nama": "Sungrow Hydrogen"
+      },
+      {
+       "id": "en_c86d682f80",
+       "nama": "LONGi Hydrogen"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "C": {
+     "isi": {
+      "id": "Instalasi proses dengan standar bahaya gas.",
+      "en": "Process plant under gas hazard standards."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "O": {
+     "isi": {
+      "id": "Operasi mengikuti listrik terbarukan.",
+      "en": "Operation follows renewable supply."
+     },
+     "contoh": [
+      {
+       "id": "p_10e0dde689",
+       "nama": "PT Pertamina New & Renewable Energy"
+      }
+     ],
+     "contoh_alasan": null
+    },
+    "M": {
+     "isi": {
+      "id": "Ganti tumpukan sel elektroliser.",
+      "en": "Electrolyser stack replacement."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    }
+   },
+   "bentuk_kontrak": [
+    "epc",
+    "om",
+    "boo"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Pasar, biaya listrik, keselamatan.",
+     "en": "Market, power cost, safety."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "nilai": null,
+    "alasan": {
+     "id": "Porsi biaya per huruf FEPCOM tidak ditemukan pada sumber yang dibuka.",
+     "en": "No cost share per FEPCOM letter found in the sources opened."
+    }
+   },
+   "urutan": [
+    {
+     "tahap": "pra",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "pasok",
+     "fepcom": [
+      "E",
+      "P"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [],
+   "keselamatan": {
+    "isi": {
+     "id": "Mudah bocor dan menyala pada rentang campuran lebar, nyala sulit terlihat, tekanan tinggi.",
+     "en": "Leaks easily, ignites over a wide mixture range, near-invisible flame, high pressure."
+    },
+    "status": "analisis"
+   }
+  },
+  "energi_laut": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Tahap percontohan bergantung pada hibah dan ekuitas (analisis).",
+      "en": "Pilot stage depends on grants and equity (analysis)."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "E": {
+     "isi": {
+      "id": "Ukur arus dan gelombang, batimetri, rancangan tambat.",
+      "en": "Current and wave measurement, bathymetry, mooring design."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "P": {
+     "isi": {
+      "id": "Perangkat masih sedikit pemasok; kabel bawah laut.",
+      "en": "Few device suppliers; subsea cables."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "C": {
+     "isi": {
+      "id": "Pekerjaan laut dengan kapal khusus dan jendela cuaca.",
+      "en": "Marine works with special vessels and weather windows."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "O": {
+     "isi": {
+      "id": "Pantau jarak jauh.",
+      "en": "Remote monitoring."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "M": {
+     "isi": {
+      "id": "Korosi, biota menempel, akses kapal.",
+      "en": "Corrosion, fouling, vessel access."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    }
+   },
+   "bentuk_kontrak": [
+    "epc",
+    "om"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Kematangan teknologi, biaya kerja laut.",
+     "en": "Technology maturity, marine work cost."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "nilai": null,
+    "alasan": {
+     "id": "Porsi biaya per huruf FEPCOM tidak ditemukan pada sumber yang dibuka.",
+     "en": "No cost share per FEPCOM letter found in the sources opened."
+    }
+   },
+   "urutan": [
+    {
+     "tahap": "pra",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "ukur",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "pilot",
+     "fepcom": [
+      "E",
+      "C"
+     ]
+    },
+    {
+     "tahap": "fs",
+     "fepcom": [
+      "E",
+      "F"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "epc",
+     "fepcom": [
+      "E",
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [
+    "esdm5",
+    "p112"
+   ],
+   "keselamatan": {
+    "isi": {
+     "id": "Penyelaman, kerja kapal, tenggelam, kabel bawah laut bertegangan.",
+     "en": "Diving, vessel work, drowning, live subsea cables."
+    },
+    "status": "analisis"
+   }
+  },
+  "nuklir": {
+   "huruf": {
+    "F": {
+     "isi": {
+      "id": "Belum ada skema pembiayaan yang ditetapkan; jaminan negara dan vendor lazim di negara lain (analisis).",
+      "en": "No financing scheme set yet; state and vendor support are common elsewhere (analysis)."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "E": {
+     "isi": {
+      "id": "Studi tapak, keselamatan, izin Bapeten bertahap.",
+      "en": "Site studies, safety case, staged Bapeten licensing."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "P": {
+     "isi": {
+      "id": "Reaktor dari vendor tunggal, rantai mutu nuklir.",
+      "en": "Reactor from a single vendor, nuclear quality chain."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "C": {
+     "isi": {
+      "id": "Konstruksi dengan pengawasan mutu dan keselamatan berlapis.",
+      "en": "Construction under layered quality and safety oversight."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "O": {
+     "isi": {
+      "id": "Operator reaktor berlisensi.",
+      "en": "Licensed reactor operators."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    },
+    "M": {
+     "isi": {
+      "id": "Inspeksi berkala, pengisian bahan bakar, limbah.",
+      "en": "Periodic inspection, refuelling, waste."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh yang cocok di organisasi.json.",
+      "en": "No suitable example in organisasi.json yet."
+     }
+    }
+   },
+   "bentuk_kontrak": [
+    "epc",
+    "boo",
+    "om"
+   ],
+   "risiko_utama": {
+    "isi": {
+     "id": "Izin, penerimaan publik, biaya dan jadwal.",
+     "en": "Licensing, public acceptance, cost and schedule."
+    },
+    "status": "analisis"
+   },
+   "porsi_biaya": {
+    "nilai": null,
+    "alasan": {
+     "id": "Porsi biaya per huruf FEPCOM tidak ditemukan pada sumber yang dibuka.",
+     "en": "No cost share per FEPCOM letter found in the sources opened."
+    }
+   },
+   "urutan": [
+    {
+     "tahap": "fase1",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "fase2",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "lingkungan",
+     "fepcom": [
+      "E"
+     ]
+    },
+    {
+     "tahap": "kontrak",
+     "fepcom": [
+      "F",
+      "P"
+     ]
+    },
+    {
+     "tahap": "fase3",
+     "fepcom": [
+      "P",
+      "C"
+     ]
+    },
+    {
+     "tahap": "operasi",
+     "fepcom": [
+      "O",
+      "M"
+     ]
+    }
+   ],
+   "sumber": [],
+   "keselamatan": {
+    "isi": {
+     "id": "Radiasi, panas sisa setelah reaktor padam, bahan bakar bekas; diawasi Bapeten.",
+     "en": "Radiation, decay heat after shutdown, spent fuel; regulated by Bapeten."
+    },
+    "status": "analisis"
+   }
+  }
+ },
+ "sumber": {
+  "esdm5": {
+   "judul": "Permen ESDM 5/2025, pedoman PJBL pembangkit energi terbarukan",
+   "penerbit": "Kementerian ESDM (salinan JDIH BPK)",
+   "tahun": 2025,
+   "url": "https://peraturan.bpk.go.id/Download/378980/permen-esdm-no-5-tahun-2025.pdf",
+   "diperiksa": "2026-12-25",
+   "status": "berlaku"
+  },
+  "p109": {
+   "judul": "Perpres 109/2025, sampah perkotaan menjadi energi",
+   "penerbit": "Presiden RI",
+   "tahun": 2025,
+   "url": "https://peraturan.bpk.go.id/Details/334718",
+   "diperiksa": "2026-12-25",
+   "status": "berlaku"
+  },
+  "p112": {
+   "judul": "Perpres 112/2022, percepatan energi terbarukan",
+   "penerbit": "Presiden RI",
+   "tahun": 2022,
+   "url": "https://peraturan.bpk.go.id/Download/219946/Perpres%20Nomor%20112%20Tahun%202022.pdf",
+   "diperiksa": "2026-12-25",
+   "status": "berlaku"
+  },
+  "rpgc": {
+   "judul": "IRENA Insights: Renewable Power Generation Costs in 2023",
+   "penerbit": "IRENA",
+   "tahun": 2024,
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Presentations/Technology/2024/Oct/IRENAInsights_RPGC2023.pdf",
+   "diperiksa": "2026-12-25"
+  },
+  "tdc": {
+   "judul": "Technology Data for the Indonesian Power Sector 2024",
+   "penerbit": "ESDM, Danish Energy Agency, Ea",
+   "tahun": 2024,
+   "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf",
+   "diperiksa": "2026-12-25"
+  }
+ }
+}

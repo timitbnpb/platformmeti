@@ -37,7 +37,7 @@ export const SITUS = [
     { k: "temuan", hal: [["/pasar", "tingkat"], ["/insight", "insight"], ["/ruang-analisis", "kalkulator"], ["/analisis-lima", "kajian"], ["/indeks", "medali"], ["/banding", "banding"], ["/cerita", "putar"], ["/kalkulator-dampak", "suka"]] },
     { k: "metode", hal: [["/data", "tabel"], ["/dokumen-data", "pdf"], ["/metode", "metode"]] },
     { k: "rujukan", hal: [["/pustaka", "buku"], ["/topik", "wisuda"], ["/sejarah", "jejak"], ["/setor-dokumen", "unggah"]] },
-    { k: "belajar", hal: [["/kenapa", "energi-baru"], ["/pengetahuan", "ringkasan"], ["/kebutuhan", "tanya"], ["/panduan", "kamus"], ["/alat", "tablet"], ["/alat-3d", "laptop"], ["/jenis-pembangkit", "pabrik"], ["/hitung", "tambah"]] },
+    { k: "belajar", hal: [["/kenapa", "energi-baru"], ["/pengetahuan", "ringkasan"], ["/kebutuhan", "tanya"], ["/panduan", "kamus"], ["/panduan-proyek", "jam"], ["/alat", "tablet"], ["/alat-3d", "laptop"], ["/jenis-pembangkit", "pabrik"], ["/hitung", "tambah"]] },
   ] },
   { k: "kabar", ikon: "berita", sub: [
     { k: "kabar", hal: [["/berita", "siaran"], ["/siaran-pers", "lonceng"], ["/diskusi", "diskusi"], ["/siaran-pers-rinci", "siaran", X], ["/media", "kutip"], ["/media_baca", "kutip", X], ["/media_tulis", "ubah", X]] },

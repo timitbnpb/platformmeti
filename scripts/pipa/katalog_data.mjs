@@ -41,7 +41,7 @@ export const TEMA = [
     kredit_foto kredit-foto tentang-kredit event_mitra peristiwa_ebt`) },
   { id: 'meti', ikon: 'perisai', berkas: daftar(`akademi meti-wilayah mitra-meti pengurus-meti produk_meti roadmap`) },
 ];
-const FOLDER = { kenapa: 'data', berkas_proyek: 'proyek', penerapan: 'teknologi', kajian_program: 'proyek', potensi: 'wilayah', uruguay: 'kebijakan', pengetahuan: 'data', kabkota: 'wilayah', wilayah: 'wilayah', geo: 'wilayah', kembaran: 'wilayah', global: 'proyek', pemangku: 'pelaku', topik: 'teknologi', riset: 'teknologi', alat: 'teknologi', hukum: 'kebijakan',
+const FOLDER = { kenapa: 'data', berkas_proyek: 'proyek', penerapan: 'teknologi', kajian_program: 'proyek', panduan_proyek: 'proyek', potensi: 'wilayah', uruguay: 'kebijakan', pengetahuan: 'data', kabkota: 'wilayah', wilayah: 'wilayah', geo: 'wilayah', kembaran: 'wilayah', global: 'proyek', pemangku: 'pelaku', topik: 'teknologi', riset: 'teknologi', alat: 'teknologi', hukum: 'kebijakan',
   dokumen: 'kebijakan', hitung: 'data', laporan: 'data', cari: 'data', istilah: 'data', rapor: 'data', resmi: 'data', riwayat: 'data', pemerintah: 'data' };
 export function temaDari(rel) {
   const [kepala, ...ekor] = rel.split('/');
