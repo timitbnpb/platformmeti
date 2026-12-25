@@ -80,13 +80,27 @@ test("Admin tidak naik ke super, tidak ubah super, tidak ubah peran sendiri; SA 
   assert.equal((await panggil("PATCH /api/admin/akun/:id", A.admin, { id: 999999, badan: { nama: "z" } })).status, 404);
 });
 
+test("peran admin hanya ditetapkan super: admin ditolak membuat dan mengangkat, super boleh", async () => {
+  const buat = (siapa, surel) => panggil("POST /api/admin/akun", siapa, { badan: { surel, nama: "Calon", peran: "admin" } });
+  assert.equal((await buat(A.admin, "calon1@uji.test")).kode, "dilarang");
+  assert.equal(await satu("SELECT id FROM akun WHERE surel = 'calon1@uji.test'"), null);
+  const semula = (await satu("SELECT peran FROM akun WHERE id = ?", A.anggota.id)).peran;
+  assert.equal((await panggil("PATCH /api/admin/akun/:id", A.admin, { id: A.anggota.id, badan: { peran: "admin" } })).kode, "dilarang");
+  assert.equal((await satu("SELECT peran FROM akun WHERE id = ?", A.anggota.id)).peran, semula);
+  assert.equal((await buat(A.super, "calon2@uji.test")).status < 300, true);
+  assert.equal((await satu("SELECT peran FROM akun WHERE surel = 'calon2@uji.test'")).peran, "admin");
+  assert.equal((await panggil("PATCH /api/admin/akun/:id", A.super, { id: A.anggota.id, badan: { peran: "admin" } })).status, 200);
+  assert.equal((await panggil("PATCH /api/admin/akun/:id", A.super, { id: A.anggota.id, badan: { peran: semula } })).status, 200);
+});
+
 test("super terakhir tidak bisa diturunkan/dinonaktifkan (trigger -> konflik); dengan dua super boleh", async () => {
   await q("UPDATE akun SET peran = 'admin' WHERE id = ?", A.admin2.id).run(); // kembali admin (super lain masih ada)
-  assert.equal((await panggil("PATCH /api/admin/akun/:id", A.super, { id: A.super.id, badan: { status: "nonaktif" } })).kode, "konflik");
+  assert.equal((await panggil("PATCH /api/admin/akun/:id", A.super, { id: A.super.id, badan: { status: "nonaktif" } })).kode, "dilarang", "diri sendiri");
+  await assert.rejects(q("UPDATE akun SET status = 'nonaktif' WHERE id = ?", A.super.id).run(), /super terakhir/);
   assert.equal((await panggil("PATCH /api/admin/akun/:id", A.super, { id: A.super.id, badan: { peran: "admin" } })).kode, "konflik");
   assert.equal((await satu("SELECT status, peran FROM akun WHERE id = ?", A.super.id)).status, "aktif");
   const j0 = (await satu("SELECT count(*) n FROM jejak")).n;
-  assert.equal((await panggil("PATCH /api/admin/akun/:id", A.super, { id: A.super.id, badan: { status: "nonaktif" } })).kode, "konflik");
+  assert.equal((await panggil("PATCH /api/admin/akun/:id", A.super, { id: A.super.id, badan: { peran: "admin" } })).kode, "konflik");
   assert.equal((await satu("SELECT count(*) n FROM jejak")).n, j0, "batch gagal tidak menulis jejak");
   await akun("super2", "super");
   assert.equal((await panggil("PATCH /api/admin/akun/:id", A.super2, { id: A.super.id, badan: { status: "nonaktif" } })).status, 200);
@@ -107,8 +121,8 @@ test("nonaktifkan mencabut semua sesi seketika; sesi tak lagi valid; cabut sesi 
 });
 
 test("aktivasi ulang: tautan baru menggantikan, hash lama tak berlaku", async () => {
-  const r1 = await panggil("POST /api/admin/akun/:id/aktivasi", A.admin, { id: A.wilayah.id });
-  const r2 = await panggil("POST /api/admin/akun/:id/aktivasi", A.admin, { id: A.wilayah.id });
+  const r1 = await panggil("POST /api/admin/akun/:id/aktivasi", A.admin, { id: A.wilayah.id, badan: { alasan: "lupa sandi" } });
+  const r2 = await panggil("POST /api/admin/akun/:id/aktivasi", A.admin, { id: A.wilayah.id, badan: { alasan: "lupa sandi" } });
   assert.equal(r2.status, 200);
   const h1 = await sha(new URL(r1.tautan_aktivasi).hash.slice(3));
   assert.equal(await hak.periksaTautanAktivasi(E, h1), null);

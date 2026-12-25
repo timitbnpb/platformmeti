@@ -34,12 +34,12 @@
   {
    "kode": "investasi",
    "ikon": "kartu",
-   "nilai": 30,
+   "nilai": 29.3,
    "satuan": "USD miliar",
    "tahun": 2026,
    "tingkat": "campuran",
    "sumber": {
-    "judul": "Pendanaan tercatat di Direktori METI (347 skema, nilai per pemberi)",
+    "judul": "Pendanaan tercatat di Direktori METI: jumlah nilai 280 entri proyek bernilai, tanpa yang batal atau ditarik",
     "penerbit": "Direktori METI",
     "url": "/pendanaan",
     "tingkat_bukti": "campuran"
@@ -48,16 +48,18 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 65,
+   "nilai": 57,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
-    "terlambat": 39,
-    "dasar": 239
+    "terlambat": 34,
+    "dasar": 260,
+    "total": 564,
+    "beroperasi": 141
    },
    "sumber": {
-    "judul": "Proyek terlacak (548); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
+    "judul": "Proyek terlacak (564); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
     "penerbit": "Direktori METI",
     "url": "/proyek",
     "tingkat_bukti": "campuran"
@@ -74,7 +76,7 @@
     "bulan_ini": 0
    },
    "sumber": {
-    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 489 aturan tercatat (BPK JDIH dan sumber resmi lain)",
+    "judul": "Regulasi berlaku yang ditetapkan 12 bulan terakhir, dari 490 aturan tercatat (BPK JDIH dan sumber resmi lain)",
     "penerbit": "Direktori METI",
     "url": "/regulasi",
     "tingkat_bukti": "resmi"
@@ -187,9 +189,9 @@
    "kode": "lambat",
    "ikon": "peringatan",
    "angka": {
-    "lambat": 39,
-    "dari": 239,
-    "persen": 16,
+    "lambat": 34,
+    "dari": 260,
+    "persen": 13,
     "tahun": 2026
    }
   },

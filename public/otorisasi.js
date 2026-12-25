@@ -1,10 +1,11 @@
 /* /otorisasi: Portal otorisasi METI, dua kunci. Tab mengikuti peran: Masukkan data (admin, super), Menunggu otorisasi (pengurus, super),
    Dokumen sah (semua), Riwayat (pengurus, admin, super). Hak ditegakkan di server (src/naskah.js, trigger DB); di sini hanya tampilan.
    INP: klik hanya mengganti chrome seketika (state + aria), isi berat dirender lewat nanti(). Semua nilai di-escape. */
+import { hariIni } from "/event_umum.js";
 import { t, tanggal, tanggalDariUnix, angka, ada } from "/i18n.js";
-import { api, esc, ikon, nanti, debounce, hantuHtml, kosongHtml, galatHtml, pesanHtml } from "/inti/umum.js";
+import { api, esc, ikon, nanti, hantuHtml, galatHtml, pesanHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
-import { cariHtml, pilihHtml } from "/inti/komponen.js";
+import { pasangTabel } from "/admin_tabel.js";
 import { PERAN_TAB_G4 } from "/admin_umum.js";
 
 const saya = await mulaiHalaman();
@@ -20,6 +21,7 @@ const TAB = [
   ["tunggu", "ot.tab.tunggu", "perisai", PUTUS.includes(peran)],
   ["sah", "ot.tab.sah", "centang", true],
   ["riwayat", "ot.tab.riwayat", "jejak", STAF.includes(peran)],
+  ["redaksi", "med.red.tab", "daftar", ["kurator", "admin", "pengurus", "super"].includes(peran)], // meja redaksi media (admin_tulisan.js)
   ["sikap", "sks.tab", "bendera", STAF.includes(peran)], // G45-706: pengelolaan sikap resmi (admin_sikap.js)
   // Gelombang 4 (pemilik 7 Nov 2026: /admin hanya admin dan super): tab untuk pengurus, kurator, dan wilayah tersedia di sini. Modul dan saringan peran sama dengan /admin.
   ["perkenalan", "apk.tab", "sambung", PERAN_TAB_G4.perkenalan.includes(peran)],
@@ -38,7 +40,7 @@ const PANEL_ADMIN = {
 };
 const gaya = (href) => document.querySelector(`link[href="${href}"]`) ? null : new Promise((ok) => { const l = Object.assign(document.createElement("link"), { rel: "stylesheet", href }); l.addEventListener("load", ok); l.addEventListener("error", ok); document.head.append(l); });
 
-const S = { tab: "", daftar: {}, cari: "", jenis: "", pilih: null, form: null, antrean: 0, ctl: null };
+const S = { tab: "", daftar: {}, pilih: null, form: null, antrean: 0, ctl: null };
 const pil = (s) => `<span class="jm-pil ${PIL[s] || ""}">${esc(t("ot.s." + s))}</span>`;
 const tgl = (iso) => (iso ? esc(tanggal(iso)) : "-");
 const tglU = (u) => (u ? esc(tanggal(tanggalDariUnix(u))) : "-");
@@ -76,7 +78,9 @@ function rangka() {
 const kabar = (jenis, teks) => { const e = akar.querySelector("#otStatus"); if (e) e.innerHTML = teks ? pesanHtml(jenis, teks) : ""; };
 
 async function buka(tab) {
-  S.tab = tab; S.pilih = null; S.form = null; S.cari = ""; S.jenis = "";
+  S.tab = tab; S.pilih = null; S.form = null;
+  // tab di #hash; keadaan tabel (?q, f, u, h) hanya bertahan untuk tab yang sama (muat ulang)
+  history.replaceState(null, "", location.pathname + (location.hash.slice(1) === tab ? location.search : "") + "#" + tab);
   rangka();
   const p = akar.querySelector("#otPanel");
   p.innerHTML = hantuHtml(4);
@@ -88,38 +92,38 @@ async function buka(tab) {
     return;
   }
   if (tab === "survei") { const { pasangSurveiAgregat } = await import("/survei_agregat.js"); if (S.tab === "survei") await pasangSurveiAgregat(p); return; }
+  if (tab === "redaksi") { await gaya("/media.css"); const { panelRedaksi } = await import("/admin_tulisan.js"); if (S.tab === "redaksi") panelRedaksi(p, saya); return; }
   if (tab === "sikap") { const { panelSikap } = await import("/admin_sikap.js"); if (S.tab === "sikap") panelSikap(p, saya); return; }
   try { S.daftar[tab] = await muat(tab); } catch (e) { if (e.name === "AbortError") return; p.innerHTML = galatHtml(e.kode || "umum"); return; }
   nanti(() => { isiPanel(); muatAntrean(); });
 }
 
-function bar(dengan = true) {
-  if (!dengan) return "";
-  return `<div class="ot-bar">${cariHtml({ id: "otCari", label: t("ot.cari") })}${pilihHtml({ id: "otJenis", ikon: "jenis", label: t("ot.f.jenis"), opsi: [["", t("ot.f.jenis")], ...JENIS.map((j) => [j, t("ot.j." + j)])], nilai: S.jenis })}</div>`;
-}
-const saring = (daftar) => daftar.filter((b) => (!S.jenis || b.jenis === S.jenis) && (!S.cari || `${b.judul} ${b.ringkasan || ""}`.toLowerCase().includes(S.cari)));
-
-function tabel(daftar, kolomAksi = false) {
-  if (!daftar.length) return kosongHtml(S.tab === "tunggu" ? "ot.kosong.tunggu" : S.tab === "masuk" ? "ot.kosong.masuk" : "ot.kosong.umum");
-  const th = (k) => `<th scope="col">${esc(t("ot.k." + k))}</th>`;
-  return `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${th("tgl")}${th("sumber")}${th("judul")}${STAF.includes(peran) ? th("pembuat") : ""}${th("status")}</tr></thead><tbody>${daftar.map((b) => `<tr class="ot-baris" data-k="${esc(kunci(b))}" tabindex="0"${S.pilih && kunci(S.pilih) === kunci(b) ? ' aria-current="true"' : ""}>
-    <td class="jm-nowrap" data-l="${esc(t("ot.k.tgl"))}">${tgl(b.tanggal)}</td>
-    <td data-l="${esc(t("ot.k.sumber"))}"><span class="jm-pil">${esc(t("ot.src." + b.sumber))}</span> <small>${esc(ada("ot.j." + b.jenis) ? t("ot.j." + b.jenis) : ada("sp.jenis." + b.jenis) ? t("sp.jenis." + b.jenis) : b.jenis)}</small></td>
-    <td data-l="${esc(t("ot.k.judul"))}"><button type="button" class="ot-judul" data-buka="${esc(kunci(b))}">${esc(b.judul)}</button></td>
-    ${STAF.includes(peran) ? `<td data-l="${esc(t("ot.k.pembuat"))}">${esc(b.pembuat || "-")}</td>` : ""}
-    <td data-l="${esc(t("ot.k.status"))}">${pil(b.status)}${b.versi > 1 ? ` <small>${esc(t("ot.versi", { n: b.versi }))}</small>` : ""}</td></tr>`).join("")}</tbody></table></div>`;
+const labelJenis = (v) => (ada("ot.j." + v) ? t("ot.j." + v) : ada("sp.jenis." + v) ? t("sp.jenis." + v) : v);
+const barisAtributHtml = (b) => ` class="ot-baris" data-k="${esc(kunci(b))}" tabindex="0"${S.pilih && kunci(S.pilih) === kunci(b) ? ' aria-current="true"' : ""}`;
+function isiTabel() {
+  const e = akar.querySelector("#otTabel");
+  if (!e) return;
+  const staf = STAF.includes(peran);
+  pasangTabel(e, { baris: S.daftar[S.tab] || [], per: 25, cari: true, url: true, idBaris: kunci, atributHtml: barisAtributHtml,
+    kosong: S.tab === "tunggu" ? "ot.kosong.tunggu" : S.tab === "masuk" ? "ot.kosong.masuk" : "ot.kosong.umum", csv: staf ? { nama: "otorisasi" } : false, kolom: [
+      { k: "tgl", judul: t("ot.k.tgl"), kls: "jm-nowrap", nilai: (b) => b.tanggal, teks: (b) => (b.tanggal ? tanggal(b.tanggal) : ""), tampil: (b) => tgl(b.tanggal) },
+      { k: "sumber", judul: t("ot.k.sumber"), teks: (b) => `${t("ot.src." + b.sumber)} ${labelJenis(b.jenis)}`, tampil: (b) => `<span class="jm-pil">${esc(t("ot.src." + b.sumber))}</span> <small>${esc(labelJenis(b.jenis))}</small>` },
+      { k: "jenis", judul: t("ot.f.jenis"), sembunyi: true, saring: true, label: labelJenis },
+      { k: "judul", judul: t("ot.k.judul"), teks: (b) => [b.judul, b.ringkasan].filter(Boolean).join(" "), tampil: (b) => `<button type="button" class="ot-judul" data-buka="${esc(kunci(b))}">${esc(b.judul)}</button>` },
+      ...(staf ? [{ k: "pembuat", judul: t("ot.k.pembuat"), saring: true, tampil: (b) => esc(b.pembuat || "-") }] : []),
+      { k: "status", judul: t("ot.k.status"), saring: true, label: (v) => t("ot.s." + v), tampil: (b) => `${pil(b.status)}${b.versi > 1 ? ` <small>${esc(t("ot.versi", { n: b.versi }))}</small>` : ""}` },
+    ] });
 }
 
 function isiPanel() {
   const p = akar.querySelector("#otPanel");
   if (!p) return;
-  const d = S.daftar[S.tab] || [];
   if (S.tab === "masuk" && S.form) { p.innerHTML = formHtml(S.form); return; }
   const tombolBaru = S.tab === "masuk" ? `<div class="ot-bar"><span class="ot-ruang"></span><button type="button" class="jm-tbl jm-tbl-utama" data-aksi="baru">${ikon("tambah", 16)}${esc(t("ot.b.baru"))}</button></div>` : "";
-  p.innerHTML = `${tombolBaru}${S.tab === "masuk" ? "" : bar()}<div id="otTabel">${tabel(saring(d))}</div><div id="otDetail"></div>`;
+  p.innerHTML = `${tombolBaru}<div id="otTabel"></div><div id="otDetail"></div>`;
+  isiTabel();
   if (S.pilih) isiDetail();
 }
-function isiTabel() { const e = akar.querySelector("#otTabel"); if (e) e.innerHTML = tabel(saring(S.daftar[S.tab] || [])); }
 
 /* ---------- detail ---------- */
 async function bukaDetail(k) {
@@ -199,7 +203,7 @@ function formHtml(f) {
       <button type="button" class="jm-tbl" data-aksi="batal">${esc(t("ot.b.batal"))}</button></div></form>`;
 }
 async function bukaForm(b) {
-  if (!b) { S.form = { jenis: "notulensi", tanggal: new Date().toISOString().slice(0, 10) }; isiPanel(); return; }
+  if (!b) { S.form = { jenis: "notulensi", tanggal: hariIni() }; isiPanel(); return; }
   try {
     const d = await api(`/api/naskah/${encodeURIComponent(b.ref)}`);
     S.form = { ...d, catatanRevisi: (d.catatan || []).toReversed().find((c) => c.jenis === "revisi")?.isi || "" };
@@ -233,7 +237,6 @@ async function simpan(ajukan) {
 }
 
 /* ---------- peristiwa ---------- */
-const cariTunda = debounce(() => isiTabel());
 akar.addEventListener("click", (e) => {
   const tab = e.target.closest("[data-tab]");
   if (tab) { buka(tab.dataset.tab); return; }
@@ -261,7 +264,5 @@ akar.addEventListener("keydown", (e) => {
   const maju = e.key === "ArrowRight" || e.key === "ArrowDown";
   if (i >= 0 && (maju || e.key === "ArrowLeft" || e.key === "ArrowUp")) { e.preventDefault(); const n = tabs[(i + (maju ? 1 : tabs.length - 1)) % tabs.length]; n.focus(); n.click(); }
 });
-akar.addEventListener("input", (e) => { if (e.target.id === "otCari") { S.cari = e.target.value.trim().toLowerCase(); cariTunda(); } });
-akar.addEventListener("change", (e) => { if (e.target.id === "otJenis") { S.jenis = e.target.value; isiTabel(); } });
 
 buka(TAB.some((x) => x[0] === location.hash.slice(1)) ? location.hash.slice(1) : TAB.find((x) => x[0] === "tunggu") ? "tunggu" : TAB[0][0]);

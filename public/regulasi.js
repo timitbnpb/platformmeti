@@ -11,6 +11,8 @@ import { tautOrg } from "/inti/tautan.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { penerbitHtml, penerbitDari } from "/penerbit.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
+import { batangHtml, pasangBar, muatData as muatBerkas } from "/analisis.js";
+import { perdaProvinsi, sumbuCacah, topikStatus, topikTahun } from "/keb_pantau_hitung.js";
 import { lapisAnggota, anggotaDl, muat, label, urlAman, norm, namaRegulasi, kelasStatus, singkatRegulasi } from "/publik.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
@@ -153,7 +155,10 @@ function gambarLinimasa(rows) {
 }
 const jml = (rs, j) => rs.reduce((n, r) => n + (r.ikatan || []).filter((x) => x.jenis === j).length, 0);
 
+/* sorotan batang topik mengikuti saringan, dari mana pun diubah (grafik, pilihan, reset) */
+const sorotTopik = () => { for (const b of document.querySelectorAll("#ex-topik button[data-id]")) b.setAttribute("aria-pressed", String(b.dataset.id === S.topik)); };
 function gambarIsi() {
+  sorotTopik();
   const rows = saring();
   document.getElementById("hapus") && (document.getElementById("hapus").hidden = !adaFilter());
   document.getElementById("hitung").textContent = t("reg.hitung", { n: angka(rows.length), total: angka(D.baris.length) });
@@ -161,7 +166,7 @@ function gambarIsi() {
   ex.querySelector(".jm-ex-ey").lastChild.textContent = t("reg.ex.ey." + S.tampil);
   ex.querySelector(".jm-ex-j").innerHTML = hlHtml("reg.ex.j", angka(rows.length), { total: angka(D.baris.length) });
   ex.querySelector(".jm-ex-sub").textContent = t("reg.ex.sub." + S.tampil);
-  ex.querySelector("[data-jm-aksi=csv]")?.toggleAttribute("hidden", tl);
+  ex.querySelectorAll("[data-jm-aksi=csv], [data-jm-aksi=xlsx]").forEach((b) => b.toggleAttribute("hidden", tl));
   (S.tampil === "linimasa" ? gambarLinimasa : gambarDaftar)(rows);
 }
 
@@ -335,9 +340,83 @@ function gambarKepala() {
   const n = (s) => D.baris.filter((r) => r.status === s).length;
   khUbin("khUbin", [{ ikon: "regulasi", nilai: angka(D.baris.length), label: t("reg.n.total") }, { ikon: "centang", nilai: angka(n("berlaku")), label: label("reg.status.", "berlaku") }, { ikon: "ubah", nilai: angka(n("diubah")), label: label("reg.status.", "diubah") }, { ikon: "blokir", nilai: angka(n("dicabut")), label: label("reg.status.", "dicabut") }]);
 }
+/* ---------- grafik basis regulasi (seluruh data, tidak ikut saringan); klik mengisi saringan daftar ---------- */
+const SEMPIT = matchMedia("(max-width:639px)");
+const exG = (id, ik, kunci, judul, isi, tgl, url) => exHtml({ id, ikon: ik, topik: t(kunci), judulHtml: esc(judul), subHtml: esc(t(kunci + ".sub")), aksiHtml: sumberHtml(url ? `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(t("rgk.sumber", { tanggal: tanggal(tgl) }))}</a>` : esc(t("rgk.sumber", { tanggal: tanggal(tgl) }))), isiHtml: isi });
+const catat = (teks) => `<p class="jm-bantu">${esc(teks)}</p>`;
+const namaTopik = (k) => label("reg.topik.", k);
+const STATUS_G = [["berlaku", "jm-an-c1"], ["diubah", "jm-an-c2"], ["dicabut", "jm-an-c3"], ["lain", "jm-an-c4"]];
+
+function grafikTopik() {
+  const d = topikStatus(D.baris), ganda = D.baris.filter((r) => (r.topik || []).length > 1).length, p = d[0];
+  if (!p) return "";
+  const namaSt = (k) => (k === "lain" ? t("rgk.lain") : label("reg.status.", k));
+  const pakai = STATUS_G.filter(([k]) => d.some((x) => x[k]));
+  const bar = batangHtml(d.map((x) => ({ id: x.topik, label: namaTopik(x.topik), pilih: S.topik === x.topik, bagian: pakai.map(([k, kelas]) => ({ nilai: x[k], kelas })), teks: angka(x.total) })), { label: t("rgk.topik"), aksi: true });
+  const leg = `<p class="jm-an-legenda">${pakai.map(([k, kelas]) => `<span class="jm-lg-leg"><i class="${esc(kelas)}"></i>${esc(namaSt(k))}</span>`).join("")}</p>`;
+  return exG("ex-topik", "topik", "rgk.topik", t("rgk.topik.judul", { topik: namaTopik(p.topik), n: angka(p.total), b: angka(p.berlaku) }),
+    leg + bar + catat(t("rgk.topik.catatan", { g: angka(ganda), n: angka(D.baris.filter((r) => (r.topik || []).length).length), m: angka(D.baris.length) })), D.diambil, "https://peraturan.bpk.go.id/");
+}
+
+function grafikPanas() {
+  const d = topikTahun(D.baris);
+  if (!d.baris.length) return "";
+  const dari = SEMPIT.matches ? Math.max(0, d.tahun.length - 5) : 0, th = d.tahun.slice(dari), jalan = Number(String(D.diambil).slice(0, 4));
+  const mx = Math.max(1, ...d.baris.flatMap((b) => b.sel.slice(dari)));
+  let puncak = { n: 0 };
+  d.baris.forEach((b) => b.sel.forEach((n, i) => { if (n > puncak.n) puncak = { n, topik: b.topik, th: d.tahun[i] }; }));
+  const selHtml = (b, n, y) => `<td class="jm-tengah" data-c="${Math.round((n / mx) * 55)}">${n ? `<button type="button" data-t="${esc(b.topik)}" data-y="${Number(y)}" aria-label="${esc(t("rgk.panas.sel", { topik: namaTopik(b.topik), th: y, n }))}" title="${esc(t("rgk.panas.sel", { topik: namaTopik(b.topik), th: y, n }))}">${angka(n)}</button>` : "-"}</td>`;
+  const tabel = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak" aria-label="${esc(t("rgk.panas"))}"><thead><tr><th scope="col" data-urut="tidak">${esc(t("rgk.panas.kol"))}</th>${th.map((y) => `<th scope="col" data-urut="tidak">${Number(y)}${y === jalan ? "*" : ""}</th>`).join("")}</tr></thead><tbody>${d.baris.map((b) => `<tr><td>${esc(namaTopik(b.topik))}</td>${th.map((y, i) => selHtml(b, b.sel[dari + i], y)).join("")}</tr>`).join("")}</tbody></table></div>`;
+  return exG("ex-panas", "tahun", "rgk.panas", t("rgk.panas.judul", { topik: namaTopik(puncak.topik), th: puncak.th, n: angka(puncak.n) }),
+    tabel + catat(t("rgk.panas.catatan", { k: angka(d.baris.length), dari: th[0], jalan, tanggal: tanggal(D.diambil) })), D.diambil, "https://peraturan.bpk.go.id/");
+}
+
+/* warna sel dan kerapatan lewat CSSOM (CSP tanpa atribut style); campuran <= 55% supaya angka terbaca di terang dan gelap */
+function warnaiPanas(akar) {
+  for (const td of akar.querySelectorAll("#ex-panas :is(td,th)")) td.style.padding = "4px";
+  for (const td of akar.querySelectorAll("#ex-panas td[data-c]")) if (+td.dataset.c) td.style.background = `color-mix(in srgb,var(--accent) ${td.dataset.c}%,var(--card))`;
+  for (const b of akar.querySelectorAll("#ex-panas button")) Object.assign(b.style, { display: "block", width: "100%", minHeight: "44px", textAlign: "center", color: "var(--ink)" });
+}
+
+let W = null, perdaTampak = false;
+async function gambarPerda() {
+  const el = document.getElementById("g-perda");
+  if (!el || !perdaTampak) return;
+  try { W ??= await muatBerkas("wilayah.json"); } catch { el.innerHTML = galatHtml("jaringan"); return; }
+  const d = perdaProvinsi(W.baris), ada = d.filter((x) => x.n), total = d.reduce((s, x) => s + x.n, 0);
+  if (!ada.length) return;
+  const bar = batangHtml(d.map((x) => ({ id: x.kode, label: x.nama, labelHtml: `<a href="/wilayah/${encodeURIComponent(x.kode)}">${esc(x.nama)}</a>`, bagian: [{ nilai: x.n, kelas: "jm-an-c1" }], teks: x.n ? angka(x.n) : t("rgk.perda.nol") })), { label: t("rgk.perda"), sumbu: sumbuCacah(ada[0].n) });
+  el.innerHTML = exG("ex-perda", "peta", "rgk.perda", t("rgk.perda.judul", { n: angka(ada.length), m: angka(d.length), nama: ada[0].nama, v: angka(ada[0].n) }),
+    bar + catat(t("rgk.perda.catatan", { n: angka(total), m: angka(D.baris.filter((r) => r.jenis === "perda").length) })), W.dibangun_pada, "https://peraturan.bpk.go.id/");
+  pasangBar(el);
+}
+
+function gambarGrafik() {
+  const el = document.getElementById("grafik-reg");
+  el.innerHTML = `<div id="g-perda"></div>${grafikTopik()}${grafikPanas()}`;
+  pasangBar(el); warnaiPanas(el);
+  for (const li of el.querySelectorAll("#ex-topik .jm-bar-x")) {
+    const x = topikStatus(D.baris).find((y) => y.topik === li.firstElementChild.dataset.id);
+    li.title = `${namaTopik(x.topik)}: ${STATUS_G.filter(([k]) => x[k]).map(([k]) => `${k === "lain" ? t("rgk.lain") : label("reg.status.", k)} ${angka(x[k])}`).join(", ")}`;
+  }
+  if (perdaTampak) gambarPerda();
+  else new IntersectionObserver((e, o) => { if (e.some((x) => x.isIntersecting)) { o.disconnect(); perdaTampak = true; gambarPerda(); } }, { rootMargin: "400px" }).observe(document.getElementById("g-perda"));
+}
+
+/* klik grafik: saringan diganti seluruhnya supaya jumlah daftar sama dengan angka yang diklik */
+function klikGrafik(e) {
+  if (e.target.closest("#g-perda [data-aksi=ulang]")) { gambarPerda(); return; }
+  const sel = e.target.closest("button[data-y]"), bar = e.target.closest("#ex-topik button[data-id]");
+  if (!sel && !bar) return;
+  Object.assign(S, { q: "", jenis: "", status: "", tingkat: "", hal: 1, topik: sel ? sel.dataset.t : bar.dataset.id, tahun: sel ? sel.dataset.y : "" });
+  sorotTopik();
+  gambarSaring();
+  nanti(() => { tulisUrl(""); gambarIsi(); document.getElementById("ex-reg").scrollIntoView({ block: "start" }); });
+}
+
 function gambarSemua() {
   gambarKepala();
-  gambarSaring(); gambarIsi(); gambarRuu();
+  gambarSaring(); gambarIsi(); gambarRuu(); gambarGrafik();
   document.getElementById("ex-reg").addEventListener("jm:csv", (e) => { if (S.tampil === "daftar") e.detail.baris = csvRegulasi(); });
   document.querySelector("#ex-reg .jm-ex-aksi").innerHTML = aksiHtml({ csv: true }) + sumberHtml(esc(t("reg.sumber", { tanggal: tanggal(D.diambil) })));
 }
@@ -379,6 +458,8 @@ async function main() {
     for (const x of document.querySelectorAll("#tampil button")) x.setAttribute("aria-selected", String(x === b)); // chrome urgent
     tunda();
   });
+  document.getElementById("grafik-reg").addEventListener("click", klikGrafik);
+  SEMPIT.addEventListener("change", () => nanti(gambarGrafik));
   pasangLokal(document.getElementById("isi"), (w) => w.previousElementSibling.children);
   const bukaDari = (e) => { if (e.target.closest("a")) return; const b = e.target.closest("[data-id]"); if (b) bukaProfil(b.dataset.id); };
   document.getElementById("isi").addEventListener("keydown", (e) => { const k = e.target.closest?.("[data-th]"); if (k && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); k.dispatchEvent(new MouseEvent("click", { bubbles: true })); } });

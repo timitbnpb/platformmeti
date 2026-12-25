@@ -40,6 +40,9 @@ export function judulWajar(j) {
 /** Pasang koreksi ke isi regulasi.json (diubah di tempat). */
 export function koreksi(data, k) {
   data.baris = data.baris.filter((r) => !k.keluar[r.id]);
+  // peraturan energi yang tidak ikut terpanen ditambahkan dari daftar tangan
+  const ada = new Set(data.baris.map((r) => r.id));
+  data.baris.push(...(k.tambah || []).filter((r) => !ada.has(r.id)).map((r) => ({ ...r })));
   for (const r of data.baris) {
     const { sumber, ...isi } = k.isi[r.id] || {};
     if (r.jenis === 'perda') { const b = bentukDaerah(r); if (b) r.bentuk = b; }

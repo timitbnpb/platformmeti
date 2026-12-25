@@ -144,7 +144,7 @@ function pasangEvent() {
   document.addEventListener("focusout", (e) => { if (e.target.closest?.(".jm-ist") && !pop?.contains(e.relatedTarget)) sembunyi(); });
   document.addEventListener("click", (e) => {
     const el = e.target.closest?.(".jm-ist");
-    if (el) { if (pemicu === el && !pop.hidden && e.detail) return; tampil(el); return; }
+    if (el) { if (pemicu === el && pop?.hidden === false && e.detail) return; tampil(el); return; }
     if (!e.target.closest?.(".jm-ist-pop")) sembunyiSegera();
   });
   document.addEventListener("keydown", (e) => { if (e.key === "Escape") sembunyiSegera(); });

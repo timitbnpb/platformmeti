@@ -141,6 +141,7 @@ function kutipHtml() {
   return `<figure class="rm-kutip"><blockquote><p>${esc(k.teks)}</p></blockquote><figcaption><b>${esc(k.oleh)}</b><span>${esc(k.konteks)}</span></figcaption></figure>`;
 }
 
+
 function kondisiHtml() {
   const [u, ...lain] = D.MACET, num = (s) => parseFloat(String(s).replace(",", "."));
   const m = /(\d+(?:,\d+)?)\s*GW/.exec(u[2]), a = num(u[0]), b = m ? num(m[1]) : 0;
@@ -474,3 +475,6 @@ function pasang() {
   await muatRingkas();
   if (location.hash) sinkronHash();
 })();
+
+/* tugas tiap pihak (P8): modul terpisah, data baru diunduh saat mendekati layar */
+import("/arah.js").then((x) => x.saatDekat($("rmPeran"), x.pasangPeran, ["peran"])).catch((e) => console.error(e));

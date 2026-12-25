@@ -29,7 +29,7 @@ function psTahun() {
 }
 function tabelPs() {
   tabel(document.getElementById("jr-s-pt"), { satuan: "jr.s.u_ps", per: 8, urutAwal: 1, menurun: true, kolom: [
-    { label: t("jr.s.proyek"), v: (b) => b.nama, f: (b) => `<b>${esc(b.nama)}</b>${b.proyek_id ? `<small class="rg3-catat"><a class="rg3-tautan" href="/proyek/${esc(b.proyek_id)}">${esc(t("jr.s.lihat_proyek"))}</a></small>` : ""}` },
+    { label: t("jr.s.proyek"), v: (b) => b.nama, f: (b) => `<b>${esc(b.nama)}</b>${b.proyek_id ? `<small class="rg3-catat"><a class="rg3-tautan" href="/p/${esc(b.proyek_id)}">${esc(t("jr.s.lihat_proyek"))}</a></small>` : ""}` },
     { label: "MW", num: true, v: (b) => b.kapasitas_mw_ruptl, f: (b) => `<b>${esc(num(b.kapasitas_mw_ruptl, 0))}</b>` },
     { label: t("jr.cod"), num: true, v: (b) => b.cod_ruptl?.[0] ?? null, f: (b) => (b.cod_ruptl?.length ? esc(b.cod_ruptl.join(", ")) : "-") },
     { label: t("jr.status"), v: (b) => b.status_ruptl || "", f: (b) => (b.status_ruptl ? chip("jr-st-" + (b.status_ruptl === "konstruksi" ? "konstruksi" : "rencana"), "", lbl("jr.st.", b.status_ruptl)) : "-") },

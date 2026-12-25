@@ -4,8 +4,8 @@ import { gerbangAdm, kini, salah, tanpaTabel } from "./inti.js";
 /* ========================= Lalu lintas orang vs AI (0020) ========================= */
 export const HARI_MS = 86400000, WIB_MS = 7 * 3600e3;
 export const tglLalin = (ms) => new Date(ms + WIB_MS).toISOString().slice(0, 10);
-const GUARD = "INSERT INTO lalin (tgl, dim, kunci, n) SELECT ?1, ?2, ?3, 1 WHERE EXISTS (SELECT 1 FROM lalin WHERE tgl = ?1 AND dim = ?2 AND kunci = ?3) OR (SELECT COUNT(*) FROM lalin WHERE tgl = ?1 AND dim = ?2) < 80 ON CONFLICT (tgl, dim, kunci) DO UPDATE SET n = n + 1";
-const PASTI = "INSERT INTO lalin (tgl, dim, kunci, n) VALUES (?1, ?2, ?3, 1) ON CONFLICT (tgl, dim, kunci) DO UPDATE SET n = n + 1";
+const GUARD = "INSERT INTO lalin (tgl, dim, kunci, n) SELECT ?1, ?2, ?3, ?4 WHERE EXISTS (SELECT 1 FROM lalin WHERE tgl = ?1 AND dim = ?2 AND kunci = ?3) OR (SELECT COUNT(*) FROM lalin WHERE tgl = ?1 AND dim = ?2) < 80 ON CONFLICT (tgl, dim, kunci) DO UPDATE SET n = n + ?4";
+const PASTI = "INSERT INTO lalin (tgl, dim, kunci, n) VALUES (?1, ?2, ?3, ?4) ON CONFLICT (tgl, dim, kunci) DO UPDATE SET n = n + ?4";
 const JIKA_BARU = "INSERT INTO lalin (tgl, dim, kunci, n) SELECT ?1, ?2, ?3, 1 WHERE changes() = 1 ON CONFLICT (tgl, dim, kunci) DO UPDATE SET n = n + 1";
 let GARAM_LALIN = null, RENTANG_LALIN = null;
 
@@ -45,15 +45,16 @@ export const lalinRentangUsang = async (env, kini) => {
   const r = await tanpaTabel(() => env.DB.prepare("SELECT COUNT(*) AS n, MIN(diambil) AS tertua FROM lalin_ip").first());
   return !r || r.n === 0 || r.tertua < kini / 1000 - 26 * 3600;
 };
+// rencana.bobot = kunjungan yang diwakili satu catatan (perayap disampel 1 dari N, jadi bobot N; orang selalu 1).
 // rencana = keluaran lalin.rencanaHit; tamu = { h, hjam } (hash bergaram), jalur untuk "sedang membaca".
 export async function lalinTulis(env, rencana, tamu = null) {
-  const { tgl, jam, jenis, dim } = rencana, s = [];
-  const d = (kunci) => s.push(env.DB.prepare(PASTI).bind(tgl, "jenis", kunci));
-  const j = (kunci) => s.push(env.DB.prepare(PASTI).bind(tgl, "jam", `${kunci}|${jam}`));
+  const { tgl, jam, jenis, dim, bobot = 1 } = rencana, s = [];
+  const d = (kunci) => s.push(env.DB.prepare(PASTI).bind(tgl, "jenis", kunci, bobot));
+  const j = (kunci) => s.push(env.DB.prepare(PASTI).bind(tgl, "jam", `${kunci}|${jam}`, bobot));
   if (jenis === "manusia") {
     s.push(env.DB.prepare("INSERT OR IGNORE INTO lalin_tamu (tgl, h) VALUES (?, ?)").bind(tgl, tamu.h));
     s.push(env.DB.prepare(JIKA_BARU).bind(tgl, "jenis", "orang"));
-    d("tampilan");
+    d("tampilan"); j("tampilan");
     s.push(env.DB.prepare("INSERT OR IGNORE INTO lalin_tamu (tgl, h) VALUES (?, ?)").bind(tgl, tamu.hjam));
     s.push(env.DB.prepare(JIKA_BARU).bind(tgl, "jam", `orang|${jam}`));
     if (rencana.klik_ai) { d("klik_ai"); j("klik_ai"); }
@@ -61,8 +62,21 @@ export async function lalinTulis(env, rencana, tamu = null) {
       .bind(tamu.h.slice(0, 8), tamu.kini, String(rencana.jalur).slice(0, 80)));
     s.push(env.DB.prepare("DELETE FROM lalin_kini WHERE waktu < ?").bind(tamu.kini - 10 * 60000));
   } else { d(jenis); j(jenis); }
-  for (const [dm, kunci] of dim) s.push(env.DB.prepare(GUARD).bind(tgl, dm, String(kunci).replace(/[\u0000-\u001F<>"\\]/g, "").slice(0, 120) || "-"));
+  for (const [dm, kunci] of dim) s.push(env.DB.prepare(GUARD).bind(tgl, dm, String(kunci).replace(/[\u0000-\u001F<>"\\]/g, "").slice(0, 120) || "-", bobot));
   await env.DB.batch(s);
+}
+
+// "Sedang membaca": satu baris per pengunjung dalam 5 menit terakhir.
+const ringkasKini = (baris) => {
+  const buka = {};
+  for (const x of baris) buka[x.jalur] = (buka[x.jalur] || 0) + 1;
+  return { online: baris.length, buka: Object.entries(buka).sort((a, b) => b[1] - a[1]).slice(0, 10) };
+};
+const kiniLalin = (env, sekarang) => env.DB.prepare("SELECT h, jalur FROM lalin_kini WHERE waktu > ? ORDER BY waktu DESC").bind(sekarang - 5 * 60000);
+// Penyegaran berkala layar admin: hanya satu bacaan kecil, bukan seluruh laporan.
+export async function lalinKini(env, akun, sekarang = Date.now()) {
+  gerbangAdm(akun);
+  return tanpaTabel(async () => ringkasKini((await kiniLalin(env, sekarang).all()).results));
 }
 
 const RENTANG_ADM = { "24j": 1, "7h": 7, "30h": 30, semua: 0 };
@@ -76,7 +90,7 @@ export function lalin24(baris, sekarang) {
   for (let i = 23; i >= 0; i--) {
     const h = (jamKini - i + 24) % 24, tgl = jamKini - i < 0 ? kemarin : hari, HH = String(h).padStart(2, "0");
     const v = (k) => nilai[`${tgl}|${k}|${HH}`] || 0, b = { jam: HH, tgl };
-    for (const k of JENIS_LALIN) if (k !== "tampilan") { b[k] = v(k); total24[k] += b[k]; }
+    for (const k of JENIS_LALIN) { b[k] = v(k); total24[k] += b[k]; }
     per_jam.push(b);
   }
   return { per_jam, total24 };
@@ -88,7 +102,7 @@ export async function lalinAdmin(env, akun, r = "7h", sekarang = Date.now()) {
   const dari = r === "semua" ? "0000-00-00" : r === "24j" ? kemarin : tglLalin(sekarang - (RENTANG_ADM[r] - 1) * HARI_MS);
   return tanpaTabel(async () => {
     const [kini, jam, semua, seri, dim, ip] = await env.DB.batch([
-      env.DB.prepare("SELECT h, jalur FROM lalin_kini WHERE waktu > ? ORDER BY waktu DESC").bind(sekarang - 5 * 60000),
+      kiniLalin(env, sekarang),
       env.DB.prepare("SELECT tgl, kunci, n FROM lalin WHERE dim = 'jam' AND tgl >= ?").bind(kemarin),
       env.DB.prepare("SELECT kunci, SUM(n) AS n, MIN(tgl) AS mulai FROM lalin WHERE dim = 'jenis' GROUP BY kunci"),
       env.DB.prepare("SELECT tgl, kunci, n FROM lalin WHERE dim = 'jenis' AND tgl >= ? ORDER BY tgl").bind(dari),
@@ -102,9 +116,7 @@ export async function lalinAdmin(env, akun, r = "7h", sekarang = Date.now()) {
     for (const x of seri.results) (peta[x.tgl] ||= { tgl: x.tgl, ...Object.fromEntries(JENIS_LALIN.map((k) => [k, 0])) })[x.kunci] = x.n;
     const D = {};
     for (const x of dim.results) (D[x.dim] ||= []).push([x.kunci, x.n]);
-    const olehTamu = new Set(), buka = {};
-    for (const x of kini.results) if (!olehTamu.has(x.h)) { olehTamu.add(x.h); buka[x.jalur] = (buka[x.jalur] || 0) + 1; }
-    return { rentang: r, hari, online: olehTamu.size, buka: Object.entries(buka).sort((a, b) => b[1] - a[1]).slice(0, 10),
+    return { rentang: r, hari, ...ringkasKini(kini.results), orang_hari_ini: peta[hari]?.orang || 0,
       total24, sejak, mulai, seri: Object.values(peta), per_jam: r === "24j" ? per_jam : null, dim: D,
       rentang_ip: { operator: ip.results[0]?.operator || 0, diambil: ip.results[0]?.diambil || null } };
   });

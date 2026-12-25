@@ -6,4 +6,5 @@ await mulaiHalaman();
 tabHalaman("tabHal", { label: "gab.aria", tab: [
   { k: "banding", ikon: "banding", teks: "gab.banding", panel: "pnUtama", muat: pasangSekali("/banding.js", "pnUtama") },
   { k: "asean", ikon: "asean", teks: "gab.asean", panel: "pnAsean", muat: pasangSekali("/asean.js", "pnAsean") },
+  { k: "dunia10", ikon: "globe", teks: "gab.dunia10", panel: "pnDunia", muat: pasangSekali("/dunia10.js", "pnDunia") },
 ] });

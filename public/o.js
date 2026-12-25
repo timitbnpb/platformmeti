@@ -13,7 +13,7 @@ import { ringkasHtml, pasangRingkas } from "/o_ringkas.js";
 import { bagKeberlanjutan } from "/o_keberlanjutan.js";
 import { bagianOrg } from "/tertaut.js";
 import { garisWaktu, pasangWaktu, pasangRapor, tanamAnalisis } from "/inti/terpadu.js";
-import { gabungProyek, saringTerkait, bagProyek, bagBerita, bagPengurus, bagRelasi, bagRiset, navLoncat } from "/o_bagian.js";
+import { gabungProyek, saringTerkait, bagProyek, bagBerita, bagPengurus, bagLinimasa, bagRelasi, bagRiset, navLoncat } from "/o_bagian.js";
 import { t, angka, esc, muat, norm, hlHtml, idJalur, barisProyek, seksi, tabelRegulasi, kartuProgram, petaTitik, galatHtml, pasangLogoCadangan, ringkasTgl } from "/profil.js";
 
 const akar = document.getElementById("profil");
@@ -44,6 +44,7 @@ function tabelProgram(prog, rows) {
 async function mulai() {
   akar.innerHTML = hantuHtml(6);
   let id = idJalur();
+  if (id.startsWith("dn_")) return (await import("/dunia.js")).profilDunia(akar, id); // pemain dunia tanpa profil direktori
   let org, proyek, prog, reg, berT, orang, mitra, foto, kbl;
   try {
     [org, proyek, prog, reg, berT, orang, mitra, foto, kbl] = await Promise.all(["organisasi", "proyek", "program", "regulasi", "berita", "orang", "mitra-meti"].map(muat).concat(muat("berita_foto").catch(() => ({})), muat("keberlanjutan").catch(() => ({}))));
@@ -89,7 +90,7 @@ async function mulai() {
     + `<div class="pf-bagian oj-bag"><div class="hl-wadah" id="hlHalaman"></div>${pro.html}<div class="tp-wadah" id="tpAnalisis"></div>`
     + seksi({ id: "program", ik: "analisis", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(progT.n)), isiHtml: progT.html, csv: false, sumber: sumberRingkas })
     + seksi({ id: "regulasi", ik: "regulasi", topik: t("pf.ey.regulasi"), judulHtml: hlHtml("pf.j.regulasi", angka(regs.length)), isiHtml: tabelRegulasi(regs), csv: true, sumber: esc(t("pf.sumber_data", { tanggal: ringkasTgl(reg.dibangun_pada) })) })
-    + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + rl.html + terkait + '<div class="tp-wadah" id="tpRapor"></div>'
+    + ris.html + kb.html + dataBaru + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + terkait + '<div class="tp-wadah" id="tpRapor"></div>'
     + `</div>`;
   pasangRingkas(akar, o);
   judulIkon(akar.querySelector(".oj-aksi"));
@@ -100,6 +101,7 @@ async function mulai() {
   // lencana verifikasi yang sudah ditinjau admin (F65-213)
   akar.querySelector(".pf-bagian")?.insertAdjacentHTML("beforeend", '<div id="pfLencana" class="pf-kiriman"></div>');
   import("/kiriman.js").then((m) => m.pasangLencana(document.getElementById("pfLencana"), { id, nama: o.nama })).catch(() => {});
+  import("/dunia.js").then((m) => m.profilDunia(akar.querySelector(".pf-bagian"), id, true)).catch(() => {});
   pasangIkuti(akar); muatPembaruan("organisasi", id, akar.querySelector(".pf-bagian"));
   pasangLogoCadangan(akar);
   /* sambungan antarprofil (B44, B47, B54). Analisis pengembang hanya menerima teknologi: dipakai teknologi utama milik organisasi ini. */

@@ -28,16 +28,17 @@
 <section class="ak-kepala">
   <div class="ak-kepala-isi">
     <h1 data-i18n="dir.judul">Direktori METI</h1>
-    <div class="ak-cari-besar"><label class="ak-cari"><span class="sr">Cari di seluruh direktori</span>
+    <div class="ak-cari-besar"><label class="ak-cari"><span class="sr" data-i18n="dir.h.cari_di_seluruh_direktori">Cari di seluruh direktori</span>
       <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-      <input id="akCari" type="search" autocomplete="off" placeholder="Cari orang, lembaga, kampus, inovasi, dokumen, wilayah…" aria-controls="akCariPanel"><span class="ak-kbds" aria-hidden="true"><kbd class="ak-kbd">/</kbd><kbd class="ak-kbd">&#8984;K</kbd></span></label>
+      <input id="akCari" type="search" autocomplete="off" placeholder="Cari orang, lembaga, kampus, inovasi, dokumen, wilayah…" aria-controls="akCariPanel" data-i18n-attr="placeholder:dir.h.cari_orang_lembaga_kampus_in"><span class="ak-kbds" aria-hidden="true"><kbd class="ak-kbd">/</kbd><kbd class="ak-kbd">&#8984;K</kbd></span></label>
       <div id="akCariPanel" class="ak-cr" hidden></div></div>
-    <div id="akAngka" class="ak-ringkas" aria-label="Ringkasan direktori"></div>
+    <div id="akAngka" class="ak-ringkas" aria-label="Ringkasan direktori" data-i18n-attr="aria-label:dir.h.ringkasan_direktori"></div>
   </div>
   <div class="ak-kepala-nav">
-  <div class="ak-tabwrap"><button type="button" class="ak-tabpanah" data-d="-1" aria-label="Geser tab ke kiri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><nav id="akTampil" class="ak-seg ak-tampil" role="group" aria-label="Tampilan" hidden></nav><button type="button" class="ak-tabpanah" data-d="1" aria-label="Geser tab ke kanan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
-  <nav id="akSubTab" class="ak-seg ak-subtab" role="group" aria-label="Sub-tampilan" hidden></nav>
-  <div id="akPkSeg" class="ak-seg ak-kelompok" role="group" aria-label="Kelompok orang" hidden><button type="button" data-v="profesional" aria-pressed="true"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>Profesional</button><button type="button" data-v="praktisi" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM9 7V5h6v2"/></svg>Praktisi</button><button type="button" data-v="akademisi" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg>Akademisi dan pakar</button><button type="button" data-v="tokoh-publik" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M18 4l1 2 2 .3-1.5 1.4.4 2L18 8.8 16.1 9.7l.4-2L15 6.3l2-.3z"/></svg>Tokoh publik</button><button type="button" data-v="aktivis-tokoh-daerah" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Aktivis dan tokoh daerah</button></div>
+  <div class="ak-tabwrap"><button type="button" class="ak-tabpanah" data-d="-1" aria-label="Geser tab ke kiri" data-i18n-attr="aria-label:dir.h.geser_tab_ke_kiri"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg></button><nav id="akTampil" class="ak-seg ak-tampil" role="group" aria-label="Tampilan" hidden data-i18n-attr="aria-label:dir.h.tampilan"></nav><button type="button" class="ak-tabpanah" data-d="1" aria-label="Geser tab ke kanan" data-i18n-attr="aria-label:dir.h.geser_tab_ke_kanan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg></button></div>
+  <nav id="akSubTab" class="ak-seg ak-subtab" role="group" aria-label="Sub-tampilan" hidden data-i18n-attr="aria-label:dir.h.sub_tampilan"></nav>
+  <a class="ak-rbtn putih" href="/direktori?tampil=dunia" data-i18n="dir.tab.dunia">Pemain dunia</a>
+  <div id="akPkSeg" class="ak-seg ak-kelompok" role="group" aria-label="Kelompok orang" hidden data-i18n-attr="aria-label:dir.h.kelompok_orang"><button type="button" data-v="profesional" aria-pressed="true"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg><span data-i18n="dir.h.profesional">Profesional</span></button><button type="button" data-v="praktisi" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16v12H4zM9 7V5h6v2"/></svg><span data-i18n="dir.h.praktisi">Praktisi</span></button><button type="button" data-v="akademisi" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg><span data-i18n="dir.h.akademisi_dan_pakar">Akademisi dan pakar</span></button><button type="button" data-v="tokoh-publik" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M18 4l1 2 2 .3-1.5 1.4.4 2L18 8.8 16.1 9.7l.4-2L15 6.3l2-.3z"/></svg><span data-i18n="dir.h.tokoh_publik">Tokoh publik</span></button><button type="button" data-v="aktivis-tokoh-daerah" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span data-i18n="dir.h.aktivis_dan_tokoh_daerah">Aktivis dan tokoh daerah</span></button></div>
   </div>
 </section>
 
@@ -56,58 +57,59 @@
   <section id="akIsi" hidden>
     <div class="ak-saring">
     <div class="ak-alat">
-      <label class="ak-cari"><span class="sr">Cari pakar</span>
+      <label class="ak-cari"><span class="sr" data-i18n="dir.h.cari_pakar">Cari pakar</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="akQ" type="search" autocomplete="off" placeholder="Cari nama, kampus, atau topik riset"></label>
-      <button id="akBaruTog" class="ak-tog" type="button" aria-pressed="false" hidden><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg>Pakar baru bulan ini<small id="akBaruN"></small></button>
+        <input id="akQ" type="search" autocomplete="off" placeholder="Cari nama, kampus, atau topik riset" data-i18n-attr="placeholder:dir.h.cari_nama_kampus_atau_topik_"></label>
+      <button id="akBaruTog" class="ak-tog" type="button" aria-pressed="false" hidden><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span data-i18n="dir.h.pakar_baru_bulan_ini">Pakar baru bulan ini</span><small id="akBaruN"></small></button>
     </div>
 
     <div class="ak-baris ak-baris3">
       <div class="ak-kampus-pilih ak-prov-pilih" id="akVBox" hidden>
-        <button id="akVBtn" class="ak-kbtn" type="button" aria-haspopup="listbox" aria-expanded="false"><svg class="ak-ikon ak-kik" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span id="akVIsi"><em>Semua provinsi</em></span>
+        <button id="akVBtn" class="ak-kbtn" type="button" aria-haspopup="listbox" aria-expanded="false"><svg class="ak-ikon ak-kik" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span id="akVIsi"><em data-i18n="dir.h.semua_provinsi">Semua provinsi</em></span>
           <svg class="ak-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div id="akVPop" class="ak-kpop" hidden>
-          <label class="ak-kcari"><span class="sr">Cari provinsi</span><input id="akVQ" type="search" autocomplete="off" placeholder="Cari provinsi"></label>
-          <div id="akVDaftar" class="ak-kdaftar" role="listbox" aria-multiselectable="true" aria-label="Provinsi"></div>
+          <label class="ak-kcari"><span class="sr" data-i18n="dir.h.cari_provinsi">Cari provinsi</span><input id="akVQ" type="search" autocomplete="off" placeholder="Cari provinsi" data-i18n-attr="placeholder:dir.h.cari_provinsi"></label>
+          <div id="akVDaftar" class="ak-kdaftar" role="listbox" aria-multiselectable="true" aria-label="Provinsi" data-i18n-attr="aria-label:dir.h.provinsi"></div>
         </div>
       </div>
       <div class="ak-kampus-pilih">
-        <button id="akKBtn" class="ak-kbtn" type="button" aria-haspopup="listbox" aria-expanded="false"><svg class="ak-ikon ak-kik" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg><span id="akKIsi"><em>Semua kampus dan lembaga</em></span>
+        <button id="akKBtn" class="ak-kbtn" type="button" aria-haspopup="listbox" aria-expanded="false"><svg class="ak-ikon ak-kik" viewBox="0 0 24 24" aria-hidden="true"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c2 2 10 2 12 0v-5"/></svg><span id="akKIsi"><em data-i18n="dir.h.semua_kampus_dan_lembaga">Semua kampus dan lembaga</em></span>
           <svg class="ak-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div id="akKPop" class="ak-kpop" hidden>
-          <div class="ak-seg ak-kjenis" id="akKJenis" role="group" aria-label="Jenis"><button type="button" data-j="k" aria-pressed="true">Universitas dan kampus</button><button type="button" data-j="l" aria-pressed="false">Lembaga</button></div>
-          <label class="ak-kcari"><span class="sr">Cari kampus</span><input id="akKQ" type="search" autocomplete="off" placeholder="Cari kampus atau lembaga"></label>
-          <div id="akKDaftar" class="ak-kdaftar" role="listbox" aria-multiselectable="true" aria-label="Kampus"></div>
+          <div class="ak-seg ak-kjenis" id="akKJenis" role="group" aria-label="Jenis" data-i18n-attr="aria-label:dir.h.jenis"><button type="button" data-j="k" aria-pressed="true" data-i18n="dir.h.universitas_dan_kampus">Universitas dan kampus</button><button type="button" data-j="l" aria-pressed="false" data-i18n="dir.h.lembaga">Lembaga</button></div>
+          <label class="ak-kcari"><span class="sr" data-i18n="dir.h.cari_kampus">Cari kampus</span><input id="akKQ" type="search" autocomplete="off" placeholder="Cari kampus atau lembaga" data-i18n-attr="placeholder:dir.h.cari_kampus_atau_lembaga"></label>
+          <div id="akKDaftar" class="ak-kdaftar" role="listbox" aria-multiselectable="true" aria-label="Kampus" data-i18n-attr="aria-label:dir.h.kampus"></div>
         </div>
       </div>
       <div class="ak-kampus-pilih ak-prodi-pilih">
-        <button id="akPBtn" class="ak-kbtn" type="button" aria-haspopup="listbox" aria-expanded="false"><svg class="ak-ikon ak-kik" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg><span id="akPIsi"><em>Semua program studi</em></span>
+        <button id="akPBtn" class="ak-kbtn" type="button" aria-haspopup="listbox" aria-expanded="false"><svg class="ak-ikon ak-kik" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5c3-1 6-1 8 1 2-2 5-2 8-1v14c-3-1-6-1-8 1-2-2-5-2-8-1z"/><path d="M12 6v14"/></svg><span id="akPIsi"><em data-i18n="dir.h.semua_program_studi">Semua program studi</em></span>
           <svg class="ak-panah" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
         <div id="akPPop" class="ak-kpop" hidden>
-          <label class="ak-kcari"><span class="sr">Cari program studi</span><input id="akPQ" type="search" autocomplete="off" placeholder="Cari program studi"></label>
-          <div id="akPDaftar" class="ak-kdaftar" role="listbox" aria-label="Program studi"></div>
+          <label class="ak-kcari"><span class="sr" data-i18n="dir.h.cari_program_studi">Cari program studi</span><input id="akPQ" type="search" autocomplete="off" placeholder="Cari program studi" data-i18n-attr="placeholder:dir.h.cari_program_studi"></label>
+          <div id="akPDaftar" class="ak-kdaftar" role="listbox" aria-label="Program studi" data-i18n-attr="aria-label:dir.h.program_studi"></div>
         </div>
       </div>
       <div id="akBdSlot"></div>
     </div>
     <div class="ak-baris">
-      <div class="ak-seg" id="akS" role="group" aria-label="Sumber">
-        <button type="button" data-v="" aria-pressed="true"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5.5 2 5.5 5"/></svg>Semua</button><button type="button" data-v="bukanx" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 5l9 5-9 5z"/><path d="M7 12v4c2 2 8 2 10 0v-4"/></svg>Dosen Indonesia</button><button type="button" data-v="s" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 2 3.2-.3.8 3.1 2.7 1.8-1.3 3 1.3 3-2.7 1.8-.8 3.1-3.2-.3L12 21l-2.5-2-3.2.3-.8-3.1L2.8 14.4l1.3-3-1.3-3 2.7-1.8.8-3.1 3.2.3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>SINTA</button><button type="button" data-v="d" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>Diaspora</button>
+      <div class="ak-seg" id="akS" role="group" aria-label="Sumber" data-i18n-attr="aria-label:dir.h.sumber">
+        <button type="button" data-v="" aria-pressed="true"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14c3 0 5.5 2 5.5 5"/></svg><span data-i18n="dir.h.semua">Semua</span></button><button type="button" data-v="bukanx" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 5l9 5-9 5z"/><path d="M7 12v4c2 2 8 2 10 0v-4"/></svg><span data-i18n="dir.h.dosen_indonesia">Dosen Indonesia</span></button><button type="button" data-v="s" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.5 2 3.2-.3.8 3.1 2.7 1.8-1.3 3 1.3 3-2.7 1.8-.8 3.1-3.2-.3L12 21l-2.5-2-3.2.3-.8-3.1L2.8 14.4l1.3-3-1.3-3 2.7-1.8.8-3.1 3.2.3z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>SINTA</button><button type="button" data-v="d" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg><span data-i18n="dir.h.diaspora">Diaspora</span></button>
       </div>
-      <div class="ak-seg" id="akU" role="group" aria-label="Urutkan">
-        <span class="ak-seg-lbl">Urutkan</span><button type="button" data-v="4" aria-pressed="true"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>h-index</button><button type="button" data-v="5" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>Karya</button><button type="button" data-v="6" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v6H5v-2c0-2 1-4 2-4zM15 7h4v6h-6v-2c0-2 1-4 2-4z"/></svg>Sitasi</button><button type="button" data-v="1" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h7M4 18h4M17 4v16M14 17l3 3 3-3"/></svg>Nama</button>
+      <div class="ak-seg" id="akU" role="group" aria-label="Urutkan" data-i18n-attr="aria-label:dir.h.urutkan">
+        <span class="ak-seg-lbl" data-i18n="dir.h.urutkan">Urutkan</span><button type="button" data-v="4" aria-pressed="true"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>h-index</button><button type="button" data-v="5" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg><span data-i18n="dir.h.karya">Karya</span></button><button type="button" data-v="6" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h4v6H5v-2c0-2 1-4 2-4zM15 7h4v6h-6v-2c0-2 1-4 2-4z"/></svg><span data-i18n="dir.h.sitasi">Sitasi</span></button><button type="button" data-v="1" aria-pressed="false"><svg class="ak-ikon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h10M4 12h7M4 18h4M17 4v16M14 17l3 3 3-3"/></svg><span data-i18n="dir.h.nama">Nama</span></button>
       </div>
     </div>
     </div>
 
     <div class="ak-hasil">
       <div id="akDaftar" class="ak-daftar"></div>
-      <div id="akHampa" class="ak-kosong" hidden><h2>Tidak ada pakar yang cocok</h2><p>Coba kata lain atau longgarkan saringan.</p><button id="akReset" class="ak-tbl" type="button">Hapus semua saringan</button></div>
-      <nav id="akHal" class="ak-hal" aria-label="Halaman daftar pakar" aria-live="polite"></nav>
+      <div id="akHampa" class="ak-kosong" hidden><h2 data-i18n="dir.h.tidak_ada_pakar_yang_cocok">Tidak ada pakar yang cocok</h2><p data-i18n="dir.h.coba_kata_lain_atau_longgark">Coba kata lain atau longgarkan saringan.</p><button id="akReset" class="ak-tbl" type="button" data-i18n="dir.h.hapus_semua_saringan">Hapus semua saringan</button></div>
+      <nav id="akHal" class="ak-hal" aria-label="Halaman daftar pakar" aria-live="polite" data-i18n-attr="aria-label:dir.h.halaman_daftar_pakar"></nav>
     </div>
   </section>
 
   <section id="akv-lembaga" class="ak-tampilan" hidden></section>
+  <section id="akv-dunia" class="ak-tampilan" hidden></section>
   <section id="akv-proyek" class="ak-tampilan" hidden></section>
   <section id="akv-regulasi" class="ak-tampilan" hidden></section>
   <section id="akv-inovasi" class="ak-tampilan" hidden></section>
@@ -130,21 +132,21 @@
 <dialog id="akLembar" class="ak-lembar" aria-labelledby="akDNama">
   <div class="ak-latar" data-tutup></div>
   <article class="ak-dlg">
-    <button class="ak-x" type="button" data-tutup aria-label="Tutup" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button class="ak-x" type="button" data-tutup aria-label="Tutup" autofocus data-i18n-attr="aria-label:dir.h.tutup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <div id="akDIsi"></div>
   </article>
 </dialog>
 
-<div id="akDpBar" class="ak-dpbar" hidden role="region" aria-label="Daftar pendek pakar">
+<div id="akDpBar" class="ak-dpbar" hidden role="region" aria-label="Daftar pendek pakar" data-i18n-attr="aria-label:dir.h.daftar_pendek_pakar">
   <p><b id="akDpN">0</b> <bdi id="akDpNoun">pakar</bdi> di daftar pendek<span id="akDpPesan" role="status"></span></p>
   <div class="ak-dpaksi">
-    <button type="button" class="ak-dpb" data-dpa="lihat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg>Lihat</button>
-    <button type="button" class="ak-dpb" data-dpa="kosong"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></svg>Kosongkan</button>
-    <button type="button" class="ak-dpb utama" data-dpa="unduh" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg>Unduh</button>
+    <button type="button" class="ak-dpb" data-dpa="lihat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span data-i18n="dir.h.lihat">Lihat</span></button>
+    <button type="button" class="ak-dpb" data-dpa="kosong"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M10 7V4h4v3M7 7l1 13h8l1-13"/></svg><span data-i18n="dir.h.kosongkan">Kosongkan</span></button>
+    <button type="button" class="ak-dpb utama" data-dpa="unduh" aria-haspopup="menu" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m0 0-4-4m4 4 4-4M5 19h14"/></svg><span data-i18n="dir.h.unduh">Unduh</span></button>
   </div>
   <div id="akDpMenu" class="ak-dpmenu" role="menu" hidden>
-    <label for="akDpPerlu">Keperluan (opsional)</label>
-    <input id="akDpPerlu" type="text" maxlength="120" autocomplete="off" placeholder="Contoh: diskusi PLTS atap">
+    <label for="akDpPerlu" data-i18n="dir.h.keperluan_opsional">Keperluan (opsional)</label>
+    <input id="akDpPerlu" type="text" maxlength="120" autocomplete="off" placeholder="Contoh: diskusi PLTS atap" data-i18n-attr="placeholder:dir.h.contoh_diskusi_plts_atap">
     <button type="button" role="menuitem" data-dpf="xlsx"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M4 15h16M10 3v18"/></svg>Excel</button>
     <button type="button" role="menuitem" data-dpf="docx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></svg>Word</button>
     <button type="button" role="menuitem" data-dpf="pdf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 17v-4h1.5a1.2 1.2 0 0 1 0 2.4H9"/></svg>PDF</button>
@@ -153,7 +155,7 @@
 <dialog id="akSheet" class="ak-lembar ak-sheet" aria-labelledby="akSJudul">
   <div class="ak-latar" data-tutup-s></div>
   <article class="ak-dlg">
-    <button class="ak-x" type="button" data-tutup-s aria-label="Tutup" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <button class="ak-x" type="button" data-tutup-s aria-label="Tutup" autofocus data-i18n-attr="aria-label:dir.h.tutup"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
     <div id="akSIsi"></div>
   </article>
 </dialog>

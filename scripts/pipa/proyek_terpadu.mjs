@@ -91,6 +91,24 @@ function pemilikDari(daftar, io) {
 
 const provDari = (nama) => { const p = nama ? kodeProvinsi(nama) : null; return p ? { prov: p.nama, prov_kode: String(p.kode) } : { prov: nama || null, prov_kode: null }; };
 
+// Kurasi 25 Des 2026. Ganda: baris kiri dilebur ke baris kanan (id pj_ dipertahankan karena punya profil).
+const BERITA_DIBUANG = { pjb_012: { status: 'rencana' }, pjb_016: { status: 'rencana', cod_rencana: 2027 } };
+export const GANDA = {
+  gem_hydropower_L100000602142: 'pj_0095', // Saguling 701 MW
+  gem_hydropower_L100000602134: 'pj_0067', // Musi 210 MW
+  gem_hydropower_L100000602124: 'pj_0159', // Larona
+  gem_hydropower_L100000602102: 'pj_0156', // Bakaru
+  gem_hydropower_L100000602103: 'pj_0157', // Balambano 140 MW
+  pj_0111: 'pj_0106', // Sutami = Karangkates
+  pj_0082: 'pj_0081', // Jatiluhur
+  pj_0229: 'pj_0228', // Darajat
+};
+// Kapasitas seluruh pembangkit menurut GEM untuk baris yang menampung gabungan (baris asal hanya memuat satu unit).
+const MW_GEM = { pj_0228: { mw: 274 } };
+const PLTS100 = { jenis: 'berita', tanggal: '2026-11-07', media: 'Kontan', url: 'https://industri.kontan.co.id/news/pemerintah-resmi-mulai-program-plts-100-gwp-14-proyek-pertama-bidik-53-gwp' };
+// status 14 proyek pertama PLTS 100 GWp: "siap tender" = rencana; groundbreaking dan konstruksi = konstruksi
+export const STATUS_BERITA = { pj_0333: 'rencana', pj_0335: 'rencana', pj_0336: 'rencana', pj_0337: 'rencana', pj_0344: 'rencana', pj_0340: 'konstruksi', pj_0341: 'konstruksi', pj_0339: 'konstruksi' };
+const PSEL_BEKASI = { jenis: 'berita', tanggal: '2026-08-26', media: 'Investortrust', url: 'https://investortrust.id/business/114145/danantara-mulai-groundbreaking-proyek-psel-bekasi-senilai-rp-3-triliun-target-beroperasi-2028' };
 /* Kembar tegas di baris dasar (satu pembangkit ditulis dua sumber): nama tanpa kata generik sama persis (angka dan romawi ikut),
    teknologi sama, provinsi sama (atau salah satu kosong dan titik tepatnya berjarak di bawah 1 km), MW beda <= 2%, sumbernya tidak beririsan, pemilik tidak bertentangan. Lainnya hanya masuk antrean. */
 const KATA_UMUM = new Set(['plta', 'pltp', 'plts', 'pltb', 'pltm', 'pltbm', 'pltmh', 'pltsa', 'power', 'plant', 'station', 'project', 'geothermal', 'hydro', 'hydroelectric', 'hydropower', 'solar', 'wind', 'farm', 'dam', 'bendungan']);
@@ -166,6 +184,9 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     // rujukan proyek dibuang (K21): status menunggu sumber primer, jadi nilai terbitan sebelumnya dipertahankan
     const dulu = !(p.sumber || []).length && !(p.status || []).length && lama.get(p.id);
     if (dulu?.asal?.length) for (const k of ['status', 'status_sumber', 'asal', 'cod_rencana', 'url']) r[k] = dulu[k];
+    // pjb_012 dan pjb_016: status terakhirnya ditulis tegas dan diberi tanda, tidak bergantung pada terbitan sebelumnya
+    const k21 = !(p.sumber || []).length && BERITA_DIBUANG[p.id];
+    if (k21) Object.assign(r, k21, { url: null, asal: ['berita'], status_sumber: { jenis: 'berita', tanggal: '2026-11-07', catatan: 'rujukan berita dibuang (K21); status menunggu sumber primer' } });
     const rp = ruptlPer.get(p.id) || [];
     const codR = minTahun(rp.map((x) => minTahun(x.cod_tahun)));
     if (codR) { r.cod_rencana = codR; if (!r.asal.includes('ruptl')) r.asal.push('ruptl'); }
@@ -201,6 +222,18 @@ export function bangun({ proyek, ruptl, gem, peristiwa, organisasi, pusat, batas
     const j = baris.findIndex((r) => r.id === tahap), a = baris.find((r) => r.id === induk);
     if (j < 0 || !a) continue;
     leburKembar(a, baris[j]); baris.splice(j, 1); digabung++;
+  }
+  // ganda yang tidak tertangkap aturan kembar tegas: daftar kurasi GANDA (dibuang -> dipertahankan)
+  for (const [buang, ke] of Object.entries(GANDA)) {
+    const j = baris.findIndex((r) => r.id === buang), a = baris.find((r) => r.id === ke);
+    if (j < 0 || !a) continue;
+    if (buang.startsWith('gem_')) a.mw = baris[j].mw ?? a.mw; // kapasitas GEM menang atas ensiklopedia
+    leburKembar(a, baris[j]); baris.splice(j, 1); digabung++;
+  }
+  for (const r of baris) {
+    Object.assign(r, MW_GEM[r.id]);
+    if (r.id === 'pj_0044') { r.status = 'konstruksi'; r.status_sumber = PSEL_BEKASI; if (!r.asal.includes('berita')) r.asal.push('berita'); }
+    if (STATUS_BERITA[r.id]) { r.status = STATUS_BERITA[r.id]; r.status_sumber = PLTS100; if (!r.asal.includes('berita')) r.asal.push('berita'); }
   }
 
   // ---- 2. baris tambahan: RUPTL tanpa tautan proyek, GEM dicatat dan ragu; dedup terhadap baris dasar

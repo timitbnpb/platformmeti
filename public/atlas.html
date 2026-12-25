@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Atlas energi provinsi dan kabupaten | Direktori METI</title>
+<meta name="description" content="Atlas energi 38 provinsi dan kabupaten/kota: kapasitas terpasang, radiasi surya, angin, dan proyek energi terbarukan, dengan sumber dan tanggal. Unduh PNG dan CSV.">
+<meta name="theme-color" content="#122B4A">
+<link rel="icon" href="/img/logo-meti-tanda.png" type="image/png">
+<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/data/atlas.json" as="fetch" crossorigin>
+<link rel="preload" href="/data/teks_atlas.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="/inti/tema.css">
+<link rel="stylesheet" href="/inti/kepala.css">
+<link rel="stylesheet" href="/inti/gaya.css">
+<link rel="stylesheet" href="/inti/jm.css">
+<link rel="stylesheet" href="/inti/kh.css">
+<link rel="stylesheet" href="/analisis.css">
+<link rel="stylesheet" href="/info.css">
+<link rel="stylesheet" href="/atlas.css">
+<script src="/tema.js"></script>
+</head>
+<body>
+<header class="top" id="kepala"></header>
+<main class="jm-halaman jm-wadah jm-an">
+<section class="jm-kh" aria-labelledby="judul">
+  <div class="jm-kh-teks">
+    <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-peta"/></svg><span data-k="kh.ey">Atlas energi</span></p>
+    <h1 id="judul" data-k="kh.judul">Atlas energi per wilayah</h1>
+    <p class="jm-kh-lead" data-k="kh.lead">Pilih ukuran, lalu klik provinsi untuk melihat kabupaten dan kotanya.</p>
+  </div>
+  <div class="jm-kh-ubin" id="ubin" aria-live="polite"></div>
+</section>
+<form class="atl-kendali" id="kendali">
+  <label><span data-k="f.ukuran">Ukuran</span> <select id="ukuran" name="u" data-asli></select></label>
+  <label><span data-k="f.cari">Cari wilayah</span> <input id="atl-cari" type="search" list="daftar-wil" autocomplete="off" enterkeyhint="search"></label>
+  <datalist id="daftar-wil"></datalist>
+</form>
+<nav class="atl-jejak" id="atl-jejak" aria-label="Jejak wilayah"></nav>
+<div id="isi" class="inf-isi"></div>
+</main>
+<footer class="jm-kaki" id="kaki"></footer>
+<script type="module" src="/atlas.js"></script>
+</body>
+</html>

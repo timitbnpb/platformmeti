@@ -9,15 +9,16 @@ import { angka } from "/i18n.js";
 const fmt = (n, d = 0) => angka(n, { desimal: d });
 const potong = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
 const lebarAwal = () => (globalThis.innerWidth < 640 ? 360 : 680);
-const ukuran = (W) => ({ M: W < 520, W, fs: 13, L: W < 520 ? 118 : 150 });
+const ukuran = (W) => ({ M: W < 520, W, fs: 13, L: W < 520 ? 118 : 150, ch: W < 520 ? 18 : 22 });
 const svg = (W, H, isi, label) => `<svg class="jm-gf" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label ?? "")}" focusable="false">${isi}</svg>`;
 /* status proyek, warna sama dengan pin peta */
 
 const antre = new Map();
 let urut = 0;
 function bungkus(gambar) {
-  antre.set(String(++urut), gambar);
   const isiHtml = gambar(lebarAwal());
+  if (!isiHtml) return "";
+  antre.set(String(++urut), gambar);
   return `<jm-grafik data-g="${Number(urut)}">${isiHtml}</jm-grafik>`;
 }
 if (globalThis.customElements && !customElements.get("jm-grafik")) {
@@ -65,7 +66,7 @@ function gambar_kolom(W, items, { rata = null, teksRata = "", d = 0, label = "",
 export const batang = (...a) => bungkus((W) => gambar_batang(W, ...a));
 function gambar_batang(W, rows, { maks, ref = null, teksRef = "", label = "" } = {}) {
   const { M, fs, L: kiri } = ukuran(W), tumpuk = rows.some((r) => r.label.length * fs * 0.58 > kiri - (r.img ? 34 : 10));
-  const L = tumpuk ? 0 : kiri, rh = tumpuk ? 42 : M ? 34 : 28, R = Math.max(M ? 70 : 84, ...rows.map((r) => String(r.teks ?? fmt(r.v)).length * fs * 0.6 + 12)), T = ref != null ? 18 : 4, H = T + rows.length * rh + 4;
+  const L = tumpuk ? 0 : kiri, rh = tumpuk ? 42 : M ? 34 : 28, R = Math.max(M ? 70 : 84, ...rows.map((r) => String(r.teks ?? fmt(r.v)).length * fs * 0.62 + 12)), T = ref != null ? 18 : 4, H = T + rows.length * rh + 4;
   const mx = maks ?? Math.max(1, ...rows.map((r) => (r.v0 ?? 0) + r.v), ref ?? 0), X = (v) => (v / mx) * (W - L - R), bt = 10;
   const ip = rows.findIndex((r) => r.sorot), s = ip < 0 ? 0 : ip;
   let g = "";
@@ -92,7 +93,7 @@ function gambar_dumbbell(W, rows, { kepA = "", kepB = "", d = 0, label = "" } = 
     const y = T + i * rh + rh / 2, on = i === s, xa = X(r.a), xb = X(r.b), kiriA = r.a <= r.b;
     g += `<text class="jm-gf-t1${on ? " jm-gf-tb" : ""}" x="${L - 8}" y="${(y + 4).toFixed(1)}" text-anchor="end" font-size="${fs}">${esc(potong(r.label, Math.floor((L - 8) / (fs * 0.56))))}<title>${esc(r.label)}</title></text>`;
     g += `<line class="jm-gf-hub${on ? " jm-gf-sorot-g" : ""}" x1="${xa.toFixed(1)}" x2="${xb.toFixed(1)}" y1="${y}" y2="${y}"/>`;
-    g += `<circle class="jm-gf-da" cx="${xa.toFixed(1)}" cy="${y}" r="5"><title>${esc(kepA)}: ${esc(r.tekA ?? fmt(r.a, d))}</title></circle><circle class="jm-gf-db${on ? "" : " jm-gf-db-lemah"}" cx="${xb.toFixed(1)}" cy="${y}" r="5.5"><title>${esc(kepB)}: ${esc(r.tekB ?? fmt(r.b, d))}</title></circle>`;
+    g += `<circle class="jm-gf-da" cx="${xa.toFixed(1)}" cy="${y}" r="5"><title>${esc(r.tipA ?? `${kepA}: ${r.tekA ?? fmt(r.a, d)}`)}</title></circle><circle class="jm-gf-db${on ? "" : " jm-gf-db-lemah"}" cx="${xb.toFixed(1)}" cy="${y}" r="5.5"><title>${esc(r.tipB ?? `${kepB}: ${r.tekB ?? fmt(r.b, d)}`)}</title></circle>`;
     g += `<text class="jm-gf-t2" x="${(xa + (kiriA ? -9 : 9)).toFixed(1)}" y="${y + 4}" text-anchor="${kiriA ? "end" : "start"}" font-size="${fs - 1}">${esc(r.tekA ?? fmt(r.a, d))}</text><text class="jm-gf-t1${on ? " jm-gf-tb" : ""}" x="${(xb + (kiriA ? 9 : -9)).toFixed(1)}" y="${y + 4}" text-anchor="${kiriA ? "start" : "end"}" font-size="${fs - 1}">${esc(r.tekB ?? fmt(r.b, d))}</text>`;
   });
   return svg(W, H, g, label);
@@ -101,11 +102,14 @@ function gambar_dumbbell(W, rows, { kepA = "", kepB = "", d = 0, label = "" } = 
 /* Garis waktu: labels [str], seri [{nama, v:[angka|null], sorot?}]. Seri sorot hijau, lainnya abu; label langsung di ujung kanan, titik akhir ditebalkan. */
 export const garis = (...a) => bungkus((W) => gambar_garis(W, ...a));
 function gambar_garis(W, labels, seri, { area = false, d = 0, label = "", teksAkhir = true } = {}) {
-  const { M, fs } = ukuran(W), H = M ? 240 : 220, R = M ? 108 : 130, T = 14, B = H - 28, n = labels.length;
+  const { M, fs } = ukuran(W), H = M ? 240 : 220, T = 14, B = H - 28, n = labels.length;
+  // tepi kanan mengikuti teks ujung terpanjang supaya tidak terpotong
+  const namaUjung = (s) => potong(s.nama, M ? 12 : 16);
+  const R = Math.max(M ? 108 : 130, ...(teksAkhir ? seri.map((s) => (namaUjung(s).length + fmt(s.v.findLast((v) => v != null) ?? 0, d).length + 1) * fs * 0.62 + 12) : []));
   const mx = Math.max(1, ...seri.flatMap((s) => s.v.filter((x) => x != null))) * 1.1, L = kiri(mx, d, fs), X = (i) => L + (n > 1 ? (i / (n - 1)) * (W - L - R) : 0), Y = (v) => B - (v / mx) * (B - T);
   let g = [0, 1 / 3, 2 / 3, 1].map((f) => `<line class="jm-gf-grid" x1="${L}" x2="${W - R}" y1="${Y(mx * f).toFixed(1)}" y2="${Y(mx * f).toFixed(1)}"/><text class="jm-gf-t2" x="${L - 6}" y="${(Y(mx * f) + 4).toFixed(1)}" text-anchor="end" font-size="${fs - 1}">${esc(fmt(mx * f, d && mx < 10 ? 1 : 0))}</text>`).join("");
   const langkah = Math.max(1, Math.ceil(n / (M ? 5 : 8)));
-  g += labels.map((l, i) => (i % langkah === 0 || i === n - 1 ? `<text class="jm-gf-t2" x="${X(i).toFixed(1)}" y="${B + 16}" text-anchor="${i === n - 1 && n > 1 ? "end" : "middle"}" font-size="${fs}">${esc(l)}</text>` : "")).join("");
+  g += labels.map((l, i) => (i === n - 1 || (i % langkah === 0 && X(n - 1) - X(i) >= fs * 4) ? `<text class="jm-gf-t2" x="${X(i).toFixed(1)}" y="${B + 16}" text-anchor="${i === n - 1 && n > 1 ? "end" : "middle"}" font-size="${fs}">${esc(l)}</text>` : "")).join("");
   const adaS = seri.some((s) => s.sorot), ujung = [];
   seri.toSorted((a, b) => (adaS ? !!a.sorot - !!b.sorot : 0)).forEach((s, si, arr) => {
     const on = adaS ? !!s.sorot : si === arr.length - 1, p = s.v.map((v, i) => (v == null ? null : [X(i), Y(v), v, i])).filter(Boolean);
@@ -115,7 +119,7 @@ function gambar_garis(W, labels, seri, { area = false, d = 0, label = "", teksAk
     g += `<polyline class="${on ? "jm-gf-gar jm-gf-sorot-g" : "jm-gf-gar jm-gf-gar-abu"}" points="${pts}"/>`;
     if (p.length <= 16) g += p.map((q) => `<circle class="${on ? "jm-gf-tt" : "jm-gf-tt-abu"}" cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" r="2.6"><title>${esc(s.nama)}, ${esc(labels[q[3]])}: ${esc(fmt(q[2], d))}</title></circle>`).join("");
     g += `<circle class="${on ? "jm-gf-db" : "jm-gf-da"}" cx="${z[0].toFixed(1)}" cy="${z[1].toFixed(1)}" r="${on ? 5 : 4}"/>`;
-    ujung.push({ y: z[1], on, teks: potong(s.nama, M ? 12 : 16), v: fmt(z[2], d), x: z[0] });
+    ujung.push({ y: z[1], on, teks: namaUjung(s), v: fmt(z[2], d), x: z[0] });
   });
   if (teksAkhir) {
     ujung.sort((a, b) => a.y - b.y);
@@ -123,4 +127,117 @@ function gambar_garis(W, labels, seri, { area = false, d = 0, label = "", teksAk
     g += ujung.map((u) => `<text class="jm-gf-t1${u.on ? " jm-gf-tb" : ""}" x="${(u.x + 10).toFixed(1)}" y="${(u.y + 4).toFixed(1)}" font-size="${fs}">${esc(u.teks)} ${esc(u.v)}</text>`).join("");
   }
   return svg(W, H, g, label);
+}
+
+/* Susun treemap "squarified": luas tiap kotak sebanding nilai dan seluruh bidang w x h terisi. Nilai kosong, nol, atau negatif tidak digambar. Murni. */
+export function susunTreemap(items, w, h) {
+  const sah = items.filter((x) => Number.isFinite(x.v) && x.v > 0).toSorted((a, b) => b.v - a.v);
+  const total = sah.reduce((a, x) => a + x.v, 0), out = [];
+  if (!total || !(w > 0) || !(h > 0)) return out;
+  const sisa = sah.map((x) => ({ ...x, luas: (x.v / total) * w * h }));
+  const jumlah = (r) => r.reduce((a, x) => a + x.luas, 0);
+  const rasio = (r, sisi) => { const s = jumlah(r); return Math.max((sisi * sisi * r[0].luas) / (s * s), (s * s) / (sisi * sisi * r[r.length - 1].luas)); };
+  let x = 0, y = 0, lebar = w, tinggi = h;
+  while (sisa.length) {
+    const sisi = Math.min(lebar, tinggi), baris = [sisa.shift()];
+    while (sisa.length && rasio([...baris, sisa[0]], sisi) <= rasio(baris, sisi)) baris.push(sisa.shift());
+    const s = jumlah(baris), tegak = lebar >= tinggi, tebal = s / sisi;
+    let geser = 0;
+    for (const { luas, ...it } of baris) {
+      const panjang = luas / tebal;
+      out.push(tegak ? { ...it, x, y: y + geser, w: tebal, h: panjang } : { ...it, x: x + geser, y, w: panjang, h: tebal });
+      geser += panjang;
+    }
+    if (tegak) { x += tebal; lebar -= tebal; } else { y += tebal; tinggi -= tebal; }
+  }
+  return out;
+}
+
+/* Treemap: items [{label, v, tip?, href?}], satu satuan untuk semua. Nama lengkap dan nilai ada di <title>; label hanya di kotak yang muat.
+   href (jalur internal atau https) membungkus petak dengan tautan. */
+export const treemap = (...a) => bungkus((W) => gambar_treemap(W, ...a));
+function gambar_treemap(W, items, { label = "", satuan = "", d = 0 } = {}) {
+  const { M, fs } = ukuran(W), H = M ? 440 : 360;
+  const g = susunTreemap(items, W, H).map((k) => {
+    const nilai = `${fmt(k.v, d)} ${satuan}`.trim(), hf = Math.min(fs, (k.w - 12) / (k.label.length * 0.62)), muatNama = hf >= fs * 0.7 && k.h >= fs * 1.8; // huruf mengecil sampai 70% sebelum label dilepas
+    // <path>, bukan <rect>: tip_grafik membandingkan sisi terpanjang rect, yang di treemap bukan nilai
+    const isi = `<path class="jm-gf-tm" d="M${Number(k.x.toFixed(1))} ${Number(k.y.toFixed(1))}h${Number(k.w.toFixed(1))}v${Number(k.h.toFixed(1))}h-${Number(k.w.toFixed(1))}z"><title>${esc(k.tip ?? `${k.label}: ${nilai}`)}</title></path>`
+      + (muatNama ? `<text class="jm-gf-tmt" x="${Number(k.x + 6)}" y="${Number(k.y + fs + 5)}" font-size="${Number(hf.toFixed(1))}">${esc(k.label)}</text>` : "")
+      + (muatNama && k.h >= fs * 3.2 ? `<text class="jm-gf-tmt" x="${Number(k.x + 6)}" y="${Number(k.y + fs * 2.4 + 5)}" font-size="${Number(Math.min(fs - 1, hf).toFixed(1))}">${esc(nilai)}</text>` : "");
+    return /^(\/(?!\/)|https:\/\/)/.test(k.href ?? "") ? `<a href="${esc(k.href)}" aria-label="${esc(k.tip ?? `${k.label}: ${nilai}`)}">` + isi + "</a>" : isi;
+  }).join("");
+  /* role="img" menyembunyikan tautan dari pembaca layar: pakai "group" bila ada petak bertautan */
+  const hasil = svg(W, H, g, label);
+  return g.includes("<a href=") ? hasil.replace('role="img"', 'role="group"') : hasil;
+}
+
+export const median = (a) => { const s = a.filter(Number.isFinite).toSorted((x, y) => x - y), n = s.length; return n ? (s[(n - 1) >> 1] + s[n >> 1]) / 2 : null; };
+const rapi = (v) => { const p = 10 ** Math.floor(Math.log10(v)); return (Math.ceil((v / p) * 2) / 2) * p; };
+
+/* Sebar: titik [{label, x, y, tip?}], sumbu mulai nol, garis median, `terluar` titik terjauh dari median diberi label langsung.
+   Titik tanpa angka tidak digambar (pemanggil yang menyebutnya). */
+export const sebar = (...a) => bungkus((W) => gambar_sebar(W, ...a));
+function gambar_sebar(W, titik, { kepX = "", kepY = "", d = 1, terluar = 6, label = "" } = {}) {
+  const sah = titik.filter((p) => Number.isFinite(p.x) && Number.isFinite(p.y) && p.x >= 0 && p.y >= 0);
+  if (!sah.length) return "";
+  const { M, fs, ch } = ukuran(W), H = M ? 380 : 340, L = 44, R = 16, T = 26, B = H - 40;
+  const mx = rapi(Math.max(1, ...sah.map((p) => p.x))), my = rapi(Math.max(1, ...sah.map((p) => p.y)));
+  const X = (v) => L + (v / mx) * (W - L - R), Y = (v) => B - (v / my) * (B - T), medX = median(sah.map((p) => p.x)), medY = median(sah.map((p) => p.y));
+  let g = [0, 0.5, 1].map((f) => `<line class="jm-gf-grid" x1="${L}" x2="${Number(W - R)}" y1="${Number(Y(my * f).toFixed(1))}" y2="${Number(Y(my * f).toFixed(1))}"/><text class="jm-gf-t2" x="${Number(L - 6)}" y="${Number((Y(my * f) + 4).toFixed(1))}" text-anchor="end" font-size="${Number(fs - 1)}">${esc(fmt(my * f, my < 10 ? 1 : 0))}</text><text class="jm-gf-t2" x="${Number(X(mx * f).toFixed(1))}" y="${B + 15}" text-anchor="${f === 1 ? "end" : "middle"}" font-size="${Number(fs - 1)}">${esc(fmt(mx * f, mx < 10 ? 1 : 0))}</text>`).join("");
+  g += `<text class="jm-gf-t2" x="0" y="12" font-size="${Number(fs)}">${esc(kepY)}</text><text class="jm-gf-t2" x="${Number(W - R)}" y="${Number(H - 6)}" text-anchor="end" font-size="${Number(fs)}">${esc(kepX)}</text>`;
+  g += `<line class="jm-gf-ref" x1="${Number(X(medX).toFixed(1))}" x2="${Number(X(medX).toFixed(1))}" y1="${T}" y2="${B}"/><line class="jm-gf-ref" x1="${L}" x2="${Number(W - R)}" y1="${Number(Y(medY).toFixed(1))}" y2="${Number(Y(medY).toFixed(1))}"/>`;
+  const jauh = (p) => Math.hypot((p.x - medX) / mx, (p.y - medY) / my), luar = new Set(sah.toSorted((a, b) => jauh(b) - jauh(a)).slice(0, terluar));
+  g += sah.map((p) => `<circle class="${luar.has(p) ? "jm-gf-db" : "jm-gf-da"}" cx="${Number(X(p.x).toFixed(1))}" cy="${Number(Y(p.y).toFixed(1))}" r="5"><title>${esc(p.tip ?? `${p.label}: ${fmt(p.x, d)}, ${fmt(p.y, d)}`)}</title></circle>`).join("");
+  const taruh = [];
+  for (const p of [...luar].sort((a, b) => Y(a.y) - Y(b.y))) {
+    const teks = potong(p.label, M ? 16 : ch), w = teks.length * fs * 0.62, kanan = X(p.x) + 9 + w > W - 2, x0 = kanan ? X(p.x) - 9 - w : X(p.x) + 9;
+    let y = Y(p.y) + 4;
+    while (taruh.some((q) => x0 < q.x0 + q.w && q.x0 < x0 + w && Math.abs(q.y - y) < fs + 2)) y += fs + 2;
+    taruh.push({ x0, w, y });
+    g += `<text class="jm-gf-t1" x="${x0.toFixed(1)}" y="${y.toFixed(1)}" font-size="${Number(fs)}">${esc(teks)}</text>`;
+  }
+  return svg(W, H, g, label);
+}
+
+/* Linimasa (gantt): baris [{label, rentang:[{mulai, selesai, tip?}]}] dalam tahun desimal; selesai null = sampai `sampai`.
+   Rentang yang masih berjalan disorot, yang sudah berakhir abu. Batang memakai <path> supaya tooltip tidak membandingkan lebarnya dengan rata-rata. */
+export const gantt = (baris, opsi = {}) => bungkus((W) => gambar_gantt(W, baris, opsi));
+function gambar_gantt(W, baris, { dari, sampai, label = "" }) {
+  if (!(sampai > dari)) return "";
+  const rows = baris.map((r) => ({ label: r.label, rentang: r.rentang.filter((q) => Number.isFinite(q.mulai)).map((q) => ({ ...q, a: Math.max(q.mulai, dari), b: Math.min(q.selesai ?? sampai, sampai) })).filter((q) => q.b >= q.a) })).filter((r) => r.rentang.length);
+  if (!rows.length) return "";
+  const { M, fs, L } = ukuran(W), rh = M ? 30 : 26, R = 14, T = 4, B = T + rows.length * rh, H = B + 22, bt = 10;
+  const X = (v) => L + ((v - dari) / (sampai - dari)) * (W - L - R), awal = Math.ceil(dari), langkah = Math.max(1, Math.ceil((sampai - awal + 1) / (M ? 4 : 8)));
+  let g = "";
+  for (let th = awal; th <= sampai; th += langkah) g += `<line class="jm-gf-grid" x1="${Number(X(th).toFixed(1))}" x2="${Number(X(th).toFixed(1))}" y1="${T}" y2="${B}"/><text class="jm-gf-t2" x="${Number(X(th).toFixed(1))}" y="${B + 15}" text-anchor="middle" font-size="${Number(fs - 1)}">${Number(th)}</text>`;
+  rows.forEach((r, i) => {
+    const y = T + i * rh + (rh - bt) / 2;
+    g += `<text class="jm-gf-t1" x="${Number(L - 8)}" y="${Number((y + bt - 1).toFixed(1))}" text-anchor="end" font-size="${Number(fs)}">${esc(potong(r.label, M ? 17 : 22))}<title>${esc(r.label)}</title></text>`;
+    g += r.rentang.map((q) => `<path class="${q.selesai == null || q.selesai >= sampai ? "jm-gf-sorot" : "jm-gf-abu"}" d="M${Number(X(q.a).toFixed(1))} ${y.toFixed(1)}h${Number(Math.max(3, X(q.b) - X(q.a)).toFixed(1))}v${Number(bt)}h-${Number(Math.max(3, X(q.b) - X(q.a)).toFixed(1))}z"><title>${esc(q.tip ?? `${r.label}: ${Math.floor(q.mulai)}${q.selesai == null ? "" : "-" + Math.floor(q.selesai)}`)}</title></path>`).join("");
+  });
+  return svg(W, H, g, label);
+}
+
+/* ---------- penyiapan data grafik (murni, diuji) ---------- */
+
+/* Treemap kapasitas /sistem: tek "" = semua (terpasang_mw), selain itu per_teknologi_mw. Nol dan kosong tidak ikut. */
+export const itemKapasitas = (baris, tek = "") => (baris ?? []).map((p) => ({ kode: p.kode, label: p.nama, v: tek ? p.per_teknologi_mw?.[tek] : p.terpasang_mw?.nilai, href: `/wilayah/${p.kode}` })).filter((x) => Number.isFinite(x.v) && x.v > 0);
+
+/* Persen desa maju + mandiri 2023 dan 2024 per provinsi (desa_energi.json): pembagi = jumlah lima status tahun itu (desa tanpa status tidak ikut).
+   beda = jumlah desa berstatus kedua tahun berselisih lebih dari BATAS_BEDA_BASIS (pemekaran atau cakupan berubah): tetap digambar, ditaruh
+   paling bawah, tidak dihitung di judul. ponytail: ambang 5% pilihan platform; ganti dengan daftar desa yang cocok bila IDM per desa dipanen. */
+export const BATAS_BEDA_BASIS = 0.05;
+const STATUS_IDM = ["mandiri", "maju", "berkembang", "tertinggal", "sangat_tertinggal"];
+export function barisMandiri(baris) {
+  const jml = (o) => STATUS_IDM.reduce((s, k) => s + (o?.[k] ?? 0), 0);
+  const pct = (o) => (jml(o) > 0 ? (((o.mandiri ?? 0) + (o.maju ?? 0)) / jml(o)) * 100 : null);
+  const semua = (baris ?? []).map((p) => { const na = jml(p.status_2023), nb = jml(p); return { label: p.provinsi, a: pct(p.status_2023), b: pct(p), na, nb, beda: Math.abs(nb - na) > na * BATAS_BEDA_BASIS, tanggal: p.tanggal_periksa }; });
+  return { rows: semua.filter((r) => r.a != null && r.b != null).sort((x, y) => x.beda - y.beda || y.b - y.a - (x.b - x.a)), kosong: semua.filter((r) => r.a == null || r.b == null).map((r) => r.label) };
+}
+
+/* Sebar desa non-PLN (x) lawan desa tertinggal (y) dari desa_akses.json provinsi[]. */
+export function titikDesa(provinsi) {
+  const sah = (p) => Number.isFinite(p.persen_non_pln) && Number.isFinite(p.persen_tertinggal);
+  const titik = (provinsi ?? []).filter(sah).map((p) => ({ label: p.nama, x: p.persen_non_pln, y: p.persen_tertinggal }));
+  return { titik, kosong: (provinsi ?? []).filter((p) => !sah(p)).map((p) => p.nama), medX: median(titik.map((p) => p.x)), medY: median(titik.map((p) => p.y)) };
 }

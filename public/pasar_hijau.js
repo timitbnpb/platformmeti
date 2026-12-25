@@ -58,7 +58,7 @@ function tabelTabel() {
     { label: t("pm.c.bahan"), v: (r) => nb(domin(r)), f: (r) => esc(nb(domin(r))) },
   ], baris: d.pemilik_pembangkit });
   tabel($("tb-wilayah"), { satuan: "ih.u.provinsi", per: 10, urutAwal: 2, kolom: [
-    { label: t("pm.c.provinsi"), v: (r) => r.provinsi, f: (r) => (kodeProv(r.provinsi) ? `<img class="ih-pt" src="/img/provinsi/${kodeProv(r.provinsi)}.png" width="20" height="20" alt="" loading="lazy"> ` : "") + esc(r.provinsi === "tanpa-provinsi" ? t("pm.tanpa_prov") : r.provinsi) },
+    { label: t("pm.c.provinsi"), v: (r) => r.provinsi, f: (r) => (kodeProv(r.provinsi) ? `<img class="ih-pt" src="/img/provinsi/${esc(kodeProv(r.provinsi))}.png" width="20" height="20" alt="" loading="lazy"> ` : "") + esc(r.provinsi === "tanpa-provinsi" ? t("pm.tanpa_prov") : r.provinsi) },
     { label: t("pm.c.proyek"), num: true, v: (r) => r.proyek, f: (r) => num(r.proyek, 0) },
     { label: t("pm.c.mw"), num: true, v: (r) => r.mw, f: (r) => num(r.mw, 0) },
     { label: t("pm.st.beroperasi"), num: true, v: (r) => r.beroperasi_mw, f: (r) => num(r.beroperasi_mw, 0) },

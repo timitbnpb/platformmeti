@@ -77,11 +77,13 @@ export function rakit(kode, tanggal) {
   }
   return pangkas(o);
 }
+/** Sepuluh angka penting: digit terakhir Math.pow berbeda antar prosesor, jadi hasil bangun di laptop dan di CI harus tetap sama. */
+const rapi = (v) => (typeof v === 'number' && !Number.isInteger(v) ? Number(v.toPrecision(10)) : v);
 export function indeks(semua, tanggal) {
   const agenda = baca(path.join(ASAL, 'roadmap.json'));
   return { lapis: 'publik', dibangun_pada: tanggal, program: ROADMAP.map((r) => ({ ...r, ...agenda.program.find((x) => x.no === r.no),
     kajian: r.kajian.filter((k) => semua[k]).map((k) => { const d = semua[k], f = kelayakan(nilaiParam(d.keuangan.param)), s = sroi(d.sroi), das = d.model.skenario.find((x) => x.id === 'dasar') ?? d.model.skenario[0], m = model(k, nilaiParam(d.model.param, das.ubah));
-      return { kode: k, ringkas: d.posisi.ringkas, tanggal: d.posisi.tanggal, siap: d.rantai.map((x) => x.kesiapan), utama: m.utama, nilai_utama: m.hasil[m.utama], irr: f.irr, npv_usd: f.npv, sroi: s.rasio, sroi_bawah: s.rasio_bawah, sroi_atas: s.rasio_atas, simpul: d.jejaring.simpul.length, sumber_n: Object.keys(d.sumber).length }; }) })) };
+      return { kode: k, ringkas: d.posisi.ringkas, tanggal: d.posisi.tanggal, siap: d.rantai.map((x) => x.kesiapan), utama: m.utama, nilai_utama: rapi(m.hasil[m.utama]), irr: rapi(f.irr), npv_usd: rapi(f.npv), sroi: rapi(s.rasio), sroi_bawah: rapi(s.rasio_bawah), sroi_atas: rapi(s.rasio_atas), simpul: d.jejaring.simpul.length, sumber_n: Object.keys(d.sumber).length }; }) })) };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const tanggal = process.argv.find((a) => a.startsWith('--tanggal='))?.slice(10) ?? new Date().toISOString().slice(0, 10), semua = {}, galat = [];

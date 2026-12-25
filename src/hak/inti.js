@@ -4,6 +4,11 @@ export { Galat };
 export const mk = (kode, status, alasan) => Object.assign(new Galat(kode, status), { alasan }); // alasan = untuk uji/log, bukan klien
 export const tolak = (pesan) => mk("dilarang", 403, pesan);
 export const salah = (pesan) => mk("masukan_salah", 422, pesan);
+// Siapa boleh mengubah kredensial atau status akun lain: tak pernah diri sendiri; admin hanya akun di bawah admin; admin/super lain hanya oleh super.
+export function jagaSasaran(akun, s) {
+  if (s.id === akun?.id) throw tolak("tidak pada akun sendiri");
+  if (akun?.peran !== "super" && (akun?.peran !== "admin" || s.peran === "admin" || s.peran === "super")) throw tolak("akun admin dan super hanya oleh super");
+}
 
 /* Isi jejak (murni): kolom rahasia tak pernah masuk dari/ke; entitas orang hanya nama kolom (DT 3.2). Diekspor ulang oleh jejak.js. */
 const RAHASIA_JEJAK = ["garam", "sandi", "iterasi", "aktivasi_hash", "aktivasi_sampai", "id_hash", "pengaju_kontak", "kunci_r2", "foto_r2", "token_hash", "surel_hash"];
@@ -26,7 +31,7 @@ export function susunJejak({ tabel, jenisEntitas, dari, ke }) {
 /* ========================= KONTRAK DIKUNCI INDUK (sistem; tanpa peran) ========================= */
 // Semua pernyataan tetap, semua nilai .bind(). Diurai di bagian bawah berkas.
 //   cariAkunUntukMasuk(env, surel)                      -> baris akun (+ garam, sandi, iterasi) atau null
-//   catatSesi(env, { idHash, akunId, sampai?, ipHash? }) -> sesi + masuk_terakhir + jejak 'masuk' (satu batch)
+//   catatSesi(env, { idHash, akunId, sampai?, ipHash?, sandi?, surel? }) -> sesi + masuk_terakhir + jejak 'masuk' (satu batch); { ok: false } bila akun nonaktif atau sandi/surel berubah
 //   bacaSesi(env, idHash)                               -> akun aktif + sampai, atau null (kedaluwarsa/nonaktif)
 //   hapusSesi(env, idHash)                              -> jejak 'keluar' + hapus (satu batch)
 //   catatLaju(env, kunci, jendela?, kini?)              -> jumlah hit dalam jendela (UPSERT satu tulis)
@@ -34,7 +39,7 @@ export function susunJejak({ tabel, jenisEntitas, dari, ke }) {
 //   kurangiLaju(env, kunci, jendela?, kini?)            -> turunkan satu hit (min 0), tanpa jejak
 //   periksaTautanAktivasi(env, tokenHash)               -> akun atau null, TANPA menghanguskan (rute memvalidasi sandi dulu)
 //   pakaiTautanAktivasi(env, tokenHash, hash, garam, iterasi) -> hangus + sandi + aktif + cabut sesi + jejak, atomik; akun atau null
-//   ubahSandi(env, akunId, hash, garam, iterasi, kecualiIdHash?) -> set sandi, aktifkan, cabut sesi lain, jejak
+//   ubahSandi(env, akunId, hash, garam, iterasi, kecualiIdHash?, sandiLama?) -> set sandi, aktifkan, cabut sesi lain, jejak; dengan sandiLama: hanya bila sandi masih itu dan sesi kecualiIdHash masih hidup
 
 /* ============================================= MATRIKS ============================================ */
 export const PERAN = ["publik", "anggota", "pengurus", "kurator", "wilayah", "admin", "super"];
@@ -97,9 +102,12 @@ export const MATRIKS = {
   tur_selesai:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // G45-1403 (fitur 94): tur selesai atau dilewati; milik sendiri
   sikap_meti:      ["-", "B sah", "T putus", "B sah", "B sah", "T", "T"], // 1 Des 2026 (G45-703, fitur 85): sikap resmi METI; AN, KR, WL hanya yang naskahnya disahkan (kueri menggabung status naskah); AD memasukkan; PG menyetujui dan mencabut (dijaga gerbangAdm + trigger dua kunci 0047)
   forum:           ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 15 Nov 2026 (F65-210): forum per bidang; akun masuk membaca yang tidak disembunyikan, menulis utas, balasan, laporan; sembunyi hanya admin, super (dijaga gerbangAdm)
-  akun_totp:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 29): masuk dua langkah TOTP opt-in; milik sendiri semua peran (rahasia terenkripsi, kode pemulihan hash); admin tidak membaca atau mereset TOTP akun lain
+  akun_totp:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 29): masuk dua langkah TOTP opt-in; milik sendiri semua peran (rahasia terenkripsi, kode pemulihan hash); admin tidak membaca rahasia; mematikan TOTP akun lain hanya lewat rute admin beralasan (jagaSasaran)
   survei_tahunan:  ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 2 Des 2026 (sisa audit 69): survei anggota tahunan; satu jawaban per akun per tahun, hanya miliknya; tidak ada peran yang membaca jawaban orang lain
   survei_agregat:  ["-", "-", "B", "-", "-", "B", "B"], // 2 Des 2026 (sisa audit 69): agregat survei tahunan (hasil fungsi), sel di bawah 5 ditekan (src/anon.js); pengurus, admin, super
+  ganti_surel:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 0075: pengajuan ganti surel; akun hanya miliknya; antrean dan putusan admin, super (dijaga gerbangAdm; admin tak melihat milik super)
+  riwayat_masuk:   ["-", "-", "-", "-", "-", "B", "B"], // 0075: riwayat masuk per akun 90 hari; admin, super; akun super hanya super (dijaga fungsi)
+  pemberitahuan:   ["-", "B", "B", "B", "B", "B", "B"], // lonceng: hasil fungsi, isi menurut peran dan baris milik sendiri
   suara:             ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   pokja:             ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   ruang_kerja:       ["-", "T daftar", "T", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
@@ -438,7 +446,14 @@ export async function tulis(env, akun, tabel, aksi, data = {}, id = null, server
   // 2. aturan akun yang SQL tak bisa jaga: Admin tak menaikkan ke super, tak menyentuh super, tak ubah peran sendiri (KPV 4)
   if (tabel === "akun" && p === "admin") {
     if (data.peran === "super") throw tolak("Admin tidak boleh menetapkan peran super");
+    if (data.peran === "admin" && lama?.peran !== "admin") throw tolak("peran admin hanya ditetapkan super");
     if (lama && lama.id === akun.id && data.peran !== undefined && data.peran !== lama.peran) throw tolak("Admin tidak boleh mengubah perannya sendiri");
+  }
+
+  if (tabel === "akun" && lama && (p === "admin" || p === "super")) {
+    if (server.aktivasi_hash !== undefined || (data.status !== undefined && data.status !== lama.status)) jagaSasaran(pelaku, lama);
+    // menurunkan admin lain lalu mengubah kredensialnya = jalan memutar
+    if (p === "admin" && lama.id !== akun.id && lama.peran === "admin" && ((data.peran !== undefined && data.peran !== lama.peran) || data.cakupan_prov !== undefined)) throw tolak("akun admin dan super hanya oleh super");
   }
 
   // 3. daftar putih kolom
@@ -478,7 +493,7 @@ export async function tulis(env, akun, tabel, aksi, data = {}, id = null, server
   if (aksi === "ubah" && tabel === "naskah") kolom.penyunting = akun?.id ?? null; // dua kunci: penyunting terakhir juga tak boleh mengesahkan
   if (aksi === "ubah" && ["berita_meti", "pustaka_unggah"].includes(tabel)) stmtAkhir.push(env.DB.prepare(`UPDATE konten_otorisasi SET penyunting = ? WHERE sumber = ? AND ref = (SELECT ref FROM ${tabel} WHERE id = ?)`).bind(akun?.id ?? null, tabel, Number(id)));
   if (aksi === "ubah" && ["entitas", "riwayat", "agenda_bukti", "agenda_kegiatan", "berita_meti", "pustaka_unggah", "naskah", "event_atur", "event_daftar"].includes(tabel)) kolom.diubah = kini();
-  if (tabel === "akun" && aksi === "ubah" && data.status === "nonaktif") stmtAkhir.push(env.DB.prepare("DELETE FROM sesi WHERE akun_id = ?").bind(Number(id)));
+  if (tabel === "akun" && aksi === "ubah" && data.status === "nonaktif") stmtAkhir.push(env.DB.prepare("DELETE FROM sesi WHERE akun_id = ?").bind(Number(id)), env.DB.prepare("UPDATE akun SET aktivasi_hash = NULL, aktivasi_sampai = NULL WHERE id = ?").bind(Number(id)), env.DB.prepare("DELETE FROM masuk_tiket WHERE akun_id = ?").bind(Number(id)));
 
   // 5. pernyataan utama
   const nama = Object.keys(kolom);
@@ -513,6 +528,9 @@ export async function tulis(env, akun, tabel, aksi, data = {}, id = null, server
     "INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, dari, ke, ip_hash) VALUES (?, ?, ?, ?, COALESCE(?, CAST(last_insert_rowid() AS TEXT)), ?, ?, ?)")
     .bind(akun?.id ?? null, p, AKSI_JEJAK[aksi], tabel === "sesi" ? "sesi" : tabel, id != null ? String(id) : null, dari, ke,
       server.ipHash && String(server.ipHash).length === 16 ? server.ipHash : null);
+
+  // Tautan reset atau nonaktif menggugurkan pengajuan ganti surel. Di luar batch supaya akun tetap bisa dinonaktifkan sebelum 0075; gugur lebih dulu = gagal ke arah aman.
+  if (tabel === "akun" && aksi === "ubah" && (server.aktivasi_hash !== undefined || data.status === "nonaktif")) await batalAjuanSurel(env, Number(id), akun.id);
 
   try {
     const urutan = [...stmtAwal, utama, jejak, ...stmtAkhir];
@@ -576,13 +594,24 @@ export async function cariAkunGoogle(env, sub, surel) {
   return a;
 }
 
-export async function catatSesi(env, { idHash, akunId, sampai, ipHash, info = null, lewat = null } = {}) {
+// Akun tidak nonaktif dan sandi/surelnya belum berubah sejak dibuktikan (null = tidak disyaratkan). Ikat: akunId, sandi, sandi, surel, surel.
+export const MASIH_SAMA = "FROM akun WHERE id = ? AND status <> 'nonaktif' AND (? IS NULL OR sandi = ?) AND (? IS NULL OR surel = ?)";
+
+// Pengajuan ganti surel yang masih menunggu gugur saat kredensial akun direset; 0075 belum diterapkan = tak ada yang digugurkan.
+const batalAjuanSurel = (env, id, oleh) =>
+  env.DB.prepare("UPDATE ganti_surel SET status = 'batal', diputus_pada = ?, diputus_oleh = ? WHERE akun_id = ? AND status = 'baru'").bind(kini(), oleh, id).run()
+    .catch((e) => { if (!/no such table/i.test(String(e?.message) + String(e?.cause?.message))) throw e; });
+
+export async function catatSesi(env, { idHash, akunId, sampai, ipHash, info = null, lewat = null, sandi = null, surel = null } = {}) {
   const k = kini();
-  await BATCH(env, [
-    env.DB.prepare("INSERT INTO sesi (id_hash, akun_id, dibuat, sampai, ip_hash) VALUES (?, ?, ?, ?, ?)").bind(idHash, akunId, k, sampai ?? k + 14 * 86400, ip16(ipHash)),
-    env.DB.prepare("UPDATE akun SET masuk_terakhir = ? WHERE id = ?").bind(k, akunId),
-    env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ip_hash) SELECT id, peran, 'masuk', ?, CAST(id AS TEXT), ? FROM akun WHERE id = ?").bind(lewat === "google" ? "sesi_google" : "sesi", ip16(ipHash), akunId),
+  const jadi = "EXISTS (SELECT 1 FROM sesi WHERE id_hash = ?)";
+  const [s] = await BATCH(env, [
+    // sandi/surel = nilai yang dibuktikan pemanggil: reset, ganti surel, atau nonaktif di tengah jalan = tanpa sesi.
+    env.DB.prepare(`INSERT INTO sesi (id_hash, akun_id, dibuat, sampai, ip_hash) SELECT ?, id, ?, ?, ? ${MASIH_SAMA}`).bind(idHash, k, sampai ?? k + 14 * 86400, ip16(ipHash), akunId, sandi, sandi, surel, surel),
+    env.DB.prepare(`UPDATE akun SET masuk_terakhir = ? WHERE id = ? AND ${jadi}`).bind(k, akunId, idHash),
+    env.DB.prepare(`INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ip_hash) SELECT id, peran, 'masuk', ?, CAST(id AS TEXT), ? FROM akun WHERE id = ? AND ${jadi}`).bind(lewat === "google" ? "sesi_google" : "sesi", ip16(ipHash), akunId, idHash),
   ]);
+  if (!s.meta.changes) return { ok: false };
   // Info perangkat terpisah: migrasi 0019 belum diterapkan atau gagal simpan tidak boleh menggagalkan masuk.
   if (info) {
     try {
@@ -708,17 +737,23 @@ export async function pakaiTautanAktivasi(env, tokenHash, hash, garam, iterasi) 
     env.DB.prepare("UPDATE akun SET sandi = ?, garam = ?, iterasi = ?, wajib_ganti = 0, aktivasi_hash = NULL, aktivasi_sampai = NULL, status = CASE status WHEN 'menunggu' THEN 'aktif' ELSE status END " +
       "WHERE aktivasi_hash = ? AND aktivasi_sampai > ? AND status <> 'nonaktif' RETURNING id, surel, nama, peran, status").bind(hash, garam, iterasi, tokenHash, k),
   ]);
-  return upd.results[0] ?? null;
+  const a = upd.results[0] ?? null;
+  if (a) await batalAjuanSurel(env, a.id, a.id); // termasuk yang diajukan sesudah tautan dibuat
+  return a;
 }
 
-export async function ubahSandi(env, akunId, hash, garam, iterasi, kecualiIdHash = null) {
+export async function ubahSandi(env, akunId, hash, garam, iterasi, kecualiIdHash = null, sandiLama = null) {
+  // Jalur pemilik akun (sandiLama): reset atau cabut sesi yang menyela di antara verifikasi dan tulis membatalkan seluruh batch.
+  const syarat = sandiLama ? " AND sandi = ? AND EXISTS (SELECT 1 FROM sesi WHERE id_hash = ? AND akun_id = akun.id)" : "";
+  const b = sandiLama ? [sandiLama, kecualiIdHash] : [];
+  const boleh_ = `FROM akun WHERE id = ? AND status <> 'nonaktif'${syarat}`;
   const [, , r] = await BATCH(env, [
-    env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id) SELECT id, peran, CASE status WHEN 'menunggu' THEN 'aktivasi' ELSE 'ganti-sandi' END, 'akun', CAST(id AS TEXT) FROM akun WHERE id = ? AND status <> 'nonaktif'").bind(akunId),
-    env.DB.prepare("DELETE FROM sesi WHERE akun_id = ? AND id_hash <> ?").bind(akunId, kecualiIdHash ?? ""),
+    env.DB.prepare(`INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id) SELECT id, peran, CASE status WHEN 'menunggu' THEN 'aktivasi' ELSE 'ganti-sandi' END, 'akun', CAST(id AS TEXT) ${boleh_}`).bind(akunId, ...b),
+    env.DB.prepare(`DELETE FROM sesi WHERE akun_id = ? AND id_hash <> ? AND EXISTS (SELECT 1 ${boleh_})`).bind(akunId, kecualiIdHash ?? "", akunId, ...b),
     env.DB.prepare("UPDATE akun SET sandi = ?, garam = ?, iterasi = ?, wajib_ganti = 0, aktivasi_hash = NULL, aktivasi_sampai = NULL, " +
-      "status = CASE status WHEN 'menunggu' THEN 'aktif' ELSE status END WHERE id = ? AND status <> 'nonaktif'").bind(hash, garam, iterasi, akunId),
+      `status = CASE status WHEN 'menunggu' THEN 'aktif' ELSE status END WHERE id = ? AND status <> 'nonaktif'${syarat}`).bind(hash, garam, iterasi, akunId, ...b),
   ]);
-  return { ok: r.meta.changes === 1 };
+  return { ok: r.meta.changes > 0 }; // trigger ikut terhitung
 }
 
 // Jejak untuk peristiwa tanpa tulis data (mis. masuk-gagal), pernyataan tetap.
@@ -770,8 +805,9 @@ export async function pendaftaranSapu(env, sekarang = kini()) {
   return { hapus };
 }
 // Rehash diam-diam ke iterasi lebih tinggi saat masuk: sandi sama, TANPA mencabut sesi atau menyentuh status (dipakai sesi.js).
-export async function rehashSandi(env, akunId, hash, garam, iterasi) {
-  await env.DB.prepare("UPDATE akun SET sandi = ?, garam = ?, iterasi = ? WHERE id = ? AND status = 'aktif'").bind(hash, garam, iterasi, akunId).run();
+export async function rehashSandi(env, akunId, hash, garam, iterasi, sandiLama) {
+  const r = await env.DB.prepare("UPDATE akun SET sandi = ?, garam = ?, iterasi = ? WHERE id = ? AND status = 'aktif' AND sandi = ?").bind(hash, garam, iterasi, akunId, sandiLama).run();
+  return r.meta.changes > 0;
 }
 
 /* ========================= Beranda admin + keamanan akun (0025) ========================= */

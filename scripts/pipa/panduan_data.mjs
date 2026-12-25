@@ -4,6 +4,7 @@
 const T = (id, en) => ({ id, en });
 const R = (judul, penerbit, url, bukti = "media") => ({ judul, penerbit, url, bukti });
 const PLN_DAFTAR = R("Aturan baru, begini alur pendaftaran PLTS atap di PLN", "Kompas.com", "https://lestari.kompas.com/read/2024/03/06/110000086/ada-aturan-baru-begini-alur-pendaftaran-plts-atap-di-pln?page=all");
+const BPK_2_2024 = R("Permen ESDM 2/2024 tentang PLTS Atap", "JDIH BPK", "https://peraturan.bpk.go.id/Details/288519", "resmi");
 const SUMBER_2_2024 = R("Aturan ekspor-impor dihapus, PLTS atap juga bakal dibatasi", "Detik Finance", "https://finance.detik.com/energi/d-7227184/aturan-ekspor-impor-dihapus-plts-atap-juga-bakal-dibatasi");
 
 export const PENAFIAN = T(
@@ -67,7 +68,7 @@ export const PANDUAN = [
     regulasi: ["permen-esdm-2-2024"], org: ["su_ed074ff5", "l_7278e0528a"], istilah: ["plts-atap", "slo"],
     halaman: [{ href: "/investasi#hitung", ikon: "kalkulator", label: T("Kalkulator PLTS atap", "Rooftop solar calculator") }, { href: "/investasi#pembiayaan", ikon: "kartu", label: T("Keuangan hijau", "Green finance") }],
     faq: [{ q: T("Siapa yang merawat setelah selesai?", "Who maintains it afterwards?"), a: T("Pelajaran dari kasus desa: sistem yang tidak punya petugas dan dana perawatan paling sering mati. Tulis penanggung jawab dalam kontrak.", "Lesson from village cases: systems with no caretaker or upkeep budget die most often. Write the owner into the contract.") }],
-    sumber: [] },
+    sumber: [BPK_2_2024, PLN_DAFTAR] },
 
   { id: "plts-ibadah", ikon: "gedung", audiens: T("Pesantren dan rumah ibadah", "Islamic boarding schools and places of worship"),
     judul: T("PLTS atap untuk pesantren dan rumah ibadah", "Rooftop solar for pesantren and places of worship"),
@@ -84,7 +85,7 @@ export const PANDUAN = [
     regulasi: ["permen-esdm-2-2024"], org: ["su_ed074ff5", "l_dd90c88f59"], istilah: ["plts-atap", "slo"],
     halaman: [{ href: "/investasi#hitung", ikon: "kalkulator", label: T("Kalkulator PLTS atap", "Rooftop solar calculator") }],
     faq: [{ q: T("Apakah boleh memakai dana sosial?", "May social funds be used?"), a: T("Itu kebijakan pengelola dana dan pemuka agama setempat; tanyakan sebelum menyusun anggaran.", "That is for the fund managers and local religious leaders to decide; ask before drawing up a budget.") }],
-    sumber: [] },
+    sumber: [BPK_2_2024, PLN_DAFTAR] },
 
   { id: "izin-ipp", ikon: "koper", audiens: T("Pengembang pembangkit (IPP)", "Power developers (IPP)"),
     judul: T("Mengurus izin pembangkit EBT untuk dijual ke PLN (IPP)", "Permitting a renewable plant to sell to PLN (IPP)"),
@@ -103,7 +104,13 @@ export const PANDUAN = [
     regulasi: ["pp-28-2025", "permen-esdm-7-2026", "permen-esdm-11-2021", "permen-esdm-5-2025", "perpres-112-2022", "uu-30-2009"], org: ["l_7278e0528a", "l_11621e2b6c", "su_ed074ff5", "l_05301f48a5"], istilah: ["ipp", "ppa", "ruptl", "nib", "ukl-upl", "amdal", "slo", "take-or-pay"],
     halaman: [{ href: "/perizinan?tab=izin", ikon: "palu", label: T("Izin dan kontrak listrik", "Power permits and contracts") }, { href: "/perizinan", ikon: "lencana", label: T("Indeks perizinan provinsi", "Provincial permitting index") }, { href: "/regulasi", ikon: "regulasi", label: T("Basis data regulasi", "Regulation database") }],
     faq: [{ q: T("Berapa lama prosesnya?", "How long does it take?"), a: T("Tidak ada angka tunggal. Halaman Izin dan kontrak menghitung selisih tanggal AMDAL ke COD dari proyek yang datanya tersedia; baca di sana beserta jumlah sampelnya.", "There is no single number. The Permits and contracts page computes the AMDAL-to-COD gap from projects with data; read it there with its sample size.") }],
-    sumber: [] },
+    sumber: [
+      R("UU 30/2009 tentang Ketenagalistrikan", "JDIH BPK", "https://peraturan.bpk.go.id/Details/38767", "resmi"),
+      R("PP 28/2025 tentang Perizinan Berusaha Berbasis Risiko", "JDIH BPK", "https://peraturan.bpk.go.id/Details/319773", "resmi"),
+      R("Perpres 112/2022 tentang percepatan energi terbarukan", "JDIH BPK", "https://peraturan.bpk.go.id/Details/225308", "resmi"),
+      R("Permen ESDM 5/2025", "JDIH BPK", "https://peraturan.bpk.go.id/Details/317619", "resmi"),
+      R("Permen ESDM 11/2021", "JDIH BPK", "https://peraturan.bpk.go.id/Details/175261", "resmi"),
+    ] },
 
   { id: "pendanaan", ikon: "kartu", audiens: T("Pengembang, koperasi, desa, lembaga", "Developers, co-ops, villages, institutions"),
     judul: T("Mengajukan pendanaan dan hibah energi terbarukan", "Applying for renewable-energy funding and grants"),
@@ -121,7 +128,12 @@ export const PANDUAN = [
     regulasi: ["permen-kemenkeu-5-2025", "perpres-112-2022"], org: ["p_a235c21f23", "l_c455b2f724", "in_9a375db244", "in_0d1892cd4f", "in_935a274434", "in_4227ab3084", "l_15e21f04fa"], istilah: ["jetp", "lcoe", "studi-kelayakan"],
     halaman: [{ href: "/direktori?tampil=pendanaan", ikon: "kartu", label: T("Direktori pendanaan", "Funding directory") }, { href: "/investasi#pembiayaan", ikon: "tek-bio", label: T("Keuangan hijau", "Green finance") }, { href: "/investasi#model", ikon: "piala", label: T("Model keuangan", "Financial model") }],
     faq: [{ q: T("Apakah ada jaminan dana cair?", "Is disbursement guaranteed?"), a: T("Tidak. Setiap pemberi dana punya kriteria dan siklusnya sendiri; panduan ini tidak menjamin hasil.", "No. Each funder has its own criteria and cycle; this guide guarantees nothing.") }],
-    sumber: [] },
+    sumber: [
+      R("PT Sarana Multi Infrastruktur", "PT SMI", "https://www.ptsmi.co.id/", "resmi"),
+      R("Green Climate Fund", "GCF", "https://www.greenclimate.fund/", "resmi"),
+      R("Direktorat Jenderal Pengelolaan Pembiayaan dan Risiko", "Kementerian Keuangan", "https://djppr.kemenkeu.go.id/", "resmi"),
+      R("Perpres 112/2022 tentang percepatan energi terbarukan", "JDIH BPK", "https://peraturan.bpk.go.id/Details/225308", "resmi"),
+    ] },
 
   { id: "desa-komunal", ikon: "tek-listrik", audiens: T("Desa, BUMDes, koperasi", "Villages, BUMDes, co-ops"),
     judul: T("Membangun PLTMH atau PLTS komunal desa", "Building a village micro-hydro or community solar plant"),

@@ -48,7 +48,7 @@ export function proyek(b, ctx) {
 
 export function regulasi(list) {
   if (!list?.length) return null;
-  const tabel = { per: 8, kolom: [{ k: "dok", l: u("k.nama") }, { k: "judul", l: u("k.judul") }, { k: "tgl", l: u("k.tanggal") }, { k: "url", l: u("k.sumber"), url: "url" }], baris: list.map((r) => ({ dok: `${KODE_REG[r.jenis] || r.jenis} ${r.nomor}/${r.tahun}`, judul: r.judul, tgl: r.tanggal, url: r.pdf || r.url })) };
+  const tabel = { per: 8, kolom: [{ k: "dok", l: u("k.nama") }, { k: "judul", l: u("k.judul") }, { k: "tgl", l: u("k.tanggal") }, { k: "url", l: u("k.sumber"), url: "url" }], baris: list.map((r) => ({ dok: `${KODE_REG[r.jenis] || r.jenis} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`, judul: r.judul, tgl: r.tanggal, url: r.pdf || r.url })) };
   return { html: D.tabelPintar(tabel, "reg-" + S.id, { dasar: { regulasi: list } }).html, csv: true };
 }
 

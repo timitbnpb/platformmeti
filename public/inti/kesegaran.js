@@ -1,8 +1,9 @@
 /* Status kesegaran dihitung dari umur SAAT TAMPIL, bukan dari nilai yang membeku di potret (murni, tanpa DOM).
    Menerima kesegaran.json (dataset[].dibangun, segar, basi) dan kesegaran_publik.json (baris[].tanggal_panen_terakhir, jadwal). */
+import { umurHari } from "./umur.js";
 const PUBLIK = { segar: "segar", perlu: "lambat", basi: "gagal" };
 export function statusSegar(tgl, segar, basi = segar * 3, kini = new Date()) {
-  const umur = Math.max(0, Math.floor((new Date(kini) - Date.parse(String(tgl).slice(0, 10))) / 86400000));
+  const umur = umurHari(tgl, +new Date(kini)) ?? NaN; // tanggal WIB; tanggal tidak sah jatuh ke "basi"
   return { umur, status: umur <= segar ? "segar" : umur <= basi ? "perlu" : "basi" };
 }
 const hitung = (baris, awal) => baris.reduce((m, b) => (m[b.status]++, m), { ...awal });

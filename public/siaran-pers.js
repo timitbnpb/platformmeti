@@ -7,14 +7,18 @@ import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml, sumberHtml } from "
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { aksiHtml } from "/inti/aksi_ex.js";
 import { norm, urlAman } from "/publik.js";
+import { kolom } from "/grafik.js";
+import { perTahun, poolSiaran } from "/cerita_hitung.js";
 import { IKON_JENIS, muatSiaran, kartuHtml, topikLabel, pasangGalatFoto, jenisHtml, judulKartu, urlFoto } from "/siaran_umum.js";
 
+// gaya grafik.js dipasang di sini karena halaman ini tidak memuatnya
+if (!document.querySelector('link[href="/grafik.css"]')) document.head.append(Object.assign(document.createElement("link"), { rel: "stylesheet", href: "/grafik.css" }));
 const PER = 12;
 const TAMPIL = ["siaran_pers", "liputan_kegiatan", "liputan_media"];
 const S = { jenis: "siaran_pers", q: "", tahun: "", topik: "", hal: 1 };
 let D = null;
 
-const barisJenis = () => D.baris.filter((r) => r.jenis === S.jenis);
+const barisJenis = () => poolSiaran(D.baris, S.jenis, S.tahun);
 function saring() {
   const q = norm(S.q.trim());
   return barisJenis().filter((r) => (!S.tahun || r._tahun === S.tahun) && (!S.topik || (r.topik || []).includes(S.topik))
@@ -23,7 +27,7 @@ function saring() {
 function opsi() {
   const b = barisJenis(), uniq = (f) => [...new Set(b.flatMap(f).filter(Boolean))];
   return {
-    tahun: [["", t("sp.f.tahun")], ...uniq((r) => [r._tahun]).sort().reverse().map((v) => [v, v])],
+    tahun: [["", t("sp.f.tahun")], ...[...new Set([...uniq((r) => [r._tahun]), S.tahun].filter(Boolean))].sort().reverse().map((v) => [v, v])],
     topik: [["", t("sp.f.topik")], ...uniq((r) => r.topik || []).map((k) => [k, topikLabel(k), "tek:" + k]).sort((a, z) => a[1].localeCompare(z[1]))],
   };
 }
@@ -56,6 +60,28 @@ function tulisUrl() {
   const u = new URL(location.href);
   for (const k of ["jenis", "q", "tahun", "topik", "hal"]) { const v = S[k]; !v || (k === "hal" && v <= 1) || (k === "jenis" && v === "siaran_pers") ? u.searchParams.delete(k) : u.searchParams.set(k, v); }
   history.replaceState(null, "", u);
+}
+/** Seluruh arsip per tahun (tiga jenis); klik kolom mengisi saringan tahun. */
+function gambarArsip() {
+  const per = perTahun(D.baris), n = (th, j) => angka(D.baris.filter((r) => r._tahun === String(th) && r.jenis === j).length);
+  if (!per.length) return;
+  const media = D.baris.filter((r) => r.jenis === "liputan_media").length, el = document.getElementById("sp-arsip");
+  el.innerHTML = exHtml({ id: "ex-sp-arsip", ikon: "grafik", topik: t("isc.sp.ey"), judulHtml: esc(t("isc.sp.j", { n: angka(D.baris.length), a: per[0].tahun, z: per.at(-1).tahun })), subHtml: esc(t("isc.sp.sub")),
+    aksiHtml: aksiHtml() + sumberHtml(`${esc(t("sp.sumber"))} ${esc(tanggal(D.dibangun))}.`),
+    isiHtml: kolom(per.map((p) => ({ label: String(p.tahun), v: p.n, tip: t("isc.sp.tip", { th: p.tahun, sp: n(p.tahun, "siaran_pers"), lk: n(p.tahun, "liputan_kegiatan"), lm: n(p.tahun, "liputan_media") }) })), { label: t("isc.sp.ey") })
+      + `<p class="jm-bantu">${esc(t("isc.sp.catatan", { m: angka(media), n: angka(D.baris.length) }))}</p>` });
+  el.querySelectorAll("rect.jm-gf-b").forEach((k, i) => {
+    if (!per[i].n) return;
+    k.dataset.th = per[i].tahun;
+    k.setAttribute("tabindex", "0"); k.setAttribute("role", "button"); k.setAttribute("aria-label", k.textContent);
+  });
+  el.querySelector("svg").setAttribute("role", "group");
+}
+function pilihTahun(th) {
+  // pindah segmen bila segmen aktif tidak punya butir tahun itu tetapi segmen lain punya
+  if (!D.baris.some((r) => r.jenis === S.jenis && r._tahun === th)) S.jenis = TAMPIL.find((j) => D.baris.some((r) => r.jenis === j && r._tahun === th)) ?? S.jenis;
+  ubah(() => { S.tahun = th; S.topik = ""; S.q = ""; gambarTab(); gambarSaring(); });
+  document.getElementById("ex-sp").scrollIntoView({ block: "start" });
 }
 /** Chrome sinkron, daftar berat sesudah satu bingkai tercat. */
 function ubah(sinkron) { S.hal = 1; sinkron && sinkron(); aturSaring(); tulisUrl(); nanti(gambarIsi); }
@@ -97,6 +123,14 @@ async function bukaButir(id) {
   for (const k of Object.keys(S)) if (p.has(k)) S[k] = k === "hal" ? Math.max(1, +p.get(k) || 1) : p.get(k);
   if (!TAMPIL.includes(S.jenis)) S.jenis = "siaran_pers";
   gambarTab(); gambarSaring(); gambarIsi();
+  const arsip = document.createElement("div");
+  arsip.id = "sp-arsip";
+  document.querySelector("main").append(arsip);
+  nanti(gambarArsip);
+  document.addEventListener("jm:bahasa", gambarArsip);
+  const klikArsip = (e) => { const k = e.target.closest("[data-th]"); if (k) { e.preventDefault(); pilihTahun(k.dataset.th); } };
+  arsip.addEventListener("click", klikArsip);
+  arsip.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") klikArsip(e); });
   document.getElementById("daftar").addEventListener("click", (e) => { const l = e.target.closest("[data-hal]"); if (l && !l.disabled) { S.hal = +l.dataset.hal; sorotHalaman(l, S.hal); tulisUrl(); nanti(gambarIsi); } });
   document.getElementById("tab").addEventListener("click", (e) => {
     const b = e.target.closest("[data-tab]"); if (!b || b.dataset.tab === S.jenis) return;

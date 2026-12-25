@@ -118,3 +118,9 @@ test("/masuk: graf impor statis masuk.js kecil dan tidak menarik kepala situs", 
   assert.deepEqual(["kepala", ...lepas].sort(), Function("return " + masuk.match(/for \(const id of (\[[^\]]*\])\) document\.getElementById\(id\)\?\.remove\(\)/)[1])().sort());
   assert.match(masuk, /await mulaiBahasa\(saya\.bahasa\)/);
 });
+
+test("beranda: muatan awal tidak menarik data berat", () => {
+  const s = baca("beranda.js");
+  assert.match(s, /ambil\("\/data\/beranda\.json"\)/, "penjaga: beranda membaca potret kecilnya");
+  assert.doesNotMatch(s, /(regulasi|proyek|organisasi|proyek_terpadu)\.json|muat\("(regulasi|proyek|organisasi)"\)/);
+});

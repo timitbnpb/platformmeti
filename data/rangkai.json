@@ -43,6 +43,12 @@
      ]
     },
     {
+     "skrip": "scripts/pipa/basis_angka.mjs",
+     "jadwal": [
+      "mingguan"
+     ]
+    },
+    {
      "skrip": "scripts/pipa/indeks_cari.mjs",
      "jadwal": [
       "manual"
@@ -80,6 +86,12 @@
     },
     {
      "skrip": "scripts/pipa/data_energi.mjs",
+     "jadwal": [
+      "manual"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/hitung_asumsi.mjs",
      "jadwal": [
       "manual"
      ]
@@ -172,6 +184,12 @@
      "skrip": "scripts/panen/esg_rantai_simulasi_tkdn.mjs",
      "jadwal": [
       "manual"
+     ]
+    },
+    {
+     "skrip": "scripts/pipa/katalog_data.mjs",
+     "jadwal": [
+      "mingguan"
      ]
     }
    ]
@@ -308,7 +326,9 @@
   "scripts/mesin/bangun.mjs": "langkah terbit public/ ke dist/ (dijalankan wrangler), bukan pipa data",
   "scripts/mesin/ukur_muat.mjs": "alat ukur waktu buka halaman di lokal, bukan data",
   "scripts/pipa/beranda_peta.mjs": "sekali bangun jalur peta dari geo/provinsi.json; diulang hanya bila geometri berubah",
+  "scripts/pipa/alat_gambar.mjs": "membuat gambar diam /alat-3d lewat Chrome lokal, dijalankan tangan saat model berubah",
   "scripts/mesin/cek_mobile.mjs": "alat pemeriksa tampilan lokal, bukan data",
+  "scripts/mesin/periksa_tulisan.mjs": "pemeriksa gaya tulisan (GAYA-TULIS.md), bukan data",
   "scripts/mesin/seed_lokal.mjs": "benih D1 lokal untuk pengembangan, bukan data produksi",
   "scripts/mesin/buat_super.mjs": "alat membuat akun Super pertama, dijalankan tangan, bukan pipa data",
   "scripts/pipa/seed_konsultasi.mjs": "benih konsultasi sekali jalan; kini dikurasi di D1",

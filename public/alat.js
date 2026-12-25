@@ -9,6 +9,7 @@ import { exHtml, cariHtml } from "/inti/komponen.js";
 import { hipPil, buktiHtml } from "/inti/bukti.js";
 import { unduhBlob, kabar } from "/inti/aksi_ex.js";
 import { ALAT, KELOMPOK, nilaiMedan } from "/alat/registri.js";
+import { terpandu } from "/alat/padanan.js";
 
 const $ = (id) => document.getElementById(id);
 const q = new URLSearchParams(location.search);
@@ -33,6 +34,7 @@ const tulis = (n, sat, d) => pisah(n, sat, d).filter(Boolean).join(" ");
 const butirHtml = (x) => `<li data-cari="${esc((x.id + " " + t("alat." + x.id + ".judul") + " " + t("alat." + x.id + ".ringkas")).toLowerCase())}"><a class="al-butir" href="/alat?a=${esc(x.id)}"><span class="jm-kpi-ik">${ikon(x.ikon, 20)}</span><b>${esc(t("alat." + x.id + ".judul"))}</b><span class="jm-bantu">${esc(t("alat." + x.id + ".ringkas"))}</span></a></li>`;
 function gambarDaftar() {
   $("isiAlat").innerHTML = `<div class="jm-saring al-cari">${cariHtml({ id: "alCari", label: t("alat.cari") })}</div>
+    <p><a class="jm-tbl" href="/hitung">${ikon("kalkulator", 18)}<span>${esc(t("alat.terpandu"))}</span></a></p>
     <p class="jm-bantu" id="alNihil" role="status" hidden>${esc(t("alat.nihil"))}</p>
     ${KELOMPOK.map((k) => {
       const isi = ALAT.filter((x) => x.untuk === k);
@@ -51,6 +53,7 @@ function gambarDaftar() {
 }
 
 /* ---------- satu alat ---------- */
+const terpanduHtml = () => (terpandu(alat.id) ? ` <a class="jm-tbl" href="/hitung#${esc(terpandu(alat.id))}">${ikon("kalkulator", 18)}<span>${esc(t("alat.terpandu_topik"))}</span></a>` : "");
 const opsiTeks = (o) => (o.k ? t("alat.o." + o.k) : teksSatuan(o.teks));
 const gema = (m, n) => (/^rp/.test(m.sat || "") && n >= 1000 ? rupiah(n, { ringkas: n >= 1e6, desimal: n >= 1e6 ? 1 : 0 }) : "");
 
@@ -158,7 +161,7 @@ function gambarPeriksa() {
     { ikon: "orang", label: t("alat.ubin.untuk"), nilai: t("alat.untuk." + alat.untuk) },
     { ikon: "info", label: t("alat.ubin.simpan"), nilai: t("alat.ubin.perangkat") },
   ] });
-  $("isiAlat").innerHTML = `<p><a class="jm-tbl" href="/alat">${ikon("panah-kiri", 18)}<span>${esc(t("alat.semua"))}</span></a></p>
+  $("isiAlat").innerHTML = `<p><a class="jm-tbl" href="/alat">${ikon("panah-kiri", 18)}<span>${esc(t("alat.semua"))}</span></a>${terpanduHtml()}</p>
     ${exHtml({ ikon: "centang", topik: t("alat.periksa"), judulHtml: esc(t("alat." + alat.id + ".judul")), isiHtml: `<p class="al-label" id="alMaju" role="status">${esc(majuTeks())}</p>
       <form class="al-periksa" id="alForm">${alat.periksa.map(([klp, butir]) => `<fieldset><legend>${esc(t(`alat.${alat.id}.g.${klp}`))}</legend>${butir.map(([k, dasar]) => `<label class="al-cek"><input type="checkbox" name="${esc(k)}"${centang.has(k) ? esc(" checked") : ""}><span>${esc(teksButir(k))}${dasar.length ? `<small class="jm-bantu">${dasarHtml(dasar)}</small>` : ""}</span></label>`).join("")}</fieldset>`).join("")}</form>
       <div class="al-aksi"><button type="button" class="jm-tbl jm-tbl-utama" id="alUnduh">${ikon("unduh", 18)}<span>${esc(t("alat.unduh_daftar"))}</span></button></div>` })}
@@ -183,7 +186,7 @@ function gambarAlat() {
     { ikon: "orang", label: t("alat.ubin.untuk"), nilai: t("alat.untuk." + alat.untuk) },
     { ikon: "info", label: t("alat.ubin.status"), nilai: t("alat.ubin.hip") },
   ] });
-  $("isiAlat").innerHTML = `<p><a class="jm-tbl" href="/alat">${ikon("panah-kiri", 18)}<span>${esc(t("alat.semua"))}</span></a></p>
+  $("isiAlat").innerHTML = `<p><a class="jm-tbl" href="/alat">${ikon("panah-kiri", 18)}<span>${esc(t("alat.semua"))}</span></a>${terpanduHtml()}</p>
     <div class="al-grid">
       ${exHtml({ kelas: "al-ex-isi", ikon: "ubah", topik: t("alat.masukan"), judulHtml: esc(t("alat." + alat.id + ".judul")), isiHtml: `<form class="al-form" id="alForm" novalidate><div class="al-medan" id="alMedan"></div></form>` })}
       ${exHtml({ kelas: "al-ex-hasil", ikon: "kalkulator", topik: t("alat.hasil_judul"), judulHtml: esc(t("alat.hasil_sub")), isiHtml: `<div id="alHasil" aria-live="polite"></div>

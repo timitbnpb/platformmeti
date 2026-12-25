@@ -23,6 +23,27 @@ test("keandalan: 16 sistem, RM 10 tahun, tren 2015-2024, tanpa SAIDI per UID", (
   assert.ok(d.celah.some((c) => /UID/.test(c)));
 });
 
+test("RUED: perizinan dan paket pemda sama dengan rued.json; tanpa catatan = null, bukan nol", () => {
+  const ada = new Set(j("rued.json").baris.map((r) => r.kode));
+  for (const r of j("perizinan_provinsi.json").baris) {
+    if (ada.has(r.kode)) assert.ok(r.komponen.rued.skor > 0, r.nama);
+    else assert.equal(r.komponen.rued.skor, null, r.nama);
+    if (!r.komponen.perda.nilai.n) assert.equal(r.komponen.perda.skor, null, r.nama);
+  }
+  for (const p of j("paket_pemda.json").provinsi) {
+    assert.equal(!!p.rued, ada.has(p.kode), p.nama);
+    assert.equal(p.indeks.komponen.find((c) => c.k === "rued_ada").norm, p.rued ? 1 : null, p.nama);
+  }
+});
+
+test("label RUED tidak memakai 'Tercapai' untuk pangsa kapasitas vs target bauran", () => {
+  for (const bhs of ["id", "en"]) {
+    const t = JSON.parse(readFileSync(new URL(`../public/i18n/${bhs}.json`, import.meta.url), "utf8"));
+    for (const s of ["tercapai", "di-jalur", "tertinggal"]) assert.match(t["wp.cap.st." + s], /kapasitas|capacity/i);
+    assert.match(j("teks_pemda.json")[bhs]["st.tercapai"], /kapasitas|capacity/i);
+  }
+});
+
 // paket pemda dan indeks perizinan harus dibangun ulang tiap daftar RUED berubah
 test("RUED di perizinan dan paket pemda sama dengan rued.json", () => {
   const rued = new Map(j("rued.json").baris.map((r) => [r.kode, r.perda]));

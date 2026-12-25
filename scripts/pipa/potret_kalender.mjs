@@ -40,7 +40,9 @@ export function bangun(agenda, regulasi, tenggat, tanggalBangun) {
   for (const t of tenggat) baris.push({ tanggal: t.tanggal, judul: t.judul, mitra: t.mitra || '', jenis: 'tenggat', sumber: { label: 'tenggat', url: t.url, tanggal: tanggalBangun } });
   baris.sort((x, y) => x.tanggal.localeCompare(y.tanggal) || x.judul.localeCompare(y.judul));
   baris.forEach((b, i) => { b.id = 'ac_' + String(i + 1).padStart(3, '0'); });
-  return { lapis: 'publik', dibangun_pada: tanggalBangun, jumlah: baris.length, baris };
+  // disaring setelah id diberikan agar id baris lain tidak bergeser; "Surya Sembada" adalah perusahaan air minum, bukan energi
+  const tampil = baris.filter((b) => !/perusahaan (umum )?daerah air minum/i.test(b.judul));
+  return { lapis: 'publik', dibangun_pada: tanggalBangun, jumlah: tampil.length, baris: tampil };
 }
 
 export function selftest() {

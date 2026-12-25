@@ -1,20 +1,26 @@
-/* /asean: 10 negara ASEAN, tiga metrik, tren 10 tahun, Indonesia disorot. Data statis /data/asean.json. */
-import { nanti, esc, hantuHtml } from "/inti/umum.js";
+/* /banding?tab=asean: 10 negara ASEAN, empat metrik, bauran listrik per sumber, tren 10 tahun, Indonesia disorot. Data statis /data/asean.json dan asean_energi.json. */
+import { nanti, esc, hantuHtml, ikon } from "/inti/umum.js";
 import { t, tanggal } from "/i18n.js";
 import { pasangProfil } from "/asean_profil.js";
+import { pasangBanding } from "/asean_banding.js";
+import { bauranAsean, SUMBER_LISTRIK } from "/asean_banding_hitung.js";
 import { muatData, tampilGalat, pasangAksi, sumberHtml, kartuHtml, batangHtml, pasangBar, temuanHtml, heroVisual, ubinHtml, pil, num, saatBahasa } from "/analisis.js";
 
 const $ = (id) => document.getElementById(id);
-let d = null, metrik = "bauran", pilih = null, profil = null;
+let d = null, energi = null, metrik = "bauran", pilih = null, profil = null;
 const M = {
   bauran: { nilai: "bauran_persen", tren: "tren_bauran", satuan: "%", d: 1, sumber: "bauran" },
   kapasitas: { nilai: "kapasitas_ebt_mw", tren: "tren_kapasitas", satuan: "MW", d: 0, sumber: "kapasitas" },
   akses: { nilai: "akses_persen", tren: "tren_akses", satuan: "%", d: 1, sumber: "akses" },
+  karbon: { nilai: "karbon", satuan: "gCO2/kWh", d: 0 }, // tanpa tren
 };
-const sumber = (m) => { const s = d.sumber[M[m].sumber]; return sumberHtml({ sumber: s.sumber, halaman: s.keterangan, url: s.url, tanggal: s.tanggal }); };
+const sumberEnergiHtml = () => sumberHtml({ sumber: energi.sumber.bauran.sumber, url: energi.sumber.bauran.url, tanggal: energi.tanggal_ambil });
+const namaM = (m) => (m === "karbon" ? t("arg.karbon.tab") : t("as.m." + m));
+const sumber = (m) => { if (m === "karbon") return sumberEnergiHtml(); const s = d.sumber[M[m].sumber]; return sumberHtml({ sumber: s.sumber, halaman: s.keterangan, url: s.url, tanggal: s.tanggal }); };
 const ISO2 = { IDN: "id", VNM: "vn", PHL: "ph", THA: "th", MYS: "my", SGP: "sg", LAO: "la", KHM: "kh", MMR: "mm", BRN: "bn", TLS: "tl" };
 const bendera = (n, u = 20) => `<img class="jm-bd${u > 20 ? " jm-bd-b" : ""}" src="/img/bendera/${ISO2[n.iso3]}.svg" width="${u}" height="${Math.round(u * 0.75)}" alt="" loading="lazy">`;
 const ISO_URUT = Object.keys(ISO2);
+const benderaHtml = (n) => bendera(n);
 const namaN = (n) => t("as.n." + n.iso3);
 const nilaiN = (n, m) => n[M[m].nilai]?.nilai ?? null;
 const urutan = (m) => d.baris.filter((n) => nilaiN(n, m) !== null).sort((a, b) => nilaiN(b, m) - nilaiN(a, m));
@@ -41,18 +47,23 @@ function kartu() {
 
 function band() {
   const m = metrik, ada = urutan(m), tanpa = d.baris.filter((n) => nilaiN(n, m) === null), i = idn();
-  $("temuan-band").innerHTML = temuanHtml(t("as.t.band", { metrik: t("as.m." + m), r: peringkat(m), n: ada.length, v: num(nilaiN(i, m), M[m].d) + " " + M[m].satuan }), true);
+  const isian = { metrik: namaM(m), r: peringkat(m), n: ada.length, v: num(nilaiN(i, m), M[m].d) + " " + M[m].satuan };
+  $("temuan-band").innerHTML = temuanHtml(m === "karbon" ? t("arg.karbon.judul", isian) : t("as.t.band", isian), true);
   const baris = [...ada, ...tanpa].map((n) => {
     const v = nilaiN(n, m);
-    return { id: n.iso3, pilih: pilih === n.iso3, label: namaN(n), labelHtml: `${bendera(n, n.iso3 === "IDN" ? 32 : 20)}<span>${esc(namaN(n))}</span>`, sorot: n.iso3 === "IDN", bagian: [{ nilai: v ?? 0, kelas: n.iso3 === "IDN" ? "jm-an-id" : "jm-an-c4" }], teks: v === null ? t("an.tanpa_data") : `${num(v, M[m].d)} ${M[m].satuan} (${n[M[m].nilai].tahun})` };
+    return { id: n.iso3, pilih: pilih === n.iso3, label: namaN(n), labelHtml: `${bendera(n, n.iso3 === "IDN" ? 32 : 20)}<span>${esc(namaN(n))}${n[M[m].nilai]?.tahun ? ` <small class="jm-bantu">${esc(n[M[m].nilai].tahun)}</small>` : ""}</span>`, sorot: n.iso3 === "IDN", bagian: [{ nilai: v ?? 0, kelas: n.iso3 === "IDN" ? "jm-an-id" : "jm-an-c" + (1 + ISO_URUT.indexOf(n.iso3) % 4) }], teks: v === null ? t("an.tanpa_data") : `${num(v, M[m].d)} ${M[m].satuan} (${n[M[m].nilai].tahun})` };
   });
-  $("grafik-band").innerHTML = batangHtml(baris, { label: t("as.m." + m), aksi: true, satuan: M[m].satuan === "%" ? "%" : "MW" })  + sumber(m);
+  const campur = new Set(ada.map((n) => n[M[m].nilai]?.tahun).filter(Boolean)).size > 1;
+  $("grafik-band").innerHTML = batangHtml(baris, { label: namaM(m), aksi: true, satuan: M[m].satuan }) + (campur ? `<p class="jm-bantu">${esc(t("as.tahun_campur"))}</p>` : "") + sumber(m);
   pasangBar($("grafik-band"));
   for (const b of $("grafik-band").querySelectorAll("button[data-id]")) { b.setAttribute("aria-haspopup", "dialog"); b.setAttribute("aria-label", t("asp.buka", { nama: namaN(d.baris.find((n) => n.iso3 === b.dataset.id)) })); }
 }
 
 function tren() {
-  const m = metrik, seri = d.baris.filter((n) => n[M[m].tren].length > 1);
+  const m = metrik;
+  $("h-tren").closest("section").hidden = m === "karbon";
+  if (m === "karbon") return;
+  const seri = d.baris.filter((n) => n[M[m].tren].length > 1);
   const th = seri.flatMap((n) => n[M[m].tren].map((p) => p.tahun)), t0 = Math.min(...th), t1 = Math.max(...th);
   const ymaks = Math.max(...seri.flatMap((n) => n[M[m].tren].map((p) => p.nilai))) * 1.08;
   const W = Math.max(320, Math.round($("grafik-tren").clientWidth || 680)), H = W < 500 ? 260 : 300, L = 56, R = 76, T = 12, B = 28;
@@ -81,16 +92,29 @@ function tren() {
   }).join("")}</tbody></table></div>`;
 }
 
+/* bauran listrik per sumber, batang 100%, urut batu bara */
+function bauranSumber() {
+  const rows = bauranAsean(energi.baris), r = rows.findIndex((x) => x.iso3 === "IDN"), namaS = (k) => t("arg.sumber." + k), p = (v) => num(v, 1) + "%";
+  const el = $("bauran-sumber");
+  el.innerHTML = `<section class="jm-ex" aria-labelledby="h-bs"><header class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey">${ikon("tek-listrik", 14)}<span>${esc(t("arg.bs.ey"))}</span></span><h2 class="jm-ex-j" id="h-bs">${esc(t("arg.bs.judul", { v: num(rows[r].batubara, 1), r: r + 1, n: rows.length }))}</h2><p class="jm-ex-sub">${esc(t("arg.bs.sub"))}</p></div></header><div class="jm-ex-bd">
+  <p class="jm-asp-lgd">${SUMBER_LISTRIK.map((k) => `<span><i class="jm-asp-sw arg-s-${esc(k)}"></i>${esc(namaS(k))}</span>`).join("")}</p>
+  ${batangHtml(rows.map((x) => { const n = d.baris.find((b) => b.iso3 === x.iso3); return { label: `${namaN(n)} ${x.th}`, labelHtml: `${benderaHtml(n)}<span>${esc(namaN(n))} ${esc(x.th)}</span><small>${esc(namaS("batubara"))} ${esc(p(x.batubara))}</small>`, sorot: x.iso3 === "IDN", teks: "", bagian: x.bagian.map((b) => ({ nilai: b.v, kelas: "arg-s-" + b.k })) }; }), { sumbu: 100, satuan: "%", label: t("arg.bs.sub") })}
+  <p class="jm-bantu">${esc(t("arg.bs.cakupan", { n: rows.length, m: energi.baris.length }))}</p>${sumberEnergiHtml()}</div></section>`;
+  pasangBar(el);
+  el.querySelectorAll(".jm-batang>li:not(.jm-bar-ax)").forEach((li, i) => { li.title = `${namaN(d.baris.find((b) => b.iso3 === rows[i].iso3))} ${rows[i].th}: ${rows[i].bagian.filter((b) => b.v > 0).map((b) => `${namaS(b.k)} ${p(b.v)}`).join(", ")}`; });
+}
+
 function cara() {
   $("cara").innerHTML = `<p>${esc(t("as.cara1"))}</p><p>${esc(t("as.cara2"))}</p><p>${esc(t("as.cara3"))}</p>`;
   $("kutip").textContent = t("as.kutip", { tanggal: tanggal(d.dibangun_pada, { gaya: "panjang" }) });
 }
 
-function gambar() { jawab(); kartu(); band(); tren(); cara(); profil?.segar(); }
+function gambar() { $("tab-karbon").textContent = t("arg.karbon.tab"); jawab(); kartu(); band(); bauranSumber(); tren(); cara(); profil?.segar(); }
 
 export async function pasang(el) {
   $("kartu").innerHTML = hantuHtml(2);
-  try { d = await muatData("asean.json"); } catch (e) { tampilGalat($("kartu"), () => pasang(el)); return; }
+  try { [d, energi] = await Promise.all([muatData("asean.json"), muatData("asean_energi.json")]); } catch (e) { tampilGalat($("kartu"), () => pasang(el)); return; }
+  for (const n of d.baris) { const k = energi.baris.find((e) => e.iso3 === n.iso3)?.intensitas_karbon_gco2_kwh; n.karbon = k ? { nilai: k.nilai, tahun: k.tahun } : null; }
   pasangAksi(["aksi-tren"]);
   profil = pasangProfil({ data: () => d, M, iso2: ISO2, namaN, sumber });
   gambar();
@@ -114,4 +138,10 @@ export async function pasang(el) {
   $("grafik-tren").addEventListener("keydown", (e) => { const g = e.key === "Enter" || e.key === " " ? e.target.closest("g[data-iso]") : null; if (g) { e.preventDefault(); buka(g.dataset.iso, e.target); } });
   $("tabel-tren").addEventListener("click", (e) => { const tr = e.target.closest("tr[data-iso]"); if (tr) buka(tr.dataset.iso, tr.querySelector("button")); });
   profil.dariUrl();
+  pasangBanding($("as-banding"));
+  /* Pemain dunia: modul dan datanya baru dimuat saat bagian mendekati layar */
+  const dunia = $("dunia");
+  const io = new IntersectionObserver((es) => { if (es.some((e) => e.isIntersecting)) { io.disconnect(); import("/dunia.js").then((m) => m.pasangPemain(dunia, { grafik: true })); } }, { rootMargin: "400px" });
+  io.observe(dunia);
+  if (location.hash === "#dunia") dunia.scrollIntoView();
 }

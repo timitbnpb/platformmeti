@@ -112,6 +112,11 @@ function dariTopik() {
   return keluar;
 }
 
+// Teks perda hasil pindai: kata terulang, nomor urut menempel, dan salah baca huruf. "Daerah Daerah Istimewa" sah.
+const SALAH_PINDAI = [[/\[nstalasi/g, "Instalasi"], [/pernrakarsa\s+/g, ""], [/\bGubemur\b/g, "Gubernur"], [/\bkeija\b/g, "kerja"], [/\byaing\b/g, "yang"], [/^lin Izin/, "Izin"], [/\bSadan Badan\b/g, "Badan"], [/PenjuaJan/g, "Penjualan"]];
+export const bersihPindai = (s) => SALAH_PINDAI.reduce((a, [re, ke]) => a.replace(re, ke), bersih(s).replace(/^\d+\.\s+/, ""))
+  .replace(/(?<![\p{L}-])(\p{L}{3,})(?:\s+\1(?![\p{L}-]))+(?!\s+Istimewa)/giu, "$1");
+
 // Definisi pasal hanya dipakai bila layak berlabel "Definisi resmi": bukan peraturan daerah (definisinya khusus daerah itu),
 // nama tidak diawali angka, subjek kalimat menyebut istilahnya, tanpa kata ganda dan tanpa sisa kop halaman hasil pindai.
 const DAERAH = /^(perda|pergub|perbup|perwal|perwali|qanun|perdasi|perdasus)\b/i;
@@ -138,8 +143,8 @@ function dariHukum() {
     if (!o || typeof o !== "object") return;
     const sini = o.judul || o.nama || o.id ? o : induk;
     if (Array.isArray(o.definisi)) for (const x of o.definisi) {
-      const nm = bersih(x.istilah || x.nama || x.term), ar = bersih(x.arti || x.definisi || x.isi || x.teks), aen = bersih(x.arti_en || x.en || ar);
-      if (!nm || !ar || !layakResmi(nm, ar, String(x.dok || ""))) continue;
+      const nm = bersihPindai(x.istilah || x.nama || x.term), ar = bersihPindai(x.arti || x.definisi || x.isi || x.teks), aen = bersih(x.arti_en || x.en) || ar;
+      if (!nm || !ar || /^disebut\b/i.test(nm) || !layakResmi(nm, ar, String(x.dok || ""))) continue;
       const reg = sini?.judul?.id || sini?.judul || sini?.nama || sini?.id || x.dok || "";
       keluar.push({ nama: nm, id: ar, en: aen, kat: "aturan", resmi: true, sumber: { jenis: "pasal", ref: String(x.dok || sini?.id || ""), judul: typeof reg === "string" ? reg : "", pasal: String(x.pasal || (x.label || "1").replace(/^Pasal\s+/i, "")), href: x.dok ? `/regulasi#hd=${x.dok}` : `/regulasi#${sini?.id || ""}` } });
     }
@@ -205,7 +210,7 @@ export function gabung(masuk) {
 
 const adaSingkatan = (a) => (a.match(/[A-Z]/g) || []).length >= 2;
 const pendek = (s) => { const k = s.split(/(?<=[.])\s/)[0]; return k.length > 150 ? k.slice(0, 147).replace(/\s+\S*$/, "") + "..." : k; };
-/** Indeks ringan untuk hover seluruh situs: m = [alias, id, peka-huruf], d = {id: [nama, id, en, resmi]}. Alias ambigu dibuang. */
+/** Hover seluruh situs (ditulis ke dua berkas: istilah_hover.json = m, istilah_isi.json = d): m = [alias, id, peka-huruf], d = {id: [nama, id, en, resmi]}. Alias ambigu dibuang. */
 export function hover(daftar) {
   const hit = new Map();
   for (const h of daftar) for (const a of new Set([h.nama, ...h.alias])) {

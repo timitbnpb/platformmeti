@@ -28,10 +28,10 @@ export const PEMDA = {
   'ubin.rued': ['provinsi ber-RUED', 'provinces with RUED'],
   'ubin.kontak': ['provinsi bersitus dinas', 'provinces with agency site'],
   'tk.siap': ['Siap', 'Ready'], 'tk.berkembang': ['Berkembang', 'Developing'], 'tk.awal': ['Awal', 'Early'],
-  'st.tercapai': ['Tercapai', 'Achieved'], 'st.di-jalur': ['Di jalur', 'On track'], 'st.tertinggal': ['Tertinggal', 'Behind'],
-  'komp.rued_ada': ['Perda RUED', 'RUED regulation'], 'komp.rued_capaian': ['Capaian RUED', 'RUED progress'], 'komp.elektrifikasi': ['Elektrifikasi', 'Electrification'],
+  'st.tercapai': ['Kapasitas di atas angka target', 'Capacity above target figure'], 'st.di-jalur': ['Kapasitas mendekati angka target', 'Capacity near target figure'], 'st.tertinggal': ['Kapasitas di bawah angka target', 'Capacity below target figure'],
+  'komp.rued_ada': ['Perda RUED', 'RUED regulation'], 'komp.rued_capaian': ['Kapasitas vs target RUED', 'Capacity vs RUED target'], 'komp.elektrifikasi': ['Elektrifikasi', 'Electrification'],
   'komp.pipeline': ['Proyek terlacak', 'Renewable pipeline'], 'komp.kelembagaan': ['Perda daerah', 'Regional rules'],
-  'kd.rued_ada': ['Bernilai 1 bila Perda Rencana Umum Energi Daerah provinsi tercatat di direktori, 0 bila tidak tercatat.', 'Scores 1 if the province\'s Regional Energy General Plan regulation is recorded in the directory, 0 if not recorded.'],
+  'kd.rued_ada': ['Bernilai 1 bila Perda Rencana Umum Energi Daerah provinsi tercatat di direktori. Bila belum tercatat, komponen ini dilewati.', 'Scores 1 if the province\'s Regional Energy General Plan regulation is recorded in the directory. If not recorded, the component is skipped.'],
   'kd.rued_capaian': ['Pangsa kapasitas energi terbarukan 2024 dibagi target bauran 2025 dalam Perda, batas atas 1. Kosong bila Perda tak memuat angka target.', 'Share of renewable capacity in 2024 divided by the regulation\'s 2025 mix target, capped at 1. Empty when the regulation states no numeric target.'],
   'kd.elektrifikasi': ['Rasio elektrifikasi 2024 diskalakan min-maks antarprovinsi.', 'The 2024 electrification ratio scaled min-max across provinces.'],
   'kd.pipeline': ['MW proyek energi terbarukan tercatat (tanpa penyimpanan dan yang dibatalkan) per 100 ribu penduduk, peringkat persentil.', 'MW of recorded renewable projects (excluding storage and cancelled) per 100 thousand residents, percentile rank.'],
@@ -46,7 +46,7 @@ export const PEMDA = {
   'tabel.peringkat': ['Peringkat', 'Rank'], 'tabel.skor': ['Skor', 'Score'], 'tabel.tingkat': ['Tingkat', 'Tier'],
   'rapor.topik': ['Rapor transisi', 'Transition report card'],
   'rapor.sub': ['Indikator utama per provinsi, diperbarui bulanan', 'Key indicators per province, updated monthly'],
-  'rapor.judul': ['{n} dari {m} provinsi ber-Perda RUED tertinggal dari target 2025 pada rapor per {periode}.', '{n} of {m} provinces with a RUED regulation are behind their 2025 target on the report card as of {periode}.'],
+  'rapor.judul': ['{n} dari {m} provinsi ber-Perda RUED punya pangsa kapasitas EBT di bawah angka target bauran 2025, per {periode}.', '{n} of {m} provinces with a RUED regulation have a renewable capacity share below their 2025 mix target figure, as of {periode}.'],
   'rapor.narasi': ['Rapor ini menyatukan indikator yang sudah ada di direktori dalam satu tabel per provinsi. Urutkan kolom untuk membandingkan, dan unduh CSV untuk bahan rapat. Angka berasal dari Statistik Ketenagalistrikan 2024, direktori proyek METI, dan pengumuman AMDAL.', 'This report card brings indicators already in the directory into one table per province. Sort columns to compare and download the CSV for meetings. Figures come from the 2024 Electricity Statistics, the METI project directory and AMDAL announcements.'],
   'tabel.status_rued': ['Status RUED', 'RUED status'], 'tabel.elektrifikasi': ['Rasio elektrifikasi', 'Electrification ratio'], 'tabel.desa_nonpln': ['Desa non-PLN', 'Non-PLN villages'],
   'tabel.pipeline': ['Proyek terlacak (MW)', 'Tracked projects (MW)'], 'tabel.operasi': ['Proyek terlacak beroperasi (MW)', 'Tracked projects operating (MW)'], 'tabel.amdal': ['Pengumuman AMDAL', 'AMDAL notices'], 'tabel.pvout': ['PVOUT (kWh/kWp)', 'PVOUT (kWh/kWp)'],
@@ -59,7 +59,8 @@ export const PEMDA = {
   'lembar.skor': ['Skor kesiapan', 'Readiness score'],
   'lembar.emisi': ['Emisi pembangkit 2024', 'Power plant emissions 2024'],
   'lembar.baca': ['Bacaan data', 'Reading the data'],
-  'lembar.b_rued': ['Perda RUED {perda} menargetkan {t}% bauran energi terbarukan pada 2025; pangsa kapasitas energi terbarukan 2024 tercatat {r}, jadi statusnya {s} (hipotesis, ukuran keduanya berbeda).', 'RUED regulation {perda} targets a {t}% renewable mix in 2025; the 2024 renewable capacity share is recorded at {r}, so the status is {s} (hypothesis, the two measures differ).'],
+  'lembar.b_rued': ['Perda RUED {perda} menargetkan {t}% bauran energi terbarukan pada 2025; pangsa kapasitas listrik energi terbarukan 2024 tercatat {r}: {s}. Ukuran keduanya berbeda, jadi ini bukan penilaian target tercapai.', 'RUED regulation {perda} targets a {t}% renewable mix in 2025; the 2024 renewable share of power capacity is recorded at {r}: {s}. The two measures differ, so this does not say whether the target is met.'],
+  'lembar.b_rued_kosong': ['Perda RUED tercatat, tetapi angka target atau realisasinya belum ada data.', 'The RUED regulation is recorded, but there is no target or actual figure yet.'],
   'lembar.b_norued': ['Perda RUED provinsi ini belum tercatat di direktori, sehingga capaian target tidak dapat dibaca.', 'This province\'s RUED regulation is not recorded in the directory, so target progress cannot be read.'],
   'lembar.b_pipa': ['Direktori mencatat {n} proyek energi terbarukan dengan total {mw} MW, dan {op} MW di antaranya sudah beroperasi.', 'The directory records {n} renewable projects totalling {mw} MW, of which {op} MW are operating.'],
   'lembar.b_desa': ['{n} dari {j} desa memperoleh listrik dari sumber non-PLN (PLTS, diesel, atau mikrohidro komunal).', '{n} of {j} villages get power from non-PLN sources (solar, diesel or community micro-hydro).'],
@@ -133,6 +134,7 @@ export const KEBIJAKAN = {
   'pelacak.sumber': ['Sumber', 'Source'],
   'pelacak.belum_dpr': ['Belum dicek ke DPR', 'Not yet checked with parliament'],
   'pelacak.program': ['Program kebijakan nasional', 'National policy programmes'],
+  'pelacak.ke_program': ['Buka {n} program prioritas dan tahapnya di halaman Program', 'Open the {n} priority programmes and their stages on the Programme page'],
   'pelacak.dpr': ['Situs DPR RI melarang perayap (robots.txt, 8 Nov 2026), sehingga status Prolegnas dan tahap pembahasan tidak diambil dari sana; periksa langsung di situs DPR sebelum dikutip.', 'The parliament website disallows crawlers (robots.txt, 8 Nov 2026), so Prolegnas status and deliberation stage are not taken from there; check the site directly before citing.'],
   'b.prolegnas': ['status resmi Prolegnas belum tersedia di halaman ini; lihat situs DPR.', 'The parliament robots.txt disallows crawlers; the official Prolegnas status must be checked and downloaded by the owner.'],
   'tabel.program': ['Program', 'Programme'], 'tabel.tahap': ['Tahap', 'Stage'], 'tabel.keterangan': ['Keterangan', 'Note'], 'tabel.dasar': ['Dasar hukum', 'Legal basis'], 'tabel.tonggak': ['Tonggak terakhir', 'Latest milestone'],
@@ -166,6 +168,7 @@ export const KEBIJAKAN = {
   'target.judul': ['Bauran energi terbarukan dalam pembangkitan {tahun} baru {v}% padahal RUPTL menargetkan {t}% pada 2034; NDC 2030 menargetkan penurunan emisi {ndc}% atau lebih.', 'The renewable generation mix in {tahun} is only {v}% while the RUPTL targets {t}% by 2034; the 2030 NDC targets an emissions cut of {ndc}% or more.'],
   'target.narasi': ['Tabel memetakan angka target dari kebijakan energi nasional, rencana kelistrikan, dan NDC, lengkap dengan halaman sumbernya, agar angka yang dikutip konsisten. Ukuran tiap target berbeda (energi primer, pembangkitan, kapasitas), jadi jangan dibandingkan langsung.', 'The table maps target figures from the national energy policy, power plans and NDC with their source pages so quoted figures stay consistent. Each target measures something different (primary energy, generation, capacity), so do not compare them directly.'],
   'target.grafik': ['Pangsa energi terbarukan dalam pembangkitan listrik (persen), Our World in Data (pembanding)', 'Renewable share of electricity generation (percent), Our World in Data (for comparison)'],
+  'target.ke_target': ['Buka tabel target per dokumen di halaman Target', 'Open the targets by document on the Target page'],
   'target.ref_ruptl': ['Target RUPTL 2034: {v}%', 'RUPTL 2034 target: {v}%'],
   'target.sampai': ['sampai', 'to'],
   'target.catatan': ['Angka Second NDC 2035 dikutip dari Climate Action Tracker; dokumen aslinya belum dibaca.', 'The Second NDC 2035 figures are quoted from Climate Action Tracker; the original document has not been read.'],
@@ -305,9 +308,10 @@ export const IZIN = {
 export const HALAMAN = { pemda: PEMDA, kebijakan: KEBIJAKAN, desa: DESA, izin: IZIN };
 export function tulis(extra = {}) {
   const peta = { ...HALAMAN, ...extra };
+  const tambahan = JSON.parse(fs.readFileSync(path.join(AKAR, 'data/teks_tambahan.json'), 'utf8')); // kunci modul yang ditulis tangan
   for (const [nama, kamus] of Object.entries(peta)) {
     const k = { id: {}, en: {} };
-    for (const [kunci, [id, en]] of Object.entries({ ...UMUM, ...kamus })) { k.id[kunci] = id; k.en[kunci] = en; }
+    for (const [kunci, [id, en]] of Object.entries({ ...UMUM, ...tambahan[nama], ...kamus })) { k.id[kunci] = id; k.en[kunci] = en; }
     fs.writeFileSync(path.join(AKAR, 'public/data', `teks_${nama}.json`), JSON.stringify(k) + '\n');
     console.log('teks_' + nama, Object.keys(k.id).length, 'kunci');
   }

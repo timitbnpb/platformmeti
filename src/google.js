@@ -100,10 +100,12 @@ async function kembali(req, env) {
   if (akun.status !== "aktif") return galat(akun.status === "menunggu" ? "google_menunggu" : "google_nonaktif", ke);
 
   // Akun ber-TOTP: Google hanya langkah pertama. Tiket di fragmen (tidak terkirim ke server atau log); layar /masuk meneruskannya ke POST /api/masuk/totp.
-  const tiket = await mintaLangkahDua(env, akun.id, "google", ke);
+  const tiket = await mintaLangkahDua(env, akun.id, "google", ke, { surel: akun.surel });
+  if (tiket === false) return galat("google_gagal", ke);
   if (tiket) return alih(`/masuk${ke !== "/" ? "?ke=" + encodeURIComponent(ke) : ""}#totp=${tiket}`, kukiSet("", 0));
   const token = acak(32);
-  await hak.catatSesi(env, { idHash: await sha(token), akunId: akun.id, peran: akun.peran, sampai: Math.floor(Date.now() / 1000) + UMUR, ipHash: ip, info: infoSesi(req), lewat: "google" });
+  const s = await hak.catatSesi(env, { idHash: await sha(token), akunId: akun.id, peran: akun.peran, sampai: Math.floor(Date.now() / 1000) + UMUR, ipHash: ip, info: infoSesi(req), lewat: "google", surel: akun.surel });
+  if (!s.ok) return galat("google_gagal", ke);
   return alih(akun.wajib_ganti ? "/ganti-sandi?ke=" + encodeURIComponent(ke) : ke,
     `sesi=${token}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=${UMUR}`, kukiSet("", 0));
 }

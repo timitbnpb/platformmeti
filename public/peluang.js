@@ -13,6 +13,7 @@ import { ikonTek, pilTek, pilTekTaut } from "/inti/ikon_tek.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { PROV } from "/penerbit.js";
 import { estPil, hipPil } from "/inti/bukti.js";
+import { mwProyek } from "/inti/mw.js";
 
 const $ = (id) => document.getElementById(id);
 const N = (n, d = 0) => angka(n, { desimal: d });
@@ -72,9 +73,9 @@ for (const p of PROY.baris) {
   if (st !== "rencana" || !prov) continue;
   const pm = (p.pihak || {}).pemilik || [];
   if (pm.length && !pm.every((x) => /^ipp$/i.test(String(x.nilai).trim()))) continue;
-  const mw = p.kapasitas?.[0]?.nilai ?? null, cod = (p.cod_target || []).map((x) => x.nilai).filter(Number.isFinite);
+  const mw = mwProyek(p), cod = (p.cod_target || []).map((x) => x.nilai).filter(Number.isFinite);
   idProyek.add(p.id);
-  TERBUKA.push({ id: p.id, nama: p.nama, tek: p.teknologi, kode: kodeProv(prov), prov, mw: Number.isFinite(mw) ? mw : null, cod: cod.length ? Math.min(...cod) : null, href: "/p/" + encodeURIComponent(p.id), sumber: "proyek", hal: null });
+  TERBUKA.push({ id: p.id, nama: p.nama, tek: p.teknologi, kode: kodeProv(prov), prov, mw, cod: cod.length ? Math.min(...cod) : null, href: "/p/" + encodeURIComponent(p.id), sumber: "proyek", hal: null });
 }
 for (const r of RUPTL.baris) {
   if (r.pengembang_status !== "IPP" || r.status !== "rencana" || !r.provinsi || (r.proyek_id && idProyek.has(r.proyek_id))) continue;

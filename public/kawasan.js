@@ -1,7 +1,8 @@
 /* /kawasan (indeks 141 kawasan industri dan KEK) dan /kawasan/<id> (profil listrik). Data /data/kawasan_industri.json
    (scripts/panen/kawasan_profil.mjs): kawasan.json + PLTU captive GEM + riset media bertanggal. Yang belum diriset ditandai, bukan nol. */
 import { mulaiHalaman } from "/inti/kepala.js";
-import { t, bahasa } from "/i18n.js";
+import { t, bahasa, tanggal } from "/i18n.js";
+import { dumbbell } from "/grafik.js";
 import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
 import { khUbin } from "/inti/kh.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
@@ -26,6 +27,23 @@ const sumberDaftar = (r) => r.sumber.map((s) => ({ ...s, tanggal: s.tanggal }));
 const celahHtml = () => `<ul class="sp-celah">${d.meta.celah.map((_, i) => `<li>${ikon("info", 18)}<p>${esc(t("kw2.celah." + (i + 1)))}</p></li>`).join("")}</ul>`;
 const saring = () => d.baris.filter((r) => filter === "semua" || (filter === "diriset" ? r.diriset : r.jenis === filter));
 
+/* murni:mulai (diuji tests/karbon-industri_grafik.test.mjs) */
+/* KEK: daya tersedia (a) lawan kebutuhan (b), MW, urut selisih terbesar. Tanpa salah satu angka dicatat di "tanpa", bukan nol. */
+const barisDayaKek = (baris) => {
+  const kek = (baris ?? []).filter((r) => r.jenis === "kek"), sah = (v) => Number.isFinite(v) && v >= 0, ada = (r) => sah(r.tersedia_mw) && sah(r.kebutuhan_mw_kek);
+  return {
+    total: kek.length, tanpa: kek.filter((r) => !ada(r)).map((r) => r.nama),
+    rows: kek.filter(ada).map((r) => ({ label: r.nama.replace(/^KEK /, ""), a: r.tersedia_mw, b: r.kebutuhan_mw_kek })).sort((x, y) => y.b - y.a - (x.b - x.a)),
+  };
+};
+/* murni:selesai */
+
+function dayaKek() {
+  const h = barisDayaKek(d.baris), kurang = h.rows.filter((r) => r.b > r.a).length;
+  return seksi({ id: "daya", ik: "petir", topik: t("kig.kek.topik"), judul: t("kig.kek.judul", { k: num(kurang), n: num(h.rows.length) }), sub: t("kig.kek.sub", { n: num(h.rows.length), total: num(h.total) }), turunan: false,
+    isi: `${dumbbell(h.rows, { kepA: t("kig.kek.tersedia"), kepB: t("kig.kek.butuh"), d: 1, label: t("kig.kek.label") })}${catatan(t("kig.kek.tanpa", { n: num(h.tanpa.length), nama: h.tanpa.join(", ") || "-" }))}${catatan(t("kig.kek.sumber", { tanggal: tanggal(d.dibangun_pada) }))}` });
+}
+
 function indeks() {
   const B = d.baris, cap = B.filter((r) => r.captive), mwCap = cap.reduce((a, r) => a + r.captive.mw_operasi, 0);
   khUbin("ubin", [
@@ -34,12 +52,13 @@ function indeks() {
     { ikon: "petir", nilai: num(mwCap), satuan: "MW", label: t("kw2.ubin.captive", { n: num(cap.length) }) },
   ]);
   const seg = ["semua", "kek", "ki", "diriset"].map((k) => `<button type="button" data-f="${k}" aria-pressed="${k === filter}">${esc(t("kw2.f." + k))}</button>`).join("");
-  $("isi").innerHTML = `<div id="s-peta"></div><div id="s-cap"></div><div id="s-tabel"></div><div id="s-celah"></div>`;
+  $("isi").innerHTML = `<div id="s-peta"></div><div id="s-cap"></div><div id="s-daya"></div><div id="s-tabel"></div><div id="s-celah"></div>`;
   const cc = cap.toSorted((a, z) => z.captive.mw_operasi + z.captive.mw_konstruksi - (a.captive.mw_operasi + a.captive.mw_konstruksi));
   $("s-peta").innerHTML = seksi({ id: "peta", ik: "peta", topik: t("kw2.peta.topik"), judul: t("kw2.peta.judul", { n: num(B.length), p: num(new Set(B.map((r) => r.kode).filter(Boolean)).size) }), sub: t("kw2.peta.sub"), turunan: false, isi: `${narasi(t("kw2.peta.narasi"))}<div id="peta-isi"></div>` });
   $("s-cap").innerHTML = seksi({ id: "captive", ik: "petir", topik: t("kw2.cap.topik"), judul: t("kw2.cap.judul", { n: num(cap.length), mw: num(mwCap) }), sub: t("kw2.cap.sub"), turunan: false,
     isi: `${narasi(t("kw2.cap.narasi"))}${legendaHtml([{ kelas: "kw-cap-o", teks: t("kw2.cap.ops") }, { kelas: "kw-cap-k", teks: t("kw2.cap.kons") }, { kelas: "kw-cap-r", teks: t("kw2.cap.rencana") }])}<div id="bar-cap">${batangHtml(cc.map((r) => ({ id: r.id, label: r.nama, labelHtml: `${lamb(r.kode)}${namaLink(r)}`, bagian: [{ nilai: r.captive.mw_operasi, kelas: "kw-cap-o" }, { nilai: r.captive.mw_konstruksi, kelas: "kw-cap-k" }, { nilai: r.captive.mw_rencana, kelas: "kw-cap-r" }], teks: `${num(r.captive.mw_operasi)} / ${num(r.captive.mw_konstruksi)} / ${num(r.captive.mw_rencana)} MW` })), { label: t("kw2.cap.label"), satuan: "MW" })}</div>` });
   pasangBar($("bar-cap"));
+  $("s-daya").innerHTML = dayaKek();
   $("s-tabel").innerHTML = seksi({ id: "tabel", ik: "tabel", topik: t("kw2.tabel.topik"), judul: t("kw2.tabel.judul", { n: num(B.length) }), sub: t("kw2.tabel.sub"), turunan: false, csv: true, isi: `<div class="jm-seg" role="group" aria-label="${esc(t("kw2.f.label"))}" id="kwSeg">${seg}</div><div id="t-kw"></div>` });
   const kol = [
     { k: "nama", label: t("kw2.kol.nama"), v: (r) => r.nama, f: (r) => namaLink(r) },

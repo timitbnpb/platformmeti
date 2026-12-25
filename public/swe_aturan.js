@@ -11,7 +11,7 @@ export function mulai(el) {
     ex({ id: "swe-a-lama", ikon: "linimasa", topik: t("swe.a.ey.lama"), judulHtml: esc(t("swe.a.j.lama")), subHtml: esc(t("swe.a.s.lama")), isiHtml: `<ul class="jm-md-daftar"><li>${ikon("info", 18)}<div><p>${esc(tx(B.sw.aturan.tarif_35))}</p>${buktiS("ombud", "media")}</div></li></ul>`, kakiHtml: kakiSumber(["ombud", "katmang", "wekdm"]) }),
   ].join("");
   tabel(el.querySelector("#swe-a-tab"), { satuan: "swe.u.reg", per: 8, urutAwal: 2, menurun: true, kolom: [
-    { label: t("swe.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}/${r.tahun}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `Perpres ${r.nomor}/${r.tahun}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
+    { label: t("swe.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `Perpres ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
     { label: t("swe.c.tentang"), v: (r) => r.judul, f: (r) => `<span class="rg3-teks">${esc(r.judul)}</span>` },
     { label: t("swe.c.tahun"), num: true, v: (r) => r.tahun, f: (r) => esc(String(r.tahun)) },
     { label: t("swe.c.status"), v: (r) => r.status, f: (r) => pil("swe.rst.", r.status) },

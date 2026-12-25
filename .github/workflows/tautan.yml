@@ -1,0 +1,29 @@
+# Pemeriksa tautan sumber luar di public/data, mingguan (menumpang selesainya panen-mingguan, tanpa cron sendiri). Laporan saja (artifact); aturan sopan di scripts/mesin/periksa_tautan.mjs.
+# Tautan internal digerbang oleh tests/gerbang-tautan-internal.test.mjs di workflow uji.
+name: tautan
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["panen-mingguan"]
+    types: [completed]
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: tautan
+jobs:
+  tautan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 22
+      - run: node scripts/mesin/periksa_tautan.mjs --keluar tautan-luar.json
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: tautan-luar
+          path: tautan-luar.json

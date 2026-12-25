@@ -13,7 +13,7 @@
 /* penulis lembaga berlogo */
 .ak-pnl{all:unset;box-sizing:border-box;display:inline-flex;align-items:center;gap:7px;height:30px;padding:0 10px 0 5px;border:1px solid var(--line);border-radius:999px;background:var(--paper);font-size:var(--t-kecil);font-weight:700;color:var(--ink)}
 button.ak-pnl{cursor:pointer}button.ak-pnl:hover{border-color:var(--brand2)}
-.ak-pnl em{font-style:normal;font-size:var(--t-label);font-weight:700;color:var(--brand2);background:var(--surface);border-radius:999px;padding:1px 7px}
+.ak-pnl em{font-style:normal;font-size:var(--t-label);font-weight:700;color:var(--accent);background:var(--surface);border-radius:999px;padding:1px 7px}
 /* sampul buku tidak memanjang */
 .ak-bk3-smp{max-height:280px;overflow:hidden;align-self:center;margin-inline:auto}
 
@@ -23,7 +23,7 @@ button.ak-pnl{cursor:pointer}button.ak-pnl:hover{border-color:var(--brand2)}
 }
 .ak-brk2{display:grid;grid-template-columns:88px minmax(0,1fr) auto;gap:14px;align-items:start;padding:14px 4px;border-bottom:1px solid var(--line);cursor:pointer;background:none}
 .ak-brk2:hover{background:var(--surface)}
-.ak-brk2-t{display:grid;place-items:center;width:88px;height:64px;border-radius:10px;overflow:hidden;background:var(--surface);color:var(--line-ctl)}
+.ak-brk2-t{display:grid;place-items:center;width:88px;height:64px;border-radius:10px;overflow:hidden;background:var(--surface);color:var(--ink2)}
 .ak-brk2-t.foto{background:var(--ink)}
 .ak-brk2-m{min-width:0;display:grid;gap:5px}
 .ak-brk2-m h3{margin:0;font-family:inherit;font-size:var(--t-body);line-height:var(--lh-rapat);font-weight:700;color:var(--ink);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-transform:none;letter-spacing:0}

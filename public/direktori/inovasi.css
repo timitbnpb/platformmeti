@@ -14,7 +14,8 @@
 .ak-in-kartu{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px 16px}.ak-in-kartu .ak-in-f:first-of-type{border-top:0}
 .ak-in-ol{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .ak-in-org{display:flex;gap:10px;align-items:center;min-width:0}
-.ak-in-olg{flex:none;width:32px;height:32px;border-radius:50%;background:var(--on-brand);border:1px solid var(--line);object-fit:contain;padding:4px;box-sizing:border-box;display:grid;place-items:center;font-size:var(--t-label);font-weight:700;color:var(--ink2)}
+.ak-in-olg{flex:none;width:32px;height:32px;border-radius:50%;background:var(--surface);border:1px solid var(--line);object-fit:contain;padding:4px;box-sizing:border-box;display:grid;place-items:center;font-size:var(--t-label);font-weight:700;color:var(--ink2)}
+img.ak-in-olg{background:var(--on-brand)}
 .ak-in-org button.ak-orgt{margin:0}
 .ak-in-mini{height:150px;border-radius:12px;overflow:hidden;margin-top:8px;background:var(--surface)}
 .ak-in-tbw{overflow-x:auto}.ak-in-tbw table{width:100%}.ak-in-tbw td:first-child{font-weight:600;width:40%}

@@ -1,4 +1,4 @@
-/* /rantai-global: pusat rantai pasok global EBT. Kerangka: kepala + ubin angka, delapan tab ujung ke ujung (?tab=...), tiap tab dimuat malas.
+/* /rantai-global: pusat rantai pasok global EBT. Kerangka: kepala + ubin angka, sembilan tab ujung ke ujung (?tab=...), tiap tab dimuat malas.
    Semua berkas data dibaca saat runtime dan tahan kosong (rg3_umum.js). Tiap tab ada di rg3_<nama>.js. INP: tab berganti seketika (aria-selected + panel), isi berat lewat nanti(). */
 import { mulaiHalaman } from "/inti/kepala.js";
 import { khSisi } from "/inti/kh.js";
@@ -12,6 +12,7 @@ const TAB = [
   { k: "logistik", ikon: "kapal", g: "logistik", mod: "/rg3_logistik.js" }, { k: "risiko", ikon: "peringatan", g: "logistik", mod: "/rg3_risiko.js" },
   { k: "kebijakan", ikon: "palu", g: "tkdn", mod: "/rg3_kebijakan.js" }, { k: "tkdn", ikon: "bendera", g: "tkdn", mod: "/rantai_tkdn.js" },
   { k: "wte", ikon: "tek-bio", mod: "/rg3_wte.js" },
+  { k: "jalur", ikon: "kapal", g: "logistik", mod: "/jalur.js" },
 ];
 const $ = (id) => document.getElementById(id);
 
@@ -19,12 +20,14 @@ function kepala() {
   const semua = [...(D.surya?.baris || []), ...(D.lain?.baris || []), ...(D.wte?.baris || [])];
   const negara = new Set(semua.map((b) => String(b.negara_iso2 || b.negara || "").toLowerCase()).filter(Boolean));
   const cn = (D.logistik?.risiko?.konsentrasi || []).find((k) => k.komponen === "surya");
-  $("jawab").textContent = semua.length ? t("rg3.lead", { n: num(semua.length), m: num(negara.size), p: num((D.produk?.baris || []).length) }) : t("rg3.lead_kosong");
+  // satu perusahaan bisa ada di beberapa daftar (mis. Andritz, TBEA): dihitung sekali menurut nama
+  const nPem = new Set(semua.map((b) => String(b.nama || "").toLowerCase().replace(/[^a-z0-9]/g, ""))).size;
+  $("jawab").textContent = semua.length ? t("rg3.lead", { n: num(nPem), m: num(negara.size), p: num((D.produk?.baris || []).length) }) : t("rg3.lead_kosong");
   const ubin = [
-    { ikon: "gedung", nilai: semua.length ? num(semua.length) : "-", label: t("rg3.u.pemasok") },
+    { ikon: "gedung", nilai: semua.length ? num(nPem) : "-", label: t("rg3.u.pemasok") },
     { ikon: "globe", nilai: negara.size ? num(negara.size) : "-", label: t("rg3.u.negara") },
     { ikon: "daftar2", nilai: berisi("produk") ? num(D.produk.baris.length) : "-", label: t("rg3.u.produk") },
-    { ikon: "peringatan", nilai: cn ? num(cn.china_pangsa_persen, 1) : "-", satuan: cn ? "%" : "", label: t("rg3.u.cn") },
+    { ikon: "peringatan", nilai: cn ? num(cn.china_pangsa_persen, 1) : "-", satuan: cn ? "%" : "", label: t("rg3.u.cn", { th: cn?.tahun ?? "-" }) },
   ];
   const sisi = khSisi(".jm-kh", { ubin });
   const lencana = [

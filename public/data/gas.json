@@ -230,6 +230,15 @@
    "tanggal_periksa": "2026-11-08"
   },
   {
+   "id": "migas-dusem32",
+   "judul": "Pembangunan proyek pipa gas Dusem segmen 2 capai 32% (29 Juli 2026; total sekitar 535,4 km; target rampung akhir 2027 sampai awal 2028)",
+   "penerbit": "Ditjen Migas",
+   "url": "https://www.migas.esdm.go.id/post/Pembangunan-Proyek-Pipa-Gas-Dusem-Segmen-2-Capai-32-Dirjen-Migas-Tekankan-Tetap-Jaga-Aspek-Safety-dan-Standar-Teknis",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
    "id": "esdm-hgbt",
    "judul": "Skema baru HGBT: perkuat daya saing industri dan efisiensi anggaran negara (Kepmen ESDM 76.K dan 77.K/MG.01/MEM.M/2025, 28 Februari 2025)",
    "penerbit": "Kementerian ESDM",
@@ -862,7 +871,7 @@
    }
   ],
   "mini_ket": {
-   "id": "Enam terminal mini-LNG (hub dan spoke) untuk 10 pembangkit dengan total 660 MW dan peleburan nikel; target kesiapan 2026. Biaya rantai pasok LNG skala kecil diperkirakan analis 30-40% harga serah (proyek LNG biasa 10-20%).",
+   "id": "Enam terminal mini-LNG (hub dan spoke) untuk 10 pembangkit dengan total 660 MW dan peleburan nikel; target kesiapan 2026, belum ada data capaian per 25 Desember 2026. Biaya rantai pasok LNG skala kecil diperkirakan analis 30-40% harga serah (proyek LNG biasa 10-20%).",
    "en": "Six mini-LNG terminals (hub and spoke) for 10 plants totalling 660 MW and nickel smelting; readiness targeted for 2026. An analyst puts small-scale LNG supply-chain cost at 30-40% of delivered price (10-20% for a typical LNG project)."
   },
   "pendanaan_ids": [
@@ -904,19 +913,19 @@
     "id": "pp_dusem",
     "nama": "Dumai - Sei Mangkei",
     "lokasi": "Riau - Sumatra Utara",
-    "km": 428,
-    "km_alt": null,
+    "km": 535,
+    "km_alt": 428,
     "biaya_rp_t": null,
-    "status": "tender",
+    "status": "konstruksi",
     "operator": {
      "nama": "",
      "org_id": null
     },
     "ket": {
-     "id": "Dalam proses tender per Oktober 2025.",
-     "en": "In the tender process as of October 2025."
+     "id": "Dalam konstruksi: segmen 2 mencapai 32% per akhir Juli 2026, target rampung akhir 2027 sampai awal 2028. Panjang 428 km disebut saat tender (Oktober 2025).",
+     "en": "Under construction: segment 2 at 32% as of late July 2026, completion targeted late 2027 to early 2028. A length of 428 km was quoted at tender stage (October 2025)."
     },
-    "sumber_id": "migas-jembatan",
+    "sumber_id": "migas-dusem32",
     "tingkat_bukti": "resmi"
    },
    {

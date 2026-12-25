@@ -89,7 +89,7 @@ export function bangun(d) {
   });
   // indeks v2
   const nilai = {
-    rued_ada: baris.map((b) => (b.rued ? 1 : 0)),
+    rued_ada: baris.map((b) => (b.rued ? 1 : null)), // tanpa catatan = belum ada data, bukan nol
     rued_capaian: baris.map((b) => (b.rued && b.rued.rasio_persen != null ? Math.min(b.rued.rasio_persen / 100, 1) : null)),
     elektrifikasi: (() => { const v = baris.map((b) => b.listrik?.rasio ?? null), ada = v.filter((x) => x != null), lo = Math.min(...ada), hi = Math.max(...ada); return v.map((x) => (x == null ? null : hi === lo ? 0.5 : (x - lo) / (hi - lo))); })(),
     pipeline: persentil(baris.map((b) => (b.proyek.mw_per_100rb == null ? null : b.proyek.mw_per_100rb))),
@@ -104,10 +104,12 @@ export function bangun(d) {
   urut.forEach((b, i) => { b.indeks.peringkat = i + 1; });
   // kabupaten/kota
   const kab = new Map();
-  // nama Inggris dan nama lama (PP 14/2020) disatukan ke nama baku
-  const baku = (s) => String(s).replace(/^(kabupaten|kab\.?|kota)\s+/i, '').replace(/^East Luwu$/i, 'Luwu Timur').replace(/^Toba Samosir$/i, 'Toba');
-  const kunci = (s) => baku(s).toLowerCase().replace(/\s+/g, ' ').trim();
-  const ensure = (nama, kode) => { const k = kunci(nama); if (!k) return null; const o = kab.get(k) || { nama: baku(nama), kode: null, proyek_n: 0, proyek_mw: 0, amdal_n: 0, perda_n: 0 }; if (kode && !o.kode) o.kode = kode; kab.set(k, o); return o; };
+  const kunci = (s) => String(s).toLowerCase().replace(/^(kabupaten|kab\.?|kota)\s+/, '').replace(/[^a-z0-9]/g, '');
+  // hanya nama yang cocok dengan daftar 514 kabupaten/kota; nama Inggris dari GEM diterjemahkan, potongan kalimat AMDAL gugur
+  const resmi = new Map(d.radar_kabupaten.baris.map((r) => [kunci(r.nama), r.nama.replace(/^(Kabupaten|Kota)\s+/, '')]));
+  const ARAH = { central: 'Tengah', east: 'Timur', north: 'Utara', west: 'Barat', south: 'Selatan' };
+  const namaResmi = (s) => resmi.get(kunci(String(s).split(/\.| -/)[0].replace(/kertanegara/i, 'Kartanegara').replace(/^Toba Samosir$/i, 'Toba').replace(/^(Central|East|North|West|South)\s+(.+)$/i, (_, a, n) => `${n} ${ARAH[a.toLowerCase()]}`)));
+  const ensure = (mentah, kode) => { const nama = namaResmi(mentah); if (!nama) return null; const k = kunci(nama); const o = kab.get(k) || { nama, kode: null, proyek_n: 0, proyek_mw: 0, amdal_n: 0, perda_n: 0 }; if (kode && !o.kode) o.kode = kode; kab.set(k, o); return o; };
   for (const x of proyek) {
     const kk = x.lokasi?.kabupaten_kota?.[0]?.nilai; if (!kk) continue;
     const o = ensure(kk, kodeProv(x.lokasi?.provinsi)); if (!o) continue;
@@ -125,7 +127,7 @@ export function bangun(d) {
   return {
     lapis: 'publik', dibangun_pada: TANGGAL, periode: TANGGAL.slice(0, 7), jumlah: baris.length,
     metode: {
-      indeks: 'Hipotesis. Lima komponen berbobot sama (0,2): ada Perda RUED (1 atau 0); capaian RUED = realisasi pangsa kapasitas dibagi target 2025, batas atas 1; rasio elektrifikasi min-maks antarprovinsi; pipeline = MW proyek energi terbarukan (tanpa penyimpanan, nuklir, yang ditunda, dan yang dibatalkan) per 100 ribu penduduk, peringkat persentil; kelembagaan = jumlah Perda/Pergub provinsi bertopik perizinan, insentif, perencanaan, karbon, peringkat persentil. Komponen tanpa data dilewati dan bobot dinormalkan ulang; minimal 4 komponen. Ambang: siap 0,75 ke atas, berkembang 0,5 ke atas, selebihnya awal.',
+      indeks: 'Hipotesis. Lima komponen berbobot sama (0,2): ada Perda RUED (1; bila belum tercatat dilewati); capaian RUED = realisasi pangsa kapasitas dibagi target 2025, batas atas 1; rasio elektrifikasi min-maks antarprovinsi; pipeline = MW proyek energi terbarukan (tanpa penyimpanan, nuklir, yang ditunda, dan yang dibatalkan) per 100 ribu penduduk, peringkat persentil; kelembagaan = jumlah Perda/Pergub provinsi bertopik perizinan, insentif, perencanaan, karbon, peringkat persentil. Komponen tanpa data dilewati dan bobot dinormalkan ulang; minimal 4 komponen. Ambang: siap 0,75 ke atas, berkembang 0,5 ke atas, selebihnya awal.',
       bobot: BOBOT, ambang: AMBANG, min_komponen: MIN_KOMPONEN,
     },
     sumber: [
@@ -152,7 +154,7 @@ export function muat() {
     const f = path.join(AKAR, 'public/data/wilayah', k + '.json');
     if (fs.existsSync(f)) { const j = JSON.parse(fs.readFileSync(f, 'utf-8')); if (j.emisi) emisi[k] = j.emisi; }
   }
-  return { wilayah: baca('wilayah.json'), rued_capaian: baca('rued_capaian.json'), rued: baca('rued.json'), kelistrikan: baca('kelistrikan.json'), desa_listrik: baca('desa_listrik.json'), desa_energi: baca('desa_energi.json'), potensi_atlas: baca('potensi_atlas.json'), proyek: baca('proyek.json'), proyek_terpadu: baca('proyek_terpadu.json'), amdal: baca('amdal.json'), regulasi: baca('regulasi.json'), organisasi: baca('organisasi.json'), emisi };
+  return { wilayah: baca('wilayah.json'), rued_capaian: baca('rued_capaian.json'), rued: baca('rued.json'), kelistrikan: baca('kelistrikan.json'), desa_listrik: baca('desa_listrik.json'), desa_energi: baca('desa_energi.json'), potensi_atlas: baca('potensi_atlas.json'), proyek: baca('proyek.json'), proyek_terpadu: baca('proyek_terpadu.json'), amdal: baca('amdal.json'), radar_kabupaten: baca('radar_kabupaten.json'), regulasi: baca('regulasi.json'), organisasi: baca('organisasi.json'), emisi };
 }
 
 if (process.argv[1] === new URL(import.meta.url).pathname) {

@@ -1,6 +1,9 @@
 {
   "catatan": "Masukan kurasi tangan untuk /kuadran. Hanya fakta yang punya URL sumber dan tanggal periksa. Tanpa sumber = tidak ditulis (skor null), bukan nol. Label: Hipotesis.",
   "diperiksa": "2026-11-08",
+  "peran": { "su_ed074ff5": ["operator", "pembeli", "pengembang"] },
+  "gabung": { "en_f5c43fed6f": "p_5a2e7d0c63", "en_9d908c0d85": "k_pln-epi" },
+  "gabung_catatan": "Entitas ganda: PT Indonesia Power berganti nama menjadi PT PLN Indonesia Power saat subholding PLN dibentuk (Sep 2022, https://finance.detik.com/energi/d-6306571/4-subholding-terbentuk-pln-siap-perkuat-ketahanan-energi-masa-depan); dua entri PLN Energi Primer Indonesia bernama sama.",
   "sertakan_id": [
     "su_ed074ff5",
     "p_978ca76d57",

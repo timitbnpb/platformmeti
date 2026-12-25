@@ -20,16 +20,18 @@ export function bangun(proyek = J('public/data/proyek.json'), ov = J('data/globa
   const baris = proyek.baris.filter((r) => wte(r) && !r.gabung_ke).map((r) => {
     const kk = r.lokasi?.kabupaten_kota?.[0]?.nilai || null, w = ov.kota[kk || r.lokasi?.provinsi] || null;
     const kap = r.kapasitas || [];
+    const baru = ov.status?.[r.id]; // status yang lebih baru dari proyek.json, bersumber
+    const riwayat = [...(r.status || []), ...(baru ? [{ nilai: baru.nilai, status_asli: baru.asli, tanggal: baru.tanggal }] : [])];
     const hari = kap.filter((k) => /^ton.*hari/.test(k.satuan)), mw = kap.filter((k) => k.satuan === 'MW');
     const peng = (r.pihak?.pemilik || []).filter((p) => !PENGEMBANG_UMUM.test(p.nilai)).map((p) => ({ nama: p.nilai, organisasi_id: p.organisasi_id || null, catatan: p.catatan || null }));
     const pem = (ov.pemasok[r.id] || []).map((x) => { const p = idPem[x.pemasok]; return { pemasok_id: p.id, nama: p.nama, peran: x.peran }; });
     return { id: 'psel_' + r.id, proyek_id: r.id, nama: r.nama, kota: kk, provinsi: r.lokasi?.provinsi || w?.provinsi || null, kode_bps: w?.kode_bps || null,
       perpres_35_2018: kk ? kota35.has(kk) || (kk === 'Jakarta' && kota35.has('DKI Jakarta')) : false,
       kapasitas_ton_hari: [...new Set(hari.map((k) => k.nilai))], kapasitas_mw: [...new Set(mw.map((k) => k.nilai))],
-      teknologi: null, pengembang: peng, penyedia_teknologi: pem, status: statusTerjauh(r.status), status_riwayat: (r.status || []).map((s) => ({ nilai: s.nilai, asli: s.status_asli || null, tanggal: s.tanggal || null })),
+      teknologi: null, pengembang: peng, penyedia_teknologi: pem, status: statusTerjauh(riwayat), status_riwayat: riwayat.map((s) => ({ nilai: s.nilai, asli: s.status_asli || null, tanggal: s.tanggal || null })),
       cod_target: (r.cod_target || []).map((c) => c.nilai), nilai_investasi: r.nilai_investasi || [], tipping_fee: null, harga_ppa: null,
       isu: (r.status || []).filter((s) => /belum|kendala|tunda|mangkrak|gagal/i.test(s.status_asli || '')).map((s) => s.status_asli),
-      regulasi_ids: r.regulasi_ids || [], tingkat_bukti: r.tingkat_bukti, sumber: (r.sumber || []).map((s) => ({ url: s.url, tingkat_bukti: s.tingkat_bukti, tanggal: s.tanggal })) };
+      regulasi_ids: r.regulasi_ids || [], tingkat_bukti: r.tingkat_bukti, sumber: [...(r.sumber || []), ...(baru ? [{ url: baru.url, tingkat_bukti: baru.tingkat_bukti, tanggal: baru.diperiksa }] : [])].map((s) => ({ url: s.url, tingkat_bukti: s.tingkat_bukti, tanggal: s.tanggal })) };
   });
   return { lapis: 'publik', dibangun_pada: ov.tanggal_periksa, jumlah: baris.length, catatan: 'Tarif regulasi di bawah adalah ketentuan Perpres, BUKAN harga PPA proyek. tipping_fee/harga_ppa proyek kosong sampai ada sumber.', regulasi: ov.regulasi,
     kota_perpres_35_2018: ov.regulasi[0].kota.map((k) => ({ kota: k, kode_bps: ov.kota[k].kode_bps, proyek_ids: baris.filter((b) => b.kota === k || (k === 'DKI Jakarta' && b.kota === 'Jakarta')).map((b) => b.proyek_id) })), baris };

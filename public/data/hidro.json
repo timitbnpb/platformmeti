@@ -422,7 +422,6 @@
    "pj_0161",
    "gem_hydropower_L100001045705",
    "pj_0142",
-   "pj_0156",
    "gem_hydropower_L100000602113",
    "pj_0081",
    "pj_0097",
@@ -434,7 +433,7 @@
    "pj_0157",
    "pj_0158",
    "gem-hydropower-L100000602123",
-   "gem_hydropower_L100000602102",
+   "pj_0156",
    "pj_0162",
    "gem_hydropower_L100000602139",
    "pj_0141",
@@ -718,8 +717,8 @@
     "sumber_id": "esdm-hidro",
     "tingkat_bukti": "resmi",
     "ket": {
-     "id": "Potensi tenaga hidro nasional menurut Kementerian ESDM; pemanfaatan baru sekitar 7%.",
-     "en": "National hydropower potential per the Ministry of ESDM; utilisation only about 7%."
+     "id": "Potensi tenaga hidro nasional menurut Kementerian ESDM; pemanfaatan baru sekitar 7% (angka 2023).",
+     "en": "National hydropower potential per the Ministry of ESDM; utilisation only about 7% (2023 figure)."
     }
    },
    {

@@ -107,7 +107,7 @@ test("admin dan super tanpa TOTP: ditandai di /api/saya, kelola akun ditolak, ak
   // sudah aktif = boleh
   await E.DB.prepare("UPDATE akun_totp SET aktif = 1, aktif_pada = unixepoch() WHERE akun_id = ?").bind(idAkun.admin).run();
   assert.equal((await panggil("/api/saya", { siapa: "admin", env })).perlu_totp, undefined);
-  assert.equal((await panggil(`/api/admin/akun/${idAkun.anggota}/aktivasi`, { metode: "POST", siapa: "admin", env })).status, 200);
+  assert.equal((await panggil(`/api/admin/akun/${idAkun.anggota}/aktivasi`, { metode: "POST", siapa: "admin", env, badan: { alasan: "pemilik lupa sandi" } })).status, 200);
 });
 
 test("foto profil ber-EXIF ditolak", async () => {

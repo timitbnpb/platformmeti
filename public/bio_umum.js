@@ -1,6 +1,6 @@
 /* /bioenergi: pembantu bersama semua tab. Data baru ada di bioenergi.json; data yang sudah ada DIRUJUK saat runtime
    (riset/biomassa, global/pemasok_lain, energi_baru, organisasi), tidak disalin. Berkas yang tidak ada = null, tab tetap tampil rapi. */
-import { t, ada, tanggal } from "/i18n.js";
+import { t, ada, tanggal, bahasaData } from "/i18n.js";
 import { D as R, ex, bukti, luar, bendera, namaNegara, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, cariSumber } from "/rg3_umum.js";
 import { tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan } from "/inti/tautan.js";
 import { tipHtml, tabel, batangSvg, kolomSvg, legendaHtml } from "/info_hijau.js";
@@ -15,7 +15,7 @@ export async function muat() {
   return B;
 }
 export const bahasa = () => (document.documentElement.lang !== "id" ? "en" : "id");
-export const tx = (o) => (o && typeof o === "object" ? o[bahasa()] || o.id || "" : o ?? "");
+export const tx = (o) => (o && typeof o === "object" ? o[bahasaData()] || o.id || "" : o ?? "");
 export const src = (id) => (B.bio?.sumber || []).find((s) => s.id === id) || null;
 /** Lencana bukti untuk satu sumber (tingkat bukti = tingkat butir, bukan sumber). */
 export const buktiS = (id, tingkat) => { const s = src(id); return bukti(tingkat || s?.tingkat_bukti, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "" }); };

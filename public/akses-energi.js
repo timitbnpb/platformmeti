@@ -79,22 +79,13 @@ async function bagDesa() {
     seksi({ id: "ak-rd", ik: "peringatan", topik: t("akn.d.rd.t"), judul: t("akn.d.rd.j", { nama: nama("95"), v: num(pegPers, 1) }), turunan: false, sub: t("akn.d.rd.s"), isi: `${narasi(t("akn.d.rd.n", { nas: num(rd.nasional, 1) }))}${legR}<h3 class="akn-sub">${esc(t("akn.d.rd.b"))}</h3>${barR}${fakta([{ nilai: persen(pegunungan.persen_desa_berlistrik_2024, 1), label: t("akn.d.f.u2024", { nama: pegunungan.nama }) }, { nilai: num(pegunungan.desa_non_pln), label: t("akn.d.f.nonpln") }, { nilai: persen(pegPers, 1), label: t("akn.d.f.u2026") }])}${catatan(t("akn.d.rd.c"))}<p class="jm-bantu">${bukti("rdb-papua-2026")}</p>${sb("rdb-papua-2026", "gatrik-2024")}` }) +
     seksi({ id: "ak-kab", ik: "wilayah", topik: t("akn.d.kab.t"), judul: t("akn.d.kab.j", { n: num(pp.belum), p: num(pp.persen_belum, 1) }), turunan: false, sub: t("akn.d.kab.s"), csv: true, isi: `${narasi(t("akn.d.kab.n", { rt: num(pp.rumah_tangga), desa: num(pp.desa) }))}<h3 class="akn-sub">${esc(t("akn.d.kab.b"))}</h3>${barK}<div id="t-kab"></div><p class="jm-bantu">${bukti("re-papua-2026")}</p>${sb("re-papua-2026")}` }) +
     seksi({ id: "ak-tren", ik: "grafik", topik: t("akn.d.tren.t"), judul: t("akn.d.tren.j", { v: num(nas.desa_2024.persen, 2) }), turunan: false, sub: t("akn.d.tren.s"), isi: `<div class="akn-dua"><div><h3 class="akn-sub">${esc(t("akn.d.tren.g"))}</h3>${garis}</div><div>${fakta([{ nilai: num(nas.desa_2024.jumlah_desa), label: t("akn.d.f.total") }, { nilai: num(nas.desa_2024.desa_non_pln), label: t("akn.d.f.nonpln_n") }, { nilai: num(nas.desa_2024.belum), label: t("akn.d.f.belum24") }])}</div></div>${catatan(t("akn.d.tren.c"))}${sb("gatrik-2024")}` }) +
-    seksi({ id: "ak-tabeldesa", ik: "tabel", topik: t("akn.d.tab.t"), judul: t("akn.d.tab.j", { n: num(d.provinsi.length) }), turunan: false, sub: t("akn.d.tab.s"), csv: true, isi: `<div id="t-desa"></div>${sb("gatrik-2024", "rdb-papua-2026", "esdm-lokasi-2026")}` });
+    `<p class="jm-bantu"><a href="/desa-energi">${esc(t("akn.d.ke_desa"))}</a></p>`;
   pasangBar(el);
-  const kosong = (tp) => `<span class="jm-bantu" title="${esc(t("akn.k.kosong"))}">${tp}</span>`;
   tabel($("t-kab"), { baris: pp.kabupaten, per: 10, urut: { k: "belum", arah: -1 }, label: t("akn.d.kab.t"), kolom: [
     { k: "nama", label: t("akn.k.kab"), v: (k) => k.nama, f: (k) => `<span class="inf-nama">${lambang(k.kode_prov)}${esc(k.nama)}</span>` },
     { k: "prov", label: t("akn.k.prov"), v: (k) => nama(k.kode_prov) },
     { k: "belum", label: t("akn.k.belum_rt"), num: true, v: (k) => k.belum, f: (k) => num(k.belum) },
     { k: "pangsa", label: t("akn.k.pangsa"), num: true, v: (k) => +((k.belum / pp.belum) * 100).toFixed(1), f: (k) => persen((k.belum / pp.belum) * 100, 1) },
-  ] });
-  tabel($("t-desa"), { baris: d.provinsi, per: 10, urut: { k: "nonpln", arah: -1 }, label: t("akn.d.tab.t"), kolom: [
-    { k: "nama", label: t("akn.k.prov"), v: (p) => p.nama, f: namaL },
-    { k: "jml", label: t("akn.k.desa"), num: true, v: (p) => p.jumlah_desa, f: (p) => num(p.jumlah_desa) },
-    { k: "nonpln", label: t("akn.k.nonpln"), num: true, v: (p) => p.desa_non_pln, f: (p) => num(p.desa_non_pln) },
-    { k: "pers", label: t("akn.k.pers24"), num: true, v: (p) => p.persen_desa_berlistrik_2024, f: (p) => persen(p.persen_desa_berlistrik_2024, 2) },
-    { k: "rd", label: t("akn.k.rd"), num: true, v: (p) => p.rd_pln_2026q1, f: (p) => (p.rd_pln_2026q1 == null ? kosong("-") : persen(p.rd_pln_2026q1, 1)) },
-    { k: "lok", label: t("akn.k.lok"), num: true, v: (p) => p.lokasi_belum_2026, f: (p) => (p.lokasi_belum_2026 == null ? kosong("-") : num(p.lokasi_belum_2026)) },
   ] });
 }
 
@@ -143,7 +134,7 @@ async function bagEfisiensi() {
   ], { label: t("akn.e.tn.b") });
   const legT = ket([pilNada("ok", t("akn.e.tn.laki")), pilNada("info", t("akn.e.tn.p"))]);
   const reg = (hukum?.dok ?? []).filter((r) => ["pp-33-2023", "permen-esdm-8-2025", "permen-esdm-14-2012"].includes(r.id));
-  const kartuReg = reg.map((r) => `<article class="akn-reg-k"><header><h3>${esc(`${r.singkatan} ${r.nomor}/${r.tahun}`)}</h3>${r.status === "dicabut" ? pilNada("bad", t("akn.e.reg.dicabut")) : pilNada("ok", t("akn.e.reg.berlaku"))}</header><p>${esc(r.judul)}</p>${unduhRegHtml({ url_pdf: r.pdf?.[0], url_sumber: r.url, judul: `${r.nomor}/${r.tahun}` })}</article>`).join("");
+  const kartuReg = reg.map((r) => `<article class="akn-reg-k"><header><h3>${esc(`${r.singkatan} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)}</h3>${r.status === "dicabut" ? pilNada("bad", t("akn.e.reg.dicabut")) : pilNada("ok", t("akn.e.reg.berlaku"))}</header><p>${esc(r.judul)}</p>${unduhRegHtml({ url_pdf: r.pdf?.[0], url_sumber: r.url, judul: `${r.nomor}${r.tahun ? "/" + r.tahun : ""}` })}</article>`).join("");
   const kunciE = (efis?.kunci ?? []).slice(0, 3);
   const faktaE = kunciE.map((k) => ({ nilai: num(k.nilai, k.d ?? 0), label: `${L(k.label)} (${L(k.satuan)})` }));
   el.innerHTML =

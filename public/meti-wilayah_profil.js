@@ -60,7 +60,7 @@ function sekretariatHtml(b) {
     [t("mw.surel"), b.kontak_surel ? `<a href="mailto:${esc(b.kontak_surel)}">${esc(b.kontak_surel)}</a>` : kos("mw.belum_ada")],
     [t("mw.telp"), b.kontak_telp ? `<a href="tel:${esc(b.kontak_telp.replace(/[^\d+]/g, ""))}">${esc(b.kontak_telp)}</a>` : kos("mw.belum_ada")],
   ]);
-  return seksi({ id: "sekretariat", ikon: "peta", topik: t("mw.ey.sekretariat"), judulHtml: esc(t("mw.sekretariat")),
+  return seksi({ id: "mw-sekretariat", ikon: "peta", topik: t("mw.ey.sekretariat"), judulHtml: esc(t("mw.sekretariat")),
     isiHtml: `<div class="mw-sat"><div>${kontak}<p class="jm-bantu">${esc(t("mw.kontak_resmi"))}</p></div><div class="mw-mini" id="mini" role="img" aria-label="${esc(t("mw.peta_mini", { prov: b.nama }))}"></div></div>` });
 }
 

@@ -225,3 +225,7 @@ html body .rg3-tab .jm-tab{display:grid!important;grid-auto-flow:column!importan
 @media (min-width:900px) and (max-width:1299px){.rg3-tab .jm-tab:has(>button:nth-child(9)){grid-auto-flow:row!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;border-radius:var(--r-lg)}}
 .rg3-lain{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px}
 .rg3-lain a{font-weight:600}
+
+/* skenario bea (GM-08) dan pabrik baru (GM-09) */
+.rg3-sk td{vertical-align:top}
+.rg3-sk small{display:block;color:var(--ink2);font-size:var(--t-kecil)}

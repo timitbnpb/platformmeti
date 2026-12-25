@@ -155,7 +155,7 @@ K("swe.c.n.tahap", "Nilai dan jumlah adalah pemberitaan, bukan nilai kontrak; su
 K("swe.c.tahap.t1", "Tahap I", "Phase I");
 K("swe.c.tahap.dpt", "Daftar penyedia terseleksi", "Shortlisted providers");
 K("swe.c.tahap.t2", "Tahap II", "Phase II");
-K("swe.c.tahap.lima", "Target Juni 2026", "June 2026 target");
+K("swe.c.tahap.lima", "Target awal dan hasil", "Original target and outcome");
 K("swe.c.ey.kons", "Konsorsium pemenang", "Winning consortia");
 K("swe.c.j.kons", "{n} konsorsium tahap II", "{n} phase II consortia");
 K("swe.c.s.kons", "Konsorsium dirujuk ke proyek di psel.json; negara mengikuti pemasok teknologi yang tercatat.", "Consortia are linked to projects in psel.json; the country follows the recorded technology supplier.");

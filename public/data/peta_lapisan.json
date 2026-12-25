@@ -108,8 +108,7 @@
    "jenis": "titik",
    "adapter": "generik_titik",
    "berkas": "/data/risiko_proyek.json",
-   "ikon": "peringatan",
-   "menanti": true
+   "ikon": "peringatan"
   },
   {
    "id": "risiko_hutan",

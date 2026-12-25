@@ -163,7 +163,7 @@ test("12. kurator: tab Koreksi ada di /otorisasi dan memuat antrean dari server"
   await expect(tab).toBeVisible();
   await expect(tab).toHaveAttribute("aria-selected", "true");
   expect((await jawab).status(), "server mengizinkan kurator membaca antrean koreksi").toBe(200);
-  await expect(page.locator("#otPanel #kStatus")).toBeVisible();
+  await expect(page.locator("#otPanel #kDaftar")).toBeVisible();
   await expect(page.locator("#otPanel #kDaftar .jm-hantu")).toHaveCount(0); // hantu diganti tabel atau keadaan kosong
   // pasangan tolak: anggota tidak mendapat tab itu
   const ctx = await page.context().browser().newContext({ baseURL: process.env.E2E_DASAR });

@@ -4,8 +4,9 @@ import { nanti, esc, hantuHtml, debounce, ikon } from "/inti/umum.js";
 import { t } from "/i18n.js";
 import { exHtml, unduhRegHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
-import { muatData, tampilGalat, sumberLipat, ubinHtml, pil, num, saatBahasa } from "/analisis.js";
-import { legendaHtml, tabel, celahHtml, n1 } from "/info_hijau.js";
+import { muatData, tampilGalat, sumberLipat, ubinHtml, pil, num, saatBahasa, batangHtml, pasangBar, temuanHtml } from "/analisis.js";
+import { legendaHtml, tabel, celahHtml, n1, kolomSvg } from "/info_hijau.js";
+import { periodeLuar, kuponBaris, SUMBER_LUAR } from "/inv_pemberi.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import { uangHtml } from "/inti/uang.js";
 import { logoUrl } from "/penerbit.js";
@@ -13,7 +14,7 @@ import { TANYA, kelompokkan, tahunLewat } from "/inti/insentif_cek.js";
 
 const $ = (id) => document.getElementById(id);
 const PENDANAAN = "/direktori?tampil=pendanaan";
-let d = null, kurs = 0, dIf = null, dTk = null, dReg = null;
+let d = null, dLuar = null, dOb = null, kurs = 0, dIf = null, dTk = null, dReg = null;
 const src = (catatan, ...id) => sumberLipat(id.map((i) => { const s = d.sumber.find((x) => x.id === i); return { sumber: s.penerbit, halaman: s.judul, url: s.url, tanggal: d.dibangun_pada }; }), catatan ? `<span class="jm-an-srcl">${esc(t(catatan))}</span>` : "");
 const KEL = ["ebt", "fosil", "lain"], KLS = { ebt: "ih-ebt", fosil: "ih-fosil", lain: "ih-lain" };
 const jumlahKel = (a, b) => { const o = { ebt: 0, fosil: 0, lain: 0 }; for (const r of d.investasi_publik) if (r.tahun >= a && r.tahun <= b) o[r.kelompok] += r.usd_juta_2023; return o; };
@@ -150,8 +151,9 @@ function rangka() {
   $("kgIsi").innerHTML = [
     ex({ id: "investasi", ikon: "grafik", topik: t("kg.ey.investasi"), judulHtml: hlHtml("kg.t.investasi", `${num(pers, 0)}%`, { a: z - 9, b: z }) + est, subHtml: esc(t("kg.s.investasi")), csv: true,
       isiHtml: `<ul class="kg-leg" id="leg-inv">${KEL.map((x) => `<li><button type="button" class="kg-leg-b" data-seri="${x}" aria-pressed="${!HID.has(x)}" title="${esc(t("kg.leg.klik"))}"><i class="ih-sw ${KLS[x]}"></i>${esc(t("kg." + "kel." + x))}</button></li>`).join("")}</ul><p class="jm-bantu">${esc(t("kg.sat_usd"))}</p><div id="g-investasi" class="ih-bagan"></div><div id="tb-investasi" class="ih-tabel kg-tb"></div>${src("kg.n.investasi", "s-pubfin")}` }),
+    dLuar ? luarHtml(ex) : "",
     ex({ id: "obligasi", ikon: "kartu", topik: t("kg.ey.obligasi"), judulHtml: hlHtml("kg.t.obligasi", `${g.length} ${t("kg.penerbitan")}`, { usd: num(g.reduce((a, r) => a + r.nilai, 0), 0) }), subHtml: esc(t("kg.s.obligasi")), csv: true,
-      isiHtml: `${cap("c-sukuk", "kg.g_sukuk")}<div id="g-obligasi" class="ih-bagan"></div><div id="tb-obligasi" class="ih-tabel kg-tb"></div>${src("kg.n.obligasi", "s-djppr", "s-pendanaan")}` }),
+      isiHtml: `${cap("c-sukuk", "kg.g_sukuk")}<div id="g-obligasi" class="ih-bagan"></div>${dOb ? kuponHtml() : ""}<div id="tb-obligasi" class="ih-tabel kg-tb"></div>${src("kg.n.obligasi", "s-djppr", "s-pendanaan")}` }),
     ex({ id: "jetp", ikon: "bintang", topik: t("kg.ey.jetp"), judulHtml: hlHtml("kg.t.jetp", `${jp.length} ${t("kg.entri")}`, { mw: num(ebtMw, 0) }), subHtml: esc(t("kg.s.jetp")), csv: true,
       isiHtml: `<div class="kg-jetp" id="k-jetp"></div><div id="tb-jetp" class="ih-tabel kg-tb"></div>${src("kg.n.jetp", "s-jetp")}` }),
     ex({ id: "pendana", ikon: "gedung", topik: t("kg.ey.pendana"), judulHtml: hlHtml("kg.t.pendana", orgDari(besar.pemberi).s, { usd: n1(besar.usd / 1e9, 1) }), subHtml: esc(t("kg.s.pendana")), csv: true,
@@ -161,6 +163,31 @@ function rangka() {
     ex({ id: "celah", ikon: "unduh", topik: t("kg.ey.celah"), judulHtml: hlHtml("kg.t.celah", String(d.celah.length)), subHtml: esc(t("kg.s.celah")), isiHtml: celahHtml(d.celah, "kg.celah") }),
   ].join("");
   tabelTabel();
+}
+
+const daftarSumberHtml = sumberLipat;
+const SERI_LUAR = [["fosil", "ih-fosil"], ["ebt", "ih-ebt"], ["tak", "ih-netral"]];
+function luarHtml(ex) {
+  const r = periodeLuar(dLuar.baris), tot = r.total.fosil + r.total.ebt + r.total.tak;
+  return ex({ id: "luar", ikon: "grafik", topik: t("kgl.ey"), judulHtml: temuanHtml(t("kgl.judul", { f: num((r.total.fosil / tot) * 100, 0), e: num((r.total.ebt / tot) * 100, 0), v: num(tot / 1000, 1) })), subHtml: esc(t("kgl.sub")),
+    isiHtml: `${legendaHtml(SERI_LUAR.map(([k, kelas]) => ({ kelas, label: `${t("kgl." + k)}: ${num(r.total[k], 0)}` })))}<div id="g-luar" class="ih-bagan"></div><p class="jm-bantu">${esc(t("kgl.cakupan", { n: num(r.n), m: num(r.semua), tanpa: num(r.tanpaNilai) }))}</p>${daftarSumberHtml(dLuar.sumber.filter((s) => s.id === "s-" + SUMBER_LUAR).map((s) => ({ sumber: s.penerbit, halaman: s.judul, url: s.url, tanggal: s.tanggal })))}` });
+}
+const mataUang = (r) => (/^USD/.test(r.satuan_nilai) ? "usd" : "idr");
+function kuponHtml() {
+  const { ber, tanpa } = kuponBaris(dOb.baris), v = ber.map((r) => r.kupon_persen);
+  return `<h3 class="iv-sub">${esc(t("kgk.judul", { n: num(ber.length), a: num(Math.min(...v), 2), b: num(Math.max(...v), 2) }))}</h3>${legendaHtml([{ kelas: "iv-seg-usd", label: "US$" }, { kelas: "iv-seg-idr", label: "Rp" }])}<div id="g-kupon" class="iv-grafik"></div><p class="jm-bantu">${esc(t("kgk.cakupan", { n: num(ber.length), m: num(dOb.baris.length), daftar: tanpa.map((r) => `${r.instrumen} (${r.tahun})`).join("; ") }))}</p>${daftarSumberHtml(dOb.sumber.map((s) => ({ sumber: s.penerbit, halaman: s.judul, url: s.url, tanggal: dOb.dibangun_pada })))}`;
+}
+function baganTambahan() {
+  if (dLuar && $("g-luar")) {
+    const r = periodeLuar(dLuar.baris);
+    $("g-luar").innerHTML = kolomSvg({ el: $("g-luar"), satuan: t("kgl.satuan"), label: t("kgl.sub"), seri: SERI_LUAR.map(([k, kelas]) => ({ k, kelas })),
+      kategori: r.periode.map((p) => ({ label: `${p.a}-${String(p.b).slice(2)}`, nilai: p.nilai, tip: `${p.a}-${p.b}: ${SERI_LUAR.map(([k]) => `${t("kgl." + k)} ${num(p.nilai[k], 0)}`).join(", ")} (${t("kgl.satuan")})` })) });
+  }
+  if (dOb && $("g-kupon")) {
+    const teks = (r) => `${num(r.kupon_persen, 2)}% / ${r.tenor_tahun == null ? "-" : t("kg.tenor_th", { n: num(r.tenor_tahun, r.tenor_tahun % 1 ? 1 : 0) })}`;
+    $("g-kupon").innerHTML = batangHtml(kuponBaris(dOb.baris).ber.map((r) => ({ label: `${r.tahun} ${r.instrumen.replace(/\s*\(.*/, "")} (${mataUang(r) === "usd" ? "US$" : "Rp"})`, bagian: [{ nilai: r.kupon_persen, kelas: "iv-seg-" + mataUang(r) }], teks: teks(r) })), { label: t("kgk.label"), satuan: "%" });
+    pasangBar($("g-kupon"));
+  }
 }
 
 const nilaiRp = (r) => (r.nilai == null ? null : r.satuan === "USD juta" ? (r.nilai * (kurs || 1)) / 1000 : r.nilai);
@@ -211,6 +238,7 @@ const swK = { ebt: "ih-ebt", fosil: "ih-fosil", lain: "ih-lain" };
 
 function bagan() {
   TIP = []; tutupTip();
+  baganTambahan();
   const th = TAHUN(), z = th.at(-1);
   /* 1. investasi publik */
   const kat = th.map((y) => {
@@ -248,6 +276,7 @@ async function mulai() {
   try { d = await muatData("keuangan_hijau.json"); } catch (e) { tampilGalat($("kgIsi"), mulai); return; }
   try { kurs = (await muatData("pendanaan.json")).kurs?.usd_idr || 0; } catch { kurs = 0; }
   try { [dIf, dTk, dReg] = await Promise.all([muatData("insentif_fiskal.json"), muatData("taksonomi_ojk.json"), muatData("regulasi.json")]); } catch { dIf = dTk = null; }
+  [dLuar, dOb] = await Promise.all(["global/pembiayaan_luar.json", "obligasi_hijau.json"].map((n) => muatData(n).catch(() => null)));
   const gambar = () => { ubin(); rangka(); if (dIf && dTk) rangka2(); jetpBaris(); bagan(); };
   gambar();
   saatBahasa(gambar);

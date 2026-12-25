@@ -1,0 +1,197 @@
+{
+ "diperiksa": "2026-12-25",
+ "baris": [
+  {
+   "id": "modul-surya",
+   "kelompok": "surya",
+   "pembangkit": [
+    "plts"
+   ],
+   "nama": {
+    "id": "Modul surya",
+    "en": "Solar PV module"
+   },
+   "ringkas": {
+    "id": "Lempengan kaca berisi sel silikon yang mengubah cahaya matahari menjadi listrik arus searah.",
+    "en": "A glass panel of silicon cells that turns sunlight into direct current electricity."
+   }
+  },
+  {
+   "id": "inverter-string",
+   "kelompok": "surya",
+   "pembangkit": [
+    "plts"
+   ],
+   "nama": {
+    "id": "Inverter string",
+    "en": "String inverter"
+   },
+   "ringkas": {
+    "id": "Kotak elektronik yang mengubah listrik arus searah dari deretan modul surya menjadi listrik arus bolak-balik.",
+    "en": "An electronic unit that turns the direct current from strings of solar modules into alternating current."
+   }
+  },
+  {
+   "id": "turbin-angin",
+   "kelompok": "angin",
+   "pembangkit": [
+    "pltb"
+   ],
+   "nama": {
+    "id": "Turbin angin",
+    "en": "Wind turbine"
+   },
+   "ringkas": {
+    "id": "Menara dengan tiga bilah yang diputar angin untuk menggerakkan generator.",
+    "en": "A tower with three blades that the wind turns to drive a generator."
+   }
+  },
+  {
+   "id": "turbin-francis",
+   "kelompok": "air",
+   "pembangkit": [
+    "plta"
+   ],
+   "nama": {
+    "id": "Turbin Francis",
+    "en": "Francis turbine"
+   },
+   "ringkas": {
+    "id": "Roda bersudu di dalam rumah berbentuk siput yang diputar air bertekanan untuk menggerakkan generator.",
+    "en": "A bladed wheel inside a snail-shaped casing, turned by pressurised water to drive a generator."
+   }
+  },
+  {
+   "id": "kepala-sumur-panas-bumi",
+   "kelompok": "panas-bumi",
+   "pembangkit": [
+    "pltp"
+   ],
+   "nama": {
+    "id": "Kepala sumur panas bumi",
+    "en": "Geothermal wellhead"
+   },
+   "ringkas": {
+    "id": "Susunan katup dan sambungan di mulut sumur untuk membuka, mengatur, dan menutup aliran uap dari dalam bumi.",
+    "en": "A stack of valves and fittings at the top of a well that opens, throttles and shuts the steam coming from underground."
+   }
+  },
+  {
+   "id": "digester-biogas",
+   "kelompok": "bio",
+   "pembangkit": [
+    "biogas"
+   ],
+   "nama": {
+    "id": "Digester biogas",
+    "en": "Biogas digester"
+   },
+   "ringkas": {
+    "id": "Tangki tertutup tempat bakteri mengurai kotoran ternak atau sisa makanan menjadi gas yang bisa dibakar.",
+    "en": "A sealed tank where bacteria break down manure or food waste into a gas that burns."
+   }
+  },
+  {
+   "id": "trafo-distribusi",
+   "kelompok": "jaringan",
+   "pembangkit": [
+    "plts",
+    "plta",
+    "jaringan"
+   ],
+   "nama": {
+    "id": "Trafo distribusi",
+    "en": "Distribution transformer"
+   },
+   "ringkas": {
+    "id": "Alat di tiang atau di gardu kecil yang menurunkan listrik 20.000 volt menjadi 400 volt untuk rumah dan usaha.",
+    "en": "A unit on a pole or in a small substation that steps 20,000 volts down to 400 volts for homes and businesses."
+   }
+  },
+  {
+   "id": "wadah-bess",
+   "kelompok": "penyimpanan",
+   "pembangkit": [
+    "plts",
+    "pltb",
+    "jaringan"
+   ],
+   "nama": {
+    "id": "Wadah BESS",
+    "en": "BESS container"
+   },
+   "ringkas": {
+    "id": "Peti kemas berisi baterai yang menyimpan listrik untuk dipakai lagi nanti.",
+    "en": "A container of batteries that stores electricity for later."
+   }
+  },
+  {
+   "id": "elektroliser-pem",
+   "kelompok": "hidrogen",
+   "pembangkit": [
+    "plts",
+    "pltb",
+    "pltp"
+   ],
+   "nama": {
+    "id": "Elektroliser PEM",
+    "en": "PEM electrolyser"
+   },
+   "ringkas": {
+    "id": "Mesin yang memakai listrik untuk memecah air menjadi hidrogen dan oksigen.",
+    "en": "A machine that uses electricity to split water into hydrogen and oxygen."
+   }
+  },
+  {
+   "id": "trafo-daya",
+   "kelompok": "jaringan",
+   "pembangkit": [
+    "plta",
+    "pltp",
+    "plts",
+    "jaringan"
+   ],
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   },
+   "ringkas": {
+    "id": "Trafo besar di pembangkit dan gardu induk untuk menaikkan atau menurunkan tegangan tinggi.",
+    "en": "A large transformer in plants and substations that steps high voltage up or down."
+   }
+  },
+  {
+   "id": "panel-tegangan-menengah",
+   "kelompok": "jaringan",
+   "pembangkit": [
+    "plts",
+    "plta",
+    "jaringan"
+   ],
+   "nama": {
+    "id": "Panel tegangan menengah",
+    "en": "Medium voltage switchgear"
+   },
+   "ringkas": {
+    "id": "Deretan lemari berisi sakelar dan pengaman untuk listrik 20.000 volt.",
+    "en": "A row of cubicles with switches and protection for 20,000 volts."
+   }
+  },
+  {
+   "id": "genset",
+   "kelompok": "pendukung",
+   "pembangkit": [
+    "plts",
+    "jaringan"
+   ],
+   "nama": {
+    "id": "Genset",
+    "en": "Generator set"
+   },
+   "ringkas": {
+    "id": "Mesin bakar yang memutar generator untuk cadangan atau daerah tanpa jaringan.",
+    "en": "An engine driven generator for backup or places without a grid."
+   }
+  }
+ ]
+}

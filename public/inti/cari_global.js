@@ -1,7 +1,7 @@
 /* Pencarian global: tombol kaca pembesar di kepala + Ctrl/Cmd+K + "/" membuka dialog. Indeks dimuat malas saat dibuka pertama. */
 import { t, angka } from "/i18n.js";
 import { esc, ikon, nanti } from "/inti/umum.js";
-import { norm, cari, saranKetik } from "/inti/cari_rumus.js";
+import { norm, jerami, cari, saranKetik } from "/inti/cari_rumus.js";
 import { catatCari } from "/inti/statistik.js";
 import { JENIS as GRUP, muatBanyak } from "/inti/cari_indeks.js";
 import { barisCari } from "/inti/cari_baris.js";
@@ -148,6 +148,7 @@ function pasang() {
   dlg.addEventListener("close", () => { document.documentElement.classList.remove("jm-cari-buka"); });
   let sedangMuat = true;
   const susul = () => nanti(() => { if (norm(isi.value)) gambar(); });
+  dlg.susul = susul;
   dlg.buka = async () => {
     if (!dlg.open) dlg.showModal();
     isi.focus(); isi.select();
@@ -157,10 +158,26 @@ function pasang() {
   return dlg;
 }
 
-export function pasangCari(kepala) {
+/* Tab admin dan halaman akun sendiri: hanya bagi yang berhak, disisipkan ke grup Halaman (tidak ada di indeks publik). */
+const AKUN = [["/profil-saya", "am.profil"], ["/kta", "am.kta"], ["/diikuti", "am.diikuti"], ["/ganti-sandi", "am.sandi"]];
+let tabDimuat = null;
+function muatTab(saya, tiap) {
+  if (!saya?.masuk) return;
+  const butir = (href, kunci, sub) => { const judul = t(kunci); return { g: "halaman", judul, sub, href, j: norm(judul), h: jerami(judul, sub) }; };
+  tabDimuat ||= (async () => {
+    indeks = indeks.concat(AKUN.map(([h, k]) => butir(h, k, t("am.akun"))));
+    if (["kurator", "admin", "super"].includes(saya.peran)) {
+      const [{ tabAdmin }, { PERAN_TAB_G4 }] = await Promise.all([import("/inti/tab_admin.js"), import("/admin_umum.js")]);
+      indeks = indeks.concat(tabAdmin(saya.peran, PERAN_TAB_G4).map(([k, kunci]) => butir("/admin?tab=" + k, kunci, t("nav.admin"))));
+    }
+    tiap();
+  })().catch(() => { tabDimuat = null; });
+}
+
+export function pasangCari(kepala, saya) {
   let dlg = null;
-  const buka = () => { dlg ||= pasang(); dlg.buka(); };
-  kepala.querySelector("#cari")?.addEventListener("click", buka);
+  const buka = () => { dlg ||= pasang(); muatTab(saya, dlg.susul); dlg.buka(); };
+  kepala.querySelector("#kepalaCari")?.addEventListener("click", buka);
   document.addEventListener("keydown", (e) => {
     const k = e.key;
     if ((k === "k" || k === "K") && (e.ctrlKey || e.metaKey) && !e.altKey) { e.preventDefault(); if (!document.querySelector("dialog.ra-pameran[open]")) buka(); }

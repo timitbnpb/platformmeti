@@ -1,0 +1,11 @@
+/* /kebijakan: pantau resmi dan matriks program x teknologi. Token tema.css saja. */
+.kp-saring{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,16rem);gap:12px;margin:var(--gap) 0 12px}
+.kp-saring>*{min-width:0}
+.inf-daftar .kp-meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:6px}
+.inf-daftar .kp-meta span{display:inline;margin:0}
+.kp-mat ul{margin:0;padding:0;list-style:none;display:grid;gap:4px}
+.kp-mat li a{display:inline-flex;align-items:center;min-height:var(--target);overflow-wrap:anywhere}
+.kp-mat td{vertical-align:top}
+.jm-tabel.kp-mat td.kp-ada{background:var(--soft-hijau)}
+.jm-tabel.kp-mat td.kp-nol{color:var(--ink2);text-align:center}
+@media (max-width:767px){.kp-saring{grid-template-columns:minmax(0,1fr)}.jm-tabel.kp-mat td.kp-nol{display:none}}

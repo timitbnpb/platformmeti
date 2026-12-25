@@ -1,0 +1,36 @@
+/* GM-13: kontras tinggi (data-kontras) dan ukuran huruf (data-huruf) di <html>, dipasang /tema.js. Hanya token dan warna bernama. */
+html:root[data-kontras="tinggi"]{
+  --ink:var(--hitam); --ink2:color-mix(in srgb,black 90%,white); --head:var(--hitam); --line:color-mix(in srgb,black 60%,white); --line-cell:color-mix(in srgb,black 50%,white); --line-ctl:var(--hitam);
+  --accent:color-mix(in srgb,var(--meti-navy) 70%,black); --accent-isi:color-mix(in srgb,var(--meti-navy) 70%,black); --on-accent:var(--putih); --on-brand:var(--putih);
+  --brand:color-mix(in srgb,var(--meti-navy) 70%,black); --brand2:color-mix(in srgb,var(--meti-navy) 80%,black); --kaki-bg:var(--hitam); --fokus:var(--hitam);
+  --ok:color-mix(in srgb,var(--meti-navy) 75%,black); --warn:color-mix(in srgb,var(--meti-oranye) 55%,black); --bad:color-mix(in srgb,red 55%,black); --info:color-mix(in srgb,var(--meti-petrol) 50%,black);
+}
+@media (prefers-color-scheme:dark){html:root[data-kontras="tinggi"]:not([data-theme="light"]){
+  --paper:var(--hitam); --surface:color-mix(in srgb,white 8%,black); --card:color-mix(in srgb,white 8%,black);
+  --ink:var(--putih); --ink2:color-mix(in srgb,white 93%,black); --head:var(--putih); --line:color-mix(in srgb,white 60%,black); --line-cell:color-mix(in srgb,white 45%,black); --line-ctl:var(--putih);
+  --accent:color-mix(in srgb,var(--meti-lime) 60%,white); --accent-isi:color-mix(in srgb,var(--meti-lime) 60%,white); --on-accent:var(--hitam); --fokus:var(--putih);
+  --ok:color-mix(in srgb,var(--meti-lime) 55%,white); --warn:color-mix(in srgb,var(--meti-oranye) 40%,white); --bad:color-mix(in srgb,red 30%,white); --info:color-mix(in srgb,var(--meti-cyan) 45%,white);
+}}
+html:root[data-kontras="tinggi"][data-theme="dark"]{
+  --paper:var(--hitam); --surface:color-mix(in srgb,white 8%,black); --card:color-mix(in srgb,white 8%,black);
+  --ink:var(--putih); --ink2:color-mix(in srgb,white 93%,black); --head:var(--putih); --line:color-mix(in srgb,white 60%,black); --line-cell:color-mix(in srgb,white 45%,black); --line-ctl:var(--putih);
+  --accent:color-mix(in srgb,var(--meti-lime) 60%,white); --accent-isi:color-mix(in srgb,var(--meti-lime) 60%,white); --on-accent:var(--hitam); --fokus:var(--putih);
+  --ok:color-mix(in srgb,var(--meti-lime) 55%,white); --warn:color-mix(in srgb,var(--meti-oranye) 40%,white); --bad:color-mix(in srgb,red 30%,white); --info:color-mix(in srgb,var(--meti-cyan) 45%,white);
+}
+html[data-kontras="tinggi"] .jm-kaki :is(a,span,small,p){color:var(--on-brand)} html .jm-kaki .jm-baca button span{color:inherit}
+
+/* skala huruf: menimpa token tema.css (sekitar 1,15x dan 1,3x) */
+html:root[data-huruf="besar"]{--t-body:17px; --t-tombol:15px; --t-kecil:14.5px; --t-label:13px; --t-th:16px; --t-masukan:18px; --t-h3:19.5px; --t-h2:21px; --t-h1:27px; --t-display:34px; --t-angka:32px}
+html:root[data-huruf="sangat"]{--t-body:19.5px; --t-tombol:17px; --t-kecil:16px; --t-label:14.5px; --t-th:18px; --t-masukan:21px; --t-h3:22px; --t-h2:23.5px; --t-h1:31px; --t-display:39px; --t-angka:36px}
+@media (min-width:768px){
+  html:root[data-huruf="besar"]{--t-h2:25px; --t-h1:37px; --t-display:50px; --t-angka:46px}
+  html:root[data-huruf="sangat"]{--t-h2:28px; --t-h1:41px; --t-display:56px; --t-angka:52px}
+}
+/* baris menu kepala tidak ikut membesar (label akan terpotong); isi menu turun tetap membesar */
+html[data-huruf] header.top nav.tabs>a,html[data-huruf] header.top .jm-grup-tbl{--t-body:15px; --t-tombol:13px}
+
+.jm-baca,.jm-baca-huruf{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.jm-baca button{min-width:var(--target);min-height:var(--target);padding:0 12px;border:1px solid color-mix(in srgb,var(--on-brand) 30%,transparent);border-radius:var(--r-pil);background:none;color:var(--on-brand);font:600 var(--t-tombol)/1 var(--font);cursor:pointer}
+.jm-baca button[aria-pressed=true]{background:var(--on-brand);border-color:var(--on-brand);color:var(--kaki-bg)}
+.jm-baca button:focus-visible{outline:2px solid var(--meti-lime);outline-offset:2px}
+@media print{.jm-baca{display:none}}

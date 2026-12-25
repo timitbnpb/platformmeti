@@ -23,6 +23,7 @@
 <link rel="stylesheet" href="/model_keuangan.css">
 <link rel="stylesheet" href="/keuangan_hijau.css">
 <link rel="stylesheet" href="/harga_komponen.css">
+<link rel="stylesheet" href="/info.css">
 <link rel="stylesheet" href="/investasi.css">
 </head>
 <body data-halaman="investasi">
@@ -48,6 +49,18 @@
       <div class="jm-kh-ubin" id="ivAngka" aria-live="polite"></div>
     </section>
     <div id="ivIsi"></div>
+  </div>
+
+  <div id="pnJalur" class="iv-panel" hidden>
+    <section class="jm-kh" aria-labelledby="jlKhJ">
+      <div class="jm-kh-teks">
+        <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-linimasa"/></svg><span data-k="jl.ey">Jalur masuk</span></p>
+        <h2 id="jlKhJ" data-k="jl.judul">Jalur masuk investasi energi terbarukan</h2>
+        <p class="jm-kh-lead" data-k="jl.lead">Pilih teknologi dan asal investor, lalu baca langkah per instansi beserta rujukan pasalnya. Bukan nasihat hukum.</p>
+      </div>
+      <div class="jm-kh-ubin" id="jlUbin" aria-live="polite"></div>
+    </section>
+    <div id="jlIsi"></div>
   </div>
 
   <div id="pnModel" class="iv-panel" hidden>
@@ -95,6 +108,7 @@
       <div class="jm-kh-ubin" id="kgUbin" aria-live="polite"></div>
     </section>
     <div id="kgIsi"></div>
+    <div id="invPemberi" class="inf-isi"></div>
   </div>
 
   <div id="pnBiaya" class="iv-panel" hidden>
@@ -129,5 +143,6 @@
 <dialog class="iv-dlg" id="ivDlg" aria-labelledby="ivDlgJ"></dialog>
 <article class="iv-cetak" id="ivCetak" aria-hidden="true"></article>
 <script type="module" src="/investasi_halaman.js"></script>
+<script type="module" src="/hitung_tautan.js"></script>
 </body>
 </html>

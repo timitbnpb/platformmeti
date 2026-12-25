@@ -50,6 +50,8 @@ Berkas milikmu (glob paling spesifik menang):
 - `.gitignore`
 - `.github/workflows/uji.yml`
 - `.github/workflows/cadangan-d1.yml`
+- `.github/workflows/pantau.yml`
+- `.github/workflows/tautan.yml`
 - `.github/workflows/rilis.yml`
 - `.claude/settings.json`
 - `.claude/agents/**`

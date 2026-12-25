@@ -38,6 +38,15 @@
    "tanggal_periksa": "2026-11-08"
   },
   {
+   "id": "lakin-minerba-2025",
+   "penerbit": "Ditjen Minerba, Kementerian ESDM",
+   "judul": "Laporan Kinerja Ditjen Mineral dan Batubara Tahun 2025 (produksi 817,48 juta ton, DMO 246,88 juta ton)",
+   "url": "https://www.esdm.go.id/assets/media/content/content-laporan-kinerja-ditjen-mineral-dan-batubara-tahun-2025.pdf",
+   "tahun": 2026,
+   "tingkat_bukti": "resmi",
+   "tanggal_periksa": "2026-11-08"
+  },
+  {
    "id": "iesr-pensiun",
    "penerbit": "Kontan (kajian IESR)",
    "judul": "IESR perkirakan biaya pensiun dini PLTU hingga 2050 capai US$ 27,5 miliar",
@@ -178,8 +187,8 @@
     "sumber_id": "investortrust-prod-2025",
     "tingkat_bukti": "media",
     "catatan": {
-     "id": "Keterangan Menteri ESDM 8 Januari 2026; ekspor, DMO, dan stok dibulatkan sehingga jumlahnya tidak persis sama dengan produksi. Sumber yang sama menyebut produksi 2024 sebesar 836 juta ton.",
-     "en": "Energy Minister statement, 8 January 2026; export, DMO and stock are rounded so they do not add exactly to production. The same source gives 836 Mt for 2024."
+     "id": "Keterangan Menteri ESDM 8 Januari 2026; ekspor, DMO, dan stok dibulatkan sehingga jumlahnya tidak persis sama dengan produksi. Sumber yang sama menyebut produksi 2024 sebesar 836 juta ton. Laporan kinerja Ditjen Minerba mencatat produksi 817,48 juta ton dan DMO 246,88 juta ton.",
+     "en": "Energy Minister statement, 8 January 2026; export, DMO and stock are rounded so they do not add exactly to production. The same source gives 836 Mt for 2024. The Minerba performance report gives 817.48 Mt output and 246.88 Mt DMO."
     },
     "tanggal": "2026-11-08"
    }

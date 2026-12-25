@@ -351,13 +351,12 @@
    "lat": 0.95,
    "lng": 104.4,
    "r": 60,
-   "jumlah_pembangkit": 3,
+   "jumlah_pembangkit": 2,
    "mw_operasi": 0,
-   "mw_konstruksi": 1350,
+   "mw_konstruksi": 1050,
    "mw_rencana": 3700,
    "pembangkit_ids": [
     "L100001047944",
-    "L100001082959",
     "L100001000090"
    ],
    "mw_aktual_terukur": 0,
@@ -378,6 +377,37 @@
     "gem-solar-L100001080948"
    ],
    "peringkat": 9
+  },
+  {
+   "id": "sauh",
+   "nama": "Tanjung Sauh (KEK)",
+   "kawasan_id": "kek_tanjung-sauh",
+   "prov": "Kepulauan Riau",
+   "kode": "21",
+   "lat": 1.043,
+   "lng": 104.173,
+   "r": 8,
+   "jumlah_pembangkit": 1,
+   "mw_operasi": 0,
+   "mw_konstruksi": 300,
+   "mw_rencana": 0,
+   "pembangkit_ids": [
+    "L100001082959"
+   ],
+   "mw_aktual_terukur": 0,
+   "mwh_tahun": 0,
+   "emisi_tco2e": 0,
+   "pct_batubara": null,
+   "ebt_operasi_mw": 0,
+   "ebt_sepadan_mw": {
+    "surya": 0,
+    "bayu": 0,
+    "firm": 0,
+    "total": 0
+   },
+   "rasio_ebt_per_mw_batubara": null,
+   "proyek_konversi_ids": [],
+   "peringkat": 10
   }
  ],
  "pembangkit": [
@@ -2284,7 +2314,7 @@
    "lat": 1.0614475,
    "lng": 104.1737382,
    "akurasi": "exact",
-   "zona": "bintan",
+   "zona": "sauh",
    "karbon_id": null,
    "mwh_aktual": null,
    "emisi_tco2e": null,

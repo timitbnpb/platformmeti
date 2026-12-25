@@ -1,6 +1,7 @@
 // Kotak masuk kurasi terpadu (GET /api/admin/kotak, PUT/DELETE /api/admin/kotak/tugas) di D1 lokal nyata.
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { buatEnv, minta } from "./_bantu.mjs";
 import worker from "../src/worker.js";
 import { sha, acak } from "../src/util.js";
@@ -28,7 +29,7 @@ test("hak: tamu 401, anggota/pengurus/kurator 403 di tiga rute kotak", async () 
   }
 });
 
-const NOL = Object.fromEntries(["koreksi", "portal", "surel", "pendaftaran", "lowongan", "setoran", "halaman", "surat", "diskusi", "suara", "bayar_acara", "sertifikat", "pokja", "saran", "eventusul"].map((k) => [k, 0]));
+const NOL = Object.fromEntries(["koreksi", "portal", "surel", "gantisurel", "pendaftaran", "lowongan", "setoran", "halaman", "surat", "diskusi", "suara", "bayar_acara", "sertifikat", "pokja", "saran", "eventusul", "tulisan"].map((k) => [k, 0]));
 test("kotak: kosong, lalu butir nyata dari semua tabel antrean dengan hitungan tepat", async () => {
   const nol = await panggil("/api/admin/kotak", "GET", "admin");
   assert.equal(nol.status, 200);
@@ -76,4 +77,15 @@ test("tugas: ambil, tolak ambil alih (409), lepas oleh pemilik; jenis/butir tak 
   assert.equal((await panggil("/api/admin/kotak/tugas?jenis=koreksi&butir=k1", "DELETE", "super")).status, 200, "super boleh melepas");
   assert.equal((await panggil("/api/admin/kotak/tugas?jenis=koreksi&butir=k1", "DELETE", "admin")).status, 404, "sudah lepas");
   assert.deepEqual((await panggil("/api/admin/kotak", "GET", "admin")).tugas.map((x) => x.butir), ["org:en_1"]);
+});
+
+test("label: setiap status yang bisa dikirim kotak punya kunci kt.s.* (zh jatuh ke en)", () => {
+  const sql = readFileSync(new URL("../src/hak/kotak.js", import.meta.url), "utf8").match(/const KOTAK = \{[\s\S]*?\n\};/)[0];
+  // literal dari "status = 'x'", "status IN ('x','y')", dan "'x' AS status"
+  const status = new Set([...sql.matchAll(/status(?: = | IN \()((?:'\w+',?)+)|('\w+') AS status/g)].flatMap((m) => (m[1] || m[2]).match(/\w+/g)));
+  assert.ok(status.size >= 8 && status.has("dikirim"), [...status].join());
+  for (const b of ["id", "en"]) {
+    const kamus = JSON.parse(readFileSync(new URL(`../public/i18n/${b}.json`, import.meta.url), "utf8"));
+    assert.deepEqual([...status].filter((x) => !kamus[`kt.s.${x}`]), [], b);
+  }
 });

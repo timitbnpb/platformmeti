@@ -77,11 +77,11 @@ const terlalu = () => gagal("laju_terlampaui", 429, { "retry-after": String(JEND
 const cookieSesi = (token) => `sesi=${token}; HttpOnly; Secure; SameSite=Lax; Path=/; Max-Age=${UMUR_SESI}`;
 
 /** Dipanggil sesi.js dan google.js sesudah bukti pertama benar. null = akun tanpa TOTP (lanjut buat sesi); selain itu token tiket (hanya sekali tampil). */
-export async function mintaLangkahDua(env, akunId, lewat, ke = null) {
+// bukti = { sandi?, surel? } yang baru diverifikasi; false = berubah di tengah jalan (tolak masuk).
+export async function mintaLangkahDua(env, akunId, lewat, ke = null, bukti = {}) {
   if (!(await hak.totpAktif(env, akunId))) return null;
   const tiket = acak(32);
-  await hak.tiketBuat(env, { tiketHash: await sha(tiket), akunId, lewat, ke, umur: UMUR_TIKET });
-  return tiket;
+  return (await hak.tiketBuat(env, { tiketHash: await sha(tiket), akunId, lewat, ke, umur: UMUR_TIKET, ...bukti })) ? tiket : false;
 }
 
 // POST /api/masuk/totp {tiket, kode} atau {tiket, pemulihan}: langkah kedua. Salah = 401 seragam; laju per IP dan per akun.
@@ -111,7 +111,8 @@ async function masukTotp(req, env) {
   }
   if (!(await hak.tiketPakai(env, th))) return gagal("masuk_gagal"); // tiket sudah dipakai permintaan lain
   const token = acak(32);
-  await hak.catatSesi(env, { idHash: await sha(token), akunId: t.akun_id, peran: t.peran, sampai: Math.floor(Date.now() / 1000) + UMUR_SESI, ipHash: ip, info: infoSesi(req), lewat: t.lewat });
+  const s = await hak.catatSesi(env, { idHash: await sha(token), akunId: t.akun_id, peran: t.peran, sampai: Math.floor(Date.now() / 1000) + UMUR_SESI, ipHash: ip, info: infoSesi(req), lewat: t.lewat, surel: t.surel, sandi: t.lewat === "sandi" ? t.sandi : null });
+  if (!s.ok) return gagal("masuk_gagal");
   return json({ peran: t.peran, nama: t.nama, bahasa: t.bahasa, wajib_ganti: !!t.wajib_ganti, ke: t.ke ?? null }, 200, { "set-cookie": cookieSesi(token), ...PRIVAT });
 }
 

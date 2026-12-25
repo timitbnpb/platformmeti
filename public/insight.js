@@ -1,4 +1,5 @@
 /* /insight: temuan dan tren dihitung saat render dari /data/*.json. Kartu tanpa data disembunyikan. Grafik SVG tanpa pustaka. */
+import { mwProyek } from "/inti/mw.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { nanti, esc, hantuHtml, ikon } from "/inti/umum.js";
 import { t, ada, tanggal, namaBulan } from "/i18n.js";
@@ -16,7 +17,9 @@ const HARI = 86400000;
 
 /* ---------- pembantu data ---------- */
 const proyek = () => D.proyek?.baris ?? [];
-const MW = (p) => p.kapasitas?.find((k) => /^MWp?$/.test(k.satuan) && Number.isFinite(k.nilai))?.nilai ?? null; // ton/hari bukan MW
+const MW = mwProyek;
+/* penyebut proyek.json diberi label: kartu "proyek terlacak" memakai daftar terpadu yang lebih besar */
+const dariRinci = (n, total) => `${t("an.n_dari", { n, total })} ${t("ap.daftar_rinci")}`;
 const cod = (p) => { const a = (p.cod_target ?? []).map((c) => c.nilai).filter(Number.isFinite); return a.length ? Math.min(...a) : null; };
 const belumJalan = (p) => p.status?.[0]?.nilai !== "beroperasi";
 const prov = (p) => p.lokasi?.provinsi ?? null;
@@ -46,7 +49,7 @@ function cPipeline() {
     id: "pipeline", topik: "proyek", bobot: 90, est: true,
     judul: t("ins.pip.j", { mw: num(total), a: th[0], b: th[th.length - 1], puncak, mwp: num(per.get(puncak)) }),
     nilai: num(total), satuan: "MW",
-    penyebut: (terpasang ? t("ins.pip.vs", { persen: num((total / terpasang) * 100, 0), mw: num(terpasang) }) + " | " : "") + t("an.n_dari", { n: P.length, total: proyek().length }),
+    penyebut: (terpasang ? t("ins.pip.vs", { persen: num((total / terpasang) * 100, 0), mw: num(terpasang) }) + " | " : "") + dariRinci(P.length, proyek().length),
     chart: () => kolom(th.map((y) => ({ label: String(y), v: Math.round(per.get(y)) })), { rata: Math.round(total / th.length), teksRata: t("ins.g.rata", { v: num(total / th.length) }), label: t("ins.pip.chart") }),
     sumber: [sumberData("ins.s.proyek", "proyek"), kap ? { sumber: kap.sumber.nama, url: kap.sumber.url, tahun: kap.tahun, tanggal: kap.sumber.tanggal_periksa } : null].filter(Boolean),
     cara: t("ins.pip.cara"), penting: t("ins.pip.penting"), tgl: D.proyek.dibangun_pada,
@@ -167,7 +170,7 @@ function cBerita() {
   const [k, n] = top[0], m = lama[k] ?? 0;
   return {
     id: "berita", topik: "berita", bobot: 72, est: true,
-    judul: t("ins.ber.j", { tek: namaTek(k), n: num(n), m: num(m) }),
+    judul: t("ins.ber.j", { tek: namaTek(k), n: num(n), m: num(m), tgl: tanggal(D.berita.dibangun_pada) }),
     nilai: num(n), satuan: t("ins.berita"),
     penyebut: t("an.n_dari", { n: jumlah(Object.values(baru)), total: D.berita.baris.length }),
     chart: () => dumbbell([...top].map(([kk, nn]) => ({ label: namaTek(kk), a: lama[kk] ?? 0, b: nn, sorot: kk === k })).sort((x, y) => (y.b - y.a) - (x.b - x.a)), { kepA: t("ins.ber.sebelum"), kepB: t("ins.ber.kini"), label: t("ins.ber.chart") }),
@@ -271,7 +274,7 @@ function tPipeline() {
     id: "t-pip", topik: "proyek", est: true,
     judul: t("ins.tp.j", { tek: fTek ? namaTek(fTek) : t("rt.semua"), prov: fProv || t("rt.semua"), n: P.length }),
     nilai: num(jumlah([...per.values()])), satuan: "MW",
-    penyebut: t("an.n_dari", { n: P.length, total: proyek().length }),
+    penyebut: dariRinci(P.length, proyek().length),
     chart: () => (P.length ? kolom(semua.map((y) => ({ label: String(y), v: Math.round(per.get(y) ?? 0) })), { label: t("ins.tp.chart") }) : `<p class="jm-bantu">${esc(t("ins.kosong"))}</p>`),
     sumber: [sumberData("ins.s.proyek", "proyek")],
     cara: t("ins.tp.cara"), penting: t("ins.tp.penting"), tgl: D.proyek.dibangun_pada,

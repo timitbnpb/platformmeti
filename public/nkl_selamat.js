@@ -4,7 +4,7 @@ import { B, t, ex, esc, tx, butir, kakiSumber, tabel, kosongTab, luar, pil, cata
 function tabReg() {
   const el = document.getElementById("nkl-k-reg"); if (!el) return;
   tabel(el, { satuan: "nkl.u.reg", per: 8, urutAwal: 2, menurun: true, kolom: [
-    { label: t("nkl.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}/${r.tahun}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `${String(r.jenis).toUpperCase()} ${r.nomor}/${r.tahun}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
+    { label: t("nkl.c.peraturan"), v: (r) => `${r.jenis} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`, f: (r) => `<span class="rg3-idk"><b>${tautRegulasi(r.id, `${String(r.jenis).toUpperCase()} ${r.nomor}${r.tahun ? "/" + r.tahun : ""}`)}</b><small>${esc(r.instansi_penerbit || "")}</small></span>` },
     { label: t("nkl.c.tentang"), v: (r) => r.judul, f: (r) => `<span class="rg3-teks">${esc(r.judul)}</span>` },
     { label: t("nkl.c.tahun"), num: true, v: (r) => r.tahun, f: (r) => esc(String(r.tahun)) },
     { label: t("nkl.c.status"), v: (r) => r.status, f: (r) => pil("nkl.rst.", r.status) },

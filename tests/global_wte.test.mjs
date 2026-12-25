@@ -29,3 +29,9 @@ test('PSEL: 12 kota Perpres 35/2018 punya proyek dan kode BPS; tarif regulasi te
   assert.ok(b.baris.every((x) => x.harga_ppa === null && x.tipping_fee === null));
   assert.equal(statusTerjauh([{ nilai: 'rencana' }, { nilai: 'beroperasi' }]), 'beroperasi');
 });
+
+test('PSEL Kota Bekasi: groundbreaking 26 Agustus 2026 tercermin sebagai konstruksi', () => {
+  const x = bangunPsel().baris.find((b) => b.proyek_id === 'pj_0044');
+  assert.equal(x.status, 'konstruksi');
+  assert.ok(x.sumber.some((s) => /groundbreaking/.test(s.url)));
+});

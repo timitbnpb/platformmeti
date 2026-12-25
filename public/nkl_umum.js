@@ -1,6 +1,6 @@
 /* /nuklir: pembantu bersama semua tab. Data baru ada di nuklir.json (rujukan id + butir bersumber); data yang sudah ada
    (energi_baru, topik/nuklir, proyek_terpadu, isu, regulasi, organisasi) DIRUJUK saat runtime, tidak disalin. Berkas tak ada = null, tab tetap rapi. */
-import { t, ada, tanggal } from "/i18n.js";
+import { t, ada, tanggal, bahasaData } from "/i18n.js";
 import { D as R, ex, bukti, luar, bendera, namaNegara, negaraSel, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, logoHtml } from "/rg3_umum.js";
 import { tautOrg, tautProvinsi, tautRegulasi, tautProyek, tautProgram, siapTautan, naikkan, namaProvinsiKode } from "/inti/tautan.js";
 import { tabel, batangSvg, kolomSvg, tipHtml, legendaHtml } from "/info_hijau.js";
@@ -15,7 +15,7 @@ export async function muat() {
   return B;
 }
 export const bahasa = () => (document.documentElement.lang !== "id" ? "en" : "id");
-export const tx = (o) => (o && typeof o === "object" ? o[bahasa()] || o.id || "" : o ?? "");
+export const tx = (o) => (o && typeof o === "object" ? o[bahasaData()] || o.id || "" : o ?? "");
 export const src = (id) => (B.nk?.sumber || []).find((s) => s.id === id) || null;
 /** Lencana bukti satu butir: tingkat dari butir, penerbit + tanggal dari sumbernya. */
 export const buktiS = (id, tingkat) => { const s = src(id), k = tingkat || s?.tingkat_bukti; return bukti(k === "editorial" ? "kajian" : k, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "", cara: s?.judul || "" }); };

@@ -292,6 +292,25 @@
    "basis": "periode",
    "sumber": [
     {
+     "id": "esdm",
+     "nilai": 465.39,
+     "satuan": "GWh",
+     "tahun_data": 2024,
+     "tanggal_data": "2024-12-31",
+     "tanggal_periksa": "2026-11-08",
+     "url": "https://gatrik.esdm.go.id/gatrik/gatrik-api//storage/migrasi/download_index/files/91fa8-buku-statistik-ketenagalistrikan-2024.pdf",
+     "tingkat_bukti": "resmi",
+     "definisi": {
+      "cakupan": "produksi PLN termasuk sewa dan beli IPP",
+      "sistem": null,
+      "metode": null
+     },
+     "asal": {
+      "berkas": "kinerja_pembangkit.json",
+      "jalur": "nasional.[id=bayu].produksi_gwh"
+     }
+    },
+    {
      "id": "irena",
      "nilai": 7.7,
      "satuan": "GWh",

@@ -97,10 +97,10 @@ export const ALAT_SURYA = [
       const A = D.alat_asumsi.asumsi, d = D.dedieselisasi, tahun = d.dibangun_pada.slice(0, 4), asal = { ...HIP, tahun };
       return [
         { k: "kwh", nilai: 500, sat: "kwh_hari" }, prov(D),
-        { k: "solar", nilai: d.harga_solar.rp_per_liter, sat: "rp_liter", asal },
+        { k: "solar", nilai: A.solar.nilai, sat: "rp_liter", asal: A.solar },
         { k: "sfc", nilai: d.asumsi.sfc_l_kwh, sat: "l_kwh", asal },
         { k: "om", nilai: A.om_diesel.nilai, sat: "rp_kwh", asal: A.om_diesel },
-        { k: "ebt", nilai: Math.round((d.asumsi.biaya_sen_usd_kwh.dasar / 100) * d.asumsi.kurs), sat: "rp_kwh", asal },
+        { k: "ebt", nilai: Math.round((d.asumsi.biaya_sen_usd_kwh.dasar / 100) * A.kurs.nilai), sat: "rp_kwh", asal },
         { k: "hari", nilai: A.otonomi.nilai, sat: "hari", asal: A.otonomi },
       ];
     },

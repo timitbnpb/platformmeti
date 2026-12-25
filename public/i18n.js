@@ -145,7 +145,8 @@ export function terapkanDom(akar = document) {
 /** Dipanggil sekali per halaman sebelum render. */
 export async function mulaiBahasa(akunBahasa) {
   const b = pilihBahasa(akunBahasa);
-  await Promise.all([muat("id"), b !== "id" ? muat("en") : null, b === "zh" ? muat("zh") : null]);
+  // id.json hanya untuk bahasa Indonesia; en dan zh tidak mengunduhnya (rantai zh -> en)
+  await Promise.all([muat(b === "id" ? "id" : "en"), b === "zh" ? muat("zh") : null]);
   aktif = b;
   document.documentElement.lang = LANG_HTML[b];
   terapkanDom();

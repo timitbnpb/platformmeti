@@ -185,3 +185,25 @@ test("tiap alat memakai ikon yang ada di sprite", () => {
   const sprite = readFileSync("public/img/ikon.svg", "utf8");
   for (const x of ALAT) assert.ok(sprite.includes(`id="i-${x.ikon}"`), `${x.id}: ${x.ikon}`);
 });
+
+test("/alat dan /hitung: topik yang sama memakai angka yang sama", () => {
+  const A = baca("alat_asumsi").asumsi, H = baca("hitung_asumsi").asumsi;
+  /* [kunci /alat, kunci /hitung, faktor satuan] */
+  for (const [a, h, f = 1] of [
+    ["kurs", "kurs_rp_usd"], ["kurs_eur", "kurs_rp_eur"], ["bensin", "harga_bensin"], ["solar", "harga_solar_nonsubsidi"], ["dod", "baterai_dod"], ["eff_baterai", "baterai_efisiensi"],
+    ["eff_pulang_pergi", "baterai_efisiensi"], ["umur_baterai", "baterai_umur"], ["fk_pltm", "pltmh_faktor_kapasitas", 100], ["eff_air", "pltmh_efisiensi", 100], ["eff_pltu", "pltu_efisiensi", 100],
+    ["genset_eff", "genset_biogas_efisiensi", 100], ["pome_eff", "pltbg_efisiensi", 100], ["wacc", "diskonto"], ["umur_plts", "plts_umur"], ["tumbuh_listrik", "beban_tumbuh"],
+    ["spklu_jual", "spklu_tarif"], ["spklu_beli", "tarif_l"], ["ev_kml", "bensin_mobil_konsumsi"], ["ev_kwh100", "ev_mobil_konsumsi", 100], ["ev_rugi", "ev_rugi_isi"],
+    ["harga_rec", "rec_harga"], ["porsi_utang", "porsi_pinjaman"], ["tenor_utang", "tenor_pinjaman"],
+  ]) assert.ok(Math.abs(A[a].nilai - H[h].nilai * f) < 1e-6, `${a}=${A[a].nilai}, /hitung ${h}=${H[h].nilai * f}`);
+});
+
+test("/alat dan /hitung saling tertaut: padanan topik hanya menyebut alat yang ada", async () => {
+  const { PADANAN, terpandu } = await import("../public/alat/padanan.js");
+  for (const [h, a] of Object.entries(PADANAN)) {
+    assert.ok(readFileSync(`public/hitung/alat/${h}.js`, "utf8"), h);
+    for (const id of a) assert.ok(ALAT.some((x) => x.id === id), id);
+  }
+  assert.equal(terpandu("B01"), "plts-rumah");
+  assert.equal(terpandu("B08"), undefined);
+});

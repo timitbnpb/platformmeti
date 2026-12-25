@@ -13,10 +13,12 @@ import { muatMapLibre } from "/inti/maplibre.js";
 import { hitungDiesel } from "/inti/diesel_rumus.js";
 import { rapikanPeta, pasangBatas } from "/inti/peta_indonesia.js";
 import { geserPanel } from "/inti/panel_geser.js";
+import { dumbbell, sebar, barisMandiri, titikDesa } from "/grafik.js";
 import { muatTeks, tt, L, num, tgl, persen, tautan, url, seksi, catatan, narasi, sumber, butuhDaftar, tabel, petaHtml, pasangPeta, lambang, labelPil, saatBahasa } from "/info_kerangka.js";
 
 const $ = (id) => document.getElementById(id);
-let d = null, K = null;
+let d = null, K = null, E = null;
+if (!document.querySelector('link[href="/grafik.css"]')) document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/grafik.css">');
 const nama = (k) => d.provinsi.find((p) => p.kode === k)?.nama ?? k;
 const namaL = (p) => `<span class="inf-nama">${lambang(p.kode)}${esc(p.nama)}</span>`;
 const SUM = {
@@ -44,7 +46,7 @@ async function bagPeta() {
   const mp = await petaHtml(peta, { nama, lebar: Math.min(760, ($("isi").clientWidth || 640) - 8) });
   $("s-peta").innerHTML = seksi({
     id: "peta", ik: "peta", topik: tt("peta.topik"), judul: tt("peta.judul", { top: top.nama, v: num(top.persen_non_pln, 1), n: num(d.nasional.non_pln) }), sub: tt("peta.sub"), csv: true,
-    isi: `${narasi(tt("peta.narasi"))}<div class="inf-grid"><div>${mp}</div><div><h3 class="jm-bantu">${esc(tt("peta.bar"))}</h3>${bar}</div></div><div id="t-peta"></div>${catatan(tt("peta.hipotesis"))}${butuhDaftar(d.butuh_unduhan, ["podes"])}${sumber([SUM.esdm(), SUM.idm()])}`,
+    isi: `${narasi(tt("peta.narasi"))}<div class="inf-grid"><div>${mp}</div><div><h3 class="jm-bantu">${esc(tt("peta.bar"))}</h3>${bar}</div></div>${sebarDesaHtml()}<div id="t-peta"></div>${catatan(tt("peta.hipotesis"))}${butuhDaftar(d.butuh_unduhan, ["podes"])}${sumber([SUM.esdm(), SUM.idm()])}`,
   });
   pasangBar($("s-peta"));
   tabel($("t-peta"), { baris: d.provinsi, per: 10, urut: { k: "peringkat", arah: 1 }, label: tt("peta.topik"), kolom: [
@@ -56,6 +58,14 @@ async function bagPeta() {
     { k: "ptert", label: tt("tabel.persen_tert"), num: true, v: (p) => p.persen_tertinggal, f: (p) => persen(p.persen_tertinggal, 1) },
     { k: "skor", label: tt("tabel.kerentanan"), num: true, v: (p) => p.kerentanan, f: (p) => (p.kerentanan == null ? "-" : num(p.kerentanan, 2)) },
   ] });
+}
+
+/* sebar desa non-PLN lawan tertinggal per provinsi (di atas tabel) */
+function sebarDesaHtml() {
+  const { titik, kosong, medX, medY } = titikDesa(d.provinsi), top = titik.toSorted((a, z) => z.x - a.x)[0];
+  if (!top) return "";
+  const judul = tt("sebar.judul", { top: top.label, v: num(top.x, 1), mx: num(medX, 1), my: num(medY, 1) });
+  return `<h3 class="jm-bantu">${esc(judul)}</h3>` + sebar(titik.map((p) => ({ ...p, tip: `${p.label}: ${tt("sebar.tip", { x: num(p.x, 1), y: num(p.y, 1) })}` })), { kepX: tt("sebar.x"), kepY: tt("sebar.y"), label: judul }) + catatan(tt("sebar.catatan", { n: num(titik.length), m: num(d.provinsi.length), kosong: kosong.join(", ") || "-" }));
 }
 
 function bagHidro() {
@@ -80,9 +90,28 @@ function bagMandiri() {
   const bar = batangHtml(["mandiri", "maju", "berkembang", "tertinggal", "sangat_tertinggal"].map((k) => ({ id: k, label: tt("idm." + k), bagian: [{ nilai: n[k], kelas: k === "tertinggal" || k === "sangat_tertinggal" ? "jm-an-c2" : "jm-an-c1" }], teks: `${num(n[k])} (${persen((n[k] / tot) * 100, 1)})` })), { label: tt("mandiri.bar") });
   $("s-mandiri").innerHTML = seksi({
     id: "mandiri", ik: "kajian", topik: tt("mandiri.topik"), judul: tt("mandiri.judul", { n: num(n.mandiri), tot: num(tot) }), sub: tt("mandiri.sub"),
-    isi: `${narasi(tt("mandiri.narasi"))}<h3 class="jm-bantu">${esc(tt("mandiri.bar"))}</h3>${bar}${butuhDaftar(d.butuh_unduhan, ["desa_mandiri", "sekolah_puskesmas"])}${sumber([SUM.idm()])}`,
+    isi: `${narasi(tt("mandiri.narasi"))}<h3 class="jm-bantu">${esc(tt("mandiri.bar"))}</h3>${bar}<div id="de-db"></div>${butuhDaftar(d.butuh_unduhan, ["desa_mandiri", "sekolah_puskesmas"])}${sumber([SUM.idm()])}`,
   });
   pasangBar($("s-mandiri"));
+  if (E) return dumbbellDesa();
+  const io = new IntersectionObserver((es) => {
+    if (!es.some((x) => x.isIntersecting)) return;
+    io.disconnect();
+    muatData("desa_energi.json").then((x) => { E = x; dumbbellDesa(); }).catch((e) => console.error(e));
+  }, { rootMargin: "600px 0px" });
+  io.observe($("de-db"));
+}
+
+/* dumbbell desa maju + mandiri 2023 ke 2024 per provinsi; data dimuat saat bagian mendekati layar */
+function dumbbellDesa() {
+  const el = $("de-db"), { rows, kosong } = barisMandiri(E.baris);
+  if (!el || !rows.length) return;
+  const banding = rows.filter((r) => !r.beda), beda = rows.filter((r) => r.beda), naik = banding.filter((r) => r.b > r.a).length, top = banding[0];
+  if (!top) return;
+  const judul = tt("db.judul", { n: num(naik), m: num(banding.length), top: top.label, a: num(top.a, 1), b: num(top.b, 1) });
+  const data = rows.map((r) => { const tip = (th, v) => `${r.label}: ${tt("db.tip", { th, v: num(v, 1), d: (r.b >= r.a ? "+" : "") + num(r.b - r.a, 1) })}` + (r.beda ? `. ${tt("db.basis", { a: num(r.na), b: num(r.nb) })}` : ""); return { label: (r.beda ? "* " : "") + r.label, a: r.a, b: r.b, tekA: num(r.a, 0) + "%", tekB: num(r.b, 0) + "%", tipA: tip(2023, r.a), tipB: tip(2024, r.b) }; });
+  el.innerHTML = `<h3 class="jm-bantu">${esc(judul)}</h3>` + dumbbell(data, { kepA: "2023", kepB: "2024", label: judul }) + catatan(tt("db.catatan", { n: num(rows.length), m: num(E.baris.length), kosong: kosong.join(", ") || "-", k: num(beda.length), beda: beda.map((r) => `${r.label} (${num(r.na)} ${tt("db.ke")} ${num(r.nb)})`).join(", ") || "-", tanggal: tgl(rows.map((r) => r.tanggal).sort().at(-1)) }))
+    + sumber(["2023", "2024"].map((th) => ({ sumber: `Indeks Desa Membangun ${th} (Kemendes PDTT)`, url: E.sumber[th].url, tahun: +th, tanggal: E.tanggal_ambil })));
 }
 
 function bagKoperasi() {

@@ -162,7 +162,7 @@ a.jm-bento:hover{border-color:var(--accent)}
 .jm-hero2 .jm-hero-cari{max-width:none}
 .jm-cari2{display:flex;min-height:60px}
 .jm-cari2 .jm-isian{flex:1;min-width:0;min-height:60px;border:2px solid var(--ink);border-right:0;border-radius:0;background:var(--card);font-size:var(--t-h3);padding:0 16px}
-.jm-cari2-tbl{flex:none;min-width:96px;border:2px solid var(--brand2);border-radius:0;background:var(--brand2);color:var(--on-brand);font:700 var(--t-tombol)/1 var(--font);letter-spacing:normal;text-transform:none;cursor:pointer}
+.jm-cari2-tbl{flex:none;min-width:96px;border:2px solid var(--brand2);border-radius:0;background:var(--brand);color:var(--on-brand);font:700 var(--t-tombol)/1 var(--font);letter-spacing:normal;text-transform:none;cursor:pointer}
 .jm-cari2-tbl:hover{filter:brightness(1.1)}
 .jm-hitung-hero{font-size:var(--t-body)}
 .jm-hitung-hero b{font:700 var(--t-body)/1 var(--display)}

@@ -25,6 +25,10 @@ export function bangun({ seed, tender, regulasi, proyek, program, tanggal }) {
       peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: [], program_id: [], regulasi_id: [], sumber_id: SUM[r.sumber_id] || r.sumber_id, tingkat_bukti: r.tingkat_bukti, catatan: "Berasal dari data lelang WKP/PSPE 2025.",
     };
   });
+  for (const p of dariTender) {
+    const h = seed.HASIL_TENDER?.[p.id];
+    if (h) Object.assign(p, h, { riwayat: [...p.riwayat, h.riwayat], sumber_id: h.riwayat.sumber_id, tingkat_bukti: "media" });
+  }
   const putaran = [...seed.PUTARAN, ...dariTender].map((p) => ({ ...structuredClone(p), tanggal: (p.riwayat.filter((x) => !x.tentatif).at(-1) || p.riwayat.at(-1)).tanggal }));
   const peristiwa = seed.PERISTIWA.map((e) => {
     const r = e.regulasi_id && reg.get(e.regulasi_id);

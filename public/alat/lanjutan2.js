@@ -107,14 +107,14 @@ export const ALAT_LANJUTAN2 = [
     sumber: () => [GSA],
   },
   {
-    id: "C12", ikon: "lelang", untuk: "warga", data: ["plts_atap_hitung", "biaya_bangun"], rumus: 3,
+    id: "C12", ikon: "lelang", untuk: "warga", data: ["plts_atap_hitung", "biaya_bangun", "alat_asumsi"], rumus: 3,
     medan: (D, v) => {
       const kelas = v.kelas ?? "rumah", asal = { hipotesis: true, tahun: D.biaya_bangun.dibangun_pada.slice(0, 4) }, K = kisaran(D, kelas);
       return [
         { k: "kelas", nilai: "rumah", opsi: ["rumah", "industri"].map((x) => ({ v: x, k: "kelas_" + x })) }, prov(D),
         ...VENDOR.flatMap((x, i) => [{ k: "harga_" + x, nilai: [75e6, 60e6, 96e6][i], sat: "rp" }, { k: "kwp_" + x, nilai: [5, 5, 6][i], sat: "kwp" }]),
         { k: "bawah", nilai: K.rendah * 1e6, sat: "rp_kwp", ikut: "kelas", asal }, { k: "atas", nilai: K.tinggi * 1e6, sat: "rp_kwp", ikut: "kelas", asal },
-        atap(D, "umur", "umum", "umur_tahun", "tahun", { min: 1, maks: 100 }), atap(D, "susut", "umum", "degradasi_persen_per_tahun", "persen_tahun", { maks: 100 }),
+        dari(D.alat_asumsi.asumsi, "umur", "umur_plts", "tahun", { min: 1, maks: 100 }), atap(D, "susut", "umum", "degradasi_persen_per_tahun", "persen_tahun", { maks: 100 }),
         atap(D, "om", "rumah", "om_persen_per_tahun", "persen_tahun", { lb: "om_persen", maks: 100 }),
       ];
     },

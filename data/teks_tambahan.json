@@ -1,0 +1,246 @@
+{
+ "kebijakan": {
+  "pn.topik": [
+   "Pantau resmi",
+   "Official watch"
+  ],
+  "pn.judul": [
+   "Aturan dan proses pemerintah dari {n} kelompok data dalam satu umpan",
+   "Government rules and processes from {n} data groups in one feed"
+  ],
+  "pn.sub": [
+   "Terbaru dulu. Hanya baris bersumber situs pemerintah (domain go.id); siaran METI dan berita media tidak masuk.",
+   "Newest first. Only rows sourced from government sites (go.id domain); METI releases and media news are excluded."
+  ],
+  "pn.tab": [
+   "Sumber umpan",
+   "Feed source"
+  ],
+  "pn.cari": [
+   "Cari judul atau lembaga",
+   "Search title or institution"
+  ],
+  "pn.tek": [
+   "Teknologi",
+   "Technology"
+  ],
+  "pn.semua_tek": [
+   "Semua teknologi",
+   "All technologies"
+  ],
+  "pn.sumber": [
+   "Sumber resmi",
+   "Official source"
+  ],
+  "pn.periksa": [
+   "Diperiksa {tanggal}. {n} baris bersumber pemerintah.",
+   "Checked {tanggal}. {n} government-sourced rows."
+  ],
+  "pn.keluar": [
+   "{n} baris bersumber lain tidak dimasukkan.",
+   "{n} rows from other sources are excluded."
+  ],
+  "pn.kosong": [
+   "Tidak ada baris yang cocok dengan saringan ini.",
+   "No rows match these filters."
+  ],
+  "pn.kosong_set": [
+   "Belum ada baris bersumber situs pemerintah pada kelompok data ini.",
+   "No rows from government sites in this data group yet."
+  ],
+  "pn.tanpa": [
+   "Belum ada sumber go.id untuk kelompok {daftar}, sehingga tabnya tidak ditampilkan.",
+   "No go.id source yet for these groups: {daftar}. Their tabs are not shown."
+  ],
+  "pn.set.regulasi": [
+   "Regulasi",
+   "Regulations"
+  ],
+  "pn.set.amdal": [
+   "AMDAL",
+   "Environmental review"
+  ],
+  "pn.set.tender": [
+   "Tender",
+   "Tenders"
+  ],
+  "pn.set.lelang": [
+   "Lelang",
+   "Auctions"
+  ],
+  "pn.set.dpr": [
+   "DPR",
+   "Parliament"
+  ],
+  "pn.set.esdm": [
+   "Kementerian ESDM",
+   "Energy Ministry"
+  ],
+  "pn.rumah.regulasi": [
+   "Buka basis regulasi",
+   "Open the regulation base"
+  ],
+  "pn.rumah.amdal": [
+   "Buka izin dan kontrak",
+   "Open permits and contracts"
+  ],
+  "pn.rumah.tender": [
+   "Buka tender di Proyek",
+   "Open tenders in Projects"
+  ],
+  "pn.rumah.lelang": [
+   "Buka pelacak lelang",
+   "Open the auction tracker"
+  ],
+  "pn.rumah.dpr": [
+   "Buka DPR energi",
+   "Open parliament and energy"
+  ],
+  "mx.topik": [
+   "Matriks program x teknologi",
+   "Programme x technology matrix"
+  ],
+  "mx.judul": [
+   "{n} dari {p} program tertaut ke teknologi lewat {k} aturan",
+   "{n} of {p} programmes link to a technology through {k} rules"
+  ],
+  "mx.sub": [
+   "Sel berisi aturan dasar program yang ditandai bertopik teknologi itu; pilih nama aturan untuk membukanya.",
+   "A cell lists the programme's legal basis tagged with that technology; select a rule name to open it."
+  ],
+  "mx.cara": [
+   "Cara menghitung (EST): aturan dasar tiap program dicocokkan dengan basis regulasi lewat alamat sumbernya, lalu topik teknologi aturan itu menentukan kolom. Aturan yang belum ada di basis regulasi atau tidak bertopik teknologi tidak muncul; tanda - berarti belum ada penandaan, bukan berarti tidak diatur.",
+   "How it is computed (EST): each programme's legal basis is matched to the regulation base by source address, and the technology topic of that rule sets the column. Rules not in the base or without a technology topic do not appear; - means not tagged, not unregulated."
+  ],
+  "tek.surya": [
+   "Surya",
+   "Solar"
+  ],
+  "tek.bayu": [
+   "Bayu",
+   "Wind"
+  ],
+  "tek.hidro": [
+   "Hidro",
+   "Hydro"
+  ],
+  "tek.panas-bumi": [
+   "Panas bumi",
+   "Geothermal"
+  ],
+  "tek.bioenergi": [
+   "Bioenergi",
+   "Bioenergy"
+  ],
+  "tek.penyimpanan": [
+   "Penyimpanan",
+   "Storage"
+  ],
+  "tek.hidrogen": [
+   "Hidrogen",
+   "Hydrogen"
+  ],
+  "tek.nuklir": [
+   "Nuklir",
+   "Nuclear"
+  ],
+  "pn.bln.judul": [
+   "{n} butir dalam {m} bulan terakhir data, terbanyak {bulan} dengan {v}",
+   "{n} items in the last {m} months of data, most in {bulan} with {v}"
+  ],
+  "pn.bln.tip": [
+   "{bulan}: {n} butir",
+   "{bulan}: {n} items"
+  ],
+  "pn.bln.catatan": [
+   "Grafik memuat {n} dari {m} butir pada tab {set} sesuai saringan, per bulan tanggal terbit. Tanpa tanggal bulanan: {t}. Sumber: tautan resmi tiap butir.",
+   "The chart covers {n} of {m} filtered items on the {set} tab, by publication month. Without a monthly date: {t}. Source: the official link on each item."
+  ],
+  "pn.tw.label": [
+   "T{q} {th}",
+   "Q{q} {th}"
+  ],
+  "pn.tw.judul": [
+   "{n} pengumuman AMDAL dan UKL-UPL sejak 2022, terbanyak {tw} dengan {v}",
+   "{n} AMDAL and UKL-UPL announcements since 2022, most in {tw} with {v}"
+  ],
+  "pn.tw.tip": [
+   "{tw}: {n} pengumuman",
+   "{tw}: {n} announcements"
+  ],
+  "pn.tw.berjalan": [
+   "Triwulan berjalan, data sampai {tanggal}",
+   "Current quarter, data up to {tanggal}"
+  ],
+  "pn.tw.catatan": [
+   "{n} dari {m} pengumuman tersaring, menurut tanggal mulai. Tanda * = triwulan berjalan (data sampai {tanggal}). Hanya pengumuman AMDALNET yang judulnya menyebut pembangkit energi terbarukan.",
+   "{n} of {m} filtered announcements, by start date. * marks the current quarter (data up to {tanggal}). Only AMDALNET announcements whose title names a renewable power plant."
+  ],
+  "mitigasi.topik": [
+   "Mitigasi ketenagalistrikan",
+   "Power sector mitigation"
+  ],
+  "mitigasi.judul": [
+   "Penurunan emisi ketenagalistrikan naik dari {a} ke {b} juta ton CO2 ({th1} sampai {th2})",
+   "Power sector emission reductions rose from {a} to {b} million tonnes CO2 ({th1} to {th2})"
+  ],
+  "mitigasi.sub": [
+   "Capaian aksi mitigasi per tahun, juta ton CO2. Ini penurunan emisi, bukan jumlah emisi.",
+   "Reductions achieved by mitigation actions per year, million tonnes CO2. These are reductions, not total emissions."
+  ],
+  "mitigasi.tip": [
+   "{th}: {v} juta ton CO2",
+   "{th}: {v} million tonnes CO2"
+  ],
+  "mitigasi.catatan": [
+   "Menurut catatan sumber, capaian tahun n berasal dari perhitungan tahun n-1.",
+   "According to the source, the figure for year n comes from the calculation for year n-1."
+  ],
+  "mitigasi.satuan": [
+   "Penurunan emisi (juta ton CO2)",
+   "Emission reduction (million tonnes CO2)"
+  ]
+ },
+ "desa": {
+  "sebar.judul": [
+   "Desa non-PLN tertinggi di {top}: {v}%. Median provinsi: non-PLN {mx}%, tertinggal {my}%",
+   "Highest share of non-PLN villages in {top}: {v}%. Province median: non-PLN {mx}%, lagging {my}%"
+  ],
+  "sebar.x": [
+   "Desa non-PLN (%)",
+   "Non-PLN villages (%)"
+  ],
+  "sebar.y": [
+   "Desa tertinggal dan sangat tertinggal (%)",
+   "Lagging and very lagging villages (%)"
+  ],
+  "sebar.tip": [
+   "non-PLN {x}%, tertinggal {y}%",
+   "non-PLN {x}%, lagging {y}%"
+  ],
+  "sebar.catatan": [
+   "Tiap titik satu provinsi: {n} dari {m}. Tanpa data: {kosong}. Garis putus-putus adalah median; enam titik terjauh dari median diberi nama. Sumbu datar: ESDM 2024; sumbu tegak: IDM 2024.",
+   "One dot per province: {n} of {m}. No data: {kosong}. Dashed lines are medians; the six dots furthest from the median are named. Horizontal axis: ESDM 2024; vertical axis: IDM 2024."
+  ],
+  "db.judul": [
+   "Porsi desa maju dan mandiri naik di {n} dari {m} provinsi yang basis desanya sebanding; kenaikan terbesar di {top}, {a}% menjadi {b}%",
+   "The share of advanced and self-reliant villages rose in {n} of {m} provinces with a comparable village base; largest rise in {top}, {a}% to {b}%"
+  ],
+  "db.tip": [
+   "{th} {v}% (perubahan {d} poin)",
+   "{th} {v}% (change {d} points)"
+  ],
+  "db.basis": [
+   "Basis berbeda: {a} desa pada 2023, {b} pada 2024",
+   "Different base: {a} villages in 2023, {b} in 2024"
+  ],
+  "db.ke": [
+   "ke",
+   "to"
+  ],
+  "db.catatan": [
+   "EST: hitungan platform, desa maju ditambah mandiri dibagi jumlah desa berstatus IDM pada tahun yang sama. Urut menurut selisih. {k} provinsi bertanda * diletakkan di bawah dan tidak dihitung di judul karena jumlah desa berstatusnya berubah lebih dari 5% (antara lain pemekaran atau cakupan berbeda), sehingga selisihnya tidak boleh dibaca sebagai perubahan nyata: {beda}. Digambar {n} dari {m} provinsi; tanpa data 2023: {kosong}. Diperiksa {tanggal}.",
+   "EST: platform calculation, advanced plus self-reliant villages divided by villages with an IDM status in the same year. Sorted by change. {k} provinces marked * are placed at the bottom and left out of the title because their count of villages with a status changed by more than 5% (including new provinces or different coverage), so the difference should not be read as real change: {beda}. {n} of {m} provinces drawn; no 2023 data: {kosong}. Checked {tanggal}."
+  ]
+ }
+}

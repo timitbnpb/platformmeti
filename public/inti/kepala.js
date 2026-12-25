@@ -16,17 +16,19 @@ import { sosmedHtml } from "/inti/sosmed.js";
 import { teksLencana } from "/inti/pesan_umum.js";
 import { akunMenuHtml, pasangAkunMenu } from "/inti/akun_menu.js";
 import { jumlahBaru } from "/inti/baru_hitung.js";
+import { bacaHtml, pasangBaca } from "/inti/baca.js";
 import "/inti/mata_sandi.js";
 import "/inti/galat_gambar.js";
 import "/inti/sejajar.js";
 import "/inti/istilah.js";
 import "/inti/pantau.js";
+import { JALUR_ANALISIS } from "/inti/analisis_jalur.js";
 
 export const PITA_DRAF = false; // pemilik 7 Nov 2026: pita draf tidak ditampilkan
 const STAF = ["pengurus", "kurator", "admin", "super"];
 
 const PILIHAN_BAHASA = [["id", "Bahasa Indonesia"], ["zh", "中文"], ["en", "English"]]; // urutan persis: Indonesia, Mandarin, Inggris
-const benderaImg = (b) => `<img src="/img/bendera/${b === "zh" ? "cn" : b === "en" ? "gb" : "id"}.svg" alt="" width="24" height="24">`;
+const benderaImg = (b) => `<img src="/img/bendera/${b === "zh" ? "cn" : b === "en" ? "gb" : "id"}.svg" alt="" width="24" height="24" loading="lazy">`;
 
 const boleh = (hak, s) => hak === null || (hak === "masuk" && s.masuk) || (hak === "staf" && s.masuk && STAF.includes(s.peran)) || (hak === "admin" && s.masuk && ["admin", "super"].includes(s.peran));
 
@@ -76,11 +78,12 @@ function gambarKepala(el, saya) {
     <a class="jm-merek" href="/" aria-label="${t("jm.merek")}"><img src="/img/logo-meti-tanda-96.webp" width="42" height="40" alt=""><span data-i18n="jm.merek">${t("jm.merek")}</span></a>
     <nav class="tabs" id="menu" data-i18n-attr="aria-label:jm.menu" aria-label="${t("jm.menu")}">${tab}</nav>
     <div class="jm-sisi">
-      <button type="button" class="iconbtn jm-bulat jm-cari-kotak" id="cari" aria-haspopup="dialog" data-i18n-attr="aria-label:cari.tombol;title:cari.tombol" aria-label="${t("cari.tombol")}" title="${t("cari.tombol")}">${ikon("cari", 20)}<span class="jm-cari-kotak-t" data-i18n="cari.kotak">${t("cari.kotak")}</span><span class="jm-cari-kotak-k" aria-hidden="true"><kbd>${/mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent || "") ? "⌘" : "Ctrl"}</kbd><kbd>K</kbd></span></button>
+      <button type="button" class="iconbtn jm-bulat jm-cari-kotak" id="kepalaCari" aria-haspopup="dialog" data-i18n-attr="aria-label:cari.tombol;title:cari.tombol" aria-label="${t("cari.tombol")}" title="${t("cari.tombol")}">${ikon("cari", 20)}<span class="jm-cari-kotak-t" data-i18n="cari.kotak">${t("cari.kotak")}</span><span class="jm-cari-kotak-k" aria-hidden="true"><kbd>${/mac|iphone|ipad/i.test(navigator.platform || navigator.userAgent || "") ? "⌘" : "Ctrl"}</kbd><kbd>K</kbd></span></button>
       <div class="jm-bhs"><button type="button" class="iconbtn jm-bulat jm-bahasa" id="bahasa" aria-haspopup="true" aria-expanded="false" aria-controls="bahasaMenu" data-i18n-attr="aria-label:jm.ganti_bahasa;title:jm.ganti_bahasa" aria-label="${t("jm.ganti_bahasa")}" title="${t("jm.ganti_bahasa")}">${benderaImg(b)}</button>
       <div class="jm-bhs-menu" id="bahasaMenu" role="group" hidden>${PILIHAN_BAHASA.map(([k, n]) => `<button type="button" data-b="${k}" aria-pressed="${b === k}">${benderaImg(k)}<span>${n}</span></button>`).join("")}</div></div>
       <button type="button" class="iconbtn jm-bulat" id="tema" data-i18n-attr="aria-label:jm.tema;title:jm.tema" aria-label="${t("jm.tema")}" title="${t("jm.tema")}">${ikon("tema", 20)}</button>
       ${saya.masuk ? `<a class="iconbtn jm-bulat jm-baru-tbl" id="baruTbl" href="/baru" hidden>${ikon("bintang", 20)}<span class="jm-am-lencana" id="baruN"></span></a>` : ""}
+      ${saya.masuk ? `<button type="button" class="iconbtn jm-bulat jm-baru-tbl" id="lonceng" aria-haspopup="dialog" aria-expanded="false" data-i18n-attr="aria-label:lc.judul;title:lc.judul" aria-label="${t("lc.judul")}" title="${t("lc.judul")}">${ikon("lonceng", 20)}<span class="jm-am-lencana" id="lcN" hidden></span></button>` : ""}
       ${akun}
     </div>`;
 }
@@ -154,6 +157,7 @@ function kakiHtml() {
     <nav class="jm-kaki-kol jm-kaki-hub" aria-labelledby="jm-kaki-hubungi"><h2 id="jm-kaki-hubungi" data-i18n="jm.kaki.hubungi">${t("jm.kaki.hubungi")}</h2><ul>${kontak}<li class="jm-kaki-lgli"><a class="jm-tbl jm-kaki-lg" href="/langganan">${SVG(IK.surel, 16)}<span data-i18n="jm.kaki.langganan">${t("jm.kaki.langganan")}</span></a><div class="jm-kaki-sos">${sosmedHtml()}</div></li></ul></nav>
   </div>
   <div class="jm-kaki-bawah jm-wadah"><p>&copy; 2026 METI</p><a href="/kredit-foto" data-i18n="jm.kaki.kredit_foto">${t("jm.kaki.kredit_foto")}</a><a href="${MI}/policy/membership" target="_blank" rel="noopener noreferrer" data-i18n="jm.kaki.kebijakan">${t("jm.kaki.kebijakan")}</a>
+    ${bacaHtml(t, document.documentElement)}
     <button type="button" class="jm-kaki-atas" id="kakiAtas" aria-label="${t("jm.kaki.atas")}" title="${t("jm.kaki.atas")}" data-i18n-attr="aria-label:jm.kaki.atas;title:jm.kaki.atas">${SVG(IK.atas, 16)}</button></div>`;
 }
 /* angka kaki: hanya yang bersumber; ringkas.json (lapis sesuai peran) bila sudah masuk; title = sumber dan tanggal bangun */
@@ -188,6 +192,12 @@ function titikBaru(kepala) {
   if (location.pathname !== "/baru") jumlahBaru().then(tanda).catch(() => {});
 }
 
+/* panel dan angka lonceng dimuat sesudah halaman siap: muat pertama hanya menanggung tombolnya */
+function lonceng(kepala, saya) {
+  const muat = () => nanti(() => import("/inti/lonceng.js").then((m) => m.pasangLonceng(kepala, saya)).catch(() => {}));
+  if (document.readyState === "complete") muat(); else addEventListener("load", muat, { once: true });
+}
+
 /* lencana pesan belum dibaca di ikon Admin (navbar); diperbarui oleh tab Pesan lewat peristiwa "pesan-belum" */
 function lencanaAdmin(kepala, saya) {
   const a = kepala?.querySelector('a[href="/admin"]');
@@ -208,6 +218,22 @@ if (typeof window !== "undefined" && !window.__jmPageshow) {
     }).catch(() => {});
   });
 }
+/* Tautan seksi (#id): isi di atasnya dan seksinya sendiri dimuat belakangan, jadi gulir diulang tiap halaman berubah, juga bila elemennya sudah ada.
+   Berhenti begitu pengguna bertindak atau lewat batas. */
+export function gulirKeHash({ doc = document, win = window, hash = win.location.hash, batas = 8000 } = {}) {
+  let id = "";
+  try { id = decodeURIComponent(hash.slice(1)); } catch { return null; }
+  if (!id || !win.MutationObserver) return null;
+  const AKSI = ["wheel", "touchstart", "keydown", "pointerdown", "mousedown"]; // mousedown: menyeret bilah gulir
+  let jeda;
+  const henti = () => { amati.disconnect(); win.clearTimeout(jeda); for (const a of AKSI) win.removeEventListener(a, henti); };
+  const amati = new win.MutationObserver(() => doc.getElementById(id)?.scrollIntoView());
+  amati.observe(doc.documentElement, { childList: true, subtree: true });
+  for (const a of AKSI) win.addEventListener(a, henti, { passive: true });
+  jeda = win.setTimeout(henti, batas);
+  return henti;
+}
+
 /* Ponsel: halaman yang ternyata lebih dari sepuluh layar diringkas sendiri (ringkas_ponsel.js), selama pembaca masih di atas.
    Halaman yang memanggil ringkasPonsel dengan pilihannya sendiri tidak terpengaruh. */
 function ringkasOtomatis() {
@@ -251,6 +277,7 @@ function jagaKerangka() {
   setTimeout(ganti, 20000);
 }
 export async function mulaiHalaman() {
+  gulirKeHash();
   jagaKerangka();
   /* akun dan kamus diminta bersamaan; kamus kedua hanya bila bahasa akun berbeda dan belum ada pilihan di perangkat */
   const [saya] = await Promise.all([ambilSaya(), mulaiBahasa()]);
@@ -265,7 +292,7 @@ export async function mulaiHalaman() {
     kepala?.remove(); document.getElementById("kaki")?.remove(); document.getElementById("pita")?.remove(); document.getElementById("subnav")?.remove();
     return saya;
   }
-  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); saya.masuk ? pasangCari(kepala) : kepala.querySelector("#cari")?.remove(); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); } }
+  if (kepala) { gambarKepala(kepala, saya); pasangPenangan(kepala, saya); saya.masuk ? pasangCari(kepala, saya) : kepala.querySelector("#kepalaCari")?.remove(); if (saya.masuk) { pasangAkunMenu(kepala, saya); titikBaru(kepala); lonceng(kepala, saya); } }
   pasangBukti();
   if (kepala && !document.getElementById("subnav")) {
     kepala.insertAdjacentHTML("afterend", subnavHtml(location.pathname) + (saya.masuk ? remahHtml(location.pathname + (new URLSearchParams(location.search).has("kab") ? "/kab" : "")) : ""));
@@ -281,13 +308,14 @@ export async function mulaiHalaman() {
     pita.innerHTML = `${ikon("info", 18)}<span data-i18n="jm.pita">${t("jm.pita")}</span>`;
   }
   const kaki = document.getElementById("kaki");
-  if (kaki) { kaki.innerHTML = kakiHtml(); kakiIsi(kaki, saya); }
+  if (kaki) { kaki.innerHTML = kakiHtml(); pasangBaca(kaki, nanti); kakiIsi(kaki, saya); }
   pasangRel();
   pasangGerak();
   if (saya.masuk) { import("/pesan.js").then((m) => m.pasangPesan()).catch(() => {}); lencanaAdmin(kepala, saya); mulaiPwa(); import("/inti/pengumuman.js").then((m) => m.pasangPengumuman()).catch(() => {}); } // /pesan.js terkunci bagi tamu: impor dinamis hanya sesudah masuk
   pasangPilih();
   if (saya.masuk) { catatHalaman(); pantauSesi(); }
-  if (saya.masuk) import("/inti/analisis_halaman.js").then((m) => m.pasangAnalisisHalaman(location.pathname.replace(/\/$/, ""))).catch(() => {});
+  const jalurIni = location.pathname.replace(/\/$/, "");
+  if (saya.masuk && JALUR_ANALISIS.has(jalurIni)) import("/inti/analisis_halaman.js").then((m) => m.pasangAnalisisHalaman(jalurIni)).catch(() => {});
   if (saya.masuk) import("/inti/angka_bicara.js").then((m) => m.pasangAngkaBicara()).catch(() => {}); // angka bicara dan risiko sektor, dimuat malas di kaki halaman
   ringkasOtomatis();
   if (document.querySelector(".jm-kh[data-kh-tautan]")) import("/inti/kh.js").then((m) => m.khTautanOtomatis()).catch(() => {});

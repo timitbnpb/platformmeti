@@ -1,0 +1,577 @@
+{
+ "id": "digester-biogas",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Digester biogas",
+  "en": "Biogas digester"
+ },
+ "apa": {
+  "id": "Tangki tertutup tempat bakteri mengurai kotoran ternak atau sisa makanan menjadi gas yang bisa dibakar.",
+  "en": "A sealed tank where bacteria break down manure or food waste into a gas that burns."
+ },
+ "guna": {
+  "id": "Dipakai di rumah peternak untuk memasak dan penerangan, dan dalam skala besar untuk membangkitkan listrik.",
+  "en": "Used on family farms for cooking and lighting, and at large scale to generate electricity."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Kotoran dicampur air di bak pencampur, lalu mengalir lewat pipa masuk ke dasar digester.",
+    "en": "Manure is mixed with water and flows through the inlet pipe to the bottom of the digester."
+   },
+   "sorot": [
+    "bak_pencampur",
+    "pipa_masuk"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Di ruang tanpa udara, bakteri mengurai bahan organik menjadi biogas.",
+    "en": "Without air, bacteria break the organic matter down into biogas."
+   },
+   "sorot": [
+    "lumpur",
+    "dinding"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Gas berkumpul di bawah kubah. Tekanannya mendorong lumpur ke bak penampung.",
+    "en": "Gas collects under the dome. Its pressure pushes slurry into the outlet chamber."
+   },
+   "sorot": [
+    "ruang_gas",
+    "kubah",
+    "saluran_keluar",
+    "bak_penampung"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Gas dialirkan lewat pipa, airnya dibuang di penguras, lalu dibakar di kompor.",
+    "en": "Gas runs through the pipe, water is drained off, and it burns in the stove."
+   },
+   "sorot": [
+    "pipa_gas",
+    "katup_gas",
+    "penguras_air",
+    "manometer",
+    "kompor"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Ampas yang keluar dipakai sebagai pupuk.",
+    "en": "The digested slurry that comes out is used as fertiliser."
+   },
+   "sorot": [
+    "bak_penampung"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "lantai",
+   "nama": {
+    "id": "Lantai",
+    "en": "Floor"
+   },
+   "ket": {
+    "id": "Dasar digester.",
+    "en": "Base of the digester."
+   }
+  },
+  {
+   "kunci": "dinding",
+   "nama": {
+    "id": "Dinding",
+    "en": "Wall"
+   },
+   "ket": {
+    "id": "Ruang cerna dari bata atau beton kedap.",
+    "en": "Watertight brick or concrete digestion chamber."
+   }
+  },
+  {
+   "kunci": "kubah",
+   "nama": {
+    "id": "Kubah",
+    "en": "Dome"
+   },
+   "ket": {
+    "id": "Atap tetap sekaligus penampung gas.",
+    "en": "Fixed roof that also holds the gas."
+   }
+  },
+  {
+   "kunci": "lubang_kontrol",
+   "nama": {
+    "id": "Lubang kontrol",
+    "en": "Manhole"
+   },
+   "ket": {
+    "id": "Jalan masuk untuk membersihkan.",
+    "en": "Access for cleaning."
+   }
+  },
+  {
+   "kunci": "lumpur",
+   "nama": {
+    "id": "Lumpur",
+    "en": "Slurry"
+   },
+   "ket": {
+    "id": "Campuran kotoran dan air yang sedang dicerna.",
+    "en": "The manure and water mixture being digested."
+   }
+  },
+  {
+   "kunci": "ruang_gas",
+   "nama": {
+    "id": "Ruang gas",
+    "en": "Gas space"
+   },
+   "ket": {
+    "id": "Biogas yang terkumpul.",
+    "en": "The collected biogas."
+   }
+  },
+  {
+   "kunci": "bak_pencampur",
+   "nama": {
+    "id": "Bak pencampur",
+    "en": "Mixing tank"
+   },
+   "ket": {
+    "id": "Tempat mengaduk kotoran dengan air.",
+    "en": "Where manure is stirred with water."
+   }
+  },
+  {
+   "kunci": "pipa_masuk",
+   "nama": {
+    "id": "Pipa masuk",
+    "en": "Inlet pipe"
+   },
+   "ket": {
+    "id": "Mengalirkan campuran ke dasar.",
+    "en": "Feeds the mixture to the bottom."
+   }
+  },
+  {
+   "kunci": "saluran_keluar",
+   "nama": {
+    "id": "Saluran keluar",
+    "en": "Outlet"
+   },
+   "ket": {
+    "id": "Jalan ampas ke bak penampung dan ke lahan.",
+    "en": "Route of the slurry to the outlet chamber and the field."
+   }
+  },
+  {
+   "kunci": "bak_penampung",
+   "nama": {
+    "id": "Bak penampung",
+    "en": "Outlet chamber"
+   },
+   "ket": {
+    "id": "Menampung lumpur yang terdorong gas.",
+    "en": "Holds the slurry the gas pushes out."
+   }
+  },
+  {
+   "kunci": "pipa_gas",
+   "nama": {
+    "id": "Pipa gas",
+    "en": "Gas pipe"
+   },
+   "ket": {
+    "id": "Membawa gas ke dapur.",
+    "en": "Takes gas to the kitchen."
+   }
+  },
+  {
+   "kunci": "katup_gas",
+   "nama": {
+    "id": "Katup gas utama",
+    "en": "Main gas valve"
+   },
+   "ket": {
+    "id": "Menutup aliran gas.",
+    "en": "Shuts off the gas."
+   }
+  },
+  {
+   "kunci": "penguras_air",
+   "nama": {
+    "id": "Penguras air",
+    "en": "Water trap"
+   },
+   "ket": {
+    "id": "Membuang embun dari pipa.",
+    "en": "Removes condensed water from the pipe."
+   }
+  },
+  {
+   "kunci": "manometer",
+   "nama": {
+    "id": "Manometer",
+    "en": "Pressure gauge"
+   },
+   "ket": {
+    "id": "Menunjukkan tekanan gas.",
+    "en": "Shows gas pressure."
+   }
+  },
+  {
+   "kunci": "kompor",
+   "nama": {
+    "id": "Kompor",
+    "en": "Stove"
+   },
+   "ket": {
+    "id": "Pemakai gas.",
+    "en": "Burns the gas."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Kubah tetap",
+    "en": "Fixed dome"
+   },
+   "kelebihan": {
+    "id": "Tanpa bagian bergerak dan berumur panjang.",
+    "en": "No moving parts and long-lived."
+   },
+   "kekurangan": {
+    "id": "Kubah harus benar-benar kedap; retak kecil membuat gas hilang.",
+    "en": "The dome must be gas-tight; a small crack loses gas."
+   },
+   "angka": {
+    "id": "Umur 20 tahun atau lebih",
+    "en": "Life of 20 years or more"
+   },
+   "sumber": [
+    "ep_fx"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Drum apung",
+    "en": "Floating drum"
+   },
+   "kelebihan": {
+    "id": "Tekanan gas tetap dan isinya terlihat dari tinggi drum.",
+    "en": "Steady gas pressure, and the drum height shows the stock."
+   },
+   "kekurangan": {
+    "id": "Drum lebih mahal dan perlu dirawat.",
+    "en": "The drum costs more and needs upkeep."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "ep"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Balon",
+    "en": "Balloon"
+   },
+   "kelebihan": {
+    "id": "Murah dan cepat dipasang.",
+    "en": "Cheap and quick to install."
+   },
+   "kekurangan": {
+    "id": "Plastik mudah rusak.",
+    "en": "The plastic is easily damaged."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "ep"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Tangki berpengaduk",
+    "en": "Complete mix"
+   },
+   "kelebihan": {
+    "id": "Tangki tertutup berpemanas dan berpengaduk untuk skala besar.",
+    "en": "Heated, stirred tank for large plants."
+   },
+   "kekurangan": {
+    "id": "Perlu listrik dan peralatan lebih banyak.",
+    "en": "Needs power and more equipment."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "agstar"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Rumah peternak, lahan tetap",
+    "en": "Family farm with a permanent site"
+   },
+   "jenis": {
+    "id": "Kubah tetap",
+    "en": "Fixed dome"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Perlu tekanan gas tetap",
+    "en": "Steady gas pressure needed"
+   },
+   "jenis": {
+    "id": "Drum apung",
+    "en": "Floating drum"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Modal kecil",
+    "en": "Small budget"
+   },
+   "jenis": {
+    "id": "Balon",
+    "en": "Balloon"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Peternakan atau pabrik besar",
+    "en": "Large farm or factory"
+   },
+   "jenis": {
+    "id": "Tangki berpengaduk atau kolam tertutup",
+    "en": "Complete mix or covered lagoon"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Kotoran ternak dan sisa makanan",
+    "en": "Manure and food waste"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Kompor atau mesin gas",
+    "en": "Stove or gas engine"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Lahan yang dipupuk",
+    "en": "Fertilised fields"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Yayasan Rumah Energi (program BIRU)",
+   "negara": "ID",
+   "sumber": [
+    "biru",
+    "kompas"
+   ]
+  },
+  {
+   "nama": "WELTEC BIOPOWER",
+   "negara": "DE",
+   "org_id": "en_2515eb345c",
+   "sumber": [
+    "weltec"
+   ]
+  },
+  {
+   "nama": "EnviTec Biogas",
+   "negara": "DE",
+   "org_id": "en_40ff04513d",
+   "sumber": [
+    "envitec"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Isi ruang cerna kubah tetap",
+    "en": "Fixed dome digester volume"
+   },
+   "nilai": {
+    "id": "Umumnya sampai 200 m³; salah satu rancangan 8 sampai 124 m³",
+    "en": "Generally up to 200 m³; one design spans 8 to 124 m³"
+   },
+   "sumber": [
+    "ep_fx"
+   ]
+  },
+  {
+   "label": {
+    "id": "Kandungan metana biogas",
+    "en": "Methane content of biogas"
+   },
+   "nilai": {
+    "id": "50 sampai 75%",
+    "en": "50 to 75%"
+   },
+   "sumber": [
+    "agstar"
+   ]
+  },
+  {
+   "label": {
+    "id": "Unit terpasang di Indonesia",
+    "en": "Units installed in Indonesia"
+   },
+   "nilai": {
+    "id": "47.998 digester sampai 2021, 25.157 di antaranya lewat BIRU",
+    "en": "47,998 digesters by 2021, 25,157 of them through BIRU"
+   },
+   "sumber": [
+    "biru"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Biodigester mini Biomiru, kapasitas terkecil",
+    "en": "Biomiru mini digester, smallest size"
+   },
+   "nilai": {
+    "id": "Sekitar Rp 7 juta (2025), tergantung harga bahan setempat",
+    "en": "About Rp 7 million (2025), depending on local materials"
+   },
+   "sumber": [
+    "kompas"
+   ]
+  },
+  {
+   "label": {
+    "id": "Harga digester kubah tetap sekarang",
+    "en": "Current price of a fixed dome digester"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": {
+    "id": "20 tahun atau lebih untuk kubah tetap yang dibangun baik",
+    "en": "20 years or more for a well-built fixed dome"
+   },
+   "sumber": [
+    "ep_fx"
+   ]
+  },
+  {
+   "label": {
+    "id": "Yang sering rusak",
+    "en": "Common failures"
+   },
+   "nilai": {
+    "id": "Kebocoran gas dari retak halus di kubah",
+    "en": "Gas leaks through fine cracks in the dome"
+   },
+   "sumber": [
+    "ep_fx"
+   ]
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Gas mudah terbakar dan mengandung hidrogen sulfida yang beracun serta korosif",
+    "en": "The gas is flammable and carries hydrogen sulfide, which is toxic and corrosive"
+   },
+   "sumber": [
+    "agstar"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "agstar": {
+   "judul": "US EPA AgSTAR, How Does Anaerobic Digestion Work?",
+   "url": "https://www.epa.gov/agstar/how-does-anaerobic-digestion-work",
+   "diakses": "2026-12-25"
+  },
+  "ep": {
+   "judul": "energypedia, Types of Biogas Digesters and Plants",
+   "url": "https://energypedia.info/wiki/Types_of_Biogas_Digesters_and_Plants",
+   "diakses": "2026-12-25"
+  },
+  "ep_fx": {
+   "judul": "energypedia, Fixed-dome Biogas Plants",
+   "url": "https://energypedia.info/wiki/Fixed-dome_Biogas_Plants",
+   "diakses": "2026-12-25"
+  },
+  "biru": {
+   "judul": {"id": "Kementerian ESDM, Satu Dekade Program BIRU", "en": "Ministry of Energy and Mineral Resources, a decade of the BIRU biogas programme (in Indonesian)"},
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/satu-dekade-program-biru-25157-biodigester-terbangun",
+   "tanggal": "2021-03-23",
+   "diakses": "2026-12-25"
+  },
+  "kompas": {
+   "judul": {"id": "Kompas.com, rumah tangga bisa manfaatkan sampah organik jadi biogas", "en": "Kompas.com, households can turn organic waste into biogas (in Indonesian)"},
+   "url": "https://lestari.kompas.com/read/2025/02/05/150000286/jangan-tunggu-gas-langka-rumah-tangga-bisa-manfaatkan-sampah-organik-jadi?page=all",
+   "tanggal": "2025-02-05",
+   "diakses": "2026-12-25"
+  },
+  "weltec": {
+   "judul": {"id": "WELTEC BIOPOWER, situs perusahaan", "en": "WELTEC BIOPOWER, company website"},
+   "url": "https://www.weltec-biopower.com/de",
+   "diakses": "2026-12-25"
+  },
+  "envitec": {
+   "judul": {"id": "EnviTec Biogas, situs perusahaan", "en": "EnviTec Biogas, company website"},
+   "url": "https://www.envitec-biogas.com/",
+   "diakses": "2026-12-25"
+  }
+ }
+}

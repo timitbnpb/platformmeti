@@ -1,0 +1,29 @@
+# Pantau situs produksi: tiga GET tanpa sesi, tanpa checkout. Job gagal = GitHub mengirim surel.
+# Harian tanpa cron sendiri (gerbang tests/t-bot-workflow.test.mjs membatasi cron <= 4): menumpang selesainya panen-harian, juga saat panen dilewati.
+name: pantau
+on:
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["panen-harian"]
+    types: [completed]
+    branches: [main]
+permissions: {}
+concurrency:
+  group: pantau
+jobs:
+  pantau:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    env:
+      BASIS: https://direktori.metiires.or.id
+    steps:
+      - name: Halaman masuk, status DB, dan gerbang tamu
+        run: |
+          gagal=0
+          for pasang in "/masuk 200" "/api/status 200" "/ 302"; do
+            read -r jalur harap <<< "$pasang"
+            kode=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 --retry 2 --retry-delay 5 --retry-all-errors "$BASIS$jalur" || true)
+            echo "$jalur $kode (harap $harap)"
+            [ "$kode" = "$harap" ] || gagal=1
+          done
+          exit $gagal

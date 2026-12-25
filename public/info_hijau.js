@@ -118,12 +118,18 @@ function garisSembunyi(svg) {
     (mis. "ih-s1") untuk warna. Label dipotong elipsis, nama lengkap ada di tooltip: th (html dari tipHtml) atau tip (teks). */
 export function batangSvg({ baris, seri, satuan, el, label, d = 0, ref }) {
   const W = lebar(el), adaIk = baris.some((b) => b.bendera || b.logo || b.ikon), R = 64, B = ref ? 20 : 4;
-  let rh = W < 520 ? 32 : 30, L = W < 520 ? (adaIk ? 138 : 118) : adaIk ? 240 : 190, T = 22, H = T + baris.length * rh + B;
+  let rh = W < 520 ? 32 : 30, L = W < 520 ? (adaIk ? 138 : 118) : adaIk ? 240 : 190;
+  let T = String(satuan || "").length * 6 > L - 16 ? 36 : 22, H = T + baris.length * rh + B;
   const maks = Math.max(...baris.map((b) => b.bagian.reduce((a, p) => a + p.nilai, 0)), ref?.nilai || 0), { atas, tick } = skala(maks), dc = dec(tick[1]);
   const tumpuk = baris.some((b) => b.label.length > Math.floor((L - (adaIk ? 44 : 14)) / 6.4)); // label panjang: di atas batang, bukan dipotong
   if (tumpuk) { L = 4; rh = 46; T = 36; H = T + baris.length * rh + B; }
   const x = (v) => L + (v / atas) * (W - L - R), mx = Math.floor((W - (adaIk ? 44 : 14)) / 6.4), pot = (s) => (s.length > mx ? s.slice(0, mx - 1) + "…" : s);
-  const grid = tick.map((v) => `<line class="ih-grid" x1="${x(v).toFixed(1)}" x2="${x(v).toFixed(1)}" y1="${T - 4}" y2="${T + baris.length * rh}"/><text class="ih-lbl" x="${x(v).toFixed(1)}" y="${Number(T - 12)}" text-anchor="middle">${esc(n1(v, dc))}</text>`).join("");
+  // di plot sempit angka skala dijarangkan supaya tidak bertumpuk
+  const tiap = Math.max(1, Math.ceil((n1(atas, dc).length * 6 + 8) / ((W - L - R) / (tick.length - 1))));
+  const garisTegak = tick.map((v) => `<line class="ih-grid" x1="${x(v).toFixed(1)}" x2="${x(v).toFixed(1)}" y1="${T - 4}" y2="${T + baris.length * rh}"/>`).join("");
+  const yAngka = (T - 12).toFixed(0);
+  const angkaSkala = tick.filter((_, i) => i % tiap === 0).map((v) => `<text class="ih-lbl" x="${x(v).toFixed(1)}" y="${esc(yAngka)}" text-anchor="middle">${esc(n1(v, dc))}</text>`).join("");
+  const grid = garisTegak + angkaSkala;
   const gambar = (b, y0) => {
     const u = tumpuk ? y0 + 2 : y0 + (rh - 14) / 2 - 1;
     if (b.bendera) return `<image class="ih-fl" href="/img/bendera/${esc(b.bendera)}.svg" x="6" y="${u}" width="22" height="16" preserveAspectRatio="xMidYMid slice"/>`;

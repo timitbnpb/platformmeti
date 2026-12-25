@@ -83,7 +83,7 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Kategori dan kursi organisasi; admin dan super menetapkan {org_atur} | - | - | B | B | B | T | T |
 | Undangan ke organisasi; hanya pemilik atau pengelola organisasi itu, hanya hash tersimpan {org_undangan} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Tim organisasi (G45-103, fitur 65); akun hanya baris organisasinya sendiri, peran organisasi diperiksa orgPeran, admin dan super semua {org_anggota} | - | T daftar | T daftar | T daftar | T daftar | T | T |
-| Masuk dua langkah TOTP (sisa audit 29), opt-in; milik sendiri semua peran, rahasia terenkripsi AES-GCM, kode pemulihan hanya hash; tidak ada peran yang membaca atau mereset TOTP akun lain {akun_totp} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
+| Masuk dua langkah TOTP (sisa audit 29), opt-in; milik sendiri semua peran, rahasia terenkripsi AES-GCM, kode pemulihan hanya hash; tidak ada peran yang membaca rahasia; admin dan super hanya bisa mematikannya untuk akun lain menurut aturan 12 {akun_totp} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 | Survei anggota tahunan (sisa audit 69); satu jawaban terstruktur per akun per tahun, hanya miliknya, tanpa teks bebas {survei_tahunan} | - | T daftar | T daftar | T daftar | T daftar | T daftar | T daftar |
 | Agregat survei tahunan (sisa audit 69); hasil fungsi, sel di bawah 5 ditekan, tahun dengan penjawab di bawah 5 tidak keluar {survei_agregat} | - | - | B | - | - | B | B |
 | Pemungutan suara: akun dalam daftar pemilih memilih satu kali dan rahasia; hasil tertutup bagi semua sampai masa memilih selesai; acara disahkan admin yang bukan penyusunnya {suara} | - | T kirim | T kirim | T kirim | T kirim | T | T |
@@ -99,6 +99,9 @@ Sel berkualifikasi: `B prov` atau `T prov` = hanya baris yang `cakupan_prov` aku
 | Direktori anggota sukarela dan sertifikat: mengatur profil sendiri; daftar hanya bagi pemegang KTA aktif dan admin; tanpa surel atau nomor HP; sertifikat diperiksa admin {direktori_anggota} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Event buatan anggota: pembuat mengatur miliknya; akun lain hanya yang tayang dan terlihat atau diundang; admin memutus; pembuat dan admin melihat nama, instansi, dan telepon peserta, dan pembacaannya dijejak {event_usul} | - | T daftar | T daftar | T daftar | T daftar | T | T |
 | Kartu anggota (KTA): akun hanya kartunya sendiri dan boleh mencari nama di basis anggota untuk klaim; terbit, setujui, cabut oleh admin; halaman verifikasi bertoken terbuka tanpa masuk {kta_anggota} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Pengajuan ganti surel; akun hanya miliknya, antrean dan putusan hanya admin dan super, admin tidak melihat milik super; gugur saat kredensial direset atau akun dinonaktifkan {ganti_surel} | - | T daftar | T daftar | T daftar | T daftar | T | T |
+| Riwayat masuk per akun (90 hari, IP hanya 8 hex dari hash); akun super hanya super {riwayat_masuk} | - | - | - | - | - | B | B |
+| Pemberitahuan (lonceng): hasil fungsi, isinya menurut peran dan baris milik sendiri {pemberitahuan} | - | B | B | B | B | B | B |
 
 Penjelasan dan aturan sel:
 
@@ -113,6 +116,10 @@ Penjelasan dan aturan sel:
 9. **Daftar tolak** memuat nama sensitif (§3.5), jadi hanya SA yang bisa membaca; perubahan lewat unggah R2 oleh pemilik dan diuji pipeline.
 10. **Putusan klaim/ajuan lembaga (`org_klaim`, `org_ajuan`, `wilayah_ajuan`, `orang_klaim`).** Pemutus tidak boleh pemilik (`akun_id`) baris itu untuk aksi `setuju`, termasuk SA; `tolak` oleh pemilik tetap boleh. Dua kunci: pengaju dan penyetuju selalu dua akun berbeda.
 11. **Peran tanpa akun terdaftar** (peran tak dikenal, akun nonaktif, sesi kedaluwarsa) diperlakukan sebagai PB.
+
+12. **Kelola akun orang lain.** Sandi sementara, tautan aktivasi, ganti surel, mematikan dua langkah, dan status akun: admin hanya untuk akun di bawah admin; akun admin dan super hanya oleh super; tak seorang pun untuk akunnya sendiri. Admin juga tidak mengubah peran admin lain. Sandi sementara berlaku 72 jam, wajib diganti, tampil sekali, hanya hash disimpan. Alasan wajib dan tercatat di jejak. Ganti surel mencabut sesi, tautan aktivasi, dan tautan Google.
+13. **Ganti surel sendiri** hanya lewat pengajuan (sandi sekarang wajib, satu aktif per akun, maks 5 per 30 hari) yang diputus admin menurut aturan 12.
+14. **Riwayat masuk** per akun (90 hari, IP hanya 8 hex dari hash harian): admin dan super; akun super hanya super. Jejak akun dan pengajuan surel milik super juga tidak tampak bagi admin. **Pemberitahuan**: tiap akun masuk, isinya menurut peran dan baris miliknya.
 
 **Tiap baris = satu uji "peran salah DITOLAK" di RU.** Uji dibangkitkan dari satu objek `MATRIKS` di `src/hak.js` yang sama dengan tabel ini: untuk tiap (jenis data, peran, aksi) yang bernilai `-` atau di luar kualifikasi, uji membuktikan ditolak (HTTP 401 untuk PB di rute terkunci, 403 untuk peran lain); untuk yang bernilai B atau T, uji membuktikan diizinkan dan, untuk WL, bahwa baris provinsi lain ditolak. Perubahan `MATRIKS` tanpa perubahan tabel ini membuat `tests/hak.test.mjs` merah (gerbang `gerbang-matriks-sinkron` membandingkan keduanya).
 
@@ -213,7 +220,7 @@ Akun hanya dibuat Admin (tanpa daftar mandiri di F0 sampai F2; KP D8, C-09).
 | Reset sandi | tautan sekali pakai 72 jam yang dibuat Admin; ganti sandi mencabut semua sesi lain akun itu |
 | Batas laju | 10 percobaan gagal per 15 menit per IP dan per surel (JM-B03); IP disimpan sebagai hash bergaram harian (`ipHash`), bukan mentah |
 | Respons seragam | pesan gagal masuk sama untuk surel tak dikenal dan sandi salah; waktu respons disamakan dengan menghitung hash pada surel tak dikenal |
-| Admin tidak naik ke super | Admin tidak bisa menetapkan peran `super`, tidak bisa mengubah akun `super`, tidak bisa mengubah perannya sendiri |
+| Admin tidak naik ke super | Admin tidak bisa menetapkan peran `admin` atau `super` (membuat akun admin dan mengangkat jadi admin hanya oleh super, keputusan pemilik 25 Des 2026), tidak bisa mengubah akun `super`, tidak bisa mengubah perannya sendiri |
 | Super terakhir dilindungi | akun `super` terakhir tidak bisa dinonaktifkan, diturunkan, atau dihapus (uji, JM-B05) |
 | Nonaktifkan | mencabut semua sesi akun seketika |
 | Cakupan WL | `cakupan_prov` hanya diubah Admin dan SA; WL tanpa cakupan tidak membaca apa pun di sel `prov` |

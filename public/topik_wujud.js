@@ -42,7 +42,7 @@ export function isiK(ctx, orgJson) {
   for (const o of [...(d.pemain || []), ...(d.studi || [])]) { const v = { id: o.id, nama: o.nama, logo: o.logo, kategori: o.kategori }; taruh(K.org, norm(o.nama), v); taruh(K.org, norm(o.singkatan), v); }
   for (const o of orgJson?.baris || []) { const v = { id: o.id, nama: o.nama, logo: o.logo, kategori: o.kategori?.label }; taruh(K.org, norm(o.nama), v); taruh(K.org, norm(o.singkatan), v); for (const n of o.nama_lain || []) taruh(K.org, norm(n), v); }
   for (const p of d.proyek?.daftar || []) taruh(K.proyek, norm(p.nama), p);
-  for (const r of d.regulasi || []) { const k = `${r.nomor}/${r.tahun}`; K.reg.set(k, [...(K.reg.get(k) || []), r]); }
+  for (const r of d.regulasi || []) { const k = `${r.nomor}${r.tahun ? "/" + r.tahun : ""}`; K.reg.set(k, [...(K.reg.get(k) || []), r]); }
 }
 const RE_REG = /\b(uu|perppu|pp|perpres|keppres|inpres|permen\w*|kepmen\w*|perda|undang-undang)\b[^\d]{0,24}?(\d+)\s*\/\s*(\d{4})/i;
 export function cariReg(teks) {

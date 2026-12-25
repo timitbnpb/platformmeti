@@ -6,6 +6,8 @@ import { logoOrg } from "/inti/logo_org.js";
 import { pilTek } from "/inti/ikon_tek.js";
 
 export const D = {};
+/** Putaran berjalan tanpa kabar lebih dari 180 hari: kembalikan tanggal kabar terakhir, selain itu null. */
+export const tanpaKabar = (p, kini = Date.now()) => (["pengumuman", "prakualifikasi", "penawaran"].includes(p.tahap) && kini - Date.parse(p.tanggal) > 180 * 864e5 ? p.tanggal : null);
 export const TAHAP = ["rencana", "pengumuman", "prakualifikasi", "penawaran", "pemenang", "ppa", "cod", "batal"];
 export const SKEMA = ["lelang_terbuka", "pemilihan_langsung", "penunjukan_langsung", "kerja_sama_anak_usaha", "lelang_pemerintah", "tidak_dinyatakan"];
 export const TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "penyimpanan", "campuran"];

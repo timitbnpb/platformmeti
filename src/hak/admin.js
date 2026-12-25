@@ -115,17 +115,36 @@ export async function kontenSimpan(env, akun, kunci, isi) {
 }
 
 // Daftar jejak untuk layar admin: bentuk {id, waktu, akun_id, akun_nama, peran, aksi, entitas, entitas_id, ringkas}. Tanpa ip_hash.
-export async function jejakDaftar(env, akun, { tabel, baris, hal = 1 } = {}) {
+export async function jejakDaftar(env, akun, { tabel, baris, orang, aksi, dari, sampai, cari, hal = 1 } = {}) {
   gerbangAdm(akun);
   const h = Math.min(Math.max(Number(hal) || 1, 1), 10000);
   const w = [], b = [];
   if (tabel) { w.push("j.tabel = ?"); b.push(tabel); }
   if (baris) { w.push("j.baris_id = ?"); b.push(baris); }
+  const suka = (v) => "%" + String(v).slice(0, 80).replace(/[\\%_]/g, "\\$&") + "%";
+  if (orang) {
+    if (/^\d{1,12}$/.test(orang)) { w.push("j.siapa = ?"); b.push(Number(orang)); }
+    else { w.push("a.nama LIKE ? ESCAPE '\\'"); b.push(suka(orang)); }
+  }
+  if (aksi) { w.push("j.aksi = ?"); b.push(aksi); }
+  // sama dengan antrean dan lonceng: admin tidak membaca perubahan akun atau pengajuan surel milik super
+  if (akun.peran !== "super") w.push("NOT (j.tabel IN ('akun', 'ganti_surel') AND COALESCE(j.baris_id, '') IN (SELECT CAST(id AS TEXT) FROM akun WHERE peran = 'super'))");
+  // tanggal WIB
+  for (const [t, op, geser] of [[dari, ">=", 0], [sampai, "<", 1]]) {
+    if (!t) continue;
+    if (!tglPeriodeSah(t)) throw salah("tanggal tidak sah");
+    w.push(`j.kapan ${op} ?`); b.push(detikWib(tglGeser(t, geser)));
+  }
+  // hanya yang juga tampil di layar (ringkas), bukan isi ke yang disembunyikan
+  if (cari) {
+    w.push("(json_extract(j.ke, '$.ringkas') LIKE ? ESCAPE '\\' OR j.tabel LIKE ? ESCAPE '\\' OR j.baris_id LIKE ? ESCAPE '\\' OR a.nama LIKE ? ESCAPE '\\')");
+    b.push(...Array(4).fill(suka(cari)));
+  }
   const where = w.length ? " WHERE " + w.join(" AND ") : "";
   const [r, t] = await env.DB.batch([
     env.DB.prepare("SELECT j.id, j.kapan, j.siapa, a.nama AS akun_nama, j.peran, j.aksi, j.tabel, j.baris_id, j.ke FROM jejak j LEFT JOIN akun a ON a.id = j.siapa" + where + " ORDER BY j.id DESC LIMIT ? OFFSET ?")
       .bind(...b, HALAMAN_ADM, (h - 1) * HALAMAN_ADM),
-    env.DB.prepare("SELECT COUNT(*) AS n FROM jejak j" + where).bind(...b),
+    env.DB.prepare("SELECT COUNT(*) AS n FROM jejak j LEFT JOIN akun a ON a.id = j.siapa" + where).bind(...b),
   ]);
   const ringkas = (ke) => { if (!ke) return ""; try { const o = JSON.parse(ke); return String(o?.ringkas ?? (Array.isArray(o?.kolom) ? "kolom: " + o.kolom.join(", ") : "(rincian disembunyikan)")).slice(0, 300); } catch { return "(rincian disembunyikan)"; } };
   return { baris: r.results.map((x) => ({ id: x.id, waktu: x.kapan, akun_id: x.siapa, akun_nama: x.akun_nama ?? null, peran: x.peran, aksi: x.aksi, entitas: x.tabel, entitas_id: x.baris_id, tabel: x.tabel, baris_id: x.baris_id, ringkas: ringkas(x.ke) })), total: t.results[0].n };

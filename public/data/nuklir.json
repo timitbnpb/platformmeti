@@ -1590,8 +1590,8 @@
     "ukuran_mw": 500,
     "status": "rencana",
     "ket": {
-     "id": "RUPTL 2025-2034: 500 MW; hanya reaktor riset yang beroperasi; NEPIO belum disahkan.",
-     "en": "RUPTL 2025-2034: 500 MW; only research reactors operate; NEPIO not yet established."
+     "id": "RUPTL 2025-2034: 500 MW; di luar RUPTL ada kesepakatan Rosatom PLTN terapung 200 MW (Oktober 2026). Hanya reaktor riset yang beroperasi; NEPIO belum disahkan.",
+     "en": "RUPTL 2025-2034: 500 MW; outside the RUPTL there is a Rosatom agreement for a 200 MW floating plant (October 2026). Only research reactors operate; NEPIO not yet established."
     },
     "sumber_id": "ruptlp",
     "tingkat_bukti": "resmi"

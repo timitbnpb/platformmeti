@@ -1,7 +1,7 @@
 // src/hak/totp.js: masuk dua langkah TOTP (sisa audit 29, migrasi 0052) di balik pintu D1 hak.js. Modul lain hanya mengimpor ../hak.js.
 // Hak ini hanya menyimpan dan membandingkan: rahasia sudah terenkripsi oleh src/totp.js, kode pemulihan dan tiket sudah di-hash. Tidak ada kolom yang keluar ke klien.
 // Akun hanya menyentuh baris miliknya (akun_id dari sesi atau dari tiket). Jejak: aktifkan, matikan, pakai kode pemulihan.
-import { gDaftar, ip16, kini, salah, tanpaTabel, terjemah } from "./inti.js";
+import { MASIH_SAMA, gDaftar, ip16, kini, salah, tanpaTabel, terjemah } from "./inti.js";
 
 const RE_HEX = /^[0-9a-f]{64}$/;
 const tabelTiada = (e) => /no such table/i.test(String(e?.message) + String(e?.cause?.message));
@@ -93,15 +93,16 @@ export async function totpMatikan(env, akun) {
 }
 
 // Tiket langkah kedua (jalur sistem, sebelum sesi): hanya hash tersimpan.
-export async function tiketBuat(env, { tiketHash, akunId, lewat, ke = null, umur = 300 }) {
+export async function tiketBuat(env, { tiketHash, akunId, lewat, ke = null, umur = 300, sandi = null, surel = null }) {
   if (!RE_HEX.test(String(tiketHash)) || !["sandi", "google"].includes(lewat)) throw salah("tiket tidak sah");
-  await env.DB.prepare("INSERT INTO masuk_tiket (tiket_hash, akun_id, lewat, ke, sampai) VALUES (?, ?, ?, ?, ?)").bind(tiketHash, akunId, lewat, ke, kini() + umur).run();
+  const r = await env.DB.prepare(`INSERT INTO masuk_tiket (tiket_hash, akun_id, lewat, ke, sampai) SELECT ?, id, ?, ?, ? ${MASIH_SAMA}`).bind(tiketHash, lewat, ke, kini() + umur, akunId, sandi, sandi, surel, surel).run();
+  return r.meta.changes === 1;
 }
 // Baca tiket hidup + akun aktif ber-TOTP aktif (tanpa menghanguskan). null = tiket tak ada, kedaluwarsa, akun tak aktif, atau TOTP sudah dimatikan.
 export async function tiketLihat(env, tiketHash) {
   if (!RE_HEX.test(String(tiketHash))) return null;
   return (await env.DB.prepare(
-    "SELECT m.akun_id, m.lewat, m.ke, a.peran, a.nama, a.bahasa, a.wajib_ganti, t.rahasia_enc, t.langkah_terakhir FROM masuk_tiket m " +
+    "SELECT m.akun_id, m.lewat, m.ke, a.peran, a.nama, a.surel, a.sandi, a.bahasa, a.wajib_ganti, t.rahasia_enc, t.langkah_terakhir FROM masuk_tiket m " +
     "JOIN akun a ON a.id = m.akun_id AND a.status = 'aktif' JOIN akun_totp t ON t.akun_id = m.akun_id AND t.aktif = 1 WHERE m.tiket_hash = ? AND m.sampai > ?")
     .bind(tiketHash, kini()).first()) ?? null;
 }

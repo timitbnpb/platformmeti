@@ -1,0 +1,30 @@
+{
+"id": {
+"tabel.no": "No",
+"tm.topik": "Treemap kapasitas",
+"tm.judul": "{mw} MW energi terbarukan terpasang di {n} provinsi",
+"tm.sub": "Kapasitas pembangkit energi terbarukan terpasang per provinsi, {tahun}, MW",
+"tm.label": "Kapasitas energi terbarukan terpasang per provinsi",
+"tm.catatan": "Luas kotak sebanding dengan kapasitas. Jumlah dan porsi adalah hitungan platform (EST). Digambar {n} dari {m} provinsi; yang tanpa angka atau bernilai nol: {kosong}. Klik petak untuk membuka profil provinsi.",
+"tm.kol.prov": "Provinsi",
+"tm.kol.mw": "MW",
+"tm.kol.porsi": "Porsi (EST)",
+"tm.judul_tek": "{mw} MW {tek} terpasang di {n} provinsi",
+"tm.semua": "Semua",
+"tm.pilih": "Pilih teknologi"
+},
+"en": {
+"tabel.no": "No",
+"tm.topik": "Capacity treemap",
+"tm.judul": "{mw} MW of renewable energy installed across {n} provinces",
+"tm.sub": "Installed renewable generating capacity by province, {tahun}, MW",
+"tm.label": "Installed renewable capacity by province",
+"tm.catatan": "Box area is proportional to capacity. The total and shares are platform calculations (EST). {n} of {m} provinces are drawn; with no figure or zero: {kosong}. Select a box to open the province profile.",
+"tm.kol.prov": "Province",
+"tm.kol.mw": "MW",
+"tm.kol.porsi": "Share (EST)",
+"tm.judul_tek": "{mw} MW of {tek} installed across {n} provinces",
+"tm.semua": "All",
+"tm.pilih": "Choose technology"
+}
+}

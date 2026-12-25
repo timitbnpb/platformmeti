@@ -14,8 +14,12 @@ import { pemangkuSeksi } from "/pemangku.js";
 import { peristiwaProyek, peristiwaProyekHtml } from "/peristiwa_komitmen.js";
 import { barisRinci } from "/inti/agregat_proyek.js";
 import { diperbaruiHtml, pasangRiwayat } from "/inti/riwayat.js";
-import { bagianProyek } from "/tertaut.js";
+import { bagianProyek, kelasMw } from "/tertaut.js";
 import { serupa, garisWaktu, pasangSerupa, pasangTapak, pasangWaktu, pasangRapor, tanamAnalisis } from "/inti/terpadu.js";
+import { kolom } from "/grafik.js";
+
+/* grafik.css dimuat di sini: p.html tidak memuatnya */
+document.head.insertAdjacentHTML("beforeend", '<link rel="stylesheet" href="/grafik.css">');
 
 const akar = document.getElementById("profil");
 
@@ -69,6 +73,9 @@ async function mulai() {
     regs.length && { ik: "regulasi", nilai: angka(regs.length), label: t("pf.s.regulasi") },
     beritas.length && { ik: "berita", nilai: angka(beritas.length), label: t("pf.s.berita") },
   ].filter(Boolean);
+  const km = kelasMw(proyek.baris, id);
+  const sebaranHtml = km ? seksi({ id: "sejenis", ik: "analisis", topik: t("wpr.kelas.ey"), judulHtml: hlHtml("wpr.kelas.j", angka(km.n), { total: angka(km.total), tek: label("pj.tek.", km.tek), kelas: km.kelas }), subHtml: esc(t("wpr.kelas.sub", { n: angka(km.total), semua: angka(proyek.baris.filter((x) => x.teknologi === km.tek).length) })),
+    isiHtml: kolom(km.items, { label: t("wpr.kelas.label", { tek: label("pj.tek.", km.tek) }) }), sumber }) : "";
   const lokasi = r.ada || r.prov ? seksi({ id: "lokasi", ik: "peta", topik: t("pf.ey.lokasi"), judulHtml: hlHtml("pf.j.lokasi", r.prov || kab), subHtml: esc(label("pj.presisi.", r.presisi)),
     isiHtml: (r.ada ? `<div class="pf-peta pf-peta-satu" id="pfPeta" role="img" aria-label="${esc(t("pf.peta"))}"></div>` : "") + (!persis ? `<p class="pf-perkiraan">${ikon("info", 16)}<span>${esc(t("pf.perkiraan_ket", { prov: r.prov || "-" }))}</span></p>` : ""), sumber: esc(L.sumber ? `${L.sumber.jenis}, ${L.sumber.lisensi || ""} ${L.sumber.catatan || ""}`.trim() : t("pf.sumber_data", { tanggal: ringkasTgl(dibangun) })) }) : "";
   const pihakHtml = pihak(p, orgById);
@@ -81,7 +88,7 @@ async function mulai() {
     : khFaktaHtml([{ ikon: "proyek", label: t("kh.jenis"), nilai: label("pj.tek.", r.tek) }, { ikon: "peta", label: t("kh.lokasi"), nilai: [kab, r.prov].filter(Boolean).join(", ") }]);
   const wadah = (x) => "<div class=\"tp-wadah\" id=\"tp" + x + "\"></div>";
   akar.innerHTML = kepalaHtml({ avatar: `<span class="pf-av pf-av-tek">${ikonTek(r.tek)}</span>`, nama: r.nama, pil, meta, sisi })
-    + `<div class="pf-bagian">${lokasi}${wadah("Tapak")}${wadah("Analisis")}`
+    + `<div class="pf-bagian">${lokasi}${wadah("Tapak")}${wadah("Analisis")}` + sebaranHtml
     + seksi({ id: "pihak", ik: "orang", topik: t("pf.ey.pihak"), judulHtml: esc(t("pf.j.pihak")), isiHtml: pihakHtml, csv: true, sumber })
     + pk.html + dataBaru
     + seksi({ id: "program", ik: "regulasi", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(programs.length)), isiHtml: kartuProgram(programs.map((g) => ({ g }))), csv: false, sumber })

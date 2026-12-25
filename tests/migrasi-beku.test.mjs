@@ -83,6 +83,8 @@ const BEKU = {
   "0071_kas.sql": "b4dce0937c704577922556a6be3f5ddc358a8de752b2742bf40cde25ed821300",
   "0072_acara_materi.sql": "337c0e59fb6518aeb5f2947879cb54b1ee2a2edc61c9bafe3deec80ea03b034d",
   "0073_direktori_anggota.sql": "376c982e93af46bf4109816d6b5247a5a1085daecbdfc86742d1189fd1009389",
+  "0074_event_usul.sql": "24e29760ccb5b97b85b0bc5774a79cde45838c908213e78b2c899b53b1439bfa",
+  "0075_akun_kelola.sql": "1fdc87c19836fc92abd47e00f02a4b15c9b119ac18ae629a632c044023c85d71",
 };
 const berkas = readdirSync(DIR).filter((f) => f.endsWith(".sql")).sort();
 

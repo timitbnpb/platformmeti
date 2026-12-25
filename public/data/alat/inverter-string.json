@@ -1,0 +1,629 @@
+{
+ "id": "inverter-string",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Inverter string",
+  "en": "String inverter"
+ },
+ "apa": {
+  "id": "Kotak elektronik yang mengubah listrik arus searah dari deretan modul surya menjadi listrik arus bolak-balik.",
+  "en": "An electronic unit that turns the direct current from strings of solar modules into alternating current."
+ },
+ "guna": {
+  "id": "Dipakai di PLTS atap dan PLTS darat. Posisinya di antara deretan modul dan panel listrik atau trafo.",
+  "en": "Used in rooftop and ground-mounted solar. It sits between the module strings and the switchboard or transformer."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Arus searah dari tiap deretan modul masuk lewat konektor di bawah dan bisa diputus dengan sakelar.",
+    "en": "Direct current from each string enters through the connectors underneath and can be cut off with the switch."
+   },
+   "sorot": [
+    "konektor_dc",
+    "sakelar_dc",
+    "kabel_dc"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Penelusur titik daya maksimum di papan daya mengatur tegangan tiap masukan supaya dayanya paling besar.",
+    "en": "Maximum power point trackers on the power board set the voltage of each input to draw the most power."
+   },
+   "sorot": [
+    "papan_daya",
+    "induktor",
+    "kapasitor"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sakelar semikonduktor membuka dan menutup ribuan kali per detik untuk membentuk gelombang arus bolak-balik.",
+    "en": "Semiconductor switches open and close thousands of times a second to shape an alternating wave."
+   },
+   "sorot": [
+    "modul_saklar",
+    "papan_kendali"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Induktor dan kapasitor menghaluskan gelombang sebelum listrik keluar lewat kabel tiga fasa.",
+    "en": "Inductors and capacitors smooth the wave before power leaves through the three-phase cable."
+   },
+   "sorot": [
+    "induktor",
+    "kapasitor",
+    "kabel_ac"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Panas dibuang lewat sirip di punggung dan kipas.",
+    "en": "Heat leaves through the fins on the back and the fans."
+   },
+   "sorot": [
+    "sirip_pendingin",
+    "kipas"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "rangka_dudukan",
+   "nama": {
+    "id": "Rangka dudukan",
+    "en": "Mounting frame"
+   },
+   "ket": {
+    "id": "Bukan bagian inverter. Menahan inverter di atas tanah atau di dinding.",
+    "en": "Not part of the inverter. Holds it off the ground or on a wall."
+   }
+  },
+  {
+   "kunci": "atap_pelindung",
+   "nama": {
+    "id": "Atap pelindung",
+    "en": "Sun and rain hood"
+   },
+   "ket": {
+    "id": "Pelindung tambahan dari matahari dan hujan.",
+    "en": "An added shade against sun and rain."
+   }
+  },
+  {
+   "kunci": "badan",
+   "nama": {
+    "id": "Badan",
+    "en": "Enclosure"
+   },
+   "ket": {
+    "id": "Kotak logam kedap debu dan air.",
+    "en": "Metal box sealed against dust and water."
+   }
+  },
+  {
+   "kunci": "sirip_pendingin",
+   "nama": {
+    "id": "Sirip pendingin",
+    "en": "Heat sink"
+   },
+   "ket": {
+    "id": "Lempeng aluminium yang melepas panas ke udara.",
+    "en": "Aluminium plates that shed heat to the air."
+   }
+  },
+  {
+   "kunci": "kipas",
+   "nama": {
+    "id": "Kipas",
+    "en": "Fans"
+   },
+   "ket": {
+    "id": "Meniup udara melewati sirip.",
+    "en": "Blow air across the fins."
+   }
+  },
+  {
+   "kunci": "papan_daya",
+   "nama": {
+    "id": "Papan daya",
+    "en": "Power board"
+   },
+   "ket": {
+    "id": "Papan sirkuit yang menyalurkan arus besar.",
+    "en": "Circuit board that carries the heavy current."
+   }
+  },
+  {
+   "kunci": "modul_saklar",
+   "nama": {
+    "id": "Modul sakelar",
+    "en": "Switching modules"
+   },
+   "ket": {
+    "id": "Sakelar semikonduktor yang membentuk arus bolak-balik.",
+    "en": "Semiconductor switches that form the alternating current."
+   }
+  },
+  {
+   "kunci": "kapasitor",
+   "nama": {
+    "id": "Kapasitor",
+    "en": "Capacitors"
+   },
+   "ket": {
+    "id": "Menyimpan muatan sesaat untuk meratakan tegangan.",
+    "en": "Hold charge briefly to steady the voltage."
+   }
+  },
+  {
+   "kunci": "induktor",
+   "nama": {
+    "id": "Induktor",
+    "en": "Inductors"
+   },
+   "ket": {
+    "id": "Kumparan yang menghaluskan arus.",
+    "en": "Coils that smooth the current."
+   }
+  },
+  {
+   "kunci": "papan_kendali",
+   "nama": {
+    "id": "Papan kendali",
+    "en": "Control board"
+   },
+   "ket": {
+    "id": "Prosesor yang mengatur sakelar, proteksi, dan komunikasi.",
+    "en": "Processor that runs the switching, protection and communications."
+   }
+  },
+  {
+   "kunci": "penutup_depan",
+   "nama": {
+    "id": "Penutup depan",
+    "en": "Front cover"
+   },
+   "ket": {
+    "id": "Dibuka hanya oleh teknisi.",
+    "en": "Opened by technicians only."
+   }
+  },
+  {
+   "kunci": "indikator",
+   "nama": {
+    "id": "Lampu indikator",
+    "en": "Indicator lights"
+   },
+   "ket": {
+    "id": "Menunjukkan keadaan kerja dan gangguan.",
+    "en": "Show operating state and faults."
+   }
+  },
+  {
+   "kunci": "sakelar_dc",
+   "nama": {
+    "id": "Sakelar arus searah",
+    "en": "DC switch"
+   },
+   "ket": {
+    "id": "Memutus aliran dari modul.",
+    "en": "Disconnects the modules."
+   }
+  },
+  {
+   "kunci": "konektor_dc",
+   "nama": {
+    "id": "Konektor arus searah",
+    "en": "DC connectors"
+   },
+   "ket": {
+    "id": "Tempat deretan modul disambung, positif dan negatif.",
+    "en": "Where the strings plug in, positive and negative."
+   }
+  },
+  {
+   "kunci": "kabel_dc",
+   "nama": {
+    "id": "Kabel arus searah",
+    "en": "DC cables"
+   },
+   "ket": {
+    "id": "Datang dari deretan modul.",
+    "en": "Come from the module strings."
+   }
+  },
+  {
+   "kunci": "kabel_ac",
+   "nama": {
+    "id": "Kabel keluaran",
+    "en": "AC cable"
+   },
+   "ket": {
+    "id": "Membawa arus bolak-balik tiga fasa ke panel.",
+    "en": "Carries three-phase alternating current to the switchboard."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Inverter string",
+    "en": "String inverter"
+   },
+   "kelebihan": {
+    "id": "Satu unit melayani beberapa deretan, sehingga satu gangguan hanya mematikan sebagian pembangkit.",
+    "en": "One unit serves a few strings, so one fault stops only part of the plant."
+   },
+   "kekurangan": {
+    "id": "Banyak unit yang harus dirawat pada pembangkit besar.",
+    "en": "Many units to service on a large plant."
+   },
+   "angka": {
+    "id": "Contoh 125 kW dengan 12 penelusur daya",
+    "en": "Example: 125 kW with 12 power trackers"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Inverter terpusat",
+    "en": "Central inverter"
+   },
+   "kelebihan": {
+    "id": "Satu unit besar untuk seluruh blok modul.",
+    "en": "One large unit for a whole block of modules."
+   },
+   "kekurangan": {
+    "id": "Satu gangguan mematikan seluruh blok.",
+    "en": "One fault stops the whole block."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "sma"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Mikroinverter",
+    "en": "Microinverter"
+   },
+   "kelebihan": {
+    "id": "Dipasang di belakang tiap modul, jadi bayangan pada satu modul tidak menurunkan yang lain.",
+    "en": "Fitted behind each module, so shade on one does not drag down the others."
+   },
+   "kekurangan": {
+    "id": "Jumlah unitnya sebanyak modul.",
+    "en": "As many units as there are modules."
+   },
+   "angka": {
+    "id": "Garansi umum 20 sampai 25 tahun",
+    "en": "Typical warranty 20 to 25 years"
+   },
+   "sumber": [
+    "pvmag"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Atap rumah atau gedung tanpa banyak bayangan",
+    "en": "Home or building roof with little shade"
+   },
+   "jenis": {
+    "id": "Inverter string",
+    "en": "String inverter"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Atap dengan bayangan berbeda-beda",
+    "en": "Roof with patchy shade"
+   },
+   "jenis": {
+    "id": "Mikroinverter",
+    "en": "Microinverter"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "PLTS darat skala utilitas",
+    "en": "Utility-scale ground-mounted plant"
+   },
+   "jenis": {
+    "id": "Inverter string atau terpusat",
+    "en": "String or central inverter"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Modul surya",
+    "en": "Solar PV module"
+   },
+   "id": "modul-surya"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo distribusi",
+    "en": "Distribution transformer"
+   },
+   "id": "trafo-distribusi"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Panel listrik",
+    "en": "Switchboard"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Sungrow",
+   "negara": "CN",
+   "org_id": "en_e7d96993c7",
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "nama": "Huawei",
+   "negara": "CN",
+   "org_id": "en_25e3aa9b9d",
+   "sumber": [
+    "huawei"
+   ]
+  },
+  {
+   "nama": "SMA Solar Technology",
+   "negara": "DE",
+   "org_id": "en_ee9533b44d",
+   "sumber": [
+    "sma"
+   ]
+  },
+  {
+   "nama": "GoodWe",
+   "negara": "CN",
+   "org_id": "en_2f459b31a8",
+   "sumber": [
+    "goodwe"
+   ]
+  },
+  {
+   "nama": "Growatt",
+   "negara": "CN",
+   "org_id": "en_c7ea880cc6",
+   "sumber": [
+    "growatt"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Ukuran, contoh 125 kW",
+    "en": "Size, 125 kW example"
+   },
+   "nilai": {
+    "id": "1.020 x 795 x 360 mm",
+    "en": "1,020 x 795 x 360 mm"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "label": {
+    "id": "Berat, contoh 125 kW",
+    "en": "Weight, 125 kW example"
+   },
+   "nilai": {
+    "id": "Paling berat 93 kg",
+    "en": "At most 93 kg"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "label": {
+    "id": "Efisiensi puncak",
+    "en": "Peak efficiency"
+   },
+   "nilai": {
+    "id": "98,5% (contoh 125 kW)",
+    "en": "98.5% (125 kW example)"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga grosir di Eropa, inverter string besar",
+    "en": "European wholesale price, large string inverter"
+   },
+   "nilai": {
+    "id": "EUR 23,76 per kW (Oktober 2026)",
+    "en": "EUR 23.76 per kW (October 2026)"
+   },
+   "sumber": [
+    "harga"
+   ]
+  },
+  {
+   "label": {
+    "id": "Harga grosir di Eropa, inverter string kecil",
+    "en": "European wholesale price, small string inverter"
+   },
+   "nilai": {
+    "id": "EUR 54,05 per kW (Oktober 2026)",
+    "en": "EUR 54.05 per kW (October 2026)"
+   },
+   "sumber": [
+    "harga"
+   ]
+  },
+  {
+   "label": {
+    "id": "Harga di Indonesia",
+    "en": "Price in Indonesia"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 62109-1:2010",
+   "ket": {
+    "id": "Keselamatan pengubah daya pada sistem surya.",
+    "en": "Safety of power converters in solar systems."
+   },
+   "sumber": [
+    "iec62109"
+   ]
+  },
+  {
+   "kode": "IEC 61727",
+   "ket": {
+    "id": "Sifat sambungan PLTS ke jaringan.",
+    "en": "Characteristics of the connection between a solar plant and the grid."
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "kode": "IEC 62116",
+   "ket": {
+    "id": "Uji pencegahan inverter tetap menyala sendiri saat jaringan padam.",
+    "en": "Test that the inverter stops feeding a grid that has gone down."
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": {
+    "id": "Sekitar 10 sampai 15 tahun untuk inverter string rumahan",
+    "en": "About 10 to 15 years for a residential string inverter"
+   },
+   "sumber": [
+    "pvmag"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": {
+    "id": "Periksa luar tiap tiga bulan dan periksa dalam oleh pemasang tiap lima tahun",
+    "en": "Check the outside every three months and have an installer check inside every five years"
+   },
+   "sumber": [
+    "pvmag"
+   ]
+  },
+  {
+   "label": {
+    "id": "Yang sering aus",
+    "en": "Common wear"
+   },
+   "nilai": {
+    "id": "Kapasitor",
+    "en": "Capacitors"
+   },
+   "sumber": [
+    "pvmag"
+   ]
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Tegangan masukan bisa sampai 1.100 V arus searah selama modul terkena cahaya",
+    "en": "Input voltage can reach 1,100 V DC whenever the modules are lit"
+   },
+   "sumber": [
+    "sungrow"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "sungrow": {
+   "judul": {"id": "Sungrow, lembar data SG125CX-P2 (versi 6, 2024)", "en": "Sungrow, SG125CX-P2 datasheet (version 6, 2024)"},
+   "url": "https://info-support.sungrowpower.com/application/pdf/2024/09/13/DS_20240709_SG125CX-P2_Datasheet_V6_EN.pdf",
+   "diakses": "2026-12-25"
+  },
+  "huawei": {
+   "judul": {"id": "Huawei, lembar data SUN2000-100KTL-M2", "en": "Huawei, SUN2000-100KTL-M2 datasheet"},
+   "url": "https://solar.huawei.com/admin/asset/v1/pro/view/9005a18da2964ba2a0541ce4fbae4bef.pdf",
+   "diakses": "2026-12-25"
+  },
+  "sma": {
+   "judul": {"id": "SMA, daftar produk inverter surya", "en": "SMA, solar inverter product list"},
+   "url": "https://www.sma.de/en/products/solar-inverters",
+   "diakses": "2026-12-25"
+  },
+  "goodwe": {
+   "judul": {"id": "GoodWe, situs produk", "en": "GoodWe, product website"},
+   "url": "https://en.goodwe.com/",
+   "diakses": "2026-12-25"
+  },
+  "growatt": {
+   "judul": {"id": "Growatt, daftar produk", "en": "Growatt, product list"},
+   "url": "https://en.growatt.com/products",
+   "diakses": "2026-12-25"
+  },
+  "pvmag": {
+   "judul": "pv magazine, How long do residential solar inverters last?",
+   "url": "https://www.pv-magazine.com/2025/08/06/how-long-do-residential-solar-inverters-last-5/",
+   "tanggal": "2025-08-06",
+   "diakses": "2026-12-25"
+  },
+  "harga": {
+   "judul": {"id": "PV Tech, indeks harga sun.store Oktober 2026", "en": "PV Tech, sun.store price index, October 2026"},
+   "url": "https://www.pv-tech.org/european-solar-module-and-inverter-prices-rose-in-october/",
+   "tanggal": "2026-11-05",
+   "diakses": "2026-12-25"
+  },
+  "iec62109": {
+   "judul": "IEC Webstore, IEC 62109-1:2010",
+   "url": "https://webstore.iec.ch/en/publication/6470",
+   "tanggal": "2010-04-28",
+   "diakses": "2026-12-25"
+  }
+ }
+}

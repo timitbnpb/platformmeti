@@ -136,11 +136,12 @@ const TITIK = {
   generik_titik: {
     palet: "tingkat", saring: false,
     baca: (d, L) => (Array.isArray(d) ? d : d.baris || []).filter((b) => (b.lat ?? b.koordinat?.lat) != null && (b.lng ?? b.lon ?? b.koordinat?.lon) != null && (b.negara_iso2 || "ID") === "ID").map((b) => {
-      const w = ["tinggi", "sedang", "rendah"].includes(b.tingkat) ? b.tingkat : "umum";
-      return { id: b.id, nama: b.nama || b.perusahaan || b.id, tek: b.tek || "", st: "", w, skor: b.skor, pk: String(b.prov_kode || b.kode_prov || ""), lat: b.lat ?? b.koordinat.lat, lng: b.lng ?? b.lon ?? b.koordinat.lon, ket: b.keterangan };
+      const kls = b.tingkat || (b.kelas === null ? "belum" : b.kelas) || "";
+      const w = kls === "sangat-tinggi" ? "tinggi" : ["tinggi", "sedang", "rendah"].includes(kls) ? kls : "umum";
+      return { id: b.id, nama: b.nama || b.perusahaan || b.id, tek: b.tek || "", st: "", w, kls, skor: b.skor, pk: String(b.prov_kode || b.kode_prov || ""), lat: b.lat ?? b.koordinat.lat, lng: b.lng ?? b.lon ?? b.koordinat.lon, ket: b.keterangan };
     }),
-    popup: (r) => kartu({ logo: ikon("peringatan", 24), judul: esc(r.nama), sub: provSub(r.pk), rows: baris("pn2.tingkat", t("pn2.tingkat." + r.w)) + baris("pn2.skor", r.skor != null && N(r.skor, 1)) + baris("pn2.ket", r.ket && esc(r.ket)), links: linkProv(r.pk) + taut("/proyek#terpadu", "pn2.t.pelacak", "petir") }),
-    tip: (r) => `<b>${esc(r.nama)}</b><span>${esc(t("pn2.tingkat." + r.w))}</span>`,
+    popup: (r) => kartu({ logo: ikon("peringatan", 24), judul: esc(r.nama), sub: provSub(r.pk), rows: baris("pn2.tingkat", r.kls && t("pn2.tingkat." + r.kls)) + baris("pn2.skor", r.skor != null && N(r.skor, 1)) + baris("pn2.ket", r.ket && esc(r.ket)), links: linkProv(r.pk) + taut("/proyek#terpadu", "pn2.t.pelacak", "petir") }),
+    tip: (r) => `<b>${esc(r.nama)}</b><span>${r.kls ? esc(t("pn2.tingkat." + r.kls)) : ""}</span>`,
   },
 };
 /* palet legenda per jenis warna; fungsi supaya teks mengikuti bahasa aktif */

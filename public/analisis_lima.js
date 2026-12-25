@@ -268,7 +268,7 @@ function layarSiap(d) {
 function layarDampak(d) {
   const pilih = () => d.baris.find((b) => b.id === S.aturan) || d.baris.at(-1);
   S.aturan = pilih().id;
-  const nama = (b) => `${b.jenis.toUpperCase().replace("PERPRES", "Perpres").replace("PERMEN", "Permen").replace("KEPPRES", "Keppres")} ${b.nomor}/${b.tahun}`;
+  const nama = (b) => `${b.jenis.toUpperCase().replace("PERPRES", "Perpres").replace("PERMEN", "Permen").replace("KEPPRES", "Keppres")} ${b.nomor}${b.tahun ? "/" + b.tahun : ""}`;
   const mencolok = (b) => Math.abs(b.selisih) > b.biasa;
   kerangka({
     a: "dampak", lolos: false, sumberT: d.sumber, tgl: d.dibangun_pada,

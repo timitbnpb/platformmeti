@@ -1,6 +1,7 @@
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
 import { khUbin } from "/inti/kh.js";
+import { pasangBasi } from "/inti/umur.js";
 import { t, angka, tanggal } from "/i18n.js";
 import { esc, nanti, debounce, hantuHtml, galatHtml, ikon, fotoBerita } from "/inti/umum.js";
 import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml, sumberHtml, unduhRegHtml, bagikanHtml } from "/inti/komponen.js";
@@ -14,6 +15,7 @@ import { LOGO_ORG } from "/inti/logo_org.js";
 import { petaHtml, pasangPeta, agregat } from "/berita_peta.js";
 import { gambarAnalisis } from "/berita_analisis.js";
 import { rekapHarian } from "/berita_kamus.js";
+import { beritaRelevan } from "/inti/berita_saring.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { tombolDiskusiHtml, isiHitung, bukaDiskusi } from "/inti/diskusi.js";
 
@@ -92,7 +94,7 @@ function gambarRingkas() {
   const mode = `<span class="brt-mode" id="mode">${["hari", "minggu"].map((m) => `<button type="button" class="brt-chip" data-mode="${m}" aria-pressed="${S.mode === m}">${esc(t("brt.g.per_" + m))}</button>`).join("")}</span>`;
   document.getElementById("r-volume").innerHTML = ex({ id: "ex-volume", ikon: "berita", topik: t("brt.ex.vol.ey"), judulHtml: hlHtml("brt.ex.vol.j", angka(jumlahJendela(B, S.mode, ak)), { rentang: t("brt.ex.r_" + S.mode) }),
     subHtml: `${esc(t("brt.ex.vol.sub", { unit: t("brt.ex.u_" + S.mode), n: angka(B.length) }))}${mode}`, isiHtml: volumeSvg(B, S.mode, ak) });
-  const tekTop = urutHitung((r) => r.kepakaran || []).slice(0, 10), medTop = urutHitung((r) => [r.media]).slice(0, 8), orgTop = urutHitung((r) => r.organisasi_ids || []).slice(0, 8);
+  const tekTop = urutHitung((r) => r.kepakaran || []).slice(0, 10), orgTop = urutHitung((r) => r.organisasi_ids || []).slice(0, 8);
   const prg = PRG.map((p) => [p, B.filter((r) => PROGRAM[p.id]?.[0].test(r.judul)).length]).filter((x) => x[1] > 0).sort((a, b) => b[1] - a[1]);
   const reg = regulasiDisebut();
   const logo = (id, nama) => { const s = LOGO_ORG[id]; return `<span class="brt-lg">${s ? `<img src="/img/logo/${s}.png" width="22" height="22" alt="" loading="lazy">` : ikon("berita", 14)}</span>`; };
@@ -104,8 +106,6 @@ function gambarRingkas() {
     isiHtml: batangMendatar(prg.map(([p, v]) => [p.nama, v, PROGRAM[p.id][1], { ikon: ikon("proyek", 18) }]), "cari") });
   if (reg.length) h += ex({ id: "ex-regulasi", ikon: "regulasi", topik: t("brt.ex.reg.ey"), judulHtml: esc(t("brt.ex.reg.ey")), subHtml: `${esc(t("brt.ex.reg.sub"))} ${est}`, sumberKunci: "brt.sumber.tag",
     isiHtml: batangMendatar(reg.slice(0, 8).map((x) => [namaRegulasi(x.g), x.n, namaRegulasi(x.g), { ikon: ikon("regulasi", 18), aksi: unduhRegHtml(x.g) }]), "cari") });
-  h += ex({ id: "ex-media", ikon: "jenis", topik: t("brt.ex.med.ey"), judulHtml: esc(t("brt.ex.med.ey")), subHtml: esc(t("brt.ex.med.sub")),
-    isiHtml: batangMendatar(medTop.map(([k, v]) => [k, v, k, { ikon: logoMedia(k, favMedia(k)) }]), "media") });
   document.getElementById("r-lain").innerHTML = h;
 }
 /* Rekap judul harian (F65-305): judul hari terbaru di data, dikelompokkan menurut kamus isu. Tanpa AI, tanpa kalimat buatan; tiap judul menaut ke sumbernya.
@@ -113,7 +113,7 @@ function gambarRingkas() {
 function gambarRekap() {
   const r = rekapHarian(B), lama = document.getElementById("rekap");
   if (!r) { lama?.remove(); return; }
-  const wadah = lama || (document.getElementById("analisis").insertAdjacentHTML("beforebegin", `<section class="brt-bagian" id="rekap"><div class="jm-wadah"></div></section>`), document.getElementById("rekap"));
+  const wadah = lama || (document.getElementById("semua").parentElement.insertAdjacentHTML("beforebegin", `<section class="brt-bagian" id="rekap"><div class="jm-wadah"></div></section>`), document.getElementById("rekap"));
   const butir = (x) => { const u = urlAman(x.url); return `<li>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(x.judul)}</a>` : `<span>${esc(x.judul)}</span>`}<small>${esc(x.media)}</small></li>`; };
   wadah.firstElementChild.innerHTML = exHtml({ id: "ex-rekap", ikon: "daftar", topik: t("brt.rk.ey"), tingkat: "h2", judulHtml: hlHtml("brt.rk.j", angka(r.n), { tgl: tanggal(r.tanggal), media: angka(r.media) }),
     subHtml: `<span class="jm-pil">${ikon("info", 14)}${esc(t("brt.rk.pil"))}</span> ${esc(t("brt.rk.sub"))}`, aksiHtml: sumberHtml(`${esc(t("brt.sumber"))} ${esc(tanggal(DIBANGUN))}.`),
@@ -227,9 +227,10 @@ async function mulai() {
     const [b, v, f] = await Promise.all([muat("berita"), muat("video"), muat("berita_foto").catch(() => ({}))]);
     FOTO = f || {};
     SEKARANG = Date.now();
-    B = b.baris.map((r) => { const media = namaMedia(r.media); return { ...r, media, _cari: norm(`${r.judul} ${media}`) }; }).sort((x, y) => y.terbit.localeCompare(x.terbit));
+    B = b.baris.filter(beritaRelevan).map((r) => { const media = namaMedia(r.media); return { ...r, media, _cari: norm(`${r.judul} ${media}`) }; }).sort((x, y) => y.terbit.localeCompare(x.terbit));
     V = v.baris.map((r) => ({ ...r, _cari: norm(`${r.judul} ${r.kanal}`) })).sort((x, y) => y.terbit.localeCompare(x.terbit));
     DIBANGUN = b.dibangun_pada;
+    pasangBasi(document.getElementById("khUbin")?.closest("section"), DIBANGUN, (n) => t("umur.basi", { tanggal: tanggal(DIBANGUN), n: angka(n) }), 7);
     document.querySelector("#semua .jm-ex-aksi").innerHTML = aksiHtml({ csv: false }) + sumberHtml(`${esc(t("brt.sumber"))} ${esc(tanggal(DIBANGUN))}.`);
   } catch { document.getElementById("isi").innerHTML = galatHtml(); return; }
   const p = new URLSearchParams(location.search);

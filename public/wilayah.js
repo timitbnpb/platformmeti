@@ -5,6 +5,11 @@ import { unduhRegHtml } from "/inti/komponen.js";
 import { nanti, esc, hantuHtml, debounce } from "/inti/umum.js";
 import { t, tanggal } from "/i18n.js";
 import { potensiTotal, rasioPersen } from "/inti/rasio_rumus.js";
+import { exHtml } from "/inti/komponen.js";
+import { aksiHtml } from "/inti/aksi_ex.js";
+import { pilTek } from "/inti/ikon_tek.js";
+import { batang } from "/grafik.js";
+import { kapasitasPerOrang, bauranEbt, TEK_BAURAN, rentangTahun, lantai2 } from "/tertaut.js";
 import { muatData, tampilGalat, sumberHtml, sumberLipat, pasangAksi, kartuHtml, batangHtml, pasangBar, temuanHtml, heroVisual, ubinHtml, pil, teksTek, teksStatus, num, saatBahasa, amanUrl } from "/analisis.js";
 
 const $ = (id) => document.getElementById(id);
@@ -253,6 +258,73 @@ function caraDaftar() {
   $("kutip").textContent = t("wl.kutip", { tanggal: tanggal(data.dibangun_pada, { gaya: "panjang" }) });
 }
 
+/* ---------- tiga grafik lintas provinsi: data dimuat saat mendekati layar ---------- */
+
+let FIG = null;
+/* total MW di luar ujung batang 100% (CSSOM): sisakan ruang di kanan trek dan sumbu */
+function nilaiDiLuar(akar) {
+  for (const e of akar.querySelectorAll(".jm-bar-trek,.jm-bar-axis")) e.style.marginRight = "96px";
+  for (const e of akar.querySelectorAll(".jm-bar-val")) { e.classList.remove("jm-bar-in"); e.style.right = "auto"; e.style.left = "calc(100% + 8px)"; }
+}
+/* di ponsel kolom label batang() sempit: singkat awalan nama provinsi */
+const namaPendek = (n) => (innerWidth < 640 ? n.replace(/^(Kalimantan|Sumatera|Sulawesi) /, (m) => m.slice(0, 3) + ". ").replace(/^Kepulauan /, "Kep. ").replace(/^Nusa Tenggara /, "NT ") : n);
+const figur = (id, ikon, ey, judulHtml, sub, sumber, isiHtml) => { $(id).outerHTML = exHtml({ id, ikon, topik: t(ey), judulHtml, subHtml: sub, aksiHtml: aksiHtml() + sumber, isiHtml }); };
+
+function figPerOrang() {
+  const D = FIG.kl, r = kapasitasPerOrang(D.baris), top = r.rows[0]; if (!top) return;
+  const w = (v) => num(v, v < 100 ? 1 : 0) + " W", thKap = rentangTahun(D.baris, "kapasitas_tahun"), thPend = rentangTahun(D.baris, "penduduk_tahun"), src = D.sumber[0];
+  figur("f-orang", "orang", "wpr.orang.ey", hlHtml("wpr.orang.j", { nama: top.nama, nas: w(r.acuan) }, w(top.w)),
+    `${esc(t("wpr.orang.sub", { a: thKap, b: thPend, n: r.rows.length, total: data.baris.length }))} ${pil("an.est")}`,
+    sumberLipat([{ sumber: src.judul, url: src.url, tahun: src.tahun, tanggal: D.meta.diperbarui }, { sumber: t("wpr.orang.penduduk"), tahun: thPend, tanggal: data.dibangun_pada }]),
+    batang(r.rows.map((x) => ({ label: namaPendek(x.nama), v: x.w, teks: w(x.w) })), { ref: r.acuan, teksRef: t("wpr.orang.ref", { v: w(r.acuan) }), label: t("wpr.orang.ey") }));
+}
+
+const legendaTekHtml = () => TEK_BAURAN.map((k) => pilTek(k)).join(" ");
+function figBauran() {
+  const r = bauranEbt(data.baris), nas = TEK_BAURAN.map((k) => [k, r.rows.reduce((a, x) => a + x.bagian.find((b) => b.tek === k).mw, 0)]).sort((a, b) => b[1] - a[1]);
+  const total = nas.reduce((a, x) => a + x[1], 0); if (!total) return;
+  const nm = (k) => t("an.tek." + k), rinci = (x) => x.bagian.filter((b) => b.mw > 0).map((b) => `${nm(b.tek)} ${num(b.persen, 1)}%`).join(", ");
+  const s = data.baris.find((p) => p.terpasang_mw)?.terpasang_mw;
+  figur("f-bauran", "analisis", "wpr.bauran.ey", hlHtml("wpr.bauran.j", { tek: nm(nas[0][0]), mw: num(total, 0) }, num((nas[0][1] / total) * 100, 0) + "%"),
+    esc(t("wpr.bauran.sub", { tahun: s?.tahun ?? "-", n: r.rows.length, total: data.baris.length })), sumberHtml(s),
+    `<p class="jm-wp-pil">${legendaTekHtml()}</p>` + batangHtml(r.rows.map((x) => ({ label: x.nama, bagian: x.bagian.map((b) => ({ nilai: lantai2(b.persen), kelas: "jm-tek-" + b.tek })), teks: num(x.total, 1) + " MW" })), { maks: 100, satuan: "%", label: t("wpr.bauran.ey") }));
+  const akar = $("f-bauran");
+  akar.querySelectorAll(".jm-batang>li:not(.jm-bar-ax)").forEach((li, i) => { li.title = `${r.rows[i].nama}: ${rinci(r.rows[i])}`; });
+  for (const e of akar.querySelectorAll(".jm-bar-trek i")) e.style.background = "var(--tk)";
+  pasangBar(akar); nilaiDiLuar(akar);
+}
+
+function figEmisi() {
+  const D = FIG.em, B = D.baris; if (!B.length) return;
+  const jt = (v) => t("wpr.emisi.juta", { n: num(v / 1e6, v < 1e6 ? 2 : 1) }), tot = B.reduce((a, x) => a + x.total_tco2e, 0);
+  figur("f-emisi", "industri", "wpr.emisi.ey", hlHtml("wpr.emisi.j", { nama: B[0].nama, p: num((B[0].total_tco2e / tot) * 100, 0) }, jt(B[0].total_tco2e)),
+    esc(t("wpr.emisi.sub", { tahun: D.tahun, n: B.length, total: D.jumlah_provinsi })), sumberHtml({ sumber: `${D.sumber}, ${D.lisensi}`, url: D.url, tahun: D.tahun, tanggal: D.tanggal }),
+    batangHtml(B.map((x) => ({ label: x.nama, labelHtml: `<a href="/wilayah?prov=${encodeURIComponent(x.kode)}">${esc(x.nama)}</a>`, bagian: [{ nilai: x.total_tco2e / 1e6, kelas: "jm-an-b1" }], teks: jt(x.total_tco2e) })), { label: t("wpr.emisi.ey") }));
+  pasangBar($("f-emisi"));
+}
+
+function gambarFigur() {
+  if (!FIG) return;
+  if (FIG.kl) figPerOrang();
+  figBauran();
+  if (FIG.em) figEmisi();
+}
+
+function pasangFigur() {
+  const ids = ["f-orang", "f-bauran", "f-emisi"];
+  for (const id of ids) $(id).innerHTML = hantuHtml(3);
+  const obs = new IntersectionObserver(async (e) => {
+    if (!e.some((x) => x.isIntersecting)) return;
+    obs.disconnect();
+    const [kl, em] = await Promise.all(["kelistrikan.json", "emisi_peringkat.json"].map((n) => muatData(n).catch(() => null)));
+    FIG = { kl, em };
+    gambarFigur();
+    if (!kl) $("f-orang").remove();
+    if (!em) $("f-emisi").remove();
+  }, { rootMargin: "600px" });
+  for (const id of ids) obs.observe($(id));
+}
+
 /* ---------- profil: modul sendiri (wilayah_profil.js), dimuat hanya bila ?prov= ---------- */
 
 const profil = async (p) => (await import("/wilayah_profil.js")).profilProvinsi(p, data, $);
@@ -267,7 +339,7 @@ function gambar() {
     profil(p);
   } else {
     $("daftar").hidden = false; $("profil").hidden = true;
-    jawab(); kartu(); legenda(); urutan(); caraDaftar(); warnai();
+    jawab(); kartu(); legenda(); urutan(); caraDaftar(); warnai(); gambarFigur();
   }
 }
 
@@ -282,6 +354,6 @@ async function mulai() {
   if (!param) pasangAksi(["aksi-urut"]);
   gambar();
   saatBahasa(gambar);
-  if (!param) { pasangSakelar(); nanti(bukaPeta); }
+  if (!param) { pasangSakelar(); nanti(bukaPeta); pasangFigur(); }
 }
 mulai();

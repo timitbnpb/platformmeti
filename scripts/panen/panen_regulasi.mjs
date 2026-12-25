@@ -198,7 +198,8 @@ const RINGKAS_MANUAL = {
  "permen-esdm-10-2022": "Mengatur tata cara persetujuan harga jual tenaga listrik dan sewa jaringan tenaga listrik.",
  "permen-esdm-4-2025": "Mengatur kewajiban pencampuran bioetanol pada bahan bakar minyak oleh badan usaha.",
  "permen-esdm-5-2025": "Mengatur ketentuan deemed commissioning dan deemed dispatch pada perjanjian jual beli listrik.",
- "perpres-5-2006": "Kebijakan Energi Nasional lama yang menetapkan target bauran energi 2025; telah digantikan peraturan berikutnya.",
+ "perpres-5-2006": "Kebijakan Energi Nasional lama dengan target bauran 2025. Dicabut oleh PP 79/2014 (Pasal 32).",
+ "uu-20-2002": "Dibatalkan seluruhnya oleh Mahkamah Konstitusi (Putusan 001-021-022/PUU-I/2003): tidak mempunyai kekuatan hukum mengikat. Digantikan UU 30/2009 tentang Ketenagalistrikan.",
  "uu-27-2003": "UU panas bumi lama yang mengatur pengusahaan sektor panas bumi; digantikan UU 21/2014.",
  "pp-25-2021": "Mengatur penyelenggaraan bidang energi dan sumber daya mineral, termasuk kewenangan, perizinan, dan pengawasan.",
  "uu-32-2009": "Mengatur perlindungan dan pengelolaan lingkungan hidup, termasuk AMDAL dan izin lingkungan bagi proyek energi.",
@@ -208,6 +209,8 @@ const RINGKAS_MANUAL = {
  "kepmen-esdm-188-k-2025": "Mengesahkan rencana usaha penyediaan tenaga listrik (RUPTL) PLN 2025 sampai 2034.",
  "kepmen-esdm-257-k-2026": "Mewajibkan campuran biodiesel 50 persen pada minyak solar dalam kerangka pembiayaan Badan Pengelola Dana Perkebunan."
 }; // parafrase penulis; sisanya templat dari judul
+// status halaman BPK yang terbukti keliru: putusan MK (tercantum di halaman yang sama) dan pasal pencabutan di PP 79/2014
+const KOREKSI_STATUS = { 'uu-20-2002': 'dicabut', 'perpres-5-2006': 'dicabut' };
 
 // Keputusan Menteri utama: tidak ada di JDIH BPK hasil panen. Laman resmi di url dibaca 25 Des 2026.
 export const KEPMEN = [
@@ -280,6 +283,7 @@ function bangun() {
   const terbit = new Set(bacaJsonl(path.join(OUT, 'regulasi.jsonl')).map((r) => r.id));
   const ketat = (r) => terbit.has(r.id) || r.dari_lokal || r.jenis === 'kepmen' || (STRIKTIF.test(r.judul) && !NEGATIF.test(r.judul));
   const unik = [...new Map(rows.filter(ketat).map((r) => [r.id, r])).values()].sort((a, b) => a.tahun - b.tahun || String(a.id).localeCompare(b.id));
+  for (const r of unik) if (KOREKSI_STATUS[r.id]) r.status = KOREKSI_STATUS[r.id];
   jsonl(path.join(OUT, 'regulasi.jsonl'), unik);
   const kunci = new Set(); const ik = ikat.filter((x) => { const k = x.dari + '>' + x.ke + '>' + x.jenis; return kunci.has(k) ? false : (kunci.add(k), true); });
   jsonl(path.join(OUT, 'ikatan_regulasi.jsonl'), ik);

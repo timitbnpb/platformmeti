@@ -1,0 +1,18 @@
+/* P22 (jalur dagang) dan P23 (sepuluh besar): token tema saja. */
+.jl-angka{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,12rem),1fr));gap:12px;margin:0 0 12px}
+.jl-angka>div{border:1px solid var(--line);border-radius:var(--r);padding:10px 14px}
+.jl-angka dt{color:var(--ink2)}
+.jl-angka dd{margin:0;font-weight:700;font-variant-numeric:tabular-nums}
+.jl-peta{height:420px;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.jl-dua{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:16px;margin-top:16px;align-items:start}
+.jl-praktik{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,22rem),1fr));gap:12px}
+.jl-praktik>article{border:1px solid var(--line);border-radius:var(--r);padding:14px}
+.jl-praktik dt{font-weight:600}
+.jl-praktik dd{margin:0 0 8px}
+@media (max-width:899px){.jl-dua{grid-template-columns:minmax(0,1fr)}.jl-peta{height:300px}}
+.inf-garis{width:100%;height:auto;display:block}
+.inf-garis .g{fill:none;stroke-width:2.4}
+.inf-garis .g1{stroke:var(--isi-data)}
+.inf-garis .t1{fill:var(--isi-data)}
+.inf-garis .gr{stroke:var(--line);stroke-width:1}
+.inf-garis text{fill:var(--ink2);font-size:var(--t-kecil)}

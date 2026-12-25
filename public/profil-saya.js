@@ -167,6 +167,44 @@ function gambarPanel() {
   panel.innerHTML = tentang + kartuRw("pengalaman") + kartuRw("pendidikan") + ahli + bhs + kartuRw("sertifikasi") + kartuRw("publikasi") + org + tautan;
 }
 
+/* ---------- kartu Akun: nama, ganti surel (diajukan, diputus admin), sandi, surel METI ---------- */
+const PIL_AJU = { baru: "jm-pil-warn", setuju: "jm-pil-ok", tolak: "jm-pil-bad", batal: "" };
+const modSurel = () => import("/inti/surel_minta.js");
+async function muatAkunKartu() {
+  const [g, s, m] = await Promise.all([api("/api/akun/ganti-surel").catch(() => null), api("/api/surel/saya").catch(() => null), modSurel().catch(() => null)]);
+  S.ganti = g?.baris ?? null; // null = fitur belum aktif: barisnya disembunyikan
+  S.surelMeti = s && m ? m.statusHtml(s.baris) : null;
+  gambarSamping();
+}
+const surelMetiHtml = () => S.surelMeti || "";
+const statusAjuHtml = () => {
+  const g = S.ganti?.[0];
+  return g ? `<p class="prk-st"><span class="jm-pil ${PIL_AJU[g.status] || ""}">${esc(t("ak.aju_s." + g.status))}</span> <span>${esc(g.surel_baru)}</span></p>${g.catatan ? `<p class="prk-teks">${esc(g.catatan)}</p>` : ""}` : "";
+};
+const barisAkunHtml = (aksi, ik, kunci, bag = "") => `<li><button type="button" class="ps-set" data-aksi="${esc(aksi)}" data-bag="${esc(bag)}">${ikon(ik, 18)}<span>${esc(t(kunci))}</span></button></li>`;
+const gsMedanHtml = (id, kunci, ik, tipe, ac, maks) => `<div class="jm-medan ps-f"><label for="${esc(id)}">${esc(t(kunci))}</label><div class="ps-in">${ikon(ik, 18)}<input class="jm-isian" id="${esc(id)}" type="${esc(tipe)}" autocomplete="${esc(ac)}" maxlength="${esc(maks)}"></div><small class="pf-bantu ps-bantu"></small></div>`;
+function kartuAkunSaya() {
+  const gantiHtml = () => (S.ganti ? barisAkunHtml("buka", "surel", "ak.aju_judul", "gantisurel") : "");
+  const metiHtml = () => (S.surelMeti === null ? "" : barisAkunHtml("surel-meti", "surel", "ak.surel_meti"));
+  return kartu("orang", "ak.kartu", `<p class="prk-teks"><b>${esc(S.p.nama)}</b><br>${esc(S.p.kontak?.surel || "")}</p>${statusAjuHtml()}
+    <ul class="ps-sets">${barisAkunHtml("buka", "teks", "ak.ubah_nama", "nama")}${gantiHtml()}${barisAkunHtml("buka", "kunci", "ak.ganti_sandi", "keamanan")}${metiHtml()}</ul>${surelMetiHtml()}`);
+}
+function bukaGantiSurel() {
+  const menunggu = S.ganti?.[0]?.status === "baru";
+  buka({ judul: t("ak.aju_judul"), ik: "surel", form: "gantisurel", kaki: menunggu ? "tutup" : "simpan", simpanKunci: "ak.aju_kirim", isi: menunggu ? `${statusAjuHtml()}<p class="pf-bantu">${esc(t("ak.aju_tunggu"))}</p>` : `<p class="pf-bantu">${esc(t("ak.aju_ket"))}</p><div class="ps-grid">
+    ${gsMedanHtml("gsSurel", "ak.surel_baru", "surel", "email", "email", 120)}
+    ${gsMedanHtml("gsSandi", "pf.sandi.lama", "kunci", "password", "current-password", 128)}
+    ${gsMedanHtml("gsAlasan", "ak.alasan", "info", "text", "off", 200)}</div>` });
+}
+async function kirimGantiSurel() {
+  const surel = nilai("gsSurel").toLowerCase(), sandi = $("gsSandi").value, alasan = nilai("gsAlasan");
+  const salah = (m) => { const e = new GalatApi("salah-masukan", 422); e.pesanSendiri = m; throw e; };
+  if (!surel.includes("@") || !sandi || alasan.length < 5) salah(t("ak.aju_lengkapi"));
+  try { await api("/api/akun/ganti-surel", { metode: "POST", badan: { surel, sandi, alasan } }); }
+  catch (e) { if (e.status === 409) e.pesanSendiri = t("ak.aju_konflik"); throw e; }
+  await muatAkunKartu();
+}
+
 /* ---------- samping ---------- */
 /* satu daftar periksa dengan /saya (saya_cocok.js); di sini tiap butir diberi aksinya */
 const AKSI_LK = { foto: ["ganti-foto", ""], jabatan: ["buka", "diri"], organisasi: ["buka", "diri"], lokasi: ["buka", "diri"], bio: ["buka", "bio"], keahlian: ["buka", "ahli"], riwayat: ["tambah-rw", "pengalaman"], tautan: ["buka", "tautan"] };
@@ -181,7 +219,7 @@ function gambarSamping() {
   const set = kartu("kunci", "pf.set.judul", `<ul class="ps-sets">${baris("buka", "kunci", "pf.tab.privasi", 'data-bag="privasi"')}${baris("buka", "perisai", "pf.tab.keamanan", 'data-bag="keamanan"')}${p.foto ? baris("hapus-foto", "silang", "pf.foto.hapus") : ""}</ul>`);
   const kenal = S.kenal?.length ? kartu("orang", "pf.kenal.judul", `<ul class="ps-kenal">${S.kenal.map((o) => `<li><span class="ps-logo">${ikon("orang", 20)}</span><span><b>${esc(o.nama)}</b>${o.jabatan_terkini ? `<small>${esc(o.jabatan_terkini)}</small>` : ""}</span></li>`).join("")}</ul>`) : "";
   const survei = S.survei?.kartuIsiHtml() ? kartu("survei", "svt.judul", S.survei.kartuIsiHtml()) : "";
-  samping.innerHTML = lk + kta + survei + kartuKlaim() + set + kenal;
+  samping.innerHTML = kartuAkunSaya() + lk + kta + survei + kartuKlaim() + set + kenal;
   pasangKlaim();
 }
 function muatKenal() {
@@ -215,7 +253,7 @@ async function kirim(fn) {
   const btn = dlg.querySelector("[type=submit]");
   if (btn) { btn.disabled = true; btn.setAttribute("aria-busy", "true"); }
   try { await fn(); dlg.close(); await muat(); segar(); pesan("ok", t("pf.tersimpan")); }
-  catch (e) { galatDlg(e.status === 409 ? t("pf.riwayat.penuh") : e.status === 422 && dlg.querySelector("[data-form=nama]") ? t("prk.nama_422") : e.pesanSendiri || galatTeks(e.kode)); if (btn) { btn.disabled = false; btn.removeAttribute("aria-busy"); } }
+  catch (e) { galatDlg(e.pesanSendiri || (e.status === 409 ? t("pf.riwayat.penuh") : e.status === 422 && dlg.querySelector("[data-form=nama]") ? t("prk.nama_422") : galatTeks(e.kode))); if (btn) { btn.disabled = false; btn.removeAttribute("aria-busy"); } }
 }
 const simpanProfil = (badan) => api("/api/profil/saya", { metode: "PUT", badan });
 const nilai = (id) => $(id)?.value.trim() ?? "";
@@ -439,7 +477,7 @@ async function hapusFoto() {
   catch (e) { pesan("galat", galatTeks(e.kode)); }
 }
 
-/* ---------- kolom bersaran (sumber dimuat malas: organisasi 430 KB, proyek 390 KB; hasil dibatasi 8 baris) ---------- */
+/* ---------- kolom bersaran (sumber dimuat malas: indeks nama organisasi, proyek 390 KB; hasil dibatasi 8 baris) ---------- */
 const SUMBER = {
   org: async () => (S.orgs ??= namaOrganisasi().then((b) => b.map(([id, nama]) => ({ id, nama }))).catch(() => [])),
   proyek: async () => (S.proyek ??= fetch("/data/proyek.json").then((r) => r.json()).then((j) => j.baris.map((x) => ({ id: x.id, nama: namaProyek(x) }))).catch(() => [])),
@@ -470,8 +508,8 @@ function pasangCombo(input, daftarEl, sumber, pilih) {
 }
 
 /* ---------- peristiwa ---------- */
-const BUKA = { nama: bukaNama, diri: bukaDiri, bio: bukaBio, ahli: bukaAhli, bahasa: bukaBahasa, tautan: bukaTautan, privasi: bukaPrivasi, keamanan: bukaKeamanan, survei: () => S.survei?.bukaSurvei() };
-const KIRIM = { nama: kirimNama, diri: kirimDiri, bio: kirimBio, ahli: kirimAhli, bahasa: kirimBahasa, tautan: kirimTautan, riwayat: kirimRw, sandi: kirimSandi, foto: kirimFoto };
+const BUKA = { nama: bukaNama, diri: bukaDiri, bio: bukaBio, ahli: bukaAhli, bahasa: bukaBahasa, tautan: bukaTautan, privasi: bukaPrivasi, keamanan: bukaKeamanan, gantisurel: bukaGantiSurel, survei: () => S.survei?.bukaSurvei() };
+const KIRIM = { nama: kirimNama, diri: kirimDiri, bio: kirimBio, ahli: kirimAhli, bahasa: kirimBahasa, tautan: kirimTautan, riwayat: kirimRw, gantisurel: kirimGantiSurel, sandi: kirimSandi, foto: kirimFoto };
 
 async function gantiSampul() {
   const i = (sampulIndeks() + 1) % SAMPUL.length;
@@ -490,6 +528,7 @@ document.addEventListener("click", (e) => {
   const a = b.dataset.aksi;
   if (a === "buka") BUKA[b.dataset.bag]();
   else if (a === "tutup") tutupDlg();
+  else if (a === "surel-meti") modSurel().then((m) => m.bukaMintaSurel());
   else if (a.startsWith("totp-")) kTotp().then((m) => m.aksiTotp(a, b));
   else if (a === "survei") S.survei?.bukaSurvei();
   else if (a === "ganti-foto") $("fBerkasFoto").click();
@@ -543,8 +582,10 @@ try {
   await muatKlaim();
   gambarSampul(); segar();
   const h = location.hash.slice(1);
-  if (BUKA[h]) BUKA[h]();
+  if (BUKA[h] && h !== "gantisurel") BUKA[h]();
   nanti(muatKenal);
+  muatAkunKartu();
+  document.addEventListener("jm:surel", muatAkunKartu);
   kSurvei().then(async (m) => { await m.muatSurvei(); S.survei = m; gambarSamping(); if (h === "survei") m.bukaSurvei(); }).catch(() => {});
   const kid = new URLSearchParams(location.search).get("klaim");
   if (kid && S.klaim === null) orangData().then((b) => { const o = b.find((x) => x.id === kid); if (o) { Z.klaim = { id: o.id, nama: o.nama, bukti: "" }; gambarSamping(); $("kNama")?.scrollIntoView({ block: "center" }); } }).catch(() => {});

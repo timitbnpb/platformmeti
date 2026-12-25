@@ -2,7 +2,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { buatXlsx, buatDocx, crc32 } from "../public/inti/xlsx.js";
+import { buatXlsx, buatDocx, bacaAngka, crc32 } from "../public/inti/xlsx.js";
 
 // Pembaca zip "store" lewat direktori pusat; tiap entri dicek CRC, ukuran, dan header lokalnya.
 function bukaZip(b) {
@@ -40,4 +40,20 @@ test("docx: zip sah dan memuat baris", () => {
 
 test("ekspor /direktori tidak memuat pustaka dari luar (CSP script-src 'self')", () => {
   assert.doesNotMatch(readFileSync(new URL("../public/direktori/cetak.js", import.meta.url), "utf8"), /cdnjs|jsdelivr|unpkg|createElement\("script"\)/);
+});
+
+test("xlsx: teks angka menurut lokal jadi sel angka; kode, kolom id, dan teks berawalan = + - @ tetap teks; lembar Sumber", () => {
+  assert.deepEqual(bacaAngka("1.234,5", "id"), { n: 1234.5, s: 3 });
+  assert.deepEqual(bacaAngka("1,234", "en"), { n: 1234, s: 2 });
+  assert.deepEqual(bacaAngka("12%", "id"), { n: 0.12, s: 4 });
+  for (const t of ["007", "+62", "=1", "1,234.5", "2 MW", "1234567890123456"]) assert.equal(bacaAngka(t, "id"), null, t);
+  const z = bukaZip(buatXlsx({ lembar: [
+    { nama: "Data", kol: ["Kode wilayah", "MW", "Catatan"], baris: [["31", "1.500", "@x"], ["32", "-5", "-a"]], lokal: "id" },
+    { nama: "Sumber", kol: ["", ""], baris: [["Sumber", "ESDM"]] },
+  ] }));
+  const s = z.get("xl/worksheets/sheet1.xml");
+  assert.match(s, /<c r="A2" t="inlineStr">/);
+  assert.ok(s.includes('<c r="B2" s="2"><v>1500</v></c>') && s.includes('<c r="B3"><v>-5</v></c>'));
+  assert.ok(s.includes('<c r="C2" s="5" t="inlineStr">') && s.includes('<c r="C3" s="5" t="inlineStr">') && !s.includes("<f>"));
+  assert.match(z.get("xl/workbook.xml"), /name="Sumber"/);
 });

@@ -14,6 +14,7 @@ import { bagikanHtml } from "/inti/komponen.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { tautOrg } from "/inti/tautan.js";
 import { pasangResmi } from "/pustaka_resmi.js";
+import { perTahun, perKepakaran, puncakTahun } from "/asean_banding_hitung.js";
 
 const PER = 10; // 2 baris x 5 kartu
 const TUJUAN = ["riset", "kebijakan", "bisnis", "media", "lainnya"];
@@ -109,7 +110,7 @@ async function muat() {
     return d2;
   });
   docs.push(...ug);
-  D = { docs, byId: new Map(docs.map((d) => [d.id, d])) };
+  D = { docs, byId: new Map(docs.map((d) => [d.id, d])), dibangun: dasar.dibangun_pada };
 }
 
 /* ---------------------------------------------- url + filter --------------------------------------------- */
@@ -194,6 +195,28 @@ function gambarKisi() {
 function ubin() {
   const penerbit = new Set(D.docs.map((d) => d.penerbit)).size, unduh = D.docs.reduce((a, d) => a + d.n, 0);
   khUbin("khUbin", [{ ikon: "buku", nilai: angka(D.docs.length), label: t("pu.ubin.dok") }, { ikon: "direktori", nilai: angka(penerbit), label: t("pu.ubin.penerbit") }, { ikon: "unduh", nilai: angka(unduh), label: t("pu.ubin.unduh") }]);
+}
+
+/* ------------------------------------------------- grafik koleksi ------------------------------------------------- */
+let G = null; // grafik.js dimuat saat bagian mendekati layar
+function grafikKoleksi() {
+  const el = document.getElementById("puGrafik");
+  if (!G) return;
+  const th = perTahun(D.docs), kp = perKepakaran(D.docs), m = angka(D.docs.length);
+  if (!th.kolom.length || !kp.length) return;
+  const puncak = puncakTahun(th.kolom);
+  const items = [{ label: "<2000", v: th.sebelum, tip: `${t("arg.pu.sebelum")}: ${angka(th.sebelum)}` }, ...th.kolom.map((x) => ({ label: "'" + String(x.th).slice(2), sorot: puncak.th.includes(x.th), v: x.n, tip: `${x.th}: ${angka(x.n)}` }))];
+  const jT = t(puncak.th.length > 1 ? "arg.pu.th.judul_seri" : "arg.pu.th.judul", { th: new Intl.ListFormat(bahasa()).format(puncak.th.map(String)), n: angka(puncak.n), m }), jK = t("arg.pu.kp.judul", { k: labelTopik(kp[0].k), n: angka(kp[0].n), m });
+  const bagian = (id, ik, judul, isiHtml, catat) => `<section class="jm-ex" aria-labelledby="${esc(id)}"><header class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey">${ikon(ik, 14)}<span>${esc(t("arg.pu.ey"))}</span></span><h2 class="jm-ex-j" id="${esc(id)}">${esc(judul)}</h2></div></header><div class="jm-ex-bd">${isiHtml()}<p class="jm-bantu">${esc(catat)}</p><p class="jm-bantu">${esc(t("arg.pu.sumber", { tgl: tanggal(D.dibangun) }))}</p></div></section>`;
+  el.innerHTML = bagian("puGT", "tahun", jT, () => G.kolom(items, { label: jT }), t("arg.pu.th.catatan", { n: angka(th.bertanggal), m }))
+    + bagian("puGK", "topik", jK, () => G.batang(kp.map((x) => ({ label: labelTopik(x.k), v: x.n })), { label: jK }), t("arg.pu.kp.catatan", { n: angka(D.docs.filter((d) => (d.kepakaran || []).length).length), m }));
+}
+function pasangGrafik() {
+  const muatG = async () => { try { G = await import("/grafik.js"); grafikKoleksi(); } catch { document.getElementById("puGrafik").innerHTML = galatHtml("layanan"); } };
+  document.addEventListener("jm:bahasa", grafikKoleksi);
+  if (!window.IntersectionObserver) return muatG();
+  const o = new IntersectionObserver((x) => { if (x.some((i) => i.isIntersecting)) { o.disconnect(); muatG(); } }, { rootMargin: "600px" });
+  o.observe(document.getElementById("puGrafik"));
 }
 
 /* ------------------------------------------------- modal detail ------------------------------------------------- */
@@ -437,6 +460,8 @@ function pasang() {
   document.getElementById("puAksi").innerHTML = aksiHtml();
   ubin(); gambarSaring(); gambarKisi(); pasang();
   nanti(pasangResmi);
+  pasangGrafik();
   nanti(pasangSetoran);
+  nanti(() => import("/buku_ebt.js").then((m) => m.pasangBuku(document.getElementById("puBuku"))));
   if (S.id && D.byId.has(S.id)) bukaDetail(S.id);
 })();

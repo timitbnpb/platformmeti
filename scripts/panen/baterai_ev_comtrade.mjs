@@ -30,7 +30,7 @@ export function ringkas(dir = DIR_BAWAAN) {
     const f = `${dir}${hs}_${alir}_${th}.json`; if (!fs.existsSync(f)) continue;
     const m = JSON.parse(fs.readFileSync(f, 'utf8')), d = m.data.find((r) => r.p === 0);
     const mitra = m.data.filter((r) => r.p !== 0 && r.v > 0).sort((a, b) => b.v - a.v).slice(0, 5).map((r) => ({ kode: r.p, usd: Math.round(r.v) }));
-    out.push({ hs, alir: alir === 'M' ? 'impor' : 'ekspor', tahun: th, usd: d ? Math.round(d.v) : mitra.reduce((a, r) => a + r.usd, 0), kg: d ? Math.round(d.w || 0) : null, mitra, tanggal: m.ambil });
+    out.push({ hs, alir: alir === 'M' ? 'impor' : 'ekspor', tahun: th, usd: d ? Math.round(d.v) : mitra.reduce((a, r) => a + r.usd, 0), kg: d && d.w ? Math.round(d.w || 0) : null, mitra, tanggal: m.ambil });
   }
   return out;
 }

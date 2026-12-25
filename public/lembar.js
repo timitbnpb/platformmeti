@@ -7,6 +7,7 @@ import { esc, ikon, nanti, hantuHtml, galatHtml, kosongHtml } from "/inti/umum.j
 import { exHtml, pilihHtml, pasangAngkaLain } from "/inti/komponen.js";
 import { buktiHtml, estPil } from "/inti/bukti.js";
 import { butirLembar, teksSalin } from "/inti/lembar_teks.js";
+import { tombolPosterHtml } from "/inti/poster_hitung.js";
 
 const akar = document.getElementById("lbIsi");
 const S = { d: null, ref: new URLSearchParams(location.search).get("j") || "indonesia", kutip: bahasaData() };
@@ -41,7 +42,8 @@ function gambar() {
   if (!el) return;
   if (!l) { el.innerHTML = kosongHtml("lb.tak_ada"); return; }
   const b = bahasaData(), f = fUntuk(b), butir = butirLembar(l, b, f);
-  el.innerHTML = exHtml({ id: "lbAngka", ikon: "ringkasan", topik: t("lb.jenis." + l.jenis), judulHtml: esc(t("lb.j", { nama: namaL(l) })),
+  document.title = t("lb.title_n", { nama: namaL(l) });
+  el.innerHTML = exHtml({ id: "lbAngka", ikon: "ringkasan", topik: t("lb.jenis." + l.jenis), judulHtml: esc(t("lb.j", { nama: namaL(l) })), aksiHtml: tombolPosterHtml(l.ref),
     subHtml: `<span class="lb-beku">${ikon("kalender", 14)}<span>${esc(t("lb.per", { tgl: tanggal(l.tanggal_beku) }))}</span></span>`,
     isiHtml: `<div class="lb-kisi">${butir.map((x) => kartuHtml(x)).join("")}</div>${l.kurang ? `<p class="lb-catat">${ikon("info", 16)}<span>${esc(t("lb.kurang"))}</span></p>` : ""}<p class="lb-catat">${ikon("info", 16)}<span>${esc(t("lb.est_d"))}</span></p>` })
     + exHtml({ id: "lbKutip", ikon: "kutip", topik: t("lb.kutip.ey"), judulHtml: esc(t("lb.kutip.j")), subHtml: esc(t("lb.kutip.d")),

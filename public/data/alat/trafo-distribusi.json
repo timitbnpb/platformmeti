@@ -1,0 +1,529 @@
+{
+ "id": "trafo-distribusi",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Trafo distribusi",
+  "en": "Distribution transformer"
+ },
+ "apa": {
+  "id": "Alat di tiang atau di gardu kecil yang menurunkan listrik 20.000 volt menjadi 400 volt untuk rumah dan usaha.",
+  "en": "A unit on a pole or in a small substation that steps 20,000 volts down to 400 volts for homes and businesses."
+ },
+ "guna": {
+  "id": "Menyambungkan jaringan distribusi ke pemakai. Di PLTS atau PLTMH skala kecil, trafo jenis ini juga menaikkan tegangan keluaran pembangkit ke jaringan 20 kV.",
+  "en": "Links the distribution grid to users. In small solar or hydro plants the same kind of unit steps the plant output up to the 20 kV grid."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Listrik 20 kV masuk lewat tiga bushing tegangan menengah.",
+    "en": "20 kV power enters through the three medium voltage bushings."
+   },
+   "sorot": [
+    "bushing_tm"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Arus bolak-balik di kumparan tegangan menengah membangkitkan medan magnet yang berubah-ubah.",
+    "en": "Alternating current in the medium voltage winding creates a changing magnetic field."
+   },
+   "sorot": [
+    "kumparan_tm"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Inti besi mengarahkan medan itu ke kumparan tegangan rendah.",
+    "en": "The iron core guides that field into the low voltage winding."
+   },
+   "sorot": [
+    "inti"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Kumparan tegangan rendah lilitannya lebih sedikit, sehingga tegangan yang timbul juga lebih kecil, yaitu 400 volt.",
+    "en": "The low voltage winding has fewer turns, so it produces a smaller voltage: 400 volts."
+   },
+   "sorot": [
+    "kumparan_tr"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Listrik 400 V keluar lewat empat bushing: tiga fasa dan satu netral.",
+    "en": "400 V power leaves through four bushings: three phases and neutral."
+   },
+   "sorot": [
+    "bushing_tr"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Minyak menyerap panas dari kumparan dan melepaskannya lewat sirip.",
+    "en": "Oil takes heat from the windings and sheds it through the fins."
+   },
+   "sorot": [
+    "minyak",
+    "sirip"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "tangki",
+   "nama": {
+    "id": "Tangki",
+    "en": "Tank"
+   },
+   "ket": {
+    "id": "Wadah baja berisi bagian aktif dan minyak.",
+    "en": "Steel box holding the active part and the oil."
+   }
+  },
+  {
+   "kunci": "sirip",
+   "nama": {
+    "id": "Sirip pendingin",
+    "en": "Cooling fins"
+   },
+   "ket": {
+    "id": "Memperluas permukaan supaya panas minyak cepat lepas ke udara.",
+    "en": "Extra surface so heat leaves the oil faster."
+   }
+  },
+  {
+   "kunci": "tutup",
+   "nama": {
+    "id": "Tutup tangki",
+    "en": "Tank cover"
+   },
+   "ket": {
+    "id": "Dibaut rapat ke tangki dan menjadi dudukan bushing.",
+    "en": "Bolted to the tank; the bushings sit on it."
+   }
+  },
+  {
+   "kunci": "inti",
+   "nama": {
+    "id": "Inti besi",
+    "en": "Iron core"
+   },
+   "ket": {
+    "id": "Tumpukan lempeng baja tipis berkaki tiga, satu kaki per fasa.",
+    "en": "Stack of thin steel sheets with three limbs, one per phase."
+   }
+  },
+  {
+   "kunci": "kumparan_tr",
+   "nama": {
+    "id": "Kumparan tegangan rendah",
+    "en": "Low voltage winding"
+   },
+   "ket": {
+    "id": "Lilitan di dekat inti, sisi 400 V.",
+    "en": "Winding next to the core, the 400 V side."
+   }
+  },
+  {
+   "kunci": "kumparan_tm",
+   "nama": {
+    "id": "Kumparan tegangan menengah",
+    "en": "Medium voltage winding"
+   },
+   "ket": {
+    "id": "Lilitan luar dengan banyak putaran, sisi 20 kV.",
+    "en": "Outer winding with many turns, the 20 kV side."
+   }
+  },
+  {
+   "kunci": "bushing_tm",
+   "nama": {
+    "id": "Bushing tegangan menengah",
+    "en": "Medium voltage bushings"
+   },
+   "ket": {
+    "id": "Isolator porselen yang membawa penghantar 20 kV menembus tutup.",
+    "en": "Porcelain insulators that take the 20 kV conductors through the cover."
+   }
+  },
+  {
+   "kunci": "bushing_tr",
+   "nama": {
+    "id": "Bushing tegangan rendah",
+    "en": "Low voltage bushings"
+   },
+   "ket": {
+    "id": "Tiga fasa dan netral sisi 400 V.",
+    "en": "Three phases and neutral on the 400 V side."
+   }
+  },
+  {
+   "kunci": "sadapan",
+   "nama": {
+    "id": "Pengatur sadapan",
+    "en": "Tap changer"
+   },
+   "ket": {
+    "id": "Sakelar untuk menggeser jumlah lilitan sedikit, agar tegangan keluar sesuai.",
+    "en": "Switch that shifts the number of turns slightly to correct the output voltage."
+   }
+  },
+  {
+   "kunci": "konservator",
+   "nama": {
+    "id": "Konservator",
+    "en": "Conservator"
+   },
+   "ket": {
+    "id": "Tangki kecil yang menampung minyak saat memuai. Trafo kedap rapat tidak memakainya.",
+    "en": "Small tank that takes the oil when it expands. Hermetically sealed units have none."
+   }
+  },
+  {
+   "kunci": "penunjuk_minyak",
+   "nama": {
+    "id": "Penunjuk tinggi minyak",
+    "en": "Oil level gauge"
+   },
+   "ket": {
+    "id": "Jendela untuk memeriksa apakah minyak masih cukup.",
+    "en": "Window to check that there is still enough oil."
+   }
+  },
+  {
+   "kunci": "pernapasan",
+   "nama": {
+    "id": "Tabung pernapasan",
+    "en": "Breather"
+   },
+   "ket": {
+    "id": "Berisi silika gel yang mengeringkan udara yang masuk ke konservator.",
+    "en": "Silica gel that dries the air drawn into the conservator."
+   }
+  },
+  {
+   "kunci": "minyak",
+   "nama": {
+    "id": "Minyak trafo",
+    "en": "Transformer oil"
+   },
+   "ket": {
+    "id": "Mengisolasi dan mendinginkan.",
+    "en": "Insulates and cools."
+   }
+  },
+  {
+   "kunci": "rel_dudukan",
+   "nama": {
+    "id": "Rel dudukan",
+    "en": "Base channels"
+   },
+   "ket": {
+    "id": "Dua profil baja untuk menaruh trafo di tiang atau pondasi.",
+    "en": "Two steel channels for mounting on a pole platform or pad."
+   }
+  },
+  {
+   "kunci": "terminal_bumi",
+   "nama": {
+    "id": "Terminal pembumian",
+    "en": "Earthing terminal"
+   },
+   "ket": {
+    "id": "Menghubungkan badan trafo ke tanah.",
+    "en": "Connects the body of the transformer to earth."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Terendam minyak",
+    "en": "Oil immersed"
+   },
+   "kelebihan": {
+    "id": "Jenis utama untuk jaringan distribusi, dipasang di tiang atau di tanah.",
+    "en": "The main type on distribution grids, pole or ground mounted."
+   },
+   "kekurangan": {
+    "id": "Minyak mineral bisa terbakar dan harus dijaga dari bocor.",
+    "en": "Mineral oil can burn and leaks must be prevented."
+   },
+   "angka": {
+    "id": "PLN: 25 sampai 1.000 kVA",
+    "en": "PLN units: 25 to 1,000 kVA"
+   },
+   "sumber": [
+    "bnd"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kering (resin cor)",
+    "en": "Dry type (cast resin)"
+   },
+   "kelebihan": {
+    "id": "Tanpa minyak.",
+    "en": "No oil."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "hitachi"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Jaringan PLN di luar gedung, di tiang",
+    "en": "PLN grid outdoors, on a pole"
+   },
+   "jenis": {
+    "id": "Terendam minyak sesuai SPLN",
+    "en": "Oil immersed to SPLN"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Di dalam gedung atau tempat yang menghindari minyak",
+    "en": "Inside a building or where oil is unwanted"
+   },
+   "jenis": {
+    "id": "Kering",
+    "en": "Dry type"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Daya di atas kelas distribusi, di gardu induk",
+    "en": "Above distribution ratings, in a grid substation"
+   },
+   "jenis": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Jaringan 20 kV",
+    "en": "20 kV line"
+   }
+  },
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Pengaman lebur dan penangkal petir",
+    "en": "Fuse cutout and surge arrester"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Panel tegangan rendah",
+    "en": "Low voltage panel"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Meter listrik pelanggan",
+    "en": "Customer meter"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "PT Bambang Djaja (B&D Transformer)",
+   "negara": "ID",
+   "sumber": [
+    "bnd"
+   ]
+  },
+  {
+   "nama": "PT Trafoindo Prima Perkasa",
+   "negara": "ID",
+   "sumber": [
+    "trafoindo"
+   ]
+  },
+  {
+   "nama": "Hitachi Energy",
+   "negara": "CH",
+   "org_id": "en_e52b2c7f68",
+   "sumber": [
+    "hitachi"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Daya pengenal untuk jaringan PLN",
+    "en": "Ratings for the PLN grid"
+   },
+   "nilai": {
+    "id": "25 sampai 1.000 kVA",
+    "en": "25 to 1,000 kVA"
+   },
+   "sumber": [
+    "bnd"
+   ]
+  },
+  {
+   "label": {
+    "id": "Tegangan dan hubungan lilitan umum",
+    "en": "Common voltage and vector group"
+   },
+   "nilai": {
+    "id": "20 kV ke 400 V, Dyn5",
+    "en": "20 kV to 400 V, Dyn5"
+   },
+   "sumber": [
+    "bnd"
+   ]
+  },
+  {
+   "label": {
+    "id": "Ukuran dan berat per daya",
+    "en": "Size and weight per rating"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga per unit",
+    "en": "Unit price"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 60076-1:2011",
+   "ket": {
+    "id": "Ketentuan umum trafo daya.",
+    "en": "General requirements for power transformers."
+   },
+   "sumber": [
+    "iec60076"
+   ]
+  },
+  {
+   "kode": "SPLN",
+   "ket": {
+    "id": "Standar PLN yang dipakai pabrikan untuk trafo distribusi 25 sampai 1.000 kVA.",
+    "en": "PLN standard that manufacturers follow for 25 to 1,000 kVA distribution units."
+   },
+   "sumber": [
+    "bnd"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": {
+    "id": "Rata-rata 32 tahun, paling lama 60 tahun (asumsi Departemen Energi AS)",
+    "en": "32 years on average, 60 at most (US Department of Energy assumption)"
+   },
+   "sumber": [
+    "doe"
+   ]
+  },
+  {
+   "label": {
+    "id": "Yang mempercepat penggantian",
+    "en": "What brings replacement forward"
+   },
+   "nilai": {
+    "id": "Beban yang lebih berat, misalnya karena elektrifikasi",
+    "en": "Heavier loading, for example from electrification"
+   },
+   "sumber": [
+    "doe"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Bahaya",
+    "en": "Hazard"
+   },
+   "nilai": {
+    "id": "Tegangan 20 kV mematikan. Trafo lama berisi askarel mengandung PCB 40 sampai 60% (buatan AS 1929 sampai 1978).",
+    "en": "20 kV is lethal. Old askarel units hold 40 to 60% PCB (made in the US 1929 to 1978)."
+   },
+   "sumber": [
+    "epa"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "bnd": {
+   "judul": "B&D Transformer, Distribution Transformers for MV Electricity Networks",
+   "url": "https://bambangdjaja.com/id/distribution-transformer-mv/",
+   "diakses": "2026-12-25"
+  },
+  "trafoindo": {
+   "judul": {"id": "Listrik Indonesia, profil produk Trafoindo", "en": "Listrik Indonesia, Trafoindo product profile (in Indonesian)"},
+   "url": "https://listrikindonesia.com/detail/21280/bukan-cuma-bikin-trafo-ini-cara-trafoindo-bangun-solusi-kelistrikan-terintegrasi",
+   "tanggal": "2026-09-24",
+   "diakses": "2026-12-25"
+  },
+  "hitachi": {
+   "judul": "Hitachi Energy, Distribution and Traction Transformers",
+   "url": "https://www.hitachienergy.com/us/en/products-and-solutions/transformers/distribution-transformers",
+   "diakses": "2026-12-25"
+  },
+  "iec60076": {
+   "judul": "IEC Webstore, IEC 60076-1:2011",
+   "url": "https://webstore.iec.ch/en/publication/588",
+   "diakses": "2026-12-25"
+  },
+  "doe": {
+   "judul": {"id": "US DOE, aturan efisiensi trafo distribusi, bagian 8 umur pakai", "en": "US DOE, distribution transformer efficiency rule, section 8 on service life"},
+   "url": "https://www.energy.gov/sites/default/files/2024-04/dt_ecs_fr.pdf",
+   "tanggal": "2024-04",
+   "diakses": "2026-12-25"
+  },
+  "epa": {
+   "judul": "US EPA, PCB Inspection Manual",
+   "url": "https://www.epa.gov/sites/default/files/2013-09/documents/pcbinspectmanual.pdf",
+   "diakses": "2026-12-25"
+  }
+ }
+}

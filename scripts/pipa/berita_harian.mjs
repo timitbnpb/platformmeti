@@ -8,6 +8,7 @@ import path from 'node:path';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { bukanAntara, kepakaranDari, norm } from '../panen/berita.mjs';
+import { beritaRelevan } from '../../public/inti/berita_saring.js';
 import { wilayahDari } from '../panen/berita_wilayah.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -32,7 +33,7 @@ export function relevan(a) {
 
 export function gabung(lama, baruMentah, kini) {
   const ada = new Set(lama.baris.map((b) => b.id)), tambah = [];
-  for (const a of baruMentah.filter(bukanAntara).filter(relevan)) {
+  for (const a of baruMentah.filter(bukanAntara).filter(relevan).filter(beritaRelevan)) {
     if (ada.has(a.id) || !/^https:\/\//.test(a.url || '') || !a.judul || !a.terbit) continue;
     ada.add(a.id);
     const w = wilayahDari(a.judul), kp = kepakaranDari(a.judul);

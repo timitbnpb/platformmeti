@@ -80,7 +80,7 @@ a.jm-pj-pk:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
 .jm-pj-pk-bar{flex:1}
 .jm-pj-tumpuk{display:flex;height:8px;border-radius:var(--r-pil);overflow:hidden;background:var(--surface)}
 .jm-pj-tumpuk i{display:block;height:100%}
-.jm-pj-s-rencana{background:var(--data3)}.jm-pj-s-izin{background:var(--data5)}.jm-pj-s-pendanaan{background:var(--data1)}.jm-pj-s-konstruksi{background:var(--warn)}.jm-pj-s-ditunda{background:var(--data4)}.jm-pj-s-beroperasi{background:var(--ok)}.jm-pj-s-tidak-diketahui{background:var(--line-ctl)}
+.jm-pj-s-rencana{background:var(--data3)}.jm-pj-s-pembiayaan{background:var(--ink2)}.jm-pj-s-izin{background:var(--data5)}.jm-pj-s-pendanaan{background:var(--data1)}.jm-pj-s-konstruksi{background:var(--warn)}.jm-pj-s-ditunda{background:var(--data4)}.jm-pj-s-beroperasi{background:var(--ok)}.jm-pj-s-tidak-diketahui{background:var(--line-ctl)}
 .jm-pj-leg{list-style:none;margin:8px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px 12px;font-size:var(--t-kecil);color:var(--ink2)}
 .jm-pj-leg li{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
 .jm-pj-leg li>span:not([class*="jm-pil"]){width:8px;height:8px;border-radius:50%}

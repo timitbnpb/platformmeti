@@ -1,7 +1,7 @@
 /* /angin: pembantu bersama semua tab. Data baru ada di angin.json (rujukan id + butir bersumber); data yang sudah ada (proyek_terpadu, ruptl, lelang, regulasi, isu,
    organisasi, global/pemasok_lain, global/logistik, global/potensi_atlas, peluang, dagang_komponen, topik/bayu) DIRUJUK saat runtime, tidak disalin.
    Tiap berkas dimuat malas oleh tab yang memerlukannya; yang tidak ada menjadi null dan tab menampilkan keadaan kosong. */
-import { t, ada, tanggal } from "/i18n.js";
+import { t, ada, tanggal, bahasaData } from "/i18n.js";
 import { D as R, ex, bukti, luar, bendera, namaNegara, chip, warnaIdx, kosongTab, catatan, daftarCelah, urlGet, urlSet, num, esc, ikon, logoHtml } from "/rg3_umum.js";
 import { tautOrg, tautProvinsi, tautRegulasi, siapTautan, naikkan } from "/inti/tautan.js";
 import { tabel, batangSvg, kolomSvg, tipHtml } from "/info_hijau.js";
@@ -16,7 +16,7 @@ export function muat(kunci) {
   return Promise.all(kunci.map((k) => (janji[k] ||= fetch("/data/" + BERKAS[k], { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((v) => { B[k] = v; if (k === "org") R.orgAda = new Set((v?.baris || []).map((b) => b.id)); return v; }))));
 }
 export const bahasa = () => (document.documentElement.lang !== "id" ? "en" : "id");
-export const tx = (o) => (o && typeof o === "object" ? o[bahasa()] || o.id || "" : o ?? "");
+export const tx = (o) => (o && typeof o === "object" ? o[bahasaData()] || o.id || "" : o ?? "");
 export const src = (id) => (B.ang?.sumber || []).find((s) => s.id === id) || null;
 /** Lencana bukti satu butir: tingkat dari butir, penerbit + tanggal dari sumbernya. */
 export const buktiS = (id, tingkat) => { const s = src(id), k = tingkat || s?.tingkat_bukti; return bukti(k === "editorial" ? "kajian" : k, { sumber: s?.penerbit || "", tanggal: s?.tanggal_periksa || "", cara: s?.judul || "" }); };

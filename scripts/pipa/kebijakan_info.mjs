@@ -23,6 +23,10 @@ export function bangun(d) {
     if (ada) { ada.url ||= URL_OK(r.tautan || r.sumber?.url); ada.instansi = r.instansi || ada.instansi; continue; }
     pelacak.push({ id: r.id, jenis: r.jenis || 'ruu', nama: r.nama || r.judul, instansi: r.instansi || 'DPR RI', tahap: r.tahap, tanggal: r.tanggal || null, url: URL_OK(r.tautan || r.sumber?.url), label: r.sumber?.label || null, catatan: r.catatan || null, dpr_terverifikasi: false, langkah: r.langkah || ['usul', 'prolegnas', 'pembahasan', 'pengesahan', 'diundangkan'] });
   }
+  // RUU EBET: sumber resmi yang sama dengan /dpr-energi (Parlementaria DPR RI), dipisah dari tahap menurut arsip METI
+  const ebet = pelacak.find((x) => x.id === 'ruu-ebet'), sm = d.dpr_energi?.sumber;
+  const dpr = sm && (Array.isArray(sm) ? sm.find((x) => x.id === 'dpr_ebet') : sm.dpr_ebet);
+  if (ebet && dpr) Object.assign(ebet, { url: dpr.url, label: dpr.media, resmi: { id: 'Resmi (Parlementaria DPR RI, 14 Agu 2026): masuk prioritas Prolegnas 2026, target selesai 2026. Tahap pembahasan menurut arsip agenda METI dan berita.', en: 'Official (DPR RI Parlementaria, 14 Aug 2026): on the 2026 Prolegnas priority list, targeted for completion in 2026. The deliberation stage comes from METI agenda records and news.' } });
   const program = d.program_analisis.baris.map((p) => ({
     kode: p.kode, nama: p.nama, tahap: p.tahap, tahap_ket: p.tahap_ket,
     dasar: (p.dasar_hukum || []).map((h) => ({ nama: h.nama, status: h.status, url: URL_OK(h.url_sumber || h.url_pdf) })).filter((h) => h.nama),
@@ -58,7 +62,7 @@ export function bangun(d) {
   };
 }
 export function muat() {
-  return { kebijakan_proses: baca('kebijakan_proses.json'), konsultasi: baca('konsultasi.json'), program_analisis: baca('program_analisis.json'), kalender: baca('kalender.json'), regulasi: baca('regulasi.json'), asean_energi: baca('asean_energi.json'), target: baca('target.json'), jetp_cipp: baca('jetp_cipp.json') };
+  return { kebijakan_proses: baca('kebijakan_proses.json'), konsultasi: baca('konsultasi.json'), program_analisis: baca('program_analisis.json'), kalender: baca('kalender.json'), regulasi: baca('regulasi.json'), asean_energi: baca('asean_energi.json'), target: baca('target.json'), jetp_cipp: baca('jetp_cipp.json'), dpr_energi: baca('dpr_energi.json') };
 }
 if (process.argv[1] === new URL(import.meta.url).pathname) {
   const o = bangun(muat());

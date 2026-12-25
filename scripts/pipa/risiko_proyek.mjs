@@ -36,9 +36,13 @@ export function skor(m) {
   const b = m.bahaya && typeof m.bahaya.multi === 'number' ? m.bahaya.multi : tunggal.length ? tunggal.reduce((a, [, v]) => a + v, 0) / tunggal.length : null;
   if (typeof b === 'number') komp.bahaya = { v: Math.round(b * 100), ket: typeof m.bahaya.multi === 'number' ? 'multi' : 'rata-rata', rinci: Object.fromEntries(tunggal) };
   else keluar.push('bahaya');
+  // satu lapis saja yang menjawab dan hasilnya nol bukan bukti aman: komponen dikeluarkan
+  const bahayaTipis = typeof m.bahaya?.multi !== 'number' && tunggal.length < 2;
+  if (bahayaTipis && komp.bahaya && komp.bahaya.v === 0) { delete komp.bahaya; keluar.push('bahaya'); }
   const ada = Object.keys(komp), w = ada.reduce((s, k) => s + BOBOT[k], 0);
   if (ada.length < 2) return { skor: null, kelas: null, komponen: komp, dikeluarkan: keluar };
   const s = Math.round(ada.reduce((a, k) => a + BOBOT[k] * komp[k].v, 0) / w);
+  if (s === 0 && bahayaTipis) return { skor: null, kelas: null, komponen: komp, dikeluarkan: keluar }; // belum cukup data, bukan "rendah"
   return { skor: s, kelas: kelasSkor(s), komponen: komp, dikeluarkan: keluar };
 }
 
@@ -61,9 +65,9 @@ export function bangun() {
   return {
     lapis: 'risiko_proyek', dibangun_pada: new Date().toISOString().slice(0, 10), tanggal_ambil: mentah.tanggal_ambil, tingkat_bukti: 'kajian',
     meta: {
-      jumlah: baris.length, tak_dinilai: terpadu.baris.filter((r) => !r.ragu && !mentah.titik[r.id]).length, dinilai: dinilai.length, bobot: BOBOT, ambang: Object.fromEntries(AMBANG), status_bobot: 'Hipotesis',
+      jumlah: baris.length, tak_dinilai: terpadu.baris.filter((r) => !r.ragu && !mentah.titik[r.id]).length, dinilai: dinilai.length, belum_cukup: baris.length - dinilai.length, bobot: BOBOT, ambang: Object.fromEntries(AMBANG), status_bobot: 'Hipotesis',
       nilai_hutan: NILAI_HUTAN,
-      metode: 'Skor 0-100 = rata-rata berbobot komponen yang punya data: kawasan hutan (konservasi dan lindung 100, produksi tetap dan terbatas 50, produksi konversi 30, areal penggunaan lain 0), gambut (intensitas piksel GFW 0-100), wilayah adat LandMark (kena 100; tanpa poligon tidak dihitung karena cakupan belum lengkap), indeks multi-bahaya InaRISK (0-1 dikali 100). Komponen tanpa data dikeluarkan dan bobot sisa dinormalkan; minimal dua komponen. Bobot dan ambang kelas Hipotesis; hasil EST: titik berpresisi kabupaten (pusat perkiraan) dapat meleset beberapa kilometer, dan titik berpresisi provinsi tidak dinilai.',
+      metode: 'Skor 0-100 = rata-rata berbobot komponen yang punya data: kawasan hutan (konservasi dan lindung 100, produksi tetap dan terbatas 50, produksi konversi 30, areal penggunaan lain 0), gambut (intensitas piksel GFW 0-100), wilayah adat LandMark (kena 100; tanpa poligon tidak dihitung karena cakupan belum lengkap), indeks multi-bahaya InaRISK (0-1 dikali 100). Komponen tanpa data dikeluarkan dan bobot sisa dinormalkan; minimal dua komponen. Skor nol tanpa bacaan bahaya yang memadai (kurang dari dua lapis InaRISK) tidak diberi kelas: belum cukup data. Bobot dan ambang kelas Hipotesis; hasil EST: titik berpresisi kabupaten (pusat perkiraan) dapat meleset beberapa kilometer, dan titik berpresisi provinsi tidak dinilai.',
       sumber: [
         { id: 'hutan', judul: 'Kawasan hutan Indonesia (KLHK), ubin vektor idn_forest_area v201709', penerbit: 'KLHK via Global Forest Watch', url: mentah.lapis.hutan.url, lisensi: mentah.lapis.hutan.lisensi },
         { id: 'gambut', judul: 'Global peatland extent (gfw_peatlands v20230302)', penerbit: 'Global Forest Watch / Greifswald Mire Centre dan mitra', url: mentah.lapis.gambut.url, lisensi: mentah.lapis.gambut.lisensi },

@@ -1,11 +1,23 @@
 /* Pembantu bersama tab admin baru (koreksi, audit, kesehatan, statistik, konten beranda). */
 import { t, angka } from "/i18n.js";
-import { esc, ikon, galatHtml } from "/inti/umum.js";
+import { esc, api, ikon, galatHtml } from "/inti/umum.js";
 import { khSisi } from "/inti/kh.js";
 
 const simpan = {};
 /** Muat /data/<nama>.json sekali. */
 export const data = (nama) => (simpan[nama] ||= fetch(`/data/${nama}.json`).then((r) => { if (!r.ok) throw new Error(nama); return r.json(); }).catch((e) => { delete simpan[nama]; throw e; }));
+
+/** Semua halaman antrean berhalaman ({baris, total}) supaya cari, saringan, dan urut berlaku pada data penuh. ponytail: maks 20 halaman (1000 baris); saring di server bila antrean lebih panjang. */
+export async function semuaHalaman(url, opsi) {
+  const baris = [];
+  let d;
+  for (let hal = 1; hal <= 20; hal++) {
+    d = await api(url(hal), opsi);
+    baris.push(...(d.baris || []));
+    if (!d.baris?.length || baris.length >= (d.total ?? baris.length)) break;
+  }
+  return { ...d, baris };
+}
 
 /** Kepala tab standar (.jm-kh): sisi kanan = ubin angka nyata tab itu, dipasang lewat ubinKepala() setelah data datang. */
 export const kepalaTab = (ik, ey, j, d) => `<section class="jm-kh jm-kh-satu jm-kh-tab"><div class="jm-kh-teks"><p class="jm-kh-ey">${ikon(ik, 16)}<span>${esc(t(ey))}</span></p><h2>${esc(t(j))}</h2><p class="jm-kh-lead">${esc(t(d))}</p></div></section>`;

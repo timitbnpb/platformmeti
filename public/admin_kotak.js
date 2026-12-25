@@ -1,17 +1,17 @@
 /* /admin: tab Kotak masuk kurasi terpadu. Satu antrean untuk semua yang menunggu putusan kurator/admin.
    Butir D1 dari GET /api/admin/kotak (hitungan + penugasan); butir statis dibaca klien dari JSON publik (tanpa panggilan server).
    Tombol hanya mengarah ke alat yang sudah ada; satu-satunya tulisan di sini adalah "ambil/lepas butir" (kotak_tugas).
-   INP: ubin saring dan nomor halaman berubah seketika; render tabel menyusul lewat nanti(). */
+   INP: ubin saring berubah seketika; cari, saringan, urut, dan halaman diurus tabel bersama (admin_tabel.js). */
 import { t, angka } from "/i18n.js";
-import { esc, api, nanti, hantuHtml, kosongHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { esc, api, nanti, hantuHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
+import { pasangTabel } from "/admin_tabel.js";
 import { data, kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
 
-const PER = 25, HARI = 86400;
+const HARI = 86400;
 /* [jenis, ikon, sumber, alat tujuan]. sumber d1 = tabel antrean di D1; data = berkas JSON publik. */
 const JENIS = [
   ["koreksi", "ubah", "d1", "/admin?tab=koreksi"], ["portal", "centang", "d1", "/admin?tab=portal"], ["surel", "surel", "d1", "/admin?tab=surel"],
-  ["pendaftaran", "orang", "d1", "/admin?tab=persetujuan"], ["lowongan", "kartu", "d1", "/kerja"],
+  ["gantisurel", "surel", "d1", "/admin?tab=akun"], ["pendaftaran", "orang", "d1", "/admin?tab=persetujuan"], ["lowongan", "kartu", "d1", "/kerja"], ["tulisan", "daftar", "d1", "/otorisasi#redaksi"],
   ["setoran", "unggah", "d1", "/admin?tab=setoran"], ["halaman", "gedung", "d1", "/admin?tab=halaman"], ["surat", "surel", "d1", "/admin?tab=surat"],
   ["diskusi", "diskusi", "d1", "/admin?tab=diskusi"], ["suara", "survei", "d1", "/admin?tab=suara"], ["saran", "kutip", "d1", "/admin?tab=saran"], ["eventusul", "tiket", "d1", "/admin?tab=eventusul"],
   ["bayar_acara", "kartu", "d1", "/admin?tab=event"], ["pokja", "sambung", "d1", "/admin?tab=pokja"], ["sertifikat", "medali", "d1", "/admin?tab=sertifikat"],
@@ -51,37 +51,45 @@ const muatStatis = async () => {
 };
 
 export function panelKotak(panel) {
-  const S = { jenis: "", urut: "tua", hal: 1, butir: [], tugas: new Map(), saya: 0, hitungD1: {}, galat: null };
+  const S = { jenis: "", butir: [], tugas: new Map(), saya: 0, hitungD1: {}, galat: null };
+  let tabel = null;
   panel.innerHTML = `${kepalaTab("lonceng", "kt.ey", "kt.j", "kt.d")}<div id="ktPesan" aria-live="polite"></div><div id="ktUbin" class="jm-kt-ubin">${hantuHtml(2)}</div>
-    <div class="jm-bar jm-adm-bar1"><select data-ikon="urut" class="jm-pilih" id="ktUrut" aria-label="${esc(t("kt.urut"))}"><option value="tua">${esc(t("kt.urut.tua"))}</option><option value="baru">${esc(t("kt.urut.baru"))}</option></select></div>
-    <div id="ktDaftar" aria-live="polite"></div><div class="jm-hal" id="ktHal"></div>`;
+    <div id="ktDaftar" aria-live="polite"></div>`;
   const $ = (i) => panel.querySelector("#" + i);
   const kini = () => Math.floor(Date.now() / 1000);
+  const gagal = (er) => { $("ktPesan").innerHTML = pesanHtml("galat", er.status === 409 ? t("kt.diambil") : galatTeks(er.kode || "umum")); };
+  const ubahTugas = (a, jenis, butir) => (a === "ambil" ? api("/api/admin/kotak/tugas", { metode: "PUT", badan: { jenis, butir } })
+    : api("/api/admin/kotak/tugas?" + new URLSearchParams({ jenis, butir }), { metode: "DELETE" }));
 
-  panel.addEventListener("change", (e) => { if (e.target.id === "ktUrut") { S.urut = e.target.value; S.hal = 1; nanti(gambar); } });
-  panel.addEventListener("click", async (e) => {
-    const b = e.target.closest("button"); if (!b) return;
-    if (b.dataset.hal) { S.hal = +b.dataset.hal; sorotHalaman(b, S.hal); nanti(gambar); return; }
-    if (b.dataset.jenis !== undefined) { S.jenis = S.jenis === b.dataset.jenis ? "" : b.dataset.jenis; S.hal = 1; ubin(); nanti(gambar); return; }
-    const a = b.dataset.aksi; if (a !== "ambil" && a !== "lepas") return;
+  // pendengar di anak panel (bukan #panel yang menetap), supaya tidak menumpuk tiap pindah tab
+  $("ktUbin").addEventListener("click", (e) => { const b = e.target.closest("[data-jenis]"); if (b) tabel?.setel("jenis", S.jenis === b.dataset.jenis ? "" : b.dataset.jenis); });
+  $("ktDaftar").addEventListener("click", async (e) => {
+    const b = e.target.closest("button"), a = b?.dataset.aksi;
+    if (a !== "ambil" && a !== "lepas") return;
     b.disabled = true;
-    try {
-      const [jenis, butir] = [b.dataset.j, b.dataset.b];
-      if (a === "ambil") await api("/api/admin/kotak/tugas", { metode: "PUT", badan: { jenis, butir } });
-      else await api("/api/admin/kotak/tugas?" + new URLSearchParams({ jenis, butir }), { metode: "DELETE" });
-      await muatTugas(); gambar(); ubin();
-    } catch (er) { b.disabled = false; $("ktPesan").innerHTML = pesanHtml("galat", er.status === 409 ? t("kt.diambil") : galatTeks(er.kode || "umum")); }
+    try { await ubahTugas(a, b.dataset.j, b.dataset.b); await muatTugas(); tabel.muatUlang(); ubin(); }
+    catch (er) { b.disabled = false; gagal(er); }
   });
+  // bilah aksi: butir yang sudah dipegang orang lain dilewati, galat server ditampilkan
+  async function banyak(a, isi) {
+    try {
+      for (const x of isi) {
+        const tg = S.tugas.get(kunciTugas(x));
+        if (a === "ambil" ? !tg : tg?.akun_id === S.saya) await ubahTugas(a, x.sumber === "d1" ? x.jenis : "statis", x.id);
+      }
+    } catch (er) { gagal(er); }
+    await muatTugas(); tabel.muatUlang(); ubin();
+  }
 
   const kunciTugas = (x) => (x.sumber === "d1" ? x.jenis : "statis") + "\u0001" + x.id;
   async function muatTugas() { const d = await api("/api/admin/kotak"); S.tugas = new Map(d.tugas.map((x) => [x.jenis + "\u0001" + x.butir, x])); S.saya = d.saya; return d; }
   (async () => {
     try {
-      const [d, statis] = await Promise.all([api("/api/admin/kotak"), muatStatis().catch(() => [])]);
-      S.tugas = new Map(d.tugas.map((x) => [x.jenis + "\u0001" + x.butir, x])); S.saya = d.saya; S.hitungD1 = d.hitung;
+      const [d, statis] = await Promise.all([muatTugas(), muatStatis().catch(() => [])]);
+      S.hitungD1 = d.hitung;
       S.butir = [...d.butir.map((x) => ({ ...x, sumber: "d1" })), ...statis.map((x) => ({ ...x, sumber: "data", status: "" }))];
     } catch (e) { S.galat = e.kode || "umum"; }
-    nanti(() => { if (!panel.isConnected) return; ubin(); gambar(); });
+    nanti(() => { if (!panel.isConnected || !$("ktDaftar")) return; gambar(); ubin(); });
   })();
 
   const hitung = () => { const h = Object.fromEntries(KUNCI.map((k) => [k, 0])); for (const x of S.butir) h[x.jenis] = (h[x.jenis] || 0) + 1; for (const [k, n] of Object.entries(S.hitungD1)) h[k] = n; return h; };
@@ -93,30 +101,35 @@ export function panelKotak(panel) {
       { ikon: "tabel", nilai: KUNCI.filter((k) => JENIS.find((j) => j[0] === k)[2] === "d1").reduce((s, k) => s + h[k], 0), label: t("kt.k.d1") }, { ikon: "info", nilai: KUNCI.filter((k) => JENIS.find((j) => j[0] === k)[2] === "data").reduce((s, k) => s + h[k], 0), label: t("kt.k.data") }]);
     el.innerHTML = `<ul class="jm-hi-grid jm-kt-grid">${JENIS.map(([k, ik]) => `<li><button type="button" class="jm-hi-u jm-kt-j jm-kt-j-${k}${h[k] ? " jm-hi-aktif" : " jm-adm-nol"}" data-jenis="${k}" aria-pressed="${S.jenis === k}"><span class="jm-hi-ang">${ikon(ik, 20)}<strong>${esc(angka(h[k]))}</strong></span><span class="jm-hi-lbl">${esc(t("kt.j." + k))}</span></button></li>`).join("")}</ul>`;
   }
+  const IKON = Object.fromEntries(JENIS.map((j) => [j[0], j[1]]));
+  const tugasDari = (x) => S.tugas.get(kunciTugas(x));
+  const jenisHtml = (x) => `<span class="jm-pil jm-kt-j jm-kt-j-${esc(x.jenis)}">${ikon(IKON[x.jenis], 14)}${esc(t("kt.j." + x.jenis))}</span>`;
+  const butirHtml = (x) => { const link = hrefRef(x.ref); return `${link ? `<a href="${esc(link)}">${esc(x.judul)}</a>` : `<b>${esc(x.judul)}</b>`}${x.sub ? `<small>${esc(x.sub)}</small>` : ""}`; };
+  const aksiSelHtml = (x) => {
+    const tugas = tugasDari(x), alat = x.href || JENIS.find((j) => j[0] === x.jenis)[3] || hrefRef(x.ref) || "/admin?tab=koreksi";
+    const luar = /^https?:/i.test(alat), kj = x.sumber === "d1" ? x.jenis : "statis";
+    const tombol = !tugas ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="ambil" data-j="${esc(kj)}" data-b="${esc(x.id)}">${ikon("orang", 16)}${esc(t("kt.a.ambil"))}</button>`
+      : tugas.akun_id === S.saya ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="lepas" data-j="${esc(kj)}" data-b="${esc(x.id)}">${ikon("silang", 16)}${esc(t("kt.a.lepas"))}</button>` : "";
+    return `<div class="jm-sel-aksi"><a class="jm-tbl jm-tbl-kecil jm-tbl-utama" href="${esc(alat)}" ${alat.startsWith("/admin?tab=") ? ` data-ke="${esc(alat.slice(11))}"` : ""}${luar ? ' target="_blank" rel="noopener noreferrer"' : ""}>${ikon("panah-kanan", 16)}${esc(t("kt.a.buka"))}</a>${tombol}</div>`;
+  };
   function gambar() {
-    const el = $("ktDaftar"); if (!el) return;
-    if (S.galat) { el.innerHTML = keadaan(S.galat); $("ktHal").replaceChildren(); return; }
+    if (S.galat) { $("ktDaftar").innerHTML = keadaan(S.galat); return; }
     const sekarang = kini();
-    const umur = (x) => hariDari(x.dibuat, sekarang);
-    const daftar = S.butir.filter((x) => !S.jenis || x.jenis === S.jenis).sort((a, b) => (S.urut === "tua" ? a.dibuat - b.dibuat : b.dibuat - a.dibuat));
-    if (!daftar.length) { el.innerHTML = kosongHtml("kt.kosong"); $("ktHal").replaceChildren(); return; }
-    const hal = Math.min(S.hal, Math.ceil(daftar.length / PER)), ik = Object.fromEntries(JENIS.map((j) => [j[0], j[1]]));
-    const baris = daftar.slice((hal - 1) * PER, hal * PER).map((x) => {
-      const link = hrefRef(x.ref), tugas = S.tugas.get(kunciTugas(x));
-      const judul = link ? `<a href="${esc(link)}">${esc(x.judul)}</a>` : `<b>${esc(x.judul)}</b>`;
-      const alat = x.href || JENIS.find((j) => j[0] === x.jenis)[3] || link || "/admin?tab=koreksi";
-      const luar = /^https?:/i.test(alat);
-      const kj = x.sumber === "d1" ? x.jenis : "statis";
-      const tombol = !tugas ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="ambil" data-j="${esc(kj)}" data-b="${esc(x.id)}">${ikon("orang", 16)}${esc(t("kt.a.ambil"))}</button>`
-        : tugas.akun_id === S.saya ? `<button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="lepas" data-j="${esc(kj)}" data-b="${esc(x.id)}">${ikon("silang", 16)}${esc(t("kt.a.lepas"))}</button>` : "";
-      return `<tr><td data-l="${esc(t("kt.c.jenis"))}"><span class="jm-pil jm-kt-j jm-kt-j-${esc(x.jenis)}">${ikon(ik[x.jenis], 14)}${esc(t("kt.j." + x.jenis))}</span></td>
-        <td data-l="${esc(t("kt.c.butir"))}">${judul}${x.sub ? `<small>${esc(x.sub)}</small>` : ""}</td>
-        <td class="jm-nowrap" data-l="${esc(t("kt.c.umur"))}" data-urut="${x.dibuat}">${esc(t("kt.umur", { n: angka(umur(x)) }))}</td>
-        <td data-l="${esc(t("kt.c.status"))}"><span class="jm-pil jm-pil-warn">${esc(t(x.status ? "kt.s." + x.status : "kt.s.tinjau"))}</span></td>
-        <td data-l="${esc(t("kt.c.penangan"))}">${tugas ? esc(tugas.nama) : '<span class="jm-bantu">-</span>'}</td>
-        <td data-l="${esc(t("admin.k.aksi"))}"><div class="jm-sel-aksi"><a class="jm-tbl jm-tbl-kecil jm-tbl-utama" href="${esc(alat)}" ${alat.startsWith("/admin?tab=") ? ` data-ke="${esc(alat.slice(11))}"` : ""}${luar ? ' target="_blank" rel="noopener noreferrer"' : ""}>${ikon("panah-kanan", 16)}${esc(t("kt.a.buka"))}</a>${tombol}</div></td></tr>`;
-    }).join("");
-    el.innerHTML = `<div class="jm-gulir"><table class="jm-tabel jm-adm-tabel-k"><thead><tr>${["kt.c.jenis", "kt.c.butir", "kt.c.umur", "kt.c.status", "kt.c.penangan"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}<th scope="col" data-urut="tidak">${esc(t("admin.k.aksi"))}</th></tr></thead><tbody>${baris}</tbody></table></div>`;
-    $("ktHal").innerHTML = paginasiHtml({ hal, total: daftar.length, per: PER, satuan: "kt.pag" });
+    tabel = pasangTabel($("ktDaftar"), { baris: S.butir, per: 25, cari: true, url: true, kosong: "kt.kosong", satuan: "kt.pag", awal: { k: "umur", arah: -1 }, kelas: "jm-adm-tabel-k",
+      idBaris: (x) => x.jenis + "|" + x.id,
+      onUbah: (st) => { const p = st.pil.filter(([k]) => k === "jenis"); S.jenis = p.length === 1 ? p[0][1] : ""; ubin(); },
+      csv: { nama: "kotak-masuk" },
+      aksi: [{ k: "ambil", label: t("kt.a.ambil"), ikon: "orang", jalankan: (isi) => banyak("ambil", isi) }, { k: "lepas", label: t("kt.a.lepas"), ikon: "silang", jalankan: (isi) => banyak("lepas", isi) },
+        { k: "csv", label: t("tbl.csv_terpilih"), ikon: "csv", jalankan: (isi, unduh) => unduh(isi) }],
+      kolom: [
+        { k: "jenis", judul: t("kt.c.jenis"), saring: true, label: (v) => t("kt.j." + v), tampil: jenisHtml },
+        { k: "judul", judul: t("kt.c.butir"), teks: (x) => [x.judul, x.sub].filter(Boolean).join(" "), tampil: butirHtml },
+        { k: "umur", judul: t("kt.c.umur"), num: true, nilai: (x) => sekarang - x.dibuat, teks: (x) => t("kt.umur", { n: angka(hariDari(x.dibuat, sekarang)) }), tampil: (x) => esc(t("kt.umur", { n: angka(hariDari(x.dibuat, sekarang)) })) },
+        { k: "status", judul: t("kt.c.status"), saring: true, nilai: (x) => x.status || "tinjau", label: (v) => t("kt.s." + v), tampil: (x) => `<span class="jm-pil jm-pil-warn">${esc(t(x.status ? "kt.s." + x.status : "kt.s.tinjau"))}</span>` },
+        { k: "penangan", judul: t("kt.c.penangan"), saring: true, nilai: (x) => tugasDari(x)?.nama, faset: (x) => tugasDari(x)?.nama || "-", label: (v) => (v === "-" ? t("tbl.belum_diambil") : v), tampil: (x) => (tugasDari(x) ? esc(tugasDari(x).nama) : '<span class="jm-bantu">-</span>') },
+        { k: "aksi", judul: t("admin.k.aksi"), urut: false, cari: false, csv: false, nilai: () => null, tampil: aksiSelHtml },
+      ] });
+    const p = tabel.st.pil.filter(([k]) => k === "jenis");
+    S.jenis = p.length === 1 ? p[0][1] : "";
   }
 }

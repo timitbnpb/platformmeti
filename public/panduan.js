@@ -9,12 +9,20 @@ import { periodePlts } from "/panduan_periode.js";
 import { muatData, tampilGalat, ubinHtml, batangHtml, pasangBar, pil } from "/analisis.js";
 import { muatTeks, tt, L, num, tautan, seksi, catatan, narasi, sumber, saatBahasa } from "/info_kerangka.js";
 import { estPil, hipPil } from "/inti/bukti.js";
+import { muatCentang, simpanCentang, hitungCentang } from "/inti/centang.js";
 
 const $ = (id) => document.getElementById(id);
 const HREF = { regulasi: (x) => `/regulasi?id=${encodeURIComponent(x.id)}`, org: (x) => `/o/${encodeURIComponent(x.id)}`, istilah: (x) => `/panduan#istilah-${encodeURIComponent(x.id)}` };
 const IK_TAUT = { regulasi: "regulasi", org: "gedung", istilah: "kamus" };
 const VONIS = { salah: ["bad", "silang"], sebagian: ["warn", "info"], kedaluwarsa: ["info", "jam"] };
 let d = null, biaya = null, izin = null, desa = null, tren = null, sel = "";
+const tanda = new Map(); // cadangan di memori: centang tetap ada saat ganti panduan atau bahasa walau localStorage ditolak
+let simpanGagal = false; // simpan terakhir ditolak: kalimat hitung tidak boleh bilang "tersimpan"
+const centang = (id) => tanda.get(id) ?? tanda.set(id, muatCentang(id)).get(id);
+/* kunci butir memakai teks ID, bukan nomor urut: langkah yang disisipkan tidak menggeser centang lama */
+const butir = (g) => [...g.langkah.map((l) => "l:" + l.judul.id), ...g.dokumen.map((x) => "d:" + x.id)];
+const hitungTeks = (g) => { const h = hitungCentang(centang(g.id), butir(g)); return tt(simpanGagal ? "cek.hitung_gagal" : "cek.hitung", { n: num(h.n), m: num(h.total) }); };
+const cekHtml = (g, k, label) => `<label class="pd-cek"><input type="checkbox" data-cek="${esc(k)}"${centang(g.id).has(k) ? " checked" : ""}><span>${esc(label)}</span></label>`;
 
 const rp = (juta) => rupiah(juta * 1e6, { ringkas: true, desimal: juta >= 1000 || (juta < 100 && !Number.isInteger(juta)) ? 1 : 0 });
 const rentang = (a, b) => (Math.round(a * 10) === Math.round(b * 10) ? rp(a) : `${rp(a)} ${tt("sampai")} ${rp(b)}`);
@@ -62,12 +70,13 @@ function pelajaranDesa() {
 }
 
 function panel(g) {
-  const langkah = g.langkah.map((l, i) => `<li><span class="pd-no">${i + 1}</span><span class="pd-lik">${ikon(l.ikon, 22)}</span><div><h4>${esc(L(l.judul))}${l.durasi ? ` <small>${ikon("jam", 14)}${esc(L(l.durasi))}</small>` : ""}</h4><p>${esc(L(l.isi))}</p></div></li>`).join("");
-  const dok = g.dokumen.map((x) => `<li>${ikon("centang", 16)}<span>${esc(L(x))}</span></li>`).join("");
+  const langkah = g.langkah.map((l, i) => `<li><span class="pd-no">${i + 1}</span><span class="pd-lik">${ikon(l.ikon, 22)}</span><div><h4>${esc(L(l.judul))}${l.durasi ? ` <small>${ikon("jam", 14)}${esc(L(l.durasi))}</small>` : ""}</h4><p>${esc(L(l.isi))}</p>${cekHtml(g, "l:" + l.judul.id, tt("cek.langkah"))}</div></li>`).join("");
+  const dok = g.dokumen.map((x) => `<li>${cekHtml(g, "d:" + x.id, L(x))}</li>`).join("");
   const hal = g.halaman.map((h) => `<a class="pd-tombol" href="${esc(h.href)}">${ikon(h.ikon, 18)}<span>${esc(L(h.label))}</span></a>`).join("");
   const faq = g.faq.map((f) => `<details><summary>${ikon("tanya", 18)}<span>${esc(L(f.q))}</span></summary><p>${esc(L(f.a))}</p></details>`).join("");
   return `<article class="pd-panel" id="g-${esc(g.id)}" aria-labelledby="gh-${esc(g.id)}">
 <header class="pd-ph"><span class="pd-ik">${ikon(g.ikon, 28)}</span><div><p class="pd-aud">${esc(L(g.audiens))}</p><h3 id="gh-${esc(g.id)}">${esc(L(g.judul))}</h3><p>${esc(L(g.ringkas))}</p></div></header>
+<div class="pd-alat"><p id="pd-hitung" role="status">${esc(hitungTeks(g))}</p><a class="pd-taut" href="#g-${esc(g.id)}">${ikon("tautan", 16)}<span>${esc(tt("cek.tautan"))}</span></a><button type="button" class="pd-chip pd-cetak">${ikon("unduh", 18)}<span>${esc(tt("cek.cetak"))}</span></button></div>
 <div class="pd-fakta"><div class="pd-fk"><h4>${ikon("jam", 18)}${esc(tt("fk.durasi"))}</h4>${durasiHtml(g)}</div><div class="pd-fk"><h4>${ikon("kartu", 18)}${esc(tt("fk.biaya"))}</h4>${biayaHtml(g)}${g.id === "plts-rumah" ? `<p class="jm-bantu">${esc(tx("pd.banding_harga"))}</p>` : ""}</div></div>
 <div class="pd-blok"><h4>${ikon("daftar2", 18)}${esc(tt("blok.langkah", { n: g.langkah.length }))}</h4><ol class="pd-langkah">${langkah}</ol>${g.id === "plts-rumah" ? `<p><b>${esc(tx("pd.periode", { periode: periodePlts(new Date(), bahasa()) }))}</b></p>` : ""}</div>
 <div class="pd-blok"><h4>${ikon("pdf", 18)}${esc(tt("blok.dokumen"))}</h4><ul class="pd-dok">${dok}</ul></div>
@@ -135,19 +144,38 @@ function gambar() {
   document.querySelectorAll("[data-k]").forEach((e) => { e.textContent = tt(e.dataset.k); });
   document.title = tt("judul.halaman");
 }
+function pilih(id) {
+  sel = id;
+  document.querySelectorAll(".pd-chip[data-g]").forEach((x) => x.setAttribute("aria-pressed", x.dataset.g === sel));
+  nanti(isiPanel);
+}
 function pasang() {
   $("isi").addEventListener("click", (e) => {
+    if (e.target.closest(".pd-cetak")) { nanti(() => window.print()); return; }
     const b = e.target.closest(".pd-chip"); if (!b || b.dataset.g === sel) return;
-    sel = b.dataset.g; b.parentElement.querySelectorAll(".pd-chip").forEach((x) => x.setAttribute("aria-pressed", x.dataset.g === sel));
+    pilih(b.dataset.g);
     history.replaceState(null, "", "#g-" + sel);
-    nanti(isiPanel);
   });
+  $("isi").addEventListener("change", (e) => {
+    const i = e.target.closest("[data-cek]"); if (!i) return;
+    const set = centang(sel);
+    if (i.checked) set.add(i.dataset.cek); else set.delete(i.dataset.cek);
+    simpanGagal = !simpanCentang(sel, set);
+    $("pd-hitung").textContent = hitungTeks(d.panduan.find((g) => g.id === sel));
+  });
+  addEventListener("hashchange", () => {
+    const h = location.hash.replace(/^#g-/, "");
+    if (h !== sel && d.panduan.some((g) => g.id === h)) { pilih(h); nanti(() => $("g-" + h)?.scrollIntoView()); }
+  });
+  /* cetak: jawaban tanya jawab ikut tercetak */
+  addEventListener("beforeprint", () => document.querySelectorAll(".pd-panel details").forEach((x) => { x.open = true; }));
 }
 (async () => {
   await mulaiHalaman();
   /* Belajar: Panduan (halaman ini), Akademi (akademi.js) dan Istilah (istilah.js), dua terakhir dimuat malas; jangkar istilah #istilah-<id> */
   tabHalaman("tabHal", { label: "bel.tab", tab: [
-    { k: "panduan", ikon: "daftar2", teks: "bel.tab.panduan", panel: "pnPanduan", cocok: (h) => !/^#(akademi|istilah)/.test(h), muat: async () => {} },
+    { k: "panduan", ikon: "daftar2", teks: "bel.tab.panduan", panel: "pnPanduan", cocok: (h) => !/^#(langkah|akademi|istilah)/.test(h), muat: async () => {} },
+    { k: "langkah", ikon: "daftar2", teks: "bel.tab.langkah", panel: "pnLangkah", muat: () => import("/langkah300.js") },
     { k: "akademi", ikon: "akademi", teks: "bel.tab.akademi", panel: "pnAkademi", muat: () => import("/akademi.js") },
     { k: "istilah", ikon: "kamus", teks: "bel.tab.istilah", panel: "pnIstilah", cocok: (h) => /^#istilah/.test(h), muat: () => import("/istilah.js") },
   ] });
@@ -158,5 +186,5 @@ function pasang() {
   $("isi").replaceChildren();
   gambar(); pasang();
   saatBahasa(() => gambar());
-  if (/^#(templat|mitos|panduan|metode|t-|m-)/.test(location.hash)) $(location.hash.slice(1))?.scrollIntoView();
+  if (/^#(templat|mitos|panduan|metode|t-|m-|g-)/.test(location.hash)) $(location.hash.slice(1))?.scrollIntoView();
 })();

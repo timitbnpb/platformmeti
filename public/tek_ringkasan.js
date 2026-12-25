@@ -16,15 +16,16 @@ import { namaProyek } from "/inti/nama_proyek.js";
 import { muat, namaRegulasi, kelasStatus } from "/publik.js";
 import { aktif, barisRinci } from "/inti/agregat_proyek.js";
 import { pasangProdukTerkait } from "/inti/produk_meti.js";
+import { mwProyek } from "/inti/mw.js";
 
 /* pel = kunci peluang.json; harga = kunci harga_patokan; reg = topik regulasi; kep = kepakaran berita/organisasi; tkdn = kategori TKDN */
 const CFG = {
-  surya: { pel: "surya", harga: ["surya"], reg: ["surya"], kep: "surya", tkdn: ["modul_surya", "inverter"], rantai: true, atap: true },
-  bayu: { pel: "bayu", harga: ["bayu"], reg: ["angin"], kep: "bayu", tkdn: ["turbin"] },
-  hidro: { pel: "hidro", harga: ["hidro"], reg: ["hidro"], kep: "hidro" },
-  "panas-bumi": { pel: "panas_bumi", harga: ["panas_bumi"], reg: ["panas_bumi"], kep: "panas-bumi", wkp: true },
+  surya: { dobel: ["proyek", "reg"], pel: "surya", harga: ["surya"], reg: ["surya"], kep: "surya", tkdn: ["modul_surya", "inverter"], rantai: true, atap: true },
+  bayu: { dobel: ["proyek", "reg", "pemain"], pel: "bayu", harga: ["bayu"], reg: ["angin"], kep: "bayu", tkdn: ["turbin"] },
+  hidro: { dobel: ["proyek"], pel: "hidro", harga: ["hidro"], reg: ["hidro"], kep: "hidro" },
+  "panas-bumi": { dobel: ["proyek", "reg", "pemain"], pel: "panas_bumi", harga: ["panas_bumi"], reg: ["panas_bumi"], kep: "panas-bumi", wkp: true },
   bioenergi: { pel: "bioenergi", harga: ["bioenergi"], reg: ["bioenergi"], kep: "bioenergi" },
-  "biomassa-sampah": { reg: ["bioenergi"], kep: "biomassa-sampah" },
+  "biomassa-sampah": { dobel: ["proyek", "reg"], reg: ["bioenergi"], kep: "biomassa-sampah" },
   penyimpanan: { reg: ["penyimpanan"], kep: "penyimpanan", tkdn: ["baterai"] },
   hidrogen: { reg: ["hidrogen"], kep: "hidrogen" },
   nuklir: { reg: ["nuklir"], kep: "nuklir" },
@@ -64,9 +65,11 @@ function olah() {
   const ber = (BER?.baris || []).filter((b) => (b.kepakaran || []).includes(C.kep)).sort((a, z) => urut(a.terbit, z.terbit));
   return { prov, proyek, ruptl, reg, org, ber };
 }
-const kapProyek = (p) => (/^MWp?$/.test(p.kapasitas?.[0]?.satuan) ? Number(p.kapasitas[0].nilai) || 0 : 0);   // ton/hari bukan daya
+const kapProyek = (p) => mwProyek(p) ?? 0;
 const dijumlah = (a) => a.filter((p) => aktif({ status: p.status?.[0]?.nilai }));
 
+/* daftar yang sudah punya tab sendiri di modulnya tidak diulang di Ringkasan */
+const tampil = (k) => !C.dobel?.includes(k);
 /* gaya halaman lama dimuat sekali bila modul belum memilikinya */
 for (const h of ["/analisis.css", "/grafik.css", "/teknologi.css"]) if (!document.querySelector(`link[href="${h}"]`)) document.head.insertAdjacentHTML("beforeend", `<link rel="stylesheet" href="${h}">`);
 
@@ -266,7 +269,7 @@ export async function mulai(el) {
   const terpadu = await ambil("proyek_terpadu"); if (PROY && terpadu) PROY = { ...PROY, baris: barisRinci(terpadu, PROY) };   // daftar yang sama dengan /proyek dan hub
   if (!PEL && !PROY && !REG && !BER) { el.replaceChildren(); tampilGalat(el, () => location.reload()); return; }
   const D = olah();
-  el.innerHTML = [sPotensi(D), sRuptl(D), sProyek(D), C.rantai || C.tkdn ? sRantai() : "", C.wkp ? sWkp() : "", C.atap ? sAtap() : "", sHarga(), sReg(D), sPemain(D), sBerita(D), sTelusur(), sCara(D)].join("");
+  el.innerHTML = [sPotensi(D), sRuptl(D), tampil("proyek") ? sProyek(D) : "", C.rantai || C.tkdn ? sRantai() : "", C.wkp ? sWkp() : "", C.atap ? sAtap() : "", sHarga(), tampil("reg") ? sReg(D) : "", tampil("pemain") ? sPemain(D) : "", sBerita(D), sTelusur(), sCara(D)].join("");
   pasangBar(el);
   const wProduk = el.appendChild(document.createElement("div")); wProduk.hidden = true;
   pasangProdukTerkait(wProduk, { j: "tek", k: KODE });

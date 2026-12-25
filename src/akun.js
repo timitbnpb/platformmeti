@@ -1,22 +1,15 @@
 // akun.js: rute admin akun (JM-B05, sisi Worker). Semua tulis lewat hak.tulis (daftar putih, jejak satu batch, aturan super).
 // Aktivasi, ganti sandi, masuk/keluar ada di sesi.js. Rute jejak di jejak.js, digabung di sini agar worker.js cukup mengimpor satu.
 import * as hak from "./hak.js";
-import { perluTotp } from "./totp.js";
 import { acak, bacaBody, gagal, ipHash, json, perlu, PRIVAT, RE_EMAIL, sha } from "./util.js";
 import { rute as ruteJejak } from "./jejak.js";
+import { rute as ruteKelola, pengelola, periksaAlasan, batasKelola } from "./akun_kelola.js";
 
 const ADM = ["admin", "super"];
 const PERAN_AKUN = ["anggota", "pengurus", "kurator", "wilayah", "admin", "super"];
 const STATUS = ["menunggu", "aktif", "nonaktif"];
 const BERLAKU = 72 * 3600;
 const RE_PROV = /^\d{2}$/;
-
-// Tindakan paling berisiko (kelola akun, tautan reset sandi, cabut sesi): admin/super wajib sudah mengaktifkan TOTP.
-async function pengelola(env, p) {
-  const akun = perlu(p, ADM);
-  if (await perluTotp(env, akun)) throw new hak.Galat("totp_wajib", 403);
-  return akun;
-}
 
 const ip = (env, req) => ipHash(env, req).catch(() => null);
 
@@ -29,18 +22,16 @@ async function tautanBaru(req) {
 
 export const rute = {
   ...ruteJejak,
+  ...ruteKelola,
 
-  // GET /api/admin/akun?cari&peran&status&hal   (daftar tanpa kolom rahasia; Admin tak melihat akun super: klausa bukan-super)
+  // GET /api/admin/akun?cari&peran&status&provinsi&urut&hal   (tanpa kolom rahasia; Admin tak melihat akun super)
   "GET /api/admin/akun": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM);
     const q = new URL(req.url).searchParams;
-    const where = {};
-    if (q.get("peran")) { if (!PERAN_AKUN.includes(q.get("peran"))) return gagal("masukan_salah", 422); where.peran = q.get("peran"); }
-    if (q.get("status")) { if (!STATUS.includes(q.get("status"))) return gagal("masukan_salah", 422); where.status = q.get("status"); }
-    const hal = Number(q.get("hal") ?? 1);
-    const kueri = { where, urut: "-dibuat", hal };
-    if (q.get("cari")) kueri.cari = { kolom: ["surel", "nama"], teks: q.get("cari") };
-    return json({ akun: await hak.baca(env, akun, "akun", kueri), hal }, 200, PRIVAT);
+    const peran = q.get("peran") || null, status = q.get("status") || null, prov = q.get("provinsi") || null, urut = q.get("urut") || "-dibuat";
+    if ((peran && !PERAN_AKUN.includes(peran)) || (status && !STATUS.includes(status)) || (prov && !RE_PROV.test(prov)) || !hak.URUT_AKUN.includes(urut.replace(/^-/, ""))) return gagal("masukan_salah", 422);
+    const d = await hak.akunDaftarAdmin(env, akun, { cari: q.get("cari"), peran, status, prov, urut, hal: q.get("hal") ?? 1 });
+    return json({ ...d, saya: akun.id }, 200, PRIVAT); // saya: layar menyembunyikan tindakan atas akun sendiri
   },
 
   // POST /api/admin/akun {surel, nama, peran, cakupan_prov?}: akun 'menunggu' + tautan aktivasi SEKALI.
@@ -65,15 +56,21 @@ export const rute = {
     const akun = await pengelola(env, p);
     const b = await bacaBody(req);
     if (b.status !== undefined && !STATUS.includes(b.status)) return gagal("masukan_salah", 422);
+    // Aktifkan lagi: akun yang belum pernah punya sandi kembali ke 'menunggu' (perlu tautan aktivasi).
+    if (b.status === "aktif" && !(await hak.akunSasaran(env, akun, p.params.id)).ada_sandi) b.status = "menunggu";
     await hak.tulis(env, akun, "akun", "ubah", b, p.params.id, { ipHash: await ip(env, req) });
     return json({ ok: true }, 200, PRIVAT);
   },
 
-  // POST /api/admin/akun/:id/aktivasi: tautan baru (aktivasi ulang / reset sandi), sekali tampil, 72 jam.
+  // POST /api/admin/akun/:id/aktivasi {alasan?}: tautan baru (aktivasi ulang / reset sandi), sekali tampil, 72 jam. Akun aktif = reset: alasan wajib.
   "POST /api/admin/akun/:id/aktivasi": async (req, env, ctx, p) => {
     const akun = await pengelola(env, p);
+    const b = req.headers.get("content-type") ? await bacaBody(req, 2048) : {};
+    const s = await hak.akunSasaranKelola(env, akun, p.params.id);
+    const alasan = s.status === "aktif" ? periksaAlasan(b.alasan) : null;
+    await batasKelola(env, akun);
     const t = await tautanBaru(req);
-    await hak.tulis(env, akun, "akun", "ubah", {}, p.params.id, { aktivasi_hash: t.hash, aktivasi_sampai: t.sampai, jejakKe: { tautan: "baru" }, ipHash: await ip(env, req) });
+    await hak.tulis(env, akun, "akun", "ubah", {}, p.params.id, { aktivasi_hash: t.hash, aktivasi_sampai: t.sampai, jejakKe: { ringkas: "tautan aktivasi baru" + (alasan ? ": " + alasan : "") }, ipHash: await ip(env, req) });
     return json({ tautan_aktivasi: t.tautan, berlaku_sampai: t.sampai }, 200, PRIVAT);
   },
 

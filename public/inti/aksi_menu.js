@@ -96,8 +96,10 @@ export async function unduhData(ex, jenis) {
   const { buatXlsx } = await import("/inti/xlsx.js");
   const [kol, ...isi] = baris;
   const lebar = kol.map((k, i) => Math.min(60, Math.max(10, ...[k, ...isi.slice(0, 200).map((r) => r[i])].map((v) => String(v ?? "").length + 2))));
-  const pembuka = [judul(ex), ...keterangan(ex).map(([a, b]) => `${a}: ${b}`)];
-  unduhBlob(new Blob([buatXlsx({ nama: judul(ex).slice(0, 31) || "Data", judul: pembuka, kol, lebar, baris: isi })], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }), nama + ".xlsx");
+  const sumber = { nama: t("aksi.kutip.sumber"), judul: [judul(ex)], kol: ["", ""], lebar: [22, 90], baris: keterangan(ex) };
+  const data = { nama: (judul(ex).slice(0, 31) || "Data"), judul: [judul(ex)], kol, lebar, baris: isi, lokal: bahasa() };
+  if (data.nama.toLowerCase() === sumber.nama.toLowerCase()) data.nama = "Data"; // nama lembar harus berbeda
+  unduhBlob(new Blob([buatXlsx({ lembar: [data, sumber] })], { type: "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" }), nama + ".xlsx");
 }
 
 /* ---------- gambar ---------- */

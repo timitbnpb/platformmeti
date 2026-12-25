@@ -1,0 +1,534 @@
+{
+ "id": "genset",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Genset",
+  "en": "Generator set"
+ },
+ "apa": {
+  "id": "Mesin bakar yang memutar generator untuk membuat listrik sendiri.",
+  "en": "An engine that turns a generator to make its own electricity."
+ },
+ "guna": {
+  "id": "Cadangan saat jaringan padam, dan pendamping PLTS dan baterai di desa atau pulau saat matahari dan baterai tidak cukup.",
+  "en": "Backup when the grid fails, and a partner to solar and batteries on villages or islands when sun and storage run short."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Motor starter yang diberi daya baterai memutar mesin sampai menyala.",
+    "en": "A battery powered starter cranks the engine until it fires."
+   },
+   "sorot": [
+    "baterai_starter",
+    "blok_mesin"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Solar dari tangki disaring lalu disemprotkan ke tiap silinder; udara masuk lewat saringan dan dipadatkan turbo.",
+    "en": "Diesel from the tank is filtered and injected into each cylinder; air comes in through the filter and is boosted by the turbo."
+   },
+   "sorot": [
+    "tangki_bahan_bakar",
+    "sistem_bahan_bakar",
+    "saringan_udara",
+    "turbo"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Pembakaran mendorong piston dan memutar poros mesin.",
+    "en": "Combustion drives the pistons and turns the crankshaft."
+   },
+   "sorot": [
+    "blok_mesin",
+    "kepala_silinder"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Poros memutar alternator yang menghasilkan listrik arus bolak-balik.",
+    "en": "The shaft spins the alternator, which produces alternating current."
+   },
+   "sorot": [
+    "alternator"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Radiator dan kipas membuang panas; gas buang keluar lewat knalpot.",
+    "en": "The radiator and fan reject heat; exhaust leaves through the silencer."
+   },
+   "sorot": [
+    "radiator",
+    "kipas",
+    "pipa_buang",
+    "knalpot"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "tangki_bahan_bakar",
+   "nama": {
+    "id": "Tangki bahan bakar",
+    "en": "Fuel tank"
+   },
+   "ket": {
+    "id": "Tangki di alas genset.",
+    "en": "Tank built into the base."
+   }
+  },
+  {
+   "kunci": "rangka_dasar",
+   "nama": {
+    "id": "Rangka dasar",
+    "en": "Base frame"
+   },
+   "ket": {
+    "id": "Menyatukan mesin dan alternator agar sebaris.",
+    "en": "Holds engine and alternator in line."
+   }
+  },
+  {
+   "kunci": "peredam_getar",
+   "nama": {
+    "id": "Peredam getar",
+    "en": "Anti vibration mounts"
+   },
+   "ket": {
+    "id": "Bantalan karet antara mesin dan rangka.",
+    "en": "Rubber pads between machine and frame."
+   }
+  },
+  {
+   "kunci": "blok_mesin",
+   "nama": {
+    "id": "Blok mesin",
+    "en": "Engine block"
+   },
+   "ket": {
+    "id": "Tempat silinder dan poros engkol.",
+    "en": "Houses the cylinders and crankshaft."
+   }
+  },
+  {
+   "kunci": "kepala_silinder",
+   "nama": {
+    "id": "Kepala silinder",
+    "en": "Cylinder heads"
+   },
+   "ket": {
+    "id": "Tempat katup dan penyemprot.",
+    "en": "Carry the valves and injectors."
+   }
+  },
+  {
+   "kunci": "sistem_bahan_bakar",
+   "nama": {
+    "id": "Sistem bahan bakar",
+    "en": "Fuel system"
+   },
+   "ket": {
+    "id": "Saringan, pompa, dan pipa solar.",
+    "en": "Filters, pump and diesel lines."
+   }
+  },
+  {
+   "kunci": "pipa_buang",
+   "nama": {
+    "id": "Manifold buang",
+    "en": "Exhaust manifold"
+   },
+   "ket": {
+    "id": "Mengumpulkan gas buang dari silinder.",
+    "en": "Gathers exhaust from the cylinders."
+   }
+  },
+  {
+   "kunci": "turbo",
+   "nama": {
+    "id": "Turbo",
+    "en": "Turbocharger"
+   },
+   "ket": {
+    "id": "Memadatkan udara masuk dengan tenaga gas buang.",
+    "en": "Uses exhaust energy to compress intake air."
+   }
+  },
+  {
+   "kunci": "saringan_udara",
+   "nama": {
+    "id": "Saringan udara",
+    "en": "Air filters"
+   },
+   "ket": {
+    "id": "Menahan debu sebelum masuk mesin.",
+    "en": "Keep dust out of the engine."
+   }
+  },
+  {
+   "kunci": "knalpot",
+   "nama": {
+    "id": "Peredam suara",
+    "en": "Silencer"
+   },
+   "ket": {
+    "id": "Meredam bising gas buang.",
+    "en": "Quiets the exhaust."
+   }
+  },
+  {
+   "kunci": "radiator",
+   "nama": {
+    "id": "Radiator",
+    "en": "Radiator"
+   },
+   "ket": {
+    "id": "Mendinginkan air mesin.",
+    "en": "Cools the engine coolant."
+   }
+  },
+  {
+   "kunci": "kipas",
+   "nama": {
+    "id": "Kipas",
+    "en": "Fan"
+   },
+   "ket": {
+    "id": "Menarik udara melalui radiator.",
+    "en": "Draws air through the radiator."
+   }
+  },
+  {
+   "kunci": "alternator",
+   "nama": {
+    "id": "Alternator",
+    "en": "Alternator"
+   },
+   "ket": {
+    "id": "Generator yang mengubah putaran menjadi listrik.",
+    "en": "Generator turning rotation into electricity."
+   }
+  },
+  {
+   "kunci": "panel_kontrol",
+   "nama": {
+    "id": "Panel kontrol",
+    "en": "Control panel"
+   },
+   "ket": {
+    "id": "Menyalakan, memantau, dan memutus genset.",
+    "en": "Starts, monitors and trips the set."
+   }
+  },
+  {
+   "kunci": "baterai_starter",
+   "nama": {
+    "id": "Baterai starter",
+    "en": "Starter batteries"
+   },
+   "ket": {
+    "id": "Memberi daya motor starter.",
+    "en": "Power the starter motor."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Diesel siaga (standby)",
+    "en": "Diesel, standby rating"
+   },
+   "kelebihan": {
+    "id": "Daya tertinggi untuk padam sementara.",
+    "en": "Highest rating, for temporary outages."
+   },
+   "kekurangan": {
+    "id": "Tidak untuk dipakai terus menerus.",
+    "en": "Not for continuous duty."
+   },
+   "angka": {
+    "id": "Contoh DE500E0: 500 kVA",
+    "en": "Example DE500E0: 500 kVA"
+   },
+   "sumber": [
+    "cat_e0",
+    "iso8528"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Diesel utama (prime)",
+    "en": "Diesel, prime rating"
+   },
+   "kelebihan": {
+    "id": "Boleh dipakai sebagai sumber utama.",
+    "en": "Can serve as the main source."
+   },
+   "kekurangan": {
+    "id": "Daya pengenalnya lebih kecil daripada rating siaga.",
+    "en": "Rated lower than standby."
+   },
+   "angka": {
+    "id": "Contoh DE500E0: 450 kVA",
+    "en": "Example DE500E0: 450 kVA"
+   },
+   "sumber": [
+    "cat_e0",
+    "iso8528"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Berbahan gas",
+    "en": "Gas fuelled"
+   },
+   "kelebihan": {
+    "id": "Bisa memakai gas sebagai pengganti solar.",
+    "en": "Runs on gas in place of diesel."
+   },
+   "kekurangan": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "angka": {
+    "id": "Mahindra diesel dan gas: 5 sampai 1.250 kVA",
+    "en": "Mahindra diesel and gas: 5 to 1,250 kVA"
+   },
+   "sumber": [
+    "mahindra"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Cadangan saat PLN padam",
+    "en": "Backup for grid outages"
+   },
+   "jenis": {
+    "id": "Rating siaga",
+    "en": "Standby rating"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Sumber utama di lokasi tanpa jaringan",
+    "en": "Main source off grid"
+   },
+   "jenis": {
+    "id": "Rating utama, dipasangkan dengan surya dan baterai",
+    "en": "Prime rating, paired with solar and batteries"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Tangki solar",
+    "en": "Diesel storage"
+   }
+  },
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Modul surya (sistem hibrida)",
+    "en": "Solar PV module (hybrid system)"
+   },
+   "id": "modul-surya"
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Panel tegangan rendah",
+    "en": "Low voltage panel"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Wadah BESS (sistem hibrida)",
+    "en": "BESS container (hybrid system)"
+   },
+   "id": "wadah-bess"
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Caterpillar",
+   "negara": "US",
+   "org_id": "en_46452x4745",
+   "sumber": [
+    "cat_e0"
+   ]
+  },
+  {
+   "nama": "Mahindra Powerol",
+   "negara": "IN",
+   "sumber": [
+    "mahindra"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Ukuran unit 500 kVA terbuka (panjang x lebar x tinggi)",
+    "en": "Size of a 500 kVA open set (length x width x height)"
+   },
+   "nilai": {
+    "id": "3.100 x 1.338 x 2.168 mm (Cat DE500 GC)",
+    "en": "3,100 x 1,338 x 2,168 mm (Cat DE500 GC)"
+   },
+   "sumber": [
+    "cat_gc"
+   ]
+  },
+  {
+   "label": {
+    "id": "Berat kering",
+    "en": "Dry weight"
+   },
+   "nilai": {
+    "id": "2.924 kg",
+    "en": "2,924 kg"
+   },
+   "sumber": [
+    "cat_gc"
+   ]
+  },
+  {
+   "label": {
+    "id": "Putaran pada 50 Hz",
+    "en": "Speed at 50 Hz"
+   },
+   "nilai": {
+    "id": "1.500 putaran per menit",
+    "en": "1,500 rpm"
+   },
+   "sumber": [
+    "cat_gc"
+   ]
+  },
+  {
+   "label": {
+    "id": "Konsumsi solar",
+    "en": "Diesel consumption"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Harga per unit",
+    "en": "Unit price"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "ISO 8528-1:2018",
+   "ket": {
+    "id": "Penggunaan, rating daya, dan kinerja genset bolak-balik bermesin bakar.",
+    "en": "Application, ratings and performance of engine driven AC generating sets."
+   },
+   "sumber": [
+    "iso8528"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur pakai",
+    "en": "Service life"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": null,
+   "sumber": []
+  },
+  {
+   "label": {
+    "id": "Gas karbon monoksida",
+    "en": "Carbon monoxide"
+   },
+   "nilai": {
+    "id": "Gas buang mengandung karbon monoksida yang tidak berbau, tidak berwarna, dan bisa membunuh tanpa peringatan.",
+    "en": "Exhaust contains carbon monoxide, which has no smell or colour and can kill without warning."
+   },
+   "sumber": [
+    "cdc"
+   ]
+  },
+  {
+   "label": {
+    "id": "Asap diesel",
+    "en": "Diesel exhaust"
+   },
+   "nilai": {
+    "id": "Digolongkan karsinogen bagi manusia (Grup 1), terkait kanker paru.",
+    "en": "Classed as carcinogenic to humans (Group 1), linked to lung cancer."
+   },
+   "sumber": [
+    "iarc"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "cat_e0": {
+   "judul": "Caterpillar, DE500E0 (50 Hz)",
+   "url": "https://www.cat.com/en_ID/products/new/power-systems/electric-power/diesel-generator-sets/116953.html",
+   "diakses": "2026-12-25"
+  },
+  "cat_gc": {
+   "judul": "Caterpillar, DE500 GC (50 Hz)",
+   "url": "https://www.cat.com/en_ID/products/new/power-systems/electric-power/diesel-generator-sets/110121.html",
+   "diakses": "2026-12-25"
+  },
+  "mahindra": {
+   "judul": {"id": "Kontan, genset Mahindra Powerol", "en": "Kontan, Mahindra Powerol generator sets (in Indonesian)"},
+   "url": "https://industri.kontan.co.id/news/mahindra-powerol-rilis-genset-baru-di-indonesia-kapasitas-hingga-1250-kva",
+   "tanggal": "2026-09-03",
+   "diakses": "2026-12-25"
+  },
+  "iso8528": {
+   "judul": "ISO, ISO 8528-1:2018",
+   "url": "https://committee.iso.org/standard/68539.html",
+   "tanggal": "2018-02",
+   "diakses": "2026-12-25"
+  },
+  "cdc": {
+   "judul": {"id": "US CDC, keselamatan genset", "en": "US CDC, generator safety"},
+   "url": "https://www.cdc.gov/co/generatorsafetyfactsheet.html",
+   "diakses": "2026-12-25"
+  },
+  "iarc": {
+   "judul": {"id": "IARC, asap mesin diesel", "en": "IARC, diesel engine exhaust"},
+   "url": "https://www.iarc.who.int/news-events/iarc-diesel-engine-exhaust-carcinogenic",
+   "tanggal": "2012-06-12",
+   "diakses": "2026-12-25"
+  }
+ }
+}

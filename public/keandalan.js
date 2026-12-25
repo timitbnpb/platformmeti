@@ -89,7 +89,7 @@ function rincian(kode) {
 <div class="kd-grid2"><div><h3 class="jm-bantu">${esc(t("kd2.dlg.rm"))}</h3><div class="jm-gf">${rm}</div></div>
 <div><div class="jm-gulir"><table class="jm-tabel"><thead><tr><th>${esc(t("kd2.dlg.baris"))}</th>${[0, 4, 9].map((i) => `<th class="jm-num">${thn(i)}</th>`).join("")}</tr></thead><tbody>${baris}</tbody></table></div>
 <p class="jm-bantu inf-cat">${esc(t("kd2.dlg.simpan", { mw: num(s.penyimpanan_ruptl_mw), tabel: s.tabel }))}</p></div></div>
-<p class="jm-bantu inf-cat">${esc(t("kd2.dlg.catatan"))}</p>`;
+${s.ebt_dmn_mw[9] < s.ebt_dmn_mw[8] * 0.8 ? `<p class="jm-bantu inf-cat">${esc(t("sp2.ebt_turun", { a: num(s.ebt_dmn_mw[8]), b: num(s.ebt_dmn_mw[9]) }))}</p>` : ""}<p class="jm-bantu inf-cat">${esc(t("kd2.dlg.catatan"))}</p>`;
   if (!dlg.open) dlg.showModal();
   dlg.scrollTop = 0;
 }

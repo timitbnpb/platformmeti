@@ -9,7 +9,8 @@ import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { exHtml, sumberHtml, pilihHtml, cariHtml, hapusHtml, hitungHtml, unduhRegHtml, lihatSemuaHtml } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
-import { ubinHtml, tampilGalat, saatBahasa } from "/analisis.js";
+import { ubinHtml, tampilGalat, saatBahasa, batangHtml, pasangBar } from "/analisis.js";
+import { statusProgram } from "/cerita_hitung.js";
 import { ikonTek, ikonStatus, pilStatus, pilTek } from "/inti/ikon_tek.js";
 import { logoOrgSatu } from "/inti/logo_org.js";
 import { muat, urlAman, kelasStatus, norm } from "/publik.js";
@@ -28,7 +29,7 @@ const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", kon
 const BATAS_PROYEK = perLayar(20);
 const segmen = decodeURIComponent(location.pathname.split("/").filter(Boolean)[1] || "");
 const HARI_INI = new Date().toISOString().slice(0, 10);
-let D, PSN = null, KAJIAN = null;
+let D, PSN = null, KAJIAN = null, NAS = null;
 let peta = null, popup = null;
 
 /* ---------- pembantu ---------- */
@@ -58,6 +59,19 @@ const kapTeks = (r) => (r.kap == null ? "-" : `${num(r.kap, r.kap % 1 ? 1 : 0)} 
 
 /* ---------- indeks ---------- */
 
+const KELAS_ST = { rencana: "jm-an-c1", izin: "jm-an-c2", pendanaan: "jm-an-c4", konstruksi: "jm-an-b3", beroperasi: "jm-an-id", dibatalkan: "jm-an-b4", "tidak-diketahui": "jm-an-kosong" };
+function statusHtml() {
+  if (!NAS) return "";
+  const rows = statusProgram(NAS.baris), ada = rows.filter((r) => r.total).length;
+  const nama = (r) => L(D.baris.find((g) => g.kode === r.id)?.nama) || r.nama;
+  const rinci = (r) => (r.total ? r.bagian.map((b) => `${t("an.status." + b.status)} ${num(b.n)} (${num(b.persen)}%)`).join(", ") : t("isc.pg.kosong"));
+  const legenda = Object.keys(KELAS_ST).filter((k) => rows.some((r) => r.bagian.some((b) => b.status === k)));
+  return exHtml({ id: "pgStatusNas", ikon: "status", topik: t("isc.pg.ey"), judulHtml: hlHtml("isc.pg.j", num(ada), { m: num(rows.length) }), subHtml: esc(t("isc.pg.sub")), aksiHtml: aksiHtml({}),
+    isiHtml: `<p class="jm-an-legenda">${legenda.map((k) => `<span class="jm-lg-leg"><i class="${KELAS_ST[k]}"></i>${esc(t("an.status." + k))}</span>`).join("")}</p>`
+      + batangHtml(rows.map((r) => ({ label: nama(r), labelHtml: `<a href="/program/${esc(r.id)}">${esc(nama(r))}</a>`, bagian: r.bagian.map((b) => ({ nilai: b.persen, kelas: KELAS_ST[b.status] ?? "jm-an-kosong" })), teks: r.total ? t("isc.pg.n", { n: num(r.total) }) : t("isc.pg.kosong") })), { label: t("isc.pg.ey"), sumbu: 100, satuan: "%" })
+      + `<ul class="jm-bantu">${rows.map((r) => `<li>${esc(nama(r))}: ${esc(rinci(r))}</li>`).join("")}</ul><p class="jm-bantu">${esc(t("isc.pg.catatan", { n: num(rows.length), m: num(D.baris.length), tgl: tanggal(NAS.dibangun_pada) }))}</p>` });
+}
+
 function gambarIndeks() {
   document.title = t("pg.title");
   $("pgFoto").hidden = true;
@@ -76,10 +90,11 @@ function gambarIndeks() {
   $("ubin").style.gridTemplateColumns = "repeat(2, minmax(0, 1fr))"; /* 4 ubin = 2x2, tanpa ubin yatim */
   const cacah = (k) => semua.filter((g) => g.tahap === k).length;
   const saring = `<div class="jm-saring" role="group" aria-label="${esc(t("pg.f.grup"))}">${cariHtml({ id: "pgQ", label: t("pg.cari") })}${pilihHtml({ id: "pgT", ikon: "status", label: t("pg.f.tahap"), opsi: [["", t("pg.f.tahap")], ...TAHAP.map((k) => [k, t("pg.tahap." + k), "st:" + ST_IK[k], cacah(k)])] })}${hapusHtml({ id: "pgHapus", label: t("jm.kosong.reset") })}${hitungHtml({ id: "pgHitung", teks: "" })}</div>`;
-  $("pgIsi").innerHTML = exHtml({
+  $("pgIsi").innerHTML = statusHtml() + exHtml({
     id: "pgDaftar", ikon: "proyek", topik: t("pg.s.daftar.ey"), judulHtml: hlHtml("pg.s.daftar.j", num(semua.length), { tinggi: num(nBerat) }), subHtml: esc(t("pg.s.daftar.sub")),
     aksiHtml: aksiHtml({}), isiHtml: `${saring}<div class="jm-pk-grid" id="pgGrid"></div>`,
   }) + `<section class="psn-bagian" id="psn" aria-labelledby="psnJ"><div class="psn-judul"><h2 id="psnJ">${ikon("bendera", 22)}<span>${esc(t("pg.psn.j"))}</span></h2><p>${esc(t("pg.psn.sub"))}</p></div><div id="psnIsi" class="psn-isi">${hantuHtml(4)}</div></section>`;
+  pasangBar($("pgIsi"));
   if (PSN) {
     /* bagian PSN energi (psn.js) dimuat sesudah kartu program tercat; #psn atau #psn-NNN menggulir ke sini */
     if (location.hash.startsWith("#psn")) $("psn").scrollIntoView();
@@ -118,7 +133,7 @@ function kepalaDetail(g) {
   const tg = g.target[0], pr = g.proyek_ringkas;
   const kand = [
     tg && { ikon: "analisis", nilai: angkaTampil(tg.angka), satuan: L(tg.satuan), label: `${L(tg.label)}${tg.tahun ? ", " + tg.tahun : ""}`, href: "#pg-posisi" },
-    { ikon: "proyek", nilai: pr.jumlah ? num(pr.jumlah) : "-", satuan: pr.kapasitas_mw ? `${num(pr.kapasitas_mw)} MW` : "", label: t("pg.u.proyek"), href: pr.jumlah ? "#pg-proyek" : "#pg-pihak" },
+    pr.jumlah && { ikon: "proyek", nilai: num(pr.jumlah), satuan: pr.kapasitas_mw ? `${num(pr.kapasitas_mw)} MW` : "", label: t("pg.u.proyek"), href: "#pg-proyek" },
     { ikon: "peringatan", nilai: berat(g) ? num(berat(g)) : num(g.isu.length), satuan: "", label: t(berat(g) ? "pg.u.isu" : "pg.u.isu_semua"), href: "#pg-isu" },
   ].filter(Boolean);
   $("ubin").innerHTML = ubinHtml(kand);
@@ -346,6 +361,7 @@ isi.innerHTML = hantuHtml(6);
 try {
   D = await muat("program_analisis");
   KAJIAN = segmen ? await fetch("/data/kajian_program/indeks.json", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null) : null;
+  NAS = segmen ? null : await muat("program").catch(() => null);
   PSN = segmen ? null : await fetch("/data/psn.json", { credentials: "same-origin" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
 } catch (e) { D = null; }
 if (!D) { isi.replaceChildren(); tampilGalat(isi, () => location.reload()); } else {

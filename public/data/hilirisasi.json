@@ -39,6 +39,8 @@
   "jumlah_operasi": 15,
   "jumlah_smelter_nikel": 13,
   "nikel_ton_operasi": 586966,
+  "nikel_fasilitas_berangka": 5,
+  "nikel_fasilitas_tanpa_angka": 6,
   "nikel_ton_konstruksi": 114000,
   "tanpa_kapasitas": 7,
   "mwh_per_ton": {
@@ -1895,6 +1897,10 @@
     "nilai": 6.9,
     "satuan": "GWh/tahun",
     "jenis": "terpasang",
+    "rentang": [
+     6.9,
+     15
+    ],
     "ket": "Diresmikan 9 Desember 2026; rencana naik ke 15 GWh"
    },
    "ton_logam_tahun": null,
@@ -2082,9 +2088,7 @@
    ],
    "mw_pembangkit": 0,
    "mw_pembangkit_konstruksi": 1210,
-   "ebt_ids": [
-    "gem_hydropower_L100000602132"
-   ],
+   "ebt_ids": [],
    "mwh_per_ton": 14.5,
    "listrik_gwh_tahun": 7250,
    "mw_rata": 828,

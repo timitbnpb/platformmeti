@@ -13,5 +13,6 @@ tabHalaman("tabHal", {
     { k: "daftar", ikon: "kalender-bintang", teks: "kal.tab.daftar", panel: "panelEvent", muat: event("depan") },
     { k: "arsip", ikon: "jejak", teks: "kal.tab.arsip", panel: "panelEvent", muat: event("lalu") },
     { k: "konsultasi", ikon: "palu", teks: "kal.tab.konsultasi", panel: "panelKons", muat: () => import("/kalender_konsultasi.js").then((m) => m.pasang()) },
+    { k: "dunia", ikon: "peta", teks: "kal.tab.dunia", panel: "panelForum", muat: () => import("/dunia.js").then((m) => m.pasangForum(document.getElementById("panelForum"))) },
   ],
 });

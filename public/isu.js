@@ -9,15 +9,21 @@ import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
 import { paginasiHtml } from "/inti/paginasi.js";
 import { batangHtml, pasangBar } from "/analisis.js";
+import { kolom } from "/grafik.js";
+import { perTahun, temaBukti, BUKTI } from "/cerita_hitung.js";
 import { pasangDiskusi } from "/inti/diskusi.js";
 import { TEMA, STATUS, N, muatIsu, tgl, lengkap, pilTema, kartuIsu, saring, hitung } from "/isu_umum.js";
 
+// gaya grafik.js dipasang di sini karena halaman ini tidak memuatnya
+if (!document.querySelector('link[href="/grafik.css"]')) document.head.append(Object.assign(document.createElement("link"), { rel: "stylesheet", href: "/grafik.css" }));
 const $ = (id) => document.getElementById(id);
 const S = { q: "", tema: "", status: "", hal: 1 };
 const HAL = 20;
 let D;
 const sudah = new Set();
 const info = () => sumberHtml(esc(t("isu.metode")));
+const namaBukti = (k) => t(k === "lain" ? "isc.bukti.lain" : "isu.bukti." + k);
+const KELAS_BUKTI = { resmi: "jm-an-id", kajian: "jm-an-c1", media: "jm-an-c3", lain: "jm-an-kosong" };
 
 await mulaiHalaman();
 const akar = $("isi");
@@ -86,10 +92,13 @@ function gambarNasional() {
   }
   const j = (id, a, b) => { const ex = $(id); ex.querySelector(".jm-ex-j").innerHTML = a; ex.querySelector(".jm-ex-sub").innerHTML = b; };
   j("isu-n-kartu", hlHtml("isu.ex.kartu.j", N(baris.length)), esc(t("isu.ex.kartu.s")));
-  const tm = hitung(baris, "tema"), arr = Object.entries(tm).sort((a, b) => b[1] - a[1]);
-  j("isu-n-tema", hlHtml("isu.ex.tema.j", N(baris.length)), esc(t("isu.ex.tema.s")));
-  $("isuTema").innerHTML = arr.length ? batangHtml(arr.map(([k, n]) => ({ id: k, label: t("isu.tema." + k), labelHtml: `<span class="isu-bar-l isu-t-${esc(k)}">${ikon(TEMA[k], 16)}<span>${esc(t("isu.tema." + k))}</span></span>`, bagian: [{ nilai: n, kelas: "isu-bg-" + k }], teks: N(n) })), { label: t("isu.ex.tema"), satuan: "" }) : `<p class="jm-kosong-teks">${esc(t("isu.kosong"))}</p>`;
+  const arr = temaBukti(baris), rinci = (r) => BUKTI.filter((k) => r[k]).map((k) => `${namaBukti(k)} ${N(r[k])}`).join(", ");
+  j("isu-n-tema", hlHtml("isu.ex.tema.j", N(baris.length)), esc(t("isc.isu.tema.sub")));
+  $("isuTema").innerHTML = arr.length ? `<p class="jm-an-legenda">${BUKTI.filter((k) => arr.some((r) => r[k])).map((k) => `<span class="jm-lg-leg"><i class="${KELAS_BUKTI[k]}"></i>${esc(namaBukti(k))}</span>`).join("")}</p>`
+    + batangHtml(arr.map((r) => ({ id: r.tema, label: t("isu.tema." + r.tema), labelHtml: `<span class="isu-bar-l isu-t-${esc(r.tema)}">${ikon(TEMA[r.tema], 16)}<span>${esc(t("isu.tema." + r.tema))}</span></span>`, bagian: BUKTI.filter((k) => r[k]).map((k) => ({ nilai: r[k], kelas: KELAS_BUKTI[k] })), teks: N(r.total) })), { label: t("isu.ex.tema"), satuan: "" })
+    + `<p class="jm-bantu">${esc(t("isc.isu.tema.catatan", { n: N(baris.length), m: N(D.baris.length), tgl: tgl(D.dibangun_pada) }))}</p>` : `<p class="jm-kosong-teks">${esc(t("isu.kosong"))}</p>`;
   pasangBar($("isuTema"));
+  $("isuTema").querySelectorAll("li[title]").forEach((li, n) => { li.title = `${t("isu.tema." + arr[n].tema)}: ${N(arr[n].total)} (${rinci(arr[n])})`; });
   $("isuKartu").innerHTML = baris.length ? baris.map(kartuIsu).join("") : `<li class="jm-kosong">${ikon("info", 32)}<p>${esc(t("isu.kosong"))}</p></li>`;
 }
 
@@ -100,6 +109,7 @@ function gambarLini() {
     $("isuLini").classList.add("isu-akar");
     $("isuLini").innerHTML = [
       exHtml({ id: "isu-l-saring", ikon: "cari2", topik: t("isu.saring"), judulHtml: " ", subHtml: " ", isiHtml: saringHtml("l") }),
+      exHtml({ id: "isu-l-tahun", ikon: "grafik", topik: t("isc.isu.tahun.ey"), judulHtml: " ", subHtml: " ", aksiHtml: aksiHtml() + info(), isiHtml: `<div id="isuTahun"></div>` }),
       exHtml({ id: "isu-l-lini", ikon: "linimasa", topik: t("isu.ex.lini"), judulHtml: " ", subHtml: " ", aksiHtml: aksiHtml({ csv: true }) + info(), isiHtml: `<div id="isuLiniIsi"></div>` }),
     ].join("");
     pasangSaring("l");
@@ -107,6 +117,7 @@ function gambarLini() {
     $("isu-l-lini").addEventListener("jm:csv", (e) => { e.detail.baris = [["Tanggal", t("isu.f.tema"), "Isu", "Peristiwa"], ...peristiwa().map((p) => [p.tanggal, t("isu.tema." + p.isu.tema), p.isu.judul, p.peristiwa])]; });
   }
   const ev = peristiwa(), dari = (S.hal - 1) * HAL;
+  gambarTahun(ev);
   const ex = $("isu-l-lini");
   ex.querySelector(".jm-ex-j").innerHTML = hlHtml("isu.ex.lini.j", N(ev.length));
   ex.querySelector(".jm-ex-sub").innerHTML = esc(t("isu.ex.lini.s"));
@@ -115,6 +126,14 @@ function gambarLini() {
     return `<li class="isu-lini-li isu-t-${esc(p.isu.tema)}"><time class="isu-lini-t" datetime="${esc(p.tanggal)}">${esc(tgl(p.tanggal))}</time><span class="isu-lini-titik" aria-hidden="true"></span>
       <div class="isu-lini-k"><span class="isu-pil-baris">${pilTema(p.isu.tema)}</span><a class="isu-lini-j" href="#${esc(p.isu.id)}">${esc(p.isu.judul)}</a><p>${esc(p.peristiwa)}</p>${s ? `<a class="isu-lini-s" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${ikon("tautan", 14)}<span>${esc(s.penerbit)}</span></a>` : ""}</div></li>`;
   }).join("")}</ol>${paginasiHtml({ hal: S.hal, total: ev.length, per: HAL, satuan: "jm.pag.u.data" })}` : `<div class="jm-kosong">${ikon("info", 32)}<p>${esc(t("isu.kosong"))}</p></div>`;
+}
+function gambarTahun(ev) {
+  const per = perTahun(ev), puncak = per.reduce((a, b) => (b.n > a.n ? b : a), per[0]), ex = $("isu-l-tahun");
+  ex.querySelector(".jm-ex-j").innerHTML = per.length ? hlHtml("isc.isu.tahun.j", String(puncak.tahun), { n: N(puncak.n), m: N(ev.length) }) : esc(t("isu.kosong"));
+  ex.querySelector(".jm-ex-sub").innerHTML = esc(t("isc.isu.tahun.sub"));
+  const isu = saring(D.baris, S);
+  $("isuTahun").innerHTML = (per.length ? kolom(per.map((p) => ({ label: String(p.tahun), v: p.n, tip: t("isc.isu.tahun.tip", { th: p.tahun, n: N(p.n) }) })), { label: t("isc.isu.tahun.ey") }) : "")
+    + `<p class="jm-bantu">${esc(t("isc.isu.tahun.catatan", { n: N(ev.filter((e) => String(e.tanggal).length === 4).length), m: N(ev.length), k: N(isu.filter((i) => !i.linimasa.length).length), i: N(isu.length), tgl: tgl(D.dibangun_pada) }))}</p>`;
 }
 const peristiwa = () => saring(D.baris, S).flatMap((i) => i.linimasa.map((e) => ({ ...e, isu: i }))).sort((a, b) => lengkap(b.tanggal).localeCompare(lengkap(a.tanggal)));
 

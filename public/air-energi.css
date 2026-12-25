@@ -18,7 +18,7 @@
 .ae2-c-tekanan{color:var(--info);background:var(--info-bg)}
 .ae2-j-PLTA{color:var(--info);background:var(--info-bg)}
 .ae2-j-PLTM{color:var(--ok);background:var(--ok-bg)}
-.ae2-j-PLTMH{color:var(--data5);background:var(--warn-bg)}
+.ae2-j-PLTMH{color:var(--ink);background:var(--warn-bg);box-shadow:inset 0 0 0 1px var(--data5)}
 .ae2-f-plta{color:var(--warn);background:var(--warn-bg)}
 .ae2-f-irigasi{color:var(--ok);background:var(--ok-bg)}
 .ae2-f-air-baku{color:var(--info);background:var(--info-bg)}

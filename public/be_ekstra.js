@@ -21,7 +21,7 @@ export function bagianCaptive() {
   const C = X.captive; if (!C?.kawasan?.length) return "";
   const kaw = C.kawasan.toSorted((a, b) => b.mw_operasi - a.mw_operasi);
   const m = C.meta || {};
-  return ex({ id: "bev-olah-captive", ikon: "petir", topik: t("bev.ey.captive"), judulHtml: esc(t("bev.j.captive", { mw: num(m.mw_operasi_nikel || 0), p: num(m.pct_batubara || 0, 1) })), subHtml: esc(t("bev.s.captive")),
+  return ex({ id: "bev-olah-captive", ikon: "petir", topik: t("bev.ey.captive"), judulHtml: esc(t("bev.j.captive", { mw: num(m.per_industri?.nikel || 0), p: num(m.pct_batubara || 0, 1) })), subHtml: esc(t("bev.s.captive")),
     isiHtml: `<div id="bev-olah-cpl">${legendaHtml([{ kelas: "rg3-s-h-tinggi", label: t("bev.cp.op") }, { kelas: "rg3-s-h-sedang", label: t("bev.cp.kon") }, { kelas: "rg3-s-banding", label: t("bev.cp.ren") }])}</div><div id="bev-olah-cp" class="ih-bagan"></div><p class="rg3-info rg3-info-ok">${ikon("info", 18)}<span>${esc(t("bev.cp.n"))} ${bukti("media", { sumber: "GEM", tanggal: C.dibangun_pada })} <a class="rg3-tautan" href="/industri">${esc(t("bev.cp.lihat"))}</a></span></p>`, kakiHtml: sumberBerkas(C) });
 }
 export function gambarCaptive(el) {

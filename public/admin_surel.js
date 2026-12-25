@@ -1,47 +1,41 @@
 /* /admin tab Surel: antrean permintaan alamat @metiires.or.id (/api/admin/surel). Admin membuat kotak surel MANUAL di penyedia lalu menandai "dibuat".
    Tidak ada sandi di sini. Setuju menetapkan alamat final; tolak wajib catatan. Nilai di-escape. */
 import { t, tanggal, tanggalDariUnix } from "/i18n.js";
-import { esc, api, nanti, hantuHtml, kosongHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
-import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
-import { kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
+import { esc, api, nanti, hantuHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
+import { kepalaTab, ubinKepala, keadaan, semuaHalaman } from "/admin_umum.js";
+import { pasangTabel } from "/admin_tabel.js";
 import { DOMAIN } from "/inti/surel_minta.js";
 
 const STATUS = ["diajukan", "disetujui", "dibuat", "ditolak"];
 const IKON = ["lonceng", "centang", "surel", "silang"];
 const PIL = { diajukan: "jm-pil-warn", disetujui: "jm-pil-warn", dibuat: "jm-pil-ok", ditolak: "jm-pil-bad" };
 const urlAntrean = (status, hal) => "/api/admin/surel?" + new URLSearchParams({ status, hal });
-const tgl = (u) => (u ? `<span data-urut="${u}">${esc(tanggal(tanggalDariUnix(u)))}</span>` : "-");
+const tgl = (u) => (u ? tanggal(tanggalDariUnix(u)) : "-");
 
 export function panelSurel(panel) {
-  const S = { status: "diajukan", hal: 1, baris: [], total: 0, galat: null, ctl: null, pilih: null };
+  const S = { baris: [], ctl: null, pilih: null };
+  let tabel = null;
   panel.innerHTML = `${kepalaTab("surel", "sm.ad.ey", "sm.ad.j", "sm.ad.d")}
-    <div class="jm-bar jm-adm-bar1"><select data-ikon="status" class="jm-pilih" id="sStatus" aria-label="${esc(t("kor.f.status"))}">${STATUS.map((x) => `<option value="${x}"${x === S.status ? " selected" : ""}>${esc(t("sm.status." + x))}</option>`).join("")}</select></div>
-    <div id="sDaftar" aria-live="polite"></div><div class="jm-hal" id="sHal"></div>
+    <div id="sDaftar" aria-live="polite"></div>
     <dialog class="jm-dlg" id="sTinjau" aria-labelledby="sTinjauJ"></dialog><section id="sKeluar" class="ask" aria-live="polite"></section>`;
   import("/admin_surel_keluar.js").then((m) => m.pasangSurelKeluar(panel.querySelector("#sKeluar"))).catch(() => {}); // antrean surel keluar dan draf buletin (F65-215, 216)
   const $ = (i) => panel.querySelector("#" + i), dlg = $("sTinjau");
-  panel.addEventListener("change", (e) => { if (e.target.id === "sStatus") { S.status = e.target.value; S.hal = 1; muat(); } });
-  panel.addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (!b) return;
-    const a = b.dataset.aksi;
-    if (b.dataset.hal) { S.hal = +b.dataset.hal; sorotHalaman(b, S.hal); muat(); } else if (a === "ulang") muat();
-    else if (a === "setuju" || a === "tolak" || a === "dibuat") tinjau(a, b.dataset.id);
-    else if (a === "batal") dlg.close();
+  $("sDaftar").addEventListener("click", (e) => {
+    const a = e.target.closest("button")?.dataset.aksi;
+    if (a === "ulang") muat();
+    else if (a === "setuju" || a === "tolak" || a === "dibuat") tinjau(a, e.target.closest("button").dataset.id);
   });
+  dlg.addEventListener("click", (e) => { if (e.target.closest('[data-aksi="batal"]')) dlg.close(); });
   dlg.addEventListener("submit", async (e) => {
     e.preventDefault();
     const tbl = e.target.querySelector("button[type=submit]"), catatan = dlg.querySelector("#sCatatan").value.trim(), alamat = dlg.querySelector("#sAlamat")?.value.trim().toLowerCase();
     if (S.pilih.aksi === "tolak" && !catatan) { dlg.querySelector("#sPesan").innerHTML = pesanHtml("galat", t("ap.catatan_wajib")); return; }
     tbl.disabled = true;
-    try { await api(`/api/admin/surel/${encodeURIComponent(S.pilih.id)}`, { metode: "POST", badan: { aksi: S.pilih.aksi, catatan: catatan || undefined, alamat } }); dlg.close(); muat(); muatRingkas(); }
+    try { await api(`/api/admin/surel/${encodeURIComponent(S.pilih.id)}`, { metode: "POST", badan: { aksi: S.pilih.aksi, catatan: catatan || undefined, alamat } }); dlg.close(); muat(); }
     catch (er) { tbl.disabled = false; dlg.querySelector("#sPesan").innerHTML = pesanHtml("galat", er.status === 409 ? t("sm.ad.konflik") : er.status === 422 ? t("sm.tak_sah") : galatTeks(er.kode || "umum")); }
   });
-  muat(); muatRingkas();
+  muat();
 
-  async function muatRingkas() {
-    const n = await Promise.all(STATUS.map((x) => api(urlAntrean(x, 1)).then((d) => d.total ?? 0).catch(() => 0)));
-    ubinKepala(panel, STATUS.map((x, i) => ({ ikon: IKON[i], nilai: n[i], label: t("sm.status." + x) })));
-  }
   function tinjau(aksi, id) {
     const r = S.baris.find((x) => String(x.id) === String(id)) || {};
     S.pilih = { aksi, id };
@@ -57,9 +51,11 @@ export function panelSurel(panel) {
   async function muat() {
     if (S.ctl) S.ctl.abort();
     S.ctl = new AbortController();
-    $("sDaftar").innerHTML = hantuHtml(5);
-    try { const d = await api(urlAntrean(S.status, S.hal), { signal: S.ctl.signal }); S.baris = d.baris || []; S.total = d.total ?? S.baris.length; S.galat = null; }
-    catch (e) { if (e.name === "AbortError") return; S.galat = e.kode || "umum"; S.baris = []; }
+    if (!tabel) $("sDaftar").innerHTML = hantuHtml(5);
+    try {
+      const d = await Promise.all(STATUS.map((x) => semuaHalaman((hal) => urlAntrean(x, hal), { signal: S.ctl.signal })));
+      S.baris = d.flatMap((y) => y.baris);
+    } catch (e) { if (e.name === "AbortError") return; tabel = null; $("sDaftar").innerHTML = keadaan(e.kode || "umum"); return; }
     nanti(gambar);
   }
   function aksiSel(r) {
@@ -68,22 +64,24 @@ export function panelSurel(panel) {
     if (r.status === "disetujui") return `<div class="jm-sel-aksi">${tb("dibuat", "surel", "jm-tbl-utama")}${tb("tolak", "silang", "jm-tbl-bahaya")}</div>`;
     return `<span class="jm-pil ${PIL[r.status]}">${esc(t("sm.status." + r.status))}</span>`;
   }
+  const alamat = (r) => `${r.alamat_final || r.nama_lokal}@${DOMAIN}`;
+  const alternatif = (r) => [r.alternatif_1, r.alternatif_2].filter(Boolean).map((x) => `${x}@${DOMAIN}`).join(", ");
+  const sel2Html = (atas, bawah) => `${esc(atas)}<small>${esc(bawah)}</small>`;
+  const aksiHtml = (r) => {
+    const jejak = [r.pemutus ? `${t("sm.ad.diputus")}: ${r.pemutus}, ${r.diputus_pada ? tanggal(tanggalDariUnix(r.diputus_pada)) : ""}` : "", r.pembuat ? `${t("sm.ad.dibuat")}: ${r.pembuat}, ${r.dibuat_pada ? tanggal(tanggalDariUnix(r.dibuat_pada)) : ""}` : ""].filter(Boolean);
+    return `${aksiSel(r)}${r.catatan_admin ? `<small>${esc(r.catatan_admin)}</small>` : ""}${jejak.map((j) => `<small>${esc(j)}</small>`).join("")}`;
+  };
   function gambar() {
     const el = $("sDaftar"); if (!el) return;
-    if (S.galat) el.innerHTML = keadaan(S.galat);
-    else if (!S.baris.length) el.innerHTML = kosongHtml("kor.kosong_antrean");
-    else {
-      const baris = S.baris.map((r) => {
-        const alt = [r.alternatif_1, r.alternatif_2].filter(Boolean).map((x) => `${x}@${DOMAIN}`).join(", ");
-        const jejak = [r.pemutus ? `${t("sm.ad.diputus")}: ${r.pemutus}, ${r.diputus_pada ? tanggal(tanggalDariUnix(r.diputus_pada)) : ""}` : "", r.pembuat ? `${t("sm.ad.dibuat")}: ${r.pembuat}, ${r.dibuat_pada ? tanggal(tanggalDariUnix(r.dibuat_pada)) : ""}` : ""].filter(Boolean);
-        return `<tr><td data-l="${esc(t("sm.ad.c.pengaju"))}">${esc(r.pengaju || "-")}<small>${esc(r.pengaju_surel || "")}</small></td>
-          <td data-l="${esc(t("sm.ad.c.minta"))}"><b>${esc(r.alamat_final || r.nama_lokal)}@${DOMAIN}</b>${alt ? `<small>${esc(t("sm.ad.alt", { daftar: alt }))}</small>` : ""}</td>
-          <td data-l="${esc(t("sm.ad.c.alasan"))}"><span class="jm-ringkas-sel">${esc(r.alasan)}</span><small>${esc(r.organisasi)}</small></td>
-          <td class="jm-nowrap" data-l="${esc(t("pt.c.tanggal"))}">${tgl(r.dibuat)}</td>
-          <td data-l="${esc(t("admin.k.aksi"))}">${aksiSel(r)}${r.catatan_admin ? `<small>${esc(r.catatan_admin)}</small>` : ""}${jejak.map((j) => `<small>${esc(j)}</small>`).join("")}</td></tr>`;
-      }).join("");
-      el.innerHTML = `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${["sm.ad.c.pengaju", "sm.ad.c.minta", "sm.ad.c.alasan", "pt.c.tanggal"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}<th scope="col" data-urut="tidak">${esc(t("admin.k.aksi"))}</th></tr></thead><tbody>${baris}</tbody></table></div>`;
-    }
-    $("sHal").innerHTML = paginasiHtml({ hal: S.hal, total: S.total, per: 50, satuan: "jm.pag.u.permohonan" });
+    ubinKepala(panel, STATUS.map((x, i) => ({ ikon: IKON[i], nilai: S.baris.filter((r) => r.status === x).length, label: t("sm.status." + x) })));
+    if (tabel) { tabel.perbarui(S.baris); return; }
+    tabel = pasangTabel(el, { baris: S.baris, per: 25, cari: true, url: true, csv: { nama: "surel-meti" }, kosong: "kor.kosong_antrean", satuan: "jm.pag.u.permohonan", pilAwal: [["status", "diajukan"]], awal: { k: "dibuat", arah: -1 }, kolom: [
+      { k: "pengaju", judul: t("sm.ad.c.pengaju"), teks: (r) => [r.pengaju, r.pengaju_surel].filter(Boolean).join(" "), tampil: (r) => sel2Html(r.pengaju || "-", r.pengaju_surel || "") },
+      { k: "minta", judul: t("sm.ad.c.minta"), nilai: alamat, teks: (r) => [alamat(r), alternatif(r)].filter(Boolean).join(" "), tampil: (r) => `<b>${esc(alamat(r))}</b>${alternatif(r) ? `<small>${esc(t("sm.ad.alt", { daftar: alternatif(r) }))}</small>` : ""}` },
+      { k: "alasan", judul: t("sm.ad.c.alasan"), teks: (r) => [r.alasan, r.organisasi].filter(Boolean).join(" "), tampil: (r) => `<span class="jm-ringkas-sel">${esc(r.alasan)}</span><small>${esc(r.organisasi)}</small>` },
+      { k: "dibuat", judul: t("pt.c.tanggal"), num: true, kls: "jm-nowrap", teks: (r) => tgl(r.dibuat), tampil: (r) => esc(tgl(r.dibuat)) },
+      { k: "status", judul: t("kor.f.status"), sembunyi: true, saring: true, label: (v) => t("sm.status." + v) },
+      { k: "aksi", judul: t("admin.k.aksi"), urut: false, cari: false, csv: false, nilai: () => null, tampil: aksiHtml },
+    ] });
   }
 }

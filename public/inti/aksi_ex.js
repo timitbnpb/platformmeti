@@ -22,13 +22,15 @@ export const hlHtml = (kunci, hl, param = {}) => esc(t(kunci, { ...param, hl: "\
 export const idSeksi = (ex) => ex.id || (ex.id = "ex-" + ([...document.querySelectorAll(".jm-ex, .jm-kartu")].indexOf(ex) + 1));
 export const judul = (ex) => ex.querySelector(".jm-ex-j")?.textContent.trim() ?? document.title;
 const tautan = (ex) => `${location.origin}${location.pathname}#${idSeksi(ex)}`;
-const hariIni = () => tanggal(new Date().toISOString().slice(0, 10));
+const hariIni = () => { const d = new Date(); return tanggal([d.getFullYear(), d.getMonth() + 1, d.getDate()].map((n) => String(n).padStart(2, "0")).join("-")); }; // waktu lokal, bukan UTC
 /* Sumber seksi: milik kartu (bukan rujukan per baris tabel); bila kartu tak punya, sumber kepala halaman yang hanya satu. */
+/* <br> di catatan sumber jadi koma supaya teks tidak menempel. */
+const teksCatatan = (el) => { const k = el.cloneNode(true); k.querySelectorAll?.("br").forEach((b) => b.replaceWith(", ")); return k.textContent.replace(/\s+/g, " ").replace(/(\S)(Sumber:)/g, "$1 | $2").trim(); };
 export const sumberTeks = (ex) => {
   const milik = (akar, pilih) => [...akar.querySelectorAll(pilih)].filter((x) => !x.closest("table, ol, ul, .jm-menu"));
-  let el = milik(ex, ".jm-sumber-isi")[0];
-  if (!el) { const hal = milik(document, ".jm-ex-hd .jm-sumber-isi, .jm-kh .jm-sumber-isi"); if (new Set(hal.map((x) => x.textContent)).size === 1) el = hal[0]; }
-  return (el?.textContent ?? "").replace(/\s+/g, " ").replace(/(\S)(Sumber:)/g, "$1 | $2").trim();
+  let el = milik(ex, ".jm-sumber-isi");
+  if (!el.length) { const hal = milik(document, ".jm-ex-hd .jm-sumber-isi, .jm-kh .jm-sumber-isi"); if (new Set(hal.map((x) => x.textContent)).size === 1) el = [hal[0]]; }
+  return [...new Set(el.map(teksCatatan))].filter(Boolean).join(" | ");
 };
 
 /* Tanggal data seksi: data-per di .jm-ex (diisi pemanggil) atau <time datetime> di catatan sumber; kosong bila tak ada (tidak dikarang). */

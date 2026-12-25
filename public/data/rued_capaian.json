@@ -1,7 +1,7 @@
 {
  "lapis": "publik",
  "dibangun_pada": "2026-11-07",
- "metode": "Target: bauran energi baru dan terbarukan (energi primer) 2025 menurut Perda RUED. Realisasi: pangsa kapasitas terpasang energi terbarukan 2024 (Statistik Ketenagalistrikan). Rasio = realisasi dibagi target; ukuran berbeda, maka Hipotesis. Tercapai bila rasio 1 atau lebih, di jalur bila 0,75 atau lebih, tertinggal bila kurang.",
+ "metode": "Target: bauran energi baru dan terbarukan (energi primer) 2025 menurut Perda RUED. Realisasi: pangsa kapasitas terpasang energi terbarukan 2024 (Statistik Ketenagalistrikan). Rasio = realisasi dibagi target; ukuran berbeda, maka Hipotesis. Label di atas angka target bila rasio 1 atau lebih, mendekati bila 0,75 atau lebih, di bawah bila kurang; bukan penilaian target bauran tercapai.",
  "ambang_jalur": 0.75,
  "jumlah": 29,
  "dengan_status": 26,

@@ -13,7 +13,8 @@ export const statusDari = (rasio) => (rasio == null ? null : rasio >= 1 ? 'terca
 const bulat = (n, d = 1) => Math.round(n * 10 ** d) / 10 ** d;
 
 export function bangun(rued) {
-  const baris = rued.baris.map((b) => {
+  // satu baris per provinsi: perda pengganti (tertulis belakangan) menimpa yang lama
+  const baris = [...new Map(rued.baris.map((b) => [b.kode, b])).values()].map((b) => {
     const t25 = b.target?.ebt_2025_persen ?? null, real = b.realisasi?.pangsa_kapasitas_persen ?? null;
     const rasio = t25 && real != null ? real / t25 : null;
     return {
@@ -31,7 +32,7 @@ export function bangun(rued) {
   const dgn = baris.filter((b) => b.status);
   return {
     lapis: 'publik', dibangun_pada: TANGGAL,
-    metode: 'Target: bauran energi baru dan terbarukan (energi primer) 2025 menurut Perda RUED. Realisasi: pangsa kapasitas terpasang energi terbarukan 2024 (Statistik Ketenagalistrikan). Rasio = realisasi dibagi target; ukuran berbeda, maka Hipotesis. Tercapai bila rasio 1 atau lebih, di jalur bila 0,75 atau lebih, tertinggal bila kurang.',
+    metode: 'Target: bauran energi baru dan terbarukan (energi primer) 2025 menurut Perda RUED. Realisasi: pangsa kapasitas terpasang energi terbarukan 2024 (Statistik Ketenagalistrikan). Rasio = realisasi dibagi target; ukuran berbeda, maka Hipotesis. Label di atas angka target bila rasio 1 atau lebih, mendekati bila 0,75 atau lebih, di bawah bila kurang; bukan penilaian target bauran tercapai.',
     ambang_jalur: AMBANG_JALUR, jumlah: baris.length, dengan_status: dgn.length,
     ringkas: { tercapai: dgn.filter((b) => b.status === 'tercapai').length, 'di-jalur': dgn.filter((b) => b.status === 'di-jalur').length, tertinggal: dgn.filter((b) => b.status === 'tertinggal').length },
     baris,

@@ -129,12 +129,12 @@ export const rute = {
     return r ? json(r, 200, PRIVAT) : NONAKTIF();
   },
 
-  // Lalu lintas orang vs AI (0020): GET /api/admin/lalin?r=24j|7h|30h|semua
+  // Lalu lintas orang vs AI (0020): GET /api/admin/lalin?r=24j|7h|30h|semua; r=kini hanya "sedang membaca" untuk penyegaran berkala
   "GET /api/admin/lalin": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM);
     const r = new URL(req.url).searchParams.get("r") ?? "7h";
-    if (!["24j", "7h", "30h", "semua"].includes(r)) return gagal("masukan_salah", 422);
-    const d = await hak.lalinAdmin(env, akun, r);
+    if (!["kini", "24j", "7h", "30h", "semua"].includes(r)) return gagal("masukan_salah", 422);
+    const d = r === "kini" ? await hak.lalinKini(env, akun) : await hak.lalinAdmin(env, akun, r);
     return d ? json(d, 200, PRIVAT) : NONAKTIF();
   },
 

@@ -1,6 +1,7 @@
 /* /teknologi: hub. Satu kartu foto per teknologi menuju modul ujung ke ujung-nya (rumah tunggal; /teknologi/<kode>, /topik?id=<x> dan
    /pelacak?tek=<x> dialihkan 301 oleh src/alih_tek.js). Empat angka per kartu (proyek, MW tercatat, regulasi, beroperasi) dari proyek.json dan regulasi.json; gas dan PLTU dari data modulnya.
    INP: tanpa kontrol; kartu adalah tautan biasa. */
+import { mwProyek } from "/inti/mw.js";
 import { aktif, barisRinci } from "/inti/agregat_proyek.js";
 import { t, angka } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
@@ -9,6 +10,7 @@ import { saatBahasa } from "/analisis.js";
 import { ikonTek } from "/inti/ikon_tek.js";
 import { muat } from "/publik.js";
 import { MODUL_TEK } from "/inti/rumah_tek.js";
+import { pasangKematangan } from "/tek_kematangan.js";
 
 const $ = (id) => document.getElementById(id);
 /* kode = kunci tk.nama.*; foto di /img/beranda (berlisensi, kredit di beranda.foto.*); reg = topik regulasi.json; ik = ikon bila tanpa foto */
@@ -18,7 +20,7 @@ const KARTU = [
   { kode: "biomassa-sampah", foto: "biomassa-bantargebang", reg: ["bioenergi"] }, { kode: "penyimpanan", foto: "penyimpanan-baterai", reg: ["penyimpanan"] }, { kode: "hidrogen", foto: "hidrogen-spbu", reg: ["hidrogen"] },
   { kode: "nuklir", foto: "nuklir-siwabessy", reg: ["nuklir"] }, { kode: "gas", ik: "gas" }, { kode: "pltu", foto: "transisi-berkeadilan", ik: "industri" },
 ];
-const LINTAS = [["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/sektor?tab=kuadran", "nav.kuadran", "status"], ["/penerapan#inovasi", "int.tab", "labu"]];
+const LINTAS = [["/proyek#terpadu", "pt2.nav", "petir"], ["/kinerja", "kn2.nav", "medali"], ["/keandalan", "kd2.nav", "jam"], ["/rantai-global?tab=tkdn", "nav.rantai", "rantai"], ["/rantai-global", "rg3.nav", "kapal"], ["/investasi#harga-komponen", "hk2.nav", "tag"], ["/sektor?tab=kuadran", "nav.kuadran", "status"], ["/penerapan#inovasi", "int.tab", "labu"], ["/sertifikasi", "sert.nav", "lencana"]];
 let PRY, RG, PLTU, GAS, AK;
 /* angka terpasang nasional = angka utama situs (LAKIN EBTKE 2025) dari angka_kunci.json */
 const TERPASANG = { surya: "kapasitas_surya", bayu: "kapasitas_bayu", hidro: "kapasitas_hidro", "panas-bumi": "kapasitas_panas_bumi", bioenergi: "kapasitas_bioenergi" };
@@ -37,7 +39,7 @@ function angkaKartu(k) {
     return b.length ? [["proyek", angka(b.length), "tk.kt.proyek"], ["analisis", angka(Math.round(jml(b, (x) => x.mw))), "tk.kt.mw"], ["centang", angka(b.filter((x) => x.status === "beroperasi").length), "tk.kt.op"]] : [];
   }
   const semua = (PRY?.baris || []).filter((p) => p.teknologi === k.kode), pj = semua.filter((p) => aktif({ status: p.status?.[0]?.nilai }));
-  const daya = (a) => jml(a, (p) => (/^MWp?$/.test(p.kapasitas?.[0]?.satuan) ? p.kapasitas[0].nilai : null));   // ton/hari bukan daya
+  const daya = (a) => jml(a, mwProyek);
   const reg = RG ? [["regulasi", angka(RG.baris.filter((r) => k.reg.some((x) => r.topik.includes(x))).length), "tk.kt.reg"]] : [];
   if (!PRY) return reg;
   /* tanpa proyek tercatat (mis. hidrogen): jangan tampilkan MW "-"; satu catatan menggantikannya */
@@ -69,4 +71,15 @@ export async function pasang() {
   const terpadu = await muat("proyek_terpadu").catch(() => null); if (PRY && terpadu) PRY = { ...PRY, baris: barisRinci(terpadu, PRY) };   // daftar yang sama dengan /proyek
   gambar();
   saatBahasa(gambar);
+  /* sesudah hub tampil; wadah di luar #tkIsi supaya tidak tertimpa saat bahasa berganti */
+  pasangKematangan($("tkMatang")).catch((e) => console.error(e));
+  /* tren dunia (P10): modul dan data baru diunduh saat wadahnya mendekati layar */
+  const amat = new IntersectionObserver(([m]) => {
+    if (!m.isIntersecting) return;
+    amat.disconnect();
+    import("/tren_dunia.js").then((x) => x.pasangTrenDunia($("tkTren"))).catch((e) => console.error(e));
+  }, { rootMargin: "600px" });
+  amat.observe($("tkTren"));
+  /* potensi dan arah tiap energi (P6) */
+  import("/arah.js").then((x) => x.saatDekat($("tkArah"), x.pasangPotensi, ["potensi-arah"])).catch((e) => console.error(e));
 }

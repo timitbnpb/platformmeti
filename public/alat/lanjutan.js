@@ -122,7 +122,7 @@ export const ALAT_LANJUTAN = [
         atap(D, "om", "rumah", "om_persen_per_tahun", "persen_tahun", { lb: "om_persen", maks: 100 }), atap(D, "susut", "umum", "degradasi_persen_per_tahun", "persen_tahun", { maks: 100 }),
         atap(D, "inv_th", "umum", "ganti_inverter_tahun", "tahun"), atap(D, "inv_persen", "umum", "ganti_inverter_persen_capex", "persen", { maks: 100 }),
         { k: "bat_kwh", nilai: 0, sat: "kwh" }, hargaBaterai(D, "harga_bat"), dari(A, "bat_th", "umur_baterai", "tahun", { min: 1 }),
-        atap(D, "umur", "umum", "umur_tahun", "tahun", { min: 1, maks: 100 }), dari(A, "disk_riil", "diskonto_riil", "persen"),
+        dari(A, "umur", "umur_plts", "tahun", { min: 1, maks: 100 }), dari(A, "disk_riil", "diskonto_riil", "persen"),
       ];
     },
     hitung: (v, D) => {

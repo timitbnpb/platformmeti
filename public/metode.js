@@ -21,7 +21,7 @@ const DAFTAR = [
   ["t-kap", "tk"], ["t-pip", "tp"], ["t-reg", "tr"], ["t-ber", "tb"], ["t-kar", "tkar"], ["t-asn", "ta"],
 ];
 const GRUP = [["insight", "insight"], ["transisi", "linimasa"]];
-let tgl = "", target = 100, PB = null, KAT = null, IDX = null;
+let tgl = "", target = 100, PB = null, KAT = null, IDX = null, BASIS = null;
 const S = { q: "", g: "", hal: 1, uk: "diperbarui", ua: -1, qs: "", qb: "", qd: "" };
 const PER = 10;
 
@@ -29,7 +29,7 @@ const PER = 10;
 const singkat = (id) => t("met.h." + id + ".j").split(":")[0];
 const ISI_TOC = { indeks: [["metode-kartu", "kalkulator", () => t("met.ex.kartu.ey")]], proyek: [["apa-isi-angka", "analisis", () => t("mak.ey")]] };
 function itemToc() {
-  const atas = [["cara-kerja", "rantai", t("met.toc.cara")], ["tingkat-bukti", "perisai", t("met.toc.bukti")], ["sumber-data", "buku", t("met.toc.sumber")]];
+  const atas = [["cara-kerja", "rantai", t("met.toc.cara")], ["tingkat-bukti", "perisai", t("met.toc.bukti")], ["sumber-data", "buku", t("met.toc.sumber")], ["basis-angka", "banding", t("met.basis.j")]];
   const grup = GRUP_H.map((g) => [t("met.hg." + g), [...HALAMAN.filter((h) => h.g === g).map((h) => [h.id, h.ik, singkat(h.id)]), ...(ISI_TOC[g] || []).map(([id, ik, f]) => [id, ik, f()])]]);
   return { atas, grup, akhir: [["batasan", "info", t("met.toc.batas2")]] };
 }
@@ -115,6 +115,17 @@ function sumberSeksi(ex) {
     isiHtml: `<div class="met-alat">${cariHtml({ id: "metCariS", label: t("met.sc.cari"), placeholder: t("met.sc.cari") })}${pilihHtml({ id: "metSaringB", ikon: "perisai", label: t("met.sc.bukti"), opsi: [["", t("met.sc.bukti")], ...bk.map((k) => [k, k === "-" ? "-" : labBk(k)])] })}${pilihHtml({ id: "metSaringD", ikon: "tabel", label: t("met.sc.dataset"), opsi: [["", t("met.sc.dataset")], ...ds.map((k) => [k, labDs(k)])] })}</div><div id="metSumberT"></div><p class="rp-cat met-cat">${ikon("info", 14)}<span>${esc(t("met.sc.cat", { tgl: tanggal(KAT.dibangun_pada) }))}</span></p>` });
 }
 
+/* ---------- basis angka yang tampak bertentangan (data/basis_angka.json) ---------- */
+const bhs = (x) => x?.[bahasa().slice(0, 2)] ?? x?.id ?? "";
+const basisSeksi = (ex) => (BASIS ? ex({ id: "basis-angka", ikon: "banding", topik: t("met.basis.ey"), judulHtml: esc(t("met.basis.j")), subHtml: esc(t("met.basis.sub")), isiHtml: '<div id="metBasisT"></div>' }) : "");
+function tabelBasis() {
+  if (!BASIS) return;
+  pasangTabel($("metBasisT"), [["grup", "met.basis.c.grup", (r) => esc(r.grup)], ["angka", "met.basis.c.angka", (r) => `<b>${esc(r.angka)}</b>`],
+    ["nilai", "met.basis.c.nilai", (r) => (r.nilai === null ? esc(t("met.belum_dicatat")) : `${num(r.nilai, Number.isInteger(r.nilai) ? 0 : 2)} ${esc(r.satuan)}`), "jm-num"],
+    ["basis", "met.basis.c.basis", (r) => `${esc(r.basis)}${r.tahun ? ` <small>(${esc(String(r.tahun))})</small>` : ""}`], ["sumber", "met.basis.c.sumber", (r) => esc(r.sumber)], ["di", "met.basis.c.di", (r) => esc(r.di)]],
+    BASIS.baris.map((r, i) => ({ ...r, urut: i, grup: bhs(r.grup), angka: bhs(r.angka), basis: bhs(r.basis) })), { k: "urut", arah: 1, hal: 1, turun: ["nilai"], satuan: "met.basis.u" });
+}
+
 /* ---------- metode per kartu: akordeon ---------- */
 function daftarKartu() {
   const tahun = Number(tgl.slice(0, 4)) || "";
@@ -188,12 +199,14 @@ function gambar() {
   $("semua-w").innerHTML = ex({ id: "cara-kerja", ikon: "rantai", topik: t("met.alur.ey"), judulHtml: esc(t("met.alur.j")), subHtml: esc(t("met.alur.sub")), isiHtml: alur() })
     + ex({ id: "tingkat-bukti", ikon: "perisai", topik: t("met.tb.ey"), judulHtml: esc(t("met.tb.j")), subHtml: esc(t("met.tb.sub")), isiHtml: bukti() })
     + sumberSeksi(ex)
+    + basisSeksi(ex)
     + GRUP_H.map((g) => halamanSeksi(g, ex, par) + (g === "indeks" ? kartuHtml : "") + (g === "proyek" ? '<div id="isi-w"></div>' : "")).join("")
     + '<div id="batas-w"></div>';
   toc();
   if (KAT) { $("metCariS")?.addEventListener("input", debounce((e) => { S.qs = e.target.value; S.hal = 1; tabelSumber(); })); $("metSaringB")?.addEventListener("change", (e) => { S.qb = e.target.value; S.hal = 1; tabelSumber(); }); $("metSaringD")?.addEventListener("change", (e) => { S.qd = e.target.value; S.hal = 1; tabelSumber(); }); tabelSumber(); }
   $("metCari").addEventListener("input", debounce((e) => { S.q = e.target.value; saringKartu(); }));
   saringKartu();
+  tabelBasis();
   isiAngka();
   $("batas-w").outerHTML = batas(ex);
   ubin(); pantau(); bukaHash();
@@ -253,6 +266,7 @@ function pasang() {
   try { target = (await muatData("rantai_plts.json")).program.target_gwp; } catch (e) { target = 100; }
   try { PB = await muatPotret(); } catch (e) { PB = null; }
   try { KAT = await muatData("sumber_katalog.json"); } catch (e) { KAT = null; }
+  try { BASIS = await muatData("basis_angka.json"); } catch (e) { BASIS = null; }
   gambar(); pasang();
   saatBahasa(gambar);
 })();

@@ -13,6 +13,20 @@ export const pilBukti = (tb) => buktiHtml(tb || "media", { tag: "span", fokus: t
 export const legendaHtml = (butir) => `<ul class="sp-lg" aria-label="${esc(t("sp2.legenda"))}">${butir.map((b) => `<li><i class="${b.kelas}"></i>${esc(b.teks)}</li>`).join("")}</ul>`;
 export const sumberKartu = (daftar, tgl) => `<ul class="sp-sumber">${daftar.map((s) => `<li>${ikon("buku", 16)}<span>${tautan(s.url, s.judul)}${s.penerbit || s.media ? ` <small>${esc(s.penerbit || s.media)}</small>` : ""} ${pilBukti(s.tingkat_bukti)}${s.tanggal || tgl ? ` <small>${esc(s.tanggal || tgl)}</small>` : ""}</span></li>`).join("")}</ul>`;
 
+/* Fokus papan ketik bertahan saat tabel digambar ulang: catat tombol urut/halaman yang berfokus, fokuskan padanannya sesudah innerHTML. */
+export function jagaFokus(akar, ganti) {
+  const a = document.activeElement, d = a && akar.contains(a) ? a.dataset : null;
+  const arah = d?.hal && a.classList.contains("jm-pag-arah") ? [...akar.querySelectorAll(".jm-pag-arah")].indexOf(a) : -1;
+  ganti();
+  let b = null;
+  if (d?.kol) b = akar.querySelector(`.jm-urut[data-kol="${d.kol}"]`);
+  else if (d?.hal) {
+    b = arah >= 0 ? akar.querySelectorAll(".jm-pag-arah")[arah] : akar.querySelector(`.jm-pag-b[data-hal="${d.hal}"]:not(.jm-pag-arah)`);
+    if (!b || b.disabled) b = akar.querySelector(".jm-pag-b.on"); // panah mati di halaman ujung
+  }
+  b?.focus({ preventScroll: true });
+}
+
 /* kolom: [{k, label, v(r) nilai urut, f(r)? html sel, num?, tengah?}]; urut dan halaman memakai seluruh data. */
 export function tabelUrut(akar, { kolom, baris, per = 10, satuan = "jm.pag.u.data", urut = null, label = "" }) {
   const st = { k: urut?.k ?? null, arah: urut?.arah ?? 1, hal: 1 };
@@ -25,7 +39,7 @@ export function tabelUrut(akar, { kolom, baris, per = 10, satuan = "jm.pag.u.dat
     const a = susun(), m = (st.hal - 1) * per;
     const th = kolom.map((c) => `<th aria-sort="${st.k === c.k ? (st.arah > 0 ? "ascending" : "descending") : "none"}"><button type="button" class="jm-urut" data-kol="${esc(c.k)}">${esc(c.label)}</button></th>`).join("");
     const tr = a.slice(m, m + per).map((r) => `<tr>${kolom.map((c) => `<td data-label="${esc(c.label)}"${c.num ? ' class="jm-num"' : c.tengah ? ' class="jm-tengah"' : ""}>${c.f ? c.f(r) : esc(c.v(r) ?? "-")}</td>`).join("")}</tr>`).join("");
-    akar.innerHTML = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak" aria-label="${esc(label)}"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${a.length > per ? paginasiHtml({ hal: st.hal, total: a.length, per, satuan }) : ""}`;
+    jagaFokus(akar, () => akar.innerHTML = `<div class="jm-gulir"><table class="jm-tabel" data-urut="tidak" aria-label="${esc(label)}"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${a.length > per ? paginasiHtml({ hal: st.hal, total: a.length, per, satuan }) : ""}`);
   };
   akar.addEventListener("click", (e) => {
     const u = e.target.closest(".jm-urut"), h = e.target.closest("[data-hal]");

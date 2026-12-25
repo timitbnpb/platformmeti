@@ -29,8 +29,99 @@ function bagian({ id, ik, topik, j, n, hl, isi, tglData, lihat, sub }) {
   });
 }
 
+/* ================= hitungan murni grafik wilayah dan proyek (diuji tests/wilayah-profil_grafik.test.mjs) ================= */
+const angkaSah = (v) => Number.isFinite(v) && v >= 0;
+
+/* watt terpasang per penduduk; acuan = total MW dibagi total penduduk baris yang sama */
+export function kapasitasPerOrang(baris) {
+  const sah = (r) => angkaSah(r.kapasitas_terpasang_mw) && Number.isFinite(r.penduduk) && r.penduduk > 0;
+  const ok = (baris ?? []).filter(sah);
+  const rows = ok.map((r) => ({ kode: r.kode, nama: r.provinsi, mw: r.kapasitas_terpasang_mw, penduduk: r.penduduk, w: (r.kapasitas_terpasang_mw * 1e6) / r.penduduk })).sort((a, b) => b.w - a.w);
+  const mw = ok.reduce((a, r) => a + r.kapasitas_terpasang_mw, 0), pend = ok.reduce((a, r) => a + r.penduduk, 0);
+  return { rows, acuan: pend ? (mw * 1e6) / pend : null, kosong: (baris ?? []).filter((r) => !sah(r)).map((r) => r.provinsi) };
+}
+
+/* tahun data tidak seragam antarprovinsi: tulis rentang min-maks, bukan tahun baris pertama */
+export function rentangTahun(baris, kunci) {
+  const a = (baris ?? []).map((r) => r[kunci]).filter(Number.isFinite), min = Math.min(...a), maks = Math.max(...a);
+  return !a.length ? "-" : min === maks ? String(min) : `${min}-${maks}`;
+}
+/* lebar segmen batang 100%: dibulatkan ke bawah, sebab toFixed(2) bisa berjumlah 100,01% dan segmen pecah baris di ponsel */
+export const lantai2 = (v) => Math.floor(v * 100) / 100;
+
+export const TEK_BAURAN = ["hidro", "panas-bumi", "surya", "bayu", "bioenergi"];
+/* bauran EBT terpasang (per_teknologi_mw) dalam persen; total nol atau kosong tidak digambar */
+export function bauranEbt(baris) {
+  const semua = (baris ?? []).map((p) => {
+    const mw = TEK_BAURAN.map((tek) => ({ tek, mw: angkaSah(p.per_teknologi_mw?.[tek]) ? p.per_teknologi_mw[tek] : 0 }));
+    const total = mw.reduce((a, x) => a + x.mw, 0);
+    return { kode: p.kode, nama: p.nama, total, bagian: total > 0 ? mw.map((x) => ({ ...x, persen: (x.mw / total) * 100 })) : [] };
+  });
+  return { rows: semua.filter((r) => r.total > 0).sort((a, b) => b.total - a.total), kosong: semua.filter((r) => !(r.total > 0)).map((r) => r.nama) };
+}
+
+/* tambahan EBT RUPTL per tahun COD di satu provinsi. Penyimpanan bukan pembangkit (tidak ikut); baris bertahap dicatat di tahun COD pertama. */
+export function ruptlPerTahun(baris, namaProv) {
+  const ebt = (baris ?? []).filter((b) => b.teknologi !== "penyimpanan" && angkaSah(b.kapasitas_mw));
+  const punya = ebt.filter((b) => b.provinsi && b.provinsi === namaProv), per = new Map(), teks = new Set();
+  let total = 0, bertahap = 0, tanpaTahun = 0;
+  for (const b of punya) {
+    total += b.kapasitas_mw;
+    const th = Math.min(...(b.cod_tahun ?? []).filter(Number.isFinite));
+    if (!Number.isFinite(th)) { tanpaTahun++; continue; }
+    if (b.cod_tahun.length > 1) bertahap++;
+    const o = per.get(th) ?? {};
+    o[b.teknologi] = (o[b.teknologi] ?? 0) + b.kapasitas_mw;
+    per.set(th, o); teks.add(b.teknologi);
+  }
+  return { tahun: [...per].sort((a, b) => a[0] - b[0]).map(([th, nilai]) => ({ th, nilai })), tek: [...teks], total, n: punya.length, bertahap, tanpaTahun, tanpaProv: ebt.filter((b) => !b.provinsi).length };
+}
+
+export const STATUS_DESA = ["mandiri", "maju", "berkembang", "tertinggal", "sangat_tertinggal"];
+/* status desa (IDM) provinsi dibanding nasional; basis = jumlah lima status. Tanpa baris = null. */
+export function statusDesa(data, kode) {
+  const p = (data?.baris ?? []).find((b) => String(b.kode) === String(kode));
+  const hitung = (o) => {
+    const total = STATUS_DESA.reduce((a, k) => a + (angkaSah(o?.[k]) ? o[k] : 0), 0);
+    return total ? { total, bagian: STATUS_DESA.map((k) => ({ k, n: o[k] ?? 0, persen: ((o[k] ?? 0) / total) * 100 })), baik: (((o.mandiri ?? 0) + (o.maju ?? 0)) / total) * 100 } : null;
+  };
+  const prov = hitung(p), nas = hitung(data?.nasional_2024);
+  return prov && nas ? { prov, nas, tahun: p.tahun } : null;
+}
+
+/* posisi kapasitas proyek di antara proyek setekno: hanya satuan MW dan minimal 10 proyek */
+const KELAS_MW = [["< 1", 0], ["1-10", 1], ["10-50", 10], ["50-100", 50], ["100-500", 100], ["500+", 500]];
+const mwProyek = (p) => { const k = p?.kapasitas?.[0]; return k && k.satuan === "MW" && angkaSah(k.nilai) ? k.nilai : null; };
+export function kelasMw(baris, id) {
+  const ini = (baris ?? []).find((p) => p.id === id), v = mwProyek(ini);
+  if (v === null) return null;
+  const sejenis = baris.filter((p) => p.teknologi === ini.teknologi && mwProyek(p) !== null);
+  if (sejenis.length < 10) return null;
+  const kelas = (x) => KELAS_MW.findLastIndex(([, lo]) => x >= lo), sendiri = kelas(v);
+  const items = KELAS_MW.map(([label], i) => ({ label, v: sejenis.filter((p) => kelas(mwProyek(p)) === i).length, sorot: i === sendiri }));
+  return { items, total: sejenis.length, mw: v, kelas: KELAS_MW[sendiri][0], n: items[sendiri].v, tek: ini.teknologi };
+}
+
+/* pembanding untuk tautan /banding (butuh dua butir): proyek setekno berkapasitas terdekat */
+export function pasanganProyek(baris, id) {
+  const ini = (baris ?? []).find((p) => p.id === id);
+  if (!ini) return null;
+  const v = mwProyek(ini) ?? 0, jarak = (p) => Math.abs((mwProyek(p) ?? 0) - v);
+  return baris.filter((p) => p.id !== id && p.teknologi === ini.teknologi).sort((a, b) => jarak(a) - jarak(b) || a.id.localeCompare(b.id))[0]?.id ?? null;
+}
+
+/* komitmen pendanaan proyek, tanpa baris yang sudah tampil di pembiayaan luar (URL sama, atau pemberi+tahun+nilai sama) */
+export function komitmenProyek(daftar, id, luar = []) {
+  const kunci = (pemberi, tahun, juta) => (pemberi && tahun && angkaSah(juta) ? [String(pemberi).trim().toLowerCase(), tahun, Math.round(juta)].join("|") : null);
+  const url = new Set(luar.flatMap((b) => [b.url, b.sumber_url]).filter(Boolean)), sama = new Set(luar.map((b) => kunci(b.pemberi, b.tahun, b.nilai_usd_juta)).filter(Boolean));
+  return (daftar ?? []).filter((b) => id && b.proyek_id === id && !url.has(b.url) && !sama.has(kunci(b.pemberi, b.tahun, b.nilai_usd == null ? null : b.nilai_usd / 1e6)))
+    .sort((a, b) => (b.tahun || 0) - (a.tahun || 0));
+}
+
 /* ================= /o/<id> ================= */
 export async function bagianOrg(id, { proyekAda } = {}) {
+  /* semua berkas diminta sekaligus; pemanggilan di bawah memakai promise yang sama (muat() menyimpannya) */
+  ["global/pelaku_global", "global/pemasok_wte", "global/pemasok_lain", "global/pemasok_surya", "transaksi", "karbon_registri", "pltu", "global/pembiayaan_luar", "obligasi_hijau", "bioenergi", "hidrogen", "baterai_ev", "hilirisasi", "surya_modul", "rantai_plts", "panas_bumi", "gas", "angin", "psel", "hidro", "proyek_terpadu", "nuklir", "lelang"].forEach(ambil);
   const [pg, wte, lain, sur, trx, kar, plt, pb, ob] = await Promise.all(["global/pelaku_global", "global/pemasok_wte", "global/pemasok_lain", "global/pemasok_surya", "transaksi", "karbon_registri", "pltu", "global/pembiayaan_luar", "obligasi_hijau"].map(ambil));
   const bn = await ambil("bioenergi");
   const h2 = await ambil("hidrogen");
@@ -184,7 +275,7 @@ export async function bagianOrg(id, { proyekAda } = {}) {
 
 /* ================= /p/<id> ================= */
 export async function bagianProyek(id) {
-  const [pg, pb, ps, kp, ivs] = await Promise.all(["global/pelaku_global", "global/pembiayaan_luar", "psel", "karbon_proyek", "investasi"].map(ambil));
+  const [pg, pb, ps, kp, ivs, pd] = await Promise.all(["global/pelaku_global", "global/pembiayaan_luar", "psel", "karbon_proyek", "investasi", "pendanaan"].map(ambil));
   const out = [];
 
   /* pemangku global */
@@ -197,6 +288,11 @@ export async function bagianProyek(id) {
   const pbs = urut((pb?.baris || []).filter((b) => idb.has(b.id)), (b) => b.nilai_usd_juta || 0);
   out.push(bagian({ id: "pembiayaan-luar", ik: "berlian", topik: "td.ey.biaya", j: "td.j.p_biaya", n: pbs.length, tglData: pb?.dibangun_pada,
     isi: tbl([["td.c.pemberi"], ["td.c.penerima"], ["td.c.tahun"], ["td.c.nilai", "jm-num"]], pbs.map((b) => `<tr>${td("td.c.pemberi", b.pemberi_org_id ? taut("/o/" + encodeURIComponent(b.pemberi_org_id), b.pemberi) : esc(b.pemberi || "-"))}${td("td.c.penerima", b.penerima_org_id ? taut("/o/" + encodeURIComponent(b.penerima_org_id), b.penerima) : esc(b.penerima || "-"))}${td("td.c.tahun", esc(String(b.tahun || "-")))}${td("td.c.nilai", esc(usd(b.nilai_usd_juta)), "jm-num")}</tr>`)) }));
+
+  /* komitmen pendanaan tertaut (pendanaan.json, proyek_id) */
+  const km = komitmenProyek(pd?.pendanaan, id, pbs);
+  out.push(bagian({ id: "komitmen", ik: "kartu", topik: "wpr.km.ey", j: "wpr.km.j", n: km.length, tglData: pd?.dibangun_pada, lihat: ["/investasi#komitmen", "wpr.km.lihat"],
+    isi: tbl([["td.c.pemberi"], ["td.c.proyek"], ["td.c.tahun"], ["td.c.status"], ["td.c.nilai", "jm-num"]], km.map((b) => `<tr>${td("td.c.pemberi", esc(b.pemberi || "-"))}${td("td.c.proyek", /^https?:\/\//.test(b.url || "") ? `<a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">${esc(b.nama)}</a>` : esc(b.nama))}${td("td.c.tahun", esc(String(b.tahun || "-")))}${td("td.c.status", b.status ? esc(slug(b.status)) : "-")}${td("td.c.nilai", b.nilai_usd == null ? "-" : esc(usd(b.nilai_usd / 1e6)), "jm-num")}</tr>`)) }));
 
   /* PSEL */
   const pl = (ps?.baris || []).filter((b) => b.proyek_id === id);

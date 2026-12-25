@@ -48,13 +48,28 @@ const attr = (s) => x(s).replace(/"/g, "&quot;");
 const XML = '<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
 const NS = "http://schemas.openxmlformats.org";
 
-/* satu lembar: { nama, judul, kol, lebar, baris } -> nama aman + XML */
-function lembarXml({ nama = "Data", judul = [], kol, lebar = [], baris }) {
+const POLA = { id: /^-?(\d{1,3}(\.\d{3})+|\d+)(,\d+)?%?$/, en: /^-?(\d{1,3}(,\d{3})+|\d+)(\.\d+)?%?$/ };
+/** Teks berformat lokal ("1.234,5" id, "1,234.5" selainnya, "12%") jadi {n, s: gaya}; null bila bukan angka pasti (kode berawalan 0, > 15 digit, berawalan + atau =). */
+export function bacaAngka(teks, lokal) {
+  const id = lokal === "id", m = teks.match(POLA[id ? "id" : "en"]);
+  if (!m || /^-?0\d/.test(teks) || teks.replace(/\D/g, "").length > 15) return null;
+  const n = Number(teks.replace("%", "").split(id ? "." : ",").join("").replace(id ? "," : ".", "."));
+  return teks.endsWith("%") ? { n: n / 100, s: 4 } : { n, s: m[2] ? (m[3] ? 3 : 2) : 0 };
+}
+
+/* satu lembar: { nama, judul, kol, lebar, baris, lokal } -> nama aman + XML. lokal diisi = teks angka jadi sel angka (kecuali kolom berkepala id/kode).
+   gaya (cellXfs): 1 kepala, 2 #,##0, 3 #,##0.00, 4 persen, 5 teks berawalan = + - @ (quotePrefix: tetap teks saat disunting). */
+function lembarXml({ nama = "Data", judul = [], kol, lebar = [], baris, lokal }) {
   const pembuka = judul.map((t) => [t]);
   if (pembuka.length) pembuka.push([]);
   const kepala = pembuka.length + 1;
+  const teksSaja = kol.map((h) => /(^|[\s_])(id|kode|code)($|[\s_])/i.test(String(h)));
   const sel = (v, c, r, s) => {
-    const ref = huruf(c) + r, gaya = s ? ` s="${s}"` : "";
+    const ref = huruf(c) + r;
+    const a = lokal && r > kepala && typeof v === "string" && !teksSaja[c] ? bacaAngka(v.trim(), lokal) : null;
+    if (a) v = a.n;
+    if (!s) s = a ? a.s : typeof v === "string" && /^[=+\-@\t\r]/.test(v) ? 5 : 0;
+    const gaya = s ? ` s="${s}"` : "";
     if (typeof v === "number" && Number.isFinite(v)) return `<c r="${ref}"${gaya}><v>${v}</v></c>`;
     return v == null || v === "" ? "" : `<c r="${ref}"${gaya} t="inlineStr"><is><t xml:space="preserve">${x(String(v).slice(0, 32767))}</t></is></c>`;
   };
@@ -64,7 +79,7 @@ function lembarXml({ nama = "Data", judul = [], kol, lebar = [], baris }) {
   return { nama: lembar, xml: `${XML}<worksheet xmlns="${NS}/spreadsheetml/2006/main"><sheetViews><sheetView workbookViewId="0"><pane ySplit="${kepala}" topLeftCell="A${kepala + 1}" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>${kolom}<sheetData>${data}</sheetData></worksheet>` };
 }
 
-/** { nama?, judul?: [teks...] (baris pembuka), kol: [teks], lebar?: [karakter], baris: [[teks|angka]] } atau { lembar: [bentuk itu, ...] } -> Uint8Array .xlsx.
+/** { nama?, judul?: [teks...] (baris pembuka), kol: [teks], lebar?: [karakter], baris: [[teks|angka]], lokal?: "id"|"en"|... } atau { lembar: [bentuk itu, ...] } -> Uint8Array .xlsx.
     Kepala tebal, rata tengah, dibekukan. Nama lembar harus berbeda. */
 export function buatXlsx(o) {
   const semua = (o.lembar || [o]).map(lembarXml);
@@ -74,7 +89,7 @@ export function buatXlsx(o) {
     ["_rels/.rels", `${XML}<Relationships xmlns="${NS}/package/2006/relationships"><Relationship Id="rId1" Type="${rel}/officeDocument" Target="xl/workbook.xml"/></Relationships>`],
     ["xl/workbook.xml", `${XML}<workbook xmlns="${main}" xmlns:r="${rel}"><sheets>${semua.map((l, i) => `<sheet name="${l.nama}" sheetId="${i + 1}" r:id="rId${i + 1}"/>`).join("")}</sheets></workbook>`],
     ["xl/_rels/workbook.xml.rels", `${XML}<Relationships xmlns="${NS}/package/2006/relationships">${semua.map((_, i) => `<Relationship Id="rId${i + 1}" Type="${rel}/worksheet" Target="worksheets/sheet${i + 1}.xml"/>`).join("")}<Relationship Id="rId${semua.length + 1}" Type="${rel}/styles" Target="styles.xml"/></Relationships>`],
-    ["xl/styles.xml", `${XML}<styleSheet xmlns="${main}"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="2"><xf/><xf fontId="1" applyFont="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf></cellXfs></styleSheet>`],
+    ["xl/styles.xml", `${XML}<styleSheet xmlns="${main}"><fonts count="2"><font><sz val="11"/><name val="Calibri"/></font><font><b/><sz val="11"/><name val="Calibri"/></font></fonts><fills count="2"><fill><patternFill patternType="none"/></fill><fill><patternFill patternType="gray125"/></fill></fills><borders count="1"><border/></borders><cellStyleXfs count="1"><xf/></cellStyleXfs><cellXfs count="6"><xf/><xf fontId="1" applyFont="1" applyAlignment="1"><alignment horizontal="center" vertical="center"/></xf><xf numFmtId="3" applyNumberFormat="1"/><xf numFmtId="4" applyNumberFormat="1"/><xf numFmtId="10" applyNumberFormat="1"/><xf numFmtId="49" quotePrefix="1" applyNumberFormat="1"/></cellXfs></styleSheet>`],
     ...semua.map((l, i) => [`xl/worksheets/sheet${i + 1}.xml`, l.xml]),
   ]);
 }

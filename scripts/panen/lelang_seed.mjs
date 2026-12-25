@@ -5,6 +5,7 @@
 export const TGL_AMBIL = "2026-11-08";
 
 export const SUMBER = [
+  { id: "s-kontan-telaga-ranu", judul: "Kementerian ESDM tetapkan Ormat Geothermal pemenang WK panas bumi di Halmahera", penerbit: "Kontan", url: "https://industri.kontan.co.id/news/kementerian-esdm-tetapkan-ormat-geothermal-pemenang-wk-panas-bumi-di-halmahera", terbit: "2026-02-18", tanggal_ambil: "2026-12-25" },
   { id: "s-kontan-giga1", judul: "PLN luncurkan Giga One PLTS 1,22 GW, catat jadwal tender dan target proyeknya", penerbit: "Kontan", url: "https://industri.kontan.co.id/news/pln-luncurkan-giga-one-plts-122-gw-catat-jadwal-tender-dan-target-proyeknya", terbit: "2026-05-04" },
   { id: "s-pvmag-giga1", judul: "Indonesia tenders 1.2 GW of solar", penerbit: "pv magazine", url: "https://www.pv-magazine.com/2026/05/05/indonesia-tenders-1-2-gw-of-solar/", terbit: "2026-05-05" },
   { id: "s-listrik-7plts", judul: "Bahlil buka 7 proyek PLTS untuk swasta, ini daftarnya", penerbit: "Listrik Indonesia", url: "https://listrikindonesia.com/detail/21012/bahlil-buka-7-proyek-plts-untuk-swasta-ini-daftarnya", terbit: "2026-08-26" },
@@ -41,6 +42,15 @@ const L = (teks, kode_bps = []) => ({ teks, kode_bps });
 /* tahap: rencana, pengumuman, prakualifikasi, penawaran, pemenang, ppa, cod, batal.
    skema: lelang_terbuka, pemilihan_langsung, penunjukan_langsung, kerja_sama_anak_usaha, lelang_pemerintah, tidak_dinyatakan.
    riwayat[].tentatif=true: tanggal jadwal/target yang dikutip, bukan peristiwa yang sudah terjadi. */
+/* Hasil yang ditetapkan sesudah baris tender.json dibuat; ditimpa ke baris turunan menurut id. */
+export const HASIL_TENDER = {
+  lel_tdw_wkp_telaga_ranau: {
+    tahap: "pemenang", pemenang: [{ nama: "PT Ormat Geothermal Indonesia", org_id: null, negara: "id" }],
+    riwayat: { tahap: "pemenang", tanggal: "2026-01-08", presisi: "hari", catatan: "Ditetapkan lewat Keputusan Menteri ESDM 8.K/EK.04/MEM.E/2026 (ditulis Telaga Ranu pada sumber).", sumber_id: "s-kontan-telaga-ranu" },
+    catatan: "Baris dari tender.json (lelang WKP/PSPE 2025).",
+  },
+};
+
 export const PUTARAN = [
   { id: "lel_tdw_wkp_telaga_ranau", nama: "Lelang WKP panas bumi Telaga Ranu", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "panas-bumi", kapasitas_mw: 40, kapasitas_satuan: "MW", lokasi: L("Halmahera Barat, Maluku Utara", ["82"]), skema: "lelang_pemerintah", tahap: "pemenang", tahun: 2025,
     riwayat: [
@@ -105,14 +115,14 @@ export const PUTARAN = [
     peserta_jumlah: 4, peserta: [], pemenang: [{ nama: "GCL (China)", org_id: null, negara: "cn" }, { nama: "Vena Energy", org_id: "p_ef20787d46", negara: "sg" }, { ...MASDAR, catatan: "sumber menulis Arab Saudi; Masdar umumnya berbasis Uni Emirat Arab" }, { nama: "ACWA Power", org_id: "p_0e6d34a26d", negara: "sa" }],
     harga: null, investasi_usd_juta: null, proyek_id: [], program_id: ["plts-100gw"], regulasi_id: [],
     sumber_id: "s-cnbc-adb300", tingkat_bukti: "media", catatan: "Sumber menyebut keempat mitra 'akan bergabung'; belum ada PPA yang disebut. Nama proyek dan lokasi tidak ditulis." },
-  { id: "lel_jatigede_2025", nama: "PLTS Terapung Jatigede (nota kesepahaman PLN-Masdar)", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: null, kapasitas_satuan: "MW", lokasi: L("Bendungan Jatigede, Jawa Barat", ["32"]), skema: "kerja_sama_anak_usaha", tahap: "pemenang", tahun: 2025,
-    riwayat: [{ tahap: "pemenang", tanggal: "2025-04-14", presisi: "hari", catatan: "MoU menyusul kemenangan Masdar atas tarif terendah di Hijaunesia 2023; pengembangan dimulai 2025, operasi pertama 2027 (target).", sumber_id: "s-pvtech-masdar" }],
-    peserta_jumlah: null, peserta: [], pemenang: [{ ...MASDAR }], harga: null, investasi_usd_juta: null, proyek_id: ["pj_0336"], program_id: ["plts-100gw"], regulasi_id: [],
-    sumber_id: "s-pvtech-masdar", tingkat_bukti: "media", catatan: "Kapasitas tidak disebut pada sumber (daftar pemerintah Agustus 2026 menulis 636 MWp untuk lokasi yang sama)." },
+  { id: "lel_jatigede_2025", nama: "PLTS Terapung Jatigede (nota kesepahaman PLN-Masdar)", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: null, kapasitas_satuan: "MW", lokasi: L("Bendungan Jatigede, Jawa Barat", ["32"]), skema: "kerja_sama_anak_usaha", tahap: "pengumuman", tahun: 2025,
+    riwayat: [{ tahap: "pengumuman", tanggal: "2025-04-14", presisi: "hari", catatan: "MoU menyusul kemenangan Masdar atas tarif terendah di Hijaunesia 2023; pengembangan dimulai 2025, operasi pertama 2027 (target).", sumber_id: "s-pvtech-masdar" }],
+    peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: ["pj_0336"], program_id: ["plts-100gw"], regulasi_id: [],
+    sumber_id: "s-pvtech-masdar", tingkat_bukti: "media", catatan: "Nota kesepahaman PLN-Masdar, bukan penetapan pemenang lelang. Kapasitas tidak disebut pada sumber. Waduk yang sama (636 MWp) ditawarkan ke IPP pada 26 Agustus 2026; hubungannya dengan nota ini belum diumumkan." },
   { id: "lel_cirata_ii", nama: "PLTS Terapung Cirata fase II (perluasan hingga 500 MW)", kategori: "pln", penyelenggara: PLN, teknologi: "surya", kapasitas_mw: 500, kapasitas_satuan: "MW", lokasi: L("Waduk Cirata, Jawa Barat", ["32"]), skema: "penunjukan_langsung", tahap: "pengumuman", tahun: 2025,
     riwayat: [{ tahap: "pengumuman", tanggal: "2025-04-14", presisi: "hari", catatan: "Principles of Agreement PLN-Masdar untuk perluasan; pada September 2023 kedua pihak sudah membahas kapasitas hingga 500 MW tambahan.", sumber_id: "s-pvtech-masdar" }],
     peserta_jumlah: null, peserta: [], pemenang: [{ ...MASDAR }], harga: null, investasi_usd_juta: null, proyek_id: ["pj_0334"], program_id: ["plts-100gw"], regulasi_id: [],
-    sumber_id: "s-pvtech-masdar", tingkat_bukti: "media", catatan: "Kapasitas 'hingga 500 MW' berasal dari NS Energy; PV Tech tidak menyebut angka. Skema dicatat penunjukan langsung karena berupa perjanjian prinsip dengan pengembang eksisting, bukan tender terbuka." },
+    sumber_id: "s-pvtech-masdar", tingkat_bukti: "media", catatan: "Kapasitas 'hingga 500 MW' berasal dari NS Energy; PV Tech tidak menyebut angka. Skema dicatat penunjukan langsung karena berupa perjanjian prinsip dengan pengembang eksisting, bukan tender terbuka. Waduk Cirata (1.250 MWp) juga ditawarkan ke IPP pada 26 Agustus 2026; hubungannya dengan perjanjian ini belum diumumkan." },
 
   { id: "lel_singkarak_2023", nama: "PLTS Terapung Singkarak (rencana lelang pemerintah)", kategori: "pemerintah", penyelenggara: ESDM, teknologi: "surya", kapasitas_mw: null, kapasitas_satuan: "MWp", lokasi: L("Danau Singkarak, Sumatera Barat", ["13"]), skema: "lelang_pemerintah", tahap: "pengumuman", tahun: 2023,
     riwayat: [{ tahap: "pengumuman", tanggal: "2023-11-09", presisi: "hari", catatan: "Dirjen EBTKE menyebut dua proyek (100 MWp dan 125 MWp) tetapi tidak jelas angka mana milik lokasi mana.", sumber_id: "s-cnbc-lelang2proyek" }],
@@ -169,7 +179,7 @@ export const PUTARAN = [
     riwayat: [{ tahap: "pengumuman", tanggal: "2026-08-26", presisi: "hari", catatan: "Bila penawaran tidak kompetitif atau swasta tidak berminat, pemerintah membangun lewat Danantara. Tarif, jadwal, dan biaya proyek tidak disebut.", sumber_id: "s-listrik-7plts" }],
     peserta_jumlah: null, peserta: [], pemenang: [], harga: null, investasi_usd_juta: null, proyek_id: ["pj_0335", "pj_0336", "pj_0337"], program_id: ["plts-100gw"], regulasi_id: [],
     paket: [{ wilayah: "Purwakarta (darat, lahan Bank Tanah)", mw: 69 }, { wilayah: "Jatiluhur (terapung)", mw: 1688 }, { wilayah: "Cirata (terapung)", mw: 1250 }, { wilayah: "Jatigede (terapung)", mw: 636 }, { wilayah: "Madura", mw: 605 }, { wilayah: "Gilimanuk", mw: 300 }, { wilayah: "Buleleng", mw: 118 }],
-    sumber_id: "s-listrik-7plts", tingkat_bukti: "media", catatan: "Jumlah paket dijumlah dari daftar sumber: 4.666 MWp. Madura, Gilimanuk, dan Buleleng tidak dirinci jenis PLTS-nya; provinsi Madura dan Bali diambil dari nama lokasi." },
+    sumber_id: "s-listrik-7plts", tingkat_bukti: "media", catatan: "Cirata dan Jatigede dalam daftar ini juga disebut dalam perjanjian PLN-Masdar April 2025; hubungannya belum diumumkan. Jumlah paket dijumlah dari daftar sumber: 4.666 MWp. Madura, Gilimanuk, dan Buleleng tidak dirinci jenis PLTS-nya; provinsi Madura dan Bali diambil dari nama lokasi." },
 ];
 
 export const DPT = [

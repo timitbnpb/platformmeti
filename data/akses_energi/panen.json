@@ -78,7 +78,7 @@
   },
   "kendaraan_listrik": [
     { "id": "esdm", "periode": "2025", "jumlah": 274000, "ket": { "id": "KBLBB tercatat Kementerian ESDM (akhir 2025)", "en": "BEVs recorded by the Ministry of Energy (end 2025)" }, "sumber_id": "kbl-esdm-2025" },
-    { "id": "kemenperin", "periode": "2026-04", "jumlah": 486231, "ket": { "id": "Populasi kendaraan listrik, Kementerian Perindustrian (roda dua sekitar 242 ribu, roda empat sekitar 223 ribu)", "en": "Electric vehicle population, Ministry of Industry (two-wheel about 242 thousand, four-wheel about 223 thousand)" }, "sumber_id": "kbl-kemenperin-2026" },
+    { "id": "kemenperin", "periode": "2026-04", "jumlah": 486231, "ket": { "id": "Populasi kendaraan listrik, Kementerian Perindustrian (roda dua sekitar 242 ribu, roda empat sekitar 223 ribu; sisa sekitar 21 ribu tidak dirinci)", "en": "Electric vehicle population, Ministry of Industry (two-wheel about 242 thousand, four-wheel about 223 thousand; the remaining 21 thousand or so are not broken down)" }, "sumber_id": "kbl-kemenperin-2026" },
     { "id": "srut", "periode": "2025-12", "jumlah": 106137, "ket": { "id": "Pendaftaran SRUT mobil penumpang listrik kumulatif, Kemenhub", "en": "Cumulative SRUT registrations of electric passenger cars, Ministry of Transportation" }, "sumber_id": "kbl-srut-2025" }
   ],
   "efisiensi": {

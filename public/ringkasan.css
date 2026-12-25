@@ -6,7 +6,7 @@
 .re-kaki{margin:0;color:var(--ink2);font-size:var(--t-kecil)}
 /* delapan angka kunci: 4 x 2 */
 .re-angka{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin:0;padding:0;list-style:none}
-.re-ang{display:grid;grid-template-rows:auto auto auto 1fr;gap:8px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
+.re-ang{display:flex;flex-direction:column;gap:8px;min-width:0;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
 .re-ang-k{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center}
 .re-ang-ik{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:var(--soft-hijau);color:var(--accent)}
 .re-ang-l{margin:0;font:600 var(--t-body)/var(--lh-rapat) var(--font);color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -14,7 +14,12 @@
 .re-ang-n b{font:700 var(--t-h1)/1 var(--font);color:var(--head);font-variant-numeric:tabular-nums}
 .re-ang-n span{color:var(--ink2);font-size:var(--t-kecil);font-weight:600;white-space:nowrap}
 .re-ang-s{margin:0;color:var(--ink2);font-size:var(--t-kecil);line-height:var(--lh-isi)}
-.re-ang-b{display:flex;flex-wrap:wrap;gap:6px;align-content:flex-end}
+.re-ang-b{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-top:auto}
+.re-ang-d{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.re-deret{width:120px;height:34px;fill:var(--accent);stroke:var(--accent)}
+.re-deret polyline{fill:none;stroke-width:2;vector-effect:non-scaling-stroke}
+.re-ang-a{display:flex;gap:4px;margin-left:auto}
+.re-ang-pilih{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent)}
 /* temuan + peta */
 .re-dua{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:24px;align-items:stretch}
 .re-temuan{display:grid;gap:12px;margin:0;padding:0;list-style:none}
@@ -74,3 +79,4 @@
   .re-cetak .re-sc li{break-inside:avoid}
   .re-cetak .re-ub,.re-cetak .re-rp{padding:6px}
 }
+@media print{.re-ang-a{display:none}}

@@ -1,0 +1,25 @@
+/* Kotak cari berpil, chip saringan, dan bilah aksi tabel admin (admin_tabel.js). Hanya token. */
+.jm-tk-bar{position:relative;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0 8px}
+.jm-tk-kotak{display:flex;flex:1 1 280px;flex-wrap:wrap;align-items:center;gap:6px;min-width:0;min-height:var(--target);padding:4px 14px;border:1px solid var(--line-ctl);border-radius:var(--r);background:var(--card)}
+.jm-tk-kotak:focus-within{border-color:var(--accent);box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 18%,transparent)}
+.jm-tk-kotak>.jm-ik{flex:none;color:var(--ink2)}
+.jm-tk-kotak input{flex:1 1 140px;min-width:0;min-height:32px;border:0;background:none;color:var(--ink);font:400 var(--t-body)/var(--lh-rapat) var(--font);outline:none}
+.jm-tk-pils{display:contents}
+.jm-tk-saran{position:absolute;top:100%;left:0;z-index:5;width:min(100%,420px);max-height:320px;overflow:auto;margin:4px 0 0;padding:4px;list-style:none;border:1px solid var(--line-ctl);border-radius:var(--r-sm);background:var(--card)}
+.jm-tk-saran li{display:flex;align-items:center;min-height:var(--target);padding:0 12px;border-radius:var(--r-sm);cursor:pointer}
+.jm-tk-saran li:hover,.jm-tk-saran li[aria-selected="true"]{background:var(--soft-hijau)}
+.jm-tk-grup{display:flex;gap:6px;align-items:center;min-width:0;overflow-x:auto;padding:3px}
+.jm-tk-jg{flex:none;min-width:88px;color:var(--ink2);font-size:var(--t-kecil)}
+.jm-tk-c-b{flex:none;min-height:36px;padding:4px 14px;border:1px solid var(--line-ctl);border-radius:var(--r-pil);background:var(--card);color:var(--ink);font-size:var(--t-kecil);white-space:nowrap;cursor:pointer}
+.jm-tk-c-b[aria-pressed="true"]{border-color:var(--accent);background:var(--soft-hijau);box-shadow:inset 0 0 0 1px var(--accent)}
+.jm-tk-pilih{max-width:280px}
+.jm-tk-aksi{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px;padding:8px 12px;border:1px solid var(--line-ctl);border-radius:var(--r-sm);background:var(--surface)}
+.jm-tk-aksi[hidden]{display:none}
+.jm-tabel .jm-tk-c{width:1%}
+.jm-tk-cek{display:inline-flex;align-items:center;justify-content:center;min-width:32px;min-height:32px;cursor:pointer}
+.jm-tk-cek input{width:20px;height:20px;accent-color:var(--accent)}
+.jm-tk-reset{text-align:center}
+@media (max-width:767px){
+  .jm-tk-kotak input{min-height:44px}
+  .jm-tk-bar>.jm-tbl{flex:1 1 140px;justify-content:center;min-height:44px}
+}

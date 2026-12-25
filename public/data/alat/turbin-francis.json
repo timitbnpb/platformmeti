@@ -1,0 +1,544 @@
+{
+ "id": "turbin-francis",
+ "diperiksa": "2026-12-25",
+ "nama": {
+  "id": "Turbin Francis",
+  "en": "Francis turbine"
+ },
+ "apa": {
+  "id": "Roda bersudu di dalam rumah berbentuk siput yang diputar air bertekanan untuk menggerakkan generator.",
+  "en": "A bladed wheel inside a snail-shaped casing, turned by pressurised water to drive a generator."
+ },
+ "guna": {
+  "id": "Dipakai di PLTA dengan beda tinggi air menengah, dari minihidro sampai bendungan besar.",
+  "en": "Used in hydropower with medium head, from mini hydro to large dams."
+ },
+ "cara": [
+  {
+   "teks": {
+    "id": "Air dari pipa pesat masuk lewat katup ke rumah siput yang makin menyempit sehingga alirannya rata di sekeliling roda.",
+    "en": "Water from the penstock passes the valve into a narrowing spiral casing that spreads it evenly around the wheel."
+   },
+   "sorot": [
+    "katup_masuk",
+    "rumah_siput"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Sudu tetap dan sudu atur mengarahkan air. Bukaan sudu atur menentukan daya.",
+    "en": "Stay vanes and guide vanes steer the water. The guide vane opening sets the output."
+   },
+   "sorot": [
+    "sudu_tetap",
+    "sudu_atur",
+    "cincin_atur"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Air mengalir ke dalam roda jalan, memberikan tekanan dan kecepatannya ke sudu.",
+    "en": "Water flows inward through the runner and gives its pressure and speed to the blades."
+   },
+   "sorot": [
+    "roda_jalan"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Poros memutar rotor generator di dalam stator sehingga timbul listrik.",
+    "en": "The shaft spins the generator rotor inside the stator, producing electricity."
+   },
+   "sorot": [
+    "poros",
+    "rotor",
+    "stator"
+   ]
+  },
+  {
+   "teks": {
+    "id": "Air keluar lewat pipa hisap yang melebar, yang mengambil kembali sebagian energinya.",
+    "en": "Water leaves through a widening draft tube that recovers some of its energy."
+   },
+   "sorot": [
+    "pipa_hisap"
+   ]
+  }
+ ],
+ "komponen": [
+  {
+   "kunci": "rumah_siput",
+   "nama": {
+    "id": "Rumah siput",
+    "en": "Spiral casing"
+   },
+   "ket": {
+    "id": "Saluran melingkar pembagi air. Di model ini dibelah.",
+    "en": "Ring-shaped duct that shares out the water. Cut open here."
+   }
+  },
+  {
+   "kunci": "katup_masuk",
+   "nama": {
+    "id": "Katup masuk",
+    "en": "Inlet valve"
+   },
+   "ket": {
+    "id": "Menutup air saat turbin berhenti atau dirawat.",
+    "en": "Shuts off the water for stops and maintenance."
+   }
+  },
+  {
+   "kunci": "sudu_tetap",
+   "nama": {
+    "id": "Sudu tetap",
+    "en": "Stay vanes"
+   },
+   "ket": {
+    "id": "Menahan rumah siput dan meluruskan aliran.",
+    "en": "Brace the casing and straighten the flow."
+   }
+  },
+  {
+   "kunci": "sudu_atur",
+   "nama": {
+    "id": "Sudu atur",
+    "en": "Guide vanes"
+   },
+   "ket": {
+    "id": "Daun pengatur debit.",
+    "en": "Adjustable gates that set the flow."
+   }
+  },
+  {
+   "kunci": "cincin_atur",
+   "nama": {
+    "id": "Cincin pengatur",
+    "en": "Regulating ring"
+   },
+   "ket": {
+    "id": "Menggerakkan semua sudu atur bersamaan.",
+    "en": "Moves all guide vanes together."
+   }
+  },
+  {
+   "kunci": "roda_jalan",
+   "nama": {
+    "id": "Roda jalan",
+    "en": "Runner"
+   },
+   "ket": {
+    "id": "Bagian yang diputar air, dengan sudu tetap.",
+    "en": "The part the water turns, with fixed blades."
+   }
+  },
+  {
+   "kunci": "tutup_atas",
+   "nama": {
+    "id": "Tutup atas",
+    "en": "Head cover"
+   },
+   "ket": {
+    "id": "Menahan tekanan air dari atas.",
+    "en": "Holds back the water pressure from above."
+   }
+  },
+  {
+   "kunci": "bantalan",
+   "nama": {
+    "id": "Bantalan pemandu",
+    "en": "Guide bearing"
+   },
+   "ket": {
+    "id": "Menjaga poros tetap di tengah.",
+    "en": "Keeps the shaft centred."
+   }
+  },
+  {
+   "kunci": "poros",
+   "nama": {
+    "id": "Poros",
+    "en": "Shaft"
+   },
+   "ket": {
+    "id": "Menghubungkan roda jalan ke generator.",
+    "en": "Joins the runner to the generator."
+   }
+  },
+  {
+   "kunci": "rotor",
+   "nama": {
+    "id": "Rotor generator",
+    "en": "Generator rotor"
+   },
+   "ket": {
+    "id": "Magnet yang berputar.",
+    "en": "The spinning magnets."
+   }
+  },
+  {
+   "kunci": "stator",
+   "nama": {
+    "id": "Stator generator",
+    "en": "Generator stator"
+   },
+   "ket": {
+    "id": "Kumparan diam tempat listrik timbul.",
+    "en": "The fixed windings where power is produced."
+   }
+  },
+  {
+   "kunci": "pipa_hisap",
+   "nama": {
+    "id": "Pipa hisap",
+    "en": "Draft tube"
+   },
+   "ket": {
+    "id": "Membawa air ke saluran buang.",
+    "en": "Takes the water to the tailrace."
+   }
+  }
+ ],
+ "jenis": [
+  {
+   "nama": {
+    "id": "Francis",
+    "en": "Francis"
+   },
+   "kelebihan": {
+    "id": "Cocok untuk rentang beda tinggi dan daya yang lebar.",
+    "en": "Covers a wide range of head and output."
+   },
+   "kekurangan": {
+    "id": "Sudu rodanya tidak bisa diatur.",
+    "en": "The runner blades cannot be adjusted."
+   },
+   "angka": {
+    "id": "Tinggi jatuh sampai 700 m, sampai 800 MW per unit",
+    "en": "Head up to 700 m, up to 800 MW per unit"
+   },
+   "sumber": [
+    "andritz"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Pelton",
+    "en": "Pelton"
+   },
+   "kelebihan": {
+    "id": "Untuk beda tinggi sangat besar dengan debit kecil.",
+    "en": "For very high head and small flow."
+   },
+   "kekurangan": {
+    "id": "Roda harus berada di atas muka air buang.",
+    "en": "The wheel must sit above the tailwater."
+   },
+   "angka": {
+    "id": "Sampai 1.500 m tinggi jatuh (Voith)",
+    "en": "Head up to 1,500 m (Voith)"
+   },
+   "sumber": [
+    "doe",
+    "voith"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Kaplan",
+    "en": "Kaplan"
+   },
+   "kelebihan": {
+    "id": "Sudu dan sudu atur bisa diatur, cocok untuk beban berubah.",
+    "en": "Blades and gates both adjust, good for changing conditions."
+   },
+   "kekurangan": {
+    "id": "Untuk beda tinggi rendah saja.",
+    "en": "For low head only."
+   },
+   "angka": {
+    "id": "Banyak dipakai pada tinggi jatuh rendah",
+    "en": "Used at low head"
+   },
+   "sumber": [
+    "doe",
+    "andritz"
+   ]
+  },
+  {
+   "nama": {
+    "id": "Arus silang",
+    "en": "Cross-flow"
+   },
+   "kelebihan": {
+    "id": "Menerima debit lebih besar dan tinggi jatuh lebih rendah daripada Pelton.",
+    "en": "Handles more flow and lower head than a Pelton."
+   },
+   "kekurangan": {
+    "id": "Lebih dipakai pada pembangkit kecil.",
+    "en": "Mostly used in small plants."
+   },
+   "angka": {
+    "id": "belum ada datanya",
+    "en": "no data yet"
+   },
+   "sumber": [
+    "doe"
+   ]
+  }
+ ],
+ "pilih": [
+  {
+   "kondisi": {
+    "id": "Beda tinggi menengah",
+    "en": "Medium head"
+   },
+   "jenis": {
+    "id": "Francis",
+    "en": "Francis"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Beda tinggi sangat besar, debit kecil",
+    "en": "Very high head, small flow"
+   },
+   "jenis": {
+    "id": "Pelton",
+    "en": "Pelton"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Beda tinggi rendah, debit besar",
+    "en": "Low head, large flow"
+   },
+   "jenis": {
+    "id": "Kaplan",
+    "en": "Kaplan"
+   }
+  },
+  {
+   "kondisi": {
+    "id": "Mikrohidro dengan debit berubah",
+    "en": "Micro hydro with variable flow"
+   },
+   "jenis": {
+    "id": "Arus silang",
+    "en": "Cross-flow"
+   }
+  }
+ ],
+ "pasangan": [
+  {
+   "arah": "sebelum",
+   "nama": {
+    "id": "Bendung dan pipa pesat",
+    "en": "Weir and penstock"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Trafo daya",
+    "en": "Power transformer"
+   }
+  },
+  {
+   "arah": "sesudah",
+   "nama": {
+    "id": "Saluran buang",
+    "en": "Tailrace"
+   }
+  }
+ ],
+ "pembuat": [
+  {
+   "nama": "Voith",
+   "negara": "DE",
+   "org_id": "en_a3c5388685",
+   "sumber": [
+    "voith"
+   ]
+  },
+  {
+   "nama": "ANDRITZ Hydro",
+   "negara": "AT",
+   "org_id": "en_eb48793c13",
+   "sumber": [
+    "andritz"
+   ]
+  },
+  {
+   "nama": "Toshiba Energy Systems & Solutions",
+   "negara": "JP",
+   "org_id": "en_8a7adde233",
+   "sumber": [
+    "toshiba"
+   ]
+  }
+ ],
+ "ukuran": [
+  {
+   "label": {
+    "id": "Diameter roda terbesar (Voith)",
+    "en": "Largest runner diameter (Voith)"
+   },
+   "nilai": {
+    "id": "Sampai 9 m",
+    "en": "Up to 9 m"
+   },
+   "sumber": [
+    "voith"
+   ]
+  },
+  {
+   "label": {
+    "id": "Unit minihidro",
+    "en": "Mini hydro units"
+   },
+   "nilai": {
+    "id": "20 sampai 3.000 kW pada tinggi jatuh 10 sampai 150 m (ANDRITZ, seri mini)",
+    "en": "20 to 3,000 kW at 10 to 150 m head (ANDRITZ mini range)"
+   },
+   "sumber": [
+    "mini"
+   ]
+  },
+  {
+   "label": {
+    "id": "Efisiensi",
+    "en": "Efficiency"
+   },
+   "nilai": {
+    "id": "Di atas 96% menurut pabrikan",
+    "en": "Above 96% according to the maker"
+   },
+   "sumber": [
+    "andritz"
+   ]
+  }
+ ],
+ "harga": [
+  {
+   "label": {
+    "id": "Biaya terpasang PLTA, rata-rata dunia",
+    "en": "Installed cost of hydropower, world average"
+   },
+   "nilai": {
+    "id": "US$2.267 per kW (proyek 2024), untuk seluruh pembangkit",
+    "en": "US$2,267 per kW (2024 projects), for the whole plant"
+   },
+   "sumber": [
+    "irena"
+   ]
+  },
+  {
+   "label": {
+    "id": "Harga turbin saja",
+    "en": "Price of the turbine alone"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "standar": [
+  {
+   "kode": "IEC 60193:2019",
+   "ket": {
+    "id": "Uji penerimaan model turbin air. Sebagian sudah diganti IEC 63461:2024.",
+    "en": "Model acceptance tests for hydraulic turbines. Partly replaced by IEC 63461:2024."
+   },
+   "sumber": [
+    "iec60193"
+   ]
+  }
+ ],
+ "umur": [
+  {
+   "label": {
+    "id": "Umur desain peralatan listrik dan mekanik",
+    "en": "Design life of electrical and mechanical equipment"
+   },
+   "nilai": {
+    "id": "40 tahun atau lebih",
+    "en": "40 years or more"
+   },
+   "sumber": [
+    "irena"
+   ]
+  },
+  {
+   "label": {
+    "id": "Perawatan berkala",
+    "en": "Routine maintenance"
+   },
+   "nilai": {
+    "id": "Perbaikan turbin dan lilit ulang generator secara berkala",
+    "en": "Periodic turbine overhaul and generator rewinding"
+   },
+   "sumber": [
+    "irena"
+   ]
+  },
+  {
+   "label": {
+    "id": "Yang perlu diwaspadai",
+    "en": "Watch for"
+   },
+   "nilai": {
+    "id": "Kavitasi, yaitu gelembung uap yang mengikis sudu",
+    "en": "Cavitation, vapour bubbles that erode the blades"
+   },
+   "sumber": [
+    "mini"
+   ]
+  },
+  {
+   "label": {
+    "id": "Akhir umur",
+    "en": "End of life"
+   },
+   "nilai": null,
+   "sumber": []
+  }
+ ],
+ "sumber": {
+  "andritz": {
+   "judul": {"id": "ANDRITZ, turbin untuk PLTA", "en": "ANDRITZ, turbines for hydropower"},
+   "url": "https://www.andritz.com/products-en/products/turbines-hydropower",
+   "diakses": "2026-12-25"
+  },
+  "mini": {
+   "judul": {"id": "ANDRITZ, pembangkit hidro kecil dan mini", "en": "ANDRITZ, small and mini hydropower plants"},
+   "url": "https://www.andritz.com/products-en/group/markets/small-mini-hydropower-plants",
+   "diakses": "2026-12-25"
+  },
+  "voith": {
+   "judul": {"id": "Voith, turbin dan katup", "en": "Voith, turbines and valves"},
+   "url": "https://www.voith.com/corp-en/products-services/hydropower-components/turbines.html",
+   "diakses": "2026-12-25"
+  },
+  "toshiba": {
+   "judul": {"id": "Toshiba, sistem tenaga air", "en": "Toshiba, hydro power systems"},
+   "url": "https://www.global.toshiba/ww/products-solutions/renewable-energy/products-technical-services/hydro-power.html",
+   "diakses": "2026-12-25"
+  },
+  "doe": {
+   "judul": "US Department of Energy, Types of Hydropower Turbines",
+   "url": "https://www.energy.gov/cmei/water/types-hydropower-turbines",
+   "diakses": "2026-12-25"
+  },
+  "irena": {
+   "judul": "IRENA, Renewable Power Generation Costs in 2024",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf",
+   "diakses": "2026-12-25"
+  },
+  "iec60193": {
+   "judul": "IEC Webstore, IEC 60193:2019",
+   "url": "https://webstore.iec.ch/en/publication/60951",
+   "tanggal": "2019-04-25",
+   "diakses": "2026-12-25"
+  }
+ }
+}

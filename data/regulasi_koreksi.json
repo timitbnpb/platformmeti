@@ -1,27 +1,32 @@
 {
- "keterangan": "Koreksi basis regulasi, dicek ke laman BPK dan putusan MK 25 Desember 2026. Dipasang scripts/pipa/regulasi_koreksi.mjs.",
- "keluar": {
-  "keppres-174-1999": "remisi narapidana",
-  "keppres-21-2005": "remisi narapidana",
-  "keppres-69-1999": "remisi narapidana",
-  "keppres-5-1987": "remisi narapidana",
-  "keppres-32-1979": "hak atas tanah asal konversi",
-  "pp-16-1965": "pembubaran perusahaan negara farmasi dan tekstil",
-  "perda-b25003-11-2012": "pembentukan kelurahan",
-  "perda-b138912-23-2014": "uang saku mahasiswa STKIP Surya",
-  "perda-b199325-50-2015": "laba BPR Surya Galuh",
-  "perda-b199323-49-2015": "organ BPR Surya Galuh",
-  "perda-b269644-100-2023": "tarif air minum Surya Sembada",
-  "perda-b317110-1-2025": "perusahaan air minum Surya Sembada"
- },
- "isi": {
-  "uu-20-2002": { "status": "dicabut", "sumber": "https://peraturan.bpk.go.id/DownloadUjiMateri/126/Putusan001021022PUUI2003.pdf" },
-  "permen-esdm-33-2016": { "status": "diubah" },
-  "perpres-71-2007": { "status": "diubah" },
-  "perpres-46-2013": { "status": "diubah" },
-  "lainnya-b204016-3-2021": { "status": "diubah" },
-  "perda-b22665-6-2014": { "url_pdf": null },
-  "perda-b77069-4-2013": { "url_pdf": null, "bentuk": "perwali" },
-  "perda-b329017-90-2017": { "bentuk": "pergub" }
- }
+  "keterangan": "Koreksi basis regulasi, dicek ke laman BPK dan putusan MK 25 Desember 2026. Dipasang scripts/pipa/regulasi_koreksi.mjs.",
+  "keluar": {
+    "keppres-174-1999": "remisi narapidana",
+    "keppres-21-2005": "remisi narapidana",
+    "keppres-69-1999": "remisi narapidana",
+    "keppres-5-1987": "remisi narapidana",
+    "keppres-32-1979": "hak atas tanah asal konversi",
+    "pp-16-1965": "pembubaran perusahaan negara farmasi dan tekstil",
+    "perda-b25003-11-2012": "pembentukan kelurahan",
+    "perda-b138912-23-2014": "uang saku mahasiswa STKIP Surya",
+    "perda-b199325-50-2015": "laba BPR Surya Galuh",
+    "perda-b199323-49-2015": "organ BPR Surya Galuh",
+    "perda-b269644-100-2023": "tarif air minum Surya Sembada",
+    "perda-b317110-1-2025": "perusahaan air minum Surya Sembada"
+  },
+  "tambah": [
+    {"id": "uu-30-2007", "jenis": "uu", "nomor": "30", "tahun": 2007, "judul": "Energi", "instansi_penerbit": "Pemerintah Pusat", "status": "berlaku", "tanggal_ditetapkan": "2007-08-10", "tanggal_diundangkan": "2007-08-10", "topik": ["perencanaan", "energi_baru_umum"], "ringkasan": "Payung hukum energi nasional: penguasaan negara, kebijakan dan Dewan Energi Nasional, prioritas energi baru dan terbarukan dalam pengelolaan energi.", "url_sumber": "https://peraturan.bpk.go.id/Details/39928", "url_pdf": "https://peraturan.bpk.go.id/Download/29523/UU%20Nomor%2030%20Tahun%202007.pdf", "tanggal_ambil": "2026-12-25"}
+  ],
+  "isi": {
+    "uu-20-2002": {"status": "dicabut", "sumber": "https://peraturan.bpk.go.id/DownloadUjiMateri/126/Putusan001021022PUUI2003.pdf"},
+    "perpres-5-2006": {"status": "dicabut", "sumber": "https://peraturan.bpk.go.id/Details/5523/pp-no-79-tahun-2014"},
+    "permen-esdm-33-2016": {"status": "diubah"},
+    "perpres-71-2007": {"status": "diubah"},
+    "perpres-46-2013": {"status": "diubah"},
+    "lainnya-b204016-3-2021": {"status": "diubah"},
+    "perda-b22665-6-2014": {"url_pdf": null},
+    "perda-b77069-4-2013": {"url_pdf": null, "bentuk": "perwali"},
+    "perda-b329017-90-2017": {"bentuk": "pergub"},
+    "perda-b341113-3-2005": {"ringkasan": "Kabupaten Cilacap mencabut Peraturan Daerah 56/2003 tentang ketenagalistrikan karena undang-undang yang menjadi dasarnya, yaitu Undang-Undang 20/2002, sudah tidak berlaku."}
+  }
 }

@@ -70,7 +70,7 @@ function utama() {
   ];
   d.lsp = [
     { id: 'lsp-bpsdm-esdm', nama: 'LSP BPSDM ESDM', lingkup: 'Sertifikasi kompetensi tenaga teknik sub sektor EBTKE dan ketenagalistrikan', lisensi: 'Lisensi BNSP Kep.0597/BNSP/III/2021 (perluasan Maret 2021)', teknologi: ['surya', 'bayu', 'hidro', 'panas-bumi', 'bioenergi'], url: 'https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/membangun-kompetensi-tenaga-teknik-ketenagalistrikan-bersama-lsp-ppsdm-kebtke', diperiksa: '2026-11-08' },
-    { id: 'ppsdm-kebtke', nama: 'PPSDM KEBTKE (Kementerian ESDM)', lingkup: 'Diklat dan sertifikasi operator dan pemeliharaan PLTS, termasuk PLTS atap dan PLTS terpusat', lisensi: 'Penyelenggara diklat resmi; skema sertifikasi lewat LSP BPSDM ESDM', teknologi: ['surya'], url: 'https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/ppsdm-kebtke-selenggarakan-diklat-dan-sertifikasi-operator-plts-bagi-masyarakat-', diperiksa: '2026-11-08' },
+    { id: 'ppsdm-kebtke', nama: 'PPSDM KEBTKE (Kementerian ESDM)', lingkup: 'Diklat dan sertifikasi operator PLTS terpusat (sumber: berita Februari 2020)', lisensi: 'Penyelenggara diklat resmi; skema sertifikasi lewat LSP BPSDM ESDM', teknologi: ['surya'], url: 'https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/ppsdm-kebtke-selenggarakan-diklat-dan-sertifikasi-operator-plts-bagi-masyarakat-', diperiksa: '2026-12-25' },
     { id: 'bnsp', nama: 'BNSP: daftar LSP berlisensi', lingkup: 'Rujukan resmi status lisensi LSP lain (mis. LSP pihak ketiga energi terbarukan); periksa sebelum mendaftar', lisensi: 'Badan Nasional Sertifikasi Profesi', teknologi: [], url: 'https://bnsp.go.id', diperiksa: '2026-11-08' },
   ];
   fs.writeFileSync(OUT, JSON.stringify(d, null, 1) + '\n');

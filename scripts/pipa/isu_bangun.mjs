@@ -67,8 +67,8 @@ export function turunan({ prov, desa, rued, besar, risiko, psel, proyekAda, regA
     const reg = b.perda_id && regAda.has(b.perda_id) ? [b.perda_id] : [];
     out.push({
       id: 'rued-tertinggal-' + b.kode, tema: 'rued', status: 'aktif', bukti: 'kajian', wilayah: [b.kode],
-      judul: `Capaian bauran energi terbarukan ${b.provinsi} tertinggal dari target RUED`,
-      ringkas: `Perda RUED ${b.provinsi} (${b.perda}) menargetkan bauran energi terbarukan ${koma(b.target_2025_persen)}% pada 2025, sedangkan pangsa kapasitas terpasang energi terbarukan ${b.realisasi_tahun} baru ${koma(b.realisasi_persen)}% (rasio ${b.rasio_persen}% dari target). Ukuran target (bauran energi primer) dan realisasi (kapasitas) berbeda, sehingga penilaian berstatus Hipotesis.`,
+      judul: `Pangsa kapasitas energi terbarukan ${b.provinsi} di bawah angka target bauran RUED`,
+      ringkas: `Perda RUED ${b.provinsi} (${b.perda}) menargetkan bauran energi terbarukan ${koma(b.target_2025_persen)}% pada 2025, sedangkan pangsa kapasitas terpasang EBT ${b.realisasi_tahun} baru ${koma(b.realisasi_persen)}% (rasio ${b.rasio_persen}% dari target). Ukuran target (bauran energi primer) dan realisasi (kapasitas) berbeda, sehingga penilaian berstatus Hipotesis.`,
       linimasa: [{ t: String(b.realisasi_tahun), p: `Realisasi pangsa kapasitas energi terbarukan ${koma(b.realisasi_persen)}% (${b.ebt_mw} dari ${b.total_mw} MW).`, s: 0 }],
       pihak: [], regulasi: reg, sumber: [{ j: `Perda RUED ${b.provinsi} ${b.perda}`, p: 'peraturan.bpk.go.id', u: b.sumber_url, t: b.tanggal_periksa }, ...(b.realisasi_sumber_url ? [{ j: 'Statistik Ketenagalistrikan 2024', p: 'Kementerian ESDM', u: b.realisasi_sumber_url, t: null }] : [])],
     });
@@ -139,6 +139,8 @@ export function bangun() {
     }
     i.berita_ids = i._kata.length ? berita.filter((b) => cocokBerita(i._kata, b.judul)).sort((a, b) => b.terbit.localeCompare(a.terbit)).slice(0, 8).map((b) => b.id) : [];
     delete i._kata; delete i._konsultasi;
+    // kabar terakhir sebelum tahun data: tidak lagi ditandai aktif
+    if (i.status === 'aktif' && i.terbaru && lengkapi(i.terbaru) < nas.tanggal_ambil.slice(0, 4) + '-01-01') i.status = 'mereda';
   }
   // keterkaitan antarisu: proyek sama (kuat), atau regulasi sama
   for (const i of semua) {
@@ -150,7 +152,7 @@ export function bangun() {
   for (const i of semua) for (const k of i.prov) perProv[k] = (perProv[k] || 0) + 1;
   return {
     lapis: 'isu', dibangun_pada: nas.tanggal_ambil, tanggal_ambil: nas.tanggal_ambil, tingkat_bukti: 'media',
-    catatan: 'Ringkasan berparafrase. Isu turunan (auto) dihitung dari lapis data lain; klaim dukungan/penolakan warga berasal dari media dan bisa saling bertentangan.',
+    catatan: 'Ringkasan berparafrase. Isu turunan (auto) dihitung dari lapis data lain; klaim dukungan/penolakan warga berasal dari media dan bisa saling bertentangan. Isu tanpa kabar sejak awal tahun data ditandai Mereda.',
     meta: { jumlah: semua.length, nasional: semua.filter((i) => i.tingkat === 'nasional').length, daerah: semua.filter((i) => i.tingkat === 'daerah').length, auto: semua.filter((i) => i.auto).length, per_provinsi: Object.fromEntries(Object.entries(perProv).sort(([a], [b]) => urut(a, b))) },
     baris: semua.sort((a, b) => (a.tingkat === b.tingkat ? lengkapi(b.terbaru || '0') .localeCompare(lengkapi(a.terbaru || '0')) || urut(a.id, b.id) : a.tingkat === 'nasional' ? -1 : 1)),
   };

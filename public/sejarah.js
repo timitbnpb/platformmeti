@@ -8,14 +8,17 @@ import { tanggal } from "/i18n.js";
 import { ikonTek } from "/inti/ikon_tek.js";
 import { muatData, tampilGalat, ubinHtml } from "/analisis.js";
 import { muatTeks, tt, L, num, tautan, seksi, catatan, narasi, sumber, saatBahasa } from "/info_kerangka.js";
+import { deretKapasitas } from "/sejarah_hitung.js";
+import { gambarLajur } from "/sejarah_lajur.js";
+import { balapHtml, pasangBalap } from "/sejarah_balap.js";
 
 const $ = (id) => document.getElementById(id);
 const IK_KAT = { proyek: "proyek", regulasi: "regulasi", kelembagaan: "gedung", teknologi: "petir", pendanaan: "kartu" };
 const IK_TAUT = { proyek: "proyek", org: "gedung", regulasi: "regulasi", istilah: "kamus", topik: "topik" };
 const HREF = { proyek: (x) => `/p/${encodeURIComponent(x.id)}`, org: (x) => `/o/${encodeURIComponent(x.id)}`, regulasi: (x) => `/regulasi?id=${encodeURIComponent(x.id)}`, istilah: (x) => `/panduan#istilah-${encodeURIComponent(x.id)}`, topik: (x) => rumahTopik(x.id) };
 const IK_BUKTI = { resmi: "lencana", media: "berita", ensiklopedia: "buku" };
-let d = null;
-const st = { kat: new Set(), dek: 0 };
+let d = null, tren = null;
+const st = { kat: new Set(), dek: 0, tampil: innerWidth < 640 || location.hash.startsWith("#p-") ? "daftar" : "lajur" };
 
 const tglTeks = (e) => (e.t.length === 10 ? tanggal(e.t) : e.t);
 const dekadeLabel = (n) => tt("dek.satu", { d: n });
@@ -40,6 +43,7 @@ function isiLinimasa() {
   const a = saring();
   $("sj-hitung").textContent = tt("hitung", { n: num(a.length), m: num(d.peristiwa.length) });
   if (!a.length) { $("sj-daftar").innerHTML = `<p class="jm-bantu">${esc(tt("kosong"))}</p>`; return; }
+  if (st.tampil === "lajur") return gambarLajur($("sj-daftar"), { peristiwa: a, semua: d.peristiwa, kategori: d.kategori.filter((k) => !st.kat.size || st.kat.has(k)), dekade: st.dek, ikonKat: IK_KAT, judul: (e) => L(e.judul), tglTeks, kartuHtml: kartu });
   const per = new Map();
   for (const e of a) (per.get(e.dekade) ?? per.set(e.dekade, []).get(e.dekade)).push(e);
   $("sj-daftar").innerHTML = [...per].map(([dk, es], i, semua) => `<details class="sj-dekade"${i === semua.length - 1 || per.size < 5 ? " open" : ""}><summary><h3 id="dk-${dk}" class="sj-dh">${ikon("tahun", 18)}${esc(dekadeLabel(dk))}<span class="jm-bantu">${esc(tt("n_peristiwa", { n: es.length }))}</span></h3></summary><ol class="sj-gar">${es.map(kartu).join("")}</ol></details>`).join("");
@@ -49,7 +53,8 @@ function chipsHtml() {
   const kat = d.kategori.map((k) => `<button type="button" class="sj-chip sj-k-${k}" data-kat="${k}" aria-pressed="${st.kat.has(k)}">${ikon(IK_KAT[k], 16)}<span>${esc(tt("kat." + k))}</span><b>${hit(k)}</b></button>`).join("");
   const dek = [...new Set(d.peristiwa.map((e) => e.dekade))].sort();
   const dk = [0, ...dek].map((n) => `<button type="button" class="sj-chip sj-dk" data-dek="${n}" aria-pressed="${st.dek === n}">${esc(n ? dekadeLabel(n) : tt("dek.semua"))}</button>`).join("");
-  return `<div class="sj-saring"><p class="sj-lbl">${ikon("daftar2", 16)}${esc(tt("saring.kat"))}</p><div class="sj-chips" role="group" aria-label="${esc(tt("saring.kat"))}">${kat}</div>
+  const tampilHtml = () => [["lajur", "linimasa"], ["daftar", "daftar2"]].map(([v, ik]) => `<button type="button" class="sj-chip" data-tampil="${esc(v)}" aria-pressed="${st.tampil === v ? "true" : "false"}">${ikon(ik, 16)}<span>${esc(tt("tampil." + v))}</span></button>`).join("");
+  return `<div class="sj-saring"><div class="sj-chips" role="group" aria-label="${esc(tt("tampil.judul"))}">${tampilHtml()}</div><p class="sj-lbl">${ikon("daftar2", 16)}${esc(tt("saring.kat"))}</p><div class="sj-chips" role="group" aria-label="${esc(tt("saring.kat"))}">${kat}</div>
 <p class="sj-lbl">${ikon("tahun", 16)}${esc(tt("saring.dekade"))}</p><div class="sj-chips" role="group" aria-label="${esc(tt("saring.dekade"))}">${dk}</div>
 <p class="jm-hitung" id="sj-hitung" role="status" aria-live="polite"></p></div>`;
 }
@@ -81,6 +86,12 @@ function bagKapasitas() {
   $("s-kap").innerHTML = seksi({ id: "kapasitas", ik: "grafik", topik: tt("grafik.topik"), judul: tt("grafik.judul", { gw: num(total / 1000, 1), tahun: k.tahun[i], x: num(total / awal, 1) }), turunan: false, sub: tt("grafik.sub"),
     isi: `${narasi(tt("grafik.narasi"))}${legenda()}<div class="sj-kotak">${grafik()}</div>${catatan(L({ id: k.catatan_id, en: k.catatan_en }))}${sumber(k.sumber.map((s) => ({ sumber: s.judul, url: s.url, tanggal: d.dibangun_pada })))}` });
 }
+function bagBalap() {
+  const dr = deretKapasitas(tren.baris), k = d.kapasitas;
+  $("s-bal").innerHTML = seksi({ id: "balapan", ik: "putar", topik: tt("balap.topik"), judul: tt("balap.judul", { a: dr.tahun[0], b: dr.tahun.at(-1) }), turunan: false, sub: tt("balap.sub"),
+    isi: `${balapHtml(dr)}${catatan(L({ id: k.catatan_id, en: k.catatan_en }))}${sumber(k.sumber.map((s) => ({ sumber: s.judul, url: s.url, tanggal: tren.meta.diperbarui })))}` });
+  pasangBalap($("s-bal"), dr, d.peristiwa, tglTeks);
+}
 function bagLinimasa() {
   $("s-lin").innerHTML = seksi({ id: "linimasa", ik: "linimasa", topik: tt("lin.topik"), judul: tt("lin.judul", { n: d.jumlah, a: d.peristiwa[0].tahun, b: d.peristiwa.at(-1).tahun }), turunan: false, sub: tt("lin.sub"),
     isi: `${narasi(tt("lin.narasi"))}<div id="sj-saring">${chipsHtml()}</div><div id="sj-daftar"></div>${catatan(tt("lin.catatan"))}` });
@@ -101,28 +112,34 @@ function ubin() {
 }
 function gambar() {
   ubin();
-  for (const id of ["s-kap", "s-lin", "s-met"]) if (!$(id)) $("isi").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
-  bagKapasitas(); bagLinimasa(); bagMetode();
+  for (const id of ["s-kap", "s-bal", "s-lin", "s-met"]) if (!$(id)) $("isi").insertAdjacentHTML("beforeend", `<div id="${id}"></div>`);
+  bagKapasitas(); bagBalap(); bagLinimasa(); bagMetode();
   document.querySelectorAll("[data-k]").forEach((e) => { e.textContent = tt(e.dataset.k); });
   document.title = tt("judul.halaman");
 }
 function pasang() {
   $("isi").addEventListener("click", (e) => {
-    const b = e.target.closest(".sj-chip"); if (!b) return;
-    if (b.dataset.kat) { st.kat.has(b.dataset.kat) ? st.kat.delete(b.dataset.kat) : st.kat.add(b.dataset.kat); b.setAttribute("aria-pressed", st.kat.has(b.dataset.kat)); }
+    const b = e.target.closest(".sj-chip[data-kat],.sj-chip[data-dek],.sj-chip[data-tampil]"); if (!b) return;
+    if (b.dataset.tampil) { st.tampil = b.dataset.tampil; b.parentElement.querySelectorAll(".sj-chip").forEach((x) => x.setAttribute("aria-pressed", x === b)); }
+    else if (b.dataset.kat) { st.kat.has(b.dataset.kat) ? st.kat.delete(b.dataset.kat) : st.kat.add(b.dataset.kat); b.setAttribute("aria-pressed", st.kat.has(b.dataset.kat)); }
     else { st.dek = +b.dataset.dek; b.parentElement.querySelectorAll(".sj-chip").forEach((x) => x.setAttribute("aria-pressed", +x.dataset.dek === st.dek)); }
     nanti(isiLinimasa);
   });
 }
-let resizeT = 0, lebar = innerWidth < 640;
+let resizeT = 0, lebar = innerWidth;
 (async () => {
   await mulaiHalaman();
   ringkasPonsel({ buka: 2, per: 2, daftar: "#sj-daftar" });
   $("isi").innerHTML = hantuHtml(6);
-  try { [d] = await Promise.all([muatData("sejarah.json"), muatTeks("sejarah")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
+  try { [d, tren] = await Promise.all([muatData("sejarah.json"), muatData("kapasitas_tren.json"), muatTeks("sejarah")]); } catch (e) { tampilGalat($("isi"), () => location.reload()); return; }
   $("isi").replaceChildren();
   gambar(); pasang();
   saatBahasa(() => gambar());
-  addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => { if ((innerWidth < 640) !== lebar) { lebar = innerWidth < 640; bagKapasitas(); } }, 200); });
+  addEventListener("resize", () => { clearTimeout(resizeT); resizeT = setTimeout(() => {
+    if (innerWidth === lebar) return;
+    if ((innerWidth < 640) !== (lebar < 640)) bagKapasitas();
+    lebar = innerWidth;
+    if (st.tampil === "lajur") isiLinimasa();
+  }, 200); });
   if (location.hash) $(location.hash.slice(1))?.scrollIntoView();
 })();

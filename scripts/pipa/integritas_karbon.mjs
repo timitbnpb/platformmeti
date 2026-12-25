@@ -18,10 +18,13 @@ export const JENIS = [
 const kata = (s) => new Set(String(s || '').toLowerCase().replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter((w) => w.length > 3 && !/^(project|indonesia|power|programme|activities|energy|plant)$/.test(w)));
 const jacc = (a, b) => { const i = [...a].filter((x) => b.has(x)).length; return i / Math.max(1, a.size + b.size - i); };
 const km = (a, b) => Math.hypot((a.lat - b.lat) * 110.57, (a.lng - b.lng) * 111.32 * Math.cos((a.lat * Math.PI) / 180));
-const SRC = (r) => ({ url: r.sumber_url, judul: [].concat(r.registri).map((x) => (x?.nama ? `${x.nama} ${x.id ?? ""}` : `${x ?? ""} ${r.registri_id ?? ""}`).trim())[0], tanggal: r.tanggal || TGL });
+const SRC = (r) => ({ url: r.sumber_url, judul: `${r.registri ?? ''} ${r.registri_id ?? ''}`.trim(), tanggal: r.tanggal || TGL });
+// karbon_registri menyimpan registri sebagai larik {nama, id}; disatukan jadi teks agar pembanding, fakta, dan layar membaca bentuk yang sama.
+const datar = (r) => (Array.isArray(r.registri) ? { ...r, registri: r.registri.map((x) => x.nama).join(' + '), registri_id: [...new Set(r.registri.map((x) => x.id))].join(' + ') } : r);
 
 export function uji(baris, klaim) {
   const kl = new Map(klaim.proyek.filter((p) => p.jenis === 'karbon').map((p) => [p.id, p]));
+  baris = baris.map((b) => ({ ...b, raw: datar(b.raw) }));
   const lok = baris.filter((b) => b.lat != null);
   const kembar = new Map(); for (const b of lok) { const k = b.lat + ',' + b.lng; kembar.set(k, (kembar.get(k) || 0) + 1); }
   return baris.map((b) => {

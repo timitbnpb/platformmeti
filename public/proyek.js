@@ -19,6 +19,10 @@ import { muatRekon, cakupanHtml } from "/inti/cakupan.js";
 import { pasangKeputusan } from "/proyek_keputusan.js";
 import { pasangTender } from "/proyek_tender.js";
 import { peristiwaPopupHtml } from "/peristiwa_komitmen.js";
+import { mwProyek } from "/inti/mw.js";
+import { buatGrafik, warnai } from "/proyek_grafik.js";
+import { statusProyek } from "/inti/status_proyek.js";
+import "/inti/tip_grafik.js";
 import { aktif, barisRinci, terbarukan } from "/inti/agregat_proyek.js";
 import { ringkasPonsel } from "/inti/ringkas_ponsel.js";
 
@@ -26,6 +30,7 @@ const $ = (id) => document.getElementById(id);
 const TAHUN = new Date().getFullYear();
 const TAHAP = ["rencana", "izin", "pendanaan", "konstruksi", "beroperasi"];
 const URUT_ST = [...TAHAP, "ditunda", "dibatalkan"];
+URUT_ST.push("pembiayaan"); // entri Bank Dunia tanpa teknologi (inti/status_proyek.js)
 const TIDAK = "tidak-diketahui";
 const TEK_WARNA = { surya: "--data4", bayu: "--data3", hidro: "--data5", "panas-bumi": "--warn", bioenergi: "--data2", "biomassa-sampah": "--data1", penyimpanan: "--ink2", nuklir: "--bad" };
 const BATAS = perLayar(15) < 15 ? 6 : 15; // di ponsel satu baris jadi kartu tinggi
@@ -87,7 +92,7 @@ const SEMUA = DATA.baris.map((p) => {
   const kab = Array.isArray(L.kabupaten_kota) ? L.kabupaten_kota.map((x) => x.nilai).join(", ") : "";
   const pemilik = ((p.pihak || {}).pemilik || []).map((x) => x.nilai).join(", ");
   const r = {
-    p, id: p.id, nama: namaId(p), tek: p.teknologi || "", st: ((p.status || [])[0] || {}).nilai || TIDAK,
+    p, id: p.id, nama: namaId(p), tek: p.teknologi || "", st: statusProyek(p), mw: mwProyek(p),
     prog: p.program_ids || p.programs || (p.program ? [p.program] : []), prov: L.provinsi || "", kab, pemilik,
     kap: k && Number.isFinite(k.nilai) ? k.nilai : null, sat: (k && k.satuan) || "MW",
     psn: /\(PSN nomor \d+\)/i.test(p.nama || ""), peng: pengembang(p),
@@ -101,7 +106,7 @@ const PER_ID = new Map(SEMUA.map((r) => [r.id, r]));
 const TEKS = [...new Set(SEMUA.map((r) => r.tek).filter(Boolean))].sort();
 const PROVS = [...new Set(SEMUA.map((r) => r.prov).filter(Boolean))].sort();
 const warnaTek = (k) => `jm-pj-t-${TEK_WARNA[k] ? k : "lain"}`;
-const jumlahMW = (rows) => rows.reduce((a, r) => a + (r.kap ?? 0), 0);
+const jumlahMW = (rows) => rows.reduce((a, r) => a + (r.mw ?? 0), 0);
 const denganKap = (rows) => rows.filter((r) => r.kap !== null).length;
 const hitung = (rows, f) => { const m = {}; for (const r of rows) for (const k of [].concat(f(r))) m[k] = (m[k] || 0) + 1; return m; };
 
@@ -220,12 +225,17 @@ function terapkan() {
 /* ---------- corong ---------- */
 function gambarCorong() {
   const st = hitung(tampil, (r) => r.st), mw = {};
-  for (const r of tampil) mw[r.st] = (mw[r.st] || 0) + (r.kap ?? 0);
+  for (const r of tampil) mw[r.st] = (mw[r.st] || 0) + (r.mw ?? 0);
   const maks = Math.max(1, ...TAHAP.map((k) => st[k] || 0));
   $("pjCorong").innerHTML = `<ol class="jm-pj-corong">${TAHAP.map((k) => `<li><span class="jm-pj-c-l">${esc(labSt(k))}</span><span class="jm-pj-bar"><i data-w="${((st[k] || 0) / maks) * 100}"></i></span><b>${num(st[k] || 0)}</b><small>${st[k] ? num(mw[k] || 0, 0) + " MW" : "-"}</small></li>`).join("")}</ol>` +
-    (st[TIDAK] ? `<p class="jm-bantu">${esc(t("pj.corong.tak", { n: num(st[TIDAK]) }))}</p>` : "") + `<p class="jm-bantu">${esc(t("pj.corong.cara"))}</p>`;
-  for (const i of $("pjCorong").querySelectorAll("i")) i.style.width = i.dataset.w + "%";
+    (st[TIDAK] ? `<p class="jm-bantu">${esc(t("pj.corong.tak", { n: num(st[TIDAK]) }))}</p>` : "") + `<p class="jm-bantu">${esc(t("pj.corong.cara"))}</p>` + batangHtml();
+  for (const i of $("pjCorong").querySelectorAll("i[data-w]")) i.style.width = i.dataset.w + "%";
+  warnai($("pjCorong"));
+  gambarCod();
 }
+
+const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", ditunda: "--data4", dibatalkan: "--bad", pembiayaan: "--ink2", [TIDAK]: "--ink2" };
+const { batangHtml, gambarCod } = buatGrafik({ $, num, labTek, labSt, TAHUN, WARNA_ST, ambilTampil: () => tampil, tgl: () => DATA.dibangun_pada, dok: () => dokSumber() });
 
 /* ---------- tabel (urut + paging) ---------- */
 const selNama = (r) => `<span class="jm-id"><b>${r.p.profil ? `<a class="jm-pj-nm" href="/p/${esc(r.id)}">${esc(r.nama)}</a>` : `<span class="jm-pj-nm">${esc(r.nama)}</span>`}</b>${r.p.nama_perlu_tinjau ? `<span class="jm-pj-tinjau">${esc(t("pj.tinjau"))}</span>` : ""}</span>`;
@@ -334,7 +344,6 @@ function rapikanPeta(peta) {
   }
 }
 /* pemilik 8 Nov 2026: status dan program masuk ke peta; titik bisa diwarnai menurut teknologi atau status */
-const WARNA_ST = { rencana: "--info", izin: "--data5", pendanaan: "--data1", konstruksi: "--warn", beroperasi: "--ok", ditunda: "--data4", dibatalkan: "--bad", [TIDAK]: "--ink2" };
 let WARNAI = "tek";
 const fiturSemua = () => {
   const w = {}; for (const k of TEKS) w[k] = warna(TEK_WARNA[k] || "--ink2");
@@ -849,4 +858,5 @@ semua();
 nanti(bukaPeta);
 nanti(() => pasangKeputusan(SEMUA, $("pjKeputusan"), DATA.dibangun_pada));
 if (DARI_URL) nanti(() => $("exDaftar").scrollIntoView({ block: "start" }));
+if (location.hash === "#exTelat") nanti(() => $("exTelat").scrollIntoView({ block: "start" }));
 dariHash();

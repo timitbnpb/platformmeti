@@ -30,7 +30,7 @@ const ikonSeksi = (el) => {
 function kumpul() {
   const lihat = new Set();
   return [...document.querySelectorAll(PILIH)].filter((el) => {
-    if (lihat.has(el.id) || el.closest("dialog") || el.hidden || el.dataset.rel === "tidak") return false;
+    if (lihat.has(el.id) || el.closest("dialog, [hidden]") || el.dataset.rel === "tidak") return false;
     // seksi bersarang: ambil yang terluar saja
     if ([...lihat].some((id) => document.getElementById(id)?.contains(el))) return false;
     const j = judul(el); if (!j) return false;
@@ -90,7 +90,7 @@ export function pasangRel() {
   const jalan = () => { clearTimeout(tunda); tunda = setTimeout(bangun, 300); };
   jalan();
   document.addEventListener("jm:bahasa", jalan); // label diambil dari judul seksi, jadi ikut berganti saat bahasa diganti
-  // halaman merender seksi secara malas; bangun ulang saat jumlah seksi berubah
-  let n = 0;
-  new MutationObserver(() => { const m = kumpul().length; if (m !== n) { n = m; jalan(); } }).observe(document.querySelector("main") || document.body, { childList: true, subtree: true });
+  // halaman merender seksi secara malas dan tab menyembunyikan panel; bangun ulang saat daftar seksi yang tampak berubah
+  let n = "";
+  new MutationObserver(() => { const m = kumpul().map((el) => el.id).join(); if (m !== n) { n = m; jalan(); } }).observe(document.querySelector("main") || document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["hidden"] });
 }

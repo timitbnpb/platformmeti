@@ -55,7 +55,7 @@ export function bangun() {
       id: 'masukan-ruu-ebet', jenis: 'masukan', tanggal: kons.posisi_meti.tanggal,
       judul: dua('Masukan METI untuk RUU EBET: 22 butir dalam 5 pilar', 'METI input on the EBET Bill: 22 points in 5 pillars'),
       ringkas: dua(kons.posisi_ringkas, '22 core points in 5 pillars were presented by METI at the audience/public hearing (RDPU) with Commission XII of the DPR RI.'),
-      butir: ps.length, pembuat: 'METI', sumber: { url: sumberMasukan.url, label: sumberMasukan.label || 'Sumber berita' }, buka: '/regulasi#konsultasi',
+      butir: ps.length, pembuat: 'METI', sumber: sumberMasukan.url ? { url: sumberMasukan.url, label: sumberMasukan.label || 'Sumber berita' } : { url: '/regulasi#konsultasi', label: 'Arsip METI' }, buka: '/regulasi#konsultasi',
       terkait, halaman: halamanDari(terkait, ['beranda']),
     });
   }

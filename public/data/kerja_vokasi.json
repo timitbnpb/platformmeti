@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-11-08",
+ "diperbarui": "2026-12-25",
  "prodi": [
   {
    "nama": "D4 Spesialisasi Energi Terbarukan (1 tahun)",
@@ -98,6 +98,17 @@
    "catatan": "Sumber hanya repositori publikasi prodi; periksa langsung ke kampus",
    "lulusan_per_tahun": null,
    "tanggal_periksa": "2026-11-08",
+   "tingkat_bukti": "resmi"
+  },
+  {
+   "nama": "S1 Teknik Energi Terbarukan",
+   "kampus": "Universitas Pendidikan Indonesia",
+   "jenis": "perguruan-tinggi",
+   "provinsi": "32",
+   "sumber_url": "https://kurikulum.upi.edu/struktur/prodi/E575",
+   "catatan": "Fakultas Pendidikan Teknologi dan Industri",
+   "tanggal_periksa": "2026-12-25",
+   "lulusan_per_tahun": null,
    "tingkat_bukti": "resmi"
   }
  ],

@@ -2,7 +2,7 @@
    (2) Mineral kritis dan hilirisasi: smelter, prekursor, sel baterai, bauksit/tembaga, graf kawasan -> pembangkit -> smelter -> produk -> pembeli,
    intensitas emisi per ton (EST, rumus terbuka), ekspor UN Comtrade. Data = potret statis /data/captive_power.json dan /data/hilirisasi.json.
    INP: filter dan segmen mengubah chrome seketika, peta/tabel/grafik menyusul lewat nanti(). */
-import { t, angka, bahasa } from "/i18n.js";
+import { t, angka, bahasa, tanggal } from "/i18n.js";
 import { esc, nanti, ikon, hantuHtml, galatHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { tabHalaman } from "/inti/tab_halaman.js";
@@ -16,6 +16,7 @@ import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
 import { geserPanel } from "/inti/panel_geser.js";
 import { batangHtml, pasangBar } from "/analisis.js";
+import { kolomSvg, legendaHtml, tipHtml } from "/info_hijau.js";
 import "/inti/tip_grafik.js";
 import { estPil, hipPil } from "/inti/bukti.js";
 
@@ -97,6 +98,7 @@ function fiturEbt() {
 function petaKerangka() {
   isiC.innerHTML = `
   <div id="inCPeta"></div>
+  <div id="inCTumbuh"></div>
   <div id="inCAnalisa"></div>
   <div id="inCTabel"></div>
   <div id="inCProyek"></div>
@@ -196,6 +198,34 @@ function panelZona() {
 function terbangZona(id) {
   const z = ZN_ID.get(id); if (!z || !petaC) return;
   petaC.flyTo({ center: [z.lng, z.lat], zoom: 8.2, duration: 800 });
+}
+
+/* murni:mulai (diuji tests/karbon-industri_grafik.test.mjs) */
+const KEL_CAPTIVE = ["nikel", "aluminium", "pulp-kertas", "lain"];
+/* MW beroperasi kumulatif per tahun unit pertama x industri; pembangkit multi-industri dibagi rata (sama dengan meta.per_industri
+   yang dipakai judul peta). Konstruksi dan rencana tidak ikut.
+   Seluruh kapasitas pembangkit dihitung pada tahun unit pertamanya (data tidak merinci tahun per unit). */
+const tumbuhCaptive = (pembangkit) => {
+  const op = (pembangkit ?? []).filter((p) => p.status === "operasi" && p.mw_operasi > 0), sah = op.filter((p) => Number.isInteger(p.tahun_mulai?.[0]));
+  const kel = (i) => (KEL_CAPTIVE.includes(i) ? i : "lain");
+  const th = sah.map((p) => p.tahun_mulai[0]), jalan = Object.fromEntries(KEL_CAPTIVE.map((k) => [k, 0])), tahun = [];
+  for (let y = Math.min(...th); sah.length && y <= Math.max(...th); y++) {
+    for (const p of sah) if (p.tahun_mulai[0] === y) { const ind = p.industri?.length ? p.industri : ["lain"]; for (const i of ind) jalan[kel(i)] += p.mw_operasi / ind.length; }
+    tahun.push({ th: y, nilai: { ...jalan }, total: Math.round(KEL_CAPTIVE.reduce((a, k) => a + jalan[k], 0) * 10) / 10 });
+  }
+  return { tahun, dipakai: sah.length, tanpaTahun: op.length - sah.length, bertahap: sah.filter((p) => p.tahun_mulai[1] > p.tahun_mulai[0]).length };
+};
+/* murni:selesai */
+
+const WARNA_KEL = { nikel: "ih-s3", aluminium: "ih-s2", "pulp-kertas": "ih-s5", lain: "ih-netral" };
+function tumbuh() {
+  const el = $("inCTumbuh"); if (!el) return;
+  const h = tumbuhCaptive(PL), z = h.tahun.at(-1), nmKel = (k) => t(k === "lain" ? "kig.cap.lain" : "in3.ind." + k);
+  el.innerHTML = exHtml({ ikon: "grafik", topik: t("kig.cap.ey"), judulHtml: `${hlHtml("kig.cap.j", N(z.total) + " MW", { p: N((z.nilai.nikel / z.total) * 100), th: z.th })} ${estPil()}`, subHtml: esc(t("kig.cap.sub", { n: N(h.dipakai), total: N(PL.length), b: N(h.bertahap), x: N(h.tanpaTahun) })), aksiHtml: sumberHtml(sumberLink(CP.sumber.filter((s) => s.id === "gem-coal")) + "<br>" + esc(t("kig.cap.tgl", { tanggal: tanggal(CP.dibangun_pada) }))),
+    isiHtml: `${legendaHtml(KEL_CAPTIVE.map((k) => ({ kelas: WARNA_KEL[k], label: nmKel(k) })))}<div id="inCKolom"></div>` });
+  const wad = $("inCKolom");
+  wad.innerHTML = kolomSvg({ el: wad, satuan: "MW", label: t("kig.cap.label"), seri: KEL_CAPTIVE.map((k) => ({ k, kelas: WARNA_KEL[k] })),
+    kategori: h.tahun.map((y) => ({ label: String(y.th), nilai: y.nilai, tip: `${y.th}: ${N(y.total)} MW`, th: tipHtml(`${y.th}: ${N(y.total)} MW`, KEL_CAPTIVE.map((k) => [nmKel(k), `${N(y.nilai[k])} MW`, ""])) })) });
 }
 
 /* analisa: MW EBT pengganti */
@@ -440,7 +470,8 @@ function pasangH() {
 }
 
 /* ================= tab ================= */
-function mulaiC() { petaKerangka(); analisa(); kerangkaTabel(); proyekC(); metodeC(); pasangC(); }
+document.addEventListener("jm:bahasa", tumbuh);
+function mulaiC() { petaKerangka(); tumbuh(); analisa(); kerangkaTabel(); proyekC(); metodeC(); pasangC(); }
 const tab = tabHalaman("tabHal", {
   label: "in3.tab",
   tab: [

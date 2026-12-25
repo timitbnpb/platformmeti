@@ -1,11 +1,13 @@
 /* /rantai-global, tab Kebijakan: kebijakan dagang (AS, UE, Indonesia), perjanjian dagang per HS, simulasi syarat TKDN.
    Sumber: kebijakan_dagang.json, perjanjian_dagang.json, simulasi_tkdn.json + inti/simulasi_tkdn_rumus.js (dimuat dinamis; bila tak ada, bagian simulasi disembunyikan).
    Hasil simulasi = Hipotesis. INP: pilihan syarat seketika, hitung dan tabel menyusul lewat nanti(). */
-import { D, berisi, ex, t, esc, ikon, num, bukti, luar, cariSumber, kosongTab, urlGet, urlSet, sumberBerkas, catatan, daftarCelah, bendera, namaNegara, chip, warnaIdx, lbl } from "/rg3_umum.js";
-import { nanti } from "/inti/umum.js";
+import { D, berisi, ex, t, esc, ikon, num, bukti, luar, cariSumber, kosongTab, urlGet, urlSet, sumberBerkas, catatan, daftarCelah, bendera, namaNegara, chip, warnaIdx, lbl, tanggal } from "/rg3_umum.js";
+import { nanti, galatHtml } from "/inti/umum.js";
 import { pilihHtml } from "/inti/komponen.js";
 import { pasangPilih } from "/inti/pilih.js";
 import { batangSvg, legendaHtml, tabel, tipHtml } from "/info_hijau.js";
+import { muatTeks, tt } from "/info_kerangka.js";
+import { tarifUntukId, nilaiEkspor, skenario } from "/rg3_skenario_hitung.js";
 
 let kf = { neg: "", jenis: "" }, tp = "", sm = { m: 0, i: 0 }, rumus = null;
 const KD = () => D.kebijakan?.baris || [];
@@ -38,6 +40,21 @@ function dampak() {
   const d = D.kebijakan?.dampak, e = d?.ekspor_surya_ke_as; if (!e?.length) return "";
   const last = e.at(-1), pangsa = last.usd_total ? (last.usd_as / last.usd_total) * 100 : null;
   return `<div class="rg3-info rg3-info-bad">${ikon("peringatan", 18)}<p>${esc(t("rg3.k.dampak", { th: last.tahun, as: num(last.usd_as / 1e6, 0), p: num(pangsa, 0), n: (d.perusahaan_terdampak || []).join(", ") }))} ${bukti("resmi", { sumber: d.sumber_nilai })}</p></div>`;
+}
+
+/* ---------- skenario bea AS atas modul (GM-08) ---------- */
+const stHtml = (s) => `<span class="jm-pil jm-pil-${s === "final" ? "ok" : "warn"}">${esc(tt(s === "final" ? "sk.final" : "sk.awal"))}</span>`;
+/* sambungan string: isiHtml sudah di-escape di pemanggil */
+const tabelSkHtml = (kepala, isiHtml) => '<div class="jm-gulir"><table class="jm-tabel rg3-sk" data-urut="tidak"><thead><tr>' + kepala.map((k) => `<th>${esc(tt(k))}</th>`).join("") + "</tr></thead><tbody>" + isiHtml + "</tbody></table></div>";
+const tdHtml = (k, isiHtml) => '<td data-label="' + esc(tt(k)) + '">' + isiHtml + "</td>";
+function skenarioHtml() {
+  const tarif = tarifUntukId(KD()), e = nilaiEkspor(D.kebijakan?.dampak), sk = skenario(tarif, e);
+  if (!sk.length) return "";
+  const juta = (v) => esc(tt("sk.juta", { v: num(v / 1e6, 1) }));
+  const skTabelHtml = () => tabelSkHtml(["sk.skenario", "sk.tarif", "sk.bea", "sk.status"], sk.map((s) => `<tr>${tdHtml("sk.skenario", `<b>${esc(tt("sk.s." + s.id))}</b><small>${esc(s.bagian.map((b) => `${tt("jenis." + b.jenis)} ${num(b.pct, 2)}%`).join(" + "))}</small>`)}${tdHtml("sk.tarif", `<b>${esc(num(s.pct, 2))}%</b>`)}${tdHtml("sk.bea", "<b>" + juta(s.bea) + "</b>")}${tdHtml("sk.status", stHtml(s.status))}</tr>`).join(""));
+  const tarifTabelHtml = () => tabelSkHtml(["sk.rinci", "sk.umum", "sk.maks", "sk.dasar", "sk.sumber"], tarif.map((x) => `<tr>${tdHtml("sk.rinci", `<b>${esc(tt("jenis." + x.jenis))}</b> ${stHtml(x.status)}`)}${tdHtml("sk.umum", `${esc(num(x.umum, 2))}%`)}${tdHtml("sk.maks", `${esc(num(x.maks, 2))}%`)}${tdHtml("sk.dasar", esc(x.statusTeks))}${tdHtml("sk.sumber", luar(x.url, tt("sk.buka")) + `<small>${esc(tt("sk.diperiksa", { t: tanggal(x.tanggal) }))}</small>`)}</tr>`).join(""));
+  return ex({ id: "rg3-k-skenario", ikon: "kalkulator", topik: tt("sk.topik"), judulHtml: `${esc(tt("sk.judul", { th: e.tahun }))} ${bukti("hipotesis", { cara: tt("sk.cara") })}`, subHtml: esc(tt("sk.sub")), aksi: false,
+    isiHtml: `<p>${esc(tt("sk.nilai", { th: e.tahun, v: num(e.usd / 1e6, 1) }))}</p>${skTabelHtml()}<h3 class="rg3-sub">${esc(tt("sk.rinci"))}</h3>${tarifTabelHtml()}<p class="jm-bantu ih-catatan">${esc(tt("sk.cara"))}</p><p class="jm-bantu ih-catatan">${esc(tt("sk.batas"))}</p>` });
 }
 
 /* ---------- perjanjian dagang ---------- */
@@ -98,18 +115,21 @@ export async function mulai(el) {
   if (!berisi("kebijakan") && !berisi("perjanjian") && !D.simulasi) { el.innerHTML = kosongTab("rg3.k.kosong_data"); return; }
   kf = { neg: urlGet("kn"), jenis: urlGet("kj") }; tp = urlGet("kp"); sm = { m: +urlGet("km") || 0, i: +urlGet("ki") || 0 };
   try { rumus = await import("/inti/simulasi_tkdn_rumus.js"); } catch { rumus = null; }
+  let teks = true; try { await muatTeks("rg3_negara"); } catch { teks = false; }
   const nSim = !!(D.simulasi?.asumsi && rumus), neg = [...new Set(KD().map((b) => b.negara))], jenis = [...new Set(KD().map((b) => b.jenis))], T = D.perjanjian?.termurah || [];
   const nNeg = (n) => KD().filter((b) => b.negara === n).length, nJ = (j) => KD().filter((b) => b.jenis === j).length;
   const syar = D.simulasi?.syarat_uji || { modul: [], inverter: [] };
   el.innerHTML = [
     berisi("kebijakan") ? ex({ id: "rg3-k-dagang", ikon: "palu", topik: t("rg3.k.ey.kd"), judulHtml: esc(t("rg3.k.j.kd", { n: num(KD().length), m: num(neg.length) })), subHtml: esc(t("rg3.k.s.kd")),
       isiHtml: `${dampak()}<div class="jm-saring rg3-saring rg3-saring-2">${pilihHtml({ id: "rg3-k-n", ikon: "globe", label: t("rg3.p.f.neg"), opsi: [["", t("rg3.p.f.neg"), "globe"], ...neg.map((n) => [n, namaNegara(n), "img:/img/bendera/" + n + ".svg", nNeg(n)])], nilai: kf.neg })}${pilihHtml({ id: "rg3-k-j", ikon: "jenis", label: t("rg3.k.f.jenis"), opsi: [["", t("rg3.k.f.jenis"), "jenis"], ...jenis.map((j) => [j, lbl("rg3.kd.j.", j), "palu", nJ(j)])], nilai: kf.jenis })}</div><div id="rg3-k-leg"></div><div id="rg3-k-g" class="ih-bagan"></div><div id="rg3-k-tb"></div>${daftarCelah(D.kebijakan.celah)}`, kakiHtml: sumberBerkas(D.kebijakan) }) : "",
+    berisi("kebijakan") ? (teks ? skenarioHtml() : galatHtml("layanan")) : "",
     berisi("perjanjian") ? ex({ id: "rg3-k-pj-ex", ikon: "tag", topik: t("rg3.k.ey.pj"), judulHtml: esc(t("rg3.k.j.pj", { n: num(PJ().length) })), subHtml: esc(t("rg3.k.s.pj")),
       isiHtml: `${perjanjian()}<div id="rg3-k-pj"></div>${T.length ? `<h3 class="rg3-sub">${esc(t("rg3.k.ey.termurah"))}</h3><div class="jm-saring rg3-saring rg3-saring-1">${pilihHtml({ id: "rg3-k-tp", ikon: "tag", label: t("rg3.h.f.produk"), opsi: T.map((o) => [o.produk_id, (D.harga?.produk || []).find((p) => p.id === o.produk_id)?.nama || o.produk_id, "tag"]), nilai: tp })}</div><div id="rg3-k-tm"></div>` : ""}${catatan("rg3.k.n.pj")}${daftarCelah(D.perjanjian.celah)}`, kakiHtml: sumberBerkas(D.perjanjian) }) : "",
     nSim ? ex({ id: "rg3-k-simulasi", ikon: "kalkulator", topik: t("rg3.k.ey.sim"), judulHtml: esc(t("rg3.k.j.sim")), subHtml: esc(t("rg3.k.s.sim")),
       isiHtml: `<div class="jm-saring rg3-saring rg3-saring-2">${pilihHtml({ id: "rg3-k-sm", ikon: "tek:surya", label: t("rg3.k.f.syarat_m"), opsi: syar.modul.map((v) => [String(v), v ? t("rg3.k.f.syarat", { v }) : t("rg3.k.f.tanpa"), "tek:surya"]), nilai: String(sm.m) })}${pilihHtml({ id: "rg3-k-si", ikon: "petir", label: t("rg3.k.f.syarat_i"), opsi: syar.inverter.map((v) => [String(v), v ? t("rg3.k.f.syarat", { v }) : t("rg3.k.f.tanpa"), "petir"]), nilai: String(sm.i) })}</div><div id="rg3-k-sim"></div>${catatan("rg3.k.n.sim")}${ASUMSI_CELAH()}`, kakiHtml: sumberBerkas(D.simulasi) }) : "",
   ].join("");
   pasangPilih();
+  el.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
   if (berisi("kebijakan")) { bagan(); tabelKd(); }
   nanti(() => { tabelPj(); termurah(); simulasi(); });
   const ubah = (id, f) => el.querySelector("#" + id)?.addEventListener("change", (e) => { f(e.target.value); });

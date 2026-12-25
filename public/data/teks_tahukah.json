@@ -1,0 +1,34 @@
+{
+ "id": {
+  "judul": "Tahukah Anda",
+  "sumber": "Sumber:",
+  "diperiksa": "Diperiksa {tgl}.",
+  "lihat": "Lihat angkanya",
+  "lagi": "Fakta berikutnya",
+  "f.kapasitas": "Kapasitas energi terbarukan terpasang di Indonesia {n} {satuan} pada {tahun}.",
+  "f.bauran": "Energi terbarukan menyumbang {n}{satuan} produksi listrik Indonesia pada {tahun}.",
+  "f.investasi": "Pendanaan energi terbarukan yang tercatat di direktori bernilai sedikitnya {n} {satuan} ({tahun}).",
+  "satuan.USD miliar": "USD miliar",
+  "f.proyek": "{n} proyek terlacak berstatus konstruksi pada {tahun}.",
+  "f.regulasi": "{n} aturan energi yang masih berlaku ditetapkan dalam 12 bulan terakhir.",
+  "f.kerja": "Proyek RUPTL diperkirakan membutuhkan {n} pekerja konstruksi dan operasi pada {tahun}.",
+  "f.modul": "Harga modul surya dunia {n} {satuan} pada {tahun}.",
+  "f.emisi": "Emisi sektor listrik Indonesia {n} {satuan} pada {tahun}."
+ },
+ "en": {
+  "judul": "Did you know",
+  "sumber": "Source:",
+  "diperiksa": "Checked {tgl}.",
+  "lihat": "See the figure",
+  "lagi": "Next fact",
+  "f.kapasitas": "Installed renewable capacity in Indonesia was {n} {satuan} in {tahun}.",
+  "f.bauran": "Renewables produced {n}{satuan} of Indonesia's electricity in {tahun}.",
+  "f.investasi": "Renewable energy financing recorded in the directory totals at least {n} {satuan} ({tahun}).",
+  "satuan.USD miliar": "USD billion",
+  "f.proyek": "{n} tracked projects were under construction in {tahun}.",
+  "f.regulasi": "{n} energy rules still in force were enacted in the last 12 months.",
+  "f.kerja": "RUPTL projects are estimated to need {n} construction and operation workers in {tahun}.",
+  "f.modul": "The world solar module price was {n} {satuan} in {tahun}.",
+  "f.emisi": "Indonesia's power sector emitted {n} {satuan} in {tahun}."
+ }
+}

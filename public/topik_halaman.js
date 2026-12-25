@@ -12,6 +12,7 @@ import * as D from "/topik_data.js";
 import { pasangJalan } from "/topik_jalan.js";
 import { isiK } from "/topik_wujud.js";
 import { pasangBar } from "/analisis.js";
+import { refTopik, tombolPosterHtml } from "/inti/poster_hitung.js";
 
 const IKUTI_TOPIK = true;
 const $ = (id) => document.getElementById(id);
@@ -115,7 +116,7 @@ export async function halaman(id, tanam = null) {
     khSisi("#kh", { ubin: ubin?.length ? ubin.map((x) => ({ ikon: x.ikon, nilai: x.nilai, satuan: x.satuan.length > 6 ? "" : x.satuan, label: x.satuan.length > 6 ? `${x.label} (${x.satuan})` : x.label })) : [{ ikon: "info", nilai: num(out.length), label: u("kartu.bab") }], aksi: `<span class="jm-tp-tgl">${esc(u("diperbarui", { tanggal: tanggal(diperbarui) }))}</span>` });
     document.title = `${nama} | ${u("ey")} | ${t("jm.merek")}`;
   }
-  ISI.innerHTML = `<div class="jm-tp">${tocHtml(out, id)}<div class="jm-tp-isi">${out.map((x) => x.html).join("")}</div></div>`;
+  ISI.innerHTML = `<div class="jm-tp">${tocHtml(out, id)}<div class="jm-tp-isi">${refTopik(id) ? `<div>${tombolPosterHtml(refTopik(id))}</div>` : ""}${out.map((x) => x.html).join("")}</div></div>`;
   pasangScroll(out);
   B.pasangPeriksa();
   D.pasangGrafik(); pasangJalan(); W.pasangTampil(); W.awalTampil(ISI); pasangBar(ISI);

@@ -1,9 +1,8 @@
 /* /admin: tab Persetujuan anggota (pendaftaran mandiri, migrasi 0021). Server: GET /api/admin/pendaftaran, /:id, /:id/setujui, /:id/tolak,
    /bukti/:bid (lihat dan putus bukti iuran), /pengaturan-daftar (iuran dan rekening, admin). Hak ditegakkan di server. */
 import { t, angka, tanggalDariUnix } from "/i18n.js";
-import { esc, api, nanti, hantuHtml, kosongHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
-import { kepalaTab, ubinKepala, keadaan, aman } from "/admin_umum.js";
-import { pilihHtml } from "/inti/komponen.js";
+import { esc, api, nanti, hantuHtml, galatTeks, ikon, pesanHtml } from "/inti/umum.js";
+import { kepalaTab, ubinKepala, keadaan, aman, semuaHalaman } from "/admin_umum.js";
 import { pilTek } from "/inti/ikon_tek.js";
 import { PROV } from "/inti/prov_singkat.js";
 import { uangHtml } from "/inti/uang.js";
@@ -15,26 +14,25 @@ const PIL_BAYAR = { belum: "jm-pil-bad", menunggu: "jm-pil-warn", lunas: "jm-pil
 const PIL_BUKTI = { menunggu: "jm-pil-warn", diterima: "jm-pil-ok", ditolak: "jm-pil-bad" };
 
 export function panelPersetujuan(panel, { boleh = false } = {}) {
-  const S = { status: "menunggu", jenis: "", prov: "", ctl: null, hitung: {} };
+  const awalStatus = new URLSearchParams(location.search).get("s");
+  const S = { status: STATUS.includes(awalStatus) ? awalStatus : "menunggu", ctl: null, hitung: {} };
   const bayarPil = (r) => `<span class="jm-pil ${PIL_BAYAR[r.bayar]}">${esc(t("pd.bayar." + r.bayar))}</span>${r.status === "disetujui" && r.tanpa_lunas ? ` <span class="jm-pil jm-pil-warn">${esc(t("pd.tanpa_lunas"))}</span>` : ""}`;
   panel.innerHTML = `${kepalaTab("daftar", "pd.ey", "pd.j", "pd.d")}
     <div class="jm-tab pd-seg" role="tablist" aria-label="${esc(t("pd.status"))}">${STATUS.map((s) => `<button type="button" role="tab" data-s="${s}" aria-selected="${s === S.status}" tabindex="${s === S.status ? 0 : -1}">${esc(t("pd.st." + s))} <span class="pd-n" data-n="${s}"></span></button>`).join("")}</div>
-    <div class="jm-bar jm-adm-bar1">${pilihHtml({ id: "pdJenis", ikon: "jenis", label: t("pd.jenis"), opsi: [["", t("pd.jenis")], ...JENIS.map((j) => [j, t("dft.jenis." + j)])] })}
-      ${pilihHtml({ id: "pdProv", ikon: "wilayah", label: t("pd.prov"), opsi: [["", t("pd.prov"), "wilayah"], ...Object.entries(PROV).map(([k, v]) => [k, v[0], "wilayah"])] })}</div>
     <div id="pdIsi" aria-live="polite"></div>
     ${boleh ? `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("kartu", 20)}<h3>${esc(t("pd.atur"))}</h3></header><div class="jm-adm-isi" id="pdAtur">${hantuHtml(2)}</div></section>` : ""}
     <dialog class="jm-dlg pd-dlg" id="pdDlg" aria-labelledby="pdDlgJudul"></dialog>`;
   const isi = panel.querySelector("#pdIsi"), dlg = panel.querySelector("#pdDlg");
-  panel.addEventListener("change", (e) => {
-    if (e.target.id === "pdJenis") { S.jenis = e.target.value; muat(); }
-    if (e.target.id === "pdProv") { S.prov = e.target.value; muat(); }
-  });
   panel.addEventListener("click", (e) => {
     if (e.target.closest("[data-aksi=ulang]")) return muat();
     const s = e.target.closest("[data-s]");
     if (s && s.getAttribute("aria-selected") !== "true") {
       for (const x of panel.querySelectorAll(".pd-seg [data-s]")) { x.setAttribute("aria-selected", String(x === s)); x.tabIndex = x === s ? 0 : -1; }
-      S.status = s.dataset.s; muat(); return;
+      S.status = s.dataset.s;
+      const p = new URLSearchParams(location.search);
+      p.set("s", S.status); p.delete("h");
+      history.replaceState(null, "", "?" + p);
+      muat(); return;
     }
     const r = e.target.closest("[data-rincian]");
     if (r) rincian(r.dataset.rincian);
@@ -47,27 +45,22 @@ export function panelPersetujuan(panel, { boleh = false } = {}) {
     S.ctl = new AbortController();
     isi.innerHTML = hantuHtml(4);
     try {
-      let baris = [], total = 0, d;
-      // tabel urut pada data penuh: ambil semua halaman (maks 20 x 50) lalu urut dan paginasi di klien
-      for (let hal = 1; hal <= 20; hal++) {
-        d = await api(`/api/admin/pendaftaran?status=${S.status}&hal=${hal}${S.jenis ? "&jenis=" + S.jenis : ""}${S.prov ? "&prov=" + S.prov : ""}`, { signal: S.ctl.signal });
-        baris = baris.concat(d.baris); total = d.total;
-        if (baris.length >= total || !d.baris.length) break;
-      }
+      const d = await semuaHalaman((hal) => `/api/admin/pendaftaran?status=${S.status}&hal=${hal}`, { signal: S.ctl.signal });
       S.hitung = d.hitung || {};
       for (const el of panel.querySelectorAll("[data-n]")) el.textContent = angka(S.hitung[el.dataset.n] || 0);
       ubinKepala(panel, STATUS.map((x, i) => ({ ikon: ["lonceng", "centang", "silang"][i], nilai: S.hitung[x] || 0, label: t("pd.st." + x) })));
-      nanti(() => gambar(baris));
+      nanti(() => gambar(d.baris));
     } catch (e) { if (e.name !== "AbortError") isi.innerHTML = keadaan(e.kode || "umum"); }
   }
   function gambar(baris) {
-    pasangTabel(isi, { baris, per: 10, kosong: "pd.kosong", satuan: "pd.satuan", awal: { k: "dibuat", arah: -1 }, kolom: [
-      { k: "nama", judul: t("pd.c.nama"), nilai: (r) => r.nama, tampil: (r) => `<span class="jm-id"><b>${esc(r.nama)}</b><small>${esc(r.organisasi || "")}</small></span>` },
-      { k: "jenis", judul: t("pd.c.jenis"), nilai: (r) => r.jenis, tampil: (r) => esc(t("dft.jenis." + r.jenis)) },
-      { k: "prov", judul: t("pd.c.lokasi"), nilai: (r) => r.prov || "", tampil: (r) => esc([r.kota, PROV[r.prov]?.[1]].filter(Boolean).join(", ") || "-") },
-      { k: "bayar", judul: t("pd.c.bayar"), nilai: (r) => r.bayar, tampil: bayarPil },
-      { k: "dibuat", judul: t("pd.c.dibuat"), num: true, nilai: (r) => r.dibuat, tampil: (r) => esc(tanggalDariUnix(r.dibuat)) },
-      { k: "aksi", urut: false, judul: t("pd.c.aksi"), nilai: () => 0, tampil: (r) => `<button type="button" class="jm-tbl" data-rincian="${r.id}">${ikon("info", 16)}<span>${esc(t("pd.rincian"))}</span></button>` }] });
+    pasangTabel(isi, { baris, per: 10, cari: true, url: true, csv: { nama: "pendaftaran" }, kosong: "pd.kosong", satuan: "pd.satuan", awal: { k: "dibuat", arah: -1 }, kolom: [
+      { k: "surel", judul: t("dft.surel"), sembunyi: true },
+      { k: "nama", judul: t("pd.c.nama"), nilai: (r) => r.nama, teks: (r) => [r.nama, r.organisasi].filter(Boolean).join(" "), tampil: (r) => `<span class="jm-id"><b>${esc(r.nama)}</b><small>${esc(r.organisasi || "")}</small></span>` },
+      { k: "jenis", judul: t("pd.c.jenis"), saring: true, label: (v) => t("dft.jenis." + v), tampil: (r) => esc(t("dft.jenis." + r.jenis)) },
+      { k: "prov", judul: t("pd.c.lokasi"), saring: true, label: (v) => PROV[v]?.[0] || v, teks: (r) => [r.kota, PROV[r.prov]?.[0]].filter(Boolean).join(" "), tampil: (r) => esc([r.kota, PROV[r.prov]?.[1]].filter(Boolean).join(", ") || "-") },
+      { k: "bayar", judul: t("pd.c.bayar"), saring: true, label: (v) => t("pd.bayar." + v), tampil: bayarPil },
+      { k: "dibuat", judul: t("pd.c.dibuat"), num: true, teks: (r) => tanggalDariUnix(r.dibuat), tampil: (r) => esc(tanggalDariUnix(r.dibuat)) },
+      { k: "aksi", urut: false, cari: false, csv: false, judul: t("pd.c.aksi"), nilai: () => null, tampil: (r) => `<button type="button" class="jm-tbl" data-rincian="${r.id}">${ikon("info", 16)}<span>${esc(t("pd.rincian"))}</span></button>` }] });
   }
 
   /* ---------- rincian di pop-up besar ---------- */

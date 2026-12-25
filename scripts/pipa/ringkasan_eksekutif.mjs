@@ -12,10 +12,9 @@ const sumberDari = (daftar, id, ekstra = {}) => {
   const s = (daftar || []).find((x) => x.id === id) || {};
   return { judul: s.judul || ekstra.judul || '', penerbit: s.penerbit || '', url: s.url || ekstra.url || '', tingkat_bukti: s.tingkat_bukti || ekstra.tingkat_bukti || '', ...ekstra };
 };
-const statusProyek = (p) => p.status?.at(-1)?.nilai ?? null;
 const hariAntara = (a, b) => Math.round((Date.parse(b) - Date.parse(a)) / 864e5);
 
-/** D = { target, proyek, regulasi, kerja, harga, ember, pendanaan, wilayah, riwayat, rapor }. Murni: tanpa jam, tanpa berkas. */
+/** D = { target, terpadu (baris proyek_terpadu.json), regulasi, kerja, harga, ember, pendanaan, wilayah, riwayat, rapor }. Murni: tanpa jam, tanpa berkas. */
 export function bangun(D, tanggal = TANGGAL) {
   const tahun = Number(tanggal.slice(0, 4));
   const T = D.target, kap = T.kapasitas_ebt.at(-1);
@@ -29,16 +28,21 @@ export function bangun(D, tanggal = TANGGAL) {
   angka.push({ kode: 'bauran', ikon: 'grafik', nilai: bulat(real.nilai, 1), satuan: '%', tahun: real.tahun, tingkat: tingkatReal,
     sumber: sumberDari(T.sumber, real.sumber_id, { tingkat_bukti: tingkatReal }) });
 
-  const dana = D.pendanaan.ringkasan.nilai_per_pemberi.reduce((n, x) => n + (x.total_usd || 0), 0);
+  // semua entri proyek pendanaan kecuali batal atau ditarik (bukan nilai_per_pemberi yang hanya 10 teratas)
+  const entri = D.pendanaan.pendanaan.filter((x) => x.jenis_entri === 'proyek' && !['batal', 'ditarik'].includes(x.status));
+  const dana = entri.reduce((n, x) => n + (x.nilai_usd || 0), 0);
   angka.push({ kode: 'investasi', ikon: 'kartu', nilai: bulat(dana / 1e9, 1), satuan: 'USD miliar', tahun: Number(D.pendanaan.dibangun_pada.slice(0, 4)), tingkat: 'campuran',
-    sumber: { judul: `Pendanaan tercatat di Direktori METI (${D.pendanaan.jumlah} skema, nilai per pemberi)`, penerbit: 'Direktori METI', url: '/pendanaan', tingkat_bukti: 'campuran' } });
+    sumber: { judul: `Pendanaan tercatat di Direktori METI: jumlah nilai ${entri.filter((x) => x.nilai_usd).length} entri proyek bernilai, tanpa yang batal atau ditarik`, penerbit: 'Direktori METI', url: '/pendanaan', tingkat_bukti: 'campuran' } });
 
-  const konstruksi = D.proyek.filter((p) => statusProyek(p) === 'konstruksi').length;
-  const aktif = D.proyek.filter((p) => ['rencana', 'konstruksi', 'ditunda'].includes(statusProyek(p)));
-  const dgnCod = aktif.filter((p) => (p.cod_target || []).some((c) => Number.isInteger(c.nilai)));
-  const lambat = dgnCod.filter((p) => Math.min(...p.cod_target.filter((c) => Number.isInteger(c.nilai)).map((c) => c.nilai)) < tahun);
-  angka.push({ kode: 'proyek', ikon: 'proyek', nilai: konstruksi, satuan: 'proyek', tahun, tingkat: 'campuran', tambahan: { terlambat: lambat.length, dasar: dgnCod.length },
-    sumber: { judul: `Proyek terlacak (${D.proyek.length}); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum ${tahun}`, penerbit: 'Direktori METI', url: '/proyek', tingkat_bukti: 'campuran' } });
+  // basis yang sama dengan kartu "proyek terlacak" (proyek_rekon.mjs): proyek_terpadu.json
+  const daftar = D.terpadu.filter((p) => !p.ragu); // pasangan kembar yang diragukan tidak dihitung
+  const hitungStatus = (st) => daftar.filter((p) => p.status === st).length;
+  const konstruksi = hitungStatus('konstruksi');
+  const aktif = daftar.filter((p) => ['rencana', 'konstruksi', 'ditunda'].includes(p.status));
+  const dgnCod = aktif.filter((p) => Number.isInteger(p.cod_rencana));
+  const lambat = dgnCod.filter((p) => p.cod_rencana < tahun);
+  angka.push({ kode: 'proyek', ikon: 'proyek', nilai: konstruksi, satuan: 'proyek', tahun, tingkat: 'campuran', tambahan: { terlambat: lambat.length, dasar: dgnCod.length, total: daftar.length, beroperasi: hitungStatus('beroperasi') },
+    sumber: { judul: `Proyek terlacak (${daftar.length}); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum ${tahun}`, penerbit: 'Direktori METI', url: '/proyek', tingkat_bukti: 'campuran' } });
 
   const batas = (hari) => D.regulasi.filter((r) => r.status === 'berlaku' && r.tanggal_ditetapkan && hariAntara(r.tanggal_ditetapkan, tanggal) >= 0 && hariAntara(r.tanggal_ditetapkan, tanggal) <= hari).length;
   angka.push({ kode: 'regulasi', ikon: 'regulasi', nilai: batas(365), satuan: 'aturan', tahun, tingkat: 'resmi', tambahan: { bulan_ini: batas(30) },
@@ -86,7 +90,7 @@ export function bangun(D, tanggal = TANGGAL) {
 if (process.argv[1] === new URL(import.meta.url).pathname) {
   const rap = baca('rapor/indeks.json').bulanan?.[0];
   const D = {
-    target: baca('target.json'), proyek: baca('proyek.json').baris, regulasi: baca('regulasi.json').baris, kerja: baca('kerja.json'), harga: baca('harga_komponen.json'),
+    target: baca('target.json'), terpadu: baca('proyek_terpadu.json').baris, regulasi: baca('regulasi.json').baris, kerja: baca('kerja.json'), harga: baca('harga_komponen.json'),
     ember: baca('ember_bulanan.json'), pendanaan: baca('pendanaan.json'), wilayah: baca('wilayah.json'), riwayat: baca('riwayat/perubahan_terbaru.json'),
     rapor: rap ? baca(`rapor/${rap}.json`) : null,
   };

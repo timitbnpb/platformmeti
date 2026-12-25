@@ -1,5 +1,5 @@
 {
- "diperbarui": "2026-12-24",
+ "diperbarui": "2026-12-25",
  "tahun": [
   2025,
   2026,
@@ -1730,13 +1730,13 @@
   {
    "id": "ppsdm-kebtke",
    "nama": "PPSDM KEBTKE (Kementerian ESDM)",
-   "lingkup": "Diklat dan sertifikasi operator dan pemeliharaan PLTS, termasuk PLTS atap dan PLTS terpusat",
+   "lingkup": "Diklat dan sertifikasi operator PLTS terpusat (sumber: berita Februari 2020)",
    "lisensi": "Penyelenggara diklat resmi; skema sertifikasi lewat LSP BPSDM ESDM",
    "teknologi": [
     "surya"
    ],
    "url": "https://www.esdm.go.id/id/berita-unit/badan-pengembangan-sumber-daya-manusia/ppsdm-kebtke-selenggarakan-diklat-dan-sertifikasi-operator-plts-bagi-masyarakat-",
-   "diperiksa": "2026-11-08"
+   "diperiksa": "2026-12-25"
   },
   {
    "id": "bnsp",

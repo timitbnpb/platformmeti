@@ -34,6 +34,7 @@ export const ZONA = [
   // Zona Kepri tidak boleh ditempel ke satu kawasan: hanya Nanshan yang berada di KEK Galang Batang (gem.wiki/Nanshan_Industrial_Park_power_station).
   { id: 'galang', nama: 'KEK Galang Batang (Bintan)', kawasan_id: 'kek_galang-batang', prov: 'Kepulauan Riau', kode: '21', lat: 0.912, lng: 104.655, r: 10 },
   { id: 'bintan', nama: 'Bintan, Batam, Rempang (Kepri)', kawasan_id: null, prov: 'Kepulauan Riau', kode: '21', lat: 0.95, lng: 104.4, r: 60 },
+  { id: 'sauh', nama: 'Tanjung Sauh (KEK)', kawasan_id: 'kek_tanjung-sauh', prov: 'Kepulauan Riau', kode: '21', lat: 1.043, lng: 104.173, r: 8 },
 ];
 const INDUSTRI = [['nickel', 'nikel'], ['aluminum', 'aluminium'], ['iron & steel', 'baja'], ['cement', 'semen'], ['pulp', 'pulp-kertas'], ['chemicals', 'kimia'], ['textiles', 'tekstil'], ['industrial park', 'kawasan-industri'], ['other metals', 'logam-lain']];
 const jenisIndustri = (c) => [...new Set(INDUSTRI.filter(([k]) => String(c).includes(k)).map(([, v]) => v))];

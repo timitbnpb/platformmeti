@@ -6,8 +6,10 @@ import { esc, nanti, ikon, hantuHtml } from "/inti/umum.js";
 import { exHtml, sumberHtml, unduhRegHtml, pasangUrutTabel } from "/inti/komponen.js";
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { khSisi } from "/inti/kh.js";
-import { num, saatBahasa, tampilGalat, muatData, sumberLipat, amanUrl } from "/analisis.js";
+import { num, pil, saatBahasa, tampilGalat, muatData, sumberLipat, amanUrl } from "/analisis.js";
 import { nt, pilSt, des } from "/target_format.js";
+import { dumbbell } from "/grafik.js";
+import { ruedBanding } from "/asean_banding_hitung.js";
 
 const $ = (id) => document.getElementById(id);
 const D = {};
@@ -162,9 +164,19 @@ function tabelRued() {
   const sel = (v) => (v == null ? `<span class="jm-kosong" title="${esc(t("tg2.rued.kosong"))}">-</span>` : esc(num(v, des(v)) + "%"));
   const baris = D.o.rued.map((r) => `<tr><td class="tg-prov"><span class="tg-pr-id"><img src="/img/provinsi/${esc(r.kode)}.png" width="28" height="28" alt="" loading="lazy" decoding="async"><span><b>${esc(r.provinsi)}</b><small>Perda ${esc(r.perda)}</small></span></span></td>
     <td data-label="${esc(t("tg2.rued.c.target"))}" class="jm-num">${sel(r.target)}</td><td data-label="${esc(t("tg2.rued.c.real"))}" class="jm-num">${sel(r.realisasi)}</td>
-    <td data-label="${esc(t("tg2.rued.c.rasio"))}" class="jm-num" data-urut="${r.rasio ?? ""}">${r.rasio == null ? sel(null) : `<span class="tg-dot tg-d-${r.status}">${esc(num(r.rasio, 0))}%</span>`}</td>
-    <td data-label="${esc(t("tg2.rued.c.status"))}" class="jm-num">${pilSt(r.status)}</td><td data-label="${esc(t("tg2.rued.c.naskah"))}" class="jm-num">${unduhRegHtml({ judul: "Perda RUED " + r.provinsi, url_pdf: r.pdf, url_sumber: r.url })}</td></tr>`).join("");
+    <td data-label="${esc(t("tg2.rued.c.rasio"))}" class="jm-num" data-urut="${r.rasio ?? ""}">${r.rasio == null ? sel(null) : `<span class="tg-dot tg-d-${esc(r.status)}">${esc(num(r.rasio, 0))}%</span>`}</td>
+    <td data-label="${esc(t("tg2.rued.c.status"))}" class="jm-num">${r.status === "tidak-ada-data" ? pilSt(r.status) : `<span class="tg-dot tg-d-${esc(r.status)}">${esc(t("wp.cap.st." + r.status))}</span>`}</td><td data-label="${esc(t("tg2.rued.c.naskah"))}" class="jm-num">${unduhRegHtml({ judul: "Perda RUED " + r.provinsi, url_pdf: r.pdf, url_sumber: r.url })}</td></tr>`).join("");
   return `<div class="jm-gulir"><table class="jm-tabel tg-tabel"><colgroup><col class="tg-c1"><col><col><col><col class="tg-c5"><col></colgroup><thead><tr>${kep}</tr></thead><tbody>${baris}</tbody></table></div>`;
+}
+
+/* layar sempit: kolom label 17 huruf; nama lengkap tetap ada di tooltip */
+const pendek = (n) => n.replace(/^Nusa Tenggara/, "NT").replace(/^Kepulauan/, "Kep.").replace(/^(Sulawesi|Kalimantan|Sumatera)(?= )/, (m) => m.slice(0, 3) + ".");
+function grafikRued() {
+  const r = ruedBanding(D.o.rued);
+  if (!r.rows.length) return "";
+  const th = Math.max(...r.rows.map((x) => x.tahunRealisasi)), kepA = t("arg.rued.a"), kepB = t("arg.rued.b", { th }), p = (v) => num(v, des(v)) + "%";
+  const svgRued = () => dumbbell(r.rows.map((x) => ({ label: innerWidth < 640 ? pendek(x.provinsi) : x.provinsi, a: x.target, b: x.realisasi, sorot: x.realisasi >= x.target, tekA: p(x.target), tekB: p(x.realisasi), tipA: `${x.provinsi}: ${kepA} ${p(x.target)}`, tipB: `${x.provinsi}: ${kepB} ${p(x.realisasi)}` })), { kepA, kepB, d: 1, label: t("arg.rued.judul", { n: r.capai, m: r.rows.length }) });
+  return `<h3>${esc(t("arg.rued.judul", { n: r.capai, m: r.rows.length }))} ${pil("an.hipotesis")}</h3>${svgRued()}<p class="jm-bantu">${esc(t("arg.rued.cara", { th }))}</p><p class="jm-bantu">${esc(t("arg.rued.cakupan", { n: r.rows.length, m: r.total, a: r.tanpaTarget, b: r.tanpaReal, tgl: tanggal(D.o.dibangun_pada) }))}</p>`;
 }
 
 /* ---------- halaman ---------- */
@@ -182,7 +194,7 @@ function tampil() {
   $("tgIsi").innerHTML =
     exHtml({ id: "tgTarget", ikon: "bendera", topik: t("tg2.ex.topik"), judulHtml: hlHtml("tg2.ex.judul", String(a.length)), subHtml: esc(t("tg2.ex.sub")), aksiHtml: aksiHtml({ csv: false }) + cara,
       isiHtml: `${seg()}<p id="tgHit" class="jm-hitung" role="status" aria-live="polite"></p><div id="tgKisi" class="tg-kisi"></div>` }) +
-    exHtml({ id: "tgRued", ikon: "wilayah", topik: t("tg2.kat.daerah"), judulHtml: hlHtml("tg2.rued.judul", String(o.rued.filter((r) => r.status !== "tidak-ada-data").length), { n: o.rued.length }), subHtml: esc(t("tg2.rued.sub")), aksiHtml: aksiHtml({ csv: true }), isiHtml: tabelRued(), kakiHtml: `<p class="jm-bantu">${esc(o.ruedMetode)}</p>` }) +
+    exHtml({ id: "tgRued", ikon: "wilayah", topik: t("tg2.kat.daerah"), judulHtml: hlHtml("tg2.rued.judul", String(o.rued.filter((r) => r.status !== "tidak-ada-data").length), { n: o.rued.length }), subHtml: esc(t("tg2.rued.sub")), aksiHtml: aksiHtml({ csv: true }), isiHtml: grafikRued() + tabelRued(), kakiHtml: `<p class="jm-bantu">${esc(o.ruedMetode)}</p>` }) +
     exHtml({ id: "tgLj", ikon: "tautan", topik: t("tg2.lj.topik"), judulHtml: esc(t("tg2.lj.judul")), isiHtml: `<div class="tg-ljs">${lj.map(([h, n, dk, ik]) => `<a class="tg-lj-k" href="${h}"><span class="jm-kpi-ik">${ikon(ik, 20)}</span><b>${esc(t(n))}</b><small>${esc(t(dk))}</small></a>`).join("")}</div>` }) +
     `<dialog class="tg-modal" id="tgModal" aria-labelledby="tgMJ"></dialog>`;
   isiKisi();

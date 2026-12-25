@@ -22,3 +22,11 @@ jm-grafik{display:block;min-width:0}
 .jm-gf-tt{fill:var(--accent-isi)}
 .jm-gf-tt-abu{fill:var(--line-ctl)}
 
+.jm-gf-tm{fill:var(--accent-isi);stroke:var(--card);stroke-width:2}
+.jm-gf-tmt{fill:var(--on-accent);pointer-events:none}
+.jm-gf-gel{fill:var(--accent-isi);fill-opacity:.35;stroke:var(--accent-isi);stroke-width:2}
+.jm-gf a{cursor:pointer}
+.jm-gf a:hover .jm-gf-tm,.jm-gf a:focus-visible .jm-gf-tm{stroke:var(--fokus);stroke-width:3}
+.jm-gf-seg{gap:4px;margin-bottom:12px}
+.jm-gf-seg>button{display:flex;align-items:center;gap:8px;min-height:var(--target)}
+.jm-gf path.jm-gf-abu{fill-opacity:.65}
