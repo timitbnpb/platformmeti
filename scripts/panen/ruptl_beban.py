@@ -29,6 +29,14 @@ def angka(s):
 def angka_baris(s):
     return [angka(t) for t in re.findall(NUM, s)]
 def satuan(v): return int(v) if v == int(v) else v
+def rapikan(kolom):
+    """Salah ketik pemisah di Tabel x.8: kolom 0 (persen ekonomi) kadang bertitik desimal; kolom GWh/MW/pelanggan kadang ribuan berkoma (6,362) atau bertitik dengan nol ujung hilang (1.86 = 1.860)."""
+    out = [kolom[0].replace('.', ',')]
+    for s in kolom[1:]:
+        if re.fullmatch(r'\d{1,3},\d{3}', s): s = s.replace(',', '')
+        elif re.fullmatch(r'\d{1,3}\.\d{1,2}', s): s += '0' * (3 - len(s.split('.')[1]))
+        out.append(s)
+    return out
 
 gagal = []
 
@@ -118,7 +126,7 @@ for i, b in enumerate(baris):
     for j in range(i + 1, i + 40):
         if re.match(r'^\s*(Tabel|Gambar)\b', baris[j]) and j > i + 1: break
         r = BR.match(baris[j])
-        if r: urut.append((int(r.group(1)), [angka(g) for g in r.groups()[1:]]))
+        if r: urut.append((int(r.group(1)), [angka(g) for g in rapikan(r.groups()[1:])]))
     ada.add(lamp)
     label = [t for t, _ in urut]; catat = None
     if label == [2024] + TAHUN or label == TAHUN: thn = dict(urut)

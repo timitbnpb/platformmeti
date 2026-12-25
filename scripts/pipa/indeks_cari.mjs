@@ -2,6 +2,7 @@
    Butir ringkas: j judul, s sub, u tautan, x teks cari tambahan (alias, singkatan, nomor), b tingkat bukti, e=1 tautan luar,
    l=1 logo organisasi, p kode lambang provinsi, t teknologi, st status, k kunci i18n (halaman). Normalisasi + peringkat ada di public/inti/cari_rumus.js.
    Pakai: node scripts/pipa/indeks_cari.mjs   (hukum: public/data/hukum/katalog.json dipakai bila ada) */
+import { TEMA } from "../../public/analisis/alat.js";
 import { SEMUA, kodeHal } from "../../public/inti/peta_situs.js";
 import { ALAT } from "../../public/alat/registri.js";
 import { rumahTek, rumahTopik } from "../../public/inti/rumah_tek.js";
@@ -120,7 +121,7 @@ export function bangunIndeks({ data = baca, id = JSON.parse(readFileSync(join(PU
   }
 
   // analisis (Ruang analisis), alat hitung (/alat), dan angka kunci
-  for (const f of ["ruang_analisis", "ruang_analisis_daerah", "ruang_analisis_ekosistem", "ruang_analisis_investor", "ruang_analisis_buku_warga_usaha", "ruang_analisis_buku_investor_kebijakan", "ruang_analisis_buku_kerja_teknik", "ruang_analisis_buku_desa_pemasok"]) for (const a of baris(data(f)))
+  for (const f of ["ruang_analisis", "ruang_analisis_daerah", "ruang_analisis_ekosistem", "ruang_analisis_investor", "ruang_analisis_buku_warga_usaha", "ruang_analisis_buku_investor_kebijakan", "ruang_analisis_buku_kerja_teknik", "ruang_analisis_buku_desa_pemasok", ...TEMA.map((t) => "ruang_analisis_info_" + t)]) for (const a of baris(data(f)))
     tambah("analisis", b(a.judul.id, a.tanya?.id, "/ruang-analisis?a=" + encodeURIComponent(a.id), [a.judul.en, a.tanya?.en, a.grup], { n: { en: a.judul.en, zh: a.judul.zh }, sn: a.tanya?.en, b: a.bukti }));
   for (const a of ALAT) tambah("alat", b(id[`alat.${a.id}.judul`], id[`alat.${a.id}.ringkas`], "/alat?a=" + a.id, ["alat hitung kalkulator", a.id], { k: `alat.${a.id}.judul` }));
   for (const k of ["rumah-tangga", "usaha", "investor", "kebijakan", "talenta", "teknisi", "desa", "pemasok"]) { const d = data("pengetahuan/" + k);

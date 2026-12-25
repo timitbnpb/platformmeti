@@ -1,0 +1,622 @@
+{
+ "baris": [
+  {
+   "id": "in-sos-masak-desa-kota",
+   "grup": "kebijakan",
+   "bentuk": "garis",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_bank-dunia.json"
+   ],
+   "judul": {
+    "id": "Memasak bersih: desa mengejar kota",
+    "en": "Clean cooking: villages catching up with cities",
+    "zh": "清洁炊事：农村追赶城市"
+   },
+   "tanya": {
+    "id": "Berapa selisih akses memasak bersih antara desa dan kota di Indonesia sejak 2000?",
+    "en": "How big is the gap in clean cooking access between rural and urban Indonesia since 2000?",
+    "zh": "2000年以来印尼城乡清洁炊事普及差距多大？"
+   },
+   "inti": {
+    "id": "selisih poin persen antara kota dan desa pada tahun terakhir",
+    "en": "urban minus rural gap in the latest year, in percentage points",
+    "zh": "最新年份城乡差距（百分点）"
+   },
+   "satuan": {
+    "id": "poin persen",
+    "en": "percentage points",
+    "zh": "个百分点"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Akses bahan bakar dan teknologi memasak bersih, desa dan kota (Bank Dunia, sumber asal WHO). Angkanya perkiraan.",
+    "en": "Access to clean cooking fuels and technologies, rural and urban (World Bank, from WHO). Modelled estimates."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/country/indonesia",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "persen penduduk",
+    "en": "percent of population",
+    "zh": "占人口%"
+   }
+  },
+  {
+   "id": "in-sos-bahan-bakar",
+   "grup": "kebijakan",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Dari minyak tanah ke gas di dapur",
+    "en": "From kerosene to gas in the kitchen",
+    "zh": "厨房从煤油转向燃气"
+   },
+   "tanya": {
+    "id": "Bahan bakar apa yang dipakai rumah tangga Indonesia untuk memasak, dan bagaimana bergeser?",
+    "en": "What fuels do Indonesian households cook with, and how has that shifted?",
+    "zh": "印尼家庭用什么燃料做饭，如何变化？"
+   },
+   "inti": {
+    "id": "porsi penduduk yang memasak dengan gas pada tahun terakhir",
+    "en": "share of people cooking with gas in the latest year",
+    "zh": "最新年份用燃气做饭的人口比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO porsi penduduk menurut bahan bakar utama memasak, tiap dua tahun.",
+    "en": "WHO estimates of population by primary cooking fuel, every two years."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-orang-polusi",
+   "grup": "kebijakan",
+   "bentuk": "tumpuk",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Berapa orang masih memasak dengan bahan bakar berasap?",
+    "en": "How many still cook with smoky fuels?",
+    "zh": "还有多少人用污染燃料做饭？"
+   },
+   "tanya": {
+    "id": "Berapa juta orang Indonesia masih memasak dengan bahan bakar berpolusi, di desa dan di kota?",
+    "en": "How many million Indonesians still cook with polluting fuels, rural and urban?",
+    "zh": "印尼城乡各有多少百万人仍用污染燃料做饭？"
+   },
+   "inti": {
+    "id": "total nasional menurut WHO pada tahun terakhir",
+    "en": "WHO national total in the latest year",
+    "zh": "WHO公布的最新年份全国总数"
+   },
+   "satuan": {
+    "id": "juta orang",
+    "en": "million people",
+    "zh": "百万人"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO penduduk yang terutama memakai bahan bakar berpolusi (kayu, arang, batu bara, minyak tanah). Jumlah desa dan kota pada grafik tidak persis sama dengan total nasional WHO.",
+    "en": "WHO estimate of people relying mainly on polluting fuels. Rural plus urban in the chart does not exactly equal the WHO national total."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-penyakit-dapur",
+   "grup": "kebijakan",
+   "bentuk": "batang",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Penyakit dari asap dapur",
+    "en": "Diseases from cooking smoke",
+    "zh": "厨房油烟导致的疾病"
+   },
+   "tanya": {
+    "id": "Penyakit apa yang menyebabkan kematian akibat asap dapur di Indonesia?",
+    "en": "Which diseases cause the deaths linked to cooking smoke in Indonesia?",
+    "zh": "印尼厨房油烟相关死亡由哪些疾病造成？"
+   },
+   "inti": {
+    "id": "kematian dari lima penyakit ini pada tahun perkiraan WHO",
+    "en": "deaths from these five diseases in WHO's estimate year",
+    "zh": "WHO估计年份这五种疾病的死亡数"
+   },
+   "satuan": {
+    "id": "kematian per tahun",
+    "en": "deaths per year",
+    "zh": "人/年"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan model WHO 2023 untuk kematian yang dapat dikaitkan dengan polusi udara rumah tangga.",
+    "en": "WHO 2023 modelled deaths attributable to household air pollution."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-dapur-vs-luar",
+   "grup": "kebijakan",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Asap dapur dan udara luar",
+    "en": "Cooking smoke and outdoor air",
+    "zh": "厨房油烟与室外空气"
+   },
+   "tanya": {
+    "id": "Mana yang lebih mematikan di Indonesia: asap dapur atau polusi udara luar?",
+    "en": "Which kills more in Indonesia: cooking smoke or outdoor air pollution?",
+    "zh": "在印尼，厨房油烟与室外污染哪个致死更多？"
+   },
+   "inti": {
+    "id": "kematian udara luar dibanding asap dapur untuk lima penyakit yang sama",
+    "en": "outdoor-air deaths relative to cooking-smoke deaths for the same five diseases",
+    "zh": "同样五种疾病下室外污染死亡与油烟死亡之比"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO 2023. Kedua risiko tumpang tindih, jadi angkanya tidak untuk dijumlahkan.",
+    "en": "WHO 2023 estimates. The two risks overlap, so do not add them."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "kematian",
+    "en": "deaths",
+    "zh": "死亡数"
+   }
+  },
+  {
+   "id": "in-sos-perempuan-lelaki",
+   "grup": "kebijakan",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Asap dapur: perempuan dan laki-laki",
+    "en": "Cooking smoke: women and men",
+    "zh": "厨房油烟：女性与男性"
+   },
+   "tanya": {
+    "id": "Apakah perempuan dan laki-laki menanggung kematian akibat asap dapur sama banyak?",
+    "en": "Do women and men bear cooking-smoke deaths equally?",
+    "zh": "女性和男性承受的油烟死亡一样多吗？"
+   },
+   "inti": {
+    "id": "porsi perempuan dari kematian lima penyakit tersebut",
+    "en": "women's share of deaths from the five diseases",
+    "zh": "五种疾病死亡中女性占比"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO 2023 menurut jenis kelamin. Angka jumlah, belum disesuaikan dengan umur.",
+    "en": "WHO 2023 estimates by sex, counts not age-adjusted."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "kematian",
+    "en": "deaths",
+    "zh": "死亡数"
+   }
+  },
+  {
+   "id": "in-sos-laju-asean",
+   "grup": "kebijakan",
+   "bentuk": "batang",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_who.json"
+   ],
+   "judul": {
+    "id": "Risiko asap dapur di ASEAN",
+    "en": "Cooking-smoke risk across ASEAN",
+    "zh": "东盟厨房油烟风险"
+   },
+   "tanya": {
+    "id": "Negara ASEAN mana yang angka kematian akibat asap dapurnya paling tinggi?",
+    "en": "Which ASEAN country has the highest death rate from cooking smoke?",
+    "zh": "东盟哪个国家油烟死亡率最高？"
+   },
+   "inti": {
+    "id": "angka kematian Indonesia, disesuaikan umur",
+    "en": "Indonesia's age-standardized death rate",
+    "zh": "印尼年龄标化死亡率"
+   },
+   "satuan": {
+    "id": "per 100 ribu penduduk",
+    "en": "per 100,000 people",
+    "zh": "每10万人"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Perkiraan WHO 2023, angka kematian akibat polusi udara rumah tangga disesuaikan umur.",
+    "en": "WHO 2023 age-standardized household air pollution death rates."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "WHO Global Health Observatory: bahan bakar memasak dan polusi udara",
+     "url": "https://www.who.int/data/gho/data/themes/air-pollution",
+     "lisensi": "CC BY-NC-SA 3.0 IGO (nonkomersial, atribusi WHO)",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-kematian-twh",
+   "grup": "kebijakan",
+   "bentuk": "batang",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_owid.json"
+   ],
+   "judul": {
+    "id": "Kematian per unit listrik",
+    "en": "Deaths per unit of electricity",
+    "zh": "每单位电力的死亡数"
+   },
+   "tanya": {
+    "id": "Berapa kematian per TWh untuk tiap sumber listrik?",
+    "en": "How many deaths per TWh does each power source cause?",
+    "zh": "各类电源每太瓦时造成多少死亡？"
+   },
+   "inti": {
+    "id": "sumber dengan angka tertinggi di daftar",
+    "en": "the source with the highest figure on the list",
+    "zh": "列表中最高的电源"
+   },
+   "satuan": {
+    "id": "kematian per TWh",
+    "en": "deaths per TWh",
+    "zh": "人/太瓦时"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Rata-rata kajian (banyak dari Eropa) atas kecelakaan dan polusi udara; dampak di negara dengan PLTU tanpa pengendali emisi bisa jauh lebih besar.",
+    "en": "Literature averages (largely Europe) of accidents and air pollution; impacts can be far higher where coal lacks controls."
+   },
+   "tautan": [
+    "/teknologi"
+   ],
+   "rujukan": [
+    {
+     "nama": "Our World in Data, death rates per unit of electricity (Markandya dan Wilkinson; Sovacool dkk.)",
+     "url": "https://ourworldindata.org/grapher/death-rates-from-energy-production-per-twh",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-rugi-polusi",
+   "grup": "kebijakan",
+   "bentuk": "garis",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_bank-dunia.json"
+   ],
+   "judul": {
+    "id": "Kerugian akibat polusi partikel",
+    "en": "Cost of particulate pollution",
+    "zh": "颗粒物污染的经济损失"
+   },
+   "tanya": {
+    "id": "Berapa besar kerugian akibat polusi partikel dibanding pendapatan nasional?",
+    "en": "How large is particulate pollution damage relative to national income?",
+    "zh": "颗粒物污染损失占国民收入多大？"
+   },
+   "inti": {
+    "id": "bagian pendapatan nasional bruto pada tahun terakhir data",
+    "en": "share of gross national income in the latest year of data",
+    "zh": "最新数据年份占国民总收入的比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Penyusutan neto Bank Dunia untuk kerusakan emisi partikel (NY.ADJ.DPEM.GN.ZS); cakupan metodenya sempit.",
+    "en": "World Bank adjusted-savings particulate damage (NY.ADJ.DPEM.GN.ZS); a narrow measure."
+   },
+   "tautan": [
+    "/kebijakan"
+   ],
+   "rujukan": [
+    {
+     "nama": "Bank Dunia, World Development Indicators",
+     "url": "https://data.worldbank.org/country/indonesia",
+     "lisensi": "CC BY 4.0",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-sekolah",
+   "grup": "kebijakan",
+   "bentuk": "garis",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_pbb.json"
+   ],
+   "judul": {
+    "id": "Sekolah yang berlistrik",
+    "en": "Schools with electricity",
+    "zh": "通电学校"
+   },
+   "tanya": {
+    "id": "Jenjang sekolah mana yang paling sering belum punya listrik?",
+    "en": "Which school level most often lacks electricity?",
+    "zh": "哪个学段最常缺电？"
+   },
+   "inti": {
+    "id": "porsi SD yang berlistrik pada tahun terakhir",
+    "en": "share of primary schools with electricity in the latest year",
+    "zh": "最新年份通电小学比例"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 1,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Indikator SDG 4.a.1 (UNESCO UIS). Tahun kosong tidak diisi. Sambungan listrik tidak sama dengan pasokan andal.",
+    "en": "SDG indicator 4.a.1 (UNESCO UIS). Missing years stay blank. Connection is not reliable supply."
+   },
+   "tautan": [
+    "/akses-energi"
+   ],
+   "rujukan": [
+    {
+     "nama": "PBB, SDG Global Database (subsidi dari IEA dan OECD; aliran dana dari IRENA dan OECD)",
+     "url": "https://unstats.un.org/sdgs/dataportal",
+     "lisensi": "data PBB, dipakai ulang dengan atribusi; syarat sumber asal tetap berlaku",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-subsidi-orang",
+   "grup": "kebijakan",
+   "bentuk": "kolom",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_pbb.json"
+   ],
+   "judul": {
+    "id": "Subsidi bahan bakar fosil per orang",
+    "en": "Fossil-fuel subsidy per person",
+    "zh": "人均化石燃料补贴"
+   },
+   "tanya": {
+    "id": "Berapa subsidi bahan bakar fosil Indonesia per orang tiap tahun?",
+    "en": "How much fossil-fuel subsidy per person does Indonesia give each year?",
+    "zh": "印尼每年人均化石燃料补贴多少？"
+   },
+   "inti": {
+    "id": "dolar AS per orang pada tahun terakhir data",
+    "en": "US dollars per person in the latest year of data",
+    "zh": "最新数据年份人均美元"
+   },
+   "satuan": {
+    "id": "USD per orang",
+    "en": "USD per person",
+    "zh": "美元/人"
+   },
+   "desimal": 0,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Indikator SDG 12.c.1 dari IEA dan OECD, dolar berjalan. Mencakup subsidi konsumsi dan produksi menurut definisi sumber, bukan angka APBN.",
+    "en": "SDG 12.c.1 from IEA and OECD, current dollars; source definition, not budget figures."
+   },
+   "tautan": [
+    "/kebijakan"
+   ],
+   "rujukan": [
+    {
+     "nama": "PBB, SDG Global Database (subsidi dari IEA dan OECD; aliran dana dari IRENA dan OECD)",
+     "url": "https://unstats.un.org/sdgs/dataportal",
+     "lisensi": "data PBB, dipakai ulang dengan atribusi; syarat sumber asal tetap berlaku",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-subsidi-asean",
+   "grup": "kebijakan",
+   "bentuk": "batang",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_pbb.json"
+   ],
+   "judul": {
+    "id": "Subsidi fosil dibanding ekonomi",
+    "en": "Fossil subsidies relative to the economy",
+    "zh": "化石补贴相对经济规模"
+   },
+   "tanya": {
+    "id": "Berapa subsidi fosil Indonesia sebagai porsi PDB dibanding negara ASEAN?",
+    "en": "How do Indonesia's fossil subsidies compare as a share of GDP across ASEAN?",
+    "zh": "印尼化石补贴占GDP比重在东盟中如何？"
+   },
+   "inti": {
+    "id": "porsi PDB Indonesia pada 2024",
+    "en": "Indonesia's share of GDP in 2024",
+    "zh": "2024年印尼占GDP比重"
+   },
+   "satuan": {
+    "id": "persen",
+    "en": "percent",
+    "zh": "%"
+   },
+   "desimal": 2,
+   "bukti": "turunan",
+   "metode": {
+    "id": "Indikator SDG 12.c.1 (IEA, OECD) tahun 2024; negara tanpa angka tidak digambar.",
+    "en": "SDG 12.c.1 (IEA, OECD), 2024; countries without data are omitted."
+   },
+   "tautan": [
+    "/kebijakan"
+   ],
+   "rujukan": [
+    {
+     "nama": "PBB, SDG Global Database (subsidi dari IEA dan OECD; aliran dana dari IRENA dan OECD)",
+     "url": "https://unstats.un.org/sdgs/dataportal",
+     "lisensi": "data PBB, dipakai ulang dengan atribusi; syarat sumber asal tetap berlaku",
+     "tanggal": "2026-12-25"
+    }
+   ]
+  },
+  {
+   "id": "in-sos-subsidi-vs-dana",
+   "grup": "kebijakan",
+   "bentuk": "dumbbell",
+   "modul": "paket_info_sosial-kesehatan-dan-akses",
+   "sumber": [
+    "informasi/sosial-kesehatan-dan-akses_pbb.json"
+   ],
+   "judul": {
+    "id": "Subsidi fosil dan dana energi bersih",
+    "en": "Fossil subsidies and clean-energy money",
+    "zh": "化石补贴与清洁能源资金"
+   },
+   "tanya": {
+    "id": "Seberapa besar subsidi bahan bakar fosil dibanding dana internasional energi bersih yang diterima Indonesia?",
+    "en": "How do fossil subsidies compare with international clean-energy funds received by Indonesia?",
+    "zh": "印尼化石补贴与所获国际清洁能源资金相比如何？"
+   },
+   "inti": {
+    "id": "subsidi dibagi dana masuk pada tahun terakhir; nilai dolar tidak sama basisnya",
+    "en": "subsidy divided by inflow in the latest year; dollar bases differ",
+    "zh": "最新年份补贴与流入资金之比；两者美元基准不同"
+   },
+   "satuan": {
+    "id": "kali",
+    "en": "times",
+    "zh": "倍"
+   },
+   "desimal": 0,
+   "bukti": "hipotesis",
+   "metode": {
+    "id": "Subsidi dalam dolar berjalan, aliran dana (SDG 7.a.1) dalam dolar tetap 2023; rasio hanya gambaran kasar.",
+    "en": "Subsidy in current dollars, flows (SDG 7.a.1) in constant 2023 dollars; the ratio is indicative only."
+   },
+   "tautan": [
+    "/investasi"
+   ],
+   "rujukan": [
+    {
+     "nama": "PBB, SDG Global Database (subsidi dari IEA dan OECD; aliran dana dari IRENA dan OECD)",
+     "url": "https://unstats.un.org/sdgs/dataportal",
+     "lisensi": "data PBB, dipakai ulang dengan atribusi; syarat sumber asal tetap berlaku",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "satuanNilai": {
+    "id": "miliar USD",
+    "en": "USD billion",
+    "zh": "十亿美元"
+   }
+  }
+ ]
+}

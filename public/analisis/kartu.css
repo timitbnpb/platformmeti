@@ -21,7 +21,7 @@
 .an-legenda{display:flex;flex-wrap:wrap;gap:6px 14px;list-style:none;margin:8px 0 0;padding:0;font-size:var(--t-kecil);color:var(--ink2)}
 .an-legenda li{display:flex;align-items:center;gap:6px}
 .an-h0{--an-isi:0%}.an-h1{--an-isi:10%}.an-h2{--an-isi:19%}.an-h3{--an-isi:28%}.an-h4{--an-isi:38%}.an-h5{--an-isi:47%}
-.an-panas td.an-h{background:color-mix(in srgb,var(--data1) var(--an-isi),var(--card))}
+.an-panas.jm-tabel tbody tr td.an-h{background:color-mix(in srgb,var(--data1) var(--an-isi),var(--card))}
 .an-kartu .jm-tabel th,.an-kartu .jm-tabel td{padding-inline:8px}
 .an-ringkas .jm-tabel{font-size:var(--t-kecil)}
 .an-ringkas .jm-tabel th{white-space:normal;vertical-align:bottom}
@@ -35,6 +35,7 @@
 .an-mini{display:block;width:100%;height:4px;margin-top:4px}
 .an-mini-b{fill:var(--data1)}
 .an-kaki{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;width:100%}
+.an-kaki .jm-sumber-isi{overflow-wrap:anywhere;max-height:50vh;overflow:auto}
 .an-cara summary{display:inline-flex;align-items:center;gap:6px;min-height:var(--target);cursor:pointer;font-size:var(--t-kecil);font-weight:600;color:var(--accent)}
 .an-cara[open]{flex-basis:100%}
 .an-cara p{margin:4px 0 0;max-width:72ch;font-size:var(--t-kecil);color:var(--ink2)}

@@ -30,7 +30,7 @@ export const garisHtml = (x1, y1, x2, y2, kelas) => `<line x1="${pxHtml(x1)}" y1
 export const svgHtml = (W, H, isiHtml, label) => `<svg class="jm-gf an-gf" viewBox="0 0 ${Number(W)} ${Number(H)}" width="${Number(W)}" height="${Number(H)}" role="img" aria-label="${esc(label)}">${isiHtml()}</svg>`;
 export const legendaHtml = (seri) => `<ul class="an-legenda">${seri.map((s, i) => `<li><svg width="12" height="12" aria-hidden="true"><rect class="an-s${Number(warnaSeri(seri)[i] % 7)}" width="12" height="12" rx="3"/></svg>${esc(L(s.nama))}</li>`).join("")}</ul>`;
 /* Label sumbu X di tengah titiknya, tetapi tidak keluar dari tepi grafik. */
-const labelX = (cx, y, s, W) => { const w = (s.length * W1) / 2; return teksHtml(Math.max(w, Math.min(cx, W - w)), y, s, "jm-gf-t2", "middle"); };
+const labelX = (cx, y, s, W) => { const w = (s.length * W1) / 2; return teksHtml(Math.max(w, Math.min(cx, W - w - 4)), y, s, "jm-gf-t2", "middle"); };
 const selangLabel = (rows, slot) => Math.max(1, Math.ceil((Math.max(...rows.map((r) => L(r.label).length)) * W1 + 8) / slot));
 /* Skala "bulat" untuk sumbu. */
 export const atap = (v) => { if (!(v > 0)) return 1; const p = 10 ** Math.floor(Math.log10(v)); return +([1, 1.2, 1.5, 2, 2.5, 3, 4, 5, 6, 8, 10].find((k) => k * p >= v * 0.985) * p).toPrecision(3); }; /* toleransi 1,5%: jumlah persen yang dibulatkan jadi 101 tetap memakai sumbu 100 */

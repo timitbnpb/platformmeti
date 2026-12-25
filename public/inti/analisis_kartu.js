@@ -1,9 +1,9 @@
 /* Kartu analisis yang bisa ditanam di halaman mana pun:
      import { kartuAnalisis } from "/inti/analisis_kartu.js";
      kartuAnalisis("potensi-terpakai", el, { provinsi: "32", ringkas: true });
-   Katalog /data/ruang_analisis.json, fungsi hitung murni /analisis/<grup>.js. Berkas data dimuat sekali per halaman.
+   Katalog /data/ruang_analisis*.json, fungsi hitung murni /analisis/<grup>.js. Berkas data dimuat sekali per halaman.
    param: nilai pilihan analisis, plus ringkas (grafik dipotong + tautan buka penuh) dan onUbah(param). */
-import { t, angka, tanggal } from "/i18n.js";
+import { t, angka, tanggal, bahasa } from "/i18n.js";
 import { kanonik } from "/inti/agregat_proyek.js";
 import { esc, ikon, nanti, debounce, galatHtml, hantuHtml } from "/inti/umum.js";
 import { exHtml, pilihHtml, sumberHtml } from "/inti/komponen.js";
@@ -23,9 +23,11 @@ const muat = (url) => {
 };
 /* Satu berkas per paket. Daftarnya dibaca dari indeks (scripts/pipa/indeks_analisis.mjs), jadi paket baru cukup menambah berkasnya. */
 const indeks = () => muat("/data/indeks_grafik.json");
-export const katalog = async () => (await Promise.all((await indeks()).berkas.map((f) => muat(`/data/${f}.json`)))).flatMap((x) => x.baris);
-/** Satu analisis tanpa memuat katalog lain. */
-async function satu(id) {
+/** Daftar ringan semua analisis (judul, tanya, inti dalam bahasa aktif; grup, tema, bentuk, bukti, sumber). Katalog penuh tidak ikut. */
+export const daftarAnalisis = () => muat(`/data/analisis_indeks_${bahasa()}.json`);
+export const katalog = async () => (await daftarAnalisis()).baris;
+/** Entri penuh satu analisis: hanya katalog paketnya yang dimuat. */
+export async function analisisPenuh(id) {
   const x = await indeks(), f = x.berkas[x.id[id]];
   return f && (await muat(`/data/${f}.json`)).baris.find((b) => b.id === id);
 }
@@ -62,10 +64,14 @@ function ringkasHtml(a, h) {
   return `<p class="an-angka"><b>${esc(angka(r.nilai, { desimal: a.desimal }))}${satuanHtml(L(a.satuan))}</b><span>${esc(L(a.inti))}${r.nama && !L(a.inti).toLowerCase().includes(L(r.nama).toLowerCase()) ? ` <em>${esc(dari ? t("ra.dari", { n: angka(+r.nama) }) : L(r.nama))}</em>` : ""}</span></p>`;
 }
 
+/* sumber luar (entri katalog `rujukan`): tampil di kaki, ikut unduhan (menu membaca teks .jm-sumber-isi) dan salin laporan */
+const rujukanKet = (r) => `${r.lisensi ? `${r.lisensi}, ` : ""}${t("ra.diakses", { tgl: tanggal(r.tanggal) })}, ${r.url}`;
+const rujukanHtml = (a) => (a.rujukan?.length ? ` ${esc(t("ra.rujukan"))}: ${a.rujukan.map((r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.nama)}</a> (${esc(rujukanKet(r))})`).join("; ")}.` : "");
+
 function kakiHtml(a, h, ringkas, param, per) {
   const sumber = [...a.sumber, ...(h.sumber_tambahan || [])];
   const laporanHtml = () => (a.laporan ? `<a class="an-taut" href="/pustaka?id=${encodeURIComponent(a.laporan)}">${ikon("buku", 14)}${esc(t("ra.laporan_asal", { hlm: angka(a.hlm) }))}</a>` : "");
-  return `<div class="an-kaki">${laporanHtml()}${sumberHtml(`${esc(t("jm.sumber"))}: ${sumber.map((f) => `<a href="/data/${esc(f)}" download>${esc(sumberNama(f))}</a>`).join(", ")}. ${per ? esc(t("ra.per", { tgl: tanggal(per) })) : ""}`)}
+  return `<div class="an-kaki">${laporanHtml()}${sumberHtml(`${esc(t("jm.sumber"))}: ${sumber.map((f) => `<a href="/data/${esc(f)}" download>${esc(sumberNama(f))}</a>`).join(", ")}. ${per ? esc(t("ra.per", { tgl: tanggal(per) })) : ""}${rujukanHtml(a)}`)}
     <details class="an-cara"><summary>${ikon("metode", 16)}${esc(t("ra.cara"))}</summary><p>${esc(L(a.metode))}</p></details>
     ${ringkas ? `<a class="jm-tbl jm-tbl-kecil an-buka" href="${esc(tautanAnalisis(a, param))}">${esc(t("ra.buka"))}</a>` : `<nav class="an-terkait-hal" aria-label="${esc(t("ra.halaman"))}">${a.tautan.map((j) => tautanHtml(j)).join("")}</nav>`}</div>`;
 }
@@ -80,11 +86,12 @@ function aksiHtml(a) {
 async function salinLaporan(a, h, url) {
   const [kepala, ...baris] = tabelData(a.bentuk, h, L(a.satuanNilai || a.satuan));
   const inti = `${angka(h.ringkas.nilai, { desimal: a.desimal })} ${L(a.satuan)}: ${L(a.inti)}`;
-  const sumber = `${t("jm.sumber")}: ${a.sumber.map(sumberNama).join(", ")}. ${url}`;
-  const teks = [L(a.judul), inti, "", ...[kepala, ...baris].map((r) => r.join("\t")), "", sumber].join("\n");
+  const sumber = [`${t("jm.sumber")}: ${a.sumber.map(sumberNama).join(", ")}. ${url}`, ...(a.rujukan || []).map((r) => `${t("ra.rujukan")}: ${r.nama}, ${rujukanKet(r)}`)];
+  const teks = [L(a.judul), inti, "", ...[kepala, ...baris].map((r) => r.join("\t")), "", ...sumber].join("\n");
   const thHtml = () => kepala.map((c) => `<th>${esc(c)}</th>`).join("");
   const tdHtml = (r) => r.map((c) => `<td>${esc(c)}</td>`).join("");
-  const html = `<h3>${esc(L(a.judul))}</h3><p>${esc(inti)}</p><table border="1"><tr>${thHtml()}</tr>${baris.map((r) => `<tr>${tdHtml(r)}</tr>`).join("")}</table><p>${esc(sumber)}</p>`;
+  const sumberParaHtml = () => sumber.map((s) => `<p>${esc(s)}</p>`).join("");
+  const html = `<h3>${esc(L(a.judul))}</h3><p>${esc(inti)}</p><table border="1"><tr>${thHtml()}</tr>${baris.map((r) => `<tr>${tdHtml(r)}</tr>`).join("")}</table>${sumberParaHtml()}`;
   try { await navigator.clipboard.write([new ClipboardItem({ "text/html": new Blob([html], { type: "text/html" }), "text/plain": new Blob([teks], { type: "text/plain" }) })]); }
   catch { await navigator.clipboard.writeText(teks); }
 }
@@ -103,7 +110,7 @@ export function kartuAnalisis(id, el, param = {}) {
   async function gambar() {
     const n = ++urut;
     try {
-      const a = await satu(id);
+      const a = await analisisPenuh(id);
       if (!a) { el.innerHTML = `<div class="jm-kosong" role="status"><p>${esc(t("ra.tak_ada"))}</p></div>`; return; }
       const h = await hitungAnalisis(a, nilai);
       const kosong = !h.baris.length;

@@ -1,15 +1,28 @@
 # Ruang analisis: cara menambah analisis
 
-Satu analisis = satu entri katalog + satu fungsi hitung murni. Mesin, halaman, saringan, paginasi, unduhan, dan papan ikut sendiri.
+Satu analisis = satu entri katalog + satu fungsi hitung murni. Mesin, halaman, saringan, paginasi, unduhan, dan papan ikut sendiri (sesudah indeks dibangun).
+
+Halaman hanya memuat daftar ringan `public/data/analisis_indeks_<bahasa>.json`; katalog penuh sebuah paket dimuat saat kartunya digambar. Tiap entri katalog berubah: `node scripts/pipa/indeks_analisis.mjs`.
+
+## Membuat kartu info (paket per tema)
+Tema: `TEMA` di `public/analisis/alat.js` (15). Untuk satu tema, sentuh hanya berkasmu:
+1. `public/data/ruang_analisis_info_<tema>.json`: `{"baris":[entri, ...]}`. Tiap entri wajib `"modul": "paket_info_<tema>"`; `id` unik di semua katalog (beri awalan temamu, mis. `in-simpan-...`).
+2. `public/analisis/paket_info_<tema>.js`: `export const hitung = { "<id>": (data, param) => hasil }`; `data["informasi/<nama>.json"]`.
+3. `public/data/informasi/<nama>.json` (paling besar 60 KB): `{"meta":{"sumber","url" (https),"lisensi","diakses" (YYYY-MM-DD),"periode","catatan"}, ...data}`. Di entri: `"sumber":["informasi/<nama>.json"]`.
+4. `rujukan:[{nama, url (https), lisensi?, tanggal (YYYY-MM-DD, tanggal akses)}]`, wajib bila memakai `informasi/`. Tampil di kaki kartu, ikut salin laporan dan unduhan.
+5. `inti` tanpa angka diketik (tahun boleh, begitu juga CO2 atau B40). Penyebut seperti "per 100 ribu" masuk `satuan`.
+6. Uji: `node --test tests/ruang-analisis-info.test.mjs`.
+
+Jangan menyentuh berkas bersama. Sesudah semua pembuat kartu selesai, penggabung menjalankan sekali `node scripts/pipa/indeks_analisis.mjs && node scripts/pipa/indeks_cari.mjs` (sebelum itu `tests/analisis-halaman.test.mjs` memang gagal "indeks basi").
 
 ## Berkas
-- `public/data/ruang_analisis.json`: katalog (`baris[]`).
+- `public/data/ruang_analisis*.json`: katalog per paket (`baris[]`).
 - `public/analisis/<grup>.js`: `export const hitung = { id: (data, param) => hasil }`; pembantu di `alat.js`.
 - `public/inti/analisis_kartu.js`: `kartuAnalisis(id, el, param)`, bisa ditanam di halaman mana pun (`{ provinsi: "32", ringkas: true }`).
 - `public/inti/analisis_grafik.js`: bentuk grafik. Halaman: `public/ruang-analisis.{html,js,css}`.
 
 ## Entri katalog
-`{ id, grup, bentuk, sumber:[berkas di public/data], judul{id,en,zh}, tanya{id,en,zh}, inti{id,en,zh}, satuan{id,en,zh}, desimal, bukti, metode{id,en}, tautan:[jalur di peta_situs.js], satuanNilai?, pilihan? }`
+`{ id, grup, bentuk, sumber:[berkas di public/data], judul{id,en,zh}, tanya{id,en,zh}, inti{id,en,zh}, satuan{id,en,zh}, desimal, bukti, metode{id,en}, tautan:[jalur di peta_situs.js], satuanNilai?, pilihan?, modul?, tema?, rujukan? }`
 - `grup`: teknologi, wilayah, proyek, kebijakan, pelaku, data, kabar, meti.
 - `tanya`: satu pertanyaan. `inti`: keterangan angka besar (jangan mengulang satuannya). `satuanNilai`: satuan grafik bila beda dari angka besar.
 - `bukti`: `resmi`, `turunan`, atau `hipotesis`. Skor, proyeksi, dan pencocokan yang belum diuji balik wajib `hipotesis`.
