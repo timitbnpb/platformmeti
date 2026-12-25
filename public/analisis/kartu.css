@@ -29,6 +29,7 @@
 .an-prov{fill:color-mix(in srgb,var(--data1) calc(var(--an-isi) + 25%),var(--card));stroke:var(--card);stroke-width:.6}
 .an-prov.an-h0{fill:var(--line)}
 .an-skala{display:flex;align-items:center;gap:8px;margin:6px 0 0;font-size:var(--t-kecil);color:var(--ink2)}
+.an-skala .an-sel{fill:color-mix(in srgb,var(--data1) var(--an-isi),var(--card));stroke:var(--line)}
 .an-atas{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:4px 16px;margin:10px 0 0;padding-left:20px;font-size:var(--t-kecil)}
 .an-atas li span{margin-right:8px}.an-atas b{white-space:nowrap;font-variant-numeric:tabular-nums}
 .an-no{display:inline-block;min-width:22px;color:var(--ink2);font-variant-numeric:tabular-nums}
