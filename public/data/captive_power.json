@@ -2812,8 +2812,8 @@
   {
    "id": "pj_0310",
    "proyek_id": "pj_0310",
-   "nama": "BESS Weda",
-   "teknologi": "penyimpanan",
+   "nama": "PLTS+BESS Weda",
+   "teknologi": "surya",
    "mw": 5,
    "status": "rencana",
    "zona": "iwip",

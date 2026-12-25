@@ -48,18 +48,18 @@
   {
    "kode": "proyek",
    "ikon": "proyek",
-   "nilai": 57,
+   "nilai": 58,
    "satuan": "proyek",
    "tahun": 2026,
    "tingkat": "campuran",
    "tambahan": {
-    "terlambat": 34,
-    "dasar": 260,
-    "total": 576,
+    "terlambat": 35,
+    "dasar": 261,
+    "total": 573,
     "beroperasi": 154
    },
    "sumber": {
-    "judul": "Proyek terlacak (576); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
+    "judul": "Proyek terlacak (573); terlambat = status rencana, konstruksi, atau ditunda dengan COD target paling awal sebelum 2026",
     "penerbit": "Direktori METI",
     "url": "/proyek",
     "tingkat_bukti": "campuran"
@@ -85,13 +85,13 @@
   {
    "kode": "kerja",
    "ikon": "koper",
-   "nilai": 11810,
+   "nilai": 10986,
    "satuan": "orang",
    "tahun": 2026,
    "tingkat": "est",
    "est": true,
    "sumber": {
-    "judul": "Kebutuhan tenaga kerja konstruksi dan O&M dari 212 proyek RUPTL (8681 MW) dikali faktor Rutovitz, tahun 2026; estimasi, bukan data lowongan",
+    "judul": "Kebutuhan tenaga kerja konstruksi dan O&M dari 230 proyek RUPTL (8924 MW) dikali faktor Rutovitz, tahun 2026; estimasi, bukan data lowongan",
     "penerbit": "Direktori METI",
     "url": "/kerja",
     "tingkat_bukti": "riset"
@@ -189,8 +189,8 @@
    "kode": "lambat",
    "ikon": "peringatan",
    "angka": {
-    "lambat": 34,
-    "dari": 260,
+    "lambat": 35,
+    "dari": 261,
     "persen": 13,
     "tahun": 2026
    }
