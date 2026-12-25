@@ -4,6 +4,8 @@
 .jp-keluarga>p{max-width:75ch;margin:0 0 14px;color:var(--ink2)}
 .jp-keluarga details{margin-top:14px}
 .jp-keluarga summary{min-height:var(--target);font-weight:600;cursor:pointer}
+.jp-keluarga td,.jp-keluarga tbody th{vertical-align:top;text-align:left;min-width:11rem}
+.jp-keluarga td ul{margin:0;padding-left:18px}
 .jp-loncat{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
 .jp-dua{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .jp-dua h3{margin:0 0 6px;color:var(--head);font-size:var(--t-h3)}

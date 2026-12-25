@@ -1,0 +1,6224 @@
+{
+ "diperiksa": "2026-12-25",
+ "cara_baca": {
+  "id": "Golongan pasokan adalah analisis penyusun. Angka biaya adalah belanja modal kecuali disebut lain dan belum disesuaikan inflasi; tahun angka katalog ESDM adalah 2023 (terbit 2024).",
+  "en": "Supply class is the compiler analysis. Costs are capital costs unless stated and not inflation adjusted; ministry catalogue figures are for 2023 (published 2024)."
+ },
+ "golongan": {
+  "terus_menerus": {
+   "nama": {
+    "id": "Terus-menerus",
+    "en": "Continuous"
+   },
+   "arti": {
+    "id": "Sumbernya tersedia sepanjang hari dan tahun.",
+    "en": "The resource is available all day and year."
+   }
+  },
+  "musiman": {
+   "nama": {
+    "id": "Musiman",
+    "en": "Seasonal"
+   },
+   "arti": {
+    "id": "Mengikuti debit atau panen.",
+    "en": "Follows river flow or harvest."
+   }
+  },
+  "naik_turun": {
+   "nama": {
+    "id": "Naik turun",
+    "en": "Variable"
+   },
+   "arti": {
+    "id": "Mengikuti cuaca dalam hitungan menit sampai jam.",
+    "en": "Follows weather within minutes to hours."
+   }
+  },
+  "teramalkan": {
+   "nama": {
+    "id": "Teramalkan",
+    "en": "Predictable"
+   },
+   "arti": {
+    "id": "Berubah, tetapi jadwalnya bisa dihitung jauh hari.",
+    "en": "Varies on a schedule computable far ahead."
+   }
+  },
+  "penyeimbang": {
+   "nama": {
+    "id": "Penyeimbang",
+    "en": "Balancing"
+   },
+   "arti": {
+    "id": "Bisa diatur untuk menutup kekurangan atau menyerap kelebihan.",
+    "en": "Can be steered to fill gaps or absorb surplus."
+   }
+  }
+ },
+ "sumber": {
+  "s-irena-2024": {
+   "judul": "IRENA, Renewable Power Generation Costs in 2024 (Juli 2025): Tabel 2.1, 3.1, 6.2, 6.3, Gambar 1.17, 3.4, 3.5, teks bab 1, 3, 6, 7, 8",
+   "penerbit": "IRENA",
+   "tahun": "2025",
+   "url": "https://www.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Jul/IRENA_TEC_RPGC_in_2024_2025.pdf",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "PDF 51 MB tidak diunduh; angka dicocokkan ke salinan repo"
+  },
+  "s-cirata": {
+   "judul": "CNBC Indonesia: dana PLTS terapung Cirata Rp2 triliun aman (USD 145 juta, pendanaan tuntas 2 Agu 2021; 145 MWac)",
+   "penerbit": "CNBC Indonesia",
+   "tahun": "2021",
+   "url": "https://www.cnbcindonesia.com/news/20210803194915-4-265875/dana-plts-terapung-cirata-rp2-t-aman-ini-pesan-pemerintah",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "s-selayar": {
+   "judul": "Industry.co.id: PLN gelontorkan Rp39 miliar bangun PLTS Hybrid 1,3 MWp di Selayar",
+   "penerbit": "Industry.co.id",
+   "tahun": "2021",
+   "url": "https://www.industry.co.id/read/85668/pln-gelontorkan-rp39-miliar-bangun-plts-hybrid-berkapasitas-13-mwp-di-selayar-sulsel",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "s-sulteng": {
+   "judul": "Okezone: Investasi Rp3,3 triliun PLTS berbasis baterai dikembangkan di 10 lokasi terisolasi (60 MWp; 22 Sep 2026)",
+   "penerbit": "Okezone",
+   "tahun": "2026",
+   "url": "https://economy.okezone.com/read/2026/09/22/320/3243554/investasi-rp3-3-triliun-plts-berbasis-baterai-dikembangkan-di-10-lokasi-terisolasi",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "gnfi-pltbg": {
+   "judul": "PLTBg Sei Mangkei olah limbah POME jadi energi hijau (Pertamina NRE dan PTPN III)",
+   "penerbit": "Good News from Indonesia",
+   "tahun": 2025,
+   "url": "https://www.goodnewsfromindonesia.id/2025/12/30/pltbg-sei-mangkei-24-mw-olah-limbah-pome-jadi-energi-hijau",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "ashurst": {
+   "judul": "Accelerating waste-to-energy in Indonesia: Presidential Regulation 109/2025 (USD 0,20 per kWh tetap 30 tahun, minimum 1.000 ton per hari, cabut Perpres 35/2018)",
+   "penerbit": "Ashurst Perkins Coie",
+   "tahun": 2025,
+   "url": "https://www.ashurstperkinscoie.com/en/insights/accelerating-waste-to-energy-in-indonesia-presidential-regulation-109-2025/",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "wekdm": {
+   "judul": "PLTSa jalan di tempat 7 tahun, KESDM ungkap biang masalah dan solusinya (Rakornas PSEL 30 Sep 2025: 15 proyek di 12 kota, 2 COD; Benowo 9 MW dan Putri Cempo 5 MW)",
+   "penerbit": "Warta Ekonomi",
+   "tahun": 2025,
+   "url": "https://wartaekonomi.co.id/read584694/pltsa-jalan-ditempat-7-tahun-kesdm-ungkap-biang-masalah-dan-solusinya",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "esdm-lfg": {
+   "judul": "Jurnal Swara Patra (PPSDM Migas, ESDM): gas metana TPA Bantargebang sekitar 3 MW dari rencana sekitar 26 MW; tiga mesin gas masing-masing 1 MW; PLN membeli Rp850 per kWh",
+   "penerbit": "PPSDM Migas, Kementerian ESDM",
+   "tahun": 2023,
+   "url": "https://ejurnal.ppsdmmigas.esdm.go.id/sp/index.php/swarapatra/article/download/123/109/120",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "sertifikat situs kedaluwarsa; angka dari salinan repo, belum dibuka ulang"
+  },
+  "idx-rorotan": {
+   "judul": "Siap beroperasi, RDF Plant Rorotan mampu kelola 2.500 ton sampah Jakarta",
+   "penerbit": "IDX Channel",
+   "tahun": 2025,
+   "url": "https://www.idxchannel.com/news/siap-beroperasi-rdf-plant-rorotan-mampu-kelola-2500-ton-sampah-jakarta/all",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "mongabay-rdf-cilacap": {
+   "judul": "Pertama di Indonesia, sampah RDF jadi pengganti batu bara (RDF Plant Jeruklegi, Cilacap; 120 ton per hari)",
+   "penerbit": "Mongabay Indonesia",
+   "tahun": 2020,
+   "url": "https://mongabay.co.id/2020/07/27/pertama-di-indonesia-sampah-rdf-jadi-pengganti-batu-bara/",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "mc": {
+   "judul": "Green hydrogen plant pertama di Indonesia resmi beroperasi (Muara Karang, 9 Okt 2023; 51 ton per tahun; PLTS ditambah REC dari PLTP Kamojang)",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2023,
+   "url": "https://esdm.go.id/en/media-center/news-archives/green-hydrogen-plant-pertama-di-indonesia-resmi-beroperasi",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "ibp-kamojang": {
+   "judul": "Kamojang plant, first green-hydrogen-based geothermal energy in ASEAN (sekitar 4,3 ton per tahun)",
+   "penerbit": "Indonesia Business Post",
+   "tahun": 2024,
+   "url": "https://indonesiabusinesspost.com/risks-opportunities/kamojang-plant-1st-green-hydrogen-based-geothermal-energy-in-asean",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "dpr": {
+   "judul": "DPR RI Pusat Analisis, Info Singkat: Membangun ekosistem hidrogen hijau di Indonesia (Okt 2025; RHAN 2025, LCOH USD 4,3 sampai 8,3 per kg, permintaan 4 Mtpa pada 2024)",
+   "penerbit": "DPR RI",
+   "tahun": 2025,
+   "url": "https://berkas.dpr.go.id/pusaka/files/info_singkat/Info%20Singkat-XVII-19-I-P3DI-Oktober-2025-245.pdf",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "ditolak 403; angka dari salinan repo, belum dibuka ulang"
+  },
+  "esdm175": {
+   "judul": "Konsumsi hidrogen di RI capai 1,75 juta ton per tahun, pupuk pengguna tertinggi (Wakil Menteri ESDM, GHES, 10 Februari 2026)",
+   "penerbit": "IDXChannel",
+   "tahun": 2026,
+   "url": "https://www.idxchannel.com/economics/konsumsi-hidrogen-di-ri-capai-175-juta-ton-per-tahun-industri-pupuk-pengguna-tertinggi",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "hb46": {
+   "judul": "POWER climatology API, rata-rata 2001 sampai 2025",
+   "penerbit": "NASA",
+   "tahun": 2026,
+   "url": "https://power.larc.nasa.gov/api/temporal/climatology/point",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "alamat API tanpa parameter menjawab 422; korelasi dihitung ulang dari deret bulanan di repo"
+  },
+  "tp-otec19": {
+   "judul": "Gandeng Jepang, PLT OTEC 5 MW Segera Dikembangkan di Bali Utara",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2019,
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/gandeng-jepang-plt-otec-5-mw-segera-dikembangkan-di-bali-utara",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "ep-oes15": {
+   "judul": "International Levelised Cost of Energy for Ocean Energy Technologies",
+   "penerbit": "IEA Ocean Energy Systems",
+   "tahun": 2015,
+   "url": "https://tethys-engineering.pnnl.gov/sites/default/files/publications/oes.pdf",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "ep-iesr23": {
+   "judul": "Making Energy Transition Succeed: A 2023's Update on the Levelized Cost of Electricity and Storage in Indonesia",
+   "penerbit": "IESR",
+   "tahun": 2023,
+   "url": "https://iesr.or.id/wp-content/uploads/2023/03/IESR-2023-Making-Energy-Transition-Succeed-A-2023s-Update-on-The-Levelized-Cost-of-Electricity-and-Storage-LCOE-LCOS-1.pdf",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "bca-cisokan": {
+   "judul": "PLN Enjiniring kawal pumped storage 1.040 MW pertama di Indonesia (empat unit 260 MW; Mei 2026)",
+   "penerbit": "BCA Sekuritas",
+   "tahun": 2026,
+   "url": "https://bcasekuritas.co.id/latest-news/news/pln-enjiniring-kawal-pumped-storage-1040-mw-pertama-di-indonesia",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "tdc": {
+   "judul": "Technology Data for the Indonesian Power Sector 2024 (ESDM, Danish Energy Agency, Ea)",
+   "penerbit": "Kementerian ESDM, Danish Energy Agency, Ea",
+   "tahun": 2024,
+   "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "lembar data dirender dari PDF tersimpan dan dibaca ulang pemeriksa"
+  },
+  "ifchy": {
+   "judul": "IFC, Hydroelectric Power: A Guide for Developers and Investors (2015)",
+   "penerbit": "IFC",
+   "tahun": 2015,
+   "url": "https://documents1.worldbank.org/curated/en/917841468188335073/pdf/99392-WP-Box393199B-PUBLIC-Hydropower-Report.pdf",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "teks tersimpan dibaca"
+  },
+  "iea-geo": {
+   "judul": "The Future of Geothermal Energy, ringkasan eksekutif",
+   "penerbit": "IEA",
+   "tahun": 2024,
+   "url": "https://www.iea.org/reports/the-future-of-geothermal-energy/executive-summary",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "saf-hp": {
+   "judul": "Indonesia's Pertamina delivers first used cooking oil aviation fuel",
+   "penerbit": "Hydrocarbon Processing",
+   "tahun": 2025,
+   "url": "https://hydrocarbonprocessing.com/news/2025/08/indonesias-pertamina-delivers-first-used-cooking-oil-aviation-fuel/",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "cofiring-rep": {
+   "judul": "PLN akui realisasi pemanfaatan biomassa masih di bawah target",
+   "penerbit": "Republika",
+   "tahun": 2026,
+   "url": "https://ekonomi.republika.co.id/berita/t8wbqq416/pln-akui-realisasi-pemanfaatan-biomassa-masih-di-bawah-target",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "pagerungan": {
+   "judul": "Analisis Kinerja Sistem Hybrid PLTS dan PLTB Horizontal Off-Grid di Pulau Pagerungan Kecil",
+   "penerbit": "Prosiding Semnas Teknik Mesin, Politeknik Negeri Jakarta",
+   "tahun": 2026,
+   "url": "https://repository.pnj.ac.id/43417/3/Jurnal%20Seminar%20Nasional%20Analisis%20Kinerja%20Sistem%20Hybrid%20PLTS%20dan%20PLTB%20Horizontal%20Off%20-%20Grid%20di%20Daerah%20Pulau%20Pagerungan%20Kecil.pdf",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "ugm-agv": {
+   "judul": "UGM, agrivoltaik di Sleman",
+   "penerbit": "Universitas Gadjah Mada",
+   "tahun": 2026,
+   "url": "https://ugm.ac.id/en/news/agrovoltaic-innovation-by-ugm-researchers-supports-smart-farming-development/",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "biocng": {
+   "judul": "Pabrik BioCNG komersial pertama di Indonesia diresmikan",
+   "penerbit": "Kementerian ESDM",
+   "tahun": 2024,
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pabrik-biocng-komersial-pertama-di-indonesia-diresmikan",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "biner": {
+   "judul": "Pertamina completes testing of Lahendong ORC geothermal pilot plant",
+   "penerbit": "ThinkGeoEnergy",
+   "tahun": 2022,
+   "url": "https://www.thinkgeoenergy.com/pertamina-completes-testing-of-lahendong-orc-geothermal-pilot-plant/?amp=1",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "s-atap-hitung": {
+   "judul": "Asumsi kalkulator PLTS atap METI: Rp13-18 juta/kWp rumah 3-10 kWp; Rp9-13 juta/kWp di atas 100 kWp",
+   "penerbit": "METI",
+   "tahun": "2026",
+   "url": "https://direktori.metiires.or.id/hitung#plts-rumah",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "disalin dari berkas repo, halaman sumber tidak dibuka ulang"
+  },
+  "jc-bnef": {
+   "judul": "Alkaline or PEM electrolyzers: which should you choose? (merujuk BNEF: rata-rata sistem alkalin 54,6 dan PEM 55,1 kWh per kg pada 2025)",
+   "penerbit": "John Cockerill (pemasok)",
+   "tahun": 2026,
+   "url": "https://johncockerill.com/en/press-and-news/news/updated-alkaline-or-pem-electrolyzers-which-should-you-choose/",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "sarulla-pm": {
+   "judul": "Sarulla geothermal power plant expands to 330 MW with third and final unit",
+   "penerbit": "POWER Magazine (siaran pers)",
+   "tahun": 2018,
+   "url": "https://www.powermag.com/press-releases/sarulla-geothermal-power-plant-expands-to-330-mw-with-third-and-final-unit-commencing-commercial-operation",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "kontan-b50": {
+   "judul": "Bahlil resmi terbitkan Kepmen soal B50 yang berlaku 1 Juli, begini poin pentingnya",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "url": "https://industri.kontan.co.id/news/bahlil-resmi-terbitkan-kepmen-soal-b50-yang-berlaku-1-juli-begini-poin-pentingnya",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "kontan-e10": {
+   "judul": "Kementerian ESDM siapkan roadmap mandatori bioetanol E10 pada 2027",
+   "penerbit": "Kontan",
+   "tahun": 2026,
+   "url": "https://industri.kontan.co.id/news/kementerian-esdm-siapkan-roadmap-mandatori-bioetanol-e10-pada-2027",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "it-e10-2028": {
+   "judul": "Bahlil pastikan mandatori E10 paling lambat jalan 2028",
+   "penerbit": "Investortrust",
+   "tahun": 2026,
+   "url": "https://investortrust.id/business/90846/bahlil-pastikan-mandatori-e10-paling-lambat-jalan-2028",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "listrik-nps-cofiring": {
+   "judul": "PLN NPS pamer strategi dan inovasi co-firing di IBEA 2025",
+   "penerbit": "listrikindonesia.com",
+   "tahun": 2025,
+   "url": "https://listrikindonesia.com/detail/17142/pln-nps-pamer-strategi-dan-inovasi-co-firing-di-ibea-2025",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "disalin dari berkas repo, halaman sumber tidak dibuka ulang"
+  },
+  "metro-rorotan": {
+   "judul": "Timbulkan bau, kapasitas sampah uji coba RDF Rorotan bakal dikurangi",
+   "penerbit": "Metro TV News",
+   "tahun": 2025,
+   "url": "https://www.metrotvnews.com/read/NnjCeG2y-timbulkan-bau-kapasitas-sampah-uji-coba-rdf-rorotan-bakal-dikurangi",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "dibuka"
+  },
+  "argus-pupuk-2045": {
+   "judul": "Pupuk Indonesia eyes green ammonia output by 2045-60",
+   "penerbit": "Argus Media",
+   "tahun": 2024,
+   "url": "https://www.argusmedia.com/en/news-and-insights/latest-market-news/2435062-pupuk-indonesia-eyes-green-ammonia-output-by-2045-60",
+   "diperiksa": "2026-12-25",
+   "cara_periksa": "disalin dari berkas repo, halaman sumber tidak dibuka ulang"
+  }
+ },
+ "keluarga": [
+  {
+   "id": "surya",
+   "nama": {
+    "id": "Surya",
+    "en": "Solar"
+   },
+   "topik": "/topik/surya",
+   "jenis": [
+    {
+     "id": "plts-on-grid",
+     "dimensi": "sambungan",
+     "nama": {
+      "id": "PLTS tersambung jaringan (on grid)",
+      "en": "Grid-tied solar"
+     },
+     "arti": {
+      "id": "PLTS yang menyalurkan listrik ke jaringan atau ke instalasi yang juga dipasok jaringan.",
+      "en": "Solar that feeds a grid, or a site that the grid also supplies."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Modul menghasilkan arus searah, inverter menyamakannya dengan tegangan dan frekuensi jaringan.",
+      "en": "Modules make direct current and the inverter matches it to grid voltage and frequency."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Inverter",
+       "en": "Inverter"
+      },
+      {
+       "id": "Meter",
+       "en": "Meter"
+      },
+      {
+       "id": "Trafo untuk skala besar",
+       "en": "Transformer at large scale"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tanpa baterai, biaya paling rendah.",
+       "en": "No battery, lowest cost."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Mati saat jaringan padam bila tanpa baterai dan pengaman pulau.",
+       "en": "Shuts down in a grid outage unless it has a battery and islanding gear."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pabrik, gedung, dan rumah yang memakai listrik pada siang hari.",
+      "en": "Factories, buildings and homes that use power in daytime."
+     },
+     "faktor_kapasitas": {
+      "nilai": 20.4,
+      "rendah": 17.4,
+      "tinggi": 23.5,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "PLTS darat skala utilitas di Indonesia, per MW arus bolak-balik (modul 1,2 kali daya inverter)",
+       "en": "Utility-scale ground PV in Indonesia, per MW of alternating current (modules 1.2 times inverter power)"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 800,
+       "rendah": 690,
+       "tinggi": 1250,
+       "satuan": "USD/kWp",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "skala utilitas, darat",
+        "en": "utility scale, ground"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTS Likupang",
+       "proyek_id": "pj_0387"
+      },
+      {
+       "nama": "PLTS IKN",
+       "proyek_id": "pj_0351"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "inverter-string",
+      "inverter-sentral"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "plts-off-grid",
+     "dimensi": "sambungan",
+     "nama": {
+      "id": "PLTS berdiri sendiri (off grid)",
+      "en": "Off-grid solar"
+     },
+     "arti": {
+      "id": "PLTS dengan baterai yang memasok beban tanpa jaringan PLN.",
+      "en": "Solar with a battery serving loads with no utility grid."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Siang hari panel memasok beban dan mengisi baterai, malam hari baterai memasok.",
+      "en": "By day panels serve loads and charge the battery, by night the battery supplies."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Pengatur pengisian",
+       "en": "Charge controller"
+      },
+      {
+       "id": "Baterai",
+       "en": "Battery"
+      },
+      {
+       "id": "Inverter",
+       "en": "Inverter"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tidak perlu jaringan atau bahan bakar.",
+       "en": "Needs no grid or fuel."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Baterai harus diganti berkala; daya terbatas pada ukuran panel dan baterai.",
+       "en": "Batteries need periodic replacement; power is limited by array and battery size."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Desa, menara, dan pulau kecil tanpa jaringan.",
+      "en": "Villages, towers and small islands without a grid."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Keluaran nyata dibatasi beban dan baterai; tidak ada angka terukur.",
+       "en": "Real output is capped by load and battery; no measured figure."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "Pulau Pagerungan Kecil (surya 8,25 kWp dan angin 1 kW)",
+       "proyek_id": null,
+       "ket": {
+        "id": "Data ukur hanya dua hari, Maret 2026.",
+        "en": "Only two days of measurements, March 2026."
+       },
+       "sumber": [
+        "pagerungan"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "inverter-string",
+      "inverter-sentral",
+      "rak-baterai-lfp"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "plts-hybrid",
+     "dimensi": "sambungan",
+     "nama": {
+      "id": "PLTS hybrid",
+      "en": "Hybrid solar"
+     },
+     "arti": {
+      "id": "PLTS dengan baterai yang juga tersambung ke jaringan atau genset.",
+      "en": "Solar with a battery that is also connected to a grid or generator."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Inverter hybrid memilih sumber: panel dulu, lalu baterai, lalu jaringan atau genset.",
+      "en": "A hybrid inverter picks the source: panels first, then battery, then grid or generator."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Inverter hybrid",
+       "en": "Hybrid inverter"
+      },
+      {
+       "id": "Baterai",
+       "en": "Battery"
+      },
+      {
+       "id": "Sambungan jaringan atau genset",
+       "en": "Grid or generator link"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tetap menyala saat padam.",
+       "en": "Keeps running in an outage."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Lebih mahal daripada on grid karena baterai.",
+       "en": "Costs more than grid-tied because of the battery."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Klinik, pusat data kecil, dan usaha di daerah yang sering padam.",
+      "en": "Clinics, small data rooms and businesses in outage-prone areas."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "PLTS dan baterai Suana, Nusa Penida",
+       "proyek_id": null
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-2-2024"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "inverter-string",
+      "inverter-sentral",
+      "rak-baterai-lfp",
+      "genset"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "plts-atap",
+     "dimensi": "pemasangan",
+     "nama": {
+      "id": "PLTS atap",
+      "en": "Rooftop solar"
+     },
+     "arti": {
+      "id": "PLTS yang dipasang di atap rumah atau gedung.",
+      "en": "Solar mounted on the roof of a home or building."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Sama dengan PLTS tersambung jaringan; listriknya dipakai sendiri di tempat.",
+      "en": "Same as grid-tied solar, with the power used on site."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Rangka atap",
+       "en": "Roof mounting"
+      },
+      {
+       "id": "Inverter",
+       "en": "Inverter"
+      },
+      {
+       "id": "Meter pintar",
+       "en": "Smart meter"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tidak memakai lahan baru.",
+       "en": "Uses no new land."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Ada kuota per wilayah dan kelebihan listrik ke jaringan tidak memotong tagihan (Permen ESDM 2/2024).",
+       "en": "Regional quotas apply and exports do not reduce the bill (MEMR Reg. 2/2024)."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pelanggan dengan pemakaian siang hari yang besar.",
+      "en": "Customers with high daytime use."
+     },
+     "faktor_kapasitas": {
+      "nilai": 20.4,
+      "rendah": 18.4,
+      "tinggi": 22.5,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "PLTS atap rumah 5 kW dan industri 100 kW di Indonesia, per kW arus bolak-balik",
+       "en": "5 kW home and 100 kW industrial rooftop PV in Indonesia, per kW of alternating current"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 814,
+       "rendah": 705,
+       "tinggi": 977,
+       "satuan": "USD/kWp",
+       "tahun": 2026,
+       "sumber": [
+        "s-atap-hitung"
+       ],
+       "bukti": "hipotesis",
+       "ukuran": {
+        "id": "rumah 3 sampai 10 kWp, asumsi kalkulator platform",
+        "en": "home 3 to 10 kWp, platform calculator assumption"
+       },
+       "catatan": {
+        "id": "EST: Rp15 juta per kWp (rentang 13 sampai 18) dibagi kurs Rp18.429 per USD (24 Desember 2026).",
+        "en": "EST: IDR 15 million per kWp (range 13 to 18) divided by IDR 18,429 per USD (24 December 2026)."
+       }
+      },
+      {
+       "nilai": 597,
+       "rendah": 488,
+       "tinggi": 705,
+       "satuan": "USD/kWp",
+       "tahun": 2026,
+       "sumber": [
+        "s-atap-hitung"
+       ],
+       "bukti": "hipotesis",
+       "ukuran": {
+        "id": "komersial di atas 100 kWp sampai 1 MWp, asumsi kalkulator platform",
+        "en": "commercial above 100 kWp to 1 MWp, platform calculator assumption"
+       },
+       "catatan": {
+        "id": "EST: Rp11 juta per kWp (rentang 9 sampai 13) dibagi kurs Rp18.429 per USD (24 Desember 2026).",
+        "en": "EST: IDR 11 million per kWp (range 9 to 13) divided by IDR 18,429 per USD (24 December 2026)."
+       }
+      },
+      {
+       "nilai": 1000,
+       "rendah": 960,
+       "tinggi": 1600,
+       "satuan": "USD/kWp",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "rumah 5 kW, katalog ESDM",
+        "en": "5 kW home, ministry catalogue"
+       }
+      },
+      {
+       "nilai": 900,
+       "rendah": 860,
+       "tinggi": 1440,
+       "satuan": "USD/kWp",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "industri 100 kW, katalog ESDM",
+        "en": "100 kW industrial, ministry catalogue"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Data proyek platform tidak memuat pemasangan atap satu per satu.",
+      "en": "The project data does not list individual rooftop systems."
+     },
+     "aturan": [
+      "permen-esdm-2-2024"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "inverter-string",
+      "inverter-sentral"
+     ],
+     "istilah": [
+      "plts-atap"
+     ]
+    },
+    {
+     "id": "plts-darat",
+     "dimensi": "pemasangan",
+     "nama": {
+      "id": "PLTS darat",
+      "en": "Ground-mounted solar"
+     },
+     "arti": {
+      "id": "PLTS berderet di atas tanah, biasanya berskala besar.",
+      "en": "Rows of panels on the ground, usually large scale."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Deretan modul menghadap matahari, listriknya dikumpulkan inverter dan dinaikkan tegangannya.",
+      "en": "Module rows face the sun; inverters collect the power and transformers raise the voltage."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Tiang dan rangka",
+       "en": "Piles and frames"
+      },
+      {
+       "id": "Inverter",
+       "en": "Inverter"
+      },
+      {
+       "id": "Gardu",
+       "en": "Substation"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Di katalog ESDM, biaya per kWp paling rendah di antara PLTS.",
+       "en": "Lowest cost per kWp among solar types in the ministry catalogue."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Perlu lahan luas.",
+       "en": "Needs a lot of land."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pengembang dan PLN di lahan yang tidak produktif.",
+      "en": "Developers and the utility on unproductive land."
+     },
+     "faktor_kapasitas": {
+      "nilai": 20.4,
+      "rendah": 17.4,
+      "tinggi": 23.5,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "PLTS darat skala utilitas di Indonesia, per MW arus bolak-balik (modul 1,2 kali daya inverter)",
+       "en": "Utility-scale ground PV in Indonesia, per MW of alternating current (modules 1.2 times inverter power)"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 800,
+       "rendah": 690,
+       "tinggi": 1250,
+       "satuan": "USD/kWp",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "Indonesia, katalog ESDM",
+        "en": "Indonesia, ministry catalogue"
+       }
+      },
+      {
+       "nilai": 691,
+       "rendah": 489,
+       "tinggi": 1610,
+       "satuan": "USD/kW",
+       "tahun": 2024,
+       "sumber": [
+        "s-irena-2024"
+       ],
+       "bukti": "resmi",
+       "ukuran": {
+        "id": "rata-rata dunia 2024",
+        "en": "world average 2024"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTS Likupang",
+       "proyek_id": "pj_0387"
+      },
+      {
+       "nama": "PLTS Lahan Bank Tanah Purwakarta",
+       "proyek_id": "pj_0338"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "inverter-string",
+      "inverter-sentral",
+      "trafo-daya"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "plts-terapung",
+     "dimensi": "pemasangan",
+     "nama": {
+      "id": "PLTS terapung",
+      "en": "Floating solar"
+     },
+     "arti": {
+      "id": "PLTS di atas pelampung di waduk atau danau.",
+      "en": "Solar on floats on a reservoir or lake."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Modul dipasang di pelampung yang ditambatkan; kabel membawa listrik ke darat.",
+      "en": "Modules sit on moored floats and cables carry the power ashore."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Pelampung",
+       "en": "Floats"
+      },
+      {
+       "id": "Tambatan",
+       "en": "Mooring"
+      },
+      {
+       "id": "Kabel dan inverter",
+       "en": "Cables and inverter"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tidak memakai lahan darat; bisa berbagi gardu dengan PLTA.",
+       "en": "Uses no land and can share a substation with a dam."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Luas permukaan waduk yang boleh dipakai dibatasi; biaya tambatan naik di air dalam.",
+       "en": "Usable reservoir area is restricted; mooring costs rise in deep water."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Waduk PLTA dan bendungan dekat pusat beban.",
+      "en": "Hydro and dam reservoirs near demand."
+     },
+     "faktor_kapasitas": {
+      "nilai": 21.0,
+      "rendah": 14.0,
+      "tinggi": 22.0,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "PLTS terapung skala utilitas di Indonesia, per MW arus bolak-balik, termasuk gangguan",
+       "en": "Utility-scale floating PV in Indonesia, per MW of alternating current, including outages"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 1000,
+       "rendah": 950,
+       "tinggi": 1600,
+       "satuan": "USD/kWp",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "Indonesia, katalog ESDM",
+        "en": "Indonesia, ministry catalogue"
+       }
+      },
+      {
+       "nilai": 755,
+       "rendah": null,
+       "tinggi": null,
+       "satuan": "USD/kWp",
+       "tahun": 2021,
+       "sumber": [
+        "s-cirata"
+       ],
+       "bukti": "EST",
+       "ukuran": {
+        "id": "Cirata, EST: USD 145 juta dibagi 192 MWp",
+        "en": "Cirata, EST: USD 145 million divided by 192 MWp"
+       },
+       "catatan": {
+        "id": "EST dari angka rencana: USD 145 juta adalah perkiraan investasi saat pendanaan 2021; 192 MWp dari data proyek pj_0334.",
+        "en": "EST from planned figures: USD 145 million is the investment estimate at financing in 2021; 192 MWp is from project record pj_0334."
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTS Terapung Cirata",
+       "proyek_id": "pj_0334"
+      },
+      {
+       "nama": "PLTS Terapung Saguling (konstruksi)",
+       "proyek_id": "pj_0339"
+      },
+      {
+       "nama": "PLTS Terapung Karangkates (konstruksi)",
+       "proyek_id": "pj_0342"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "inverter-string",
+      "inverter-sentral"
+     ],
+     "istilah": [
+      "plts-terapung"
+     ]
+    },
+    {
+     "id": "plts-agrivoltaik",
+     "dimensi": "pemasangan",
+     "nama": {
+      "id": "Agrivoltaik",
+      "en": "Agrivoltaics"
+     },
+     "arti": {
+      "id": "Panel surya dan tanaman atau ternak berbagi lahan yang sama.",
+      "en": "Solar panels and crops or livestock sharing the same land."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Modul dipasang tinggi atau berjarak agar cahaya masih sampai ke tanaman.",
+      "en": "Modules are raised or spaced so light still reaches the crops."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Tiang tinggi",
+       "en": "Tall supports"
+      },
+      {
+       "id": "Inverter",
+       "en": "Inverter"
+      },
+      {
+       "id": "Tanaman",
+       "en": "Crop"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Satu lahan memberi listrik dan panen.",
+       "en": "One plot gives power and harvest."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Rangka lebih mahal; data hasil tanaman di Indonesia belum ada.",
+       "en": "Structures cost more; Indonesian yield data is not available."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Kebun tanaman tahan teduh.",
+      "en": "Plots of shade-tolerant crops."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "Percontohan agrivoltaik UGM, Sleman",
+       "proyek_id": null,
+       "ket": {
+        "id": "2,6 kWp.",
+        "en": "2.6 kWp."
+       },
+       "sumber": [
+        "ugm-agv"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "inverter-string",
+      "inverter-sentral"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "sel-mono",
+     "dimensi": "sel",
+     "nama": {
+      "id": "Silikon monokristal",
+      "en": "Monocrystalline silicon"
+     },
+     "arti": {
+      "id": "Sel dari satu kristal silikon.",
+      "en": "Cells from a single silicon crystal."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "surya-mono"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan lokasi, pemasangan, dan jenis sel bersama-sama.",
+       "en": "Capacity factor depends on site and mounting, not cell type alone."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "modul-surya"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "sel-poli",
+     "dimensi": "sel",
+     "nama": {
+      "id": "Silikon polikristal",
+      "en": "Polycrystalline silicon"
+     },
+     "arti": {
+      "id": "Sel dari banyak kristal silikon.",
+      "en": "Cells from many silicon crystals."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "surya-poli"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan lokasi, pemasangan, dan jenis sel bersama-sama.",
+       "en": "Capacity factor depends on site and mounting, not cell type alone."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "modul-surya"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "sel-film-tipis",
+     "dimensi": "sel",
+     "nama": {
+      "id": "Film tipis",
+      "en": "Thin film"
+     },
+     "arti": {
+      "id": "Lapisan bahan penyerap cahaya yang sangat tipis di atas kaca atau lembaran.",
+      "en": "A very thin light-absorbing layer on glass or sheet."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "surya-film-tipis"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan lokasi, pemasangan, dan jenis sel bersama-sama.",
+       "en": "Capacity factor depends on site and mounting, not cell type alone."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "modul-surya"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "sel-dua-sisi",
+     "dimensi": "sel",
+     "nama": {
+      "id": "Dua sisi (bifacial)",
+      "en": "Bifacial"
+     },
+     "arti": {
+      "id": "Modul yang menerima cahaya dari depan dan belakang.",
+      "en": "A module taking light on front and back."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "surya-dua-sisi"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan lokasi, pemasangan, dan jenis sel bersama-sama.",
+       "en": "Capacity factor depends on site and mounting, not cell type alone."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "modul-surya"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "sel-tandem",
+     "dimensi": "sel",
+     "nama": {
+      "id": "Tandem perovskit dan silikon",
+      "en": "Perovskite-silicon tandem"
+     },
+     "arti": {
+      "id": "Dua lapis sel yang menyerap warna cahaya berbeda.",
+      "en": "Two stacked cells absorbing different colours."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "surya-tandem"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan lokasi, pemasangan, dan jenis sel bersama-sama.",
+       "en": "Capacity factor depends on site and mounting, not cell type alone."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "modul-surya"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "sel-genteng",
+     "dimensi": "sel",
+     "nama": {
+      "id": "Genteng surya",
+      "en": "Solar tiles"
+     },
+     "arti": {
+      "id": "Genteng atap yang berisi sel surya.",
+      "en": "Roof tiles with solar cells inside."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "genteng-surya"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan lokasi, pemasangan, dan jenis sel bersama-sama.",
+       "en": "Capacity factor depends on site and mounting, not cell type alone."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "modul-surya"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "sel-lentur",
+     "dimensi": "sel",
+     "nama": {
+      "id": "Modul lentur",
+      "en": "Flexible modules"
+     },
+     "arti": {
+      "id": "Modul tipis yang bisa ditekuk.",
+      "en": "Thin modules that can bend."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "surya-lentur"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan lokasi, pemasangan, dan jenis sel bersama-sama.",
+       "en": "Capacity factor depends on site and mounting, not cell type alone."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "modul-surya"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "sel-konsentrator",
+     "dimensi": "sel",
+     "nama": {
+      "id": "Konsentrator (CPV)",
+      "en": "Concentrator PV"
+     },
+     "arti": {
+      "id": "Lensa memusatkan cahaya ke sel kecil.",
+      "en": "Lenses focus light onto small cells."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "surya-konsentrator"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan lokasi, pemasangan, dan jenis sel bersama-sama.",
+       "en": "Capacity factor depends on site and mounting, not cell type alone."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "modul-surya"
+     ],
+     "istilah": []
+    }
+   ]
+  },
+  {
+   "id": "bayu",
+   "nama": {
+    "id": "Bayu",
+    "en": "Wind"
+   },
+   "topik": "/topik/bayu",
+   "jenis": [
+    {
+     "id": "bayu-darat",
+     "dimensi": "letak",
+     "nama": {
+      "id": "PLTB darat",
+      "en": "Onshore wind"
+     },
+     "arti": {
+      "id": "Turbin angin yang berdiri di darat.",
+      "en": "Wind turbines on land."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "angin-darat"
+     },
+     "cara_kerja": {
+      "id": "Angin memutar bilah, poros menggerakkan generator.",
+      "en": "Wind turns the blades and the shaft drives a generator."
+     },
+     "bagian_utama": [
+      {
+       "id": "Bilah",
+       "en": "Blades"
+      },
+      {
+       "id": "Nacelle",
+       "en": "Nacelle"
+      },
+      {
+       "id": "Menara",
+       "en": "Tower"
+      },
+      {
+       "id": "Fondasi",
+       "en": "Foundation"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Matang dan bisa dibangun sekitar 1,5 tahun.",
+       "en": "Mature, built in about 1.5 years."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Angin Indonesia umumnya lemah; di sebagian besar wilayah faktor kapasitas di bawah 20 persen.",
+       "en": "Indonesian wind is mostly weak; capacity factor is under 20 percent in most places."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Lokasi dengan angin rata-rata di atas 6 m/s; menurut katalog ESDM hampir seluruhnya di Jawa.",
+      "en": "Sites averaging above 6 m/s; the ministry catalogue says these are found almost exclusively on Java."
+     },
+     "faktor_kapasitas": {
+      "nilai": 27,
+      "rendah": 15,
+      "tinggi": 35,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Lokasi terbaik Indonesia, termasuk gangguan; rentang 15 sampai 35 bersifat teoretis",
+       "en": "Best Indonesian sites including outages; 15 to 35 is theoretical"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 1650,
+       "rendah": 1200,
+       "tinggi": 2350,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "unit 3,5 MW",
+        "en": "3.5 MW unit"
+       }
+      },
+      {
+       "nilai": 1041,
+       "rendah": 727,
+       "tinggi": 2110,
+       "satuan": "USD/kW",
+       "tahun": 2024,
+       "sumber": [
+        "s-irena-2024"
+       ],
+       "bukti": "resmi",
+       "ukuran": {
+        "id": "rata-rata dunia 2024",
+        "en": "world average 2024"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTB Sidrap",
+       "proyek_id": "pj_0006"
+      },
+      {
+       "nama": "PLTB Tolo (Jeneponto)",
+       "proyek_id": "gem_wind_L100000901004"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "turbin-angin"
+     ],
+     "sumber_teks": [
+      "tdc"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "bayu-lepas-tetap",
+     "dimensi": "letak",
+     "nama": {
+      "id": "PLTB lepas pantai tiang tetap",
+      "en": "Fixed-bottom offshore wind"
+     },
+     "arti": {
+      "id": "Turbin di laut dengan fondasi yang tertanam di dasar.",
+      "en": "Turbines at sea on foundations fixed to the seabed."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "angin-lepas-pantai"
+     },
+     "cara_kerja": {
+      "id": "Sama dengan turbin darat; listrik dikirim lewat kabel bawah laut.",
+      "en": "Same as onshore, with power sent by subsea cable."
+     },
+     "bagian_utama": [
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Tiang pancang atau jaket",
+       "en": "Monopile or jacket"
+      },
+      {
+       "id": "Kabel bawah laut",
+       "en": "Subsea cable"
+      },
+      {
+       "id": "Gardu",
+       "en": "Substation"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Angin laut lebih kuat dan unit lebih besar.",
+       "en": "Stronger sea wind and larger units."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Perlu pelabuhan dan kapal pemasang; biaya sekitar 2,5 kali darat.",
+       "en": "Needs ports and installation vessels; about 2.5 times onshore cost."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Perairan dangkal berangin, misalnya selatan Papua.",
+      "en": "Shallow windy waters such as south of Papua."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Lembar katalog ESDM untuk lepas pantai tiang tetap menulis 0, jadi tidak dipakai.",
+       "en": "The catalogue sheet shows 0 for fixed offshore, so it is not used."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 4100,
+       "rendah": 3500,
+       "tinggi": 4500,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "unit 8 MW",
+        "en": "8 MW unit"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "turbin-angin-lepas-pantai"
+     ],
+     "sumber_teks": [
+      "tdc"
+     ],
+     "catatan": {
+      "id": "EST 2,5 kali: 4.100 dibagi 1.650 USD/kW (katalog ESDM 2023)",
+      "en": "EST 2.5 times: 4,100 divided by 1,650 USD/kW (ministry catalogue 2023)"
+     },
+     "istilah": []
+    },
+    {
+     "id": "bayu-terapung",
+     "dimensi": "letak",
+     "nama": {
+      "id": "PLTB terapung",
+      "en": "Floating offshore wind"
+     },
+     "arti": {
+      "id": "Turbin di atas pelampung bertambat di laut dalam.",
+      "en": "Turbines on moored floating platforms in deep water."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "angin-terapung"
+     },
+     "cara_kerja": {
+      "id": "Pelampung menahan menara tegak, rantai menambatkannya ke dasar laut.",
+      "en": "A floating hull keeps the tower upright, chained to the seabed."
+     },
+     "bagian_utama": [
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Pelampung",
+       "en": "Floating hull"
+      },
+      {
+       "id": "Tambatan",
+       "en": "Mooring"
+      },
+      {
+       "id": "Kabel laut lentur",
+       "en": "Dynamic cable"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa dipasang di laut dalam.",
+       "en": "Works in deep water."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Paling mahal; angin di lokasi terapung Indonesia hanya sedikit lebih baik daripada lokasi tiang tetap.",
+       "en": "Most expensive; Indonesian floating sites have only marginally better wind than fixed ones."
+      },
+      {
+       "id": "Katalog ESDM menilai angin lepas pantai terlalu lemah untuk membenarkan biaya tambahan turbin terapung dalam jangka dekat dan menengah.",
+       "en": "The ministry catalogue judges offshore wind too weak to justify the extra cost of floating turbines in the near or medium term."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Belum ada pemakai yang jelas di Indonesia.",
+      "en": "No clear user in Indonesia yet."
+     },
+     "faktor_kapasitas": {
+      "nilai": 34,
+      "rendah": null,
+      "tinggi": null,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Termasuk gangguan; 36 persen teoretis",
+       "en": "Including outages; 36 percent theoretical"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 5500,
+       "rendah": 4000,
+       "tinggi": 7000,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "unit 7 MW",
+        "en": "7 MW unit"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "turbin-angin-lepas-pantai"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "bayu-kecil",
+     "dimensi": "skala",
+     "nama": {
+      "id": "Turbin angin kecil",
+      "en": "Small wind"
+     },
+     "arti": {
+      "id": "Turbin di bawah 1 MW untuk desa, pulau, atau usaha.",
+      "en": "Turbines under 1 MW for villages, islands or businesses."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Sama dengan turbin besar, sering dipadukan dengan surya dan baterai.",
+      "en": "Like large turbines, often paired with solar and batteries."
+     },
+     "bagian_utama": [
+      {
+       "id": "Rotor",
+       "en": "Rotor"
+      },
+      {
+       "id": "Generator",
+       "en": "Generator"
+      },
+      {
+       "id": "Tiang",
+       "en": "Mast"
+      },
+      {
+       "id": "Pengatur",
+       "en": "Controller"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa dipasang tanpa alat berat besar.",
+       "en": "Can be installed without heavy cranes."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Sebagian proyek turbin desa berhenti atau bermasalah.",
+       "en": "Some village turbine projects stopped or ran into trouble."
+      },
+      {
+       "id": "Angka biaya dan faktor kapasitas di sini untuk turbin 0,9 MW, bukan turbin desa.",
+       "en": "The cost and capacity figures here are for 0.9 MW turbines, not village ones."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pulau kecil berangin dengan teknisi setempat.",
+      "en": "Windy small islands with local technicians."
+     },
+     "faktor_kapasitas": {
+      "nilai": 27,
+      "rendah": 15,
+      "tinggi": 35,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Rata-rata lokasi baik di Indonesia, unit 0,9 MW, termasuk gangguan; bukan turbin desa berukuran kilowatt",
+       "en": "Average of good Indonesian sites, 0.9 MW units, including outages; not kilowatt-scale village turbines"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 4200,
+       "rendah": 3200,
+       "tinggi": 5300,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "unit 0,9 MW, ladang 13 MW",
+        "en": "0.9 MW units, 13 MW farm"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "Turbin angin desa Kamanggih, Sumba Timur",
+       "proyek_id": null
+      },
+      {
+       "nama": "Turbin angin Puncak Mundi, Nusa Penida (berhenti)",
+       "proyek_id": null
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "turbin-angin"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "rotor-mendatar",
+     "dimensi": "sumbu",
+     "nama": {
+      "id": "Sumbu mendatar",
+      "en": "Horizontal axis"
+     },
+     "arti": {
+      "id": "Poros searah angin, bentuk turbin yang lazim.",
+      "en": "Shaft parallel to the wind, the common turbine form."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "angin-darat"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "turbin-angin"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "rotor-darrieus",
+     "dimensi": "sumbu",
+     "nama": {
+      "id": "Sumbu tegak Darrieus",
+      "en": "Darrieus vertical axis"
+     },
+     "arti": {
+      "id": "Bilah melengkung pada poros tegak.",
+      "en": "Curved blades on a vertical shaft."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "darrieus"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [],
+     "istilah": []
+    },
+    {
+     "id": "rotor-h",
+     "dimensi": "sumbu",
+     "nama": {
+      "id": "Sumbu tegak rotor H",
+      "en": "H-rotor vertical axis"
+     },
+     "arti": {
+      "id": "Bilah lurus sejajar poros tegak.",
+      "en": "Straight blades parallel to a vertical shaft."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "rotor-h"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [],
+     "istilah": []
+    },
+    {
+     "id": "rotor-savonius",
+     "dimensi": "sumbu",
+     "nama": {
+      "id": "Sumbu tegak Savonius",
+      "en": "Savonius vertical axis"
+     },
+     "arti": {
+      "id": "Dua mangkuk setengah silinder yang didorong angin.",
+      "en": "Two half-cylinder scoops pushed by wind."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "savonius"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [],
+     "istilah": []
+    },
+    {
+     "id": "rotor-banyak-bilah",
+     "dimensi": "sumbu",
+     "nama": {
+      "id": "Banyak bilah (pompa angin)",
+      "en": "Multi-blade windpump"
+     },
+     "arti": {
+      "id": "Rotor berbilah banyak untuk memompa air.",
+      "en": "A many-bladed rotor for pumping water."
+     },
+     "golongan": "naik_turun",
+     "rujuk": {
+      "berkas": "jenis_pembangkit.json",
+      "id": "banyak-bilah"
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [],
+     "istilah": []
+    }
+   ]
+  },
+  {
+   "id": "hidro",
+   "nama": {
+    "id": "Air",
+    "en": "Hydro"
+   },
+   "topik": "/topik/hidro",
+   "jenis": [
+    {
+     "id": "plta-aliran",
+     "dimensi": "cara",
+     "nama": {
+      "id": "Aliran sungai (run-of-river)",
+      "en": "Run-of-river"
+     },
+     "arti": {
+      "id": "PLTA yang memakai debit sungai saat itu, dengan tampungan kecil atau tanpa tampungan.",
+      "en": "Hydro using the river flow of the moment with little or no storage."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Bendung membelokkan air lewat saluran dan pipa pesat ke turbin, lalu air kembali ke sungai.",
+      "en": "A weir diverts water through a channel and penstock to the turbine and back to the river."
+     },
+     "bagian_utama": [
+      {
+       "id": "Bendung",
+       "en": "Weir"
+      },
+      {
+       "id": "Saluran",
+       "en": "Headrace"
+      },
+      {
+       "id": "Pipa pesat",
+       "en": "Penstock"
+      },
+      {
+       "id": "Turbin dan generator",
+       "en": "Turbine and generator"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Genangan kecil.",
+       "en": "Little flooding."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Keluaran turun pada musim kemarau.",
+       "en": "Output falls in the dry season."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Sungai berdebit stabil di pegunungan.",
+      "en": "Mountain rivers with steady flow."
+     },
+     "faktor_kapasitas": {
+      "nilai": 51,
+      "rendah": 20,
+      "tinggi": 95,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Katalog ESDM memberi 51 persen (20 sampai 95) untuk tiap kelas ukuran dan tidak memisah aliran sungai dengan waduk",
+       "en": "The ministry catalogue gives 51 percent (20 to 95) for every size class and does not split run-of-river from reservoir"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 2500,
+       "rendah": 1880,
+       "tinggi": 3130,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "PLTM, katalog ESDM",
+        "en": "small hydro, ministry catalogue"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTA Peusangan 1-2 (konstruksi)",
+       "proyek_id": "pj_0056"
+      },
+      {
+       "nama": "PLTM Luwuk (konstruksi)",
+       "proyek_id": "pj_0173"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "turbin-francis",
+      "turbin-kaplan",
+      "turbin-pelton",
+      "turbin-arus-silang"
+     ],
+     "istilah": [
+      "aliran-sungai-run-of-river",
+      "run-of-river"
+     ]
+    },
+    {
+     "id": "plta-waduk",
+     "dimensi": "cara",
+     "nama": {
+      "id": "PLTA waduk",
+      "en": "Reservoir hydro"
+     },
+     "arti": {
+      "id": "PLTA dengan bendungan yang menampung air untuk dipakai saat diperlukan.",
+      "en": "Hydro with a dam that stores water for use when needed."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Air waduk dialirkan ke turbin sesuai beban.",
+      "en": "Reservoir water is released to the turbines to follow demand."
+     },
+     "bagian_utama": [
+      {
+       "id": "Bendungan",
+       "en": "Dam"
+      },
+      {
+       "id": "Waduk",
+       "en": "Reservoir"
+      },
+      {
+       "id": "Pipa pesat",
+       "en": "Penstock"
+      },
+      {
+       "id": "Turbin dan generator",
+       "en": "Turbine and generator"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa mengikuti beban.",
+       "en": "Can follow demand."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Menggenangi lahan dan bisa memindahkan warga; turun pada tahun kering.",
+       "en": "Floods land and can displace people; falls in dry years."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Sistem besar yang butuh pengatur beban.",
+      "en": "Large grids needing load control."
+     },
+     "faktor_kapasitas": {
+      "nilai": 51,
+      "rendah": 20,
+      "tinggi": 95,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Katalog ESDM memberi 51 persen (20 sampai 95) untuk tiap kelas ukuran dan tidak memisah aliran sungai dengan waduk",
+       "en": "The ministry catalogue gives 51 percent (20 to 95) for every size class and does not split run-of-river from reservoir"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 2200,
+       "rendah": 1650,
+       "tinggi": 2750,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "PLTA besar, katalog ESDM",
+        "en": "large hydro, ministry catalogue"
+       }
+      },
+      {
+       "nilai": 2267,
+       "rendah": null,
+       "tinggi": null,
+       "satuan": "USD/kW",
+       "tahun": 2024,
+       "sumber": [
+        "s-irena-2024"
+       ],
+       "bukti": "resmi",
+       "ukuran": {
+        "id": "rata-rata dunia 2024, semua PLTA",
+        "en": "world average 2024, all hydro"
+       },
+       "catatan": {
+        "id": "Sumber tidak memberi rentang untuk rata-rata ini.",
+        "en": "The source gives no range for this average."
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTA Cirata",
+       "proyek_id": "pj_0080"
+      },
+      {
+       "nama": "PLTA Saguling",
+       "proyek_id": "pj_0095"
+      },
+      {
+       "nama": "PLTA Jatiluhur",
+       "proyek_id": "pj_0081"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "turbin-francis",
+      "turbin-kaplan",
+      "turbin-pelton",
+      "turbin-arus-silang"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "plta-pompa",
+     "dimensi": "cara",
+     "nama": {
+      "id": "PLTA pompa (pumped storage)",
+      "en": "Pumped storage"
+     },
+     "arti": {
+      "id": "Dua waduk beda tinggi yang menyimpan listrik sebagai air.",
+      "en": "Two reservoirs at different heights storing power as water."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Saat listrik berlebih air dipompa ke atas, saat beban puncak dialirkan turun lewat turbin.",
+      "en": "Surplus power pumps water uphill; at peak it flows back through the turbine."
+     },
+     "bagian_utama": [
+      {
+       "id": "Waduk atas dan bawah",
+       "en": "Upper and lower reservoir"
+      },
+      {
+       "id": "Pompa turbin",
+       "en": "Pump turbine"
+      },
+      {
+       "id": "Terowongan",
+       "en": "Tunnel"
+      },
+      {
+       "id": "Gardu",
+       "en": "Substation"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Umur sekitar 60 tahun, penyimpanan 10 jam pada unit acuan.",
+       "en": "About 60 years of life; the reference plant holds 10 hours."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Sekitar 20 persen energi hilang; lokasi terbatas; bangun sekitar 6 tahun.",
+       "en": "About 20 percent of energy is lost; sites are limited; about 6 years to build."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Jaringan Jawa-Bali dan sistem berporsi surya besar.",
+      "en": "The Java-Bali grid and solar-heavy systems."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Penyimpanan tidak membangkitkan; ukurannya efisiensi bolak-balik 80 persen (75 sampai 82).",
+       "en": "Storage does not generate; round-trip efficiency is 80 percent (75 to 82)."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 1200,
+       "rendah": 600,
+       "tinggi": 6000,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "pembangkit 1.000 MW (unit 250 MW), simpan 10.000 MWh",
+        "en": "1,000 MW plant (250 MW units), 10,000 MWh"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTA pumped storage Upper Cisokan (konstruksi)",
+       "proyek_id": "pj_0289",
+       "sumber": [
+        "bca-cisokan"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "turbin-francis"
+     ],
+     "sumber_teks": [
+      "tdc"
+     ],
+     "istilah": [
+      "plta-pompa-psh",
+      "pumped-storage"
+     ]
+    },
+    {
+     "id": "hidro-piko",
+     "dimensi": "skala",
+     "nama": {
+      "id": "Piko hidro",
+      "en": "Pico hydro"
+     },
+     "arti": {
+      "id": "PLTA sangat kecil, beberapa kilowatt, untuk beberapa rumah.",
+      "en": "Very small hydro of a few kilowatts for a few houses."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Sama dengan PLTA lain: daya sebanding dengan tinggi jatuh dikali debit.",
+      "en": "As other hydro: power scales with head times flow."
+     },
+     "bagian_utama": [
+      {
+       "id": "Pengambilan air",
+       "en": "Intake"
+      },
+      {
+       "id": "Pipa pesat",
+       "en": "Penstock"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Generator",
+       "en": "Generator"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tanpa bahan bakar.",
+       "en": "No fuel."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Daya hanya beberapa kilowatt.",
+       "en": "Only a few kilowatts of power."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Beberapa rumah di tepi sungai kecil.",
+      "en": "A few homes by a small stream."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "turbin-francis",
+      "turbin-kaplan",
+      "turbin-pelton",
+      "turbin-arus-silang"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "hidro-mikro",
+     "dimensi": "skala",
+     "nama": {
+      "id": "Mikro hidro",
+      "en": "Micro hydro"
+     },
+     "arti": {
+      "id": "PLTA di bawah 100 kW menurut panduan IFC, biasanya tanpa jaringan.",
+      "en": "Hydro under 100 kW per the IFC guide, usually off grid."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Sama dengan PLTA lain: daya sebanding dengan tinggi jatuh dikali debit.",
+      "en": "As other hydro: power scales with head times flow."
+     },
+     "bagian_utama": [
+      {
+       "id": "Pengambilan air",
+       "en": "Intake"
+      },
+      {
+       "id": "Pipa pesat",
+       "en": "Penstock"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Generator",
+       "en": "Generator"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tanpa bahan bakar.",
+       "en": "No fuel."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Pemakaian istilah mikro berbeda antar lembaga; debit kemarau membatasi daya.",
+       "en": "Definitions differ between bodies; dry-season flow limits power."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Desa terpencil.",
+      "en": "Remote villages."
+     },
+     "faktor_kapasitas": {
+      "nilai": 51,
+      "rendah": 20,
+      "tinggi": 95,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Katalog ESDM memberi 51 persen (20 sampai 95) untuk tiap kelas ukuran dan tidak memisah aliran sungai dengan waduk",
+       "en": "The ministry catalogue gives 51 percent (20 to 95) for every size class and does not split run-of-river from reservoir"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 2700,
+       "rendah": 2030,
+       "tinggi": 3380,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "PLTA mini dan mikro 0,1 sampai 1 MW, katalog ESDM",
+        "en": "mini and micro hydro 0.1 to 1 MW, ministry catalogue"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "turbin-francis",
+      "turbin-kaplan",
+      "turbin-pelton",
+      "turbin-arus-silang"
+     ],
+     "sumber_teks": [
+      "ifchy"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "hidro-mini",
+     "dimensi": "skala",
+     "nama": {
+      "id": "Mini hidro (PLTM)",
+      "en": "Small hydro"
+     },
+     "arti": {
+      "id": "PLTA kecil sampai 10 MW.",
+      "en": "Small hydro up to 10 MW."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Sama dengan PLTA lain: daya sebanding dengan tinggi jatuh dikali debit.",
+      "en": "As other hydro: power scales with head times flow."
+     },
+     "bagian_utama": [
+      {
+       "id": "Pengambilan air",
+       "en": "Intake"
+      },
+      {
+       "id": "Pipa pesat",
+       "en": "Penstock"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Generator",
+       "en": "Generator"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tanpa bahan bakar.",
+       "en": "No fuel."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Keluaran turun saat debit sungai turun.",
+       "en": "Output falls when river flow drops."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pengembang swasta dan koperasi dekat jaringan.",
+      "en": "Private developers and cooperatives near the grid."
+     },
+     "faktor_kapasitas": {
+      "nilai": 51,
+      "rendah": 20,
+      "tinggi": 95,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Katalog ESDM memberi 51 persen (20 sampai 95) untuk tiap kelas ukuran dan tidak memisah aliran sungai dengan waduk",
+       "en": "The ministry catalogue gives 51 percent (20 to 95) for every size class and does not split run-of-river from reservoir"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 2500,
+       "rendah": 1880,
+       "tinggi": 3130,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "PLTM, katalog ESDM",
+        "en": "small hydro, ministry catalogue"
+       }
+      },
+      {
+       "nilai": 2414,
+       "rendah": null,
+       "tinggi": null,
+       "satuan": "USD/kW",
+       "tahun": 2024,
+       "sumber": [
+        "s-irena-2024"
+       ],
+       "bukti": "resmi",
+       "ukuran": {
+        "id": "Asia lain 2018-2024",
+        "en": "other Asia 2018-2024"
+       },
+       "catatan": {
+        "id": "Rata-rata 2010-2017 adalah 2.175 USD per kW; sumber tidak memberi rentang.",
+        "en": "The 2010-2017 average was USD 2,175 per kW; no range is given."
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTM Batang Toru 3 (konstruksi)",
+       "proyek_id": "pj_0199"
+      },
+      {
+       "nama": "PLTM Ordi-1 (konstruksi)",
+       "proyek_id": "pj_0207"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "turbin-francis",
+      "turbin-kaplan",
+      "turbin-pelton",
+      "turbin-arus-silang"
+     ],
+     "sumber_teks": [
+      "ifchy"
+     ],
+     "istilah": [
+      "pltm"
+     ]
+    },
+    {
+     "id": "hidro-menengah-besar",
+     "dimensi": "skala",
+     "nama": {
+      "id": "Menengah dan besar (PLTA)",
+      "en": "Medium and large hydro"
+     },
+     "arti": {
+      "id": "PLTA 10 sampai 100 MW disebut menengah, di atas 100 MW besar (panduan IFC).",
+      "en": "10 to 100 MW is medium, above 100 MW large (IFC guide)."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Sama dengan PLTA lain: daya sebanding dengan tinggi jatuh dikali debit.",
+      "en": "As other hydro: power scales with head times flow."
+     },
+     "bagian_utama": [
+      {
+       "id": "Pengambilan air",
+       "en": "Intake"
+      },
+      {
+       "id": "Pipa pesat",
+       "en": "Penstock"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Generator",
+       "en": "Generator"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tanpa bahan bakar.",
+       "en": "No fuel."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Studi dan konstruksi bertahun-tahun.",
+       "en": "Years of study and construction."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "PLN dan konsorsium besar.",
+      "en": "The utility and large consortia."
+     },
+     "faktor_kapasitas": {
+      "nilai": 51,
+      "rendah": 20,
+      "tinggi": 95,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Katalog ESDM memberi 51 persen (20 sampai 95) untuk tiap kelas ukuran dan tidak memisah aliran sungai dengan waduk",
+       "en": "The ministry catalogue gives 51 percent (20 to 95) for every size class and does not split run-of-river from reservoir"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 2200,
+       "rendah": 1650,
+       "tinggi": 2750,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "PLTA besar, katalog ESDM",
+        "en": "large hydro, ministry catalogue"
+       }
+      },
+      {
+       "nilai": 2267,
+       "rendah": null,
+       "tinggi": null,
+       "satuan": "USD/kW",
+       "tahun": 2024,
+       "sumber": [
+        "s-irena-2024"
+       ],
+       "bukti": "resmi",
+       "ukuran": {
+        "id": "rata-rata dunia 2024",
+        "en": "world average 2024"
+       },
+       "catatan": {
+        "id": "Sumber tidak memberi rentang untuk rata-rata ini.",
+        "en": "The source gives no range for this average."
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTA Mentarang (konstruksi)",
+       "proyek_id": "gem_hydropower_L100000602132"
+      },
+      {
+       "nama": "PLTA Batang Toru (konstruksi)",
+       "proyek_id": "pj_0066"
+      },
+      {
+       "nama": "PLTA Kerinci Merangin",
+       "proyek_id": "pj_0078"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "turbin-francis",
+      "turbin-kaplan",
+      "turbin-pelton",
+      "turbin-arus-silang"
+     ],
+     "sumber_teks": [
+      "ifchy"
+     ],
+     "istilah": [
+      "plta"
+     ]
+    },
+    {
+     "id": "turbin-pelton",
+     "dimensi": "turbin",
+     "nama": {
+      "id": "Turbin Pelton",
+      "en": "Pelton turbine"
+     },
+     "arti": {
+      "id": "Turbin impuls dengan mangkuk yang dipukul pancaran air.",
+      "en": "An impulse turbine with buckets hit by water jets."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Nosel menembakkan air ke mangkuk pada roda yang berputar di udara.",
+      "en": "Nozzles fire water at buckets on a wheel spinning in air."
+     },
+     "bagian_utama": [
+      {
+       "id": "Roda turbin",
+       "en": "Runner"
+      },
+      {
+       "id": "Rumah turbin",
+       "en": "Casing"
+      },
+      {
+       "id": "Poros",
+       "en": "Shaft"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Efisien pada beban sebagian.",
+       "en": "Efficient at part load."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Butuh tinggi jatuh besar.",
+       "en": "Needs high head."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Tinggi jatuh besar, debit kecil.",
+      "en": "High head, low flow."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan debit, bukan jenis turbin.",
+       "en": "Capacity factor is set by flow, not turbine type."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "turbin-pelton"
+     ],
+     "sumber_teks": [
+      "ifchy"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "turbin-francis",
+     "dimensi": "turbin",
+     "nama": {
+      "id": "Turbin Francis",
+      "en": "Francis turbine"
+     },
+     "arti": {
+      "id": "Turbin reaksi yang paling banyak dipakai.",
+      "en": "The most widely used reaction turbine."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Air masuk dari rumah siput ke arah radial dan keluar searah poros.",
+      "en": "Water enters radially from a spiral case and leaves along the axis."
+     },
+     "bagian_utama": [
+      {
+       "id": "Roda turbin",
+       "en": "Runner"
+      },
+      {
+       "id": "Rumah turbin",
+       "en": "Casing"
+      },
+      {
+       "id": "Poros",
+       "en": "Shaft"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Rentang tinggi jatuh luas.",
+       "en": "Wide head range."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Efisiensi turun tajam di bawah setengah debit rancangan.",
+       "en": "Efficiency drops sharply below half design flow."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Tinggi jatuh menengah, debit cukup stabil.",
+      "en": "Medium head, fairly steady flow."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan debit, bukan jenis turbin.",
+       "en": "Capacity factor is set by flow, not turbine type."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "turbin-francis"
+     ],
+     "sumber_teks": [
+      "ifchy"
+     ],
+     "istilah": [
+      "turbin-francis-pelton-kaplan"
+     ]
+    },
+    {
+     "id": "turbin-kaplan",
+     "dimensi": "turbin",
+     "nama": {
+      "id": "Turbin Kaplan dan bulb",
+      "en": "Kaplan and bulb turbines"
+     },
+     "arti": {
+      "id": "Turbin baling-baling dengan bilah yang bisa diatur.",
+      "en": "A propeller turbine with adjustable blades."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Air mengalir searah poros melewati baling-baling; sudut bilah diubah mengikuti debit.",
+      "en": "Water flows axially through a propeller whose blade angle follows the flow."
+     },
+     "bagian_utama": [
+      {
+       "id": "Roda turbin",
+       "en": "Runner"
+      },
+      {
+       "id": "Rumah turbin",
+       "en": "Casing"
+      },
+      {
+       "id": "Poros",
+       "en": "Shaft"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tetap efisien saat debit berubah.",
+       "en": "Stays efficient as flow varies."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Mekanisme pengatur menambah biaya.",
+       "en": "The adjusting gear adds cost."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Tinggi jatuh rendah, debit besar; bulb sampai 30 m.",
+      "en": "Low head, large flow; bulb up to 30 m."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan debit, bukan jenis turbin.",
+       "en": "Capacity factor is set by flow, not turbine type."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "turbin-kaplan"
+     ],
+     "sumber_teks": [
+      "ifchy"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "turbin-crossflow",
+     "dimensi": "turbin",
+     "nama": {
+      "id": "Turbin arus silang (Banki)",
+      "en": "Crossflow (Banki) turbine"
+     },
+     "arti": {
+      "id": "Turbin impuls berbentuk drum yang dilewati air secara melintang.",
+      "en": "A drum-shaped impulse turbine that water crosses."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Air masuk di satu sisi drum berbilah dan keluar di sisi lain.",
+      "en": "Water enters one side of a slatted drum and leaves the other."
+     },
+     "bagian_utama": [
+      {
+       "id": "Roda turbin",
+       "en": "Runner"
+      },
+      {
+       "id": "Rumah turbin",
+       "en": "Casing"
+      },
+      {
+       "id": "Poros",
+       "en": "Shaft"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Mudah dirawat.",
+       "en": "Easy to maintain."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Efisiensi turun pada debit di bawah setengah rancangan.",
+       "en": "Efficiency drops below half design flow."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Mikro hidro desa.",
+      "en": "Village micro hydro."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Faktor kapasitas ditentukan debit, bukan jenis turbin.",
+       "en": "Capacity factor is set by flow, not turbine type."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [
+      "turbin-arus-silang"
+     ],
+     "sumber_teks": [
+      "ifchy"
+     ],
+     "istilah": []
+    }
+   ]
+  },
+  {
+   "id": "panas-bumi",
+   "nama": {
+    "id": "Panas bumi",
+    "en": "Geothermal"
+   },
+   "topik": "/topik/panas-bumi",
+   "jenis": [
+    {
+     "id": "pltp-uap-kering",
+     "dimensi": "siklus",
+     "nama": {
+      "id": "PLTP uap kering",
+      "en": "Dry steam"
+     },
+     "arti": {
+      "id": "Uap dari sumur langsung memutar turbin.",
+      "en": "Well steam drives the turbine directly."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Uap disaring lalu masuk turbin; kondensatnya disuntik kembali.",
+      "en": "Steam is cleaned and fed to the turbine; condensate is reinjected."
+     },
+     "bagian_utama": [
+      {
+       "id": "Sumur produksi",
+       "en": "Production wells"
+      },
+      {
+       "id": "Penyaring uap",
+       "en": "Steam scrubber"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Kondensor",
+       "en": "Condenser"
+      },
+      {
+       "id": "Sumur injeksi",
+       "en": "Injection wells"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Rangkaian paling sederhana.",
+       "en": "Simplest layout."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Medan yang menghasilkan uap kering jarang.",
+       "en": "Dry steam fields are rare."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Medan seperti Kamojang.",
+      "en": "Fields like Kamojang."
+     },
+     "faktor_kapasitas": {
+      "nilai": 80,
+      "rendah": 70,
+      "tinggi": 100,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Indonesia, sistem besar (uap kering atau flash), termasuk gangguan",
+       "en": "Indonesia, large system (dry steam or flash), including outages"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 4400,
+       "rendah": 3300,
+       "tinggi": 5500,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "unit 55 MW, uap kering atau flash",
+        "en": "55 MW unit, dry steam or flash"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTP Kamojang",
+       "proyek_id": "pj_0232"
+      },
+      {
+       "nama": "PLTP Darajat",
+       "proyek_id": "pj_0228"
+      }
+     ],
+     "aturan": [
+      "uu-21-2014",
+      "pp-7-2017",
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "kepala-sumur-panas-bumi"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "pltp-flash",
+     "dimensi": "siklus",
+     "nama": {
+      "id": "PLTP flash",
+      "en": "Flash steam"
+     },
+     "arti": {
+      "id": "Air panas bertekanan diuapkan mendadak, uapnya memutar turbin.",
+      "en": "Pressurised hot water flashes to steam that drives the turbine."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Fluida dari sumur masuk pemisah; uap ke turbin, air sisa disuntik kembali.",
+      "en": "Well fluid enters a separator; steam goes to the turbine and brine is reinjected."
+     },
+     "bagian_utama": [
+      {
+       "id": "Sumur",
+       "en": "Wells"
+      },
+      {
+       "id": "Pemisah uap",
+       "en": "Separator"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Menara pendingin",
+       "en": "Cooling tower"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Cara yang lazim untuk reservoir panas berair.",
+       "en": "The usual route for hot water-dominated reservoirs."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Kerak dan gas perlu ditangani.",
+       "en": "Scaling and gases must be handled."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Reservoir bersuhu tinggi.",
+      "en": "High-temperature reservoirs."
+     },
+     "faktor_kapasitas": {
+      "nilai": 80,
+      "rendah": 70,
+      "tinggi": 100,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Indonesia, sistem besar (uap kering atau flash), termasuk gangguan",
+       "en": "Indonesia, large system (dry steam or flash), including outages"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 4400,
+       "rendah": 3300,
+       "tinggi": 5500,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "unit 55 MW, uap kering atau flash",
+        "en": "55 MW unit, dry steam or flash"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTP Wayang Windu",
+       "proyek_id": "pj_0241"
+      },
+      {
+       "nama": "PLTP Ulubelu",
+       "proyek_id": "pj_0249"
+      }
+     ],
+     "aturan": [
+      "uu-21-2014",
+      "pp-7-2017",
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "kepala-sumur-panas-bumi",
+      "pemisah-uap"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "pltp-biner",
+     "dimensi": "siklus",
+     "nama": {
+      "id": "PLTP biner (ORC)",
+      "en": "Binary (ORC)"
+     },
+     "arti": {
+      "id": "Panas fluida bumi menguapkan cairan kerja lain yang memutar turbin.",
+      "en": "Geothermal heat boils a second working fluid that drives the turbine."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Fluida panas dan cairan kerja terpisah dalam penukar panas; semua fluida bumi disuntik kembali.",
+      "en": "The two fluids are separated by a heat exchanger and all geothermal fluid is reinjected."
+     },
+     "bagian_utama": [
+      {
+       "id": "Penukar panas",
+       "en": "Heat exchanger"
+      },
+      {
+       "id": "Turbin ORC",
+       "en": "ORC turbine"
+      },
+      {
+       "id": "Kondensor",
+       "en": "Condenser"
+      },
+      {
+       "id": "Pompa",
+       "en": "Pump"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa memakai suhu sedang dan air sisa.",
+       "en": "Uses moderate temperatures and waste brine."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Efisiensi listrik lebih rendah.",
+       "en": "Lower electrical efficiency."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Sumur bersuhu sedang atau tambahan di PLTP lama.",
+      "en": "Moderate wells or add-ons to existing plants."
+     },
+     "faktor_kapasitas": {
+      "nilai": 80,
+      "rendah": 70,
+      "tinggi": 100,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Sistem kecil biner atau kondensasi, termasuk gangguan",
+       "en": "Small binary or condensing system, including outages"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 5500,
+       "rendah": 4200,
+       "tinggi": 7000,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "sistem kecil 10 MW, biner atau kondensasi",
+        "en": "10 MW small system, binary or condensing"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTP biner 500 kW Lahendong (percontohan)",
+       "proyek_id": null,
+       "ket": {
+        "id": "Uji kinerja selesai Desember 2022.",
+        "en": "Performance test completed December 2022."
+       },
+       "sumber": [
+        "biner"
+       ]
+      }
+     ],
+     "aturan": [
+      "uu-21-2014",
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "unit-biner-orc"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "pltp-gabungan",
+     "dimensi": "siklus",
+     "nama": {
+      "id": "PLTP gabungan (flash dan biner)",
+      "en": "Combined flash-binary"
+     },
+     "arti": {
+      "id": "Turbin uap diikuti unit biner yang memakai sisa panasnya.",
+      "en": "A steam turbine followed by binary units using the leftover heat."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Uap keluaran turbin dan air sisa memanaskan cairan kerja unit biner.",
+      "en": "Turbine exhaust steam and brine heat the binary units."
+     },
+     "bagian_utama": [
+      {
+       "id": "Turbin uap",
+       "en": "Steam turbine"
+      },
+      {
+       "id": "Unit ORC",
+       "en": "ORC units"
+      },
+      {
+       "id": "Pemisah",
+       "en": "Separator"
+      },
+      {
+       "id": "Sumur injeksi",
+       "en": "Injection wells"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Listrik lebih banyak dari fluida yang sama.",
+       "en": "More power from the same fluid."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Peralatan lebih banyak.",
+       "en": "More equipment."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Medan besar bersuhu tinggi.",
+      "en": "Large high-temperature fields."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "PLTP Sarulla",
+       "proyek_id": "gem_geothermal_L100000700157",
+       "ket": {
+        "id": "Tiga unit sekitar 110 MW, turbin uap digabung unit Ormat Energy Converter; total 330 MW (2018).",
+        "en": "Three units of about 110 MW, steam turbines combined with Ormat Energy Converters; 330 MW in total (2018)."
+       },
+       "sumber": [
+        "sarulla-pm"
+       ]
+      }
+     ],
+     "aturan": [
+      "uu-21-2014",
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "kepala-sumur-panas-bumi",
+      "pemisah-uap",
+      "unit-biner-orc"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "pb-langsung",
+     "dimensi": "pemanfaatan",
+     "nama": {
+      "id": "Panas bumi pemanfaatan langsung",
+      "en": "Geothermal direct use"
+     },
+     "arti": {
+      "id": "Panas bumi dipakai sebagai panas, tanpa dijadikan listrik.",
+      "en": "Geothermal heat used as heat, not turned into power."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Air atau uap panas dialirkan ke pengering, rumah kaca, kolam, atau proses.",
+      "en": "Hot water or steam is piped to dryers, greenhouses, pools or processes."
+     },
+     "bagian_utama": [
+      {
+       "id": "Sumber panas",
+       "en": "Heat source"
+      },
+      {
+       "id": "Pipa",
+       "en": "Piping"
+      },
+      {
+       "id": "Penukar panas",
+       "en": "Heat exchanger"
+      },
+      {
+       "id": "Alat pemakai",
+       "en": "End-use equipment"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tanpa rugi konversi listrik.",
+       "en": "No power conversion loss."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Panas hanya bisa dipakai dekat sumber; data Indonesia buruk.",
+       "en": "Heat must be used near the source; Indonesian data is poor."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Usaha pertanian dan wisata di sekitar lapangan panas bumi.",
+      "en": "Farm and tourism businesses near fields."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bukan pembangkit listrik.",
+       "en": "Not a power plant."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "Pengolahan gula aren, Lahendong",
+       "proyek_id": null
+      },
+      {
+       "nama": "Percontohan pengering dan rumah kaca, Patuha",
+       "proyek_id": null
+      },
+      {
+       "nama": "Kolam pemandian air panas",
+       "proyek_id": null
+      }
+     ],
+     "aturan": [
+      "uu-21-2014"
+     ],
+     "model_3d": [],
+     "istilah": []
+    },
+    {
+     "id": "pb-egs",
+     "dimensi": "cara",
+     "nama": {
+      "id": "Panas bumi direkayasa (EGS)",
+      "en": "Enhanced geothermal systems"
+     },
+     "arti": {
+      "id": "Rekahan dibuat di batuan panas yang kurang berair atau kurang tembus, lalu air dialirkan lewatnya.",
+      "en": "Fractures are created in hot, tight or dry rock and water is circulated through."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Sumur bor dan perekahan membuat jalur air; air kembali panas ke permukaan.",
+      "en": "Drilling and stimulation create a flow path and water returns hot."
+     },
+     "bagian_utama": [
+      {
+       "id": "Sumur injeksi dan produksi",
+       "en": "Injection and production wells"
+      },
+      {
+       "id": "Rekahan buatan",
+       "en": "Stimulated fractures"
+      },
+      {
+       "id": "Pembangkit biner",
+       "en": "Binary plant"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tidak bergantung pada reservoir alami.",
+       "en": "Does not rely on a natural reservoir."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Belum ada di Indonesia; biaya awal tinggi; risiko gempa kecil.",
+       "en": "None in Indonesia; high early costs; risk of small earthquakes."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Daerah berbatuan panas tanpa reservoir, setelah teknologinya lebih murah.",
+      "en": "Hot rock without a reservoir, once costs fall."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 50,
+       "rendah": null,
+       "tinggi": null,
+       "satuan": "USD/MWh",
+       "tahun": 2024,
+       "sumber": [
+        "iea-geo"
+       ],
+       "bukti": "proyeksi",
+       "ukuran": {
+        "id": "LCOE proyek baru 2035 menurut IEA, bila dukungan tepat menurunkan biaya 80 persen",
+        "en": "IEA LCOE for new projects in 2035, if the right support cuts costs by 80 percent"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Tidak ada proyek EGS Indonesia di data platform.",
+      "en": "No Indonesian EGS project in the platform data."
+     },
+     "aturan": [
+      "uu-21-2014"
+     ],
+     "model_3d": [
+      "unit-biner-orc"
+     ],
+     "istilah": [
+      "egs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bioenergi",
+   "nama": {
+    "id": "Bioenergi",
+    "en": "Bioenergy"
+   },
+   "topik": "/topik/bioenergi",
+   "jenis": [
+    {
+     "id": "biomassa-padat",
+     "dimensi": "bentuk",
+     "nama": {
+      "id": "Biomassa padat (PLTBm)",
+      "en": "Solid biomass power"
+     },
+     "arti": {
+      "id": "Limbah kayu, sawit, tebu, atau sekam dibakar untuk uap dan listrik.",
+      "en": "Wood, palm, cane or husk residues burned for steam and power."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Boiler membakar bahan, uap memutar turbin.",
+      "en": "A boiler burns the feed and steam turns a turbine."
+     },
+     "bagian_utama": [
+      {
+       "id": "Gudang bahan bakar",
+       "en": "Fuel yard"
+      },
+      {
+       "id": "Boiler",
+       "en": "Boiler"
+      },
+      {
+       "id": "Turbin uap",
+       "en": "Steam turbine"
+      },
+      {
+       "id": "Penangkap abu",
+       "en": "Ash filter"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa dijadwalkan selama bahan tersedia.",
+       "en": "Dispatchable while fuel lasts."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Pasokan mengikuti musim kebun dan tani; mengangkut jauh mahal.",
+       "en": "Supply follows harvest; long haulage is costly."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pabrik sawit dan gula.",
+      "en": "Palm and sugar mills."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Katalog ESDM tidak mengisi faktor kapasitas bioenergi.",
+       "en": "The ministry catalogue leaves bioenergy capacity factor blank."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 2280,
+       "rendah": 1480,
+       "tinggi": 2570,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "PLTBm, katalog ESDM",
+        "en": "biomass plant, ministry catalogue"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTBm Kuala Mandor",
+       "proyek_id": "pj_0018"
+      },
+      {
+       "nama": "PLTBm Tanjung Semanto (konstruksi)",
+       "proyek_id": "pj_0009"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [],
+     "istilah": [
+      "pltbg",
+      "pltbm"
+     ]
+    },
+    {
+     "id": "biogas",
+     "dimensi": "bentuk",
+     "nama": {
+      "id": "Biogas (PLTBg)",
+      "en": "Biogas"
+     },
+     "arti": {
+      "id": "Gas dari penguraian kotoran atau limbah cair tanpa udara.",
+      "en": "Gas from airless digestion of manure or wastewater."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Bakteri di tangki atau kolam tertutup menghasilkan metana untuk mesin gas atau kompor.",
+      "en": "Bacteria in a sealed tank or covered lagoon make methane for engines or stoves."
+     },
+     "bagian_utama": [
+      {
+       "id": "Digester",
+       "en": "Digester"
+      },
+      {
+       "id": "Penampung gas",
+       "en": "Gas holder"
+      },
+      {
+       "id": "Pembersih gas",
+       "en": "Gas cleaning"
+      },
+      {
+       "id": "Mesin gas",
+       "en": "Gas engine"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Mengurangi metana lepas dari limbah.",
+       "en": "Cuts methane escaping from waste."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Hasil turun bila pasokan limbah tidak rutin.",
+       "en": "Output drops if waste supply is irregular."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pabrik sawit (POME), peternakan, rumah tangga berternak.",
+      "en": "Palm mills, farms, households with cattle."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Katalog ESDM tidak mengisi faktor kapasitas bioenergi.",
+       "en": "The ministry catalogue leaves bioenergy capacity factor blank."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 2450,
+       "rendah": 1670,
+       "tinggi": 2310,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "PLTBg, katalog ESDM",
+        "en": "biogas plant, ministry catalogue"
+       },
+       "catatan": {
+        "id": "Lembar sumber menulis nilai tengah 2.450 di atas batas atasnya 2.310.",
+        "en": "The source sheet lists a central value of 2,450 above its own upper bound of 2,310."
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PLTBg Sei Mangkei (POME)",
+       "proyek_id": null,
+       "ket": {
+        "id": "Kapasitas 2,4 MW.",
+        "en": "Capacity 2.4 MW."
+       },
+       "sumber": [
+        "gnfi-pltbg"
+       ]
+      },
+      {
+       "nama": "PLTBg Aceh Tamiang (konstruksi)",
+       "proyek_id": "pj_0007"
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022",
+      "permen-esdm-5-2025"
+     ],
+     "model_3d": [
+      "digester-biogas"
+     ],
+     "istilah": [
+      "biogas",
+      "pltbg"
+     ]
+    },
+    {
+     "id": "biometana",
+     "dimensi": "bentuk",
+     "nama": {
+      "id": "Biometana (bio-CNG)",
+      "en": "Biomethane (bio-CNG)"
+     },
+     "arti": {
+      "id": "Biogas yang dimurnikan sampai setara gas bumi lalu dimampatkan.",
+      "en": "Biogas upgraded to gas quality and compressed."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "CO2 dan pengotor dibuang, metana dimampatkan ke tabung untuk dikirim.",
+      "en": "CO2 and impurities are removed and methane is compressed for delivery."
+     },
+     "bagian_utama": [
+      {
+       "id": "Digester",
+       "en": "Digester"
+      },
+      {
+       "id": "Unit pemurnian",
+       "en": "Upgrading unit"
+      },
+      {
+       "id": "Kompresor",
+       "en": "Compressor"
+      },
+      {
+       "id": "Tabung angkut",
+       "en": "Transport cylinders"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Menggantikan elpiji dan bahan bakar fosil di industri tanpa pipa.",
+       "en": "Replaces LPG and fossil fuels in industry without a pipeline."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Perlu pembeli dekat dan unit pemurnian.",
+       "en": "Needs a nearby buyer and an upgrading unit."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pabrik sawit dengan industri pemakai di dekatnya.",
+      "en": "Palm mills with industrial users nearby."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bahan bakar, bukan pembangkit listrik.",
+       "en": "A fuel, not a power plant."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "BioCNG Blangkahan",
+       "proyek_id": null,
+       "ket": {
+        "id": "Pabrik komersial pertama menurut ESDM (2024), bagian dari rencana 25 pabrik berkapasitas masing-masing 15.500 m3 per hari.",
+        "en": "The first commercial plant per the ministry (2024), part of a plan for 25 plants of 15,500 m3 per day each."
+       },
+       "sumber": [
+        "biocng"
+       ]
+      }
+     ],
+     "aturan": [],
+     "model_3d": [
+      "digester-biogas"
+     ],
+     "istilah": [
+      "biometana-bio-cng"
+     ]
+    },
+    {
+     "id": "biodiesel",
+     "dimensi": "cair",
+     "nama": {
+      "id": "Biodiesel",
+      "en": "Biodiesel"
+     },
+     "arti": {
+      "id": "Bahan bakar diesel dari minyak nabati yang dicampur solar.",
+      "en": "Diesel fuel from vegetable oil blended into fossil diesel."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Minyak sawit direaksikan dengan metanol menjadi FAME, lalu dicampur.",
+      "en": "Palm oil reacts with methanol into FAME and is blended."
+     },
+     "bagian_utama": [
+      {
+       "id": "Reaktor",
+       "en": "Reactor"
+      },
+      {
+       "id": "Pemurnian",
+       "en": "Purification"
+      },
+      {
+       "id": "Tangki campur",
+       "en": "Blending tanks"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Dipakai mesin diesel yang ada dan mengurangi impor solar.",
+       "en": "Runs in existing diesel engines and cuts diesel imports."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Bersaing dengan minyak pangan; risiko perluasan kebun.",
+       "en": "Competes with food oil; risk of plantation expansion."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Kendaraan, kapal, alat berat, dan PLTD.",
+      "en": "Vehicles, ships, heavy machines and diesel plants."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bahan bakar, bukan pembangkit listrik.",
+       "en": "A fuel, not a power plant."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "Mandat B50",
+       "proyek_id": null,
+       "ket": {
+        "id": "Berlaku 1 Juli 2026; stok B40 boleh disalurkan sampai 30 September 2026.",
+        "en": "In force from 1 July 2026; B40 stock may be distributed until 30 September 2026."
+       },
+       "sumber": [
+        "kontan-b50"
+       ]
+      }
+     ],
+     "aturan": [
+      "kepmen-esdm-257-k-2026",
+      "permen-esdm-4-2025"
+     ],
+     "model_3d": [],
+     "istilah": [
+      "biodiesel"
+     ]
+    },
+    {
+     "id": "bioetanol",
+     "dimensi": "cair",
+     "nama": {
+      "id": "Bioetanol",
+      "en": "Bioethanol"
+     },
+     "arti": {
+      "id": "Alkohol dari tetes tebu, singkong, atau jagung untuk campuran bensin.",
+      "en": "Alcohol from molasses, cassava or maize blended into petrol."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Gula difermentasi, lalu disuling dan dikeringkan.",
+      "en": "Sugars are fermented, then distilled and dehydrated."
+     },
+     "bagian_utama": [
+      {
+       "id": "Fermentor",
+       "en": "Fermenter"
+      },
+      {
+       "id": "Penyulingan",
+       "en": "Distillation"
+      },
+      {
+       "id": "Pengering etanol",
+       "en": "Dehydration"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa dicampur ke bensin.",
+       "en": "Blends into petrol."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Pasokan etanol jauh di bawah kebutuhan campuran.",
+       "en": "Ethanol supply is far below what blending needs."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Industri gula dan singkong.",
+      "en": "Sugar and cassava industries."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bahan bakar, bukan pembangkit listrik.",
+       "en": "A fuel, not a power plant."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": {
+        "id": "Rencana mandat E10",
+        "en": "Planned E10 mandate"
+       },
+       "proyek_id": null,
+       "ket": {
+        "id": "Ditargetkan 2027, paling lambat 2028. Pasokan sekitar 70.500 kl terhadap kebutuhan awal 400.000 sampai 500.000 kl.",
+        "en": "Targeted for 2027, no later than 2028. Supply is about 70,500 kl against an initial need of 400,000 to 500,000 kl."
+       },
+       "sumber": [
+        "kontan-e10",
+        "it-e10-2028"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-40-2023",
+      "permen-esdm-4-2025"
+     ],
+     "model_3d": [],
+     "istilah": [
+      "bioetanol"
+     ]
+    },
+    {
+     "id": "bioavtur",
+     "dimensi": "cair",
+     "nama": {
+      "id": "Bioavtur (SAF)",
+      "en": "Sustainable aviation fuel"
+     },
+     "arti": {
+      "id": "Avtur yang sebagian berasal dari minyak nabati atau minyak jelantah.",
+      "en": "Jet fuel partly made from vegetable or used cooking oil."
+     },
+     "golongan": "musiman",
+     "cara_kerja": {
+      "id": "Minyak jelantah diolah bersama minyak mentah di kilang (co-processing).",
+      "en": "Used cooking oil is co-processed with crude feed in a refinery."
+     },
+     "bagian_utama": [
+      {
+       "id": "Pengumpulan jelantah",
+       "en": "Used oil collection"
+      },
+      {
+       "id": "Unit hidrogenasi kilang",
+       "en": "Refinery hydrotreater"
+      },
+      {
+       "id": "Tangki avtur",
+       "en": "Jet fuel tanks"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Dipakai pesawat tanpa mengubah mesin.",
+       "en": "Used by aircraft without engine changes."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Pasokan jelantah terbatas; kadar bahan nabati masih kecil.",
+       "en": "Used oil supply is limited; bio share is still small."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Maskapai dan bandara.",
+      "en": "Airlines and airports."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bahan bakar, bukan pembangkit listrik.",
+       "en": "A fuel, not a power plant."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "Penerbangan Pelita Air Jakarta-Denpasar, Agustus 2025",
+       "proyek_id": null,
+       "ket": {
+        "id": "Sekitar 32 kL dari Kilang Cilacap, kandungan jelantah 2 sampai 3 persen.",
+        "en": "About 32 kL from Cilacap refinery, 2 to 3 percent used cooking oil."
+       },
+       "sumber": [
+        "saf-hp"
+       ]
+      }
+     ],
+     "aturan": [
+      "permen-esdm-4-2025"
+     ],
+     "model_3d": [],
+     "istilah": [
+      "bioavtur",
+      "saf"
+     ]
+    },
+    {
+     "id": "cofiring",
+     "dimensi": "cara",
+     "nama": {
+      "id": "Cofiring biomassa",
+      "en": "Biomass co-firing"
+     },
+     "arti": {
+      "id": "Sebagian batu bara di PLTU diganti biomassa.",
+      "en": "Part of the coal in a coal plant is replaced with biomass."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Serbuk kayu, pelet, atau limbah dicampur ke pasokan batu bara.",
+      "en": "Sawdust, pellets or residues are mixed into the coal feed."
+     },
+     "bagian_utama": [
+      {
+       "id": "Penerimaan biomassa",
+       "en": "Biomass receiving"
+      },
+      {
+       "id": "Pencampur",
+       "en": "Blender"
+      },
+      {
+       "id": "Penggiling",
+       "en": "Mill"
+      },
+      {
+       "id": "Boiler yang ada",
+       "en": "Existing boiler"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Memakai PLTU yang sudah ada dengan biaya tambahan kecil.",
+       "en": "Uses existing plants at low added cost."
+      }
+     ],
+     "batas": [
+      {
+       "id": "PLTU tetap membakar batu bara; asal dan keberlanjutan biomassa perlu dipantau.",
+       "en": "The plant still burns coal; biomass origin and sustainability need checking."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pemilik PLTU dan pemasok biomassa desa.",
+      "en": "Coal plant owners and village suppliers."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Mengikuti PLTU induk.",
+       "en": "Follows the host coal plant."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 160,
+       "rendah": 120,
+       "tinggi": 200,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "tambahan per kW PLTU untuk campuran 20 persen pelet kayu; rentang dari kolom ketidakpastian 2030",
+        "en": "added cost per kW of coal plant for a 20 percent wood pellet blend; range from the 2030 uncertainty column"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "Realisasi cofiring PLN Group 2025",
+       "proyek_id": null,
+       "ket": {
+        "id": "Sekitar 2,2 juta ton biomassa.",
+        "en": "About 2.2 million tonnes of biomass."
+       },
+       "sumber": [
+        "cofiring-rep"
+       ]
+      },
+      {
+       "nama": "PLTU Bangka Baru",
+       "proyek_id": null,
+       "ket": {
+        "id": "16.340 ton biomassa, April 2025.",
+        "en": "16,340 tonnes of biomass, April 2025."
+       },
+       "sumber": [
+        "listrik-nps-cofiring"
+       ]
+      },
+      {
+       "nama": "PLTU Kendari",
+       "proyek_id": null,
+       "ket": {
+        "id": "4.323 ton biomassa, April 2025.",
+        "en": "4,323 tonnes of biomass, April 2025."
+       },
+       "sumber": [
+        "listrik-nps-cofiring"
+       ]
+      }
+     ],
+     "aturan": [
+      "permen-esdm-12-2023"
+     ],
+     "model_3d": [],
+     "catatan": {
+      "id": "Porsi cofiring tidak dihitung sebagai kapasitas PLTU penuh.",
+      "en": "The co-fired share is not the plant full capacity."
+     },
+     "istilah": [
+      "cofiring-biomassa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sampah",
+   "nama": {
+    "id": "Energi dari sampah",
+    "en": "Waste to energy"
+   },
+   "topik": "/topik/sampah_energi",
+   "jenis": [
+    {
+     "id": "sampah-insinerasi",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Insinerasi (PSEL)",
+      "en": "Incineration"
+     },
+     "arti": {
+      "id": "Sampah kota dibakar untuk uap dan listrik.",
+      "en": "Municipal waste burned for steam and power."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Sampah dibakar di tungku; uap memutar turbin dan gas buang disaring.",
+      "en": "Waste burns in a grate furnace; steam drives a turbine and flue gas is cleaned."
+     },
+     "bagian_utama": [
+      {
+       "id": "Bunker sampah",
+       "en": "Waste bunker"
+      },
+      {
+       "id": "Tungku dan boiler",
+       "en": "Furnace and boiler"
+      },
+      {
+       "id": "Penyaring gas buang",
+       "en": "Flue gas cleaning"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Mengurangi volume sampah; program Perpres 109/2025 menetapkan harga beli PLN USD 0,20 per kWh selama 30 tahun.",
+       "en": "Shrinks waste volume; the Perpres 109/2025 programme fixes a utility price of USD 0.20 per kWh for 30 years."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Sampah basah menurunkan nilai kalor; emisi dan abu harus dikendalikan; program Perpres 109/2025 mensyaratkan pasokan minimal 1.000 ton per hari.",
+       "en": "Wet waste lowers heat value; emissions and ash must be controlled; the Perpres 109/2025 programme requires at least 1,000 t of waste a day."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Kota besar dengan pengangkutan sampah yang tertib.",
+      "en": "Large cities with reliable collection."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Katalog ESDM tidak mengisi faktor kapasitas.",
+       "en": "The ministry catalogue leaves capacity factor blank."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 5970,
+       "rendah": 4480,
+       "tinggi": 6180,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "PLTSa, katalog ESDM",
+        "en": "waste plant, ministry catalogue"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "PSEL Legok Nangka Bandung (konstruksi)",
+       "proyek_id": "pj_0043"
+      },
+      {
+       "nama": "PSEL Denpasar Raya (konstruksi)",
+       "proyek_id": "pj_0038"
+      }
+     ],
+     "aturan": [
+      "perpres-109-2025"
+     ],
+     "model_3d": [],
+     "sumber_kelebihan": [
+      "ashurst"
+     ],
+     "sumber_teks": [
+      "ashurst"
+     ],
+     "istilah": [
+      "insinerasi-mass-burn",
+      "psel"
+     ]
+    },
+    {
+     "id": "sampah-gas-tpa",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Gas TPA",
+      "en": "Landfill gas"
+     },
+     "arti": {
+      "id": "Metana dari timbunan sampah disedot lalu dibakar di mesin gas.",
+      "en": "Methane from buried waste is drawn off and burned in gas engines."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Pipa di dalam timbunan menyedot gas; gas dibersihkan lalu masuk mesin.",
+      "en": "Pipes in the fill draw gas, which is cleaned and fed to engines."
+     },
+     "bagian_utama": [
+      {
+       "id": "Pipa sumur gas",
+       "en": "Gas wells"
+      },
+      {
+       "id": "Penutup timbunan",
+       "en": "Cover"
+      },
+      {
+       "id": "Blower",
+       "en": "Blower"
+      },
+      {
+       "id": "Mesin gas",
+       "en": "Gas engine"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Menekan metana dari TPA lama.",
+       "en": "Cuts methane from old landfills."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Keluaran nyata bisa jauh di bawah rencana.",
+       "en": "Real output can be far below plan."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "TPA besar yang ditutup rapi.",
+      "en": "Large, well covered landfills."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Katalog ESDM tidak mengisi faktor kapasitas.",
+       "en": "The ministry catalogue leaves capacity factor blank."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 2900,
+       "rendah": 2640,
+       "tinggi": 3190,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "gas TPA, katalog ESDM",
+        "en": "landfill gas, ministry catalogue"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "TPA Bantargebang",
+       "proyek_id": null,
+       "ket": {
+        "id": "Sekitar 3 MW dari rencana sekitar 26 MW (jurnal 2023).",
+        "en": "About 3 MW against about 26 MW planned (2023 journal)."
+       },
+       "sumber": [
+        "esdm-lfg"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-109-2025"
+     ],
+     "model_3d": [],
+     "istilah": []
+    },
+    {
+     "id": "sampah-rdf",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Bahan bakar dari sampah (RDF)",
+      "en": "Refuse-derived fuel"
+     },
+     "arti": {
+      "id": "Sampah dipilah dan dikeringkan menjadi bahan bakar padat.",
+      "en": "Waste sorted and dried into a solid fuel."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Cacah, pilah, keringkan, lalu kirim ke pabrik semen atau PLTU.",
+      "en": "Shred, sort and dry, then ship to cement kilns or coal plants."
+     },
+     "bagian_utama": [
+      {
+       "id": "Pencacah",
+       "en": "Shredder"
+      },
+      {
+       "id": "Pemilah",
+       "en": "Sorter"
+      },
+      {
+       "id": "Pengering",
+       "en": "Dryer"
+      },
+      {
+       "id": "Gudang",
+       "en": "Store"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa dipakai di tanur semen atau PLTU yang sudah ada tanpa membangun pembangkit baru.",
+       "en": "Can be used in existing cement kilns or coal plants without building a new power plant."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Perlu pembeli tetap; bau bisa memicu penolakan warga.",
+       "en": "Needs a steady buyer; odour can trigger local opposition."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Kota dekat pabrik semen.",
+      "en": "Cities near cement plants."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bahan bakar, bukan pembangkit listrik.",
+       "en": "A fuel, not a power plant."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "RDF Cilacap",
+       "proyek_id": null,
+       "sumber": [
+        "mongabay-rdf-cilacap"
+       ]
+      },
+      {
+       "nama": "RDF Plant Rorotan, Jakarta",
+       "proyek_id": null,
+       "ket": {
+        "id": "Kapasitas 2.500 ton sampah per hari; uji coba dikurangi karena keluhan bau.",
+        "en": "2,500 t/day capacity; trials were scaled back after odour complaints."
+       },
+       "sumber": [
+        "idx-rorotan",
+        "metro-rorotan"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-109-2025"
+     ],
+     "model_3d": [],
+     "istilah": [
+      "rdf"
+     ]
+    },
+    {
+     "id": "sampah-gasifikasi",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Gasifikasi sampah atau biomassa",
+      "en": "Gasification"
+     },
+     "arti": {
+      "id": "Bahan padat dipanaskan dengan udara terbatas menjadi gas bakar.",
+      "en": "Solid feed heated with limited air into fuel gas."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Gas hasil gasifier dibersihkan lalu dibakar di mesin atau boiler.",
+      "en": "Gas from the gasifier is cleaned and burned in an engine or boiler."
+     },
+     "bagian_utama": [
+      {
+       "id": "Penyiapan umpan",
+       "en": "Feed preparation"
+      },
+      {
+       "id": "Gasifier",
+       "en": "Gasifier"
+      },
+      {
+       "id": "Pembersih gas",
+       "en": "Gas cleaning"
+      },
+      {
+       "id": "Mesin atau boiler",
+       "en": "Engine or boiler"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa berukuran lebih kecil daripada insinerator.",
+       "en": "Can be built smaller than incinerators."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Tar dan sampah campur mengganggu operasi.",
+       "en": "Tar and mixed waste disrupt operation."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Kota menengah atau industri dengan umpan seragam.",
+      "en": "Mid-size cities or industry with uniform feed."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Katalog ESDM tidak mengisi faktor kapasitas.",
+       "en": "The ministry catalogue leaves capacity factor blank."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "PLTSa Benowo, Surabaya",
+       "proyek_id": "pj_0051",
+       "sumber": [
+        "wekdm"
+       ]
+      },
+      {
+       "nama": "PLTSa Putri Cempo, Surakarta",
+       "proyek_id": "pj_0049",
+       "sumber": [
+        "wekdm"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-109-2025"
+     ],
+     "model_3d": [
+      "gasifier-biomassa"
+     ],
+     "istilah": []
+    }
+   ]
+  },
+  {
+   "id": "laut",
+   "nama": {
+    "id": "Laut",
+    "en": "Ocean"
+   },
+   "topik": "/topik/energi_laut",
+   "jenis": [
+    {
+     "id": "laut-bendung-pasang",
+     "dimensi": "jenis",
+     "nama": {
+      "id": "Bendung pasang surut",
+      "en": "Tidal barrage"
+     },
+     "arti": {
+      "id": "Bendungan di teluk yang memakai beda tinggi pasang dan surut.",
+      "en": "A dam across a bay using the tidal height difference."
+     },
+     "golongan": "teramalkan",
+     "cara_kerja": {
+      "id": "Air pasang ditampung lalu dilepas lewat turbin saat surut.",
+      "en": "High tide is held and released through turbines at low tide."
+     },
+     "bagian_utama": [
+      {
+       "id": "Bendung",
+       "en": "Barrage"
+      },
+      {
+       "id": "Pintu air",
+       "en": "Sluices"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbines"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Jadwal keluaran bisa diramal.",
+       "en": "Output schedule is predictable."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Butuh beda pasang besar; mengubah ekosistem teluk.",
+       "en": "Needs a large tidal range; alters the bay."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Teluk dengan pasang tinggi.",
+      "en": "Bays with high tides."
+     },
+     "faktor_kapasitas": {
+      "nilai": 35,
+      "rendah": 35,
+      "tinggi": 40,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Katalog ESDM, bendungan pasang surut, angka teoretis",
+       "en": "Ministry catalogue, tidal impoundment, theoretical figure"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 5800,
+       "rendah": 3100,
+       "tinggi": 8000,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "bendung pasang surut, katalog ESDM",
+        "en": "tidal impoundment, ministry catalogue"
+       }
+      },
+      {
+       "nilai": 5500,
+       "rendah": 2900,
+       "tinggi": 7500,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "ep-iesr23"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "bendung pasang surut",
+        "en": "tidal barrage"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "turbin-kaplan"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "laut-arus",
+     "dimensi": "jenis",
+     "nama": {
+      "id": "Arus laut",
+      "en": "Tidal stream"
+     },
+     "arti": {
+      "id": "Turbin bawah laut yang diputar arus pasang surut di selat.",
+      "en": "Underwater turbines turned by tidal currents in straits."
+     },
+     "golongan": "teramalkan",
+     "cara_kerja": {
+      "id": "Arus memutar rotor seperti turbin angin di dalam air.",
+      "en": "Current turns a rotor like an underwater wind turbine."
+     },
+     "bagian_utama": [
+      {
+       "id": "Rotor",
+       "en": "Rotor"
+      },
+      {
+       "id": "Fondasi atau pelampung",
+       "en": "Foundation or float"
+      },
+      {
+       "id": "Kabel bawah laut",
+       "en": "Subsea cable"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa diramal jam demi jam.",
+       "en": "Predictable hour by hour."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Pemasangan dan perawatan di arus kuat sulit; belum ada unit komersial di Indonesia.",
+       "en": "Work in strong currents is hard; no commercial unit in Indonesia."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Selat di Nusa Tenggara, misalnya Larantuka.",
+      "en": "Nusa Tenggara straits such as Larantuka."
+     },
+     "faktor_kapasitas": {
+      "nilai": 33,
+      "rendah": 33,
+      "tinggi": 40,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian",
+      "cakupan": {
+       "id": "Katalog ESDM, arus pasang surut",
+       "en": "Ministry catalogue, tidal stream"
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 5600,
+       "rendah": 3200,
+       "tinggi": 7500,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "arus pasang surut, katalog ESDM",
+        "en": "tidal stream, ministry catalogue"
+       }
+      },
+      {
+       "nilai": 5300,
+       "rendah": 3000,
+       "tinggi": 7100,
+       "satuan": "USD/kW",
+       "tahun": 2023,
+       "sumber": [
+        "ep-iesr23"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "kajian IESR untuk Indonesia",
+        "en": "IESR study for Indonesia"
+       }
+      },
+      {
+       "nilai": null,
+       "rendah": 5100,
+       "tinggi": 14600,
+       "satuan": "USD/kW",
+       "tahun": 2015,
+       "sumber": [
+        "ep-oes15"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "array pertama, survei pengembang OES 2015",
+        "en": "first arrays, OES 2015 developer survey"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [],
+     "istilah": [
+      "arus-laut"
+     ]
+    },
+    {
+     "id": "laut-ombak",
+     "dimensi": "jenis",
+     "nama": {
+      "id": "Ombak",
+      "en": "Wave"
+     },
+     "arti": {
+      "id": "Gerak naik turun ombak diubah menjadi listrik.",
+      "en": "Wave motion turned into electricity."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Kolom air berosilasi, pelampung, atau sirip menggerakkan turbin atau generator.",
+      "en": "Oscillating water columns, buoys or flaps drive a turbine or generator."
+     },
+     "bagian_utama": [
+      {
+       "id": "Penangkap gerak",
+       "en": "Capture device"
+      },
+      {
+       "id": "Turbin atau hidraulik",
+       "en": "Turbine or hydraulics"
+      },
+      {
+       "id": "Generator",
+       "en": "Generator"
+      },
+      {
+       "id": "Tambatan",
+       "en": "Mooring"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa ditaruh di pemecah gelombang.",
+       "en": "Can sit in breakwaters."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Teknologi belum matang; alat rusak oleh badai.",
+       "en": "Immature; devices suffer in storms."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pulau pesisir selatan yang memakai diesel.",
+      "en": "Diesel-fed south-coast islands."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": null,
+       "rendah": 4000,
+       "tinggi": 18100,
+       "satuan": "USD/kW",
+       "tahun": 2015,
+       "sumber": [
+        "ep-oes15"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "array pertama, survei pengembang OES 2015",
+        "en": "first arrays, OES 2015 developer survey"
+       }
+      },
+      {
+       "nilai": null,
+       "rendah": 2700,
+       "tinggi": 9100,
+       "satuan": "USD/kW",
+       "tahun": 2015,
+       "sumber": [
+        "ep-oes15"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "komersial pertama, survei pengembang OES 2015",
+        "en": "first commercial, OES 2015 developer survey"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "Percontohan OWC Baron, Gunungkidul (2004, 2006)",
+       "proyek_id": null
+      },
+      {
+       "nama": "Uji prototipe BRIN di Pangandaran",
+       "proyek_id": null
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [],
+     "istilah": []
+    },
+    {
+     "id": "laut-otec",
+     "dimensi": "jenis",
+     "nama": {
+      "id": "Panas laut (OTEC)",
+      "en": "Ocean thermal (OTEC)"
+     },
+     "arti": {
+      "id": "Beda suhu air permukaan dan air dalam dipakai untuk membangkitkan listrik.",
+      "en": "The temperature gap between surface and deep water makes power."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Air hangat menguapkan cairan kerja, air dingin mengembunkannya.",
+      "en": "Warm water boils a working fluid and cold water condenses it."
+     },
+     "bagian_utama": [
+      {
+       "id": "Pipa air dalam",
+       "en": "Deep water pipe"
+      },
+      {
+       "id": "Penukar panas",
+       "en": "Heat exchangers"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Anjungan",
+       "en": "Platform"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bisa berjalan sepanjang hari.",
+       "en": "Can run around the clock."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Belum ada pembangkit di Indonesia; pipa sangat panjang; biaya tinggi.",
+       "en": "No plant in Indonesia; very long pipes; high cost."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pulau tropis dengan laut dalam dekat pantai.",
+      "en": "Tropical islands with deep water close in."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": null,
+       "rendah": 25000,
+       "tinggi": 45000,
+       "satuan": "USD/kW",
+       "tahun": 2015,
+       "sumber": [
+        "ep-oes15"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "proyek pertama, survei pengembang OES 2015",
+        "en": "first projects, OES 2015 developer survey"
+       }
+      },
+      {
+       "nilai": null,
+       "rendah": 7000,
+       "tinggi": 13000,
+       "satuan": "USD/kW",
+       "tahun": 2015,
+       "sumber": [
+        "ep-oes15"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "komersial pertama, survei pengembang OES 2015",
+        "en": "first commercial, OES 2015 developer survey"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "Rencana percontohan OTEC 5 MW Bali Utara (status setelah 2019 tidak ditemukan)",
+       "proyek_id": null,
+       "sumber": [
+        "tp-otec19"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [],
+     "istilah": [
+      "otec"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hidrogen",
+   "nama": {
+    "id": "Hidrogen",
+    "en": "Hydrogen"
+   },
+   "topik": "/topik/hidrogen",
+   "jenis": [
+    {
+     "id": "h2-hijau",
+     "dimensi": "asal",
+     "nama": {
+      "id": "Hidrogen hijau",
+      "en": "Green hydrogen"
+     },
+     "arti": {
+      "id": "Hidrogen dari elektrolisis air dengan listrik terbarukan.",
+      "en": "Hydrogen from water electrolysis on renewable power."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Elektroliser memecah air menjadi hidrogen dan oksigen.",
+      "en": "An electrolyser splits water into hydrogen and oxygen."
+     },
+     "bagian_utama": [
+      {
+       "id": "Sumber listrik terbarukan",
+       "en": "Renewable supply"
+      },
+      {
+       "id": "Elektroliser",
+       "en": "Electrolyser"
+      },
+      {
+       "id": "Kompresor",
+       "en": "Compressor"
+      },
+      {
+       "id": "Tangki",
+       "en": "Storage"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Tanpa emisi bahan bakar fosil; elektroliser bisa jadi beban lentur.",
+       "en": "No fossil emissions; electrolysers can be flexible load."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Mahal dibanding hidrogen dari gas; butuh sekitar 55 kWh per kg.",
+       "en": "Costlier than gas-based hydrogen; about 55 kWh per kg."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pabrik pupuk, baja, dan kilang.",
+      "en": "Fertiliser, steel and refinery users."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bukan pembangkit listrik; jam operasi mengikuti pasokan.",
+       "en": "Not a power plant; operating hours follow supply."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": null,
+       "rendah": 4.3,
+       "tinggi": 8.3,
+       "satuan": "USD/kg",
+       "tahun": 2025,
+       "sumber": [
+        "dpr"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "LCOH di Indonesia menurut RHAN 2025, dikutip DPR",
+        "en": "Indonesian LCOH per RHAN 2025, cited by the parliament research unit"
+       }
+      }
+     ],
+     "contoh": [
+      {
+       "nama": "Pabrik hidrogen hijau PLN Muara Karang",
+       "proyek_id": null,
+       "ket": {
+        "id": "51 ton per tahun, beroperasi 2023.",
+        "en": "51 t a year, operating 2023."
+       },
+       "sumber": [
+        "mc"
+       ]
+      },
+      {
+       "nama": "Hidrogen hijau PLN Kamojang",
+       "proyek_id": null,
+       "ket": {
+        "id": "Dari listrik panas bumi.",
+        "en": "From geothermal power."
+       },
+       "sumber": [
+        "ibp-kamojang"
+       ]
+      }
+     ],
+     "aturan": [],
+     "model_3d": [
+      "elektroliser-pem"
+     ],
+     "sumber_teks": [
+      "jc-bnef"
+     ],
+     "istilah": [
+      "hidrogen-hijau"
+     ]
+    },
+    {
+     "id": "h2-abu",
+     "dimensi": "asal",
+     "nama": {
+      "id": "Hidrogen abu-abu",
+      "en": "Grey hydrogen"
+     },
+     "arti": {
+      "id": "Hidrogen dari gas bumi tanpa menangkap CO2.",
+      "en": "Hydrogen from natural gas with no CO2 capture."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Uap bertemu metana di reformer.",
+      "en": "Steam reforms methane."
+     },
+     "bagian_utama": [
+      {
+       "id": "Reformer",
+       "en": "Reformer"
+      },
+      {
+       "id": "Pemurni gas",
+       "en": "Gas purifier"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Teknologi matang.",
+       "en": "Mature technology."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Melepas CO2; bukan energi terbarukan.",
+       "en": "Releases CO2; not renewable."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pabrik pupuk dan kilang.",
+      "en": "Fertiliser plants and refineries."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bukan pembangkit listrik; jam operasi mengikuti pasokan.",
+       "en": "Not a power plant; operating hours follow supply."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "Pabrik urea (sebagian besar pasokan hidrogen Indonesia)",
+       "proyek_id": null,
+       "ket": {
+        "id": "Konsumsi 1,75 juta ton per tahun, 88 persen untuk urea (ESDM, 2026).",
+        "en": "1.75 Mt a year, 88 percent for urea (ministry, 2026)."
+       },
+       "sumber": [
+        "esdm175"
+       ]
+      }
+     ],
+     "aturan": [],
+     "model_3d": [],
+     "terbarukan": false,
+     "istilah": [
+      "hidrogen-abu-abu-biru"
+     ]
+    },
+    {
+     "id": "h2-biru",
+     "dimensi": "asal",
+     "nama": {
+      "id": "Hidrogen biru",
+      "en": "Blue hydrogen"
+     },
+     "arti": {
+      "id": "Hidrogen dari gas bumi dengan CO2 ditangkap dan disimpan.",
+      "en": "Hydrogen from gas with the CO2 captured and stored."
+     },
+     "golongan": "terus_menerus",
+     "cara_kerja": {
+      "id": "Seperti abu-abu, ditambah penangkapan karbon.",
+      "en": "As grey, plus carbon capture."
+     },
+     "bagian_utama": [
+      {
+       "id": "Reformer",
+       "en": "Reformer"
+      },
+      {
+       "id": "Pemurni gas",
+       "en": "Gas purifier"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Memakai pasokan gas yang ada.",
+       "en": "Uses existing gas supply."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Bergantung pada keberhasilan penyimpanan CO2; bukan energi terbarukan.",
+       "en": "Depends on CO2 storage working; not renewable."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pabrik pupuk dan kilang.",
+      "en": "Fertiliser plants and refineries."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Bukan pembangkit listrik; jam operasi mengikuti pasokan.",
+       "en": "Not a power plant; operating hours follow supply."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "Rencana amonia biru Pupuk Indonesia",
+       "proyek_id": null,
+       "ket": {
+        "id": "Target amonia biru 4,3 juta ton per tahun pada 2045.",
+        "en": "Target of 4.3 Mt of blue ammonia a year by 2045."
+       },
+       "sumber": [
+        "argus-pupuk-2045"
+       ]
+      }
+     ],
+     "aturan": [
+      "perpres-14-2024"
+     ],
+     "model_3d": [],
+     "terbarukan": false,
+     "istilah": []
+    }
+   ],
+   "catatan": {
+    "id": "Hidrogen pembawa energi, bukan sumber; hanya yang dari listrik terbarukan disebut hijau.",
+    "en": "Hydrogen carries energy rather than being a source; only renewable-powered hydrogen is called green."
+   }
+  },
+  {
+   "id": "penyimpanan",
+   "nama": {
+    "id": "Penyimpanan",
+    "en": "Storage"
+   },
+   "topik": "/topik/penyimpanan",
+   "jenis": [
+    {
+     "id": "baterai-lfp",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Baterai LFP",
+      "en": "LFP battery"
+     },
+     "arti": {
+      "id": "Baterai litium besi fosfat.",
+      "en": "Lithium iron phosphate battery."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Listrik mengisi sel secara kimia dan dilepas kembali lewat inverter.",
+      "en": "Power charges the cells chemically and is returned through an inverter."
+     },
+     "bagian_utama": [
+      {
+       "id": "Sel atau tumpukan",
+       "en": "Cells or stack"
+      },
+      {
+       "id": "Sistem pengelola",
+       "en": "Management system"
+      },
+      {
+       "id": "Inverter dua arah",
+       "en": "Two-way inverter"
+      },
+      {
+       "id": "Pendingin",
+       "en": "Cooling"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Lebih tahan panas dan tanpa nikel atau kobalt.",
+       "en": "More heat tolerant, no nickel or cobalt."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Lebih berat per kWh daripada NMC.",
+       "en": "Heavier per kWh than NMC."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Penyimpanan jaringan, pulau, dan rumah.",
+      "en": "Grid, island and home storage."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Penyimpanan tidak membangkitkan listrik.",
+       "en": "Storage does not generate."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 470,
+       "rendah": 350,
+       "tinggi": 540,
+       "satuan": "USD/kWh",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "Li-ion skala utilitas 4 jam, per kWh",
+        "en": "utility Li-ion, 4 hours, per kWh"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "rak-baterai-lfp",
+      "wadah-bess"
+     ],
+     "catatan": {
+      "id": "Angka katalog untuk Li-ion, tidak dipisah per kimia.",
+      "en": "Catalogue figure for Li-ion, not split by chemistry."
+     },
+     "efisiensi_bolak_balik": {
+      "nilai": 90,
+      "rendah": null,
+      "tinggi": null,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian"
+     },
+     "istilah": []
+    },
+    {
+     "id": "baterai-nmc",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Baterai NMC",
+      "en": "NMC battery"
+     },
+     "arti": {
+      "id": "Baterai litium dengan katode nikel, mangan, kobalt.",
+      "en": "Lithium battery with a nickel manganese cobalt cathode."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Listrik mengisi sel secara kimia dan dilepas kembali lewat inverter.",
+      "en": "Power charges the cells chemically and is returned through an inverter."
+     },
+     "bagian_utama": [
+      {
+       "id": "Sel atau tumpukan",
+       "en": "Cells or stack"
+      },
+      {
+       "id": "Sistem pengelola",
+       "en": "Management system"
+      },
+      {
+       "id": "Inverter dua arah",
+       "en": "Two-way inverter"
+      },
+      {
+       "id": "Pendingin",
+       "en": "Cooling"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Padat energi.",
+       "en": "Energy dense."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Lebih rentan panas berlebih dan memakai kobalt.",
+       "en": "More prone to thermal runaway and uses cobalt."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Kendaraan yang butuh bobot ringan.",
+      "en": "Vehicles needing low weight."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Penyimpanan tidak membangkitkan listrik.",
+       "en": "Storage does not generate."
+      }
+     },
+     "biaya": [
+      {
+       "nilai": 470,
+       "rendah": 350,
+       "tinggi": 540,
+       "satuan": "USD/kWh",
+       "tahun": 2023,
+       "sumber": [
+        "tdc"
+       ],
+       "bukti": "kajian",
+       "ukuran": {
+        "id": "Li-ion skala utilitas 4 jam, per kWh",
+        "en": "utility Li-ion, 4 hours, per kWh"
+       }
+      }
+     ],
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "wadah-bess"
+     ],
+     "catatan": {
+      "id": "Angka katalog untuk Li-ion, tidak dipisah per kimia.",
+      "en": "Catalogue figure for Li-ion, not split by chemistry."
+     },
+     "efisiensi_bolak_balik": {
+      "nilai": 90,
+      "rendah": null,
+      "tinggi": null,
+      "satuan": "persen",
+      "tahun": 2023,
+      "sumber": [
+       "tdc"
+      ],
+      "bukti": "kajian"
+     },
+     "istilah": []
+    },
+    {
+     "id": "baterai-natrium",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Baterai natrium-ion",
+      "en": "Sodium-ion battery"
+     },
+     "arti": {
+      "id": "Baterai yang memakai natrium, bukan litium.",
+      "en": "A battery using sodium instead of lithium."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Listrik mengisi sel secara kimia dan dilepas kembali lewat inverter.",
+      "en": "Power charges the cells chemically and is returned through an inverter."
+     },
+     "bagian_utama": [
+      {
+       "id": "Sel atau tumpukan",
+       "en": "Cells or stack"
+      },
+      {
+       "id": "Sistem pengelola",
+       "en": "Management system"
+      },
+      {
+       "id": "Inverter dua arah",
+       "en": "Two-way inverter"
+      },
+      {
+       "id": "Pendingin",
+       "en": "Cooling"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Bahan baku melimpah.",
+       "en": "Abundant materials."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Masih baru; padat energi lebih rendah.",
+       "en": "New; lower energy density."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Penyimpanan diam setelah harganya terbukti.",
+      "en": "Stationary storage once prices are proven."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Penyimpanan tidak membangkitkan listrik.",
+       "en": "Storage does not generate."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [],
+     "istilah": []
+    },
+    {
+     "id": "baterai-aliran",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Baterai aliran",
+      "en": "Flow battery"
+     },
+     "arti": {
+      "id": "Energi disimpan dalam cairan elektrolit di tangki.",
+      "en": "Energy stored in liquid electrolyte in tanks."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Listrik mengisi sel secara kimia dan dilepas kembali lewat inverter.",
+      "en": "Power charges the cells chemically and is returned through an inverter."
+     },
+     "bagian_utama": [
+      {
+       "id": "Tangki elektrolit",
+       "en": "Electrolyte tanks"
+      },
+      {
+       "id": "Tumpukan sel",
+       "en": "Cell stack"
+      },
+      {
+       "id": "Pompa",
+       "en": "Pumps"
+      },
+      {
+       "id": "Inverter dua arah",
+       "en": "Two-way inverter"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Lama simpan bisa diperbesar dengan menambah tangki; umur siklus panjang.",
+       "en": "Add tanks for longer duration; long cycle life."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Besar, berat, efisiensi lebih rendah.",
+       "en": "Bulky, heavy, less efficient."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Penyimpanan berjam-jam di lahan luas.",
+      "en": "Many-hour storage with space."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Penyimpanan tidak membangkitkan listrik.",
+       "en": "Storage does not generate."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [],
+     "istilah": []
+    },
+    {
+     "id": "simpan-pompa",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Penyimpanan pompa",
+      "en": "Pumped storage"
+     },
+     "arti": {
+      "id": "Listrik disimpan sebagai air di waduk atas.",
+      "en": "Power stored as water in an upper reservoir."
+     },
+     "golongan": "penyeimbang",
+     "kelebihan": [
+      {
+       "id": "Umur panjang dan daya besar.",
+       "en": "Long life and large power."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Butuh dua waduk beda tinggi.",
+       "en": "Needs two reservoirs at different heights."
+      }
+     ],
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Penyimpanan tidak membangkitkan listrik.",
+       "en": "Storage does not generate."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "Upper Cisokan (konstruksi)",
+       "proyek_id": "pj_0289"
+      }
+     ],
+     "aturan": [],
+     "model_3d": [],
+     "lihat": "plta-pompa",
+     "istilah": []
+    },
+    {
+     "id": "simpan-termal",
+     "dimensi": "teknologi",
+     "nama": {
+      "id": "Penyimpanan panas dan dingin",
+      "en": "Thermal storage"
+     },
+     "arti": {
+      "id": "Energi disimpan sebagai air dingin, es, air panas, atau garam leleh.",
+      "en": "Energy stored as chilled water, ice, hot water or molten salt."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Tangki diisi saat listrik murah atau surya berlimpah, dipakai kemudian.",
+      "en": "A tank is charged when power is cheap or solar is plentiful and used later."
+     },
+     "bagian_utama": [
+      {
+       "id": "Tangki berinsulasi",
+       "en": "Insulated tank"
+      },
+      {
+       "id": "Media simpan",
+       "en": "Storage medium"
+      },
+      {
+       "id": "Penukar panas",
+       "en": "Heat exchanger"
+      },
+      {
+       "id": "Pompa",
+       "en": "Pump"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Murah untuk kebutuhan yang memang panas atau dingin.",
+       "en": "Cheap where the need is heat or cold."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Hanya cocok bila pemakaiannya panas atau dingin, kecuali skala pembangkit surya termal.",
+       "en": "Suits heat or cooling demand only, except in solar thermal plants."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Gedung ber-AC besar, hotel, pabrik makanan.",
+      "en": "Large cooled buildings, hotels, food plants."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Penyimpanan tidak membangkitkan listrik.",
+       "en": "Storage does not generate."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [],
+     "contoh_alasan": {
+      "id": "Belum ada contoh Indonesia yang tercatat di data platform.",
+      "en": "No Indonesian example recorded in the platform data."
+     },
+     "aturan": [],
+     "model_3d": [],
+     "istilah": []
+    }
+   ],
+   "catatan": {
+    "id": "Penyimpanan dihitung terpisah dari kapasitas energi terbarukan.",
+    "en": "Storage is counted apart from renewable capacity."
+   }
+  },
+  {
+   "id": "hibrida",
+   "nama": {
+    "id": "Hibrida",
+    "en": "Hybrid"
+   },
+   "topik": "/topik/hibrida",
+   "jenis": [
+    {
+     "id": "hibrida-surya-angin",
+     "dimensi": "pasangan",
+     "nama": {
+      "id": "Hibrida surya dan angin",
+      "en": "Solar-wind hybrid"
+     },
+     "arti": {
+      "id": "PLTS dan PLTB berbagi baterai atau sambungan.",
+      "en": "Solar and wind sharing a battery or grid link."
+     },
+     "golongan": "naik_turun",
+     "cara_kerja": {
+      "id": "Keduanya masuk satu bus listrik; pengatur memilih pemakaian dan pengisian.",
+      "en": "Both feed one bus and a controller balances use and charging."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Turbin",
+       "en": "Turbine"
+      },
+      {
+       "id": "Baterai",
+       "en": "Battery"
+      },
+      {
+       "id": "Pengatur",
+       "en": "Controller"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Hitungan platform dari data iklim NASA POWER: di Sumba bagian selatan timur pola bulanan surya dan angin berlawanan (korelasi -0,61).",
+       "en": "Platform calculation from NASA POWER climate data: in south-east Sumba monthly solar and wind move in opposite directions (correlation -0.61)."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Saling isi tidak berlaku di semua lokasi; beberapa turbin desa bermasalah.",
+       "en": "Complementarity is site specific; some village turbines have had trouble."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pesisir berangin tanpa jaringan.",
+      "en": "Windy off-grid coasts."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "PLTH Pantai Baru Pandansimo, Bantul (surya 34 kW, angin 56 kW; kinerja belum maksimal)",
+       "proyek_id": null,
+       "sumber": [
+        "hb46"
+       ]
+      },
+      {
+       "nama": "Sistem hibrida Nemberala, Rote (kondisi kini tidak diketahui)",
+       "proyek_id": null
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "turbin-angin",
+      "rak-baterai-lfp"
+     ],
+     "sumber_kelebihan": [
+      "hb46"
+     ],
+     "sumber_teks": [
+      "hb46"
+     ],
+     "istilah": []
+    },
+    {
+     "id": "hibrida-surya-diesel",
+     "dimensi": "pasangan",
+     "nama": {
+      "id": "Hibrida surya, baterai, dan diesel",
+      "en": "Solar-battery-diesel hybrid"
+     },
+     "arti": {
+      "id": "PLTS dan baterai mengurangi jam jalan genset.",
+      "en": "Solar and battery cut diesel generator hours."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Surya memasok siang, baterai menahan naik turun, genset menyala bila perlu.",
+      "en": "Solar serves daytime, the battery smooths, the diesel starts when needed."
+     },
+     "bagian_utama": [
+      {
+       "id": "Modul",
+       "en": "Modules"
+      },
+      {
+       "id": "Baterai",
+       "en": "Battery"
+      },
+      {
+       "id": "Genset",
+       "en": "Generator"
+      },
+      {
+       "id": "Pengatur sistem",
+       "en": "System controller"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Menghemat solar dan tetap andal.",
+       "en": "Saves diesel and stays reliable."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Masih memakai bahan bakar; pengaturan yang buruk membuat genset boros.",
+       "en": "Still burns fuel; poor control wastes diesel."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Pulau dan tambang yang memakai PLTD.",
+      "en": "Diesel-fed islands and mines."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "contoh": [
+      {
+       "nama": "PLTS hibrid 1,3 MWp Selayar (2021)",
+       "proyek_id": null,
+       "sumber": [
+        "s-selayar"
+       ]
+      },
+      {
+       "nama": {
+        "id": "Rencana dedieselisasi 10 lokasi terisolasi Sulawesi Tengah",
+        "en": "Planned diesel replacement at 10 isolated sites in Central Sulawesi"
+       },
+       "proyek_id": null,
+       "sumber": [
+        "s-sulteng"
+       ],
+       "ket": {
+        "id": "Potensi 60 MWp surya dan baterai 200 MWh (2026).",
+        "en": "Potential of 60 MWp solar with a 200 MWh battery (2026)."
+       }
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "genset",
+      "rak-baterai-lfp"
+     ],
+     "istilah": [],
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk sistem hibrida utuh di sumber yang dibaca.",
+      "en": "No open cost figure for a complete hybrid system in the sources read."
+     }
+    },
+    {
+     "id": "hibrida-surya-air",
+     "dimensi": "pasangan",
+     "nama": {
+      "id": "Hibrida surya dan air",
+      "en": "Solar-hydro hybrid"
+     },
+     "arti": {
+      "id": "PLTS, sering terapung, dipasangkan dengan PLTA di waduk atau sambungan yang sama.",
+      "en": "Solar, often floating, paired with a hydro plant on the same reservoir or link."
+     },
+     "golongan": "penyeimbang",
+     "cara_kerja": {
+      "id": "Siang hari surya menghemat air, air dipakai saat surya turun.",
+      "en": "By day solar saves water, used when solar drops."
+     },
+     "bagian_utama": [
+      {
+       "id": "PLTS terapung",
+       "en": "Floating solar"
+      },
+      {
+       "id": "PLTA",
+       "en": "Hydro plant"
+      },
+      {
+       "id": "Gardu bersama",
+       "en": "Shared substation"
+      },
+      {
+       "id": "Pengatur operasi",
+       "en": "Dispatch control"
+      }
+     ],
+     "kelebihan": [
+      {
+       "id": "Memakai waduk dan jaringan yang ada.",
+       "en": "Uses the existing reservoir and grid."
+      }
+     ],
+     "batas": [
+      {
+       "id": "Manfaat hanya penuh bila operasinya diatur bersama.",
+       "en": "Full benefit needs joint operation."
+      }
+     ],
+     "cocok_untuk": {
+      "id": "Waduk PLTA besar.",
+      "en": "Large hydro reservoirs."
+     },
+     "faktor_kapasitas": {
+      "nilai": null,
+      "alasan": {
+       "id": "Belum ada angka untuk jenis ini di sumber yang dibaca.",
+       "en": "No figure for this type in the sources read."
+      }
+     },
+     "biaya": null,
+     "biaya_alasan": {
+      "id": "Belum ada biaya terbuka untuk jenis ini di sumber yang dibaca.",
+      "en": "No open cost figure for this type in the sources read."
+     },
+     "contoh": [
+      {
+       "nama": "PLTS Terapung Cirata di waduk PLTA Cirata",
+       "proyek_id": "pj_0334",
+       "ket": {
+        "id": "Berbagi waduk; operasi bersama tidak diklaim di sini.",
+        "en": "Shares the reservoir; joint dispatch is not claimed here."
+       }
+      }
+     ],
+     "aturan": [
+      "perpres-112-2022"
+     ],
+     "model_3d": [
+      "modul-surya",
+      "turbin-francis"
+     ],
+     "istilah": []
+    }
+   ]
+  }
+ ]
+}

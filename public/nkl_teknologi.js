@@ -1,6 +1,6 @@
 /* /nuklir, tab Teknologi dan vendor: ThorCon (garam cair thorium), SMR NuScale, Holtec, KHNP, PLTN terapung Rosatom; saringan jenis; pelajaran dari proyek SMR luar negeri; kartu butir energi baru. */
 import { B, t, ex, esc, ikon, tx, buktiS, sumberLink, kakiSumber, tabel, kosongTab, catatan, pil, bendera, namaNegara, orgLogoSel, enbBaris, enbKartu, butir, idSumber, siapTautan, naikkan } from "/nkl_umum.js";
-import { nanti } from "/inti/umum.js";
+import { nanti, galatHtml } from "/inti/umum.js";
 
 let jn = "";
 const JENIS = ["", "smr", "msr", "terapung"];
@@ -26,10 +26,13 @@ export function mulai(el) {
   const enb = ["nk-thorcon", "nk-smr-as-kr", "nk-rosatom"].map((id) => enbKartu(enbBaris(id))).join("");
   el.innerHTML = [
     ex({ id: "nkl-t-vendor", ikon: "pabrik", topik: t("nkl.t.ey.vendor"), judulHtml: esc(t("nkl.t.j.vendor", { n: V.length })), subHtml: esc(t("nkl.t.s.vendor")), isiHtml: `<div class="rg3-chips" role="group" aria-label="${esc(t("nkl.t.f"))}">${chips}</div><div id="nkl-t-tab"></div>${catatan("nkl.t.n.vendor")}`, kakiHtml: kakiSumber(V.flatMap(idSumber)) }),
+    `<div id="nkl-mikro"></div>`,
     ex({ id: "nkl-t-pelajaran", ikon: "peringatan", topik: t("nkl.t.ey.pel"), judulHtml: esc(t("nkl.t.j.pel")), subHtml: esc(t("nkl.t.s.pel")), isiHtml: butir([B.nk.teknologi.pelajaran], "peringatan"), kakiHtml: kakiSumber(["nuscale", "nuscale2"]) }),
     ex({ id: "nkl-t-enb", ikon: "energi-baru", topik: t("nkl.t.ey.enb"), judulHtml: esc(t("nkl.t.j.enb")), subHtml: esc(t("nkl.t.s.enb")), isiHtml: `<div class="nkl-enb-kisi">${enb}</div>` }),
   ].join("");
   tabVendor();
+  const mikro = el.querySelector("#nkl-mikro");
+  import("/nkl_mikro.js").then((m) => m.mulai(mikro)).catch((e) => { console.error(e); mikro.innerHTML = galatHtml("umum"); });
   el.querySelector(".rg3-chips").addEventListener("click", (e) => {
     const b = e.target.closest("[data-jn]"); if (!b) return;
     jn = b.dataset.jn; for (const x of el.querySelectorAll("[data-jn]")) x.setAttribute("aria-pressed", String(x.dataset.jn === jn));

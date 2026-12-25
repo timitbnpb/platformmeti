@@ -29,3 +29,4 @@
 .nkl-org-baris{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:12px}
 @media (max-width:899px){.nkl-pemain-kisi,.nkl-enb-kisi{grid-template-columns:minmax(0,1fr)}}
 @media (max-width:640px){.nkl-lin li{grid-template-columns:minmax(0,1fr)}}
+#nkl-mikro .jm-tabel tbody :is(th,td:last-child){grid-column:1/-1}

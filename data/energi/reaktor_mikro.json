@@ -1,0 +1,1011 @@
+{
+ "id": "reaktor_mikro",
+ "versi": 1,
+ "diperbarui": "2026-12-25",
+ "golongan_energi": {
+  "id": "Nuklir bukan energi terbarukan; dihitung terpisah.",
+  "en": "Nuclear is not renewable energy; counted separately."
+ },
+ "judul": {
+  "id": "Reaktor mikro: mungkinkah di Indonesia",
+  "en": "Microreactors: are they possible in Indonesia"
+ },
+ "jawaban": {
+  "status": "analisis",
+  "teks": {
+   "id": "Bisa, tetapi belum dalam waktu dekat. Sampai 25 Desember 2026 belum diketahui ada satu pun reaktor mikro komersial yang menjual listrik, dan Indonesia belum punya izin desain atau tapak untuk kelas ini. Perkiraan paling awal yang masuk akal untuk unit pertama di Indonesia adalah pertengahan 2030-an (Hipotesis), sesudah rancangan yang sama beroperasi di negara asal.",
+   "en": "Possible, but not soon. As of 25 December 2026 no commercial microreactor is known to be selling power, and Indonesia has no design or site licence for this class. The earliest plausible first unit in Indonesia is the mid 2030s (Hypothesis), after the same design runs in its home country."
+  },
+  "syarat": [
+   {
+    "id": "Satu rancangan sudah berizin komersial dan beroperasi di negara asal, dengan biaya terukur.",
+    "en": "One design is commercially licensed and operating in its home country, with measured cost."
+   },
+   {
+    "id": "Bapeten menerbitkan ketentuan desain dan izin untuk reaktor mikro; yang ada baru pernyataan bahwa penyesuaian aturan sudah diidentifikasi.",
+    "en": "Bapeten issues design and licensing rules for microreactors; so far only a statement that needed adjustments have been identified."
+   },
+   {
+    "id": "Badan pelaksana program nuklir (NEPIO) terbentuk dan tanggung jawab kerugian nuklir berlaku untuk unit kecil.",
+    "en": "The nuclear programme body (NEPIO) exists and nuclear liability covers small units."
+   },
+   {
+    "id": "Kontrak bahan bakar seumur unit, termasuk pengembalian bahan bakar bekas, tertulis sebelum pembelian.",
+    "en": "A lifetime fuel contract, including spent fuel take-back, is signed before purchase."
+   },
+   {
+    "id": "Lokasi punya beban yang stabil sekitar ukuran unit, misalnya tambang atau kawasan industri, bukan desa bermuatan puncak malam.",
+    "en": "The site has a steady load close to unit size, such as a mine or industrial estate, not a village with an evening peak."
+   }
+  ],
+  "belum_terbukti": [
+   {
+    "id": "Biaya unit nyata. Semua angka masih perkiraan rekayasa.",
+    "en": "Real unit cost. All figures are still engineering estimates."
+   },
+   {
+    "id": "Operasi komersial bertahun-tahun tanpa isi ulang.",
+    "en": "Years of commercial operation without refuelling."
+   },
+   {
+    "id": "Operasi dengan staf sedikit atau dari jarak jauh yang disetujui regulator.",
+    "en": "Regulator-approved remote or lightly staffed operation."
+   },
+   {
+    "id": "Pasokan HALEU komersial di luar Rusia dalam jumlah besar.",
+    "en": "Large-scale commercial HALEU supply outside Russia."
+   },
+   {
+    "id": "Produksi pabrik berseri yang menjadi dasar angka NOAK.",
+    "en": "The serial factory production behind NOAK figures."
+   }
+  ]
+ },
+ "definisi": {
+  "teks": {
+   "id": "Departemen Energi AS mencirikan reaktor mikro: dibuat di pabrik, bisa diangkut truk, kapal, pesawat, atau kereta, dan mengatur diri; umur teras sampai 10 tahun. BRIN dalam pertemuan IAEA (Mei 2026) memakai batas di bawah 10 MWe.",
+   "en": "The US DOE describes microreactors as factory built, transportable by truck, ship, plane or rail, and self-adjusting; core life up to 10 years. BRIN, at the May 2026 IAEA meeting, used a limit below 10 MWe."
+  },
+  "batas_mwe": {
+   "nilai": 10,
+   "satuan": "MWe",
+   "tahun": 2026,
+   "sumber": {
+    "judul": "BRIN: Pengembangan reaktor nuklir mikro, Indonesia belum terlalu tertinggal (3 Jul 2026)",
+    "penerbit": "Niaga.Asia (siaran BRIN)",
+    "tahun": 2026,
+    "url": "https://www.niaga.asia/brin-pengembangan-reaktor-nuklir-mikro-indonesia-belum-terlalu-tertinggal/",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   }
+  },
+  "umur_teras_maks": {
+   "nilai": 10,
+   "satuan": "tahun",
+   "tahun": 2026,
+   "sumber": {
+    "judul": "What is a Nuclear Microreactor?",
+    "penerbit": "U.S. Department of Energy",
+    "tahun": 2026,
+    "url": "https://www.energy.gov/ne/articles/what-nuclear-microreactor",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "resmi"
+   }
+  }
+ },
+ "status_kategori": {
+  "beroperasi-komersial": {
+   "nilai": null,
+   "alasan": {
+    "id": "belum ada yang diketahui.",
+    "en": "none known."
+   }
+  },
+  "catatan": {
+   "id": "Kritis daya nol berarti reaksi berantai tercapai, bukan listrik tersedia.",
+   "en": "Zero-power criticality means a chain reaction, not available electricity."
+  }
+ },
+ "rancangan": [
+  {
+   "k": "elena_am",
+   "nama": "Elena-AM",
+   "iso2": "RU",
+   "status": "dibangun",
+   "daya_mwe": {
+    "nilai": 0.4,
+    "satuan": "MWe",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "Construction of pilot Elena-AM microreactor 'under way' (Nov 2026)",
+     "penerbit": "World Nuclear News",
+     "tahun": 2026,
+     "url": "https://www.world-nuclear-news.org/articles/construction-of-pilot-elena-am-microreactor-under-way",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    }
+   },
+   "daya_mwt": null,
+   "pengayaan": null,
+   "isi_ulang_tahun": null,
+   "keterangan": {
+    "id": "Strategi Arktik Rusia menyebut konstruksi berjalan di Yakutia; panas sampai 14 MW; belum ada tanggal selesai.",
+    "en": "Russia's Arctic strategy says construction is under way in Yakutia; up to 14 MW of heat; no completion date."
+   },
+   "sumber": {
+    "judul": "Construction of pilot Elena-AM microreactor 'under way' (Nov 2026)",
+    "penerbit": "World Nuclear News",
+    "tahun": 2026,
+    "url": "https://www.world-nuclear-news.org/articles/construction-of-pilot-elena-am-microreactor-under-way",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   }
+  },
+  {
+   "k": "shelf_m",
+   "nama": "Shelf-M",
+   "iso2": "RU",
+   "status": "disiapkan",
+   "daya_mwe": {
+    "nilai": 10,
+    "satuan": "MWe",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "Rosatom advances Shelf-M SMR (17 Jul 2026)",
+     "penerbit": "Nuclear Engineering International",
+     "tahun": 2026,
+     "url": "https://www.neimagazine.com/news/rosatom-advances-shelf-m-smr/",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    }
+   },
+   "daya_mwt": {
+    "nilai": 35,
+    "satuan": "MWt",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "Rosatom advances Shelf-M SMR (17 Jul 2026)",
+     "penerbit": "Nuclear Engineering International",
+     "tahun": 2026,
+     "url": "https://www.neimagazine.com/news/rosatom-advances-shelf-m-smr/",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    }
+   },
+   "pengayaan": null,
+   "isi_ulang_tahun": 8,
+   "keterangan": {
+    "id": "Tambang emas Sovinoye, Chukotka: uji komponen 2026, modul dikirim 2027, kritis dan tersambung 2030, komersial 2032. Kajian investasi selesai; konstruksi belum dilaporkan.",
+    "en": "Sovinoye gold mine, Chukotka: component tests 2026, module delivery 2027, start-up and grid connection 2030, commercial 2032. Investment case finished; no construction reported."
+   },
+   "sumber": {
+    "judul": "Rosatom advances Shelf-M SMR (17 Jul 2026)",
+    "penerbit": "Nuclear Engineering International",
+    "tahun": 2026,
+    "url": "https://www.neimagazine.com/news/rosatom-advances-shelf-m-smr/",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   }
+  },
+  {
+   "k": "evinci",
+   "nama": "Westinghouse eVinci",
+   "iso2": "US",
+   "status": "kritis-uji",
+   "daya_mwe": {
+    "nilai": 5,
+    "satuan": "MWe",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "eVinci microreactor",
+     "penerbit": "Westinghouse Electric",
+     "tahun": 2026,
+     "url": "https://www.westinghousenuclear.com/evinci",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "klaim-pabrikan"
+    }
+   },
+   "daya_mwt": {
+    "nilai": 15,
+    "satuan": "MWt",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "eVinci microreactor",
+     "penerbit": "Westinghouse Electric",
+     "tahun": 2026,
+     "url": "https://www.westinghousenuclear.com/evinci",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "klaim-pabrikan"
+    }
+   },
+   "pengayaan": {
+    "nilai": 19.75,
+    "satuan": "% U-235",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "eVinci microreactor",
+     "penerbit": "Westinghouse Electric",
+     "tahun": 2026,
+     "url": "https://www.westinghousenuclear.com/evinci",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "klaim-pabrikan"
+    }
+   },
+   "isi_ulang_tahun": 8,
+   "keterangan": {
+    "id": "Uji kritis bersuhu tinggi di Nevada (3 Sep 2026). Belum menghasilkan listrik; tanggal komersial tidak disebut. Angka daya dan isi ulang adalah klaim pabrikan.",
+    "en": "High-temperature criticality test in Nevada (3 Sep 2026). No electricity yet; no commercial date given. Output and refuelling figures are vendor claims."
+   },
+   "sumber": {
+    "judul": "eVinci microreactor",
+    "penerbit": "Westinghouse Electric",
+    "tahun": 2026,
+    "url": "https://www.westinghousenuclear.com/evinci",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "klaim-pabrikan"
+   }
+  },
+  {
+   "k": "kaleidos",
+   "nama": "Radiant Kaleidos",
+   "iso2": "US",
+   "status": "kritis-uji",
+   "daya_mwe": {
+    "nilai": null,
+    "alasan": {
+     "id": "Sumber tidak menyebut daya listriknya.",
+     "en": "Electric output is not stated in the sources opened."
+    }
+   },
+   "daya_mwt": null,
+   "pengayaan": null,
+   "isi_ulang_tahun": null,
+   "keterangan": {
+    "id": "Kritis di fasilitas DOME, Idaho (Des 2026). Uji daya penuh 150 jam direncanakan.",
+    "en": "Critical in the DOME facility, Idaho (Dec 2026). A 150-hour full-power test is planned."
+   },
+   "sumber": {
+    "judul": "Radiant microreactor achieving criticality (16 Des 2026)",
+    "penerbit": "U.S. Department of Energy",
+    "tahun": 2026,
+    "url": "https://www.energy.gov/ne/articles/department-energys-office-nuclear-energy-celebrates-radiant-microreactor-achieving",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "resmi"
+   }
+  },
+  {
+   "k": "antares",
+   "nama": "Antares Mark-0 / R1",
+   "iso2": "US",
+   "status": "kritis-uji",
+   "daya_mwe": {
+    "nilai": null,
+    "alasan": {
+     "id": "Sumber tidak menyebut daya listriknya.",
+     "en": "Electric output is not stated in the sources opened."
+    }
+   },
+   "daya_mwt": null,
+   "pengayaan": {
+    "id": "HALEU TRISO di bawah 20%",
+    "en": "HALEU TRISO below 20%"
+   },
+   "isi_ulang_tahun": null,
+   "keterangan": {
+    "id": "Mark-0 kritis daya nol (Jun 2026), tanpa sistem listrik. Listrik ditargetkan 2027; produk R1 0,1 sampai 1 MWe ditargetkan 2028.",
+    "en": "Mark-0 reached zero-power criticality (Jun 2026) without power conversion. Electricity targeted for 2027; the 0.1 to 1 MWe R1 for 2028."
+   },
+   "sumber": {
+    "judul": "Antares Mark-0 achieves criticality (Jun 2026)",
+    "penerbit": "POWER Magazine",
+    "tahun": 2026,
+    "url": "https://www.powermag.com/antares-mark-0-becomes-first-advanced-nuclear-reactor-to-achieve-criticality-under-doe-pilot-program/",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   }
+  },
+  {
+   "k": "marvel",
+   "nama": "MARVEL",
+   "iso2": "US",
+   "status": "kritis-uji",
+   "daya_mwe": {
+    "nilai": null,
+    "alasan": {
+     "id": "Sumber tidak menyebut daya listriknya.",
+     "en": "Electric output is not stated in the sources opened."
+    }
+   },
+   "daya_mwt": {
+    "nilai": 0.085,
+    "satuan": "MWt",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "DOE's MARVEL Microreactor Achieves Criticality (18 Des 2026)",
+     "penerbit": "U.S. Department of Energy",
+     "tahun": 2026,
+     "url": "https://www.energy.gov/node/4861960",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   },
+   "pengayaan": null,
+   "isi_ulang_tahun": null,
+   "keterangan": {
+    "id": "Reaktor uji, kritis daya nol 17 Des 2026 tanpa sirkulasi pendingin. Bukan produk komersial.",
+    "en": "Test reactor, zero-power critical on 17 Dec 2026 without coolant flow. Not a commercial product."
+   },
+   "sumber": {
+    "judul": "DOE's MARVEL Microreactor Achieves Criticality (18 Des 2026)",
+    "penerbit": "U.S. Department of Energy",
+    "tahun": 2026,
+    "url": "https://www.energy.gov/node/4861960",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "resmi"
+   }
+  },
+  {
+   "k": "pele",
+   "nama": "Project Pele (BWXT)",
+   "iso2": "US",
+   "status": "dirakit",
+   "daya_mwe": {
+    "nilai": null,
+    "alasan": {
+     "id": "Sumber tidak menyebut daya listriknya.",
+     "en": "Electric output is not stated in the sources opened."
+    }
+   },
+   "daya_mwt": null,
+   "pengayaan": null,
+   "isi_ulang_tahun": null,
+   "keterangan": {
+    "id": "Reaktor bergerak militer 1 sampai 5 MWe; bahan bakar TRISO tiba di Idaho (Nov 2025); pengujian paling cepat 2027.",
+    "en": "Mobile military reactor of 1 to 5 MWe; TRISO fuel arrived in Idaho (Nov 2025); testing no earlier than 2027."
+   },
+   "sumber": {
+    "judul": "TRISO fuel arrives at Project Pele (4 Des 2025)",
+    "penerbit": "POWER Magazine",
+    "tahun": 2025,
+    "url": "https://www.powermag.com/a-first-for-military-nuclear-power-triso-fuel-arrives-at-project-pele/",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   }
+  },
+  {
+   "k": "brin_ugm",
+   "nama": "Desain mikro BRIN dan UGM",
+   "iso2": "ID",
+   "status": "desain",
+   "daya_mwe": {
+    "nilai": null,
+    "alasan": {
+     "id": "Sumber tidak menyebut daya listriknya.",
+     "en": "Electric output is not stated in the sources opened."
+    }
+   },
+   "daya_mwt": null,
+   "pengayaan": {
+    "id": "maksimal 20%",
+    "en": "at most 20%"
+   },
+   "isi_ulang_tahun": null,
+   "keterangan": {
+    "id": "Kerja sama 12 Mei 2026: desain konsep reaktor kecil dan mikro, UO2 TRISO, sampai 40 MWt termasuk di bawah 1 MWt. Tidak ada jadwal prototipe.",
+    "en": "12 May 2026 cooperation: concept design of small and micro reactors, UO2 TRISO, up to 40 MWt including under 1 MWt. No prototype schedule."
+   },
+   "sumber": {
+    "judul": "UGM dan BRIN kembangkan reaktor mini (17 Mei 2026)",
+    "penerbit": "Akurat Banten",
+    "tahun": 2026,
+    "url": "https://banten.akurat.co/news/857419/indonesia-siap-masuk-era-nuklir-ugm-dan-brin-kembangkan-reaktor-mini-untuk-target-net-zero-2060",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   }
+  },
+  {
+   "k": "brin_smr50",
+   "nama": "SMR BRIN 50 MW",
+   "iso2": "ID",
+   "status": "desain",
+   "daya_mwe": {
+    "nilai": 50,
+    "satuan": "MWe",
+    "tahun": 2026,
+    "sumber": {
+     "judul": "BRIN sudah kembangkan reaktor nuklir mini, segini kapasitasnya (7 Agt 2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20260807105448-4-757361/brin-sudah-kembangkan-reaktor-nuklir-mini-segini-kapasitasnya",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    },
+    "catatan": "Sumber menulis megawatt tanpa menyebut listrik atau termal."
+   },
+   "daya_mwt": null,
+   "pengayaan": null,
+   "isi_ulang_tahun": null,
+   "keterangan": {
+    "id": "Di atas kelas mikro. Kepala BRIN: perlu sekitar Rp2,5 triliun dan menunggu pengguna. Perkiraan itu tidak disertai rincian.",
+    "en": "Above the microreactor class. BRIN's head: about Rp2.5 trillion needed, awaiting a user. No breakdown given."
+   },
+   "sumber": {
+    "judul": "BRIN sudah kembangkan reaktor nuklir mini, segini kapasitasnya (7 Agt 2026)",
+    "penerbit": "CNBC Indonesia",
+    "tahun": 2026,
+    "url": "https://www.cnbcindonesia.com/news/20260807105448-4-757361/brin-sudah-kembangkan-reaktor-nuklir-mini-segini-kapasitasnya",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   }
+  }
+ ],
+ "bahan_bakar": {
+  "teks": {
+   "id": "Banyak rancangan mikro memakai HALEU (pengayaan 5 sampai 20%). Menurut World Nuclear Association (26 Okt 2026), pasokan komersial hanya tersedia dari Tenex (Rusia); AS mengesahkan larangan impor uranium Rusia pada Mei 2024. Pasokan baru masih dibangun. Uranium dalam monasit Babel dan Kalbar tidak bisa langsung dipakai: perlu penambangan, konversi, pengayaan, dan fabrikasi yang belum ada.",
+   "en": "Many microreactor designs use HALEU (5 to 20% enrichment). Per the World Nuclear Association (26 Oct 2026), commercial supply is only available from Russia's Tenex; the US enacted a ban on Russian uranium imports in May 2024. New supply is still being built. The monazite uranium in Bangka Belitung and West Kalimantan cannot be used directly: mining, conversion, enrichment and fabrication are absent."
+  },
+  "pemasok": [
+   {
+    "nama": "Tenex (Rosatom)",
+    "negara": "RU",
+    "status": {
+     "id": "komersial; impor ke AS dibatasi undang-undang Mei 2024",
+     "en": "commercial; US imports restricted by a May 2024 law"
+    },
+    "sumber": {
+     "judul": "High-Assay Low-Enriched Uranium (HALEU), diperbarui 26 Okt 2026",
+     "penerbit": "World Nuclear Association",
+     "tahun": 2026,
+     "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/high-assay-low-enriched-uranium-haleu",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "kajian"
+    }
+   },
+   {
+    "nama": "Centrus",
+    "negara": "US",
+    "status": {
+     "id": "lebih dari 1,9 ton HALEU UF6 dari kaskade demonstrasi; kapasitas baru paling cepat 2029",
+     "en": "over 1.9 t HALEU UF6 from the demonstration cascade; new capacity by 2029 at the earliest"
+    },
+    "jumlah": {
+     "nilai": 1900,
+     "satuan": "kg UF6, kumulatif",
+     "tahun": 2026,
+     "sumber": {
+      "judul": "High-Assay Low-Enriched Uranium (HALEU), diperbarui 26 Okt 2026",
+      "penerbit": "World Nuclear Association",
+      "tahun": 2026,
+      "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/high-assay-low-enriched-uranium-haleu",
+      "diperiksa": "2026-12-25",
+      "tingkat_bukti": "kajian"
+     }
+    },
+    "sumber": {
+     "judul": "High-Assay Low-Enriched Uranium (HALEU), diperbarui 26 Okt 2026",
+     "penerbit": "World Nuclear Association",
+     "tahun": 2026,
+     "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/high-assay-low-enriched-uranium-haleu",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "kajian"
+    }
+   },
+   {
+    "nama": "Urenco",
+    "negara": "GB",
+    "status": {
+     "id": "fasilitas Capenhurst, target 2031",
+     "en": "Capenhurst facility, target 2031"
+    },
+    "sumber": {
+     "judul": "High-Assay Low-Enriched Uranium (HALEU), diperbarui 26 Okt 2026",
+     "penerbit": "World Nuclear Association",
+     "tahun": 2026,
+     "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/high-assay-low-enriched-uranium-haleu",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "kajian"
+    }
+   },
+   {
+    "nama": "Orano, General Matter, Quantum Leap Energy",
+    "negara": "US/ZA",
+    "status": {
+     "id": "tahap pengembangan atau perizinan",
+     "en": "development or licensing stage"
+    },
+    "sumber": {
+     "judul": "High-Assay Low-Enriched Uranium (HALEU), diperbarui 26 Okt 2026",
+     "penerbit": "World Nuclear Association",
+     "tahun": 2026,
+     "url": "https://world-nuclear.org/information-library/nuclear-fuel-cycle/conversion-enrichment-and-fabrication/high-assay-low-enriched-uranium-haleu",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "kajian"
+    }
+   }
+  ],
+  "harga": {
+   "nilai": null,
+   "alasan": {
+    "id": "Harga HALEU per kg tidak diterbitkan.",
+    "en": "No HALEU price per kg in the sources opened."
+   }
+  }
+ },
+ "izin": {
+  "indonesia": {
+   "id": "Perizinan PLTN mengacu pada PP 28/2025 dan Peraturan Bapeten 5/2025; untuk di atas 10 sampai 300 MWe ada tahapan perizinan tersendiri. Bapeten menyatakan (Nov 2026) kebutuhan penyesuaian aturan sudah diidentifikasi, antara lain untuk reaktor berpendingin selain air dan instalasi di luar daratan. Ketentuan khusus reaktor mikro tidak ditemukan. Persetujuan evaluasi tapak bukan izin tapak atau konstruksi. Dasar lain: UU 10/1997, PP 2/2014, PP 54/2012, PP 46/2009.",
+   "en": "Plant licensing follows GR 28/2025 and Bapeten Regulation 5/2025; above 10 to 300 MWe has its own stages. Bapeten stated (Nov 2026) that needed rule adjustments have been identified, including for non-water-cooled reactors and non-land-based installations. No microreactor-specific rules were found. A site evaluation approval is not a site or construction licence. Other bases: Law 10/1997, GR 2/2014, GR 54/2012, GR 46/2009."
+  },
+  "sumber": [
+   {
+    "judul": "Bapeten setujui evaluasi tapak PLTN di Bangka (Nov 2026)",
+    "penerbit": "Investortrust",
+    "tahun": 2026,
+    "url": "https://investortrust.id/business/123864/bapeten-setujui-evaluasi-tapak-pltn-di-bangka-pln-np-usung-reaktor-smr-250-mwe",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   },
+   {
+    "judul": "PLTN terapung wajib penuhi standar keselamatan dan perizinan (2 Nov 2026)",
+    "penerbit": "RMOL",
+    "tahun": 2026,
+    "url": "https://rmol.id/read/2026/11/02/726992/pltn-terapung-wajib-penuhi-standar-keselamatan-dan-perizinan",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "media"
+   }
+  ],
+  "lama": {
+   "nilai": null,
+   "alasan": {
+    "id": "Lama izin reaktor mikro belum diatur.",
+    "en": "No licensing duration is set for microreactors."
+   }
+  },
+  "biaya": {
+   "nilai": null,
+   "alasan": {
+    "id": "Biaya izin reaktor mikro belum diterbitkan.",
+    "en": "No licensing fee is published for microreactors."
+   }
+  },
+  "pembanding_as": {
+   "teks": {
+    "id": "NRC mengusulkan Part 57 khusus reaktor mikro (1 Mei 2026); per halaman NRC yang diperbarui 14 Sep 2026 belum final.",
+    "en": "NRC proposed a microreactor-specific Part 57 (1 May 2026); per the NRC page updated 14 Sep 2026 it is not final."
+   },
+   "sumber": {
+    "judul": "Proposed Part 57: Licensing Requirements for Microreactors (91 FR 23628, 1 Mei 2026)",
+    "penerbit": "U.S. Nuclear Regulatory Commission",
+    "tahun": 2026,
+    "url": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/modernizing-how-we-regulate/rulemaking/proposed-part-57-licensing-requirements-for-microreactors-and-other-reactors-with-comparable-risk-profiles",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "resmi"
+   }
+  }
+ },
+ "limbah": {
+  "teks": {
+   "id": "Bahan bakar bekas tetap radioaktif tinggi walau unitnya kecil, dan Indonesia belum punya penyimpanan geologi. Kajian 2022 atas tiga rancangan SMR (bukan khusus mikro) memperkirakan limbah per satuan energinya lebih banyak daripada reaktor air ringan besar; pabrikan NuScale membantah perhitungannya. Besaran selisihnya belum dapat dipastikan. Pilihan yang paling perlu dikontrak: unit utuh dikembalikan ke pemasok.",
+   "en": "Spent fuel stays highly radioactive however small the unit, and Indonesia has no geological repository. A 2022 study of three SMR designs (not microreactors specifically) estimated more waste per unit of energy than large light water reactors; vendor NuScale disputed the calculation. No figure for the gap has been checked against the paper itself. The option to contract: the whole unit goes back to the supplier."
+  },
+  "bantahan": {
+   "judul": "Researchers say SMRs will produce more waste than large nuclear reactors, NuScale disputes claim",
+   "penerbit": "POWER Magazine",
+   "tahun": 2022,
+   "url": "https://www.powermag.com/researchers-say-smrs-will-produce-more-waste-than-large-nuclear-reactors-nuscale-disputes-claim/",
+   "diperiksa": "2026-12-25",
+   "tingkat_bukti": "cuplikan"
+  },
+  "sambungan": "public/data/nuklir.json#selamat.limbah"
+ },
+ "rencana_indonesia": [
+  {
+   "pihak": "RUPTL 2025-2034",
+   "teks": {
+    "id": "Dua unit 250 MW (Sumatera 2032, Kalimantan 2033). Keduanya SMR, bukan reaktor mikro.",
+    "en": "Two 250 MW units (Sumatra 2032, Kalimantan 2033). Both SMRs, not microreactors."
+   },
+   "sambungan": "public/data/nuklir.json#rencana"
+  },
+  {
+   "pihak": "BRIN",
+   "teks": {
+    "id": "Desain konsep mikro bersama UGM; SMR 50 MW menunggu pengguna; seorang peneliti BRIN menjadi salah satu ketua pertemuan teknis IAEA tentang reaktor mikro (Mei 2026) dan BRIN menyebut daerah kepulauan sebagai sasaran.",
+    "en": "Microreactor concept design with UGM; a 50 MW SMR awaiting a user; a BRIN researcher co-chaired the May 2026 IAEA microreactor meeting and BRIN named island regions as a target."
+   },
+   "sumber": [
+    {
+     "judul": "UGM dan BRIN kembangkan reaktor mini (17 Mei 2026)",
+     "penerbit": "Akurat Banten",
+     "tahun": 2026,
+     "url": "https://banten.akurat.co/news/857419/indonesia-siap-masuk-era-nuklir-ugm-dan-brin-kembangkan-reaktor-mini-untuk-target-net-zero-2060",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    },
+    {
+     "judul": "BRIN sudah kembangkan reaktor nuklir mini, segini kapasitasnya (7 Agt 2026)",
+     "penerbit": "CNBC Indonesia",
+     "tahun": 2026,
+     "url": "https://www.cnbcindonesia.com/news/20260807105448-4-757361/brin-sudah-kembangkan-reaktor-nuklir-mini-segini-kapasitasnya",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    },
+    {
+     "judul": "BRIN: Pengembangan reaktor nuklir mikro, Indonesia belum terlalu tertinggal (3 Jul 2026)",
+     "penerbit": "Niaga.Asia (siaran BRIN)",
+     "tahun": 2026,
+     "url": "https://www.niaga.asia/brin-pengembangan-reaktor-nuklir-mikro-indonesia-belum-terlalu-tertinggal/",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    }
+   ]
+  },
+  {
+   "pihak": "PLN",
+   "teks": {
+    "nilai": null,
+    "alasan": {
+     "id": "Tidak ditemukan rencana atau MoU PLN khusus reaktor mikro. Yang ada: SMR 250 MWe di Bangka Barat (PLN Nusantara Power) dan kajian SMR dengan NuScale.",
+     "en": "No PLN microreactor plan or MoU found. What exists: a 250 MWe SMR in West Bangka (PLN Nusantara Power) and SMR studies with NuScale."
+    }
+   }
+  }
+ ],
+ "kecocokan": [
+  {
+   "pengguna": {
+    "id": "Pulau kecil (beban puncak di bawah beberapa MW)",
+    "en": "Small island (peak below a few MW)"
+   },
+   "nilai": "tidak-cocok-sekarang",
+   "alasan": {
+    "id": "Surya+baterai dan hibrida bisa dibeli sekarang. Unit 7 MWe pada beban 1 MW: sekitar Rp20.270/kWh (EST).",
+    "en": "Solar+battery and hybrids can be bought now. A 7 MWe unit on a 1 MW load: about Rp20,270/kWh (EST)."
+   }
+  },
+  {
+   "pengguna": {
+    "id": "Tambang atau industri terpencil bebas jaringan",
+    "en": "Remote off-grid mine or industry"
+   },
+   "nilai": "calon-terkuat",
+   "alasan": {
+    "id": "Beban rata dan solar mahal; panasnya bisa dipakai. Rusia merencanakan Shelf-M untuk tambang emas. Tetap menunggu rancangan terbukti, dan umur tambang harus cukup panjang atau unit bisa dipindah.",
+    "en": "Flat load and costly diesel; heat is usable. Russia plans Shelf-M for a gold mine. Still awaits a proven design, and the mine must last long enough or the unit be movable."
+   }
+  },
+  {
+   "pengguna": {
+    "id": "Pusat data",
+    "en": "Data centre"
+   },
+   "nilai": "belum",
+   "alasan": {
+    "id": "Hipotesis: pusat data besar butuh puluhan MW atau lebih sepanjang waktu; unit mikro 1 sampai 10 MWe harus berjumlah banyak dan belum dijual komersial.",
+    "en": "Hypothesis: large data centres need tens of MW or more around the clock; many 1 to 10 MWe units would be required and none is sold commercially."
+   }
+  },
+  {
+   "pengguna": {
+    "id": "Desa",
+    "en": "Village"
+   },
+   "nilai": "tidak-cocok",
+   "alasan": {
+    "id": "Beban kecil dan memuncak malam; penjagaan keamanan dan operator nuklir tidak sebanding.",
+    "en": "Small evening-peaked load; nuclear security and operators are out of proportion."
+   }
+  }
+ ],
+ "biaya": {
+  "status": "EST",
+  "judul": {
+   "id": "Perkiraan biaya listrik pulau kecil, rupiah per kWh",
+   "en": "Estimated island electricity cost, rupiah per kWh"
+  },
+  "hasil": {
+   "rendah": {
+    "pltd": {
+     "usd_mwh": 329,
+     "rp_kwh": 6070
+    },
+    "surya_baterai_penuh": {
+     "usd_mwh": 162,
+     "rp_kwh": 2990
+    },
+    "hibrida_80_20": {
+     "usd_mwh": 173,
+     "rp_kwh": 3200
+    },
+    "mikro": {
+     "usd_mwh": 144,
+     "rp_kwh": 2650
+    }
+   },
+   "tengah": {
+    "pltd": {
+     "usd_mwh": 503,
+     "rp_kwh": 9280
+    },
+    "surya_baterai_penuh": {
+     "usd_mwh": 400,
+     "rp_kwh": 7370
+    },
+    "hibrida_80_20": {
+     "usd_mwh": 302,
+     "rp_kwh": 5570
+    },
+    "mikro": {
+     "usd_mwh": 278,
+     "rp_kwh": 5120
+    }
+   },
+   "tinggi": {
+    "pltd": {
+     "usd_mwh": 776,
+     "rp_kwh": 14300
+    },
+    "surya_baterai_penuh": {
+     "usd_mwh": 1263,
+     "rp_kwh": 23270
+    },
+    "hibrida_80_20": {
+     "usd_mwh": 547,
+     "rp_kwh": 10090
+    },
+    "mikro": {
+     "usd_mwh": 1182,
+     "rp_kwh": 21790
+    }
+   }
+  },
+  "mikro_unit_pertama_tengah": {
+   "usd_mwh": 743,
+   "rp_kwh": 13700,
+   "status": "EST"
+  },
+  "mikro_beban_1mw": {
+   "usd_mwh": 1100,
+   "rp_kwh": 20270,
+   "status": "EST",
+   "catatan": {
+    "id": "Unit 7,24 MWe melayani beban rata-rata 1 MW (faktor kapasitas 13,8%). Ini menunjukkan ukuran harus pas; belum ada data biaya untuk rancangan 1 MWe.",
+    "en": "A 7.24 MWe unit serving a 1 MW average load (13.8% capacity factor). Sizing matters; no opened cost data exist for 1 MWe designs."
+   }
+  },
+  "harga_solar_impas": {
+   "nilai": 15700,
+   "satuan": "Rp/liter",
+   "tahun": 2026,
+   "sumber": {
+    "judul": "Technoeconomic Evaluation of Microreactor Using Detailed Bottom-up Estimate (INL/RPT-24-80433, Agustus 2024)",
+    "penerbit": "Idaho National Laboratory",
+    "tahun": 2024,
+    "url": "https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf",
+    "diperiksa": "2026-12-25",
+    "tingkat_bukti": "resmi"
+   },
+   "catatan": {
+    "id": "EST: harga solar ketika biaya PLTD (skenario tengah) sama dengan reaktor mikro unit massal (tengah). Rumus: (LCOE mikro - LCOE PLTD tanpa bahan bakar) x kurs / (0,28 liter/kWh x 1000).",
+    "en": "EST: diesel price at which diesel equals the mass-produced microreactor (mid case). Formula: (micro LCOE - diesel LCOE excl fuel) x exchange rate / (0.28 l/kWh x 1000)."
+   }
+  },
+  "acuan_inl": {
+   "foak": {
+    "nilai": 325,
+    "satuan": "USD/MWh (USD 2023)",
+    "tahun": 2024,
+    "sumber": {
+     "judul": "Technoeconomic Evaluation of Microreactor Using Detailed Bottom-up Estimate (INL/RPT-24-80433, Agustus 2024)",
+     "penerbit": "Idaho National Laboratory",
+     "tahun": 2024,
+     "url": "https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   },
+   "noak": {
+    "nilai": 119,
+    "satuan": "USD/MWh (USD 2023)",
+    "tahun": 2024,
+    "sumber": {
+     "judul": "Technoeconomic Evaluation of Microreactor Using Detailed Bottom-up Estimate (INL/RPT-24-80433, Agustus 2024)",
+     "penerbit": "Idaho National Laboratory",
+     "tahun": 2024,
+     "url": "https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   },
+   "modal_foak": {
+    "nilai": 14582,
+    "satuan": "USD/kWe tanpa bahan bakar awal",
+    "tahun": 2024,
+    "sumber": {
+     "judul": "Technoeconomic Evaluation of Microreactor Using Detailed Bottom-up Estimate (INL/RPT-24-80433, Agustus 2024)",
+     "penerbit": "Idaho National Laboratory",
+     "tahun": 2024,
+     "url": "https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   },
+   "modal_noak": {
+    "nilai": 5810,
+    "satuan": "USD/kWe tanpa bahan bakar awal",
+    "tahun": 2024,
+    "sumber": {
+     "judul": "Technoeconomic Evaluation of Microreactor Using Detailed Bottom-up Estimate (INL/RPT-24-80433, Agustus 2024)",
+     "penerbit": "Idaho National Laboratory",
+     "tahun": 2024,
+     "url": "https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   },
+   "catatan": {
+    "id": "Kondisi Amerika Serikat: bunga 6%, faktor kapasitas 95%, umur 30 tahun, unit 7,24 MWe. Angka NOAK mengandaikan produksi massal yang belum ada.",
+    "en": "US conditions: 6% interest, 95% capacity factor, 30-year life, 7.24 MWe unit. NOAK assumes mass production that does not exist."
+   }
+  },
+  "rumus": [
+   {
+    "id": "CRF(i,n) = i / (1 - (1+i)^-n). Hasil USD/MWh dikali kurs 18.429 / 1000 = Rp/kWh.",
+    "en": "CRF(i,n) = i / (1 - (1+i)^-n). USD/MWh times 18,429 / 1000 = Rp/kWh."
+   },
+   {
+    "id": "PLTD = (modal x f_pulau x CRF(i,25) x 1000 + O&M tetap per MW) / (8760 x FK) + O&M variabel + SFC x 1000 x harga solar / kurs.",
+    "en": "Diesel = (capex x f_island x CRF(i,25) x 1000 + fixed O&M per MW) / (8760 x CF) + variable O&M + SFC x 1000 x diesel price / FX."
+   },
+   {
+    "id": "Surya+baterai per 1 kWh/hari beban: kWp = [d + (1-d)/0,9] x k / (24 x FK); kWh baterai = hari cadangan / 0,85; biaya tahunan = kWp x (PV x f_pulau x CRF(i,27) + 7,5) + kWh x baterai x f_pulau x CRF(i,15) + (kWh/4) x 15; dibagi 365.",
+    "en": "Solar+battery per 1 kWh/day of load: kWp = [d + (1-d)/0.9] x k / (24 x CF); battery kWh = days of storage / 0.85; annual cost = kWp x (PV x f_island x CRF(i,27) + 7.5) + kWh x battery x f_island x CRF(i,15) + (kWh/4) x 15; divided by 365."
+   },
+   {
+    "id": "Hibrida = 0,8 x surya+baterai (k=1, baterai 0,5 hari, d=0,55) + biaya tetap PLTD penuh + 0,2 x (O&M variabel + bahan bakar).",
+    "en": "Hybrid = 0.8 x solar+battery (k=1, 0.5 day battery, d=0.55) + full diesel fixed cost + 0.2 x (variable O&M + fuel)."
+   },
+   {
+    "id": "Reaktor mikro = (TCI x f_pulau x CRF(i,30) + O&M + dekomisioning x f_pulau + bahan bakar x FK/0,95) / (8,76 x FK); TCI, O&M, dekomisioning, bahan bakar per kW dari Tabel 12 INL (nilai total dibagi 7.240 kW). Pada bunga 6% dan FK 95% rumus ini mengulang angka INL (selisih di bawah 3%).",
+    "en": "Microreactor = (TCI x f_island x CRF(i,30) + O&M + decommissioning x f_island + fuel x CF/0.95) / (8.76 x CF); per-kW inputs from INL Table 12 (totals divided by 7,240 kW). At 6% and 95% CF it reproduces INL within 3%."
+   }
+  ],
+  "masukan": {
+   "kasus": {
+    "rendah": {
+     "bunga": 0.08,
+     "faktor_pulau": 1.0,
+     "fk_pltd": 0.6,
+     "pltd_modal_usd_kw": 800,
+     "pltd_om_usd_mw_th": 7000,
+     "pltd_var_usd_mwh": 5,
+     "sfc_l_kwh": 0.24,
+     "solar_rp_l": 23700,
+     "pv_usd_kwp": 690,
+     "fk_pv": 0.18,
+     "baterai_usd_kwh": 350,
+     "porsi_siang": 0.5,
+     "pengali_pv": 1.3,
+     "hari_cadangan": 0.7,
+     "fk_mikro": 0.9,
+     "mikro_unit": "noak"
+    },
+    "tengah": {
+     "bunga": 0.1,
+     "faktor_pulau": 1.3,
+     "fk_pltd": 0.5,
+     "pltd_modal_usd_kw": 910,
+     "pltd_om_usd_mw_th": 9120,
+     "pltd_var_usd_mwh": 7.3,
+     "sfc_l_kwh": 0.28,
+     "solar_rp_l": 30550,
+     "pv_usd_kwp": 800,
+     "fk_pv": 0.17,
+     "baterai_usd_kwh": 470,
+     "porsi_siang": 0.4,
+     "pengali_pv": 1.5,
+     "hari_cadangan": 1.0,
+     "fk_mikro": 0.6,
+     "mikro_unit": "noak"
+    },
+    "tinggi": {
+     "bunga": 0.12,
+     "faktor_pulau": 1.6,
+     "fk_pltd": 0.35,
+     "pltd_modal_usd_kw": 1030,
+     "pltd_om_usd_mw_th": 12000,
+     "pltd_var_usd_mwh": 9,
+     "sfc_l_kwh": 0.4,
+     "solar_rp_l": 32000,
+     "pv_usd_kwp": 1250,
+     "fk_pv": 0.15,
+     "baterai_usd_kwh": 540,
+     "porsi_siang": 0.4,
+     "pengali_pv": 2.0,
+     "hari_cadangan": 2.0,
+     "fk_mikro": 0.5,
+     "mikro_unit": "foak"
+    }
+   },
+   "sumber": {
+    "solar_eceran_dexlite_kasus_rendah": {
+     "judul": "Cek harga BBM nonsubsidi per 1 Desember 2026 (Dexlite Rp23.700)",
+     "penerbit": "Katadata",
+     "tahun": 2026,
+     "url": "https://katadata.co.id/berita/energi/6b0e2a3c4c161/cek-harga-bbm-nonsubsidi-dari-pertamax-hingga-pertamina-dex-per-1-desember-2026",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    },
+    "pltd_pv_baterai": {
+     "judul": "Technology Data for the Indonesian Power Sector 2024",
+     "penerbit": "Kementerian ESDM, Danish Energy Agency, Ea Energy Analyses",
+     "tahun": 2024,
+     "url": "https://www.ea-energianalyse.dk/wp-content/uploads/2025/05/technology-data-for-the-indonesian-power-sector-2024.pdf",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    },
+    "solar_industri": {
+     "judul": "Harga Solar Industri B40 naik jadi Rp30.550 per liter (15-30 April 2026)",
+     "penerbit": "Kontan",
+     "tahun": 2026,
+     "url": "https://industri.kontan.co.id/news/harga-solar-industri-b40-naik-jadi-rp-30550-per-liter-ini-penjelasan-pertamina",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "media"
+    },
+    "reaktor_mikro": {
+     "judul": "Technoeconomic Evaluation of Microreactor Using Detailed Bottom-up Estimate (INL/RPT-24-80433, Agustus 2024)",
+     "penerbit": "Idaho National Laboratory",
+     "tahun": 2024,
+     "url": "https://gain.inl.gov/content/uploads/4/2025/03/2024-Document-INL-RPT-24-80433.pdf",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    },
+    "kurs": {
+     "judul": "Kurs acuan 24 Desember 2026 (public/inti/kurs.js)",
+     "penerbit": "Bank Sentral Eropa lewat Frankfurter",
+     "tahun": 2026,
+     "url": "https://frankfurter.dev/",
+     "diperiksa": "2026-12-25",
+     "tingkat_bukti": "resmi"
+    }
+   },
+   "asumsi_tanpa_sumber": {
+    "id": "Bunga, faktor pulau, faktor kapasitas, porsi beban siang, pengali PV, hari cadangan, serta SFC 0,28 (rentang 0,24 sampai 0,40) adalah hipotesis, bukan data; begitu juga harga solar Rp32.000 pada kasus tinggi. Umur PLTD 25 tahun dari katalog teknologi.",
+    "en": "Interest, island factor, capacity factors, daytime share, PV oversizing, storage days and SFC 0.28 (0.24 to 0.40) are assumptions, not data; so is the Rp32,000 diesel price in the high case. The 25-year diesel life is from the technology catalogue."
+   }
+  },
+  "batas": {
+   "id": "Kasus rendah dan tinggi memakai semua masukan murah atau mahal sekaligus, jadi rentangnya lebar. Surya+baterai 100% tidak dijamin setara keandalannya dengan PLTD. Angka INL dalam USD 2023 dan belum disesuaikan inflasi. Jaringan, lahan, perizinan, keamanan fisik tambahan, dan lembaga pengawas tidak dihitung untuk reaktor mikro. Angka PLTD peka pada harga solar: tiap Rp5.000 per liter menggeser Rp1.400 per kWh, dan harga yang dipakai adalah harga daftar industri 15-30 April 2026 (Pertamina menyebut harga industri bisa didiskon; harga Desember 2026 tidak ditemukan). Dengan Dexlite eceran Desember 2026 Rp23.700, PLTD skenario tengah turun sekitar Rp1.900 per kWh.",
+   "en": "Low and high cases move all inputs together, so ranges are wide. 100% solar+battery is not proven to match diesel reliability. INL figures are USD 2023, not inflation adjusted. Grid, land, licensing, extra security and regulator costs are not counted for the microreactor. Diesel is sensitive to fuel price: every Rp5,000 per litre moves it by Rp1,400 per kWh, and the price used is the 15-30 April 2026 industrial list price (discounts are possible; no December 2026 figure was found). At the December 2026 retail Dexlite price of Rp23,700, mid-case diesel falls by about Rp1,900 per kWh."
+  }
+ },
+ "ringkasan_biaya": {
+  "id": "EST skenario tengah: PLTD Rp9.280, hibrida surya 80% Rp5.570, surya+baterai penuh Rp7.370, reaktor mikro produksi massal Rp5.120, unit pertama Rp13.700 per kWh. Angka reaktor mikro mengandaikan unit 7 MWe terpakai 60% (beban rata-rata sekitar 4 MW); pada pulau berbeban 1 MW biayanya jauh lebih tinggi.",
+  "en": "EST mid case: diesel Rp9,280, 80% solar hybrid Rp5,570, full solar+battery Rp7,370, mass-produced microreactor Rp5,120, first unit Rp13,700 per kWh. The microreactor figures assume a 7 MWe unit used at 60% (about 4 MW average load); on a 1 MW island the cost is far higher."
+ },
+ "sambungan": [
+  "public/data/nuklir.json",
+  "public/data/topik/nuklir.json",
+  "public/data/hitung_asumsi.json",
+  "public/data/alat_asumsi.json",
+  "public/inti/kurs.js"
+ ],
+ "celah": [
+  {
+   "id": "IAEA (katalog reaktor mikro), OECD-NEA, dan beberapa situs lain menolak akses otomatis; jumlah rancangan dari SMR Dashboard tidak dimuat.",
+   "en": "IAEA (microreactor booklet), OECD-NEA and some other sites refused automated access; SMR Dashboard design counts are not included."
+  },
+  {
+   "id": "Biaya pokok resmi PLTD per pulau tidak dibuka; angka PLTD di sini hitungan sendiri.",
+   "en": "Official per-island diesel generation cost was not opened; diesel figures here are our own calculation."
+  },
+  {
+   "id": "Status reaktor mikro di Tiongkok tidak diperiksa.",
+   "en": "Microreactor status in China was not checked."
+  },
+  {
+   "id": "Biaya, ukuran listrik, dan jadwal komersial beberapa rancangan AS tidak diterbitkan.",
+   "en": "Cost, electric size and commercial dates of several US designs are unpublished."
+  }
+ ]
+}
