@@ -1,0 +1,741 @@
+{
+ "id": "pltmh",
+ "nama": {
+  "id": "Mikrohidro desa (PLTMH)",
+  "en": "Village micro hydro",
+  "zh": "乡村微水电"
+ },
+ "ringkas": {
+  "id": "Aliran sungai kecil memutar turbin untuk listrik desa, siang dan malam. Debit musim kering, hutan di hulu, dan lembaga pengelola menentukan apakah pembangkit tetap menyala.",
+  "en": "A small stream turns a turbine to power a village day and night. Dry season flow, the upstream forest and the operating body decide whether it keeps running.",
+  "zh": "小河水流带动水轮机,昼夜为村庄供电。旱季流量、上游森林和管理组织决定电站能否持续运行。"
+ },
+ "ikon": "hidro",
+ "teknologi": [
+  "hidro"
+ ],
+ "alat": "pltmh",
+ "isian": {
+  "prov": "53",
+  "debit": [
+   0.3,
+   0.32,
+   0.34,
+   0.3,
+   0.24,
+   0.18,
+   0.15,
+   0.13,
+   0.13,
+   0.17,
+   0.22,
+   0.28
+  ],
+  "head": 25,
+  "panjang": 90,
+  "penjualan": "lokal",
+  "tarif": 1000,
+  "porsi": 60,
+  "jalur": 2,
+  "skema": "tunai"
+ },
+ "kata": [
+  "pltmh",
+  "mikrohidro",
+  "micro hydro",
+  "listrik desa",
+  "tenaga air",
+  "turbin crossflow",
+  "off-grid",
+  "hutan sumber air"
+ ],
+ "alasan": [
+  {
+   "judul": {
+    "id": "Listrik desa sekaligus alasan menjaga hulu",
+    "en": "Village power and a reason to protect the watershed",
+    "zh": "村庄用电,也让人有理由护林"
+   },
+   "isi": {
+    "id": "Kajian BRIN di 14 desa sekitar hutan di Sulawesi, Kalimantan, dan NTT pada 2009 sampai 2019 menilai mikrohidro berbasis masyarakat memberi warga alasan nyata menjaga hutan sumber air. Keberhasilannya bergantung pada partisipasi, kelembagaan lokal, dan insentif jasa lingkungan lebih daripada teknik.",
+    "en": "A BRIN study of 14 forest villages in Sulawesi, Kalimantan and East Nusa Tenggara from 2009 to 2019 found that community micro hydro gives residents a concrete reason to protect the forest that feeds the water. Success depended on participation, local institutions and environmental service incentives more than on technology.",
+    "zh": "印尼国家研究与创新署对苏拉威西、加里曼丹和东努沙登加拉14个林区村庄2009至2019年的研究认为,社区微水电让村民有切实理由保护水源林。成败更多取决于参与度、地方组织和生态服务激励,而非技术。"
+   },
+   "sumber": [
+    {
+     "nama": "InfoPublik, riset BRIN tentang mikrohidro desa",
+     "url": "https://infopublik.id/kategori/nasional-sosial-budaya/965840/riset-brin-ungkap-mikrohidro-dorong-ekonomi-desa-sekaligus-jaga-ekosistem",
+     "tanggal": "2026-04-14"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Data air dan pengelolaan masih jadi kendala",
+    "en": "Water data and management remain weak points",
+    "zh": "水文数据和管理仍是短板"
+   },
+   "isi": {
+    "id": "BRIN menyebut beberapa tantangan: data hidrologi terbatas, rancangan teknis kurang akurat, dan kemampuan mengelola yang terbatas. Karena itu debit perlu diukur sepanjang tahun sebelum turbin dipesan, dan operator dilatih serta digaji.",
+    "en": "BRIN lists several challenges: limited hydrological data, inaccurate technical design and limited management capacity. Flow should therefore be measured for a full year before ordering a turbine, and operators trained and paid.",
+    "zh": "该机构指出若干难题:水文数据不足、技术设计不准、管理能力有限。因此订购水轮机前应测量全年流量,操作员须经培训并领取报酬。"
+   },
+   "sumber": [
+    {
+     "nama": "InfoPublik, riset BRIN tentang mikrohidro desa",
+     "url": "https://infopublik.id/kategori/nasional-sosial-budaya/965840/riset-brin-ungkap-mikrohidro-dorong-ekonomi-desa-sekaligus-jaga-ekosistem",
+     "tanggal": "2026-04-14"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pembangkit yang ada bisa mati karena banjir dan kas tipis",
+    "en": "Existing plants fail through floods and thin finances",
+    "zh": "洪水和资金薄弱会让电站停摆"
+   },
+   "isi": {
+    "id": "Studi di Ciptagelar, Jawa Barat, dengan data 2019 sampai 2020 menemukan hanya dua dari empat pembangkit beroperasi, dan studi mencatat kerusakan sejak Maret 2016 akibat banjir besar, longsor, dan badai petir. Dimensi ekonomi mendapat nilai keberlanjutan terendah. Perbaikan butuh dana yang disisihkan sejak hari pertama.",
+    "en": "A study in Ciptagelar, West Java, with data from 2019 to 2020 found only two of four plants operating, and it records breakdowns since March 2016 caused by massive floods, landslides and thunderstorms. The economic dimension scored lowest on sustainability. Repairs need money set aside from day one.",
+    "zh": "对西爪哇Ciptagelar的研究(数据采集于2019至2020年)发现四座电站仅两座在运行,研究记载自2016年3月起因大洪水、滑坡和雷暴而损坏。经济维度的可持续性得分最低。维修资金须从第一天起预留。"
+   },
+   "sumber": [
+    {
+     "nama": "Energies 14(20):6456, keberlanjutan mikrohidro Ciptagelar",
+     "url": "https://www.mdpi.com/1996-1073/14/20/6456",
+     "tanggal": "2021-10-09"
+    }
+   ]
+  }
+ ],
+ "pilihan_teknologi": [
+  {
+   "judul": {
+    "id": "Turbin crossflow aliran sungai tanpa bendungan besar",
+    "en": "Run of river with a crossflow turbine",
+    "zh": "径流式双击水轮机"
+   },
+   "isi": {
+    "id": "Air disadap lewat bendung kecil, dialirkan ke pipa pesat, lalu kembali ke sungai. Contoh di halaman ini sekitar 40 kW pada tinggi jatuh 25 m.",
+    "en": "Water is taken at a small weir, sent down a penstock and returned to the river. The example here is about 40 kW at a 25 m head.",
+    "zh": "小型堰取水,经压力钢管发电后回归河道。本页示例在25米水头下约40千瓦。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Desa jauh dari jaringan dengan sungai berair sepanjang tahun",
+    "en": "Remote villages with a perennial stream",
+    "zh": "远离电网且有常年河流的村庄"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Sambung ke jaringan PLN sebagai penjual",
+    "en": "Grid connected as a seller",
+    "zh": "并网售电"
+   },
+   "isi": {
+    "id": "Untuk PLTA sampai 1 MW, Perpres 112/2022 menetapkan harga patokan tertinggi 11,23 sen USD per kWh dikali faktor lokasi pada tahun 1 sampai 10, lalu 7,02 sen pada tahun 11 sampai 30.",
+    "en": "For hydro up to 1 MW, Perpres 112/2022 sets a ceiling price of 11.23 US cents per kWh times a location factor in years 1 to 10, then 7.02 cents in years 11 to 30.",
+    "zh": "对1兆瓦及以下水电,2022年第112号总统令规定第1至10年最高基准价为每千瓦时11.23美分乘以地区系数,第11至30年为7.02美分。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Lokasi dekat jaringan 20 kV atau desa yang sudah dialiri PLN",
+    "en": "Sites near a 20 kV line or villages already on the grid",
+    "zh": "靠近20千伏线路或已通电网的村庄"
+   },
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022",
+     "url": "https://peraturan.go.id/files/Salinan+Perpres+Nomor+112+Tahun+2022.pdf",
+     "tanggal": "2022-09-13"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pengendali beban dan pemakaian siang hari",
+    "en": "Load control and daytime use",
+    "zh": "负荷控制与日间用电"
+   },
+   "isi": {
+    "id": "Pengendali beban elektronik menjaga tegangan dan frekuensi. Daya siang bisa dipakai untuk usaha agar pendapatan naik; di Ciptagelar listrik pembangkit Cibadak dipakai mengolah kopi sejak 2014.",
+    "en": "An electronic load controller holds voltage and frequency. Daytime power can run businesses to raise income; in Ciptagelar the Cibadak plant has powered coffee processing since 2014.",
+    "zh": "电子负荷控制器稳定电压和频率。日间电力可供经营使用以增加收入;在Ciptagelar,Cibadak电站自2014年起为咖啡加工供电。"
+   },
+   "matang": "komersial",
+   "cocok": {
+    "id": "Jaringan desa terpisah dengan usaha pengolahan hasil",
+    "en": "Isolated village grids with processing businesses",
+    "zh": "有农产品加工的独立村网"
+   },
+   "sumber": [
+    {
+     "nama": "Energies 14(20):6456, keberlanjutan mikrohidro Ciptagelar",
+     "url": "https://www.mdpi.com/1996-1073/14/20/6456",
+     "tanggal": "2021-10-09"
+    }
+   ]
+  }
+ ],
+ "riset_terbuka": [
+  {
+   "judul": {
+    "id": "Berapa debit andalan sungai di musim kering dan bagaimana trennya?",
+    "en": "What is the dependable dry season flow and is it changing?",
+    "zh": "旱季可靠流量是多少,是否在变化?"
+   },
+   "isi": {
+    "id": "Seluruh ukuran pembangkit bergantung pada angka ini. Ukur muka air harian minimal setahun, kalibrasi dengan pengukuran arus, dan bandingkan dengan data hujan.",
+    "en": "Plant size depends on it. Log stage daily for at least a year, calibrate with current meter gauging and compare with rainfall records.",
+    "zh": "电站规模取决于此。至少一年逐日记录水位,用流速仪率定,并与降雨资料对比。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Model iuran apa yang menutup perbaikan setelah banjir?",
+    "en": "Which tariff model covers repairs after floods?",
+    "zh": "哪种收费模式能覆盖洪后维修?"
+   },
+   "isi": {
+    "id": "Bandingkan iuran tetap per daya dengan tarif bermeter di beberapa desa: tunggakan, pemakaian, dan saldo cadangan selama dua tahun.",
+    "en": "Compare flat capacity fees with metered tariffs across villages: arrears, use and reserve balance over two years.",
+    "zh": "在多个村庄比较按容量固定收费与计量收费:两年内的欠费、用电量和储备余额。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Apa yang terjadi saat jaringan PLN tiba di desa?",
+    "en": "What happens when the grid arrives?",
+    "zh": "电网进村后会怎样?"
+   },
+   "isi": {
+    "id": "Aset bisa terbengkalai bila tidak disiapkan. Kaji pilihan menjual ke PLN, berjalan berdampingan, atau berhenti, berikut syarat teknis dan biaya sambungnya sebelum merancang.",
+    "en": "Assets can be stranded without preparation. Before design, assess selling to PLN, running side by side or closing, with technical and connection costs.",
+    "zh": "若无准备,资产可能闲置。设计前应评估售电给国家电力公司、并行运行或停运,以及技术和接入成本。"
+   }
+  }
+ ],
+ "integrasi": [
+  {
+   "judul": {
+    "id": "Perizinan penggunaan sumber daya air",
+    "en": "Water resource use licensing",
+    "zh": "水资源使用许可"
+   },
+   "isi": {
+    "id": "Permen PUPR 2/2024 memasukkan pembangkit mikrohidro dalam jenis pengusahaan sumber daya air (pemanfaatan untuk kebutuhan usaha), sehingga pengambilan air dan bangunan di sungai perlu diurus izinnya sebelum konstruksi.",
+    "en": "Permen PUPR 2/2024 lists micro hydro among water resource business activities (use for business purposes), so abstraction and river structures need licensing before construction.",
+    "zh": "公共工程部2024年第2号部长令将微水电列为水资源经营活动(用于经营目的),取水和河道构筑物须在施工前办理许可。"
+   },
+   "href": "/perizinan",
+   "sumber": [
+    {
+     "nama": "Permen PUPR 2/2024 tentang perizinan penggunaan sumber daya air",
+     "url": "https://peraturan.go.id/files/permen-pupr-no-2-tahun-2024.pdf",
+     "tanggal": "2024-02-07"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Harga jual listrik ke PLN",
+    "en": "Price for selling to PLN",
+    "zh": "向国家电力公司售电价格"
+   },
+   "isi": {
+    "id": "Perpres 112/2022 memberi harga patokan untuk pembangkit energi terbarukan. Rancang titik sambung dan proteksi sejak awal agar desa bisa menjual bila jaringan datang.",
+    "en": "Perpres 112/2022 gives benchmark prices for renewable plants. Design the connection point and protection early so the village can sell if the grid arrives.",
+    "zh": "2022年第112号总统令规定可再生能源电站基准电价。应及早设计接入点和保护,以便电网到达后可售电。"
+   },
+   "href": "/regulasi",
+   "sumber": [
+    {
+     "nama": "Perpres 112/2022",
+     "url": "https://peraturan.go.id/files/Salinan+Perpres+Nomor+112+Tahun+2022.pdf",
+     "tanggal": "2022-09-13"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Perlindungan hutan hulu",
+    "en": "Protecting the upstream forest",
+    "zh": "保护上游森林"
+   },
+   "isi": {
+    "id": "Pendekatan jasa lingkungan DAS dari BRIN menggabungkan air, energi, dan hutan, dengan warga sebagai pengelola sekaligus penjaga. Masukkan ke rencana desa dan kesepakatan dengan pengelola kawasan.",
+    "en": "BRIN's watershed ecosystem service approach links water, energy and forest, with residents as operators and guardians. Put it into the village plan and agreements with land managers.",
+    "zh": "该机构的流域生态服务方法将水、能源与森林结合,村民既是经营者也是守护者。应纳入村庄规划并与林地管理方达成协议。"
+   },
+   "href": "/desa-energi",
+   "sumber": [
+    {
+     "nama": "InfoPublik, riset BRIN tentang mikrohidro desa",
+     "url": "https://infopublik.id/kategori/nasional-sosial-budaya/965840/riset-brin-ungkap-mikrohidro-dorong-ekonomi-desa-sekaligus-jaga-ekosistem",
+     "tanggal": "2026-04-14"
+    }
+   ]
+  }
+ ],
+ "pihak": [
+  {
+   "judul": {
+    "id": "Rumah tangga pelanggan",
+    "en": "Connected households",
+    "zh": "用电家庭"
+   },
+   "bayar": {
+    "id": "Iuran dan gotong royong",
+    "en": "Fees and volunteer labour",
+    "zh": "电费和投工"
+   },
+   "dapat": {
+    "id": "Penerangan dan alat rumah tangga",
+    "en": "Light and appliances",
+    "zh": "照明和家电"
+   },
+   "jaga": {
+    "id": "Batas daya adil dan keringanan bagi rumah miskin",
+    "en": "Fair power limits and relief for poor homes",
+    "zh": "公平限额,贫困户减免"
+   }
+  },
+  {
+   "judul": {
+    "id": "Usaha kecil desa",
+    "en": "Village businesses",
+    "zh": "乡村小企业"
+   },
+   "bayar": {
+    "id": "Tarif usaha dan investasi alat",
+    "en": "Business tariff and equipment",
+    "zh": "经营电价和设备投资"
+   },
+   "dapat": {
+    "id": "Listrik siang untuk mengolah hasil",
+    "en": "Daytime power for processing",
+    "zh": "日间加工用电"
+   },
+   "jaga": {
+    "id": "Jadwal beban disepakati agar rumah tidak terganggu",
+    "en": "Agreed load schedule so homes are not disrupted",
+    "zh": "约定用电时段,避免影响居民"
+   }
+  },
+  {
+   "judul": {
+    "id": "Petani dan pemakai air di hilir",
+    "en": "Downstream farmers and water users",
+    "zh": "下游农户和用水者"
+   },
+   "bayar": {
+    "id": "Air di ruas antara bendung dan rumah turbin berkurang",
+    "en": "Less water between weir and powerhouse",
+    "zh": "堰与厂房之间河段水量减少"
+   },
+   "dapat": {
+    "id": "Hulu yang dijaga",
+    "en": "A protected watershed",
+    "zh": "上游得到保护"
+   },
+   "jaga": {
+    "id": "Aliran lingkungan tetap dan giliran air musim kering tertulis",
+    "en": "Keep environmental flow and a written dry season sharing rule",
+    "zh": "保证生态流量,书面约定旱季分水"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemilik lahan di jalur saluran dan pipa",
+    "en": "Owners along the canal and penstock",
+    "zh": "渠道和管线沿线土地主"
+   },
+   "bayar": {
+    "id": "Lahan terpakai",
+    "en": "Land taken up",
+    "zh": "占用土地"
+   },
+   "dapat": {
+    "id": "Kompensasi dan sambungan",
+    "en": "Compensation and a connection",
+    "zh": "补偿和接电"
+   },
+   "jaga": {
+    "id": "Persetujuan tertulis sebelum konstruksi",
+    "en": "Written consent before construction",
+    "zh": "施工前书面同意"
+   }
+  },
+  {
+   "judul": {
+    "id": "Operator dan pengurus",
+    "en": "Operators and committee",
+    "zh": "操作员和管理委员会"
+   },
+   "bayar": {
+    "id": "Jaga harian dan risiko kerja",
+    "en": "Daily duty and work risk",
+    "zh": "日常值守和作业风险"
+   },
+   "dapat": {
+    "id": "Upah dan keterampilan",
+    "en": "Pay and skills",
+    "zh": "报酬和技能"
+   },
+   "jaga": {
+    "id": "Upah tetap, pelatihan bersertifikat, kas diaudit",
+    "en": "Fixed pay, certified training, audited books",
+    "zh": "固定报酬、持证培训、账目审计"
+   }
+  },
+  {
+   "judul": {
+    "id": "Pemilik genset dan penjual bahan bakar",
+    "en": "Genset owners and fuel sellers",
+    "zh": "发电机主和燃料商"
+   },
+   "bayar": {
+    "id": "Pembeli berkurang",
+    "en": "Fewer customers",
+    "zh": "客户减少"
+   },
+   "dapat": {
+    "id": "Listrik murah untuk usaha lain",
+    "en": "Power for other work",
+    "zh": "可用电开展其他经营"
+   },
+   "jaga": {
+    "id": "Diajak menjadi operator atau pelaku usaha baru",
+    "en": "Invite them as operators or new businesses",
+    "zh": "邀请转做操作员或新业态"
+   }
+  }
+ ],
+ "kerjasama": [
+  {
+   "judul": {
+    "id": "Koperasi atau BUMDes dengan desa adat",
+    "en": "Cooperative or village enterprise with customary leaders",
+    "zh": "合作社或村办企业与习惯法领袖"
+   },
+   "isi": {
+    "id": "Studi Ciptagelar mengaitkan komitmen warga dengan keputusan pemimpin adat, jadi aturan pakai dan iuran perlu lewat lembaga yang dipercaya.",
+    "en": "The Ciptagelar study ties community commitment to the customary leader, so use rules and fees should pass through trusted institutions.",
+    "zh": "Ciptagelar研究认为村民的投入与习惯法领袖的决定相关,因此用电规则和收费应经受信任的组织确定。"
+   },
+   "peran": {
+    "id": "Lembaga desa: aturan dan kas. Operator: operasi harian. Warga: bersihkan saluran.",
+    "en": "Village body: rules and cash. Operator: daily running. Residents: clear the canal.",
+    "zh": "村组织:规则和资金。操作员:日常运行。村民:清渠。"
+   },
+   "sumber": [
+    {
+     "nama": "Energies 14(20):6456, keberlanjutan mikrohidro Ciptagelar",
+     "url": "https://www.mdpi.com/1996-1073/14/20/6456",
+     "tanggal": "2021-10-09"
+    }
+   ]
+  },
+  {
+   "judul": {
+    "id": "Pendamping teknis dan bengkel lokal",
+    "en": "Technical partner and local workshop",
+    "zh": "技术伙伴和本地车间"
+   },
+   "isi": {
+    "id": "Kontrak perawatan tahunan, suku cadang turbin yang bisa dibuat di dalam negeri, dan pemeriksaan sesudah banjir.",
+    "en": "Annual service contract, locally made turbine spares and post flood inspection.",
+    "zh": "年度维保合同、国产水轮机备件、洪后检查。"
+   },
+   "peran": {
+    "id": "Pendamping: rancangan dan pelatihan. Bengkel: perbaikan. Operator: lapor gangguan.",
+    "en": "Partner: design and training. Workshop: repairs. Operator: fault reports.",
+    "zh": "技术方:设计和培训。车间:维修。操作员:报告故障。"
+   },
+   "sumber": []
+  },
+  {
+   "judul": {
+    "id": "Riset dan pendanaan hulu",
+    "en": "Research and watershed funding",
+    "zh": "研究与流域资金"
+   },
+   "isi": {
+    "id": "Kampus atau BRIN memantau debit dan tutupan hutan, donor atau perusahaan membayar jasa lingkungan.",
+    "en": "A university or BRIN monitors flow and forest cover while donors or firms pay for ecosystem services.",
+    "zh": "高校或研究机构监测流量和森林覆盖,捐助方或企业支付生态服务费。"
+   },
+   "peran": {
+    "id": "Peneliti: data. Pendana: imbal jasa. Desa: patroli hutan.",
+    "en": "Researchers: data. Funders: payments. Village: forest patrols.",
+    "zh": "研究者:数据。出资方:付费。村庄:护林巡查。"
+   },
+   "sumber": [
+    {
+     "nama": "InfoPublik, riset BRIN tentang mikrohidro desa",
+     "url": "https://infopublik.id/kategori/nasional-sosial-budaya/965840/riset-brin-ungkap-mikrohidro-dorong-ekonomi-desa-sekaligus-jaga-ekosistem",
+     "tanggal": "2026-04-14"
+    }
+   ]
+  }
+ ],
+ "pengembangan": [
+  {
+   "judul": {
+    "id": "Ukur sungai dan bentuk pengelola",
+    "en": "Gauge the river and form the operator",
+    "zh": "测河与组建管理者"
+   },
+   "isi": {
+    "id": "Catat debit setahun, ukur tinggi jatuh, survei beban, dan pilih lembaga.",
+    "en": "A year of flow records, head survey, load survey and a chosen institution.",
+    "zh": "记录全年流量、测量水头、调查负荷、选定组织。"
+   },
+   "syarat": {
+    "id": "Debit kering cukup, lahan disetujui, rencana jaringan PLN diketahui",
+    "en": "Dry flow sufficient, land consent obtained, PLN grid plan known",
+    "zh": "旱季流量足够、土地获同意、掌握电网规划"
+   }
+  },
+  {
+   "judul": {
+    "id": "Bangun dan uji",
+    "en": "Build and test",
+    "zh": "建设与调试"
+   },
+   "isi": {
+    "id": "Bendung, saluran, pipa pesat, turbin, dan jaringan desa oleh tenaga bersertifikat.",
+    "en": "Weir, canal, penstock, turbine and village lines by certified workers.",
+    "zh": "由持证人员建设堰、渠、压力管、水轮机和村网。"
+   },
+   "syarat": {
+    "id": "Uji beban lulus dan operator terlatih",
+    "en": "Load test passed and operators trained",
+    "zh": "负荷试验通过、操作员培训合格"
+   }
+  },
+  {
+   "judul": {
+    "id": "Usaha produktif",
+    "en": "Productive use",
+    "zh": "生产性用电"
+   },
+   "isi": {
+    "id": "Tambah beban siang dari pengolahan hasil agar kas perawatan terisi.",
+    "en": "Add daytime processing loads so the maintenance fund fills.",
+    "zh": "增加日间加工负荷以充实维护基金。"
+   },
+   "syarat": {
+    "id": "Setahun menyala stabil dan cadangan terisi sesuai rencana",
+    "en": "One stable year and the reserve funded as planned",
+    "zh": "稳定运行一年且储备达标"
+   }
+  },
+  {
+   "judul": {
+    "id": "Sambung ke jaringan bila tiba",
+    "en": "Interconnect when the grid arrives",
+    "zh": "电网到达后并网"
+   },
+   "isi": {
+    "id": "Pasang proteksi, sepakati harga, dan tentukan bagi hasil.",
+    "en": "Fit protection, agree price and revenue sharing.",
+    "zh": "加装保护、商定电价和收益分配。"
+   },
+   "syarat": {
+    "id": "Kontrak jual beli ditandatangani dan uji sambung lulus",
+    "en": "Purchase contract signed and connection test passed",
+    "zh": "购电合同签署且并网测试通过"
+   }
+  }
+ ],
+ "risiko": [
+  {
+   "judul": {
+    "id": "Debit turun di musim kering",
+    "en": "Low dry season flow",
+    "zh": "旱季水量不足"
+   },
+   "isi": {
+    "id": "Rancang dari debit andalan hasil ukur, atur giliran beban, dan jaga hutan hulu.",
+    "en": "Design on measured dependable flow, schedule loads and protect the forest.",
+    "zh": "按实测可靠流量设计,错峰用电,保护上游森林。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Banjir dan longsor merusak bendung atau saluran",
+    "en": "Floods and landslides damage weir or canal",
+    "zh": "洪水滑坡损毁堰渠"
+   },
+   "isi": {
+    "id": "Pilih jalur aman, siapkan dana perbaikan, dan periksa sesudah hujan besar.",
+    "en": "Choose a safe route, keep a repair fund and inspect after heavy rain.",
+    "zh": "选择安全线路,预留维修金,暴雨后检查。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Sedimen dan sampah menyumbat turbin",
+    "en": "Sediment and debris clog the turbine",
+    "zh": "泥沙杂物堵塞水轮机"
+   },
+   "isi": {
+    "id": "Bak pengendap, saringan, dan jadwal pembersihan harian.",
+    "en": "Settling basin, trash rack and daily cleaning.",
+    "zh": "设沉沙池和拦污栅,每日清理。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Sengatan listrik dan jatuh saat bekerja",
+    "en": "Electric shock and falls",
+    "zh": "触电和坠落"
+   },
+   "isi": {
+    "id": "Pekerjaan bertegangan, bertekanan, dan di ketinggian dikerjakan orang bersertifikat.",
+    "en": "Live, pressurised and height work is done by certified people.",
+    "zh": "带电、承压和高处作业由持证人员完成。"
+   }
+  },
+  {
+   "judul": {
+    "id": "Jaringan PLN datang dan pelanggan pindah",
+    "en": "Grid arrives and customers leave",
+    "zh": "电网到达后用户流失"
+   },
+   "isi": {
+    "id": "Cek rencana listrik desa sejak awal dan siapkan skema jual ke PLN.",
+    "en": "Check rural electrification plans early and prepare to sell to PLN.",
+    "zh": "及早核实农村电网规划并准备售电方案。"
+   }
+  }
+ ],
+ "ukur": [
+  {
+   "judul": {
+    "id": "Listrik dihasilkan",
+    "en": "Electricity generated",
+    "zh": "发电量"
+   },
+   "satuan": {
+    "id": "kWh per bulan",
+    "en": "kWh per month",
+    "zh": "千瓦时/月"
+   },
+   "cara": {
+    "id": "Meter di rumah turbin, bulanan",
+    "en": "Powerhouse meter, monthly",
+    "zh": "厂房电表,每月"
+   }
+  },
+  {
+   "judul": {
+    "id": "Jam padam",
+    "en": "Outage hours",
+    "zh": "停电小时"
+   },
+   "satuan": {
+    "id": "jam per bulan",
+    "en": "hours per month",
+    "zh": "小时/月"
+   },
+   "cara": {
+    "id": "Buku operator",
+    "en": "Operator log",
+    "zh": "操作员记录"
+   }
+  },
+  {
+   "judul": {
+    "id": "Debit sungai",
+    "en": "River flow",
+    "zh": "河流流量"
+   },
+   "satuan": {
+    "id": "m3 per detik",
+    "en": "m3 per second",
+    "zh": "立方米/秒"
+   },
+   "cara": {
+    "id": "Papan duga harian, kalibrasi tiap musim",
+    "en": "Daily staff gauge, calibrated each season",
+    "zh": "每日水尺读数,每季率定"
+   }
+  },
+  {
+   "judul": {
+    "id": "Saldo dana perbaikan",
+    "en": "Repair fund balance",
+    "zh": "维修基金余额"
+   },
+   "satuan": {
+    "id": "rupiah",
+    "en": "rupiah",
+    "zh": "印尼盾"
+   },
+   "cara": {
+    "id": "Buku kas, diaudit tahunan",
+    "en": "Cash book, audited yearly",
+    "zh": "现金账,年度审计"
+   }
+  },
+  {
+   "judul": {
+    "id": "Usaha yang memakai listrik",
+    "en": "Businesses using power",
+    "zh": "用电经营户"
+   },
+   "satuan": {
+    "id": "jumlah",
+    "en": "count",
+    "zh": "户"
+   },
+   "cara": {
+    "id": "Pendataan tiap tahun",
+    "en": "Annual count",
+    "zh": "每年统计"
+   }
+  },
+  {
+   "judul": {
+    "id": "Tutupan hutan hulu",
+    "en": "Upstream forest cover",
+    "zh": "上游森林覆盖"
+   },
+   "satuan": {
+    "id": "hektare",
+    "en": "hectares",
+    "zh": "公顷"
+   },
+   "cara": {
+    "id": "Citra satelit dan patroli, tahunan",
+    "en": "Satellite imagery and patrols, yearly",
+    "zh": "卫星影像和巡查,每年"
+   }
+  }
+ ],
+ "sroi": {
+  "penerima": 150,
+  "bbm": 15000,
+  "usaha": 4,
+  "kerja": 2,
+  "waktu": 50,
+  "sakit": 5,
+  "emisi": 40,
+  "sampah": 0,
+  "lahan": 0,
+  "capex": 2861000000,
+  "opex": 47500000,
+  "ganti": 597600000,
+  "ganti_tahun": 25,
+  "umur": 30
+ },
+ "sroi_ket": {
+  "id": "Modal, biaya tahunan, dan biaya ganti turbin berasal dari alat hitung PLTMH dengan isian contoh di NTT: debit 0,13 sampai 0,34 m3 per detik, tinggi jatuh 25 m, jaringan 2 km, sekitar 40 kW. Sebanyak 150 rumah, 100 liter bahan bakar setara solar per rumah per tahun, usaha, kerja, jam hemat, dan kasus sakit adalah contoh yang harus diganti survei. Emisi 40 tCO2 dihitung dari bahan bakar itu, jauh di bawah hasil alat yang memakai faktor jaringan.",
+  "en": "Capital, annual cost and turbine replacement come from the micro hydro calculator with an example site in East Nusa Tenggara: 0.13 to 0.34 m3 per second, 25 m head, 2 km of line, about 40 kW. The 150 households, 100 litres of diesel equivalent per household a year, businesses, jobs, hours saved and illness cases are examples to be replaced by a survey. The 40 tCO2 comes from that fuel, well below the calculator figure that uses a grid factor.",
+  "zh": "投资、年费用和水轮机更换费来自微水电计算器的东努沙登加拉示例:流量每秒0.13至0.34立方米,水头25米,线路2公里,约40千瓦。150户、每户每年100升柴油当量燃料、企业、就业、节省时间和病例均为示例,应以调查替换。40吨二氧化碳按该燃料计算,远低于计算器采用电网因子的结果。"
+ }
+}

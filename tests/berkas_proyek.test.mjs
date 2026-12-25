@@ -17,9 +17,15 @@ test("dua belas tipe proyek ada, dan indeksnya sama dengan berkasnya", () => {
 });
 test("tiap berkas lengkap, tiga bahasa, bersumber, dan tautannya hidup", () => {
   for (const b of isi) {
-    assert.deepEqual(periksa(b), [], b.id);
+    assert.deepEqual(periksa(b, { saran: true }), [], b.id);
     for (const [k, n] of Object.entries(MIN)) assert.ok(b[k].length >= n, `${b.id}.${k}: ${b[k].length} dari ${n}`);
   }
+});
+test("poin berangka atau menyebut aturan tanpa sumber ditolak, saran umum tidak", () => {
+  const b = (id) => ({ isi: { id, en: "x", zh: "x" }, sumber: [] });
+  for (const t of ["Hemat Rp5 juta", "Turun 12%", "Kapasitas 145 MW", "Sesuai Permen 2 tahun ini"]) assert.equal(periksa(b(t), { saran: true }).length, 1, t);
+  assert.deepEqual(periksa(b("Uji bahan sebelum boiler dipesan."), { saran: true }), []);
+  assert.equal(periksa(b("Uji bahan sebelum boiler dipesan.")).length, 1, "/kenapa tetap wajib bersumber");
 });
 test("isian alat dan SROI tiap berkas dikenal alatnya dan bernilai wajar", async () => {
   const sroi = (await import("../public/hitung/alat/sroi.js")).alat;
