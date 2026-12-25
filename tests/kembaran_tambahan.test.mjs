@@ -68,7 +68,8 @@ test('rencanaPembangkit: daftar jauh hanya gardu_150 > 25 km dan bermw; tepat 25
   const dekat = G('dekat', 107.2, -7, 150), jauhG = G('jauh', 107.5, -7, 150); // 22,1 km dan 55,6 km
   const s = rencanaPembangkit({ pltu: { baris: [pltu({ id: 'a' }), pltu({ id: 'b', lng: 107.4 }), pltu({ id: 'c', lng: 107.4, mw_rencana: null, mw_konstruksi: null })] }, gem: { baris: [] } }, S({ gardu: [dekat, jauhG] }));
   const km = (id) => s.titik.find((t) => t.id === 'rpb_' + id).gardu_150.km;
-  assert.ok(km('a') < 25 && km('b') < 25 + 0 || true);
+  assert.ok(km('a') > 22 && km('a') < 22.2, `a ke gardu dekat ${km('a')} km (harus ~22,1)`); assert.ok(km('b') >= 11 && km('b') < 11.1, `b ke gardu jauh ${km('b')} km (harus ~11,0)`);
+  assert.equal(s.titik.find((t) => t.id === 'rpb_b').gardu_150.id, 'jauh', 'b lebih dekat ke gardu "jauh" (107,5) daripada "dekat" (107,2)');
   const jauh = s.ringkas.jauh_dari_gardu_utama.map((j) => j.id); assert.ok(!jauh.includes('rpb_a'), 'a dekat gardu 150'); assert.ok(!jauh.includes('rpb_c'), 'tanpa MW tak masuk daftar jauh');
   assert.equal(s.ringkas.mw, 200, 'MW null dihitung 0'); assert.equal(s.ringkas.per_status_jenis[0].tanpa_mw, 1); assert.equal(s.ringkas.ambang_jauh_km, 25);
   const j2 = rencanaPembangkit({ pltu: { baris: [pltu({ id: 'z', lng: 108 })] }, gem: { baris: [] } }, S({ gardu: [dekat] })); assert.equal(j2.ringkas.jauh_dari_gardu_utama[0].id, 'rpb_z', 'lebih dari 25 km masuk daftar jauh'); assert.equal(j2.ringkas.n_jauh_semua, 1);

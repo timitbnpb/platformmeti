@@ -176,6 +176,8 @@
   "scripts/pipa/buang_antara.mjs": "pembersihan sekali sumber Antara (K21); tidak dijalankan ulang",
   "scripts/pipa/emisi_provinsi.mjs": "sumber tidak terjangkau dan Climate Watch /api/ dilarang robots.txt (header skrip)",
   "scripts/pipa/graf_jaringan.mjs": "bangun kembaran jaringan dari mentah OSM di luar repo (argumen dirMentah dan tanggal); manual setelah panen, tidak ikut bot",
+  "scripts/pipa/informasi/ambil.mjs": "bahan riset data/informasi dari API publik (World Bank, OWID, ILO, WHO, UNSD, GCF, Ember, Comtrade); belum ada layar yang memakainya, dijalankan tangan",
+  "scripts/pipa/informasi/inti.mjs": "alat bersama untuk bahan riset data/informasi, bukan skrip mandiri",
   "scripts/pipa/informasi/biaya-dan-harga.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
   "scripts/pipa/informasi/emisi-iklim-dan-karbon.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
   "scripts/pipa/informasi/emisi-iklim-dan-karbon_dua.mjs": "olahan kartu info per tema dari berkas unduhan di luar repo (folder masukan sebagai argumen); dijalankan tangan saat sumbernya terbit ulang",
