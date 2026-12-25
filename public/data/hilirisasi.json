@@ -1712,7 +1712,7 @@
    "lat": -3.86,
    "lng": 122.45,
    "zona": "konawe",
-   "kawasan_id": "ki_indonesiakonawe_dir",
+   "kawasan_id": null,
    "provinsi": "Sulawesi Tenggara",
    "kode_prov": "74",
    "sumber_listrik": "captive-pltu",

@@ -1,5 +1,6 @@
 // Bangun public/data/transaksi.json dari seed tangan + berita. Jalan: node scripts/pipa/transaksi.mjs
 import fs from 'node:fs';
+import { pasang, bacaPelengkap } from './pelengkap.mjs';
 import { SEED } from '../panen/transaksi_seed.mjs';
 import { logoOrg } from '../../public/inti/logo_org.js';
 const baca = (p) => JSON.parse(fs.readFileSync(new URL(p, import.meta.url), 'utf8'));
@@ -20,7 +21,7 @@ export function pertahankanTanggal(baru, lama) {
   if (sama) baru.dibangun_pada = lama.dibangun_pada;
 }
 
-export function bangun({ seed = SEED, proyek = [], berita, organisasi, kurs, hariIni }) {
+export function bangun({ seed = SEED, proyek = [], berita, organisasi, kurs, hariIni, pelengkap = [] }) {
   const orgAda = new Set(organisasi.map((o) => o.id));
   const baris = [];
   const tambah = (r, s) => {
@@ -44,6 +45,7 @@ export function bangun({ seed = SEED, proyek = [], berita, organisasi, kurs, har
     if (r.berita) { const b = berita.find((x) => x.judul.includes(r.berita)); if (!b) throw new Error('berita tak ditemukan: ' + r.berita); s = { judul: b.judul, penerbit: b.media, url: b.url }; r = { ...r, tanggal: b.terbit.slice(0, 10) }; }
     tambah(r, s);
   }
+  for (const p of pelengkap) pasang({ baris }, p); // isian bersumber, sebelum tanggal ambil dibandingkan
   baris.sort((a, b) => b.tanggal.localeCompare(a.tanggal) || a.id.localeCompare(b.id));
   const ids = new Set(); for (const b of baris) { if (ids.has(b.id)) throw new Error('id ganda ' + b.id); ids.add(b.id); if (!NAMA_JENIS.includes(b.jenis)) throw new Error('jenis ' + b.jenis); }
   return { lapis: 'transaksi', dibangun_pada: hariIni, kurs: { usd_idr: kurs }, jumlah: baris.length, baris };
@@ -51,7 +53,7 @@ export function bangun({ seed = SEED, proyek = [], berita, organisasi, kurs, har
 
 if (process.argv[1] && import.meta.url === new URL('file://' + process.argv[1]).href) {
   const pd = baca('../../public/data/pendanaan.json');
-  const out = bangun({ proyek: baca('../../public/data/proyek.json').baris, berita: baca('../../public/data/berita.json').baris, organisasi: baca('../../public/data/organisasi.json').baris, kurs: pd.kurs.usd_idr, hariIni: new Date().toISOString().slice(0, 10) });
+  const out = bangun({ pelengkap: bacaPelengkap('transaksi.json'), proyek: baca('../../public/data/proyek.json').baris, berita: baca('../../public/data/berita.json').baris, organisasi: baca('../../public/data/organisasi.json').baris, kurs: pd.kurs.usd_idr, hariIni: new Date().toISOString().slice(0, 10) });
   pertahankanTanggal(out, baca('../../public/data/transaksi.json'));
   fs.writeFileSync(new URL('../../public/data/transaksi.json', import.meta.url), JSON.stringify(out) + '\n');
   console.log('transaksi:', out.jumlah);
