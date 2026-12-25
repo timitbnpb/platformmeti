@@ -9,8 +9,8 @@ Prinsip: isi baru masuk ke halaman yang sudah ada. Halaman baru hanya bila perta
 | No | Pekerjaan | Rancangan | Selesai bila |
 | --- | --- | --- | --- |
 | 1 | Cadangan harian basis data (skrip selesai 25 Desember 2026, tinggal dinyalakan pemilik) | `cadangan-d1.yml` mengekspor per tabel biasa, melewati tabel pencarian FTS5 dan tabel bayangannya. Indeks pencarian dibangun ulang saat pemulihan. | Satu cadangan dipulihkan ke basis data uji dan jumlah baris tiap tabel sama. Sesudah itu pemilik menyalakan `CADANGAN_AKTIF`. |
-| 2 | `/direktori` lebih ringan | Modul tab yang tidak terbuka dimuat saat tabnya dibuka. | Dari 105 menjadi paling banyak 90 permintaan. |
-| 3 | `/risiko` lebih ringan | Ringkasan dimuat dulu, rincian per provinsi saat dipilih. | Dari 2,6 MB menjadi di bawah 600 KB pada muatan awal. |
+| 2 | `/direktori` lebih ringan | Modul tab yang tidak terbuka dimuat saat tabnya dibuka. | Data riset selesai 25 Desember 2026: 1,54 menjadi 1,09 MB. Sisa: dari 100 menjadi paling banyak 90 permintaan. |
+| 3 | `/risiko` lebih ringan | Ringkasan dimuat dulu, rincian per provinsi saat dipilih. | Tabel selesai 25 Desember 2026: 1,10 menjadi 0,83 MB (angka lama 2,6 MB sudah usang). Sisanya peta (sekitar 400 KB), dimuat saat didekati. |
 | 4 | Satukan grafik dan peta serupa | Daftar grafik yang menjawab pertanyaan sama, pilih satu, sisanya menaut. | Tiap pertanyaan punya satu grafik utama. |
 | 5 | Pemantau luar | Layanan luar memeriksa `/api/status` tiap 5 menit dan memberi tahu pengurus. | Pemberitahuan uji sampai. |
 
@@ -18,6 +18,7 @@ Prinsip: isi baru masuk ke halaman yang sudah ada. Halaman baru hanya bila perta
 
 ### 6. Neraca energi: potensi, terpasang, kekurangan
 - Rumah: `/potensi`, tab Neraca.
+- Status: sudah dibuat sesi Grauda Eagle (853e642e), menunggu digabung ke main. Tidak dibuat ulang.
 - Pertanyaan: berapa yang ada, berapa yang sudah dipakai, apa yang kurang, dan daerah mana didahulukan?
 - Isi per provinsi dan energi: potensi MW, terpasang MW, target RUPTL, selisih, perkiraan investasi, perkiraan tenaga kerja, jumlah pembangkit.
 - Gambar: batang potensi lawan terpasang, dan peta selisih. Klik provinsi membuka daftar proyeknya.

@@ -13,7 +13,7 @@ import { logoOrgSatu } from "/inti/logo_org.js";
 import { muatMapLibre } from "/inti/maplibre.js";
 import { rapikanPeta, pasangBatas } from "/inti/peta_indonesia.js";
 import { geserPanel } from "/inti/panel_geser.js";
-import { siapTautan, tautOrg, tautProvinsi } from "/inti/tautan.js";
+import { tautOrg, tautProvinsi } from "/inti/tautan.js";
 import { batangHtml, pasangBar, saatBahasa } from "/analisis.js";
 import { pasangTabel, labTek } from "/proyek_besar_umum.js";
 import { pasangPanasKebijakan } from "/risiko_kebijakan.js";
@@ -40,7 +40,6 @@ const TABEL = { k: "skor", arah: -1, hal: 1, turun: ["skor", "mw"] };
 const WARNA_HUTAN = { konservasi: "--ok", lindung: "--data4", produksi: "--warn", konversi: "--tp-biaya" };
 
 await mulaiHalaman();
-siapTautan("org");
 const isi = $("rsIsi");
 isi.innerHTML = hantuHtml(6);
 let D, SEMUA, TEKS = null; // kalimat cakupan (teks_portofolio.json); gagal = tidak tampil
@@ -144,7 +143,8 @@ function gambarSemua() {
   petaData(rows);
   gambarPanel();
   gambarGrafik();
-  gambarTabel(rows);
+  judulEx("rs-tabel", hlHtml("rs3.ex.tabel.j", N(rows.length)), esc(t("rs3.ex.tabel.s", { mw: N(jumlahMw(rows)) })));
+  if (tabelDekat) gambarTabel(rows);
 }
 
 /* ---------- lapisan ---------- */
@@ -277,7 +277,6 @@ function gambarGrafik() {
 
 /* ---------- tabel ---------- */
 function gambarTabel(rows) {
-  judulEx("rs-tabel", hlHtml("rs3.ex.tabel.j", N(rows.length)), esc(t("rs3.ex.tabel.s", { mw: N(jumlahMw(rows)) })));
   const el = document.createElement("div"); $("rsTabel").replaceChildren(el);
   TABEL.hal = 1;
   pasangTabel(el, KOLOM, rows, TABEL, "jm.kosong.cocok");
@@ -301,10 +300,18 @@ function pasangEvent() {
     if (k) { S.pilih = -1; gambarPanel(); petaData(terpilih()); }
   });
 }
+/* unduhan besar menunggu wadahnya didekati: peta, dan tabel yang tautan pemiliknya butuh organisasi.json (239 KB) */
+let tabelDekat = false;
+function saatTampak(el, fn) {
+  const amat = new IntersectionObserver((m) => { if (m.some((x) => x.isIntersecting)) { amat.disconnect(); fn(); } }, { rootMargin: "200px" });
+  amat.observe(el);
+}
 function mulai() {
   kerangka(); gambarKepala(); pasangEvent();
   if (innerWidth >= 1000) { geserPanel($("rsLapis"), { kunci: "lapis" }); geserPanel($("rsPanel"), { kunci: "panel" }); }
-  gambarSemua(); bukaPeta(); pasangPanasKebijakan(isi);
+  gambarSemua(); pasangPanasKebijakan(isi);
+  saatTampak($("rsPeta"), bukaPeta);
+  saatTampak($("rs-tabel"), () => { tabelDekat = true; gambarTabel(terpilih()); });
 }
 mulai();
 saatBahasa(() => { if (peta) { peta.remove(); peta = null; petaSiap = false; } mulai(); });

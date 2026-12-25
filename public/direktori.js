@@ -1550,7 +1550,7 @@ ${(() => { const baris = (o, n) => barisPk(o).replace('<li class="ak-pkb">', `<l
       document.querySelectorAll("#akSektor button[data-r]").forEach(x => x.setAttribute("aria-pressed", String(x.dataset.r === "" ? !baru.size : baru.has(x.dataset.r)))); nanti(() => setSektorSet([...baru])); });
     $("akPkSeg").addEventListener("click", e => { const b = e.target.closest("button[data-v]"); if (b) pilihKelompok(b.dataset.v); });
     $("akTampil").innerHTML = TABS.map(k => `<button type="button" data-t="${k}" aria-pressed="false">${ikon(VIEW[k][1], "currentColor")}${TAB_LABEL[k] || VIEW[k][0]}</button>`).join("");
-    TAB_DATA.forEach(k => { const b = $("akTampil").querySelector(`[data-t="${k}"]`); if (b) b.hidden = true; if (k !== "pustaka") tabAda(k).then(ok => { if (ok && b) b.hidden = false; }); });   // tab data muncul hanya bila datanya termuat
+    TAB_DATA.forEach(k => { const b = $("akTampil").querySelector(`[data-t="${k}"]`); if (b) b.hidden = k !== "riset"; if (k !== "pustaka" && k !== "riset") tabAda(k).then(ok => { if (ok && b) b.hidden = false; }); });   // tab data muncul hanya bila datanya termuat; riset (419 KB) baru diunduh saat dibuka, gagal = sembunyiTab
     $("akSubTab").addEventListener("click", e => { const b = e.target.closest("button[data-v]"); if (b) tampil(tabSkrg, b.dataset.v); });
     document.querySelectorAll(".ak-tabpanah").forEach(b => b.addEventListener("click", () => $("akTampil").scrollBy({left: +b.dataset.d * 220, behavior: "smooth"})));
     $("akTampil").hidden = false;
