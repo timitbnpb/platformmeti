@@ -27,7 +27,7 @@ export async function mulai(el) {
   const cocok = d.kecocokan.map((x) => barisHtml(kolC, tx(x.pengguna), [() => esc(label("nkl.m.c.", x.nilai)), () => esc(tx(x.alasan))]));
   const gambarHtml = () => grafik;
   const isi = `<p>${esc(sisa.join(" "))}</p><p class="jm-bantu">${esc(t("nkl.m.analisis", { tgl: tanggal(d.diperbarui) }))} ${esc(tx(d.golongan_energi))}</p>
-<figure><figcaption>${esc(tx(B.judul))} (EST)</figcaption>${gambarHtml()}</figure><p>${esc(tx(d.ringkasan_biaya))}</p><p class="jm-bantu">${Object.values(B.masukan.sumber).map((s) => sumberHtml(s)).join(" ")}</p>
+<figure><figcaption>${esc(tx(B.judul))} (EST)</figcaption>${gambarHtml()}</figure><p>${esc(tx(d.ringkasan_biaya))}</p><p class="jm-bantu">${Object.values(B.masukan.sumber).map((s) => sumberHtml(s)).join("; ")}</p>
 ${lipatHtml("nkl.m.apa", `<p>${esc(tx(d.definisi.teks))}</p><p>${sumberHtml(d.definisi.batas_mwe.sumber)} ${sumberHtml(d.definisi.umur_teras_maks.sumber)}</p>`)}
 ${lipatHtml("nkl.m.mungkin", `<h3>${esc(t("nkl.m.syarat"))}</h3>${daftarHtml(d.jawaban.syarat)}<h3>${esc(t("nkl.m.belum"))}</h3>${daftarHtml(d.jawaban.belum_terbukti)}${tabelHtml(kolC, cocok)}<ul>${d.rencana_indonesia.map((x) => `<li><b>${esc(x.pihak)}</b>: ${esc(tx(x.teks.id ? x.teks : x.teks.alasan))} ${(x.sumber ? [x.sumber].flat() : []).map((s) => sumberHtml(s)).join(" ")}</li>`).join("")}</ul>`)}
 ${lipatHtml("nkl.m.izin", `<p>${esc(tx(d.izin.indonesia))}</p><p>${d.izin.sumber.map((s) => sumberHtml(s)).join(" ")}</p><p>${esc(tx(d.izin.lama.alasan))} ${esc(tx(d.izin.biaya.alasan))}</p><p>${esc(tx(d.izin.pembanding_as.teks))} ${sumberHtml(d.izin.pembanding_as.sumber)}</p>`)}

@@ -7,7 +7,7 @@ import { hlHtml } from "/inti/aksi_ex.js";
 import { batangHtml, pasangBar } from "/analisis.js";
 import { L, N, srcHtml, ketHtml, lipatHtml, tabelHtml, butirHtml, kosongAngkaHtml } from "/inti/riset_ui.js";
 
-const selHtml = (x, d = 0) => (x.nilai == null ? kosongAngkaHtml(x.alasan) : `${esc(N(x.nilai, d))} ${esc(L(x.satuan))}${x.tanda === "EST" ? " (EST)" : ""}`);
+const selHtml = (x, d = 0) => (x.nilai == null ? kosongAngkaHtml(x.alasan) : `${esc(typeof x.nilai === "object" ? Object.values(x.nilai).map((v) => N(v, 2)).join(" - ") : N(x.nilai, d))} ${esc(L(x.satuan))}${x.tanda === "EST" ? " (EST)" : ""}`);
 const harga = (x) => (typeof x.nilai === "object" && x.nilai ? `${N(x.nilai.bawah)} - ${N(x.nilai.atas)}` : N(x.nilai, Number.isInteger(x.nilai) ? 0 : 2));
 
 export function bursaHtml(d) {
