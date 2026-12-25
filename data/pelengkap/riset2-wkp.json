@@ -1,0 +1,235 @@
+{
+ "berkas": "wkp.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "wkp_telaga_ranau",
+   "isi": {
+    "lat": 1.4171,
+    "lng": 127.5526,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Barat",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Barat",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Halmahera_Barat"
+   }
+  },
+  {
+   "id": "pspe_kadidia",
+   "isi": {
+    "lat": -1.4,
+    "lng": 120,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Sigi",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Sigi",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Sigi"
+   }
+  },
+  {
+   "id": "wkp_hulu_lais",
+   "isi": {
+    "lat": -3.2428,
+    "lng": 102.3349,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Lebong",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Lebong",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Lebong"
+   }
+  },
+  {
+   "id": "wkp_bora_pulu",
+   "isi": {
+    "lat": -1.4,
+    "lng": 120,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Sigi",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Sigi",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Sigi"
+   }
+  },
+  {
+   "id": "wkp_mataloko",
+   "isi": {
+    "lat": -8.6667,
+    "lng": 121,
+    "presisi": "kabupaten",
+    "terpasang_mw": 2.5
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Ngada",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Ngada",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Ngada",
+    "terpasang_mw": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi"
+   }
+  },
+  {
+   "id": "wkp_ulumbu",
+   "isi": {
+    "lat": -8.6127,
+    "lng": 120.4626,
+    "presisi": "kabupaten",
+    "pemegang": "PLN",
+    "organisasi_id": "su_ed074ff5",
+    "terpasang_mw": 10
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Manggarai",
+    "pemegang": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+    "organisasi_id": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi",
+    "terpasang_mw": "https://ebtke.esdm.go.id/lintas/id/investasi-ebtke/sektor-panas-bumi/potensi"
+   }
+  },
+  {
+   "id": "wkp_kamojang",
+   "isi": {
+    "lat": -7.2047,
+    "lng": 107.8876,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Garut",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Garut",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Garut"
+   }
+  },
+  {
+   "id": "pspe_gunung_tampomas",
+   "isi": {
+    "lat": -6.8468,
+    "lng": 107.9248,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Kabupaten_Sumedang",
+    "lng": "https://id.wikipedia.org/wiki/Kabupaten_Sumedang",
+    "presisi": "https://id.wikipedia.org/wiki/Kabupaten_Sumedang"
+   }
+  },
+  {
+   "id": "wkp_songgoriti",
+   "isi": {
+    "lat": -7.865,
+    "lng": 112.5062,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Songgokerto,_Batu,_Batu",
+    "lng": "https://id.wikipedia.org/wiki/Songgokerto,_Batu,_Batu",
+    "presisi": "https://id.wikipedia.org/wiki/Songgokerto,_Batu,_Batu"
+   }
+  },
+  {
+   "id": "wkp_danau_ranau",
+   "isi": {
+    "lat": -4.8625,
+    "lng": 103.9306,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Danau_Ranau",
+    "lng": "https://id.wikipedia.org/wiki/Danau_Ranau",
+    "presisi": "https://id.wikipedia.org/wiki/Danau_Ranau"
+   }
+  },
+  {
+   "id": "pspe_jenawi",
+   "isi": {
+    "lat": -7.5642,
+    "lng": 111.1308,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Jenawi,_Karanganyar",
+    "lng": "https://id.wikipedia.org/wiki/Jenawi,_Karanganyar",
+    "presisi": "https://id.wikipedia.org/wiki/Jenawi,_Karanganyar"
+   }
+  },
+  {
+   "id": "pspe_cubudak_panti",
+   "isi": {
+    "lat": 0.3617,
+    "lng": 100.0574,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Panti,_Pasaman",
+    "lng": "https://id.wikipedia.org/wiki/Panti,_Pasaman",
+    "presisi": "https://id.wikipedia.org/wiki/Panti,_Pasaman"
+   }
+  },
+  {
+   "id": "pspe_cisurupan_kertasari",
+   "isi": {
+    "lat": -7.3075,
+    "lng": 107.7958,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Cisurupan,_Garut",
+    "lng": "https://id.wikipedia.org/wiki/Cisurupan,_Garut",
+    "presisi": "https://id.wikipedia.org/wiki/Cisurupan,_Garut"
+   }
+  },
+  {
+   "id": "wkp_gunung_ungaran",
+   "isi": {
+    "lat": -7.18,
+    "lng": 110.33,
+    "presisi": "lapangan"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Gunung_Ungaran",
+    "lng": "https://id.wikipedia.org/wiki/Gunung_Ungaran",
+    "presisi": "https://id.wikipedia.org/wiki/Gunung_Ungaran"
+   }
+  },
+  {
+   "id": "wkp_patuha",
+   "isi": {
+    "lat": -7.1625,
+    "lng": 107.4,
+    "presisi": "lapangan"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Gunung_Patuha",
+    "lng": "https://id.wikipedia.org/wiki/Gunung_Patuha",
+    "presisi": "https://id.wikipedia.org/wiki/Gunung_Patuha"
+   }
+  },
+  {
+   "id": "wkp_ulubelu",
+   "isi": {
+    "lat": -5.313,
+    "lng": 104.5509,
+    "presisi": "kabupaten"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Ulu_Belu,_Tanggamus",
+    "lng": "https://id.wikipedia.org/wiki/Ulu_Belu,_Tanggamus",
+    "presisi": "https://id.wikipedia.org/wiki/Ulu_Belu,_Tanggamus"
+   }
+  },
+  {
+   "id": "wkp_lahendong",
+   "isi": {
+    "lat": 1.2784,
+    "lng": 124.8142,
+    "presisi": "lapangan"
+   },
+   "sumber": {
+    "lat": "https://id.wikipedia.org/wiki/Lahendong,_Tomohon_Selatan,_Tomohon",
+    "lng": "https://id.wikipedia.org/wiki/Lahendong,_Tomohon_Selatan,_Tomohon",
+    "presisi": "https://id.wikipedia.org/wiki/Lahendong,_Tomohon_Selatan,_Tomohon"
+   }
+  }
+ ]
+}

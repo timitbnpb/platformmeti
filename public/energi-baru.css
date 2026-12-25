@@ -35,7 +35,7 @@
 .enb-rank-t>b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600}
 .enb-mw{display:inline-flex;padding:3px 10px;border-radius:var(--r-pil);background:var(--soft-hijau);color:var(--accent);font:700 var(--t-kecil)/var(--lh-rapat) var(--font);white-space:nowrap;font-variant-numeric:tabular-nums}
 .enb-det-nama{margin:0;font-size:var(--t-body);overflow-wrap:anywhere}
-.enb-det-pil{display:flex;flex-wrap:wrap;gap:6px}
+
 .enb-det{display:grid;gap:8px;margin:0}
 .enb-det>div{display:grid;grid-template-columns:88px minmax(0,1fr);gap:8px;padding-top:8px;border-top:1px solid var(--line-cell)}
 .enb-det dt{color:var(--ink2);font-weight:600}.enb-det dd{margin:0;min-width:0;overflow-wrap:anywhere}
@@ -121,7 +121,6 @@
 .enb-ubin-l{font-weight:600}.enb-ubin-c{color:var(--ink2);font-size:var(--t-kecil)}.enb-ubin-s{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;font-size:var(--t-kecil)}
 .enb-est{display:flex;gap:10px;align-items:flex-start;margin:0 0 14px;color:var(--ink2)}
 .enb-chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
-.enb-chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:var(--r-pil);background:var(--card);color:var(--ink);font:600 var(--t-label)/1 var(--font);cursor:pointer}
-.enb-chip:hover{border-color:var(--bad);color:var(--bad)}
+
 @media (max-width:640px){.enb-lin-daftar li{grid-template-columns:1fr;gap:2px}.enb-kb,.enb-nb{min-height:64px}}
 @media (prefers-reduced-motion:reduce){.enb-dot{transition:none}}

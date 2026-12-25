@@ -1,5 +1,5 @@
 // src/hak/kerja.js: fungsi domain kerja di balik pintu D1 hak.js. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
-import { HALAMAN_ADM, RE_ID, gerbangAdm, gerbangMasuk, kini, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { HALAMAN_ADM, RE_ID, gerbangLingkup, gerbangMasuk, kini, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
 import { RE_ID_ORG } from "./ikuti.js";
 import { jejakOrg, orgTerhubung } from "./klaim.js";
 
@@ -35,26 +35,26 @@ export async function kerjaPasang(env, akun, d) {
   });
 }
 
-export async function kerjaAntrean(env, akun, status, hal = 1) {
-  gerbangAdm(akun);
+export async function kerjaAntrean(env, akun, status, hal = 1, prov = null) {
+  gerbangLingkup(akun, prov);
   if (!["menunggu", "terbit", "tolak"].includes(status)) throw salah("antrean tidak sah");
   const h = Math.min(Math.max(Number(hal) || 1, 1), 10000);
   return tanpaTabel(async () => {
     const [b, c] = await env.DB.batch([
-      env.DB.prepare(`SELECT t.${KOL_KERJA.split(", ").join(", t.")}, t.status, t.catatan_admin, a.nama AS pengaju FROM lowongan t LEFT JOIN akun a ON a.id = t.akun_id WHERE t.status = ? ORDER BY t.id DESC LIMIT ? OFFSET ?`).bind(status, HALAMAN_ADM, (h - 1) * HALAMAN_ADM),
-      env.DB.prepare("SELECT COUNT(*) AS n FROM lowongan WHERE status = ?").bind(status),
+      env.DB.prepare(`SELECT t.${KOL_KERJA.split(", ").join(", t.")}, t.status, t.catatan_admin, a.nama AS pengaju FROM lowongan t LEFT JOIN akun a ON a.id = t.akun_id WHERE t.status = ?1 AND (?4 IS NULL OR t.kode_prov = ?4) ORDER BY t.id DESC LIMIT ?2 OFFSET ?3`).bind(status, HALAMAN_ADM, (h - 1) * HALAMAN_ADM, prov),
+      env.DB.prepare("SELECT COUNT(*) AS n FROM lowongan WHERE status = ?1 AND (?2 IS NULL OR kode_prov = ?2)").bind(status, prov),
     ]);
     return { baris: b.results, total: c.results[0].n };
   });
 }
 
 // Putus sekali (UPDATE hanya bila masih 'menunggu'); jejak hanya bila UPDATE mengubah baris.
-export async function kerjaPutus(env, akun, id, aksi, catatan) {
-  gerbangAdm(akun);
+export async function kerjaPutus(env, akun, id, aksi, catatan, prov = null) {
+  gerbangLingkup(akun, prov);
   if (!["terbit", "tolak"].includes(aksi) || !RE_ID.test(String(id))) throw salah("putusan tidak sah");
   return tanpaTabel(async () => {
     const [u] = await env.DB.batch([
-      env.DB.prepare("UPDATE lowongan SET status = ?, catatan_admin = ?, diputus_pada = ?, diputus_oleh = ? WHERE id = ? AND status = 'menunggu'").bind(aksi, catatan ?? null, kini(), akun.id, Number(id)),
+      env.DB.prepare("UPDATE lowongan SET status = ?1, catatan_admin = ?2, diputus_pada = ?3, diputus_oleh = ?4 WHERE id = ?5 AND status = 'menunggu' AND (?6 IS NULL OR (kode_prov = ?6 AND akun_id <> ?4))").bind(aksi, catatan ?? null, kini(), akun.id, Number(id), prov),
       env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'tinjau', 'lowongan', ?, ? WHERE changes() > 0")
         .bind(akun.id, akun.peran, String(id), JSON.stringify({ ringkas: "lowongan " + aksi })),
     ]);

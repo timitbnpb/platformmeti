@@ -1,0 +1,58 @@
+/* /sekretariat dan bagian Perlu tindakan di /persuratan. Hanya token tema. */
+.sek-panel{display:grid;gap:16px;min-width:0;margin-top:16px}
+.sek-panel[hidden]{display:none}
+.sek-susun{display:grid;gap:16px;min-width:0}
+.sek-susun>:is(p,pre,.sek-catat){margin:0}
+.sek-alat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;align-items:end;margin-bottom:16px}
+.sek-alat>*{min-width:0}
+.sek-alat>.jm-tbl{justify-self:start}
+.sek-susun>.sek-alat{margin-bottom:0}
+.sek-aksi{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.sek-tabel td{vertical-align:top}
+.sek-tabel .sek-utama{font-weight:600;overflow-wrap:anywhere}
+.sek-tabel .sek-utama small,.sek-kecil{display:block;margin-top:2px;font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2);overflow-wrap:anywhere}
+.sek-angka{font-variant-numeric:tabular-nums;white-space:nowrap}
+.sek-nihil{margin:0;padding:24px 12px;border:1px dashed var(--line);border-radius:var(--r-sm);text-align:center;color:var(--ink2)}
+.sek-subjudul{display:flex;align-items:center;gap:8px;margin:24px 0 10px;font:700 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+.sek-subjudul:first-child{margin-top:0}
+.sek-subjudul .jm-ik{color:var(--accent)}
+.sek-catat{display:flex;gap:8px;align-items:flex-start;margin:0 0 16px;padding:10px 12px;border-radius:var(--r-sm);background:var(--info-bg);color:var(--ink)}
+.sek-catat .jm-ik{flex:none;margin-top:2px;color:var(--info)}
+.sek-status:empty{display:none}
+.sek-status:not(:empty){margin-bottom:12px}
+.sek-sorot{outline:2px solid var(--fokus);outline-offset:-2px}
+
+/* teks siap salin dan naskah yang ditinjau */
+.sek-pra{margin:0;padding:14px 16px;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface);color:var(--ink);font:400 var(--t-body)/var(--lh-isi) var(--font);white-space:pre-wrap;overflow-wrap:anywhere}
+.sek-pra-gulir{max-height:40vh;overflow:auto;overscroll-behavior:contain}
+.sek-teks{min-height:320px;padding:12px;resize:vertical;font:400 var(--t-body)/var(--lh-isi) var(--font)}
+.sek-salin{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px}
+.sek-tip{font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ok)}
+.sek-tip[data-ok="0"]{color:var(--bad)}
+.sek-tip:empty{display:none}
+.sek-lap{margin-top:8px;font-weight:400}
+.sek-lap summary{min-height:var(--target);display:inline-flex;align-items:center;gap:6px;color:var(--accent);font-weight:600;cursor:pointer}
+.sek-lap p{margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+
+/* rincian ringkas: label di atas nilai */
+.sek-info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:12px;margin:0 0 16px}
+.sek-susun>.sek-info,.sek-susun>.sek-status:not(:empty){margin:0}
+.sek-info div{min-width:0}
+.sek-info dt{font:600 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.sek-info dd{margin:2px 0 0;overflow-wrap:anywhere}
+
+/* kemajuan surat berseri */
+.sek-maju{display:grid;gap:6px;min-width:120px}
+.sek-maju span{font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
+.sek-maju .bo-batang{border-radius:var(--r-pil);background:var(--surface)}
+
+/* kode dan QR cek keaslian: hitam di atas putih di kedua tema supaya terbaca pemindai */
+.sek-qr{display:grid;gap:12px;justify-items:center;text-align:center}
+.sek-qr [data-qr] svg{display:block;width:min(220px,100%);height:auto;border:1px solid var(--line);border-radius:var(--r-sm)}
+.sek-qr [data-qr]:empty{display:none}
+.sek-qr .sek-aksi{justify-content:center}
+.sek-qr .bo-kode{font-size:var(--t-kecil)}
+.sek-usul{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.sek-usul li{display:flex;flex-wrap:wrap;gap:4px 12px;padding:8px 12px;border-radius:var(--r-sm);background:var(--surface)}
+.sek-usul b{min-width:120px;color:var(--ink2);font-weight:600}
+@media print{.sek-alat,.sek-aksi,.sek-salin{display:none}}

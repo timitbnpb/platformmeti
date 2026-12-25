@@ -28,7 +28,7 @@ export const pilKelasHtml = (kelas) => `<span class="jm-pil ${PIL[kelas] || "jm-
 export const komponenHtml = (k) => `<dl class="mc-komp">${KOMPONEN_MACET.map((x) => `<div><dt>${esc(t("mc.komp." + x))}</dt><dd>${k?.[x] === null || k?.[x] === undefined ? `<span class="mc-kosong">${esc(t("mc.tanpa_data"))}</span>` : esc(skorTeks(k[x]))}</dd></div>`).join("")}</dl>`;
 export const caraHtml = (meta) => {
   const w = meta?.bobot || BOBOT_MACET, a = meta?.ambang || BATAS_KELAS;
-  return `<details class="jm-ex mc-cara" open><summary class="jm-ex-hd"><div class="jm-ex-teks"><span class="jm-ex-ey">${ikon("metode", 14)}${esc(t("mc.cara.ey"))}</span><h3 class="jm-ex-j">${esc(t("mc.cara.j"))}</h3><p class="jm-ex-sub">${esc(t("mc.cara.sub"))} ${buktiHtml("hipotesis", { tag: "span" })}</p></div></summary>
+  return `<details class="mc-cara" data-jendela><summary>${ikon("metode", 16)}<span>${esc(t("bukti.cara"))}</span></summary><h3 class="jm-jd-j">${esc(t("mc.cara.j"))}</h3><p class="jm-ex-sub">${esc(t("mc.cara.sub"))} ${buktiHtml("hipotesis", { tag: "span" })}</p>
     <div class="jm-ex-bd"><ol class="mc-langkah"><li>${esc(t("mc.cara.1"))}</li><li>${esc(t("mc.cara.2"))}</li><li>${esc(t("mc.cara.3", { a: skorTeks(a[0]), b: skorTeks(a[1]), c: skorTeks(a[2]) }))}</li></ol>
     <dl class="mc-bobot">${KOMPONEN_MACET.map((x) => `<div><dt>${esc(t("mc.komp." + x))}</dt><dd>${esc(angka(w[x] * 100))}%</dd><dd class="mc-bobot-d">${esc(t("mc.komp_d." + x))}</dd></div>`).join("")}</dl>
     <p class="mc-batas">${ikon("info", 16)}<span>${esc(t("mc.cara.batas"))}</span></p></div></details>`;

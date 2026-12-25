@@ -315,7 +315,7 @@ function profilHtml(r) {
     <div class="jm-rgh-pen">${pen ? penerbitHtml(pen, 48).replace(/<span class="jm-pen-pendek">.*?<\/span>/, "") : ""}</div>
     <div class="jm-rgh-isi"><p class="jm-baris-no">${esc(namaRegulasi(r))}</p><h2 id="lembar-j" title="${esc(r.judul)}">${esc(judul)}</h2>
       <div class="jm-baris-meta">${pilRegHtml(r)}<span class="jm-pil">${ikon("tingkat", 14)}${esc(label("reg.tingkat.", tingkatDari(r)))}</span>${r.tanggal_ditetapkan ? `<span class="jm-pil">${ikon("kalender", 14)}${esc(tanggal(r.tanggal_ditetapkan))}</span>` : ""}</div></div>
-    <div class="jm-rgh-aksi">${tbl(r.url_pdf, "pdf", "reg.unduh", true)}${tbl(r.url_sumber, "tautan", "reg.naskah")}${bagikanHtml({ url: "/regulasi?id=" + r.id, judul: namaRegulasi(r) + ": " + judul })}${tombolKoreksi({ entitas: "regulasi", id: r.id, nama: namaRegulasi(r) })} ${tombolIkuti({ jenis: "regulasi", id: r.id, nama: namaRegulasi(r) })}
+    <div class="jm-rgh-aksi">${tbl(r.url_pdf, "pdf", "reg.unduh", true)}${tbl(r.url_sumber, "tautan", "reg.naskah")}${bagikanHtml({ url: "/regulasi?id=" + r.id, judul: namaRegulasi(r) + ": " + judul })}${tombolKoreksi({ entitas: "regulasi", id: r.id, nama: namaRegulasi(r) })}<a class="jm-tbl jm-tbl-kecil" href="/isi-data?jenis=regulasi&amp;ubah=${esc(encodeURIComponent(r.id))}">${ikon("tabel", 16)}<span data-i18n="is.betulkan">${esc(t("is.betulkan"))}</span></a> ${tombolIkuti({ jenis: "regulasi", id: r.id, nama: namaRegulasi(r) })}
       <button type="button" class="iconbtn" data-aksi="tutup" aria-label="${esc(t("jm.tutup"))}">${ikon("tutup", 22)}</button></div></div>
     <div class="jm-rgb"><div class="jm-rgb-kiri">
       <section><h3>${ikon("daftar", 18)}${esc(t("reg.f.ringkasan"))} ${/^\S+ \d+\/\d+ mengatur /.test(r.ringkasan || "") ? `<span class="jm-pil jm-pil-est">${esc(t("reg.otomatis"))}</span>` : ""}</h3><p>${esc(r.ringkasan || "-")}</p></section>
@@ -451,12 +451,14 @@ async function main() {
   pasangProdukTerkait("produkReg", { halaman: "regulasi" });
   /* tiga tab: Daftar (isi halaman ini), Diskusi (konsultasi.js) dan Pustaka hukum (hukum_isi.js), dua terakhir dimuat malas */
   /* panel Kewenangan (F65-110) dibuat di sini supaya tabnya punya wadah; isinya dimuat malas */
-  if (!document.getElementById("panelKewenangan")) document.getElementById("panelHukum").insertAdjacentHTML("afterend", '<div id="panelKewenangan" hidden></div>');
+  if (!document.getElementById("panelKewenangan")) document.getElementById("panelHukum").insertAdjacentHTML("afterend", '<div id="panelKewenangan" hidden></div><div id="panelKewajiban" hidden></div><div id="panelRuu" hidden></div>');
   tabHalaman("tabHal", { label: "reg.tab", tab: [
     { k: "daftar", ikon: "daftar2", teks: "reg.tab.daftar", panel: "panelDaftar", muat: async () => {} },
     { k: "konsultasi", ikon: "palu", teks: "reg.tab.konsultasi", panel: "panelKonsultasi", muat: () => import("/konsultasi.js") },
     { k: "hukum", ikon: "buku", teks: "reg.tab.hukum", panel: "panelHukum", cocok: (h) => /^#(hukum|hdokumen|hd=|htanya|hrelasi|hbanding|hbd=)/.test(h), muat: () => import("/hukum_isi.js") },
     { k: "kewenangan", ikon: "bendera", teks: "kw.tab", panel: "panelKewenangan", muat: () => import("/regulasi_kewenangan.js") },
+    { k: "kewajiban", ikon: "centang", teks: "rw.tab.wajib", panel: "panelKewajiban", muat: () => import("/regulasi_wajib.js") },
+    { k: "ruu", ikon: "palu", teks: "rw.tab.ruu", panel: "panelRuu", muat: () => import("/regulasi_wajib.js") },
   ] });
   document.getElementById("daftar-reg").innerHTML = exHtml({ id: "ex-reg", ikon: "regulasi", topik: t("reg.ex.ey.daftar"), judulHtml: "", subHtml: " ", aksiHtml: " ",
     isiHtml: `<div class="rg-alat"><div class="jm-saring" id="saring"></div><div class="jm-alih" role="group" aria-label="${esc(t("reg.tampil.grup"))}" id="tampil"></div></div><p class="jm-hitung sr" id="hitung" role="status"></p><div id="isi"></div><div class="jm-hal" id="hal"></div>` });

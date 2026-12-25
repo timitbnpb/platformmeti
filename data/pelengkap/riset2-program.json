@@ -1,0 +1,98 @@
+{
+ "berkas": "program_analisis.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "e20",
+   "isi": {
+    "realisasi": [
+     {
+      "label": {
+       "id": "SPBU penjual E5 (Pertamax Green 95); mandatori E10 belum berjalan",
+       "en": "Stations selling E5 (Pertamax Green 95); E10 mandate not yet in force"
+      },
+      "nilai": {
+       "id": "190 SPBU",
+       "en": "190 stations"
+      },
+      "per": "2026-12",
+      "url": "https://www.cnbcindonesia.com/news/20261210153049-4-792972/bbm-dari-tebu-jagung-10--e10--bakal-beredar-di-ri-awal-tahun-2027",
+      "bukti": "media"
+     }
+    ]
+   },
+   "sumber": {
+    "realisasi": "https://www.cnbcindonesia.com/news/20261210153049-4-792972/bbm-dari-tebu-jagung-10--e10--bakal-beredar-di-ri-awal-tahun-2027"
+   }
+  },
+  {
+   "id": "pensiun-dini-pltu",
+   "isi": {
+    "realisasi": [
+     {
+      "label": {
+       "id": "PLTU dipensiunkan dini",
+       "en": "Coal plants retired early"
+      },
+      "nilai": {
+       "id": "belum ada; rencana Cirebon-1 dibatalkan dan penggantinya belum diumumkan",
+       "en": "none; the Cirebon-1 plan was cancelled and no replacement has been announced"
+      },
+      "per": "2026-08",
+      "url": "https://bandungbergerak.id/article/detail/1546038084/pensiun-dini-pltu-cirebon-1-batal-warga-kanci-terus-menanggung-debu-dan-sesak",
+      "bukti": "media"
+     }
+    ]
+   },
+   "sumber": {
+    "realisasi": "https://bandungbergerak.id/article/detail/1546038084/pensiun-dini-pltu-cirebon-1-batal-warga-kanci-terus-menanggung-debu-dan-sesak"
+   }
+  },
+  {
+   "id": "nuklir",
+   "isi": {
+    "realisasi": [
+     {
+      "label": {
+       "id": "Izin tapak PLTN",
+       "en": "Nuclear site permits"
+      },
+      "nilai": {
+       "id": "belum ada yang terbit; baru persetujuan evaluasi tapak Thorcon (30 Juli 2025)",
+       "en": "none issued; only Thorcon's site evaluation approval (30 July 2025)"
+      },
+      "per": "2025-08-11",
+      "url": "https://www.liputan6.com/bisnis/read/6129746/bahlil-belum-kasih-izin-tapak-pembangkit-listrik-nuklir-termasuk-pltn-thorcon",
+      "bukti": "media"
+     }
+    ]
+   },
+   "sumber": {
+    "realisasi": "https://www.liputan6.com/bisnis/read/6129746/bahlil-belum-kasih-izin-tapak-pembangkit-listrik-nuklir-termasuk-pltn-thorcon"
+   }
+  },
+  {
+   "id": "super-grid",
+   "isi": {
+    "realisasi": [
+     {
+      "label": {
+       "id": "Interkoneksi Sumatera-Jawa",
+       "en": "Sumatra-Java interconnection"
+      },
+      "nilai": {
+       "id": "tahap persiapan, belum konstruksi; target operasi 2031",
+       "en": "in preparation, not yet under construction; targeted for 2031"
+      },
+      "per": "2026-04",
+      "url": "https://www.bloombergtechnoz.com/detail-news/106797/pln-update-supergrid-sumatra-jawa-mau-pakai-transmisi-hvdc/2",
+      "bukti": "media"
+     }
+    ]
+   },
+   "sumber": {
+    "realisasi": "https://www.bloombergtechnoz.com/detail-news/106797/pln-update-supergrid-sumatra-jawa-mau-pakai-transmisi-hvdc/2"
+   }
+  }
+ ]
+}

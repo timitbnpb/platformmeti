@@ -1,6 +1,7 @@
 // konten_meti.js: Berita METI (admin menulis, semua yang login membaca) dan Pustaka unggahan admin (migrasi 0033).
 // D1 hanya lewat hak.baca/hak.tulis; foto di R2 (berita-meti/<32 hex>.<ext>), dokumen di R2 (pustaka-u/<32 hex>.<tipe>), tidak pernah di repo atau public/.
 // Tulis hanya admin dan super. Draf (terbit=0) hanya admin/super; dokumen akses 'pengurus' hanya pengurus, kurator, wilayah, admin, super.
+import { TANDA_DRAF } from "./tindak_lanjut.js";
 import * as hak from "./hak.js";
 import { adaMetadata, CT_DOK, disposisi, teksBersih, tglSah, tipeDokumen, tipeGambar } from "./agenda.js";
 import { acak, bacaBiner, bacaBody, gagal, json, perlu, PRIVAT } from "./util.js";
@@ -61,6 +62,8 @@ function cekBerita(b, lama) {
   if (!lama && (!d.jenis || !d.judul || !d.tanggal)) return null;
   if (!Object.keys(d).length) return null;
   const akhir = { ...(lama ?? {}), ...d };
+  // draf otomatis dari laporan (butir 89) tidak bisa terbit sebelum penandanya diganti tulisan orang
+  if (akhir.terbit && [akhir.ringkasan, akhir.isi].some((v) => v?.includes(TANDA_DRAF))) return null;
   if (akhir.jenis === "liputan_media" && (!akhir.media || akhir.media.length < 2 || !akhir.url)) return null;
   return d;
 }

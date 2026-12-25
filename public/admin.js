@@ -1,8 +1,8 @@
 /* /admin: rangka tab. Tab Akun di admin_akun.js. Hak ditegakkan di server; layar hanya tidak menampilkan yang bukan haknya.
    INP: chrome (tab aktif, nilai filter, tombol) berubah seketika di handler; render tabel menyusul lewat nanti(). */
 import { segarkan } from "/inti/kesegaran.js";
-import { t, angka } from "/i18n.js";
-import { esc, api, nanti, kosongHtml, ikon, pesanHtml } from "/inti/umum.js";
+import { t, angka, kamusMalas } from "/i18n.js";
+import { esc, api, nanti, kosongHtml, ikon, pesanHtml, hantuHtml, galatHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
 import { panelAkun } from "/admin_akun.js";
 import { panelAnggota } from "/admin_anggota.js";
@@ -54,6 +54,16 @@ import { tabAdmin, STAF } from "/inti/tab_admin.js";
 
 const saya = await mulaiHalaman();
 const $ = (id) => document.getElementById(id);
+/* tab berat dimuat saat dibuka: spek semua jenis isian tidak ikut diunduh tab lain */
+const LAMBAT = { persuratan: () => import("/persuratan.js").then((m) => m.panelPersuratan), isian: () => import("/admin_isian.js").then((m) => m.panelIsian), sponsor: () => import("/admin_sponsor.js").then((m) => m.panelSponsor), iklan: () => import("/admin_iklan.js").then((m) => m.panelIklan), imporchat: () => import("/admin_impor_chat.js").then((m) => m.panelImporChat), unit: () => import("/admin_unit.js").then((m) => m.panelUnit), ruangacara: () => import("/admin_acara.js").then((m) => m.panelRuangAcara), arsip: () => import("/admin_arsip.js").then((m) => m.panelArsip), galerialbum: () => import("/admin_galeri_album.js").then((m) => m.panelGaleriAlbum),
+  manfaat: () => import("/admin_mitra_pengurus.js").then((m) => m.panelManfaat), calonpengurus: () => import("/admin_mitra_pengurus.js").then((m) => m.panelCalonPengurus),
+  jabatan: () => import("/admin_pengurus_jabatan.js").then((m) => m.panelJabatan), putusan: () => import("/admin_anggota_putusan.js").then((m) => m.panelPutusan), kotakaman: () => import("/admin_kotak_aman.js").then((m) => m.panelKotakAman),
+  mitra: () => import("/admin_pengetahuan_mitra.js").then((m) => m.panelMitra), naskahkebijakan: () => import("/admin_pengetahuan_mitra.js").then((m) => m.panelNaskahKebijakan), kliping: () => import("/admin_pengetahuan_mitra.js").then((m) => m.panelKliping) };
+const KAMUS_TAB = { persuratan: "/persuratan.js", arsip: "/admin_arsip.js", iklan: "/admin_iklan.js", isian: "/admin_isian.js", imporchat: "/admin_impor_chat.js", unit: "/admin_unit.js", ruangacara: "/admin_acara.js", manfaat: "/admin_mitra_pengurus.js", calonpengurus: "/admin_mitra_pengurus.js", jabatan: "/admin_pengurus_jabatan.js", putusan: "/admin_anggota_putusan.js", kotakaman: "/admin_kotak_aman.js", mitra: "/admin_pengetahuan_mitra.js", naskahkebijakan: "/admin_pengetahuan_mitra.js", kliping: "/admin_pengetahuan_mitra.js" };
+async function bukaLambat(k, P) {
+  P.innerHTML = hantuHtml(5);
+  try { const [panel] = await Promise.all([LAMBAT[k](), kamusMalas(KAMUS_TAB[k])]); if (P.isConnected) panel(P, saya); } catch (e) { P.innerHTML = galatHtml("jaringan"); P.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => bukaLambat(k, P)); }
+}
 const isi = $("isi");
 const dlg = $("dlg");
 
@@ -132,8 +142,8 @@ function jalan() {
   if (adm) {
     document.addEventListener("pesan-belum", (e) => { hitungTab.pesan = e.detail; lencanaTab(); });
     api("/api/admin/pesan-belum").then((d) => { hitungTab.pesan = d.belum || 0; lencanaTab(); document.dispatchEvent(new CustomEvent("pesan-belum", { detail: hitungTab.pesan })); }).catch(() => {});
-    api("/api/admin/ringkas").then((d) => { const q = d.antrean || {}; Object.assign(hitungTab, { langganan: q.langganan || 0, persetujuan: (q.pendaftar || 0) + (q.bukti || 0), koreksi: q.koreksi || 0, portal: q.portal || 0, konsultasi: q.konsultasi || 0, perkenalan: q.perkenalan || 0 }); lencanaTab(); }).catch(() => {});
-    api("/api/admin/kotak?hitung=1").then((d) => { for (const k of ["setoran", "halaman", "surat", "diskusi", "suara", "saran", "eventusul"]) hitungTab[k] = d.hitung[k] || 0; hitungTab.kotak = Object.values(d.hitung).reduce((a, b) => a + b, 0); lencanaTab(); }).catch(() => {});
+    api("/api/admin/ringkas").then((d) => { const q = d.antrean || {}; Object.assign(hitungTab, { langganan: q.langganan || 0, persetujuan: (q.pendaftar || 0) + (q.bukti || 0) + (q.perlu_tautan || 0), koreksi: q.koreksi || 0, portal: q.portal || 0, konsultasi: q.konsultasi || 0, perkenalan: q.perkenalan || 0 }); lencanaTab(); }).catch(() => {});
+    api("/api/admin/kotak?hitung=1").then((d) => { for (const k of ["setoran", "halaman", "surat", "diskusi", "suara", "saran", "eventusul", "isian"]) hitungTab[k] = d.hitung[k] || 0; hitungTab.sponsor = d.hitung.minat_sponsor || 0; hitungTab.mitra = d.hitung.kerja_sama || 0; hitungTab.kotak = Object.values(d.hitung).reduce((a, b) => a + b, 0); lencanaTab(); }).catch(() => {});
   }
 
   // Chrome urgent: penanda menu dan sub-tab berubah seketika; isi panel menyusul lewat nanti().
@@ -164,7 +174,7 @@ function jalan() {
     $("panel").replaceChildren(P);
     if (k === "hariini") panelHariIni(P, { tabAda: (x) => TAB.some((y) => y[0] === x) }); else if (k === "kotak") panelKotak(P); else if (k === "keamanan") panelKeamanan(P, saya); else if (k === "akun") panelAkun(P, { peran: saya.peran, kabari }); else if (k === "jejak") panelAudit(P); else if (k === "koreksi") panelKoreksi(P); else if (k === "kesehatan") panelKesehatan(P);
     else if (k === "kesegaran") panelKesegaran(P);
-    else if (k === "kiriman") panelKiriman(P); else if (k === "setoran") panelSetoran(P); else if (k === "halaman") panelHalaman(P); else if (k === "surat") panelSurat(P); else if (k === "diskusi") panelDiskusi(P); else if (k === "suara") panelSuara(P); else if (k === "pengumuman") panelPengumuman(P); else if (k === "saran") panelSaran(P); else if (k === "eventusul") panelEventUsul(P); else if (k === "trafik") panelTrafik(P); else if (k === "lapis") panelLapis(P); else if (k === "iuran") panelIuran(P); else if (k === "pokja") panelPokja(P); else if (k === "kas") panelKas(P); else if (k === "sertifikat") panelDirektoriAnggota(P); else if (k === "statistik") panelStatistik(P); else if (k === "pustaka") panelPustaka(P); else if (k === "metiberita") panelBeritaMeti(P); else if (k === "dokpustaka") panelDokPustaka(P); else if (k === "beranda") panelBeranda(P); else if (k === "agenda") panelAgenda(P, saya); else if (k === "sosmed") panelSosmed(P); else if (k === "kta") panelKta(P); else if (k === "event") panelEvent(P); else if (k === "langganan") panelLangganan(P); else if (k === "pesan") panelPesan(P); else if (k === "metiwilayah") panelMetiWilayah(P); else if (k === "portal") panelPortal(P); else if (k === "surel") panelSurel(P); else if (k === "persetujuan") panelPersetujuan(P, { boleh: adm }); else if (k === "konsultasi") panelKonsultasi(P); else if (k === "perkenalan") panelPerkenalan(P); else if (k === "keanggotaan") panelKeanggotaan(P, saya); else if (k === "macet") panelMacet(P); else if (k === "klub") panelKlub(P); else if (k === "rilis") panelRilis(P); else panelAnggota(P, { boleh: adm, kabari });
+    else if (k === "kiriman") panelKiriman(P); else if (k === "setoran") panelSetoran(P); else if (k === "halaman") panelHalaman(P); else if (k === "surat") panelSurat(P); else if (k === "diskusi") panelDiskusi(P); else if (k === "suara") panelSuara(P); else if (k === "pengumuman") panelPengumuman(P); else if (k === "saran") panelSaran(P); else if (k === "eventusul") panelEventUsul(P); else if (k === "trafik") panelTrafik(P); else if (k === "lapis") panelLapis(P); else if (k === "iuran") panelIuran(P, saya); else if (k === "pokja") panelPokja(P); else if (k === "kas") panelKas(P); else if (k === "sertifikat") panelDirektoriAnggota(P); else if (k === "statistik") panelStatistik(P); else if (k === "pustaka") panelPustaka(P); else if (k === "metiberita") panelBeritaMeti(P); else if (k === "dokpustaka") panelDokPustaka(P); else if (k === "beranda") panelBeranda(P); else if (k === "agenda") panelAgenda(P, saya); else if (k === "sosmed") panelSosmed(P); else if (k === "kta") panelKta(P); else if (k === "event") panelEvent(P); else if (k === "langganan") panelLangganan(P); else if (k === "pesan") panelPesan(P); else if (k === "metiwilayah") panelMetiWilayah(P); else if (k === "portal") panelPortal(P); else if (k === "surel") panelSurel(P); else if (k === "persetujuan") panelPersetujuan(P, { boleh: adm }); else if (k === "konsultasi") panelKonsultasi(P); else if (k === "perkenalan") panelPerkenalan(P); else if (k === "keanggotaan") panelKeanggotaan(P, saya); else if (k === "macet") panelMacet(P); else if (k === "klub") panelKlub(P); else if (k === "rilis") panelRilis(P); else if (LAMBAT[k]) bukaLambat(k, P); else panelAnggota(P, { boleh: adm, kabari });
   }
 
   // Dialog #dlg dipakai bersama tab lain (konten, event, agenda): tombol "batal" ditutup di sini.

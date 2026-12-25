@@ -191,7 +191,7 @@ function gambarAlat() {
       ${exHtml({ kelas: "al-ex-isi", ikon: "ubah", topik: t("alat.masukan"), judulHtml: esc(t("alat." + alat.id + ".judul")), isiHtml: `<form class="al-form" id="alForm" novalidate><div class="al-medan" id="alMedan"></div></form>` })}
       ${exHtml({ kelas: "al-ex-hasil", ikon: "kalkulator", topik: t("alat.hasil_judul"), judulHtml: esc(t("alat.hasil_sub")), isiHtml: `<div id="alHasil" aria-live="polite"></div>
         <div class="al-aksi"><button type="button" class="jm-tbl jm-tbl-utama" id="alSalin">${ikon("salin", 18)}<span>${esc(t("alat.salin"))}</span></button><button type="button" class="jm-tbl" id="alUnduh">${ikon("unduh", 18)}<span>${esc(t("alat.unduh"))}</span></button></div>` })}
-      ${exHtml({ kelas: "al-ex-cara", ikon: "metode", topik: t("alat.cara"), judulHtml: esc(t("alat.cara_sub")), isiHtml: `<div class="al-cara" id="alCara"></div>` })}
+      ${exHtml({ jendela: true, kelas: "al-ex-cara", ikon: "metode", topik: t("alat.cara"), judulHtml: esc(t("alat.cara_sub")), isiHtml: `<div class="al-cara" id="alCara"></div>` })}
     </div>`;
   gambarMedan();
   gambarCara(hitung());

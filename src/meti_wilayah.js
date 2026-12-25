@@ -53,7 +53,15 @@ export const rute = {
     const hitung = { berdiri: 0, segera: 0, rencana: 0, belum: 0 };
     for (const b of baris) hitung[b.status]++;
     hitung.belum += katalog.provinsi.length - baris.length; // provinsi tanpa baris = belum
-    return json({ wilayah: baris, hitung, ...ringkasSumber(baris), versi_angka: katalog.versi_angka }, 200, PRIVAT);
+    // Peta tiga warna: sudah (berdiri), proses (segera, rencana, atau ada ajuan terbuka), belum.
+    const proses = await hak.metiWilayahProses(env, akun), hitung_peta = { sudah: 0, proses: 0, belum: 0 };
+    const peta = katalog.provinsi.map(({ kode }) => {
+      const status = baris.find((b) => b.kode_prov === kode)?.status ?? "belum", tahap = proses.get(kode) ?? null;
+      const warna = status === "berdiri" ? "sudah" : status !== "belum" || tahap ? "proses" : "belum";
+      hitung_peta[warna]++;
+      return { kode, peta: warna, tahap: warna === "sudah" ? null : tahap };
+    });
+    return json({ wilayah: baris, hitung, peta, hitung_peta, ...ringkasSumber(baris), versi_angka: katalog.versi_angka }, 200, PRIVAT);
   },
 
   "GET /api/meti-wilayah/ajuan/saya": async (req, env, ctx, p) => {
@@ -105,6 +113,14 @@ export const rute = {
   },
 
   // Pemilik ajuan atau admin.
+  "GET /api/meti-wilayah/ajuan/:id/syarat": async (req, env, ctx, p) => {
+    const akun = perlu(p);
+    if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
+    const r = await hak.metiWilayahSyarat(env, akun, Number(p.params.id));
+    if (r === null) return NONAKTIF();
+    return r ? json(r, 200, PRIVAT) : gagal("tidak_ditemukan");
+  },
+
   "GET /api/meti-wilayah/ajuan/:id/berkas/:n": async (req, env, ctx, p) => {
     const akun = perlu(p);
     if (!RE_ID.test(p.params.id) || !/^\d$/.test(p.params.n)) return gagal("tidak_ditemukan");
@@ -150,6 +166,17 @@ export const rute = {
     return r ? json({ ok: true }, 200, PRIVAT) : NONAKTIF();
   },
 
+  // { kode, status: belum|terpenuhi|kurang, bukti? }
+  "POST /api/admin/meti-wilayah/ajuan/:id/syarat": async (req, env, ctx, p) => {
+    const akun = perlu(p, ADM);
+    if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
+    const b = await bacaBody(req, 2048), bukti = opsi(b.bukti, 500);
+    if (!hak.SYARAT_MW.includes(b.kode) || !["belum", "terpenuhi", "kurang"].includes(b.status) || bukti === false) return gagal("masukan_salah", 422);
+    const r = await hak.metiWilayahSyaratSimpan(env, akun, Number(p.params.id), { kode: b.kode, status: b.status, bukti });
+    if (r === null) return NONAKTIF();
+    return r ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");
+  },
+
   "POST /api/admin/meti-wilayah/ajuan/:id/tahap": async (req, env, ctx, p) => {
     const akun = perlu(p, ADM);
     if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
@@ -159,6 +186,10 @@ export const rute = {
     for (const [k, maks] of [["catatan", 1000], ["sk_nomor", 120], ["masa_bakti", 40]]) { const v = opsi(b[k], maks); if (v === false) return gagal("masukan_salah", 422); d[k] = v; }
     for (const k of ["sk_tanggal", "tgl_pelantikan"]) { if (b[k] != null && !(typeof b[k] === "string" && RE_TGL.test(b[k]) && !Number.isNaN(Date.parse(b[k])))) return gagal("masukan_salah", 422); d[k] = b[k] ?? null; }
     if (b.ke === "ditolak" && !d.catatan) return gagal("masukan_salah", 422);
+    if (b.ke === "ditinjau") {
+      const kurang = await hak.metiWilayahSyaratKurang(env, akun, Number(p.params.id));
+      if (kurang.length) return json({ galat: "Syarat belum lengkap.", kode: "syarat_belum_lengkap", kurang }, 409, PRIVAT);
+    }
     const r = await hak.metiWilayahTahap(env, akun, Number(p.params.id), b.ke, d);
     if (r === null) return NONAKTIF();
     return r ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");

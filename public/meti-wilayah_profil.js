@@ -10,6 +10,7 @@ import { api, esc, ikon, nanti, galatTeks, pesanHtml, hantuHtml, GalatApi } from
 import { exHtml, sumberHtml } from "/inti/komponen.js";
 import { pasangHalaman } from "/inti/halaman_lembaga.js";
 import { lambang, pilStatus, namaWilayah, tgl } from "/meti-wilayah.js";
+import { skHtml, rangka, isiLengkap, pasangLengkap } from "/meti-wilayah_lengkap.js";
 
 const TAHAP = ["diajukan", "ditinjau", "sk_terbit", "pelantikan", "berdiri"];
 const BIDANG_STD = ["kebijakan", "organisasi", "riset-sdm", "industri-pembiayaan", "energi-daerah", "kepemudaan"];
@@ -41,26 +42,13 @@ function kepalaHtml(b, w, anggota) {
       <div class="jm-kh-ubin" id="ubin-p"></div></section>`, ub };
 }
 
-function skHtml(b) {
-  const sk = b.status === "berdiri" && !b.sk_nomor ? `<span class="mw-kos">${esc(t("mw.sk_draf"))}</span>` : b.sk_nomor ? esc(b.sk_nomor) : kos("mw.belum_ada");
-  const isi = dl([
-    [t("mw.status"), pilStatus(b.status)],
-    [t("mw.status_per"), b.sumber ? esc(t("mw.sumber", { tanggal: b.status_per ? tgl(b.status_per) : "-", sumber: b.sumber })) : kos("mw.belum_ada")],
-    [t("mw.sk_nomor"), sk],
-    [t("mw.sk_tanggal"), b.sk_tanggal ? esc(tgl(b.sk_tanggal)) : kos("mw.belum_ada")],
-    [t("mw.masa_bakti"), b.masa_bakti ? esc(b.masa_bakti) : kos("mw.belum_ada")],
-    [t("mw.tgl_pelantikan"), b.tgl_pelantikan ? esc(tgl(b.tgl_pelantikan)) : kos("mw.belum_ada")],
-  ]);
-  return seksi({ id: "sk", ikon: "regulasi", topik: t("mw.ey.sk"), judulHtml: esc(t("mw.sk")), isiHtml: isi });
-}
-
 function sekretariatHtml(b) {
   const kontak = dl([
     [t("mw.alamat"), b.sekretariat ? esc(b.sekretariat) : kos("mw.belum_ada")],
     [t("mw.surel"), b.kontak_surel ? `<a href="mailto:${esc(b.kontak_surel)}">${esc(b.kontak_surel)}</a>` : kos("mw.belum_ada")],
     [t("mw.telp"), b.kontak_telp ? `<a href="tel:${esc(b.kontak_telp.replace(/[^\d+]/g, ""))}">${esc(b.kontak_telp)}</a>` : kos("mw.belum_ada")],
   ]);
-  return seksi({ id: "mw-sekretariat", ikon: "peta", topik: t("mw.ey.sekretariat"), judulHtml: esc(t("mw.sekretariat")),
+  return seksi({ id: "ringkas", ikon: "peta", topik: t("mw.ey.sekretariat"), judulHtml: esc(t("mw.sekretariat")),
     isiHtml: `<div class="mw-sat"><div>${kontak}<p class="jm-bantu">${esc(t("mw.kontak_resmi"))}</p></div><div class="mw-mini" id="mini" role="img" aria-label="${esc(t("mw.peta_mini", { prov: b.nama }))}"></div></div>` });
 }
 
@@ -72,7 +60,7 @@ function pengurusHtml(b, saya) {
   const isi = kosong
     ? `<div class="mw-kosong-st">${ikon("orang", 28)}<p>${esc(t("mw.pengurus_kosong"))}</p>${kelola ? `<a class="jm-tbl jm-tbl-utama" href="/meti-wilayah/${esc(b.kode)}/kelola">${ikon("ubah", 16)}${esc(t("mw.kelola"))}</a>` : ""}</div>`
     : `<ul class="mw-slot">${slotOrang(b.ketua, t("mw.ketua"))}${slotOrang(b.sekretaris, t("mw.sekretaris"))}${slotOrang(b.bendahara, t("mw.bendahara"))}</ul>`;
-  return seksi({ id: "pengurus", ikon: "orang", topik: t("mw.ey.pengurus"), judulHtml: esc(t("mw.pengurus")), isiHtml: isi, kakiHtml: kaki("mw.pengurus_bantu") });
+  return seksi({ id: "pengurus", ikon: "orang", topik: t("mw.ey.pengurus"), judulHtml: esc(t("mw.pengurus")), isiHtml: isi + rangka.masa(), kakiHtml: kaki("mw.pengurus_bantu") });
 }
 
 function bidangHtml(b) {
@@ -90,7 +78,7 @@ function anggotaHtml(a, kode, saya) {
 }
 
 function kegiatanHtml() {
-  return seksi({ id: "kegiatan", ikon: "kalender", topik: t("mw.ey.kegiatan"), judulHtml: esc(t("mw.kegiatan")), isiHtml: `<div id="kg-isi">${hantuHtml(2)}</div>` });
+  return seksi({ id: "kegiatan", ikon: "kalender", topik: t("mw.ey.kegiatan"), judulHtml: esc(t("mw.kegiatan")), isiHtml: `${rangka.laporan()}<div id="kg-isi">${hantuHtml(2)}</div>` });
 }
 const kosongKg = (ik, kunci, href, lihat) => `<div class="mw-kosong-kartu">${ikon(ik, 28)}<p>${esc(t(kunci))}</p><a class="jm-tbl" href="${href}">${esc(t(lihat))}</a></div>`;
 async function isiKegiatan(b) {
@@ -108,7 +96,7 @@ async function isiKegiatan(b) {
 
 function proyekHtml(b) {
   return seksi({ id: "proyek", ikon: "proyek", topik: t("mw.ey.proyek"), judulHtml: esc(t("mw.proyek", { prov: b.nama })),
-    aksiHtml: `${tombol("/wilayah?prov=" + b.kode, "wilayah", "mw.ke_wilayah")}${tombol("/investasi#peluang", "analisis", "mw.ke_peluang")}${tombol("/proyek", "proyek", "mw.ke_proyek")}`, isiHtml: `<div id="py-isi">${hantuHtml(1)}</div>` });
+    aksiHtml: `${tombol("/wilayah?prov=" + b.kode, "wilayah", "mw.ke_wilayah")}${tombol("/investasi#peluang", "analisis", "mw.ke_peluang")}${tombol("/proyek", "proyek", "mw.ke_proyek")}`, isiHtml: `<div id="py-isi">${hantuHtml(1)}</div>${rangka.daftarProyek()}` });
 }
 async function isiProyek(b) {
   try {
@@ -232,6 +220,25 @@ function pasangForm(akar, b, muat) {
   });
 }
 
+/* Enam tab (R-12): satu susunan untuk semua provinsi. [kunci, ikon, bagian di dalamnya] */
+const TAB = [["ringkas", "wilayah"], ["pengurus", "orang"], ["kegiatan", "kalender"], ["dokumen", "unduh"], ["daerah", "grafik"], ["proyek", "proyek"]];
+const tabHtml = (kini) => `<div class="jm-tab jm-cetak-sembunyi" role="tablist" aria-label="${esc(t("mwl.tab"))}">${TAB.map(([k, ik]) => `<button type="button" role="tab" id="mwt-${esc(k)}" data-mwt="${esc(k)}" aria-controls="mwp-${esc(k)}" aria-selected="${k === kini ? "true" : "false"}" tabindex="${k === kini ? "0" : "-1"}">${ikon(ik, 18)}<span>${esc(t("mwl.t." + k))}</span></button>`).join("")}</div>`;
+const panelHtml = (k, kini, isi) => `<div class="mw-lembar" role="tabpanel" id="mwp-${esc(k)}" aria-labelledby="mwt-${esc(k)}" tabindex="-1"${k === kini ? "" : " hidden"}><h2 class="mw-cetak-j">${esc(t("mwl.t." + k))}</h2>` + isi + "</div>";
+// Chrome urgent: penanda tab dan panel berganti seketika (hanya atribut hidden); tidak ada gambar ulang.
+function pilihTab(akar, k, { fokus = false } = {}) {
+  if (!TAB.some((x) => x[0] === k)) return;
+  for (const b of akar.querySelectorAll("[data-mwt]")) { const on = b.dataset.mwt === k; b.setAttribute("aria-selected", String(on)); b.tabIndex = on ? 0 : -1; }
+  for (const p of akar.querySelectorAll(".mw-lembar")) p.hidden = p.id !== "mwp-" + k;
+  if (fokus) akar.querySelector("#mwp-" + k)?.focus({ preventScroll: true });
+}
+// #kegiatan, #ajukan, #pengurus, dan tautan lama lain: buka tab yang memuat bagiannya, lalu gulir ke sana.
+function keJangkar(akar) {
+  const id = decodeURIComponent(location.hash.slice(1)), el = /^[\w-]+$/.test(id) ? akar.querySelector("#" + id) : null, p = el?.closest(".mw-lembar");
+  if (!p) return;
+  pilihTab(akar, p.id.slice(4));
+  if (el !== p) el.scrollIntoView({ block: "start" });
+}
+
 export async function profilWilayah(kode, S, saya, akar) {
   const b = S.baris.find((x) => x.kode === kode);
   if (!b) { akar.innerHTML = `<div class="jm-kosong"><p>${esc(t("mw.tidak_ada"))}</p></div>`; return; }
@@ -241,13 +248,46 @@ export async function profilWilayah(kode, S, saya, akar) {
   try { det = await api("/api/meti-wilayah/" + encodeURIComponent(kode)); } catch (e) { akar.innerHTML = `<div class="jm-galat" role="alert">${esc(galatTeks(e.kode || "umum"))}</div>`; return; }
   const w = { ...b, ...(det.wilayah || {}), bidang: det.wilayah?.bidang || [] };
   const { html, ub } = kepalaHtml(w, det.wilayah, det.anggota);
-  akar.innerHTML = html + `<div class="mw-isi"><div class="hl-wadah" id="hlHalaman"></div>${[skHtml(w), sekretariatHtml(w), pengurusHtml(w, saya), bidangHtml(w), anggotaHtml(det.anggota, kode, saya), kegiatanHtml(), proyekHtml(w), kitHtml(w), w.status === "berdiri" ? "" : ajakanHtml(w, det.wilayah, det.ajuan_saya)].join("")}</div>`;
+  const kelola = saya?.wilayah_kode === kode;
+  const kini = akar.querySelector('[data-mwt][aria-selected="true"]')?.dataset.mwt ?? TAB[0][0]; // gambar ulang (ganti bahasa) tetap di tab yang sama
+  const alat = `<div class="mw-alat-p jm-cetak-sembunyi"><button type="button" class="jm-tbl" id="mw-cetak">${ikon("pdf", 16)}<span>${esc(t("mwl.cetak"))}</span></button><button type="button" class="jm-tbl" id="mw-paket">${ikon("xlsx", 16)}<span>${esc(t("mwl.paket"))}</span></button>${kelola ? `<a class="jm-tbl jm-tbl-utama" href="/meti-wilayah/${esc(kode)}/kelola?tab=laporan">${ikon("ubah", 16)}<span>${esc(t("mw.kelola"))}</span></a>` : ""}<span class="jm-bantu" id="mw-alat-st" role="status"></span></div>`;
+  akar.innerHTML = html + '<div class="mw-isi">' + alat + `${tabHtml(kini)}<p class="mw-cetak-kop">${esc(t("mwl.cetak_kop", { prov: b.nama, tanggal: tgl(new Date().toISOString().slice(0, 10)) }))}</p>
+    ${panelHtml("ringkas", kini, `<div class="hl-wadah" id="hlHalaman"></div>${sekretariatHtml(w)}${skHtml(w, null, w.tahap)}${anggotaHtml(det.anggota, kode, saya)}${w.status === "berdiri" ? "" : ajakanHtml(w, det.wilayah, det.ajuan_saya)}`)}
+    ${panelHtml("pengurus", kini, pengurusHtml(w, saya) + bidangHtml(w) + rangka.proker())}
+    ${panelHtml("kegiatan", kini, kegiatanHtml() + rangka.isu())}
+    ${panelHtml("dokumen", kini, rangka.dokumen() + kitHtml(w))}
+    ${panelHtml("daerah", kini, rangka.angka() + rangka.regulasi())}
+    ${panelHtml("proyek", kini, proyekHtml(w))}</div>`;
   khUbin("ubin-p", ub);
   const k10 = akar.querySelector(".jm-kh-ub b"); if (k10 && det.anggota.individu == null) k10.title = t("mw.kurang10");
   pasangIkuti(akar);
-  muatPembaruanWilayah(kode, akar.querySelector(".mw-isi"));
+  muatPembaruanWilayah(kode, akar.querySelector("#mwp-ringkas"));
   pasangHalaman(akar.querySelector("#hlHalaman"), { jenis: "wilayah", ref: b.kode });
   pasangFoto(akar); pasangKit(akar, w);
   pasangForm(akar, w, () => profilWilayah(kode, S, saya, akar));
-  nanti(() => { petaMini(kode); isiKegiatan(w); isiProyek(w); });
+  const isi = (cetak) => isiLengkap(akar, w, { cetak, kelola }).then(() => keJangkar(akar));
+  nanti(() => { petaMini(kode); isiKegiatan(w); isiProyek(w); isi(false); });
+  if (akar.dataset.pasang) return; // pendengar di akar cukup sekali; gambar ulang hanya mengganti isinya
+  akar.dataset.pasang = "1";
+  pasangLengkap(akar);
+  addEventListener("hashchange", () => keJangkar(akar));
+  akar.addEventListener("click", async (e) => {
+    const tb = e.target.closest("[data-mwt]");
+    if (tb) return pilihTab(akar, tb.dataset.mwt);
+    const st = akar.querySelector("#mw-alat-st");
+    if (e.target.closest("#mw-cetak")) { // paket cetak (butir 49): semua baris tanpa paginasi, semua tab tercetak
+      st.textContent = t("mwl.cetak_siap");
+      await isiLengkap(akar, w, { cetak: true, kelola });
+      st.textContent = "";
+      addEventListener("afterprint", () => isiLengkap(akar, w, { kelola }), { once: true });
+      print();
+    }
+    const pk = e.target.closest("#mw-paket");
+    if (pk && !pk.dataset.paket) { // modul paket data (XLSX) berat: dimuat saat pertama diminta
+      pk.setAttribute("aria-busy", "true");
+      try { await import("/inti/paket_provinsi.js"); pk.dataset.paket = kode; pk.click(); }
+      catch { st.textContent = galatTeks("jaringan"); }
+      finally { pk.removeAttribute("aria-busy"); }
+    }
+  });
 }

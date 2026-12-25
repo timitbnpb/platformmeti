@@ -63,9 +63,17 @@ export function petaOrg(org, entitas, idEntitas, logoAda = () => false) {
   for (const e of entitas.baris) { const id = idEntitas(e.nama); for (const n of [e.nama, ...(e.nama_lain || [])]) if (!k.has(norm(n))) k.set(norm(n), { id, nama: e.nama, logo: null }); }
   return (nama) => k.get(norm(nama)) || null;
 }
+/** nama pemilik -> baris pemilik_org. Tanpa logo sendiri: pakai logo grup induk berbukti (data/pemilik_induk.json) + induk_nama. */
+export function pemilikOrg(n, orgDari, induk = [], logoAda = () => false) {
+  const o = orgDari(n), berkas = (id) => (id && logoAda(`/img/logo/org/${id}.png`) ? `/img/logo/org/${id}.png` : null);
+  const b = { nama: o?.nama || n, org_id: o?.id ?? null, logo: o?.logo ?? berkas(o?.id) };
+  const i = !b.logo && induk.find((x) => x.nama === n);
+  const logo = i && ((i.logo && logoAda(i.logo) ? i.logo : null) ?? berkas(i.induk_org_id));
+  return logo ? { ...b, logo, induk_nama: i.induk_nama } : b;
+}
 const bulat = (x, d = 0) => (x === null || x === undefined ? null : Number(x.toFixed(d)));
 
-export function bangun({ pltu, karbon, gem, proyek, korporat, tanggal, orgDari = () => null }) {
+export function bangun({ pltu, karbon, gem, proyek, korporat, tanggal, orgDari = () => null, pemilikInduk = [], logoAda }) {
   const kb = new Map(karbon.baris.map((b) => [b.id, b]));
   const gr = new Map(); // pembangkit_id -> unit
   for (const u of pltu.unit) if (u.captive) (gr.get(u.pembangkit_id) ?? gr.set(u.pembangkit_id, []).get(u.pembangkit_id)).push(u);
@@ -83,7 +91,7 @@ export function bangun({ pltu, karbon, gem, proyek, korporat, tanggal, orgDari =
     const lat = us[0].lat, lng = us[0].lon;
     pembangkit.push({
       id, nama: us[0].pembangkit, kota: us[0].kota ?? null, wilayah: us[0].wilayah ?? null, industri: jenisIndustri(us[0].captive), captive_ket: us[0].captive,
-      pemilik: pm, pemilik_org: pm.map((n) => { const o = orgDari(n); return { nama: o?.nama || n, org_id: o?.id ?? null, logo: o?.logo ?? null }; }), status: op.length ? 'operasi' : kon.length ? 'konstruksi' : 'rencana', bahan_bakar: 'batubara', teknologi: [...new Set(us.map((u) => u.teknologi_pembakaran).filter((x) => x && x !== 'unknown'))],
+      pemilik: pm, pemilik_org: pm.map((n) => pemilikOrg(n, orgDari, pemilikInduk, logoAda)), status: op.length ? 'operasi' : kon.length ? 'konstruksi' : 'rencana', bahan_bakar: 'batubara', teknologi: [...new Set(us.map((u) => u.teknologi_pembakaran).filter((x) => x && x !== 'unknown'))],
       unit_operasi: op.length, mw_operasi: bulat(j(op), 1), mw_konstruksi: bulat(j(kon), 1), mw_rencana: bulat(j(ren), 1),
       tahun_mulai: th.length ? [Math.min(...th), Math.max(...th)] : null, lat, lng, akurasi: us[0].akurasi ?? null, zona: zonaDari(lat, lng),
       karbon_id: ct ? ct.id : null, mwh_aktual: ct?.aktivitas_mwh ?? null, emisi_tco2e: ct?.emisi_tco2e ?? null, emisi_tahun: ct?.tahun ?? null, faktor_emisi: ct?.faktor_emisi_tco2e_per_mwh ?? null,
@@ -169,7 +177,8 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
     assert.equal(zonaDari(0.48, 128.0), 'iwip'); assert.equal(zonaDari(-7, 110), null);
     console.log('selftest captive_power ok');
   } else {
-    const d = bangun({ pltu: baca('data/strategis/pltu.json'), karbon: baca('public/data/karbon.json'), gem: baca('public/data/gem_pembangkit.json'), proyek: baca('public/data/proyek.json'), korporat: baca('public/data/korporat.json'), tanggal: '2026-11-08', orgDari: petaOrg(baca('public/data/organisasi.json'), baca('data/direktori/entitas_tambah.json'), idEntitas, (l) => fs.existsSync(path.join(ROOT, 'public', l))) });
+    const logoAda = (l) => fs.existsSync(path.join(ROOT, 'public', l));
+    const d = bangun({ pltu: baca('data/strategis/pltu.json'), karbon: baca('public/data/karbon.json'), gem: baca('public/data/gem_pembangkit.json'), proyek: baca('public/data/proyek.json'), korporat: baca('public/data/korporat.json'), tanggal: '2026-11-08', orgDari: petaOrg(baca('public/data/organisasi.json'), baca('data/direktori/entitas_tambah.json'), idEntitas, logoAda), pemilikInduk: baca('data/pemilik_induk.json').baris, logoAda });
     fs.writeFileSync(path.join(ROOT, 'public/data/captive_power.json'), JSON.stringify(d, null, 1) + '\n');
     console.log('captive_power:', d.meta.jumlah_pembangkit, 'pembangkit,', d.meta.mw_operasi, 'MW operasi,', d.kawasan.length, 'kawasan,', d.proyek_konversi.length, 'proyek konversi');
   }

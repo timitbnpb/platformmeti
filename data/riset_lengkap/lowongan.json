@@ -1,0 +1,35 @@
+{
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "judul": "Asia Programme Director",
+   "organisasi": "Ember",
+   "organisasi_id": "in_b85adbd893",
+   "lokasi": "Jarak jauh (Asia)",
+   "tenggat": "2027-01-04",
+   "teknologi": null,
+   "url": "https://ember-energy.org/latest-updates/asia-programme-director",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "judul": "Business Development Manager",
+   "organisasi": "Ampd Energy",
+   "organisasi_id": null,
+   "lokasi": "Jakarta",
+   "tenggat": null,
+   "teknologi": "penyimpanan",
+   "url": "https://jobs.lever.co/ampd-energy/fe8158ed-b98d-4281-b6cc-0b1fa443b92a",
+   "tanggal_periksa": "2026-12-25"
+  },
+  {
+   "judul": "Field Service Engineer",
+   "organisasi": "Ampd Energy",
+   "organisasi_id": null,
+   "lokasi": "Jakarta",
+   "tenggat": null,
+   "teknologi": "penyimpanan",
+   "url": "https://jobs.lever.co/ampd-energy/9b7ab16e-ecd8-4027-b483-20735e369e45",
+   "tanggal_periksa": "2026-12-25"
+  }
+ ]
+}

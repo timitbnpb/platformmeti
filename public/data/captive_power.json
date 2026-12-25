@@ -455,7 +455,8 @@
     {
      "nama": "PT Angel Nickel Industry",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_7f029af89a.png",
+     "induk_nama": "Nickel Industries"
     },
     {
      "nama": "PT Huayue Nickel Cobalt",
@@ -470,7 +471,8 @@
     {
      "nama": "PT Sunny Metal Industry",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_5726ee6d5c.png",
+     "induk_nama": "Walsin Lihwa"
     },
     {
      "nama": "PT Indonesia Weda Bay Industrial Park",
@@ -536,17 +538,20 @@
     {
      "nama": "PT Sulawesi Mining Investment",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+     "induk_nama": "Tsingshan"
     },
     {
      "nama": "PT Walsin Nickel Industrial Indonesia",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_5726ee6d5c.png",
+     "induk_nama": "Walsin Lihwa"
     },
     {
      "nama": "Indonesia Eternal Smelting Co",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+     "induk_nama": "Tsingshan"
     },
     {
      "nama": "Indonesia Huaqing Aluminum Co Ltd",
@@ -603,7 +608,8 @@
     {
      "nama": "PT Sulawesi Mining Investment",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+     "induk_nama": "Tsingshan"
     },
     {
      "nama": "PT Indonesia Guang Ching Nickel and Stainless Steel Industry",
@@ -613,12 +619,14 @@
     {
      "nama": "PT Indonesia Tsingshan Stainless Steel",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+     "induk_nama": "Tsingshan"
     },
     {
      "nama": "Indonesia Morowali Power Co",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/in_abdca05a83_lambang.png",
+     "induk_nama": "Tsingshan"
     }
    ],
    "status": "operasi",
@@ -1095,7 +1103,8 @@
     {
      "nama": "PT Lontar Papyrus Pulp & Paper Industry",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_13dc383b5e.png",
+     "induk_nama": "APP Group"
     }
    ],
    "status": "operasi",
@@ -1226,7 +1235,8 @@
     {
      "nama": "PT Bintan Alumina Indonesia",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_370c261bde.png",
+     "induk_nama": "Nanshan Aluminium International Holdings"
     }
    ],
    "status": "operasi",
@@ -1315,7 +1325,8 @@
     {
      "nama": "PT Megah Surya Pertiwi",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_f99309c07b_lambang.png",
+     "induk_nama": "Harita Nickel (PT Trimegah Bangun Persada Tbk)"
     }
    ],
    "status": "operasi",
@@ -1613,7 +1624,8 @@
     {
      "nama": "PT Semen Gresik",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_bb5663ca67.png",
+     "induk_nama": "PT Semen Indonesia (Persero) Tbk"
     }
    ],
    "status": "operasi",
@@ -1657,7 +1669,8 @@
     {
      "nama": "PT Pindo Deli Pulp and Paper Mills",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_13dc383b5e.png",
+     "induk_nama": "APP Group"
     }
    ],
    "status": "operasi",
@@ -1787,7 +1800,8 @@
     {
      "nama": "PT Makmur Sejahtera Wisesa",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/adaro.png",
+     "induk_nama": "AlamTri Resources Indonesia"
     }
    ],
    "status": "operasi",
@@ -2048,7 +2062,8 @@
     {
      "nama": "PT Indorama Petrochemicals",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_2ef158bc9c.png",
+     "induk_nama": "Indorama Ventures"
     }
    ],
    "status": "operasi",
@@ -2092,7 +2107,8 @@
     {
      "nama": "PT Indo Bharat Rayon",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_60f1792494.png",
+     "induk_nama": "Aditya Birla Group"
     }
    ],
    "status": "operasi",
@@ -2178,7 +2194,8 @@
     {
      "nama": "South Pasific Viscose PT",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_7dfa22f9b0.png",
+     "induk_nama": "Lenzing AG"
     }
    ],
    "status": "operasi",
@@ -2220,7 +2237,8 @@
     {
      "nama": "PT Kaltara Power Indonesia",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/adaro.png",
+     "induk_nama": "AlamTri Resources Indonesia"
     }
    ],
    "status": "konstruksi",
@@ -2259,7 +2277,7 @@
     {
      "nama": "Gallant Venture",
      "org_id": "in_4894dd74a1",
-     "logo": null
+     "logo": "/img/logo/org/in_4894dd74a1.png"
     }
    ],
    "status": "konstruksi",
@@ -2300,7 +2318,8 @@
     {
      "nama": "PT Tanjung Sauh Power",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_596e2c231d.png",
+     "induk_nama": "Panbil Group"
     }
    ],
    "status": "konstruksi",
@@ -2384,7 +2403,8 @@
     {
      "nama": "PT Guna Darma Integra",
      "org_id": null,
-     "logo": null
+     "logo": "/img/logo/org/en_fd977b4b45.png",
+     "induk_nama": "PT Petrindo Jaya Kreasi Tbk"
     }
    ],
    "status": "rencana",

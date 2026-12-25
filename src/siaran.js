@@ -13,6 +13,9 @@ async function muatIndeks(env, url) {
   return (indeks = new Map(d.baris.map((x) => [x.id, x])));
 }
 
+/** Benar bila id adalah artikel di data statis siaran_pers. */
+export const adaSiaran = (env, url, id) => muatIndeks(env, url).then((m) => m.has(id), () => false);
+
 export const judulSiaran = (x) => (x.jenis === "liputan_media" ? `${x.media} | ${x.judul}` : x.judul);
 
 export async function halamanSiaran(req, env, url, id) {

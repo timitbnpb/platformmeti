@@ -9,6 +9,7 @@ import { aksiHtml } from "/inti/aksi_ex.js";
 import { norm, urlAman } from "/publik.js";
 import { kolom } from "/grafik.js";
 import { perTahun, poolSiaran } from "/cerita_hitung.js";
+import { muatBaca, segarkanBaca, catatBaca, muatIklan, iklanHtml, pantauTayang, pasangPopup } from "/siaran_tambah.js";
 import { IKON_JENIS, muatSiaran, kartuHtml, topikLabel, pasangGalatFoto, jenisHtml, judulKartu, urlFoto } from "/siaran_umum.js";
 
 // gaya grafik.js dipasang di sini karena halaman ini tidak memuatnya
@@ -16,7 +17,7 @@ if (!document.querySelector('link[href="/grafik.css"]')) document.head.append(Ob
 const PER = 12;
 const TAMPIL = ["siaran_pers", "liputan_kegiatan", "liputan_media"];
 const S = { jenis: "siaran_pers", q: "", tahun: "", topik: "", hal: 1 };
-let D = null;
+let D = null, IK = { sela: [], popup: [] };
 
 const barisJenis = () => poolSiaran(D.baris, S.jenis, S.tahun);
 function saring() {
@@ -53,8 +54,11 @@ function gambarIsi() {
   if (!rows.length) { el.innerHTML = `<p class="sp-kosong">${esc(t(total ? "sp.kosong" : "sp.kosong_jenis"))}</p>`; return; }
   S.hal = Math.min(S.hal, Math.max(1, Math.ceil(rows.length / PER)));
   const potong = rows.slice((S.hal - 1) * PER, S.hal * PER);
-  el.innerHTML = `<ul class="sp-kisi">${potong.map((r) => kartuHtml(r, D.foto)).join("")}</ul>`
-    + paginasiHtml({ hal: S.hal, total: rows.length, per: PER, satuan: "jm.pag.u.dokumen" });
+  // satu slot iklan di antara baris kartu (sesudah kartu keenam, atau ketiga bila daftarnya pendek); tanpa iklan aktif tidak ada slot
+  const sela = IK.sela.length && potong.length > 3, kartu = potong.map((r) => kartuHtml(r, D.foto));
+  if (sela) kartu.splice(potong.length > 6 ? 6 : 3, 0, `<li class="sp-sela">${iklanHtml(IK.sela[(S.hal - 1) % IK.sela.length])}</li>`);
+  el.innerHTML = '<ul class="sp-kisi">' + kartu.join("") + "</ul>" + paginasiHtml({ hal: S.hal, total: rows.length, per: PER, satuan: "jm.pag.u.dokumen" });
+  if (sela) pantauTayang(el);
 }
 function tulisUrl() {
   const u = new URL(location.href);
@@ -100,6 +104,8 @@ async function bukaButir(id) {
     <div class="sp-d-isi" id="sp-di">${badan("")}</div>
     ${u ? `<a class="jm-tbl sp-baca" href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(t("sp.baca", { media: r.media }))}${ikon("tautan", 16)}</a>` : ""}</div>`;
   if (!dlg.open) dlg.showModal();
+  dlg.dataset.buka = id;
+  catatBaca(id, { masih: () => dlg.open && dlg.dataset.buka === id });
   try {
     const d = await api("/api/berita-meti/" + encodeURIComponent(id));
     const isi = d && (d.isi ?? (d.baris && d.baris.isi));
@@ -113,7 +119,11 @@ async function bukaButir(id) {
   document.getElementById("sp-ex").innerHTML = exHtml({ id: "ex-sp", ikon: "siaran", topik: t("sp.ex.ey"), judulHtml: esc(t("sp.ex.j")), subHtml: esc(t("sp.ex.sub")),
     aksiHtml: " ", isiHtml: `<div class="jm-tab" role="tablist" id="tab"></div><div class="jm-saring" id="saring"></div><div id="daftar" role="tabpanel"></div>` });
   document.getElementById("daftar").innerHTML = hantuHtml(6);
-  try { D = await muatSiaran(); } catch { document.getElementById("daftar").innerHTML = galatHtml(); return; }
+  // iklan ditunggu bersama data supaya slotnya tidak menyisip sesudah kartu tampil (muatIklan tidak pernah gagal)
+  try { [D, IK] = await Promise.all([muatSiaran(), muatIklan()]); } catch { document.getElementById("daftar").innerHTML = galatHtml(); return; }
+  muatBaca().then(() => segarkanBaca());
+  document.addEventListener("jm:bahasa", () => segarkanBaca());
+  pasangPopup(IK.popup);
   window.__spMedia = new Map(D.baris.map((r) => [r.id, r]));
   pasangGalatFoto();
   const n = (j) => D.baris.filter((r) => r.jenis === j).length;

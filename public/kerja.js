@@ -66,7 +66,7 @@ function kartu(r) {
   const tautan = httpsAman(r.tautan);
   return `<article class="kj-kartu">
     <header>${logoHtml(r)}<div><h3>${esc(r.judul)}</h3><p class="kj-org">${esc(r.org)}</p></div></header>
-    <div class="kj-pil">${r.tek ? pilTek(r.tek) : ""}<span class="kj-jj kj-jj-${esc(r.jenjang)}">${ikon("tingkat", 14)}<span>${esc(t("kj.jj." + r.jenjang))}</span></span></div>
+    <div class="kj-pil">${r.tek ? pilTek(r.tek) : ""}${r.jenjang ? `<span class="kj-jj kj-jj-${esc(r.jenjang)}">${ikon("tingkat", 14)}<span>${esc(t("kj.jj." + r.jenjang))}</span></span>` : ""}</div>
     <div class="kj-meta">${lokasiHtml(r)}<span class="kj-tgl">${ikon("kalender", 16)}<span>${esc(r.tanggal ? tanggal(r.tanggal) : t("kj.tgl.kosong"))}</span></span><span class="kj-tgl">${ikon("jam", 16)}<span>${esc(r.batas ? t("kj.tutup", { tgl: tanggal(r.batas) }) : t("kj.tutup.kosong"))}</span></span></div>
     <footer>${tautan ? `<a class="jm-tbl jm-tbl-utama" href="${esc(tautan)}" target="_blank" rel="noopener noreferrer nofollow">${ikon("tautan", 16)}<span>${esc(t("kj.buka"))}</span></a>` : ""}<span class="jm-pil ${r.asal === "anggota" ? "jm-pil-ok" : ""}">${esc(t("kj.asal." + r.asal))}</span></footer>${r.lid ? slotMinat(r.lid) : ""}
   </article>`;
@@ -275,7 +275,7 @@ function pasangForm() { $("fKerja")?.addEventListener("submit", kirimLowongan); 
 /* ---------- moderasi admin ---------- */
 function kartuAntre(r) {
   return `<article class="kj-kartu kj-antre" data-id="${r.id}"><header>${logoHtml({ org_id: r.organisasi_id, org: r.organisasi_nama })}<div><h3>${esc(r.judul)}</h3><p class="kj-org">${esc(r.organisasi_nama)}</p></div></header>
-    <div class="kj-pil">${pilTek(r.teknologi)}<span class="kj-jj kj-jj-${esc(r.jenjang)}">${ikon("tingkat", 14)}<span>${esc(t("kj.jj." + r.jenjang))}</span></span></div>
+    <div class="kj-pil">${pilTek(r.teknologi)}${r.jenjang ? `<span class="kj-jj kj-jj-${esc(r.jenjang)}">${ikon("tingkat", 14)}<span>${esc(t("kj.jj." + r.jenjang))}</span></span>` : ""}</div>
     <div class="kj-meta">${lokasiHtml({ kode: r.kode_prov || "", lokasi: r.lokasi })}<span class="kj-tgl">${ikon("orang", 16)}<span>${esc(r.pengaju || "-")}</span></span></div>
     ${r.deskripsi ? `<p class="kj-des">${esc(r.deskripsi)}</p>` : ""}
     <div class="kj-meta"><a class="kj-taut" href="${esc(httpsAman(r.tautan))}" target="_blank" rel="noopener noreferrer nofollow">${ikon("tautan", 16)}<span>${esc(r.tautan)}</span></a></div>
@@ -399,7 +399,7 @@ function pasangSegmen() {
 let tab = null, grafikSiap = false;
 function gambarBagan() { gambarGrafik(); gambarPeta(); if (V) gambarVokasi(); }
 const panelHtml = (k, isiHtml) => `<div id="kjP-${esc(k)}" class="kj-panel" role="tabpanel" aria-labelledby="tab-${esc(k)}" hidden>`.concat(isiHtml, "</div>");
-const TAB = [["lowongan", "koper", ["", "#lowongan", "#pasang", "#moderasi"]], ["magang", "wisuda", ["#magang"]], ["jalur", "kompas", ["#jalur", "#analisis", "#peta", "#vokasi", "#sertifikasi"]], ["program", "lencana", ["#program"]], ["gaji", "grafik", ["#gaji"]]];
+const TAB = [["lowongan", "koper", ["", "#lowongan", "#pasang", "#moderasi"]], ["magang", "wisuda", ["#magang"]], ["jalur", "kompas", ["#jalur", "#analisis", "#peta", "#vokasi", "#sertifikasi"]], ["program", "lencana", ["#program"]], ["gaji", "grafik", ["#gaji"]], ["hijau", "akademi", ["#hijau"]]];
 async function muat() {
   const isi = $("kjIsi");
   isi.innerHTML = hantuHtml(6);
@@ -412,7 +412,7 @@ async function muat() {
   isi.innerHTML = panelHtml("lowongan", [bagianLowongan(), bagianKarier(), bagianCari(), `<div id="kjPasangW" class="jm-hal-pf">${bagianPasang()}</div>`, saya_admin ? bagianAntre() : ""].join(""))
     + panelHtml("magang", bagianMagang())
     + panelHtml("jalur", [bagianJalur(), bagianAnalisis(), bagianPeta(), V ? bagianVokasi() : "", bagianSertifikasi()].join(""))
-    + panelHtml("program", bagianProgram()) + panelHtml("gaji", bagianGaji());
+    + panelHtml("program", bagianProgram()) + panelHtml("gaji", bagianGaji()) + panelHtml("hijau", '<div id="kjHijau" class="kj-panel"></div>');
   const milik = () => new Set((saya?.lowongan || []).map((x) => x.id));
   // Tanpa lowongan, bagianLowongan() tidak membuat #kjDaftar dan saringannya.
   if ($("kjDaftar")) { pasangMinat($("kjDaftar"), milik); gambarDaftar(); pasangLowongan(); }
@@ -420,7 +420,7 @@ async function muat() {
   if (saya_admin) { muatAntrean(); $("kjAntre").addEventListener("click", (e) => { const b = e.target.closest("[data-aksi]"); if (b) putus(b); }); }
   import("/inti/pilih.js").then((m) => m.pasangPilih()).catch(() => {});
   if (tab) tab.buka(document.querySelector('#kjTab [aria-selected="true"]')?.dataset.tab);
-  else tab = tabHalaman("kjTab", { label: "kj.tab.label", tab: TAB.map(([k, ik, hash]) => ({ k, ikon: ik, teks: "kj.tab." + k, panel: "kjP-" + k, cocok: (h) => hash.includes(h), muat: async () => { if (k === "jalur" && !grafikSiap) { gambarBagan(); grafikSiap = true; } } })) });
+  else tab = tabHalaman("kjTab", { label: "kj.tab.label", tab: TAB.map(([k, ik, hash]) => ({ k, ikon: ik, teks: "kj.tab." + k, panel: "kjP-" + k, cocok: (h) => hash.includes(h), muat: async () => { if (k === "jalur" && !grafikSiap) { gambarBagan(); grafikSiap = true; } if (k === "hijau") await (await import("/kerja_hijau.js")).pasang($("kjHijau")); } })) });
 }
 let saya_admin = false;
 const sesi = await mulaiHalaman();

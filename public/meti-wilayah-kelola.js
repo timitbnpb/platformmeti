@@ -1,113 +1,134 @@
-/* /meti-wilayah/<kode>/kelola: pengurus METI Wilayah mengunggah data provinsinya (SK PDF, sekretariat, pengurus, bidang, keanggotaan, kegiatan, proyek potensi).
-   Semua masuk antrean kurasi Admin; hanya yang disetujui tampil di halaman publik wilayah. Foto wajib pernyataan persetujuan. Server menolak data pribadi. */
-import { t, tanggal, tanggalDariUnix } from "/i18n.js";
-import { api, esc, ikon, galatTeks, kosongHtml, pesanHtml } from "/inti/umum.js";
+/* /meti-wilayah/<kode>/kelola: admin METI Wilayah (docs/perencanaan/ADMIN-WILAYAH.md). Rangka dan panel sama dengan /admin, dibatasi satu provinsi.
+   Provinsi dibaca server dari akun; kode di alamat hanya dicocokkan untuk tampilan. Hak ditegakkan di server (/api/wilayah/admin/*).
+   INP: penanda tab berubah seketika di handler; isi panel menyusul lewat nanti(). */
+import { t, angka, tanggal, tanggalDariUnix, jam } from "/i18n.js";
+import { api, esc, ikon, nanti, kosongHtml, galatHtml, hantuHtml } from "/inti/umum.js";
 import { mulaiHalaman } from "/inti/kepala.js";
-import { unggahHtml } from "/inti/unggah.js";
-import { siapHtml, matikan } from "/inti/siap.js";
-import { exHtml } from "/inti/komponen.js";
-import { namaProvinsi } from "/profil_tampil.js";
-import { ringkasanLaporan, MAKS_LOKASI, MAKS_HASIL, MAKS_PESERTA } from "/meti-wilayah_laporan.js";
+import { siapHtml } from "/inti/siap.js";
+import { kepalaTab, ubinKepala, keadaan } from "/admin_umum.js";
+import { panelPersetujuan } from "/admin_daftar.js";
+import { panelEventUsul } from "/admin_event_usul.js";
+import { panelSetoran } from "/admin_setoran.js";
+import { panelPengumuman } from "/admin_pengumuman.js";
+import { panelData, panelHalaman } from "/wilayah_admin_data.js";
+import { DASAR, panelAnggota, panelLowongan, panelTim, panelJejak } from "/wilayah_admin_panel.js";
+import { panelLaporan } from "/wilayah_laporan.js";
 
 await mulaiHalaman();
-const akar = document.getElementById("isi");
+const $ = (id) => document.getElementById(id);
+const isi = $("isi");
 const kodeUrl = location.pathname.match(/^\/meti-wilayah\/(\d{2})\/kelola\/?$/)?.[1];
-const JENIS = ["sk", "sekretariat", "pengurus", "bidang", "keanggotaan", "kegiatan", "proyek_potensi"];
-const TEK = ["surya", "bayu", "hidro", "panas-bumi", "bioenergi", "biomassa-sampah", "penyimpanan", "hidrogen", "nuklir"];
-const FOTO = { pengurus: true, kegiatan: true };
-let S = { kode: null, ajuan: [], nama: "" };
+/* [kunci, teks, ikon, kelompok] */
+const TAB = [["ringkasan", "wa.t.ringkasan", "ringkasan", "ringkasan"], ["data", "wa.t.data", "ubah", "wilayah"], ["halaman", "wa.t.halaman", "beranda", "wilayah"], ["laporan", "wlp.t", "kalender", "wilayah"],
+  ["pendaftar", "wa.t.pendaftar", "daftar", "anggota"], ["anggota", "wa.t.anggota", "orang", "anggota"],
+  ["acara", "wa.t.acara", "tiket", "antrean"], ["dokumen", "wa.t.dokumen", "unduh", "antrean"], ["lowongan", "wa.t.lowongan", "koper", "antrean"],
+  ["pengumuman", "wa.t.pengumuman", "siaran", "kabar"], ["tim", "wa.t.tim", "sambung", "tim"], ["jejak", "wa.t.jejak", "jejak", "tim"]];
+const MENU = [["ringkasan", "wa.g.ringkasan", "lonceng"], ["wilayah", "wa.g.wilayah", "wilayah"], ["anggota", "wa.g.anggota", "orang"], ["antrean", "wa.g.antrean", "centang"], ["kabar", "wa.g.kabar", "surel"], ["tim", "wa.g.tim", "perisai"]];
+/* [kunci di balasan ringkas, ikon, tab tujuan]: antrean yang diputus di sini, lalu angka provinsi */
+const ANTRE = [["pendaftaran", "daftar", "pendaftar"], ["event", "tiket", "acara"], ["setoran", "unduh", "dokumen"], ["kerja", "koper", "lowongan"]];
+const ANGKA = [["anggota", "orang", "anggota"], ["kegiatan", "linimasa", "data"], ["menunggu_pusat", "perisai", "data"]];
 
-const pil = (s) => `<span class="jm-pil ${s === "setuju" ? "jm-pil-ok" : s === "tolak" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(t("kor.s." + s))}</span>`;
-const tgl = (u) => (u ? `<span data-urut="${u}">${esc(tanggal(tanggalDariUnix(u)))}</span>` : "-");
-const medan = (id, kunci, isi, penuh = false) => `<div class="jm-medan${penuh ? " jm-penuh" : ""}"><label for="${id}">${esc(t(kunci))}</label>${isi}</div>`;
-const isian = (id, { tipe = "text", maks = 200, wajib = false, ph = "" } = {}) => `<input class="jm-isian" id="${id}" type="${tipe}" maxlength="${maks}" autocomplete="off"${wajib ? " required" : ""}${ph ? ` placeholder="${esc(ph)}"` : ""}>`;
-const area = (id, maks, wajib = false) => `<textarea class="jm-isian" id="${id}" rows="3" maxlength="${maks}"${wajib ? " required" : ""}></textarea>`;
-const berkas = (id, terima) => unggahHtml({ id, terima, maks: id === "wBerkas" && terima === "application/pdf" ? 5242880 : 2097152, bantu: t(terima === "application/pdf" ? "wk.f.pdf" : "wk.f.foto") });
-
-function bidang(j) {
-  if (j === "sk") return `${medan("wNomor", "wk.f.nomor", isian("wNomor", { maks: 120, wajib: true }))}${medan("wTgl", "wk.f.tanggal", isian("wTgl", { tipe: "date" }))}${medan("wPerihal", "wk.f.perihal", isian("wPerihal"), true)}${medan("wBerkas", "wk.f.pdf", berkas("wBerkas", "application/pdf"), true)}`;
-  if (j === "sekretariat") return `${medan("wAlamat", "wk.f.alamat", isian("wAlamat"), true)}${medan("wKota", "wk.f.kota", isian("wKota", { maks: 80 }))}${medan("wTelp", "wk.f.telepon_kantor", isian("wTelp", { tipe: "tel", maks: 20 }))}${medan("wSurel", "wk.f.surel_resmi", isian("wSurel", { tipe: "email", maks: 120 }))}<small class="jm-bantu jm-penuh">${esc(t("wk.kontak_resmi"))}</small>`;
-  if (j === "pengurus") return `${medan("wNama", "wk.f.nama", isian("wNama", { maks: 120, wajib: true }))}${medan("wJabatan", "wk.f.jabatan", isian("wJabatan", { maks: 120, wajib: true }))}${foto()}`;
-  if (j === "bidang") return medan("wBidang", "wk.f.bidang", isian("wBidang", { maks: 800 }), true) + `<small class="jm-bantu jm-penuh">${esc(t("wk.bidang_bantu"))}</small>`;
-  if (j === "keanggotaan") return `${medan("wJumlah", "wk.f.jumlah", isian("wJumlah", { tipe: "number", maks: 6 }))}${medan("wOrgs", "wk.f.org_ids", isian("wOrgs", { maks: 900, ph: "ix_arko, l_43f00f6a72" }), true)}`;
-  /* templat laporan kegiatan (butir 88): tanggal, lokasi, peserta, hasil, foto; dirangkai jadi ringkasan oleh ringkasanLaporan() */
-  if (j === "kegiatan") return `<p class="jm-bantu jm-penuh">${esc(t("wk.lap.petunjuk"))}</p>${medan("wJudul", "wk.f.judul", `<input class="jm-isian" id="wJudul" type="text" maxlength="200" autocomplete="off" required>`, true)}${medan("wTgl", "wk.lap.tanggal", `<input class="jm-isian" id="wTgl" type="date" max="${esc(new Date().toISOString().slice(0, 10))}" required>`)}${medan("wLokasi", "wk.lap.lokasi", `<input class="jm-isian" id="wLokasi" type="text" maxlength="${MAKS_LOKASI}" autocomplete="off" required>`)}${medan("wPeserta", "wk.lap.peserta", `<input class="jm-isian" id="wPeserta" type="number" inputmode="numeric" min="1" max="${MAKS_PESERTA}" step="1">`)}${medan("wHasil", "wk.lap.hasil", area("wHasil", MAKS_HASIL, true), true)}${foto()}`;
-  return `${medan("wNama", "wk.f.nama_proyek", isian("wNama", { maks: 120, wajib: true }))}${medan("wTek", "wk.f.teknologi", `<select class="jm-pilih" id="wTek" data-ikon="topik">${TEK.map((k) => `<option value="${k}">${esc(t("pj.tek." + k))}</option>`).join("")}</select>`)}${medan("wKap", "wk.f.kapasitas", isian("wKap", { tipe: "number", maks: 9 }))}${medan("wDes", "wk.f.deskripsi", area("wDes", 300), true)}`;
+let R = null, tab = TAB[0][0];
+try { R = await api(DASAR + "/ringkas"); }
+catch (e) {
+  isi.innerHTML = e.kode === "dilarang" ? kosongHtml("wk.bukan_pengurus") : e.kode === "fitur_belum_aktif" ? siapHtml("wk.siap") : galatHtml(e.kode || "umum");
+  isi.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => location.reload());
 }
-const foto = () => `${medan("wBerkas", "wk.f.foto", berkas("wBerkas", "image/png,image/jpeg,image/webp"), true)}<label class="jm-cek jm-penuh"><input type="checkbox" id="wSetuju"><span>${esc(t("wk.f.persetujuan"))}</span></label>`;
-
-function kartuForm() {
-  const j = document.getElementById("wJenis")?.value || "sk";
-  const form = `<form class="jm-form" id="fWilayah" novalidate><div class="jm-form-grid">
-    ${medan("wJenis", "wk.f.jenis", `<select class="jm-pilih" id="wJenis" data-ikon="topik">${JENIS.map((x) => `<option value="${x}">${esc(t("pb.w." + x))}</option>`).join("")}</select>`)}
-    ${bidang(j)}
-    ${medan("wBukti", "wk.f.bukti", isian("wBukti", { tipe: "url", maks: 600, ph: "https://" }), true)}</div>
-    <small class="jm-bantu">${esc(t("wk.privasi"))}</small><div id="pWilayah" aria-live="polite"></div>
-    <div class="jm-aksi"><button type="submit" class="jm-tbl jm-tbl-utama">${ikon("centang", 16)}<span>${esc(t("pt.kirim"))}</span></button></div></form>`;
-  queueMicrotask(() => { const s = document.getElementById("wJenis"); if (s) s.value = j; });
-  return exHtml({ id: "unggah", ikon: "ubah", judulHtml: esc(t("wk.unggah", { nama: S.nama })), subHtml: esc(t("wk.unggah_sub")), isiHtml: form });
-}
-function ringkas(a) {
-  const i = a.isi || {};
-  return [i.nomor, i.nama, i.judul, i.alamat, (i.bidang || []).join(", "), i.jumlah_anggota != null ? t("pb.anggota", { n: i.jumlah_anggota }) : ""].filter(Boolean).join(" / ");
-}
-function kartuRiwayat() {
-  const isi = S.ajuan.length
-    ? `<div class="jm-gulir"><table class="jm-tabel"><thead><tr>${["pt.c.jenis", "pt.c.isi", "pt.c.status", "pt.c.tanggal"].map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${S.ajuan.map((a) => `<tr><td data-l="${esc(t("pt.c.jenis"))}">${esc(t("pb.w." + a.jenis))}</td><td data-l="${esc(t("pt.c.isi"))}"><span class="jm-ringkas-sel">${esc(ringkas(a))}${a.berkas ? `<small><a href="/api/wilayah/berkas/${encodeURIComponent(a.id)}" target="_blank" rel="noopener noreferrer">${esc(a.berkas.nama)}</a></small>` : ""}</span></td><td data-l="${esc(t("pt.c.status"))}">${pil(a.status)}${a.catatan_admin ? `<small>${esc(a.catatan_admin)}</small>` : ""}</td><td class="jm-nowrap" data-l="${esc(t("pt.c.tanggal"))}">${tgl(a.dibuat)}</td></tr>`).join("")}</tbody></table></div>`
-    : kosongHtml("pt.ajuan_kosong");
-  return exHtml({ id: "riwayat", ikon: "linimasa", judulHtml: esc(t("pt.riwayat")), isiHtml: isi });
-}
-const tombolHalaman = () => `<p><a class="jm-tbl" href="/kelola-halaman?jenis=wilayah&id=${encodeURIComponent(S.kode)}">${ikon("ubah", 16)}<span>${esc(t("hl.kelola"))}</span></a></p>`;
-const gambar = () => { akar.innerHTML = tombolHalaman() + kartuForm() + kartuRiwayat(); };
-const v = (id) => (document.getElementById(id)?.value ?? "").trim();
-const daftar = (s) => s.split(",").map((x) => x.trim()).filter(Boolean);
-const angka = (s) => (s === "" ? null : Number(s));
-
-function isiDari(j) {
-  if (j === "sk") return { nomor: v("wNomor"), tanggal: v("wTgl"), perihal: v("wPerihal") };
-  if (j === "sekretariat") return { alamat: v("wAlamat"), kota: v("wKota"), telepon_kantor: v("wTelp"), surel_resmi: v("wSurel") };
-  if (j === "pengurus") return { nama: v("wNama"), jabatan: v("wJabatan") };
-  if (j === "bidang") return { bidang: daftar(v("wBidang")) };
-  if (j === "keanggotaan") return { jumlah_anggota: angka(v("wJumlah")), organisasi_ids: daftar(v("wOrgs")) };
-  if (j === "kegiatan") return { judul: v("wJudul"), tanggal: v("wTgl"), ringkasan: ringkasanLaporan({ lokasi: v("wLokasi"), peserta: v("wPeserta"), hasil: v("wHasil") }) };
-  return { nama: v("wNama"), teknologi: v("wTek"), kapasitas_mw: angka(v("wKap")), deskripsi: v("wDes") };
+if (R && kodeUrl && R.kode !== kodeUrl) isi.innerHTML = kosongHtml("wk.bukan_pengurus");
+else if (R) {
+  const dariUrl = new URLSearchParams(location.search).get("tab");
+  if (TAB.some((x) => x[0] === dariUrl)) tab = dariUrl;
+  document.addEventListener("jm:bahasa", () => nanti(rangka));
+  rangka();
 }
 
-akar.addEventListener("change", (e) => { if (e.target.id === "wJenis") document.getElementById("unggah").outerHTML = kartuForm(); });
-akar.addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const tbl = e.target.querySelector("button[type=submit]"), tulis = (j, k) => { document.getElementById("pWilayah").innerHTML = pesanHtml(j, k); };
-  const j = v("wJenis"), f = new FormData(), file = document.getElementById("wBerkas")?.files?.[0];
-  if (FOTO[j] && file && !document.getElementById("wSetuju").checked) { tulis("galat", t("wk.persetujuan_wajib")); return; }
-  /* laporan kegiatan: isian wajib diperiksa saat kirim (bukan saat mengetik); fokus pindah ke isian pertama yang kosong */
-  if (j === "kegiatan") { const kosong = ["wJudul", "wTgl", "wLokasi", "wHasil"].map((id) => document.getElementById(id)).find((el) => !el.value.trim()); if (kosong) { tulis("galat", t("wk.lap.wajib")); kosong.focus(); return; } }
-  f.set("data", JSON.stringify({ jenis: j, isi: isiDari(j), bukti_url: v("wBukti") }));
-  if (file) f.set("berkas", file);
-  if (document.getElementById("wSetuju")?.checked) f.set("setuju_foto", "1");
-  tbl.disabled = true;
-  try {
-    const r = await fetch("/api/wilayah/kelola", { method: "POST", credentials: "same-origin", headers: { "x-pb": "1" }, body: f });
-    if (!r.ok) { const d = await r.json().catch(() => ({})); throw Object.assign(new Error(d.kode), { kode: d.kode, status: r.status }); }
-    S = { ...S, ...(await api("/api/wilayah/kelola")) };
-    gambar();
-    document.getElementById("pWilayah").innerHTML = pesanHtml("ok", t("pt.terkirim"));
-  } catch (err) {
-    tulis("galat", err.status === 403 ? t("wk.bukan_pengurus") : err.status === 413 ? t("wk.terlalu_besar") : err.status === 415 ? t("wk.jenis_berkas") : err.status === 422 ? t("pt.ditolak_isian") : galatTeks(err.kode || "umum"));
-  } finally { tbl.disabled = false; }
-});
+/* Satu navigasi di semua lebar, sama dengan /admin: di layar sempit isinya pindah ke laci <dialog>. */
+function sisiHtml() {
+  return `<p class="jm-sisi-merek"><img src="/img/logo-meti-tanda.png" alt="" width="32" height="32"><b>${esc(t("wa.merek", { nama: R.nama || R.kode }))}</b></p>` + MENU.map(([m, kunci, ik]) => `<details class="jm-sisi-grup" open><summary class="jm-sisi-j">${ikon(ik, 18)}<span>${esc(t(kunci))}</span></summary>${TAB.filter((x) => x[3] === m).map(([k, kt, ikt]) => `<button type="button" class="jm-sisi-t" id="sk-${esc(k)}" data-sk="${esc(k)}"${k === tab ? ' aria-current="page"' : ""}>${ikon(ikt, 18)}<span>${esc(t(kt))}</span></button>`).join("")}</details>`).join("");
+}
+function rangka() {
+  isi.innerHTML = `<div class="jm-adm-ruang"><nav class="jm-adm-sisi" id="sisi" aria-label="${esc(t("wa.nav"))}"><div id="sisiIsi">${sisiHtml()}</div></nav><div class="jm-adm-badan">
+    <button type="button" class="jm-tbl jm-adm-buka" id="sisiBuka" aria-haspopup="dialog" aria-controls="sisiLaci" aria-expanded="false">${ikon("daftar", 18)}<span id="sisiKini"></span></button>
+    <dialog class="jm-adm-laci" id="sisiLaci" aria-label="${esc(t("wa.nav"))}"><button type="button" class="jm-tbl jm-tbl-kecil" id="sisiTutup" autofocus>${esc(t("jm.tutup"))}</button></dialog>
+    <section id="panel" aria-labelledby="sk-${esc(tab)}"></section></div></div>`;
+  // kolom Aksi tabel pendaftar tidak diurutkan: tandai sebelum pengurut global (inti/komponen.js) memasang tombol urut
+  const aksiTh = t("pd.c.aksi");
+  new MutationObserver(() => { for (const th of $("panel").querySelectorAll("th:not([data-urut])")) if (th.textContent.trim() === aksiTh) th.dataset.urut = "tidak"; }).observe($("panel"), { childList: true, subtree: true });
+  const laci = $("sisiLaci"), buka = $("sisiBuka");
+  buka.addEventListener("click", () => { laci.append($("sisiIsi")); laci.showModal(); buka.setAttribute("aria-expanded", "true"); $("sk-" + tab).scrollIntoView({ block: "center" }); });
+  laci.addEventListener("close", () => { $("sisi").append($("sisiIsi")); buka.setAttribute("aria-expanded", "false"); });
+  laci.addEventListener("click", (e) => { if (e.target === laci || e.target.closest("#sisiTutup")) laci.close(); });
+  $("sisiIsi").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-sk]"); if (!b) return;
+    if (b.getAttribute("aria-current") !== "page") pilihTab(b.dataset.sk);
+    if (laci.open) { laci.close(); window.scrollTo({ top: 0 }); }
+  });
+  // kartu ringkasan (data-ke) membuka tab lain tanpa memuat ulang halaman
+  $("panel").addEventListener("click", (e) => {
+    const a = e.target.closest("[data-ke]");
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+    e.preventDefault(); pilihTab(a.dataset.ke); window.scrollTo({ top: 0 });
+  });
+  bukaTab(tab);
+}
 
-try {
-  const d = await api("/api/wilayah/kelola");
-  if (!d.kode || (kodeUrl && d.kode !== kodeUrl)) akar.innerHTML = kosongHtml("wk.bukan_pengurus");
-  else {
-    S = { ...d, nama: (await namaProvinsi()).find(([k]) => k === d.kode)?.[1] || d.kode };
-    gambar();
+// Chrome urgent: penanda menu berubah seketika; isi panel menyusul lewat nanti().
+function pilihTab(k) {
+  if (!TAB.some((x) => x[0] === k)) return;
+  for (const x of isi.querySelectorAll("[data-sk]")) { if (x.dataset.sk === k) x.setAttribute("aria-current", "page"); else x.removeAttribute("aria-current"); }
+  history.replaceState(null, "", `${location.pathname}?tab=${k}`);
+  nanti(() => bukaTab(k));
+}
+// Angka antrean di menu; null (fitur belum aktif) tidak diberi lencana.
+function lencana() {
+  for (const [k, , ke] of ANTRE) {
+    const b = $("sk-" + ke), n = R.antrean?.[k];
+    if (!b) continue;
+    b.querySelector(".jm-adm-n")?.remove();
+    if (n) b.insertAdjacentHTML("beforeend", `<b class="jm-adm-n">${esc(angka(n))}</b>`);
   }
-} catch (e) {
-  if (e.kode === "fitur_belum_aktif") {
-    S = { kode: kodeUrl, ajuan: [], nama: (await namaProvinsi().catch(() => [])).find(([k]) => k === kodeUrl)?.[1] || kodeUrl || "" };
-    gambar();
-    akar.insertAdjacentHTML("afterbegin", siapHtml("wk.siap"));
-    matikan(akar);
-  } else akar.innerHTML = pesanHtml("galat", galatTeks(e.kode || "umum"));
+}
+function bukaTab(k) {
+  tab = k;
+  $("panel").setAttribute("aria-labelledby", "sk-" + k);
+  $("sisiKini").textContent = t(TAB.find((x) => x[0] === k)[1]);
+  // Wadah baru tiap buka tab: pendengar milik tab lama ikut terbuang.
+  const P = document.createElement("div");
+  P.className = "jm-adm-panel";
+  $("panel").replaceChildren(P);
+  // Ringkasan diambil ulang tiap pindah tab supaya lencana ikut putusan terakhir.
+  const segar = api(DASAR + "/ringkas").then((d) => { R = d; lencana(); return d; });
+  segar.catch(() => {});
+  const W = { kode: R.kode, nama: R.nama || R.kode };
+  if (k === "ringkasan") panelRingkasan(P, segar);
+  else if (k === "data") panelData(P, W);
+  else if (k === "halaman") panelHalaman(P, W);
+  else if (k === "laporan") panelLaporan(P, W);
+  else if (k === "pendaftar") panelPersetujuan(P, { dasar: DASAR + "/pendaftaran", wilayah: true });
+  else if (k === "anggota") panelAnggota(P);
+  else if (k === "acara") panelEventUsul(P, { dasar: DASAR + "/acara", poster: (x) => x.poster && `${DASAR}/acara/${Number(x.id)}/poster?v=${Number(x.versi)}` });
+  else if (k === "dokumen") panelSetoran(P, { dasar: DASAR + "/dokumen", berkas: (id) => `${DASAR}/dokumen/${Number(id)}/berkas` });
+  else if (k === "lowongan") panelLowongan(P);
+  else if (k === "pengumuman") panelPengumuman(P, { dasar: DASAR + "/pengumuman", prov: true, kepala: ["wa.ey", "wa.pn.j", "wa.pn.d"] });
+  else if (k === "tim") panelTim(P);
+  else panelJejak(P);
+}
+
+/* ---------- Ringkasan: nilai null berarti fitur belum aktif di server, bukan nol ---------- */
+const kartuHtml = ([k, ik, ke], n) => `<section class="jm-rs-k"><a class="jm-rs-kh" href="?tab=${esc(ke)}" data-ke="${esc(ke)}">${ikon(ik, 20)}<h3>${esc(t("wa.r.k." + k))}</h3>${ikon("panah-kanan", 16)}</a>
+  <div class="jm-rs-sel jm-rs-sel-kuat"><small>${esc(t("wa.r.s." + k))}</small>${n == null ? `<span class="jm-pil jm-rs-nodata">${esc(t("wa.r.belum"))}</span>` : `<strong${n ? "" : ' class="jm-rs-nol"'}>${esc(angka(n))}</strong>`}</div></section>`;
+function panelRingkasan(P, segar) {
+  P.innerHTML = `${kepalaTab("ringkasan", "wa.ey", "wa.r.j", "wa.r.d")}<div id="waRingkas" aria-live="polite">${hantuHtml(4)}</div>`;
+  const el = P.querySelector("#waRingkas"), kini = Math.floor(Date.now() / 1000);
+  const bagianHtml = (id, ik, judul, kartu) => `<section class="jm-rs-utama" aria-labelledby="${esc(id)}"><h2 id="${esc(id)}" class="jm-rs-h">${ikon(ik, 20)}${esc(t(judul))}</h2><div class="jm-rs-kartu">` + kartu + "</div></section>";
+  segar.then((d) => {
+    if (!P.isConnected) return;
+    ubinKepala(P, ANGKA.slice(0, 2).map(([k, ik]) => ({ ikon: ik, nilai: d[k] ?? t("wa.r.belum"), label: t("wa.r.k." + k) })));
+    el.innerHTML = `<div class="jm-rs-grid jm-rs-satu">${bagianHtml("waRa", "lonceng", "wa.r.antre", ANTRE.map((x) => kartuHtml(x, d.antrean?.[x[0]])).join(""))}${bagianHtml("waRb", "ringkasan", "wa.r.angka", ANGKA.map((x) => kartuHtml(x, d[x[0]])).join(""))}
+      <p class="jm-bantu">${esc(t("wa.r.sumber", { waktu: `${tanggal(tanggalDariUnix(kini))}, ${jam(kini)}` }))}</p></div>`;
+  }, (e) => {
+    if (!P.isConnected) return;
+    el.innerHTML = keadaan(e.kode || "umum");
+    el.querySelector("[data-aksi=ulang]")?.addEventListener("click", () => bukaTab("ringkasan"));
+  });
 }

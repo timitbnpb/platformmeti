@@ -904,7 +904,13 @@
    ],
    "peserta_jumlah": null,
    "peserta": [],
-   "pemenang": [],
+   "pemenang": [
+    {
+     "nama": "Masdar",
+     "org_id": null,
+     "negara": "ae"
+    }
+   ],
    "harga": null,
    "investasi_usd_juta": null,
    "proyek_id": [
@@ -917,7 +923,10 @@
    "sumber_id": "s-pvtech-masdar",
    "tingkat_bukti": "media",
    "catatan": "Nota kesepahaman PLN-Masdar, bukan penetapan pemenang lelang. Kapasitas tidak disebut pada sumber. Waduk yang sama (636 MWp) ditawarkan ke IPP pada 26 Agustus 2026; hubungannya dengan nota ini belum diumumkan.",
-   "tanggal": "2025-04-14"
+   "tanggal": "2025-04-14",
+   "sumber_isian": {
+    "pemenang": "https://www.pv-tech.org/masdar-pln-sign-two-indonesian-floating-pv-deals/"
+   }
   },
   {
    "id": "lel_cirata_ii",

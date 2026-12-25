@@ -3,6 +3,7 @@ import { PROV } from "../../public/inti/prov_singkat.js";
 import { HALAMAN_ADM, KURASI_HAK, gerbangAdm, gerbangMasuk, hitungSatu, jejakAdm, kini, mk, salah, tanpaTabel, terjemah } from "./inti.js";
 import { USULAN_UTAS } from "./konsultasi.js";
 import { HARI_MS, lalin24, tglLalin } from "./lalin.js";
+import { PERLU_TAUTAN } from "./pendaftaran.js";
 
 // Nilai sudah divalidasi rute; batas laju dipanggil rute. dok = { kunci, nama, tipe, ukuran } (0060), null hanya untuk catatan kebutuhan data.
 export async function koreksiBaru(env, akun, d, dok = null) {
@@ -178,7 +179,7 @@ export async function ringkasAdmin(env, akun, sekarang = Date.now(), q = {}) {
   const P = periodeAdm(q, sekarang);
   const n = Math.floor(sekarang / 1000);
   const usulan = USULAN_UTAS.map(() => "?").join(",");
-  const [pendaftar, bukti, koreksi, klaim, ajuan, wilayah, orang, pesan, konsultasi, langganan, jam, perkenalan] = await Promise.all([
+  const [pendaftar, bukti, koreksi, klaim, ajuan, wilayah, orang, pesan, konsultasi, langganan, jam, perkenalan, perlu_tautan] = await Promise.all([
     hitungSatu(env, "SELECT COUNT(*) AS n FROM pendaftaran WHERE status = 'menunggu'"),
     hitungSatu(env, "SELECT COUNT(*) AS n FROM pendaftaran_bukti WHERE status = 'menunggu'"),
     hitungSatu(env, "SELECT COUNT(*) AS n FROM koreksi_usul WHERE status = 'baru'"),
@@ -192,6 +193,7 @@ export async function ringkasAdmin(env, akun, sekarang = Date.now(), q = {}) {
     tanpaTabel(async () => (await env.DB.prepare("SELECT tgl, kunci, n FROM lalin WHERE dim = 'jam' AND tgl >= ?").bind(tglLalin(sekarang - HARI_MS)).all()).results),
     // G45-207: perkenalan yang menunggu tindakan sekretariat (menunggu_target menunggu sasaran, bukan sekretariat); tabel 0046 belum ada = 0
     tanpaTabel(() => hitungSatu(env, "SELECT COUNT(*) AS n FROM perkenalan WHERE status IN ('baru','ditinjau','disetujui_target','diteruskan')"), true).then((n) => n ?? 0),
+    hitungSatu(env, `SELECT COUNT(*) AS n FROM pendaftaran WHERE ${PERLU_TAUTAN}`),
   ]);
   const { total24 } = lalin24(jam ?? [], sekarang);
   const s30 = n - 30 * 86400;
@@ -224,7 +226,7 @@ export async function ringkasAdmin(env, akun, sekarang = Date.now(), q = {}) {
     admin_ada: adm.has(kode),
   }));
   return {
-    antrean: { pendaftar, bukti, koreksi, portal: klaim + ajuan + wilayah + orang, portal_rinci: { klaim, ajuan, wilayah, orang }, pesan, konsultasi, langganan, perkenalan },
+    antrean: { pendaftar, bukti, koreksi, portal: klaim + ajuan + wilayah + orang, portal_rinci: { klaim, ajuan, wilayah, orang }, pesan, konsultasi, langganan, perkenalan, perlu_tautan },
     pengunjung24: { orang: total24.orang, ai: total24.ai_jawab + total24.ai_crawl },
     waktu: n,
     periode: {

@@ -128,7 +128,7 @@ async function kirim() {
   tombol.disabled = true; lbl.textContent = t("jm.memuat");
   const badan = { jenis: S.jenis, nama: nilai("nama"), gelar: nol(nilai("gelar")), surel: nilai("surel"), hp: nilai("hp"), jabatan: nol(nilai("jabatan")), organisasi: nol(nilai("organisasi")), kota: nol(nilai("kota")),
     prov: nol($("prov").value), pendidikan: nol(nilai("pendidikan")), kepakaran: [...isi.querySelectorAll('input[name="kepakaran"]:checked')].map((x) => x.value), pengalaman: nol(nilai("pengalaman")), tautan: nol(nilai("tautan")),
-    alasan: nilai("alasan"), setuju: true, situs_web: $("situs_web").value };
+    alasan: nilai("alasan"), setuju: true, situs_web: $("situs_web").value, ...(S.undangan && { undangan: S.undangan }) };
   if (kat(S.jenis)?.organisasi) Object.assign(badan, { badan_nama: nilai("badan_nama"), badan_sektor: nol($("badan_sektor").value), badan_situs: nol(nilai("badan_situs")), badan_alamat: nol(nilai("badan_alamat")), pj_nama: nilai("pj_nama"), pj_kontak: nilai("pj_kontak") });
   try {
     const { token } = await api("/api/daftar", { metode: "POST", badan });
@@ -265,4 +265,21 @@ function landing() {
 }
 
 const m = location.pathname === "/daftar/lacak" ? RE_LACAK.exec(location.hash.slice(1)) : null;
-if (m) { $("dft-tarif").hidden = true; lacak(m[0]); } else { bentuk(); isi.hidden = true; landing(); }
+if (m) { $("dft-tarif").hidden = true; lacak(m[0]); } else { bentuk(); isi.hidden = true; landing(); undangan(); }
+
+/* /daftar#undangan=<token> (fragmen, supaya token tidak tercatat di log server): tautan lengkapi data dari sekretariat (SURAT-ANGGOTA-UNIT.md P-7). Isian awal diambil dengan token di BADAN permintaan;
+   token dihapus dari bilah alamat supaya tidak tersimpan di riwayat. Orangnya tetap memeriksa, melengkapi, dan menyetujui sendiri. */
+async function undangan() {
+  const token = new URLSearchParams(location.hash.slice(1)).get("undangan") || "";
+  if (!token) return;
+  try { history.replaceState(null, "", location.pathname + location.search); } catch (e) { /* alamat tetap */ }
+  let c = null;
+  if (RE_LACAK.test(token)) c = await api("/api/daftar/undangan", { metode: "POST", badan: { token } }).catch(() => null);
+  isi.hidden = false; ke(1);
+  if (!c) { pesan("galat", t("dfu.tidak_berlaku")); isi.scrollIntoView({ block: "start" }); return; }
+  S.undangan = token;
+  const isiMedan = (id, v) => { const el = $(id); if (el && v && !el.value) el.value = String(v).slice(0, el.maxLength > 0 ? el.maxLength : 200); };
+  isiMedan("nama", c.nama); isiMedan("gelar", [c.gelar_depan, c.gelar_belakang].filter(Boolean).join(", ")); isiMedan("jabatan", c.jabatan); isiMedan("surel", c.surel); isiMedan("hp", c.telepon);
+  pesan("ok", t("dfu.terisi", { nama: c.nama }));
+  isi.scrollIntoView({ block: "start" });
+}

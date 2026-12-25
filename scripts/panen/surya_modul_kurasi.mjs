@@ -17,6 +17,7 @@ export const SUMBER = [
   S('s-bt-kuota', 'Kuota PLTS Atap 2026 Sudah Habis, Bakal Ditambah 500 MW Lagi (realisasi per Juli 2025, target 2028 per wilayah)', 'Bloomberg Technoz', 'https://www.bloombergtechnoz.com/detail-news/106407/kuota-plts-atap-2026-sudah-habis-bakal-ditambah-500-mw-lagi/2', 'media', null),
   S('s-li-atap', 'Surya Bersinar, Realisasi Tertatih: Pemanfaatan PLTS Atap Jauh dari Harapan', 'Listrik Indonesia', 'https://listrikindonesia.com/detail/17726/surya-bersinar-realisasi-tertatih-pemanfaatan-plts-atap-jauh-dari-harapan', 'media', '2025-09-02'),
   S('s-katadata-229', 'PLN Usulkan Penambahan 229 MW Kuota PLTS Atap (Indonesia Solar Summit 2026)', 'Katadata', 'https://katadata.co.id/amp/ekonomi-hijau/energi-baru/6a561cff17b08/pln-usulkan-penambahan-229-mw-kuota-plts-atap', 'media', '2026-07-14'),
+  S('s-bt-maret', 'Kapasitas Terpasang PLTS Atap RI 853 MW, Antrean Ditaksir 1,5 GW (data PLN per Maret 2026)', 'Bloomberg Technoz', 'https://www.bloombergtechnoz.com/detail-news/106705/kapasitas-terpasang-plts-atap-ri-853-mw-antrean-ditaksir-1-5-gw/2', 'media', '2026-04-21'),
   S('s-katadata-13gw', 'Kapasitas PLTS Atap Capai 1,3 GW, Tumbuh Hampir 10 Kali Lipat Sejak 2024', 'Katadata', 'https://katadata.co.id/ekonomi-hijau/energi-baru/69e7351f2b007/kapasitas-plts-atap-capai-1-3-gw-tumbuh-hampir-10-kali-lipat-sejak-2024', 'media', '2026-04-21'),
   S('s-taiyang-100', 'Indonesia Launches 100 GW Solar Program With 5.3 GW Rollout', 'TaiyangNews', 'https://taiyangnews.info/markets/indonesia-launches-100-gw-solar-program', 'media', '2026-08-26'),
   S('s-mercom-100', 'Indonesia Launches 5.3 GW Solar Projects, Eyes 100 GW in Three Years', 'Mercom India', 'https://mercomindia.com/indonesia-launches-5-3-gw-solar-projects-eyes-100-gw-in-three-years', 'media', '2026-08-27'),
@@ -55,6 +56,7 @@ export const ATAP = {
     { tanggal: '2025-06', mw: 495, pelanggan: 10700, sumber_id: 's-li-atap', tingkat_bukti: 'media', ket: { id: 'sekitar separuh target 1 GW akhir 2025', en: 'about half the 1 GW end-2025 target' } },
     { tanggal: '2025-07', mw: 538.46, pelanggan: 10882, sumber_id: 's-bt-kuota', tingkat_bukti: 'media', ket: { id: 'kumulatif, pelanggan PLN', en: 'cumulative, PLN customers' } },
     { tanggal: '2025-11', mw: 772.9, pelanggan: 11329, sumber_id: 's-katadata-229', tingkat_bukti: 'media', ket: { id: 'kumulatif, pelanggan PLN', en: 'cumulative, PLN customers' } },
+    { tanggal: '2026-03', mw: 861, pelanggan: 11840, sumber_id: 's-bt-maret', tingkat_bukti: 'media', ket: { id: 'kumulatif, pelanggan PLN; keluaran inverter 768 MW', en: 'cumulative, PLN customers; inverter output 768 MW' } },
     { tanggal: '2026-06', mw: 938, pelanggan: null, sumber_id: 's-kontan-antre', tingkat_bukti: 'media', ket: { id: 'sekitar 938 MWp per Juni 2026 menurut asosiasi surya (AESI)', en: 'about 938 MWp as of June 2026 according to the solar association (AESI)' } },
   ],
   klaim_belum_rekonsiliasi: [

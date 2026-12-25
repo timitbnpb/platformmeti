@@ -91,6 +91,7 @@ Satu berkas satu urusan. Modul rute mengekspor `rute` lalu digabung di `src/work
 | `src/halaman_lembaga.js` | Halaman buatan organisasi dan METI Wilayah |
 | `src/meti_wilayah.js` | Status METI Wilayah dan pengajuan pembentukan |
 | `src/wilayah_kelola.js` | Data wilayah yang diunggah pengurus provinsi |
+| `src/wilayah_lengkap.js` | Halaman wilayah lengkap: pengurus dan masa jabatan, laporan kegiatan, angka daerah, dokumen, isu daerah, status SK, muat massal wilayah |
 | `src/riwayat.js` | Riwayat hubungan dengan METI (lapis pengurus) |
 | `src/ikuti.js` | Ikuti entitas, ringkasan mingguan, status regulasi |
 | `src/kerja.js` | Lowongan hijau dan minat pelamar |
@@ -130,8 +131,34 @@ Satu berkas satu urusan. Modul rute mengekspor `rute` lalu digabung di `src/work
 | `src/trafik.js` | Beacon kunjungan per sesi |
 | `src/saran.js` | Saran pengguna |
 | `src/wa.js` | Pintu bot WhatsApp, bersecret, tanpa sesi |
+| `src/persuratan.js` | Surat bernomor, surat masuk, disposisi, templat, arsip |
+| `src/sekretariat.js` | Persetujuan Ketua Umum, verifikasi surat, perwakilan, barang, akun resmi, laporan |
+| `src/urai_undangan.js` | Usulan tanggal dan tempat dari teks undangan |
+| `src/pengurus.js` | Jabatan menurut SK, usul kursi, nonaktif dan keberatan |
+| `src/surat_templat_isi.js` | Teks templat surat bawaan |
+| `src/anggota_basis.js` | Muat basis dan calon anggota, angka resmi, akun massal |
+| `src/anggota_layanan.js` | Tagihan iuran, hak suara, manfaat mitra, peran, calon pengurus |
+| `src/unit.js` | Profil dan pimpinan unit, muat massal unit |
+| `src/proker.js` | Program kerja unit dan buktinya |
+| `src/tindak_lanjut.js` | Tugas tindak lanjut, rapor bulanan, percontohan, draf berita, tanya pakar |
+| `src/adart.js` | AD dan ART, catatan pasal, kewajiban |
+| `src/kalender_gabungan.js` | Satu kalender dari semua sumber |
+| `src/ruang_acara.js` | Ruang acara: tim, sesi, undangan, tugas, dokumen, risalah, setoran, muat massal |
+| `src/acara_sponsor.js` | Sponsor, booth, dan kewajiban per ruang acara (khusus keuangan) |
+| `src/pengingat.js` | Pengingat acara, kalender ICS, dan antrean WhatsApp |
+| `src/naskah_kebijakan.js` | Naskah kebijakan, izin penulis, nomor seri, kliping, dan muat massalnya |
+| `src/mitra.js` | Register mitra, hubungan, logo berizin, permintaan kerja sama masuk, dan muat massalnya |
+| `src/isian.js` | Isian data berskema dan peninjauannya |
+| `src/isian_saji.js` | Menggabungkan isian terbit ke JSON saat disajikan |
+| `src/arsip.js` | Arsip dokumen internal dan berkas resmi |
+| `src/kotak_aman.js` | Kotak aman: berkas identitas terenkripsi, catatan akses, hapus otomatis harian |
+| `src/galeri_album.js` | Album foto per acara |
+| `src/sponsor.js` | Halaman sponsor dan minat sponsor |
+| `src/wilayah_admin.js` | Rute admin METI Wilayah, dibatasi provinsi akun |
+| `src/iklan.js` | Iklan yang dikelola admin, hitungan tayang dan klik |
+| `src/baca_artikel.js` | Jumlah dibaca artikel Siaran pers |
 
-`src/hak/inti.js` memuat peran, `MATRIKS`, klausa cakupan, sesi, laju, dan sapu. Berkas domain di `src/hak/`: `acara_materi.js`, `admin.js`, `ai.js`, `akademi.js`, `akun.js`, `anggota.js`, `beranda.js`, `direktori_anggota.js`, `diskusi.js`, `event.js`, `event_usul.js`, `halaman_lembaga.js`, `hukum.js`, `ikuti.js`, `iuran.js`, `iuran_ingat.js`, `jejaring.js`, `kas.js`, `keamanan.js`, `kerja.js`, `kesehatan.js`, `keyakinan.js`, `kiriman.js`, `klaim.js`, `klub.js`, `konsultasi.js`, `kotak.js`, `kta.js`, `lalin.js`, `langganan.js`, `macet.js`, `meti_wilayah.js`, `naskah.js`, `org.js`, `pendaftaran.js`, `pengumuman.js`, `perkenalan.js`, `pesan.js`, `pokja.js`, `profil.js`, `pustaka.js`, `rilis.js`, `roadmap.js`, `ruang_kerja.js`, `saran.js`, `setoran.js`, `sikap.js`, `sosmed.js`, `statistik.js`, `suara.js`, `surat.js`, `surel.js`, `surel_keluar.js`, `survei.js`, `totp.js`, `trafik.js`, `tulisan.js`, `wilayah.js`. Domain mengimpor inti, inti tidak mengimpor domain, dan modul lain hanya mengimpor `./hak.js`.
+`src/hak/inti.js` memuat peran, `MATRIKS`, klausa cakupan, sesi, laju, dan sapu. Berkas domain di `src/hak/`: `acara_materi.js`, `acara_sponsor.js`, `adart.js`, `admin.js`, `ai.js`, `akademi.js`, `akun.js`, `anggota.js`, `anggota_basis.js`, `anggota_layanan.js`, `beranda.js`, `direktori_anggota.js`, `diskusi.js`, `event.js`, `event_usul.js`, `halaman_lembaga.js`, `hukum.js`, `ikuti.js`, `iuran.js`, `iuran_ingat.js`, `isian.js`, `kalender_gabungan.js`, `jejaring.js`, `kas.js`, `keamanan.js`, `kerja.js`, `kesehatan.js`, `keyakinan.js`, `kiriman.js`, `klaim.js`, `klub.js`, `konsultasi.js`, `kotak.js`, `kta.js`, `lalin.js`, `langganan.js`, `macet.js`, `meti_wilayah.js`, `naskah.js`, `org.js`, `pendaftaran.js`, `pengingat.js`, `pengumuman.js`, `perkenalan.js`, `persuratan.js`, `pesan.js`, `pokja.js`, `profil.js`, `proker.js`, `pustaka.js`, `rilis.js`, `roadmap.js`, `ruang_acara.js`, `ruang_kerja.js`, `saran.js`, `setoran.js`, `sikap.js`, `sosmed.js`, `statistik.js`, `suara.js`, `surat.js`, `surel.js`, `surel_keluar.js`, `survei.js`, `tindak_lanjut.js`, `totp.js`, `trafik.js`, `tulisan.js`, `unit.js`, `wilayah.js`. Domain mengimpor inti, inti tidak mengimpor domain, dan modul lain hanya mengimpor `./hak.js`, `naskah_kebijakan.js`, `mitra.js`.
 
 ## 3. Daftar rute API
 
@@ -468,6 +495,25 @@ Arti kolom Gerbang:
 | POST | `/api/admin/wilayah-akun` | admin, super |
 | DELETE | `/api/admin/wilayah-akun/:id` | admin, super |
 
+### `src/wilayah_lengkap.js`
+
+| Metode | Jalur | Gerbang |
+| --- | --- | --- |
+| GET | `/api/meti-wilayah/:kode/lengkap` | masuk |
+| GET | `/api/meti-wilayah/:kode/kelola` | admin wilayah provinsi itu, admin, super |
+| POST, PATCH | `/api/meti-wilayah/:kode/jabatan` | admin wilayah provinsi itu, admin, super |
+| POST | `/api/meti-wilayah/:kode/laporan` | pengurus provinsi itu yang masa jabatannya berjalan, admin wilayah, admin, super |
+| POST | `/api/meti-wilayah/:kode/laporan/:id/putus` | admin wilayah provinsi itu, admin, super |
+| POST | `/api/meti-wilayah/laporan/:id/berkas` | pengirim selagi menunggu, pengelola |
+| GET | `/api/meti-wilayah/laporan/berkas/:id` | masuk, hanya laporan yang disetujui |
+| POST | `/api/meti-wilayah/:kode/angka`, `/angka/:id/tarik` | admin wilayah provinsi itu, admin, super |
+| POST | `/api/meti-wilayah/:kode/arsip`, `/arsip/:id/tarik` | admin wilayah provinsi itu, admin, super; jenis SK hanya admin dan super |
+| GET | `/api/meti-wilayah/arsip/:id` | masuk |
+| POST, PATCH | `/api/meti-wilayah/:kode/isu`, `/isu/:id/tarik` | admin wilayah provinsi itu, admin, super |
+| GET, POST | `/api/admin/muat/wilayah`, `/:id/batal` | admin, super |
+
+Provinsi admin wilayah selalu dibaca `lingkupWilayah()`; kode di alamat hanya memilih halaman. `hak.wilayahJabatanBerakhir(env, { hari })` dibaca modul pengingat (bawaan 183 hari sebelum masa jabatan berakhir).
+
 ### `src/daftar.js`
 
 | Metode | Jalur | Gerbang |
@@ -718,6 +764,42 @@ Arti kolom Gerbang:
 | GET | `/api/klub/agregat` | masuk |
 | GET | `/api/admin/klub` | admin, super |
 | POST | `/api/admin/klub/:id/:aksi` | admin, super |
+
+### `src/naskah_kebijakan.js`
+
+| Metode | Jalur | Gerbang |
+| --- | --- | --- |
+| GET | `/api/naskah-kebijakan` | masuk |
+| GET | `/api/naskah-kebijakan/:id` | masuk |
+| GET | `/api/naskah-kebijakan/:id/berkas` | masuk |
+| POST | `/api/admin/naskah-kebijakan` | admin, super |
+| PATCH | `/api/admin/naskah-kebijakan/:id` | admin, super |
+| POST | `/api/admin/naskah-kebijakan/:id/berkas` | admin, super |
+| POST | `/api/admin/naskah-kebijakan/:id/izin` | admin, super |
+| GET | `/api/kliping` | masuk |
+| POST | `/api/admin/kliping` | admin, super |
+| PATCH | `/api/admin/kliping/:id` | admin, super |
+| GET | `/api/admin/muat/naskah-kebijakan` | admin, super |
+| POST | `/api/admin/muat/naskah-kebijakan` | admin, super |
+| POST | `/api/admin/muat/naskah-kebijakan/:id/batal` | admin, super |
+| GET | `/api/admin/muat/kliping` | admin, super |
+| POST | `/api/admin/muat/kliping` | admin, super |
+| POST | `/api/admin/muat/kliping/:id/batal` | admin, super |
+
+### `src/mitra.js`
+
+| Metode | Jalur | Gerbang |
+| --- | --- | --- |
+| GET | `/api/mitra` | masuk |
+| GET | `/api/mitra/logo/:id` | masuk |
+| POST | `/api/mitra/ajakan` | masuk |
+| GET | `/api/admin/mitra` | admin, super |
+| PUT | `/api/admin/mitra/:tabel/:id` | admin, super |
+| POST | `/api/admin/mitra/:id/logo` | admin, super |
+| POST | `/api/admin/mitra/masuk/:id` | admin, super |
+| GET | `/api/admin/muat/mitra` | admin, super |
+| POST | `/api/admin/muat/mitra` | admin, super |
+| POST | `/api/admin/muat/mitra/:id/batal` | admin, super |
 
 ### `src/setoran.js`
 
@@ -1086,6 +1168,7 @@ Nama saja. Nilai disimpan lewat `npx wrangler secret put <NAMA>`, lokal di `.dev
 | `IP_SALT` | hash IP dan cadangan rahasia lain | wajib; rute berbatas laju menjawab 503 |
 | `ICS_RAHASIA`, `KTA_RAHASIA`, `PUSTAKA_RAHASIA`, `EVENT_RAHASIA` | tanda tangan tautan kalender, kartu, unduhan, acara | jatuh ke nama berikutnya lalu `IP_SALT` |
 | `TOTP_RAHASIA` | enkripsi rahasia dua langkah; jangan diganti sesudah ada akun ber-TOTP | dua langkah mati |
+| `KOTAK_RAHASIA` | enkripsi berkas identitas di kotak aman, paling sedikit 32 karakter; jangan diganti selama masih ada berkas | kotak aman mati |
 | `TOTP_LONGGAR` | `1` mematikan kewajiban dua langkah admin | paksaan berlaku |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | masuk dengan Google | tombol Google tidak tampil |
 | `MIDTRANS_SERVER_KEY`, `MIDTRANS_PRODUKSI` | iuran daring | hanya bukti transfer |

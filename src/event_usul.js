@@ -44,6 +44,25 @@ async function bacaIsi(req, env) {
 }
 const slugBaru = (judul) => `u-${judul.toLowerCase().normalize("NFKD").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 48).replace(/-$/, "") || "event"}-${acak(5)}`;
 
+// Dipakai rute pusat (prov null) dan admin wilayah (src/wilayah_admin.js).
+export async function eventUsulPosterRute(env, akun, p, prov = null) {
+  const f = await hak.eventUsulPoster(env, akun, idSah(p), prov), o = f && env.BERKAS && (await env.BERKAS.get(f.poster));
+  return o ? new Response(o.body, { headers: { ...PRIVAT, "content-type": f.poster_tipe, "content-disposition": "inline", "x-content-type-options": "nosniff", "content-security-policy": "default-src 'none'; sandbox" } }) : gagal("tidak_ditemukan");
+}
+export async function eventUsulAntreanRute(req, env, akun, prov = null) {
+  const q = new URL(req.url).searchParams;
+  return json(await hak.eventUsulAdmin(env, akun, pilih(q.get("status") || "menunggu", hak.EVENT_USUL_STATUS), q.get("hal") ?? 1, prov), 200, PRIVAT);
+}
+// versi = versi yang dibaca admin di daftar.
+export async function eventUsulPutusRute(req, env, akun, p, prov = null) {
+  const id = idSah(p), b = await bacaBody(req, 2048);
+  hanyaKunci(b, ["putusan", "alasan", "versi"]);
+  const putusan = pilih(b.putusan, ["setuju", "tolak", "cabut"]), alasan = teks(b.alasan, 500, { baris: true });
+  if (!Number.isInteger(b.versi) || (putusan !== "setuju" && !alasan)) throw SALAH();
+  const r = await hak.eventUsulPutus(env, akun, id, { putusan, alasan: putusan === "setuju" ? null : alasan, versi: b.versi }, prov);
+  return r.ubah === 0 ? gagal("konflik") : hasil(r.ubah ? { ok: true } : r);
+}
+
 export const rute = {
   // Event milik akun ini, semua status, dan organisasi yang ia kelola (pilihan "atas nama").
   "GET /api/event-usul": async (req, env, ctx, p) => {
@@ -78,8 +97,7 @@ export const rute = {
     return hasil(r.status ? { status: r.status } : r);
   },
   "GET /api/event-usul/:id/poster": async (req, env, ctx, p) => {
-    const f = await hak.eventUsulPoster(env, perlu(p), idSah(p)), o = f && env.BERKAS && (await env.BERKAS.get(f.poster));
-    return o ? new Response(o.body, { headers: { ...PRIVAT, "content-type": f.poster_tipe, "content-disposition": "inline", "x-content-type-options": "nosniff", "content-security-policy": "default-src 'none'; sandbox" } }) : gagal("tidak_ditemukan");
+    return eventUsulPosterRute(env, perlu(p), p);
   },
   "POST /api/event-usul/:id/kirim": async (req, env, ctx, p) => {
     const akun = perlu(p), id = idSah(p);
@@ -113,17 +131,6 @@ export const rute = {
     return json({ baris }, 200, PRIVAT);
   },
   "GET /api/event-usul/:id/peserta": async (req, env, ctx, p) => hasil(await hak.eventUsulPeserta(env, perlu(p), idSah(p))),
-  "GET /api/admin/event-usul": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM), q = new URL(req.url).searchParams;
-    return json(await hak.eventUsulAdmin(env, akun, pilih(q.get("status") || "menunggu", hak.EVENT_USUL_STATUS), q.get("hal") ?? 1), 200, PRIVAT);
-  },
-  // versi = versi yang dibaca admin di daftar.
-  "POST /api/admin/event-usul/:id": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM), id = idSah(p), b = await bacaBody(req, 2048);
-    hanyaKunci(b, ["putusan", "alasan", "versi"]);
-    const putusan = pilih(b.putusan, ["setuju", "tolak", "cabut"]), alasan = teks(b.alasan, 500, { baris: true });
-    if (!Number.isInteger(b.versi) || (putusan !== "setuju" && !alasan)) throw SALAH();
-    const r = await hak.eventUsulPutus(env, akun, id, { putusan, alasan: putusan === "setuju" ? null : alasan, versi: b.versi });
-    return r.ubah === 0 ? gagal("konflik") : hasil(r.ubah ? { ok: true } : r);
-  },
+  "GET /api/admin/event-usul": async (req, env, ctx, p) => eventUsulAntreanRute(req, env, perlu(p, ADM)),
+  "POST /api/admin/event-usul/:id": async (req, env, ctx, p) => eventUsulPutusRute(req, env, perlu(p, ADM), p),
 };

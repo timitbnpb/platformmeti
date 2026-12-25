@@ -83,8 +83,8 @@ function pasangTabel() {
 }
 
 /* ---------- eksibit ---------- */
-const ex = (id, ik, kunci, { judul, sub = "", isi, sumber = "", csv = false, kaki = "" }) =>
-  exHtml({ id, ikon: ik, topik: t(`tr.${kunci}.ey`), judulHtml: judul, subHtml: sub ? esc(sub) : esc(t(`tr.${kunci}.sub`)), aksiHtml: aksiHtml({ csv }) + sumber, isiHtml: isi, kakiHtml: kaki });
+const ex = (id, ik, kunci, { judul, sub = "", isi, sumber = "", csv = false, kaki = "", jendela = false }) =>
+  exHtml({ jendela, id, ikon: ik, topik: t(`tr.${kunci}.ey`), judulHtml: judul, subHtml: sub ? esc(sub) : esc(t(`tr.${kunci}.sub`)), aksiHtml: jendela ? "" : aksiHtml({ csv }) + sumber, isiHtml: isi, kakiHtml: kaki });
 const tulis = (id, html) => { $(id).innerHTML = html; };
 const EST = () => " " + pil("an.est");
 const seg = (nama, opsi, aktif) => `<div class="jm-tab" role="tablist" aria-label="${esc(t("tr.metrik"))}" data-seg="${nama}">${opsi.map(([v, l, ik]) => `<button type="button" role="tab" data-v="${v}" aria-selected="${v === aktif}">${ikon(ik, 18)}<span>${esc(t(l))}</span></button>`).join("")}</div>`;
@@ -477,7 +477,7 @@ function tCelahData() {
 }
 function tCara() {
   return ex("cara", "metode", "cara", {
-    judul: esc(t("tr.cara.judul")),
+    jendela: true, judul: "",
     isi: `<ul class="jm-tr-cara">${["celah", "tambah", "dekomp", "fk", "emisi", "peta"].map((x) => `<li>${esc(t("tr.cara." + x))}</li>`).join("")}</ul><p class="jm-bantu">${esc(t("tr.cara.kutip", { tanggal: tanggal(D.tr.dibangun_pada, { gaya: "panjang" }) }))}</p>`,
   });
 }

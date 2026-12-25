@@ -46,7 +46,7 @@ function rangka() {
     ex({ id: "kyIndeks", ikon: "grafik", topik: t("ky.ey.indeks"), judulHtml: `<span id="kyJIndeks"></span>`, subHtml: esc(t("ky.s.indeks")), isiHtml: `<div id="kyIndeksIsi"></div>` }),
     ex({ id: "kyTren", ikon: "linimasa", topik: t("ky.ey.tren"), judulHtml: esc(t("ky.t.tren")) + " " + hip(), subHtml: esc(t("ky.s.tren")),
       aksiHtml: "", isiHtml: `<div class="ky-saring" id="kySaring"></div><div class="ky-grafik" id="kyTrenIsi"></div>` }),
-    ex({ id: "kyMetode", ikon: "metode", topik: t("ky.ey.metode"), judulHtml: esc(t("ky.t.metode")) + " " + hip(), subHtml: esc(t("ky.s.metode")),
+    ex({ jendela: true, id: "kyMetode", ikon: "metode", topik: t("ky.ey.metode"), judulHtml: esc(t("ky.t.metode")) + " " + hip(), subHtml: esc(t("ky.s.metode")),
       isiHtml: `<ul class="ky-met">${[1, 2, 3, 4].map((i) => `<li>${ikon(["kalkulator", "kunci", "perisai", "peringatan"][i - 1], 18)}<p>${esc(t("ky.m." + i, { n: D.n_min }))}</p></li>`).join("")}</ul>
         <div class="ky-taut">${BUTIR.map((k) => `<a class="jm-tbl jm-tbl-kecil ky-tk-${k}" href="${TAUT_BUTIR[k]}">${ikon(IK_BUTIR[k], 14)}<span>${esc(t("ky.b." + k))}</span></a>`).join("")}<a class="jm-tbl jm-tbl-kecil" href="/indeks">${ikon("grafik", 14)}<span>${esc(t("ky.taut.indeks"))}</span></a></div>` }),
   ].join("");

@@ -64,41 +64,47 @@ export function remahHtml(jalur) {
   return `<nav class="jm-remah" id="remah" aria-label="${esc(t("oj.remah"))}"><ol><li><a href="/">${ikon("beranda", 16)}<span>${esc(t("oj.r.beranda"))}</span></a></li>${grupHtml()}${tengahHtml()}${r.rinci ? kiniHtml("", true) : kiniHtml(nama(r.hal))}</ol></nav>`;
 }
 
-/* Sumber: ikon "!" dalam lingkaran, klik membuka catatan sumber (permintaan pemilik 7 Nov 2026).
+/* Sumber: ikon info dalam lingkaran. Klik membuka jendela bersama (inti/jendela.js); isi tetap di DOM untuk cetak, unduh, dan sitasi.
    isiHtml sudah di-escape oleh pemanggil. Pakai: sumberHtml(`${esc(teks)} <a href="...">...</a>`). */
 export const sumberHtml = (isiHtml, label = t("jm.sumber")) =>
-  `<span class="jm-sumber"><button type="button" class="jm-sumber-b" aria-expanded="false" aria-label="${esc(label)}" title="${esc(label)}">${ikon("info", 16)}</button><span class="jm-sumber-isi" role="note" hidden>${isiHtml}</span></span>`;
+  `<span class="jm-sumber"><button type="button" class="jm-sumber-b" aria-haspopup="dialog" aria-expanded="false" aria-label="${esc(label)}" title="${esc(label)}">${ikon("info", 16)}</button><span class="jm-sumber-isi" role="note" hidden>${isiHtml}</span></span>`;
+/* Pemicu jendela: tombol sumber dan <details data-jendela> (cara hitung). Modul jendela dimuat saat pertama dipakai.
+   <details data-jendela> tidak pernah terbuka di tempat: klik, tautan #jangkar ke dalamnya, dan "cari di halaman" semuanya membuka jendela. */
 if (typeof document !== "undefined" && !window.__jmSumber) {
   window.__jmSumber = true;
-  const tutup = (kec) =>
-    document
-      .querySelectorAll(".jm-sumber-b[aria-expanded=true]")
-      .forEach((b) => {
-        if (b !== kec) {
-          b.setAttribute("aria-expanded", "false");
-          b.nextElementSibling.hidden = true;
-        }
-      });
+  let cetak = false;
+  const SEL = "details[data-jendela]", semua = () => document.querySelectorAll(SEL);
+  // modul gagal dimuat (luring): isi tampil di tempat seperti dulu
+  const gagal = (el) => { if (el.matches(SEL)) { el.removeAttribute("data-jendela"); el.open = true; } else el.nextElementSibling.hidden = !el.nextElementSibling.hidden; };
+  const buka = (el) => import("/inti/jendela.js").then((m) => m.bukaJendela(el), () => gagal(el));
+  const diHash = (h) => { try { return h.length > 1 ? document.getElementById(decodeURIComponent(h.slice(1)))?.closest(SEL) : null; } catch { return null; } };
   document.addEventListener("click", (e) => {
-    const b = e.target.closest(".jm-sumber-b");
-    if (!b) {
-      if (!e.target.closest(".jm-sumber-isi")) tutup();
-      return;
-    }
-    const buka = b.getAttribute("aria-expanded") !== "true";
-    tutup(b);
-    b.setAttribute("aria-expanded", String(buka));
-    b.nextElementSibling.hidden = !buka;
+    const b = e.target.closest(`.jm-sumber-b, ${SEL} > summary`);
+    if (b) { e.preventDefault(); buka(b.matches("summary") ? b.parentElement : b); return; }
+    const a = e.target.closest("a[href*='#']"), d = a && a.origin + a.pathname + a.search === location.origin + location.pathname + location.search && diHash(a.hash);
+    if (d) { e.preventDefault(); history.replaceState(null, "", a.hash); buka(d); }
   });
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape") tutup();
-  });
+  document.addEventListener("toggle", (e) => { const d = e.target; if (!cetak && d.open && d.matches?.(SEL)) { d.open = false; buka(d); } }, true);
+  addEventListener("beforeprint", () => { cetak = true; for (const d of semua()) d.open = true; });
+  addEventListener("afterprint", () => { for (const d of semua()) d.open = false; cetak = false; });
+  // jangkar di alamat: isi halaman sering baru tergambar sesudah data datang, jadi dicoba beberapa kali
+  const keHash = (n) => { const h = globalThis.location?.hash || "", d = diHash(h); if (d) buka(d); else if (n < 12 && h.length > 1 && !document.getElementById(h.slice(1))) setTimeout(keHash, 500, n + 1); };
+  addEventListener("hashchange", () => keHash(12));
+  keHash(0);
 }
 
 /* Kepala seksi "exhibit" bersama. Semua argumen *Html sudah di-escape/dirakit aman oleh pemanggil.
-   exHtml({ id, ikon, topik, judulHtml, subHtml, aksiHtml, isiHtml, kakiHtml, tingkat: "h2"|"h3" }) */
+   exHtml({ id, ikon, topik, judulHtml, subHtml, aksiHtml, isiHtml, kakiHtml, tingkat: "h2"|"h3" })
+   jendela: true = seksi "Cara menghitung": yang tampil hanya tombol kecil "Cara hitung"; judul dan isinya dibuka di jendela bersama. */
 /** Sel pemilik proyek yang perusahaannya belum tercatat: PLN atau IPP menurut RUPTL, selain itu tanda hubung. */
 export const jenisPemilikHtml = (r) => `<span class="jm-bantu">${r.pemilik_jenis ? esc(t("pj.p." + r.pemilik_jenis + ".pendek")) : "-"}</span>`;
+/* seksi "Cara hitung": yang tampil hanya tombol kecil; judul dan isinya dibuka di jendela bersama. Argumen *Html sudah aman dari pemanggil. */
+const jendelaSeksiHtml = (kelas, id, ik, h, judulHtml, subHtml, isiHtml, kakiHtml) =>
+  `<details class="jm-jd-p${kelas ? " " + esc(kelas) : ""}"${id ? ` id="${esc(id)}"` : ""} data-jendela><summary>${ikon(ik || "metode", 16)}<span>${esc(t("bukti.cara"))}</span></summary>`
+  + (judulHtml.trim() ? "<" + h + ' class="jm-jd-j">' + judulHtml + "</" + h + ">" : "")
+  + (subHtml.trim() ? '<p class="jm-ex-sub">' + subHtml + "</p>" : "")
+  + '<div class="jm-ex-bd">' + isiHtml + "</div>"
+  + (kakiHtml ? '<footer class="jm-jd-kaki">' + kakiHtml + "</footer>" : "") + "</details>";
 export const exHtml = ({
   id = "",
   ikon: ik = "",
@@ -110,8 +116,10 @@ export const exHtml = ({
   kakiHtml = "",
   tingkat = "h2",
   kelas = "",
-}) =>
-  `<section class="jm-ex${kelas ? " " + esc(kelas) : ""}"${id ? ` id="${esc(id)}"` : ""}><header class="jm-ex-hd"><div class="jm-ex-teks">${topik && esc(topik) !== judulHtml ? `<span class="jm-ex-ey">${ik ? ikon(ik, 14) : ""}${esc(topik)}</span>` : ""}<${tingkat} class="jm-ex-j">${judulHtml}</${tingkat}>${subHtml ? `<p class="jm-ex-sub">${subHtml}</p>` : ""}</div>${aksiHtml ? `<div class="jm-ex-aksi">${aksiHtml}</div>` : ""}</header><div class="jm-ex-bd">${isiHtml}</div>${kakiHtml ? `<footer class="jm-ex-ft">${kakiHtml}</footer>` : ""}</section>`;
+  jendela = false,
+}) => jendela
+  ? jendelaSeksiHtml(kelas, id, ik, tingkat === "h3" ? "h3" : "h2", judulHtml, subHtml, isiHtml, kakiHtml + aksiHtml)
+  : `<section class="jm-ex${kelas ? " " + esc(kelas) : ""}"${id ? ` id="${esc(id)}"` : ""}><header class="jm-ex-hd"><div class="jm-ex-teks">${topik && esc(topik) !== judulHtml ? `<span class="jm-ex-ey">${ik ? ikon(ik, 14) : ""}${esc(topik)}</span>` : ""}<${tingkat} class="jm-ex-j">${judulHtml}</${tingkat}>${subHtml ? `<p class="jm-ex-sub">${subHtml}</p>` : ""}</div>${aksiHtml ? `<div class="jm-ex-aksi">${aksiHtml}</div>` : ""}</header><div class="jm-ex-bd">${isiHtml}</div>${kakiHtml ? `<footer class="jm-ex-ft">${kakiHtml}</footer>` : ""}</section>`;
 
 /* Urut global (pemilik 7 Nov 2026: SEMUA tabel bisa diurutkan). Tiap table.jm-tabel yang belum punya button.jm-urut
    dan tidak bertanda data-urut="tidak" mendapat tombol urut di tiap th; urut di DOM (tbody) per kolom.

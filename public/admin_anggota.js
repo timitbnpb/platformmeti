@@ -1,6 +1,8 @@
 /* /admin: tab Anggota METI. Data pribadi: dimuat dari /api/admin/anggota-meti (hanya pengurus ke atas), disaring dan diurut di peramban.
-   Cari, chip saringan, urut, halaman (50 baris), pilih banyak, dan CSV diurus tabel bersama (admin_tabel.js). */
-import { t, ada } from "/i18n.js";
+   Cari, chip saringan, urut, halaman (50 baris), pilih banyak, dan CSV diurus tabel bersama (admin_tabel.js).
+   Admin dan super mendapat lima bagian (SURAT-ANGGOTA-UNIT.md §4): Daftar, Muat data, Calon anggota, Akun, Angka resmi. Kurator hanya melihat Daftar.
+   INP: bagian aktif berubah seketika; isi bagian menyusul lewat nanti(). */
+import { t, ada, kamusMalas } from "/i18n.js";
 import { esc, api, nanti, hantuHtml, galatHtml, galatTeks, ikon } from "/inti/umum.js";
 import { pasangTabel } from "/admin_tabel.js";
 import { namaBaku } from "/inti/nama_baku.js";
@@ -11,13 +13,44 @@ const JENIS = ["individu", "utama", "perusahaan", "organisasi", "koperasi", "bar
 const ORG = ["utama", "perusahaan", "organisasi", "koperasi"];
 const aman = (u) => (/^https?:\/\//i.test(u) ? u : "");
 const awal = (n) => String(n || "").replace(/^(pt|cv|ud)\.?\s+/i, "").split(/\s+/).filter(Boolean).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
-const STATUS = ["aktif", "tidak-ditemukan", "nonaktif"];
+const STATUS = ["aktif", "pasif", "tidak-ditemukan", "nonaktif", "wafat"];
+/* bagian selain Daftar dimuat saat dibuka, bersama kamusnya: pembaca Excel dan layar kelola tidak ikut diunduh tab lain */
+const muatModul = () => Promise.all([import("/admin_anggota_muat.js"), kamusMalas("/admin_anggota_muat.js")]).then(([m]) => m);
+const kelolaModul = () => Promise.all([import("/admin_anggota_kelola.js"), kamusMalas("/admin_anggota_kelola.js")]).then(([m]) => m);
+const BAGIAN = [["daftar", "direktori", async () => daftarAnggota], ["muat", "unggah", () => muatModul().then((m) => m.panelMuat)], ["calon", "daftar2", () => kelolaModul().then((m) => m.panelCalon)],
+  ["akun", "kunci", () => kelolaModul().then((m) => m.panelAkunMassal)], ["angka", "grafik", () => kelolaModul().then((m) => m.panelAngka)]];
+
+export function panelAnggota(panel, o) {
+  if (!o.boleh) return daftarAnggota(panel, o);
+  const dariUrl = new URLSearchParams(location.search).get("bagian");
+  panel.innerHTML = `<div class="jm-tab jm-tab-rata" role="tablist" aria-label="${esc(t("akg.tab"))}">${BAGIAN.map(([k, ik]) => `<button type="button" role="tab" data-akg-bagian="${esc(k)}" aria-selected="false">${ikon(ik, 16)}<span>${esc(t("akg.t." + k))}</span></button>`).join("")}</div><div data-akg-host></div>`;
+  const host = panel.querySelector("[data-akg-host]");
+  function buka(k) {
+    for (const b of panel.querySelectorAll("[data-akg-bagian]")) b.setAttribute("aria-selected", String(b.dataset.akgBagian === k)); // chrome urgent
+    const q = new URLSearchParams(location.search);
+    q.set("bagian", k);
+    history.replaceState(null, "", location.pathname + "?" + q);
+    // wadah baru tiap pindah bagian: pendengar bagian lama ikut terbuang
+    const isi = document.createElement("div");
+    host.replaceChildren(isi);
+    if (k !== "daftar") isi.innerHTML = hantuHtml(4);
+    BAGIAN.find((x) => x[0] === k)[2]().then((bagian) => { if (isi.isConnected) { isi.replaceChildren(); bagian(isi, { ...o, buka }); } }, () => { if (isi.isConnected) isi.innerHTML = galatHtml("jaringan"); });
+  }
+  let kini = null;
+  panel.addEventListener("click", (e) => {
+    const b = e.target.closest("[data-akg-bagian]");
+    if (b && b.getAttribute("aria-selected") !== "true") { kini = b.dataset.akgBagian; buka(kini); }
+    else if (e.target.closest('[data-akg-host] > div > .jm-galat [data-aksi="ulang"]')) buka(kini); // modul bagian gagal dimuat
+  });
+  kini = BAGIAN.some((x) => x[0] === dariUrl) ? dariUrl : "daftar";
+  buka(kini);
+}
 
 // nilai iuran di data: "1", "Sudah", "FREE", nomor seri tanggal bayar; kosong, "0", atau nomor telepon nyasar = belum
 const bayar = (r, th) => { const v = r.iuran && r.iuran[th]; return v != null && v !== "" && v !== 0 && v !== "0" && !/\s\d/.test(String(v)); };
 const label = (awalan, v) => (ada(awalan + v) ? t(awalan + v) : v || "");
 
-export function panelAnggota(panel, { boleh, kabari }) {
+function daftarAnggota(panel, { boleh, kabari }) {
   const S = { semua: null, konfirm: null, ctl: null, tampilNo: true };
   let tabel = null;
   const $ = (id) => panel.querySelector("#" + id);
@@ -41,7 +74,7 @@ export function panelAnggota(panel, { boleh, kabari }) {
     } catch (e) {
       if (e.name === "AbortError") return;
       tabel = null;
-      host.innerHTML = galatHtml(e.kode || "umum");
+      host.innerHTML = boleh && ["tidak_ditemukan", "tidak-ada"].includes(e.kode) ? `<div class="jm-kosong">${ikon("info", 32)}<p>${esc(t("akg.daftar_kosong"))}</p><button type="button" class="jm-tbl" data-akg-bagian="muat">${ikon("unggah", 16)}<span>${esc(t("akg.t.muat"))}</span></button></div>` : galatHtml(e.kode || "umum");
       return;
     }
     nanti(() => (tabel ? tabel.perbarui(S.semua) : rangka()));
@@ -89,7 +122,7 @@ export function panelAnggota(panel, { boleh, kabari }) {
     ];
     return baris.length ? garisKontak(baris) : `<span class="jm-adm-mati" title="${esc(t("adm.anggota.kontak_kosong"))}">-</span>`;
   };
-  const statusTd = (r) => `<span class="jm-pil ${r.status === "aktif" ? "jm-pil-ok" : r.status === "nonaktif" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(label("adm.anggota.status.", r.status))}</span>`;
+  const statusTd = (r) => `<span class="jm-pil ${r.status === "aktif" ? "jm-pil-ok" : r.status === "nonaktif" || r.status === "wafat" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(label("adm.anggota.status.", r.status))}</span>`;
   const situsTd = (r) => (r.situs || []).map(aman).filter(Boolean).slice(0, 2).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer" aria-label="${esc(t("adm.anggota.k.situs"))}" title="${esc(u)}">${ikon("tautan", 18)}</a>`).join("") || "-";
   const aksiTd = (r) => (S.konfirm === r._i
     ? `<span class="jm-adm-konfirm" role="alert">${esc(t("adm.anggota.hapus_tanya", { nama: r.nama }))}<button type="button" class="jm-tbl jm-tbl-kecil jm-tbl-bahaya" data-m="hapus-ya" data-i="${r._i}">${esc(t("adm.anggota.hapus_ya"))}</button><button type="button" class="jm-tbl jm-tbl-kecil" data-m="hapus-batal">${esc(t("jm.batal"))}</button></span>`

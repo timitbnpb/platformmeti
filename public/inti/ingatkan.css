@@ -1,0 +1,27 @@
+/* Dialog "Ingatkan saya" dan pengaturan pengingat (inti/ingatkan.js), dipakai /kalender dan /acara. Hanya token tema; kelas .ing-*. */
+dialog.jm-dlg.ing-dlg{width:min(640px,calc(100vw - 24px));max-height:calc(100dvh - 24px);overflow:auto;overscroll-behavior:contain;padding:24px;gap:16px}
+dialog.ing-dlg[open]{display:grid}
+.ing-dlg::backdrop{overflow:hidden;overscroll-behavior:contain}
+.ing-kepala{display:flex;align-items:flex-start;justify-content:space-between;gap:12px}
+.ing-kepala h2{margin:0;font:700 var(--t-h2)/var(--lh-judul) var(--display);color:var(--head)}
+.ing-dlg .jm-tbl{min-height:var(--target)}
+.ing-bag{display:grid;gap:10px;padding-top:16px;border-top:1px solid var(--line-cell)}
+.ing-bag h3{margin:0;font:700 var(--t-body)/1.3 var(--font);color:var(--head);overflow-wrap:anywhere}
+.ing-bag p{margin:0}
+.ing-aksi{align-items:center}
+.ing-saluran,.ing-daftar{list-style:none;margin:0;padding:0;display:grid}
+.ing-saluran>li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 0;border-top:1px solid var(--line-cell)}
+.ing-saluran>li:first-child{border-top:0;padding-top:0}
+.ing-saluran>li>.jm-bantu,.ing-wa{grid-column:1/-1}
+.ing-saluran .jm-cek{display:flex;align-items:center;gap:10px;min-height:var(--target);cursor:pointer}
+.ing-saluran .jm-cek input{width:20px;height:20px;margin:0;flex:none;accent-color:var(--accent)}
+.ing-saluran .jm-cek span{display:inline-flex;align-items:center;gap:8px}
+.ing-wa,.ing-tautan{display:flex;flex-wrap:wrap;gap:8px}
+.ing-wa .jm-isian,.ing-tautan .jm-isian{flex:1 1 200px;min-width:0}
+.ing-daftar>li{display:grid;gap:2px;padding:8px 0;border-top:1px solid var(--line-cell)}
+.ing-daftar>li:first-child{border-top:0}
+.ing-daftar a{color:var(--accent);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.ing-daftar a:hover{text-decoration:underline}
+.ing-daftar small{font:400 var(--t-kecil)/1.4 var(--font);color:var(--ink2)}
+.ing-pemicu{display:flex;justify-content:flex-end;margin:12px 0 0}
+.ing-pemicu .jm-tbl{min-height:var(--target)}

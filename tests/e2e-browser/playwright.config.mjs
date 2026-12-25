@@ -22,6 +22,8 @@ export default defineConfig({
     { name: "potensi", testMatch: "potensi.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "laut", testMatch: "laut.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "anggaran", testMatch: "anggaran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "isian", testMatch: "isian.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
+    { name: "surat", testMatch: "surat-anggota-unit.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "pwa", testMatch: "pwa.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "peta-startup", testMatch: "peta_startup.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },
     { name: "ukuran", testMatch: "ukuran.spec.mjs", dependencies: ["chromium"], use: { browserName: "chromium" } },

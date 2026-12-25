@@ -590,6 +590,9 @@ try {
   const kid = new URLSearchParams(location.search).get("klaim");
   if (kid && S.klaim === null) orangData().then((b) => { const o = b.find((x) => x.id === kid); if (o) { Z.klaim = { id: o.id, nama: o.nama, bukti: "" }; gambarSamping(); $("kNama")?.scrollIntoView({ block: "center" }); } }).catch(() => {});
   else if (S.klaim) orangData().then(gambarSamping).catch(() => {});
+  // peran dan keahlian anggota (SURAT-ANGGOTA-UNIT.md §4): bagian sendiri di bawah profil, dimuat sesudah profil tampil
+  import("/peran_anggota.js").then((m) => m.pasangPeranSaya($("pfPeran"))).catch(() => {});
+  import("/kotak_aman.js").then((m) => m.pasangKotakAman($("pfKotak"))).catch(() => {});
 } catch (e) {
   panel.innerHTML = `<div class="jm-galat" role="alert">${ikon("peringatan", 32)}<p>${esc(e.status === 503 ? t("pf.belum_aktif") : galatTeks(e.kode))}</p></div>`;
 }

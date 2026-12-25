@@ -41,6 +41,32 @@ export function periksaSetoran(f) {
   };
 }
 
+// Dipakai rute pusat (prov null) dan admin wilayah (src/wilayah_admin.js, prov dari hak.lingkupWilayah).
+export async function setoranBerkasRute(env, akun, p, prov = null) {
+  if (!RE_ID.test(p.params.id) || !env.BERKAS) return gagal("tidak_ditemukan");
+  const r = await hak.setoranBerkas(env, akun, Number(p.params.id), prov);
+  const o = r && (await env.BERKAS.get(r.kunci));
+  if (!o) return gagal("tidak_ditemukan");
+  return new Response(o.body, { headers: { ...PRIVAT, "content-type": CT[r.tipe], "content-disposition": disposisi(`${r.judul}.${r.tipe}`), "x-content-type-options": "nosniff", "content-security-policy": "default-src 'none'; sandbox" } });
+}
+export async function setoranAntreanRute(req, env, akun, prov = null) {
+  const s = new URL(req.url).searchParams;
+  return json(await hak.setoranAntrean(env, akun, s.get("status") || "menunggu", halaman(s.get("hal")), prov), 200, PRIVAT);
+}
+// { aksi: "setuju", judul?, jenis?, topik? } | { aksi: "tolak", alasan } | { aksi: "cabut", alasan } (sudah disetujui)
+export async function setoranPutusRute(req, env, akun, p, prov = null) {
+  if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
+  const b = await bacaBody(req, 4096);
+  hanyaKunci(b, ["aksi", "alasan", "judul", "jenis", "topik"]);
+  const aksi = pilih(b.aksi, ["setuju", "tolak", "cabut"]);
+  const d = aksi === "setuju"
+    ? { status: "disetujui", judul: b.judul == null ? null : judulSah(b.judul), jenis: pilih(b.jenis, hak.SETORAN_JENIS, false), topik: pilih(b.topik, TEKNOLOGI, false) }
+    : { status: "ditolak", alasan: teks(b.alasan, 500, { wajib: true }), cabut: aksi === "cabut" };
+  const r = await hak.setoranPutus(env, akun, Number(p.params.id), d, prov);
+  if (r.ada === false) return gagal("tidak_ditemukan");
+  return r.sudah ? gagal("konflik") : json({ ok: true }, 200, PRIVAT);
+}
+
 export const rute = {
   "GET /api/setoran": async (req, env, ctx, p) => {
     const akun = perlu(p), s = new URL(req.url).searchParams;
@@ -77,12 +103,7 @@ export const rute = {
   },
 
   "GET /api/setoran/:id/berkas": async (req, env, ctx, p) => {
-    const akun = perlu(p);
-    if (!RE_ID.test(p.params.id) || !env.BERKAS) return gagal("tidak_ditemukan");
-    const r = await hak.setoranBerkas(env, akun, Number(p.params.id));
-    const o = r && (await env.BERKAS.get(r.kunci));
-    if (!o) return gagal("tidak_ditemukan");
-    return new Response(o.body, { headers: { ...PRIVAT, "content-type": CT[r.tipe], "content-disposition": disposisi(`${r.judul}.${r.tipe}`), "x-content-type-options": "nosniff", "content-security-policy": "default-src 'none'; sandbox" } });
+    return setoranBerkasRute(env, perlu(p), p);
   },
 
   "DELETE /api/setoran/:id": async (req, env, ctx, p) => {
@@ -95,24 +116,6 @@ export const rute = {
     return json({ ok: true }, 200, PRIVAT);
   },
 
-  "GET /api/admin/setoran": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM), s = new URL(req.url).searchParams;
-    return json(await hak.setoranAntrean(env, akun, s.get("status") || "menunggu", halaman(s.get("hal"))), 200, PRIVAT);
-  },
-
-  // { aksi: "setuju", judul?, jenis?, topik? } | { aksi: "tolak", alasan } | { aksi: "cabut", alasan } (sudah disetujui)
-  "POST /api/admin/setoran/:id": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
-    if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
-    const b = await bacaBody(req, 4096);
-    hanyaKunci(b, ["aksi", "alasan", "judul", "jenis", "topik"]);
-    const aksi = pilih(b.aksi, ["setuju", "tolak", "cabut"]);
-    const d = aksi === "setuju"
-      ? { status: "disetujui", judul: b.judul == null ? null : judulSah(b.judul), jenis: pilih(b.jenis, hak.SETORAN_JENIS, false), topik: pilih(b.topik, TEKNOLOGI, false) }
-      : { status: "ditolak", alasan: teks(b.alasan, 500, { wajib: true }), cabut: aksi === "cabut" };
-    const r = await hak.setoranPutus(env, akun, Number(p.params.id), d);
-    if (r.ada === false) return gagal("tidak_ditemukan");
-    if (r.sudah) return gagal("konflik");
-    return json({ ok: true }, 200, PRIVAT);
-  },
+  "GET /api/admin/setoran": async (req, env, ctx, p) => setoranAntreanRute(req, env, perlu(p, ADM)),
+  "POST /api/admin/setoran/:id": async (req, env, ctx, p) => setoranPutusRute(req, env, perlu(p, ADM), p),
 };

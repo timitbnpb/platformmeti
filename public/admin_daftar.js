@@ -13,11 +13,12 @@ const KUNCI_ATUR = ["iuran_pelajar", "iuran_individu", "iuran_ngo", "iuran_usaha
 const PIL_BAYAR = { belum: "jm-pil-bad", menunggu: "jm-pil-warn", lunas: "jm-pil-ok" };
 const PIL_BUKTI = { menunggu: "jm-pil-warn", diterima: "jm-pil-ok", ditolak: "jm-pil-bad" };
 
-export function panelPersetujuan(panel, { boleh = false } = {}) {
+/** wilayah = admin METI Wilayah (dasar /api/wilayah/admin/pendaftaran): bukti iuran dan foto tetap di pusat, setujui hanya bila lunas. */
+export function panelPersetujuan(panel, { boleh = false, dasar = "/api/admin/pendaftaran", wilayah = false } = {}) {
   const awalStatus = new URLSearchParams(location.search).get("s");
   const S = { status: STATUS.includes(awalStatus) ? awalStatus : "menunggu", ctl: null, hitung: {} };
-  const bayarPil = (r) => `<span class="jm-pil ${PIL_BAYAR[r.bayar]}">${esc(t("pd.bayar." + r.bayar))}</span>${r.status === "disetujui" && r.tanpa_lunas ? ` <span class="jm-pil jm-pil-warn">${esc(t("pd.tanpa_lunas"))}</span>` : ""}`;
-  panel.innerHTML = `${kepalaTab("daftar", "pd.ey", "pd.j", "pd.d")}
+  const bayarPil = (r) => `<span class="jm-pil ${PIL_BAYAR[r.bayar]}">${esc(t("pd.bayar." + r.bayar))}</span>${r.status === "disetujui" && r.tanpa_lunas ? ` <span class="jm-pil jm-pil-warn">${esc(t("pd.tanpa_lunas"))}</span>` : ""}${r.perlu_tautan ? ` <span class="jm-pil jm-pil-warn">${esc(t("pd.perlu_tautan"))}</span>` : ""}`;
+  panel.innerHTML = `${kepalaTab("daftar", "pd.ey", "pd.j", wilayah ? "wa.pd.d" : "pd.d")}
     <div class="jm-tab pd-seg" role="tablist" aria-label="${esc(t("pd.status"))}">${STATUS.map((s) => `<button type="button" role="tab" data-s="${s}" aria-selected="${s === S.status}" tabindex="${s === S.status ? 0 : -1}">${esc(t("pd.st." + s))} <span class="pd-n" data-n="${s}"></span></button>`).join("")}</div>
     <div id="pdIsi" aria-live="polite"></div>
     ${boleh ? `<section class="jm-adm-kartu"><header class="jm-adm-kh">${ikon("kartu", 20)}<h3>${esc(t("pd.atur"))}</h3></header><div class="jm-adm-isi" id="pdAtur">${hantuHtml(2)}</div></section>` : ""}
@@ -45,7 +46,7 @@ export function panelPersetujuan(panel, { boleh = false } = {}) {
     S.ctl = new AbortController();
     isi.innerHTML = hantuHtml(4);
     try {
-      const d = await semuaHalaman((hal) => `/api/admin/pendaftaran?status=${S.status}&hal=${hal}`, { signal: S.ctl.signal });
+      const d = await semuaHalaman((hal) => `${dasar}?status=${S.status}&hal=${hal}`, { signal: S.ctl.signal });
       S.hitung = d.hitung || {};
       for (const el of panel.querySelectorAll("[data-n]")) el.textContent = angka(S.hitung[el.dataset.n] || 0);
       ubinKepala(panel, STATUS.map((x, i) => ({ ikon: ["lonceng", "centang", "silang"][i], nilai: S.hitung[x] || 0, label: t("pd.st." + x) })));
@@ -69,23 +70,23 @@ export function panelPersetujuan(panel, { boleh = false } = {}) {
     dlg.innerHTML = `<div class="pd-dlg-isi">${hantuHtml(4)}</div>`;
     if (!dlg.open) dlg.showModal();
     let d;
-    try { d = await api("/api/admin/pendaftaran/" + id); } catch (e) { dlg.innerHTML = `<div class="pd-dlg-isi">${pesanHtml("galat", galatTeks(e.kode || "umum"))}<button type="button" class="jm-tbl" data-d="tutup">${esc(t("pd.tutup"))}</button></div>`; return; }
+    try { d = await api(dasar + "/" + id); } catch (e) { dlg.innerHTML = `<div class="pd-dlg-isi">${pesanHtml("galat", galatTeks(e.kode || "umum"))}<button type="button" class="jm-tbl" data-d="tutup">${esc(t("pd.tutup"))}</button></div>`; return; }
     gambarRincian(d);
   }
   function gambarRincian(d) {
     const r = d.rinci || {}, p = PROV[d.prov];
     const tautan = (u) => (aman(u) ? `<a href="${esc(aman(u))}" target="_blank" rel="noopener noreferrer">${esc(u)}</a>` : esc(u || ""));
-    const bukti = d.bukti.length ? `<ul class="pd-bukti">${d.bukti.map((b) => `<li>${ikon(b.tipe === "application/pdf" ? "pdf" : "gambar", 18)}<span>${esc(tanggalDariUnix(b.dibuat))}</span><span class="jm-pil ${PIL_BUKTI[b.status]}">${esc(t("pd.bukti." + b.status))}</span>
+    const bukti = d.bukti.length ? `<ul class="pd-bukti">${d.bukti.map((b) => `<li>${ikon(b.tipe === "application/pdf" ? "pdf" : "gambar", 18)}<span>${esc(tanggalDariUnix(b.dibuat))}</span><span class="jm-pil ${PIL_BUKTI[b.status]}">${esc(t("pd.bukti." + b.status))}</span>${wilayah ? "" : `
       <a class="jm-tbl" href="/api/admin/pendaftaran/bukti/${b.id}" target="_blank" rel="noopener noreferrer">${ikon("unduh", 16)}<span>${esc(t("pd.bukti.lihat"))}</span></a>
-      ${b.status === "menunggu" ? `<button type="button" class="jm-tbl jm-tbl-utama" data-d="bukti" data-bid="${b.id}" data-aksi-b="terima">${esc(t("pd.bukti.terima"))}</button><button type="button" class="jm-tbl" data-d="bukti" data-bid="${b.id}" data-aksi-b="tolak">${esc(t("pd.bukti.tolak"))}</button>` : ""}</li>`).join("")}</ul>` : `<p class="jm-bantu">${esc(t("pd.bukti.kosong"))}</p>`;
+      ${b.status === "menunggu" ? `<button type="button" class="jm-tbl jm-tbl-utama" data-d="bukti" data-bid="${b.id}" data-aksi-b="terima">${esc(t("pd.bukti.terima"))}</button><button type="button" class="jm-tbl" data-d="bukti" data-bid="${b.id}" data-aksi-b="tolak">${esc(t("pd.bukti.tolak"))}</button>` : ""}`}</li>`).join("")}</ul>` : `<p class="jm-bantu">${esc(t("pd.bukti.kosong"))}</p>`;
     const org = d.jenis === "organisasi" ? `<h3>${esc(t("pd.org"))}</h3><dl class="pd-dl">${baris2("dft.badan.nama", esc(r.badan_nama))}${baris2("dft.badan.sektor", esc(r.badan_sektor))}${baris2("dft.badan.alamat", esc(r.badan_alamat))}${baris2("dft.badan.situs", tautan(r.badan_situs))}${baris2("dft.pj.nama", esc(r.pj_nama))}${baris2("dft.pj.kontak", esc(r.pj_kontak))}</dl>` : "";
     const aksi = d.status === "menunggu" ? `<div class="pd-putus" id="pdPutus">
         <div class="jm-medan" id="pdAlasanKolom" hidden><label for="pdAlasan">${esc(t("pd.alasan"))}</label><textarea class="jm-isian" id="pdAlasan" rows="2" maxlength="500"></textarea></div>
         <div id="pdPesan" aria-live="polite"></div>
-        <div class="pd-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-d="setujui">${ikon("centang", 18)}<span>${esc(t("pd.setujui"))}</span></button><button type="button" class="jm-tbl" data-d="tolak">${ikon("silang", 18)}<span>${esc(t("pd.tolak"))}</span></button></div>
-        ${d.bayar !== "lunas" ? `<p class="dft-info">${ikon("info", 18)}<span>${esc(t("pd.tanpa_lunas.d"))}</span></p>` : ""}</div>` : `<p class="jm-bantu">${esc(t("pd.st." + d.status))}${d.catatan_admin ? ": " + esc(d.catatan_admin) : ""}${d.diputus_pada ? " (" + esc(tanggalDariUnix(d.diputus_pada)) + ")" : ""}</p>`;
+        <div class="pd-aksi">${wilayah && d.bayar !== "lunas" ? "" : `<button type="button" class="jm-tbl jm-tbl-utama" data-d="setujui">${ikon("centang", 18)}<span>${esc(t("pd.setujui"))}</span></button>`}<button type="button" class="jm-tbl" data-d="tolak">${ikon("silang", 18)}<span>${esc(t("pd.tolak"))}</span></button></div>
+        ${d.bayar !== "lunas" ? `<p class="dft-info">${ikon("info", 18)}<span>${esc(t(wilayah ? "wa.pd.belum_lunas" : "pd.tanpa_lunas.d"))}</span></p>` : ""}</div>` : `<p class="jm-bantu">${esc(t("pd.st." + d.status))}${d.catatan_admin ? ": " + esc(d.catatan_admin) : ""}${d.diputus_pada ? " (" + esc(tanggalDariUnix(d.diputus_pada)) + ")" : ""}</p>`;
     dlg.innerHTML = `<div class="pd-dlg-isi" data-id="${d.id}">
-      <header class="pd-dlg-kepala">${d.ada_foto ? `<img class="pd-foto" src="/api/admin/pendaftaran/${d.id}/foto" alt="" width="72" height="72">` : `<span class="pd-foto pd-foto-ik">${ikon("orang", 32)}</span>`}
+      <header class="pd-dlg-kepala">${d.ada_foto && !wilayah ? `<img class="pd-foto" src="/api/admin/pendaftaran/${d.id}/foto" alt="" width="72" height="72">` : `<span class="pd-foto pd-foto-ik">${ikon("orang", 32)}</span>`}
         <div><h2 id="pdDlgJudul">${esc(d.nama)}${r.gelar ? `, ${esc(r.gelar)}` : ""}</h2><p class="jm-bantu">${esc(t("dft.jenis." + d.jenis))} <span class="jm-pil ${d.status === "disetujui" ? "jm-pil-ok" : d.status === "ditolak" ? "jm-pil-bad" : "jm-pil-warn"}">${esc(t("pd.st." + d.status))}</span></p></div>
         <button type="button" class="jm-tbl" data-d="tutup" aria-label="${esc(t("pd.tutup"))}">${ikon("tutup", 18)}</button></header>
       <div class="pd-dlg-kolom">
@@ -114,16 +115,17 @@ export function panelPersetujuan(panel, { boleh = false } = {}) {
       if (kol.hidden) { kol.hidden = false; dlg.querySelector("#pdAlasan").focus(); return; }
       if (alasan.length < 3) { pesan.innerHTML = pesanHtml("galat", t("pd.alasan.wajib")); return; }
       b.disabled = true;
-      try { await api(`/api/admin/pendaftaran/${id}/tolak`, { metode: "POST", badan: { catatan: alasan } }); dlg.close(); muat(); }
+      try { await api(`${dasar}/${id}/tolak`, { metode: "POST", badan: { catatan: alasan } }); dlg.close(); muat(); }
       catch (er) { pesan.innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); b.disabled = false; }
       return;
     }
     if (kind === "setujui") {
       b.disabled = true;
       try {
-        const d = await api(`/api/admin/pendaftaran/${id}/setujui`, { metode: "POST", badan: {} });
-        dlg.querySelector("#pdPutus").innerHTML = `${pesanHtml("ok", t("pd.setuju_ok"))}<p class="jm-bantu">${esc(t("pd.tautan.d"))}</p>
-          <div class="pd-tautan"><input class="jm-isian" id="pdTautan" readonly value="${esc(d.tautan_aktivasi)}" aria-label="${esc(t("pd.tautan"))}"><button type="button" class="jm-tbl" data-d="salin">${ikon("salin", 16)}<span>${esc(t("dft.salin"))}</span></button></div>
+        const d = await api(`${dasar}/${id}/setujui`, { metode: "POST", badan: {} });
+        // admin wilayah: balasan { aktivasi: "pusat" } tanpa tautan; METI Pusat yang mengirimnya
+        dlg.querySelector("#pdPutus").innerHTML = `${pesanHtml("ok", t("pd.setuju_ok"))}${d.tautan_aktivasi ? `<p class="jm-bantu">${esc(t("pd.tautan.d"))}</p>
+          <div class="pd-tautan"><input class="jm-isian" id="pdTautan" readonly value="${esc(d.tautan_aktivasi)}" aria-label="${esc(t("pd.tautan"))}"><button type="button" class="jm-tbl" data-d="salin">${ikon("salin", 16)}<span>${esc(t("dft.salin"))}</span></button></div>` : `<p class="jm-bantu">${esc(t("wa.pd.aktivasi_pusat"))}</p>`}
           <div class="pd-aksi"><button type="button" class="jm-tbl jm-tbl-utama" data-d="selesai">${esc(t("pd.selesai"))}</button></div>`;
       } catch (er) { pesan.innerHTML = pesanHtml("galat", galatTeks(er.kode || "umum")); b.disabled = false; }
     }

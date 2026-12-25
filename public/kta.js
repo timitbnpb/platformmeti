@@ -275,4 +275,9 @@ isi.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " "
 document.addEventListener("jm:bahasa", () => nanti(tampil));
 
 if (!saya.masuk) location.replace("/masuk?ke=" + encodeURIComponent("/kta"));
-else { muat(); import("/iuran_ingat.js").then((m) => m.pasangIngatIuran(document.getElementById("ingatIuran"))); }
+else {
+  muat(); import("/iuran_ingat.js").then((m) => m.pasangIngatIuran(document.getElementById("ingatIuran")));
+  // tagihan iuran, status hak suara, dan mitra diskon (SURAT-ANGGOTA-UNIT.md §4): tidak bergantung pada keadaan kartu
+  import("/keanggotaan_umum.js").then((m) => { m.pasangTagihan($("kta-tagihan")); m.pasangMitra($("kta-mitra")); }).catch(() => {});
+  import("/keanggotaan_putusan.js").then((m) => m.pasangPutusan($("kta-putusan"))).catch(() => {});
+}

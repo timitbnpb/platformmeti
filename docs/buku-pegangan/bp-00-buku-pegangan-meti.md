@@ -571,6 +571,7 @@ Halaman baru dirakit dari komponen di `public/inti/`. Fitur, layar, atau tabel y
 | Tabel publik | `table.jm-tabel` di `.jm-gulir`, tiap `td` ber-`data-label` | tabel polos |
 | Tabel admin | `pasangTabel()` dari `public/admin_tabel.js` | cari, saring, dan CSV sendiri |
 | Paginasi | `paginasiHtml`, `navLokal`, `pasangLokal`, `perLayar`, `sorotHalaman` dari `inti/paginasi.js` | tombol halaman atau "Tampilkan lagi" |
+| Pilihan tampilan Daftar atau Kartu | `pasangTampilan()` dari `inti/tampilan.js` (pilihan diingat per halaman), pil saring berhitungan `.jm-pils` dan `.jm-pilh` dari `inti/tampilan.css` | tombol tampilan atau pil berhitungan gaya sendiri per halaman |
 | Angka, tanggal, rupiah | `angka()`, `tanggal()` dari `i18n.js`; `rupiah()` dari `inti/umum.js` | `toFixed` untuk tampilan, `toLocaleString` |
 | Teks | `t(kunci)` di `public/i18n/*.json`, `data-i18n` | teks Indonesia di JS |
 | Isian ke HTML | `esc()` | `${}` mentah (dijaga `tests/gerbang-innerhtml.test.mjs`) |

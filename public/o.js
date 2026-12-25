@@ -17,7 +17,7 @@ import { bagianOrg, pasangLain } from "/tertaut.js";
 import { garisWaktu, pasangWaktu, tanamAnalisis } from "/inti/terpadu.js";
 import { tertautOrg, medanP19, persenLengkap } from "/o_rapor.js";
 import { gabungProyek, saringTerkait, bagProyek, bagBerita, bagPengurus, bagLinimasa, bagRelasi, bagRiset, navLoncat } from "/o_bagian.js";
-import { t, angka, esc, muat, norm, hlHtml, idJalur, barisProyek, seksi, tabel, td, urlAman, pilStatus, tabelRegulasi, kartuProgram, petaTitik, galatHtml, pasangLogoCadangan, ringkasTgl } from "/profil.js";
+import { t, angka, esc, muat, norm, hlHtml, idJalur, barisProyek, seksi, tabel, td, urlAman, pilStatus, tabelRegulasi, kartuProgram, petaTitik, galatHtml, pasangLogoCadangan, ringkasTgl, ikon } from "/profil.js";
 
 const akar = document.getElementById("profil");
 
@@ -110,12 +110,14 @@ async function mulai() {
   const x = tertautOrg(o, { tkdn, penyedia, terpadu });
   const butir = medanP19(o, x, { nProyek: rows.length, mw: kapMw, nPengurus: pengurus.length, nBerita: beritas.length, nMitra: rel.length + (o.relasi?.length || 0) + (S.rantai?.tautan || []).filter((y) => y.pemasok_id === id || y.pelanggan_id === id).length });
   akar.innerHTML = `<div class="oj">${ringkasHtml({ ...o, meti: anggotaMeti }, S, { tombolIkuti, tombolKoreksi })}</div>`
-    + `<div class="pf-bagian oj-bag"><div class="hl-wadah" id="hlHalaman"></div>${pro.html}<div class="tp-wadah" id="tpAnalisis"></div>`
+    + `<div class="pf-bagian oj-bag"><div class="hl-wadah" id="hlHalaman"></div>${pro.html}<div class="tp-wadah" id="tpDidanai"></div><div class="tp-wadah" id="tpAnalisis"></div>`
     + seksi({ id: "program", ik: "analisis", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(progT.n)), isiHtml: progT.html, csv: false, sumber: sumberRingkas })
     + seksi({ id: "regulasi", ik: "regulasi", topik: t("pf.ey.regulasi"), judulHtml: hlHtml("pf.j.regulasi", angka(regs.length)), isiHtml: tabelRegulasi(regs), csv: true, sumber: esc(t("pf.sumber_data", { tanggal: ringkasTgl(reg.dibangun_pada) })) })
     + tercatatHtml(x, { tkdn, terpadu, adaProyek: idProyek }) + ris.html + kb.html + dataBaru + '<div id="tlLain" class="jm-hantu"></div>' + ber.html + '<div class="tp-wadah" id="tpWaktu"></div>' + pen.html + bagLinimasa({ orang: orang.baris, id, dibangun: orang.dibangun_pada }) + rl.html + terkait + raporHtml(o, butir)
     + `</div>`;
   pasangRingkas(akar, o);
+  import("/uang_proyek.js").then((m) => m.pasangDidanai(document.getElementById("tpDidanai"), o.nama, idProyek)).catch(() => {}); // proyek yang didanai (UP-11), tautan dua arah
+  akar.querySelector(".oj-aksi")?.insertAdjacentHTML("beforeend", `<a class="oj-tb" href="/isi-data?jenis=organisasi&amp;ubah=${esc(encodeURIComponent(id))}">${ikon("tabel", 18)}<span data-i18n="is.betulkan">${esc(t("is.betulkan"))}</span></a>`); // pembetulan yang mengubah nilai (SISTEM-ISIAN I-2)
   pasangLain(akar.querySelector("#tlLain"), "bagianOrgLain", o);
   judulIkon(akar.querySelector(".oj-aksi"));
   pasangTombolSurat(akar.querySelector(".oj-aksi"), "org:" + id, "oj-tb"); // hubungi pengelola lembaga

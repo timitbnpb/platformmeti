@@ -1,0 +1,69 @@
+/* /sponsor: kepala berlangkah, kartu alasan, acara dengan kisi paket, logo sponsor terdahulu, formulir minat. Hanya token tema. */
+body.jm-hal-spo .jm-kh .jm-kh-lead{text-align:left;hyphens:none;-webkit-hyphens:none}
+.spo-kh-aksi{margin:16px 0 0}
+.spo-langkah{grid-template-columns:minmax(0,1fr)}
+.spo-info{display:grid;gap:20px;margin-bottom:20px;min-width:0}
+.spo-info .jm-ex,.spo-minat{margin:0;scroll-margin-top:calc(var(--top) + 12px)}
+.spo-butir-kisi,.spo-paket-kisi,.spo-logo-kisi,.spo-manfaat{margin:0;padding:0;list-style:none}
+.spo-butir-kisi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.spo-butir{display:flex;gap:12px;align-items:flex-start;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0}
+.spo-butir .jm-kpi-ik{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;background:var(--soft-hijau);color:var(--accent)}
+.spo-butir b{display:block;font:600 var(--t-body)/var(--lh-rapat) var(--font);color:var(--head)}
+.spo-butir p{margin:4px 0 0;font-size:var(--t-kecil);line-height:var(--lh-isi);color:var(--ink2)}
+.spo-acara{display:grid;gap:14px;min-width:0}
+.spo-acara+.spo-acara{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.spo-acara-kep{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-start;justify-content:space-between}
+.spo-acara-kep>div:first-child{flex:1 1 240px;min-width:0}
+.spo-acara h3{margin:0;font:700 var(--t-h3)/var(--lh-rapat) var(--display);color:var(--head);overflow-wrap:anywhere}
+.spo-meta{display:flex;align-items:center;gap:8px;margin:6px 0 0;font-size:var(--t-kecil);color:var(--ink2)}
+.spo-meta svg{flex:none;color:var(--accent)}
+.spo-aksi{display:flex;flex-wrap:wrap;gap:8px}
+.spo-ringkas{margin:0;max-width:72ch;line-height:var(--lh-isi);color:var(--ink);white-space:pre-line;overflow-wrap:anywhere}
+.spo-catatan{display:flex;align-items:flex-start;gap:8px;margin:0;padding:12px 14px;border:1px dashed var(--line-ctl);border-radius:var(--r);background:var(--surface);font-size:var(--t-kecil);line-height:var(--lh-isi);color:var(--ink2)}
+.spo-catatan svg{flex:none;margin-top:2px;color:var(--accent)}
+.spo-paket-kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,240px),1fr));gap:12px}
+.spo-paket{display:grid;grid-template-rows:auto auto;align-content:start;gap:8px;padding:16px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0}
+.spo-paket>*{margin:0}
+.spo-paket h4{font:700 var(--t-h3)/var(--lh-rapat) var(--display);color:var(--head);overflow-wrap:anywhere}
+.spo-harga{font:700 var(--t-h3)/var(--lh-rapat) var(--font);color:var(--accent);font-variant-numeric:tabular-nums}
+.spo-manfaat{display:grid;gap:6px;padding-top:8px;border-top:1px solid var(--line)}
+.spo-manfaat li{display:flex;gap:8px;align-items:flex-start;font-size:var(--t-kecil);line-height:var(--lh-isi);color:var(--ink);overflow-wrap:anywhere}
+.spo-manfaat svg{flex:none;margin-top:2px;color:var(--accent)}
+.spo-pilih{justify-self:start;margin-top:4px}
+.spo-kosong{display:grid;gap:10px;justify-items:center;padding:28px 16px;text-align:center}
+.spo-kosong>*{margin:0}
+.spo-kosong>svg{color:var(--accent)}
+.spo-kosong h3{font:700 var(--t-h3)/var(--lh-rapat) var(--display);color:var(--head)}
+.spo-kosong p{max-width:56ch;line-height:var(--lh-isi);color:var(--ink2)}
+.spo-kosong:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.spo-logo-kisi{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:12px}
+.spo-logo-kisi li>*{display:grid;gap:6px;justify-items:center;align-content:center;height:100%;min-height:var(--target);padding:14px 10px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);color:var(--ink);text-align:center;text-decoration:none;font-size:var(--t-kecil);overflow-wrap:anywhere}
+.spo-logo-kisi img{max-width:100%;height:56px;width:auto;object-fit:contain;padding:4px;border-radius:var(--r-sm);background:var(--putih)}
+.spo-logo-kisi small{color:var(--ink2)}
+.spo-logo-kisi a:hover{border-color:var(--accent)}
+.spo-logo-kisi a:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
+.spo-form{max-width:760px}
+.spo-kisi-form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px}
+.spo-form .jm-medan{min-width:0}
+.spo-form textarea.jm-isian{width:100%}
+.spo-form [aria-invalid="true"]{border-color:var(--bad)}
+.spo-bentuk{display:flex;flex-wrap:wrap;gap:4px 20px;margin:0;padding:0;border:0;min-width:0}
+.spo-bentuk legend{width:100%;padding:0;margin-bottom:4px;font:600 var(--t-tombol)/var(--lh-rapat) var(--font);color:var(--ink)}
+.spo-bentuk input,.spo-setuju input{flex:none;width:20px;height:20px;margin:0;accent-color:var(--accent)}
+.spo-setuju{align-items:flex-start;font-size:var(--t-kecil);line-height:var(--lh-isi);color:var(--ink2)}
+.spo-setuju input{margin-top:2px}
+.spo-madu{position:absolute;left:-10000px;width:1px;height:1px;opacity:0;pointer-events:none}
+#spo-pesan:empty{display:none}
+/* tab admin Sponsor */
+.spo-adm-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:12px 0}
+.spo-adm-rinci{display:grid;gap:6px;margin:0;padding:12px 14px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);overflow-wrap:anywhere}
+.spo-adm-rinci>*{margin:0}
+.spo-adm-rinci p{white-space:pre-line;line-height:var(--lh-isi)}
+.spo-adm-sel{display:grid;gap:2px;min-width:0;overflow-wrap:anywhere}
+.spo-adm-sel small{color:var(--ink2)}
+.spo-adm-logo{width:auto;height:32px;max-width:96px;object-fit:contain;padding:2px;border-radius:var(--r-sm);background:var(--putih)}
+/* tab Iklan di /admin (admin_iklan.js): pratinjau dipotong dengan rasio yang sama seperti slot di Siaran pers */
+.aik-pratinjau{display:block;object-fit:cover;border:1px solid var(--line);border-radius:var(--r-sm);background:var(--surface)}
+.aik-samping{width:96px;height:80px}.aik-sela{width:160px;height:40px}.aik-popup{width:96px;height:72px}
+.aik-nama{min-width:150px}
+.aik-kini{margin:0}

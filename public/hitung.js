@@ -1,7 +1,7 @@
 /* /hitung: galeri dan pandu dua pertanyaan. Kode dan data tiap alat baru dimuat saat alatnya dibuka (/hitung/mesin.js).
    Deep link /hitung#<id> dan /hitung#<id>?<isian>. */
 import { mulaiHalaman } from "/inti/kepala.js";
-import { bahasaData } from "/i18n.js";
+import { bahasaData, t } from "/i18n.js";
 import { esc, ikon, hantuHtml, nanti } from "/inti/umum.js";
 import { tampilGalat } from "/analisis.js";
 import { urutkan } from "/hitung/nalar.js";
@@ -30,6 +30,7 @@ const ALAT = [
   { id: "pendanaan", ikon: "kartu", kelompok: "uang", untuk: ["investor", "pengembang", "pemda", "pabrik", "usaha"], tujuan: ["jual-listrik", "tagihan-turun"] },
   { id: "karbon", ikon: "karbon", kelompok: "uang", untuk: ["pengembang", "investor", "pabrik", "pemda"], tujuan: ["emisi-turun"] },
   { id: "sroi", ikon: "suka", kelompok: "uang", untuk: ["desa", "pemda", "investor", "pengembang", "usaha"], tujuan: ["tanpa-pln", "olah-limbah", "rencana-daerah", "emisi-turun"] },
+  { id: "tarif", ikon: "palu", kelompok: "uang", untuk: ["pengembang", "investor", "pemda"], tujuan: ["jual-listrik"] },
 ];
 const SIAPA = ["rumah", "usaha", "pabrik", "desa", "pengembang", "pemda", "investor"];
 const TUJUAN = ["tagihan-turun", "tanpa-pln", "jual-listrik", "olah-limbah", "emisi-turun", "rencana-daerah"];
@@ -65,8 +66,17 @@ function galeri() {
     nanti(kartu);
   };
   $("isi").oninput = null;
-  $("isi").innerHTML = `<section class="hit-pandu">${tanyaHtml("siapa", SIAPA, siapa)}${tanyaHtml("tujuan", TUJUAN, tujuan)}</section><ul class="hit-galeri" id="hit-kartu"></ul><p class="jm-bantu">${esc(tt("perkiraan"))}</p>`;
+  $("isi").innerHTML = `<section class="hit-pandu">${tanyaHtml("siapa", SIAPA, siapa)}${tanyaHtml("tujuan", TUJUAN, tujuan)}</section><ul class="hit-galeri" id="hit-kartu"></ul><p class="jm-bantu">${esc(tt("perkiraan"))}</p><section id="hit-panduan" aria-labelledby="hit-panduan-j"></section>`;
   kartu();
+  panduanGaleri();
+}
+
+/* Panduan per energi (data/panduan_energi.json): dimuat sesudah galeri tampil, tidak menahan kartu alat */
+let energi = null;
+async function panduanGaleri() {
+  try { energi ??= (await (await fetch("/data/panduan_energi.json")).json()).energi; } catch { return; }
+  const el = $("hit-panduan"), b = bahasaData();
+  if (el) el.innerHTML = `<h2 id="hit-panduan-j">${esc(t("pe.galeri.judul"))}</h2><p class="jm-bantu">${esc(t("pe.galeri.ket"))}</p><ul class="hit-galeri">${energi.map((e) => `<li><a class="jm-petak hit-item" href="#panduan-${esc(e.id)}">${ikon(e.ikon, 28)}<h3>${esc(e.nama[b] ?? e.nama.id)}</h3><p>${esc(e.ringkas[b] ?? e.ringkas.id)}</p></a></li>`).join("")}</ul>`;
 }
 
 /* tautan ke /alat: kalkulator cepat untuk topik alat yang terbuka, atau seluruh Kotak alat */
@@ -79,13 +89,14 @@ async function ikutiHash() {
   const [id, query = ""] = location.hash.slice(1).split("?"), n = ++urutan, hidup = () => n === urutan;
   terbuka = null;
   cepat();
-  if (!ada.has(id)) { galeri(); return; }
-  $("isi").onclick = $("isi").oninput = null;
+  const pandu = id.startsWith("panduan-") ? id.slice(8) : "";
+  $("isi").onclick = $("isi").oninput = $("isi").onkeydown = null;
+  if (!pandu && !ada.has(id)) { galeri(); return; }
   $("isi").innerHTML = hantuHtml(6);
   try {
-    const { bukaAlat } = await import("/hitung/mesin.js");
+    const { bukaAlat } = pandu ? {} : await import("/hitung/mesin.js"), { bukaPanduan } = pandu ? await import("/hitung/panduan.js") : {};
     if (!hidup()) return;
-    terbuka = await bukaAlat($("isi"), id, query, { umum, ada, hidup });
+    terbuka = pandu ? await bukaPanduan($("isi"), pandu, { umum, hidup }) : await bukaAlat($("isi"), id, query, { umum, ada, hidup });
     if (hidup()) $("isi").scrollIntoView({ block: "start" });
   } catch (e) {
     console.error(e);
@@ -103,6 +114,9 @@ async function ikutiHash() {
     // ponytail: satu HEAD per alat supaya modul yang menyusul muncul sendiri; ganti daftar tetap bila ke-20 sudah ada
     await Promise.all(ALAT.map(async (a) => { if ((await fetch(`/hitung/alat/${a.id}.js`, { method: "HEAD" })).ok) ada.add(a.id); }));
   } catch { tampilGalat($("isi"), () => location.reload()); return; }
+  // /hitung?alat=<id> membuka alat yang sama dengan /hitung#<id>
+  const qa = new URLSearchParams(location.search).get("alat");
+  if (qa && !location.hash && /^[a-z0-9-]+$/.test(qa)) history.replaceState(null, "", "/hitung#" + qa);
   teksHalaman();
   addEventListener("hashchange", ikutiHash);
   document.addEventListener("jm:bahasa", () => { teksHalaman(); cepat(); if (terbuka) terbuka.bahasaBaru(); else galeri(); });

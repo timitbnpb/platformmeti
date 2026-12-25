@@ -1,0 +1,34 @@
+{
+ "berkas": "penyedia_teknologi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "pt_p_1c9eb202dd",
+   "isi": {
+    "proyek_rujukan": [
+     {
+      "id": "gem_geothermal_L100000700144",
+      "nama": "PLTP Rajabasa"
+     }
+    ]
+   },
+   "sumber": {
+    "proyek_rujukan": "https://www.gem.wiki/Rajabasa_geothermal_power_plant"
+   }
+  },
+  {
+   "id": "pt_p_4322497a63",
+   "isi": {
+    "proyek_rujukan": [
+     {
+      "id": "gem_geothermal_L100000700146",
+      "nama": "PLTP Rantau Dedap"
+     }
+    ]
+   },
+   "sumber": {
+    "proyek_rujukan": "https://www.gem.wiki/Rantau_Dedep_geothermal_power_plant"
+   }
+  }
+ ]
+}

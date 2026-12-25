@@ -113,6 +113,32 @@ export const MATRIKS = {
   pokja:             ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   ruang_kerja:       ["-", "T daftar", "T", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   setoran:           ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  isian:             ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 0092: isian data berskema; akun hanya usulannya sendiri, isian terbit sampai lewat data yang digabung; admin memutus dan boleh menerbitkan isiannya sendiri (SISTEM-ISIAN I-3)
+  sponsor:           ["B", "B", "B", "B", "B", "T", "T"], // 0078: acara, paket, logo sponsor; selain admin hanya yang terbit (disaring fungsi)
+  sponsor_minat:     ["-", "-", "-", "-", "-", "T", "T"], // 0078: minat sponsor (data pribadi); tamu mengirim lewat fungsi khusus tanpa hak baca
+  iklan:             ["-", "B", "B", "B", "B", "T", "T"], // 0093: iklan; selain admin hanya yang aktif, tanpa tautan tujuan dan tanpa angka tayang atau klik (disaring fungsi di src/hak/iklan.js)
+  baca_artikel:      ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 0093: jumlah dibaca artikel; akun masuk mencatat satu pembacaan miliknya per hari (sidik bergaram, tanpa identitas) dan membaca angka terkumpul
+  anggota_basis:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 0081: dijaga fungsi di src/hak/; uraian di KPV 1
+  anggota_calon:     ["-", "-", "-", "-", "-", "T", "T"], // 0081: dijaga fungsi di src/hak/; uraian di KPV 1
+  anggota_angka:     ["-", "B", "B", "B", "B", "T", "T"], // 0081: dijaga fungsi di src/hak/; uraian di KPV 1
+  iuran_tagihan:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 0081: dijaga fungsi di src/hak/; uraian di KPV 1
+  manfaat_mitra:     ["-", "B", "B", "B", "B", "T", "T"], // 0081: dijaga fungsi di src/hak/; uraian di KPV 1
+  anggota_peran:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 0081: dijaga fungsi di src/hak/; uraian di KPV 1
+  calon_pengurus:    ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 0081: dijaga fungsi di src/hak/; uraian di KPV 1
+  arsip:             ["-", "B", "B", "B", "B", "T", "T"], // 0091: arsip dokumen; yang lain hanya melihat sesuai tingkat akses (klausa di src/hak/arsip.js)
+  arsip_minta:       ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 0091: permintaan berkas yang belum tersedia; akun hanya miliknya
+  naskah_kebijakan:  ["-", "B", "B", "B", "B", "T", "T"], // 0090: naskah kebijakan; selain admin hanya yang aktif dan izin penulisnya tercatat diberikan (klausa di src/hak/naskah_kebijakan.js)
+  kliping:           ["-", "B", "B", "B", "B", "T", "T"], // 0090: kliping media berupa tautan; selain admin hanya yang tayang
+  mitra:             ["-", "B", "B", "B", "B", "T", "T"], // 0090: mitra terbit dan hubungan bertampil publik; hubungan internal hanya pengurus dan admin (disaring fungsi di src/hak/mitra.js)
+  mitra_masuk:       ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 0090: permintaan kerja sama masuk (data pribadi); akun hanya mengirim, admin membaca dan menindaklanjuti
+  galeri:            ["-", "B", "B", "B", "B", "T", "T"], // 0091: album foto acara; yang lain hanya foto berizin tayang
+  unit:              ["-", "B", "B", "B", "B", "T", "T"], // 0082: profil unit (selain admin hanya terbit) dan pimpinan unit; penunjukan hanya admin
+  proker:            ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 0082: program kerja; menulis hanya admin atau pimpinan unit itu, pengesahan hanya admin (dijaga fungsi)
+  adart:             ["-", "B", "B", "B", "B", "T", "T"], // 0082: akun biasa hanya versi berlaku; draf, lama, dan catatan pasal pengurus dan admin (dijaga fungsi)
+  kewajiban:         ["-", "-", "B", "-", "-", "T", "T"], // 0082: kewajiban organisasi menurut AD/ART
+  kalender_gabungan: ["-", "B", "B", "B", "B", "B", "B"], // baca saja; tiap sumber disaring menurut aksesnya
+  surat:             ["-", "-", "B", "-", "-", "T", "T"], // 0080: register surat, arsip, templat; pengurus hanya dokumen berakses pengurus yang bukan Rahasia (dijaga fungsi di src/hak/persuratan.js)
+  surat_disposisi:   ["-", "-", "T daftar", "-", "-", "T", "T"], // 0080: disposisi; pengurus hanya yang ditujukan kepadanya beserta surat masuknya (termasuk Rahasia)
   halaman_lembaga:   ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T tinjau", "T tinjau"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   diskusi:           ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   pengumuman:        ["-", "B", "B", "B", "B", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
@@ -120,6 +146,9 @@ export const MATRIKS = {
   acara_materi:      ["-", "B", "B", "B", "B", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   acara_bayar:       ["-", "T kirim", "T kirim", "T kirim", "T kirim", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   direktori_anggota: ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
+  acara_ruang:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 0084: ruang acara; admin membuat, tim menurut haknya (dijaga fungsi di src/hak/ruang_acara.js)
+  acara_sponsor:     ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 0084: sponsor, booth, nilai uang; selain admin hanya tim ber-hak keuangan (dijaga fungsi)
+  pengingat:         ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar", "T daftar"], // 0084: pilihan dan tautan kalender milik sendiri, semua peran
   event_usul:        ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
   kta_anggota:       ["-", "T daftar", "T daftar", "T daftar", "T daftar", "T", "T"], // 25 Des 2026 (audit hak): dijaga fungsi di src/hak/; uraian di KPV 1
 };
@@ -569,6 +598,26 @@ export const HALAMAN_ADM = 50;
 export const jejakAdm = (env, akun, aksi, tabel, barisId, ringkas) =>
   env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) VALUES (?, ?, ?, ?, ?, ?)")
     .bind(akun.id, akun.peran, aksi, tabel, String(barisId).slice(0, 80), JSON.stringify({ ringkas: String(ringkas).slice(0, 300) }));
+/* ---------- lingkup admin METI Wilayah (ADMIN-WILAYAH.md) ----------
+   Provinsi yang diurus akun: tautan wilayah_akun, atau cakupan_prov untuk peran wilayah. false = bukan admin wilayah. */
+export async function kodeWilayah(env, akun) {
+  gerbangMasuk(akun);
+  const taut = await tanpaTabel(async () => (await env.DB.prepare("SELECT kode_prov FROM wilayah_akun WHERE akun_id = ?").bind(akun.id).first())?.kode_prov);
+  return taut ?? ((akun.peran === "wilayah" && akun.cakupan_prov) || false);
+}
+// Lingkup yang SUDAH dibaca dari D1 untuk objek akun permintaan ini. Fungsi bersama menolak prov yang tidak tercatat di sini.
+const LINGKUP = new WeakMap();
+export async function lingkupWilayah(env, akun) {
+  const kode = await kodeWilayah(env, akun);
+  if (!kode) throw tolak("wilayah: akun bukan admin METI Wilayah");
+  LINGKUP.set(akun, kode);
+  return kode;
+}
+// prov null = admin pusat (atau himpunan lain); prov terisi = admin wilayah yang lingkupnya sudah terbukti sama.
+export const gerbangLingkup = (akun, prov, pusat = gerbangAdm) => {
+  if (prov === null) return pusat(akun);
+  if (!/^\d{2}$/.test(String(prov)) || !akun || LINGKUP.get(akun) !== prov) throw tolak("wilayah: di luar lingkup provinsi");
+};
 export const gerbangMasuk = (akun) => { if (!akun || peranEfektif(akun) === "publik") throw tolak("pustaka: wajib masuk"); };
 
 /* ========================================= sistem (tanpa peran) =================================== */

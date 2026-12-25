@@ -21,6 +21,10 @@ const HANYA = new Map([["/inti/risiko_sektor.js", new Set(["/risiko", ...Object.
 /** Paket Ruang Analisis (/analisis/*.js) hanya dimuat halaman yang menanam kartunya; penjaga daftar ini di tests/bangun.test.mjs. */
 export const HAL_ANALISIS = new Set([...Object.keys(SISIP), "/ruang-analisis", "/data", "/pengetahuan", "/o", "/p"]);
 const hanya = (s) => HANYA.get(s) ?? (s.startsWith("/analisis/") && s !== "/analisis/alat.js" ? HAL_ANALISIS : null);
+/** Modul yang baru dimuat saat tabnya dibuka dan teksnya besar: kamusnya berkas sendiri, diambil kamusMalas() di i18n.js. Halaman => modul. */
+const KAMUS_MALAS = new Map([["/admin.html", ["/admin_iklan.js", "/admin_isian.js", "/admin_impor_chat.js", "/admin_unit.js", "/admin_acara.js", "/admin_anggota_muat.js", "/admin_anggota_kelola.js", "/admin_iuran_tagihan.js", "/admin_mitra_pengurus.js", "/admin_pengetahuan_mitra.js", "/admin_pengurus_jabatan.js", "/admin_anggota_putusan.js", "/admin_kotak_aman.js", "/persuratan.js", "/admin_arsip.js"]]]);
+/** Keterangan menu dipakai semua halaman tetapi baru dibaca saat menu didekati. */
+const malasHal = (hal) => [...(KAMUS_MALAS.get(hal) ?? []), "/inti/menu_ket.js"];
 const LUAR = new Set(["/sw.js", "/offline.js"]);      // halaman luring memakai berkas asli yang disimpan service worker
 /** Kolom berat organisasi yang tidak ikut /data/organisasi.ringkas.json (diminta halaman lewat ?ringkas, lihat public/tema.js). */
 export const KOLOM_BERAT = ["sumber", "sumber_isian", "profil", "pengurus", "deskripsi", "relasi", "teknis"];
@@ -130,19 +134,21 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
   // label palet cari ada di data, bukan di kode; judul alat hanya dibutuhkan sejak awal di /cari
   const kunciCari = (f) => { const p = join(sumber, `data/cari/${f}.json`); return existsSync(p) ? [...readFileSync(p, "utf8").matchAll(/"k":"([^"]+)"/g)].map((m) => m[1]).filter((k) => semua.has(k)) : []; };
   const kunciPalet = kunciCari("halaman"), kunciAlat = kunciCari("alat");
-  const kunciHal = html.map(({ p, isi }) => {
-    const k = new Set([...kunciDipakai(isi, semua, awalan), ...kunciPalet, ...(jalur(p) === "/cari.html" ? kunciAlat : [])]), lihat = new Set(), antre = [...isi.matchAll(/<script type="module" src="([^"?]+)"/g)].map((m) => m[1]);
+  const kunciModul = (p, awal, k, malas) => {
+    const lihat = new Set(malas), tutup = malas.map((j) => pintuKe.get(j)), antre = [...awal];
     while (antre.length) {   // modul halaman, impor dinamisnya, dan modul yang alamatnya disebut di dalamnya
       const j = antre.pop(); if (lihat.has(j)) continue; lihat.add(j);
       if (sisip.has(j)) { for (const x of kunciSumber.get(j) || []) k.add(x); antre.push(...lanjutan(j)); }   // skrip klasik tidak ada di keluaran esbuild
-      for (const o of jangkau(pintuKe.get(j), true)) for (const masukan of Object.keys(luaran.get(o).inputs)) { const s = "/" + resolve(AKAR, masukan).slice(sumber.length + 1); if (hanya(s)?.has(jalur(p).replace(/\.html$/, "")) === false) continue; for (const x of kunciSumber.get(s) || []) k.add(x); antre.push(...lanjutan(s)); }
+      for (const o of jangkau(pintuKe.get(j), true, new Set(tutup))) if (!tutup.includes(o)) for (const masukan of Object.keys(luaran.get(o).inputs)) { const s = "/" + resolve(AKAR, masukan).slice(sumber.length + 1); if (hanya(s)?.has(jalur(p).replace(/\.html$/, "")) === false) continue; for (const x of kunciSumber.get(s) || []) k.add(x); antre.push(...lanjutan(s)); }
     }
-    return [p, k];
-  });
+    return k;
+  };
+  const kunciHal = html.map(({ p, isi }) => [p, kunciModul(p, [...isi.matchAll(/<script type="module" src="([^"?]+)"/g)].map((m) => m[1]), new Set([...kunciDipakai(isi, semua, awalan), ...kunciPalet, ...(jalur(p) === "/cari.html" ? kunciAlat : [])]), malasHal(jalur(p)))]);
   const penuh = kunciHal.filter(([, k]) => k.size), inti = new Set([...penuh[0][1]].filter((k) => penuh.every(([, h]) => h.has(k))));
   const potong = (b, ks) => JSON.stringify(Object.fromEntries([...ks].sort().filter((k) => k in kamus[b]).map((k) => [k, kamus[b][k]])));
   const berkas = (nama, ks) => Object.fromEntries(BAHASA.map((b) => { const s = potong(b, ks); return [b, tulis(`k_${nama}.${b}.${sidik(s)}.json`, s)]; }));
   const kamusInti = berkas("inti", inti), kamusHal = new Map(kunciHal.map(([p, k]) => [p, berkas(jalur(p).slice(1, -5).replaceAll("/", "_"), [...k].filter((x) => !inti.has(x)))]));
+  const kamusMalas = new Map(kunciHal.filter(([, k]) => k.size).map(([p, k]) => [p, Object.fromEntries(malasHal(jalur(p)).map((j) => [j, berkas(j.slice(1, -3).replaceAll("/", "_"), [...kunciModul(p, [j], new Set(), [])].filter((x) => !inti.has(x) && !k.has(x)))]))]));
 
   // versi data: satu sidik untuk /data dan /geo; berubah hanya bila datanya berubah
   const hV = createHash("sha256").update(KOLOM_BERAT.join() + KOLOM_BERAT_REGULASI.join()); for (const p of [...jelajah(join(sumber, "data"), /json$/), ...jelajah(join(sumber, "geo"), /json$/)].sort()) hV.update(jalur(p)).update(readFileSync(p));
@@ -159,8 +165,9 @@ export async function bangun({ sumber = join(AKAR, "public"), tujuan = join(AKAR
     const awal = new Set(modul.flatMap((j) => [...jangkau(pintuKe.get(j), false)].slice(1)));
     const muat = [...awal].map((o) => `<link rel="modulepreload" href="${o}">`).join("") + (modul.length ? [kamusInti.id, kh.id].map((u) => `<link rel="preload" as="fetch" href="${u}" crossorigin>`).join("") : "");
     const peta = JSON.stringify(Object.fromEntries(BAHASA.map((b) => [b, [kamusInti[b], kh[b]]]))).replaceAll('"', "&quot;");
+    const malas = kamusMalas.has(p) ? ` data-kamus-malas="${JSON.stringify(kamusMalas.get(p)).replaceAll('"', "&quot;")}"` : "";
     const jadi = gantiSisip(gantiCss(isi)).replace(/<link rel="modulepreload"[^>]*>\n?/g, "").replace(/(<script src=")([^"]+)"/g, (m, a, j) => (klasik.has(j) ? a + klasik.get(j) + '"' : m)).replace(/(<script type="module" src=")([^"?]+)"/g, (m, a, j) => (jsHtml.has(j) ? a + jsHtml.get(j) + '"' : m))
-      .replace(/<html\b/, `<html data-v="${versi}" data-kamus="${peta}"`).replace("</head>", muat + "</head>").replace(/<!--(?!\[)[\s\S]*?-->/g, "");
+      .replace(/<html\b/, `<html data-v="${versi}" data-kamus="${peta}"${malas}`).replace("</head>", muat + "</head>").replace(/<!--(?!\[)[\s\S]*?-->/g, "");
     writeFileSync(join(tujuan, jalur(p)), jadi);
     ringkas.push({ hal: jalur(p), berkas: awal.size + modul.length, js: [...awal, ...modul.map((j) => pintuKe.get(j))].reduce((n, o) => n + statSync(join(tujuan, o)).size, 0), kamus: statSync(join(tujuan, kh.id)).size + statSync(join(tujuan, kamusInti.id)).size });
   }

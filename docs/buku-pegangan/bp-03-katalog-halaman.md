@@ -28,11 +28,11 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 | Proyek | Proyek dan pengadaan, Investasi dan pasar, Industri dan pasokan | 10 | 9 |
 | Kebijakan | Aturan dan izin, Target dan program, Isu dan politik | 11 | 11 |
 | Pelaku | Direktori, Peta pelaku, Tenaga kerja | 8 | 6 |
-| Data | Temuan dan indeks, Data dan metode, Terbitan dan rujukan, Belajar dan alat | 24 | 24 |
-| Kabar | Kabar, Agenda, Dokumentasi | 12 | 6 |
-| METI | Profil dan arah, Kerja organisasi | 5 | 4 |
-| Akun | Masuk dan daftar, Ruang anggota, Verifikasi, Kerja internal, Halaman sistem | 26 | 0 |
-| Total |  | 130 | 91 |
+| Data | Temuan dan indeks, Data dan metode, Terbitan dan rujukan, Belajar dan alat | 25 | 24 |
+| Kabar | Kabar, Agenda, Dokumentasi | 13 | 7 |
+| METI | Profil dan arah, Kerja organisasi | 12 | 11 |
+| Akun | Masuk dan daftar, Ruang anggota, Verifikasi, Kerja internal, Halaman sistem | 31 | 0 |
+| Total |  | 144 | 99 |
 
 ## Menambah halaman
 
@@ -215,8 +215,8 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/nuklir` Nuklir
 
 - Pertanyaan: Sejauh mana rencana PLTN dan apa yang masih harus dipenuhi?
-- Isi dan tab: Ringkasan, Dasar nuklir, Pembanding ASEAN, Rencana dan target, Kandidat tapak, Teknologi dan vendor, Reaktor riset BRIN, Bahan bakar, NEPIO dan perizinan, Pembiayaan, Keselamatan dan limbah, Opini publik
-- Data: `nuklir.json`, `energi_baru.json`, `topik/nuklir.json`, `proyek_terpadu.json`, `isu.json`, `regulasi.json`, `organisasi.json`
+- Isi dan tab: Ringkasan, Dasar nuklir, Pembanding ASEAN, Rencana dan target, Kandidat tapak, Teknologi dan vendor, Reaktor riset BRIN, Bahan bakar, NEPIO dan perizinan (termasuk ringkasan aturan nuklir per pasal), Pembiayaan, Keselamatan dan limbah, Opini publik
+- Data: `nuklir.json`, `nuklir_ringkas.json`, `energi_baru.json`, `topik/nuklir.json`, `proyek_terpadu.json`, `isu.json`, `regulasi.json`, `organisasi.json`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: ganti tab (`?tab=`), buka bagian yang dilipat, telusuri sumber dan tingkat bukti
 - Terkait: `/regulasi`, `/isu`
@@ -274,13 +274,13 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/wilayah` Provinsi
 
 - Pertanyaan: Bagaimana profil energi terbarukan tiap provinsi (dan kabupaten)?
-- Isi dan tab: Koroplet 38 provinsi; profil provinsi dan kabupaten: kapasitas, potensi, proyek, rapor, pakar, klaim lahan
-- Data: `wilayah.json`, `kelistrikan.json`, `rued_capaian.json`, `ruptl.json`, `kabkota/indeks.json`, `riset_kampus.json`, `klaim_lahan.json`, `/api/meti-wilayah/`, `/api/direktori/potret/`
+- Isi dan tab: Koroplet 38 provinsi; profil provinsi dan kabupaten: kapasitas, potensi, proyek, rapor, pakar, klaim lahan; kartu arah transisi energi wilayah dari buku kajian Bappenas 2026 (K-6)
+- Data: `wilayah.json`, `strategi_wilayah.json`, `kelistrikan.json`, `rued_capaian.json`, `ruptl.json`, `kabkota/indeks.json`, `riset_kampus.json`, `klaim_lahan.json`, `/api/meti-wilayah/`, `/api/direktori/potret/`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: pilih provinsi (`?prov=XX` atau `/wilayah/<kode>`), saring, ikuti, ajukan koreksi, cetak poster/paket
 - Terkait: `/atlas`, `/pemda`, `/meti-wilayah`, `/kinerja`
-- Berkas: `public/wilayah.html`, `public/wilayah.js`, `public/wilayah_profil.js`, `public/wilayah_kab.js`, `public/wilayah_rapor.js`, `public/tertaut.js`, `public/tertaut_lain.js` (blok tautan di `/wilayah/<kode>`, `/o/<id>`, `/p/<id>`, dan `/kawasan/<id>`; datanya dimuat saat blok mendekati layar)
-- Uji: `tests/wilayah-alamat.test.mjs`, `tests/wilayah-profil_grafik.test.mjs`, `tests/kurs-satu-sumber.test.mjs`, `tests/tertaut-lain.test.mjs`
+- Berkas: `public/wilayah.html`, `public/wilayah.js`, `public/wilayah_profil.js`, `public/wilayah_kab.js`, `public/wilayah_rapor.js`, `public/strategi_wilayah.js`, `public/tertaut.js`, `public/tertaut_lain.js` (blok tautan di `/wilayah/<kode>`, `/o/<id>`, `/p/<id>`, dan `/kawasan/<id>`; datanya dimuat saat blok mendekati layar)
+- Uji: `tests/strategi_wilayah.test.mjs`, `tests/wilayah-alamat.test.mjs`, `tests/wilayah-profil_grafik.test.mjs`, `tests/kurs-satu-sumber.test.mjs`, `tests/tertaut-lain.test.mjs`
 
 ### `/atlas` Atlas wilayah
 
@@ -458,13 +458,13 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/lelang` Lelang
 
 - Pertanyaan: Lelang pengadaan EBT apa yang berjalan, siapa menang, harga berapa?
-- Isi dan tab: Tab Putaran, Pemenang dan peserta, Harga vs patokan Perpres 112/2022, Linimasa, Pembanding dunia
-- Data: `lelang.json`, `peluang.json`, `global/lelang_dunia.json`
+- Isi dan tab: Tab Papan tender (tender terbuka dengan batas waktu, syarat pokok, tautan resmi; yang lewat batas pindah sendiri ke arsip, K-9), Putaran, Pemenang dan peserta, Harga vs patokan Perpres 112/2022, Linimasa, Pembanding dunia
+- Data: `papan_tender.json`, `lelang.json`, `peluang.json`, `global/lelang_dunia.json`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: saring putaran, telusuri sumber
 - Terkait: `/proyek`, `/regulasi`
-- Berkas: `public/lelang.html`, `public/lelang.js`, `public/lelang_umum.js`
-- Uji: `tests/lelang.test.mjs`
+- Berkas: `public/lelang.html`, `public/lelang.js`, `public/lelang_umum.js`, `public/lelang_papan.js`, `public/lelang_papan_hitung.js`
+- Uji: `tests/lelang.test.mjs`, `tests/papan_tender.test.mjs`
 
 ### `/berkas-proyek` Berkas proyek
 
@@ -565,12 +565,12 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/regulasi` Regulasi
 
 - Pertanyaan: Aturan apa yang berlaku, statusnya, dan apa isi pasalnya?
-- Isi dan tab: Tab daftar, konsultasi publik, hukum (cari pasal, dokumen, tanya, relasi, banding), kewenangan
-- Data: `regulasi.json`, `hukum/katalog.json`, `wilayah.json`, `/api/hukum/cari|dok|ringkas|tanya`, `/api/konsultasi/`
+- Isi dan tab: Enam tab: daftar, konsultasi publik, hukum (cari pasal, dokumen, tanya, relasi, banding), kewenangan, kewajiban (rangkuman kewajiban bertaut pasal dan kalender bulan berulang, bukan daftar lengkap), RUU EBET (pokok bahasan; nomor pasal dan usulan METI yang belum ada ditulis apa adanya)
+- Data: `regulasi.json`, `kewajiban_regulasi.json`, `ruu_ebet.json`, `hukum/katalog.json`, `wilayah.json`, `/api/hukum/cari|dok|ringkas|tanya`, `/api/konsultasi/`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; konsultasi dan rekap diperiksa server (`src/konsultasi.js`)
 - Aksi: cari, ikuti, ajukan koreksi, beri masukan konsultasi, unduh rekap DOCX (alamat lama `/hukum`)
 - Terkait: `/kebijakan`, `/perizinan`, `/sikap`
-- Berkas: `public/regulasi.html`, `public/regulasi.js`, `public/hukum_isi.js`, `public/konsultasi.js`, `public/regulasi_kewenangan.js`
+- Berkas: `public/regulasi.html`, `public/regulasi.js`, `public/hukum_isi.js`, `public/konsultasi.js`, `public/regulasi_kewenangan.js`, `public/regulasi_wajib.js`
 - Uji: `tests/regulasi_status.test.mjs`, `tests/regulasi_koreksi.test.mjs`, `tests/hukum.test.mjs`, `tests/konsultasi.test.mjs`, `tests/terpadu.test.mjs`
 
 ### `/kebijakan` Pelacak kebijakan
@@ -611,8 +611,8 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/target` Target dan realisasi
 
 - Pertanyaan: Target resmi lawan realisasi: seberapa jauh?
-- Isi dan tab: Empat tab: Realisasi, Transisi, Strategi, Rapor berkala (alamat lama `/transisi`, `/strategi`, `/rapor`)
-- Data: `target.json`, `target_realisasi.json`, `proyek.json`, `organisasi.json`, `regulasi.json`, `rapor/indeks.json`
+- Isi dan tab: Empat tab: Realisasi (termasuk kartu arah transisi energi tujuh wilayah, K-6), Transisi, Strategi, Rapor berkala (alamat lama `/transisi`, `/strategi`, `/rapor`)
+- Data: `target.json`, `target_realisasi.json`, `strategi_wilayah.json`, `proyek.json`, `organisasi.json`, `regulasi.json`, `rapor/indeks.json`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: ganti tab, pilih periode rapor (`#2026-10`), telusuri sumber
 - Terkait: `/insight`, `/program`, `/transisi-pltu`
@@ -775,13 +775,13 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/kerja` Lowongan hijau
 
 - Pertanyaan: Lowongan hijau apa yang ada dan tenaga kerja apa yang dibutuhkan?
-- Isi dan tab: Lowongan karir resmi dan dari anggota (moderasi), perkiraan tenaga kerja EST dari RUPTL x faktor per MW, sertifikasi terkait
-- Data: `/api/kerja`, `/api/kerja/saya|minat`, `/api/portal/saya`, `kerja.json`
+- Isi dan tab: Lowongan karir resmi dan dari anggota (moderasi), perkiraan tenaga kerja EST dari RUPTL x faktor per MW, sertifikasi terkait; tab Jabatan hijau: jabatan dan status standar kompetensi, pekerja hijau 2022, proyeksi, pekerjaan per investasi, pelatihan (K-7)
+- Data: `/api/kerja`, `/api/kerja/saya|minat`, `/api/portal/saya`, `kerja.json`, `kerja_hijau.json`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; pasang lowongan perlu akun, moderasi admin (`src/kerja.js`)
 - Aksi: pasang lowongan, nyatakan minat, lihat peminat
 - Terkait: `/sertifikasi`, `/panduan`, `/portal`
-- Berkas: `public/kerja.html`, `public/kerja.js`, `public/kerja_minat.js`
-- Uji: `tests/kerja.test.mjs`, `tests/kerja-karier.test.mjs`, `tests/jejaring.test.mjs` (minat lowongan)
+- Berkas: `public/kerja.html`, `public/kerja.js`, `public/kerja_minat.js`, `public/kerja_hijau.js`
+- Uji: `tests/kerja_hijau.test.mjs`, `tests/kerja.test.mjs`, `tests/kerja-karier.test.mjs`, `tests/jejaring.test.mjs` (minat lowongan)
 
 ## Data
 
@@ -880,13 +880,13 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/data` Katalog data
 
 - Pertanyaan: Berkas data terbuka apa yang ada, dengan lisensi dan cara sitasi?
-- Isi dan tab: Tab katalog, lembar fakta, rekonsiliasi angka (alamat lama `/lembar`, `/rekonsiliasi`)
-- Data: `katalog_data.json`, `kesegaran_publik.json`, `lembar_fakta.json`, `rekonsiliasi.json`, `riwayat_angka.json`, `riwayat_publik.json`
+- Isi dan tab: Tab katalog, lembar fakta (termasuk lembar angka resmi `?tab=lembar&j=angka-resmi`: status tiap angka, sumber berbeda berdampingan, salin angka beserta kutipan, K-8), rekonsiliasi angka (alamat lama `/lembar`, `/rekonsiliasi`)
+- Data: `angka_kunci.json`, `katalog_data.json`, `kesegaran_publik.json`, `lembar_fakta.json`, `rekonsiliasi.json`, `riwayat_angka.json`, `riwayat_publik.json`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
 - Aksi: unduh JSON dan CSV, salin sitasi
 - Terkait: `/metode`, `/dokumen-data`
-- Berkas: `public/data.html`, `public/data_halaman.js`, `public/data.js`, `public/lembar.js`, `public/rekonsiliasi.js`
-- Uji: `tests/katalog_data.test.mjs`, `tests/lembar-fakta-pipa.test.mjs`, `tests/rekonsiliasi-pipa.test.mjs`
+- Berkas: `public/data.html`, `public/data_halaman.js`, `public/data.js`, `public/lembar.js`, `public/lembar_resmi.js`, `public/inti/angka_resmi.js`, `public/rekonsiliasi.js`
+- Uji: `tests/angka-resmi.test.mjs`, `tests/katalog_data.test.mjs`, `tests/lembar-fakta-pipa.test.mjs`, `tests/rekonsiliasi-pipa.test.mjs`
 
 ### `/dokumen-data` Dokumen data
 
@@ -922,6 +922,17 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Terkait: `/setor-dokumen`, `/topik`
 - Berkas: `public/pustaka.html`, `public/pustaka.js`, `public/pustaka_resmi.js`, `public/buku_ebt.js`
 - Uji: `tests/pustaka.test.mjs`, `tests/pustaka-laporan.test.mjs`, `tests/poin300.test.mjs`
+
+### `/pustaka_kebijakan` Naskah kebijakan
+
+- Pertanyaan: Apa isi satu naskah kebijakan METI, siapa penulisnya, dan apakah itu posisi resmi METI?
+- Isi dan tab: Cangkang `/pustaka/kebijakan/<id>`: judul, kedudukan (pandangan penulis atau posisi resmi METI), ringkasan, keterangan, unduh berkas. Daftarnya ada di tab Naskah kebijakan `/pustaka?tab=kebijakan` (cari, asal, jenis, paginasi bernomor)
+- Data: `/api/naskah-kebijakan`, `/api/naskah-kebijakan/<id>`, `/api/naskah-kebijakan/<id>/berkas`
+- Siapa: akun masuk; selain admin hanya naskah aktif yang izin penulisnya tercatat diberikan; naskah lain tampil sebagai "tidak ada"
+- Aksi: saring, baca ringkasan, unduh naskah
+- Terkait: `/pustaka`, `/admin?tab=naskahkebijakan` (izin penulis, nomor seri, muat data)
+- Berkas: `public/pustaka_kebijakan.html`, `public/pustaka_kebijakan.js`, `public/admin_pengetahuan_mitra.js`
+- Uji: `tests/naskah-kebijakan.test.mjs`, `tests/skema-0090.test.mjs`
 
 ### `/topik` Topik mendalam
 
@@ -1086,12 +1097,12 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/diskusi` Diskusi
 
 - Pertanyaan: Diskusi apa yang ramai minggu ini?
-- Isi dan tab: Diskusi ramai, komentar terbaru, pintu ke forum per bidang; `?jenis=&id=` satu artikel
-- Data: `/api/diskusi/ringkas`, `/api/direktori/potret/`
+- Isi dan tab: Diskusi ramai, komentar terbaru, pintu ke forum per bidang; `?jenis=&id=` satu artikel; tanya pakar (pertanyaan saya, pertanyaan untuk saya jawab, dan antrean admin)
+- Data: `/api/diskusi/ringkas`, `/api/direktori/potret/`, `/api/tanya-pakar`, `/api/admin/tanya-pakar`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`
-- Aksi: baca, komentar, lapor
+- Aksi: baca, komentar, lapor, tanya pakar; pakar menjawab; admin meneruskan ke pakar lalu menyetujui atau mengembalikan jawaban
 - Terkait: `/bidang`, `/isu`
-- Berkas: `public/diskusi.html`, `public/diskusi.js`, `public/inti/diskusi.js`
+- Berkas: `public/diskusi.html`, `public/diskusi.js`, `public/inti/diskusi.js`, `public/tanya_pakar.js`
 - Uji: `tests/diskusi.test.mjs`
 
 ### `/siaran-pers-rinci` Rincian siaran pers
@@ -1146,10 +1157,21 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Isi dan tab: Tab kalender, daftar mendatang, arsip, konsultasi, forum dunia (alamat lama `/event`)
 - Data: `/api/agenda`, `/api/event-usul/tayang`, `/api/konsultasi`, `/api/kalender/tautan`, `kalender_rilis.json`, `/kalender.ics`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; `/kalender.ics` juga lewat token tautan
-- Aksi: saring, buka acara, buat dan cabut tautan kalender
-- Terkait: `/event/<slug>`, `/buat-event`
-- Berkas: `public/kalender.html`, `public/kalender_halaman.js`, `public/kalender.js`, `public/event.js`
+- Aksi: saring, buka acara, buat dan cabut tautan kalender, atur pengingat acara (situs, surel, WhatsApp, langganan kalender pribadi lewat `/api/pengingat`)
+- Terkait: `/event/<slug>`, `/buat-event`, `/acara`
+- Berkas: `public/kalender.html`, `public/kalender_halaman.js`, `public/kalender.js`, `public/event.js`, `public/inti/ingatkan.js`
 - Uji: `tests/kalender-fmt.test.mjs`, `tests/agenda.test.mjs`, `tests/libur.test.mjs`, `tests/rute-gabung.test.mjs`
+
+### `/acara` Ruang acara
+
+- Pertanyaan: Apa agenda, siapa pesertanya, dan apa hasil satu acara METI?
+- Isi dan tab: Daftar ruang; `/acara/<kode>` satu susunan untuk rakernas, munas, konferensi, seminar, pelantikan, rapat dengan paling banyak enam tab: Ringkas (ringkasan, hitung mundur bila tanggal dikonfirmasi, pilihan tanggal), Agenda (sesi, pembicara), Peserta (jawaban undangan, pendaftaran, tiket QR, daftar undangan, kursi), Bahan dan risalah (dokumen, setoran program kerja, risalah dan pengesahannya, rekomendasi), Kerja sama (MoU, sponsor, booth, kewajiban), Kelola (pengaturan, tim, tugas, daftar hadir). `/acara/<kode>/hadir` membuka daftar hadir
+- Data: `/api/acara-ruang`, `/api/acara-ruang/<kode>`, `/api/acara-sponsor/<kode>`, `/api/acara-risalah/<id>`, `/api/acara-ruang-dokumen/<id>`, `/api/event/ruang-<kode>/daftar|tiket|hadir|atur|tutup`, `/api/pengingat`, `/api/acara-ruang/<kode>/kalender`
+- Siapa: akun masuk; ruang rancangan hanya admin dan timnya; sesudah dikonfirmasi menurut akses ruang dan undangan; sponsor dan nilai uang hanya admin dan tim keuangan; bagian yang tidak berhak dilihat tidak ditampilkan; kode tak dikenal tampil sebagai "tidak ada"
+- Aksi: jawab undangan, daftar, setor program kerja, setuju atau keberatan atas risalah, ingatkan saya; admin: buat draf berita dari risalah yang sah; pengelola: buat dari templat, ubah, isi tiap bagian, unggah bahan, catat hadir dari kode tiket
+- Terkait: `/kalender`, `/program-kerja`, `/admin?tab=ruangacara` (sponsor semua acara, muat massal)
+- Berkas: `public/acara.html`, `public/acara.js`, `public/acara_kelola.js`, `public/acara_umum.js`, `public/acara.css`, `public/admin_acara.js`, `public/inti/ingatkan.js`, `public/inti/acara_templat.js`
+- Uji: `tests/ruang-acara.test.mjs`, `tests/pengingat.test.mjs`, `tests/wa-bot.test.mjs`
 
 ### `/event_detail` Rincian acara
 
@@ -1228,12 +1250,12 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 ### `/bidang` Bidang
 
 - Pertanyaan: Sembilan bidang kerja METI dan alatnya?
-- Isi dan tab: Indeks dan ruang `/bidang/<slug>` berisi tautan alat dan forum; tautan `/direktori*` diberi pil Perlu masuk
-- Data: `pengurus-meti.json`, `kredit-foto.json`, `/api/forum`, `/api/admin/forum/laporan`
+- Isi dan tab: Indeks dan ruang `/bidang/<slug>` berisi tautan alat dan forum; tautan `/direktori*` diberi pil Perlu masuk; tab Program kerja memuat juga tugas tindak lanjut dari notulen dan kegiatan, rapor bulanan yang dihitung (bulan tanpa data ditulis tidak ada data), dan modul percontohan beserta riwayat statusnya
+- Data: `pengurus-meti.json`, `kredit-foto.json`, `/api/forum`, `/api/admin/forum/laporan`, `/api/proker-tugas`, `/api/proker-rapor`, `/api/percontohan`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; slug tak dikenal 404; tidak tampil di menu
 - Aksi: tulis di forum, balas, lapor
 - Terkait: `/diskusi`, halaman rumah tiap alat
-- Berkas: `public/bidang.html`, `public/bidang.js`, `public/forum.js`
+- Berkas: `public/bidang.html`, `public/bidang.js`, `public/forum.js`, `public/unit_tindak.js`
 - Uji: `tests/isu.test.mjs`, `tests/produk-meti.test.mjs`, `tests/jejaring.test.mjs`
 
 ### `/produk-meti` Produk METI
@@ -1257,6 +1279,83 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Terkait: `/meti-wilayah/<kode>/kelola`, `/wilayah`
 - Berkas: `public/meti-wilayah.html`, `public/meti-wilayah.js`, `public/meti-wilayah_profil.js`, `public/meti-wilayah_papan.js`; lapisan ekosistem per provinsi (`provinsi[].eko` di `meti-wilayah.json`) ditulis `scripts/pipa/meti_ekosistem.mjs`, dijalankan ulang tiap `organisasi.json` atau `kerja_vokasi.json` berubah
 - Uji: `tests/meti-wilayah.test.mjs`, `tests/meti-wilayah-orang.test.mjs`, `tests/mw_proyek.test.mjs`, `tests/hak-objek.test.mjs`
+
+### `/program-kerja` Program kerja
+
+- Pertanyaan: Apa program kerja tiap unit dan sampai di mana?
+- Isi dan tab: Papan semua unit dengan saringan unit, status, dan tahun; rincian, bukti, dan riwayat per program; tanpa anggaran
+- Data: `/api/proker`, `/api/unit`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; hak tulis admin dan pimpinan unit diputus server
+- Aksi: tambah, ubah, unggah bukti, sahkan
+- Terkait: `/bidang/<slug>`, `/kalender`
+- Berkas: `public/program-kerja.html`, `public/program-kerja.js`, `public/proker_panel.js`, `src/proker.js`
+- Uji: `tests/unit-proker.test.mjs`, `tests/skema-0082.test.mjs`
+
+### `/ad-art` AD dan ART
+
+- Pertanyaan: Apa bunyi pasal AD dan ART dan apa kewajiban organisasi?
+- Isi dan tab: Daftar isi, cari pasal, tautan per pasal; catatan pasal dan kewajiban untuk pengurus dan admin
+- Data: `/api/adart`, `/api/adart/kewajiban`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; naskah draf dan catatan hanya pengurus ke atas
+- Aksi: cari, salin tautan pasal
+- Terkait: `/kalender`, `/admin`
+- Berkas: `public/ad-art.html`, `public/ad-art.js`, `public/adart_kelola.js`, `src/adart.js`
+- Uji: `tests/adart.test.mjs`
+
+### `/mitra` Mitra dan kerja sama
+
+- Pertanyaan: Siapa mitra METI, apa jenis hubungannya, dan bagaimana mengajak METI bekerja sama?
+- Isi dan tab: Tiga tab: Menurut jenis (nota kesepahaman, kerja sama acara, sponsor, dukungan, anggota lembaga, mitra strategis), Kerja sama internasional (bentuk, tujuan, kegiatan, mulai, status), Ajak kerja sama (formulir). Pertemuan atau undangan saja tidak tampil sebagai mitra; logo hanya bila izinnya tercatat
+- Data: `mitra-meti.json` (hubungan yang terbukti di laman terbuka), `/api/mitra`, `/api/mitra/logo/<id>`, `/api/mitra/ajakan`
+- Siapa: akun masuk; penjajakan yang belum diumumkan hanya pengurus dan admin
+- Aksi: saring menurut jenis, buka sumber, kirim ajakan kerja sama (dijawab paling lama 7 hari)
+- Terkait: `/sponsor`, `/tentang`, `/admin?tab=mitra` (register, penanggung jawab, batas jawab, muat data), `/admin?tab=kliping`
+- Berkas: `public/mitra.html`, `public/mitra.js`, `public/mitra.css`, `public/admin_pengetahuan_mitra.js`
+- Uji: `tests/mitra.test.mjs`, `tests/skema-0090.test.mjs`
+
+### `/berkas` Berkas resmi
+
+- Pertanyaan: Di mana berkas resmi METI yang paling sering diminta?
+- Isi dan tab: Satu halaman: profil, SK, struktur, logo, templat surat, dan AD/ART. Hanya versi yang berlaku; jenis yang belum ada bisa diminta
+- Data: `/api/berkas-resmi`, `/api/berkas-resmi/<kode>`, `/api/berkas-resmi/minta`
+- Siapa: akun masuk; dokumen tampil menurut hak aksesnya
+- Aksi: unduh versi berlaku, minta berkas yang belum ada
+- Terkait: `/arsip`, `/ad-art`, `/persuratan`, `/admin?tab=arsip`
+- Berkas: `public/berkas.html`, `public/berkas.js`, `public/arsip_umum.js`, `public/arsip.css`
+- Uji: `tests/arsip.test.mjs`
+
+### `/arsip` Arsip dokumen
+
+- Pertanyaan: Di mana dokumen organisasi dari rapat, acara, bidang, atau wilayah?
+- Isi dan tab: Satu halaman: cari dan saring menurut jenis, tahun, acara, bidang, dan wilayah, tabel berpaginasi, serta pratinjau PDF dan gambar
+- Data: `/api/arsip`, `/api/arsip/<id>`, `/api/arsip/<id>/pratinjau`, `/api/arsip/<id>/unduh`
+- Siapa: akun masuk; dokumen di luar hak tidak tampil dan tidak ikut terhitung
+- Aksi: cari, saring, pratinjau, unduh
+- Terkait: `/berkas`, `/galeri`, `/admin?tab=arsip` (unggah, label massal, permintaan)
+- Berkas: `public/arsip.html`, `public/arsip.js`, `public/arsip_umum.js`, `public/arsip.css`, `public/admin_arsip.js`
+- Uji: `tests/arsip.test.mjs`, `tests/skema-0091.test.mjs`
+
+### `/sponsor` Sponsor
+
+- Pertanyaan: Acara METI apa yang bisa disponsori, dengan paket apa, dan bagaimana menyatakan minat?
+- Isi dan tab: Satu halaman: acara, paket, proposal, logo sponsor yang sudah terbit, dan formulir minat. Bagian yang belum disetujui METI ditulis sedang disusun
+- Data: `/api/sponsor`, `/api/sponsor/minat`, `/api/sponsor/proposal/<id>`, `/api/sponsor/logo/<id>`
+- Siapa: semua, tanpa masuk
+- Aksi: unduh proposal, kirim minat
+- Terkait: `/mitra`, `/acara`, `/admin?tab=sponsor`
+- Berkas: `public/sponsor.html`, `public/sponsor.js`, `public/sponsor.css`, `public/admin_sponsor.js`
+- Uji: `tests/sponsor.test.mjs`
+
+### `/isi-data` Isi data
+
+- Pertanyaan: Bagaimana menambah atau membetulkan data?
+- Isi dan tab: Pilih jenis, cari entri yang ada, formulir entri baru atau pembetulan, status usulan sendiri
+- Data: `/api/isian/saya` dan rute lain di `/api/isian`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; admin yang memutus
+- Aksi: usulkan, betulkan, tarik
+- Terkait: `/admin`
+- Berkas: `public/isi-data.html`, `public/isi-data.js`, `public/inti/isian/spek.js`, `src/isian.js`
+- Uji: `tests/isian.test.mjs`, `tests/skema-0092.test.mjs`
 
 ## Akun
 
@@ -1440,6 +1539,28 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Berkas: `public/kta.html`, `public/kta.js`, `public/kta_kartu.js`, `public/iuran_layar.js`, `public/kta_dompet.js`
 - Uji: `tests/kta.test.mjs`, `tests/kta-dompet.test.mjs`, `tests/iuran.test.mjs`
 
+### `/manfaat` Manfaat anggota
+
+- Pertanyaan: Apa manfaat keanggotaan menurut jenis dan siapa mitra diskonnya?
+- Isi dan tab: Pilihan jenis keanggotaan, daftar manfaat dan mitra; jumlah anggota hanya angka resmi
+- Data: `/api/manfaat`, `/api/anggota-angka`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; tidak tampil di menu
+- Aksi: saring jenis
+- Terkait: `/kta`
+- Berkas: `public/manfaat.html`, `public/manfaat.js`, `src/anggota_layanan.js`
+- Uji: `tests/anggota-keanggotaan.test.mjs`
+
+### `/calon-pengurus` Calon pengurus
+
+- Pertanyaan: Bagaimana mengajukan diri jadi pengurus dan sampai di mana ajuannya?
+- Isi dan tab: Formulir ajuan, status, surat keputusan yang memuat akun ini, komitmen
+- Data: `/api/calon-pengurus/saya`, `/api/calon-pengurus`
+- Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; tinjau hanya admin; tidak tampil di menu
+- Aksi: ajukan, tarik, nyatakan komitmen
+- Terkait: `/persuratan`, `/admin`
+- Berkas: `public/calon-pengurus.html`, `public/calon-pengurus.js`, `src/anggota_layanan.js`
+- Uji: `tests/anggota-keanggotaan.test.mjs`
+
 **Subkelompok: Verifikasi**
 
 ### `/kta_v` Cek kartu anggota
@@ -1464,6 +1585,17 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Berkas: `public/sertifikat_v.html`, `public/sertifikat_v.js`
 - Uji: `tests/event-hadir.test.mjs`, `tests/kiriman.test.mjs`
 
+### `/surat_v` Cek keaslian surat
+
+- Pertanyaan: Apakah surat bernomor ini benar tercatat di METI?
+- Isi dan tab: `/surat/v/<kode>`: nomor, tanggal, perihal (tidak tampil untuk surat rahasia), status; kode salah berbunyi jelas; bukan tanda tangan elektronik
+- Data: `/api/surat-verifikasi/<kode>`
+- Siapa: publik lewat `/surat/v/<kode>`; alamat `/surat_v` langsung meminta login; tidak tampil di menu
+- Aksi: periksa
+- Terkait: `/persuratan`
+- Berkas: `public/surat_v.html`, `public/surat_v.js`
+- Uji: `tests/sekretariat.test.mjs`
+
 **Subkelompok: Kerja internal**
 
 ### `/admin` Admin
@@ -1474,7 +1606,7 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Siapa: peran `admin` atau `super` saja (403 lainnya, `TERKUNCI` di `src/worker.js`); tidak tampil di menu
 - Aksi: setujui, tolak, terbitkan, balas, cabut sesi, ekspor CSV
 - Terkait: `/otorisasi`, `/portal`
-- Berkas: `public/admin.html`, `public/admin.js`, `public/admin_akun.js`, `public/inti/tab_admin.js`
+- Berkas: `public/admin.html`, `public/admin.js`, `public/admin_akun.js`, `public/inti/tab_admin.js`; tab Arsip (`public/admin_arsip.js`, `public/admin_arsip_lanjut.js`): dokumen, unggah banyak, hampir sama, permintaan, dan impor zip obrolan yang dibongkar di peramban (isi obrolan tidak dikirim)
 - Uji: `tests/admin-akun.test.mjs`, `tests/admin-keamanan.test.mjs`, `tests/admin-tabel.test.mjs`, `tests/admin-0010.test.mjs`, `tests/naskah.test.mjs`
 
 ### `/otorisasi` Otorisasi
@@ -1505,7 +1637,7 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Isi dan tab: Alamat `/meti-wilayah/<kode>/kelola`: SK PDF, sekretariat, pengurus, bidang, anggota, kegiatan, proyek potensi; antrean kurasi
 - Data: `/api/wilayah/kelola`, `/api/wilayah/berkas/<id>`, `meti-wilayah.json`
 - Siapa: akun masuk, semua peran; tamu dialihkan ke `/masuk`; hak akhir diputus server (peran wilayah, `src/wilayah_kelola.js`); tidak tampil di menu
-- Aksi: unggah, ajukan; foto wajib persetujuan
+- Aksi: unggah, ajukan; foto wajib persetujuan; admin pusat: buat draf berita dari laporan yang disetujui (`public/berita_draf.js`)
 - Terkait: `/meti-wilayah`, `/admin` (tab METI Wilayah)
 - Berkas: `public/meti-wilayah-kelola.html`, `public/meti-wilayah-kelola.js`, `public/meti-wilayah_laporan.js`
 - Uji: `tests/meti-wilayah.test.mjs`, `tests/hak-objek.test.mjs`
@@ -1520,6 +1652,28 @@ Dihitung 25 Des 2026 dari `SEMUA` di `public/inti/peta_situs.js`. Kolom terakhir
 - Terkait: `/o/<id>`, `/admin` (tab Halaman lembaga)
 - Berkas: `public/kelola-halaman.html`, `public/kelola-halaman.js`, `public/inti/halaman_lembaga.js`
 - Uji: `tests/halaman-lembaga.test.mjs`
+
+### `/persuratan` Persuratan
+
+- Pertanyaan: Surat apa yang keluar dan masuk, dan siapa yang harus menindaklanjuti?
+- Isi dan tab: Surat keluar, surat masuk, disposisi saya, templat, arsip, perlu tindakan (antrean persetujuan, daftar tindak lanjut, wewenang tanda tangan, surat berseri)
+- Data: `/api/persuratan`, `/api/persuratan/serial|tindakan|wewenang|persetujuan|urai`, `/api/persuratan/keluar/<id>/kode`
+- Siapa: pengurus, admin, super; surat rahasia hanya admin dan penerima disposisi; tidak tampil di menu
+- Aksi: susun, periksa, beri nomor, catat kirim, disposisikan, unduh CSV, setujui atau tolak surat, tetapkan dan cabut wewenang, buat surat berseri, buat kode dan QR cek keaslian, tempel teks undangan
+- Terkait: `/admin`, `/calon-pengurus`, `/sekretariat`
+- Berkas: `public/persuratan.html`, `public/persuratan.js`, `public/persuratan_wewenang.js`, `public/persuratan_seri.js`, `public/persuratan_kode.js`, `public/persuratan_urai.js`, `src/persuratan.js`, `src/sekretariat.js`
+- Uji: `tests/persuratan.test.mjs`, `tests/skema-0080.test.mjs`, `tests/sekretariat.test.mjs`
+
+### `/sekretariat` Sekretariat
+
+- Pertanyaan: Siapa mewakili METI di rapat, barang apa yang tersisa, dan apa yang dilaporkan sekretariat triwulan ini?
+- Isi dan tab: Perwakilan rapat, barang, laporan triwulan, ringkasan mingguan, akun resmi
+- Data: `/api/sekretariat/perwakilan|barang|laporan|ringkasan|akun-resmi`, `/api/persuratan/urai`
+- Siapa: admin dan super melihat lima tab; pengurus hanya rapat yang menunjuk dirinya dan laporan yang sudah ditetapkan; tidak tampil di menu
+- Aksi: catat rapat dan laporannya, catat barang masuk dan keluar, rakit lalu tetapkan laporan triwulan, salin ringkasan, catat akun resmi tanpa sandi
+- Terkait: `/persuratan`, `/kalender`
+- Berkas: `public/sekretariat.html`, `public/sekretariat.js`, `public/sekretariat_umum.js`, `public/sekretariat_wakil.js`, `public/sekretariat_barang.js`, `public/sekretariat_laporan.js`, `public/sekretariat_ringkasan.js`, `public/sekretariat_akun.js`, `public/sekretariat.css`, `src/sekretariat.js`
+- Uji: `tests/sekretariat.test.mjs`
 
 **Subkelompok: Halaman sistem**
 
@@ -1571,6 +1725,7 @@ Alamat yang cangkangnya berkas lain, dilayani `src/worker.js` (fungsi `halaman`)
 | `/bidang/<slug>` | `/bidang` | sembilan slug di `NAMA_BIDANG` |
 | `/alat-3d/<id>`, `/alat-3d/denah/<id>` | `/alat-3d` | id dari `alat.json` atau `alat_denah.json` |
 | `/event/<slug>` | `/event_detail` | bentuk lain 404 |
+| `/pustaka/kebijakan/<id>` | `/pustaka_kebijakan` | naskah yang belum berizin tampil sebagai "tidak ada" |
 | `/video/<id 11 huruf>` | `/video_detail` | judul dari potret video |
 | `/siaran-pers/<id>` | `/siaran-pers-rinci` | tak dikenal 404 |
 | `/media/<slug>`, `/media/tulis` | `/media_baca`, `/media_tulis` | tidak disimpan cache |

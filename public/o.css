@@ -23,8 +23,7 @@
 .oj-pils{display:flex;flex-wrap:wrap;gap:8px;margin:0}
 .oj-pil{display:inline-flex;align-items:center;min-height:24px;padding:0 10px;border-radius:var(--r-pil);background:var(--info-bg);color:var(--info);font:600 var(--t-kecil)/1 var(--font);white-space:nowrap}
 .oj-pil-rank,.oj-pil-ok{background:var(--ok-bg);color:var(--ok)}
-.oj-pil-warn{background:var(--warn-bg);color:var(--warn)}
-.oj-pil-bad{background:var(--bad-bg);color:var(--bad)}
+
 .oj-pil-ganda{margin-left:6px;background:var(--warn-bg);color:var(--warn);cursor:help}
 .oj-jawab{margin:0;max-width:none;font:500 var(--t-h3)/var(--lh-isi) var(--font);color:var(--ink)}
 .oj-kutip{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;padding:12px 16px;border:1px solid var(--line-cell);border-radius:var(--r);background:var(--surface)}

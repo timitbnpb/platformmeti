@@ -44,7 +44,7 @@
 .jm-adm-cek{width:auto;padding-inline:4px}
 .jm-adm-tabel td{vertical-align:middle}
 .jm-adm-tabel td,.jm-adm-tabel th{padding-inline:8px}
-.jm-adm-c-no{width:90px}.jm-adm-c-nama{min-width:220px}.jm-adm-c-jenis{min-width:130px}.jm-adm-c-kontak{min-width:210px}.jm-adm-c-iuran{width:130px}.jm-adm-c-status{width:100px}.jm-adm-c-aksi{width:90px}
+.jm-adm-c-no{width:90px}.jm-adm-c-nama{min-width:196px}.jm-adm-c-jenis{min-width:130px}.jm-adm-c-kontak{min-width:170px}.jm-adm-c-iuran{width:130px}.jm-adm-c-status{width:100px}.jm-adm-c-aksi{width:90px}
 .jm-adm-tabel .jm-adm-jn{margin:0 4px 2px 0}
 .jm-adm-thn{display:inline-flex;flex-wrap:wrap;gap:4px}
 .jm-adm-thn .jm-adm-ok{display:inline-flex;align-items:center;gap:2px;font-size:var(--t-label);color:var(--ok)}

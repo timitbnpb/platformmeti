@@ -130,3 +130,15 @@ test("klien Worker: satu rute, secret di header; galat jadi pesan biasa", async 
   assert.equal(kirim.length, 0);
   assert.equal(await buatBot({ rumah, tanya: async () => "isi" }).kirimRingkasan(k, senin), 1);
 });
+
+test("pengingat acara: gateway memanggil /api/wa/pengingat dan mengirim tiap baris sekali; nomor tak sah dilewati", async () => {
+  const jalur = [], terkirim = [];
+  const tanya = klienWorker({ url: "https://uji.test", rahasia: "s", fetch: async (u, o) => { jalur.push([new URL(u).pathname, o.headers.authorization]);
+    return Response.json({ baris: [{ nomor: "6281200000001", teks: "Besok: Acara karangan" }, { nomor: "abc", teks: "x" }, { nomor: "6281200000002", teks: "" }] }); } });
+  const bot = buatBot({ rumah: mkdtempSync(join(tmpdir(), "wa-ingat-")), tanya });
+  assert.equal(await bot.kirimPengingatAcara(async (n, teks) => { terkirim.push([n, teks]); }), 1);
+  assert.deepEqual(jalur, [["/api/wa/pengingat", "Bearer s"]]);
+  assert.deepEqual(terkirim, [["6281200000001", "Besok: Acara karangan"]]);
+  // bot tanpa klien Worker (uji lama) tidak melempar
+  assert.equal(await buatBot({ rumah: mkdtempSync(join(tmpdir(), "wa-ingat-")), tanya: async () => "x" }).kirimPengingatAcara(async () => {}), 0);
+});

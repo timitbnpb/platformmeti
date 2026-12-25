@@ -29,7 +29,7 @@ test("hak: tamu 401, anggota/pengurus/kurator 403 di tiga rute kotak", async () 
   }
 });
 
-const NOL = Object.fromEntries(["koreksi", "portal", "surel", "gantisurel", "pendaftaran", "lowongan", "setoran", "halaman", "surat", "diskusi", "suara", "bayar_acara", "sertifikat", "pokja", "saran", "eventusul", "tulisan"].map((k) => [k, 0]));
+const NOL = Object.fromEntries(["koreksi", "portal", "surel", "gantisurel", "pendaftaran", "lowongan", "setoran", "halaman", "surat", "diskusi", "suara", "bayar_acara", "sertifikat", "pokja", "saran", "eventusul", "tulisan", "isian", "minat_sponsor", "kerja_sama"].map((k) => [k, 0]));
 test("kotak: kosong, lalu butir nyata dari semua tabel antrean dengan hitungan tepat", async () => {
   const nol = await panggil("/api/admin/kotak", "GET", "admin");
   assert.equal(nol.status, 200);

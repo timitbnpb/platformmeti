@@ -290,6 +290,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Data | Terbitan dan rujukan | `/topik` | Topik mendalam | ya | tidak |
 | Data | Terbitan dan rujukan | `/sejarah` | Sejarah | ya | tidak |
 | Data | Terbitan dan rujukan | `/setor-dokumen` | Setor dokumen | ya | tidak |
+| Data | Terbitan dan rujukan | `/pustaka_kebijakan` | Naskah kebijakan | tidak | tidak |
 | Data | Belajar dan alat | `/kenapa` | Kenapa energi terbarukan | ya | tidak |
 | Data | Belajar dan alat | `/pengetahuan` | Pusat pengetahuan | ya | tidak |
 | Data | Belajar dan alat | `/kebutuhan` | Jawaban per kebutuhan | ya | tidak |
@@ -308,6 +309,7 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Kabar | Kabar | `/media_tulis` | Tulis tulisan | tidak | tidak |
 | Kabar | Agenda | `/kalender` | Kalender acara | ya | tidak |
 | Kabar | Agenda | `/event_detail` | Rincian acara | tidak | tidak |
+| Kabar | Agenda | `/acara` | Ruang acara | ya | tidak |
 | Kabar | Dokumentasi | `/galeri` | Galeri | ya | tidak |
 | Kabar | Dokumentasi | `/video_detail` | Rincian video | tidak | tidak |
 | Kabar | Dokumentasi | `/kredit-foto` | Kredit foto | tidak | tidak |
@@ -316,6 +318,13 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | METI | Kerja organisasi | `/bidang` | Bidang | tidak | tidak |
 | METI | Kerja organisasi | `/produk-meti` | Produk METI | ya | tidak |
 | METI | Kerja organisasi | `/meti-wilayah` | METI Wilayah | ya | tidak |
+| METI | Kerja organisasi | `/program-kerja` | Program kerja | ya | tidak |
+| METI | Kerja organisasi | `/ad-art` | AD dan ART | ya | tidak |
+| METI | Kerja organisasi | `/isi-data` | Isi data | ya | tidak |
+| METI | Kerja organisasi | `/berkas` | Berkas resmi | ya | tidak |
+| METI | Kerja organisasi | `/arsip` | Arsip dokumen | ya | tidak |
+| METI | Kerja organisasi | `/mitra` | Mitra dan kerja sama | ya | tidak |
+| METI | Kerja organisasi | `/sponsor` | Jadi sponsor | ya | ya |
 | Akun | Masuk dan daftar | `/masuk` | Masuk | tidak | ya |
 | Akun | Masuk dan daftar | `/daftar` | Daftar anggota | tidak | ya |
 | Akun | Masuk dan daftar | `/aktivasi` | Aktivasi akun | tidak | ya |
@@ -332,13 +341,18 @@ Daftar lengkap dan terkini dari `public/inti/peta_situs.js` (satu-satunya sumber
 | Akun | Ruang anggota | `/saran` | Saran dan masukan | tidak | tidak |
 | Akun | Ruang anggota | `/buat-event` | Acara saya | tidak | tidak |
 | Akun | Ruang anggota | `/kta` | Kartu anggota | tidak | tidak |
+| Akun | Ruang anggota | `/manfaat` | Manfaat anggota | tidak | tidak |
+| Akun | Ruang anggota | `/calon-pengurus` | Calon pengurus | tidak | tidak |
 | Akun | Verifikasi | `/kta_v` | Cek kartu anggota | tidak | ya |
 | Akun | Verifikasi | `/sertifikat_v` | Cek sertifikat | tidak | ya |
+| Akun | Verifikasi | `/surat_v` | Cek keaslian surat | tidak | ya |
 | Akun | Kerja internal | `/admin` | Admin | tidak | tidak |
 | Akun | Kerja internal | `/otorisasi` | Otorisasi | tidak | tidak |
 | Akun | Kerja internal | `/portal` | Portal pengurus | tidak | tidak |
 | Akun | Kerja internal | `/meti-wilayah-kelola` | Kelola METI Wilayah | tidak | tidak |
 | Akun | Kerja internal | `/kelola-halaman` | Kelola halaman | tidak | tidak |
+| Akun | Kerja internal | `/persuratan` | Persuratan | tidak | tidak |
+| Akun | Kerja internal | `/sekretariat` | Sekretariat | tidak | tidak |
 | Akun | Halaman sistem | `/404` | Halaman tidak ditemukan | tidak | ya |
 | Akun | Halaman sistem | `/offline` | Tanpa koneksi | tidak | tidak |
 | Akun | Halaman sistem | `/gangguan` | Gangguan layanan | tidak | tidak |

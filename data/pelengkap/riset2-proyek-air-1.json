@@ -1,0 +1,438 @@
+{
+ "berkas": "proyek.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "gem_geothermal_L100000700157",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 1600000000,
+      "satuan": "USD",
+      "catatan": "perkiraan total biaya proyek (CPI 2015), 330 MW"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 6.79,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.cif.org/sites/cif_enc/files/knowledge-documents/using-private-finance-to-accelerate-geothermal-deployment-sarulla-geothermal-power-plant-in-indonesia-_1.pdf",
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100000700146",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 700000000,
+      "satuan": "USD",
+      "catatan": "total biaya pembangunan tahap 1"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 8.86,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku; PPA kemudian disesuaikan"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://infrastructure.greenstreet.com/articles/132986/rantau-dedap-geothermal-indonesia",
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "pj_0266",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 490000000,
+      "satuan": "USD",
+      "catatan": "anggaran unit 2"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.thinkgeoenergy.com/drilling-starts-for-80-mw-expansion-of-muara-laboh-geothermal-site-indonesia/"
+   }
+  },
+  {
+   "id": "pj_0078",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 903703300,
+      "satuan": "USD",
+      "catatan": "Rp13,4 triliun; Detik 2023 menulis US$895 juta"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://esdm.go.id/id/media-center/arsip-berita/wamen-arcandra-ini-bukti-pelaksanaan-komitmen-energi-terbarukan"
+   }
+  },
+  {
+   "id": "pj_0066",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 1670000000,
+      "satuan": "USD",
+      "catatan": "Rp26,2 triliun; Detik 2026 menulis Rp21,6 triliun"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://katadata.co.id/ekonomi-hijau/energi-baru/66bdfcd7448dd/plta-batang-toru-ditargetkan-beroperasi-lebih-cepat-di-semester-i-2026"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100000602132",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 2600000000,
+      "satuan": "USD"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://powerline.net.in/2023/03/03/construction-starts-on-usd2-6-billion-hydropower-plant-in-indonesia/"
+   }
+  },
+  {
+   "id": "gem_hydropower_L100001045710",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 172900000,
+      "satuan": "USD",
+      "catatan": "perkiraan total biaya proyek saat PPA"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 8.3566,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": null,
+     "catatan": "tarif dasar levelized komponen ABCDE"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://industri.kontan.co.id/news/pln-beli-listrik-dari-plta-semangka",
+    "harga_ppa": "https://industri.kontan.co.id/news/pln-beli-listrik-dari-plta-semangka"
+   }
+  },
+  {
+   "id": "pj_0259",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 200000000,
+      "satuan": "USD",
+      "catatan": "mendekati US$200 juta untuk Karaha unit 1 (30 MW) sampai COD"
+     }
+    ],
+    "harga_ppa": {
+     "nilai": 8.6,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": 2018,
+     "catatan": "harga jual PGE ke PLN saat COD unit 1"
+    }
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.thinkgeoenergy.com/pertamina-starts-operation-of-30-mw-karaha-unit-1-geothermal-plant/",
+    "harga_ppa": "https://www.dunia-energi.com/resmi-beroperasi-harga-jual-listrik-pltp-karaha-unit-i-belum-sesuai-keekonomian/"
+   }
+  },
+  {
+   "id": "pj_0237",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 45500000,
+      "satuan": "USD",
+      "catatan": "Salak Binary"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.petromindo.com/news/article/strengthening-the-energy-transition-barito-renewables-inaugurates-expansion-and-capacity-addition-of-five-star-energy-geothermal-projects"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100001063273",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 45500000,
+      "satuan": "USD",
+      "catatan": "Salak Binary"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.petromindo.com/news/article/strengthening-the-energy-transition-barito-renewables-inaugurates-expansion-and-capacity-addition-of-five-star-energy-geothermal-projects"
+   }
+  },
+  {
+   "id": "pj_0240",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 106300000,
+      "satuan": "USD",
+      "catatan": "Wayang Windu unit 3, 30 MW"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.petromindo.com/news/article/strengthening-the-energy-transition-barito-renewables-inaugurates-expansion-and-capacity-addition-of-five-star-energy-geothermal-projects"
+   }
+  },
+  {
+   "id": "pj_0235",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 133000000,
+      "satuan": "USD",
+      "catatan": "Salak unit 7, 40 MW"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.petromindo.com/news/article/strengthening-the-energy-transition-barito-renewables-inaugurates-expansion-and-capacity-addition-of-five-star-energy-geothermal-projects"
+   }
+  },
+  {
+   "id": "pj_0270",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 305000000,
+      "satuan": "USD",
+      "catatan": "rencana belanja modal unit 3"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.fortuneidn.com/business/pgeo-garap-empat-proyek-senilai-us-1-09-miliar-ditargetkan-beroperasi-00-5mjpg-krpgzk/amp"
+   }
+  },
+  {
+   "id": "pj_0271",
+   "isi": {
+    "nilai_investasi": [
+     {
+      "nilai": 290000000,
+      "satuan": "USD",
+      "catatan": "rencana belanja modal unit 4"
+     }
+    ]
+   },
+   "sumber": {
+    "nilai_investasi": "https://www.fortuneidn.com/business/pgeo-garap-empat-proyek-senilai-us-1-09-miliar-ditargetkan-beroperasi-00-5mjpg-krpgzk/amp"
+   }
+  },
+  {
+   "id": "pj_0193",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 4.6,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": 2004,
+     "catatan": "energi primer (1.175 GWh per tahun); energi sekunder 2,10; amandemen PPA"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://sustainabletravel.org/wp-content/uploads/AsahanHydro-RCP-4118-CDM-Project-Design-Document.pdf"
+   }
+  },
+  {
+   "id": "pj_0265",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 9.4,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku; PPA diamandemen untuk unit 2 dan 3"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "gem_geothermal_L100000700144",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 9.5,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "pj_0246",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 8.58,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku (proyek 110 MW)"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "pj_0245",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 8.09,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "pj_0272",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 8.1,
+     "satuan": "sen USD/kWh",
+     "jenis": "tarif lelang",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "pj_0252",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 9.5,
+     "satuan": "sen USD/kWh",
+     "jenis": "ppa",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku (rencana 5 MW)"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "pj_0221",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 1705,
+     "satuan": "Rp/kWh",
+     "jenis": "tarif lelang",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku (rencana 10 MW)"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "pj_0256",
+   "isi": {
+    "harga_ppa": {
+     "nilai": 1250,
+     "satuan": "Rp/kWh",
+     "jenis": "tarif lelang",
+     "tahun": null,
+     "catatan": "tabel ADB 2016; harga awal, belum tentu masih berlaku (rencana 5 MW)"
+    }
+   },
+   "sumber": {
+    "harga_ppa": "https://www.cif.org/sites/cif_enc/files/meeting-documents/160701_adb_private_sector_geothermal_program_ino_phi.pdf"
+   }
+  },
+  {
+   "id": "pj_0229",
+   "isi": {
+    "cod_aktual": [
+     {
+      "nilai": 2000,
+      "catatan": "Darajat unit 2"
+     }
+    ]
+   },
+   "sumber": {
+    "cod_aktual": "https://www.adb.org/sites/default/files/publication/157824/unlocking-indonesias-geothermal-potential.pdf"
+   }
+  },
+  {
+   "id": "pj_0230",
+   "isi": {
+    "cod_aktual": [
+     {
+      "nilai": 1994,
+      "catatan": "unit 1 dan 2"
+     }
+    ]
+   },
+   "sumber": {
+    "cod_aktual": "https://www.adb.org/sites/default/files/publication/157824/unlocking-indonesias-geothermal-potential.pdf"
+   }
+  },
+  {
+   "id": "pj_0231",
+   "isi": {
+    "cod_aktual": [
+     {
+      "nilai": 1997,
+      "catatan": "unit 4, unit pertama di kelompok ini"
+     }
+    ]
+   },
+   "sumber": {
+    "cod_aktual": "https://www.adb.org/sites/default/files/publication/157824/unlocking-indonesias-geothermal-potential.pdf"
+   }
+  },
+  {
+   "id": "pj_0241",
+   "isi": {
+    "cod_aktual": [
+     {
+      "nilai": 2000,
+      "catatan": "unit 1"
+     }
+    ]
+   },
+   "sumber": {
+    "cod_aktual": "https://www.adb.org/sites/default/files/publication/157824/unlocking-indonesias-geothermal-potential.pdf"
+   }
+  }
+ ]
+}

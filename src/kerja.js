@@ -34,6 +34,23 @@ async function namaOrganisasi(env, req, id) {
   return o.nama.slice(0, 160);
 }
 
+// Dipakai rute pusat (prov null) dan admin wilayah (src/wilayah_admin.js).
+export async function kerjaAntreanRute(req, env, akun, prov = null) {
+  const q = new URL(req.url).searchParams, status = q.get("status") || "menunggu";
+  if (!["menunggu", "terbit", "tolak"].includes(status)) return gagal("masukan_salah", 422);
+  const r = await hak.kerjaAntrean(env, akun, status, q.get("hal") ?? 1, prov);
+  return r ? json(r, 200, PRIVAT) : NONAKTIF();
+}
+export async function kerjaPutusRute(req, env, akun, p, prov = null) {
+  if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
+  const b = await bacaBody(req, 2048);
+  const catatan = teks(b.catatan, 500);
+  if (!["terbit", "tolak"].includes(b.aksi) || (b.aksi === "tolak" && !catatan)) return gagal("masukan_salah", 422);
+  const r = await hak.kerjaPutus(env, akun, p.params.id, b.aksi, catatan, prov);
+  if (!r) return NONAKTIF();
+  return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");
+}
+
 export const rute = {
   // Lowongan terbit dari anggota (semua akun masuk boleh melihat).
   "GET /api/kerja": async (req, env, ctx, p) => {
@@ -98,22 +115,6 @@ export const rute = {
   },
 
   // ---------------- admin ----------------
-  "GET /api/admin/kerja": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
-    const q = new URL(req.url).searchParams, status = q.get("status") || "menunggu";
-    if (!["menunggu", "terbit", "tolak"].includes(status)) return gagal("masukan_salah", 422);
-    const r = await hak.kerjaAntrean(env, akun, status, q.get("hal") ?? 1);
-    return r ? json(r, 200, PRIVAT) : NONAKTIF();
-  },
-
-  "POST /api/admin/kerja/:id": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
-    if (!RE_ID.test(p.params.id)) return gagal("tidak_ditemukan");
-    const b = await bacaBody(req, 2048);
-    const catatan = teks(b.catatan, 500);
-    if (!["terbit", "tolak"].includes(b.aksi) || (b.aksi === "tolak" && !catatan)) return gagal("masukan_salah", 422);
-    const r = await hak.kerjaPutus(env, akun, p.params.id, b.aksi, catatan);
-    if (!r) return NONAKTIF();
-    return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");
-  },
+  "GET /api/admin/kerja": async (req, env, ctx, p) => kerjaAntreanRute(req, env, perlu(p, ADM)),
+  "POST /api/admin/kerja/:id": async (req, env, ctx, p) => kerjaPutusRute(req, env, perlu(p, ADM), p),
 };

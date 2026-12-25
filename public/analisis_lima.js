@@ -83,8 +83,8 @@ const geserHtml = (id, label, maks, step, nilai) => `<label class="al-geser"><sp
 
 function kerangka({ a, lolos, catatLencana = "", cara, sumberT, tgl, kiri, kanan, bawah = "" }) {
   akar.innerHTML = `<div class="al-bar"><h2>${esc(t(`al.${a}.judul`))} ${lolos ? `<span class="jm-pil jm-pil-ok">${ikon("centang", 14)}${esc(t("al.lolos"))}${catatLencana ? " " + esc(catatLencana) : ""}</span>` : buktiHtml("hipotesis", { tag: "span" })}${catatLencana ? " " + buktiHtml("hipotesis", { tag: "span" }) : ""}</h2>
-    <details><summary class="jm-tbl jm-tbl-kecil">${ikon("metode", 16)}<span>${esc(t("al.cara"))}</span></summary><div class="al-lipat"><ol>${cara.map((c) => `<li>${esc(c)}</li>`).join("")}</ol></div></details>
-    <details><summary class="jm-tbl jm-tbl-kecil">${ikon("info", 16)}<span>${esc(t("jm.sumber"))}</span></summary><div class="al-lipat"><ul>${sumberT.map((s) => `<li><a href="${esc(s.url || "#")}"${/^https?:/.test(s.url || "") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${esc(s.judul)}</a>${s.tanggal && s.tanggal.length > 4 ? `, ${esc(tanggal(s.tanggal))}` : s.tanggal ? `, ${esc(s.tanggal)}` : ""}</li>`).join("")}</ul></div></details>
+    <details data-jendela><summary>${ikon("metode", 16)}<span>${esc(t("bukti.cara"))}</span></summary><div class="al-lipat"><ol>${cara.map((c) => `<li>${esc(c)}</li>`).join("")}</ol></div></details>
+    <details data-jendela><summary>${ikon("info", 16)}<span>${esc(t("jm.sumber"))}</span></summary><div class="al-lipat"><ul>${sumberT.map((s) => `<li><a href="${esc(s.url || "#")}"${/^https?:/.test(s.url || "") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${esc(s.judul)}</a>${s.tanggal && s.tanggal.length > 4 ? `, ${esc(tanggal(s.tanggal))}` : s.tanggal ? `, ${esc(s.tanggal)}` : ""}</li>`).join("")}</ul></div></details>
     <button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="csv">${ikon("unduh", 16)}<span>${esc(t("al.csv"))}</span></button></div>
     <p class="al-catat">${esc(t("al.tgl", { tgl: tanggal(tgl) }))}</p>
     <div class="al-dua"><div class="al-kotak al-kiri">${jadiHtml(kiri)}</div><div class="al-kotak al-kanan">${jadiHtml(kanan)}</div></div>

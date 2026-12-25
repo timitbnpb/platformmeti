@@ -1,11 +1,17 @@
 // src/hak/pendaftaran.js: fungsi domain pendaftaran di balik pintu D1 hak.js. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
-import { HALAMAN_ADM, RE_ID, boleh, gerbangAdm, ip16, kini, mk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { HALAMAN_ADM, RE_ID, boleh, gerbangAdm, gerbangLingkup, ip16, kini, mk, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { acak } from "../util.js";
+import { basisAda } from "./anggota_basis.js";
 
 /* ========================= Pendaftaran anggota mandiri (0021) ========================= */
 export const JENIS_DAFTAR = ["pelajar", "individu", "ngo", "usaha_kecil", "usaha_besar", "utama"];
 export const KUNCI_ATUR_DAFTAR = ["iuran_pelajar", "iuran_individu", "iuran_ngo", "iuran_usaha_kecil", "iuran_usaha_besar", "iuran_utama", "rekening_bank", "rekening_nomor", "rekening_nama", "rekening_catatan"];
 const gerbangPend = (akun) => { const i = boleh(akun?.peran, "ubah", "pendaftaran", undefined, akun); if (!i.ok) throw tolak(i.alasan); };
 const KOLOM_LIST_DAFTAR = "id, jenis, status, nama, organisasi, kota, prov, bayar, tanpa_lunas, iuran, dibuat, diputus_pada";
+// Disetujui admin wilayah (tautan aktivasi tidak ditampilkan kepadanya), akun masih menunggu, dan pusat belum membuat tautan sesudahnya. Dibaca dari jejak.
+const SETUJU_WILAYAH = "pendaftaran setuju, tautan dari pusat";
+export const PERLU_TAUTAN = `(status = 'disetujui' AND EXISTS (SELECT 1 FROM akun a JOIN jejak s ON s.tabel = 'pendaftaran' AND s.baris_id = CAST(pendaftaran.id AS TEXT) AND json_extract(s.ke, '$.ringkas') = '${SETUJU_WILAYAH}'
+  WHERE a.id = pendaftaran.akun_id AND a.status = 'menunggu' AND NOT EXISTS (SELECT 1 FROM jejak t WHERE t.tabel = 'akun' AND t.baris_id = CAST(a.id AS TEXT) AND t.id > s.id AND json_extract(t.ke, '$.ringkas') LIKE 'tautan aktivasi baru%')))`;
 const jejakPend = (env, siapa, peran, aksi, id, ke, kondisi = "") =>
   env.DB.prepare(`INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, ?, 'pendaftaran', ?, ? ${kondisi}`).bind(siapa, peran, aksi, String(id), JSON.stringify(ke));
 
@@ -65,25 +71,28 @@ export async function pendaftaranBuktiTambah(env, tokenHash, { kunci, tipe, ukur
   return a.meta.changes === 1;
 }
 
-export async function pendaftaranDaftar(env, akun, { status = "menunggu", jenis = "", prov = "", hal = 1 } = {}) {
-  gerbangPend(akun);
+export async function pendaftaranDaftar(env, akun, { status = "menunggu", jenis = "", prov = "", hal = 1 } = {}, lingkup = null) {
+  gerbangLingkup(akun, lingkup, gerbangPend);
+  if (lingkup) prov = lingkup;
   const w = ["status = ?"], b = [status];
   if (jenis) { w.push("jenis = ?"); b.push(jenis); }
   if (prov) { w.push("prov = ?"); b.push(prov); }
   const h = Math.min(Math.max(Number(hal) || 1, 1), 10000);
+  const kolom = lingkup ? KOLOM_LIST_DAFTAR : `${KOLOM_LIST_DAFTAR}, ${PERLU_TAUTAN} AS perlu_tautan`;
   return tanpaTabel(async () => {
     const [r, t, hit] = await env.DB.batch([
-      env.DB.prepare(`SELECT ${KOLOM_LIST_DAFTAR} FROM pendaftaran WHERE ${w.join(" AND ")} ORDER BY id DESC LIMIT ? OFFSET ?`).bind(...b, HALAMAN_ADM, (h - 1) * HALAMAN_ADM),
+      env.DB.prepare(`SELECT ${kolom} FROM pendaftaran WHERE ${w.join(" AND ")} ORDER BY id DESC LIMIT ? OFFSET ?`).bind(...b, HALAMAN_ADM, (h - 1) * HALAMAN_ADM),
       env.DB.prepare(`SELECT COUNT(*) AS n FROM pendaftaran WHERE ${w.join(" AND ")}`).bind(...b),
-      env.DB.prepare("SELECT status, COUNT(*) AS n FROM pendaftaran GROUP BY status")]);
-    return { baris: r.results, total: t.results[0].n, hitung: Object.fromEntries(hit.results.map((x) => [x.status, x.n])) };
+      env.DB.prepare("SELECT status, COUNT(*) AS n FROM pendaftaran WHERE ?1 IS NULL OR prov = ?1 GROUP BY status").bind(lingkup)]);
+    return { baris: lingkup ? r.results : r.results.map((x) => ({ ...x, perlu_tautan: !!x.perlu_tautan })), total: t.results[0].n, hitung: Object.fromEntries(hit.results.map((x) => [x.status, x.n])) };
   });
 }
-export async function pendaftaranRincian(env, akun, id) {
-  gerbangPend(akun);
+export async function pendaftaranRincian(env, akun, id, lingkup = null) {
+  gerbangLingkup(akun, lingkup, gerbangPend);
   if (!RE_ID.test(String(id))) throw salah("id tidak sah");
-  const p = await env.DB.prepare("SELECT id, jenis, status, nama, surel, hp, organisasi, kota, prov, rinci, foto_kunci IS NOT NULL AS ada_foto, bayar, iuran, tanpa_lunas, catatan_admin, akun_id, dibuat, diputus_pada FROM pendaftaran WHERE id = ?").bind(Number(id)).first();
+  const p = await env.DB.prepare("SELECT id, jenis, status, nama, surel, hp, organisasi, kota, prov, rinci, foto_kunci IS NOT NULL AS ada_foto, bayar, iuran, tanpa_lunas, catatan_admin, akun_id, dibuat, diputus_pada FROM pendaftaran WHERE id = ?1 AND (?2 IS NULL OR prov = ?2)").bind(Number(id), lingkup).first();
   if (!p) return null;
+  if (lingkup) await jejakPend(env, akun.id, akun.peran, "tinjau", p.id, { ringkas: "admin wilayah membuka data pendaftar" }).run(); // memuat surel dan telepon
   let rinci = {}; try { rinci = JSON.parse(p.rinci); } catch { /* rusak = kosong */ }
   const bukti = (await env.DB.prepare("SELECT id, tipe, ukuran, status, catatan, dibuat FROM pendaftaran_bukti WHERE pendaftaran_id = ? ORDER BY id DESC").bind(p.id).all()).results;
   return { ...p, rinci, bukti };
@@ -96,12 +105,29 @@ export async function pendaftaranBuktiKunci(env, akun, bid) {
   gerbangPend(akun);
   return env.DB.prepare("SELECT kunci_r2, tipe FROM pendaftaran_bukti WHERE id = ?").bind(Number(bid)).first();
 }
+// Satu baris basis per akun: tautkan baris bersurel sama (nama atau jenis cocok, supaya surel kantor bersama tidak salah tautan), kalau tidak ada sisipkan.
+function tautBasis(env, id, oleh, n) {
+  const DARI = "FROM pendaftaran p WHERE p.id = ?1 AND p.status = 'disetujui' AND p.diputus_oleh = ?2 AND p.diputus_pada = ?3 AND p.akun_id IS NOT NULL AND NOT EXISTS (SELECT 1 FROM anggota_basis x WHERE x.akun_id = p.akun_id)";
+  const JENIS = "CASE p.jenis WHEN 'ngo' THEN 'organisasi' WHEN 'usaha_kecil' THEN 'perusahaan' WHEN 'usaha_besar' THEN 'perusahaan' WHEN 'utama' THEN 'utama' ELSE 'individu' END";
+  return [
+    env.DB.prepare(`UPDATE anggota_basis SET akun_id = d.akun_id FROM (SELECT p.akun_id, p.surel, p.nama, ${JENIS} AS jenis ${DARI}) d
+      WHERE anggota_basis.id = (SELECT b.id FROM anggota_basis b, pendaftaran q WHERE q.id = ?1 AND b.surel = q.surel COLLATE NOCASE AND b.akun_id IS NULL AND (b.tanda IS NULL OR b.tanda <> 'hapus')
+        AND (lower(b.nama) = lower(q.nama) OR b.jenis IS NULL OR b.jenis = d.jenis) ORDER BY lower(b.nama) = lower(q.nama) DESC, b.rowid LIMIT 1)`).bind(id, oleh, n),
+    env.DB.prepare(`INSERT INTO anggota_basis (id, akun_id, nama, surel, jenis) SELECT ?4, p.akun_id, p.nama, p.surel, ${JENIS} ${DARI}`).bind(id, oleh, n, "am_" + acak(6)),
+  ];
+}
 // Setujui: akun anggota 'menunggu' + tautan aktivasi (hash dari rute) dalam SATU batch; tanpa lunas = bertanda. Tolak: alasan wajib.
-export async function pendaftaranPutus(env, akun, id, aksi, { catatan = null, aktivasiHash = null, aktivasiSampai = null } = {}) {
-  gerbangPend(akun);
+export async function pendaftaranPutus(env, akun, id, aksi, { catatan = null, aktivasiHash = null, aktivasiSampai = null } = {}, lingkup = null) {
+  gerbangLingkup(akun, lingkup, gerbangPend);
   if (!["setuju", "tolak"].includes(aksi)) throw salah("aksi tidak dikenal");
   if (!RE_ID.test(String(id))) throw salah("id tidak sah");
   const n = kini();
+  // Admin wilayah: hanya provinsinya, dan menyetujui hanya yang iurannya sudah dinyatakan lunas oleh pusat.
+  if (lingkup) {
+    const p = await env.DB.prepare("SELECT bayar FROM pendaftaran WHERE id = ? AND prov = ?").bind(Number(id), lingkup).first();
+    if (!p) return { ubah: 0, tidakAda: true };
+    if (aksi === "setuju" && p.bayar !== "lunas") return { ubah: 0, belumLunas: true };
+  }
   try {
     if (aksi === "tolak") {
       const [u] = await env.DB.batch([
@@ -110,14 +136,17 @@ export async function pendaftaranPutus(env, akun, id, aksi, { catatan = null, ak
       return { ubah: u.meta.changes };
     }
     if (!aktivasiHash) throw salah("tautan aktivasi wajib");
+    // Basis anggota di D1: anggota baru ikut dihitung, bisa ditagih, dan bisa klaim KTA. Basis kosong atau belum ada = potret R2 masih dipakai, jangan disentuh.
+    const basis = (await basisAda(env)) ? tautBasis(env, Number(id), akun.id, n) : [];
     const [, u] = await env.DB.batch([
       env.DB.prepare("INSERT INTO akun (surel, nama, peran, status, aktivasi_hash, aktivasi_sampai, dibuat_oleh) SELECT surel, nama, 'anggota', 'menunggu', ?, ?, ? FROM pendaftaran WHERE id = ? AND status = 'menunggu'")
         .bind(aktivasiHash, aktivasiSampai, akun.id, Number(id)),
       env.DB.prepare("UPDATE pendaftaran SET status = 'disetujui', akun_id = last_insert_rowid(), diputus_pada = ?, diputus_oleh = ?, catatan_admin = ?, tanpa_lunas = CASE WHEN bayar = 'lunas' THEN 0 ELSE 1 END WHERE id = ? AND status = 'menunggu' AND changes() = 1")
         .bind(n, akun.id, catatan, Number(id)),
-      jejakPend(env, akun.id, akun.peran, "tinjau", id, { ringkas: "pendaftaran setuju" }, "WHERE changes() > 0"),
+      jejakPend(env, akun.id, akun.peran, "tinjau", id, { ringkas: lingkup ? SETUJU_WILAYAH : "pendaftaran setuju" }, "WHERE changes() > 0"),
       env.DB.prepare("INSERT INTO jejak (siapa, peran, aksi, tabel, baris_id, ke) SELECT ?, ?, 'tambah', 'akun', CAST(akun_id AS TEXT), ? FROM pendaftaran WHERE id = ? AND akun_id IS NOT NULL AND changes() > 0")
-        .bind(akun.id, akun.peran, JSON.stringify({ peran: "anggota", dari: "pendaftaran" }), Number(id))]);
+        .bind(akun.id, akun.peran, JSON.stringify({ peran: "anggota", dari: "pendaftaran" }), Number(id)),
+      ...basis]);
     return { ubah: u.meta.changes };
   } catch (e) { throw terjemah(e); }
 }

@@ -75,7 +75,7 @@ function rangka() {
         <details class="lh-panel" id="lhPanel"${innerWidth >= 1000 ? " open" : ""}><summary><span>${esc(t("lh2.panel"))}</span></summary><div class="lh-panel-isi" id="lhPanelIsi"></div></details></div>` }),
     ex({ id: "lhRank", ikon: "bintang", topik: t("lh2.ey.rank"), judulHtml: `<span id="lhJRank"></span> ${est()}`, subHtml: esc(t("lh2.s.rank")), aksiHtml: aksiHtml({ csv: false, pdf: false, sajian: false }),
       isiHtml: `<ol class="lh-daftar" id="lhDaftar" aria-live="polite"></ol><div class="lh-lagi" id="lhLagi"></div>` }),
-    ex({ id: "metode", ikon: "metode", topik: t("lh2.ey.metode"), judulHtml: hlHtml("lh2.t.metode", String(KOM.length)) + " " + hip(), subHtml: esc(t("lh2.s.metode")),
+    ex({ jendela: true, id: "metode", ikon: "metode", topik: t("lh2.ey.metode"), judulHtml: hlHtml("lh2.t.metode", String(KOM.length)) + " " + hip(), subHtml: esc(t("lh2.s.metode")),
       isiHtml: `<ul class="lh-kom">${KOM.map((k) => `<li class="lh-k lh-tk-${TK_KOM[k]}"><span class="lh-k-ik">${ikon(IK_KOM[k], 20)}</span><div><h3>${esc(t("lh2.kom." + k, { r: D.radius_km }))}</h3><p>${esc(t("lh2.rumus." + k, { a: AMBANG.gardu_dekat_km, b: AMBANG.gardu_jauh_km, c: AMBANG.proyek_penuh, r: D.radius_km }))}</p></div><span class="jm-pil lh-bobot">${esc(t("lh2.bobot", { n: BOBOT[k] }))}</span></li>`).join("")}</ul>
         <div class="lh-celah"><h3>${ikon("peringatan", 18)}<span>${esc(t("lh2.celah"))}</span></h3><ul>${D.meta.celah.map((c) => `<li>${ikon("info", 14)}<span>${esc(c)}</span></li>`).join("")}</ul></div>
         <p class="lh-sumber">${D.sumber.map((s) => { const u = urlAman(s.url); return u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${esc(s.judul)}</a>` : esc(s.judul); }).join(" ")}</p>` }),

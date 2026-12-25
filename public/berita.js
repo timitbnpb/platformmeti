@@ -8,6 +8,7 @@ import { cariHtml, pilihHtml, hapusHtml, hitungHtml, exHtml, sumberHtml, unduhRe
 import { aksiHtml, hlHtml } from "/inti/aksi_ex.js";
 import { namaMedia, logoLokal } from "/inti/nama_media.js";
 import { paginasiHtml, sorotHalaman, perLayar } from "/inti/paginasi.js";
+import { pasangTampilan } from "/inti/tampilan.js";
 import { volumeSvg, batangMendatar, jumlahJendela } from "/berita_grafik.js";
 import { muat, label, urlAman, norm, namaRegulasi } from "/publik.js";
 import { IKON_TEK as IKT, pilTek } from "/inti/ikon_tek.js";
@@ -22,6 +23,7 @@ import { tombolDiskusiHtml, isiHitung, bukaDiskusi } from "/inti/diskusi.js";
 const LANJUT = perLayar(15) < 15 ? 6 : 15; // kartu per halaman (3 baris x 5; ponsel 6)
 const HARI = 86400000;
 const S = { mode: "hari", tab: "berita", q: "", tek: "", media: "", periode: "", bahasa: "", org: "", n: 1 };
+let TAMPIL = "kartu"; // daftar atau kartu, diingat inti/tampilan.js
 let DIBANGUN = "", PRG = [], REG = [], B = null, V = null, FOTO = {}, ORG = new Map(), SEKARANG = Date.now();
 
 const umur = (iso) => (SEKARANG - Date.parse(iso)) / HARI;
@@ -59,6 +61,16 @@ function aturSaring() {
   const v = S.tab === "video";
   for (const id of ["f-tek", "f-bahasa"]) document.getElementById(id).closest("label").hidden = v;
   document.getElementById("f-hapus").hidden = !(S.q || S.org || S.tek || S.media || S.periode || (!v && S.bahasa));
+  const pt = document.getElementById("pilTek");
+  pt.hidden = v; document.getElementById("brtTampilBaris").hidden = v;
+  for (const b of pt.children) b.setAttribute("aria-pressed", String(b.dataset.tek === S.tek));
+}
+/** Pil topik berhitungan (jumlah berita per topik); pilihannya sama dengan saringan teknologi. */
+function gambarPil() {
+  const el = document.getElementById("pilTek");
+  el.setAttribute("aria-label", t("brt.pil.grup"));
+  const pilB = (k, l, n) => `<button type="button" class="jm-pilh" data-tek="${esc(k)}" aria-pressed="${esc(String(S.tek === k))}">${k ? (IKT[k] || ikon(TEMA_IKON[k] || "tek-listrik", 18)) : ikon("berita", 18)}<span>${esc(l)}</span><b>${esc(angka(n))}</b></button>`;
+  el.innerHTML = pilB("", t("brt.pil.semua"), B.length) + urutHitung((r) => r.kepakaran || []).map(([k, n]) => pilB(k, tek(k), n)).join("");
 }
 function gambarTab() {
   document.getElementById("tab").innerHTML = ["berita", "video"].map((k) => `<button type="button" role="tab" data-tab="${k}" aria-selected="${S.tab === k}">${ikon(k, 18)}<span>${esc(t("brt.tab." + k))}</span></button>`).join("");
@@ -131,12 +143,12 @@ const favMedia = (nama) => { const r = B.find((x) => x.media === nama); return f
 const logoMedia = (nama, fv) => `<span class="brt-lg" aria-hidden="true">${ikon("berita", 14)}${fv ? `<img src="${esc(fv)}" width="22" height="22" alt="" loading="lazy" decoding="async" data-galat="hapus">` : ""}</span>`;
 const ikonSampul = (r) => ikTek((r.kepakaran || [])[0]);
 /** Gambar sampul; tanpa foto = latar bermerek dengan ikon teknologi (tidak pernah inisial). Gambar gagal dimuat dicopot oleh penangan error. */
-const sampul = (r, kelas, w, h, tag = false) => {
+const sampulHtml = (r, kelas, w, h, tag = false) => {
   const f = FOTO_URL(r), fv = favUrl(hostDari(r.url));
   const img = f ? `<img src="${esc(f)}" width="${w}" height="${h}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer" data-fav="${esc(fv)}">` : fv ? `<img class="brt-fv" src="${esc(fv)}" width="40" height="40" alt="" loading="lazy" decoding="async" data-galat="hapus">` : "";
   return `<span class="brt-sampul ${kelas}">${ikonSampul(r)}${img}${tag ? pil(r) : ""}</span>`;
 };
-const tautan = (r, isi, kelas) => `<a class="${kelas}" href="${esc(urlAman(r.url))}" target="_blank" rel="noopener noreferrer" title="${esc(t("brt.buka"))}">${isi}</a>`;
+const tautanHtml = (r, isi, kelas) => `<a class="${kelas}" href="${esc(urlAman(r.url))}" target="_blank" rel="noopener noreferrer" title="${esc(t("brt.buka"))}">${isi}</a>`;
 const metaHtml = (r) => `<p class="brt-meta">${esc(r.media)}, ${esc(tanggal(r.terbit.slice(0, 10)))}</p>`;
 const pil = (r) => (r.kepakaran?.[0] ? `<span class="brt-pil">${pilTek(r.kepakaran[0])}</span>` : "");
 const tagHtml = (r, n = 2) => (r.kepakaran || []).slice(0, n).map((k) => `<button type="button" class="brt-tek" data-topik="${esc(k)}">${esc(tek(k))}</button>`).join("");
@@ -148,14 +160,14 @@ const dalamBagian = (ks) => B.filter((r) => umur(r.terbit) <= 90 && ks.includes(
 const KANAL_TV = /^video\b|\btv\b|cnbc|cnn/i;
 /** Pilihan cerita utama: foto bukan tangkapan layar video dahulu, lalu foto lain, lalu tanpa foto. */
 const urutFoto = (xs) => [...xs.filter((r) => FOTO_URL(r) && !KANAL_TV.test(r.judul) && !KANAL_TV.test(r.media)), ...xs.filter((r) => FOTO_URL(r) && (KANAL_TV.test(r.judul) || KANAL_TV.test(r.media))), ...xs.filter((r) => !FOTO_URL(r))];
-const chipMedia = (r) => `<span class="brt-meta brt-meta-m">${logoMedia(r.media, favUrl(hostDari(r.url)))}<span>${esc(r.media)}, ${esc(tanggal(r.terbit.slice(0, 10)))}</span></span>`;
-const barisMini = (r) => `<li class="brt-br">${tautan(r, sampul(r, "brt-sm", 120, 80), "brt-gbr")}<div class="brt-brt">${tautan(r, esc(r.judul), "brt-judul")}${chipMedia(r)}</div></li>`;
+const chipMediaHtml = (r) => `<span class="brt-meta brt-meta-m">${logoMedia(r.media, favUrl(hostDari(r.url)))}<span>${esc(r.media)}, ${esc(tanggal(r.terbit.slice(0, 10)))}</span></span>`;
+const barisMini = (r) => `<li class="brt-br">${tautanHtml(r, sampulHtml(r, "brt-sm", 120, 80), "brt-gbr")}<div class="brt-brt">${tautanHtml(r, esc(r.judul), "brt-judul")}${chipMediaHtml(r)}</div></li>`;
 /** Blok majalah: satu cerita utama besar + 4 baris ringkas; pil teknologi hanya di cerita utama dan hanya bila beda dari bagiannya. */
 function majalah(xs, ks, balik) {
   const u = urutFoto(xs.slice(0, 24)), [lead, ...sisa] = u, pilLead = !ks || !(ks.length === 1 && ks[0] === utama(lead));
   if (!lead) return "";
-  return `<div class="brt-mag${balik ? " brt-mag-b" : ""}"><article class="brt-lead-k">${tautan(lead, sampul(lead, "brt-s169", 800, 450), "brt-gbr")}
-    <div class="brt-isi">${tautan(lead, esc(lead.judul), "brt-judul brt-judul-b")}${chipMedia(lead)}<div class="brt-label">${pilLead ? tagHtml(lead, 1) : ""}${orgHtml(lead)}</div></div></article>
+  return `<div class="brt-mag${balik ? " brt-mag-b" : ""}"><article class="brt-lead-k">${tautanHtml(lead, sampulHtml(lead, "brt-s169", 800, 450), "brt-gbr")}
+    <div class="brt-isi">${tautanHtml(lead, esc(lead.judul), "brt-judul brt-judul-b")}${chipMediaHtml(lead)}<div class="brt-label">${pilLead ? tagHtml(lead, 1) : ""}${orgHtml(lead)}</div></div></article>
     <ul class="brt-rows">${sisa.slice(0, 4).map(barisMini).join("")}</ul></div>`;
 }
 const angkaBagian = (xs) => `<span class="brt-sp">${ikon("direktori", 14)}${esc(t("brt.hero.media", { n: angka(new Set(xs.map((r) => r.media)).size) }))}</span><span class="brt-sp">${ikon("kalender", 14)}${esc(t("brt.hero.30", { n: angka(xs.filter((r) => umur(r.terbit) <= 30).length) }))}</span>`;
@@ -176,8 +188,10 @@ const grupDari = (iso) => { const u = umur(iso); return GRUP.find(([, f]) => f(u
 
 function itemBerita(r) {
   const chips = orgHtml(r), bagi = urlAman(r.url) ? `<details class="brt-bagi"><summary title="${esc(t("bagi.grup"))}" aria-label="${esc(t("bagi.grup"))}">${ikon("bagikan", 18)}</summary><div class="brt-bagi-m">${bagikanHtml({ url: urlAman(r.url), judul: r.judul, kelas: "kecil" })}</div></details>` : "";
-  return `<li class="brt-item">${tautan(r, sampul(r, "brt-s169", 320, 180, true), "brt-gbr")}<div class="brt-isi">${tautan(r, esc(r.judul), "brt-judul")}${chipMedia(r)}${chips ? `<div class="brt-label">${chips}</div>` : ""}${tombolDiskusiHtml(r.id)}</div>${bagi}</li>`;
+  return `<li class="brt-item">${tautanHtml(r, sampulHtml(r, "brt-s169", 320, 180, true), "brt-gbr")}<div class="brt-isi">${tautanHtml(r, esc(r.judul), "brt-judul")}${chipMediaHtml(r)}${chips ? `<div class="brt-label">${chips}</div>` : ""}${tombolDiskusiHtml(r.id)}</div>${bagi}</li>`;
 }
+/** Tampilan daftar: baris ringkas (gambar kecil, judul, media dan tanggal, label). */
+const barisBerita = (r) => `<li class="brt-br">${tautanHtml(r, sampulHtml(r, "brt-sm", 120, 80), "brt-gbr")}<div class="brt-brt">${tautanHtml(r, esc(r.judul), "brt-judul")}${chipMediaHtml(r)}<div class="brt-label">${tagHtml(r, 2)}${orgHtml(r)}</div>${tombolDiskusiHtml(r.id)}</div></li>`;
 function durasi(d) { const j = Math.floor(d / 3600), m = Math.floor((d % 3600) / 60), s = String(d % 60).padStart(2, "0"); return j ? `${j}:${String(m).padStart(2, "0")}:${s}` : `${m}:${s}`; }
 function itemVideo(r) {
   const lencana = r.jenis === "resmi" ? "jm-pil-ok" : "";
@@ -201,8 +215,8 @@ function gambarIsi() {
     let g = "";
     for (const r of potong) {
       const k = grupDari(r.terbit);
-      if (k !== g) { html += `${g ? "</ul>" : ""}<h3 class="brt-grup">${esc(t("brt.g." + k))}</h3><ul class="brt-daftar brt-grid">`; g = k; }
-      html += itemBerita(r);
+      if (k !== g) { html += `${g ? "</ul>" : ""}<h3 class="brt-grup">${esc(t("brt.g." + k))}</h3><ul class="brt-daftar ${TAMPIL === "daftar" ? "brt-ldf" : "brt-grid"}">`; g = k; }
+      html += TAMPIL === "daftar" ? barisBerita(r) : itemBerita(r);
     }
     html += "</ul>";
   }
@@ -237,7 +251,7 @@ async function mulai() {
   for (const k of Object.keys(S)) if (p.has(k) && k !== "n") S[k] = p.get(k);
   if (p.has("teknologi")) S.tek = p.get("teknologi");
   if (S.tab !== "video") S.tab = "berita";
-  gambarAngka(); gambarBagian(); gambarRingkas(); gambarTab(); gambarSaring(); gambarIsi();
+  gambarAngka(); gambarBagian(); gambarRingkas(); gambarTab(); gambarPil(); gambarSaring(); gambarIsi();
   gambarPeta(); gambarRekap();
   gambarAnalisis(document.getElementById("analisis"), { B, FOTO, dibangun: DIBANGUN });
   Promise.all([muat("organisasi?ringkas"), muat("program").catch(() => ({ baris: [] })), muat("regulasi").catch(() => ({ baris: [] }))]).then(([o, p, r]) => { ORG = new Map(o.baris.map((x) => [x.id, x.singkatan || x.nama])); PRG = p.baris; REG = r.baris; gambarBagian(); gambarRingkas(); gambarIsi(); }).catch(() => {});
@@ -247,7 +261,13 @@ async function mulai() {
   await mulaiHalaman();
   ringkasPonsel({ buka: "#ex-peta", per: 5, daftar: ".brt-daftar,.brt-dua,.brt-an-sorot,.brt-an-grid" });
   document.getElementById("semua").innerHTML = exHtml({ id: "ex-semua", ikon: "berita", topik: t("brt.ex.semua.ey"), judulHtml: "", subHtml: esc(t("brt.ex.semua.sub")),
-    isiHtml: `<div class="jm-tab" role="tablist" id="tab"></div><div class="jm-saring" id="saring"></div><div id="isi" role="tabpanel"></div>`, aksiHtml: " " });
+    isiHtml: `<div class="jm-tab" role="tablist" id="tab"></div><div class="jm-pils brt-pils" id="pilTek" role="group"></div><div class="jm-saring" id="saring"></div><div class="brt-tampil-baris" id="brtTampilBaris"><div id="brtTampil"></div></div><div id="isi" role="tabpanel"></div>`, aksiHtml: " " });
+  TAMPIL = pasangTampilan(document.getElementById("brtTampil"), { kunci: "berita", t, ikon, saatUbah: (v) => { TAMPIL = v; nanti(gambarIsi); } })();
+  document.getElementById("pilTek").addEventListener("click", (e) => {
+    const b = e.target.closest("[data-tek]"); if (!b || b.dataset.tek === S.tek) return;
+    ubah(() => { S.tek = b.dataset.tek; document.getElementById("f-tek").value = S.tek; });
+  });
+  document.addEventListener("jm:bahasa", () => { if (B) { gambarPil(); aturSaring(); nanti(gambarIsi); } });
   document.getElementById("isi").addEventListener("click", (e) => {
     if (e.target.closest("[data-aksi=ulang]")) return mulai();
     const ds = e.target.closest("[data-ds]");

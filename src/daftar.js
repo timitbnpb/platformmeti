@@ -112,6 +112,37 @@ const samaTetap = (a, b) => { if (a.length !== b.length) return false; let d = 0
 export async function tandaMidtrans(n, kunciServer) { return hexTanda(`${n.order_id}${n.status_code}${n.gross_amount}${kunciServer}`); }
 const URL_SNAP = (env) => (env.MIDTRANS_PRODUKSI === "1" ? "https://app.midtrans.com/snap/v1/transactions" : "https://app.sandbox.midtrans.com/snap/v1/transactions");
 
+// Dipakai rute pusat (lingkup null) dan admin wilayah (src/wilayah_admin.js, lingkup = provinsinya).
+export async function pendaftaranAntreanRute(req, env, akun, lingkup = null) {
+  const q = new URL(req.url).searchParams, status = q.get("status") || "menunggu", jenis = q.get("jenis") || "", prov = q.get("prov") || "";
+  if (!["menunggu", "disetujui", "ditolak"].includes(status) || (jenis && !hak.JENIS_DAFTAR.includes(jenis)) || (prov && !/^\d{2}$/.test(prov))) return gagal("masukan_salah", 422);
+  const r = await hak.pendaftaranDaftar(env, akun, { status, jenis, prov, hal: q.get("hal") ?? 1 }, lingkup);
+  return r ? json(r, 200, PRIVAT) : gagal("layanan", 503, PRIVAT);
+}
+export async function pendaftaranRinciRute(env, akun, p, lingkup = null) {
+  const r = await hak.pendaftaranRincian(env, akun, p.params.id, lingkup);
+  return r ? json(r, 200, PRIVAT) : gagal("tidak_ditemukan");
+}
+const gagalPutus = (r) => (r.tidakAda ? gagal("tidak_ditemukan") : r.belumLunas ? json({ galat: "Iuran belum lunas. Bukti bayar diperiksa METI Pusat.", kode: "belum_lunas" }, 409, PRIVAT) : gagal("konflik"));
+export async function pendaftaranSetujuiRute(req, env, akun, p, lingkup = null) {
+  const b = await bacaBody(req, 2048);
+  const catatan = teks(b.catatan, 0, 500);
+  if (catatan === undefined) return gagal("masukan_salah", 422);
+  const token = acak(32), sampai = Math.floor(Date.now() / 1000) + BERLAKU;
+  const r = await hak.pendaftaranPutus(env, akun, p.params.id, "setuju", { catatan, aktivasiHash: await sha(token), aktivasiSampai: sampai }, lingkup);
+  if (!r.ubah) return gagalPutus(r);
+  // Tautan aktivasi menentukan sandi akun orang lain, jadi admin wilayah tidak menerimanya: pusat yang mengirim lewat kelola akun.
+  if (lingkup) return json({ ok: true, aktivasi: "pusat" }, 200, PRIVAT);
+  return json({ tautan_aktivasi: `${new URL(req.url).origin}/aktivasi#t=${token}`, berlaku_sampai: sampai }, 200, PRIVAT);
+}
+export async function pendaftaranTolakRute(req, env, akun, p, lingkup = null) {
+  const b = await bacaBody(req, 2048);
+  const catatan = teks(b.catatan, 3, 500);
+  if (!catatan) return gagal("masukan_salah", 422);
+  const r = await hak.pendaftaranPutus(env, akun, p.params.id, "tolak", { catatan }, lingkup);
+  return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagalPutus(r);
+}
+
 export const rute = {
   // Publik. Honeypot + batas laju per koneksi (5 per jam). Balasan memuat token lacak SEKALI (hanya hash yang disimpan).
   "POST /api/daftar": async (req, env) => {
@@ -122,7 +153,9 @@ export const rute = {
     if (await laju(env, req, "daftar", 5)) return gagal("laju_terlampaui");
     const token = acak(32), th = await sha(token), iuran = (await tarifBawaan(env, req))[v.d.jenis] ?? null;
     try {
-      await hak.pendaftaranBaru(env, v.d, th, await ipHash(env, req).catch(() => null), iuran);
+      const baru = await hak.pendaftaranBaru(env, v.d, th, await ipHash(env, req).catch(() => null), iuran);
+      // Dari tautan lengkapi data calon anggota: tandai calonnya terdaftar.
+      if (typeof b.undangan === "string" && RE_TOKEN.test(b.undangan)) await hak.calonTerdaftar(env, await sha(b.undangan), baru.id);
     } catch (e) {
       // Surel sudah terdaftar: balasan seragam 201 dan token yang melacak "menunggu" (tidak membocorkan keberadaan akun).
       if (e?.kode !== "konflik") throw e;
@@ -230,36 +263,10 @@ export const rute = {
   },
 
   /* ----------------------------------------- admin / pengurus ----------------------------------------- */
-  "GET /api/admin/pendaftaran": async (req, env, ctx, p) => {
-    const akun = perlu(p, STAF);
-    const q = new URL(req.url).searchParams, status = q.get("status") || "menunggu", jenis = q.get("jenis") || "", prov = q.get("prov") || "";
-    if (!["menunggu", "disetujui", "ditolak"].includes(status) || (jenis && !hak.JENIS_DAFTAR.includes(jenis)) || (prov && !/^\d{2}$/.test(prov))) return gagal("masukan_salah", 422);
-    const r = await hak.pendaftaranDaftar(env, akun, { status, jenis, prov, hal: q.get("hal") ?? 1 });
-    return r ? json(r, 200, PRIVAT) : gagal("layanan", 503, PRIVAT);
-  },
-  "GET /api/admin/pendaftaran/:id": async (req, env, ctx, p) => {
-    const akun = perlu(p, STAF);
-    const r = await hak.pendaftaranRincian(env, akun, p.params.id);
-    return r ? json(r, 200, PRIVAT) : gagal("tidak_ditemukan");
-  },
-  "POST /api/admin/pendaftaran/:id/setujui": async (req, env, ctx, p) => {
-    const akun = perlu(p, STAF);
-    const b = await bacaBody(req, 2048);
-    const catatan = teks(b.catatan, 0, 500);
-    if (catatan === undefined) return gagal("masukan_salah", 422);
-    const token = acak(32), sampai = Math.floor(Date.now() / 1000) + BERLAKU;
-    const r = await hak.pendaftaranPutus(env, akun, p.params.id, "setuju", { catatan, aktivasiHash: await sha(token), aktivasiSampai: sampai });
-    if (!r.ubah) return gagal("konflik");
-    return json({ tautan_aktivasi: `${new URL(req.url).origin}/aktivasi#t=${token}`, berlaku_sampai: sampai }, 200, PRIVAT);
-  },
-  "POST /api/admin/pendaftaran/:id/tolak": async (req, env, ctx, p) => {
-    const akun = perlu(p, STAF);
-    const b = await bacaBody(req, 2048);
-    const catatan = teks(b.catatan, 3, 500);
-    if (!catatan) return gagal("masukan_salah", 422);
-    const r = await hak.pendaftaranPutus(env, akun, p.params.id, "tolak", { catatan });
-    return r.ubah ? json({ ok: true }, 200, PRIVAT) : gagal("konflik");
-  },
+  "GET /api/admin/pendaftaran": async (req, env, ctx, p) => pendaftaranAntreanRute(req, env, perlu(p, STAF)),
+  "GET /api/admin/pendaftaran/:id": async (req, env, ctx, p) => pendaftaranRinciRute(env, perlu(p, STAF), p),
+  "POST /api/admin/pendaftaran/:id/setujui": async (req, env, ctx, p) => pendaftaranSetujuiRute(req, env, perlu(p, STAF), p),
+  "POST /api/admin/pendaftaran/:id/tolak": async (req, env, ctx, p) => pendaftaranTolakRute(req, env, perlu(p, STAF), p),
   // Bukti/foto dialirkan dari R2 lewat rute admin (R2 tidak pernah publik).
   "GET /api/admin/pendaftaran/bukti/:bid": async (req, env, ctx, p) => {
     const akun = perlu(p, STAF);

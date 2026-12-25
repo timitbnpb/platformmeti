@@ -284,7 +284,7 @@ function kerangka() {
     + (S.pel ? kajianBagian() : "")
     + exHtml({ id: "ixSebaran", ikon: "grafik", topik: t("ix.sb.ey"), judulHtml: judulSebaran(), subHtml: esc(t("ix.sb.sub")) + " " + pil("ix.hipotesis"), isiHtml: sebaranHtml(), kelas: "ix-sb-ex" })
     + exHtml({ id: "ixTab", ikon: "tabel", topik: t("ix.tabel.ey"), judulHtml: judulTabel(), subHtml: esc(t("ix.tabel.sub")), aksiHtml: pil("ix.hipotesis") + `<a class="ix-btn ix-btn-pinggir ix-btn-s" href="#ixMetode">${ikon("metode", 16)}<span>${esc(t("ix.p.cara"))}</span></a>`, isiHtml: `<div class="jm-tab" role="tablist" aria-label="${esc(t("ix.tab.aria"))}">${tabs.map(([k, ik, kt]) => `<button type="button" role="tab" data-tab="${k}" aria-selected="${S.tab === k}">${ikon(ik, 18)}<span>${esc(t(kt))}</span></button>`).join("")}</div><div class="ix-tab-panel" id="ixPanel" role="tabpanel"></div>` })
-    + exHtml({ id: "ixMetode", ikon: "metode", topik: t("ix.m.ey"), judulHtml: esc(t("ix.m.j")), isiHtml: metode() });
+    + exHtml({ jendela: true, id: "ixMetode", ikon: "metode", topik: t("ix.m.ey"), judulHtml: esc(t("ix.m.j")), isiHtml: metode() });
   ubin(); peta(); panel();
 }
 function panel() { $("ixPanel").innerHTML = S.tab === "provinsi" ? tabelProvinsi() : tabelProyek(); }

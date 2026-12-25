@@ -130,7 +130,7 @@ function kerangka() {
     exHtml({ id: "ae-air", ikon: "air-energi", topik: t("ae2.ex.air"), judulHtml: " ", subHtml: " ", aksiHtml: aksiHtml() + infoMetode(), isiHtml: `<div id="aeAir"></div>` }),
     exHtml({ id: "ae-waduk", ikon: "denah", topik: t("ae2.ex.waduk"), judulHtml: " ", subHtml: " ", aksiHtml: aksiHtml(), isiHtml: `<div id="aeWaduk"></div>` }),
     exHtml({ id: "ae-tabel", ikon: "tabel", topik: t("ae2.ex.tabel"), judulHtml: " ", subHtml: " ", aksiHtml: aksiHtml({ csv: true }) + infoMetode(), isiHtml: tab }),
-    exHtml({ id: "ae-metode", ikon: "metode", topik: t("ae2.ex.metode"), judulHtml: esc(t("ae2.metode.j")), subHtml: esc(t("ae2.metode.s")), isiHtml: metodeHtml() }),
+    exHtml({ jendela: true, id: "ae-metode", ikon: "metode", topik: t("ae2.ex.metode"), judulHtml: esc(t("ae2.metode.j")), subHtml: esc(t("ae2.metode.s")), isiHtml: metodeHtml() }),
   ].join("");
   import("/inti/pilih.js").then((m) => m.pasangPilih()).catch(() => {});
   $("ae-tabel").addEventListener("jm:csv", (e) => {

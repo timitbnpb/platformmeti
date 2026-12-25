@@ -111,7 +111,7 @@ function kerangka() {
 function metode() {
   const kp = (k) => `<tr><td data-label="${esc(t("iv.col.komp"))}"><b>${esc(t("iv.kp." + k))}</b></td><td data-label="${esc(t("iv.col.bobot"))}" class="jm-num">${esc(N(BOBOT[k] * 100) + "%")}</td><td data-label="${esc(t("iv.col.cara"))}">${esc(t("iv.met.cara." + k))}</td></tr>`;
   const ol = (p, n) => `<ol class="iv-cara">${Array.from({ length: n }, (_, i) => i + 1).map((i) => `<li>${esc(t(p + i))}</li>`).join("")}</ol>`;
-  return exHtml({ id: "exMetode", ikon: "metode", topik: t("iv.met.ey"), judulHtml: esc(t("iv.met.j")), subHtml: hipPil(), aksiHtml: `<a class="jm-tbl" href="/metode#investasi">${ikon("metode", 16)}<span>${esc(t("iv.met.link"))}</span></a>`,
+  return exHtml({ jendela: true, id: "exMetode", ikon: "metode", topik: t("iv.met.ey"), judulHtml: esc(t("iv.met.j")), subHtml: hipPil(), aksiHtml: `<a class="jm-tbl jm-tbl-kecil" href="/metode#investasi">${ikon("tautan", 16)}<span>${esc(t("iv.met.link"))}</span></a>`,
     isiHtml: `<div class="iv-met"><div>${ol("iv.cara", 4)}<p class="iv-cat">${esc(t("iv.cara.f1"))}</p></div>
       <div><div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap" data-urut="tidak"><thead><tr><th scope="col">${esc(t("iv.col.komp"))}</th><th scope="col" class="jm-num">${esc(t("iv.col.bobot"))}</th><th scope="col">${esc(t("iv.col.cara"))}</th></tr></thead><tbody>${KOMP.map(kp).join("")}</tbody></table></div></div></div>
       <h4 class="iv-sub">${esc(t("iv.met.batas"))}</h4><ul class="iv-isu">${[1, 2, 3, 4, 5].map((i) => `<li>${ikon("info", 14)}<span>${esc(t("iv.cara.b" + i))}</span></li>`).join("")}</ul>` });

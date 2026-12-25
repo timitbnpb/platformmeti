@@ -27,6 +27,8 @@ export function klienWorker({ url, rahasia, fetch = globalThis.fetch }) {
     return (await r.json()).balasan;
   };
   tanya.pengumuman = async (sejak) => { const r = await minta("/api/wa/pengumuman", { sejak }); if (!r.ok) throw new Error("worker " + r.status); return (await r.json()).baris; };
+  // Pengingat acara milik orang yang setuju di situs: [{ nomor, teks }]. Server menandai terkirim saat menyerahkan, jadi tidak pernah berulang.
+  tanya.pengingatAcara = async () => { const r = await minta("/api/wa/pengingat", {}); if (!r.ok) throw new Error("worker " + r.status); return (await r.json()).baris; };
   return tanya;
 }
 
@@ -70,5 +72,15 @@ export function buatBot({ tanya, rumah = RUMAH, garam = "meti", log = () => {} }
     }
     return jumlah;
   }
-  return { jawab, kirimRingkasan, kirimPengingat, kirimPengumuman };
+  /** Pengingat ruang acara (7 hari, 1 hari, 2 jam, batas jawab): nomor dan teks dari Worker, hanya untuk yang menyalakan WhatsApp di pengaturan pengingat. */
+  async function kirimPengingatAcara(kirim) {
+    let jumlah = 0;
+    for (const x of (await tanya.pengingatAcara?.()) ?? []) {
+      const n = normalWa(x?.nomor);
+      if (!/^62\d{8,14}$/.test(n) || typeof x.teks !== "string" || !x.teks) continue;
+      try { await kirim(n, x.teks); jumlah++; } catch (e) { log("pengingat acara gagal ke satu nomor", e?.message); }
+    }
+    return jumlah;
+  }
+  return { jawab, kirimRingkasan, kirimPengingat, kirimPengumuman, kirimPengingatAcara };
 }

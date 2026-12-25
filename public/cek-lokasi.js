@@ -130,7 +130,7 @@ function rangka() {
         <div class="cl-peta" id="clPetaW"><div id="clKanvas" class="cl-kanvas" role="application" aria-label="${esc(t("cl.peta.label"))}"></div></div>
         <p class="cl-bantu">${ikon("info", 14)}<span>${esc(t("cl.peta.ajak"))}</span></p>` }),
     `<div id="clHasil" class="cl-hasil" aria-live="polite"><div class="cl-kosong">${ikon("sasaran", 28)}<p>${esc(t("cl.kosong"))}</p></div></div>`,
-    ex({ id: "clMetode", ikon: "metode", topik: t("cl.ey.metode"), judulHtml: hlHtml("cl.t.metode", String(KOM.length)) + " " + hip(), subHtml: esc(t("cl.s.metode")),
+    ex({ jendela: true, id: "clMetode", ikon: "metode", topik: t("cl.ey.metode"), judulHtml: hlHtml("cl.t.metode", String(KOM.length)) + " " + hip(), subHtml: esc(t("cl.s.metode")),
       isiHtml: `<ul class="cl-kom">${KOM.map((k) => `<li class="cl-k cl-tk-${k}"><span class="cl-k-ik">${ikon(IK_KOM[k], 20)}</span><div><h3>${esc(t("cl.kom." + k))}</h3><p>${esc(t("cl.rumus." + k))}</p></div><span class="jm-pil cl-bobot">${esc(t("cl.bobot", { n: BOBOT[k] }))}</span></li>`).join("")}</ul>
         <div class="cl-celah"><h3>${ikon("peringatan", 18)}<span>${esc(t("cl.celah"))}</span></h3><ul>${[1, 2, 3, 4, 5].map((i) => `<li>${ikon("info", 14)}<span>${esc(t("cl.celah." + i))}</span></li>`).join("")}</ul></div>` }),
   ].join("");

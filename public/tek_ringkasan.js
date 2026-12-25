@@ -255,7 +255,7 @@ function sTelusur() {
 
 function sCara(D) {
   const baris = ["tk.cara.1", "tk.cara.2", "tk.cara.3", "tk.cara.4"].map((k) => `<li>${esc(t(k))}</li>`).join("");
-  return exHtml({ id: "tk-cara", ikon: "metode", topik: t("an.ey.metode"), judulHtml: esc(t("an.cara")), isiHtml: `<ol class="jm-tk-cara">${baris}</ol>` });
+  return exHtml({ jendela: true, id: "tk-cara", ikon: "metode", isiHtml: `<ol class="jm-tk-cara">${baris}</ol>` });
 }
 
 export async function mulai(el) {

@@ -59,7 +59,7 @@ export function pasangProdukTerkait(wadah, spec, opsi) {
     if (!el.isConnected) { document.removeEventListener("jm:bahasa", gambar); return; }
     const h = await produkTerkaitHtml(spec, opsi);
     if (!el.isConnected) return;
-    el.innerHTML = h; el.hidden = !h;
+    el.innerHTML = h || opsi?.kosong?.() || ""; el.hidden = !el.innerHTML;
   };
   gambar();
   document.addEventListener("jm:bahasa", gambar);

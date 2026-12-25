@@ -15,7 +15,7 @@ const hasil = [];
 const catat = (kelompok, nama, ok, info = "") => { hasil.push({kelompok, nama, ok, info}); if (!ok) console.log(`GAGAL ${kelompok} ${nama} ${info}`); };
 const ambil = (p, opsi = {}) => fetch(basis + p, {redirect: "manual", ...opsi});
 
-const PUBLIK_HALAMAN = new Set(["masuk", "aktivasi", "ganti-sandi", "langganan", "daftar", "404", "index"]);
+const PUBLIK_HALAMAN = new Set(["masuk", "aktivasi", "ganti-sandi", "langganan", "daftar", "404", "index", "sponsor"]);
 const halaman = readdirSync(path.join(akar, "public")).filter(f => f.endsWith(".html")).map(f => f.slice(0, -5))
   .filter(n => !PUBLIK_HALAMAN.has(n)).map(n => n === "index" ? "/" : "/" + n);
 const rincian = ["/o/x", "/p/x", "/wilayah/11", "/program/psn", "/sistem/x", "/kawasan/x", "/teknologi/surya", "/topik?id=surya", "/pelacak?tek=bayu"];
@@ -52,7 +52,7 @@ async function peramban(sesi) {
   try {
     const t = await pb.tab();
     if (sesi) await t.cookie(basis + "/", "sesi", sesi);
-    const daftar = sesi ? [...halaman, ...rincian.filter(p => !/\/x$/.test(p))] : ["/masuk", "/aktivasi", "/daftar"];
+    const daftar = sesi ? [...halaman, ...rincian.filter(p => !/\/x$/.test(p))] : ["/masuk", "/aktivasi", "/daftar", "/sponsor"];
     for (const lebar of sesi ? [1440, 390] : [1440]) {
       await t.ukuran(lebar, 900);
       for (const p of daftar) {

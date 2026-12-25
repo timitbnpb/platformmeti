@@ -219,6 +219,7 @@ function tampil() {
   $("tgTarget").after(wadahCod);
   lipatan(wadahCod, "cod.ringkas", ["proyek_terpadu", "target"], gambarCodBernama, warnai);
   pasangUrutTabel($("tgRued"));
+  import("/strategi_wilayah.js").then((m) => m.pasangDiTarget($("tgLj"))).catch(() => {}); /* strategi per wilayah (K-6), dimuat malas */
   aturTampil();
 }
 function aturTampil() {

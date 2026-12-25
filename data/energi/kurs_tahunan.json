@@ -1,0 +1,126 @@
+{
+ "sumber": [
+  {
+   "nama": "Bank Dunia, PA.NUS.FCRF (IMF IFS), CC BY 4.0",
+   "url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "nama": "Frankfurter (kurs acuan ECB)",
+   "url": "https://api.frankfurter.dev/v1/2026-01-01..2026-12-24?base=USD&symbols=IDR"
+  }
+ ],
+ "baris": [
+  {
+   "tahun": 2005,
+   "rp_per_usd": 9704.74,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2006,
+   "rp_per_usd": 9159.32,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2007,
+   "rp_per_usd": 9141,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2008,
+   "rp_per_usd": 9698.96,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2009,
+   "rp_per_usd": 10389.94,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2010,
+   "rp_per_usd": 9090.43,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2011,
+   "rp_per_usd": 8770.43,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2012,
+   "rp_per_usd": 9386.63,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2013,
+   "rp_per_usd": 10461.24,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2014,
+   "rp_per_usd": 11865.21,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2015,
+   "rp_per_usd": 13389.41,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2016,
+   "rp_per_usd": 13308.33,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2017,
+   "rp_per_usd": 13380.83,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2018,
+   "rp_per_usd": 14236.94,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2019,
+   "rp_per_usd": 14147.67,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2020,
+   "rp_per_usd": 14582.2,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2021,
+   "rp_per_usd": 14308.14,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2022,
+   "rp_per_usd": 14849.85,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2023,
+   "rp_per_usd": 15236.88,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2024,
+   "rp_per_usd": 15855.45,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2025,
+   "rp_per_usd": 16477.87,
+   "sumber_url": "https://api.worldbank.org/v2/country/IDN/indicator/PA.NUS.FCRF?date=2005:2025&format=json&per_page=50"
+  },
+  {
+   "tahun": 2026,
+   "rp_per_usd": 17617.41,
+   "sumber_url": "https://api.frankfurter.dev/v1/2026-01-01..2026-12-24?base=USD&symbols=IDR",
+   "sementara": true,
+   "catatan": "rata-rata 252 hari kurs ECB 2 Januari sampai 24 Desember 2026"
+  }
+ ]
+}

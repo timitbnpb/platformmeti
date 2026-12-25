@@ -86,7 +86,7 @@
 .mw-k-belum{background:var(--surface)}
 .mw-pil-nol{background:var(--surface);color:var(--ink2);border:1px solid var(--line)}
 .mw-kartu dl,.mw-dl{display:grid;gap:8px;margin:0}
-.mw-kartu dl div,.mw-dl div{display:grid;gap:2px}
+.mw-kartu dl div,.mw-dl div{display:grid;gap:2px;align-content:start}
 .mw-kartu dt,.mw-dl dt{font:700 var(--t-label)/1.2 var(--font);color:var(--ink2)}
 .mw-kartu dd,.mw-dl dd{margin:0;font:400 var(--t-body)/1.45 var(--font);overflow-wrap:anywhere}
 .mw-dl{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px 20px}
@@ -199,3 +199,64 @@ body[data-halaman="meti-wilayah"] main{padding-bottom:calc(96px + env(safe-area-
 .mw-pp-cap{display:inline-flex;text-decoration:none}
 .mw-pp-cap .jm-pil{gap:6px}
 .mw-pp-cap:focus-visible{outline:2px solid var(--fokus);outline-offset:2px;border-radius:var(--r-pil)}
+/* peta tiga keadaan (R-11): sudah, proses, belum. Warna selalu disertai ikon dan teks di legenda. */
+.mw-s-sudah{fill:var(--ok);background:var(--ok)}
+.mw-s-proses{fill:var(--warn);background:var(--warn)}
+.mw-sw.mw-s-proses{color:var(--ink)}
+.mw-setara{margin:8px 0 0;border:1px solid var(--line);border-radius:var(--r);background:var(--card)}
+.mw-setara summary{min-height:var(--target,44px);display:flex;align-items:center;padding:0 14px;font:600 var(--t-body)/1.3 var(--font);cursor:pointer}
+.mw-setara>div{padding:0 14px 14px}
+.mw-setara h3{margin:12px 0 6px;font:700 var(--t-label)/1.2 var(--font);color:var(--ink2)}
+.mw-setara ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr));gap:2px 16px}
+.mw-setara a{display:flex;align-items:center;min-height:var(--target,44px)}
+/* alur pembentukan bertahap */
+#sk h3{margin:22px 0 10px}#sk .jm-pil{gap:6px}
+.mw-alur{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:12px}
+.mw-alur li{display:grid;grid-template-columns:auto 1fr;gap:10px;align-items:start;padding:12px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0}
+.mw-alur li.selesai .mw-dot{background:var(--ok);border-color:var(--ok);color:var(--on-accent)}
+.mw-alur li.kini{border-color:var(--accent);background:var(--soft-hijau)}
+.mw-alur li.kini .mw-dot{border-color:var(--accent);color:var(--accent)}
+.mw-alur b{display:block;font:700 var(--t-body)/1.25 var(--font);color:var(--head)}
+.mw-alur p{margin:4px 0 0;font:400 var(--t-kecil)/1.4 var(--font);color:var(--ink2)}
+.mw-alur-n{display:inline-block;margin-top:8px;padding:2px 8px;border-radius:var(--r-pil);background:var(--surface);border:1px solid var(--line);font:600 var(--t-label)/1.4 var(--font)}
+.mw-alur-kaki{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:8px 24px;margin-top:16px;align-items:start}
+.mw-alur-kaki h3{margin:0 0 6px}
+.mw-alur-kaki p{margin:0;color:var(--ink2)}
+.mw-syarat{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.mw-syarat li{display:flex;gap:8px;align-items:flex-start}
+.mw-syarat .jm-ik{flex:none;margin-top:3px;color:var(--ok)}
+/* halaman provinsi: enam tab, alat cetak, dan bagian lengkap (meti-wilayah_lengkap.js) */
+.mw-alat-p{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 12px}
+.mw-lembar:focus-visible{outline:3px solid var(--fokus);outline-offset:2px}
+.mw-lembar{display:grid;gap:16px;min-width:0}
+.mw-lembar[hidden]{display:none}
+.mw-lembar .jm-ex{scroll-margin-top:calc(var(--top,64px) + 12px);min-width:0}
+.mw-cetak-j,.mw-cetak-kop{display:none}
+.mw-sub{display:block;margin-top:2px;font:400 var(--t-kecil)/1.35 var(--font);color:var(--ink2)}
+.mw-maju{display:inline-grid;grid-template-columns:minmax(48px,80px) auto;gap:8px;align-items:center}
+.mw-lap-daftar,.mw-isu-daftar{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.mw-lap,.mw-isu{padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--card);min-width:0;overflow-wrap:anywhere}
+.mw-lap[hidden],.mw-isu[hidden]{display:none}
+.mw-lap h4,.mw-isu h3{margin:0 0 6px;font:700 var(--t-body)/1.3 var(--font);color:var(--head);display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.mw-lap p,.mw-isu p{margin:6px 0 0}
+.mw-lap-meta{display:flex;flex-wrap:wrap;gap:4px 14px;color:var(--ink2);font-size:var(--t-kecil)}
+.mw-lap-meta span{display:inline-flex;align-items:center;gap:6px}
+.mw-lap-foto{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,150px),1fr));gap:8px}
+.mw-lap-foto img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:var(--r);background:var(--surface)}
+.mw-lap-foto a:focus-visible{outline:3px solid var(--fokus);outline-offset:2px}
+.mw-lap-dok{display:flex;flex-wrap:wrap;gap:8px}
+.mw-isu-langkah{list-style:none;margin:8px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}
+.mw-isu-langkah li{padding:6px 4px;text-align:center;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);font:600 var(--t-label)/1.2 var(--font);color:var(--ink2);overflow-wrap:anywhere}
+.mw-isu-langkah li.selesai{background:var(--soft-hijau);border-color:var(--ok);color:var(--head)}
+.mw-rued{display:flex;gap:8px;align-items:flex-start;margin:0 0 12px}
+.mw-rued .jm-ik{flex:none;margin-top:2px}
+/* paket cetak per provinsi (butir 49): semua tab tercetak berurutan, tanpa kendali layar */
+@media print{
+  .mw-lembar[hidden]{display:grid!important}
+  .mw-alat-p{display:none!important}
+  .mw-cetak-j{display:block;margin:18px 0 0;font:700 var(--t-h2)/1.2 var(--display);color:var(--head);break-after:avoid}
+  .mw-cetak-kop{display:block;margin:0 0 8px;color:var(--ink2)}
+  #kit,#ajukan,#hlHalaman,.mw-mini,.jm-kh-ubin,.mw-kh-baris .jm-tbl,.mw-lap-foto,.mw-kaki{display:none!important}
+  .mw-lap,.mw-isu{break-inside:avoid}
+  .mw-isi a{color:inherit;text-decoration:none}
+}

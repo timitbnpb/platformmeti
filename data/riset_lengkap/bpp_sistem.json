@@ -1,0 +1,662 @@
+{
+ "tanggal": "2026-12-25",
+ "catatan": "BPP Pembangkitan PLN tahun 2020 per sistem/subsistem (Kepmen ESDM 169.K/HK.02/MEM.M/2021, 8 Sep 2021, acuan sampai 31 Mar 2022), dari lampiran perbandingan buletin Umbra (sumber sekunder, hal 3-5). Satuan sen USD/kWh; rata-rata nasional 7,05. Rp/kWh tidak dimuat sumber ini (transkripsi Rp ada di public/data/biaya_listrik.json). Lampiran resmi di JDIH ESDM tidak terbuka (403/404). Kepmen BPP untuk tahun sesudah 2020 tidak ditemukan.",
+ "baris": [
+  {
+   "wilayah_sumber": "ACEH",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 9.26,
+   "sen_usd_per_kwh_2018": 11.74,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Pulau Weh",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.7,
+   "sen_usd_per_kwh_2018": 16.16,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Pulau Simeuleu",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.75,
+   "sen_usd_per_kwh_2018": 18.6,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "NORTH SUMATERA",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 8.56,
+   "sen_usd_per_kwh_2018": 10.18,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Nias",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "WEST SUMATERA",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.83,
+   "sen_usd_per_kwh_2018": 7.43,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Kepulauan Mentawai",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 15.92,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Riau",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 9.43,
+   "sen_usd_per_kwh_2018": 11.61,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Bintan",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 12.58,
+   "sen_usd_per_kwh_2018": 12.53,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Tanjung Balai Karimun",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 10.6,
+   "sen_usd_per_kwh_2018": 14.81,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Natuna",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.53,
+   "sen_usd_per_kwh_2018": 15.71,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Anambas",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.69,
+   "sen_usd_per_kwh_2018": 15.91,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "South Sumatera, Jambi, and Bengkulu (S2JB)",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 7.13,
+   "sen_usd_per_kwh_2018": 7.45,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Pulau Enggano",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "LAMPUNG",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.83,
+   "sen_usd_per_kwh_2018": 7.29,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "BANGKA",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.77,
+   "sen_usd_per_kwh_2018": 18.82,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "BELITUNG",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.46,
+   "sen_usd_per_kwh_2018": 12.63,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "OTHER SMALL SUB-SYSTEM",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "DKI JAKARTA",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.23,
+   "sen_usd_per_kwh_2018": 6.91,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Kepulauan Seribu (tidak terhubung kabel Jawa-Bali)",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 5.82,
+   "sen_usd_per_kwh_2018": 8.17,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "BANTEN",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.23,
+   "sen_usd_per_kwh_2018": 6.91,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Pulang Panjang",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "WEST JAVA",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.23,
+   "sen_usd_per_kwh_2018": 6.91,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "CENTRAL JAVA AND YOGYAKARTA",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.23,
+   "sen_usd_per_kwh_2018": 6.91,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Karimun Jawa",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "EAST JAVA",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.26,
+   "sen_usd_per_kwh_2018": 6.94,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Madura Isolated",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.09,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Bawean",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Gili Ketapang",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.66,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "BALI",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.23,
+   "sen_usd_per_kwh_2018": 6.91,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Sistem 3 Nusa (Nusa Penida, Lembongan, Ceningan)",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.29,
+   "sen_usd_per_kwh_2018": 19.39,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "OTHER SMALL SUB-SYSTEM",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "WEST KALIMANTAN",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 10.56,
+   "sen_usd_per_kwh_2018": 10.7,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "SOUTH AND CENTRAL KALIMANTAN",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 8.54,
+   "sen_usd_per_kwh_2018": 11.8,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "EAST AND NORTH KALIMANTAN",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 9.07,
+   "sen_usd_per_kwh_2018": 10.58,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "OTHER SMALL SUB-SYSTEM",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Sulawesi bagian utara (Manado, Gorontalo, Kotamobagu)",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 10.57,
+   "sen_usd_per_kwh_2018": 13.46,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Toli-toli",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.14,
+   "sen_usd_per_kwh_2018": 20.32,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Tahuna",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 15.04,
+   "sen_usd_per_kwh_2018": 20.56,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Palu, Poso",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 7.48,
+   "sen_usd_per_kwh_2018": 8.22,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Luwuk",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 11.42,
+   "sen_usd_per_kwh_2018": 16.87,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Sulawesi bagian selatan (Makassar, Mamuju, Palopo, Pinrang, Watampone, Parepare)",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 6.58,
+   "sen_usd_per_kwh_2018": 8.25,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Kendari",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 7.27,
+   "sen_usd_per_kwh_2018": 16.29,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Bau - Bau",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 10.78,
+   "sen_usd_per_kwh_2018": 16.63,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Selayar",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 16.55,
+   "sen_usd_per_kwh_2018": 17.16,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "OTHER SMALL SUB-SYSTEM",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.02,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Tambora (Bima dan Sumbawa)",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 12.63,
+   "sen_usd_per_kwh_2018": 19.18,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Lombok",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 11.77,
+   "sen_usd_per_kwh_2018": 14.35,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Sumba",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.74,
+   "sen_usd_per_kwh_2018": 20.81,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Timor",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.19,
+   "sen_usd_per_kwh_2018": 18.17,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Flores Bagian Barat",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 11.22,
+   "sen_usd_per_kwh_2018": 17.58,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Flores Bagian Timur",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 12.74,
+   "sen_usd_per_kwh_2018": 21.28,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "OTHER SMALL SUB-SYSTEM",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Ambon",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 16.56,
+   "sen_usd_per_kwh_2018": 21.13,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Seram",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.88,
+   "sen_usd_per_kwh_2018": 20.85,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Saparua",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 17.18,
+   "sen_usd_per_kwh_2018": 21.01,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Buru",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 16.14,
+   "sen_usd_per_kwh_2018": 21.19,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Ternate - Tidore",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 15.09,
+   "sen_usd_per_kwh_2018": 16.13,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Sanana",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.47,
+   "sen_usd_per_kwh_2018": 17.45,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Bacan",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 15.76,
+   "sen_usd_per_kwh_2018": 18.77,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Halmahera (Tobelo, Malifut, Jailolo, Sofifi, Maba)",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 15.9,
+   "sen_usd_per_kwh_2018": 20.8,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Daruba",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 17.84,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Tual",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 8.81,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Dobo",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 15.21,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Saumlaki",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 16.36,
+   "sen_usd_per_kwh_2018": 16.73,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Jayapura",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 12.35,
+   "sen_usd_per_kwh_2018": 15.17,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Sarmi",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 17.22,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Biak",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.46,
+   "sen_usd_per_kwh_2018": 16.77,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Serui",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 15.44,
+   "sen_usd_per_kwh_2018": 20.23,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Nabire",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.48,
+   "sen_usd_per_kwh_2018": 15.38,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Wamena",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Timika",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 13.46,
+   "sen_usd_per_kwh_2018": 19.21,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Merauke",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 16.12,
+   "sen_usd_per_kwh_2018": 18.2,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Tanah Merah",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 16.47,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Manokwari",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 11.0,
+   "sen_usd_per_kwh_2018": 14.17,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Sorong",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 10.23,
+   "sen_usd_per_kwh_2018": 10.28,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Terminabuan",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 19.53,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Fak Fak",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 14.1,
+   "sen_usd_per_kwh_2018": 17.43,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Kaimana",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 15.27,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Bintuni",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 16.49,
+   "sen_usd_per_kwh_2018": 12.72,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "Raja Ampat",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  },
+  {
+   "wilayah_sumber": "OTHER SMALL SUB-SYSTEM",
+   "tahun": 2020,
+   "sen_usd_per_kwh": 19.25,
+   "sen_usd_per_kwh_2018": 21.34,
+   "rp_per_kwh": null,
+   "sumber_url": "https://umbra.law/wp-content/uploads/2021/10/Client-Alert-BPP-2020-31804-v20-ID-31804.pdf"
+  }
+ ]
+}

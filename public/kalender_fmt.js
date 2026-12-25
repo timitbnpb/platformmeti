@@ -44,3 +44,16 @@ export function gambarAcara(b) {
   const m = TEMA.find(([re]) => re.test(teks));
   return m ? `/img/beranda/${m[1]}.webp` : "";
 }
+/** Jam acara di tiga zona waktu Indonesia, dihitung dari zona acaranya (butir 50). [] bila acara tanpa jam atau zonanya tidak tercatat: tidak ditebak.
+    geser = -1, 0, atau 1 hari terhadap tanggal di zona acara; jam selesai hanya bila jatuh di tanggal yang sama dengan mulai. */
+const GESER_ZONA = { WIB: 7, WITA: 8, WIT: 9 };
+export function jamZona(mulai, selesai, zona) {
+  if (typeof mulai !== "string" || mulai.length < 16 || !Object.hasOwn(GESER_ZONA, zona ?? "")) return [];
+  const menit = (s) => Number(s.slice(11, 13)) * 60 + Number(s.slice(14, 16)), dua = (n) => String(n).padStart(2, "0");
+  const a = menit(mulai), b = typeof selesai === "string" && selesai.length >= 16 && selesai.slice(0, 10) === mulai.slice(0, 10) ? menit(selesai) : null;
+  const jam = (m) => `${dua(Math.floor((((m % 1440) + 1440) % 1440) / 60))}.${dua(((m % 60) + 60) % 60)}`;
+  return Object.entries(GESER_ZONA).map(([z, g]) => {
+    const d = (g - GESER_ZONA[zona]) * 60;
+    return { zona: z, mulai: jam(a + d), selesai: b == null ? "" : jam(b + d), geser: Math.floor((a + d) / 1440) };
+  });
+}

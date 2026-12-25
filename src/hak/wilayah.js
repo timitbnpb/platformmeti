@@ -1,5 +1,5 @@
 // src/hak/wilayah.js: fungsi domain wilayah di balik pintu D1 hak.js. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
-import { ADM_HAK, RE_ID, gerbangAdm, gerbangMasuk, jejakAdm, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
+import { ADM_HAK, RE_ID, gerbangAdm, gerbangMasuk, jejakAdm, kodeWilayah, kini, salah, tanpaTabel, terjemah, tolak } from "./inti.js";
 import { jejakOrg } from "./klaim.js";
 import { uraiP } from "./profil.js";
 
@@ -7,8 +7,7 @@ import { uraiP } from "./profil.js";
 // Pengurus wilayah = akun yang ditautkan admin ke satu provinsi (tabel wilayah_akun). Hanya provinsinya sendiri yang bisa diajukan.
 export const JENIS_WILAYAH = ["sk", "sekretariat", "pengurus", "bidang", "keanggotaan", "kegiatan", "proyek_potensi"];
 export async function wilayahKode(env, akun) {
-  gerbangMasuk(akun);
-  return tanpaTabel(async () => (await env.DB.prepare("SELECT kode_prov FROM wilayah_akun WHERE akun_id = ?").bind(akun.id).first())?.kode_prov ?? false); // false = bukan pengurus wilayah; null = tabel belum ada
+  return kodeWilayah(env, akun); // false = bukan pengurus wilayah
 }
 export async function wilayahAkunDaftar(env, akun) {
   gerbangAdm(akun);
@@ -40,19 +39,21 @@ export async function wilayahAkunLepas(env, akun, akunId) {
   });
 }
 // isi sudah divalidasi rute. Kode HARUS provinsi tautan akun (bukan dari badan).
-export async function wilayahAjuanBaru(env, akun, { kode, jenis, isi, bukti = null, berkas = null, berkasKunci = null, persetujuanFoto = 0 }) {
+export async function wilayahAjuanBaru(env, akun, { kode, jenis, isi, bukti = null, berkas = null, berkasKunci = null, persetujuanFoto = 0, langsung = false }) {
   gerbangMasuk(akun);
   if (!JENIS_WILAYAH.includes(jenis)) throw salah("jenis tidak sah");
   return tanpaTabel(async () => {
-    const milik = (await env.DB.prepare("SELECT kode_prov FROM wilayah_akun WHERE akun_id = ?").bind(akun.id).first())?.kode_prov;
+    const milik = await kodeWilayah(env, akun);
     if (!milik || milik !== kode) throw tolak("wilayah: akun bukan pengurus provinsi ini");
+    // langsung: admin wilayah menerbitkan data provinsinya sendiri (K23). SK tidak pernah langsung, diputus pusat.
+    const terbit = langsung && jenis !== "sk";
     try {
       const [r] = await env.DB.batch([
-        env.DB.prepare("INSERT INTO wilayah_ajuan (akun_id, kode_prov, jenis, isi, bukti_url, berkas, berkas_kunci, persetujuan_foto) VALUES (?, ?, ?, ?, ?, ?, ?, ?)")
-          .bind(akun.id, kode, jenis, JSON.stringify(isi), bukti, berkas ? JSON.stringify(berkas) : null, berkasKunci, persetujuanFoto ? 1 : 0),
-        jejakOrg(env, akun, "wilayah_ajuan", `ajuan ${jenis} wilayah ${kode}`),
+        env.DB.prepare("INSERT INTO wilayah_ajuan (akun_id, kode_prov, jenis, isi, bukti_url, berkas, berkas_kunci, persetujuan_foto, status, diputus_pada, diputus_oleh) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)")
+          .bind(akun.id, kode, jenis, JSON.stringify(isi), bukti, berkas ? JSON.stringify(berkas) : null, berkasKunci, persetujuanFoto ? 1 : 0, terbit ? "setuju" : "baru", terbit ? kini() : null, terbit ? akun.id : null),
+        jejakOrg(env, akun, "wilayah_ajuan", `${terbit ? "terbitkan" : "ajuan"} ${jenis} wilayah ${kode}`),
       ]);
-      return { id: r.meta.last_row_id, ada: true };
+      return { id: r.meta.last_row_id, ada: true, terbit };
     } catch (e) { throw terjemah(e); }
   });
 }
@@ -60,7 +61,7 @@ export async function wilayahAjuanBaru(env, akun, { kode, jenis, isi, bukti = nu
 export async function wilayahSaya(env, akun) {
   gerbangMasuk(akun);
   return tanpaTabel(async () => {
-    const kode = (await env.DB.prepare("SELECT kode_prov FROM wilayah_akun WHERE akun_id = ?").bind(akun.id).first())?.kode_prov ?? null;
+    const kode = (await kodeWilayah(env, akun)) || null;
     if (!kode) return { kode: null, ajuan: [] };
     const r = await env.DB.prepare("SELECT id, jenis, isi, bukti_url, berkas, status, catatan_admin, dibuat, diputus_pada FROM wilayah_ajuan WHERE kode_prov = ? ORDER BY id DESC LIMIT 100").bind(kode).all();
     return { kode, ajuan: r.results.map((x) => ({ ...x, isi: uraiP(x.isi, {}), berkas: x.berkas ? uraiP(x.berkas, null) : null })) };
@@ -80,7 +81,7 @@ export async function wilayahBerkas(env, akun, id) {
   return tanpaTabel(async () => {
     const x = await env.DB.prepare("SELECT kode_prov, status, berkas, berkas_kunci FROM wilayah_ajuan WHERE id = ? AND berkas_kunci IS NOT NULL").bind(Number(id)).first();
     if (!x) return { ada: false };
-    if (x.status !== "setuju" && !ADM_HAK.includes(akun.peran) && (await env.DB.prepare("SELECT 1 AS y FROM wilayah_akun WHERE akun_id = ? AND kode_prov = ?").bind(akun.id, x.kode_prov).first()) == null) return { ada: false };
+    if (x.status !== "setuju" && !ADM_HAK.includes(akun.peran) && (await kodeWilayah(env, akun)) !== x.kode_prov) return { ada: false };
     return { ada: true, kunci: x.berkas_kunci, berkas: uraiP(x.berkas, null) };
   });
 }

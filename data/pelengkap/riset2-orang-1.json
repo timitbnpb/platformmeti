@@ -1,0 +1,2623 @@
+{
+ "berkas": "orang.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "o_5497a8db00",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Applied Economics",
+      "institusi": "Texas A&M University",
+      "mulai": null,
+      "lulus": "2011",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Ilmu Komputer",
+      "institusi": "Texas A&M University",
+      "mulai": null,
+      "lulus": "2000",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ilmu Komputer",
+      "institusi": "Texas A&M University",
+      "mulai": null,
+      "lulus": "1994",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_68ea558465",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_4c31ad4490",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen",
+      "institusi": "Universitas Pelita Harapan",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teologi dan Filsafat",
+      "institusi": "Reformed Evangelical Seminary",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_01edfd91a7",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Teknologi Informasi",
+      "institusi": "Universitas Abertay",
+      "mulai": null,
+      "lulus": "2007",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Elektro",
+      "institusi": "Universitas Sumatera Utara",
+      "mulai": null,
+      "lulus": "1994",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_fd29c275d6",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": null,
+      "institusi": "Universitas Sumatera Utara",
+      "mulai": null,
+      "lulus": "2023",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Hukum",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "2001",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "Universitas Sumatera Utara",
+      "mulai": null,
+      "lulus": "1998",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_30f2c0c58e",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Professional Accounting",
+      "institusi": "University of Queensland",
+      "mulai": null,
+      "lulus": "2006",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Akuntansi",
+      "institusi": "Sekolah Tinggi Akuntansi Negara",
+      "mulai": null,
+      "lulus": "2000",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "D3",
+      "bidang": "Akuntansi",
+      "institusi": "Sekolah Tinggi Akuntansi Negara",
+      "mulai": null,
+      "lulus": "1998",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_08854b7b4b",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "2022",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Elektro",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "2009",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_ba711cde50",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "1999",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_6e1aec1adc",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen",
+      "institusi": "Griffith University",
+      "mulai": null,
+      "lulus": "2004",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Mesin",
+      "institusi": "San Diego State University",
+      "mulai": null,
+      "lulus": "2001",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_ed365de05f",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Engineering Management",
+      "institusi": "Curtin University",
+      "mulai": null,
+      "lulus": "2012",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/jajaran-direksi-id"
+   }
+  },
+  {
+   "id": "o_3878da3eba",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ekonomi",
+      "institusi": "University of Illinois at Urbana-Champaign",
+      "mulai": null,
+      "lulus": "2003",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "Cornell University",
+      "mulai": null,
+      "lulus": "1997",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "1994",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_40ef9f4e8d",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "Universitas Negeri Jakarta",
+      "mulai": null,
+      "lulus": "2010",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_70577158f8",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen",
+      "institusi": "Sekolah Tinggi Manajemen Labora",
+      "mulai": null,
+      "lulus": "2004",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Elektro",
+      "institusi": "Institut Sains dan Teknologi",
+      "mulai": null,
+      "lulus": "1992",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_eeb6470d78",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ilmu Hukum",
+      "institusi": "Universitas Brawijaya",
+      "mulai": null,
+      "lulus": "2018",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Hukum",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "2003",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "Universitas Jember",
+      "mulai": null,
+      "lulus": "1987",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_2073b6b0ef",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Kajian Ilmu Kepolisian",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "2001",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ilmu Kepolisian",
+      "institusi": "Perguruan Tinggi Ilmu Kepolisian",
+      "mulai": null,
+      "lulus": "1998",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_8c87909186",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen",
+      "institusi": "Widya Jayakarta",
+      "mulai": null,
+      "lulus": "2000",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_4ed008256f",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Ilmu Politik",
+      "institusi": "Universitas Gadjah Mada",
+      "mulai": null,
+      "lulus": "1996",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_4df07f7ca1",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Manajemen Pendidikan",
+      "institusi": "Universitas Negeri Jakarta",
+      "mulai": null,
+      "lulus": "2007",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Hukum Bisnis",
+      "institusi": "Universitas Gadjah Mada",
+      "mulai": null,
+      "lulus": "2009",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Ilmu Politik",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "1998",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hubungan Internasional",
+      "institusi": "Universitas Jember",
+      "mulai": null,
+      "lulus": "1987",
+      "sumber_url": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.pln.co.id/tentang-kami-id/dewan-komisaris-id"
+   }
+  },
+  {
+   "id": "o_d82076a9a3",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Strategi Perusahaan, Ekonomi dan Bisnis",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen Keuangan",
+      "institusi": "Universitas Padjadjaran",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum Ekonomi",
+      "institusi": "Universitas Padjadjaran",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Elektro",
+      "institusi": "Universitas Kristen Maranatha",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_268ecfb536",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ilmu Pertanian",
+      "institusi": "Universitas Padjadjaran",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Pertanian",
+      "institusi": "Universitas Andalas",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Agronomi",
+      "institusi": "Universitas Andalas",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_71032ae142",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "Maastricht School of Management",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Akuntansi",
+      "institusi": "Universitas Mercu Buana",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "D3",
+      "bidang": "Akuntansi",
+      "institusi": "Sekolah Tinggi Akuntansi Negara",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_88c2edbb38",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Studi Strategis",
+      "institusi": "Nanyang Technological University",
+      "mulai": null,
+      "lulus": "2006",
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Komputasi",
+      "institusi": "National University of Singapore",
+      "mulai": null,
+      "lulus": "2002",
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_9c4d677c0e",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Studi Ketahanan Nasional",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum Pidana",
+      "institusi": "Universitas Jakarta",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_b057f5ea4f",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Hukum",
+      "institusi": "Universitas Krisnadwipayana",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik",
+      "institusi": "Universitas Hasanuddin",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "Universitas Bung Karno",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_2c9573f328",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Kimia",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "2000",
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_58dc35919f",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Keuangan",
+      "institusi": "Hult International Business School",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Akuntansi",
+      "institusi": "Universitas Gadjah Mada",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_f951287824",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen",
+      "institusi": "Universitas Prasetiya Mulya",
+      "mulai": null,
+      "lulus": "2009",
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Industri",
+      "institusi": "Universitas Andalas",
+      "mulai": null,
+      "lulus": "2000",
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_ad49e4fd32",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Psikologi",
+      "institusi": "Universitas Gadjah Mada",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_370d9c44f0",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "Carnegie Mellon University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen",
+      "institusi": "Universitas Prasetiya Mulya",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Mesin",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "1997",
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_592b6271d7",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Elektro",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "1991",
+      "sumber_url": "https://pertaminanre.com/id/tentang-kami/manajemen",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://pertaminanre.com/id/tentang-kami/manajemen"
+   }
+  },
+  {
+   "id": "o_09299baa45",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Computational Structural Mechanics",
+      "institusi": "Massachusetts Institute of Technology",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Teknik Mesin",
+      "institusi": "Massachusetts Institute of Technology",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Mesin",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_622a5140d7",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "University of Sydney",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_ebebf29fc3",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Hukum",
+      "institusi": "University of Chicago",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_9eb6ab115c",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Keuangan",
+      "institusi": "Wharton School, University of Pennsylvania",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_eec7bf71fe",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": null,
+      "institusi": "Louisiana State University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "University of Arkansas",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": null,
+      "institusi": "Institut Pertanian Bogor",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_973538c595",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Teknik Perminyakan",
+      "institusi": "University of Southern California",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "Monash University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Perminyakan",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/bpi-danantaras"
+   }
+  },
+  {
+   "id": "o_ffa553a552",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "Monash University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen Teknologi",
+      "institusi": "University of Melbourne",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Mesin",
+      "institusi": "Universitas Gadjah Mada",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_6922994e30",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Studi Strategis",
+      "institusi": "Nanyang Technological University",
+      "mulai": null,
+      "lulus": "2006",
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Publik",
+      "institusi": "Harvard University",
+      "mulai": null,
+      "lulus": "2010",
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Kepemimpinan dan Manajemen",
+      "institusi": "Webster University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_6942b6c4c3",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen dan Kebijakan Publik",
+      "institusi": "PPM School of Management",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "Universitas Krisnadwipayana",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_44550dda0b",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Konservasi Sumber Daya Hutan",
+      "institusi": "Universitas Gadjah Mada",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_806858e1b4",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ilmu Politik",
+      "institusi": "Universiti Sains Malaysia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "University of the Punjab",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum dan Filsafat",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_b0153171c4",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Bisnis dan Ekonomi",
+      "institusi": "Monash University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/supervisory-board"
+   }
+  },
+  {
+   "id": "o_a6d0668363",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "Stanford University",
+      "mulai": null,
+      "lulus": "2007",
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/danantara-investment-managementx",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "Universitas Tsinghua",
+      "mulai": null,
+      "lulus": "2020",
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/danantara-investment-managementx",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "University of Chicago",
+      "mulai": null,
+      "lulus": "2001",
+      "sumber_url": "https://www.danantaraindonesia.co.id/about/our-people/danantara-investment-managementx",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.danantaraindonesia.co.id/about/our-people/danantara-investment-managementx"
+   }
+  },
+  {
+   "id": "o_50b6fd0c13",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Teknik Elektro",
+      "institusi": "Delft University of Technology",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/dwi-hartono",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik",
+      "institusi": "Universitas Gadjah Mada",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/dwi-hartono",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/dwi-hartono"
+   }
+  },
+  {
+   "id": "o_3677e7141e",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "Curtin University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/komang-parmita",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik",
+      "institusi": "Universitas Brawijaya",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/komang-parmita",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/komang-parmita"
+   }
+  },
+  {
+   "id": "o_943d7abbea",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Mesin",
+      "institusi": "Universitas Syiah Kuala",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/m-irwansyah-putra",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/m-irwansyah-putra"
+   }
+  },
+  {
+   "id": "o_3c7c314f01",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen Bisnis",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/ruly-firmansyah",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Elektro",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/ruly-firmansyah",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/ruly-firmansyah"
+   }
+  },
+  {
+   "id": "o_df59eba597",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Kebijakan Publik",
+      "institusi": "University of Bristol",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/tb-ari-wibawa-mukti",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Hubungan Internasional",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/tb-ari-wibawa-mukti",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/tb-ari-wibawa-mukti"
+   }
+  },
+  {
+   "id": "o_5dfc34a165",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Inovasi dan ESG",
+      "institusi": "Universitas Brawijaya",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/teguh-widhi-harsono",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Keuangan Korporat",
+      "institusi": "Curtin University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/teguh-widhi-harsono",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-directors/detail/teguh-widhi-harsono"
+   }
+  },
+  {
+   "id": "o_8cb4253a76",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Ilmu Administrasi",
+      "institusi": "Universitas Prof. Dr. Moestopo (Beragama)",
+      "mulai": null,
+      "lulus": "2017",
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-commissioners/detail/adam-muhammad",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Sipil",
+      "institusi": "Universitas Hasanuddin",
+      "mulai": null,
+      "lulus": "2003",
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-commissioners/detail/adam-muhammad",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-commissioners/detail/adam-muhammad"
+   }
+  },
+  {
+   "id": "o_6e5d3327da",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": null,
+      "bidang": null,
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-commissioners/detail/ade-armando",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": null,
+      "bidang": null,
+      "institusi": "Florida State University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-commissioners/detail/ade-armando",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-commissioners/detail/ade-armando"
+   }
+  },
+  {
+   "id": "o_7bc9f9dadd",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": null,
+      "bidang": "Kebijakan Publik",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.plnnusantarapower.co.id/about-us/board-of-commissioners/detail/m-pradana-indraputra",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.plnnusantarapower.co.id/about-us/board-of-commissioners/detail/m-pradana-indraputra"
+   }
+  },
+  {
+   "id": "o_97948a1cd1",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Manajemen",
+      "institusi": "Universitas Pelita Harapan",
+      "mulai": null,
+      "lulus": "2021",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "Universitas Pelita Harapan",
+      "mulai": null,
+      "lulus": "2016",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Elektro",
+      "institusi": "Universitas Trisakti",
+      "mulai": null,
+      "lulus": "1991",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.ptsmi.co.id/management"
+   }
+  },
+  {
+   "id": "o_ddffddee1e",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "1998",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.ptsmi.co.id/management"
+   }
+  },
+  {
+   "id": "o_9085fd2fc1",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "2001",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Kimia",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "1995",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.ptsmi.co.id/management"
+   }
+  },
+  {
+   "id": "o_d7f4bc0ff4",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Perencanaan Transportasi",
+      "institusi": "University of Leeds",
+      "mulai": null,
+      "lulus": "2003",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Sipil",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "2002",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.ptsmi.co.id/management"
+   }
+  },
+  {
+   "id": "o_ac0848a077",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Industri",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "1993",
+      "sumber_url": "https://www.ptsmi.co.id/management",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.ptsmi.co.id/management"
+   }
+  },
+  {
+   "id": "o_04618eab9c",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Perminyakan",
+      "institusi": "Universitas Trisakti",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.bki.co.id/company-profile",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.bki.co.id/company-profile"
+   }
+  },
+  {
+   "id": "o_30c7a0acb5",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Perkapalan dan Kelautan",
+      "institusi": "Institut Teknologi Sepuluh Nopember",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.bki.co.id/company-profile",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.bki.co.id/company-profile"
+   }
+  },
+  {
+   "id": "o_408b7ffb32",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "Universitas Brawijaya",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.bki.co.id/company-profile",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.bki.co.id/company-profile"
+   }
+  },
+  {
+   "id": "o_e5a517c214",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Ekonomi dan Keuangan Islam",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.bki.co.id/company-profile",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Akuntansi",
+      "institusi": "Universitas Mercu Buana",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.bki.co.id/company-profile",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.bki.co.id/company-profile"
+   }
+  },
+  {
+   "id": "o_ec8758546d",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Ilmu Komputer dan Sistem Informasi",
+      "institusi": "Universitas Kebangsaan Republik Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.bki.co.id/company-profile",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.bki.co.id/company-profile"
+   }
+  },
+  {
+   "id": "o_0989126215",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "University of Singapore",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.wilmar-international.com/about-us/leadership",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.wilmar-international.com/about-us/leadership"
+   }
+  },
+  {
+   "id": "o_6ba09a26a8",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Teknik Sipil",
+      "institusi": "Massachusetts Institute of Technology",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.wilmar-international.com/about-us/leadership",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Building",
+      "institusi": "National University of Singapore",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.wilmar-international.com/about-us/leadership",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.wilmar-international.com/about-us/leadership"
+   }
+  },
+  {
+   "id": "o_9a84767c83",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "National University of Singapore",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.wilmar-international.com/about-us/leadership",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.wilmar-international.com/about-us/leadership"
+   }
+  },
+  {
+   "id": "o_0e81e5a7b2",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Teknik",
+      "institusi": "National University of Singapore",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.wilmar-international.com/about-us/leadership",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Sipil",
+      "institusi": "Universiti Teknologi Malaysia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.wilmar-international.com/about-us/leadership",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.wilmar-international.com/about-us/leadership"
+   }
+  },
+  {
+   "id": "o_c26d85fe1e",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum dan Ilmu Manajemen",
+      "institusi": "Keele University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.wilmar-international.com/about-us/leadership",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.wilmar-international.com/about-us/leadership"
+   }
+  },
+  {
+   "id": "o_5d4ea2ba31",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Engineering Mechanics",
+      "institusi": "Virginia Tech",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acwapower.com/en/who-we-are/management/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://acwapower.com/en/who-we-are/management/"
+   }
+  },
+  {
+   "id": "o_839ab0e826",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "Pepperdine University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acwapower.com/en/who-we-are/management/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Keuangan",
+      "institusi": "University of Miami",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acwapower.com/en/who-we-are/management/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://acwapower.com/en/who-we-are/management/"
+   }
+  },
+  {
+   "id": "o_91430190f5",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Ilmu Komputer",
+      "institusi": "University of New Haven",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acwapower.com/en/who-we-are/management/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://acwapower.com/en/who-we-are/management/"
+   }
+  },
+  {
+   "id": "o_cf5b6caa7e",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": null,
+      "institusi": "Aston University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acwapower.com/en/who-we-are/management/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://acwapower.com/en/who-we-are/management/"
+   }
+  },
+  {
+   "id": "o_fa586ac257",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Hukum",
+      "institusi": "University of Nottingham",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acwapower.com/en/who-we-are/management/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://acwapower.com/en/who-we-are/management/"
+   }
+  },
+  {
+   "id": "o_c296edc192",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "University of Aberdeen",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acwapower.com/en/who-we-are/management/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Health, Safety & Risk Management",
+      "institusi": "Robert Gordon University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acwapower.com/en/who-we-are/management/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://acwapower.com/en/who-we-are/management/"
+   }
+  },
+  {
+   "id": "o_7a3d78f1b3",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Engineering and Construction",
+      "institusi": "Griffith University",
+      "mulai": null,
+      "lulus": "2004",
+      "sumber_url": "https://adhi.co.id/tentang-adhi/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Sipil",
+      "institusi": "Universitas Muhammadiyah Sumatera Utara",
+      "mulai": null,
+      "lulus": "1996",
+      "sumber_url": "https://adhi.co.id/tentang-adhi/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://adhi.co.id/tentang-adhi/manajemen/direksi/"
+   }
+  },
+  {
+   "id": "o_78590a9fda",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://adhi.co.id/tentang-adhi/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "Universitas Trisakti",
+      "mulai": null,
+      "lulus": "2007",
+      "sumber_url": "https://adhi.co.id/tentang-adhi/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://adhi.co.id/tentang-adhi/manajemen/direksi/"
+   }
+  },
+  {
+   "id": "o_b8133a70ee",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen Strategic Innovation",
+      "institusi": "Universitas Prasetiya Mulya",
+      "mulai": null,
+      "lulus": "2019",
+      "sumber_url": "https://adhi.co.id/tentang-adhi/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Planologi",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "2008",
+      "sumber_url": "https://adhi.co.id/tentang-adhi/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://adhi.co.id/tentang-adhi/manajemen/direksi/"
+   }
+  },
+  {
+   "id": "o_d0fc55db87",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "Institut Pertanian Bogor",
+      "mulai": null,
+      "lulus": "2006",
+      "sumber_url": "https://adhi.co.id/tentang-adhi/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Perbankan",
+      "institusi": "STIE Perbanas",
+      "mulai": null,
+      "lulus": "2002",
+      "sumber_url": "https://adhi.co.id/tentang-adhi/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://adhi.co.id/tentang-adhi/manajemen/direksi/"
+   }
+  },
+  {
+   "id": "o_502b533e4e",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "XLRI Jamshedpur",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.recgroup.com/en/management",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknologi Informasi",
+      "institusi": "Delhi University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.recgroup.com/en/management",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.recgroup.com/en/management"
+   }
+  },
+  {
+   "id": "o_cfe162d1d9",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Produksi Mesin",
+      "institusi": "Nanyang Technological University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.recgroup.com/en/management",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.recgroup.com/en/management"
+   }
+  },
+  {
+   "id": "o_eadfd04916",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Fisika",
+      "institusi": "University of Pittsburgh",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.recgroup.com/en/management",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.recgroup.com/en/management"
+   }
+  },
+  {
+   "id": "o_50c5fb0b99",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ekonomi",
+      "institusi": "University of Melbourne",
+      "mulai": null,
+      "lulus": "2005",
+      "sumber_url": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Teknik Kimia",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": null,
+      "institusi": "Rensselaer Polytechnic Institute",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Kimia",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html"
+   }
+  },
+  {
+   "id": "o_0f8dd76ddb",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Statistika",
+      "institusi": "Institut Teknologi Sepuluh Nopember",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Applied Statistics",
+      "institusi": "Macquarie University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html"
+   }
+  },
+  {
+   "id": "o_b6765b88a9",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ilmu Ekonomi",
+      "institusi": "Universitas Indonesia",
+      "mulai": null,
+      "lulus": "2005",
+      "sumber_url": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://ppid.bps.go.id/app/konten/0000/Profil-BPS.html"
+   }
+  },
+  {
+   "id": "o_1fd25741a4",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "University of Notre Dame",
+      "mulai": null,
+      "lulus": "1991",
+      "sumber_url": "https://molindo.co.id/company/board_of_commissioners",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ilmu Komputer dan Statistika",
+      "institusi": "University of Wisconsin-Madison",
+      "mulai": null,
+      "lulus": "1989",
+      "sumber_url": "https://molindo.co.id/company/board_of_commissioners",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://molindo.co.id/company/board_of_commissioners"
+   }
+  },
+  {
+   "id": "o_43952a1cfb",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Akuntansi",
+      "institusi": "Universitas Trisakti",
+      "mulai": null,
+      "lulus": "1991",
+      "sumber_url": "https://molindo.co.id/company/board_of_commissioners",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://molindo.co.id/company/board_of_commissioners"
+   }
+  },
+  {
+   "id": "o_b7db2a88de",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik",
+      "institusi": "Institut Teknologi Sepuluh Nopember",
+      "mulai": null,
+      "lulus": "1973",
+      "sumber_url": "https://molindo.co.id/company/board_of_commissioners",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://molindo.co.id/company/board_of_commissioners"
+   }
+  },
+  {
+   "id": "o_6493c4fe03",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Manajemen",
+      "institusi": "PPM School of Management",
+      "mulai": null,
+      "lulus": "2023",
+      "sumber_url": "https://www.indonesiabatterycorp.com/id/about-us/dewan-direksi",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Kimia",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "2008",
+      "sumber_url": "https://www.indonesiabatterycorp.com/id/about-us/dewan-direksi",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.indonesiabatterycorp.com/id/about-us/dewan-direksi"
+   }
+  },
+  {
+   "id": "o_d936b671ef",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Teknik Kimia",
+      "institusi": "Universitas Hiroshima",
+      "mulai": null,
+      "lulus": "2017",
+      "sumber_url": "https://www.indonesiabatterycorp.com/id/about-us/dewan-direksi",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Teknik Kimia",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "2013",
+      "sumber_url": "https://www.indonesiabatterycorp.com/id/about-us/dewan-direksi",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Kimia",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "2009",
+      "sumber_url": "https://www.indonesiabatterycorp.com/id/about-us/dewan-direksi",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.indonesiabatterycorp.com/id/about-us/dewan-direksi"
+   }
+  },
+  {
+   "id": "o_29453f986d",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Management Studies (Finance)",
+      "institusi": "University of Bombay",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acidatama.co.id/tentang-kami/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://acidatama.co.id/tentang-kami/manajemen/direksi/"
+   }
+  },
+  {
+   "id": "o_ebe6869ce7",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": null,
+      "bidang": null,
+      "institusi": "University of Southern California",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://acidatama.co.id/tentang-kami/manajemen/direksi/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://acidatama.co.id/tentang-kami/manajemen/direksi/"
+   }
+  },
+  {
+   "id": "o_408f5a0f20",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Aerospace Engineering",
+      "institusi": "Delft University of Technology",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://universitaspertamina.ac.id/profile/organisasi",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Mesin",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://universitaspertamina.ac.id/profile/organisasi",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://universitaspertamina.ac.id/profile/organisasi"
+   }
+  },
+  {
+   "id": "o_15a26d6d74",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Administrasi Bisnis",
+      "institusi": "University of Leicester",
+      "mulai": null,
+      "lulus": "2003",
+      "sumber_url": "https://medcopower.co.id/about-us-commissioner/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Mesin",
+      "institusi": "Institut Teknologi Bandung",
+      "mulai": null,
+      "lulus": "1989",
+      "sumber_url": "https://medcopower.co.id/about-us-commissioner/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://medcopower.co.id/about-us-commissioner/"
+   }
+  },
+  {
+   "id": "o_6124cff83d",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S1",
+      "bidang": "Teknik Elektro",
+      "institusi": "University of Calgary",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://suryanesia.com/en",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://suryanesia.com/en"
+   }
+  },
+  {
+   "id": "o_124b61ab6f",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S2",
+      "bidang": "Ekonomi dan Pembangunan",
+      "institusi": "Lee Kuan Yew School of Public Policy",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://suryanesia.com/en",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://suryanesia.com/en"
+   }
+  },
+  {
+   "id": "o_3855f9c2ca",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ekonomi",
+      "institusi": "University of Graz",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.climatepolicyinitiative.org/people/barbara-buchner/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.climatepolicyinitiative.org/people/barbara-buchner/"
+   }
+  },
+  {
+   "id": "o_ef6c783fc1",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ekonomi",
+      "institusi": "PUC-Rio",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.climatepolicyinitiative.org/people/juliano-assuncao/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Ekonomi",
+      "institusi": "Universidade Federal de Minas Gerais",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.climatepolicyinitiative.org/people/juliano-assuncao/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "Universidade Federal de Minas Gerais",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.climatepolicyinitiative.org/people/juliano-assuncao/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.climatepolicyinitiative.org/people/juliano-assuncao/"
+   }
+  },
+  {
+   "id": "o_2874ad8764",
+   "isi": {
+    "pendidikan": [
+     {
+      "jenjang": "S3",
+      "bidang": "Ekonomi",
+      "institusi": "Yale University",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.climatepolicyinitiative.org/people/priscila-z-souza/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S2",
+      "bidang": "Ekonomi",
+      "institusi": "Fundação Getulio Vargas",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.climatepolicyinitiative.org/people/priscila-z-souza/",
+      "tanggal_akses": "2026-12-25"
+     },
+     {
+      "jenjang": "S1",
+      "bidang": "Ekonomi",
+      "institusi": "Universidade Federal do Rio de Janeiro",
+      "mulai": null,
+      "lulus": null,
+      "sumber_url": "https://www.climatepolicyinitiative.org/people/priscila-z-souza/",
+      "tanggal_akses": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "pendidikan": "https://www.climatepolicyinitiative.org/people/priscila-z-souza/"
+   }
+  }
+ ]
+}

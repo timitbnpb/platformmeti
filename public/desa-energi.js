@@ -284,7 +284,7 @@ function panelK() {
     el.innerHTML = `<button type="button" class="jm-tbl jm-tbl-kecil pt2-kembali" data-aksi="kembali">${ikon("panah-kiri", 16)}<span>${esc(t("pt2.d.kembali"))}</span></button>
       <p class="pt2-det-nama"><b>${esc(r.nama)}</b></p><div class="pt2-det-pil">${pilJn(r.jenis)}${pilSt(r.status)}</div>
       <p>${esc(r.uraian)}</p>
-      <dl class="pt2-det">${b("de2.c.lokasi", esc([r.kabupaten, r.provinsi].filter(Boolean).join(", ")))}${b("de2.c.kap", r.kapasitas_kw == null ? "-" : `${esc(N2(r.kapasitas_kw))} kW`)}${b("de2.c.bangun", esc(r.tahun_bangun ?? "-"))}${b("de2.c.henti", esc(r.tahun_henti ?? "-"))}${b("de2.c.sebab", sbHtml(r))}${b("de2.c.presisi", esc(r.lokasi.catatan))}${b("de2.c.sumber", `<a href="${esc(r.sumber.url)}" target="_blank" rel="noopener noreferrer">${esc(r.sumber.penerbit)}, ${esc(r.sumber.tanggal)}</a>`)}</dl>`;
+      <dl class="pt2-det">${b("de2.c.lokasi", esc([r.kabupaten, r.provinsi].filter(Boolean).join(", ")))}${b("de2.c.kap", r.kapasitas_kw == null ? "-" : `${esc(N2(r.kapasitas_kw))} kW`)}${b("de2.c.bangun", esc(r.tahun_bangun ?? "-"))}${b("de2.c.henti", esc(r.tahun_henti ?? "-"))}${b("de2.c.sebab", sbHtml(r))}${b("de2.c.presisi", esc(r.lokasi.presisi === "isian" ? t("de2.presisi.isian") : r.lokasi.catatan))}${b("de2.c.sumber", `<a href="${esc(r.sumber.url)}" target="_blank" rel="noopener noreferrer">${esc(r.sumber.penerbit)}, ${esc(r.sumber.tanggal)}</a>`)}</dl>`;
     $("dePanelJ").firstElementChild.textContent = t("de2.panel.rinci"); return;
   }
   DS.pilih = -1;

@@ -256,7 +256,7 @@ function rangka() {
     aksiHtml: `<a class="jm-tbl jm-tbl-kecil" href="/metode#model-keuangan">${ikon("metode", 16)}<span>${esc(t("mk.metode"))}</span></a><button type="button" class="jm-tbl jm-tbl-kecil" id="mkReset">${ikon("balik", 16)}<span>${esc(t("mk.reset"))}</span></button>`,
     isiHtml: `${kontrolHtml()}<p class="jm-bantu mk-tanpa" id="mkTanpa" hidden>${ikon("info", 16)}<span>${esc(t("mk.tanpa_asumsi"))}</span></p><div class="mk-grup">${GRUP.map(([g, ik, ks]) => `<section class="mk-g"><h3 class="mk-gh">${ikon(ik, 16)}<span>${esc(t("mk.g." + g))}</span></h3><div class="mk-gb">${ks.map(medan).join("")}${g === "pajak" ? `<label class="mk-cb" for="mkDtp"><input type="checkbox" id="mkDtp"><span>${esc(t("mk.dtp"))}</span></label>` : ""}</div></section>`).join("")}</div>${sumber}` })
     + `<div id="mkHasil" aria-live="polite">${hantuHtml(4)}</div>`
-    + exHtml({ id: "mk-cara", ikon: "metode", topik: t("mk.cara.ey"), judulHtml: esc(t("mk.cara.j")), subHtml: pil("an.hipotesis"),
+    + exHtml({ jendela: true, id: "mk-cara", ikon: "metode", topik: t("mk.cara.ey"), judulHtml: esc(t("mk.cara.j")), subHtml: pil("an.hipotesis"),
       isiHtml: `<ol class="mk-cara">${[1, 2, 3, 4, 5].map((i) => `<li>${esc(t("mk.cara" + i))}</li>`).join("")}</ol><p><a class="jm-tbl jm-tbl-kecil" href="/metode#model-keuangan">${ikon("tautan", 16)}<span>${esc(t("mk.metode"))}</span></a></p>` })
     + bateraiHtml();
   import("/inti/pilih.js").then((m) => m.pasangPilih()).catch(() => {});

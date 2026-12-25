@@ -2,6 +2,7 @@
 // Mentor: daftar dan permintaan masuk antrean Kiriman admin (jenis 'mentor' dan 'minta' di /api/admin/kiriman); tarik lewat DELETE /api/kiriman/:jenis/:id.
 // Forum: teks polos, langsung tampil bagi akun masuk; sembunyi hanya admin dan super, alasannya tercatat di jejak.
 import * as hak from "./hak.js";
+import { UNIT_KODE } from "../public/inti/unit.js"; // forum: sembilan bidang dan unit lain
 import { hanyaKunci, pilih, teks } from "./portal.js";
 import { bacaBody, Galat, gagal, json, perlu, PRIVAT } from "./util.js";
 
@@ -15,7 +16,7 @@ const hasilBuat = (r) => (!r ? NONAKTIF() : r.id ? json({ id: r.id }, 201, PRIVA
 
 /** Murni (diekspor untuk uji). teks() portal menolak surel, telepon, dan karakter kontrol; HTML tidak dibuang karena disimpan dan ditampilkan sebagai teks. */
 export function periksaMentor(b) { hanyaKunci(b, ["bidang", "uraian"]); return { bidang: pilih(b.bidang, hak.BIDANG_METI), uraian: wajib(b.uraian, 20, 600) }; }
-export function periksaUtas(b) { hanyaKunci(b, ["bidang", "judul", "isi"]); return { bidang: pilih(b.bidang, hak.BIDANG_METI), judul: wajib(b.judul, 5, 160, false), isi: wajib(b.isi, 10, 4000) }; }
+export function periksaUtas(b) { hanyaKunci(b, ["bidang", "judul", "isi"]); return { bidang: pilih(b.bidang, UNIT_KODE), judul: wajib(b.judul, 5, 160, false), isi: wajib(b.isi, 10, 4000) }; }
 
 export const rute = {
   /* ---------- mentor ---------- */
@@ -57,7 +58,7 @@ export const rute = {
   "GET /api/forum": async (req, env, ctx, p) => {
     const akun = perlu(p);
     const q = new URL(req.url).searchParams;
-    if (!hak.BIDANG_METI.includes(q.get("bidang"))) return gagal("masukan_salah", 422);
+    if (!UNIT_KODE.includes(q.get("bidang"))) return gagal("masukan_salah", 422);
     const r = await hak.forumDaftar(env, akun, q.get("bidang"), q.get("hal") ?? 1);
     return r ? json(r, 200, PRIVAT) : NONAKTIF();
   },

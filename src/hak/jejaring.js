@@ -1,4 +1,5 @@
 // src/hak/jejaring.js: fungsi domain jejaring di balik pintu D1 hak.js. Dipecah dari hak.js (butir 41) tanpa mengubah perilaku; modul lain hanya mengimpor ../hak.js.
+import { UNIT_KODE } from "../../public/inti/unit.js";
 import { ADM_HAK, RE_ID, gDaftar, gerbangAdm, salah, tanpaTabel, terjemah } from "./inti.js";
 import { jejakOrg } from "./klaim.js";
 
@@ -74,7 +75,7 @@ export async function mentorPermintaan(env, akun) {
 
 // ---- forum per bidang (F65-210, C-04). Teks polos; yang disembunyikan tidak keluar ke non-admin sama sekali.
 const gForum = (akun, aksi = "tambah") => gDaftar(akun, "forum", aksi);
-const bidangSah = (b) => { if (!BIDANG_METI.includes(b)) throw salah("bidang tidak sah"); return b; };
+const bidangSah = (b) => { if (!UNIT_KODE.includes(b)) throw salah("bidang tidak sah"); return b; };
 export async function forumDaftar(env, akun, bidang, hal = 1) {
   gForum(akun, "baca"); bidangSah(bidang);
   const h = Math.min(Math.max(Number(hal) || 1, 1), 10000), adm = ADM_HAK.includes(akun.peran) ? 1 : 0;
@@ -109,7 +110,11 @@ export async function forumUtasBaru(env, akun, bidang, judul, isi) {
         jejakOrg(env, akun, "forum_utas", "utas forum " + bidang),
       ]);
       return { id: r.meta.last_row_id };
-    } catch (e) { throw terjemah(e); }
+    } catch (e) {
+      // 0083 belum jalan: forum unit baru belum aktif, bukan galat masukan
+      if (/CHECK constraint failed: bidang/.test(String(e?.message) + String(e?.cause?.message))) return null;
+      throw terjemah(e);
+    }
   });
 }
 // Hasil { id } | { tutup: true } (utas tidak ada atau disembunyikan).

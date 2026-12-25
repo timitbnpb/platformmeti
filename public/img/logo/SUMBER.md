@@ -22,31 +22,72 @@ Logo hanya untuk mengenali organisasi. Diambil 7 Nov 2026 dari ikon resmi di sit
 | ebtke.png | https://ebtke.esdm.go.id/media/landing/logo-esdm.png (Ditjen EBTKE) |
 | pln-icon-plus.png | https://plniconplus.co.id/seo/apple-icon-180x180.png |
 | medco-energi.png | https://www.medcoenergi.com/apple-touch-icon.png |
+| org/in_abdca05a83_lambang.png | lambang saja, dipotong dari org/in_abdca05a83.png (https://www.tssgroup.com.cn/style/images/logo1.svg); tulisan putih tidak terbaca di ubin putih |
+| org/en_f99309c07b_lambang.png | lambang saja, dipotong dari org/en_f99309c07b.png (https://tbpnickel.com/logo/logo-white.png); tulisan putih tidak terbaca di ubin putih |
 
 ## Logo organisasi (otomatis)
 
 Diambil oleh scripts/panen/panen_logo.mjs (UA METI, robots.txt dihormati, jeda >= 2 dtk per host). Berkas public/img/logo/org/<org_id>.png; catatan mentah data-panen/logo/logo.jsonl. Logo hanya untuk mengenali organisasi; hak cipta tetap pada pemiliknya. Metode wikidata-p154: logo di Wikimedia Commons.
 
+- en_0430061f85 | PT Cikarang Listrindo Tbk | logo-header | https://listrindo.com/assets/img/logo-header.png
+- en_07829d2270 | PT Symphos Electric | favicon | https://www.symphoselectric.com/assets/front/images/favicon.png
+- en_13dc383b5e | APP Group | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Asia_Pulp_%26_Paper_(APP)_logo.svg (Wikidata Q4346640)
+- en_1410e8ef6b | PT Panasia Indo Resources Tbk | favicon | https://panasiagroup.co.id/logo.jpg
+- en_15d96a5828 | Biogest | logo-header | https://www.biogest.at/fileadmin/00_Home/biop-claim-logo-full-color-rgb.svg
+- en_277f1a390c | JFE Engineering | apple-touch-icon | https://www.jfe-eng.co.jp/app-files/img/symbol/apple-touch-icon.webp
+- en_27a061875e | BTA International | apple-touch-icon | https://bta-international.de/apple-touch-icon.png?v=20261001
 - en_27ab45ac94 | PT Toyota-Astra Motor | logo-header | https://www.toyota.astra.co.id/assets/svg/LogoDark.svg
+- en_28323x5315 | PT Sumi Indo Kabel Tbk | apple-touch-icon | https://www.sikabel.com/new/home/assets/favicons/apple-touch-icon.png
+- en_2a7fdc9ac6 | PT Gotion Green Energy Solutions Indonesia | apple-touch-icon | https://www.gotion.com/wp-content/themes/gotion/assets/img/favicon/android-icon-192x192.png
+- en_2ef158bc9c | Indorama Ventures | favicon | https://www.indoramaventures.com/storage/favicon.png
+- en_338e1a0bef | PT Sutrakabel Intimandiri | logo-header | https://sutrakabel.com/wp-content/uploads/2016/04/logo-sutrado.png
+- en_370c261bde | Nanshan Aluminium International Holdings | logo-header | https://www.nanshanintl.com/static/index/images/logo-nanhsan.png
 - en_43c1d59ffc | VinFast Indonesia | logo-header | https://vinfastauto.id/themes/custom/vinfast/images/logo.png
+- en_4a4ef5d63f | PT Fajar Surya Wisesa Tbk | logo-header | https://www.fajarpaper.com/wp-content/uploads/2024/11/Fajar-with-SCGP-endorsement-Logo.png
 - en_4e09b94b48 | Gaikindo | apple-touch-icon | https://www.gaikindo.or.id/wp-content/uploads/2015/08/cropped-log-stick1-360x360.png
 - en_5455f1bbf9 | Pupuk Indonesia | logo-header | https://www.pupuk-indonesia.com/assets/img/logo-asean.png
+- en_5523a34681 | PT Amman Mineral Nusa Tenggara | apple-touch-icon | https://www.amman.co.id/assets/favicon/cropped-logo-amman-2-192x192-6b25a23e223c0c62a4c6e6b7f98671e63c1b78cb914ab63523426d83e762259d.png
+- en_5726ee6d5c | Walsin Lihwa | apple-touch-icon | https://www.walsin.com/wp-content/uploads/2026/11/cropped-%E7%B6%B2%E7%AB%99%E9%A0%81%E7%B1%A4%E5%B0%8Ficon-192x192.png
+- en_596e2c231d | Panbil Group | apple-touch-icon | https://panbil.com/wp-content/uploads/2024/02/cropped-logo-topbar-192x192.png
+- en_60f1792494 | Aditya Birla Group | logo-header | https://www.adityabirla.com/_next/image/?url=%2F_next%2Fstatic%2Fmedia%2Flogo.5fda4139.jpg&w=256&q=75
 - en_69420x4809 | Asian Agri | apple-touch-icon | https://www.asianagri.com/wp-content/uploads/2021/02/cropped-cropped-asianagri_logo-2-192x192.png
+- en_7dfa22f9b0 | Lenzing AG | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Logo-lenzing.svg (Wikidata Q873450)
+- en_7f029af89a | Nickel Industries Limited | apple-touch-icon | https://nickelindustries.com/carbon/assets/0007e8/000005/NI_Favicon-2x.png
+- en_835bbfc83d | PT Toba Pulp Lestari Tbk | apple-touch-icon | https://www.tobapulp.com/wp-content/uploads/2023/08/favicon-3.webp
+- en_8b675ac024 | PT Prysmian Cables Indonesia | logo-header | https://www.prysmian.com/themes/custom/prysmian/static/images/rebranding/logo_prysmian_2023_white@2x.png
+- en_8baf2db693 | PT Kabelindo Murni Tbk | apple-touch-icon | https://www.kabelindo.co.id/assets/img/apple-touch-icon.png
+- en_9589eebc35 | PT Siemens Indonesia | favicon | https://www.siemens.com/_static/favicon.svg
+- en_95e2a23997 | Doosan Lentjes | apple-touch-icon | https://www.doosanlentjes.com/images/favicon.png
 - en_9babc68051 | PT Astra International Tbk | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Logo_of_PT_Astra_International_Tbk_terbaru_2025.png (Wikidata Q4688912)
-- in_01f50e6d62 | REC Group | logo-header | https://www.recgroup.com/themes/custom/rec_tara/logo.svg
+- en_aac574f476 | PT Indonesia Weda Bay Industrial Park | apple-touch-icon | https://iwip.co.id/wp-content/uploads/2021/04/cropped-favico-192x192.png
+- en_b1eb7bdf0a | Kanadevia Inova | logo-header | https://kanadevia-inova.com/.netlify/images?filters=%7B%7D&w=130&h=44&url=%2Fkvi_logo.svg
+- en_b24e776dbd | Keppel Seghers | apple-touch-icon | https://www.keppelseghers.com/en/apple-touch-icon.png
+- en_bb5663ca67 | PT Semen Indonesia (Persero) Tbk | wikidata-p154 | https://commons.wikimedia.org/wiki/File:SIG_Logo.svg (Wikidata Q7449209)
+- en_bc7a3bb97c | PT Magnakabel Nusantara | logo-header | https://magnakabel.com/images/logo.png
+- en_c1bc33af16 | PT KMI Wire and Cable Tbk | logo-header | https://www.kmicable.com/assets/images/logo_kmi.jpg
+- en_c675f10bf2 | PT Cemindo Gemilang Tbk | apple-touch-icon | https://www.cemindo.com/apple-icon.png
+- en_cfd1e6172d | PT Voksel Electric Tbk | logo-header | https://www.voksel.co.id/storage/01KXJ7ZZC9W3R56NYKJNKRJPQE.png
+- en_e24cba2d21 | PT Indah Kiat Pulp & Paper Tbk | logo-header | https://indahkiat.co.id/o/ikpp-theme/images/logo_indah_kiat.svg
+- en_e375586366 | PT Bukit Asam Tbk | favicon | https://www.ptba.co.id/ptba-head-logo.png
+- en_e6bf020c42 | PT Jembo Cable Company Tbk | logo-header | https://jembo.co.id/assets/images/fav/logo_mobile.png
+- en_f852bce1ed | Sumitomo SHI FW | logo-header | https://www.shi-fw.com/media/gr0jxose/sfw-logo_colour.svg
+- en_f99309c07b | PT Harita Nickel Tbk | logo-header | https://tbpnickel.com/logo/logo-white.png
+- en_fd977b4b45 | PT Petrindo Jaya Kreasi Tbk | apple-touch-icon | https://petrindo.co.id/wp-content/uploads/2026/01/cropped-favicon-petrindo-192x192.png
+- in_01f50e6d62 | in_01f50e6d62 | logo-header | https://www.recgroup.com/themes/custom/rec_tara/logo.svg
 - in_0585deca28 | Ministry of Foreign Affairs of the Netherlands | apple-touch-icon | https://www.rijksoverheid.nl/themes/logoblauw/apple-touch-icon.png
 - in_114f742f83 | Preformed Line Products | logo-header | https://plp.com/templates/preformed-home/img/preformed-line-products-logo-new-brand.png
 - in_12222945f1 | Agence Francaise de Developpement | logo-header | https://www.afd.fr/sites/default/files/2025-03/logo_AFD.png
 - in_163f0208f6 | Mubadala | logo-header | https://masdar.ae/-/media/corporate-revamp/logo/masdar-logo-white.svg?iar=0&hash=0121760320B8BDCD218684677631E055
 - in_1964fb1e88 | Standard Chartered | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Standard_Chartered_(2021).svg (Wikidata Q548278)
-- in_277ebc86bd | Wilmar International | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Wilmar_International_Logo.svg (Wikidata Q1786712)
+- in_277ebc86bd | in_277ebc86bd | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Wilmar_International_Logo.svg (Wikidata Q1786712)
 - in_2acc58947a | International Finance Corporation | logo-header | https://iif.co.id/images/logo.png
 - in_2e43564369 | Tohoku Electric Power | wikidata-p154 | https://commons.wikimedia.org/wiki/File:T%C5%8Dhoku-Denryoku-Logo.svg (Wikidata Q592765)
-- in_34901d69af | Siemens Energy | favicon | https://www.siemens-energy.com/favicon.ico
+- in_34901d69af | in_34901d69af | favicon | https://www.siemens-energy.com/favicon.ico
 - in_3b887e9870 | China Gezhouba Group | favicon | http://www.cggc.cn/favicon.ico
 - in_3f774c96af | Cnooc | wikidata-p154 | https://commons.wikimedia.org/wiki/File:CNOOC_Logo.svg (Wikidata Q795354)
 - in_4227ab3084 | Giz | apple-touch-icon | https://www.giz.de/themes/custom/dreist/build/assets/images/favicon/apple-touch-icon-180x180.png
 - in_43cfaca072 | Lapp Group (JJ Lapp) | logo-header | https://www.lappgroup.com/_assets/6130e8f553858737b1120435df12e747/Images/logo_lapp.svg
+- in_4894dd74a1 | Gallant Venture | logo-header | https://www.gallantventure.com/wbn/slot/u307/gallantventure.com.sg/www/images/logo.gif
 - in_4a05a779f3 | Deg | logo-header | https://iif.co.id/images/logo.png
 - in_4c35ebc90f | Equinor | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Equinor.svg (Wikidata Q1776022)
 - in_526566f0dc | United Nations Development Programme | logo-header | https://www.undp.org/sites/g/files/zskgke326/files/2025-04/undp-logo-blue.4f32e17f.svg
@@ -54,16 +95,17 @@ Diambil oleh scripts/panen/panen_logo.mjs (UA METI, robots.txt dihormati, jeda >
 - in_5f27d254a7 | Taqa | logo-header | https://masdar.ae/-/media/corporate-revamp/logo/masdar-logo-white.svg?iar=0&hash=0121760320B8BDCD218684677631E055
 - in_6abe276544 | Proparco | logo-header | https://www.proparco.fr/sites/proparco/files/2025-04/proparco_logo_rvb.png
 - in_6f68666e54 | US Department of Energy | logo-header | https://www.energy.gov/themes/custom/energy_gov/img/logo-image.png
-- in_7d89514771 | Dongfang Electric | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Dongfang_Electric_logo.svg (Wikidata Q5295864)
+- in_7d89514771 | in_7d89514771 | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Dongfang_Electric_logo.svg (Wikidata Q5295864)
 - in_8ad0a593f5 | Greenvolt | apple-touch-icon | https://greenvolt.com/wp-content/uploads/2022/10/cropped-G_Corporate_rede-03-scaled-1-192x192.jpg
 - in_9a375db244 | Asian Development Bank | wikidata-p154 | https://commons.wikimedia.org/wiki/File:ADB_logo_%26_wordmark.svg (Wikidata Q188822)
-- in_a1cf50e2c0 | Astronergy (Chint) | apple-touch-icon | https://image.chint.id/s3/webp/co93635/companylogo/chintindonesia6e85b17d-a6e4-43fd-892b-1254406c0369.png
+- in_a1cf50e2c0 | in_a1cf50e2c0 | apple-touch-icon | https://image.chint.id/s3/webp/co93635/companylogo/chintindonesia6e85b17d-a6e4-43fd-892b-1254406c0369.png
 - in_a402f0b258 | myclimate Foundation | apple-touch-icon | https://www.myclimate.org/assets/Icons/android-chrome-512x512.png
-- in_b060da46bb | GE Vernova | logo-header | https://www.gevernova.com/themes/custom/ge_vernova_unified/logo.svg
+- in_abdca05a83 | Tsingshan | logo-header | https://www.tssgroup.com.cn/style/images/logo1.svg
+- in_b060da46bb | in_b060da46bb | logo-header | https://www.gevernova.com/themes/custom/ge_vernova_unified/logo.svg
 - in_b1b68a3e6f | US Agency for International Development (USAID) | wikidata-p154 | https://commons.wikimedia.org/wiki/File:USAID-Identity.svg (Wikidata Q217072)
 - in_cd6da9ed54 | Veolia | logo-header | https://www.veolia.com/sites/g/files/dvc4206/files/styles/logo_mobile_base/public/logo-veolia.png.webp?itok=G6OrciMo
 - in_dfb3ec26f0 | Hyundai Motor Group | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Hyundai_Motor_Group_CI.svg (Wikidata Q59243)
-- in_e7e1f656b9 | Harbin Electric | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Harbin_Electronic_Corporation_logo.svg (Wikidata Q5654441)
+- in_e7e1f656b9 | in_e7e1f656b9 | wikidata-p154 | https://commons.wikimedia.org/wiki/File:Harbin_Electronic_Corporation_logo.svg (Wikidata Q5654441)
 - in_f57be26fd0 | Bharat Heavy Electricals (BHEL) | wikidata-p154 | https://commons.wikimedia.org/wiki/File:BHEL_logo.svg (Wikidata Q854820)
 - l_pjci_asosiasi | Indonesia Smart Grid Association (PJCI) | apple-touch-icon | https://pjci.or.id/wp-content/uploads/2025/07/cropped-logo_pjci-1-192x192.png
 - p_00e64c4829 | PT Swadaya Prima Utama | apple-touch-icon | https://swadaya.co.id/wp-content/uploads/2022/04/cropped-STP_logo-192x192.png

@@ -1,6 +1,6 @@
 // src/hak/event_usul.js: event buatan anggota dan perusahaan (0074) serta undangannya. Pembuat memegang miliknya; akun lain hanya yang tayang dan boleh dilihatnya; admin memutus.
 // Bukan milik dan bukan untuk akun itu = seolah tidak ada. Tabel belum ada = galat 503 fitur_belum_aktif, kecuali pembaca lunak eventUsulLihat (null).
-import { gerbangAdm, gerbangMasuk, tanpaTabel, terjemah } from "./inti.js";
+import { gerbangLingkup, gerbangMasuk, tanpaTabel, terjemah } from "./inti.js";
 import { dirAnggotaDaftar } from "./direktori_anggota.js";
 import { orgBerhak } from "./org.js";
 
@@ -118,9 +118,10 @@ export async function eventUsulBatal(env, akun, id) {
   });
 }
 /** Poster: pembuat dan admin kapan saja, akun lain hanya bila event tayang untuknya. false = tidak ada. */
-export async function eventUsulPoster(env, akun, id) {
+export async function eventUsulPoster(env, akun, id, prov = null) {
   gerbangMasuk(akun);
-  return tanpaTabel(async () => (await env.DB.prepare(`SELECT u.poster, u.poster_tipe FROM event_usul u WHERE u.id = ?3 AND u.poster IS NOT NULL AND (u.akun_id = ?1 OR ?2 = 1 OR (${TERLIHAT}))`).bind(akun.id, adm(akun), Number(id)).first()) ?? false);
+  if (prov !== null) gerbangLingkup(akun, prov);
+  return tanpaTabel(async () => (await env.DB.prepare(`SELECT u.poster, u.poster_tipe FROM event_usul u WHERE u.id = ?3 AND u.poster IS NOT NULL AND (u.akun_id = ?1 OR ?2 = 1 OR (u.prov = ?4 AND u.status <> 'draf') OR (${TERLIHAT}))`).bind(akun.id, adm(akun), Number(id), prov).first()) ?? false);
 }
 
 /* ---------- undangan ---------- */
@@ -193,21 +194,21 @@ export async function eventUsulPeserta(env, akun, id) {
 }
 
 /* ---------- admin ---------- */
-export async function eventUsulAdmin(env, akun, status, hal = 1) {
-  gerbangAdm(akun);
+export async function eventUsulAdmin(env, akun, status, hal = 1, prov = null) {
+  gerbangLingkup(akun, prov);
   return tanpaTabel(async () => {
     const [b, c] = await env.DB.batch([
-      env.DB.prepare(`SELECT u.*, a.nama, u.akun_id = ? AS milik, u.akhir < ${HARI_INI} AS lewat, ${HITUNG_DAFTAR} FROM event_usul u JOIN akun a ON a.id = u.akun_id WHERE u.status = ? ORDER BY ${status === "menunggu" ? "u.dikirim_pada, " : ""}u.id DESC LIMIT ${PER} OFFSET ?`).bind(akun.id, status, (hal1(hal) - 1) * PER),
-      env.DB.prepare("SELECT status, COUNT(*) AS n FROM event_usul WHERE status <> 'draf' GROUP BY status"),
+      env.DB.prepare(`SELECT u.*, a.nama, u.akun_id = ?1 AS milik, u.akhir < ${HARI_INI} AS lewat, ${HITUNG_DAFTAR} FROM event_usul u JOIN akun a ON a.id = u.akun_id WHERE u.status = ?2 AND (?4 IS NULL OR u.prov = ?4) ORDER BY ${status === "menunggu" ? "u.dikirim_pada, " : ""}u.id DESC LIMIT ${PER} OFFSET ?3`).bind(akun.id, status, (hal1(hal) - 1) * PER, prov),
+      env.DB.prepare("SELECT status, COUNT(*) AS n FROM event_usul WHERE status <> 'draf' AND (?1 IS NULL OR prov = ?1) GROUP BY status").bind(prov),
     ]);
     return { baris: b.results.map(tampil), per: PER, hitung: Object.fromEntries(c.results.map((x) => [x.status, x.n])) };
   });
 }
 // putusan: setuju dan tolak dari menunggu, cabut dari tayang. versi = yang dibaca admin; isi yang berubah sesudahnya = konflik. Setuju membuka pendaftaran (event_atur) dalam batch yang sama.
-export async function eventUsulPutus(env, akun, id, { putusan, alasan, versi }) {
-  gerbangAdm(akun);
+export async function eventUsulPutus(env, akun, id, { putusan, alasan, versi }, prov = null) {
+  gerbangLingkup(akun, prov);
   return tanpaTabel(async () => {
-    const u = await env.DB.prepare(`SELECT akun_id, slug, organisasi_id, status, versi, akhir < ${HARI_INI} AS lewat FROM event_usul WHERE id = ? AND status <> 'draf'`).bind(Number(id)).first();
+    const u = await env.DB.prepare(`SELECT akun_id, slug, organisasi_id, status, versi, akhir < ${HARI_INI} AS lewat FROM event_usul WHERE id = ?1 AND status <> 'draf' AND (?2 IS NULL OR prov = ?2)`).bind(Number(id), prov).first();
     if (!u) return { tidakAda: true };
     if (u.akun_id === akun.id) return { sendiri: true };
     if (u.versi !== versi || (putusan === "setuju" && u.lewat)) return { konflik: true };

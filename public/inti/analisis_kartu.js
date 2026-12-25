@@ -58,7 +58,9 @@ const opsi = (p) => (p.opsi === "provinsi"
   ? [["", t("ra.semua_prov")], ...Object.entries(PROV).toSorted((a, z) => a[1].localeCompare(z[1]))]
   : p.opsi.map(([v, l]) => [v, l ? L(l) : L(TEK[v] ?? v)]));
 const satuanHtml = (s) => (s === "%" ? "%" : ` <small>${esc(s)}</small>`);
-const sumberNama = (f) => f.replace(/^.*\//, "").replace(".json", "").replaceAll(/[_-]/g, " ");
+/* nama sumber satu berkas data: dari berkasnya sendiri (meta.sumber atau sumber berjudul); nama berkas internal tidak pernah tampil */
+const namaData = (d, i) => { const s = d?.meta?.sumber ?? d?.sumber, n = typeof s === "string" ? s : s?.judul; return typeof n === "string" && n ? n : t("ra.berkas_data", { n: angka(i + 1) }); };
+const namaSumber = async (daftar) => Promise.all(daftar.map(async (f, i) => namaData(simpanan.has(`/data/${f}`) ? await muat(`/data/${f}`).catch(() => null) : null, i)));
 const tautanHtml = (j) => { const h = SEMUA.find((x) => x.jalur === j); return h ? `<a class="an-taut" href="${esc(j)}">${ikon(h.ikon, 14)}${esc(t("ps.h." + kodeHal(j)))}</a>` : ""; };
 
 function ringkasHtml(a, h) {
@@ -68,13 +70,14 @@ function ringkasHtml(a, h) {
 
 /* sumber luar (entri katalog `rujukan`): tampil di kaki, ikut unduhan (menu membaca teks .jm-sumber-isi) dan salin laporan */
 const rujukanKet = (r) => `${r.lisensi ? `${r.lisensi}, ` : ""}${t("ra.diakses", { tgl: tanggal(r.tanggal) })}, ${r.url}`;
-const rujukanHtml = (a) => (a.rujukan?.length ? ` ${esc(t("ra.rujukan"))}: ${a.rujukan.map((r) => `<a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.nama)}</a> (${esc(rujukanKet(r))})`).join("; ")}.` : "");
+/* penanda data-rj* (lihat inti/jendela.js): jendela bersama (inti/jendela.js) menyusunnya jadi satu butir per sumber dan membuang URL mentah; teksnya di sini tetap utuh */
+const rujukanHtml = (a) => (a.rujukan?.length ? `<span data-rj-daftar> <span data-rj-label>${esc(t("ra.rujukan"))}:</span> ${a.rujukan.map((r) => `<span data-rj><a href="${esc(r.url)}" target="_blank" rel="noopener noreferrer">${esc(r.nama)}</a> <span data-rj-ket>(${esc(r.lisensi ? `${r.lisensi}, ` : "")}${esc(t("ra.diakses", { tgl: tanggal(r.tanggal) }))}<span data-rj-lewat>, ${esc(r.url)}</span>)</span></span>`).join("; ")}.</span>` : "");
 
-function kakiHtml(a, h, ringkas, param, per) {
+function kakiHtml(a, h, ringkas, param, per, nama) {
   const sumber = [...a.sumber, ...(h.sumber_tambahan || [])];
   const laporanHtml = () => (a.laporan ? `<a class="an-taut" href="/pustaka?id=${encodeURIComponent(a.laporan)}">${ikon("buku", 14)}${esc(t("ra.laporan_asal", { hlm: angka(a.hlm) }))}</a>` : "");
-  return `<div class="an-kaki">${laporanHtml()}${sumberHtml(`${esc(t("jm.sumber"))}: ${sumber.map((f) => `<a href="/data/${esc(f)}" download>${esc(sumberNama(f))}</a>`).join(", ")}. ${per ? esc(t("ra.per", { tgl: tanggal(per) })) : ""}${rujukanHtml(a)}`)}
-    <details class="an-cara"><summary>${ikon("metode", 16)}${esc(t("ra.cara"))}</summary><p>${esc(L(a.metode))}</p></details>
+  return `<div class="an-kaki">${laporanHtml()}${sumberHtml(`${esc(t("jm.sumber"))}: <span data-rj-daftar="${esc(t("ra.data_kartu"))}">${sumber.map((f) => `<span data-rj><a href="/data/${esc(f)}" download>${esc(nama[sumber.indexOf(f)])}</a></span>`).join(", ")}</span>. ${per ? esc(t("ra.per", { tgl: tanggal(per) })) : ""}${rujukanHtml(a)}`)}
+    <details class="an-cara" data-jendela><summary>${ikon("metode", 16)}<span>${esc(t("bukti.cara"))}</span></summary><p>${esc(L(a.metode))}</p></details>
     ${ringkas ? `<a class="jm-tbl jm-tbl-kecil an-buka" href="${esc(tautanAnalisis(a, param))}">${esc(t("ra.buka"))}</a>` : `<nav class="an-terkait-hal" aria-label="${esc(t("ra.halaman"))}">${a.tautan.map((j) => tautanHtml(j)).join("")}</nav>`}</div>`;
 }
 
@@ -85,10 +88,10 @@ function aksiHtml(a) {
   return tombolHtml("papan", "bintang", "ra.sematkan", () => ` aria-pressed="${ada ? "true" : "false"}"`) + tombolHtml("laporan", "salin", "ra.laporan") + menuAksiHtml({ csv: true });
 }
 
-async function salinLaporan(a, h, url) {
+async function salinLaporan(a, h, url, nama) {
   const [kepala, ...baris] = tabelData(a.bentuk, h, L(a.satuanNilai || a.satuan));
   const inti = `${angka(h.ringkas.nilai, { desimal: h.ringkas.d ?? a.desimal })} ${L(a.satuan)}: ${L(a.inti)}`;
-  const sumber = [`${t("jm.sumber")}: ${a.sumber.map(sumberNama).join(", ")}. ${url}`, ...(a.rujukan || []).map((r) => `${t("ra.rujukan")}: ${r.nama}, ${rujukanKet(r)}`)];
+  const sumber = [`${t("jm.sumber")}: ${nama.slice(0, a.sumber.length).join(", ")}. ${url}`, ...(a.rujukan || []).map((r) => `${t("ra.rujukan")}: ${r.nama}, ${rujukanKet(r)}`)];
   const teks = [L(a.judul), inti, "", ...[kepala, ...baris].map((r) => r.join("\t")), "", ...sumber].join("\n");
   const thHtml = () => kepala.map((c) => `<th>${esc(c)}</th>`).join("");
   const tdHtml = (r) => r.map((c) => `<td>${esc(c)}</td>`).join("");
@@ -117,13 +120,14 @@ export function kartuAnalisis(id, el, param = {}) {
       const h = await hitungAnalisis(a, nilai);
       const kosong = !h.baris.length;
       const per = (await muat(`/data/${a.sumber[0]}`)).dibangun_pada?.slice?.(0, 10);
+      const nama = await namaSumber([...a.sumber, ...(h.sumber_tambahan || [])]);
       if (n !== urut) return;
       const pilHtml = () => (a.pilihan || []).map((p) => pilihHtml({ id: `an-${id}-${p.k}`, ikon: p.k === "provinsi" ? "peta" : "jenis", label: L(p.judul), opsi: opsi(p), nilai: nilai[p.k] ?? "" })).join("");
       el.innerHTML = exHtml({ id: `an-${id}`, kelas: `an-kartu${ringkas ? " an-ringkas" : ""}`, ikon: ikonGrup(a.grup), topik: t("ps.g." + a.grup),
         judulHtml: ringkas ? `<a href="${esc(tautanAnalisis(a, nilai))}">${esc(L(a.judul))}</a>` : esc(L(a.judul)),
         subHtml: `${esc(L(a.tanya))} ${buktiHtml(a.bukti, { tag: "span" })}`, aksiHtml: aksiHtml(a),
         isiHtml: `${kosong ? "" : ringkasHtml(a, h)}${a.pilihan ? `<div class="an-pilihan">${pilHtml()}</div>` : ""}<div class="an-grafik">${kosong ? `<div class="jm-kosong" role="status"><p>${esc(t("ra.belum"))}</p></div>` : ""}</div>${kosong ? "" : `<details class="an-cara an-jelas"><summary>${ikon("info", 16)}${esc(t("jls.tombol"))}</summary><p></p></details>`}`,
-        kakiHtml: kakiHtml(a, h, ringkas, nilai, per) });
+        kakiHtml: kakiHtml(a, h, ringkas, nilai, per, nama) });
       const ex = el.firstElementChild, wadah = ex.querySelector(".an-grafik");
       ex.dataset.tautan = tautanAnalisis(a, nilai); // menu bersama menyalin dan mengutip alamat analisis penuh, bukan halaman tempat kartu ditanam
       const lukis = async () => {
@@ -152,7 +156,7 @@ export function kartuAnalisis(id, el, param = {}) {
         const aksi = b.dataset.an, url = location.origin + tautanAnalisis(a, nilai);
         if (aksi === "papan") { const ada = sematkan(a.id); b.setAttribute("aria-pressed", String(ada)); kabar(t(ada ? "ra.disematkan" : "ra.dilepas")); return; }
         try {
-          await salinLaporan(a, h, url);
+          await salinLaporan(a, h, url, nama);
           kabar(t("ra.laporan_disalin"));
         } catch { kabar(t("ra.gagal")); }
       });

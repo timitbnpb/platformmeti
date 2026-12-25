@@ -97,7 +97,7 @@ function tabel() {
   $("dedTabelIsi").innerHTML = `<div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap rd2-tabel rd2-tabel-d" data-urut="tidak"><thead><tr>${th}</tr></thead><tbody>${tr}</tbody></table></div>${paginasiHtml({ hal: S.hal, total: semua.length, per: PER, satuan: "rd2.d.pag" })}`;
 }
 function metode() {
-  $("dedMetode").innerHTML = exHtml({ id: "exDedMetode", ikon: "metode", topik: t("an.cara"), judulHtml: `${esc(t("rd2.d.metode.j"))} ${hipPil()}`, tingkat: "h2",
+  $("dedMetode").innerHTML = exHtml({ jendela: true, id: "exDedMetode", ikon: "metode", topik: t("an.cara"), judulHtml: `${esc(t("rd2.d.metode.j"))} ${hipPil()}`, tingkat: "h2",
     isiHtml: `<div class="rd2-metode"><section><h3>${ikon("kalkulator", 16)}<span>${esc(t("rd2.d.metode.rumus"))}</span></h3><ol class="rd2-langkah">${[1, 2, 3, 4, 5, 6].map((i) => `<li>${esc(t("rd2.d.r" + i))}</li>`).join("")}</ol></section>
       <section><h3>${ikon("analisis", 16)}<span>${esc(t("rd2.d.metode.prio"))}</span></h3><p class="rd2-p">${esc(t("rd2.d.prio.cara"))}</p><ul class="rd2-bobot">${Object.entries(D.bobot_prioritas).map(([id, w]) => `<li><b>${esc(t("rd2.d.b." + id))}</b><span>${esc(N(w * 100))}%</span></li>`).join("")}</ul></section>
       <section><h3>${ikon("peringatan", 16)}<span>${esc(t("rd2.metode.celah"))}</span></h3><ul class="rd2-celah">${D.celah.map((c, i) => `<li>${ikon("info", 14)}<span>${esc(t("rd2.d.celah." + (i + 1)))}</span></li>`).join("")}</ul></section></div>` });

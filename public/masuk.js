@@ -1,6 +1,7 @@
 /* /masuk, /aktivasi, /ganti-sandi (JM-B06). Satu skrip, cabang menurut <body data-halaman>. */
 import { t, gantiBahasa, bahasa, mulaiBahasa } from "/i18n.js";
-import { SOSMED, sosmedHtml } from "/inti/sosmed.js";
+import { SOSMED, sosmedHtml, svgSosmed } from "/inti/sosmed.js";
+import { tautanAdmin } from "/inti/hubungi_admin.js";
 import { api, galatTeks, amanKe, pesanHtml, nanti, esc } from "/inti/umum.js";
 import { IKON_TEK } from "/inti/ikon_tek.js";
 import "/inti/mata_sandi.js";
@@ -45,11 +46,20 @@ const PITA = [
 ];
 const pitaHtml = () => PITA.map(([f, ik, lab, lok, pencipta, lis], i) => {
   const lisensi = lis.startsWith("beranda") ? t(lis) : lis;
-  return `<div class="jm-pg-pita"><img src="/img/beranda/${f}.webp" alt="" width="800" height="600" loading="eager" decoding="async"><span class="jm-pg-pil">${IKON_TEK[ik]}<span>${esc(t(lab))}</span><small>${esc(t(lok))}</small></span><button type="button" class="jm-pg-info" aria-expanded="false" aria-controls="kr-${i}" aria-label="${esc(t("tn.kredit.judul"))}">i</button><p class="jm-pg-kredit" id="kr-${i}" hidden>${esc(t("tn.kredit.baris", { judul: t(lok), pencipta, lisensi }))}</p></div>`;
+  return `<div class="jm-pg-pita"><img src="/img/beranda/${esc(f)}.webp" alt="" width="800" height="600" loading="eager" decoding="async"><span class="jm-pg-pil">${IKON_TEK[ik]}<span>${esc(t(lab))}</span><small>${esc(t(lok))}</small></span><button type="button" class="jm-pg-info" aria-expanded="false" aria-controls="kr-${Number(i)}" aria-label="${esc(t("tn.kredit.judul"))}">i</button><p class="jm-pg-kredit" id="kr-${Number(i)}" hidden>${esc(t("tn.kredit.baris", { judul: t(lok), pencipta, lisensi }))}</p></div>`;
 }).join("");
 $("panggung").innerHTML = `<div class="jm-pg-pitas">${pitaHtml()}</div>
 `;
-$("kaki-akun").innerHTML = `<nav><a href="${MI}/about" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_tentang">${t("masuk.k_tentang")}</a><a href="${MI}/policy" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_privasi">${t("masuk.k_privasi")}</a><a href="${MI}" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_kontak">${t("masuk.k_kontak")}</a></nav><div class="jm-ig-sosial">${sosmedHtml(SOSMED, 18)}</div><small>&copy; 2026 METI</small>`;
+const spriteHtml = (nama, u = 18) => `<svg viewBox="0 0 24 24" width="${Number(u)}" height="${Number(u)}" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-${esc(nama)}"/></svg>`;
+/* kontak resmi METI (metiires.or.id, sama dengan KONTAK di inti/kepala.js); telepon tidak ada di sumber resmi */
+const KONTAK = [
+  ["jm.kaki.kantor", "PSW Tower, Lt.\u00a02, Jl. Pangeran Antasari No.\u00a075, Jakarta Selatan\u00a012150", spriteHtml("lokasi"), "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("PSW Tower, Jl. Pangeran Antasari No. 75, Jakarta Selatan")],
+  ["jm.kaki.surel", "meti.ires@gmail.com", spriteHtml("surel"), "mailto:meti.ires@gmail.com"],
+  ["jm.kaki.situs", "www.metiires.or.id", svgSosmed("web", 18), "https://www.metiires.or.id"],
+];
+const kontakHtml = () => `<ul class="jm-kt">${KONTAK.map(([k, v, ik, u]) => `<li><a href="${esc(u)}"${u.startsWith("http") ? ' target="_blank" rel="noopener noreferrer"' : ""}><span class="jm-kt-ubin">${ik}</span><span><small data-i18n="${esc(k)}">${esc(t(k))}</small><b>${esc(v)}</b></span></a></li>`).join("")}<li class="jm-kt-sos"><small data-i18n="sos.profil.j">${esc(t("sos.profil.j"))}</small><div class="jm-ig-sosial">${sosmedHtml(SOSMED, 18)}</div></li></ul>`;
+// satu blok di bawah kartu masuk: kontak dan media sosial, lalu satu baris tautan dan hak cipta
+$("kaki-akun").innerHTML = kontakHtml() + `<nav><a href="${MI}/about" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_tentang">${esc(t("masuk.k_tentang"))}</a><a href="${MI}/policy" target="_blank" rel="noopener noreferrer" data-i18n="masuk.k_privasi">${esc(t("masuk.k_privasi"))}</a><small>&copy; 2026 METI</small></nav>`;
 
 // titik info kredit foto: satu popover terbuka; klik di luar atau Escape menutup
 const tutupKredit = () => { for (const b of $("panggung").querySelectorAll(".jm-pg-info[aria-expanded=true]")) { b.setAttribute("aria-expanded", "false"); b.nextElementSibling.hidden = true; b.closest(".jm-pg-pita").classList.remove("buka"); } };
@@ -61,14 +71,23 @@ $("panggung").addEventListener("click", (e) => {
 document.addEventListener("click", (e) => { if (!e.target.closest("#panggung")) tutupKredit(); });
 document.addEventListener("keydown", (e) => { if (e.key === "Escape") tutupKredit(); });
 
+/* "Hubungi admin": satu tautan (WhatsApp bila ADMIN_WA terisi, surel bila kosong) untuk tiga halaman akun; ikut berganti bahasa */
+const adminHtml = () => { const a = tautanAdmin(t("masuk.admin_judul"), t("masuk.admin_pesan")); return `<a class="jm-tbl jm-tbl-admin" id="admin" href="${esc(a.href)}"${a.ikon === "whatsapp" ? ' target="_blank" rel="noopener noreferrer"' : ""}>${spriteHtml(a.ikon)}<span data-i18n="masuk.admin">${esc(t("masuk.admin"))}</span></a>`; };
+document.querySelector(".jm-ig-isi").insertAdjacentHTML("beforeend", adminHtml());
+document.addEventListener("jm:bahasa", () => { $("admin").href = tautanAdmin(t("masuk.admin_judul"), t("masuk.admin_pesan")).href; });
+
 // pesan: ikon + teks + tombol tutup; galat di /masuk menyarankan "Lupa sandi?"
 const IKX = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18"/></svg>';
+// teks = fungsi, supaya pesan yang sedang tampil ikut berganti saat bahasa diganti
+let pesanKini = null;
 const tampilPesan = (jenis, teks) => {
-  pesan.innerHTML = pesanHtml(jenis, teks);
+  pesanKini = [jenis, teks];
+  pesan.innerHTML = pesanHtml(jenis, teks());
   const kotak = pesan.firstElementChild;
   if (jenis === "galat" && halaman === "masuk" && $("lupa")) kotak.querySelector("span").insertAdjacentHTML("beforeend", ` <button type="button" class="jm-tautan jm-pesan-lupa" data-lupa>${t("masuk.lupa")}</button>`);
   kotak.insertAdjacentHTML("beforeend", `<button type="button" class="jm-pesan-tutup" aria-label="${t("masuk.tutup_pesan")}">${IKX}</button>`);
 };
+document.addEventListener("jm:bahasa", () => { if (pesan.firstElementChild && pesanKini) tampilPesan(...pesanKini); });
 pesan.addEventListener("click", (e) => {
   if (e.target.closest(".jm-pesan-tutup")) pesan.replaceChildren();
   else if (e.target.closest("[data-lupa]")) { pesan.replaceChildren(); if ($("lupa").getAttribute("aria-expanded") !== "true") $("lupa").click(); $("lupa").scrollIntoView({ block: "center" }); }
@@ -101,12 +120,6 @@ for (const i of form.querySelectorAll(".jm-ambang .jm-isian")) {
   new MutationObserver(t2).observe(i, { attributes: true, attributeFilter: ["type"] });
   t2(); setTimeout(t2, 400); setTimeout(t2, 1200);
 }
-// ringkasan keamanan: popover rincian
-const aman = $("aman");
-if (aman) aman.addEventListener("click", () => {
-  const buka = aman.getAttribute("aria-expanded") !== "true";
-  aman.setAttribute("aria-expanded", String(buka)); $("aman-isi").hidden = !buka;
-});
 // "Lupa sandi": panel penjelasan (alur surel belum ada; hubungi Admin)
 const lupa = $("lupa");
 if (lupa) lupa.addEventListener("click", () => {
@@ -128,7 +141,7 @@ async function kirimForm(fn) {
   pesan.replaceChildren();
   sibuk(true);
   try { await fn(); } catch (e) {
-    if (e.name !== "AbortError") tampilPesan("galat", galatTeks(e.kode || "umum") + (halaman === "aktivasi" && e.kode !== "jaringan" ? " " + t("aktivasi.petunjuk") : ""));
+    if (e.name !== "AbortError") tampilPesan("galat", () => galatTeks(e.kode || "umum") + (halaman === "aktivasi" && e.kode !== "jaringan" ? " " + t("aktivasi.petunjuk") : ""));
     sibuk(false);
   }
   // sukses: tombol tetap terkunci (navigasi sedang jalan atau formulir sudah disembunyikan)
@@ -144,7 +157,7 @@ if (halaman === "masuk") {
     if (setuju.checked) pesan.replaceChildren();
   };
   setuju.addEventListener("change", segarkan);
-  document.addEventListener("click", (e) => { if (!setuju.checked && e.target.closest(".jm-tbl-google")) { e.preventDefault(); tampilPesan("galat", t("masuk.setuju_perlu")); } });
+  document.addEventListener("click", (e) => { if (!setuju.checked && e.target.closest(".jm-tbl-google")) { e.preventDefault(); tampilPesan("galat", () => t("masuk.setuju_perlu")); } });
   segarkan();
   if (saya.masuk && params.get("keluar") === "1") { // tombol Keluar gagal di tengah jalan: ulangi sekali, jangan tampilkan "sudah masuk"
     await api("/api/keluar", { metode: "POST" }).catch(() => {});
@@ -156,10 +169,10 @@ if (halaman === "masuk") {
   }
   form.addEventListener("submit", (e) => {
     e.preventDefault();
-    if (!setuju.checked) return tampilPesan("galat", t("masuk.setuju_perlu"));
+    if (!setuju.checked) return tampilPesan("galat", () => t("masuk.setuju_perlu"));
     const surel = $("surel").value.trim();
     const sandi = $("sandi").value;
-    if (!surel || !sandi) return tampilPesan("galat", t("masuk.kosong"));
+    if (!surel || !sandi) return tampilPesan("galat", () => t("masuk.kosong"));
     kirimForm(async () => {
       const d = await api("/api/masuk", { metode: "POST", badan: { surel, sandi } });
       if (d && d.perlu_totp) return langkahDua(d.tiket);
@@ -176,7 +189,9 @@ if (halaman === "masuk") {
   const habis = () => Date.now() - L2.sejak > UMUR_TIKET;
   const isian2 = () => $(L2.pulih ? "pulih" : "kode");
   const sibuk2 = (ya) => { kirim2.disabled = ya; kirim2.setAttribute("aria-busy", String(ya)); kirim2.firstElementChild.textContent = t(ya ? "jm.memuat" : "totp.m.lanjut"); };
-  const galat2 = (teks) => { const el = isian2(); pesan2.innerHTML = pesanHtml("galat", teks); el.setAttribute("aria-invalid", "true"); el.focus(); el.select(); };
+  let pesan2Kini = null;
+  document.addEventListener("jm:bahasa", () => { if (pesan2.firstElementChild && pesan2Kini) pesan2.innerHTML = pesanHtml("galat", pesan2Kini()); });
+  const galat2 = (teks) => { const el = isian2(); pesan2Kini = teks; pesan2.innerHTML = pesanHtml("galat", teks()); el.setAttribute("aria-invalid", "true"); el.focus(); el.select(); };
   const pilihCara = (pulih) => {
     L2.pulih = pulih;
     $("medan-kode").hidden = pulih; $("medan-pulih").hidden = !pulih;
@@ -194,7 +209,7 @@ if (halaman === "masuk") {
     L2.tiket = "";
     delete kartu.dataset.langkah; form2.hidden = true; form.hidden = false;
     sibuk(false); $("sandi").value = ""; tandai($("sandi"));
-    if (kunciPesan) pesan.innerHTML = pesanHtml("galat", t(kunciPesan)); else pesan.replaceChildren();
+    if (kunciPesan) tampilPesan("galat", () => t(kunciPesan)); else pesan.replaceChildren();
     $(($("surel").value ? "sandi" : "surel")).focus();
   }
   cara.addEventListener("click", () => pilihCara(!L2.pulih));
@@ -203,7 +218,7 @@ if (halaman === "masuk") {
   form2.addEventListener("submit", async (e) => {
     e.preventDefault();
     const nilai = L2.pulih ? $("pulih").value.trim() : $("kode").value.replace(/\D/g, "");
-    if (L2.pulih ? !nilai : nilai.length !== 6) return galat2(t(L2.pulih ? "totp.m.g_pulih_kosong" : "totp.m.g_kosong"));
+    if (L2.pulih ? !nilai : nilai.length !== 6) return galat2(() => t(L2.pulih ? "totp.m.g_pulih_kosong" : "totp.m.g_kosong"));
     if (habis()) return langkahSatu("totp.m.g_habis");
     pesan2.replaceChildren(); sibuk2(true);
     try {
@@ -213,7 +228,7 @@ if (halaman === "masuk") {
     } catch (er) {
       sibuk2(false);
       if (er.status === 401 && habis()) return langkahSatu("totp.m.g_habis");
-      galat2(er.status === 429 ? t("totp.m.g_laju") : er.status === 503 ? t("totp.m.g_layanan") : er.status === 401 || er.status === 422 ? t(L2.pulih ? "totp.m.g_pulih_salah" : "totp.m.g_salah") : galatTeks(er.kode || "umum"));
+      galat2(() => er.status === 429 ? t("totp.m.g_laju") : er.status === 503 ? t("totp.m.g_layanan") : er.status === 401 || er.status === 422 ? t(L2.pulih ? "totp.m.g_pulih_salah" : "totp.m.g_salah") : galatTeks(er.kode || "umum"));
     }
   });
   // Google: tiket hanya di fragmen (tidak terkirim ke server), langsung dibuang dari bilah alamat dan riwayat
@@ -222,8 +237,8 @@ if (halaman === "masuk") {
   if (tiketG && !saya.masuk) langkahDua(tiketG);
   // Masuk dengan Google: tampil hanya bila server menyatakan aktif; galat balik dari Google lewat ?galat=
   const galatG = params.get("galat");
-  if (params.get("keluar")) tampilPesan("ok", t("masuk.sudah_keluar"));
-  if (/^google_[a-z_]+$/.test(galatG || "") && t("masuk." + galatG) !== "masuk." + galatG) tampilPesan("galat", t("masuk." + galatG));
+  if (params.get("keluar")) tampilPesan("ok", () => t("masuk.sudah_keluar"));
+  if (/^google_[a-z_]+$/.test(galatG || "") && t("masuk." + galatG) !== "masuk." + galatG) tampilPesan("galat", () => t("masuk." + galatG));
   fetch("/api/status").then((r) => r.json()).then((s) => {
     const sep = document.querySelector(".jm-atau");
     if (!s.google || !sep) return;
@@ -234,12 +249,14 @@ if (halaman === "masuk") {
   const hash = new URLSearchParams(location.hash.slice(1));
   const token = hash.get("t") || hash.get("token") || params.get("token") || "";
   try { const u = new URL(location.href); u.searchParams.delete("token"); u.hash = ""; history.replaceState(null, "", u); } catch (e) {}
-  if (!token) tampilPesan("galat", t("aktivasi.tanpa_token"));
+  if (!token) tampilPesan("galat", () => t("aktivasi.tanpa_token"));
+  // undangan akun dari admin: tandai tautannya sudah dibuka (jawaban server selalu sama, gagal pun tidak mengganggu)
+  else if (/^[0-9a-f]{64}$/.test(token)) api("/api/aktivasi/dibuka", { metode: "POST", badan: { token } }).catch(() => {});
   form.addEventListener("submit", (e) => {
     e.preventDefault();
     const baru = $("baru").value;
     const salah = cekBaru(baru, $("ulang").value);
-    if (salah) return tampilPesan("galat", t(salah));
+    if (salah) return tampilPesan("galat", () => t(salah));
     kirimForm(async () => {
       await api("/api/aktivasi", { metode: "POST", badan: { token, sandi: baru } });
       form.hidden = true;
@@ -256,7 +273,7 @@ if (halaman === "masuk") {
     const lama = $("lama").value;
     const baru = $("baru").value;
     const salah = cekBaru(baru, $("ulang").value, lama);
-    if (salah) return tampilPesan("galat", t(salah));
+    if (salah) return tampilPesan("galat", () => t(salah));
     kirimForm(async () => {
       await api("/api/ganti-sandi", { metode: "POST", badan: { lama, baru } });
       form.hidden = true;

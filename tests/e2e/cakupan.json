@@ -1,9 +1,30 @@
 {
   "rute": {
     "diuji": {
+      "POST /api/proker-tugas": "tests/tindak-lanjut.test.mjs",
+      "GET /api/proker-tugas": "tests/tindak-lanjut.test.mjs",
+      "GET /api/proker-rapor": "tests/tindak-lanjut.test.mjs",
+      "GET /api/percontohan": "tests/tindak-lanjut.test.mjs",
+      "GET /api/percontohan/:id": "tests/tindak-lanjut.test.mjs",
+      "POST /api/percontohan": "tests/tindak-lanjut.test.mjs",
+      "POST /api/percontohan/:id/status": "tests/tindak-lanjut.test.mjs",
+      "POST /api/admin/berita-draf": "tests/tindak-lanjut.test.mjs",
+      "GET /api/tanya-pakar": "tests/tindak-lanjut.test.mjs",
+      "GET /api/tanya-pakar/terjawab": "tests/tindak-lanjut.test.mjs",
+      "POST /api/tanya-pakar": "tests/tindak-lanjut.test.mjs",
+      "POST /api/tanya-pakar/:id/jawab": "tests/tindak-lanjut.test.mjs",
+      "GET /api/admin/tanya-pakar": "tests/tindak-lanjut.test.mjs",
+      "POST /api/admin/tanya-pakar/:id/teruskan": "tests/tindak-lanjut.test.mjs",
+      "POST /api/admin/tanya-pakar/jawab/:id/putus": "tests/tindak-lanjut.test.mjs",
+      "GET /api/admin/arsip/mirip": "tests/tindak-lanjut.test.mjs",
+      "DELETE /api/acara-ruang-dokumen/:id": "tests/ruang-acara.test.mjs",
+      "DELETE /api/acara-ruang/:kode/isi/:bagian/:id": "tests/ruang-acara.test.mjs",
+      "DELETE /api/acara-sponsor/:kode/isi/:bagian/:id": "tests/ruang-acara.test.mjs",
       "DELETE /api/acara/materi/:id": "tests/acara-materi.test.mjs",
+      "DELETE /api/adart/pasal/:id": "tests/adart.test.mjs",
       "DELETE /api/admin/akun/:id/sesi": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/admin/anggota-meti/:id": "tests/e2e/rute-peran.test.mjs",
+      "DELETE /api/admin/galeri/foto/:id": "tests/galeri-album.test.mjs",
       "DELETE /api/admin/keamanan/sesi/:sid": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/admin/kotak/tugas": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/admin/rilis": "tests/e2e/rute-peran.test.mjs",
@@ -22,23 +43,46 @@
       "DELETE /api/kiriman/:jenis/:id": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/konsultasi/balasan/:bid": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/konsultasi/utas/:uid": "tests/e2e/rute-peran.test.mjs",
+      "DELETE /api/kotak-aman/:id": "tests/kotak-aman.test.mjs",
       "DELETE /api/org/:oid/pengguna/:akun": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/org/:oid/undangan/:id": "tests/e2e/rute-peran.test.mjs",
+      "DELETE /api/pengingat/langganan": "tests/pengingat.test.mjs",
       "DELETE /api/perkenalan/:id": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/profil/saya/foto": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/profil/saya/riwayat/:rid": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/profil/saya/sesi/:sid": "tests/e2e/rute-peran.test.mjs",
+      "DELETE /api/proker/bukti/:id": "tests/unit-proker.test.mjs",
       "DELETE /api/pustaka-unggah/:ref": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/riwayat/:id": "tests/e2e/rute-peran.test.mjs",
       "DELETE /api/roadmap/komentar/:id": "tests/roadmap.test.mjs",
       "DELETE /api/setoran/:id": "tests/setoran.test.mjs",
+      "DELETE /api/unit/:kode/pimpinan/:akun": "tests/unit-proker.test.mjs",
+      "DELETE /api/wilayah/admin/tim/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/acara-ruang": "tests/ruang-acara.test.mjs",
+      "GET /api/acara-ruang-dokumen/:id": "tests/ruang-acara.test.mjs",
+      "GET /api/acara-ruang-jadwal": "tests/ruang-acara-tahap6.test.mjs",
+      "GET /api/acara-ruang/:kode": "tests/ruang-acara.test.mjs",
+      "GET /api/acara-ruang/:kode/acara.ics": "tests/pengingat.test.mjs",
+      "GET /api/acara-ruang/:kode/kalender": "tests/pengingat.test.mjs",
+      "GET /api/acara-ruang/:kode/penilaian": "tests/ruang-acara-tahap6.test.mjs",
+      "GET /api/acara-ruang/:kode/temu": "tests/ruang-acara-tahap6.test.mjs",
+      "GET /api/acara-sponsor/:kode": "tests/ruang-acara.test.mjs",
       "GET /api/acara/:id": "tests/acara-materi.test.mjs",
       "GET /api/acara/bayar/:id/bukti": "tests/cakupan-malam.test.mjs",
       "GET /api/acara/materi/:id/berkas": "tests/acara-materi.test.mjs",
+      "GET /api/adart": "tests/adart.test.mjs",
+      "GET /api/adart/kewajiban": "tests/adart.test.mjs",
       "GET /api/admin/acara-bayar": "tests/cakupan-malam.test.mjs",
+      "GET /api/admin/acara-sponsor": "tests/ruang-acara.test.mjs",
       "GET /api/admin/akun": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/akun-massal": "tests/anggota-keanggotaan.test.mjs",
       "GET /api/admin/akun/:id/riwayat-masuk": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/anggota-basis": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/admin/anggota-basis/periksa": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/anggota-calon": "tests/anggota-keanggotaan.test.mjs",
       "GET /api/admin/anggota-meti": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/anggota-putusan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/arsip/minta": "tests/arsip.test.mjs",
       "GET /api/admin/direktori-anggota/sertifikat": "tests/cakupan-malam.test.mjs",
       "GET /api/admin/diskusi": "tests/diskusi.test.mjs",
       "GET /api/admin/event-usul": "tests/event-usul.test.mjs",
@@ -46,6 +90,8 @@
       "GET /api/admin/ganti-surel": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/halaman": "tests/halaman-lembaga.test.mjs",
       "GET /api/admin/halaman/:id": "tests/cakupan-malam.test.mjs",
+      "GET /api/admin/iklan": "tests/iklan.test.mjs",
+      "GET /api/admin/isian": "tests/isian.test.mjs",
       "GET /api/admin/iuran": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/iuran-ingat": "tests/acara-materi.test.mjs",
       "GET /api/admin/jejak": "tests/e2e/rute-peran.test.mjs",
@@ -60,6 +106,7 @@
       "GET /api/admin/klub": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/koreksi": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/kotak": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/kotak-aman": "tests/kotak-aman.test.mjs",
       "GET /api/admin/kta": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/kta/:id/bukti": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/kuis/:rekaman": "tests/e2e/rute-peran.test.mjs",
@@ -68,6 +115,19 @@
       "GET /api/admin/langganan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/macet": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/meti-wilayah": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/admin/mitra": "tests/mitra.test.mjs",
+      "GET /api/admin/muat/acara-ruang": "tests/ruang-acara.test.mjs",
+      "GET /api/admin/muat/adart": "tests/adart.test.mjs",
+      "GET /api/admin/muat/anggota": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/admin/muat/calon": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/admin/muat/catatan": "tests/adart.test.mjs",
+      "GET /api/admin/muat/kewajiban": "tests/adart.test.mjs",
+      "GET /api/admin/muat/kliping": "tests/naskah-kebijakan.test.mjs",
+      "GET /api/admin/muat/mitra": "tests/mitra.test.mjs",
+      "GET /api/admin/muat/naskah-kebijakan": "tests/naskah-kebijakan.test.mjs",
+      "GET /api/admin/muat/proker": "tests/unit-proker.test.mjs",
+      "GET /api/admin/muat/surat": "tests/persuratan.test.mjs",
+      "GET /api/admin/muat/wilayah": "tests/wilayah-lengkap.test.mjs",
       "GET /api/admin/org": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pantau": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/pendaftaran": "tests/e2e/rute-peran.test.mjs",
@@ -88,6 +148,7 @@
       "GET /api/admin/ringkas": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/saran": "tests/cakupan-malam.test.mjs",
       "GET /api/admin/setoran": "tests/setoran.test.mjs",
+      "GET /api/admin/sponsor": "tests/sponsor.test.mjs",
       "GET /api/admin/statistik": "tests/e2e/rute-peran.test.mjs",
       "GET /api/admin/suara": "tests/suara.test.mjs",
       "GET /api/admin/suara/:id/pemilih": "tests/suara.test.mjs",
@@ -107,11 +168,25 @@
       "GET /api/akademi/nilai": "tests/e2e/rute-peran.test.mjs",
       "GET /api/akademi/sertifikat/:token": "tests/e2e/rute-peran.test.mjs",
       "GET /api/akun/ganti-surel": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/anggota-angka": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/anggota-angka/hitung": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/anggota-peran": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/anggota-peran/saya": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/arsip": "tests/arsip.test.mjs",
+      "GET /api/arsip/:id": "tests/arsip.test.mjs",
+      "GET /api/arsip/:id/pratinjau": "tests/arsip.test.mjs",
+      "GET /api/arsip/:id/unduh": "tests/arsip.test.mjs",
+      "GET /api/baca": "tests/baca-artikel.test.mjs",
       "GET /api/baru": "tests/e2e/rute-peran.test.mjs",
       "GET /api/beranda/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/berita-meti": "tests/e2e/rute-peran.test.mjs",
       "GET /api/berita-meti/:ref": "tests/e2e/rute-peran.test.mjs",
       "GET /api/berita-meti/foto/:ref": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/berkas-resmi": "tests/arsip.test.mjs",
+      "GET /api/berkas-resmi/:kode": "tests/arsip.test.mjs",
+      "GET /api/calon-pengurus": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/calon-pengurus/saya": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/calon-pengurus/sk/:sk": "tests/anggota-keanggotaan.test.mjs",
       "GET /api/cek-fakta": "tests/e2e/rute-peran.test.mjs",
       "GET /api/direktori": "tests/e2e/rute-peran.test.mjs",
       "GET /api/direktori-anggota": "tests/acara-materi.test.mjs",
@@ -143,6 +218,9 @@
       "GET /api/forum": "tests/e2e/rute-peran.test.mjs",
       "GET /api/forum/utas/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/foto-berita/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/galeri/album": "tests/galeri-album.test.mjs",
+      "GET /api/galeri/album/:id": "tests/galeri-album.test.mjs",
+      "GET /api/galeri/foto/:id": "tests/galeri-album.test.mjs",
       "GET /api/gambar/foto/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/gambar/logo/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/halaman-berkas/:id": "tests/halaman-lembaga.test.mjs",
@@ -152,13 +230,24 @@
       "GET /api/hukum/dok": "tests/e2e/rute-peran.test.mjs",
       "GET /api/hukum/ringkas": "tests/e2e/rute-peran.test.mjs",
       "GET /api/hukum/ringkasan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/iklan": "tests/iklan.test.mjs",
+      "GET /api/iklan/:id/buka": "tests/iklan.test.mjs",
+      "GET /api/iklan/gambar/:id": "tests/iklan.test.mjs",
       "GET /api/ikuti": "tests/e2e/rute-peran.test.mjs",
       "GET /api/ikuti/ringkasan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/isian/berkas/:kunci": "tests/isian.test.mjs",
+      "GET /api/isian/saya": "tests/isian.test.mjs",
       "GET /api/iuran": "tests/e2e/rute-peran.test.mjs",
       "GET /api/iuran-ingat/saya": "tests/acara-materi.test.mjs",
+      "GET /api/iuran-tagihan": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/iuran-tagihan/:id/bukti": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/iuran-tagihan/admin": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/iuran-tagihan/hak-suara": "tests/anggota-keanggotaan.test.mjs",
       "GET /api/iuran/:id/bukti": "tests/e2e/rute-peran.test.mjs",
       "GET /api/iuran/:id/bukti-bayar": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/kalender-gabungan": "tests/kalender-gabungan.test.mjs",
       "GET /api/kalender/tautan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/keanggotaan/keputusan-saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/kelayakan/power": "tests/e2e/rute-peran.test.mjs",
       "GET /api/kerja": "tests/e2e/rute-peran.test.mjs",
       "GET /api/kerja/:id/peminat": "tests/e2e/rute-peran.test.mjs",
@@ -166,6 +255,7 @@
       "GET /api/kerja/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/keyakinan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/kiriman/saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/kliping": "tests/naskah-kebijakan.test.mjs",
       "GET /api/klub/agregat": "tests/e2e/rute-peran.test.mjs",
       "GET /api/klub/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/konsultasi": "tests/e2e/rute-peran.test.mjs",
@@ -178,6 +268,7 @@
       "GET /api/koreksi/:id/dokumen": "tests/koreksi-bukti.test.mjs",
       "GET /api/koreksi/saya": "tests/koreksi-bukti.test.mjs",
       "GET /api/koreksi/terbit/:entitas/:id": "tests/koreksi-bukti.test.mjs",
+      "GET /api/kotak-aman": "tests/kotak-aman.test.mjs",
       "GET /api/kta/anggota": "tests/e2e/rute-peran.test.mjs",
       "GET /api/kta/foto/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/kta/saya": "tests/e2e/rute-peran.test.mjs",
@@ -185,17 +276,29 @@
       "GET /api/kuis/:rekaman": "tests/e2e/rute-peran.test.mjs",
       "GET /api/langganan/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/macet/tinjauan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/manfaat": "tests/anggota-keanggotaan.test.mjs",
+      "GET /api/manfaat/:id/logo": "tests/anggota-keanggotaan.test.mjs",
       "GET /api/masuk/google": "tests/e2e/rute-peran.test.mjs",
       "GET /api/masuk/google/kembali": "tests/e2e/rute-peran.test.mjs",
       "GET /api/mentor": "tests/e2e/rute-peran.test.mjs",
       "GET /api/mentor/permintaan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/meti-wilayah": "tests/e2e/rute-peran.test.mjs",
       "GET /api/meti-wilayah/:kode": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/meti-wilayah/:kode/kelola": "tests/wilayah-lengkap.test.mjs",
+      "GET /api/meti-wilayah/:kode/lengkap": "tests/wilayah-lengkap.test.mjs",
       "GET /api/meti-wilayah/ajuan/:id/berkas/:n": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/meti-wilayah/ajuan/:id/syarat": "tests/wilayah-lengkap.test.mjs",
       "GET /api/meti-wilayah/ajuan/saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/meti-wilayah/arsip/:id": "tests/wilayah-lengkap.test.mjs",
       "GET /api/meti-wilayah/kit/:nama": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/meti-wilayah/laporan/berkas/:id": "tests/wilayah-lengkap.test.mjs",
       "GET /api/minat-unit": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/mitra": "tests/mitra.test.mjs",
+      "GET /api/mitra/logo/:id": "tests/mitra.test.mjs",
       "GET /api/naskah": "tests/naskah.test.mjs",
+      "GET /api/naskah-kebijakan": "tests/naskah-kebijakan.test.mjs",
+      "GET /api/naskah-kebijakan/:id": "tests/naskah-kebijakan.test.mjs",
+      "GET /api/naskah-kebijakan/:id/berkas": "tests/naskah-kebijakan.test.mjs",
       "GET /api/naskah/:ref": "tests/naskah.test.mjs",
       "GET /api/naskah/:ref/unduh": "tests/naskah.test.mjs",
       "GET /api/orang/revisi": "tests/e2e/rute-peran.test.mjs",
@@ -206,11 +309,32 @@
       "GET /api/otorisasi/:sumber/:ref": "tests/naskah.test.mjs",
       "GET /api/pembaruan/:jenis/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/pemberitahuan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/pengingat": "tests/pengingat.test.mjs",
+      "GET /api/pengingat/ics/:token": "tests/pengingat.test.mjs",
       "GET /api/pengumuman": "tests/pengumuman-saran.test.mjs",
+      "GET /api/pengurus/bagan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/pengurus/jabatan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/pengurus/jabatan/saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/pengurus/usul": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/pengurus/usul/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/perkenalan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/perkenalan/masuk": "tests/e2e/rute-peran.test.mjs",
       "GET /api/perkenalan/pilihan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/permintaan-hijau": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/persuratan": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/arsip": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/arsip.csv": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/berkas/:id": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/disposisi": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/keluar": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/keluar/:id": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/masuk": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/masuk/:id": "tests/persuratan.test.mjs",
+      "GET /api/persuratan/persetujuan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/persuratan/serial": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/persuratan/serial/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/persuratan/tindakan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/persuratan/wewenang": "tests/e2e/rute-peran.test.mjs",
       "GET /api/pesan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/pesan/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/pesan/:id/berkas/:pid": "tests/e2e/rute-peran.test.mjs",
@@ -224,6 +348,9 @@
       "GET /api/profil/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/profil/saya/sesi": "tests/e2e/rute-peran.test.mjs",
       "GET /api/profil/saya/totp": "tests/e2e/totp.test.mjs",
+      "GET /api/proker": "tests/unit-proker.test.mjs",
+      "GET /api/proker/:id": "tests/unit-proker.test.mjs",
+      "GET /api/proker/bukti/:id": "tests/unit-proker.test.mjs",
       "GET /api/proyek-dana": "tests/e2e/rute-peran.test.mjs",
       "GET /api/proyek-foto/:fid": "tests/e2e/rute-peran.test.mjs",
       "GET /api/proyek/:id/foto": "tests/e2e/rute-peran.test.mjs",
@@ -231,6 +358,8 @@
       "GET /api/pustaka": "tests/e2e/rute-peran.test.mjs",
       "GET /api/pustaka-unggah": "tests/e2e/rute-peran.test.mjs",
       "GET /api/pustaka-unggah/:ref/unduh": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/redaksi/tulisan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/redaksi/tulisan/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/riwayat": "tests/e2e/rute-peran.test.mjs",
       "GET /api/roadmap/komentar": "tests/roadmap.test.mjs",
       "GET /api/roadmap/ringkas": "tests/roadmap.test.mjs",
@@ -239,6 +368,13 @@
       "GET /api/ruang-kerja/tugas/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/saran": "tests/pengumuman-saran.test.mjs",
       "GET /api/saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/sekretariat/akun-resmi": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/sekretariat/barang": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/sekretariat/barang/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/sekretariat/laporan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/sekretariat/laporan/rakit": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/sekretariat/perwakilan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/sekretariat/ringkasan": "tests/e2e/rute-peran.test.mjs",
       "GET /api/setoran": "tests/setoran.test.mjs",
       "GET /api/setoran/:id/berkas": "tests/setoran.test.mjs",
       "GET /api/setoran/saya": "tests/cakupan-malam.test.mjs",
@@ -246,11 +382,15 @@
       "GET /api/sikap/:ref": "tests/e2e/rute-peran.test.mjs",
       "GET /api/sosmed/feed": "tests/e2e/rute-peran.test.mjs",
       "GET /api/sosmed/gambar": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/sponsor": "tests/sponsor.test.mjs",
+      "GET /api/sponsor/logo/:id": "tests/sponsor.test.mjs",
+      "GET /api/sponsor/proposal/:id": "tests/sponsor.test.mjs",
       "GET /api/status": "tests/e2e/rute-peran.test.mjs",
       "GET /api/suara": "tests/cakupan-malam.test.mjs",
       "GET /api/suara/:id": "tests/suara.test.mjs",
       "GET /api/suara/:id/kertas/:kode": "tests/suara.test.mjs",
       "GET /api/surat": "tests/surat.test.mjs",
+      "GET /api/surat-verifikasi/:kode": "tests/e2e/rute-peran.test.mjs",
       "GET /api/surat/:id": "tests/surat.test.mjs",
       "GET /api/surat/:id/berkas/:pid": "tests/surat.test.mjs",
       "GET /api/surat/belum": "tests/surat.test.mjs",
@@ -260,34 +400,94 @@
       "GET /api/surel/saya": "tests/e2e/rute-peran.test.mjs",
       "GET /api/survei-tahunan": "tests/e2e/sisa-audit.test.mjs",
       "GET /api/survei-tahunan/agregat": "tests/e2e/sisa-audit.test.mjs",
+      "GET /api/tulisan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan-saya": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan-saya/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/tulisan/:slug": "tests/e2e/rute-peran.test.mjs",
       "GET /api/tur": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/unit": "tests/unit-proker.test.mjs",
+      "GET /api/unit/:kode": "tests/unit-proker.test.mjs",
+      "GET /api/unit/:kode/foto": "tests/unit-proker.test.mjs",
+      "GET /api/wilayah/admin/acara": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/acara/:id/poster": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/anggota": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/dokumen": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/dokumen/:id/berkas": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/jejak": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/lowongan": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/pendaftaran": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/pendaftaran/:id": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/pengumuman": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/ringkas": "tests/e2e/rute-peran.test.mjs",
+      "GET /api/wilayah/admin/tim": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/berkas/:id": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/kelola": "tests/e2e/rute-peran.test.mjs",
       "GET /api/wilayah/terbit/:kode": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/admin/akun/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/admin/anggota-basis/:id": "tests/anggota-keanggotaan.test.mjs",
+      "PATCH /api/admin/anggota-calon/:id": "tests/anggota-keanggotaan.test.mjs",
       "PATCH /api/admin/anggota-meti/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/admin/anggota-putusan/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/admin/arsip/:id": "tests/arsip.test.mjs",
+      "PATCH /api/admin/galeri/album/:id": "tests/galeri-album.test.mjs",
+      "PATCH /api/admin/kliping/:id": "tests/naskah-kebijakan.test.mjs",
       "PATCH /api/admin/kta/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/admin/meti-wilayah/:kode": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/admin/naskah-kebijakan/:id": "tests/naskah-kebijakan.test.mjs",
       "PATCH /api/admin/rilis": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/admin/sikap": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/agenda/dokumen/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/agenda/foto/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/agenda/kegiatan/:ref": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/berita-meti/:ref": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/calon-pengurus/:id": "tests/anggota-keanggotaan.test.mjs",
+      "PATCH /api/iuran-tagihan/:id": "tests/anggota-keanggotaan.test.mjs",
       "PATCH /api/konsultasi/balasan/:bid": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/konsultasi/utas/:uid": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/manfaat/:id": "tests/anggota-keanggotaan.test.mjs",
+      "PATCH /api/meti-wilayah/:kode/isu/:id": "tests/wilayah-lengkap.test.mjs",
+      "PATCH /api/meti-wilayah/:kode/jabatan/:id": "tests/wilayah-lengkap.test.mjs",
       "PATCH /api/naskah/:ref": "tests/naskah.test.mjs",
       "PATCH /api/org/:oid/pengguna/:akun": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/pengurus/jabatan/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/pengurus/usul/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/pustaka-unggah/:ref": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/redaksi/tulisan/:id": "tests/e2e/rute-peran.test.mjs",
       "PATCH /api/riwayat/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/sekretariat/akun-resmi/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/sekretariat/perwakilan/:id": "tests/e2e/rute-peran.test.mjs",
+      "PATCH /api/tulisan-saya/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/acara-risalah/:id/ajukan": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-risalah/:id/putusan": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-ruang": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-ruang/:kode/dokumen": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-ruang/:kode/isi/:bagian": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-ruang/:kode/jawab": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-ruang/:kode/kursi": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-ruang/:kode/lepas": "tests/ruang-acara-tahap6.test.mjs",
+      "POST /api/acara-ruang/:kode/nilai/:calon/mundur": "tests/ruang-acara-tahap6.test.mjs",
+      "POST /api/acara-ruang/:kode/risalah": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-ruang/:kode/temu/:id/jawab": "tests/ruang-acara-tahap6.test.mjs",
+      "POST /api/acara-sponsor/:kode/dari-minat": "tests/ruang-acara.test.mjs",
+      "POST /api/acara-sponsor/:kode/isi/:bagian": "tests/ruang-acara.test.mjs",
       "POST /api/acara/:id/bayar": "tests/acara-materi.test.mjs",
       "POST /api/acara/:id/materi": "tests/acara-materi.test.mjs",
       "POST /api/admin/acara-bayar/:id": "tests/acara-materi.test.mjs",
       "POST /api/admin/akun": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/akun-massal": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/admin/akun-massal/:id/dikirim": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/admin/akun-massal/:id/ulang": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/admin/akun/:id/aktivasi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun/:id/matikan-dua-langkah": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/akun/:id/sandi-sementara": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/anggota-calon/:id/tautan": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/admin/anggota-meti": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/anggota-putusan": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/arsip": "tests/arsip.test.mjs",
+      "POST /api/admin/arsip/:id/versi": "tests/arsip.test.mjs",
+      "POST /api/admin/arsip/cocok": "tests/arsip.test.mjs",
+      "POST /api/admin/arsip/label": "tests/arsip.test.mjs",
+      "POST /api/admin/arsip/minta/:id": "tests/arsip.test.mjs",
       "POST /api/admin/buletin/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/buletin/rakit": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/cek-fakta/:id": "tests/e2e/rute-peran.test.mjs",
@@ -295,18 +495,55 @@
       "POST /api/admin/diskusi/:id": "tests/diskusi.test.mjs",
       "POST /api/admin/event-usul/:id": "tests/event-usul.test.mjs",
       "POST /api/admin/forum/sembunyi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/galeri/album": "tests/galeri-album.test.mjs",
+      "POST /api/admin/galeri/album/:id/foto": "tests/galeri-album.test.mjs",
+      "POST /api/admin/galeri/foto": "tests/galeri-album.test.mjs",
       "POST /api/admin/ganti-surel/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/halaman/:id": "tests/halaman-lembaga.test.mjs",
+      "POST /api/admin/iklan/:id/gambar": "tests/iklan.test.mjs",
+      "POST /api/admin/isian/:id": "tests/isian.test.mjs",
       "POST /api/admin/iuran/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kas": "tests/cakupan-malam.test.mjs",
       "POST /api/admin/kas/:id/balik": "tests/pokja-kas.test.mjs",
       "POST /api/admin/kerja/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kiriman/:jenis/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/kliping": "tests/naskah-kebijakan.test.mjs",
       "POST /api/admin/klub/:id/:aksi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/koreksi/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/kotak-aman/:id/buka": "tests/kotak-aman.test.mjs",
       "POST /api/admin/kta": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/kta/masa": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/meti-wilayah/ajuan/:id/syarat": "tests/wilayah-lengkap.test.mjs",
       "POST /api/admin/meti-wilayah/ajuan/:id/tahap": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/mitra/:id/logo": "tests/mitra.test.mjs",
+      "POST /api/admin/mitra/masuk/:id": "tests/mitra.test.mjs",
+      "POST /api/admin/muat/acara-ruang": "tests/ruang-acara.test.mjs",
+      "POST /api/admin/muat/acara-ruang/:id/batal": "tests/ruang-acara.test.mjs",
+      "POST /api/admin/muat/adart": "tests/adart.test.mjs",
+      "POST /api/admin/muat/adart/:id/batal": "tests/adart.test.mjs",
+      "POST /api/admin/muat/anggota": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/admin/muat/anggota/:id/batal": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/admin/muat/calon": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/admin/muat/calon/:id/batal": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/admin/muat/catatan": "tests/adart.test.mjs",
+      "POST /api/admin/muat/catatan/:id/batal": "tests/adart.test.mjs",
+      "POST /api/admin/muat/kewajiban": "tests/adart.test.mjs",
+      "POST /api/admin/muat/kewajiban/:id/batal": "tests/adart.test.mjs",
+      "POST /api/admin/muat/kliping": "tests/naskah-kebijakan.test.mjs",
+      "POST /api/admin/muat/kliping/:id/batal": "tests/naskah-kebijakan.test.mjs",
+      "POST /api/admin/muat/mitra": "tests/mitra.test.mjs",
+      "POST /api/admin/muat/mitra/:id/batal": "tests/mitra.test.mjs",
+      "POST /api/admin/muat/naskah-kebijakan": "tests/naskah-kebijakan.test.mjs",
+      "POST /api/admin/muat/naskah-kebijakan/:id/batal": "tests/naskah-kebijakan.test.mjs",
+      "POST /api/admin/muat/proker": "tests/unit-proker.test.mjs",
+      "POST /api/admin/muat/proker/:id/batal": "tests/unit-proker.test.mjs",
+      "POST /api/admin/muat/surat": "tests/persuratan.test.mjs",
+      "POST /api/admin/muat/surat/:id/batal": "tests/persuratan.test.mjs",
+      "POST /api/admin/muat/wilayah": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/admin/muat/wilayah/:id/batal": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/admin/naskah-kebijakan": "tests/naskah-kebijakan.test.mjs",
+      "POST /api/admin/naskah-kebijakan/:id/berkas": "tests/naskah-kebijakan.test.mjs",
+      "POST /api/admin/naskah-kebijakan/:id/izin": "tests/naskah-kebijakan.test.mjs",
       "POST /api/admin/pendaftaran/:id/setujui": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/pendaftaran/:id/tolak": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/pendaftaran/bukti/:bid": "tests/e2e/rute-peran.test.mjs",
@@ -325,6 +562,8 @@
       "POST /api/admin/sikap/:ref/:aksi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/sosmed-linkedin": "tests/e2e/rute-peran.test.mjs",
       "POST /api/admin/sosmed-linkedin-hapus": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/admin/sponsor/:tabel/:id/berkas": "tests/sponsor.test.mjs",
+      "POST /api/admin/sponsor/minat/:id": "tests/sponsor.test.mjs",
       "POST /api/admin/suara": "tests/suara.test.mjs",
       "POST /api/admin/suara/:id/:aksi": "tests/suara.test.mjs",
       "POST /api/admin/surat/:id": "tests/surat.test.mjs",
@@ -336,9 +575,17 @@
       "POST /api/agenda/kegiatan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/akademi/kuis": "tests/e2e/rute-peran.test.mjs",
       "POST /api/aktivasi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/aktivasi/dibuka": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/akun/ganti-surel": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/anggota-angka": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/baca/:id": "tests/baca-artikel.test.mjs",
       "POST /api/baru/lihat": "tests/e2e/rute-peran.test.mjs",
       "POST /api/berita-meti": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/berkas-resmi/minta": "tests/arsip.test.mjs",
+      "POST /api/calon-pengurus": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/calon-pengurus/:id/tarik": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/calon-pengurus/komitmen/:id": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/calon-pengurus/sk/:sk": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/cek-fakta": "tests/e2e/rute-peran.test.mjs",
       "POST /api/daftar": "tests/e2e/rute-peran.test.mjs",
       "POST /api/daftar/bayar-online": "tests/e2e/rute-peran.test.mjs",
@@ -346,6 +593,7 @@
       "POST /api/daftar/foto": "tests/e2e/rute-peran.test.mjs",
       "POST /api/daftar/lacak": "tests/e2e/rute-peran.test.mjs",
       "POST /api/daftar/midtrans/notifikasi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/daftar/undangan": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/direktori-anggota/sertifikat": "tests/cakupan-malam.test.mjs",
       "POST /api/direktori/ringkasan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/diskusi/komentar": "tests/diskusi.test.mjs",
@@ -369,11 +617,20 @@
       "POST /api/halaman-kelola/:jenis/:ref/kirim": "tests/halaman-lembaga.test.mjs",
       "POST /api/hukum/ringkasan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/hukum/tanya": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/iklan/tayang": "tests/iklan.test.mjs",
       "POST /api/ikuti": "tests/e2e/rute-peran.test.mjs",
       "POST /api/ikuti/lihat": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/isian": "tests/isian.test.mjs",
+      "POST /api/isian/:id/berkas": "tests/isian.test.mjs",
+      "POST /api/isian/:id/tarik": "tests/isian.test.mjs",
+      "POST /api/isian/massal": "tests/isian.test.mjs",
+      "POST /api/iuran-tagihan/buat": "tests/anggota-keanggotaan.test.mjs",
+      "POST /api/iuran-tagihan/teguran": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/iuran/bayar-online": "tests/e2e/rute-peran.test.mjs",
       "POST /api/iuran/bukti": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kalender/tautan/cabut": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/keanggotaan/berhenti": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/keanggotaan/keputusan/:id/keberatan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/keluar": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kerja": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kerja/:id/minat": "tests/e2e/rute-peran.test.mjs",
@@ -392,17 +649,31 @@
       "POST /api/konsultasi/utas/:uid/selesai": "tests/e2e/rute-peran.test.mjs",
       "POST /api/konsultasi/utas/:uid/sembunyi": "tests/e2e/rute-peran.test.mjs",
       "POST /api/koreksi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/kotak-aman": "tests/kotak-aman.test.mjs",
+      "POST /api/kotak-aman/:id/buka": "tests/kotak-aman.test.mjs",
       "POST /api/kta/klaim": "tests/e2e/rute-peran.test.mjs",
       "POST /api/kuis/:rekaman": "tests/e2e/rute-peran.test.mjs",
       "POST /api/langganan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/langganan/berhenti": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/manfaat": "tests/anggota-keanggotaan.test.mjs",
       "POST /api/masuk": "tests/e2e/rute-peran.test.mjs",
       "POST /api/masuk/totp": "tests/e2e/totp.test.mjs",
       "POST /api/mentor": "tests/e2e/rute-peran.test.mjs",
       "POST /api/mentor/:id/minta": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/meti-wilayah/:kode/angka": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/meti-wilayah/:kode/angka/:id/tarik": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/meti-wilayah/:kode/arsip": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/meti-wilayah/:kode/arsip/:id/tarik": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/meti-wilayah/:kode/isu": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/meti-wilayah/:kode/isu/:id/tarik": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/meti-wilayah/:kode/jabatan": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/meti-wilayah/:kode/laporan": "tests/wilayah-lengkap.test.mjs",
+      "POST /api/meti-wilayah/:kode/laporan/:id/putus": "tests/wilayah-lengkap.test.mjs",
       "POST /api/meti-wilayah/ajuan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/meti-wilayah/ajuan/:id/berkas": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/meti-wilayah/laporan/:id/berkas": "tests/wilayah-lengkap.test.mjs",
       "POST /api/minat-unit": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/mitra/ajakan": "tests/mitra.test.mjs",
       "POST /api/naskah": "tests/naskah.test.mjs",
       "POST /api/naskah/:ref/ajukan": "tests/naskah.test.mjs",
       "POST /api/naskah/:ref/catatan": "tests/naskah.test.mjs",
@@ -419,10 +690,34 @@
       "POST /api/otorisasi/:sumber/:ref/setujui": "tests/naskah.test.mjs",
       "POST /api/otorisasi/:sumber/:ref/tolak": "tests/naskah.test.mjs",
       "POST /api/pantau": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/pengingat/langganan": "tests/pengingat.test.mjs",
       "POST /api/pengumuman/:id/baca": "tests/pengumuman-saran.test.mjs",
+      "POST /api/pengurus/jabatan": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/pengurus/jabatan/:id/komitmen": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/pengurus/usul": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/pengurus/usul/:id/tarik": "tests/e2e/rute-peran.test.mjs",
       "POST /api/perkenalan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/perkenalan/:id/jawab": "tests/e2e/rute-peran.test.mjs",
       "POST /api/permintaan-hijau": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/persuratan/disposisi/:id": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/keluar": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/keluar/:id/batal": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/keluar/:id/berkas": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/keluar/:id/dijawab": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/keluar/:id/kembalikan": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/keluar/:id/kirim": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/keluar/:id/kode": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/persuratan/keluar/:id/nomor": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/keluar/:id/periksa": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/masuk/:id/berkas": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/masuk/:id/disposisi": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/masuk/:id/selesai": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/persetujuan/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/persuratan/serial": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/persuratan/templat": "tests/persuratan.test.mjs",
+      "POST /api/persuratan/urai": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/persuratan/wewenang": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/persuratan/wewenang/:id/cabut": "tests/e2e/rute-peran.test.mjs",
       "POST /api/pesan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/pokja/:id/anggota/:akun": "tests/pokja-kas.test.mjs",
       "POST /api/pokja/:id/dokumen": "tests/pokja-kas.test.mjs",
@@ -439,11 +734,16 @@
       "POST /api/profil/saya/totp/aktifkan": "tests/e2e/totp.test.mjs",
       "POST /api/profil/saya/totp/matikan": "tests/e2e/totp.test.mjs",
       "POST /api/profil/saya/totp/mulai": "tests/e2e/totp.test.mjs",
+      "POST /api/proker": "tests/unit-proker.test.mjs",
+      "POST /api/proker/:id/berkas": "tests/unit-proker.test.mjs",
+      "POST /api/proker/:id/bukti": "tests/unit-proker.test.mjs",
       "POST /api/proyek/:id/dana": "tests/e2e/rute-peran.test.mjs",
       "POST /api/proyek/:id/foto": "tests/e2e/rute-peran.test.mjs",
       "POST /api/proyek/:id/laporan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/pustaka-unggah": "tests/e2e/rute-peran.test.mjs",
       "POST /api/pustaka/:id/unduh": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/redaksi/tulisan/:id/koreksi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/redaksi/tulisan/:id/putus": "tests/e2e/rute-peran.test.mjs",
       "POST /api/riwayat": "tests/e2e/rute-peran.test.mjs",
       "POST /api/roadmap/komentar": "tests/roadmap.test.mjs",
       "POST /api/roadmap/suka": "tests/roadmap.test.mjs",
@@ -457,7 +757,13 @@
       "POST /api/ruang-kerja/verifikasi/:jenis/:id": "tests/e2e/rute-peran.test.mjs",
       "POST /api/saran": "tests/pengumuman-saran.test.mjs",
       "POST /api/saran/:id/dukung": "tests/pengumuman-saran.test.mjs",
+      "POST /api/sekretariat/akun-resmi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/sekretariat/barang": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/sekretariat/barang/:id/mutasi": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/sekretariat/perwakilan": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/sekretariat/perwakilan/:id/laporan": "tests/e2e/rute-peran.test.mjs",
       "POST /api/setoran": "tests/setoran.test.mjs",
+      "POST /api/sponsor/minat": "tests/sponsor.test.mjs",
       "POST /api/statistik": "tests/e2e/rute-peran.test.mjs",
       "POST /api/suara/:id/pilih": "tests/suara.test.mjs",
       "POST /api/surat": "tests/surat.test.mjs",
@@ -471,18 +777,47 @@
       "POST /api/tanya": "tests/e2e/rute-peran.test.mjs",
       "POST /api/tanya/nilai": "tests/tanya-nilai.test.mjs",
       "POST /api/trafik": "tests/trafik.test.mjs",
+      "POST /api/tulisan-saya": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/tulisan-saya/:id/kirim": "tests/e2e/rute-peran.test.mjs",
       "POST /api/tur/:tur/selesai": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/unit/:kode/foto": "tests/unit-proker.test.mjs",
+      "POST /api/wa/pengingat": "tests/pengingat.test.mjs",
       "POST /api/wa/pengumuman": "tests/pengumuman-saran.test.mjs",
       "POST /api/wa/tanya": "tests/wa-bot.test.mjs",
+      "POST /api/wilayah/admin/acara/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/data/:id/tarik": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/dokumen/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/halaman/terbit": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/lowongan/:id": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/pendaftaran/:id/setujui": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/pendaftaran/:id/tolak": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/pengumuman": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/pengumuman/:id/cabut": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/admin/tim": "tests/e2e/rute-peran.test.mjs",
+      "POST /api/wilayah/kelola": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/acara-risalah/:id": "tests/ruang-acara.test.mjs",
+      "PUT /api/acara-ruang/:kode": "tests/ruang-acara.test.mjs",
+      "PUT /api/acara-ruang/:kode/isi/:bagian/:id": "tests/ruang-acara.test.mjs",
+      "PUT /api/acara-ruang/:kode/nilai/:calon": "tests/ruang-acara-tahap6.test.mjs",
+      "PUT /api/acara-ruang/:kode/setoran/:unit": "tests/ruang-acara.test.mjs",
+      "PUT /api/acara-sponsor/:kode/isi/:bagian/:id": "tests/ruang-acara.test.mjs",
       "PUT /api/acara/:id/tarif": "tests/acara-materi.test.mjs",
+      "PUT /api/adart/catatan/:id": "tests/adart.test.mjs",
+      "PUT /api/adart/kewajiban/:id": "tests/adart.test.mjs",
+      "PUT /api/adart/pasal/:id": "tests/adart.test.mjs",
+      "PUT /api/adart/versi/:id": "tests/adart.test.mjs",
       "PUT /api/admin/akun/:id/surel": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/admin/iklan/:id": "tests/iklan.test.mjs",
       "PUT /api/admin/konten-beranda": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/kotak/tugas": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/kuis/:rekaman": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/macet/:proyek": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/admin/mitra/:tabel/:id": "tests/mitra.test.mjs",
       "PUT /api/admin/org/:oid/atur": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/admin/pengaturan-daftar": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/admin/sponsor/:tabel/:id": "tests/sponsor.test.mjs",
       "PUT /api/agenda/:ref": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/anggota-peran/saya": "tests/anggota-keanggotaan.test.mjs",
       "PUT /api/berita-meti/:ref/foto": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/direktori-anggota/saya": "tests/acara-materi.test.mjs",
       "PUT /api/diskusi/komentar/:id": "tests/diskusi.test.mjs",
@@ -492,33 +827,292 @@
       "PUT /api/event/:id/tutup": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/halaman-kelola/:jenis/:ref": "tests/halaman-lembaga.test.mjs",
       "PUT /api/ikuti/surel": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/iuran-tagihan/:id/bukti": "tests/anggota-keanggotaan.test.mjs",
+      "PUT /api/iuran-tagihan/hak-suara": "tests/anggota-keanggotaan.test.mjs",
       "PUT /api/konsultasi/:id": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/kta/bukti": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/kta/foto": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/manfaat/:id/logo": "tests/anggota-keanggotaan.test.mjs",
       "PUT /api/naskah/:ref/lampiran": "tests/naskah.test.mjs",
+      "PUT /api/pengingat": "tests/pengingat.test.mjs",
       "PUT /api/perkenalan/pilihan": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/persuratan/deret/:kode": "tests/persuratan.test.mjs",
+      "PUT /api/persuratan/keluar/:id": "tests/persuratan.test.mjs",
+      "PUT /api/persuratan/masuk/:id": "tests/persuratan.test.mjs",
+      "PUT /api/persuratan/serial/:id/tanggal": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/profil/saya": "tests/e2e/rute-peran.test.mjs",
       "PUT /api/profil/saya/riwayat/:rid": "tests/e2e/rute-peran.test.mjs",
-      "GET /api/redaksi/tulisan": "tests/e2e/rute-peran.test.mjs",
-      "GET /api/redaksi/tulisan/:id": "tests/e2e/rute-peran.test.mjs",
-      "GET /api/tulisan": "tests/e2e/rute-peran.test.mjs",
-      "GET /api/tulisan-saya": "tests/e2e/rute-peran.test.mjs",
-      "GET /api/tulisan-saya/:id": "tests/e2e/rute-peran.test.mjs",
-      "GET /api/tulisan/:slug": "tests/e2e/rute-peran.test.mjs",
-      "PATCH /api/redaksi/tulisan/:id": "tests/e2e/rute-peran.test.mjs",
-      "PATCH /api/tulisan-saya/:id": "tests/e2e/rute-peran.test.mjs",
-      "POST /api/redaksi/tulisan/:id/koreksi": "tests/e2e/rute-peran.test.mjs",
-      "POST /api/redaksi/tulisan/:id/putus": "tests/e2e/rute-peran.test.mjs",
-      "POST /api/tulisan-saya": "tests/e2e/rute-peran.test.mjs",
-      "POST /api/tulisan-saya/:id/kirim": "tests/e2e/rute-peran.test.mjs"
+      "PUT /api/proker/:id": "tests/unit-proker.test.mjs",
+      "PUT /api/sekretariat/laporan/:tahun/:triwulan": "tests/e2e/rute-peran.test.mjs",
+      "PUT /api/unit/:kode": "tests/unit-proker.test.mjs",
+      "PUT /api/unit/:kode/pimpinan": "tests/unit-proker.test.mjs"
     },
     "dikecualikan": {},
     "belum": {
-      "GET /api/pustaka/:id/berkas/:bid": "Tidak ada peran uji yang lolos dengan badan kosong; butuh badan atau data khusus. Isi badan lalu pindahkan ke diuji.",
-      "POST /api/wilayah/kelola": "Tidak ada peran uji yang lolos dengan badan kosong; butuh badan atau data khusus. Isi badan lalu pindahkan ke diuji."
+      "GET /api/pustaka/:id/berkas/:bid": "Tidak ada peran uji yang lolos dengan badan kosong; butuh badan atau data khusus. Isi badan lalu pindahkan ke diuji."
     },
     "peran": {
+      "POST /api/proker-tugas": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/proker-tugas": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/proker-rapor": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/percontohan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/percontohan/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/percontohan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/percontohan/:id/status": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/admin/berita-draf": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/tanya-pakar": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tanya-pakar/terjawab": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/tanya-pakar": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/tanya-pakar/:id/jawab": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/admin/tanya-pakar": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/tanya-pakar/:id/teruskan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/tanya-pakar/jawab/:id/putus": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/arsip/mirip": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "DELETE /api/acara-ruang-dokumen/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "DELETE /api/acara-ruang/:kode/isi/:bagian/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "DELETE /api/acara-sponsor/:kode/isi/:bagian/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "DELETE /api/acara/materi/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "DELETE /api/adart/pasal/:id": {
         "benar": [
           "admin",
           "super"
@@ -545,6 +1139,19 @@
         ]
       },
       "DELETE /api/admin/anggota-meti/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "DELETE /api/admin/galeri/foto/:id": {
         "benar": [
           "admin",
           "super"
@@ -791,6 +1398,19 @@
           "tamu"
         ]
       },
+      "DELETE /api/kotak-aman/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "DELETE /api/org/:oid/pengguna/:akun": {
         "benar": [
           "anggota",
@@ -805,6 +1425,19 @@
         ]
       },
       "DELETE /api/org/:oid/undangan/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "DELETE /api/pengingat/langganan": {
         "benar": [
           "anggota",
           "pengurus",
@@ -869,6 +1502,19 @@
           "tamu"
         ]
       },
+      "DELETE /api/proker/bukti/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "DELETE /api/pustaka-unggah/:ref": {
         "benar": [
           "admin",
@@ -921,6 +1567,149 @@
           "tamu"
         ]
       },
+      "DELETE /api/unit/:kode/pimpinan/:akun": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "DELETE /api/wilayah/admin/tim/:id": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/acara-ruang": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/acara-ruang-dokumen/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/acara-ruang-jadwal": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/acara-ruang/:kode": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/acara-ruang/:kode/acara.ics": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/acara-ruang/:kode/kalender": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/acara-ruang/:kode/penilaian": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/acara-ruang/:kode/temu": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/acara-sponsor/:kode": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/acara/:id": {
         "benar": [
           "anggota",
@@ -960,7 +1749,46 @@
           "tamu"
         ]
       },
+      "GET /api/adart": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/adart/kewajiban": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/acara-bayar": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/acara-sponsor": {
         "benar": [
           "admin",
           "super"
@@ -986,6 +1814,19 @@
           "wilayah"
         ]
       },
+      "GET /api/admin/akun-massal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/akun/:id/riwayat-masuk": {
         "benar": [
           "admin",
@@ -999,7 +1840,72 @@
           "wilayah"
         ]
       },
+      "GET /api/admin/anggota-basis": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/anggota-basis/periksa": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/anggota-calon": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/anggota-meti": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/anggota-putusan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/arsip/minta": {
         "benar": [
           "admin",
           "super"
@@ -1091,6 +1997,32 @@
         ]
       },
       "GET /api/admin/halaman/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/iklan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/isian": {
         "benar": [
           "admin",
           "super"
@@ -1285,6 +2217,19 @@
           "wilayah"
         ]
       },
+      "GET /api/admin/kotak-aman": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/kta": {
         "benar": [
           "admin",
@@ -1377,6 +2322,175 @@
         ]
       },
       "GET /api/admin/meti-wilayah": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/mitra": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/acara-ruang": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/adart": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/anggota": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/calon": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/catatan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/kewajiban": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/kliping": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/mitra": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/naskah-kebijakan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/proker": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/surat": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/admin/muat/wilayah": {
         "benar": [
           "admin",
           "super"
@@ -1649,6 +2763,19 @@
           "wilayah"
         ]
       },
+      "GET /api/admin/sponsor": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/admin/statistik": {
         "benar": [
           "admin",
@@ -1895,6 +3022,123 @@
           "tamu"
         ]
       },
+      "GET /api/anggota-angka": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/anggota-angka/hitung": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/anggota-peran": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/anggota-peran/saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/arsip": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/arsip/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/arsip/:id/pratinjau": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/arsip/:id/unduh": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/baca": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/baru": {
         "benar": [
           "anggota",
@@ -1958,6 +3202,71 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "GET /api/berkas-resmi": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/berkas-resmi/:kode": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/calon-pengurus": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/calon-pengurus/saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/calon-pengurus/sk/:sk": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
         ]
       },
       "GET /api/cek-fakta": {
@@ -2362,6 +3671,45 @@
           "tamu"
         ]
       },
+      "GET /api/galeri/album": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/galeri/album/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/galeri/foto/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/gambar/foto/:id": {
         "benar": [
           "anggota",
@@ -2479,6 +3827,45 @@
           "tamu"
         ]
       },
+      "GET /api/iklan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/iklan/:id/buka": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/iklan/gambar/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/ikuti": {
         "benar": [
           "anggota",
@@ -2493,6 +3880,32 @@
         ]
       },
       "GET /api/ikuti/ringkasan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/isian/berkas/:kunci": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/isian/saya": {
         "benar": [
           "anggota",
           "pengurus",
@@ -2531,6 +3944,58 @@
           "tamu"
         ]
       },
+      "GET /api/iuran-tagihan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/iuran-tagihan/:id/bukti": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/iuran-tagihan/admin": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/iuran-tagihan/hak-suara": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/iuran/:id/bukti": {
         "benar": [
           "anggota",
@@ -2557,7 +4022,33 @@
           "tamu"
         ]
       },
+      "GET /api/kalender-gabungan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/kalender/tautan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/keanggotaan/keputusan-saya": {
         "benar": [
           "anggota",
           "pengurus",
@@ -2649,6 +4140,19 @@
         ]
       },
       "GET /api/kiriman/saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/kliping": {
         "benar": [
           "anggota",
           "pengurus",
@@ -2817,6 +4321,19 @@
           "tamu"
         ]
       },
+      "GET /api/kotak-aman": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/kta/anggota": {
         "benar": [
           "anggota",
@@ -2907,6 +4424,32 @@
           "tamu"
         ]
       },
+      "GET /api/manfaat": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/manfaat/:id/logo": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/masuk/google": {
         "benar": [
           "tamu",
@@ -2983,7 +4526,46 @@
           "tamu"
         ]
       },
+      "GET /api/meti-wilayah/:kode/kelola": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "GET /api/meti-wilayah/:kode/lengkap": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/meti-wilayah/ajuan/:id/berkas/:n": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/meti-wilayah/ajuan/:id/syarat": {
         "benar": [
           "anggota",
           "pengurus",
@@ -3009,7 +4591,33 @@
           "tamu"
         ]
       },
+      "GET /api/meti-wilayah/arsip/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/meti-wilayah/kit/:nama": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/meti-wilayah/laporan/berkas/:id": {
         "benar": [
           "anggota",
           "pengurus",
@@ -3035,7 +4643,72 @@
           "tamu"
         ]
       },
+      "GET /api/mitra": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/mitra/logo/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/naskah": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/naskah-kebijakan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/naskah-kebijakan/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/naskah-kebijakan/:id/berkas": {
         "benar": [
           "anggota",
           "pengurus",
@@ -3178,7 +4851,98 @@
           "tamu"
         ]
       },
+      "GET /api/pengingat": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/pengingat/ics/:token": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/pengumuman": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/pengurus/bagan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/pengurus/jabatan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/pengurus/jabatan/saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/pengurus/usul": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/pengurus/usul/saya": {
         "benar": [
           "anggota",
           "pengurus",
@@ -3241,6 +5005,188 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "GET /api/persuratan": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/arsip": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/arsip.csv": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/berkas/:id": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/disposisi": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/keluar": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/keluar/:id": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/masuk": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/masuk/:id": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/persetujuan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/serial": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/serial/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/tindakan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/persuratan/wewenang": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
         ]
       },
       "GET /api/pesan": {
@@ -3412,6 +5358,45 @@
           "tamu"
         ]
       },
+      "GET /api/proker": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/proker/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/proker/bukti/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/proyek-dana": {
         "benar": [
           "anggota",
@@ -3501,6 +5486,32 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "GET /api/redaksi/tulisan": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
+        ]
+      },
+      "GET /api/redaksi/tulisan/:id": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
         ]
       },
       "GET /api/riwayat": {
@@ -3606,6 +5617,97 @@
         ],
         "salah": []
       },
+      "GET /api/sekretariat/akun-resmi": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/sekretariat/barang": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/sekretariat/barang/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/sekretariat/laporan": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/sekretariat/laporan/rakit": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/sekretariat/perwakilan": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "GET /api/sekretariat/ringkasan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "GET /api/setoran": {
         "benar": [
           "anggota",
@@ -3697,6 +5799,42 @@
           "tamu"
         ]
       },
+      "GET /api/sponsor": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
+      },
+      "GET /api/sponsor/logo/:id": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
+      },
+      "GET /api/sponsor/proposal/:id": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
+      },
       "GET /api/status": {
         "benar": [
           "tamu",
@@ -3760,6 +5898,18 @@
         "salah": [
           "tamu"
         ]
+      },
+      "GET /api/surat-verifikasi/:kode": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
       },
       "GET /api/surat/:id": {
         "benar": [
@@ -3878,6 +6028,58 @@
           "wilayah"
         ]
       },
+      "GET /api/tulisan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan-saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan-saya/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/tulisan/:slug": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "GET /api/tur": {
         "benar": [
           "anggota",
@@ -3889,6 +6091,201 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "GET /api/unit": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/unit/:kode": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/unit/:kode/foto": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "GET /api/wilayah/admin/acara": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/acara/:id/poster": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/anggota": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/dokumen": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/dokumen/:id/berkas": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/jejak": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/lowongan": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/pendaftaran": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/pendaftaran/:id": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/pengumuman": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/ringkas": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "GET /api/wilayah/admin/tim": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
         ]
       },
       "GET /api/wilayah/berkas/:id": {
@@ -3943,7 +6340,85 @@
           "wilayah"
         ]
       },
+      "PATCH /api/admin/anggota-basis/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/admin/anggota-calon/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "PATCH /api/admin/anggota-meti/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/admin/anggota-putusan/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/admin/arsip/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/admin/galeri/album/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/admin/kliping/:id": {
         "benar": [
           "admin",
           "super"
@@ -3970,6 +6445,19 @@
         ]
       },
       "PATCH /api/admin/meti-wilayah/:kode": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/admin/naskah-kebijakan/:id": {
         "benar": [
           "admin",
           "super"
@@ -4060,6 +6548,32 @@
           "wilayah"
         ]
       },
+      "PATCH /api/calon-pengurus/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/iuran-tagihan/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "PATCH /api/konsultasi/balasan/:bid": {
         "benar": [
           "anggota",
@@ -4084,6 +6598,45 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "PATCH /api/manfaat/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/meti-wilayah/:kode/isu/:id": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "PATCH /api/meti-wilayah/:kode/jabatan/:id": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
         ]
       },
       "PATCH /api/naskah/:ref": {
@@ -4112,6 +6665,32 @@
           "tamu"
         ]
       },
+      "PATCH /api/pengurus/jabatan/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/pengurus/usul/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "PATCH /api/pustaka-unggah/:ref": {
         "benar": [
           "admin",
@@ -4122,6 +6701,19 @@
           "anggota",
           "pengurus",
           "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/redaksi/tulisan/:id": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
           "wilayah"
         ]
       },
@@ -4136,6 +6728,214 @@
           "anggota",
           "kurator",
           "wilayah"
+        ]
+      },
+      "PATCH /api/sekretariat/akun-resmi/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/sekretariat/perwakilan/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PATCH /api/tulisan-saya/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-risalah/:id/ajukan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-risalah/:id/putusan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-ruang": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/acara-ruang/:kode/dokumen": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-ruang/:kode/isi/:bagian": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-ruang/:kode/jawab": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-ruang/:kode/kursi": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-ruang/:kode/lepas": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-ruang/:kode/nilai/:calon/mundur": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-ruang/:kode/risalah": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-ruang/:kode/temu/:id/jawab": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/acara-sponsor/:kode/dari-minat": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/acara-sponsor/:kode/isi/:bagian": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
         ]
       },
       "POST /api/acara/:id/bayar": {
@@ -4190,6 +6990,45 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/akun-massal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/akun-massal/:id/dikirim": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/akun-massal/:id/ulang": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/akun/:id/aktivasi": {
         "benar": [
           "admin",
@@ -4229,7 +7068,98 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/anggota-calon/:id/tautan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/anggota-meti": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/anggota-putusan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/arsip": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/arsip/:id/versi": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/arsip/cocok": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/arsip/label": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/arsip/minta/:id": {
         "benar": [
           "admin",
           "super"
@@ -4333,6 +7263,45 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/galeri/album": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/galeri/album/:id/foto": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/galeri/foto": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/ganti-surel/:id": {
         "benar": [
           "admin",
@@ -4347,6 +7316,32 @@
         ]
       },
       "POST /api/admin/halaman/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/iklan/:id/gambar": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/isian/:id": {
         "benar": [
           "admin",
           "super"
@@ -4424,6 +7419,19 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/kliping": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/klub/:id/:aksi": {
         "benar": [
           "admin",
@@ -4447,6 +7455,19 @@
           "tamu",
           "anggota",
           "pengurus",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/kotak-aman/:id/buka": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
           "wilayah"
         ]
       },
@@ -4476,7 +7497,397 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/meti-wilayah/ajuan/:id/syarat": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/meti-wilayah/ajuan/:id/tahap": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/mitra/:id/logo": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/mitra/masuk/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/acara-ruang": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/acara-ruang/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/adart": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/adart/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/anggota": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/anggota/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/calon": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/calon/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/catatan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/catatan/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/kewajiban": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/kewajiban/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/kliping": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/kliping/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/mitra": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/mitra/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/naskah-kebijakan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/naskah-kebijakan/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/proker": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/proker/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/surat": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/surat/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/wilayah": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/muat/wilayah/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/naskah-kebijakan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/naskah-kebijakan/:id/berkas": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/naskah-kebijakan/:id/izin": {
         "benar": [
           "admin",
           "super"
@@ -4723,6 +8134,32 @@
           "wilayah"
         ]
       },
+      "POST /api/admin/sponsor/:tabel/:id/berkas": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/admin/sponsor/minat/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/admin/suara": {
         "benar": [
           "admin",
@@ -4865,7 +8302,45 @@
         ],
         "salah": []
       },
+      "POST /api/aktivasi/dibuka": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
+      },
       "POST /api/akun/ganti-surel": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/anggota-angka": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/baca/:id": {
         "benar": [
           "anggota",
           "pengurus",
@@ -4892,6 +8367,71 @@
         ]
       },
       "POST /api/berita-meti": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/berkas-resmi/minta": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/calon-pengurus": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/calon-pengurus/:id/tarik": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/calon-pengurus/komitmen/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/calon-pengurus/sk/:sk": {
         "benar": [
           "admin",
           "super"
@@ -4978,6 +8518,18 @@
         "salah": []
       },
       "POST /api/daftar/midtrans/notifikasi": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
+      },
+      "POST /api/daftar/undangan": {
         "benar": [
           "tamu",
           "anggota",
@@ -5288,6 +8840,19 @@
           "tamu"
         ]
       },
+      "POST /api/iklan/tayang": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/ikuti": {
         "benar": [
           "anggota",
@@ -5312,6 +8877,84 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "POST /api/isian": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/isian/:id/berkas": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/isian/:id/tarik": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/isian/massal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/iuran-tagihan/buat": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/iuran-tagihan/teguran": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
         ]
       },
       "POST /api/iuran/bayar-online": {
@@ -5341,6 +8984,32 @@
         ]
       },
       "POST /api/kalender/tautan/cabut": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/keanggotaan/berhenti": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/keanggotaan/keputusan/:id/keberatan": {
         "benar": [
           "anggota",
           "pengurus",
@@ -5587,6 +9256,32 @@
           "tamu"
         ]
       },
+      "POST /api/kotak-aman": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/kotak-aman/:id/buka": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/kta/klaim": {
         "benar": [
           "anggota",
@@ -5636,6 +9331,19 @@
           "super"
         ],
         "salah": []
+      },
+      "POST /api/manfaat": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
       },
       "POST /api/masuk": {
         "benar": [
@@ -5687,6 +9395,123 @@
           "tamu"
         ]
       },
+      "POST /api/meti-wilayah/:kode/angka": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "POST /api/meti-wilayah/:kode/angka/:id/tarik": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "POST /api/meti-wilayah/:kode/arsip": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "POST /api/meti-wilayah/:kode/arsip/:id/tarik": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "POST /api/meti-wilayah/:kode/isu": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "POST /api/meti-wilayah/:kode/isu/:id/tarik": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "POST /api/meti-wilayah/:kode/jabatan": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "POST /api/meti-wilayah/:kode/laporan": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
+      "POST /api/meti-wilayah/:kode/laporan/:id/putus": {
+        "benar": [
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator"
+        ]
+      },
       "POST /api/meti-wilayah/ajuan": {
         "benar": [
           "anggota",
@@ -5713,7 +9538,33 @@
           "tamu"
         ]
       },
+      "POST /api/meti-wilayah/laporan/:id/berkas": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/minat-unit": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/mitra/ajakan": {
         "benar": [
           "anggota",
           "pengurus",
@@ -5934,7 +9785,72 @@
           "tamu"
         ]
       },
+      "POST /api/pengingat/langganan": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/pengumuman/:id/baca": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/pengurus/jabatan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/pengurus/jabatan/:id/komitmen": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/pengurus/usul": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/pengurus/usul/:id/tarik": {
         "benar": [
           "anggota",
           "pengurus",
@@ -5984,6 +9900,253 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "POST /api/persuratan/disposisi/:id": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar/:id/batal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar/:id/berkas": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar/:id/dijawab": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar/:id/kembalikan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar/:id/kirim": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar/:id/kode": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar/:id/nomor": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/keluar/:id/periksa": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/masuk/:id/berkas": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/masuk/:id/disposisi": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/masuk/:id/selesai": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/persetujuan/:id": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/serial": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/templat": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/urai": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/wewenang": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/persuratan/wewenang/:id/cabut": {
+        "benar": [
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin"
         ]
       },
       "POST /api/pesan": {
@@ -6194,6 +10357,45 @@
           "tamu"
         ]
       },
+      "POST /api/proker": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/proker/:id/berkas": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/proker/:id/bukti": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/proyek/:id/dana": {
         "benar": [
           "anggota",
@@ -6257,6 +10459,32 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "POST /api/redaksi/tulisan/:id/koreksi": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah",
+          "admin"
+        ]
+      },
+      "POST /api/redaksi/tulisan/:id/putus": {
+        "benar": [
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "wilayah"
         ]
       },
       "POST /api/riwayat": {
@@ -6428,6 +10656,71 @@
           "tamu"
         ]
       },
+      "POST /api/sekretariat/akun-resmi": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/sekretariat/barang": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/sekretariat/barang/:id/mutasi": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/sekretariat/perwakilan": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/sekretariat/perwakilan/:id/laporan": {
+        "benar": [
+          "pengurus",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "POST /api/setoran": {
         "benar": [
           "anggota",
@@ -6440,6 +10733,18 @@
         "salah": [
           "tamu"
         ]
+      },
+      "POST /api/sponsor/minat": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
       },
       "POST /api/statistik": {
         "benar": [
@@ -6605,6 +10910,32 @@
           "tamu"
         ]
       },
+      "POST /api/tulisan-saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "POST /api/tulisan-saya/:id/kirim": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "POST /api/tur/:tur/selesai": {
         "benar": [
           "anggota",
@@ -6617,6 +10948,31 @@
         "salah": [
           "tamu"
         ]
+      },
+      "POST /api/unit/:kode/foto": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "POST /api/wa/pengingat": {
+        "benar": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": []
       },
       "POST /api/wa/pengumuman": {
         "benar": [
@@ -6642,6 +10998,227 @@
         ],
         "salah": []
       },
+      "POST /api/wilayah/admin/acara/:id": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/data/:id/tarik": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/dokumen/:id": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/halaman/terbit": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/lowongan/:id": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/pendaftaran/:id/setujui": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/pendaftaran/:id/tolak": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/pengumuman": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/pengumuman/:id/cabut": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/admin/tim": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "POST /api/wilayah/kelola": {
+        "benar": [
+          "wilayah"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "admin",
+          "super"
+        ]
+      },
+      "PUT /api/acara-risalah/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "PUT /api/acara-ruang/:kode": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "PUT /api/acara-ruang/:kode/isi/:bagian/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "PUT /api/acara-ruang/:kode/nilai/:calon": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "PUT /api/acara-ruang/:kode/setoran/:unit": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "PUT /api/acara-sponsor/:kode/isi/:bagian/:id": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "PUT /api/acara/:id/tarif": {
         "benar": [
           "admin",
@@ -6655,7 +11232,72 @@
           "wilayah"
         ]
       },
+      "PUT /api/adart/catatan/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PUT /api/adart/kewajiban/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PUT /api/adart/pasal/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PUT /api/adart/versi/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "PUT /api/admin/akun/:id/surel": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PUT /api/admin/iklan/:id": {
         "benar": [
           "admin",
           "super"
@@ -6720,6 +11362,19 @@
           "wilayah"
         ]
       },
+      "PUT /api/admin/mitra/:tabel/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "PUT /api/admin/org/:oid/atur": {
         "benar": [
           "admin",
@@ -6746,6 +11401,19 @@
           "wilayah"
         ]
       },
+      "PUT /api/admin/sponsor/:tabel/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "PUT /api/agenda/:ref": {
         "benar": [
           "admin",
@@ -6757,6 +11425,19 @@
           "pengurus",
           "kurator",
           "wilayah"
+        ]
+      },
+      "PUT /api/anggota-peran/saya": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
         ]
       },
       "PUT /api/berita-meti/:ref/foto": {
@@ -6876,6 +11557,32 @@
           "tamu"
         ]
       },
+      "PUT /api/iuran-tagihan/:id/bukti": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "PUT /api/iuran-tagihan/hak-suara": {
+        "benar": [
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin"
+        ]
+      },
       "PUT /api/konsultasi/:id": {
         "benar": [
           "anggota",
@@ -6915,6 +11622,19 @@
           "tamu"
         ]
       },
+      "PUT /api/manfaat/:id/logo": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
       "PUT /api/naskah/:ref/lampiran": {
         "benar": [
           "admin",
@@ -6928,6 +11648,19 @@
           "wilayah"
         ]
       },
+      "PUT /api/pengingat": {
+        "benar": [
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
       "PUT /api/perkenalan/pilihan": {
         "benar": [
           "anggota",
@@ -6939,6 +11672,58 @@
         ],
         "salah": [
           "tamu"
+        ]
+      },
+      "PUT /api/persuratan/deret/:kode": {
+        "benar": [
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah",
+          "admin"
+        ]
+      },
+      "PUT /api/persuratan/keluar/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PUT /api/persuratan/masuk/:id": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
+        ]
+      },
+      "PUT /api/persuratan/serial/:id/tanggal": {
+        "benar": [
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu",
+          "anggota",
+          "pengurus",
+          "kurator",
+          "wilayah"
         ]
       },
       "PUT /api/profil/saya": {
@@ -6967,160 +11752,56 @@
           "tamu"
         ]
       },
-      "GET /api/redaksi/tulisan": {
+      "PUT /api/proker/:id": {
         "benar": [
+          "anggota",
           "pengurus",
           "kurator",
+          "wilayah",
+          "admin",
+          "super"
+        ],
+        "salah": [
+          "tamu"
+        ]
+      },
+      "PUT /api/sekretariat/laporan/:tahun/:triwulan": {
+        "benar": [
           "admin",
           "super"
         ],
         "salah": [
           "tamu",
           "anggota",
+          "pengurus",
+          "kurator",
           "wilayah"
         ]
       },
-      "GET /api/redaksi/tulisan/:id": {
+      "PUT /api/unit/:kode": {
         "benar": [
-          "pengurus",
-          "kurator",
           "admin",
           "super"
         ],
         "salah": [
           "tamu",
           "anggota",
+          "pengurus",
+          "kurator",
           "wilayah"
         ]
       },
-      "GET /api/tulisan": {
+      "PUT /api/unit/:kode/pimpinan": {
         "benar": [
-          "anggota",
-          "pengurus",
-          "kurator",
-          "wilayah",
-          "admin",
-          "super"
-        ],
-        "salah": [
-          "tamu"
-        ]
-      },
-      "GET /api/tulisan-saya": {
-        "benar": [
-          "anggota",
-          "pengurus",
-          "kurator",
-          "wilayah",
-          "admin",
-          "super"
-        ],
-        "salah": [
-          "tamu"
-        ]
-      },
-      "GET /api/tulisan-saya/:id": {
-        "benar": [
-          "anggota",
-          "pengurus",
-          "kurator",
-          "wilayah",
-          "admin",
-          "super"
-        ],
-        "salah": [
-          "tamu"
-        ]
-      },
-      "GET /api/tulisan/:slug": {
-        "benar": [
-          "anggota",
-          "pengurus",
-          "kurator",
-          "wilayah",
-          "admin",
-          "super"
-        ],
-        "salah": [
-          "tamu"
-        ]
-      },
-      "PATCH /api/redaksi/tulisan/:id": {
-        "benar": [
-          "pengurus",
-          "kurator",
           "admin",
           "super"
         ],
         "salah": [
           "tamu",
           "anggota",
+          "pengurus",
+          "kurator",
           "wilayah"
-        ]
-      },
-      "PATCH /api/tulisan-saya/:id": {
-        "benar": [
-          "anggota",
-          "pengurus",
-          "kurator",
-          "wilayah",
-          "admin",
-          "super"
-        ],
-        "salah": [
-          "tamu"
-        ]
-      },
-      "POST /api/redaksi/tulisan/:id/koreksi": {
-        "benar": [
-          "pengurus",
-          "kurator",
-          "super"
-        ],
-        "salah": [
-          "tamu",
-          "anggota",
-          "wilayah",
-          "admin"
-        ]
-      },
-      "POST /api/redaksi/tulisan/:id/putus": {
-        "benar": [
-          "pengurus",
-          "kurator",
-          "admin",
-          "super"
-        ],
-        "salah": [
-          "tamu",
-          "anggota",
-          "wilayah"
-        ]
-      },
-      "POST /api/tulisan-saya": {
-        "benar": [
-          "anggota",
-          "pengurus",
-          "kurator",
-          "wilayah",
-          "admin",
-          "super"
-        ],
-        "salah": [
-          "tamu"
-        ]
-      },
-      "POST /api/tulisan-saya/:id/kirim": {
-        "benar": [
-          "anggota",
-          "pengurus",
-          "kurator",
-          "wilayah",
-          "admin",
-          "super"
-        ],
-        "salah": [
-          "tamu"
         ]
       }
     },
@@ -7131,22 +11812,30 @@
       "GET /api/masuk/google": "Alur masuk Google (API_PUBLIK).",
       "GET /api/masuk/google/kembali": "Alur masuk Google (API_PUBLIK).",
       "GET /api/saya": "Mengembalikan keadaan sesi untuk tamu maupun anggota (API_PUBLIK).",
+      "GET /api/sponsor": "Halaman sponsor terbuka tanpa login (SISTEM-ISIAN I-9, API_PUBLIK): hanya acara, paket, dan logo berstatus terbit; izin, minat, dan pengisi tidak ikut.",
+      "GET /api/sponsor/logo/:id": "Logo sponsor yang terbit dan berizin (SISTEM-ISIAN I-9, API_SPONSOR_PUBLIK); belum terbit = 404.",
+      "GET /api/sponsor/proposal/:id": "Proposal acara sponsor yang terbit untuk calon sponsor (SISTEM-ISIAN I-9, API_SPONSOR_PUBLIK); belum terbit = 404.",
       "GET /api/status": "Ping kesehatan publik (API_PUBLIK).",
+      "GET /api/surat-verifikasi/:kode": "Pemindai QR surat tanpa akun; kode acak 128 bit, balasan hanya nomor, tanggal, perihal (kosong bila rahasia), status.",
       "POST /api/aktivasi": "Aktivasi lewat tautan bertoken (API_PUBLIK).",
+      "POST /api/aktivasi/dibuka": "Penanda bahwa tautan undangan akun sudah dibuka: hanya pemegang token aktivasi, jawaban selalu sama, batas laju per IP.",
       "POST /api/daftar": "Pendaftaran anggota mandiri 8 Nov 2026, tamu boleh mendaftar/melacak/mengunggah bukti (API_PUBLIK).",
       "POST /api/daftar/bayar-online": "Pendaftaran anggota mandiri 8 Nov 2026, tamu boleh mendaftar/melacak/mengunggah bukti (API_PUBLIK).",
       "POST /api/daftar/bukti": "Pendaftaran anggota mandiri 8 Nov 2026, tamu boleh mendaftar/melacak/mengunggah bukti (API_PUBLIK).",
       "POST /api/daftar/foto": "Pendaftaran anggota mandiri 8 Nov 2026, tamu boleh mendaftar/melacak/mengunggah bukti (API_PUBLIK).",
       "POST /api/daftar/lacak": "Pendaftaran anggota mandiri 8 Nov 2026, tamu boleh mendaftar/melacak/mengunggah bukti (API_PUBLIK).",
       "POST /api/daftar/midtrans/notifikasi": "Pendaftaran anggota mandiri 8 Nov 2026, tamu boleh mendaftar/melacak/mengunggah bukti (API_PUBLIK).",
+      "POST /api/daftar/undangan": "Isian awal pendaftaran bagi pemegang tautan lengkapi data calon anggota: token acak 32 byte berbatas waktu, salah = 404 seragam, batas laju per IP.",
       "POST /api/langganan": "Ajakan newsletter publik, K19 turunan (API_PUBLIK).",
       "POST /api/langganan/berhenti": "Berhenti newsletter bertoken (API_PUBLIK).",
       "POST /api/masuk": "Alur masuk (API_PUBLIK).",
       "POST /api/masuk/totp": "Langkah kedua masuk (API_PUBLIK): sesi belum ada; bukti = tiket 5 menit dari sandi atau Google + kode TOTP atau pemulihan, laju per IP dan per akun.",
+      "POST /api/sponsor/minat": "Formulir minat sponsor dari tamu (SISTEM-ISIAN I-9, API_PUBLIK): persetujuan data pribadi, jebakan bot, 5 per jam per koneksi, balasan seragam.",
+      "POST /api/wa/pengingat": "Pintu bot WhatsApp: tanpa sesi, dijaga rahasia bearer WA_RAHASIA (tests/pengingat.test.mjs).",
       "POST /api/wa/pengumuman": "Tanpa sesi karena dipanggil mesin bot WA; dijaga pintuBot (token bot) di src/wa.js, hanya pengumuman bertanda WA.",
       "POST /api/wa/tanya": "Bot WhatsApp 24 Des (E-18): tanpa sesi, dijaga secret WA_RAHASIA dan batas laju (API_PUBLIK)."
     },
-    "jumlah_minimal": 500,
-    "belum_batas": 2
+    "jumlah_minimal": 824,
+    "belum_batas": 1
   }
 }

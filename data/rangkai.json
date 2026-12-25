@@ -17,6 +17,7 @@
    {"skrip": "scripts/pipa/radar_kabupaten.mjs", "args": ["bangun"], "jadwal": ["mingguan", "manual"]},
    {"skrip": "scripts/pipa/perizinan_indeks.mjs", "jadwal": ["bulanan"]},
    {"skrip": "scripts/pipa/investasi.mjs", "jadwal": ["mingguan", "manual"]},
+   {"skrip": "scripts/pipa/uang_proyek.mjs", "jadwal": ["mingguan", "manual"]},
    {"skrip": "scripts/pipa/analisis_lima.mjs", "jadwal": ["mingguan", "manual"]},
    {"skrip": "scripts/pipa/atlas.mjs", "jadwal": ["mingguan", "manual"]},
    {"skrip": "scripts/pipa/blok_kosong.mjs", "jadwal": ["mingguan", "manual"]},
@@ -125,15 +126,9 @@
    {"skrip": "scripts/pipa/kalender_rilis.mjs", "jadwal": ["harian"]},
    {"skrip": "scripts/pipa/beda_potret.mjs", "jadwal": ["manual"]}
   ]},
-  {"id": "sambung", "syarat": ["data-panen/direktori"], "skrip": [
-   {"skrip": "scripts/pipa/data_direktori.mjs", "jadwal": ["bulanan", "manual"]}
-  ]},
-  {"id": "potret", "syarat": ["data-panen"], "skrip": [
-   {"skrip": "scripts/pipa/potret.mjs", "jadwal": ["bulanan", "manual"]}
-  ]},
-  {"id": "periksa", "syarat": ["data-panen/potret"], "skrip": [
-   {"skrip": "scripts/pipa/potret.mjs", "args": ["--periksa"], "jadwal": ["bulanan", "manual"]}
-  ]},
+  {"id": "sambung", "syarat": ["data-panen/direktori"], "skrip": [{"skrip": "scripts/pipa/data_direktori.mjs", "jadwal": ["bulanan", "manual"]}]},
+  {"id": "potret", "syarat": ["data-panen"], "skrip": [{"skrip": "scripts/pipa/potret.mjs", "jadwal": ["bulanan", "manual"]}]},
+  {"id": "periksa", "syarat": ["data-panen/potret"], "skrip": [{"skrip": "scripts/pipa/potret.mjs", "args": ["--periksa"], "jadwal": ["bulanan", "manual"]}]},
   {"id": "salin", "syarat": ["data-panen/potret/publik"], "skrip": [
    {"skrip": "scripts/pipa/salin_potret.mjs", "args": ["organisasi", "proyek"], "jadwal": ["bulanan", "manual"]},
    {"skrip": "scripts/pipa/orang_gabung.mjs", "jadwal": ["bulanan", "manual"]},
@@ -213,6 +208,7 @@
   "scripts/pipa/statistik_esdm_2025.mjs": "statistik edisi 2025 sekali; edisi baru lewat resmi_heesi.py (S04)",
   "scripts/pipa/topik_karbon_dalam.mjs": "naskah topik ditulis tangan (header skrip)",
   "scripts/pipa/unggah_direktori.mjs": "digantikan unggah_potret.mjs yang dijalankan koordinator",
-  "scripts/pipa/wawasan.mjs": "data/uruguay, data/laut, dan spirulina hasil riset yang sudah diperiksa menjadi public/data; dijalankan saat bahannya berubah"
+  "scripts/pipa/wawasan.mjs": "data/uruguay, data/laut, dan spirulina hasil riset yang sudah diperiksa menjadi public/data; dijalankan saat bahannya berubah",
+  "scripts/pipa/riset_gabung.mjs": "menambah baris baru dari data/riset_lengkap (wilayah kerja panas bumi, penyedia, paten, lowongan, emisi provinsi); dijalankan tangan sesudah hasilnya ditinjau, dan diulang bila berkas sasarannya dibangun ulang"
  }
 }

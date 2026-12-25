@@ -4,11 +4,11 @@
 // Jalankan sesudah angka_kunci.mjs:  node scripts/pipa/beranda.mjs
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
-import { agregat, aktif, terbarukan, kanonik } from '../../public/inti/agregat_proyek.js';
+import { agregat, aktif, terbarukan, kanonik, lewatCod } from '../../public/inti/agregat_proyek.js';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
 export const BATAS = 40 * 1024;
-const BERKAS = ['angka_kunci', 'berita', 'berita_foto', 'regulasi', 'proyek_peristiwa', 'peristiwa_ebt', 'lelang', 'wkp', 'proyek_terpadu', 'wilayah', 'kalender', 'organisasi', 'orang', 'pustaka', 'katalog_data'];
+const BERKAS = ['angka_kunci', 'berita', 'berita_foto', 'regulasi', 'proyek_peristiwa', 'peristiwa_ebt', 'lelang', 'wkp', 'proyek_terpadu', 'wilayah', 'kalender', 'organisasi', 'orang', 'pustaka', 'katalog_data', 'proyek', 'rantai_plts', 'ruang_analisis', 'topik/indeks'];
 export const muat = () => Object.fromEntries(BERKAS.map((f) => [f, JSON.parse(fs.readFileSync(`${AKAR}public/data/${f}.json`, 'utf8'))]));
 const ANGKA = ['bauran_energi_primer', 'pangsa_listrik_terbarukan', 'kapasitas_terbarukan', 'target_ken_2030', 'target_ruptl_2034', 'emisi_listrik', 'proyek_terlacak', 'kapasitas_proyek',
   'kapasitas_surya', 'kapasitas_hidro', 'kapasitas_panas_bumi', 'kapasitas_bayu', 'kapasitas_bioenergi', 'rasio_elektrifikasi', 'regulasi_berlaku'];
@@ -65,6 +65,49 @@ function logo(organisasi) {
   return hasil;
 }
 
+/* Isi katalog untuk beranda pengguna masuk: pelaku per jenis, delapan pintu, proyek terbaru, titik peta, dan cakupan data.
+   Semua dihitung dari berkas yang sama dengan halaman tujuannya; titik memakai proyeksi beranda_peta.mjs. */
+const PETA = { w: 960, h: 364, x0: 94.6, y0: -11.3, x1: 141.4, y1: 6.3 };
+/** Titik [x, y, x, y, ...] pada kanvas peta; titik yang jatuh di piksel yang sama ditulis sekali. */
+const titik = (rows) => [...new Set(rows.filter((r) => r.lng > PETA.x0 && r.lng < PETA.x1 && r.lat > PETA.y0 && r.lat < PETA.y1)
+  .map((r) => Math.round(((r.lng - PETA.x0) / (PETA.x1 - PETA.x0)) * PETA.w) + ',' + Math.round(((PETA.y1 - r.lat) / (PETA.y1 - PETA.y0)) * PETA.h)))].flatMap((x) => x.split(',').map(Number));
+const hitungPer = (arr, f) => { const m = {}; for (const x of arr) { const k = f(x); if (k) m[k] = (m[k] || 0) + 1; } return m; };
+const turun = (m, n = 12) => Object.entries(m).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0])).slice(0, n);
+const perTahun = (m) => Object.entries(m).filter(([k]) => /^\d{4}$/.test(k)).sort((a, b) => a[0].localeCompare(b[0])).slice(-12).map((x) => x[1]);
+const besar = (a, n = 12) => a.filter(Number.isFinite).sort((x, y) => y - x).slice(0, n);
+function katalog(d, rows) {
+  const org = d.organisasi.baris, hidup = rows.filter(aktif), tahun = Number(String(d.proyek_terpadu.dibangun_pada).slice(0, 4));
+  const bobot = (o) => (o.proyek_ids?.length || 0) + (o.berita_ids?.length || 0), adaLogo = (o) => o.logo && fs.existsSync(AKAR + 'public' + o.logo);
+  const jenis = turun(hitungPer(org, (o) => o.kategori?.kode), 99).map(([k, n]) => ({ k, n,
+    logo: org.filter((o) => o.kategori?.kode === k).sort((a, b) => !!adaLogo(b) - !!adaLogo(a) || bobot(b) - bobot(a) || a.nama.localeCompare(b.nama)).slice(0, 4).map((o) => tanpaKosong({ id: o.id, nama: rapi(o.nama).slice(0, 60), logo: adaLogo(o) ? o.logo : null })) }));
+  const profil = new Set(d.proyek.baris.map((p) => p.id)), tgl = (r) => String(r.status_sumber?.tanggal || '');
+  const orgTitik = org.filter((o) => Number.isFinite(o.lokasi?.lat)).map((o) => o.lokasi), proTitik = hidup.filter((r) => Number.isFinite(r.lat) && r.presisi !== 'provinsi');
+  const lewat = rows.filter((r) => lewatCod(r, tahun)), rt = d.rantai_plts, topik = d['topik/indeks'].topik;
+  return {
+    pelaku: { total: org.length, tanpa_jenis: org.filter((o) => !o.kategori?.kode).length, jenis },
+    pintu: {
+      proyek: { n: hidup.length, seri: turun(hitungPer(hidup, (r) => r.tek)).map((x) => x[1]) },
+      wilayah: { n: d.wilayah.baris.length, seri: besar(d.wilayah.baris.map((w) => w.terpasang_mw?.nilai)) },
+      rantai: { n: rt.pabrikan.length, seri: besar(rt.pabrikan.map((p) => p.mwp)) },
+      regulasi: { n: d.regulasi.baris.length, seri: perTahun(hitungPer(d.regulasi.baris, (r) => String(r.tahun))) },
+      direktori: { n: org.length, seri: jenis.map((x) => x.n).slice(0, 12) },
+      pustaka: { n: d.pustaka.baris.length, seri: perTahun(hitungPer(d.pustaka.baris, (x) => String(x.tanggal || '').slice(0, 4))) },
+      topik: { n: topik.length, seri: besar(topik.map((x) => x.hitung?.organisasi || 0)) },
+      analisis: { n: d.ruang_analisis.baris.length, seri: turun(hitungPer(d.ruang_analisis.baris, (x) => x.grup)).map((x) => x[1]) },
+    },
+    proyek_baru: hidup.filter((r) => profil.has(r.id)).sort((a, b) => tgl(b).localeCompare(tgl(a)) || (b.mw || 0) - (a.mw || 0) || a.nama.localeCompare(b.nama)).slice(0, 6)
+      .map((r) => tanpaKosong({ id: r.id, nama: rapi(r.nama), tek: r.tek, status: r.status, mw: r.mw, prov: r.prov, prov_kode: r.prov_kode, tanggal: tgl(r) })),
+    titik: { org: titik(orgTitik), proyek: titik(proTitik), n_org: orgTitik.length, n_proyek: proTitik.length },
+    rantai: { mwp: rt.ringkas.total_mwp, lokal: rt.ringkas.lokal_mwp, ekspor: rt.ringkas.ekspor_mwp },
+    lewat: { n: lewat.length, tek: turun(hitungPer(lewat, (r) => r.tek), 2) },
+    dokumen: { n: d.pustaka.baris.length, jenis: turun(hitungPer(d.pustaka.baris, (x) => x.jenis), 2) },
+    // tanggal tiap kumpulan data, untuk kisi "Data yang tersedia"
+    tanggal: { proyek: d.proyek_terpadu.dibangun_pada, organisasi: d.organisasi.dibangun_pada, orang: d.orang.dibangun_pada, regulasi: d.regulasi.dibangun_pada, dokumen: d.pustaka.dibangun_pada, berita: d.berita.dibangun_pada,
+      agenda: d.kalender.dibangun_pada, lelang: d.lelang.dibangun_pada, wilayah: d.wilayah.dibangun_pada, rantai: rt.dibangun_pada, topik: d['topik/indeks'].dibangun_pada, analisis: d.ruang_analisis.dibangun_pada, dataset: d.katalog_data.dibangun_pada },
+    jumlah: { berita: d.berita.baris.length, agenda: d.kalender.baris.length, lelang: d.lelang.putaran.length },
+  };
+}
+
 /** hariIni: batas agenda mendatang (baris perintah memakai tanggal jalan); bawaan tanggal data. */
 export function bangun(d, hariIni) {
   const hari = ['angka_kunci', 'berita', 'regulasi', 'proyek_terpadu', 'wilayah', 'kalender'].map((f) => d[f].dibangun_pada).filter(Boolean).sort().at(-1);
@@ -83,6 +126,7 @@ export function bangun(d, hariIni) {
       peluang: 'lelang.json (putaran belum berpemenang, dua tahun terakhir) dan wkp.json (status lelang); status menurut sumbernya',
       tahap: 'proyek_terpadu.json, semua status', teknologi: 'proyek_terpadu.json; rencana mencakup izin dan pendanaan; ditunda, dibatalkan, dan belum jelas tidak masuk tiga kolom MW',
       provinsi: 'mw_terpasang dari wilayah.json (tahun di tahun_terpasang); mw_rencana dan n_proyek dari proyek_terpadu.json, proyek tanpa provinsi tidak ikut',
+      katalog: 'organisasi.json, proyek_terpadu.json (proyek aktif; titik hanya yang lokasinya setingkat kabupaten atau lebih rinci), proyek.json, rantai_plts.json, regulasi.json, pustaka.json, topik/indeks.json, ruang_analisis.json',
       agenda: 'kalender.json, yang belum lewat pada tanggal potret dibangun', hitung: 'berkas data masing-masing; dataset dari katalog_data.json', logo: 'organisasi.json, bergilir per kategori',
     },
     angka: ANGKA.map((id) => d.angka_kunci.angka.find((a) => a.id === id)).filter(Boolean),
@@ -102,11 +146,12 @@ export function bangun(d, hariIni) {
       organisasi_per_kategori: perKategori,
     },
     logo: logo(d.organisasi.baris),
+    katalog: katalog(d, rows),
   };
 }
 
 /** E-02: potret publik hanya angka agregat. Baris rinci (berita, peluang, agenda, logo) ada di beranda_rinci.json, di balik login. */
-export const RINCI = ['minggu', 'peluang', 'agenda', 'logo'];
+export const RINCI = ['minggu', 'peluang', 'agenda', 'logo', 'katalog'];
 export function pisah(b) {
   const pilih = (ks) => ({ lapis: b.lapis, dibangun_pada: b.dibangun_pada, asal: Object.fromEntries(Object.entries(b.asal).filter(([k]) => ks(k))), ...Object.fromEntries(Object.entries(b).filter(([k]) => !['lapis', 'dibangun_pada', 'asal'].includes(k) && ks(k))) });
   return { publik: pilih((k) => !RINCI.includes(k)), rinci: pilih((k) => RINCI.includes(k)) };

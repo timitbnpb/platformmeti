@@ -47,4 +47,5 @@ setInterval(() => {
   bot.kirimRingkasan(kirim).catch((e) => log("ringkasan gagal", e.message));
   bot.kirimPengumuman(kirim).catch((e) => log("pengumuman gagal", e.message));
   bot.kirimPengingat(kirim).catch((e) => log("pengingat gagal", e.message));
+  bot.kirimPengingatAcara(kirim).catch((e) => log("pengingat acara gagal", e.message));
 }, 15 * 60 * 1000);

@@ -1,0 +1,4 @@
+/* Tab admin Impor chat: pratinjau foto lampiran di dialog periksa. */
+.ic-pratinjau{display:block;max-width:100%;max-height:60dvh;height:auto;border:1px solid var(--line);border-radius:var(--r)}
+.ic-bagian{margin-top:24px;min-width:0}
+.ic-bagian>.jm-adm-bhd{margin-bottom:12px}

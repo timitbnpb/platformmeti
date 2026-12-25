@@ -1,0 +1,239 @@
+{
+ "lapis": "publik",
+ "dibangun_pada": "2026-12-25",
+ "keterangan": {
+  "id": "Dirangkum dengan kata sendiri dari batang tubuh peraturan; bukan daftar lengkap. Baca pasalnya sebelum bertindak.",
+  "en": "Summarised in our own words from the regulation text; not a complete list. Read the article before acting.",
+  "zh": "根据法规正文用自己的话概括,并非完整清单。行动前请阅读原条文。"
+ },
+ "kewajiban": [
+  {
+   "id": "manajemen-energi-penyedia",
+   "regulasi_id": "pp-33-2023",
+   "pasal": "29",
+   "label": null,
+   "kutip": "dilaporkan kepada Menteri setiap tahun",
+   "judul": {
+    "id": "Laporan manajemen energi penyedia energi",
+    "en": "Energy management report by energy suppliers",
+    "zh": "能源供应方能源管理报告"
+   },
+   "siapa": {
+    "id": "Penyedia energi yang memanfaatkan sumber energi atau energi paling sedikit 6.000 setara ton minyak per tahun.",
+    "en": "Energy suppliers using at least 6,000 tonnes of oil equivalent a year.",
+    "zh": "年用能达到6000吨油当量及以上的能源供应方。"
+   },
+   "kewajiban": {
+    "id": "Menjalankan manajemen energi dan melaporkannya kepada Menteri ESDM.",
+    "en": "Run energy management and report it to the Minister of Energy and Mineral Resources.",
+    "zh": "实施能源管理并向能源与矿产资源部长报告。"
+   },
+   "tenggat": {
+    "id": "Setiap tahun. Pasal ini tidak menyebut tanggal.",
+    "en": "Every year. The article sets no date.",
+    "zh": "每年一次。该条未规定具体日期。"
+   },
+   "ulang": null
+  },
+  {
+   "id": "manajemen-energi-pengguna",
+   "regulasi_id": "pp-33-2023",
+   "pasal": "35",
+   "label": null,
+   "kutip": "dilaporkan kepada Menteri setiap tahun",
+   "judul": {
+    "id": "Laporan manajemen energi pengguna energi",
+    "en": "Energy management report by energy users",
+    "zh": "用能单位能源管理报告"
+   },
+   "siapa": {
+    "id": "Pengguna di sektor transportasi dan industri paling sedikit 4.000 setara ton minyak per tahun, dan bangunan gedung paling sedikit 500 setara ton minyak per tahun (Pasal 31, 32, dan 34).",
+    "en": "Transport and industry users from 4,000 toe a year, and buildings from 500 toe a year (Articles 31, 32 and 34).",
+    "zh": "交通和工业领域年用能4000吨油当量及以上、建筑领域500吨油当量及以上的单位(第31、32、34条)。"
+   },
+   "kewajiban": {
+    "id": "Melaporkan pelaksanaan manajemen energi kepada Menteri ESDM.",
+    "en": "Report energy management to the Minister of Energy and Mineral Resources.",
+    "zh": "向能源与矿产资源部长报告能源管理实施情况。"
+   },
+   "tenggat": {
+    "id": "Setiap tahun. Pasal ini tidak menyebut tanggal.",
+    "en": "Every year. The article sets no date.",
+    "zh": "每年一次。该条未规定具体日期。"
+   },
+   "ulang": null
+  },
+  {
+   "id": "permohonan-plts-atap",
+   "regulasi_id": "permen-esdm-2-2024",
+   "pasal": "14",
+   "label": null,
+   "kutip": "pada bulan Januari atau pada bulan Juli setiap tahunnya",
+   "judul": {
+    "id": "Jendela permohonan PLTS atap",
+    "en": "Rooftop solar application window",
+    "zh": "屋顶光伏申请窗口"
+   },
+   "siapa": {
+    "id": "Calon pelanggan PLTS atap.",
+    "en": "Prospective rooftop solar customers.",
+    "zh": "拟安装屋顶光伏的用户。"
+   },
+   "kewajiban": {
+    "id": "Mengajukan permohonan kepada pemegang izin usaha penyediaan tenaga listrik, dengan tembusan ke dua direktorat jenderal ESDM.",
+    "en": "Apply to the licensed electricity supplier, copying two directorates general of the energy ministry.",
+    "zh": "向持证供电企业提交申请,并抄送能源部两个总司。"
+   },
+   "tenggat": {
+    "id": "Hanya pada bulan Januari atau Juli tiap tahun.",
+    "en": "Only in January or July each year.",
+    "zh": "仅限每年1月或7月。"
+   },
+   "ulang": {
+    "bulan": [
+     1,
+     7
+    ]
+   }
+  },
+  {
+   "id": "usul-kuota-plts-atap",
+   "regulasi_id": "permen-esdm-2-2024",
+   "pasal": "8",
+   "label": null,
+   "kutip": "paling lambat pada bulan Oktober sebelum tahun berjalan",
+   "judul": {
+    "id": "Usulan kuota PLTS atap",
+    "en": "Rooftop solar quota proposal",
+    "zh": "屋顶光伏配额建议"
+   },
+   "siapa": {
+    "id": "Pengusul kuota pengembangan PLTS atap menurut Pasal 7 dan 8.",
+    "en": "The party that proposes rooftop solar quotas under Articles 7 and 8.",
+    "zh": "依第7、8条提出屋顶光伏配额的单位。"
+   },
+   "kewajiban": {
+    "id": "Mengusulkan kuota beserta kajian teknis kepada Direktur Jenderal Ketenagalistrikan.",
+    "en": "Submit the quota with a technical study to the Director General of Electricity.",
+    "zh": "向电力总司长提交配额及技术研究。"
+   },
+   "tenggat": {
+    "id": "Paling lambat Oktober sebelum tahun berjalan.",
+    "en": "By October before the year concerned.",
+    "zh": "最迟于相应年度前一年10月。"
+   },
+   "ulang": {
+    "bulan": [
+     10
+    ]
+   }
+  },
+  {
+   "id": "laporan-plts-atap",
+   "regulasi_id": "permen-esdm-2-2024",
+   "pasal": "36",
+   "label": null,
+   "kutip": "disampaikan secara berkala setiap bulan",
+   "judul": {
+    "id": "Laporan bulanan penggunaan PLTS atap",
+    "en": "Monthly rooftop solar report",
+    "zh": "屋顶光伏月度报告"
+   },
+   "siapa": {
+    "id": "Pemegang izin usaha penyediaan tenaga listrik untuk kepentingan umum.",
+    "en": "Licensed public electricity suppliers.",
+    "zh": "持证公共供电企业。"
+   },
+   "kewajiban": {
+    "id": "Melaporkan jumlah pelanggan, permohonan, kapasitas, serta energi kirim dan terima kepada Menteri lewat Direktur Jenderal EBTKE.",
+    "en": "Report customers, applications, capacity, and exported and imported energy to the Minister through the Director General of new and renewable energy.",
+    "zh": "经新能源总司长向部长报告用户数、申请数、装机容量及上下网电量。"
+   },
+   "tenggat": {
+    "id": "Setiap bulan.",
+    "en": "Every month.",
+    "zh": "每月一次。"
+   },
+   "ulang": {
+    "bulan": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ]
+   }
+  },
+  {
+   "id": "inventarisasi-grk-usaha",
+   "regulasi_id": "perpres-110-2025",
+   "pasal": "14",
+   "label": null,
+   "kutip": "Pelaku Usaha kepada bupati/wali kota, gubernur, atau Menteri Terkait sesuai kewenangan paling lambat bulan Maret",
+   "judul": {
+    "id": "Laporan inventarisasi emisi gas rumah kaca pelaku usaha",
+    "en": "Business greenhouse gas inventory report",
+    "zh": "企业温室气体清单报告"
+   },
+   "siapa": {
+    "id": "Pelaku usaha.",
+    "en": "Businesses.",
+    "zh": "企业经营者。"
+   },
+   "kewajiban": {
+    "id": "Melaporkan hasil inventarisasi emisi kepada bupati atau wali kota, gubernur, atau menteri terkait sesuai kewenangan.",
+    "en": "Report the emissions inventory to the regent or mayor, governor, or relevant minister, by jurisdiction.",
+    "zh": "按管辖权限向县市长、省长或主管部长报告排放清单结果。"
+   },
+   "tenggat": {
+    "id": "Paling lambat bulan Maret setiap tahun.",
+    "en": "By March every year.",
+    "zh": "每年3月底前。"
+   },
+   "ulang": {
+    "bulan": [
+     3
+    ]
+   }
+  },
+  {
+   "id": "inventarisasi-grk-gubernur",
+   "regulasi_id": "perpres-110-2025",
+   "pasal": "14",
+   "label": null,
+   "kutip": "gubernur menyampaikan laporan hasil Inventarisasi Emisi GRK kepada Menteri melalui sistem elektronik paling lambat bulan Juni",
+   "judul": {
+    "id": "Laporan inventarisasi emisi provinsi",
+    "en": "Provincial greenhouse gas inventory report",
+    "zh": "省级温室气体清单报告"
+   },
+   "siapa": {
+    "id": "Gubernur.",
+    "en": "Governors.",
+    "zh": "省长。"
+   },
+   "kewajiban": {
+    "id": "Menyampaikan hasil inventarisasi emisi provinsi kepada Menteri lewat sistem elektronik.",
+    "en": "Submit the provincial inventory to the Minister through the electronic system.",
+    "zh": "通过电子系统向部长报送省级清单。"
+   },
+   "tenggat": {
+    "id": "Paling lambat bulan Juni setiap tahun.",
+    "en": "By June every year.",
+    "zh": "每年6月底前。"
+   },
+   "ulang": {
+    "bulan": [
+     6
+    ]
+   }
+  }
+ ]
+}

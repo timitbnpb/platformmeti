@@ -106,7 +106,7 @@
 .ktav-nama{margin:0;font:700 var(--t-h2)/var(--lh-rapat) var(--display);color:var(--ink);overflow-wrap:anywhere}
 .ktav-dl{display:grid;gap:0;width:100%;margin:0;text-align:left}
 .ktav-dl>div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-top:1px solid var(--line-cell)}
-.ktav-dl dt{color:var(--ink2);font-size:var(--t-kecil)}
+.ktav-dl dt{flex:none;color:var(--ink2);font-size:var(--t-kecil)}
 .ktav-dl dd{margin:0;font-weight:600;color:var(--ink);text-align:right}
 .ktav-catatan{margin:0;font-size:var(--t-kecil);line-height:var(--lh-isi);color:var(--ink2)}
 .ktav-kartu a{color:var(--info);font-weight:600}

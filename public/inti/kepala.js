@@ -70,11 +70,15 @@ function gambarKepala(el, saya) {
   const jalur = location.pathname;
   const kini = rumah(jalur), CARET = '<svg class="jm-caret" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
   const teks = (k) => `<span data-i18n="${k}">${t(k)}</span>`;
-  const butir = (x) => `<a href="${x[0]}"${kini?.jalur === x[0] ? ' aria-current="page"' : ""}>${ikon(x[1], 18)}${teks("ps.h." + kodeHal(x[0]))}</a>`;
-  /* menu dari peta situs: satu grup satu panel, satu subkelompok satu kolom; grup pintu dan akun tidak masuk menu */
+  /* butir menu: ubin ikon, nama, keterangan satu baris (diisi menu_ket.js saat menu didekati); utama = kartu halaman ringkasan grup */
+  const butirHtml = (x, utama) => { const k = kodeHal(x[0]); return `<a class="jm-mn-a${utama ? " jm-mn-utama" : ""}" href="${x[0]}"${kini?.jalur === x[0] ? ' aria-current="page"' : ""}><span class="jm-mn-u jm-mn-w-${k}">${ikon(x[1], utama ? 22 : 18)}</span><span class="jm-mn-t"><b data-i18n="ps.h.${esc(k)}">${t("ps.h." + k)}</b><small data-ket="${esc(k)}"></small></span>${utama ? ikon("panah-kanan", 18) : ""}</a>`; };
+  /* menu dari peta situs: satu grup satu panel. Halaman pertama grup jadi kartu utama; sisa subkelompok pertama mendampinginya bila hanya satu atau dua,
+     selebihnya tiap subkelompok satu bagian berkisi. Panel berbutir sedikit memakai dua lajur. Grup pintu dan akun tidak masuk menu. */
   const tab = `<a class="jm-nav-a" href="/"${kini?.jalur === "/" ? ' aria-current="page"' : ""}>${ikon("beranda", 18)}${teks("ps.g.pintu")}</a>` + SITUS.filter((g) => g.k !== "pintu" && g.k !== "akun").map((g) => {
     const id = "grup-" + g.k, sub = g.sub.map((s) => [s, s.hal.filter((x) => x[2]?.menu !== 0)]).filter(([, h]) => h.length);
-    return `<div class="jm-grup"><button type="button" class="jm-nav-a jm-grup-tbl" aria-expanded="false" aria-controls="${id}"${kini?.grup === g.k ? ' aria-current="true"' : ""}>${ikon(g.ikon, 18)}${teks("ps.g." + g.k)}${CARET}</button><div class="jm-sub" id="${id}" data-kolom="${sub.length}" hidden>${sub.map(([s, h]) => `<div class="jm-sub-k"><p class="jm-sub-j" data-i18n="ps.s.${s.k}">${t("ps.s." + s.k)}</p>${h.map(butir).join("")}</div>`).join("")}</div></div>`;
+    const [utama, ...sisa] = sub[0][1], dekat = sisa.length < 3, bagian = dekat ? sub.slice(1) : [[sub[0][0], sisa], ...sub.slice(1)];
+    const lajur = bagian.reduce((n, [, h]) => n + h.length, 0) > 6 ? 4 : 2;
+    return `<div class="jm-grup"><button type="button" class="jm-nav-a jm-grup-tbl" aria-expanded="false" aria-controls="${id}"${kini?.grup === g.k ? ' aria-current="true"' : ""}>${ikon(g.ikon, 18)}${teks("ps.g." + g.k)}${CARET}</button><div class="jm-sub" id="${id}" data-kolom="${lajur}" hidden><div class="jm-mn-sisi">${butirHtml(utama, true)}${dekat ? sisa.map((x) => butirHtml(x)).join("") : ""}</div><div class="jm-mn-isi">${bagian.map(([s, h]) => `<div class="jm-sub-k${h.length < lajur ? " jm-mn-s" + h.length : ""}"><p class="jm-sub-j" data-i18n="ps.s.${s.k}">${t("ps.s." + s.k)}</p>${h.map((x) => butirHtml(x)).join("")}</div>`).join("")}</div></div></div>`;
   }).join("");
   const b = bahasa();
   const akun = saya.masuk
@@ -104,7 +108,11 @@ function pasangPenangan(el, saya) {
   document.addEventListener("click", (e) => { if (!e.target.closest(".jm-grup")) tutupGrup(); });
   const tutupBhs = () => { const m = el.querySelector("#bahasaMenu"); if (m && !m.hidden) { m.hidden = true; el.querySelector("#bahasa").setAttribute("aria-expanded", "false"); } };
   document.addEventListener("click", (e) => { if (!e.target.closest(".jm-bhs")) tutupBhs(); });
-  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { tutupGrup(); tutupBhs(); } });
+  /* keterangan menu: sekali, saat penunjuk atau fokus pertama kali masuk kepala; gagal = menu tetap terpakai tanpa keterangan */
+  const isiKet = () => { for (const j of ["pointerover", "focusin", "click"]) el.removeEventListener(j, isiKet); import("/inti/menu_ket.js").then((m) => m.isiKeterangan(el.querySelector("#menu"))).catch(() => {}); };
+  for (const j of ["pointerover", "focusin", "click"]) el.addEventListener(j, isiKet);
+  /* Escape: fokus kembali ke tombol grup, tidak hilang bersama panel */
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") { document.activeElement?.closest?.(".jm-sub")?.previousElementSibling?.focus(); tutupGrup(); tutupBhs(); } });
   /* tanpa mengubah hash (beberapa halaman membaca location.hash): pindahkan fokus dan gulir sendiri */
   el.querySelector(".jm-lewati")?.addEventListener("click", (e) => { const s = document.querySelector(".jm-isi-utama"); if (!s) return; e.preventDefault(); s.focus({ preventScroll: true }); s.scrollIntoView(); });
   el.addEventListener("click", (e) => {
@@ -146,7 +154,7 @@ const IK = { kunci: '<rect x="5" y="11" width="14" height="9" rx="2"/><path d="M
   linkedin: '<rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/>', instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/>', atas: '<path d="M12 19V5M5 12l7-7 7 7"/>' };
 /* kaki dari peta situs (E-04: platform ini rumah resminya); ikon dan label sama dengan menu */
 const KOLOM = [
-  ["ps.g.meti", ["/tentang", "/roadmap", "/produk-meti", "/meti-wilayah"]],
+  ["ps.g.meti", ["/tentang", "/roadmap", "/produk-meti", "/meti-wilayah", "/sponsor"]],
   ["ps.g.kabar", ["/berita", "/siaran-pers", "/kalender", "/galeri"]],
   ["ps.g.data", ["/insight", "/ruang-analisis", "/data", "/metode"]],
   ["ps.g.pelaku", ["/direktori", "/proyek", "/regulasi", "/daftar"]],
@@ -177,12 +185,10 @@ async function kakiIsi(kaki, saya) {
   try {
     /* angka milik METI sendiri (pemilik 8 Nov 2026): anggota, METI Wilayah berdiri, pengurus. Bukan proyek/organisasi ekosistem. */
     const ul = kaki.querySelector("#kakiStat"), ambil = (u) => fetch(u).then((x) => (x.ok ? x.json() : null)).catch(() => null);
-    const [mw, pg, kini] = await Promise.all([ambil("/data/meti-wilayah.json"), ambil("/data/pengurus-meti.json"), ambil("/api/meti-wilayah")]);
+    // jumlah anggota hanya dari angka resmi yang ditayangkan admin (SURAT-ANGGOTA-UNIT.md P-10); belum ditayangkan = tidak tampil
+    const [resmi, pg, kini] = await Promise.all([ambil("/api/anggota-angka"), ambil("/data/pengurus-meti.json"), ambil("/api/meti-wilayah")]);
     const tambah = (n, kunci, ik, judul) => { if (Number.isFinite(n) && n > 0) ul.insertAdjacentHTML("beforeend", `<li title="${esc(judul || "")}"><i>${ikon(ik, 18)}</i><b>${angka(n)}</b><span data-i18n="${kunci}">${t(kunci)}</span></li>`); };
-    if (mw) {
-      const anggota = (mw.provinsi || []).reduce((u, x) => u + (x.individu || 0) + (x.organisasi || 0), 0);
-      tambah(anggota, "jm.kaki.anggota", "orang", mw.anggota_sumber?.label);
-    }
+    if (resmi?.angka) tambah(resmi.angka.terdaftar, "jm.kaki.anggota", "orang", resmi.angka.tanggal);
     tambah(kini?.hitung?.berdiri, "jm.kaki.wilayah", "lokasi", kini?.sumber);
     if (pg) tambah(new Set([...Object.values(pg.unit || {}).flat(), ...(pg.bidang || []).flatMap((b) => b.anggota || [])].filter((o) => o?.nama).map((o) => o.nama)).size, "jm.kaki.pengurus_n", "direktori");
   } catch (e) { /* tanpa potret: angka disembunyikan, bukan ditebak */ }
@@ -222,7 +228,7 @@ function lencanaAdmin(kepala, saya) {
 if (typeof window !== "undefined" && !window.__jmPageshow) {
   window.__jmPageshow = true;
   addEventListener("pageshow", (e) => {
-    if (!e.persisted || /^\/$|^\/(masuk|aktivasi|ganti-sandi|daftar|berhenti|langganan|kta\/v\/)/.test(location.pathname)) return;
+    if (!e.persisted || /^\/$|^\/(masuk|aktivasi|ganti-sandi|daftar|berhenti|langganan|sponsor|kta\/v\/)/.test(location.pathname)) return;
     fetch("/api/saya", { credentials: "same-origin", cache: "no-store" }).then((r) => r.json()).then((s) => {
       if (s && s.masuk === false) location.replace("/masuk?ke=" + encodeURIComponent(location.pathname + location.search));
     }).catch(() => {});
@@ -315,7 +321,7 @@ export async function mulaiHalaman() {
   }
   const kepala = document.getElementById("kepala");
   /* halaman akun (masuk, aktivasi, ganti sandi) dan tamu: tanpa menu dan kaki, fokus ke formulir */
-  const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/(langganan.*|index\.html)?$/.test(location.pathname));
+  const fokusAkun = /^\/(masuk|aktivasi|ganti-sandi|berhenti|kta\/v\/)/.test(location.pathname) || (saya?.masuk === false && !saya?.galat && !/^\/(langganan.*|sponsor|index\.html)?$/.test(location.pathname));
   /* server memastikan tidak ada sesi (habis, dicabut, atau baru keluar): KTA offline dan cache akun sebelumnya tidak boleh tertinggal di perangkat ini */
   if (saya?.masuk === false && !saya?.galat) navigator.serviceWorker?.getRegistration().then((r) => r && bersihkanPerangkat()).catch(() => {});
   if (fokusAkun) {

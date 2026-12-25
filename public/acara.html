@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title data-i18n="acr.judul">Ruang acara</title>
+<meta name="description" content="Ruang acara METI: agenda, peserta, bahan sidang, risalah, dan kerja sama tiap acara." data-i18n-attr="content:acr.deskripsi">
+<meta name="theme-color" content="#122B4A">
+<link rel="icon" href="/img/logo-meti-tanda.png" type="image/png">
+<link rel="preload" href="/fonts/inter-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/inti/tema.css">
+<link rel="stylesheet" href="/inti/kepala.css">
+<link rel="stylesheet" href="/inti/gaya.css">
+<link rel="stylesheet" href="/inti/jm.css">
+<link rel="stylesheet" href="/inti/kh.css">
+<link rel="stylesheet" href="/inti/borang.css">
+<link rel="stylesheet" href="/inti/unggah.css">
+<link rel="stylesheet" href="/admin_tabel.css">
+<link rel="stylesheet" href="/unit.css">
+<link rel="stylesheet" href="/inti/ingatkan.css">
+<link rel="stylesheet" href="/acara.css">
+<script src="/tema.js"></script>
+</head>
+<body data-halaman="acara">
+<header class="top" id="kepala"></header>
+<main class="jm-halaman jm-wadah jm-an" id="main">
+<section class="jm-kh jm-kh-satu" id="kh" aria-labelledby="judul">
+  <div class="jm-kh-teks">
+    <p class="jm-kh-ey"><svg class="jm-ik" width="16" height="16" aria-hidden="true" focusable="false"><use href="/img/ikon.svg#i-kalender-bintang"/></svg><span id="ey" data-i18n="acr.ey">Ruang acara</span></p>
+    <h1 id="judul" data-i18n="acr.judul">Ruang acara</h1>
+    <p id="lead" class="jm-kh-lead" data-i18n="acr.lead">Satu tempat untuk agenda, peserta, bahan sidang, risalah, dan kerja sama tiap acara METI.</p>
+  </div>
+</section>
+<div id="isi" aria-live="polite"></div>
+<div id="ruang" hidden>
+  <div id="tabHal"></div>
+  <div id="panelRingkas" class="ac-panel"></div>
+  <div id="panelAgenda" class="ac-panel" hidden></div>
+  <div id="panelPeserta" class="ac-panel" hidden></div>
+  <div id="panelBahan" class="ac-panel" hidden></div>
+  <div id="panelKerja" class="ac-panel" hidden></div>
+  <div id="panelKelola" class="ac-panel" hidden></div>
+</div>
+</main>
+<footer class="jm-kaki" id="kaki"></footer>
+<script type="module" src="/acara.js"></script>
+</body>
+</html>

@@ -24,6 +24,7 @@ export const kontakTampil = (a) => (a && a.kontak_setuju === 1 && (a.kontak_nama
 // akun = yang bertanya: event buatan anggota hanya ada baginya bila tayang dan boleh ia lihat (selain itu null, rute menjawab 404).
 export async function acara(env, req, slug, akun) {
   if (!RE_SLUG.test(slug)) return null;
+  if (slug.startsWith("ruang-")) return akun ? hak.ruangAcara(env, akun, slug) : null;
   if (slug.startsWith("u-")) return (akun && (await hak.eventUsulLihat(env, akun, slug))?.[0]) ?? null;
   const k = await bacaPotret(env, req, "kalender");
   if (!k) throw new Galat("layanan");
@@ -75,7 +76,8 @@ export const rute = {
       hak.baca(env, akun, "event_daftar", { where: { akun_id: akun.id } }), hak.eventHadirSaya(env, akun), hak.eventUsulLihat(env, akun), hak.eventUsulTautan(env, akun),
     ]);
     // Event buatan anggota yang bukan untuk akun ini tidak boleh terlihat keberadaannya, juga lewat pengaturan dan jumlah pendaftar.
-    const lihat = new Set((usul ?? []).map((x) => x.slug)), boleh = (id) => !id.startsWith("u-") || lihat.has(id);
+    const lihat = new Set((usul ?? []).map((x) => x.slug)), ruang = await hak.ruangSlugTerlihat(env, akun);
+    const boleh = (id) => (id.startsWith("u-") ? lihat.has(id) : id.startsWith("ruang-") ? ruang.has(id) : true);
     const atur = semua.filter((a) => boleh(a.event_id)), hitung = Object.fromEntries(Object.entries(hitungSemua).filter(([id]) => boleh(id)));
     // hadir_pada dan URL verifikasi sertifikat (hadir + acara ditutup, sama dengan /tiket); selain itu null.
     const sert = async (d) => { const h = hadir[d.id]; return h?.ditutup && d.status === "terdaftar" ? new URL("/sertifikat/v/" + (await tokenEvent(env, "sert", h)), req.url).href : null; };
@@ -187,18 +189,25 @@ export const rute = {
 
   // POST /api/event/:id/hadir {kode}: admin memindai atau mengetik kode tiket. Dicatat sekali; pindai kedua mengembalikan jam pindai pertama (baru: false).
   // Kode salah, kode acara lain, dan pendaftaran yang dibatalkan = 404 seragam.
+  // Selain admin: hanya panitia pengelola ruang acara, dan hanya untuk event 'ruang-<kode>' ruangnya sendiri (diperiksa sebelum kode tiket disentuh).
   "POST /api/event/:id/hadir": async (req, env, ctx, p) => {
-    const akun = perlu(p, ADM);
+    const akun = perlu(p), adm = ADM.includes(akun.peran);
     const id = p.params.id;
     const b = await bacaBody(req, 512);
     if (!RE_SLUG.test(id)) return gagal("tidak_ditemukan");
+    if (!adm) {
+      if (!id.startsWith("ruang-")) return gagal("dilarang");
+      const h = await hak.ruangHak(env, akun, id.slice(6));
+      if (!h) return gagal("tidak_ditemukan");
+      if (!h.kelola) return gagal("dilarang");
+    }
     if (typeof b.kode !== "string" || b.kode.length > 60) return gagal("masukan_salah", 422);
     if (await lajuHadir(env, akun)) return gagal("laju_terlampaui");
     const d = await daftarDariToken(env, "tiket", b.kode.trim());
     if (!d || d.event_id !== id || d.status !== "terdaftar") return gagal("tidak_ditemukan");
     const tg = await hak.acaraTagihan(env, id, d.akun_id);
     if (tg && !tg.lunas) return json({ galat: "Pembayaran belum lunas.", kode: "belum_lunas" }, 409, PRIVAT);
-    const r = await hak.eventHadirCatat(env, akun, d.id, id);
+    const r = adm ? await hak.eventHadirCatat(env, akun, d.id, id) : await hak.ruangHadirCatat(env, akun, d.id, id);
     if (r === null) return NONAKTIF();
     if (!r) return gagal("tidak_ditemukan");
     return json({ baru: r.baru, hadir_pada: r.hadir_pada, nama: d.nama, jumlah: d.jumlah }, 200, PRIVAT);
@@ -222,7 +231,7 @@ export const rute = {
     const d = await daftarDariToken(env, "sert", p.params.token);
     if (!d || d.status !== "terdaftar" || !d.hadir_pada || !d.ditutup) return gagal("tidak_ditemukan");
     // token sudah cocok: event buatan anggota dibaca tanpa sesi, hanya judul dan tanggalnya
-    const ac = d.event_id.startsWith("u-") ? await hak.eventUsulSertifikat(env, d.event_id) : await acara(env, req, d.event_id);
+    const ac = d.event_id.startsWith("u-") ? await hak.eventUsulSertifikat(env, d.event_id) : d.event_id.startsWith("ruang-") ? await hak.ruangSertifikat(env, d.event_id) : await acara(env, req, d.event_id);
     if (!ac) return gagal("tidak_ditemukan");
     return json({ acara: ac.judul, tanggal: ac.tanggal, nama: d.nama }, 200, PRIVAT);
   },

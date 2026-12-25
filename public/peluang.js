@@ -345,7 +345,7 @@ function isiMetode() {
   const src = PEL.sumber.map((s) => (urlAman(s.url) ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.judul)}</a>` : esc(s.judul))).join("<br>");
   const kartu = LANGKAH.map(([ik, i, w]) => `<li class="jm-pel-lg jm-pel-lg-${w}"><span class="jm-pel-lg-ik">${ikon(ik, 22)}</span><h3>${esc(t("pel.cara.t" + i))}</h3><code>${esc(t("pel.cara.f" + i))}</code><p>${esc(t("pel.cara" + i))}</p><span class="jm-pil jm-pil-est">${esc(t("pel.cara.b" + i))}</span></li>`).join("");
   const kutip = t("pel.kutip.teks", { tgl: tglData() });
-  $("exMetode").innerHTML = exHtml({ id: "", ikon: "metode", topik: t("an.cara"), judulHtml: `${esc(t("an.cara"))} ${estPil()} ${hipPil()}`, tingkat: "h2", isiHtml: `<ol class="jm-pel-lgd">${kartu}</ol>
+  $("exMetode").innerHTML = exHtml({ jendela: true, ikon: "metode", subHtml: `${estPil()} ${hipPil()}`, isiHtml: `<ol class="jm-pel-lgd">${kartu}</ol>
     <section class="jm-pel-celahk"><h3>${ikon("info", 18)}<span>${esc(t("pel.celah.judul"))}</span></h3><ul>${[1, 2, 3, 4].map((i) => `<li>${ikon("peringatan", 16)}<span>${esc(t("pel.data" + i))}</span></li>`).join("")}</ul></section>
     <div class="jm-pel-kutip"><b>${esc(t("pel.kutip"))}</b><span>${esc(kutip)}</span><button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="salin" data-teks="${esc(kutip)}">${ikon("tautan", 16)}<span>${esc(t("pel.kutip.salin"))}</span></button>${sumberHtml(src)}</div>` });
 }

@@ -51,7 +51,7 @@ function terbit(s) {
 }
 function faktor() {
   const f = S.E.faktor || [];
-  return `<details class="kje-cara" open><summary>${esc(t("kj.ba.cara.j"))}</summary><p class="kj-cat">${esc(t("kj.ba.cara.isi"))}</p>
+  return `<details class="kje-cara" data-jendela><summary>${ikon("metode", 16)}<span>${esc(t("bukti.cara"))}</span></summary><p class="kj-cat">${esc(t("kj.ba.cara.isi"))}</p>
     <div class="kj-tabel"><table class="jm-tabel"><thead><tr><th>${esc(t("kj.ba.cara.jenis"))}</th><th>${esc(t("kj.ba.cara.l"))}</th><th>${esc(t("kj.ba.cara.d"))}</th><th></th></tr></thead><tbody>${f.map((x) => `<tr><td><b>${esc(x.teknologi)}</b> <small>${esc(namaBbm(x.jenis))}</small></td><td>${num(x.langsung)}</td><td>${num(x.daur_hidup)}</td><td>${chipSt(x.st)}${chipSrc(x.src_langsung)}</td></tr>`).join("")}</tbody></table></div></details>`;
 }
 function rincian() {

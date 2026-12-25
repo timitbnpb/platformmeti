@@ -1,0 +1,404 @@
+{
+ "berkas": "organisasi.json",
+ "tanggal": "2026-12-25",
+ "baris": [
+  {
+   "id": "en_e375586366",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 42651724,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.ptba.co.id/api/storage/1775031467806-4819740c-1812-45f4-a5d0-520f4a4aebb0.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih diatribusikan",
+      "nilai": 2929957,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.ptba.co.id/api/storage/1775031467806-4819740c-1812-45f4-a5d0-520f4a4aebb0.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 43917063,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.ptba.co.id/api/storage/1775031467806-4819740c-1812-45f4-a5d0-520f4a4aebb0.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://www.ptba.co.id/api/storage/1775031467806-4819740c-1812-45f4-a5d0-520f4a4aebb0.pdf"
+   }
+  },
+  {
+   "id": "p_d3818e1614",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 2030.9,
+      "satuan": "USD juta",
+      "sumber_url": "https://www.indikaenergy.co.id/wp-content/uploads/2026/03/INDY-FS-31-Dec-2025-2.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih diatribusikan",
+      "nilai": 6.03,
+      "satuan": "USD juta",
+      "sumber_url": "https://www.indikaenergy.co.id/wp-content/uploads/2026/03/INDY-FS-31-Dec-2025-2.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 2933.31,
+      "satuan": "USD juta",
+      "sumber_url": "https://www.indikaenergy.co.id/wp-content/uploads/2026/03/INDY-FS-31-Dec-2025-2.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://www.indikaenergy.co.id/wp-content/uploads/2026/03/INDY-FS-31-Dec-2025-2.pdf"
+   }
+  },
+  {
+   "id": "p_a363064837",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 13325492,
+      "satuan": "IDR juta",
+      "sumber_url": "https://investor.wika.co.id/newsroom/Report_WIKA_31_Desember_2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih diatribusikan",
+      "nilai": -9708962,
+      "satuan": "IDR juta",
+      "sumber_url": "https://investor.wika.co.id/newsroom/Report_WIKA_31_Desember_2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 50147085,
+      "satuan": "IDR juta",
+      "sumber_url": "https://investor.wika.co.id/newsroom/Report_WIKA_31_Desember_2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://investor.wika.co.id/newsroom/Report_WIKA_31_Desember_2025.pdf"
+   }
+  },
+  {
+   "id": "en_9babc68051",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 323392000,
+      "satuan": "IDR juta",
+      "sumber_url": "https://r2.astra.co.id/financial-reports/Astra%20Account%20December%202025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih",
+      "nilai": 40205000,
+      "satuan": "IDR juta",
+      "sumber_url": "https://r2.astra.co.id/financial-reports/Astra%20Account%20December%202025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 507366000,
+      "satuan": "IDR juta",
+      "sumber_url": "https://r2.astra.co.id/financial-reports/Astra%20Account%20December%202025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://r2.astra.co.id/financial-reports/Astra%20Account%20December%202025.pdf"
+   }
+  },
+  {
+   "id": "en_a7d55f1484",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 5149425,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.jababeka.com/wp-content/uploads/2026/03/Final-Audited-Report-PT-Kawasan-Industri-Jababeka-Tbk-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih diatribusikan",
+      "nilai": 423198,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.jababeka.com/wp-content/uploads/2026/03/Final-Audited-Report-PT-Kawasan-Industri-Jababeka-Tbk-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 15056220,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.jababeka.com/wp-content/uploads/2026/03/Final-Audited-Report-PT-Kawasan-Industri-Jababeka-Tbk-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://www.jababeka.com/wp-content/uploads/2026/03/Final-Audited-Report-PT-Kawasan-Industri-Jababeka-Tbk-2025.pdf"
+   }
+  },
+  {
+   "id": "pm_129dbx35045",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 990.2,
+      "satuan": "USD juta",
+      "sumber_url": "https://www.vale.com/w/pt-vale-indonesia-strengthens-performance-and-lays-a-solid-foundation-for-sustainable-growth-in-2025",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih",
+      "nilai": 76.1,
+      "satuan": "USD juta",
+      "sumber_url": "https://www.vale.com/w/pt-vale-indonesia-strengthens-performance-and-lays-a-solid-foundation-for-sustainable-growth-in-2025",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://www.vale.com/w/pt-vale-indonesia-strengthens-performance-and-lays-a-solid-foundation-for-sustainable-growth-in-2025"
+   }
+  },
+  {
+   "id": "en_0430061f85",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 553.5,
+      "satuan": "USD juta",
+      "sumber_url": "https://www.listrindo.com/uploads/investor_presentation/file__1772432728__108928ed4f68f2847deb6f2cb1cbc19c.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih",
+      "nilai": 72.1,
+      "satuan": "USD juta",
+      "sumber_url": "https://www.listrindo.com/uploads/investor_presentation/file__1772432728__108928ed4f68f2847deb6f2cb1cbc19c.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 1191.5,
+      "satuan": "USD juta",
+      "sumber_url": "https://www.listrindo.com/uploads/investor_presentation/file__1772432728__108928ed4f68f2847deb6f2cb1cbc19c.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://www.listrindo.com/uploads/investor_presentation/file__1772432728__108928ed4f68f2847deb6f2cb1cbc19c.pdf"
+   }
+  },
+  {
+   "id": "p_ff7a390a42",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 98893003,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.plnnusantarapower.co.id/storage/investor_financial_report/files/HTongiLAJIKKzvWyPU1J9PfVt76OGFJcJ5Iqiqgy.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih",
+      "nilai": 13057644,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.plnnusantarapower.co.id/storage/investor_financial_report/files/HTongiLAJIKKzvWyPU1J9PfVt76OGFJcJ5Iqiqgy.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 357671257,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.plnnusantarapower.co.id/storage/investor_financial_report/files/HTongiLAJIKKzvWyPU1J9PfVt76OGFJcJ5Iqiqgy.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://www.plnnusantarapower.co.id/storage/investor_financial_report/files/HTongiLAJIKKzvWyPU1J9PfVt76OGFJcJ5Iqiqgy.pdf"
+   }
+  },
+  {
+   "id": "p_5a2e7d0c63",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 121368651,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.plnindonesiapower.co.id/storage/filemanager/ARSR/2025/Financial%20Report/Audit%20Report%20PLNIP%2031%20Desember%202025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih",
+      "nilai": 14765737,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.plnindonesiapower.co.id/storage/filemanager/ARSR/2025/Financial%20Report/Audit%20Report%20PLNIP%2031%20Desember%202025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 427035369,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.plnindonesiapower.co.id/storage/filemanager/ARSR/2025/Financial%20Report/Audit%20Report%20PLNIP%2031%20Desember%202025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://www.plnindonesiapower.co.id/storage/filemanager/ARSR/2025/Financial%20Report/Audit%20Report%20PLNIP%2031%20Desember%202025.pdf"
+   }
+  },
+  {
+   "id": "p_a235c21f23",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 8910796,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.ptsmi.co.id/cfind/source/files/financial-statement/lk-audited-pt-smi-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih",
+      "nilai": 2901024,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.ptsmi.co.id/cfind/source/files/financial-statement/lk-audited-pt-smi-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 121325658,
+      "satuan": "IDR juta",
+      "sumber_url": "https://www.ptsmi.co.id/cfind/source/files/financial-statement/lk-audited-pt-smi-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://www.ptsmi.co.id/cfind/source/files/financial-statement/lk-audited-pt-smi-2025.pdf"
+   }
+  },
+  {
+   "id": "p_1848d9c52b",
+   "isi": {
+    "keuangan": [
+     {
+      "tahun": 2025,
+      "metrik": "pendapatan",
+      "nilai": 9666050,
+      "satuan": "IDR juta",
+      "sumber_url": "https://adhi.co.id/wp-content/uploads/2026/07/IKHTISAR-DATA-KEUANGAN-PENTING-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "laba bersih",
+      "nilai": -5596722,
+      "satuan": "IDR juta",
+      "sumber_url": "https://adhi.co.id/wp-content/uploads/2026/07/IKHTISAR-DATA-KEUANGAN-PENTING-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     },
+     {
+      "tahun": 2025,
+      "metrik": "aset",
+      "nilai": 28793940,
+      "satuan": "IDR juta",
+      "sumber_url": "https://adhi.co.id/wp-content/uploads/2026/07/IKHTISAR-DATA-KEUANGAN-PENTING-2025.pdf",
+      "tingkat_bukti": "situs-sendiri",
+      "tanggal": "2026-12-25"
+     }
+    ]
+   },
+   "sumber": {
+    "keuangan": "https://adhi.co.id/wp-content/uploads/2026/07/IKHTISAR-DATA-KEUANGAN-PENTING-2025.pdf"
+   }
+  }
+ ]
+}

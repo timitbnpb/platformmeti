@@ -115,11 +115,11 @@ th[aria-sort="descending"] .jm-urut::after{opacity:1;clip-path:polygon(0 0,100% 
 .jm-tab :is(button,a):hover{background:var(--surface);color:var(--ink)}
 .jm-tab :is(button[aria-selected="true"],a[aria-current="page"]){color:var(--accent);border-bottom-color:var(--accent)}
 .jm-tab :is(button,a):focus-visible{outline:2px solid var(--fokus);outline-offset:-2px}
-/* ---- remah roti tiap halaman (remahHtml di komponen.js) ---- */
+/* ---- remah roti (remahHtml di komponen.js) ---- */
 .jm-remah{width:100%;max-width:var(--maks);margin:0 auto;box-sizing:border-box;padding:14px var(--gut) 0}
 .jm-remah ol{display:flex;align-items:center;gap:6px;margin:0;padding:0;list-style:none;overflow-x:auto;scrollbar-width:none;white-space:nowrap;font:400 var(--t-kecil)/var(--lh-rapat) var(--font);color:var(--ink2)}
-.jm-remah li{display:inline-flex;align-items:center;gap:6px;min-width:0}
-.jm-remah li:last-child{overflow:hidden}
+.jm-remah li{display:inline-flex;align-items:center;gap:6px;flex:none}
+.jm-remah li:last-child{overflow:hidden;flex:initial}
 .jm-remah a{display:inline-flex;align-items:center;gap:6px;min-height:24px;color:var(--ink2);text-decoration:none}
 .jm-remah a:hover{color:var(--accent);text-decoration:underline}
 .jm-remah [aria-current]{overflow:hidden;text-overflow:ellipsis;color:var(--ink);font-weight:600}
@@ -128,7 +128,7 @@ th[aria-sort="descending"] .jm-urut::after{opacity:1;clip-path:polygon(0 0,100% 
 .jm-remah+*>.jm-kh:first-child,.jm-remah+.jm-halaman>:first-child{margin-top:0}
 .jm-remah+.jm-halaman{padding-top:12px}
 @media (max-width:767px){.jm-remah{padding-top:10px}}
-/* ---- subnav antarhalaman (Insight): kolom sama lebar, melebar penuh, menempel di bawah header ---- */
+/* ---- subnav antarhalaman ---- */
 .jm-subnav{position:sticky;top:var(--top);z-index:20;background:var(--card);border-bottom:1px solid var(--line)}
 .jm-subnav .jm-tab{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:0;margin-block:0;max-width:var(--maks);margin-inline:auto;padding-inline:0;border-bottom:0;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none}
 .jm-subnav .jm-tab a{justify-content:center;min-height:52px;padding:0 14px;gap:8px;margin-bottom:0;border-bottom:3px solid transparent;font:600 var(--t-body)/1 var(--font);white-space:nowrap;scroll-snap-align:center}
@@ -153,7 +153,7 @@ th[aria-sort="descending"] .jm-urut::after{opacity:1;clip-path:polygon(0 0,100% 
 .jm-sumber-b:focus-visible{outline:2px solid var(--fokus);outline-offset:2px}
 .jm-sumber-isi{position:absolute;z-index:30;top:calc(100% + 8px);right:0;width:min(360px,80vw);padding:12px 14px;background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:var(--r-sm);box-shadow:var(--shadow-lg);font-size:var(--t-kecil);line-height:var(--lh-isi);text-align:left}
 .jm-sumber-isi a{color:var(--accent);font-weight:600;text-decoration:none}
-/* pemilik 7 Nov 2026: tab dan deretan pilihan membentang ujung ke ujung, lebar item sama, isi di tengah; di HP tetap bisa digulir */
+/* pemilik 7 Nov 2026: tab selebar layar, lebar item sama; di HP bisa digulir */
 @media (min-width:768px){
   .jm-tab{display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
   .jm-tab :is(button,a){justify-content:center}
@@ -485,9 +485,10 @@ main>:is(section,div,article)+:is(section,div,article){margin-top:max(24px,var(-
 .pc-i:empty{display:none}
 .pc-i .jm-ikt,.pc-ik .jm-ikt{width:18px;height:18px}
 .pc-i img,.pc-ik img{width:18px;height:18px;object-fit:contain}
-.pc-t{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pc-t{flex:1;min-width:0;overflow:hidden;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;line-height:1.2}
 .pc-chev{flex:none;width:8px;height:8px;margin-left:auto;border-right:2px solid var(--ink2);border-bottom:2px solid var(--ink2);transform:rotate(45deg) translateY(-2px);transition:transform .15s}
 .pc.on .pc-chev{transform:rotate(225deg) translate(-2px,-1px)}
+@media (max-width:639px){.pc-btn{gap:6px;padding:0 12px 0 10px}}
 .pc-pil{border:1px solid var(--line-ctl);border-radius:var(--r-pil);background:var(--card)}
 .pc-pil::after{display:none}
 .pc-pil>.pc-btn{border:0;background:none;box-shadow:none}

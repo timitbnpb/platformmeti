@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
-import { PARAMETER, ZONA, ebtSepadan, zonaDari } from '../scripts/pipa/captive_power.mjs';
+import { PARAMETER, ZONA, ebtSepadan, zonaDari, pemilikOrg } from '../scripts/pipa/captive_power.mjs';
 import { SMELTER } from '../scripts/panen/smelter_kurasi.mjs';
 import { ringkas } from '../scripts/panen/smelter_comtrade.mjs';
 
@@ -31,6 +31,15 @@ test('captive_power: kawasan terurut menurut emisi dan MW EBT = rumus terbuka', 
     assert.ok(Math.abs(e.total - k.ebt_sepadan_mw.total) <= 1.5, k.id);
     assert.equal(k.peringkat, CP.kawasan.indexOf(k) + 1);
   }
+});
+test('pemilik: logo sendiri menang, lalu logo grup induk berbukti, tanpa bukti tetap inisial; data jadi sinkron', () => {
+  const I = j('data/pemilik_induk.json').baris, ada = () => true;
+  assert.ok(I.every((b) => /^https:\/\//.test(b.sumber_url) && b.tanggal_periksa && b.tingkat_bukti && !/antaranews/.test(b.sumber_url)));
+  const induk = [{ nama: 'PT A', induk_nama: 'Grup B', induk_org_id: 'en_b' }];
+  assert.deepEqual(pemilikOrg('PT A', () => null, induk, ada), { nama: 'PT A', org_id: null, logo: '/img/logo/org/en_b.png', induk_nama: 'Grup B' });
+  assert.equal(pemilikOrg('PT A', () => ({ id: 'x', nama: 'PT A', logo: '/l.png' }), induk, ada).induk_nama, undefined);
+  assert.equal(pemilikOrg('PT C', () => null, induk, ada).logo, null);
+  for (const o of CP.pembangkit.flatMap((p) => p.pemilik_org)) if (o.logo) assert.ok(fs.existsSync(new URL('../public' + o.logo, import.meta.url)), o.logo);
 });
 test('ebtSepadan: surya berfaktor kapasitas rendah butuh MW lebih banyak dari energi yang sama; zonaDari', () => {
   const e = ebtSepadan(8760 * 100);

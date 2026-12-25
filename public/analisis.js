@@ -25,8 +25,10 @@ const sumberPolos = (s) => `${t("an.sumber", { isi: sumberIsi(s) })}, ${t("an.di
 function sumberBaris(s) {
   const isi = sumberIsi(s);
   const u = amanUrl(s.url);
-  const teks = esc(t("an.sumber", { isi }));
-  return `<span>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${teks}</a>` : teks}, ${esc(t("an.diperiksa", { tanggal: tanggal(s.tanggal) }))}</span>`;
+  // penanda data-rj* dibaca jendela bersama (inti/jendela.js): satu butir per sumber, awalan "Sumber:" hanya untuk sitasi
+  const penuh = t("an.sumber", { isi }), awal = penuh.endsWith(isi) ? penuh.slice(0, -isi.length) : "";
+  const teks = (awal ? `<span data-rj-lewat>${esc(awal)}</span>` : "") + esc(awal ? isi : penuh);
+  return `<span data-rj>${u ? `<a href="${esc(u)}" target="_blank" rel="noopener noreferrer">${teks}</a>` : teks}<span data-rj-ket>, ${esc(t("an.diperiksa", { tanggal: tanggal(s.tanggal) }))}</span></span>`;
 }
 
 /* Sumber: ikon info bulat (komponen.js) yang membuka daftar butir sumber bertanggal. */
@@ -35,7 +37,7 @@ export function sumberLipat(daftar, ekstraHtml = "") {
   if (!a.length) return "";
   const tgl = tanggal(a[0].tanggal);
   const label = a.length > 1 ? t("an.sumber_n", { n: a.length, tanggal: tgl }) : t("an.sumber_1", { tanggal: tgl });
-  return `<div class="jm-an-src">${sumberIkon(`<span class="jm-an-srcl">${a.map(sumberBaris).join("")}${ekstraHtml}</span>`, label)}</div>`;
+  return `<div class="jm-an-src">${sumberIkon(`<span class="jm-an-srcl" data-rj-daftar>${a.map(sumberBaris).join("")}${ekstraHtml}</span>`, label)}</div>`;
 }
 export const sumberHtml = (s) => sumberLipat([s]);
 

@@ -1,40 +1,40 @@
 {
  "lapis": "publik",
- "dibangun_pada": "2026-11-07",
- "jumlah": 186,
- "terhubung": 146,
- "kandidat_baru": 40,
+ "dibangun_pada": "2026-12-25",
+ "jumlah": 208,
+ "terhubung": 154,
+ "kandidat_baru": 54,
  "per_kategori": {
+  "produsen/manufaktur": 60,
+  "pengembang": 51,
   "produsen modul surya": 50,
-  "pengembang": 44,
-  "produsen komponen surya": 6,
-  "konsultan": 4,
-  "produsen baterai/komponen": 5,
-  "produsen/manufaktur": 54,
-  "EPC": 32,
-  "lembaga inspeksi/uji": 3,
-  "pembiayaan/lembaga keuangan": 4,
+  "EPC": 36,
+  "konsultan": 9,
   "pemasok komponen surya": 8,
+  "produsen baterai": 8,
+  "produsen komponen surya": 6,
+  "produsen turbin": 6,
+  "produsen baterai/komponen": 5,
+  "O&M/operator": 5,
+  "pembiayaan/lembaga keuangan": 4,
   "distributor": 4,
-  "pembiayaan": 2,
-  "lembaga sertifikasi": 1,
-  "O&M/operator": 4,
-  "PLTS atap/instalasi": 1,
-  "otomasi/kelistrikan": 2,
-  "BESS/penyimpanan": 1,
-  "produsen turbin": 2,
+  "lembaga inspeksi/uji": 3,
   "produsen inverter": 3,
-  "produsen baterai": 8
+  "pembiayaan": 2,
+  "otomasi/kelistrikan": 2,
+  "lembaga sertifikasi": 1,
+  "PLTS atap/instalasi": 1,
+  "BESS/penyimpanan": 1
  },
  "per_teknologi": {
-  "surya": 161,
+  "surya": 162,
   "baterai/penyimpanan": 24,
-  "angin": 7,
+  "panas bumi": 16,
+  "angin": 9,
+  "biogas/biomassa": 9,
+  "hidro": 8,
+  "sampah/WtE": 7,
   "hidrogen": 4,
-  "sampah/WtE": 1,
-  "panas bumi": 11,
-  "hidro": 5,
-  "biogas/biomassa": 1,
   "kendaraan listrik": 2
  },
  "per_keanggotaan": {
@@ -44,44 +44,57 @@
  },
  "per_kategori_x_teknologi": {
   "surya / produsen modul surya": 50,
-  "surya / pengembang": 38,
-  "surya / produsen komponen surya": 6,
-  "surya / konsultan": 4,
-  "baterai/penyimpanan / produsen baterai/komponen": 5,
   "surya / produsen/manufaktur": 41,
-  "surya / EPC": 32,
-  "surya / lembaga inspeksi/uji": 3,
-  "surya / pembiayaan/lembaga keuangan": 4,
-  "angin / pengembang": 5,
-  "hidrogen / pengembang": 3,
-  "sampah/WtE / pengembang": 1,
+  "surya / pengembang": 38,
+  "surya / EPC": 33,
+  "baterai/penyimpanan / produsen/manufaktur": 19,
   "panas bumi / pengembang": 10,
   "surya / pemasok komponen surya": 8,
-  "hidro / pengembang": 3,
+  "baterai/penyimpanan / produsen baterai": 8,
+  "surya / produsen komponen surya": 6,
+  "sampah/WtE / pengembang": 6,
+  "surya / konsultan": 5,
+  "baterai/penyimpanan / produsen baterai/komponen": 5,
+  "angin / pengembang": 5,
+  "surya / pembiayaan/lembaga keuangan": 4,
   "surya / distributor": 4,
+  "panas bumi / O&M/operator": 4,
+  "hidro / EPC": 4,
+  "baterai/penyimpanan / produsen modul surya": 4,
+  "biogas/biomassa / produsen/manufaktur": 4,
+  "surya / lembaga inspeksi/uji": 3,
+  "hidrogen / pengembang": 3,
+  "hidro / pengembang": 3,
   "panas bumi / pembiayaan": 2,
-  "surya / pembiayaan": 2,
   "panas bumi / pembiayaan/lembaga keuangan": 2,
-  "surya / lembaga sertifikasi": 1,
+  "surya / pembiayaan": 2,
   "hidro / O&M/operator": 2,
-  "panas bumi / O&M/operator": 3,
   "surya / O&M/operator": 2,
-  "surya / PLTS atap/instalasi": 1,
-  "baterai/penyimpanan / produsen/manufaktur": 19,
   "surya / otomasi/kelistrikan": 2,
-  "hidro / EPC": 1,
+  "surya / produsen baterai": 2,
+  "angin / produsen/manufaktur": 2,
+  "hidro / konsultan": 2,
+  "biogas/biomassa / EPC": 2,
+  "biogas/biomassa / konsultan": 2,
+  "panas bumi / produsen turbin": 2,
+  "panas bumi / konsultan": 2,
+  "biogas/biomassa / pengembang": 2,
+  "surya / lembaga sertifikasi": 1,
+  "surya / PLTS atap/instalasi": 1,
   "biogas/biomassa / O&M/operator": 1,
   "hidrogen / O&M/operator": 1,
   "kendaraan listrik / produsen/manufaktur": 1,
   "kendaraan listrik / pengembang": 1,
   "surya / BESS/penyimpanan": 1,
-  "baterai/penyimpanan / produsen modul surya": 4,
   "baterai/penyimpanan / produsen inverter": 1,
   "surya / produsen inverter": 1,
-  "baterai/penyimpanan / produsen baterai": 8,
-  "surya / produsen baterai": 2,
-  "angin / produsen/manufaktur": 2,
-  "angin / produsen modul surya": 1
+  "angin / produsen modul surya": 1,
+  "hidro / produsen turbin": 1,
+  "angin / EPC": 1,
+  "angin / konsultan": 1,
+  "angin / produsen turbin": 1,
+  "panas bumi / produsen/manufaktur": 1,
+  "sampah/WtE / produsen/manufaktur": 1
  },
  "sumber": [
   "public/data/organisasi.json",
@@ -283,10 +296,17 @@
    "tingkat_bukti": "media",
    "sumber_isian": {
     "situs": "https://tmai.co.id/",
-    "produk_merek": "https://tmai.co.id/products"
+    "produk_merek": "https://tmai.co.id/products",
+    "kontak_kantor": "https://tmai.co.id/contact"
    },
    "kapasitas_komponen": "modul",
-   "kapasitas_status": "daftar-djebtke"
+   "kapasitas_status": "daftar-djebtke",
+   "kontak_kantor": {
+    "telepon": [
+     "+622140080010"
+    ],
+    "alamat": "Jalan Indraprasta No 6, Kawasan Industri Kendal, Wonorejo, Kaliwungu Kendal, Jawa Tengah 51372"
+   }
   },
   {
    "id": "kand_2faa583af5",
@@ -294,7 +314,15 @@
    "nama": "PT Pura Barutama",
    "kandidat_baru": true,
    "situs": "https://puragroup.com/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "info@puragroup.com"
+    ],
+    "telepon": [
+     "+62291444361"
+    ],
+    "alamat": "Jl. AKBP Agil Kusumadya No. 203, Kudus"
+   },
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -329,7 +357,8 @@
    ],
    "tingkat_bukti": "media",
    "sumber_isian": {
-    "situs": "https://puragroup.com/"
+    "situs": "https://puragroup.com/",
+    "kontak_kantor": "https://puragroup.com/"
    },
    "kapasitas_komponen": "modul",
    "kapasitas_status": "daftar-djebtke"
@@ -931,7 +960,12 @@
    "nama": "PT Azet Surya Lestari",
    "kandidat_baru": true,
    "situs": "https://azetsurya.id/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+62217463860608"
+    ],
+    "alamat": "Jl. Merpati Raya No. 44, Sawah Baru, Bintaro, Tangerang 15413"
+   },
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -966,7 +1000,8 @@
    ],
    "tingkat_bukti": "media",
    "sumber_isian": {
-    "situs": "https://azetsurya.id/"
+    "situs": "https://azetsurya.id/",
+    "kontak_kantor": "https://azetsurya.id/"
    },
    "kapasitas_komponen": "modul",
    "kapasitas_status": "daftar-djebtke"
@@ -1155,7 +1190,12 @@
    "nama": "PT Len Industri (Persero)",
    "kandidat_baru": true,
    "situs": "https://www.len.co.id/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+62225202682"
+    ],
+    "alamat": "Jl. Soekarno Hatta 442 Bandung 40254, Jawa Barat, Indonesia"
+   },
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -1190,7 +1230,8 @@
    ],
    "tingkat_bukti": "media",
    "sumber_isian": {
-    "situs": "https://www.len.co.id/"
+    "situs": "https://www.len.co.id/",
+    "kontak_kantor": "https://www.len.co.id/kontak/"
    },
    "kapasitas_komponen": "modul",
    "kapasitas_status": "daftar-djebtke"
@@ -1244,7 +1285,11 @@
    "nama": "PT Sky Indonesia",
    "kandidat_baru": true,
    "situs": "https://sky.co.id/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+623216817841"
+    ]
+   },
    "proyek_rujukan": [],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
@@ -1283,7 +1328,8 @@
    "tingkat_bukti": "media",
    "sumber_isian": {
     "situs": "https://sky.co.id/",
-    "produk_merek": "https://sky.co.id/product"
+    "produk_merek": "https://sky.co.id/product",
+    "kontak_kantor": "https://sky.co.id/contactus"
    },
    "kapasitas_komponen": "modul",
    "kapasitas_status": "daftar-djebtke"
@@ -2164,7 +2210,15 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://denera.co.id/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "corporate.communication@denera.co.id"
+    ],
+    "telepon": [
+     "+622150822026"
+    ],
+    "alamat": "Graha CIMB Niaga, Lt. 5, Jl. Jend. Sudirman Kav. 58, Jakarta Selatan 12190"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -2239,7 +2293,8 @@
    "tingkat_bukti": "cuplikan",
    "tanggal_periksa": "2026-11-07",
    "sumber_isian": {
-    "situs": "https://denera.co.id/"
+    "situs": "https://denera.co.id/",
+    "kontak_kantor": "https://denera.co.id/kontak"
    }
   },
   {
@@ -2573,7 +2628,12 @@
     "apamsi": null
    },
    "kapasitas_mwp_tahun": null,
-   "proyek_rujukan": [],
+   "proyek_rujukan": [
+    {
+     "id": "gem_geothermal_L100000700144",
+     "nama": "PLTP Rajabasa"
+    }
+   ],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
    "layanan_terdeteksi": [],
@@ -2592,7 +2652,10 @@
     }
    ],
    "tingkat_bukti": "situs-sendiri",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "proyek_rujukan": "https://www.gem.wiki/Rajabasa_geothermal_power_plant"
+   }
   },
   {
    "id": "pt_p_1fec9f73f0",
@@ -2709,7 +2772,11 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "marketing@meitech.co.id"
+    ]
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -2739,7 +2806,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://www.meitech.co.id"
+   }
   },
   {
    "id": "pt_p_214ed0e7e3",
@@ -2754,7 +2824,12 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+622184987154"
+    ],
+    "alamat": "Jl. Sumatra Blok B No. 85, Komplek Jatibening Indah, Jatibening, Pondok Gede, Kota Bekasi"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -2784,7 +2859,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://pradananusaenergi.com/"
+   }
   },
   {
    "id": "pt_p_236f2f34ab",
@@ -2941,7 +3019,15 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://medcopower.co.id/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "corsec.mpi@medcoenergi.com"
+    ],
+    "telepon": [
+     "+62212995330"
+    ],
+    "alamat": "The Energy Building 8th Fl, SCBD Lot 11A, Jl. Jend. Sudirman Kav. 52-53, Jakarta 12190"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -2984,7 +3070,9 @@
    ],
    "tingkat_bukti": "situs-sendiri",
    "tanggal_periksa": "2026-11-07",
-   "sumber_isian": {}
+   "sumber_isian": {
+    "kontak_kantor": "https://medcopower.co.id/"
+   }
   },
   {
    "id": "pt_p_2869285953",
@@ -3256,7 +3344,12 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "marketing@lifewithsun.com"
+    ],
+    "alamat": "Jl. H. Fachrudin No.19, RT.1/RW.7, Kebon Sirih, Tanah Abang, Central Jakarta, DKI Jakarta 10250"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -3286,7 +3379,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://sunenergy.id/"
+   }
   },
   {
    "id": "pt_p_35375c3fcd",
@@ -3301,7 +3397,12 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "humas@icongreen.id"
+    ],
+    "alamat": "PLN ICON PLUS Cawang, Kawasan PLN Cawang, Jl. Mayjen Sutoyo No.1, Cililitan, Kramat Jati, Jakarta"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -3331,7 +3432,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://icongreen.id/elementor-205/"
+   }
   },
   {
    "id": "pt_p_35f4edb8cc",
@@ -3391,7 +3495,12 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+62217291369"
+    ],
+    "alamat": "Jl. Sultan Iskandar Muda Kav.30 RT.008/RW.009, Kel. Kebayoran Lama Selatan Kec. Kebayoran Lama Jakarta Selatan, DKI Jakarta 12240"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -3421,7 +3530,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://iml.co.id/"
+   }
   },
   {
    "id": "pt_p_3ab080c19c",
@@ -3436,7 +3548,12 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+622150992901"
+    ],
+    "alamat": "Jl. Jend. Sudirman Kav. 29-31, 34th, 36th-43rd Floor, Jakarta 12920"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -3466,7 +3583,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://www.pwc.com/id/en/about-us/contact-pwc-indonesia.html"
+   }
   },
   {
    "id": "pt_p_42ff2c8aad",
@@ -3540,7 +3660,12 @@
     "apamsi": null
    },
    "kapasitas_mwp_tahun": null,
-   "proyek_rujukan": [],
+   "proyek_rujukan": [
+    {
+     "id": "gem_geothermal_L100000700146",
+     "nama": "PLTP Rantau Dedap"
+    }
+   ],
    "keanggotaan": [],
    "kebutuhan_dilayani": [],
    "layanan_terdeteksi": [],
@@ -3559,7 +3684,10 @@
     }
    ],
    "tingkat_bukti": "situs-sendiri",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "proyek_rujukan": "https://www.gem.wiki/Rantau_Dedep_geothermal_power_plant"
+   }
   },
   {
    "id": "pt_p_43361f6762",
@@ -3675,7 +3803,14 @@
     "provinsi": null
    },
    "situs": "https://masdar.ae",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "press@masdar.ae"
+    ],
+    "telepon": [
+     "+97126533333"
+    ]
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -3704,7 +3839,10 @@
     }
    ],
    "tingkat_bukti": "situs-sendiri",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://masdar.ae"
+   }
   },
   {
    "id": "pt_p_4edccffadf",
@@ -3722,7 +3860,9 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://belsolar.co.id/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "alamat": "Jl. Kapuk Kamal Kayu Besar No. 14, Penjaringan, Jakarta Utara"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -3755,7 +3895,8 @@
    "tanggal_periksa": "2026-11-07",
    "sumber_isian": {
     "situs": "https://belsolar.co.id/",
-    "lokasi": "https://belsolar.co.id/"
+    "lokasi": "https://belsolar.co.id/",
+    "kontak_kantor": "https://belsolar.co.id/"
    }
   },
   {
@@ -3819,7 +3960,12 @@
     "provinsi": "Jawa Barat"
    },
    "situs": "https://eleskaiatki.com/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+622273512360"
+    ],
+    "alamat": "The Suite @Metro Parahyangan Business Park, Jl. Soekarno Hatta No. 689 Bandung 40286"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -3852,7 +3998,8 @@
    "tanggal_periksa": "2026-11-07",
    "sumber_isian": {
     "situs": "https://eleskaiatki.com/",
-    "lokasi": "https://eleskaiatki.com/"
+    "lokasi": "https://eleskaiatki.com/",
+    "kontak_kantor": "https://eleskaiatki.com/"
    }
   },
   {
@@ -3949,7 +4096,11 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+622139711631"
+    ]
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -3979,7 +4130,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://sesna.id/"
+   }
   },
   {
    "id": "pt_p_5a2e7d0c63",
@@ -4386,7 +4540,14 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "marketing@ppt-indonesia.com"
+    ],
+    "telepon": [
+     "+622287837955"
+    ]
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -4416,7 +4577,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://www.ppt-indonesia.com/"
+   }
   },
   {
    "id": "pt_p_6aa90e3b2d",
@@ -4797,7 +4961,11 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://hit-int.com/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "info@hit-int.com"
+    ]
+   },
    "produk_merek": [
     "Modul Surya / MAGIC"
    ],
@@ -4829,7 +4997,10 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://hit-int.com/"
+   }
   },
   {
    "id": "pt_p_79eb048bbd",
@@ -5115,7 +5286,12 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+62254315001"
+    ],
+    "alamat": "Jl. Amerika I, Kawasan Industri Krakatau, Cilegon 42443 Banten"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -5145,7 +5321,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://www.kce.co.id/en"
+   }
   },
   {
    "id": "pt_p_87d9e75a06",
@@ -5258,7 +5437,15 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "info@primasinergi.co.id"
+    ],
+    "telepon": [
+     "+627615803343"
+    ],
+    "alamat": "Jl. Bakti No.17 A-B, Marpoyan Damai, Pekanbaru, Riau 28292"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -5288,7 +5475,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://primasinergi.co.id/"
+   }
   },
   {
    "id": "pt_p_8e8a5c07cc",
@@ -5849,7 +6039,11 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://www.leinpower.com/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "telepon": [
+     "+622152917485"
+    ]
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -5882,7 +6076,8 @@
    "tanggal_periksa": "2026-11-07",
    "sumber_isian": {
     "situs": "https://www.leinpower.com/",
-    "lokasi": "https://www.leinpower.com/about/"
+    "lokasi": "https://www.leinpower.com/about/",
+    "kontak_kantor": "https://www.leinpower.com"
    }
   },
   {
@@ -6013,7 +6208,9 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://pertaminanre.com/id",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "alamat": "Grha Pertamina, Jl. Medan Merdeka Timur No. 11-13, Jakarta 10110 Indonesia"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -6046,7 +6243,8 @@
    "tanggal_periksa": "2026-11-07",
    "sumber_isian": {
     "situs": "https://pertaminanre.com/id",
-    "lokasi": "https://pertaminanre.com/id/hubungi-kami"
+    "lokasi": "https://pertaminanre.com/id/hubungi-kami",
+    "kontak_kantor": "https://pertaminanre.com/id/hubungi-kami"
    }
   },
   {
@@ -6669,7 +6867,9 @@
     "provinsi": "Banten"
    },
    "situs": "https://jembo.co.id/id/",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "alamat": "Jl. Pajajaran, Kel. Gandasari, Kec. Jatiuwung Tangerang 15137 - Indonesia"
+   },
    "produk_merek": [
     "Modul Surya / JPV"
    ],
@@ -6712,7 +6912,10 @@
    "tingkat_bukti": "resmi",
    "tanggal_periksa": "2026-11-07",
    "kapasitas_komponen": "modul",
-   "kapasitas_status": "daftar-djebtke"
+   "kapasitas_status": "daftar-djebtke",
+   "sumber_isian": {
+    "kontak_kantor": "https://jembo.co.id/id/"
+   }
   },
   {
    "id": "pt_p_bd4e2d9bd2",
@@ -6786,7 +6989,15 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": "https://www.baritorenewables.co.id",
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "corpsec@baritorenewables.co.id"
+    ],
+    "telepon": [
+     "+62215306711"
+    ],
+    "alamat": "Wisma Barito Pacific II, 23rd Floor, Jl. Let. Jend. S. Parman Kav. 60, Jakarta 11410, Indonesia"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -6834,7 +7045,9 @@
    ],
    "tingkat_bukti": "situs-sendiri",
    "tanggal_periksa": "2026-11-07",
-   "sumber_isian": {}
+   "sumber_isian": {
+    "kontak_kantor": "https://www.baritorenewables.co.id"
+   }
   },
   {
    "id": "pt_p_bf350e845a",
@@ -6849,7 +7062,11 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "info@neiraenergy.com"
+    ]
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -6879,7 +7096,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://neiraenergy.com/"
+   }
   },
   {
    "id": "pt_p_c029c82e47",
@@ -6894,7 +7114,15 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "contact@xolare.id"
+    ],
+    "telepon": [
+     "+622122702295"
+    ],
+    "alamat": "Plaza Simatupang Lt.6, Jl. TB Simatupang Kav. IS No.01, Jakarta Selatan 12310"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -6924,7 +7152,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "http://www.xolare.id"
+   }
   },
   {
    "id": "pt_p_c1d3fd4562",
@@ -7062,7 +7293,15 @@
    ],
    "lokasi": null,
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "info@solarion.co"
+    ],
+    "telepon": [
+     "+622158303619"
+    ],
+    "alamat": "CNI Center (C3) 2nd floor, JL. Puri Indah Blok 02 No.1-3, Kembangan, Jakarta 1160, Indonesia"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [],
@@ -7092,7 +7331,10 @@
     }
    ],
    "tingkat_bukti": "kata-pihak",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://solarion.id/"
+   }
   },
   {
    "id": "pt_p_c9b8bffbec",
@@ -10039,7 +10281,16 @@
     "provinsi": "DKI Jakarta"
    },
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "sales@ublix.co.id",
+     "marketing@ublix.co.id"
+    ],
+    "telepon": [
+     "+622152395702"
+    ],
+    "alamat": "Jl. Kamal Raya No. 88A – Menceng Jakarta Barat 11730"
+   },
    "produk_merek": [],
    "sertifikasi": {
     "tkdn": [
@@ -10069,7 +10320,10 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://ublix.co.id/contact/"
+   }
   },
   {
    "id": "pt_tk_8f1a2d3a",
@@ -10261,7 +10515,15 @@
     "provinsi": "Banten"
    },
    "situs": null,
-   "kontak_kantor": null,
+   "kontak_kantor": {
+    "surel": [
+     "cs@birubatt.co.id"
+    ],
+    "telepon": [
+     "+622122667789"
+    ],
+    "alamat": "Jl. Manis Raya No.24, RT.001/RW.004, Manis Jaya, Kec. Jatiuwung, Kota Tangerang, Banten 15136"
+   },
    "produk_merek": [
     "Baterai Lithium / BiruBatt",
     "Baterai Lithium / Birubatt",
@@ -10352,7 +10614,10 @@
     }
    ],
    "tingkat_bukti": "resmi",
-   "tanggal_periksa": "2026-11-07"
+   "tanggal_periksa": "2026-11-07",
+   "sumber_isian": {
+    "kontak_kantor": "https://birubatt.id/"
+   }
   },
   {
    "id": "pt_tk_ae1f2893",
@@ -10845,6 +11110,1122 @@
    ],
    "tingkat_bukti": "resmi",
    "tanggal_periksa": "2026-11-07"
+  },
+  {
+   "id": "kand_03dc2e91b2",
+   "organisasi_id": "en_eb48793c13",
+   "nama": "ANDRITZ Hydro Indonesia",
+   "kandidat_baru": false,
+   "situs": "https://www.andritz.com/hydro-en",
+   "kontak_kantor": {
+    "telepon": [
+     "+62213906929"
+    ],
+    "alamat": "Jl. Talang No. 3, Pegangsaan, Menteng, Jakarta 10320"
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen turbin",
+    "EPC"
+   ],
+   "teknologi": [
+    "hidro"
+   ],
+   "lokasi": {
+    "kota": "Jakarta",
+    "provinsi": "DKI Jakarta"
+   },
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/jakarta-indonesia",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/jakarta-indonesia",
+    "teknologi": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/jakarta-indonesia",
+    "kategori_layanan": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/jakarta-indonesia",
+    "situs": "https://www.andritz.com/hydro-en",
+    "kontak_kantor": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/jakarta-indonesia",
+    "lokasi": "https://www.andritz.com/hydro-en/about-andritz-hydro/locations/jakarta-indonesia"
+   }
+  },
+  {
+   "id": "kand_a5c47741cc",
+   "organisasi_id": null,
+   "nama": "PT Entec Indonesia",
+   "kandidat_baru": true,
+   "situs": "https://entec.co.id/",
+   "kontak_kantor": {
+    "surel": [
+     "info@entec.co.id"
+    ],
+    "telepon": [
+     "+62222032128"
+    ],
+    "alamat": "Jl. Cisatu II No. 10A, Ciumbuleuit, Bandung 40142"
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "EPC",
+    "konsultan"
+   ],
+   "teknologi": [
+    "hidro",
+    "surya",
+    "angin",
+    "biogas/biomassa"
+   ],
+   "lokasi": {
+    "kota": "Bandung",
+    "provinsi": "Jawa Barat"
+   },
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://entec.co.id/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "url": "https://entec.co.id/contact/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://entec.co.id/",
+    "teknologi": "https://entec.co.id/",
+    "kategori_layanan": "https://entec.co.id/",
+    "situs": "https://entec.co.id/",
+    "kontak_kantor": "https://entec.co.id/contact/",
+    "lokasi": "https://entec.co.id/contact/"
+   }
+  },
+  {
+   "id": "kand_80741b3ae1",
+   "organisasi_id": null,
+   "nama": "Heksa Hydro",
+   "kandidat_baru": true,
+   "situs": "https://www.heksahydro.co.id/",
+   "kontak_kantor": {
+    "surel": [
+     "admin@heksahydro.co.id"
+    ],
+    "alamat": "Jl. Soekarno-Hatta KM 12,5, Bandung 40292"
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "EPC",
+    "konsultan"
+   ],
+   "teknologi": [
+    "hidro"
+   ],
+   "lokasi": {
+    "kota": "Bandung",
+    "provinsi": "Jawa Barat"
+   },
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://www.heksahydro.co.id/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://www.heksahydro.co.id/",
+    "teknologi": "https://www.heksahydro.co.id/",
+    "kategori_layanan": "https://www.heksahydro.co.id/",
+    "situs": "https://www.heksahydro.co.id/",
+    "kontak_kantor": "https://www.heksahydro.co.id/",
+    "lokasi": "https://www.heksahydro.co.id/"
+   }
+  },
+  {
+   "id": "kand_9926502651",
+   "organisasi_id": "en_99265x2651",
+   "nama": "Vestas",
+   "kandidat_baru": false,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen turbin"
+   ],
+   "teknologi": [
+    "angin"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://voi.id/en/amp/477685",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://voi.id/en/amp/477685",
+    "teknologi": "https://voi.id/en/amp/477685",
+    "kategori_layanan": "https://voi.id/en/amp/477685"
+   }
+  },
+  {
+   "id": "kand_8a7adde233",
+   "organisasi_id": "en_8a7adde233",
+   "nama": "Toshiba Energy Systems & Solutions",
+   "kandidat_baru": false,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [
+    {
+     "id": "pjb_013",
+     "nama": "PLTP Patuha Unit 2"
+    }
+   ],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen turbin"
+   ],
+   "teknologi": [
+    "panas bumi"
+   ],
+   "lokasi": null,
+   "produk_merek": [
+    "turbin uap",
+    "generator"
+   ],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://asia.toshiba.com/press-release/english/toshiba-wins-another-equipment-order-for-patuha-geothermal-power-plant-in-indonesia/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://asia.toshiba.com/press-release/english/toshiba-wins-another-equipment-order-for-patuha-geothermal-power-plant-in-indonesia/",
+    "teknologi": "https://asia.toshiba.com/press-release/english/toshiba-wins-another-equipment-order-for-patuha-geothermal-power-plant-in-indonesia/",
+    "kategori_layanan": "https://asia.toshiba.com/press-release/english/toshiba-wins-another-equipment-order-for-patuha-geothermal-power-plant-in-indonesia/",
+    "proyek_rujukan": "https://asia.toshiba.com/press-release/english/toshiba-wins-another-equipment-order-for-patuha-geothermal-power-plant-in-indonesia/",
+    "produk_merek": "https://asia.toshiba.com/press-release/english/toshiba-wins-another-equipment-order-for-patuha-geothermal-power-plant-in-indonesia/"
+   }
+  },
+  {
+   "id": "kand_8f3dd6037a",
+   "organisasi_id": "en_8f3dd6037a",
+   "nama": "Mitsubishi Power",
+   "kandidat_baru": false,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [
+    {
+     "id": "pj_0229",
+     "nama": "PLTP Darajat unit 2 dan 3"
+    }
+   ],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen turbin",
+    "O&M/operator"
+   ],
+   "teknologi": [
+    "panas bumi"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://power.mhi.com/news/241028.html",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://power.mhi.com/news/241028.html",
+    "teknologi": "https://power.mhi.com/news/241028.html",
+    "kategori_layanan": "https://power.mhi.com/news/241028.html",
+    "proyek_rujukan": "https://power.mhi.com/news/241028.html"
+   }
+  },
+  {
+   "id": "kand_d41c4a1533",
+   "organisasi_id": "en_d41c4a1533",
+   "nama": "Halliburton",
+   "kandidat_baru": false,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen/manufaktur"
+   ],
+   "teknologi": [
+    "panas bumi"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://www.halliburton.com/en/about-us/press-release/halliburton-awarded-geothermal-project-ks-orka-renewables-indonesia",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://www.halliburton.com/en/about-us/press-release/halliburton-awarded-geothermal-project-ks-orka-renewables-indonesia",
+    "teknologi": "https://www.halliburton.com/en/about-us/press-release/halliburton-awarded-geothermal-project-ks-orka-renewables-indonesia",
+    "kategori_layanan": "https://www.halliburton.com/en/about-us/press-release/halliburton-awarded-geothermal-project-ks-orka-renewables-indonesia"
+   }
+  },
+  {
+   "id": "kand_64b347fbad",
+   "organisasi_id": null,
+   "nama": "PT North Tech Drilling",
+   "kandidat_baru": true,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "konsultan"
+   ],
+   "teknologi": [
+    "panas bumi"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://www.thinkgeoenergy.com/icelandic-north-tech-energy-engages-on-drilling-work-for-pt-geo-dipa-energy-in-indonesia/",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://www.thinkgeoenergy.com/icelandic-north-tech-energy-engages-on-drilling-work-for-pt-geo-dipa-energy-in-indonesia/",
+    "teknologi": "https://www.thinkgeoenergy.com/icelandic-north-tech-energy-engages-on-drilling-work-for-pt-geo-dipa-energy-in-indonesia/",
+    "kategori_layanan": "https://www.thinkgeoenergy.com/icelandic-north-tech-energy-engages-on-drilling-work-for-pt-geo-dipa-energy-in-indonesia/"
+   }
+  },
+  {
+   "id": "kand_5cc60eda13",
+   "organisasi_id": null,
+   "nama": "PT Geoservices",
+   "kandidat_baru": true,
+   "situs": "https://www.geoservices.co.id/",
+   "kontak_kantor": {
+    "surel": [
+     "info@geoservices.co.id"
+    ],
+    "telepon": [
+     "+62218305555"
+    ],
+    "alamat": "Jl. Minangkabau Barat No. 34, Jakarta 12970"
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "konsultan"
+   ],
+   "teknologi": [
+    "panas bumi"
+   ],
+   "lokasi": {
+    "kota": "Jakarta",
+    "provinsi": "DKI Jakarta"
+   },
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://www.geoservices.co.id/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://www.geoservices.co.id/",
+    "teknologi": "https://www.geoservices.co.id/",
+    "kategori_layanan": "https://www.geoservices.co.id/",
+    "situs": "https://www.geoservices.co.id/",
+    "kontak_kantor": "https://www.geoservices.co.id/",
+    "lokasi": "https://www.geoservices.co.id/"
+   }
+  },
+  {
+   "id": "kand_238c5ce20d",
+   "organisasi_id": "en_019951981a",
+   "nama": "KIS Group",
+   "kandidat_baru": false,
+   "situs": "https://kisgroup.net/",
+   "kontak_kantor": {
+    "surel": [
+     "contact@kisgroup.net"
+    ]
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "EPC",
+    "pengembang"
+   ],
+   "teknologi": [
+    "biogas/biomassa"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://kisgroup.net/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://kisgroup.net/",
+    "teknologi": "https://kisgroup.net/",
+    "kategori_layanan": "https://kisgroup.net/",
+    "situs": "https://kisgroup.net/",
+    "kontak_kantor": "https://kisgroup.net/"
+   }
+  },
+  {
+   "id": "kand_fa5d7dea2a",
+   "organisasi_id": null,
+   "nama": "Aiken Kakoki",
+   "kandidat_baru": true,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen/manufaktur"
+   ],
+   "teknologi": [
+    "biogas/biomassa"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://www.petromindo.com/news/article/ptpn-iv-japan-s-aiken-kakoki-accelerate-construction-of-palm-biogas-plant",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://www.petromindo.com/news/article/ptpn-iv-japan-s-aiken-kakoki-accelerate-construction-of-palm-biogas-plant",
+    "teknologi": "https://www.petromindo.com/news/article/ptpn-iv-japan-s-aiken-kakoki-accelerate-construction-of-palm-biogas-plant",
+    "kategori_layanan": "https://www.petromindo.com/news/article/ptpn-iv-japan-s-aiken-kakoki-accelerate-construction-of-palm-biogas-plant"
+   }
+  },
+  {
+   "id": "kand_dd4dded346",
+   "organisasi_id": null,
+   "nama": "PT reNIKOLA Primer Energi",
+   "kandidat_baru": true,
+   "situs": "https://www.renikola.com/",
+   "kontak_kantor": null,
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "pengembang"
+   ],
+   "teknologi": [
+    "biogas/biomassa"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://voi.id/en/amp/514857",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "url": "https://www.renikola.com/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://voi.id/en/amp/514857",
+    "teknologi": "https://voi.id/en/amp/514857",
+    "kategori_layanan": "https://voi.id/en/amp/514857",
+    "situs": "https://www.renikola.com/"
+   }
+  },
+  {
+   "id": "kand_326db38bca",
+   "organisasi_id": null,
+   "nama": "Yayasan Rumah Energi",
+   "kandidat_baru": true,
+   "situs": "https://rumahenergi.org/",
+   "kontak_kantor": {
+    "surel": [
+     "info@rumahenergi.org"
+    ],
+    "telepon": [
+     "+62217821090"
+    ],
+    "alamat": "Jl. Teratai VII Blok E No. 22, Tanjung Barat, Jagakarsa, Jakarta Selatan 12530"
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "konsultan"
+   ],
+   "teknologi": [
+    "biogas/biomassa"
+   ],
+   "lokasi": {
+    "kota": "Jakarta Selatan",
+    "provinsi": "DKI Jakarta"
+   },
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://rumahenergi.org/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://rumahenergi.org/",
+    "teknologi": "https://rumahenergi.org/",
+    "kategori_layanan": "https://rumahenergi.org/",
+    "situs": "https://rumahenergi.org/",
+    "kontak_kantor": "https://rumahenergi.org/",
+    "lokasi": "https://rumahenergi.org/"
+   }
+  },
+  {
+   "id": "kand_fb35ae93e1",
+   "organisasi_id": null,
+   "nama": "PT Basuki Pratama Engineering",
+   "kandidat_baru": true,
+   "situs": "https://basuki.com/",
+   "kontak_kantor": {
+    "surel": [
+     "marketing@basuki.com"
+    ],
+    "telepon": [
+     "+62214603212"
+    ],
+    "alamat": "Gedung Basuki, Jl. Raya Bekasi KM 19 No. 3, Pulogadung, Jakarta 13920"
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen/manufaktur"
+   ],
+   "teknologi": [
+    "biogas/biomassa"
+   ],
+   "lokasi": {
+    "kota": "Jakarta",
+    "provinsi": "DKI Jakarta"
+   },
+   "produk_merek": [
+    "boiler bahan bakar padat"
+   ],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://basuki.com/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://basuki.com/",
+    "teknologi": "https://basuki.com/",
+    "kategori_layanan": "https://basuki.com/",
+    "situs": "https://basuki.com/",
+    "kontak_kantor": "https://basuki.com/",
+    "lokasi": "https://basuki.com/",
+    "produk_merek": "https://basuki.com/"
+   }
+  },
+  {
+   "id": "kand_f37dcefa29",
+   "organisasi_id": null,
+   "nama": "PT Indira Mitra Boiler",
+   "kandidat_baru": true,
+   "situs": "https://www.indiramitraboiler.co.id/",
+   "kontak_kantor": {
+    "surel": [
+     "info@indira.co.id"
+    ],
+    "telepon": [
+     "+622135295874"
+    ]
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen/manufaktur"
+   ],
+   "teknologi": [
+    "biogas/biomassa"
+   ],
+   "lokasi": null,
+   "produk_merek": [
+    "boiler",
+    "thermal oil heater"
+   ],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://www.indiramitraboiler.co.id/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://www.indiramitraboiler.co.id/",
+    "teknologi": "https://www.indiramitraboiler.co.id/",
+    "kategori_layanan": "https://www.indiramitraboiler.co.id/",
+    "situs": "https://www.indiramitraboiler.co.id/",
+    "kontak_kantor": "https://www.indiramitraboiler.co.id/",
+    "produk_merek": "https://www.indiramitraboiler.co.id/"
+   }
+  },
+  {
+   "id": "kand_d819d111b8",
+   "organisasi_id": null,
+   "nama": "PT Gikoko Kogyo Indonesia",
+   "kandidat_baru": true,
+   "situs": "https://gikoko.co.id/",
+   "kontak_kantor": {
+    "surel": [
+     "marketing@gikoko.co.id"
+    ],
+    "alamat": "Jl. Sentul - Citeureup No. 68, Leuwinutug, Citeureup, Kabupaten Bogor, Jawa Barat 16810"
+   },
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen/manufaktur"
+   ],
+   "teknologi": [
+    "biogas/biomassa"
+   ],
+   "lokasi": {
+    "kota": "Kabupaten Bogor",
+    "provinsi": "Jawa Barat"
+   },
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://gikoko.co.id/",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "situs-sendiri",
+   "sumber_isian": {
+    "nama": "https://gikoko.co.id/",
+    "teknologi": "https://gikoko.co.id/",
+    "kategori_layanan": "https://gikoko.co.id/",
+    "situs": "https://gikoko.co.id/",
+    "kontak_kantor": "https://gikoko.co.id/",
+    "lokasi": "https://gikoko.co.id/"
+   }
+  },
+  {
+   "id": "kand_888484f08c",
+   "organisasi_id": null,
+   "nama": "Wangneng Environment Co., Ltd.",
+   "kandidat_baru": true,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [
+    {
+     "id": "pjb_004",
+     "nama": "PSEL Kabupaten Bekasi"
+    }
+   ],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "pengembang"
+   ],
+   "teknologi": [
+    "sampah/WtE"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://industri.kontan.co.id/news/danantara-umumkan-2-perusahaan-china-jadi-pemenang-proyek-pembangkit-sampah",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://industri.kontan.co.id/news/danantara-umumkan-2-perusahaan-china-jadi-pemenang-proyek-pembangkit-sampah",
+    "teknologi": "https://industri.kontan.co.id/news/danantara-umumkan-2-perusahaan-china-jadi-pemenang-proyek-pembangkit-sampah",
+    "kategori_layanan": "https://industri.kontan.co.id/news/danantara-umumkan-2-perusahaan-china-jadi-pemenang-proyek-pembangkit-sampah",
+    "proyek_rujukan": "https://industri.kontan.co.id/news/danantara-umumkan-2-perusahaan-china-jadi-pemenang-proyek-pembangkit-sampah"
+   }
+  },
+  {
+   "id": "kand_71e047195d",
+   "organisasi_id": null,
+   "nama": "Zhejiang Weiming Environment Protection Co., Ltd.",
+   "kandidat_baru": true,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [
+    {
+     "id": "pj_0038",
+     "nama": "Energi asal sampah Denpasar (PSN nomor 154)"
+    },
+    {
+     "id": "pjb_001",
+     "nama": "PSEL Bogor Raya 1"
+    }
+   ],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "pengembang"
+   ],
+   "teknologi": [
+    "sampah/WtE"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    },
+    {
+     "url": "https://industri.kontan.co.id/news/danantara-umumkan-2-perusahaan-china-jadi-pemenang-proyek-pembangkit-sampah",
+     "tingkat_bukti": "situs-sendiri",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "teknologi": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "kategori_layanan": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "proyek_rujukan": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional"
+   }
+  },
+  {
+   "id": "kand_d0e48d58ba",
+   "organisasi_id": "en_8a41127c54",
+   "nama": "Shanghai SUS Environment",
+   "kandidat_baru": false,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [
+    {
+     "id": "pjb_005",
+     "nama": "PSEL Lampung Raya"
+    },
+    {
+     "id": "pjb_007",
+     "nama": "PSEL Surabaya Raya"
+    }
+   ],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "pengembang"
+   ],
+   "teknologi": [
+    "sampah/WtE"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "teknologi": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "kategori_layanan": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "proyek_rujukan": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional"
+   }
+  },
+  {
+   "id": "kand_d6e5a3c083",
+   "organisasi_id": null,
+   "nama": "SUEZ",
+   "kandidat_baru": true,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [
+    {
+     "id": "pjb_003",
+     "nama": "PSEL Medan Raya"
+    }
+   ],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "pengembang"
+   ],
+   "teknologi": [
+    "sampah/WtE"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "teknologi": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "kategori_layanan": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "proyek_rujukan": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional"
+   }
+  },
+  {
+   "id": "kand_bd3dd6d417",
+   "organisasi_id": "in_cd6da9ed54",
+   "nama": "Veolia",
+   "kandidat_baru": false,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [
+    {
+     "id": "pj_0047",
+     "nama": "Energi asal sampah Semarang (PSN nomor 154)"
+    }
+   ],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "pengembang"
+   ],
+   "teknologi": [
+    "sampah/WtE"
+   ],
+   "lokasi": null,
+   "produk_merek": [],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "teknologi": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "kategori_layanan": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional",
+    "proyek_rujukan": "https://katadata.co.id/amp/ekonomi-hijau/ekonomi-sirkular/6a587051c0c4f/peta-pemegang-11-proyek-sampah-jadi-listrik-nasional"
+   }
+  },
+  {
+   "id": "kand_f4d559434c",
+   "organisasi_id": null,
+   "nama": "PT Asiana Technologies",
+   "kandidat_baru": true,
+   "situs": null,
+   "kontak_kantor": null,
+   "proyek_rujukan": [],
+   "keanggotaan": [],
+   "kebutuhan_dilayani": [],
+   "layanan_terdeteksi": [],
+   "jangkauan_layanan": [],
+   "iso_sni_disebut": [],
+   "tanggal_periksa": "2026-12-25",
+   "kategori_layanan": [
+    "produsen/manufaktur"
+   ],
+   "teknologi": [
+    "sampah/WtE"
+   ],
+   "lokasi": null,
+   "produk_merek": [
+    "mesin RDF"
+   ],
+   "sertifikasi": {
+    "tkdn": [],
+    "tkdn_persen_terbaik": null,
+    "apamsi": null
+   },
+   "kapasitas_mwp_tahun": null,
+   "sumber": [
+    {
+     "url": "https://disway.id/read/960678/disway.id",
+     "tingkat_bukti": "media",
+     "tanggal": "2026-12-25"
+    }
+   ],
+   "tingkat_bukti": "media",
+   "sumber_isian": {
+    "nama": "https://disway.id/read/960678/disway.id",
+    "teknologi": "https://disway.id/read/960678/disway.id",
+    "kategori_layanan": "https://disway.id/read/960678/disway.id",
+    "produk_merek": "https://disway.id/read/960678/disway.id"
+   }
   }
  ]
 }

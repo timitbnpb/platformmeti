@@ -131,6 +131,13 @@ async function ambil(b) {
   kamus[b] = Object.assign({}, ...bagian);
 }
 
+/** Kamus modul yang dimuat saat dibuka (KAMUS_MALAS di bangun.mjs), diambil bersama modulnya. Tanpa langkah terbit kamusnya sudah penuh, jadi tidak ada yang diambil. */
+export async function kamusMalas(modul) {
+  const u = JSON.parse(document.documentElement.dataset.kamusMalas || "{}")[modul];
+  if (!u || !potongan || potongan.id.includes(u.id)) return;
+  for (const b of BAHASA) potongan[b].push(u[b]);   // bahasa yang dipilih kemudian ikut membawanya
+  await Promise.all(BAHASA.filter((b) => Object.keys(kamus[b]).length).map(ambil));
+}
 /** Kamus utuh lebih dulu: dipakai sebelum modul yang teksnya tidak dibawa kamus halaman (HANYA di scripts/mesin/bangun.mjs). */
 export async function kamusPenuh() {
   if (!potongan) return;

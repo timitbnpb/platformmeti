@@ -63,6 +63,10 @@ export async function eventDaftarUntukToken(env, daftarId) {
 // false = pendaftaran tidak aktif atau bukan milik acara itu (ditolak trigger event_hadir_sah).
 export async function eventHadirCatat(env, akun, daftarId, eventId) {
   gEventAdm(akun);
+  return hadirCatat(env, akun, daftarId, eventId);
+}
+// Tanpa penjaga peran: pemanggil (eventHadirCatat, ruangHadirCatat di ruang_acara.js) WAJIB sudah memeriksa haknya. Tidak diekspor ulang oleh hak.js.
+export function hadirCatat(env, akun, daftarId, eventId) {
   return tanpaTabel(async () => {
     let ins;
     try { ins = await env.DB.prepare("INSERT OR IGNORE INTO event_hadir (daftar_id, event_id, oleh) VALUES (?, ?, ?)").bind(Number(daftarId), String(eventId), akun.id).run(); }

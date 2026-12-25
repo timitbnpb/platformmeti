@@ -89,7 +89,7 @@ async function mulai() {
     : khFaktaHtml([{ ikon: "proyek", label: t("kh.jenis"), nilai: label("pj.tek.", r.tek) }, { ikon: "peta", label: t("kh.lokasi"), nilai: [kab, r.prov].filter(Boolean).join(", ") }]);
   const wadah = (x) => "<div class=\"tp-wadah\" id=\"tp" + x + "\"></div>";
   akar.innerHTML = kepalaHtml({ avatar: `<span class="pf-av pf-av-tek">${ikonTek(r.tek)}</span>`, nama: r.nama, pil, meta, sisi })
-    + `<div class="pf-bagian">${lokasi}${wadah("Tapak")}${wadah("Analisis")}` + sebaranHtml
+    + `<div class="pf-bagian">${lokasi}${wadah("Uang")}${wadah("Tapak")}${wadah("Analisis")}` + sebaranHtml
     + seksi({ id: "pihak", ik: "orang", topik: t("pf.ey.pihak"), judulHtml: esc(t("pf.j.pihak")), isiHtml: pihakHtml, csv: true, sumber })
     + pk.html + dataBaru + '<div id="tlLain" class="jm-hantu"></div>'
     + seksi({ id: "program", ik: "regulasi", topik: t("pf.ey.program"), judulHtml: hlHtml("pf.j.program", angka(programs.length)), isiHtml: kartuProgram(programs.map((g) => ({ g }))), csv: false, sumber })
@@ -101,7 +101,7 @@ async function mulai() {
     + wadah("Serupa") + terkait + wadah("Rapor")
     + seksi({ id: "sumber", ik: "tautan", topik: t("pf.ey.sumber"), judulHtml: esc(t("pf.j.sumber")), isiHtml: tabelSumber(p.sumber, new Map(ber.baris.map((b) => [b.url, b.judul]))), csv: true, sumber })
     + `</div>`;
-  akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", `<p class="pf-koreksi jm-ikon-saja">${tombolKoreksi({ entitas: "proyek", id, nama: r.nama })} ${tombolIkuti({ jenis: "proyek", id, nama: r.nama })}</p>`);
+  akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", `<p class="pf-koreksi jm-ikon-saja">${tombolKoreksi({ entitas: "proyek", id, nama: r.nama })} <a class="jm-tbl jm-tbl-kecil" href="/isi-data?jenis=proyek&amp;ubah=${esc(encodeURIComponent(id))}">${ikon("tabel", 16)}<span data-i18n="is.betulkan">${esc(t("is.betulkan"))}</span></a> ${tombolIkuti({ jenis: "proyek", id, nama: r.nama })}</p>`);
   akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", diperbaruiHtml({ jenis: "proyek", id, nama: r.nama, tgl: dibangun }));
   /* pil "diduga macet" (G45-508): menyusul, tidak menahan render profil */
   import("/macet.js").then((m) => m.pilMacetProfil(id)).then((h) => { if (h) akar.querySelector(".pf-kepala-teks")?.insertAdjacentHTML("beforeend", h); }).catch(() => {});
@@ -112,6 +112,7 @@ async function mulai() {
   const el = (x) => document.getElementById("tp" + x), baris = terpadu?.baris || [];
   const bdg = [id, ...serupa(baris, id, 3).map((x) => x.id)].map(encodeURIComponent).join(",");
   akar.querySelector(".pf-koreksi")?.insertAdjacentHTML("beforeend", ` <a class="jm-tbl jm-tbl-kecil" href="/banding?m=pro&j=${esc(bdg)}">${ikon("analisis", 16)}<span data-i18n="tp.banding">${esc(t("tp.banding"))}</span></a>`);
+  import("/uang_proyek.js").then((m) => m.pasangKartu(el("Uang"), id)).catch(() => {}); // kartu uang (UP-06), dimuat malas
   pasangTapak(el("Tapak"), id);
   const kodeProv = baris.find((x) => x.id === id)?.prov_kode;
   if (kodeProv) tanamAnalisis(el("Analisis"), [["status-teknologi", { provinsi: kodeProv }]]);

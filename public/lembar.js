@@ -8,6 +8,7 @@ import { exHtml, pilihHtml, pasangAngkaLain } from "/inti/komponen.js";
 import { buktiHtml, estPil } from "/inti/bukti.js";
 import { butirLembar, teksSalin } from "/inti/lembar_teks.js";
 import { tombolPosterHtml } from "/inti/poster_hitung.js";
+import { REF as REF_RESMI, gambarResmi, salinResmi } from "/lembar_resmi.js";
 
 const akar = document.getElementById("lbIsi");
 const S = { d: null, ref: new URLSearchParams(location.search).get("j") || "indonesia", kutip: bahasaData() };
@@ -31,6 +32,7 @@ function kartuHtml(x) {
 
 function rangka() {
   const opsi = S.d.lembar.toSorted((a, z) => URUT.indexOf(a.jenis) - URUT.indexOf(z.jenis) || namaL(a).localeCompare(namaL(z), "id")).map((l) => [l.ref, namaL(l), "", undefined, t("lb.jenis." + l.jenis)]);
+  opsi.unshift([REF_RESMI, t("lbr.pilih"), "", undefined, t("lb.jenis.nasional")]); // lembar angka resmi (K-8): angka yang paling sering diminta
   akar.innerHTML = `<div class="lb-bar"><div class="jm-medan"><span class="lb-bar-l" id="lbPilihL">${esc(t("lb.pilih"))}</span>${pilihHtml({ id: "lbPilih", ikon: "ringkasan", label: t("lb.pilih"), opsi, nilai: S.ref })}</div>
       <button type="button" class="jm-tbl" id="lbCetak">${ikon("pdf", 16)}<span>${esc(t("lb.cetak"))}</span></button></div>
     <div id="lbLembar"></div>`;
@@ -40,6 +42,7 @@ function rangka() {
 function gambar() {
   const el = akar.querySelector("#lbLembar"), l = lembar();
   if (!el) return;
+  if (S.ref === REF_RESMI) { gambarResmi(el); return; }
   if (!l) { el.innerHTML = kosongHtml("lb.tak_ada"); return; }
   const b = bahasaData(), f = fUntuk(b), butir = butirLembar(l, b, f);
   document.title = t("lb.title_n", { nama: namaL(l) });
@@ -83,6 +86,8 @@ akar.addEventListener("change", (e) => {
 akar.addEventListener("click", (e) => {
   const k = e.target.closest("[data-kutip]");
   if (k) { S.kutip = k.dataset.kutip; for (const b of k.parentElement.children) b.setAttribute("aria-pressed", String(b === k)); isiKutip(); return; }
+  const sr = e.target.closest("[data-salin]");
+  if (sr) { salinResmi(sr); return; }
   const s = e.target.closest("#lbSalin");
   if (s) { salin(s); return; }
   if (e.target.closest("#lbCetak")) print();
