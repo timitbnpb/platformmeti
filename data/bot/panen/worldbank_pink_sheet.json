@@ -1,0 +1,2159 @@
+{
+ "sumber": "World Bank Commodity Price Data (Pink Sheet)",
+ "lisensi": "CC BY 4.0",
+ "url": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx",
+ "diambil": "2026-12-25",
+ "satuan": "USD nominal: ton (aluminium, tembaga, nikel), troy oz (perak), dmt (bijih besi)",
+ "deret": {
+  "aluminium": [
+   {
+    "periode": "2018-01",
+    "nilai": 2210
+   },
+   {
+    "periode": "2018-02",
+    "nilai": 2182
+   },
+   {
+    "periode": "2018-03",
+    "nilai": 2069
+   },
+   {
+    "periode": "2018-04",
+    "nilai": 2255
+   },
+   {
+    "periode": "2018-05",
+    "nilai": 2300
+   },
+   {
+    "periode": "2018-06",
+    "nilai": 2238
+   },
+   {
+    "periode": "2018-07",
+    "nilai": 2082
+   },
+   {
+    "periode": "2018-08",
+    "nilai": 2052
+   },
+   {
+    "periode": "2018-09",
+    "nilai": 2026
+   },
+   {
+    "periode": "2018-10",
+    "nilai": 2030
+   },
+   {
+    "periode": "2018-11",
+    "nilai": 1939
+   },
+   {
+    "periode": "2018-12",
+    "nilai": 1920
+   },
+   {
+    "periode": "2019-01",
+    "nilai": 1854
+   },
+   {
+    "periode": "2019-02",
+    "nilai": 1863
+   },
+   {
+    "periode": "2019-03",
+    "nilai": 1871
+   },
+   {
+    "periode": "2019-04",
+    "nilai": 1845
+   },
+   {
+    "periode": "2019-05",
+    "nilai": 1781
+   },
+   {
+    "periode": "2019-06",
+    "nilai": 1756
+   },
+   {
+    "periode": "2019-07",
+    "nilai": 1797
+   },
+   {
+    "periode": "2019-08",
+    "nilai": 1741
+   },
+   {
+    "periode": "2019-09",
+    "nilai": 1754
+   },
+   {
+    "periode": "2019-10",
+    "nilai": 1726
+   },
+   {
+    "periode": "2019-11",
+    "nilai": 1775
+   },
+   {
+    "periode": "2019-12",
+    "nilai": 1771
+   },
+   {
+    "periode": "2020-01",
+    "nilai": 1773
+   },
+   {
+    "periode": "2020-02",
+    "nilai": 1688
+   },
+   {
+    "periode": "2020-03",
+    "nilai": 1611
+   },
+   {
+    "periode": "2020-04",
+    "nilai": 1460
+   },
+   {
+    "periode": "2020-05",
+    "nilai": 1466
+   },
+   {
+    "periode": "2020-06",
+    "nilai": 1569
+   },
+   {
+    "periode": "2020-07",
+    "nilai": 1644
+   },
+   {
+    "periode": "2020-08",
+    "nilai": 1737
+   },
+   {
+    "periode": "2020-09",
+    "nilai": 1744
+   },
+   {
+    "periode": "2020-10",
+    "nilai": 1806
+   },
+   {
+    "periode": "2020-11",
+    "nilai": 1935
+   },
+   {
+    "periode": "2020-12",
+    "nilai": 2015
+   },
+   {
+    "periode": "2021-01",
+    "nilai": 2004
+   },
+   {
+    "periode": "2021-02",
+    "nilai": 2079
+   },
+   {
+    "periode": "2021-03",
+    "nilai": 2190
+   },
+   {
+    "periode": "2021-04",
+    "nilai": 2319
+   },
+   {
+    "periode": "2021-05",
+    "nilai": 2434
+   },
+   {
+    "periode": "2021-06",
+    "nilai": 2447
+   },
+   {
+    "periode": "2021-07",
+    "nilai": 2498
+   },
+   {
+    "periode": "2021-08",
+    "nilai": 2603
+   },
+   {
+    "periode": "2021-09",
+    "nilai": 2835
+   },
+   {
+    "periode": "2021-10",
+    "nilai": 2934
+   },
+   {
+    "periode": "2021-11",
+    "nilai": 2636
+   },
+   {
+    "periode": "2021-12",
+    "nilai": 2696
+   },
+   {
+    "periode": "2022-01",
+    "nilai": 3006
+   },
+   {
+    "periode": "2022-02",
+    "nilai": 3246
+   },
+   {
+    "periode": "2022-03",
+    "nilai": 3498
+   },
+   {
+    "periode": "2022-04",
+    "nilai": 3244
+   },
+   {
+    "periode": "2022-05",
+    "nilai": 2830
+   },
+   {
+    "periode": "2022-06",
+    "nilai": 2563
+   },
+   {
+    "periode": "2022-07",
+    "nilai": 2408
+   },
+   {
+    "periode": "2022-08",
+    "nilai": 2431
+   },
+   {
+    "periode": "2022-09",
+    "nilai": 2225
+   },
+   {
+    "periode": "2022-10",
+    "nilai": 2256
+   },
+   {
+    "periode": "2022-11",
+    "nilai": 2351
+   },
+   {
+    "periode": "2022-12",
+    "nilai": 2402
+   },
+   {
+    "periode": "2023-01",
+    "nilai": 2502
+   },
+   {
+    "periode": "2023-02",
+    "nilai": 2416
+   },
+   {
+    "periode": "2023-03",
+    "nilai": 2296
+   },
+   {
+    "periode": "2023-04",
+    "nilai": 2343
+   },
+   {
+    "periode": "2023-05",
+    "nilai": 2269
+   },
+   {
+    "periode": "2023-06",
+    "nilai": 2185
+   },
+   {
+    "periode": "2023-07",
+    "nilai": 2160
+   },
+   {
+    "periode": "2023-08",
+    "nilai": 2137
+   },
+   {
+    "periode": "2023-09",
+    "nilai": 2185
+   },
+   {
+    "periode": "2023-10",
+    "nilai": 2192
+   },
+   {
+    "periode": "2023-11",
+    "nilai": 2202
+   },
+   {
+    "periode": "2023-12",
+    "nilai": 2182
+   },
+   {
+    "periode": "2024-01",
+    "nilai": 2193
+   },
+   {
+    "periode": "2024-02",
+    "nilai": 2179
+   },
+   {
+    "periode": "2024-03",
+    "nilai": 2226
+   },
+   {
+    "periode": "2024-04",
+    "nilai": 2506
+   },
+   {
+    "periode": "2024-05",
+    "nilai": 2565
+   },
+   {
+    "periode": "2024-06",
+    "nilai": 2498
+   },
+   {
+    "periode": "2024-07",
+    "nilai": 2349
+   },
+   {
+    "periode": "2024-08",
+    "nilai": 2344
+   },
+   {
+    "periode": "2024-09",
+    "nilai": 2450
+   },
+   {
+    "periode": "2024-10",
+    "nilai": 2596
+   },
+   {
+    "periode": "2024-11",
+    "nilai": 2582
+   },
+   {
+    "periode": "2024-12",
+    "nilai": 2541
+   },
+   {
+    "periode": "2025-01",
+    "nilai": 2573
+   },
+   {
+    "periode": "2025-02",
+    "nilai": 2658
+   },
+   {
+    "periode": "2025-03",
+    "nilai": 2658
+   },
+   {
+    "periode": "2025-04",
+    "nilai": 2372
+   },
+   {
+    "periode": "2025-05",
+    "nilai": 2449
+   },
+   {
+    "periode": "2025-06",
+    "nilai": 2526
+   },
+   {
+    "periode": "2025-07",
+    "nilai": 2606
+   },
+   {
+    "periode": "2025-08",
+    "nilai": 2597
+   },
+   {
+    "periode": "2025-09",
+    "nilai": 2653
+   },
+   {
+    "periode": "2025-10",
+    "nilai": 2793
+   },
+   {
+    "periode": "2025-11",
+    "nilai": 2819
+   },
+   {
+    "periode": "2025-12",
+    "nilai": 2876
+   },
+   {
+    "periode": "2026-01",
+    "nilai": 3142
+   },
+   {
+    "periode": "2026-02",
+    "nilai": 3065
+   },
+   {
+    "periode": "2026-03",
+    "nilai": 3373
+   },
+   {
+    "periode": "2026-04",
+    "nilai": 3600
+   },
+   {
+    "periode": "2026-05",
+    "nilai": 3666
+   },
+   {
+    "periode": "2026-06",
+    "nilai": 3439
+   },
+   {
+    "periode": "2026-07",
+    "nilai": 3161
+   },
+   {
+    "periode": "2026-08",
+    "nilai": 3251
+   },
+   {
+    "periode": "2026-09",
+    "nilai": 3283
+   },
+   {
+    "periode": "2026-10",
+    "nilai": 3061
+   },
+   {
+    "periode": "2026-11",
+    "nilai": 3093
+   }
+  ],
+  "tembaga": [
+   {
+    "periode": "2018-01",
+    "nilai": 7066
+   },
+   {
+    "periode": "2018-02",
+    "nilai": 7007
+   },
+   {
+    "periode": "2018-03",
+    "nilai": 6799
+   },
+   {
+    "periode": "2018-04",
+    "nilai": 6852
+   },
+   {
+    "periode": "2018-05",
+    "nilai": 6825
+   },
+   {
+    "periode": "2018-06",
+    "nilai": 6966
+   },
+   {
+    "periode": "2018-07",
+    "nilai": 6251
+   },
+   {
+    "periode": "2018-08",
+    "nilai": 6051
+   },
+   {
+    "periode": "2018-09",
+    "nilai": 6051
+   },
+   {
+    "periode": "2018-10",
+    "nilai": 6220
+   },
+   {
+    "periode": "2018-11",
+    "nilai": 6196
+   },
+   {
+    "periode": "2018-12",
+    "nilai": 6075
+   },
+   {
+    "periode": "2019-01",
+    "nilai": 5939
+   },
+   {
+    "periode": "2019-02",
+    "nilai": 6300
+   },
+   {
+    "periode": "2019-03",
+    "nilai": 6439
+   },
+   {
+    "periode": "2019-04",
+    "nilai": 6438
+   },
+   {
+    "periode": "2019-05",
+    "nilai": 6018
+   },
+   {
+    "periode": "2019-06",
+    "nilai": 5882
+   },
+   {
+    "periode": "2019-07",
+    "nilai": 5941
+   },
+   {
+    "periode": "2019-08",
+    "nilai": 5709
+   },
+   {
+    "periode": "2019-09",
+    "nilai": 5759
+   },
+   {
+    "periode": "2019-10",
+    "nilai": 5757
+   },
+   {
+    "periode": "2019-11",
+    "nilai": 5860
+   },
+   {
+    "periode": "2019-12",
+    "nilai": 6077
+   },
+   {
+    "periode": "2020-01",
+    "nilai": 6031
+   },
+   {
+    "periode": "2020-02",
+    "nilai": 5688
+   },
+   {
+    "periode": "2020-03",
+    "nilai": 5183
+   },
+   {
+    "periode": "2020-04",
+    "nilai": 5058
+   },
+   {
+    "periode": "2020-05",
+    "nilai": 5240
+   },
+   {
+    "periode": "2020-06",
+    "nilai": 5755
+   },
+   {
+    "periode": "2020-07",
+    "nilai": 6372
+   },
+   {
+    "periode": "2020-08",
+    "nilai": 6499
+   },
+   {
+    "periode": "2020-09",
+    "nilai": 6705
+   },
+   {
+    "periode": "2020-10",
+    "nilai": 6714
+   },
+   {
+    "periode": "2020-11",
+    "nilai": 7069
+   },
+   {
+    "periode": "2020-12",
+    "nilai": 7772
+   },
+   {
+    "periode": "2021-01",
+    "nilai": 7972
+   },
+   {
+    "periode": "2021-02",
+    "nilai": 8471
+   },
+   {
+    "periode": "2021-03",
+    "nilai": 8988
+   },
+   {
+    "periode": "2021-04",
+    "nilai": 9325
+   },
+   {
+    "periode": "2021-05",
+    "nilai": 10162
+   },
+   {
+    "periode": "2021-06",
+    "nilai": 9632
+   },
+   {
+    "periode": "2021-07",
+    "nilai": 9451
+   },
+   {
+    "periode": "2021-08",
+    "nilai": 9370
+   },
+   {
+    "periode": "2021-09",
+    "nilai": 9325
+   },
+   {
+    "periode": "2021-10",
+    "nilai": 9829
+   },
+   {
+    "periode": "2021-11",
+    "nilai": 9729
+   },
+   {
+    "periode": "2021-12",
+    "nilai": 9551
+   },
+   {
+    "periode": "2022-01",
+    "nilai": 9782
+   },
+   {
+    "periode": "2022-02",
+    "nilai": 9943
+   },
+   {
+    "periode": "2022-03",
+    "nilai": 10231
+   },
+   {
+    "periode": "2022-04",
+    "nilai": 10161
+   },
+   {
+    "periode": "2022-05",
+    "nilai": 9377
+   },
+   {
+    "periode": "2022-06",
+    "nilai": 9024
+   },
+   {
+    "periode": "2022-07",
+    "nilai": 7545
+   },
+   {
+    "periode": "2022-08",
+    "nilai": 7982
+   },
+   {
+    "periode": "2022-09",
+    "nilai": 7746
+   },
+   {
+    "periode": "2022-10",
+    "nilai": 7651
+   },
+   {
+    "periode": "2022-11",
+    "nilai": 8050
+   },
+   {
+    "periode": "2022-12",
+    "nilai": 8375
+   },
+   {
+    "periode": "2023-01",
+    "nilai": 9038
+   },
+   {
+    "periode": "2023-02",
+    "nilai": 8937
+   },
+   {
+    "periode": "2023-03",
+    "nilai": 8856
+   },
+   {
+    "periode": "2023-04",
+    "nilai": 8809
+   },
+   {
+    "periode": "2023-05",
+    "nilai": 8217
+   },
+   {
+    "periode": "2023-06",
+    "nilai": 8397
+   },
+   {
+    "periode": "2023-07",
+    "nilai": 8477
+   },
+   {
+    "periode": "2023-08",
+    "nilai": 8349
+   },
+   {
+    "periode": "2023-09",
+    "nilai": 8277
+   },
+   {
+    "periode": "2023-10",
+    "nilai": 7937
+   },
+   {
+    "periode": "2023-11",
+    "nilai": 8190
+   },
+   {
+    "periode": "2023-12",
+    "nilai": 8400
+   },
+   {
+    "periode": "2024-01",
+    "nilai": 8339
+   },
+   {
+    "periode": "2024-02",
+    "nilai": 8305
+   },
+   {
+    "periode": "2024-03",
+    "nilai": 8689
+   },
+   {
+    "periode": "2024-04",
+    "nilai": 9464
+   },
+   {
+    "periode": "2024-05",
+    "nilai": 10139
+   },
+   {
+    "periode": "2024-06",
+    "nilai": 9648
+   },
+   {
+    "periode": "2024-07",
+    "nilai": 9385
+   },
+   {
+    "periode": "2024-08",
+    "nilai": 8972
+   },
+   {
+    "periode": "2024-09",
+    "nilai": 9237
+   },
+   {
+    "periode": "2024-10",
+    "nilai": 9534
+   },
+   {
+    "periode": "2024-11",
+    "nilai": 9076
+   },
+   {
+    "periode": "2024-12",
+    "nilai": 8916
+   },
+   {
+    "periode": "2025-01",
+    "nilai": 8991
+   },
+   {
+    "periode": "2025-02",
+    "nilai": 9331
+   },
+   {
+    "periode": "2025-03",
+    "nilai": 9740
+   },
+   {
+    "periode": "2025-04",
+    "nilai": 9177
+   },
+   {
+    "periode": "2025-05",
+    "nilai": 9533
+   },
+   {
+    "periode": "2025-06",
+    "nilai": 9835
+   },
+   {
+    "periode": "2025-07",
+    "nilai": 9771
+   },
+   {
+    "periode": "2025-08",
+    "nilai": 9670
+   },
+   {
+    "periode": "2025-09",
+    "nilai": 9984
+   },
+   {
+    "periode": "2025-10",
+    "nilai": 10740
+   },
+   {
+    "periode": "2025-11",
+    "nilai": 10812
+   },
+   {
+    "periode": "2025-12",
+    "nilai": 11785
+   },
+   {
+    "periode": "2026-01",
+    "nilai": 13012
+   },
+   {
+    "periode": "2026-02",
+    "nilai": 12951
+   },
+   {
+    "periode": "2026-03",
+    "nilai": 12529
+   },
+   {
+    "periode": "2026-04",
+    "nilai": 12951
+   },
+   {
+    "periode": "2026-05",
+    "nilai": 13543
+   },
+   {
+    "periode": "2026-06",
+    "nilai": 13552
+   },
+   {
+    "periode": "2026-07",
+    "nilai": 13543
+   },
+   {
+    "periode": "2026-08",
+    "nilai": 14326
+   },
+   {
+    "periode": "2026-09",
+    "nilai": 14474
+   },
+   {
+    "periode": "2026-10",
+    "nilai": 14508
+   },
+   {
+    "periode": "2026-11",
+    "nilai": 13109
+   }
+  ],
+  "nikel": [
+   {
+    "periode": "2018-01",
+    "nilai": 12865
+   },
+   {
+    "periode": "2018-02",
+    "nilai": 13596
+   },
+   {
+    "periode": "2018-03",
+    "nilai": 13393
+   },
+   {
+    "periode": "2018-04",
+    "nilai": 13938
+   },
+   {
+    "periode": "2018-05",
+    "nilai": 14366
+   },
+   {
+    "periode": "2018-06",
+    "nilai": 15106
+   },
+   {
+    "periode": "2018-07",
+    "nilai": 13794
+   },
+   {
+    "periode": "2018-08",
+    "nilai": 13411
+   },
+   {
+    "periode": "2018-09",
+    "nilai": 12510
+   },
+   {
+    "periode": "2018-10",
+    "nilai": 12315
+   },
+   {
+    "periode": "2018-11",
+    "nilai": 11240
+   },
+   {
+    "periode": "2018-12",
+    "nilai": 10835
+   },
+   {
+    "periode": "2019-01",
+    "nilai": 11523
+   },
+   {
+    "periode": "2019-02",
+    "nilai": 12685
+   },
+   {
+    "periode": "2019-03",
+    "nilai": 13026
+   },
+   {
+    "periode": "2019-04",
+    "nilai": 12773
+   },
+   {
+    "periode": "2019-05",
+    "nilai": 12016
+   },
+   {
+    "periode": "2019-06",
+    "nilai": 11944
+   },
+   {
+    "periode": "2019-07",
+    "nilai": 13546
+   },
+   {
+    "periode": "2019-08",
+    "nilai": 15749
+   },
+   {
+    "periode": "2019-09",
+    "nilai": 17657
+   },
+   {
+    "periode": "2019-10",
+    "nilai": 17046
+   },
+   {
+    "periode": "2019-11",
+    "nilai": 15172
+   },
+   {
+    "periode": "2019-12",
+    "nilai": 13829
+   },
+   {
+    "periode": "2020-01",
+    "nilai": 13507
+   },
+   {
+    "periode": "2020-02",
+    "nilai": 12716
+   },
+   {
+    "periode": "2020-03",
+    "nilai": 11846
+   },
+   {
+    "periode": "2020-04",
+    "nilai": 11804
+   },
+   {
+    "periode": "2020-05",
+    "nilai": 12180
+   },
+   {
+    "periode": "2020-06",
+    "nilai": 12727
+   },
+   {
+    "periode": "2020-07",
+    "nilai": 13402
+   },
+   {
+    "periode": "2020-08",
+    "nilai": 14538
+   },
+   {
+    "periode": "2020-09",
+    "nilai": 14857
+   },
+   {
+    "periode": "2020-10",
+    "nilai": 15239
+   },
+   {
+    "periode": "2020-11",
+    "nilai": 15808
+   },
+   {
+    "periode": "2020-12",
+    "nilai": 16823
+   },
+   {
+    "periode": "2021-01",
+    "nilai": 17863
+   },
+   {
+    "periode": "2021-02",
+    "nilai": 18584
+   },
+   {
+    "periode": "2021-03",
+    "nilai": 16407
+   },
+   {
+    "periode": "2021-04",
+    "nilai": 16521
+   },
+   {
+    "periode": "2021-05",
+    "nilai": 17577
+   },
+   {
+    "periode": "2021-06",
+    "nilai": 17980
+   },
+   {
+    "periode": "2021-07",
+    "nilai": 18819
+   },
+   {
+    "periode": "2021-08",
+    "nilai": 19141
+   },
+   {
+    "periode": "2021-09",
+    "nilai": 19377
+   },
+   {
+    "periode": "2021-10",
+    "nilai": 19362
+   },
+   {
+    "periode": "2021-11",
+    "nilai": 19933
+   },
+   {
+    "periode": "2021-12",
+    "nilai": 20016
+   },
+   {
+    "periode": "2022-01",
+    "nilai": 22355
+   },
+   {
+    "periode": "2022-02",
+    "nilai": 24016
+   },
+   {
+    "periode": "2022-03",
+    "nilai": 33924
+   },
+   {
+    "periode": "2022-04",
+    "nilai": 33133
+   },
+   {
+    "periode": "2022-05",
+    "nilai": 28063
+   },
+   {
+    "periode": "2022-06",
+    "nilai": 25659
+   },
+   {
+    "periode": "2022-07",
+    "nilai": 21482
+   },
+   {
+    "periode": "2022-08",
+    "nilai": 22057
+   },
+   {
+    "periode": "2022-09",
+    "nilai": 22774
+   },
+   {
+    "periode": "2022-10",
+    "nilai": 22033
+   },
+   {
+    "periode": "2022-11",
+    "nilai": 25563
+   },
+   {
+    "periode": "2022-12",
+    "nilai": 28947
+   },
+   {
+    "periode": "2023-01",
+    "nilai": 28195
+   },
+   {
+    "periode": "2023-02",
+    "nilai": 26728
+   },
+   {
+    "periode": "2023-03",
+    "nilai": 23289
+   },
+   {
+    "periode": "2023-04",
+    "nilai": 23895
+   },
+   {
+    "periode": "2023-05",
+    "nilai": 21970
+   },
+   {
+    "periode": "2023-06",
+    "nilai": 21233
+   },
+   {
+    "periode": "2023-07",
+    "nilai": 21091
+   },
+   {
+    "periode": "2023-08",
+    "nilai": 20439
+   },
+   {
+    "periode": "2023-09",
+    "nilai": 19645
+   },
+   {
+    "periode": "2023-10",
+    "nilai": 18281
+   },
+   {
+    "periode": "2023-11",
+    "nilai": 17027
+   },
+   {
+    "periode": "2023-12",
+    "nilai": 16461
+   },
+   {
+    "periode": "2024-01",
+    "nilai": 16104
+   },
+   {
+    "periode": "2024-02",
+    "nilai": 16338
+   },
+   {
+    "periode": "2024-03",
+    "nilai": 17439
+   },
+   {
+    "periode": "2024-04",
+    "nilai": 18164
+   },
+   {
+    "periode": "2024-05",
+    "nilai": 19587
+   },
+   {
+    "periode": "2024-06",
+    "nilai": 17498
+   },
+   {
+    "periode": "2024-07",
+    "nilai": 16335
+   },
+   {
+    "periode": "2024-08",
+    "nilai": 16292
+   },
+   {
+    "periode": "2024-09",
+    "nilai": 16077
+   },
+   {
+    "periode": "2024-10",
+    "nilai": 16766
+   },
+   {
+    "periode": "2024-11",
+    "nilai": 15723
+   },
+   {
+    "periode": "2024-12",
+    "nilai": 15445
+   },
+   {
+    "periode": "2025-01",
+    "nilai": 15394
+   },
+   {
+    "periode": "2025-02",
+    "nilai": 15288
+   },
+   {
+    "periode": "2025-03",
+    "nilai": 16066
+   },
+   {
+    "periode": "2025-04",
+    "nilai": 15113
+   },
+   {
+    "periode": "2025-05",
+    "nilai": 15346
+   },
+   {
+    "periode": "2025-06",
+    "nilai": 15003
+   },
+   {
+    "periode": "2025-07",
+    "nilai": 15034
+   },
+   {
+    "periode": "2025-08",
+    "nilai": 14949
+   },
+   {
+    "periode": "2025-09",
+    "nilai": 15106
+   },
+   {
+    "periode": "2025-10",
+    "nilai": 15092
+   },
+   {
+    "periode": "2025-11",
+    "nilai": 14671
+   },
+   {
+    "periode": "2025-12",
+    "nilai": 14884
+   },
+   {
+    "periode": "2026-01",
+    "nilai": 17769
+   },
+   {
+    "periode": "2026-02",
+    "nilai": 17173
+   },
+   {
+    "periode": "2026-03",
+    "nilai": 17076
+   },
+   {
+    "periode": "2026-04",
+    "nilai": 17962
+   },
+   {
+    "periode": "2026-05",
+    "nilai": 18806
+   },
+   {
+    "periode": "2026-06",
+    "nilai": 17588
+   },
+   {
+    "periode": "2026-07",
+    "nilai": 16651
+   },
+   {
+    "periode": "2026-08",
+    "nilai": 16751
+   },
+   {
+    "periode": "2026-09",
+    "nilai": 16324
+   },
+   {
+    "periode": "2026-10",
+    "nilai": 15436
+   },
+   {
+    "periode": "2026-11",
+    "nilai": 15646
+   }
+  ],
+  "perak": [
+   {
+    "periode": "2018-01",
+    "nilai": 17.1
+   },
+   {
+    "periode": "2018-02",
+    "nilai": 16.6
+   },
+   {
+    "periode": "2018-03",
+    "nilai": 16.5
+   },
+   {
+    "periode": "2018-04",
+    "nilai": 16.6
+   },
+   {
+    "periode": "2018-05",
+    "nilai": 16.5
+   },
+   {
+    "periode": "2018-06",
+    "nilai": 16.5
+   },
+   {
+    "periode": "2018-07",
+    "nilai": 15.7
+   },
+   {
+    "periode": "2018-08",
+    "nilai": 15
+   },
+   {
+    "periode": "2018-09",
+    "nilai": 14.3
+   },
+   {
+    "periode": "2018-10",
+    "nilai": 14.6
+   },
+   {
+    "periode": "2018-11",
+    "nilai": 14.4
+   },
+   {
+    "periode": "2018-12",
+    "nilai": 14.8
+   },
+   {
+    "periode": "2019-01",
+    "nilai": 15.6
+   },
+   {
+    "periode": "2019-02",
+    "nilai": 15.8
+   },
+   {
+    "periode": "2019-03",
+    "nilai": 15.3
+   },
+   {
+    "periode": "2019-04",
+    "nilai": 15.1
+   },
+   {
+    "periode": "2019-05",
+    "nilai": 14.7
+   },
+   {
+    "periode": "2019-06",
+    "nilai": 15
+   },
+   {
+    "periode": "2019-07",
+    "nilai": 15.8
+   },
+   {
+    "periode": "2019-08",
+    "nilai": 17.2
+   },
+   {
+    "periode": "2019-09",
+    "nilai": 18.2
+   },
+   {
+    "periode": "2019-10",
+    "nilai": 17.6
+   },
+   {
+    "periode": "2019-11",
+    "nilai": 17.2
+   },
+   {
+    "periode": "2019-12",
+    "nilai": 17.1
+   },
+   {
+    "periode": "2020-01",
+    "nilai": 18
+   },
+   {
+    "periode": "2020-02",
+    "nilai": 17.9
+   },
+   {
+    "periode": "2020-03",
+    "nilai": 14.9
+   },
+   {
+    "periode": "2020-04",
+    "nilai": 15.1
+   },
+   {
+    "periode": "2020-05",
+    "nilai": 16.3
+   },
+   {
+    "periode": "2020-06",
+    "nilai": 17.7
+   },
+   {
+    "periode": "2020-07",
+    "nilai": 20.6
+   },
+   {
+    "periode": "2020-08",
+    "nilai": 27
+   },
+   {
+    "periode": "2020-09",
+    "nilai": 25.7
+   },
+   {
+    "periode": "2020-10",
+    "nilai": 24.2
+   },
+   {
+    "periode": "2020-11",
+    "nilai": 24.1
+   },
+   {
+    "periode": "2020-12",
+    "nilai": 25
+   },
+   {
+    "periode": "2021-01",
+    "nilai": 25.9
+   },
+   {
+    "periode": "2021-02",
+    "nilai": 27.3
+   },
+   {
+    "periode": "2021-03",
+    "nilai": 25.6
+   },
+   {
+    "periode": "2021-04",
+    "nilai": 25.7
+   },
+   {
+    "periode": "2021-05",
+    "nilai": 27.5
+   },
+   {
+    "periode": "2021-06",
+    "nilai": 27
+   },
+   {
+    "periode": "2021-07",
+    "nilai": 25.7
+   },
+   {
+    "periode": "2021-08",
+    "nilai": 24
+   },
+   {
+    "periode": "2021-09",
+    "nilai": 23.2
+   },
+   {
+    "periode": "2021-10",
+    "nilai": 23.4
+   },
+   {
+    "periode": "2021-11",
+    "nilai": 24.2
+   },
+   {
+    "periode": "2021-12",
+    "nilai": 22.5
+   },
+   {
+    "periode": "2022-01",
+    "nilai": 23.2
+   },
+   {
+    "periode": "2022-02",
+    "nilai": 23.5
+   },
+   {
+    "periode": "2022-03",
+    "nilai": 25.3
+   },
+   {
+    "periode": "2022-04",
+    "nilai": 24.5
+   },
+   {
+    "periode": "2022-05",
+    "nilai": 21.9
+   },
+   {
+    "periode": "2022-06",
+    "nilai": 21.6
+   },
+   {
+    "periode": "2022-07",
+    "nilai": 19.1
+   },
+   {
+    "periode": "2022-08",
+    "nilai": 19.7
+   },
+   {
+    "periode": "2022-09",
+    "nilai": 18.9
+   },
+   {
+    "periode": "2022-10",
+    "nilai": 19.4
+   },
+   {
+    "periode": "2022-11",
+    "nilai": 21
+   },
+   {
+    "periode": "2022-12",
+    "nilai": 23.3
+   },
+   {
+    "periode": "2023-01",
+    "nilai": 23.7
+   },
+   {
+    "periode": "2023-02",
+    "nilai": 21.9
+   },
+   {
+    "periode": "2023-03",
+    "nilai": 22
+   },
+   {
+    "periode": "2023-04",
+    "nilai": 25
+   },
+   {
+    "periode": "2023-05",
+    "nilai": 24.3
+   },
+   {
+    "periode": "2023-06",
+    "nilai": 23.4
+   },
+   {
+    "periode": "2023-07",
+    "nilai": 24.3
+   },
+   {
+    "periode": "2023-08",
+    "nilai": 23.4
+   },
+   {
+    "periode": "2023-09",
+    "nilai": 23.1
+   },
+   {
+    "periode": "2023-10",
+    "nilai": 22.4
+   },
+   {
+    "periode": "2023-11",
+    "nilai": 23.5
+   },
+   {
+    "periode": "2023-12",
+    "nilai": 23.9
+   },
+   {
+    "periode": "2024-01",
+    "nilai": 22.9
+   },
+   {
+    "periode": "2024-02",
+    "nilai": 22.7
+   },
+   {
+    "periode": "2024-03",
+    "nilai": 24.5
+   },
+   {
+    "periode": "2024-04",
+    "nilai": 27.5
+   },
+   {
+    "periode": "2024-05",
+    "nilai": 29.4
+   },
+   {
+    "periode": "2024-06",
+    "nilai": 29.6
+   },
+   {
+    "periode": "2024-07",
+    "nilai": 29.8
+   },
+   {
+    "periode": "2024-08",
+    "nilai": 28.5
+   },
+   {
+    "periode": "2024-09",
+    "nilai": 30.1
+   },
+   {
+    "periode": "2024-10",
+    "nilai": 32.4
+   },
+   {
+    "periode": "2024-11",
+    "nilai": 31.1
+   },
+   {
+    "periode": "2024-12",
+    "nilai": 30.8
+   },
+   {
+    "periode": "2025-01",
+    "nilai": 30.4
+   },
+   {
+    "periode": "2025-02",
+    "nilai": 32.2
+   },
+   {
+    "periode": "2025-03",
+    "nilai": 33.2
+   },
+   {
+    "periode": "2025-04",
+    "nilai": 32.2
+   },
+   {
+    "periode": "2025-05",
+    "nilai": 32.8
+   },
+   {
+    "periode": "2025-06",
+    "nilai": 36
+   },
+   {
+    "periode": "2025-07",
+    "nilai": 37.7
+   },
+   {
+    "periode": "2025-08",
+    "nilai": 38.2
+   },
+   {
+    "periode": "2025-09",
+    "nilai": 42.8
+   },
+   {
+    "periode": "2025-10",
+    "nilai": 49.4
+   },
+   {
+    "periode": "2025-11",
+    "nilai": 50.4
+   },
+   {
+    "periode": "2025-12",
+    "nilai": 62.3
+   },
+   {
+    "periode": "2026-01",
+    "nilai": 92.1
+   },
+   {
+    "periode": "2026-02",
+    "nilai": 81.9
+   },
+   {
+    "periode": "2026-03",
+    "nilai": 77.9
+   },
+   {
+    "periode": "2026-04",
+    "nilai": 75.9
+   },
+   {
+    "periode": "2026-05",
+    "nilai": 78
+   },
+   {
+    "periode": "2026-06",
+    "nilai": 66.7
+   },
+   {
+    "periode": "2026-07",
+    "nilai": 58.8
+   },
+   {
+    "periode": "2026-08",
+    "nilai": 65.4
+   },
+   {
+    "periode": "2026-09",
+    "nilai": 64.6
+   },
+   {
+    "periode": "2026-10",
+    "nilai": 57
+   },
+   {
+    "periode": "2026-11",
+    "nilai": 47.4
+   }
+  ],
+  "bijih_besi": [
+   {
+    "periode": "2018-01",
+    "nilai": 76.3
+   },
+   {
+    "periode": "2018-02",
+    "nilai": 77.5
+   },
+   {
+    "periode": "2018-03",
+    "nilai": 70.4
+   },
+   {
+    "periode": "2018-04",
+    "nilai": 65.8
+   },
+   {
+    "periode": "2018-05",
+    "nilai": 66.1
+   },
+   {
+    "periode": "2018-06",
+    "nilai": 65
+   },
+   {
+    "periode": "2018-07",
+    "nilai": 64.6
+   },
+   {
+    "periode": "2018-08",
+    "nilai": 67.2
+   },
+   {
+    "periode": "2018-09",
+    "nilai": 68.4
+   },
+   {
+    "periode": "2018-10",
+    "nilai": 73.4
+   },
+   {
+    "periode": "2018-11",
+    "nilai": 73.3
+   },
+   {
+    "periode": "2018-12",
+    "nilai": 69.2
+   },
+   {
+    "periode": "2019-01",
+    "nilai": 76.2
+   },
+   {
+    "periode": "2019-02",
+    "nilai": 88.2
+   },
+   {
+    "periode": "2019-03",
+    "nilai": 86.5
+   },
+   {
+    "periode": "2019-04",
+    "nilai": 93.7
+   },
+   {
+    "periode": "2019-05",
+    "nilai": 100.2
+   },
+   {
+    "periode": "2019-06",
+    "nilai": 108.9
+   },
+   {
+    "periode": "2019-07",
+    "nilai": 120.2
+   },
+   {
+    "periode": "2019-08",
+    "nilai": 93.1
+   },
+   {
+    "periode": "2019-09",
+    "nilai": 93.1
+   },
+   {
+    "periode": "2019-10",
+    "nilai": 88.5
+   },
+   {
+    "periode": "2019-11",
+    "nilai": 85
+   },
+   {
+    "periode": "2019-12",
+    "nilai": 92.7
+   },
+   {
+    "periode": "2020-01",
+    "nilai": 95.8
+   },
+   {
+    "periode": "2020-02",
+    "nilai": 87.7
+   },
+   {
+    "periode": "2020-03",
+    "nilai": 89
+   },
+   {
+    "periode": "2020-04",
+    "nilai": 84.7
+   },
+   {
+    "periode": "2020-05",
+    "nilai": 93.7
+   },
+   {
+    "periode": "2020-06",
+    "nilai": 103.3
+   },
+   {
+    "periode": "2020-07",
+    "nilai": 108.5
+   },
+   {
+    "periode": "2020-08",
+    "nilai": 121.1
+   },
+   {
+    "periode": "2020-09",
+    "nilai": 123.8
+   },
+   {
+    "periode": "2020-10",
+    "nilai": 119.8
+   },
+   {
+    "periode": "2020-11",
+    "nilai": 124.4
+   },
+   {
+    "periode": "2020-12",
+    "nilai": 155.4
+   },
+   {
+    "periode": "2021-01",
+    "nilai": 169.6
+   },
+   {
+    "periode": "2021-02",
+    "nilai": 163.8
+   },
+   {
+    "periode": "2021-03",
+    "nilai": 168.2
+   },
+   {
+    "periode": "2021-04",
+    "nilai": 179.8
+   },
+   {
+    "periode": "2021-05",
+    "nilai": 207.7
+   },
+   {
+    "periode": "2021-06",
+    "nilai": 214.4
+   },
+   {
+    "periode": "2021-07",
+    "nilai": 214.1
+   },
+   {
+    "periode": "2021-08",
+    "nilai": 162.2
+   },
+   {
+    "periode": "2021-09",
+    "nilai": 124.5
+   },
+   {
+    "periode": "2021-10",
+    "nilai": 122.9
+   },
+   {
+    "periode": "2021-11",
+    "nilai": 96.2
+   },
+   {
+    "periode": "2021-12",
+    "nilai": 117
+   },
+   {
+    "periode": "2022-01",
+    "nilai": 132.5
+   },
+   {
+    "periode": "2022-02",
+    "nilai": 142.8
+   },
+   {
+    "periode": "2022-03",
+    "nilai": 152.1
+   },
+   {
+    "periode": "2022-04",
+    "nilai": 151.3
+   },
+   {
+    "periode": "2022-05",
+    "nilai": 131.2
+   },
+   {
+    "periode": "2022-06",
+    "nilai": 130.7
+   },
+   {
+    "periode": "2022-07",
+    "nilai": 108.6
+   },
+   {
+    "periode": "2022-08",
+    "nilai": 108.9
+   },
+   {
+    "periode": "2022-09",
+    "nilai": 99.8
+   },
+   {
+    "periode": "2022-10",
+    "nilai": 92.6
+   },
+   {
+    "periode": "2022-11",
+    "nilai": 93.3
+   },
+   {
+    "periode": "2022-12",
+    "nilai": 111.8
+   },
+   {
+    "periode": "2023-01",
+    "nilai": 122.2
+   },
+   {
+    "periode": "2023-02",
+    "nilai": 127.6
+   },
+   {
+    "periode": "2023-03",
+    "nilai": 128.4
+   },
+   {
+    "periode": "2023-04",
+    "nilai": 117.4
+   },
+   {
+    "periode": "2023-05",
+    "nilai": 105.2
+   },
+   {
+    "periode": "2023-06",
+    "nilai": 113.5
+   },
+   {
+    "periode": "2023-07",
+    "nilai": 114.4
+   },
+   {
+    "periode": "2023-08",
+    "nilai": 110.2
+   },
+   {
+    "periode": "2023-09",
+    "nilai": 121
+   },
+   {
+    "periode": "2023-10",
+    "nilai": 119
+   },
+   {
+    "periode": "2023-11",
+    "nilai": 131.1
+   },
+   {
+    "periode": "2023-12",
+    "nilai": 137.1
+   },
+   {
+    "periode": "2024-01",
+    "nilai": 135.8
+   },
+   {
+    "periode": "2024-02",
+    "nilai": 124.4
+   },
+   {
+    "periode": "2024-03",
+    "nilai": 109.8
+   },
+   {
+    "periode": "2024-04",
+    "nilai": 112.8
+   },
+   {
+    "periode": "2024-05",
+    "nilai": 118.9
+   },
+   {
+    "periode": "2024-06",
+    "nilai": 107.5
+   },
+   {
+    "periode": "2024-07",
+    "nilai": 106.9
+   },
+   {
+    "periode": "2024-08",
+    "nilai": 99.9
+   },
+   {
+    "periode": "2024-09",
+    "nilai": 92.8
+   },
+   {
+    "periode": "2024-10",
+    "nilai": 101.4
+   },
+   {
+    "periode": "2024-11",
+    "nilai": 100.5
+   },
+   {
+    "periode": "2024-12",
+    "nilai": 102.2
+   },
+   {
+    "periode": "2025-01",
+    "nilai": 99.6
+   },
+   {
+    "periode": "2025-02",
+    "nilai": 105.1
+   },
+   {
+    "periode": "2025-03",
+    "nilai": 100.1
+   },
+   {
+    "periode": "2025-04",
+    "nilai": 97.2
+   },
+   {
+    "periode": "2025-05",
+    "nilai": 97
+   },
+   {
+    "periode": "2025-06",
+    "nilai": 92.3
+   },
+   {
+    "periode": "2025-07",
+    "nilai": 97.3
+   },
+   {
+    "periode": "2025-08",
+    "nilai": 99.7
+   },
+   {
+    "periode": "2025-09",
+    "nilai": 103.3
+   },
+   {
+    "periode": "2025-10",
+    "nilai": 103.5
+   },
+   {
+    "periode": "2025-11",
+    "nilai": 102.5
+   },
+   {
+    "periode": "2025-12",
+    "nilai": 104.6
+   },
+   {
+    "periode": "2026-01",
+    "nilai": 105.5
+   },
+   {
+    "periode": "2026-02",
+    "nilai": 98.8
+   },
+   {
+    "periode": "2026-03",
+    "nilai": 104.5
+   },
+   {
+    "periode": "2026-04",
+    "nilai": 106.1
+   },
+   {
+    "periode": "2026-05",
+    "nilai": 108.6
+   },
+   {
+    "periode": "2026-06",
+    "nilai": 100.8
+   },
+   {
+    "periode": "2026-07",
+    "nilai": 98.2
+   },
+   {
+    "periode": "2026-08",
+    "nilai": 96.3
+   },
+   {
+    "periode": "2026-09",
+    "nilai": 97.7
+   },
+   {
+    "periode": "2026-10",
+    "nilai": 90.8
+   },
+   {
+    "periode": "2026-11",
+    "nilai": 90.6
+   }
+  ]
+ }
+}

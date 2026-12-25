@@ -1,0 +1,388 @@
+{
+ "sumber": "ESDM Ditjen Gatrik",
+ "url": [
+  "https://gatrik.esdm.go.id/gatrik/gatrik-api/api/siaran-pers?draw=1&start=0&length=20",
+  "https://gatrik.esdm.go.id/gatrik/gatrik-api/api/download-index"
+ ],
+ "mentah_terakhir": 42,
+ "baris": [
+  {
+   "id": "gatrik-siaran-189",
+   "jenis": "siaran_pers",
+   "judul": "Bahlil Minta Pemda dan PLN Data Desa Belum Berlistrik, Target Tuntas 2029–2030",
+   "tanggal": "2026-10-15",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/bahlil-minta-pemda-dan-pln-data-desa-belum-berlistrik-target-tuntas-2029-2030",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-188",
+   "jenis": "siaran_pers",
+   "judul": "Dari Gilimanuk hingga Pulau Rengit, Program PLTS 100 GWp Dorong Kemandirian Energi Nasional",
+   "tanggal": "2026-08-26",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/dari-gilimanuk-hingga-pulau-rengit-program-plts-100-gwp-dorong-kemandirian-energi-nasional",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-187",
+   "jenis": "siaran_pers",
+   "judul": "Jaga Daya Beli, Menteri ESDM: Tarif Listrik Tidak Naik",
+   "tanggal": "2026-06-30",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/jaga-daya-beli-menteri-esdm-tarif-listrik-tidak-naik",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-186",
+   "jenis": "siaran_pers",
+   "judul": "Kementerian ESDM Minta PLN Percepat Pemulihan Gangguan Sistem Kelistrikan Sumatera",
+   "tanggal": "2026-05-23",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/kementerian-esdm-minta-pln-percepat-pemulihan-gangguan-sistem-kelistrikan-sumatera",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-185",
+   "jenis": "siaran_pers",
+   "judul": "Jaga Stabilitas Awal Tahun 2026, Pemerintah Putuskan Tarif Listrik Tidak Naik",
+   "tanggal": "2025-12-31",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/jaga-stabilitas-awal-tahun-2026-pemerintah-putuskan-tarif-listrik-tidak-naik",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-184",
+   "jenis": "siaran_pers",
+   "judul": "Menteri ESDM Kirim 1.000 Genset dan 3.000 Kompor Gas untuk Korban Banjir Aceh & Sumatera",
+   "tanggal": "2025-12-27",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/menteri-esdm-kirim-1-000-genset-dan-3-000-kompor-gas-untuk-korban-banjir-aceh-sumatera",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-183",
+   "jenis": "siaran_pers",
+   "judul": "Menteri ESDM Pastikan Stok BBM dan Listrik Aman Jelang Nataru, Fokus Pemulihan Energi di Wilayah Bencana",
+   "tanggal": "2025-12-19",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/menteri-esdm-pastikan-stok-bbm-dan-listrik-aman-jelang-nataru-fokus-pemulihan-energi-di-wilayah-bencana",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-182",
+   "jenis": "siaran_pers",
+   "judul": "Dampingi Presiden Tinjau Posko Pengungsi di Sumatera Barat, Menteri ESDM Pastikan Akses Energi Berangsur Pulih",
+   "tanggal": "2025-12-18",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/dampingi-presiden-tinjau-posko-pengungsi-di-sumatera-barat-menteri-esdm-pastikan-akses-energi-berangsur-pulih",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-181",
+   "jenis": "siaran_pers",
+   "judul": "Presiden Prabowo Soroti Penanganan Bencana, Menteri Bahlil Laporkan Kendala Pemulihan Infrastruktur Energi",
+   "tanggal": "2025-12-16",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/presiden-prabowo-soroti-penanganan-bencana-menteri-bahlil-laporkan-kendala-pemulihan-infrastruktur-energi",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-180",
+   "jenis": "siaran_pers",
+   "judul": "Tepati Janji, Bahlil Kirim 250 Tenda Bagi Warga Batangtoru dan Pulihkan Infrastruktur Energi",
+   "tanggal": "2025-12-13",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/tepati-janji-bahlil-kirim-250-tenda-bagi-warga-batangtoru-dan-pulihkan-infrastruktur-energi",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-179",
+   "jenis": "siaran_pers",
+   "judul": "Hadapi Kendala di Lapangan, Menteri ESDM Minta PT PLN Segera Pulihkan Listrik Aceh",
+   "tanggal": "2025-12-09",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/hadapi-kendala-di-lapangan-menteri-esdm-minta-pt-pln-segera-pulihkan-listrik-aceh",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-178",
+   "jenis": "siaran_pers",
+   "judul": "Laporkan Kondisi Listrik ke Presiden, Menteri Bahlil: Minggu Malam, 93% Listrik Nyala di Aceh",
+   "tanggal": "2025-12-07",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/laporkan-kondisi-listrik-ke-presiden-menteri-bahlil-minggu-malam-93-listrik-nyala-di-aceh",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-177",
+   "jenis": "siaran_pers",
+   "judul": "Pemerintah Percepat Pemulihan Akses Energi di Daerah Terdampak Bencana",
+   "tanggal": "2025-12-04",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/pemerintah-percepat-pemulihan-akses-energi-di-daerah-terdampak-bencana",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-176",
+   "jenis": "siaran_pers",
+   "judul": "Pemerintah Percepat Pemulihan Distribusi BBM dan Kelistrikan di Sumatera Barat",
+   "tanggal": "2025-12-03",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/pemerintah-percepat-pemulihan-distribusi-bbm-dan-kelistrikan-di-sumatera-barat",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-174",
+   "jenis": "siaran_pers",
+   "judul": "Tinjau Posko Pengungsian di Tapanuli Tengah, Menteri Bahlil Pastikan Akses Energi Segera Pulih",
+   "tanggal": "2025-12-02",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/tinjau-posko-pengungsian-di-tapanuli-tengah-menteri-bahlil-pastikan-akses-energi-segera-pulih",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-175",
+   "jenis": "siaran_pers",
+   "judul": "Menteri ESDM: Pemerintah Hadir Pastikan Pemulihan Energi dan Bantuan untuk Warga Aceh",
+   "tanggal": "2025-12-02",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/menteri-esdm-pemerintah-hadir-pastikan-pemulihan-energi-dan-bantuan-untuk-warga-aceh",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-173",
+   "jenis": "siaran_pers",
+   "judul": "Program Merdeka dari Kegelapan, Hadirkan Terang hingga Timur Indonesia",
+   "tanggal": "2025-10-29",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/program-merdeka-dari-kegelapan-hadirkan-terang-hingga-timur-indonesia",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-172",
+   "jenis": "siaran_pers",
+   "judul": "Indonesia Bersiap Menjadi Hub Energi ASEAN",
+   "tanggal": "2025-10-17",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/indonesia-bersiap-menjadi-hub-energi-asean",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-171",
+   "jenis": "siaran_pers",
+   "judul": "Pemerintah Putuskan Tarif Listrik Triwulan IV 2025 Tetap",
+   "tanggal": "2025-09-24",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/pemerintah-putuskan-tarif-listrik-triwulan-iv-2025-tetap",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-siaran-170",
+   "jenis": "siaran_pers",
+   "judul": "Capaian Kinerja Semester I Tahun 2025: Produksi Komoditas Makin Optimal, Akses Listrik Meningkat",
+   "tanggal": "2025-08-11",
+   "url": "https://gatrik.esdm.go.id/siaran-pers/capaian-kinerja-semester-i-tahun-2025-produksi-komoditas-makin-optimal-akses-listrik-meningkat",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-633",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2025",
+   "tanggal": "2026-12-02",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2025",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-416",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2024",
+   "tanggal": "2025-09-15",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2024",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-382",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2023",
+   "tanggal": "2024-10-03",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2023",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-360",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2021",
+   "tanggal": "2024-07-10",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2021",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-232",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2022",
+   "tanggal": "2024-04-02",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2022",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-69",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2018",
+   "tanggal": "2021-03-15",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2018-2",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-95",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2019",
+   "tanggal": "2021-03-15",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2019",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-39",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2017",
+   "tanggal": "2019-10-21",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2017",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-36",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2012",
+   "tanggal": "2019-10-21",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2012",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-35",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2010",
+   "tanggal": "2019-10-21",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2010",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-38",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2018",
+   "tanggal": "2019-10-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2018",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-37",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2013",
+   "tanggal": "2018-12-18",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2013",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-33",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2014",
+   "tanggal": "2018-12-18",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2014",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-32",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2009",
+   "tanggal": "2018-12-18",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2009",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-26",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2006",
+   "tanggal": "2018-12-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2006",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-29",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2006",
+   "tanggal": "2018-12-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2006-2",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-30",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2007",
+   "tanggal": "2018-12-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2007-2",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-27",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2007",
+   "tanggal": "2018-12-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2007",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-31",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2008",
+   "tanggal": "2018-12-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2008-2",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-28",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2008",
+   "tanggal": "2018-12-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2008",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-2",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2015",
+   "tanggal": "2018-12-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2015",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "gatrik-statistik-1",
+   "jenis": "statistik",
+   "judul": "Statistik Ketenagalistrikan Tahun 2016",
+   "tanggal": "2018-12-17",
+   "url": "https://gatrik.esdm.go.id/download-index/statistik-ketenagalistrikan-tahun-2016",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

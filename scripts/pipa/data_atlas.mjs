@@ -17,7 +17,7 @@ export function bangun(wilayah, tanggal) {
   };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const tgl = process.argv[2]; if (!/^\d{4}-\d\d-\d\d$/.test(tgl || '')) throw new Error('pakai: data_atlas.mjs YYYY-MM-DD');
+  const tgl = process.argv[2] || process.env.TANGGAL_BANGUN; if (!/^\d{4}-\d\d-\d\d$/.test(tgl || '')) throw new Error('pakai: data_atlas.mjs YYYY-MM-DD');
   const o = bangun(JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/wilayah.json'), 'utf8')), tgl);
   fs.writeFileSync(path.join(ROOT, 'public/data/potensi_atlas.json'), JSON.stringify(o) + '\n'); console.log(o.baris.length, 'provinsi');
 }

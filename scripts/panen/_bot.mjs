@@ -47,7 +47,7 @@ export function bolehRobots(txt, jalur, agen = 'meti-network-research') {
 }
 
 // Satu bot = satu putaran: cache robots, jam jeda, dan host terblokir hidup selama objek ini.
-export function buatBot({ fetchFn = globalThis.fetch, tidur = (ms) => new Promise((r) => setTimeout(r, ms)), sekarang = () => Date.now(), jedaMs = 2100, jedaLambatMs = 10000, hostLambat = [], retryAfterMaks = 120, backoffMs = 5000 } = {}) {
+export function buatBot({ fetchFn = globalThis.fetch, tidur = (ms) => new Promise((r) => setTimeout(r, ms)), sekarang = () => Date.now(), jedaMs = 2100, jedaLambatMs = 10000, hostLambat = [], retryAfterMaks = 120, backoffMs = 5000, tenggatMs = 60000 } = {}) {
   const terakhir = new Map(), robots = new Map(), blokir = new Map();
   const tunggu = async (host) => {
     const jeda = hostLambat.includes(host) ? jedaLambatMs : jedaMs;
@@ -55,12 +55,12 @@ export function buatBot({ fetchFn = globalThis.fetch, tidur = (ms) => new Promis
     terakhir.set(host, sekarang());
   };
   const stop = (host, alasan) => { blokir.set(host, alasan); throw new GalatBot('blokir', `${host}: ${alasan}`); };
-  async function minta(url, { method = 'GET', headers = {} } = {}, hop = 0) {
+  async function minta(url, { method = 'GET', headers = {}, body } = {}, hop = 0, untukRobots = false) {
     const u = new URL(url);
     for (let coba = 0, tolak429 = false; ; coba++) {
       await tunggu(u.host);
       let r;
-      try { r = await fetchFn(url, { method, headers: { 'user-agent': UA, ...headers }, redirect: 'manual' }); }
+      try { r = await fetchFn(url, { method, body, headers: { 'user-agent': UA, ...headers }, redirect: 'manual', signal: AbortSignal.timeout(tenggatMs) }); }
       catch (e) { if (coba >= 1) throw new GalatBot('gagal', `${u.host}: ${e.message}`); await tidur(backoffMs); continue; }
       if (r.status === 403) stop(u.host, '403, berhenti total');
       if (r.status === 429) {
@@ -71,7 +71,10 @@ export function buatBot({ fetchFn = globalThis.fetch, tidur = (ms) => new Promis
       if (r.status >= 500) { if (coba >= 1) throw new GalatBot('gagal', `${r.status} ${url}`); await tidur(backoffMs); continue; }
       if ([301, 302, 303, 307, 308].includes(r.status) && r.headers.get('location')) {
         if (hop >= 3) throw new GalatBot('gagal', 'terlalu banyak pengalihan ' + url);
-        return ambilSopan(new URL(r.headers.get('location'), url).href, { method, headers }, hop + 1); // tiap lompatan lewat robots dan jeda host baru
+        const tujuan = new URL(r.headers.get('location'), url);
+        // pengalihan robots.txt diikuti langsung; memeriksa robots untuk tujuannya akan berputar tanpa akhir (d-portal, jica)
+        if (untukRobots) { if (hostTerlarang(tujuan.hostname)) throw new GalatBot('daftar_hitam', 'host tidak boleh diminta: ' + tujuan.hostname); return minta(tujuan.href, {}, hop + 1, true); }
+        return ambilSopan(tujuan.href, { method, headers }, hop + 1); // tiap lompatan lewat robots dan jeda host baru
       }
       const buf = Buffer.from(await r.arrayBuffer());
       return { status: r.status, ok: r.ok, headers: r.headers, buf, teks: () => buf.toString('utf-8') };
@@ -82,7 +85,7 @@ export function buatBot({ fetchFn = globalThis.fetch, tidur = (ms) => new Promis
     if (!/^https?:$/.test(u.protocol) || hostTerlarang(u.hostname)) throw new GalatBot('daftar_hitam', 'host tidak boleh diminta: ' + u.hostname);
     if (blokir.has(u.host)) throw new GalatBot('blokir', `${u.host}: ${blokir.get(u.host)}`);
     if (!robots.has(u.host)) {
-      const r = await minta(u.origin + '/robots.txt');
+      const r = await minta(u.origin + '/robots.txt', {}, 0, true);
       if (r.ok) robots.set(u.host, r.teks()); else if (r.status === 404 || r.status === 410) robots.set(u.host, ''); else throw new GalatBot('gagal', `robots.txt ${u.host} ${r.status}`);
     }
     if (!bolehRobots(robots.get(u.host), u.pathname + u.search)) throw new GalatBot('robots', 'robots.txt melarang ' + url);
@@ -151,7 +154,7 @@ export const bangunDenyut = (daftar) => daftar.map((s) => ({ kode: s.kode, nama:
 // Buang rahasia dari teks keluaran: nilai env berkunci (KUNCI/KEY/TOKEN/SECRET/PASSWORD) dan parameter ?key=/token= di URL.
 export const scrub = (t) => Object.entries(process.env).filter(([k, v]) => v && v.length > 5 && /KUNCI|KEY|TOKEN|SECRET|PASSWORD/i.test(k)).reduce((a, [, v]) => a.split(v).join('***'), String(t))
   .replace(/([?&;](?:api[_-]?key|key|token|access[_-]?token|auth|secret|password|kunci|sig|signature)=)[^&\s"'<>]+/gi, '$1***');
-export const jalankanSkrip = (s, kini, menit = 20) => new Promise((ok) => {
+export const jalankanSkrip = (s, kini, menit = s.menit || 20) => new Promise((ok) => {
   const cmd = s.skrip.endsWith('.py') ? 'python3' : process.execPath;
   execFile(cmd, [path.join(ROOT, s.skrip), ...(s.args || [])], { cwd: ROOT, timeout: menit * 6e4, maxBuffer: 8e6, env: { ...process.env, TANGGAL_BANGUN: kini } }, (e, so, se) => {
     ok({ kode: e ? (typeof e.code === 'number' ? e.code : 1) : 0, teks: scrub((se || so || (e && e.message) || '').trim().split('\n').slice(-2).join(' ')) });

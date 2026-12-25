@@ -26,7 +26,7 @@ jobs:
   panen:
     if: ${{ vars.BOT_AKTIF == 'true' }}
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 120
     permissions:
       contents: read
     steps:
@@ -42,6 +42,8 @@ jobs:
         run: |
           git fetch origin data-bot || true
           git checkout origin/data-bot -- data/bot/status.json || true
+          git checkout origin/data-bot -- data/bot/panen || true
+          git checkout origin/data-bot -- data/bot/pantau_sumber.json || true
       - name: Panen dan rangkai
         env:
           SUMBER: ${{ inputs.sumber }}

@@ -1,0 +1,69 @@
+{
+ "sumber": "JDIH Kementerian Sekretariat Negara",
+ "url": [
+  "https://jdih.setneg.go.id/api/hukumproduk/produkhukum"
+ ],
+ "mentah_terakhir": 23,
+ "baris": [
+  {
+   "id": "setneg-P19492",
+   "jenis": "pp",
+   "nomor": "27",
+   "tahun": 2022,
+   "judul": "Peraturan Pemerintah Nomor 27 Tahun 2022 tentang PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT PERUSAHAAN LISTRIK NEGARA",
+   "tanggal": "2022-08-31",
+   "status_di_sumber": "berlaku",
+   "url": "https://jdih.setneg.go.id/detailperaturan?jns=PP&no=27&thn=2022",
+   "status": "perlu_tinjau",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "setneg-P19309",
+   "jenis": "pp",
+   "nomor": "122",
+   "tahun": 2021,
+   "judul": "Peraturan Pemerintah Nomor 122 Tahun 2021 tentang PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT PERUSAHAAN LISTRIK NEGARA",
+   "tanggal": "2021-12-29",
+   "status_di_sumber": "berlaku",
+   "url": "https://jdih.setneg.go.id/detailperaturan?jns=PP&no=122&thn=2021",
+   "status": "perlu_tinjau",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "setneg-P19239",
+   "jenis": "pp",
+   "nomor": "103",
+   "tahun": 2021,
+   "judul": "Peraturan Pemerintah Nomor 103 Tahun 2021 tentang PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT PERUSAHAAN LISTRIK NEGARA",
+   "tanggal": "2021-10-06",
+   "status_di_sumber": "berlaku",
+   "url": "https://jdih.setneg.go.id/detailperaturan?jns=PP&no=103&thn=2021",
+   "status": "perlu_tinjau",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "setneg-P19168",
+   "jenis": "pp",
+   "nomor": "83",
+   "tahun": 2021,
+   "judul": "Peraturan Pemerintah Nomor 83 Tahun 2021 tentang PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT PERUSAHAAN LISTRIK NEGARA",
+   "tanggal": "2021-08-10",
+   "status_di_sumber": "berlaku",
+   "url": "https://jdih.setneg.go.id/detailperaturan?jns=PP&no=83&thn=2021",
+   "status": "perlu_tinjau",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "setneg-P19111",
+   "jenis": "pp",
+   "nomor": "65",
+   "tahun": 2021,
+   "judul": "Peraturan Pemerintah Nomor 65 Tahun 2021 tentang PENAMBAHAN PENYERTAAN MODAL NEGARA REPUBLIK INDONESIA KE DALAM MODAL SAHAM PERUSAHAAN PERSEROAN (PERSERO) PT PERUSAHAAN LISTRIK NEGARA",
+   "tanggal": "2021-05-05",
+   "status_di_sumber": "sebagian",
+   "url": "https://jdih.setneg.go.id/detailperaturan?jns=PP&no=65&thn=2021",
+   "status": "perlu_tinjau",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

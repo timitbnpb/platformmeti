@@ -94,12 +94,13 @@ const TKDN = 'https://tkdn.kemenperin.go.id';
 const KUERI = ['modul surya', 'panel surya', 'sel surya', 'photovoltaic', 'inverter', 'baterai lithium', 'turbin angin', 'turbin air', 'turbin uap', 'pembangkit listrik tenaga', 'mikrohidro'];
 const MAX_HAL = 8;
 export function parseTkdn(html) {
-  const h = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/g, '');
+  // sorotan kata cari (<mark>) dan komentar <!> memotong teks di tengah kata: buang tanpa pemisah
+  const h = html.replace(/<mark\b[^>]*>|<\/mark>|<![^>]*>/g, '').replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/g, '');
   const tok = h.replace(/<[^>]+>/g, '|').replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').split('|').map((s) => s.replace(/\s+/g, ' ').trim()).filter(Boolean);
   const total = +((tok[tok.indexOf('Hasil pencarian sertifikat') + 1] || '0').replace(/\./g, '')) || 0;
   const idx = tok.map((t, i) => (/^KBLI \d+$/.test(t) ? i : -1)).filter((i) => i >= 0);
   const rows = idx.map((s, k) => {
-    const b = tok.slice(s, idx[k + 1] ?? tok.length);
+    const b = tok.slice(s, idx[k + 1] ?? tok.length).filter((x) => !/^HS \d+$/.test(x)); // sejak Des 2026 sebagian kartu menyisipkan kode HS
     const after = (lbl, n = 1) => { const i = b.indexOf(lbl); return i < 0 ? null : b[i + n]; };
     const tk = b.indexOf('Nilai TKDN');
     const bm = b.indexOf('Nilai BMP');
@@ -336,7 +337,8 @@ function selftest() {
 }
 
 const arg = process.argv[2];
-if (arg === '--selftest') selftest();
+if (process.argv[1] !== fileURLToPath(import.meta.url)) { /* diimpor: hanya pengurai */ }
+else if (arg === '--selftest') selftest();
 else if (arg === '--ambil') await cmdAmbil();
 else if (arg === '--tkdn') await cmdTkdn();
 else if (arg === '--bangun') cmdBangun();

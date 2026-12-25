@@ -6,8 +6,8 @@
       "nama": "ESDM Ditjen EBTKE",
       "katalog": "S01",
       "host": "ebtke.esdm.go.id",
-      "url_sinyal": "https://ebtke.esdm.go.id/",
-      "jenis_sinyal": "hash",
+      "url_sinyal": null,
+      "jenis_sinyal": "tanpa",
       "frekuensi": "mingguan",
       "jadwal": "mingguan",
       "mode": "otomatis",
@@ -15,29 +15,35 @@
       "jeda_rilis_hari": 3,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "ebtke_siaran_pers"
+      ]
     },
     {
       "kode": "gatrik_statistik",
       "nama": "ESDM Ditjen Gatrik",
       "katalog": "S02",
       "host": "gatrik.esdm.go.id",
-      "url_sinyal": "https://gatrik.esdm.go.id/",
-      "jenis_sinyal": "hash",
-      "frekuensi": "tahunan",
+      "url_sinyal": null,
+      "jenis_sinyal": "tanpa",
+      "frekuensi": "bulanan",
       "jadwal": "bulanan",
       "mode": "otomatis",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 45,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "gatrik_statistik"
+      ]
     },
     {
       "kode": "minerba_hba",
@@ -56,7 +62,11 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan_akses": {
+        "dicek": "2026-12-25",
+        "sebab": "situs menampilkan halaman \"Sistem Sedang Dalam Perbaikan\""
+      }
     },
     {
       "kode": "esdm_statistik_heesi",
@@ -91,18 +101,21 @@
       "jeda_rilis_hari": 10,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "migas_icp"
+      ]
     },
     {
       "kode": "jdih_esdm",
       "nama": "ESDM JDIH",
       "katalog": "S06",
       "host": "jdih.esdm.go.id",
-      "url_sinyal": "https://jdih.esdm.go.id/",
-      "jenis_sinyal": "hash",
+      "url_sinyal": null,
+      "jenis_sinyal": "tanpa",
       "frekuensi": "mingguan",
       "jadwal": "mingguan",
       "mode": "otomatis",
@@ -110,10 +123,13 @@
       "jeda_rilis_hari": 3,
       "dataset": [],
       "utama": true,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "jdih_esdm"
+      ]
     },
     {
       "kode": "pln_ruptl",
@@ -151,7 +167,11 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan_akses": {
+        "dicek": "2026-12-25",
+        "sebab": "web.pln.co.id tidak ada di DNS (ENOTFOUND)"
+      }
     },
     {
       "kode": "pln_eproc",
@@ -170,7 +190,11 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan_akses": {
+        "dicek": "2026-12-25",
+        "sebab": "web.pln.co.id tidak ada di DNS; eproc.pln.co.id tidak menjawab dalam 30 detik"
+      }
     },
     {
       "kode": "bps_api",
@@ -205,10 +229,13 @@
       "jeda_rilis_hari": 3,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "satudata_go_id"
+      ]
     },
     {
       "kode": "satudata_kemendes",
@@ -217,17 +244,21 @@
       "host": "satudata.kemendesa.go.id",
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
-      "frekuensi": "tahunan",
-      "jadwal": "manual",
+      "frekuensi": "kuartalan",
+      "jadwal": "kuartalan",
       "mode": "semi_manual",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 45,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "robots melarang /api/; hanya halaman /dataset yang dibaca",
+      "args": [
+        "satudata_kemendes"
+      ]
     },
     {
       "kode": "djppr_sbn_hijau",
@@ -246,7 +277,11 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan_akses": {
+        "dicek": "2026-12-25",
+        "sebab": "sertifikat TLS www.djppr.kemenkeu.go.id tidak cocok dengan nama host; djppr.kemenkeu.go.id terbuka tetapi aplikasi satu halaman, API belum ditelusuri"
+      }
     },
     {
       "kode": "djpk_kemenkeu",
@@ -265,7 +300,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Usul cabut (2026-12-25): hanya kutipan manual (dipantau pantau_sumber)."
     },
     {
       "kode": "kemenperin_tkdn",
@@ -279,12 +315,15 @@
       "mode": "otomatis",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 3,
-      "dataset": [],
+      "dataset": [
+        "tkdn_produk"
+      ],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/kemenperin_tkdn.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "menit": 35
     },
     {
       "kode": "bkpm_realisasi",
@@ -360,7 +399,11 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan_akses": {
+        "dicek": "2026-12-25",
+        "sebab": "srn.menlhk.go.id tidak ada di DNS (ENOTFOUND)"
+      }
     },
     {
       "kode": "amdalnet",
@@ -414,10 +457,13 @@
       "jeda_rilis_hari": 30,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "jetp_sekretariat"
+      ]
     },
     {
       "kode": "open_tender",
@@ -464,17 +510,21 @@
       "host": "pxweb.irena.org",
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
-      "frekuensi": "tahunan",
+      "frekuensi": "bulanan",
       "jadwal": "bulanan",
       "mode": "otomatis",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 45,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Lisensi IRENA: nonkomersial dengan atribusi; pemakaian komersial perlu izin tertulis",
+      "args": [
+        "irena_pxweb"
+      ]
     },
     {
       "kode": "gem_tracker",
@@ -528,10 +578,13 @@
       "jeda_rilis_hari": 10,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "worldbank_proyek"
+      ]
     },
     {
       "kode": "adb_iati",
@@ -550,7 +603,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Usul cabut (2026-12-25): ganda dengan iati_dportal (aktivitas ADB di IATI sudah ikut terpanen)."
     },
     {
       "kode": "aiib",
@@ -566,10 +620,13 @@
       "jeda_rilis_hari": 30,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "aiib"
+      ]
     },
     {
       "kode": "gcf",
@@ -585,10 +642,13 @@
       "jeda_rilis_hari": 30,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "gcf"
+      ]
     },
     {
       "kode": "ifc_disclosures",
@@ -607,7 +667,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Cek 2026-12-25: portal berupa aplikasi JavaScript, belum ada pemanen; aktivitas IFC yang dilaporkan ke IATI ikut panen iati_dportal."
     },
     {
       "kode": "jica",
@@ -616,17 +677,20 @@
       "host": "www.jica.go.jp",
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
-      "frekuensi": "tahunan",
-      "jadwal": "manual",
+      "frekuensi": "kuartalan",
+      "jadwal": "kuartalan",
       "mode": "semi_manual",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 45,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "jica"
+      ]
     },
     {
       "kode": "owid",
@@ -664,7 +728,8 @@
       "skrip": null,
       "butuh_kunci": "EIA_KUNCI",
       "robots_boleh": true,
-      "status": "perlu_kunci"
+      "status": "perlu_kunci",
+      "catatan": "Usul cabut (2026-12-25): hanya dikutip manual di dua berkas, dan butuh kunci."
     },
     {
       "kode": "openalex",
@@ -702,7 +767,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Usul cabut (2026-12-25): tidak ada berkas public/data yang memakainya."
     },
     {
       "kode": "doaj",
@@ -721,7 +787,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Usul cabut (2026-12-25): tidak memberi makan data (hanya muncul sebagai nama jurnal dari OpenAlex)."
     },
     {
       "kode": "comtrade",
@@ -756,10 +823,11 @@
       "jeda_rilis_hari": 10,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/pink_sheet.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "CC BY 4.0"
     },
     {
       "kode": "imf_komoditas",
@@ -778,7 +846,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Usul cabut (2026-12-25): tidak ada berkas public/data yang memakainya; harga komoditas dari Pink Sheet."
     },
     {
       "kode": "rmi",
@@ -797,7 +866,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Usul cabut (2026-12-25): hanya kutipan laporan manual (dipantau pantau_sumber); umpan RSS-nya basi sejak 2023."
     },
     {
       "kode": "pycenter",
@@ -816,7 +886,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Usul cabut (2026-12-25): tidak ada berkas public/data yang memakainya."
     },
     {
       "kode": "berita_energi",
@@ -870,10 +941,13 @@
       "jeda_rilis_hari": 3,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "peraturan_go_id"
+      ]
     },
     {
       "kode": "jdih_setneg",
@@ -889,10 +963,13 @@
       "jeda_rilis_hari": 3,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "jdih_setneg"
+      ]
     },
     {
       "kode": "jdihn",
@@ -911,7 +988,11 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan_akses": {
+        "dicek": "2026-12-25",
+        "sebab": "rantai sertifikat TLS jdihn.go.id tidak lengkap (UNABLE_TO_VERIFY_LEAF_SIGNATURE); pemeriksaan TLS tidak dimatikan"
+      }
     },
     {
       "kode": "dpr_prolegnas",
@@ -975,7 +1056,7 @@
       "kode": "iati_dportal",
       "nama": "IATI Registry atau d-portal",
       "katalog": "S71",
-      "host": "iatiregistry.org",
+      "host": "d-portal.org",
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
       "frekuensi": "bulanan",
@@ -985,7 +1066,7 @@
       "jeda_rilis_hari": 10,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/pendanaan_int.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
       "status": "basi"
@@ -1054,17 +1135,20 @@
       "host": "garuda.kemdiktisaintek.go.id",
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
-      "frekuensi": "statis",
-      "jadwal": "manual",
+      "frekuensi": "bulanan",
+      "jadwal": "bulanan",
       "mode": "semi_manual",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 0,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "garuda"
+      ]
     },
     {
       "kode": "pddikti",
@@ -1083,7 +1167,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "catatan": "Usul cabut (2026-12-25): hanya kutipan manual (dipantau pantau_sumber)."
     },
     {
       "kode": "ppi_worldbank",
@@ -1099,10 +1184,13 @@
       "jeda_rilis_hari": 45,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "ppi_worldbank"
+      ]
     },
     {
       "kode": "aiddata",
@@ -1111,17 +1199,20 @@
       "host": "www.aiddata.org",
       "url_sinyal": null,
       "jenis_sinyal": "tanpa",
-      "frekuensi": "statis",
-      "jadwal": "manual",
+      "frekuensi": "kuartalan",
+      "jadwal": "kuartalan",
       "mode": "semi_manual",
       "jenis_waktu": "rilisan",
       "jeda_rilis_hari": 0,
       "dataset": [],
       "utama": false,
-      "skrip": null,
+      "skrip": "scripts/panen/daftar_resmi.mjs",
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi"
+      "status": "basi",
+      "args": [
+        "aiddata"
+      ]
     },
     {
       "kode": "wikidata",
@@ -1140,8 +1231,8 @@
       "skrip": null,
       "butuh_kunci": null,
       "robots_boleh": true,
-      "status": "basi",
-      "catatan": "robots Wikidata melarang /sparql dan /w/ untuk agen *; bot memeriksa host di tiap putaran"
+      "status": "blokir",
+      "catatan": "Cek 2026-12-25: robots www.wikidata.org melarang /w/ dan /sparql untuk agen *. Tidak dipanen otomatis; skrip lama di scripts/pipa yang memakai API itu perlu keputusan pemilik."
     }
   ]
 }

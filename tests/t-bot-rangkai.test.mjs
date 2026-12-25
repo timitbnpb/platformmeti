@@ -34,7 +34,7 @@ test('T06 satu langkah gagal tidak menggagalkan putaran; turunan berhenti; masuk
 });
 test('T06 jadwal harian tidak menjalankan langkah bulanan', async () => {
   const lap = await rangkai({ jadwal: 'harian', kini: '2026-11-11', kering: true, panenFn: async () => ({ hasil: [], isu: [] }), log: () => {} });
-  assert.deepEqual(Object.keys(lap), ['panen', 'bangun:berita_turunan.mjs', 'bangun:rekonsiliasi.mjs', 'bangun:proyek_macet.mjs', 'bangun:apa_baru.mjs', 'salin:beranda.mjs', 'salin:riwayat_angka.mjs', 'salin:kalender_rilis.mjs', 'salin:beda_potret.mjs']);
+  assert.deepEqual(Object.keys(lap), ['panen', 'bangun:berita_turunan.mjs', 'bangun:rekonsiliasi.mjs', 'bangun:proyek_macet.mjs', 'bangun:apa_baru.mjs', 'salin:beranda.mjs', 'salin:kalender_rilis.mjs', 'salin:beda_potret.mjs', 'salin:riwayat_angka.mjs']);
 });
 
 // bot_pr dengan git nyata

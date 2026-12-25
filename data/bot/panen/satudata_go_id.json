@@ -1,0 +1,189 @@
+{
+ "sumber": "Satu Data Indonesia (data.go.id)",
+ "url": [
+  "https://data.go.id/dataset?q=energi+terbarukan"
+ ],
+ "mentah_terakhir": 20,
+ "baris": [
+  {
+   "id": "sdi-jumlah-penerima-lampu-tenaga-surya-hemat-energi-ltshe",
+   "judul": "Jumlah penerima Lampu Tenaga Surya Hemat Energi (LTSHE)",
+   "instansi": "Kementerian Energi dan Sumber Daya Mineral",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/jumlah-penerima-lampu-tenaga-surya-hemat-energi-ltshe",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-intensitas-energi-primer-sbm-miliarrupiah",
+   "judul": "Intensitas energi primer (SBM/MiliarRupiah)",
+   "instansi": "Kementerian Energi dan Sumber Daya Mineral",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/intensitas-energi-primer-sbm-miliarrupiah",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-penurunan-emisi-grk-sektor-energi",
+   "judul": "Penurunan Emisi GRK Sektor Energi",
+   "instansi": "Kementerian Energi dan Sumber Daya Mineral",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/penurunan-emisi-grk-sektor-energi",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-persentase-bauran-energi-baru-terbarukan",
+   "judul": "Persentase Bauran Energi Baru Terbarukan",
+   "instansi": "Provinsi Jawa Timur",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/persentase-bauran-energi-baru-terbarukan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-bauran-energi-terbarukan3",
+   "judul": "Bauran energi terbarukan",
+   "instansi": "Kabupaten Malinau",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/bauran-energi-terbarukan3",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-pembangkit-listrik-tenaga-energi-baru-terbarukan",
+   "judul": "Pembangkit Listrik Tenaga Energi Baru Terbarukan",
+   "instansi": "Provinsi Kalimantan Utara",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/pembangkit-listrik-tenaga-energi-baru-terbarukan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-nilai-bauran-ebt-porsi-ebt-dalam-bauran-energi-primer",
+   "judul": "Nilai Bauran EBT (Porsi EBT Dalam Bauran Energi Primer)",
+   "instansi": "Provinsi Kalimantan Utara",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/nilai-bauran-ebt-porsi-ebt-dalam-bauran-energi-primer",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-data-energi-provinsi-kalimantan-timur-tahun-2021-2022",
+   "judul": "Data Energi Provinsi Kalimantan Timur Tahun 2021-2023",
+   "instansi": "Provinsi Kalimantan Timur",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/data-energi-provinsi-kalimantan-timur-tahun-2021-2022",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-jumlah-ketersediaan-energi-terbarukan-yang-sudah-dikelola",
+   "judul": "Jumlah ketersediaan energi terbarukan yang sudah dikelola",
+   "instansi": "Kabupaten Bandung",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/jumlah-ketersediaan-energi-terbarukan-yang-sudah-dikelola",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-jumlah-energi-dari-energi-baru-terbarukan",
+   "judul": "Jumlah Energi dari Energi Baru Terbarukan",
+   "instansi": "Provinsi Jawa Timur",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/jumlah-energi-dari-energi-baru-terbarukan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-bauran-energi-terbarukan",
+   "judul": "Bauran Energi Terbarukan",
+   "instansi": "Badan Pusat Statistik",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/bauran-energi-terbarukan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-bauran-energi-terbarukan1",
+   "judul": "Bauran Energi Terbarukan",
+   "instansi": "Kota Padang Panjang",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/bauran-energi-terbarukan1",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-persentase-pelaksanaan-program-pengelolaan-energi-terbarukan",
+   "judul": "Persentase Pelaksanaan Program Pengelolaan Energi Terbarukan",
+   "instansi": "Provinsi Sumatera Selatan",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/persentase-pelaksanaan-program-pengelolaan-energi-terbarukan",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-data-bauran-energi-kalimantan-barat",
+   "judul": "Data bauran energi Kalimantan Barat Tahun 2023",
+   "instansi": "Provinsi Kalimantan Barat",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/data-bauran-energi-kalimantan-barat",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-porsi-ebtenergi-baru-terbarukan-dalam-bauran-energi",
+   "judul": "Porsi EBT(Energi Baru Terbarukan) dalam bauran energi",
+   "instansi": "Provinsi Lampung",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/porsi-ebtenergi-baru-terbarukan-dalam-bauran-energi",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-tabel-28-3-1-jumlah-infrastruktur-energi-baru-terbarukan-di-kabupaten-purworejo",
+   "judul": "Tabel 28.3.1. Jumlah Infrastruktur Energi Baru Terbarukan di Kabupaten Purworejo",
+   "instansi": "Kabupaten Purworejo",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/tabel-28-3-1-jumlah-infrastruktur-energi-baru-terbarukan-di-kabupaten-purworejo",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-bauran-energi-terbarukan2",
+   "judul": "Bauran Energi Terbarukan",
+   "instansi": "Kota Padang Panjang",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/bauran-energi-terbarukan2",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-peraturan-menteri-energi-dan-sumber-daya-mineral-republik-indonesia-nomor-40-tahun-2014",
+   "judul": "PERATURAN MENTERI ENERGI DAN SUMBER DAYA MINERAL REPUBLIK INDONESIA NOMOR 40 TAHUN 2014",
+   "instansi": "Kota Semarang",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/peraturan-menteri-energi-dan-sumber-daya-mineral-republik-indonesia-nomor-40-tahun-2014",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-peraturan-menteri-energi-dan-sumber-daya-mineral-republik-indonesia-nomor-32-tahun-2014",
+   "judul": "PERATURAN MENTERI ENERGI DAN SUMBER DAYA MINERAL REPUBLIK INDONESIA NOMOR 32 TAHUN 2014",
+   "instansi": "Kota Semarang",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/peraturan-menteri-energi-dan-sumber-daya-mineral-republik-indonesia-nomor-32-tahun-2014",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "sdi-jumlah-ketersediaan-energi-terbarukan-yang-ada-di-kabupaten-bandung",
+   "judul": "Jumlah ketersediaan energi terbarukan yang ada di Kabupaten Bandung",
+   "instansi": "Kabupaten Bandung",
+   "tanggal": null,
+   "url": "https://data.go.id/dataset/dataset/jumlah-ketersediaan-energi-terbarukan-yang-ada-di-kabupaten-bandung",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

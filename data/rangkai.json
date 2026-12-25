@@ -1,318 +1,106 @@
 {
- "catatan": "Rangkaian pipa (JM-T06). langkah.bangun/sambung/potret/periksa/salin dijalankan scripts/pipa/rangkai.mjs sesudah panen (_bot.mjs). Skrip panen yang tercatat di data/sumber_jadwal.json juga terpasang. Setiap skrip di scripts/{panen,pipa,direktori,mesin} yang tidak dirujuk berkas lain WAJIB muncul di sini (langkah) atau di pensiun, dengan alasan; gerbang tests/t-bot-rangkai.test.mjs menagih. Hubung dan skor (sensus, kuadran, keyakinan) ada di dalam potret.mjs; lapis dan jaga unggah di potret.mjs --periksa. Unggah R2 (unggah_potret.mjs) bukan bagian bot.",
+ "catatan": "Rangkaian pipa (JM-T06). langkah.bangun/sambung/potret/periksa/salin dijalankan scripts/pipa/rangkai.mjs sesudah panen (_bot.mjs). Skrip panen yang tercatat di data/sumber_jadwal.json juga terpasang. Setiap skrip di scripts/{panen,pipa,direktori,mesin} yang tidak dirujuk berkas lain WAJIB muncul di sini (langkah) atau di pensiun, dengan alasan; gerbang tests/t-bot-rangkai.test.mjs menagih. Hubung dan skor (sensus, kuadran, keyakinan) ada di dalam potret.mjs; lapis dan jaga unggah di potret.mjs --periksa. Unggah R2 (unggah_potret.mjs) bukan bagian bot. Urutan skrip di \"bangun\" mengikuti ketergantungan (hulu dulu). pelengkap.mjs wajib sesudah hilirisasi/psel/proyek_terpadu (memasang kembali isian bersumber). Alasan skrip yang sengaja tidak dijadwalkan: docs/perencanaan/PANEN-BERKALA.md.",
  "langkah": [
-  {
-   "id": "bangun",
-   "syarat": [],
-   "skrip": [
-    {
-     "skrip": "scripts/pipa/berita_turunan.mjs",
-     "jadwal": [
-      "harian"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/rekonsiliasi.mjs",
-     "jadwal": [
-      "harian"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/proyek_macet.mjs",
-     "jadwal": [
-      "harian"
-     ]
-    },
-    {"skrip": "scripts/pipa/pasar.mjs", "args": ["--kurs"], "jadwal": ["mingguan", "manual"]},
-    {
-     "skrip": "scripts/pipa/apa_baru.mjs",
-     "jadwal": [
-      "harian"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/cocok_pendana_profil.mjs",
-     "jadwal": [
-      "mingguan"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/lembar_fakta.mjs",
-     "jadwal": [
-      "mingguan"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/basis_angka.mjs",
-     "jadwal": [
-      "mingguan"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/indeks_cari.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/data_atlas.mjs",
-     "jadwal": [
-      "bulanan"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/data_kelistrikan.mjs",
-     "jadwal": [
-      "bulanan"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/data_target.mjs",
-     "jadwal": [
-      "bulanan"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/perizinan_indeks.mjs",
-     "jadwal": [
-      "bulanan"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/katalog_sumber.mjs",
-     "jadwal": [
-      "bulanan"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/data_energi.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/hitung_asumsi.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/data_plts_atap_hitung.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/data_rantai_org.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/kalender_ics.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/kerja_hitung.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/proyek_berita.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/proyek_koordinat.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/potret_kalender.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/potret_orang.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/blok_kosong.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/panen/psn_cek_url.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/panen/produk_global.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/panen/perjanjian_dagang.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/panen/global_surya.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/panen/global_lain_lengkapi.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/panen/esg_rantai_simulasi_tkdn.mjs",
-     "jadwal": [
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/katalog_data.mjs",
-     "jadwal": [
-      "mingguan"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "sambung",
-   "syarat": [
-    "data-panen/direktori"
-   ],
-   "skrip": [
-    {
-     "skrip": "scripts/pipa/data_direktori.mjs",
-     "jadwal": [
-      "bulanan",
-      "manual"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "potret",
-   "syarat": [
-    "data-panen"
-   ],
-   "skrip": [
-    {
-     "skrip": "scripts/pipa/potret.mjs",
-     "jadwal": [
-      "bulanan",
-      "manual"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "periksa",
-   "syarat": [
-    "data-panen/potret"
-   ],
-   "skrip": [
-    {
-     "skrip": "scripts/pipa/potret.mjs",
-     "args": [
-      "--periksa"
-     ],
-     "jadwal": [
-      "bulanan",
-      "manual"
-     ]
-    }
-   ]
-  },
-  {
-   "id": "salin",
-   "syarat": [
-    "data-panen/potret/publik"
-   ],
-   "skrip": [
-    {
-     "skrip": "scripts/pipa/salin_potret.mjs",
-     "args": [
-      "organisasi",
-      "proyek"
-     ],
-     "jadwal": [
-      "bulanan",
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/orang_gabung.mjs",
-     "jadwal": [
-      "bulanan",
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/ringkas_hitung.mjs",
-     "jadwal": [
-      "bulanan",
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/angka_kunci.mjs",
-     "jadwal": [
-      "bulanan",
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/analisis_lima.mjs",
-     "jadwal": [
-      "bulanan",
-      "manual"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/beranda.mjs",
-     "jadwal": [
-      "harian"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/riwayat_angka.mjs",
-     "jadwal": [
-      "harian"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/kalender_rilis.mjs",
-     "jadwal": [
-      "harian"
-     ]
-    },
-    {
-     "skrip": "scripts/pipa/beda_potret.mjs",
-     "jadwal": [
-      "harian"
-     ]
-    }
-   ]
-  }
+  {"id": "bangun", "syarat": [], "skrip": [
+   {"skrip":"scripts/pipa/pasar.mjs", "args":["--kurs"], "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/gem_pembangkit.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/proyek_terpadu.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/data_atlas.mjs", "jadwal":["bulanan"]},
+   {"skrip":"scripts/pipa/data_kelistrikan.mjs", "jadwal":["bulanan"]},
+   {"skrip":"scripts/panen/akses_energi.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/angka_kunci.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/data_plts_atap_hitung.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/peluang.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/risiko_proyek.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/desa_akses.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/rued_capaian.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/paket_pemda.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/radar_kabupaten.mjs", "args":["bangun"], "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/perizinan_indeks.mjs", "jadwal":["bulanan"]},
+   {"skrip":"scripts/pipa/investasi.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/analisis_lima.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/atlas.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/blok_kosong.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/captive_power.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/rantai_pasok.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/cerita_bangun.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/emisi_peringkat.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/indeks_analisis.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/klaim_lahan.mjs", "args":["bangun"], "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/integritas_karbon.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/kebijakan_info.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/kerja_hitung.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/keuangan_hijau.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/kinerja_pembangkit.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/ringkas_hitung.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/konsistensi.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/kredit_foto.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/lokasi_hijau.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/istilah.mjs", "jadwal":["bulanan", "manual"]},
+   {"skrip":"scripts/pipa/panduan_bangun.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/pasar_hijau.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/potret_pengguna.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/produk_meti.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/proyek_besar.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/proyek_rekon.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/rapor_bulanan.mjs", "jadwal":["bulanan", "manual"]},
+   {"skrip":"scripts/pipa/ringkasan_eksekutif.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/terpadu.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/hilirisasi.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/dedieselisasi.mjs", "args":["bangun"], "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/panen/pltu.mjs", "args":["--bangun"], "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/panen/psel.mjs", "args":["--bangun"], "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/pelengkap.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/transaksi.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/indeks_cari.mjs", "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/berita_turunan.mjs", "jadwal":["harian"]},
+   {"skrip":"scripts/pipa/rekonsiliasi.mjs", "jadwal":["harian"]},
+   {"skrip":"scripts/pipa/proyek_macet.mjs", "jadwal":["harian"]},
+   {"skrip":"scripts/pipa/cocok_pendana_profil.mjs", "jadwal":["mingguan"]},
+   {"skrip":"scripts/panen/produk_global.mjs", "jadwal":["manual", "mingguan"]},
+   {"skrip":"scripts/pipa/lembar_fakta.mjs", "jadwal":["mingguan"]},
+   {"skrip":"scripts/pipa/basis_angka.mjs", "jadwal":["mingguan"]},
+   {"skrip":"scripts/pipa/apa_baru.mjs", "jadwal":["harian"]},
+   {"skrip":"scripts/panen/pantau_sumber.mjs", "args":["--batas=500", "--menit=20"], "jadwal":["mingguan", "manual"]},
+   {"skrip":"scripts/pipa/data_target.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/data_energi.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/hitung_asumsi.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/data_rantai_org.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/kalender_ics.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/proyek_berita.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/proyek_koordinat.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/potret_kalender.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/potret_orang.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/panen/psn_cek_url.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/panen/perjanjian_dagang.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/panen/global_surya.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/panen/global_lain_lengkapi.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/panen/esg_rantai_simulasi_tkdn.mjs", "jadwal":["manual"]},
+   {"skrip":"scripts/pipa/katalog_sumber.mjs", "jadwal":["bulanan"]},
+   {"skrip":"scripts/pipa/katalog_data.mjs", "jadwal":["mingguan"]}
+  ]},
+  {"id": "salin", "syarat": [], "skrip": [
+   {"skrip":"scripts/pipa/beranda.mjs", "jadwal":["harian"]},
+   {"skrip":"scripts/pipa/kalender_rilis.mjs", "jadwal":["harian"]},
+   {"skrip":"scripts/pipa/beda_potret.mjs", "jadwal":["harian"]}
+  ]},
+  {"id": "sambung", "syarat": ["data-panen/direktori"], "skrip": [
+   {"skrip":"scripts/pipa/data_direktori.mjs", "jadwal":["bulanan", "manual"]}
+  ]},
+  {"id": "potret", "syarat": ["data-panen"], "skrip": [
+   {"skrip":"scripts/pipa/potret.mjs", "jadwal":["bulanan", "manual"]}
+  ]},
+  {"id": "periksa", "syarat": ["data-panen/potret"], "skrip": [
+   {"skrip":"scripts/pipa/potret.mjs", "args":["--periksa"], "jadwal":["bulanan", "manual"]}
+  ]},
+  {"id": "salin", "syarat": ["data-panen/potret/publik"], "skrip": [
+   {"skrip":"scripts/pipa/salin_potret.mjs", "args":["organisasi", "proyek"], "jadwal":["bulanan", "manual"]},
+   {"skrip":"scripts/pipa/orang_gabung.mjs", "jadwal":["bulanan", "manual"]},
+   {"skrip":"scripts/pipa/ringkas_hitung.mjs", "jadwal":["bulanan", "manual"]},
+   {"skrip":"scripts/pipa/angka_kunci.mjs", "jadwal":["bulanan", "manual"]},
+   {"skrip":"scripts/pipa/analisis_lima.mjs", "jadwal":["bulanan", "manual"]},
+   {"skrip":"scripts/pipa/riwayat_angka.mjs", "jadwal":["harian"]}
+  ]}
  ],
  "pensiun": {
   "scripts/mesin/bangun.mjs": "langkah terbit public/ ke dist/ (dijalankan wrangler), bukan pipa data",

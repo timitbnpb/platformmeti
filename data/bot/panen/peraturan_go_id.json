@@ -1,0 +1,23 @@
+{
+ "sumber": "peraturan.go.id (Ditjen PP)",
+ "url": [
+  "https://peraturan.go.id/uu",
+  "https://peraturan.go.id/pp",
+  "https://peraturan.go.id/perpres",
+  "https://peraturan.go.id/permen"
+ ],
+ "mentah_terakhir": 80,
+ "baris": [
+  {
+   "id": "ppid-perpres-no-11-tahun-2026",
+   "judul": "Peraturan Presiden Nomor 11 Tahun 2026 tentang Survei Hidrografi dan Pemetaan Hidrografi Nasional",
+   "tanggal": null,
+   "url": "https://peraturan.go.id/id/perpres-no-11-tahun-2026",
+   "jenis": "perpres",
+   "nomor": "11",
+   "tahun": 2026,
+   "status": "perlu_tinjau",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

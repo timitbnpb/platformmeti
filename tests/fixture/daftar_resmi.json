@@ -1,0 +1,21 @@
+{
+ "ebtke": "{\"data\":[{\"id\":7,\"judul\":\"Siaran &amp; Uji\",\"tgl_upload\":\"2026-12-18 00:00:00\",\"slug\":\"uji\",\"kategori_artikel\":{\"slug\":\"siaran-pers\"}}]}",
+ "gatrik_siaran": "{\"data\":[{\"id\":1,\"judul\":\"Pers\",\"tgl_upload\":\"2026-10-15 19:02:08\",\"slug\":\"pers\"}]}",
+ "gatrik_statistik": "{\"data\":[{\"id\":2,\"judul\":\"Statistik Ketenagalistrikan Tahun 2025\",\"tgl_upload\":\"2026-12-02 00:00:00\",\"slug\":\"statistik-2025\"},{\"id\":3,\"judul\":\"Brosur\",\"slug\":\"b\"}]}",
+ "jdih_esdm": "<p><a class=\"x\" href=\"/dokumen/view?id=9\" title=\"lihat detail\">Peraturan Menteri Energi dan Sumber Daya Mineral Nomor 14 Tahun 2026 tentang Listrik Perdesaan</a></p>",
+ "peraturan_go_id": "<p style=\"padding-top: -2;\">Peraturan Presiden Nomor 101 Tahun 2026</p>\n<p><a href=\"/id/perpres-no-101-tahun-2026\" title=\"lihat detail\" data-pjax=\"0\">Energi Terbarukan</a></p>",
+ "jdih_setneg": "{\"data\":[{\"idperaturan\":\"P1\",\"no_peraturan\":\"40\",\"tahun\":\"2025\",\"tentang\":\"KEBIJAKAN ENERGI NASIONAL\",\"jns\":\"PP\",\"nama_jenis\":\"Peraturan Pemerintah\",\"diundangkan\":\"2025-09-15T00:00:00.000Z\",\"status_hukum\":\"berlaku\"}]}",
+ "migas_icp": "<a href=\"https://migas.esdm.go.id/cms/uploads/informasi-publik/DATA%20ICP/ICP%202026/Kepmen_ICP_Bulan_November_2026.pdf\">x</a>",
+ "jetp": "<a href=\"news/satu\" class=\"card\"><div>11 Dec 2025</div><h3 class=\"a\">Laporan JETP</h3></a>",
+ "satudata": "<a class=\"block\" href=\"/dataset/dataset/lampu-surya\"><h3 class=\"f\">Lampu Surya</h3><span class=\"text-sm text-blue-400\">Kementerian ESDM</span></a>",
+ "tkdn": "<p>Hasil pencarian sertifikat</p><b>1</b><div>KBLI 27310</div><span>Berlaku</span><b>PT Kabel Uji</b><i>Merk UJI · Tipe NYY</i><i>Kabel Listrik</i><i>· Kota Bekasi</i><b>Nilai TKDN</b><b>55</b><b>,50%</b><b>Berlaku s/d</b><b>04 Jun 2031</b><b>Kelompok Barang</b><b>Peralatan Kelistrikan</b><b>Provinsi</b><b>Jawa Barat</b><b>Diterbitkan</b><b>04 Jun 2026</b>",
+ "wb_proyek": "{\"projects\": {\"P1\": {\"id\": \"P1\", \"project_name\": \"Geothermal Uji\", \"boardapprovaldate\": \"2026-01-02T00:00:00Z\", \"totalcommamt\": \"1,000\", \"status\": \"Active\"}, \"P2\": {\"id\": \"P2\", \"project_name\": \"Health Uji\"}}}",
+ "aiib": "var data=[\n\t{\"date\":\"2026\",\"economy\":\"Indonesia\",\"name\":\"Indonesia: Uji\",\"sector\":\"Energy\",\"approved_funding\":\"USD1 million\",\"status\":\"Approved\",\"path\":\"/en/projects/details/2026/approved/uji.html\"},\n\t{\"date\":\"2026\",\"economy\":\"China\",\"name\":\"X\",\"path\":\"/x.html\"},\n];",
+ "gcf": "<a href=\"/portfolio/projects/fp999\" class=\"group\">\n<div><p class=\"f-body-bold x\">\n  Proyek Uji\n </p></div></a>",
+ "jica": "<a href=\"/english/overseas/indonesia/information/press/2026/1_2.html\" class=\"\">\n<div><time>2026.09.30</time><span class=\"text \">Siaran Uji</span></div></a>",
+ "irena": "[{\"id\": \"T.px\", \"text\": \"Tabel uji\", \"updated\": \"2026-09-28T17:56:28\"}]",
+ "ppi": "<a href=\"https://www.worldbank.org/content/dam/PPI/documents/2024-PPI-Full-DTA.dta\">unduh</a>",
+ "aiddata": "<a href=\"/data/chinas-loans-uji-1-0\" class=\"w\"></a><a href=\"/data/lain\" class=\"w\"></a>",
+ "garuda": "<div class=\"article-item\"><a class=\"title-article\" href=\"/documents/detail/5\"><xmp>Judul Uji</xmp></a></div>",
+ "kemendes": "<a href=\"/dataset/data-uji-2026\">Data Uji</a><a href=\"/dataset/data-uji-2026\" class=\"label\">CSV</a>"
+}

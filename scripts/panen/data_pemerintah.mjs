@@ -61,5 +61,6 @@ export function bangunSemua() {
   return r.tidak_cocok;
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  for (const d of ['comtrade', 'bkpm']) if (!fs.existsSync(MENTAH + d) || !fs.readdirSync(MENTAH + d).length) { console.error(`mentah ${MENTAH + d} kosong: tidak menulis apa pun (panen dulu)`); process.exit(1); }
   const tc = bangunSemua(); if (tc.length) console.log('provinsi tak cocok:', tc);
 }

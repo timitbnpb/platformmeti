@@ -175,5 +175,7 @@ export function bangunSemua() {
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const { keu, kar, tkdn } = bangunSemua();
   console.log('pendanaan', keu.baris.filter((b) => b.kelompok === 'pendanaan').length, '| bursa', kar.baris.filter((b) => b.kelompok === 'bursa_karbon').length, '| srn', kar.baris.filter((b) => b.kelompok === 'proyek_srn').length, '| tkdn', tkdn.jumlah);
+  const susut = Object.entries({ keuangan: keu, karbon: kar, tkdn }).filter(([n, d]) => fs.existsSync(path.join(ROOT, `public/data/${n}.json`)) && d.baris.length < baca(`public/data/${n}.json`).baris.length).map(([n]) => n);
+  if (susut.length) { console.error('baris menyusut (masukan data-panen tidak lengkap), tidak menulis apa pun: ' + susut.join(', ')); process.exit(1); }
   if (!process.argv.includes('--cek')) { tulis('public/data/keuangan.json', keu); tulis('public/data/karbon.json', kar); tulis('public/data/tkdn.json', tkdn); }
 }

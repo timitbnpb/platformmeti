@@ -1,0 +1,319 @@
+{
+ "sumber": "World Bank Projects & Operations",
+ "url": [
+  "https://search.worldbank.org/api/v2/projects?format=json&countrycode_exact=ID&rows=200&srt=boardapprovaldate&order=desc"
+ ],
+ "mentah_terakhir": 31,
+ "baris": [
+  {
+   "id": "wb-P174350",
+   "judul": "Indonesia Sustainable Least-cost Electrification-1 (ISLE-1) Program",
+   "tanggal": "2023-06-26",
+   "nilai_usd": 500000000,
+   "status_di_sumber": "Active",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P174350",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P172256",
+   "judul": "Development of Pumped Storage Hydropower in Java Bali System Project",
+   "tanggal": "2021-09-10",
+   "nilai_usd": 610000000,
+   "status_di_sumber": "Active",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P172256",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P166071",
+   "judul": "Indonesia Geothermal Resource Risk Mitigation Project (GREM)",
+   "tanggal": "2019-09-26",
+   "nilai_usd": 325000000,
+   "status_di_sumber": "Active",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P166071",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P154291",
+   "judul": "Indonesia Energy Sector DPL",
+   "tanggal": "2015-12-01",
+   "nilai_usd": 500000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P154291",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P123994",
+   "judul": "Indonesia Second Power Transmission Development Project",
+   "tanggal": "2013-07-08",
+   "nilai_usd": 325000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P123994",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P125405",
+   "judul": "National Community Empowerment Program In Urban Areas For 2012-2015",
+   "tanggal": "2012-11-20",
+   "nilai_usd": 289500000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P125405",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P131296",
+   "judul": "National Community Empowerment Program In Urban Areas For 2012-2014",
+   "tanggal": "2012-11-20",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P131296",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P128826",
+   "judul": "ID - Partnership for Market Readiness",
+   "tanggal": "2012-05-07",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P128826",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P113078",
+   "judul": "Geothermal Clean Energy Investment Project",
+   "tanggal": "2011-07-26",
+   "nilai_usd": 175000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P113078",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P122810",
+   "judul": "FOURTH NATIONAL PROGRAM FOR COMMUNITY EMPOWERMENT IN RURAL AREA (PNPM IV)",
+   "tanggal": "2011-07-14",
+   "nilai_usd": 531190000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P122810",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P126423",
+   "judul": "Indonesia - Third National Program for Community Empowerment in Rural Areas - Additional Financing",
+   "tanggal": "2011-06-02",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P126423",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P112158",
+   "judul": "Pumped Storage Technical Assistance Project",
+   "tanggal": "2011-05-26",
+   "nilai_usd": 640000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P112158",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P125600",
+   "judul": "Third National Program for Community Empowerment in Rural Areas - Disaster Management Support",
+   "tanggal": "2011-03-23",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P125600",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P117323",
+   "judul": "Indonesia Power Transmission Development Project",
+   "tanggal": "2010-07-08",
+   "nilai_usd": 225000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P117323",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P116855",
+   "judul": "The Extended Deployment of an Enterprise Resource Planning System",
+   "tanggal": "2010-06-08",
+   "nilai_usd": 30000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P116855",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P126059",
+   "judul": "JSDF-INDONESIA: EMPOWERING WOMEN OVERSEAS MIGRANT WORKERS",
+   "tanggal": "2010-04-30",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P126059",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P115052",
+   "judul": "Third National Program for Community Empowerment in Rural Areas (PNPM-Rural",
+   "tanggal": "2010-03-30",
+   "nilai_usd": 870120000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P115052",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P118113",
+   "judul": "Third National Program for Community Empowerment in Urban Areas III",
+   "tanggal": "2010-03-30",
+   "nilai_usd": 149980000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P118113",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P117128",
+   "judul": "Demand for Legal Reform: Women's Legal Empowerment",
+   "tanggal": "2010-03-15",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P117128",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P092218",
+   "judul": "Indonesia Infrastructure Finance Facility",
+   "tanggal": "2009-06-24",
+   "nilai_usd": 100000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P092218",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P115100",
+   "judul": "ID: Geothermal Power Support Program",
+   "tanggal": "2009-06-04",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P115100",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P108757",
+   "judul": "Second National Program for Community Empowerment in Rural Areas Addit",
+   "tanggal": "2009-04-14",
+   "nilai_usd": 300000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P108757",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P096921",
+   "judul": "National Program for Community Empowerment in Urban Areas (PNPM UPP)",
+   "tanggal": "2008-05-20",
+   "nilai_usd": 177680000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P096921",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P105002",
+   "judul": "ID National Program for Community Empowerment in Rural Areas",
+   "tanggal": "2008-05-20",
+   "nilai_usd": 231190000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P105002",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P126110",
+   "judul": "JSDF-INDONESIA: IMPROVING FOOD SECURITY BY EMPOWERING POOR WOMEN",
+   "tanggal": "2008-01-30",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P126110",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P096677",
+   "judul": "ID-PCF-Indonesia Lahendong Geothermal Project",
+   "tanggal": "2007-12-10",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P096677",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P126138",
+   "judul": "ID-TF KDP AND ENVIRONMENT IN SULAWESI (WCS, CARE, OPWAL)",
+   "tanggal": "2007-08-20",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P126138",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P083742",
+   "judul": "Farmer Empowerment through Agricultural Technology and Information",
+   "tanggal": "2007-02-13",
+   "nilai_usd": 92800000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P083742",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P076174",
+   "judul": "Initiatives for Local Governance Reform Project",
+   "tanggal": "2005-06-09",
+   "nilai_usd": 41500000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P076174",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P084860",
+   "judul": "ID-PCF-Indocement Cement",
+   "tanggal": "2004-06-09",
+   "nilai_usd": null,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P084860",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "wb-P063913",
+   "judul": "Java-Bali Power Sector Restructuring and Strengthening Project",
+   "tanggal": "2003-06-26",
+   "nilai_usd": 141000000,
+   "status_di_sumber": "Closed",
+   "url": "https://projects.worldbank.org/en/projects-operations/project-detail/P063913",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

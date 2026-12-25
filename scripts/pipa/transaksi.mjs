@@ -5,6 +5,14 @@ import { logoOrg } from '../../public/inti/logo_org.js';
 const baca = (p) => JSON.parse(fs.readFileSync(new URL(p, import.meta.url), 'utf8'));
 const NAMA_JENIS = ['ma', 'ipo', 'obligasi', 'pembiayaan', 'pma', 'jv'];
 
+/** Baris yang isinya tidak berubah tetap memakai tanggal_ambil lamanya: membangun ulang bukan mengambil ulang. */
+export function pertahankanTanggal(baru, lama) {
+  const tanpa = ({ tanggal_ambil, ...r }) => JSON.stringify(r), per = new Map(lama.baris.map((r) => [r.id, r]));
+  let sama = baru.baris.length === lama.baris.length;
+  for (const r of baru.baris) { const l = per.get(r.id); if (l && tanpa(l) === tanpa(r)) r.tanggal_ambil = l.tanggal_ambil; else sama = false; }
+  if (sama) baru.dibangun_pada = lama.dibangun_pada;
+}
+
 export function bangun({ seed = SEED, proyek = [], berita, organisasi, kurs, hariIni }) {
   const orgAda = new Set(organisasi.map((o) => o.id));
   const baris = [];
@@ -37,6 +45,7 @@ export function bangun({ seed = SEED, proyek = [], berita, organisasi, kurs, har
 if (process.argv[1] && import.meta.url === new URL('file://' + process.argv[1]).href) {
   const pd = baca('../../public/data/pendanaan.json');
   const out = bangun({ proyek: baca('../../public/data/proyek.json').baris, berita: baca('../../public/data/berita.json').baris, organisasi: baca('../../public/data/organisasi.json').baris, kurs: pd.kurs.usd_idr, hariIni: new Date().toISOString().slice(0, 10) });
+  pertahankanTanggal(out, baca('../../public/data/transaksi.json'));
   fs.writeFileSync(new URL('../../public/data/transaksi.json', import.meta.url), JSON.stringify(out) + '\n');
   console.log('transaksi:', out.jumlah);
 }

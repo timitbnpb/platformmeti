@@ -1,0 +1,50 @@
+{
+ "sumber": "IRENASTAT PxWeb (pembaruan tabel)",
+ "url": [
+  "https://pxweb.irena.org/api/v1/en/IRENASTAT/Power%20Capacity%20and%20Generation/",
+  "https://pxweb.irena.org/api/v1/en/IRENASTAT/Finance/"
+ ],
+ "mentah_terakhir": 4,
+ "baris": [
+  {
+   "id": "irena-Country_ELECSTAT_2026_H2_PX.px-2026-09-28",
+   "judul": "Electricity statistics by Country/area, Technology, Data Type, Grid connection and Year",
+   "tanggal": "2026-09-28",
+   "tabel": "Country_ELECSTAT_2026_H2_PX.px",
+   "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/",
+   "lisensi": "IRENA: nonkomersial dengan atribusi; komersial perlu izin tertulis",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "irena-Region_ELECSTAT_2026_H2_PX.px-2026-09-28",
+   "judul": "Electricity statistics by Region, Technology, Data Type and Year",
+   "tanggal": "2026-09-28",
+   "tabel": "Region_ELECSTAT_2026_H2_PX.px",
+   "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/",
+   "lisensi": "IRENA: nonkomersial dengan atribusi; komersial perlu izin tertulis",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "irena-RE-SHARE_2026_H2_PX.px-2026-09-28",
+   "judul": "Renewable energy share of electricity capacity and generation (%) by Region/country/area, Indicator and Year",
+   "tanggal": "2026-09-28",
+   "tabel": "RE-SHARE_2026_H2_PX.px",
+   "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/",
+   "lisensi": "IRENA: nonkomersial dengan atribusi; komersial perlu izin tertulis",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  },
+  {
+   "id": "irena-PUBFIN_2026_H2_PX.px-2026-09-28",
+   "judul": "Public Investments (2023 Million USD) by Country/area, Technology and Year",
+   "tanggal": "2026-09-28",
+   "tabel": "PUBFIN_2026_H2_PX.px",
+   "url": "https://pxweb.irena.org/pxweb/en/IRENASTAT/",
+   "lisensi": "IRENA: nonkomersial dengan atribusi; komersial perlu izin tertulis",
+   "status": "baru",
+   "diambil": "2026-12-25"
+  }
+ ]
+}

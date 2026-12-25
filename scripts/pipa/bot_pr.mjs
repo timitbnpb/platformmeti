@@ -34,13 +34,14 @@ const sh = (cmd, args, { toleran = false } = {}) => {
   catch (e) { if (toleran) return ''; throw e; }
 };
 
-export function ringkasan({ jadwal, kini, berubah, status, rangkai }) {
+export function ringkasan({ jadwal, kini, berubah, status, rangkai, tinjau }) {
   const g = Object.entries(status).filter(([, s]) => s.status === 'gagal' || s.status === 'blokir' || s.status === 'perlu_kunci');
   return [
     `Panen bot ${jadwal} ${kini}. Tinjau lalu gabung manual; bot tidak pernah auto-merge.`, '',
     `Berkas berubah: ${berubah.length}`, ...berubah.slice(0, 60).map((p) => '- ' + p), '',
     'Sumber bermasalah (dilewati, tidak dipaksa):', ...(g.length ? g.map(([k, s]) => `- ${k}: ${s.status}, gagal berturut ${s.gagal_beruntun || 0}, terakhir diambil ${s.diambil || '-'}`) : ['- tidak ada']), '',
     'Langkah rangkai:', ...Object.entries((rangkai && rangkai.laporan) || {}).filter(([k]) => k !== 'panen').map(([k, v]) => `- ${k}: ${v}`), '',
+    ...(tinjau ? ['Perlu ditinjau (rinci di data/bot/perlu_ditinjau.json): ' + Object.entries(tinjau).map(([k, v]) => `${k} ${v.length}`).join(', '), ''] : []),
     'Gerbang: `npm run uji` sudah lulus di job uji sebelum PR ini dibuka (PR dari GITHUB_TOKEN tidak memicu uji.yml).',
   ].join('\n');
 }
@@ -71,7 +72,7 @@ export function jalankanPr({ jadwal, kini, jalan = sh, log = console.log, gabung
   }
   const berubah = jalan('git', ['status', '--porcelain', '-uall']).split('\n').filter(Boolean).map((l) => l.slice(3).replace(/^"|"$/g, ''));
   if (!berubah.length) { log('tidak ada perubahan nyata, tidak ada PR'); return { berubah: [], isu }; }
-  const rangkai = baca('data/bot/rangkai.json');
+  const rangkai = baca('data/bot/rangkai.json'), tinjau = baca('data/bot/perlu_ditinjau.json');
   const berita = gabungBerita ? berubah.filter(beritaBoleh) : [], lain = berubah.filter((p) => !berita.includes(p));
   let digabung = null;
   const dorong = (cabang, files, judul) => { // satu PR bergulir per cabang; selalu dari dasar (main), tidak pernah push ke main
@@ -81,7 +82,7 @@ export function jalankanPr({ jadwal, kini, jalan = sh, log = console.log, gabung
     jalan('git', ['-c', 'user.name=meti-data-bot', '-c', 'user.email=meti-data-bot@users.noreply.github.com', 'commit', '-m', `${cabang}: ${jadwal} ${kini}`]);
     jalan('git', ['push', '--force-with-lease', 'origin', cabang]);
     const badan = path.join(os.tmpdir(), `badan-pr-${cabang}.md`);
-    fs.writeFileSync(badan, ringkasan({ jadwal, kini, berubah: files, status, rangkai }), 'utf-8');
+    fs.writeFileSync(badan, ringkasan({ jadwal, kini, berubah: files, status, rangkai, tinjau }), 'utf-8');
     const daftar = () => JSON.parse(jalan('gh', ['pr', 'list', '--head', cabang, '--base', 'main', '--state', 'open', '--json', 'number']) || '[]');
     if (daftar().length) jalan('gh', ['pr', 'edit', String(daftar()[0].number), '--title', judul, '--body-file', badan]);
     else jalan('gh', ['pr', 'create', '--base', 'main', '--head', cabang, '--title', judul, '--body-file', badan]);
