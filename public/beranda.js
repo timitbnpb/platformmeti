@@ -184,10 +184,10 @@ async function main() {
       io.disconnect();
       const l = document.createElement("link"); l.rel = "stylesheet"; l.href = "/inti/tahukah.css"; document.head.append(l);
       import("/inti/tahukah.js").then((m) => m.pasangTahukah($("tahukah"), bhs)).catch(() => {});
+      import("/inti/produk_meti.js").then((m) => m.pasangProdukTerkait("produkBeranda", { halaman: "beranda" }, { maks: 3 })).catch(() => {});
     }, { rootMargin: "400px" }).observe($("kaki"));
     import("/inti/beranda_peran.js").then((m) => m.pasangBerandaPeran($("berandaPeran"), SAYA)).catch(() => {});
     import("/inti/tur.js").then((m) => m.pasangTur()).catch(() => {});
-    import("/inti/produk_meti.js").then((m) => m.pasangProdukTerkait("produkBeranda", { halaman: "beranda" }, { maks: 3 })).catch(() => {});
   }
 }
 main();
