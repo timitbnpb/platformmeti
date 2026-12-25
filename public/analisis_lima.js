@@ -7,9 +7,12 @@ import { mulaiHalaman } from "/inti/kepala.js";
 import { khUbin } from "/inti/kh.js";
 import { buktiHtml } from "/inti/bukti.js";
 import { paginasiHtml, sorotHalaman } from "/inti/paginasi.js";
+import { idModel } from "/inti/investasi_rumus.js";
 import { proyeksi, pitaJumlah, tahunTercapai, pita } from "/inti/proyeksi_rumus.js";
 import { hitung, sensitivitas, PENDANAAN } from "/inti/finansial_rumus.js";
 import { peringkat } from "/inti/siap_rumus.js";
+
+import { muatTm, tm, ketCapex } from "/investasi_umum.js";
 
 await mulaiHalaman();
 const TAB = [["proyeksi", "analisis"], ["finansial", "kalkulator"], ["macet", "peringatan"], ["siap", "medali"], ["dampak", "banding"]];
@@ -78,13 +81,14 @@ const angkaHtml = (items) => `<dl class="al-angka">${items.map(([id, label]) => 
 const isi = (id, nilai, ket = "") => { const el = document.getElementById(id); if (el) el.innerHTML = `${esc(nilai)}${ket ? `<small>${esc(ket)}</small>` : ""}`; };
 const geserHtml = (id, label, maks, step, nilai) => `<label class="al-geser"><span>${esc(label)}</span><output id="${esc(id)}-o"></output><input type="range" id="${esc(id)}" data-geser="${esc(id)}" min="0" max="${Number(maks)}" step="${Number(step)}" value="${Number(nilai)}"></label>`;
 
-function kerangka({ a, lolos, catatLencana = "", cara, sumberT, tgl, kiri, kanan }) {
+function kerangka({ a, lolos, catatLencana = "", cara, sumberT, tgl, kiri, kanan, bawah = "" }) {
   akar.innerHTML = `<div class="al-bar"><h2>${esc(t(`al.${a}.judul`))} ${lolos ? `<span class="jm-pil jm-pil-ok">${ikon("centang", 14)}${esc(t("al.lolos"))}${catatLencana ? " " + esc(catatLencana) : ""}</span>` : buktiHtml("hipotesis", { tag: "span" })}${catatLencana ? " " + buktiHtml("hipotesis", { tag: "span" }) : ""}</h2>
     <details><summary class="jm-tbl jm-tbl-kecil">${ikon("metode", 16)}<span>${esc(t("al.cara"))}</span></summary><div class="al-lipat"><ol>${cara.map((c) => `<li>${esc(c)}</li>`).join("")}</ol></div></details>
     <details><summary class="jm-tbl jm-tbl-kecil">${ikon("info", 16)}<span>${esc(t("jm.sumber"))}</span></summary><div class="al-lipat"><ul>${sumberT.map((s) => `<li><a href="${esc(s.url || "#")}"${/^https?:/.test(s.url || "") ? ' target="_blank" rel="noopener noreferrer"' : ""}>${esc(s.judul)}</a>${s.tanggal && s.tanggal.length > 4 ? `, ${esc(tanggal(s.tanggal))}` : s.tanggal ? `, ${esc(s.tanggal)}` : ""}</li>`).join("")}</ul></div></details>
     <button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="csv">${ikon("unduh", 16)}<span>${esc(t("al.csv"))}</span></button></div>
     <p class="al-catat">${esc(t("al.tgl", { tgl: tanggal(tgl) }))}</p>
     <div class="al-dua"><div class="al-kotak al-kiri">${jadiHtml(kiri)}</div><div class="al-kotak al-kanan">${jadiHtml(kanan)}</div></div>
+    ${jadiHtml(bawah)}
     <section class="al-kotak"><h3>${esc(t(`al.${a}.tabel`))}</h3><div id="alTabel"></div></section>`;
 }
 /* kolom: [[judul, angka?]]; baris: [{ sel: [html aman], aktif? }] */
@@ -152,11 +156,58 @@ function layarProyeksi(d) {
 }
 
 /* ---------- 2. finansial ---------- */
+/* Seluruh proyek sekaligus: IRR per teknologi (pita biaya pasang) dan LCOE lawan BPP daerah. Warna per teknologi. */
+const TEK_W = [["surya", "al-b4"], ["hidro", "al-b1"], ["panas-bumi", "al-b2"], ["bayu", "al-b3"]];
+const nTek = (k) => t("pj.tek." + k);
+const tengahNilai = (a) => { const s = a.toSorted((x, y) => x - y), m = s.length >> 1; return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2; };
+const jari = (mw) => Math.min(10, 2.5 + Math.sqrt(mw) / 6);
+const titikGraf = (x, y, r, kelas, tip) => `<circle class="${esc(kelas)} al-titik" cx="${Number(x.toFixed(1))}" cy="${Number(y.toFixed(1))}" r="${Number(r.toFixed(1))}"><title>${esc(tip)}</title></circle>`;
+function stripSvg(w, h, baris, diskonto, label) {
+  const ada = baris.filter((b) => b.hasil.irr != null), L = 92, R = 12, T = 8, B = h - 22, rh = (B - T) / TEK_W.length;
+  const mx = Math.ceil(Math.max(...ada.map((b) => b.hasil.irr)) * 20) / 20, mn = Math.min(0, Math.floor(Math.min(...ada.map((b) => b.hasil.irr)) * 20) / 20);
+  const X = (v) => L + ((Math.max(mn, Math.min(mx, v)) - mn) / (mx - mn)) * (w - L - R);
+  let g = "", titik = "";
+  for (let i = 0; i <= 4; i++) { const v = mn + ((mx - mn) * i) / 4; g += `<line class="al-kisi" x1="${Number(X(v))}" x2="${Number(X(v))}" y1="${T}" y2="${Number(B)}"/>` + teks(X(v), h - 6, P(v, 0), i === 4 ? "end" : "middle"); }
+  TEK_W.forEach(([k, kelas], i) => {
+    const y = T + i * rh + rh / 2, d = ada.filter((b) => b.tek === k), rg = d.filter((b) => b.hasil.irrRentang?.every((x) => x != null));
+    g += teks(0, y + 4, nTek(k));
+    if (rg.length) { const a = X(tengahNilai(rg.map((b) => b.hasil.irrRentang[0]))), z = X(tengahNilai(rg.map((b) => b.hasil.irrRentang[1]))); g += `<rect class="al-pita" x="${Number(a)}" y="${Number(y - rh * 0.42)}" width="${Math.max(0, z - a)}" height="${Number(rh * 0.84)}"/>`; }
+    d.forEach((b, j) => { titik += titikGraf(X(b.hasil.irr), y + ((j % 7) - 3) * rh * 0.08, jari(b.v.mw), kelas, `${b.nama}: IRR ${P(b.hasil.irr)}, ${N(b.v.mw)} MW`); });
+  });
+  g += `<line class="al-acuan" x1="${Number(X(diskonto))}" x2="${Number(X(diskonto))}" y1="${T}" y2="${Number(B)}"/>`;
+  return svg(w, h, `${jadiHtml(g)}<g class="jm-gx">${jadiHtml(titik)}</g>`, label);
+}
+function sebarSvg(w, h, baris, label, kepX, kepY) {
+  const L = 48, R = 12, T = 20, B = h - 38, mx = bulatNaik(Math.max(...baris.map((b) => b.bpp))), my = bulatNaik(Math.max(...baris.map((b) => b.hasil.lcoe)));
+  const X = (v) => L + (v / mx) * (w - L - R), Y = (v) => B - (v / my) * (B - T), ujung = Math.min(mx, my);
+  let g = "";
+  for (let i = 0; i <= 4; i++) g += `<line class="al-kisi" x1="${L}" x2="${Number(w - R)}" y1="${Number(Y((my * i) / 4))}" y2="${Number(Y((my * i) / 4))}"/>` + teks(L - 6, Y((my * i) / 4) + 4, N((my * i) / 4), "end") + teks(X((mx * i) / 4), B + 15, N((mx * i) / 4), i === 4 ? "end" : "middle");
+  g += `<line class="al-acuan" x1="${Number(X(0))}" y1="${Number(Y(0))}" x2="${Number(X(ujung))}" y2="${Number(Y(ujung))}"/>` + teks(0, 12, kepY) + teks(w - R, h - 4, kepX, "end");
+  const titik = baris.map((b) => titikGraf(X(b.bpp), Y(b.hasil.lcoe), jari(b.v.mw), TEK_W.find(([k]) => k === b.tek)?.[1] ?? "al-b3", `${b.nama}: LCOE ${N(b.hasil.lcoe)}, BPP ${N(b.bpp)} Rp/kWh, ${N(b.v.mw)} MW`)).join("");
+  return svg(w, h, `${jadiHtml(g)}<g class="jm-gx">${jadiHtml(titik)}</g>`, label);
+}
+/* biaya pasang model proyek: hidro 10 MW ke atas = plta, surya terapung dikenali dari nama (sama dengan idModel) */
+const capexProyek = (d, b) => d.capex?.find((c) => c.id === idModel(b.tek, b.v.mw, b.nama));
+function gambarSemua(d) {
+  const diskonto = tengahNilai(d.baris.map((b) => b.v.diskonto)), bpp = d.baris.filter((b) => b.bpp > 0 && b.hasil.lcoe > 0);
+  const per = (rows, lolos) => TEK_W.map(([k]) => { const x = rows.filter((b) => b.tek === k); return tm("md.bagian", { tek: nTek(k), a: N(x.filter(lolos).length), n: N(x.length) }); }).join(", ");
+  const murah = (b) => b.hasil.lcoe < b.bpp, tahun = [...new Set(bpp.map((b) => b.bppTahun))].join(", ");
+  const jStrip = tm("md.strip_j", { d: N(diskonto), x: per(d.baris, (b) => b.hasil.irr * 100 > b.v.diskonto) });
+  const jSebar = tm("md.sebar_j", { a: N(bpp.filter(murah).length), n: N(bpp.length), x: per(bpp, murah) });
+  const kotak = (id, judul, ket, tambah = "") => `<section class="al-kotak"><h3>${esc(judul)}</h3>${jadiHtml(tambah)}<div class="al-graf al-tinggi" id="${esc(id)}"></div><p class="al-catat">${esc(ket)}</p></section>`;
+  const legenda = `<ul class="al-legenda">${TEK_W.map(([k, c]) => `<li><i class="${esc(c)}"></i>${esc(nTek(k))}</li>`).join("")}</ul>`;
+  return {
+    html: kotak("alS1", jStrip, tm("md.strip_k", { tgl: tanggal(d.dibangun_pada) }))
+      + kotak("alS2", jSebar, tm("md.sebar_k", { t: tahun }), legenda),
+    graf: { alS1: (w, h) => stripSvg(w, h, d.baris, diskonto / 100, jStrip), alS2: (w, h) => sebarSvg(w, h, bpp, jSebar, tm("md.bpp", { t: tahun }), tm("md.lcoe")) },
+  };
+}
 const MEDAN = [["capexUsdKw", 10], ["opexUsdKwThn", 1], ["fk", 0.1], ["degr", 0.1], ["tarif", 10], ["tarif11", 10], ["kurs", 100], ["umur", 1], ["utang", 5], ["bunga", 0.25], ["tenor", 1], ["diskonto", 0.25]];
 const PEUBAH = ["tarif", "fk", "capexUsdKw", "opexUsdKwThn", "bunga", "diskonto"];
 function layarFinansial(d) {
   const pilih = () => d.baris.find((b) => b.id === S.fin) || d.baris[0];
   if (!S.v) { S.fin = pilih().id; S.v = { ...pilih().v }; }
+  const semua = gambarSemua(d);
   kerangka({
     a: "finansial", lolos: false, sumberT: d.sumber, tgl: d.dibangun_pada,
     cara: [t("al.finansial.c1"), t("al.finansial.c2", { u: N(PENDANAAN.utang), b: N(PENDANAAN.bunga), n: N(PENDANAAN.tenor) }), t("al.finansial.c3"),
@@ -167,9 +218,11 @@ function layarFinansial(d) {
       <button type="button" class="jm-tbl jm-tbl-kecil" data-aksi="reset">${esc(t("al.reset"))}</button>
       <p class="al-catat" id="alDiisi"></p></div>`,
     kanan: grafKotakHtml("alG1", t("al.finansial.g1"), [["al-b4", t("al.finansial.turun")], ["al-b1", t("al.finansial.naik")]]) + grafKotakHtml("alG2", t("al.finansial.g2")),
+    bawah: semua.html,
   });
   let R = null;
   graf = {
+    ...semua.graf,
     alG1: (w, h) => {
       const s = sensitivitas(S.v), dasar = s.dasar / 1e9;
       return batangSvg(w, h, { label: t("al.finansial.g1"), dasar, baris: s.baris.map((b) => ({ label: t("al.finansial.p." + b.kunci), bagian: [{ a: dasar, b: b.rendah / 1e9, k: "al-b4" }, { a: dasar, b: b.tinggi / 1e9, k: "al-b1" }], teks: `${N(b.rendah / 1e9)} / ${N(b.tinggi / 1e9)}` })) });
@@ -179,13 +232,14 @@ function layarFinansial(d) {
   segar = () => {
     R = hitung(S.v);
     const p = pilih();
-    isi("alA1", P(R.irrProyek), t("al.finansial.vs_diskonto", { x: N(S.v.diskonto, 2) }));
+    const c = capexProyek(d, p), irr = (usd) => P(hitung({ ...S.v, capexUsdKw: usd }).irrProyek);
+    isi("alA1", P(R.irrProyek), `${t("al.finansial.vs_diskonto", { x: N(S.v.diskonto, 2) })}${c ? `. ${tm("md.ket_rentang", { r: N(c.rendah), t: N(c.tinggi), a: irr(c.tinggi), b: irr(c.rendah) })}` : ""}`);
     isi("alA2", P(R.irrEkuitas), R.irrEkuitas == null ? t("al.finansial.tak_balik") : "");
     isi("alA3", N(R.npvProyek / 1e9), t("al.miliar"));
     isi("alA4", R.dscrMin == null ? "-" : N(R.dscrMin, 2), R.dscrMin == null ? t("al.finansial.tanpa_utang") : t(R.dscrMin >= 1.2 ? "al.finansial.dscr_cukup" : "al.finansial.dscr_kurang"));
     isi("alA5", N(R.lcoe), "Rp/kWh, " + (p.bpp ? t("al.finansial.vs_bpp", { x: N(p.bpp), t: p.bppTahun }) : t("al.finansial.tanpa_bpp")));
     isi("alA6", N(S.v.tarif), "Rp/kWh, " + t(S.v.tarif === pilih().v.tarif ? "al.finansial.sumber_tarif" : "al.finansial.tarif_anda"));
-    document.getElementById("alDiisi").textContent = p.diisi.length ? t("al.finansial.diisi", { x: p.diisi.join(", ") }) : "";
+    document.getElementById("alDiisi").textContent = [p.diisi.length ? t("al.finansial.diisi", { x: p.diisi.join(", ") }) : "", ketCapex(c)].filter(Boolean).join(". ");
   };
   const kepala = () => [t("al.k.proyek"), t("al.k.provinsi"), "MW", "LCOE (Rp/kWh)", t("al.finansial.tarif"), t("al.finansial.k_bpp"), t("al.finansial.irr"), "DSCR"];
   const sel = (b) => [b.nama, b.prov, N(b.v.mw), N(b.hasil.lcoe), N(b.v.tarif), b.bpp == null ? "-" : `${N(b.bpp)} (${b.bppTahun})`, P(b.hasil.irr), N(b.hasil.dscr, 2)];
@@ -310,6 +364,7 @@ function gantiAturan(id) {
 /* ---------- rangka halaman ---------- */
 const LAYAR = { proyeksi: layarProyeksi, finansial: layarFinansial, macet: layarMacet, siap: layarSiap, dampak: layarDampak };
 async function muat(a) {
+  if (a === "finansial") await muatTm();
   if (DATA[a]) return DATA[a];
   const r = await fetch(`/data/analisis_${a}.json`);
   if (!r.ok) throw new Error(String(r.status));

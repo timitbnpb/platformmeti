@@ -120,6 +120,7 @@
    "skema_ebt": [
     "Manajer Energi"
    ],
+   "berlaku_sampai": "2030-08-15",
    "sumber_url": "https://bnsp.go.id/lsp/astra",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -133,6 +134,7 @@
     "Skema Sertifikasi Klaster Pemasangan Pembangkit Listrik Tenaga Surya Off Grid",
     "Teknisi Pembangkit Listrik Tenaga Surya (Instalasi, Operasi dan Pemeliharaan)"
    ],
+   "berlaku_sampai": "2031-06-19",
    "sumber_url": "https://bnsp.go.id/lsp/balai-pelatihan-vokasi-dan-produktivitas-bpvp-banda-aceh",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -145,6 +147,7 @@
     "Operator Pengoperasian Dan Pemeliharaan Pembangkit Listrik Tenaga Mikro Hidro",
     "TEKNISI PEMBANGKIT LISTRIK TENAGA SURYA (PLTS)"
    ],
+   "berlaku_sampai": "2028-09-22",
    "sumber_url": "https://bnsp.go.id/lsp/balai-pelatihan-vokasi-dan-produktivitas-bpvp-lombok-timur",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -158,6 +161,7 @@
     "SKEMA SERTIFIKASI OKUPASI  PELAKSANA PEMASANGAN DAN PEMBANGUNAN TURBIN, GENERATOR, DAN TRANSMISI MEKANIK PEMBANGKIT LISTRIK TENAGA MIKRO HIDRO (PLTMH)",
     "SKEMA SERTIFIKASI OKUPASI  PEMBANTU PELAKSANA PEMASANGAN DAN PEMBANGUNAN MEKANIK ELEKTRIK PEMBANGKIT LISTRIK TENAGA BAYU (PLTB)"
    ],
+   "berlaku_sampai": "2028-08-25",
    "sumber_url": "https://bnsp.go.id/lsp/bbppmpv-bidang-mesin-dan-teknik-industri",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -170,6 +174,7 @@
     "PEMASANGAN PEMBANGKIT LISTRIK TENAGA SURYA OFF GRID",
     "Skema Sertifikasi Klaster Pemasangan Pembangkit Listrik Tenaga Surya On Grid"
    ],
+   "berlaku_sampai": "2030-12-05",
    "sumber_url": "https://bnsp.go.id/lsp/bbpvp-serang",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -182,6 +187,7 @@
     "Skema Sertifikasi Klaster Pemasangan Pembangkit Listrik Tenaga Surya Off Grid",
     "Skema Sertifikasi Klaster Pemasangan Pembangkit Listrik Tenaga Surya On Grid"
    ],
+   "berlaku_sampai": "2028-12-29",
    "sumber_url": "https://bnsp.go.id/lsp/blk-surabaya",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -198,6 +204,7 @@
     "Auditor Energi Sistem Kelistrikan",
     "Auditor Energi Sistem Thermal Mekanikal"
    ],
+   "berlaku_sampai": "2029-06-03",
    "sumber_url": "https://bnsp.go.id/lsp/ebtke-indonesia",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -214,6 +221,7 @@
     "Ahli Geokimia - Madya / Senior Geochemist Panas Bumi",
     "Ahli Geokimia - Muda / Junior Geochemist Panas Bumi"
    ],
+   "berlaku_sampai": "2029-11-01",
    "sumber_url": "https://bnsp.go.id/lsp/energi-dan-sumber-daya-mineral-esdm",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -230,6 +238,7 @@
     "Auditor Energi Pada Termal dan Mekanikal",
     "Pengoperasian Produksi Minyak dan Gas Alam dan Panas Bumi"
    ],
+   "berlaku_sampai": "2029-03-28",
    "sumber_url": "https://bnsp.go.id/lsp/energi-indonesia",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -246,6 +255,7 @@
     "Auditor Energi Sistem Kelistrikan",
     "Auditor Energi Termal dan Mekanikal"
    ],
+   "berlaku_sampai": "2031-04-24",
    "sumber_url": "https://bnsp.go.id/lsp/energi-mandiri",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -259,6 +269,7 @@
     "Manajer Energi",
     "Manajer Energi di Industri dan Bangunan Gedung"
    ],
+   "berlaku_sampai": "2027-12-16",
    "sumber_url": "https://bnsp.go.id/lsp/energi-nasional",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -275,6 +286,7 @@
     "Pelaksana Kelistrikan Pemasangan Dan Pembangunan Pembangkit Listrik Tenaga Surya (PLTS)",
     "Pelaksana Pemasangan dan Pembangunan Pembangkit Listrik  Tenaga Surya (PLTS) Atap Rooftop"
    ],
+   "berlaku_sampai": "2030-12-12",
    "sumber_url": "https://bnsp.go.id/lsp/energi-nusantara",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -291,6 +303,7 @@
     "Engineer Perencanaan Elektro Mekanik Pembangkit Listrik Tenaga Bayu (PLTB)",
     "Engineer Perencanaan Konstruksi Sipil Pembangkit Listrik Tenaga Bayu (PLTB)"
    ],
+   "berlaku_sampai": "2030-11-21",
    "sumber_url": "https://bnsp.go.id/lsp/energi-terbarukan",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -307,8 +320,9 @@
     "Operator Steam Field Facilities Panas Bumi Tingkat I",
     "Operator Steam Field Facilities Panas Bumi Tingkat II"
    ],
+   "berlaku_sampai": "2031-12-04",
    "sumber_url": "https://bnsp.go.id/lsp/geo-mineral-batubara-dan-energi",
-   "tanggal_periksa": "2026-11-08",
+   "tanggal_periksa": "2026-12-25",
    "tingkat_bukti": "resmi"
   },
   {
@@ -323,6 +337,7 @@
     "Operator Uji Alir Fluida Sumur Panas Bumi Tingkat II/Geothermal Well Fluid Flow Test Operator Level II",
     "PENGAWAS UJI ALIR FLUIDA SUMUR PANAS BUMI TINGKAT II"
    ],
+   "berlaku_sampai": "2029-09-20",
    "sumber_url": "https://bnsp.go.id/lsp/geologi-pertambangan-panas-bumi-gppb",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -337,6 +352,7 @@
     "Auditor Energi Industri Termal Mekanikal",
     "Manajer Energi"
    ],
+   "berlaku_sampai": "2030-04-21",
    "sumber_url": "https://bnsp.go.id/lsp/hake-himpunan-ahli-konservasi-energi",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -348,6 +364,7 @@
    "skema_ebt": [
     "SKEMA AHLI GEOLOGI PANAS BUMI"
    ],
+   "berlaku_sampai": "2029-12-20",
    "sumber_url": "https://bnsp.go.id/lsp/institut-teknologi-nasional-yogyakarta",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -360,6 +377,7 @@
     "PEMASANGAN PEMBANGKIT LISTRIK TENAGA SURYA OFF GRID",
     "TEKNISI PEMBANGKIT LISTRIK TENAGA SURYA (PLTS)"
    ],
+   "berlaku_sampai": "2030-09-26",
    "sumber_url": "https://bnsp.go.id/lsp/lsp-bpvp-ternate",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -371,6 +389,7 @@
    "skema_ebt": [
     "Skema Sertifikasi Okupasi Ahli Geofisika Panas Bumi"
    ],
+   "berlaku_sampai": "2027-08-05",
    "sumber_url": "https://bnsp.go.id/lsp/lsp-institut-teknologi-sepuluh-nopember-lsp-its",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -383,6 +402,7 @@
     "Auditor Energi",
     "Manajer Energi"
    ],
+   "berlaku_sampai": "2029-11-02",
    "sumber_url": "https://bnsp.go.id/lsp/lsp-lpk-benefita-indonesia",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -394,6 +414,7 @@
    "skema_ebt": [
     "Skema Sertifikasi Okupasi Manajer Energi"
    ],
+   "berlaku_sampai": "2029-05-27",
    "sumber_url": "https://bnsp.go.id/lsp/lsp-pama",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -405,6 +426,7 @@
    "skema_ebt": [
     "Pengawasan Unit Produksi Biogas dari Limbah Biomassa"
    ],
+   "berlaku_sampai": "2031-07-17",
    "sumber_url": "https://bnsp.go.id/lsp/lsp-politeknik-ati-padang",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -416,6 +438,7 @@
    "skema_ebt": [
     "PENJAGAAN FLUIDA PENGEBORAN, KOMPLESI, KERJA ULANG SUMUR MIGAS DA N PANAS BUMI"
    ],
+   "berlaku_sampai": "2029-06-28",
    "sumber_url": "https://bnsp.go.id/lsp/politeknik-akamigas-palembang",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -428,6 +451,7 @@
     "Pemasangan Instalasi Ketenagalistrikan Pembangkit Listrik Tenaga Surya Tipe PJU (Penerangan Jalan Umum)",
     "Perancangan Sistem Pembangkit Listrik Tenaga Surya (PLTS) Off Grid"
    ],
+   "berlaku_sampai": "2029-09-20",
    "sumber_url": "https://bnsp.go.id/lsp/politeknik-negeri-jakarta",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -439,6 +463,7 @@
    "skema_ebt": [
     "Supervisor Pembangunan dan Pemasangan Pembangkit Listrik Tenaga Surya (PLTS)"
    ],
+   "berlaku_sampai": "2029-08-23",
    "sumber_url": "https://bnsp.go.id/lsp/politeknik-negeri-jember",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -454,18 +479,8 @@
     "Operator PLTA Kecil",
     "Teknisi Pemasangan dan Pembangunan Pembangkit Listrik Tenaga Surya (PLTS)"
    ],
+   "berlaku_sampai": "2031-06-02",
    "sumber_url": "https://bnsp.go.id/lsp/politeknik-negeri-ujung-pandang",
-   "tanggal_periksa": "2026-11-08",
-   "tingkat_bukti": "resmi"
-  },
-  {
-   "nama": "Teknik Listrik",
-   "jenis": "LSP Pihak Ketiga",
-   "provinsi": "36",
-   "skema_ebt": [
-    "Pelaksanaan Instalasi Listrik Sel Surya"
-   ],
-   "sumber_url": "https://bnsp.go.id/lsp/teknik-listrik",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
   },
@@ -476,6 +491,7 @@
    "skema_ebt": [
     "Ahli Fluida Pengeboran Sumur Migas dan Panas Bumi"
    ],
+   "berlaku_sampai": "2029-05-03",
    "sumber_url": "https://bnsp.go.id/lsp/universitas-bhayangkara-jakarta-raya",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"
@@ -487,6 +503,7 @@
    "skema_ebt": [
     "ENGINEER PERENCANAAN PEMBANGKIT LISTRIK TENAGA SURYA (PLTS)  ON-GRID"
    ],
+   "berlaku_sampai": "2029-11-20",
    "sumber_url": "https://bnsp.go.id/lsp/universitas-mataram",
    "tanggal_periksa": "2026-11-08",
    "tingkat_bukti": "resmi"

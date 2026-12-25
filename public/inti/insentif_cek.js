@@ -26,13 +26,14 @@ export function syaratDari(r) {
 export const tahunLewat = (r, kini = new Date().getFullYear()) => Number(/Tahun Anggaran (\d{4})/i.exec(r.judul_resmi || "")?.[1]) < kini;
 
 /** jawab: { pertanyaan: true | false } (tak dijawab = tak ada). -> { kelompok: "ya" | "tidak" | "cek", alasan, cocok } */
-export function nilaiInsentif(r, jawab = {}) {
+export function nilaiInsentif(r, jawab = {}, hariIni = new Date().toISOString().slice(0, 10)) {
   if (r.status_berlaku !== "berlaku") return { kelompok: "tidak", alasan: "tidak_berlaku", cocok: [] };
   if (tahunLewat(r)) return { kelompok: "tidak", alasan: "tahun_lewat", cocok: [] };
   const { kunci, asing } = syaratDari(r);
   if (!kunci.length || asing.length) return { kelompok: "cek", alasan: "tak_terpetakan", cocok: [] };
   const cocok = kunci.filter((k) => jawab[k] === true);
-  if (cocok.length) return { kelompok: "ya", alasan: "kegiatan_cocok", cocok };
+  /* batas pengajuan lewat: aturannya masih berlaku, jadi "perlu dicek" (fasilitas yang sudah diberikan tetap jalan), bukan "tidak memenuhi"; catatan batasnya tampil di kartu */
+  if (cocok.length) return r.batas_usulan && r.batas_usulan < hariIni ? { kelompok: "cek", alasan: "batas_lewat", cocok } : { kelompok: "ya", alasan: "kegiatan_cocok", cocok };
   if (kunci.every((k) => jawab[k] === false)) return { kelompok: "tidak", alasan: "kegiatan_beda", cocok: [] };
   return { kelompok: "cek", alasan: "belum_dijawab", cocok: [] };
 }

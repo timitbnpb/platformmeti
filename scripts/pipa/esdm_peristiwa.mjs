@@ -85,6 +85,9 @@ export function bangunBaris(daftar, isi, proyek, tgl) {
   }).sort((a, b) => b.tanggal.localeCompare(a.tanggal));
 }
 
+/** Tinjauan judul tulisan tangan (data/peristiwa_koreksi.json: id -> medan pengganti) menang atas ekstraksi otomatis. */
+export const terapkanKoreksi = (baris, koreksi) => baris.map((b) => ({ ...b, ...koreksi[b.id] }));
+
 async function ambil() {
   fs.mkdirSync(DIR, { recursive: true });
   const get = async (u) => { await tidur(2100); const r = await fetch(u, { headers: { 'User-Agent': UA } }); if (r.status === 403 || r.status === 429) throw new Error(`${u} -> ${r.status}: berhenti`); if (!r.ok) throw new Error(`${u} -> ${r.status}`); return r.text(); };
@@ -120,16 +123,21 @@ function selftest() {
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  const koreksi = () => JSON.parse(fs.readFileSync(path.join(ROOT, 'data/peristiwa_koreksi.json'), 'utf8')).baris;
+  const keluaran = path.join(ROOT, 'public/data/peristiwa_ebt.json');
   if (process.argv.includes('--selftest')) selftest();
-  else {
+  else if (process.argv.includes('--koreksi')) {   // pasang ulang tinjauan tanpa cache panen
+    const d = JSON.parse(fs.readFileSync(keluaran, 'utf8'));
+    fs.writeFileSync(keluaran, JSON.stringify({ ...d, baris: terapkanKoreksi(d.baris, koreksi()) }) + '\n');
+  } else {
     if (process.argv.includes('--ambil')) await ambil();
     const daftar = JSON.parse(fs.readFileSync(path.join(DIR, 'daftar.json'), 'utf8')), isi = JSON.parse(fs.readFileSync(path.join(DIR, 'isi.json'), 'utf8'));
     const proyek = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/proyek.json'), 'utf8')).baris;
     const tgl = fs.statSync(path.join(DIR, 'daftar.json')).mtime.toISOString().slice(0, 10);
-    const baris = bangunBaris(daftar, isi, proyek, tgl);
+    const baris = terapkanKoreksi(bangunBaris(daftar, isi, proyek, tgl), koreksi());
     if (daftar.length < 100) throw new Error('daftar terlalu pendek: ' + daftar.length);
     const out = { lapis: 'publik', dibangun_pada: tgl, jumlah: baris.length, sumber: [{ id: 's-esdm-berita', judul: 'Arsip Berita Kementerian ESDM (judul, tanggal, tautan; fakta diekstrak dari paragraf awal)', penerbit: 'Kementerian ESDM RI', url: LIST }], meta: { artikel_diperiksa: daftar.length, dari: daftar.at(-1).tanggal, sampai: daftar[0].tanggal, celah: ['Nama, kapasitas, dan provinsi dibaca otomatis dari teks berita dan belum ditinjau satu per satu; cocokkan dengan berita aslinya.', 'Cocok proyek hanya nama (kecocokan nama-saja), bukan bukti identitas.', 'Siaran PLN dan EBTKE tidak tercakup.'] }, baris };
-    fs.writeFileSync(path.join(ROOT, 'public/data/peristiwa_ebt.json'), JSON.stringify(out) + '\n');
+    fs.writeFileSync(keluaran, JSON.stringify(out) + '\n');
     console.error('peristiwa', baris.length, 'peristiwa-terklasifikasi', baris.filter((b) => b.peristiwa).length, 'cocok proyek', baris.filter((b) => b.proyek_id).length);
   }
 }

@@ -75,23 +75,24 @@ test("intensitas karbon: 10 dari 10, Indonesia 680 di urutan kedua tertinggi", (
   assert.equal(Math.round(r[1][1]), 680);
 });
 
-test("imporTren: 4 seri x 10 tahun; mitra tak ada = null", () => {
+test("imporTren: 4 seri x 11 tahun; mitra tak ada = null", () => {
   const th = baca("dagang_komponen.json").tahunan;
-  for (const k of ["surya", "baterai", "angin", "inverter"]) assert.equal(imporTren(th, k).filter((x) => x.pangsa != null).length, 10, k);
+  for (const k of ["surya", "baterai", "angin", "inverter"]) assert.equal(imporTren(th, k).filter((x) => x.pangsa != null).length, 11, k);
   assert.equal(imporTren(th, "surya", -1)[0].pangsa, null);
   assert.deepEqual(imporTren(th, "tak-ada"), []);
 });
 
-test("pustaka: kolom tahun + sebelum 2000 = 445; kepakaran sesuai data", () => {
+test("pustaka: kolom tahun + sebelum 2000 = seluruh yang bertanggal; kepakaran sesuai data", () => {
   const b = baca("pustaka.json").baris, t2 = perTahun(b);
-  assert.equal(t2.sebelum + t2.kolom.reduce((a, x) => a + x.n, 0), 445);
+  assert.equal(t2.sebelum + t2.kolom.reduce((a, x) => a + x.n, 0), b.filter((d) => /^\d{4}/.test(String(d.tanggal ?? ""))).length);
+  assert.ok(b.length >= 520);
   assert.equal(t2.kolom[0].th, 2000);
   assert.equal(perKepakaran(b)[0].n, b.filter((d) => d.kepakaran.includes(perKepakaran(b)[0].k)).length);
   assert.deepEqual(perTahun([{ tanggal: "" }, {}]), { kolom: [], sebelum: 0, bertanggal: 0, total: 2 });
 });
 
 test("puncakTahun: tahun seri disebut semua; kosong tidak punya puncak", () => {
-  assert.deepEqual(puncakTahun(perTahun(baca("pustaka.json").baris).kolom), { n: 28, th: [2014, 2019, 2023] });
+  assert.deepEqual(puncakTahun(perTahun(baca("pustaka.json").baris).kolom), { n: 47, th: [2025] });
   assert.deepEqual(puncakTahun([]), { n: 0, th: [] });
   assert.deepEqual(puncakTahun([{ th: 2000, n: 0 }]), { n: 0, th: [] });
 });

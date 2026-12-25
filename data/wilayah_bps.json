@@ -1,0 +1,330 @@
+{
+ "tahun": 2025,
+ "tanggal_ambil": "2026-12-25",
+ "penerbit": "Badan Pusat Statistik",
+ "catatan": "Penduduk = jumlah enam kolom generasi pada tabel BPS. PDRB dan PDRB per kapita = harga berlaku.",
+ "sumber": {
+  "penduduk": {
+   "sumber": "BPS, Jumlah Penduduk Menurut Provinsi, Generasi, dan Jenis Kelamin, 2025",
+   "url": "https://www.bps.go.id/id/statistics-table/1/MjI5OSMx/jumlah-penduduk-menurut-provinsi-generasi-dan-jenis-kelamin-2025.html"
+  },
+  "pdrb": {
+   "sumber": "BPS, [Seri 2010] Produk Domestik Regional Bruto (Milyar Rupiah), 2025, harga berlaku",
+   "url": "https://www.bps.go.id/id/statistics-table/2/Mjg2IzI=/seri-2010-produk-domestik-regional-bruto-milyar-rupiah.html"
+  },
+  "pdrb_per_kapita": {
+   "sumber": "BPS, [Seri 2010] Produk Domestik Regional Bruto Per Kapita (Ribu Rupiah), 2025, harga berlaku",
+   "url": "https://www.bps.go.id/id/statistics-table/2/Mjg4IzI=/-seri-2010--produk-domestik-regional-bruto--miliar-rupiah-.html"
+  },
+  "penerangan": {
+   "sumber": "BPS Susenas, Persentase Rumah Tangga Menurut Provinsi dan Sumber Penerangan, 2025",
+   "url": "https://www.bps.go.id/id/statistics-table/2/NzgxIzI=/persentase-rumah-tangga-menurut-provinsi-dan-sumber--penerangan--persen-.html"
+  }
+ },
+ "baris": {
+  "11": {
+   "penduduk": 5631761,
+   "pdrb_miliar": 257502.43,
+   "pdrb_per_kapita_ribu": 45770.4,
+   "rt_pln": 99.49,
+   "rt_non_pln": 0.48,
+   "rt_tanpa_listrik": 0.03
+  },
+  "12": {
+   "penduduk": 15801821,
+   "pdrb_miliar": 1236193.57,
+   "pdrb_per_kapita_ribu": 78310.29,
+   "rt_pln": 99.28,
+   "rt_non_pln": 0.44,
+   "rt_tanpa_listrik": 0.28
+  },
+  "13": {
+   "penduduk": 5920700,
+   "pdrb_miliar": 352189.4,
+   "pdrb_per_kapita_ribu": 59548.83,
+   "rt_pln": 99.16,
+   "rt_non_pln": 0.31,
+   "rt_tanpa_listrik": 0.53
+  },
+  "14": {
+   "penduduk": 6817891,
+   "pdrb_miliar": 1201383.76,
+   "pdrb_per_kapita_ribu": 176384.66,
+   "rt_pln": 97.87,
+   "rt_non_pln": 1.84,
+   "rt_tanpa_listrik": 0.29
+  },
+  "15": {
+   "penduduk": 3772062,
+   "pdrb_miliar": 349662.6,
+   "pdrb_per_kapita_ribu": 92786.06,
+   "rt_pln": 98.4,
+   "rt_non_pln": 1.28,
+   "rt_tanpa_listrik": 0.32
+  },
+  "16": {
+   "penduduk": 8935871,
+   "pdrb_miliar": 720205.22,
+   "pdrb_per_kapita_ribu": 80663.49,
+   "rt_pln": 96.7,
+   "rt_non_pln": 3.08,
+   "rt_tanpa_listrik": 0.23
+  },
+  "17": {
+   "penduduk": 2140143,
+   "pdrb_miliar": 111829.42,
+   "pdrb_per_kapita_ribu": 52304.54,
+   "rt_pln": 99.67,
+   "rt_non_pln": 0.32,
+   "rt_tanpa_listrik": 0.01
+  },
+  "18": {
+   "penduduk": 9531282,
+   "pdrb_miliar": 523846.54,
+   "pdrb_per_kapita_ribu": 55009.07,
+   "rt_pln": 99.32,
+   "rt_non_pln": 0.64,
+   "rt_tanpa_listrik": 0.04
+  },
+  "19": {
+   "penduduk": 1552391,
+   "pdrb_miliar": 116811.75,
+   "pdrb_per_kapita_ribu": 75322.53,
+   "rt_pln": 99.6,
+   "rt_non_pln": 0.34,
+   "rt_tanpa_listrik": 0.07
+  },
+  "21": {
+   "penduduk": 2215913,
+   "pdrb_miliar": 381729.88,
+   "pdrb_per_kapita_ribu": 172458.76,
+   "rt_pln": 98.81,
+   "rt_non_pln": 1.14,
+   "rt_tanpa_listrik": 0.04
+  },
+  "31": {
+   "penduduk": 10724334,
+   "pdrb_miliar": 3926153.3,
+   "pdrb_per_kapita_ribu": 367687.07,
+   "rt_pln": 99.84,
+   "rt_non_pln": 0.16,
+   "rt_tanpa_listrik": 0.0
+  },
+  "32": {
+   "penduduk": 50942801,
+   "pdrb_miliar": 3038667.95,
+   "pdrb_per_kapita_ribu": 59864.61,
+   "rt_pln": 99.96,
+   "rt_non_pln": 0.03,
+   "rt_tanpa_listrik": 0.0
+  },
+  "33": {
+   "penduduk": 38261422,
+   "pdrb_miliar": 1943187.66,
+   "pdrb_per_kapita_ribu": 50823.64,
+   "rt_pln": 100.0,
+   "rt_non_pln": 0.0,
+   "rt_tanpa_listrik": 0.0
+  },
+  "34": {
+   "penduduk": 3783309,
+   "pdrb_miliar": 208133.8,
+   "pdrb_per_kapita_ribu": 55039.3,
+   "rt_pln": 100.0,
+   "rt_non_pln": 0.0,
+   "rt_tanpa_listrik": 0.0
+  },
+  "35": {
+   "penduduk": 42111119,
+   "pdrb_miliar": 3403166.85,
+   "pdrb_per_kapita_ribu": 80855.92,
+   "rt_pln": 99.82,
+   "rt_non_pln": 0.17,
+   "rt_tanpa_listrik": 0.01
+  },
+  "36": {
+   "penduduk": 12582517,
+   "pdrb_miliar": 936203.98,
+   "pdrb_per_kapita_ribu": 74672.68,
+   "rt_pln": 99.8,
+   "rt_non_pln": 0.06,
+   "rt_tanpa_listrik": 0.14
+  },
+  "51": {
+   "penduduk": 4463509,
+   "pdrb_miliar": 324148.94,
+   "pdrb_per_kapita_ribu": 72658.49,
+   "rt_pln": 99.98,
+   "rt_non_pln": 0.0,
+   "rt_tanpa_listrik": 0.02
+  },
+  "52": {
+   "penduduk": 5738081,
+   "pdrb_miliar": 192951.54,
+   "pdrb_per_kapita_ribu": 33667.41,
+   "rt_pln": 99.73,
+   "rt_non_pln": 0.27,
+   "rt_tanpa_listrik": 0.01
+  },
+  "53": {
+   "penduduk": 5749684,
+   "pdrb_miliar": 148373.38,
+   "pdrb_per_kapita_ribu": 25837.48,
+   "rt_pln": 92.83,
+   "rt_non_pln": 5.23,
+   "rt_tanpa_listrik": 1.94
+  },
+  "61": {
+   "penduduk": 5771745,
+   "pdrb_miliar": 328569.51,
+   "pdrb_per_kapita_ribu": 56983.66,
+   "rt_pln": 94.06,
+   "rt_non_pln": 5.11,
+   "rt_tanpa_listrik": 0.84
+  },
+  "62": {
+   "penduduk": 2847855,
+   "pdrb_miliar": 241055.7,
+   "pdrb_per_kapita_ribu": 84729.84,
+   "rt_pln": 90.69,
+   "rt_non_pln": 8.95,
+   "rt_tanpa_listrik": 0.35
+  },
+  "63": {
+   "penduduk": 4327376,
+   "pdrb_miliar": 305126.93,
+   "pdrb_per_kapita_ribu": 70576.83,
+   "rt_pln": 99.24,
+   "rt_non_pln": 0.62,
+   "rt_tanpa_listrik": 0.14
+  },
+  "64": {
+   "penduduk": 4050638,
+   "pdrb_miliar": 889072.55,
+   "pdrb_per_kapita_ribu": 208330.9,
+   "rt_pln": 97.77,
+   "rt_non_pln": 2.2,
+   "rt_tanpa_listrik": 0.03
+  },
+  "65": {
+   "penduduk": 750145,
+   "pdrb_miliar": 156025.74,
+   "pdrb_per_kapita_ribu": 208210.06,
+   "rt_pln": 97.73,
+   "rt_non_pln": 2.16,
+   "rt_tanpa_listrik": 0.11
+  },
+  "71": {
+   "penduduk": 2723019,
+   "pdrb_miliar": 204747.14,
+   "pdrb_per_kapita_ribu": 75234.91,
+   "rt_pln": 99.78,
+   "rt_non_pln": 0.06,
+   "rt_tanpa_listrik": 0.16
+  },
+  "72": {
+   "penduduk": 3158895,
+   "pdrb_miliar": 415477.22,
+   "pdrb_per_kapita_ribu": 131642.52,
+   "rt_pln": 96.77,
+   "rt_non_pln": 1.93,
+   "rt_tanpa_listrik": 1.3
+  },
+  "73": {
+   "penduduk": 9571273,
+   "pdrb_miliar": 753077.16,
+   "pdrb_per_kapita_ribu": 78748.0,
+   "rt_pln": 98.53,
+   "rt_non_pln": 1.34,
+   "rt_tanpa_listrik": 0.14
+  },
+  "74": {
+   "penduduk": 2840318,
+   "pdrb_miliar": 204333.57,
+   "pdrb_per_kapita_ribu": 72031.18,
+   "rt_pln": 98.32,
+   "rt_non_pln": 1.63,
+   "rt_tanpa_listrik": 0.06
+  },
+  "75": {
+   "penduduk": 1243415,
+   "pdrb_miliar": 58977.51,
+   "pdrb_per_kapita_ribu": 47476.82,
+   "rt_pln": 99.58,
+   "rt_non_pln": 0.09,
+   "rt_tanpa_listrik": 0.33
+  },
+  "76": {
+   "penduduk": 1527159,
+   "pdrb_miliar": 71162.44,
+   "pdrb_per_kapita_ribu": 46653.64,
+   "rt_pln": 97.1,
+   "rt_non_pln": 2.58,
+   "rt_tanpa_listrik": 0.32
+  },
+  "81": {
+   "penduduk": 1972606,
+   "pdrb_miliar": 66313.12,
+   "pdrb_per_kapita_ribu": 33651.87,
+   "rt_pln": 96.66,
+   "rt_non_pln": 2.08,
+   "rt_tanpa_listrik": 1.26
+  },
+  "82": {
+   "penduduk": 1375307,
+   "pdrb_miliar": 133620.32,
+   "pdrb_per_kapita_ribu": 97261.6,
+   "rt_pln": 96.12,
+   "rt_non_pln": 3.15,
+   "rt_tanpa_listrik": 0.74
+  },
+  "91": {
+   "penduduk": 1074761,
+   "pdrb_miliar": 90513.18,
+   "pdrb_per_kapita_ribu": 84305.2,
+   "rt_pln": 91.78,
+   "rt_non_pln": 4.87,
+   "rt_tanpa_listrik": 3.35
+  },
+  "92": {
+   "penduduk": 588374,
+   "pdrb_miliar": 81807.57,
+   "pdrb_per_kapita_ribu": 139212.56,
+   "rt_pln": 84.16,
+   "rt_non_pln": 12.43,
+   "rt_tanpa_listrik": 3.41
+  },
+  "93": {
+   "penduduk": 550308,
+   "pdrb_miliar": 35687.86,
+   "pdrb_per_kapita_ribu": 64928.23,
+   "rt_pln": 73.62,
+   "rt_non_pln": 9.99,
+   "rt_tanpa_listrik": 16.39
+  },
+  "94": {
+   "penduduk": 1493906,
+   "pdrb_miliar": 160519.15,
+   "pdrb_per_kapita_ribu": 107565.94,
+   "rt_pln": 35.67,
+   "rt_non_pln": 31.8,
+   "rt_tanpa_listrik": 32.54
+  },
+  "95": {
+   "penduduk": 1485406,
+   "pdrb_miliar": 28377.77,
+   "pdrb_per_kapita_ribu": 19111.44,
+   "rt_pln": 20.78,
+   "rt_non_pln": 48.09,
+   "rt_tanpa_listrik": 31.12
+  },
+  "96": {
+   "penduduk": 637190,
+   "pdrb_miliar": 39219.64,
+   "pdrb_per_kapita_ribu": 61624.05,
+   "rt_pln": 94.09,
+   "rt_non_pln": 4.46,
+   "rt_tanpa_listrik": 1.44
+  }
+ }
+}

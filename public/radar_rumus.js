@@ -14,13 +14,14 @@ export function minmaks(nilai) {
   return nilai.map((x) => (!Number.isFinite(x) ? null : hi === lo ? 0.5 : (x - lo) / (hi - lo)));
 }
 
-/** pn = norma provinsi {pvout, bpp, harga, akses, celah:{semua, surya, ...}}; kn = norma kabupaten {pasar, amdal, perda} atau null. Hasil: {id: 0..1 | null}. */
+/** pn = norma provinsi {pvout, bpp, harga, akses, celah:{semua, surya, ...}}; kn = norma kabupaten {pvout, pasar, amdal, perda} atau null. PVOUT kabupaten menggantikan PVOUT provinsi bila ada. Hasil: {id: 0..1 | null}. */
 export function komponen(tek, pn, kn) {
   const k = kn || {};
+  const pv = k.pvout ?? pn.pvout ?? null;
   const dasar = { bpp: pn.bpp ?? null, harga: pn.harga ?? null, akses: pn.akses ?? null, pasar: k.pasar ?? null, amdal: k.amdal ?? null, perda: k.perda ?? null };
-  if (tek === "semua") return { pvout: pn.pvout ?? null, celah: pn.celah?.semua ?? null, ...dasar };
+  if (tek === "semua") return { pvout: pv, celah: pn.celah?.semua ?? null, ...dasar };
   const c = pn.celah?.[tek] ?? null;
-  const sumber = tek === "surya" ? ([pn.pvout ?? null, c].filter((x) => x !== null).reduce((a, b, _, r) => a + b / r.length, 0) || (pn.pvout == null && c == null ? null : 0)) : c;
+  const sumber = tek === "surya" ? ([pv, c].filter((x) => x !== null).reduce((a, b, _, r) => a + b / r.length, 0) || (pv == null && c == null ? null : 0)) : c;
   return { sumber, ...dasar };
 }
 
@@ -51,6 +52,9 @@ export function hemat({ pltdGwh, s, hargaL, skenario = "dasar", pvout = null, as
   const biaya = kwh * (asumsi.biaya_sen_usd_kwh[skenario] / 100) * asumsi.kurs; // Rp
   return { kwh, liter, bbm_miliar: bbm / 1e9, biaya_miliar: biaya / 1e9, bersih_miliar: (bbm - biaya) / 1e9, mwp: pvout ? kwh / (pvout * asumsi.efisiensi_sistem) / 1000 : null };
 }
+
+/** Harga solar (Rp/liter) saat nilai solar yang dihemat sama dengan biaya PLTS + baterai: di bawahnya penggantian rugi. */
+export const hargaImpas = (skenario = "dasar", asumsi = ASUMSI) => ((asumsi.biaya_sen_usd_kwh[skenario] / 100) * asumsi.kurs) / asumsi.sfc_l_kwh;
 
 /** Tingkat skor tetap (HIPOTESIS): tinggi 55 ke atas, sedang 35 ke atas, selebihnya rendah. */
 export const tingkatSkor = (x) => (x === null || x === undefined ? null : x >= 55 ? "t" : x >= 35 ? "s" : "r");

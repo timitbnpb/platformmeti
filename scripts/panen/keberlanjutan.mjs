@@ -2,7 +2,7 @@
    (diunduh ke scratchpad, tidak masuk repo). Tambah perusahaan = tambah entri BENIH; jangan mengarang angka. Jalankan: node scripts/panen/keberlanjutan.mjs */
 import { readFileSync, writeFileSync } from "node:fs";
 
-const TGL = "2026-11-08";
+const TGL = "2026-11-08"; // tanggal baca butir lama; butir baru membawa tanggalnya sendiri
 const PGE21 = "https://www.pge.pertamina.com/media/Uploads/laporan-keberlanjutan/Laporan-Keberlanjutan-TB-2021.pdf";
 const PGE20 = "https://www.pge.pertamina.com/media/Uploads/laporan-keberlanjutan/2020-laporan-keberlanjutan-pge.pdf";
 const NP24 = "https://www.plnnusantarapower.co.id/storage/investor_sustainability_report/files/afPU5JgIIbtyWbk8VzL2YoyngU3kuoAqUAXIKpvj.pdf";
@@ -13,6 +13,11 @@ const R = (a) => a.map((x) => ({ bukti: "resmi", tanggal: TGL, ...x }));
 const NP23 = "https://plnnusantarapower.co.id/storage/investor_sustainability_report/files/dDTEuZPX5yztZznN5sBvCCLm7kbjrEARffARROkB.pdf";
 // m(kunci, tahun, nilai, satuan, sumber, halaman): satu angka bersumber. bukti "resmi" = dibaca dari laporan perusahaan sendiri.
 const m = (kunci, tahun, nilai, satuan, sumber, hal, catatan = "") => ({ kunci, tahun, nilai, satuan, sumber, hal, bukti: "resmi", tanggal: TGL, ...(catatan && { catatan }) });
+
+const MED = "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf";
+const TBS = "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf";
+const BARU = { tanggal: "2026-12-25" }; // dibaca 25 Des 2026
+const SEG = "EST. jumlah segmen migas dan listrik (hitungan sendiri)";
 
 export const BENIH = {
   p_dda1e51dae: { // PT Pertamina Geothermal Energy Tbk
@@ -76,13 +81,20 @@ export const BENIH = {
     standar: [{ tahun: 2023, nama: "GRI Standards" }, { tahun: 2023, nama: "SASB Metals & Mining" }],
     penjaminan: [], pasar: [],
   },
-  p_9de27fd5b9: { // PT Medco Energi Internasional Tbk (tautan saja)
-    laporan: R([{ tahun: 2024, jenis: "indeks", url: "https://www.medcoenergi.com/en/our-sustainability/sustainability-disclosures/sustainability-report/", judul: "Halaman laporan keberlanjutan Medco" }, { tahun: 2024, jenis: "penjaminan", url: "https://www.medcoenergi.com/uploads/sreports/2024/Assurance_SR2024_ENG.pdf", judul: "Pernyataan penjaminan laporan keberlanjutan 2024" }]),
-    metrik: [], pasar: [],
+  p_9de27fd5b9: { // PT Medco Energi Internasional Tbk. Angka 2024 dari tabel GRI di lampiran pernyataan penjaminan.
+    laporan: R([{ tahun: 2024, jenis: "indeks", url: "https://www.medcoenergi.com/en/our-sustainability/sustainability-disclosures/sustainability-report/", judul: "Halaman laporan keberlanjutan Medco" }, { tahun: 2024, jenis: "penjaminan", url: MED, judul: "Pernyataan penjaminan laporan keberlanjutan 2024" }]),
+    metrik: [
+      m("emisi_s1", 2024, 5117829.86, "tCO2e", MED, 24, SEG), m("emisi_s2", 2024, 74310.35, "tCO2e", MED, 26, SEG + ", berbasis lokasi"),
+      m("emisi_s3", 2024, 25207283.02, "tCO2e", MED, 27, SEG),
+      m("intensitas", 2024, 0.5, "tCO2e/MWh", MED, 29, "cakupan 1, pembangkit listrik saja"),
+    ].map((x) => ({ ...x, ...BARU })), pasar: [],
   },
-  ix_toba: { // PT TBS Energi Utama Tbk (tautan saja)
-    laporan: R([{ tahun: 2022, jenis: "keberlanjutan", url: "https://cop.unglobalcompact.org/2023/files/8456_TBS%20SR2022_020523_Hires_compressed.pdf" }]),
-    metrik: [], pasar: [],
+  ix_toba: { // PT TBS Energi Utama Tbk. Emisi per sektor di laporan tidak sama dengan totalnya, jadi belum dimasukkan.
+    laporan: R([{ tahun: 2022, jenis: "keberlanjutan", url: TBS }]),
+    metrik: [
+      m("tenaga_kerja", 2020, 690, "orang", TBS, 126), m("tenaga_kerja", 2021, 644, "orang", TBS, 126), m("tenaga_kerja", 2022, 678, "orang", TBS, 126),
+      m("fatalitas", 2022, 1, "kasus", TBS, 136),
+    ].map((x) => ({ ...x, ...BARU })), pasar: [],
   },
 };
 
@@ -90,6 +102,6 @@ const org = new Set(JSON.parse(readFileSync("public/data/organisasi.json", "utf8
 export function bangun() {
   const ket = {};
   for (const [id, v] of Object.entries(BENIH)) { if (!org.has(id)) throw new Error("org_id tak ada: " + id); ket[id] = v; }
-  return { lapis: "keberlanjutan", dibangun_pada: TGL, catatan: "Angka dibaca dari PDF laporan resmi; PDF asli ada pada tautan sumber. Cakupan baru sebagian: lihat jumlah.", jumlah: Object.keys(ket).length, org: ket };
+  return { lapis: "keberlanjutan", dibangun_pada: BARU.tanggal, catatan: "Angka dibaca dari PDF laporan resmi; PDF asli ada pada tautan sumber. Cakupan baru sebagian: lihat jumlah.", jumlah: Object.keys(ket).length, org: ket };
 }
 if (process.argv[1]?.endsWith("keberlanjutan.mjs")) { writeFileSync("public/data/keberlanjutan.json", JSON.stringify(bangun(), null, 1) + "\n"); console.log("ok", Object.keys(BENIH).length); }

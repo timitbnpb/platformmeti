@@ -46,6 +46,7 @@
 .iv-k-model li{display:grid;gap:4px;padding:10px 12px;border:1px solid var(--line);border-radius:var(--r-sm);min-width:0}
 .iv-k-model span{font:400 var(--t-label)/var(--lh-rapat) var(--font);color:var(--ink2)}
 .iv-k-model b{font:700 var(--t-body)/var(--lh-rapat) var(--font);font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.iv-k-model small{font:400 var(--t-label)/var(--lh-rapat) var(--font);color:var(--ink2);font-variant-numeric:tabular-nums}
 .iv-k-tanpa{display:flex;align-items:center;gap:8px;margin:0;padding:12px 14px;border-radius:var(--r-sm);background:var(--warn-bg);color:var(--warn);font:600 var(--t-kecil)/var(--lh-rapat) var(--font)}
 .iv-k-ft{margin-top:auto;display:flex}
 .iv-k-ft .jm-tbl{width:100%;justify-content:center}

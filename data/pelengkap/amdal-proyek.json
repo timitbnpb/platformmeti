@@ -1,0 +1,128 @@
+{
+ "berkas": "amdal.json",
+ "tanggal": "2026-12-25",
+ "catatan": "Tautan proyek dan penanda pengumuman ganda, dicocokkan tangan menurut nama lokasi/waduk, teknologi, dan provinsi. Fase atau kapasitas bisa berbeda dari proyek tertaut.",
+ "baris": [
+  {
+   "id": "amdal_1786",
+   "isi": {
+    "duplikat_dari": "amdal_3903"
+   },
+   "sumber": {
+    "duplikat_dari": "https://amdalnet.kemenlh.go.id/announcement/view/1786"
+   }
+  },
+  {
+   "id": "amdal_1924",
+   "isi": {
+    "proyek_id": "pj_0272"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/1924"
+   }
+  },
+  {
+   "id": "amdal_1964",
+   "isi": {
+    "proyek_id": "pj_0340"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/1964"
+   }
+  },
+  {
+   "id": "amdal_2009",
+   "isi": {
+    "proyek_id": "pj_0345"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/2009"
+   }
+  },
+  {
+   "id": "amdal_2328",
+   "isi": {
+    "proyek_id": "gem_hydropower_L100000602106"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/2328"
+   }
+  },
+  {
+   "id": "amdal_2970",
+   "isi": {
+    "proyek_id": "gem-hydropower-L100001064180"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/2970"
+   }
+  },
+  {
+   "id": "amdal_3725",
+   "isi": {
+    "proyek_id": "gem-solar-L100000830289"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/3725"
+   }
+  },
+  {
+   "id": "amdal_3834",
+   "isi": {
+    "proyek_id": "pj_0340",
+    "duplikat_dari": "amdal_1964"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/3834",
+    "duplikat_dari": "https://amdalnet.kemenlh.go.id/announcement/view/3834"
+   }
+  },
+  {
+   "id": "amdal_3848",
+   "isi": {
+    "proyek_id": "gem_solar_L100000808624"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/3848"
+   }
+  },
+  {
+   "id": "amdal_3922",
+   "isi": {
+    "proyek_id": "pj_0336"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/3922"
+   }
+  },
+  {
+   "id": "amdal_5076",
+   "isi": {
+    "duplikat_dari": "amdal_2155"
+   },
+   "sumber": {
+    "duplikat_dari": "https://amdalnet.kemenlh.go.id/announcement/view/5076"
+   }
+  },
+  {
+   "id": "amdal_6610",
+   "isi": {
+    "duplikat_dari": "amdal_3903"
+   },
+   "sumber": {
+    "duplikat_dari": "https://amdalnet.kemenlh.go.id/announcement/view/6610"
+   }
+  },
+  {
+   "id": "amdal_6611",
+   "isi": {
+    "proyek_id": "pj_0336",
+    "duplikat_dari": "amdal_3922"
+   },
+   "sumber": {
+    "proyek_id": "https://amdalnet.kemenlh.go.id/announcement/view/6611",
+    "duplikat_dari": "https://amdalnet.kemenlh.go.id/announcement/view/6611"
+   }
+  }
+ ]
+}

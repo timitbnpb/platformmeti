@@ -8,9 +8,9 @@ const potret = JSON.parse(readFileSync(new URL("../public/data/emisi_peringkat.j
 
 test("potret sama dengan keluaran skrip", () => assert.deepEqual(potret, rangkum(baca())));
 
-test("31 provinsi berbaris, 7 tanpa data, tak ada nol karangan", () => {
+test("33 provinsi berbaris, 5 tanpa data, tak ada nol karangan", () => {
   assert.equal(potret.baris.length + potret.tanpa_data.length, 38);
-  assert.equal(potret.baris.length, 31);
+  assert.equal(potret.baris.length, 33); // pembangkit pesisir kini masuk provinsinya
   assert.ok(potret.baris.every((x) => x.total_tco2e > 0 && !potret.tanpa_data.includes(x.kode)));
 });
 

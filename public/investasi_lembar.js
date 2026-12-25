@@ -4,7 +4,7 @@ import { t, tanggal } from "/i18n.js";
 import { esc, ikon } from "/inti/umum.js";
 import { sumberHtml } from "/inti/komponen.js";
 import { BOBOT, MIN_KOMPONEN } from "/inti/investasi_rumus.js";
-import { KOMP, N, pct, rpkwh, usd, rpMiliar, tahun, hipPil, lambang, bendera, logoPemilik, pemilikHtml, lokasiHtml, pilTahap, pilTek, pilTingkat, skorHtml, nilaiPil, tautModel, masukan } from "/investasi_umum.js";
+import { tm, ketCapex, KOMP, N, pct, rpkwh, usd, rpMiliar, tahun, hipPil, lambang, bendera, logoPemilik, pemilikHtml, lokasiHtml, pilTahap, pilTek, pilTingkat, skorHtml, nilaiPil, tautModel, masukan } from "/investasi_umum.js";
 
 const tabel = (kolom, baris, kls = "") => `<div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap ${kls}"><thead><tr>${kolom.map(([k, c]) => `<th scope="col"${c ? ` class="${c}"` : ""}>${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${baris.join("")}</tbody></table></div>`;
 const td = (k, h, c = "") => `<td data-label="${esc(t(k))}"${c ? ` class="${c}"` : ""}>${h}</td>`;
@@ -29,13 +29,14 @@ function bagSkor(b, D) {
     <p class="iv-cat">${esc(t("iv.skor.rumus", { n: MIN_KOMPONEN }))} <a href="/metode#investasi">${esc(t("iv.met.link"))}</a></p>`);
 }
 
-function bagModel(b) {
-  const m = b.model;
+function bagModelHtml(b, D) {
+  const m = b.model, c = D.metode.capex?.find((x) => x.id === m.id);
   if (m.galat) return bag("ivModel", "kalkulator", "iv.l.model", `<p class="iv-kosong">${ikon("info", 18)}<span>${esc(t("iv.m.galat", { sel: m.galat.map((k) => t("mk.f." + k)).join(", ") }))}</span></p>`);
   const diisi = m.diisi?.length ? `<p class="iv-cat">${ikon("info", 14)} ${esc(t("iv.m.diisi", { sel: m.diisi.map((k) => t("iv.m.sel." + k)).join(", ") }))}</p>` : "";
   const hasil = dl([["iv.m.irr", `<b>${pct(m.irr)}</b>`], ["iv.m.lcoe", `<b>${esc(rpkwh(m.lcoe))}</b>`], ["iv.m.dana", `<b>${esc(usd(m.capex_usd_juta))}</b> <small>${esc(rpMiliar(m.capex_rp_miliar))}</small>`], ["iv.m.npv", esc(rpMiliar(m.npv_rp_miliar))], ["iv.m.balik", esc(tahun(m.balik))], ["iv.m.rasio", esc(`${N(m.rasio_harga, 2)}x`)]]);
   const asumsi = dl([["iv.m.bisnis", esc(t("iv.m.ipp"))], ["iv.m.tarif", esc(`${rpkwh(m.tarif)} / ${rpkwh(m.tarif11)}`)], ["iv.m.capex", esc(t("iv.m.usd_kw", { n: N(m.capex_usd_kw) }))], ["iv.m.opex", esc(t("iv.m.usd_kw", { n: N(m.opex_usd_kw_thn, 1) }))], ["iv.m.fk", esc(`${N(m.fk, 1)}%`)], ["iv.m.umur", esc(tahun(m.umur))], ["iv.m.diskonto", esc(`${N(m.diskonto, 1)}%`)], ["iv.m.kurs", esc(t("iv.m.rp_usd", { n: N(m.kurs) }))]]);
   return bag("ivModel", "kalkulator", "iv.l.model", `<p class="iv-cat">${hipPil()} ${esc(t("iv.m.cara"))}</p><h4 class="iv-sub">${esc(t("iv.m.hasil"))}</h4>${hasil}<h4 class="iv-sub">${esc(t("iv.m.asumsi"))}</h4>${asumsi}${diisi}
+    ${c ? `<p class="iv-cat">${m.irr_rentang ? `${esc(tm("md.ket_rentang", { r: N(c.rendah), t: N(c.tinggi), a: pct(m.irr_rentang[0]), b: pct(m.irr_rentang[1]) }))}. ` : ""}${esc(ketCapex(c))}</p>` : ""}
     <a class="jm-tbl jm-tbl-utama" href="${esc(tautModel(b))}">${ikon("kalkulator", 16)}<span>${esc(t("iv.m.buka"))}</span></a>`);
 }
 
@@ -66,7 +67,7 @@ function bagRisiko(b) {
 }
 
 function bagIzin(b) {
-  const z = b.izin, d = [["iv.z.tahap", pilTahap(b)], ["iv.z.prov", z.prov_skor == null ? '<span class="iv-redup">-</span>' : `<b>${esc(N(z.prov_skor))}</b> <small>/ 100</small>`],
+  const z = b.izin, d = [["iv.z.tahap", pilTahap(b)], 
     z.perda_n != null ? ["iv.z.perda", esc(N(z.perda_n))] : null, b.cod ? ["iv.z.cod", esc(String(b.cod))] : null,
     z.amdal ? ["iv.z.amdal", `<a href="${esc(z.amdal.url)}" target="_blank" rel="noopener noreferrer">${esc(t("iv.z.amdal_isi", { tanggal: tanggal(z.amdal.tanggal), bulan: N(z.amdal.bulan) }))}</a>`] : null,
     z.lelang.length ? ["iv.z.lelang", z.lelang.map((l) => `<a href="/lelang#putaran">${esc(l.nama)}</a>`).join(", ")] : null,
@@ -88,7 +89,7 @@ export function lembarHtml(b, ctx) {
     <div class="iv-lh-isi"><div class="iv-lh-teks"><p class="iv-lh-pil">${pilTek(b.tek)}${pilTahap(b)}${hipPil()}</p><h2 id="ivDlgJ">${esc(b.nama)}</h2>
       <p class="iv-lh-meta"><span>${lokasiHtml(b)}</span><span>${pemilikHtml(b)}</span></p></div>
       <div class="iv-lh-skor"><p class="iv-lh-skor-l">${esc(t("iv.c.skor"))}</p>${skorHtml(b)}${pilTingkat(b.skor)}</div></div></header>
-    <div class="iv-lb">${ubinRingkas(b)}<div class="iv-kol"><div class="iv-kol-a">${bagSkor(b, D)}${bagModel(b)}</div><div class="iv-kol-b">${bagPendana(b, ctx)}${bagRisiko(b)}${bagIzin(b)}</div></div>${bagSumber(b, D)}</div>
+    <div class="iv-lb">${ubinRingkas(b)}<div class="iv-kol"><div class="iv-kol-a">${bagSkor(b, D)}${bagModelHtml(b, D)}</div><div class="iv-kol-b">${bagPendana(b, ctx)}${bagRisiko(b)}${bagIzin(b)}</div></div>${bagSumber(b, D)}</div>
     <footer class="iv-lf"><button type="button" class="jm-tbl jm-tbl-utama" data-cetak="${esc(b.id)}">${ikon("pdf", 16)}<span>${esc(t("iv.a.cetak"))}</span></button>${b.model.galat ? "" : `<a class="jm-tbl" href="${esc(tautModel(b))}">${ikon("kalkulator", 16)}<span>${esc(t("iv.m.buka"))}</span></a>`}${tautProfil}${sumberProyek}
       <button type="button" class="jm-tbl" data-banding="${esc(b.id)}">${ikon("banding", 16)}<span>${esc(t("iv.c.banding"))}</span></button></footer>`;
 }
@@ -108,7 +109,7 @@ export function cetakHtml(b, ctx) {
   const pn = b.pendana.slice(0, 5).map((p) => { const d = ctx.pn.get(p.i), situs = hostAman(d.url); return `<tr><td>${esc(d.nama)}</td><td>${esc(t("iv.p.jenis." + d.jenis))}, ${esc(d.sub)}</td><td>${esc(p.a.map((x) => t("iv.p.alasan." + x)).join(", "))}</td><td>${situs ? esc(situs) : "-"}</td><td class="jm-num">${esc(N(p.s * 100))}</td></tr>`; }).join("");
   const sk = KOMP.map((k) => `<tr><td>${esc(t("iv.kp." + k))}</td><td class="jm-num">${b.k[k] == null ? "-" : esc(N(b.k[k] * 100))}</td><td class="jm-num">${b.k[k] == null ? "-" : esc(N((BOBOT[k] / tot) * 100) + "%")}</td><td>${esc(masukan(b, k))}</td></tr>`).join("");
   const r = b.risiko, rk = r ? Object.entries(r.komponen).filter(([, v]) => v.v != null).sort((x, y) => y[1].v - x[1].v) : [];
-  const baris = (rows) => rows.map(([k, v]) => `<tr><th scope="row">${esc(t(k))}</th><td>${v}</td></tr>`).join("");
+  const barisHtml = (rows) => rows.map(([k, v]) => `<tr><th scope="row">${esc(t(k))}</th><td>${v}</td></tr>`).join("");
   const kepalaHtml = (kol) => `<thead><tr>${kol.map((k) => `<th scope="col">${esc(t(k))}</th>`).join("")}</tr></thead>`;
   return `<header class="iv-cp-kop"><b>${esc(t("iv.cetak.kop"))}</b><span>${esc(t("iv.cetak.judul"))}</span></header>
     <h1>${esc(b.nama)}</h1>
@@ -119,7 +120,7 @@ export function cetakHtml(b, ctx) {
     <h2>${esc(t("iv.cetak.kunci"))}</h2>
     <table class="iv-cp-t iv-cp-kunci">${kepalaHtml(["iv.cetak.c.angka", "iv.col.nilai", "iv.cetak.c.dasar"])}<tbody>${kunci.map(([l, v, d]) => `<tr><th scope="row">${esc(l)}</th><td class="jm-num"><b>${esc(v)}</b></td><td>${esc(d)}</td></tr>`).join("")}</tbody></table>
     <h2>${esc(t("iv.l.model"))} (${esc(hip)})</h2>
-    ${ada ? `<table class="iv-cp-t iv-cp-kv"><tbody>${baris([["iv.m.npv", esc(rpMiliar(m.npv_rp_miliar))], ["iv.m.tarif", esc(`${rpkwh(m.tarif)} / ${rpkwh(m.tarif11)}`)], ["iv.m.capex", esc(t("iv.m.usd_kw", { n: N(m.capex_usd_kw) }))], ["iv.m.opex", esc(t("iv.m.usd_kw", { n: N(m.opex_usd_kw_thn, 1) }))], ["iv.m.fk", esc(`${N(m.fk, 1)}%`)], ["iv.m.umur", esc(tahun(m.umur))], ["iv.m.diskonto", esc(`${N(m.diskonto, 1)}%`)], ["iv.m.kurs", esc(t("iv.m.rp_usd", { n: N(m.kurs) }))]])}</tbody></table><p class="iv-cp-cat">${esc(t("iv.m.cara"))}</p>` : `<p>${esc(t("iv.m.galat", { sel: m.galat.map((k) => t("mk.f." + k)).join(", ") }))}</p>`}
+    ${ada ? `<table class="iv-cp-t iv-cp-kv"><tbody>${barisHtml([["iv.m.npv", esc(rpMiliar(m.npv_rp_miliar))], ["iv.m.tarif", esc(`${rpkwh(m.tarif)} / ${rpkwh(m.tarif11)}`)], ["iv.m.capex", esc(t("iv.m.usd_kw", { n: N(m.capex_usd_kw) }))], ["iv.m.opex", esc(t("iv.m.usd_kw", { n: N(m.opex_usd_kw_thn, 1) }))], ["iv.m.fk", esc(`${N(m.fk, 1)}%`)], ["iv.m.umur", esc(tahun(m.umur))], ["iv.m.diskonto", esc(`${N(m.diskonto, 1)}%`)], ["iv.m.kurs", esc(t("iv.m.rp_usd", { n: N(m.kurs) }))]])}</tbody></table><p class="iv-cp-cat">${esc(t("iv.m.cara"))}</p>` : `<p>${esc(t("iv.m.galat", { sel: m.galat.map((k) => t("mk.f." + k)).join(", ") }))}</p>`}
     <h2>${esc(t("iv.l.skor"))}: ${esc(b.skor == null ? "-" : N(b.skor, 1))} (${esc(hip)})</h2>
     <table class="iv-cp-t">${kepalaHtml(["iv.col.komp", "iv.col.nilai", "iv.col.bobot", "iv.col.masukan"])}<tbody>${sk}</tbody></table>
     <h2>${esc(t("iv.l.risiko"))}${r ? `: ${esc(N(r.skor))} (${esc(t("iv.r.kelas." + r.kelas))})` : ""}</h2>
@@ -127,7 +128,7 @@ export function cetakHtml(b, ctx) {
     ${b.isu.length ? `<p><b>${esc(t("iv.r.isu"))}</b></p><ul class="iv-cp-isu">${b.isu.map((i) => `<li>${esc(i.teks)}</li>`).join("")}</ul>` : ""}
     <h2>${esc(t("iv.l.pendana"))}</h2>
     ${pn ? `<table class="iv-cp-t iv-cp-pn">${kepalaHtml(["iv.p.nama", "iv.p.jenis", "iv.p.alasan", "iv.cetak.c.situs", "iv.p.skor"])}<tbody>${pn}</tbody></table><p class="iv-cp-cat">${esc(t("iv.cetak.kontak_ket"))}</p>` : `<p>${esc(t(m.galat ? "iv.p.tanpa_model" : "iv.p.kosong"))}</p>`}
-    <h2>${esc(t("iv.l.izin"))}</h2><p>${esc(t("pj.st." + b.status))}; ${esc(t("iv.z.prov"))}: ${esc(b.izin.prov_skor == null ? "-" : N(b.izin.prov_skor) + "/100")}${b.cod ? "; " + esc(t("iv.z.cod")) + ": " + esc(String(b.cod)) : ""}${b.psn ? "; " + esc(t("iv.z.psn")) + ": " + esc(b.psn.nama) : ""}</p>
+    <h2>${esc(t("iv.l.izin"))}</h2><p>${esc(t("pj.st." + b.status))}; ${esc(t("iv.z.perda"))}: ${esc(b.izin.perda_n == null ? "-" : N(b.izin.perda_n))}${b.cod ? "; " + esc(t("iv.z.cod")) + ": " + esc(String(b.cod)) : ""}${b.psn ? "; " + esc(t("iv.z.psn")) + ": " + esc(b.psn.nama) : ""}</p>
     <footer class="iv-cp-kaki"><p>${esc(t("iv.cetak.sumber", { tgl: D.dibangun_pada }))} ${D.sumber.map((x) => esc(x.berkas)).join(", ")}.</p><p>${esc(t("iv.cetak.dari", { url: location.origin + "/investasi#" + b.id }))}</p></footer>`;
 }
 
@@ -136,26 +137,26 @@ export function bandingHtml(list, ctx) {
   const unggul = (f, arah) => { const v = list.map(f).filter((x) => x != null); if (v.length < 2) return () => false; const e = arah > 0 ? Math.max(...v) : Math.min(...v); return (x) => x != null && x === e; };
   const uS = unggul((b) => b.skor, 1), uI = unggul((b) => b.model.irr, 1), uL = unggul((b) => b.model.lcoe, -1), uR = unggul((b) => b.risiko?.skor, -1);
   const sel = (isi, menang) => `<td${menang ? ' class="iv-unggul"' : ""}>${isi}</td>`;
-  const baris = (k, f, menang = () => false) => `<tr><th scope="row">${esc(t(k))}</th>${list.map((b) => sel(f(b), menang(b))).join("")}</tr>`;
+  const barisHtml = (k, f, menang = () => false) => `<tr><th scope="row">${esc(t(k))}</th>${list.map((b) => sel(f(b), menang(b))).join("")}</tr>`;
   const mdl = (b, f) => (b.model.galat ? '<span class="iv-redup">-</span>' : f(b.model));
   const pnTop = (b) => (b.pendana.length ? `<ol class="iv-bd-pn">${b.pendana.slice(0, 3).map((p) => `<li>${esc(ctx.pn.get(p.i).nama)}</li>`).join("")}</ol>` : '<span class="iv-redup">-</span>');
   const kepala = list.map((b) => `<th scope="col"><span class="iv-bd-tek">${pilTek(b.tek)}</span><b>${esc(b.nama)}</b><button type="button" class="iv-bd-lepas" data-banding="${esc(b.id)}" aria-label="${esc(t("iv.b.lepas", { nama: b.nama }))}">${ikon("silang", 14)}</button></th>`).join("");
   return `<header class="iv-lh iv-lh-bd"><div class="iv-lh-bar"><button type="button" class="iv-x" data-tutup aria-label="${esc(t("jm.tutup"))}">${ikon("silang", 18)}</button></div>
     <div class="iv-lh-isi"><div class="iv-lh-teks"><p class="iv-lh-pil">${hipPil()}</p><h2 id="ivDlgJ">${esc(t("iv.b.judul"))}</h2><p class="iv-lh-meta"><span>${esc(t("iv.b.lead"))}</span></p></div></div></header>
     <div class="iv-lb"><div class="jm-gulir"><table class="jm-tabel jm-tabel-tetap iv-bd" data-urut="tidak"><thead><tr><th scope="col">${esc(t("iv.b.baris"))}</th>${kepala}</tr></thead><tbody>
-    ${baris("iv.c.kap", (b) => `<b>${esc(N(b.mw, b.mw < 100 ? 1 : 0))}</b> MW <small>${esc(t("iv.uk." + b.ukuran))}</small>`)}
-    ${baris("iv.c.lokasi", (b) => `<span class="iv-sel">${lokasiHtml(b)}</span>`)}
-    ${baris("iv.c.pemilik", (b) => `<span class="iv-sel">${pemilikHtml(b)}</span>`)}
-    ${baris("iv.c.tahap", pilTahap)}
-    ${baris("iv.c.skor", (b) => `<span class="iv-sel">${skorHtml(b)}${pilTingkat(b.skor)}</span>`, uS)}
-    ${KOMP.map((k) => baris("iv.kp." + k, (b) => nilaiPil(b.k[k]))).join("")}
-    ${baris("iv.m.irr", (b) => mdl(b, (m) => esc(pct(m.irr))), (b) => !b.model.galat && uI(b.model.irr))}
-    ${baris("iv.m.lcoe", (b) => mdl(b, (m) => esc(rpkwh(m.lcoe))), (b) => !b.model.galat && uL(b.model.lcoe))}
-    ${baris("iv.m.dana", (b) => mdl(b, (m) => esc(usd(m.capex_usd_juta))))}
-    ${baris("iv.m.balik", (b) => mdl(b, (m) => esc(tahun(m.balik))))}
-    ${baris("iv.l.risiko", (b) => (b.risiko ? pilTitik(N(b.risiko.skor), "iv-nl-" + (b.risiko.skor >= 45 ? "r" : b.risiko.skor >= 25 ? "s" : "t")) : '<span class="iv-redup">-</span>'), (b) => b.risiko && uR(b.risiko.skor))}
-    ${baris("iv.z.prov", (b) => (b.izin.prov_skor == null ? '<span class="iv-redup">-</span>' : esc(N(b.izin.prov_skor))))}
-    ${baris("iv.l.pendana", pnTop)}
+    ${barisHtml("iv.c.kap", (b) => `<b>${esc(N(b.mw, b.mw < 100 ? 1 : 0))}</b> MW <small>${esc(t("iv.uk." + b.ukuran))}</small>`)}
+    ${barisHtml("iv.c.lokasi", (b) => `<span class="iv-sel">${lokasiHtml(b)}</span>`)}
+    ${barisHtml("iv.c.pemilik", (b) => `<span class="iv-sel">${pemilikHtml(b)}</span>`)}
+    ${barisHtml("iv.c.tahap", pilTahap)}
+    ${barisHtml("iv.c.skor", (b) => `<span class="iv-sel">${skorHtml(b)}${pilTingkat(b.skor)}</span>`, uS)}
+    ${KOMP.map((k) => barisHtml("iv.kp." + k, (b) => nilaiPil(b.k[k]))).join("")}
+    ${barisHtml("iv.m.irr", (b) => mdl(b, (m) => esc(pct(m.irr))), (b) => !b.model.galat && uI(b.model.irr))}
+    ${barisHtml("iv.m.lcoe", (b) => mdl(b, (m) => esc(rpkwh(m.lcoe))), (b) => !b.model.galat && uL(b.model.lcoe))}
+    ${barisHtml("iv.m.dana", (b) => mdl(b, (m) => esc(usd(m.capex_usd_juta))))}
+    ${barisHtml("iv.m.balik", (b) => mdl(b, (m) => esc(tahun(m.balik))))}
+    ${barisHtml("iv.l.risiko", (b) => (b.risiko ? pilTitik(N(b.risiko.skor), "iv-nl-" + (b.risiko.skor >= 45 ? "r" : b.risiko.skor >= 25 ? "s" : "t")) : '<span class="iv-redup">-</span>'), (b) => b.risiko && uR(b.risiko.skor))}
+    ${barisHtml("iv.z.perda", (b) => (b.izin.perda_n == null ? '<span class="iv-redup">-</span>' : esc(N(b.izin.perda_n))))}
+    ${barisHtml("iv.l.pendana", pnTop)}
     <tr><th scope="row"><span class="sr">${esc(t("iv.c.lembar"))}</span></th>${list.map((b) => `<td><button type="button" class="jm-tbl" data-lembar="${esc(b.id)}">${ikon("tabel", 16)}<span>${esc(t("iv.c.lembar"))}</span></button></td>`).join("")}</tr>
     </tbody></table></div><p class="iv-cat">${esc(t("iv.b.catatan"))} ${esc(t("iv.penafian.j"))}</p></div>`;
 }

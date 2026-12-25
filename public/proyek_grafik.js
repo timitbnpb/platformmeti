@@ -1,7 +1,7 @@
 /* Dua grafik di /proyek: status per teknologi (batang bertumpuk) dan MW target COD per tahun (kolom bertumpuk).
    Data dan label datang dari proyek.js lewat buatGrafik(). */
 import { estPil } from "/inti/bukti.js";
-import { t, tanggal } from "/i18n.js";
+import { t, tanggal, angka } from "/i18n.js";
 import { esc } from "/inti/umum.js";
 import { pilTek, pilStatus } from "/inti/ikon_tek.js";
 import { statusPerTek, mwPerCod, TAHAP_TUMPUK } from "/inti/status_proyek.js";
@@ -62,4 +62,40 @@ function gambarCod() {
   warnai(el);
 }
 return { batangHtml, gambarCod };
+}
+
+/* ---------- batang bertumpuk umum (dipakai juga /target dan /kuadran). bagian: [{ token, v, tip }]; panggil warnai() sesudah dipasang. ---------- */
+export const legTumpukHtml = (butir) => `<p>${butir.map(([token, teks]) => `<span class="jm-nowrap"><svg class="jm-ik" width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><rect width="10" height="10" rx="2" data-isi="${esc(token)}"/></svg> ${esc(teks)}</span>`).join(" &nbsp; ")}</p>`;
+
+/** Mendatar: baris [{ label, teks, bagian }]; panjang mengikuti jumlah bagian. */
+export function tumpukMendatarHtml(baris, label) {
+  const { M, W, fs } = ukuranGf(), L = M ? 128 : 200, R = 58, rh = M ? 30 : 26, H = baris.length * rh + 4;
+  const jml = (b) => b.bagian.reduce((a, x) => a + x.v, 0), mx = Math.max(1, ...baris.map(jml)), X = (v) => (v / mx) * (W - L - R), huruf = Math.floor((L - 10) / (fs * 0.56));
+  let g = "";
+  baris.forEach((b, i) => {
+    const y = i * rh + (rh - 14) / 2;
+    let x = L;
+    g += `<text class="jm-gf-t1" x="${Number(L - 8)}" y="${Number(y + 11)}" text-anchor="end" font-size="${Number(fs)}">${esc(b.label.length > huruf ? b.label.slice(0, huruf - 1) + "…" : b.label)}<title>${esc(b.label)}</title></text>`;
+    for (const s of b.bagian) { if (!s.v) continue; g += kotakGfHtml(x, y, X(s.v), 14, s.token, s.tip); x += X(s.v); }
+    g += teksGfHtml(x + 6, y + 11, b.teks, fs - 0.5, "start", "jm-gf-t1");
+  });
+  return svgGfHtml(W, H, g, label);
+}
+
+/** Tegak: kolom [{ label, total, teks, bagian, ref? }]; ref = nilai garis pembanding pada kolom itu (garis putus-putus). */
+export function tumpukTegakHtml(kolom, label, satuan = "MW", teksRef = "") {
+  const { M, W, fs } = ukuranGf(), H = M ? 280 : 260, L = 46, R = 8, T = 26, B = H - 28, n = kolom.length;
+  const mx = Math.max(1, ...kolom.flatMap((c) => [c.total, c.ref || 0])), Y = (v) => B - (v / mx) * (B - T), gap = (W - L - R) / n, bw = Math.min(48, gap * 0.7), langkah = Math.max(1, Math.ceil(n / (M ? 6 : 12)));
+  const angkaSumbu = (v) => angka(Math.round(v));
+  let g = [0, 0.5, 1].map((f) => `<line class="jm-gf-grid" x1="${L}" x2="${Number(W - R)}" y1="${Number(Y(mx * f))}" y2="${Number(Y(mx * f))}"/>` + teksGfHtml(L - 6, Y(mx * f) + 4, angkaSumbu(mx * f), fs - 1, "end")).join("") + teksGfHtml(2, 11, satuan, fs - 1, "start");
+  kolom.forEach((c, i) => {
+    const x = L + i * gap + (gap - bw) / 2;
+    let dasar = 0;
+    for (const s of c.bagian) { if (!s.v) continue; g += kotakGfHtml(x, Y(dasar + s.v), bw, Y(dasar) - Y(dasar + s.v), s.token, s.tip); dasar += s.v; }
+    if (c.teks && (n <= 8 || !M)) g += teksGfHtml(x + bw / 2, Y(c.total) - 5, c.teks, fs - 1.5, "middle", "jm-gf-t1");
+    if (i % langkah === 0) g += teksGfHtml(x + bw / 2, B + 16, c.label, fs - (M ? 2 : 0));
+  });
+  const titik = kolom.map((c, i) => (c.ref == null ? null : `${(L + i * gap + gap / 2).toFixed(1)},${Y(c.ref).toFixed(1)}`)).filter(Boolean);
+  if (titik.length) g += `<polyline class="jm-gf-ref" fill="none" points="${titik.join(" ")}"><title>${esc(teksRef)}</title></polyline>`;
+  return svgGfHtml(W, H, g, label);
 }

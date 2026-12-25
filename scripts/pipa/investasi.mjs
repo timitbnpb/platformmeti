@@ -7,10 +7,10 @@ import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { komponen as komponenRadar } from '../../public/radar_rumus.js';
 import { jarakKm } from '../../public/inti/geo_titik.js';
-import { BOBOT, MIN_KOMPONEN, AMBANG, BATAS_GARDU_KM, RASIO_HARGA, BAND_TIKET, BOBOT_COCOK, BUKTI_DANA, KELAS_UKURAN, komponenSkor, skorKesiapan, tingkatKesiapan, kelasUkuran, modelProyek, cocokPendana } from '../../public/inti/investasi_rumus.js';
+import { CAPEX_ID, BOBOT, MIN_KOMPONEN, AMBANG, BATAS_GARDU_KM, RASIO_HARGA, BAND_TIKET, BOBOT_COCOK, BUKTI_DANA, KELAS_UKURAN, komponenSkor, skorKesiapan, tingkatKesiapan, kelasUkuran, modelProyek, cocokPendana } from '../../public/inti/investasi_rumus.js';
 
 const AKAR = fileURLToPath(new URL('../../', import.meta.url));
-const TGL = '2026-11-08';
+const TGL = '2026-12-25';
 const J = (f) => JSON.parse(fs.readFileSync(AKAR + 'public/' + f, 'utf8'));
 export const TEK_DIPAKAI = ['surya', 'hidro', 'bayu', 'panas-bumi', 'bioenergi'];
 export const STATUS_DIPAKAI = ['rencana', 'izin'];
@@ -40,6 +40,15 @@ export function bangunPendana({ pendanaan, pelaku }) {
   }
   for (const b of pelaku.baris) if (b.kelompok === 'eca') out.push({ id: b.org_id || b.id, nama: b.nama, jenis: 'eca', sub: 'eca', negara: b.negara_iso2, tek: [], tiket: null, jumlah: null, url: b.situs || null, org_id: b.org_id });
   return out;
+}
+
+/** Biaya pasang per model: angka utama dan rentang (katalog ESDM di hitung_asumsi) serta pembanding bernama (IRENA di biaya_bangun). */
+export function biayaPasang({ asumsi, bangun: B }) {
+  const skala = (id) => B.skala.find((r) => r.id === id).capex_usd_kw.tengah;
+  const banding = { 'surya-utilitas': [['IRENA 2024, dunia', 'IRENA 2024, world', skala('plts-utilitas-dunia')], ['IRENA 2024, Asia lain termasuk Indonesia', 'IRENA 2024, other Asia incl. Indonesia', B.tren.baru.find((t) => t.id === 'surya-asia-lain').titik.at(-1).y]],
+    'surya-terapung': [], bayu: [['IRENA 2024, dunia', 'IRENA 2024, world', skala('pltb-dunia')]], 'panas-bumi': [['IRENA 2024, Indonesia', 'IRENA 2024, Indonesia', skala('pltp-indonesia')]],
+    plta: [['IRENA 2024, dunia', 'IRENA 2024, world', skala('plta-dunia')]], pltm: [['IRENA 2024, Asia lain', 'IRENA 2024, other Asia', skala('pltm-asia-lain')]] };
+  return Object.entries(CAPEX_ID).map(([id, k]) => ({ id, nilai: asumsi[k].nilai, rendah: asumsi[k].rendah, tinggi: asumsi[k].tinggi, pembanding: banding[id].map(([nama, nama_en, usd]) => ({ nama, nama_en, usd })) }));
 }
 
 /** Negara pemilik: dari pelaku_global (org_id), atau Indonesia bila nama berbentuk badan hukum Indonesia (PT, Persero). */
@@ -83,7 +92,7 @@ export function bangun(D) {
       cod: x.cod_terbaru || x.cod_rencana || null, pemilik: x.pemilik ? { nama: x.pemilik.nama, org_id: x.pemilik.org_id || null, logo: x.pemilik.logo || null, negara } : null,
       profil: !!x.profil, asal: x.asal, url: x.url || x.status_sumber?.url || null,
       skor: s.skor, tingkat: tingkatKesiapan(s.skor), k, m: masuk,
-      model: m.galat ? { galat: m.galat, id: m.id || null } : { id: m.id, skala: m.skala, lok: m.lok, acuan: m.acuan, umur: m.umur, fk: bulat(m.fk, 1), capex_usd_kw: bulat(m.capexUsdKw, 0), opex_usd_kw_thn: bulat(m.opexUsdKwThn, 1), kurs: m.kurs, diskonto: m.diskonto,
+      model: m.galat ? { galat: m.galat, id: m.id || null } : { id: m.id, skala: m.skala, lok: m.lok, acuan: m.acuan, umur: m.umur, fk: bulat(m.fk, 1), capex_usd_kw: bulat(m.capexUsdKw, 0), irr_rentang: m.irrRentang?.map((x) => bulat(x, 4)) ?? null, opex_usd_kw_thn: bulat(m.opexUsdKwThn, 1), kurs: m.kurs, diskonto: m.diskonto,
         tarif: bulat(m.tarif, 0), tarif11: bulat(m.tarif11, 0), capex_usd_juta: bulat(m.capexUsd / 1e6, 1), capex_rp_miliar: bulat(m.capexRp / 1e9, 1), irr: bulat(m.irr, 4), npv_rp_miliar: bulat(m.npvRp / 1e9, 1), balik: bulat(m.balik, 1),
         lcoe: bulat(m.lcoe, 0), energi_gwh: bulat(m.energiGwh, 1), rasio_harga: bulat(m.rasioHarga, 3), diisi: m.diisi },
       pendana: cocok,
@@ -100,7 +109,8 @@ export function bangun(D) {
       status_bobot: 'Hipotesis', bobot: BOBOT, min_komponen: MIN_KOMPONEN, ambang: AMBANG, batas_gardu_km: BATAS_GARDU_KM, rasio_harga: RASIO_HARGA, bukti_dana: BUKTI_DANA, band_tiket: BAND_TIKET, bobot_cocok: BOBOT_COCOK,
       kelas_ukuran: KELAS_UKURAN.map(([k, b]) => [k, b === Infinity ? null : b]),
       saringan: { status: STATUS_DIPAKAI, tek: TEK_DIPAKAI, mw_min: MW_MIN, tanpa_provinsi: semua.length - kandidat.length },
-      model: 'Model keuangan bawaan /model-keuangan: model bisnis IPP, harga patokan Perpres 112/2022 (tingkat menurut MW dan faktor lokasi), biaya dari katalog biaya bangun METI, tanpa utang, pajak 22 persen. Sel biaya yang kosong diisi titik tengah rentang bersumber dan ditandai.',
+      capex: biayaPasang(D),
+      model: 'Model keuangan bawaan /model-keuangan: model bisnis IPP, harga patokan Perpres 112/2022 (tingkat menurut MW dan faktor lokasi), biaya pasang dari Technology Data for the Indonesian Power Sector 2024 (ESDM dan DEA), biaya operasi dari katalog biaya bangun METI, tanpa utang, pajak 22 persen. Sel biaya yang kosong diisi titik tengah rentang bersumber dan ditandai.',
       celah: [
         'Proyek yang provinsinya tidak terverifikasi di sumbernya dikeluarkan: tanpa provinsi tidak ada faktor lokasi harga patokan, sumber daya, maupun skor izin.',
         'Penyimpanan, nuklir, dan sampah (WtE) tidak masuk: tidak ada dasar biaya dan harga patokan bersumber untuk model otomatis.',
@@ -117,6 +127,7 @@ export function bangun(D) {
       { id: 'radar', judul: 'Radar peluang investasi (sumber daya per provinsi)', berkas: 'radar_kabupaten.json', tanggal: D.radar.dibangun_pada },
       { id: 'harga', judul: 'Harga patokan Perpres 112/2022', berkas: 'peluang.json', tanggal: D.peluang.meta.diperbarui },
       { id: 'biaya', judul: 'Biaya bangun (IRENA, ESDM, proyek Indonesia)', berkas: 'biaya_bangun.json', tanggal: D.bangun.dibangun_pada },
+      { id: 'katalog-esdm', judul: 'Biaya pasang: Technology Data for the Indonesian Power Sector 2024 (ESDM dan DEA)', berkas: 'hitung_asumsi.json', tanggal: '2024-03' },
       { id: 'gardu', judul: 'Gardu induk 150 kV ke atas (OpenStreetMap, ODbL)', berkas: 'geo/gardu.json', tanggal: D.gardu.meta.diperbarui },
       { id: 'pendanaan', judul: 'Skema dan pemberi dana (data pendanaan, pembiayaan luar negeri, pelaku global)', berkas: 'pendanaan.json', tanggal: D.pendanaan.dibangun_pada },
     ],
@@ -130,7 +141,7 @@ export function muat() {
   return {
     terpadu: J('data/proyek_terpadu.json'), risiko: J('data/risiko_proyek.json'), perizinan: J('data/perizinan_provinsi.json'), radar: J('data/radar_kabupaten.json'), peluang: J('data/peluang.json'),
     atap: J('data/plts_atap_hitung.json'), bangun: J('data/biaya_bangun.json'), karbon: J('data/karbon_pasar.json'), gardu: J('geo/gardu.json'), pembiayaan: J('data/global/pembiayaan_luar.json'),
-    pendanaan: J('data/pendanaan.json'), pelaku: J('data/global/pelaku_global.json'), psn: J('data/psn.json'), izin: J('data/izin_kontrak.json'), lelang: J('data/lelang.json'),
+    pendanaan: J('data/pendanaan.json'), pelaku: J('data/global/pelaku_global.json'), asumsi: J('data/hitung_asumsi.json').asumsi, psn: J('data/psn.json'), izin: J('data/izin_kontrak.json'), lelang: J('data/lelang.json'),
   };
 }
 

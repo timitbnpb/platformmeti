@@ -107,7 +107,7 @@ const TITIK = {
     palet: "status",
     baca: (d) => d.baris.filter((b) => b.lat != null && b.lng != null).map((b) => {
       const st = { produksi: "beroperasi", pengembangan: "konstruksi", lelang: "rencana", kajian: "tidak-diketahui" }[b.status] || "tidak-diketahui";
-      return { id: b.id, nama: b.nama, tek: "panas-bumi", st, w: st, mw: b.terpasang_mw ?? b.rencana_mw, prov: b.provinsi, pk: kodeProv(b.provinsi), lat: b.lat, lng: b.lng, pem: b.pemegang, pemId: b.organisasi_id };
+      return { id: b.id, nama: b.nama, tek: "panas-bumi", st, w: st, mw: b.terpasang_mw ?? b.rencana_mw, prov: b.provinsi, pk: kodeProv(b.provinsi), lat: b.lat, lng: b.lng, pem: b.pemegang, pemId: b.organisasi_id, perkiraan: true };
     }),
     popup: popupProyek, tip: tipProyek,
   },

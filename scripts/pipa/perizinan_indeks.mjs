@@ -52,8 +52,7 @@ const baris = wilayah.map((w) => {
   const bukti = Object.values(komp).filter((v) => v.skor != null).length >= 2; // satu komponen saja belum cukup untuk memeringkat
   return { kode: w.kode, nama: w.nama, skor: bukti ? Math.round(s / b) : null, bobot_terpakai: b, komponen: komp };
 });
-const urut = baris.filter((r) => r.skor != null).sort((a, z) => z.skor - a.skor);
-urut.forEach((r, i) => { r.peringkat = i + 1; });
+// Tanpa peringkat: bobot terisi berbeda antarprovinsi. /perizinan hanya menampilkan ada atau tidaknya dokumen; skor tinggal sebagai masukan Hipotesis pipa lain.
 const out = {
   lapis: 'publik', dibangun_pada: new Date().toISOString().slice(0, 10), hipotesis: true, bobot: BOBOT,
   metode: 'Skor 0-100 = rata-rata tertimbang komponen yang punya data; komponen tanpa data dikeluarkan dan bobot dibagi ulang; provinsi dengan kurang dari dua komponen berdata tidak diberi skor. Hipotesis: bukan ukuran resmi kemudahan berusaha.',

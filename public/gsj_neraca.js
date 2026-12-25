@@ -30,7 +30,7 @@ export function mulai(el) {
   ].join("");
   el.innerHTML = [
     ex({ id: "gsj-n-guna", ikon: "grafik", topik: t("gsj.n.ey.guna"), judulHtml: esc(t("gsj.n.j.guna", { n: num(N.total, 0) })), subHtml: esc(t("gsj.n.s.guna")),
-      isiHtml: `<div id="gsj-n-g1" class="ih-bagan gsj-grafik"></div><div class="gsj-kisi">${ringkas}</div><div id="gsj-n-g2" class="ih-bagan gsj-grafik"></div>${catatan("gsj.n.n.guna")}`, kakiHtml: kakiSumber(["fortune-ekspor", "migas-jembatan", "katadata-pgn"]) }),
+      isiHtml: `<div id="gsj-n-g1" class="ih-bagan gsj-grafik"></div><div class="gsj-kisi">${ringkas}</div>${Nr.setahun ? `<p class="jm-bantu ih-catatan">${esc(tx(Nr.setahun.ket))}</p>` : ""}<div id="gsj-n-g2" class="ih-bagan gsj-grafik"></div>${catatan("gsj.n.n.guna")}`, kakiHtml: kakiSumber(["fortune-ekspor", "esdm-kinerja-2025", "migas-jembatan", "katadata-pgn"]) }),
     ex({ id: "gsj-n-defisit", ikon: "peringatan", topik: t("gsj.n.ey.defisit"), judulHtml: esc(t("gsj.n.j.defisit", { a: num(Nr.defisit.baris[0].nilai, 0), b: num(Math.max(...Nr.defisit.baris.map((x) => x.nilai)), 0) })), subHtml: esc(t("gsj.n.s.defisit")),
       isiHtml: `<div id="gsj-n-g3" class="ih-bagan gsj-grafik"></div><p class="jm-bantu ih-catatan">${esc(tx(Nr.defisit.ket))}</p>${daftarCelah(B.gs.celah.slice(5, 6))}`, kakiHtml: kakiSumber(["detik-defisit", "katadata-pgn"]) }),
     ex({ id: "gsj-n-dmo", ikon: "palu", topik: t("gsj.n.ey.dmo"), judulHtml: esc(t("gsj.n.j.dmo")), subHtml: esc(t("gsj.n.s.dmo")), isiHtml: daftarButir(Nr.alokasi, "palu") + daftarCelah(B.gs.celah.slice(6, 7)), kakiHtml: kakiSumber(Nr.alokasi.map((x) => x.sumber_id)) }),
